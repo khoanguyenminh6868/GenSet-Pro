@@ -1,0 +1,383 @@
+                                                              Preliminary Data Only
+
+                                                                               4016-61TRG3A
+
+                                                                                                                                                            1500rev/min
+
+                                Technical Data Requirements for Electrounit Data Sheets
+
+4016-61TRG3A Diesel Engine Electrounit
+
+Basic Technical Data
+
+Designation                                                   Units                                        Value
+Number of cylinders                                                                                          16
+
+Cylinder arrangement                                          Vee                                          60°
+
+Cycle                                                                strokes              4
+Induction system                                                       type       turbocharged
+Combustion system                                                      type       direct injection
+Compression ratio
+Bore                                                                    mm              13:1
+Stroke                                                                  mm               160
+Cubic capacity                                                         litres            190
+Direction of rotation                                         viewed on flywheel       61.123
+Firing order (number 1 cyl. Furthest from flywheel)                               anti-clockwise
+
+Note: Cylinders designated 'A' are on the right hand side of the engine when viewed from the flywheel end
+1A,1B,3A,3B,7A,7B,5A,5B,8A,8B,6A,6B,2A,2B,4A,4B
+
+Total weight of Electrounit                                   kg                                           5570
+
+Engine - dry                                                  kg                                           5847
+Engine - wet
+
+Overall Dimensions of Electrounit                             mm                                           2128
+Height                                                        mm                                           3302
+Length                                                        mm                                           1723
+Width
+                                                              kgm2                                         11.15
+Moment of Inertia (mk2)                                       kgm2                                         9.57
+Flywheel
+Engine
+
+Cyclic irregularity for engine /flywheel maximum              1:260
+1500r/min
+
+Ratings
+
+Steady state stability at constant speed                      %                                            +/- 0.25
+
+Electrical ratings are based on average alternator efficiency and are for guidance only (0.8 power
+
+                                          factor being used)
+
+Operating point                                                      1500rev/min
+
+Engine speed                                                         See below
+Static injection timing
+Cooling water exit temperature                                oC                                           <98°C
+
+Fuel data
+To conform to BS2869 class A2
+
+Performance
+             All data based on operation to ISO 3046/1, BS5514 and DIN 6271 standard conditions
+
+Noise
+
+Estimated sound pressure levels without inlet or exhaust at 1 metre
+
+1500 rev/min                                                  dB(A)                                        112
+
+Note: Noise level represents highest recorded at 1500rev/min
+
+Test conditions                                               oC                                           25
+
+- air temperature                                             kPA                                          100
+- barometric pressure
+- relative humidity                                           %                                            30
+- air inlet restriction at maximum power (nominal)
+- Exhaust back pressure at maximum power (nominal)            kPa                                          2.5
+- fuel temperature (inlet pump)
+                                                              kPa                                          3
+
+                                                              oC                                           58 max.
+
+                                                              Provisional Tech Data 4016-61TRG3A 01-09-2009
+                                               Preliminary Data Only
+
+General installation - 4016-61TRG3A                              Type of operation and application
+
+                               Designation               Units   Base                  Prime                      Standby
+                                                                       50Hz @ 1500 rev/min
+Gross engine power                                        kWm
+Fan and battery charging alternator power                  kW    1600                                     1975    2183
+Net engine power                                          kWm
+Brake mean effective pressure - gross                      kPa                                       100
+Combustion air flow at ISO conditions                    m3/min
+Exhaust gas temperature (after turbo)-maximum               oC   1500                                     1875    2083
+Exhaust gas flow-maximum at atmos.pressure.              m3/min  2094                                     2585    2857
+Boost pressure ratio                                        :1   135                                      160     175
+Mechanical efficiency
+Overall thermal efficiency (net)                              %  460                                       475    560
+Friction and pumping power losses
+Mean piston speed                                             %                                      490
+Engine coolant flow - min
+                                                          kWm                                        4
+Typical GenSet electrical output (0.8pf)                   m/s
+                                                            l/s                                      94.0
+Assumed alternator efficiency                             kVA
+                                                          kWe     40                                        40     40
+                                                            %                                        160
+                                                                 1800                                9.5          2500
+                                                                 1440                                23           2000
+
+                                                                                                          2250
+                                                                                                          1800
+                                                                                                     96
+
+Notes: All quoted gross engine powers include an allowance of 1.5% for installation variances
+Not to be used for CHP design purposes (indicative figures only). Consult Perkins Engines Stafford Limited. Assumes complete combustion.
+Rating definitions
+
+Emissions capability
+No emission compliant version at Job 1
+
+Energy Balance
+
+Note: Not to be used for combined heat and power (CHP) purposes (indicative figures only) If necessary, consult Perkins Engines company Ltd
+
+Energy balance - 4016-61TRG3A                                                         1500 rev/min
+
+                               Designation               Units   Baseload Power                      Prime Power  Standby
+                                                                                                                   Power
+Energy in fuel                                            kWt    4030                                     4960      5450
+Energy in power output (gross)                           kWb     1600                                               2183
+Energy to cooling fan                                    kWm                                              1975
+Energy in power output (net)                             kWm     1500                                100            2083
+Energy to exhaust                                         kWt    1136                                               1535
+Energy to coolant and oil                                 kWt    614                                      1875       830
+Energy to radiation                                       kWt    117                                      1400       160
+Energy to charge cooler                                   kWt    555                                       757       750
+                                                                                                           135
+                                                                                                           684
+
+Cooling System
+Recommended coolant: 50% inhibited ethylene glycol or 50% inhibited propylene glycol and 50%
+clean fresh water. For CHP systems and where there is no likelihood of ambient temperature below 10
+oC, then clean soft water may be used, treated with 1% by volume
+
+Maximum pressure in crankcase water jacket               kPa     170
+Maximum top tank temperature (standby)
+Maximum static pressure on pump                          oC      98
+
+                                                         kPa     70
+
+Total jacket coolant capacity                            litres             95
+Electrounit (engine only)                                kPa                30
+Maximum permissible restriction to coolant pump flow      oC             71-85
+Thermostat operating range                                oC        Dependent on
+Ambient cooling clearance (standby power) based on air           radiator selection.
+                                                          oC
+                                             o                   8-12 depending on
+                                                                         rating
+temperature at fan of 6 C above the ambient
+
+Temperature rise across the engine (standby power) with
+Inhibited coolant @ 1500 rev/min
+
+                                                         Provisional Tech Data 4016-61TRG3A 01-09-2009
+                                                          Preliminary Data Only
+
+Water jacket cooling data                                 Units                        1500
+                                                                                        23
+Coolant flow                                               l/s                          98
+Coolant exit temperature (max.)                            oC                           70
+Coolant inlet temperature (min)                            oC                           80
+Coolant inlet temperature (max)                            oC
+                                                                                       1500
+Water Jacket Coolant pump                                 1.4 x e r/min                 12
+Speed                                                     Engine driven                 30
+Method of drive                                                                         60
+                                                                                        45
+Secondary water circuit                                   Units                         10
+
+Coolant flow                                               l/s
+Maximum permissible restriction to coolant pump flow      kPa
+Coolant exit temperature (max.)                            oC
+Coolant inlet temperature (min)                            oC
+Coolant inlet temperature (max)                            oC
+
+Water Jacket Coolant pump                                 1.4 x e r/min
+Speed                                                     Engine driven
+Method of drive
+
+Lubrication System
+Recommended SAE viscosity:
+Multigrade oil conforming to the following must be used API CG 15W/40
+Note: for additional notes on lubricating oil specifications, refer to the OMM manual
+
+Total system capacity
+
+Maximum sump capacity                                     Litres                       214
+
+Minimum sump capacity                                     Litres                       147
+
+Oil temperature at normal operating conditions            oC                           95
+
+Oil temperature (in rail) - Maximum continuous operation  oC                           105
+
+Lubricating Oil Pressure                                  kPa                          340
+Minimum
+Oil filter screen spacing                                 microns                      40
+Sump Drain plug tapping size
+Oil pump speed and drive method                                                        G1
+Shutdown switch - pressure setting (where fitted)
+                                                          1.4 x e r/min engine driven
+Oil consumption
+                              Prime power                 kPa                          193
+
+After running in (typically after 250 hours)                 Units                     1500 rev/min
+Oil flow rate from pump                                    g/kWhr                            0.52
+                                                          litres / sec                        6.7
+
+Fuel System
+Recommended fuel to conform to BS2869 1998 class A1, A2
+
+Fuel specification
+To Conform to BS2869 1998 Class A2
+
+Injection system                                              Direct
+Fuel injection pump                                       Unit injector
+Injector type                                             Unit injector
+
+Injector pressure                                         Mpa                          23.4
+Lift pump type
+Fuel delivery                                                      Tuthill TCH 5
+Heat retained in fuel to tank
+Fuel inlet temperature to be less than                    l/hr                         1380
+Maximum suction head at pump inlet
+Maximum static pressure head                              kW                           14
+Fuel filter spacing
+Governor type                                             oC                           58
+Governing
+Torque at the governor output shaft                       m                            2.5
+
+Tolerance on fuel consumption                             kPa                          See manual
+
+                                                          microns                      10
+
+                                                                         Electronic
+
+                                                             To ISO 8528-5 2004
+
+                                                          kgm                          1.631
+
+                                                             To ISO 8528-1 1993
+
+                                                          Provisional Tech Data 4016-61TRG3A 01-09-2009
+                                                     Preliminary Data Only
+
+Fuel consumption
+Note: All based on assumed density of 0.862
+
+    Fuel consumption calculated on net rated powers             1500 rpm
+
+Designation                                          g/kWh                    l/hr
+
+Standby                                              209                      528
+Prime power
+Base load power                                      205                      473
+At 75% of prime power
+At 50% of prime power                                200                      373
+At 25% of Prime power
+                                                     200                      346
+Induction system
+Maximum air intake restriction of engine:            204                      235
+Clean filter
+Dirty filter                                         220                      127
+Air filter type
+                                                     kPa                   1.24
+
+                                                     kPa                   3.71
+
+                                                                Donaldson
+
+Exhaust system                                       mm                       254
+
+Exhaust outlet size (internal)                       mm         10" table D
+Exhaust outlet flange size
+Back pressure for total system                       kPa                   3.91
+
+Electrical                                                  Insulated return
+
+Alternator type                                      volts                    24
+Alternator voltage
+Alternator output                                    amps                     40
+Starter type
+Starter motor voltage                                type                  Electric
+Starter motor power
+Number of teeth on flywheel                          volts                    24
+Number of teeth on starter pinion
+Minimum cranking speed (0 oC                         kW                    16.4
+Starter solenoid pull-in current @ -25 oC Max
+Starter solenoid hold-in current @ -25 oC Max                                 156
+Stop solenoid hold-in current
+Engine stop solenoid voltage                                                  12
+
+                                                     rev/min                  120
+
+                                                     amps                     30
+
+                                                     amps                     9
+
+                                                     amps                     1.1
+
+                                                     volts                    24
+
+Cold Start Recommendations                           SAE grade  API CG 15W/40
+Down to 0 oC                                             type        2 x 24V
+Oil
+Starter                                                 amps    4 x 12V x 286Ah
+                                                        amps           2000
+Battery                                                rev/min          957
+Max breakaway current                                                   120
+Cranking current
+Minimum mean cranking speed
+
+Notes:
+1) Battery capacity is defined by the 20 hour rate
+2) The oil specification should be for the minimum ambient temperature as the oil will not be warmed
+by the immersion heater
+3) Breakaway current is dependent on the battery capacity available. Cable should be capable of
+handling the transient current which may be up to double the steady cranking current.
+
+Mountings
+
+Maximum static bending moment at rear face of block  Nm                    1356
+
+Centre of gravity (Bare engine - Wet)                mm                       900
+
+Forward of rear face of cylinder block               mm                       50
+Above crankshaft centre line
+
+                                                     Provisional Tech Data 4016-61TRG3A 01-09-2009
+                                              Preliminary Data Only
+
+Typical load acceptance                                                                                               2nd load step after speed recovery
+        Initial load application - when engine reaches rated speed (15 seconds max after engine starts to crank)
+
+                                              load kWm/kWe Transient frequency                       Frequency      Prime  load     Transient Frequency
+                                                                            deviation %            recovery time  Power %
+Prime Power %                                                                                                              kWm/kWe frequency recovery time
+         52                                                                                           seconds                       deviation % seconds
+
+                                              975/936     ≤ -10                                            5      48       900/864  ≤ -10                 5
+
+The figure shown in the tables above were obtained under the following test conditions
+
+Engine block temperature (Cold)                oC                         45
+Ambient temperature                            oC                         25
+Governing mode                                         Isochronous
+Alternator inertia                            kgm
+Under frequency roll off (UFRO) point set to   Hz                         55
+UFRO rate set to                              V/Hz                       49.5
+LAM on /off                                                               16
+                                                                          On
+
+All tests were conducted using an engine installed and serviced to Perkins Engine Company limited
+recommendations
+
+                                              Position 7  Position 1                               Position 2
+                                               112 dBA     107 dBA                                  111 dBA
+
+                                              Position 6     Front                                 Position 3
+                                               111 dBA                                              111 dBA
+                                                            Engine
+                                              Position 5                                           Position 4
+                                               111 dBA       Rear                                   111 dBA
+
+                                              Provisional Tech Data 4016-61TRG3A 01-09-2009
+

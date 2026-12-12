@@ -1,0 +1,401 @@
+Technical Data                                                                                            1104D-44TG1
+
+1100D Series
+
+ElectropaK                                                                                        Performance
+
+Basic technical data                                                                              Note: All data based on operation to ISO 3046-1:2002 standard
+                                                                                                  reference conditions.
+Number of cylinders .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 4
+Cylinder arrangement ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... in-line          All ratings certified to within .. ... ... ... ... ... ... ... ... ... ... ... ... + 5%
+Cycle. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .4 stroke  Speed variation at constant load ... ... ... ... ... ... ... ... ... .. + 0,25%
+Induction system ... ... ... ... ... ... ... ... ... ... ... ... ... ... turbocharged             Cyclic irregularity for 1,2kgm² flyweel inertia @ 1800 rev/min ... ...
+Combustion system .. ... ... ... ... ... ... ... ... ... direct injection diesel                  0,0118 ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...
+Compression ratio. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 18,2:1
+Bore .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 105 mm    Test conditions
+Stroke ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 127 mm
+Cubic capacity .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 4,4 litres      -air temperature . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 25 °C
+Direction of rotation... ... anticlockwise when viewed from flywheel                              -barometric pressure .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... 100 kPa
+Firing order (number 1 cylinder furthest from flywheel) ... .. 1 3 4 2                            -relative humidity ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 31.5%
+Estimated total weight of Electropak (dry) ... ... ... ... ... ... ...474 kg                      -air inlet restriction at maximum power (nominal) .. ... ... ... ... 5 kPa
+                                                                                                  -exhaust back pressure at maximum power (nominal) .. ... . 15 kPa
+Overall dimensions - Electropak                                                                   -fuel temperature (inlet pump) ... ... ... ... ... ... ... ... ... ... ... ... 40 °C
+
+-height ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 967 mm    Sound level
+-length (air cleaner fitted) .. ... ... ... ... ... ... ... ... ... ... ... .. 1238 mm
+-width ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 637 mm     Sound power level (exhaust piped away, cooling pack and air
+                                                                                                  cleaner fitted) . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 106,5 dB(A)
+Moments of rotational inertia (mk²)                                                               Note: Note: Sound power level calculated from the mean of 4
+                                                                                                  microphones sited, in front, right, left and above the engine (1m
+Engine rotational components . ... ... ... ... ... ... ... ... ... 0.132 kgm²                     away)
+Flywheel ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 1.2 kgm²
+                                                                                                  If the engine is to operate in ambient conditions other than those of
+Centre of gravity (fan face to flywheel housing)                                                  the test conditions, suitable adjustments must be made for these
+                                                                                                  changes. For full details, contact Perkins Technical Service
+Forward of rear face of cylinder block... ... ... ... ... ... ... . 227,2 mm                      Department.
+Above crankshaft centre line ... ... ... ... ... ... ... ... ... ... 160,4 mm                     Emissions capability: Certified against the requirements of Tier 3
+Offset to RHS of crankshaft centre line ... ... ... ... ... ... ... . 8,1 mm                      legislation for non-road mobile machinery, powered by constant
+
+speed engines (EPA 40 CFR Part 89 Tier 3).                                                        Units   Prime                 Standby
+                                                                                                   kWb     58,0                    64,0
+General installation                                                                               kWm     57,0                    63,0
+                                                                                                    kPa    879                      971
+                                 Designation                                                       l/min
+ Gross engine power                                                                               m³/min    5,2  151
+ Electropak nett engine power                                                                     m³/min   12,8                     5,3
+ Brake mean effective pressure                                                                    kg/min    6,3                    13,7
+ Engine coolant flow (against 35 kPa restriction)                                                   °C     532                      6,5
+ Combustion air flow (at rated speed)                                                                       2,2                     571
+ Exhaust gas flow (Max.)                                                                             %      35                      2,3
+ Exhaust gas mass flow                                                                             kWe     51,3                      33
+ Exhaust gas temperature (turbocharger outlet)                                                     kVA     64,1                    56,7
+ Boost pressure ratio                                                                                                              70,9
+ Overall thermal efficiency (nett)                                                                   %    172,1
+                                                                                                           58,0  90
+ Typical genset electrical output (0.8pf 25 °C)                                                     kWt
+                                                                                                   kWb     57,0                    190,1
+ Assumed alternator efficiency                                                                     kWm     59,3                    64,0
+ Energy balance                                                                                     kWt    42,3  1,0
+ Energy in fuel                                                                                     kWt    12,5                    63,0
+ Energy in power output (gross)                                                                     kWt                            66,9
+ Energy to cooling fan                                                                              kWt                            46,1
+ Energy in power output (net)                                                                                                      13,1
+ Energy to exhaust
+ Energy to coolant and lubricating oil
+ Energy to radiation
+                                                                                                                           X                                                                              1104D-44TG1 - Left side view GAA0760
+
+                                                                       832,4  1238,4 OVERALL DIMENSION                                        351,1
+
+                                                                                               462,5                             INLET CONNECTION TO SUIT   8 BORE
+                                                                                                 423,3                           RUBBER HOSE
+
+                                                                                                                                 RETURN TO TANK CONNECTION TO SUIT
+                                                                                                                                   8 OR 10 BORE RUBBER HOSE
+
+                                                                                                                                                     264,2
+
+                                                                              CUSTOMER CONNECTION         186,3
+                                                                              DEUTSCH CONNECTOR
+
+OPTIONS SHOWN
+
+ACHN0145
+
+A8053/A8054
+
+C0001
+
+D0004
+
+E0111                                                                                                                                                               492,8
+                                                                                                                                                                          509,1 DEUTSCH DT 02P CONNECTOR
+F0022
+                                                                                                                                                                                 524,4
+G0101             517,5
+                        202
+H1220
+
+HD004
+
+J0051
+
+JD001
+
+K0001                                                                                                                                                88,9
+
+L0056
+
+M2416
+
+N0101                                                                                                                                                76,2
+
+Q1100          Y                                                                                                                                                                                Y
+
+S0114                                                                                                                                                4-M12 X 1,75
+                                                                                                                                                     BOTH SIDES
+
+SD003                                                                                                                                                       136,9
+                                                                                                                                                                  226,4
+T0000             221,1                                                                                                                                                  234,3
+
+V3201
+
+VD001
+
+W0008
+
+X0001
+
+ZC002
+
+ZJ006                        DEUTSCH CONNECTOR                                94                                 140,2        55,6 47,6
+                             FOR LUBRICATING OIL                                                                                       156,4
+ZL002                        PRESSURE SWITCH                                  16 ACROSS                                                                                         558,5
+                                                                              FLATS
+ZM803                                             M10 X 1
+                                                  PLUGGED
+
+                                                  OIL PRESSURE SWITCH
+                                                  TAPPING M12 X 1,5
+
+                                                                                                                  175,1
+                                                                                                          BREATHER OUTLET
+
+                                                                                                          216,7
+
+                                                                                                   365,4                      X
+
+                                                                       1000                                                      1500
+1104D-44TG1 - Front view GAA0760
+
+                                         Z
+
+                                  637 OVERALL DIMENSION
+
+   291,5                                                 298,7
+
+                                            141,2
+
+                                                                 705,9
+
+Y                                                                       Y
+
+                                  131,5     131,5
+
+   240,4                                                    243
+                                                         262,5
+    265,6
+
+                              Z
+
+                    1000
+                                                             X                                       887,3                                                                                    1104D-44TG1 - Right side view GAA0760
+
+                                       219                                                 545,9
+                                          171                          456,6 ALTERNATOR
+
+                                                                                                                    TEMPERATURE SWITCH
+
+   627,1                                                                                                                                      432,5
+            540,5                                                                                                                                                 966,6 OVERALL DIMENSION
+                         403,5
+
+                                88,9
+
+                                76,2
+
+Y                                                                                                                                                                                          Y
+
+                                221,1                                                                                                         12
+                                                                                                                                                                       232,3
+                                                                                   EARTH TERMINAL                                                                                260,3
+                                                                                   M8 X 1,25
+                                                                                                            2 x 21
+                                                                                   BATTERY TERMINAL
+                                                                                   M8 X 1,25
+
+                                                                                   16 ACROSS
+                                                                                   FLATS
+
+                                       47,6 55,6
+
+                                                                216,7
+
+                                                                       416
+
+                                                                            455,6
+
+                                                                            519
+
+                                       X 889
+
+                                                                                   1000                                                 1500
+1104D-44TG1 - Rear view GAA0760                                                                     Z
+
+                                                                                             266,8          87,3
+
+   224,2
+
+Y                                                                                                                                                     Y
+
+   212,7 MAX
+
+   8-M8 X 1,25 X 14,3                                                                               218,1 STARTER MOTOR           8-3/8-24UNF X 25.4
+   EQUISPACED ON                                                                                                   238,1          EQUISPACED ON
+   203,2 P.C.D.                                                                                                                   333,38 P.C.D.
+
+      8-3/8-24UNF X 25,4                                                                                                  12-M10 X 1,5 X 20
+      EQUISPACED ON                                                                                                       DRILL PATTERN,
+      295,28 P.C.D.                                                                                                       FLANGE AND SPIGOT
+                                                                                                                          TO NO.3 S.A.E.
+
+                                201,9
+                          238,1
+
+                                                 Z
+                                                  X                                          1104D-44TG1 - Plan view GAA0760
+
+                 393,6
+
+                     346,5 EXHAUST OUTLET
+                 64,4
+
+                                           138,1
+
+                                                                          46
+                                                                                     271
+
+W                                                                                         W
+
+   255,5                                                                  223,4
+
+          588,2                                                DEUTSCH
+                                                               DT O2P
+                                                               CONNECTOR
+
+                                                  X
+Cooling system                                                                                    Cold start recommendation
+
+Cooling pack                                                                                                             Oil    Minimum Battery CCA
+                                                                                                                     viscosity  (cold cranking amps)
+-overall weight (wet) . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 71 kg
+-overall face area . ... ... ... ... ... ... ... ... ... ... ... ... ... . 275834 mm²             Starter  At Temp.     limit   With glow    Without
+-width ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 550 mm     model        °C                  plugs   glow plugs
+-height .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 762 mm                                      (SAE)
+
+Radiator                                                                                          AZE (1)  -5        15W40      750        750
+
+Face area . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 275834 mm²          AZE (1)  -10       15W40      850        950
+Number of rows and materials . ... ... ... ... ... ... 2 rows, aluminium
+Matrix density and material .. ... ... ... 12,7 fins per inch, aluminium                          AZF (2)  -15       15W40      1125       (3)
+Width of matrix . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 526,2 mm
+Height of matrix ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 524,2 mm             AZF (2)  -20       10W40      1125       (3)
+Pressure cap setting (min) ... ... ... ... ... ... ... ... ... ... ... ... 100 kPa
+                                                                                                  AZF (2)  -25       5W30       1500       (3)
+
+Fan                                                                                                     1. AZE starter - Battery must not exceed 950 CCA.
+                                                                                                        2. AZF starter - Battery must not exceed 2400 CCA.
+Diameter ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 457,2 mm             3. Glow plugs must be used.
+Drive ratio.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1.25:1  The table above shows the recommended battery sizes against
+Number of blades.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 7       starter model, temperature and oil viscosity and is based on the
+Material . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .composite     test results from starting a ‘bare’ engine with batteries at a 75%
+Type .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . pusher  state of charge and with a cable resistance of 0,0017 Ohms.
+Cooling fan air flow @ 1800 rev/min . ... ... ... ... ... ... .. 98,2 m³/min
+
+Coolant                                                                                           Induction system
+
+Total system capacity ... ... ... ... ... ... ... ... ... ... ... ... ... . 16,5 litres           Maximum air intake restriction
+Engine capacity ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 7,0 litres
+Maximum top tank temperature ... ... ... ... ... ... ... ... ... ... .. 112 °C                    -clean filter.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...5 kPa
+Temperature rise across engine ... ... ... ... ... ... ... ... ... 6,6 - 7,0°C                    -dirty filter ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...8 kPa
+Max. permissible external system resistance ... ... ... ... ... .. 35 kPa                         -air filter type... ... ... ... ... ... ... ... ... ... ... ... ... ... ... paper element
+Thermostat operation range.. ... ... ... ... ... ... ... ... ... ... 85 to 95 °C
+Coolant pump drive type ... ... ... ... ... ... ... ... ... ... ... . Gear driven                 Exhaust system
+Recommended coolant: 50% anti freeze / 50% water. For complete
+details of recommended coolant specifications, refer to the                                       Maximum back pressure
+Operation and Maintenance Manual for this engine model
+                                                                                                  -1800 rev/min ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..15.0 kPa
+Duct allowance                                                                                    Exhaust outlet, internal diameter ... ... ... ... ... ... ... ... ... ... 64 mm
+
+Maximum additional retsriction (duct allowance) to cooling                                        Fuel system
+               airflow and resultant minimum airflow
+                                                                                                  Type of injection . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... direct
+Ambient clearance  Duct allowance  m³/min                                                         Fuel injection pump ... ... ... ... ... ... ... ... ... ... ... ... ..Delphi DP310
+     50% Glycol             Pa                                                                    Fuel atomiser.. ... ... ... ... ... ... ... ... ... ... . unit injector / multi-hole
+                                                                                                  Nozzle opening pressure ... ... ... ... ... ... ... ... ... ... ... ... 18,5 MPa
+46°C               200             60                                                             Fuel filter particle size (maximum).. ... ... ... ... ... ... ... ... 2 microns
+
+tba                tba             tba                                                            Fuel lift pump
+
+Electrical system                                                                                 -max flow through customer filter ... ... ... ... ... ... ... ... 2,2 litres/min
+                                                                                                  -max fuel supply restriction at lift pump .. ... ... ... ... ... ... ... .40 kPa
+-type .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 12 Volt negative earth        -max fuel return restriction @ low idle ... ... ... ... ... ... ... ... .50 kPa
+Alternator type... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .Denso A115i           -max fuel return flow ... ... ... ... ... ... ... ... ... ... ... ... ... ... 0,8 m³/min
+-alternator voltage . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...12V      Maximum suction head .. ... ... ... ... ... ... ... ... ... ... 17 kPa (1.7 m)
+-alternator output... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..65 - 175A         Maximum static pressure head .. ... ... ... ... ... ... ... 10 kPa (1.0 m)
+Starter motor type . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . Iskra
+-starter motor voltage ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...12V         Governor type
+-starter motor power AZE.. ... ... ... ... ... ... ... ... ... ... ... ... .. 3,2 kW
+-starter motor power AZF .. ... ... ... ... ... ... ... ... ... ... ... ... .. 4,0 kW             LCS electronic - speed control conforms to ... ... ... ..ISO 8528, G3
+Number of teeth on flywheel . ... ... ... ... ... ... ... ... ... ... ... ... ... 126             Mechanical - speed control conforms to. ... ... ... ... ..ISO 8528, G2
+Number of teeth on starter pinion.. ... ... ... ... ... ... ... ... ... ... ... . 10
+Minimum cranking speed .. ... ... ... ... ... ... ... ... ... ... .. 100 rev/min
+Starter solenoid maximum
+-pull-in current @ 0°C ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...62A
+-hold-in current @ 0°C .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...14A
+
+Cold start recommendations
+
+Minimum required cranking speed over TDC ... ... ... .. 100 rev/min
+1100D Series                                                                                                              1104D-44TG1
+
+Fuel specification                                                                         Recommended SAE viscosity
+
+Perkins recommend the use of the following fuel specifications:                                                                      Viscostiy grade
+z DIN E 590 DERV Grade A, B, C, E, F, Class 0, 1, 2, 3 & 4
+z BS2869 Class A2 Off-highway Gas Oil Red Diesel                                                                               15W-40
+z ASTM D975, Class 1D and Class 2D                                                                                             10W-40
+z JIS K2204 Grades 1, 2 & 3 & Special Grade 3                                                                                  10W-30
+
+Note: For further information on fuel specifications and restrictions,                                                           5W-40
+refer to P.5 of the OMM Fuels section for this engine model                                                                      5W-30
+                                                                                                                                 0W-40
+Fuel consumption                   rev/min                            rev/min                                                    0W-30
+                                   g/kWhr                                l/hr                                                    0W-20
+                  Load                                                  18,7
+                                                                        16,6                 -50 -40 -30 -20 -10 0 10 20 30 40 50 60
+Standby                            243                                  12,8                                                Ambient Temperature Deg C
+                                                                         9,0
+Prime power                        240                                   5,2
+
+75% of Prime power                 248
+
+50% of Prime power                 260                                                     Load acceptance
+
+25% of Prime power                 300                                                     The below complies with the requirements of classification 3 and 4
+                                                                                           of ISO 8528-12 and G2 operating limits stated in ISO 8528-5
+Note: Based on gross rated power.
+
+Mountings                                                                                  Initial load application: When engine reaches rated speed
+                                                                                               (15 seconds maximum after engine starts to crank)
+Flywheel housing ... ... ... ... ... ... ... ... ... ... ... ... ... SAE3 156,4mm
+Maximum static bending moment at rear face of block.. ..1130 Nm                            Descriptor          Units      60 Hz
+
+                                                                                           % of prime power    %          80
+
+Lubrication system                                                                         Load (nett)         kWm (kWe)  45,6 (41,0)
+
+Maximum total system oil capacity ... ... ... ... ... ... ... ... ...8,4 litres            Transient frequency % 3,8
+Minimum oil capacity in sump ... ... ... ... ... ... ... ... ... ... ...5,6 litres         deviation
+Maximum oil capacity in sump ... ... ... ... ... ... ... ... ... ... ...6,9 litres
+Maximum engine operating angles -                                                          Frequency recovery  Seconds    0,6
+front up, front down, right side, left side . ... ... ... ... ... ... ... ... . 24 °
+                                                                                           The above figures were obtained under the following test
+Lubricating oil                                                                            conditions:
+                                                                                           -minimum engine block temperature ... ... ... ... ... ... ... ... ... . 45 °C
+-relief valve opens.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 450 kPa  -ambient temperature .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 15 °C
+-at maximum no-load speed .. ... ... ... ... ... ... ... ... ..280 - 340 kPa               -governing mode . ... ... ... ... ... ... ... ... ... ... ... ... ... ... isochronous
+Oil temperature                                                                            -alternator inertia . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 8kgm²
+-continuous operation ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 125 °C     -under frequency roll off (UFRO) point set to .. ... 1 Hz below rated
+-oil consumption at full load as a % of fuel consumption ... .. 0.15%                      -UFRO rate set to ... ... ... ... ... ... ... ... 2% voltage / 1% frequency
+                                                                                           LAM on/off ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... off
+                                                                                           All tests were conducted using an engine which was installed and
+                                                                                           serviced to Perkins Engines Company Limited recommendations.
+                                                                                           Note: The general arrangement drawings shown in this data sheet
+                                                                                           are for guidance only. For installation purposes, latest versions
+                                                                                           should be requested from the Applications Dept., Perkins Engines
+                                                                                           Stafford, ST16 3UB United Kingdom.
+
+                                                                      Distributed by                                                                                                           Publication No. TPD1653E1. March 2008 Perkins Engines Company Limited
+
+Perkins Engines Company Limited
+Peterborough PE1 5NA United Kingdom
+Telephone +44 (0) 1733 583000
+Fax +44 (0) 1733 582240
+
+www.perkins.com
+
+All information in the document is substantially correct at the time
+of printing but may be subsequently altered by the company.
+

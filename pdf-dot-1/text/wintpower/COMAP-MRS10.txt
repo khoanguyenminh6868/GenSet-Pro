@@ -1,0 +1,111 @@
+InteliLite®
+MRS 10/MRS 15
+Manual and Remote Controller
+Description
+InteliLite® MRS 10 and InteliLite®
+MRS 15 are new integrated
+controllers for engine control in manual
+and remote start applications, featuring
+full gen-set monitoring and protection.
+InteliLite® controllers are equipped with
+a powerful graphic display. Icons,
+symbols and bar graphs for intuitive
+operation together with high functionality
+set new standards in gen-set control.
+Special low temperature (IL-MRS 10-LT
+or IL-MRS 15-LT) version is also
+available, allowing the display to work
+up to -300C.
+| Features | Benefits
+| n Support of engines equipped | n | 3 phase Generator protections
+n Less wiring and components
+| with Electronic Control Unit - J1939 | - Over-/under voltage
+n Integrated solution
+| interface (IL-MRS 15 only) | - Over-/under frequency
+n Less engineering and programming
+| n Automatic or manual start/stop | - Current/voltage asymmetry
+| of the gen-set | - Overcurrent/overload
+n Perfect price/performance ratio
+| n Push buttons for simple control, | n
+Analog oil pressure, water
+| lamp test | temperature, fuel level, battery
+| n Graphic back-lit LCD display | voltage, engine speed (pick-up)
+| 128x64 pixels | n
+Configurable programmable inputs
+| n 2 LED indicators | and outputs
+| n | Warm-up and cooling functions
+n Parameters adjustable via keyboard
+| or PC | RS232 interface (AT-LINK CONV
+| n Generator measurements (50/60 Hz): | cable is necessary for IL-MRS 10)
+| U1-U3, I1-I3, Hz, kW, kVAr, kWh | n
+Modem communication support
+| n Selectable protections alarm/ | (IL-MRS 15 only)
+| shutdown | n | Dimensions 180x120 mm (front panel)
+| n | Sealed to IP65
+| Manual | and Remote Controller
++ 24V
+POWER SUPPLY
+8 to 36 VDC
+| EMERGENCY STOP | ALARM
+| OUTPUTS | PC
+| MODEM | I-RD
+| 5 | BINARY | 2 | RS-232C
+| + | INTERFACE (IL-MRS | 15
+ONLY)
+| 6 | BINARY INPUTS | 4 BINARY OUTPUTS
+(OPEN COLLECTOR)
+IL-MRS 10/15
+| ENGINE | GENERATOR | CAN - J1939
+| RELAY | ANALOG
+| MEASUREMENT | I/O EXTENSION
+IG-IOM/IGS-PTM
+| D+ | OUTPUTS
+| INPUTS | CURRENT
+| VOLTAGE | (IL-MRS 15 ONLY)
+| AUX. ALTERNATOR | FUEL SOLENOID | IGL-RA15
+| PREEXCITATION | STARTER
+| OIL PRESSURE | WATER TEMP
+| FUEL LEVEL | RPM | 3ph | 3ph
+ENGINE
+CONTROL
+UNIT
+MAINS
+| DIESEL/GAS ENGINE | GENERATOR
+LOAD
+J1939
+The Chart of Functions of InteliLite® Controllers
+| FUNCTIONS/CONTROLLERS | IL-MRS | 10 | IL-MRS 15 | IL-MRS 11 | IL-MRS 16 | IL-AMF 20 | IL-AMF 25
+| Binary inputs/outputs | 6 / 6 | 6 / 6 | 6 / 6 | 6 / 6 | 7 / 7 | 7 / 7
+| Analog inputs | 3 | 3 | 3 | 3 | 3 | 3
+| Pick-up | • | • | • | • | • | •
+| AMF function | - | - | - | -
+| • | •
+| Input configuration | • | • | • | • | • | •
+| Output configuration | • | • | • | • | • | •
+| Voltage measurement Gen./Mains | 3ph /
+| - | 3ph / - | 3ph /
+| - | 3ph / - | 3ph / | 3ph | 3ph / 3ph
+| Current measurement | 3ph | 3ph, IDMT
+| overcurrent | 3ph | 3ph, IDMT
+| overcurrent | 3ph | 3ph, IDMT overcurrent
+| kW/kWh measurement | • / -
+| • / • | • / -
+| • / • | • / -
+• / •
+| GCB/MCB control with feedback | - / - | - / - | •1)/ - | •1) / -
+| • / • | • / •
+| Extension units | - | IGL-RA15, IG-IOM,
+| - | IGL-RA15, IG-IOM,
+| - | IGL-RA15, IG-IOM,
+| (periph.) | IGS-PTM | IGS-PTM | IGS-PTM
+| Communication interfaces | RS2322) | RS232, CAN3) | RS2322) | RS232, CAN3) | RS2322) | RS232, CAN3)
+| Modem support | -
+| • | -
+| • | -
+•
+| Battery charging alternator circuit | • | • | • | • | • | •
+| Key: • included; - excluded | Legend:
+| IG-IOM/IGS-PTM: I/O extension | modules
+| 1) GCB control, but without feedback | IGL-RA15: Remote annunciator
+| 2) AT-LINK CONV cable necessary | I-RD: Remote display
+3) CAN for periph.

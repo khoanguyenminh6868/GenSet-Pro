@@ -1,0 +1,848 @@
+Data sheet  Document no.: 4921240609A
+
+PRELIM
+      INARY
+Single Genset Controller
+
+SGC 420/421
+
+DEIF A/S · Frisenborgvej 33 · DK-7800 Skive · Tel.: +45 9614 9614 · Fax: +45 9614 9615 · info@deif.com · www.deif.com
+1. Product description
+
+    1.1 Controller description............................................................................................................................................................................................................. 3
+    1.2 Product overview....................................................................................................................................................................................................................... 3
+    1.3 Overview of controller buttons...........................................................................................................................................................................................4
+
+2. Safety instructions
+
+    2.1 General safety instructions.................................................................................................................................................................................................. 5
+    2.2 Electrical safety...........................................................................................................................................................................................................................5
+    2.3 In operation safety.....................................................................................................................................................................................................................5
+
+3. Alarms
+
+    3.1 Alarms.............................................................................................................................................................................................................................................. 6
+
+4. Technical specifications
+
+    4.1 Electrical specifications...................................................................................................................................................................................................... 10
+        4.1.1 Power supply.....................................................................................................................................................................................................................10
+        4.1.2 Genset voltage and frequency measurements................................................................................................................................................... 10
+        4.1.3 Genset current measurements...................................................................................................................................................................................11
+        4.1.4 Earth leak measurements............................................................................................................................................................................................ 11
+        4.1.5 Mains voltage and frequency measurement........................................................................................................................................................ 11
+        4.1.6 Digital inputs...................................................................................................................................................................................................................... 12
+        4.1.7 Analogue resistive sensor inputs.............................................................................................................................................................................. 12
+        4.1.8 Analogue voltage/current input (only SGC 421).................................................................................................................................................13
+        4.1.9 Site battery inputs............................................................................................................................................................................................................13
+        4.1.10 Magnetic pick-up (MPU) input................................................................................................................................................................................. 13
+        4.1.11 D+ CHG ALT................................................................................................................................................................................................................... 13
+        4.1.12 Sensor common point................................................................................................................................................................................................. 14
+        4.1.13 Communication ports.................................................................................................................................................................................................. 14
+        4.1.14 Digital outputs.................................................................................................................................................................................................................14
+        4.1.15 Actuator outputs (only SGC 421)........................................................................................................................................................................... 15
+
+    4.2 Environmental specifications...........................................................................................................................................................................................15
+    4.3 Terminal details........................................................................................................................................................................................................................ 16
+    4.4 Approvals.....................................................................................................................................................................................................................................18
+    4.5 Dimensions.................................................................................................................................................................................................................................18
+
+5. Legal information
+
+    5.1 Legal information.................................................................................................................................................................................................................... 19
+PRELIM
+      INARY
+4921240609A UK  Page 2 of 19
+1. Product description
+
+1.1 Controller description
+
+SGC 420/421 are modern and feature rich genset controllers with user friendly HMI and full graphics LCD. The controllers come with
+a highly versatile software. Extensive inputs and outputs support a wide variety of industry standard features in diesel/gasoline
+genset applications.
+
+SGC 420/421 offer Site battery monitoring which significantly reduces fuel consumption. The controllers support Shelter temperature
+monitoring, Auto (AMF, Remote start /stop, Cyclic and Exercise mode), Manual and Test modes.
+
+SGC 421 includes electronic governing for engines with mechanical fuel systems. With a rotary actuator as add-on for air/fuel
+charge control, SGC 421 can perform electronic governing of the engine within ISO 8528 class G3 limits.
+
+The DEIF Smart Connect software offers flexibility to configure each individual input and output for a specific function or application.
+All parameters can also be configured on the controller.
+
+The powerful micro controller in SGC 420/421 supports a range of complex features, for example:
+• LCD display
+• True RMS voltage and current monitoring
+• RS-485 base communication
+• Monitoring of engine and alternator parameters
+• Fully configurable inputs and outputs for a wide range of functions
+PRELIM
+      INARY1.2 Product overview                                                Specifications
+                                                                                        9
+ Features                                                                               5
+ Digital switch input                                                                   2
+ Analogue resistive inputs
+ Analogue current/voltage inputs                                                      Yes
+ Differential input (±60 V DC) for Site battery voltage                               Yes
+ Mains voltage input (AMF)                                                            Yes
+ DG alternator voltage input, D+ charging alternator I/O
+ Digital outputs                                                                        7
+ Event logs                                                                           Yes
+ USB port for PC based configuration                                                  Yes
+ RS-485 for Modbus communication                                                      Yes
+ Operating battery supply voltage (with -32 V reverse protection)               8 to 28 V DC
+ Operating temperature range (°C)                                                 -20 to 65
+ Protection class with gasket (included)                                             IP65
+ Warning auto clear enable/disable                                                    Yes
+ Fuel reference selection input                                                       Yes
+ Analogue 0-5 V input for Speed bias input for E-gov from Load sharing module        Yes*
+ E-gov actuator output                                                               Yes*
+
+*Note: Only SGC 421.
+
+4921240609A UK                                                                 Page 3 of 19
+1.3 Overview of controller buttons                                                                                                                1. Display
+                                                                                                                                                  2. Mains contactor latching button
+                                                                                                                                  Shutdown Alarm  3. Stop/Config button
+                                                                                                                                  Warning Alarm   4. Start button
+                                                                                                                                  Notification    5. Menu navigation up button
+                                                                                                                                                  6. Menu navigation down button
+                                                                                                                                                  7. Genset contactor latching button
+                                                                                                                                                  8. Acknowledge button
+                                                                                                                                                  9. Mode selection button
+PRELIM
+      INARY
+4921240609A UK                                                                                                                                                                         Page 4 of 19
+PRELIM      2. Safety instructions
+      INARY
+           2.1 General safety instructions
+
+           This document includes important instructions that should be followed during installation and maintenance of the controller.
+
+           Installation and maintenance must only be carried out by authorised personnel, and always in accordance with all applicable state
+           and local electrical codes. Efficient and safe operation of the controller can be acquired only if the equipment is correctly operated,
+           configured and maintained.
+
+           The following notations found in this document can indicate potentially hazardous conditions to the operator, service personnel or
+           the equipment.
+
+           NOTE Highlights an essential element of a procedure to ensure correctness.
+
+                       CAUTION
+                       Indicates a procedure or practice, which could result in damage or destruction of equipment, if not strictly observed.
+
+                       WARNING
+                       Indicates a procedure or practice, which could result in injuring personnel or loss of life, if not followed correctly.
+
+           2.2 Electrical safety
+
+           • Electric shock can cause severe personal injury or death.
+           • Ensure that the genset is grounded before performing any installation or service.
+           • Generators produce high electrical voltages, and direct contact with it can cause fatal electrical shock. Prevent contact with
+
+               terminals, bare wires, connections, etc., while the generator and related equipment are running. Do not tamper with interlocks.
+           • To handle the maximum electrical current, the wires used for electrical connections and wirings must be of appropriate size.
+
+           2.3 In operation safety
+
+           • Before installing the controller, ensure that all power voltage supplies are positively turned off at the source. Disconnect the
+               generator’s battery cables and remove the panel fuse to prevent accidental start up. Disconnect the cable from the battery post,
+               indicated by a NEGATIVE, NEG, or (–) first. Reconnect the negative cable last. Failure to do so will result in hazardous and
+               possibly fatal electrical shock.
+
+           • Remove the electric power supply before removing the controller or touching other electrical parts.
+           • Use extreme caution when working on electrical components. High voltage can cause injury or death.
+           • With floors of metal or concrete, use rubber insulation mats placed on dry wood platforms when working near the generator or
+
+               other electrical equipment.
+           • Do not wear damp clothing (particularly wet shoes) or allow skin surface to be damp when handling electrical equipment.
+           • Do not operate any electrical device or wires while standing in water, while barefoot, or while hands or feet are wet. It may result
+
+               in severe electrical shock.
+           • Do not wear jewellery. Jewellery can cause a short circuit within electrical contacts and cause shock or burning.
+
+           In case of an accident caused by electric shock, immediately shut down the electrical power source. If this is not possible, try to
+           release the victim from the live conductor. Avoid direct contact with the victim. Use a non-conducting object (for example a rope or a
+           wooden stick) to release the victim from the live conductor. If the victim is unconscious, apply first aid and get immediate medical
+           help.
+
+           4921240609A UK  Page 5 of 19
+   3. Alarms
+
+3.1 Alarms
+
+When a Shutdown alarm occurs the controller commands the genset to stop. The controller does not send the start command if the
+Shutdown alarm is not acknowledged.
+PRELIM
+      INARYWhen an Electrical trip alarm occurs, the controller opens the genset contactor and then commands the genset to stop. The
+controller does not send the start command if the Electrical trip alarm is not acknowledged.
+
+If the Warning alarm occurs while the genset runs, the controller does not send the stop command. But if the Warning alarm is not
+acknowledged when the genset is stopped, the genset cannot be started.
+
+If Auto warning clear is enabled, the Warning alarms are automatically cleared when the conditions that triggered the alarm are
+cleared.
+
+Alarm types
+
+No.  Alarm actions                      Description
+
+1    Shutdown                           Load is taken off from the genset and the genset is immediately stopped by skipping the
+                                        Engine cooling time.
+2    Electrical trip
+                                        Load is taken off from the genset, the Engine cooling timer begins, after which the genset
+3    Warning                            is stopped.
+
+4    Notification                       Warning alarms draw the operator's attention to an undesirable condition without affecting
+                                        the genset's operation.
+                                        The genset cannot be started without acknowledging the Warning alarms
+
+                                        The controller shows the message on the display. The genset start/stop operation is not
+                                        affected.
+
+Alarms and their causes
+
+No.  Alarms                             Causes/Indication                                          Actions
+                                        Indicates that the oil pressure measured is below the
+     Low Oil Pressure (Sensor)          preset threshold.                                          None
+                                                                                                   Shutdown
+1                                       Indicates that the oil pressure measured is low through    Warning
+             Low Oil Pressure (Switch)  switch.
+                                                                                                   None
+2 LOP Res Sensor - Ckt Open             The oil pressure sensor is detected as not being present.  Shutdown
+                                                                                                   Warning
+             High Eng Temp (sensor)     Indicates that the engine temperature is above the preset  Electrical Trip
+3                                       threshold. This condition is detected only when engine is  Notification
+                                        on.
+             High Eng Temp (Switch)                                                                None
+                                        Indicates that the engine temperature measured is high     Shutdown
+                                        through switch.                                            Warning
+                                                                                                   Electrical Trip
+                                                                                                   Notification
+
+                                                                                                   None
+                                                                                                   Shutdown
+                                                                                                   Warning
+
+                                                                                                   None
+                                                                                                   Shutdown
+                                                                                                   Warning
+                                                                                                   Electrical Trip
+                                                                                                   Notification
+
+4921240609A UK                                                                                                      Page 6 of 19
+No.  Alarms                   Causes/Indication                                               Actions
+
+4    Eng Temp - Ckt Opn       The temperature sensor is detected as not being present.        None
+                                                                                              Shutdown
+                                                                                              Warning
+                                                                                              Electrical Trip
+                                                                                              Notification
+PRELIM
+      INARYLow Fuel level (Sensor)Indicates that the amount of fuel level is below the preset None
+                              threshold. This condition is detected only when engine is       Shutdown
+                              on.                                                             Warning
+
+                                                                                              None
+
+     Low Fuel level (Switch)  Indicates that the amount of fuel level measured is low         Shutdown
+                                                                                              Warning
+5 through switch.
+                                                                                              Electrical Trip
+
+                                                                                              Notification
+
+     Fuel level - Ckt Open    Fuel level sensor is detected as not being present              None
+                                                                                              Shutdown
+                                                                                              Warning
+                                                                                              Electrical Trip
+                                                                                              Notification
+
+6    Fuel Theft               The fuel consumption has exceeded the preset threshold. Warning
+
+                                                                                              None
+
+7 Low Water Level Switch Indicates that radiator water level is below the preset Shutdown Warning
+                              threshold.
+                                                                                              Electrical Trip
+
+                                                                                              Notification
+
+8 Shelter Temp - Ckt Open Shelter Temperature sensor is detected as not being present. Notification
+
+9    Aux S2 - Ckt Open        Auxiliary sensor S2 is detected as not being present.           None
+                                                                                              Shutdown
+                                                                                              Warning
+                                                                                              Electrical Trip
+                                                                                              Notification
+
+                                                                                              None
+
+Auxiliary Input (for example, 10 Aux_A - P)/user defined Configured auxiliary input has triggered longer than the Shutdown Warning
+                              preset duration.
+     name                                                                                     Electrical Trip
+
+                                                                                              Notification
+
+11   Emergency Stop           When emergency stop switch is pressed and immediate             Shutdown
+                              shutdown is required.
+
+12   Fail To Stop             It is detected that genset is still running after sending stop  Shutdown
+                              command.
+
+13   Fail To Start            Indicates that genset has not started after the preset          Shutdown
+                              number of start attempts.
+
+14 L1 Phase Over Voltage Indicates that genset (L1) phase voltage has exceeded the Shutdown preset over-voltage threshold. Warning
+
+15 L2 Phase Over Voltage Indicates that genset (L2) phase voltage has exceeded the Shutdown preset over-voltage threshold. Warning
+
+16 L3 Phase Over Voltage Indicates that genset (L3) phase voltage has exceeded the Shutdown preset over-voltage threshold. Warning
+
+17 L1 Phase Under Voltage Indicates that genset (L1) phase voltage has fallen below Shutdown the preset under-voltage threshold. Warning
+
+4921240609A UK                                                                                                                            Page 7 of 19
+No.  Alarms                 Causes/Indication                                           Actions
+
+18 L2 Phase Under Voltage Indicates that genset (L2) phase voltage has fallen below Shutdown the preset under-voltage threshold. Warning
+
+PRELIM19 L3 Phase Under Voltage Indicates that genset (L3) phase voltage has fallen below Shutdown the preset under-voltage threshold. Warning
+      INARY
+20   DG Phase Reversed      Alternator phase sequence (L1-L2-L3) is not correct.        None
+                                                                                        Shutdown
+                                                                                        Warning
+                                                                                        Electrical Trip
+                                                                                        Notification
+
+21   Mains Phase Reversed   Mains is in unhealthy condition.                            None
+                                                                                        Notification
+
+22   Over Frequency         Indicates that genset output frequency has exceeded the     Shutdown
+                            preset threshold.                                           Warning
+
+23   Under Frequency        Indicates that genset output frequency has fallen below the Shutdown
+
+                            preset threshold.                                           Warning
+
+24   Over Current           Indicates that genset current has exceeded the preset       None
+                            shutdown threshold.                                         Shutdown
+                                                                                        Warning
+                                                                                        Electrical Trip
+                                                                                        Notification
+
+25   Over Load              Indicates that the measured kW load rating has exceeded     None
+                            the preset threshold.                                       Shutdown
+                                                                                        Warning
+                                                                                        Electrical Trip
+                                                                                        Notification
+
+26   Unbalanced Load        Load on any phase is greater or less than other phases by   None
+                            a threshold value.                                          Shutdown
+                                                                                        Warning
+                                                                                        Electrical Trip
+                                                                                        Notification
+
+27   Over Speed             Indicates that genset speed has exceeded the preset         Shutdown
+                            overspeed threshold. Genset will shut down after
+                            Overspeed delay.
+
+28   Gross Over Speed       Indicates that genset speed has exceeded the preset         Shutdown
+                            Gross overspeed threshold. Genset will shut down
+                            immediately without any delay.
+
+29   Under Speed            The engine speed has fallen below the preset RPM.           Shutdown
+
+30   Charge Fail            The charge alternator voltage has dropped below the         None
+                            preset threshold.                                           Shutdown
+                                                                                        Warning
+                                                                                        Electrical Trip
+                                                                                        Notification
+
+31   Battery Under Voltage  The battery voltage has fallen below the preset threshold.  None
+                                                                                        Shutdown
+                                                                                        Warning
+                                                                                        Electrical Trip
+                                                                                        Notification
+
+32   Battery Over Voltage   The battery voltage has exceeded the preset threshold.      None
+                                                                                        Shutdown
+                                                                                        Warning
+                                                                                        Electrical Trip
+                                                                                        Notification
+
+4921240609A UK                                                                                                                            Page 8 of 19
+No.  Alarms                Causes/Indication                                             Actions
+
+33 High Oil Press Detected Lube oil pressure is detected above the crank disconnect threshold when the engine is off. Warning
+
+34PRELIMMaintenance Due    Indicates that engine running hours has exceeded the          Warning
+      INARY                preset hours limit or maintenance due date has occurred       Notification
+                           and filter servicing is required.
+
+35   Battery Charger Fail  Indicates the battery is not getting charged by the charger.  None
+                                                                                         Shutdown
+                                                                                         Warning
+                                                                                         Electrical Trip
+                                                                                         Notification
+
+36   Smoke Fire            Controller has detected smoke / fire through its digital      None
+                           input.                                                        Shutdown
+                                                                                         Warning
+                                                                                         Electrical Trip
+                                                                                         Notification
+
+37   Aux S2/user defined name Auxiliary sensor S2’s threshold being crossed.             None
+                                                                                         Shutdown
+                                                                                         Warning
+                                                                                         Electrical Trip
+                                                                                         Notification
+
+4921240609A UK                                                                                                                 Page 9 of 19
+4. Technical specifications
+
+4.1 Electrical specifications
+
+4.1.1 Power supply
+PRELIM
+      INARYCategory                     Specification
+                                        1 (Ground)
+Controller terminals                    2 (Battery or DC+)
+                                        Nominal voltage: 12/24 VDC
+Supply voltage range                    Operating range: 8 to 28 V DC
+                                        50 ms
+Cranking drop out period                -32 V DC
+Maximum reverse voltage protection      ±1 % full scale
+Measurement accuracy (battery voltage)  0.1 V
+Resolution                              ~ 0.4 A, 12 V DC (excluding the current load for the high side driver outputs)
+Maximum current consumption             ~0.09 A, 12/24 V
+Standby current consumption
+
+4.1.2 Genset voltage and frequency measurements
+
+Category                                Specifications
+
+Controller terminals                    54 (Neutral)
+                                        55 (L3)
+Measurement type                        56 (L2)
+Phase-to-neutral voltage                57 (L1)
+Phase-to-phase voltage
+Voltage accuracy                        True RMS
+
+Voltage resolution                      32 to 300 V AC RMS
+Frequency range
+Frequency accuracy                      32 to 520 V AC RMS
+Frequency resolution
+                                        ±1 % of full scale for phase-to-neutral
+                                        ±1.5 % of full scale for phase-to-phase
+
+                                        1 V AC RMS for phase-to-neutral
+                                        2 V AC RMS for phase-to-phase
+
+                                        5 to 75 Hz
+
+                                        0.25 % of full scale
+
+                                        0.1 Hz
+
+NOTE  For single phase applications, it is mandatory to connect the genset phase and neutral cables to the genset controller's
+      phase L1 and neutral terminals.
+
+4921240609A UK                                                                   Page 10 of 19
+4.1.3 Genset current measurements
+
+Category                             Specifications
+
+Controller terminals                 43 and 42 (for phase L1)
+                                     45 and 44 (for phase L2)
+Measurement type                     47 and 46 (for phase L3)
+Maximum CT secondary current rating
+Burden                               True RMS
+Measurement accuracy
+PRELIM                               5 A
+      INARY
+                                     0.25 VA
+
+                                     ±1.4 % of nominal
+
+4.1.4 Earth leak measurements
+
+Category                             Specifications
+Controller terminals                 48 and 49
+Measurement type                     True RMS
+Maximum CT secondary current rating  5 A
+Burden                               0.25 VA
+Measurement accuracy                 ±1.4 % of nominal
+
+NOTE Follow the recommended phase sequence while connecting the current transformer (CT).
+
+4.1.5 Mains voltage and frequency measurement
+
+Category                             Specifications
+
+Controller terminals                 50 (Neutral)
+                                     51 (L3)
+Measurement type                     52 (L2)
+Phase-to-neutral voltage             53 (L1)
+Phase-to-phase voltage
+Voltage accuracy                     True RMS
+
+Voltage resolution                   32 to 300 V AC RMS
+Frequency range
+Frequency accuracy                   32 to 520 V AC RMS
+Frequency resolution
+                                     ±2 % of full scale for phase-to-neutral
+                                     ±2.5 % of full scale for phase-to-phase
+
+                                     1 V AC RMS for phase-to-neutral
+                                     2 V AC RMS for phase-to-phase
+
+                                     5 to 75 Hz
+
+                                     0.25 % of full scale
+
+                                     0.1 Hz
+
+NOTE  For single phase applications, it is mandatory to connect the mains phase and neutral cables to the genset controller's
+      phase L1 and neutral terminals.
+
+4921240609A UK                                                                             Page 11 of 19
+4.1.6 Digital inputs
+
+Category                                       Specifications
+Controller terminals
+Number of inputs                               33, 34, 35, 36, 37, 38, 39, 40, 41
+Type
+Low level threshold                            9
+
+High level threshold                           Negative sensing (connect to ground for activation)
+
+Software configurable options                  0.8 V DC maximum (measured at the genset controller’s terminals and
+                                               battery ground terminal)
+
+                                               8 V DC minimum (measured at the genset controller’s terminals and battery
+                                               ground terminal)
+
+                                               Emergency stop, Remote start/ stop, and more (see Controller overview,
+                                               Configurable parameters for more details).
+PRELIM
+      INARY4.1.7 Analogue resistive sensor inputs
+
+Category                                       Specifications
+
+Controller terminals                           11 (Oil pressure)
+                                               12 (Fuel)
+Number of inputs                               13 (Temperature)
+Type                                           14 (Aux 1)
+Range                                          15 (Aux 2)
+Open circuit detection
+Measurement accuracy                           5
+
+                                               Ratio-metric sensing
+
+                                               10 to 5000 Ω
+
+                                               Above 5.5 kΩ
+
+                                               ±2 % of full scale (up to 1000 Ω)
+
+SCP connection
+SCP connections for Analogue inputs 1 to 4*:
+
+Analogue                 T erminal 16  Sensor               Terminal 2
+ resistive                             input   Supply
+   sensor                              Sensor
+                                       common               Terminal 1
+
+            Engine body                SGC 420/421                      Battery
+
+*SCP connections for Analogue input 2 used as Fuel level sensor with the reference configured as Battery Negative
+
+Analogue                               Sensor               Terminal 2
+ resistive                             input   Supply
+   sensor                              Sensor
+                                       common               Terminal 1
+
+                                       SGC 420/421                      Battery
+
+4921240609A UK                                                                                                     Page 12 of 19
+4.1.8 Analogue voltage/current input (only SGC 421)
+
+Category              SGC 421 specifications
+Controller terminal
+Measurement type      21 (Aux3)
+Range                 23 (Aux4)
+Accuracy
+                      Analogue voltage/current sensing
+
+                      0 to 5 V DC
+                      4 to 20 mA
+
+                      ±1.25 % of full scale
+PRELIM
+      INARYFor genset paralleling application, configure input Aux4 on terminal 23 to accept a 0 to 5 V DC speed bias signal generated by a
+LSM (Load Sharing Module).
+
+4.1.9 Site battery inputs
+
+Category              Specifications
+Controller terminals  24, 25
+Number of inputs      2
+Type                  Differential
+Range                 ±60 V
+Resolution            0.1 V
+Accuracy              ±2 % of full scale (0 to DC+ max./0 to DC- max.)
+
+Site battery run hours
+In this feature, controller calculates the run hours for which the site runs on the battery backup. Site battery run hours are
+incremented only when both the mains and genset contactors are not latched and when site battery voltage is greater than low
+battery voltage threshold.
+
+4.1.10 Magnetic pick-up (MPU) input
+
+Category              Specifications
+Controller terminal   22
+Measurement type      Single ended
+Frequency range       10 to 10 kHz
+Input voltage range   200 mV to 45 V AC RMS
+
+The Magnetic pick-up (MPU) is an inductive sensor fitted on the engine flywheel for the engine speed sensing. The output of the
+MPU is a sine-wave signal.
+
+4.1.11 D+ CHG ALT
+
+Category              Specifications
+Controller terminal
+                      10
+Voltage range
+                      0 to VBATT
+Excitation            VBATT = 8 to 28 V DC
+Accuracy              PWM (power limited to 3 W, 12 V/250 mA, 24 V/125 mA)
+
+                      ±2 % of full scale
+
+4921240609A UK                                                              Page 13 of 19
+The charge fail is a combined input and output terminal. When the genset starts, the terminal provides controlled power output to
+excite the charging alternator. After the excitation is successfully done, the controller reads the charging alternator's output voltage
+for monitoring its health. The action for charge fail is configurable.
+
+4.1.12 Sensor common point
+PRELIM
+      INARYCategory           Specifications
+Controller terminal           16
+Range                         ±2 V
+Accuracy                      ±2 % of full scale
+
+NOTE  The sensor common point (SCP) terminal 16 of the controller should be directly connected to an electrically sound point on
+      the engine body. This point on the engine body should serve as a common reference point for all analogue sensors such as
+      those for measuring lube oil pressure, engine temperature and fuel level. The electrical cable used for the connection
+      should not be shared with any other electrical connection. Such a wiring practice is strongly recommended to ensure that
+      there is negligible potential difference, if any, between the engine body and the controller's SCP terminal, and, predictable
+      and accurate analogue sensor measurements are always available in a wide variety of field conditions.
+
+4.1.13 Communication ports
+
+Category                      Specifications
+USB
+                              USB 2.0 type B for connection to PC with DEIF Smart Connect software
+RS-485 Serial Port
+                              Half Duplex
+Controller terminals          Max. Baud Rate 115200
+CAN                           Data connection 2-wire
+Controller terminals for CAN  Termination resistor of 120 Ω is provided between output terminals A and B
+                              Common-mode operating range
+                              Maximum distance of line is 200 m
+
+                              30 (GND)
+                              31 (A)
+                              32 (B)
+
+                              Baud rate: 250 kbps
+                              Packet size: 8 bytes
+                              Termination resistor of 120 Ω is provided
+
+                              58 and 59
+
+NOTE • The RS-485 port on the controller supports a protocol based on Modbus.
+            • Use two core shielded twisted pair cable for Modbus RS-485 connection.
+            • Terminal 30 should be connected to master’s isolated ground only.
+
+            CAUTION
+            • Keep terminal 30 connection open if shielded cable is not available.
+            • Do not connect terminal 30 to the negative battery terminal (DC -).
+
+4.1.14 Digital outputs
+
+Category                      Specifications
+Controller terminals          3, 4, 5, 6, 7, 8, 9
+Number of outputs             7
+Type                          High side driver
+
+4921240609A UK                                                                        Page 14 of 19
+Category                       Specifications
+Maximum current rating
+                               5 A (3 and 4)
+Software configurable options  1 A (5, 6, 7, 8, 9)
+
+                               Start relay, Fuel relay, Close genset contactor, close mains contactor, Stop
+                               solenoid and many more (see Controller overview, Configurable
+                               parameters for more details).
+PRELIM
+      INARYNOTE • Do not connect the Starter motor relay and the Stop solenoid directly to the controller's output terminals. It is
+                 recommended to connect terminals 3 and 4 to Start and Stop.
+
+            • Genset and mains contactor latching relays should be compiled against 4 kVA surge as per IEC-61000-4-5 standard.
+
+4.1.15 Actuator outputs (only SGC 421)
+
+Category                       Specifications
+Controller terminal            17, 18. 19 and 20
+Type                           Stepper motor drive
+Max. current                   1 A
+
+The actuator outputs are used only for the Rotary actuator, if installed. The Rotary actuator is a 4-wire actuator that is used for
+creating an electronic governing application in case of a mechanical fuel system engine. In diesel engines, the Rotary actuator's
+shaft output gets mechanically connected to the stop lever or the throttle lever of an in-line or rotary fuel injection pump. In case of
+petrol or natural gas engines, the Rotary actuator's shaft output gets connected to the throttle/charge control valve.
+
+It is recommended to follow the connection details of the Rotary actuator connector and SGC 121.
+
+4.2 Environmental specifications
+
+Operation conditions           -20 to +65 °C (-4 to +149 °F), in compliance with IEC 60068-2-1, 2
+Operating temperature          -30 to +70 °C (-22 to +158 °F), in compliance with IEC 60068-2-1, 2
+Storage temperature            2G in X,Y and Z axes for 8 to 500 Hz, in compliance with IEC 60068-2-6
+Vibration                      15 g for 11 ms, in compliance with IEC 60068-2-27
+Shock                          0 to 95 % RH, in compliance with IEC 60068-2-78
+Humidity                       IP65 for front face with optional gasket, in compliance with IEC 60529
+Protection degree              In compliance with IEC 61000-6-2, 4
+EMI/EMC
+
+4921240609A UK                                                                                         Page 15 of 19
+4.3 Terminal details
+
+Rear view of the controller with terminal details.
+
+                                                                                                                                                                            USB
+PRELIM
+      INARYTerminalText                  Description                                                                                                                             Connector
+1               GND                      Power ground                                                                                                                            BCP-508-10GN
+2               BATT +                   Power supply positive
+3               OUT A                    High side driver output A                                                                                                               BCP-508-6GN
+4               OUT B                    High side driver output B
+5               OUT C                    High side driver output C
+6               OUT D                    High side driver output D
+7               OUT E                    High side driver output E
+8               OUT F                    High side driver output F
+9               OUT G                    High side driver output G
+10              D+ CHG ALT               Input for charging alternator control
+                                         Analogue input from Lube Oil Pressure Sensor/
+11              ANLG LOP / DIG J         Digital Input J
+                                         Analogue input from Fuel Level Sensor/Digital
+12              ANLG FUEL LEVEL / DIG K  Input K
+                                         Analogue input from Engine Temperature Sensor/
+13              ANLG ENG TEMP / DIG L    Digital Input L
+                                         Analogue input auxiliary/Analogue input from
+14              ANLG AUX 1 / DIG M       Shelter Temperature Sensor/Digital Input M
+                                         Analogue input auxiliary/Digital Input N
+15              ANLG AUX 2 / DIG N       Sensor common point
+
+16              SCP
+
+4921240609A UK                                                                                                                                                                   Page 16 of 19
+PRELIM     Terminal  Text              Description                                     Connector
+      INARY17        GOV_ACT – OUT1    Output for actuator (only SGC 421)              BCP-508-4GN
+           18        GOV_ACT – OUT2    Output for actuator (only SGC 421)              BCP-508-5GN
+           19        GOV_ACT – OUT3    Output for actuator (only SGC 421)              N/A
+           20        GOV_ACT – OUT4    Output for actuator (only SGC 421)              BCP-508-3GN
+                                       Analogue input auxiliary/0-5 V/4-20 mA (LOP)/   BCP-508-9GN
+           21        ANLG AUX 3/DIG 0  Digital Input O
+                                       Input from engine speed sensor (Inductive)      BCP-508-8GN
+           22        MPU (Reserved)    Analogue input auxiliary/0-5 V/4-20 mA/Digital
+                                       Input P
+           23        ANLG AUX 4/DIG P  Input 1 from Site battery
+                                       Input 2 from Site battery
+           24        Site BATT I/P     -
+           25        Site BATT I/P     -
+           26        Reserved          -
+           27        Reserved          -
+           28        Reserved          RS-485 GND
+           29        Reserved          RS-485 A
+           30        RS 485 GND        RS-485 B
+           31        RS 485 A          Input from switch A
+           32        RS 485 B          Input from switch B
+           33        DIG IN A          Input from switch C
+           34        DIG IN B          Input from switch D
+           35        DIG IN C          Input from switch E
+           36        DIG IN D          Input from switch F
+           37        DIG IN E          Input from switch G
+           38        DIG IN F          Input from switch H
+           39        DIG IN G          Input from switch I
+           40        DIG IN H          CT input 2 from Phase L1
+           41        DIG IN I          CT input 1 from Phase L1
+           42        GEN CT IN L1-2    CT input 2 from Phase L2
+           43        GEN CT IN L1-1    CT input 1 from Phase L2
+           44        GEN CT IN L2-2    CT input 2 from Phase L3
+           45        GEN CT IN L2-1    CT input 1 from Phase L3
+           46        GEN CT IN L3-2    CT input 2 from Earth Leakage
+           47        GEN CT IN L3-1    CT input 1 from Earth Leakage
+           48        GEN CT IN EL2
+           49        GEN CT IN EL1
+
+4921240609A UK                                                                                      Page 17 of 19
+Terminal173.0 PR (6.81)Text                 Description                        Connector
+50EL       MAINS V N                        Voltage input from Mains Neutral   BCP-508-7GN-4PA
+51  (13.85.25) IMINMAINS V L3               Voltage input from Mains Phase L3  BCP-508-4GN
+52      AR MAINS V L2                       Voltage input from Mains Phase L2
+53        YMAINS V L1                       Voltage input from Mains Phase L1
+54         GEN V N                          Voltage input from Gen Neutral
+55         GEN V L3                         Voltage input from Gen L3
+56         GEN V L2                         Voltage input from Gen L2
+57         GEN V L1                         Voltage input from Gen L1
+58         CAN L (Reserved)                 CAN Low
+59         CAN H (Reserved)                 CAN High
+60         Reserved                         -
+61         Reserved                         -
+
+4.4 Approvals
+
+Standards       • Comply to the EU Low Voltage Directive: EN 61010-1 Safety requirements for electrical equipment for
+CE                  measurement, control, and laboratory use - Part 1: General requirements
+UL
+                • Comply to the EU EMC directive EN 61000-6-2, 4
+
+4.5 Dimensions                                                                  38.5
+                                                                               (1.52)
+                              233.0 (9.17)
+
+                Shutdown Alarm
+                Warning Alarm
+                Notification
+
+ Dimensions                                 Length: 233.0 mm (9.17 in)
+ Dimensions                                 Height: 173.0 mm (6.81 in)
+ Panel cut-out                              Depth: 38.5 mm (1.52 in)
+
+4921240609A UK                              Length: 219.0 mm (8.62 in)
+                                            Height: 158.0 mm (6.22 in)
+                                            Tolerance: ± 0.3 mm (0.01 in)
+
+                                                                                       Page 18 of 19
+ 5. Legal information
+
+5.1 Legal information
+
+Warranty
+            WARNING
+            The controller is not to be opened by unauthorised personnel. If the controller is opened anyway, the warranty will be lost.
+
+Disclaimer
+DEIF A/S reserves the right to change any of the contents of this document without prior notice.
+The English version of this document always contains the most recent and up-to-date information about the product. DEIF does not
+take responsibility for the accuracy of translations, and translations might not be updated at the same time as the English document.
+If there is a discrepancy, the English version prevails.
+Copyright
+© Copyright DEIF A/S 2020. All rights reserved.
+PRELIM
+      INARY
+4921240609A UK  Page 19 of 19
+

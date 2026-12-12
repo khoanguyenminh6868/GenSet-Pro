@@ -1,0 +1,954 @@
+PowerCommand®
+1.2 control system
+| Control system description | Features
+| The PowerCommand® control system is a | • | 128 x 128 pixels graphic LED backlight LCD.
+| microprocessor-based generator set monitoring, | •
+Digital voltage regulation. Single phase full wave SCR
+| metering and control system designed to meet the | type regulator compatible with either shunt or PMG
+| demands of today’s engine driven generator sets. The | systems.
+| integration of all control functions into a single control | •
+Digital engine speed governing (where applicable).
+system provides enhanced reliability and performance
+| compared to conventional generator set control | •
+Generator set monitoring and protection.
+| systems. These control systems have been designed | •
+Advanced overcurrent protection.
+| and tested to meet the harsh environment in which | •
+Modbus® interface for interconnecting to customer
+| gensets are typically applied. | equipment.
+| • | 12 and 24 VDC battery operation.
+| • | Warranty and service. Backed by a comprehensive
+warranty and worldwide distributor service network.
+| • | Certification. Suitable for use on generator sets that
+are designed, manufactured, tested and certified to
+relevant UL, NFPA, ISO, IEC Mil Std., CE and CSA
+standards.
+©2007|Cummins Power Generation Inc.|All rights reserved|Specifications subject to change without notice|Cummins Power Generation
+and Cummins are registered trademarks of Cummins Inc. PowerCommand, InPower and “Our energy working for you.” are
+trademarks of Cummins Power Generation. Other company, product, or service names may be trademarks or service marks of others.
+S-1567 (9/07) Page 1 of 6
+| PowerCommand digital | designed for reliable operation in harsh
+environments. The main control board is a fully
+| generator set control | encapsulated module that is protected from the
+| PCC 1302 | elements.
+| • | Modbus interface - for interconnecting to customer
+equipment.
+| • | Configurable inputs and outputs - Four discrete
+inputs and two dry contact relay outputs.
+| • | Warranty and service - Backed by a comprehensive
+warranty and worldwide distributor service network.
+| • | Certifications - Suitable for use on generator sets
+that are designed, manufactured, tested and certified
+to relevant UL, NFPA, ISO, IEC, Mil Std., CE and
+CSA standards.
+| Description | Base control functions
+| The PowerCommand generator set control is suitable for | HMI capability
+| use on a wide range of generator sets in non-paralleling | Operator adjustments - The HMI includes provisions
+| applications. The PowerCommand control is compatible | for many set up and adjustment functions.
+| with shunt or PMG excitation style. It is suitable for use | Generator set hardware data - Access to the control
+| with reconnectable or non-reconnectable generators, and | and software part number, generator set rating in KVA
+| it can be configured for any frequency, voltage and power | and generator set model number is provided from the
+| connection from 120-600 VAC line-to-line. | HMI or InPower.
+| Power for this control system is derived from the | Data logs - Includes engine run time, controller on
+| generator set starting batteries. The control functions | time, number of start attempts.
+| over a voltage range from 8 VDC to 30 VDC. | Fault history - Provides a record of the most recent
+| Features | fault conditions with control hours time stamp. Up to
+10 events are stored in the control non-volatile
+| • | 12 and 24 VDC battery operation.
+memory.
+| • | Digital voltage regulation - Single phase full wave SCR
+Alternator data
+| type regulator compatible with either shunt or PMG | -
+| Voltage (single or | three phase line-to-line
+and
+| systems. Sensing is single phase. | line-to-neutral)
+| • | Digital engine speed governing (where applicable) -
+| - | Current (single or
+three phase)
+| Provides isochronous frequency regulation. | -
+| KVA (three phase | and total)
+| • | Full authority engine communications (where
+| - | Frequency
+| applicable) - Provides communication and control with | Engine data
+the Engine Control Module (ECM).
+| • | Common harnessing - with higher feature Cummins
+| - | Starting battery voltage
+| Power Generation controls allows for easy field | -
+Engine speed
+| upgrades. | -
+Engine temperature
+| • | Generator set monitoring - Monitors status of all critical
+| - | Engine oil pressure
+| engine and alternator functions. | -
+| Partial Full Authority Engine | (FAE)
+| data | (where
+| • | Digital genset metering (AC and DC).
+applicable)
+| • | Genset battery monitoring system - to sense and warn
+Service adjustments - The HMI includes provisions for
+| against a weak battery condition. | adjustment and calibration of generator set control
+| • | Engine starting - Includes relay drivers for starter, fuel
+functions. Adjustments are protected by a password.
+| shut off (FSO), glow plug/spark ignition power and | Functions include:
+| switch B+ applications. | -
+Engine speed governor adjustments
+| • | Generator set protection - Protects engine and
+| - | Voltage regulation adjustments
+| alternator. | -
+Cycle cranking
+| • | Advanced serviceability - using InPower™, a PC-based
+| - | Configurable fault set up
+| software service tool. | -
+Configurable output set up
+| - | Meter calibration
+| • | Environmental protection - The control system is
+| - | Units of measurement
+Our energy working for you.™
+www.cumminspower.com
+©2007|Cummins Power Generation Inc.|All rights reserved|Specifications subject to change without notice|Cummins Power Generation
+and Cummins are registered trademarks of Cummins Inc. PowerCommand, InPower and “Our energy working for you.” are
+trademarks of Cummins Power Generation. Other company, product, or service names may be trademarks or service marks of others.
+S-1567 (9/07) Page 2 of 6
+| Engine control | Time delay start and stop (cooldown) - Configurable for
+| SAE-J1939 CAN interface to full authority ECMs (where | time delay of 0-300 seconds prior to starting after
+| applicable) - Provides data swapping between genset | receiving a remote start signal and for time delay of
+| and engine controller for control, metering and | 0-600 seconds prior to shut down after signal to stop in
+| diagnostics. | normal operation modes. Default for both time delay
+periods is 0 seconds.
+12 VDC/24 VDC battery operations - PowerCommand
+| will operate either on 12 VDC or 24 VDC batteries. | Alternator control
+| Isochronous governing (where applicable) - Capable of | The control includes an integrated line-to-line sensing
+| controlling engine speed within +/-0.25% for any steady | voltage regulation system that is compatible with shunt
+| state load from no load to full load. Frequency drift will | or PMG excitation systems. The voltage regulation
+| not exceed +/-0.5% for a 33 °C (60 °F) change in | system is full wave rectified and has an SCR output for
+| ambient temperature over an 8 hour period. | good motor starting capability. Major system features
+| Temperature dependent governing dynamics (with | include:
+| electronic governing) - Modifies the engine governing | Digital output voltage regulation - Capable of regulating
+| control parameters as a function of engine temperature. | output voltage to within +/-1.0% for any loads between
+| This allows the engine to be more responsive when warm | no load and full load. Voltage drift will not exceed
+| and more stable when operating at lower temperature | +/-1.5% for a 40 ºC (104 ºF) change in temperature in an
+| levels. | eight hour period. On engine starting or sudden load
+| Remote start mode - Accepts a ground signal from | acceptance, voltage is controlled to a maximum of 5%
+| remote devices to automatically start the generator set | overshoot over nominal level.
+| and immediately accelerate to rated speed and voltage. | The automatic voltage regulator feature can be disabled
+| The remote start signal will also wake up the control from | to allow the use of an external voltage regulator.
+| sleep mode. The control can incorporate a time delay | Torque-matched V/Hz overload control - The voltage roll-
+| start and stop. | off set point and rate of decay (i.e. the slope of the V/Hz
+| Remote and local emergency stop - The control accepts | curve) is adjustable in the control.
+a ground signal from a local (genset mounted) or remote
+| (facility mounted) emergency stop switch to cause the | Protective functions
+| generator set to immediately shut down. The generator | On operation of a protective function the control will
+| set is prevented from running or cranking with the switch | indicate a fault by illuminating the appropriate status LED
+| engaged. If in sleep mode, activation of either | on the HMI, as well as display the fault code and fault
+| emergency stop switch will wake up the control. | description on the LCD. The nature of the fault and time
+| Sleep mode - The control includes a configurable low | of occurrence are logged in the control. The service
+| current draw state to minimize starting battery current | manual and InPower service tool provide service keys
+| draw when the genset is not operating. The control can | and procedures based on the service codes provided.
+| also be configured to go into a low current state while in | Protective functions include:
+| auto for prime applications or applications without a | Configurable alarm and status inputs
+battery charger.
+| Engine starting - The control system supports automatic | The control accepts up to four alarm or status inputs
+| engine starting. Primary and backup start disconnects | (configurable contact closed to ground or open) to
+| are achieved by one of three methods: magnetic pickup, | indicate a configurable (customer-specified) condition.
+| battery charging alternator feedback or main alternator | The control is programmable for warning, shutdown or
+| output frequency. The control also supports | status indication and for labeling the input.
+| configurable glow plug control when applicable. | Emergency stop
+| Cycle cranking - Configurable for the number of starting | Annunciated whenever either emergency stop signal is
+| cycles (1 to 7) and duration of crank and rest periods. | received from external switch.
+Control includes starter protection algorithms to prevent
+the operator from specifying a starting sequence that
+might be damaging.
+Our energy working for you.™
+www.cumminspower.com
+©2007|Cummins Power Generation Inc.|All rights reserved|Specifications subject to change without notice|Cummins Power Generation
+and Cummins are registered trademarks of Cummins Inc. PowerCommand, InPower and “Our energy working for you.” are
+trademarks of Cummins Power Generation. Other company, product, or service names may be trademarks or service marks of others.
+S-1567 (9/07) Page 3 of 6
+| Hydro mechanical fuel system engine | Low AC voltage shutdown (27) - Voltage on any phase
+| protection | has dropped below a preset value. Adjustable over a
+| Overspeed shutdown - Default setting is 115% of | range of 50-95% of reference voltage, time delay 2-20
+| nominal. | seconds. Default value is 85% for 10 seconds.
+| Low lube oil pressure warning/shutdown - Level is preset | Overcurrent warning/shutdown - Implementation of the
+| (configurable with InPower) to match the capabilities of | thermal damage curve with instantaneous trip level
+| the engine used. Control includes time delays to prevent | calculated based on current transformer ratio and
+| nuisance shutdown signals. | application power rating.
+High lube oil temperature warning/shutdown - Level is
+preset (configurable with InPower) to match the
+capabilities of the engine used. Control includes time
+delays to prevent nuisance shutdown signals.
+High engine temperature warning/shutdown - Level is
+preset (configurable with InPower) to match the
+capabilities of the engine used. Control includes time
+delays to prevent nuisance shutdown signals.
+Low coolant temperature warning – Indicates that engine
+temperature may not be high enough for a 10 second
+start or proper load acceptance.
+Sensor failure indication - Logic is provided on the base
+control to detect analog sensor or interconnecting wiring
+failures.
+Full authority electronic engine protection
+| Engine fault detection is handled inside the engine ECM. | Under frequency shutdown (81 u) - Generator set output
+| Fault information is communicated via the SAE-J1939 | frequency cannot be maintained. Settings are adjustable
+| data link for annunciation in the HMI. | from 2-10 Hz below nominal governor set point, for a
+| General engine protection | 5-20 second time delay. Default: 6 Hz, 10 seconds.
+| Low and high battery voltage warning - Indicates status | Over frequency shutdown/warning (81o) - Generator set
+| of battery charging system (failure) by continuously | is operating at a potentially damaging frequency level.
+| monitoring battery voltage. | Settings are adjustable from 2-10 Hz above nominal
+governor set point for a 1-20 second time delay. Default:
+| Weak battery warning - The control system will test the | 6 Hz, 10 seconds, enabled.
+| battery each time the generator set is signaled to start | Loss of sensing voltage shutdown - Shutdown of
+| and indicate a warning if the battery indicates impending | generator set will occur on loss of voltage sensing inputs
+| failure. | to the control.
+| Fail to start (overcrank) shutdown - The control system | Field overload shutdown - Uses field voltage to
+| will indicate a fault if the generator set fails to start by the | shutdown generator set when a field overload condition
+| completion of the engine crack sequence. | occurs.
+Fail to crank shutdown - Control has signaled starter to
+| crank engine but engine does not rotate. | Field control interface
+| Cranking lockout - The control will not allow the starter to | Input signals to the base control include:
+| attempt to engage or to crank the engine when the | -
+Remote start
+| engine is rotating. | -
+Local and emergency stop
+| Alternator protection | - | Configurable inputs: Control includes (4) input signals
+| High AC voltage shutdown (59) - Output voltage on any | from customer discrete devices that are configurable
+| phase exceeds preset values. Time to trip is inversely | for warning, shutdown or status indication, as well as
+| proportional to amount above threshold. Values | message displayed
+adjustable from 105-130% of nominal voltage, with time
+delay adjustable from 0.1-10 seconds. Default value is
+110% for 10 seconds.
+Our energy working for you.™
+www.cumminspower.com
+©2007|Cummins Power Generation Inc.|All rights reserved|Specifications subject to change without notice|Cummins Power Generation
+and Cummins are registered trademarks of Cummins Inc. PowerCommand, InPower and “Our energy working for you.” are
+trademarks of Cummins Power Generation. Other company, product, or service names may be trademarks or service marks of others.
+S-1567 (9/07) Page 4 of 6
+| Output signals from the PowerCommand control | PowerCommand human
+include:
+| - | Configurable relay outputs: Control includes (2) relay
+machine interface
+| output contacts rated at 2 A. These outputs can be | HMI220
+configured to activate on any control warning or
+shutdown fault as well as ready to load, not in auto,
+common alarm, common warning and common
+shutdown.
+| - | Ready to load (generator set running) signal: Operates
+when the generator set has reached 90% of rated
+speed and voltage and latches until generator set is
+switched to off or idle mode.
+Communications connections include:
+| - | PC tool interface: This RS-485 communication port
+Description
+| allows the control to communicate with a personal | This control system includes an intuitive operator
+| computer running InPower or PowerCommand for | interface panel that allows for complete genset control as
+| Windows® software. | well as system metering, fault annunciation, configuration
+| - | Modbus RS-485 port: Allows the control to
+and diagnostics. The interface includes five generator
+| communicate with external devices such as PLCs | set status LED lamps with both internationally accepted
+| using Modbus protocol. | symbols and English text to comply with customers
+needs. The interface also includes an LED backlit LCD
+| Note - An RS-232 or USB to RS-485 converter is | display with tactile feel soft-switches for easy operation
+| required for communication between PC and control. | and screen navigation. It is configurable for units of
+| - | Networking: This RS-485 communication port allows
+measurement and has adjustable screen contrast and
+| connection from the control to the other Cummins | brightness.
+| Power Generation products. | The run/off/auto switch function is integrated into the
+interface panel.
+| Mechanical drawings | All data on the control can be viewed by scrolling
+through screens with the navigation keys. The control
+displays the current active fault and a time-ordered
+history of the five previous faults.
+Features:
+| • | LED indicating lamps
+- genset running
+- remote start
+- not in auto
+- shutdown
+- warning
+- auto
+- manual and stop
+| • | 128 x 128 pixels graphic
+| LED | backlight
+LCD.
+| • | Two tactile feel membrane switches for LCD defined
+operation. The functions of these switches are defined
+dynamically on the LCD.
+| • | Seven tactile feel membrane switches dedicated
+screen navigation buttons for up, down, left, right, ok,
+home and cancel.
+| • | Six tactile feel membrane switches dedicated to
+control for auto, stop, manual, manual start, fault reset
+and lamp test/panel lamps.
+| • | Two tactile feel membrane switches dedicated to
+control of circuit breaker (where applicable).
+| • | Allows for complete genset control setup.
+Our energy working for you.™
+www.cumminspower.com
+©2007|Cummins Power Generation Inc.|All rights reserved|Specifications subject to change without notice|Cummins Power Generation
+and Cummins are registered trademarks of Cummins Inc. PowerCommand, InPower and “Our energy working for you.” are
+trademarks of Cummins Power Generation. Other company, product, or service names may be trademarks or service marks of others.
+S-1567 (9/07) Page 5 of 6
+| • | Certifications: Suitable for use on generator sets that
+The HMI is designed for proper operation in ambient
+| are designed, manufactured, tested and certified to | temperatures from -20 ºC (-4 ºF) to +70 ºC (158 ºF), and
+| relevant UL, NFPA, ISO, IEC, Mil Std., CE and CSA | for storage from -30 ºC (-22 ºF) to +80 ºC (176 ºF).
+| standards. | The control board is fully encapsulated to provide
+| LCD languages supported: English, Spanish, French, | superior resistance to dust and moisture. Display panel
+| German, Italian, Greek, Dutch, Portuguese, Finish, | has a single membrane surface, which is impervious to
+| Norwegian, Danish, Russian, Czech and Chinese | effects of dust, moisture, oil and exhaust fumes. This
+| Characters. | panel uses a sealed membrane to provide long reliable
+| Communications connections include: | service life in harsh environments.
+| - | PC tool interface - This RS-485 communication port
+The control system is specifically designed and tested for
+| allows the HMI to communicate with a personal | resistance to RFI/EMI and to resist effects of vibration to
+| computer running InPower. | provide a long reliable life when mounted on a generator
+| - | This RS-485 communication port allows the HMI to
+set. The control includes transient voltage surge
+| communicate with the main control board. | suppression to provide compliance to referenced
+| Mechanical drawing | standards.
+Certifications
+PowerCommand meets or exceeds the requirements of
+the following codes and standards:
+| - | NFPA 110 for level 2 or 3 systems.
+| - | ISO 8528-4: 1993 compliance, controls and
+switchgear.
+| - | CE marking: The control system is suitable for use on
+generator sets to be CE-marked.
+| - | EN 50081-1,2 residential/light industrial emissions or
+industrial emissions.
+| - | EN 50082-1,2 residential/light industrial or industrial
+susceptibility.
+| Software | - | ISO 7637-2, level 2; DC supply surge voltage test.
+| - | Mil Std 202C, Method 101 and ASTM B117: Salt fog
+| InPower (beyond 6.0 version) is a PC-based software | test.
+| service tool that is designed to directly communicate to | -
+PowerCommand control systems and generator sets
+| PowerCommand generator sets and transfer switches, to | are designed and manufactured in ISO 9001 certified
+| facilitate service and monitoring of these products. | facilities.
+| - | UL 508 recognized or Listed and suitable for use on UL
+| Environment | 2200 Listed generator sets.
+| - | CSA C282-M1999 compliance.
+| The control is designed for proper operation without | - | CSA 22.2 No. 14 M91 industrial controls.
+| recalibration in ambient temperatures from -40 ºC | Warranty
+(104 ºF) to +70º C (158 ºF), and for storage from -55 ºC
+| (131 ºF) to +80 ºC (176 ºF). Control will operate with | All components and subsystems are covered by an
+| humidity up to 95%, non-condensing. | express limited one year warranty. Other optional and
+extended factory warranties and local distributor
+maintenance agreements are available.
+See your distributor for more information
+Cummins Power Generation
+| Americas | Europe, CIS, Middle East and
+| Africa | Asia Pacific
+| 1400 73rd Avenue N.E. | Manston Park Columbus Ave. | 10 Toh Guan Road #07-01
+| Minneapolis, MN 55432 | USA
+| Manston Ramsgate | TT International Tradepark
+| Phone: 763 574 5000 | Kent CT 12 5BF United Kingdom | Singapore 608838
+| Fax: 763 574 5298 | Phone 44 1843 255000 | Phone 65 6417 2388
+| Fax 44 1843 255902 | Fax 65 6417 2399
+| Important: Back feed to a utility system can cause electrocution and/or property damage. Do | not
+| connect | to
+any building’s electrical system
+except through an approved device or after building main switch is open.
+Our energy working for you.™
+www.cumminspower.com
+©2007|Cummins Power Generation Inc.|All rights reserved|Specifications subject to change without notice|Cummins Power Generation
+and Cummins are registered trademarks of Cummins Inc. PowerCommand, InPower and “Our energy working for you.” are
+trademarks of Cummins Power Generation. Other company, product, or service names may be trademarks or service marks of others.
+S-1567 (9/07) Page 6 of 6
+| Electrical | interconnections
+| J29 - 6 | Run (Wake-up) | J25-10 | PowerCommand 1.2 OEM
+CCS WD
+| HMI 220 Or | J29 - 4
+| Auto | J25-11
+Genset ECM Engine
+| (Configurable Wake-up) | Configurable Input
+| Input | J20 - 17
+| HMI 320 | Connection | #3, Coolant Level
+| Return | J20 - 5
+| Display | Switch | J20 - 1
+(Wake-up)
+| J29 - 1 | PCC Net A (+) | J25-4
+Chassis Ground
+| Part numbers | J29 - 2
+| PCC Net B (-) | J25-3
+| Configurable Input | Input | J20 - 18
+Locate near
+| HMI 220: | J29 - 3
+| System Wake-up | J25-5 | #4, Fuel Level Switch
+| Return | J20 - 6
+mounting screw
+| 0300-6314 | J20
+| - | 9
+chassis.
+| HMI 320: | PCC Net Shld | J25-9
+| (Wake-up) | J20
+| - | 10
+| 0300-6315 | Switches OEM | J20
+| - | 20
+| J28 Mate: | J28 - 1
+| HMI Fuse B+ | Fused B+
+| Part numbers | Part numbers
+| connected OR | 20 Amp
+| 0323-2091 | J25 Mate: 0323-2445 | J20 Mate: 0323-2446
+| Terminal blocks for | J20
+| - | 21
+Fused B+
+| J29 Mate: | J28 - 3
+| B+ Return | J25-8 | Sockets: 0323-2466 | Sockets: 0323-2466
+customer connections
+| 0323-2456 | Use Shielded Twisted Pair for PCC Net | J20
+| - | 2
+B+ Return
+| Sockets: 0323-2466 | Only terminate shield on one end | J25 -
+| Display | J20 - Genset | J20
+| - | 4
+| J20 | - | 7
+| - | +
+| OR | Terminal | Terminal | J20
+| - | 12
+| Block | Block
+Battery
+| J1 | - | 6
+| Manual (Wake-up) | J25-10
+| Fused | B+ | J20 | J11, J25
+| Fused B+ | Charging
+Battery
+| Local | J1
+| - | 7
+| Auto | J25-11
+| Harness | Harness
+| Alternator | Switched
+| (Configurable Wake-up) | These signals
+| E-stop B+ Power | B+
+| HMI211 | PCC Net A (+) | J25-4
+| go to the | Remote
+| E-stop | Basic | Basic
+(IC Regulator
+| J1 | - | 1
+| display but | PB (B)
+| Customer | Customer
+| Type/ | IC
+| J1 | - | 2
+| PCC Net B (-) | J25-3
+| don’t go | Kubota)
+Regulator
+| Display | J1
+| - | 4
+| System Wake-up | J25-5
+| through the | PCC1302 Baseboard
+| Power | Pilot Relay
+| PCC Net Shld | J25-9
+| PCC controller. | Lamp
+| Battery Charger | E-stop B+
+| Part numbers | Alternator | J20-22
+| Power | FSO
+| HMI211: | These signals
+| Failed | Flash/ Failed
+Control
+| 0300-6014 | J1
+| - | 3
+| HMI Fuse B+ | Fused B+
+| Part numbers | go to the
+| Output | J20 - 14
+| LS | Out
+| J1 Mate: 0323-2011 | J1
+| - | 5
+| B+ Return | J25-8 | PCC 1302: 0327-1617-01
+| genset but | E-stop B+
+| Sockets: 0323-2466 | don’t go
+| OR | Power
+| through the | Starter
+| PCC controller. | Battery | J20 - 15
+| LS | Out
+Control
+| HMI 112 Or | Charging
+E-stop B+
+| HMI 114 | Alternator
+| Switched | Power
+Switched B+
+| J1 | - | 3
+| PCC Net A (+) | J25-4
+| (Non-IC Regulator | B+ | J20 - 3
+(Run) Control
+| Bargraph | Type/
+| LS | Out
+| J1 | - | 4
+| PCC Net B (-) | J25-3
+| Bosch) | J20 - 11
+| J1 | - | 5
+| System Wake-up | J25-5
+| Part numbers | PCC Net Shld | J25-9
+| HMI 112: | Battery Charger
+| 0300-6050-02 | Field
+| Alternator | J20 - 22
+| HMI 114: | Part numbers
+| Flash | Flash/ Failed
+| 0300-6366-01,-02 | HMI Fuse B+ | J12 Mate: 0323-1932
+B.C. Alt. Flash
+| J1 Mate: | J6
+| - | 1
+| Fused B+ | Sockets: 0323-1200
+| 0323-2192-04 | J6
+| - | 2
+| B+ Return | J25-8
+internally fused at
+| J6 Mate: 0323-2429 | 1.5A
+| J12 | - Genset Current
+| Field | Winding
+| Input | (Wake-up on open) J25 - 2
++
+| Local | These signals | J22
+| - Genset Voltage | Driver
+| A | Return | J25 - 6
+Rating:
+| go to the | Alternator | 4 Amps
+| E-stop | engine but
+Part numbers
+| Fused B+ | don’t go | J11 Mate: 0323-2161
+| Part numbers | Peak: 6
+| PB | B
+| Remote E-stop PB (B) | through the | Sockets: 0323-2466 | J22 Mate: 0323-2226-03
+Amps
+| PCC controller. | -
+J11 - Engine
+Terminal Block
+| Terminal | L1 | L2 | L3 LN
+| Block | J12
+| - | 1
+| Fused B+ | J20 | J12
+| - | 4
+| Harness | J12
+| - | 2
+| Fused B+ | E-stop B+
+| Basic | J12
+| - | 5 | 5A
+| Power | Customer
+CT’s
+| J12 | - | 3
+Only
+| E-stop B+ | Pilot Relay
+| Don’t connect | J12
+| - | 6
+| Power | N in Delta
+| Keyswitch | Keyswitch
+configuration
+| J11 - 21 | LS Out
+| Control | (FSO
+| ECM | J22 - | 1
+| optionally) | (PGI | Use L1/L2/N | J22 - | 2
+for 1 phase
+| Compliant) | applications | J22 - | 3
+| J11 | - | 20 | J1939 (+) | J1939 (+) | J22 - | 4
+| 120 | 120 ohm terminated
+| J11 | - | 19
+| Ohm | J1939 (-)
+J1939 (-)
+| J11 | - | 17 | J1939 (Shield)
+| Use alternator center taps | L-L 600
+| Volt | Max
+| Only terminate shield | or a transformer
+| on one end | Some ECM’s integrate | if LL voltage > 240 VAC
+the FSO with the
+| Keyswitch operation. | Shunt Applications
+Use a dedicated FSO if
+| application’s ECM does | J18
+| - AVR Power | 10 Amp
+OR
+| not provide FSO | J18
+| - | 1
+| operation. | PMG Applications
+| Part numbers | J18
+| - | 2 | P2
+J18 Mate: 0323-2444
+| Sockets: 0323-1200 | J18
+| - | 3
+PMG
+| Part numbers | (optional)
+| J17 Mate: 0323-2098 | P4
+| Sockets: 0323-1200 | P3
+| J17 | - AVR Control | J17
+| - | 2
+| J17 | - | 1
+Our energy working for you.™
+www.cumminspower.com
+| ©2007|Cummins Power Generation Inc.|All rights | reserved|Specifications
+| subject | to
+| change | without
+| notice|Cummins Power Generation | and
+| Cummins are registered trademarks of Cummins | Inc. PowerCommand, InPower and “Our energy working for you.” Are trademarks of Cummins Power Generation. Other company, product, or
+| service | names
+| may | be
+trademarks or service marks of others.
+S-1567 (9/07) Page 7 of 10
+| J29 - 6 | Run (Wake-up) | J25-10
+| HMI 220 Or | J29 - 4
+| Auto | J25-11 | PowerCommand 1.2 OEM
+CCS WD
+(Configurable Wake-up)
+| HMI 320 | Genset Hydro-mechanical
+| Configurable Input | Input | J20 - 17
+| #3, Coolant Level | Return | J20 - 5
+| Display | Engine Connection
+| Switch | J20 - 1
+| J29 - 1 | PCC Net A (+) | J25-4
+(Wake-up)
+| Part numbers | Chassis Ground
+| J29 - 2 | PCC Net B (-) | J25-3
+| Input | J20 - 18
+Locate near
+| HMI 220: | J29 - 3
+| System Wake-up | J25-5
+Configurable Input
+| 0300-6314 | #4, Fuel Level Switch
+| Return | J20 - 6 | J20
+| - | 9
+mounting screw
+| HMI 320: | PCC Net Shld | J25-9
+| (Wake-up) | chassis.
+| 0300-6315 | Switches OEM | J20
+| - | 10
+| J28 Mate: | J28 - 1
+| HMI Fuse B+ | Fused B+
+| Part numbers | Part numbers
+| connected OR | J20
+| - | 20
+| 0323-2091 | J28 - 3
+| B+ Return | J25-8 | J25 Mate: 0323-2445 | J20 Mate: 0323-2446
+| Terminal blocks for | J20
+| - | 21
+| Fused B+ | 20 Amp
+| J29 Mate: | Sockets: 0323-2466 | Sockets: 0323-2466
+customer connections
+| 0323-2456 | Use Shielded Twisted Pair for PCC Net
+| Sockets: 0323-2466 | Only terminate shield on one end | J20
+| - | 2
+B+ Return
+| J25 - | Display | J20 -
+| Genset | J20
+| - | 4
+| OR | J20
+| - | 7
+| - | +
+| Terminal | Terminal
+| Manual (Wake-up) | J25-10
+| Block | Block
+| Battery | J20
+| - | 12
+| J1 | - | 6
+| Fused | B+ | J20 | J11, J25
+| Fused B+ | Battery
+| Local | J1
+| - | 7
+| Auto | J25-11
+| Harness | Harness
+Charging
+| (Configurable Wake-up) | These signals
+| Alternator | Switched
+| HMI211 | J1
+| - | 1
+| PCC Net A (+) | J25-4
+| go to the | Remote
+| E-stop | Basic | J11
+| B+ Return | (IC Regulator
+B+
+| J1 | - | 2
+| PCC Net B (-) | J25-3
+| display but | PB (B)
+| Customer | Harness
+| Type/ | IC
+| Display | don’t go
+| Basic | E-stop B+ Power
+| Kubota) | Regulator
+| J1 | - | 4
+| System Wake-up | J25-5
+| through the | Customer
+| PCC Net Shld | J25-9 | PCC1302 Baseboard
+| Power | Pilot Relay
+| Part numbers | PCC controller.
+| Lamp | Battery Charger
+E-stop B+
+| HMI211: | Failed
+| Alternator | J20-22
+| Power | FSO
+| 0300-6014 | J1
+| - | 3
+| HMI Fuse B+ | Fused B+
+| Part numbers | These signals
+| Output | Flash/ Failed | J20 - 14
+| LS | Out
+Control
+| J1 Mate: 0323-2011 | J1
+| - | 5
+| B+ Return | J25-8 | PCC 1302: 0327-1617-01
+go to the
+| Sockets: 0323-2466 | genset but
+| OR | E-stop B+
+| don’t go | Power
+Starter
+| through the | Control
+| HMI 112 Or | PCC controller.
+| Battery | J20 - 15
+| LS | Out
+| HMI 114 | Charging
+E-stop B+
+| Alternator | Switched
+| Power | Switched B+
+| Bargraph | J1
+| - | 3
+| PCC Net A (+) | J25-4
+| (Non-IC Regulator | B+
+(Run) Control
+| J1 | - | 4
+| PCC Net B (-) | J25-3
+| Type/ | J20 - 3
+| LS | Out
+| J1 | - | 5
+| System Wake-up | J25-5
+| Bosch) | J20 - 11
+| Part numbers | PCC Net Shld | J25-9
+| HMI 112: | Battery Charger
+| 0300-6050-02 | Field
+| Alternator | J20 - 22
+| HMI 114: | Part numbers
+| Flash | Flash/ Failed
+| 0300-6366-01,-02 | J6
+| - | 1
+| HMI Fuse B+ | Fused B+ | J12 Mate: 0323-1932
+| J1 Mate: | Sockets: 0323-1200
+B.C. Alt. Flash
+| 0323-2192-04 | J6
+| - | 2
+| B+ Return | J25-8
+internally fused at
+| J6 Mate: 0323-2429 | 1.5A
+| J12 | - Genset Current
+Field Winding
+| Input | (Wake-up on open) J25 - 2
++
+| Local | A
+| Return | J25 - 6 | J22
+| - Genset Voltage | Driver
+| These signals | Rating:
+| E-stop | go to the
+| Alternator | 4 Amps
+| Fused B+ | engine but
+Part numbers
+| PB | don’t go | J11 Mate: 0323-2161
+| Part numbers | Peak: 6
+| B | Remote E-stop PB (B)
+| through the | Sockets: 0323-2466 | J22 Mate: 0323-2226-03
+Amps
+| PCC controller. | -
+J11 - Engine
+| +5V | J11 - 1
+Terminal Block
+| Active Oil | Sense | J11 - 3
+| Relay B+ internally | Terminal | J12
+| - | 1 | L1 | L2 | L3 LN
+| Pressure Sender | Return | J11 - 2 | fused at 1.85A
+Block
+| Pilot Relay | Fused B+ | J20 | J12
+| - | 4
+| OR | J11 - 6 Relay B+
+| Harness | J12
+| - | 2 | 5A
+| Glow Plug | B+ Return | J20 | J12
+| - | 5
+CT’s
+| Passive Oil | Sense | J11 - 3 | J11 - 7
+| LS Out | Control
+| Harness | J12
+| - | 3
+Only
+| Pressure Sender | Return | J11 - 2
+| E-stop B+ | Basic | J12
+| - | 6
+| OR | Power
+| Customer | Don’t connect
+| OR | J11 - 6
+| Relay B+ | N in Delta
+| Input | J11 - 3
+| Ignition | configuration
+| Low Oil Pressure | Return | J11 - 2
+| Module | J22
+| - | 1
+| Switch | J11 - 7
+| LS Out | Control | J22
+| - | 2
+Use L1/L2/N
+| for 1 phase | J22
+| - | 3
+| Coolant | 3rd Party
+| applications | J22
+| - | 4
+| Temperature | Sense | J11 - 11 | J11 - 5
+| Governor PWM + | Fuel Actuator
+| Sensor | Return | J11 - 12 | J11 - 4
+| Governor PWM - | Module
+| (Onan Type) | (20mA Max)
+OR
+| Mag | Fused
+| B+ | Use alternator center taps | L-L 600
+| Volt | Max
+| Pick-up | + | J11 - 9 | J11 - 5
+| Governor PWM + | J1 | -2
+| Fuel | or a transformer
+| - | J11 - 10 | J11 - 4
+| Governor PWM - | J1 | -1 | J1 - 4
+| Act. | LS Driver
+| Actuator | if LL voltage > 240 VAC
+| Shield | J11 - 8 | J1 - Gov PS | (6 Amps Max)
+Shunt Applications
+| Use Shielded | Twisted Pair
+| for | Mag PU
+E-stop B+
+| Power | Gov PS Power | J1 | -3 | J18
+| - AVR Power | 10 Amp
+OR
+| B+ Return | Gov PS Power | J18
+| - | 1
+| J1 | -5
+| J18 | - | 2
+| PMG Applications | P2
+Part numbers
+| J18 Mate: 0323-2444 | J18
+| - | 3
+| Sockets: 0323-1200 | PMG
+| AUX 104 | Part numbers
+(optional)
+| J17 Mate: 0323-2098 | P4
+| GOVERNOR POWER STAGE | Sockets: 0323-1200 | P3
+| Part numbers | J17
+- AVR Control
+| Aux 104: 0327-1507 | J17
+| - | 2
+| J1 Mate: 0323-2216 : Sockets: 0323-1200 | J17
+| - | 1
+Our energy working for you.™
+www.cumminspower.com
+| ©2007|Cummins Power Generation Inc.|All rights | reserved|Specifications subject to change without notice|Cummins Power
+| Generation | A
+| nd | Cummins
+| are registered trademarks of Cummins Inc. | PowerCommand, InPower and “Our
+| energy | working for you.” are trademarks of Cummins Power Generation. Other company, product, or service names
+may be trademarks or service marks of others.
+S-1567 (9/07) Page 8 of 10
+Our energy working for you.™
+www.cumminspower.com
+| ©2007|Cummins Power Generation Inc.|All rights | reserved|Specifications
+| subject | to
+| change | without
+| notice|Cummins | Power
+| Generation | A
+| nd | Cummins
+| are | registered
+| trademarks | of
+| Cummins | Inc.
+| PowerCommand, InPower and “Our energy working for you.” are trademarks of Cummins Power Generation. | Other company, product, or service names
+may be trademarks or service marks of others.
+S-1567 (9/07) Page 9 of 10
+| PowerCommand 1.2 Customer | CCS WD
+Connections:
+Part numbers
+| TB1 | -
+| Basic | TB 1 Mate: 0323-2434
+Terminal
+Block
+| E-stop | B+ Power | J11, J20
+Harness
+These signals
+| go to the | Local
+| E-stop PB | J25
+| PCC Net | customer but
+| (B) | Harness
+| Input (Wake-up on open)TB1 - 16 | TB1 - 1
+| PCC Net A (+) | - RS485
+don’t go
+| Remote A | Return | TB1 - 15 | TB1 - 2
+| PCC Net B (-) | - RS485
+| Devices | through the | PCC 1302 Baseboard
+| TB1 - 3 | PCC Net B
+| Shield | PCC controller.
+| E-stop | (See Customer
+-
+| PB | Local E-stop PB (B)
+PCC Net page)
+| B | E-stop B+ Power
+(Remove jumper
+| if not used) | Remote
+| Input | TB1
+| - | 11 | TB1
+| - | 6
+Relay NO
+| Customer | Relay Output
+| Start | Return | TB1
+| - | 10 | TB1
+| - | 7
+| Relay Com | Output #1
+| Ratings: | Low Side
+| See Application Notes | (Wake-up) | 3.5 A,
+Driver Output
+| section for high level | Customer
+| Input | TB1
+| - | 12 | 30VDC,
+Ratings:
+| Return | TB1
+| - | 13 | TB1
+| - | 8
+| Relay NO | Customer | 250VAC | 250mA,
+| E-stop circuit | Input #1 | TB1
+| - | 9
+| Relay Com | 3A Inrush,
+Output #2
+| Customer | Input | TB1
+| - | 14 | 30 VDC,
+| Input #2 | Return | TB1
+| - | 15 | 100uA OFF
+| TB1 - 4 | Low Side Driver
+| Ready To | state leakage
+Load Output
+| TB1 | - | 5
+| + | Customer fused
+Battery Supply
+| TB1 | - | 10
+| Return | (3A max)
+| + | -
+Items in dashed lines
+| Battery | represent internal
+PCC circuitry.
+| TB15 | -
+Modbus/PC Tool
+Part numbers
+TB 15 Mate: 0323-2192-04
+| System Wakeup: | PCC Net
+Ground if the PCC
+| control system is to | Devices
+always stay awake.
+(See Customer -
+| TB15 - 5 | System Wake-up
+PCC Net page)
+| TB15 | - | 3 | RS485 (+)
+| (+) | Modbus
+| 120 | 120 ohm terminated
+| TB15 | - | 4
+| Ohm | RS485 (-)
+(-)
+| TB15 | - | 1
+Shield
+Only terminate shield
+on one end
+OR
+| PC Tool Harness | PC Tool
+Part numbers
+PC Tool Harness kit: 0541-1199
+Our energy working for you.™
+www.cumminspower.com
+| ©2007|Cummins Power Generation Inc.|All rights | reserved|Specifications
+| subject | to
+| change | without
+| notice|Cummins | Power
+| Generation | A
+| nd | Cummins are registered trademarks of Cummins Inc. PowerCommand, InPower and “Our energy working for you.”
+| are | trademarks of Cummins Power Generation. Other company,
+product, or service names
+may be trademarks or service marks of others.
+S-1567 (9/07) Page 10 of 10

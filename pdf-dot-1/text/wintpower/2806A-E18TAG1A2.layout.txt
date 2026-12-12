@@ -1,0 +1,477 @@
+Technical Data                                                                                     @Perkins®
+
+2800 Series                                                                                        2806A-E18TAG1A
+                                                                                                     2806A-E18TAG2
+ Diesel Engine - ElectropaK
+
+Basic technical data                                                                               Cyclic irregularity for engine/flywheel maximum:
+
+Number of cylinders .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 6       1500 rev/min                      0,0192
+Cylinder arrangement ... ... ... ... ... ... ... ... ... ... ... .. Vertical, in line
+Cycle. ... ... ... ... ... ... ... ... ... ... ... .. 4 stroke, compression ignition               1800 rev/min                      0,01163
+Induction system... ... ... ... Turbocharged, air to air charge cooling
+Compression ratio. ... ... ... ... ... ... ... ... ... ... ... ... . 14·5:1 Nominal                Ratings
+Bore .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 145 mm
+Stroke ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 183 mm      Steady state speed stability at constant load . ... ... ... ... ... ± 0·25%
+Cubic capacity .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 18,13 litres         Electrical ratings are based on average alternator efficiency and
+Direction of rotation... ... ... ... ... Anti-clockwise viewed on flywheel                         are for guidance only (0.8 power factor being used).
+Firing order ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1, 5, 3, 6, 2, 4
+Cylinder 1.. ... ... ... ... ... ... ... ... ... ... ... ... ... furthest from flywheel            Operating point
+
+Total weight ElectropaK                                                                            Engine speed . ... ... ... ... ... ... ... ... ... ... ... ... .. 1500/1800 rev/min
+                                                                                                   Cooling water exit temp.. ... ... ... ... ... ... ... ... ... ... ... .. 88 - 103 °C
+-dry ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .2050 kg
+-wet ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .2158 kg  Fuel data
+
+Overall dimensions                                                                                 To conform to ... ... ... ... ... ... ... ...BS2869 class A2 or BS EN590
+
+-height ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 1807,5 mm       Noise
+-length... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 2545 mm
+-width ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 1536 mm       Estimated sound pressure levels:  105,3 dB(A)
+                                                                                                    1500 rev/min
+Moment of inertia (mk²)
+                                                                                                   1800 rev/min                      108,0 dB(A)
+-flywheel @ 1500 rev/min . ... ... ... ... ... ... ... ... ... ... ... 4,74 kgm²
+-engine @ 1500 rev/min ... ... ... ... ... ... ... ... ... ... ... ... .. 2,31 kgm                 Note: Noise level represents highest recorded at 1500 and 1800 rev/min repectively
+-flywheel @ 1800 rev/min . ... ... ... ... ... ... ... ... ... ... ... 4,74 kgm²
+-engine @ 1800 rev/min ... ... ... ... ... ... ... ... ... ... ... ... .. 2,70 kgm                 Test conditions
+
+Performance                                                                                        Air temperature .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 25 °C
+                                                                                                   Barometric pressure... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 100 kPa
+Note: All data based on operation to ISO 3046/1, BS5514 and DIN                                    Relative humidity ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 30%
+6271standard reference conditions.                                                                 Air inlet restriction at maximum power (nominal) ... ... ... ... 2,5 kPa
+                                                                                                   Exhaust back pressure at maximum power (nominal) ... ... ... 6 kPa
+                                                                                                   Fuel temperature (inlet pump) ... ... ... ... ... ... ... ... ... ... ... ... 40 °C
+
+                                                                                                   Note: If the engine is to operate in ambient conditions other than
+                                                                                                   those of the test conditions, suitable adjustments must be made for
+                                                                                                   these changes
+General installation
+
+2806A-E18TAG1A
+
+                                                              Type of operation and application
+
+Designation                               Units   Prime       Standby                     Prime       Standby
+
+                                                  50 Hz @ 1500 rev/min                    60 Hz @ 1800 rev/min
+
+Gross engine power                         kWb    539,7       592,7                       567,7       623
+Fan, battery and alternator power          kWm
+Restriction losses                         kWm           9                                       15
+Nett engine power                          kWm
+BMEP gross                                  kPa   9,1         9,9                         9,5         10,3
+Combustion air flow                       m³/min
+Exhaust gas temperature (after turbo)             522         574                         543         598
+Exhaust gas flow                             °C
+Boost pressure ratio                      m³/min  2381        2615                        2087        2290
+Overall thermal efficiency (nett)
+Friction power and pumping losses             -   34          36                          43          45
+Mean piston speed                            %
+Engine coolant flow                        kWm    568         571                         481         489
+Cooling fan airflow                         m/s
+                                             l/s  96.0        104                         109         118
+Typical gen set electrical output 0.8 pf  m³/min
+                                           kWe    2,81        3,07                        2,97        3,18
+Assumed alternator efficiency               kVa
+                                             %    42,8        42,4                        43,1        42,7
+
+                                                         20                                      34
+
+                                                         9                                       11
+
+                                                         6,1                                     7,2
+
+                                                         702                                     852
+
+                                                  480         528                         500         550
+
+                                                  600         660                         625         687
+
+                                                         92                                      92
+
+Note: Quoted gross engine power includes an allowance of 1·5% for installation variance
+
+2806A-E18TAG2
+
+                                                              Type of operation and application
+
+Designation                               Units   Prime       Standby                     Prime       Standby
+
+                                                  50 Hz @ 1500 rev/min                    60 Hz @ 1800 rev/min
+
+Gross engine power                         kWb    584         628                         567,7       623
+Fan, battery and alternator power          kWm
+Restriction losses                         kWm           9                                       15
+Nett engine power                          kWm
+BMEP gross                                  kPa   9,8         10,4                        9,5         10,3
+Combustion air flow                       m³/min
+Exhaust gas temperature (after turbo)             565         609                         543         598
+Exhaust gas flow                             °C
+Boost pressure ratio                      m³/min  2576        2770                        2087        2290
+Overall thermal efficiency (nett)
+Friction power and pumping losses             -   37          40                          43          45
+Mean piston speed                            %
+Engine coolant flow                        kWm    555         553                         481         489
+Cooling fan airflow                         m/s
+                                             l/s  106         114                         109         118
+Typical gen set electrical output 0.8 pf  m³/min
+                                           kWe    3,04        3,22                        2,97        3,18
+Assumed alternator efficiency               kVa
+                                             %    42,6        42,0                        43,1        42,7
+
+                                                         20                                      34
+
+                                                         9                                       11
+
+                                                         6,1                                     7,2
+
+                                                         702                                     852
+
+                                                  520         560                         500         550
+
+                                                  650         700                         625         687
+
+                                                         92                                      92
+
+Note: Quoted gross engine power includes an allowance of 1·5% for installation variances
+
+Rating definitions
+
+Prime power
+
+Variable load. Unlimited hours usage with an average load factor of 80% of the published Prime Power rating over each 24 hour period.
+A 10% overload is available for 1 hour in every 12 hours operation
+
+Standby power
+
+Variable load. Limited to 500 hours annual usage up to 300 hours of which may be continuous running. No overload is permitted.
+
+Emissions statement
+
+All 2806A ratings are optimised for ‘best fuel consumption’ and do not comply to Harmonised International Regulation Emission Limits.
+More information on these statements can be obtained by contacting the applications department at Perkins Engines Company Limited.
+Energy balance                              Units                                 Prime   Standby       Prime  Standby
+
+2806A-E18TAG1A                               kWt                                  50 Hz @ 1500 rev/min  60 Hz @ 1800 rev/min
+                                            kWb
+                     Designation            kWm                                   1276,8  1391,7        1328   1465
+                                             kWt
+ Energy in fuel                              kWt                                  540     593           568    623
+ Energy in power (gross)                     kWt
+ Energy to Fan and restriction losses        kWt                                  18,1    18,9          24,5   25,3
+ Energy to coolant and lubricating oil
+ Energy to exhaust                          Units                                 208     222           166    190
+ Energy to charge cooler
+ Energy to radiation                         kWt                                  410,7   442,1         441    482
+                                            kWb
+2806A-E18TAG2                               kWm                                   80      94            113    125
+                                             kWt
+                     Designation             kWt                                  38      42            40     44
+                                             kWt
+ Energy in fuel                              kWt                                  Prime   Standby       Prime  Standby
+ Energy in power (gross)
+ Energy to Fan and restriction losses                                             50 Hz @ 1500 rev/min  60 Hz @ 1800 rev/min
+ Energy to coolant and lubricating oil
+ Energy to exhaust                                                                1374,3  1485,7        1328   1465
+ Energy to charge cooler
+ Energy to radiation                                                              584     628           568    623
+
+                                                                                  18,8    19,4          24,5   25,3
+
+                                                                                  202     219           166    190
+
+                                                                                  447     484           441    482
+
+                                                                                  100     110           113    125
+
+                                                                                  41      45            40     44
+
+Cooling system                                                                    Radiator
+
+Recommended coolant: 50% clean water with 50% Perkins ELC.                        -face area ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...1,75 m²
+Where there is no likelihood of ambient temperature below 10 °C,                  Rows and material... ... ... ... ... ... ... ... ... ... ... ... ... ... 2 Aluminium
+clean ‘soft’ water may be used, treated with 1% by volume of                      Fins per inch ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 15
+Perkins inhibitor in the cooling system. The inhibitor is available
+from Perkins.                                                                     Width and height of matrix
+Nominal jacket water pressure in crankcase . ... ... ... ... ... 280 kPa
+Maximum top tank temperature (standby) . ... ... ... ... ... ... . 103 °C         -height . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1260 mm
+Thermostat operating range... ... ... ... ... ... ... ... ... ... ... 88 - 98 °C  -width... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1390 mm
+Ambient cooling clearance maximum duct allowance and resultant                    Total coolant capacity (radiator and engine) ... ... ... ... ... .. 61 litres
+minimum airflow (standby power). Based on air temperature at fan                  Pressure cap setting ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 70 kPa
+10 °C above ambient
+                                                                                  Charge cooler, integral with radiator
+    Duct    Ambient     Min              Ambient     Min
+Allowance  Clearance  Airflow           Clearance  Airflow                        Face area ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .1,623 m²
+                      m³/min                       m³/min                         Rows and material... ... ... ... ... ... ... ... ... ... ... ... ... ... 1 Aluminium
+    kPa         °C                           °C                                   Fins per inch ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 14
+
+      0    1500 rev/min                 1800 rev/min                              Width and height of matrix
+    0,13
+    0,19   49         702               54         852                            -height . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1390 mm
+    0,25                                                                          -width... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1180 mm
+           46         660               52         804
+                                                                                  Coolant pump
+           42         630               52         792
+                                                                                  Speed .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 18 x e rev/min
+           37         606               51         762                            Method of drive ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... Gear
+
+                                                                                  Fan
+
+                                                                                  Type ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... Pusher
+                                                                                  Drive ratio ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 0,8 : 1
+                                                                                  Diameter.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 965 mm
+                                                                                  Number of blades ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 9
+                                                                                  Material ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... Plastic
+Lubrication system                                                                                Electrical system
+
+Recommended SAE viscosity                                                                         Type ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... Insulated return
+                                                                                                  Alternator output . ... ... ... ... ... ... ... ... ... ... ... ...24 volts / 70 amps
+A single or multigrade oil must be used which conforms to API CG4                                 Starter motor power ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 9 kW
+or APEA E5.                                                                                       Number of teeth on flywheel... ... ... ... ... ... ... ... ... ... ... ... ... .. 136
+                                                                                                  Number of teeth on starter motor ... ... ... ... ... ... ... ... ... ... ... ... 11
+                                             Viscosity grade                                      Minimum cranking speed ... ... ... ... ... ... ... ... ... ... ... . 115 rev/min
+                                                                                                  Pull-in current of starter motor solenoid . ... ... ... ... ... ... .. 49 amps
+                                       15W-40                                                     Hold-in current of starter motor solenoid ... ... ... ... ... ... ... 6 amps
+
+                                       10W-40                                                     Engine management system
+
+                                       10W-30                                                     Full electronic engine management system controlling:
+                                                                                                       Speed governing
+                                         5W-40                                                         Air / Fuel ratio
+                                                                                                       Start sequence
+                                         5W-30                                                         Engine Protection and diagnostics.
+
+                                         0W-40                                                    Starting requirements
+
+                                         0W-30                                                    Temperature
+                                                                                                       range
+                                         0W-20
+                                                                                                  Down to -10 °C  Oil:                    15W / 40 API CG4
+  -50 -40 -30 -20 -10 0 10 20 30 40 50 60                                                              (14 °F)    Starter:                               24 Volt
+                                   Ambient Temperature Deg C                                                      Battery:
+                                                                                                                  Max breakaway current:      2 x 12V 128 Ah
+Lubricating oil capacity                                                                                          Cranking Current:                1400 Amps
+                                                                                                                  Aids:                              700 Amps
+Total system.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .62 litres                                                     Not required
+Sump maximum ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .53 litres
+Sump minimum ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .45 litres                           Oil:                    0W / 30 API CG4
+
+Lubricating oil temperature (sump)                                                                                Starter:                               24 volt
+
+Normal... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 95 °C   Down to -25 °C  Battery:                2 x 12V 128 Ah
+Maximum... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 113 °C           (-13 °F)
+                                                                                                                  Max breakaway current:  1400 Amps
+Lubricating oil pressure
+                                                                                                                  Cranking Current:                      600 Amps
+At rated speed... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 420 kPa
+Minimum ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 200 kPa                       Aids:                   Block heater to 45 °C
+Oil relief valve opens. ... ... ... ... ... ... ... ... ... ... ... ... ... ... 620 kPa
+Oil filter spacing. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 30 µm     Notes:
+Sump drain plug tapping size ... ... ... ... ... ... ... ... ... ... . 1 in NTPF
+Oil pump speed and method of drive ... 1,16 x engine speed, gear                                       The battery capacity is defined by the 20 hour rate at 0 °C
+Oil pump flow 1500/1800 rev/min.. ... ... ... ... . 2,90 / 3,48 litres/sec
+Oil consumption as a percentage of full load fuel                                                      The oil specification should be for the minimum ambient
+-less than... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 0,1%       temperature as the oil will not be warmed by the immersion
+                                                                                                       heater
+Normal operating angles
+                                                                                                       The breakaway current is dependant on the battery capacity
+Front and rear ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 7° maximum                available. Cables should be capable of handling the transient
+side tilt ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 7° maximum         current which may be up to double the steady cranking current.
+Induction system                                                                                 Typical fuel consumption
+
+Air intake restriction ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 3,7 kPa       2806A-E18TAG1
+Maximum restriction (dirty filter) . ... ... ... ... ... ... ... ... ... ... 6,4 kPa
+Air filter type:                                                                                 Fuel consumption calculated on engine nett rated powers
+-1500 rev/min . ... ... ... ... ... ... ... Paper element 457 mm Diameter
+-1800 rev/min . ... ... ... ... ... ... ... Paper element 533 mm Diameter                               Rating         g/kWh             Litres/hr.
+
+Exhaust system                                                                                                    1500     1800          1500  1800
+
+Exhaust outlet size (internal).. ... ... ... ... ... ... ... ... ... ... ... 202 mm              Standby          201         203        134   141
+Maximum exhaust back pressure for total system . ... ... ... 6,9 kPa
+For recommended pipe sizes, see installation manual.                                             Prime+ 10%       201         203        134   141
+
+Fuel system                                                                                      Prime            203         202        123   127
+
+Type of injection system ... ... ... ... ... ... ... ... ... ... ... ... ... ... MEUI            At 75% of Prime  199         201        90    95
+Fuel injector pressure ... ... ... ... ... ... ... ... ... ... ... ... ... .. 200 MPa
+                                                                                                 At 50% of Prime  203         210        61    66
+Fuel lift pump
+                                                                                                 2806A-E18TAG2
+Delivery per hour at 1500/1800 rev/min . ... ... 413 / 457 litres/hour
+Fuel delivery pump                                                                               Fuel consumption calculated on engine nett rated powers
+-delivery pressure .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...600 kPA
+-maximum suction head. ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 3 m                    Rating         g/kWh             Litres/hr.
+-maximum pressure head .. ... ... ... ... ... ... ... ... ... ... ... ... ... .. 4 m
+                                                                                                                  1500     1800          1500  1800
+Governor
+                                                                                                 Standby          203         203        143   141
+Govenor type . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . electronic
+to conform to . ... ... ... ... ... ... ..ISO 8528-5 Class G3 steady state                       Prime + 10%      203         203        143   141
+
+Fuel filtration level                                                                            Prime            202         202        132   127
+
+Primary .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 10 µm  At 75% of Prime  198         201        97    95
+Secondary . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 2 µm
+                                                                                                 At 50% of Prime  201         210        66    66
+
+                                                                                                 Note: Assumed fuel density 0,862 kg/l.
+                                                            FAN GUARD REMOVED                CRANKCASE BREATHER                                                         2806A-E18TAG1A and 2806A-E18TAG2 - left hand side
+                                                            FOR CLARITY                      CONNECTION SIZE:
+                                                                                             ø44.45 (1.75")
+                                                                 FRONT LIFTING BRACKET
+                                                                                                  REAR FACE
+                                                                                                     OF BLOCK
+
+                                                                                                                             REAR LIFTING BRACKET
+                                                                                                                                                           AIR CLEANER
+
+                                                FAN                                                                                                   EVACUATOR
+
+                390                                                                                                      TAPPING SIZE IN ELBOW 1/4-18 NPTF
+                       262 255                                                                                           EMC
+                                                                                                                         TYPE: ADEM 4
+CRANKSHAFT                                                                                                               HAND PRIMING
+                                                                                                                         PUMP
+                                                                                                                          FUEL RETURN
+                                                                                                                          NO. 6 PORT - 9/16-18-2B THD
+
+                                                                                                                 410
+
+                                                                                             219                 FUEL INLET
+
+         NO. 4 PORT - 7/16-20-2B THD                                                                             NO. 8 PORT - 3/4-16-2B THD
+3 HOLES TAPPED 1-11 1/2 NPTF THD
+                                                     341.5                              894
+2806A-E18TAG1A and 2806A-E18TAG2 - front view
+
+                                         1536OVERALL WIDTH
+                                           1486OVER RADIATOR
+
+                                    695                       695
+
+                           359                                                10 HOLES M8 X 1.25
+                                                                              WELD NUTS
+                           300
+                                                                               1260
+                           300                                                 OVER
+1807.5 1750                                                                   MATRIX
+OVERALL HEIGHT
+HEIGHTOVER RAD.                                 1512
+                                         COOLING GROUP SHOWN INCLUDING
+                           300           RADIATOR AND EXPANSION TANKS COVERS
+
+                           300
+                           57.3
+
+                                12
+                                             REAR FACE                             EXHAUST OUTLET ELBOW SYSTEM  TURBOCHARGER                      2806A-E18TAG1A and 2806A-E18TAG2 - right hand side
+                                                OF BLOCK                           PIPEWORK MUST BE ADEQUATELY
+                                                                                   SUPPORTED TO ENSURE THAT NO
+                                                                                   LOAD IS EXERTED ON ELBOW
+                                                                                   AND TURBOCHARGERS
+
+                                       648                                                                                    EXHAUST MANIFOLD
+                              TURBOCHARGER                                                                                            OIL FILLER
+
+                                                                               15                                             THERMOSTAT HOUSING
+
+887                      15°                                                                                                     WATER PUMP
+        785            ø 203                                                                                                     12
+                  701
+
+                       CRANKSHAFT
+                                        435
+
+                                                                        178.5      OIL PRESSURE TAPPING         DIPSTICK
+                                             OIL SAMPLING VALVE                            SIZE No. 6 PORT
+
+                                                           OIL COOLER              9/16-16-2B X 12 DEEP
+                                                         OIL FILTER
+2806A-E18TAG1A and 2806A-E18TAG2 - rear view
+
+652                                                                                   SAE "0" FLYWHEEL
+                                                                                      HOUSING
+                6 HOLES        11.25°         375
+M16 X 2 X 34 DEEP                                432                   165
+                                  375                                                 CRANKSHAFT
+    ON A 542.96 PCD                 432
+                                                                               432
+                     16 HOLES                                                              475
+M12 X 1.75 X 50 DEEP                                                                                532
+
+        ON A 679.45 PCD                               COOLANT DRAIN
+                                                      SIZE:G1/2
+2800 Series                                                                                                    2806A-E18TAG1A
+                                                                                                                 2806A-E18TAG2
+
+Engine mounting
+
+Maximum bending moment
+-at rear face of the engine crankcase ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1356 Nm
+
+Position of centre of gravity (bare dry engine)
+
+Forward of the rear face of the engine crankcase . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..550 mm
+Above crankshaft centre line.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..250 mm
+
+Weight of engine and cooling system
+
+Engine (bare dry) ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 1832 kg
+Radiator (dry) . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 200 kg
+
+Typical load acceptance
+
+2806A-E18TAG1A and 2806A-E18TAG2
+
+                        1500 rev/min                                                                 1800 rev/min
+
+               Load on                                                Load off              Load on                 Load off
+
+Prime %  Transient %    Speed     Transient %                           Speed         Transient %    Speed     Transient %    Speed
+             speed    recovery        speed                           recovery            speed    recovery        speed    recovery
+            change    time (sec)     change                           time (sec)         change    time (sec)     change    time (sec)
+
+20       1,8            1,2       1,5                                           1,0   1,3            1,0       1,1            1,0
+
+40       3,6            1,4       3,1                                           1,2   2,6            1,5       2,2            1,5
+
+60       6,4            2,2       4,8                                           1,6   4,4            2,1       3,3            1,8
+
+70       9,8            2,8       5,9                                           1,8   6,1            2,7       4,2            1,8
+
+80       13,5           2,9       6,5                                           1,9   8,1            3,0       4,8            1,8
+
+100      22,1           3,7       8,3                                           2,2   12,7           3,5       5,9            2,0
+
+The above figures were obtained under test conditions as follows:
+Engine block temperature: . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 45 °C
+Minimum ambient temperature .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 10 °C
+Governing mode ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... Isochronous
+Alternator inertia. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 10,4 kgm²
+Under frequency roll off (UFRO) point set to . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1 Hz below rated frequency
+UFRO rate set to ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 2 % voltage / 1% frequency
+LAM on / off ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... off
+
+All tests were conducted using an engine installed and serviced to Perkins Engines Company Limited recommendations.
+
+Applied load is a percentage of generator electrical output using alternator efficiencies as published in the general installation section of
+this data sheet.
+
+The information given on Technical Data Sheets is for standard ratings only. For ratings other than shown contact Perkins
+Engines Company Limited, Stafford.
+
+The information given in this document is for guidance only.
+
+@Perkins®                                                             Distributed by                                                                                                                              Publication No. TPD1612E-2 April 2007© Perkins Engines Company Limited
+
+Perkins Engines Company Limited
+Peterborough PE1 5NA United Kingdom
+Telephone +44 (0) 1733 583000
+Fax +44 (0) 1733 582240
+www.perkins.com
+
+All information in the document is substantially correct at the time
+of printing but may be subsequently altered by the company.
+

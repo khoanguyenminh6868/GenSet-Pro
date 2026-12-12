@@ -1,0 +1,335 @@
+| DSECONTROL | ® | ®
+MONITORING
+WITH
+INTELLIGENCE.
+| DSE7310 & DSE7320 | SPECIFICATION
+AUTO START & AUTO MAINS FAILURE CONTROL MODULES (COMMUNICATIONS & EXPANSION)
+DC SUPPLY
+CONTINUOUS VOLTAGE RATING
+8V to 35V Continuous
+CRANKING DIP PROTECTION
+Able to survive 0V for 50mS, providing supply
+was at least 10V before dropout and supply
+recovers to 5V. This is achieved without the need
+for internal batteries
+CHARGE FAIL/ EXCITATION
+0V to 35V fixed power source 2.5W
+MAXIMUM STANDBY CURRENT
+160mA at 12V 80mA at 24V
+MAXIMUM OPERATING CURRENT
+340mA at 12V 160mA at 24V
+ALTERNATOR INPUT
+| The DSE7310 and DSE7320 are | FEATURES
+| • | Automatic sleep mode
+RANGE
+| control modules for single gen-set | • Backed up real time clock
+| • | Easy access, configurable | 15V - 333V (L-N) 50Hz - 60Hz
+| applications. The modules have | • 132 x 64 pixel LCD display
+| diagnostics page shows summary | (Minimum 15V AC Ph-N)
+| been developed from the | • Configurable display languages
+| of output states | ACCURACY
+| successful DSE5310 and DSE5320 | • Five-key menu navigation
+| • | Improved programmable event log | 1% of full scale true RMS sensing
+| Series and incorporate a number | • Fully configurable via PC software | (250) showing date and time
+| of advanced features to meet the | • LED and LCD alarm indication
+| • | Manual fuel pump control
+SUPPORTED TOPOLOGIES
+| • Engine exercise mode | • | 3 alternative configurations | 3 phase 4 wire
+| most demanding on-site | • Configurable start & fuel outputs
+| • | Multiple date and time scheduler | 3 phase 3 wire
+| applications. | 3 phase 4 wire Delta
+| • kWh monitoring | • | 3 Programmable Maintenance | Single phase 2 wire
+| • Automatic load transfer | alarms with comms alert | 2 phase 3 wire L1 & L2
+| The DSE7310 is an Automatic Start | • Eight configurable digital inputs
+| • | Customisable status screens | 2 phase 3 wire L1 & L3
+| Control Module and the DSE7320 | • Six configurable outputs
+| • | Low fuel level alarm delay
+| is an Auto Mains (Utility) Failure | • Configurable timers and alarms
+| • | Charge alternator fail warning and | MAINS/UTILITY INPUT (DSE7320
+ONLY)
+| Control Module. Both modules | • Modbus RTU
+shutdown alarms with user
+| have been designed to start and | • Magnetic pick-up
+| programmable delay | RANGE
+| stop diesel and gas generating | • Selected front panel programming
+| • | Independent Earth fault trip | 15V - 333V (L-N) 50Hz - 60Hz
+| sets that include electronic and | • Multiple date and time exercise
+| • | Sleep mode | (Minimum 15V AC Ph-N)
+| non-electronic engines. The | scheduler
+| • | Load switching (Load shedding
+ACCURACY
+| DSE7320 includes the additional | • SMS messaging (additional
+| and dummy load outputs) | 1% of full scale true RMS sensing
+| capability of being able to monitor | external modem required)
+| • | Manual speed trim (on CAN
+| a mains (utility) supply. | • Power save mode
+| engines that support this feature) | SUPPORTED TOPOLOGIES
+| • User selectable RS232 & RS485 | •
+| Additional display screens to help | 3 phase 4 wire
+3 phase 3 wire
+| Both modules include USB, RS232 | communications
+| with modem diagnostics | 3 phase 4 wire Delta
+| and RS485 ports as well as | • DSENet® compatible
+| • | Security levels – PC software has | Single phase 2 wire
+| dedicated DSENet® terminals for | • Ethernet communications via
+| password system to control | 2 phase 3 wire L1 & L2
+2 phase 3 wire L1 & L3
+| expansion device connectivity. | DSE860/865
+access to PC software features
+| • Multiple date and time | •
+Operator configurable virtual LEDs
+| The modules are simple to | maintenance scheduler
+| visible in SCADA | CT’S
+| operate and feature a user- | • Configurable display pages
+| friendly menu layout for improved | • Programmable load
+| NEW FEATURES | BURDEN
+| shedding/acceptance | • Additional programmable logic | 0.5VA
+| clarity. Enhanced features include | • Preventative maintenance
+• Improved modem diagnostics
+| a real time clock for enhanced | PRIMARY RATING
+| event and performance | • kW overload protection | • Remote control sources (10) can | 1A - 8000A (user selectable)
+| monitoring, ethernet | • Unbalanced load protection
+| be accessed via SCADA | SECONDARY RATING
+| communications for low cost | • Flexible sender input
+| • Additional electrical trip options | 1A or 5A secondary (user selectable)
+| monitoring, mutual standby | • Configurable SCADA output page
+• Additional start delay functions
+| • True dual mutual standby with load | • Oil pressure values from additional
+ACCURACY OF MEASUREMENT
+| (DSE7310 only) to reduce engine | balancing timer (DSE7310 only)
+| engines | 1% of full load rating
+| wear and tear and preventative | • Fan control for additional cooling
+• Front panel editing of scheduler
+| maintenance features to detect | RECOMMENDATIONS
+| • ‘Protections Disabled’ facility | • Displays kW as % of rated kW | Class 1 required for instrumentation
+| engine part faults prior to a major | • Fuel usage monitoring and low
+| setting | Protection class required if using for protection
+| problem occurring. | fuel alarm
+• Support for up to three remote
+| display units | Continued on page 2
+| BENEFITS | DSENET®
+| SPECIFICATION | • 132 x 64 pixel ratio makes information easy to read
+DSENet® is a collection of expansion
+| • Real time clock provides accurate event logging | modules that have been created to
+| MAGNETIC PICKUP | • PC software is license free
+work with DSENet® compatible
+| • Set maintenance periods can be configured to maintain optimum engine | control modules. DSENet® allows up
+| VOLTAGE RANGE | performance | to 20 different expansion devices to
+| +/- 0.5V minimum (during | cranking)
+| to | 70V
+| peak | • Ethernet communications provides advanced remote monitoring at low cost
+be used at a time. The expansion
+| • Modules can be integrated into building management systems | modules available are:
+| FREQUENCY RANGE | • Preventative maintenance avoids expensive engine down time
+| 10,000 Hz (max) | • Advanced PCB layout ensures high reliability
+| • | DSE2157 Relay Output Expansion
+| • Robust design | Module
+| OUTPUTS | • Extensive performance monitoring
+| • | DSE2130 Input Expansion Module
+| • | DSE2548 Annunciator Module
+| OUTPUT A (FUEL) | OPERATION
+Remote Display Module
+| 15 Amp DC at supply voltage | The modules are operated via the START, STOP, AUTO and MANUAL soft
+| • | DSE2510 Remote Display
+| touch membrane buttons on the front panel. The DSE7320 also has a TEST | • | DSE2520 Remote Display
+| OUTPUT B (START) | button. Both modules include load switch buttons. The main menu system is
+| 15 Amp DC at supply voltage | accessed using the five navigation buttons to the left of the LCD display.
+EVENT LOG
+| OUTPUTS C & D | The module includes a
+| 8 Amp 250V (Volt free) | CONFIGURATION
+comprehensive event log that shows
+| AUXILIARY OUTPUTS E,F,G,H | The modules can be configured using the front panel buttons or by using the | the most recent 250 alarm
+| 2 Amp DC at supply voltage | DSE Configuration Suite PC software and a USB lead.
+conditions and the date and time
+that they occurred. This function
+| COMMUNICATIONS | assists the user when fault finding
+| DIMENSIONS | The DSE7310 & DSE7320 have a number of different communication
+and maintaining a generating set.
+capabilities.
+| OVERALL | ELECTRONIC ENGINE
+| 240mm x 181.1mm x 41.7mm | SMS Messaging
+COMPATABILITY
+| 9.4” x 7.1” x 1.6” | When the module detects an alarm condition, it has the ability to send an
+• CAT
+| PANEL CUT-OUT | SMS message to a dedicated mobile number (s), notifying an engineer of the
+• Cummins
+| 220mm x 160mm | exact time, date and reason why the engine failed (GSM Modem and SIM
+• Deutz
+| 8.7” x 6.3” | Card required).
+• John Deere
+| Max panel thickness 8mm ( 0.3”) | • MTU
+| Remote Communications | • Perkins
+| ENVIRONMENTAL TESTING STANDARDS | When the module detects an alarm state, it dials out to a PC notifying the
+• Scania
+| user of the condition (Modem required). | • Volvo
+| ELECTRICAL SAFETY | • IVECO
+| BS EN 60950 | Remote Control
+• Generic
+| Safety of Information Technology Equipment, | The module can be controlled remotely using either a GSM Modem, Ethernet via
+• Plus additional manufacturers
+including Electrical Business Equipment
+DSE860/865 or via RS485. Using a modem allows the module to be controlled
+| ELECTRO MAGNETIC COMPATIBILITY | from any distance. Using RS485 limits the distance to 1km (0.6 miles).
+RELATED MATERIALS
+| BS EN 61000-6-2 | TITLE
+PART NO’S
+EMC Generic Immunity Standard for the
+| Industrial Environment | Building Management | DSE7xxx Manual | 057-074
+| BS EN 61000-6-4 | The module has been designed to be integrated into new and existing | DSE72xx/73xx PC
+| EMC Generic Emission Standard for the | building management systems, using RS485.
+| Software Manual | 057-077
+| Industrial Environment | DSE2130 Data Sheet | 053-060
+| TEMPERATURE (OPERATING) | PC Software | DSE2157 Data Sheet | 053-061
+| BS EN 60068 | The module has the ability to be configured and monitored from a remote | DSE2548 Data Sheet | 053-062
+| Test Ab to +70oC 60068-2-2 Hot | PC, using the PC software and a USB lead. | DSE860/865 Data
+| Test Ab to -30oC 60068-2-1 Cold | Sheet | 055-071
+| VIBRATION | INPUTS & OUTPUTS | DSE2510/20 Data
+| BS EN 60068-2-6 | Analogue inputs are provided for oil pressure, coolant temperature and fuel
+| Sheet | 055-074
+| Ten sweeps in each of three major axes | level. These connect to conventional engine mounted resistive sensor units
+| 5Hz to 8Hz @ +/-7.5mm, 8Hz to 500Hz @ 2gn | to provide accurate monitoring and protection facilities. They can also be
+| HUMIDITY | configured to interface with digital switch type inputs for low oil pressure and
+| BS 2011 part 2.1 60068-2-30 | high coolant temperature shutdowns. Eight user configurable digital inputs
+| Test Cb Ob Cyclic | are also included, plus one flexible sender.
+93% RH @ 40oC for 48 hours
+| SHOCK | Outputs are provided for fuel solenoid, start solenoid and six additional
+| BS EN 60068-2-27 | configurable outputs. On these configurable outputs a range of different
+| Three shocks in each of three major axes | functions, conditions or alarms can be selected.
+15gn in 11mS
+INSTRUMENTATION
+The modules provide advanced metering facilities, displaying the information on
+the LCD display. The information can be accessed using the five-key menu
+navigation to the left of the display.
+| 7310 | 7320
+| Generator Instruments | Generator Instruments
+| Volts, Hz, Amps, kW, kVA, Pf, kWh, kVAr, | Volts, Hz, Amps, kW, kVA, Pf, kWh, kVAr,
+| kVArh, KVAh | kVArh, KVAh
+| Engine Instruments | Engine Instruments
+| RPM, Oil Pressure, Coolant Temperature, | RPM, Oil Pressure, Coolant Temperature,
+| Hours Run, Charging Voltage, Battery Volts. | Hours Run, Charging Voltage, Battery Volts.
+| Electronic Engines | Electronic Engines
+| Enhanced Instrumentation and Engine ECU | Enhanced instrumentation and Engine ECU
+| diagnostics via electronic engine interface. | diagnostics via electronic engine interface.
+Mains/Utility Instruments
+Volts, Frequency, Amps (optional when
+CT’s are fitted load side of the line)
+ELECTRONIC ENGINE CAPABILITY
+®
+DSE7310 & DSE7320
+MECHANICAL INTERLOCK
+LOAD
+DSE7320 ONLY
+CT’s 1 AMP OR 5 AMP
+SECONDARY
+PROTECTION CLASS
+| P1 | P2
+| L1 | L1
+| S1 | S2
+| L2 | L2
+| FROM | L3 | L3
+FROM
+| GENERATOR | MAINS
+(UTILITY)
+| N | N
+| 2 AMP | 2 AMP
+| FUSES | FUSES
+| ELECTRICAL | INTERLOCK
+| G | M
+MPU
+| 51 | 52 | 53 | 55 | 54 | 43 | 44 | 45 | 46 | 56 | 57 | 41 | 42 | 39 | 40 | 28 | 29 | 30 | 47 | 48 | 49 | 50 | 7 | 24 | 22 | 23
+| CT1 | CT2 | CT3
+| N | COM
+| U | V
+| W | N
+| + | -
+| SCR | R
+| S | T
+| N | SCR
+| L1 | L2 | L3 | L1 | L2 | L3
+| RS485 | GENERATOR
+| MAINS | DSE NET
+| GEN | CURRENT
+| GEN | VOLTS
+| LOADING RELAY | LOADING
+| HIGH SPEED | MAINS
+| VOLTS | MPU
+| RS232 | RELAY(7320)
+PERIPHERAL LINK
+| A | OUTPUT D
+OUTPUT C
+| FLEXIBLE IF | (ALL MODELS)
+USB
+| B | J1939 IN USE
+SENDER COMMON
+| CRANK | FUEL (FLEXIBLE) | MODULE 7310/7320
+PROGRAMMING PORT
+| SCR | FUEL
+| O/P A | O/P B
+FLEXIBLE IF
+| J1939 IN USE | 4 FET
+OUTPUTS
+| ALT | FLEXIBLE
+| PLANT | +VE
+ENGINE ECU
+| BATTERY | WATER | 8 INPUTS
+| -VE | +VE
+| CHG | OIL
+| SCR | H
+L
+| 1 | 2 | 3 | 4 | 5 | 6 | 16 | 17 | 18 | 19 | 15 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 8 | 9 | 10 | 11 | 27 | 25 | 26
+| EMERGENCY STOP | E
+| F | G
+H
+| LOW OIL PRESSURE | COOLANT TEMP
+| FUEL LEVEL SENDER | SENDER
+| USER CONFIGURABLE -VE INPUT E | USER CONFIGURABLE -VE INPUT G
+| USER CONFIGURABLE +VE OUTPUT | USER CONFIGURABLE +VE OUTPUT | USER CONFIGURABLE +VE OUTPUT | USER CONFIGURABLE +VE OUTPUT
+| A | USER CONFIGURABLE -VE INPUT F
+USER CONFIGURABLE -VE INPUT H
+INPUT
+| MIN 2 AMP MAX 20 AMP | ANTI-SURGE FUSE | FUSE UPTO 32 AMPS
+| -VE | *NOTE
+| USER CONFIGURABLE | USER CONFIGURABLE -VE INPUT B | 2.
+| NOTE 1 | CONFIGURABLE -VE INPUT C
+| BATTERY | WL
+-VE INPUT D
+| CHARGE | USER
+CONFIGURABLE
+| FUEL | ALT
+*NOTE 2. 120 R TERMINATING RESISTOR
+MAY BE REQUIRED EXTERNALLY
+SEE ENGINE MANUFACTURERS LITERATURE
+CRANK
+USER
+| BATTERY NEGATIVE MUST BE GROUNDED | NOTE 1
+THESE GROUND CONNECTIONS MUST BE ON THE
+| TERMINALS SUITABLE FOR 22-16 AWG (0.6mm | - | 1.3mm
+| ) | ENGINE BLOCK, AND MUST BE TO THE SENDER BODIES.
+| FIELD WIRING | THE GROUND WIRE TO TERMINAL 15 MUST NOT BE
+USED TO PROVIDE A GROUND CONNECTION TO ANY
+| TIGHTENING TORQUE = 0.8Nm (7lb-in) | OTHER DEVICE
+| DEEP SEA ELECTRONICS PLC | TELEPHONE
+| EMAIL | ®
+| Highfield House | +44 (0)1723 890099
+sales@deepseaplc.com
+Hunmanby Industrial Estate
+| Hunmanby, North Yorkshire | FACSIMILE
+WEBSITE
+| YO14 0PH England | +44 (0)1723 893303
+www.deepseaplc.com
+| Registered in England & Wales No.01319649 | VAT No.316923457
+| DEEP SEA ELECTRONICS INC | TELEPHONE
+EMAIL
+| 3230 Williams Avenue | +1 (815) 316 8706
+sales@deepseausa.com
+Rockford
+| IL 61101-2668 USA | FACSIMILE
+WEBSITE
+| +1 (815) 316 8708 | www.deepseausa.com
+YOUR LOCAL DISTRIBUTOR.
+PENDING
+DEEP SEA ELECTRONICS PLC maintains a policy of continuous development and reserves the right to
+change the details shown on this data sheet without prior notice. The contents are intended for guidance only.
+This data sheet is printed on 9lives 55 Silk, which is produced with 55% recycled fibre from both pre
+and post-consumer sources, together with 45% virgin ECF fibre.
+055-051/10/09 (5)

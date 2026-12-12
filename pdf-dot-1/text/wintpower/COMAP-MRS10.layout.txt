@@ -1,0 +1,119 @@
+InteliLite®
+
+MRS 10/MRS 15
+
+Manual and Remote Controller
+
+                                                   Description
+
+                                                                                                                        InteliLite® MRS 10 and InteliLite®
+                                                                                                                        MRS 15 are new integrated
+                                                                                                                        controllers for engine control in manual
+                                                                                                                        and remote start applications, featuring
+                                                                                                                        full gen-set monitoring and protection.
+                                                                                                                        InteliLite® controllers are equipped with
+                                                                                                                        a powerful graphic display. Icons,
+                                                                                                                        symbols and bar graphs for intuitive
+                                                                                                                        operation together with high functionality
+                                                                                                                        set new standards in gen-set control.
+                                                                                                                        Special low temperature (IL-MRS 10-LT
+                                                                                                                        or IL-MRS 15-LT) version is also
+                                                                                                                        available, allowing the display to work
+                                                                                                                        up to -300C.
+
+Features                                n 3 phase Generator protections        Benefits
+                                          - Over-/under voltage
+n Support of engines equipped             - Over-/under frequency              n Less wiring and components
+  with Electronic Control Unit - J1939    - Current/voltage asymmetry          n Integrated solution
+  interface (IL-MRS 15 only)              - Overcurrent/overload               n Less engineering and programming
+                                                                               n Perfect price/performance ratio
+n Automatic or manual start/stop        n Analog oil pressure, water
+  of the gen-set                          temperature, fuel level, battery
+                                          voltage, engine speed (pick-up)
+n Push buttons for simple control,
+  lamp test                             n Configurable programmable inputs
+                                          and outputs
+n Graphic back-lit LCD display
+  128x64 pixels                         n Warm-up and cooling functions
+
+n 2 LED indicators                        RS232 interface (AT-LINK CONV
+                                          cable is necessary for IL-MRS 10)
+n Parameters adjustable via keyboard
+  or PC                                 n Modem communication support
+                                          (IL-MRS 15 only)
+n Generator measurements (50/60 Hz):
+  U1-U3, I1-I3, Hz, kW, kVAr, kWh       n Dimensions 180x120 mm (front panel)
+
+n Selectable protections alarm/         n Sealed to IP65
+  shutdown
+Manual and Remote Controller
+
+EMERGENCY STOP                                                                                                                   + 24VALARMPCMODEM             I-RD
+                                                                                                 BINARY OUTPUTS
+             5                                                POWER SUPPLY                                                                                     RS-232C
+6 BINARY INPUTS                                                    8 to 36 VDC                                                                                 INTERFACE (IL-MRS 15 ONLY)
+
+                ENGINE                                                                                             2                           CAN - J1939
+                                                                      +                                                                      I/O EXTENSION
+RELAY                                ANALOG                                                                                                 (IL-MRS 15 ONLY)         IG-IOM/IGS-PTM
+                                                                                                 4 BINARY OUTPUTS                                                        IGL-RA15
+D+ OUTPUTS INPUTS                                                                                (OPEN COLLECTOR)
+
+                                                                  IL-MRS 10/15
+
+                                                                               GENERATOR
+
+                                                                                      MEASUREMENT
+                                                                                  CURRENT VOLTAGE
+
+AUX. ALTERNATOR                                               3ph 3ph
+   PREEXCITATION                                                              J1939
+
+             FUEL SOLENOID
+                    STARTER
+                             OIL PRESSURE
+                                  WATER TEMP
+                                       FUEL LEVEL
+                                              RPM
+
+      ENGINE                                                                                                     MAINS
+     CONTROL
+                                                   GENERATOR                                                                                                   LOAD
+        UNIT
+
+DIESEL/GAS ENGINE
+
+The Chart of Functions of InteliLite® Controllers
+
+FUNCTIONS/CONTROLLERS                        IL-MRS 10 IL-MRS 15                     IL-MRS 11 IL-MRS 16                                                       IL-AMF 20                   IL-AMF 25
+
+Binary inputs/outputs                        6 / 6            6 / 6                  6 / 6                                              6 / 6                  7 / 7                       7 / 7
+Analog inputs                                3                3                      3                                                  3                      3                           3
+Pick-up
+AMF function                                 •                •                      •                                                  •                      •                           •
+Input configuration                                                                                                                                            •                           •
+Output configuration                         -                -                      -                                                  -                      •                           •
+Voltage measurement Gen./Mains                                                                                                                                 •                           •
+Current measurement                          •                •                      •                                                  •
+kW/kWh measurement                           •                •                      •                                                  •                      3ph / 3ph                   3ph / 3ph
+GCB/MCB control with feedback                                                                                                                                  3ph                         3ph, IDMT overcurrent
+Extension units                              3ph / -          3ph / -                3ph / -                                            3ph / -
+(periph.)                                    3ph              3ph, IDMT overcurrent  3ph                                                3ph, IDMT overcurrent  • / -                       • / •
+Communication interfaces                                                                                                                                       • / •                       • / •
+Modem support                                • / -            • / •                  • / -                                              • / •
+Battery charging alternator circuit                                                  •1)/ -                                             •1) / -                -                           IGL-RA15, IG-IOM,
+                                             - / -            - / -                                                                                                                        IGS-PTM
+                                             -                                       -                                                  IGL-RA15, IG-IOM,      RS2322)                     RS232, CAN3)
+                                                              IGL-RA15, IG-IOM,                                                         IGS-PTM                -
+                                             RS2322)          IGS-PTM                RS2322)                                            RS232, CAN3)                                       •
+                                             -                RS232, CAN3)           -                                                                         •                           •
+                                                                                                                                        •
+                                             •                •                      •                                                  •
+                                                              •
+
+Key: • included; - excluded                           Legend: IG-IOM/IGS-PTM: I/O extension modules
+                                                                  IGL-RA15: Remote annunciator
+      1) GCB control, but without feedback                        I-RD: Remote display
+      2) AT-LINK CONV cable necessary
+      3) CAN for periph.
+

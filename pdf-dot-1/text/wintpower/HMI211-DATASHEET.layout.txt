@@ -1,0 +1,368 @@
+Specification sheet
+
+PowerCommand®
+1.1 control
+system
+
+Description                                          Features
+
+The PowerCommand control system is a                 Easy to view: HMI 211RS for residential use.
+microprocessor-based generator set monitoring,       128 x 64 pixel graphic LED backlight LCD.
+metering and control system designed to meet
+the demands of today’s engine driven generator       Easy to use: Tactile buttons for generator set
+sets. The integration of all control functions into  start/stop. Residential Standby display for
+a single control system provides enhanced            convenient use.
+reliability and performance compared to              Modbus® interface: Eliminates need for
+conventional generator set control systems.          MODLON.
+These control systems have been designed and
+tested to meet the harsh environment in which        Progressive protective functions: Advanced
+gensets are typically applied.                       Overcurrent Protection – Generator set
+                                                     monitoring & protection.
+
+                                                     Digital voltage regulation: Single phase full
+                                                     wave SCR type regulator compatible with either
+                                                     shunt or PMSG systems.
+
+                                                     Digital engine speed governing: Provides
+                                                     isochronous frequency regulation.
+
+                                                     12 and 24 VDC battery operation.
+
+                                                     Automatic mains failure: Smooth & automatic
+                                                     transfer and re-transfer of load from utility to
+                                                     generator set & vice-versa.
+
+                                                     Exerciser clock: Runs generator set exerciser
+                                                     routines for dependability of operation.
+
+                                                     Warranty and service: Backed by a
+                                                     comprehensive warranty and worldwide
+                                                     distributor service network.
+
+                                                     Certification: Suitable for us on generator sets
+                                                     that are designed, manufactured, tested and
+                                                     certified to relevant UL, NFPA, ISO, IEC Mil Std.,
+                                                     CE and CSA standards.
+
+                                                     power.cummins.com
+
+©2017 Cummins Inc. | S-1566 (08/17)
+PowerCommand digital generator                             Configurable inputs and outputs - Four discrete inputs and
+set control                                                 two dry contact relay outputs.
+PCC 1302
+                                                           Warranty and service - Backed by a comprehensive warranty
+Description                                                 and worldwide distributor service network.
+The PowerCommand generator set control is suitable
+for use on a wide range of generator sets in non-          Certifications - Suitable for use on generator sets that are
+paralleling applications. The PowerCommand control is       designed, manufactured, tested and certified to relevant UL,
+compatible with shunt or PMG excitation style. It is        NFPA, ISO, IEC, Mil Std., CE and CSA standards.
+suitable for use with reconnectable or non-
+reconnectable generators, and it can be configured for    Base control functions
+any frequency, voltage and power connection from
+120-600 VAC Line-to-Line.                                 HMI capability
+Power for this control system is derived from the         Operator adjustments - The HMI includes provisions for many
+generator set starting batteries. The control functions   set up and adjustment functions.
+over a voltage range from 8 VDC to 30 VDC.                Generator set hardware data - Access to the control and
+                                                          software part number, generator set rating in kVA and
+Features                                                  generator set model number is provided from the HMI or
+ 12 and 24 VDC battery operation.                        InPowerTM.
+ Digital voltage regulation.                             Data logs - Includes engine run time, controller on time, number
+ Digital engine speed governing (where applicable) -     of start attempts.
+                                                          Fault history - Provides a record of the most recent fault
+  Provides isochronous frequency regulation.              conditions with control hours time stamp. Up to 10 events are
+ Full authority engine communications (where             stored in the control non-volatile memory.
+                                                          Alternator data
+  applicable) - Provides communication and control
+  with the Engine Control Module (ECM).                    Voltage (single or three phase Line-to-Line and Line-to-
+ Common harnessing - with higher feature Cummins           Neutral)
+  controls allows for easy field upgrades.
+ Generator set monitoring - Monitors status of all        Current (single or three phase)
+  critical engine and alternator functions.                kVA (three phase and total)
+ Digital genset metering (AC and DC).                     Frequency
+ Genset battery monitoring system - to sense and          Engine data
+  warn against a weak battery condition.                   Starting battery voltage
+ Engine starting - Includes relay drivers for starter,    Engine speed
+  fuel shut off (FSO), glow plug/spark ignition power      Engine temperature
+  and switch B+ applications.                              Engine oil pressure
+ Generator set protection - Protects engine and           Partial Full Authority Engine (FAE) data (where applicable)
+  alternator.                                              Service adjustments - The HMI includes provisions for
+ Advanced serviceability - using InPower™, a PC-
+  based software service tool.                              adjustment and calibration of generator set control functions.
+ Environmental protection - The control system is          Adjustments are protected by a password. Functions include:
+  designed for reliable operation in harsh                 Engine speed governor adjustments
+  environments. The main control board is a fully          Voltage regulation adjustments
+  encapsulated module that is protected from the           Cycle cranking
+  elements.                                                Configurable fault set up
+ Exerciser function – Routine exercising of generator     Configurable output set up
+  set.                                                     Meter calibration
+ Supports dual fuel control.                              Units of measurement
+ Automatic Mains Failure function built in generator
+  set controller. Modbus interface - for interconnecting
+  to customer equipment.
+
+                                                          power.cummins.com
+
+©2017 Cummins Inc. | S-1566 (08/17)
+Engine control                                                  Torque-matched V/Hz overload control - The voltage roll-off
+                                                                set point and rate of decay (i.e. the slope of the V/Hz curve)
+SAE-J1939 CAN interface to full authority ECMs (where           is adjustable in the control.
+applicable) - Provides data swapping between genset and
+engine controller for control, metering and diagnostics.        Protective functions
+
+12 VDC/24 VDC battery operations - PowerCommand will            On operation of a protective function the control will
+operate either on 12 VDC or 24 VDC batteries.                   indicate a fault by illuminating the appropriate status LED
+                                                                on the HMI, as well as display the fault code and fault
+Isochronous governing (where applicable) - Capable of           description on the LCD. The nature of the fault and time of
+controlling engine speed within +/-0.25% for any steady         occurrence are logged in the control. The service manual
+state load from no load to full load. Frequency drift will not  and InPower service tool provide service keys and
+exceed +/-0.5% for a 33 °C (60 °F) change in ambient            procedures based on the service codes provided.
+temperature over an 8 hour period.                              Protective functions include:
+
+Temperature dependent governing dynamics (with                  Battle short mode
+electronic governing) - Modifies the engine governing
+control parameters as a function of engine temperature.         When enabled and the battle short switch is active, the
+This allows the engine to be more responsive when warm          control will allow some shutdown faults to be bypassed. If a
+and more stable when operating at lower temperature             bypassed shutdown fault occurs, the fault code and
+levels.                                                         description will still be annunciated, but the genset will not
+                                                                shutdown. This will be followed by a fail to shutdown fault.
+Remote start mode - Accepts a ground signal from remote         Emergency stop shutdowns and others that are critical for
+devices to automatically start the generator set and            proper operation are not bypassed. Please refer to the
+immediately accelerate to rated speed and voltage. The          Control Application Guide or Manual for list of these faults.
+remote start signal will also wake up the control from sleep
+mode. The control can incorporate a time delay start and        Configurable alarm and status inputs
+stop.
+                                                                The control accepts up to four alarm or status inputs
+Remote and local Emergency stop - The control accepts a         (configurable contact closed to ground or open) to indicate
+ground signal from a local (genset mounted) or remote           a configurable (customer-specified) condition. The control
+(facility mounted) Emergency stop switch to cause the           is programmable for warning, shutdown or status indication
+generator set to immediately shut down. The generator set       and for labelling the input.
+is prevented from running or cranking with the switch
+engaged. If in sleep mode, activation of either Emergency       Emergency stop
+stop switch will wake up the control.
+                                                                Annunciated whenever either Emergency stop signal is
+Sleep mode - The control includes a configurable low            received from external switch.
+current draw state to minimize starting battery current draw
+when the genset is not operating. The control can also be       General engine protection
+configured to go into a low current state while in auto for
+Prime applications or applications without a battery            Low and high battery voltage warning - Indicates status of
+charger.                                                        battery charging system (failure) by continuously monitoring
+                                                                battery voltage.
+Engine starting - The control system supports automatic
+engine starting. Primary and backup start disconnects are       Weak battery warning - The control system will test the
+achieved by one of three methods: magnetic pickup,              battery each time the generator set is signaled to start and
+battery charging alternator feedback or main alternator         indicate a warning if the battery indicates impending failure.
+output frequency. The control also supports configurable
+glow plug control when applicable.                              Fail to start (overcrank) shutdown - The control system will
+                                                                indicate a fault if the generator set fails to start by the
+Cycle cranking - Configurable for the number of starting        completion of the engine crack sequence.
+cycles (1 to 7) and duration of crank and rest periods.
+Control includes starter protection algorithms to prevent the   Fail to crank shutdown - Control has signaled starter to
+operator from specifying a starting sequence that might be      crank engine but engine does not rotate.
+damaging.
+                                                                Cranking lockout - The control will not allow the starter to
+Time delay start and stop (cooldown) - Configurable for         attempt to engage or to crank the engine when the engine
+time delay of 0-300 seconds prior to starting after receiving   is rotating.
+a remote start signal and for time delay of 0-600 seconds
+prior to shut down after signal to stop in normal operation     Hydro mechanical fuel system engine protection
+modes. Default for both time delay periods is 0 seconds.
+                                                                Overspeed shutdown - Default setting is 115% of nominal.
+Alternator control
+                                                                Low lube oil pressure warning/shutdown - Level is
+The control includes an integrated line-to-line sensing         pre-set (configurable with InPower) to match the
+voltage regulation system that is compatible with shunt or      capabilities of the engine used. Control includes time
+PMG excitation systems. The voltage regulation system is        delays to prevent nuisance alarms.
+full wave rectified and has an SCR output for good motor
+starting capability. Major system features include:             High lube oil temperature warning/shutdown - Level is pre-
+                                                                set (configurable with InPower) to match the capabilities of
+Digital output voltage regulation - Capable of regulating       the engine used. Control includes time delays to prevent
+output voltage to within +/-1.0% for any loads between no       nuisance alarms.
+load and full load. Voltage drift will not exceed +/-1.5% for
+a 40 ºC (104 ºF) change in temperature in an eight hour         High engine temperature warning/shutdown - Level is pre-
+period. On engine starting or sudden load acceptance,           set (configurable with InPower) to match the capabilities of
+voltage is controlled to a maximum of 5% overshoot over         the engine used. Control includes time delays to prevent
+nominal level.                                                  nuisance alarms.
+
+The automatic voltage regulator feature can be disabled to      Low coolant temperature warning - Indicates that engine
+allow the use of an external voltage regulator.                 temperature may not be high enough for a 10 second start
+                                                                or proper load acceptance.
+
+                                                                Sensor failure indication - Logic is provided on the base
+                                                                control to detect analog sensor or interconnecting wiring
+                                                                failures.
+
+                                                                power.cummins.com
+
+©2017 Cummins Inc. | S-1566 (08/17)
+Full authority electronic engine protection                  Advanced functions
+
+Engine fault detection is handled inside the engine ECM.     Automatic mains failure*
+Fault information is communicated via the SAE-J1939 data     The built in AMF feature provides the automatic transfer
+link for annunciation in the HMI                             and re-transfer of the load from utility to generator set and
+                                                             vice-versa.
+Alternator protection
+                                                              Automatically starts-stops the generator set in the event
+High AC voltage shutdown (59) - Output voltage on any          of utility failure.
+phase exceeds pre-set values. Time to trip is inversely
+proportional to amount above threshold. Values adjustable     Annunciates faults.
+from 105-130% of nominal voltage, with time delay
+adjustable from 0.1-10 seconds. Default value is 110% for
+10 seconds.
+
+Low AC voltage shutdown (27) - Voltage on any phase has
+dropped below a pre-set value. Adjustable over a range of
+50-95% of reference voltage, time delay 2-20 seconds.
+Default value is 85% for 10 seconds.
+
+Overcurrent warning/shutdown - Implementation of the
+thermal damage curve with instantaneous trip level
+calculated based on current transformer ratio and
+application power rating.
+
+                                                            
+
+Under frequency shutdown (81 u) - Generator set output       * A utility voltage monitoring sensor (as shown in the AMF
+frequency cannot be maintained. Settings are adjustable      diagram above) must be connected in order to use the AMF
+from 2-10 Hz below nominal governor set point, for a 5-20    feature on the 1302 control. Use Schneider Electric Relay
+second time delay. Default: 6 Hz, 10 seconds.                RSB1A120U7 and Socket RSZE1S35M.
+
+Over frequency shutdown/warning (81o) - Generator set is     Exerciser clock
+operating at a potentially damaging frequency level.
+Settings are adjustable from 2-10 Hz above nominal           The exerciser clock runs the generator set exerciser
+governor set point for a 1-20 second time delay. Default: 6  routines for dependability of operation.
+Hz, 10 seconds, enabled.
+                                                             Field control interface
+Loss of sensing voltage shutdown - Shutdown of generator
+set will occur on loss of voltage sensing inputs to the      Input signals to the base control include:
+control.
+                                                               - Remote start
+Field overload shutdown - Uses field voltage to shutdown       - Local and Emergency stop
+generator set when a field overload condition occurs.          - Configurable inputs: Control includes (4) input signals
+
+                                                                    from customer discrete devices that are configurable
+                                                                    for warning, shutdown or status indication, as well as
+                                                                    message displayed.
+
+                                                             Output signals from the PowerCommand control
+                                                             include:
+
+                                                               - Configurable relay outputs: Control includes (2) relay
+                                                                    output contacts rated at 2 A. These outputs can be
+                                                                    configured to activate on any control warning or
+                                                                    shutdown fault as well as ready to load, not in auto,
+                                                                    common alarm, common warning and common
+                                                                    shutdown.
+
+                                                               - Ready to load (generator set running) signal:
+                                                                    Operates when the generator set has reached 90% of
+                                                                    rated speed and voltage and latches until generator
+                                                                    set is switched to off or idle mode.
+
+                                                             power.cummins.com
+
+©2017 Cummins Inc. | S-1566 (08/17)
+PowerCommand Human Machine                                     Mechanical drawing
+Interface HMI211
+
+                                                              Software
+
+Description                                                    InPower (beyond 6.0 version) is a PC-based software
+                                                               service tool that is designed to directly communicate to
+This control system includes an intuitive operator interface   PowerCommand generator sets and transfer switches, to
+panel that allows for complete genset control as well as       facilitate service and monitoring of these products.
+system metering, fault annunciation, configuration and
+diagnostics. The interface includes five generator set status  Environment
+LED lamps with both internationally accepted symbols and
+English text to comply with customer needs. The interface      The control is designed for proper operation without
+also includes an LED backlit LCD display with tactile feel     recalibration in ambient temperatures from -40 ºC (-40 ºF)
+soft-switches for easy operation and screen navigation. It is  to +70º C (158 ºF), and for storage from -55 ºC (-67 ºF) to
+configurable for units of measurement and has adjustable       +80 ºC (176 ºF). Control will operate with humidity up to
+screen contrast and brightness.                                95%, non-condensing.
+The run/off/auto switch function is integrated into the
+interface panel.                                               The HMI is designed for proper operation in ambient
+                                                               temperatures from -40 ºC* (-40 ºF) to +70 ºC (158 ºF), and
+All data on the control can be viewed by scrolling through     for storage from -40 ºC* (-40 ºF) to +80 ºC (176 ºF).
+screens with the navigation keys. The control displays the
+current active fault and a time-ordered history of the five    The control board is fully encapsulated to provide superior
+previous faults.                                               resistance to dust and moisture. Display panel has a single
+                                                               membrane surface, which is impervious to effects of dust,
+Features                                                       moisture, oil and exhaust fumes. This panel uses a sealed
+                                                               membrane to provide long reliable service life in harsh
+ LED indicating lamps:                                        environments.
+  - Remote start
+  - Not in auto                                                The control system is specifically designed and tested for
+  - Shutdown                                                   resistance to RFI/EMI and to resist effects of vibration to
+  - Warning                                                    provide a long reliable life when mounted on a generator
+  - Auto                                                       set. The control includes transient voltage surge
+  - Run                                                        suppression to provide compliance to referenced
+                                                               standards.
+ 128 x 64 pixels graphic LED backlight LCD.
+                                                               * Heater accessory (pn: A040H853) is available for
+ Four tactile feel membrane switches for LCD defined          enhanced operation below -20 ºC
+  operation. The functions of these switches are defined
+  dynamically on the LCD.                                      Certifications
+
+ Two tactile feel membrane switches dedicated for off and     PowerCommand meets or exceeds the requirements of the
+  back.                                                        following codes and standards:
+
+ Allows for complete genset control setup.                      - NFPA 110 for level 1 and 2 systems.
+                                                                 - ISO 8528-4: 1993 compliance, controls and switchgear.
+ Certifications: Suitable for use on generator sets that are    - CE marking: The control system is suitable for use on
+  designed, manufactured, tested and certified to relevant
+  UL, NFPA, ISO, IEC, Mil Std., CE and CSA standards.                  generator sets to be CE-marked.
+                                                                 - EN 50081-1,2 residential/light industrial emissions or
+ HMI 211RS provides convenience for residential use.
+                                                                       industrial emissions.
+Communications connections                                       - EN 50082-1,2 residential/light industrial or industrial
+
+PC tool interface - This RS-485 communication port allows              susceptibility.
+the HMI to communicate with a personal computer running          - ISO 7637-2, level 2; DC supply surge voltage test.
+InPower.                                                         - Mil Std. 202C, Method 101 and ASTM B117: Salt fog test.
+                                                                 - PowerCommand control systems and generator sets are
+This RS-485 communication port allows the HMI to
+communicate with the main control board.                               designed and manufactured in ISO 9001 certified facilities.
+                                                                 - UL 508 recognized or Listed and suitable for use on UL 2200
+
+                                                                       Listed generator sets.
+                                                                 - CSA C282-M1999 compliance.
+
+                                                                 - CSA 22.2 No. 14 M91 industrial controls.
+
+                                                                                   power.cummins.com
+
+©2017 Cummins Inc. | S-1566 (08/17)
+Warranty
+
+All components and subsystems are covered by an express
+limited one year warranty. Other optional and extended
+factory warranties and local distributor maintenance
+agreements are available
+
+Accessories
+
+1301-1302 Upgrade Kit (HM)       0541-1431
+PowerCommand 500 (LAN)           A040X126
+Remote HMI 211                   0541-1394
+Remote HMI 211RS                 A046K103
+I/O Expansion (Aux 101)          0541-1291
+HMI Heater Accessory Kit         A040H853
+
+Parts ordering information       0327-1617-02
+1302 Control Board               A043W505
+1302 control Board – Arrow       0327-1507
+Aux 104 (Governor Control)       0300-6014
+HMI 211 Without Heater           A026G237
+HMI 211 with Heater
+
+Additional resources             Where to find
+Resource                         QSOL
+1302 Service Manual              cumminspower.com
+Accessories Catalog              PowerSuite Library
+Additional Controls Information
+
+For more information contact your local Cummins
+distributor or visit power.cummins.com
+
+©2017 Cummins Inc. All rights reserved. Cummins is a registered trademark of Cummins Inc. PowerCommand, AmpSentry, InPower and “Our energy working for you.” are trademarks of
+Cummins Inc. Other company, product, or service names may be trademarks or service marks of others. Specifications are subject to change without notice.
+S-1566 (08/17)
+

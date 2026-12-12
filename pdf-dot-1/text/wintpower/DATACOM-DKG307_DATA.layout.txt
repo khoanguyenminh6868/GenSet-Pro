@@ -1,0 +1,112 @@
+DKG-307 AUTOMATIC MAINS FAILURE UNIT
+
+               DESCRIPTION                                                              FEATURES
+
+The DKG-307 is a comprehensive AMF unit for a single                  Automatic mains failure
+generating set operating in standby mode.                             Engine control
+                                                                      Generator protection
+In AUTOMATIC position, DKG-307 monitors mains phase                   Built in alarms and warnings
+voltages and controls the automatic starting, stopping and load       3 phase mains voltage inputs
+transfer of the generating set in case of a mains failure and         3 phase genset voltage inputs
+once the generator is running, it monitors internal protections       3 phase genset CT inputs
+and external fault inputs. . If a fault condition occurs, the unit    Engine oil pressure measurement
+shuts down the engine automatically and indicates the failure         Engine coolant temperature measurement
+source with the corresponding red led lamp.                           Genset active power measurement
+                                                                      Genset power factor measurement
+The operation of the unit is controlled with front panel              Periodic maintenance request indicator
+pushbuttons. The LOAD TEST, TEST, AUTO and OFF                        Daily / weekly / monthly exerciser
+pushbuttons select the operating mode. Other buttons select           Event logging with time stamp
+the display parameter scroll, alarm mute and lamp test                Statistical counters
+functions.                                                            Battery backed-up real time clock
+                                                                      Weekly operation schedule programs
+The DKG-307 provides a comprehensive set of digitally                 Field adjustable parameters
+adjustable timers, threshold levels, input and output                 RS-232 serial port
+configurations and operating sequences. The unauthorized              Free MS-Windows Remote monitoring SW:
+access to program parameters is prevented by the program lock
+input. All programs may be modified via front panel pushbuttons,         -local, LAN, IP and modem connection
+and do not require an external unit.                                     -monitoring, download of parameters
+                                                                      LED displays
+The fault conditions are considered in 2 categories as                Configurable analogue inputs: 2
+Warnings and Alarms. Measured values have separate                    Configurable digital inputs: 7
+programmable limits for warning and alarm conditions.                 Configurable relay outputs: 2
+                                                                      Total relay outputs: 6
+The service request indicator lamp turns on at the expiration of      I/O expansion capability
+either engine hours or time limits.                                   Remote Start operation available
+                                                                      Survives cranking dropouts
+It is possible to monitor the operation of the system locally or      Sealed front panel
+remotely with the WINDOWS based PC utility program.                   Plug-in connection system for easy replacement
+                                                                      Small dimensions (155x115x48mm)
+The unit is designed for front panel mounting. It is fitted into the  Low cost
+cut-out with the steel spring removed. Connections are made
+with 2 part plug and socket connectors.
+
+                            MEASUREMENTS
+Generator Volts: U-N, V-N, W-N
+Generator Volts: U-V, V-W, W-U
+Generator Amps: U, V, W
+Generator total KW
+Generator pf
+Generator Frequency,
+Mains Volts: R-N, S-N, T-N
+Mains Volts: R-S, S-T, T-R
+Battery Voltage
+Engine Coolant Temperature
+Engine Oil Pressure
+
+                                STATISTICS
+Following incremental counters provide statistics about past
+performance of the generating set:
+Engine Hours Run
+Engine Hours to Service
+Time to Service
+Number of Engine Cranks
+Number of Genset Runs
+Number of Genset on Load
+                            EVENT LOGGING                                 TELEMETRY AND REMOTE PROGRAMMING
+The DKG-307 records last 12 events with date and time            The DKG-307 module provides the user with large telemetry
+stamp. Recorded events are:                                      facilities via its standard RS-232 serial port. The unit can be
+                                                                 either connected to a PC or a modem for remote
+             -alarms and warnings                                communication. The PC software offers local, Local Area
+             -generator on-load/off-load information             Network (LAN), internet and modem operation capabilities.
+Event records are only displayed on the PC screen.               Note that the modem mode is also compatible with LAN and
+                                                                 internet modes, so that the modem data may be served by PC
+                WEEKLY OPERATION SCHEDULE                        for reuse in the LAN or internet.
+In AUTO mode only, the unit offers the capability of defining a  The PC program is used for below purposes:
+weekly operation schedule. Programmable parameters allow
+the genset to operate automatically only in defined time limits               -parameter upload/download
+of each weekday.                                                              -remote monitoring
+The internal battery backed-up real time clock allows precise                 -diagnostics and analysis
+switching times.                                                 The PC software detects automatically new versions over the
+                                                                 internet. A menu system will guide the user if he desires to
+                             DIGITAL INPUTS                      download the new version.
+The unit has 7 configurable digital inputs. Each input has
+following programmable parameters:                                   TECHNICAL SPECIFICATIONS
+-alarm type: shutdown / warning / no alarm
+-alarm polling: on engine running / always / on mains OK         Alternator voltage: 15-300 V-AC (Ph-N)
+-latching / non-latching operation,                              Alternator frequency: 0-100 Hz.
+-contact type: NO / NC                                           Mains voltage: 300 V-AC max. (Ph-N)
+-switching: BAT+ / BAT-                                          Mains frequency: 50/60 Hz.
+                                                                 DC Supply Range: 9.0 to 33.0 V-DC
+                            ANALOG INPUTS                        Cranking dropouts: survives 0 V for 100ms.
+Engine analog inputs are provided for following functions:       Typical Standby Current: 100 mA-DC
+                                                                 Maximum Operating Current: 350 mA-DC (Relay outputs open)
+             -Coolant temperature                                Generator Contactor Relay Output: 16 A / 250V
+              -Oil pressure                                      Mains Contactor Relay Output: 16 A / 250V
+The analog inputs connect to resistive sender units to provide   DC Relay Outputs: 10 A / 28V
+precise and adjustable protection. The inputs have               Charge excitation current: 54mA @ 12V-DC.
+programmable sensor characteristics so that they are suitable    Analog input range: 0-5000 ohms.
+for any type and any brand of sensors.                           Serial port: RS-232, 2400 bauds, no parity, 1 bit stop
+                                                                 Operating temp.: -20°C (-4°F) to 70 °C (158°F).
+                            RELAY OUTPUTS                        Storage temp.: -30°C (-22°F) to 80 °C (176°F).
+The unit provides 6 relay outputs and 2 of them have             Maximum humidity: 95% non-condensing.
+programmable functions, selectable from a list.                  IP Protection: IP65 from front panel, IP30 from the rear.
+In addition to genset control signals any specific alarm         Dimensions: 155 x 115 x 48 mm (WxHxD)
+information may be output as a relay contact.                    Panel Cut-out Dimensions: 151x111 mm minimum.
+Using two Relay Expansion Modules, the number of relays          Mounting: Front panel mounted with rear retaining steel spring.
+may be increased up to 22, 16 of them being volt-free            Weight: 360 g (approx.)
+contacts.                                                        Case Material: High Temperature ABS (UL94-V0, 110°C)
+
+DATAKOM Electronics Ltd.                                         http: www.datakom.com.tr
+                                                                 e-mail : datakom@datakom.com.tr
+Tel : +90-216-466 84 60  Fax : +90-216-364 65 65
+

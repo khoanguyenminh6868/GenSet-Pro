@@ -1,0 +1,203 @@
+Technical Data                                                                                                 -;HA?DI
+
+400 Series                                                                                                        403C-15G
+
+ElectropaK                                                                                                   22,9 kW @ 3000 rev/min
+
+Basic technical data                                                                             Performance
+
+Number of cylinders . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 3      Note: All data based on operation to ISO 14396 standard reference
+Cylinder arrangement... ... ... ... ... ... ... ... ... ... ... ... Vertical in-line             conditions.
+Cycle ... ... ... ... ... ... ... ... ... ... ... ... ... ... . .. ... ... ... ... Four stroke
+Induction system.. ... ... ... ... ... ... ... ... . .. ... ... ... Indirect injection           Speed variation at constant load ... ... ... ... ... ... ... ... ... ... . + 0.5%
+Compression ratio ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 22·5 : 1        Cyclic irregularity
+Bore.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 84 mm (3.3 in)     -at 110% stand-by power .. ... ... ... ... ... ... ... ... ... ... ... ... ... . .TBA
+Stroke... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 90 mm (3.5 in)     Test conditions
+Cubic capacity.. ... ... ... ... ... ... ... ... ... ... ... ... 1,496 litres (91 in³)           -air temperature. ... ... ... ... ... ... ... ... ... ... ... ... ... ... 25 °C (77 °F)
+Direction of rotation.. ... ... ... ... ... . ... Clockwise viewed from front                    -barometric pressure . ... ... ... ... ... ... ... ... ...100 kPa (29.61 in hg)
+Firing order... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1, 2, 3  Sound level
+Estimated total weight (dry).. ... ... ... ... ... ... ... ... .. 175 kg (386 lb)                Average sound pressure level for bare engine (without inlet and
+Estimated total weight (wet) . ... ... ... ... ... ... ... ... TBA kg (TBA lb)                   exhaust) at 1 metre ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...84.3 dbA
+Overall dimensions                                                                               -all ratings certified to within . ... ... ... ... ... ... ... ... ... ... ... ... + 5%
+-height .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...791 mm (31.1 in)       If the engine is to operate in ambient conditions other than those of
+-length .. ... ... ... ... ... ... ... ... ... ... ... . . ... ... ... ...820 mm (32.3 in)       the test conditions, suitable adjustments must be made for these
+-width ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...476 mm (18.7 in)       changes. For full details, contact Perkins Technical Service
+Moments of inertia (GD²)                                                                         Department.
+-engine . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . TBA kg m²    TBA% of the prime power rating can be applied 10 seconds after
+-flywheel .. ... ... ... ... ... ... ... ... ... ... ... ... ... .. .. ... ... ... 0,63 kg m²    the starter motor is energised. The remaining TBA% can be applied
+Centre of gravity                                                                                15 seconds after start if the ambient temperature is not less than 15
+-forward from rear of block... ... ... ... ... ... ... ... ..TBA mm (TBA in)                     °C (59 °F). If it is less than 15 °C (59 °F), an immersion heater is
+-above centre line of block ... ... ... ... ... ... ... ... ..TBA mm (TBA in)                    recommended. For additional information, contact Perkins
+-offset to Rhs of centre line .. ... ... ... ... ... ... ... ..TBA mm (TBA in)                   Technical Service Department.
+
+General installation
+
+                                                                                                             Type of operation and application
+
+                     Designation                                                                 Units       Prime         Stand-by
+
+                                                                                                             60Hz          60Hz
+
+Gross engine power (to BSAU141A)                                                                 kW (bhp)    21,7 (29.1)   23,9 (32.1)
+
+Brake mean effective pressure                    kPa (lbf/in²)                                               575,1 (83.4)  639 (92.7)
+
+Mean Piston speed                                                                                m/s (ft/s)  9 (29.5)      9 (29.5)
+
+ElectropaK net engine power                                                                      kW (bhp)    20,7 (27.8)   22,9 (31.0)
+
+Engine coolant flow (coolant pump ratio 1.5:1)   l/min (UK gal/min)                                          72,3 (15.9)   72,3 (15.9)
+
+Combustion air flow                              m³/min (ft³/min)                                            2 (70.6)      2 (70.6)
+
+Exhaust gas flow (max)                           m³/min (ft³/min)                                            5,52 (195)    5,93 (209)
+
+Exhaust gas temperature (max)                                                                    °C (°F)     515 (959)     575 (1067)
+
+Cooling fan air flow (zero duct allowance)       m³/min (ft³/min)                                            73,8 (2606)   73,8 (2606)
+
+Cooling fan air flow (0,125 kPa duct allowance)  m³/min (ft³/min)                                            69 (2436)     69 (2436)
+
+Energy balance
+
+Energy in fuel (heat of combustion)              kW (Btu/min)                                                66,9 (3807)   74,6 (4244)
+
+Gross heat to power                              kW (Btu/min)                                                21,7 (1235)   23,9 (1360)
+
+Energy to coolant and lubricating oil            kW (Btu/min)                                                21,4 (1218)   23,9 (1358)
+
+Energy to exhaust                                kW (Btu/min)                                                17,7 (1007)   19,9 (1132)
+
+Heat to radiation                                kW (Btu/min)                                                6,3 (358)     6,9 (395)
+
+Caution: The airflows shown in this table will provide acceptable cooling for an open power unit operating in ambient temperatures of up
+to 53 °C (46 °C if a canopy fitted). If the power unit is to be enclosed totally, a cooling test should be done to check that the engine cooling
+is acceptable. If there is insufficient cooling, contact Perkins Technical Service Department.
+403C-15G ElectropaK, left side view
+
+     541
+
+791
+
+                                                        682
+
+     250
+
+                                     341       260  90
+
+                                          820
+403-15G ElectropaK, front view                                                    243
+                                                                             183
+                                                              233
+
+                                                                   183
+
+162                                                                          162
+
+                                                                                       Ø13
+                                                                                       MOUNTING
+                                                                                       HOLES
+
+                                                                        354
+403-15G ElectropaK, front view                                                    243
+                                                                             183
+                                                              233
+
+                                                                   183
+
+162                                                                          162
+
+                                                                                       Ø13
+                                                                                       MOUNTING
+                                                                                       HOLES
+
+                                                                        354
+400 Series                                   403C-15G                                                         22,9 kW @ 3000 rev/min
+
+Cooling system                                                                                     Governor type ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .Mechanical
+
+Radiator                                                                                                      Fuel Specification
+--face area. ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 0,167 m² (1.79 ft²)
+-rows and materials.. ... ... ... ... ... ... ... ... ... ... .2 rows, Aluminium                      Density (kg/l @ 15°C)        0,835 - 0,855
+-matrix density and material . ... ... ... 14.5 fins per inch, Aluminium                           Viscosity (mm²/s @ 40 °C)          2,0 - 4,5
+-width of matrix. ... ... ... ... ... ... ... ... ... ... ... ... 334,2 mm (13.2 in)
+-height of matrix ... ... ... ... ... ... ... ... ... ... ... ... ...500 mm (19.7 in)                    Sulphur Content      0.2% mass maximum
+-pressure cap setting ... ... ... ... ... ... ... ... ... ..90 kPa (13.05 lb/in²)                         Cetane Number             45 minimum
+Estimated cooling air flow reserve ... ... ... ... ... ... ... ... .. 0,125 kPa
+Fan                                                                                                Specific Fuel consumption g/kWh (litres/hr)
+-diameter .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...320 mm (12.6 in)                                             Power rating %
+-drive ratio ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1·1 : 1
+-number of blades ... ... ... ... ... ... ... ... . .. ... ... ... ... ... ... ... ... ... 7       110        100             75                     50
+-material ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... Plastic
+-type . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...Pusher  264 (7,5)  264 (6,8)       284 (5,5)              338 (4,4)
+Coolant
+Total system capacity                                                                              Induction system
+-with radiator ... ... ... ... ... ... ... ... .. . ... ..5,98 litres (10.5 UK pints)
+-without radiator ... ... ... ... ... ... ... ... ... ... ..2,6 litres (4.6 UK pints)              Maximum air intake restriction
+-draindown capacity ... ... ... ... ... . ... ... ..TBA litres (TBA UK pints)                      -clean filter. ... ... ... ... ... ... ... ... ... ... ... ... ... 3 kPa (0.435 in H2O)
+Maximum top tank temperature ... ... ... ... ... ... ... . 110 °C (230 °F)                         -dirty filter... ... ... ... ... ... ... ... ... ... ... . .. ... 6,4 kPa (0.928 in H2O)
+Minimum temperature to engine .. ... ... ... ... ... ... TBA °C (TBA °F)                           -air filter type.. ... ... ... ... ... ... ... ... ... ... ... ... ... ..Dry element type
+Temperature rise across engine .. ... ... ... ... ... ... TBA °C (TBA °F)
+Max permissible external system resistance TBA kPa (TBA lbf/in²)                                   Lubrication system
+Thermostat operation range. ... ... ... . .. ...82 - 95 °C (180 - 203 °F)
+Recommended coolant:                                                                               Lubricating oil capacity
+50% ethylene glycol with a corrosion inhibitor (BS 6580 :1992 or                                   Total system.. ... ... ... ... ... ... ... ... ... ... ... . 6 litres (10.5 UK pints)
+ASTM D3306-89 or AS2108) and 50% clean fresh water.                                                Minimum ... ... ... ... ... ... ... ... ... ... ... ... ... 4,5 litres (7.9 UK pints)
+                                                                                                   Maximum engine operating angles
+Electrical System                                                                                  -front up, front down, right side or left side ... ... ... . 35° continuous
+                                                                                                   Lubricating oil pressure
+-alternator. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 55 A, 12 V      -relief valve opens . ... ... ... ... ... ... 262 - 359 kPa (38 - 52.1 lbf/in²)
+                                                                                                   -at maximum no-load speed.. ... ... ... ... ... ... .. . ... ... ... ... ... ..TBA
+-starter motor ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .2 kW, 12 V         Normal oil temperature.. ... ... ... ... ... ... ... ..... ... . . 125 °C (257°F)
+                                                                                                   Recommended SAE viscosity
+                                                                                                   A single or multigrade oil must be used which conforms API-CH-4
+                                                                                                   or ACEA E5..
+
+Cold start recommendations
+
+Minimum cranking speed . ... ... ... ... ... ... ... ... ... ... .. TBA rev/min
+
+Minimum                                                                                                             0W
+                                                                                                                              5W20
+   starting   Grade of             Battery specifications                                                                                   10W30
+temperature    engine                                                                                                                              15W40
+             lubricating  BS3911   SAEJ537   Number                      Perkins                                                                      20W50
+ °C °F                      Cold      Cold       of                       Type                                                                 20
+                  oil       start                                                                                                                        30
+                           amps    cranking  batteries                                                                                                             40
+                                     amps    needed
+                                                                                                     -30 -20 -10 0 10 20 30 40 50oC
+0  32        20W          420      590                                1  072                         -22 -4 14 32 50 68 86 104 122oF
+
+-15 5        10W          420      590                                1  072                                         Ambient temperature
+
+-20 -4       5W           540      740                                1  647                                                                                                                                  W1355
+
+Exhaust system                                                                                     Maximum bending moment
+                                                                                                   at rear face of block ... ... ... ... ... ... ... ... ... ... TBA Nm (TBA lb ft)
+Maximum back pressure .. ... ... ... ... ... ... .. 10,2 kPa (3.012 in Hg)
+Exhaust outlet size... ... ... ... ... ... . .. ... ... ... ... ... .42 mm (1.65 in)                                                                                                                                 Publication No. TPD 1496E, Issue 1. Printed in England. ©Perkins Engines Company Limited.
+Fuel system
+Type of injection... ... ... ... ... ... ... ... ... ... ... ... ... Indirect injection
+Fuel injection pump.. ... ... ... ... ... ... . .. ... ... ... ... ... Cassette type
+Fuel injector.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..Pintle nozzle
+Nozzle opening pressure . ... ... ... ... ... ... ..14,7 MPa (2133 lbf/in²)
+Fuel lift pump
+-flow/hour . ... ... ... ... ... ... ... ... ... ... . 63 litres/hr (16.6 UK gals/hr)
+-pressure .. ... ... ... ... ... ... ... ... ... ... ... ... ... ...10 kPa (1.45 lbf/in²)
+Maximum suction head ... ... ... ... ... ... .. . ... ... ... ... ..0,8 m (2.6 ft)
+Maximum static pressure head ... ... ... ... . .. ... ... ... ...3 m (9.84 ft)
+
+   -;HA?DI                                                               Distributed by
+
+Perkins Engines Company Limited
+
+Peterborough PE1 5NA United Kingdom
+Telephone +44 (0) 1733 583000
+Fax +44 (0) 1733 582240
+www.perkins.com
+
+All information in the document is substantially correct at the time
+of printing but may be subsequently altered by the company.
+Trim line  Trim line
+

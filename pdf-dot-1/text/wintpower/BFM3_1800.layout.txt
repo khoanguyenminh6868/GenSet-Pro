@@ -1,0 +1,135 @@
+                                                    Engine Datasheet BFM3/T/C 1800min -1
+
+Engine                                                          BFM3    BFM3 BFM3T BFM3C
+Type
+                                                    [min-1]     1800    1800         1800       1800
+Speed                                               [Hz]          60     60           60         60
+Net frequency                                                    LTP    LTP          LTP        LTP
+Power standard                                           [l]     G1      G2           ﹣          ﹣
+Power level                                            [mm]
+General                                                [mm]    Natural  Natural        Turbo    CAC
+Aspiration                                             [bar]      4        4              4        4
+No of cylinders                                        [m/s]
+Configuration                                                  in-line  in-line        in-line  in-line
+Injection system                                        [%]                 in-line  pump
+Displacement                                            [%]    3,168                            3,168
+Bore                                                              98     3,168         3,168      98
+Stroke                                               [kg m²]     105       98            98      105
+Compression ratio                                    [kg m²]    18.5      105           105      18.5
+Mean effective pressure                                          5.6     18.5           18.5     12.6
+Piston speed                                            [%]               8.3           11.1
+Rotation (looking at flywheel)                       [dB(A)]    6.30                            6.30
+No of teeth on flywheel ring gear                     [dB(A)]    ccw     6.30          6.30      ccw
+Governor performance                                             103      ccw           ccw      103
+                                                       [kg]               103            103
+    Speed droop (static) mech. gov.                              4-6
+                                                         [l]      0-3   4-6          4-6        4-6
+     Speed droop (static) mech. gov.                   [bar]
+Governor performance                                   [bar]     G2     0-3          0-3        0-3
+                                                       [°C]
+    to ISO 8528 Parts 1 and 5                          [kW]      5.4    G2           G2         G2
+Moment of inertia                                      [kW]      0.2
+                                                      [kVA]       ﹣     5.4          5.5        5.5
+    Engine without flywheel                            [kW]      104
+    Flywheel (standard genset spec.)                   [kW]             0.2          0.2        0.2
+    Max. step load acceptance, 1st step                           92
+    Sound power at full load,incl. cooling system5                      ﹣            ﹣          ﹣
+    Sound press. (1m average, full load)                         245
+Weight                                                                  104.5        102        101
+    Engine dry, w/o cooling system                               0.5
+Lubrication system                                               7.5    92.5         91         90
+   Oil specification                                             1.5
+   Oil consumption (as % of fuel consumption)                    1.0    245          265        265
+   Oil capacity (sump)                                           120
+   Min. oil pressure (warning)                                                 CF-4
+   Min. oil pressure (shut down)                                  28
+   Max. permissible oil temperature(oil pan)                     2.0    0.5          0.5        0.5
+Output                                                            28
+Gross output(LTP or StandBy Power)1                              25     7.5          7.5        7.5
+Fan reduction                                                    23
+Electrical output2                                                      1.5          1.5        1.5
+Gross output(PRP or Prime Power)1a
+Gross output(Continous Power))1b                                        1.0          1.0        1.0
+Fuel System (PRP)
+Fuel consumption                                                        120          120        120
+25% load3
+50% load3                                                               38           50         60
+75% load3
+100% load3                                                              2.0          3.0        3.0
+25% load
+50% load                                                                40           52         63
+75% load
+100% load                                                               34           45         55
+Max. suction head of fuel feed pump
+                                                                        31           42         50
+
+                                                    [l/h]      2        3.1          3.8        4.1
+
+                                                    [l/h]      3.6      4.8          6.2        7.7
+
+                                                    [l/h]      5.?2     6.7          8.9        10.7
+
+                                                    [l/h]      6.6      9.0          11.4       13.8
+
+                                                    [g/kWh] 265         262          245        234
+
+                                                    [g/kWh] 243         240          236        238
+
+                                                    [g/kWh] 236         222          224        220
+
+                                                    [g/kWh] 225         223          216        214
+
+                                                    [m]        1.0      1.0          1.0        1.0
+                                                            Engine Datasheet BFM3/T/C 1800min -1
+
+Engine                                                                BFM3                                                              BFM3   BFM3T BFM3C
+Type
+                                                              [°C]     103                                                               103    103    103
+Cooling System (PRP)                                          [bar]    0.5                                                               0.5    0.5    0.5
+General engine cooling data                                   [°C]      97                                                                97     97     97
+                                                              [°C]     103                                                               103    103    103
+     Max.perm.coolant outlet temperature                      [°C]      78                                                                78     78     78
+     Max. perm. flow resistance (cool. syst. and piping)      [°C]      90                                                                90     90     90
+     Max.temperature of coolant (warning)                    [m3/h]    4.2                                                               4.2    4.2    4.2
+     Max. temperature of coolant (shutdown)                   [bar]   0.15                                                              0.15   0.15   0.15
+     Temperature at which thermostat starts to open
+     Temperature at which thermostat is fully open             [l]     4.8                                                               4.8    4.8    4.8
+     Delivery of coolant pump                                  [l]      ﹣                                                                 ﹣      ﹣      ﹣
+     Min. pressure before coolant pump                        [kW]      3                                                                  3
+Engine Cooling System                                         [°C]     50                                                                50       4      4
+     Coolant capacity (engine)                              [ mbar ]   2.0                                                               2.0    50     50
+     Coolant capacity (incl. cooling unit)                  [m3/h]    4720                                                              4720    2.0    2.0
+      Fan power consumption4                                                                                                                   5760   5760
+     Air to boil (max. permissible cool. air temp. at fan)    [kW]     32                                                                39
+     Air pressure loss, external                              [kW]      ﹣                                                                 ﹣     42     45
+     Cooling air flow                                                                                                                            ﹣     9.1
+Heat Balance                                                [mbar]     30                                                                30
+     Heat dissipation (engine radiator)6                    [m3/h]    180                                                               200     30     30
+     Heat dissipation (CAC)6                                [mbar]    100                                                               100    220    230
+Inlet / Exhaust Data                                                  530                                                               530    100    100
+Max. intake depression (Switch setting)                       [ºC]    360                                                               395    560    560
+Combustion air volume                                       [m3/h]                                                                             430    450
+Max. exhaust back pressure                                              12                                                                12
+Max. exhaust gas temperature                                   [V]       3                                                                 3     12     12
+Exhaust gas flow (at above temp)                              [kW]      55                                                                55      3      3
+Electrical System                                              [A]    1*150                                                             1*150    55
+Voltage                                                       [Ah]                                                                             1*150    55
+Starter                                                                                                                                               1*150
+Alternator output
+Batteries(minimum capacity, cold start limit -5°C)
+
+Powers (kW) in accordance with DIN ISO 14396.
+1 Limited time power 100%, which is capable for up to 500 h/year of which maximum of 300 h/year is continuous running, not exceedable,
+but required power for governing purpose only has to be considered. Necessary supply of engine power usually 10% for governing
+purpose only.
+1a Prime power 100% , average power output ≤ 80%, no time limitation, plus 5% additional power for governing purpose only.
+1b Continuous power 100% , no time limitation, plus 10% power for governing purpose only.
+2 Ratings in accordance with ISO 8525 LTP. Alternator efficiency please see datasheet. 1500 min-1 = kVA, 1800 min-1 = kWe
+3 At calorific value 42700 kJ/kg + 5 %, density 0.835 kg/dm3, temperature 280 K.
+4 Technical data and max. permissible torque for fan drive see data sheet.
+5 Sound power values measured in accordance with ISO 6798.
+6 The heat quantities are valid for the dimensioning of the cooling system.
+They are given for the engine with the highest fuel consumption.
+For further application guidance see DDE Installation Manual.
+All data are provided for informational purposes only and are subject to amendment.
+

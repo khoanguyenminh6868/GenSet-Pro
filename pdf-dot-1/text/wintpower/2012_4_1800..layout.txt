@@ -1,0 +1,154 @@
+                                                                                                                                                          -1
+
+                                                                    Engine Datasheet BF4M2012/C 1800-min
+
+Engine                                                              BF4M2012  BF4M2012C BF4M2012C
+Type
+                                                          [min -1]     1800    1800          1800
+Speed                                                      [Hz]          60     60             60
+Net frequency                                                           LTP    LTP            LTP
+Power standard                                                           ﹣      G1             G2
+Power level
+Exhaust emission standard                                             COM II  COM II   Fuel optimized
+
+General                                                             Turbo     Turbo, CAC Turbo, CAC
+Aspiration                                                             4
+No of cylinders                                                               4                      4
+Configuration                                                       in-line
+Injection system                                                              in-line                in-line
+Displacement                                                         4.04
+Bore                                                                 101     single injection pumps
+Stroke                                                               126
+Compression ratio                                           [l]       19      4.04                   4.04
+Mean effective pressure                                   [mm]       11.6
+Piston speed                                              [mm]      7.56      101                    101
+Rotation (looking at flywheel)                                       ccw
+No of teeth on flywheel ring gear                         [bar]      129      126                    126
+Governor performance                                      [m/s]
+                                                                              19                     18,1
+     Speed droop (static) mech. gov.                       [%]
+     Speed droop (static) electr. gov.(EMR/DDE)            [%]                14.5                   17.3
+Governing standards
+   to ISO 8528 Parts 1 and 5                                                  7.56                   7.56
+Moment of inertia
+     Engine without flywheel                                                  ccw                    ccw
+     Flywheel (standard genset spec.)
+     Max. step load acceptance, 1st step                                      129                    129
+     Sound power at full load,incl. cooling system 5
+     Sound press.(1m average,full load), incl.cool.syst.            4 - 5     4 - 5                  4 - 5
+Weight                                                              0 - 3     0 - 3                  0 - 3
+     Engine dry, w/o cooling system
+     Engine with cooling system                                     G2        G2                     G2
+Lubrication system
+     Oil specification                                    [kg m²]   0.16      0.16                   0.16
+     Oil consumption (as % of fuel consumption)           [kg m²]                                     1.2
+     Oil capacity (sump)                                            1.2       1.2                      ﹣
+     Min. oil pressure (warning)                            [%]
+     Min. oil pressure (shut down)                        [dB(A)]   ﹣         ﹣                      110.8
+     Max. permissible oil temperature(oil pan)            [dB(A)]                                    97.6
+                                                                    106.5     109
+Output                                                      [kg]
+Gross output(LTP or StandBy Power) 1                        [kg]    93        95.5
+Fan reduction
+Net flywheel                                                 [l]    405       405                    405
+Electrical output 2                                        [bar]
+Gross output(PRP or Prime Power) 1a                        [bar]    457       473                    473
+Gross output(Continous Power)) 1b                           [°C]
+                                                                              TR0199-99-3002/6
+
+                                                                    0.15      0.15                   0.15
+
+                                                                    8.5       8.5                    8.5
+
+                                                                    2.1       2.1                    2.1
+
+                                                                    1.8       1.8                    1.8
+
+                                                                    125       125                    125
+
+                                                          [kW]      70         88                     108
+                                                                               8.3.                   8.3
+                                                          [kW]      3.5       79.7                   96.7
+                                                                               90                    110
+                                                          [kW]      66.5       79                     99
+                                                                               75                     90
+                                                          [kVA]     75
+
+                                                          [kW]      63
+
+                                                          [kW]      60
+                                                                      Engine Datasheet BF4M2012/C 1800-min -1
+
+Engine                                                                BF4M2012 BF4M2012C BF4M2012C
+Type
+
+Fuel System                                                   [l/h]    4.9    5.8    6.9
+Fuel consumption                                              [l/h]    8.4    10.1   12.4
+25% load 3                                                    [l/h]    12.2   14.8   18.2
+50% load 3                                                    [l/h]    16.4   20.0   24.4
+75% load 3                                                  [g/kWh]    266    248    245
+100% load 3                                                 [g/kWh]    227    218    220
+25% load                                                    [g/kWh]    219    213    214
+50% load                                                    [g/kWh]    221    215    216
+75% load                                                       [m]      ﹣
+100% load                                                                      ﹣      ﹣
+Max. suction head of fuel feed pump                           [°C]     105
+                                                              [bar]    0.22   105    105
+Cooling System                                                [°C]     108    0.22   0.22
+General engine cooling data                                   [°C]     110    108    108
+                                                              [°C]      83    110    110
+     Max.perm.coolant outlet temperature                      [°C]      98     83     83
+     Max. perm. flow resistance (cool. syst. and piping)     [m3/h]    8.6     98     98
+     Max.temperature of coolant (warning)                     [bar]    0.3    8.6    8.6
+     Max. temperature of coolant (shutdown)                   [°C]            0.3    0.3
+     Temperature at which thermostat starts to open                     ﹣      40     40
+     Temperature at which thermostat is fully open              [l]
+     Delivery of coolant pump                                   [l]    6.0    6.0    6.0
+     Min. pressure before coolant pump                        [°C]     15.9   15.9   15.9
+     Temperature at CAC outlet at standard conditions         [kW]      57     60     59
+DEUTZ Cooling System                                         [m3/h]    3.5    8.3    8.3
+     Coolant capacity (engine)                              [ mbar ]  5800   6500   6500
+     Coolant capacity (incl. cooling unit)                             2.0    2.0    2.0
+     Air to boil (max. permissible cool. air temp. at fan)    [kW]
+     Fan power consumption 4                                  [kW]     45.4   42.3   49.9
+     Cooling air flow                                         [kW]      ﹣     13.0   14.9
+     Air pressure loss, external                                       7.0    9.0    10.8
+Heat Balance                                                [mbar]
+     Heat dissipation (engine radiator) 6                    [m3/h]     25     25     25
+     Heat dissipation (CAC)                                 [mbar]    282.6  335.0  370.0
+     Heat dissipation (convection)
+                                                              [ºC]      30     30     30
+Inlet / Exhaust Data                                         [m3/h]    600    540    560
+Max. intake depression (Switch setting)                      [mm]      871   1071   1250
+Combustion air volume                                                   ﹣
+Max. exhaust back pressure                                                     ﹣      ﹣
+Max. exhaust gas temperature
+Exhaust gas flow (at above temp)
+Exhaust flange / pipe diameter
+                                                 Engine Datasheet BF4M2012/C 1800-min -1
+
+Engine                                           BF4M2012 BF4M2012C BF4M2012C
+Type
+                                            [V]    24     24                                                                              24
+Electrical System                          [kW]    6      6                                                                               6
+Voltage                                     [A]    35     35                                                                              35
+Starter                                    [Ah]  2*100  2*100                                                                           2*100
+Alternator output
+Batteries
+(minimum capacity, cold start limit -5°C)
+
+Powers (kW) in accordance with DIN ISO 14396.
+1 Limited time power 100%, which is capable for up to 500 h/year of which maximum of 300 h/year is continuous running, not exceedable,
+but required power for governing purpose only has to be considered. Necessary supply of engine power usually 10% for governing
+purpose only.
+1a Prime power 100% , average power output ≤ 80%, no time limitation, plus 5% additional power for governing purpose only.
+1b Continuous power 100% , no time limitation, plus 10% power for governing purpose only.
+2 Ratings in accordance with ISO 8525 LTP. Alternator efficiency please see datasheet. 1500 min-1 = kVA, 1800 min-1 = kWe
+3 At calorific value 42700 kJ/kg + 5 %, density 0.835 kg/dm3, temperature 280 K.
+4 Technical data and max. permissible torque for fan drive see data sheet.
+5 Sound power values measured in accordance with ISO 6798.
+6 The heat quantities are valid for the dimensioning of the cooling system.
+They are given for the engine with the highest fuel consumption.
+For further application guidance see DEUTZ Installation Manual.
+All data are provided for informational purposes only and are subject to amendment.
+

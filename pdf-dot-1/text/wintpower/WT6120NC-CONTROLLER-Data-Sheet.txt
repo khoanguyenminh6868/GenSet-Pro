@@ -1,0 +1,151 @@
+| WINT WT6120NC | ENVIRONMENTAL TESTING STANDARDS
+ELECTRO-MAGNETIC COMPATIBILITY
+BS EN61000-6-2
+| AUTOSTART& AUTOMAINSFAILURE | EMC Generic Immunity Standard for the
+Industrial Environment
+| CONTROL MODULES | BS EN61000-6-4
+EMC Generic Emission Standard for the
+Industrial Environment
+| FEATURES | ELECTRICAL SAFETY
+BS EN60950
+Safety of Information Technology Equipment,
+including Electrical BusinessEquipment
+| The WT6110NC is an Auto Start | Both modules offer electronic (CAN)
+TEMPERATURE
+| Control Module and the | and non-electronic (magnetic pick- | BS EN 60068-2-1
+| WT6120NC is an Auto Mains | up/alternator sensing) engine | Ab/Ae Cold Test-30 Co BS EN60068-2-
+| (Utility) Failure Control Module | versions and offer a number of | 2 Bb/Be Dry Heat +70oC
+| suitable for a wide variety of single | flexible inputs, outputs and engine
+VIBRATION
+| gen-set applications. | protections so the system can be | BS EN60068-2-6
+Tensweeps in each of three majoraxes
+| easily adapted to suit a wide range | 5 Hz to 8 Hz @+/-7.5 mm, 8 Hz to 500 Hz @2
+| Monitoring speed, frequency, | of application demands.
+gn
+| voltage, current, oil pressure, | HUMIDITY
+| coolant temperature and fuel level, | The modules can be easily | BS EN60068-2-30
+| the modules will display warnings, | configured using the WT | Db Damp Heat Cyclic 20/55oC @95% RH 48
+Hours
+| shutdown and engine status | Configuration Suite PC software. | BS EN60068-2-78
+| information on the back-lit LCD | Selected front panel editing isalso | Cab Damp Heat Static 40oC @93% RH 48
+| screen and illuminatedLED. | available.
+Hours
+SHOCK
+BS EN60068-2-27
+Three shocks in each of three major axes15
+gn in 11mS
+DEGREES OF PROTECTION PROVIDED BY
+ENCLOSURES BS EN 60529
+IP65 - Front of module when installed into the
+control panel with the optionalsealinggasket.
+COMPREHENSIVE FEATURE LIST TO SUIT A
+WIDE VARIETY OF GEN-SET APPLICATIONS
+PC
+| 6 | 4 | 3
+| USB | CONFIGURABLE
+| DC OUTPUTS | ANALOGUE
+| EMERGENCY | DC POWER
+| PORT | INPUTS
+| SENDERS | STOP | SUPPLY8-35V
++
+| WINT WT6120 | DEUTZ ISUZU
+PERKINS
+CATERPILLAR
+MTU
+VOLVO
+| 7 | CUMMINS
+| OTHER | SCANIA
+| MAINS(UTILITY) | DC OUTPUTS
+| GENERATOR SENSING | CHARGE
+| FUEL & CRANK | ELECTRONIC
+| SENSING | ALTERNATOR
+| OUTPUTS | ENGINES OR
+| WT6120NC | (Flexible withCAN)
+| ONLY | MAGNETIC PICK-UP
+| VOLTS | CURRENT
+| VOLTS | D +
+| + | +
+| W/L | +
+| 1ph | 1 | 1 | 1ph | 1ph
+| 2ph | 2ph | 2ph
+| 3ph | 3ph | 3ph
+| N | N
+ISSUE 2
+| WINT WT6120NC | SPECIFICATION
+DC SUPPLY
+| AUTOSTART& AUTOMAINSFAILURE | CONTINUOUS VOLTAGERATING
+8 V to 35 VContinuous
+| CONTROL MODULES | CRANKING DROPOUTS
+Able to survive 0 V for 50 mS, providing
+| FEATURES | supply was at least 10 V before dropoutand
+supply recovers to 5 V. This is achieved
+without the need for internal batteries.
+LEDs and backlight will not be maintained
+during cranking.
+| WINT WT6120NC | MAXIMUM OPERATINGCURRENT
+178 mA at 12 V,95 mA at 24V
+MAXIMUM STANDBYCURRENT
+88 mA at 12 V,50 mA at 24V
+CHARGE FAIL/EXCITATIONRANGE
+0 V to 35V
+MAINS (UTILITY) WT6120NC
+ONLY VOLTAGERANGE
+15 V - 333 V AC(L-N)
+FREQUENCY RANGE
+3.5 Hz to 75 Hz
+OUTPUTS OUTPUT A(FUEL)
+2 A DC at supply voltage
+OUTPUT B (START)
+2 A DC at supply voltage
+AUXILIARY OUTPUTS C,D,E &F
+2 A DC at supply voltage
+GENERATOR VOLTAGERANGE
+15 V - 333 V AC (L-N)
+FREQUENCYRANGE
+3.5 Hz to 75 Hz
+| KEY FEATURES | •
+| Current Monitoring andprotection | •
+| Multiple engine parameters are | MAGNETIC PICK UP
+| • Back-lit text LCD display | • | 3 Phase Mains (Utility)
+| monitored simultaneously | VOLTAGE RANGE
+| • Front panel editing | monitoring (WT6120NConly)
+| • | Module can be configured to | +/- 0.5 V to 70V
+| • LED and LCD alarmindication | • | Test button (WT6120NConly)
+| suit individual applications | FREQUENCY RANGE
+| • Power Savemode | •
+| Battery voltage monitoring | •
+| Compatible with a wide range | 10,000 Hz (max)
+| • CAN and Magnetic Pick-up/Alt. | •
+| Engine pre-heat | of CAN engines
+DIMENSIONS OVERALL
+| versions available (specify on | •
+| Hours counter | • | Tier 4 engine support | 215 mm x 158 mm x 42mm
+| ordering) | •
+| Comprehensive shutdown or | •
+| Uses WT ConfigurationSuite | 8.5” x 6.2” x 1.6”
+| • PC and frontpanel | warning on fault condition
+PC software for simplified
+| configuration | configuration
+PANEL CUT-OUT
+| • 6 Digital inputs | KEY BENEFITS
+| • | IP65 rating (with optional | 182 mm x 137mm
+| • 3 Analogue inputs | • Automatically transfersbetween
+| gasket) offers increased | 7.2” x 5.4”
+| • 6 Outputs (4 configurable on | mains (utility) and generator
+| resistance to water ingress | MAXIMUM PANELTHICKNESS
+| Magnetic Pick-up/Alt., 6 | power (WT6120NC only)
+| • | Licence-free PC software | 8 mm
+| configurable on CAN version) | • Hours counter provides accurate | 0.3”
+| • Configurable timers and alarms | information for monitoring and
+STORAGE TEMPERATURERANGE
+| • Alternative configuration | maintenance periods | -40 oC to +85oC
+| • Event Log (10) | • User-friendly set-up andbutton
+| • Remote Start input | layout
+• 3 Phase generatormonitoring
+RELATED MATERIALS
+| TITLE | PART NO’S
+| WT6110NC Installation Instructions | 053-059
+| WT6120NC Installation Instructions | 053-060
+| WT6100NC Quick Start Guide | 057-102
+| WT6100NC Operator Manual | 057-095
+| WT6100NC Configuration Suite PC | Manual | 057-096

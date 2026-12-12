@@ -1,0 +1,253 @@
+Instruction Manual
+Installation • Operation • Maintenance
+Deep Sea AMF Controller DSE5220
+DSE5220,DSE5110,DSE5120,DSE5210,DSE5220,DSE501K,DSE701,DSE704
+Ruitai industry Co.,Ltd.
+Tel: +86 577 56784310
+Fax: +86 577 56667563
+Email: sales@china-avr.com
+www.china-avr.com
+Page 1
+| DSECONTROL | ® | ®
+MONITORING
+WITH
+INTELLIGENCE.
+| DSE5210 & DSE5220 | SPECIFICATION
+AUTO START & AUTO MAINS FAILURE CONTROL MODULES
+DC SUPPLY
+8 V to 35 V continuous
+CRANKING DROPOUTS
+Able to survive 0V for 50mS, providing the
+supply was at least 10V before dropout and
+supply recovers to 5V
+START RELAY OUTPUT
+| DSE5210 | DSE5220 | 16A DC supply at supply voltage
+FUEL RELAY OUTPUT
+16A DC at supply voltage
+AUXILIARY RELAY OUTPUTS
+5A DC at supply voltage
+CHARGE FAIL/EXCITATION RANGE
+0V to 35V
+MAXIMUM OPERATING CURRENT
+320mA at 12V, 215mA at 24V
+MAXIMUM STANDBY CURRENT
+175mA at 12V, 95mA at 24V
+ALTERNATOR INPUT RANGE
+15V (L-N) to 333V AC (L-N) absolute maximum
+ALTERNATOR INPUT FREQUENCY
+50-60 Hz at rated engine speed
+(Minimum: 15V AC L-N)
+| The DSE5210 is an Automatic | Both modules include RS232
+BENEFITS
+| Start Control Module designed to | or RS485 communications
+| • Full integration into new and | MAGNETIC PICK-UP VOLTAGE INPUT RANGE
+| automatically start and stop diesel | capabilities for linking to a PC,
+| existing building management | +/- 0.5V to 70V Peak
+| and gas generating sets that | sending SMS messages and
+| systems | MAGNETIC INPUT FREQUENCY
+| include non electronic engines. | interfacing with new and existing
+| • In-built engine diagnostics | 10,000 Hz (max) at rated engine speed
+| The module also provides | building management systems.
+| removes the requirement for | MAINS (UTILITY) SENSING INPUT RANGE
+| excellent engine monitoring and | service equipment | (DSE5220 only)
+| protection features. | FEATURES
+| • License free PC software | 15V (L-N) to 333V AC (L-N) absolute maximum
+| • Automatic start | • Modules help to improve the life
+| • Automatic mains (utility) failure | cycle of engine starter motors
+MAINS (UTILITY) SENSING INPUT FREQUENCY
+| The module has the ability to | • On-site module configuration to | (DSE5220 only)
+| monitor under speed, over speed, | detection (DSE5220 only) | 50-60 Hz
+| charge failure, emergency stop, | • Automatic load transfer
+match user requirements
+| • Configurable inputs | • Remote module configuration
+MAINS (UTILITY) & GENERATOR LOADING
+| low oil pressure, high engine | • Configurable outputs
+| using PC software | RELAY OUTPUT (DSE5220 only)
+| temperature, fail to start, fail to | • Modules send SMS messages to | 8A AC 250V
+| stop, under/over generator volts, | • Configurable alarms & timers
+engineers to notify specific engine
+| • Digital inputs | MODULE DIMENSIONS (WxH)
+| over current, under/over generator | • Analogue inputs
+| problems (GSM Modem and SIM | 240mm x 172mm
+| frequency, low/high DC battery | • Back-lit character LCD display
+| Card required) | 9.4” x 6.8”
+| volts, low fuel alarm and loss of | • Engine protection
+| • User-friendly set-up and button | PANEL CUT-OUT (WxH)
+| the speed sensing signal. The | • Front panel mounting
+| layout | 220mm x 160mm
+| module displays fault conditions | • PC configurable | 8.7“ x 6.3”
+| on the LCD display and via the LED | • Front panel programming
+| OPERATION | MAXIMUM PANEL THICKNESS
+| indicators on the front. | • Remote monitoring
+| The modules are operated using the | 8mm
+| • RS232 or RS485 remote | front STOP, AUTO and MANUAL | 0.3”
+| The DSE5220 is an Automatic | communications | push buttons. The DSE5220 also
+| Mains Failure Control Module and | • Modbus RTU
+includes a TEST button. An
+| includes all the features of the | • Engine history event log
+additional push button allows the
+| DSE5210 plus the ability to monitor | • LED alarm indication
+user to scroll through the LCD
+| • LCD alarm indication | display to view the instrumentation
+| a mains (utility) supply. | • SMS messaging
+and event log.
+| Upon detection of a mains (utility) | • Hid till lit alarm icons
+CONFIGURATION
+| failure the module automatically | • Engine exercise mode
+The modules can be configured
+| starts the generating set. Once the | • Magnetic pick-up
+using the front panel buttons or by
+| mains (utility) power has been | using the DSE810 interface and PC
+| restored it instructs the generating | software.
+set to stop.
+| LED INDICATION | COMMUNICATIONS
+| ENVIRONMENTAL TESTING | Hid till lit icons are used to show the presence of alarm conditions detected | The DSE5210 & DSE5220 have a
+| STANDARDS | by the modules. The icons appear to the left of the LCD display.
+number of different communication
+capabilities.
+| ELECTRO MAGNETIC CAPABILITY | TELEMETRY
+| BS EN 61000-6-2 | The module gives the user full telemetry facilities when using the optional
+SMS Messaging
+| EMC Generic Emission Standard for the | communications software. The module can be connected to a PC using
+When the module detects an alarm
+| Industrial Environment | the DSE810 PC interface or by using a suitable modem. The PC software
+condition, it has the ability to send
+BS EN 61000-6-4
+| EMC Generic Emission Standard for the | is Microsoft Windows™ based.
+an SMS message to a dedicated
+| Industrial Environment | mobile number, notifying an engineer
+| ELECTRICAL SAFETY | All access into the module can be configured to be password protected to
+of the problem. (GSM Modem and
+| BS EN 60950 | prevent unauthorised entry. The PC software allows the module to be
+SIM Card required)
+| Safety of Information Technology Equipment, | controlled from a remote location.
+| including Electrical Business Equipment | Remote Communications
+| TEMPERATURE | INPUTS & OUTPUTS
+When the module detects an alarm
+| BS EN 60068-2-2 | Analogue inputs are provided for oil pressure, engine temperature and
+condition, it dials out to a PC via a
+| Test Ab to +70oC 60067-2-2 Hot | fuel level. These connect to conventional engine mounted resistive sender
+modem notifying the user of the
+| Test Ab to -30oC 60068-2-1 Cold | units to provide accurate monitoring and protection facilities. They can
+exact alarm condition.
+| VIBRATION | also be configured to interface with digital switch type inputs for low oil
+| BS EN 60068-2-6 | pressure and high engine temperature shutdowns.
+Building Management
+| Ten sweeps in each of three major axes | The module has been designed to
+| 5Hz to 8Hz @ +/-7.5mm, 8Hz to 500Hz @ 2gn | Relay outputs are provided for fuel solenoid output and three configurable
+be integrated into new and existing
+| HUMIDITY | outputs. The configurable relay functions can be selected from a range of
+building management systems.
+| BS 2011 part 2.1 60068-2-30 | different functions, conditions or alarms. The relays supply positive plant
+| Test Cb Ob Cyclic | supply out.
+PC Software
+| 93% RH @ 40oC for 48 hours | The module has the ability to be
+| SHOCK | INSTRUMENTATION
+controlled, configured and monitored
+| BS EN 60068-2-27 | The modules provide advanced metering facilities, displaying the information | from a remote PC, using the DSE810
+| Three shocks in each of three major axes | on the LCD display. The information can be accessed using the display scroll
+interface.
+| 15gn in 11mS | push buttons located next to the LCD display.
+EVENT LOG
+The module includes a
+| 5210 | 5220
+comprehensive event log that shows
+the 30 most recent alarm conditions
+| Generator Volts L1-N, L2-N, L3-N | Generator Volts L1-N, L2-N, L3-N
+and the date and time that they
+| Generator Volts L1-L2, L2-L3, L3-L1 | Generator Volts L1-L2, L2-L3, L3-L1
+occurred. This function assists the
+| Generator Amps L1,L2,L3 | Generator Amps L1,L2,L3
+user when fault finding and
+| Generator Frequency Hz | Generator Frequency Hz
+maintaining a generating set.
+| Engine Speed RPM | Engine Speed RPM
+| Engine Oil Pressure | Engine Oil Pressure
+EXPANSION MODULES
+| Fuel Level % | Fuel Level % | DSE157 Output Relay Expansion
+| Engine Temperature | Engine Temperature
+Module
+| Plant Battery Volts | Plant Battery Volts | DSE545 & DSE548 Remote
+| Engine Hours Run | Engine Hours Run
+Annunciation Expansion Module
+| Generator kVA | Generator kVA
+| Generator kW | Generator kW
+| Generator Cosθ | Generator Cosθ
+Mains Volts L1-N, L2-N, L3-N
+Mains Volts L1-L2, L2-L3, L3-L1
+Mains Frequency Hz
+RELATED MATERIALS
+| TITLE | PART NO’S
+| DSE5210 Installation Instructions | 053-023
+| DSE5220 Installation Instructions | 053-020
+| DSE5210 Manual | 057-011
+| DSE5220 Manual | 057-012
+| DSE157 Data Sheet | 055-045
+| DSE545 & DSE548 Data Sheet | 055-049
+| 52/53xx Software Manual | 057-006
+®
+| DSE5210 | & DSE5220
+MECHANICAL INTERLOCK
+LOAD
+| DSE5220 | ONLY
+CTs MUST BE 5 AMP
+SECONDARY
+| P1 | P2
+| L1 | L1
+| S1 | S2
+| L2 | L2
+FROM
+| GENERATOR | L3 | L3
+FROM
+MAINS
+| N | N
+| 2 AMP | 2 AMP
+| FUSES | FUSES
+| ELECTRICAL | INTERLOCK
+| G | M
+MPU
+| 39 | 40 | 41 | 42 | 35 | 36 | 37 | 38 | 29 | 30 | 27 | 28 | 31 | 32 | 33 | 34 | 16 | 17 | 18
+| CT1 | CT2 | CT3
+| COM | L1 | L2 | L3
+| N | L1 | L2 | L3
+N
+| GEN CURRENT | GEN VOLTS
+| GENERATOR | MAINS LOADING
+| MAINS | VOLTS
+| LOADING RELAY | RELAY
+| P810 | MODULE | 5210/5220
+| FUEL | CRANK
+| SENDER COMMON | 157
+| BATTERY | CHG ALT
+OUTPUTS
+| WATER | IMPUTS
+PLANT +VE
+| -VE | +VE
+OIL
+| 1 | 2 | 3 | 4 | 5 | 9 | 44 | 45 | 46 | 47 | 10 | 11 | 12 | 13 | 14 | 15 | 6 | 7 | 8
+| EMERGENCY STOP | LOW OIL PRESSURE
+| HIGH COOLANT TEMP | FUEL LEVEL SENDER
+| INPUT | INPUT | INPUT
+| 5 | +VE | +VE | +VE
+| INPUT | CONFIGURABLE | CONFIGURABLE | CONFIGURABLE
+-VE
+| USER CONFIGURABLE -VE INPUT 1 | USER CONFIGURABLE | USER CONFIGURABLE -VE INPUT 6
+| USER | USER | USER
+AMP
+| MIN 2 AMP MAX 20 | ANIT-SURGE FUSE | UPTO 32 AMPS
+| FUSE | NOTE 1 | USER CONFIGURABLE -VE INPUT 2 | USER CONFIGURABLE -VE INPUT 3
+| WL | CONFIGURABLE -VE INPUT 4
+| BATTERY | CHARGE
+| FUEL | ALT
+CRANK
+USER
+BATTERY NEGATIVE MUST BE GROUNDED
+| TERMINALS SUITABLE FOR 22-16 AWG (0.6mm - 1.3mm ) | TIGHTENING TORQUE = 0.8Nm (7lb-in)
+FIELD WIRING
+TIGHTENING TORQUE = 0.8Nm (7lb-in)
+NOTE 1
+THESE GROUND CONNECTIONS MUST BE ON THE
+ENGINE BLOCK, AND MUST BE TO THE SENDER BODIES.
+THE GROUND WIRE TO TERMINAL 47 MUST NOT BE
+USED TO PROVIDE A GROUND CONNECTION TO ANY
+OTHER DEVICE

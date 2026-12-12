@@ -1,0 +1,258 @@
+WT164F - Technical Data Sheet
+WT164F
+SPECIFICATIONS & OPTIONS
+| STANDARDS | TERMINALS & TERMINAL BOX
+| WINT industrial generators meet the requirements of BS | Standard generators are 3-phase reconnectable with 12
+| EN 60034 and the relevant section of other international | ends brought out to the terminals, which are mounted at the
+| standards such as BS5000, VDE 0530, NEMA MG1-32, | non-drive end of the generator. Dedicated single phase
+| IEC34, CSA C22.2-100, AS1359. | generators are also available. A sheet steel terminal box
+| Other standards and certifications can be considered on | contains provides ample space for the customers' wiring
+| request. | and gland arrangements. Alternative terminal boxes are
+available for customers who want to fit additional
+| VOLTAGE REGULATOR | components in the terminal box.
+| AS480 AVR fitted as STANDARD | SHAFT & KEYS
+| With this self-excited system the main stator provides | All generator rotors are dynamically balanced to better than
+| power via the AVR to the exciter stator. The high efficiency | BS6861:Part 1 Grade 2.5 for minimum vibration in operation.
+| semi-conductors of the AVR ensure positive build-up from | Two bearing generators are balanced with a half key.
+initial low levels of residual voltage.
+The exciter rotor output is fed to the main rotor through a
+| three-phase full-wave bridge rectifier. The rectifier is | INSULATION / IMPREGNATION
+protected by a surge suppressor against surges caused,
+| for example, by short circuit or out-of-phase paralleling. | The insulation system is class 'H'.
+| The AS480 will support limited accessories, RFI | All wound components are impregnated with materials and
+| suppession remote voltage trimmer and for the P1 range | processes designed specifically to provide the high build
+| only a 'droop' Current Transformer (CT) to permit parallel | required for static windings and the high mechanical
+| operation with other ac generators. | strength required for rotating components.
+The AVR is can be fitted to either side of the generator in
+| its own housing in the non-drive end bracket. | QUALITY ASSURANCE
+| Excitation Boost System (EBS) (OPTIONAL) | Generators are manufactured using production procedures
+having a quality assurance level to BS EN ISO 9001.
+The EBS is a single, self-contained unit, attached to the
+| non-drive end of the generator. | The stated voltage regulation may not be maintained in the
+| The EBS unit consists of the Excitation Boost Controller | presence of certain radio transmitted signals. Any change in
+| (EBC) and an Excitation Boost Generator (EBG). Under | performance will fall within the limits of Criteria 'B' of EN
+| fault conditions, or when the generator is subjected to a | 61000-6-2:2001. At no time will the steady-state voltage
+| large impact load such as a motor starting, the generator | regulation exceed 2%.
+voltage will drop. The EBC senses the drop in voltage and
+| engages the output power of the EBG. This additional | DE RATES
+power feeds the generator’s excitation system, supporting
+| the load until breaker discrimination can remove the fault | All values tabulated on page 9 are subject to the following
+| or enable the generator to pick up a motor and drive the | reductions
+voltage recovery.
+5% when air inlet filters are fitted.
+| WINDINGS & ELECTRICAL PERFORMANCE | 3% for every 500 metres by which the operating altitude
+exceeds 1000 metres above mean sea level.
+| All generator stators are wound to 2/3 pitch. This | 3% for every 5°C by which the operational ambient
+| eliminates triplen (3rd, 9th, 15th …) harmonics on the | temperature exceeds 40°C.
+| voltage waveform and is found to be the optimum design | Note: Requirement for operating in an ambient exceeding
+| for trouble-free supply of non-linear loads. The 2/3 pitch | 60°C must be referred to the factory.
+design avoids excessive neutral currents sometimes seen
+with higher winding pitches, when in parallel with the mains.
+A fully connected damper winding reduces oscillations
+during paralleling. This winding, with the 2/3 pitch and
+| carefully selected pole and tooth designs, ensures very | NB Continuous development of our products entitles us to
+| low waveform distortion. | change specification details without notice, therefore they
+must not be regarded as binding.
+Front cover drawing typical of product range.
+2
+WT164F
+WINDING 311
+| CONTROL SYSTEM | STANDARD AS480 AVR (SELF EXCITED)
+| VOLTAGE REGULATION | ± 1.0 %
+| SUSTAINED SHORT CIRCUIT | SELF EXCITED MACHINES DO NOT SUSTAIN
+| A | SHORT
+| CIRCUIT | CURRENT
+| CONTROL SYSTEM | AS480 AVR WITH OPTIONAL EXCITATION BOOST SYSTEM (EBS)
+| SUSTAINED SHORT CIRCUIT | REFER TO SHORT CIRCUIT DECREMENT CURVE (page 8)
+| STATOR WINDING | DOUBLE LAYER CONCENTRIC
+| WINDING PITCH | TWO THIRDS
+| WINDING LEADS | 12
+| STATOR WDG. RESISTANCE | 0.377 Ohms PER PHASE AT 22°C SERIES STAR CONNECTED
+| ROTOR WDG. RESISTANCE | 0.657 Ohms at 22°C
+| EXCITER STATOR RESISTANCE | 18.5 Ohms at 22°C
+| EXCITER ROTOR RESISTANCE | 0.228 Ohms PER PHASE AT 22°C
+| EBS STATOR RESISTANCE | 12.9 Ohms at 22°C
+| R.F.I. SUPPRESSION | BS EN 61000-6-2 & BS EN 61000-6-4,VDE 0875G, VDE 0875N. refer to factory for others
+| WAVEFORM DISTORTION | NO LOAD < 1.5% NON-DISTORTING BALANCED LINEAR LOAD < 5.0%
+| MAXIMUM OVERSPEED | 2250 Rev/Min
+| BEARING DRIVE END | BALL. 6309 - 2RS. (ISO)
+| BEARING NON-DRIVE END | BALL. 6306
+| - | 2RS. (ISO)
+| 1 | BEARING | 2 BEARING
+| WITH | EBS
+| WITHOUT EBS | WITH
+| EBS | WITHOUT
+EBS
+| WEIGHT COMP. GENERATOR | 120.5 kg | 118.8 kg | 123.5 kg | 121.8 kg
+| WEIGHT WOUND STATOR | 44 kg | 44 kg | 44 kg | 44 kg
+| WEIGHT WOUND ROTOR | 41.87 kg | 40.17 kg | 42.87 kg | 41.17 kg
+| WR² INERTIA | 0.156 kgm2 | 0.1544 kgm2 | 0.1562 kgm2 | 0.1545 kgm2
+| SHIPPING WEIGHTS in a crate | 138 kg | 136.3 kg | 147 kg | 145.3 kg
+| PACKING CRATE SIZE | 71 x 51 x 67 (cm) | 71 x 51 x 67 (cm)
+| 50 Hz | 60 Hz
+| TELEPHONE INTERFERENCE | THF<2% | TIF<50
+| COOLING AIR | 0.100 m³/sec 212cfm | 0.122 m³/sec 251 cfm
+| VOLTAGE SERIES STAR | 380/220 | 400/231 | 415/240 | 440/254 | 416/240 | 440/254 | 460/266 | 480/277
+| VOLTAGE PARALLEL STAR | 190/110 | 200/115 | 208/120 | 220/127 | 208/120 | 220/127 | 230/133 | 240/138
+| VOLTAGE SERIES DELTA | 220/110 | 230/115 | 240/120 | 254/127 | 240/120 | 254/127 | 266/133 | 277/138
+| kVA BASE RATING FOR REACTANCE | 20 | 20 | 20 | 19 | 22 | 23.5 | 24.3 | 25
+VALUES
+| Xd DIR. AXIS SYNCHRONOUS | 1.66 | 1.50 | 1.39 | 1.18 | 1.97 | 1.88 | 1.78 | 1.68
+| X'd DIR. AXIS TRANSIENT | 0.17 | 0.15 | 0.14 | 0.12 | 0.20 | 0.19 | 0.18 | 0.17
+| X''d DIR. AXIS SUBTRANSIENT | 0.11 | 0.10 | 0.09 | 0.08 | 0.13 | 0.12 | 0.12 | 0.11
+| Xq QUAD. AXIS REACTANCE | 0.80 | 0.72 | 0.67 | 0.57 | 0.95 | 0.91 | 0.86 | 0.81
+| X''q QUAD. AXIS SUBTRANSIENT | 0.18 | 0.16 | 0.15 | 0.13 | 0.21 | 0.20 | 0.19 | 0.18
+| XL LEAKAGE REACTANCE | 0.07 | 0.06 | 0.06 | 0.05 | 0.08 | 0.08 | 0.07 | 0.07
+| X2 NEGATIVE SEQUENCE | 0.14 | 0.13 | 0.12 | 0.10 | 0.17 | 0.16 | 0.15 | 0.15
+| X0 ZERO SEQUENCE | 0.07 | 0.06 | 0.06 | 0.05 | 0.08 | 0.08 | 0.07 | 0.07
+| REACTANCES ARE SATURATED | VALUES ARE
+| PER UNIT AT RATING | AND
+| VOLTAGE | INDICATED
+| T'd TRANSIENT TIME CONST. | 0.017 s
+| T''d SUB-TRANSTIME CONST. | 0.004 s
+| T'do O.C. FIELD TIME CONST. | 0.38 s
+| Ta ARMATURE TIME CONST. | 0.007 s
+| SHORT CIRCUIT RATIO | 1/Xd
+3
+| 50 | WT164F
+| Hz | Winding 311
+| THREE | PHASE EFFICIENCY
+CURVES
+4
+| 60 | WT164F
+| Hz | Winding 311
+| THREE | PHASE EFFICIENCY
+CURVES
+5
+WT164F
+Winding 311
+AS480 AVR Without EBS
+Locked Rotor Motor Starting Curves
+50
+Hz
+| 346V | 380V | 400V | 415V | 440V
+30
+25
+.
+20
+| PER CENT TRANSIENT VOLTAGE DIP | 15
+10
+5
+0
+| 0 | 5 | 10 | 15 | 20 | 25 | 30 | 35 | 40
+LOCKED ROTOR kVA
+60
+Hz
+| 380V | 416V | 440V | 460V | 480V
+30
+25
+.
+20
+| PER CENT TRANSIENT VOLTAGE DIP | 15
+10
+5
+0
+| 0 | 5 | 10 | 15 | 20 | 25 | 30 | 35 | 40 | 45 | 50 | 55
+LOCKED ROTOR kVA
+6
+WT164F
+Winding 311
+AS480 AVR With EBS fitted
+Locked Rotor Motor Starting Curves
+50
+Hz
+| 346V | 380V | 400V | 415V | 440V
+30
+25
+.
+20
+| PER CENT TRANSIENT VOLTAGE DIP | 15
+10
+5
+0
+| 0 | 5 | 10 | 15 | 20 | 25 | 30 | 35 | 40 | 45
+| LOCKED | ROTOR kVA
+60
+Hz
+| 380V | 416V | 440V | 460V | 480V
+30
+25
+.
+20
+| PER CENT TRANSIENT VOLTAGE DIP | 15
+10
+5
+0
+| 0 | 10 | 20 | 30 | 40 | 50 | 60
+| LOCKED | ROTOR
+kVA
+7
+WT164F
+WITH EBS FITTED
+| Three-phase | Short
+| Circuit Decrement Curve. No-load Excitation at Rated | Speed
+Based on star (wye) connection.
+| 50 | 1000
+Hz
+SYMMETRICAL
+ASYMMETRICAL
+CURRENT(Amps)100
+10
+| 0.001 | 0.01 | TIME (secs) 0.1 | 1 | 10
+| Sustained | Short
+| Circuit | = | 99
+Amps
+| 60 | 1000
+Hz
+SYMMETRICAL
+ASYMMETRICAL
+CURRENT(Amps)100
+10
+| 0.001 | 0.01 | TIME (secs) 0.1 | 1 | 10
+Sustained Short Circuit = 124 Amps
+| Note 1 | Note 2
+| The following multiplication factors should be | The following multiplication factor should be used to convert the
+| used to adjust the values from curve between | values calculated in accordance with NOTE 1 to those applicable to
+| time 0.001 seconds and the minimum current | the various types of short circuit :
+point in respect of nominal operating voltage :
+| 50Hz | 60Hz | 3-phase | 2-phase L-L 1-phase L-N
+| Voltage | Factor
+| Voltage | Factor
+| Instantaneous | x 1.00 | x 0.87 | x 1.30
+| 380v | X 1.00 | 416v | X 1.00
+| Minimum | x 1.00 | x 1.80 | x 3.20
+| 400v | X 1.05 | 440v | X 1.06
+| Sustained | x 1.00 | x 1.50 | x 2.50
+| 415v | X 1.09 | 460v | X 1.10
+| Max. sustained duration | 10 sec. | 5 sec. | 2 sec.
+| 440v | X 1.16 | 480v | X 1.15
+All other times are unchanged
+| The sustained current value | is constant irrespective
+| of | Note 3
+| voltage level | Curves are drawn for Star (Wye) connected machines. For other
+connection the following multipliers should be applied to current
+values as shown :
+Parallel Star = Curve current value X 2
+Series Delta = Curve current value X 1.732
+8
+WT164F
+| Winding 311 / 0.8 Power | Factor
+RATINGS
+| Class - Temp Rise | C ont. F | 105/40°C | Cont.H 125/40°C
+| Standby | 150/40°C
+| St andby | 163/27°C
+| 50 | Series Star (V) | 380 | 400 | 415 | 440 | 380 | 400 | 415 | 440 | 380 | 400 | 415 | 440 | 380 | 400 | 415 | 440
+| Parallel Star (V) | 190 | 200 | 208 | 220 | 190 | 200 | 208 | 220 | 190 | 200 | 208 | 220 | 190 | 200 | 208 | 220
+| Hz | Series Delta (V) | 220 | 230 | 240 | 254 | 220 | 230 | 240 | 254 | 220 | 230 | 240 | 254 | 220 | 230 | 240 | 254
+| kVA | 18.2 | 18.2 | 18.2 | 17.3 | 20.0 | 20.0 | 20.0 | 19.0 | 21.5 | 21.5 | 21.5 | 20.4 | 22.0 | 22.0 | 22.0 | 20.9
+| kW | 14.6 | 14.6 | 14.6 | 13.8 | 16.0 | 16.0 | 16.0 | 15.2 | 17.2 | 17.2 | 17.2 | 16.3 | 17.6 | 17.6 | 17.6 | 16.7
+| Efficiency (%) | 85.4 | 85.7 | 85.8 | 86.0 | 84.8 | 85.1 | 85.3 | 85.7 | 84.2 | 84.6 | 84.8 | 85.4 | 84.0 | 84.4 | 84.6 | 85.2
+| kW Input | 17.0 | 17.0 | 17.0 | 16.1 | 18.9 | 18.8 | 18.8 | 17.7 | 20.4 | 20.3 | 20.3 | 19.1 | 21.0 | 20.9 | 20.8 | 19.6
+| 60 | Series Star (V) | 416 | 440 | 460 | 480 | 416 | 440 | 460 | 480 | 416 | 440 | 460 | 480 | 416 | 440 | 460 | 480
+| Hz | Parallel Star (V) | 208 | 220 | 230 | 240 | 208 | 220 | 230 | 240 | 208 | 220 | 230 | 240 | 208 | 220 | 230 | 240
+| Delta (V) | 240 | 254 | 266 | 277 | 240 | 254 | 266 | 277 | 240 | 254 | 266 | 277 | 240 | 254 | 266 | 277
+| kVA | 20.0 | 21.4 | 22.1 | 22.8 | 22.0 | 23.5 | 24.3 | 25.0 | 23.7 | 25.3 | 26.1 | 26.9 | 24.2 | 25.9 | 26.7 | 27.5
+| kW | 16.0 | 17.1 | 17.7 | 18.2 | 17.6 | 18.8 | 19.4 | 20.0 | 19.0 | 20.2 | 20.9 | 21.5 | 19.4 | 20.7 | 21.4 | 22.0
+| Efficiency (%) | 85.6 | 85.7 | 85.7 | 85.8 | 85.1 | 85.2 | 85.3 | 85.3 | 84.6 | 84.6 | 84.8 | 84.8 | 84.5 | 84.5 | 84.6 | 84.7
+| kW Input | 18.7 | 20.0 | 20.6 | 21.3 | 20.7 | 22.1 | 22.8 | 23.4 | 22.4 | 23.9 | 24.6 | 25.4 | 22.9 | 24.5 | 25.3 | 26.0
+DIMENSIONS

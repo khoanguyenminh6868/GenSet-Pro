@@ -1,0 +1,1145 @@
+@Perkins®
+| Technical Data | 4012-46TWG2A
+| 4000 Series | 4012-46TWG3A
+Diesel Engine - ElectropaK
+| Basic technical data | Cyclic irregularity
+| Number of cylinders . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .12 | For engine/flywheel maximum:
+| Cylinder arrangement... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... Vee 60° | -4012-46TWG2A @ 1500 rev/min.. ... ... ... ... ... ... ... ... ... .. 1·752
+| Cycle ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 4 stroke, compression ignition | -4012-46TWG3A @ 1500 rev/min.. ... ... ... ... ... ... ... ... ... ...1·752
+| Induction system .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... turbocharged | Ratings
+Combustion system.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . direct injection
+| Compression ratio ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 13:1 nominal | Steady state speed stability at constant load . ... ... ... ... .. ± 0,25%
+| Bore.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 160 mm | Electrical ratings are based on average alternator efficiency and are
+| Stroke... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 190 mm | for guidance only (0.8 power factor being used).
+Cubic capacity.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 45·482 litres
+| Direction of rotation .. ... ... ... ... ... ... ... ... ... .. clockwise viewed on flywheel | Operating point
+Firing order... ... ... ... ... ... ... ... ... ... ...1A,6B,5A,2B,3A,4B,6A,1B,2A,5B.4A,3B
+| Cylinder 1 . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...furthest from flywheel | Engine speed ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...1500 rev/min
+| Note: Cylinders designated‘A’ areonthe righthandsideoftheenginewhen | Static injection timing . ... ... ... ... ... ... ... ... ... ... ... .spill timing 22°
+| viewed from the flywheel end. | Cooling water exit temperature .. ... ... ... ... ... ... ... ... ... ... < 98 °C
+| Total weight of ElectropaK | Performance
+| Units | Temperate
+| Tropical | Note: All data based on operation to ISO 3046/1, BS 5514 and
+| Engine - dry | kg | 4440 | 4440 | DIN 6271 standard reference conditions.
+| ElectropaK - dry (1) | kg | 5220 | 5283 | Estimated sound pressure level at 1 metre ... ... ... ... ... 111 dB(A)
+| ElectropaK - wet (1) (2) | kg | 5547 | 5615 | Note: Noise levels represent highest recorded at 1500 rev/min
+| 1. Includes fuel cooler | For engines operating in ambient conditions other than the standard
+| 2. Includes engine lubricating oil and water jacket | reference conditions stated below, a suitable de-rate must be
+| Overall dimensions | of ElectropaK
+applied.
+De-rate tables for increased ambient temperatures and / or altitude
+| Units | Height
+| Length | Width
+are available, please contact Perkins Applications Department
+| Temperate | mm | 2255 | 3714 | 1780
+Test conditions
+| Tropical | mm | 2255 | 3714 | 1978 | -air temperature.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...25 °C
+| Moment | of
+| inertia | (mk²) | -barometric pressure .. ... ... ... ... ... ... ... ... ... ... ... ... ... ...100 kPa
+-relative humidity ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 30%
+| Units | 4012-46TWG2A | 4012-46TWG3A | -air inlet restriction at maximum power (nominal)... ... ... ... 2,5 kPa
+| Flywheel | kgm² | 9,57 | 9,57 | -exhaust back pressure at maximum power (nominal)... ... 3,0 kPa
+| Engine | kgm² | 9,73 | 9,73 | -maximum fuel temperature (inlet pump) ... ... ... ... ... ... ... ...58 °C
+For test conditions relevant to data on load acceptance, please refer
+to Load acceptance (cold) on page 22 of this document.
+| General installation - 4012-46TWG2A | (temperate)
+| Designation | Units
+| Type | of
+| operation and | application
+| Base | Prime
+Standby
+| Gross engine power | kWb | 884 | 1106 | 1217
+| Fan and battery charging alternator power | kW | 51
+| Net engine power | kWm | 833 | 1055 | 1166
+| Brake mean effective pressure (gross) | kPa | 1543 | 1930 | 21,24
+| Combustion air flow at ISO conditions | m³/min | 90 | 102 | 109
+| Exhaust gas temperature (max) after turbo | °C | 422
+| Exhaust gas flow (max) at atmospheric pressure | m³/min | 180
+| Boost pressure ratio | - | 2,38 | 2,86 | 3,09
+| Mechanical efficiency | % | 88.0 | 90.2 | 91.0
+| Overall thermal efficiency (nett) | % | 39.46 | 39.81 | 39.66
+| Friction and pumping power losses | kWm | 120
+| Mean piston speed | m/s | 9,5
+| Engine coolant flow | l/min | 948
+| Typical GenSet electrical output (0.8pf) | kVA | 989 | 1253 | 1385
+| kWe | 791 | 1002 | 1108
+| Assumed alternator efficiency | % | 95
+| General installation - 4012-46TWG2A | (Tropical)
+| Designation | Units
+| Type | of
+| operation and | application
+| Base | Prime
+Standby
+| Gross engine power | kWb | 891 | 1113 | 1224
+| Fan and battery charging alternator power | kW | 58
+| Net engine power | kWm | 833 | 1055 | 1166
+| Brake mean effective pressure (gross) | kPa | 1555 | 1942 | 2136
+| Combustion air flow at ISO conditions | m³/min | 90 | 103 | 109
+| Exhaust gas temperature (max) after turbo | °C | 422
+| Exhaust gas flow (max) at atmospheric pressure | m³/min | 180
+| Boost pressure ratio | - | 2,39 | 2,87 | 3,10
+| Mechanical efficiency | % | 88.1 | 90.3 | 91.1
+| Overall thermal efficiency (nett) | % | 39,5 | 39,8 | 39,6
+| Friction and pumping power losses | kWm | 120
+| Mean piston speed | m/s | 9,5
+| Engine coolant flow | l/min | 948
+| Typical GenSet electrical output (0.8pf) | kVA | 989 | 1253 | 1385
+| kWe | 791 | 1002 | 1108
+| Assumed alternator efficiency | % | 95
+| General installation - 4012-46TWG3A | (Temperate)
+| Designation | Units
+| Type | of
+| operation and | application
+| Base | Prime
+Standby
+| Gross engine power | kWb | 960 | 1200 | 1314
+| Fan and battery charging alternator power | kW | 51
+| Net engine power | kWm | 909 | 1149 | 1263
+| Brake mean effective pressure (gross) | kPa | 1675 | 2094 | 2293
+| Combustion air flow at ISO conditions | m³/min | 94 | 108 | 114
+| Exhaust gas temperature (max) after turbo | °C | 474
+| Exhaust gas flow (max) at atmospheric pressure | m³/min | 182
+| Boost pressure ratio | - | 2.55 | 3.05 | 3.28
+| Mechanical efficiency | % | 88.9 | 90.9 | 91.6
+| Overall thermal efficiency (nett) | % | 39.66 | 39.80 | 38.95
+| Friction and pumping power losses | kWm | 120
+| Mean piston speed | m/s | 9,5
+| Engine coolant flow | l/min | 948
+| Typical GenSet electrical output (0.8pf) | kVA | 1079 | 1364 | 1500
+| kWe | 864 | 1092 | 1200
+| Assumed alternator efficiency | % | 95
+| General installation - 4012-46TWG3A | (Tropical)
+| Designation | Units
+| Type | of
+| operation and | application
+| Base | Prime
+Standby
+| Gross engine power | kWb | 967 | 1207 | 1321
+| Fan and battery charging alternator power | kW | 58
+| Net engine power | kWm | 909 | 1149 | 1263
+| Brake mean effective pressure (gross) | kPa | 1688 | 2106 | 2305
+| Combustion air flow at ISO conditions | m³/min | 94 | 108 | 115
+| Exhaust gas temperature (max) after turbo | °C | 479
+| Exhaust gas flow (max) at atmospheric pressure | m³/min | 182
+| Boost pressure ratio | - | 2.56 | 3.07 | 3.30
+| Mechanical efficiency | % | 89.0 | 91.0 | 91.7
+| Overall thermal efficiency (nett) | % | 39.67 | 39.75 | 38.92
+| Friction and pumping power losses | kWm | 120
+| Mean piston speed | m/s | 9,5
+| Engine coolant flow | l/min | 948
+| Typical GenSet electrical output (0.8pf) | kVA | 1079 | 1364 | 1500
+| kWe | 864 | 1092 | 1200
+| Assumed alternator efficiency | % | 95
+Notes:
+| z | All quoted gross engine powers include an allowance of 1.5% for installation variance
+| z | Not to be used for CHP design purposes (indicative figures only). Consult Perkins Engines Stafford Limited. Assumes complete
+combustion.
+Rating definitions
+Baseload power
+Unlimited hours usage with an average load factor of 100% of the published baseload power rating.
+Prime Power
+| Variable load. Unlimited hours usage with an average load factor of 80% of the published prime power rating over each 24 hr. period | A
+10% overload is available for 1 hour in every 12 hour of operation.
+Standby power
+Variable load. Limited to 500 hours annual usage up to 300 hours of which may be continuous running. No overload is permitted.
+Energy balance
+| 4012-46TWG2A - Temperate | 4012-46TWG3A -
+Temperate
+| Designation | Units
+| Baseload | Prime
+| Standby | Baseload
+| Prime | Standby
+| power | power | power
+| Designation | Units
+| power | power | power
+| Energy in fuel | kWt | 2107 | 2632 | 2939
+| Energy | in
+| fuel | kWt | 2278 | 2889 | 3245
+| Energy in power output | kWb | 884 | 1106 | 1217
+| Energy | in
+power output
+| (gross) | (gross)
+| kWb | 960 | 1200 | 1314
+| Energy to cooling fan | kWm | 51
+| Energy | to
+| cooling fan | kWm | 51
+| Energy in power output | kWm | 833 | 1055 | 1166
+| Energy | in
+power output
+| (nett) | (nett)
+| kWm | 909 | 1149 | 1263
+| Energy to exhaust | kWt | 684 | 878 | 1001
+| Energy | to
+| exhaust | kWt | 745 | 981 | 1128
+| Energy to coolant and | kWt | 345 | 372 | 401
+| Energy | to
+coolant and
+| oil | oil
+| kWt | 352 | 395 | 441
+| Energy to radiation | kWt | 64 | 81 | 89
+| Energy | to
+| radiation | kWt | 70 | 87 | 96
+| Energy to charge cooler | kWt | 131 | 195 | 232
+| Energy | to
+| charge cooler | kWt | 151 | 226 | 266
+| 4012-46TWG2A - | Tropical | 4012-46TWG3A -
+Tropical
+| Designation | Units
+| Baseload | Prime
+| Standby | Baseload
+| Prime | Standby
+| power | power | power
+| Designation | Units
+| power | power | power
+| Energy | in
+| fuel | kWt | 2123 | 2650 | 2960
+| Energy | in
+| fuel | kWt | 2294 | 2910 | 3269
+| Energy | in
+| power output | kWb | 891 | 1113 | 1224
+| Energy | in
+power output
+| (gross) | (gross)
+| kWb | 967 | 1207 | 1321
+| Energy | to
+| cooling fan | kWm | 58
+| Energy | to
+| cooling fan | kWm | 58
+| Energy | in
+| power output | kWm | 833 | 1055 | 1166
+| Energy | in
+power output
+| (nett) | (nett)
+| kWm | 909 | 1149 | 1263
+| Energy | to
+| exhaust | kWt | 689 | 886 | 1009
+| Energy | to
+| exhaust | kWt | 751 | 989 | 1138
+| Energy | to
+| coolant and | kWt | 345 | 374 | 403
+| Energy | to
+coolant and
+| oil | oil
+| kWt | 353 | 398 | 445
+| Energy | to
+| radiation | kWt | 65 | 81 | 89
+| Energy | to
+| radiation | kWt | 70 | 88 | 96
+| Energy | to
+| charge cooler | kWt | 133 | 197 | 234
+| Energy | to
+| charge cooler | kWt | 153 | 228 | 269
+| Note: Not to be used for combined heat and power (CHP) purposes | (indicative figures only),
+| if required, please | consult Perkins Engines
+Company Limited.
+Exhaust system
+| Outlet size (internal)... ... ... ... ... ... | ...
+| ... ... ... ... ... ... | ... ... ... ...
+| ... | ... | ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 2 x 254 mm
+| Outlet flange size... ... ... ... ... ... ... | ...
+| ... ... ... ... ... ... | ... ... ... ...
+| ... | ... | ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 10” table D
+| Back pressure for total system... ... | ...
+| ... ... ... ... ... ... | ... ... ... ...
+| ... | ... | ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 500 Pa
+| For recommended pipe sizes, refer | to
+| the Installation | Manual.
+Induction system
+| Emissions data with combustion | air temperature of 25 °C
+| Maximum air intake restriction of | engine:
+| -clean filter . ... ... ... ... ... ... ... ... | ... ... ... ... ... ... ... ... ... ...
+| ... | ... | ... | ... | ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 200 Pa
+| -dirty filter... ... ... ... ... ... ... ... ... | ... ... ... ... ... ... ... ... ... ...
+| ... | ... | ... | ... | ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 400 Pa
+| -air filter type.. ... ... ... ... ... ... ... | ... ... ... ... ... ... ... ... ... ...
+| ... | ... | ... | ...
+... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. Heavy Duty Axial Flow
+| 3750 | OVERALL
+| WIDTH | 46TWG2A Temperate - left view
+| 1312 | 2236
+| 1618 | 189
+| FRONT FACE OF C/CASE | 786
+| REAR FACE OF C/CASE | FACE OF FLYWHEEL HSG.
+73.5 FUEL LEAK-OFF CONN.
+| FUEL LEAK | OFF
+| CON | NO FUEL COOLER FITTED
+REAR
+25
+EXHAUST OUTLET ELBOW
+1 EACH SIDE. SEE
+FLANGE DETAIL. SYSTEM
+| 1280 | FAN
+PIPEWORK MUST BE
+ADEQUATELY SUPPORTED
+TO ENSURE THAT NO LOAD
+IS EXERTED ON
+| 533 | TURBOCHARGERS
+CRANKSHAFT
+ø26.5 HOLE
+REAR LIFTING
+| LOW OIL PRESSURE | BRACKET
+| SWITCH. 1 EACH SIDE. | (ENGINE ONLY)
+1 PER SIDE
+CRANKCASE INSPECTION
+| CRANKSHAFT PULLEY 5 GROOVE | 19
+COVERS
+| FOR SPB & B SECTION BELTS | GROOVE CRS
+| COOLANT DRIAN | TAP
+| TO BS3790:1995 | 391 | 1 EACH SIDE.
+| FRONT GROOVE | LUB.
+| OIL | FILLER
+LUB. OIL COOLER
+| IN PULLEY | 1 EACH SIDE
+| 533 | G3/8" TAPPING FOR
+LUB. OIL TEMP. CONN.
+LUB.OIL DIPSTICK
+G1/4" TAPPING FOR
+| SUMP DRAIN PLUG G1 | LUB. OIL TEMP. CONN.
+(BOTH SIDES)
+| 4012-46TWG2A Temperate - front | view
+1684
+CRS
+1604
+OVER MATRIX
+| 650 | 842
+| RADIATOR FILLER | 802
+0.7 BAR RELIEF VALVE
+| 513 | 513
+| FUEL COOLER WHEN FITTED | 510
+FUEL LEAK-OFF CONN.
+| FUEL COOLER | TO SUIT 15mm O/D PIPE.
+CONNECTIONS
+'BITE' TYPE NON-RETURN
+VALVE SUPPLIED.
+| G 3/8" AND G 1/2" TAPPINGS IN | I EACH SIDE.
+THERMOSTAT HOUSING
+Rp 1/2" TAPPING IN THERMOSTAT
+HOUSING. 1 EACH SIDE
+| 7 | PITCHES | 1592
+| OF 200 | OVER
+| THERMOSTAT HOUSING | = 1400
+MATRIX
+1 EACH SIDE
+| 385 | 570 | ø20 HOLE, FRONT
+LIFTING BRACKET
+| CRANKSHAFT | (ENGINE ONLY)
+1 EACH SIDE
+75
+FUEL INLET CONNECTION ø15
+| (OUTSIDE) STEEL PIPE. | 313.5 | 409.5
+MAXIMUM FUEL LIFT 2.5 METRES
+WHEN FUEL TANK OUTLET IS
+LOWER THAN LIFT PUMP INLET A
+| NON-RETURN VALVE MUST BE | 10
+| FITTED AT FUEL TANK. IF MAX. | 315
+| CRANKSHAFT | 315
+| FUEL LIFT FIGURE IS EXCEED | TORSIONAL VIBRATION
+| CONSULT PERKINS TECHNICAL DEPT. | 70 CLEARANCE | DAMPERS (2 X 20")
+REQUIRED TO
+| FUEL FILTER/WATER SEPERATOR | REMOVE SUMP
+ELECTRONIC ACTUATOR
+| FRONT | VIEW
+| 12 | FRONT
+| LIFTING BRACKET | 4012-46TWG2A Temperate - right view
+| FRONT | FACE OF CRANKCASE
+HIGH WATER TEMP
+PROTECTION SWITCH
+| 36 FUEL LEAK-OFF CONN. | 1 EACH SIDE
+| NO FUEL COOLER FITTED | BREATHER CON
+| AIR FILTER | ELECTRONIC CONTROL | 591 | 1 EACH SIDE
+| 1 EACH SIDE | UNIT FOR ACTUATOR. | FLEX HOSE 51 I/DIA X 865
+LG
+SUPPLIED LOOSE
+G3/4" FUEL COOLER
+| EXHAUST GAS HIGH TEMP | CONNECTIONS
+| PROTECTION MODULE | RADIATOR
+| WATER | LEVEL
+SWITCH
+1 EACH SIDE
+G 3/8" AND G 1/2" TAPPINGS IN
+THERMOSTAT HOUSING
+Rp 1/2" TAPPING IN THERMOSTAT
+| 248.5 | HOUSING. 1 EACH SIDE
+AIR
+| FLOW | 878
+CHARGE AIR COOLER
+1 EACH SIDE
+CRANKSHAFT
+| FUEL | LEAK
+OFF CON
+FUEL INLET CONNECTION ø15
+(OUTSIDE) STEEL PIPE.
+MAXIMUM FUEL LIFT 2.5 METRES
+WHEN FUEL TANK OUTLET IS
+LOWER THAN LIFT PUMP INLET A
+| DUAL | 24V. STARTERS | 24V ALTERNATOR
+NON-RETURN VALVE MUST BE
+FITTED AT FUEL TANK. IF MAX.
+| LUB. OIL PUMP | FUEL LIFT FIGURE IS EXCEED
+STARTER RELAY
+FUEL LIFT PUMP
+G1/4" TAPPING FOR
+| LUB.OIL PRESS.CONN. | FUEL HAND PRIMING PUMP
+LUB. OIL FILTERS
+3 EACH SIDE
+1956 C of G WET WITH
+| G3/8" TAPPING FOR | SIDE VIEW BANK A
+FUEL COOLER RADIATOR
+| LUB.OIL TEMP.CONN. | 1958 C of G WET WITHOUT
+FUEL COLLER RADIATOR
+4012-46TWG2A Temperate - rear view
+1780 OVERALL WIDTH
+| AIR FILTER RESTRICTION | 1704 OVERALL RADIATOR
+INDICATOR 1 EACH SIDE
+| 301 | CRANKSHAFT | 301
+| 24 V AIR SHUT-OFF VALVE | EXHAUST OUTLET FLANGE
+| ENERGISED TO CLOSE. | 1 EACH SIDE
+| 1 EACH SIDE | SEE DETAIL
+| 1400 | 2291 OVERALL
+HEIGHT
+CRANKSHAFT
+235.4
+| ENGINE | 280
+FEET
+| 611 | 552 .5 | 646
+| 25 | 39 CLEARANCE
+REQUIRED TO REMOVE
+FUEL FILTER
+| 6 HOLES M16 X 30 DEEP | 182 | 182
+| EQUALLY SPACED ON | 16 HOLES M12 X 21 DEEP
+| ø543 (21.38") P.C.D. | 641
+EQUALLY SPACED AS SHOWN
+| 11.25° | ON ø851 (33.5") P.C.D.
+SUMP DRAIN PLUG
+| 4012-46TWG2A | Temperate
+| - | Support
+| pads, | exhaust
+| outlet | flange
+and flywheel
+ø406
+8 HOLES ø 22
+EQUALLY SPACED
+ON ø 356 PC
+22,5°
+ø250
+| DETAIL OF EXHAUST OUTLET | FLANGE
+(B.S.10 TABLE D)
+SCALE 1:5
+10
+15.7
+| ø 100,035 | ø592 | ø883
+| ø498 | ø 571,6 | 787,65
+| 100,00 | 571,5
+| ø | 787,4
+CRANKSHAFT
+6,5
+DETAIL OF SAE 518 FLYWHEEL
+AND SAE 00 FLYWHEEL HOUSING
+(METRIC TAPPINGS)
+SCALE 1:5
+2369
+| 1744 | 175 | 300 | 300 | 100 39
+60
+| 70 | 91 | 98
+| HSG | 6 | HOLES ø22 | 851
+| 500 | REAR FACE FLYWHEEL | 8 HOLESø22
+| FRONT FACE C/CASE | 112,5
+| 435 | 451
+| 1000 | CL CRANKSHAFT | 1702
+1780
+150
+| 4 | 154 | 135
+221
+| PLAN VIEW OF SUPPORT PADS | 900
+| 3750 OVERALL LENGTH | 4012-46TWG2A Tropical, 4012-46TWG3A Temperate - left view
+| 1312 | C/CASE | 2236
+O F
+| FRONT FACE | 1618
+| FACE OF FLYWHEEL HSG. | 189
+| 786 | REAR FACE OF C/CASE
+| FUEL | LEAK OFF
+CON
+73.5 FUEL LEAK-OFF CONN.
+NO FUEL COOLER FITTED
+| RADIATOR | WATER LEVEL SWITCH
+REAR
+25
+EXHAUST OUTLET ELBOW
+1 EACH SIDE. SEE
+FLANGE DETAIL. SYSTEM
+| 1280 | PIPEWORK MUST BE
+| FAN | ADEQUATELY SUPPORTED
+TO ENSURE THAT NO LOAD
+IS EXERTED ON
+TURBOCHARGERS
+533
+CRANKSHAFT
+ø26.5 HOLE
+REAR LIFTING BRACKET
+| LOW OIL PRESSURE | (ENGINE ONLY)
+| SWITCH. 1 EACH SIDE. | 1 PER SIDE
+CRANKCASE INSPECTION
+COVERS
+CRANKSHAFT PULLEY 5 GROOVE
+| FOR SPB & B SECTION BELTS | COOLANT DRIAN TAP
+| TO BS3790:1995 | 1 EACH SIDE.
+| LUB. OIL FILLER | LUB. OIL COOLER
+1 EACH SIDE
+| FRONT GROOVE | 19 | 533 | 391
+| IN PULLEY | GROOVE
+| CRS | G3/8" TAPPING FOR
+LUB. OIL TEMP. CONN.
+LUB.OIL DIPSTICK
+G1/4" TAPPING FOR
+| SUMP DRAIN PLUG G1" | LUB. OIL TEMP. CONN.
+(BOTH SIDES)
+4012-46TWG2A Tropical, 4012-46TWG3A Temperate - front view
+1672
+CRS
+1600
+OVER MATRIX
+| 600 | 836
+RADIATOR FILLER
+| 0.7 BAR RELIEF VALVE | 800 | G 3/8" AND G 1/2" TAPPINGS IN
+| 513 | 513
+THERMOSTAT HOUSING
+| 509 | 315 | 1 EACH SIDE
+| FUEL COOLER | FUEL COOLER WHEN FITTED
+CONNECTIONS
+Rp 1/2" TAPPING IN THERMOSTAT
+| HOUSING. 1 EACH SIDE | FUEL LEAK-OFF CONN.
+TO SUIT 15mm O/D PIPE.
+'BITE' TYPE NON-RETURN
+| THERMOSTAT HOUSING | VALVE SUPPLIED.
+| 1 EACH SIDE | I EACH SIDE.
+7 PITCHES1644
+OF 226 OVER
+= 1582 MATRIX
+75
+| 385 | ø20 HOLE, FRONT LIFTING BRACKET
+| CRANKSHAFT | (ENGINE ONLY) 1 EACH SIDE
+| FUEL INLET CONNECTION ø15 | 570
+(OUTSIDE) STEEL PIPE.
+| MAXIMUM FUEL LIFT 2.5 METRES | 294.5
+WHEN FUEL TANK OUTLET IS
+| LOWER THAN LIFT PUMP INLET A | 243
+| NON-RETURN VALVE MUST BE | 10
+| FITTED AT FUEL TANK. IF MAX. | 315CRANKSHAFT
+| FUEL LIFT FIGURE IS EXCEED | TORSIONAL VIBRATION
+| CONSULT PERKINS TECHNICAL DEPT. | 70 CLEARANCE
+DAMPERS
+REQUIRED TO
+| FUEL FILTER/WATER SEPERATOR | REMOVE SUMP
+ELECTRONIC ACTUATOR
+| FRONT | VIEW
+| 12 FRONT LIFTING BRACKET | 4012-46TWG2A Tropical, 4012-46TWG3A Temperate - right view
+FRONT FACE OF CRANKCASE
+| 36 FUEL LEAK OFF CONN. | HIGH WATER TEMP
+| NO FUEL COOLER FITTED | PROTECTION SWITCH
+1 EACH SIDE
+BREATHER CON
+| ELECTRONIC CONTROL | 1 EACH SIDE
+| UNIT FOR ACTUATOR. | 606 | FLEX HOSE 51 I/DIA X 865
+LG
+| AIR FILTER | SUPPLIED LOOSE
+1 EACH SIDE
+G3/4" FUEL COOLER
+CONNECTIONS
+248.5
+EXHAUST GAS HIGH TEMP
+PROTECTION MODULE
+1 EACH SIDE
+| AIR | 976
+FLOW
+CHARGE AIR COOLER
+1 EACH SIDE
+CRANKSHAFT
+FUEL LEAK OFF CON
+| DUAL | 24V. STARTERS | 24V ALTERNATOR
+| STARTER RELAY | LUB. OIL PUMP
+| G1/4" TAPPING FOR | FUEL LIFT PUMP
+| LUB.OIL PRESS.CONN. | 1960 C of G WET WITH
+FUEL COOLER RADIATOR
+| LUB. OIL FILTERS | 1962 C of G WET WITHOUT
+| FUEL HAND PRIMING PUMP | FUEL COLLER RADIATOR
+| 3 EACH SIDE | SIDE VIEW BANK A
+G3/8" TAPPING FOR
+LUB.OIL TEMP.CONN.
+4012-46TWG2A Tropical, 4012-46TWG3A Temperate - rear view
+| BANK B | 1780 OVERALL WIDTH
+BANK A
+1704 OVER RADIATOR
+AIR FILTER RESTRICTION
+| INDICATOR 1 EACH SIDE | 301 | 301
+| CRANKSHAFT | EXHAUST OUTLET
+| 24 V AIR SHUT-OFF VALVE | FLANGE 1 EACH
+| ENERGISED TO CLOSE. | SIDE SEE DETAIL
+1 EACH SIDE
+| 1400 | 2255 OVERALL
+HEIGHT
+39 CLEARANCE
+REQUIRED TO
+REMOVE FUEL
+| CRANKSHAFT | FILTER
+235.4
+| ENGINE FEET | 280
+| 646 | 611 | 552.5
+25
+6 HOLES M16 X 30 DEEP
+| EQUALLY SPACED ON | 182 | 182 | 16 HOLES M12 X 21 DEEP
+| ø543 (21.38") P.C.D. | EQUALLY SPACED AS SHOWN
+| 11.25° | ON ø851 (33.5") P.C.D.
+| SUMP DRAIN PLUG | 641
+| 4012-46TWG2A | Tropical, | 4012-46TWG3A
+| Temperate | -
+| Support pad, exhaust | outlet
+| flange | and
+flywheel
+ø406
+8 HOLESø22
+EQUALLY SPACED
+| 22,5° | ONø356 PC
+ø250
+| DETAIL OF EXHAUST OUTLET | FLANGE
+(B.S.10 TABLE D)
+SCALE 1:5
+10
+15.7
+| 100,035 | ø 571,6 571,5
+| ø | 787,65
+| ø | 100,00 | ø498 | 787,4
+| ø592 | ø883
+CRANKSHAFT
+6,5
+DETAIL OF SAE 518 FLYWHEEL
+AND SAE 00 FLYWHEEL HOUSING
+(METRIC TAPPINGS)
+SCALE 1:5
+2369
+| 1744 | 175 | 300 | 300 | 100 39
+60
+| 70 | 91 | 98
+| 6 HOLES ø | 22
+| HSG | 851
+| 500 | REAR FACE FLYWHEEL
+| FRONT FACE C/CASE | 112,5
+| 435 | 8 HOLES | ø22
+451
+| 1000 | CL
+CRANKSHAFT
+1702 1780
+| 4 | 154 | 135
+221
+| PLAN VIEW OF SUPPORT PADS | 150
+900
+| 3750 | 4012-46TWG3A Tropical - left view
+OVERALL LENGTH
+| 2236 | HSG.
+| 1312 | 1618
+| C/CASE | FLYWHEEL | 189
+ø 26.5 HOLE REAR
+| FUEL LEAK-OFF | 786
+LIFTING BRACKET
+| RADIATOR WATER | CONN. | 73.5 FUEL LEAK-OFF
+| O F | O F
+ENGINE ONLY
+| LEVEL SWITCH | NO FUEL COOLER FITTED
+| REAR FACE | REAR FACE
+1 EACH SIDE
+| OF C/CASE | 25
+EXHAUST OUTLET ELBOW
+1 EACH SIDE. SEE
+| FACE | FLANGE DETAIL. SYSTEM
+PIPEWORK MUST BE
+| FRONT | ADEQUATELY SUPPORTED
+TO ENSURETHAT NO LOAD
+| LOW OIL PRESSURE | IS EXERTED ON
+| SWITCH. 1 EACH SIDE. | TURBOCHARGERS
+1280
+FAN
+CRANKSHAFT
+CRANKCASE INSPECTION
+COVERS
+| 19 | COOLANT DRAIN TAP.
+| GROOVE CRS | 1 EACH SIDE.
+LUB. OIL COOLER
+| CRANKSHAFT PULLEY 5 GROOVE | 1 EACH SIDE
+FOR SPB & B SECTION BELTS
+| TO BS3790:1995 | 533 | 391 | G3/8" TAPPING FOR
+| G1/4" TAPPING FOR | LUB. OIL TEMP. CONN.
+| LUB.OIL FILLER | LUB. OIL PRESS. CONN.
+| FRONT GROOVE | LUB.OIL DIPSTICK
+| IN PULLEY | SIDE VIEW
+SUMP DRAIN PLUG G1"
+| (BOTH SIDES) | B BANK
+4012-46TWG3A Tropical - front view
+1873
+CRS
+936.5
+1805
+| RADIATOR FILLER | OVER MATRIX
+| 0.7 BAR RELIEF VALVE | 701 | 902.5
+| FUEL COOLER WHEN FITTED | 513
+| G 3/8" AND G 1/2" TAPPINGS IN | 510 | 513
+FUEL COOLER
+16 SLOTS 11 X 19
+| THERMOSTAT HOUSING 1 EACH SIDE | CONNECTIONS
+(FOR DUCTING PURPOSES)
+Rp 1/2" TAPPING IN THERMOSTAT
+HOUSING. 1 EACH SIDE
+ELECTRONIC ACTUATOR
+| THERMOSTAT HOUSING | FUEL LEAK-OFF CONN.
+| 1 EACH SIDE | TO SUIT 15 mm O/D PIPE.
+| FUEL INLET CONNECTION | ø15
+'BITE' TYPE NON-RETURN
+| OUTSIDE STEEL PIPE. | VALVE SUPPLIED. | 1662
+| MAXIMUM FUEL LIFT 2,5 METRES | 1 EACH SIDE.
+OVER
+| WHEN FUEL TANK OUTLET IS | MATRIX
+| LOWER THAN LIFT PUMP INLET A | 7 PITTCHES
+NON-RETURN VALVE MUST BE
+| FITTED AT FUEL TANK. IF MAX. | 570 | @ 226
+| FUEL LIFT FIGURE IS EXCEEDED | 385 | 75 | 385 | =1582
+CONSULT PERKINS TECHNICAL DEPT.
+CRANKSHAFT
+ø 20 HOLE FRONT
+LIFTING BRACKET
+(ENGINE ONLY) 1 EACH SIDE
+| 235.4 | 22 | 254.5 | 294.5
+ENGINE
+FEET
+| FUEL | FILTER/WATER SEPARATOR
+| RADIATOR DRAIN | 315 | 315
+TORSIONAL VIBRATION
+PLUG G1/2"
+70 CLEARANCE
+| 370 | 353
+DAMPER
+| 641 | REQUIRED
+TO REMOVE
+| CRANKSHAFT | SUMP
+| 36 FUEL LEAK-OFF CONN. | 4012-46TWG3A Tropical - right view
+| NO FUEL COOLER FITTED | 12FRONT LIFTING BRACKET
+H.W.T. PROTECTION SWITCH.
+1 EACH SIDE.
+ELECTRONIC CONTROL
+| AIR FILTERS | UNIT FOR ACTUATOR.
+BREATHER CONN.
+| 1 EACH SIDE. | 1 EACH SIDE
+| 605 | FLEX. HOSE 51 I/DIA X865
+LONG
+| EXHAUST GAS HIGH TEMP: | FRTONT FACE CRANKCASE
+SUPPLIED LOOSE
+PROTECTION MODULE
+G3/4" FUEL COOLER
+CONNECTIONS
+| AIR FLOW | 248.5
+| CHARGE AIR | COOLER
+| 1 EACH | SIDE
+981
+FUEL LEAK-OFF
+CONN.
+LUB. OIL FILTERS
+3 EACH SIDE
+CRANKSHAFT
+| DUAL 24V. STARTERS | 24 V ALTERNATOR
+STARTER RELAY
+| G1/4" TAPPING FOR | LUB. OIL PUMP
+| LUB.OIL PRESS.CONN. | G3/8" TAPPING FOR
+| LUB.OIL TEMP.CONN. | FUEL LIFT PUMP
+FUEL HAND-PRIMING
+PUMP
+1634
+C OF G WET
+WITH FUEL COOLER
+1635 C OF G WET
+WITHOUT FUEL COOLER
+4012-46TWG3A Tropical - rear view
+1978
+OVERALL WIDTH
+1905
+OVER RADIATOR
+| AIR FILTER RESTRICTION | CRANKSHAFT
+| INDICATOR. 1 EACH SIDE | 301 | 301
+| B | BANK
+| A | BANK
+24 V AIR SHUT-OFF VALVE
+ENERGISED TO CLOSE.
+1 EACH SIDE
+1400
+| CLEARANCE REQUIRED TO | 2255
+| REMOVE FUEL FILTER | OVERALL
+HEIGHT
+235.4
+ENGINE
+FEET
+ROTATION
+CRANKSHAFT
+| 25 | 280
+| 611 | 552.5 | 646
+10
+39
+| 6 HOLES M16 X 30 DEEP | 16 HOLES M12 X 21 DEEP
+| EQUALLY SPACED ON | 11.25°
+EQUALLY SPACED AS SHOWN
+| ø543 (21.38") P.C.D. | ON ø851 (33.5") P.C.D.
+| 182 | 182
+SUMP DRAIN PLUG
+| 4012-46TWG3A | Tropical
+| - | Support pads,
+| exhaust | outlet
+flange and flywheel
+ø406
+8 HOLES ø22
+EQUALLY SPACED
+ON ø356 PC
+22,5°
+ø250
+| DETAIL OF EXHAUST OUTLET | FLANGE
+(B.S.10 TABLE D)
+SCALE 1:5
+10
+15.7
+| ø100,035 | ø571,6 | ø592 | ø787,65 | ø883
+| 100,00 | 571,5
+| ø498 | 787,4
+CRANKSHAFT
+6,5
+DETAIL OF SAE 518 FLYWHEEL
+AND SAE 00 FLYWHEEL HOUSING
+(METRIC TAPPINGS)
+SCALE 1:5
+| 2369 | 300 | 300
+| 100 | 39
+| 1744 | 175
+| 60 | 91
+| 70 | 98 | 6
+| HOLESø | 22
+| HSG | 950
+| 500 | REAR FACE FLYWHEEL | 435
+| FRONT FACE C/CASE | 451
+| 1000 | CRANKSHAFT | 1900 | 1978
+135
+| 4 | 154
+221
+| PLAN | VIEW
+| OF SUPPORT | PADS | 150
+900
+| Cooling system | Cooling clearance
+| Recommended coolant: 50% inhibited ethylene glycol or 50% | 4012-46TWG2A - Temperate
+| inhibited propylene glycol and 50% clean fresh water. For CHP | Maximum additional restriction (duct allowance)
+to cooling
+| systems and where there is no likelihood of ambient temperature | airflow, and resultant min airflow
+| below 10 °C, then clean ‘soft’ water may be used, treated with 1% | Description
+| °C | Pa
+m³/sec
+by volume of Perkins inhibitor in the cooling system. The inhibitor is
+| available in 1 litre bottles from all Perkins Distributors. | Ambient clearance: | 35
+| N/A | N/A
+| Maximum | Inhibited coolant
+| -pressure in crankcase water jacket.. ... ... ... ... ... ... ... ... 170 kPa | Duct allowance | 35 | 250
+N/A
+| -top tank temperature (standby) ... ... ... ... ... ... ... ... ... ... ... 98 °C | Minimum airflow | 35 | 250 | 22
+| -static pressure on pump... ... ... ... ... ... ... ... ... ... ... ... ... . 70 kPa | 4012-46TWG2A - Tropical
+-pressure cap setting. ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 70kPa
+| Total coolant capacity | Maximum additional restriction (duct allowance)
+to cooling
+airflow, and resultant min airflow
+| Electrounit (engine only) ... ... ... ... ... ... ... ... ... ... ... ... ... 73 litres | Description
+| °C | Pa
+m³/sec
+ElectropaK
+| -temperate (engine and radiator) .. ... ... ... ... ... ... ... ... ...196 litres | Ambient clearance: | 50
+| N/A | N/A
+| -tropical (engine and radiator)... ... ... ... ... ... ... ... ... ... .. 201 litres | Inhibited coolant
+| Maximum permissible restriction to coolant pump flow. ... . 20 kPa | Duct allowance | 50 | 125
+N/A
+| Thermostat operating range.. ... ... ... ... ... ... ... ... ... ... 71 - 85 °C | Minimum airflow | 50 | 125 | 28
+| Temperature rise across the engine (standby power) with inhibited | 4012-46TWG3A - Temperate
+coolant .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..8 °C
+| Shutdown switch setting ... ... ... ... ... ... ... ... ... ... . 101 °C (rising) | Maximum additional restriction (duct allowance)
+to cooling
+| Coolant immersion heater capacity... ... ... ... ... ... ... ... .. 2 x 4 kW | airflow, and resultant min airflow
+| Radiator | Description
+| °C | Pa
+m³/sec
+| Unit | Temperate
+| Tropical | Ambient clearance: | 35
+| N/A | N/A
+Inhibited coolant
+| Face area | mm² | 2630400 | 2967420
+| Duct allowance | 35 | 250
+N/A
+| Number of rows and material | 226 | 226
+| Minimum airflow | 35 | 250 | 22
+| Fins per inch and material | 7 | 7
+| Width of matrix | mm | 1600 | 1805 | 4012-46TWG3A - Tropical
+| Height of matrix | mm | 1644 | 1644
+| Maximum additional restriction (duct allowance) | to cooling
+| Weight (dry) | kg | 780 | 843
+airflow, and resultant min airflow
+| Total coolant capacity | litres | 123 | 128
+| Description | °C
+| Pa | m³/sec
+| Pressure cap setting (min) | kPa | 69 | 69
+| Ambient clearance: | 50
+| N/A | N/A
+Inhibited coolant
+| Water | jacket cooling data
+| Duct allowance | 50 | 125
+N/A
+| Unit | 4012- | 4012-
+| Minimum airflow | 50 | 125 | 28
+| 46TWG2A | 46TWG3A
+| Coolant | flow
+| l/s | 948 | 948
+| Cold start | recommendations
+| Coolant | exit temperature (max)
+| °C | 98 | 98
+| Coolant | inlet temperature (min)
+| °C | 70 | 70
+Temperature
+range
+| Coolant | inlet temperature (max)
+| °C | 85 | 85
+| Oil: .. ... .. ... .. ... .. ... .. ... .. | ...
+| .. | ...
+| .. | ... | API CH4 15W40
+| Coolant pump | Starter: .. ... .. ... .. ... .. ... ..
+| ... | ..
+| ... | ..
+| ... | .. ... .2 x 24 volts
+| -speed... ... ... ... ... | ... | ... | ... | ... | ...
+| ... ... | ... ... ... 1.4 x engine rev/min | Down to 0 °C
+| Battery: .. ... .. ... .. ... .. ... .. | ...
+| .. | ...
+| .. | ... | . 4 x 12V 286 Ah
+| (32 °F) | Max breakaway current: . ..
+| ... | ..
+| ... | ..
+| ... | .. ... .1600 amps
+| -method of drive ... | ... | ... | ... | ... | ...
+| ... ... | ... ... ... engine (gear) driven
+| Cranking current: ... .. ... .. | ...
+| .. | ...
+| .. | ... | .. ... .. 810 amps
+| Aids: ... .. ... .. ... .. ... .. ... .. | ...
+| .. | ...
+| .. | ...
+.. ..block heaters
+| Fan | Min mean cranking speed:.
+| ... | ..
+| ... | ..
+| ... | .. ... 120 rev/min
+| Unit | Temperate
+Tropical
+| Type | engine driven | engine driven
+Notes:
+| Diameter | mm | 1400 | 1530
+| z | The battery capacity is defined by the 20 hour rate
+| Number of | blades | 12 | 12
+| z | The oil specification should be for the minimum ambient
+| Material | Aluminium | Aluminium
+temperature as the oil will not be warmed by the immersion
+| Drive ratio | 1:1 | 1:0,9
+heater
+| z | Breakaway current is dependant on battery capacity available.
+Cables should be capable of handling the transient current
+which may be up to double the steady cranking current.
+| Lubrication system | 4012-46TWG2A - Tropical
+| Recommended multigrade oil viscosity (15W40) which adequately | Fuel consumption calculated
+| meets the specifications of API CH4. For further details refer to the | Designation
+on nett rated powers
+| engine OMM. | g/kWh
+litres/hr
+| Lubricating oil capacity | Standby | 213 | 288
+| Total system... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..177 litres | Prime power | 212 | 259
+| Sump maximum. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..159 litres | Baseload power | 214 | 207
+| Sump minimum.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..136 litres | At 75% of Prime power | 216 | 196
+| Oil temperature at normal operating conditions. ... ... ... ... .. 95 °C | At 50% of Prime power | 233 | 143
+Oil temperature (in rail) - maximum continuous operation. 105 °C
+| Lubricating oil pressure | 4012-46TWG3A - Temperate
+| minimum ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 340 kPa | Fuel consumption calculated
+| At rated speed ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...400 kPa | Designation
+on nett rated powers
+| Oil relief opens... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...400 kPa | g/kWh
+litres/hr
+| Oil filter screen spacing.. ... ... ... ... ... ... ... ... ... ... ... .. 20 microns | Standby | 215 | 315
+Sump drain plug tapping size. ... ... ... ... ... ... ... ... ... ... ... ... .. G1
+| Lubricating oil pump speed ... ... ... ... ... ... ... 1.4 x engine rev/min | Prime power | 211 | 281
+| Lubricating oil pump drive method. ... ... ... ... ... ... ...engine driven | Baseload power | 212 | 224
+| Shutdown switch - pressure setting (where fitted) 193 kPa (falling) | At 75% of Prime power | 212 | 212
+| Normal operating angles | At 50% of Prime power | 224 | 149
+-front and rear ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 5°
+| -side tilt... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 10° | 4012-46TWG3A - Tropical
+| 4012- | 4012-
+Fuel consumption calculated
+| Oil consumption (prime | power) | 46TWG2A | 46TWG3A
+| Designation | on nett rated powers
+| After running-in | g/kWhr | 0,52 | 0,52
+| g/kWh | litres/hr
+| (typically after 250 hours) | Standby | 217 | 318
+| Oil flow rate from oil pump | l/s | 6,0 | 6,0
+| Prime power | 212 | 283
+| Fuel system | Baseload power | 213 | 225
+| At 75% of Prime power | 213 | 213
+| Injection system . ... ... ... ... ... ... ... ... | ... | ...
+| ... ... ... direct injection | At 50% of Prime power | 226 | 151
+| Fuel injection pump/Injector type ... ... | ... | ...
+Combined unit injector
+| Injector pressure ... ... ... ... ... ... ... ... | ... | ... | ... ... ... ... ... 23,4 MPa
+Electrical system
+| Fuel lift pump type.. ... ... ... ... ... ... ... | ... | ...
+... ... ... ... ... ... Gerotor
+| Delivery flow... ... ... ... ... ... ... ... ... ... | ... | ... | ... ... ... .. 1020 litres/hr
+Alternator
+| Heat retained in fuel to tank | -type ... ... ... ... ... ... ... ... ... ...
+| ... | ... | ... | ... | ... | ... | ...
+. insulated return
+| -4012-46TWG2A ... ... ... ... ... ... ... ... | ... | ... | ...
+| ... ... ... | ... ... 8,5 kW
+| -voltage ... ... ... ... ... ... ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... ... ... .. 24 volts
+| -4012-46TWG3A ... ... ... ... ... ... ... ... | ... | ... | ...
+| ... ... ... | ... ... 9,0 kW
+| -output. ... ... ... ... ... ... ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... ... ... 40 amps
+| Fuel inlet temperature to be less than | ... | ... | ...
+| ... ... ... | ... ... .. 58 °C
+Starter
+| Delivery pressure... ... ... ... ... ... ... ... | ... | ... | ...
+| ... ... ... | ... .. 300 kPa
+| -type ... ... ... ... ... ... ... ... ... ... | ... | ... | ... | ... | ... | ... | ...
+... (axial) electric
+| Maximum suction head at pump inlet | ... | ... | ...
+| ... ... ... | ... . 24,5 kPa
+| -motor voltage . ... ... ... ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... ... ... .. 24 volts
+| Maximum static pressure head.. ... ... | ... | ... | ...
+| ... ... ... | . see manual
+| -motor power... ... ... ... ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... ... ... . 16,4 kW
+| Fuel filter spacing... ... ... ... ... ... ... ... | ... | ... | ...
+| ... ... ... | .. 10 microns
+Number of teeth on
+| Governing type... ... ... ... ... ... ... ... ... | ... | ... | ...
+| ... ... ... | ... electronic
+| -flywheel.. ... ... ... ... ... ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... ... ... ... ... 156
+| Governing .. ... ... ... ... ... ... ... ... ... ... | ... | ... | ...
+| to ISO | 8528-5 2005
+| -starter motor... ... ... ... ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... ... ... ... ... .. 12
+| Torque at the governor output shaft... | ... | ... | ...
+| ... ... ... | ... ... .. 1·631
+| Minimum cranking speed ... ... | ... | ... | ... | ... | ... | ... | ... | ... ... 120 rev/min
+| Tolerance on fuel consumption.. ... ... | ... | ... | ...
+| to ISO | 8528-1 1993 | Starter solenoid (24V)
+| Fuel specification | -pull in current @ -25 °C max..
+| ... | ... | ... | ... | ... | ... | ... | ... ... ... 30 amps
+| Recommended fuel to conform to: | -hold in current @ -25 °C max.
+| ... | ... | ... | ... | ... | ... | ... | ... ... ... .. 9 amps
+| -BS2869 1998 class A2 or BS EN590 | Engine stop solenoid current...
+| ... | ... | ... | ... | ... | ... | ... | ... ... ... 1,1 amps
+| Fuel consumption | Engine mounting
+| Note: All fuel consumption figures are based on assumed fuel | Maximum static bending moment at rear face of block .. 1356 Nm
+| density of 0.862. | Maximum additional load applied to flywheel due to rotating
+components. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 850 kg
+4012-46TWG2A - Temperate
+| Fuel consumption calculated | Centre of gravity
+| Designation | on nett rated powers
+| g/kWh | litres/hr | Bare engine (wet) 4012-46TWG2A / 4012-46TWG3A
+| Standby | 212 | 287
+| -forward of rear face of cylinder block. ... ... ... ... ... ... | ... | . 658
+mm
+| -above crankshaft centre line.. ... ... ... ... ... ... ... ... ... | ... | ... 32
+mm
+| Prime power | 211 | 258
+ElectropaK (wet) - Temperate
+| Baseload power | 213 | 206
+| -forward of rear face of cylinder block. ... ... ... ... ... ... | ... | . 960
+mm
+| At 75% of Prime power | 214 | 196
+| -above crankshaft centre line.. ... ... ... ... ... ... ... ... ... | ... | ... 32
+mm
+ElectropaK (wet) - Tropical
+| At 50% of Prime power | 230 | 141
+| -forward of rear face of cylinder block. ... ... ... ... ... ... | ... | 1286
+mm
+| -above crankshaft centre line.. ... ... ... ... ... ... ... ... ... | ... | ... 32
+mm
+Load acceptance (cold)
+| 4012-46TWG2A (prime %) ... ... ... ... | ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... ... ... ...72
+| 4012-46TWG3A (prime %) ... ... ... ... | ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... ... ... ...65
+| Engine block temperature (cold) ... ... | ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... ... ..45 °C
+| Ambient temperature . ... ... ... ... ... ... | ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... ... ..25 °C
+| Governing mode ... ... ... ... ... ... ... ... | ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ...
+Isochronous
+| Alternator inertia. ... ... ... ... ... ... ... ... | ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... ..50 kgm²
+| Under frequency roll off (UFRO) point | set to .
+| ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... ... ..49 Hz
+| UFRO rate set to ... ... ... ... ... ... ... ... | ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... ..16 V/Hz
+| LAM on/off.. ... ... ... ... ... ... ... ... ... ... | ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ...
+... ... ... ...on
+Notes:
+| z | All test were conducted using an engine installed and serviced to Perkins Engine Company Limited recommendations.
+| z | Applied load is a percentage of the generator electrical output efficiencies as published in the general installation section of this data
+sheet.
+Noise levels
+The figures for total noise levels are typical for an engine running at the standby power rating in a semi-reverberant environment and
+measured at a distance of one metre from the periphery of the engine (sound pressure level re: -20 x 10-6 pa).
+Ambient noise level ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 70 dB(A)
+Octave analysis
+The following diagrams show maximum noise level.
+Noise data 4012-46TWG3A, 1500 rev/min 1263 kWb with radiator 584/471FC
+Frequency analysis at point 6
+| 120 | 106.8
+| 105 | 104 | 101.8
+| Position | SPL dBA | 96.2 | 97 | 95.6
+| 100 | 91 | 91.4
+| 1 | 114.1 | 86.1
+| 2 | 112.9 | 6 | 1 | 80
+| 3 | 113.0 | 60
+| 4 | 111.7 | 40
+| 5 | 113.0 | 5 | 2
+| 6 | 114.2 | 20
+0
+| 31.5 | 63 | 125 | 250 | 500 | 1K | 2K | 4K | 8K | 16k
+| 4 | 3
+| Frequency in | Hz
+Noise data 4012-46TWG3A, 1500 rev/min 1263 kWb with radiator 584/485FC
+Frequency analysis at point 1
+| 120 | 109.4 | 109.6
+| Position | SPL dBA | 102.8 | 100
+| 100 | 92.6 | 95.8 | 95.1
+| 1 | 113.5 | 88 | 90.2
+84
+| 2 | 113.2 | 6 | 1 | 80
+| 3 | 112.0 | 60
+| 4 | 111.7
+40
+| 5 | 113.1 | 5 | 2
+| 6 | 112.8 | 20
+0
+| 31.5 | 63 | 125 | 250 | 500 | 1K | 2K | 4K | 8K | 16k
+| 4 | 3
+| F | r
+| eque | n
+| c | y in
+| H | z
+| Note: The information given on this Technical Data Sheet is for standard ratings only. For ratings other than those shown, | please
+contact
+Perkins Engines Company Limited.
+This page has been left intentionally blank
+| 4000 Series | 4012-46TWG2A
+4012-46TWG3A
+| @Perkins® | Distributed by | Publication No. TPD1603E, Issue 1. January 2007 © Perkins Engines Company Limited.
+Perkins Engines Company Limited
+Peterborough PE1 5NA United Kingdom
+Telephone +44 (0) 1733 583000
+Fax +44 (0) 1733 582240
+www.perkins.com
+All information in the document is substantially correct at the time
+of printing but may be subsequently altered by the company.

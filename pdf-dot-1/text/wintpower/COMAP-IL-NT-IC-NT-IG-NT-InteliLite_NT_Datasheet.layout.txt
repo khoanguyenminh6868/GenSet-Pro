@@ -1,0 +1,207 @@
+New InteliLiteNT                                                                       CREATIVE ENGINEERING
+
+SINGLE SET GEN-SET CONTROLLER
+
+                                                                                       Description
+
+                                                                                       InteliLiteNT models are the new integrated
+                                                                                       controllers for gen-sets operating in single
+                                                                                       standby mode. Based on the field proven
+                                                                                       InteliLite architecture, the new controllers
+                                                                                       fulfill every requirement needed for AMF
+                                                                                       and MRS applications – including modem
+                                                                                       and Internet control, user configuration and
+                                                                                       complete gen-set monitoring and protection.
+
+                                                                                       InteliLiteNT controllers are easy to use and
+                                                                                       feature an intuitive user interface with
+                                                                                       graphic display. The built-in event and
+                                                                                       performance log with backed-up real time
+                                                                                       clock makes troubleshooting even simpler.
+
+                                                                                       The new design brings seamless integration
+                                                                                       with the latest breed of EFI diesel engines
+                                                                                       from all major manufacturers. This offers
+                                                                                       a higher level of functionality with users
+                                                                                       able to display a full range of values from the
+                                                                                       EFI engine on standard analog gauges and
+                                                                                       true RMS measurement of electric values.
+
+                                                                                       Benefits
+
+                                                                                        Less wiring and components
+                                                                                        Less engineering and programming
+                                                                                        History log – easy troubleshooting
+
+                                                                                           and warranty claim handling
+                                                                                        Remote monitoring reduced call-out
+
+                                                                                           costs of service engineers
+                                                                                        Analog gauge (VDO, Datcon, …)
+
+                                                                                           outputs – operator friendly
+                                                                                        Perfect price/performance ratio
+
+ComAp is a member of AMPS          ComAp products meet the highest standards, with
+(The Association of Manufacturers  every stage of production undertaken in accordance
+of Power generating Systems).      with the ISO certification obtained in 1998.
+InteliLiteNT
+
+Features                                                   Event and performance log + RTC                                                                                 • Optional USB and RS232 plug-in modules
+                                                          • Event based history with 119 events*                                                                            • MODBUS RTU (requires RS232 module)
+ 3 phase AMF function*                                                                                                                                                     • Internet
+• Over/Under frequency                                        Reason, Data and Time + all
+• Over/Under voltage                                          important values are stored                                                                                    Mechanical and operation parameters
+• Voltage asymmetry                                       • Battery backed-up RTC                                                                                           • Unit dimension 120 × 180 mm
+                                                          • Test Run scheduler                                                                                              • Sealed front face rated for IP65
+ 3 phase generator protections                                                                                                                                             • Hard plexiglass LCD cover
+• Over/Under frequency                                     User interface                                                                                                  • Operation temperature
+• Over/Under voltage                                      • Graphic 128 × 64 pixels display
+• Current/Voltage asymmetry                               • Multiple language capability                                                                                        -20°C – +70°C standard version
+• Overcurrent/Overload                                    • Setpoints adjustable via keyboard or PC                                                                             -40°C – +70°C low temperature version
+                                                          • Buttons with mechanical feedback                                                                                • Power supply voltage 8–36 V
+ True RMS Voltage measurement                                                                                                                                              • Voltage drops shorter than 50 ms
+• 3 phase generator and mains* voltages                    Inputs and outputs                                                                                                  do not affect operation
+• Voltage range 277 V p-n, 480 V p-p                      • 3 configurable analog inputs
+• Maximal measured voltage 300 V p-n                      • 6 or 7* Binary inputs                                                                                           Extension modules
+• PT ratio range 0.1–500                                  • 6 or 7* Binary outputs
+                                                          • Magnetic pick-up input                                                                                           IL-NT RS232                   RS232 plug-in interface
+ True RMS current measurements                           • D+ preexcitation terminal                                                                                        IL-NT USB                     USB plug-in interface
+• 3 generator phase currents                              • Optional 8 analog gauge drive outputs,                                                                           IL-NT AOUT8                   gauge plug-in interface
+• Current range 5 A                                                                                                                                                          IL-NT RD                      remote display
+• Maximal measured current 10 A                               compatible with VDO, Datcon gauges                                                                             IG-IB                         Internet module
+• CT ratio range 1–5000                                                                                                                                                      IGS-PTM**                     extension I/O module
+                                                           EFI engine support                                                                                               IGS-IOM**                     extension I/O module
+ Power measurements                                      • Cummins MODBUS                                                                                                   IGL-RA15**                    15 LED remote annunciator
+• Act / React Power and Power                             • Engine specific J1939 for all
+                                                                                                                                                                            * Only for Models AMF 20 and AMF 25
+    Factor per phase                                          major manufacturers                                                                                           ** Only for Models MRS 15, MRS 16 and AMF 25
+• Active and Reactive Energy counter                      • Diagnostic messages in plain text
+
+                                                           Communication interfaces
+
+                                                                                       +24V                                        or            or                                    or                   IG-IB
+                                                                                                                                PC     MODEM                                IL-NT RD
+
+                                                                                ALARMIL-NT POWER S 8 to 36 VU DP CPLY -BINARY O (OPEN COL U LT E P C U TT O S R)IN R T S E 2 R 3 F 2 ACE PLUG IN MODULEor                  IGS-PTM
+                         STOP                                  +                       4x MRS xx                                                                                           IG-IOM                                             1
+                                                                                        5x AMF xx
+8 GAUGE U D L R E IVERS  BINARY 6x MRS x I x NPUTS
+                           7x AMF xx
+ PLUG IN MOD
+
+                                                                                                                                MAINS                                                                       IGL-RA15
+                                                                                                                                        EMENT
+°C GENERA I/O E T X O TE R CAN - J1 N 9 S 3 I 9 ON F 25                                                                         ME VOLT A A S G U E R
+                                                                        EMENT                                                                                                                                            els MRS15, MRS 16 and AM
+                                                    LOG         ME VOLT A A S G U E R
+ENGINE BINARY                            IN A P N U A TS                                                                                                                                                    1 only on Mod
+OUTPUTS                                                   CURRENT                                                                                                                                           2 only on Models AMF 20 and AMF 25
+
+OPEN                                                                                                                                                                                                                                        nd MRS 15
+            C ( OLLECTOR )                                                                              CONTROL                                                                                                       not on Models MRS 10 a
+D+                                                                                                   R C.B.
+                                                                                               GENERATO                               ONTROL                                                                3
+                                                                                                                                   C.B. C
+                                      Oil Pressure                                        3ph                                   MAINS                  3ph
+                               Starter                                              3ph
+                     Fuel Solenoid
+                                                          RPM
+        ator                                              2
+Aux PreexA cl it te ar tn ion                                                                                                                                                MAINS
+
+                                                                                                                                                                         2
+
+                                           1                                                                                 3                                                                        LOAD
+                                                                                       GENERATORtop - Speed Request                                                      Values + Fault Codes
+                            DIESEL/GAS ENGINE
+                               1 ECU                                                           Start/S                                                 J1939
+Available models
+
+MRS 10                          MRS 11                          AMF 20
+
+MANUAL AND REMOTE               MANUAL AND REMOTE               AUTOMATIC MAINS FAILURE
+START CONTROLLER                START CONTROLLER                START CONTROLLER
+
+ 3 configurable analog inputs   3 configurable analog inputs   3 configurable analog inputs
+ magnetic pickup input          magnetic pickup input          magnetic pickup input
+ D+ preexcitation terminal      D+ preexcitation terminal      D+ preexcitation terminal
+ 6 binary inputs                6 binary inputs                7 binary inputs
+ 6 binary outputs               6 binary outputs               7 binary outputs
+                                 GCB control                    GCB and MCB control
+
+MRS 15                          MRS 16                          AMF 25
+
+MANUAL AND REMOTE               MANUAL AND REMOTE               AUTOMATIC MAINS FAILURE
+START CONTROLLER WITH           START CONTROLLER WITH           START CONTROLLER WITH
+SUPPORT FOR EFI ENGINES         SUPPORT FOR EFI ENGINES         SUPPORT FOR EFI ENGINE
+
+ 3 configurable analog inputs   3 configurable analog inputs   3 configurable analog inputs
+ magnetic pickup input          magnetic pickup input          magnetic pickup input
+ D+ preexcitation terminal      D+ preexcitation terminal      D+ preexcitation terminal
+ 6 binary inputs                6 binary inputs                7 binary inputs
+ 6 binary outputs               6 binary outputs               7 binary outputs
+ CAN with J1939 support         GCB control                    GCB and MCB control
+ extension modules capability   CAN with J1939 support         CAN with J1939 support
+ event and performance log      extension modules capability   extension modules capability
+                                 event and performance log      event and performance log
+The Chart of Functions of InteliLiteNT Controllers
+
+FUNCTIONS/CONTROLLERS                IL-NT MRS 10    IL-NT MRS 15      IL-NT MRS 11     IL-NT MRS 16     IL-NT AMF 20     IL-NT AMF 25
+                                                                             6 / 6                             7 / 7
+Binary inputs/outputs                 6 / 6                6 / 6                3             6 / 6               3              7 / 7
+Analog inputs                            3                    3                 l                3                l                3
+Magnetic pick-up                         l                    l                 –                l                l                l
+AMF function                             –                    –                 l                –                l                l
+Input configuration                      l                    l                 l                l                l                l
+Output configuration                     l                    l                                  l                                 l
+Voltage measurement Gen. / Mains                                           3 ph / –                        3 ph / 3 ph
+                                     3 ph / –             3 ph / –                           3 ph / –                       3 ph / 3 ph
+                                                           3 ph,              3 ph            3 ph,             3 ph            3 ph,
+Current measurement                  3 ph                                    l / –                             l / –
+                                                   IDMT overcurrent                   IDMT overcurrent                  IDMT overcurrent
+kW/kWh measurement                      l / –              l / l                –             l / l               –             l / l
+History file                              –                   l                 l                l                l                l
+RTC with battery                          l                   l              l2)/ –              l             l / l               l
+GCB/MCB control with feedback                              –1)/ –               l             l2)/ –              l             l / l
+Battery charging alternator circuit     –1)/ –                l                 –                l                –                l
+J1939 interface                           l                   l           with IG-IB             l          with IG-IB             l
+Internet support                          –
+                                                        with IG-IB              –          with IG-IB             –          with IG-IB
+                                     with IG-IB    IGL-RA15, IG-IOM,                  IGL-RA15, IG-IOM,                 IGL-RA15, IG-IOM,
+                                                                                O                                 O
+Extension modules                    –                   IGS-PTM                O           IGS-PTM               O           IGS-PTM
+                                                              O                 O                O                O                O
+8 analog gauge drivers               O                        O                 O                O                O                O
+                                                              O                 O                O                O                O
+RS232 interface                      O                        O                 O                O                O                O
+                                                              O                                  O                                 O
+Modem interface                      O                        O                                  O                                 O
+
+MODBUS interface                     O
+
+Remote display                       O
+
+Cummins MODBUS                       O
+
+Key: l included                                                        Legend: IG-IOM/IGS-PTM: I/O extension modules
+          – excluded                                                               IGL-RA15: Remote annunciator
+         O optional – plug-in module required                                      GCB: Generator circuit breaker
+         1) Automatic GCB control without feedback                                 MCB: Mains circuit breaker
+         2) Manual/Automatic GCB control, but without feedback
+
+For more information about our products and solutions visit our web-page
+
+          www.comap.cz
+
+                                         Manufacturer:                 Local Distributor / Partner:
+
+                          ComAp, spol. s r. o.                                                                          2007- 09
+                          Czech Republic
+                          Phone: + 420 246 012 111
+                          Fax: + 420 266 316 647
+                          E-mail: info@comap.cz
+                          Internet: www.comap.cz
+
+Features and specification are subject to change without prior notice
+

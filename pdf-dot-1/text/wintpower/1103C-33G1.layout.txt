@@ -1,0 +1,325 @@
+Technical Data                                                                                       1103C-33 G1
+
+1100 Series                                                                                        30,0 kWm @ 1800 rev/min
+
+Diesel engine - Electropak
+
+Basic technical data                                                                               Performance
+
+Number of cylinders .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 3       Note: All data based on operation to ISO/TR14396, ISO3046/1
+Cylinder arrangement ... ... ... ... ... ... ... ... ... ... ... ...Vertical in-line               standard reference conditions.
+Cycle . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... Four stroke
+Induction system ... ... ... ... ... ... ... ... ... ... ... ...Naturally Aspirated                Speed variation at constant load ... ... ... ... ... ... ... ... ... ... ± 0·5%
+Compression ratio . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 19·25:1
+Bore... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 105 mm     Test conditions
+Stroke ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 127 mm
+Cubic capacity... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 3,3 litres       -air temperature.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 25 °C
+Direction of rotation ... ...Anti clockwise when viewed from flywheel                              -barometric pressure .. ... ... ... ... ... ... ... ... ... ... ... ... ... ...100 kPa
+Firing order ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1, 2, 3   -relative humidity ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .30%
+
+Estimated total weight (Fan to flywheel)                                                           Sound level
+
+-dry ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 329 kg  Engine sound power levels, ref. 1pW without inlet and exhaust at 1
+-wet ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... TBA kg    metre:
+                                                                                                   @ 1800 rev/min.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 101 dB(A)
+Overall dimensions (ElectropaK)                                                                    All ratings certified to within ... ... ... ... ... ... ... ... ... ... ... ... ... ± 5%
+
+-height ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 951 mm     If the engine is to operate in ambient conditions other than those of
+-length ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 1045 mm     the test conditions, suitable adjustments must be made for any
+-width (includes mounting brackets).. ... ... ... ... ... ... ... ... . 631mm                      change in inlet air temperature, barometric pressure or humidity.
+                                                                                                   For full details, contact Perkins Technical Service Department.
+Moments of inertia (mk²)
+                                                                                                   For details of load acceptance values, contact the applications
+Engine:                                                                                            department at Perkins Engines Company Limited, Stafford.
+-longitudinal... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 23,3 kgm²
+-horizontal . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 38,1 kgm²      Emissions Capability: Certified against the requirements of Tier 2
+-axial.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 24,4 kgm²   legislation for non-road mobile machinery, powered by constant
+Flywheel (polar). ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 1,14 kgm²          speed engines (EPA 40 CFR Part 89 Tier 2)
+
+Centre of gravity of engine (fan to flywheel)
+
+-forward from rear of block ... ... ... ... ... ... ... ... ... ... ... . 192,9 mm
+-above centre line of block ... ... ... ... ... ... ... ... ... ... ... 139,0 mm
+-offset to RHS of centre line .. ... ... ... ... ... ... ... ... ... ... ... -4,7 mm
+General Installation (60 Hz)
+
+                                                             Type of operation and application
+
+                     Designation                     Units   Prime  Stand-by
+
+                                                             60Hz   60Hz
+
+Gross engine power                                   kWb     31,5   35
+
+Brake mean effective pressure                        kPa     660    735
+
+ElectropaK net engine power                          kWm     27     30
+
+Engine coolant flow 35 kPa system restriction        l/min   151    151
+
+Combustion air flow                                  m³/min  2,6    2,6
+
+Exhaust gas flow (max)                               m³/min  6,1    6,52
+
+Exhaust gas temperature (max)                        °C      530    580
+
+Cooling fan air flow (200 kPa External Restriction)  m³/min  69,6   69,6
+
+Energy balance
+
+Energy in fuel (Fuel heat of combustion)             kWt     90     100
+
+Gross heat to power                                  kWb     31,5   35
+
+Energy to coolant and lubricating oil                kWt     20     22
+
+Energy to exhaust                                    kWt     34     38
+
+Heat to radiation                                    kWt     5      6
+
+Caution: The airflows shown in this table will provide acceptable cooling for an open power unit operating in ambient temperatures of up
+to 53 °C or 46 °C .if a canopy is fitted. If the power unit is to be enclosed totally, a cooling test should be done to check that the engine
+cooling is acceptable. If there is insufficient cooling, contact Perkins Technical Service Department.
+                                                          344         X                                     1103C-33 G1 ElectropaK - Left side view
+                                                               254,6           156,1
+
+                   LHS FAN GUARD
+                   REMOVED FOR
+                   CLARITY
+
+                   27°                                                                25 REMOVAL
+                                                                                            348,3
+   285                                                                                            428,5
+       FAN HEIGHT
+            202                   Ø 69
+
+Y                                                                                                        Y
+
+   180,4 MAX                                                                          224,4
+
+   20 REMOVAL                     16 A / F                247,9               156,4
+                                                    Ø 94   262        X
+1103C-33 G1 ElectropaK - Front view
+
+                                                           631             Ø8
+                                                             Z 185,5
+1500 mm
+6 - M8 x 1,25                                                       135,5
+
+THREADED INSERT                                      526,2 OVER CORE
+
+                                                                           298
+
+   524,2 BETWEEN HEADER PLATES                                                  674,5
+                                                                                      691
+
+                                                                                              951,2
+
+                                                                           286
+
+Y                                                                                          Y
+
+                                                                           12
+
+                                                                                260,3
+
+                                                                           16
+
+                                                148     148
+                                     272                          272
+
+                                                     Z
+1103C-33 G1 ElectropaK - Right side view
+
+                                                 Y
+
+                                          486,8
+
+X                                                          771,2
+           113,1                                                   X
+
+                                                                      1045
+
+273,7
+
+                  597,3                             242,4
+
+                                                 Y
+1103C-33 G1 ElectropaK - Rear view
+
+FUEL RETURN CONNECTION                                     Z
+ TO SUIT 9,49 DIA.
+ SAE J2044 SPIGOT                    196,7
+                                      185,1
+FUEL INLET CONNECTION
+SAE J2044 SPIGOT
+
+   570,5                        47°
+          515,6  17
+
+                    REM
+                         OVA
+                              L
+
+Y                                                                                        Y
+
+   151,5
+
+                                        45°                      12 - M10 x 1,5 x 20
+                                                                 DRILL PATTERN, FLANGE
+                                             151,5               AND SPIGOT TO NO.3 SAE
+                                     257
+
+                                                              Z
+Cooling system                                                                                     Exhaust system
+
+Radiator                                                                                           Maximum back pressure ... ... ... ... ... ... ... ... ... ... ... ... ... .15 kPa
+                                                                                                   Exhaust outlet size . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 56 mm
+-face area. . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 0,276 m²
+-rows and materials... ... ... ... ... ... ... ... ... ... ... . single, Aluminium                 Fuel system
+-matrix density and material .. ... ... ... ... .. 12,7 Aluminium fins/Inch
+-width of matrix.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 526 mm          Type of injection . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. Direct
+-height of matrix ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 524 mm           Fuel injection pump ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . DP210
+-pressure cap setting. ... ... ... ... ... ... ... ... ... ... ... ... ... ... 107 kPa             Fuel atomiser.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... Multi-hole
+                                                                                                   Nozzle opening pressure ... ... ... ... ... ... ... ... ... ... ... ... 29,0 MPa
+Fan
+                                                                                                   Fuel lift pump
+-diameter .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .457 mm
+-drive ratio . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 0·85 :1  -flow/hour.... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 120 - 150 l/h
+-number of blades . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 7      -pressure ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 30 - 75 kPa
+-material ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... Composite        Maximum suction head (with clean filter)
+-type . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..Pusher   ... ... ... ... ... ... ... ... ... . 17 kPa at 1.7 m using 8 mm dia bore pipe
+                                                                                                   Maximum static pressure head
+Coolant                                                                                            ... ... ... ... ... ... ... ... ... . 30 kPa at 2.0 m using 8 mm dia bore pipe
+
+Total system capacity                                                                              Governor type
+-with radiator . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 10,2 l
+-without radiator ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 4,4 l     Electronic governor ... ... ... ... ... ... .. L Series Electronic Governor
+Maximum top tank temperature ... ... ... ... ... ... ... ... ... ... .. 110 °C                     Electronic governor speed control to .. ... ... ... ... ... ..ISO 8528, G3
+Thermostat operation range.. ... ... ... ... ... ... ... ... ... ... .82 - 93 °C                   Mechanical governor speed control to ... ... ... ... ... .. ISO 8528, G2
+Recommended coolant:
+50% ethylene glycol with a corrosion inhibitor (BS 658 :1992 or
+MOD AL39) and 50% clean fresh water.
+
+Electrical system                                                                                  Fuel specification           USA Fed Off Highway EPA2D
+                                                                                                                                              89.330-96
+-type . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...Negative ground                  Fuel specification
+Alternator                                                                                                                                   0,835/0855
+-voltage . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..12 V   Density (kg/l @ 15°C)                       2,0/4.5
+-output ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 65 amps      Viscosity (mm²/s @ 40 °C)
+Starter motor                                                                                       Sulphur Content                           0,2% max
+-voltage . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..12 V   Cetane Number                               40 - 48
+-power ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 3 kW
+Number of teeth on flywheel . ... ... ... ... ... ... ... ... ... ... ... ... .. 126               Fuel consumption - litres/hour
+Stop solenoid (maximum)
+-pull in current @ -25 °C (1) ... ... ... ... ... ... ... ... ... ... ... ... 10 amps                                                 Power rating
+-hold in current @ -25 °C (1).. ... ... ... ... ... ... ... ... ... ... ... 10 amps
+Engine stop solenoid. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..12 V           110%  100%                   75%                 50%
+1. All leads to rated at 10 amps minimum
+                                                                                                   10,1  9,1                    7,1                 4,9
+
+Cold start recommendations
+
+Minimum cranking speed .. ... ... ... ... ... ... ... ... ... ... ... ... . .80 rpm
+
+Starter specification
+
+  Starter     Minimum         Minimum battery type for
+motor type     starting     SAE lubricating oil viscosity
+            temperature
+
+            °C         °F   15W    10W     5W     0W
+                            1 x A  1 x A  1 x B  1 x B
+            -5         23
+
+12 volt     -15        5
+3.0 kW
+
+            -20        -4
+
+            -25        -13
+
+Battery specifications
+
+  Commercial Perkins Battery Minimum performance
+   ref number Code BS 3911 SAEJ537 DIN 43539.2
+
+643             A           440    660           400
+
+647             B           510    770           465
+
+069             D           340    540           300
+
+655             E           570    810           490
+1100 Series                                                                                        1103C-33 G1
+
+Induction system
+
+Maximum air intake restriction
+
+-clean filter . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 3,0 kPa
+-dirty filter ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 6,6 kPa
+-air filter type .. ... ... ... ... ... ... ... ...2 stage cyclonic/paper element
+
+Lubrication system
+
+Lubricating oil capacity
+
+Total system... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...8,3 litres
+Sump minimum .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...6,2 litres
+Sump maximum . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...7,8 litres
+Maximum engine operating angles
+-front up, front down, right side or left side. ... ... ... ... ... ... ... ...25°
+
+Lubricating oil pressure
+
+-at rated speed... ... ... ... ... ... ... ... ... ... ... ... ... minimum 250 kPa
+Normal oil temperature .. ... ... ... ... ... ... ... ... ... ... ... ... ... . 110 °C
+Max continuous oil temperature. ... ... ... ... ... ... ... ... ... ... . 125 °C
+Oil consumption at full load as a % of fuel consumption ... .. 0·15%
+
+Recommended SAE viscosity
+
+A single or multigrade oil must be used which conforms to
+API-CG4/CH4 or ACEA-E3/E5, see illustration below:
+
+         0W
+
+                 5W20
+
+                       10W30
+
+                           15W40
+
+                              20W50
+
+                       20
+
+                              30
+
+                                     40
+
+-30 -20 -10      0     10     20     30                               40 50oC
+
+-22  -4      14  32    50     68     86 104 122oF
+
+             Ambient temperarture
+
+                                                                      W1355
+
+Mountings
+
+Maximum static bending moment
+at rear face of block ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 791 Nm
+
+@Perkins®                                                             Distributed by                            Publication No. TPD1519E, Issue 2. © Perkins Engines Company Limited.
+
+Perkins Engines Company Limited
+Peterborough PE1 5NA United Kingdom
+Telephone +44 (0) 1733 583000
+Fax +44 (0) 1733 582240
+www.perkins.com
+
+All information in the document is substantially correct at the time
+of printing but may be subsequently altered by the company.
+

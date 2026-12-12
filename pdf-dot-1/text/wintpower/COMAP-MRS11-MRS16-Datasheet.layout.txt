@@ -1,0 +1,134 @@
+InteliLite®                                                                            leader in gen–set
+                                                                                       communication solution
+MRS 11 / MRS 16
+
+Manual and Remote Controller
+
+ComAp is a member of AMPS          ComAp products meet the highest standards, with     Description
+(The Association of Manufacturers  every stage of production undertaken in accordance
+of Power generating Systems).      with the ISO certification obtained in 1998.        InteliLite® MRS 11 and InteliLite®MRS
+                                                                                       16 are new integrated controllers for
+                                                                                       single engine control in manual and
+                                                                                       remote start applications, featuring full
+                                                                                       gen-set monitoring and protection.
+                                                                                       InteliLite® controllers are equipped with a
+                                                                                       powerful graphic display. Icons, symbols
+                                                                                       and bar graphs for intuitive operation
+                                                                                       together with high functionality set
+                                                                                       new standards in gen-set control.
+                                                                                       Special low temperature (IL-MRS 11-LT
+                                                                                       or IL-MRS 16-LT) version is also available,
+                                                                                       allowing the display to work up to –30°C.
+
+                                                                                       Benefits
+
+                                                                                        Less wiring and components
+                                                                                        Integrated solution
+                                                                                        Less engineering and programming
+                                                                                        Perfect price/performance ratio
+
+                                                                                       Features
+
+                                                                                        Support of engines equipped with
+                                                                                           Electronic Control Unit – J1939
+                                                                                           interface (IL-MRS 16 only)
+
+                                                                                        Automatic or manual start/stop
+                                                                                           of the gen-set
+
+                                                                                        Push buttons for simple control, lamp test
+                                                                                        Graphic back-lit LCD display 128×64 pixels
+                                                                                        3 LED indicators
+                                                                                        Parameters adjustable via keyboard or PC
+                                                                                        3 phase Generator protections
+
+                                                                                           – Over-/under voltage
+                                                                                           – Over-/under frequency
+                                                                                           – Current/voltage asymmetry
+                                                                                           – Overcurrent/overload
+                                                                                        Generator measurements (50/60 Hz):
+                                                                                           U1-U3, I1-I3, Hz, kW, kVAr, kVArh, kWh
+                                                                                        Selectable protections alarm/shutdown
+                                                                                        Analog oil pressure, water temperature, fuel
+                                                                                           level, battery voltage, engine speed (pick-up)
+                                                                                        Configurable programmable
+                                                                                           inputs and outputs
+                                                                                        Warm-up and cooling functions
+                                                                                        Generator C.B. control
+                                                                                        RS232 interface (AT-LINK CONV
+                                                                                           cable is necessary for IL-MRS 11)
+                                                                                        Modem communication
+                                                                                           support (IL-MRS 16 only)
+                                                                                        Dimensions 180×120 mm (front panel)
+                                                                                        Sealed to IP65
+Manual and Remote Controller                                                                                                                                                                              MODEM
+                                                                                                                                                   o + r 24 I- V R PC or D
+                                                                                                                                                                                                               TS
+                                                                                                               POWER 6S V U D P C PLY         ALARM                                                     BINARY OUTPU  IN R T S E 2 R 3 F 2 A C CE
+                                                                                                                   8 TO 3 -                                    3 BINARY O (OPEN COLLE U C TP TO UT R S )
+                                                                              STOP                                        +
+                                                                                       6 BINARY INPUTS
+                                                                              5                                                                                                                                                                                                                       IG-IOM/IGS-PTM
+                                                                                             ENGINE                                                                                                                                                                                                                     IGL-RA15
+                                                                                                                                         IL-MRS GEN 1 ER 1 AT / O 1 R 6
+                                                                                                           D+
+                                                                                                                                       ANALOG
+                                                                                                                                        INPUTS
+                                                                                                                                                                                                                               Gene C. B. Cra ot no tr rolCAN I/O EX- TJ E 1 N 9 S 3 I 9 ON 16 only)
+                                                                                                                                                                                                                  3ph                                       (IL-MRS
+                                                                                                                                                                                                            3ph
+1                                                                                                              O R U E T L P A U Y TS
+                                                                                                                                                                                                       EMENT
+DIESEL/GAS ENGINE                                GENERATOR                                                                                                                                     ME VOLT A A S G U E R
+   1 ECU
+                                     AuxPreex A c lt it e a r t n io a n tor                                                                                                             CURRENT
+                                         Fuel Solenoid
+                                                Starter                                                                                                     RPM
+                                                                                                                                                    2
+
+                                                                                                                                       Oil Presure
+
+                                                                                                                                                                                                                                                                                                      LOAD
+
+                                                                                                                                       J1939
+
+The Chart of Functions of InteliLite® Controllers
+
+FUNCTIONS/CONTROLLERS                IL-MRS 10                                        IL-MRS 15                                        IL-MRS 11           IL-MRS 16                                                                                      IL-AMF 20                                           IL-AMF 25
+Binary inputs/outputs                    6 / 6                                                                                             6 / 6                                                                                                              7 / 7
+Analog inputs                              3                                              6 / 6                                              3                 6 / 6                                                                                            3                                                 7 / 7
+Pick-up                                    l                                                3                                                l                   3                                                                                              l                                                   3
+AMF function                               –                                                l                                                –                   l                                                                                              l                                                   l
+Input configuration                        l                                                –                                                l                   –                                                                                              l                                                   l
+Output configuration                       l                                                l                                                l                   l                                                                                              l                                                   l
+Voltage measurement Gen. / Mains                                                            l                                                                    l                                                                                                                                                  l
+Current measurement                    3 ph / –                                                                                          3 ph / –                                                                                                         3 ph / 3 ph
+kW/kWh measurement                       3 ph                                           3 ph / –                                           3 ph              3 ph / –                                                                                         3 ph                                            3 ph / 3 ph
+GCB/MCB control with feedback            l / –                                3 ph, IDMT overcurrent                                       l / –   3 ph, IDMT overcurrent                                                                                     l / –                                   3 ph, IDMT overcurrent
+                                         –2)/ –                                                                                           l1)/ –                                                                                                             l / l
+Extension units (periph.)                                                                l / l                                                                l / l                                                                                                                                              l / l
+                                           –                                              –2)/ –                                             –                l1)/ –                                                                                            –                                                l / l
+Communication interfaces                                                         IGL-RA15, IG-IOM,                                                    IGL-RA15, IG-IOM,                                                                                                                                  IGL-RA15, IG-IOM,
+Modem support                          RS2323)                                         IGS-PTM                                           RS2323)            IGS-PTM                                                                                         RS2324)                                            IGS-PTM
+Battery charging alternator circuit        –                                        RS232, CAN4)                                             –           RS232, CAN4)                                                                                           –                                           RS232, CAN4)
+                                           l                                                                                                 l                                                                                                                  l
+                                                                                            l                                                                    l                                                                                                                                                  l
+                                                                                            l                                                                    l                                                                                                                                                  l
+
+Key: l included / – excluded                                                                                                                  Legend: IG-IOM/IGS-PTM: I/O extension modules
+         1) Manual/Automatic GCB control, but without feedback                                                                                            IGL-RA15: Remote annunciator
+         2) Automatic GCB control without feedback                                                                                                        I-RD: Remote display
+         3) AT-LINK CONV cable necessary
+         4) CAN for extension modules
+
+                                         Manufacturer:                                                                                 Local Distributor / Partner:
+
+                                      ComAp, spol. s r. o.                                                                                                                                                                                                                                                                        2006 - 02
+                                      Czech Republic
+                                      Phone: + 420 266 790 611
+                                      Fax: + 420 266 316 647
+                                      E-mail: info@comap.cz
+                                      Internet: www.comap.cz
+
+Features and specification are subject to change without prior notice
+

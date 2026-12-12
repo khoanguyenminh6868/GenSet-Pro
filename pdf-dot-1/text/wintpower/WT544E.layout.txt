@@ -1,0 +1,326 @@
+WT544E - Technical Data Sheet
+           WT544E
+
+SPECIFICATIONS & OPTIONS
+
+STANDARDS                                                   WINDINGS & ELECTRICAL PERFORMANCE
+Wintpower industrial generators meet the requirements       All generator stators are wound to 2/3 pitch. This
+of BS EN 60034 and the relevant section of other            eliminates triplen (3rd, 9th, 15th …) harmonics on the
+international standards such as BS5000, VDE 0530,           voltage waveform and is found to be the optimum
+NEMA MG1-32, IEC34, CSA C22.2-100, AS1359.                  design for trouble-free supply of non-linear loads. The
+Other standards and certifications can be considered on     2/3 pitch design avoids excessive neutral currents
+request.                                                    sometimes seen with higher winding pitches, when in
+                                                            parallel with the mains. A fully connected damper
+VOLTAGE REGULATORS                                          winding reduces oscillations during paralleling. This
+                                                            winding, with the 2/3 pitch and carefully selected pole
+AS440 AVR - STANDARD                                        and tooth designs, ensures very low waveform distortion.
+With this self-excited system the main stator provides
+power via the Automatic Voltage Regulator (AVR) to the      TERMINALS & TERMINAL BOX
+exciter stator. The high efficiency semi-conductors of      Standard generators are 3-phase reconnectable with 12
+the AVR ensure positive build-up from initial low levels    ends brought out to the terminals, which are mounted
+of residual voltage.                                        on a cover at the non-drive end of the generator. A
+The exciter rotor output is fed to the main rotor through   sheet steel terminal box contains the AVR and provides
+a three-phase full-wave bridge rectifier. The rectifier is  ample space for the customers' wiring and gland
+protected by a surge suppressor against surges caused,      arrangements. It has removable panels for easy access.
+for example, by short circuit or out-of-phase paralleling.
+The AS440 will support a range of electronic                SHAFT & KEYS
+accessories, including a 'droop' Current Transformer        All generator rotors are dynamically balanced to better
+(CT) to permit parallel operation with other ac             than BS6861:Part 1 Grade 2.5 for minimum vibration in
+generators.                                                 operation. Two bearing generators are balanced with a
+                                                            half key.
+MX341 AVR
+This sophisticated AVR is incorporated into the             INSULATION/IMPREGNATION
+Wintpower Permanent Magnet Generator (PMG) control          The insulation system is class 'H'.
+system.                                                     All wound components are impregnated with materials
+The PMG provides power via the AVR to the main              and processes designed specifically to provide the high
+exciter, giving a source of constant excitation power       build required for static windings and the high
+independent of generator output. The main exciter           mechanical strength required for rotating components.
+output is then fed to the main rotor, through a full wave
+bridge, protected by a surge suppressor. The AVR has        QUALITY ASSURANCE
+in-built protection against sustained over-excitation,      Generators are manufactured using production
+caused by internal or external faults. This de-excites the  procedures having a quality assurance level to BS EN
+machine after a minimum of 5 seconds.                       ISO 9001.
+An engine relief load acceptance feature can enable full
+load to be applied to the generator in a single step.       The stated voltage regulation may not be maintained in
+If three-phase sensing is required with the PMG system      the presence of certain radio transmitted signals. Any
+the MX321 AVR must be used.                                 change in performance will fall within the limits of
+We recommend three-phase sensing for applications           Criteria 'B' of EN 61000-6-2:2001. At no time will the
+with greatly unbalanced or highly non-linear loads.         steady-state voltage regulation exceed 2%.
+
+MX321 AVR                                                   NB Continuous development of our products entitles us
+The most sophisticated of all our AVRs combines all the     to change specification details without notice, therefore
+features of the MX341 with, additionally, three-phase       they must not be regarded as binding.
+rms sensing, for improved regulation and performance.
+Over voltage protection is built-in and short circuit       Front cover drawing typical of product range.
+current level adjustments is an optional facility.
+
+                                                            2
+CONTROL SYSTEM                                 WT544E
+A.V.R.
+VOLTAGE REGULATION                              WINDING 311
+SUSTAINED SHORT CIRCUIT
+                               SEPARATELY EXCITED BY P.M.G.
+                                      MX321 MX341
+                                     ± 0.5% ± 1.0 % With 4% ENGINE GOVERNING
+
+                               REFER TO SHORT CIRCUIT DECREMENT CURVES (page 7)
+
+CONTROL SYSTEM                 SELF EXCITED
+A.V.R.                            AS440
+VOLTAGE REGULATION                ± 1.0 % With 4% ENGINE GOVERNING
+SUSTAINED SHORT CIRCUIT
+                               SERIES 4 CONTROL DOES NOT SUSTAIN A SHORT CIRCUIT CURRENT
+
+INSULATION SYSTEM                                              CLASS H
+
+PROTECTION                                                           IP23
+
+RATED POWER FACTOR                                                      0.8
+
+STATOR WINDING                                                 DOUBLE LAYER LAP
+
+WINDING PITCH                                                  TWO THIRDS
+
+WINDING LEADS                                                           12
+
+STATOR WDG. RESISTANCE                  0.0043 Ohms PER PHASE AT 22°C SERIES STAR CONNECTED
+
+ROTOR WDG. RESISTANCE                                          1.96 Ohms at 22°C
+
+EXCITER STATOR RESISTANCE                                      17 Ohms at 22°C
+
+EXCITER ROTOR RESISTANCE                         0.092 Ohms PER PHASE AT 22°C
+
+R.F.I. SUPPRESSION             BS EN 61000-6-2 & BS EN 61000-6-4,VDE 0875G, VDE 0875N. refer to factory for others
+
+WAVEFORM DISTORTION                     NO LOAD < 1.5% NON-DISTORTING BALANCED LINEAR LOAD < 5.0%
+
+MAXIMUM OVERSPEED                                              2250 Rev/Min
+
+BEARING DRIVE END                                              BALL. 6220 (ISO)
+
+BEARING NON-DRIVE END                                          BALL. 6314 (ISO)
+
+WEIGHT COMP. GENERATOR         380/220         1 BEARING       440/254       416/240         2 BEARING       480/277
+WEIGHT WOUND STATOR            190/110            1543 kg      220/127       208/120            1535 kg      240/138
+WEIGHT WOUND ROTOR             220/110             722 kg      254/127       240/120             722 kg      277/138
+WR² INERTIA                                        617 kg                                        588 kg
+SHIPPING WEIGHTS in a crate      600                             600           681                             750
+PACKING CRATE SIZE                             8.9828 kgm2                                   8.7049 kgm2
+                                 3.14             1635 kg        2.34          3.53             1625 kg        2.92
+TELEPHONE INTERFERENCE
+COOLING AIR                               166 x 87 x 124(cm)                             166 x 87 x 124(cm)
+VOLTAGE SERIES STAR                                 50 Hz                                         60 Hz
+VOLTAGE PARALLEL STAR                                                                            TIF<50
+VOLTAGE SERIES DELTA                             THF<2%
+kVA BASE RATING FOR REACTANCE           1.035 m³/sec 2202 cfm                         1.312 m³/sec 2780 cfm
+VALUES                                                                                  440/254 460/266
+Xd DIR. AXIS SYNCHRONOUS                 400/231 415/240                                220/127 230/133
+                                         200/115 208/120                                254/127 266/133
+                                         230/115 240/120
+
+                                        600   600                                     713   731
+
+                                        2.83  2.63                                    3.30  3.10
+
+X'd DIR. AXIS TRANSIENT        0.17     0.15  0.14             0.12          0.17     0.16  0.15             0.14
+
+X''d DIR. AXIS SUBTRANSIENT    0.12     0.11  0.10             0.09          0.12     0.11  0.11             0.10
+
+Xq QUAD. AXIS REACTANCE        2.45     2.21  2.05             1.82          2.82     2.64  2.48             2.33
+
+X''q QUAD. AXIS SUBTRANSIENT   0.26     0.24  0.22             0.20          0.34     0.32  0.30             0.28
+
+XL LEAKAGE REACTANCE           0.06     0.05  0.05             0.04          0.06     0.06  0.05             0.05
+
+X2 NEGATIVE SEQUENCE           0.18     0.16  0.15             0.13          0.23     0.22  0.20             0.19
+
+X0 ZERO SEQUENCE               0.08     0.08  0.07             0.06          0.10     0.09  0.09             0.08
+
+REACTANCES ARE SATURATED                      VALUES ARE PER UNIT AT RATING AND VOLTAGE INDICATED
+
+T'd TRANSIENT TIME CONST.                                            0.08s
+
+T''d SUB-TRANSTIME CONST.                                            0.012s
+
+T'do O.C. FIELD TIME CONST.                                          2.5s
+
+Ta ARMATURE TIME CONST.                                              0.019s
+
+SHORT CIRCUIT RATIO                                                  1/Xd
+
+                                              3
+50                  WT544E
+Hz
+                      Winding 311
+
+    THREE PHASE EFFICIENCY CURVES
+
+    4
+60                  WT544E
+Hz
+                      Winding 311
+
+    THREE PHASE EFFICIENCY CURVES
+
+    5
+                                                                       WT544E
+
+                                                                         Winding 311
+
+                                                         Locked Rotor Motor Starting Curve
+
+                                                                                                                            50
+
+                                                                                                                             Hz
+
+                                       MX                                                                                                                                                 SX
+
+                                30                       346V  380V 400V415V440V                                                                               30                         346V              380V 400V        415V  440V
+
+                                25                                                                                                                             25
+
+                                20                                                                                                                             20
+
+PER CENTTRANSIEN TVOLTAGEDIP .  15                                                                                             PER CENTTRANSIEN TVOLTAGEDIP .  15
+
+                                10                                                                                                                             10
+
+                                5                                                                                                                              5
+
+                                0                                                                                                                              0
+
+                                    0  200 400 600 800 1000 1200 1400 1600 1800 2000                                                                               0  200  400       600       800          1000       1200  1400  1600
+
+                                       LOCKED ROTOR kVA                                                                                                                                   LOCKED ROTOR kVA
+
+                                                                                                                            60
+                                                                                                                            Hz
+                                       MX                                                                                                                                                 SX
+
+                                30                       380V  416V 440V 460V 480V                                                                             30                                   380V    416V 440V460V          480V
+
+                                25                                                                                                                             25
+
+                                20                                                                                                                             20
+
+PER CENTTRANSIEN TVOLTAGEDIP .  15                                                                                             PER CENTTRANSIEN TVOLTAGEDIP .  15
+
+                                10                                                                                                                             10
+
+                                5                                                                                                                              5
+
+                                0                                                                                                                              0
+
+                                  0 200 400 600 800 100012001400160018002000 2200                                                                                  0  200  400  600       800       1000 1200 1400 1600 1800
+
+                                                                                                          LOCKED ROTOR kVA                                                                LOCKED ROTOR kVA
+
+                                                                                                                            6
+                                                       WT544E
+
+Three-phase Short Circuit Decrement Curve. No-load Excitation at Rated Speed
+                                 Based on star (wye) connection.
+
+50                100000
+Hz
+
+                                                                                SYMMETRICAL
+
+                                                                                ASYMMETRICAL
+
+         CURRENT (Amps)  10000
+
+                         1000
+
+                         100                   0.01          0.1                1                        10
+                            0.001                      TIME (secs)
+
+60       Sustained Short Circuit = 2,600 Amps
+Hz
+           100000
+
+                                                                                   SYMMETRICAL
+                                                                                   ASYMMETRICAL
+
+         CURRENT (Amps)  10000
+
+                         1000
+
+                         100
+
+                         0.001                 0.01             0.1             1                        10
+
+                                                       TIME (secs)
+
+         Sustained Short Circuit = 3,100 Amps
+
+Note 1                                                 Note 2
+
+The following multiplication factors should be         The following multiplication factor should be used to convert the
+
+used to adjust the values from curve between           values calculated in accordance with NOTE 1 to those applicable to
+
+time 0.001 seconds and the minimum current             the various types of short circuit :
+
+point in respect of nominal operating voltage :
+
+        50Hz                             60Hz                                                3-phase 2-phase L-L 1-phase L-N
+
+Voltage           Factor           Voltage     Factor  Instantaneous                         x 1.00   x 0.87  x 1.30
+                                                                                                              x 3.20
+380v              X 1.00           416v        X 1.00  Minimum                               x 1.00   x 1.80  x 2.50
+                                                                                                              2 sec.
+400v              X 1.06           440v        X 1.06  Sustained                             x 1.00   x 1.50
+
+415v              X 1.09           460v        X 1.12  Max. sustained duration               10 sec.  5 sec.
+
+440v              X 1.12           480v        X 1.20                     All other times are unchanged
+
+The sustained current value is constant irrespective   Note 3
+
+of voltage level                                       Curves are drawn for Star (Wye) connected machines. For other
+
+                                                       connection the following multipliers should be applied to current
+
+                                                       values as shown :
+
+                                                       Parallel Star = Curve current value X 2
+
+                                                       Series Delta = Curve current value X 1.732
+
+                                                       7
+                                     WT544E
+
+                       Winding 311 0.8 Power Factor
+
+    Class - Temp Rise  Cont. F 105/40°C      RATINGS              St andb 150/40°C      St andb 163/27°C
+                                                                            y                     y
+50   Series Star (V) 380 400 415 440        C nt. H 125/40°C
+    Parallel Star (V) 190 200 208 220                         380 400 415 440       380 400 415 440
+Hz  Series Delta (V) 220 230 240 254      380 400 415 440
+
+                    kVA 550 560 550 550   190 200 208 220 190 200 208 220 190 200 208 220
+                     kW 440 448 440 440
+      Efficiency (%) 95.0 95.1 95.2 95.3  220 230 240 254 220 230 240 254 220 230 240 254
+             kW Input 463 471 462 462
+                                          600 610 600 600 636 640 636 636 660 665 660 660
+
+                                          480 488 480 480 509 512 509 509 528 532 528 528
+
+                                          94.7 94.9 95.0 95.2 94.5 94.7 94.8 95.0 94.3 94.5 94.7 94.9
+
+                                          507 514 505 504 538 541 537 536 560 563 558 556
+
+60   Series Star (V) 416 440 460 480 416 440 460 480 416 440 460 480 416 440 460 480
+    Parallel Star (V) 208 220 230 240 208 220 230 240 208 220 230 240 208 220 230 240
+Hz
+             Delta (V) 240 254 266 277 240 254 266 277 240 254 266 277 240 254 266 277
+                   kVA 625 650 663 675 681 713 731 750 719 750 780 800 738 769 798 819
+                    kW 500 520 530 540 545 570 585 600 575 600 624 640 590 615 638 655
+
+     Efficiency (%) 95.0 95.1 95.2 95.3 94.8 94.9 95.0 95.0 94.6 94.7 94.8 94.8 94.5 94.6 94.7 94.8
+            kW Input 526 547 557 567 575 601 616 632 608 634 658 675 625 650 674 691
+
+                                          DIMENSIONS
+

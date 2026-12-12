@@ -1,0 +1,153 @@
+                                                                                                                                                                                                                                                   ®
+
+DSEGenset
+
+DSE3110                                                                                                                      ENVIRONMENTAL TESTING STANDARDS
+
+MANUAL & AUTO START CONTROL MODULE                                                                                             ELECTRO-MAGNETIC COMPATIBILITY
+                                                                                                                               BS EN 61000-6-2
+FEATURES                                                                                                                       EMC Generic Immunity Standard for
+                                                                                                                               the Industrial Environment
+The DSE3110 can be utilised as a                The module includes fixed and           MPU/ALT. – For use with non-           BS EN 61000-6-4
+Manual or Auto Start Module for                 flexible outputs as well as             electronic engines only (magnetic      EMC Generic Emission Standard for
+single gen-set applications or                  configurable inputs making this         pick-up/alternator sensing).           the Industrial Environment
+engine only applications. The                   product ideal for a wide variety of     • Optional frequency (Hz) sensing
+module has been designed to work                applications. The module can either                                            ELECTRICAL SAFETY
+with electronic and non-electronic              be programmed using the front              from main AC alternator for gen-    BS EN 60950
+engines, providing advanced                     panel or by using the DSE                  set applications.                   Safety of Information Technology Equipment,
+engine monitoring and protection                Configuration Suite PC software.        • Optional Magnetic Pickup speed       including Electrical Business Equipment
+features.                                                                                  sensing.
+                                                The module is available in two                                                 TEMPERATURE
+The DSE3110 includes a back-lit                 variants:                                                                      BS EN 60068-2-1
+icon LCD display which clearly                  CAN – For use with electronic                                                  Ab/Ae Cold Test -30 oC
+shows the status of the engine at               engines only.                                                                  BS EN 60068-2-2
+all times.                                      • Optional frequency (Hz) sensing                                              Bb/Be Dry Heat +70 oC
+
+The module monitors engine                         from main AC alternator for gen-                                            VIBRATION
+speed, frequency, voltage and                      set applications.                                                           BS EN 60068-2-6
+engine run hours and also displays                                                                                             Ten sweeps in each of three
+the warning and shutdown status.                                                                                               major axes
+                                                                                                                               5 Hz to 8 Hz @ +/-7.5 mm,
+                                                                                                                               8 Hz to 500 Hz @ 2 gn
+
+                                                                                                                               HUMIDITY
+                                                                                                                               BS EN 60068-2-30
+                                                                                                                               Db Damp Heat Cyclic 20/55 oC
+                                                                                                                               @ 95% RH 48 Hours
+                                                                                                                               BS EN 60068-2-78
+                                                                                                                               Cab Damp Heat Static 40 oC
+                                                                                                                               @ 93% RH 48 Hours
+
+                                                                                                                               SHOCK
+                                                                                                                               BS EN 60068-2-27
+                                                                                                                               Three shocks in each of three major axes
+                                                                                                                               15 gn in 11 mS
+
+                                                                                                                               DEGREES OF PROTECTION
+                                                                                                                               PROVIDED BY ENCLOSURES
+                                                                                                                               BS EN 60529
+                                                                                                                               IP65 - Front of module when installed into the
+                                                                                                                               control panel with the supplied sealing gasket.
+
+COMPREHENSIVE FEATURE LIST TO SUIT A
+WIDE VARIETY OF GEN-SET APPLICATIONS
+
+                                                                                    PC
+
+                                                                        6               1
+
+                                                USB                     CONFIGURABLE    DC OUTPUTS                           DC POWER
+                                                PORT                    INPUTS                                               SUPPLY 8-35V
+
+                                                                                        +
+
+DSE3110                                         GENERATOR                               FUEL & CRANK         CHARGE          DEUTZ
+                                                SENSING                                 OUTPUTS              ALTERNATOR      ISUZU
+                  7                                                                     (Flexible with CAN)                  PERKINS
+                 OTHER                                VOLTS                                                       D +        CATERPILLAR
+                                                                                              +                              MTU
+                          DC OUTPUT                                1ph                                              W/L      VOLVO
+                                                                   N                                                         CUMMINS
+                               +                                                                                             SCANIA
+                                             1
+                                                                                                                             ELECTRONIC ENGINES
+                                                                                                                             OR MAGNETIC PICK-UP
+
+                                                                                                                                                  ISSUE 4
+                                                                                                                                                                                                                                                   ®
+
+DSEGenset
+
+DSE3110                                                                                                                                             SPECIFICATION
+
+MANUAL & AUTO START CONTROL MODULE                                                                                                                    DC SUPPLY
+                                                                                                                                                      CONTINUOUS VOLTAGE RATING
+FEATURES                                                                                                                                              8 V to 35 V Continuous
+
+KEY FEATURES                       • Generator frequency display                                         • Suitable for engine only                   CRANKING DROPOUTS
+• Back-lit icon LCD display        • Battery voltage display                                                applications                              Able to survive 0 V for 50 mS, providing
+• Front panel editing              • Engine speed display                                                                                             supply was at least 10 V before dropout
+• LED and LCD alarm indication     • Hours counter                                                       • Compatible with a wide range               and supply recovers to 5 V. This is achieved
+• Power Save mode                  • Engine pre-heat                                                        of CAN engines                            without the need for internal batteries
+• CAN and Magnetic Pick-up/Alt.    • Comprehensive shutdown or
+                                                                                                         • Uses DSE Configuration Suite               CHARGE FAIL/ EXCITATION
+   versions available (specify on     warning on fault condition                                            PC software for simplified                8 V to 35 V fixed power source 2.5 W
+   ordering)                                                                                                configuration
+• PC configurable                  KEY BENEFITS                                                                                                       NOMINAL STANDBY CURRENT
+• 6 Digital inputs                 • Tamper-proof hours counter                                          • IP65 rating (with optional                 23 mA at 12 V, 18 mA at 24 V
+• 4 Outputs (2 configurable on                                                                              gasket) offers increased
+   Magnetic Pick up/Alt., 4           provides accurate information                                         resistance to water ingress               MAXIMUM OPERATING CURRENT
+   configurable on CAN version)       for monitoring and maintenance                                                                                  35 mA at 12 V, 30 mA at 24 V
+• Configurable timers and alarms      periods                                                            • Licence-free PC software
+• Alternative configuration        • Multiple engine parameters are                                                                                   OUTPUTS
+• Remote Start input                  monitored simultaneously                                                                                        OUTPUT A (FUEL)
+• Generator voltage display        • Module can be configured to                                                                                      2 A DC at supply voltage
+                                      suit individual applications
+                                                                                                                                                      OUTPUT B (START)
+                                                                                                                                                      2 A DC at supply voltage
+
+                                                                                                                                                      AUXILIARY OUTPUTS C,D
+                                                                                                                                                      2 A DC at supply voltage
+
+                                                                                                                                                      GENERATOR
+                                                                                                                                                      VOLTAGE RANGE
+                                                                                                                                                      15 V - 333 V AC (L-N)
+
+                                                                                                                                                      FREQUENCY RANGE
+                                                                                                                                                      3.5 Hz to 75 Hz
+
+                                                                                                                                                      MAGNETIC PICK UP
+                                                                                                                                                      VOLTAGE RANGE
+                                                                                                                                                      +/- 0.5 V to 70 V
+
+                                                                                                                                                      FREQUENCY RANGE
+                                                                                                                                                      10,000 Hz (max)
+
+                                                                                                                                                      DIMENSIONS
+                                                                                                                                                      OVERALL
+                                                                                                                                                      98 mm x 79 mm x 40 mm
+                                                                                                                                                      3.9” x 3.1” x 1.6”
+
+                                                                                                                                                      PANEL CUT-OUT
+                                                                                                                                                      80 mm x 68 mm
+                                                                                                                                                      3.1” x 2.7”
+
+                                                                                                                                                      MAXIMUM PANEL THICKNESS
+                                                                                                                                                      8 mm
+                                                                                                                                                      0.3”
+
+RELATED MATERIALS                                                                                        PART NO’S
+TITLE                                                                                                    053-050
+DSE3110 Installation Instructions                                                                        057-104
+DSE3110 Quick Start Guide                                                                                057-086
+DSE3110 Operator Manual                                                                                  057-087
+DSE3110 Configuration Suite PC Software Manual
+
+DEEP SEA ELECTRONICS PLC UK                                                                              DEEP SEA ELECTRONICS INC USA
+Highfield House, Hunmanby Industrial Estate, Hunmanby YO14 0PH                                           3230 Williams Avenue, Rockford, IL 61101-2668 USA
+TELEPHONE +44 (0) 1723 890099 FACSIMILE +44 (0) 1723 893303                                              TELEPHONE +1 (815) 316 8706 FACSIMILE +1 (815) 316 8708
+EMAIL sales@deepseaplc.com WEBSITE www.deepseaplc.com                                                    EMAIL sales@deepseausa.com WEBSITE www.deepseausa.com
+
+Deep Sea Electronics Plc maintains a policy of continuous development and reserves the right to change   Registered in England & Wales No.01319649  055-064/07/10 (4)
+the details shown on this data sheet without prior notice. The contents are intended for guidance only.  VAT No.316923457
+

@@ -1,0 +1,330 @@
+Technical Data                                                                                             1104D-E44TAG1
+
+1100 Series                                                                                                  90,8 kWm @ 1800 rev/min
+
+Diesel Engine ElectropaK                                                                            Performance
+
+Basic technical data                                                                                Note: All data based on operation to ISO/TR14396, BS5514,
+                                                                                                    ISO3046/1 and DIN 6271 standard reference conditions.
+Number of cylinders .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 4
+Cylinder arrangement ... ... ... ... ... ... ... ... ... ... ... ... vertical in-line               -all ratings certified to within ... ... ... ... ... ... ... ... ... ... ... ... ... .±3%
+Cycle . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... four stroke     Cyclic irregularity at rated power with 1,31 kgm² flywheel.. ... . TBA
+Induction system ... ... ... ... . turbocharged, air to air charge cooled
+Compression ratio . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 16,2 : 1          Test conditions
+Bore... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 105 mm
+Stroke ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 127 mm       -air temperature.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...25 °C
+Cubic capacity... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 4,4 litres        -barometric pressure .. ... ... ... ... ... ... ... ... ... ... ... ... ... ...100 kPa
+Direction of rotation ... ...anti-clockwise when viewed from flywheel                               -relative humidity ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .30%
+Firing order ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1, 3, 4, 2     -air inlet restriction at rated speed .. ... ... ... ... ... ... ... ... ... ...5 kPa
+Estimated total weight (fan to flywheel)                                                            -exhaust back pressure at rated speed (nominal) .. ... ... ... .15 kPa
+-dry ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 465 kg
+-wet ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 474 kg  Sound level
+
+Overall dimensions (Electropak)                                                                     Estimated Electropak sound power level @ 1 metre
+                                                                                                    without inlet and exhaust ... ... ... ... ... ... ... ... ... ... ... .105,5 dB(A)
+-height ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 1086 mm      If the engine is to operate in ambient conditions other than those of
+-length ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 1358 mm      the test conditions, suitable adjustments must be made for these
+-width (includes mounting brackets).. ... ... ... ... ... ... ... ... 749 mm                        changes. For full details, contact Perkins Technical Service
+                                                                                                    Department.
+Moments of inertia (mk²)                                                                            For details of load acceptance values, refer to page 8 of this
+                                                                                                    publication.
+-engine rotational components.. ... ... ... ... ... ... ... ... ... 0,124 kgm²                      Emissions capability: Certified against the requirements of Tier 3
+-flywheel ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 1,31 kgm²       legislation for non-road mobile machinery, powered by constant
+                                                                                                    speed engines (EPA 40 CFR Part 89 Tier 3).
+Centre of gravity (fan to flywheel)
+
+-forward from rear of block ... ... ... ... ... ... ... ... ... ... ... . 237,0 mm
+-above centre line of block ... ... ... ... ... ... ... ... ... ... ... . 167,0 mm
+-offset to RHS of centre line .. ... ... ... ... ... ... ... ... ... ... ... -1,5 mm
+
+General installation                                  Units                                         Prime         Standby
+                                                       kWb                                           88,0            96,8
+                          Designation                  kWm                                           82,0            90,8
+ Gross engine power                                     kPa                                         1335            1467
+ Electropak nett engine power                          l/min                                        169,0           169,0
+ Brake mean effective pressure                        m³/min                                        224,4           224,4
+ Engine coolant flow (against 35 kPa restriction)     m³/min                                          7,6            7,7
+ Cooling fan air flow (200 kPa external restriction)  m³/min                                         17,0            17,9
+ Combustion air flow (at rated speed)                 kg/min                                          9,1            9,3
+ Exhaust gas flow (max.)                                °C                                           470             492
+ Exhaust gas mass flow (max.)                                                                         2,5            2,6
+ Exhaust gas temperature in manifold Max.                 -                                          34,6            35,4
+ Boost pressure ratio                                    %                                           73,8            81,7
+ Overall thermal efficiency (nett)                     kWe                                           92,0            102
+                                                       kVA
+ Typical genset electrical output (0.8 pf 25 °C)         %                                                 90
+
+ Assumed alternator efficiency                          kWt                                         236,9  256,3
+ Energy balance                                         kWt                                         88,0   96,8
+ Energy in fuel                                        kWm                                           6,0    6,0
+ Energy in power output (gross)                        kWm                                          82,0   90,8
+ Energy to cooling fan                                  kWt                                         70,6   76,1
+ Energy in power output (nett)                          kWt                                         50,2   53,6
+ Energy to exhaust                                      kWt                                         15,3   15,9
+ Energy to coolant and oil                              kWt                                         12,8   13,9
+ Energy to radiation
+ Energy to charge cooler
+                                            1357,7OVERALL DIMENSION                           X             393,2                                                                             1104D-E44TAG1 ElectropaK - left side view
+                                                                  464,2         146
+                                                                    453
+
+                                Ø76,5                                                            200,7
+
+1090,7OVERALL DIMENSION                                                                                                        185                    389,7
+    825,3                                                                                                                        FUEL RETURN TO TANK      391,2
+
+                         240,9                                                                                           88,9
+
+                                                                                                                   40,4  76,2
+
+                                                                                                                                                          Y
+                                                                                                            4-M12x1,75x24
+
+                         260,2                                                                                           207,8
+                                                                                                                             247,7
+
+                                                                         173,5BREATHER                                                                           OPTION ZV041PSUPPLIED LOOSE
+
+                                                                         229,7
+
+                                       Ø94  318,7                                                55,6 47,6
+
+                                            365,4                                                156,4
+
+                                            455,6-TO Ø21,0 FRONT CUSTOMER MOUNTING HOLE
+
+                                                                                        X
+1104D-E44TAG1 ElectropaK - front view
+
+                                                               z
+
+                                      749,6 overall dimension
+
+                               216,6                              473,8
+                                                                                                79,7
+                                       128,9
+
+                                                                                                      825,2
+
+y                                                                                                                                 y
+
+   260,2                                                                                              260,2
+      front customer mounting                                                                            front customer mounting
+
+                                       215,8 -to ø 21,0 front        215,7 -to ø 21,0 front
+                                      customer mounting hole        customer mounting hole
+
+                                      347,2                                                    344,3
+
+                                                               z
+                                                                       X  450,7 ALTERNATOR                                               1104D-E44TAG1 ElectropaK - right side view
+                                            260,2
+
+                     Ø266
+
+   647,7
+
+                                                                                                                       370,3 EXHAUST
+
+          88,9
+
+          76,2       4-M12x1,75x24
+
+Y                                                                                                                                     Y
+
+          247,7
+              243,7
+
+                                    47,6 55,6                                      235
+                                                    X                                    318,7
+
+                                                                          455,6-TO Ø21,0 FRONT CUSTOMER MOUNTING HOLE
+1104D-E44TAG1 ElectropaK - rear view                                       Z
+                                                                                        144
+                                                        295,3 OIL FILLER
+                                                                      273
+
+   Ø 255
+
+Y                                                                                                                                    Y
+
+   260,24                                                                                                  260,24
+     REAR CUSTOMER MOUNTING                                                                                  REAR CUSTOMER MOUNTING
+
+                                           201,9                                  126,4                    12-M10x1,50x20
+                             215,7-TO Ø20,5 REAR                                                           EQUISPACED
+                                                                               215,8-TO Ø20,5 REAR         ON 428.63 P.C.D
+                                  MOUNTING HOLE                               CUSTOMER MOUNTING HOLE
+
+                                       238,1                                                 238,1
+
+                                                                                                    392,8
+
+                                                                           Z
+Cooling system                                                                                      Cold start recommendations
+
+Cooling pack                                                                                                   Battery type and                      Min
+                                                                                                                                                  average
+-overall weight (wet) ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 68,5 kg           Temp viscosity used Starter                   cranking  Battery
+-overall face area of matrix ... ... ... ... ... ... ... ... ... ... ... ... 0,43 m²                                                               speed    quantity
+-width of matrix... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 629 mm           °C         20W                          aid
+-height of matrix . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 690 mm                           15W
+                                                                                                                           10W
+Radiator                                                                                                                         5W
+                                                                                                                                        0W
+-face area... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 0,3 m²
+-number of rows and material ... ... ... ... ... ... ... ... ... 38 aluminium                       -5         B                            None       130  1
+-matrix density and material... ... ... ... 10,0 aluminium fins per inch
+-width of matrix... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 438 mm          -10        D          A                 None       130  2
+-height of matrix . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 690 mm
+-pressure cap setting . ... ... ... ... ... ... ... ... ... ... ... ... ... ... 100 kPa             -15           B                         Gp         100  2
+
+Charge cooler                                                                                       -15                   A                 Gp         100  2
+
+-face area... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 0,13 m²       -20           B                         Gp         100  2
+-number of rows and material ... ... ... ... ... ... ... ... ... . 9 aluminium
+-matrix density and material... ... ... ... . 7,5 aluminium fins per inch                           -20                   B                 Gp         100  2
+-width of matrix... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 191 mm
+-height of matrix . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 690 mm          -25                                     Gp         100  2
+
+Fan                                                                                                 Note: Gp = Glowplugs
+
+-diameter ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 559 mm        Battery    selection          Battery minimum performance
+-drive ratio .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 1,25:1                                  Cold cranking current (Amps)
+-number of blades .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 7         Battery    Perkins  BS 3911 (1) SAE J537 (2) DIN 43539 (3)
+-material . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... composite           type       code
+-type ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . pusher
+                                                                                                    643        A             440                  660       400
+Coolant
+                                                                                                    647        B             510                  770       465
+Total system capacity
+-with radiator .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 17 litres     069        D             340                  540       300
+-without radiator . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...7,0 litres
+Coolant pump drive ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . gear           655        E             570                  810       490
+Coolant pump drive ratio ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 2:1
+Maximum top tank temperature . ... ... ... ... ... ... ... ... ... ... . 112 °C                     1. Voltage no less than 7,5 volts after 10 seconds after
+Temperature rise across engine (rating dependent).. .. 6,6 - 7,0 °C
+Thermostat operation range... ... ... ... ... ... ... ... ... ... ... 85 - 95 °C                    90 seconds at -18 °C across each 12 volt battery
+Recommended coolant: 50% ethylene glycol with a corrosion
+inhibitor (BS 658 :1992 or MOD AL39) and 50% clean fresh water.                                     2. Voltage no less than 7,2 volts after 30 seconds at -18
+
+                                                                                                    °C across 12 volt battery
+
+                                                                                                    3. Voltage no less than 6 volts after 150 seconds at -18
+
+                                                                                                    °C across 12 volt battery
+
+Duct allowance with 50% glycol                                                                      Notes:
+                                                                                                         Battery to starter lead resistance must not be more than 0,0017
+°C  kPa                         m³/min                                                                   Ohms (12V system)
+                                  182                                                                    Battery capacity is defined by the 20 hour rate
+53  120                           154                                                                    If a change to a low viscosity engine oil is made, the required
+                                                                                                         cranking torque at low ambient temperature is much
+46  200                                                                                                  reduced.The starting equipment has been selected to take
+                                                                                                         advantage of this. It is important to change to the appropriate
+Electrical system                                                                                        multigrade oil in anticipation of operating in low ambient
+                                                                                                         temperature
+-type ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 12 Volt negative earth               Breakaway current is dependent on the battery capacity.
+-alternator type ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... Denso A115i                 Cables should be capable of handling the transient current
+-alternator voltage .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 12V            which may be double the steady cranking current
+-alternator output ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 65A
+-starter motor type.. ... ... ... ... ... ... ... ... ... ... ... ... ... .. Denso P95              Exhaust system
+starter motor voltage . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 12V
+-starter motor power... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 3,0 kW            Maximum back pressure . ... ... ... ... ... ... ... ... ... ... ... ... ... 15 kPa
+-number of teeth on flywheel.. ... ... ... ... ... ... ... ... ... ... ... ... .. 115               Exhaust outlet size .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 64 mm
+-number of teeth on starter pinion.. ... ... ... ... ... ... ... ... ... ... ... 10
+-minimum cranking speed .. ... ... ... ... ... ... ... ... ... ... ... 80 rev/min                   Induction system
+-starter solenoid maximum pull-in current @ 0°C .. ... ... ... ... . TBA
+-starter solenoid maximum hold-in current @ 0°C . ... ... ... ... . TBA                             Maximum air intake restriction
+
+                                                                                                    -clean filter... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..5 kPa
+                                                                                                    -dirty filter. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..8 kPa
+                                                                                                    -air filter type ... ... ... ... ... ... ... ... . 2 stage cyclonic/paper element
+Fuel system                                                                                   Mountings
+
+Type of injection ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... direct  Maximum static bending moment at rear face of block .. ... 791 Nm
+Fuel injection pump ... ... ... ... ... ... ... ... ... ... ... ... ... ..common rail
+Fuel atomiser ... ... ... ... ... ... ... ... ... ... .. unit injector / multi-hole           Load acceptance
+Nozzle opening pressure .. ... ... ... ... ... ... ... ... ... ... ... ..18,5 MPa
+                                                                                              Initial load application when engine reaches rated speed, 15
+Fuel lift pump                                                                                         seconds (maximum) after engine starts to crank
+
+-max flow through customer filter .. ... ... ... ... ... ... .. 130 litres/hour               Prime Power %    Transient frequency   Frequency
+-max fuel supply restriction at lift pump. ... ... ... ... ... ... ... .. 40 kPa                                    deviation %     recovery time
+-max fuel return restriction @ low idle... ... ... ... ... ... ... ... .. 50 kPa
+-max fuel return flow.. ... ... ... ... ... ... ... ... ... ... ... ... ... 0,8 m³/min                                                 seconds
+Maximum suction head . ... ... ... ... ... ... ... ... ... ... ..17 kPa (1.7 m)
+Maximum static pressure head . ... ... ... ... ... ... ... ..10 kPa (1.0 m)                   80               7,1                  1,02
+Governor type ... ... ... ... ... ... ... ... ... ... ... ... ... ... .control by ECM
+Speed control to ... ... ... ... ... ... ... ... ... ... ... ... ... ... ISO 8528, G3         Notes:
+
+Fuel specification                                                                                 The above complies with the requirements of classifications 3
+                                                                                                   and 4 of ISO 8528-12 and G2 operating limits stated in ISO
+USA Fed Off Highway EPA2D 89.330-96                                                                8528-5
+Density (kg/l @ 15°C) ... ... ... ... ... ... ... ... ... ... ... ... 0,845 - 0,855
+Viscosity (mm²/s @ 40 °C) ... ... ... ... ... ... ... ... ... ... ... ... 2,0 - 3,2                The above figures were obtained under test conditions as
+Sulphur Content ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 0,03 - 0,04            follows:
+Cetane Number. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 40 - 48
+                                                                                              Minimum engine block temperature ... ... ... ... ... ... ... ... ... ... 45 °C
+Fuel consumption litres/hour                                                                  Alternator efficiency ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .90%
+                                                                                              Ambient temperature.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...15 °C
+                                  Power Rating                                                Governing mode . ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. Isochronus
+                                                                                              Mechanical governing ... ... ... ... ... ... ... ... ... ... ... ... ... . 4% + 1%
+Speed  110%   100%                              75%    50%                                    Alternator inertia . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 8 kgm²
+                                                                                              Flywheel inertia .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1.14 kgm²
+60 Hz  25,55  23,69                             18,74  13,55                                  Under frequency roll off point (UFRO) set to .. ... ..1Hz below rated
+                                                                                              UFRO rate set to ... ... ... ... ... ... ... ... . 2% voltage / 1% frequency
+Lubrication system                                                                            LAM on/off .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... off
+
+Lubricating oil capacity total system.. ... ... ... ... ... ... ... ... 8,0 litres            All tests were conducted using an engine which was installed and
+Maximum sump capacity... ... ... ... ... ... ... ... ... ... ... ... ... 7,0 litres           serviced to Perkins Engines Company Limited recommendations.
+Minimum sump capacity ... ... ... ... ... ... ... ... ... ... ... ... ... 5,5 litres
+Maximum engine operating angles
+-front up, front down, right side or left side ... ... ... ... ... ... ... ... 25°
+
+Lubricating oil pressure
+
+-relief valve opens . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 450 kPa
+-at maximum no-load speed.. ... ... ... ... ... ... ... ... ...280 - 340 kPa
+oil temperature (continuous operation) . ... ... ... ... ... ... ... .. 125 °C
+-oil temperature (maximum intermittent operation) ... ... ... .. 135 °C
+Oil consumption at full load as a % of fuel consumption... ... 0.15%
+
+Recommended SAE viscosity
+
+A single or multigrade oil must be used which conforms to
+API-CC/SE or CCMC-D1, see illustration below:
+
+                                             Viscostiy grade
+
+                                      15W-40
+
+                                      10W-40
+
+                                      10W-30
+
+                                        5W-40
+
+                                        5W-30
+
+                                        0W-40
+
+                                        0W-30
+
+                                        0W-20
+
+  -50 -40 -30 -20 -10 0 10 20 30 40 50 60
+                                   Ambient Temperature Deg C
+1100 Series                                                                           1104D-E44TAG1
+
+@Perkins ®                                                            Distributed by                 Publication No. TPD1622E, Issue 2. June 2007. © Perkins Engines Company Limited.
+
+Perkins Engines Company Limited
+Peterborough PE1 5NA United Kingdom
+Telephone +44 (0) 1733 583000
+Fax +44 (0) 1733 582240
+www.perkins.com
+
+All information in the document is substantially correct at the time
+of printing but may be subsequently altered by the company.
+

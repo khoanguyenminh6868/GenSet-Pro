@@ -1,0 +1,490 @@
+Technical Data
+
+1200 Series                                                                                                         1204E-E44TTA
+
+Electropak                                                                                                     100 kWe @ 1800 rpm
+
+Basic technical data                                                                              Performance
+
+Number of cylinders. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .4       Note: All performance data based on operation to ISO Standard
+Cylinder arrangement .. ... ... ... ... ... ... ... ... ... ... ... Vertical in-line              reference: TR 14396.
+Cycle ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..4 stroke
+Induction system.. ... ... ... ... ...Series turbocharged charge cooled                           All ratings certified to within . ... ... ... ... ... ... ... ... ... ... ... ... + 3%
+Combustion system . ... ... ... ... ... ... ... ... ... ... ... ... Direct injection              Speed variation at constant load ± ... ... ... ... ... ... ... ... ... .. 10 rpm
+Compression ratio ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .16.5:1
+Bore . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 105 mm (4.13 in)       Test conditions
+Stroke .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 127 mm (5.00 in)
+Displacement ... ... ... ... ... ... ... ... ... ... ... ... ... 4.4 litres (268.5 in³)           Air temperature . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 25°C
+Direction of rotation when viewed from flywheel.. ... Anti-clockwise                              Barometric pressure.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... 101 kPa
+Direction of rotation when viewed from front ... ... ... ... .. Clockwise                         Relative humidity... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 10.7 %
+Firing order .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .1, 3, 4, 2   Air inlet restriction at maximum power (nominal) .. ... ... ... . 5.0 kPa
+Lifting points location ... .. Front left hand slide, rear right hand side                        Exhaust back pressure at maximum power (nominal) .. ... 23.0 kPa
+Mobile use g-load limitations ... ... ... ... ... ... ... ... ... ... .. 2g vertical              Fuel temperature (inlet pump)... ... ... ... ... ... ... ... ... ... ... .. 40.0°C
+-est. total weight (dry) Including radiator support brackets .. 700 kg
+-est. total weight (wet) Including radiator support brackets . 720 kg                             Noise data                      @ 1800 rpm
+
+Overall dimensions                                                                                 Radiated Sound Power Levels
+                                                                                                   (dB(A) ref. 1pW)
+-height, including radiator support brackets. ... ... ... ... ... 1212 mm
+-length, front of radiator to rear of air cleaner .. ... ... ... ... 1433 mm                      At rated speed with pusher fan  112.5 dB(A)
+-width ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..794 mm
+                                                                                                  Note: If the engine is to operate in ambient conditions other than
+Moments of inertia (mk²)                                                                          those of the test conditions, suitable adjustments must be made for
+                                                                                                  these changes.
+Engine rotational inertia (excluding pulley and flywheel) .0.17 kgm²                              For full details, contact Perkins Technical Service Department.
+Crank pulley inertia (dependant on option code) . ... . Refer to ESM
+Flywheel inertia (dependant on option code)... ... ... . Refer to ESM                             Emissions statement:
+
+Centre of gravity                                                                                 No enforced de-rate.
+
+Forward from rear of block - wet.. ... ... ... ... ... ... ... ... ... ..265 mm
+Above crankshaft centre line - wet... ... ... ... ... ... ... ... ... ..250 mm
+Offset to RHS of crankshaft centre line - wet... ... ... ... ... ... 15 mm
+General installation
+
+Gross engine power (sales power)                          Units   Prime         Standby
+Fan and battery charging alternator power                  kWm    117.4           129.1
+Cooling fan airflow at zero duct - Dia 660mm pusher         kW
+(including engine and core resistance)                                   8.1
+Radiator core resistance                                  m³/sec
+Fan power absorption                                                     3.9
+Net engine power - full battery                             Pa
+Torque gross                                               kWm    109.3   395   121.0
+Brake mean effective pressure                              kWm    622.7   7.6   685.0
+Inlet air flow volume - wet                                 Nm    1792          1951
+Exhaust gas flow - wet                                      kPa          20.7
+Exhaust gas mass flow - wet                               m³/min   7.6   3.28    8.0
+Exhaust gas temperature (ex. Manifold / turbo outlet)     m³/min  19.2   89.3   20.7
+Exhaust gas flow (max)                                    kg/sec   9.3   17.3    9.8
+Boost pressure ratio                                              458.0  152.0  470.0
+Overall thermal efficiency (net)                            °C
+Assumed alternator efficiency                             m³/min  39%           39%
+Regenerative power estimated
+Engine coolant flow - minimum against 35 kPa restriction     :1   113.6          125
+                                                             %    90.9           100
+Typical GenSet electrical output (0.8pf)                     %
+                                                            kW
+                                                           l/min
+                                                            kVA
+                                                           kWe
+
+Caution: The airflows shown in this table will provide acceptable cooling for an open power unit operating in ambient temperatures of up
+to 55°C (131°F) or 48°C (118.4°F) if a canopy is fitted with an air flow restriction of up to 120 Pa. If the power unit is to be enclosed totally,
+a cooling test should be done to check that the engine cooling is acceptable. If there is insufficient cooling, contact Perkins Technical
+Service Department.
+
+Energy balance
+
+                                Designation               Units   Prime         Standby
+
+Energy in fuel (fuel heat of combustion)                  kWt     304.3         331.6
+
+Energy to power (gross)                                   kWt     118.3         128.8
+
+Energy to cooling fan - pusher                            kWm     7.5           7.5
+
+Energy to power (nett)                                    kWm     110.2         120.7
+
+Heat rejection to radiator                                kWt     65.8          71.2
+
+Energy to exhaust                                         kWt     124.3         133.7
+
+Energy to charge cooler                                   kWt     18.6          21.2
+
+Energy to radiation                                       kWt     21.3          23.2
+
+Energy balance referenced to absolute 0 Kelvin.
+100 kWe @ 1800 rpm - left side view
+
+                                                                                                                                                                                                          ML51618-DX_GA / 00
+
+                                                                                                                                                                                X2
+                                                                                                                                                                              X
+
+                                                                                                                                               1429 OVERALL
+
+                                                                                                                                       1005.5
+
+204.6 BREATHER REMOVAL                                                                                                                         261 RETURN TO                           409.5
+
+                                                                                                                                                             TANK-cold
+
+                                                                                                                                               135.6 97.5 119
+                                                                                                                                                                                  ECM
+
+                                                                                                                                                                                       RE 40
+                                                                                                                                                                                          AR LIFTING EYE
+
+                 54                                  568.5                                                                                                                             8                  88.9
+                                                                  108                                                                                                                       74.4                        225.1
+Y                                                                     49.2                                                                                                                                                  281 ECM
+                                                                            17.5                                                                                                                                                 312 RETURN TO
+                                         2X M10 X 1.5                                                                      20 REMOVAL                                                                                                TANK- cold
+
+                                   OIL SAMPLING VALVE                                                                                                                                                     76.2                                   Y
+                                   TAPPING-PLUGGED                                                                                                                                                             107
+                                   M10 X 1                                                                                                                                                                         109.6
+                                                                                                                                                                                                                       FUEL IN
+                                                                                                                                                                                                                            251.5
+                                                                                                                                                                                                                               BOTH SIDES
+                                                                                                                                                                                                          4-M12 x 1.75
+                                                                                                                                                                                                          BOTH SIDES
+
+                                                     69                                                                                                             19.3                               LUB OIL DRAIN
+                                                                                                                                                                    FUEL IN                            ZG OPTIONS
+                                                                                                                                                                                              47.6
+                                                                                                                                                                       31.2         28.6
+                                                                                                                                                                       55.6
+                                                                                                                                               94                               X2
+                                                                                                                                                                       172.2  X
+                                                                                                                                                                    233.5
+
+                                                                                                                                                             365.4
+
+                                                                                                                                                          420.2
+
+                                                                                                                                                          431.8
+                                                                                                                                                       479.5
+                                                                                                                                                     557
+                                                                                                                                               640.1
+100 kWe @ 1800 rpm - front view                                                                                  ML51618-DX_GA / 00
+
+                                                                           Z
+
+                                               792 OVERALL
+
+                                          378                                      378
+
+                                                                              560
+
+                                               102
+
+   262 FRONT CUSTUMER MOUNTING                                                                         815.6
+                 209.6
+                                                                                                                     1156 OVERALL
+
+Y                                                                                                                                  Y
+
+                                                                                             141.6     243
+
+   2-11/16"-16 UNF MALE THREAD                                                               158 - TO  19 FRONT
+
+                                                                                             CUSTUMER MOUNTING HOLE
+
+   158 - TO                     19 FRONT                                      178
+                                                                              183
+   CUSTUMER MOUNTING HOLE
+                                                                                        383
+                                          381
+
+                                                    Z
+100 kWe @ 1800 rpm - right side view                                                                                  ML51618-DX_GA / 00
+
+                                              X2
+                                                X
+
+                                                                                           990 SOOT SENSOR CONNECTOR
+
+                               217       443.6 ALTERNATOR
+
+   70 AMBIENT                            76.3
+   TEMP. SENSOR                             O.D
+
+   266
+
+752.4                                                                                                                 17.5
+     680                                                                                                                 49.2
+          565
+              TO BOTH LIFTING EYES                                                                                                      801.8 SOOT SENSOR CONNECTOR
+                  422
+                           81.5
+                                 88.9
+
+Y  215.2 AMBIENT                                                                                                                                          Y
+      TEMP. SENSOR
+                                                                                                                      4-M12X1.75
+             266.4                                                                                                    BOTH SIDES
+                   76.2                                                                                               EARTH TERMINAL
+                                                                                                                      M10 X 1.5
+BATTERY TERMINAL                            62
+             M10 X 1.5                          55.6
+                                              47.6
+                                  156.4
+                       167.1 STARTER              225.2
+                       BATTERY TERMINAL                321.5
+
+                                                  BOTH SIDES
+                                                            431.8
+                                                              479.5
+                                                                  552.6
+
+                                                       698 TO 19 FRONT CUSTUMER
+                                                        MOUNTING HOLES-BOTH SIDES
+
+                                         X2
+                                           X
+100 kWe @ 1800 rpm - rear view                                                                                                                      ML51618-DX_GA / 00
+
+                                                                              Z
+
+                                                              267.6 RETURN       232.6 FUEL
+                                                              TO TANK-HOT        PUMP SENSOR
+
+                                                                     235.3
+                                                                    FUEL IN
+
+                                                                      189 ECM
+
+                                                      17210.8 MAX. OIL FILTER                                                                       451
+                                                    REMOVAL255                                                                                                      12-M10 X 1.5 X 20
+                                                                                                                                                                     DRILL PATTERN
+Y                                                                                                                    82                                              FLANGE PATTERN
+                                                                                                                              115                                   TO No.3 S.A.E.
+                                                                                                                                    145
+                                                                                                                                               251.5                                  Y
+
+                         6 - M12 X 1.75                       129                129
+                         MOUNTING HOLE
+                         ON FLYWHEEL HOUSING                  136                136
+
+                                                    205.5               160    160            144.5 TO CUSTUMER MOUNTING HOLES
+                                                    DIPSTICK           180                    CYL. BLOCK-BOTH SIDES
+                                                                                   180
+238.1 TO CUSTUMER MOUNTING HOLES                                     221.9                     243.3 STARTER
+FLYWHEEL HOUSING-BOTH SIDES                                   OIL SAMPLING     200             EARTH TERMINAL
+                                                                               OIL FILTER      269.4 STARTER
+                                                                                               BATTERY TERMINAL
+                                                                   248                          251.3 AMBIENT
+                                                              OIL FILLER                        TEMP.SENSOR
+
+                                                                            Z
+100 kWe @ 1800 rpm - plan view
+
+                                                                                                         ML51618-DX_GA / 00
+
+                                                                                     X2
+                                                                                   X
+
+          191.8 SOOT SENSOR                                                           276.5       184 TO REAR LIFTING EYE
+             CONNECTOR                                                             45.6
+
+   200.7                                                                                     1.5
+
+W                202.6 FRONT                                                                                               W
+                    LIFTING EYE
+   276.2  243.5                                                                                   342.5
+
+                 79                                                           411
+
+                                SLOT 35 X 40                       610.5
+                                FRONT LIFTING EYE    TO FRONT LIFTING EYE
+                                                   938.6
+
+                                                                                     X2
+                                                                                   X
+Cooling system                                                                                    Electrical system
+
+Cooling pack                                                                                                  Alternator           Unit           N0101
+                                                                                                  Alternator voltage               Volts            12
+Overall weight (wet). ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 64 kg         Alternator output                Amps            100
+Overall face area . ... ... ... ... ... ... ... ... ... ... ... ... ... ...0.536475 m²
+Width ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...777.5 mm                    Starter             Unit       E0311
+Height .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...981.1 mm     Starter motor voltage              Volts         12
+                                                                                                  Starter motor power                 kW           3.0
+Radiator                                                                                          Number of teeth on flywheel      (D0004)        126
+                                                                                                  Number of teeth on starter
+Face area ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...0.302841 m²          pinion                             rpm           10
+Number of rows ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .4
+Matrix density and material.. ... ... ... ... ... ..10 fins/inch, Aluminium                       Minimum cranking speed            Amps    100 with glow
+Width of matrix. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...438.9 mm                                            Amps      plugs, 130
+Height of matrix ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...690.0 mm          Starter solenoid - Max. pull-in           without glow
+Pressure cap setting ... ... ... ... ... ... ... ... ... ... ... ... ... ...100.0 kPa             current @ -20°C                                plugs
+                                                                                                  Starter solenoid - Max. hold-in
+Charge cooler                                                                                     current @ -20°C                                  68
+
+Face area ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .0.17802 m²                                                          20
+Number of rows and materials. ... ... ... ... . 2 high temp, Aluminium
+Matrix density and material.. ... ... ... ... ... ..10 fins/inch, Aluminium                       Engine stop method .. ... ... ... ... ... ... ... ... ... ... ... ... ... ..Electronic
+Width of matrix. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..258 mm
+Height of matrix ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..690 mm         Cold start recommendations
+
+Fan                                                                                               Minimum battery cold cranking amps
+
+Type pusher. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... M0005        Cold start recommendation        Minimum battery Cold
+Diameter .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..660 mm                                           Cranking Amps
+Drive ratio ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...1.2:1
+Number of blades ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .7                                        With glow plugs 12v
+Blade Material.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..Composite
+Airflow at rated speed (1800 rpm) ... ... ... ... ... ... ... ... .. 3.9 m³/sec                   -5                                        750
+Power absorbed @ 1800 rpm.. ... ... ... ... ... ... ... ... ... ... ... 7.5 kW
+                                                                                                  -10                                       750
+Coolant
+                                                                                                  -15                                       1650
+Total system capacity .. ... ... ... ... ... ... ... ... ... ... ... ... ... 18.3 litres
+Bare engine capacity ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 9.4 litres         -20                                       1650
+Maximum top tank temperature... ... ... ... ... ... ... ... ... ... ... .108°C
+Thermostat operation range ... ... ... ... ... ... ... ... ... ... ... 82 - 94°C                  -25                                       1500
+Temperature rise across engine (maximum)... ... ... ... ... ... ... .9°C
+Coolant pump drive . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...Gear
+Recommended coolant immersion heater rating (minimum)0.6 kW
+
+Recommended coolant
+
+BS6580 - 1992, and ELC coolants to 1E1966
+Maximum additional restriction (Duct allowance) to cooling airflow
+and resultant Min. airflow
+
+M0005 puller
+
+        Ambient clearance                                                                         Max. battery CCA.                         2410
+                         Duct allowance
+                                                                                                  Notes:
+                                           Cooling fan airflow                                    z Glow plugs needed below -10°C.
+                                                           Radiator core                          z For cable sizes see Applications and Installation manual.
+                                                               resistance
+
+Engine
+
+speed   °C      Pa   m³/sec  Pa
+
+rpm
+
+1800    55      120  3.7     354
+
+1800    48      200  3.4     315
+Exhaust system aftertreatment SF451                                                                   Lubrication system (G1100)
+
+Aftertreatment system type.. ... ... ... ... ... ... ... ... ... DOC and DPF                          Maximum system capacity ... ... ... ... ... ... ... ... ... ... ... ...9.1 Litres
+Type of regeneration ... ... ... ... ... ... ... ... ... ... ... . low temperature                    Maximum capacity in sump... ... ... ... ... ... ... ... ... ... ... ...8.0 Litres
+Aftertreatment length ... ... ... ... ... ... ... ... ... 673.1 mm (26.5 Inch)                        Minimum capacity in sump ... ... ... ... ... ... ... ... ... ... ... ...6.8 Litres
+Aftertreatment height ... ... ... ... ... Refer to GA as engine mounted                               Maximum oil temperature continuos operation . ... ... ... ... ... 125°C
+Aftertreatment weight .. ... ... ... ... ... ... ... ... ... ... ... ... ... .. 37.0 Kg               Maximum oil temperature intermittent operation... ... ... ... ... 135°C
+Outlet orientation when viewed from rear of engine ... ... ... ... ... ...
+. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 0 ° (Horizontal RHS)         Lubricating oil pressure
+Aftertreatment skin temperature .. ... ... ... ... ... ... ... ... ... ..250.0°C
+Max Temp for electronic components on aftertreatment . ..120.0°C                                      At rated speed... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 360 - 440 kPa
+Max Temp for external electronic components for                                                       Minimum ... ... ... ... ... ... ... ... ... ... ... ... ... 250.0 kPa @ 1000 rpm
+Aftertreatment (soot sensor box) . ... ... ... ... ... ... ... ... ... ... 85.0°C                     Oil relief valves opens at... ... ... ... ... ... ... ... ... ... ... 545 - 595 kPa
+Typical maximum temperature exhaust out. ... ... ... ... ... ... ... ... ...                          Sump drain plug tapping size
+. . Same as - exhaust gas temperature (Ex. manifold / turbo outlet)                                   or hose connection size ... ... ... ... ... ... ... ... ..3/4 UNF STOR port
+Maximum system back pressure limit.. NA for engine mounted AT                                         Oil pump drive method... ... ... . Gerotor (gear driven off crankshaft)
+Aftertreatment exhaust outlet connection ... ... ... ... ... ... .76.2 mm                             Oil pump speed ... ... ... ... ... ... ... ... ... ... ... ... .. 2 x engine speed
+Aftertreatment exhaust outlet connection load limit. ... ... . 60.0 Nm                                Lubricating oil flow at rated speed ... ... ... ... ... ... ... . 50 litres/min.
+Attenuation of the DPF ... ... ... ... ... ... ... ... ... ... ... ... ... NA dB(A)                   Oil consumption at full load rated speed .. ... ... ... . 0.065 % of fuel
+Ash service .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..8000.0 hours
+Maximum back pressure for customer installed pipe work.. 10 kPa                                       Recommended SAE viscosity
+
+Induction system                                                                                      A multigrade oil conforming to API-CJ4, ACEA-E9, ECF3 must be
+                                                                                                      used.
+Maximum air intake restriction
+Clean filter ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...5.0 kPa                                                  Viscostiy grade
+Dirty filter . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...8.0 kPa                                          15W-40
+Induction indicator setting ... ... ... ... ... ... ... ... ... ... ... ... ...5.0 kPa                                                     10W-40
+Air filter type. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...                                       10W-30
+. ... ..Medium Duty: Specification – minimum dust-holding capacity
+(tested to S.A.E J726b or ISO 5011): 10 gram SAE coarse test                                                                                 5W-40
+dust/cu. ft./min of airflow                                                                                                                  5W-30
+                                                                                                                                             0W-40
+Fuel injection system                                                                                                                        0W-30
+                                                                                                                                             0W-20
+Fuel pump type / model ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... HP3                  -50 -40 -30 -20 -10 0 10 20 30 40 50 60
+Injection system... ... ... ... ... ... ... ... ... ... ... ... ... ... .. Common rail                                                  Ambient temperature °C
+Injector type . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .Solenoid
+Injection pressure ... ... ... ... ... ... ... ... ... ..Electronically governed                      Normal operating angles
+
+Fuel Priming                                                                                          Front and rear ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 25°
+                                                                                                      Side... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 25°
+Priming pump type... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... Electric
+Maximum priming time ... ... ... ... ... ... ... ... ... ... ... ... 90 seconds
+
+Fuel feed
+
+Maximum fuel supply restriction at primary filter . ... ... .50 kPa abs
+Maximum fuel return restriction at low idle .. ... ... ... ... ... ... 20 kPa
+Maximum fuel return flow ... ... ... ... ... ... ... ... ... ... ... ... 1.74 l/min
+Maximum fuel flow through inlet connection ... ... ... ... ... . 2.6 l/min
+Maximum lift pump delivery pressure .. ... ... ... ... ... ... ... ..450 kPa
+Maximum suction head at fuel pump inlet. .. ... ... ... ...150 kPa abs
+Maximum static pressure head ... ... ... ... ... ... ... ... ... ... ... 20 kPa
+Maximum fuel temperature at lift pump inlet.... ... ... ... ... ... ...80°C
+Maximum fuel filter service interval . ... ... ... ... ... ... ... ... ...500 hrs
+
+Fuel specification
+
+ULSD (Ultra Low Sulphur Diesel) 15ppm Sulphur
+
+Fuel consumption (SFC)
+
+       Load         g/kW.hr                    litres/hr
+       25%             265                        9.6
+       50%             227                       16.2
+       75%             216                       23.5
+ 100% (Prime)        211.6                       30.5
+110% (Standby)         211                       33.3
+1200 Series                                                                                100 kWe @ 1800 rpm
+
+PTO capabilities
+
+Q1030
+
+                    Flange type                                            SAE A
+                                                                           210 Nm
+Torque capability intermittent                                             142 Nm
+
+Torque capability continuous                                                0 Nm
+
+Maximum bending moment at flange
+
+Note: Refer to “Applications and Installation Manual” for “PTO
+approval requirements”.
+
+Mountings
+
+Maximum static bending                        Calculate based on
+moment at rear face of          Nm dynamic limit and intended
+block
+                                               installation g load
+
+Maximum permissible load
+
+applied to                      kN                                    1.6
+
+rear of crankshaft
+
+(vertically down)
+
+Maximum permissible
+
+bending moment
+
+(in vertical direction)         Nm                                    54
+
+at crankshaft rear
+
+mounting face
+
+Maximum permissible             N See OHL polar diagrams
+front and rear crankshaft                            in ESM
+overhung load capability
+
+Maximum bending                     Dynamic vertical bending
+
+moment Nm                           moment. Nm ± 3000Nm
+at rear of flywheel housing         dynamic lateral bending
+
+(Nm) - SAE3                         moment. Nm ±1700Nm
+
+Note: Refer to “Applications and Installation Manual” for “Bending
+Moment approval requirements”.
+
+                                                                           Distributed by                      Publication No. TPD1783E1, 10 November 2011. © Perkins Engines Company Limited.
+
+Perkins Engines Company Limited
+Peterborough PE1 5NA United Kingdom
+Telephone +44 (0) 1733 583000
+Fax +44 (0) 1733 582240
+www.perkins.com
+
+All information in the document is substantially correct at the time
+of printing but may be subsequently altered by the company.
+

@@ -1,0 +1,1150 @@
+Data sheet  Document no.: 4921240597B
+
+Advanced Genset Controller
+
+AGC 150
+
+DEIF A/S · Frisenborgvej 33 · DK-7800 Skive · Tel.: +45 9614 9614 · Fax: +45 9614 9615 · info@deif.com · www.deif.com
+1. Product description
+
+    1.1 Controller description............................................................................................................................................................................................................. 3
+        1.1.1 General description........................................................................................................................................................................................................... 3
+        1.1.2 Applications.......................................................................................................................................................................................................................... 3
+        1.1.3 Controller types...................................................................................................................................................................................................................3
+        1.1.4 Software................................................................................................................................................................................................................................. 4
+
+    1.2 Functions and features...........................................................................................................................................................................................................4
+        1.2.1 Front overview.....................................................................................................................................................................................................................4
+        1.2.2 Genset controller functions............................................................................................................................................................................................ 5
+        1.2.3 Supported controllers and engines.............................................................................................................................................................................8
+        1.2.4 Mains controller functions...............................................................................................................................................................................................9
+        1.2.5 BTB controller functions................................................................................................................................................................................................10
+        1.2.6 Emulation............................................................................................................................................................................................................................ 10
+        1.2.7 Easy configuration with the Utility Software..........................................................................................................................................................11
+
+    1.3 Protections..................................................................................................................................................................................................................................11
+        1.3.1 Protections overview...................................................................................................................................................................................................... 11
+
+    1.4 Single-line application diagrams.................................................................................................................................................................................... 13
+        1.4.1 Single genset applications........................................................................................................................................................................................... 13
+        1.4.2 Multiple gensets application........................................................................................................................................................................................14
+
+2. Power management
+
+    2.1 Power management applications................................................................................................................................................................................... 15
+        2.1.1 Introduction.........................................................................................................................................................................................................................15
+        2.1.2 Plant modes....................................................................................................................................................................................................................... 15
+        2.1.3 Functions.............................................................................................................................................................................................................................16
+
+3. Technical specifications
+
+    3.1 Technical specifications...................................................................................................................................................................................................... 17
+        3.1.1 Electrical specifications.................................................................................................................................................................................................17
+        3.1.2 Environmental specifications...................................................................................................................................................................................... 19
+        3.1.3 Communication.................................................................................................................................................................................................................20
+        3.1.4 Approvals............................................................................................................................................................................................................................ 21
+        3.1.5 Terminal overview............................................................................................................................................................................................................21
+        3.1.6 Dimensions and weight.................................................................................................................................................................................................22
+
+4. Legal information
+
+    4.1 Legal information.................................................................................................................................................................................................................... 23
+        4.1.1 Disclaimer........................................................................................................................................................................................................................... 23
+        4.1.2 Copyright.............................................................................................................................................................................................................................23
+
+DATA SHEET 4921240597B UK  Page 2 of 23
+1. Product description
+
+1.1 Controller description
+
+1.1.1 General description
+
+AGC 150 is a controller containing all necessary functions for protection and control of a genset, a mains breaker, and a bus tie
+breaker. It can be used as a single controller for one genset, or a number of controllers can be connected in a complete power
+management system for synchronising projects, island applications or running parallel to mains.
+
+AGC 150 is an economical solution for genset builders, who need a flexible generator protection and controller for small to large
+genset applications.
+
+AGC 150 contains all necessary 3-phase measuring circuits, and all values and alarms are presented on the sunlight readable LCD
+display screen.
+
+1.1.2 Applications
+
+AGC 150 is a compact all-in-one unit designed for the following applications:
+
+Standard plant modes       Applications
+Island mode                Power plant with synchronising generators or a stand-alone generator. It can also be
+Automatic Mains Failure    used in critical power plants.
+Fixed power                Critical power/emergency standby plants, black start generator.
+Peak shaving               Power plant with fixed kW set point (including building load).
+Load take-over             Power plant where generator supplies peak load demand paralleled to the mains.
+Mains power export         Plant mode where the load is moved from mains to generator, e.g. peak demand
+                           periods or periods with risk of power outages.
+                           Power plant with fixed kW set point (excluding building load).
+
+The plant modes are configurable. The plant mode can be changed at any time, both in single and in power management
+applications. All modes can be combined with Automatic Mains Failure mode (AMF).
+
+The genset is easily controlled from the display unit, or a HMI/SCADA system can be implemented using one of the communication
+options.
+
+1.1.3 Controller types
+
+The AGC 150 controller comes in these types:
+• Genset controller
+• Mains controller
+• BTB controller
+
+DATA SHEET 4921240597B UK  Page 3 of 23
+1.1.4 Software
+
+To fit the need of the applications you can choose between four software packages:
+
+Software package                                           Application type
+Stand-alone                                                Non sync. application
+Core
+Extended                                                   Sync. application
+Premium
+
+The functions included in the software packages depend on the controller type.
+
+            More information
+            See Functions and features for more information about the software packages.
+
+1.2 Functions and features                          3      3
+
+1.2.1 Front overview
+
+                                                 2
+
+                                                                                          4
+
+1                                                                                         3
+
+                                                                                          3
+
+                                                                                          5
+
+18 6
+17 7
+
+16                                                                                        8
+
+                                                                                          9
+
+    15 14 11 12 13 12 11                               10
+
+No. Name                   Function
+ 1 Power ON
+                           Green: The controller power is ON.
+ 2 Display screen          OFF: The controller power is OFF.
+ 3 Navigation
+ 4 OK                      Resolution: 240 x 128 px.
+                           Viewing area: 88.50 x 51.40 mm.
+                           Six lines, each with 25 characters.
+
+                           Move the selector up, down, left and right on the screen.
+
+                           Enter the Menu system.
+                           Confirm the selection on the screen.
+
+DATA SHEET 4921240597B UK                                                                    Page 4 of 23
+No. Name                       Function
+ 5 Back
+ 6 AUTO mode                   Go to the previous page.
+ 7 Silence horn
+ 8 Shortcut menu               The controller automatically starts and stops gensets according to the system settings. No
+ 9 SEMI-AUTO mode              operator actions are needed.
+
+10 Mains symbol                Turns off an alarm horn (if configured) and enters the Alarm menu.
+11 Close breaker
+12 Open breaker                Gives access to: Jump menu, mode selection, test and Lamp test.
+13 Breaker symbols
+                               The controller cannot automatically start, stop, connect or disconnect the genset.
+14 Generator                   The operator can start, stop, connect or disconnect the genset.
+                               The controller automatically synchronises before closing a breaker, and automatically de-loads
+15 Engine                      before opening a breaker.
+16 Stop
+17 Start                       Green: The mains voltage and frequency are OK, and the controller can synchronise and close
+18 Load symbol                 the breaker.
+                               Red: Mains failure.
+
+                               Press to close the breaker.
+
+                               Press to open the breaker.
+
+                               Green: Breaker is ON.
+                               Green flashing: Synchronising or de-loading.
+                               Red: Breaker failure.
+
+                               Green: The generator voltage and frequency are OK, and the controller can synchronise and
+                               close the breaker.
+                               Green flashing: The generator voltage and frequency are OK, but the V&Hz OK timer is still
+                               running. The controller cannot close the breaker.
+                               Red: The generator voltage is too low to measure.
+
+                               Green: There is running feedback.
+                               Green flashing: The engine is getting ready.
+                               Red: The engine is not running, or there is no running feedback.
+
+                               Stops the genset if SEMI-AUTO or Manual is selected.
+
+                               Starts the genset if SEMI-AUTO or Manual is selected.
+
+                               OFF: Power management application.
+                               Green: The supply voltage and frequency are OK.
+                               Red: Supply voltage/frequency failure.
+
+1.2.2 Genset controller functions
+
+Synchronising features                          Software packages
+
+Non synchronising                  Stand-alone  Core  Extended     Premium
+Synchronising (dynamic)                   x
+Synchronising (static)                                                  x
+CBE (run up sync)                               x     x                 x
+Short time parallel                                                     x
+                                                      x                 x
+
+                                                      x
+
+                                                x     x
+
+Engine features                                 Software packages
+
+Start and stop sequences           Stand-alone  Core  Extended     Premium
+Built-in analogue GOV control             x                             x
+Engine communication                            x     x                 x
+                                          x                             x
+                                                x     x
+
+                                                x     x
+
+DATA SHEET 4921240597B UK                                          Page 5 of 23
+Engine features                                                     Software packages
+
+Speed sensing via CAN, MPU or frequency                Stand-alone  Core  Extended     Premium
+Tier 4 final support                                          x                             x
+Derate engine                                                 x     x     x                 x
+Temperature-dependent cooling down                                                          x
+Time-based cooling down                                       x     x     x                 x
+Fuel usage monitoring                                         x                             x
+Ventilation fan control                                       x           x                 x
+Fuel pump logics                                                                            x
+Maintenance alarms                                            x     x     x                 x
+Power ramp up and down control                                x                             x
+Configurable crank and run coil                               x     x     x                 x
+                                                                                            x
+Generator features                                     Stand-alone  x     x
+                                                                                       Premium
+Built-in analogue AVR control                                 x           x                 x
+Digital AVR control: Remote configuration, DVC - DEIF         x                             x
+Remote I/Os (CIO module support)                                          x                 x
+Selectable AC configuration:                                  x
+• 3-phase/3-wire                                              x     x     x                 x
+• 3-phase/4-wire                                              x                             x
+• 2-phase/3wire (L1/L2/N or L1/L3/N)                          x     x     x                 x
+• 1-phase/2-wire L1                                                                         x
+Step-up transformer (with phase angle compensation)    Stand-alone  x     x                 x
+                                                              x
+Protection packages                                                 Software packages  Premium
+                                                                                            x
+Engine protection                                                   Core  Extended          x
+Vector jump                                                                                 x
+df/dt (ROCOF)                                                       x     x                 x
+Under-voltage and reactive power, U and Q                                                   x
+Average busbar over-voltage                                         x     x                 x
+AC directional over-current protection                                                      x
+Negative sequence current (ANSI 46)                                 x     x                 x
+Negative sequence voltage (ANSI 47)                                                         x
+Zero sequence current (ANSI 51 I0)                                  x     x                 x
+Zero sequence voltage (ANSI 59 U0)                                                          x
+Power-dependent reactive power (ANSI 40)                            x     x                 x
+Inverse time over-current (ANSI 51)                                                         x
+Grid support (stabilising grid)                                     x     x
+
+                                                                    x     x
+
+                                                                          x
+
+                                                                    Software packages
+
+                                                                    Core  Extended
+
+                                                                    x     x
+
+                                                                          x
+
+                                                                          x
+
+                                                                          x
+
+                                                                          x
+
+                                                                          x
+
+                                                                          x
+
+                                                                          x
+
+                                                                          x
+
+                                                                          x
+
+                                                                          x
+
+                                                                          x
+
+DATA SHEET 4921240597B UK                                                              Page 6 of 23
+Operation modes                                                             Software packages
+
+Island mode                                                    Stand-alone  Core  Extended     Premium
+AMF mode                                                              x                             x
+Load take-over                                                        x     x     x                 x
+Fixed power                                                           x                             x
+Mains power                                                                 x     x                 x
+Peak shaving                                                          x                             x
+Ventilation                                                           x     x     x                 x
+Dry alternator                                                                                      x
+                                                                            x     x                 x
+
+                                                                            x     x            Premium
+                                                                                                    x
+                                                                            x     x                 x
+                                                                                                    x
+                                                                            x     x
+                                                                                               Premium
+                                                                            x     x                 x
+
+Load sharing                                                                Software packages      32
+                                                                                                   32
+Equal load sharing via power management                        Stand-alone  Core  Extended          8
+Analogue load sharing (with IOM 230)                                                                x
+Digital load sharing (CANshare)                                             x     x                 x
+                                                                                                    x
+                                                                            x     x                 x
+                                                                                                    x
+                                                                            x     x
+                                                                                                    x
+Power management features                                                   Software packages       x
+                                                                                                    x
+Multi-master system                                            Stand-alone  Core  Extended
+                                                                                                    x
+Power management operation:                                                 x     x
+• Number of genset controllers                                                                 Premium
+• Number of mains controllers                                               16    32                4
+• Number of BTB controllers                                                                         x
+                                                                            8     32                x
+Hybrid ready (compatible with ASC-4)                                                                x
+                                                                            8     8                 x
+Load-dependent Start/Stop                                                                           x
+                                                                                  x
+EasyConnect
+                                                                            x     x
+Asymmetrical load sharing
+                                                                            x     x
+Secure mode
+                                                                                  x
+Priority selection:
+• Manual                                                                          x
+• Running hours
+• Fuel optimisation                                                         x     x
+
+Safety stop of genset                                                       x     x
+
+                                                                            x     x
+
+General features                                                            Software packages
+
+Nominal settings                                               Stand-alone  Core  Extended
+User permission level                                                 4
+Password protected setup                                              x     4     4
+Language support (incl. Chinese, Russian and other languages)         x
+20 configurable graphical screens                                     x     x     x
+Six lines graphical display                                           x
+                                                                      x     x     x
+
+                                                                            x     x
+
+                                                                            x     x
+
+                                                                            x     x
+
+DATA SHEET 4921240597B UK                                                                      Page 7 of 23
+General features                                                                  Software packages
+
+Trending on USW                                                 Stand-alone       Core           Extended  Premium
+Event logs with password, up to 500 entries                            x                                        x
+Parameters editable from display unit                                  x          x              x              x
+Ground relay                                                           x                                        x
+4th current measurement (Mains, Tie, Neutral, Ground)                  x          x              x              x
+Emulation for testing and front load commissioning                     x                                        x
+Quick setup                                                            x          x              x              x
+Built-in test sequences (Simple test, Load test, Full test and         x                                        x
+Battery test)                                                                                    x
+PLC logic (M-logic)                                                    x                                        x
+Modbus RS485                                                                      x              x
+Modbus TCP/IP                                                      20 lines                                80 lines
+Configurable Modbus area                                               x          x              x              x
+General purpose PID regulators                                         x                                        x
+Simple load shedding and adding                                        x          x              x              x
+Changeable controller type                                                                                      x
+                                                                                  x              x              x
+                                                                                                                x
+                                                                                  20 lines       40 lines
+                                                                                      x              x
+                                                                                      x              x
+                                                                                      x              x
+
+                                                                                                 x
+                                                                                                 x
+
+1.2.3 Supported controllers and engines
+
+AGC 150 can communicate with the following controllers and engines:
+
+Manufacturer               Controllers                               Engines                                   Write
+Generic J1939                                                                                              commands
+Caterpillar                Any controller that uses J1939            Any engine that uses J1939
+                                                                                                                Yes
+Cummins                    ADEM III and A4                           C4.4, C6.6, C9, C15, C18, C32, 3500,
+Detroit Diesel                                                       3600                                       Yes
+Deutz
+Isuzu                      CM 500/558/570/850/2150/2250              QSL, QSB5, QSX15 and 7, QSM11, QSK         Yes
+Iveco                                                                19/23/50/60
+John Deere                                                                                                      Yes
+Kohler                     DDEC III and IV                           Series 50, 60 and 2000                     Yes
+Moteurs Baudouin                                                                                                Yes
+MTU                        EMR3, EMR 2 (EMR)                         912, 913, 914 and L2011
+MTU                                                                                                             Yes
+MTU                        ECM                                       4JJ1X, 4JJ1T, 6WG1X FT-4
+MTU                                                                                                             Yes
+MTU                        EDC7 (Bosch MS6.2), NEF, CURSOR and                                                  Yes
+                           VECTOR 8                                                                             Yes
+                                                                                                                Yes
+                           JDEC                                      PowerTech M, E and Plus
+                                                                                                                Yes
+                           ECU2-HD                                   KD62V12
+                                                                                                                Yes
+                           ECU WISE15                                                                           No
+                                                                                                                No
+                           ADEC, ECU7, with SAM module               Series 2000 and 4000 (ECU7), MTU PX
+
+                           ADEC, (ECU7) without SAM module           Series 2000 and 4000
+                           (software module 501)
+
+                           J1939 Smart Connect, (ECU8) ECU9          Series 1600
+
+                           MDEC, module M.201 or M.304               Series 2000 and 4000
+
+                           MDEC, module M.302 or M.303               Series 2000 and 4000
+
+DATA SHEET 4921240597B UK                                                                                  Page 8 of 23
+Manufacturer               Controllers                     Engines                                       Write
+                                                           Series 850, 1100, 1200, 1300, 2300, 2500  commands
+Perkins                    ADEM III and A4                 and 2800
+PSI/Power Solutions                                        PSI/Power Solutions                            Yes
+Scania                     EMS
+Scania                     EMS S6 (KWP2000)                Dx9x, Dx12x, Dx16x                             Yes
+Volvo Penta                EDC4                                                                           No
+Volvo Penta                EMS                             D6, D7, D9, D12, D16 (GE and AUX               Yes
+Volvo Penta                EMS 2 (SW version 2.4), EDCIII  variants only)                                 No
+                                                                                                          No
+
+                                                                                                          Yes
+
+1.2.4 Mains controller functions
+
+Mains controller functions
+Synchronising
+Short time parallel between MB and TB
+kWh meter, day/week/month/total
+kvarh meter, day/week/month/total
+Breaker operation counter
+Password protected setup
+Nominal settings
+Customised display views
+Mains current (3 × true RMS)
+CT selectable -/1 or -/5
+100 to 690 V AC selectable
+Mains/busbar voltage (3-phase/4-wire)
+Mains power, Tie power, neutral current (1 × true RMS) or ground current with 3rd harmonic filter
+Selectable AC configuration:
+• 3-phase/3-wire
+• 3-phase/4-wire
+• 2-phase/3wire (L1/L2/N or L1/L3/N)
+• 1-phase/2-wire L1
+Phase angle compensation generator/busbar/mains synchronising over a transformer
+Multi-master system
+ATS control
+Load management
+Quick setup for rental groups
+Plant PF control
+Mains feeder control, feeders paralleled
+Main feeders control, main-tie-main for critical power
+
+DATA SHEET 4921240597B UK                                                                            Page 9 of 23
+1.2.5 BTB controller functions
+
+ BTB controller functions
+ Synchronising
+ kWh meter, day/week/month/total
+ kvarh meter, day/week/month/total
+ Breaker operation counter
+ Password protected setup
+ Nominal settings for rental gensets
+ Customised display views
+ CT selectable -/1 or -/5
+ 100 to 690 V AC selectable
+ Neutral current (1 × true RMS) or ground current with 3rd harmonic filter
+ Selectable AC configuration:
+ • 3-phase/3-wire
+ • 3-phase/4-wire
+ • 2-phase/3wire (L1/L2/N or L1/L3/N)
+ • 1-phase/2-wire L1
+ Phase angle compensation generator/busbar/mains synchronising over a transformer
+ Multi-master system
+ Section power control
+
+1.2.6 Emulation
+
+AGC 150 includes an emulation tool to verify and test the functionality of the application, for example plant modes and logics,
+breaker handling, mains and generator operation.
+
+Application emulation is useful for training, customising plant requirements and for testing basic functionality that needs to be set up
+or verified.
+
+In a power management system it is possible to control the entire plant, when connected to just one of the controllers.
+
+DATA SHEET 4921240597B UK  Page 10 of 23
+1.2.7 Easy configuration with the Utility Software
+
+Setup of an application is easily made with a PC and
+the Utility Software.
+The basic plant control is set up with a few basic plant
+conditions, including mains feeder handling and
+operation of the generators.
+
+1.3 Protections                             No. of  ANSI  Operate  Genset  Mains  BTB
+                                                             time
+1.3.1 Protections overview                    x2    32R               x       x    x
+                                              x2     50P  <200 ms     x       x    x
+ Protections                                  x4    50TD  <40 ms      x       x    x
+                                              x1     51V  <200 ms     x       x    x
+ Reverse power                                x2      59              x       x    x
+ Fast over-current                            x3     27P  <200 ms     x       x    x
+ Over-current                                 x3    81O   <200 ms     x       x    x
+ Voltage dependent over-current               x3    81U   <300 ms     x       x    x
+ Over-voltage                                 x1      47  <300 ms     x       x    x
+ Under-voltage                                x1      46  <200 ms     x       x    x
+ Over-frequency                               x1    32RV  <200 ms     x
+ Under-frequency                              x1    32FV  <200 ms     x       x    x
+ Unbalanced voltage                           x5     32F  <200 ms     x       x    x
+ Unbalanced current                           x1    51G   <200 ms     x       x    x
+ Under-excitation or reactive power import    x1    51N   <100 ms     x       x    x
+ Over-excitation or reactive power export     x3     59P  <100 ms     x       x    x
+ Overload                                     x4     27P  <50 ms      x       x    x
+ Earth current                                x3    81O   <50 ms      x
+ Neutral current                                          <50 ms
+ Busbar/mains over-voltage
+ Busbar/mains under-voltage                                                       Page 11 of 23
+ Busbar/mains over-frequency
+
+DATA SHEET 4921240597B UK
+Protections                                No. of  ANSI  Operate  Genset  Mains  BTB
+                                                            time             x    x
+Busbar/mains under-frequency                 X3     81U              x
+Emergency stop                               x1       1  <50 ms      x       x    x
+Overspeed                                    x2      12  <200 ms     x       x    x
+Low auxiliary supply                         x1          <400 ms     x       x    x
+High auxiliary supply                        x1    27DC              x       x    x
+Generator breaker external trip              x1    59DC              x       x    x
+Tie/mains breaker external trip              x1                              x    x
+Synchronisation failure alarms                        5           x          x    x
+Breaker open failure                         x1       5                      x    x
+Breaker close failure                        x1      25           x
+Breaker position failure                     x1    52BF                      x    x
+Close before excitation failure              x1    52BF           x          x    x
+Phase sequence error                         x1    52BF                      x
+De-load error                                x1      48           x          x    x
+Crank failure                                x1      47                      x
+Running feedback error                       x1      34           x          x
+MPU wire break                               x1      48                      x
+Start failure                                x1      34           x          x
+Hz/V failure                                 x1     NA                       x
+Stop failure                                 x2      48           x          x
+Stop coil, wire break alarm                  x1      53                      x
+Engine heater                                x1      48           x
+Max. ventilation/radiator fan                x1       5
+Not in Auto                                  x1      26           x
+Fuel fill check                              x2     NA
+Vector jump                                  x1      34           x
+df/dt (ROCOF)                                x2     NA
+Under-voltage and reactive power, U and Q    x1      78           x
+Positive sequence (mains) voltage low        x1     81R
+Directional over-current                     x1                   x
+Negative sequence voltage high               x1      27
+Negative sequence current high               x1      67           x
+Zero sequence voltage high                   x1      47
+Zero sequence current high                           46           x
+Power-dependent reactive power                     59U0
+IEC/IEEE inverse time over-current                  50G           x
+                                                     40
+                                                     51           x
+
+                                                                  x
+
+                                                                  x
+
+                                                         <40 ms   x
+
+                                                         <130 ms  x
+
+                                                         <250 ms  x
+
+                                                         <60 ms   x
+
+                                                         <100 ms  x
+
+                                                         <400 ms  x
+
+                                                         <400 ms  x
+
+                                                         <400 ms  x
+
+                                                         <400 ms  x
+
+                                                         -        x
+
+                                                         -        x
+
+DATA SHEET 4921240597B UK                                                        Page 12 of 23
+1.4 Single-line application diagrams
+
+1.4.1 Single genset applications
+
+Island mode                                          Island mode operation is typically used in power plants that
+                             G                       operate in isolation from the national or local electricity
+                                                     distribution network.
+                                                     There are two key types of island mode operation:
+
+                                                     • Stand-alone generators not connected to the electricity grid
+
+                                                     • Generators connected to the electricity grid in parallel mode,
+                                                         meaning they can generate power independently on demand
+
+                                                     • Breaker control can be disabled with the Stand-alone
+                                                         software package
+
+Automatic mains failure (AMF) and fixed power
+
+                                                     Automatic Mains Failure: In the event of a significant loss of
+                                                     mains power or a total blackout, the Automatic Mains Failure
+                                                     (AMF) controller changes supply to the emergency generator.
+                                                     This ensures power delivery during a mains failure and prevents
+                                                     potential damage to electrical equipment.
+                                                     Fixed power: When given a signal, the system automatically
+                                                     starts the genset and synchronises to the mains. After the
+                                                     generator breaker closure, the unit ramps up the load to the set
+                                                     point level. When the stop command is given, the genset is de-
+                                                     loaded and stopped after the cooling down period.
+
+G
+
+Peak shaving, load take-over and mains power export
+
+                                                     • Peak shaving: Power plant where generator supplies peak
+                                                         load demand parallel to mains.
+
+                                                     • Load take-over: Plant mode where the load is moved from
+                                                         mains to generator, e.g. peak demand periods or periods
+                                                         with risk of power outages.
+
+                                                     • Mains power export: Power plant with fixed kW set point
+                                                         (excluding increasing load).
+
+G
+
+DATA SHEET 4921240597B UK                            Page 13 of 23
+1.4.2 Multiple gensets application
+
+Analogue load sharing (with optional IOM 230 external box)
+
+   Analogue load sharing                          Analogue load sharing     Analogue load sharing
+
+G                                   G                                    G                         G
+
+Analogue load sharing with 3rd party controllers
+
+   Analogue load sharing                          Analogue load sharing     Analogue load sharing
+
+                                                                            3rd party
+                                                                            product
+
+G                                   G                                    G                         G
+
+Digital load sharing (CANshare)
+
+DATA SHEET 4921240597B UK                                                                          Page 14 of 23
+ 2. Power management
+
+2.1 Power management applications
+
+2.1.1 Introduction
+
+The purpose of the power management system is to supply the required power to the load in an efficient, safe and reliable way.
+
+The power management system is used to
+• Optimise the fuel consumption
+• Balance the loads in the system
+• Implement plant logic
+• Ensure safety
+
+The controller can be used in simple or advanced power plant projects or a wide range of applications. The applications can include
+projects with synchronising gensets, critical power, emergency standby, or power production.
+
+The complete power management system is monitored from a graphical supervision page. The supervision page can for example
+show running status, hours in operation, breaker status, condition of mains and busbars, and fuel consumption.
+
+Multi-master system
+The power management system is designed as a multi-master system for increased reliability. In a multi-master system all vital data
+is transmitted between the controllers, giving all units knowledge of the power management status (calculations and position) in the
+application. This means that the application is not dependent on a single master controller and makes the controller suitable for all
+types of applications, for example emergency standby or critical power applications.
+
+2.1.2 Plant modes
+
+The plant modes supported by the power management options are:
+• Island mode
+• Automatic Mains Failure
+• Fixed power
+• Peak shaving
+• Load take-over
+• Mains power export
+
+The plant can be divided by one to eight bus tie breakers making it possible to run the plant with different plant modes, for example
+for test purposes or when dividing the load in primary and secondary loads.
+
+DATA SHEET 4921240597B UK  Page 15 of 23
+2.1.3 Functions                                           CANbus        CANbus
+
+Island operation with power management
+
+                                            CANbus
+
+G                                                   G             G                                                              G
+
+Power plant with synchronising generators. Can also be used in critical power plants with a start signal from an external (ATS)
+controller.
+
+Power management operations with mains and different sections divided by bus tie breakers
+
+      CANbus                                              CANbus        CANbus
+                     CANbus
+
+   G                                                   G             G                                                           G
+
+DATA SHEET 4921240597B UK                                                       Page 16 of 23
+3. Technical specifications
+
+3.1 Technical specifications
+
+3.1.1 Electrical specifications
+
+Power Supply                       Nominal voltage: 12 V DC or 24 V DC (operating range: 6.5 to 36 V DC)
+Power supply range                 Reverse polarity
+Voltage withstand                  0 V DC for 50 ms (coming from min. 6 V DC)
+Power supply drop-out immunity     Load dump protected according to ISO16750-2 test A
+Power supply load dump protection  5 W
+Power consumption                  Time and date backup
+RTC clock
+
+Supply Voltage monitoring          0 V to 36 V DC (max. continuous operating voltage of 36 V DC)
+Measuring range                    0.1 V
+Resolution                         ±0.35 V
+Accuracy
+
+Voltage Measurement                Nominal range: 100 to 690 V phase-to-phase (above 2000 m derate to max. 480 V)
+Voltage range
+                                   Un +35 % continuously, Un +45 % for 10 seconds
+Voltage withstand                  Measuring range of nominal: 10 to 135 %
+                                   Low range, nominal 100 to 260 V: 10 to 351 V AC phase-to-phase
+Voltage accuracy                   High range, nominal 261 to 690 V: 26 to 932 V AC phase-to-phase
+Frequency range
+Frequency accuracy                 ±1 % of nominal within 10 to 75 Hz
+Input impedance                    +1/-4 % of nominal within 3.5 to 10 Hz
+
+                                   3.5 to 75 Hz
+
+                                   ±0.01 Hz within 60 to 135 % of nominal voltage
+                                   ±0.05 Hz within 10 to 60 % of nominal voltage
+
+                                   4 MΩ/phase-to-ground, and 600 kΩ phase/neutral
+
+Current measurement                Nominal: -/1 A and -/5 A
+Current range                      Range: 2 to 300 %
+Number of CT input
+Max. measured current              4
+Current withstand
+                                   3 A (-/1 A)
+Current accuracy                   15 A (-/5 A)
+
+                                   7 A continuous
+                                   20 A for 10 seconds
+                                   40 A for 1 second
+
+                                   From 10 to 75 Hz:
+                                   • ±1 % of nominal from 2 to 100% current
+                                   • ±1 % of measured current from 100 to 300 % current
+                                   From 3.5 to 10 Hz:
+
+DATA SHEET 4921240597B UK                                                                                 Page 17 of 23
+ Current measurement                • +1/-4 % of nominal from 2 to 100 % current
+                                    • +1/-4 % of measured current from 100 to 300 % current
+ Burden
+ Power measurement                  Max. 0.5 VA
+ Accuracy power
+ Accuracy power factor              ±1 % of nominal within 35 to 75 Hz
+ D+                                 ±1 % of nominal within 35 to 75 Hz
+ Excitation current
+ Charging fail threshold            210 mA @ 12 V, 105 mA @ 24 V
+ Tacho input                        6 V
+ Voltage input range
+ W                                  +/- 1 Vpeak to 70 Vpeak
+ Frequency input range              8 to 36 V
+ Frequency measurement tolerance    10 to 10 kHz (max.)
+ Digital inputs                     1 % of reading
+ Number of inputs
+ Maximum input voltage              12 x digital inputs
+ Minimum input voltage              Negative switching
+ Current source (contact cleaning)  +36 V DC with respect to plant supply negative
+ DC outputs                         -24 V DC with respect to plant supply negative
+ Number of outputs                  Initial 10 mA, continuous 2 mA
+ Common
+ Analogue inputs                    2 x outputs, fuel and crank (15 A DC inrush and 3 A continuous, supply voltage 0 to 36
+ Number of inputs                   V DC)
+                                    10 x outputs (2 A DC inrush and 0.5 A continuous, supply voltage 4.5 to 36 V DC)
+ Electrical range
+                                    12/24 V DC
+ Accuracy
+                                    4 x analogue inputs
+DATA SHEET 4921240597B UK
+                                    Configurable as:
+                                    • Negative switching digital input
+                                    • 0 V to 10 V sensor
+                                    • 4 mA to 20 mA sensor
+                                    • 0 Ω to 2.5 kΩ sensor
+
+                                    Current:
+                                    • Accuracy: ±20 uA ±1.00 % rdg
+                                    Voltage:
+                                    • Range: 0 to 10 V DC
+                                    • Accuracy: ±20 mV ±1.00 % rdg
+
+                                                                                             Page 18 of 23
+Analogue inputs
+
+                                            RMI 2-wire LOW:
+                                            • Range: 0 to 800 Ω
+                                            • Accuracy: ±2 Ω ±1.00 % rdg
+                                            RMI 2-wire HIGH:
+                                            • Range: 0 to 2500 Ω
+                                            • Accuracy: ±5 Ω ±1.00 % rdg
+
+Voltage regulator output                    Isolated DC voltage output
+Output types                                -10 to +10 V DC
+Voltage range                               Better than 1 mV
+Resolution in voltage mode                  ±3 kV
+Max Common Mode Voltage                     500 Ω
+Minimum load in voltage mode                ±1 % of setting value
+Accuracy
+
+Speed governor output                       Isolated DC voltage output
+                                            Isolated PWM output
+Output types                                -10 to +10 V DC
+                                            Less than 1 mV
+Voltage range                               ±550 V
+Resolution in voltage mode                  500 Ω
+Max Common Mode Voltage                     1 to 2500 Hz ±25 Hz
+Minimum load in voltage mode                12 bits (4096 steps)
+PWM frequency range                         1 to 10.5 V
+PWM duty cycle resolution (0-100%)          ±1% of setting value
+PWM voltage range
+Voltage accuracy
+
+Display unit                                Graphical display screen (monochrome)
+Type                                        240 x 128 pixels
+Resolution                                  Five key menu navigation
+Navigation                                  Data log & trending facility
+Log book                                    Multi language display
+Language
+
+3.1.2 Environmental specifications
+
+Operation conditions                        -40 to +70 °C (-40 to +158 °F)
+Operating temperature (incl. display
+screen)                                     -40 to +85 °C (-40 to +185 °F)
+Storage temperature (incl. display screen)  Temperature coefficient: 0.2 % of full scale per 10 °C
+Accuracy and temperature                    0 to 4000 meter with derating
+Operating altitude
+
+DATA SHEET 4921240597B UK                                                                           Page 19 of 23
+ Operation conditions      Damp Heat Cyclic, 20/55 °C at 97 % relative humidity, 144 hours. To IEC 60255-1
+ Operating humidity        Damp Heat Steady State, 40 °C at 93 % relative humidity, 240 hours. To IEC 60255-1
+ Change of temperature
+ Protection degree         70 to -40 °C, 1 °C / minute, 5 cycles. To IEC 60255-1
+
+ Vibration                 IEC/EN 60529
+                           • IP65 (front of module when installed into the control panel with the supplied sealing
+ Shock
+ Bump                          gasket)
+ Galvanic separation       • IP20 on terminal side
+ Safety
+ Flammability              Response:
+ EMC                       • 10 to 58.1 Hz, 0.15 mmpp
+                           • 58.1 to 150 Hz, 1 g. To IEC 60255-21-1 (Class 2)
+3.1.3 Communication        Endurance:
+                           • 10 to 150 Hz, 2 g. To IEC 60255-21-1 (Class 2)
+ Communication             Seismic vibration:
+ CAN A                     • 3 to 8.15 Hz, 15 mmpp
+                           • 8.15 to 35 Hz, 2 g. To IEC 60255-21-3 (Class 2)
+ CAN B
+                           10 g, 11 ms, half sine. To IEC 60255-21-2 Response (Class 2)
+ RS485 Port 1              30 g, 11 ms, half sine. To IEC 60255-21-2 Withstand (Class 2)
+                           50 g, 11 ms, half sine. To IEC 60068-2-27, test Ea
+DATA SHEET 4921240597B UK  Tested with three impacts in each direction in three axes (total of 18 impacts per test)
+
+                           20 g, 16 ms, half sine IEC 60255-21-2 (Class 2)
+                           Tested with 1000 impacts in each direction on three axes (total of 6000 impacts per
+                           test)
+
+                           CAN port 2: 550 V, 50 Hz, 1 minute
+                           RS-485 port 1: 550 V, 50 Hz, 1 minute
+                           Ethernet: 550 V, 50 Hz, 1 minute
+                           GOV: 550 V, 50 Hz, 1 minute
+                           AVR: 3000 V, 50 Hz, 1 minute
+
+                           Installation CAT. III 600 V
+                           Pollution degree 2
+                           IEC/EN 60255-27
+
+                           All plastic parts are self-extinguishing to UL94-V0
+
+                           IEC/EN 60255-26
+
+                           Engine CAN Port
+                           Data connection 2 wire + common
+                           Not isolated
+                           External termination required (120 Ω + matching cable)
+                           DEIF engine specification (J1939 + CANopen)
+
+                           Spare CAN port / power management
+                           Data connection 2 wire + common
+                           Isolated
+                           External termination required (120 Ω + matching cable)
+                           PMS 125 kbit and 250 kbit
+
+                           Data connection 2-wire + common
+                           Isolated
+                           External termination required (120 Ω + matching cable)
+                           9600 to 115200
+
+                                                                                   Page 20 of 23
+Communication                                                                             Data connection 2-wire + common
+RS485 Port 2                                                                              Not isolated
+                                                                                          External termination required (120 Ω + matching cable)
+RJ45 Ethernet                                                                             9600 to 115200
+USB
+                                                                                          For Modbus to PLC and similar
+                                                                                          Isolated
+                                                                                          Auto detecting 10/100 Mbit Ethernet port
+
+                                                                                          Service port (USB-B)
+
+3.1.4 Approvals
+
+Standards
+CE
+cULus recognized to UL6200 controls for stationary engine gensets
+
+NOTE Refer to www.deif.com for the most recent approvals.
+
+3.1.5 Terminal overview
+
+Figure 3.1 Typical wiring for genset
+
+       L1 P1 P2                                                                                                                                                                                                                                                                   L1
+
+           s1 s2
+
+G      L2         P1 P2                                                                                                                                                                                                                                                           L2
+
+P2 s2             s1 s2
+P1 s1
+       L3                    P1 P2                                                                                                                                                                                                                                                L3
+
+                             s1 s2
+
+       N                                                                                                                                                                                                                                                                          N
+
+                                                                                                         GB                                 MB
+
+                                                                                      F4      K2                                                     K1                                                         F5
+
+                                                                                         +               ‐‐ ‐                                                                             GB
+                                                                                      F3                                                               MB                                 feedback
+                                                                                                             K1         K2                      feedback
+
+           56 57 58 59 60 61 62 63 64 65                                                      8 9 10 11 12 13 14 15 16 17 18 39 40 41 42 43 44 45 46 47 48 49 50 66 67 68 69
+
+               L1 (s1)
+                          L2 (s1)
+                                     L3 (s1)
+                                           Com (s2)
+                                                 L4 (s1)
+                                                      L4 (s2)
+
+                                                                 N
+                                                                       L1
+                                                                             L2
+                                                                                  L3
+                                                                                              DC (+)
+                                                                                                    Out
+                                                                                                         Out
+                                                                                                               Out
+                                                                                                                     Out
+                                                                                                                          Out
+                                                                                                                                Out
+                                                                                                                                      MB on
+                                                                                                                                            MB off
+                                                                                                                                                 GB/TB on
+                                                                                                                                                       GB/TB off
+                                                                                                                                                                  In
+                                                                                                                                                                        In
+                                                                                                                                                                              In
+                                                                                                                                                                                    In
+                                                                                                                                                                                         In
+                                                                                                                                                                                               In
+                                                                                                                                                                                                     In
+                                                                                                                                                                                                           In
+                                                                                                                                                                                                                                         MB on
+                                                                                                                                                                                                                                               MB off
+                                                                                                                                                                                                                                                      GB/TB on
+                                                                                                                                                                                                                                                            GB/TB off
+                                                                                                                                                                                                                                             N
+                                                                                                                                                                                                                                                   L1
+                                                                                                                                                                                                                                                        L2
+                                                                                                                                                                                                                                                              L3
+                                                                                                                                                                                                                                                                           USB
+                  AC current CT-side       AC voltage                                         DC output (configurable)                      Digital input (configurable)                            AC voltage
+                                              A-side                                                                                                                                                   B-side
+
+                                                                                                                                  RS485         RS485
+                                                                                                                                  Port 1        Port 2
+           DC (+)
+                      DC (-)
+                                          Emerg.
+                                            stop
+                                             Run coil
+                                                   Crank
+
+                                                        D+
+                                                                    GND
+
+                                                                         In
+                                                                               In
+                                                                                     In
+                                                                                           In
+                                                                                                      Pos
+                                                                                                             SCR
+                                                                                                                  Neg
+                                                                                                                             High
+                                                                                                                                   Data (GND)
+                                                                                                                                        Low
+                                                                                                                                              High
+                                                                                                                                                    Data (GND)
+                                                                                                                                                          Low
+                                                                                                                                                                     Data + (A)
+                                                                                                                                                                           Data (GND)
+                                                                                                                                                                                 Data - (B)
+                                                                                                                                                                                      Data + (A)
+                                                                                                                                                                                            Data (GND)
+                                                                                                                                                                                                  Data - (B)
+                                                                                                                                                                                                             GOV (-)
+                                                                                                                                                                                                                   GOV (+)
+                                                                                                                                                                                                                         AVR (-)
+                                                                                                                                                                                                                              AVR (+)
+
+                                                                                                                                                                                                                                                                        Ethernet
+                  Supply     Engine start  Analogue input                                     Tacho          CAN A ECU CAN B PMS                           Analogue output
+
+               1          2  4567          19 20 21 22 23                                     24 25 26       27 28 29 30 31 32    33 34 35 36 37 38        51 52 54 55
+                                                 %P T
+                                                                                                             120            120        120      120
+
+                                                                                                  Tacho
+
+             F1              F2                                                       Engine
+           +                                            +                              GND
+
+               + -                                                             B+                                                 GOV
+
+                                      Fuel M G D+
+
+                                                                                   ‐                                        120
+
+                                                                                                                               ECU
+                                                                                                                                                                                     AVR
+
+Fuses:
+• F1, F4, F5: 2 A MCB, c-curve
+• F2: 6 A MCB, c-curve
+• F3: 4 A MCB, b-curve
+
+DATA SHEET 4921240597B UK                                                                                                                                                                                                                                                             Page 21 of 23
+3.1.6 Dimensions and weight
+
+                                                          157.9 mm (6.22 in)
+                                                                173.3 mm (6.82 in)
+
+                                               44.7 mm
+                                               (1.76 in)
+
+                           217.9 mm (8.58 in)
+                           233.3 mm (9.16 in)
+
+Dimensions and weight                          Length: 233.3 mm (9.16 in)
+Dimensions                                     Height: 173.3 mm (6.82 in)
+                                               Depth: 44.7 mm (1.76 in)
+Panel cutout
+Max. panel thickness                           Length: 218.5 mm (8.60 in)
+Mounting                                       Height: 158.5 mm (6.24 in)
+Weight                                         Tolerance: ± 0.3 mm (0.01 in)
+
+                                               4.5 mm (0.18 in)
+
+                                               UL/cUL Listed: Type complete device, open type 1
+                                               UL/cUL Listed: For use on a flat surface of a type 1 enclosure
+
+                                               0.79 kg
+
+DATA SHEET 4921240597B UK                                                                                      Page 22 of 23
+ 4. Legal information
+
+4.1 Legal information
+
+4.1.1 Disclaimer
+
+DEIF A/S reserves the right to change any of the contents of this document without prior notice.
+
+The English version of this document always contains the most recent and up-to-date information about the product. DEIF does not
+take responsibility for the accuracy of translations, and translations might not be updated at the same time as the English document.
+If there is a discrepancy, the English version prevails.
+
+4.1.2 Copyright
+
+© Copyright DEIF A/S 2019. All rights reserved.
+
+DATA SHEET 4921240597B UK  Page 23 of 23
+

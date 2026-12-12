@@ -1,0 +1,189 @@
+                                                                                                                DEEP SEA ELECTRONICS                     051-178
+                                                                                                                                                         ISSUE 2
+
+                                                                                    Model 5110 Configuration and installation instructions
+
+                                                                         ACCESSING THE CONFIGURATION EDITOR                     Parameter                Range
+                                                                                                                                0 - Start delay          0-60m (5s)
+                                                                         Press the Stop/Reset         and Info      buttons     1 - Preheat              0-60s (0s)
+                                                                         simultaneously.                                        2 - Crank attempt        3-60s (10s)
+                                                                                                                                3 - Crank rest           3-60s (10s)
+                                                                         • The LED beside the AUTO button will                  4 - Safety delay         8-60s (8s)
+                                                                              flash continuously to indicate that               5 - Warming up           0-60s (0s)
+                                                                              configuration mode has been entered.              6 - Return delay         0-60m (30s)
+                                                                                                                                7 - Cooling run          0-60m (60s)
+                                                                         • The first configuration                              8 - E.T.S. hold          0-60s (0s)
+                                                                               setting is displayed:                            9 - Sensor fail          1-5s (2s)
+                                                                                                                                10 - Fail to Stop        10-60s (60s)
+                                                                         From the configuration table, this example is          11 - Low Oil Press.      5-150PSI (15PSI)
+                                                                         displaying Start Delay (parameter 0). It is currently  12 - High Temp           90-150°C (95°C)
+                                                                         set to 5 seconds.                                      13 - Under Speed         0-3600RPM (1250RPM)
+                                                                                                                                14 - Over Speed          300-5000RPM (1750RPM)
+                                                                         (Factory default settings are shown in the             15 – Under freq’         0-60Hz (40Hz)
+                                                                         configuration table in bold italic text)               16 - Over freq’          50-72Hz (57Hz)
+                                                                                                                                17 - Charge Alt Failure  0-25V (8V DC)
+                                                                                                                                18 - Flywheel teeth      46-300 (0)
+                                                                                                                                19 - CT Primary          10-6000A (500A)
+
+                                                                         EDITING A PARAMETER
+
+                                                                                                                                NOTE:- Setting a timer to zero (0) will disable it (where applicable)
+
+                                                                         • Enter the editor as described above.                        NOTE:- Setting Flywheel teeth to zero (0) will disable magnetic
+                                                                         • Press + / - to scroll through the parameters to      pickup speed sensing. In this instance, engine speed is derived from
+                                                                                                                                the alternator output frequency.
+                                                                              the one you want to change.
+
+                                                                         • Press 9 to enter edit                                Parameter                Selections
+                                                                                                                                20 - Alternator poles    0,2,4,6,8
+                                                                         mode. The        symbol                                21 - Oil pressure input  0 - Not used
+
+                                                                         will flash on the display                                                       1 - Digital, close for low
+                                                                                                                                                         pressure
+                                                                         to indicate that edit
+
+                                                                         mode has been entered.
+
+                                                                         • Press + / - to change the parameter to the                                    2 - Digital, open for low
+                                                                                                                                                         pressure
+                                                                         desired value.
+                                                                                                                                                         3 - VDO 0-5bar
+                                                                         • Press 9 to save the value and exit edit mode for                              4 - VDO 0-10bar
+                                                                                                                                                         5 - Datcon 5bar
+                                                                         this parameter.                                                                 6 - Datcon 10bar
+                                                                                                                                                         7 - Datcon 7bar
+                                                                         • The symbol will be removed from the display          22 - Coolant temp input  8 - Murphy 7bar
+                                                                              to indicate that edit mode has been exited.                                9 - User configured
+                                                                                                                                                         0 - Not used
+                                                                         • To select another value to edit, press the + / -                              1 - Digital, close for high
+                                                                              buttons. Continuing to press the + and – buttons                           temperature
+                                                                              will cycle through the adjustable parameters as
+                                                                              shown in the following lists.                                              2 - Digital, open for high
+                                                                                                                                                         temperature
+                DIMENSIONS                       PANEL CUTOUT
+240mm x 172mm x 57mm (9.5” x 6.8” x 2.25”)  220mm x 160mm (8.7” x 6.3”)                                                                                  3 - VDO 40°C to 120°C
+                                                                                                                                                         4 - Datcon High
+                                                                              NOTE: To exit the front panel configuration                                5 - Datcon Low
+                                                                                                                                                         6 - Murphy
+                                                                         editor at any time, press the Stop/Reset                                        7 - Cummins
+                                                                         button. Ensure you have saved any changes                                       8 - PT100
+                                                                         you have made by pressing the 9 button first                                    9 - User configured
+Parameter            Selections               Parameter      Selection                      Parameter   Selection                                  Parameter     Selection
+23 - Fast loading    0 - No                   28 - Output 3                                 31 - LCD 3  0 - Unused                                 33 - Input 1  0 - Delayed, Warning, close to activate
+                     1 - Yes                                 0 - Unused                                 1 - Preheat mode 0                                       1 - Delayed, Warning, open to activate
+      enabled        0 - 3 phases 4 wires     29 - LCD 1                                    32 - LCD 4  2 - Air flap                               34 - Input 2  2 - Immediate, Warning, close to activate
+24 - AC system       1 - 1 phase 2 wire                      1 - Preheat mode 0                         3 - Close Generator                                      3 - Immediate, Warning, open to activate
+                     2 - 3 phases 3 wires     30 - LCD 2                                                4 - Energise to stop                       35 - Input 3  4 - Delayed, Shutdown, close to activate
+25 - Oil pressure    3 - 2 phases 3 wires                    2 - Air flap                               5 - Engine running                                       5 - Delayed, Shutdown, open to activate
+      display units  0 - Bar/PSI                                                                        6 - Shutdown alarm                         36 - Input 4  6 -Immediate, Shutdown, close to activate
+                     1 - kPa                                 3 - Close Generator                        7 - System in auto                         37 - Input 5  7 - Immediate, Shutdown, open to activate
+                                                                                                        8 - Auxiliary input 1 active                             8 - Remote Start, close to activate
+                                                             4 - Energise to stop                       9 - Auxiliary input 2 active                             9 - Remote Start, open to activate
+                                                                                                        10 - Auxiliary input 3 active                            0 - Delayed, Warning, close to activate
+                                                             5 - Engine running                         11 - Auxiliary input 4 active                            1 - Delayed, Warning, open to activate
+                                                                                                        12 - Auxiliary input 5 active                            2 - Immediate, Warning, close to activate
+                                                             6 - Shutdown alarm                         13 - Preheat mode 1                                      3 - Immediate, Warning, open to activate
+                                                                                                        14 - Preheat mode 2                                      4 - Delayed, Shutdown, close to activate
+                                                             7 - System in auto                         15 - Preheat mode 3                                      5 - Delayed, Shutdown, open to activate
+                                                                                                        16 - Warning alarm                                       6 - Immediate, Shutdown, close to activate
+                                                             8 - Auxiliary input 1 active               17 - Common alarm                                        7 - Immediate, Shutdown, open to activate
+                                                                                                        18 - Maintenance due                                     8 - Electrical trip, close to activate
+Parameter      Selection                                     9 - Auxiliary input 2 active               0 - Unused                                               9 - Electrical trip, open to activate
+26 - Output 1  0 - Unused                                                                               1 - Preheat mode 0                                       0 - Delayed, Warning, close to activate
+               1 - Preheat mode 0                            10 - Auxiliary input 3 active              2 - Air flap                                             1 - Delayed, Warning, open to activate
+27 - Output 2  2 - Air flap                                                                             3 - Close Generator                                      2 - Immediate, Warning, close to activate
+               3 - Close Generator                           11 - Auxiliary input 4 active              4 - Energise to stop                                     3 - Immediate, Warning, open to activate
+               4 - Energise to stop                                                                     5 - Engine running                                       4 - Delayed, Shutdown, close to activate
+               5 - Engine running                            12 - Auxiliary input 5 active              6 - Shutdown alarm                                       5 - Delayed, Shutdown, open to activate
+               6 - Shutdown alarm                                                                       7 - System in auto                                       6 - Immediate, Shutdown, close to activate
+               7 - System in auto                            13 - Preheat mode 1                        8 - Auxiliary input 1 active                             7 - Immediate, Shutdown, open to activate
+               8 - Auxiliary input 1 active                                                             9 - Auxiliary input 2 active                             8 - Lamp test, close to activate
+               9 - Auxiliary input 2 active                  14 - Preheat mode 2                        10 - Auxiliary input 3 active                            9 - Lamp test, open to activate
+               10 - Auxiliary input 3 active                                                            11 - Auxiliary input 4 active                            0 - Delayed, Warning, close to activate
+               11 - Auxiliary input 4 active                 15 - Preheat mode 3                        12 - Auxiliary input 5 active                            1 - Delayed, Warning, open to activate
+               12 - Auxiliary input 5 active                                                            13 - Preheat mode 1                                      2 - Immediate, Warning, close to activate
+               13 - Preheat mode 1                           16 - Warning alarm                         14 - Preheat mode 2                                      3 - Immediate, Warning, open to activate
+               14 - Preheat mode 2                                                                      15 - Preheat mode 3                                      4 - Delayed, Shutdown, close to activate
+               15 - Preheat mode 3                           17 - Common alarm                          16 - Warning alarm                                       5 - Delayed, Shutdown, open to activate
+               16 - Warning alarm                                                                       17 - Common alarm                                        6 - Immediate, Shutdown, close to activate
+               17 - Common alarm                             18 - Maintenance due                       18 - Maintenance due                                     7 - Immediate, Shutdown, open to activate
+               18 - Maintenance due                          0 - Unused                                                                                          0 - Delayed, Warning, close to activate
+                                                                                                                                                                 1 - Delayed, Warning, open to activate
+               0 - Unused                                    1 - Preheat mode 0                                                                                  2 - Immediate, Warning, close to activate
+               1 - Preheat mode 0                                                                                                                                3 - Immediate, Warning, open to activate
+               2 - Air flap                                  2 - Air flap                                                                                        4 - Delayed, Shutdown, close to activate
+               3 - Close Generator                                                                                                                               5 - Delayed, Shutdown, open to activate
+               4 - Energise to stop                          3 - Close Generator                                                                                 6 - Immediate, Shutdown, close to activate
+               5 - Engine running                                                                                                                                7 - Immediate, Shutdown, open to activate
+               6 - Shutdown alarm                            4 - Energise to stop                                                                                8 - Oil pressure, Shutdown, close to activate
+               7 - System in auto                                                                                                                                9 - Oil pressure, Shutdown, open to activate
+               8 - Auxiliary input 1 active                  5 - Engine running
+               9 - Auxiliary input 2 active
+               10 - Auxiliary input 3 active                 6 - Shutdown alarm
+               11 - Auxiliary input 4 active
+               12 - Auxiliary input 5 active                 7 - System in auto
+               13 - Preheat mode 1
+               14 - Preheat mode 2                           8 - Auxiliary input 1 active
+               15 - Preheat mode 3
+               16 - Warning alarm                            9 - Auxiliary input 2 active
+               17 - Common alarm
+               18 - Maintenance due                          10 - Auxiliary input 3 active
+
+                                                             11 - Auxiliary input 4 active
+
+                                                             12 - Auxiliary input 5 active
+
+                                                             13 - Preheat mode 1
+
+                                                             14 - Preheat mode 2
+
+                                                             15 - Preheat mode 3
+
+                                                             16 - Warning alarm
+
+                                                             17 - Common alarm
+
+                                                             18 - Maintenance due
+
+                                                             0 - Unused
+
+                                                             1 - Preheat mode 0
+
+                                                             2 - Air flap
+
+                                                             3 - Close Generator
+
+                                                             4 - Energise to stop
+
+                                                             5 - Engine running
+
+                                                             6 - Shutdown alarm                   NOTE:- The ‘preheat modes’ selectable for
+                                                                                            configurable outputs and LCD indicators
+                                                             7 - System in auto             perform the following actions :
+
+                                                             8 - Auxiliary input 1 active
+
+                                                             9 - Auxiliary input 2 active   •  Preheat mode 0 - Preheat during preheat timer,
+
+                                                             10 - Auxiliary input 3 active     ceasing at end of preheat timer.
+
+                                                             11 - Auxiliary input 4 active  •  Preheat mode 1 - Preheat during preheat timer and
+
+                                                                                               continue until engine stops cranking.
+
+                                                             12 - Auxiliary input 5 active  •  Preheat mode 2 - Preheat during preheat timer and
+
+                                                             13 - Preheat mode 1               continue until the safety delay timer has expired.
+
+                                                             14 - Preheat mode 2            •  Preheat mode 3 - Preheat during preheat timer and
+
+                                                                                               continue until the warming timer has expired.
+
+                                                             15 - Preheat mode 3
+
+                                                             16 - Warning alarm             In addition, in all preheat modes, preheat takes
+                                                                                            place during the crank rest timer between crank
+                                                             17 - Common alarm              cycles.
+
+                                                             18 M i t      d
+

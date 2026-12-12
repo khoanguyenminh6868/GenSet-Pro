@@ -1,0 +1,225 @@
+DOOSAN INFRACORE GENERATOR ENGINE
+DP222LA
+| Gross Engine Output | Net Engine Output
+| Ratings | - without Cooling Fan
+- with Cooling Fan
+| ( kWm/PS) | Standby
+| Prime | Standby
+Prime
+| 1500rpm(50Hz) | - | - | - | -
+| 1800rpm(60Hz) | 737/1002 | 670/911 | 699/950 | 632/859
+* 60Hz : DP222LAS
+Ratings Definitions
+| The power ratings of Emergency Standby and Prime are | in accordance with ISO 8528.
+Fuel Stop power in accordance with ISO 3046.
+| Electric power(kWe) should be estimated by considering | generator efficiency, cooling fan
+| power | loss
+and
+power derating due to altitude and ambient temperature.
+STANDBY POWER RATING is applicable for supplying emergency power for the duration of the utility power outage.
+No overload capability is available for this rating. A standby rated engine should be sized for a maximum of an 70% average
+load factor and 200 hours of operation per year. This includes less than 25 hours per year at the Standby Power rating.
+PRIME POWER RATING is available for an unlimited of hours per year in variable load application. Variable load should not
+exceed a 70% average of the Prime Power rating during any operating period of 24 hours. The Total operating time at 100%
+Prime Power shall not exceed 500 hours per year. A 10% overload capability is available for a period of 1 hour within
+a 12 hour period of operation. Total operating time at the 10% overload power shall not exceed 25 hours per year.
+◎ GENERAL ENGINE DATA
+| ㅇEngine Model | DP222LA
+| ㅇEngine Type | 4-Cycle, V-type, 12-Cylinder, Turbo charged &
+| intercooled | (air
+| to | air)
+| ㅇBore x stroke | 128 x 142 mm
+| ㅇDisplacement | 21.927 liters
+| ㅇCompression ratio | 15 : 1
+| ㅇRotation | Counter clockwise viewed from Flywheel
+| ㅇFiring order | 1-12-5-8-3-10-6-7-2-11-4-9
+| ㅇInjection timing | 21˚±1˚ BTDC @ 1800 rpm
+| ㅇDry weight | 1,420 kg(with Fan)
+| ㅇDimension (LxWxH) | 1,738 x 1,389 x 1,258 mm
+| ㅇFly wheel housing | SAE NO.1M
+| ㅇFly wheel | Clutch NO.14M
+| ㅇNumber of teeth on flywheel | 160
+◎ ENGINE MOUNTING
+| ㅇMaximum Bending Moment at Rear Face to Block | 1,325 N.m
+◎ EXHAUST SYSTEM
+| ㅇMaximum Back Pressure | 5.9 kPa
+◎ AIR INDUCTION SYSTEM
+ㅇMaximum Intake Air Restriction
+| . With Clean Filter Element | 2.16 kPa
+| . With Dirty Filter Element | 6.23 kPa
+| ㅇMax. static pressure after Radiator | 0.125 kPa
+Printed in November 2013_Large Engine F＆A Part_DP222LA
+◎ COOLING SYSTEM
+Water circulation by centrifugal pump on engine.
+| ㅇCooling method | Fresh water forced circulation
+| ㅇCoolant capacity | Engine Only : Approx. 23 lit, With Radiator(*Air On 43°C) : Approx 114 lit.
+| ㅇCoolant flow rate | 660 liters / min @ 1800 rpm
+| ㅇPressure Cap | Max. 49 kPa
+ㅇWater Temperature
+| - Maximum for standby and Prime | 103℃
+| - Before start of full load | 40.0℃
+| ㅇWater pump | Centrifugal type driven by belt
+| ㅇThermostat Type and Range | Wax – pellet type, Opening temp. 71°C , Full open temp. 85°C
+| ㅇCooling fan | Blower type, plastic , 915 mm diameter, 9 blades
+| ㅇMax. external coolant system restriction | Not available
+* Two radiator options are provided, based on allowable maximum Air temperature On radiator inlet (Air On) : Air On 43°C / Air On 52°C
+- ATB(Ambient Temperature before Boiling) of generator set varies depending on the engine room ventilation design, even if the same radiator applied.
+Adequate selection of radiator options by means of the cooling test is highly recommended, and generator set makers are responsible for the selection.
+◎ LUBRICATION SYSTEM
+Force-feed lubrication by gear pump, lubricating oil cooling in cooling water circuit of engine.
+| ㅇLub. Method | Fully forced pressure feed type
+| ㅇOil pump | Gear type driven by crank-shaft gear
+| ㅇOil filter | Full flow, cartridge type
+| ㅇOil capacity | Max. 40 liters , Min. 27 liters
+| ㅇLub oil pressure | Idle Speed : Min 100 kPa
+Governed Speed : Min 250 kPa
+| ㅇMaximum oil temperature | 120℃
+| ㅇAngularity limit | Front down 10 deg , Front up 10 deg , Side to side 22.5 deg
+| ㅇLubrication oil | Refer to Operation Manual
+◎ FUEL SYSTEM
+| Bosch type in-line pump with integrated, | electromagnetic
+actuator.
+| ㅇInjection pump | Bosch in-line "P" type
+| ㅇGovernor | Electric type
+| ㅇSpeed drop | G3 Class ( ISO 8528 )
+| ㅇFeed pump | Mechanical type in injpump.
+| ㅇInjection nozzle | Multi hole type
+| ㅇOpening pressure | 28 MPa
+| ㅇFuel filter | Full flow, cartridge type with
+| water | drain
+valve.
+| ㅇMaximum fuel inlet restriction | 30 kPa
+| ㅇMaximum fuel return restriction | 60 kPa
+| ㅇFuel feed pump Capacity | 630 liters / hr
+| ㅇUsed fuel | Diesel fuel oil
+◎ ELECTRICAL SYSTEM
+| ㅇBattery Charging Alternator | 27.5V x 45A alternator
+| ㅇVoltage regulator | Built-in type IC regulator
+| ㅇStarting motor | 24V x 7.0 kW
+| ㅇBattery Voltage | 24V
+| ㅇBattery Capacity | 2 x 200 Ah (recommended)
+| ㅇStarting aid (Option) | Block heater
+Printed in November 2013_Large Engine F＆A Part_DP222LA
+| ◎ | VALVE SYSTEM
+| ㅇ | Type
+Overhead valve type
+| ㅇ | Number of valve | Intake 1, exhaust 1 per cylinder
+| ㅇ | Valve lashes at cold | Intake 0.25 mm , Exhaust 0.35 mm
+| ㅇ | Valve timing
+| Opening | Close
+| -. Intake valve | 24 deg. BTDC | 36 deg. ABDC
+| -. Exhaust valve | 63 deg. BBDC | 27 deg. ATDC
+| ◎ PERFORMANCE DATA | Prime Power
+Standby Power
+| ㅇGoverned Engine speed | rpm
+| - | 1800
+| - | 1800
+| ㅇEngine Idle Speed | rpm
+| - | 800
+| - | 800
+| ㅇOver speed limit | rpm
+| - | 1980
+| - | 1980
+| ㅇGross Engine Power Output | kW
+| - | 670
+| - | 737
+| PS | - | 911
+| - | 1002
+| ㅇBreak Mean effective pressure | MPa
+| - | 2.04
+| - | 2.24
+| ㅇMean Piston Speed | m/s
+| - | 8.5
+| - | 8.5
+| ㅇFriction Power | kW
+| - | 66
+| - | 66
+| PS | - | 89.7
+| - | 89.7
+ㅇ Specific fuel consumption
+| 25% load | liters/hr
+| - | 44.5
+| - | 48.4
+| 50% load | liters/hr
+| - | 82.6
+| - | 90.0
+| 75% load | liters/hr
+| - | 120.4
+| - | 132.3
+| 100% load | liters/hr
+| - | 161.7
+| - | 179.9
+| ㅇMaximum Lube oil consumption | g/h
+| - | 638
+| - | 701
+| ㅇFan Power | kW
+| - | 38
+| - | 38
+ㅇSound Pressure at 1m from the each side of Cylinder Block
+| (without Fan) | dB(A)
+| - | 102.11
+| - | 102.11
+The all data and the specific fuel consumption are based on ISO 3046/1, Standard reference conditions are in accordance
+with 298 K(25˚ Celsius) air temperature, 100kPa(1000mbar) air pressure, 60% relative humidity, 110m(361ft) altitude.
+◎ Engine Data with Dry Type Exhaust Manifold
+| ㅇ Intake Air Flow | m3/min
+| - | 49.8
+| - | 53.5
+| ㅇExhaust gas temp. after turbo. | °C
+| - | 448
+| - | 467
+| ㅇExhaust Gas Flow | m3/min
+| - | 109
+| - | 118
+| ㅇHeat Rejection to Exhaust | kW
+| - | 598
+| - | 666
+| ㅇHeat Rejection to Coolant | kW
+| - | 286
+| - | 318
+| ㅇHeat Rejetion to Intercooler | kW
+| - | 146
+| - | 162
+| ㅇRadiated Heat to Ambient | kW
+| - | 61
+| - | 68
+| ㅇCooling water circulation | liters/min
+| - | 660
+| - | 660
+| ㅇCooling fan air flow | m3/min
+| - | 1050
+| - | 1050
+Printed in November 2013_Large Engine F＆A Part_DP222LA
+◎ DERATING FROM ISO 3046 STANDARD CONDITIONS
+| The maximum power is the STANDBY rating when assessing | derate prameters.
+Ambient temperature is air inlet temperature.
+| Derate(% | (Ambient Temp)
+| Derate(% | (Ambient Temp)
+| 35% ) | 35% )
+| 30% | 1500RPM | 30% | 1800RPM
+| 25% | 25% | (52℃)
+| 20% | 20% | (45℃)
+| 15% | 15% | (38℃)
+| 10% | 10% | (30℃)
+| 5% | 5% | (25℃)
+| 0% | 0 | 500 | 1000 | 1500 2000 2500 | 3000 | 3500 | 4000 | 0% | 0 | 500 1000 | 1500 2000 | 2500 | 3000 | 3500 | 4000
+| Altitude (m) | Altitude
+(m)
+◎ ENGINE DIMENSION
+◆ CONVERSION TABLE
+| in. = mm x 0.0394 | lb/ft = N.m x 0.737
+| PS = kW x 1.3596 | U.S. gal = lit. x 0.264
+| psi = kg/cm2 x 14.2233 | kW = 0.2388 kcal/s
+| in3 = lit. x 61.02 | lb/PS.h = g/kW.h x 0.00162
+| hp = PS x 0.98635 | cfm = m3/min x 35.336
+| lb = kg x 2.20462 | MPa = kPa x 1000 = bar x 10
+kW = kcal/sec x 0.239
+Doosan Infracore Co., Ltd.
+21st Floor, Doosan Tower, 18-12, Euljiro 6-ga,
+Jung-gu, Seoul, Korea.
+TEL : +82-2-3398-8578 / FAX : +82-2-3398-8509
+E-mail : enginesales@doosan.com
+Web site : www.doosaninfracore.com
+※ Specifications are subject to change without prior notice.
+| Printed in November 2013_Large | Engine
+| F＆A | Part_DP222LA

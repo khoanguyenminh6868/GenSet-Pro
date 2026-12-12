@@ -1,0 +1,760 @@
+Technical Data
+| 4000 Series | 4006-23TAG2A
+| Diesel Engine - ElectropaK | 4006-23TAG3A
+| Basic technical data | Ratings
+| Number of cylinders . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...6 | Steady state speed stability at constant load. ... ... ... ... ... ... ... ... . ± 0.25%
+| Cylinder arrangement... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .Vertical, In line | Electrical rating are based on average alternator efficiency and are for
+| Cycle. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .4 stroke, compression ignition | guidance only (0.8 power factor being used).
+| Induction system... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. Turbocharged | Operating point
+Compression ratio ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .13.6:1 nominal
+| Bore.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 160 mm | Engine speed ... ... ... ... ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... ... ..1500/1800 rev/min
+| Stroke .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 190 mm | Static injection timing . ... ... ... ...
+| ... | ... | ... | ... | ... | ... | ...
+See engine number plate
+| Cubic capacity .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .22,921 litres | Cooling water exit temperature..
+| ... | ... | ... | ... | ... | ... | ... | ... ... ... ... ... ..98 °C Max.
+| Direction of rotation .. ... ... ... ... ... ... ... ...Anti-clockwise viewed on flywheel | Fuel data
+| Firing order ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...1, 5, 3, 6, 2, 4 | To conform to BS2869 class A2.
+Cylinder 1 . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...furthest from flywheel
+| Total weight of Electrounit (engine only) | Performance
+| -dry ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 2524 kg | Estimated sound pressure level (Temperate):
+| -wet... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 2663 kg | -1500 rev/min. ... ... ... ... ... ... ... ... ... ... ... ... ... ... | ... ... ... ... ... ... ..106 dBA
+| Overall dimensions | -1800 rev/min. ... ... ... ... ... ... ... ... ... ... ... ... ... ... | ... ... ... ... ... ... ..111 dBA
+| -height... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..1964 mm | Estimated sound pressure level (Tropical):
+| -length... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..3027 mm | -1500 rev/min. ... ... ... ... ... ... ... ... ... ... ... ... ... ... | ... ... ... ... ... ... ..107 dBA
+| -width ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..1706 mm | Note: All data based on operation to ISO 3046/1, | BS 5514 and DIN 6271
+standard reference conditions.
+| Moment of inertia | For engines operating in ambient conditions other than the standard
+| Engine .. ... ... ... ... ... ... ... ... ... ... ... | ... ... ... ... ... ...
+| ... | ... | ... | ... ... .4,59
+| kgm² | reference conditions stated below, a suitable de-rate must be applied.
+| Flywheel ... ... ... ... ... ... ... ... ... ... ... | ... ... ... ... ... ...
+| ... | ... | ... | ... ... .6,02
+| kgm² | De-rate tables for increased ambient temperature and/or altitude are
+| Cyclic irregularity for engine/flywheel | (prime power):
+available, please contact Perkins Applications Department.
+| TAG2A | TAG3A
+Test conditions
+| 1500 rev/min | 1:67 | 1:62 | Air temperature. . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 25 °C
+| 1800 rev/min | 1:105 | 1:97 | Barometric pressure... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..100 kPa
+Relative humidity ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ....30%
+Air inlet restriction at maximum power (nominal)... ... ... ... ... ... ... ...2,5 kPa
+Exhaust back pressure (nominal) .. ... ... ... ... ... ... ... ... ... ... ... ... ...3,0 kPa
+Fuel temperature (inlet pump) ... ... ... ... ... ... ... ... ... ... ... . 58 °C maximum
+For test conditions relevant to data on load acceptance, refer to Perkins
+Applications Department.
+General installation
+4006-23TAG2A - Temperate
+| 50 | Hz 1500
+| rev/min | 60
+| Hz | 1800 rev/min
+| Designation | Units
+| Baseload | Prime
+| Standby power | Baseload
+| Prime | Standby
+| power | power | power | power | power
+| Gross engine power | kWm | 521 | 646 | 711 | 554 | 684 | 759
+| Fan power | kWm | 22 | 38
+| Net engine power | kWm | 499 | 624 | 689 | 516 | 646 | 721
+| BMEP gross | kPa | 1812 | 2247 | 2473 | 1606 | 1983 | 2200
+| Combustion air flow | m³/min | 60 | 64 | 71 | 62 | 65 | 73
+| Exhaust gas temperature max. after | °C | 430
+turbo
+| Exhaust gas flow (max) | m³/min | 180 | 190
+| Boost pressure ration | - | 3,0 | 3,4 | 3,6 | 3,2 | 3,4 | 3,6
+| Mechanical efficiency | % | 90
+| Overall thermal efficiency | % | 43 | 42 | 41 | 41,5 | 41 | 40
+| Friction power and pumping losses | kWm | 70 | 75
+| Mean piston speed | m/s | 9,5 | 11,4
+| Engine coolant flow | l/s | 10 | 12
+| Cooling fan airflow | m³/min | 1200 | 1320
+| Typical Genset electrical output | kVA | 592 | 740 | 817 | 612 | 766 | 855
+| 0.8pf 25 °C (100 kPa) | kWe | 474 | 592 | 654 | 490 | 613 | 684
+| Assumed alternator efficiency | % | 95 | 94
+General installation
+4006-23TAG2A - Tropical
+| 50 | Hz 1500
+| rev/min | 60
+| Hz | 1800 rev/min
+| Designation | Units
+| Baseload | Prime
+| Standby power | Baseload
+| Prime | Standby
+| power | power | power | power | power
+| Gross engine power | kWm | 521 | 646 | 711 | 554 | 684 | 759
+| Fan power | kWm | 26 | 44
+| Net engine power | kWm | 495 | 620 | 685 | 510 | 640 | 715
+| BMEP gross | kPa | 1812 | 2247 | 2473 | 1606 | 1983 | 2200
+| Combustion air flow | m³/min | 60 | 64 | 71 | 62 | 65 | 73
+| Exhaust gas temperature max. after | °C | 430
+turbo
+| Exhaust gas flow (max) | m³/min | 180 | 190
+| Boost pressure ration | - | 3,0 | 3,4 | 3,6 | 3,2 | 3,4 | 3,6
+| Mechanical efficiency | % | 90
+| Overall thermal efficiency | % | 43 | 42 | 41 | 41,5 | 41 | 40
+| Friction power and pumping losses | kWm | 70 | 75
+| Mean piston speed | m/s | 9,5 | 11,4
+| Engine coolant flow | l/s | 10 | 12
+| Cooling fan airflow | m³/min | 1200 | 1320
+| Typical Genset electrical output | kVA | 585 | 730 | 800 | 600 | 750 | 844
+| 0.8pf 25 °C (100 kPa) | kWe | 468 | 584 | 640 | 480 | 600 | 675
+| Assumed alternator efficiency | % | 95 | 94
+4006-23TAG3A - Temperate
+| 50 | Hz 1500
+| rev/min | 60
+| Hz | 1800 rev/min
+| Designation | Units
+| Baseload | Prime
+| Standby power | Baseload
+| Prime | Standby
+| power | power | power | power | power
+| Gross engine power | kWm | 566 | 705 | 786 | 614 | 759 | 839
+| Fan power | kWm | 22 | 38
+| Net engine power | kWm | 544 | 683 | 764 | 576 | 721 | 801
+| BMEP gross | kPa | 1969 | 2452 | 2734 | 1780 | 2200 | 2432
+| Combustion air flow | m³/min | 60 | 69 | 73 | 68 | 76 | 78
+| Exhaust gas temperature max. after | °C | 500
+turbo
+| Exhaust gas flow (max) | m³/min | 193 | 209
+| Boost pressure ration | - | 3,1 | 3,5 | 3,8 | 3,35 | 3,6 | 3,79
+| Mechanical efficiency | % | 90
+| Overall thermal efficiency | % | 43 | 41 | 40 | 41,5 | 40,5 | 39,5
+| Friction power and pumping losses | kWm | 70 | 75
+| Mean piston speed | m/s | 9,5 | 11,4
+| Engine coolant flow | l/s | 10 | 12
+| Cooling fan airflow | m³/min | 1200 | 1320
+| Typical Genset electrical output | kVA | 645 | 810 | 906 | 683 | 855 | 950
+| 0.8pf 25 °C (100 kPa) | kWe | 516 | 648 | 725 | 547 | 684 | 760
+| Assumed alternator efficiency | % | 95 | 95
+General installation
+4006-23TAG3A - Tropical
+| 50 | Hz 1500
+| rev/min | 60
+| Hz | 1800 rev/min
+| Designation | Units
+| Baseload | Prime
+| Standby power | Baseload
+| Prime | Standby
+| power | power | power | power | power
+| Gross engine power | kWm | 566 | 705 | 786 | 614 | 759 | 839
+| Fan power | kWm | 26 | 44
+| Net engine power | kWm | 540 | 679 | 760 | 570 | 715 | 795
+| BMEP gross | kPa | 1969 | 2452 | 2734 | 1780 | 2200 | 2432
+| Combustion air flow | m³/min | 60 | 69 | 73 | 68 | 76 | 78
+| Exhaust gas temperature max. after | °C | 500
+turbo
+| Exhaust gas flow (max) | m³/min | 193 | 209
+| Boost pressure ration | - | 3,1 | 3,5 | 3,8 | 3,35 | 3,6 | 3,79
+| Mechanical efficiency | % | 90
+| Overall thermal efficiency | % | 43 | 41 | 40 | 41,5 | 40,5 | 39,5
+| Friction power and pumping losses | kWm | 70 | 75
+| Mean piston speed | m/s | 9,5 | 11,4
+| Engine coolant flow | l/s | 10 | 12
+| Cooling fan airflow | m³/min | 1200 | 1320
+| Typical Genset electrical output | kVA | 640 | 800 | 900 | 675 | 844 | 938
+| 0.8pf 25 °C (100 kPa) | kWe | 512 | 640 | 720 | 540 | 675 | 750
+| Assumed alternator efficiency | % | 95 | 95
+Rating Definitions
+Baseload power
+| Unlimited hours usage with an | average
+| load | factor
+| of | 100%
+| of | the
+| published | Baseload
+| Power. | No
+| overload | is
+| permitted | on
+Baseload
+Power.
+Prime power
+Unlimited hours usage with an average load factor of 80% of the published Prime Power over each 24 hours period. A 10% overload is
+available for 1 hour in every 12 hours operation.
+Standby power
+Limited to 500 hours annual usage with an average load factor of 80% of the published Standby Power rating over each 24 hour period.
+Up to 300 hours of annual usage may be run continuously. No overload is permitted on Standby Power.
+Energy balance
+4006-23TAG2A - Temperate
+| 50 Hz 1500 rev/min | 50 Hz 1500 rev/min | 1800 rev/min
+| Designation | Units
+| ½ TA Luft | Best SFC
+| Baseload | Prime
+| Standby | Baseload
+| Prime | Standby
+| Baseload | Prime
+Standby
+| power | power | power | power | power | power | power | power | power
+| Energy | in
+| fuel | kW | 1365 | 1721 | 1880 | 1293 | 1595 | 1764 | 1457 | 1824 | 2033
+| Energy | in
+| power output (gross) | kW | 521 | 646 | 711 | 521 | 646 | 711 | 554 | 684 | 759
+| Energy | to
+| cooling fan | kW | 22 | 22 | 38
+| Energy | in
+| power output (net) | kW | 499 | 624 | 689 | 499 | 624 | 689 | 516 | 640 | 721
+| Energy | to
+| exhaust | kW | 450 | 610 | 657 | 415 | 500 | 540 | 543 | 649 | 695
+| Energy | to
+| coolant and oil | kW | 200 | 221 | 240 | 170 | 191 | 240 | 157 | 220 | 260
+| Energy | to
+| radiation | kW | 40 | 55 | 76 | 52 | 64 | 71 | 58 | 73 | 81
+| Energy | to
+| charge coolers | kW | 154 | 189 | 196 | 135 | 194 | 202 | 145 | 204 | 238
+4006-23TAG2A - Tropical
+| 50 Hz 1500 rev/min | 50 Hz 1500 rev/min | 1800 rev/min
+| Designation | Units
+| ½ TA Luft | Best SFC
+| Baseload | Prime
+| Standby | Baseload
+| Prime | Standby
+| Baseload | Prime
+Standby
+| power | power | power | power | power | power | power | power | power
+| Energy | in
+| fuel | kW | 1365 | 1721 | 1880 | 1293 | 1595 | 1764 | 1457 | 1824 | 2033
+| Energy | in
+| power output (gross) | kW | 521 | 646 | 711 | 521 | 646 | 711 | 554 | 684 | 759
+| Energy | to
+| cooling fan | kW | 26 | 26 | 44
+| Energy | in
+| power output (net) | kW | 495 | 620 | 685 | 495 | 620 | 685 | 509 | 639 | 714
+| Energy | to
+| exhaust | kW | 450 | 610 | 657 | 415 | 500 | 540 | 543 | 649 | 695
+| Energy | to
+| coolant and oil | kW | 200 | 221 | 240 | 170 | 191 | 240 | 157 | 220 | 260
+| Energy | to
+| radiation | kW | 40 | 55 | 76 | 52 | 64 | 71 | 58 | 73 | 81
+| Energy | to
+| charge coolers | kW | 154 | 189 | 196 | 135 | 194 | 202 | 145 | 204 | 238
+4006-23TAG3A - Temperate
+| 50 Hz 1500 rev/min | 50 Hz 1500 rev/min | 1800 rev/min
+| Designation | Units
+| ½ TA Luft | Best SFC
+| Baseload | Prime
+| Standby | Baseload
+| Prime | Standby
+| Baseload | Prime
+Standby
+| power | power | power | power | power | power | power | power | power
+| Energy | in
+| fuel | kW | 1470 | 1926 | 2154 | 1390 | 1749 | 1970 | 1598 | 1995 | 2258
+| Energy | in
+| power output (gross) | kW | 566 | 705 | 786 | 566 | 705 | 786 | 614 | 759 | 839
+| Energy | to
+| cooling fan | kW | 22 | 22 | 38
+| Energy | in
+| power output (net) | kW | 544 | 683 | 764 | 544 | 683 | 764 | 576 | 721 | 801
+| Energy | to
+| exhaust | kW | 480 | 665 | 741 | 429 | 500 | 565 | 530 | 635 | 759
+| Energy | to
+| coolant and oil | kW | 210 | 280 | 315 | 190 | 280 | 310 | 225 | 309 | 330
+| Energy | to
+| radiation | kW | 59 | 77 | 86 | 56 | 70 | 79 | 64 | 80 | 90
+| Energy | to
+| charge coolers | kW | 155 | 199 | 226 | 149 | 194 | 230 | 165 | 212 | 240
+4006-23TAG3A - Tropical
+| 50 Hz 1500 rev/min | 50 Hz 1500 rev/min | 1800 rev/min
+| Designation | Units
+| ½ TA Luft | Best SFC
+| Baseload | Prime
+| Standby | Baseload
+| Prime | Standby
+| Baseload | Prime
+Standby
+| power | power | power | power | power | power | power | power | power
+| Energy in fuel | kW | 1470 | 1926 | 2154 | 1390 | 1749 | 1970 | 1598 | 1995 | 2258
+| Energy in power output (gross) | kW | 566 | 705 | 786 | 566 | 705 | 786 | 614 | 759 | 839
+| Energy to cooling fan | kW | 26 | 26 | 44
+| Energy in power output (net) | kW | 540 | 679 | 760 | 540 | 679 | 760 | 569 | 714 | 794
+| Energy to exhaust | kW | 480 | 665 | 741 | 429 | 500 | 565 | 530 | 635 | 759
+| Energy to coolant and oil | kW | 210 | 280 | 315 | 190 | 280 | 310 | 225 | 309 | 330
+| Energy to radiation | kW | 59 | 77 | 86 | 56 | 70 | 79 | 64 | 80 | 90
+| Energy to charge coolers | kW | 155 | 199 | 226 | 149 | 194 | 230 | 165 | 212 | 240
+| Note: ½ TA Luft figures have been developed to comply with ½ TA Luft as 1986 with 2000 mg/m³ NOx | 5% O2 limits for power generation
+engines.
+| Cooling system | Fan
+| Type ... ... ... ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ...
+..Engine mounted
+| Recommended coolant: 50% inhibited ethylene glycol or 50% | Speed:
+| inhibited propylene glycol and 50% clean fresh water. For | -1500 .. ... ... ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... ...1170 rev/min
+| combined heat and power systems and where there is no likelihood | -1800 .. ... ... ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... ...1404 rev/min
+| of ambient temperature below 10 °C, then clean ‘soft’ water may be | Diameter. ... ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... ... ... ... ...1,2 m
+| used, treated with 1% by volume of Perkins inhibitor in the cooling | Number of blades:
+| system. The inhibitor is available in 1 litre bottles from Perkins. | -Temperate. ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... ... ... ... ... ... . 6
+| Nominal jacket water pressure in crankcase. ... ... ... ... ... 170 kPa | -Tropical . ... ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... ... ... ... ... ... . 8
+| Maximum top temperature (standby) ... ... ... ... ... ... ... ... ... 98 °C | Material... ... ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ...
+... ... ... ... ... Steel
+| Maximum static pressure head on pump.. ... ... ... ... ... ... ... ...7 m | Drive ratio... ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... ... ... ... ..0.78:1
+Draw down capacity.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... .22 litres
+| Maximum permissible restriction to coolant pump flow. ... ..20 kPa | Lubrication system
+Thermostat operating range.. ... ... ... ... ... ... ... ... ... ... .71 - 85 °C
+Ambient cooling clearance (open ElectropaK prime power) based
+| on air temp at fan 3 °C above ambient. | Recommended lubricating oil to conform with the specification of
+| Temperate | API CG4 15W/40
+| Maximum additional restriction (duct allowance) to cooling airflow. | Lubricating oil capacity
+| (TAG2A and TAG3A standby power) and resultant minimum airflow | -sump maximum. ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 113,4 litres
+| Ambient clearance: | Duct allowance
+| Min airflow m³/sec | -sump minimum.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 90,7 litres
+| 50% Glycol | mm H2O
+| rev/min | rev/min | rev/min
+Lubrication oil pressure at rated speed
+| 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | Minimum. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...240 kPa
+| 36 °C | 39 °C | 25 | 25 | 13 | 16 | Oil relief values open.. ... ... ... ... ... ... ... ... ... ... ... ... ... ...300 kPa
+Oil filter spacing.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 40 microns
+| Tropical | Sump drain plug tapping size. ... ... ... ... ... ... ... ... ... ... ... ... ...G1
+| Maximum additional restriction (duct allowance) to cooling airflow. | Oil pump speed and method of drive . ... ... ...1.4 x e rev/min, gear
+(TAG2A and TAG3A standby power) and resultant minimum airflow
+| Ambient clearance: | Duct allowance
+| Min airflow m³/sec | Oil pump flow
+| inhibited coolant | mm H2O | -1500 rev/min . ... ... ... ... ... ... ...
+| ... | ... ... ... ... ... | ... ... 3,7 litres/sec
+| rev/min | rev/min | rev/min | -1800 rev/min . ... ... ... ... ... ... ...
+| ... | ... ... ... ... ... | ... ... 4,4 litres/sec
+| 1500 | 1800 | 1500 | 1800 | 1500 | 1800
+| Oil consumption as a precentage | of
+| full load fuel | consumption less
+| 50 °C | 50 °C | 13 | 20 | 20 | 22
+| than ... ... ... ... ... ... ... ... ... ... ... | ...
+| ... ... ... ... ... | ... ... ... ... ..0.25%
+| The above information at 1500 rev/min applies for ½ TA Luft and | Normal operating angles
+| Best SFC ratings. | Front and rear. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 5°
+| Radiator | Side tilt ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 10°
+Face area.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...2,569 m°
+| Rows and materials... ... ... ... ... ... ... ... ... ...3 rows of brass tubes | Electrical system
+Gills per inch and material
+| -jacket water.. ... ... ... ... ... ... ... ... ... ... ... | Copper fin at 14 gills/in
+Type ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...Insulated return
+| -charge air section. ... ... ... ... ... ... ... ... ... | Copper fin at 10 gills/in | Alternator... .. 40 amps at 28 volts, stabilised output at 20 °C ambient
+| Width and height of | matrix | Starter motor .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .7,5 kW
+Number of teeth on flywheel... ... ... ... ... ... ... ... ... ... ... ... ... ..190
+| -height... ... ... ... ... ... ... ... | ... ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ..1600 mm | Number of teeth on starter motoer . ... ... ... ... ... ... ... ... ... ... ... 12
+| -width. ... ... ... ... ... ... ... ... | ... ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ..1606 mm | Minimum cranking speed ... ... ... ... ... ... ... ... ... ... ... .120 rev/min
+| Weight (dry) radiator . ... ... | ... ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... .. 570 kg | Pull in current of starter motor solenoid.. ... ... .30 amps at 24 volts
+| Total coolant capacity ... ... | ... ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ...105 litres | Hold in current of starter motor solenoid ... ... ...9 amps at 24 volts
+| Pressure cap setting . ... ... | ... ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... ..70 kPa | Engine stop solenoid.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... 24 volts
+Pull in current of stop solenoid ... ... ... ... ... ... .60 amps at 24 volts
+| Coolant jacket data | Units | 1500 | 1800
+| rev/min | rev/min
+| Coolant | flow
+| l/s | 10 | 12
+| Coolant | exit temperature (max)
+| °C | 98 | 98
+| Coolant | entry temperature (min)
+| °C | 70 | 70
+Charge cooler, integral with radiator
+Face area.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...1,622 m²
+Coolant pump
+Speed and method of drive... ... ... ... ... ... ... .1.4 x e rev/min Gear
+| Starting requirements | Fuel consumption gross (Best
+SFC)
+Temperate and Tropical
+| Temperature range | g/kW/h
+l/h
+| Oli: | CG4 15w/40 | 4006-23TAG2A | 1500 | 1800 | 1500 | 1800
+| Starter: | 1 x 24 volts
+| Standby | 210 | 226 | 173 | 199
+| Battery: | 2 | x 12v x Ah 143
+| Prime | 209 | 222 | 157 | 177
+| To 10 °C (50 °F) | max. breakaway:
+| -current | 1000 amps
+| Baseload | 210 | 210 | 127 | 136
+| -cranking current | 600 amps | 75% Prime | 211 | 212 | 121 | 129
+| -aids | Not necessary
+| 50% Prime | 213 | 212 | 83 | 90
+4006-23TAG3A
+| Notes: | Standby | 212 | 230 | 194 | 224
+| z | The battery capacity is defined by the 20 hour rate at 0 °C
+| Prime | 210 | 226 | 172 | 200
+| z | The oil specification should be for the minimum ambient
+| Baseload | 208 | 213 | 137 | 152
+| temperature as the oil will not be warned by the immersion | 75% Prime | 210 | 214 | 130 | 144
+| heater | 50% Prime | 213 | 205 | 90 | 96
+| z | The breakaway current is dependant on the battery capacity
+available. Cables should be capable of handling the transient
+| currrent which may be up to double the steady cranking | Induction system
+current.
+| Maximum air intake restriction | of engine
+| Fuel system | -clean filter... ... ... ... ... ... ... ... ... ... ... ... | ... ... ... ... . 127 mm H2O
+| -dirty filter. ... ... ... ... ... ... ... ... ... ... ... ... | ... ... ... ... ..380 mm H2O
+| Recommended fuel ... . To conform to BS2869 1998 Class A1, A2 | -air filter type ... ... ... ... ... ... ... ... ... ... ...
+... ... ... ... ... ..dry - paper
+Type of injection system ... ... ... ... ... ... ... ... ... ... .Direct injection
+| Fuel injector ... ... ... ... ... ... ... ... ... ... ... ... Combined unit injector | Exhaust system
+Fuel injector pressure
+.. ... ... ... ... ...220 ATS (NOP) 1400 bar maximum operating pressure
+Exhaust outlet size (internal)... ... ... ... ... ... ... ... ... .2 x 152,4 mm
+Delivery
+| -1500 rev/min. ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 660 litres/hour | Exhaust back pressure for total system
+| -1800 rev/min. ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 810 litres/hour | -TAG2A ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..610 mm H2O
+| Fuel delivery pump pressure.. ... ... ... ... ... ... ... ... ... ... ...300 kPa | -TAG3A ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..610 mm H2O
+| Fuel lift pump maximum suction head ... ... ... ... ... ... ... ... ... 2.5 m | For recommended pipe sizes see the Installation Manual.
+Fuel return maximum pressure head
+| ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 3m above fuel delivery pump | Engine mounting
+Fuel filter spacing... ... ... ... ... ... ... ... ... ... ... ... ... ... ...10 microns
+Governor type ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... Electrionic
+| Fuel consumption gross (½ TA | Luft)
+Maximum additional load applies to flywheel due to all rotating
+components. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 650 kg
+| Temperate and Tropical | Position of engine centre of gravity (wet):
+| g/kW/h | l/h | -forward of the rear face of the crankcase... ... ... ... ... ... ..625 mm
+| 4006-23TAG2A | 1500 | 1800 | 1500 | 1800 | -above the crankdshaft centre line.. ... ... ... ... ... ... ... ... ..140 mm
+| Standby | 213 | 226 | 176 | 200
+| Prime | 213 | 221 | 159 | 176
+| Baseload | 205 | 210 | 127 | 135
+| 75% Prime | 210 | 212 | 119 | 129
+| 50% Prime | 208 | 212 | 79 | 90
+4006-23TAG3A
+| Standby | 222 | 230 | 203 | 224
+| Prime | 214 | 226 | 175 | 200
+| Baseload | 207 | 213 | 139 | 152
+| 75% Prime | 213 | 214 | 132 | 145
+| 50% Prime | 213 | 205 | 88 | 96
+| CENTRE OF GRAVITY | EXHAUST OUTLETS | 4006-23TAG2A and 4006-23TAG3A - Left hand side view
+| CENTRE OF GRAVITY | NOTE: CUSTOMER CONNECTION
+| ENGINE BREATHER OUTLET | TO
+| ENGINE AND RADIATOR | ENGINE ONLY (WET)
+| SUIT ø50.8 (2") INSIDE HOSE | MUST BE SUFFICIENTLY SUPPORTED
+| (WET) | TO ENSURE THAT NO LOAD IS
+PLACED ON THE TURBOCHARGERS
+| 3027 | OVERALL
+2106
+| FUEL COOLER | 1650.5
+CONNCTIONS G3/4
+1380.5
+AIR FLOW
+ENGINE PROTECTION
+| SWITCH | TIMING MARK
+VIEWING HOLE
+| FAN BELT | CENTRE-LINE
+| TENSIONER SCREW | CRANKSHAFT
+| 730 | 220
+| 25 | 25
+ENGINE
+MOUNTINGS
+352
+| 624 | REAR FACE
+FLYWHEEL HOUSING
+| FAN GUARD BELT GUARD | ( | 1310.5
+)
+| AND DAMPER GUARD | REAR FACE
+| 1493 | CRANKCASE
+| SHOWN CHAIN-DOTTED | FRONT FACE
+| CRANKCASE | LEFT
+| SIDE | ELEVATION
+4006-23TAG2A and 4006-23TAG3A - Front view
+TURBOCHARGERS
+CENTRE-LINE
+| CRANKSHAFT | AIR CLEANER
+| B | RESTRICTION INDICATORS
+CENTRE-LINE
+| EXH. OUTLETS | 645 | 786 | 406
+AIR CLEANER
+| 17.5 | ELEMENT REMOVAL
+REMOVABLE
+LIFTING
+PLATES
+| 1125 | A | 16 - M12 x 1.75 x 21 DEEP
+| 1035 | EQUI-SPACED ON ø679.45
+| PC | (26.75")
+1964
+| OVERALL | 6 - M16 x 2.0 x 30 DEEP
+| EQUI-SPACED ON ø542.93 | PC | (21.375")
+A
+549
+| 68 | 179.5
+CRANKSHAFT
+| SUMP | CENTRE-LINE
+ROTATION
+| REMOVAL | CRANKSHAFT | 359
+SUMP WIDTH
+(MAX.)
+| REAR | ELEVATION
+| (HIDDEN) TO SUIT ø12.7 OUTSIDE STEEL TUBE | 4006-23TAG2A and 4006-23TAG3A - Right hand side view
+MAXIMUM RETURN HEAD = 18 m
+| FRONT FACE | DUCT FIXING FACE
+| CRANKCASE | 921
+G3/8
+| AIR CLEANER | LUBRICATING OIL
+| 2-OFF | CONNECTION | 238 | 4
+(FUEL INLET)
+| 5 | LUBRICATING OIL
+| (FUEL RETURN) | FILLER
+| 228.6 | (9") OUTSIDE
+| AIR CLEANER INLET | 24VDC ALTERNATOR
+FAN BELT INSPECTION
+COVER
+FUEL INLET
+| 1/8 NPSF | CONNECTION
+| LUBRICATING OIL | FUEL FILTER /
+| PRESSURE CONNECTION | WATER SEPARATOR
+CENTRE-LINE
+CRANKSHAFT
+517
+| 24VDC ELECTRIC | (OIL DRAIN)
+STARTER
+| LUBRICATING | OIL FILTER
+| 3-OFF | FUEL LIFT PUMP
+STARTER RELAY
+| 3/8 NPSF | 441.5
+| FUEL HAND | G 1/2 DRAIN
+| LUBRICATING OIL | PRIMING PUMP
+| TEMPERATURE CONNECTION | G1 LUBRICATING
+| LUBRICATING OIL | OIL DRAIN (BOTH
+SIDES)
+LEVEL INDICATOR
+| RIGHT | SIDE
+ELEVATION
+4006-23TAG2A and 4006-23TAG3A - Rear view
+G 1/2 VENT
+| CENTRE-LINE | ø27 LIFTING HOLE
+| CRANKSHAFT | ENGINE ONLY
+| FUEL RETURN | 24VDC STOP SOLENOID
+| CONNECTION | (ENERGISED TO RUN)
+1606
+MATRIX
+| RADIATOR FILLER CAP | 569 | 803
+| 164 | FUEL COOLER
+| MANUAL STOP LEVER | CONNECTIONS
+| 14 - | ø 11
+200
+| A | 220
+| 735 | 220
+1600
+MATRIX
+220
+| 175 | 220
+200
+343
+| 183 | 10 | 838
+| 1676 CRS | CENTRE-LINE
+| FUEL INLET CONNECTION | CRANKSHAFT
+| TO SUIT ø15 OUTSIDE STEEL TUBE | 853
+| IF FUEL TANK OUTLET IS LOWER THAN | 1706
+| LIFT PUMP INLET A NON-RETURN VALVE | OVERALL
+MUST BE FITTED AT FUEL TANK OUTLET
+MAXIMUM LIFT = 2.5 m
+FRONT ELEVATION
+Typical Load Acceptance (cold)
+At 1500 rev/min
+| Initial Load Acceptance | 2nd Load Application
+| When engine reaches rated | speed
+| Immediately after engine has recovered to | rated speed
+| (15 seconds maximum after | engine starts
+| to | crank | (5 seconds after initial load application)
+| Prime | Load kWm
+| Transient | Frequency
+| Prime | Load kWm
+| Transient | Frequency
+| Engine type | Power %
+| (kWe) Net | Frequency
+| recovery time | Power %
+| (kWe) Net | Frequency
+recovery time
+| Deviation % | seconds
+| Deviation % | seconds
+| 4006-23TAG2A | 69 | 426 (400) | ≤ -10 | 5 | 31 | 194 (184) | ≤ -10 | 5
+| 4006-23TAG3A | 66 | 448 (421) | ≤ -10 | 5 | 34 | 231 (219) | ≤ -10 | 5
+At 1800 rev/min
+| Initial Load Acceptance | 2nd Load Application
+| When engine reaches rated | speed
+| Immediately after engine has recovered to | rated speed
+| (15 seconds maximum after | engine starts
+| to | crank | (5 seconds after initial load application)
+| Prime | Load kWm
+| Transient | Frequency
+| Prime | Load kWm
+| Transient | Frequency
+| Engine type | Power %
+| (kWe) Net | Frequency
+| recovery time | Power %
+| (kWe) Net | Frequency
+recovery time
+| Deviation % | seconds
+| Deviation % | seconds
+| 4006-23TAG2A | 70 | 447 (412) | ≤ -10 | 5 | 30 | 193 (180) | ≤ -10 | 5
+| 4006-23TAG3A | 67 | 483 (454) | ≤ -10 | 5 | 33 | 232 (221) | ≤ -10 | 5
+| The above complies with requirements of Classification 3 | & 4 of ISO 8528 - 12 and G2 operating limits | stated in ISO 8528 - 5.
+| The above figures were obtained under test conditions as | follows:
+| Engine block temperature. ... ... ... ... ... ... ... ... ... ... ... ... | ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...
+| ... ... ... ... ... ... ... ... ... ... | .. | 45 °C
+| Alternator efficiency... ... ... ... ... ... ... ... ... ... ... ... ... ... ... | ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...
+| ... ... ... ... ... ... ... ... ... ... | ... | 94%
+| Minimum ambient temperature . ... ... ... ... ... ... ... ... ... ... | ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...
+| ... ... ... ... ... ... ... ... ... ... | .. | 10 °C
+Isochronous governing
+| Under frequency roll off (UFRO) set to . ... ... ... ... ... ... ... | ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... | ... ... 1 Hz below rated frequency
+| Typical alternator inertia ... ... ... ... ... ... ... ... ... ... ... ... ... | ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... | ... ... ... ... ... ... ... ... ... ...20 kgm²
+All tests were conducted using an engine installed and serviced to Perkins Engines Company Limited recommendations.
+The information given on this Technical Data Sheet is for standard engines, and for guidance only. For ratings other than shown
+contact the Applications department.
+Noise levels
+The figures for total noise levels are typical for an engine running at Prime Power rating in a semi-revernerant environment and measured
+at a distance of one metre from the periphery of the engine.
+Octave analysis
+The following histograms show an octave band analysis at the position of the maximum noise level.
+| Total noise level | re: -20 x 10–6 pa
+Sound pressure level
+| Speed 1500 rev/min ... ... ... ... ... | ... ... ... ... ... ... ... ... ... ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ...
+| Ambient | noise
+| level | 79 | dBA 4006TAG2A/3A
+| Octave analysis performed at the | position of maximum noise.
+| 4006TAG2A/3A - Temperate | POSITION 1
+| 1500 | rev/min | 104,0 - dBA | 4006TAG2A
+| 1800 | rev/min | 109,0 - dBA | 4006TAG2A
+| 1500 | rev/min | 104,0 - dBA | 4006TAG3A
+| 1800 | rev/min | 109,0 - dBA | 4006TAG3A
+| POSITION 7 | POSITION 2
+| 1500 | rev/min | 105,5 - dBA | 4006TAG2A | 1500
+| rev/min | 105,5 - dBA | 4006TAG2A
+| 1800 | rev/min | 107,5 - dBA | 4006TAG2A
+| F | 1800
+| rev/min | 108,5 - dBA | 4006TAG2A
+| 1500 | rev/min | 106,0 - dBA | 4006TAG3A | 1500
+| rev/min | 106,0 - dBA | 4006TAG3A
+| 1800 | rev/min | 108,0 - dBA | 4006TAG3A | 1800
+| rev/min | 109,0 - dBA | 4006TAG3A
+| POSITION 6 | POSITION 3
+| 1500 | rev/min | 107,5 - dBA | 4006TAG2A | 1500
+| rev/min | 108,5 - dBA | 4006TAG2A
+| 1800 | rev/min | 109,0 - dBA | 4006TAG2A | 1800
+| rev/min | 110,0 - dBA | 4006TAG2A
+| 1500 | rev/min | 108,0 - dBA | 4006TAG3A | 1500
+| rev/min | 109,0 - dBA | 4006TAG3A
+| 1800 | rev/min | 110,0 - dBA | 4006TAG3A | 1800
+| rev/min | 110,0 - dBA | 4006TAG3A
+| POSITION 5 | R | POSITION 4
+| 1500 | rev/min | 106,5 - dBA | 4006TAG2A | 1500
+| rev/min | 107,0 - dBA | 4006TAG2A
+| 1800 | rev/min | 107,5 - dBA | 4006TAG2A | 1800
+| rev/min | 107,5 - dBA | 4006TAG2A
+| 1500 | rev/min | 107,0 - dBA | 4006TAG3A | 1500
+| rev/min | 107,5 - dBA | 4006TAG3A
+| 1800 | rev/min | 108,0 - dBA | 4006TAG3A | 1800
+| rev/min | 108,0 - dBA | 4006TAG3A
+| 4006TAG2A | 4006TAG3A
+| 1500 | rev/min
+| at position | 7 | 1500
+| rev/min | at position | 7
+| 120 | 120
+| 110 | 110
+| Noise level - dB | 100
+| Noise level - dB | 100
+| 90 | 90
+| 80 | 80
+| 70 | 70
+| 60 | 31.5 | 63 | 125 | 250 500 | 1K | 2K | 4K | 8K | 16K
+| Hz | 60 | 31.5 | 63 | 125 | 250 500 | 1K | 2K | 4K | 8K 16K
+Hz
+| 4006TAG2A | 4006TAG3A
+| 1800 | rev/min
+| at position | 7 | 1800
+| rev/min | at position | 7
+| 120 | 120
+| 110 | 110
+| dB | dB
+| - | 100
+| - | 100
+| level | 90
+| level | 90
+| Noise | 80
+| Noise | 80
+| 70 | 70
+| 60 | 31.5 | 63 | 125 | 250 500 | 1K | 2K | 4K | 8K 16K Hz | 60 | 31.5 | 63 | 125 | 250 500 | 1K | 2K | 4K | 8K 16K Hz
+| 4006TAG2A/3A - Tropical | POSITION 1
+| 1500 | rev/min | 108,0 - dBA | 4006TAG2A
+| 1800 | rev/min | 111,0 - dBA | 4006TAG2A
+| 1500 | rev/min | 108,0 - dBA | 4006TAG3A
+| 1800 | rev/min | 111,0 - dBA | 4006TAG3A
+| POSITION 7 | POSITION 2
+| 1500 | rev/min | 106,5 - dBA | 4006TAG2A | 1500
+| rev/min | 106,0 - dBA | 4006TAG2A
+| 1800 | rev/min | 108,0 - dBA | 4006TAG2A
+| F | 1800
+| rev/min | 109,0 - dBA | 4006TAG2A
+| 1500 | rev/min | 107,0 - dBA | 4006TAG3A | 1500
+| rev/min | 106,0 - dBA | 4006TAG3A
+| 1800 | rev/min | 109,0 - dBA | 4006TAG3A | 1800
+| rev/min | 110,0 - dBA | 4006TAG3A
+| POSITION 6 | POSITION 3
+| 1500 | rev/min | 106,5 - dBA | 4006TAG2A | 1500
+| rev/min | 108,0 - dBA | 4006TAG2A
+| 1800 | rev/min | 110,0 - dBA | 4006TAG2A | 1800
+| rev/min | 111,0 - dBA | 4006TAG2A
+| 1500 | rev/min | 107,0 - dBA | 4006TAG3A | 1500
+| rev/min | 108,0 - dBA | 4006TAG3A
+| 1800 | rev/min | 110,0 - dBA | 4006TAG3A | 1800
+| rev/min | 112,0 - dBA | 4006TAG3A
+| POSITION 5 | R | POSITION 4
+| 1500 | rev/min | 107,0 - dBA | 4006TAG2A | 1500
+| rev/min | 106,0 - dBA | 4006TAG2A
+| 1800 | rev/min | 109,5 - dBA | 4006TAG2A | 1800
+| rev/min | 108,0 - dBA | 4006TAG2A
+| 1500 | rev/min | 107,0 - dBA | 4006TAG3A | 1500
+| rev/min | 106,0 - dBA | 4006TAG3A
+| 1800 | rev/min | 111,0 - dBA | 4006TAG3A | 1800
+| rev/min | 109,0 - dBA | 4006TAG3A
+| 4006TAG2A | 4006TAG3A
+| 1500 | rev/min
+| at position | 7 | 1500
+| rev/min | at position | 7
+| 120 | 120
+| 110 | 110
+| dB | dB
+| - | 100
+| - | 100
+| level | 90
+| level | 90
+| Nois e | 80
+| Nois e | 80
+| 70 | 70
+| 60 | 31.5 | 63 | 125 | 250 500 | 1K | 2K | 4K | 8K | 16K
+| Hz | 60 | 31.5 | 63 | 125 | 250 500 | 1K | 2K | 4K | 8K 16K
+Hz
+| 4006TAG2A | 4006TAG3A
+| 1800 | rev/min
+| at position | 7 | 1800
+| rev/min | at position | 7
+| 120 | 120
+| 110 | 110
+| dB | dB
+| - | 100
+| - | 100
+| level | 90
+| level | 90
+| Noise | 80
+| Noise | 80
+| 70 | 70
+| 60 | 31.5 | 63 | 125 | 250 500 | 1K | 2K | 4K | 8K | 16K
+| Hz | 60 | 31.5 | 63 | 125 | 250 500 | 1K | 2K | 4K | 8K 16K
+Hz
+The information given on this Technical Data Sheet are for standard ratings only. For ratings other than those shown, please
+contact Perkins Engines Company Limited, Stafford.
+| 4000 Series | 4006-23TAG2A
+4006-23TAG3A
+ENGINE AND RADIATOR MOUNTING DETAIL
+4006-23 TAG2A and 4006-23 TAG3A electropak
+This drawing is for guidance only.
+| The General Arrangement drawing is available from Perkins Engines | Company
+| Limited | Publication No. TPD1512E, Issue 4. © Perkins Engines Company Limited.
+All dimensions are in millimeters.
+| @Perkins® | Distributed by
+Perkins Engines Company Limited
+Peterborough PE1 5NA United Kingdom
+Telephone +44 (0) 1733 583000
+Fax +44 (0) 1733 582240
+www.perkins.com
+All information in the document is substantially correct at the time
+of printing but may be subsequently altered by the company.

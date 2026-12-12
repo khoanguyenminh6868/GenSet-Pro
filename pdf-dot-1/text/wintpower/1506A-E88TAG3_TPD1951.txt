@@ -1,0 +1,374 @@
+| 1506A-E88TAG3 | 1500
+250 kWm standby @ 1500 rpm
+| 284 kWm standby @ 1800 rpm | Series
+| Basic technical data | Centre of gravity
+| Number of cylinders. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. ... .. ... .6 | Forward of rear face of cylinder block.. ... ... ... ... ... ... ... .... . . . ..413 mm
+| Cylinder arrangement .. ... ... ... ... ... ... ... ... ... ... ... .. .. . .. .. . .. .. . .In-line | Above crankshaft centre line.. ... ... ... ... ... ... ... .... . . . .. . . . .. . . . ..231 mm
+| Cycle ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. . . .. . . ..4 stroke | Offset RHS of centre line ... ... ... ... ... ... ... ... ... ... ... .... . . . .. . . . .. . .-1 mm
+| Induction system.. ... .. . .. .. . .. .. . .. . Air to air after cooled, turbocharged | Performance
+| Compression ratio ... ... ... ... ... ... ... ... ... .... .. . .. . ... ... ... ... ... ... .16.1:1 | All ratings certified to within . ... ... ... ... ... ... ... ... ... ... ... ..... . . . .. . . ± 3%
+| Bore . ... ... ... ... ... ... ... ... ... ... ... ... ... ..... . . . ... ... 112 mm (4.41 inches) | Speed variation at constant load... ... ... ... ... ... ... ... ... ... .. .. .. . ± 0.25%
+| Stroke .. ... ... ... ... ... ... ... ... ... ... ... ... .. .. ... ... ... 149 mm (5.87 inches) | Note: | Data based on ISO/TR14396, SAE J1995 3.1, ISO3046-1.
+| Displacement... ... ... ... ... ... ... ... ... ... ..... . ... .. 8.8 litres (537.0 inches³) | Note: | Engine speed control in accordance with BS5514 pt.4;
+| Direction of rotation.. .. . .. .. . .. .. . .. .. . .. .. . Anticlockwise facing flywheel | ISO3046-4 and ISO8528-5
+| Firing order (number 1 cylinder furthest from flywheel) .... .1, 5, 3, 6, 2, 4 | Note:
+Electrical ratings are based on average alternator efficiency
+| Estimated total weight of ElectropaK (dry) ... ... ... ... . .. . . .. ... ... 1135 kg | and are for guidance only
+| Estimated total weight of ElectropaK (wet)... ... ... ... ... .... .. . . . ..1201 kg | Test conditions
+| Overall dimensions | Air temperature . ... ... ... ... ... ... ... ... ... ... ... ... .. ... .. ... ... ... ... ... . 25°C
+| Length, front of radiator to rear of air cleaner .. ... ... .. ... .. ... ... 1941 mm | Barometric pressure.. ... ... ... ... ... ... ... .... .. ... . ... ... ... ... ... ... 100 kPa
+| Width ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. .. .. . .... ... ... 1013 mm | Relative humidity... ... ... ... ... ... ... ... ... ... ..... .. .. . ... ... ... ... ... ... .. 35%
+| Height, including radiator support brackets . ... ... ... .... . . . . . ... 1366 mm | Air inlet restriction at maximum power (nominal) .. ... ... | . ... ... 3.7 kPa
+| Moments of rotational inertia (mk²) | Exhaust back pressure at maximum power (nominal) .. .... .. . ... 10 kPa
+| Engine . ... ... ... ... ... ... ... ... ... ... ... ... ..... . . . .. . . . .. . . . .. . . . .0.7361 Nms² | Fuel temperature (inlet pump)... ... ... ... ... ... ... ... ... ... ..... .. ... ... . 40°C
+| Flywheel SAE14 .. ... ... ... ... ... ... ... ... .... . . . .. . . . .. . . . .. . . . .. 1.667 Nms² | Note:
+If the engine is to operate in ambient conditions other than
+those of the test conditions, suitable adjustments must be
+made for these changes.
+For full details, contact Perkins Technical Service Department.
+1 of 12
+Publication No. TPD1951, December 2014.
+| Copyright © 2014 Perkins Engines Company Limited, all rights | Perkins Engines Company Limited
+| reserved. No part of this document may be reproduced in any form | Peterborough, PE1 5FQ, United Kingdom
+| or by any means, without prior written permission of Perkins Engines | Tel: +44 (0)1733 583000
+| Company Limited. The information in this document is substantially | Fax: +44 (0)1733 582240
+| correct at the time of printing and may be altered subsequently. | www.perkins.com
+General installation
+1506A-E88TAG3
+| Type of operation | and application
+| Designation | Units
+| Standby Power | Prime Power
+| Standby Power | Prime Power
+| 50 Hz | @ | 1500
+| rpm | 60 Hz
+| @ | 1800
+rpm
+| Gross engine power | kWb | 258 | 236 | 297 | 270
+| Fan power | kWm | 8 | 8 | 13 | 13
+| ElectropaK nett engine power | kWm | 250 | 228 | 284 | 257
+| Gross BMEP | kPa | 2345 | 2145 | 2250 | 2045
+| m³/min | 15.0 | 14.1 | 19.8 | 18.6
+Combustion air flow
+| kg/hr | 1063 | 1001 | 1402 | 1314
+| Exhaust gas temperature after turbo | °C | 558 | 537 | 496 | 477
+(Max.)
+| m³/min | 40.4 | 37.5 | 48.9 | 45.3
+Exhaust gas flow, wet
+| kg/hr | 1115 | 1048 | 1462 | 1368
+| Boost pressure ratio | 3 | 2.8 | 3.3 | 3
+| Overall thermal efficiency | (nett)
+| % | 42 | 42 | 42 | 42
+| Mean piston speed | m/s | 7.4 | 7.4 | 8.9 | 8.9
+| Engine coolant flow | l/min | 140 | 140 | 190 | 190
+| Cooling fan air flow | m³/min | 370 | 370 | 482 | 482
+| kWe | 220 | 200 | 250 | 225
+| Typical Genset electrical output (0.8pf) | kVA | 275 | 250 | 313 | 281
+| Assumed alternator efficiency | % | 90 | 90 | 90 | 90
+Energy balance
+| Standby Power | Prime Power
+| Standby Power | Prime Power
+| Designation | Unit
+| 50 Hz | @ | 1500
+| rpm | 60 Hz
+| @ | 1800
+rpm
+| Energy | in
+| fuel | kWt | 590 | 560 | 688 | 634
+| Energy | in
+| power output | (at
+| shaft) | kWb | 250 | 228 | 284 | 257
+| Energy | to
+| coolant | kWt | 112 | 110 | 120 | 115
+| Energy | to
+| exhaust | kWt | 170 | 168 | 204 | 191
+| Energy | to
+| ACC | kWt | 35 | 31 | 55 | 46
+| Energy | to
+| cooling fan | kWm | 8 | 8 | 13 | 13
+| Energy | to
+| radiation | kWt | 15 | 15 | 12 | 12
+| Note: | The above data is based
+| on | 42,770KJ/Kg
+| calorific value for diesel | conforming to specification | BS2869 Class A2.
+Rating definitions
+Prime power
+Variable load. Unlimited hours usage with an average load of 70% of the published prime power rating. A 10% overload is available
+for 1 hour in every 12 hour of operation.
+Standby power
+Variable load. Limited to 500 hours annual usage up to 300 hours of which may be continuous running. No overload is permitted.
+2 of 12
+Publication No. TPD1951, December 2014.
+| Copyright © 2014 Perkins Engines Company Limited, all rights | Perkins Engines Company Limited
+| reserved. No part of this document may be reproduced in any form | Peterborough, PE1 5FQ, United Kingdom
+| or by any means, without prior written permission of Perkins Engines | Tel: +44 (0)1733 583000
+| Company Limited. The information in this document is substantially | Fax: +44 (0)1733 582240
+| correct at the time of printing and may be altered subsequently. | www.perkins.com
+| Cooling system | Normal operating angles:
+| Total coolant capacity.. ... ... ... ... ... ... ... ... ... ... ... ... ... . . . .. . . .29.6 litres | Front and rear.. ... ... ... ... ... ... ... ... ...
+| ... ... ... ... ... . . . .. . ... ... | ... ...
+| ... | ± | 7°
+| Engine ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .... . . . .. . . 13.9 litres | Side tilt. ... ... ... ... ... ... ... ... ... ... ... ...
+| ... ... ... ... ... ... ... .... .. | ... ...
+| ... | ± | 7°
+| Radiator .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .... . . . .. . . 12.6 litres | Fuel system
+Pipes and hoses . ... ... ... ... ... ... ... ... ... ... ... ... ... .. .. .. ... .. .. 3.08 litres
+| Maximum top tank temperature .. ... ... ... ... ... ... ... ... ... ... .. . . . .. . .107°C | Recommended fuel to conform to BS | 2869 1998 CLASS A2
+or
+| Maximum static pressure head on pump. ... ... ... ... ... ... ... .. .. ..N/AkPa | BSEN590.
+Thermostat operating range ... ... ... ... ... ... ... ... ... ... ..... . . .. . 87 - 98°C
+| Coolant flow, against 30 kPa restriction @ 1500 rpm .. .. .. .140 litres/min | Injection system ... ... ... ... ... .... . . . .. . . ... ... ... ... ... ... ... ... ... ... ... Direct
+| Coolant flow, against 30 kPa restriction @ 1800 rpm .. .. .. .190 litres/min | Injector type... ... ... .. ... .. ... .. ... .. ... .. ... .. ... ... ... ... ... ... ... ... ... ... ... .
+| Maximum temperature rise across the engine ... ... ... ... ..... . . ... .N/A°C | .. ... ... ... ... Hydraulically Actuated Electronically Controlled Unit Injector
+Governor type ... ... ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .... Electronic
+| Radiator | Injector pressure ... ... ... ... ... .... . . . .. . . ... ... ... ... ... ... ... ... ... ...185 MPa
+| Radiator face area... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. .. . .. ...0.49 m² | Lift pump type ... ... ... ... ... ... ... ... ... .. .. .. ... .. ... .. ... .. ... ... ... ... ..Gear
+| Number of rows and material .. ... ... .. .. ... .. ... .. ... ... ... . 4 /Aluminium | Lift pump fuel delivery @ 1500 rpm .. ... ... ... .. . . . .. . . . .... ... 38 litres/hour
+| Fins per inch and material ... ... ... ... ... ... ... ... .... .. ... .. ... . ... ... .10 FPI | Lift pump delivery pressure... ... ... ... ... ... ... ... ... .... ... ... 140-655 kPa
+| Pressure cap setting (min)... ... ... ... ... ... ... .. .. .. . ... ... ... ... ... ..110 kPa | Maximum suction head at pump inlet ... ... ... ... ... ... ... ... .... . . . 60.9 kPa
+| Charge cooler | Maximum static pressure head. ... ... ... ... ... ... ... ... ... ... ... .. .. ... . 79 m
+Maximum fuel inlet temperature. ... ... ... ... ... ... ... ... ... ... ... .. .. . .. . 4°C
+| Face area ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .... .. . .. .. . ... .0.26 m² | Fuel filter spacing.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... .... . . .. . 4 Microns
+| Number of rows and material .. ... ... ... ... .. . . .. . . . .. . . . .. . . 2 /Aluminium | Tolerance on fuel consumption.. . . . .. . . . .. . . . .. . . . .. . . . .. . . . .. . . . .. . . . ± 5%
+Fins per inch and material ... ... ... ... ... ... ... ... . . . .. . . . .. .. ... ... ... .10 FPI
+| Width and height of matrix | Fuel consumption
+| Height .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . . . .. . .. 1172 mm | Note:
+| A ll figures based on gross engine | power and assumed fuel
+| Width ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..... .. .. . .. ... 900 mm | density of 0.85 kg/litre.
+| Weight of cooling pack (dry) ... ... ... ... ... ... ... ... ... ..... .. .. . .. .. . ... .84 kg | 1506A-E88TAG3
+| Coolant pump | 1500 rpm | 1800
+rpm
+| Method of drive ... ... ... .... .. ... | . ... ... ... ... ... ... ... ... ... ... ... ..Belt driven
+Rating
+| Fan type/details | g/kWh
+| litres/hr | g/kWh
+litres/hr
+| Diameter .. ... ... . ... ... ... ... ... ... ... ... ... ... ... ... ... ...813 mm (32 inches) | Standby | 199.9 | 60.7 | 199.5 | 69.8
+| Drive ratio ... ... ... ... ... ..... .. ... . ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 1:1 | Prime | 199.4 | 55.5 | 198.5 | 63.1
+| Material ... ... ... ... ... ... ..... .. .. . . ... ... ... ... ... ... ... ... ... ... ... ... ... Plastic | 75% prime | 199.3 | 41.6 | 199.3 | 47.5
+Number of blades ... ... ... ... ... ..... . . .. . . ... ... ... ... ... ... ... ... ... ... ... ... .9
+| Pusher/puller ... ... ... ... ... ..... . . .. . ... ... ... ... ... ... ... ... ... ... ... ... Pusher | 50% prime | 207.9 | 28.9 | 208.4 | 33.1
+Cooling fan air flow @ 1500 rpm ... ... ... ... ... ....... ... . ... ... ... 370 m3/min
+| Cooling fan air flow @ 1800 rpm . ... .. . . .. ... ... ... ... ... ... ... .482 m³/min | Induction system
+| Duct Allowance | Maximum air intake restriction of engine:
+| Ambient cooling clearance (standby power) based on air | Clean filter. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .... .. .. . .. . ... 3.7 kPa
+| temperature at fan of 7°C above the ambient. | Dirty filter... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .... .. ... .. . ... ... 6.2 kPa
+| Maximum additional restriction (duct allowance) to cooling airflow | Induction indicator setting . ... ... ... ... ... ... ... ... .. ... .. ... ... ... ... . 7.5 kPa
+| and resultant minimum airflow. | Air filter type .. ... ... ... ... ... ... ... ... ... ... ... . . . .. .. ... ... Dry paper element
+| Description | @ 1500 rpm | @ 1800 rpm
+| Ambient clearance | 51°C | 54°C
+| Duct allowance | 125 Pa
+| Minimum airflow at conditions | 370 m³/min | 482 m³/min
+3 of 12
+Publication No. TPD1951, December 2014.
+| Copyright © 2014 Perkins Engines Company Limited, all rights | Perkins Engines Company Limited
+| reserved. No part of this document may be reproduced in any form | Peterborough, PE1 5FQ, United Kingdom
+| or by any means, without prior written permission of Perkins Engines | Tel: +44 (0)1733 583000
+| Company Limited. The information in this document is substantially | Fax: +44 (0)1733 582240
+| correct at the time of printing and may be altered subsequently. | www.perkins.com
+| Lubrication system | Cold start recommendations at -20°C
+| Total lubrication system capacity (dry engine) ... ... ... ... .. .. . .. .. 41 litres | Oil SAE . ... ... ... ... ... ... ... ... ... ... .... . . . .. . ... ... ... ... ... ... ... ... ... 0W-30
+| Total lubrication system capacity (oil change). ... ... ... ... . .. . . . .. 39 litres | Starter type... ... ... ... ... ... ... ... ... ... ... ... .. .. ... .. ... | ... ... ... .1 x 24 volts
+| Sump capacity only . ... ... ... ... ... ... ... ... ... ... ... ... ... .. . . . .. . . . ..36 litres | Battery... ... ... ... ... ... ... ... ... ... ... ..... . . . .. . . . .. . . . .. . . . .. ... ... ... .24 volts
+| Oil temperature (in sump) maximum... ... ... ... ... ... ... ... .. .. . .. ... .120°C | Max. breakaway current ... ... ... ... ... ... ... ... ... ... ... ....... ... ... .998 amps
+| Oil temperature (in sump) normal continuous operation . ... . . . ... .115°C | Cranking current... ... ... ... ... ... ... ... ... ... ... ... .. . . .. . . ... ... ... .243 amps
+| Lubricating oil pressure at bearings. ... ... ... ... ... .. . . . .. . . . . ... .. 370 kPa | Starting aids
+| Minimum oil pressure .. ... ... ... ... ... ... ... ... ... ... .. . . . .. ... ... ... ..250 kPa | Grid heaters .. ... ... ... ... ... ... ... ... ... ... ... .. . . .. . ... ... Controlled by ECM
+Oil relief opens at. ... ... ... ... ... ... ... ... ... ... ... ... ... . . . .. .. ... ... ..662 kPa
+| Oil filter screen spacing ... ... ... ... ... ... ... ... ... ..... .. .. . ... ... . 23 Microns | Block temperature. ... ... ... ... ... ... ... ... ... .. . . .. . ... ... ... ... ... ... ... . 45°C
+Lubricating oil flow ... ... ... ... ... ... ... ... ... ... ... ..... .. .. . . ... 200 litres/min
+| Oil consumption (highest rating) ... ... ... ... ... ... ... ....... ... ..<0.1% of fuel | Exhaust system
+| Electrical system | Maximum back pressure for total system.. ... ... ... ... ... .... ... ... .. 10 kPa
+| Type (grounding)... ... ... ... ... ... ... ... .. . . .. .... ... ... ... ... Negative ground | Engine mountings
+| Alternator type... ... ... ... ... ... ... ... ... ... . ... ... ... ... ... ... ... . 20SI 24 volts | Maximum static bending moment at rear face of block. .. . . .. ...3134 Nm
+| Alternator voltage.. ... ... ... ... ... ... ... ... ... ... .... ... ... ... ... ... ... ...24 volts | Maximum permissible overhung load on flywheel ... . .. . . . .. . . . .. . ... ... ...
+| Alternator output ... ... ... ... ... ... ... ... ... ... . .. .. ... .. ... ... ... ... ... 45 amps | .. ... ... .... . . . .. . . . .. . . . .. . . . .. . . . .. . . . ... ... 464 kg (at a distance of 65 mm)
+Starter type ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..... . . . . ... ... ... ... Electric
+Starter motor voltage ... ... ... ... ... ... ... ... ... .. . .... ... ... ... ... ... ...24 volts
+Starter motor power .. ... ... ... ... ... ... ... ... ... ... ... .... ... ...5.3 kW or 6 kW
+Number of teeth on flywheel ... ... ... ... ... ... ... ... .. . . . .. . ... ... ... ... ... 113
+Number of teeth on starter pinion ... ... ... ... ... ... ... ... .. . . ... ... ... ... ... 11
+Minimum mean cranking speed ... ... ... ... ... ... ... .. . . . .. . ... ... ... 100 rpm
+Starter solenoid maximum pull-in current @ 20°C ... .... ... ... ...215 amps
+Starter solenoid maximum hold-in current @ 20°C . ... ... .... . . . . .6 amps
+| Load acceptance | (cold)
+1506A-E88TAG3
+| Rating | Prime %
+| kWe | Transient frequency
+Frequency recovery
+| deviation, % | time, seconds
+| 50 Hz / 1500 rpm | 73 | 145 | 9.5 | 3
+| 60 Hz / 1800 rpm | 74 | 166 | 8.7 | 2.5
+| Note: | T he information shown above complies with the requirements of ISO 8528-5 stated G2 operating limits.
+The figure shown in the table above were obtained under the following test conditions:
+| Minimum engine block temperature... . . . .. . . . .. . | . . .. . . .
+| .. . | . . .. . . . .. . . . .. . . .
+| .. . . . | .. .
+| . . | .. .
+| . . .. . . . .. . . . .. . . . .. . . . | .. .
+| . . | .. .
+| . . .. . . . .. . . . .. . . . .. . . . | .. . | . . .. . . . .. . 45°C
+| Alternator efficiency @ 1500 rpm . ... ... ... ... ... | ... ... ...
+| ... | ... ... ... ... ... ...
+| ... ... | ... | ... | ...
+| ... ... ... ... ... ... ... ... | ... | ... | ...
+| ... ... ... ... ... ... ... ... | ... | ... ... ... ... 93.8%
+| Alternator efficiency @ 1800 rpm . ... ... ... ... ... | ... ... ...
+| ... | ... ... ... ... ... ...
+| ... ... | ... | ... | ...
+| ... ... ... ... ... ... ... ... | ... | ... | ...
+| ... ... ... ... ... ... ... ... | ... | ... ... ... ... 94.1%
+| Ambient temperature... . . . .. . . . .. . . . .. . . . .. . . . .. . | . . .. . . .
+| .. . | . . .. . . . .. . . . .. . . .
+| .. . . . | .. .
+| . . | .. .
+| . . .. . . . .. . . . .. . . . .. . . . | .. .
+| . . | .. .
+| . . .. . . . .. . . . .. . . . .. . . . | .. . | . . .. . . . .. . 25°C
+| Governing mode... . . . .. . . . .. . . . .. . . . .. . . . .. . . . .. . | . . .. . . .
+| .. . | . . .. . . . .. . . . .. . . .
+| .. . . . | .. .
+| . . | .. .
+| . . .. . . . .. . . . .. . . . .. . . . | .. .
+| . . | .. .
+| . . .. . . . .. . . . .. . . . .. . . . | .. .
+. Isochronous
+| Typical alternator inertia... .. . .. .. . .. .. . .. .. . .. .. . | .. .. . ..
+| .. . | .. .. . .. .. . .. .. . ..
+| .. . .. | .. .
+| .. | .. .
+| .. .. . .. .. . .. .. . .. .. . .. | .. .
+| .. | .. .
+| .. .. . .. .. . .. .. . .. .. . .. | .. . | ..3.3759 kgm²
+| Under frequency roll off (UFRO) set to @ 1500 | rpm...
+| .. . | .. .. . .. .. . .. .. . ..
+| .. . .. | .. .
+| .. | .. .
+| .. .. . .. .. . .. .. . .. .. . .. | .. .
+| .. | .. .
+| .. .. . .. .. . .. .. . .. .. . .. | .. . | .. .. . .. 49.5 Hz
+| Under frequency roll off (UFRO) set to @ 1800 | rpm...
+| .. . | .. .. . .. .. . .. .. . ..
+| .. . .. | .. .
+| .. | .. .
+| .. .. . .. .. . .. .. . .. .. . .. | .. .
+| .. | .. .
+| .. .. . .. .. . .. .. . .. .. . .. | .. . | .. .. . .. 59.5 Hz
+| Alternator manufacturer... .. . .. .. . .. .. . .. .. . .. .. . | .. .. . ..
+| .. . | .. .. . .. .. . .. .. . ..
+| .. . .. | .. .
+| .. | .. .
+| .. .. . .. .. . .. .. . .. .. . .. | .. .
+| .. | .. .
+| .. .. . .. .. . .. .. . .. .. . .. | .. .
+..Leroy Somer
+| Alternator model ... . . . .. . . . .. . . . .. . . . .. . . . .. . . . .. . | . . .. . . .
+| .. . | . . .. . . . .. . . . .. . . .
+| .. . . . | .. .
+| . . | .. .
+| . . .. . . . .. . . . .. . . . .. . . . | .. .
+| . . | .. .
+| . . .. . . . .. . . . .. . . . .. . . . | .. . | LSA46.2VL12
+| Note: | A ll tests were conducted using an engine installed and serviced to Perkins Engine Company Limited recommendations.
+The information given on this technical data sheet is for guidance only. For ratings other than shown, installation guidance, please contact Perkins
+Engine Company Limited, United Kingdom.
+4 of 12
+Publication No. TPD1951, December 2014.
+| Copyright © 2014 Perkins Engines Company Limited, all rights | Perkins Engines Company Limited
+| reserved. No part of this document may be reproduced in any form | Peterborough, PE1 5FQ, United Kingdom
+| or by any means, without prior written permission of Perkins Engines | Tel: +44 (0)1733 583000
+| Company Limited. The information in this document is substantially | Fax: +44 (0)1733 582240
+| correct at the time of printing and may be altered subsequently. | www.perkins.com
+Noise Data
+Noise levels
+The figures for total noise levels are typical for an engine running at the standby continuous baseload power rating in a semi-reverberant
+environment and measured at a distance of one meter from the periphery of the engine (sound pressure level re: -20x10-6 Pa. Ambient
+noise level load with open set at 264kWe, standby @ 1500 rpm. All value measured at Sound pressure levels (SPL).
+2
+| Position | Noise, dB(A)
+| 1 | 96.7
+| 2 | 98.1
+| Engine | Radiator
+| 3 | 93.8 | 3
+| Alternator | 5 | 1
+| 4 | 97.7
+| 5 | 102.2
+4
+| Frequency, | Noise, dB(A)
+| Octave analysis, 1500 | rpm
+Hz
+| 100 | 63
+| 90 | 69.2
+| Noise, dB(A) | 80 | 125 | 77.7
+| 70 | 250 | 86.4
+60
+| 50 | 500 | 87.0
+| 40 | 1K | 92.2
+| 30 | 2K | 93.3
+20
+| 10 | 4K | 90.5
+| 0 | 8K | 91.0
+| 63 | 125 | 250 | 500 | 1000 | 2000 | 4000 | 8000
+Frequency, Hz
+5 of 12
+Publication No. TPD1951, December 2014.
+| Copyright © 2014 Perkins Engines Company Limited, all rights | Perkins Engines Company Limited
+| reserved. No part of this document may be reproduced in any form | Peterborough, PE1 5FQ, United Kingdom
+| or by any means, without prior written permission of Perkins Engines | Tel: +44 (0)1733 583000
+| Company Limited. The information in this document is substantially | Fax: +44 (0)1733 582240
+| correct at the time of printing and may be altered subsequently. | www.perkins.com
+1506A-E88TAG3 - Front view
+6 of 12
+Publication No. TPD1951, December 2014.
+| Copyright © 2014 Perkins Engines Company Limited, all rights | Perkins Engines Company Limited
+| reserved. No part of this document may be reproduced in any form | Peterborough, PE1 5FQ, United Kingdom
+| or by any means, without prior written permission of Perkins Engines | Tel: +44 (0)1733 583000
+| Company Limited. The information in this document is substantially | Fax: +44 (0)1733 582240
+| correct at the time of printing and may be altered subsequently. | www.perkins.com
+1506A-E88TAG3 - Right side view
+7 of 12
+Publication No. TPD1951, December 2014.
+| Copyright © 2014 Perkins Engines Company Limited, all rights | Perkins Engines Company Limited
+| reserved. No part of this document may be reproduced in any form | Peterborough, PE1 5FQ, United Kingdom
+| or by any means, without prior written permission of Perkins Engines | Tel: +44 (0)1733 583000
+| Company Limited. The information in this document is substantially | Fax: +44 (0)1733 582240
+| correct at the time of printing and may be altered subsequently. | www.perkins.com
+1506A-E88TAG3 - Rear view
+8 of 12
+Publication No. TPD1951, December 2014.
+| Copyright © 2014 Perkins Engines Company Limited, all rights | Perkins Engines Company Limited
+| reserved. No part of this document may be reproduced in any form | Peterborough, PE1 5FQ, United Kingdom
+| or by any means, without prior written permission of Perkins Engines | Tel: +44 (0)1733 583000
+| Company Limited. The information in this document is substantially | Fax: +44 (0)1733 582240
+| correct at the time of printing and may be altered subsequently. | www.perkins.com
+1506A-E88TAG3 - Left side view
+9 of 12
+Publication No. TPD1951, December 2014.
+| Copyright © 2014 Perkins Engines Company Limited, all rights | Perkins Engines Company Limited
+| reserved. No part of this document may be reproduced in any form | Peterborough, PE1 5FQ, United Kingdom
+| or by any means, without prior written permission of Perkins Engines | Tel: +44 (0)1733 583000
+| Company Limited. The information in this document is substantially | Fax: +44 (0)1733 582240
+| correct at the time of printing and may be altered subsequently. | www.perkins.com
+1506A-E88TAG3 - Plan view
+10 of 12
+Publication No. TPD1951, December 2014.
+| Copyright © 2014 Perkins Engines Company Limited, all rights | Perkins Engines Company Limited
+| reserved. No part of this document may be reproduced in any form | Peterborough, PE1 5FQ, United Kingdom
+| or by any means, without prior written permission of Perkins Engines | Tel: +44 (0)1733 583000
+| Company Limited. The information in this document is substantially | Fax: +44 (0)1733 582240
+| correct at the time of printing and may be altered subsequently. | www.perkins.com
+1506A-E88TAG3 - Under view
+11 of 12
+Publication No. TPD1951, December 2014.
+| Copyright © 2014 Perkins Engines Company Limited, all rights | Perkins Engines Company Limited
+| reserved. No part of this document may be reproduced in any form | Peterborough, PE1 5FQ, United Kingdom
+| or by any means, without prior written permission of Perkins Engines | Tel: +44 (0)1733 583000
+| Company Limited. The information in this document is substantially | Fax: +44 (0)1733 582240
+| correct at the time of printing and may be altered subsequently. | www.perkins.com
+1506A-E88TAG3 - Connection details
+12 of 12
+Publication No. TPD1951, December 2014.
+| Copyright © 2014 Perkins Engines Company Limited, all rights | Perkins Engines Company Limited
+| reserved. No part of this document may be reproduced in any form | Peterborough, PE1 5FQ, United Kingdom
+| or by any means, without prior written permission of Perkins Engines | Tel: +44 (0)1733 583000
+| Company Limited. The information in this document is substantially | Fax: +44 (0)1733 582240
+| correct at the time of printing and may be altered subsequently. | www.perkins.com

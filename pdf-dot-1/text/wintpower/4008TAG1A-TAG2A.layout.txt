@@ -1,0 +1,837 @@
+Technical Data                                                                                  4008TAG1A
+                                                                                                4008TAG2A
+4000 Series
+
+ Diesel Engine - ElectropaK
+
+Basic technical data                                                                            Ratings
+
+Number of cylinders . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 8     Steady state speed stability at constant load . ... ... ... ... .. ± 0.25%
+Cylinder arrangement ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... In line        Electrical rating are based on average alternator efficiency and are
+Cycle. ... ... ... ... ... ... ... ... ... ... ... .. 4 stroke, compression ignition            for guidance only (0,8 power factor being used).
+Induction system... ... ... ... ... ... ... ... ... ... ... ... ... ... Turbocharged
+Compression ratio. ... ... ... ... ... ... ... ... ... ... ... ... .. 13.6:1 nominal            Operating point
+Bore .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 160 mm
+Stroke .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 190 mm    Engine speed ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1500 rev/min
+Cubic capacity .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 30,561 litres      Static injection timing . ... ... ... ... ... ... ... See engine number plate
+Direction of rotation... ... ... ... ... Anti-clockwise viewed on flywheel                      Cooling water exit temperature .. ... ... ... ... ... ... ... ... ... ... < 98 °C
+Firing order ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1, 4, 7, 6, 8, 5, 2, 3
+Cylinder 1.. ... ... ... ... ... ... ... ... ... ... ... ... ... furthest from flywheel         Fuel data
+
+              Total weight of ElectropaK                                                        To conform to BS2869 class A2 or BS EN590.
+
+              Tropical                    Temperate                                             Performance
+
+              kg                          kg                                                    Sound pressure level 1500 rev/min ... ... ... ... ... ... 108 / 109 dB(A)
+                                                                                                Note: All data based on operation to ISO 3046 / 1, BS 5514 and
+Dry           4320                        4270                                                  DIN 6271 standard reference conditions.
+
+Wet           4618                        4558                                                  For engines operating in ambient conditions other than the
+                                                                                                standard reference conditions stated below a suitable de-rate must
+        Overall dimensions of ElectropaK                                                        be applied. De-rate tables for increased ambient temperature and/
+                                                                                                or altitude are available, please contact Perkins Applications
+              Tropical                    Temperate                                             Department.
+
+              mm                          mm                                                    Test conditions
+
+Height        2146                        2067                                                  Air temperature. . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 25 °C
+                                                                                                Barometric pressure... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 100 kPa
+Length        3711                        3852                                                  Relative humidity ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .30%
+                                                                                                Air inlet restriction at maximum power (nominal) ... ... ... ... 2,5 kPa
+Width         2046                        2046                                                  Exhaust back pressure (nominal)... ... ... ... ... ... ... ... ... ... 3,0 kPa
+
+Moment of inertia
+
+-engine.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 9,60 kgm²
+-flywheel ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 6,02 kgm²
+Cyclic irregularity for engine/flywheel (Prime power):
+
+                      TAG1A               TAG2A
+
+1500 rev/min          1,195               1,180
+General installation                                     Units   Baseload power  50 Hz 1500 rev/min  Standby power
+                                                                          640        Prime Power             877
+4008TAG1A - Tropical                                      kWb                               800
+                                                          kWm             602               38               839
+                                Designation               kWm            16,5               762             22,6
+                                                           bar            57               20,6               73
+ Gross engine power                                      m³/min           400               69               438
+ Fan power                                                                                  422
+ Net engine power                                          °C            2,85               183             3,60
+ BMEP gross                                              m³/min           88               3,40               92
+ Combustion air flow                                                     41,5               91                40
+ Exhaust gas temperature (after turbo)                       -                              41
+ Exhaust gas flow maximum (after turbo)                     %             715               80               996
+ Boost pressure ratio                                       %             572               9,5              797
+ Mechanical efficiency                                    kWm                               10
+ Overall thermal efficiency                                m/s                              905
+ Friction power and pumping losses                          l/s                             724
+ Mean piston speed                                        kVA                               95
+ Engine coolant flow (minimum)                            kWe
+                                                            %    Baseload power  50 Hz 1500 rev/min  Standby power
+ Typical Genset electrical output 0,8pf 25 °C (100 kPa)                   640        Prime Power             877
+                                                         Units                              800
+ Assumed alternator efficiency                                            613               27               850
+                                                          kWb            16,5               773             22,6
+4008TAG1A - Temperate                                     kWm             57               20,6               73
+                                                          kWm             400               69               438
+                                Designation                bar                              422
+                                                         m³/min          2,85               183             3,60
+ Gross engine power                                                       88               3,40               92
+ Fan power                                                 °C            41,5               91                40
+ Net engine power                                        m³/min                             41
+ BMEP gross                                                               728               80              1009
+ Combustion air flow                                         -            582               9,5              807
+ Exhaust gas temperature (after turbo)                      %                               10
+ Exhaust gas flow maximum (after turbo)                     %                               918
+ Boost pressure ratio                                     kWm                               734
+ Mechanical efficiency                                     m/s                              95
+ Overall thermal efficiency                                 l/s
+ Friction power and pumping losses                        kVA
+ Mean piston speed                                        kWe
+ Engine coolant flow (minimum)                              %
+
+ Typical Genset electrical output 0,8pf 25 °C (100 kPa)
+
+ Assumed alternator efficiency
+General installation
+
+4008TAG2A - Tropical                                     Units   Baseload power        50 Hz 1500 rev/min  Standby power
+                                                                          719              Prime Power             985
+                                Designation               kWb                                     899
+                                                          kWm             681                     38               947
+ Gross engine power                                       kWm            18,5                     861             25,4
+ Fan power                                                 bar            64                     23,2             80,5
+ Net engine power                                        m³/min           405                     75               465
+ BMEP gross                                                                                       438
+ Combustion air flow                                       °C            3,18                     200              4,0
+ Exhaust gas temperature (after turbo)                   m³/min           90                     3,70               92
+ Exhaust gas flow maximum (after turbo)                                  41,5                     92                40
+ Boost pressure ratio                                        -                                    41
+ Mechanical efficiency                                      %             809                     80              1125
+ Overall thermal efficiency                                 %             647                     9,5              900
+ Friction power and pumping losses                        kWm                                    10,0
+ Mean piston speed                                         m/s                                   1022
+ Engine coolant flow (minimum)                              l/s                                   818
+                                                          kVA                                     95
+ Typical Genset electrical output 0,8pf 25 °C (100 kPa)   kWe
+                                                            %
+ Assumed alternator efficiency
+
+4008TAG2A - Temperate                                    Units   Baseload power        50 Hz 1500 rev/min  Standby power
+                                                                                           Prime Power
+                                Designation
+
+Gross engine power                                       kWb                     719   899                 985
+
+Fan power                                                kWm                           27
+
+Net engine power                                         kWm                     692   872                 958
+
+BMEP gross                                               bar                     18,5  23,2                25,4
+
+Combustion air flow                                      m³/min                  64    75                  80,5
+
+Exhaust gas temperature (after turbo)                    °C                      405   438                 465
+
+Exhaust gas flow maximum (after turbo)                   m³/min                        200
+
+Boost pressure ratio                                     -                       3,18  3,70                4,0
+
+Mechanical efficiency                                    %                       90    92                  92
+
+Overall thermal efficiency                               %                       41,5  41                  40
+
+Friction power and pumping losses                        kWm                           80
+
+Mean piston speed                                        m/s                           9,5
+
+Engine coolant flow (minimum)                            l/s                           10,0
+
+Typical Genset electrical output 0,8pf 25 °C (100 kPa)   kVA                     821   1035                1138
+
+                                                         kWe                     657   828                 910
+
+Assumed alternator efficiency                            %                             95
+
+Note: Not to be used for CHP design purposes. (Indicative figures only). Consult Perkins Engines Company Limited. Assumes complete
+combustion.
+
+Continuous Baseload rating: Power available for continuous full load operation.
+
+Prime Power rating is available for unlimited hours per year with a variable load of which the average engine load factor is 80% of the
+published power rating, incorporation of a 10% overload for 1 hour in every 12 hours of operation which is permitted.
+
+Standby Power rating is for the supply of emergency power at variable load for the duration of the non-availability of the mains power
+supply. NO OVERLOAD capacity is available at this rating. Engines must not be allowed to have facilities for parallel operation with the
+mains supply. This rating should be applied only when reliable mains power is available. Should this not be the case then refer to Prime
+Power rating. A Standby rated engine should be sized for an average load factor of 80% based on published standby rating for 500
+operating hours per year. Standby ratings should never be applied except in true emergency power failure conditions.
+Energy balance
+
+Note: Not to be used for CHP design purposes. (Indicative figures only). Consult Perkins Engines Company Limited. Assumes complete
+combustion.
+
+4008TAG1A - Tropical            Units  Baseload  50 Hz 1500 rev/min  Standby
+                                         Power                        Power
+             Designation                  1535       Prime Power       2182
+                                           640
+Energy in fuel                  kWt         38             1947         877
+Energy in power output (gross)  kWb        602              800          38
+Energy to cooling fan           kWm        490              38          839
+Energy in power output (net)    kWm        244              762         711
+Energy to exhaust               kWt         29              605         312
+Energy to coolant and oil       kWt        132              297          90
+Energy to radiation             kWt                         70          192
+Energy to charge coolers        kWt                         175
+
+4008TAG1A - Temperate
+
+Designation                     Units  Baseload  50 Hz 1500 rev/min  Standby
+                                         Power                        Power
+Energy in fuel                  kWt       1535       Prime Power       2182
+Energy in power output (gross)  kWb        640
+Energy to cooling fan           kWm         27             1947         877
+Energy in power output (net)    kWm        613              800          27
+Energy to exhaust               kWt        490              27          850
+Energy to coolant and oil       kWt        244              773         711
+Energy to radiation             kWt         29              605         312
+Energy to charge coolers        kWt        132              297          90
+                                                            70          192
+                                                            175
+
+4008TAG2A - Tropical            Units  Baseload  50 Hz 1500 rev/min  Standby
+                                         Power                        Power
+             Designation                  1733       Prime Power       2498
+                                           719
+Energy in fuel                  kWt         38             2209         985
+Energy in power output (gross)  kWb        681              899          38
+Energy to cooling fan           kWm        548              38          947
+Energy in power output (net)    kWm        273              861         807
+Energy to exhaust               kWt         40              698         349
+Energy to coolant and oil       kWt        153              332         100
+Energy to radiation             kWt                         80          257
+Energy to charge coolers        kWt                         200
+
+4008TAG2A - Temperate
+
+Designation                     Units  Baseload  50 Hz 1500 rev/min  Standby
+                                         Power                        Power
+Energy in fuel                  kWt       1733       Prime Power       2498
+Energy in power output (gross)  kWb        719
+Energy to cooling fan           kWm         27             2209         985
+Energy in power output (net)    kWm        692              899          27
+Energy to exhaust               kWt        548              27          958
+Energy to coolant and oil       kWt        273              872         807
+Energy to radiation             kWt         40              698         349
+Energy to charge coolers        kWt        153              332         100
+                                                            80          257
+                                                            200
+Cooling system                                                                                        Jacket cooling water data           Units                 1500
+                                                                                                                                                              rev/min
+Recommended coolant: 50% inhibited ethylene glycol or 50%                                            Coolant flow 4008TAG1A/2A              l/s
+inhibited propylene glycol and 50% clean fresh water. For                                           Coolant exit temperature (max)          °C                   10
+combined heat and power systems and where there is no likelihood                                   Coolant entry temperature (min)          °C                   98
+of ambient temperature below 10 °C, then clean ‘soft’ water may be                                 Coolant entry temperature (max)          °C                   70
+used, treated with 1% by volume of Perkins inhibitor in the cooling                                                                                              86
+system. The inhibitor is available in 1 litre bottles from Perkins.
+Nominal jacket water pressure in crankcase. ... ... ... ... ... 170 kPa                            Lubrication system
+
+The following is a guide based on ambient air conditions of 52 °C                                  Recommended lubricating oil to conform with the specification of
+on a Perkins supplied radiator.                                                                    API CG4 15W/40
+Total coolant capacity:
+Electrounit (engine only) ... ... ... ... ... ... ... ... ... ... ... ... ... .48 litres           Lubricating oil capacity
+ElectropaK (engine/radiator):
+-tropical . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...149 litres  -sump maximum. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 153 litres
+-temperate. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...143 litres      -sump minimum.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 127 litres
+Pressure cap setting . ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 69 kPa           Lubricating oil temperature maximum to bearings . ... ... ... .105 °C
+Fan ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... Incorporated in radiator
+Diameter:                                                                                          Lubricating oil pressure                                   0,34 MPa
+-tropical . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1400 mm (pusher)
+-temperate. ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1214 mm (pusher)               -at 80 °C temperature to bearing gallery (minimum) .. ...    1500
+Ambient cooling clearance (open ElectropaK Prime power) based                                      4008TAG1A                                                  rev/min
+on air temperature at fan 3 °C above ambient.
+                                                                                                   Oil consumption Prime power            Units
+
+4008TAG1A - Tropical                                                                               After running-in*                      g/kWhr              0,50
+
+  Maximum additional restriction (duct allowance) to cooling airflow (Prime                        Oil flow rate from pump                l/s                 3,70
+                  Power Applications) and resultant minimum airflow
+                                                                                                   4008TAG2A
+Ambient clearance  Duct allowance mm  Min airflow m³/min                                                                                  Units                 1500
+     50% glycol               H20            rev/min                                                         Oil consumption Prime power                      rev/min
+
+        rev/min            rev/min                                                                 After running-in*                      g/kWhr              0,52
+
+1500               1500               1500                                                         Oil flow rate from pump                l/s                 3,70
+
+50 °C              21                 1248                                                         *Typical after 250 hours
+
+4008TAG1A - Temperate                                                                              Sump drain plug tapping size . ... ... ... ... ... ... ... ... ... ... ... ... ... G1
+                                                                                                   Oil pump speed and method of drive . 1.4 x e rev/min, gear driven
+  Maximum additional restriction (duct allowance) to cooling airflow (Prime                        Shutdown switch setting. ... ... ... ... ... ... ... ... ... ... 1,93 bar falling
+                 Power Applications) and resultant minimum airflow                                 Normal operating angles
+                                                                                                   Fore and aft ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 5°
+Ambient clearance  Duct allowance mm  Min airflow m³/min                                           Side tilt ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 10°
+     50% glycol               H20            rev/min
+
+        rev/min            rev/min
+
+1500               1500               1500
+
+41 °C              25                 1095
+
+4008TAG2A - Tropical
+
+  Maximum additional restriction (duct allowance) to cooling airflow (Prime
+                  Power Applications) and resultant minimum airflow
+
+Ambient clearance  Duct allowance mm  Min airflow m³/min
+     50% glycol               H20            rev/min
+
+        rev/min            rev/min
+
+1500               1500               1500
+
+50 °C              18                 1350
+
+4008TAG2A - Temperate
+
+  Maximum additional restriction (duct allowance) to cooling airflow (Prime
+                 Power Applications) and resultant minimum airflow
+
+Ambient clearance  Duct allowance mm  Min airflow m³/min
+     50% glycol               H20            rev/min
+
+        rev/min            rev/min
+
+1500               1500               1500
+
+35 °C              25                 1095
+
+Coolant pump speed and
+method of drive . ... ... ... ... ... ... ... ... ...1,4 x e rev/min gear driven
+Maximum static pressure head on pump
+above engine crank centre line . ... ... ... ... ... ... ... ... ... ... ... ... 7 m
+Maximum external permissible restriction
+to coolant pump flow . ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 20 kPa
+Thermostat operating range.. ... ... ... ... ... ... ... ... ... ... ... 71-85 °C
+Shutdown switch setting ... ... ... ... ... ... ... ... ... ... ... .101 °C rising
+Coolant immersion heater capacity... ... ... ... ... ... ... ... ... 4 kW x 1
+Fuel system                                                                               Induction system
+
+Recommended fuel to conform to:                                                           Maximum air intake restriction of engine:
+... ... ... ... ... ... ... ... ... ... ... . BS2869 1998 Class A2 or BS EN590
+Type of injection system ... ... ... ... ... ... ... ... ... ... .Direct injection        -clean filter... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 127 mm H2O
+Fuel injection pump ... ... ... ... ... ... ... ... ... Combined unit injector            -dirty filter. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 380 mm H2O
+Fuel injector ... ... ... ... ... ... ... ... ... ... ... ... Combined unit injector      -air filter type ... ... ... ... ... ... ... ... ... ... ... ... ... cylinder paper pleat
+Fuel injector opening pressure.. ... ... ... ... ... ... ... ... ... ... ... ...234 bar
+Fuel lift pump . ... ... ... ... ... ... ... ... ... ... ... ... ... Tuthill TCH 1-054    Exhaust system
+Delivery/hour at 1500 rev/min ... ... ... ... ... ... ... ... ... ... ..660 litres
+Heat retained in fuel to tank ... ... ... ... ... ... ... ... ... ... ... ... . 4,5 kW    Maximum back pressure for total system.
+Temperature of fuel at lift pump to be less than. ... ... ... ... ... 58 °C
+Fuel lift pump pressure .. ... ... ... ... ... ... ... ... ... ... ... ... ... 300 kPa    Designation            Units                  1500 rev/min
+Fuel lift pump maximum suction head ... ... ... ... ... ... ... ... ... 2.5 m
+Fuel lift pump maximum pressure head (see Installation Manual)                            4008TAG1A              mmH20                  949
+Fuel filter spacing... ... ... ... ... ... ... ... ... ... ... ... ... ... ...10 microns
+Governor type ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... Electronic  4008TAG2A              mmH20                  816
+Torque at the governor output shaft... ... ... ... ... ... ... ... 0,917 kgm
+Static injection timing . ... ... ... ... ... ... ... See engine number plate             Exhaust outlet flange size ... ... ... ... ... ... ... ... ... ... ... 2 x 152 mm
+Tolerance on fuel consumption.. ... ... ... ... ... To ISO 8528-1 1993                    For recommended pipe sizes, refer to the Installation Manual.
+
+4008TAG1A - Tropical                                                                      Electrical system
+
+                                Fuel consumption (gross)                                  Type ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. Insulated return
+                                                                                          Alternator. ... ... ... ... ... ... ... ... ... ... ... 24 volts with integral regulator
+Designation                    g/kWh                            Litres/hr                 Alternator output.. ... ... ... ... ... ... ... 40 amps at a stabilised output
+                                                                  1500
+rev/min                        1500                                217                                                                          28 volts at 20 °C ambient
+                                                                   194                    Starter motor ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...24 volts
+At Standby Max power rating    210                                 153                    Starter motor power. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 8,2 kW
+                                                                   142                    Number of teeth on flywheel ... ... ... ... ... ... ... ... ... ... ... ... ... . 190
+At Prime Power rating          206                                  97                    Number of teeth on starter motoer .. ... ... ... ... ... ... ... ... ... ... ... 12
+                                                                    51                    Minimum cranking speed (0 °C) .. ... ... ... ... ... ... ... ... 120 rev/min
+At Continuous Baseload rating  203                                                        Pull-in current of starter motor solenoid .. ... ... 30 amps at 24 volts
+                                                                                          Hold-in current of starter motor solenoid . ... ... ..9 amps at 24 volts
+At 75% of Prime Power rating   201                                                        Engine stop solenoid ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...24 volts
+                                                                                          Pull-in current of stop solenoid ... ... ... ... ... ... 60 amps at 24 volts
+At 50% of Prime Power rating   207                                                        Hold-in current of stop solenoid... ... ... ... ... ...1,1 amps at 24 volts
+
+At 25% of Prime Power rating   217
+
+4008TAG1A - Temperate
+
+                                Fuel consumption (gross)
+
+Designation                    g/kWh                            Litres/hr
+
+rev/min                                                   1500     217
+                                                                   194
+At Standby Max power rating    210                                 153                    Engine mounting
+                                                                   142
+At Prime Power rating          206                                  97                    Position of centre of gravity (wet engine) forward
+                                                                    51                    from rear face of crankcase. ... ... ... ... ... ... ... ... ... ... ... .. 900 mm
+At Continuous Baseload rating  203                                                        Engine vertical centre line above crankshaft centre line . .. 140 mm
+                                                                                          Maximum additional load applied to flywheel
+At 75% of Prime Power rating   201                                                        due to all rotating components ... ... ... ... ... ... ... ... ... ... ... 650 Kg
+
+At 50% of Prime Power rating   207
+
+At 25% of Prime Power rating   217
+
+4008TAG2A - Tropical                                                                      Starting requirements
+
+                                Fuel consumption (gross)
+
+Designation                    g/kWh                            Litres/hr
+
+rev/min                                                   1500     248                       Temperature
+                                                                   220                            range
+At Standby Max power rating    214                                 173
+                                                                   160                             Range
+At Prime Power rating          208                                 108                    Down to 0 °C (32 °F)  Oil:                        API CG4 15W/40
+                                                                    57                                          Starter:                                 1 x 24V
+At Continuous Baseload rating  204                                                                              Battery:
+                                                                                                                Max breakaway current:  2 x 12 volts x 178 Ah
+At 75% of Prime Power rating   202                                                                              Cranking current:                    1400 amps
+                                                                                                                Aids:                                 750 amps
+At 50% of Prime Power rating   205                                                                              Starter cable size:
+                                                                                                                Maximum length:                 Not necessary
+At 25% of Prime Power rating   216                                                                                                                       70 mm²
+                                                                                                                                                               6 m
+4008TAG2A - Temperate
+
+                                Fuel consumption (gross)
+
+Designation                    g/kWh                            Litres/hr                 Notes:
+                                                                                          z Battery capacity is defined by the 20 hour rate at 0 °C.
+rev/min                                                   1500     248                    z The oil specification should be for the minimum ambient
+                                                                   220
+At Standby Max power rating    214                                 173                         temperature as the oil will not be warmed by the immersion
+                                                                   160                         heater.
+At Prime Power rating          208                                 108                    z Breakaway current is dependant on battery capacity available.
+                                                                    57                         Cables should be capable of handling transient current which
+At Continuous Baseload rating  204                                                             may be up to double the steady cranking current.
+
+At 75% of Prime Power rating   202
+
+At 50% of Prime Power rating   205
+
+At 25% of Prime Power rating   216
+                                                                                         3711 OVERALL LENGTH                                                                                                                                            4008TAG1A and 4008TAG2A - left hand side (Tropical)
+
+                                       1195
+
+                                                                                         TEDDINGTON L.O.P./H.W.T.
+
+                                                                                         PROTECTION SWITCH                                                                                                 340
+
+                                                                                                                                        70                                                                      17.5
+                                                                                         ROCKER COVERS
+FRONT LIFTING BRACKET
+(ENGINE ONLY)                                                                                       EXPANSION BELLOWS ON
+                                                                                                    EXHAUST MANIFOLDS
+  CRANKCASE INPECTION
+  COVERS                                                                                 WATER RAIL
+
+                                  FAN                                                    AIR INLET                                                                                                                     17.5
+                                                                                                                                                                                                                      AIR INLET
+                                                                                                                                                                                                                                                  1125
+                                                                                                                                                                                                                                        1035
+
+1076.5
+
+        OF CRANKSHAFT
+
+                                                                                                                                                                                                                      OIL FEED PIPE TO
+                                                                                                                                                                                                                      TURBOCHARGERS
+
+                    486.5                                                                                         220
+                                     5                                                   25
+
+                                                        2                                                            1343 C OF G WET
+CRANKSHAFT PULLEY 4 GROOVE                                                                                          WITH FUEL COOLER
+FOR SPB BELT SECTION 19 CENTRES
+                                                                                                                         1340 C OF G
+                                                                                    297                          WITHOUT FUEL COOLER
+                         Ø 508 (20") TORSIONAL
+                         VIBRATION DAMPER                                                                                 1726.5
+                         FIRST GROOVE ON PULLEY                                          FRONT FACE OF C/CASE
+                                                                                                                                                                                   REAR FACE OF CRANKCASE
+                                                                               1992                                                                4008TAG1A and 4008TAG2A - front (Tropical)
+                                                                                                        996
+
+     Rp 1/2 TAPPING IN                                                    1944 OVER MATRIX
+     THERMOSTAT FRONT
+
+                                                                          385               972
+
+      Rp 1/2 AND R 3/8 TAPPINGS                                           164  650                                 RADIATOR FILLER CAP
+      IN THERMOSTAT SIDE                                                                                           0.7 BAR RELIEF VALVE
+
+FUEL LEAK-OFF CONN: TO SUIT                                                                                            16 SLOTS 11 X 19
+15mm O/D PIPE 'BITE' TYPE                                                                                              FRONT DUCTING FACE
+NON-RETURN VALVE SUPPLIED.
+RETURN HEAD 18 METRES MAX                                                                                          CRANKCASE BREATHER
+                                                                                                                   SUPPLIED WITH
+      24V SOLENOID ENERGISED
+      TO RUN, SHOWN IN                                                                                             FLEXIBLE HOSE 865 LONG
+      DE-ENERGISED POSITION                                                                                        Ø 51 I/D
+      (STOP POSITION)
+
+     LEVER SHOWN IN                                                                                                7 PITCHES                1592
+                                                                                                                      OF 200                OVER
+                                                                                                                      = 1400               MATRIX
+
+     STOP POSITION
+
+735                LUB OIL
+
+                   FILLER TUBE
+
+                                                                                                                              206
+
+              OF CRANKSHAFT
+
+                                                    21
+517
+
+                                                                    SUMP                                                      376.5
+                                                        DRAIN PLUG                                           G 3/4 WATER DRAIN PLUG
+
+FUEL INLET CONN TO SUIT ø15mm PIPE
+
+MAXIMUM LIFT 2.5 METRES.                                                  165  65 CLEARANCE
+                                                                                    REQUIRED
+WHEN FUEL TANK OUTLET IS LOWER THAN
+PUMP INLET, A NON-RETURN VALVE MUST                                                 TO REMOVE
+                                                                                    SUMP
+BE FITTED TO TANK                                                         572
+
+                                                                                            G1/2 CONDENSATE PLUG
+                                                                                            WITH 3mm HOLE THRU'
+                                                                                            IN BOTTOM OF AIR TANK
+                                                         ENGINE TERMINAL       HEINZMANN CONTROL                                                                                                                                                    87                                4008TAG1A and 4008TAG2A - right hand side (Tropical)
+                                                         BOX                   BOX
+                                                                                                                                                                                   444 FLOAT SWITCH
+                                                                                                         19,5
+                                                                                                                                                                                                                                                              G3/4 FUEL COOLER
+AIR INLET                                                    AIR INLET                                                                                                                                                                                        CONNECTIONS
+           MEDIUM DUTY
+           TWIN AIR FILTERS                              AIR INLET                                                                                                                                                                                           248.5
+           1800 C.F.M EACH                               MANIFOLDS                                                                                                                                                                                                HEINZMANN E6
+                              2 x 3/8-18 NPSF                                                                                                                                                                                                                      GOVERNOR/ACTUATOR
+                              TAPPINGS                                         OIL
+                   24V STARTER                                                 COOLER                                                                                                                                                                         24V ALTERNATOR
+                      1/8-27 NPSF TAPPING                                                                                                                                                                                                                      LUB OIL PUMP
+                      FOR LUB. OIL PRESS.                G 3/8 TAPPING
+                      CONN.                              FOR LUB. OIL                                                                                                                                                                                          FUEL FILTER/SEPARATOR
+                           STARTER RELAY                 TEMP. CONN.
+                                                                                                                                                                                     40.5
+                                                    182        TRIPLE LUB OIL                                                                                                                               FUEL LIFT
+                                                               FILTERS                                                                                                                                      PUMP
+                                                         REAR FACE OF C/CASE                                                                                                                                FUEL HAND PRIMING PUMP
+                                                                                                                                                             FRONT FACE OF C/CASE                           LUB OIL DIPSTICK
+
+                                                                                                         697.5
+                                                                                       SUMP DRAIN PLUG
+                                                                                       G 1 (BOTH SIDES)
+
+                                                                               1726.5
+                                                           2046 OVERALL WIDTH                                                          4008TAG1A and 4008TAG2A - rear (Tropical)
+
+                           'A'
+
+                                645                                            786                         406.4
+                                                                                              FOR ELEMENT
+EXHAUST OUTLET ELBOWS,FOR                                  OF CYLS                            REMOVAL
+FLANGE DETAILS SEE RIGHT,
+SYSTEM PIPEWORK MUST BE                                                                              AIR CLEANER RESTRICTION
+ADEQUATELY SUPPORTED TO                                                                              INDICATORS
+ENSURE THAT NO LOAD IS
+
+EXERTED ON TURBOCHARGERS
+
+                                                                                              Ø 30 HOLE (LIFTING)              2145.5
+                                                                                              LIFTING BRACKETS                OVERALL
+                                                                                              ENGINE ONLY, MAY                 HEIGHT
+                                                                                              BE REMOVED WHEN
+549                                                                                           NOT IN USE (REMOVE
+                    25                                                                        AIR FILTERS BEFORE
+                                                                                              USING)
+                                    6 HOLES M16 X 30 DEEP
+                                    EQUALLY SPACED ON                                         16 HOLES M12 X 21 DEEP
+                                    Ø 542,93 (21,375") PC                                     EQUALLY SPACED AS SHOWN ON
+                                                                                              Ø 679.45 (26.75")
+
+                                                                               ROTATION
+                                                                                      11,25°
+                                             1335       3852 OVERALL LENGTH                                                                                                                                       4008TAG1A and 4008TAG2A - left hand side (Temperate)
+
+FRONT LIFTING BRACKET                                                  TEDDINGTON L.O.P./H.W.T.                                                                            17.5
+(ENGINE ONLY)                                                          PROTECTION SWITCH 340
+                                                                                                                                                                                 17.5
+  CRANKCASE INPECTION                                                         ROCKER COVERS 70
+  COVERS                                                                                  EXPANSION BELLOWS ON
+                                                                                          EXHAUST MANIFOLDS
+                                        FAN                                                      WATER RAIL
+                                                                                                    AIR INLET
+
+                                                                                                                                                                                       AIR INLET            1125
+                                                                                                                                                                           Ø 228.6                1035
+
+926.5                                                                                                                                                                      OIL FEED PIPE TO
+              OF CRANKSHAFT                                                                                                                                                TURBOCHARGERS
+                               5
+
+265.4                                                                             220
+                                                        25
+
+                                                                                      1316 C OF G WET
+                                                                                     WITH FUEL COOLER
+                                                                                      1313 C OF G WET
+                                                                                  WITHOUT FUEL COOLER
+
+                                                                                      1726.5
+CRANKSHAFT PULLEY 4 GROOVE FOR                          FRONT FACE OF CRANKCASE
+SPB BELT SECTION 19 CENTRES                                                                                                                        REAR FACE OF CRANKCASE
+
+Ø 508 (20") TORSIONAL
+VIBRATION DAMPER
+
+       FIRST GROOVE ON PULLEY                      297
+                                 Rp 1/2 TAPPING IN                                        1992                                                                       4008TAG1A and 4008TAG2A - front (Temperate)
+                                 THERMOSTAT FRONT
+                                                                                                                       RADIATOR FILLER CAP
+                        Rp 1/2 AND R 3/8 TAPPINGS                                                                      0.7 BAR RELIEF VALVE
+                        IN THERMOSTAT SIDE
+                                                         1942 OVER MATRIX
+       FUEL LEAK-OFF CONN: TO SUIT
+       15mm O/D PIPE 'BITE' TYPE                              385
+       NON-RETURN VALVE SUPPLIED.
+       RETURN HEAD 18 METRES MAX                         164                                    650                    16 HOLES Ø 11
+                                                                                                                        FRONT DUCTING FACE
+             24V SOLENOID ENERGISED
+             TO RUN, SHOWN IN                                                                                                                    CRANKCASE BREATHER
+             DE-ENERGISED POSITION                                                                                                               SUPPLIED WITH
+             (STOP POSITION)
+                                                                                                                                                 FLEXIBLE HOSE 865
+                      LEVER SHOWN IN                                                                                                             LONG x Ø 51 I/D
+                       STOP POSITION
+735                                                                                                                       3 PITCHES
+                                                                                                                              OF 180
+                                                LUB OIL                                                                        = 540
+                                 FILLER TUBE
+                      21                                                                                          125
+
+                                                                                                                                           1292
+                                                                                                                                          OVER
+                                                                                                                                         MATRIX
+
+                                                                                                                       3 PITCHES
+                                                                                                                          OF 180
+                                                                                                                           = 540
+
+                                                                                                                                     15
+
+                                                                                                                  324
+
+517
+
+     FUEL INLET CONN TO SUIT Ø 15mm PIPE                               SUMP                     65                G 3/4 WATER DRAIN PLUG
+     MAXIMUM LIFT 2.5 METRES.                            DRAIN PLUG                                    CLEARANCE
+                                                                                                       REQUIRED   G 1/2 CONDENSATE DRAIN
+     WHEN FUEL TANK OUTLET IS LOWER THAN                                             572              TO REMOVE   PLUG WITH 3mm HOLE THRO'
+     PUMP INLET, A NON-RETURN VALVE MUST                                                               SUMP       IN BOTTOM OF AIR TANK
+     BE FITTED TO TANK
+                                                                                                                                                                       447                          84                                4008TAG1A and 4008TAG2A - right hand side (Temperate)
+                                                                                                                                                                                                               FLOAT SWITCH
+
+                                               ENGINE TERMINAL      HEINZMANN CONTROL
+                                               BOX                  BOX
+
+                                                                                                19,5                                                                                                           G3/4 FUEL COOLER
+                                                                                                                                                                                                               CONNECTIONS.
+
+                                                                                                                                                                                                    248.5
+
+                                                                                                   92.3                                                                                             HEINZMANN E6
+                                                       AIR INLET                                                                                                                                    GOVERNOR/ACTUATOR
+
+ AIR INLET                                     AIR INLET
+MEDIUM DUTY                                        MANIFOLDS
+TWIN AIR FILTERS
+1800 C.F.M EACH                                                                                                                                                                                     24V ALTERNATOR
+
+                    2 x 3/8-18 NPSF                                                                                                                                                                 LUB OIL PUMP                 924
+                    TAPPINGS
+           24V STARTER                                              OIL
+            1/8-27 NPSF TAPPING                                     COOLER
+            FOR LUB. OIL PRESS.
+            CONN.                                                                                                                                                                                   OF CRANKSHAFT
+                  STARTER RELAY                                                                                                                                                                     FUEL FILTER/SEPARATOR
+
+                                          182  G 3/8 TAPPING                                                                                                                             FUEL LIFT
+                                               FOR LUB. OIL                                                                                                                 40.5 PUMP
+                                               TEMP. CONN.
+                                                                                                                                                                            FUEL HAND PRIMING PUMP
+                                                    TRIPLE LUB OIL                                                                                                            LUB OIL DIPSTICK
+                                                    FILTERS
+                                               REAR FACE OF C/CASE                           697.5
+                                                                                                                                                 FRONT FACE OF C/CASESUMP DRAIN PLUG
+                                                                            G 1 (BOTH SIDES)
+
+                                                                    1726.5
+                                                        2046 OVERALL WIDTH                                                 4008TAG1A and 4008TAG2A - rear (Temperate)
+
+                           'A'
+
+                                                        645                 786              406.4
+                                                                                 FOR ELEMENT
+EXHAUST OUTLET ELBOWS,FOR                                    OF CYLS             REMOVAL
+FLANGE DETAILS SEE RIGHT,
+SYSTEM PIPEWORK MUST BE                                                                  AIR CLEANER RESTRICTION
+ADEQUATELY SUPPORTED TO                                                                  INDICATORS
+ENSURE THAT NO LOAD IS
+
+EXERTED ON TURBOCHARGERS
+
+                                                                                 Ø 30 HOLE (LIFTING)                 2067
+                                                                                                                  OVERALL
+                                                                                 LIFTING BRACKETS                  HEIGHT
+                                                                                 ENGINE ONLY, MAY
+                                                                                 BE REMOVED WHEN
+                                                                                 NOT IN USE (REMOVE
+                                                                                 AIR FILTERS BEFORE
+
+                                                                                 USING)
+
+549                                                                    ROTATION  16 HOLES M12 X 21 DEEP
+                                                                      11,25°     EQUALLY SPACED AS SHOWN ON
+                        25
+                                                                                 Ø 679.45 (26.75")
+                                 6 HOLES M16 X 30 DEEP
+                                 EQUALLY SPACED ON
+                                 Ø 542,93 (21,375") PC
+Load acceptance (cold)
+
+4008TAG1A                                                                                   2nd Load Application
+                                                                     Immediately after engine has recovered to rated speed
+At 1500 rev/min
+                                                                               (5 seconds after initial load application)
+                                   Initial Load Acceptance
+                           When engine reaches rated speed
+               (15 seconds maximum after engine starts to crank)
+
+Prime Power %  Load kWm     Transient     Frequency                  Prime Power %  Load kWm     Transient     Frequency
+               (kWe) Nett  Frequency    recovery time                               (kWe) Nett  Frequency    recovery time
+                           Deviation %                                                          Deviation %
+                                           seconds                                                              seconds
+
+64             490 / 466   ≤ -10                                  5  36             272 / 258   ≤ -10        5
+
+4008TAG2A                                                                                   2nd Load Application
+                                                                     Immediately after engine has recovered to rated speed
+At 1500 rev/min
+                                                                               (5 seconds after initial load application)
+                                   Initial Load Acceptance
+                           When engine reaches rated speed
+               (15 seconds maximum after engine starts to crank)
+
+Prime Power %  Load kWm     Transient     Frequency                  Prime Power %  Load kWm     Transient     Frequency
+               (kWe) Nett  Frequency    recovery time                               (kWe) Nett  Frequency    recovery time
+                           Deviation %                                                          Deviation %
+                                           seconds                                                              seconds
+
+57             490 / 466   ≤ -10                                  5  43             371 / 352   ≤ -10        5
+
+The above complies with the requirements of Classification 3 & 4 of ISO 8528-12 and G2 operating limits stated in ISO 8528-5.
+The above figures were obtained under test conditions as follows:
+Engine block temperature .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 45 °C
+Alternator efficiency ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 96%
+Minimum ambient temperature .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 10 °C
+Isochronous governing
+Under frequency roll off (UFRO) set to .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1 Hz below rated frequency
+Typical alternator inertia. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 50 Kgm²
+
+All tests were conducted using an engine which was installed and serviced to Perkins Engines Company Limited
+recommendations.
+4000 Series                                                                                              4008TAG1A
+                                                                                                         4008TAG2A
+
+Noise levels
+
+The figures for total noise levels are typical for an engine running at Prime Power rating in a semi-revernerant environment and measured
+at a distance of one metre from the periphery of the engine.
+
+Octave analysis
+
+The following histograms show an octave band analysis at the position of the maximum noise level.
+
+Total noise level                                                                                        re: -20 x 10–6 pa
+
+Sound pressure level
+
+Speed 1500 rev/min ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...Ambient noise level 79 dB(A) 4008TAG1A
+
+Octave analysis performed at the position of maximum noise.
+
+4008TAG1A / 4008TAG2A                                                        POSITION 1
+                                                                      1500 rev/min 103 - dBA
+                                   Temperate                          1500 rev/min 104 - dBA  4008TAG1A
+                                   Tropical                                                   4008TAG2A
+                                                                      1500 rev/min 105 - dBA
+                                                                      1500 rev/min 105 - dBA  4008TAG1A
+                                                                                              4008TAG2A
+Temperate         POSITION 7       4008TAG1A                                                                    POSITION 2       4008TAG1A
+Tropical   1500 rev/min 108 - dBA  4008TAG2A                                                  Temperate  1500 rev/min 108 - dBA  4008TAG2A
+           1500 rev/min 109 - dBA                                                                        1500 rev/min 109 - dBA
+Temperate                                                                                                                        4008TAG1A
+Tropical   1500 rev/min 110 - dBA  4008TAG1A                          F                       Tropical   1500 rev/min 109 - dBA  4008TAG2A
+           1500 rev/min 110 - dBA                                                                        1500 rev/min 109 - dBA
+Temperate                          4008TAG2A                                                                                     4008TAG1A
+Tropical          POSITION 6                                                                                                     4008TAG2A
+           1500 rev/min 108 - dBA  4008TAG1A                                                  Temperate         POSITION 3
+           1500 rev/min 109 - dBA  4008TAG2A                                                                                     4008TAG1A
+                                                                                                         1500 rev/min 108 - dBA  4008TAG2A
+           1500 rev/min 109 - dBA  4008TAG1A                                                             1500 rev/min 109 - dBA
+           1500 rev/min 110 - dBA  4008TAG2A                                                                                     4008TAG1A
+                                                                                              Tropical   1500 rev/min 109 - dBA  4008TAG2A
+                  POSITION 5       4008TAG1A R                                                           1500 rev/min 110 - dBA
+           1500 rev/min 107 - dBA                                                                                                4008TAG1A
+           1500 rev/min 108 - dBA  4008TAG2A                                                  Temperate         POSITION 4       4008TAG2A
+
+           1500 rev/min 107 - dBA  4008TAG1A                                                             1500 rev/min 107 - dBA
+           1500 rev/min 109 - dBA  4008TAG2A                                                             1500 rev/min 108 - dBA
+
+                                                                                              Tropical   1500 rev/min 108 - dBA
+                                                                                                         1500 rev/min 108 - dBA
+
+4008TAG1A - Temperate                                                                         4008TAG2A - Temperate
+
+                      1500 rev/min at position 7                                                                     1500 rev/min at position 7
+    120                                                                                            120
+    110                                                                                            110
+    100                                                                                            100
+      90                                                                                             90
+      80                                                                                             80
+      70                                                                                             70
+      60 31.5 63 125 250 500 1K 2K 4K 8K 16K Hz                                                      60 31.5 63 125 250 500 1K 2K 4K 8K 16K Hz
+Noise level - dB
+                                                                                                                                   Noise level - dB
+
+                                                                                                                                                                                                                                                                                 Publication No. TSL4252E, Issue 6. Perkins Confidential: GREEN. © Perkins Engines Company Limited.
+The information given on this technical data sheet are for standard ratings only. For ratings other than shown, please contact
+Perkins Engines Company Limited, Stafford
+
+@Perkins®                                                             Distributed by
+
+Perkins Engines Company Limited
+Peterborough PE1 5NA United Kingdom
+Telephone +44 (0) 1733 583000
+Fax +44 (0) 1744 582240
+www.perkins.com
+
+All information in the document is substantially correct at the time
+of printing but may be subsequently altered by the company.
+

@@ -1,0 +1,765 @@
+PowerCommand®
+1.2 control system
+
+Control system description                                  Features
+
+The PowerCommand® control system is a                       • 128 x 128 pixels graphic LED backlight LCD.
+microprocessor-based generator set monitoring,
+metering and control system designed to meet the            • Digital voltage regulation. Single phase full wave SCR
+demands of today’s engine driven generator sets. The          type regulator compatible with either shunt or PMG
+integration of all control functions into a single control    systems.
+system provides enhanced reliability and performance
+compared to conventional generator set control              • Digital engine speed governing (where applicable).
+systems. These control systems have been designed
+and tested to meet the harsh environment in which           • Generator set monitoring and protection.
+gensets are typically applied.
+                                                            • Advanced overcurrent protection.
+                                                            • Modbus® interface for interconnecting to customer
+
+                                                              equipment.
+
+                                                            • 12 and 24 VDC battery operation.
+
+                                                            • Warranty and service. Backed by a comprehensive
+                                                              warranty and worldwide distributor service network.
+
+                                                            • Certification. Suitable for use on generator sets that
+                                                              are designed, manufactured, tested and certified to
+                                                              relevant UL, NFPA, ISO, IEC Mil Std., CE and CSA
+                                                              standards.
+
+©2007|Cummins Power Generation Inc.|All rights reserved|Specifications subject to change without notice|Cummins Power Generation
+and Cummins are registered trademarks of Cummins Inc. PowerCommand, InPower and “Our energy working for you.” are
+trademarks of Cummins Power Generation. Other company, product, or service names may be trademarks or service marks of others.
+S-1567 (9/07) Page 1 of 6
+PowerCommand digital                                            designed for reliable operation in harsh
+generator set control                                           environments. The main control board is a fully
+PCC 1302                                                        encapsulated module that is protected from the
+                                                                elements.
+
+                                                              • Modbus interface - for interconnecting to customer
+                                                                equipment.
+
+                                                              • Configurable inputs and outputs - Four discrete
+                                                                inputs and two dry contact relay outputs.
+
+                                                              • Warranty and service - Backed by a comprehensive
+                                                                warranty and worldwide distributor service network.
+
+                                                              • Certifications - Suitable for use on generator sets
+                                                                that are designed, manufactured, tested and certified
+                                                                to relevant UL, NFPA, ISO, IEC, Mil Std., CE and
+                                                                CSA standards.
+
+Description                                                   Base control functions
+
+The PowerCommand generator set control is suitable for        HMI capability
+use on a wide range of generator sets in non-paralleling
+applications. The PowerCommand control is compatible          Operator adjustments - The HMI includes provisions
+with shunt or PMG excitation style. It is suitable for use    for many set up and adjustment functions.
+with reconnectable or non-reconnectable generators, and
+it can be configured for any frequency, voltage and power     Generator set hardware data - Access to the control
+connection from 120-600 VAC line-to-line.                     and software part number, generator set rating in KVA
+                                                              and generator set model number is provided from the
+Power for this control system is derived from the             HMI or InPower.
+generator set starting batteries. The control functions
+over a voltage range from 8 VDC to 30 VDC.                    Data logs - Includes engine run time, controller on
+                                                              time, number of start attempts.
+Features
+                                                              Fault history - Provides a record of the most recent
+• 12 and 24 VDC battery operation.                            fault conditions with control hours time stamp. Up to
+                                                              10 events are stored in the control non-volatile
+• Digital voltage regulation - Single phase full wave SCR     memory.
+  type regulator compatible with either shunt or PMG
+  systems. Sensing is single phase.                           Alternator data
+
+• Digital engine speed governing (where applicable) -         - Voltage (single or three phase line-to-line and
+  Provides isochronous frequency regulation.                    line-to-neutral)
+
+• Full authority engine communications (where                 - Current (single or three phase)
+  applicable) - Provides communication and control with       - KVA (three phase and total)
+  the Engine Control Module (ECM).                            - Frequency
+
+• Common harnessing - with higher feature Cummins             Engine data
+  Power Generation controls allows for easy field
+  upgrades.                                                   - Starting battery voltage
+                                                              - Engine speed
+• Generator set monitoring - Monitors status of all critical  - Engine temperature
+  engine and alternator functions.                            - Engine oil pressure
+                                                              - Partial Full Authority Engine (FAE) data (where
+• Digital genset metering (AC and DC).
+                                                                applicable)
+• Genset battery monitoring system - to sense and warn
+  against a weak battery condition.                           Service adjustments - The HMI includes provisions for
+                                                              adjustment and calibration of generator set control
+• Engine starting - Includes relay drivers for starter, fuel  functions. Adjustments are protected by a password.
+  shut off (FSO), glow plug/spark ignition power and          Functions include:
+  switch B+ applications.
+                                                              - Engine speed governor adjustments
+• Generator set protection - Protects engine and              - Voltage regulation adjustments
+  alternator.                                                 - Cycle cranking
+                                                              - Configurable fault set up
+• Advanced serviceability - using InPower™, a PC-based        - Configurable output set up
+  software service tool.                                      - Meter calibration
+                                                              - Units of measurement
+• Environmental protection - The control system is
+
+Our energy working for you.™
+
+www.cumminspower.com
+
+©2007|Cummins Power Generation Inc.|All rights reserved|Specifications subject to change without notice|Cummins Power Generation
+and Cummins are registered trademarks of Cummins Inc. PowerCommand, InPower and “Our energy working for you.” are
+trademarks of Cummins Power Generation. Other company, product, or service names may be trademarks or service marks of others.
+S-1567 (9/07) Page 2 of 6
+Engine control                                              Time delay start and stop (cooldown) - Configurable for
+                                                            time delay of 0-300 seconds prior to starting after
+SAE-J1939 CAN interface to full authority ECMs (where       receiving a remote start signal and for time delay of
+applicable) - Provides data swapping between genset         0-600 seconds prior to shut down after signal to stop in
+and engine controller for control, metering and             normal operation modes. Default for both time delay
+diagnostics.                                                periods is 0 seconds.
+
+12 VDC/24 VDC battery operations - PowerCommand             Alternator control
+will operate either on 12 VDC or 24 VDC batteries.
+                                                            The control includes an integrated line-to-line sensing
+Isochronous governing (where applicable) - Capable of       voltage regulation system that is compatible with shunt
+controlling engine speed within +/-0.25% for any steady     or PMG excitation systems. The voltage regulation
+state load from no load to full load. Frequency drift will  system is full wave rectified and has an SCR output for
+not exceed +/-0.5% for a 33 °C (60 °F) change in            good motor starting capability. Major system features
+ambient temperature over an 8 hour period.                  include:
+
+Temperature dependent governing dynamics (with              Digital output voltage regulation - Capable of regulating
+electronic governing) - Modifies the engine governing       output voltage to within +/-1.0% for any loads between
+control parameters as a function of engine temperature.     no load and full load. Voltage drift will not exceed
+This allows the engine to be more responsive when warm      +/-1.5% for a 40 ºC (104 ºF) change in temperature in an
+and more stable when operating at lower temperature         eight hour period. On engine starting or sudden load
+levels.                                                     acceptance, voltage is controlled to a maximum of 5%
+                                                            overshoot over nominal level.
+Remote start mode - Accepts a ground signal from
+remote devices to automatically start the generator set     The automatic voltage regulator feature can be disabled
+and immediately accelerate to rated speed and voltage.      to allow the use of an external voltage regulator.
+The remote start signal will also wake up the control from
+sleep mode. The control can incorporate a time delay        Torque-matched V/Hz overload control - The voltage roll-
+start and stop.                                             off set point and rate of decay (i.e. the slope of the V/Hz
+                                                            curve) is adjustable in the control.
+Remote and local emergency stop - The control accepts
+a ground signal from a local (genset mounted) or remote     Protective functions
+(facility mounted) emergency stop switch to cause the
+generator set to immediately shut down. The generator       On operation of a protective function the control will
+set is prevented from running or cranking with the switch   indicate a fault by illuminating the appropriate status LED
+engaged. If in sleep mode, activation of either             on the HMI, as well as display the fault code and fault
+emergency stop switch will wake up the control.             description on the LCD. The nature of the fault and time
+                                                            of occurrence are logged in the control. The service
+Sleep mode - The control includes a configurable low        manual and InPower service tool provide service keys
+current draw state to minimize starting battery current     and procedures based on the service codes provided.
+draw when the genset is not operating. The control can      Protective functions include:
+also be configured to go into a low current state while in
+auto for prime applications or applications without a       Configurable alarm and status inputs
+battery charger.
+                                                            The control accepts up to four alarm or status inputs
+Engine starting - The control system supports automatic     (configurable contact closed to ground or open) to
+engine starting. Primary and backup start disconnects       indicate a configurable (customer-specified) condition.
+are achieved by one of three methods: magnetic pickup,      The control is programmable for warning, shutdown or
+battery charging alternator feedback or main alternator     status indication and for labeling the input.
+output frequency. The control also supports
+configurable glow plug control when applicable.             Emergency stop
+
+Cycle cranking - Configurable for the number of starting    Annunciated whenever either emergency stop signal is
+cycles (1 to 7) and duration of crank and rest periods.     received from external switch.
+Control includes starter protection algorithms to prevent
+the operator from specifying a starting sequence that
+might be damaging.
+
+Our energy working for you.™
+
+www.cumminspower.com
+
+©2007|Cummins Power Generation Inc.|All rights reserved|Specifications subject to change without notice|Cummins Power Generation
+and Cummins are registered trademarks of Cummins Inc. PowerCommand, InPower and “Our energy working for you.” are
+trademarks of Cummins Power Generation. Other company, product, or service names may be trademarks or service marks of others.
+S-1567 (9/07) Page 3 of 6
+Hydro mechanical fuel system engine                               Low AC voltage shutdown (27) - Voltage on any phase
+protection                                                        has dropped below a preset value. Adjustable over a
+                                                                  range of 50-95% of reference voltage, time delay 2-20
+Overspeed shutdown - Default setting is 115% of                   seconds. Default value is 85% for 10 seconds.
+nominal.
+                                                                  Overcurrent warning/shutdown - Implementation of the
+Low lube oil pressure warning/shutdown - Level is preset          thermal damage curve with instantaneous trip level
+(configurable with InPower) to match the capabilities of          calculated based on current transformer ratio and
+the engine used. Control includes time delays to prevent          application power rating.
+nuisance shutdown signals.
+
+High lube oil temperature warning/shutdown - Level is
+preset (configurable with InPower) to match the
+capabilities of the engine used. Control includes time
+delays to prevent nuisance shutdown signals.
+
+High engine temperature warning/shutdown - Level is
+preset (configurable with InPower) to match the
+capabilities of the engine used. Control includes time
+delays to prevent nuisance shutdown signals.
+
+Low coolant temperature warning – Indicates that engine
+temperature may not be high enough for a 10 second
+start or proper load acceptance.
+
+Sensor failure indication - Logic is provided on the base
+control to detect analog sensor or interconnecting wiring
+failures.
+
+Full authority electronic engine protection
+
+Engine fault detection is handled inside the engine ECM.          Under frequency shutdown (81 u) - Generator set output
+Fault information is communicated via the SAE-J1939               frequency cannot be maintained. Settings are adjustable
+data link for annunciation in the HMI.                            from 2-10 Hz below nominal governor set point, for a
+                                                                  5-20 second time delay. Default: 6 Hz, 10 seconds.
+General engine protection
+                                                                  Over frequency shutdown/warning (81o) - Generator set
+Low and high battery voltage warning - Indicates status           is operating at a potentially damaging frequency level.
+of battery charging system (failure) by continuously              Settings are adjustable from 2-10 Hz above nominal
+monitoring battery voltage.                                       governor set point for a 1-20 second time delay. Default:
+                                                                  6 Hz, 10 seconds, enabled.
+Weak battery warning - The control system will test the
+battery each time the generator set is signaled to start          Loss of sensing voltage shutdown - Shutdown of
+and indicate a warning if the battery indicates impending         generator set will occur on loss of voltage sensing inputs
+failure.                                                          to the control.
+
+Fail to start (overcrank) shutdown - The control system           Field overload shutdown - Uses field voltage to
+will indicate a fault if the generator set fails to start by the  shutdown generator set when a field overload condition
+completion of the engine crack sequence.                          occurs.
+
+Fail to crank shutdown - Control has signaled starter to          Field control interface
+crank engine but engine does not rotate.
+                                                                  Input signals to the base control include:
+Cranking lockout - The control will not allow the starter to
+attempt to engage or to crank the engine when the                 - Remote start
+engine is rotating.                                               - Local and emergency stop
+                                                                  - Configurable inputs: Control includes (4) input signals
+Alternator protection
+                                                                    from customer discrete devices that are configurable
+High AC voltage shutdown (59) - Output voltage on any               for warning, shutdown or status indication, as well as
+phase exceeds preset values. Time to trip is inversely              message displayed
+proportional to amount above threshold. Values
+adjustable from 105-130% of nominal voltage, with time
+delay adjustable from 0.1-10 seconds. Default value is
+110% for 10 seconds.
+
+Our energy working for you.™
+
+www.cumminspower.com
+
+©2007|Cummins Power Generation Inc.|All rights reserved|Specifications subject to change without notice|Cummins Power Generation
+and Cummins are registered trademarks of Cummins Inc. PowerCommand, InPower and “Our energy working for you.” are
+trademarks of Cummins Power Generation. Other company, product, or service names may be trademarks or service marks of others.
+S-1567 (9/07) Page 4 of 6
+Output signals from the PowerCommand control              PowerCommand human
+include:                                                  machine interface
+                                                          HMI220
+- Configurable relay outputs: Control includes (2) relay
+  output contacts rated at 2 A. These outputs can be      Description
+  configured to activate on any control warning or
+  shutdown fault as well as ready to load, not in auto,   This control system includes an intuitive operator
+  common alarm, common warning and common                 interface panel that allows for complete genset control as
+  shutdown.                                               well as system metering, fault annunciation, configuration
+                                                          and diagnostics. The interface includes five generator
+- Ready to load (generator set running) signal: Operates  set status LED lamps with both internationally accepted
+  when the generator set has reached 90% of rated         symbols and English text to comply with customers
+  speed and voltage and latches until generator set is    needs. The interface also includes an LED backlit LCD
+  switched to off or idle mode.                           display with tactile feel soft-switches for easy operation
+                                                          and screen navigation. It is configurable for units of
+Communications connections include:                       measurement and has adjustable screen contrast and
+                                                          brightness.
+- PC tool interface: This RS-485 communication port       The run/off/auto switch function is integrated into the
+  allows the control to communicate with a personal       interface panel.
+  computer running InPower or PowerCommand for            All data on the control can be viewed by scrolling
+  Windows® software.                                      through screens with the navigation keys. The control
+                                                          displays the current active fault and a time-ordered
+- Modbus RS-485 port: Allows the control to               history of the five previous faults.
+  communicate with external devices such as PLCs
+  using Modbus protocol.
+
+  Note - An RS-232 or USB to RS-485 converter is
+  required for communication between PC and control.
+
+- Networking: This RS-485 communication port allows
+  connection from the control to the other Cummins
+  Power Generation products.
+
+Mechanical drawings
+
+                                                                   Features:
+
+                                                                                     • LED indicating lamps
+
+                                                                                       - genset running
+                                                                                       - remote start
+                                                                                       - not in auto
+                                                                                       - shutdown
+                                                                                       - warning
+                                                                                       - auto
+                                                                                       - manual and stop
+                                                                                     • 128 x 128 pixels graphic LED backlight LCD.
+
+                                                                                     • Two tactile feel membrane switches for LCD defined
+                                                                                       operation. The functions of these switches are defined
+                                                                                       dynamically on the LCD.
+
+                                                                                     • Seven tactile feel membrane switches dedicated
+                                                                                       screen navigation buttons for up, down, left, right, ok,
+                                                                                       home and cancel.
+
+                                                                                     • Six tactile feel membrane switches dedicated to
+                                                                                       control for auto, stop, manual, manual start, fault reset
+                                                                                       and lamp test/panel lamps.
+
+                                                                                     • Two tactile feel membrane switches dedicated to
+                                                                                       control of circuit breaker (where applicable).
+
+                                                                                     • Allows for complete genset control setup.
+
+Our energy working for you.™
+
+www.cumminspower.com
+
+©2007|Cummins Power Generation Inc.|All rights reserved|Specifications subject to change without notice|Cummins Power Generation
+and Cummins are registered trademarks of Cummins Inc. PowerCommand, InPower and “Our energy working for you.” are
+trademarks of Cummins Power Generation. Other company, product, or service names may be trademarks or service marks of others.
+S-1567 (9/07) Page 5 of 6
+• Certifications: Suitable for use on generator sets that  The HMI is designed for proper operation in ambient
+  are designed, manufactured, tested and certified to      temperatures from -20 ºC (-4 ºF) to +70 ºC (158 ºF), and
+  relevant UL, NFPA, ISO, IEC, Mil Std., CE and CSA        for storage from -30 ºC (-22 ºF) to +80 ºC (176 ºF).
+  standards.
+                                                           The control board is fully encapsulated to provide
+LCD languages supported: English, Spanish, French,         superior resistance to dust and moisture. Display panel
+German, Italian, Greek, Dutch, Portuguese, Finish,         has a single membrane surface, which is impervious to
+Norwegian, Danish, Russian, Czech and Chinese              effects of dust, moisture, oil and exhaust fumes. This
+Characters.                                                panel uses a sealed membrane to provide long reliable
+Communications connections include:                        service life in harsh environments.
+- PC tool interface - This RS-485 communication port
+                                                           The control system is specifically designed and tested for
+  allows the HMI to communicate with a personal            resistance to RFI/EMI and to resist effects of vibration to
+  computer running InPower.                                provide a long reliable life when mounted on a generator
+- This RS-485 communication port allows the HMI to         set. The control includes transient voltage surge
+  communicate with the main control board.                 suppression to provide compliance to referenced
+                                                           standards.
+Mechanical drawing
+                                                           Certifications
+Software
+                                                           PowerCommand meets or exceeds the requirements of
+InPower (beyond 6.0 version) is a PC-based software        the following codes and standards:
+service tool that is designed to directly communicate to
+PowerCommand generator sets and transfer switches, to      - NFPA 110 for level 2 or 3 systems.
+facilitate service and monitoring of these products.       - ISO 8528-4: 1993 compliance, controls and
+
+Environment                                                  switchgear.
+                                                           - CE marking: The control system is suitable for use on
+The control is designed for proper operation without
+recalibration in ambient temperatures from -40 ºC            generator sets to be CE-marked.
+(104 ºF) to +70º C (158 ºF), and for storage from -55 ºC   - EN 50081-1,2 residential/light industrial emissions or
+(131 ºF) to +80 ºC (176 ºF). Control will operate with
+humidity up to 95%, non-condensing.                          industrial emissions.
+                                                           - EN 50082-1,2 residential/light industrial or industrial
+
+                                                             susceptibility.
+                                                           - ISO 7637-2, level 2; DC supply surge voltage test.
+                                                           - Mil Std 202C, Method 101 and ASTM B117: Salt fog
+
+                                                             test.
+                                                           - PowerCommand control systems and generator sets
+
+                                                             are designed and manufactured in ISO 9001 certified
+                                                             facilities.
+                                                           - UL 508 recognized or Listed and suitable for use on UL
+                                                             2200 Listed generator sets.
+                                                           - CSA C282-M1999 compliance.
+                                                           - CSA 22.2 No. 14 M91 industrial controls.
+
+                                                           Warranty
+
+                                                           All components and subsystems are covered by an
+                                                           express limited one year warranty. Other optional and
+                                                           extended factory warranties and local distributor
+                                                           maintenance agreements are available.
+
+See your distributor for more information
+
+Cummins Power Generation
+
+Americas               USA  Europe, CIS, Middle East and Africa                                                                   Asia Pacific
+1400 73rd Avenue N.E.       Manston Park Columbus Ave.                                                                            10 Toh Guan Road #07-01
+Minneapolis, MN 55432       Manston Ramsgate                                                                                      TT International Tradepark
+Phone: 763 574 5000         Kent CT 12 5BF United Kingdom                                                                         Singapore 608838
+Fax: 763 574 5298           Phone 44 1843 255000                                                                                  Phone 65 6417 2388
+                            Fax 44 1843 255902                                                                                    Fax 65 6417 2399
+
+Important: Back feed to a utility system can cause electrocution and/or property damage. Do not connect to any building’s electrical system
+except through an approved device or after building main switch is open.
+
+Our energy working for you.™
+
+www.cumminspower.com
+
+©2007|Cummins Power Generation Inc.|All rights reserved|Specifications subject to change without notice|Cummins Power Generation
+and Cummins are registered trademarks of Cummins Inc. PowerCommand, InPower and “Our energy working for you.” are
+trademarks of Cummins Power Generation. Other company, product, or service names may be trademarks or service marks of others.
+S-1567 (9/07) Page 6 of 6
+Electrical interconnections
+
+                       J29 - 6  Run (Wake-up) J25-10                                                                                         PowerCommand 1.2 OEM                                                                                                                                                            CCS WD
+                                                                                                                                                Genset ECM Engine
+HMI 220 Or             J29 - 4       Auto               J25-11                                                                                         Connection
+
+HMI 320                         (Configurable Wake-up)                                                                                                                                                              Configurable Input       Input          J20 - 17
+                                                                                                                                                                                                                     #3, Coolant Level       Return          J20 - 5
+Display
+                                                                                                                                                                                                                                   Switch                                      J20 - 1
+       Part numbers                                                                                                                                                                                                           (Wake-up)
+         HMI 220:                                                                                                                                                                                                                                                              J20 - 9
+         0300-6314     J29 - 1   PCC Net A (+)          J25-4                                                                                                                                                           Configurable Input   Input          J20 - 18           J20 - 10     Chassis Ground
+         HMI 320:      J29 - 2    PCC Net B (-)         J25-3                                                                                                                                                       #4, Fuel Level Switch    Return          J20 - 6           J20 - 20
+        0300-6315      J29 - 3  System Wake-up          J25-5                                                                                                                                                                                                                  J20 - 21           Locate near
+         J28 Mate:              PCC Net Shld            J25-9                                                                                                                                                                     (Wake-up)                                                    mounting screw
+        0323-2091                                                                                                                                                                                                                                                              J20 - 2
+         J29 Mate:                                                                                                                                                                                                                                                             J20 - 4              chassis.
+        0323-2456                                                                                                                                                                                                                                                              J20 - 7
+                       J28 - 1       HMI Fuse B+    Fused B+                                               Part numbers                                                                       Part numbers                                            Switches OEM             J20 - 12     Fused B+ 20 Amp
+  Sockets: 0323-2466   J28 - 3         B+ Return         J25-8                                        J25 Mate: 0323-2445                                                                J20 Mate: 0323-2446                                           connected OR
+                                                                                                      Sockets: 0323-2466                                                                 Sockets: 0323-2466                                     Terminal blocks for
+                                                                                                                                                                                                                                             customer connections
+
+                       Use Shielded Twisted Pair for PCC Net                                                                                                                                                                                                                                B+ Return
+                           Only terminate shield on one end
+                                                                                                                         J25 - Display                                       J20 - Genset
+
+                                                                                                                                                                                                                                                                                                    -                     +
+
+        OR                                                                                                       Terminal                                                                Terminal                   Battery
+                                                                                                                   Block                                                                   Block
+Local
+                       J1 - 6   Manual (Wake-up) J25-10                                               Fused B+                     J20                                        J11, J25             Fused B+         Charging                                                                                     Battery
+HMI211                 J1 - 7                                                                                                      Harness                                    Harness
+Display                              Auto               J25-11                        These signals                                                                                                                 Alternator                     Switched
+                       J1 - 1                                                            go to the                                 Basic                                          Basic                                                                B+
+       Part numbers    J1 - 2   (Configurable Wake-up)                                  display but   Remote E-stop                Customer                                  Customer      E-stop B+ Power          (IC Regulator
+          HMI211:      J1 - 4                                                             don’t go               PB (B)                                                                                                                      Battery Charger
+         0300-6014              PCC Net A (+)           J25-4                                                                                                                                                       Type/              IC    Alternator J20-22
+                                                                                       through the                                                                                                                  Kubota)  Regulator       Flash/ Failed
+   J1 Mate: 0323-2011                PCC Net B (-)      J25-3                        PCC controller.
+   Sockets: 0323-2466
+                                System Wake-up J25-5                         These signals                                                   PCC1302 Baseboard                                                                      Power                                                           Pilot Relay
+                                                                                 go to the
+                                PCC Net Shld            J25-9                   engine but                                                                   Part numbers                                                            Lamp                                        E-stop B+
+                                                                                 don’t go                                                            PCC 1302: 0327-1617-01                                                         Failed                                       Power
+                       J1 - 3        HMI Fuse B+    Fused B+                                                                                                                                       These signals                    Output                                                  LS Out                           FSO
+                       J1 - 5          B+ Return         J25-8                 through the                                                                                                             go to the                                                                 J20 - 14                                    Control
+                                                                             PCC controller.                                                                                                          genset but
+                                                                                                                                                                                                       don’t go     OR                                                           E-stop B+                                   Starter
+                                                                                                                                                                                                                                                                                 Power                                       Control
+HMI 112 Or                                                                                                                                                                                           through the    Battery                                                                 LS Out
+                                                                                                                                                                                                   PCC controller.  Charging                                                     J20 - 15                                    Switched B+
+HMI 114                                                                                                                                                                                                             Alternator                                                                                               (Run) Control
+Bargraph               J1 - 3   PCC Net A (+)           J25-4                                                                                                                                                                                Switched                            E-stop B+  LS Out
+                       J1 - 4   PCC Net B (-)                                                                                                                                                                       (Non-IC Regulator            B+                              Power
+       Part numbers    J1 - 5   System Wake-up          J25-3                                                                                                                                                       Type/
+          HMI 112:                                      J25-5                                                                                                                                                       Bosch)                              J20 - 11                 J20 - 3
+                       J6 - 1   PCC Net Shld            J25-9
+      0300-6050-02     J6 - 2
+          HMI 114:                                                                                                                                                                          Part numbers                            Field    Battery Charger
+                                                                                                                                                                                       J12 Mate: 0323-1932                          Flash    Alternator J20 - 22
+    0300-6366-01,-02                                                                                                                                                                    Sockets: 0323-1200                                   Flash/ Failed
+          J1 Mate:                   HMI Fuse B+    Fused B+
+                                      B+ Return          J25-8                                                                                                               J12 - Genset Current                                                 B.C. Alt. Flash
+      0323-2192-04                                                                                                                                                                                                                              internally fused at
+  J6 Mate: 0323-2429                                                                                                                                                         J22 - Genset Voltage
+                                                                                                                                                                                                                                                        1.5A
+                                                                                                                                                                                            Part numbers
+                               Input (Wake-up on open) J25 - 2                                                                                                                       J22 Mate: 0323-2226-03                                                                                                      Field Winding
+
+                                                                                                                                                                                                                                                                                                                      +
+
+Local A                              Return           J25 - 6                                                                                                                                                                                                                                                                    Driver
+                                                                                                                                                                                                                                                                                                                                Rating:
+E-stop                                                                                                     Part numbers                                                                                                                                                          Alternator                                     4 Amps
+                                                                                                      J11 Mate: 0323-2161
+PB            B                                      Fused B+                                         Sockets: 0323-2466                                                                                                                                                                                              -         Peak: 6
+                                     Remote E-stop PB (B)                                                                                                                                                                                                                                                                        Amps
+                                                                                                                                                                                                                                                                                                                   5A
+                                                                                                                         J11 - Engine                                                                                                                                                                             CT’s
+                                                                                                                                                                                                                                                                                                                  Only
+                                                                                                                         Terminal                                                                                                                                     J12 - 1           Terminal Block
+                                                                                                                           Block                                                                                                                                      J12 - 4
+                                                                                                                                                                                                                                                                      J12 - 2    L1 L2 L3 LN
+                                                                                                                                                                                                                                                                      J12 - 5
+    Fused B+                                                                                          Fused B+                     J20                                                                                                                                J12 - 3
+                                                                                                                                   Harness                                                                                                                            J12 - 6
+                                                                                                      E-stop B+
+                                                                                                        Power                      Basic
+                                                                                                                                   Customer
+
+    E-stop B+          Pilot Relay                                                                                                                                                                                                           Don’t connect
+    Power                                                                                                                                                                                                                                      N in Delta
+                                           Keyswitch            Keyswitch    ECM                                                                                                                                                                            J22 - 1
+    J11 - 21 LS Out                        Control              (FSO                                                                                                                                                                         configuration  J22 - 2
+                                                                optionally)     (PGI                                                                                                                                                                        J22 - 3
+                                                                                                                                                                                                                                             Use L1/L2/N    J22 - 4
+                                                                           Compliant)                                                                                                                                                         for 1 phase
+                                                                                                                                                                                                                                              applications
+
+    J11 - 20                    J1939 (+)                       J1939 (+)
+
+    J11 - 19     120                                            120 ohm terminated
+    J11 - 17     Ohm
+                                  J1939 (-)
+                                J1939 (Shield)                  J1939 (-)
+
+              Only terminate shield                             Some ECM’s integrate                                                                                                                                                                 Use alternator center taps                 L-L 600 Volt Max
+                    on one end                                      the FSO with the                                                                                                                                                                       or a transformer              P2
+
+                                                                 Keyswitch operation.                                                                                        J18 - AVR Power                        J18 - 1 10 Amp                    if LL voltage > 240 VAC
+                                                                Use a dedicated FSO if                                                                                                                              J18 - 2
+                                                                application’s ECM does                                                                                                      Part numbers            J18 - 3                              Shunt Applications
+                                                                                                                                                                                       J18 Mate: 0323-2444
+                                                                    not provide FSO                                                                                                     Sockets: 0323-1200                                                     OR
+                                                                         operation.
+                                                                                                                                                                                            Part numbers                                                  PMG Applications
+                                                                                                                                                                                       J17 Mate: 0323-2098
+                                                                                                                                                                                        Sockets: 0323-1200                                                                                  PMG
+                                                                                                                                                                                                                                                                                          (optional)
+                                                                                                                                                                             J17 - AVR Control
+                                                                                                                                                                                                                                                                                                             P4
+                                                                                                                                                                                                                                                                                          P3
+
+                                                                                                                                                                                                                                                                                 J17 - 2
+                                                                                                                                                                                                                                                                                 J17 - 1
+
+Our energy working for you.™
+
+www.cumminspower.com
+
+©2007|Cummins Power Generation Inc.|All rights reserved|Specifications subject to change without notice|Cummins Power Generation and Cummins are registered trademarks of Cummins Inc. PowerCommand, InPower and “Our energy working for you.” Are trademarks of Cummins Power Generation. Other company, product, or service names may be
+trademarks or service marks of others.
+S-1567 (9/07) Page 7 of 10
+                         J29 - 6  Run (Wake-up) J25-10
+
+HMI 220 Or               J29 - 4            Auto          J25-11                                                                                              PowerCommand 1.2 OEM                                                                                                                                                                  CCS WD
+                                                                                                                                                              Genset Hydro-mechanical
+HMI 320                           (Configurable Wake-up)
+                                                                                                                                                                  Engine Connection
+Display                                                                                                                                                                                                                                    Configurable Input       Input          J20 - 17
+                                                                                                                                                                                                                                            #3, Coolant Level       Return          J20 - 5
+       Part numbers
+          HMI 220:       J29 - 1   PCC Net A (+)          J25-4                                                                                                                                                                                           Switch                                      J20 - 1
+         0300-6314       J29 - 2    PCC Net B (-)         J25-3                                                                                                                                                                                      (Wake-up)
+          HMI 320:       J29 - 3  System Wake-up          J25-5                                                                                                                                                                                                                                       J20 - 9
+        0300-6315                 PCC Net Shld            J25-9                                                                                                                                                                                Configurable Input   Input          J20 - 18           J20 - 10     Chassis Ground
+         J28 Mate:                                                                                                                                                                                                                         #4, Fuel Level Switch    Return          J20 - 6           J20 - 20
+        0323-2091                                                                                                                                                                                                                                                                                     J20 - 21           Locate near
+         J29 Mate:                                                                                                                                                                                                                                       (Wake-up)                                                    mounting screw
+        0323-2456                                                                                                                                                                                                                                                                                     J20 - 2
+                                                                                                                                                                                                                                                                                                      J20 - 4              chassis.
+  Sockets: 0323-2466                                                                                                                                                                                                                                                                                  J20 - 7
+                         J28 - 1  HMI Fuse B+       Fused B+                                                                Part numbers                                                                             Part numbers                                            Switches OEM             J20 - 12     Fused B+ 20 Amp
+                         J28 - 3    B+ Return            J25-8                                                         J25 Mate: 0323-2445                                                                      J20 Mate: 0323-2446                                           connected OR
+                                                                                                                       Sockets: 0323-2466                                                                       Sockets: 0323-2466                                     Terminal blocks for
+                                 Use Shielded Twisted Pair for PCC Net                                                                                                                                                                                              customer connections
+                                     Only terminate shield on one end
+                                                                                                                                                                                                                                                                                                                   B+ Return
+
+                                                                                                                                          J25 - Display                                            J20 - Genset
+
+        OR                                                                                                                                                                                                                                                                                                                 -                     +
+
+Local                    J1 - 6   Manual (Wake-up) J25-10                                                                                 Terminal                                                              Terminal                   Battery
+                         J1 - 7                                                                                                             Block                                                                 Block
+HMI211
+Display                  J1 - 1                           J25-11                                                       Fused B+                     J20                                             J11, J25              Fused B+         Charging                                                                                     Battery
+                         J1 - 2                                                                                                                     Harness                                         Harness
+       Part numbers      J1 - 4             Auto                                                                                                                                                                                           Alternator                     Switched
+           HMI211:                                                                                                                                  Basic                                                  J11                                                                B+
+         0300-6014                (Configurable Wake-up)                                              These signals    Remote E-stop                Customer                                        Harness               B+ Return
+                                                                                                          go to the               PB (B)                                                                                                                            Battery Charger
+   J1 Mate: 0323-2011             PCC Net A (+)           J25-4                                          display but                                                                                    Basic                              (IC Regulator            Alternator J20-22
+   Sockets: 0323-2466                                                                                     don’t go                                                                                 Customer                                                         Flash/ Failed
+                                  PCC Net B (-)           J25-3                                                                                                                                                                            Type/              IC
+                                                                                                        through the                                                                                                                        Kubota)  Regulator
+                                                                                                      PCC controller.                                                                                           E-stop B+ Power
+                                  System Wake-up J25-5
+                                                                                                                                                                                                                                                           Power
+                                  PCC Net Shld            J25-9                                                                                               PCC1302 Baseboard                                                                                                                                            Pilot Relay
+                                                                                                                                                                                                                                                                                                        E-stop B+
+                         J1 - 3   HMI Fuse B+       Fused B+                                                                                                                       Part numbers                           These signals                     Lamp                                        Power      LS Out                           FSO
+                         J1 - 5     B+ Return            J25-8                                                                                                             PCC 1302: 0327-1617-01                             go to the                    Failed                                                                                   Control
+                                                                                                                                                                                                                             genset but                    Output                                       J20 - 14
+                                                                                                                                                                                                                              don’t go                                                                                                              Starter
+                                                                                                                                                                                                                                           OR                                                           E-stop B+                                   Control
+                                                                                                                                                                                                                            through the                                                                 Power
+HMI 112 Or                                                                                                                                                                                                                PCC controller.  Battery                                                                 LS Out                           Switched B+
+HMI 114                                                                                                                                                                                                                                    Charging                                                     J20 - 15                                    (Run) Control
+                                                                                                                                                                                                                                           Alternator
+Bargraph                 J1 - 3   PCC Net A (+)           J25-4                                                                                                                                                                                                     Switched                            E-stop B+  LS Out
+                         J1 - 4   PCC Net B (-)                                                                                                                                                                                            (Non-IC Regulator            B+                              Power
+       Part numbers      J1 - 5   System Wake-up          J25-3                                                                                                                                                                            Type/
+          HMI 112:                                        J25-5                                                                                                                                                                            Bosch)                              J20 - 11                 J20 - 3
+                         J6 - 1   PCC Net Shld            J25-9
+      0300-6050-02       J6 - 2
+          HMI 114:                                                                                                                                                                                                 Part numbers                            Field    Battery Charger
+                                                                                                                                                                                                             J12 Mate: 0323-1932                           Flash    Alternator J20 - 22
+    0300-6366-01,-02                                                                                                                                                                                          Sockets: 0323-1200                                    Flash/ Failed
+          J1 Mate:                HMI Fuse B+       Fused B+
+                                    B+ Return            J25-8                                                                                                                                     J12 - Genset Current                                                  B.C. Alt. Flash
+      0323-2192-04                                                                                                                                                                                                                                                     internally fused at
+  J6 Mate: 0323-2429                                                                                                                                                                               J22 - Genset Voltage
+                                                                                                                                                                                                                                                                               1.5A
+                                                                                                                                                                                                                   Part numbers
+                                 Input (Wake-up on open) J25 - 2                                                                                                                                           J22 Mate: 0323-2226-03                                                                                                       Field Winding
+
+                                                                                                                                                                                                                                                                                                                                             +
+
+Local A                                     Return  J25 - 6                                   These signals                                                                                                                                                                                                                                             Driver
+                                                                                                  go to the                                                                                                                                                                                                                                            Rating:
+E-stop                                                                                           engine but                 Part numbers                                                                                                                                                                Alternator                                     4 Amps
+                                                                                                  don’t go             J11 Mate: 0323-2161
+PB                    B                                     Fused B+                                                   Sockets: 0323-2466                                                                                                                                                                                                              Peak: 6
+                                            Remote E-stop PB (B)                                through the                                                                                                                                                                                                                                             Amps
+                                                                                              PCC controller.
+                                                                                                                                          J11 - Engine                                                                                                                                                                                       -
+                                                                                                Glow Plug
+    Active Oil           +5V      J11 - 1                Relay B+ internally                    Control                                   Terminal                                                                                                                                           J12 - 1           Terminal Block             5A
+Pressure Sender          Sense    J11 - 3                   fused at 1.85A                                                                  Block                                                                                                                                            J12 - 4                                     CT’s
+                         Return   J11 - 2                                        Pilot Relay    Ignition                                                                                                                                                                                     J12 - 2    L1 L2 L3 LN                      Only
+                                                                                                Module                                                                                                                                                                                       J12 - 5
+    OR                            J11 - 3           J11 - 6 Relay B+                            Control                Fused B+                     J20                                                                                                                                      J12 - 3
+                                  J11 - 2                                                                                                           Harness                                                                                                                                  J12 - 6
+   Passive Oil           Sense                      J11 - 7 LS Out                                                     B+ Return
+Pressure Sender          Return   J11 - 3                                                                                                           J20
+                                  J11 - 2                                   OR                                         E-stop B+                    Harness
+                                                                                                                         Power                                                                                                                                      Don’t connect
+                                                    J11 - 6 Relay B+                                                                                Basic                                                                                                             N in Delta
+                                                                                                                                                    Customer
+                                                    J11 - 7 LS Out                                                                                                                                                                                                  configuration
+         OR              Input                                                                                                                                                                                                                                                     J22 - 1
+                         Return                                                                                                                                                                                                                                     Use L1/L2/N    J22 - 2
+Low Oil Pressure                                                                                                                                                                                                                                                     for 1 phase   J22 - 3
+              Switch                                                                                                                                                                                                                                                 applications  J22 - 4
+
+   Coolant               Sense    J11 - 11          J11 - 5             Governor PWM +                3rd Party
+Temperature              Return   J11 - 12          J11 - 4             Governor PWM -             Fuel Actuator
+
+   Sensor                                                                                              Module
+(Onan Type)                                                                                         (20mA Max)
+
+Mag                      +         J11 - 9          J11 - 5                     OR            J1 - 2               Fused B+                     Fuel                                                                                                                        Use alternator center taps                 L-L 600 Volt Max
+Pick-up                  -        J11 - 10          J11 - 4                                   J1 - 1               J1 - 4 Act. LS Driver     Actuator                                                                                                                             or a transformer              P2
+                         Shield                                         Governor PWM +                                                    (6 Amps Max)
+                                   J11 - 8                              Governor PWM -                                                                                                                                                                                       if LL voltage > 240 VAC
+
+Use Shielded Twisted Pair for Mag PU                E-stop B+                                         J1 - Gov PS                                                                                                                                                               Shunt Applications
+                                                    Power
+                                                                        Gov PS Power          J1 - 3                                                                                               J18 - AVR Power                         J18 - 1 10 Amp                             OR
+                                                    B+ Return           Gov PS Power          J1 - 5                                                                                                                                       J18 - 2
+                                                                                                                                                                                                                   Part numbers            J18 - 3                               PMG Applications
+                                                                                                                                                                                                             J18 Mate: 0323-2444
+                                                                                      AUX 104                                                                                                                 Sockets: 0323-1200                                                                                   PMG
+                                                                                                                                                                                                                                                                                                                 (optional)
+                                                                        GOVERNOR POWER STAGE                                                                                                                       Part numbers
+                                                                                                                                                                                                             J17 Mate: 0323-2098                                                                                                    P4
+                                                                                                   Part numbers                                                                                               Sockets: 0323-1200                                                                                 P3
+                                                                                              Aux 104: 0327-1507
+                                                                                J1 Mate: 0323-2216 : Sockets: 0323-1200                                                                            J17 - AVR Control                                                                                    J17 - 2
+                                                                                                                                                                                                                                                                                                        J17 - 1
+
+Our energy working for you.™
+
+www.cumminspower.com
+
+©2007|Cummins Power Generation Inc.|All rights reserved|Specifications subject to change without notice|Cummins Power Generation A nd Cummins are registered trademarks of Cummins Inc. PowerCommand, InPower and “Our energy working for you.” are trademarks of Cummins Power Generation. Other company, product, or service names
+may be trademarks or service marks of others.
+S-1567 (9/07) Page 8 of 10
+Our energy working for you.™
+
+www.cumminspower.com
+
+©2007|Cummins Power Generation Inc.|All rights reserved|Specifications subject to change without notice|Cummins Power Generation A nd Cummins are registered trademarks of Cummins Inc. PowerCommand, InPower and “Our energy working for you.” are trademarks of Cummins Power Generation. Other company, product, or service names
+may be trademarks or service marks of others.
+S-1567 (9/07) Page 9 of 10
+                                                                                                                                                                                                                                                                              PowerCommand 1.2 Customer  CCS WD
+                                                                                                                                                                                                                                                                                         Connections:
+
+                                                                                                                                                     TB1 - Basic                                                                         Part numbers
+                                                                                                                                                                                                                                    TB 1 Mate: 0323-2434
+
+                                                                                                                           PCC Net                                                                                 These signals                          Terminal  J11, J20
+                                                                                                                           Devices                                                                                     go to the                            Block   Harness
+
+                                                                                                                           (See Customer -                                                                          customer but    E-stop B+ Power                 J25
+                                                                                                                           PCC Net page)                                                                               don’t go                                     Harness
+                                                                                                                                                                                                                                     Local E-stop PB
+                                                                                                                                                                                                                     through the                       (B)
+                                                                                                                                                                                                                   PCC controller.
+Remote A                 Input (Wake-up on open) TB1 - 16      TB1 - 1                              PCC Net A (+) - RS485                                                                                                                                                     PCC 1302 Baseboard
+                                                               TB1 - 2                              PCC Net B (-) - RS485
+                                       Return     TB1 - 15     TB1 - 3
+                                                                                                        PCC Net B Shield
+
+E-stop
+
+PB            B                        Local E-stop PB (B)
+                                          E-stop B+ Power
+
+(Remove jumper
+
+if not used)                Remote     Input      TB1 - 11     TB1 - 6                               Relay NO                        Relay Output
+                                Start  Return     TB1 - 10     TB1 - 7                              Relay Com                           Ratings:
+                                                                                                               Customer                  3.5 A,        Low Side
+See Application Notes    (Wake-up)     Input      TB1 - 12     TB1 - 8                               Relay NO  Output #1                30VDC,       Driver Output
+ section for high level                Return     TB1 - 13     TB1 - 9                              Relay Com                           250VAC
+                          Customer                                                                             Customer                                 Ratings:
+      E-stop circuit        Input #1                                                                           Output #2                                250mA,
+                                                                                                                                                       3A Inrush,
+                          Customer     Input      TB1 - 14                                                                                              30 VDC,
+                            Input #2   Return     TB1 - 15                                                                                            100uA OFF
+                                                                                                                                                     state leakage
+                                                               TB1 - 4 Low Side Driver Ready To Load Output
+
+                                                                                          TB1 - 5                                 +  Customer fused
+                                                                                          TB1 - 10                         Return    Battery Supply
+                                                                                                                                     (3A max)
+                                                               Items in dashed lines
+                                               +            -    represent internal
+                                                                   PCC circuitry.
+                                                  Battery
+
+                                                                                                                                                                            System Wakeup:       System Wake-up    TB15 - Modbus/PC Tool
+                                                                                                                                                                           Ground if the PCC
+                                                                                                                                                                           control system is to                                                Part numbers
+                                                                                                                                                                           always stay awake.                                         TB 15 Mate: 0323-2192-04
+
+                                                                                                                                                                    TB15 - 5                                            PCC Net
+                                                                                                                                                                                                                        Devices
+                                                                                                                                                                    TB15 - 3                     RS485 (+)
+                                                                                                                                                                                                                          (See Customer -
+                                                                                                                                                                    TB15 - 4  120                RS485 (-)                PCC Net page)
+                                                                                                                                                                    TB15 - 1  Ohm                 Shield
+                                                                                                                                                                                                                        (+) Modbus
+
+                                                                                                                                                                                                                             120 ohm terminated
+                                                                                                                                                                                                                             (-)
+
+                                                                                                                                                                              Only terminate shield
+                                                                                                                                                                                    on one end
+
+                                                                                                                                                                    OR
+
+                                                                                                                                                                                             PC Tool Harness                        PC Tool
+
+                                                                                                                                                                                               Part numbers
+                                                                                                                                                                                   PC Tool Harness kit: 0541-1199
+
+Our energy working for you.™
+
+www.cumminspower.com
+
+©2007|Cummins Power Generation Inc.|All rights reserved|Specifications subject to change without notice|Cummins Power Generation A nd Cummins are registered trademarks of Cummins Inc. PowerCommand, InPower and “Our energy working for you.” are trademarks of Cummins Power Generation. Other company, product, or service names
+may be trademarks or service marks of others.
+S-1567 (9/07) Page 10 of 10
+

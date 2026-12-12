@@ -1,0 +1,150 @@
+InteliLite®
+| AMF 20/AMF 25 | LEADER IN GEN-SET
+COMMUNICATION SOLUTIONS
+Automatic Mains Failure Controller
+Description
+InteliLite® AMF 20 and InteliLite®
+AMF 25 are new integrated
+controllers for gen-sets operating
+in single standby mode. They meet
+all possible requirements for AMF
+applications, including modem control,
+user configuration and full gen-set
+monitoring and protection.
+InteliLite® controllers are equipped with
+a powerful graphic display. Icons,
+symbols and bar graphs for intuitive
+operation together with high functionality
+set new standards in gen-set control.
+Special low temperature (IL-AMF 20-LT
+or IL-AMF 25-LT) version is also
+available, allowing the display to work
+up to -300C.
+| Features | Benefits
+| n | Support of engines equipped
+| - Current/voltage asymmetry | n Less wiring and components
+| with Electronic Control Unit (J1939 | - Overcurrent/overload
+n Integrated solution
+| interface) | n | 3 phase AMF function
+| n | Comprehensive diagnostic messages;
+| - Over-/under frequency | n Less engineering and programming
+| SPN/FMI codes; KWP2000 support | - Over-/under voltage
+n Perfect price/performance ratio
+| n | Automatic or manual start/stop of the
+- Voltage asymmetry
+| gen-set | n
+Configurable analog inputs
+| n | Push buttons for simple control, lamp
+| n | Battery voltage, engine speed
+| test | (pick-up) measurement
+| n | Graphic back-lit LCD display
+| n | Configurable programmable binary
+| 128x64 pixels | inputs and outputs
+| n | 6 LED indicators
+| n | Warm-up and cooling functions
+| n | Parameters adjustable via keyboard
+| n | Generator C.B. and Mains C.B.
+| or PC | control with feedback and return
+| n | Mains measurements (50/60 Hz):
+timer
+| U1-U3, Hz | n | RS232 interface (AT-LINK CONV
+| n | Generator measurements (50/60 Hz): | cable is necessary for IL-AMF 20)
+| U1-U3, I1-I3, Hz, kW, kVAr, kWh | n
+Modem communication support
+| n | Selectable protections alarm/ | (IL-AMF 25 only)
+| shutdown | n | Dimensions 180x120 mm (front panel)
+| n | 3 phase Generator protections
+| n | Sealed to IP65
+- Over-/under voltage
+- Over-/under frequency
+InteliLite® AMF 20/AMF 25
+Automatic Mains Failure Controller
++ 24V
+| GENERATOR C.B. FEEDBACK | POWER SUPPLY
+8 to 36 VDC
+MAINS C.B. FEEDBACK
+| EMERGENCY STOP | SPRINKLER
+| ALARM | OUTPUTS
+| PC | MODEM
+I-RD
+| 3 | BINARY | 3 | RS-232C
+| + | INTERFACE 2)
+| 7 | BINARY INPUTS | 5 BINARY OUTPUTS
+(OPEN COLLECTOR)
+IL-AMF 20/25
+| ENGINE | GENERATOR
+| MAINS | CAN - J1939
+| RELAY | ANALOG
+| MEASUREMENT | MEASUREMENT
+| I/O EXTENSION | IG-IOM/IGS-PTM
+| D+ | OUTPUTS
+| INPUTS | CURRENT
+| VOLTAGE | VOLTAGE
+| AUX. ALTERNATOR | FUEL SOLENOID | IGL-RA15
+| PREEXCITATION | OIL PRESSURE
+C.B.
+| STARTER | 2 | 3ph | 3ph
+| GENERATOR | CONTROL
+| MAINS C.B. | CONTROL | 3ph
+RPM
+ENGINE
+CONTROL
+UNIT
+MAINS
+| DIESEL/GAS ENGINE | GENERATOR
+LOAD
+J1939
+The Chart of Functions of InteliLite® Controllers
+| FUNCTIONS/CONTROLLERS | IL-AMF 20 | IL-AMF 25 | IL-MRS 10 | IL-MRS 15
+| IL-MRS | 11 | IL-MRS 16
+| Binary inputs/outputs | 7 / 7 | 7 / 7 | 6 / 6 | 6 / 6 | 6 / 6 | 6 / 6
+| Analog inputs | 3 | 3 | 3 | 3 | 3 | 3
+| Pick-up | • | • | • | • | • | •
+| AMF function | • | •
+| - | - | - | -
+| Input configuration | • | • | • | • | • | •
+| Output configuration | • | • | • | • | • | •
+| Voltage measurement Gen./Mains | 3ph / | 3ph | 3ph
+| / | 3ph | 3ph /
+| - | 3ph / - | 3ph /
+| - | 3ph / -
+| Current measurement | 3ph | 3ph, IDMT overcurrent | 3ph | 3ph, IDMT
+| overcurrent | 3ph | 3ph, IDMT
+overcurrent
+| kW/kWh measurement | • / -
+| • / • | • / -
+| • / • | • / -
+• / •
+| GCB/MCB control with feedback | • / • | • / •
+| - / - | - / - | •1)/ -
+• / -
+| Extension units | - | IGL-RA15, IG-IOM,
+| - | IGL-RA15, IG-IOM,
+| - | IGL-RA15, IG-IOM,
+| (periph.) | IGS-PTM | IGS-PTM | IGS-PTM
+| Communication interfaces | RS2322) | RS232, CAN3) | RS2322) | RS232, CAN3) | RS2322) | RS232, CAN3)
+| Modem support | -
+| • | -
+| • | -
+•
+| Battery charging alternator circuit | • | • | • | • | • | •
+| Key: | •
+| included; - excluded | Legend:
+| IG-IOM/IGS-PTM: I/O extension | modules
+| 1) | GCB control, but without feedback | IGL-RA15: Remote annunciator
+| 2) | For IL-AMF 20, IL-MRS 10/11
+I-RD: Remote display
+AT-LINK CONV cable necessary
+| 3) | CAN for periph.
+| Manufacturer: | Manufacturer Representative:
+Local Distributor/Partner
+| ComAp, spol. s r.o. | 42technology AG
+| Czech Republic | Switzerland
+| Phone: +420 266 790 611 | Phone: +41 62 923 79 93
+| Fax: +420 266 316 647 | Fax: +41 62 923 79 83
+| E-mail: info@comap.cz | E-mail: 42technology@bluewin.ch
+| Internet: www.comap.cz | Internet: www.42technology.ch
+| Features | and
+| specification | are
+| subject | to
+| change | without prior notice. | 2005-01

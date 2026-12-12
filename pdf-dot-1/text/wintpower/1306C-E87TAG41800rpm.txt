@@ -1,0 +1,301 @@
+Technical Data
+| 1300 Series EDi | 1306C-E87TAG4
+| ElectropaK | 242 kW @ 1800 rev/min
+| Basic technical data | Centre of gravity
+| Rating code ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . M432 | -above centre line of block ... ... ... ... ... ... ... ... ... ... ... | . 185,4
+mm
+| Switchable rating code (with 224 kW @ 1500 rev/min) ... . M435 | -offset to RHS of centre line.. ... ... ... ... ... ... ... ... ... ... | ... 25,4
+mm
+| Number of cylinders. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 6 | Position of centre (dry, base engine plus accessories)
+| Cylinder arrangement .. ... ... ... ... ... ... ... ... ... ... ...Vertical, in-line | -forward from rear of block ... ... ... ... ... ... ... ... ... ... ... | . 449,6
+mm
+| Cycle ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... Four stroke | -above centre line of block ... ... ... ... ... ... ... ... ... ... ... | . 182,9
+mm
+| Induction system.. ... ... ... .air to air charged cooled, turbocharged | -offset to RHS of centre line.. ... ... ... ... ... ... ... ... ... ... | ... 10,2
+mm
+| Compression ratio ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 16·9:1 | Performance
+Bore . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 116,6 mm
+| Stroke .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 135,9 mm | Data based on ISO/TR14396, SAE J1995 3.1, ISO3046/1, DIN6271
+| Cubic capacity . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .8,7 litres | Engine speed control in
+| Direction of rotation.. ... ... ... ... ... ... ... ...Clockwise, from the front | accordance with ... ... ... .BS5514 pt.4; ISO3046-4 and ISO8528-5
+| Firing order .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1, 5, 3, 6, 2, 4 | Cyclic irregularity
+-at 110% stand-by power.. ... ... ... ... ... ... ... ... ... ... ... ... .. 0,0253
+| Engine weight | Test conditions
+| -dry (1), (2)... ... ... ... ... ... ... ... ... ... ... ... ... ... | ... ... ... ... ... 671
+kg
+| -wet (1), (2) .. ... ... ... ... ... ... ... ... ... ... ... ... ... | ... ... ... ... ... 698
+| kg | -air temperature ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 25 °C
+| -ElectropaK kit (3) ... ... ... ... ... ... ... ... ... ... ... | ... ... ... ... ... 225
+| kg | -barometric pressure. ... ... ... ... ... ... ... ... ... ... ... ... ... ... 100 kPa
+| (1) Includes SAE 2 flywheel and flywheel housing | -relative humidity... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..30%
+| (2) Without ElectropaK kit | Sound level
+| (3) Includes radiator; fan; fan-guards; starter | motor; alternator
+| and air filter assembly. Does not include weight | of radiator coolant | -bare engine at 1 metre. ... ... ... ... ... ... ... ... ... ... ... ... .108 dB(A)
+| Overall dimensions (includes ElectropaK kit) | -all ratings certified to within . ... ... ... ... ... ... ... ... ... .+3 % to -5 %
+| -height.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1369 mm | If the engine is to operate in ambient conditions other than those of
+| -length.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1822 mm | the test conditions, suitable adjustments must be made for these
+| -width (including mounting brackets) ... ... ... ... ... ... ... ... . 875 mm | changes. For full details, contact Perkins Technical Service
+| Moments of inertia (mk²) | Department; For details of load acceptance values, contact the
+| -engine. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 0,536 kgf m² | applications department at Perkins Engines Company Limited,
+| -flywheel SAE 2 (option GL08) ... ... ... ... ... ... ... ... .. 1,005 kgf m² | Stafford.
+Certified against the requirements of EU2007 legislation for non-
+road mobile machinery, powered by constant speed engines
+(EU97/68/EC Stage II)
+General installation
+Type of operation and application
+| Designation | Units
+| Base | Prime
+Stand-by
+| 60Hz | 60Hz | 60Hz
+| Gross engine power | kWb | 200 | 220 | 242
+| Fan power | kW | 7 | 7 | 7
+| Brake mean effective pressure | kPa | 1533 | 1686 | 1855
+| Mean piston speed | m/s | 8,2 | 8,2 | 8,2
+| ElectropaK net engine power | kWb | 194 | 213 | 235
+| Engine coolant flow | l/min | 285 | 285 | 285
+| Combustion air flow | m³/min
+| - | - | 20,2
+| Exhaust gas flow (max) | m³/min
+| - | - | 51,3
+| Exhaust gas temperature (max) | °C
+| - | - | 477,0
+| Cooling fan air flow | m³/min | 480 | 480 | 480
+| Typical Genset electrical output (0.8 pf) | kWe
+| - | 196 | 216
+| kVa | - | 245 | 270
+Energy balance
+| Energy in fuel (Fuel heat of combustion) | kW
+| - | 520 | 573
+| Gross energy to power | kW | 200 | 220 | 242
+| Energy to coolant and lubricating oil | kW
+| - | 104 | 115
+| Energy to exhaust | kW
+| - | 124 | 137
+| Energy to radiation | kW
+| - | 40 | 44
+| Energy to charge cooler | kW
+| - | 32 | 35
+Caution: The airflows shown in this table will provide acceptable cooling for an open power unit operating in ambient temperatures of up
+to 53 °C or 46 °C. if a canopy is fitted. If the power unit is to be enclosed totally, a cooling test should be done to check that the engine
+cooling is acceptable. If there is insufficient cooling, contact Perkins Technical Service Department.
+| 1306C-E87TAG4 | ElectropaK,
+| left | side
+view
+X
+941,0
+582,4
+| 20,8 | 123,5
+| Y | Y
+| Centre line | 165,7 | 136,8
+| drain plug | 312,6 | 232,7
+| 434,8 | 420,0
+X
+W1370
+| 1306C-E87TAG4 | ElectropaK, front
+| and | rear
+views
+Z
+1/4"- 18 NPTF
+Fuel return
+1/4"- 18 NPTF
+Fuel inlet
+| 389,6 | 317,0
+| Y | Y
+| 3/8"- 16 UNC - 2B Thru | 217,3
+12 holes equi-spaced
+on 466,73 P.C.D.
+| Ø 135,5 Filter | 31,8
+Filter removal
+| 3/8 - 16 UNC - 2B 19,0 | (.75)
+| Deep | 140,2
+| 8 holes equi-spaced | Fuel return
+| on 333,38 P.C.D. | 206,5 | 174,0
+| Fuel inlet | Breather
+| 260,4 | 260,4
+| Mounting face | Mounting face
+308,1
+874,8
+97,4
+| 1/2 | NPTF Boss
+| 951,0 | 745,0 Over
+| core | Over core | 832,1 | 927,0
+| 3/8"- BSP | 750, 0
+Drain plug
+112,0
+| Y | Y
+| 179,0 | 15,0
+| 418,3 | 382,9
+6,4
+97,5
+| 218,0 | 221,2 | 2 Holes Ø 21,0
+Z
+W1372
+| 1306C-E87TAG4 ElectropaK, | right side view
+X
+| 698,5 Lifting | eyes
+4,1
+Ø 38,1 Thru
+2 places
+| 561,8 | M12 x 1,75 | Ø 93,2
+| Coolant filter | & conditioner | 561,4 | 571,0
+Thru 8 holes
+(4 per side)
+| 144,0 | 215,4
+| Y | Lube
+Y
+oil
+| 127,0 | 101,6 | 88,9 | 15,88
+filter
+63,5
+| 3/4"- 16 UNF Thru | 60,7
+| tach sender | 28,83
+123,1
+239,8
+360,4
+Coolant drain
+711,6
+X
+W1371
+| 1306C-E87TAG4 | ElectropaK,
+| plan | view
+X
+1071,5
+773,5
+723,6
+662,6
+12,7 Filter removal
+578,0
+| 456,7 | 437,4 | 400,0
+293,3
+| Y | Y
+| 456,4 | 437,4 | 400,0
+| 16,9 | 1/4"
+| - | 18
+| NPTF | Fuel
+return
+| 320,3 | 1/4"
+| - | 18
+| NPTF | Fuel
+inlet
+839,4
+1402,0
+X
+W1373
+| Cooling system | Fuel system
+| Radiator | Type of injection.. ... ... ... ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... | ...
+... ..Direct
+| -face area .. ... ... ... ... ... ... ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... | ... ...0,6 m²
+| Fuel feed pump... ... ... ... ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... | ...
+... . Bosch
+| -rows and materials... ... ... ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... | ... 3, brass
+| Hydraulic pump... ... ... ... ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... | ...
+...Rexroth
+| -matrix density and material .. ... ... | ... | ... | ... | ... | ... | ... | ... | ... | 12, copper
+| Fuel atomiser.. ... ... ... ... ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... | ...
+... ... Heui
+| -width of matrix.. ... ... ... ... ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... | ... 745mm
+| Feed pump operating pressure... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ..417 kPa
+| -height of matrix. ... ... ... ... ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... | ... 750 mm
+Fuel lift pump
+| -pressure cap setting. ... ... ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... | ...68,9 kPa | -flow/hour ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .180 litres/hr
+| Estimated cooling air flow reserve. | ... | ... | ... | ... | ... | ... | ... | ... | .. 0,15 kPa | -suction depression. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 14 kPa
+| Fan | -pressure. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...137,9 kPa
+| -diameter ... ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | .711,2 mm | Maximum suction head... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 1 m
+| -drive ratio.. ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... ...1·2 : 1 | Maximum static pressure head... ... ... ... ... ... ... ... ... ... ... ... . 3 m
+| -number of blades.. | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... ... ... ...7 | Maximum fuel pump suction (clean system)... ... ... ... ... ... 14 kPa
+| -material. ... ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ...
+| ... ..Plastic | Governor type. ... ... ...electronic (isochronous or droop capability)
+| -type... ... ... ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ...
+| ... . Pusher | -speed control for diesel fuel to conform to. ... ..BS 2869 Class A2
+... ... ... ... ... ... ... ... ... ... ... ... ... ... . ASTM D975 66T Number 2D
+| Coolant | Fuel specification
+| Maximum pressure head at pump. ... ... ... ... | ... | ... | ... | ... | ... 15,54 m
+| Total system capacity | Fuel specification
+USA Fed Off Highway
+| -with radiator.. ... ... ... ... ... ... ... ... ... ... ... ... | ... | ... | ... | ... | .37,2 litres | EPA 2D 89.330-96
+| -without radiator. ... ... ... ... ... ... ... ... ... ... ... | ... | ... | ... | ... | .12,8 litres | Density (kg/l @ 15 °C) | 0,845 - 0,85
+| -draindown capacity .. ... ... ... ... ... ... ... ... ... | ... | ... | ... | ... | ...1,3 litres | Viscosity (mm²/s @ 40 °C) | 2,0 - 3,2
+| Maximum top tank temperature. ... ... ... ... ... | ... | ... | ... | ... | ... ..103 °C
+| Sulphur Content | 0,03 - 0,05%
+| Minimum temperature to engine ... ... ... ... ... | ... | ... | ... | ... | ... ... 79 °C
+| Cetane Number | 40 - 48
+| Temperature rise across engine ... ... ... ... ... | ... | ... | ... | ... | ... ... ..5 °C
+| Max permissible external system resistance. | ... | ... | ... | ... | ... ..35 kPa
+Fuel consumption
+| Thermostat start to open ... ... ... ... ... ... ... ... | ... | ... | ... | ... | ... .87,8 °C | -at rated speed ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...61 litres/hr
+| Thermostat fully open ... ... ... ... ... ... ... ... ... | ... | ... | ... | ... | ... .96,1 °C
+| Electrical system | Induction system
+| -type... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. Negative ground | Maximum air intake restriction
+| -alternator.. ... ... ... ... ... ... ... ... ... ... ... ... ... 12/24V Lucas AC5R | -clean filter .. ... ... ... ... ... ... ... ... ... ... ...
+| ... | ... | ... ... ... ... ...2,5 kPa
+| -starter motor. ... ... ... ... ... ...12V Lucas PE129 / 24V Lucas S115 | -dirty filter ... ... ... ... ... ... ... ... ... ... ... ...
+| ... | ... | ... ... ... ... .6,22 kPa
+| -air filter type... ... ... ... ... ... ... ... ... ... ... | ... | ...
+.. dry paper element
+| Cold start recommendations | Turbocharger type .. ... ... ... ... ... ... ... ...
+| ... | ...
+... ... ... Allied signal
+Minimum cranking speed... ... ... ... ... ... ... ... ... ... ... ..130 rev/min
+| Minimum | Grade of
+Battery specifications
+| starting | engine | BS3911 | SAEJ537
+Number
+| temperature | lubricating
+| Cold | Cold
+| of | Perkins
+| °C | °F
+| oil | start
+| cranking | batteries
+type
+| amps | amps
+needed
+| -15 | 5 | 10W | 440 | 660 | 2
+A
+| -20 | 4 | 5W | 440 | 660 | 2
+A
+Exhaust system
+Maximum back pressure ... ... ... ... ... ... ... ... ... ... ... ... ...10,7 kPa
+Note: For exhaust pipe details, see chapter five of the Gen Set
+Manual.
+| 1300 Series EDi | 1306C-E87TAG4 | 242 kW @ 1800 rev/min
+Lubrication system
+Lubricating oil capacity
+| -dry engine with filter.. ... ... ... ... ... ... ... ... | ... | ... | ... | ... | ... | .28,3 litres
+| -oil change with filter .. ... ... ... ... ... ... ... ... | ... | ... | ... | ... | ... | .26,4 litres
+| -oil change without filter . ... ... ... ... ... ... ... | ... | ... | ... | ... | ... | .22,7 litres
+Maximum engine operating angles
+| -front up, front down, right side or left side. | ... | ... | ... | ... | ... | ... ... ...30°
+Lubricating oil pressure
+-relief valve opens.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...552 kPa
+-at low idle (700 rev/min) ... ... ... ... ... ... ... ... ... ... ... ... ...103 kPa
+-at high idle speed.. ... ... ... ... ... ... ... ... ... ... ... ... ..276 - 483 kPa
+Normal oil temperature (sump) .. ... ... ... ... ... ... ... ... ... ... .121 °C
+Oil consumption at full load as a % of fuel consumption ... ..<0,1%
+Recommended SAE viscosity
+A single or multigrade oil must be used which conforms to
+API-CH-4, API-CG-4 or ACEA E3 (if not available, use only
+API-CF-4 or ACEA E2) see illustration below:
+0W
+5W20
+10W30
+15W40
+20W50
+20
+30
+40
+| -30 | -20 | -10 | 0 | 10 | 20 | 30 | 40 | 50oC
+| -22 | -4 | 14 | 32 | 50 | 68 | 86 | 104 | 122oF
+| Ambient | temperarture
+W1355
+Mountings
+Maximum static bending moment
+at rear face of block .. ... ... ... ... ... ... ... ... ... ... ... ... ... ..2644 Nm
+| @Perkins® | Distributed by | Publication No. TPD1427E, Issue 3. January 2007. © Perkins Engines Company Limited
+Perkins Engines Company Limited
+Peterborough PE1 5NA United Kingdom
+Telephone +44 (0) 1733 583000
+Fax +44 (0) 1733 582240
+www.perkins.com
+All information in the document is substantially correct at the time
+of printing but may be subsequently altered by the company.

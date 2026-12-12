@@ -1,0 +1,340 @@
+                                                                                                         -;HA?DI
+
+Technical Data
+
+4000 Series                                                                                                        4016TAG1
+                                                                                                                   4016TAG2
+Diesel Engine - Electrounit
+
+Basic technical data                                                                              Ratings
+
+Number of cylinders .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 16       Steady state speed stability at constant load . ... ... ... ... ...± 0.25%
+Cylinder arrangement ... ... ... ... ... ... ... ... ... ... ... ... ... ... 60° Vee              Electrical ratings are based on average alternator efficiency and
+Cycle . ... ... ... ... ... ... ... ... ... ... ... ..4 stroke, compression ignition              are for guidance only (0.8 power factor being used).
+Induction system... ... ... ... ... ... ... ... ... ... ... ... ... ...Turbocharged               Operating point
+Compression ratio. ... ... ... ... ... . .. ... ... ... ... ... ... ..13.6:1 nominal              Engine speed . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1500 rev/min
+Bore... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 160 mm    Static injection timing.. ... ... ... ... ... ... ... see engine number plate
+Stroke ... ... ... ... ... ... ... ... ... ... ... ... . .. ... ... ... ... ... ... ... 190 mm    Cooling water exit temp.. ... ... ... .. . ... ... ... ... ... ... ... ... ... .<93 °C
+Cubic capacity... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..61.123 litres         Fuel data
+Direction of rotation... ... ... ... ... Anti-clockwise viewed on flywheel                        To conform to BS2869 class A1, A2.
+Firing order ... ... 1A,1B,3A,3B,7A,7B,5A,5B,8A,8B,6A,6B,2A,2B,4A,4B                              Performance
+Cylinder 1 furthest from flywheel                                                                 Estimated sound pressure level 1500 rev/min ... .. . ... 110/112dBA
+Cylinders designated A are on the left side of the engine                                         Note: All data based on operation to ISO 3046/1, BS 5514 and
+when viewed from front (opposite end to flywheel)                                                 DIN 6271 standard reference conditions.
+Total weight Electrounit (engine only) ... ... ... ... ... ... (dry) 5570 kg                      Test conditions
+.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... (wet) 5847 kg  Air temperature... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...25 °C
+Overall dimensions ... ... ... ... ... ... ... ... ... ... ... ...Height 2128 mm                  Barometric pressure ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...100 kPa
+.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. Length 3302 mm      Relative humidity ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . .. ... .30%
+.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . .. ... ... Width 1723 mm     Air inlet Restriction at maximum power (nominal) .. ... ... ... 2.5 kPa
+Moment of inertia .. ... ... ... ... ... ... ... ... ... ... ...Engine 11.15 kgm2                 Exhaust back pressure (nominal)... ... ... ... ... ... ... ... . .. ... 3.0 kPa
+.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..Flywheel 9.57 kgm2
+Cyclic irregularity for engine/flywheel (Prime power):
+1500 rev/min ... ... ... ... ... ... ... ... ... ... ... ... ... 1.300 4016TAG1A
+1500 rev/min . ... ... ... ... ... ... ... ... ... ... ... ... .. 1.277 4016TAG2A
+
+Ratings
+
+General installation 4016TAG1A
+
+                                                      50Hz 1500 rev/min                                               60Hz 1800 rev/min
+
+Designation                                Units   Continuous                                     Prime   Standby  Continuous Prime Standby
+                                                    Baseload                                      Power  Maximum    Baseload Power Maximum
+
+Gross engine power                          kWb    -                                              1588   1741      -  -                  -
+Fan power                                   kWm
+Net engine power                            kWm                                                   51                  -
+BMEP gross                                   bar
+Combustion air flow                        m3/min  -                                              1537   1690      -  -                  -
+Exhaust gas temperature max (after turbo)
+Exhaust gas flow max (after turbo)            °C   -                                              20.8   22.8      -  -                  -
+Boost pressure ratio                       m3/min
+Mechanical efficiency                              -                                              132    140       -  -                  -
+Overall thermal efficiency                     -
+Friction power and pumping losses             %                                                   439                 -
+Mean piston speed                             %
+Engine coolant flow (min)                   kWm                                                   343                 -
+Typical Genset Electrical Output             m/s
+0.8pf 25 °C (100kPa)                          l/s  -                                              3.30   3.50      -  -                  -
+Assumed alternator efficiency                kVA
+                                            kWe    -                                              91     92        -  -                  -
+                                              %
+                                                   -                                              41     41        -  -                  -
+
+                                                                                                  160                 -
+
+                                                                                                  9.5                 -
+
+                                                                                                  19                  -
+
+                                                   -                                              1844   2028      -  -                  -
+
+                                                   -                                              1476   1622      -  -                  -
+
+                                                                                                  96                  -
+General installation 4016TAG12A
+
+                                                      50Hz 1500 rev/min            60Hz 1800 rev/min
+
+Designation                                Units   Continuous  Prime   Standby  Continuous Prime Standby
+                                                    Baseload   Power  Maximum    Baseload Power Maximum
+
+Gross engine power                          kWb    -           1766      1937   -  -                  -
+Fan power                                   kWm
+Net engine power                            kWm                51                  -
+BMEP gross                                   bar
+Combustion air flow                        m3/min  -           1715      1886   -  -                  -
+Exhaust gas temperature max (after turbo)
+Exhaust gas flow max (after turbo)            °C   -           23.1      25.4   -  -                  -
+Boost pressure ratio                       m3/min
+Mechanical efficiency                              -           137       145    -  -                  -
+Overall thermal efficiency                     -
+Friction power and pumping losses             %                493              -  -                  -
+Mean piston speed                             %
+Engine coolant flow (min)                   kWm                387              -  -                  -
+Typical Genset Electrical Output             m/s
+0.8pf 25 °C (100kPa)                          l/s  -           3.49      3.80   -  -                  -
+Assumed alternator efficiency                kVA
+                                            kWe    -           92        92     -  -                  -
+                                              %
+                                                   -           40        40     -  -                  -
+
+                                                               160              -  -                  -
+
+                                                               9.5                 -
+
+                                                               19                  -
+
+                                                   -           2058      2263   -  -                  -
+
+                                                   -           1646      1811   -  -                  -
+
+                                                               96                  -
+
+Note: Not to be used for CHP design purposes. (Indicative figures only). Consult Perkins Engines Co. Ltd. Assumes complete combustion.
+
+Continuous Baseload rating Power available for continuous full load operation. Prime Power rating is available for unlimited hours per
+year with a variable load of which the average engine load factor is 80% of the published prime power rating, incorporation of a 10%
+overload for 1 hour in every 12 hours of operation which is permitted. Standby Power rating is for the supply of emergency power at
+variable load for the duration of the non-availability of the mains power supply. NO OVERLOAD capacity is available at this rating. Engines
+must not be allowed to have facilities for parallel operation with the mains supply. This rating should be applied only when reliable mains
+power is available. Should this not be the case then refer to Prime Power rating. A standby rated engine should be sized for an average
+load factor of 80% based on published standby rating for 500 operating hours per year. Standby ratings should never be applied except
+in true emergency power failure conditions.
+Energy balance
+
+Note: Not to be used for CHP design purposes. (Indicative figures only). Consult Perkins Engines Co. Assumes complete combustion.
+
+4016TAG1A
+
+                                                    1500 rev/min                        1800 rev/min
+
+                                 Units  Continuous  Prime          Standby  Continuous  Prime          Standby
+                                                                  Maximum                             Maximum
+                                        Baseload    Power                   Baseload    Power
+
+Energy in fuel                   kWt    -           3846          4297      -           -             -
+
+Energy in power output (Gross)   kWb    -           1588          1741      -           -             -
+
+Energy to cooling fan            kWm    -           51            51        -           -             -
+
+Energy in power output (Net)     kWm    -           1537          1690      -           -             -
+
+Energy to exhaust                kWt    -           1079          1276      -           -             -
+
+Energy to coolant and oil        kWt    -           586           629       -           -             -
+
+Energy to radiation              kWt    -           103           107       -           -             -
+
+Energy to charge coolers         kWt    -           490           544       -           -             -
+
+4016TAG2A                                           1500 rev/min                        1800 rev/min
+
+ Energy in fuel                  Units  Continuous  Prime          Standby  Continuous  Prime          Standby
+ Energy in power output (Gross)                                   Maximum                             Maximum
+ Energy to cooling fan            kWt   Baseload    Power                   Baseload    Power
+ Energy in power output (Net)    kWb                                 4908                                   -
+ Energy to exhaust               kWm    -           4361             1937   -           -                   -
+ Energy to coolant and oil       kWm                                                                        -
+ Energy to radiation              kWt   -           1766               51   -           -                   -
+ Energy to charge coolers         kWt                                1886                                   -
+                                  kWt   -           51               1490   -           -                   -
+                                  kWt                                 721                                   -
+                                        -           1716              150   -           -                   -
+                                                                      610
+                                        -           1245                    -           -
+
+                                        -           660                     -           -
+
+                                        -           130                     -           -
+
+                                        -           560                     -           -
+Cooling system                                                                                         Lubrication system
+
+Recommended coolant: 50% inhibited ethylene glycol or 50%                                              Recommended lubricating oil to conform with the specification
+inhibited propylene glycol and 50% clean fresh water. For                                              of APICD or CCMCD4
+combined heat and power systems and where there is no likelihood                                       Lubricating oil capacity:
+of ambient temperature below 10 °C then clean ‘soft’ water may be                                      Sump maximum ... ... ... ... ... ... ... ... ... ... ... .. . ... ... ... ...214 litres
+used, treated with 1% by volume of Perkins inhibitor in the cooling                                    Sump minimum. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...147 litres
+system. The inhibitor is available in bottles under Perkins Part No.                                   Lubricating oil temperature maximum to bearings ... ... ... .. 105 °C
+OE 45350 (1 litre).                                                                                    Lubricating oil pressure:
+Maximum jacket water pressure in crankcase ... ... ... ... ... . 1.7 bar                               at 80 °C temperature to bearing gallery (minimum) .. ... ..0.34 MPa
+The following is a guide based on ambient air conditions of 52 °C
+on a Perkins supplied radiator                                                                         4016TAG1A                Units         1500     1800
+Total coolant capacity:                                                                                                                     rev/min  rev/min
+Electrounit (engine only) ... ... ... ... ... ... ... ... ... ... ... ... ... 95 litres                     Oil consumption
+Electropak (engine/radiator)... ... ... ... ... ... ... ... ... ... ... ..316 litres                           Prime Power
+Pressure cap setting .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... 0.69 bar
+Fan. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... Incorporated in radiator              After RUNNING - IN*      g/kWhr      0.50          0.52
+Diameter ... ... ... ... ... ... ... ... ... ... ... ... . .. ... .. 1905 mm (Pusher)
+Ambient Cooling Clearance (Open Electropak Prime power) based                                          Oil flow rate from pump  I/s         6.70          6.70
+on air temp at fan 3 °C above ambient.
+                                                                                                       *Typical after 250 hours
+4016TAG1A                                                                                              Sump drain plug tapping size ... ... ... ... ... ... ... ... ... ... ... ... ... G1
+                                                                                                       Oil pump speed and method of drive ... ... ... 1.4 x e rev/min, gear
+        Maximum additional restriction (duct allowance) to                                             Oil pump flow 1500 rev/min... ... ... ... ... ... .. . ... ... .. 6.70 litres/sec
+ cooling airflow (Prime power) and resultant minimum airflow                                           Shutdown switch setting ... ... ... ... ... ... ... ... ... ... ..1.93 bar falling
+                                                                                                       Normal operating angles
+Ambient Clearance  Duct Allowance       Min airflow                                                    Fore and aft... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..5°
+      50% glycol        mm H20            m3/min                                                       Side tilt . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 10°
+                        rev/min
+        rev/min                           rev/min                                                      Fuel System
+
+1500   1800        1500          1800   1500     1800                                                  Recommended fuel . ... To conform to BS2869 1998 Class A1, A2
+                                                                                                       Type of injection system.. ... ... ... ... ... ... ... ... ... ... Direct injection
+52 °C  -           17            -      2394     -                                                     Fuel injection pump . ... ... ... ... ... ... ... ... ...Combined Unit injector
+                                                                                                       Fuel injector. ... ... ... ... ... ... ... ... ... ... ... ...Combined Unit injector
+4016TAG2A                                                                                              Fuel injector opening pressure ... ... ... ... ... ... ... ... ... ... ...234 bar
+                                                                                                       Fuel lift pump... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. Tuthill TCH 5
+        Maximum additional restriction (duct allowance) to                                             Delivery/hour at 1500 rev/min . ... ... ... ... ... ... ... ... ... .. 1380 litres
+ cooling airflow (Prime power) and resultant minimum airflow                                           Delivery/hour at 1800 rev/min . ... ... ... ... ... ... ... ... ... ... ... ... .N/A
+                                                                                                       Heat retained in fuel to tank ... ... ... ... ... ... ... ... ... ... ... ..12.0 kW
+Ambient Clearance  Duct Allowance       Min airflow                                                    Temperature of fuel at lift pump to be less than .. ... ... ... ... . 58 °C
+      50% glycol        mm H20            m3/min                                                       Fuel lift pump pressure ... ... ... ... ... ... ... ... ... ... ... ... ... ... 3.0 bar
+                        rev/min                                                                        Fuel lift pump maximum suction head. ... ... ... ... ... ... ... ... .. 2.5 m
+        rev/min                           rev/min                                                      Fuel lift pump maximum pressure head (see installation manual)
+                                                                                                       Fuel filter spacing ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 8 microns
+1500   1800        1500 1800            1500 1800                                                      Governor type.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... Electronic
+                                                                                                       Torque at the Governor output shaft ... ... ... ... ... ... ... .. 1.631 kgm
+52 °C  -           15            -      2430     -                                                     Static injection timing .. ... ... ... ... ... ... ...See engine number plate
+                                                                                                       Tolerance on Fuel consumption.. ... ... ... ... ... ... ... ... +5%
+Coolant pump speed and method of drive . ... 1.4 x e rev/min Gear
+Maximum static pressure head on pump above engine crank centre                                         4016TAG1A
+line . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 7 m
+Maximum external permissible restriction to coolant pump flow ...                                                                 Fuel consumption gross
+... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. . ... ... 20 KPa
+Thermostat operating range... ... ... ... ... ... ... ... ... ... ... .. 71-85 °C                      Designation                      g/kWh        Litres/hr
+Shutdown switch setting ... ... ... ... ... ... ... ... ... ... .... ..96 °C rising
+coolant immersion heater capacity ... ... ... ... ... ... . .. ... .. 4 kW x 2
+
+                                                                                                       rev/min                       1500 1800 1500 1800
+
+                                          1200     1500                                                At Standby Max power rating 207         -     424        -
+                                        rev/min  rev/min
+    Jacket cooling water data    Units                                                                 At Prime Power rating           205     -     383        -
+                                           19        -
+Coolant flow                       l/s     93        -                                                 At Continuous Baseload rating 199       -     297        -
+Coolant exit temperature (max)     °C      70        -
+Coolant entry temperature (max)    °C      80        -                                                 At 75% of Prime Power rating 198        -     277        -
+Coolant entry temperature (max)    °C
+                                                                                                       At 50% of Prime Power rating 198        -     185        -
+
+                                                                                                       At 25% of Prime power rating 218        -     102        -
+
+                                                                                                       4016TAG2A
+
+                                                                                                                  Fuel consumption gross
+
+                                                                                                       Designation                      g/kWh        Litres/hr
+
+                                                                                                       rev/min                       1500 1800       1500 1800
+
+                                                                                                       At Standby Max power rating 212         -     483        -
+
+                                                                                                       At Prime Power rating           209     -     434        -
+
+                                                                                                       At Continuous Baseload rating 205       -     341        -
+
+                                                                                                       At 75% of Prime Power rating 203        -     316        -
+
+                                                                                                       At 50% of Prime Power rating 202        -     210        -
+
+                                                                                                       At 25% of Prime power rating 212        -     110        -
+Induction System                                                                                 Starting Requirements
+
+Emissions data with combustion air temperature of 25 °C                                          Temperature   Oil:                    SAE 30
+at continuous base load                                                                               Range    Starter:                2 x 24V
+Maximum air intake restriction of engine:                                                                      Battery:                4 x 12 volts x Ah 286
+Clean filter ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...127 mm H20            Range    Max breakaway current:  2000 amps
+Dirty filter . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...380 mm H20     Down to 0 °C  Cranking current:       957amps
+Air filter type ... ... ... .MF&T. ... ... . 5000.00.00                                                        Aids:                   Not necessary
+                                                                                                      (32 °F)  Starter cable size:     120 mm
+Exhaust system                                                                                                 Maximum length:         6m
+
+Maximum back pressure for total system
+
+Designation   Units                      1500     1800                                           Notes:
+4016TAG1A                               rev/min  rev/min
+4016TAG2A    mmH20                                                                               l Battery capacity is defined by the 20 hour rate at 0 °C.
+             mmH20                        949        -                                           l The oil specification should be for the minimum ambient
+
+                                          673        -                                           temperature as the oil will not be warmed by the immersion
+                                                                                                 heater.
+Exhaust outlet flange size ... ... ... ... ... ... ...2 x 254 mm (Table ‘D’)
+Recommended pipe sizes Refer to Installation Manual.                                             l Breakaway current is dependent on battery capacity available.
+
+Electrical system                                                                                Cables should be capable of handling the transient current
+                                                                                                 which may be up to double the steady cranking current.
+Type ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. Insulated return
+Alternator. ... ... .. . ... ... ... ... ... ... .. 24 volts with integral regulator
+Alternator output.. ... ... ..40 amps at a stabilised output 28 volts at
+... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 20 °C ambient
+Starter motor ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 24 volts
+Starter motor power. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..16.4 kW
+Number of teeth on flywheel ... ... . .. ... ... ... ... ... ... ... ... ... ... .156
+Number of teeth on starter motor ... . .. ... ... ... ... ... ... ... ... ... ...12
+Minimum cranking speed at 0 °C ... ... ... ... ... ... ... ... 120 rev/min
+Pull in current of each starter motor solenoid (2off)
+... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . ... ... ... 30 amps at 24 volts
+Hold in current of each starter motor solenoid (9”off)
+... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . . .. ... ... ..9 amps at 24 volts
+Engine stop solenoid ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...24 volts
+Pull in current of stop solenoid ... ... . .. ... ... ... 60 amps at 24 volts
+Hold in current of stop solenoid... ... ... ... ... ...1.1 amps at 24 volts
+
+Engine Mounting
+
+Position of centre of gravity (wet engine) forward from rear
+face of crankcase . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...1117mm
+Engine vertical centre line above crankshaft centre line... .. 50mm
+Maximum additional load applied to flywheel due to all rotating
+components... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 850 kg
+4000 Series                                                                           4016TAG2
+
+Noise levels
+
+The figures for total noise levels are typical for an engine running at Prime Power Rating in a semi-reverberant environment and measured
+at a distance of one metre from the periphery of the engine.
+
+Octave analysis
+
+The following histograms show an octave band analysis at the position of the maximum noise level.
+
+Total noise level
+
+Sound pressure level re: - 20 x 10 -6 pa
+Speed 1500 rev/min......Ambient noise level 75 dBA.
+Octave analysis carried out at the position of maximum noise.
+
+   -;HA?DI                                                            Distributed by                                                       Publication No. TSL4234, June 2001, Issue 5. Printed in England. © Perkins Engines Company Limited.
+
+Perkins Engines Company Limited
+Stafford ST16 3UB United Kingdom
+Telephone +44 (0)1785 223141
+Fax +44 (0)1785 215110
+www.perkins.com
+
+All information in the document is substantially correct at the time
+of printing but may be subsequently altered by the company.
+

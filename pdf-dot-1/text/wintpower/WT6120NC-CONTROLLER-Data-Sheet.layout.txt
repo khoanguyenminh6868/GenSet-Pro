@@ -1,0 +1,157 @@
+WINT WT6120NC                                                                                                                                            ENVIRONMENTAL TESTING STANDARDS
+
+AUTO START & AUTO MAINS FAILURE                                                                                                                            ELECTRO-MAGNETIC COMPATIBILITY
+CONTROL MODULES                                                                                                                                            BS EN 61000-6-2
+                                                                                                                                                           EMC Generic Immunity Standard for the
+FEATURES                                                                                                                                                   Industrial Environment
+                                                                                                                                                           BS EN 61000-6-4
+The WT6110NC is an Auto Start           Both modules offer electronic (CAN)                                                                                EMC Generic Emission Standard for the
+Control Module and the                  and non-electronic (magnetic pick-                                                                                 Industrial Environment
+WT6120NC is an Auto Mains               up/alternator sensing) engine
+(Utility) Failure Control Module        versions and offer a number of                                                                                     ELECTRICAL SAFETY
+suitable for a wide variety of single   flexible inputs, outputs and engine                                                                                BS EN 60950
+gen-set applications.                   protections so the system can be                                                                                   Safety of Information Technology Equipment,
+                                        easily adapted to suit a wide range                                                                                including Electrical Business Equipment
+Monitoring speed, frequency,            of application demands.
+voltage, current, oil pressure,                                                                                                                            TEMPERATURE
+coolant temperature and fuel level,     The modules can be easily                                                                                          BS EN60068-2-1
+the modules will display warnings,      configured using the WT                                                                                            Ab/Ae Cold Test -30 Co BS EN 60068-2-
+shutdown and engine status              Configuration Suite PC software.                                                                                   2 Bb/Be Dry Heat +70oC
+information on the back-lit LCD         Selected front panel editing isalso
+screen and illuminated LED.             available.                                                                                                         VIBRATION
+                                                                                                                                                           BS EN 60068-2-6
+                                                                                                                                                           Ten sweeps in each of three major axes
+                                                                                                                                                           5 Hz to 8 Hz @+/-7.5 mm, 8 Hz to 500 Hz @2
+                                                                                                                                                           gn
+
+                                                                                                                                                           HUMIDITY
+                                                                                                                                                           BS EN 60068-2-30
+                                                                                                                                                           Db Damp Heat Cyclic 20/55oC @95% RH 48
+                                                                                                                                                           Hours
+                                                                                                                                                           BS EN 60068-2-78
+                                                                                                                                                           Cab Damp Heat Static 40oC @93% RH 48
+                                                                                                                                                           Hours
+
+                                                                                                                                                           SHOCK
+                                                                                                                                                           BS EN 60068-2-27
+                                                                                                                                                           Three shocks in each of three major axes 15
+                                                                                                                                                           gn in 11 mS
+
+                                                                                                                                                           DEGREES OF PROTECTION PROVIDED BY
+                                                                                                                                                           ENCLOSURES BS EN 60529
+                                                                                                                                                           IP65 - Front of module when installed into the
+                                                                                                                                                           control panel with the optionalsealinggasket.
+
+COMPREHENSIVE FEATURE LIST TO SUIT A                                                                                                4                 3
+WIDE VARIETY OF GEN-SET APPLICATIONS
+
+                                                                                    PC
+
+                                                                                                                          6
+
+                                        USB      CONFIGURABLE                                                                DC OUTPUTS     ANALOGUE     EMERGENCY           DC POWER
+                                        PORT     INPUTS                                                                                     SENDERS      STOP                SUPPLY8-35V
+
+                                                                                                                                         +
+
+WINT WT6120                                                                                                                                                                  DEUTZ ISUZU
+                                                                                                                                                                             PERKINS
+                     OTHER       7                                                                                                                                           CATERPILLAR
+                                                                                                                                                                             MTU
+MAINS (UTILITY)             DC OUTPUTS                                                                                                                                       VOLVO
+SENSING                           +                                                                                                                                          CUMMINS
+WT6120NC                                                                                                                                                                     SCANIA
+ONLY
+                                                 GENERATOR SENSING                                                                          CHARGE       FUEL &CRANK         ELECTRONIC
+      VOLTS                                                                                                                                 ALTERNATOR   OUTPUTS             ENGINES OR
+                                                                                                                                                         (Flexible withCAN)  MAGNETIC PICK-UP
+
+                                                 CURRENT                                                                     VOLTS          D +
+
+                                        +                                                                                                   W/L          +
+
+1ph                         1                 1  1ph                                                                         1ph
+
+2ph                                              2ph                                                                         2ph
+
+3ph                                              3ph                                                                         3ph
+
+N                                                                                                                            N
+
+                                                                                                                                                                             ISSUE 2
+WINT WT6120NC                                                                                            SPECIFICATION
+
+AUTO START & AUTO MAINS FAILURE                                                                            DC SUPPLY
+CONTROL MODULES                                                                                            CONTINUOUS VOLTAGERATING
+                                                                                                           8 V to 35 V Continuous
+FEATURES
+                                                                                                           CRANKING DROPOUTS
+                                              WINT WT6120NC                                                Able to survive 0 V for 50 mS, providing
+                                                                                                           supply was at least 10 V before dropout and
+KEY FEATURES                       • Current Monitoring andprotection  • Multiple engine parameters are    supply recovers to 5 V. This is achieved
+• Back-lit text LCD display        • 3 Phase Mains (Utility)              monitored simultaneously         without the need for internal batteries.
+• Front panel editing                                                                                      LEDs and backlight will not be maintained
+• LED and LCD alarm indication        monitoring (WT6120NC only)       • Module can be configured to       during cranking.
+• Power Save mode                  • Test button (WT6120NC only)          suit individual applications
+• CAN and Magnetic Pick-up/Alt.    • Battery voltage monitoring                                            MAXIMUM OPERATINGCURRENT
+                                   • Engine pre-heat                   • Compatible with a wide range      178 mA at 12 V,95 mA at 24 V
+   versions available (specify on  • Hours counter                        of CAN engines
+   ordering)                       • Comprehensive shutdown or                                             MAXIMUM STANDBY CURRENT
+• PC and front panel                                                   • Tier 4 engine support             88 mA at 12 V,50 mA at 24 V
+   configuration                      warning on fault condition       • Uses WT Configuration Suite
+• 6 Digital inputs                                                                                         CHARGE FAIL/EXCITATION RANGE
+• 3 Analogue inputs                KEY BENEFITS                           PC software for simplified       0 V to 35 V
+• 6 Outputs (4 configurable on     • Automatically transfers between      configuration
+   Magnetic Pick-up/Alt., 6                                            • IP65 rating (with optional        MAINS (UTILITY) WT6120NC
+   configurable on CAN version)       mains (utility) and generator       gasket) offers increased         ONLY VOLTAGERANGE
+• Configurable timers and alarms      power (WT6120NC only)               resistance to water ingress      15 V - 333 V AC (L-N)
+• Alternative configuration        • Hours counter provides accurate   • Licence-free PC software
+• Event Log (10)                      information for monitoring and                                       FREQUENCY RANGE
+• Remote Start input                  maintenance periods                                                  3.5 Hz to 75 Hz
+• 3 Phase generator monitoring     • User-friendly set-up and button
+                                      layout                                                               OUTPUTS OUTPUT A (FUEL)
+                                                                                                           2 A DC at supply voltage
+
+                                                                                                           OUTPUT B (START)
+                                                                                                           2 A DC at supply voltage
+
+                                                                                                           AUXILIARY OUTPUTS C,D,E & F
+                                                                                                           2 A DC at supply voltage
+
+                                                                                                           GENERATOR VOLTAGERANGE
+                                                                                                           15 V - 333 V AC (L-N)
+
+                                                                                                           FREQUENCYRANGE
+                                                                                                           3.5 Hz to 75 Hz
+
+                                                                                                           MAGNETIC PICK UP
+                                                                                                           VOLTAGE RANGE
+                                                                                                           +/- 0.5 V to 70 V
+
+                                                                                                           FREQUENCY RANGE
+                                                                                                           10,000 Hz (max)
+
+                                                                                                           DIMENSIONS OVERALL
+                                                                                                           215 mm x 158 mm x 42mm
+                                                                                                           8.5” x 6.2” x 1.6”
+
+                                                                                                           PANEL CUT-OUT
+                                                                                                           182 mm x 137mm
+                                                                                                           7.2” x 5.4”
+
+                                                                                                           MAXIMUM PANELTHICKNESS
+                                                                                                           8 mm
+                                                                                                           0.3”
+
+                                                                                                           STORAGE TEMPERATURE RANGE
+                                                                                                           -40 oC to +85oC
+
+RELATED MATERIALS                                                      PART NO’S
+                                                                       053-059
+TITLE                                                                  053-060
+WT6110NC Installation Instructions                                     057-102
+WT6120NC Installation Instructions                                     057-095
+WT6100NC Quick Start Guide
+WT6100NC Operator Manual                                               057-096
+WT6100NC Configuration Suite PC Manual
+

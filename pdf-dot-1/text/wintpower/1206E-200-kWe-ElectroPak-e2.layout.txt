@@ -1,0 +1,458 @@
+Technical Data
+
+1200 Series                                                                                                         1206E-E70TTA
+
+Electropak                                                                                                     200 kWe @ 1800 rpm
+
+Basic technical data                                                                              Performance
+
+Number of cylinders. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .6       Note: All performance data based on operation to ISO Standard
+Cylinder arrangement .. ... ... ... ... ... ... ... ... ... ... ... Vertical in-line              reference: TR 14396.
+Cycle ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..4 stroke
+Induction system.. ... ... ... ... ...Series turbocharged charge cooled                           All ratings certified to within . ... ... ... ... ... ... ... ... ... ... ... ... + 3%
+Combustion system . ... ... ... ... ... ... ... ... ... ... Direct injection (DI)                 Speed variation at constant load... ... ... ... ... ... ... ... ... ... . ±0.25%
+Compression ratio ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .16.5:1
+Bore . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 105 mm (4.13 in)       Test conditions
+Stroke .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 135 mm (5.31 in)
+Displacement ... ... ... ... ... ... ... ... ... ... ... ... ..7.01 litres (427.8 in³)            Air temperature . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 25°C
+Direction of rotation when viewed from flywheel.. ... Anti-clockwise                              Barometric pressure.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... 100 kPa
+Direction of rotation when viewed from front ... ... ... ... .. Clockwise                         Relative humidity... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 10.7 %
+Firing order .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .1, 5, 3, 6, 2, 4     Air inlet restriction at maximum power (nominal) .. ... ... ... . 5.0 kPa
+Lifting points location ... ... ... ... ... ... ... ... ... ... ... ... ... . Baseframe           Exhaust back pressure at maximum power (nominal) .. ... 35.0 kPa
+Mobile use g-load limitations ... ... ... ... ... ... ... ... ... ... ... ... ... ...6g
+-est. total weight (dry) Including radiator support brackets .1258 kg                             Fuel temperature (inlet pump)... ... ... ... ... ... ... ... ... ... ... .. 80.0°C
+-est. total weight (wet) Including radiator support brackets 1295 kg
+                                                                                                  Noise data                      @ 1800 rpm
+Overall dimensions
+                                                                                                   Radiated Sound Power Levels
+-height, including radiator support brackets. ... ... ... ... ... 1617 mm                          (dB(A) ref. 1pW)
+-length, front of radiator to rear of air cleaner .. ... ... ... ... 1902 mm
+-width ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..916 mm   At rated speed with pusher fan  117 dB(A)
+
+Moments of inertia (mk²)                                                                          Note: If the engine is to operate in ambient conditions other than
+                                                                                                  those of the test conditions, suitable adjustments must be made for
+Engine rotational components . ... ... ... ... ... ... ... ... .0.18255 kgm²                      these changes.
+Crank pulley. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .0.01555 kgm²           For full details, contact Perkins Technical Service Department.
+Flywheel (D0004) SAE 3 . ... ... ... ... ... ... ... ... ... ... ... ... .1.2 kgm²
+Flywheel (D0094) SAE 2 . ... ... ... ... ... ... ... ... ... ... ... ...0.89 kgm²                 Emissions statement:
+Flywheel (D0093) SAE 1 . ... ... ... ... ... ... ... ... ... ... ... ...2.05 kgm²
+                                                                                                  De-rate curves for altitude, humidity and temperature.
+Centre of gravity
+
+Forward from rear of block - wet.. ... ... ... ... ... ... ... ... ...445.3 mm
+Above crankshaft centre line - wet... ... ... ... ... ... ... ... ...253.2 mm
+Offset to RHS of crankshaft centre line - wet... ... ... ... ... ...8.8 mm
+
+Centre of gravity of engine
+
+Forward from rear of block - wet.. ... ... ... ... ... ... ... ... ... ..393 mm
+Above crankshaft centre line - wet... ... ... ... ... ... ... ... ... ..182 mm
+Offset to RHS of crankshaft centre line - wet... ... ... ... ... ... 30 mm
+General installation
+
+Gross engine power (sales power)                     Units   Prime          Standby
+Fan and battery charging alternator power             kWm    217.0            239.1
+Cooling fan airflow at zero duct - Dia 724mm pusher    kW
+(including engine and core resistance)                              16.0
+Radiator core resistance                             m³/sec
+Fan power absorption                                         13.6         14.3
+Net engine power - full battery                        Pa
+Torque gross                                          kWm           16.0
+Brake mean effective pressure                         kWm
+Inlet air flow volume - wet                            Nm    201.0        223.0
+Exhaust gas flow - wet                                 kPa
+Exhaust gas mass flow - wet                          m³/min  1151         1266
+Exhaust gas temperature maximum after turbocharger   m³/min
+Exhaust gas flow (max)                               kg/sec  2036         2270
+Boost pressure ratio
+Overall thermal efficiency (net)                       °C    15.8         16.7
+Assumed alternator efficiency                        m³/min
+Regenerative power estimated                                 13           14
+Engine coolant flow - minimum                           :1
+                                                        %    17           17
+Typical GenSet electrical output (0.8pf)                %
+                                                       kW                 506.0
+                                                        l/s
+                                                       kVA          13.1
+                                                      kWe
+                                                                    N/A
+
+                                                                    N/A
+
+                                                                    92
+
+                                                             N/A          N/A
+
+                                                                    4.9
+
+                                                             227.5        250
+
+                                                             182.0        200.0
+
+Caution: The airflows shown in this table will provide acceptable cooling for an open power unit operating in ambient temperatures of up
+to 55°C (131°F) or 48°C (118.4°F) if a canopy is fitted with an air flow restriction of up to 120 Pa. If the power unit is to be enclosed totally,
+a cooling test should be done to check that the engine cooling is acceptable. If there is insufficient cooling, contact Perkins Technical
+Service Department.
+
+Energy balance
+
+                                Designation          Units   Prime        Standby
+
+Energy in fuel (fuel heat of combustion)             kWt     637.0        708.0
+
+Energy to power (gross)                              kWt     217.0        239.0
+
+Energy to cooling fan - pusher                       kWm            16.0
+
+Energy to power (nett)                               kWm     201.0        223.0
+
+Heat rejection to radiator                           kWt     127.0        144.0
+
+Energy to exhaust                                    kWt     223.0        248.0
+
+Energy to charge cooler                              kWt     43.0         45.0
+
+Energy to radiation                                  kWt     27.0         31.0
+
+Energy balance referenced to absolute 0 Kelvin.
+200 kWe @ 1800 rpm - left side view
+
+                                                                                                                                BL51550_GA / 06
+
+                                                                       1894.1 OVERALL X
+
+                                                               1358.6
+
+                                                               1281.5                                                    535.5
+
+                                       54                                                339                        477.5
+
+                                                                                                                    365
+
+   203 BREATHER FILTER REMOVAL                                         49.4 MACHINE HARNESS
+                                                                       CUSTOMER CONNECTOR
+
+                                                                             135
+
+   575.4 BREATHER                                                                                                                                     591.8
+
+                                103.3                                                                                    67.5
+
+Y                                                                                                                        19.7   69.7                  Y
+                                                                                                                                     144.9
+   234.9                                                                                                                                FUEL IN
+
+                                                                                                                                               488.5
+
+                                       BRTY TERM.                                                174.5                   115.1 TO 18
+                                       M10 X 1.25                                               FUEL IN                  REAR MOUNTING HOLES
+                                       EARTH TERM.
+                                       M10 X 1.5                       241.6 STARTER                           135
+                                                                       BATTERY TERMINAL
+                                           LUB OIL DRAIN PLUG
+                                           ON SUMP                                       349.8
+
+                                                                               499.6
+                                                                             DIPSTICK
+
+                                                                             614
+
+                                                                            670
+                                                                       OIL FILLER
+
+                                       1493.6 OVERALL (WITHOUT AIR CLEANER)
+
+                                                                                                X
+200 kWe @ 1800 rpm - front view                                                                                                    BL51550_GA / 06
+
+                                                                                   281.3            Z
+
+                                                                                          986.4 OVERALL
+
+                                                                                          158.9                  428
+
+                                                                                          33.7
+
+                                                                                                                 127
+
+1617 OVERALL                                                                                                                915.3
+            1455.7 OVERALL (WITHOUT AFTERTREATMENT)
+
+                        1160.7
+
+Y                                    295                                                                                    278.3                     Y
+                                           260.3
+                   HOLES FOR OPTIONAL                                                                                       HOLES FOR OPTIONAL
+                   LIFTING EYE PLATE               220.3                                                                    LIFTING EYE PLATE
+                   (WHOLE EPAK)                                                                                             (WHOLE EPAK)
+          350 TO 11 CUSTOMER                                                                 100  100                   19   4X 11
+          MOUNTING HOLES - BOTH SIDES                                                     182        182              8X
+
+                                                                                          458
+                                                                                                            916
+
+                                                                                                         Z
+200 kWe @ 1800 rpm - right side view                                                                                             BL51550_GA / 06
+
+                                                X
+
+                                                                                                812.2
+                                                                                 683.6 ALTERNATOR
+                                                                           65.9
+
+                                          405
+
+                                                                                                                                 34.4 OIL SAMPLING VALVE  1134.4
+
+903.8OIL SAMPLING VALVE
+              234.9TAPPING-PLUGGED
+                                                                          20 REMOVALM10 X 1
+
+Y                                                                                                                                                                 Y
+
+                                                                                                                                 250
+
+   87.9 TO 11 LEFT & RIGHT                                                                            98  THROU EFT 35 L
+   CUSTOMER MOUNTING HOLES                                                                                      GH P &
+                                                                                    385                              ROF RIG
+   205 RIGHT DRAIN PLUG                                                                 524.9                            ILE HT
+   DIMENSIONS OF PLUG ON SUMP
+
+                                  808.9 TO 11 LEFT & RIGHT
+                                   CUSTOMER MOUNTING HOLES
+
+                                                                                                          1274.9 TO 19 FRONT
+                                                                                                              MOUNTING HOLES
+
+                               X
+200 kWe @ 1800 rpm - rear view                                                                                                   BL51550_GA / 06
+
+                                                X
+
+                                                                                                812.2
+                                                                                 683.6 ALTERNATOR
+                                                                           65.9
+
+                                          405
+
+                                                                                                                                 34.4 OIL SAMPLING VALVE  1134.4
+
+903.8OIL SAMPLING VALVE
+              234.9TAPPING-PLUGGED
+                                                                          20 REMOVALM10 X 1
+
+Y                                                                                                                                                                 Y
+
+                                                                                                                                 250
+
+   87.9 TO 11 LEFT & RIGHT                                                                            98  THROU EFT 35 L
+   CUSTOMER MOUNTING HOLES                                                                                      GH P &
+                                                                                    385                              ROF RIG
+   205 RIGHT DRAIN PLUG                                                                 524.9                            ILE HT
+   DIMENSIONS OF PLUG ON SUMP
+
+                                  808.9 TO 11 LEFT & RIGHT
+                                   CUSTOMER MOUNTING HOLES
+
+                                                                                                          1274.9 TO 19 FRONT
+                                                                                                              MOUNTING HOLES
+
+                               X
+200 kWe @ 1800 rpm - plan view
+
+                                                                                                                       BL51550_GA / 06
+                                                                                     X
+
+                                1317.4                                                  275
+
+       65.5
+
+409.2
+
+246.1W                                                                                       5.5                              W
+                                                                                                  298
+                                79                                                           335
+                                                                             1214.5
+
+                                                                                     X
+Cooling system                                                                                      Puller
+
+Cooling pack                                                                                                Ambient clearance
+                                                                                                                             Duct allowance
+Overall weight (wet). ... ... ... ... ... ... ... ... ... ... ... ... ... ... 101.7 kg
+Overall face area . ... ... ... ... ... ... ... ... ... ... ... ... ... ...0.664640 m²                                                         Cooling fan airflow
+Width ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...875.8 mm                                                                  Radiator core
+Height .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .1088.5 mm                                                                       resistance
+
+Radiator                                                                                            Engine
+
+Max load on rad assembly from stone guard mounts.. ... ... . 2.8 kg                                 speed   °C                       Pa          m³/sec       kPa
+Face area ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...0.444000 m²
+Number of rows ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...57        rpm
+Matrix density and material.. ... ... ... ... ... ... ... ... ... ... .10 fins/inch
+Width of matrix. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...555.0 mm            1800    50                       120         6.07         490
+Height of matrix ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...800.0 mm
+Pressure cap setting ... ... ... ... ... ... ... ... ... ... ... ... ... ...100.0 kPa               1800    48                       200         5.62         430
+
+Charge cooler                                                                                       Electrical system
+
+Face area ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...0.203404 m²                        Alternator                Unit   N0102        N0201
+Number of rows and materials. ... ... ... ... ... ... ... ... ... ... ... ... ... .2                Alternator voltage                    Volts    12           24
+Matrix density and material.. ... ... ... ... ... ... ... ... ... ... .13 fins/inch                 Alternator output                     Amps    100           80
+Width of matrix. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...257.8 mm
+Height of matrix ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...789.0 mm                           Starter                Unit   E0100
+                                                                                                    Starter motor voltage                 Volts
+Fan                                                                                                 Starter motor power                    kW    12           24
+                                                                                                                                         D0093
+Type. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..Puller  Number of teeth on flywheel          D0094   4.0          8.5
+Diameter .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..724 mm                                             D0004
+Drive ratio ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..1:133     Number of teeth on starter                           156
+Number of blades ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .7         pinion                                rpm
+Blade Material.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..Composite            Minimum cranking speed               Amps            134
+Airflow at rated speed (1800 rpm) ... ... ... ... ... ... ... ... ... ... m³/sec                    Starter solenoid - Max. pull-in
+Power absorbed @ 1800 rpm.. ... ... ... ... ... ... ... ... ... ... ... ... . kW                    current @ -20°C                      Amps            126
+                                                                                                    Starter solenoid - Max. hold-in
+Coolant                                                                                             current @ -20°C                              10           12
+
+Total system capacity .. ... ... ... ... ... ... ... ... ... ... ... ... . 24.25 litres                                                          100          100
+Bare engine capacity ... ... ... ... ... ... ... ... ... ... ... ... ... . 12.25 litres
+Maximum top tank temperature... ... ... ... ... ... ... ... ... ... ... .108°C                                                                   68           2
+Thermostat operation range ... ... ... ... ... ... ... ... ... ... ... 82 - 94°C
+Temperature rise across engine (maximum)... ... ... ... ... ... ... ...°C                                                                        20           2
+Coolant pump drive . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...Gear
+Recommended coolant immersion heater rating (minimum)0.6 kW                                         Engine stop method .. ... ... ... ... ... ... ... ... ... ... ... ... ... ..Electronic
+
+Recommended coolant
+
+BS6580 - 1992, and ELC coolants to 1E1966
+Maximum additional restriction (Duct allowance) to cooling airflow
+and resultant Min. airflow.
+Cold start recommendations
+
+Minimum battery cold cranking amps
+
+Air Temp./Oil viscosity limit  -5       -10                                                                  -15       -20           -25   Max battery
+                                                                                                                                                CCA
+With glow plugs 12v AZF & P5   15W40  15W40                                                               15W40     10W40          5W30         2400
+No glow plugs 12V AZF            950    950                                                                 1650      1650          1900        2400
+                                                                                                          15W40     10W40          5W30         1400
+                               15W40  15W40                                                              Must use  Must use      Must use       1400
+                                        950                                                              G/plugs   G/plugs       G/plugs        1200
+                                 950                                                                      15W40     10W40          5W30         1200
+                                      15W40                                                                  680       680           750
+With glow plugs 24V IMT        15W40    525                                                               15W40     10W40          5W30
+No glow plugs 24V IMT            525                                                                     Must use  Must use      Must use
+                                      15W40                                                              G/plugs   G/plugs       G/plugs
+                               15W40    525                                                               15W40     10W40          5W30
+                                                                                                             680       680           680
+                                 525  15W40                                                               15W40     10W40          5W30
+                                        525                                                              Must use  Must use      Must use
+With glow plugs 24V AZF HP     15W40                                                                     G/plugs   G/plugs       G/plugs
+No glow plugs 24VAZF HP          525  15W40
+
+                               15W40    525
+
+                                 525
+
+Notes:                                                                                                   Fuel injection system
+z Glow plugs needed below -10°C.
+z For cable sizes see Applications and Installation Manual.                                              Fuel pump type / model ... ... ... ... ... ... ... ... ... ... ... ... ... ... . HP4
+                                                                                                         Injection system ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..Electronic
+Exhaust system aftertreatment SF451                                                                      Injector type .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . Common rail
+                                                                                                         Injection pressure.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 200 kPa
+Aftertreatment system type.. ... ... ... ... ... DOC and DPF with ARD
+Type of regeneration ... ... ... ... ... ... ... ... ... ... ... High temperature                        Fuel Priming
+Aftertreatment height ... ... ... ... ... ... ... ... ... 643.9 mm (25.4 Inch)
+Aftertreatment length ... ... ... ... ... ... ... ... ... .918.7 mm (63.2 Inch)                          Priming pump type ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . Gerotor
+Aftertreatment width ... ... ... ... ... ... ... ... ... .714.4 mm (28.1 Inch)                           Maximum priming time.. ... ... ... ... ... ... ... ... ... ... ... ... ... seconds
+Aftertreatment weight .. ... ... ... ... ... ... ... ... ... ... ... ... ... 134.0 Kg
+Outlet orientation when viewed from rear of engine ... ... ... ... ... ...                               Fuel feed
+. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 90°
+Aftertreatment skin temperature .. ... ... ... ... ... ... ... ... ... ..250.0°C                         Maximum fuel supply restriction at primary filter... ... ... ... . -30 kPa
+Max Temp for electronic components on aftertreatment . ..120.0°C                                         Maximum fuel return restriction at low idle ... ... ... ... ... ... .. 20 kPa
+Max Temp for external electronic components for                                                          Maximum fuel return flow.. ... ... ... ... ... ... ... ... ... ... ... ... 2.5 l/min
+Aftertreatment (soot sensor box) . ... ... ... ... ... ... ... ... ... ... 85.0°C                        Maximum fuel flow through inlet connection . ... ... ... ... ... 3.7 l/min
+Typical maximum temperature exhaust out. ... ... ... ... ... ... ... ... ...                             Maximum lift pump delivery rate ... ... ... ... ... ... ... ... ... ... 3.7 l/min
+. . Same as - exhaust gas temperature (Ex. manifold / turbo outlet)                                      Maximum lift pump delivery pressure ... ... ... ... ... ... ... .. 8500 kPa
+Maximum system back pressure limit.. ... ... ... ... ... ... ... .35.0 kPa                               Maximum suction head at fuel pump inlet. ... ... ... ... ... ... .. 50 kPa
+Aftertreatment exhaust outlet connection ... ... ... ... ... ...127.0 mm                                 Maximum static pressure head . ... ... ... ... ... ... ... ... ... ... .. 20 kPa
+Aftertreatment exhaust outlet connection load limit. ... ... . 60.0 Nm                                   Maximum fuel temperature at lift pump inlet. ... ... ... ... ... ... . 80°C
+Attenuation of the DPF ... ... ... ... ... ... ... ... ... ... ... ... ..25.0 dB(A)                      Maximum fuel filter service interval... ... ... ... ... ... ... ... ... . 500 hrs
+Ash service .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..5000.0 hours
+Maximum back pressure for customer installed pipe work.. 60 kPa                                          Fuel specification
+
+Induction system                                                                                         ULSD (Ultra Low Sulphur Diesel) . ... ... ... ... ... ... . 15ppm Sulphur
+
+Maximum air intake restriction                                                                           Fuel consumption (SFC)
+Clean filter ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...5.0 kPa
+Dirty filter . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...8.0 kPa               Load         g/kW.hr       litres/hr
+Induction indicator setting ... ... ... ... ... ... ... ... ... ... ... ... ...8.0 kPa                          25%           216.0
+Air filter type. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...125 pm                  50%
+                                                                                                                75%
+                                                                                                          100% (Prime)
+                                                                                                         110% (Standby)
+1200 Series                                                                                                                200 kWe @ 1800 rpm
+
+Lubrication system                                                                                    PTO capabilities
+
+Maximum system capacity (oil rail, oil filter, oil cooler) ... 1.9 Litres                                                      Flange type         SAE A
+Maximum capacity in sump.. ... ... ... ... ... ... ... ... ... ... ..16.0 Litres                      Torque capability intermittent                 N/A
+Minimum capacity in sump... ... ... ... ... ... ... ... ... ... ... ..13.0 Litres                     Torque capability continuous                   N/A
+Maximum oil temperature continuos operation ... ... ... ... ... 125°C                                 Maximum bending moment at flange               N/A
+Maximum oil temperature intermittent operation.. ... ... ... ... 135°C
+                                                                                                      Note: Refer to “Applications and Installation Manual” for “PTO
+Lubricating oil pressure                                                                              approval requirements”.
+
+At rated speed.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... 400 - 520 kPa                Mountings
+Minimum .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 220.0 kPa
+Oil relief valves opens at.. ... ... ... ... ... ... ... ... ... ... ... ... . 520 kPa                Maximum static bending Nm                         1130
+Sump drain plug tapping size                                                                          moment at rear face of block
+or hose connection size ... ... ... ... ... ... ... ... ...3/4 UNF STOR port                          Maximum permissable kN                        See Polar
+Oil pump drive method.. ... ... .. Gerotor (gear driven off crankshaft)                               overhung load on the flywheel                  diagram
+Oil pump speed ... ... ... ... ... ... ... ... ... ... ... ... ... 2 x engine speed                                                                Chapter 6 of
+Lubricating oil flow at rated speed ... ... ... ... ... ... ... .. 60 litres/min.                                                                    the ESM
+Oil consumption at full load rated speed . ... ... ... ... 0.08 % of fuel
+                                                                                                      Bending moments (BM)
+Recommended SAE viscosity
+                                                                                                                                             Dynamic Dynamic
+A multigrade oil conforming to API-CJ4, must be used.                                                                                       vertical BM lateral BM
+
+                                           Viscostiy grade                                            Max. bending moment at    Nm          ±3000  ±1700
+                                                                                                      rear of flywheel housing
+                                     15W-40                                                           (Nm) - SAE 3              Nm          ±5600  ±2800
+
+                                     10W-40                                                           Max. bending moment at
+                                                                                                      rear of flywheel housing
+                                     10W-30                                                           (Nm) - SAE 2
+
+                                       5W-40                                                          Max. bending moment at
+                                                                                                      rear of flywheel housing
+                                       5W-30                                                          (Nm) - SAE 1
+
+                                       0W-40
+
+                                       0W-30
+
+                                       0W-20
+
+  -50 -40 -30 -20 -10 0 10 20 30 40 50 60
+                                  Ambient temperature °C
+
+                                                                                                                                Nm          ±8200  ±5750
+
+Normal operating angles                                                                               Note: Refer to “Applications and Installation Manual” for “Bending
+                                                                                                      Moment approval requirements”.
+Front and rear .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 25°
+Side.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 25°                                                                      Publication No. TPD1806E2, 08 March 2012. © Perkins Engines Company Limited.
+
+                                                                      Distributed by
+
+Perkins Engines Company Limited
+Peterborough PE1 5NA United Kingdom
+Telephone +44 (0) 1733 583000
+Fax +44 (0) 1733 582240
+www.perkins.com
+
+All information in the document is substantially correct at the time
+of printing but may be subsequently altered by the company.
+

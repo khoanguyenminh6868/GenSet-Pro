@@ -1,0 +1,127 @@
+Product sheet
+
+Single Genset Controllers, SGC 420/421
+
+                                          SGC 420                  Main features
+
+                          Shutdown Alarm                           • Auto, manual and remote start/stop modes with night
+                          Warning Alarm                               restriction option
+
+                                     SGC 420                       • 17 inputs, configurable
+                                                                      ▫ 5 resistive
+ General description                                                  ▫ 2 analogue I/V
+                                                                      ▫ 1 differential
+The SGC 420/421 controllers are modern AMF genset controllers         ▫ 9 digital
+with a user-friendly HMI and full graphics LCD.
+They include voltage and frequency measurement for mains and       • 7 digital outputs, configurable
+gensets, and electrical load measurement (true RMS).
+Configurable analogue and digital inputs/outputs are provided for  • Modbus over RS-485
+various features.
+Modbus over RS-485 and CAN ports is available for remote           • Manually configurable from the controller front buttons or
+communication.                                                        from a PC using DEIF Smart Connect utility software
+Start and stop gensets remotely using the Remote start/stop
+function.                                                          • Backlit full graphics LCD with power saving feature for
+Deep sleep mode is a useful feature that extends the battery          extended battery lifetime
+lifetime by suspending the normal controller functions of when
+the genset is off.                                                 • Supports the battery charging alternator I/O interface
+Monitoring engine safety, electrical load, site battery backup
+voltage and shelter temperature (to reduce fuel consumption).      • Supports Auto mode (site battery monitoring, AMF, remote
+Configure parameters from a PC using DEIF Smart Connect               start/stop, auto exercise and cyclic) and manual operation
+utility software. Connect to the PC through the controller’s USB      modes
+Type B port.
+In addition, the SGC 421 controller also includes an integrated    • Magnetic Pickup Unit (MPU) interface for engine speed
+electronic governing function.                                        measurement
+
+                                     G                             • Auto exercise mode (2 events) to start and stop the genset
+                                                                      for a preconfigured time
+                                     G
+                                                                   • Monitors 1-phase/3-phase voltage, frequency, load current
+                                                                      and power factor for generator
+
+                                                                   • Monitors engine safety parameters like lube oil pressure,
+                                                                      engine temperature, fuel level and more
+
+                                                                   • Monitors telecom site battery backup level and shelter
+                                                                      temperature to reduce engine running and fuel consumption
+                                                                      at telecom tower sites
+
+                                                                   • Controls start relay, fuel relay, alarm horn and more as
+                                                                      digital outputs
+
+                                                                   • Event log for 100 events with real time clock (RTC) stamps
+                                                                      and engine running hours information
+
+                                                                   • Counters for engine starts, engine trips, engine running
+                                                                      hours, genset and Mains kWh, kVAh, kvarh
+
+                                                                   • Measures mains kW, kVA
+
+                                                                   • CANbus for engine communication with support for Stage 5/
+                                                                      Tier 4 Final
+
+                                                                   • Built-in electronic governing function with the help of a
+                                                                      rotary actuator (SGC 421 only)
+
+Document no. 4189341210C                                           1
+SGC 420/421
+
+Technical specifications
+
+Power supply                                                        Technical specifications
+
+• Nominal voltage: 12/24 V DC                                      Maximum standby current:
+• Operating range: 8 to 28 V DC                                      • ~0.09 A @ 12 V or 24 V DC
+• Power transients, in compliance with ISO 7637-2                    • 1 A (additional) for the actuator
+
+Operating conditions                                               Crank-start dropout survival period
+                                                                     • 20 ms for a drop from 12 V DC
+• Operation: -20 to 65 °C                                            • 50 ms for a drop from 24 V DC
+• Storage: -30 to 70 °C
+• In compliance with IEC 60068-2-1, 2                              Charging alternator interface
+                                                                     • 0.25 A @ 12 V DC
+Environment                                                          • 0.125 A @ 24 V DC
+                                                                     • Diagnostic voltage measurement
+• Vibration: 2G in X,Y and Z axes, in compliance with IEC
+   60068-2-6                                                       Digital outputs
+                                                                     • 5 x 1 A high-side drivers configurable for pre-heat, horn and
+• Shock: 15 g for 11 ms, in compliance with IEC 60068-2-27              more
+• Humidity: 0 to 95 % RH, in compliance with IEC 60068-2-78          • 2 x 5 A high-side drivers configurable for start relay, stop
+• Protection degree: IP65 for front face with optional gasket, in       solenoid, fuel relay, contactors and more
+
+   compliance with IEC 60529                                       Digital inputs
+• EMI/EMC: In compliance with IEC 61000-6-2, 4                       • 9 x switch-to-ground inputs for lube oil, temp, fuel level and
+                                                                        more
+Approvals
+                                                                   Analogue inputs
+• CE approved:                                                       • 5 x resistive inputs (10 to 1000 Ω), configurable
+   ▫ Comply to the EU Low Voltage Directive: EN 61010-1 Safety       • 1 x 4 to 20 mA (LOP) / 0 to 5 V input
+      requirements for electrical equipment for measurement,         • 1 x 0 to 5 V input
+      control, and laboratory use - Part 1: General requirements     • 1 x differential input (± 60 V DC) for site battery voltage
+   ▫ Comply to the EU EMC directive EN 61000-6-2, 4
+                                                                   Mains/genset voltage measurement
+• UL                                                                 • 32 to 300 V AC RMS @ 5 to 75 Hz for phase-to neutral
+
+                                                                   Load current measurement
+                                                                     • Nominal: -/5 A for current transformer (CT) secondary
+                                                                     • 4 CT inputs
+
+                                                                   CANbus for engine interface
+                                                                     • Baud rate: 250 kbps
+                                                                     • Packet size: 8 bytes
+                                                                     • Termination resistor of 120 Ω is provided
+
+                                                                   E-governor module interface (SGC 421 only)
+                                                                     • 1 A, 2-phase output for rotary actuators
+                                                                     • 2.5 ± 2 V input for target speed bias
+                                                                     • 2.5 V for zero bias
+
+                                                                   Dimensions
+                                                                     • External dimensions: 233 mm x 173 mm x 38.5 mm
+                                                                     • Mounting panel cut-out: 219 mm x 158 mm
+
+For more information, please contact:
+DEIF A/S · Frisenborgvej 33 · DK-7800 Skive · Denmark
+Tel.: +45 9614 9614 · Fax: +45 9614 9615 · info@deif.com · www.deif.com
+
+2  © Copyright DEIF A/S 2020. All rights reserved.                       Document no. 4189341210C
+

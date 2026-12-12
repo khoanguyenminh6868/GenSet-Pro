@@ -1,0 +1,117 @@
+                                                    SC12E500D2
+
+◎ POWER RATING
+
+Engine Speed             Type of               Engine Power
+
+rpm                  Operation                 kW   Ps
+
+1500                 Prime Power               339  461
+
+                     Standby Power             373  507
+
+-. The engine performance is as per GB/T2820.
+
+-. Ratings are based on GB/T1147.1.
+
+---Prime power is available for an unlimited number of hours per year in a variable load application. The permissible average power
+
+output over 24 hours of operation shall not exceed 80% of the prime power rating.
+
+---Standby power is available in the event of a utility power outage or under test conditions for up to 200 hours of operation per year.
+
+The permissible average power output over 24 hours of operation shall not exceed 80% of the standby power rating.
+
+◎ SPECIFICATIONS                                             ◎ FUEL CONSUMPTION
+
+ㅇ Engine Model       SC12E500D3                              ㅇ Power lit/hr
+
+ㅇ Engine Type In-line,4 strokes, water-cooled 25% 19.9
+
+                     4 valves, Turbo charged                 50%                   36.4
+
+                     air-to-air intercooled                  75%                   53.7
+
+ㅇ Combustion type    Direct injection                        100%                  71.9
+
+ㅇ Cylinder Type      Wet liner                               110%                  80.5
+
+ㅇ Number of cylinders 6
+
+ㅇ Bore × stroke      128(5.04) × 153(6.03) mm(in.)
+
+ㅇ Displacement       11.8(720) lit.(in3)
+
+ㅇ Compression ratio  17 : 1
+
+ㅇ Firing order       1-5-3-6-2-4                             ◎ FUEL SYSTEM
+
+ㅇ Injection timing   Electronic control                      ㅇ Injection pump      Longkou in-line “P” type
+
+ㅇ Dry weight         Approx.1070 kg (2,359 lb)               ㅇ Governor            Electronic control
+
+ㅇ Dimension          1787×918×1294 mm                        ㅇ Feed pump           Electronic control
+
+(L×W×H)              (70.4×36.2×51 in.)                      ㅇ Injection nozzle    Multi hole type
+
+ㅇ Rotation           Counter clockwise viewed from           ㅇ Fuel filter         Full flow, cartridge type
+                        Flywheel                          ㅇ Used fuel                  Diesel fuel oil
+                        SAE NO.1
+ㅇ Fly wheel housing     SAE NO.14
+ㅇ Fly wheel
+
+◎ MECHANISM                                               ◎ LUBRICATION SYSTEM
+
+ㅇ Type                  Over head valve                   ㅇ Lub. Method                Fully forced pressure feed type
+ㅇ Number of valve       Intake 2, exhaust 2 per cylinder  ㅇ Oil pump                   Gear type driven by crankshaft
+ㅇ Valve lashes at cold  Intake 0.40mm (0.0158 in.)        ㅇ Oil filter                 Full flow, cartridge type
+                                                          ㅇ Oil pan capacity           High level 41 liters ( 10.82 gal.)
+                        Exhaust 0.65mm (0.0256 in.)                                    Low level 33 liters ( 8.71 gal.)
+                                                                                       Front down 25 deg.
+◎ VALVE TIMING                                            ㅇ Angularity limit           Front up 35 deg.
+                                                                                       Side to side 35 deg.
+                        Opening                   Close                                Refer to Operation Manual
+
+ㅇ Intake valve          15 deg. BTDC  30 deg. ABDC
+                                      13 deg. ATDC
+ㅇ Exhaust valve         45 deg. BBDC                      ㅇ Lub. Oil
+
+◎ COOLING SYSTEM                                          ◎ ENGINEERING DATA
+
+ㅇ Cooling method        Fresh water forced circulation    ㅇ Water flow                 515 liters/min @1,500 rpm
+ㅇ Water capacity        23.2 liters ( 6.12 gal.)
+                                                          ㅇ Heat rejection to coolant 34.6 kcal/sec @1,500 rpm
+
+(engine only)                                             ㅇ Heat rejection to CAC      12.6 kcal/sec @1,500 rpm
+
+ㅇ Pressure system       Max. 0.5 kg/cm2 ( 7.11 psi)       ㅇ Air flow                   19.3 m3/min @1,500 rpm
+
+ㅇ Water pump            Centrifugal type driven by belt   ㅇ Exhaust gas flow           43.5 m3/min @1,500 rpm
+
+ㅇ Water pump Capacity 515 liters ( 136 gal.)/min          ㅇ Exhaust gas temp.          600 °C @1,500 rpm
+
+                        at 1,500 rpm (engine)             ㅇ Max. permissible
+
+ㅇ Thermostat            Wax–pellet type                   restrictions                 3 kPa initial
+ㅇ Cooling fan           Opening temp. 85°C                Intake system                6 kPa final
+                        Full open temp. 95°C
+                                                              Exhaust system           6 kPa max.
+                        Blower type, plastic              ㅇ Max. permissible altitude  2,000 m
+
+                        840 mm diameter, 8 blades
+ㅇ Cooling air flow   9.14 m³/s                   ㅇ Fan power             10 kW
+
+◎ ELECTRICAL SYSTEM                              ◆ CONVERSION TABLE
+
+ㅇ Charging generator 28V×70A                     in. = mm × 0.0394       lb/ft = N.m × 0.737
+
+ㅇ Voltage regulator  Built-in type IC regulator  PS = kW × 1.3596        U.S. gal = lit. × 0.264
+
+ㅇ Starting motor     24V×5.5kW                   psi = kg/cm2 × 14.2233  kW = 0.2388 kcal/s
+
+ㅇ Battery Voltage 24V                            in3 = lit. × 61.02      lb/PS.h = g/kW.h × 0.00162
+
+ㅇ Battery Capacity   180 AH                      hp = PS × 0.98635       cfm = m3/min × 35.336
+
+                                                 lb = kg × 2.20462
+

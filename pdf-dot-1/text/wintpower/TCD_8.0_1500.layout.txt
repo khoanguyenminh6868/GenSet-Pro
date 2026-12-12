@@ -1,0 +1,136 @@
+                                                              Engine Datasheet TCD8.0 1500 min-1
+
+Engine                                                           [min-1]         TCD8.0
+Type                                                               [Hz]
+                                                                                   1500
+Speed                                                               [l]             50
+Net frequency                                                      [mm]            LTP
+Power standard                                                     [mm]               -
+Power level
+Exhaust emission standard                                          [bar]     Fuel optimized
+General                                                            [m/s]
+Aspiration                                                                     turbo, CAC
+No of cylinders                                                    [%]               6
+Configuration                                                      [%]
+Injection system                                                                  in-line
+Displacement                                                     [kg m²]     Common Rail
+Bore                                                             [kg m²]
+Stroke                                                                              7,8
+Compression ratio                                                  [%]               110
+Mean effective pressure                                          [dB(A)]             136
+Piston speed                                                     [dB(A)]
+Rotation (looking at flywheel)                                                        17
+No of teeth on flywheel ring gear                                  [kg]             28,0
+Governor performance                                               [kg]
+                                                                                     6,5
+     Speed droop (static) mech. gov.                                [l]           CCW
+     Speed droop Common Rail. gov. (BOSCH)                        [bar]            129
+Governing standards                                               [bar]
+     to ISO 8528 Parts 1 and 5                                     [°C]               -
+Moment of inertia                                                                    0
+     Engine without flywheel                                      [kW]
+     Flywheel (standard genset spec.)                             [kW]              G3
+     Max. step load acceptance, 1st step                          [kW]
+     Sound power at full load, incl. cooling system5          [kVA]/[kWe]          0,57
+     Sound press. (1m average, full load), incl. cool. syst.       [%]              2.6
+Weight                                                            [kW]
+     Engine dry, w/o cooling system                               [kW]                -
+     Engine with cooling system                                                   112,1
+Lubrication system                                                 [l/h]           97,6
+     Oil specification                                             [l/h]
+     Oil consumption (as % of fuel consumption)                    [l/h]            764
+     Oil capacity (sump)                                           [l/h]           954
+     Min. oil pressure (warning)                                 [g/kWh]
+     Min. oil pressure (shut down)                               [g/kWh]   TR0199-99-1217
+     Max. permissible oil temperature (oil pan)                  [g/kWh]           0,02
+Output                                                           [g/kWh]            31
+Gross output(LTP or StandBy Power)1                                                 1,5
+Fan reduction                                                                      1,35
+Net flywheel                                                                       130
+Electrical output2
+Alternator efficiency                                                             250,0
+Gross output(PRP or Prime Power)1a                                                 11,6
+Gross output(Continous Power)1b                                                   238,4
+Fuel System                                                                         274
+Fuel consumption                                                                    92
+     25% load3                                                                    225,0
+     50% load3                                                                    207,0
+     75% load3
+     100% load3                                                                    15,2
+     25% load                                                                      28,1
+     50% load                                                                      39,9
+     75% load                                                                      51,6
+     100% load                                                                      230
+                                                                                    212
+                                                                                    201
+                                                                                    195
+
+Page 1 of 2
+                                                            Engine Datasheet TCD8.0 1500 min-1
+
+Engine                                                                   TCD8.0
+Type
+
+Max. suction head of fuel feed pump                            [m]          -
+Cooling System
+General engine cooling data                                   [°C]         103
+                                                              [bar]       0,33
+     Max. perm. coolant outlet temperature                    [°C]         108
+     Max. perm. flow resistance (cool. syst. and piping)      [°C]         110
+     Max. temperature of coolant (warning)                    [°C]         83
+     Max. temperature of coolant (shutdown)                   [°C]         98
+     Temperature at which thermostat starts to open          [m3/h]       14,7
+     Temperature at which thermostat is fully open            [bar]        0,3
+                                                              [°C]         40
+     Delivery of coolant pump
+     Min. pressure before coolant pump                         [l]         9,8
+     Temperature at CAC outlet at standard conditions            [l]       27,0
+DEUTZ cooling system                                            [°C]
+     Coolant capacity (engine)                                 [kW]           54
+     Coolant capacity (incl. cooling unit)                   [m3/h]        11,6
+     Air to boil (max. permissible cool. air temp. at fan)  [ mbar ]     16200
+     Fan power consumption4                                                1,5
+                                                              [kW]
+     Cooling air flow                                         [kW]       122,3
+     Air pressure loss, external                              [kW]        48,0
+Heat Balance                                                              25,0
+     Heat dissipation (engine radiator)6                    [mbar]
+     Heat dissipation (CAC)6                                 [m3/h]        30
+     Heat dissipation (convection)                          [mbar]        909
+Inlet / Exhaust Data                                          [ºC]         50
+Max. intake depression (Switch setting)                      [m3/h]       530
+                                                             [mm]        2547
+Combustion air volume
+Max. exhaust back pressure                                     [V]          -
+Max. exhaust gas temperature                                  [kW]
+                                                               [A]          24
+Exhaust gas flow (at above temp)                              [Ah]            5
+Exhaust flange / pipe diameter
+Electrical System                                                           80
+Voltage                                                                   140
+Starter
+Alternator output
+Batteries (minimum capacity, cold start limit -5°C)
+
+Powers (kW) in accordance with DIN ISO 14396.
+1 Limited time power 100%, which is capable for up to 500 h/year of which maximum of 300 h/year is continuous running, not
+
+exceedable, but required power for governing purpose only has to be considered. Necessary supply of engine power usually 10%
+
+for governing purpose only.
+1a Prime power 100% , average power output ≤ 80%, no time limitation, plus 5% additional power for governing purpose only.
+1b Continuous power 100% , no time limitation, plus 10% power for governing purpose only.
+2 Ratings in accordance with ISO 8525 LTP. Alternator efficiency please see datasheet. 1500 min-1 = kVA, 1800 min-1 = kWe
+3 At calorific value 42700 kJ/kg + 5 %, density 0.835 kg/dm3, temperature 280 K.
+4 Technical data and max. permissible torque for fan drive see data sheet.
+5 Sound power values measured in accordance with ISO 6798.
+6 The heat quantities are valid for the dimensioning of the cooling system. They are given for the engine with the highest fuel consumption.
+
+For further information see ELTAB / Pocket book.
+
+For further application guidance see DEUTZ Installation Manual.
+
+All data are provided for informational purposes only and are subject to amendment.
+
+                                                            Page 2 of 2
+

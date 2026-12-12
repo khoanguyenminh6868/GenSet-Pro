@@ -1,0 +1,321 @@
+@Perkins®
+Technical Data
+| 1100 Series | 1104A-44G
+| ElectropaK | 45,7 kW @ 1500 rev/min
+50,4 kW @ 1800 rev/min
+| Basic technical data | Performance
+| Number of cylinders.. ... ... ... | ...
+| ... ... ... ... | ... ... ... ... ... ... ... ... ...4 | All data based on operation to ISO 14396, ISO 3046/1 standard
+| Cylinder arrangement ... ... ... | ...
+| ... ... ... ... | ... ... ... ...vertical in-line
+reference conditions.
+| Cycle. ... ... ... ... ... ... ... ... ... | ...
+| ... ... ... ... | ... ... ... ... ... four stroke | Speed variation at constant load ... ... ISO 8528 G2 (Mech) + 5 %
+| Induction system... ... ... ... ... | ...
+| ... ... ... ... | ... ... naturally aspirated
+Cyclic irregularity
+| Compression ratio. ... ... ... ... | ...
+| ... ... ... ... | ... ... ... ... ... ... .19.25:1 | at 110% stand-by power. ... ... ... ... ... ... ... ... ... ... ... ... ... ...0,2 %
+| Bore... ... ... ... ... ... ... ... ... ... | ...
+| ... ... ... ... | ... ... ..105 mm (4.13 in)
+| Stroke ... ... ... ... ... ... ... ... ... | ...
+| ... ... ... ... | ... ... ..127 mm (4.99 in)
+Test conditions
+| Cubic capacity... ... ... ... ... ... | ...
+| ... ... ... ... | ... ... ... ...4,4 litres ( in³) | -air temperature.. ... ... ... ... ... ... ... ... ... ... ... ... ... ...25 °C (77 °F)
+| Direction of rotation... ... ... ... | ...
+| clockwise | when viewed from front | -barometric pressure.. ... ... ... ... ... ... ... ... ... 100 kPa (29.5 in hg)
+| Firing order ... ... ... ... ... ... ... | ...
+| ... ... ... ... | ... ... ... ... ... ... ..1,3,4,2 | -relative humidity ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 30%
+| Estimated total weight (dry)... | ...
+| ... ... ... ... | ... ... ... . 445 kg (981 lb)
+| Estimated total weight (wet).. | ...
+| ... ... ... ... | ... ... ...465 kg (1025 lb)
+Sound level
+| Overall dimensions | Average sound pressure level
+for bare engine (without inlet and
+exhaust) at 1 metre:
+| -height... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 915 mm (36.02 in) | 1500 rev/min... ... ... ... ... ... ... | ... ... ... ... ... ... ... ... ... ...90,8 dB(A)
+| -length... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..1162 mm (45.75 in) | 1800 rev/min... ... ... ... ... ... ... | ... ... ... ... ... ... ... ... ... .. 92,7 dB(A)
+| -width. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 652 mm (25.67 in) | -all ratings certified to within .. | ... ... ... ... ... ... ... ... ... ... ... .. + 5 %
+| Moments of inertia (mk²) | If the engine is to operate in ambient conditions other than those of
+| -engine flywheel ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .1,14 kgm² | the test conditions, suitable adjustments must be made for these
+| Centre of gravity | changes. For full details, contact Perkins Technical Service
+Department.
+| Unit | Wet
+Dry
+| Forward from rear of block | mm (in) | 258 (10.16) | 251 (9.88)
+| Above centre line of block | mm (in) | 157 (6.18) | 146 (5.75)
+| Offset to Rhs of centre line | mm (in) | 23 (0.91) | 21 (0.83)
+Caution: The airflows shown in this table will provide acceptable cooling for an open power unit operating in ambient temperatures of up
+to 53 °C (127 °F) or 46 °C (115 °F) if a canopy is fitted with an air flow restriction of up to 0,125 kPa. If the power unit is to be enclosed
+totally, a cooling test should be done to check that the engine cooling is acceptable. If there is insufficient cooling, contact Perkins
+Technical Service Department.
+General installation
+Type of operation and application
+| Designation | Units
+| Prime | Stand-by
+| Prime | Stand-by
+| 50 Hz | 50 Hz | 60 Hz | 60 Hz
+| Gross engine power | kW (bhp) | 42,4 (56.9) | 46,6 (62.5) | 47,3 (63.4) | 52,0 (69.7)
+| Brake mean effective pressure | kPa (lbf/in²) | 772,0 (112.0) | 849,0 (123.1) | 720,4 (104.5) | 795,0 (115.3)
+| Mean piston speed | m/s (ft/s) | 6,35 (20.8) | 6,35 (20.8) | 7,62 (25) | 7,62 (25)
+| ElectropaK net engine power | kW (bhp) | 41,5 (55.7) | 45,7 (61.3) | 45,7 (61.3) | 50,4 (67.6)
+| Engine coolant flow (coolant pump ratio 1.25:1) | l/min (UK gal/min) | 142 (31.2) | 142 (31.2) | 170 (37.4) | 170 (37.4)
+| Combustion air flow | m³/min (ft³/min) | 2,8 (98.9) | 2,8 (98.9) | 3,4 (120.1) | 3,4 (120.1)
+| Exhaust gas flow (max) | m³/min (ft³/min) | 6,9 (243.7) | 7,7 (271.9) | 9,5 (335.5) | 9,4 (332.0)
+| Exhaust gas temperature (max) | °C (°F) | 520 (968) | 580 (1076) | 535 (995) | 600 (1112)
+| Cooling fan air flow (zero duct allowance) | m³/min (ft³/min) | 58,2 (2055.3) | 58,2 (2055.3) | 81,6 (2881.7) | 81,6 (2881.7)
+| kWe | 36,0 | 39,6 | 39,9 | 43,9
+Typical Genset Electrical output (0.8pf 25 °C)
+| kVA | 45,0 | 49,5 | 49,9 | 54,9
+| Assumed alternator efficiency | % | 87
+Energy balance
+| Power in fuel (fuel heat of combustion) | kW (Btu/min) | 109,0 | 121,0 | 125,0 | 139,0
+| (6204.2) | (6887.3) | (7115.0) | (7911.8)
+| Power output (gross) | kW (Btu/min) | 42,4 (2413.4) | 46,6 (2652.5) | 47,3 (2692.3) | 52,0 (2959.8)
+| Power to cooling fan | kW (Btu/min) | 0,9 (51.2) | 0,9 (52.1) | 1,6 (91.1) | 1,6 (91.1)
+| Power to coolant and lubricating oil | kW (Btu/min) | 24,6 (1400.2) | 27,4 (1559.6) | 30,7 (1747.4) | 31,0 (1764.5)
+| Power to exhaust | kW (Btu/min) | 34,0 (1935.3) | 38,0 (2162.9) | 43,0 (2447.5) | 48,0 (2732.1)
+| Power to radiation | kW (Btu/min) | 8,0 (455.4) | 9,0 (512.3) | 7,0 (398.4) | 8,0 (455.4)
+Note: Cooling fan air flow (zero duct allowance) at 60 Hz Stand-by assumes 1.25:1 fan ratio and 120 kPa restriction
+| X | 1104A-44G - left side view
+462
+| 457,2 | GOVERNOR
+| LHS FAN GUARD | 186,3 | 156,1
+REMOVED FOR
+CLARITY
+| GOVERNOR | 27°
+| 285 FAN HEIGHT | REMOVAL | 428,5
+| 355,9 | 202 | Ø 69 | 267,7
+25
+| Y | Y
+| 212,7 MAX | 301,2
+| 20 REMOVAL | Ø | 94 | 156,4
+365,4
+1104A-44G - front view
+622,6
+Z
+| 336 | 185,5
+| 135,5 | Ø8
+| 526,2 | OVER CORE
+298
+| PLATES | 674,5 | 690,9
+HEADER
+| BETWEEN | 951,2
+| 524,2 | 286
+Y
+12
+260,3
+12
+| 127,2 | 127,2
+| 272 | 272
+Z
+| X | 1104A-44G - right side view
+273,7
+113,1
+| 597,3 | OUTLET
+EXHAUST
+455
+| Y | Y
+| 265,7 | 247,7
+| 16 | A/F
+317,5
+889,2
+| X | 1162,9
+1104A-44G - rear view
+Z
+223,4
+FUEL RETURN CONNECTION
+| TO SUIT 8 OR 10 DIA.BORE | 189,9
+RUBBER HOSE
+187
+FUEL INLET CONNECTION
+TO SUIT 8 DIA.BORE
+RUBBER HOSE
+DEUTSCH DP 02P
+CONNECTOR
+47°
+| 523,6 | 509,1 | 492,8 | 17
+REM
+| OVA | L
+| Y | Y
+151,5
+45°
+| 151,5 | 12 - M10 x 1,5 x 20
+DRILL PATTERN, FLANGE
+| 280 | AND SPIGOT TO NO.3 SAE
+Z
+This page has been left intentionally blank
+| 1100 Series | 1104A-44G
+| Cooling system | Exhaust system
+| Radiator | Maximum back pressure:
+| -weight (dry).. ... ... ... ... ... ... | ... | ... | ... | ... | ... ... ... ... ... ... ... ... 10 Kg | 1500 rev/min... ... ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... | .12 kPa | (3.54 in Hg)
+| -face area.. ... ... ... ... ... ... ... | ... | ... | ... | ... | ... ... ... .. 0,28 m² (2.97 ft²) | 1800 rev/min... ... ... ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... | .15 kPa | (4.43 in Hg)
+| -rows and materials... ... ... ... | ... | ... | ... | ...
+| ... ... single row aluminium | Exhaust outlet size . ... ...
+| ... | ... | ... | ... | ... | ... | ... | ... | ... ... .64 | mm (2.5 in)
+| -matrix density and material.. | ... | ... | ... | ... | .. aluminium 12,7 fins/inch
+Fuel system
+| -width of matrix.. ... ... ... ... ... | ... | ... | ... | ... | ... ... ... ..526 mm (20.7 in)
+| -height of matrix ... ... ... ... ... | ... | ... | ... | ... | ... ... ... ..524 mm (20.6 in)
+| Type of injection . ... ... ... ... ... ... ... | ... | ... | ... | ...
+... ... ... ... ... ...direct
+| -pressure cap setting. ... ... ... | ... | ... | ... | ... | ... ... .107 kPa (15.5 lb/in²)
+| Fuel injection pump ... ... ... ... ... ... | ... | ... | ... | ...
+... ... ... ... ... ...rotary
+| Fuel atomiser.. ... ... ... ... ... ... ... ... | ... | ... | ... | ...
+... ... ... ... multi-hole
+| Fan | Nozzle opening pressure ... ... ... ...
+| ... | ... | ... | ... | .29,0 MPa (290 bar)
+| -diameter... ... ... ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | . 457 | mm (18 in) | Static injection timing No.1 cylinder
+| ... | ... | ... | ...
+... ... Locked at TDC
+| -drive ratio. ... ... ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ...
+| ... ... | ... ... 01:01
+Fuel lift pump
+| -number of blades. ... ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ...
+| ... ... | ... ... ... ...7
+| -material ... ... ... ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ...
+| ... ... | .composite
+-type ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... electric
+| -type.. ... ... ... ... ... ... ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ...
+| ... ... | ... . pusher | -flow/hour through EFPM ... ... . 120 - 150 litres/hr (211 - 264 pt/m)
+| -power @ 1500 rev/min. | ... | ... | ... | ... | ... | ... | ... | ... | ... | ...
+| ... ... | ... ... ... 0,9 | -pressure ... ... ... ... ... ... ... ... ... ... ... . 30 - 75 kPa (4.4 - 10.9 psi)
+Maximum suction head on EFPM:
+| Coolant | 17 kPa @ 1,7 m using 8 mm dia bore pipe
+| Total system capacity | Maximum static pressure head:
+| -with radiator . ... ... ... ... ... ... ... ... ... ... .12,8 litres (23.2 UK pints) | 30 kPa @ 2,0 m using 8 mm dia bore pipe
+| -without radiator ... ... ... ... ... ... ... ... ... ...7,0 litres (12.3 UK pints) | -delivery/hr @ 1500 rev/min ... ... ... ... ... ... ... ... 120 - 150 liters/hr
+| Maximum top tank temperature ... ... ... ... ... ... ... 110 °C (230 °F) | -delivery/hr @ 1800 rev/min ... ... ... ... ... ... ... ... 120 - 150 liters/hr
+| Maximum permissible external system resistance ... ... ... . 35 kPa | -fuel temperature at the lift pump to be less than... .70 °C (158 °F)
+| Thermostat operation range.. ... ... ... ... ..82 - 93 °C (180 - 199 °F) | -fuel filter spacing ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 10 microns
+| Coolant pump ratio and method of drive... ... ... ... gear driven 2:1 | -tolerance on fuel consumption .. ... ... ... ... ... ... ... .. tested to ISO
+| Recommended coolant immersion heater rating .. ... ... ... TBA kW | Governor
+Recommended coolant:
+| 50% ethylene glycol with a corrosion inhibitor (BS 658 :1992 or | -type ... ... ... ... ... ... ... Mechanical or L Series Electrical Governor
+| MOD AL39) and 50% clean fresh water. | Speed control for diesel fuel to conform to:
+Mechanical . ... ... ... ... ... governor speed control to ISO 8528, G2
+| Electrical System | Fuel specification
+| -type.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... | ... ... ..
+negative ground
+| -alternator.. ... ... ... ... ... ... ... ... ... ... ... ... | ... ... ... | ... ... ... ... ..12 V
+| Fuel specification | USA Fed Off Highway | EPA2D
+| -alternator output... ... ... ... ... ... ... ... ... ... | ... ... ... | ... ... ... 65 amps | 89.330-96
+| -starter motor. ... ... ... ... ... ... ... ... ... ... ... | ... ... ... | ... ... ... ... . 12 V | Density (kg/l @ 15 °C) | 0.835 / 0.845
+| -starter motor power.. ... ... ... ... ... ... ... ... | ... ... ... | ... ... ... ... .3 kW | Viscosity (mm²/s @ 40 °C) | 2.0 / 3.5
+| -number of teeth on the flywheel... ... ... ... | ... ... ... | ... ... ... ... .. 126
+| Sulphur Content | 0.2% maximum
+| -pull-in current of starter motor solenoid ... | ... ... ... | ... ... ... 60 amps
+| Cetane Number | 45 - 50
+| -hold-in current of starter motor solenoid.. | ... ... ... | ... ... .. 15 amps
+| -engine stop solenoid ... ... ... ... ... ... ... ... | ... ... ... | ... ... ... ... ..12 V
+Fuel consumption
+| Pull-in current of stop solenoid and hold-in | current
+| of stop solenoid: | Type of Operation
+| and | Application
+| All leads to be rated at 10 amps minimum | Load | 1500 | 1800
+| Cold start recommendations | rev/min | rev/min
+| Minimum cranking speed.. ... ... ... ... | ... | ... | ... | ... | ... | ... | .. 105 rev/min | 110%
+| g/kWhr | (l/hr) | 223 (11.9) | 222 (13.9)
+| 100% | g/kWhr
+| (l/hr) | 214 (10.7) | 219 (12.4)
+| Temperature | 75%
+| g/kWhr | (l/hr) | 215 (8.1) | 218 (9.1)
+Range
+| Oil: | 15W40 | 50%
+| g/kWhr | (l/hr) | 232 (5.8) | 243 (7.1)
+| Starter: | Denso P95 12V | 25%
+| g/kWhr | (l/hr) | 297 (3.7) | 320 (4.7)
+| 5 to -7 °C | Battery:
+F
+| Max breakaway current: | 900 CCA
+Induction system
+| Cranking current: | TBA
+| Aids: | None
+Maximum air intake restriction
+| Temperature | -clean filter.. ... ... ... ... ... ... ... ...
+| ... | ... ... ... ... ... ...
+| ... ... ... | 3,0 kPa
+| Range | -dirty filter ... ... ... ... ... ... ... ... ...
+| ... | ... ... ... ... ... ...
+| ... ... ... | 6,6 kPa
+| Oil: | 5W
+| -air filter type... ... ... ... ... ... ... ... | 2
+| stage cyclonic | / paper
+element
+| Starter: | Denso | P95 12 V
+| -7 to -20 °C | Battery:
+F
+| Max breakaway current: | 900 CCA
+| Cranking current: | TBA
+| Aids: | Glowplugs | (15
+| seconds | per-heat)
+| z | Battery capacity is defined by 20 hour rate
+| z | If a change to a low viscosity oil is made, the cranking torque
+necessary at low ambient temperatures is much reduced. The
+starting equipment has been selected to take advantage of
+this. It is important to change to the appropriate multigrade oil
+in anticipation of operating in low ambient temperatures
+| z | Breakaway current is dependent on battery capacity available.
+Cables should be capable of handling the transient current
+which may be up to double the steady cranking current.
+| 1100 Series | 1104A-44G
+| Lubrication system | Load Acceptance
+Lubricating oil capacity
+| Total system... ... ... ... ... ... ... ... ... ... ... ..8,0 litres (14.1 UK pints) | Initial load application when engine reaches rated speed
+| Minimum ... ... ... ... ... ... ... ... ... ... ... ... ... 5,5 litres (9.7 UK pints) | (15 seconds maximum after engine starts to crank)
+| Maximum ... ... ... ... ... ... ... ... ... ... ... ... ..7,0 litres (12.3 UK pints) | Transient
+Frequency
+| Maximum engine operating angles | rev/min
+| Prime Power | Load kWm/
+| frequency | recovery time
+| -front up, front down, right side or left side. ... ... ... 25° continuous | %
+| kWe | deviation %
+seconds
+| Sump drain plug tapping size. ... ... ... ... ... ... ... ... ¾ in x 16 UNF | 1500 | 85 | 35,6 / 31 | 0,1 / -2,7 | 0,5
+| Shutdown switch setting (where fitted) .. ... ... ... ... ... ..60 - 90 kPa | 1800 | 110 | 52,0 / 45 | 0,2 / -3,5 | 0,7
+Oil pump speed and
+| method of drive .. ... ... ... ... ... ... . gear driven @ 2 x engine speed | Notes:
+| Oil pump flow: | z
+| The above complies with the requirements of classifications | 3
+| 1500 rev/min .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 42 litres/min | and 4 of ISO 8528-12 and G2 operating limits stated in ISO
+| 1800 rev/min .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .51 litres/min | 8528-5
+| Lubricating oil pressure | z
+The above figures were obtained under test conditions as
+| -relief valve opens.. ... ... ... ... ... ... . 415 - 470 kPa (60 - 68 lbf/in²) | follows:
+| -at maximum no-load speed .. ... ... . 276 - 414 kPa (40 - 60 lbf/in²) | 1500 rev/min and 1800 rev/min
+| Maximum continuous oil temperature (in rail) ... ...125 °C (257 °F) | Engine block temperature | 82 - 93 °C
+Oil consumption at full load as a % of fuel consumption:... ..0,15%
+| Alternator efficiency | 87%
+| Recommended SAE viscosity | Maximum ambient temperature | 30 °C
+A single or multigrade oil must be used which conforms to
+| API-CG4/CH4. | Isochronus governing | 0%
+| Mechanical governing | 4% + 1%
+| Under frequency roll off (UFRO) | N/A
+0W
+| 5W20 | Flywheel inertia | 1.14 kgm²
+| 10W30 | Alternator | LSA 43.2.53
+15W40
+| 20W50 | All tests were conducted using an engine which was installed and
+| 20 | serviced to Perkins Engines Company Limited recommendations.
+30
+40
+| -30 | -20 | -10 | 0 | 10 | 20 | 30 | 40 | 50oC
+| -22 | -4 | 14 | 32 | 50 | 68 | 86 | 104 | 122oF
+| Ambient | temperarture
+W1355
+Mountings
+Maximum static bending moment at
+| rear face of block ... ... ... ... ... ... ... ... ... ... ... | 791 Nm (583.4 lb ft)
+| @Perkins® | Distributed by | Publication No. TPD1567E, Issue 1. © Perkins Engines Company Limited.
+Perkins Engines Company Limited
+Peterborough PE1 5NA United Kingdom
+Telephone +44 (0) 1733 583000
+Fax +44 (0) 1733 582240
+www.perkins.com
+All information in the document is substantially correct at the time
+of printing but may be subsequently altered by the company.

@@ -1,0 +1,831 @@
+Technical Data                                                                                    @Perkins®
+
+4000 Series                                                                                         4012-46TAG3A
+
+ Diesel Engine - ElectropaK
+
+Basic technical data                                                                              Ratings
+
+Number of cylinders . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 12        Steady state speed stability at constant load . ... ... ... ... .. ± 0·25%
+Cylinder arrangement ... ... ... ... ... ... ... ... ... ... ... ... ... ... Vee, 60°             Electrical rating are based on average alternator efficiency and are
+Cycle. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .4 stroke  for guidance only (0.8 power factor being used).
+Induction system... ... ... ... ... ... ... ... ... ... ... ... ... ... Turbocharged
+Combustion system .. ... ... ... ... ... ... ... ... ... ... ... . direct injection               Operating point
+Compression ratio. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 13:1
+Bore .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 160 mm    Engine speed ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1500 rev/min
+Stroke .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 190 mm      Static injection timing . ... ... ... ... ... ... ... see engine number plate
+Cubic capacity .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..45·842 litres         Cooling water exit temperature .. ... ... ... ... ... ... ... ... ... ... < 98 °C
+Direction of rotation... .. anti-clockwise when viewed from flywheel                              Fuel data ... ... ... ... .to conform to BS2869 class A2 or BS EN590
+Firing order ... ... ... ... 1A, 6B, 5A, 2B, 3A, 4B, 6A, 1B, 2A, 5B, 4A, 3B
+Cylinder 1.. ... ... ... ... ... ... ... ... ... ... ... ... ... furthest from flywheel           Performance
+Note: Cylinders designated ‘A’ are on the right hand side of the
+engine when viewed from the flywheel end                                                          All data based on operation to ISO 3046/1, BS 5514 and DIN 6271
+                                                                                                  standard reference conditions.
+Approximate weights       unit Tropical Temperate
+                                                                                                  Noise
+             Description
+                                                                                                  For noise data, refer to page 16.
+Engine (dry)              Kg             4400  4400                                               For engines operating in ambient conditions other than the
+                                                                                                  standard reference conditions stated below, a suitable de-rate must
+Electropak (wet) + fuel cooler Kg        6450  6086                                               be applied.
+                                                                                                  De-rate tables for increased ambient temperature and/or altitude
+Electropak (wet) - fuel cooler Kg        6425  6070                                               are available, please contact Perkins Applications Department.
+
+Overall dimensions of ElectropaK                                                                  Test conditions
+
+        unit              Tropical             Temperate                                          Air temperature. . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 25 °C
+                                                   2259                                           Barometric pressure... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 100 kPa
+Height  mm                         2610            3915                                           Relative humidity ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 30%
+                                                   2198                                           Air inlet restriction at maximum power (nominal) ... ... ... ... 2,5 kPa
+Length  mm                         3883                                                           Exhaust back pressure at maximum pressure (nominal) ... 3,0 kPa
+                                                                                                  Fuel temperature (inlet pump) ... ... ... ... ... ... ... .. 58 °C maximum
+Width   mm                         2164                                                           For test conditions relevant to data on load acceptance, refer to
+                                                                                                  page 16 of this document.
+Moment of inertia
+
+Engine... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 9,73 kgm²
+Flywheel ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 9,57 kgm²
+
+Cyclic irregularity for engine/flywheel maximum
+
+4012-46TAG3A. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1:638
+General installation
+
+4012-46TAG3A - Temperate                    Units                             Type of operation and application
+
+                      Designation            kWm                        Baseload power  Prime power  Standby power
+                                              kW
+ Gross engine power                          kWm                        1260            1500                     1643
+ Fan and battery charging alternator power    kPa
+ Nett engine power                          m³/min                                      64
+ Brake mean effective pressure (gross)        °C
+ Combustion air flow at ISO conditions                                  1196            1436                     1579
+ Exhaust gas temperature (max) after turbo  m³/min
+ Exhaust gas flow (max) at atmospheric                                  2192            2610                     2859
+ pressure                                       -
+ Boost pressure ratio                          %                        115             125                      135
+ Mechanical efficiency                         %
+ Overall thermal efficiency (nett)           kWm                                        480
+ Friction power and pumping losses            m/s
+ Mean piston speed                           l/min                                      350
+ Engine coolant flow                         kVA
+                                             kWe                         3,0             3,4                      3,7
+ Typical Genset electrical output (0.8pf)      %                         89              91                       92
+                                                                        41,5            41,0                     39,0
+ Assumed alternator efficiency                                                          120
+                                                                        1420             9,5                     1875
+                                                                        1136            1020                     1500
+                                                                                        1705
+                                                                                        1364
+                                                                                         95
+
+4012-46TAG3A - Tropical                     Units                             Type of operation and application
+
+                      Designation                                       Baseload power  Prime power  Standby power
+
+Gross engine power                          kWm                         1260            1500                     1643
+
+Fan and battery charging alternator power   kW                                          60
+
+Nett engine power                           kWm                         1200            1440                     1583
+
+Brake mean effective pressure (gross)       kPa                         2192            2610                     2859
+
+Combustion air flow at ISO conditions       m³/min                      115             125                      135
+
+Exhaust gas temperature (max) after turbo   °C                                          480
+
+Exhaust gas flow (max) at atmospheric m³/min 350
+pressure
+
+Boost pressure ratio                        -                           3,0             3,4                      3,7
+
+Mechanical efficiency                       %                           89              91                       92
+
+Overall thermal efficiency (nett)           %                           41,5            41,0                     39,0
+
+Friction power and pumping losses           kWm                                         120
+
+Mean piston speed                           m/s                                         9,5
+
+Engine coolant flow                         l/min                                       1020
+
+                                                                   kVA  1425            1710                     1880
+Typical Genset electrical output (0.8pf)                                1140            1368                     1504
+
+                                                                  kWe
+
+Assumed alternator efficiency               %                                           95
+
+Note: Not to be used for combined heat and power (CHP) purposes (indicative figures only). If necessary, please consult the Applications
+Department, Perkins Engines Company Limited, Stafford.
+
+Rating definitions
+
+Baseload power
+
+Unlimited hours usage with an average load factor of 100% of the published baseload power rating.
+
+Prime power
+
+Variable load. Unlimited hours usage with an average load factor of 80% of the published Prime Power over each 24 hour period. A 10%
+overload is available for 1 hour in every 12 hours.
+
+Standby power
+
+Limited to 500 hours annual usage with an average load factor of 80% of the published Standby Power rating over each 24 hour period.Up
+to 300 hours of annual usage may be run continuously. No overload is permitted on Standby Power.
+
+Emissions capability
+
+All 4012-46TAG ratings are optimised to the ‘best fuel consumption’ and do not comply to Harmonised International Regulation Emission
+Limits. More information on these statements can be obtained by contacting the Applications Department at Perkins Engines Company
+Limited.
+Energy balance
+
+4012-46TAG3A - Temperate         Units  Baseload power  Prime power  Standby power
+                                  kW            3137         3650           4100
+                   Designation    kW            1260         1500           1643
+ Energy in fuel                   kW                           64
+ Energy in power output (gross)   kW            1196         1436           1579
+ Energy to cooling fan            kW            1010         1102           1219
+ Energy in power output (nett)    kW             477          510            625
+ Energy to exhaust                kW                          110            123
+ Energy to coolant and oil        kW             90           429            490
+ Energy to radiation                             300
+ Energy to charge coolers
+
+4012-46TAG3A - Tropical          Units  Baseload power  Prime power  Standby power
+
+                   Designation
+
+Energy in fuel                   kW     3137            3650         4100
+
+Energy in power output (gross)   kW     1260            1500         1643
+
+Energy to cooling fan            kW                     60
+
+Energy in power output (nett)    kW     1200            1440         1583
+
+Energy to exhaust                kW     1010            1102         1219
+
+Energy to coolant and oil        kW     477             510          625
+
+Energy to radiation              kW     90              110          123
+
+Energy to charge coolers         kW     300             428          490
+
+Note: Not to be used for combined heat and power (CHP) purposes (indicative figures only). If necessary, please consult the Applications
+Department, Perkins Engines Company Limited, Stafford.
+Cooling system                                                                                     4012-46TAG3A - Temperate, Standby power
+
+Recommended coolant: 50% inhibited ethylene glycol or 50%                                            Maximum additional restriction (duct allowance) to cooling
+inhibited propylene glycol and 50% clean fresh water. For                                                                                 airflow
+combined heat and power systems (CHP) and where there is no
+likelihood of ambient temperature below 10 °C, then clean ‘soft’                                                         and resultant minimum airflow
+water may be used, treated with 1% by volume of Perkins inhibitor
+in the cooling system. The inhibitor is available in 1 litre bottles from                            Ambient                Duct allowance   Min airflow
+Perkins under part number 21825 735.                                                               clearance:                       (Pa)       (m³/sec)
+Maximum pressure in crankcase water jacket ... ... ... ... .. 170 kPa                              50% Glycol
+Maximum top tank temperature (standby) . ... ... ... ... ... ... ... 98 °C
+Maximum static pressure head on pump ... ... ... ... ... ... ... ... .. 7 m                        40 °C                    250              32
+
+Total coolant capacity                                                                             4012-46TAG3A - Tropical, Standby power
+
+Electrounit (engine only) ... ... ... ... ... ... ... ... ... ... ... ... ... 73 litres              Maximum additional restriction (duct allowance) to cooling
+Electropak (engine and radiator):                                                                                                         airflow
+-temperate.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 207 litres
+-tropical .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 210 litres                        and resultant minimum airflow
+Maximum permissible restriction to coolant pump flow.. ... . 20 kPa
+Thermostat operating range... ... ... ... ... ... ... ... ... ... ... 71 - 85 °C                     Ambient                Duct allowance   Min airflow
+Ambient cooling clearance (standby power) based on air                                             clearance:                       (Pa)       (m³/sec)
+temperature at fan 6 °C above ambient.                                                             50% Glycol
+Temperature rise across the engines (standby power) with inhibited
+coolant .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 8 °C    50 °C                    125              37
+Coolant temperature shutdown switch setting ... ... ... 101 °C rising
+Coolant immersion heater capacity (2 off) . ... ... ... ... 4 kWe each                             Lubrication system
+
+Radiator                                                                                           Recommended SAE viscosity: A multigrade oil conforming to the
+                                                                                                   following must be used: API CH4 15W/40.
+Temperate                                                                                          Note: For additional notes on lubricating oil specifications, please
+Radiator face area . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 3,46 m²           refer to the Operation and Maintenance Manual (OMM).
+Material and number of rows:
+-charge air and water jacket... ... ... ... ... ... ... ... ... .copper, 4 rows                    Lubricating oil capacity
+Fins per inch and material:
+-charge air and water jacket... ... ... ... ... ... ... ... ... brass, 12 rows                     -total system capacity.. ... ... ... ... ... ... ... ... ... ... ... ... ... 177 litres
+Width of matrix ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 2,10 m         -sump maximum.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 159 litres
+Height of matrix.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1,65 m          -sump minimum... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 136 litres
+Weight of radiator... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 1620 kg           -oil temperature at normal operating conditions to bearings 105 °C
+Total coolant capacity including engine and pipes. ... ... . 212 litres
+Pressure cap setting (min) . ... ... ... ... ... ... ... ... ... ... ... ... 70 kPa                Lubrication oil pressure
+Tropical
+Radiator face area . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 4,08 m²           -at rated speed ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 400 kPa
+Material and number of rows:                                                                       -minimum at 80 °C... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 340 kPa
+-charge air and water jacket... ... ... ... ... ... ... ... ... .copper, 4 rows                    -oil relief values open .. ... ... ... ... ... ... ... ... ... ... ... ... ... ..400 kPa
+Fins per inch and material:                                                                        -oil filter spacing .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... 20 microns
+-charge air and water jacket... ... ... ... ... ... ... ... ... brass, 12 rows                     -sump drain plug tapping size . ... ... ... ... ... ... ... ... ... ... ... ... .. G1
+Width of matrix ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1,97 m         -oil pump speed... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 2100 rev/min
+Height of matrix.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 2,07 m          -method of drive .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... gear
+Weight of radiator... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 1630 kg           -shutdown switch pressure setting (where fitted) .. 193 kPa falling
+Total coolant capacity including engine and pipes. ... ... . 226 litres                            Oil pump flow .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...6,0 litres/sec
+Pressure cap setting (min) . ... ... ... ... ... ... ... ... ... ... ... ... 70 kPa
+                                                                                                   Normal operating angles
+Water jacket cooling data
+                                                                                                   Front and rear.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 5°
+Temperate and Tropical                                                                             Side tilt. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 10°
+-coolant flow... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1020 litres/min
+-coolant exit temperature (max) . ... ... ... ... ... ... ... ... ... ... .. 98 °C                 Oil consumption               Units
+-coolant inlet temperature (min) . ... ... ... ... ... thermostatic control
+-coolant inlet temperature (max) ... ... ... ... ... ... ... ... ... ... .. 90 °C                              Prime power
+
+Coolant pump                                                                                       After “running in” (typically g/kWhr 0,52
+                                                                                                   after 250 hours)
+Speed. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1.4 x e rev/min
+Method of drive .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... gear        Oil flow rate from pump       litres/sec      6
+
+Fan                                                                                                Electrical system
+
+Type ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... axial flow    Type ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. insulated return
+Diameter                                                                                           Alternator voltage ... ... ... ... ... ... .. 24 volts with integral regulator
+-Temperate ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1600 mm             Alternator output.. ... ... 40 amps output, 28 volts at 20 °C ambient
+-Tropical . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 1740 mm        Starter type.. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... axial
+Number of blades... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 12         Starter motor voltage... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 24 volts
+Material .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. Aluminium       Starter motor power. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..16,4 kW
+Drive ratio                                                                                        Number of teeth on flywheel ... ... ... ... ... ... ... ... ... ... ... ... ... . 156
+-Temperate ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 0·93:1       Number of teeth on starter pinion ... ... ... ... ... ... ... ... ... ... ... .. 12
+-Tropical . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 0·80:1  Minimum cranking speed ... ... ... ... ... ... ... ... ... ... ... 120 rev/min
+                                                                                                   Pull in current of starter motor
+                                                                                                   solenoid @ -25 °C max (1) ... ... ... ... ... ... ... ... 30 amps at 24 volts
+                                                                                                   Hold in current of starter motor
+                                                                                                   solenoid @ -25 °C max (1) ... ... ... ... ... ... ... ... ..9 amps at 24 volts
+                                                                                                   Stop solenoid hold-in current... ... ... ... ... ... .. 1,1 amps at 24 volts
+                                                                                                   Engine stop solenoid ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...24 volts
+
+                                                                                                   1. All leads to rated at 10 amps minimum
+Fuel system                                                                                   Induction system
+
+Recommended fuel to conform to:                                                               Maximum air intake restriction of engine:
+BS2869 1998 Class A2 or BS EN590                                                              -clean filter... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 2 kPa
+Injection system . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. direct  -dirty filter. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 4 kPa
+Fuel injection pump and injector type ... ... . combined unit injector                        -air filter type ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... paper element
+Injector pressure ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 140 MPa
+Lift pump type ... ... ... ... ... ... ... ... ... ... ... ... ... Tuthill TCH 1-089
+
+Delivery                                                                                      Exhaust system
+
+-4012-46TAG3A. ... ... ... ... ... ... ... ... ... ... ... ... ... 1020 litres/hour           Exhaust outlet size (internal) ... ... ... .. 2 x 254 mm Table D flanges
+Heat retained in fuel to tank ... ... ... ... ... ... ... ... ... ... ... ... ... 8 kW        Exhaust outlet flange size ... ... ... ... .. 2 x 254 mm Table D flanges
+Fuel inlet temperature to be less than ... ... ... ... ... ... ... ... .. 58 °C               Back pressure for total system at standby power ... ... ... ... . 5 kPa
+Delivery pressure ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 300 kPa      For recommended pipe sizes, please refer to the Installation
+Maximum suction head at pump inlet ... ... ... ... ... ... ... ... .. 2,5 m                   Manual.
+Maximum static pressure head .. see installation manual for details
+Fuel filter spacing... ... ... ... ... ... ... ... ... ... ... ... ... ... ...10 microns      Cold start recommendations
+Governor type ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... electronic
+Governing toISO 8528-12 CLASS 3 and 4; ISO 8528-5 CLASS G2
+Tolerance on fuel consumption.. ... ... ... ... ... ... ... ... ... ... ... .. 5%
+
+Fuel consumption     g/kW/hr  litres/hr                                                        Temperature      Oil: 15W40 CH4
+                                                                                                    range
+            Ratings
+                                                                                               5 °C down to
+           4012-46TAG3A, Temperate & Tropical                                                       -10 °C      Starter: 2 x 24 volts
+
+                                                                                              (41 °F to 14 °F)  Battery:                4 x 12V 286 Ah
+
+Standby              211                       405                                                              Max breakaway current:  1600 amps
+
+                                                                                                                Cranking current:       810 amps
+
+Prime                208                       370                                                              Aids:                   block heaters
+
+Baseload             207                       310                                                              Min mean cranking speed:120 rev/min
+
+75% Prime            206                       275
+
+50% Prime            202                       187                                            Notes:
+                                                                                              z The battery capacity is defined by the 20 hour rate
+Note: Fuel consumption calculated on gross rated powers.                                      z The oil specification should be for the minimum ambient
+
+                                                                                                   temperature as the oil will not be warmed by the immersion
+                                                                                                   heater
+                                                                                              z Breakaway current is dependant on battery capacity available.
+                                                                                                   Cables should be capable of handling the transient current
+                                                                                                   which may be up to double the steady cranking current.
+
+                                                                                              Engine mounting
+
+                                                                                              Maximum static bending moment at rear face of block ... 1356 Nm
+                                                                                              Maximum additional load applied to flywheel
+                                                                                              due to all rotating components ... ... ... ... ... ... ... ... ... ... ... 850 kg
+
+                                                                                              Centre of gravity
+
+                                                                                              Bare engine, dry
+                                                                                              -forward of the rear face of the cylinder block . ... ... ... ... . 771 mm
+                                                                                              -above the crankshaft centre line ... ... ... ... ... ... ... ... ... ... 32 mm
+                                                                                              ElectropaK, dry
+                                                                                              -forward of the rear face of the cylinder block . ... ... ... ... 1176 mm
+                                                                                              -above the crankshaft centre line ... ... ... ... ... ... ... ... ... ... 32 mm
+                                                                                   3915 OVERALL LENGTH                                                                                                                                                                                          4012-46TAG3A Temperate - Left hand side view
+
+                                                                                                                            2236
+                                                                                   FRONT FACE C/CASE
+                                                                                                                                                                                        REAR FACE C/CASE1618
+                                                                                                                                                                                                         REAR FACE FLYWHEEL HSG.
+                                                        FUEL LEAK-OFF .                                                           189                                                                                              REAR LIFTING BRACKET
+                                                        CONNECTION.                                                                                                                                                               . (ENGINE ONLY)
+                                                                                                                                                                                                                                   1 EACH SIDE
+                                                                                   73,5 FUEL LEAK-OFF CONN.
+                                                                                   NO FUEL COOLER FITTED                                                                                                                                                        EXHAUST OUTLET ELBOW
+                                                                                                                                                                                                                                                                1 EACH SIDE-SEE FLANGE DETAIL.
+                                                                                   AIR FILTER.                                                                                                                                                                  SYSTEM PIPEWORK MUST BE
+                                                                                   INLET                                                                                                                                                                        ADEQUATELY SUPPORTED TO
+                                                                                   1 EACH SIDE.                                                                                                                                                                 ENSURE THAT NO LOAD IS
+                                                                                                                                                                                                                                                                EXERTED ON TURBOCHARGERS
+                                                                                                                                                                                                                                                      25
+
+LOW OIL PRESSURE SWITCH                                                                                                                                                                                                                           1280
+1 EACH SIDE
+                                                                                                                                                                                                                                                                        631
+                                             FAN
+                                                                                                                                                                                                                                  CRANKSHAFT
+                           557                                                                                                                                                                                                                        CRANKCASE INSPECTION COVERS
+
+                           585                                                                                                                                                                                                                           O. IL COOLER DRAIN TAP
+                                                                                                                                                                                                                                                         1 EACH SIDE
+                       CRANKSHAFT PULLEY 5 GROOVE
+                       FOR SPB & B SECTION BELTS            19           LUB.OIL                                                                                                                                                  LUB.OIL COOLER
+                       TO BS 3790 : 1995                                 FILLER                                                                                                                                                   1 EACH SIDE
+                                                        PULLEY
+                                FRONT GROOVE IN PULLEY  GROOVE                                          LUB.OIL PRESS CONNECTION
+                                                        CRS
+
+                                                                         LUB.OIL                              (BOTH SIDES)             LUB.OIL TEMP CONNECTION
+                                                                         DIPSTICK  391
+
+                                                                         533
+                                                                         2160 CRS                                                                                        4012-46TAG3A Temperate - Front view
+
+                                                                               2112
+                                                                         OVER MATRIX
+
+                                                                      522 FUEL                               1056  RADIATOR FILLER
+                                                                        COOLER                    513              0.7 BAR RELIEF VALVE.
+
+                                                                    CONNECTION.
+
+                                                                           513
+
+FUEL COOLER WHEN FITTED
+
+                                                                         315                 315
+
+THERMOSTAT HOUSING.                                                                                                                  14 SLOTS 19 WIDE x 11 HIGH
+                                                                                                                                     (FOR DUCTING PURPOSES)
+   THERMOSTAT HOUSING.
+                                                                                                                   FUEL LEAK -OFF CONNECTION
+           THERMOSTAT HOUSING                                                                                      TO SUIT 15mm O/D PIPE
+           1 EACH SIDE.                                                                                            BITE TYPE-NON RETURN
+                                                                                                                   VALVE SUPPLIED
+                 ELECTRONIC ACTUATOR                                                                               1 EACH SIDE-
+                                                                                                                   NO FUEL COOLER.
+        FUEL INLET CONNECTION 15
+        (OUTSIDE STEEL PIPE)                                                                                                           20 HOLE FRONT      1500    1662
+        MAXIMUM FUEL LIFT 2.5 METRES                                                                                                 LIFTING BRACKET  6 PITCHES   OVER
+        WHEN FUEL TANK OUTLET IS                                                                                                     (ENGINE ONLY)               MATRIX
+        LOWER THAN LIFT PUMP INLET A                                                                                                 1 EACH SIDE.       OF 250
+        NON RETURN VALVE MUST BE
+        FITTED AT FUEL TANK. IF MAX
+        FUEL FIGURE IS EXCEEDED
+        CONSULT PERKINS TECHNICAL DEPT.
+
+385                                      75                                                                                     570
+                                                                                                                   385
+
+     CRANKSHAFT
+
+                                                                                                                             311 392
+                                                                                                                   10
+
+FUEL FILTER/WATER SEPARATOR                                                      CRANKSHAFT                        TORSIONAL VIBRATION DAMPERS
+
+                                                    RADIATOR DRAIN                                70 CLEARANCE
+                                                                                                       REQUIRED
+                             CONDENSAGE DRAIN PLUG WITH 3mm                                            TO REMOVE
+                         HOLE THRO.IN BOTTOM OF AIR TANK.                                              SUMP.
+
+                                                                    641
+                                                                                                  1310                                                           FRONT FACE C/CASE  CRANKCASE BREATHER 1 EACH SIDE                       4012-46TAG3A Temperate - Right hand side view
+                                                                                         12 FRONT LIFTING BRACKET.                                                                  SUPPLIED WITH FLEXIBLE PIPE
+
+                                                                      H.W.T PROTECTION SWITCH                                                                                           51 INSIDE x 865 LONG.
+                                                                                            1 EACH SIDE
+                                               AIR FILTER                                                                                                                           G3/4 FUEL COOLER
+                                             1 EACH SIDE             ELECTRONIC CONTROL                                                                                             CONNECTIONS.
+                                                                      UNIT FOR ACTUATOR
+EXHAUST GAS HIGH TEMP                                                                                                                                         614                   97                RADIATOR WATER
+PROTECTION MODULE                                                                                                                                            571
+1 EACH SIDE                                                                                                                                                                                           LEVEL SWITCH.
+
+                                                                                                                                                                                                      AIR FLOW
+                                                                                                                                                                                                                                    245
+
+                                                                  A                                                      0                                                                                                  1031
+                                                                                                                                                                                        24V ALTERNATOR
+DUAL 24V STARTERS                                                                                                                               .
+                                        CRANKSHAFT
+                                                                                   .
+LUB OIL FILTERS                                                                                                                          LUBE OIL PUMP
+3 EACH SIDE
+                                                                                                                          FUEL LIFT PUMP
+STARTER RELAY                                                                                          1854 CENTRE OF GRAVITY WET NO FUEL COOLER
+                                                                                                     1851 CENTRE OF GRAVITY WET WITH FUEL COOLER.
+G1/4 TAPPING FOR                                                     FUEL HAND
+LUB OIL PRESSURS                                                     PRIMING PUMP
+CONECTION
+
+                       LUB-OIL TEMPERATURE
+                       CONNECTION
+AIR FILTER RESTRICTION   .                                                                                                                                          4012-46TAG3A Temperate - Rear view
+
+INDICATOR - 1 EACH SIDE
+
+24V AIR SHUT-OFF VALVE                          2198
+ENERGISED TO CLOSE
+1 EACH SIDE
+
+                                12,5  464                   464  12,5
+
+                                           301              301        REAR LIFTING
+                                                                       BRACKET
+
+1400                                            CRANKSHAFT                                                                                                   2259
+                                                                                                                                                    OVERALL HEIGHT
+         235,4                             182 182
+   (ENGINE FEET)                      11.25                                                                  CRANKSHAFT
+                                                                                                                                           280
+6 HOLES M16 X 30 DEEP                                                                                                                               646
+EQUALLY SPACED ON
+                                                                                                                                    39
+       16 HOLES M12 X 21 DEEP
+       EQUALLY SPACED AS SHOWN                                                  CLEARANCE REQUIRED TO
+       ON                                                                       REMOVE FUEL FILTER
+
+                                                                 SUMP DRAIN PLUG
+4012-46TAG3A Temperate - Plan view of support pads, exhaust outlet flange and flywheel
+
+                        22,5                                                                                                                            10
+                                                                                                                                                          15.7
+                                                         8 HOLES    22
+
+                                                         EQUALLY SPACED
+
+                                                         ON 356 PC
+
+406 250
+
+                                                                                                                                        100.035                                            571,6            787,65 883
+                                                                                                                                       100.000                                  498 571,5                 787,40
+
+                                                                                                                                                      CRANKSHAFT                                  592
+
+                        DETAIL OF EXHAUST OUTLET FLANGE                                                                                                 6.5
+                                       (B.S.10 TABLE D)
+                                            SCALE 1:5                                                                                                     DETAIL OF SAE 518 FLYWHEEL
+                                                                                                                                                        AND SAE 00 FLYWHEEL HOUSING
+
+                                                                                                                                                                 (METRIC TAPPINGS)
+                                                                                                                                                                         SCALE 1:5
+
+                                                                                                                                                                                                  100  52
+
+                                                                                                                                                 758    300     300
+
+                                                 1744
+
+                    70        60                                                                                                       175.5
+                                91                                                                                                                  98
+          500
+1000                    REAR FACE FLYWHEEL HSG435               8 HOLES 22                                                             112.5                                                      1004
+                                                                                                                    FRONT FACE C/CASE              451                                                      2008
+
+                                                 CL CRANKSHAFT
+
+                        4                                                                 135                                                                                            120
+                                            154                                221                                                                      945
+
+                                                                            6-HOLES 22
+                                  1444 REF                         3883 OVERALL LENGTH                      2236                                                                                                                                                   4012-46TAG3A Tropical - Left hand side view
+
+                                                 FUEL LEAK OFF     FRONT FACE C/CASE                  1618                                                                                        189
+                                                 CONNECTION                                                                                                 REAR FACE C/CASE
+                                                                                                                                                                           REAR FACE FLYWHEEL HSG.1336                                   EXHAUST OUTLET ELBOW
+                                                                                                                                                                                                                                         1 EACH SIDE.
+                                                                                 786                                                                                                                   25 SYSTEM PIPEWORK MUST BE SEE FLANGE DETAIL.
+                                                                        73,5 FUEL LEAK OFF                                                                                                                                               ADEQUATELY SUPPORTED TO
+                                                                        CONN NO FUEL                                                                                                                                                     ENSURE THAT NO LOAD IS
+                                                                        COOLER FITTED                                                                                                                                                    EXERTED ON TURBOCHARGERS
+                                                                     AIR FILTER INLET
+                                                                     1 EACH SIDE
+
+      LOW OIL PRESSURE                                                                                                                                                                                                         LIFTING BRACKET
+SWITCH, 1 EACH SIDE.                                                                                                                                                                                                           (ENGINE ONLY)
+                                                                                                                                                                                                                               1 EACH SIDE
+                             FAN
+                                                                                                                                                                                                                     1280
+               557
+                                                                                                                                                                                                                631
+
+                                                                                                                                                                                                    CRANKSHAFT
+
+785.5                                                                                                                                                                            CRANKCASE INSPECTION
+                                                                                                                                                                                 COVERS
+CRANKSHAFT PULLEY 5 GROOVE                                LUB.OIL
+FOR SPB& SECTION BELTS                                    FILLER                                                                                                                 OIL COOLER DRAIN
+TO BS3790: 1995                                                                                                                                                                  TAP 1 EACH SIDE
+                                                          19
+                                                          GROOVE                                                                                                              LUB OIL COOLER
+                                                          CRS                                                                                                                 1 EACH SIDE
+
+                                  FRONT GROOVE IN PULLEY  533      391                                                                                     OIL TEMP CONNECTION
+
+                                                                                                                                                G 1/4 TAPPING FOR
+                                                                                                                                                LUB,OIL PRESS
+                                                                                                                                                CONNECTION
+                                                                                                                  LUB OIL DIPSTICK
+
+                                                                        (BOTH SIDES)
+                                                                                     2130 CRS                                                                                                                        4012-46TAG3A Tropical - Front view
+
+                                                                                                                1065
+
+                                                                                2074 OVER MATRIX                                         RADIATOR FILLER
+                                                                                                                                         0.7 BAR RELIEF VALVE
+                                                                                                                1037
+                                                                                                                                            16 SLOTS 11 x 19
+                                                                           522                             862                              (FOR DUCTING PURPOSES)
+
+                                                                           513                        513
+
+          THERMOSTAT\HOUSING                                                                                                             FUEL LEAK-OFF CONNECTION.             930
+                                                                                                                                         TO SUIT 15mm O/D PIPE.           4 PITCHES
+          THERMOSTAT HOUSING                                                                                                             `BITE` TYPE NON-RETURN
+                                                                                                                                         VALVE SUPPLIED.                   @ 232.5
+                     THERMOSTAT HOUSING                                                                                                  1 EACH SIDE
+                     1 EACH SIDE.
+                                                                                                                                         120
+                   ELECTRONIC ACTUATOR
+                                                                                                                                                                                                               2062
+FUEL INLET CONNECTION 15                                                                                                                                                                                       OVER
+(OUTSIDE STEEL PIPE)                                                                                                                                                                                         MATRIX
+MAXIMUM FUEL LIFT 2.5 METRES
+WHEN FUEL TANK OUTLET IS                                                                                                                                             570       930
+LOWER THAN LIFT PUMP INLET,                                                                                                              385                              4 PITCHES
+A NON RETURN VALVE MUST BE
+FITTED AT FUEL TANK. IF MAX                                                                                                                                                @ 232.5
+FUEL LIFT FIGURE IS EXCEEDED
+CONSULT PERKINS TECHNOLOGY DEPT                                                                                                            20 HOLE FRONT LIFTING BRACKET
+                                                                                                                                         BRACKET (ENGINE ONLY)
+                                                                       75                                                                1 EACH SIDE
+
+                                          CRANKSHAFT                                 CRANKSHAFT                      CLEARANCE           311.5 352.5
+                                                                                                                     REQUIRED            10
+                               FUEL FILTER/                                                                          TO REMOVE
+                          WATER SEPARATOR                                                                       70 SUMP.
+
+                                               TORSIONAL VIBRATION                                              CONDENSATION DRAIN PLUG
+                                               DAMPERS.                                                         (WITH 3mm HOLE THRO)
+                                                                                                                IN BOTTOM OF AIR TANK
+                                                                                315              315
+
+                                                                           641
+                                                                                                                                     619     CONNECTION        H.W.T PROTECTION SWITCH         4012-46TAG3A Tropical - Right hand side view
+                                                                                                                                                               1 EACH SIDE
+                                                                                          1310                                       575
+                                                                                                                                                               CRANKCASE BREATHER 1 EACH SIDE
+                                                                   ELECTRONIC CONTROL                                         36 LEAK OFF                      SUPPLIED WITH FLEXIBLE PIPE
+                                                                   UNIT FOR ACTUATION                                         CONN NO FUEL
+                                                                                                                              COOLER FITTED                       51 INSIDE X 865 LG
+
+                                               AIR FILTER                                                 FRONT FACE C/CASE.                               85  RADIATOR WATER
+                                               1 EACH SIDE
+                                                                                                                                                               LEVEL SWITCH
+EXHAUST GAS HIGH TEMP
+PROTECTION MODULE
+1 EACH SIDE
+
+                                                                                                12 FRONT
+                                                                                                 LIFTING
+                                                                                                 BRACKET
+
+                                                                                                                                                               245 AIR FLOW
+
+LUB OIL FILTERS                                                                                                                                                     1056
+3 EACH SIDE                                                                                                                                                    24 V ALTERNATOR
+
+                              CRANKSHAFT
+
+DUAL 24V STARTERS
+
+STARTER RELAY                                                                                                                 50
+
+                     LUB OIL PRESS CONNECTION                           FUEL HAND                                    LUB OIL PUMP        FUEL INLET
+                                          LUB,OIL TEMP CONNECTION  PRIMING PUMP                                   FUEL LIFT PUMP         CONNECTION
+
+                                                                                                1969 CENTRE OF GRAVITY             1964 CENTRE OF GRAVITY
+                                                                                                   WET NO FUEL COOLER               WET WITH FUEL COOLER
+B BANK                                                                     A BANK                                                  4012-46TAG3A Tropical - Rear view
+
+                                      2164 OVERALL WIDTH                       REAR LIFTING
+                                                                               BRACKET
+AIR FILTER RESTRICTION  .
+
+INDICATOR. 1 EACH SIDE                464            464
+
+24V AIR SHUT-OFF VALVE          12.5       301  301       12,5
+ENERGISED TO CLOSE.
+1 EACH SIDE
+
+                   1280                                                    1609
+         1400
+                                                                                                                       2610
+           235,4                                                                                                     OVERALL
+          ENGINE
+           FEET.                                                                                                      HEIGHT
+ 611 25
+                                                                                                            2584
+6 HOLES M16 X 30 DEEP
+EQUALLY SPACED ON                                                          CRANKSHAFT
+                                                                                           280
+       16 HOLES M12 X 21 DEEP                                                                          646
+       EQUALLY SPACED AS SHOWN                                                                   39
+       ON
+                                          182 182         SUMP DRAIN PLUG                                   CLEARANCE REQUIRED TO
+                                      11.25                                                                 REMOVE FUEL FILTER
+4012-46TAG3A Tropical - Plan view of support pads, exhaust outlet flange and flywheel
+
+                                                                                                                                                                    10
+
+                                                                                                                                               15.7
+                                     22,5
+
+                                                        8 HOLES                                                                           22
+
+                                                        EQUALLY SPACED
+
+                                                        ON        356 PC
+
+     250                                                                                                                                                                                                            883
+
+406                                                                                                                                                                                                         787,65
+
+                                                                                                                                                                             571,6              787,40
+                                                                                                                                                                                        592
+
+                                                                   100.035                                                                                              498 571,5
+                                                                  100.000
+
+                                                                                                                                                                    CRANKSHAFT
+
+                                                                                                                                                                    DETAIL OF SAE 518 FLYWHEEL
+
+                      DETAIL OF EXHAUST OUTLET FLANGE                                                                                                               AND SAE 00 FLYWHEEL HOUSING
+                                     (B.S.10 TABLE D)
+                                          SCALE 1:5                                                                                                                 (METRIC TAPPINGS)
+
+                                                                                                                                                                             SCALE 1:5
+
+                                                                                                                                                     1326 REF
+
+                                                                                                                                              613.5                     300  300
+
+                                                                                                                                                                                                            100     52
+
+                                     1744
+
+                  70  60                                                                                                                         175.5
+                                 91                                                                                                                             98
+           500
+1000                  435REAR FACE FLYWHEEL HGS       8 HOLES 22                                                                              112.5                                                         985
+                                                                                                                       FRONT FACE C/CASE                  451                                                         1970
+
+                                            CRANKSHAFT
+                                     CL
+
+                      4                                                           135                                                                                                                  118
+                                        154                            221                                                                                              942
+
+                           PLAN VIEW OF SUPPORT PADS              6 HOLES 22
+   1                                                                        ENGINE            1500 RPM POWER           STANDBY
+
+                                                                                              1/3 (1/1 bandwidth)OCTAVE ANALYSIS
+
+                                                                            SITE
+
+                                                                            POSN. DBA         HZ       DB AT POSN …6…
+
+   Fan                                                                              1  114 31.5               90.2
+
+7                                                                        2          2  113 63                 101
+
+                                                                                    3  111 125                104
+
+                                                                                    4  110 250                112
+
+                                                                                    5  110.5 500              109
+
+                                                                                    6  111 1k                 107
+
+                                                                                    7  110.5      2k          104
+
+                                                                                    8  107 4k                 101
+
+                                                                                                  8k          100
+
+6                                                                        3                        16k         98
+
+                                                                            POSN. DBA             HZ DB AT POSN …6…
+
+                                                                                    1  114 31.5               90.9
+
+                                                                                    2  113 63                 101
+
+                                                                                    3  111 125                104
+
+                                                                                    4  110 250                110
+
+                                                                                    5  110 500                109
+
+                                                                                    6  111 1k                 106
+
+5                                                                        4          7  110 2k                 103
+
+                                                                                    8  107 4k                 100
+
+                                                                                                  8k          99
+
+                                                                                                  16k         98
+
+                                            8                               POSN. DBA             HZ DB AT POSN …6…
+
+Noise Levels                                                                        1  114 31.5               91
+The figures for total noise levels are typical for an engine running at
+Standby Power rating in a semi-reverberant environment and                          2  113 63                 101
+measured at a distance of one metre from the periphery of the
+engine.                                                                             3  111 125                104
+
+Total Noise Level                                                                   4  110 250                110
+Sound pressure level re: -20x10 Pa
+ Ambient noise level 79 dBA                                                         5  110 500                109
+Octave analysis performed at the position of maximum noise.
+                                                                                    6  111 1k                 106
+
+                                                                                    7  110 2k                 103
+
+                                                                                    8  107 4k                 100
+
+                                                                                                  8k          99
+
+                                                                                                  16k         98
+
+                                                                            AMBIENT NOISE…79……….DBA
+Typical load acceptance (cold)
+
+                                  Initial load acceptance        2nd load application immediately after engine has
+                          when engine reaches rated speed                         recovered to rated speed
+              (15 seconds maximum after engine starts to crank)
+                                                                        (5 seconds after initial load application)
+
+ Engine type   Prime  Load kWe  Transient  Frequency              Prime  Load kWe  Transient  Frequency
+4012-46TAG3A  power%      nett  frequency   recovery             power%      nett  frequency   recovery
+                                deviation                                          deviation
+                                               time                                               time
+                                     %      seconds                                     %      seconds
+
+              63      860       ≤ 10       5                     37      505       ≤ 10       5
+
+The above figures were obtained under test conditions as follows:
+Engine block temperature .. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 40 °C
+Ambient temperature . ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 25 °C
+Governing mode ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. Isochronous
+Alternator inertia. ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... . 50 kgm²
+Under frequency roll off (UFRO) point set to ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... 49,5
+UFRO rate set to ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. 16 v/hz
+LAM on / off ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... .. on
+All tests were conducted using an engine installed and serviced to Perkins Engines Company Limited recommendations.
+Applied load is a percentage of generator electrical output efficiency as published in the general installation section of this data sheet.
+The information given on this Technical Data Sheet is for standard engines, and for guidance only. For ratings other than those
+shown contact Perkins Engines Company Limited, Stafford.
+4000 Series                                                                           4012-46TAG3A
+
+@Perkins®                                                             Distributed by                Publication No. TPD1587E, Issue 6. August 2009 © Perkins Engines Company Limited.
+
+Perkins Engines Company Limited
+Peterborough PE1 5NA United Kingdom
+Telephone +44 (0) 1733 583000
+Fax +44 (0) 1733 582240
+www.perkins.com
+
+All information in the document is substantially correct at the time
+of printing but may be subsequently altered by the company.
+

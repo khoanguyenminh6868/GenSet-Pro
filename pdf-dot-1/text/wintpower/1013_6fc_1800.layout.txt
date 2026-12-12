@@ -1,0 +1,139 @@
+                                                          Engine Datasheet BF6M1013FC 1800-min-1
+
+Engine                                                             BF6M1013FC  BF6M1013FC
+Type
+                                                          [min-1]   1800        1800
+Speed                                                       [Hz]      60          60
+Net frequency                                                        LTP         LTP
+Power standard                                               [l]     G2          G3
+Power level                                                [mm]
+Exhaust emission standard                                  [mm]    COM II      COM II
+General                                                    [bar]
+Aspiration                                                 [m/s]   Turbo, CAC  Turbo, CAC
+No of cylinders
+Configuration                                               [%]    6                      6
+Injection system                                            [%]
+Displacement                                                       in-line     in-line
+Bore                                                      [kg m²]
+Stroke                                                    [kg m²]  single injection pumps
+Compression ratio
+Mean effective pressure                                     [%]    7.15        7.15
+Piston speed                                              [dB(A)]
+Rotation (looking at flywheel)                            [dB(A)]  108         108
+No of teeth on flywheel ring gear
+Governor performance                                        [kg]   130         130
+                                                            [kg]
+     Speed droop (static) mech. gov.                               19                     19
+     Speed droop (static) electr. gov.(EMR/DDE)              [l]
+Governing standards                                        [bar]   19.0        21.0
+   to ISO 8528 Parts 1 and 5                               [bar]
+Moment of inertia                                           [°C]   7.8         7.8
+     Engine without flywheel                               [kW]
+     Flywheel (standard genset spec.)                      [kW]    ccw         ccw
+     Max. step load acceptance, 1st step                   [kW]
+     Sound power at full load,incl. cooling system5        [kVA]   129         129
+     Sound press.(1m average,full load), incl.cool.syst.   [kW]
+Weight                                                     [kW]    4 - 5       4 - 5
+     Engine dry, w/o cooling system                                0 - 3       0 - 3
+     Engine with cooling system
+Lubrication system                                                 G2          G2
+     Oil specification
+     Oil consumption (as % of fuel consumption)                    0.23        0.23
+     Oil capacity (sump)                                            2.6         2.6
+     Min. oil pressure (warning)                                     ❃           ❃
+     Min. oil pressure (shut down)                                 113.1       113.1
+     Max. permissible oil temperature(oil pan)                     99.1        99.1
+Output
+Gross output(LTP or StandBy Power)1                                708         708
+Fan reduction
+Net flywheel                                                       785         785
+Electrical output2
+Gross output(PRP or Prime Power)1a                                      TR0199-99-3002/6
+Gross output(Continous Power))1b
+                                                                   0.3         0.3
+
+                                                                   31          31
+
+                                                                   2.9         2.9
+
+                                                                   2.2         2.2
+
+                                                                   130         130
+
+                                                                    204        224.9
+                                                                   12.4        12.4
+                                                                   191.6       212.5
+                                                                    230         245
+                                                                    186         204
+                                                                    169         186
+                                                            Engine Datasheet BF6M1013FC 1800-min -1
+
+Engine                                                                BF6M1013FC  BF6M1013FC
+Type
+                                                              [l/h]    13.0             13.9
+Fuel System                                                   [l/h]    23.3            25.8
+Fuel consumption                                              [l/h]    34.5            38.5
+25% load3                                                     [l/h]    46.6            53.0
+50% load3                                                   [g/kWh]     237            231.0
+75% load3                                                   [g/kWh]     213            215.0
+100% load3                                                  [g/kWh]     210            214.0
+25% load                                                    [g/kWh]     213            221.0
+50% load                                                       [m]       ❃
+75% load                                                                                 ❃
+100% load                                                     [°C]      105
+Max. suction head of fuel feed pump                           [bar]    0.35             105
+Cooling System                                                [°C]      108             0.35
+General engine cooling data                                   [°C]      110             108
+                                                              [°C]      83              110
+     Max.perm.coolant outlet temperature                      [°C]      98               83
+     Max. perm. flow resistance (cool. syst. and piping)     [m3/h]    13.1              98
+     Max.temperature of coolant (warning)                     [bar]     0.3             13.1
+     Max. temperature of coolant (shutdown)                   [°C]      40              0.3
+     Temperature at which thermostat starts to open                                      40
+     Temperature at which thermostat is fully open              [l]     9.8
+     Delivery of coolant pump                                   [l]    27.3             9.8
+     Min. pressure before coolant pump                        [°C]      57              27.3
+     Temperature at CAC outlet at standard conditions         [kW]     12.4              52
+DEUTZ Cooling System                                         [m3/h]   14760             12.4
+     Coolant capacity (engine)                              [ mbar ]    2.0           14760
+     Coolant capacity (incl. cooling unit)                                              2.0
+     Air to boil (max. permissible cool. air temp. at fan)    [kW]     95.9
+     Fan power consumption4                                   [kW]     46.8            109.8
+     Cooling air flow                                         [kW]     20.0             50.9
+     Air pressure loss, external                                                        22.5
+Heat Balance                                                [mbar]      25
+     Heat dissipation (engine radiator)6                     [m3/h]   931.4              25
+     Heat dissipation (CAC)                                 [mbar]                      946
+     Heat dissipation (convection)                            [ºC]      30               30
+Inlet / Exhaust Data                                         [m3/h]    515              530
+Max. intake depression (Switch setting)                      [mm]     2526             2666
+Combustion air volume                                                    ❃               ❃
+Max. exhaust back pressure
+Max. exhaust gas temperature
+Exhaust gas flow (at above temp)
+Exhaust flange / pipe diameter
+                   Engine Datasheet BF6M1013FC 1800-min -1
+
+Engine              [V]  BF6M1013FC                                                                                                     BF6M1013FC
+Type               [kW]
+                    [A]         24                                                                                                             24
+Electrical System  [Ah]          6                                                                                                              6
+Voltage                         35                                                                                                             35
+Starter                       2*100                                                                                                          2*100
+Alternator output
+
+Powers (kW) in accordance with DIN ISO 14396.
+1 Limited time power 100%, which is capable for up to 500 h/year of which maximum of 300 h/year is continuous running, not exceedable,
+but required power for governing purpose only has to be considered. Necessary supply of engine power usually 10% for governing
+purpose only.
+1a Prime power 100% , average power output ≤ 80%, no time limitation, plus 5% additional power for governing purpose only.
+1b Continuous power 100% , no time limitation, plus 10% power for governing purpose only.
+2 Ratings in accordance with ISO 8525 LTP. Alternator efficiency please see datasheet. 1500 min-1 = kVA, 1800 min-1 = kWe
+3 At calorific value 42700 kJ/kg + 5 %, density 0.835 kg/dm3, temperature 280 K.
+4 Technical data and max. permissible torque for fan drive see data sheet.
+5 Sound power values measured in accordance with ISO 6798.
+6 The heat quantities are valid for the dimensioning of the cooling system.
+They are given for the engine with the highest fuel consumption.
+For further application guidance see DEUTZ Installation Manual.
+All data are provided for informational purposes only and are subject to amendment.
+

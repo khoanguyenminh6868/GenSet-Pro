@@ -1,0 +1,266 @@
+DOOSAN INFRACORE GENERATOR ENGINE
+
+DP158LD
+
+ Ratings   Gross Engine Output             Net Engine Output
+( kWm/PS)    - without Cooling Fan           - with Cooling Fan
+
+           Standby                  Prime  Standby      Prime
+
+1500rpm(50Hz) 510/693 464/630              494/672 448/609
+
+1800rpm(60Hz) 556/756 505/687              552/750 481/654
+
+* 50Hz : DP158LDF, 60Hz : DP158LDS
+
+Ratings Definitions
+The power ratings of Emergency Standby and Prime are in accordance with ISO 8528.
+Fuel Stop power in accordance with ISO 3046.
+Electric power(kWe) should be estimated by considering generator efficiency, cooling fan power loss and
+power derating due to altitude and ambient temperature.
+
+STANDBY POWER RATING is applicable for supplying emergency power for the duration of the utility power outage.
+No overload capability is available for this rating. A standby rated engine should be sized for a maximum of an 70% average
+load factor and 200 hours of operation per year. This includes less than 25 hours per year at the Standby Power rating.
+
+PRIME POWER RATING is available for an unlimited of hours per year in variable load application. Variable load should not
+exceed a 70% average of the Prime Power rating during any operating period of 24 hours. The Total operating time at 100%
+Prime Power shall not exceed 500 hours per year. A 10% overload capability is available for a period of 1 hour within
+a 12 hour period of operation. Total operating time at the 10% overload power shall not exceed 25 hours per year.
+
+◎ GENERAL ENGINE DATA                                   DP158LD
+ㅇEngine Model                                           4-Cycle, V-type, 8-Cylinder, Turbo charged & intercooled (air to air)
+ㅇEngine Type                                            128 x 142 mm
+ㅇBore x stroke                                          14.618 liters
+ㅇDisplacement
+ㅇCompression ratio                                      15 : 1
+ㅇRotation                                               Counter clockwise viewed from Flywheel
+ㅇFiring order                                           1-5-7-2-6-3-4-8
+ㅇInjection timing                                       23˚±1˚ BTDC @ 1800 rpm, 18˚±1˚ BTDC @ 1500 rpm,
+ㅇDry weight                                             1155 kg (with fan)
+ㅇDimension (LxWxH)                                      1,274 x 1,138 x 1,207 mm
+ㅇFly wheel housing                                      SAE NO.1M
+ㅇFly wheel                                              Clutch NO.14M
+ㅇNumber of teeth on flywheel                            160
+
+◎ ENGINE MOUNTING                                       1,325 N.m
+ㅇMaximum Bending Moment at Rear Face to Block
+
+◎ EXHAUST SYSTEM                                        5.9 kPa
+ㅇMaximum Back Pressure
+                                                        2.16 kPa
+◎ AIR INDUCTION SYSTEM                                  6.23 kPa
+ㅇMaximum Intake Air Restriction                         0.125 kPa
+
+    . With Clean Filter Element
+    . With Dirty Filter Element
+ㅇMax. static pressure after Radiator
+
+Printed in November 2013_Large Engine F＆A Part_DP158LD
+◎ COOLING SYSTEM
+
+    Water circulation by centrifugal pump on engine.    Fresh water forced circulation
+ㅇCooling method
+
+ㅇCoolant capacity                                       Engine Only : Approx. 20 lit, With Radiator(*Air On 43℃) : Approx 79 lit.
+
+ㅇCoolant flow rate                                      660 liters / min @ 1800 rpm, 550 liters / min @ 1500 rpm,
+
+ㅇPressure Cap                                           Max. 49 kPa
+
+ㅇWater Temperature
+
+- Maximum for standby and Prime                         103℃
+
+- Before start of full load                             40.0℃
+
+ㅇWater pump                                             Centrifugal type driven by belt
+
+ㅇThermostat Type and Range                              Wax – pellet type, Opening temp. 71°C , Full open temp. 85°C
+
+ㅇCooling fan                                            Blower type, plastic , 915 mm diameter, 7 blade
+
+ㅇMax. external coolant system restriction               Not available
+
+* Two radiator options are provided, based on allowable maximum Air temperature On radiator inlet (Air On) : Air On 43°C / Air On 52°C
+- ATB(Ambient Temperature before Boiling) of generator set varies depending on the engine room ventilation design, even if the same radiator applied.
+
+Adequate selection of radiator options by means of the cooling test is highly recommended, and generator set makers are responsible for the selection.
+
+◎ LUBRICATION SYSTEM
+
+Force-feed lubrication by gear pump, lubricating oil cooling in cooling water circuit of engine.
+
+ㅇLub. Method                                            Fully forced pressure feed type
+
+ㅇOil pump                                               Gear type driven by crank-shaft gear
+
+ㅇOil filter                                             Full flow, cartridge type
+
+ㅇOil capacity                                           Max. 22 liters , Min. 13 liters
+
+ㅇLub oil pressure                                       Idle Speed : Min 100 kPa
+
+                                                        Governed Speed : Min 250 kPa
+
+ㅇMaximum oil temperature                                120℃
+
+ㅇAngularity limit                                       Front down 10 deg , Front up 10 deg , Side to side 22.5 deg
+
+ㅇLubrication oil                                        Refer to Operation Manual
+
+◎ FUEL SYSTEM
+
+Bosch type in-line pump with integrated, electromagnetic actuator.
+
+ㅇInjection pump                                         Bosch in-line "P" type
+
+ㅇGovernor                                               Electric type
+
+ㅇSpeed drop                                             G3 Class ( ISO 8528 )
+
+ㅇFeed pump                                              Mechanical type in injpump.
+
+ㅇInjection nozzle                                       Multi hole type
+
+ㅇOpening pressure                                       28 MPa
+
+ㅇFuel filter                                            Full flow, cartridge type with water drain valve.
+
+ㅇMaximum fuel inlet restriction                         30 kPa
+
+ㅇMaximum fuel return restriction                        60 kPa
+
+ㅇFuel feed pump Capacity                                315 liters / hr
+
+ㅇUsed fuel                                              Diesel fuel oil
+
+◎ ELECTRICAL SYSTEM                                     27.5V x 45A alternator
+ㅇBattery Charging Alternator                            Built-in type IC regulator
+ㅇVoltage regulator                                      24V x 7.0 kW
+ㅇStarting motor                                         24V
+ㅇBattery Voltage                                        2 x 200 Ah (recommended)
+ㅇBattery Capacity                                       Block heater
+ㅇStarting aid (Option)
+
+Printed in November 2013_Large Engine F＆A Part_DP158LD
+◎ VALVE SYSTEM                                          Overhead valve type
+ㅇ Type                                                  Intake 1, exhaust 1 per cylinder
+ㅇ Number of valve                                       Intake 0.25 mm , Exhaust 0.35 mm
+ㅇ Valve lashes at cold
+ㅇ Valve timing                                          Opening          Close
+                                                        24 deg. BTDC     36 deg. ABDC
+  -. Intake valve                                       63 deg. BBDC     27 deg. ATDC
+  -. Exhaust valve
+
+◎ PERFORMANCE DATA                                          Prime Power                   Standby Power
+
+ㅇGoverned Engine speed           rpm                        1500      1800                1500   1800
+
+ㅇEngine Idle Speed               rpm                        800       800                 800    800
+
+ㅇOver speed limit                rpm                        1650      1980                1650   1980
+
+ㅇGross Engine Power Output       kW                         464       505                 510    556
+
+                                 PS                         630       687                 693    756
+
+ㅇBreak Mean effective pressure   MPa                        2.53      2.30                2.78   2.53
+
+ㅇMean Piston Speed               m/s                        7.1       8.5                 7.1    8.5
+
+ㅇFriction Power                  kW                         32        44                  32     44
+
+                                 PS                         43.5      59.8                43.5   59.8
+
+ㅇ Specific fuel consumption
+
+25% load                         liters/hr                  30.3      35.2                32.3   37.4
+
+50% load                         liters/hr                  55.1      62.3                60.9   68.1
+
+75% load                         liters/hr                  83.4      92.9                91.1   101.0
+
+100% load                        liters/hr                  115.1     127.1               127.8  139.6
+
+ㅇMaximum Lube oil consumption    g/h                        441       481                 485    529
+
+ㅇFan Power                       kW                         16        24                  16     24
+
+ㅇSound Pressure at 1m from the each side of Cylinder Block
+
+(without Fan)                    dB(A)                      97.65     100.33              97.65  100.33
+
+The all data and the specific fuel consumption are based on ISO 3046/1, Standard reference conditions are in accordance
+
+with 298 K(25˚ Celsius) air temperature, 100kPa(1000mbar) air pressure, 60% relative humidity, 110m(361ft) altitude.
+
+◎ Engine Data with Dry Type Exhaust Manifold
+
+ㅇ Intake Air Flow                m3/min                     30.8      34.2                33.1   36.6
+
+ㅇExhaust gas temp. after turbo.  °C                         536       539                 561    567
+
+ㅇExhaust Gas Flow                m3/min                     90        100                 98     108
+
+ㅇHeat Rejection to Exhaust       kW                         426       470                 473    517
+
+ㅇHeat Rejection to Coolant       kW                         204       225                 226    247
+
+ㅇHeat Rejetion to Intercooler    kW                         104       115                 115    126
+
+ㅇRadiated Heat to Ambient        kW                         43        48                  48     52
+
+ㅇCooling water circulation       liters/min                 590       660                 590    660
+
+ㅇCooling fan air flow            m3/min                     700       850                 700    850
+
+Printed in November 2013_Large Engine F＆A Part_DP158LD
+◎ DERATING FROM ISO 3046 STANDARD CONDITIONS
+
+The maximum power is the STANDBY rating when assessing derate prameters.
+
+Ambient temperature is air inlet temperature.
+
+Derate(%                       (Ambient Temp)           Derate(%                             (Ambient Temp)
+35% )                                                   35% )
+                         (52℃)(45℃) (38℃)                                            (52℃)(45℃)(38℃)
+                                                        30% 1800RPM                                      (30℃)
+30% 1500RPM                                    (30℃)                                                     (25℃)
+25%                                            (25℃)    25%
+
+20%                                                     20%
+
+15%                                                     15%
+
+10%                                                     10%
+
+5%                                                      5%
+
+0%        500 1000 1500 2000 2500 3000 3500 4000        0%        500 1000 1500 2000 2500 3000 3500 4000
+
+       0                Altitude (m)                           0                Altitude (m)
+
+◎ ENGINE DIMENSION
+
+◆ CONVERSION TABLE                                      lb/ft = N.m x 0.737
+ in. = mm x 0.0394                                      U.S. gal = lit. x 0.264
+ PS = kW x 1.3596                                       kW = 0.2388 kcal/s
+ psi = kg/cm2 x 14.2233                                 lb/PS.h = g/kW.h x 0.00162
+ in3 = lit. x 61.02                                     cfm = m3/min x 35.336
+ hp = PS x 0.98635                                      MPa = kPa x 1000 = bar x 10
+ lb = kg x 2.20462
+ kW = kcal/sec x 0.239
+
+                                                         Doosan Infracore Co., Ltd.
+                                                         21st Floor, Doosan Tower, 18-12, Euljiro 6-ga,
+                                                         Jung-gu, Seoul, Korea.
+
+                                                         TEL : +82-2-3398-8578 / FAX : +82-2-3398-8509
+                                                         E-mail : enginesales@doosan.com
+                                                         Web site : www.doosaninfracore.com
+
+                                                        ※ Specifications are subject to change without prior notice.
+
+Printed in November 2013_Large Engine F＆A Part_DP158LD
+
