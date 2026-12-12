@@ -104,12 +104,12 @@ const plain = (s) => s.toLowerCase().replace(/[^a-z0-9%]/g, "");
 const dist = (a, b) => { let r = [...Array(b.length + 1).keys()]; for (let i = 1; i <= a.length; i++) { let p = r[0]; r[0] = i; for (let j = 1; j <= b.length; j++) { const q = r[j]; r[j] = Math.min(r[j] + 1, r[j - 1] + 1, p + (a[i - 1] === b[j - 1] ? 0 : 1)); p = q; } } return r[b.length]; };
 
 // Xếp các ô thành một ảnh dọc, đọc một lần, trả chữ của từng ô (ô nhiều dòng nối bằng dấu cách).
-async function readCells(cells, [k, how, sx = 1], dir) {
+async function readCells(cells, [k, how, sx = 1], dir, keep = null) {
   const parts = cells.map((c) => trim(cut(c.im, c.box, k, how, sx))), pad = Math.round(40 * k), w = Math.max(...parts.map((p) => p.w)) + 2 * pad;
   const h = parts.reduce((a, p) => a + p.h + pad, pad), big = { w, h, d: new Uint8Array(w * h).fill(255) };
   let y = pad; const at = parts.map((p) => { for (let r = 0; r < p.h; r++) big.d.set(p.d.subarray(r * p.w, (r + 1) * p.w), (y + r) * w + pad); const s = [y, y + p.h]; y += p.h + pad; return s; });
   const f = path.join(dir, `m${k}${how}${sx}.pgm`); pgmFile(f, big);
-  if (process.env.OCR_KEEP) fs.copyFileSync(f, path.join(process.env.OCR_KEEP, `${cells.length}-${path.basename(f)}`));
+  if (keep && k === 1 && !how && sx === 1) fs.copyFileSync(f, path.join(keep, `cells-${cells.length}.pgm`));
   const ws = await tess(f, 6);
   return at.map(([a, b]) => { const ls = new Map(); for (const v of ws) if (v.y + v.h / 2 >= a - pad / 2 && v.y + v.h / 2 < b + pad / 2) (ls.get(v.line) || ls.set(v.line, []).get(v.line)).push(v); return [...ls.values()].sort((p, q) => p[0].y - q[0].y).map((l) => l.map((v) => v.t).join(" ")).join(" ").trim(); });
 }
@@ -124,7 +124,11 @@ export async function readSheet(pdf, template, keep = null) {
     for (const p of T.pages) {
       await run("pdftoppm", ["-r", String(DPI), "-gray", "-singlefile", "-f", String(p), "-l", String(p), pdf, path.join(dir, `p${p}`)]);
       ims[p] = pgm(fs.readFileSync(path.join(dir, `p${p}.pgm`)));
-      if (keep) await run("pdftoppm", ["-r", String(DPI), "-gray", "-png", "-singlefile", "-f", String(p), "-l", String(p), pdf, path.join(keep, `p${p}`)]);
+      // Ảnh cắt từng khối bảng (để nhìn mắt), không cắt nguyên trang.
+      if (keep) for (const [j, b] of T.blocks.entries()) if (b.page === p) {
+        const im = ims[p], x0 = Math.round((b.x[0] - 0.02) * im.w), y0 = Math.round((b.y - 0.01) * im.h), x1 = Math.round(Math.min(0.99, Math.max(...b.cols.flat()) + 0.02) * im.w), y1 = Math.round((b.y + b.n * b.pitch + 0.01) * im.h);
+        await run("pdftoppm", ["-r", String(DPI), "-gray", "-png", "-singlefile", "-f", String(p), "-l", String(p), "-x", String(x0), "-y", String(y0), "-W", String(x1 - x0), "-H", String(y1 - y0), pdf, path.join(keep, `b${j}-p${p}-x${x0}-y${y0}`)]);
+      }
     }
     const box = (b, i, [l, r]) => { const im = ims[b.page]; return [l * im.w + 3, (b.y + i * b.pitch) * im.h + 5, r * im.w - 3, (b.y + (i + 1) * b.pitch) * im.h - 4]; };
     for (const b of T.blocks) for (let i = 0; i < b.n; i++) labels.push({ b, i, im: ims[b.page], box: box(b, i, b.x) });
@@ -135,7 +139,7 @@ export async function readSheet(pdf, template, keep = null) {
       colsOf(row, b).forEach((c, i) => cells.push({ key: row.key, i, form: row.key === "power" ? PAIR : row.form, im: ims[b.page], box: box(b, hit[0].l.i, c) }));
     }
     if (cells.length) {
-      const passes = await Promise.all(PASSES.map((p) => readCells(cells, p, dir))), s = (x) => x.replace(/\s+/g, "");
+      const passes = await Promise.all(PASSES.map((p) => readCells(cells, p, dir, keep))), s = (x) => x.replace(/\s+/g, "");
       cells.forEach((c, j) => {
         const all = passes.map((p) => p[j]), good = all.filter((x) => c.form.test(s(x)) || c.form.test(x)), votes = new Map();
         for (const x of good) votes.set(s(x), [...(votes.get(s(x)) || []), x]);

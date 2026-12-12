@@ -39,6 +39,7 @@ try {
     const sm = await get(`${BASE}/sitemap.xml`, "html");
     if (!sm.buf) throw new Stop(`sitemap trả ${sm.status}`);
     const urls = new Map([...sm.buf.toString("utf8").matchAll(/<loc>\s*([^<]+?_(p\d+)\.html)\s*<\/loc>/g)].map((m) => [m[2], m[1]]));
+    fs.writeFileSync(path.join(out, "_sitemap.tsv"), [...urls].map(([id, u]) => `${id}\t${u}`).join("\n") + "\n");
     for (const id of todo) {
       const t0 = Date.now(), url = urls.get(id);
       if (!url) { status.failed.push({ id, why: "không có trong sitemap" }); continue; }
