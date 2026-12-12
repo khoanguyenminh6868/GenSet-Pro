@@ -121,8 +121,45 @@ async function gensetOf(req, res, q) {
   return res.json(x ? gensetModelOf(x, x.models?.[q.key], q.key, "doc") : null);
 }
 
+// Chi tiết một tổ máy (to-may-tach-dong-co PR 2, Khoa 12/12/2026): thông số chuẩn của ĐÚNG động cơ / đầu phát / BĐK lắp kèm, tải khi
+// mở chi tiết. GET ?part=engine|alternator|controller&key=<khoá danh mục> (không `fields`) → { id, hash, key, model, make, suppliers,
+// fields } | null: MỘT doc (`id=eq.`, không `in.()`), mọi trường, mỗi mục giữ như KEEP (không `raw`, `src`, `ids`, `maker`).
+// `suppliers` = id các NCC của doc (trang kiểm dấu phiên bản riêng các NCC đó). Cỡ doc đã cắt (đo 12/12/2026, mọi NCC): động cơ trung vị
+// 0,4 KB / tối đa 3,9 KB; đầu phát 0,2 / 25 KB; BĐK 0,2 / 11 KB.
+const ONE_PARTS = new Set(["engine", "alternator", "controller"]);
+export function partQueryOf(q) {
+  const part = String(q.part ?? ""), key = String(q.key ?? "");
+  if (!ONE_PARTS.has(part)) return { error: "part" };
+  if (!key || key.length > 200 || /[\u0000-\u001f]/.test(key)) return { error: "key" };
+  const id = `${part}:${key}`;
+  return { part, key, id, qs: `select=id,hash,model:data->model,make:data->make,suppliers:data->suppliers,fields:data->fields&id=eq.${encodeURIComponent(id)}&hash=neq.gone` };
+}
+export function partDocOf(x, part, key) {
+  if (!x || !x.fields || typeof x.fields !== "object") return null;
+  const fields = {};
+  for (const [f, items] of Object.entries(x.fields)) if (Array.isArray(items)) fields[f] = items.map((it) => slim(it));
+  return { id: x.id, hash: x.hash, part, key, model: x.model ?? null, make: x.make ?? null, suppliers: Array.isArray(x.suppliers) ? x.suppliers : [], fields };
+}
+async function partOf(req, res, q) {
+  let r;
+  try {
+    r = await fetch(`${SB_URL}/rest/v1/spec_std?${q.qs}`, { headers: { apikey: process.env.SUPABASE_ANON_KEY, Authorization: req.headers.authorization } });
+  } catch (e) { return res.status(502).json({ error: `read ${e.message}` }); }
+  if (!r.ok) return res.status(r.status === 401 ? 401 : 502).json({ error: `read ${r.status}` });
+  const rows = await r.json().catch(() => null);
+  if (!Array.isArray(rows)) return res.status(502).json({ error: "read body" });
+  res.setHeader("Cache-Control", "no-store");
+  return res.json(rows.length ? partDocOf(rows[0], q.part, q.key) : null);
+}
+
 export default async function handler(req, res) {
   if (req.method !== "GET") return res.status(405).end();
+  if (ONE_PARTS.has(req.query?.part) && req.query.key != null && req.query.fields == null) {
+    const q = partQueryOf(req.query);
+    if (q.error) return res.status(400).json({ error: q.error });
+    if (!/^Bearer\s+\S/i.test(req.headers.authorization || "")) return res.status(401).json({ error: "token" });
+    return partOf(req, res, q);
+  }
   if (req.query?.part === "genset" && (req.query.sid != null || req.query.key != null)) {
     const q = gensetQueryOf(req.query);
     if (q.error) return res.status(400).json({ error: q.error });

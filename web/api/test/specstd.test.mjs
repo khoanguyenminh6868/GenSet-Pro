@@ -170,3 +170,36 @@ test("Tổ máy: sid / key sai → 400 không đọc; thiếu token 401; Supabas
   db.override = async (req) => (req.u.pathname === "/rest/v1/spec_std" ? new Response("x", { status: 500 }) : null);
   assert.equal((await get({ part: "genset", sid: "ok", key: "X" })).statusCode, 502);
 });
+
+// Chi tiết tổ máy (to-may-tach-dong-co PR 2): MỘT doc động cơ / đầu phát / BĐK theo khoá, mọi trường, mục cắt như KEEP.
+const EDOC = { id: "engine:4B39G1", hash: "he", model: "4B3.9-G1", make: "Cummins", suppliers: ["a", "b"],
+  fields: { cylinders: [{ value: 4, suppliers: 21, ids: ["a"], raw: "4 SRCQ", src: { supplierId: "a", n: 1 }, maker: true }], displacement: [{ value: 3.9, unit: "L", suppliers: 11 }], bad: "x" } };
+test("Bộ phận: ?part=engine&key= (không fields) → một doc theo id=eq., mọi trường, bỏ raw / src / ids / maker", async () => {
+  db.override = async (req) => (req.u.pathname === "/rest/v1/spec_std" ? new Response(JSON.stringify([EDOC]), { status: 200 }) : null);
+  const r = await get({ part: "engine", key: "4B39G1" });
+  assert.equal(r.statusCode, 200);
+  assert.deepEqual(r.jsonBody, { id: "engine:4B39G1", hash: "he", part: "engine", key: "4B39G1", model: "4B3.9-G1", make: "Cummins", suppliers: ["a", "b"],
+    fields: { cylinders: [{ value: 4, suppliers: 21 }], displacement: [{ value: 3.9, unit: "L", suppliers: 11 }] } });
+  const p = new URLSearchParams(reads().at(-1).search);
+  assert.equal(p.get("select"), "id,hash,model:data->model,make:data->make,suppliers:data->suppliers,fields:data->fields");
+  assert.equal(p.get("id"), "eq.engine:4B39G1");
+  assert.equal(p.get("hash"), "neq.gone");
+  assert.equal(reads().length, 1);
+  // Khoá có dấu phẩy / "★" / "/": một id (eq.), không tách như in.().
+  await get({ part: "controller", key: "HGM9510,X★/1" });
+  assert.equal(new URLSearchParams(reads().at(-1).search).get("id"), "eq.controller:HGM9510,X★/1");
+  db.override = async (req) => (req.u.pathname === "/rest/v1/spec_std" ? new Response("[]", { status: 200 }) : null);
+  assert.equal((await get({ part: "alternator", key: "KHONG" })).jsonBody, null);
+});
+test("Bộ phận: part / key sai → 400 không đọc; thiếu token 401; Supabase 401 / lỗi → 401 / 502; có fields thì vẫn là truy vấn nhóm", async () => {
+  for (const q of [{ part: "genset2", key: "X" }, { part: "engine", key: "" }, { part: "engine", key: "x".repeat(201) }, { part: "engine", key: "a\u0001b" }])
+    assert.equal((await get(q)).statusCode, 400, JSON.stringify(q));
+  assert.equal((await get({ part: "engine", key: "X" }, null)).statusCode, 401);
+  assert.equal(reads().length, 0);
+  db.override = async (req) => (req.u.pathname === "/rest/v1/spec_std" ? new Response("x", { status: 401 }) : null);
+  assert.equal((await get({ part: "engine", key: "X" })).statusCode, 401);
+  db.override = async (req) => (req.u.pathname === "/rest/v1/spec_std" ? new Response("x", { status: 500 }) : null);
+  assert.equal((await get({ part: "engine", key: "X" })).statusCode, 502);
+  db.override = async (req) => (req.u.pathname === "/rest/v1/spec_std" ? new Response("[]", { status: 200 }) : null);
+  assert.deepEqual((await get({ part: "engine", fields: "cylinders", key: "X" })).jsonBody, []);
+});

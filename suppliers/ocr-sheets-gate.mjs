@@ -17,7 +17,7 @@
 // dừng thì ghi `_cho-soat.json`: lượt kế chỉ chạy khi người soát xoá tệp này; thấy 1 số sai trong mẫu soát thì đổi tên thành `_dung.json`.
 import fs from "node:fs";
 import path from "node:path";
-import { TEMPLATES, plain, dist } from "./ocr-sheets.mjs";
+import { TEMPLATES, plain, dist, POWER_RATIO_WHY, POWER_ORDER_WHY } from "./ocr-sheets.mjs";
 
 const RAND_SHEETS = 3, RAND_CELLS = 30, MIN_PRINTED = 15, ALWAYS = [["coolant", 1], ["weight", 1]];
 // Hãng của tờ: ô hãng động cơ đã nhận, không có thì chữ trước "Engine" trong tiêu đề trang máy.
@@ -109,6 +109,8 @@ export function gateOf(recs, T, status, base, seed) {
   const full = (rec, why) => cellsOf(rec).forEach((c) => add(c, why));
   // 100 % ô eye (công suất tờ khác web) và ô định danh của tờ bị loại.
   for (const x of ok) for (const k of x.judge.eye ?? []) add({ id: x.id, key: "power", col: k === "standby" ? 2 : 1 }, "eye: công suất tờ khác web");
+  // Ô công suất bị `judge` bỏ vì kW / kVA lệch 0,8 hoặc PRP > ESP (giai đoạn 2 lượt 3, p274): soát ảnh, không lấy số khác thay.
+  for (const x of ok) for (const [k, col] of [["power", 1], ["power#2", 2]]) { const why = x.judge.drop?.[k] ?? ""; if (why.includes(POWER_RATIO_WHY) || why.includes(POWER_ORDER_WHY)) add({ id: x.id, key: "power", col }, `công suất bị bỏ: ${why.split(":")[0]}`); }
   for (const x of rejected) for (const c of cellsOf(x)) if (ID_KEYS.includes(c.key)) add(c, `tờ bị loại: ${x.judge.reject}`);
   // Soát lần 2 #1494 N3: tờ nhận theo đường C1 (model chưa đọc được, nhận nhờ công suất + Hz + mã động cơ / tiêu hao khớp trang;
   // tiêu hao trùng giữa hai máy cùng công suất có thật) → mọi ô định danh vào danh sách soát.

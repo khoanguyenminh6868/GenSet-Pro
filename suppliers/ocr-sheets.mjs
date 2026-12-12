@@ -371,6 +371,8 @@ export function rangeWhy(v, r, col, kW) {
 }
 // Mã động cơ trong tiêu đề trang máy Keypower ("KP-I25P 50Hz 20kW 25kVA ISUZU Engine JE493DB-02 Diesel Generator …").
 export const titleEngine = (title) => String(title ?? "").match(/Engine\s+(.+?)\s+(?:Diesel|Gas|Generator)\b/i)?.[1] ?? null;
+// Lý do bỏ ô công suất do phép chéo (chốt kiểm dò chữ này để đưa ô vào danh sách soát mắt).
+export const POWER_RATIO_WHY = "kW / kVA lệch hệ số 0,8 quá 2 %", POWER_ORDER_WHY = "công suất PRP lớn hơn ESP";
 const rowsOfTemplate = (template) => Object.fromEntries((TEMPLATES[template]?.blocks ?? []).flatMap((b) => b.rows.map((r) => [r.key, r])));
 export function judge(sheet, web, template = "keypower") {
   // Model in trên tờ phải đúng model của trang (điều phối 12/12/2026: p762 tờ KPX-I20P cho trang KPX-I25P → không nhận tờ).
@@ -455,6 +457,15 @@ export function judge(sheet, web, template = "keypower") {
   // Ô công suất in "NA" (không có công suất ở mức đó; p307, p756): để trống như ô "N/A" (soát #1483 N1). Phép so định danh ở
   // trên vẫn so "NA" của tờ với "NA" của trang.
   (keep.power ?? []).forEach((v, i) => { if (pairOf(v) === "NA") noCol("power", i, `tờ ghi "${v}": để trống như N/A`); });
+  // Giai đoạn 2 lượt 3 (12/12/2026, p274: 6 lượt OCR, thắng "8900/1125" thừa chữ số đầu, ảnh "900/1125"; ô `eye` nên lọt vào
+  // `keep`): ô "kW/kVA" phải có kW ≈ 0,8 × kVA (tờ in cosφ 0,8), cho lệch 2 % hoặc sai số làm tròn của chính hai số in (máy nhỏ
+  // in số nguyên: 9/11, 7/9). Lệch thì bỏ ô — KHÔNG lấy số web hay cột kia thay; chốt kiểm đưa ô vào danh sách soát. Tờ tự ghi
+  // sai (p781 "105/100", p101 "220/250") cũng bị bỏ. PRP không lớn hơn ESP (cả kW lẫn kVA): lệch thì bỏ cả hai cột.
+  // Không dùng số trong tên model (p1144 KPX-YC1875P in 1687.5 kVA: đúng ảnh mà sẽ bị bỏ oan).
+  const half = (s) => 0.5 * 10 ** -((String(s).split(".")[1] ?? "").length);
+  const kwKva = (v) => { const m = String(v ?? "").replace(/\s+/g, "").match(/^(\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/); return m ? { kw: Number(m[1]), kva: Number(m[2]), tol: Math.max(0.02 * 0.8 * Number(m[2]), half(m[1]) + 0.8 * half(m[2])) } : null; };
+  (keep.power ?? []).forEach((v, i) => { const p = kwKva(v); if (p && Math.abs(p.kw - 0.8 * p.kva) > p.tol) noCol("power", i, `${POWER_RATIO_WHY}: "${v}" (0,8 × ${p.kva} = ${+(0.8 * p.kva).toFixed(2)} kW): để trống, không lấy số web / cột kia, soát ảnh`); });
+  { const a = kwKva(keep.power?.[0]), c = kwKva(keep.power?.[1]); if (a && c && (a.kw > c.kw || a.kva > c.kva)) no("power", `${POWER_ORDER_WHY}: "${keep.power[0]}" > "${keep.power[1]}": để trống cả hai cột, soát ảnh`); }
   // Kiểu xếp xi lanh trái với mã động cơ / số xi lanh (soát #1483 N2: p307 tờ in "Vertical in-line" cho 20V4000): thẳng hàng mà
   // mã động cơ của trang có dạng "20V4000" / "12V 4000" hoặc tờ ghi ≥ 10 xi lanh; chữ V mà số xi lanh lẻ → để trống.
   if (keep.layout) {
