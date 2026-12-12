@@ -306,6 +306,16 @@ test("tìm thầu: gói đã có trong feed với chữ ký trùng PowerShell (M
   assert.deepEqual(r.changed, [], "chữ ký của search-extract.js khớp Merge-GenBidFeed.ps1 (giờ VN đổi ra UTC, tên gộp khoảng trắng, gói huỷ)");
 });
 
+test("tìm thầu: investorCode (bỏ tiền tố vn) được lưu vào gói nhưng KHÔNG đổi chữ ký: gói cũ không bị coi là sửa đổi", async () => {
+  const withCode = [{ ...ROW_268027, investorCode: "vn0100000001" }, { ...ROW_CANCELLED, investorCode: "z000055565" }]; // mã GIẢ
+  const same = await runSnippet("search-extract.js", searchPage(withCode), { __KNOWN__: JSON.stringify(PS_SIG) });
+  assert.deepEqual(same.changed, [], "thêm investorCode không đổi sig");
+  const r = await runSnippet("search-extract.js", searchPage(withCode), { __KNOWN__: "{}" });
+  assert.deepEqual(r.changed.map((t) => t.investorCode), ["0100000001", "z000055565"]);
+  const none = await runSnippet("search-extract.js", searchPage([ROW_268027]), { __KNOWN__: "{}" });
+  assert.equal("investorCode" in none.changed[0], false); // trang không có mã thì không thêm trường rỗng
+});
+
 test("tìm thầu: gói mới / chữ ký khác thì đủ trường feed; giờ VN sang UTC; Đã hủy TBMT (DHTBMT) thành cancelled; link bước TBMT", async () => {
   const r = await runSnippet("search-extract.js", searchPage([ROW_268027, ROW_CANCELLED]), { __KNOWN__: JSON.stringify({ IB2400268027: "cu" }) });
   assert.equal(r.changed.length, 2);
