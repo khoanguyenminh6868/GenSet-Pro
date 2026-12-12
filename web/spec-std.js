@@ -439,7 +439,7 @@
   // ở `cond.op` / `cond.pm`. Thiếu đơn vị / điều kiện thì ghi rõ "nguồn không ghi …". Mục hỏng (giá trị không là số / khoảng / mảng
   // số) → null = model giữ đường cũ. Không quy đổi, không chọn "số đầu" (`top` rỗng: mọi số hiện ngang nhau).
   const FIG_RATING = { prime: "liên tục (prime)", standby: "dự phòng (standby)" };
-  const FIG_MISS = { unit: "nguồn không ghi đơn vị", rating: "nguồn không ghi mức công suất", hz: "nguồn không ghi tần số", ambiguous: "một ô ghi nhiều số, chưa rõ số nào của điều kiện nào", unitDoubt: "chưa đọc được: đơn vị nghi sai ở nguồn" };
+  const FIG_MISS = { unit: "nguồn không ghi đơn vị", rating: "nguồn không ghi mức công suất", hz: "nguồn không ghi tần số", enclosure: "nguồn không ghi máy trần hay máy có vỏ giảm thanh", ambiguous: "một ô ghi nhiều số, chưa rõ số nào của điều kiện nào", unitDoubt: "chưa đọc được: đơn vị nghi sai ở nguồn" };
   function figOf(list, num = String) {
     if (!Array.isArray(list) || !list.length) return null;
     const values = [];
