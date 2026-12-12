@@ -1,0 +1,148 @@
+{
+ "id": "rise-power",
+ "at": "2026-12-12T09:21:23.569Z",
+ "sites": [
+  "https://dieselpower-en.com/"
+ ],
+ "models": 416,
+ "have": {
+  "model": 416,
+  "voltage": 17,
+  "fuel": 49,
+  "dimensions": 394,
+  "weight": 366,
+  "power": 378,
+  "fuel_100": 242,
+  "current": 21
+ },
+ "perSite": [
+  {
+   "site": "https://dieselpower-en.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 87,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 39,
+ "productPagesMatched": 20,
+ "ourModelsOnWeb": 412,
+ "tablePages": 35,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://dieselpower-en.com/1-1-1-16-1825kw-cummins-generator/",
+   "name": "Cummins Generator | Diesel Engine Powered Generator | RISE Power",
+   "rows": 94,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "standards",
+    "frequency",
+    "voltage",
+    "phases",
+    "power",
+    "ambient",
+    "tank",
+    "breaker",
+    "battery",
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "freq_regulation"
+   ]
+  },
+  {
+   "url": "https://dieselpower-en.com/1-1-1-16-1825kw-cummins-generator/index.html",
+   "name": "Cummins Generator | Diesel Engine Powered Generator | RISE Power",
+   "rows": 94,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "standards",
+    "frequency",
+    "voltage",
+    "phases",
+    "power",
+    "ambient",
+    "tank",
+    "breaker",
+    "battery",
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "freq_regulation"
+   ]
+  },
+  {
+   "url": "https://dieselpower-en.com/1-2-1-7-1800kw-industrial-diesel-generator/",
+   "name": "Perkins Diesel Generator | Industrial Diesel Generator | RISE Power",
+   "rows": 83,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "standards",
+    "power",
+    "frequency",
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "ambient",
+    "overload",
+    "power_factor",
+    "voltage"
+   ]
+  }
+ ],
+ "status": {
+  "200": 87
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 236,
+ "webNewExamples": [
+  "GM864",
+  "GM124",
+  "GM164",
+  "GM204",
+  "GM244",
+  "GM304",
+  "GM324",
+  "MP404",
+  "MP484",
+  "MP504",
+  "MP584",
+  "MP644"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 39,
+  "standards": 39,
+  "frequency": 27,
+  "voltage": 27,
+  "phases": 7,
+  "power": 39,
+  "ambient": 6,
+  "tank": 3,
+  "breaker": 2,
+  "battery": 4,
+  "fuel_100": 22,
+  "dimensions": 29,
+  "weight": 26,
+  "freq_regulation": 2,
+  "overload": 6,
+  "power_factor": 7,
+  "noise": 12,
+  "current": 6,
+  "brand": 1
+ },
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

@@ -1,0 +1,102 @@
+{
+ "id": "evotec-power",
+ "at": "2026-12-12T13:24:33.155Z",
+ "sites": [
+  "https://en.evotecpower.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://en.evotecpower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 664,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 218,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://en.evotecpower.com/alternators/industrial-generator/evo168-series-industrial-generator",
+   "name": "EVO168 Series Industrial Alternator 6.8-4000kW - EvoTec Power",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "standards",
+    "voltage",
+    "power",
+    "frequency",
+    "made_in",
+    "phases"
+   ]
+  },
+  {
+   "url": "https://en.evotecpower.com/alternators/high-voltage-power-generator/evo638-high-voltage-series-generator",
+   "name": "EVO638 High-Voltage Series Generator - EvoTec Power",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "standards",
+    "power",
+    "frequency",
+    "made_in",
+    "phases"
+   ]
+  },
+  {
+   "url": "https://en.evotecpower.com/alternators/marine-generator/tcm568-series-marine-generator",
+   "name": "TCM568 Series Marine Generator 2750/3750kVA，380/480V，50/60Hz，4/6Pole - EvoTec Power",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "frequency",
+    "voltage",
+    "standards"
+   ]
+  }
+ ],
+ "status": {
+  "200": 664
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "standards": 218,
+  "voltage": 218,
+  "power": 88,
+  "frequency": 39,
+  "made_in": 28,
+  "phases": 26,
+  "dimensions": 20,
+  "genset_type": 7,
+  "overload": 7,
+  "power_factor": 1,
+  "current": 1,
+  "weight": 1,
+  "ambient": 4,
+  "brand": 6,
+  "noise": 1,
+  "load_step": 1,
+  "tank": 1,
+  "fuel_100": 3
+ },
+ "stopped": false,
+ "minutes": 17,
+ "done": true
+}

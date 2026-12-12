@@ -1,0 +1,80 @@
+{
+ "id": "lingyu-jiangsu",
+ "at": "2026-12-12T13:50:07.483Z",
+ "sites": [
+  "http://www.yzlingyu.net/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "http://www.yzlingyu.net/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 15,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 9,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 1,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.yzlingyu.net//index.php?m=content&c=index&a=show&catid=14&id=13",
+   "name": "18-30KW纯铜无刷发电机",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "power",
+    "current"
+   ]
+  },
+  {
+   "url": "http://www.yzlingyu.net//index.php?m=content&c=index&a=show&catid=14&id=14",
+   "name": "34-68KW纯铜无刷发电机",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "power",
+    "current"
+   ]
+  },
+  {
+   "url": "http://www.yzlingyu.net//index.php?m=content&c=index&a=show&catid=14&id=15",
+   "name": "80-160KW纯铜无刷发电机",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 15
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "voltage": 9,
+  "power": 9,
+  "current": 5,
+  "frequency": 1
+ },
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

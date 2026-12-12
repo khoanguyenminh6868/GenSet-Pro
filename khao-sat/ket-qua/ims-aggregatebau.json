@@ -1,0 +1,190 @@
+{
+ "id": "ims-aggregatebau",
+ "at": "2026-12-12T13:48:26.322Z",
+ "sites": [
+  "https://ims-aggregatebau.de/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://ims-aggregatebau.de/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 2,
+   "fetched": 13,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 4,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://ims-aggregatebau.de/wp-content/uploads/2025/06/202406-Zertifikat-Fachbetrieb-nach-WHG.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 237435
+  },
+  {
+   "url": "https://ims-aggregatebau.de/wp-content/uploads/2025/06/DIN-EN-3834-2-Deutsch.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 49632
+  },
+  {
+   "url": "https://ims-aggregatebau.de/wp-content/uploads/2025/06/DIN-EN-1090-2EXC2-deutsch.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 76345
+  },
+  {
+   "url": "https://ims-aggregatebau.de/wp-content/uploads/2025/06/Zertifikat-ISO-9001_2015-deutsch.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 418836
+  },
+  {
+   "url": "https://ims-aggregatebau.de/wp-content/uploads/2024/09/20240902-AGB-finale-Version-f.-homepage.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 394167
+  },
+  {
+   "url": "https://ims-aggregatebau.de/wp-content/uploads/2024/09/20240902-AEB-finale-Version-f.-homepage.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 468402
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://ims-aggregatebau.de/wp-content/uploads/2025/06/DIN-EN-3834-2-Deutsch.pdf",
+   "kind": "to-may",
+   "from": "https://ims-aggregatebau.de/",
+   "size": 49632,
+   "pages": 1,
+   "producer": "Develop ineo+ 250i",
+   "creator": "25C-0i",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Develop ineo+ i",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://ims-aggregatebau.de/wp-content/uploads/2025/06/DIN-EN-1090-2EXC2-deutsch.pdf",
+   "kind": "to-may",
+   "from": "https://ims-aggregatebau.de/",
+   "size": 76345,
+   "pages": 1,
+   "producer": "Develop ineo+ 250i",
+   "creator": "25C-0i",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Develop ineo+ i",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://ims-aggregatebau.de/wp-content/uploads/2025/06/202406-Zertifikat-Fachbetrieb-nach-WHG.pdf",
+   "kind": "khac",
+   "from": "https://ims-aggregatebau.de/",
+   "size": 237435,
+   "pages": 1,
+   "producer": "wPDF4 x64 by WPCubed GmbH",
+   "creator": "combit® List & Label® Report Generator (25.2.0.0)",
+   "fonts": 2,
+   "chars": 1057,
+   "perPage": 1057,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "wPDF x by WPCubed GmbH",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://ims-aggregatebau.de/bis-10-tonnen-tandem/",
+   "name": "Bis 10 Tonnen Tandem – IMS AGGREGATEBAU",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "noise",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://ims-aggregatebau.de/bis-12-tonnen-tandem/",
+   "name": "Bis 12 Tonnen Tandem – IMS AGGREGATEBAU",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "noise",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://ims-aggregatebau.de/bis-10-tonnen-2-achs/",
+   "name": "Bis 10 Tonnen, 2-Achs – IMS AGGREGATEBAU",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "noise",
+    "genset_type"
+   ]
+  }
+ ],
+ "status": {
+  "200": 13
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 4,
+  "noise": 4,
+  "genset_type": 4
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

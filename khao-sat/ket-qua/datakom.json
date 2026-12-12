@@ -1,0 +1,3398 @@
+{
+ "id": "datakom",
+ "at": "2026-12-12T12:57:36.948Z",
+ "sites": [
+  "https://datakom.com.tr/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://datakom.com.tr/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 703,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 229,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://datakom.com.tr/Upload/Files/catalogue-2024.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 29939048
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/255_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1720908
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/255_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 473765
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/D500-MK3-EMC-DATAKOM.PDF",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 862095
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/500_MK3_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 2159680
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/500_MK3_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 11168885
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/500_MK3_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 863949
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/500_MK2_USER_SPANISH.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 10461588
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/0224_NFPA110.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1356837
+  },
+  {
+   "url": "https://www.datakom.com.tr/upload/Files/UL-E314374-20101224-D-series-209-705-707-727.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 254541
+  },
+  {
+   "url": "https://www.datakom.com.tr/upload/Files/700-EMC-CERTIFICATE_2015374_C.PDF",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 853009
+  },
+  {
+   "url": "https://www.datakom.com.tr/upload/Files/700_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 3478754
+  },
+  {
+   "url": "https://www.datakom.com.tr/upload/Files/700_DATA_FRENCH.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 3342796
+  },
+  {
+   "url": "https://www.datakom.com.tr/upload/Files/700_USER.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 12454772
+  },
+  {
+   "url": "https://www.datakom.com.tr/upload/Files/700_USER_SPANISH.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 12495080
+  },
+  {
+   "url": "https://www.datakom.com.tr/upload/Files/700_USER_portuguese.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 12981889
+  },
+  {
+   "url": "https://www.datakom.com.tr/upload/Files/700_PRESENTATION.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 10306466
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/REMOTE%20MONITORING.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4813967
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/RainbowScada_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 9555291
+  },
+  {
+   "url": "https://www.datakom.com.tr/upload/Files/REMOTE%20MONITORING.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4813967
+  },
+  {
+   "url": "https://www.datakom.com.tr/upload/Files/RainbowScada_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 9555291
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/193_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 305639
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/DCP_DATA_V3_ENG.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 587402
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/SC4875-R2_DATA_ENG.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 679362
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/telecom_rectifier_remote_monitoring.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 7714156
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/SBC4860-R2_DATA_ENG.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 530507
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/UL-E475547-D1000-1-A1-409-411-430.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 107894
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/411_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1048043
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/411_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 513489
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/411_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 4087489
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/411_PRESENTATION.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4729276
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/411_MODBUS.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 613378
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/0124_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1456402
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/0124_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 3236021
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/0124_MODBUS.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 766639
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/0124_PRESENTATION.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6370867
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/409_SMPS_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 444458
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/409_SMPS_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 590202
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/409_SMPS_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1563473
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/409-EMC-Certificate.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 1534208
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/409-EMC-Report.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 30150405
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/Rainbow%20Plus%20Usage.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 3169531
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/RainbowPlus_Usage_Portuguese.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 4581115
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/0112_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1207907
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC4860-R2_DATA_ENG.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 530099
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/D-300-MK2-EMC%20CERTIFICATE.PDF",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 97443
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/D%20Series-MK2-LVD%20Certificate.PDF",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 783078
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/500LITE_MK3_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1142721
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/500LITE_MK3_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 559094
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/700_MK3_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 2154292
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/700_MK3_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 10433267
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/700_MK3_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 748393
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/379_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 422640
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/379_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 2403642
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/AVR10D_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 459089
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC3AW_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 614682
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/050_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 173944
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/307_ESKI_KUL.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 466455
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/045_MK2_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1771160
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/045_MK2_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 485647
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/030_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 733441
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/030_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1721825
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/0124-TFT_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1529513
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/SVC_30_MONT.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 210886
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/SSC_50_100_MONT.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 208423
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/SSC_KUL-KORUMALI.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 1127590
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/430-PRO_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 824642
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/250_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 498845
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/250_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 2016081
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/DV_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 641561
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/DV_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 176036
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/DM_0301_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 313374
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/DM_0301_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 185621
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/400_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2543194
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/400_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 507908
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/400-EMC-CERTIFICATE.PDF",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 308652
+  },
+  {
+   "url": "https://datakom.com.tr/Upload/Files/0124_PRESENTATION.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 6370867
+  },
+  {
+   "url": "https://datakom.com.tr/Upload/Files/200_PRESENTATION.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 8608216
+  },
+  {
+   "url": "https://datakom.com.tr/Upload/Files/300_PRESENTATION.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 9223578
+  },
+  {
+   "url": "https://datakom.com.tr/Upload/Files/411_PRESENTATION.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4729276
+  },
+  {
+   "url": "https://datakom.com.tr/Upload/Files/500_PRESENTATION.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 8912806
+  },
+  {
+   "url": "https://datakom.com.tr/Upload/Files/500LITE_PRESENTATION.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 8593953
+  },
+  {
+   "url": "https://datakom.com.tr/Upload/Files/700_PRESENTATION.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 10306466
+  },
+  {
+   "url": "https://datakom.com.tr/Upload/Files/DATAKOM_PRESENTATION.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3734916
+  },
+  {
+   "url": "https://datakom.com.tr/Upload/Files/REMOTE%20MONITORING.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4813967
+  },
+  {
+   "url": "https://datakom.com.tr/Upload/Files/SMART%20GRID.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4083775
+  },
+  {
+   "url": "https://datakom.com.tr/Upload/Files/500_DYNdns_account_setting.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 736045
+  },
+  {
+   "url": "https://datakom.com.tr/Upload/Files/500_Ethernet_Configuration.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 805876
+  },
+  {
+   "url": "https://datakom.com.tr/Upload/Files/500_GSMConfiguration.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1105990
+  },
+  {
+   "url": "https://datakom.com.tr/Upload/Files/ISO-9001-EN1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 258167
+  },
+  {
+   "url": "https://datakom.com.tr/Upload/Files/ISO-14001-EN1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 258408
+  },
+  {
+   "url": "https://datakom.com.tr/Upload/Files/ISO45001-EN1.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 259051
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/0216_TAN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 638592
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/0216_KUL.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 786334
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/DKP-610%20CONTROL%20MODULE_ENG%20%20V2.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 418702
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/046_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 458700
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/046_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 990967
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/Rainbow%20Installation.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 232464
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/Rainbow%20Usage.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 863207
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/UL-E314374-20101224-D-series-209-705-707-727.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 254541
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/700-EMC-CERTIFICATE_2015374_C.PDF",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 853009
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/700_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 3478754
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/700_DATA_FRENCH.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 3342796
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/700_USER.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 12454772
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/700_USER_SPANISH.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 12495080
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/700_USER_portuguese.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 12981889
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/700_PRESENTATION.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 10306466
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/190_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 390632
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/190_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 675269
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/AVR4_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 450951
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC4A-P_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 667497
+  },
+  {
+   "url": "http://datakom.com.tr/upload/Files/BC4AP_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1107288
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/060_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 205017
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/090_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 304787
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC2475-R2_DATA_ENG.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 521800
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/200_MK3_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1193238
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/200_MK3_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 642838
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/359_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 461064
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/AVR5_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 259330
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/AVR-LVD-KEMA-Certificate.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 723558
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC5A_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 594433
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC5A_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1123579
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/080_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 304202
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/080_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 762700
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/300-EMC-CERTIFICATE.PDF",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 338652
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/300_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1382981
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/300_DATA_FRENCH.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1412706
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/300_USER.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 5619734
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/300_USER_SPANISH.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 6030728
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/300_USER_portuguese.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 5969052
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/300_PRESENTATION.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 9223578
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/070_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1078996
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/070_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 3934156
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/SVC_20_MONT.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/SSC_KUL.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 1115581
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/430_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 775459
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/430_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1920657
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/DV_101_96_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 258317
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/DV_101_96_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 149261
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/DA_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 470137
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/DA_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 207125
+  },
+  {
+   "url": "https://datakom.com.tr/upluad/files/DM_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/DM_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 188980
+  },
+  {
+   "url": "http://www.datakom.com.tr/upload/files/165_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1011870
+  },
+  {
+   "url": "http://www.datakom.com.tr/upload/files/165_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 544826
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/0208_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 479563
+  },
+  {
+   "url": "http://www.datakom.com.tr/upload/Files/0208_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 983644
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/253_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 301410
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/253_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 357043
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/1xx-2xx-3xx-5xx-7xx-LVD%20CERTIFICATE.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 758330
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/251-EMC-KEMA.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 377493
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/AVR8_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 567365
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC5AW_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 658029
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC5AW_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1215646
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC3675-R2_DATA_ENG.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 531577
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/217_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 404977
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/217_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 599181
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/217_INST.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 408436
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/207-217-EMC-KEMA.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 382876
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/UL-E314374D-117-217.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 304478
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/300_MK3_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1450713
+  },
+  {
+   "url": "http://datakom.com.tr/upload/Files/300_MK3_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 6981673
+  },
+  {
+   "url": "http://datakom.com.tr/upload/Files/300_MK3_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 740520
+  },
+  {
+   "url": "http://datakom.com.tr/upload/Files/0224_NFPA110.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1356837
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC-125_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 570288
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/200_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1132399
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/200_DATA_FRENCH.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1215507
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/200_USER.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 4360183
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/200_USER_SPANISH.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 4678544
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/200_USER_portuguese.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 4702421
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/200_PRESENTATION.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 8608216
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/108_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 458886
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/108_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 609779
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/108_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 2923153
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/SVC_5_10_MONT.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/SSC_30_MONT.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 283569
+  },
+  {
+   "url": "http://deneme.datakom.com.tr/upload/Files/SSC_KUL.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/411_MK3_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 936879
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/DA_101_96_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 282551
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/DA_101_96_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 183797
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/DV_0303_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 311322
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/DV_0303_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 160472
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/145-MK2_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 470131
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/145_DATA_RUSSIAN.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 513319
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/145-MK2_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 960893
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/145_USER_RUSSIAN.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 987459
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/145_USER%20-%20V1.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1193889
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/0224_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 559883
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/0224_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1232157
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/186_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 224968
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/188_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 224865
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/AVR12_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 297842
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC-245_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 571237
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC4875-R2_DATA_ENG.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 625636
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/117-96_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 460910
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/117-96_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 456208
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/117-EMC-KEMA.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 389177
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC5A-M_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 648493
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/260_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 452825
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/260_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 935901
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/0115_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 577302
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/SSC_5_10_15_MONT.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 316331
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/411_MK3_DC_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 937490
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/DF_101_96_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 258519
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/DF_101_96_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 149289
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/DV_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 641561
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/130_TAN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 472592
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/605_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 252969
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/605_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 498416
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/AVR8_380_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 496221
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/100_MK2_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1307912
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/100_MK2_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 6258587
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/0224_NFPA110_FOR_D100-MK2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1186151
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/AVR20_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 301198
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC-125-M_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 624916
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC8050-R2_DATA_ENG.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 625141
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/SBC-2410-M_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 675632
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC10A-LVD-CERTIFICATE.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 103050
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/117_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 434230
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/117_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 443805
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC-245-M_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 625564
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/100_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1235232
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/100_DATA_FRENCH.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1282946
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/100_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 557005
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/100_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 4677582
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/100_USER_SPANISH.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 5022247
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/409-PRO-AT_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 508562
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/409-PRO-AT_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 3301095
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/409-PRO-AT_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 541595
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/409-PRO-AT-LVD-2015138R.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 4902487
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/409-PRO-AT-EMC-2015138R.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 5672773
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/DM_101_96_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 297266
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/DPR-06_TAN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 503465
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/184_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 213498
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/SBC-1210-M_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 675372
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/225_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 617512
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/225_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 575010
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/225_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 1872666
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/AVR40_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 494101
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/SBC5A_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 706525
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/SBC5A_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1310749
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC9040-R2_DATA_ENG.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 629722
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/SBC-10A-M_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 768287
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/SBC-10A-M_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 1302033
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/175_DATA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 478194
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/175_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 508907
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/509_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 582899
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/509_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 1553763
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/509-519-EMC%20CERTIFICATE.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 2701240
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/UL-E314374A-207-307-309-309J-507-507J-509-509J-527-543-545-547.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 304879
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/SBC-125_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 590089
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/045_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 487933
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/045_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1959986
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/409-PRO_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 451815
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/DPR-05_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 394413
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC-2410-M_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 638793
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/325_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 625897
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/325_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 612829
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/325_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 1445431
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/SBC-245_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 596065
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/500LITE_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1234180
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/500LITE_DATA_FRENCH.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1274756
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/500LITE_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 4897921
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/500LITE_USER_SPANISH.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 5066520
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/500LITE_USER_portuguese.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 5360920
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/500LITE_PRESENTATION_2014_12_25.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 8593953
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC9635-R2_DATA_ENG.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 629773
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/500LITE_MK2_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1135799
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/500LITE_MK2_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 6047546
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/329_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 547721
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/329_2G_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 573159
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/329_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1059084
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/329_2G_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1206469
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/329_2G_USER_SPANISH.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1349279
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/UL-E314374F-171-327-329.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 304801
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/519_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 538839
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/UL-E314374C-116-119-119J-215-227-317-319-319J-517-517J-519-519J-537-553-557.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 304048
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/309_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 400959
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/309_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 1472257
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/309-319-EMC2011074C.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 735706
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/SBC5A-M_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 761827
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/200_MK2_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1181694
+  },
+  {
+   "url": "http://datakom.com.tr/upload/Files/200_MK2_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 6193062
+  },
+  {
+   "url": "http://datakom.com.tr/upload/Files/200_MK2_USER_SPANISH.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 6174350
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/409-T_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 604383
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/DPR-03_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 429294
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/RELAY_EXT_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 288057
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/500-EMC-CERTIFICATE-2016281C.PDF",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 850508
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/500_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1718372
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/500_DATA_FRENCH.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1699460
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/500_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 7026489
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/500_USER-RUSSIAN.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 6775772
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/500_USER_SPANISH.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 7065992
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/500_USER_portuguese.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 7477440
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/500_PRESENTATION.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 8912806
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/500_PRESENTATION_FRENCH.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 7397103
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/500_MODBUS.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 858896
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/507_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 580789
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/507_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 1377687
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/507-517-EMC-KEMA.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 392035
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/SBC-125-M_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC11030-R2_DATA_ENG.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/173_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/517_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/307_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/307_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/307_USER_SPANISH.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/307_USER_PORTUGESE.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/307_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/307-317-EMC-KEMA.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/SBC-245-M_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/DPR-02_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.datakom.com.tr/upload/Files/DPR-02_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC7A-M_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/407_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/407_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/407_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/171_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/171_INSTe.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/171-EMC-KEMA.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/319_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/109_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/109J_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/109_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/109J_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/UL-E314374B-105-107-109-109J.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC-247-M_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/350_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/350_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://datakom.com.tr/upload/Files/450_KUL.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://datakom.com.tr/upload/Files/450_TAN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://datakom.com.tr/upload/Files/DKM_450_YERL%C4%B0_MALI_BELGES%C4%B0.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC10A-M_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC-10A-M_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/707_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/707_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/406_TAN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/317_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/317_INSTE.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC-1210-M_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/DA_0303_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/DA_0303_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/1210_2410_data.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/705_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/705_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/705_USER-SPANISH.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/705_USER_PORTUGESE.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/705_USER_RUSSIAN.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/705-DUAL_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/705-DUAL_USER_SPANISH.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/705_D-AVR-APPLICATION.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/705_MODBUS.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/705-EMC-KEMA.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/405_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/405_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/405_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/227_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/227_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/1210_2410_DISPLAY_data.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/185_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/DKM_185_EMC.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/DKM_185_LVD.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/DKM_185_VIBRATION.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/210_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/files/210_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/209_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/209_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/1210_2410_110V_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/547_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/547_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/401_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/401_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/1210_2410_DISPLAY_DATA_110V.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/207_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/207_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/207_USER_SPANISH.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/207_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/545_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/545_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/dkg-545-automatic-mains-failure-unit/74/121/545-EMC-DEKRA.0551C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/545-EMC-DEKRA.0551C.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/215_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/215_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/1210_2410_DISPLAY_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/543_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/543_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/155_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/155_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/UL-E314374B-151-153-155.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/119_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/119J_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/119_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/119J_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/107_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/107_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/107_MANUAL%20DEL%20USUARIO%20.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/2420_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/527_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/527_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/527-537-EMC-KEMA.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/153_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/153_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/153-154-EMC-KEMA.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/114_J_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/114_J_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/105_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/105_DATA_SPANISH.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/105_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/105_USER_SPANISH.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/105-EMC-KEMA.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/205_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/205_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/151_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/151_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/151_MANUAL%20DEL%20USUARIO.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/151-152-EMC-KEMA.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/504_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/504_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/154_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/154_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/UL-E314374B-152-154.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/203_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/203_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/152_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/152_INSTE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/103_TAN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/103_KUL.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/101_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/101_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/116_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/116_DATA_SPANISH.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/116_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/116_USER_SPANISH.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/327_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/327_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/112_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/112_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/114_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/114_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/553_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/553_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/110_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/537_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/557_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/557_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/727_DATA.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/727_USER.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/1210-FLYBACK_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC3A_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/123_125_243_245_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/123_125_243_245_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/SMPS-LVD-KEMA.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/124-242_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC4A_DATA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC4A_DATA_SPANISH.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC4A_USER.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://datakom.com.tr/upload/Files/BC4A_USER_SPANISH.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://datakom.com.tr/dkg-545-automatic-mains-failure-unit/74/121/545-EMC-DEKRA.0551C.pdf",
+   "kind": "to-may",
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://datakom.com.tr/Upload/Files/0124_PRESENTATION.pdf",
+   "kind": "to-may",
+   "from": "https://datakom.com.tr/FilesAndDocuments?cat=438&lang=5",
+   "size": 6370867,
+   "pages": 33,
+   "producer": "Microsoft® PowerPoint® 2013",
+   "creator": "Microsoft® PowerPoint® 2013",
+   "fonts": 8,
+   "chars": 3819,
+   "perPage": 116,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power_factor",
+    "voltage",
+    "phases",
+    "load_step",
+    "frequency",
+    "dimensions",
+    "genset_type"
+   ],
+   "layout": {
+    "keys": [
+     "pf",
+     "voltage",
+     "thd",
+     "dims",
+     "ip"
+    ],
+    "producer": "Microsoft® PowerPoint®",
+    "sig": "6a963960"
+   }
+  },
+  {
+   "url": "https://datakom.com.tr/Upload/Files/catalogue-2024.pdf",
+   "kind": "catalogue",
+   "from": "https://datakom.com.tr/",
+   "size": 29939048,
+   "pages": 70,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 18.4 (Windows)",
+   "fonts": 32,
+   "chars": 78289,
+   "perPage": 1118,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "made_in",
+    "battery",
+    "voltage",
+    "fuel_100",
+    "power",
+    "phases",
+    "dimensions",
+    "overload",
+    "frequency",
+    "current",
+    "noise",
+    "weight",
+    "load_step",
+    "ambient",
+    "power_factor",
+    "genset_type",
+    "standards"
+   ],
+   "layout": {
+    "keys": [
+     "eff",
+     "avr",
+     "ip",
+     "speed",
+     "thd",
+     "fuel",
+     "gov",
+     "voltage",
+     "controller",
+     "dims",
+     "start",
+     "phase"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "9964625f"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://datakom.com.tr/d-500-mk3-advanced-genset-controller/64/210/ProductDetails?lang=5",
+   "name": "D-500-MK3 Advanced Genset Controller - DATAKOM ELECTRONICS ENGINEERING A.S",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "battery",
+    "power_factor",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://www.datakom.com.tr/d-700-advanced-genset-synchronization-controller/65/136/ProductDetails?lang=5",
+   "name": "D-700 Advanced Genset Synchronization Controller - DATAKOM ELECTRONICS ENGINEERING A.S",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "battery",
+    "power_factor",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://datakom.com.tr/sc4875-r2--super-battery-charger/856/273/ProductDetails?lang=5",
+   "name": "SC4875-R2 Super Battery Charger - DATAKOM ELECTRONICS ENGINEERING A.S",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "battery",
+    "voltage",
+    "power_factor",
+    "standards",
+    "overload",
+    "dimensions",
+    "noise"
+   ]
+  }
+ ],
+ "status": {
+  "200": 703,
+  "400": 1,
+  "404": 110
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "voltage": 229,
+  "battery": 229,
+  "power_factor": 229,
+  "standards": 229,
+  "overload": 56,
+  "dimensions": 56,
+  "noise": 68,
+  "current": 7,
+  "phases": 32,
+  "genset_type": 20,
+  "fuel_100": 30,
+  "weight": 32,
+  "power": 42,
+  "frequency": 10
+ },
+ "stopped": false,
+ "minutes": 27,
+ "done": true
+}

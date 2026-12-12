@@ -1,0 +1,47 @@
+{
+ "id": "jichai",
+ "at": "2026-12-12T12:52:22.172Z",
+ "sites": [
+  "https://www.jichai.com/"
+ ],
+ "models": 8,
+ "have": {
+  "model": 8,
+  "power": 8,
+  "voltage": 8,
+  "power_factor": 8
+ },
+ "perSite": [
+  {
+   "site": "https://www.jichai.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 88,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "200": 88
+ },
+ "refusals": [],
+ "robotsSkipped": 66,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

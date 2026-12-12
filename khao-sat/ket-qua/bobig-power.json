@@ -1,0 +1,300 @@
+{
+ "id": "bobig-power",
+ "at": "2026-12-12T09:28:48.420Z",
+ "sites": [
+  "https://www.bobigpower.com/"
+ ],
+ "models": 185,
+ "have": {
+  "model": 185,
+  "power": 185,
+  "frequency": 152,
+  "dimensions": 152
+ },
+ "perSite": [
+  {
+   "site": "https://www.bobigpower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 1125,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 744,
+ "productPagesMatched": 294,
+ "ourModelsOnWeb": 185,
+ "tablePages": 730,
+ "pdf": [
+  {
+   "url": "https://www.bobigpower.com/photo/bobigpower/document/74615/BOBIG%20CATALOGUE%202024-1.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 5104849
+  },
+  {
+   "url": "https://www.bobigpower.com/photo/bobigpower/editor/20230626105901_12943.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1043053
+  },
+  {
+   "url": "https://www.bobigpower.com/photo/bobigpower/document/135488/Catalogue_BOBIG_BBDA825_FullSpec_EN(1).pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 488650
+  },
+  {
+   "url": "https://www.bobigpower.com/photo/bobigpower/document/75281/CATALOGUE%20MKW485D.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 669328
+  },
+  {
+   "url": "https://www.bobigpower.com/photo/bobigpower/document/74815/CATALOGUE%20GENSET%20BBG8.5GS.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 218071
+  },
+  {
+   "url": "https://www.bobigpower.com/photo/bobigpower/document/96096/CATALOGUE%20GENSET%20MKW-50BBG%20-%20BOBIG.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1072711
+  },
+  {
+   "url": "https://www.bobigpower.com/photo/bobigpower/document/135487/CATALOGUE%20ALTERNATOR%20BOBIG%20BW-354FS(1).pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 131854
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://www.bobigpower.com/photo/bobigpower/document/74615/BOBIG%20CATALOGUE%202024-1.pdf",
+   "kind": "catalogue",
+   "from": "https://www.bobigpower.com/news/bobig-catalogue-2024-184463.html",
+   "size": 5104849,
+   "pages": 12,
+   "producer": "Adobe PDF library 15.00",
+   "creator": "Adobe Illustrator CC 22.1 (Windows)",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe PDF library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.bobigpower.com/photo/bobigpower/document/135488/Catalogue_BOBIG_BBDA825_FullSpec_EN(1).pdf",
+   "kind": "catalogue",
+   "from": "https://www.bobigpower.com/sale-54547788-baudouin-diesel-generator500kva-600kva-700kva-750kva-generator-silent-open-type-diesel-generator-set.html",
+   "size": 488650,
+   "pages": 10,
+   "producer": "Foxit PDF Creator Version",
+   "creator": "Foxit Software Inc.",
+   "fonts": 9,
+   "chars": 11389,
+   "perPage": 1139,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "phases",
+    "power_factor",
+    "frequency",
+    "power",
+    "genset_type",
+    "voltage",
+    "current",
+    "overload",
+    "iso8528_class",
+    "standards",
+    "fuel_100",
+    "load_step",
+    "tank",
+    "brand",
+    "battery",
+    "ambient",
+    "noise",
+    "freq_regulation",
+    "fuel_75",
+    "fuel_50",
+    "made_in"
+   ],
+   "layout": {
+    "keys": [
+     "phase",
+     "voltage",
+     "current",
+     "speed",
+     "overload",
+     "tank",
+     "fuel",
+     "cyl",
+     "disp",
+     "cooling",
+     "aircool",
+     "gov"
+    ],
+    "producer": "Foxit PDF Creator Version",
+    "sig": "2f7c6dcd"
+   }
+  },
+  {
+   "url": "https://www.bobigpower.com/photo/bobigpower/editor/20230626105901_12943.pdf",
+   "kind": "khac",
+   "from": "https://www.bobigpower.com/quality.html",
+   "size": 1043053,
+   "pages": 1,
+   "producer": "doPDF Ver 7.2 Build 376 (Windows XP Professional Edition  (SP 3) - Version: 5.1.2600 (x86))",
+   "creator": "",
+   "fonts": 5,
+   "chars": 1638,
+   "perPage": 1638,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "standards",
+    "voltage",
+    "frequency"
+   ],
+   "layout": {
+    "keys": [
+     "standards"
+    ],
+    "producer": "doPDF Ver  Build  (Windows XP Profession",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.bobigpower.com/sale-37683023-sdec-10kva-to-1250kva-silent-diesel-generator-with-stanford-alternator.html",
+   "name": "SDEC 10KVA To 1250kva Silent Diesel Generator With Stanford Alternator",
+   "rows": 142,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "phases",
+    "voltage",
+    "frequency",
+    "current",
+    "tank",
+    "made_in",
+    "brand",
+    "standards",
+    "breaker",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.bobigpower.com/sale-37719701-iec34-standard-375kva-300kw-sdec-genset-silent-and-open-type-generator.html",
+   "name": "IEC34 Standard 375kva 300kw SDEC Genset Silent And Open Type Generator",
+   "rows": 86,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "phases",
+    "voltage",
+    "frequency",
+    "made_in",
+    "brand",
+    "standards",
+    "breaker",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.bobigpower.com/sale-37719751-shanghai-diesel-engine-sdec-generator-set-100kva-80-kw-3-phase-generator.html",
+   "name": "Shanghai Diesel Engine SDEC Generator Set 100kva 80 Kw 3 Phase Generator",
+   "rows": 86,
+   "matched": true,
+   "fields": [
+    "power",
+    "phases",
+    "genset_type",
+    "voltage",
+    "frequency",
+    "made_in",
+    "brand",
+    "standards",
+    "breaker",
+    "noise"
+   ]
+  }
+ ],
+ "status": {
+  "200": 1125
+ },
+ "refusals": [],
+ "robotsSkipped": 1,
+ "webNewCodes": 466,
+ "webNewExamples": [
+  "BYN6875S",
+  "BYN825S",
+  "BYN11S",
+  "BYN1375S",
+  "BYN165S",
+  "BYN22S",
+  "BYN33S",
+  "BYN4125S",
+  "BYN55S",
+  "BYN61875S",
+  "BDD22",
+  "BDD33"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 744,
+  "genset_type": 744,
+  "phases": 744,
+  "voltage": 742,
+  "frequency": 740,
+  "current": 122,
+  "tank": 671,
+  "made_in": 736,
+  "brand": 703,
+  "standards": 738,
+  "breaker": 420,
+  "noise": 419,
+  "fuel_100": 208,
+  "overload": 387,
+  "power_factor": 98,
+  "fuel_75": 501,
+  "dimensions": 491,
+  "weight": 504,
+  "iso8528_class": 136,
+  "ambient": 447,
+  "battery": 116,
+  "fuel_50": 21,
+  "freq_regulation": 31,
+  "fuel": 3
+ },
+ "stopped": false,
+ "minutes": 28,
+ "done": true
+}

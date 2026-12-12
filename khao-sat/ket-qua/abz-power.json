@@ -1,0 +1,203 @@
+{
+ "id": "abz-power",
+ "at": "2026-12-12T12:55:40.091Z",
+ "sites": [
+  "https://www.abz-power.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.abz-power.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 2,
+   "fetched": 21,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.abz-power.com/_files/ugd/56dfbf_62ea3b52bfe844749a93ea564e23d8c2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6365686
+  },
+  {
+   "url": "https://www.abz-power.com/ABZ-Imagebrosch%C3%BCre_2020_web.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.abz-power.com/_files/ugd/56dfbf_8fef3f757c6f4e08a77034120041dd50.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1871203
+  },
+  {
+   "url": "https://www.abz-power.com/Offshore_InDepth.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.abz-power.com/_files/ugd/56dfbf_426a4a3d5c2d44eaa096490605b2ab6c.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 312760
+  },
+  {
+   "url": "https://www.abz-power.com/_files/ugd/56dfbf_28b6fa949194473eba5b2c8cf3c4dd35.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1990224
+  },
+  {
+   "url": "https://www.abz-power.com/_files/ugd/56dfbf_1f88b959574c4b7a8eeabd2e537bab5f.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1933657
+  },
+  {
+   "url": "https://www.abz-power.com/_files/ugd/56dfbf_6becf29ae5614157a1b9a1d9ce61895f.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 127695
+  },
+  {
+   "url": "https://www.abz-power.com/_files/ugd/56dfbf_13130e7cebbd45c7a4a668dd0617f4f1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3907892
+  }
+ ],
+ "probes": 1,
+ "samples": [
+  {
+   "url": "https://www.abz-power.com/_files/ugd/56dfbf_62ea3b52bfe844749a93ea564e23d8c2.pdf",
+   "kind": "khac",
+   "from": "https://www.abz-power.com/downloads?lang=en",
+   "size": 6365686,
+   "pages": 20,
+   "producer": "Adobe PDF Library 15.0",
+   "creator": "Adobe InDesign 15.0 (Macintosh)",
+   "fonts": 21,
+   "chars": 23272,
+   "perPage": 1164,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 4,
+   "fields": [
+    "genset_type",
+    "power",
+    "voltage",
+    "fuel_100",
+    "battery",
+    "noise",
+    "frequency",
+    "weight",
+    "made_in"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "ip",
+     "emission",
+     "fuel",
+     "battery",
+     "eff"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "59f5133a"
+   }
+  },
+  {
+   "url": "https://www.abz-power.com/_files/ugd/56dfbf_8fef3f757c6f4e08a77034120041dd50.pdf",
+   "kind": "khac",
+   "from": "https://www.abz-power.com/downloads?lang=en",
+   "size": 1871203,
+   "pages": 4,
+   "producer": "Adobe PDF Library 15.0",
+   "creator": "Adobe InDesign CC 2015 (Macintosh)",
+   "fonts": 12,
+   "chars": 6185,
+   "perPage": 1546,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "genset_type",
+    "power",
+    "voltage",
+    "dimensions"
+   ],
+   "layout": {
+    "keys": [
+     "start",
+     "voltage",
+     "dims",
+     "gov"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "738510ec"
+   }
+  },
+  {
+   "url": "https://www.abz-power.com/_files/ugd/56dfbf_426a4a3d5c2d44eaa096490605b2ab6c.pdf",
+   "kind": "khac",
+   "from": "https://www.abz-power.com/qualitaet?lang=en",
+   "size": 312760,
+   "pages": 1,
+   "producer": "macOS Version 26.2 (Build 25C56) Quartz PDFContext",
+   "creator": "Word",
+   "fonts": 8,
+   "chars": 504,
+   "perPage": 504,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "macOS Version  (Build C) Quartz PDFConte",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 21,
+  "404": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 1,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

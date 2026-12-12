@@ -1,0 +1,63 @@
+{
+ "id": "kanpor-fuan",
+ "at": "2026-12-12T12:13:30.364Z",
+ "sites": [
+  "http://gb.kanpor.com/"
+ ],
+ "models": 48,
+ "have": {
+  "model": 48,
+  "power": 48,
+  "fuel_100": 48,
+  "dimensions": 37,
+  "weight": 48
+ },
+ "perSite": [
+  {
+   "site": "http://gb.kanpor.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 5,
+   "left": 149,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "200": 5,
+  "403": 3,
+  "504": 1
+ },
+ "refusals": [
+  {
+   "url": "http://gb.kanpor.com/product/11",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "http://gb.kanpor.com/product/12",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "http://gb.kanpor.com/product/13",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": true,
+ "minutes": 1,
+ "done": true
+}

@@ -1,0 +1,120 @@
+{
+ "id": "gordon-power",
+ "at": "2026-12-12T09:26:41.524Z",
+ "sites": [
+  "https://www.gordon-powers.com/"
+ ],
+ "models": 229,
+ "have": {
+  "model": 229,
+  "power": 228,
+  "fuel_100": 218,
+  "voltage": 1,
+  "power_factor": 1,
+  "fuel": 1,
+  "tank": 1,
+  "dimensions": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.gordon-powers.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 84,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 21,
+ "productPagesMatched": 14,
+ "ourModelsOnWeb": 229,
+ "tablePages": 21,
+ "pdf": [],
+ "probes": 1,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.gordon-powers.com/PERKINS-pd518120898.html",
+   "name": "PERKINS",
+   "rows": 61,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "noise",
+    "frequency",
+    "dimensions",
+    "power",
+    "phases"
+   ]
+  },
+  {
+   "url": "https://www.gordon-powers.com/BAUDOUIN-pd550510898.html",
+   "name": "BAUDOUIN",
+   "rows": 57,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "noise",
+    "frequency",
+    "dimensions",
+    "power",
+    "phases"
+   ]
+  },
+  {
+   "url": "https://www.gordon-powers.com/RICARDO-pd574610898.html",
+   "name": "RICARDO",
+   "rows": 57,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "noise",
+    "frequency",
+    "dimensions",
+    "power",
+    "phases"
+   ]
+  }
+ ],
+ "status": {
+  "200": 84,
+  "err": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 2,
+ "webNewCodes": 102,
+ "webNewExamples": [
+  "GDC22",
+  "GDC25",
+  "GDC28",
+  "GDC30",
+  "GDC33",
+  "GDC44",
+  "GDC55",
+  "GDC66",
+  "GDC72",
+  "GDC80",
+  "GDC88",
+  "GDC93"
+ ],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "genset_type": 14,
+  "noise": 15,
+  "frequency": 19,
+  "dimensions": 20,
+  "power": 21,
+  "phases": 21,
+  "voltage": 9,
+  "power_factor": 6,
+  "tank": 7,
+  "weight": 9,
+  "fuel_100": 1
+ },
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

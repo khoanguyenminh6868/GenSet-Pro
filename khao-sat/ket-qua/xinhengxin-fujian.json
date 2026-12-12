@@ -1,0 +1,66 @@
+{
+ "id": "xinhengxin-fujian",
+ "at": "2026-12-12T09:26:37.792Z",
+ "sites": [
+  "https://www.hensingpower.com/"
+ ],
+ "models": 277,
+ "have": {
+  "model": 277,
+  "fuel_100": 6,
+  "tank": 12,
+  "battery": 11,
+  "power": 268,
+  "weight": 4,
+  "frequency": 73,
+  "voltage": 2,
+  "phases": 2,
+  "power_factor": 2,
+  "current": 2,
+  "fuel_75": 2,
+  "fuel_50": 2
+ },
+ "perSite": [
+  {
+   "site": "https://www.hensingpower.com/",
+   "robots": 403,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 0,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0,
+   "home": "HTTP 403"
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "403": 2
+ },
+ "refusals": [
+  {
+   "url": "https://www.hensingpower.com/",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.hensingpower.com",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

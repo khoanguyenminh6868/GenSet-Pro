@@ -1,0 +1,52 @@
+{
+ "id": "changchai",
+ "at": "2026-12-12T12:29:29.446Z",
+ "sites": [
+  "http://www.changchai.com.cn/"
+ ],
+ "models": 17,
+ "have": {
+  "model": 17,
+  "frequency": 17,
+  "fuel_100": 2,
+  "weight": 11,
+  "current": 11,
+  "noise": 5,
+  "dimensions": 9,
+  "power": 6
+ },
+ "perSite": [
+  {
+   "site": "http://www.changchai.com.cn/",
+   "robots": 405,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 0,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0,
+   "home": "HTTP 405"
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "405": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

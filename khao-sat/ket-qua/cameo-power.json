@@ -1,0 +1,150 @@
+{
+ "id": "cameo-power",
+ "at": "2026-12-12T12:14:07.715Z",
+ "sites": [
+  "https://www.cameopower.com/"
+ ],
+ "models": 39,
+ "have": {
+  "model": 39,
+  "power": 36,
+  "fuel_100": 21,
+  "tank": 19,
+  "dimensions": 32,
+  "noise": 8,
+  "voltage": 18,
+  "fuel": 3,
+  "weight": 16
+ },
+ "perSite": [
+  {
+   "site": "https://www.cameopower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 3,
+   "fetched": 223,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 68,
+ "productPagesMatched": 35,
+ "ourModelsOnWeb": 39,
+ "tablePages": 47,
+ "pdf": [],
+ "probes": 4,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.cameopower.com/diesel-generator/silent-diesel-generator/new-10kw-12kva-12kw-15kva-silent-diesel.html",
+   "name": "New 10kw 12kva 12kw 15kva Silent Diesel Generator",
+   "rows": 23,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "frequency",
+    "current",
+    "voltage",
+    "noise",
+    "tank",
+    "standards",
+    "phases",
+    "power_factor",
+    "fuel_100",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "https://www.cameopower.com/diesel-generator/silent-diesel-generator/8kw-16kw-20kva-silent-diesel-generator.html",
+   "name": "8kw - 16kw 20kva Silent Diesel Generator",
+   "rows": 23,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "frequency",
+    "current",
+    "voltage",
+    "noise",
+    "tank",
+    "standards",
+    "phases",
+    "power_factor",
+    "fuel_100",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "https://www.cameopower.com/diesel-generator/silent-diesel-generator/5kw-silent-inverter-generator-diesel-power.html",
+   "name": "5kw Silent Inverter Generator Diesel Power",
+   "rows": 19,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "power",
+    "current",
+    "voltage",
+    "noise",
+    "fuel_75",
+    "tank",
+    "standards",
+    "phases",
+    "power_factor",
+    "fuel_100",
+    "dimensions"
+   ]
+  }
+ ],
+ "status": {
+  "200": 223,
+  "404": 9
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 263,
+ "webNewExamples": [
+  "NOISEDB7M",
+  "LOADINGQTY20GP40HQ",
+  "SC16SDF",
+  "SC22SDF",
+  "SC28SDF",
+  "SC35SDF",
+  "SC41SDF",
+  "SC44SDF",
+  "SC55SDF",
+  "SC69SDF",
+  "SC75SDF",
+  "SC88SDF"
+ ],
+ "maybeLinks": 4,
+ "productFieldPages": {
+  "power": 68,
+  "genset_type": 68,
+  "frequency": 68,
+  "current": 57,
+  "voltage": 40,
+  "noise": 18,
+  "tank": 48,
+  "standards": 24,
+  "phases": 36,
+  "power_factor": 5,
+  "fuel_100": 30,
+  "dimensions": 49,
+  "fuel_75": 3,
+  "battery": 12,
+  "weight": 34,
+  "fuel": 7,
+  "freq_regulation": 1,
+  "ambient": 1,
+  "brand": 6,
+  "breaker": 3,
+  "iso8528_class": 2
+ },
+ "stopped": false,
+ "minutes": 6,
+ "done": true
+}

@@ -1,0 +1,116 @@
+{
+ "id": "shangyan-jiangsu",
+ "at": "2026-12-12T12:31:51.993Z",
+ "sites": [
+  "https://www.sypower.com/"
+ ],
+ "models": 13,
+ "have": {
+  "model": 13,
+  "power": 13,
+  "frequency": 13
+ },
+ "perSite": [
+  {
+   "site": "https://www.sypower.com/",
+   "robots": 504,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 262,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 91,
+ "productPagesMatched": 3,
+ "ourModelsOnWeb": 13,
+ "tablePages": 17,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.sypower.com/product_1/120_/_150_/_180_/_200_/_250_/_280_/_300_kW_Marine_Genset.html",
+   "name": "120 / 150 / 180 / 200 / 250 / 280 / 300 kW Marine Genset-SHANGYAN POWER",
+   "rows": 7,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "fuel_100",
+    "weight",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://www.sypower.com/product_1/600_/_660_/_700kW_Marine_Genset.html",
+   "name": "600 / 660 / 700kW Marine Genset-SHANGYAN POWER",
+   "rows": 6,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "fuel_100",
+    "weight",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://www.sypower.com/product_1/450kW_Marine_Genset_CCFJ450J-WSZ55.html",
+   "name": "450 / 500 / 550kW Marine Genset-SHANGYAN POWER",
+   "rows": 6,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "fuel_100",
+    "weight",
+    "standards"
+   ]
+  }
+ ],
+ "status": {
+  "200": 262,
+  "502": 2,
+  "504": 31,
+  "timeout": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 66,
+ "webNewExamples": [
+  "GR180E",
+  "GR180F",
+  "GR180G",
+  "R180H",
+  "GR180J",
+  "GR180K",
+  "GR160A",
+  "GR160B",
+  "GR160C",
+  "GR160D",
+  "GR450E",
+  "GR450F"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 21,
+  "frequency": 17,
+  "fuel_100": 9,
+  "weight": 81,
+  "standards": 91,
+  "phases": 14,
+  "voltage": 14,
+  "dimensions": 77,
+  "brand": 13,
+  "power_factor": 14,
+  "ambient": 3,
+  "noise": 57,
+  "overload": 3
+ },
+ "stopped": false,
+ "minutes": 20,
+ "done": true
+}

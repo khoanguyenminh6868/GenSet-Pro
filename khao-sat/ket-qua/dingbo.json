@@ -1,0 +1,145 @@
+{
+ "id": "dingbo",
+ "at": "2026-12-12T12:10:52.737Z",
+ "sites": [
+  "https://www.dieselgeneratortech.com/"
+ ],
+ "models": 56,
+ "have": {
+  "model": 56,
+  "power": 56,
+  "dimensions": 56,
+  "weight": 56,
+  "fuel": 6
+ },
+ "perSite": [
+  {
+   "site": "https://www.dieselgeneratortech.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 60,
+   "left": 2955,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 14,
+ "productPagesMatched": 1,
+ "ourModelsOnWeb": 56,
+ "tablePages": 7,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.dieselgeneratortech.com/genset/",
+   "name": "Diesel Genset Generator Price | Starlight Generator",
+   "rows": 152,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "dimensions",
+    "weight",
+    "brand"
+   ]
+  },
+  {
+   "url": "https://www.dieselgeneratortech.com/diesel-generators/introduction-of-Baudouin-M-series-land-power-generator-product.html",
+   "name": "Introduction of Baudouin M Series Land Power Generator Product",
+   "rows": 46,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "power",
+    "weight",
+    "noise",
+    "fuel_100",
+    "made_in",
+    "frequency",
+    "overload"
+   ]
+  },
+  {
+   "url": "https://www.dieselgeneratortech.com/weichai/650kva-520kw-weichai-diesel-generator-set.html",
+   "name": "650kVA/520kW Weichai Diesel Generator Set",
+   "rows": 25,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "current",
+    "frequency",
+    "power_factor",
+    "voltage",
+    "breaker",
+    "battery",
+    "phases",
+    "overload",
+    "ambient",
+    "freq_regulation",
+    "tank",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 60,
+  "403": 3,
+  "404": 42
+ },
+ "refusals": [
+  {
+   "url": "https://www.dieselgeneratortech.com/ats/ats/generator-automatic-transfer-switch.html",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.dieselgeneratortech.com/applications/applications/50kw-silent-diesel-generator-export-to-bosnia-and-herzegovina-at-china-canton-fair.html",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.dieselgeneratortech.com/diesel-generators/diesel-generators/a-comprehensive-analysis-of-the-electrical-principles-of-diesel-generator-set-controllers:popular-science-of-core-technologies-of-thebrainof-the-generator-set.html",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 4,
+ "webNewExamples": [
+  "QSB39G35G37G39",
+  "QSB59G30G31G33",
+  "QSL89G34G33G30",
+  "QSZ13G713L"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 14,
+  "power": 14,
+  "dimensions": 8,
+  "weight": 7,
+  "brand": 3,
+  "noise": 3,
+  "fuel_100": 3,
+  "made_in": 2,
+  "frequency": 9,
+  "overload": 3,
+  "current": 1,
+  "power_factor": 5,
+  "voltage": 9,
+  "breaker": 2,
+  "battery": 1,
+  "phases": 8,
+  "ambient": 3,
+  "freq_regulation": 1,
+  "tank": 3,
+  "standards": 1,
+  "fuel_75": 1,
+  "fuel_50": 1,
+  "fuel": 1
+ },
+ "stopped": true,
+ "minutes": 3,
+ "done": true
+}

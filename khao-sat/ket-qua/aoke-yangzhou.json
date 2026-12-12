@@ -1,0 +1,131 @@
+{
+ "id": "aoke-yangzhou",
+ "at": "2026-12-12T09:57:13.594Z",
+ "sites": [
+  "http://www.aokepower.cn/"
+ ],
+ "models": 142,
+ "have": {
+  "model": 142,
+  "power": 141,
+  "dimensions": 142,
+  "weight": 142,
+  "fuel": 1
+ },
+ "perSite": [
+  {
+   "site": "http://www.aokepower.cn/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 2091,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 2032,
+ "productPagesMatched": 525,
+ "ourModelsOnWeb": 142,
+ "tablePages": 103,
+ "pdf": [],
+ "probes": 1,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.aokepower.cn/index.php-m=content&c=index&a=lists&catid=25.htm",
+   "name": "发动机品牌 - 奥克发电【官网】|500KW发电机组，200KW发电机组，800KW发电机组，1000KW发电机组",
+   "rows": 100,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "voltage",
+    "fuel_100",
+    "noise",
+    "current",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "http://www.aokepower.cn/index.php-m=content&c=index&a=lists&catid=32.htm",
+   "name": "珀金斯系列 - 奥克发电【官网】|500KW发电机组，200KW发电机组，800KW发电机组，1000KW发电机组",
+   "rows": 43,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "voltage",
+    "fuel_100",
+    "noise",
+    "current",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "http://www.aokepower.cn/index.php-m=content&c=index&a=lists&catid=30.htm",
+   "name": "康明斯系列 - 奥克发电【官网】|500KW发电机组，200KW发电机组，800KW发电机组，1000KW发电机组",
+   "rows": 38,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "voltage",
+    "fuel_100",
+    "noise",
+    "current",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 2091,
+  "404": 144
+ },
+ "refusals": [],
+ "robotsSkipped": 1,
+ "webNewCodes": 147,
+ "webNewExamples": [
+  "AOKEC90",
+  "AOKEC132",
+  "AOKEC250",
+  "AOKEC440",
+  "AOKEC520",
+  "AOKEC560",
+  "AOKEC640",
+  "AOKEV114",
+  "AOKEV280",
+  "AOKEV445",
+  "AOKEV520",
+  "AOKEV560"
+ ],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "brand": 2001,
+  "genset_type": 1940,
+  "voltage": 2032,
+  "fuel_100": 556,
+  "noise": 823,
+  "current": 463,
+  "dimensions": 512,
+  "weight": 530,
+  "ambient": 468,
+  "standards": 431,
+  "power": 602,
+  "frequency": 442,
+  "power_factor": 431,
+  "breaker": 439,
+  "overload": 427,
+  "tank": 441,
+  "battery": 476,
+  "made_in": 2,
+  "load_step": 2
+ },
+ "stopped": false,
+ "minutes": 57,
+ "done": true
+}

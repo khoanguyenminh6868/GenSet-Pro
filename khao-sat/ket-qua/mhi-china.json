@@ -1,0 +1,229 @@
+{
+ "id": "mhi-china",
+ "at": "2026-12-12T13:50:36.222Z",
+ "sites": [
+  "https://www.mhi.com.cn/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.mhi.com.cn/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 90,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 10,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 8,
+ "pdf": [
+  {
+   "url": "https://www.mhi.com.cn/static/pdf/%E4%B8%89%E8%8F%B1%E6%9F%B4%E6%B2%B9%E5%8F%91%E7%94%B5%E6%9C%BA%E7%BB%84.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3632018
+  },
+  {
+   "url": "https://www.mhi.com.cn/static/pdf/%E4%B8%89%E8%8F%B1%E9%99%86%E7%94%A8%E6%9F%B4%E6%B2%B9%E5%8F%91%E5%8A%A8%E6%9C%BA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6058424
+  },
+  {
+   "url": "https://www.mhi.com.cn/static/pdf/%E4%B8%89%E8%8F%B1%E6%9F%B4%E6%B2%B9%E5%8F%91%E5%8A%A8%E6%9C%BA%E7%BA%AF%E6%AD%A3%E6%9C%BA%E6%B2%B9.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1103519
+  },
+  {
+   "url": "https://www.mhi.com.cn/static/pdf/Mitsubishi_Smart_Dryer_CN.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 3448443
+  },
+  {
+   "url": "https://www.mhi.com.cn/static/pdf/cp_catalogue_e.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 12440726
+  },
+  {
+   "url": "https://www.mhi.com.cn/static/pdf/MC-MJC_E.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1143771
+  },
+  {
+   "url": "https://www.mhi.com.cn/static/pdf/%E4%B8%89%E8%8F%B1%E8%88%B9%E7%94%A8%E5%8F%91%E5%8A%A8%E6%9C%BA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 547627
+  }
+ ],
+ "probes": 1,
+ "samples": [
+  {
+   "url": "https://www.mhi.com.cn/static/pdf/Mitsubishi_Smart_Dryer_CN.pdf",
+   "kind": "catalogue",
+   "from": "https://www.mhi.com.cn/product/environment/fuel-conversion_reuse.html",
+   "size": 3448443,
+   "pages": 2,
+   "producer": "Adobe PDF library 15.00",
+   "creator": "Adobe Illustrator 24.3 (Windows)",
+   "fonts": 4,
+   "chars": 1129,
+   "perPage": 565,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "dimensions",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "emission",
+     "dims",
+     "weight"
+    ],
+    "producer": "Adobe PDF library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.mhi.com.cn/static/pdf/cp_catalogue_e.pdf",
+   "kind": "catalogue",
+   "from": "https://www.mhi.com.cn/product/ship/deckcrane.html",
+   "size": 12440726,
+   "pages": 36,
+   "producer": "Adobe PDF Library 16.0.7",
+   "creator": "Adobe InDesign 17.4 (Macintosh)",
+   "fonts": 63,
+   "chars": 56183,
+   "perPage": 1561,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "noise",
+    "weight",
+    "power",
+    "voltage",
+    "frequency",
+    "fuel_100",
+    "made_in",
+    "dimensions",
+    "genset_type",
+    "overload"
+   ],
+   "layout": {
+    "keys": [
+     "emission",
+     "eff",
+     "bore",
+     "engPower",
+     "cooling",
+     "start",
+     "weight",
+     "oil",
+     "coolant",
+     "speed",
+     "bearing",
+     "fuel"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "514872b4"
+   }
+  },
+  {
+   "url": "https://www.mhi.com.cn/static/pdf/%E4%B8%89%E8%8F%B1%E6%9F%B4%E6%B2%B9%E5%8F%91%E7%94%B5%E6%9C%BA%E7%BB%84.pdf",
+   "kind": "khac",
+   "from": "https://www.mhi.com.cn/product/diesel/generator-sets/",
+   "size": 3632018,
+   "pages": 6,
+   "producer": "RICOH IM C3500",
+   "creator": "RICOH IM C3500",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "RICOH IM C",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.mhi.com.cn/product/gasturbines/lineup/h100/",
+   "name": "H-100系列",
+   "rows": 24,
+   "matched": false,
+   "fields": [
+    "frequency",
+    "weight",
+    "tank"
+   ]
+  },
+  {
+   "url": "https://www.mhi.com.cn/product/gasturbines/lineup/h100/index.html",
+   "name": "H-100系列",
+   "rows": 24,
+   "matched": false,
+   "fields": [
+    "frequency",
+    "weight",
+    "tank"
+   ]
+  },
+  {
+   "url": "https://www.mhi.com.cn/product/gasturbines/lineup/m701j/",
+   "name": "M701J系列",
+   "rows": 13,
+   "matched": false,
+   "fields": [
+    "frequency",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 90,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "frequency": 8,
+  "weight": 8,
+  "tank": 4,
+  "genset_type": 2
+ },
+ "stopped": false,
+ "minutes": 3,
+ "done": true
+}

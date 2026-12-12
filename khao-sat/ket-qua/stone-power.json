@@ -1,0 +1,137 @@
+{
+ "id": "stone-power",
+ "at": "2026-12-12T10:54:22.788Z",
+ "sites": [
+  "https://www.silentgeneratorset.com/"
+ ],
+ "models": 117,
+ "have": {
+  "model": 117,
+  "frequency": 20,
+  "power": 97
+ },
+ "perSite": [
+  {
+   "site": "https://www.silentgeneratorset.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 1355,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 841,
+ "productPagesMatched": 256,
+ "ourModelsOnWeb": 114,
+ "tablePages": 736,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.silentgeneratorset.com/sale-12817824-wet-type-manifold-cummins-boat-engine-cummins-ship-engine-1800-rpm-ccs.html",
+   "name": "Wet Type Manifold Cummins Boat Engine / Cummins Ship Engine 1800 Rpm CCS",
+   "rows": 78,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "standards",
+    "power",
+    "made_in",
+    "brand",
+    "fuel_100",
+    "weight",
+    "overload"
+   ]
+  },
+  {
+   "url": "https://www.silentgeneratorset.com/sale-12817631-895kw-1200-hp-cummins-marine-engines-model-kta38-m2-dry-type-manifold-for-boat.html",
+   "name": "895KW 1200 Hp Cummins Marine Engines Model KTA38-M2 Dry Type Manifold For Boat",
+   "rows": 71,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "standards",
+    "power",
+    "made_in",
+    "brand",
+    "weight",
+    "fuel_100",
+    "ambient",
+    "overload"
+   ]
+  },
+  {
+   "url": "https://www.silentgeneratorset.com/sale-10683926-heat-exchanger-marine-propulsion-engine-model-kta19-m3-600hp-for-tug-boat.html",
+   "name": "Heat Exchanger Marine Propulsion Engine Model KTA19-M3 600hp For Tug Boat",
+   "rows": 61,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "standards",
+    "power",
+    "made_in",
+    "brand",
+    "weight",
+    "noise",
+    "fuel_100",
+    "ambient",
+    "overload"
+   ]
+  }
+ ],
+ "status": {
+  "200": 1372,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 465,
+ "webNewExamples": [
+  "TP70CS",
+  "SM1700E5",
+  "SP66P",
+  "SD313E5",
+  "NOISELEVEL7M",
+  "SW250M5",
+  "WHI164A",
+  "WHI164B",
+  "WHI164C",
+  "WHI164D",
+  "SP96DS",
+  "SW150M5"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 841,
+  "standards": 841,
+  "power": 841,
+  "made_in": 839,
+  "brand": 838,
+  "fuel_100": 722,
+  "weight": 227,
+  "overload": 318,
+  "ambient": 231,
+  "noise": 692,
+  "frequency": 819,
+  "phases": 788,
+  "voltage": 783,
+  "power_factor": 545,
+  "dimensions": 511,
+  "battery": 544,
+  "breaker": 424,
+  "fuel": 484,
+  "freq_regulation": 351,
+  "tank": 604,
+  "fuel_75": 331,
+  "fuel_50": 254,
+  "current": 33,
+  "load_step": 4
+ },
+ "stopped": false,
+ "minutes": 34,
+ "done": true
+}

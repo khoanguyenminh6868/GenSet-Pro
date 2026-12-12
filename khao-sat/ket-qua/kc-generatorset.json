@@ -1,0 +1,114 @@
+{
+ "id": "kc-generatorset",
+ "at": "2026-12-12T13:49:04.082Z",
+ "sites": [
+  "https://www.kcgeneratorset.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.kcgeneratorset.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 41,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 29,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 4,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.kcgeneratorset.com/product/chongqing-pangu-diesel-generator-set/",
+   "name": "Chongqing Pangu Diesel Generator Set Manufacturers",
+   "rows": 8,
+   "matched": false,
+   "fields": [
+    "breaker",
+    "frequency",
+    "power",
+    "voltage",
+    "phases",
+    "power_factor",
+    "battery",
+    "tank",
+    "noise",
+    "freq_regulation",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://www.kcgeneratorset.com/product/dongfeng-cummins-generator-set/",
+   "name": "Dongfeng Cummins Generator Set Manufacturers",
+   "rows": 5,
+   "matched": false,
+   "fields": [
+    "breaker",
+    "frequency",
+    "power",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://www.kcgeneratorset.com/product/guangxi-yuchai-generator-sets/",
+   "name": "Guangxi Yuchai Generator Sets Manufacturers",
+   "rows": 5,
+   "matched": false,
+   "fields": [
+    "fuel_100",
+    "breaker",
+    "frequency",
+    "power",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 41,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 5,
+ "webNewExamples": [
+  "KCY400",
+  "KCY440",
+  "KCY900",
+  "KCY1000",
+  "KCY1100"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "breaker": 4,
+  "frequency": 29,
+  "power": 29,
+  "voltage": 27,
+  "phases": 26,
+  "power_factor": 26,
+  "battery": 26,
+  "tank": 2,
+  "noise": 9,
+  "freq_regulation": 26,
+  "genset_type": 3,
+  "fuel_100": 27,
+  "dimensions": 26,
+  "weight": 26,
+  "ambient": 25,
+  "current": 25,
+  "fuel_50": 4,
+  "fuel_75": 4
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

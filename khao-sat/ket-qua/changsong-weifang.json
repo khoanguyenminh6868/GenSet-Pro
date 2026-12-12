@@ -1,0 +1,118 @@
+{
+ "id": "changsong-weifang",
+ "at": "2026-12-12T12:20:10.906Z",
+ "sites": [
+  "http://www.changsongpower.com/"
+ ],
+ "models": 26,
+ "have": {
+  "model": 26,
+  "power": 26,
+  "dimensions": 26,
+  "weight": 26
+ },
+ "perSite": [
+  {
+   "site": "http://www.changsongpower.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 264,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 72,
+ "productPagesMatched": 5,
+ "ourModelsOnWeb": 26,
+ "tablePages": 5,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.changsongpower.com/cn/product/fadianji2131.html",
+   "name": "30KW 帕金斯柴油发电机组",
+   "rows": 29,
+   "matched": true,
+   "fields": [
+    "dimensions",
+    "weight",
+    "power",
+    "standards"
+   ]
+  },
+  {
+   "url": "http://www.changsongpower.com/cn/product/chaiyouji1043.html",
+   "name": "潍柴 120KW 沼气发电机组",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "fuel",
+    "power",
+    "current",
+    "voltage",
+    "power_factor",
+    "phases",
+    "dimensions",
+    "ambient",
+    "standards"
+   ]
+  },
+  {
+   "url": "http://www.changsongpower.com/cn/product/chaiyouji1030.html",
+   "name": "潍柴 120KW 燃气发电机组",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "fuel",
+    "power",
+    "current",
+    "voltage",
+    "power_factor",
+    "phases",
+    "dimensions",
+    "ambient",
+    "standards"
+   ]
+  }
+ ],
+ "status": {
+  "200": 264
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 1,
+ "webNewExamples": [
+  "NOISELP7M"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "dimensions": 21,
+  "weight": 21,
+  "power": 30,
+  "standards": 39,
+  "fuel": 10,
+  "current": 28,
+  "voltage": 37,
+  "power_factor": 19,
+  "phases": 21,
+  "ambient": 14,
+  "frequency": 31,
+  "freq_regulation": 10,
+  "fuel_100": 23,
+  "noise": 21,
+  "brand": 9,
+  "made_in": 15,
+  "overload": 14,
+  "battery": 38,
+  "tank": 16,
+  "genset_type": 37,
+  "breaker": 19
+ },
+ "stopped": false,
+ "minutes": 9,
+ "done": true
+}

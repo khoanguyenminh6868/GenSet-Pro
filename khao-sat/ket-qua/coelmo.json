@@ -1,0 +1,284 @@
+{
+ "id": "coelmo",
+ "at": "2026-12-12T12:29:33.397Z",
+ "sites": [
+  "https://coelmo.it/"
+ ],
+ "models": 14,
+ "have": {
+  "model": 14,
+  "power": 14
+ },
+ "perSite": [
+  {
+   "site": "https://coelmo.it/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 24,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 1,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 1,
+ "pdf": [
+  {
+   "url": "https://coelmo.it/wp-content/uploads/2026/09/POLITICA-QARS-Ed-7-rev-4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 218651
+  },
+  {
+   "url": "https://coelmo.it/wp-content/uploads/2025/06/Coelmo-questionario-soddisfazione-cliente.pdf?v=20261022",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 117054
+  },
+  {
+   "url": "https://coelmo.it/wp-content/uploads/2025/03/Coelmo_Codice_Etico.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 203850
+  },
+  {
+   "url": "https://coelmo.it/wp-content/uploads/2025/09/Bilancio_Sostenibilita_Coelmo_2025.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5366672
+  },
+  {
+   "url": "https://coelmo.it/wp-content/uploads/2025/03/CMV.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 155691
+  },
+  {
+   "url": "https://coelmo.it/wp-content/uploads/2025/03/MDG.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 177742
+  },
+  {
+   "url": "https://coelmo.it/wp-content/uploads/2026/03/Company-Overview.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3300347
+  },
+  {
+   "url": "https://coelmo.it/wp-content/uploads/2026/03/Coelmo_Industrial-Generating-Sets_ENG.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1487731
+  },
+  {
+   "url": "https://coelmo.it/cataloghi_pdf/Coelmo_Generatori_Marini.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2573377
+  },
+  {
+   "url": "https://coelmo.it/cataloghi_pdf/Coelmo_Syncmaster.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 548107
+  },
+  {
+   "url": "https://coelmo.it/cataloghi_pdf/Coelmo_Data_Center.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3045017
+  },
+  {
+   "url": "https://coelmo.it/cataloghi_pdf/Coelmo_HDP.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2040486
+  },
+  {
+   "url": "https://coelmo.it/wp-content/uploads/2025/03/Bilancio_Coelmo_2024-08-01_l.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 17041506
+  },
+  {
+   "url": "https://coelmo.it/en/detail-super-silent-generating-sets/productData.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://coelmo.it/en/detail-super-silent-generating-sets/documento.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://coelmo.it/dettaglio-gruppi-elettrogeni-super-silent/productData.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://coelmo.it/dettaglio-gruppi-elettrogeni-super-silent/documento.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  }
+ ],
+ "probes": 4,
+ "samples": [
+  {
+   "url": "https://coelmo.it/wp-content/uploads/2026/09/POLITICA-QARS-Ed-7-rev-4.pdf",
+   "kind": "khac",
+   "from": "https://coelmo.it/",
+   "size": 218651,
+   "pages": 3,
+   "producer": "KONICA MINOLTA bizhub C451i",
+   "creator": "KM_C451i",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "KONICA MINOLTA bizhub Ci",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://coelmo.it/wp-content/uploads/2025/06/Coelmo-questionario-soddisfazione-cliente.pdf?v=20261022",
+   "kind": "khac",
+   "from": "https://coelmo.it/",
+   "size": 117054,
+   "pages": 2,
+   "producer": "Adobe PDF Library 26.2.15",
+   "creator": "Acrobat PDFMaker 26 per Word",
+   "fonts": 5,
+   "chars": 2692,
+   "perPage": 1346,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://coelmo.it/wp-content/uploads/2025/03/Coelmo_Codice_Etico.pdf",
+   "kind": "khac",
+   "from": "https://coelmo.it/",
+   "size": 203850,
+   "pages": 15,
+   "producer": "Microsoft® Word 2019",
+   "creator": "Microsoft® Word 2019",
+   "fonts": 9,
+   "chars": 22498,
+   "perPage": 1500,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "ambient",
+    "power",
+    "power_factor"
+   ],
+   "layout": {
+    "keys": [
+     "pf"
+    ],
+    "producer": "Microsoft® Word",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://coelmo.it/en/products/battery-energy-storage-systems/",
+   "name": "HDP BESS Storage Systems",
+   "rows": 10,
+   "matched": false,
+   "fields": [
+    "battery",
+    "standards",
+    "genset_type",
+    "phases",
+    "frequency",
+    "voltage",
+    "fuel_100",
+    "noise",
+    "made_in",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 24,
+  "404": 27
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 10,
+ "webNewExamples": [
+  "HDPS36",
+  "HDPS596",
+  "HDPS8144",
+  "HDPS10192",
+  "HDPS1524",
+  "HDPS918",
+  "HDPS1530",
+  "HDPS2448",
+  "HDPS3060",
+  "HDPS4590"
+ ],
+ "maybeLinks": 4,
+ "productFieldPages": {
+  "battery": 1,
+  "standards": 1,
+  "genset_type": 1,
+  "phases": 1,
+  "frequency": 1,
+  "voltage": 1,
+  "fuel_100": 1,
+  "noise": 1,
+  "made_in": 1,
+  "power": 1
+ },
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

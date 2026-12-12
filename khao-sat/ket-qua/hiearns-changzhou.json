@@ -1,0 +1,108 @@
+{
+ "id": "hiearns-changzhou",
+ "at": "2026-12-12T13:41:20.237Z",
+ "sites": [
+  "https://www.hiearns.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.hiearns.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 256,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 11,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 11,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.hiearns.com/Product/9qwkjcyfdjz.html",
+   "name": "欢迎访问海润小型风冷柴油发电机,单缸风冷柴油发电机,手动风冷柴油发电机,手动风冷柴油发电机,超静音柴油发电机,便携式柴油发电机,水冷多缸柴油发电机生产厂家",
+   "rows": 14,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "fuel_100",
+    "frequency",
+    "power",
+    "voltage",
+    "power_factor",
+    "phases",
+    "noise",
+    "tank",
+    "breaker",
+    "current"
+   ]
+  },
+  {
+   "url": "https://www.hiearns.com/Product/18mlflcyfdj.html",
+   "name": "欢迎访问海润小型风冷柴油发电机,单缸风冷柴油发电机,手动风冷柴油发电机,手动风冷柴油发电机,超静音柴油发电机,便携式柴油发电机,水冷多缸柴油发电机生产厂家",
+   "rows": 8,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "power",
+    "fuel_100",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.hiearns.com/Product/198378.html",
+   "name": "欢迎访问海润小型风冷柴油发电机,单缸风冷柴油发电机,手动风冷柴油发电机,手动风冷柴油发电机,超静音柴油发电机,便携式柴油发电机,水冷多缸柴油发电机生产厂家",
+   "rows": 8,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "power",
+    "fuel_100",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 256,
+  "err": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 1,
+ "webNewExamples": [
+  "NOISELEVEL7DBA7M"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 11,
+  "fuel_100": 11,
+  "frequency": 7,
+  "power": 11,
+  "voltage": 7,
+  "power_factor": 1,
+  "phases": 7,
+  "noise": 1,
+  "tank": 2,
+  "breaker": 1,
+  "current": 7,
+  "dimensions": 10,
+  "weight": 10,
+  "overload": 5,
+  "standards": 5,
+  "ambient": 6
+ },
+ "stopped": false,
+ "minutes": 7,
+ "done": true
+}

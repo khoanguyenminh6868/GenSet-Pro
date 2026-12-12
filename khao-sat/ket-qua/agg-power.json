@@ -1,0 +1,4695 @@
+{
+ "id": "agg-power",
+ "at": "2026-12-12T11:28:42.930Z",
+ "sites": [
+  "https://www.aggpower.com/"
+ ],
+ "models": 77,
+ "have": {
+  "model": 77,
+  "power": 77
+ },
+ "perSite": [
+  {
+   "site": "https://www.aggpower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 1362,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 808,
+ "productPagesMatched": 82,
+ "ourModelsOnWeb": 63,
+ "tablePages": 808,
+ "pdf": [
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P10D5-403A-11G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3049145
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/LT%20SPEC%20KL1200A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 589742
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P330E5A-1706A-E93TAG1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3051001
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU330D5A-6LTAA9.5-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2808570
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS330D5-6ETAA11.8-G22.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2713509
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP350D5-WP10D320E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2999200
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE330E5-TCD8.7.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2874583
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H313E5-DP086CD.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2795313
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S313E5-DC09%20072A%2002-12.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055818
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20MS715D5-S6R2-PTA-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3044297
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V330E5-TAD842GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055308
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/W100G6-NG-WP6D132E301NG.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 745371
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/W1375G6-NG-16M33D1280NG11.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 755309
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P15D5-403A-15G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3048876
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/KL1400L5T-AU%20Parameter%20Sheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 900703
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P385E5-1706A-E93TAG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3050717
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU330D5-NTA855-G1A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2817787
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/Mobil-Pumps.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 267486
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS388D5-6ETAA11.8-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2447900
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B350D5-6M16G350-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3028412
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP375D5-WP12D353E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3021595
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE350D5-BF6M1015C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2853142
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H330E5-DP086CE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2795755
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S330E5-DC09%20072A%2002-13.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055651
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20MS825D5-S6R2-PTAA-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3052180
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V350E5-TAD1341GE-B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3078261
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/W100G5-NG-WP6D132E300NG.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 745805
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU1250G6-NG-K50N-G10S.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 810428
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/W1063G6-NG-12M33D960E311NG.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 773086
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P16.5D5-403A-15G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3049424
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/S400LDT.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1251080
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P400E5-2206C-E13TAG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3050923
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU330E5-QSM11-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2795027
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/Diesel-Engine-Driven-Welder-.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 372347
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS413D5-6ETAA12.8-G22.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2713452
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B400D5-6M21G400-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3028589
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP400D5-WP13D385E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2998328
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H358E5-DP126CA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2769076
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S330E5A-DC13%20507A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055477
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20MS1400D5-S12R-PTA-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3060805
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V358E5-TAD843GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3054853
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU1125G6-NG-K50N-G9S.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 756888
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/W625G6-NG-12M26D660E301NG.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 772513
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P22D5-404A-22G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3049442
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P450E5-2206C-E13TAG3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2785209
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU350D5-6LTAA9.5-G1(L%20type).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2190109
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS450D5-6ETAA12.8-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2447570
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B450D5-6M21G440-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2727437
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE413D5-BF6M1015CP.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2852908
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H400E5-DP126CB.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2769050
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S360E5-DC09%20072A%2002-14.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055897
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20MS1540D5-S12R-PTA2-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3060886
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V388E5-TAD1342GE-B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3078230
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU1000G6-NG-K38N-G8S.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 773706
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/W500G6-NG-6M33D480E311NG.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 745243
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P525G5-NG-4008-30TRS1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 772655
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P33D5-1103A-33G.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2477854
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P500E5-2506C-E15TAG1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3050823
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU350D5A-NTA855-G1B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2818034
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS500E5-6ETAA12.8-G31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2515037
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B500E5-6M21G500-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3028079
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/LLM-V8.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1174722
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP550E5-WP13D490E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2436499
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H413D5-DP126LB.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2769431
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V413E5-TAD1343GE-B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3078216
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU875G6-NG-K38N-G7S.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 773627
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/W250G6-NG-WP13D317E301NG.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 745672
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P50D5-1103A-33TG1_101136.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2477859
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P550E5-2506C-E15TAG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3050627
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU375E5-QSM11-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2179582
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS550E5-6ETAA12.8-G310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2520532
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B550E5-6M21G550-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2762001
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP650D5-6M33D572E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2999676
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE500E5-TCD13.0G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2883243
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H450E5-DP126CD.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2768874
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S400E5-DC13%20072A%2002-11.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055626
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20MS1650D5-S12R-PTAA2-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3060773
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V450E5-TAD1344GE-B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3078400
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU750G6-NG-K38N-G6S.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 773899
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/W181G6-NG-WP10D238E301NG.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 746048
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/P375G5-NG-4006-23TRS1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 745979
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P66D5-1103A-33TG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3049242
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P660E5-2806C-E18TAG1A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2474768
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU388D5-NTA855-G2A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2817814
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS625E5-6KTAA25-G310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2750103
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP715D5-6M33D633E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2418937
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE550E5-TCD13.0G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2883138
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H450D5-P158LE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2775756
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S450E5-DC13%20072A%2002-12.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055101
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V500E5-TAD1345GE-B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3077888
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU625G6-NG-K38N-G5S.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 773511
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/W63G6-NG-WP4D77E301NG.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 745868
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P72D5-1104A-44TG1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3049622
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P715E5-2806A-E18TAG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3051005
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU400E5A-QSM11-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2794603
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS700E5-6KTAA25-G39.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2483993
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B660D5-6M33G660-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3027130
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP750D5-6M33D670E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2999475
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE600D5-BF8M1015CP-LA%20G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2860317
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H500E5-DP126CE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2769209
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20MS1915D5-S16R-PTA-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3001859
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V550E5-TAD1346GE%20(G%20TYPE).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3096651
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU500G6-NG-K19N-G4S.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 745433
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/W1750G5-NG-12M55D1588A0NG.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 756028
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P88D5-1104A-44TG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2477862
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P770E5-2806A-E18TTAG4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2784281
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU400E5-QSG12-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2800375
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS770E5-6KTAA25-G38.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2483997
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP825E5-6M33D725E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2436495
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE625D5-BF8M1015CP-LA%20G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2860163
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H500D5-DP158LC.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2775941
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S500E5-DC13%20072A%2002-13.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055583
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20MS2100D5-S16R-PTA2-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3002138
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V550E5-TAD1641GE-B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3054632
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20YC2500G5-NG-YC16VC3300N-D30.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 999279
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/W1375G5-NG-16M33D1280NG10.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 755538
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P110D5-1104C-44TAG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3050025
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P825E5-2806A-E18TTAG5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3051387
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU413D5-NTAA855-G7.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2809175
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B715D5-6M33G715-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2516625
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP880D5-8M33D800E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2999522
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H550D5-DP158LD.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2775786
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V650E5-TAD1642GE-B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055414
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU375G6-NG-K19N-G2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 745540
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/W1000G5-NG-12M33D900E310NG.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 772938
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P150D5-1106A-70TG1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3044097
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P825D5-4006-23TAG2A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3088345
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU450D5-NTAA855-G7A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2809607
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS900E5-6KTAA25-G31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2484357
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP880D5A-12M26D792E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3021260
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE750D5-HC12V132ZL-LAG1A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2860487
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H625E5-DP158CC.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2775504
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S535E5-DC13%20093A%2002-72%20(G%20TYPE).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3075637
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20MS2250D5-S16R-PTAA2-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3001899
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V715E5-TWD1644GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3054934
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/W625G5-NG-12M26D605E300NG.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 772890
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P165D5-1106A-70TAG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3049531
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU450E5-QSG12-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2794926
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS1000E5-6WTAA35-G32.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2483824
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B750D5-6M33G750-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3027922
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP1000D5-8M33D890E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2999762
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE825D5-HC12V132ZL-LAG2A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2860550
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S550E5-DC13%20072A%2002-14.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055721
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V770E5-TWD1645GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3054877
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU1250G5-NG-K50N-G10_104452.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 811324
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/W500G5-NG-6M33D450E310NG.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 745921
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P200D5-1106A-70TAG3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3049467
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P880D5-4006-23TAG3A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3065035
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU500E5-QSZ13-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2795209
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS1100E5-6WTAA35-G31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2453041
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP1000D5-12M26D902E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3021372
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE313D6-BF6M1015C-LA%20G1B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2874902
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V825E5-TWD1744GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055678
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/YC875G5-NG-YC12VTD1350N-D30.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 773063
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU1125G5-NG-K50N-G9_104451.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 756021
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P220D5-1106A-70TAG4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3050923
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P900E5-5006AC-E23TAG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3064890
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU513E5-QSZ13-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2795373
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS1250E5-6WTAA35-G310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2471850
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP1100E5-8M33D975E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2456619
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE350E6-TCD8.7.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2875264
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H750D5-DP222LB.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3070311
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S600E5-DC16%20093A%2002-52.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055971
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20MS2500D5-S16R2-PTA-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3001321
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V330E6-TAD842GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055288
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU1000G5-NG-K38N-G8_104449.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 773433
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/W150G5-NG-WP10D200E300NG.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 746026
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P250E5-1206A-E70TTAG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3050820
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P1000D5-4008TAG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3068606
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU550E5A-QSZ13-G10.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2795068
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B880D5-8M33G900-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3027589
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE388D6-BF6M1015C-LA%20G3B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2875092
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H825D5-DP222LC.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3070387
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S600E5A-DC16%20093A%2002-52.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055971
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20MS2750D5-S16R2-PTAW2-E-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3001827
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V350E6-TAD843GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3054706
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU875G5-NG-K38N-G7_104448.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 773459
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/W63G5-NG-WP4D77E300NG.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 746001
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P275E5-1206A-E70TTAG3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3050628
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU550E5-QSX15-G8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2732109
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS1375E5-6WTAA35-G311.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2471400
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP1250E5-12M33D1108E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2978816
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE400D6-BF6M1015CP-LA%20G1B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2874515
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H825E5-DP222CA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3070125
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20MT715D5-S6R2-PTA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2999262
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V375E6-TAD1341GE-B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3078244
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU750G5-NG-K38N-G6_104451.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 773666
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P8D5-403A-11G%20(Y%20TYPE).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2807673
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P1100D5-4008TAG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3068614
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU550D5-KTA19-G3A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2841314
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B1000D5-8M33G1000-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3105129
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP1375D5-12M33D1210E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2537092
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE440D6-BF6M1015CP-LA%20G2B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2875091
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H880E5-DP222CB.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3070449
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S660E5A-DC16%20093A%2002-53.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3056232
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20MT825D5-S6R2-PTAA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3052589
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V440E6-TAD1342GE-B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3078221
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU625G5-NG-K38N-G5_104448.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 773644
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P11D5-1P-403A-15G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3048725
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P1100D5A-4008TAG2A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3068424
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU550D5A-KTA19-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2234666
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20WP1500D5-12M33G1320E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2411327
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE500E6-TCD13.0G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2883375
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H1000E5-DP222CC.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3070311
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V450E6-TAD1343GE-B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3078389
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU500G5-NG-K19N-G4_104447.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 745098
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P13D5-1P-403A-15G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3049082
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU625D5-KTAA19-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3107330
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B1100D5-12M26G1100-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3102420
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20WP1650E5-12M33D1500E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2418955
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE525D6-BF8M1015CP-LA%20G1B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2860274
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S700E5-DC16%20093A%2002-54.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055354
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20MT1100D5-S12H-PTA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3060854
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V500E6-TAD1344GE-B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3078248
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU438G5-NG-K19N-G3P_104447.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 745397
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P18D5-1P-404A-22G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3049089
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P1250D5-4008-30TAG3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3044435
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU650D5-KTA19-G8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2841516
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20B1250D5-12M33G1250-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3119699
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20WP1875E5-16M33D1680E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3031077
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S715E5-DC16%20078A%2002-42.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055985
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20MT1400D5-S12R-PTA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2282393
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V500E6-TAD1345GE-B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3078006
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU375G5-NG-K19N-G1_104446.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 745421
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU650D5A-KTAA19-G6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2817805
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20WP2000E5-16M33D1800E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3031344
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE625D6-BF8M1015CP-LA%20G3B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2860173
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S770E5-DC16%20078A%2002-43.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055830
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20MT1540D5-S12R-PTA2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3061087
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V563E6-TAD1346GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3067079
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/YC50G5-NG-YC4D90N-D30.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 744900
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P40D5-1P-1103A-33TG1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2493557
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P1375D5-4012-46TAG0A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3044829
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU688D5-KTAA19-G6A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2817717
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B1500D5-12M33G1500-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3059745
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20WP2250E5-16M33D1980E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3031309
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S800E5-DC16%20078A%2002-44.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055662
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20MT1650D5-S12R-PTAA2-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3061316
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V625E6-TAD1641GE-B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055359
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P50D5-1103A-33TG1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2477859
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P1375D5A-4012-46TAG2A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3044570
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU700D5-VTA28-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2816534
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B1650E5-12M33G1650-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3061881
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20WP2250E5A-20M33D2020E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3032084
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE750D6-HC12V132ZL-LAG1B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2860204
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S800E5A-DC16%20078A%2002-45.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055916
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20MT1915D5-S16R-PTA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3001875
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V688E6-TAD1642GE-B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055210
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU713E5-QSK19-G19.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2817243
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B1875E5-16M33G1900-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2521343
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20WP2500E5-20M33D2210E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3031593
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE825D6-HC12V132ZL-LAG2B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2859921
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S313E6-DC09%20072A%2002-11.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055605
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20MT2100D5-S16R-PTA2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3001745
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V750E6-TWD1644GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3054653
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P1500D5-4012-46TWG3A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3023277
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU750D5-KTA19-G9A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2813164
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B2000E5-16M33G2000-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2468277
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20WP2500E5A-12M55D2210E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2965481
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20MT2250D5-S16R-PTAA2-Y1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2168482
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P12D6-403D-11G.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3049173
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU825D5A-VTA28-G6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2827173
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B2250E5-16M33G2250-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3044866
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20WP2750E5-12M55D2450E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2965643
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H500D6-P158LE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2775872
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S344E6-DC09%20072A%2002-12.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055612
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P17D6-403D-15G.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3049254
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P1650D5-4012-46TAG2A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2476931
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU825D5-KTA38-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2837700
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B2250E5A-20M33G2250-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3044478
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20WP3000E5-12M55D2700E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2965421
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S360E6-DC09%20072A%2002-13.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055645
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20MT2500D5-S16R2-PTAW-E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3001801
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P20D6-403A-15G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3049596
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU880E5-QSK23-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2824870
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B2500E5-20M33G2500-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2468243
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20WP3125E5-16M55D2750E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3031923
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H575D6-DP158LC.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2776027
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20MT2750D5-S16R2-PTAW2-E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3001923
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P27D6-404D-22G.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3049258
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P1875D5-4012-46TAG3A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3044758
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS313D6-6DTAA8.9-G23.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2469071
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20WP3300E5-16M55D2900E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3031427
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H625D6-DP158LD.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2775699
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S413E6-DC09%20072A%2002-14.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055560
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P38D6-1103A-33G.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3049230
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU1000E5-QST30-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3120548
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS350D6-6ETAA11.8-G22.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2447712
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B2750E5-12M55G2750-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3045167
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20WP3750E5-16M55D3300E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3031323
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S440E6-DC13%20072A%2002-11.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3055494
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P59D6-1103A-33TG1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3049591
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P2000D5-4016-61TRG1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3042085
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU1000D5-KTA38-G2A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2836097
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS388D6-6ETAA11.8-G22.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2447549
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B3000E5-12M55G3000-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3044639
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20WP4125E5-16M55D3600E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3031492
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P75D6-1103A-33TG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2794294
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P2030D5-4016TAG1A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3042267
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU1100D5-KTA38-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2186819
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS413D6-6ETAA12.8-G22.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1773856485320/202611/DG%20SPEC%20B3125E5-16M55G3000-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H825D6-DP222LA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S500E6-DC13%20072A%2002-12.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P84D6-1104A-44TG1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P2260D5-4016TAG2A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU1250D5-KTA38-G9.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS440D6-6ETAA12.8-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B3300E5-16M55G3300-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H875D6-DP222LB.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P2500D5-4016-61TRG3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU1375E5-QSK38-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS500E6A-6ETAA12.8-G32.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B3750E5-16M55G3750-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H935D6-DP222LC.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P125D6-1104C-44TAG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/P2500E5-5016AC-E61TRG3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU1375D5-KTA50-G3(E%20type).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS563E6-6ETAA12.8-G310.1%20(E%20TYPE).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B4125E5-16M55G4000-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H938E6-DP222CA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S550E6A-DC13%20093A%2002-72.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P169D6-1106A-70TG1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P2500D5A-4016-61TRG3X.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU1675D5-KTA50-G8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS625E6-6KTAA25-G311.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B313D6-6M16G250-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H1000E6-DP222CB.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P188D6-1106A-70TAG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P375E6-1706A-E93TAG1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU1675D5A-KTA50-GS8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B388D6-6M16G308-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H1125E6-DP222CC.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S600E6A-DC16%20093A%2002-52.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P220D6-1106A-70TAG3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P440E6-2206C-E13TAG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU1700E5-QSK50-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS750E6-6KTAA25-G39.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B413D6-6M21G330-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S625E6-DC13%20093A%2002-74.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P250E6-1206A-E70TTAG1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P500E6-2206A-E13TAG6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU1825E5-QSK50-G7.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS825E6-6KTAA25-G32.1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B440D6-6M21G390-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P250E6A-1206A-E70TTAG3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P563E6-2506C-E15TAG1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU1875D5-KTA50-G15X.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS900E6-6KTAA25-G31.1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B500E6-6M21G400-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S660E6A-DC16%20093A%2002-53.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P625E6-2506C-E15TAG3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU2000E5-QSK50G16.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B550E6-6M21G460-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P688E6-2806C-E18TAG1A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU2000E5A-QSK60-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S715E6-DC16%20078A%2002-42.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P750E6-2806C-E18TAG3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU2063D5-KTA50-G16B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S715E6A-DC16%20093A%2002-54.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P20D6-1P-404D-22G(TAL-A42-A-S%20T-Y).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P825D6-4006-23TAG2A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU2250E5-QSK50G17.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S770E6-DC16%20078A%2002-43.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P30D6-1P-1103A-33G.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P888E6-2806A-E18TTAG6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU2250E5A-QSK60-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S800E6-DC16%20078A%2002-44.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P44D6-1P-1103A-33TG1%20(CUSTOMIZE).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P938D6-2806A-E18TTAG7.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU2500E5-QSK60-G8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B750D6-6M33G600-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S800E6A-DC16%20078A%2002-45.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P60D6-1P-1103A-33TG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P975D6-4008TAG1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU2500E5-QSK60G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B788D6-6M33G633-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P1000D6-4006-23TAG4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU2750E5-QSK60-G23.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B825E6-6M33G660-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P1100D6-4008TAG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU3000E5-QSK78-G9.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU3750E5-QSK95-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20CU30D5-4B3.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU313D6-6LTAA8.9-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20CU33D5-4BT3.9-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P1375D6-4012-46TWG2A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU344D6-6LTAA9.5-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20CU33D5A-4B3.9-G12.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P1500D6-4012-46TWG3A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU350D6-NTA855-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20B1000D6-8M33G800-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20CU44D5-4BT3.9-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU350E6-QSM11-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20CU44D5A-4BT3.9-G2%20(WHITE%20G%20TYPE).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P1675D6-4012-46TAG2A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU375E6-QSM11-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20CU55D5-4BTA3.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU388D6-NTA855-G1B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B1250D6-12M26G1000-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20CU66D5-4BTA3.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P1880D6-4012-46TAG3A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU388E6-QSM11-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20B1250D6A-12M33G1000-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20CU88D5-4BTA3.9-G11.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU400E6-QSM11-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B1375D6-12M33G1100-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20CU100D5A-4BTA3.9-G13.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU440E6-QSG12-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20B1500D6-12M33G1200-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20CU100D5-6BT5.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU440D6-NTA855-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B1625D6-12M33G1300-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20CU110D5-6BT5.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU500E6-QSG12-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20CU125D5-6BTA5.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU525E6-QSZ13-G5(G%20type).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B1875E6-16M33G1650-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20CU138D5-6BTAA5.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU550E6-QSZ13-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20B2000E6-16M33G1650-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20CU150D5-6BTAA5.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B2063E6-16M33G1650-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20CU165D5-6BTAA5.9-G12.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU625E6A-QSZ13-G11.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20B2188E6-16M33G1750-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20CU200D5-6CTA8.3-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU625E6-QSX15-G9.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B2500E6-20M33G2000-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20CU220D5-6CTAA8.3-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU625D6-KTA19-G3A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B2750E6-20M33G2200-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20CU275D5-6LTAA8.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU625D6A-KTA19-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20CU275D5A-NT855-GA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU688D6-KTAA19-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B3125E6-12M55G2500-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20CU300D5-6LTAA9.5-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU710E6-QSK19-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B3300E6-16M55G2640-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20CU300E5-QSM11-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU750D6-KTAA19-G6A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B3500E6-16M55G2800-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU750E6-QSK19-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B4125E6-16M55G3300-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU813E6-QSK19-G8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU850D6-KT38-G.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU963D6-KTA38-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU1000E6-QSK23-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU1000D6-KTA38-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU1038D6-KTA38-G2B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU1125E6-QST30-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU1125D6-KTA38-G2A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU1250D6-KTA38-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU1375D6-KTA38-G9.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU35D6-4B3.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU1450E6-QSK38-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU50D6-4BT3.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU1563D6-KTA50-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU55D6-4BT3.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU1563E6-QSK38-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU66D6-4BTA3.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU1788D6-KTA50-G12A(S6L1D-H).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU75D6-4BTA3.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU1875D6-KTA50-G9.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU100D6-4BTA3.9-G11.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU1875E6-QSK50-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU110D6-6BT5.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU2000E6-QSK50-G6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU125D6-6BT5.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU2200E6-QSK50-G23.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU150D6-6BTA5.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU2250E6-QSK60-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU165D6-6BTAA5.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU2500E6-QSK50-G24.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU188D6-6BTAA5.9-G12.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU2500E6A-QSK60-G7.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU200D6-6CTA8.3-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU2750E6-QSK60-G14.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU220D6-6CTA8.3-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU3125E6-QSK78-G7.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU250D6-6CTAA8.3-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU3438E6-QSK78-G8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU275D6-6LTAA8.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU4375E6-QSK95-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20CU300D6-6LTAA8.9-G2%20(G%20type).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU80D6-1P-4BTA3.9-G11.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU200D6-1P-6CTAA8.3-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20CU250D6-1P-6LTAA8.9-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B22D5-4M06G25-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B33D5-4M06G35-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B44D5-4M06G44-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B50D5-4M06G50-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B55E5-4M06G55-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B72D5-4M10G70-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B88D5-4M10G88-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B110D5-4M10G110-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B125D5-4M10G125-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B150D5-6M11G150-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B165D5-6M11G165-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B188D5-6M11G188-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B220D5-6M16G220-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B250D5-6M16G250-5-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B275D5-6M16G275-5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B25D6-4M06G20-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B31D6-4M06G25-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B42D6-4M06G33-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B50D6-4M06G41-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B63D6-4M06G50-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B69E6-4M06G55-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B100D6-4M10G83-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B125D6-4M10G100-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B138D6-6M11G135-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B165D6-6M11G135-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B200D6-6M11G160-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B220D6-6M11G176-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B250D6-6M16G200-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/group_1789026196528/202611/DG%20SPEC%20B275D6-6M16G220-6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE22D5-BFM3%20G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE33D5-BFM3T%20G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE44D5-BFM3T.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE55D5-BFM3C%20G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE66D5-BF4M2012%20(D%20TYPE).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE88D5-BF4M2012C%20G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE100D5-BF4M2012C%20G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE110D5-BF4M1013EC%20G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE125D5-BF4M1013EC%20G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE165D5-BF6M1013EC%20G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE250D5-BF6M1015-LA%20GA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE275E5-TCD8.0.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE55D6-BFM3T.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE66D6-BFM3C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE75D6-BF4M2012.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE90D6-BF4M2012C%20G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE110D6-BF4M2012C%20G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE120D6-BF4M1013EC%20G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE138D6-BF4M1013EC%20G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE150D6-BF4M1013FC.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE180D6-BF6M1013EC%20G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE220D6-BF6M1013FC%20G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE250D6-BF6M1013FC%20G3%20(G%20TYPE).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE275D6-BF6M1015-LA%20GB.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/DG%20SPEC%20DE300E6-TCD8.0.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AF16.5D5-AF2270-23D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AF22D5-AF2540-29D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AF33D5-AF2540-39D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AF44D5-AF3860-53D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AF55D5-AF3860-65D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AF66D5-AF3860-78D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AF13D5-1P-AF2270-23D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AF18D5-1P-AF2540-29D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AF22D5-1P-AF2540-35D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AF27D5-1P-AF2540-39D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS16.5D5-4Z2.3-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS22D5-4Z2.7-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS28D5-4Z3.0-G21_181743.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS33D5-4Z3.2-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS44D5-4ZT3.2-G21A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS55D5-4ZT3.5-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS66D5-4ZT4.1-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS69D5-4HT4.3-G22.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS75D5-4ZTAA4.1-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS88D5A-4HT4.3-G23.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS94D5-4HTAA4.3-G21A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS110D5-4HTAA4.3-G21A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS125D5-4HTAA4.3-G23A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS138D5-4HTAA4.3-G22A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS150D5-6HTAA6.5-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS165D5-6HTAA6.5-G22.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS206D5-6HTAA6.5-G23.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS220D5-6DTAA8.9-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS250D5-6DTAA8.9-G24.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS275D5-6DTAA8.9-G23.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS300D5-6ETAA11.8-G22.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS18D5-1P-4Z2.7-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS27D5-1P-4Z3.2-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AF22D6-AF2270-28D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AF33D6-AF2540-38D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AF44D6-AF3860-53D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AF50D6-AF3860-61D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AF66D6-AF3860-75D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AF75D6-AF3860-90D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AF17D6-1P-AF2270-28D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AF26D6-1P-AF2540-38D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AF35D6-1P-AF3860-53D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AF40D6-1P-AF3860-61D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS22D6-4Z2.3-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS28D6-4Z2.7-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS33D6-4Z3.0-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS44D6-4Z3.2-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS50D6-4ZT3.2-G21A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS66D6-4ZT3.5-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS83D6-4ZT4.1-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS88D6-4ZTAA4.1-G21A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS94D6-4HT4.3-G23.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS100D6-4HT4.3-G23.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS110D6-4HTAA4.3-G21A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS125D6-4HTAA4.3-G21A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS138D6-4HTAA4.3-G23A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS150D6-6HTAA6.5-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS165D6-6HTAA6.5-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS188D6-6HTAA6.5-G22.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS206D6-6HTAA6.5-G23.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS220D6-6HTAA6.5-G23.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS250D6-6DTAA8.9-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS275D6-6DTAA8.9-G24.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS17D6-1P-4Z2.3-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS22D6-1P-4Z2.7-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS26D6-1P-4Z3.0-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS35D6-1P-4Z3.2-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20AS40D6-1P-4ZT3.2-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H213E5-DP054CC.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H240E5-DP086CA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H250E5-DP086CB.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20H275E5-DP086CC.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20S275E5-DC09%20072A%2002-11.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V220E5-TAD840GE-B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V275E5-TAD841GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202609/DG%20SPEC%20V275E6-TAD841GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP22D5-WP2.3D25E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP33D5-WP2.3D33E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP44D5-WP2.3D40E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP50D5-WP2.3D48E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP69D5-WP4.1D66E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP88D5-WP4.1D80E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP125D5-WP4.1D113E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP150D5-WP6D132E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP165D5-WP6D152E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP188D5-WP6D167E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP220D5-WP10D200E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP250D5-WP10D238E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/WP275D5-WP10D264E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 16,
+ "samples": [
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P10D5-403A-11G1.pdf",
+   "kind": "to-may",
+   "from": "https://www.aggpower.com/p10d5-50hz/",
+   "size": 3049145,
+   "pages": 4,
+   "producer": "Adobe PDF Library 23.1.96",
+   "creator": "Acrobat PDFMaker 23 PowerPoint 版",
+   "fonts": 4,
+   "chars": 2371,
+   "perPage": 593,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "standards",
+    "voltage",
+    "power",
+    "frequency",
+    "phases",
+    "power_factor",
+    "overload",
+    "genset_type",
+    "dimensions",
+    "brand",
+    "weight",
+    "tank",
+    "fuel",
+    "noise",
+    "fuel_75",
+    "fuel_100",
+    "fuel_50",
+    "battery"
+   ],
+   "layout": {
+    "keys": [
+     "standards",
+     "voltage",
+     "dims",
+     "weight",
+     "tank",
+     "noise",
+     "fuel75",
+     "cooling",
+     "gov",
+     "cyl",
+     "fuel",
+     "oil"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "e0564934"
+   }
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202611/DG%20SPEC%20P330E5A-1706A-E93TAG1.pdf",
+   "kind": "to-may",
+   "from": "https://www.aggpower.com/p330e5-50hz/",
+   "size": 3051001,
+   "pages": 4,
+   "producer": "Adobe PDF Library 23.1.96",
+   "creator": "Acrobat PDFMaker 23 PowerPoint 版",
+   "fonts": 4,
+   "chars": 2413,
+   "perPage": 603,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "standards",
+    "voltage",
+    "power",
+    "frequency",
+    "phases",
+    "power_factor",
+    "overload",
+    "genset_type",
+    "dimensions",
+    "brand",
+    "weight",
+    "tank",
+    "fuel",
+    "noise",
+    "fuel_75",
+    "fuel_100",
+    "fuel_50",
+    "battery"
+   ],
+   "layout": {
+    "keys": [
+     "standards",
+     "voltage",
+     "dims",
+     "weight",
+     "tank",
+     "noise",
+     "asp",
+     "fuel75",
+     "aircool",
+     "cooling",
+     "gov",
+     "cyl"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "08741d73"
+   }
+  },
+  {
+   "url": "https://www.aggpower.com/storage/default/202610/Mobil-Pumps.pdf",
+   "kind": "khac",
+   "from": "https://www.aggpower.com/agg-mobile-pumps/",
+   "size": 267486,
+   "pages": 3,
+   "producer": "GPL Ghostscript 10.02.1",
+   "creator": "Adobe Illustrator 26.0 (Windows)",
+   "fonts": 5,
+   "chars": 2785,
+   "perPage": 928,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "tank",
+    "genset_type",
+    "brand",
+    "ambient",
+    "dimensions",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "tank",
+     "speed",
+     "engPower",
+     "dims",
+     "weight"
+    ],
+    "producer": "GPL Ghostscript",
+    "sig": "aa8d5b72"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.aggpower.com/small-range/",
+   "name": "This is not the official address of this website",
+   "rows": 286,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "voltage",
+    "frequency",
+    "phases",
+    "brand"
+   ]
+  },
+  {
+   "url": "https://www.aggpower.com/small-range/?frequency=50Hz",
+   "name": "This is not the official address of this website",
+   "rows": 286,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "voltage",
+    "frequency",
+    "phases",
+    "brand"
+   ]
+  },
+  {
+   "url": "https://www.aggpower.com/small-range/?frequency=60Hz",
+   "name": "This is not the official address of this website",
+   "rows": 286,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "voltage",
+    "frequency",
+    "phases",
+    "brand"
+   ]
+  }
+ ],
+ "status": {
+  "200": 1362
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 769,
+ "webNewExamples": [
+  "CU30D5",
+  "CU33D5",
+  "CU33D5A",
+  "CU44D5",
+  "CU44D5A",
+  "CU55D5",
+  "CU66D5",
+  "CU88D5",
+  "CU100D5A",
+  "CU100D5",
+  "CU110D5",
+  "CU125D5"
+ ],
+ "maybeLinks": 16,
+ "productFieldPages": {
+  "power": 808,
+  "genset_type": 808,
+  "voltage": 808,
+  "frequency": 807,
+  "phases": 806,
+  "brand": 769,
+  "fuel": 761,
+  "dimensions": 613,
+  "weight": 748,
+  "tank": 613,
+  "iso8528_class": 748,
+  "standards": 752,
+  "ambient": 751,
+  "made_in": 232,
+  "battery": 2,
+  "noise": 4,
+  "power_factor": 3,
+  "current": 2,
+  "fuel_75": 2,
+  "fuel_100": 2,
+  "freq_regulation": 1,
+  "fuel_50": 2,
+  "overload": 1,
+  "breaker": 1
+ },
+ "stopped": false,
+ "minutes": 42,
+ "done": true
+}
