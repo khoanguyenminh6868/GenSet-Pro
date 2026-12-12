@@ -1,0 +1,163 @@
+muc	n	tên tờ	dòng tiêu đề nguyên văn	kW dòng	kVA dòng	kVA bảng	kW động cơ	dòng điện A	kết quả
+lay	1001	LG55SC	| SDEC Generator | Prime Power: 55KW/68.75KVA	55	68.75	68.75	55	99	khớp nguyên văn, tên, kVA
+lay	1002	LG68SC	| SDEC Generator | Prime Power: 68KW/85KVA	68	85	85	68	123	khớp nguyên văn, tên, kVA
+lay	1003	LG90SC	| SDEC Generator | Prime Power: 90KW/113KVA	90	113	113	96	162	khớp nguyên văn, tên, kVA
+lay	1004	LG100SC	| SDEC Generator | Prime Power: 100KW/125KVA	100	125	125	96	180	khớp nguyên văn, tên, kVA
+lay	1005	LG128SC	| SDEC Generator | Prime Power: 128KW/160KVA	128	160	160	128	231	khớp nguyên văn, tên, kVA
+lay	1006	LG136SC	| SDEC Generator | Prime Power: 136KW/170KVA	136	170	170		245	khớp nguyên văn, tên, kVA
+lay	1007	LG150SC	| SDEC Generator | Prime Power: 150KW/187KVA	150	187	187	145.6	271	khớp nguyên văn, tên, kVA
+lay	1008	LG160SC	| SDEC Generator | Prime Power: 160KW/200KVA	160	200	200	160	289	khớp nguyên văn, tên, kVA
+lay	1009	LG180SC	| SDEC Generator | Prime Power: 180KW/225KVA	180	225	225	184	325	khớp nguyên văn, tên, kVA
+lay	1010	LG200SC	| SDEC Generator | Prime Power: 200KW/250KVA	200	250	250		361	khớp nguyên văn, tên, kVA
+lay	1011	LG220SC	| SDEC Generator | Prime Power: 220KW/275KVA	220	275	275	220	397	khớp nguyên văn, tên, kVA
+lay	1014	LG280SC	| SDEC Generator | Prime Power: 280KW/350KVA	280	350	350	280	505	khớp nguyên văn, tên, kVA
+lay	1015	LG300SC	| SDEC Generator | Prime Power: 300KW/375KVA	300	375	375	320	541	khớp nguyên văn, tên, kVA
+lay	1016	LG350SC	| SDEC Generator | Prime Power: 350KW/437.5KVA	350	437.5	437.5	320	631	khớp nguyên văn, tên, kVA
+lay	1017	LG400SC	| SDEC Generator | Prime Power: 400KW/500KVA	400	500	500	400	722	khớp nguyên văn, tên, kVA
+lay	1018	LG450SC	| SDEC Generator | Prime Power: 450KW/562KVA	450	562	562	440	812	khớp nguyên văn, tên, kVA
+lay	1019	LG500SC	| SDEC Generator | Prime Power: 500KW/625KVA	500	625	625	500	902	khớp nguyên văn, tên, kVA
+lay	1020	LG540SC	| SDEC Generator | Prime Power: 540KW/675KVA	540	675	675	536	947	khớp nguyên văn, tên, kVA
+lay	1021	LG600SC	| SDEC Generator | Prime Power: 600KW/750KVA	600	750	750	600	1083	khớp nguyên văn, tên, kVA
+lay	1022	LG700SC	| SDEC Generator | Prime Power: 700KW/875KVA	700	875	875	728	1263	khớp nguyên văn, tên, kVA
+lay	1023	LG45SD	| SDEC Generator | Prime Power: 45KW/56.25KVA	45	56.25	56.25	48	81	khớp nguyên văn, tên, kVA
+lay	1024	LG55SD	| SDEC Generator | Prime Power: 55KW/68.75KVA	55	68.75	68.75	58	99	khớp nguyên văn, tên, kVA
+lay	1025	LG68SD	| SDEC Generator | Prime Power: 68KW/85KVA	68	85	85	68	123	khớp nguyên văn, tên, kVA
+lay	1026	LG80SD	| SDEC Generator | Prime Power: 80KW/100KVA	80	100	100		144	khớp nguyên văn, tên, kVA
+lay	1027	LG90SD	| SDEC Generator | Prime Power: 90KW/113KVA	90	113	113	96	162	khớp nguyên văn, tên, kVA
+lay	1028	LG100SD	| SDEC Generator | Prime Power: 100KW/125KVA	100	125	125		180	khớp nguyên văn, tên, kVA
+lay	1029	LG110C	| SDEC Generator | Prime Power: 110KW/138KVA	110	138	138	112	198	khớp nguyên văn, tên, kVA
+lay	1030	LG120SD	| SDEC Generator | Prime Power: 120KW/150KVA	120	150	150	120	217	khớp nguyên văn, tên, kVA
+lay	1032	LG160SD	| SDEC Generator | Prime Power: 160KW/200KVA	160	200	200	200	289	khớp nguyên văn, tên, kVA
+lay	1033	LG180SD	| SDEC Generator | Prime Power: 180KW/225KVA	180	225	225	184	325	khớp nguyên văn, tên, kVA
+lay	1034	LG200C	| SDEC Generator | Prime Power: 200KW/250KVA	200	250	250	200	361	khớp nguyên văn, tên, kVA
+lay	1035	LG280SD	| SDEC Generator | Prime Power: 280KW/350KVA	280	350	350	280	505	khớp nguyên văn, tên, kVA
+lay	1036	LG300SD	| SDEC Generator | Prime Power: 300KW/375KVA	300	375	375	280	541	khớp nguyên văn, tên, kVA
+lay	1037	LG320SD	| SDEC Generator | Prime Power: 320KW/400KVA	320	400	400	320	577	khớp nguyên văn, tên, kVA
+lay	1038	LG360SD	| SDEC Generator | Prime Power: 360KW/450KVA	360	450	450	330/401	650	khớp nguyên văn, tên, kVA
+lay	1039	LG400SD	| SDEC Generator | Prime Power: 400KW/500KVA	400	500	500	400/460	722	khớp nguyên văn, tên, kVA
+lay	1040	LG460SD	| SDEC Generator | Prime Power: 460KW/575KVA	460	575	575	488/520	830	khớp nguyên văn, tên, kVA
+lay	1041	LG510SD	| SDEC Generator | Prime Power: 510KW/637.5KVA	510	637.5	637.5	500	920	khớp nguyên văn, tên, kVA
+lay	1042	LG550SD	| SDEC Generator | Prime Power: 550KW/687.5KVA	550	687.5	687.5	536/622	992	khớp nguyên văn, tên, kVA
+lay	1043	LG600SD	| SDEC Generator | Prime Power: 600KW/750KVA	600	750	750	600	1083	khớp nguyên văn, tên, kVA
+lay	1044	LG650SD	| SDEC Generator | Prime Power: 650KW/812.5KVA	650	812.5	812.5	640	1173	khớp nguyên văn, tên, kVA
+lay	1045	LG728SD	| SDEC Generator | Prime Power: 728KW/910KVA	728	910	910	728	1314	khớp nguyên văn, tên, kVA
+lay	1046	LG800SD	| SDEC Generator | Prime Power: 800KW/1000KVA	800	1000	1000	800/882	1443	khớp nguyên văn, tên, kVA
+lay	1047	LG17C	| Cummins Generator | Prime Power: 17KW/21.25KVA	17	21.25	21.25	18/20	31	khớp nguyên văn, tên, kVA
+lay	1048	LG22C	| Cummins Generator | Prime Power: 22KW/27.5KVA	22	27.5	27.5	22/24	40	khớp nguyên văn, tên, kVA
+lay	1049	LG22C	| Cummins Generator | Prime Power: 22KW/27.5KVA	22	27.5	27.5	22/24	40	khớp nguyên văn, tên, kVA
+lay	1051	LG32C	| Cummins Generator | Prime Power: 32KW/40KVA	32	40	40	34/36	58	khớp nguyên văn, tên, kVA
+lay	1052	LG32C	| Cummins Generator | Prime Power: 32KW/40KVA	32	40	40	34/36	58	khớp nguyên văn, tên, kVA
+lay	1057	LG64C	| Cummins Generator | Prime Power: 64KW/80KVA	64	80	80	64/79	115	khớp nguyên văn, tên, kVA
+lay	1058	LG68C	| Cummins Generator | Prime Power: 68KW/85KVA	68	85	85	68/87	123	khớp nguyên văn, tên, kVA
+lay	1059	LG75C	| Cummins Generator | Prime Power: 75KW/93.75KVA	75	93.75	93.75	80/87	135	khớp nguyên văn, tên, kVA
+lay	1062	LG84C	| Cummins Generator | Prime Power: 84KW/105KVA	84	105	105	96/96	152	khớp nguyên văn, tên, kVA
+lay	1065	LG100C	| Cummins Generator | Prime Power: 100KW/125KVA	100	125	125	96/120	180	khớp nguyên văn, tên, kVA
+lay	1066	LG100C	| Cummins Generator | Prime Power: 100KW/125KVA	100	125	125	96/120	180	khớp nguyên văn, tên, kVA
+lay	1068	LG120C	| Cummins Generator | Prime Power: 120KW/150KVA	120	150	150	120/140	217	khớp nguyên văn, tên, kVA
+lay	1069	LG120C	| Cummins Generator | Prime Power: 120KW/150KVA	120	150	150	120/151	217	khớp nguyên văn, tên, kVA
+lay	1070	LG144C	| Cummins Generator | Prime Power: 144KW/180KVA	144	180	180	145.6/168	260	khớp nguyên văn, tên, kVA
+lay	1071	LG145C	| Cummins Generator | Prime Power: 145KW/181.25KVA	145	181.25	181.25	145.6/163	262	khớp nguyên văn, tên, kVA
+lay	1072	LG145C	| Cummins Generator | Prime Power: 145KW/181.25KVA	145	181.25	181.25	145.6/163	262	khớp nguyên văn, tên, kVA
+lay	1073	LG160C	| Cummins Generator | Prime Power: 160KW/200KVA	160	200	200	183	289	khớp nguyên văn, tên, kVA
+lay	1074	LG160C	| Cummins Generator | Prime Power: 160KW/200KVA	160	200	200	206	289	khớp nguyên văn, tên, kVA
+lay	1076	LG200C	| Cummins Generator | Prime Power: 200KW/250KVA	200	250	250	200/224	361	khớp nguyên văn, tên, kVA
+lay	1077	LG200C	| Cummins Generator | Prime Power: 200KW/250KVA	200	250	250	200/220	361	khớp nguyên văn, tên, kVA
+lay	1078	LG200C	| Cummins Generator | Prime Power: 200KW/250KVA	200	250	250	230	361	khớp nguyên văn, tên, kVA
+lay	1079	LG200C	| Cummins Generator | Prime Power: 200KW/250KVA	200	250	250	200/243	361	khớp nguyên văn, tên, kVA
+lay	1080	LG250C	| Cummins Generator | Prime Power: 250KW/313KVA	250	313	313	282	451	khớp nguyên văn, tên, kVA
+lay	1082	LG250C	| Cummins Generator | Prime Power: 250KW/313KVA	250	313	313	282	451	khớp nguyên văn, tên, kVA
+lay	1084	LG280C	| Cummins Generator | Prime Power: 280KW/350KVA	280	350	350	321	505	khớp nguyên văn, tên, kVA
+lay	1085	LG288C	| Cummins Generator | Prime Power: 288KW/360KVA	288	360	360	280/292	520	khớp nguyên văn, tên, kVA
+lay	1086	LG288C	| Cummins Generator | Prime Power: 288KW/360KVA	288	360	360	280/328	520	khớp nguyên văn, tên, kVA
+lay	1087	LG310C	| Cummins Generator | Prime Power: 310KW/387.5KVA	310	387.5	387.5	320/340	559	khớp nguyên văn, tên, kVA
+lay	1088	LG320C	| Cummins Generator | Prime Power: 320KW/400KVA	320	400	400	320/367	577	khớp nguyên văn, tên, kVA
+lay	1089	LG320C	| Cummins Generator | Prime Power: 320KW/400KVA	320	400	400	320/358	649.44	khớp nguyên văn, tên, kVA
+lay	1091	LG360C	| Cummins Generator | Prime Power: 360KW/450KVA	360	450	450	400	650	khớp nguyên văn, tên, kVA
+lay	1093	LG360C	| Cummins Generator | Prime Power: 360KW/450KVA	360	450	450	402	650	khớp nguyên văn, tên, kVA
+lay	1095	LG380C	| Cummins Generator | Prime Power: 380KW/475KVA	380	475	475	450	686	khớp nguyên văn, tên, kVA
+lay	1096	LG400C	| Cummins Generator | Prime Power: 400KW/500KVA	400	500	500	400/463	722	khớp nguyên văn, tên, kVA
+lay	1097	LG400C	| Cummins Generator | Prime Power: 400KW/500KVA	400	500	500	400/451	722	khớp nguyên văn, tên, kVA
+lay	1098	LG440C	| Cummins Generator | Prime Power: 440KW/550KVA	440	550	550	440/470	794	khớp nguyên văn, tên, kVA
+lay	1099	LG460C	| Cummins Generator | Prime Power: 460KW/575KVA	460	575	575	488/570	830	khớp nguyên văn, tên, kVA
+lay	1100	LG460C	| Cummins Generator | Prime Power: 460KW/575KVA	460	575	575	488/503	830	khớp nguyên văn, tên, kVA
+lay	1102	LG470C	| Cummins Generator | Prime Power: 470KW/587.5KVA	470	587.5	587.5	500/520	848	khớp nguyên văn, tên, kVA
+lay	1103	LG500C	| Cummins Generator | Prime Power: 500KW/625KVA	500	625	625	500/560	902	khớp nguyên văn, tên, kVA
+lay	1104	LG520C	| Cummins Generator | Prime Power: 520KW/650KVA	520	650	650	536/574	938	khớp nguyên văn, tên, kVA
+lay	1106	LG570C	| Cummins Generator | Prime Power: 570KW/713KVA	570	713	713	634	1028	khớp nguyên văn, tên, kVA
+lay	1108	LG600C	| Cummins Generator | Prime Power: 600KW/750KVA	600	750	750	600/664	1083	khớp nguyên văn, tên, kVA
+lay	1109	LG600C	| Cummins Generator | Prime Power: 600KW/750KVA	600	750	750	600/647	1083	khớp nguyên văn, tên, kVA
+lay	1110	LG640C	| Cummins Generator | Prime Power: 640KW/800KVA	640	800	800	640/711	1155	khớp nguyên văn, tên, kVA
+lay	1113	LG800C	| Cummins Generator | Prime Power: 800KW/1000KVA	800	1000	1000	800/880	1443	khớp nguyên văn, tên, kVA
+lay	1114	LG800C	| Cummins Generator | Prime Power: 800KW/1000KVA	800	1000	1000	800/880	1443	khớp nguyên văn, tên, kVA
+lay	1123	LG18WP	| Weichai Generator | Prime Power: 18KW/22.5KVA	18	22.5	22.5	18	32.5	khớp nguyên văn, tên, kVA
+lay	1125	LG30WP	| Weichai Generator | Prime Power: 30KW/37.5KVA	30	37.5	37.5	30	54.1	khớp nguyên văn, tên, kVA
+lay	1127	LG50WP	| Weichai Generator | Prime Power: 50KW/62.5KVA	50	62.5	62.5	48	90.2	khớp nguyên văn, tên, kVA
+lay	1130	LG100WP	| Weichai Generator | Prime Power: 100KW/125KVA	100	125	125	96	180	khớp nguyên văn, tên, kVA
+lay	1131	LG120WP	| Weichai Generator | Prime Power: 120KW/150KVA	120	150	150	120	217	khớp nguyên văn, tên, kVA
+lay	1133	LG160WP	| Weichai Generator | Prime Power: 160KW/200KVA	160	200	200	160	289	khớp nguyên văn, tên, kVA
+lay	1135	LG200WP	| Weichai Generator | Prime Power: 200KW/250KVA	200	250	250	200	361	khớp nguyên văn, tên, kVA
+lay	1136	LG250WP	| Weichai Generator | Prime Power: 250KW/313KVA	250	313	313	280	451	khớp nguyên văn, tên, kVA
+lay	1137	LG250WP	| Weichai Generator | Prime Power: 250KW/313KVA	250	313	313	240	451	khớp nguyên văn, tên, kVA
+lay	1138	LG300WP	| Weichai Generator | Prime Power: 300KW/375KVA	300	375	375	300	541	khớp nguyên văn, tên, kVA
+lay	1139	LG320WP	| Weichai Generator | Prime Power: 320KW/400KVA	320	400	400	320	557.4	khớp nguyên văn, tên, kVA
+lay	1140	LG350WP	| Weichai Generator | Prime Power: 350KW/438KVA	350	438	438	400	631	khớp nguyên văn, tên, kVA
+lay	1141	LG400WP	| Weichai Generator | Prime Power: 400KW/500KVA	400	500	500	440	722	khớp nguyên văn, tên, kVA
+lay	1142	LG400WP	| Weichai Generator | Prime Power: 400KW/500KVA	400	500	500	400	722	khớp nguyên văn, tên, kVA
+lay	1144	LG520WP	| Weichai Generator | Prime Power: 520KW/650KVA	520	650	650	536	938	khớp nguyên văn, tên, kVA
+lay	1146	LG640WP	| Weichai Generator | Prime Power: 640KW/800KVA	640	800	800	640	1155	khớp nguyên văn, tên, kVA
+lay	1148	LG800WP	| Weichai Generator | Prime Power: 800KW/1000KVA	800	1000	1000	728	1443	khớp nguyên văn, tên, kVA
+lay	1154	LG1300WP	| Weichai Generator | Prime Power: 1300KW/1625KVA	1300	1625	1625	1320	2346	khớp nguyên văn, tên, kVA
+lay	1155	LG1400WP	| Weichai Generator | Prime Power: 1400KW/1750KVA	1400	1750	1750	1320	1526	khớp nguyên văn, tên, kVA
+lay	1156	LG1500WP	| Weichai Generator | Prime Power: 1500KW/1875KVA	1500	1875	1875	1520	2706	khớp nguyên văn, tên, kVA
+lay	1157	LG1600WP	| Weichai Generator | Prime Power: 1600KW/2000KVA	1600	2000	2000	1520	2887	khớp nguyên văn, tên, kVA
+lay	1159	LG1800WP	| Weichai Generator | Prime Power: 1800KW/2250KVA	1800	2250	2250	1989	3248	khớp nguyên văn, tên, kVA
+lay	1160	LG1800WP	| Weichai Generator | Prime Power: 1800KW/2250KVA	1800	2250	2250	1989	3248	khớp nguyên văn, tên, kVA
+lay	1161	LG2000WP	| Weichai Generator | Prime Power: 2000KW/2500KVA	2000	2500	2500	2060	3608	khớp nguyên văn, tên, kVA
+lay	1162	LG2200WP	| Weichai Generator | Prime Power: 2200KW/2750KVA	2200	2750	2750	2060	3969	khớp nguyên văn, tên, kVA
+lay	1163	LG2400WP	| Weichai Generator | Prime Power: 2400KW/3000KVA	2400	3000	3000	2470	4330	khớp nguyên văn, tên, kVA
+lay	1164	LG2600WP	| Weichai Generator | Prime Power: 2600KW/3250KVA	2600	3250	3250	2470	4691	khớp nguyên văn, tên, kVA
+khong-lay	1012	LG250SC	| SDEC Generator | Prime Power: 250KW312.5KVA | kva 312.5						
+khong-lay	1013	LG250SC	| SDEC Generator | Prime Power: 250KW312.5KVA | kva 312.5						
+khong-lay	1031		không có dòng tiêu đề						
+khong-lay	1050	LG25C	| Cummins Generator | Prime Power: | 25KW/31.25KVA | kva 31.25						
+khong-lay	1053	LG48C	ĐẠT ĐIỀU KIỆN NHƯNG KHÔNG TRONG DANH SÁCH: | Cummins Generator | Prime Power: 48KW/60KVA | kva 60						
+khong-lay	1054	LG50C	| Cummins Generator | Prime Power: 52KW/65KVA | kva 65						
+khong-lay	1055	LG50C	| Cummins Generator | Prime Power: 52KW/65KVA | kva 65						
+khong-lay	1056	LG60C	| Cummins Generator | Prime Power: 58KW/72.5KVA | kva 72.5						
+khong-lay	1060	LG80C	| Cummins Generator | Prime Power: 75KW/93.75KVA | kva 93.75						
+khong-lay	1061	LG80C	| Cummins Generator | Prime Power: | 75KW/93.75KVA | kva 93.75						
+khong-lay	1063	LG90C	| Cummins Generator | Prime Power: 92KW/115KVA | kva 115						
+khong-lay	1067	LG110C	| Cummins Generator | Prime Power: 108KW/135KVA | kva 135						
+khong-lay	1075	LG180C	| Cummins Generator | Prime Power: 200KW/250KVA | kva 250						
+khong-lay	1081	LG220C	| Cummins Generator | Prime Power: 216KW/270KVA | kva 270						
+khong-lay	1083	LG260C	| Cummins Generator | Prime Power: 256KW/320KVA | kva 320						
+khong-lay	1090	LG360C	| Cummins Generator | Prime Power: 350KW/437.5KVA | kva 437.5						
+khong-lay	1092	LG360C	| Cummins Generator | Prime Power: 350KW/437.5KVA | kva 437.5						
+khong-lay	1094	LG360C	ĐẠT ĐIỀU KIỆN NHƯNG KHÔNG TRONG DANH SÁCH: | Cummins Generator | Prime Power: 360KW/450KVA | kva 450						
+khong-lay	1101	LG460C	| Cummins Generator | Prime Power: 520KW/650KVA | kva 650						
+khong-lay	1105	LG550C	| Cummins Generator | Prime Power: 600KW/750KVA | kva 750						
+khong-lay	1107	LG600C	ĐẠT ĐIỀU KIỆN NHƯNG KHÔNG TRONG DANH SÁCH: | Cummins Generator | Prime Power: 600KW/750KVA | kva 750						
+khong-lay	1111		không có dòng tiêu đề						
+khong-lay	1115	LG900C	| Cummins Generator | Prime Power: 1000W/1250KVA | kva 1250						
+khong-lay	1116	LG900C	| Cummins Generator | Prime Power: 1000W/1250KVA | kva 1250						
+khong-lay	1117	LG1000C	| Cummins Generator | Prime Power: 1000W/1250KVA | kva 1250						
+khong-lay	1118	LG1000C	| Cummins Generator | Prime Power: 1000W/1250KVA | kva 1250						
+khong-lay	1119	LG1100C	| Cummins Generator | Prime Power: 1100W/1375KVA | kva 1375						
+khong-lay	1120	LG1100C	| Cummins Generator | Prime Power: 1100W/1375KVA | kva 1375						
+khong-lay	1121	LG1180C	| Cummins Generator | Prime Power: 1180W/1475KVA | kva 1475						
+khong-lay	1122	LG1350C	| Cummins Generator | Prime Power: 1340KW/1675KVA | kva 1675						
+khong-lay	1124	LG24WP	| Weichai Generator | Prime Power: 26KW/32.5KVA | kva 32.5						
+khong-lay	1126	LG40WP	| Cummins Generator | Prime Power: 36KW/45KVA | kva 45						
+khong-lay	1128	LG60WP	| Weichai Generator | Prime Power: 64KW/80KVA | kva 80						
+khong-lay	1129	LG75WP	| Weichai Generator | Prime Power: 80KW/100KVA | kva 100						
+khong-lay	1132	LG136WP	| Weichai Generator | Prime Power: 136KW/170KVA | kva 181.25						
+khong-lay	1134	LG180WP	| Weichai Generator | Prime Power: 184KW/230KVA | kva 230						
+khong-lay	1143	LG450WP	| Weichai Generator | Prime Power: 460KW/575KVA | kva 575						
+khong-lay	1145	LG550WP	| Weichai Generator | Prime Power: 540KW/675KVA | kva 675						
+khong-lay	1149	LG900WP	| Weichai Generator | Prime Power: 900W/1125KVA | kva 1125						
+khong-lay	1150	LG1000WP	| Weichai Generator | Prime Power: 1000W/1250KVA | kva 1250						
+khong-lay	1151	LG1100WP	| Weichai Generator | Prime Power: 1100W/1375KVA | kva 1375						
+khong-lay	1152	LG1200WP	| Weichai Generator | Prime Power: 1200W/1500KVA | kva 1500						
+khong-lay	1153	LG1250WP	| Weichai Generator | Prime Power: 1250KW/1562.5KVA | kva 						
+khong-lay	1158	LG1600WP	ĐẠT ĐIỀU KIỆN NHƯNG KHÔNG TRONG DANH SÁCH: | Weichai Generator | Prime Power: 1600KW/2000KVA | kva 2000						
+khong-lay	1165	LG3000WP	ĐẠT ĐIỀU KIỆN NHƯNG KHÔNG TRONG DANH SÁCH: | Weichai Generator | Prime Power: 3000KW/3750KVA | kva 3750						
