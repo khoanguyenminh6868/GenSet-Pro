@@ -173,7 +173,19 @@ export const CUT_JOIN_LINES = [
   ...cj("longkai-power", [1091, 1093, 1095], "Turbo,", ["| Air/Air cooling | Prime power"], ["Air/Air cooling"]),
   ...cj("longkai-power", [1106], "Turbo,", ["| Air/Water cooling | Prime power"], ["Air/Water cooling"]),
   ...cj("longkai-power", [1115, 1116], "Turbo,", ["| W | ater/Air cooling"], ["W", "ater/Air cooling"]),
-  ...cj("voltgent", Array.from({ length: 14 }, (_, i) => 1037 + i), "Turbocharged and", ["| Air filter | Dry", "Aftercooled"], AC),
+  // voltgent: the sheets as read by the PDF đợt 1 reader (12/12/2026, n of the new order; the old 14 were n1037–1050 of the
+  // "[EN]" tables). Other cut cells of these sheets ("Turbocharger and" + "intercooled", "Turbocharged with" + "air to air
+  // intercooled", …) are not on the list: not standard.
+  ...cj("voltgent", [1035, 1036, 1037, 1038, 1039, 1040, 1041, 1042, 1043, 1044, 1045, 1046, 1047, 1048, 1049, 1050, 1051, 1109, 1113,
+    1115, 1117, 1119, 1120, 1121, 1143, 1146, 1147, 1149, 1154, 1157, 1158, 1159, 1160, 1161, 1347, 1348, 1351, 1352, 1353, 1354, 1355,
+    1356, 1357, 1358, 1359, 1360, 1361, 1362, 1363, 1364, 1365, 1366, 1367, 1368, 1369, 1370, 1371, 1372, 1373, 1374, 1375, 1376, 1377,
+    1378, 1379, 1380, 1381, 1382, 1383, 1384, 1385, 1390, 1391, 1393, 1394, 1395, 1396, 1397, 1398, 1399, 1400, 1401, 1402, 1403, 1404,
+    1405, 1406, 1407, 1408, 1409, 1410, 1411, 1412, 1413, 1414, 1415, 1416, 1417, 1418, 1419, 1420, 1421, 1422, 1423, 1424, 1425],
+  "Turbocharged and", ["| Air filter | Dry", "Aftercooled"], AC),
+  ...cj("voltgent", [1097, 1099, 1128, 1129, 1133, 1136, 1137, 1142, 1151, 1155, 1156], "Turbocharged &", ["| Air filter | Dry", "Aftercooled"], AC),
+  ...cj("voltgent", [1100, 1101, 1102, 1103, 1104, 1105, 1106, 1107, 1108, 1111, 1112, 1134, 1138, 1139, 1140, 1144, 1145, 1150],
+    "Turbocharged and", ["| Air filter | Dry", "Charge Air Cooled"], CAC),
+  ...cj("voltgent", [1135, 1141, 1148], "Turbocharged &", ["| Air filter | Dry", "Charge Air Cooled"], CAC),
 ];
 const srcLines = new Map();
 const linesOfSource = (s, n) => {
