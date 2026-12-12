@@ -12,7 +12,7 @@ Khoa 12/12 ~23:15: đi ngủ, điều phối làm tiếp việc còn lại / ch�
    - kingway YC6C935N-D30: đây là mã động cơ khí biogas; tổ máy thật là KGD625BS 500 kW / 625 kVA. Lỗi bộ đọc, điều phối tự sửa, không cần duyệt.
 2. Đầu phát pingchang KH420-1-4 và KH420-14: hai trang ghi y hệt (380 kW chính, 420 kW dự phòng, 230/400 V, IP23), bảng tổng cũng dùng KH420-1-4. Đề xuất: coi là một đầu phát KH420-1-4.
 3. 45 NCC có bảng mà 0 tổ máy (PR #1539): sửa bộ đọc được 11 NCC, thêm 484 tổ máy. 34 NCC còn lại (chi tiết `45-ncc-0-model.tsv`):
-   a. Xoá 10 NCC không có tổ máy nào: 8 NCC không còn dữ liệu dùng được + mhi-china (tuabin khí) + genpower-turkey (chỉ bán đầu phát). Danh sách tên và kết quả soát lại ghi ở đây trước khi trình.
+   a. Đề nghị xoá 10 NCC: abz-power, meikangsi-sichuan, powgen-argentina, calsion-hefei, leton-power, bertoli, avs-aggregatebau, panda-power (không model nào trong bản lưu), mhi-china (tuabin khí), genpower-turkey (bản lưu chỉ có đầu phát). Cần cân nhắc: calsion-hefei và genpower-turkey web có trang tổ máy mà ta chưa cào; leton, avs, panda còn 2–3 bộ điều khiển. Chờ kết quả soát lại.
    b. Giữ 5 NCC không có tổ máy nhưng còn số động cơ dùng được: usuper, huazhong, kc-generatorset, zhongdong, huaquan. Đề xuất: giữ.
    c. 11 NCC có model nhưng trang không ghi mã động cơ (haut, dianbida, grupel, kaichen, liyu, itc, generac, sevenpower, stemac, wagna, mtu-rolls-royce). Đề xuất: làm tiếp bộ đọc cho các NCC này.
    d. 5 NCC web có model mà bản lưu thiếu (molong, kerui-gas, owell, atlas-copco, haitai). Đề xuất: cào lại.
