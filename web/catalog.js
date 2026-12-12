@@ -2261,7 +2261,11 @@
     const idOf = (o) => JSON.stringify([o.n, o.table, o.row, o.kind, o.model, o.genset, o.column ?? null, o.line ?? null]);
     const pool = new Map();
     for (const o of two) { const k = idOf(o); if (!pool.has(k)) pool.set(k, []); pool.get(k).push(o); }
+    // A record of a SHEET_FORMATS `parts` sheet (PDF đợt 1) carries the builds its reader read (`encSpecs`, `build`): not read again
+    // (encSpan / encExtra would put the open size twice and drop the silent one).
+    const partsSheet = (o) => isSheetNo(+o.n) && SHEET_FORMATS.some((f) => f.parts && f.supplierId === o.supplierId && f.title.test(String(o.title || "").trim()));
     return out.map((o) => {
+      if (partsSheet(o)) return o;
       const q = pool.get(idOf(o))?.shift(), enc = q ? encExtra(o.specs || [], q.specs || []) : [];
       const span = enc.some((x) => x.key === "dims") ? [] : encSpan(o);
       return enc.length || span.length ? { ...o, encSpecs: [...enc, ...span] } : o;
