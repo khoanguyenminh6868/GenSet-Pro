@@ -1,0 +1,372 @@
+                                             GUANGDONG FUDIANKANG DIESEL GENSET CO., LTD
+                                               SHENZHEN FUDIANKANG DIESEL GENESET CO., LTD
+
+                                                                                                             Tel: 86-13710087995
+                                                              Web: www.fdkenergy.com Email: info@fdkenergy.com
+
+DATA SHEET
+
+DIESEL GENERATOR 280KW
+MODEL#FDK-CC350/H1
+50HZ/1500RPM
+CUMMINS MODEL: MTAA11-G3
+
+General Features:
+
+ All qualified generator sets are subjected to a comprehensive performance test which includes 50% load, 70% load, 100%
+       load, 110% load and to check, verify that all control systems, alarm and shut-down protection.
+
+ Equipped with battery charger and 24V high performance maintenance-free lead-acid starting batteries and connecting
+       cables.
+
+ Stainless galvanized zinc plates with strong corrosion-proof.
+ Vibration isolators between the engine/alternator and base frame.
+ Equipped with industrial silencer and flexible exhaust hose.
+ Designed to comply with ISO8528/GB2820.
+ Powered by Cummins engine and coupled with Stamford alternator.
+ Water jacket preheater, oil heater and double air cleaner, etc. are available.
+
+FDK Diesel Generator Set Data
+
+Genset Model           FDK-CC350E/H1           Engine Make                    Cummins
+                                               Engine Model                   MTAA11-G3
+Prime Power            250KW/312KVA            Alternator model               Stamford HCI444ES
+                                               Control System                 DSE7320
+Standby Power          280KW/350KVA            Phase                          Three
+
+Output Frequency / Rated speed 50Hz/1500rpm
+
+Rated Voltage          230V/400V
+
+(1) Prime power: The rating is available for an unlimited of annual operating hours in variable load applications, in accordance with
+ISO8528-1.A 10% overload is available for a period of 1 hour within 12-hour period of operation, in accordance with ISO 3046-1.
+(2) Standby power: The rating is applicable for supplying emergency power in variable load applications for up to 200 hours per year in
+accordance with ISO8528-1. Overload is not allowed.
+(3) Rated voltage: available with customer requirement.
+
+Engine Specifications  (DETAILED in APPENDIX)
+
+Engine Model                   MTAA11-G3       Aspiration                     Turbo-charged
+Engine Manufacturer                                                           125×147
+                               Cummins         Bore x Stroke (mm x mm)        10.8L
+Cylinder quantity                                                             15.0:1
+Cylinder Arrangement           (CCEC CHINA)    Displacement                   282/1500
+Cycle                                                                         310/1500
+                               6               Compression Ratio
+
+                               In-line         Prime power / Speed (KW/RPM)
+
+                               4               Standby power/ Speed (KW/RPM)
+
+                       ISO9001:2008 FDK reserves the right to change the specifications and designs without noice.
+                                                       GUANGDONG FUDIANKANG DIESEL GENSET CO., LTD
+                                                         SHENZHEN FUDIANKANG DIESEL GENESET CO., LTD
+
+                                                                                                                       Tel: 86-13710087995
+                                                                        Web: www.fdkenergy.com Email: info@fdkenergy.com
+
+Type Injection System                  Cummins         Fuel Consumption at 100% load 60 at 1500rpm
+                                       PT-STC
+Piston Speed                           7.62m/s         (L/HOUR)
+Friction Energy Output                 22kw
+Total Lubrication System Capacity (L)  39              Starter motor             DC24V
+
+                                                       Low idle                  675-750rpm
+
+                                                       Coolant Capacity (L)      9.5L
+
+Alternator Specifications
+
+Alternator model           HCI444ES                    Number of phase           3
+                                                                                 400V (Available with
+Alternator manufacturer    STAMFORD                    Rated voltage             custom requirements)
+                                                                                 0.8
+Exciter type               Single bearing, Brushless,                            ≤±1%
+                                                                                 H
+                           Self-excited                Power factor              IP23
+
+Rated output prime power   325KVA                      Voltage regulation NL-FL
+
+Rated speed                1500 rpm                    Insulation grade
+
+Rated frequency            50Hz                        Protection grade
+
+Alternator option: Leroy Somer, MECC, Marathon, Engga, Faraday
+
+Control System DSE7320 (DETAILED in INSTRUCTION)
+
+DSE7320 is an advanced control module based on micro-processor, containing all necessary functions for protection of the
+genset and the breaker control. It can monitor the mains supply, breaker control and automatically start the engine when the
+mains are abnormal. Accurately measure various operational parameters and display all values and alarms information on the
+LCD. In addition, the control module can automatically shut down the engine and indicate the engine failure.
+FEATURES
+ Microprocessor control, with high stability and credibility.
+ Monitoring and measuring operational parameters of the mains supply and genset.
+ Indicating operation status, fault conditions, all parameters and alarms.
+ Multiple protections; multiple parameters display, like pressure, temp. etc.
+ Manual, automatic and remote work mode selectable.
+ Real time clock for time and date display, overall runtime display, 250 log entries.
+ Overall power output display.
+ Integral speed/frequency detecting, telling status of start, rated operation, overspeed etc.
+ Communication with PC via RS485 OR RS232 interface, using MODBUS protocol.
+
+Soundproof Enclosure Specification
+
+FDK silent generator is designed by professional acoustic engineers based on years of experience. Now we can make the noise
+of the generator less than 80-85dB(A) at 1m, or 70-75dB(A) at 7m, 60-65dB(A) at 15m.
+FEATURES
+ Multi-way air intake and exhaust guarantee the power performance of the generator.
+ Large-scale impedance combined type silencer effectively reduce noise of the generator.
+ Internal high performance rubber damper and flexible materials reduce vibration.
+ Base mounted fuel tank supports the generator running for 8 hours.
+
+                          ISO9001:2008 FDK reserves the right to change the specifications and designs without noice.
+                               GUANGDONG FUDIANKANG DIESEL GENSET CO., LTD
+                                 SHENZHEN FUDIANKANG DIESEL GENESET CO., LTD
+
+                                                                                               Tel: 86-13710087995
+                                                Web: www.fdkenergy.com Email: info@fdkenergy.com
+
+Optional                    Alternator             Low environment Temp  ATS
+                             Stamford              Water heater         CHINT
+Generator set                Marathon              Oil heater           SCHNEIDER
+ Open generator set         Mecc Alte             Battery heater       ABB
+ Silent generator set       Leroy Somer
+ Trailer generator set      Farady               Voltage               Synchronized system
+ ABB MCCB circuit breaker   Engga                 415/240V             CHINT Cabinet
+                                                    400/230V             SCHNEIDER Cabinet
+Fuel system                 Control system          380/220V             DSE8610 Module
+ 12hrs base tank            AMF function          220/127V             COMAQ Module
+ 24hrs base tank            ATS control cabinet   200/115V             DEIF Module
+ Dual wall base fuel tank   DSE7320
+ Outside fuel tank          DSE7510
+                             GU620A
+
+Dimension & Weight                                 Soundproof Version
+Open
+
+Overall Size:  3000×1140×1600                      Overall Size:         4200×1400×2150
+L×W×H (mm)     2500                                L×W×H (mm)            4787
+Weight (kg)                                        Weight (kg)
+
+Sales Promises
+
+ FDK provides a full line of brand new and high quality products. Each and every unit is strictly factory tested before
+       shipment.
+
+ Quality warranty is according to our standard conditions: 12 months from BL date or 1000 running hours, whichever comes
+       first.
+
+ Service and parts are available from FDK or distributors in your location.
+
+ FDK guarantee use BRAND NEW & GENUINE MACHINE.
+
+                    ISO9001:2008 FDK reserves the right to change the specifications and designs without noice.
+     Engine            Data Sheet      Engine D35                               Emission N/A
+                                       Family                                     Level
+  Advertised                           Engine
+ Horsepower                            Model                                   MTAA11-G3
+
+     Curve             STANDBY：310kW/1500r/min@50hz PRIME：282kW/1500r/min@50hz
+   Number
+    Engine             FR-237  Data    DS-237                     CPL   CQ223      Fuel   PT-STC
+Configuration                  Sheet   Aspiration                 Code            System  07/2008
+
+                       D353009GX03                                Turbo & Charge   Date
+                                                                                  Issued
+                                                                  Air Cooling
+
+General Engine Data
+
+Type …………………………………………………………………………… 6 Cylinder, In-line, 4 Cycle
+Aspiration …………………………………………………………………... Turbocharged and Charge Air
+Bore×Stroke -mm×mm ………...……………………………………………………………… 125×147
+Displacement –L …………....…………………………………………………………..………….… 10.8
+Firing Order ………………………………………………………………………….…….…… 1-5-3-6-2-4
+Compression Ratio …………………………………………….…………………………………… 15.0：1
+Dry Weight (Including Flywheel and Generator,
+
+                Excluding other Electrical Component) -kg ………………….………..……………….… 973
+Wet Weight -(kg) ……...…………………….……………………………………………..…………… 1007
+Center of Gravity from Front Face of Block -mm ……………………….………………..…..………… 450
+Center of Gravity above Crankshaft Centerline -mm ……………………………………………..…… 191
+Moment of Inertia of Rotation Components (Excluding Flywheel) -kg·m2 ……………….…….….… 0.85
+Installation Drawing …………………………………………………………….…….…….……… 4915163
+
+Engine Mounting
+
+Maximum of Bending Moment @ RFOB -N.m …………………………………….…………………… 1356
+Moment of Inertia of Complete Engine (with FW2141) -kg·m2 ……………………..………………… 2.63
+
+Performance Data
+
+All data is based on：
+
+The engine operating with fuel system, water pump, lubricating oil pump and air cleaner; not included
+
+alternator, compressor, fan, optional equipment and driven components.
+
+The engine operating with No.0 diesel fuel which meets GB/T 252.
+
+Standard Test Conditions (Refer to Part 1 of ISO 3046)：
+
+––Barometric pressure ：        100kPa
+
+––Inlet air temperature：       25℃
+––Altitude：                    110m
+
+––Relative Humidity：           30 %
+
+Data represents gross engine performance capabilities obtained and corrected in accordance with SAE J1995.
+
+Idle Speed -r/min……..…….…………………………………….……….………………..……………675–750
+Minimum Engine Speed -r/min…..…………………………….….………..…………………..……………500
+Closed Throttle Torque at Minimum Engine Speed -N.m…..….……………….……………………………340
+Maximum Governed Speed -r/min …………..………………………….…………………..………….. 1800
+Maximum Allowable Altitude –m ……………………………………….…………………………….. 1500
+Crankshaft Thrust Bearing load Limit：
+
+   ––Maximum Intermittent -(N)……...………………………………………………….………………….9000
+   ––Maximum Continuous -(N) ...………………………...…………………………….………………….4000
+Steady State Stability Band at any Constant Load -% ………………………………………………...… ±0.25
+Maximum Over Speed Capability r/min …………………………….…………………………………… 1800
+
+Performance Data（50HZ）                      STANDBY  PRIME
+
+Engine Speed -r/min                         1500     1500
+
+Power Output –kW                            310      282
+
+Maximum Friction Power -kW                  22       22
+
+Engine Coolant Flow -L/s                    4.8      4.8
+
+Engine Data with Dry Type Exhaust Manifold
+
+Intake Air Flow -L/s                        395      365
+
+Exhaust Gas Temperature                     595      580
+(Before Turbo) -℃
+
+Exhaust Gas Temperature                     440      435
+(After Turbo) -℃
+
+Exhaust Gas Flow -L/s                       950      850
+
+Radiated Heat to Ambient –kW                43       40
+
+Heat Rejection to Coolant –kW               95       83
+
+Heat Rejection to Exhaust –kW               270      234
+
+Air to Fuel Ratio                           26:1     28:1
+
+* Values are within ±5%.
+# Coolant flow and heat rejection data are based on a coolant mixture of 50% water and 50% ethylene glycol.
+Exhaust System
+
+Maximum Back Pressure –kPa ………….………..………..……………………….….……………...…. 10.0
+Exhaust Pipe Size Normally Acceptable –mm ………..……………….……….…..………….….. …….. 102
+Maximum Bending Moment to the Turbo Flange -N.m …….…………………………….……..……….. 27
+
+Air Intake System
+
+Maximum Temperature Rise Between Ambient Air and Engine Air Inlet -℃ …………………………… 16
+Maximum Allowable Intake Air Restriction With Heavy Duty Air Cleaner -kPa
+
+      ––Clean Element ………………………………………..….……………….....…………………… 2.5
+      ––Dirty Element …………………...……………………………………………....……………..… 6.2
+Minimum Allowable Dirt Holding Capacity With Heavy Duty Air Cleaner -g/l/s …………………..…. 6.3
+
+Charge Air Cooling
+
+Design Parameters for Ambients:
+      Max. Inlet Manifold Temperature -℃ ……………………………….………………………..…….. 55
+
+   Maximum △P Between Turbocharger Outlet with Intake Manifold –kPa .…..…...….………...….. 16.7
+
+      Intake Pipe Size Allowable –mm …………………………….……………………….…………..... 100
+
+Cooling System
+
+Coolant Capacity，Engine Only –L ……………………………………..…………….………………..… 9.5
+Standard Thermostat (modulating) Range -℃ ….…….………………..………………..…………….... 82–93
+Maximum Coolant Friction Head External to Engine –kPa ………..……………….……….……….…... 34.5
+Minimum Water Pump Inlet Pressure (Thermostat Full open and No Pressure Cap) –kPa ………..……… 8.5
+Maximum Block Coolant Pressure with Closed Thermostat and no Pressure Cap –kPa ……..……….… 276
+Maximum Pressure Cap –kPa …………………….……………………….…………………..………….. 70
+Maximum Engine Coolant temperature at Engine Outlet -℃
+
+         ––Standby ………………………………………………………………………………..………… 104
+         ––Prime ……………..……………………………………………………………………………… 100
+Minimum Engine Coolant temperature -℃ ….…………………..……………………....………….…..…. 70
+Minimum Allowable Fill Rate -L/min .....……………………………….……………….…………….…….. 19
+Maximum Initial Fill Time –min. ……………………………………….….……..……….………….......…. 5
+Minimum Coolant Expansion Space of System Capacity -%………………………………………….…....... 5
+Maximum Allowable Deaeration Time –min. …..………………………………….…..…………………… 25
+Minimum Allowable Drawdown –L …..………………………………………….…..…….…………….… 7.1
+Maximum Coolant Flow to Accessory -L/min. .………………………………………..……..…………… 75
+Minimum Coolant Capacity, Not Including Expansion Space –L ……….………………..…….….……. 9.5
+LUBRICATION SYSTEM
+
+Oil Pan Capacity (OP2060):
+      ––High –L …..…………...……..…………………………………….……………..……….…….… 34
+      ––Low –L ………..……..…..…………………………………….…………………..………..….… 26
+
+Total System Capacity with LF9009 Combine filter -L ……..…..………….……..………………….…... 39
+Angularity of Standard Oil Pan: OP 2060-Degrees: -Degree
+––Front Down …………………………………………..…………………….….…..…………..……….... 42
+––Rear Down …………………………………………………………………………………….………… 45
+––Fuel Pump Side Down ………………………………………….……………..……….............………… 40
+––Exhaust Side Down ……………………………………………………………………………………… 45
+Normal Operate Oil Pressure Range –kPa ………………….………………………….……...…… 207-276
+Maximum Allowable Sump Oil Temperature -℃ …………………….……………………………..……. 121
+Minimum Engine Oil Pressure for Engine Protection Devices -kPa:
+
+    —At Rated Speed and Load –kPa …………..…………….…………………………….…….…….. 193
+    —At Low Idle –kPa …………………..…..………………………………………………………….. 69
+Maximum Oil Consumption -g/kW.h …..………………..………….….………….……………...…..… 0.24
+
+FUEL SYSTEM
+
+Maximum allowable Restriction to PT Fuel Pump -kPa:
+      ––With Clean Fuel Filter ……………..………………….…….…………………..…………….….. 13.6
+      ––With Dirty Fuel Filter .…..……………………………….………………………..………….….. 27.1
+
+Maximum Allowable Injector Return Line Restriction -kPa
+      ––With Check Valves ..……….….…………………………………………………………………… 22
+      ––Less Check Valves ...………….….………………………………………………………….……. 8.4
+
+Minimum Allowable Fuel Tank Vent Capability -L/hr ……….…….……………….……….………….. 850
+Maximum fuel Inlet Temperature -℃ ……………………………………………………………….….. 71
+
+ELECTRICAL SYSTEM
+
+Battery Capacity (24V)
+
+Minimum Battery Capacity -Cold Soak at -18℃ or Above :
+
+––Above 10℃ ……..………….……………………………………………………………………… 600
+
+––0℃～10℃ ……………………….. ………………………………………………………………….640
+
+––Less Than 0℃ ……………………….. ……………………….…….……………………………….900
+
+Maximum Allowable Resistance of Starting Circuit With 24 volt Starter）-Ω…………………………. 0.002
+
+Maximum Starting Circuit Volt Drop @100 Amperes-Volt ………………….……………………  0.2
+CRANKING SYSTEM
+
+Minimum Cranking Speed Required for Unaided Cold Start -r/min .……………………………..…….. 150
+
+NOTE:                  TBD = To Be Determined.
+N/A = Not Applicable.
+
+All Data is Subject to Change Without Notice.
+
+Chongqing Cummins Company, Ltd.
+Address: 100, Wulingguan, Lieshimu, Shapingba, Chongqing, China
+Zip Code: 400031
+Tel: 86+23+65335888
+Fax: 86+23+65315379
+

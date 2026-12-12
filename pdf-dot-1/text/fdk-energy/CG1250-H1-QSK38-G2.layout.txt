@@ -1,0 +1,422 @@
+                                             GUANGDONG FUDIANKANG DIESEL GENSET CO., LTD
+                                               SHENZHEN FUDIANKANG DIESEL GENESET CO., LTD
+
+                                                                                                             Tel: 86-13710087995
+                                                              Web: www.fdkenergy.com Email: info@fdkenergy.com
+
+DATA SHEET
+
+DIESEL GENERATOR 1000KW
+MODEL#FDK-CG1250/H1
+50HZ/1500RPM
+CUMMINS MODEL: QSK38-G2
+
+General Features:
+
+ All qualified generator sets are subjected to a comprehensive performance test which includes 50% load, 70% load, 100%
+       load, 110% load and to check, verify that all control systems, alarm and shut-down protection.
+
+ Equipped with battery charger and 24V high performance maintenance-free lead-acid starting batteries and connecting
+       cables.
+
+ Stainless galvanized zinc plates with strong corrosion-proof.
+ Vibration isolators between the engine/alternator and base frame.
+ Equipped with industrial silencer and flexible exhaust hose.
+ Designed to comply with ISO8528/GB2820.
+ Powered by Cummins engine and coupled with Stamford alternator.
+ Water jacket preheater, oil heater and double air cleaner, etc. are available.
+
+FDK Diesel Generator Set Data
+
+Genset Model           FDK-CG1250/H1           Engine Made                    Cummins
+                                               Engine Model                   QSK38-G2
+Prime Power            900KW/1125KVA           Alternator model               Stamford HCI634K
+                                               Control System                 DSE7320
+Standby Power          1000KW/1250KVA          Phase                          Three
+
+Output Frequency / Rated speed 50Hz/1500rpm
+
+Rated Voltage          230V/400V
+
+(1) Prime power: The rating is available for an unlimited of annual operating hours in variable load applications, in accordance with
+ISO8528-1.A 10% overload is available for a period of 1 hour within 12-hour period of operation, in accordance with ISO 3046-1.
+(2) Standby power: The rating is applicable for supplying emergency power in variable load applications for up to 200 hours per year in
+accordance with ISO8528-1. Overload is not allowed.
+(3) Rated voltage: available with customer requirement.
+
+Engine Specifications  (DETAILED in APPENDIX)
+
+Engine Model           QSK38-G2                Aspiration                     Turbo-charged
+Engine Manufacturer                                                           159×159
+                       Cummins                 Bore x Stroke (mm x mm)        37.7L
+Cylinder quantity                                                             15:1
+Cylinder Arrangement   Original                Displacement                   989kw/1500
+Cycle                                                                         1096kw/1500
+                       12                      Compression Ratio
+
+                       60° Vee                 Prime power / Speed (KW/RPM)
+
+                       4                       Standby power/ Speed (KW/RPM)
+
+                       ISO9001:2008 FDK reserves the right to change the specifications and designs without noice.
+                                                       GUANGDONG FUDIANKANG DIESEL GENSET CO., LTD
+                                                         SHENZHEN FUDIANKANG DIESEL GENESET CO., LTD
+
+                                                                                                                       Tel: 86-13710087995
+                                                                        Web: www.fdkenergy.com Email: info@fdkenergy.com
+
+Type Injection System              Cummins             Fuel Consumption at 100% load 242L at 1500rpm
+                                   MCRS
+Piston Speed                       7.9m/s              (L/H)
+Friction Energy Output             86kw
+Total Lubrication System Capacity  170.3L              Starter motor             DC24V
+
+                                                       Low idle                  700-1200pm
+
+                                                       Coolant Capacity (L)      106
+
+Alternator Specifications
+
+Alternator model           HCI634K                     Number of phase           3
+                                                                                 400V (Available with
+Alternator manufacturer    STAMFORD                    Rated voltage             custom requirements)
+                                                                                 0.8
+Exciter type               Single bearing, Brushless,                            ≤±1%
+                                                                                 H
+                           Self-excited                Power factor              IP23
+
+Rated output prime power   1130KVA                     Voltage regulation NL-FL
+
+Rated speed                1500 rpm                    Insulation grade
+
+Rated frequency            50Hz                        Protection grade
+
+Alternator option: Leroy Somer, MECC, Marathon, Engga, Faraday
+
+Control System DSE7320 (DETAILED in INSTRUCTION)
+
+DSE7320 is an advanced control module based on micro-processor, containing all necessary functions for protection of the
+genset and the breaker control. It can monitor the mains supply, breaker control and automatically start the engine when the
+mains are abnormal. Accurately measure various operational parameters and display all values and alarms information on the
+LCD. In addition, the control module can automatically shut down the engine and indicate the engine failure.
+FEATURES
+ Microprocessor control, with high stability and credibility.
+ Monitoring and measuring operational parameters of the mains supply and genset.
+ Indicating operation status, fault conditions, all parameters and alarms.
+ Multiple protections; multiple parameters display, like pressure, temp. etc.
+ Manual, automatic and remote work mode selectable.
+ Real time clock for time and date display, overall runtime display, 250 log entries.
+ Overall power output display.
+ Integral speed/frequency detecting, telling status of start, rated operation, overspeed etc.
+ Communication with PC via RS485 OR RS232 interface, using MODBUS protocol.
+
+Soundproof Enclosure Specification
+
+FDK silent generator is designed by professional acoustic engineers based on years of experience. Now we can make the noise
+of the generator less than 80-85dB(A) at 1m, or 70-75dB(A) at 7m, 60-65dB(A) at 15m.
+FEATURES
+ Multi-way air intake and exhaust guarantee the power performance of the generator.
+ Large-scale impedance combined type silencer effectively reduce noise of the generator.
+ Internal high performance rubber damper and flexible materials reduce vibration.
+ Base mounted fuel tank supports the generator running for 8 hours.
+
+                          ISO9001:2008 FDK reserves the right to change the specifications and designs without noice.
+                               GUANGDONG FUDIANKANG DIESEL GENSET CO., LTD
+                                 SHENZHEN FUDIANKANG DIESEL GENESET CO., LTD
+
+                                                                                               Tel: 86-13710087995
+                                                Web: www.fdkenergy.com Email: info@fdkenergy.com
+
+Optional                    Alternator             Low environment Temp  ATS
+                             Stamford              Water heater         CHINT
+Generator set                Marathon              Oil heater           SCHNEIDER
+ Open generator set         Mecc Alte             Battery heater       ABB
+ Silent generator set       Leroy Somer
+ Trailer generator set      Farady               Voltage               Synchronized system
+ ABB MCCB circuit breaker   Engga                 415/240V             CHINT Cabinet
+                                                    400/230V             SCHNEIDER Cabinet
+Fuel system                 Control system          380/220V             DSE8610 Module
+ 12hrs base tank            AMF function          220/127V             COMAQ Module
+ 24hrs base tank            ATS control cabinet   200/115V             DEIF Module
+ Dual wall base fuel tank   DSE7320
+ Outside fuel tank          DSE7510
+                             GU620A
+
+Dimension & Weight                                 Soundproof Version
+Open
+
+Overall Size:  4900×2150×2450                      Overall Size:         40FT CONTAINER
+L×W×H (mm)     10300                               L×W×H (mm)            22000
+Weight (kg)                                        Weight (kg)
+
+Sales Promises
+
+ FDK provides a full line of brand new and high quality products. Each and every unit is strictly factory tested before
+       shipment.
+
+ Quality warranty is according to our standard conditions: 12 months from BL date or 1000 running hours, whichever comes
+       first.
+
+ Service and parts are available from FDK or distributors in your location.
+
+ FDK guarantee use BRAND NEW & GENUINE MACHINE.
+
+                    ISO9001:2008 FDK reserves the right to change the specifications and designs without noice.
+              Engine Performance Data                 Power Generation                                                                                                   Configuration  CPL Code            Revision
+                                                                                                                                                                        D233042GX03        3268           19-Jun-2009
+                          Cummins Inc                 QSK38-G2
+
+                    Columbus, Indiana 47202-3005          FR 6700
+                        http://www.cummins.com
+
+Compression Ratio:       15:1                                                                                                                              Displacement:  2,301 in3 (37.7 L)
+Fuel System:                                                                                                                                                              Turbocharged and Aftercooled
+Emission Certification:  Cummins MCRS                                                                                                                      Aspiration:
+
+                         U.S. EPA Tier 2, CARB Tier 2 (without Centinel)
+
+Engine Ratings:
+
+               Engine Speed            Standby Power                                                                                                       Prime Power                  Continuous Power
+                    RPM
+                    1,500              bhp             kWm                                                                                                 bhp            kWm           bhp       kWm
+
+                                       1,470           1,096                                                                                               1,326          989           1,197     893
+
+Engine Fuel Consumption @1,500 RPM
+
+Output Power                   Fuel Consumption
+
+% bhp kWm lb/                  kg/ gal/hr l/hr
+
+                         bhp-h kWm-h
+
+Standby Power
+
+100 1,470 1,096 0.346 0.210 71.6                  271
+
+Prime Power
+
+100 1,326 989 0.342 0.208 63.8                    242
+
+75 995 742 0.364 0.221                 51         193
+
+50 663 494 0.393 0.239 36.7                       139
+
+25 332 248 0.442 0.269 20.6                       78
+
+Continuous Power
+
+100 1,197 893 0.343 0.209 57.8                    219
+
+Rating Type:                                                                                                                                                              Data Subject to Change Without Notice
+
+These guidelines have been formulated to ensure proper application of generator drive engines in A.C. generator set installations. STANDBY                 Reference AEB 10.47 for determining Electrical Output.
+POWER RATING: Applicable for supplying emergency power for the duration of the utility power outage. No overload capability is available for this          Data shown above represent gross engine performance capabilities obtained and corrected in accordance with ISO-3046 conditions of 100 kPa
+rating. Under no condition is an engine allowed to operate in parallel with the public utility at the Standby Power rating. This rating should be applied  (29.53 in Hg) barometric pressure [110 m (361 ft) altitude], 25 °C (77 °F) air inlet temperature, and relative humidity of 30% with No. 2 diesel or a fuel
+where reliable utility power is available. A Standby rated engine should be sized for a maximum of an 80% average load factor and 200 hours of             corresponding to ASTM D2. Derates shown are based on 15 in H20 air intake restriction and 2 in Hg exhaust back pressure.
+operation per year. This includes less than 25 hours per year at the Standby Power rating. Standby ratings should never be applied except in true
+emergency power outages. Negotiated power outages contracted with a utility company are not considered an emergency. PRIME POWER                           The fuel consumption data is based on No. 2 diesel fuel weight at 0.85 kg/litre (7.1 lbs/U.S. gal). Power output curves are based on the engine
+RATING: Applicable for supplying electric power in lieu of commercially purchased power. Prime Power applications must be in the form of one of            operating with fuel system, water pump and lubricating oil pump; not included are battery charging alternator, fan, optional equipment and driven
+the following two categories: UNLIMITED TIME RUNNING PRIME POWER: Prime Power is available for an unlimited number of hours per year in a                  components.
+variable load application.Variable load should not exceed a 70% average of the Prime Power rating during any operating period of 250 hours. The
+total operating time at 100% Prime Power shall not exceed 500 hours per year. A 10% overload capability is available for a period of 1 hour within a       Data Status:Final-(Measured data)
+12-hour period of operation. Total operating time at the 10% overload power shall not exceed 25 hours per year. LIMITED TIME RUNNING PRIME
+POWER: Limited Time Prime Power is available for a limited number of hours in a non-variable load application. It is intended for use in situations        Data Tolerance: +/- 5 %
+where power outages are contracted, such as in utility power curtailment. Engines may be operated in parallel to the public utility up to 750 hours per    CHIEF ENGINEER: Cary J Marston
+year at power levels never to exceed the Prime Power rating. The customer should be aware, however, that the life of any engine will be reduced by
+this constant high load operation. Any operation exceeding 750 hours per year at the Prime Power rating should use the Continuous Power rating.
+CONTINUOUS POWER RATING: Applicable for supplying utility power at a constant 100% load for an unlimited number of hours per year. No
+overload capability is available for this rating.
+
+                                                  Cummins Confidential
+                                                                      FR 6700 (Continued) Page: 2
+
+1,500 RPM Power Derate Curves
+            Standby Power
+
+Prime Power
+
+Continuous Power
+
+Operation at Elevated Temperature and Altitude:
+
+For standby operation above these conditions, derate by an
+additional 7 % per 1,000 ft (305 m), and 20 % per 18 delta deg F
+(10 delta deg C)
+For prime operation above these conditions, derate by an additional
+7 % per 1,000 ft (305 m), and 23 % per 18 delta deg F (10 delta deg
+C)
+For continuous operation above these conditions, derate by an
+additional 9.1% per 1000ft (305m), and 28.3% per 18 delta deg F (10
+delta dec C)
+
+                                                Cummins Confidential
+                                                                                                         FR 6700 (Continued) Page: 3
+
+General Engine Data                                                                                      Four cycle; Vee; 12 Cylinder
+
+      Type                                                                                               Turbocharged and Aftercooled
+      Aspiration
+      Bore x Stroke                                                                   6.25 x 6.25   in     159 x 159 mm
+      Displacement                                                                           2,301
+      Compression Ratio                                                                             in3          37.7 L
+      Approximate engine weight (wet)                                                        9,039
+      Moment of Inertia of Rotating Components                                                             15:1
+
+                    with FW6074 Flywheel                                                            lbm          4,100 kg
+                    with FW6077 Flywheel
+      Center of Gravity                                                                93 in-lbf-sec**2          10.4 kg-m**2
+                    from rear face of block                                           184 in-lbf-sec**2          20.8 kg-m**2
+                    above crankshaft centerline
+      Maximum Static Loading at Rear Main Bearing                                     31.54 in                   801 mm
+                                                                                         6.8 in                  173 mm
+Engine Mounting                                                                                                  907 kg
+                                                                                      2,000 lbm
+      Maximum Bending Moment at Rear Face of Block
+                                                                                      4,500 lb-ft                6,101 N-m
+Exhaust System
+                                                                                      2 in-Hg                    7 kPa
+      Maximum back pressure at Standby Power
+                                                                                      25 in H2O                  6.2 kPa
+Air Induction System                                                                  15 in H2O                  3.7 kPa
+
+      Maximum Intake Air Restriction                                                         112 quarts           106 L
+                    with Dirty Filter Element                                                  24 quarts         22.7 L
+                    with Normal Duty Air Cleaner and Clean Filter Element                      11 psi
+                                                                                               60 ft                76 kPa
+Cooling System                                                                                                   18.3 m
+                                                                                               10 psi
+      Coolant Capacity                                                                220 / 212 deg F            68.9 kPa
+                    Engine                                                            180 - 202 deg F      104 / 100 deg C
+                    Aftercoolers
+                                                                                               10 psi         82 - 94 deg C
+      Minimum pressure cap rating at sea level                                               120 deg F
+      Maximum static head of coolant above crankshaft centerline                                                 68.9 kPa
+                                                                                      160 / 150 deg F               49 deg C
+      Jacket Water Circuit Requirements                                               115 - 135 deg F
+      Maximum Coolant Friction Head External to Engine - 1,500 RPM                                            71 / 66 deg C
+      Maximum Coolant Temperature (Max Top Tank Temp) for standby/prime power                                 46 - 57 deg C
+      Thermostat (Modulating) Range
+      Aftercooler Circuit Requirements                                                      20      psi              138 kPa
+      Maximum Coolant Friction Head External to Engine - 1,500 RPM                    50 - 70       psi    344.7 - 482.6 kPa
+      Maximum coolant temperature into the aftercooler @ 25C (77F) ambient                          deg F
+      Maximum coolant temperature into aftercooler @ Limiting Ambient conditions for      248                        120 deg C
+                                                                                      37 - 44       gal         140.1 -
+          standby/prime power                                                                       gal
+      Thermostat (Modulating) Range                                                         45                     166.6 L
+                                                                                                                   170.3 L
+Lubrication System
+                                                                                         5 in-Hg           Cummins MCRS
+      Oil Pressure                                                                     10 in-Hg
+                    @ Minimum low idle                                                160 deg F                            16.9 kPa
+                    @ Governed speed                                                  167 gal/hr                              34 kPa
+                                                                                       94 gal/hr                              71 deg C
+      Maximum Oil Temperature
+      Oil Capacity with OP Oil Pan: Low-High                                                                                632 L/hr
+                                                                                                                            356 L/hr
+      Total System Capacity (with Combo Filter)
+
+Fuel System
+
+      Type Injection System
+      Maximum fuel supply restriction at fuel pump inlet
+
+                    with clean fuel filter element(s) at maximum fuel flow
+                    with dirty fuel filter element(s) at maximum fuel flow
+      Maximum fuel inlet temperature
+      Maximum supply fuel flow
+      Maximum return fuel flow
+
+Cummins Confidential
+                                                                                                                           FR 6700 (Continued) Page: 4
+
+Electrical System                                                                                          24 V             150 RPM
+                                                                                                                            7.2 deg C
+      System voltage                                                                                   1,800 CCA
+      Minimum Recommended Battery Capacity                                                             0.002 Ohm
+
+                    cold soak at 10 deg C (50 deg F) and above                                             45 deg F
+                    cold soak at 0 to 10 deg C (32 to 50 deg F)
+                    cold soak at -18 to 0 deg C (0 to 32 deg F)
+      Maximum starting circuit resistance
+
+Cold start capability
+
+      Unaided Cold Start
+      Minimum cranking speed
+
+                    Minimum ambient temperature for unaided cold start
+
+Performance Data               • Engine operating with fuel system, water pump, lubricating oil pump, air cleaner and exhaust silencer; not included
+                                  are battery charging alternator, fan, and optional driven components.
+ All data is based on:
+                               • Engine operating with fuel corresponding to grade No. 2-D per ASTM D975.
+                               • ISO 3046, Part 1, Standard Reference Conditions of:
+
+                                  Barometric Pressure :                         100 kPa (29.53 in Hg)  Air Temperature:    25 °C (77 °F)
+                                  Altitude:                                     110 m (361 ft)         Relative Humidity:  30%
+
+      Estimated Free Field Sound Pressure Level of a Typical Generator Set; 1,500                                           99.7 dBa
+         RPM                                                                                                                97.3 dBa
+
+      Exhaust Noise at Rated 1 m Horizontally From Centerline of Exhaust Pipe Outlet
+         Upwards at 45%; 1,500 RPM
+
+                                                                                Standby Power                  Prime Power
+                                                                                                       1,800
+Governed Engine Speed                           RPM                      1,800                 1,500                           1,500
+
+Engine Idle Speed                                                                700 - 1,200                                700 - 1,200
+                                                                                1,470 (1,096)                               1,326 (989)
+Gross Engine Power Output          hp (kW)                                       336 (2,317)                                303 (2,089)
+Brake Mean Effective Pressure     psi (kPa)                                                                                 1,562 (7.9)
+                                                                                 1,562 (7.9)
+Piston Speed                      ft/min (m/s)                                     115 (86)                                   115 (86)
+
+Friction Horsepower               hp (kW)
+
+Engine Jacket Water Flow at Stated Friction Head
+
+external to Engine
+
+- 2.5 psi Friction Head           gpm (L/min)                                    274 (1,037)                                 274 (1,037)
+                                                                                  209 (791)                                   209 (791)
+- Maximum Friction Head           gpm (L/min)
+                                                                                3,290 (1,553)                               2,997 (1,414)
+Engine Data                                                                       891 (477)                                   874 (468)
+
+Intake Air Flow                   ft3/min (L/s)                                 7,892 (3,725)                               7,166 (3,382)
+                                                                                    27.7:1                                      28.3:1
+Exhaust Gas Temp - Dry Stack      deg F (deg C)
+                                                                                 6,211 (109)                                  5,534 (97)
+Exhaust Gas Flow                  ft3/min (L/s)                                 23,678 (416)                                21,465 (377)
+                                                                                46,354 (815)                                41,292 (726)
+Air to Fuel ratio
+                                                                                  379 (6.7)                                   379 (6.7)
+Heat Rejection to Ambient         BTU/min (kW)
+
+Heat Rejection to Jacket Coolant  BTU/min (kW)
+
+Heat Rejection to Exhaust         BTU/min (kW)
+
+Heat Rejection to Fuel*           BTU/min (kW)
+
+2P2L
+
+Heat Rejection to Aftercooler Coolant BTU/min (kW)                              16,544 (291)                                13,745 (242)
+
+Aftercooler Water Flow at Stated Friction Head                                    137 (519)                                   137 (519)
+                                                                                  116 (439)                                   116 (439)
+external to Engine
+
+- 2.5 psi Friction Head           gpm (L/min)
+
+- Maximum Friction Head           gpm (L/min)
+
+*This is the maxiumum heat rejection, not specified to the load listed.
+
+                                                                                       End of Report
+
+                                                                         Cummins Confidential
+

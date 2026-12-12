@@ -1,0 +1,563 @@
+                                             GUANGDONG FUDIANKANG DIESEL GENSET CO., LTD
+                                               SHENZHEN FUDIANKANG DIESEL GENESET CO., LTD
+
+                                                                                                             Tel: 86-1371008799
+                                                              Web: www.fdkenergy.com Email: info@fdkenergy.com
+
+DATA SHEET
+
+DIESEL GENERATOR 660KW
+MODEL#FDK-M825/H1
+50HZ/1500RPM
+MITSUBISHI MODEL: S6R2-PTAA-C
+
+General Features:
+
+ All qualified generator sets are subjected to a comprehensive performance test which includes 50% load, 70% load, 100%
+       load, 110% load and to check, verify that all control systems, alarm and shut-down protection.
+
+ Equipped with battery charger and 24V high performance maintenance-free lead-acid starting batteries and connecting
+       cables.
+
+ Stainless galvanized zinc plates with strong corrosion-proof.
+ Vibration isolators between the engine/alternator and base frame.
+ Equipped with industrial silencer and flexible exhaust hose.
+ Designed to comply with ISO8528/GB2820.
+ Powered by Mitsubishi engine and coupled with Stamford alternator.
+ Water jacket preheater, oil heater and double air cleaner, etc. are available.
+
+FDK Diesel Generator Set Data
+
+Genset Model           FDK-M825/H1             Engine Make                    Mitsubishi China
+                                               Engine Model                   S6R2-PTAA-C
+Prime Power            600KW/750KVA            Alternator model               Stamford LVI634B
+                                               Control System                 DSE7320
+Standby Power          660KW/825KVA            Phase                          Three
+
+Output Frequency / Rated speed 50Hz/1500rpm
+
+Rated Voltage          230V/400V
+
+(1) Prime power: The rating is available for an unlimited of annual operating hours in variable load applications, in accordance with
+ISO8528-1.A 10% overload is available for a period of 1 hour within 12-hour period of operation, in accordance with ISO 3046-1.
+(2) Standby power: The rating is applicable for supplying emergency power in variable load applications for up to 200 hours per year in
+accordance with ISO8528-1. Overload is not allowed.
+(3) Rated voltage: available with customer requirement.
+
+Engine Specifications  (DETAILED in APPENDIX)
+
+Engine Model                   S6R2-PTAA-C     Aspiration                     Turbo charged
+Engine Manufacturer                                                           170×220
+                               Mitsubishi      Bore x Stroke (mm x mm)        29.96L
+Cylinder quantity                                                             14:1
+Cylinder Arrangement           China           Displacement                   645/1500
+Cycle                                                                         710/1500
+                               6               Compression Ratio
+
+                               In-line         Prime power / Speed (KW/RPM)
+
+                               Four stroke     Standby power/ Speed (KW/RPM)
+
+                       ISO9001:2008 FDK reserves the right to change the specifications and designs without noice.
+                                                       GUANGDONG FUDIANKANG DIESEL GENSET CO., LTD
+                                                         SHENZHEN FUDIANKANG DIESEL GENESET CO., LTD
+
+                                                                                                                       Tel: 86-1371008799
+                                                                        Web: www.fdkenergy.com Email: info@fdkenergy.com
+
+Speed governor                         Electronic      Fuel Consumption at 100% load  N.A.
+Piston Speed                           11m/s
+Maximum Regenerative Power             64kw            Starter motor                  24V
+Total Lubrication System Capacity (L)  100             Alternator                     24V
+Coolant Capacity Engine Only (L)       55              Maximum Overspeed Capacity     1750RPM
+
+Alternator Specifications
+
+Alternator model           LVI634B                     Number of phase                3
+                                                                                      400V (Available with
+Alternator manufacturer    STAMFORD                    Rated voltage                  custom requirements)
+                                                                                      0.8
+Exciter type               Single bearing, Brushless,                                 ≤±1%
+                                                                                      H
+                           Self-excited                Power factor                   IP23
+
+Rated output prime power   750 KVA                     Voltage regulation NL-FL
+
+Rated speed                1500 rmp                    Insulation grade
+
+Rated frequency            50Hz                        Protection grade
+
+Alternator option: Leroy Somer, MECC, Marathon, Engga, Faraday
+
+Control System DSE7320 (DETAILED in INSTRUCTION)
+
+DSE7320 is an advanced control module based on micro-processor, containing all necessary functions for protection of the
+genset and the breaker control. It can monitor the mains supply, breaker control and automatically start the engine when the
+mains are abnormal. Accurately measure various operational parameters and display all values and alarms information on the
+LCD. In addition, the control module can automatically shut down the engine and indicate the engine failure.
+FEATURES
+ Microprocessor control, with high stability and credibility.
+ Monitoring and measuring operational parameters of the mains supply and genset.
+ Indicating operation status, fault conditions, all parameters and alarms.
+ Multiple protections; multiple parameters display, like pressure, temp. etc.
+ Manual, automatic and remote work mode selectable.
+ Real time clock for time and date display, overall runtime display, 250 log entries.
+ Overall power output display.
+ Integral speed/frequency detecting, telling status of start, rated operation, overspeed etc.
+ Communication with PC via RS485 OR RS232 interface, using MODBUS protocol.
+
+Soundproof Enclosure Specification
+
+FDK silent generator is designed by professional acoustic engineers based on years of experience. Now we can make the noise
+of the generator less than 80-85dB(A) at 1m, or 70-75dB(A) at 7m, 60-65dB(A) at 15m.
+FEATURES
+ Multi-way air intake and exhaust guarantee the power performance of the generator.
+ Large-scale impedance combined type silencer effectively reduce noise of the generator.
+ Internal high performance rubber damper and flexible materials reduce vibration.
+ Base mounted fuel tank supports the generator running for 8 hours.
+
+                          ISO9001:2008 FDK reserves the right to change the specifications and designs without noice.
+                               GUANGDONG FUDIANKANG DIESEL GENSET CO., LTD
+                                 SHENZHEN FUDIANKANG DIESEL GENESET CO., LTD
+
+                                                                                               Tel: 86-1371008799
+                                                Web: www.fdkenergy.com Email: info@fdkenergy.com
+
+Optional                    Alternator             Low environment Temp  ATS
+                             Stamford              Water heater         CHINT
+Generator set                Marathon              Oil heater           SCHNEIDER
+ Open generator set         Mecc Alte             Battery heater       ABB
+ Silent generator set       Leroy Somer
+ Trailer generator set      Farady               Voltage               Synchronized system
+ ABB MCCB circuit breaker   Engga                 415/240V             CHINT Cabinet
+                                                    400/230V             SCHNEIDER Cabinet
+Fuel system                 Control system          380/220V             DSE8610 Module
+ 12hrs base tank            AMF function          220/127V             COMAQ Module
+ 24hrs base tank            ATS control cabinet   200/115V             DEIF Module
+ Dual wall base fuel tank   DSE7320
+ Outside fuel tank          DSE7510
+                             GU620A
+
+Dimension & Weight                                 Soundproof Version
+Open
+
+Overall Size:  4000×1600×2200                      Overall Size:         5800×2000×2550
+L×W×H (mm)     5300                                L×W×H (mm)            8200
+Weight (kg)                                        Weight (kg)
+
+Sales Promises
+
+ FDK provides a full line of brand new and high quality products. Each and every unit is strictly factory tested before
+       shipment.
+
+ Quality warranty is according to our standard conditions: 12 months from BL date or 1000 running hours, whichever comes
+       first.
+
+ Service and parts are available from FDK or distributors in your location.
+
+ FDK guarantee use BRAND NEW & GENUINE MACHINE.
+
+                    ISO9001:2008 FDK reserves the right to change the specifications and designs without noice.
+         SPECIFICATION
+                   OF
+
+MITSUBISHI DIESEL ENGINE
+   MODEL : S6R2-PTAA-C
+
+FOR DIESEL GENERATOR SET
+
+THE INFORMATION HEREON IS THE PROPERTY OF MITSUBISHI HEAVY INDUSTRIES,LTD.
+WITHOUT WRITTEN PERMISSION, ANY COPYING, TRANSMITTAL TO OTHERS, AND ANY USE EXCEPT
+THAT FOR WHICH IT IS LOANED, IS PROHIBITED.
+
+DATE                      APPROVED BY DRAWN BY
+      2013.07.17
+1.GENERAL                     : Diesel generator
+    Object and use            : GB02(GSB05-1426-2001)
+    Color of painting
+    Applicable conditions     : 5°C ~ 40°C
+         Ambient temperature  : 1500m above sea level
+         Altitude             : 85%
+         Max,humidity         : In door
+    Place of installation
+
+Shop test
+
+Diesel engine running tests shall be carried out by the following items.
+
+Starting test
+
+Load test                     : 1/4, 2/4, 3/4 Load each
+
+                              : 4/4 Load
+
+Governor test                 : Governor test should be done along with
+
+                              respective governor controller
+
+Safety stop device test
+
+Standard
+     All items, unless otherwise specified, are in accordance with JIS, GB and manufacturer's standards.
+
+                                                                          MHI CONFIDENTIAL
+2.PRINCIPAL PARTICULARS            : S6R2-PTAA-C
+    Model
+    Type                           : 4cycle stroke, water cooled diesel engine
+    Combustion chamber
+    Aspiration                     : Direct injection type
+    Number of cylinders
+    Bore × stroke                  : Tarbocharged with inter cooler
+    Total displacement
+    Compression ratio              : 6-L
+    firing order
+    Direction of rotation          : 170mm × 220mm
+    Engine dimensions
+         (with Radiator & Piping)  : 29.96 L
+
+    Dry weight (Approx.)           : 14.1 : 1
+    Fuel oil
+    Lubricating oil                : 1-5-3-6-2-4
+
+                                   : Counter clockwise as viewed from flywheel side
+
+                                   : Length       Apx. 2562mm
+
+                                   : width        Apx. 1710mm
+
+                                   : Height       Apx. 1724mm
+
+                                   : 2850kg (without accessories)
+
+                                   : ASTM D975 No. 2 - D or BS 2869 class A or GB 252-0
+
+                                   : API service CF class or CH-4 class
+
+Output at ISO 8528 standard air conditions (25°C, 100kPa, 30% Humid)
+
+Stand - by rating                  : 710kW/1500min-1
+
+Prime rating                       : 645kW/1500min-1
+
+                                                                                MHI CONFIDENTIAL
+3. STANDARD EQUIPMENTS               : DWG.NO.38C96-21001
+    (1) Power line system                SAE J620d 18in, except screw size
+         Flywheel
+                                     : DWG.NO.38C96-21001
+         Flywheel housing                SAE J617c NO.0, except screw size
+
+         Engine mounting             : DWG.NO.38C96-14001
+                                         4 points mounting, C = 160mm
+         Torsional vivration damper
+                                     : Viscous type
+    (2) Air intake system
+         Air cleaner                 : DWG.NO.38C96-30385 loose supply
+                                         2 pcs
+         Turbocharger                    Paper element type without rain cap
+
+         Air cooler                  : MITSUBISHI TD Type
+                                          Model : TF15L
+         Air heater
+                                     : Air cooled type
+    (3) Exhaust system                   Plated element type
+         Exhaust manifold
+         Muffler                     : Not supply
+         Flexible pipe
+                                     : Air cooled type with heat insulator
+         Companion flange            : Not supply
+         Breather                    : DWG.NO.S37-1080 loose supply
+
+                                         JIS 200A, L = 230mm, Weight 38kg
+                                     : Not supply
+                                     : DWG.NO.38C96-43081
+
+                                         Downside direction type
+                                         For blow - off to outside of engine room
+
+                                                                                   MHI CONFIDENTIAL
+(4) Lubricating system                  : Gear pump type
+     Oil pump                           : 270L/min ( at Engine Speed 1500min-1)
+     Capacity of oil pump
+     Lub. oil pressure at main gallery  : 0.5 ~ 0.65 MPa
+     Quantity of oil (Approx.)
+                                        : Oil pan full level : 84 L
+     Lub. oil filter (Full flow)
+                                               low level  : 52 L
+     Lub. oil filter (By - pass flow)
+                                        Others (filter etc.) : 10 L
+     Lub. oil cooler
+                                        Total             : 94 L
+(5) Cooling system
+     Water pump                         : Paper element cartrige type × 2pcs
+     Capacity of water pump
+     Thermostat                         filter mesh       : 20μ
+
+     Fan                                with by - pass alarm switch
+     Radiator & Inter cooler piping
+     Radiator & I/C Assy.               : Paper element cartrige type × 1pc
+     Quantity of Coolant
+                                        filter mesh       : 2μ
+(6) Fuel system
+     Fuel inlet pipings                 : Water cooled corrugated fin type with by - pass valve
+
+     Fuel return pipings                : Belt drive centrifugal type
+                                        : 820 L/min (at Engine Speed 1500min-1)
+     Injection pump                     : Wax pellet type × 2pcs
+     Feed pump
+     Injection Nozzle                       Open at 71°C ~ 85°C
+     Fuel filter                        : Not supply
+                                        : Not supply
+                                        : Not supply
+                                        : Approx.55L (only Engine)
+
+                                        : DWG.NO.38C96-62112 loose supply
+                                            flexible hose (Rc 1/2 joint)
+
+                                        : DWG.NO.38C96-61312 loose supply
+                                            flexible hose (Rc 1/2 joint)
+
+                                        : Bosch type "PS6" without timer
+                                        : Piston type with priming pump
+                                        : Hole type 0.325mm× 10 holes for 1500min-1
+                                        : Paper element cartrige type × 2pcs
+
+                                            Filter mesh : 20μ
+
+                                                                                 MHI CONFIDENTIAL
+MHI CONFIDENTIAL
+(7) Control system     : DWG.NO.38C96-63016
+     Governor
+     Actuator          Electronic speed governor
+
+     Controller        Speed droop : 0 ~ 5% abjustable
+     Potentiometer
+     Potentiometer     : DWG.NO.S13-1761
+     Connector
+     Magnetic pick up  Supply voltage : DC24V± 20%
+     Cable
+                       Current consumption
+(8) Starting system
+     Starter switch    At starting          : 13A
+     Starting motor
+                       Normal operation : 0.5 ~ 2A
+
+                       Min. Supply voltage : DC16V50%ED
+
+                       : DWG.NO.S13-1042 loose supply
+
+                       Model : XS-400B-03 (04410-33100)
+
+                       Supply voltage : DC24V± 20%
+
+                       : PM10kΩ， For low idling speed setting
+
+                       Not supply
+
+                       : PM10kΩ，For rated speed setting
+
+                       Not supply
+
+                       : DWG.NO.S13-1022 loose supply
+
+                       From actuator to controller
+
+                       5000mm length
+
+                       : DWG.NO.S13-2011
+
+                       With connector
+
+                       : DWG.NO.S13-2020 loose supply
+
+                       From magnetic pick up to controller
+
+                       4300mm length
+
+                       : with key, with heat position
+                           Not supply
+
+                       : DC24V, 7.5KW
+                           Reduction type with safety relay
+                           with 2 poles connector (DWG.NO.S14-0320)
+
+                                                               MHI CONFIDENTIAL
+     Safety relay                      : Not supply
+
+     Current of starter                The following Starter Protection functions shall be
+
+     Alternator                        provided by Customer.
+
+     Recommended battery capacity      1) Function for engagement operation again when
+     Battery switch
+(9) Stopping system                    engagement of pinion gear fails.
+     Automatic stop
+     Stop solenoid                     : Rush        700A
+
+     Manual stop                       Cranking      370A
+(10) Safety device
+                                       (Ambient temp : 5°C, Lub. oil : SAE NO. 30)
+     Alarm swtitches
+     Alarm and trip                    : DWG.NO.S10-0540
+
+           Low oil press. switch       DC24V, 30A, with voltage regulator
+           High water temp. switch
+     Alarm                             with 2 poles connector (DWG.NO.S10-0550)
+           Oil filter alarm switch
+           Oil filter alarm lamp       : DC24V, 250AH
+           Air filter alarm indicator
+                                       Not supply
+
+                                       : Not supply
+
+                                       : DWG.NO.38C96-87502
+                                           Automatically shut - down by stop solenoid and
+                                           electronic governor power off simultaneously
+
+                                       : DWG.NO.S13-0282
+                                           Energized to run type
+                                           DC24V, 30.7A(pull), 0.58A(hold)
+
+                                       : By stop lever
+
+                                       : DWG.NO.38C96-90240
+
+                                       : DWG.NO.S11-0796 (04442-45400)
+                                           Diaphragm type : 0.15MPa switch on
+
+                                       : DWG.NO.S11-0551 (04442-34500)
+                                           Wax type : 98°C switch on
+
+                                       : DWG.NO.S11-1371
+                                           Piston type : 0.15MPa switch on
+
+                                       : Not supply
+                                       : DWG.NO.S11-0920 loose supply
+
+                                           Machanical type : 635mmH2O switch on
+
+                                                                                               MHI CONFIDENTIAL
+(11) Instrument        : DWG.NO.38C96-90151
+     Meter and sensor  : Pulse type for engine speed
+     Tachometer
+                           With electrical hour meter
+     Magnetic pick up      Not supply
+     Cable             : DWG.NO.S13-2011
+     Thermometer           For tachometer, pin-joint type
+     Press. gage       : For magnetic pick up
+                           Not supply
+     Thermometer       : Electrical type for jacket water and lub. oil temp.
+                           Not supply
+(12) Others            : Electrical type for lub. oil press.
+     Tools                 Not supply
+                           With 2 poles connector (DWG.NO.S14-0330)
+                       : For exhaust gas temp.
+                           Not supply
+
+                       : Not supply
+
+Declaration:
+To maintain and optimize product performance and reliability, we will do some
+necessary change timely to product or parts in this specification without alte-
+ring the basic parameters . If you need more information, please refer to our comp
+
+                       MHI CONFIDENTIAL
+4. ACCESSORIES (Loose supply parts)
+
+NO. PARTS NO.           PARTS NAME   Q' TY  S35-1011  DWG. NO.
+ 1 47220-46401   AIR CLEANER ASSY.     2    S35-0751
+ 2 47221-17500   HOSE, AIR             1    S35-0701      38C96-30385
+ 3 47501-72500   PIPE, AIR             1    S35-0731
+ 4 47220-30400   HOSE, ELBOW           1                  for breather
+ 5 45735-73400   HOSE, AIR             1    S35-0600      38C96-61312
+ 6 05317-52001   CLAMP                 3    S11-0920      38C96-62112
+ 7 05317-51801   CLAMP                 8    S37-1080      38C96-63016
+ 8 47220-38300   BAND                  4                  for starter
+ 9 47220-34401   INDICATOR             2    S13-1042      for alternator
+ 10 47920-00700  FLEXIBLE JOINT        1    S13-1022      38C96-90151
+ 11 45955-15170  HOSE, VINYL           1    S13-2020
+ 12 05317-80480  CLAMP                 2    S14-0320
+ 13 45951-10030  PIPE,FLEXIBLE         1    S10-0550
+ 14 45950-11400  CONNECTOR             1    S14-0330
+ 15 45950-51500  PIPE,FLEXIBLE         1
+ 16 45950-11100  CONNECTOR             1
+ 17 04410-33100  CONTROLLER            1
+ 18 04410-32902  CONNECTOR             1
+ 19 04410-43500  CABLE, PICK UP        1
+ 20 F8665-02100                        1
+ 21 32B90-00300  CONNECTOR             1
+ 22 MH052231     CONNECTOR             1
+                 CONNECTOR
+
+                                                      MHI CONFIDENTIAL
+5. DRAWINGS
+
+NO. DWG. NO.                  DWG. NAME    REV.
+                ENGINE OUTLINE              MHI CONFIDENTIAL
+1 38C96-00481   JOINT DETAIL
+                WIRING DIAGRAM
+2 38C96-01021   MOUNTING DETAIL
+                FLYWHEEL & HOUSING DETAIL
+3 38C96-04061   AIR CLEANER
+                BREATHER
+4 38C96-14001   FUEL RETURN PIPING
+                FUEL INLET PIPING
+5 38C96-21001   GOVERNOR
+                STOP SYSTEM
+6 38C96-30385   METER & SENSOR
+                METER & SENSOR
+7 38C96-43081   ALARM SWITCH
+                ALTERNATOR
+9 38C96-61312   CONNECTOR
+                THERMO SWITCH
+10 38C96-62112  PRESSURE SWITCH
+                INDICATOR
+11 38C96-63016  FILTER ALARM SWITCH
+                SOLENOID
+12 38C96-87502  CONNECTOR
+                CONTROLLER
+13 38C96-90142  ACTUATOR
+                MAGNETIC PICK UP
+14 38C96-90151  PICK UP CABLE
+                CONNECTOR
+15 38C96-90240  CONNECTOR
+                BAND
+16  S10-0540    HOSE, ELBOW
+                HOSE, AIR
+17  S10-0550    HOSE, AIR
+                AIR CLEANER
+18  S11-0551    FLEXIBLE PIPE
+
+19  S11-0796
+
+20  S11-0920
+
+21  S11-1371
+
+22  S13-0282
+
+23  S13-1022
+
+24  S13-1042
+
+25  S13-1761
+
+26  S13-2011
+
+27  S13-2020
+
+28  S14-0320
+
+29  S14-0330
+
+30  S35-0600
+
+31  S35-0701
+
+32  S35-0731
+
+33  S35-0751
+
+34  S35-1011
+
+35  S37-1080
+

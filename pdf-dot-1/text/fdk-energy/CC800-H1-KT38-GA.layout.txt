@@ -1,0 +1,409 @@
+                                             GUANGDONG FUDIANKANG DIESEL GENSET CO., LTD
+                                               SHENZHEN FUDIANKANG DIESEL GENESET CO., LTD
+
+                                                                                                             Tel: 86-13710087995
+                                                              Web: www.fdkenergy.com Email: info@fdkenergy.com
+
+DATA SHEET
+
+DIESEL GENERATOR 640KW
+MODEL#FDK-CC800/H1
+50HZ/1500RPM
+CUMMINS MODEL: KT38-GA
+
+General Features:
+
+ All qualified generator sets are subjected to a comprehensive performance test which includes 50% load, 70% load, 100%
+       load, 110% load and to check, verify that all control systems, alarm and shut-down protection.
+
+ Equipped with battery charger and 24V high performance maintenance-free lead-acid starting batteries and connecting
+       cables.
+
+ Stainless galvanized zinc plates with strong corrosion-proof.
+ Vibration isolators between the engine/alternator and base frame.
+ Equipped with industrial silencer and flexible exhaust hose.
+ Designed to comply with ISO8528/GB2820.
+ Powered by Cummins engine and coupled with Stamford alternator.
+ Water jacket preheater, oil heater and double air cleaner, etc. are available.
+
+FDK Diesel Generator Set Data
+
+Genset Model           FDK-CC800/H1            Engine Make                    Cummins CHINA
+                                               Engine Model                   KT38-GA
+Prime Power            580KW/725KVA            Alternator model               Stamford LVI634B
+                                               Control System                 DSE7320
+Standby Power          640KW/800KVA            Phase                          Three
+
+Output Frequency / Rated speed 50Hz/1500rpm
+
+Rated Voltage          230V/400V
+
+(1) Prime power: The rating is available for an unlimited of annual operating hours in variable load applications, in accordance with
+ISO8528-1.A 10% overload is available for a period of 1 hour within 12-hour period of operation, in accordance with ISO 3046-1.
+(2) Standby power: The rating is applicable for supplying emergency power in variable load applications for up to 200 hours per year in
+accordance with ISO8528-1. Overload is not allowed.
+(3) Rated voltage: available with customer requirement.
+
+Engine Specifications  (DETAILED in APPENDIX)
+
+Engine Model                   KT38-GA         Aspiration                     Turbo-charged
+Engine Manufacturer                                                           159×159
+                               Cummins         Bore x Stroke (mm x mm)        37.8L
+Cylinder quantity                                                             14.5:1
+Cylinder Arrangement           CHINA CCEC      Displacement                   664kw/1500
+Cycle                                                                         731kw/1500
+                               12              Compression Ratio
+
+                               60° Vee;        Prime power / Speed (KW/RPM)
+
+                               4               Standby power/ Speed (KW/RPM)
+
+                       ISO9001:2008 FDK reserves the right to change the specifications and designs without noice.
+                                                         GUANGDONG FUDIANKANG DIESEL GENSET CO., LTD
+                                                           SHENZHEN FUDIANKANG DIESEL GENESET CO., LTD
+
+                                                                                                                         Tel: 86-13710087995
+                                                                          Web: www.fdkenergy.com Email: info@fdkenergy.com
+
+Type Injection System                  Direct Injection  Fuel Consumption at 100% load 160 at 1500rpm
+                                       Cummins PT
+Piston Speed                           7.9m/s            (g/KWh)
+Friction Energy Output                 86kw
+Total Lubrication System Capacity (L)  135               Starter motor             DC24V
+
+                                                         Low idle                  725-775pm
+
+                                                         Coolant Capacity (L)      118
+
+Alternator Specifications
+
+Alternator model           LVI634B                       Number of phase           3
+                                                                                   400V (Available with
+Alternator manufacturer    STAMFORD                      Rated voltage             custom requirements)
+                                                                                   0.8
+Exciter type               Single bearing, Brushless,                              ≤±1%
+                                                                                   H
+                           Self-excited                  Power factor              IP23
+
+Rated output prime power   750KVA                        Voltage regulation NL-FL
+
+Rated speed                1500 rpm                      Insulation grade
+
+Rated frequency            50Hz                          Protection grade
+
+Alternator option: Leroy Somer, MECC, Marathon, Engga, Faraday
+
+Control System DSE7320 (DETAILED in INSTRUCTION)
+
+DSE7320 is an advanced control module based on micro-processor, containing all necessary functions for protection of the
+genset and the breaker control. It can monitor the mains supply, breaker control and automatically start the engine when the
+mains are abnormal. Accurately measure various operational parameters and display all values and alarms information on the
+LCD. In addition, the control module can automatically shut down the engine and indicate the engine failure.
+FEATURES
+ Microprocessor control, with high stability and credibility.
+ Monitoring and measuring operational parameters of the mains supply and genset.
+ Indicating operation status, fault conditions, all parameters and alarms.
+ Multiple protections; multiple parameters display, like pressure, temp. etc.
+ Manual, automatic and remote work mode selectable.
+ Real time clock for time and date display, overall runtime display, 250 log entries.
+ Overall power output display.
+ Integral speed/frequency detecting, telling status of start, rated operation, overspeed etc.
+ Communication with PC via RS485 OR RS232 interface, using MODBUS protocol.
+
+Soundproof Enclosure Specification
+
+FDK silent generator is designed by professional acoustic engineers based on years of experience. Now we can make the noise
+of the generator less than 80-85dB(A) at 1m, or 70-75dB(A) at 7m, 60-65dB(A) at 15m.
+FEATURES
+ Multi-way air intake and exhaust guarantee the power performance of the generator.
+ Large-scale impedance combined type silencer effectively reduce noise of the generator.
+ Internal high performance rubber damper and flexible materials reduce vibration.
+ Base mounted fuel tank supports the generator running for 8 hours.
+
+                          ISO9001:2008 FDK reserves the right to change the specifications and designs without noice.
+                               GUANGDONG FUDIANKANG DIESEL GENSET CO., LTD
+                                 SHENZHEN FUDIANKANG DIESEL GENESET CO., LTD
+
+                                                                                               Tel: 86-13710087995
+                                                Web: www.fdkenergy.com Email: info@fdkenergy.com
+
+Optional                    Alternator             Low environment Temp  ATS
+                             Stamford              Water heater         CHINT
+Generator set                Marathon              Oil heater           SCHNEIDER
+ Open generator set         Mecc Alte             Battery heater       ABB
+ Silent generator set       Leroy Somer
+ Trailer generator set      Farady               Voltage               Synchronized system
+ ABB MCCB circuit breaker   Engga                 415/240V             CHINT Cabinet
+                                                    400/230V             SCHNEIDER Cabinet
+Fuel system                 Control system          380/220V             DSE8610 Module
+ 12hrs base tank            AMF function          220/127V             COMAQ Module
+ 24hrs base tank            ATS control cabinet   200/115V             DEIF Module
+ Dual wall base fuel tank   DSE7320
+ Outside fuel tank          DSE7510
+                             GU620A
+
+Dimension & Weight                                 Soundproof Version
+Open
+
+Overall Size:  4100×1820×2300                      Overall Size:         20FT CONTAINER
+L×W×H (mm)     8000                                L×W×H (mm)            12000
+Weight (kg)                                        Weight (kg)
+
+Sales Promises
+
+ FDK provides a full line of brand new and high quality products. Each and every unit is strictly factory tested before
+       shipment.
+
+ Quality warranty is according to our standard conditions: 12 months from BL date or 1000 running hours, whichever comes
+       first.
+
+ Service and parts are available from FDK or distributors in your location.
+
+ FDK guarantee use BRAND NEW & GENUINE MACHINE.
+
+                    ISO9001:2008 FDK reserves the right to change the specifications and designs without noice.
+                                                                                                                 Page 1 of 4
+
+                  CHONGQING CUMMINS ENGINE COMPANY LTD.
+
+                                ENGINE DATA SHEET
+
+                                                                                                                 Data Sheet: DS-641
+                                                                                                                    Date: 2010-11-17
+                                                                                                                                    V 1.0
+
+ENGINE MODEL(S):  KT38-GA
+
+STAND_BY:         953BHP  @1500r/min  REFERENCE INFORMATION:
+                  711kW               CONFIGURATION……………………………………………D…2…33…03…1D…X…02………………………
+                                      CPL NUMBER …………………………………………………C…Q6…1…2 ……..
+PRIME:                                PERFORMANCE CURVE NUMBER…………………………C-…67…7 …………………..
+                                      INSTALLATION DIAGRAM………………………………………………………………….
+
+GENERALENGINE DATA
+
+Type…………………………………………………………………………………………………………………4…C…yc…le…, 6…0°…Vee , 12 Cylinder
+
+Aspiration……………………………………………………………………………………………………………T…urb…o…ch…ar…ge…d ,…………
+
+Bore—in.(mm)×stroke—in.(mm)…………………………………………………………………………………6….2…5×.6.25                                           (159×159)
+Displacement—in3(L)………………………………………………………………………………………………2…30.0                                                    (38)
+
+Compression Ratio…………………………………………………………………………………………………13….9…:1…………………………
+
+Dry Weight
+
+Fan Hub to Flywheel Engine —lb(kg)…………………………………………………………………………79…50………………(3…60…6)……………………………………
+
+Radiator Cooled Engine —lb(kg)………………………………………………………………………………98…25………………(4…45…7)………………………………
+
+Wet Weight
+
+Fan Hub to Flywheel Engine —lb(kg)…………………………………………………………………………84…00………………(3…81…0)……………………………………
+
+    Radiator Cooled Engine —lb(kg)………………………………………………………………………………10…71…3……………(4…85…9)………………………………
+Moment of Inertia of Rotating Components (Excluding Flywheel) —lbm.ft2(kg•m2)…………………………9…4 ………………(…3.…96…) ………………………………………
+
+            ·With FW 6001 Flywheel —kg•m2(lbm.ft2)…………………………………………………………10….4…5 ……………(2…48….0…) ………………………………………
+            ·With FW 6011 Flywheel —kg•m2(lbm.ft2)…………………………………………………………20….7…8 ……………(4…93….0…) ………………………………………
+C.G. Distance From Rear Face of Flywheel Housing (FH6024))—in(mm)…………………………………3…8….6 ………………(9…80…) …………………………………………
+
+C.G. Distance Above Crank Centerline—in(mm)………………………………………………………………1…1 ………………(…27…9)…………………………………………
+
+Maximum Allowable Bending Moment at Rear Face of Block —N•m(lb.ft)…………………………………2…00…0………………(90…7…) ………………………………………
+
+Firing Order…………………………………………………………………………………………………………1…R-…6L…-5…R-…2L…-3…R-…4L…-6R-1L-2R-
+                                                                                                                                        5L-4R-3L
+
+ENGINE MOUNTING
+
+                          2  2
+Moment of Inertia About Roll Axis —lb.ft (kg•m )…………………………………………………………………………………………………………………………………
+
+EXHAUST SYSTEM
+
+Maximum Allowable Back Pressure —in.Hg(kPa)………………………………………………………………3 …………………(1…0)……………………………………………
+
+Exhaust Pipe Size Normally Acceptable —in(mm)……………………………………………………………6……………………(1…52…) …………………………………………
+
+AIR INDUCTION SYSTEM
+
+Maximum Allowable Intake Air Restriction With Heavy Duty Air Cleaner
+
+Dirty Element —in.H2O(kPa)……………………………………………………………………………………25…………………(6….23…) ……………………
+
+Clean Normal Element —in.H2O(kPa)………………………………………………………………………1…0…………………(2….49…) ………………………………
+
+Clean Heavy Duty Element —in.H2O(kPa)……………………………………………………………………15…………………(3….7…3)……………………………………
+
+CHONGQING CUMMINS ENGINE COMPANY LTD.
+CHONGQING, CHINA
+All Data is Subject to Change Without Notice- consult the following Cummins intranet site for most recent data:
+http://www.ccec.easia.cummins.com - /Publish/design/
+                                                                                                                        Page 2 of 4
+
+                         CHONGQING CUMMINS ENGINE COMPANY LTD.
+
+                                  ENGINE DATA SHEET
+
+                                                                                                                 Data Sheet: DS-641
+                                                                                                                    Date: 2010-11-17
+                                                                                                                                    V 1.0
+
+COOLING SYSTEM
+
+Coolant Capacity
+
+Engine Only —U.S.Gal(L)………………………………………………………………………………………28…………………(1…06…) …………………
+
+With heat exchanger HX 6076 ( With out explantion tank) —U.S.Gal(L)…………………………………53…………………(1…99…) …………………………………………
+
+Minimum Allowable Pressure Cap @ sea level— PSI(kPa)……………………………………………………10…………………(6…9)………………………
+
+Maximum Coolant Friction Heat External to Engine —PSI(kPa)………………………………………………5…………………(3…4….5)…………………………………………
+
+Maximum Pressure Drop Across Any External Cooling System Circuit —PSI(kPa)………………………5……………………(3…4.5…) ………..
+
+Minimum Raw Water Flow @ 90°F(32℃) to Heat Exchanger With HX 6076 —GPM(L/min)………………10…8 ………………(4…08….8…) ……………………
+
+Maximum Raw Water Inlet Pressure @ Heat Exchanger HX 6076 —PSI(kPa)……………………………5…0 ………………(…34…4.…7)…………………
+
+Maximum Allowable Top Tank Temperature (Stand_by/Prime) —°F(℃)……………………………………2…20…/2…12……………(10…4…/10…0)………………………………
+
+Standard Thermostat (modulating) Range— °F(℃)……………………………………………………………1…80…-2…00…………(…82…-9…3)…………
+
+Maximum Coolant Pressure (Exclusive of Pressure Cap) —PSI(kPa)………………………………………1…5 ………………(…10…3)…………………………………
+
+Minimum Coolant Makeup Capacity —U.S.Gal(L)………………………………………………………………6.3…………………(2…3.…8)…………
+
+Maximum Raw water Inlet Friction —PSI(kPa)…………………………………………………………………1…0 ………………(…25…4.…0)……
+
+Maximum Raw water Pump Suction —ft.(m)……………………………………………………………………1…5 ………………(…4.6…) ……
+
+Maximum Raw water Pump head —ft.(m)………………………………………………………………………6…7 ………………(…20….5…)
+
+Minimum Allowable Fill Rate —U.S.GPM(L/min)………………………………………………………………5…………………(…18….9…) ………
+
+Maximum Allowable Initial Fill Time —min………………………………………………………………………5…………………………
+
+Minimum Allowable Coolant Expansion Space —% of System Capacity……………………………………5……………………………………………………………
+
+Maximum Allowable Deaeration Time —min……………………………………………………………………2…5 …………………………
+
+LUBRICATION SYSTEM
+
+Oil Pressure
+
+@ Idle —PSI(kPa)………………………………………………………………………………………………20…                                                          (138)
+
+@ Rated Speed —PSI(kPa)……………………………………………………………………………………45…-6…5 ……… (310-448)
+
+Oil Flow at Rated Speed —U.S.GPM(L/min)……………………………………………………………………1…24………………(…46…9.4…) …
+
+Maximum Allowable Oil Temperature —°F(℃)…………………………………………………………………2…50………………(…12…1.…0)……
+
+By-Pass Filter Capacity
+
+Spin-on Cartridge Type —U.S.Gal(L)…………………………………………………………………………2 …X 0….7……………(2…X…2.6)
+
+Replaceable Element Type —U.S.Gal(L) ……………………………………………………………………2 …X …2.9……………(2…X…1…1.0…)
+
+Oil Pan Capacity (Option OP6023)
+
+High —U.S.Gal(L)………………………………………………………………………………………………3…0.0……….. (113.6)
+
+Low —U.S.Gal(L)………………………………………………………………………………………………2…3.…0 …………. (87.1)
+
+Total System Capacity (Excluding By-Pass Filter) —U.S.Gal(L)………………………………………………35….7………………(1…35….1…) ………………………
+
+Angularty of Standard Oil Pan ( Option OP6023)
+
+Front Down………………………………………………………………………………………………………30…° …………………
+
+Front Up…………………………………………………………………………………………………………3…0°………………
+
+CHONGQING CUMMINS ENGINE COMPANY LTD.
+CHONGQING, CHINA
+All Data is Subject to Change Without Notice- consult the following Cummins intranet site for most recent data:
+http://www.ccec.easia.cummins.com - /Publish/design/
+                                                                                                                 Page 3 of 4
+
+CHONGQING CUMMINS ENGINE COMPANY LTD.
+
+ENGINE DATA SHEET
+
+                                                                                                                 Data Sheet: DS-641
+                                                                                                                    Date: 2010-11-17
+                                                                                                                                    V 1.0
+
+FUEL SYSTEM
+Fuel Injection System………………………………………………………………………………………………C…ummins PT
+Maximum Fuel Consumption at Maximum Rated Output and Speed —lb/h(kg/h)……………………………………………………………………………………………
+Maximum allowable Restriction to PT Fuel Pump
+
+    With Clean Fuel Filter —in.Hg(kPa)…………………………………………………………………………4……………………(1…3.55)
+    With Dirty Fuel Filter —in.Hg(kPa)……………………………………………………………………………8…………………(…27.09)
+Maximum Fuel Supply at Rated Power and Speed —lb/h(kg/h)…………………………………………………………………………………………………
+Maximum Allowable Injector Return Line Restriction
+    With Check Valves —in.Hg(kPa)………………………………………………………………………………7 …………………(22)
+    Less Check Valves —in.Hg(kPa)………………………………………………………………………………3 …………………(8)
+Minimum Allowable Fuel Tank Vent Capability —ft3/h（L/h）…………………………………………………15…………………(4…2…5)………………………
+(With 2.5 in. Hg (63 mm Hg) or Less Back Pressure)
+ELECTRICAL SYSTEM AND START SYSTEM
+Starter (Heavy, Anode)—Volt………………………………………………………………………………………………… 24
+Battary Recharge System,Negative ground—A……………………………………………………………………………………3…5 …………
+Maximum Allowable Resistance of Starting Circuit—Ω……………………………………………………………………………0.…00…2 ……………………………………
+Minimum Recommended Battary Capacity
+   ·Cold Soak at 50°F(10℃) or Above—0°F CCA…………………………………………………………………………………1…20…0…………………………
+   ·Cold Soak at 32~50°F(0~10℃) or Above—0°F CCA…………………………………………………………………………1…2…80…………………………………
+   ·Cold Soak at 0~32°F(-18~0℃) or Above—0°F CCA……………………………………………………………………………18…00…………………………………
+PERFORMANCE DATA
+Idle —r/min…………………………………………………………………………………………………………7…25…-7…75…………
+
+CHONGQING CUMMINS ENGINE COMPANY LTD.
+CHONGQING, CHINA
+All Data is Subject to Change Without Notice- consult the following Cummins intranet site for most recent data:
+http://www.ccec.easia.cummins.com - /Publish/design/
+                                                                                                                        Page 4 of 4
+
+                  CHONGQING CUMMINS ENGINE COMPANY LTD.
+
+                  ENGINE DATA SHEET
+
+                                                                                                                 Data Sheet: DS-641
+                                                                                                                    Date: 2010-11-17
+                                                                                                                                    V 1.0
+
+(At 50 ft(15m) and Full Load Governed Speed (Excludes Noise From Intake.Exhaust. Cooling System and Driven Components)
+
+Minimum Cranking Speed Required For Unaided Cold Start —°F(℃)………………………………………1…50………………………………………………………………
+
+                  60 Hz                              50 Hz       60 Hz                                           50 Hz
+
+Engine Speed r/min…………………………………………………………………………………1…50…0………………………………
+
+Gross Power Output BHP(kW)……………………………………………………………………95…3…(71…1…) ………………………………………
+
+Torque lb.ft(N·m)…………………………………………………………………0…(0…) …………3…33…8(…45…26…) ………………………
+
+Nominal Rail Pressure PSI(kPa)………………………………………………………………………………………………………………………
+
+Intake Air FlowCFM( L/s)…………………………………………………………………………27…73…(1…30…9…) ………………………………
+
+Exhaust Gas Flow                                     7500(3540)
+
+Dry Manifold °F(℃)…………………………………………………………………………………98…4…(52…9…) …………………………
+
+Dry Manifold BTU/min(kW)………………………………………………………………………8…75…8(…15…4)……………………………………
+
+Dry Manifold BTU/min(kW)………………………………………………………………………38…2…16…(6…72…) …………………………………
+
+Engine Water Flow L/s(U.S.GPM)………………………………………………………………31…0….7(…19….6…) …………………………………………
+
+with 125°F(52℃) RadiatorCFM( L/s)………………………………………………
+
+CHONGQING CUMMINS ENGINE COMPANY LTD.
+CHONGQING, CHINA
+All Data is Subject to Change Without Notice- consult the following Cummins intranet site for most recent data:
+http://www.ccec.easia.cummins.com - /Publish/design/
+

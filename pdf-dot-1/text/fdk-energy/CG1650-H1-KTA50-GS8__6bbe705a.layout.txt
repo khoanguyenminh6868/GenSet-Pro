@@ -1,0 +1,435 @@
+                                             GUANGDONG FUDIANKANG DIESEL GENSET CO., LTD
+                                                SHENZHEN FUDIANKANG DIESEL GENSET CO., LTD
+
+                                                                                                             Tel: 86-13710087995
+                                                              Web: www.fdkenergy.com Email: info@fdkenergy.com
+
+DATA SHEET
+
+DIESEL GENERATOR 1320KW
+MODEL#FDK-CG1650/H1
+50HZ/1500RPM
+CUMMINS MODEL: KTA50-GS8
+
+General Features:
+
+ All qualified generator sets are subjected to a comprehensive performance test which includes 50% load, 70% load, 100%
+       load, 110% load and to check, verify that all control systems, alarm and shut-down protection.
+
+ Equipped with battery charger and 24V high performance maintenance-free lead-acid starting batteries and connecting
+       cables.
+
+ Stainless galvanized zinc plates with strong corrosion-proof.
+ Vibration isolators between the engine/alternator and base frame.
+ Equipped with industrial silencer and flexible exhaust hose.
+ Designed to comply with ISO8528/GB2820.
+ Powered by Cummins engine and coupled with Stamford alternator.
+ Water jacket preheater, oil heater and double air cleaner, etc. are available.
+
+FDK Diesel Generator Set Data
+
+Genset Model           FDK-CG1650/H1           Engine Make                    Cummins
+                                               Engine Model                   KTA50-GS8
+Prime Power            1200KW/1500KVA          Alternator model               Stamford PI734C
+                                               Control System                 DSE7320
+Standby Power          1320KW/1650KVA          Phase                          Three
+
+Output Frequency / Rated speed 50Hz/1500rpm
+
+Rated Voltage          230V/400V
+
+(1) Prime power: The rating is available for an unlimited of annual operating hours in variable load applications, in accordance with
+ISO8528-1.A 10% overload is available for a period of 1 hour within 12-hour period of operation, in accordance with ISO 3046-1.
+(2) Standby power: The rating is applicable for supplying emergency power in variable load applications for up to 200 hours per year in
+accordance with ISO8528-1. Overload is not allowed.
+(3) Rated voltage: available with customer requirement.
+
+Engine Specifications  (DETAILED in APPENDIX)
+
+Engine Model           KTA50-GS8               Aspiration                     Turbo-charged
+Engine Manufacturer                                                           159×159
+                       Cummins                 Bore x Stroke (mm x mm)        50.3L
+Cylinder quantity                                                             14.9:1
+Cylinder Arrangement   ORIGINAL INDIA          Displacement                   1287kw/1500
+Cycle                                                                         1429kw/1500
+                       16                      Compression Ratio
+
+                       60° Vee                 Prime power / Speed (KW/RPM)
+
+                       4                       Standby power/ Speed (KW/RPM)
+
+                       ISO9001:2008 FDK reserves the right to change the specifications and designs without noice.
+                                                         GUANGDONG FUDIANKANG DIESEL GENSET CO., LTD
+                                                            SHENZHEN FUDIANKANG DIESEL GENSET CO., LTD
+
+                                                                                                                         Tel: 86-13710087995
+                                                                          Web: www.fdkenergy.com Email: info@fdkenergy.com
+
+Type Injection System              Cummins           PT  Fuel Consumption at 100% load 204 at 1500rpm
+
+Piston Speed                       Direct Injection      (g/KWh)
+Friction Energy Output
+Total Lubrication System Capacity  7.9m/s                Starter motor             DC24V
+
+                                   116kw                 Low idle                  725-775pm
+
+                                   204L                  Coolant Capacity (L)      165
+
+Alternator Specifications
+
+Alternator model           PI734C                        Number of phase           3
+                                                                                   400V (Available with
+Alternator manufacturer    STAMFORD                      Rated voltage             custom requirements)
+                                                                                   0.8
+Exciter type               Single bearing, Brushless,                              ≤±1%
+                                                                                   H
+                           Self-excited                  Power factor              IP23
+
+Rated output prime power   1550KVA                       Voltage regulation NL-FL
+
+Rated speed                1500 rpm                      Insulation grade
+
+Rated frequency            50Hz                          Protection grade
+
+Alternator option: Leroy Somer, MECC, Marathon, Engga, Faraday
+
+Control System DSE7320 (DETAILED in INSTRUCTION)
+
+DSE7320 is an advanced control module based on micro-processor, containing all necessary functions for protection of the
+genset and the breaker control. It can monitor the mains supply, breaker control and automatically start the engine when the
+mains are abnormal. Accurately measure various operational parameters and display all values and alarms information on the
+LCD. In addition, the control module can automatically shut down the engine and indicate the engine failure.
+FEATURES
+ Microprocessor control, with high stability and credibility.
+ Monitoring and measuring operational parameters of the mains supply and genset.
+ Indicating operation status, fault conditions, all parameters and alarms.
+ Multiple protections; multiple parameters display, like pressure, temp. etc.
+ Manual, automatic and remote work mode selectable.
+ Real time clock for time and date display, overall runtime display, 250 log entries.
+ Overall power output display.
+ Integral speed/frequency detecting, telling status of start, rated operation, overspeed etc.
+ Communication with PC via RS485 OR RS232 interface, using MODBUS protocol.
+
+Soundproof Enclosure Specification
+
+FDK silent generator is designed by professional acoustic engineers based on years of experience. Now we can make the noise
+of the generator less than 80-85dB(A) at 1m, or 70-75dB(A) at 7m, 60-65dB(A) at 15m.
+FEATURES
+ Multi-way air intake and exhaust guarantee the power performance of the generator.
+ Large-scale impedance combined type silencer effectively reduce noise of the generator.
+ Internal high performance rubber damper and flexible materials reduce vibration.
+ Base mounted fuel tank supports the generator running for 8 hours.
+
+                          ISO9001:2008 FDK reserves the right to change the specifications and designs without noice.
+                               GUANGDONG FUDIANKANG DIESEL GENSET CO., LTD
+                                  SHENZHEN FUDIANKANG DIESEL GENSET CO., LTD
+
+                                                                                               Tel: 86-13710087995
+                                                Web: www.fdkenergy.com Email: info@fdkenergy.com
+
+Optional                    Alternator             Low environment Temp  ATS
+                             Stamford              Water heater         CHINT
+Generator set                Marathon              Oil heater           SCHNEIDER
+ Open generator set         Mecc Alte             Battery heater       ABB
+ Silent generator set       Leroy Somer
+ Trailer generator set      Farady               Voltage               Synchronized system
+ ABB MCCB circuit breaker   Engga                 415/240V             CHINT Cabinet
+                                                    400/230V             SCHNEIDER Cabinet
+Fuel system                 Control system          380/220V             DSE8610 Module
+ 12hrs base tank            AMF function          220/127V             COMAQ Module
+ 24hrs base tank            ATS control cabinet   200/115V             DEIF Module
+ Dual wall base fuel tank   DSE7320
+ Outside fuel tank          DSE7510
+                             GU620A
+
+Dimension & Weight                                 Soundproof Version
+Open
+
+Overall Size:  5100×2255×2565                      Overall Size:         20FT CONTAINER
+L×W×H (mm)     11400                               L×W×H (mm)            21000
+Weight (kg)                                        Weight (kg)
+
+Sales Promises
+
+ FDK provides a full line of brand new and high quality products. Each and every unit is strictly factory tested before
+       shipment.
+
+ Quality warranty is according to our standard conditions: 12 months from BL date or 1000 running hours, whichever comes
+       first.
+
+ Service and parts are available from FDK or distributors in your location.
+
+ FDK guarantee use BRAND NEW & GENUINE MACHINE.
+
+                    ISO9001:2008 FDK reserves the right to change the specifications and designs without noice.
+                                            KTA50-GS8 Advantage Data Sheet
+
+                                                    Cummins Inc. Columbus, Indiana 47201
+
+Curve Number: FR-6261 / FR-6577                 Engine Critical Parts List: 2354 (1P/2L), 2859 (2P/2L) Date: 02 OCT 12
+Displacement : 50.3 litre (3067 in3 )
+No. of Cylinders : 16                           Bore : 159 mm (6.25 in.)                           Stroke : 159 mm (6.25 in.)
+
+                                                Aspiration : Turbocharged and Low Temperature Aftercooled
+
+Engine Speed                                    Overload Power Rating                              Prime Power Rating
+      RPM
+      1500                                      kWm                  BHP     kWm                                        BHP
+      1800                                      1429                 1915    1287                                       1725
+                                                 -----               -----    -----                                     -----
+
+Engine Performance Data @ 1500 RPM                                   Litre/hour
+                                                                                       Gross Engine Power Output - kWm
+OUTPUT POWER           FUEL CONSUMPTION
+
+% kWm BHP kg/                          lb/  litre/ U.S. Gal/
+                              kWm·h  BHP·h  hour hour
+
+OVERLOAD POWER  0.206                0.338  345 91.2
+100 1429 1915
+PRIME POWER     0.204                0.336  309 81.6
+100 1287 1725   0.210                0.345
+ 75 965 1294    0.221                0.363  238 62.8
+ 50 644 863     0.232                0.383
+ 25 322 431                                 167 44.1
+
+                                            88  23.3
+
+Engine Performance Data @ 1800 RPM
+
+Not Available at 1800 RPM                                                   Not Available at 1800 RPM
+
+CONVERSIONS: (Litres = U.S. Gal x 3.785)        (kWm = BHP x 0.746)  (U.S. Gal = Litres x0.2642)  (BHP = Engine kWm x 1.34)
+
+Data shown above represent gross engine performance capabilities obtained and corrected in accordance with ISO-3046 conditions of 100 kPa (29.53 in. Hg.)
+barometric pressure [110 m (361 ft.) altitude], 25°C (77°F) air inlet temperature, and relative humidity of 30% with No. 2 diesel or a fuel corresponding to ASTM D2.
+
+See reverse side for application rating guidelines.
+
+The fuel consumption data is based on No. 2 diesel fuel weight at 0.85 kg/litre (7.1 lbs./U.S. gal).
+
+Power output curves are based on the engine operating with fuel system, water pump and lubricating oil pump; not included are battery charging alternator, fan,
+optional equipment and driven components.
+
+TECHNICAL DATA DEPT.                                    CERTIFIED WITHIN 5%                        CHIEF ENGINEER
+                                                   KTA50-GS8 Advantage Data Sheet
+
+                                                           Cummins Inc. Columbus, Indiana 47201
+
+               POWER RATING APPLICATION GUIDELINES
+  FOR EMERGENCY STANDBY ENGINES FOR APPLICATION IN
+
+                  CORPORATE GENERATOR SETS ONLY
+
+These guidelines have been formulated to ensure proper application of generator drive engines
+in Cummins corporate generator set installations. Generator drive engines are not designed for
+and shall not be used in variable speed D.C. generator set applications.
+
+          Applicable for supplying emergency power for the duration of the utility power outage. No
+          overload capability is available for this standby rating. Under no condition is an engine
+          allowed to operate in parallel with the public utility at the Emergency Standby Power rating.
+          This rating should be applied where reliable utility power is available. An emergency
+          standby rated engine should be sized for a maximum of an 70% typical load factor and 200
+          hours of operation per year. This includes a maximum of 1 hour in a 12 hour period at the
+          Emergency Standby Power rating. Emergency Standby rating should never be applied
+          except in true emergency power outages. Negotiated power outages contracted with a util-
+          ity company are not considered an emergency.
+
+       Derate (% of Rated Power)  40                                  Am bient Tem p (°C)
+                                  35                                                                        50
+                                  30
+                                  25                                                                       40
+                                  20                                                                       35
+                                  15                                                                       25
+                                  10
+                                          500      1000         1500                                            2000  2500
+                                   5
+                                   0
+
+                                       0
+
+                                                   Altitude (meters)
+
+Referen ce Stand ards:
+       BS-5514 and D IN -6271 standards are based on ISO-3046.
+
+Operation At Elevated Tem perature A nd Altitude:
+
+For sustained operation above these conditions, derate by an additional 4.6% per 300m (1000ft) and 12% per 10°C (18°F )
+
+NOTE:  De rates sho wn are b ase d on 1 5” H20 air in ta ke restriction a nd 2 ” H g exh aust back p ressure .
+                          KTA50-GS8 Advantage Data Sheet
+
+                                  Cummins Inc. Columbus, Indiana 47201
+
+ENGINE MODEL : KTA50-GS8  CONFIGURATION NUMBER : D283022DX02                 DATA SHEET : DS-6261
+                                                                                       DATE : 02 OCT 12
+
+                                                              PERFORMANCE CURVE : FR-6261
+
+INSTALLATION DIAGRAM                            CPL NUMBER
+• Fan to Flywheel (1P/2L) : 3170289             • Engine Critical Parts List (1P/2L) : 2354
+• Fan to Flywheel (2P/2L) : 3626419             • Engine Critical Parts List (2P/2L) : 2859
+
+GENERAL ENGINE DATA                                                                                                                                                      4-Cycle; 60° Vee; 16-Cylinder Diesel
+                                                                                                                                                                         Turbocharged & Low Temp. Aftercooled
+   Type................................................................................................................................................................  6.25 x 6.25 (159 x 159)
+   Aspiration........................................................................................................................................................    3067 (50.3)
+   Bore x Stroke ..............................................................................................................— in x in (mm x mm)                       14.9 : 1
+   Displacement ..............................................................................................................................— in3 (liter)
+   Compression Ratio........................................................................................................................................             11820         (5360)
+   Dry Weight
+                                                                                                                                                                         12485         (5662)
+        Fan to Flywheel Engine ......................................................................................................... — lb (kg)
+   Wet Weight                                                                                                                                                             271          (11.4)
+                                                                                                                                                                          515          (21.7)
+        Fan to Flywheel Engine ......................................................................................................... — lb (kg)                       47.5          (1206)
+   Moment of Inertia of Rotating Components                                                                                                                              11.0           (279)
+    • with FW 6009 Flywheel ........................................................................................... — lbm • ft2 (kg • m2)                            2000           (908)
+    • with FW 6017 Flywheel............................................................................................ — lbm • ft2 (kg • m2)
+   Center of Gravity from Rear Face of Flywheel Housing (FH 6024)......................................... — in (mm)                                                     4500          (6100)
+   Center of Gravity Above Crankshaft Centerline........................................................................ — in (mm)
+   Maximum Static Loading at Rear Main Bearing ......................................................................... — lb (kg)                                       2             (51)
+
+ENGINE MOUNTING                                                                                                                                                          25            (635)
+
+   Maximum Bending Moment at Rear Face of Block.......................................................... — lb • ft (N • m)                                              15            (381)
+
+EXHAUST SYSTEM
+
+   Maximum Back Pressure .............................................................................................. — in Hg (mm Hg)
+
+AIR INDUCTION SYSTEM
+
+   Maximum Intake Air Restriction
+    • with Dirty Filter Element ........................................................................................ — in H2O (mm H2O)
+    • with Clean Filter Element ...................................................................................... — in H2O (mm H2O)
+
+COOLING SYSTEM (Low Temperature Aftercooling - One Pump/Two Loop)                                                                                                                43.5         (165)
+                                                                                                                                                                                 10            (70)
+   Coolant Capacity — Engine Only.................................................................................... — US gal (liter)                                                         (35)
+   Maximum Coolant Friction Head External to Engine — 1500 rpm [High Flow] ..............— psi (kPa)                                                                               5
+                                                                                                                                                                                 60          (18.3)
+                                                                          — 1500 rpm [Low Flow]...............— psi (kPa)                                                180 - 200        (82 - 93)
+   Maximum Static Head of Coolant Above Engine Crank Centerline............................................ — ft (m)                                                     150 - 175        (66 - 79)
+   Standard Thermostat Modulating Range — High Flow (Jacket) ........................................... — °F (°C)                                                               14
+                                                                                                                                                                         220 / 212             (96)
+                                                        — Low Flow (Aftercooler)..................................... — °F (°C)                                                 130    (104 / 100)
+   Minimum Pressure Cap (For Cooling Systems with less than 2 m [6 ft.] Static Head) ........ — psi (kPa)                                                                160 / 150
+   Maximum Top Tank Temperature for Overload Power / Prime Power.................................... — °F (°C)                                                                                 (55)
+   Target Coolant Inlet Temperature to Aftercoolers @ 77 °F (25 °C) Ambient .......................... — °F (°C)                                                                          (71 / 66)
+   Maximum Coolant Temperature to Aftercoolers — Overload Power / Prime Power............... — °F (°C)
+
+LUBRICATION SYSTEM                                                                                                                                                            20              (138)
+                                                                                                                                                                         50 - 70       (345 - 483)
+   Oil Pressure @ Idle Speed..................................................................................................... — psi (kPa)
+                     @ Governed Speed.......................................................................................... — psi (kPa)                                  250              (121)
+                                                                                                                                                                         47 - 39       (178 - 148)
+   Maximum Oil Temperature ......................................................................................................... — °F (°C)
+   Oil Capacity with OP 6027 Oil Pan : High - Low............................................................... — US gal (liter)                                             54              (204)
+   Total System Capacity (Including Bypass Filter) .............................................................. — US gal (liter)
+
+FUEL SYSTEM
+
+Type Injection System ................................................................................................................................................   Direct Injection Cummins PT
+
+Maximum Restriction at PT Fuel Injection Pump — with Clean Fuel Filter.................. — in Hg (mm Hg)                                                                 4.0           (102)
+
+                          — with Dirty Fuel Filter.................... — in Hg (mm Hg)                                                                                   8.0           (203)
+
+Maximum Allowable Head on Injector Return Line
+
+(Consisting of Friction Head and Static Head)   — in Hg (mm Hg)                                                                                                          6.5           (165)
+
+Maximum Fuel Flow to Injection Pump ...................................................................... — US gph (liter / hr)                                         151           (570)
+                                                    KTA50-GS8 Advantage Data Sheet
+
+                                                            Cummins Inc. Columbus, Indiana 47201
+
+ELECTRICAL SYSTEM                                                                                                                                                         24
+                                                                                                                                                                          35
+   Cranking Motor (Heavy Duty, Positive Engagement)......................................................................................................... — volt    0.002
+   Battery Charging System, Negative Ground ............................................................................................................... — ampere
+   Maximum Allowable Resistance of Cranking Circuit......................................................................................................... — ohm     1280
+   Minimum Recommended Battery Capacity                                                                                                                                1800
+                                                                                                                                                                       1800
+        • Cold Soak @ 50°F (10°C) and Above ............................................................................................................... — 0°F CCA
+        • Cold Soak @ 32°F to 50°F (0°C to 10°C).......................................................................................................... — 0°F CCA
+        • Cold Soak @ 0°F to 32°F (-18°C to 0°C)........................................................................................................... — 0°F CCA
+
+COLD START CAPABILITY                                                                                                                                                  50        (10)
+
+   Minimum Ambient Temperature for Aided (with Coolant Heater) Cold Start within 10 seconds ............................... — °F (°C)                                  45                (7)
+   Minimum Ambient Temperature for Unaided Cold Start............................................................................................... — °F (°C)
+
+PERFORMANCE DATA
+
+All data is based on: • Engine operating with fuel system, water pump, lubricating oil pump, air cleaner and exhaust
+
+                  silencer; not included are battery charging alternator, fan, and optional driven components.
+
+• Engine operating with fuel corresponding to grade No. 2-D per ASTM D975.
+
+• ISO 3046, Part 1, Standard Reference Conditions of:
+
+                  Barometric Pressure : 100 kPa (29.53 in Hg)                                                       Air Temperature : 25 °C (77 °F)
+
+                  Altitude  : 110 m (361 ft)                                                                        Relative Humidity : 30%
+
+Steady State Stability Band at any Constant Load .............................................................................................................. — %    +/- 0.25
+Estimated Free Field Sound Pressure Level of a Typical Generator Set;
+                                                                                                                                                                           92.4
+      Excludes Exhaust Noise; at Rated Load and 7.5 m (24.6 ft); 1500 rpm................................................................ — dBA                            N.A.
+Exhaust Noise at 1 m Horizontally from Centerline of Exhaust Pipe Outlet Upwards at 45° ......................................... — dBA
+
+                                                                                                      OVERLOAD POWER                         PRIME POWER
+
+Governed Engine Speed..............................................................— rpm                                   1500                                             1500
+Engine Idle Speed ....................................................................... — rpm                         725 - 775                                        725 - 775
+Gross Engine Power Output...........................................— BHP (kWm)                                      1915 (1429)                                       1725 (1286)
+Brake Mean Effective Pressure...........................................— psi (kPa)                                    330 (2275)                                       299 (2062)
+Piston Speed.................................................................— ft / min (m / s)                      1562 (7.9)                                        1562 (7.9)
+Friction Horsepower ......................................................... — HP (kWm)                               155 (116)                                        155 (116)
+
+Engine Data with Dry Type Exhaust Manifold                                                                 Not       3500 (1655)         Not                            3350 (1581)
+                                                                                                      Available at     950 (510)    Available at                          930 (499)
+Intake Air Flow ................................................................ — cfm (liter / s)     1800 RPM                      1800 RPM
+Exhaust Gas Temperature......................................................— °F (°C)                               9210 (4350)                                        8555 (4038)
+Exhaust Gas Flow .......................................................... — cfm (liter / s)                           23.2 : 1                                             24.5 : 1
+Air to Fuel Ratio ..................................................................... — air : fuel
+Radiated Heat to Ambient .....................................— BTU / min (kWm)                                     12000 (210)                                        10700 (299)
+Heat Rejection to Exhaust .....................................— BTU / min (kWm)                                    54200 (954)                                        47500 (835)
+
+Additional Engine Aftercooler Data (2 Pump / 2 Loop)                                                                  440   (27.8)                                       440     (27.8)
+                                                                                                                       400  (25.2)                                        400    (25.2)
+Engine Jacket Coolant Flow at Stated Friction Head External to Engine:                                              15600    (275)                                     12600      (221)
+   • 4 psi Friction Head ........................................... — US gpm (liter / s)                           35000    (615)                                     32500      (571)
+   • Maximum Friction Head .................................. — US gpm (liter / s)
+                                                                                                                    100 (6.3)                                          100 (6.3)
+Heat Rejection to Coolant (Aftercooler).................— BTU / min (kWm)                                            95 (6.0)                                           95 (6.0)
+Heat Rejection to Coolant (Engine).......................— BTU / min (kWm)
+Aftercooler Coolant Flow at Stated Friction Head External to Engine:.                                                 352   (22.2)                                       352     (22.2)
+                                                                                                                       320  (20.2)                                        320    (20.2)
+   • 2 psi Friction Head ........................................... — US gpm (liter / s)                           30400    (535)                                     32500      (571)
+   • Maximum Friction Head .................................. — US gpm (liter / s)                                  22030    (390)                                     12250      (215)
+
+Additional Engine Aftercooler Data (1 Pump / 2 Loop)                                                                85 (5.4)                                           85 (5.4)
+                                                                                                                    80 (5.0)                                           80 (5.0)
+Engine Jacket Coolant Flow at Stated Friction Head External to Engine:
+   • 4 psi Friction Head ........................................... — US gpm (liter / s)
+   • Maximum Friction Head .................................. — US gpm (liter / s)
+
+Heat to be Rejected by Low Temperature Radiator*— BTU / min (kWm)
+Heat to be Rejected by Jacket Water Radiator*...... — BTU / min (kWm)
+Aftercooler Coolant Flow at Stated Friction Head External to Engine:.
+
+   • 2 psi Friction Head ........................................... — US gpm (liter / s)
+   • Maximum Friction Head .................................. — US gpm (liter / s)
+
+* See AEB 90.39 1 Pump / 2 Loop KTA50-G8/9 system.  N.A. - Data is Not Available                                                    ENGINE MODEL :                     KTA50-GS8
+                                                    N/A - Not Applicable to this Engine                                                DATA SHEET :
+    Cummins Inc.                                    TBD - To Be Determined                                                                        DATE :               DS-6261
+                                                                                                                                          CURVE NO. :                  02 OCT 12
+                                                         Columbus, Indiana 47202-3005
+                                                                                                                                                                       FR-6261
+
