@@ -36,8 +36,8 @@ jobs:
       - name: xpdf của Git for Windows (pdftotext -table, như máy bot)
         run: |
           export PATH="/c/Program Files/Git/mingw64/bin:$PATH"
-          pdftotext -v 2>&1 | head -2
-          pdftotext -v 2>&1 | grep -i -q "xpdf\|glyph" || { echo "không có xpdf"; exit 1; }
+          v=$(pdftotext -v 2>&1 || true); echo "$v" | head -2
+          echo "$v" | grep -i -q "xpdf" || { echo "không có xpdf"; exit 1; }
       - name: Tải + tách chữ
         run: |
           export PATH="/c/Program Files/Git/mingw64/bin:$PATH"
