@@ -1,8 +1,8 @@
 # pdf-dot-1 (PDF đợt 1: pauway-tianjin → voltgent → kaihua-genset)
-- 2026-12-12T18:05Z mốc 2. Chữ đã tách (Actions, nhánh thử `pdf-dot-1/tai`, xpdf 4.06 của Git for Windows): pauway 500/508
-  (8 × 404), kaihua 277/277; voltgent đang tải (2.407 tờ). Không lưu PDF / ảnh.
-- pauway: nhánh `pdf-dot-1/pauway` đầu 0fdca0f3 (chưa PR, đang đo top 30). 460 tờ nạp; soát 20 tờ bằng toạ độ chữ poppler:
-  0 sai; độ phủ 2 → 12 / 26 trường; spec-diff 0 đổi / 0 mất / 919 thêm, đảo vai 0; tab-to-may-so 0 lệch; verify 0 lỗi;
-  test suppliers 2.827 đạt / 0 lỗi; quality: ghi lại mốc (engPower thiếu speed 58,8 → 62,9 %).
-- kaihua: nhánh `pdf-dot-1/kaihua` (chưa commit), 167 tờ, soát 22 / 28 tờ mẫu xong.
-- Câu chờ Khoa: sẽ gom ở báo cáo (`基本功率` có là prime không; nạp tờ của model chưa có trên web; 3 trường không khoá đọc).
+- 2026-12-12T19:05Z mốc 3. Chữ đã tách hết (Actions, nhánh thử `pdf-dot-1/tai`): pauway 500/508 (8 × 404), voltgent 2.407/2.407,
+  kaihua 277/277. Không lưu PDF / ảnh.
+- pauway: PR nháp #1544, nhánh `pdf-dot-1/pauway` đầu c3f372c4ad (đã gộp main 58c24056). 460 tờ; soát 20 tờ 0 sai; phủ 2 → 12 / 26;
+  spec-diff 0 đổi / 0 mất / 919 thêm; tab 0 lệch; verify 0 lỗi; test 2.855 đạt / 0 lỗi; top 30: 0 dòng chưa giải thích.
+- voltgent: 519 tờ, soát 25 tờ 0 sai; vừa sửa đơn vị ở dòng sau (L/s, L), đang đo lại + top 30 gốc 58c24056. Chưa PR.
+- kaihua: 167 tờ, commit 98e38a12, đã gộp main (55069445); chờ đo. Chưa PR.
+- Câu chờ Khoa: gom ở `nghiem-thu/pdf-dot-1.md` khi xong.
