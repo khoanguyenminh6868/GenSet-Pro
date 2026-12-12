@@ -46,6 +46,13 @@ test("VC138-5-S3: công suất hai mức, động cơ, dòng điện cột Stand
   assert.equal(enc(e, "weight"), "1760 kg");
 });
 
+test("ô \"Diesel Engine\" bị cắt ở 11 ký tự: động cơ là dòng \"Engine model\" khi nó bắt đầu bằng cả ô; dòng đó cũng cắt thì không nạp", () => {
+  assert.equal(of("VM1500-5").model, "12V4000G14RF"); // "| Diesel Engine | 12V4000G14R"
+  assert.equal(of("VFP110-5").model, "NEF45TM2A.S500"); // "| Diesel Engine | NEF45TM2A.S"
+  assert.ok(!sheets.some((t) => t.title === "Datasheet: VFP28-5")); // "R24MANS01.23A0" ↔ web R24MANS01.23A01
+  assert.ok(!sheets.some((t) => t.title === "Datasheet: VB1100-5-S3")); // 8M33G6D3/5 ↔ 8M33G4D3/5: tờ tự mâu thuẫn
+});
+
 test("không còn bảng tờ cũ \"Datasheet: [EN]\"; tờ của model không có trên web (VS600-5) không nạp", () => {
   assert.ok(!S.specTables.some((t) => /^Datasheet: \[EN\]/.test(t.title)));
   assert.ok(!sheets.some((t) => t.title === "Datasheet: VS600-5"));

@@ -3367,7 +3367,10 @@
     // "| Diesel Engine | 1506A-": the cell the PDF cut at the dash; the engine model line is whole and starts with it.
     // "| Diesel Engine | BF4M2012C" over "| Engine model | BF4M2012C G1": the summary line writes the code's first word; the model
     // line (its own label) is the engine, when it starts with the summary's text.
-    if (em && (!de || keyOf(de.v) === keyOf(em.v) || (/-$/.test(de.v) && em.v.startsWith(de.v)) || em.v.startsWith(de.v + " "))) { o.engine = em.v; o.line = L[em.i]; keep(em.i); if (de) keep(de.i); }
+    // "| Diesel Engine | R24MANS01.2" over "| Engine model | R24MANS01.23A0", "12V4000G14R" over "12V4000G14RF": the summary
+    // cell cut at its width (11 characters) — the model line is the engine when it starts with the whole summary text (it may be
+    // cut too: "CURSOR13TE2A." — then it is not the web's engine and the sheet is not taken).
+    if (em && (!de || keyOf(de.v) === keyOf(em.v) || (/-$/.test(de.v) && em.v.startsWith(de.v)) || em.v.startsWith(de.v + " ") || (de.v.length >= 10 && em.v.startsWith(de.v)))) { o.engine = em.v; o.line = L[em.i]; keep(em.i); if (de) keep(de.i); }
     else if (em) o.notes.push(["hai dòng động cơ khác nhau", "engine", `${em.v} / ${de.v}`]);
     if (eb) { o.brand = eb.v; keep(eb.i); }
     // Current at the standard voltage: the row "| 400/230V | 199.2 A | 180.4" (Standby first, as the header writes).

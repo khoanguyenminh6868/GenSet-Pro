@@ -60,7 +60,7 @@ function webSets(id, skip) {
     if (!o.genset) continue;
     const k = C.gensetKeyOf(o.genset);
     if (!sets.has(k)) sets.set(k, []);
-    sets.get(k).push({ kind: o.kind, model: o.model, freq: o.freq ?? null, n: o.n });
+    sets.get(k).push({ kind: o.kind, model: o.model, freq: o.freq ?? null, n: o.n, line: o.line });
   }
   return sets;
 }
@@ -70,7 +70,18 @@ function webFit(sets, o) {
   const eng = w.filter((x) => x.kind === "engine");
   // The web cell may write the engine with a second name ("WP10D320E200 6M16G350/5": Weichai's and Baudouin's code of one engine):
   // the sheet's code as one whole word of it is the same engine; a part of a word is not ("6M33G6D3/5" ≠ "6M33G715/5").
-  const same = (x) => C.keyOf(x.model) === C.keyOf(o.engine) || String(x.model).split(/\s+/).some((w) => C.keyOf(w) === C.keyOf(o.engine));
+  // The web ROW of the set that also names ANOTHER engine code (a second name in the cell "WP10D320E200 6M16G350/5", or a row
+  // read as two engines "4M10G83/6 WP4.1D95E201") is not taken yet (12/12/2026, hỏi Khoa): the standard keys that set by all
+  // the row's engines and the sheet's by one, and splits it in two docs (kaihua: 14 sets). Other rows of the same set name
+  // with other engines (kaihua's "HC-150GF" 1106A-70TG1 / TAD732GE / …) are other sets. A word that is no code ("2806A-E18TAG2
+  // L", pauway) is not another engine.
+  const words = (x) => String(x.model).split(/[\s+]+/).filter(Boolean);
+  const same = (x) => C.keyOf(x.model) === C.keyOf(o.engine) || words(x).some((w) => C.keyOf(w) === C.keyOf(o.engine));
+  const hit = eng.filter(same);
+  // (a code of several words, "TCD12.1 G1", is the whole cell: no other name)
+  const other = hit.some((x) => C.keyOf(x.model) !== C.keyOf(o.engine) && words(x).some((w) => C.keyOf(w) !== C.keyOf(o.engine) && /\d/.test(w) && w.length >= 5)) ||
+    eng.some((x) => !same(x) && hit.some((y) => y.n === x.n && y.line === x.line));
+  if (hit.length && other) return `web ghi thêm động cơ khác cùng dòng (${[...new Set(eng.map((x) => x.model))].join(", ")}): chưa nạp`;
   if (eng.length && !eng.some(same)) return `động cơ khác web (${[...new Set(eng.map((x) => x.model))].join(", ")})`;
   const fq = [...new Set(eng.filter((x) => same(x) && x.freq != null).map((x) => x.freq))];
   if (fq.length && o.freq != null && !fq.includes(o.freq)) return `tần số khác web (${fq.join(", ")} Hz)`;
