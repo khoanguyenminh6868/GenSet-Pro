@@ -11,10 +11,13 @@ on:
         description: 'Supplier ids (space separated); empty = all'
         required: false
         default: ''
+      # No page limit by default (Khoa 12/12/2026): a supplier is read until no link is left, within its time limit
+      # (CRAWL_SUPPLIER_MIN, 90 minutes) and the guards of crawl-specs.mjs (PAGE_GUARD 5,000 pages a site). A number here
+      # is a trial limit for both passes; the result line says how many links were left.
       max:
-        description: 'Pages read per supplier'
+        description: 'Pages read per supplier (empty = no limit)'
         required: false
-        default: '150'
+        default: ''
       render:
         description: 'Also run a pass in headless Chromium (slower, for sites built with JavaScript)'
         type: boolean
@@ -40,7 +43,7 @@ jobs:
     timeout-minutes: 340
     env:
       IDS: ${{ github.event.inputs.ids || '' }}
-      MAX: ${{ github.event.inputs.max || '150' }}
+      MAX: ${{ github.event.inputs.max || '' }}
       RENDER: ${{ github.event_name == 'push' || github.event.inputs.render == 'true' }}
     steps:
       - uses: actions/checkout@v4
@@ -60,7 +63,8 @@ jobs:
           git config user.email "genbid-crawl@users.noreply.github.com"
           cat > "$RUNNER_TEMP/commit.sh" <<'EOF'
           set -e
-          node suppliers/merge-specs.mjs
+          # Only the suppliers of this run (all when IDS is empty): a run for one supplier leaves the other records as they are.
+          node suppliers/merge-specs.mjs $IDS
           ok=1
           node suppliers/verify.mjs > "$RUNNER_TEMP/verify.txt" || ok=0
           tail -3 "$RUNNER_TEMP/verify.txt"
@@ -73,19 +77,46 @@ jobs:
           for i in 1 2 3; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep 5; done
           exit 1
           EOF
-      # Each pass: at most 20 minutes a supplier (crawl-specs.mjs) and 150 minutes in all (`timeout`), then the suppliers
-      # done so far are merged and committed all the same, so a site that hangs costs only its own tables.
+      # Each pass: at most CRAWL_SUPPLIER_MIN (90) minutes a supplier (crawl-specs.mjs) and 150 minutes in all (`timeout`),
+      # then the suppliers done so far are merged and committed all the same, so a site that hangs costs only its own tables.
+      # No page limit (Khoa 12/12/2026) unless `max` is given; the Chromium pass has the same limit as the plain one.
       - name: Pass 1, plain requests
         if: github.event_name == 'push' || github.event.inputs.plain != 'false'
         run: |
-          timeout -k 60 150m node suppliers/crawl-specs.mjs $IDS --max "$MAX" | tee "$RUNNER_TEMP/pass1.txt" || echo "Pass 1 dừng sau 150 phút: ghi các hãng đã xong." | tee -a "$RUNNER_TEMP/pass1.txt"
-          bash "$RUNNER_TEMP/commit.sh" "Nhà cung cấp: cào lại bảng thông số (đọc thường, tối đa $MAX trang mỗi hãng)"
+          timeout -k 60 150m node suppliers/crawl-specs.mjs $IDS ${MAX:+--max "$MAX"} | tee "$RUNNER_TEMP/pass1.txt" || echo "Pass 1 dừng sau 150 phút: ghi các hãng đã xong." | tee -a "$RUNNER_TEMP/pass1.txt"
+          bash "$RUNNER_TEMP/commit.sh" "Nhà cung cấp: cào lại bảng thông số (đọc thường${MAX:+, tối đa $MAX trang mỗi hãng}${IDS:+: $IDS})"
       - name: Pass 2, headless Chromium
         if: env.RENDER == 'true'
         run: |
-          timeout -k 60 150m node suppliers/crawl-specs.mjs $IDS --max 60 --render | tee "$RUNNER_TEMP/pass2.txt" || echo "Pass 2 dừng sau 150 phút: ghi các hãng đã xong." | tee -a "$RUNNER_TEMP/pass2.txt"
-          bash "$RUNNER_TEMP/commit.sh" "Nhà cung cấp: cào lại bảng thông số (Chromium, tối đa 60 trang mỗi hãng)"
+          timeout -k 60 150m node suppliers/crawl-specs.mjs $IDS ${MAX:+--max "$MAX"} --render | tee "$RUNNER_TEMP/pass2.txt" || echo "Pass 2 dừng sau 150 phút: ghi các hãng đã xong." | tee -a "$RUNNER_TEMP/pass2.txt"
+          bash "$RUNNER_TEMP/commit.sh" "Nhà cung cấp: cào lại bảng thông số (Chromium${MAX:+, tối đa $MAX trang mỗi hãng}${IDS:+: $IDS})"
       - name: Summary
         if: always()
         run: |
           for f in pass1 pass2 verify; do [ -f "$RUNNER_TEMP/$f.txt" ] && { echo "== $f"; cat "$RUNNER_TEMP/$f.txt"; } >> "$GITHUB_STEP_SUMMARY"; done; true
+      # A supplier named in `ids` that read no page in any pass makes the run red, with its result line (the reason:
+      # "lỗi: 103 × hết giờ kết nối (…)", "DỪNG …"). Its old tables stay (crawl-specs.mjs keeps them; committed above).
+      # Run 48946209507 read 0 keypower pages in 18 minutes and was green. One pass with 0 pages is only a warning.
+      - name: Check every supplier named read pages
+        if: always() && env.IDS != ''
+        run: |
+          bad=0
+          for id in $IDS; do
+            total=0; lines=""
+            for f in pass1 pass2; do
+              [ -f "$RUNNER_TEMP/$f.txt" ] || continue
+              line=$(grep -E "^${id}: " "$RUNNER_TEMP/$f.txt" | tail -1)
+              [ -n "$line" ] || line="${id}: không có dòng kết quả ở ${f} (lượt dừng giữa chừng?)"
+              lines="${lines}${f}: ${line}"$'\n'
+              n=$(printf '%s\n' "$line" | sed -nE "s/^${id}: ([0-9]+) trang đọc.*/\1/p")
+              if [ -z "$n" ] || [ "$n" = 0 ]; then echo "::warning title=${id} (${f})::${line}"; else total=$((total + n)); fi
+            done
+            # No pass file at all (both passes skipped, or the crawl step broke before writing one): said, not silent.
+            [ -n "$lines" ] || lines="${id}: không có tệp kết quả của lượt nào (pass1.txt / pass2.txt)"$'\n'
+            if [ "$total" = 0 ]; then
+              bad=1
+              echo "::error title=${id}: 0 trang đọc::$(printf '%s' "$lines" | tr '\n' ' ')"
+              { echo "**${id}: 0 trang đọc ở mọi lượt** (dữ liệu cũ giữ nguyên)"; printf '%s' "$lines" | sed 's/^/    /'; } >> "$GITHUB_STEP_SUMMARY"
+            fi
+          done
+          exit $bad

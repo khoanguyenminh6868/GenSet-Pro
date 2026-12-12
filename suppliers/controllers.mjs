@@ -9,7 +9,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { get, htmlToText, linksOf, closeBrowser, websitesOf } from "./crawl-specs.mjs";
+import { get, htmlToText, linksOf, closeBrowser, websitesOf, isPageNo } from "./crawl-specs.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 await import(pathToFileURL(path.join(ROOT, "..", "web", "catalog.js")).href);
@@ -70,7 +70,7 @@ async function crawlSite(rec, site) {
   const host = hostOf(site);
   if (!host) return [];
   const own = (rec.sources || []).filter((s) => hostOf(s.url) === host);
-  const queue = [...new Set([site, ...own.filter((s) => s.n >= 101 && s.n < 1000).map((s) => s.url)])], seen = new Set(), pages = [];
+  const queue = [...new Set([site, ...own.filter((s) => isPageNo(s.n)).map((s) => s.url)])], seen = new Set(), pages = [];
   const bare = (u) => u.replace(/\/$/, ""), saved = new Set(own.filter(isCrawled).map((s) => bare(s.url)));
   let fetched = 0;
   while (queue.length && fetched < MAX && pages.filter((p) => !saved.has(bare(p.url))).length < 6) {

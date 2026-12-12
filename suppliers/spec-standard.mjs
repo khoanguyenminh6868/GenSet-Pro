@@ -869,7 +869,8 @@ export function standardOf(suppliers, opts = {}) {
   const docs = [];
   // modelFacts (luật tờ hãng của one-source; người bỏ phiếu dung tích K2) và bảng dòng: tính một lần, khi cần.
   let factsMemo = null, rowsMemo = null;
-  const factsOf = () => (factsMemo ||= opts.facts || modelFacts(built, list)), rowsMap = () => (rowsMemo ||= rowsMapOf(list));
+  // `stdKeys`: kể cả khoá chỉ của bản chuẩn (them-truong-chuan, 12/12/2026), mà fact của Gợi ý cấu hình bỏ.
+  const factsOf = () => (factsMemo ||= opts.facts || modelFacts(built, list, { stdKeys: true })), rowsMap = () => (rowsMemo ||= rowsMapOf(list));
   const oneRecords = opts.oneSource ?? readOneSource();
   const partList = { engine: built.engines, alternator: built.alternators, controller: built.controllers };
   const keysOf = Object.fromEntries(Object.entries(partList).map(([p, l]) => [p, new Set(l.map((e) => e.key))]));

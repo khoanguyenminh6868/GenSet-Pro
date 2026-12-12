@@ -128,7 +128,8 @@
    "valuePct": 97.1,
    "missingPct": {
     "unit": 24.2,
-    "value": 2.9
+    "value": 2.9,
+    "enclosure": 88.6
    }
   },
   "engPower": {
