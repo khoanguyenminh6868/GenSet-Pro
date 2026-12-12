@@ -64,6 +64,9 @@
   công suất kèm hàng tiêu đề cột PRP / ESP phía trên (`HEAD_ROWS` của `keepRows`) được giữ cho mọi tờ nhận. Tờ đã đọc mà thiếu ảnh:
   workflow `sheets-power-crops.yml` (`ocr-power-crops.mjs`, chạy tay hoặc push `ocr/<ncc>-powercrops`) tải lại PDF trên runner,
   băm phải trùng `pdfSha256`, cắt bằng `cropRows` theo `sheet.boxes` đã lưu (không OCR lại), ảnh lên `tmp/<ncc>-crops-power-<run>`.
+  Phép đếm tỉ lệ đọc (`cellStats`) coi ô tỉ số nén tờ tự in lỗi ("17:01", `judge` bỏ) là KHÔNG có số, như TBD: lượt 6 giai đoạn 2
+  dừng oan khi 10 / 16 ô trống là tờ in lỗi; đổi `cellStats` thì sinh lại `groups` của mốc (7 / 48 tờ mốc in lỗi). Nhãn tờ có mà
+  khung chưa đọc (hàng thật của mẫu tờ mới) vào `gate.knownLabels` bằng tay kèm ghi chú `gateNote`, không sinh số.
 - Tìm Thông Số một NCC: `config-bot.mjs spec --id X` (skill `tim-thong-so-ncc`). NCC không có `website` thì `specPrep` dừng ngay, không chạy agent (`specSkip`, Khoa 13/11); yêu cầu nhận lỗi "chưa có website".
 - NCC còn cần tìm thông số: `spec-todo.mjs` (chưa có dòng bảng, trừ `spec-none.json`). Đã thử tìm website + cào + Tìm Thông Số mà không ra bảng → `spec-todo.mjs --mark <id> --why "…"` để lần sau không tìm lại (gaps.mjs cũng không gửi specreq cho chúng); có nguồn mới thì `--unmark`.
 
