@@ -1,0 +1,227 @@
+### Phần A: so TOÀN BỘ 792 chủ đầu tư × 13 số (PR ↔ tính độc lập từ bidhist thô)
+so	so_o	lech
+n	792	0
+open	792	1
+sum	792	0
+nPriced	792	0
+last	792	0
+lotsB	792	0
+avgNb	792	0
+nRatio	792	0
+medRatio	792	0
+people	792	0
+ownJoined	792	0
+ownWon	792	0
+outs	792	0
+
+### Phần B: ô lệch
+chu_dau_tu	so	PR	doc_lap	giai_thich
+TẬP ĐOÀN CÔNG NGHIỆP - VIỄN THÔNG QUÂN ĐỘI	open	0	1	PR ĐÚNG: gói IB2600513216 đóng 02/10/2026 (đã qua); phép tính riêng của người soát chưa đọc hạn đóng từ bidhist cho gói chỉ có trong docs. Gói này người dùng đã XOÁ (deleted) nhưng PR vẫn đếm (xem lỗi không chặn 2)
+
+### Phần C: phần có đ/kVA < 2,5 triệu hoặc > 30 triệu (cột: xa, chủ đầu tư, gói, phần, đ/kVA PR, kVA, số máy, giá trúng, tên phần). 8 chủ đầu tư có khoảng thấp-cao > 30 lần hoặc trung vị ngoài 1,5–30 triệu: Viễn thông Tiền Giang, Viễn thông Long An, VNPT Cần Thơ, Viễn thông Tây Ninh, Tập đoàn CN-Viễn thông Quân đội (cao nhất 6,4 tỷ/kVA), Bộ Tư lệnh 86 (trung vị 376,9 triệu/kVA), Cục Xăng dầu/TCHC/BQP (56,3 triệu), Cục Cảnh sát quản lý tạm giữ (238,1 triệu)
+xa	CÔNG TY TNHH MỘT THÀNH VIÊN HẠ TẦNG VIỄN THÔNG VTVCAB	IB2200006257	0	38314737	5	5	727980000	Cung cấp UPS 10KVA và máy phát điện 5KVA, 3KVA
+xa	VIỄN THÔNG TIỀN GIANG	IB2200015404	0	66096000	15	1	991440000	Cung cấp và lắp đặt máy phát điện 15KVA
+xa	VIỄN THÔNG TIỀN GIANG	IB2200008717	0	311904000	12	1	3742848000	Cung cấp và lắp đặt máy phát điện 12KVA
+xa	VIỄN THÔNG LONG AN TẬP ĐOÀN BƯU CHÍNH VIỄN THÔNG VIỆT NAM (CHI NHÁNH CÔNG TY TNHH)	IB2200011237	0	2596320000	0.5	1	1298160000	Mua sắm máy nổ phát điện chạy xăng, công suất 7±0,5KVA
+xa	CÔNG TY TNHH KỸ THUẬT QUẢN LÝ BAY	IB2300177056	0	724138	58	5	210000000	Gói thầu số 02: "Mua sắm máy phát điện"
+xa	VIỄN THÔNG HẬU GIANG	IB2200012797	0	184606364	11	1	2030670000	Cung cấp và lắp đặt máy phát điện
+xa	Nhà máy A40	IB2300356962	0	33542017	45	5	3924416000	Gói thầu số 04: Mua sắm máy phát điện, nguồn biến điện tĩnh và phương tiện đo đồ
+xa	Nhà máy A40	IB2200012854	0	94033684	47.5	1	4466600000	Gói thầu số 05: Cung cấp máy phát điện, nguồn biến điện tĩnh và phương tiện đo đ
+xa	Viện kiểm sát nhân dân Thành phố Hồ Chí Minh	IB2200015701	0	203747544	80	1	16299803518	Xây lắp (xây dựng, thiết bị điều hòa, PCCC, thiết bị mạng, điện thoại, camera, m
+xa	VNPT CẦN THƠ	IB2200016199	0	281176471	8.5	1	2390000000	Cung cấp lắp đặt máy phát điện 8,5KVA
+xa	VIỄN THÔNG BÌNH PHƯỚC	IB2200016981	0	137160000	8	1	1097280000	Cung cấp, lắp đặt máy phát điện 8KVA và 40 KVA
+xa	Liên doanh Việt-Nga Vietsovpetro	IB2400073761	0	1034880	250	1	258720000	Thiết bị máy phát điện phục vụ kiểm tra, chạy thử - Dự án: EpCI Đại Hùng Phase 3
+xa	Ban Quản lý dự án đầu tư xây dựng các công trình dân dụng và công nghiệp tỉnh Long An	IB2300096122	0	143938816	850	1	122347994000	Xây dựng phần nhà khối điều trị nội trú 300 giường và các hạng mục phụ trợ, than
+xa	Viễn thông Bình Định	IB2200020589	0	165564000	12.5	1	2069550000	Mua sắm máy phát điện 12.5 KVA
+xa	Ban quản lý dự án đầu tư xây dựng huyện Dương Minh Châu	IB2200022891	0	123022550	100	1	12302255000	Xây lắp (gồm: Xây dựng + PCCC + thiết bị PCCC + Máy phát điện 100KVA)
+xa	Ban quản lý dự án đầu tư xây dựng Kho Bộ/Kho K2/CKT/QK4	IB2300147640	0	32274675	200	1	6454935000	Gói thầu TB-02: Cung cấp, lắp đặt doanh cụ, thiết bị: Nhà Chỉ huy, Nhà làm việc 
+xa	Ban quản lý dự án đầu tư xây dựng Kho Bộ/Kho K2/CKT/QK4	IB2200023806	0	141965820	200	1	28393164000	Gói thầu XD-05: Khu hành chính, gồm: Nhà đặt máy phát điện; Nhà trạm biến áp; Nh
+xa	CÔNG TY ĐIỆN LỰC TUYÊN QUANG - CHI NHÁNH TỔNG CÔNG TY ĐIỆN LỰC MIỀN BẮC	IB2400429380	0	2347500	440	1	1032900000	Gói thầu 01/MS-Mua sắm máy phát điện
+xa	CHI NHÁNH TỔNG CÔNG TY ĐƯỜNG SẮT VIỆT NAM - XÍ NGHIỆP ĐẦU MÁY HÀ NỘI	IB2200028736	0	1387507	1400	1	1942509600	Mua sắm máy phát điện chính đầu máy D19E-941 của Chi nhánh Xí nghiệp đầu máy Hà 
+xa	Công an tỉnh Đắk Lắk	IB2200029720	0	904646140	50	1	45232307000	Gói thầu XL01: Cải tạo các nhà làm việc, nhà ở doanh trại; Xây dựng mới nhà máy 
+xa	Viễn thông Tây Ninh	IB2400291063	0	1225636	132	50	8089200000	Cung cấp và lắp đặt máy phát điện
+xa	Viễn thông Tây Ninh	IB2200029929	0	228400941	21.25	1	4853520000	Cung cấp và lắp đặt máy nổ phát điện
+xa	Văn phòng Đài Truyền hình Việt Nam	IB2400032948	0	2417460	200	1	483492000	Lắp đặt hệ thống cấp nguồn dự phòng máy phát điện cho hệ thống chiếu sáng các tr
+xa	CÔNG TY TNHH MỘT THÀNH VIÊN CƠ ĐIỆN VÀ VẬT LIỆU NỔ 31	IB2200035894	0	108332796	250	1	27083198898	Gói thầu số 18: Thi công xây dựng, lắp đặt hệ thống điện mạng ngoài; nhà trạm bi
+xa	Công an tỉnh Bình Định	IB2200037783	0	395867227	110	1	43545395000	Thi công xây lắp và cung cấp thiết bị toàn bộ các hạng mục công trình Khu giam g
+xa	TẬP ĐOÀN CÔNG NGHIỆP - VIỄN THÔNG QUÂN ĐỘI	IB2500312373	0	3132000000	20	1	62640000000	Phần 1: Máy phát điện dầu 20kVA giao tại kho Khu vực 1
+xa	TẬP ĐOÀN CÔNG NGHIỆP - VIỄN THÔNG QUÂN ĐỘI	IB2500312373	1	1252800000	20	1	25056000000	Phần 2: Máy phát điện dầu 20kVA giao tại kho Khu vực 2
+xa	TẬP ĐOÀN CÔNG NGHIỆP - VIỄN THÔNG QUÂN ĐỘI	IB2500312373	2	1887840000	20	1	37756800000	Phần 3: Máy phát điện dầu 20kVA giao tại kho Khu vực 3
+xa	TẬP ĐOÀN CÔNG NGHIỆP - VIỄN THÔNG QUÂN ĐỘI	IB2500280916	0	6399000000	12	1	76788000000	Phần 1: Máy phát điện dầu 12kVA giao tại kho Khu vực 1
+xa	TẬP ĐOÀN CÔNG NGHIỆP - VIỄN THÔNG QUÂN ĐỘI	IB2500280916	1	1876500000	12	1	22518000000	Phần 2: Máy phát điện dầu 12kVA giao tại kho Khu vực 2
+xa	TẬP ĐOÀN CÔNG NGHIỆP - VIỄN THÔNG QUÂN ĐỘI	IB2500280916	2	2943000000	12	1	35316000000	Phần 3: Máy phát điện dầu 12kVA giao tại kho Khu vực 3
+xa	TẬP ĐOÀN CÔNG NGHIỆP - VIỄN THÔNG QUÂN ĐỘI	IB2500279384	0	4278938400	20	1	85578768000	Phần 1: Máy phát điện dầu 20kVA giao tại kho Khu vực 1
+xa	TẬP ĐOÀN CÔNG NGHIỆP - VIỄN THÔNG QUÂN ĐỘI	IB2500279384	1	1032847200	20	1	20656944000	Phần 2: Máy phát điện dầu 20kVA giao tại kho Khu vực 2
+xa	TẬP ĐOÀN CÔNG NGHIỆP - VIỄN THÔNG QUÂN ĐỘI	IB2500279384	2	2561997600	20	1	51239952000	Phần 3: Máy phát điện dầu 20kVA giao tại kho Khu vực 3
+xa	CÔNG TY ĐIỆN LỰC BÌNH THUẬN	IB2400104884	0	522867	1250	1	653583600	Mua sắm VTTB cho máy phát điện Diesel - Điện lực Phú Quý năm 2024
+xa	Cục Kỹ thuật Hải quân	IB2200043616	0	61295455	220	1	13485000000	Gói 04-TB: Cung cấp thiết bị gia công cơ khí, máy phát điện cho Trạm 2
+xa	Binh đoàn 12 - Tổng công ty Xây dựng Trường Sơn	IB2200049404	0	1162500	400	1	465000000	Gói thầu số 22: Đầu tư 01 máy phát điện, công suất ≥ 400KVA, đã qua sử dụng
+xa	Đài truyền hình Thành phố Hồ Chí Minh	IB2500068327	0	382090	1675	1	640000000	KC01-24: Thay két nước máy phát điện số 3
+xa	Bộ Tư lệnh 86 /Bộ Quốc phòng	IB2300261152	0	833662520	75	1	62524689000	Gói thầu XL-01: Xây dựng Nhà ở công vụ; Nhà để máy phát điện; Nhà trạm bơm; Nhà 
+xa	Bộ Tư lệnh 86 /Bộ Quốc phòng	IB2300099865	0	376937325	80	1	30154986000	Gói thầu XD-01: Xây dựng Nhà ở công vụ; Nhà để máy phát điện, máy bơm; Nhà để xe
+xa	Công an tỉnh Lâm Đồng	IB2200068759	0	2038564	275	2	1121210208	Mua sắm trang bị máy phát điện phục vụ công tác cho Trại tạm giam Công an tỉnh v
+xa	Ban quản lý dự án đầu tư xây dựng Trung ương Đoàn TNCS Hồ Chí Minh	IB2200070865	0	42500273	220	1	9350060000	Thi công xây dựng và lắp đặt thiết bị trạm biến áp, đường dây tải điện, hệ thống
+xa	Trung tâm Nhiệt đới Việt - Nga	IB2300331197	0	54757420	1250	1	68446774527	Gói thầu XL-01: Xây dựng toàn bộ công trình chính, công trình phụ trợ; cung cấp 
+xa	Trường Trung cấp Kỹ thuật Tăng thiết giáp	IB2200073825	0	58854761	88	1	5179219000	Gói thầu XL-02: Xây dựng hạ tầng kỹ thuật; máy phát điện dự phòng
+xa	Bệnh viện Phục hồi chức năng Hương Sen	IB2200079244	0	2399564	275	1	659880000	Mua Tổ máy phát điện phục vụ công tác khám chữa bệnh của Bệnh viện Phục hồi chức
+xa	TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG	IB2300274793	0	2194674	550	5	4169880000	22TBSX-G45: Cung cấp máy phát điện
+xa	Cục Bưu điện trung ương	IB2200092179	0	2475000	200	1	495000000	Mua sắm máy phát điện cho Trung tâm điều hành Bưu điện Hệ I tại TP. Đà Nẵng
+xa	CÔNG TY THỦY ĐIỆN AN KHÊ - KA NAK - CHI NHÁNH TỔNG CÔNG TY PHÁT ĐIỆN 2 - CÔNG TY CỔ PHẦN	IB2200094981	0	336000	550	1	184800000	Gói thầu số 42: Cung cấp bộ điều khiển cho máy phát diesel TAD1641GE 550kVA - Nh
+xa	Ban quản lý dự án đầu tư xây dựng huyện Trà Ôn	IB2200100465	0	68433735	83	1	5680000000	Gói số 2: Thiết bị điện, điện tử, máy phát điện dự phòng và phục vụ công tác vận
+xa	TRUNG TÂM QUẢN LÝ, ĐIỀU HÀNH MẠNG (NOC) - CHI NHÁNH TỔNG CÔNG TY VIỄN THÔNG MOBIFONE	IB2200105676	0	242605	2000	2	970420000	Cung cấp, lắp đặt hệ thống điều khiển máy phát điện Mitsubishi site Yên Hòa
+xa	Ban Quản lý dự án đầu tư xây dựng hạ tầng và phát triển đô thị Đà Nẵng	IB2400617546	0	60717603	700	1	42502322400	Cung cấp, lắp đặt thiết bị thang máy, máy phát điện, hệ thống công nghệ thông ti
+xa	Ban Quản lý dự án đầu tư xây dựng hạ tầng và phát triển đô thị Đà Nẵng	IB2400453053	0	31025455	550	1	17064000000	Cung cấp, lắp đặt thang máy và máy phát điện
+xa	Sở  Y tế tỉnh Nghệ An	IB2300010931	0	153411150	40	1	6136446000	Gói thầu số 04: Xây dựng và lắp đặt đường dây trung thế, trạm biến áp, máy phát 
+xa	Ban quản lý dự án Xây dựng, cải tạo doanh trại Tòa án quân sự Quân khu 7	IB2300022380	0	36892943	66	1	2434934240	Gói thầu TB - 01: Mua sắm, lắp đặt trang thiết bị nội thất, phông rèm và doanh c
+xa	Ban Quản lý dự án đầu tư xây dựng thành phố Bảo Lộc	IB2300022940	0	1586608	687	1	1090000000	Gói thầu số 18: Cung cấp máy phát điện dự phòng
+xa	KHU NGHỈ DƯỠNG LĂNG CÔ	IB2300025731	0	309756	410	1	127000000	Cung cấp và lắp đặt Bộ ECU VOLVO PENTA TAD1241GE cho tổ máy phát điện Khu nghỉ d
+xa	Cục hậu cần - Tổng cục Chính trị	IB2300027083	0	358181818	55	1	19700000000	XL-02: Thi công xây dựng công trình, chống mối toàn nhà và cung cấp, lắp đặt thi
+xa	Bộ tư lệnh Tăng thiết giáp	IB2300032459	0	33104864	250	1	8276216000	Gói thầu XL-12: Xây dựng hệ thống cấp điện mạng ngoài, lắp đặt hệ thống điều hòa
+xa	Ban Quản lý dự án/Quân khu 5	IB2300054246	0	2050000	400	1	820000000	Gói thầu TB-02: Máy phát điện 400kVA
+xa	Cục Chứng thực số và Bảo mật thông tin/ Ban Cơ yếu Chính phủ	IB2300057123	0	46034091	176	1	8102000000	Gói thầu số 12: Mua sắm hệ thống điều hoà, thang máy và máy phát điện dự phòng
+xa	CÔNG TY CỔ PHẦN THỦY ĐIỆN THÁC BÀ	IB2300059621	0	710000	50000	1	35500000000	Lắp đặt thiết bị tổ máy phát điện
+xa	CÔNG TY QUẢN LÝ BAY MIỀN BẮC - CHI NHÁNH TỔNG CÔNG TY QUẢN LÝ BAY VIỆT NAM - CÔNG TY TNHH	IB2300064290	0	33279445	160	2	10649422444	Gói thầu số 7: Cung cấp và lắp đặt hệ thống cơ điện (máy phát điện, tủ điện hạ t
+xa	Cục Xăng dầu/TCHC/BQP	IB2400232266	0	48680000	18.75	4	3651000000	Gói thầu số 22: Mua sắm ống thép đen đúc các loại, Máy phát điện 3 pha
+xa	Cục Xăng dầu/TCHC/BQP	IB2400152304	0	72673606	21.3	5	7739739000	Gói thầu số 13: Mua sắm ống thép đen đúc các loại, Máy phát điện 3 pha
+xa	Cục Xăng dầu/TCHC/BQP	IB2300076217	0	63893333	18.75	5	5990000000	Gói thầu số 12: Mua sắm ống thép đen đúc các loại; máy phát điện 3 pha loại 15kW
+xa	TRUNG TÂM MẠNG LƯỚI MOBIFONE MIỀN BẮC - CHI NHÁNH TỔNG CÔNG TY VIỄN THÔNG MOBIFONE	IB2300089150	0	235126055	49.5	1	11638739728	Trang bị và lắp đặt máy phát điện
+xa	Cục Bảo vệ an ninh Quân đội/Tổng cục Chính trị	IB2300089882	0	37543521	55	1	2064893636	TB-02: Cung cấp, lắp đặt trạm biến áp, máy phát điện, hệ thống cấp điện mạng ngo
+xa	Đoàn Nghi lễ Quân đội/Bộ Tổng Tham mưu	IB2300111838	0	301864060	150	1	45279609000	XD-02: Nhà làm việc cơ quan; Cung cấp, lắp đặt tủ ATS và Máy phát điện dự phòng 
+xa	CÔNG TY CỔ PHẦN CẤP NƯỚC NINH THUẬN	IB2300116009	0	2345094	600	1	1407056400	Gói thầu 01: Mua máy phát điện 600kva tại Trạm 1 Nhà máy nước Tháp Chàm
+xa	Công an tỉnh Cao Bằng	IB2300117998	0	34895343	55	1	1919243889	Gói thầu số 02: Xây lắp trạm biến áp 150KVA; Hệ thống cấp điện, chiếu sáng ngoài
+xa	SƯ ĐOÀN 372 QUÂN CHỦNG PHÒNG KHÔNG KHÔNG QUÂN	IB2300164047	0	40825000	40	1	1633000000	Gói thầu XL-02: Thi công xây dựng hệ thống điện mạng ngoài; cung cấp, lắp đặt má
+xa	Viễn thông Thanh Hóa	IB2600309163	0	819504000	12.5	1	10243800000	Phần 1: Cung cấp và lắp đặt máy phát điện
+xa	Viễn thông Thanh Hóa	IB2600309163	1	122834880	12.5	1	1535436000	Phần 2: Cung cấp và lắp đặt ATS
+xa	Ban quản lý dự án Kho xăng dầu Vùng 4/Quân chủng Hải quân	IB2300144900	0	60804620	150	1	9120693000	Gói thầu XL-08: Xây dựng công trình công nghiệp (Khu A + Khu B); Máy biến áp 250
+xa	Ban Quản lý dự án đầu tư xây dựng công trinh dân dụng và công nghiệp tỉnh Đồng Tháp	IB2400122312	0	2067745	275	1	568630000	Gói số 07: Cung cấp, lắp đặt máy phát điện dự phòng
+xa	Ban Quản lý dự án ĐT-92/Binh chủng Thông tin liên lạc.	IB2300150966	0	60284909	3.3	8	1591521600	Gói thầu số 7: Mua sắm máy phát điện, màn hình và camera cầm tay.
+xa	Trường trung cấp nghề Giao thông Vận tải Thanh Hóa	IB2300153051	0	2086207	145	1	302500000	Gói thầu số 02: Mua sắm máy phát điện
+xa	CÔNG TY TNHH MỘT THÀNH VIÊN 19-5, BỘ CÔNG AN	IB2300158982	0	1688727	275	1	464400000	Mua sắm máy phát điện cho Xí nghiệp Cơ khí Trang phục (số hiệu gói thầu: TB 04-2
+xa	Ban Quản lý dự án đầu tư xây dựng công trình dân dụng thành phố Hà Nội	IB2300360864	0	93334818	55	1	5133415000	Thi công xây dựng, cung cấp, lắp đặt thiết bị PCCC, trạm biến áp, đường dây trun
+xa	Ban Quản lý dự án đầu tư xây dựng công trình dân dụng thành phố Hà Nội	IB2300189145	0	67377464	138	1	9298090000	Thi công xây dựng, cung cấp, lắp đặt thiết bị PCCC, trạm biến áp, đường dây trun
+xa	CƠ SỞ CAI NGHIỆN MA TÚY SỐ 1	IB2300191244	0	2440000	275	1	671000000	Mua sắm máy phát điện
+xa	TỔNG CÔNG TY KHÁNH VIỆT - CÔNG TY TNHH MỘT THÀNH VIÊN	IB2400073944	0	1744747	750	1	1308560000	Gói thầu số 3: Cung cấp, lắp đặt và hướng dẫn vận hành Máy phát điện dự phòng cô
+xa	NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN NGOẠI THƯƠNG VIỆT NAM	IB2400191798	0	2479714	350	1	867900000	Cung cấp lắp đặt Máy phát điện dự phòng 350KVA vỏ cách âm cách nhiệt, tủ đổi ngu
+xa	Ban Quản lý dự án đầu tư xây dựng công trình dân dụng và công nghiệp Bắc Ninh	IB2300319233	0	148807060	550	1	81843883000	Gói thầu số 15: Toàn bộ phần xây lắp và thiết bị (mới 100%) các hạng mục: Hệ thố
+xa	Trung tâm nghiên cứu gia cầm Thụy Phương	IB2300288051	0	73281136	250	1	18320284000	GT08-Xây dựng chuồng nuôi kín; các hạng mục công trình phụ trợ (bao gồm cả máy p
+xa	Bệnh viện 74 Trung ương	IB2300214975	0	2122933	300	1	636880000	Gói số 01/2023 - Mua máy phát điện công suất liên tục ≥ 300 KVA
+xa	CÔNG TY ĐIỆN LỰC BÌNH PHƯỚC	IB2300225452	0	73418400	25	1	1835460000	Gói thầu số 28 Mua sắm Kềm ép thủy lực và Máy phát điện 03 pha công suất 25kVA
+xa	Khu Bảo tồn thiên nhiên Nam Nung	IB2300232318	0	2105263	18.999999999999996	4	160000000	Mua máy phát điện dùng bơm nước giếng khoan
+xa	Ban Quản lý dự án Đầu tư xây dựng các công trình dân dụng và công nghiệp Thanh Hóa	IB2300234954	0	54829545	176	1	9650000000	Gói thầu số 8: Thi công xây dựng, cung cấp, lắp đặt thiết bị trạm biến áp và bảo
+xa	HỌC VIỆN QUỐC PHÒNG	IB2300237033	0	340979073	440	1	150030792000	Gói thầu XL-14: Thi công xây dựng, phá dỡ công trình hiện trạng, xây dựng hạ tần
+xa	Ban Quản lý các công trình nhà ở và công sở	IB2400557793	0	2206162	65	1	143400500	Thay thế định kỳ máy phát điện năm 2024 tại toà nhà Trung tâm giao dịch công ngh
+xa	Bộ Tư lệnh Phòng không Không quân	IB2300253227	0	306682157	165	1	50602555932	Gói thầu XD-32: Thi công xây dựng hệ thống cấp điện, chiếu sáng tổng thể; cung c
+xa	CÔNG TY CỔ PHẦN ĐẦU TƯ DẦU KHÍ SAO MAI – BẾN ĐÌNH.	IB2300254479	0	2303030	825	1	1900000000	Cung cấp và lắp đặt Máy phát điện công suất 825kVA
+xa	Ban Quản lý dự án đầu tư xây dựng chuyên ngành thuộc Tổng cục Thuế	IB2400026437	0	250468777	385	1	96430479286	Xây dựng nhà làm việc và các hạng mục phụ trợ (bao gồm: Kho tài liệu; nhà thường
+xa	Cục Cứu hộ - Cứu nạn/ Bộ Tổng Tham mưu	IB2300296794	0	30449500	20	100	60899000000	Gói thầu số 03: Mua sắm máy phát điện công suất ≥ 20KVA
+xa	CÔNG TY ĐIỆN LỰC BÌNH DƯƠNG	IB2300278513	0	1785124	715	1	1276363637	Mua sắm máy phát điện
+xa	TRƯỜNG SĨ QUAN THÔNG TIN	IB2300280537	0	34042742	1000	1	34042742000	Gói thầu XL-02: Xây dựng hệ thống cấp điện, chiếu sáng; bể cáp, hệ thống đường ố
+xa	CÔNG TY TNHH HUY VẠN HẠNH	IB2300285436	0	1245000	200	1	249000000	Gói thầu số 01: Mua máy phát điện Diesel công suất 200 KVA, điện áp 380V
+xa	Quận ủy Quận 1	IB2300285618	0	2262436	330	1	746604000	Trang bị máy phát điện cho hệ thống chữa cháy tại trụ sở Quận ủy Quận 1
+xa	CHI NHÁNH CÔNG TY CỔ PHẦN THUỶ ĐIỆN CẦN ĐƠN - NHÀ MÁY THỦY ĐIỆN NÀ LƠI	IB2400391446	0	92516	3875	1	358500000	Cải tạo, thay thế Rơ le bảo vệ tổ máy phát điện 3875KVA của Nhà máy thuỷ điện Nà
+xa	CHI NHÁNH CÔNG TY CỔ PHẦN THUỶ ĐIỆN CẦN ĐƠN - NHÀ MÁY THỦY ĐIỆN NÀ LƠI	IB2300286234	0	147772	3875	1	572616000	Cải tạo, thay thế bộ điều khiển điều tốc của tổ máy phát điện 3875KVA – Nhà máy 
+xa	CÔNG TY CỔ PHẦN NƯỚC SẠCH QUẢNG NINH	IB2600354007	0	84258720	15	1	1263880800	Mua sắm 03 máy phát hàn 15kVA và 01 máy phát điện 3 pha 30kVA
+xa	CÔNG TY QUẢN LÝ BAY MIỀN TRUNG - TỔNG CÔNG TY QUẢN LÝ BAY VIỆT NAM - CÔNG TY TNHH	IB2300293341	0	1499111	180	1	269840000	Cung cấp, lắp đặt khối ECM và Bộ điều khiển của máy phát điện CPS 180 KVA tại Đà
+xa	Trường Sĩ quan Chính trị/ Bộ Quốc phòng	IB2300305099	0	89726476	275	1	24674781000	HH-08: Thi công hệ thống PCCC; mua sắm thiết bị bơm nước sinh hoạt; bơm CC + thi
+xa	Khách sạn Bình Minh	IB2300315082	0	1622933	750	1	1217200000	Mua sắm máy phát điện 750KVA kèm theo phụ kiện lắp đắt cho Khách sạn Bình Mình
+xa	Ban quản lý dự án đầu tư xây dựng các công trình dân dụng và công nghiệp tỉnh Thái Bình	IB2300321444	0	261355352	250	1	65338838000	Gói thầu số 05: Thi công xây lắp Kho lưu trữ chuyên dụng tỉnh Thái Bình (gồm: ph
+xa	Học viện Hậu cần	IB2500057816	0	112273729	100	1	11227372877	Gói thầu MS-13: Mua sắm lắp đặt thiết bị công trình gồm: âm thanh, ánh sáng; cơ 
+xa	NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN  ĐẦU TƯ VÀ PHÁT TRIỂN VIỆT NAM	IB2300329118	0	416193445	200	1	83238688994.9546	Gói thầu số 11: Thi công xây lắp, cung cấp lắp đặt thiết bị công trình (bao gồm:
+xa	Thuế  tỉnh Thanh Hóa	IB2500570880	0	1629091	275	6	2688000000	Gói thầu số 01: Cung cấp và lắp đặt máy phát điện dùng cho các đơn vị của Thuế t
+xa	Học viện Ngân hàng	IB2500462306	0	2108455	440	1	927720000	Cung cấp lắp đặt máy phát điện công suất 440kVA
+xa	Học viện Ngân hàng	IB2300335255	0	2079000	200	1	415800000	Gói thầu số 07: Cung cấp lắp đặt máy phát điện
+xa	CÔNG TY ĐIỆN LỰC ĐIỆN BIÊN - CHI NHÁNH TỔNG CÔNG TY ĐIỆN LỰC MIỀN BẮC	IB2400037458	0	2426400	750	1	1819800000	Mua sắm máy phát điện 750kVA
+xa	Cục Thuế tỉnh Đồng Nai	IB2300346506	0	48008924	275	1	13202454220	Xây dựng, cung cấp và lắp đặt hệ thống thiết bị công trình (hệ thống điều hòa kh
+xa	Ban mua sắm vật tư kỹ thuật, trang thiết bị kỹ thuật và sửa chữa trang bị kỹ thuật Bộ đội Biên phòng	IB2300363458	0	73361421	50	8	19624180000	Gói thầu MS-11: Mua sắm tổ máy phát điện tàu 1
+xa	Lữ đoàn Công binh 575	IB2300372629	0	226898429	23.875	5	27086000000	Gói thầu MS-02: Mua sắm trang bị phòng chống cháy nổ và cứu sập thiên tai, gồm: 
+xa	Sở Nông nghiệp và Phát triển Nông thôn tỉnh Hậu Giang	IB2300379454	0	162909091	13.75	1	2240000000	Gói thầu số 1: Phương tiện (Thiết bị) bay siêu nhẹ không người lái gắn hệ thống 
+xa	Ban Quản lý di tích và Phát triển du lịch huyện Bảo Yên	IB2400041536	0	1977600	450	1	889920000	Gói thầu số 01: Mua sắm Máy phát điện cho Ban quản lý di tích và phát triển du l
+xa	CÔNG TY TNHH MTV XĂNG DẦU AN GIANG	IB2400058421	0	2405455	110	1	264600000	Gói thầu số 1:Mua máy phát điện trang bị cho Kho Xăng dầu Vịnh Tre
+xa	VIỄN THÔNG YÊN BÁI	IB2500323621	0	147665455	13.2	1	1949184000	Mua sắm máy phát điện
+xa	BỆNH VIỆN QUÂN Y 121 CỤC HẬU CẦN QUÂN KHU 9	IB2400254417	0	1920000	500	1	960000000	Gói thầu MS-13: Mua sắm, lắp đặt máy phát điện dự phòng 500kVA+phụ kiện
+xa	Công an tỉnh Khánh Hòa	IB2400116021	0	548545042	500	1	274272521000	Gói thầu XL01: Thi công xây dựng toàn bộ các hạng mục công trình và lắp đặt thiế
+xa	Trung tâm Đầu tư, khai thác thuỷ lợi và nước sạch nông thôn	IB2500187868	0	2090930	86	4	719280000	Mua máy phát điện
+xa	CÔNG TY NHIỆT ĐIỆN NGHI SƠN - CHI NHÁNH TỔNG CÔNG TY PHÁT ĐIỆN 1	IB2600152962	0	2194	354500	1	777600000	Gói thầu số 15PTV-SXKD.NS-2026: Cung cấp dịch vụ đo phóng điện cục bộ Online máy
+xa	Cục T1/TCII	IB2400200509	0	65160527	150	1	9774079000	Gói thầu số 11: Xây dựng, cung cấp lắp đặt thiết bị, doanh cụ, chống mối nhà ở b
+xa	Bộ chỉ huy quân sự thành phố Đà Nẵng	IB2400201825	0	1395455	660	1	921000000	Gói thầu MS-05: Mua sắm, lắp đặt máy phát điện
+xa	Ban quản lý dự án Đầu tư xây dựng Doanh trại, cầu cảng Chi đội kiểm ngư số 4 (GĐ1)	IB2400210643	0	85232030	400	1	34092812000	Gói thầu XLDT-13: Thi công xây lắp Nhà trạm biến áp 800KVA+trạm nguồn; Nhà trạm 
+xa	CÔNG TY CỔ PHẦN KINH DOANH PHÁT TRIỂN NHÀ VÀ ĐÔ THỊ HÀ NỘI	IB2400232891	0	2079000	100	1	207900000	Cung cấp và lắp đặt Máy phát điện cho Nhà chung cư 9 tầng CT5A thuộc Dự án đầu t
+xa	Cảnh sát biển Việt Nam	IB2600457659	0	33294118	40.125	2	1981000000	Mua sắm máy phát điện tàu thuỷ
+xa	Sở Y tế thành phố Cần Thơ	IB2400311290	0	57660000	33	1	1902780000	Lắp đặt thang máy, Máy phát điện, Thiết bị Bể xử lý nước thải
+xa	Cục Hải quan tỉnh Long An	IB2400367398	0	2279664	250	1	569916000	Gói thầu số 22: Cung cấp, lắp đặt máy phát điện 250KVA
+xa	Ban Quản lý dự án đầu tư xây dựng các công trình dân dụng và công nghiệp tỉnh Vĩnh Long	IB2400390611	0	1589333	600	1	953600000	Gói 2: MÁy phát điện
+xa	Đoàn kinh tế quốc phòng 79 - Binh đoàn 15	IB2400431781	0	68622222	45	1	3088000000	MS-02: Mua sắm xe tải và máy phát điện
+xa	Sở Y tế tỉnh Khánh Hòa	IB2400596787	0	1615873	630	1	1018000000	Máy phát điện dự phòng 630KVA
+xa	Sở Y tế tỉnh Khánh Hòa	IB2400533611	0	1743810	630	2	2197200000	Máy phát điện dự phòng 630KVA
+xa	Ban Quản lý dự án đầu tư xây dựng khu vực thị xã Hương Trà	IB2400453417	0	176712329	7.3	1	1290000000	Gói thầu số 10: Thiết bị điều hòa không khí, máy phát điện
+xa	Bộ chỉ huy Bộ đội biên phòng tỉnh Quảng Ninh	IB2400479497	0	124306436	27.5	1	3418427000	Gói thầu số 17: Xây dựng hệ thống điện mạng ngoài, mua sắm lắp đặt máy biến áp v
+xa	Trưởng Quân sự Quân khu 3	IB2400481114	0	38521895	250	1	9630473695	Gói thầu XL-05: Thi công hạ tầng kỹ thuật (Cấp, thoát nước, hệ thống xử lý nước 
+xa	Trung tâm y tế huyện Văn Giang	IB2400495088	0	1866667	330	1	616000000	Gói thầu số 01: Mua sắm tổ máy phát điện cho Trung tâm Y tế huyện Văn Giang
+xa	Viễn Thông Bình Dương	IB2400513782	0	418909091	16.499999999999996	1	6912000000	Cung cấp và lắp đặt máy phát điện
+xa	Ban quản lý Dự án đầu tư xây dựng huyện Tuy Phong	IB2400519662	0	273407175	88	1	24059831405	Gói thầu số 12: Xây lắp toàn bộ công trình (bao gồm máy phát điện, chi phí thiết
+xa	Cục Chính trị/Quân khu 4	IB2500015269	0	34716667	150	1	5207500000	Gói thầu XL-02: Thi công xây dựng hạng mục hạ tầng kỹ thuật (bao gồm thiết bị tr
+xa	Trung tâm Thông tin-Thanh tra Chính phủ	IB2400536400	0	1291840	250	1	322960000	Gói thầu số 3 “Chi duy tu hệ thống máy phát điện; hệ thống lưu điện; hệ thống đi
+xa	Trung tâm văn hóa truyền thanh truyền hình huyện Tủa Chùa	IB2400562787	0	35512364	55	1	1953180000	gói thầu số 01: Mua sắm thiết bị âm thanh, sánh sáng, máy phát điện, thiết bị ch
+xa	Trung tâm Y tế huyện Yên Lập	IB2400573523	0	2315000	400	1	926000000	Gói thầu số 03: Mua sắm 01 Máy phát điện 400KVA phục vụ công tác chuyên môn tại 
+xa	TRUNG TÂM NƯỚC SẠCH VÀ VỆ SINH MÔI TRƯỜNG NÔNG THÔN TỈNH BẾN TRE	IB2400589278	0	1468696	500	3	1689000000	Mua máy phát điện
+xa	CÔNG TY CỔ PHẦN DỊCH VỤ VÀ VẬN TẢI BIỂN VŨNG TÀU	IB2500001551	0	215258920	25	4	21525892000	MS - Mua sắm máy chính và máy phát điện 02 tàu đưa đón hoa tiêu (Gói số 11)
+xa	CÔNG TY TNHH MỘT THÀNH VIÊN APATIT VIỆT NAM	IB2500008885	0	2177538	650	2	2830800000	Cung cấp tổ máy phát điện 650kVA 3 pha
+xa	TỔNG CÔNG TY ĐẦU TƯ VÀ PHÁT TRIỂN NHÀ HÀ NỘI	IB2600098464	0	250051427	440	1	110022628000.08	Gói thầu TB1.1: Cung cấp, lắp đặt thiết bị: Phòng cháy chữa cháy, thông gió điều
+xa	CÔNG TY ĐIỆN LỰC PHÚ YÊN - TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG	IB2500042107	0	1700000	500	1	850000000	Gói thầu 07: Cung cấp máy phát điện 500kVA
+xa	Liên đoàn Lao động tỉnh Nghệ An	IB2500143055	0	118567996	550	1	65212398000	Gói thầu số 09: Thi công xây dựng và lắp đặt thiết bị, bao gồm: Xây mới Trung tâ
+xa	CÔNG TY CỔ PHẦN CẤP NƯỚC VÀ MÔI TRƯỜNG ĐÔ THỊ ĐỒNG THÁP	IB2600347583	0	2437413	825	1	2010866000	Trang bị Máy phát điện năm 2026
+xa	CÔNG TY CỔ PHẦN CẤP NƯỚC VÀ MÔI TRƯỜNG ĐÔ THỊ ĐỒNG THÁP	IB2600072892	0	2005540	250	2	1002770000	Mua sắm 02 máy phát điện công suất 250kVA
+xa	CÔNG TY CỔ PHẦN CẤP NƯỚC VÀ MÔI TRƯỜNG ĐÔ THỊ ĐỒNG THÁP	IB2500206907	0	1852495	275	1	509436000	Gói thầu số 01: Mua sắm máy phát điện
+xa	Bệnh viện Đa khoa Diễn Châu	IB2500249932	0	1998851	550	1	1099368000	Mua sắm máy phát điện tại Bệnh viên đa khoa Diễn Châu
+xa	Ban quản lý dự án đầu tư xây dựng huyện Văn Bàn	IB2500257276	0	42368993	450	1	19066047000	Gói thầu số 17: Thi công xây dựng + Cung cấp lắp đặt thiết bị điều hòa không khí
+xa	Trung tâm Y tế Tuy Phước	IB2500261097	0	1578000	500	1	789000000	Gói thầu số 2: Mua máy phát điện công nghiệp 500KVA
+xa	Trường Đại học Hà Nội	IB2500314401	0	2397600	350	1	839160000	Cung cấp 01 máy phát điện 350 KVA tại Trường ĐHHN
+xa	Ban Quản lý dự án đầu tư xây dựng các công trình dân dụng, công nghiệp và hạ tầng kỹ thuật Đà Nẵng	IB2500331496	0	2332800	250	1	583200000	Cung cấp và lắp đặt máy phát điện
+xa	Trung tâm Lưu trữ lịch sử tỉnh Bình Dương	IB2500344830	0	1356789	1500	1	2035183979	Hàng hóa – Mua sắm, lắp đặt thiết bị PCCC và ac quy hệ thống máy phát điện 1500K
+xa	Trung tâm Y tế Hoài Nhơn	IB2500372309	0	1422514	700	1	995760000	Mua sắm máy phát điện dự phòng
+xa	NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN CÔNG THƯƠNG VIỆT NAM - CHI NHÁNH UÔNG BÍ	IB2500385135	0	31223301	22	4	1608000000	Mua sắm máy phát điện, hệ thống chống sét
+xa	Bệnh viện Đa khoa Gia Lai	IB2500394492	0	1403750	1600	1	2246000000	Trang bị máy phát điện dự phòng - Bệnh viện Đa khoa tỉnh Gia Lai
+xa	Trung tâm Y tế huyện Phù Mỹ	IB2500402318	0	2345000	400	1	938000000	Mua sắm máy phát điện 400KVA tại Trung tâm Y tế Phù Mỹ
+xa	CÔNG TY CỔ PHẦN CAO SU PHƯỚC HÒA	IB2600511196	0	1693440	1000	2	3386880000	Trang bị mới máy phát điện 1000 KVA
+xa	CÔNG TY CỔ PHẦN CAO SU PHƯỚC HÒA	IB2500432527	0	1899720	1000	1	1899720000	GT: Máy phát điện 1000 KVA - Nhà máy chế biến Ly Tâm
+xa	Trung tâm Y tế Phù Cát	IB2500473200	0	1440000	700	1	1008000000	Mua sắm máy phát điện tại Trung tâm Y tế Phù Cát
+xa	Ban quản lý dự án các công trình dân dụng và công nghiệp tỉnh Điện Biên	IB2500553750	0	40602161	220	1	8932475503	Gói thầu số 16: Xây lắp + cung cấp, lắp đặt thiết bị PCCC; Máy phát điện + trạm 
+xa	Ban Quản lý dự án đầu tư xây dựng công trình số 01 tỉnh Tuyên Quang	IB2500569560	0	267607848	275	1	73592158219	Gói thầu số 22: Thi công xây dựng hạng mục: Nhà thực hành khoa Y -Dược; Nhà điều
+xa	Bệnh viện Nhi Thái Bình	IB2500600028	0	770540	2000	1	1541080529	Cung cấp lắp đặt phụ kiện Máy phát điện 2000KVA- Bệnh viện Nhi Thái Bình
+xa	Ban quản lý dự án đầu tư - hạ tầng phường Ngọc Hà	IB2600006758	0	217247000	66	1	14338302000	Thi công, cung cấp, lắp đặt trạm biến áp, máy phát điện, thiết bị trường học
+xa	Cục Cảnh sát quản lý tạm giữ, tạm giam và thi hành án hình sự tại cộng đồng	IB2600327799	0	398810148	300	1	119643044460	Máy phát điện công suất 300KVA
+xa	Cục Cảnh sát quản lý tạm giữ, tạm giam và thi hành án hình sự tại cộng đồng	IB2600327799	1	77354614	200	1	15470922840	Máy phát điện công suất 200KVA
+xa	Cục Cảnh sát quản lý tạm giữ, tạm giam và thi hành án hình sự tại cộng đồng	IB2600327799	2	1685553345	100	1	168555334500	Máy phát điện công suất 100KVA
+xa	Trung Tâm Y Tế  Chư Păh	IB2600308125	0	2062800	350	1	721980000	Mua sắm máy phát điện 350kVA và tủ ATS 630A (chuyển nguồn tự động)
+xa	CHI NHÁNH TỔNG CÔNG TY ĐƯỜNG SẮT VIỆT NAM - XÍ NGHIỆP ĐẦU MÁY SÀI GÒN	IB2600321165	0	1592371	1400	1	2229320000	Mua mới 01 máy phát điện chính đầu máy D19E
+xa	Trung Tâm Y Tế Ayun Pa	IB2600374560	0	1567901	405	1	635000000	Phần 1: Mua sắm máy phát điện 405KVA
+xa	Trường Đại học Mỏ - Địa chất	IB2600490077	0	2282727	165	1	376650000	Mua sắm, lắp đặt Máy phát điện phục vụ hệ thống phòng cháy chữa cháy khu B
+xa	Bệnh viện phổi Hưng Yên	IB2600470479	0	2399956	275	1	659988000	Mua máy phát điện và các phụ kiện đấu nối vào hệ thống điện toàn bệnh viện
+xa	Bệnh viện Trường Đại học Y - Dược Huế	IB2600552343	0	1537375	400	1	614950000	Mua máy phát điện cho tòa nhà ODA-Ý
+xa	CÔNG TY CỔ PHẦN CẤP NƯỚC QUẢNG BÌNH	IB2600592684	0	2154717	500	2	1142000000	Gói thầu số 01 Mua sắm Tổ máy phát điện 500kVA và 30kVA
+
+### Phần D: 23 nhóm nhiều cách viết / nhiều MST
+gom	so_goi	ten (số gói)	MST/mã
+Viễn thông Tây Ninh	3	Viễn thông Tây Ninh (2) ⟂ Viễn thông Tây Ninh - Chi nhánh Tập đoàn Bưu chính Viễn thông Việt Nam (Loại hình doanh nghiệp: Công ty TNHH) (1)	3900244445×3
+Viễn Thông Đồng Nai - Tập đoàn Bưu chính Viễn thông Việt Nam	7	Viễn Thông Đồng Nai - Tập đoàn Bưu chính Viễn thông Việt Nam (4) ⟂ Viễn Thông Đồng Nai (3)	3600282721×7
+CÔNG TY TNHH VIETTEL-CHT	7	CÔNG TY TNHH VIETTEL-CHT (5) ⟂ CÔNG TY CỔ PHẦN VIETTEL-CHT (2)	0500589150×6
+Ban Quản lý dự án đầu tư xây dựng và Khu vực phát triển đô thị tỉnh An Giang	4	Ban Quản lý dự án đầu tư xây dựng và Khu vực phát triển đô thị tỉnh An Giang (2) ⟂ Ban Quản lý dự án Đầu tư xây dựng và Khu vực phát triển đô thị tỉnh An Giang (2)	1601196535×4
+BỆNH VIỆN NHI HẢI PHÒNG	2	BỆNH VIỆN NHI HẢI PHÒNG (1) ⟂ Bệnh viện Trẻ em Hải Phòng (1)	0200630312×2
+Công ty TNHH MTV Đóng và sửa chữa tàu Hải Long	3	Công ty TNHH MTV Đóng và sửa chữa tàu Hải Long (2) ⟂ CÔNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN ĐÓNG VÀ SỬA CHỮA TÀU HẢI LONG (1)	0200109519×3
+Trung tâm Quy hoạch và Điều tra tài nguyên - môi trường biển khu vực phía Bắc	3	Trung tâm Quy hoạch và Điều tra tài nguyên - môi trường biển khu vực phía Bắc (2) ⟂ Trung tâm Quy hoạch và Điều tra tài nguyên, môi trường biển khu vực phía Bắc (1)	0100102710×3
+CÔNG TY TNHH MTV PETROLIMEX HẢI PHÒNG	8	CÔNG TY TNHH MTV PETROLIMEX HẢI PHÒNG (4) ⟂ CÔNG TY XĂNG DẦU KHU VỰC III - TNHH MỘT THÀNH VIÊN (4)	0200120833×8
+Chi nhánh Tập đoàn Công nghiệp Than - Khoáng sản Việt Nam - Công ty than Hạ Long - TKV	8	Chi nhánh Tập đoàn Công nghiệp Than - Khoáng sản Việt Nam - Công ty than Hạ Long - TKV (5) ⟂ CHI NHÁNH TẬP ĐOÀN CÔNG NGHIỆP THAN – KHOÁNG SẢN VIỆT NAM - CÔNG TY THAN HẠ LONG - TKV (3)	z000027269×5, z000012890×3
+VIỄN THÔNG KIÊN GIANG	10	VIỄN THÔNG KIÊN GIANG (8) ⟂ Viễn thông An Giang (2)	5616000959×9
+Cục Thuế tỉnh Cao Bằng	3	Cục Thuế tỉnh Cao Bằng (2) ⟂ Thuế tỉnh Cao Bằng (1)	4800130573×3
+Ban Quản lý Trung tâm Hành chính-Chính trị tỉnh Lai Châu	2	Ban Quản lý Trung tâm Hành chính-Chính trị tỉnh Lai Châu (1) ⟂ Ban Quản lý Trung tâm Hành chính-Chính trị tỉnh Lai Châu (1)	z000005481×2
+Chi nhánh Tổng công ty Điện lực TP.HCM TNHH – Công ty Điện lực Chợ Lớn	3	Chi nhánh Tổng công ty Điện lực TP.HCM TNHH – Công ty Điện lực Chợ Lớn (2) ⟂ Chi nhánh Tổng công ty Điện lực TP.HCM TNHH – Công ty Điện lực Chợ Lớn (1)	4116000878×3
+CÔNG TY CP ĐIỆN NƯỚC AN GIANG	5	CÔNG TY CP ĐIỆN NƯỚC AN GIANG (4) ⟂ CÔNG TY CỔ PHẦN ĐIỆN NƯỚC AN GIANG (1)	1600249791×5
+Ban quản lý vịnh Hạ Long	3	Ban quản lý vịnh Hạ Long (2) ⟂ Ban Quản lý vịnh Hạ Long (1)	5700408435×3
+Ban Quản lý các công trình nhà ở và công sở	3	Ban Quản lý các công trình nhà ở và công sở (2) ⟂ Trung tâm Quản lý nhà Thành phố Hà Nội (1)	0101841312×3
+Ban Quản lý dự án đầu tư xây dựng các công trình dân dụng và công nghiệp Bạc Liêu	5	Ban Quản lý dự án đầu tư xây dựng các công trình dân dụng và công nghiệp Bạc Liêu (3) ⟂ Ban Quản lý dự án đầu tư xây dựng các công trình dân dụng và công nghiệp tỉnh Bạc Liêu (2)	1900266822×5
+Thuế  tỉnh Thanh Hóa	2	Thuế  tỉnh Thanh Hóa (1) ⟂ Cục Thuế Thanh Hóa (1)	2800477229×2
+Trung tâm Chất lượng, Chế biến và Phát triển thị trường vùng 1	2	Trung tâm Chất lượng, Chế biến và Phát triển thị trường vùng 1 (1) ⟂ Trung tâm Chất lượng nông lâm thủy sản vùng 1 (1)	0200132966×2
+Bệnh viện đa khoa Phú Yên	2	Bệnh viện đa khoa Phú Yên (1) ⟂ Bệnh viện đa khoa tỉnh Phú Yên (1)	4400219153×2
+CÔNG TY TNHH MTV PETROLIMEX QUẢNG NINH	3	CÔNG TY TNHH MTV PETROLIMEX QUẢNG NINH (2) ⟂ CÔNG TY  XĂNG DẦU B12 (1)	5700101690×3
+Ban Quản lý dự án đầu tư xây dựng công trình giao thông và nông nghiệp thành phố Cần Thơ	3	Ban Quản lý dự án đầu tư xây dựng công trình giao thông và nông nghiệp thành phố Cần Thơ (2) ⟂ Ban Quản lý dự án Đầu tư xây dựng thành phố Cần Thơ (1)	1800809747×3
+Bệnh viện Đa khoa Bắc Ninh số 2	2	Bệnh viện Đa khoa Bắc Ninh số 2 (1) ⟂ Bệnh viện đa khoa tỉnh Bắc Ninh (1)	2300199982×2
