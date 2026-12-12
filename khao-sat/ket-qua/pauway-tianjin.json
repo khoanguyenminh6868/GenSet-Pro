@@ -1,0 +1,3734 @@
+{
+ "id": "pauway-tianjin",
+ "at": "2026-12-12T07:33:19.287Z",
+ "sites": [
+  "https://pauway.cn/"
+ ],
+ "models": 500,
+ "have": {
+  "model": 500,
+  "power": 500
+ },
+ "perSite": [
+  {
+   "site": "https://pauway.cn/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 35,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 11,
+ "pdf": [
+  {
+   "url": "https://pauway.cn/wp-content/uploads/2026/01/%E5%8D%9A%E5%A8%81%E8%83%BD%E6%BA%90%E6%A0%B7%E6%9C%ACprofile-2026V1.0.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 22905125
+  },
+  {
+   "url": "https://pauway.cn/wp-content/uploads/2026/01/%E5%8D%9A%E5%A8%81%E8%83%BD%E6%BA%90%E4%BA%A7%E5%93%81%E9%80%89%E5%9E%8B%E6%89%8B%E5%86%8CV3.0.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 25266943
+  },
+  {
+   "url": "https://pauway.cn/wp-content/uploads/2026/01/PEC%E6%8E%A7%E5%88%B6%E5%99%A8.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 247449
+  },
+  {
+   "url": "https://pauway.cn/wp-content/uploads/2026/02/PWGM1250-%E6%8A%80%E6%9C%AF%E5%8F%82%E6%95%B0-2026V1.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 14880338
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11064646
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1125.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11064631
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1125M.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11064753
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1250.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11064748
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1250M.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11064677
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1375.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 10997054
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1375M.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11064866
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11368799
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1800.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11368699
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM2000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11368665
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM2250.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11367828
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM2500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11367856
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM2750.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11367751
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM2750M.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11367918
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM3000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11367876
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM3250.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11297996
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM3500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11367766
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM3750.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11367885
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1125-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 603194
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1250-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 602406
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1875-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 602556
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM2200-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 602568
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM2500-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 602556
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM2750-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 602744
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM3125-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 653558
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM3500-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 653870
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM3750-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 653849
+  },
+  {
+   "url": "http://pauway.cn/wp-content/themes/PAUWAY/pdf/PWS750.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11171343
+  },
+  {
+   "url": "https://pauway.cn/wp-content/uploads/2026/02/TCG-2020_.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1490032
+  },
+  {
+   "url": "http://pauway.cn/wp-content/themes/PAUWAY/pdf/PWS825.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11171644
+  },
+  {
+   "url": "http://pauway.cn/wp-content/themes/PAUWAY/pdf/PWS1375.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11171379
+  },
+  {
+   "url": "http://pauway.cn/wp-content/themes/PAUWAY/pdf/PWS1500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11171380
+  },
+  {
+   "url": "http://pauway.cn/wp-content/themes/PAUWAY/pdf/PWS1650.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11171385
+  },
+  {
+   "url": "http://pauway.cn/wp-content/themes/PAUWAY/pdf/PWS1875.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11171393
+  },
+  {
+   "url": "http://pauway.cn/wp-content/themes/PAUWAY/pdf/PWS2000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11171375
+  },
+  {
+   "url": "http://pauway.cn/wp-content/themes/PAUWAY/pdf/PWS2250.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11171365
+  },
+  {
+   "url": "http://pauway.cn/wp-content/themes/PAUWAY/pdf/PWS2500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11155267
+  },
+  {
+   "url": "http://pauway.cn/wp-content/themes/PAUWAY/pdf/PWS2500A2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11155270
+  },
+  {
+   "url": "http://pauway.cn/wp-content/themes/PAUWAY/pdf/PWS2750.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11160556
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWS720-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 639545
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWS940-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 639863
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWS1050-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 639733
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWS1250-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 639596
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWS1435-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 639844
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWS1625-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 639625
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWS1800-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 639392
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWS1950-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 639563
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWS2200-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 639443
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWS2375-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 639387
+  },
+  {
+   "url": "https://pauway.cn/wp-content/uploads/2026/02/TCG-3020.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3575111
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC24.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 463868
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC30.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 463991
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC30D.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464473
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC34.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464664
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC40.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464354
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC40D.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464607
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC65.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464548
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC90.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464893
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC103.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464832
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC103D.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464834
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC105.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464863
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC110.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464374
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC115.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464751
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC125.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 465262
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC142.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 465364
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC170.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 465476
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC200.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464824
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC200D.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464826
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC220.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464926
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC250.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464992
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC275.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464536
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC275D.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464792
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC275N.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 280584
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC300.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464975
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC300D.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464568
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC310.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 280736
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC340.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 465022
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC350M.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 462115
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC350N1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 280801
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC350N2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 280520
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC350.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 465405
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC350D.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464577
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC375Q.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 465182
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC375.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 462041
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC375N.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 280719
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC388.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 465477
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC388N.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 280654
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC400.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 465276
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC412Q.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 465022
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC412M.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 461709
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC412.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 280456
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC412N.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 280409
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC425.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464526
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC440.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464650
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC450.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 461876
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC450N.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 280892
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC468.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 465460
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC475.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464824
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC475D.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464628
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC500DQ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 465040
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC500M.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 462621
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 280754
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC500D.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 465031
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC550D.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464717
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC550.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 280869
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC550K.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 280674
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC560.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 462414
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC688A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 281131
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC688.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 281164
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC688K.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 462364
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC688Q.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 465729
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC713.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 465509
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC780.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 462770
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC780K.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 463604
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC825.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 462941
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC880.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 463035
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 463320
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 462492
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1250.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 463275
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1375Q.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 463219
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1375.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 432153
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1375K.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 432172
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1600K.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 432180
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1650A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 432160
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1650.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 432033
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1875.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 433257
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC2060.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 432176
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC28-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 468026
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC33-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 467753
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC38-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 467820
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC50-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 467591
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC70-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 467565
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC85-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 467812
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC100-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 467510
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC120-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 467530
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC145-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 468282
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC155-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 467848
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC175-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 468340
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC210-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 467250
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC250-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 467616
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC275D-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 468063
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC275-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 467295
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC285-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 467248
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC310-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 467366
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC315-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 467462
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC345-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 281237
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC350Q-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC350-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 467540
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC375Q-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 468444
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC375-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 467657
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC375N-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 467442
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC375M-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 467257
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC388-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 468018
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC400-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 467768
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC400Q-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 468059
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC412-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 462549
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC412Q-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 463366
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC425-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 467410
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC440Q-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 468116
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC440-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 467445
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC450-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 462385
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC468-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 463435
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC475-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464502
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC475D-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464421
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC500-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 280868
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC500M-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC500Q-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC525Q-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 465074
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC525-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 462870
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC560M-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 463216
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC560-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 281134
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC600-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 281577
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC625-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 281297
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC625K-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 281389
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC688-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 281389
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC713-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 465678
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC713Q-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 465566
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC750Q-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 465672
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC750-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 281235
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC800-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 282094
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC850-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 463441
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC963-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 463402
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC963K-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 463980
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1000-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 463320
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1050-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 463752
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1100-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 463427
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1250-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 463658
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1300-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464502
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1375-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464347
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1450-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464399
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1475-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 433455
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1500-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 433168
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1560-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 432580
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1800-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 432561
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1875-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 432573
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1900-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC2000-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 432768
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC2200-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 432475
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC2500-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 432799
+  },
+  {
+   "url": "https://pauway.cn/wp-content/uploads/2026/02/TCG-2032B_.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2919224
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP10.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11166424
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP14.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11166270
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP17.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11166631
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP22.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11167171
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP30.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11166998
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP33.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11207703
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP50.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11208169
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP66A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11207708
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP66.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11208145
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP72.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11207933
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP88.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11208449
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP88A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11207869
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP110.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11208268
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP110A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11208076
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP132.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11210407
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP149.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11207856
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP157.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11208793
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP165.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11208448
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP172.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11208350
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP198.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11208272
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP198A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11208374
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP220.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11208182
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP220A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11208152
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP220AA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11209768
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP253.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11210401
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP253AA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11209963
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP275.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11209906
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP275A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11209853
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP289.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11208493
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP338.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11208359
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP342.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11204379
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP385A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11208379
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP385AA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11208417
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP385.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11205220
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP440.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11207544
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP440A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11206936
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP451.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11207771
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP501.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11208225
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP550.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11207839
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP550A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11209208
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP611.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11208050
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP650.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11206519
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP660.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11208185
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP715.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11206856
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP777.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11206492
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP847.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11206463
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP825.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11206763
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP900.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11206796
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11206984
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1125.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11146723
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1250.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11207132
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1375.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11208316
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1650.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11372764
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1875.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11372957
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP2020.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11372752
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP2000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11372834
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP2200.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11372843
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP2250.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11372763
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP2500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11318478
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP2500P.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11373057
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP825-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 453015
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP900-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 455316
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1000-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 452832
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1100-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 452491
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1375-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 452749
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1500-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 452857
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1650-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 452466
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1875-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 453072
+  },
+  {
+   "url": "https://pauway.cn/wp-content/uploads/2026/03/TCG-4170.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 288598
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY22.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 342202
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY33.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 342208
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY40.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 344332
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY40Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 341767
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY55.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 344874
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY63.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 344401
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY70.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 344255
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY70Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 342818
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY80.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 396485
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY80Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 396561
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY85.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 342023
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 396437
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY110.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 342132
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY110Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 342008
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY125.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 396661
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY125Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 396847
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY140.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 342296
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY150.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 396624
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY165Q.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 397460
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY165.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 342525
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY165Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 291626
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY190.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 296099
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY190A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 296117
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY190Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 296104
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY200.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 291619
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY220.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 291654
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY220Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 291644
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY225.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY275.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY275Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY350.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY350Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY375.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY350M.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY412.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY412D.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY412K.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY425.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY450.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY500Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY550K.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY550.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY550Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY625.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY688.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY688Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY750Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY750.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY825Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY875.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY900.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY825.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY888.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1000Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1100Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1125.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1125Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1250.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1250Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1375.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1375Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1650Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1650.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1860Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1860.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY2060Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY2060.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY2250.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY2250T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY2500Y.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY2500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY2750.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY3000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY3250.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY3500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY3750.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY4100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY33-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY40-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY60-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY70-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY75-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY110-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY110D-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY125-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY125D-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY140-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY165-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY165A-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY200-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY200M-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY200D-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY220-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY240-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY275-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY275D-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY350-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY350D-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY412-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY412D-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY550-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY625-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY688-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY750-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY825-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY900-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1000-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1100-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1100D-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1250-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1375-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1500-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1650-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1875-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY2060-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY2250-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY2500-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY2500TF-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY2750-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY2750TF-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY3000-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY3300-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY3750-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY4100-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY4500-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC11.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC14.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC16.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC17.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC17E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC17F.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC18.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC23.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC23E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC23F.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC23G.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC28X.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC28G.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC28F.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC28.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC28E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC34.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC34E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC34F.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC41.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC44.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC44E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC44F.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC55F.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC55.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC55E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC69F.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC69.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC69E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC69X.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC75E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC75.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC88E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC90.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC88.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC88X.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC113F.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC113.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC113E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC125E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC125.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC138.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC138E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC150.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC150E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC165E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC165.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC181.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC188E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC188.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC206E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC206.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC225F.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC225E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC225.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC250E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC250.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC275E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC275.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC313E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC313.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC350E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC350.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC350X.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC350Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC375E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC375.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC375X.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC400.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC400X.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC413E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC413.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC413X.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC450E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC450.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC550X.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC550.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC625X.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC625.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC688X.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC688.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC750.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC750X.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC825E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC825.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC900.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1000X.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1100X.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1250.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1375E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1375.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1500X.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1500E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1688X.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1688E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1875.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC2063.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC2250.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC2500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC2500E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC2750.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC3000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://pauway.cn/wp-content/uploads/2026/01/TCG-3016.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 1,
+ "samples": [
+  {
+   "url": "https://pauway.cn/wp-content/uploads/2026/02/PWGM1250-%E6%8A%80%E6%9C%AF%E5%8F%82%E6%95%B0-2026V1.0.pdf",
+   "kind": "to-may",
+   "from": "https://pauway.cn/pauway-gas-3016-series/",
+   "size": 14880338,
+   "pages": 3,
+   "producer": "CreationDate:    Wed Sep  9 02:07:42 2026 UTC",
+   "creator": "WPS 演示",
+   "fonts": 4,
+   "chars": 1332,
+   "perPage": 444,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power",
+    "tank",
+    "battery",
+    "ambient",
+    "voltage",
+    "frequency",
+    "power_factor"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "tank",
+     "oil",
+     "asp",
+     "cyl",
+     "bore",
+     "compr",
+     "disp",
+     "excit",
+     "ambient",
+     "emission"
+    ],
+    "producer": "CreationDate:    Wed Sep   ::  UTC",
+    "sig": "93232d53"
+   }
+  },
+  {
+   "url": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1000.pdf",
+   "kind": "to-may",
+   "from": "https://pauway.cn/pwm-series/",
+   "size": 11064646,
+   "pages": 5,
+   "producer": "CreationDate:    Tue Aug  4 03:54:35 2026 UTC",
+   "creator": "WPS 表格",
+   "fonts": 6,
+   "chars": 2939,
+   "perPage": 588,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 2,
+   "kvaValues": 1,
+   "fields": [
+    "frequency",
+    "voltage",
+    "power",
+    "standards",
+    "dimensions",
+    "weight",
+    "genset_type",
+    "tank",
+    "power_factor",
+    "phases",
+    "current",
+    "freq_regulation",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "ambient",
+    "brand",
+    "overload",
+    "breaker",
+    "iso8528_class"
+   ],
+   "layout": {
+    "keys": [
+     "ip",
+     "bearing",
+     "oil",
+     "voltage",
+     "tank",
+     "pf",
+     "phase",
+     "speed",
+     "cyl",
+     "asp",
+     "gov",
+     "bore"
+    ],
+    "producer": "CreationDate:    Tue Aug   ::  UTC",
+    "sig": "d503307b"
+   }
+  },
+  {
+   "url": "https://pauway.cn/wp-content/uploads/2026/01/%E5%8D%9A%E5%A8%81%E8%83%BD%E6%BA%90%E6%A0%B7%E6%9C%ACprofile-2026V1.0.pdf",
+   "kind": "catalogue",
+   "from": "https://pauway.cn/download/",
+   "size": 22905125,
+   "pages": 6,
+   "producer": "macOS 版本26.5.1（版号25F80） Quartz PDFContext",
+   "creator": "WPS 演示",
+   "fonts": 8,
+   "chars": 3896,
+   "perPage": 649,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "voltage",
+    "brand",
+    "genset_type",
+    "standards"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "oil"
+    ],
+    "producer": "macOS 版本（版号F） Quartz PDFContext",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 35,
+  "404": 4
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "maybeLinks": 1,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 9,
+ "done": true
+}
