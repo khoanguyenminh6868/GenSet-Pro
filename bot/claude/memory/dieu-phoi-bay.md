@@ -39,6 +39,7 @@ Tách từ [[orchestrator-delegate-by-model]] ngày 07/12/2026 (phần em quan s
 - Phiên con bị chặn force-push sau rebase sẽ đẩy nhánh mới: so nội dung rồi xoá nhánh thừa.
 
 ## Sổ, bot, kiểm tra trước khi báo Khoa
+- Mọi "Câu cần Khoa quyết" trong báo cáo phiên con, hay phiên `need_input`, phải trình Khoa trong tin báo kế tiếp; câu kỹ thuật em tự quyết thì cũng phải nói đã quyết gì (12/12 Khoa phải hỏi vì em tự trả lời và xếp 3 câu vào "việc sau" mà không báo).
 - Phiên con kết luận "bị chặn" / "không làm được" → xem log và việc khác cùng giờ trước khi báo Khoa (12/12 báo sai "Keypower chặn GitHub Actions": cùng giờ OCR vẫn tải được, chạy lại đọc 5.000 trang). Trước khi xin Khoa tạo môi trường cloud mới: thử GitHub Actions.
 - Máy Khoa KHÔNG có Python (script `python` hỏng im); `sed` dùng `#` làm dấu ngăn hỏng khi nội dung có `#1478`. Sửa sổ / bộ nhớ bằng Edit hoặc script node.
 - Main đổi sau khi tạo worktree Backup → Backup kéo tệp cũ vào PR (12/12 #1479): `git merge origin/main`, xem `git diff --stat origin/main` chỉ còn tệp của mình rồi mới merge.
