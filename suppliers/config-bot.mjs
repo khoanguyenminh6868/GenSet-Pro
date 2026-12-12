@@ -2986,6 +2986,13 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
     }
   }
   // Luật B ở lượt lấp chung khi có trần mỗi hãng (`capOn`: HSMT không nêu hãng / model động cơ).
+  // Có dòng trái câu đồng bộ / OEM (`syncOff`): dòng không trái câu lấp trước, kể cả vượt trần mỗi hãng (`free`), rồi mới tới
+  // dòng trái câu; không thì dòng trái câu của hãng khác chiếm chỗ của dòng đạt chỉ vì trần hãng (đo top 30 goi-y-oem-dong-bo).
+  if (rows.some((r) => r.syncOff)) {
+    const fine = rows.filter((r) => !r.syncOff);
+    pick(fine, max, { models: capOn });
+    if (out.length < max) pick(fine, max, { free: true });
+  }
   pick(rows, max, { models: capOn });
   if (out.length < max) pick(rows, max, { free: true });
   // The rows of the configurations the last run chose (Khoa 2026-11-12: `keep`, the supplierId + engine key of each, from

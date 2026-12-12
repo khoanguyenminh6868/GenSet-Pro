@@ -85,3 +85,13 @@ test("candidates: không dòng nào đạt câu đồng bộ thì vẫn xếp h�
   assert.equal(R.top.length, 2);
   for (const r of R.top) { assert.equal(r.syncOff, true); assert.ok(r.why.some((w) => w.startsWith('trái câu đồng bộ thương hiệu HSMT "Tổ máy phát điện 1600 kVA'))); }
 });
+
+test("candidates: trần mỗi hãng không cho dòng trái câu (hãng khác) chiếm chỗ của dòng không trái câu", () => {
+  // welland: động cơ Baudouin (NCC không phải Baudouin → trái câu OEM); fg-wilson: hai động cơ Perkins (họ Caterpillar = NCC).
+  const w = { ...welland, confidence: "high", specTables: [{ ...table(101, ["| 53WB0825A00 | 720 | 576 | 12M26G825/5 | TAL049B |", "| 53WB0825A01 | 720 | 576 | 12M26G825/5 | S6L1D-C41 |"]), title: "Baudouin diesel gensets 50Hz" }] };
+  const list = [w, { ...fgw, confidence: "low", specTables: [table(101, ["| P720 | 720 | 576 | 2806A-E18TAG4 | |", "| P700 | 700 | 560 | 2806A-E18TAG2 | |"])] }];
+  const run = (max) => candidates(C.build(list), cap, hintsOf(`Chương V. Yêu cầu kỹ thuật\nTần số 50 Hz\n${BAN[0]}`), { suppliers: list, makeCap: 1, max }).top.map((r) => `${r.u.supplierId}:${r.syncOff ? "off" : "ok"}`);
+  // Hai chỗ: cả hai dòng fg-wilson (vượt trần 1 dòng mỗi hãng), không phải một dòng welland trái câu.
+  assert.deepEqual(run(2), ["fg-wilson:ok", "fg-wilson:ok"]);
+  assert.deepEqual(run(30), ["fg-wilson:ok", "fg-wilson:ok", "welland-power:off", "welland-power:off"]);
+});
