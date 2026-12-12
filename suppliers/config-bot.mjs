@@ -7825,8 +7825,10 @@ const mmOf = (t) => { const n = numbersIn(String(t).replace(/(\d)\.(\d{3})\b/g, 
 // chống ồn, canopy, soundproof, silent type ("giảm âm" alone is also the exhaust silencer: not read). Open: máy trần, loại / kiểu trần,
 // khung trần, open type / frame / skid. A text that says it is not asked or optional ("không yêu cầu", "tùy chọn") is not read. Both
 // builds, or none: null (the rule keeps what it did before).
-const ASK_ENCLOSED = /v[ỏo]\s*(?:m[áa]y\s*)?(?:c[áa]ch\s*[âa]m|gi[ảa]m\s*[âa]m|gi[ảa]m\s*thanh|ch[ốo]ng\s*[ồo]n)|canopy|sound\s*-?\s*proof|sound\s*attenuated|silent\s*type|super\s*silent/i;
-const ASK_OPEN = /m[áa]y\s*tr[ầa]n|(?:lo[ạa]i|ki[ểe]u)\s*tr[ầa]n|khung\s*tr[ầa]n|open\s*(?:type|frame|skid)/i;
+// Whole words only (soát #1520: "máy trang bị" was read as "máy tran"): `\b` of JS does not know Vietnamese letters with marks, so the
+// boundary is "no letter / digit" before and after (`u` flag, \p{L} \p{N}).
+const ASK_ENCLOSED = /(?<![\p{L}\p{N}])(?:v[ỏo]\s*(?:m[áa]y\s*)?(?:c[áa]ch\s*[âa]m|gi[ảa]m\s*[âa]m|gi[ảa]m\s*thanh|ch[ốo]ng\s*[ồo]n)|canopy|sound\s*-?\s*proof|sound\s*attenuated|silent\s*type|super\s*silent)(?![\p{L}\p{N}])/iu;
+const ASK_OPEN = /(?<![\p{L}\p{N}])(?:m[áa]y\s*tr[ầa]n|(?:lo[ạa]i|ki[ểe]u)\s*tr[ầa]n|khung\s*tr[ầa]n|open\s*(?:type|frame|skid))(?![\p{L}\p{N}])/iu;
 const ASK_NOT = /kh[ôo]ng\s*(?:y[êe]u\s*c[ầa]u|c[ầa]n|c[óo]|bao\s*g[ồo]m|k[èe]m|b[ắa]t\s*bu[ộo]c)|t[ùu]y\s*ch[ọo]n|\boption/i;
 export const BUILD_VI = { open: "máy trần", enclosed: "máy có vỏ giảm thanh" };
 export function buildAsked(reqs, r) {

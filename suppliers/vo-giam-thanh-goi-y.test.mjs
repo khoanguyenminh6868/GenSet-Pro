@@ -33,6 +33,13 @@ test("buildAsked: vỏ cách âm / giảm âm / chống ồn → máy có vỏ; 
   assert.equal(buildAsked([W, R("canopy", "Vỏ cách âm", "Vỏ cách âm: không yêu cầu")], W), null);
   assert.equal(buildAsked([W, R("canopy", "Vỏ cách âm", "Vỏ cách âm (tùy chọn)")], W), null);
   assert.equal(buildAsked([W, CANOPY, OPEN], W), null, "cả hai bản: không đoán");
+  // Cả từ (soát #1520): "máy trang bị" / "máy Trang bị kèm" không phải "máy trần" (chữ thật của HSMT trong bidhist); \b của JS không hiểu chữ có dấu.
+  assert.equal(buildAsked([W, R("genset_type", "Loại tổ máy", "Tổ máy cố định; mỗi máy trang bị 02 bộ sạc ắc quy")], W), null);
+  assert.equal(buildAsked([W, R("genset_type", "Loại tổ máy", "Kiểu tổ máy\nTrang bị kèm: Ắc quy")], W), null);
+  assert.equal(buildAsked([W, R("genset_type", "Loại tổ máy", "Kiểu máy: Máy trần; lắp cố định")], W), "open");
+  assert.equal(buildAsked([W, R("genset_type", "Loại tổ máy", "Loại: máy trần.")], W), "open");
+  assert.equal(buildAsked([W, R("canopy", "Vỏ", "Có vỏ chống ồn đồng bộ")], W), "enclosed");
+  assert.equal(buildAsked([W, R("canopy", "Vỏ", "Vỏ cách âmx")], W), null);
 });
 
 test("long-gen LGXL-11 (400 kg máy trần, 600 kg máy có vỏ): HSMT đòi vỏ → so 600; đòi máy trần → so 400; không nêu → như trước", () => {
@@ -65,6 +72,8 @@ test("nguồn chỉ ghi số của bản kia → xác nhận khi đặt hàng, K
 test("dòng chỉ có số KHÔNG ghi bản: như trước (HSMT đòi vỏ, dòng không nói bản → không đổi)", () => {
   const row = { header: ["| Model | Weight (kg)"], line: "| X-1 | 3550", title: "", specs: [{ key: "weight", label: "Gross Weight(kg)", value: "3550" }] };
   assert.equal(khoaRules(cfg(), [R("weight", "Khối lượng", "≤ 3000 kg"), CANOPY], row).checks.length, 0);
+  // HSMT đòi máy trần ở mục riêng, dòng một số chưa rõ bản: cũng không so (như khi đòi vỏ).
+  assert.equal(khoaRules(cfg(), [R("weight", "Khối lượng", "≤ 3000 kg"), OPEN], row).checks.length, 0);
   // HSMT không nêu bản: so như trước.
   assert.equal(khoaRules(cfg(), [R("weight", "Khối lượng", "≤ 3000 kg")], row).checks[0].status, "not_met");
 });
