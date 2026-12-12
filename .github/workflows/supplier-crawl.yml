@@ -45,6 +45,8 @@ jobs:
       IDS: ${{ github.event.inputs.ids || '' }}
       MAX: ${{ github.event.inputs.max || '' }}
       RENDER: ${{ github.event_name == 'push' || github.event.inputs.render == 'true' }}
+      # Nhánh thử cào lại 15 NCC (12/12/2026): in mọi địa chỉ đọc ("  +") và lỗi ("  x") ra log để kê trang / mã lỗi.
+      DEBUG: '1'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
