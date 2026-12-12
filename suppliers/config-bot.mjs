@@ -3392,7 +3392,8 @@ export function hsmtCommNames(hsmtText) {
 // controller requirement" on the controller's own datasheet, while Khoa counts 4G / Internet / Ethernet of the module, Q2 / Q4,
 // and the answer is DSE7320 MKII + DSE890 MKII): each controller with a datasheet, per make, scored with its best modules
 // (CM.bestPair) on the communication functions the HSMT names; the kind the HSMT asks (AMF, synchronising) only; the lowest
-// step (CM.ctlStep, inferred from the names) among those meeting the most is marked. The agent still checks every function.
+// step (CM.ctlRank: the step inferred from the names, a synchronising unit after the others unless the HSMT asks for it) among
+// those meeting the most is marked. The agent still checks every function.
 // The kind of controller the HSMT asks for: "sync" (hòa đồng bộ, chạy song song), "amf" (CM.needsAmf) or null.
 export function ctlKindNeed(hsmtText) {
   const tech = technicalPart(hsmtText || "") || String(hsmtText || "");
@@ -3428,7 +3429,7 @@ export function lowestCtlRows(models, facts, suppliers, hsmtText, kinds) {
     const keys = new Set([CAT.keyOf(m), ...list.map((f) => CAT.keyOf(f.sheetModel || ""))].filter(Boolean));
     const bp = CM.bestPair(names, list, CM.compatModules(list, keys, modFacts, ctlKeys), modFacts);
     const make = x.brand || "?", rows = byMake.get(make) || [];
-    if (!rows.some((r) => CAT.keyOf(r.model) === CAT.keyOf(sheet))) rows.push({ model: sheet, kind, step: CM.ctlStep(sheet), ...bp });
+    if (!rows.some((r) => CAT.keyOf(r.model) === CAT.keyOf(sheet))) rows.push({ model: sheet, kind, step: CM.ctlRank(sheet, kind, need), ...bp });
     byMake.set(make, rows);
   }
   if (!byMake.size) return null;
@@ -4148,6 +4149,9 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
   // "khi mất điện lưới" → only an AMF controller, its kind read from the maker's datasheet (CM.ctlKinds). The code never
   // replaces the main controller (điều phối 20/11/2026, hướng B: the agent chooses and checks it).
   const ctlKinds = CM.ctlKinds(suppliers, { modelsIn: ctlModelsIn }), ctlAmf = CM.needsAmf(technicalPart(hsmtText || "") || hsmtText || "", { head: String(hsmtText || "").slice(0, 3000) });
+  // The kind of controller the HSMT asks for (before ctlCands: its steps are CM.ctlRank, which needs it).
+  const ctlNeed = ctlKindNeed(hsmtText);
+  const ctlRankOf = (model) => CM.ctlRank(model, CM.kindOf(ctlKinds, model), ctlNeed);
   // The other controllers of c's make, each scored with its best modules: [{ model, make, kind, step, met, ..., offeredAs +
   // offeredBy | notOffered }], and the main controller's own pair.
   const ctlCands = (c, names) => {
@@ -4167,7 +4171,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       seen.add(`sheet:${CAT.keyOf(model)}`);
       const bp = CM.bestPair(names, list, compatOf(x.model, list), modFacts);
       out.push({ model, ...(how.notOffered ? { notOffered: true, label: CM.CTL_ALT_LABEL } : { offeredAs: x.model, ...(how.by ? { offeredBy: how.by } : {}) }), make: x.brand,
-        kind: CM.kindOf(ctlKinds, model), step: CM.ctlStep(model), ...bp, parts: undefined });
+        kind: CM.kindOf(ctlKinds, model), step: ctlRankOf(model), ...bp, parts: undefined });
     };
     const same = (y) => y.model && (!brand || norm(y.brand) === norm(brand));
     for (const x of CAT.controllersIn(c.controller.src?.line || "").filter(same)) tryAlt(x, { by: c.controller.src?.supplierId });
@@ -4194,7 +4198,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     const step = (a) => (a.step == null ? Infinity : a.step);
     // Not a higher step than the main controller when it only equals it (điều phối 20/11/2026: DSE8620 / HGM9510 / InteliGen
     // beside a DSE7320 / HGM6120 / AMF25 that does as well).
-    const mainStep = CM.ctlStep(ctlModelOf(c.controller)), up = (a) => a.step != null && mainStep != null && a.step > mainStep && a.met <= (mainPair?.met || 0);
+    const mainStep = ctlRankOf(ctlModelOf(c.controller)), up = (a) => a.step != null && mainStep != null && a.step > mainStep && a.met <= (mainPair?.met || 0);
     const alts = out.filter((a) => a.met >= floor && !up(a) && (!ctlAmf || a.kind === "amf" || !a.kind))
       .sort((a, b) => b.met - a.met || (a.notOffered ? 1 : 0) - (b.notOffered ? 1 : 0) || step(a) - step(b));
     if (!alts.length) return;
@@ -4208,7 +4212,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
   // controller check of the copy starts "chưa rõ" and only what the code can score is scored. When the configuration's genset
   // row is of another supplier (IB2600603983 08:52Z: B825E5 of agg-fuzhou, DSE7420 of voltgent), the copy takes the genset of
   // the offering supplier's own row, or none, and its genset checks start "chưa rõ" too: they were read on the other row.
-  const ctlNeed = ctlKindNeed(hsmtText);
+  // (ctlNeed: above, beside ctlKinds.)
   // The copy of c with another controller: its controller checks all "chưa rõ", its other checks as they are.
   // `rowOf`: the offering supplier's engine row, when the copy leaves a genset row of another supplier.
   const twinCopy = (c, { controller, suppliers, note, gap, by, rowOf: u = null, weaker = false }) => {
@@ -4297,19 +4301,23 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
   // Chiều ngược (Khoa 21/11/2026 "có"): the agent's main controller is one a supplier offers, and the lowest of that make that
   // meets EVERY communication function of the HSMT with its best module (the table "Bộ điều khiển thấp nhất đủ yêu cầu theo
   // code") is another one → the copy with that lowest controller, from the maker's datasheet ("NCC chưa chào") unless a
-  // supplier of the configuration offers it. No function list in the HSMT, no such table, no copy. The lowest one's kind
-  // must read as the HSMT asks (unread: no copy); a main controller that meets all at the same or a lower step, or whose
-  // step cannot be compared, stays alone.
+  // supplier of the configuration offers it. No function list in the HSMT, no such table, no copy. When the HSMT asks a kind,
+  // only controllers whose kind reads as that kind can be the copy: one whose kind the datasheet does not give is passed over and
+  // the next one tried (bdk-bac-theo-so-model, Khoa 11/12/2026 "giữ cả ba": before, the lowest one unread gave no copy at all — the shared
+  // DSE4310/20 sheet, DSE4320 unread, took the DSE4520 MKII copy away from IB2600601812; DSE4320 now reads as AMF from the sheet's
+  // left column, CM.ctlKinds rule (d), so it is the copy there). Steps are CM.ctlRank (a synchronising
+  // unit after the others unless the HSMT asks for it; the newer generation first). A main controller that meets all at the same
+  // or a lower step, or whose step cannot be compared, stays alone.
   const ctlLowTwinOf = (c) => {
     if (!c.controller?.model || c.controller.src?.kind === "maker" || !c.engine?.model) return null;
     const names = hsmtCommNames(hsmtText || "");
     if (!names.length) return null;
     const { out, mainPair } = ctlCands(c, names), step = (a) => (a.step == null ? Infinity : a.step);
     const fits = (kind) => (ctlNeed === "sync" ? kind === "sync" : ctlNeed === "amf" ? !kind || kind === "amf" : true);
-    const pick = out.filter((a) => fits(a.kind) && a.met === names.length).sort((a, b) => step(a) - step(b) || (a.notOffered ? 1 : 0) - (b.notOffered ? 1 : 0))[0];
-    if (!pick || (ctlNeed && pick.kind !== ctlNeed)) return null;
+    const pick = out.filter((a) => (ctlNeed ? a.kind === ctlNeed : true) && a.met === names.length).sort((a, b) => step(a) - step(b) || (a.notOffered ? 1 : 0) - (b.notOffered ? 1 : 0))[0];
+    if (!pick) return null;
     const mainModel = ctlModelOf(c.controller), mainSheet = factsOf(c, "controller").find((f) => f.version)?.version || mainModel;
-    const mainStep = CM.ctlStep(mainSheet);
+    const mainStep = CM.ctlRank(mainSheet, CM.kindOf(ctlKinds, mainSheet) || CM.kindOf(ctlKinds, mainModel), ctlNeed);
     if (mainPair?.met === names.length && fits(CM.kindOf(ctlKinds, mainSheet) || CM.kindOf(ctlKinds, mainModel)) && (pick.step == null || mainStep == null || pick.step >= mainStep)) return null;
     let src, model = pick.model, by = [];
     if (pick.notOffered) {

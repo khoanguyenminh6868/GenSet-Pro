@@ -243,12 +243,12 @@ const vals = (model, fid) => (FEAT.get(model) || []).filter((x) => x.fid === fid
 
 test("soát #1356: tờ chung xx10/20 chỉ xx20 có mains_failure; mô-đun tương thích / modem ngoài / PC, PLC không là chức năng", () => {
   for (const e of SHEET_MODEL_DROP) assert.ok(!vals(e.model, e.fid).some((x) => x.src.supplierId === e.supplierId && x.src.n === e.n), `${e.model} ${e.fid}`);
-  for (const m of ["DSE6010", "DSE7410"]) assert.equal(has(m, "mains_failure"), false, m);
-  for (const m of ["DSE6020", "DSE7420"]) assert.equal(has(m, "mains_failure"), true, m);
+  for (const m of ["DSE4310", "DSE4410", "DSE4510", "DSE6010", "DSE7410"]) assert.equal(has(m, "mains_failure"), false, m);
+  for (const m of ["DSE4320", "DSE4420", "DSE4520", "DSE6020", "DSE7420"]) assert.equal(has(m, "mains_failure"), true, m);
   for (const [m, fids] of [["DSE8003", ["load_sharing"]], ["DSE8004", ["load_sharing", "synchronising", "auto_start_stop"]], ["DSE8005", ["load_sharing", "load_demand"]], ["DKG317", ["plc", "cellular_sms"]], ["DSE7510", ["ethernet", "cellular_sms"]]]) {
     for (const f of fids) assert.equal(has(m, f), false, `${m} ${f}`);
   }
-  for (const m of ["DSE7420", "DSE7450", "DSE8620", "DSE8660"]) assert.equal(has(m, "cellular_sms"), false, m);
+  for (const m of ["DSE5510", "DSE7420", "DSE7450", "DSE8620", "DSE8660"]) assert.equal(has(m, "cellular_sms"), false, m);
   // Chức năng của chính sản phẩm vẫn giữ.
   for (const [m, f] of [["DSE8003", "ethernet"], ["DSE8004", "rs485"], ["DSE7420", "plc"], ["DKG317", "rs232"]]) assert.equal(has(m, f), true, `${m} ${f}`);
 });
