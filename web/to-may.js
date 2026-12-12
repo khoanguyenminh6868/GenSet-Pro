@@ -4,7 +4,7 @@
 // Hai nguồn, không trộn trong cùng một ô:
 //   - DANH SÁCH (tìm, lọc, bảng) dựng từ danh mục đã có trên máy (web/catalog.js build, catalog-worker.js giữ ở IndexedDB): 0 byte tải
 //     thêm. `indexOf` đi các dòng y như bản chuẩn đi (suppliers/spec-standard.mjs standardOf, phần "Genset rows"): cùng khoá
-//     "<NCC>|gensetKeyOf(tên)" (keyOf giữ dấu chấm giữa hai chữ số), cùng cách đếm một dòng một lần, cùng mục công suất / tần số / động cơ / đầu phát. Số trên danh sách =
+//     "<NCC>|gensetKeyOf(tên)" (keyOf giữ dấu chấm giữa hai chữ số; model nhiều động cơ thêm "@<động cơ>", xem configsOf), cùng cách đếm một dòng một lần, cùng mục công suất / tần số / động cơ / đầu phát. Số trên danh sách =
 //     số của bản chuẩn (kiểm bằng suppliers/tab-to-may-so.mjs trên mọi model, khi bản chuẩn cùng dấu với dữ liệu NCC).
 //   - CHI TIẾT đọc bản chuẩn spec_std (doc `genset:<NCC>`) của ĐÚNG một model qua api/specstd.js ?part=genset&sid=&key= (tải theo
 //     model, không tải cả bản chuẩn: Supabase Free, egress 5 GB / tháng). Mọi trường của bộ trường tổ máy (suppliers/spec-fields.json),
@@ -62,26 +62,62 @@
   // cat = { engines, alternators, gensets } của GenbidCatalog.build; keyOf = GenbidCatalog.gensetKeyOf (khoá tổ máy). Trả mảng dòng, thứ tự khoá.
   // Một dòng nguồn (NCC, n, bảng, dòng, tên tổ máy) đếm MỘT lần dù có cả bản ghi động cơ lẫn đầu phát; bản ghi vai kia chỉ thêm
   // model của vai đó (như `seen` của standardOf).
+  // Một dòng tổ máy = NCC + model + động cơ (to-may-tach-dong-co, Khoa 12/12/2026): khoá động cơ của MỘT dòng nguồn là các khoá
+  // bản ghi động cơ (catalog.js keyOf, đã gộp cách viết) đọc từ đúng dòng đó, xếp và nối bằng "+" ("" = dòng không có bản ghi động cơ:
+  // bảng không ghi mã, ô động cơ không đọc ra mã). Model có từ 2 khoá động cơ khác nhau thì mỗi khoá một dòng, khoá `<model>@<động cơ>`,
+  // dòng không có động cơ thành `<model>@-`; model chỉ một (hoặc không) khoá động cơ giữ khoá cũ `<model>` và gộp chung như trước.
+  // BẢN SAO luật của suppliers/spec-standard.mjs (phần "Genset rows"): sửa một bên thì sửa bên kia, chạy suppliers/tab-to-may-so.mjs.
+  const NO_ENGINE = "-";
+  // Chữ của cấu hình gom dòng không có bản ghi động cơ: dòng có thể ghi động cơ mà bộ đọc chưa ra mã (kaichen KCC350GF: ô
+  // "Chongqing Cummins NTA855-G2A" ở cột đầu phát), nên không viết "nguồn không ghi động cơ".
+  const NO_ENGINE_TEXT = "Không có mã động cơ đọc được";
+  const NO_ENGINE_TIP = "Các dòng bảng của model này không ghi mã động cơ, hoặc ô động cơ chưa đọc ra mã: để riêng, không gán vào động cơ nào";
+  const rowIdOf = (u, name) => JSON.stringify([u.supplierId, u.n ?? null, u.table ?? null, u.row ?? null, name]);
+  // items: [[bản ghi, use, fromGensets, tên tổ máy, id dòng, khoá model]] của mọi use có tên tổ máy (tính id / khoá MỘT lần).
+  // → cfgOf(item) = { key (khoá cấu hình trong NCC), eng (khoá động cơ, "" = không có), split (model có > 1 cấu hình), n (số cấu hình) }
+  // (Một lượt tra Map mỗi use: tab dựng danh sách trên luồng trang, máy chậm.)
+  function configsOf(items) {
+    const rowEng = new Map(), byModel = new Map();
+    for (const it of items) if (it[1].kind === "engine") { const s = rowEng.get(it[4]); if (!s) rowEng.set(it[4], [it[0].key]); else if (!s.includes(it[0].key)) s.push(it[0].key); }
+    for (const it of items) {
+      const s = rowEng.get(it[4]), mk = `${it[1].supplierId}|${it[5]}`;
+      const eng = !s ? "" : s.length === 1 ? s[0] : s.slice().sort().join("+");
+      let m = byModel.get(mk);
+      if (!m) byModel.set(mk, (m = { engs: new Set(), none: false }));
+      if (eng) m.engs.add(eng); else m.none = true;
+      it[6] = eng; it[7] = m;
+    }
+    return (it) => {
+      const eng = it[6], m = it[7];
+      if (m.engs.size <= 1) return { key: it[5], eng, split: false, n: 1 };
+      return { key: `${it[5]}@${eng || NO_ENGINE}`, eng, split: true, n: m.engs.size + (m.none ? 1 : 0) };
+    };
+  }
   function indexOf(cat, keyOf) {
-    const sets = new Map(), seen = new Map();
+    const sets = new Map(), seen = new Map(), items = [];
+    for (const [list, from] of [[cat.engines, false], [cat.alternators, false], [cat.gensets, true]]) for (const e of list || []) for (const u of e.uses) {
+      const name = u.kind === "genset" ? u.model : u.genset;
+      if (name) items.push([e, u, from, name, rowIdOf(u, name), keyOf(name)]);
+    }
+    const cfgOf = configsOf(items);
     const pushUniq = (list, x, k) => { if (!list.some((y) => k(y) === k(x))) list.push(x); };
     const role = (r, e, u) => {
       if (!(u.kind !== "genset" && u.model)) return;
       const list = u.kind === "engine" ? r.engines : r.alternators;
       pushUniq(list, { model: u.model, key: e.key, make: e.make || "" }, (y) => joinKey(y.model));
     };
-    const add = (e, u, fromGensets) => {
-      const name = u.kind === "genset" ? u.model : u.genset;
-      if (!name) return;
-      const id = JSON.stringify([u.supplierId, u.n ?? null, u.table ?? null, u.row ?? null, name]);
-      const key = keyOf(name), sk = `${u.supplierId}|${key}`, vai = u.kind !== "genset" && u.model ? u.kind : null;
+    const add = (it) => {
+      const [e, u, fromGensets, name, id, mkey] = it;
+      const c = cfgOf(it), key = c.key, sk = `${u.supplierId}|${key}`, vai = u.kind !== "genset" && u.model ? u.kind : null;
       if (seen.has(id)) {
         if (vai && !seen.get(id).has(vai)) { seen.get(id).add(vai); role(sets.get(sk), e, u); }
         return;
       }
       seen.set(id, new Set([vai]));
       let r = sets.get(sk);
-      if (!r) sets.set(sk, (r = { id: sk, sid: u.supplierId, key, model: name, power: [], freq: [], engines: [], alternators: [], engineMakes: [], rows: 0, noCode: false, uses: [] }));
+      // mkey / mid: khoá MODEL (không động cơ) — link cũ `<NCC>|<model>` mở các cấu hình của model; eng: khoá động cơ của cấu hình;
+      // split: model có nhiều cấu hình; configs: số cấu hình của model; noEngine: cấu hình gom dòng không có động cơ của model đã tách.
+      if (!r) sets.set(sk, (r = { id: sk, sid: u.supplierId, key, mkey, mid: `${u.supplierId}|${mkey}`, eng: c.eng, split: c.split, configs: c.n, noEngine: c.split && !c.eng, model: name, power: [], freq: [], engines: [], alternators: [], engineMakes: [], rows: 0, noCode: false, uses: [] }));
       r.rows++;
       r.uses.push(u); // dòng nguồn của tổ máy (chi tiết: "Các dòng bảng ghi tổ máy này"); không chép
 
@@ -97,9 +133,7 @@
         if (via) r.makeVia = via;
       }
     };
-    for (const e of cat.engines || []) for (const u of e.uses) add(e, u, false);
-    for (const e of cat.alternators || []) for (const u of e.uses) add(e, u, false);
-    for (const e of cat.gensets || []) for (const u of e.uses) add(e, u, true);
+    items.forEach(add);
     const out = [...sets.values()];
     for (const r of out) {
       for (const m of r.engines) for (const x of m.make.split(" / ").filter(Boolean)) if (!r.engineMakes.includes(x)) r.engineMakes.push(x);
@@ -108,15 +142,20 @@
     return out.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
   }
   // Ô chọn: NCC (số model), hãng động cơ (số model; "—" = nguồn không ghi hãng / không có động cơ).
+  // Số đếm là số MODEL (NCC + model, không tính động cơ), không phải số dòng cấu hình: một model hai động cơ đếm một.
   function facetsOf(rows) {
-    const sup = new Map(), make = new Map();
+    const sup = new Map(), make = new Map(), seenSup = new Set(), seenMake = new Set();
     for (const r of rows) {
-      sup.set(r.sid, (sup.get(r.sid) || 0) + 1);
-      for (const m of r.engineMakes.length ? r.engineMakes : ["—"]) make.set(m, (make.get(m) || 0) + 1);
+      const mid = r.mid || r.id;
+      if (!seenSup.has(mid)) { seenSup.add(mid); sup.set(r.sid, (sup.get(r.sid) || 0) + 1); }
+      for (const m of r.engineMakes.length ? r.engineMakes : ["—"]) if (!seenMake.has(`${mid}\u0000${m}`)) { seenMake.add(`${mid}\u0000${m}`); make.set(m, (make.get(m) || 0) + 1); }
     }
     const by = (m) => [...m].sort((a, b) => (a[0] === "—") - (b[0] === "—") || b[1] - a[1] || (a[0] < b[0] ? -1 : 1));
     return { suppliers: by(sup), makes: by(make) };
   }
+  // Hai con số của một danh sách: model (NCC + model) và dòng cấu hình (NCC + model + động cơ).
+  const countsOf = (rows) => ({ models: new Set(rows.map((r) => r.mid || r.id)).size, configs: rows.length });
+  const countText = (rows) => { const c = countsOf(rows); return c.configs === c.models ? `${c.models} model` : `${c.models} model · ${c.configs} cấu hình theo động cơ`; };
   // Bộ lọc: q (model tổ máy / động cơ / đầu phát), sup, make, freq, power + unit ("kva" | "kw") + rating ("" | "prime" | "standby"):
   // tổ máy có mức công suất (cùng đơn vị, không quy đổi) từ mức cần đến cao hơn 35 %, như ô "Tổ máy cần" của Danh mục.
   function matches(r, f) {
@@ -159,11 +198,14 @@
       const eng = r.engines.length ? r.engines.map((m) => `<div>${m.make ? `${esc(m.make)} ` : ""}<b>${esc(m.model)}</b></div>`).join("")
         : r.engineMakes.length ? `<div>${esc(r.engineMakes.join(", "))}</div>${r.makeVia ? `<div class="muted small">theo ${esc(r.makeVia)}</div>` : ""}`
         : r.noCode ? '<span class="muted">Nguồn không ghi hãng</span>' : '<span class="muted">—</span>';
-      return `<tr class="tmrow" ${open}><td><b class="hlname">${esc(r.model)}</b>${r.noCode ? '<div><span class="chip mut" title="Bảng của nhà cung cấp ghi tổ máy mà không ghi mã động cơ: chỉ để xem, Gợi ý cấu hình chưa dùng">bảng không ghi mã động cơ</span></div>' : ""}</td>`
+      const engCell = r.noEngine ? `<div class="muted" title="${esc(NO_ENGINE_TIP)}">${esc(NO_ENGINE_TEXT)}</div>${r.engineMakes.length ? `<div class="small">${esc(r.engineMakes.join(", "))}</div>` : ""}` : eng;
+      // Model nhiều động cơ: mỗi động cơ một dòng; nhãn nói rõ đây là một trong N cấu hình của cùng model.
+      const cfg = r.split ? `<div><span class="chip mut tmcfg" title="Model này có ${r.configs} cấu hình khác động cơ, mỗi cấu hình một dòng; công suất, thông số của dòng chỉ lấy từ các dòng bảng ghi đúng động cơ đó">một trong ${r.configs} cấu hình theo động cơ</span></div>` : "";
+      return `<tr class="tmrow" ${open}><td><b class="hlname">${esc(r.model)}</b>${cfg}${r.noCode ? '<div><span class="chip mut" title="Bảng của nhà cung cấp ghi tổ máy mà không ghi mã động cơ: chỉ để xem, Gợi ý cấu hình chưa dùng">bảng không ghi mã động cơ</span></div>' : ""}</td>`
         + (showSup ? `<td data-l="Nhà cung cấp" class="small">${esc(env.supName ? env.supName(r.sid) : r.sid)}</td>` : "")
         + `<td data-l="Công suất" class="small">${pw.length ? pw.map((x) => `<div>${esc(x.label)}: <b>${esc(x.text)}</b></div>`).join("") : '<span class="muted">bảng không ghi công suất</span>'}</td>`
         + `<td data-l="Tần số" class="small">${r.freq.length ? esc(r.freq.map((x) => `${x} Hz`).join(", ")) : "—"}</td>`
-        + `<td data-l="Động cơ" class="small">${eng}</td>`
+        + `<td data-l="Động cơ" class="small">${engCell}</td>`
         + `<td data-l="Đầu phát" class="small">${r.alternators.length ? r.alternators.map((m) => `<div>${m.make ? `${esc(m.make)} ` : ""}<b>${esc(m.model)}</b></div>`).join("") : '<span class="muted">—</span>'}</td>`
         + `<td data-l="Số dòng" class="small">${r.rows}</td></tr>`;
     };
@@ -305,7 +347,7 @@
   // Số giá trị bản chuẩn mà chi tiết vẽ (mỗi mục một dòng): suppliers/tab-to-may-so.mjs so với số mục của doc trên mọi model.
   const shownCount = (std) => FIELDS.reduce((a, f) => a + itemsOf(f.id, std?.fields?.[f.id]).length, 0);
 
-  const api = { FIELDS, SECTIONS, RATING, ENCLOSURE, ENC_NONE, MISSING, joinKey, indexOf, facetsOf, matches, sortRows, powerLines, listHtml, condText, valueText, itemsOf, detailHtml, shownCount, esc, num };
+  const api = { FIELDS, SECTIONS, RATING, ENCLOSURE, ENC_NONE, MISSING, NO_ENGINE, NO_ENGINE_TEXT, joinKey, configsOf, indexOf, facetsOf, countsOf, countText, matches, sortRows, powerLines, listHtml, condText, valueText, itemsOf, detailHtml, shownCount, esc, num };
   root.GenbidToMay = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   Object.assign(api, extra); // ba-viec-man-hinh: dòng riêng, không sửa dòng `api` (nhánh khác cũng sửa dòng đó)
