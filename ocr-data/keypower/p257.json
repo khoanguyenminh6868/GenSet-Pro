@@ -1659,6 +1659,7 @@
     "value": "IP23",
     "src": "web: Protection grade"
    }
-  }
+  },
+  "pending": {}
  }
 }

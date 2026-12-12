@@ -1655,6 +1655,11 @@
     "value": "IP23",
     "src": "web: Protection grade"
    }
+  },
+  "pending": {
+   "coolantPlain": [
+    "1L"
+   ]
   }
  }
 }
