@@ -676,8 +676,11 @@
     if (/^[\d.,~\-–/\s]+(hz|rpm|r\/min|v|vac|kv|l|ltr|kg|kgs|mm|kw|kva|kwe|db|dba|a|%|cc|ml|g\/kwh|g\/kw\.h|l\/h|l\/jam|hp|ps|nm|°c|h|hrs?)$/i.test(s) || (/\d\s?cc$/i.test(s) && !DOOSAN_DP.test(s))) return false;
     // A standard / class / emission word in front ("GB/T 2820", "BS 5514", "IP23", "Tier 3") is not a model; the same letters
     // joined by "-" to a letter are a maker's own model prefix ("GB-P10" gb-power, "BS-YT94" tesla-fujian, "BS-H2000iS" bison;
-    // 45-ncc-0-model, 13/12/2026: no standard of cn/ is written "GB-<letter>" / "BS-<letter>").
-    if (/^(ip|class|euro|tier|stage|china|epa|iso|en|iec|ce|non-road|cn|eu)\b|^(gb|bs)\b(?!-[a-z])/i.test(s) || /^(ip|f|h)\d{1,2}$/i.test(s)) return false;
+    // 45-ncc-0-model, 13/12/2026: no standard of cn/ is written "GB-<letter>" / "BS-<letter>"). A standard written with "-" in place
+    // of "/" or " " is still a standard: "GB-T 2820", "GB-T2820", "GB-Z 25", "GB-J 16", "BS-EN 60034", "BS-ISO 8528", "BS-IEC …"
+    // (soat-1539 L1): the letter group after "-" is T / Z / J / EN / ISO / IEC standing alone (followed by a digit, a space, a dot
+    // or the end), not the start of a longer letter prefix.
+    if (/^(ip|class|euro|tier|stage|china|epa|iso|en|iec|ce|non-road|cn|eu)\b|^(gb|bs)\b(?!-(?!(?:t|z|j|en|iso|iec)(?![a-z]))[a-z])/i.test(s) || /^(ip|f|h)\d{1,2}$/i.test(s)) return false;
     if (/^\d{1,2}\s*[lv](\/|$|\s)|^[lv]\s?\d{1,2}$|^\d{1,2}[lv]\/|\/na$|^in-?line/i.test(s)) return false;
     if (/^(n\/a|na|tbd|\d+p)$/i.test(s) || (!ctl && CONTROLLER.test(s))) return false;
     // Cells that are a duration, a pressure, a weight, a count of wheels, a rating written as a model, a standard or a
@@ -2276,6 +2279,36 @@
     // "GPE-125EH-3" while their sheet writes "GPE-75EH" / "GPE-125EH": which one the set is called is not known, no genset name.
     { supplierId: "gillette-generators", re: /^((?:GPE|GPED|EVTD)-\d+[A-Z]+(?:-3)?) - Gillette Generators$/, dropAlt: true, inRows: true },
   ];
+  // The first cell of these tables is the genset's own model even when it is shaped like a controller code (isCode `ctl`): Honny
+  // names its sets "HGM550E" / "HGM1000E" under "机组 型号" (honny-dongguan n101–n103; 45-ncc-0-model). An explicit list of supplier + n
+  // + header line (soat-1539 L5, 12/12/2026), not a rule on the title: another supplier's "机组型号" column holding a SmartGen code
+  // stays a controller.
+  const CTL_GENSET_TABLES = [
+    { supplierId: "honny-dongguan", n: [101, 102, 103], header: "| 机组 型号 | 备用 容量 (kVA) | 常用 容量 (kVA) | 备用 功率 (kW) | 常用 功率 (kW) | 燃油 消耗 (L) | 额定 电流 (A) | 发动机 型号 | 备用 功率 (kW) | 常用 功率 (kW) | 缸数 | 缸径 | 行程 | 排量 (A) | 压缩比 | 发电机 型号 | 机组尺寸(mm) | 重量" },
+  ];
+  // A row whose genset power is far above every figure other suppliers give for the same engine (soat-1539 L3, điều phối
+  // 12/12/2026): the record keeps the source's words and figures (tab Tổ máy shows them), but is flagged `powerDoubt` ("cần xác
+  // nhận"): row-flags gives it the reason `doubt` (level "drop": out of Gợi ý cấu hình until Khoa allows the row, shown under
+  // "Dòng nghi sai"), and `finish` leaves its power out of the engine's kW / kVA range. Not a guess at the cause (two engines, a
+  // typo, 60 Hz): the page does not say. An explicit list of supplier + n + genset + the row word for word, not a rule.
+  const POWER_DOUBT = (() => {
+    const tw = (genset, kw, engine, others) => ({ supplierId: "taylor-power", n: 102, genset,
+      line: `| ${genset} kW: ${kw} Engine: Volvo, ${engine}, Turbocharged Inline 6 Cylinder Download Spec | ${genset} | ${kw} | Volvo, ${engine}, Turbocharged Inline 6 Cylinder | Download`,
+      khoa: "điều phối 12/12/2026 (soat-1539 L3)", why: `[taylor-power n102] tổ máy ${genset} ghi ${kw} kW trên Volvo ${engine}; NCC khác ghi ${engine} ${others}: cần xác nhận (nguồn không ghi tần số, không ghi số động cơ)` });
+    return [
+      tw("TM704", 704, "TWD1683GE", "528–616 kW"),
+      tw("TM1000", 1000, "TWD1672GE", "504–555 kW"),
+      tw("TM1250", 1250, "TWD1683GE", "528–616 kW"),
+    ];
+  })();
+  function powerDoubts(s, list) {
+    const xs = POWER_DOUBT.filter((x) => x.supplierId === s.id);
+    if (!xs.length) return list;
+    return list.map((o) => {
+      const x = xs.find((y) => y.n === o.n && o.genset && keyOf(o.genset) === keyOf(y.genset) && String(o.line || "").trim() === y.line);
+      return x ? { ...o, powerDoubt: { why: x.why, khoa: x.khoa } } : o;
+    });
+  }
   const titleGensetOf = (s, t) => {
     for (const x of TITLE_GENSET) if (x.supplierId === s.id) {
       const m = String(t?.title || "").match(x.re);
@@ -2651,7 +2684,8 @@
         for (const h of (t.header || []).map(cellsOf)) if (h.length === n) h.forEach((x, i) => GEN_TITLE.test(x.trim()) && js.add(i));
         return js.size === 1 ? [...js][0] : -1;
       };
-      const genTitle0 = (t.header || []).some((h) => GEN_TITLE.test(String(cellsOf(h)[0] || "").trim()));
+      // Explicit list (soat-1539 L5): only the tables of CTL_GENSET_TABLES (supplier + n + header line), not every first title "机组型号".
+      const genTitle0 = CTL_GENSET_TABLES.some((x) => x.supplierId === s.id && x.n.includes(+t0.n) && (t0.header || []).includes(x.header));
       t.rows.forEach((line, ri) => {
         // A note after the code ("1104C-44TAG2 made in china", "4BTA3.9-G2 （ QC58/67E ）") makes the cell
         // fail isCode and the next code (the alternator) would be read as the engine: drop the note.
@@ -2704,9 +2738,8 @@
         const twinRow = cells.some((c) => twinCell(c));
         if (twinRow && TWIN_ENGINE_SUPPLIERS.includes(s.id)) cells.forEach((c, i) => { const m = twinCell(c); if (m) { twin.push({ i, units: +m[1], text: c }); cells[i] = m[2]; } });
         // A kVA / kW misread with a look-alike letter ("3S0", "312.S" in vantek) is a figure, not a model (ocrFig).
-        // The first cell under a first title "机组型号" / "Genset model" (GEN_TITLE) is the set's own model even when it is shaped like a
-        // controller code: Honny names its sets "HGM550E" / "HGM1000E" (honny-dongguan n101–n103; SmartGen's HGM controllers never
-        // stand in that column). 45-ncc-0-model, 13/12/2026.
+        // The first cell of a CTL_GENSET_TABLES table is the set's own model even when it is shaped like a controller code: Honny
+        // names its sets "HGM550E" / "HGM1000E" (honny-dongguan n101–n103). 45-ncc-0-model, 13/12/2026; list: soat-1539 L5.
         const ctlGenset = (i) => i === 0 && genTitle0 && isCode(cells[0], { ctl: true });
         const codes = cells.map((c, i) => (!ocrFig(cells, i) && !JUNK_CELL.test(c.trim()) && (isCode(c) || ctlGenset(i) || brandedCode(c, ENGINE_BRANDS) || brandedCode(c, ALT_BRANDS)) ? i : -1)).filter((i) => i >= 0);
         if (!codes.length) return;
@@ -2863,7 +2896,7 @@
       if (f) { o.fuel = f.fuel; o.fuelFrom = f.from; o.fuelWhy = f.why; }
     }
     if (notes) silentRows(s, out, notes, note);
-    return titleGensets(s, meccaFreq(s, altMakeAsk(mergeRepeats(splitEngineCells(s, namedPower(s, tableDrops(s, rowExceptions(s, comboCyls(s, headingDoubts(s, columnSpecs(s, out, note)), note), note), note), note), note)))));
+    return powerDoubts(s, titleGensets(s, meccaFreq(s, altMakeAsk(mergeRepeats(splitEngineCells(s, namedPower(s, tableDrops(s, rowExceptions(s, comboCyls(s, headingDoubts(s, columnSpecs(s, out, note)), note), note), note), note), note))))));
   }
   // A machine row (a code cell + at least two figures) of a table that DID give records, which gave none and was not said anywhere
   // (buoc-3-p2, "dòng bị bỏ phải ghi note": kaihua "P086T1-1", fengmao "U I224D", ettes "1104C-44TAG1/ 1104D-E44TAG 1 ★", jianghao
@@ -6824,10 +6857,18 @@
   // unchanged (the web builds again on every change of state.supplier, which keeps the objects of the suppliers that did
   // not change).
   const rowsMemo = new WeakMap();
+  // The line a row's controllers are read from: in a CTL_GENSET_TABLES table the first cell is the genset's model ("HGM1000E EA",
+  // honny-dongguan), not a SmartGen controller, so it is left out (soat-1539 L4, 12/12/2026: 36 "HGM…" of honny were in the
+  // controller tab); every other cell of the row is read as before. Only the tables of that list.
+  const ctlLineOf = (s, o) => {
+    const t = (s.specTables || [])[o.table];
+    if (!t || !CTL_GENSET_TABLES.some((x) => x.supplierId === s.id && x.n.includes(+t.n) && (t.header || []).includes(x.header))) return o.line;
+    return "| " + cellsOf(o.line).slice(1).join(" | ");
+  };
   const rowsOf = (s) => {
     if (!rowsMemo.has(s)) {
       const rows = fromSupplier(s);
-      rowsMemo.set(s, { rows, ctrls: rows.map((o) => (o.kind === "engine" && o.line ? controllersIn(o.line) : [])), gensets: gensetsOf(s) });
+      rowsMemo.set(s, { rows, ctrls: rows.map((o) => (o.kind === "engine" && o.line ? controllersIn(ctlLineOf(s, o)) : [])), gensets: gensetsOf(s) });
     }
     return rowsMemo.get(s);
   };
@@ -6925,7 +6966,8 @@
     };
     const finish = (e) => {
       const kva = [], kw = [];
-      for (const u of e.uses) for (const p of Object.values(u.power || {})) { if (p.kVA) kva.push(p.kVA); if (p.kW) kw.push(p.kW); }
+      // A row flagged `powerDoubt` (POWER_DOUBT, soat-1539 L3) keeps its power on the row, but does not widen the model's range.
+      for (const u of e.uses) if (!u.powerDoubt) for (const p of Object.values(u.power || {})) { if (p.kVA) kva.push(p.kVA); if (p.kW) kw.push(p.kW); }
       // Other figures, grouped by kind: each distinct value with how many rows give it. An alternator does not
       // show engine figures and an engine not alternator ones; genset figures (fuel, noise, size...) go with both.
       const specs = new Map();

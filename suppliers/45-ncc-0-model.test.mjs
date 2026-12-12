@@ -24,6 +24,9 @@ const models = (ids) => TM.indexOf(CAT.build(ids.map(sup)), CAT.gensetKeyOf);
 test("isCode: GB- / BS- + chữ là model, tiêu đề chuẩn thì không", () => {
   for (const c of ["GB-P10", "GB-P12.5", "GB-DA17.5", "BS-YT94", "BS-YC1000"]) assert.equal(CAT.isCode(c), true, c);
   for (const c of ["GB/T 2820", "GB 755", "BS 5514", "BS EN 60034", "IP23", "Tier 3", "EN-12601"]) assert.equal(CAT.isCode(c), false, c);
+  // soat-1539 L1: tiêu chuẩn viết bằng "-" thay "/" vẫn là tiêu chuẩn.
+  for (const c of ["GB-T 2820", "GB-T2820", "GB-T 2820.1", "GB-Z 25", "GB-J 16", "BS-EN 60034", "BS-EN60034", "BS-ISO 8528", "BS-EN 12601", "BS-IEC 60034", "gb-t 2820"]) assert.equal(CAT.isCode(c), false, c);
+  for (const c of ["GB-D100", "GB-C500", "GB-I20", "GB-YM30", "BS-YD50", "BS-R2000", "BS-H2000iS", "GB-TA50"]) assert.equal(CAT.isCode(c), true, c);
   assert.equal(CAT.isCode("HGM550E"), false); // vẫn là dạng bộ điều khiển ở mọi chỗ khác
 });
 
@@ -92,6 +95,30 @@ test("taylor-power: n101 / n102 đọc theo ô, n103 / n104 (ba tab nhiên liệ
   const ta55 = rs.find((o) => o.genset === "TA55P");
   assert.equal(ta55.model, "1104D-44TG1");
   assert.equal(ta55.power.rated.kW, 55);
+});
+
+test("soat-1539 L5: chỉ bảng của CTL_GENSET_TABLES; bảng honny chép sang NCC khác thì HGM… vẫn là bộ điều khiển", () => {
+  const s = sup("honny-dongguan"), other = { ...s, id: "honny-ban-sao" };
+  assert.ok(recs("honny-dongguan").some((o) => /^HGM/.test(o.genset || "")));
+  assert.ok(CAT.fromSupplier(other, []).every((o) => !/^HGM/.test(o.genset || "")));
+});
+
+test("soat-1539 L4: mã HGM… của honny (tên tổ máy) không vào danh mục Bộ điều khiển; HGM thật của SmartGen giữ", () => {
+  const b = CAT.build([sup("honny-dongguan")]);
+  assert.deepEqual(b.controllers.filter((c) => c.uses.some((u) => u.supplierId === "honny-dongguan")).map((c) => c.model), []);
+  assert.ok(b.engines.length > 0);
+  // Dòng của NCC khác ghi SmartGen vẫn ra bộ điều khiển (controllersIn không đổi).
+  assert.deepEqual(CAT.controllersIn("| 50kVA | SmartGen HGM6120N").map((c) => c.model), ["HGM6120N"]);
+});
+
+test("soat-1539 L3: taylor TM704 / TM1000 / TM1250 giữ chữ nguồn, mang powerDoubt, không kéo dải kW của động cơ", () => {
+  const s = sup("taylor-power"), rs = CAT.fromSupplier(s, []);
+  const doubt = rs.filter((o) => o.powerDoubt).map((o) => `${o.genset} ${o.model} ${o.power.rated.kW}`).sort();
+  assert.deepEqual(doubt, ["TM1000 TWD1672GE 1000", "TM1250 TWD1683GE 1250", "TM704 TWD1683GE 704"]);
+  for (const o of rs.filter((x) => x.powerDoubt)) assert.ok(o.line.includes(`| ${o.genset} | ${o.power.rated.kW} |`), o.line);
+  const e = CAT.build([s]).engines.find((x) => x.key === "TWD1683GE");
+  assert.ok(e.uses.some((u) => u.genset === "TM1250"), "dòng vẫn ở danh mục");
+  assert.equal(e.kw, null, `chỉ dòng nghi sai: không có dải kW (${JSON.stringify(e.kw)})`);
 });
 
 test("tab Tổ máy: 11 NCC có tổ máy", () => {
