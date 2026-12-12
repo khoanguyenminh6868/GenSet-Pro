@@ -1,6 +1,6 @@
 # Thêm trường chuẩn (Khoa duyệt 12/12/2026) — nghiệm thu
 
-**Kết luận:** làm xong 9 trường + điều kiện trần / vỏ của bồn, trên PR NHÁP #1484 (nhánh `claude/them-truong-chuan`, đầu nhánh `6036efec`).
+**Kết luận:** làm xong 9 trường + điều kiện trần / vỏ của bồn, trên PR NHÁP #1484 (nhánh `claude/them-truong-chuan`, đầu nhánh `09e6c781` (gộp main bca5fcea sau 6036efec; đo lại với main mới: top 30 vẫn 995 / 995 giống từng byte)).
 Không merge. Trường mới chỉ ở bản chuẩn và màn Thông số. Gợi ý cấu hình **không đổi**: đo `do-gop` top 30 gốc ↔ nhánh, cùng một bidhist, 995 / 995 lượt **giống từng byte**.
 - Số model trước → sau (bản chuẩn, `spec-standard --stats`): nhiệt độ khí xả 0 → 50 (62 giá trị) · lưu lượng khí xả 0 → 12 (24) · áp suất ngược 0 → 9 (9) ·
   lưu lượng khí nạp 0 → 75 (89) · gió làm mát két nước 0 → 5 (5) · công suất đề 0 → 17 (17) · dòng sạc 0 → 16 (16) · dải chỉnh điện áp (đầu phát) 0 → 1 (1) ·
