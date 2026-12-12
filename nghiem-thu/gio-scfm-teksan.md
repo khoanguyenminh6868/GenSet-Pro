@@ -17,7 +17,7 @@ Không đọc (thà trống): n151–154 (máy khí, ô "x m3/min" / "TBA kg/h" 
   1103A-33TG1, số dòng bị loại 22 → 23. Không dòng đổi điểm nào khác. Từng lượt: `gio-scfm-teksan-top30.tsv` (vào / ra / đổi chỗ).
 - `verify` 0 lỗi; `quality --check` đạt; `node --test suppliers/*.test.mjs` 2.791 đạt (2 ca cũ chụp "khảo sát chưa sửa" cập nhật); test mới `gio-scfm-teksan.test.mjs`.
 - `spec-value-check`: `alternator.air_flow` nay 11 giá trị scfm bị báo "sai" hai lần (đơn vị không trong m3/s, m3/min; ngoài dải 0,01–100). Chỉ báo cáo.
-- CI #1523 (fd4db677): web, server, suppliers, spec-diff xanh. Sau gộp main 47d770ff (có #1521): đầu 526747c9, test liên quan 295 đạt, tab-to-may-so 33.712 lệch 0.
+- CI #1523 xanh ở fd4db677 và ở đầu 526747c9 (sau gộp main 47d770ff, có #1521; không xung đột): test liên quan 295 đạt, tab-to-may-so 33.712 lệch 0.
 
 **Câu cần Khoa quyết (kèm đề xuất)**
 1. Top 30 đổi 180 / 1.039 lượt chỉ do đầu phát có thêm số gió scfm (đúng nguồn). Đề xuất: chấp nhận.
