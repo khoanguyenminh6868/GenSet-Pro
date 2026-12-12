@@ -2328,7 +2328,7 @@
       const url = ((s.sources || []).find((x) => x.n === t0.n) || {}).url || "";
       // Header lines the crawl lost (HEADER_LINES, buoc-3-r3): put back in front of the saved ones, for the reading only.
       const hl = headerLinesOf(s, t0);
-      const t = tidyTable(hl ? { ...t0, header: [...hl.add, ...(t0.header || [])] } : t0, (reason, detail) => note(t0, ti, null, reason, detail), url);
+      const t = tidyTable(hl ? { ...t0, header: [...hlAdd(hl, t0), ...(t0.header || [])] } : t0, (reason, detail) => note(t0, ti, null, reason, detail), url);
       const headerText = (t.header || []).join(" ");
       const title = String(t.title || "");
       const titleHead = title.split(/\s[|–-]\s|\|/)[0];
@@ -2399,6 +2399,13 @@
         return;
       }
       const sec = isLabelTable(t) ? null : sectionSheet(t);
+      // COLUMN_FIRST (bo-doc-4-ncc): the listed supplier's label table with models across is read as a table across (columnSheets,
+      // in verticalRecords), not here: here the frequency of each column is lost.
+      // Its engine part (the "Engine Model" line and the lines after it, up to the first consumption line "100% Prime power") is still
+      // read here, alone, as the engine table the crawl before saved on its own: the engines' own records (rated power) stay as they were.
+      const cfBlock = !sec && isLabelTable(t) ? columnFirstEngine(s, t) : null;
+      if (cfBlock === false) { note(t, ti, null, "bảng cột theo danh sách COLUMN_FIRST: không tách được phần động cơ", s.id); return; }
+      if (cfBlock) note(t, ti, null, "bảng cột theo danh sách COLUMN_FIRST: tổ máy đọc từng cột, phần động cơ đọc riêng", cfBlock[0]);
       if (sec || isLabelTable(t)) {
         // A page that lists several gensets one after the other ("Genset Model：SC700GFK" ... "Genset Model：SC85GFK",
         // supermaly): each "Genset Model" line starts a genset of its own.
@@ -2424,7 +2431,7 @@
         // the next engine line or the end): the same engine named again (acepow n123 "Engine Model: | AP292F" then "Engine Model | AP292F") and the tail of
         // "Engine Model: X" lines of related products after a page's own table (acepow) has none.
         const multiEng = !engSplit && famKinds.size >= 2 && eStarts.some((i, k) => k > 0 && (eStarts[k + 1] ?? t.rows.length) - i - 1 >= 3 && !eStarts.slice(0, k).some((j) => engLine(t.rows[j]) === engLine(t.rows[i])));
-        const blocks = sec ? [sec] : starts.length >= 2 ? starts.map((i, k) => t.rows.slice(i, starts[k + 1] ?? t.rows.length)) : engSplit ? eStarts.map((i, k) => t.rows.slice(i, Math.min(eStarts[k + 1] ?? t.rows.length, i + 4))) : [[...(t.header || []), ...t.rows]];
+        const blocks = cfBlock ? [cfBlock] : sec ? [sec] : starts.length >= 2 ? starts.map((i, k) => t.rows.slice(i, starts[k + 1] ?? t.rows.length)) : engSplit ? eStarts.map((i, k) => t.rows.slice(i, Math.min(eStarts[k + 1] ?? t.rows.length, i + 4))) : [[...(t.header || []), ...t.rows]];
         const merged = MERGED_CELL_TO.filter((x) => x.supplierId === s.id && x.n === t.n);
         const spans = COLUMN_SPAN.filter((x) => x.supplierId === s.id && x.n === t.n);
         const headKeys = HEADING_KEYS.filter((x) => x.supplierId === s.id && t.n >= x.from && t.n <= x.to);
@@ -2772,7 +2779,13 @@
     { supplierId: "hosem-power", n: 106, header: "| KW | KVA | Hz/ V | KW/RPM | LXWXH(mm) | (Kgs)", first: "A-WC16M", engine: 4,
       add: ["| Model | Rated power | Frenquency | Engine model | Power/Speed"] },
   ];
-  const headerLinesOf = (s, t) => HEADER_LINES.find((x) => x.supplierId === s.id && x.n === +t.n && String(t.header?.[0] ?? "").trim() === x.header && (cellsOf(t.rows?.[0] || "")[0] || "") === x.first) || null;
+  // A re-crawl that kept the LAST lost line (bo-doc-4-ncc, camda 12/12/2026: the saved header is now "| Genset Model | Standby power |
+  // …" over "| Open Type | kVA | kW | kVA | kW", the caption "…50Hz 3 phases+4 wires…" above it is still out of the table) matches the
+  // same entry: header[0] is the entry's last `add` line word for word and header[1] the entry's `header`; only the `add` lines
+  // before it are put back (hlAdd). Any other header lapses the entry as before.
+  const hlKept = (x, t) => String(t.header?.[0] ?? "").trim() === x.add[x.add.length - 1] && String(t.header?.[1] ?? "").trim() === x.header;
+  const headerLinesOf = (s, t) => HEADER_LINES.find((x) => x.supplierId === s.id && x.n === +t.n && (String(t.header?.[0] ?? "").trim() === x.header || hlKept(x, t)) && (cellsOf(t.rows?.[0] || "")[0] || "") === x.first) || null;
+  const hlAdd = (x, t) => (hlKept(x, t) ? x.add.slice(0, -1) : x.add);
   // Table captions that name the frequency (doc-hz-gtl, điều phối 25/11/2026). camda / mecca write "…50Hz 3 phases+4 wires…" /
   // "Powered by … 60HZ 220-480 V …" as a line of its own right above the table; the crawl kept it out of the saved table (header /
   // title), so those tables had no frequency. [supplier, n, the saved FIRST row word for word, the caption line word for word from
@@ -4919,10 +4932,10 @@
   function verticalRecords(s, already, note) {
     const out = [], tables = s.specTables || [];
     tables.forEach((t, ti) => {
-      if (!(t.rows || []).length || already.some((o) => o.table === ti)) return;
+      if (!(t.rows || []).length || (already.some((o) => o.table === ti) && !columnFirstEngine(s, t))) return;
       if (GENSET_TABLES.some((x) => x.supplierId === s.id && x.n.includes(t.n))) return;
       const lines = [...(t.header || []), ...t.rows];
-      const cols = columnSheets(lines);
+      const cols = columnSheets(lines, { pct: COLUMN_FIRST.includes(s.id) });
       if (cols) {
         let src = { header: t.header || [], rows: t.rows };
         // The engine table right after it (koten), when the genset sheet has no engine line of its own.
@@ -5029,7 +5042,10 @@
         if (part === "engine" && V_BRAND.test(label)) { engBrand = vals[0]; return; }
         if (/^engine\s*(brand|make|manufacturer)$/i.test(label)) { engBrand = vals[0]; return; }
         const lv = PRIME_RATE.test(label) ? "prime" : STANDBY.test(label) ? "standby" : null;
-        if (lv && !(PRIME_RATE.test(label) && STANDBY.test(label)) && !V_NOTPOW.test(label)) {
+        // COLUMN_FIRST (koten): "| 100% Prime power | 5.6 | 6.58" is the consumption at that load (the page's heading "Fuel Comsuption
+        // (L/Hr)" is not in the saved table), read by its label as fromLabelTable reads it, not as an output.
+        const cfFuel = col && COLUMN_FIRST.includes(s.id) && /^fuel(75|50)?$/.test(specKey(label) || "");
+        if (lv && !cfFuel && !(PRIME_RATE.test(label) && STANDBY.test(label)) && !V_NOTPOW.test(label)) {
           if (part || partSeen) return; // an output in the engine's or the alternator's part is theirs
           const p = verticalPower(label, vals, decComma);
           if (!p) { say("công suất có nhãn mức nhưng không đọc được số / đơn vị", lines[li]); return; }
@@ -5151,7 +5167,8 @@
   // (Placed after verticalSheet, not before verticalRecords, so as not to touch the lines PR #1207 adds there.)
   const C_KW = /^\d+(?:[.,]\d+)?\s*kw$/i, C_KVA = /^\d+(?:[.,]\d+)?\s*kva$/i;
   const cLabelCell = (x) => !x || UNIT_CELL.test(x) || V_UNIT_MORE.test(x) || (/[a-z一-鿿]/i.test(x) && !/^[\d.,\s]/.test(x));
-  function columnSheets(lines) {
+  // `pct` (COLUMN_FIRST only): a label opening with a load in % ("100% Prime power", koten's consumption lines) is a label too.
+  function columnSheets(lines, { pct = false } = {}) {
     const cs = lines.map(cellsOf);
     let k = 0, mi = -1;
     for (let i = 0; i < Math.min(8, cs.length) && mi < 0; i++) {
@@ -5187,7 +5204,7 @@
         if (pairs.length === k) { vals = pairs; lab = c.slice(0, n - 2 * k); }
       }
       if (!vals && n >= k + 1) { vals = c.slice(n - k); lab = c.slice(0, n - k); }
-      if (!vals || !lab.some(Boolean) || !lab.every(cLabelCell)) return;
+      if (!vals || !lab.some(Boolean) || !lab.every((x) => cLabelCell(x) || (pct && /^\d{2,3}\s*%\s*[a-z]/i.test(x)))) return;
       if (vals.slice(1).every((x) => !x) && vals[0]) return; // one value written for all columns (a merged cell)
       vals.forEach((v, j) => { if (v) cols[j].push(`| ${lab.filter(Boolean).join(" | ")} | ${v}`); });
     });
@@ -5202,6 +5219,24 @@
     }
     return null;
   };
+  // Label tables read column by column, an explicit list by supplier (bo-doc-4-ncc, việc Khoa duyệt 12/12/2026; test
+  // suppliers/bo-doc-4-ncc.test.mjs). koten-power's re-crawl of 12/12/2026 saves the genset, engine and consumption tables of a page
+  // as ONE table ("| Model | KW20D5 | KW25D6" … "| Frequency | 50Hz | 60Hz" … "| Engine Model | WP2.3D25E200 | WP2.3D30E201" …);
+  // the words of the page did not change. Read by fromLabelTable such a table gives no frequency (two values) and takes the engine's
+  // "Rated power" as the set's; the crawl before split the page in three, and the genset table went through columnSheets (one
+  // frequency per column). A listed supplier's label table goes to columnSheets only when it is one in the sense of columnSheets AND
+  // every column reads ONE frequency (colHz) AND every column names an engine model: else it is read as before.
+  const COLUMN_FIRST = ["koten-power"];
+  // null: not such a table (read as before); false: such a table whose engine part is not where it should be; else the engine part.
+  function columnFirstEngine(s, t) {
+    if (!COLUMN_FIRST.includes(s.id)) return null;
+    const lines = [...(t.header || []), ...(t.rows || [])], cols = columnSheets(lines);
+    if (!cols || !cols.every((col) => colHz(col) != null && col.some((l) => V_ENGINE.test(cellsOf(l)[0] || "")))) return null;
+    const i = lines.findIndex((l) => V_ENGINE.test(cellsOf(l)[0] || "") && /model/i.test(cellsOf(l)[0] || "") && cellsOf(l).length === cols.length + 1);
+    if (i < 1) return false;
+    const j = lines.findIndex((l, k) => k > i && /^\d+\s*%/.test(cellsOf(l)[0] || ""));
+    return lines.slice(i, j < 0 ? lines.length : j);
+  }
   // Engine lines of label sheets, an explicit list (S9 cc-129, Khoa 22/11/2026: read the 129 displacement cells written in cc that
   // gave no figure; not a rule). Each entry names the table by supplier + n and its lines WORD FOR WORD (a re-crawl that changes
   // one lapses the entry, noted): `engine` = [line, code]: the line names the ENGINE role ("Engine Type", "ENGINE MODEL") and the
@@ -7186,7 +7221,7 @@
 
   // fuelOf(table, url, line?): { fuel, from, why } or null (the rule of the section "Fuel of a table and of its rows").
   const fuelOf = (t, url, line = null) => fuelFrom(fuelSigns(t, url), line);
-  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, adjustCell, lineKey, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, V_SECOND_ENGINE, sheetPick, SHEET_FORMATS, makerAcrossFacts, isPageNo, isSheetNo };
+  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, adjustCell, lineKey, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, COLUMN_FIRST, V_SECOND_ENGINE, sheetPick, SHEET_FORMATS, makerAcrossFacts, isPageNo, isSheetNo };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.GenbidCatalog = api;
 })(typeof window !== "undefined" ? window : globalThis);
