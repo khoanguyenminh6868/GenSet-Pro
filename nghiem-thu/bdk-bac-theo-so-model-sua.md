@@ -1,7 +1,7 @@
 # Sửa xếp bậc BĐK theo số model + nạp lại 4 tờ DSE đời cũ (việc 2, 11/12/2026) — Khoa chốt GIỮ CẢ BA LUẬT (05:17Z)
 
 Kết luận: đã sửa cả ba lỗi ghi ở `bdk-bac-theo-so-model.md` và nạp lại tờ DSE5510, DSE4310/20, DSE4410/20, DSE4510/20 đời cũ.
-#1466 MERGED 12/12 ~04:00Z (squash, main 1c9fa1fd; đầu nhánh 6127b3b3, gốc main ab1b667), Khoa "đủ để merge, em merge luôn đi". #1467 MERGED (294795a6); #1468 dừng vì xung đột suppliers/CLAUDE.md.
+#1466 MERGED 12/12 ~04:00Z (squash, main 1c9fa1fd; đầu nhánh 6127b3b3, gốc main ab1b667), Khoa "đủ để merge, em merge luôn đi". #1467 MERGED (294795a6); #1468 MERGED (a547f280) sau khi giữ cả hai đoạn xung đột ở suppliers/CLAUDE.md (Khoa "Được, sửa rồi merge").
 Đo gộp 12/12 03:50Z (Khoa "đo gộp 1 lần"): bản gộp chỉ để đo #1466 + #1467 (5ff251b1) + #1468 (e435cd6a), không đẩy, test 2.641 / 0.
 Top 30 đủ so main ab1b667 trên bản chụp bidhist 1.556 hồ sơ (dau-vao/cyl-ky/bidhist-snap.json, 926 gói, 1.056 lượt): kết quả giống từng byte.
 63 gói thu nhỏ (có IB2600612866 / 613475): 0 đổi. 6 Gợi ý fixtures: BĐK chọn không đổi, chỉ thêm ghi chú "thấp hơn" (HGM9420N, DSE4520 MKII).
