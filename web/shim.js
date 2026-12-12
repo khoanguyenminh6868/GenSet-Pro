@@ -670,6 +670,17 @@
       return r.json();
     });
   };
+  // One engine / alternator / controller doc of the spec standard (api/specstd.js ?part=<part>&key=<khoá>; chi tiết tổ máy,
+  // to-may-tach-dong-co PR 2): the doc, or null when there is none; throws { message, status } on HTTP errors.
+  window.genbidSpecStdPart = async (part, key) => {
+    await ready;
+    const { data: { session } } = await sb.auth.getSession();
+    return specStdTimed(`specstd ${part} ${key}`, async (signal) => {
+      const r = await fetch(`/api/specstd?part=${encodeURIComponent(part)}&key=${encodeURIComponent(key)}`, { headers: { Authorization: `Bearer ${session?.access_token || ""}` }, signal });
+      if (!r.ok) throw { message: `specstd ${part}: HTTP ${r.status}`, status: r.status };
+      return r.json();
+    });
+  };
   // The shared version stamp of the spec standard (api/specstd.js ?meta=1 | head; Q1 bước 5): the stamp object, or null when
   // there is none yet; throws { message } on any failure.
   window.genbidSpecStdMeta = async (head = false) => {
@@ -684,11 +695,14 @@
   // sha256 (first 16 hex) of the page's own reader files, CRLF → LF, the way suppliers/stamp-gate.mjs textHash hashes them:
   // { "web/catalog.js": hash, … } for `paths` (GenbidSpecStd.WEB_READERS). `cache: "force-cache"` like catStore.sha in index.html:
   // the copy the page's <script> tags loaded (same URLs), not a newer one a deployment put on the server since.
+  // A file the page has no <script> for (spec-norm.js) is never refreshed by a reload, so force-cache kept handing out the copy of
+  // the first visit and the page hid the whole spec standard ("khác phiên bản mã", 2026-12-12): those are asked with "no-cache".
   window.genbidReaderHashes = async (paths) => {
-    const out = {};
+    const out = {}, own = new Set([...document.querySelectorAll("script[src]")].map((s) => new URL(s.src, location.href).pathname));
     for (const p of paths) {
       const text = await specStdTimed(p, async (signal) => {
-        const r = await fetch(`/${p.replace(/^web\//, "")}`, { cache: "force-cache", signal });
+        const url = `/${p.replace(/^web\//, "")}`;
+        const r = await fetch(url, { cache: own.has(url) ? "force-cache" : "no-cache", signal });
         if (!r.ok) throw { message: `${p}: HTTP ${r.status}`, status: r.status };
         return r.text();
       });

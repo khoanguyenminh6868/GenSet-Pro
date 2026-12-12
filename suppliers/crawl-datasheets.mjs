@@ -13,7 +13,7 @@ import path from "node:path";
 import os from "node:os";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { get, htmlToText, tablesOf, closeBrowser, isSheetNo, nextSheetNo, fileNo, failOf, tallyText, urlKey, RETRY_MS, IN_A_ROW } from "./crawl-specs.mjs";
+import { get, htmlToText, tablesOf, closeBrowser, isSheetNo, nextSheetNo, fileNo, failOf, tallyText, urlKey, RETRY_MS, IN_A_ROW, baseOf } from "./crawl-specs.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 await import(pathToFileURL(path.join(ROOT, "..", "web", "catalog.js")).href);
@@ -32,8 +32,9 @@ const scans = [];
 // A link to a datasheet: its text says so, or it is a PDF that is not about the company (certificates, licences).
 const DS_TEXT = /data\s*-?\s*sheet|spec(ification)?s?\s*sheet|technical\s*(data|spec|sheet|parameter)|detail(ed)?\s*(data|spec|parameter)|tech\s*data|参数表|技术参数|技术规格|数据表/i;
 const NOT_DS = /certif|licen[cs]e|patent|iso\s*\d|ce\s*cert|company\s*profile|catalog(ue)?\s*of\s*company|warranty|manual|instruction|wiring|drawing|install|maintenance|privacy|terms/i;
-export const datasheetLinks = (html, base, host) => {
-  const out = new Map();
+export const datasheetLinks = (html, page, host) => {
+  // Against the page's <base href> when it has one (powerpack: "yuklenen/pdf/urunler/….pdf" under <base href="…/">).
+  const out = new Map(), base = baseOf(html, page);
   for (const m of html.matchAll(/<a\b[^>]*?href=["']([^"'#]+)["'][^>]*>([\s\S]{0,400}?)<\/a>/gi)) {
     let u; try { u = new URL(m[1].replace(/&amp;/g, "&"), base); } catch { continue; }
     if (!/^https?:$/.test(u.protocol)) continue;

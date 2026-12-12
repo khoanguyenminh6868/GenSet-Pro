@@ -383,7 +383,8 @@
   // dải chỉnh ↔ ổn định / dao động điện áp. Khoá MỀM (SOFT_KEYS): ô không đúng dạng thì bỏ khoá, lượt đọc đi tiếp như trước.
   // Giá trị giữ chữ nguồn; spec-norm đọc số + đơn vị nguồn ghi (m³/min, L/s, kPa, mbar, °C, kW, CV, A, %), không quy đổi.
   const FIG = String.raw`[≤<≥>≧≦~≈约]?\s*[±]?\s*\d+(?:[.,]\d+)?`;
-  const FLOW_U = String.raw`(?:m\s*[3³]\s*\/\s*(?:min|h|hr|s|sec)|l\s*\/\s*(?:s|sec|min)|lit(?:re|er)s?\s*\/\s*(?:s|sec)|cfm|kg\s*\/\s*h)`;
+  // scfm (gio-scfm-teksan, Khoa duyệt 12/12/2026: hipower "Cooling Air Flow: 28,393 scfm"): kept as written, not taken for cfm.
+  const FLOW_U = String.raw`(?:m\s*[3³]\s*\/\s*(?:min|h|hr|s|sec)|l\s*\/\s*(?:s|sec|min)|lit(?:re|er)s?\s*\/\s*(?:s|sec)|s?cfm|kg\s*\/\s*h)`;
   const FLOW_OK = new RegExp(String.raw`^${FIG}\s*${FLOW_U}?\.?\s*(?:[(（]\s*\d+(?:[.,]\d+)?\s*(?:cfm|${FLOW_U})?\s*[)）])?$`, "i");
   const NEW_SPECS = [
     ["exhTemp", "engine", "Nhiệt độ khí xả", /exhaust\s*(?:gas\s*)?temp|排气温度|排烟温度/i, /recircul|after\s*-?\s*treat|fluid|egr|alarm|sensor|detect|enabled|controller|lamp|input|\bain\d|\baif\b|spn|warn|shut|high|left|right|bank|\bsystem\b/i,
@@ -634,7 +635,10 @@
   // A breaker's value may be its model ("S203-C80", westinpower), a battery's looks like a code ("60AH", "100AH/24V"; buoc-4-h). Without
   // them the walk along a row stopped at those columns and lost the figures after them (kaichen n5002 tank / weight / size).
   // Khoá mới (NEW_SPECS): dạng ô đã chặt (số + đơn vị), "35A" / "24V, 35A" của dòng sạc trông như mã.
-  const specFits = (key, v) => SPEC[key].ok.test(v) && !(isCode(v) && !/^(asp|gov|emission|engType|excit|controller|cyl|breaker|battery)$/.test(key) && !NEW_KEYS.has(key));
+  // gio-scfm-teksan (Khoa duyệt 12/12/2026): alternator `airflow` "2,839 scfm" (hipower "Alternator fan air flow") is a figure + unit,
+  // not a code. Only scfm: other flow units of `airflow` read as before (isCode drops "2,839 cfm" / "m3/h": not this PR).
+  const SCFM_FIG = /^\d{1,3}(?:,\d{3})*(?:\.\d+)?\s*scfm$/i;
+  const specFits = (key, v) => SPEC[key].ok.test(v) && !(isCode(v) && !/^(asp|gov|emission|engType|excit|controller|cyl|breaker|battery)$/.test(key) && !NEW_KEYS.has(key) && !(key === "airflow" && SCFM_FIG.test(String(v).trim())));
   // Dung tích hai đơn vị theo đúng thứ tự của nhãn (soát #1365 N2): "9.3 (567.5)" dưới "Displacement, litres (in3)" / "… L (cu in)".
   // → số lít NGUỒN GHI (số đầu), null khi nhãn không nêu lít rồi inch khối. Không quy đổi; giá trị lưu vẫn là cả ô (spec-norm đọc số).
   const dispTwo = (label, v) => (/(?<![a-z])(?:l|lit(?:re|er)s?)\s*\(\s*(?:cu\.?\s*in\.?|in\s*[3³])\s*\)/i.test(String(label))
@@ -1086,7 +1090,7 @@
     const twoCol = lines0.some((l) => /^(engine|alternator|controller)\s*[-–]\s*[a-z]/i.test(cellsOf(l)[0] || ""));
     // GFE datasheets head the sheet with "| Engine | Alternator", then "| Cummins | Stamford | GFE2200CSC" (makes and
     // the genset model) and "| QSK50-G17 | S7L1D-G41" (models): stack counts the lines read after that heading.
-    let stack = 0, engBlock = false;
+    let stack = 0, engBlock = false, engLead = false;
     // The cells of the last line of fuel units ("| Rating | gr/kWh | L/hr"): the unit of each column of the fuel lines below.
     let fuelUnits = null, pendBS = null;
     // Models running across line up at the right: a row with a second label cell ("| Engine | Engine Model | LPG210 |
@@ -1260,7 +1264,7 @@
       // longkai): the heading starts the part, the rest is read as a line. Without it the engine's "Model" below was
       // read under "Alternator" (rà soát 18/11/2026: 136 engines read as alternators).
       const lead = c.length >= 3 && c[0].match(/^(engine|alternator)\s*[-–]\s*[a-z][a-z ]*$/i);
-      if (lead) { part = lead[1].toLowerCase(); splitHead = false; c = c.slice(1); }
+      if (lead) { part = lead[1].toLowerCase(); splitHead = false; c = c.slice(1); if (part === "engine") engLead = true; }
       // "| 发动机 | 参" / "| 发动机 | 参 数 DIESEL ENGINE SPECIFICATION" (shanhua n1024 / n1028; L1-B8, 24/11/2026): the heading
       // "发动机参数" split by the PDF into two cells, the second starting with "参" (of 参数, parameters). Read as the heading it is.
       const split = c.length === 2 && /^参/.test(c[1]) && /^(发动机|柴油机|发电机|电球)$/.test(c[0]);
@@ -1400,7 +1404,7 @@
         const cylValves = sk === "cyl" && /cylinders?\s*\/\s*valves/i.test(label);
         // Phases under "Alternator": the alternator's (`altPhase`) AND, as before this key, the set's `phase` (partKey).
         for (const k of sk === "altPhase" ? ["phase", "altPhase"] : [sk])
-          svAt.forEach(([j, v]) => { const val = specVal(v); if (val && (specFits(k, val) || (cylValves && /^\d{1,2}\s*\/\s*\d{1,3}$/.test(val)))) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === k && dupKey(k, x.label) === dupKey(k, label) && (!MULTI.has(k) || x.value === val))) col.specs.push({ key: k, label, value: val, ...(k === "elecv" && c.slice(1).some((x) => /^v\s*dc$/i.test(x)) ? { unitCell: "VDC" } : {}), ...(nUnit.length === 1 ? { unitCell: nUnit[0] } : {}) }); } });
+          svAt.forEach(([j, v]) => { const val = specVal(v); if (val && (specFits(k, val) || (cylValves && /^\d{1,2}\s*\/\s*\d{1,3}$/.test(val)))) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === k && dupKey(k, x.label) === dupKey(k, label) && (!MULTI.has(k) || x.value === val) && !x.engPrime)) col.specs.push({ key: k, label, value: val, ...(k === "elecv" && c.slice(1).some((x) => /^v\s*dc$/i.test(x)) ? { unitCell: "VDC" } : {}), ...(nUnit.length === 1 ? { unitCell: nUnit[0] } : {}) }); } });
         // "| 缸数-缸径x行程(mm) | 4-95×115 | 4-105×127" (comboSpecs): each column's cell that did not fit the bore.
         if (sk === "bore") svAt.forEach(([j, v]) => { const val = specVal(v), cb = val && !specFits("bore", val) && comboSpecs(label, v); if (cb) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === "bore")) col.specs.push(cb); } });
         // A bore line (boreStroke): its figures wait for a stroke line right under it. Only when each column tookthis line's figure.
@@ -1423,19 +1427,35 @@
       else if (ALT_LBL.test(L) && !/power|output|efficien|insulat|protect|voltage|regulat|excit|bearing|winding|pitch|temp|speed|frequency|cool/i.test(L)) valsAt.forEach(([j, v]) => /\d/.test(v) && put(j, "alternator", v)); // a model has a digit: "| Alternator | Control system" is two headings
       // "Starting power: 1,4 kW" is the starter motor's, a heater's or a charger's power is its own: not the genset's.
       else if (OUT_LINE(L)) {
-        const kind = PRIME_RATE.test(L) ? "prime" : STANDBY.test(L) ? "standby" : "rated";
+        const kind = PRIME_RATE.test(L) ? "prime" : STANDBY.test(L) ? "standby" : "rated", kind0 = kind;
         // "Maximum Power (kw) | 24.5 | 24.2" inside the engine's block ("| Diesel Engine | Model | 404D-22 | 404D-24G3" opens it, gtl-power n105) is the ENGINE's power:
         // the label has no "engine" in it and the part heading is the first cell of a line, not a heading line of its own (so `part` stays empty).
         // "Max power(with fan) | Kw | 575" (longkai-power n1101 / 1145 / 1149 / 1159, two interleaved columns of alternator and engine) is the engine's
         // gross power with its fan (575 against a set's 572 kW standby): kept as the engine's power spec, never as the set's.
         if (kind === "standby" && /max(imum)?\s*power\s*\(\s*with\s*fan/i.test(L) && !STANDBY_NAMED.test(L)) { note("công suất tối đa (with fan) là của động cơ, không là công suất tổ máy", l); continue; }
         if (kind === "standby" && MAX_POWER.test(L) && !STANDBY_NAMED.test(L) && engBlock) { note("công suất tối đa ghi dưới dòng động cơ, không là công suất tổ máy", l); continue; }
+        // no-nho-bo-doc (12/12/2026): on a flattened two-column sheet (longkai "| Engine-SDEC | Power factor | 0.8" opens the engine's
+        // column) the set writes its ratings "| Rated prime power | kva | 113" and the engine "| Prime power | KW | 96": a line of exactly
+        // that label with a "KW" unit cell after an "Engine-…" heading is the ENGINE's prime power, never the set's (the merge rule let
+        // 184 kW through for a 225 kVA / 180 kW set, and 200 kW for a 200 kVA one). Read as the engine's power spec, the unit cell kept.
+        // Same for "| Rated net power(with fan) | Kw | 358" of these sheets (the engine's column, n1089 QSNT-G3: read as the set's `rated`
+        // 358 kW beside its 400 kVA prime, it then made the engine's 320 kW look absurd to row-flags).
+        const netFan = /^rated\s*net\s*power\s*\(\s*with\s*fan\s*\)$/.test(bare);
+        if (twoCol && engLead && ((kind === "prime" && /^prime\s*power$/.test(bare)) || (kind === "rated" && netFan)) && /^kw$/i.test(unitCell || "")) {
+          valsAt.forEach(([j, v]) => { if (/^\d+(\.\d+)?$/.test(String(v).trim())) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === "engPower" && x.label === label)) col.specs.push({ key: "engPower", label, value: String(v).trim(), unitCell, engPrime: true }); } });
+          // (`engPrime`: the sheet's own "Max power(with fan) | Kw | 1007" below is a second engine power, kept beside it, as before)
+          note(netFan ? "công suất \"Rated net power(with fan) | Kw\" của tờ hai cột (sau tiêu đề Engine-) là của động cơ, không là công suất tổ máy" : "công suất \"Prime power | KW\" dưới tiêu đề Engine- của tờ hai cột là của động cơ, không là công suất tổ máy", l); continue;
+        }
         if (kind === "rated" && listedOut.has(L.trim())) { note("dòng công suất không ghi mức lặp lại với số khác (danh sách máy khác)", l); continue; }
         // An output in kW only, one figure, under the engine's heading recognised from a heading split in two cells ("常用功率 Base
         // Output Power (kW) | 240" under "| 发动机 | 参", shanhua; L1-B8) is the engine's, not the set's. Only after such a heading:
         // two-column PDFs set "Engine" before lines of the set ("| Stand by Power | 22KVA/18KW", aosif), so a plain heading is no sign.
         if (part === "engine" && splitHead && /\bkw\b/i.test(L) && !/kva/i.test(L + " " + vals.join(" ")) && vals.length === 1 && /^\d+(\.\d+)?$/.test(vals[0])) { note("công suất kW ghi dưới mục động cơ, không là công suất tổ máy", l); continue; }
-        valsAt.forEach(([j, v]) => {
+        valsAt.forEach(([j, v0]) => {
+          // "182 kW (Standby)" (koten bảng gộp cào lại, cột 60 Hz dưới "| Rated power | 182 kW | 182 kW (Standby)"; soát #1524 điểm 2):
+          // the cell names its own rating in brackets after a figure + unit; that rating is the cell's (no-nho-bo-doc 12/12/2026).
+          const own = String(v0).match(/^(\d+(?:[.,]\d+)?\s*(?:kva|kw))\s*\(\s*(standby|prime)\s*\)$/i);
+          const v = own ? own[1] : v0, kind = own ? own[2].toLowerCase() : kind0;
           const both = String(v).match(/(\d+(?:[.,]\d+)?)\s*(kva|kw)\s*[/／]\s*(\d+(?:[.,]\d+)?)\s*(kva|kw)/i);
           if (both) {
             const a = fnum(both[1]), b = fnum(both[3]); if (!(a > 0) || !(b > 0)) return;
@@ -2245,11 +2265,11 @@
   // n111: "Open type | Soundproof type" is not in the saved header), and rows of other tables merge into it (mergeRepeats).
   function fromSupplier(s, notes) {
     const out = readSupplier(s, notes), added = HEADER_LINES.filter((h) => h.supplierId === s.id).flatMap((h) => h.add || []);
-    if (!(s.specTables || []).some((t) => { const x = [...added, ...(t.header || []), ...(t.rows || [])].join("\n"); return B_OPEN.test(x) && B_SILENT.test(x); })) return out;
+    if (!(s.specTables || []).some((t) => { const x = [...added, ...(t.header || []), ...(t.rows || [])].join("\n"); return B_OPEN.test(x) && B_SILENT.test(x); })) return encLayouts(s, out);
     let two;
     encRead = true;
     try { two = readSupplier(s); } finally { encRead = false; }
-    return encMerge(out, two);
+    return encLayouts(s, encMerge(out, two));
   }
   // Records of the two readings paired by where they come from (table, row, kind, model, set, column, line); a record of the first
   // reading with no partner is kept as it is.
@@ -2309,6 +2329,94 @@
     }
     return out;
   }
+  // Bố cục trần / vỏ mà cả lượt đọc thường lẫn lượt hai (encRead) không đọc được (vo-giam-thanh PR 2, Khoa duyệt 12/12/2026). Danh sách
+  // TƯỜNG MINH, không phải luật: NCC + n + MỌI dòng tiêu đề NGUYÊN VĂN của bảng (nguồn cào lại đổi chữ thì tự hết hiệu lực) + số ô của
+  // dòng; mỗi mục nói ô thứ mấy của dòng là số nào (`at`: [ô, khoá, bản, nhãn]; nhãn = chữ tiêu đề nguyên văn). Chỉ THÊM vào `encSpecs`
+  // (bản chuẩn đọc); `specs` (danh mục, Gợi ý cấu hình, chấm) không đổi. Ô không đúng dạng (tên container, "—", trống) thì bỏ riêng ô đó.
+  // - shunfeng "开架机组尺寸(mm×mm) 重量 (kg) | 静音机组尺寸 (mm×mm) 重量(kg)": mỗi tiêu đề phủ HAI ô (kích thước, khối lượng) → dòng 11 ô.
+  // - rise-power n110 / n120 "Dimension | Weight" trên "Open Type | Sound Proof | Open Type | Sound Proof" → 4 ô cuối của dòng 9 ô.
+  // - long-gen: dòng tiêu đề thứ hai đặt đúng từng ô; CHỈ dòng có ô kích thước bản vỏ là tên container ("40HQ", "20\" container",
+  //   `ENC_CONTAINER`) — lượt đọc thường dừng ở ô đó; các dòng khác bộ đọc cũ đã đọc đủ.
+  // - xinhengxin "Open type /weight | Soundproof type /weight" (đơn vị "mm /kg"): ô ghép "1750x850x1260/620" → kích thước + khối lượng,
+  //   chỉ khi ô đúng dạng "D x R x C / số" (`ENC_JOINED`, tách ở dấu "/" duy nhất); dòng khác số ô thì không đọc.
+  const ENC_CONTAINER = /container|^\d{2}\s*HQ$/i;
+  const ENC_JOINED = /^(\d{3,5}\s*[xX×*]\s*\d{3,5}\s*[xX×*]\s*\d{3,5})\s*\/\s*(\d{2,6}(?:\.\d+)?)$/;
+  const encLongGen = (line) => cellsOf(line).flatMap((x, i) => { const k = specKey(x), b = buildOf(x); return (k === "dims" || k === "weight") && b ? [[i, k, b, x]] : []; });
+  const SHUNFENG_ENC = (h, o, c) => ({ supplierId: "shunfeng-changzhou", n: [h], header: [`| 机组型号 | 柴油机型号 | 主用功率 KW/KVA | 备用功率 KW/KVA | ${o}`], cells: 11,
+    at: [[7, "dims", "open", c[0]], [8, "weight", "open", c[0]], [9, "dims", "enclosed", c[1]], [10, "weight", "enclosed", c[1]]] });
+  const XHX_ENC = (n, header, cells, i, open, silent) => ({ supplierId: "xinhengxin-fujian", n, header, cells, joined: true, at: [[i, "joined", "open", open], [i + 1, "joined", "enclosed", silent]] });
+  const XHX_H = ["| Generator Set Performance | Generator Set Performance | Dimension", "| Model | OUTPUT POWER | Fre. Hz | ENGINE | Power | Fuel Comsumption | Cylinder | Open type /weight | Soundproof type /weight", "| PRIME OUTPUT (KW/KVA) | STANDBY Power (KW/KVA)", "| MODEL | KW | L/H | NO. | mm /kg | mm/ kg"];
+  const LG_H = (top, second) => ({ supplierId: "long-gen", header: [`| Model | Prime Power | Standby Power | Engine | Alternator | ${top}`, second], cells: cellsOf(second).length, container: true, at: encLongGen(second) });
+  const ENC_LAYOUTS = [
+    SHUNFENG_ENC(101, "额定电压(V) | 稳态电压调整率 | 稳态频率 调整率 | 开架机组尺寸(mm×mm) 重量 (kg) | 静音机组尺寸 (mm×mm) 重量(kg)", ["开架机组尺寸(mm×mm) 重量 (kg)", "静音机组尺寸 (mm×mm) 重量(kg)"]),
+    SHUNFENG_ENC(102, "额定电压 (V) | 稳态电压调整率 | 稳态频率调整率 | 开架机组尺寸(mm×mm) 重量 (kg) | 静音机组尺寸 (mm×mm) 重量(kg)", ["开架机组尺寸(mm×mm) 重量 (kg)", "静音机组尺寸 (mm×mm) 重量(kg)"]),
+    SHUNFENG_ENC(103, "额定电压 (V) | 稳态电压 调整率 | 稳态频率 调整率 | 开架机组尺(mm×mm) 重量 (kg) | 静音机组尺寸 (mm×mm)重量(kg)", ["开架机组尺(mm×mm) 重量 (kg)", "静音机组尺寸 (mm×mm)重量(kg)"]),
+    SHUNFENG_ENC(104, "额定电压 (V) | 稳态电压 调整率 | 稳态频率 调整率 | 开架机组尺寸(mm×mm) 重量 (kg) | 静音机组尺寸 (mm×mm) 重量(kg)", ["开架机组尺寸(mm×mm) 重量 (kg)", "静音机组尺寸 (mm×mm) 重量(kg)"]),
+    { supplierId: "rise-power", n: [110, 120], header: ["| Model | Power (kw/kVA) | Engine Model | Alternator Model | Dimension | Weight", "| Prime | Standby | Open Type | Sound Proof | Open Type | Sound Proof"], cells: 9,
+      at: [[5, "dims", "open", "Dimension"], [6, "dims", "enclosed", "Dimension"], [7, "weight", "open", "Weight"], [8, "weight", "enclosed", "Weight"]] },
+    { ...LG_H("Dimension& Weight", "| | KW | kVA | KW | kVA | Longen | Longen | L*M*H(mm) (open) | KG (open) | L*M*H(mm) (silent) | KG (silent) | download"), n: [102] },
+    { ...LG_H("Dimension", "| | KW | kVA | KW | kVA | Mitsubishi(Made in China) | Stamford | Leroy Somer | L*M*H(mm)(open) | L*M*H(mm)(silent) | download"), n: [106] },
+    { ...LG_H("Dimension", "| | KW | kVA | KW | kVA | Mitsubishi(Made in Japan) | Stamford | Leroy Somer | L*M*H(mm)(open) | L*M*H(mm)(silent) | download"), n: [106] },
+    { ...LG_H("Dimension& Weight", "| | KW | kVA | KW | kVA | MTU | Stamford | Leroy Somer | L*M*H(mm) (open) | KG (open) | L*M*H(mm) (silent) | KG (silent) | download"), n: [107] },
+    { ...LG_H("Dimension& Weight", "| | KW | kVA | KW | kVA | Perkins | LSA | Longen | L*M*H(mm) (open) | KG (open) | L*M*H(mm) (silent) | KG (silent) | download"), n: [109] },
+    { ...LG_H("Dimension& Weight", "| | KW | kVA | KW | kVA | Cummins | Stamford | Longen | L*M*H(mm)(open) | KG(open) | L*M*H(mm) (silent) | KG(silent) | download"), n: [110] },
+    { ...LG_H("Dimension& Weight", "| | KW | kVA | KW | kVA | Cummins | Stamford | Longen | L*M*H(mm) (open) | KG (open) | L*M*H(mm) (silent) | KG (silent) | download"), n: [110] },
+    XHX_ENC([105], ["| Generator Set Performance | Generator Set Performance | Dimension/Weight | Tech Data", "| Model | OUTPUT POWER | Frequency (HZ) | Engine Model | Engine Power | Cylinder No. | Open type | Soundproof type", "| Prime Power | Standyby Power", "| (KW) | (mm/kg) | (mm/kg)", "| (KW/KVA) | (KW/KVA)"], 10, 7, "Open type (mm/kg)", "Soundproof type (mm/kg)"),
+    XHX_ENC([106, 107, 109, 111, 113, 114, 115, 116, 117, 119, 120, 121], XHX_H, 10, 8, "Open type /weight (mm /kg)", "Soundproof type /weight (mm/ kg)"),
+    XHX_ENC([112], [XHX_H[0] + " /weight", "| Model | OUTPUT POWER | Fre. Hz | ENGINE | Power | Fuel Comsumption | Cylinder | Open type | Soundproof type", XHX_H[2], XHX_H[3]], 11, 8, "Open type (mm /kg)", "Soundproof type (mm/ kg)"),
+  ];
+  // The values of one row under an ENC_LAYOUTS entry: [{ key, label, value, build }], cells of the wrong shape left out.
+  function encLayoutValues(L, cells) {
+    const out = [];
+    if (cells.length !== L.cells || (L.container && !L.at.some(([i]) => ENC_CONTAINER.test(String(cells[i] ?? "").trim())))) return out;
+    for (const [i, key, build, label] of L.at) {
+      const v = specVal(cells[i]);
+      if (!v || ENC_CONTAINER.test(v)) continue;
+      if (key === "joined") {
+        const m = v.match(ENC_JOINED);
+        if (m && likely("dims", m[1]) && likely("weight", m[2])) out.push({ key: "dims", label, value: m[1], build }, { key: "weight", label, value: m[2], build });
+      } else if (specFits(key, v) && likely(key, v) && (key === "dims" ? /^\d{3,5}\s*[xX×*]\s*\d{3,5}\s*[xX×*]\s*\d{3,5}$/.test(v) : /^\d{2,6}(?:\.\d+)?$/.test(v))) out.push({ key, label, value: v, build });
+    }
+    return out;
+  }
+  // Adds the values of ENC_LAYOUTS to the records of a row (every record of the line, as encMerge does). Per key: every value the
+  // record already has (specs, encSpecs) must be one of the row's values (same text; a spec whose title names a build: that build),
+  // each matching exactly one; else nothing for the key (the row does not line up). A spec with no build that matches → its build
+  // (`same: true`); the other values are added. A key a ROW_EXCEPTIONS entry drops / fixes / flags on the record: left out.
+  function encLayouts(s, list) {
+    const mine = ENC_LAYOUTS.filter((L) => L.supplierId === s.id);
+    if (!mine.length) return list;
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...CHUA_CHUAN_43, ...GP_CGM_TONG]
+      .filter((x) => x.supplierId === s.id && x.keys);
+    return list.map((o) => {
+      const t = (s.specTables || [])[o.table];
+      if (!t || o.line == null) return o;
+      const L = mine.find((x) => x.n.includes(+t.n) && (t.header || []).length === x.header.length && x.header.every((h, i) => String(t.header[i]).trim() === h));
+      if (!L) return o;
+      const vals = encLayoutValues(L, cellsOf(o.line));
+      if (!vals.length) return o;
+      const gset = o.kind === "genset" ? o.model : o.genset, line = String(o.line).trim();
+      // A key held for every build, or (`builds` of a dropspec) for those builds only: "weight" / "weight|open".
+      const held = new Set(ex.filter((x) => +x.n === +o.n && x.line?.trim() === line && (x.genset ? gset && keyOf(gset) === keyOf(x.genset) : true)).flatMap((x) => (x.builds ? x.keys.flatMap((k) => x.builds.map((b) => `${k}|${b}`)) : x.keys)));
+      const enc = [...(o.encSpecs || [])], add = [];
+      for (const key of ["dims", "weight"]) {
+        if (held.has(key)) continue;
+        const V = vals.filter((x) => x.key === key && !held.has(`${key}|${x.build}`));
+        if (!V.length) continue;
+        const has = (o.specs || []).filter((x) => x.key === key), had = enc.filter((x) => x.key === key && !x.same);
+        const match = (x) => V.filter((y) => y.value === x.value && (!x.build || x.build === y.build) && (!buildOf(x.label) || buildOf(x.label) === y.build));
+        if ([...has, ...had].some((x) => match(x).length !== 1)) continue;
+        const used = new Set([...has, ...had].map((x) => match(x)[0]));
+        if (used.size !== has.length + had.length) continue;
+        for (const x of has) {
+          const y = match(x)[0];
+          if (!buildOf(x.label) && !enc.some((e) => e.same && e.key === key && e.label === x.label && e.value === x.value)) add.push({ ...x, build: y.build, same: true });
+        }
+        for (const y of V) if (!used.has(y)) add.push(y);
+      }
+      return add.length ? { ...o, encSpecs: [...enc, ...add] } : o;
+    });
+  }
   function readSupplier(s, notes) {
     const out = [];
     if (s.role === "controller_maker") return out;
@@ -2328,7 +2436,7 @@
       const url = ((s.sources || []).find((x) => x.n === t0.n) || {}).url || "";
       // Header lines the crawl lost (HEADER_LINES, buoc-3-r3): put back in front of the saved ones, for the reading only.
       const hl = headerLinesOf(s, t0);
-      const t = tidyTable(hl ? { ...t0, header: [...hl.add, ...(t0.header || [])] } : t0, (reason, detail) => note(t0, ti, null, reason, detail), url);
+      const t = tidyTable(hl ? { ...t0, header: [...hlAdd(hl, t0), ...(t0.header || [])] } : t0, (reason, detail) => note(t0, ti, null, reason, detail), url);
       const headerText = (t.header || []).join(" ");
       const title = String(t.title || "");
       const titleHead = title.split(/\s[|–-]\s|\|/)[0];
@@ -2399,6 +2507,13 @@
         return;
       }
       const sec = isLabelTable(t) ? null : sectionSheet(t);
+      // COLUMN_FIRST (bo-doc-4-ncc): the listed supplier's label table with models across is read as a table across (columnSheets,
+      // in verticalRecords), not here: here the frequency of each column is lost.
+      // Its engine part (the "Engine Model" line and the lines after it, up to the first consumption line "100% Prime power") is still
+      // read here, alone, as the engine table the crawl before saved on its own: the engines' own records (rated power) stay as they were.
+      const cfBlock = !sec && isLabelTable(t) ? columnFirstEngine(s, t) : null;
+      if (cfBlock === false) { note(t, ti, null, "bảng cột theo danh sách COLUMN_FIRST: không tách được phần động cơ", s.id); return; }
+      if (cfBlock) note(t, ti, null, "bảng cột theo danh sách COLUMN_FIRST: tổ máy đọc từng cột, phần động cơ đọc riêng", cfBlock[0]);
       if (sec || isLabelTable(t)) {
         // A page that lists several gensets one after the other ("Genset Model：SC700GFK" ... "Genset Model：SC85GFK",
         // supermaly): each "Genset Model" line starts a genset of its own.
@@ -2424,7 +2539,7 @@
         // the next engine line or the end): the same engine named again (acepow n123 "Engine Model: | AP292F" then "Engine Model | AP292F") and the tail of
         // "Engine Model: X" lines of related products after a page's own table (acepow) has none.
         const multiEng = !engSplit && famKinds.size >= 2 && eStarts.some((i, k) => k > 0 && (eStarts[k + 1] ?? t.rows.length) - i - 1 >= 3 && !eStarts.slice(0, k).some((j) => engLine(t.rows[j]) === engLine(t.rows[i])));
-        const blocks = sec ? [sec] : starts.length >= 2 ? starts.map((i, k) => t.rows.slice(i, starts[k + 1] ?? t.rows.length)) : engSplit ? eStarts.map((i, k) => t.rows.slice(i, Math.min(eStarts[k + 1] ?? t.rows.length, i + 4))) : [[...(t.header || []), ...t.rows]];
+        const blocks = cfBlock ? [cfBlock] : sec ? [sec] : starts.length >= 2 ? starts.map((i, k) => t.rows.slice(i, starts[k + 1] ?? t.rows.length)) : engSplit ? eStarts.map((i, k) => t.rows.slice(i, Math.min(eStarts[k + 1] ?? t.rows.length, i + 4))) : [[...(t.header || []), ...t.rows]];
         const merged = MERGED_CELL_TO.filter((x) => x.supplierId === s.id && x.n === t.n);
         const spans = COLUMN_SPAN.filter((x) => x.supplierId === s.id && x.n === t.n);
         const headKeys = HEADING_KEYS.filter((x) => x.supplierId === s.id && t.n >= x.from && t.n <= x.to);
@@ -2624,6 +2739,19 @@
         if (orEng) { note(t, ti, ri, "một ô ghi hai mã", cells[orEng.engCell]); ai = ei; ei = -1; }
         const bareEng = BARE_ENGINE_CELLS.find((x) => x.supplierId === s.id && x.n.includes(+t.n) && headerText.includes(x.header) && x.code.test(String(cells[x.engCell] ?? "").trim()) && ei === x.altCell && ai < 0);
         if (bareEng) { ai = ei; ei = bareEng.engCell; }
+        // ROLE_FIX_ROWS (no-nho-bo-doc, 12/12/2026): listed tables whose row put the alternator's code in the engine's role.
+        const roleFix = ROLE_FIX_ROWS.find((x) => x.supplierId === s.id && x.n.includes(+t.n) && headerText.includes(x.header));
+        // (a row that already has its alternator, long-gen "SP344CC | WHI224G | TAL-A44-C": the second alternator column is not read, as on the other rows)
+        if (roleFix?.noEngine && ei >= 0 && cells.some((c) => roleFix.noEngine.test(c.trim()))) { note(t, ti, ri, "ô động cơ không là mã (chữ vỡ / hãng kèm mã): mã kế bên là đầu phát, không dựng bản ghi động cơ", `${cells.find((c) => roleFix.noEngine.test(c.trim()))} | ${cells[ei]}`); if (ai < 0) ai = ei; ei = -1; }
+        const isDoosan = (i) => i >= 0 && (DOOSAN_P.test(cells[i].trim()) || DOOSAN_P_ODD.test(cells[i].trim()) || !!roleFix?.doosan?.test(cells[i].trim()));
+        // The alternator is then the first alternator-shaped code after the engine (the column the table's "DP…" rows read: TAL-… of long-gen,
+        // Stamford of kachai / sr-genset), else the code that had been taken as the engine (jet-power "JET274F/128KW").
+        if (roleFix?.doosanSwap && isDoosan(ai) && (ei < 0 || !isDoosan(ei))) {
+          note(t, ti, ri, "mã Doosan ở cột động cơ (bảng trong ROLE_FIX_ROWS): là động cơ, mã kia là đầu phát", `${cells[ai]} | ${ei >= 0 ? cells[ei] : ""}`);
+          const e2 = ai, a2 = codes.find((i) => i > e2 && i !== gi && ALT_CODE.test(cells[i]));
+          const was = ei;
+          ei = e2; ai = a2 ?? (was >= 0 ? was : -1);
+        }
         // A table whose header lines were put back (HEADER_LINES): the engine and the alternator are the cells its entry names
         // (under "Engine Model" / "Alternator Model" of the source), and only when the cell is a code: a typo'd output cell
         // ("| KDGC220SL | 275 | 220SL | 250 |", camda n137) is never taken as the engine.
@@ -2772,7 +2900,13 @@
     { supplierId: "hosem-power", n: 106, header: "| KW | KVA | Hz/ V | KW/RPM | LXWXH(mm) | (Kgs)", first: "A-WC16M", engine: 4,
       add: ["| Model | Rated power | Frenquency | Engine model | Power/Speed"] },
   ];
-  const headerLinesOf = (s, t) => HEADER_LINES.find((x) => x.supplierId === s.id && x.n === +t.n && String(t.header?.[0] ?? "").trim() === x.header && (cellsOf(t.rows?.[0] || "")[0] || "") === x.first) || null;
+  // A re-crawl that kept the LAST lost line (bo-doc-4-ncc, camda 12/12/2026: the saved header is now "| Genset Model | Standby power |
+  // …" over "| Open Type | kVA | kW | kVA | kW", the caption "…50Hz 3 phases+4 wires…" above it is still out of the table) matches the
+  // same entry: header[0] is the entry's last `add` line word for word and header[1] the entry's `header`; only the `add` lines
+  // before it are put back (hlAdd). Any other header lapses the entry as before.
+  const hlKept = (x, t) => String(t.header?.[0] ?? "").trim() === x.add[x.add.length - 1] && String(t.header?.[1] ?? "").trim() === x.header;
+  const headerLinesOf = (s, t) => HEADER_LINES.find((x) => x.supplierId === s.id && x.n === +t.n && (String(t.header?.[0] ?? "").trim() === x.header || hlKept(x, t)) && (cellsOf(t.rows?.[0] || "")[0] || "") === x.first) || null;
+  const hlAdd = (x, t) => (hlKept(x, t) ? x.add.slice(0, -1) : x.add);
   // Table captions that name the frequency (doc-hz-gtl, điều phối 25/11/2026). camda / mecca write "…50Hz 3 phases+4 wires…" /
   // "Powered by … 60HZ 220-480 V …" as a line of its own right above the table; the crawl kept it out of the saved table (header /
   // title), so those tables had no frequency. [supplier, n, the saved FIRST row word for word, the caption line word for word from
@@ -3343,6 +3477,30 @@
   // An explicit list: tecnogen and green-power still give no record for "2 x …" cells (their own tests say so).
   const TWIN_ENGINE_SUPPLIERS = ["baifa-power"];
   const OR_ENGINE_CELLS = [{ supplierId: "xingguang-jiangsu", n: [108], engCell: 2, altCell: 3, code: /^[A-Z\d]+或[A-Z\d]+$/, header: "柴油机型号Motor Type", why: "điều phối 21/11/2026" }];
+  // Rows whose alternator code was read as the engine (no-nho-bo-doc, brief điều phối 12/12/2026 mục 2; soát #1453: engine_model of the set
+  // doc held an alternator's model). An explicit list of tables (supplier + n + a header text), not a rule:
+  // - `noEngine`: the row's engine cell is no code (OCR "WP6D l 32E200", "R6 l 05AZLDS1", "NT AA855-G7 A"; "SP344CC" that isCode leaves
+  //   as a "<figure>CC" displacement; a brand written in front "SDEC & 6ETAA12.8-G310"; uleengen "12平方米33cd748e200"), so the alternator
+  //   code next to it was taken: the row gets NO engine record (the cell is not read as an engine either: thà thiếu), the code is the alternator.
+  // - `doosanSwap`: a Doosan "P086TI" / "P126TI-II" / "P158LE" of the Doosan engine column (shaped like a Stamford P-frame) was taken as the
+  //   alternator and the alternator ("WHI274G", "JET274F/128KW", "K274I") as the engine: the two are swapped.
+  const ROLE_FIX_ROWS = [
+    { supplierId: "agestar", n: [101, 102, 103, 107, 110, 118, 121], header: "400-230V | General specifications", noEngine: /^(WP6D l 32E200|4DX2 l -53D-HMS20W|R6 l 05AZLDS1|NT AA855-G7 A)$/ },
+    { supplierId: "aj-power", n: [102], header: "Engine Model | Alternator Model", noEngine: /^SP344CC$/ },
+    { supplierId: "long-gen", n: [108], header: "Doosan | Longen | TAL", noEngine: /^SP344CC$/, doosanSwap: true },
+    { supplierId: "rcg-power", n: [108, 112], header: "Prime Power | Standby Power | Engine | Alternator", noEngine: /^(SDEC & 6ETAA12\.8-G310|Baudouin & 4M12G4D3\/5)$/ },
+    { supplierId: "uleengen", n: [115], header: "柴油发动机 | 交流发电机", noEngine: /^12平方米33cd(748|968)e200$/ },
+    { supplierId: "jet-power", n: [126], header: "DOOSAN Diesel Engine", doosanSwap: true },
+    { supplierId: "kachai-hangzhou", n: [2004], header: "KACHAI | Stamford", doosanSwap: true },
+    // The two below were hidden while the three tables above read the same codes as alternators (spec-diff counts a code read in the other
+    // role by ≥ 3 suppliers and by none in this one): sr-genset n2010 (Leroy Somer | SRGENSET | Stamford columns), sanq n105 / n110 (the
+    // Doosan column 斗山 writes "P126T I" / "P126T I-II" with a space: the cell as written, its key P126TI / P126TIII as every other supplier's).
+    { supplierId: "sr-genset", n: [2010], header: "Leroy Somer | SRGENSET | Stamford", doosanSwap: true },
+    { supplierId: "sanq-power", n: [105], header: "发动机型号 | 电机型号", doosanSwap: true, doosan: /^P126T I(?:-II)?$/ },
+    { supplierId: "sanq-power", n: [110], header: "Engine Model | Alternator Model", doosanSwap: true, doosan: /^P126T I(?:-II)?$/ },
+    // rise-power n120 RDL140 "P086TⅠ-1" (Roman numeral Ⅰ, the other rows of the table write "P086TI-1"): read as written.
+    { supplierId: "rise-power", n: [120], header: "Engine Model | Alternator Model | Dimension | Weight", doosanSwap: true, doosan: /^P086TⅠ-1$/ },
+  ];
   // "YD4KD(YD485D)" of comappower n113 / yanan-power n111 (S6-5, điều phối 21/11/2026; 4 rows, tables with no alternator column): the
   // pages do not say what the bracket means. Same rule as TWO_CODE_CELLS above (kept apart from its declaration on purpose).
   TWO_CODE_CELLS.push(
@@ -4114,6 +4272,9 @@
     { supplierId: "jlmech-wuhan", n: 104, model: "YC6C1320-D31", line: "| JL-880GF | 880 | 1100 | 1584 | YC6C1320-D31 | 6 | 200210 | 39.58 | 180 | 220 | 5200*2150*2600 | 8500", act: "dropspec", keys: ["bore"], khoa: "Khoa 24/11/2026", why: "[jlmech-wuhan n104] nguồn ghi đường kính × hành trình \"200210\" (gõ sai, ngoài 50–400 mm): bỏ riêng bore" },
     { supplierId: "acepow-fuan", n: 149, genset: "APX-50", line: "| PACKING SIZE(mm/Open type) | 1650x700x1100 | 190x800x1170 | 1950x860x1330 | 1950x860x1330", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[acepow-fuan n149] nguồn ghi kích thước \"190x800x1170\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
     { supplierId: "acepow-fuan", n: 149, genset: "APX-85", line: "| Fuel consumption(L/h) | 4 | 11 | 7 | ≤7", act: "dropspec", keys: ["fuel"], khoa: "Khoa 24/11/2026", why: "[acepow-fuan n149] nguồn ghi tiêu hao \"≤7\" L/h không hợp công suất của dòng: bỏ riêng tiêu hao" },
+    // shunfeng n101 SV500 (vo-giam-thanh, Khoa quyết 12/12/2026): ô khối lượng MÁY TRẦN "41149" (máy có vỏ 6480, SV450 cùng bảng 3555) gần như chắc gõ
+    // thừa số: bỏ trống riêng ô đó (`builds`: chỉ giá trị của bản trần; ô máy có vỏ 6480 giữ), không sửa số.
+    { supplierId: "shunfeng-changzhou", n: 101, genset: "SV500", line: "| SV500 | TWD1643GE | 500/625 | 550/688 | 400/230 | ≤±1% | ≤5% | 3415×1330×1940 | 41149 | 5000×1600×2455 | 6480", act: "dropspec", keys: ["weight"], builds: ["open"], khoa: "Khoa 12/12/2026", why: "[shunfeng-changzhou n101] nguồn ghi khối lượng máy trần \"41149\" kg (máy có vỏ 6480): bỏ trống riêng ô khối lượng máy trần, giữ số máy có vỏ" },
     { supplierId: "aoke-yangzhou", n: 127, genset: "AOKE-V330", line: "| AOKE-V330 | 300KW | 330KW | 沃尔沃 | TAD1343GE | 6 | 12.78 | 36 | 198 | 3130*115*1850 | 3000 | | 详细参数", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[aoke-yangzhou n127] nguồn ghi kích thước \"3130*115*1850\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
     { supplierId: "aosif", n: 115, genset: "AD697", line: "| AD697 | 632/506 | 697/558 | DP158CCS | 734 | 8V | 15.1 |", act: "dropspec", keys: ["fuel"], khoa: "Khoa 24/11/2026", why: "[aosif n115] nguồn ghi tiêu hao \"734\" L/h không hợp công suất của dòng: bỏ riêng tiêu hao" },
     { supplierId: "bdadl-shanghai", n: 117, genset: "BDA-C300", line: "| BDA-C300 | 300/375 | 东风康明斯 | 6ZTAA13-G3 | 6 | 13 | 40 | ≤205 | 3000*1150*170 | 3200", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[bdadl-shanghai n117] nguồn ghi kích thước \"3000*1150*170\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
@@ -4662,7 +4823,8 @@
         if (Object.keys(rest).length) power[x.level] = rest; else delete power[x.level];
         return { ...o, power: Object.keys(power).length ? power : null };
       }
-      else if (x.act === "dropspec") return { ...o, specs: (o.specs || []).filter((sp) => !x.keys.includes(sp.key)) };
+      // `builds` (vo-giam-thanh): only the values of those builds (a spec whose title names one); a value of another build stays.
+      else if (x.act === "dropspec") return { ...o, specs: (o.specs || []).filter((sp) => !x.keys.includes(sp.key) || (x.builds && !x.builds.includes(buildOf(sp.label)))) };
       // `dropalt` (cot-chep-lech): the alternator code of the row is not trusted: the engine record keeps the row without `other`, the
       // alternator record of the row gives nothing (no alternator code, no alternator make from it).
       else if (x.act === "dropalt") return o.kind === "alternator" ? null : { ...o, other: null };
@@ -4912,6 +5074,13 @@
     { supplierId: "astra-fuan", codes: "4B3.9-G12 4B3.9-G2 4BT3.9-G2 6CTA8.3-G2 6M33D572E200 6M33D633E200 6M33D670E200 6M33D725E310 8M33D800E200 BFM3G1 WP10D200E200 WP10D238E200 WP10D264E200 WP10D320E200 WP12D353E200 WP13D385E200 WP13D405E200 WP13D440E310 WP13D490E310 WP2.3D25E200 WP2.3D33E200 WP2.3D40E200 WP2.3D48E200 WP4.1D113E200 WP4.1D66E200 WP4.1D80E200 WP6D132E200 WP6D152E200 WP6D167E200 YC4A100Z-D20 YC4A140L-D20 YC4A180L-D20 YC4D60-D21 YC4D90Z-D21 YC4V35-D20 YC4V45Z-D20 YC4V55Z-D20 YC6A245L-D21 YC6B205L-D20 YC6MJ500-D30 YC6MJ540-D30 YC6MJ600-D30 YC6MK350L-D20 YC6MK420L-D20" },
     { supplierId: "kubota-japan", codes: "D1703 D722 V2203 V3300" },
     { supplierId: "kubota-japan", n: [106, 112, 114, 115, 117, 118, 119, 121, 122, 124, 125, 131], codes: "Z482 D1005 V1305", titleMake: "Kubota", khoa: "Khoa 25/11/2026" },
+    // teksan (gio-scfm-teksan, Khoa duyệt 12/12/2026): the page names the set ONLY in its title ("TJ12PE6"); the one "Model" line is the
+    // engine's: sources/teksan/<n>.md writes "| Engine" / "| Manufacturer | PERKINS" right above it (the crawl kept neither line). So for
+    // these 11 tables (`titleGenset`) the title is the genset model and the Model line opens the engine part; "Cooling Air Flow 60 Hz" is in
+    // that engine block, just before "| Alternator" (`coolAir`: radiator air, not the alternator's). Every code is an engine key of other
+    // suppliers already. Out: n151–n154 (gas sets, "x m3/min" / "TBA kg/h": no figure), the 58 tables with no Model line.
+    { supplierId: "teksan", n: [115, 122, 123, 131, 132, 137, 142, 146, 160, 168, 172], titleGenset: true, coolAir: /^cooling\s*air\s*flow\s*(?:50|60)\s*hz$/i,
+      codes: "403D-11G 403D-15G 4M06G2D0/S 404D-22G 4M06G4D0/S 1103A-33G 4M06G6D0/S 4M06G8D0/S 1103A-33TG1 4M06G10D0/S", khoa: "Khoa duyệt 12/12/2026" },
     { supplierId: "dingbo", codes: "1103A-33G 1104A-44TG1 1104C-44TAG2 1106A-70TAG2 1206A-E70TTAG3 403A-11G1 404A-22G1 404D-22TG 6M33D572E200 6M33D633E200 TAD1344GE-B WP13D440E310 WP13D490E310" },
   ];
   // The entry a second model line's code is on (by supplier, and by table when the entry lists `n`), or undefined.
@@ -4919,10 +5088,10 @@
   function verticalRecords(s, already, note) {
     const out = [], tables = s.specTables || [];
     tables.forEach((t, ti) => {
-      if (!(t.rows || []).length || already.some((o) => o.table === ti)) return;
+      if (!(t.rows || []).length || (already.some((o) => o.table === ti) && !columnFirstEngine(s, t))) return;
       if (GENSET_TABLES.some((x) => x.supplierId === s.id && x.n.includes(t.n))) return;
       const lines = [...(t.header || []), ...t.rows];
-      const cols = columnSheets(lines);
+      const cols = columnSheets(lines, { pct: COLUMN_FIRST.includes(s.id) });
       if (cols) {
         let src = { header: t.header || [], rows: t.rows };
         // The engine table right after it (koten), when the genset sheet has no engine line of its own.
@@ -4991,6 +5160,10 @@
       const decComma = lines.some((l) => /\d,\d{1,2}(?![\d,])/.test(l));
       const models = new Map(), engines = new Map(), alts = new Map(), levels = { prime: [], standby: [] }, specs = [];
       let part = null, partSeen = false, engBrand = null, multi = null, ratingCols = null, pendBore = null, titleMake = null;
+      // V_SECOND_ENGINE `titleGenset` (teksan): the title, when it is one code, is the genset's model line.
+      const titled = !col && V_SECOND_ENGINE.find((x) => x.titleGenset && x.supplierId === s.id && x.n.includes(+t.n));
+      const title0 = String(t.title || "").trim();
+      if (titled && vIsCode(title0) && !/\s/.test(title0)) models.set(keyOf(title0), { code: title0, brand: "" });
       cs.forEach((c, li) => {
         if (c.length === 1) { const h = headingOf(c[0]); if (h !== undefined && h !== "keep") { part = h; if (h) partSeen = true; } return; }
         const label = c[0], vals = c.slice(1).filter(Boolean);
@@ -5029,7 +5202,10 @@
         if (part === "engine" && V_BRAND.test(label)) { engBrand = vals[0]; return; }
         if (/^engine\s*(brand|make|manufacturer)$/i.test(label)) { engBrand = vals[0]; return; }
         const lv = PRIME_RATE.test(label) ? "prime" : STANDBY.test(label) ? "standby" : null;
-        if (lv && !(PRIME_RATE.test(label) && STANDBY.test(label)) && !V_NOTPOW.test(label)) {
+        // COLUMN_FIRST (koten): "| 100% Prime power | 5.6 | 6.58" is the consumption at that load (the page's heading "Fuel Comsuption
+        // (L/Hr)" is not in the saved table), read by its label as fromLabelTable reads it, not as an output.
+        const cfFuel = col && COLUMN_FIRST.includes(s.id) && /^fuel(75|50)?$/.test(specKey(label) || "");
+        if (lv && !cfFuel && !(PRIME_RATE.test(label) && STANDBY.test(label)) && !V_NOTPOW.test(label)) {
           if (part || partSeen) return; // an output in the engine's or the alternator's part is theirs
           const p = verticalPower(label, vals, decComma);
           if (!p) { say("công suất có nhãn mức nhưng không đọc được số / đơn vị", lines[li]); return; }
@@ -5037,6 +5213,7 @@
           return;
         }
         let sk = partKey(specKey(label), part, label);
+        if (titled && part === "engine" && titled.coolAir.test(String(label).trim()) && vals.length === 1 && specFits("coolAir", vals[0])) sk = "coolAir";
         // Ngoại lệ đề mục (HEADING_KEYS, sua-3-nhan-thong-so câu 2): westinpower n1117 / 1119 / 1121 đi đường bảng dọc này.
         const hk = !sk && HEADING_KEYS.find((x) => x.supplierId === s.id && t.n >= x.from && t.n <= x.to && x.label.test(String(label || "").trim()));
         if (hk && vals.length === 1 && !/^\d+[.,]$/.test(String(specVal(vals[0]) || ""))) sk = hk.key;
@@ -5151,7 +5328,8 @@
   // (Placed after verticalSheet, not before verticalRecords, so as not to touch the lines PR #1207 adds there.)
   const C_KW = /^\d+(?:[.,]\d+)?\s*kw$/i, C_KVA = /^\d+(?:[.,]\d+)?\s*kva$/i;
   const cLabelCell = (x) => !x || UNIT_CELL.test(x) || V_UNIT_MORE.test(x) || (/[a-z一-鿿]/i.test(x) && !/^[\d.,\s]/.test(x));
-  function columnSheets(lines) {
+  // `pct` (COLUMN_FIRST only): a label opening with a load in % ("100% Prime power", koten's consumption lines) is a label too.
+  function columnSheets(lines, { pct = false } = {}) {
     const cs = lines.map(cellsOf);
     let k = 0, mi = -1;
     for (let i = 0; i < Math.min(8, cs.length) && mi < 0; i++) {
@@ -5187,7 +5365,7 @@
         if (pairs.length === k) { vals = pairs; lab = c.slice(0, n - 2 * k); }
       }
       if (!vals && n >= k + 1) { vals = c.slice(n - k); lab = c.slice(0, n - k); }
-      if (!vals || !lab.some(Boolean) || !lab.every(cLabelCell)) return;
+      if (!vals || !lab.some(Boolean) || !lab.every((x) => cLabelCell(x) || (pct && /^\d{2,3}\s*%\s*[a-z]/i.test(x)))) return;
       if (vals.slice(1).every((x) => !x) && vals[0]) return; // one value written for all columns (a merged cell)
       vals.forEach((v, j) => { if (v) cols[j].push(`| ${lab.filter(Boolean).join(" | ")} | ${v}`); });
     });
@@ -5202,6 +5380,24 @@
     }
     return null;
   };
+  // Label tables read column by column, an explicit list by supplier (bo-doc-4-ncc, việc Khoa duyệt 12/12/2026; test
+  // suppliers/bo-doc-4-ncc.test.mjs). koten-power's re-crawl of 12/12/2026 saves the genset, engine and consumption tables of a page
+  // as ONE table ("| Model | KW20D5 | KW25D6" … "| Frequency | 50Hz | 60Hz" … "| Engine Model | WP2.3D25E200 | WP2.3D30E201" …);
+  // the words of the page did not change. Read by fromLabelTable such a table gives no frequency (two values) and takes the engine's
+  // "Rated power" as the set's; the crawl before split the page in three, and the genset table went through columnSheets (one
+  // frequency per column). A listed supplier's label table goes to columnSheets only when it is one in the sense of columnSheets AND
+  // every column reads ONE frequency (colHz) AND every column names an engine model: else it is read as before.
+  const COLUMN_FIRST = ["koten-power"];
+  // null: not such a table (read as before); false: such a table whose engine part is not where it should be; else the engine part.
+  function columnFirstEngine(s, t) {
+    if (!COLUMN_FIRST.includes(s.id)) return null;
+    const lines = [...(t.header || []), ...(t.rows || [])], cols = columnSheets(lines);
+    if (!cols || !cols.every((col) => colHz(col) != null && col.some((l) => V_ENGINE.test(cellsOf(l)[0] || "")))) return null;
+    const i = lines.findIndex((l) => V_ENGINE.test(cellsOf(l)[0] || "") && /model/i.test(cellsOf(l)[0] || "") && cellsOf(l).length === cols.length + 1);
+    if (i < 1) return false;
+    const j = lines.findIndex((l, k) => k > i && /^\d+\s*%/.test(cellsOf(l)[0] || ""));
+    return lines.slice(i, j < 0 ? lines.length : j);
+  }
   // Engine lines of label sheets, an explicit list (S9 cc-129, Khoa 22/11/2026: read the 129 displacement cells written in cc that
   // gave no figure; not a rule). Each entry names the table by supplier + n and its lines WORD FOR WORD (a re-crawl that changes
   // one lapses the entry, noted): `engine` = [line, code]: the line names the ENGINE role ("Engine Type", "ENGINE MODEL") and the
@@ -6282,6 +6478,12 @@
   // every other dot is still dropped (WP4.1D100E200 = WP41D100E200). "\u0001" holds the dot through the strip.
   const CAT_DOT = /(?<![A-Z0-9])((?:CAT(?:ERPILLAR)?[\s\-_–—]*)?C[\s\-_–—]*)(1\.1|1\.5|4\.4|7\.1)(?![\d.])/g;
   const keyOf = (m) => String(m).normalize("NFKC").toUpperCase().replace(CAT_DOT, (x, c, d) => c + d.replace(".", "\u0001")).replace(/[\s\-_.·–—]/g, "").replace(/\u0001/g, ".").replace(/[*†‡×]+$/, "").replace(DOOSAN_II, "$1II");
+  // The key of a GENSET name (to-may-dau-cham, Khoa duyệt 12/12/2026): keyOf, but a dot between two digits stays. A genset
+  // name carries its power, so "GKW-1.5GF" (1,5 kW) and "GKW-15GF" (15 kW) of kangwo-guangdong, "EP-CU27.5" / "EP-CU275" of
+  // excel-power-ningde are two sets (60 keys of 15 suppliers were one, all checked against their source rows). Engine /
+  // alternator / controller codes keep keyOf: there the dot is often written or left out for ONE code (6KTAA25-G31.1 / G311,
+  // WP4.1). Used for build().gensets, the "Genset rows" of spec-standard.mjs and the Tổ máy tab (GenbidToMay.indexOf).
+  const gensetKeyOf = (m) => keyOf(String(m).normalize("NFKC").replace(/(?<=\d)\.(?=\d)/g, "\u0001"));
   const MARK_TAIL = /\s*[*＊†‡★☆×]+$/;
   // A mark a supplier's note gives a meaning that tells the model apart (catalog-b, not merged with the bare model): ettes-power
   // n146 "Models with mark of "★" means the engine made by Perkins China, other models are made in UK" (the place of
@@ -6663,7 +6865,7 @@
   function builder(suppliers) {
     useManufacturing(suppliers);
     // `genset`: the rows of gensetsOf (genset tables naming no engine model), one entry per supplier + model (a genset's
-    // name is its supplier's own: "200GF" is many suppliers' sets), keyed `supplierId|keyOf(model)`.
+    // name is its supplier's own: "200GF" is many suppliers' sets), keyed `supplierId|gensetKeyOf(model)`.
     const maps = { engine: new Map(), alternator: new Map(), controller: new Map(), genset: new Map() };
     // A controller: from the supplier's `controllers` (suppliers/controllers.mjs, each with its source line) and from
     // the genset rows of its tables that name one (then with that row's genset, power and engine).
@@ -6684,7 +6886,7 @@
       if (!s.specTables?.length) return;
       const { rows, ctrls, gensets } = rowsOf(s);
       for (const o of gensets) {
-        const k = `${s.id}|${keyOf(o.model)}`, m = maps.genset;
+        const k = `${s.id}|${gensetKeyOf(o.model)}`, m = maps.genset;
         let e = m.get(k);
         if (!e) { e = { key: k, kind: "genset", model: o.model, names: new Set(), makes: [], uses: [], suppliers: new Set(), freq: new Set() }; m.set(k, e); }
         e.names.add(o.model);
@@ -7186,7 +7388,7 @@
 
   // fuelOf(table, url, line?): { fuel, from, why } or null (the rule of the section "Fuel of a table and of its rows").
   const fuelOf = (t, url, line = null) => fuelFrom(fuelSigns(t, url), line);
-  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, adjustCell, lineKey, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, V_SECOND_ENGINE, sheetPick, SHEET_FORMATS, makerAcrossFacts, isPageNo, isSheetNo };
+  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, adjustCell, lineKey, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, gensetKeyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, COLUMN_FIRST, V_SECOND_ENGINE, sheetPick, SHEET_FORMATS, makerAcrossFacts, isPageNo, isSheetNo };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.GenbidCatalog = api;
 })(typeof window !== "undefined" ? window : globalThis);

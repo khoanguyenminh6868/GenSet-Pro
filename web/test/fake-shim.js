@@ -6,6 +6,7 @@
 //   colls: { coll: { id: doc | null } } trộn vào dữ liệu mẫu (null = bỏ tài liệu);
 //   full: { "coll/id": doc } bản đầy đủ của tài liệu rút gọn (_lite, như api/lite.js): db.full(path) thay vào như shim.js;
 //   scratch: "fail" → genbidScratch ném lỗi (trang đọc chữ trong tệp bằng thư viện); mặc định trả danh sách tệp giả.
+//   failColls: ["analysis", ...] → collection nạp lỗi (onSnapshot gọi hàm báo lỗi) tới khi test gọi __gb.recover(coll).
 //   failSet: ["tracked", ...] → set() của các collection này ném lỗi mất kết nối, không ghi (ca "DB không ghi được").
 (() => {
   const patch = window.__gbPatch || {};
@@ -19,6 +20,8 @@
     }
     for (const [c, docs] of Object.entries(gb.colls)) gb.stamps[c] = Object.fromEntries(Object.keys(docs).map((id) => [id, s.stamp]));
   });
+  gb.failing = new Set(patch.failColls || []);
+  gb.recover = (c) => { gb.failing.delete(c); notify(c); }; // collection nạp lại được: báo người nghe
   const listeners = {}; // coll -> Set(fn)
   const split = (p) => { const i = p.indexOf("/"); return [p.slice(0, i), p.slice(i + 1)]; };
   const clone = (x) => (x === undefined ? undefined : JSON.parse(JSON.stringify(x)));
@@ -104,7 +107,8 @@
     collection(c) {
       return {
         doc: (id) => db.doc(c + "/" + id),
-        onSnapshot(fn) { return watch(c, () => { const m = gb.colls[c] || {}; fn({ docs: Object.keys(m).map((id) => ({ ...snapDoc(id, m[id]), updatedAt: gb.stamps[c]?.[id] })), size: Object.keys(m).length }); }); },
+        // patch.failColls: ["analysis"] → collection nạp LỖI (người nghe lỗi chạy, không có snapshot) cho tới khi test gọi __gb.recover(c).
+        onSnapshot(fn, onErr) { return watch(c, () => { if (gb.failing.has(c)) { onErr?.({ code: "unavailable", message: "Không tải được (server thử)" }); return; } const m = gb.colls[c] || {}; fn({ docs: Object.keys(m).map((id) => ({ ...snapDoc(id, m[id]), updatedAt: gb.stamps[c]?.[id] })), size: Object.keys(m).length }); }); },
       };
     },
   };
@@ -146,6 +150,15 @@
     if (!g || g === "fail") { const status = patch.specstdFailStatus || 500; throw { message: `specstd genset: HTTP ${status}`, status }; }
     const m = g[sid]?.[key];
     return m ? clone({ id: `genset:${sid}`, hash: "h", key, model: m.model ?? null, fields: m.fields || {}, via: "model" }) : null;
+  };
+  // Một doc động cơ / đầu phát / BĐK (chi tiết tổ máy, api/specstd.js ?part=<part>&key=): patch.specstdPart = { "<part>:<khoá>": doc }
+  // (không có → null như API); "fail" = lỗi HTTP (patch.specstdFailStatus). Không đặt: null. Mọi lần gọi vào gb.specstdPart.
+  window.genbidSpecStdPart = async (part, key) => {
+    (gb.specstdPart ||= []).push({ part, key });
+    const g = patch.specstdPart;
+    if (g === "fail") { const status = patch.specstdFailStatus || 500; throw { message: `specstd ${part}: HTTP ${status}`, status }; }
+    const d = g?.[`${part}:${key}`];
+    return d ? clone(d) : null;
   };
   // Dấu phiên bản (api/specstd.js ?meta=1 | head): patch.specstdMeta = object (hoặc null = chưa có dấu, "fail" = API lỗi).
   // Không đặt: dấu "done" khớp mọi NCC đang có trong DB giả và mã đọc mặc định (một tệp, cùng băm ở hai phía).

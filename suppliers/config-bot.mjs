@@ -143,7 +143,8 @@ const NORM_VI = { confirm: "cần xác nhận (nguồn không nói là của đ�
 // The normalized figure of one spec, compared only when it has everything `want` asks: { r, ok, why[] }.
 // want: { unit: "L/h" | ["dB(A)", "dB"]..., load, distance, enclosure ("enclosed" when the HSMT asks the canopied set) }.
 export function normFig(s, ctx, want = {}) {
-  const r = SN.normalize({ key: s.key, label: s.label, value: s.value, ...(s.unitCell ? { unitCell: s.unitCell } : {}), ...(s.unitMissing ? { unitMissing: s.unitMissing } : {}), ...(s.unconfirmed ? { unconfirmed: s.unconfirmed } : {}) }, ctx || NORM_CTX.get(s) || { title: "", header: [], rows: s.line ? [s.line] : [] });
+  // `build`: the build catalog.js read for a value of `encSpecs` (vo-giam-thanh PR 3); a spec of `specs` has none (unchanged).
+  const r = SN.normalize({ key: s.key, label: s.label, value: s.value, ...(s.unitCell ? { unitCell: s.unitCell } : {}), ...(s.unitMissing ? { unitMissing: s.unitMissing } : {}), ...(s.unconfirmed ? { unconfirmed: s.unconfirmed } : {}), ...(s.build ? { build: s.build } : {}) }, ctx || NORM_CTX.get(s) || { title: "", header: [], rows: s.line ? [s.line] : [] });
   if (!r) return { r: null, ok: false, why: ["value"] };
   // A fuel figure whose heading names no load is the 100% figure, as the catalog files it (Khoa 14/11/2026: giữ quy ước cũ).
   const at100 = want.load === 100 && r.cond?.load == null;
@@ -339,7 +340,29 @@ export const basisOfLine = (L, i) => {
   const t = ctx.map((_, k) => ctx.slice(ctx.length - 1 - k).join(" ")).find(has) || "";
   return BASIS_BRAND.test(t) && !BASIS_ORIGIN.test(t) ? "brand" : "origin";
 };
-export function originOfHsmt(text) {
+const GROUP_PART = /động cơ|engine|đầu phát|củ phát|alternator|(bộ|bảng|hệ thống|màn hình) điều khiển|controller|control (panel|module)|tổ máy|máy phát điện|genset|generator set/gi;
+// "engine" / "genset" / "other" (alternator or controller) by the part named nearest before the G7 / G20 of the line; null
+// when the label names none. A label naming the engine anywhere before the group is the engine's ("Động cơ, đầu phát, bộ
+// điều khiển có xuất xứ G7").
+export function partOfGroupLine(l) {
+  const g = String(l || "").search(/\bG\s?-?(7|20)\b/), head = g < 0 ? "" : l.slice(0, g);
+  if (/động cơ|engine/i.test(head)) return "engine";
+  const all = [...head.matchAll(GROUP_PART)];
+  if (!all.length) return null;
+  return /tổ máy|máy phát điện|genset|generator set/i.test(all[all.length - 1][0]) ? "genset" : "other";
+}
+// `sizing` ({ size, sizes }, the run of one size of a tender of several sizes; Khoa 13/12/2026 qua điều phối): the group of THAT
+// size, read from its own lines / section of the HSMT and the lines common to every size (sizeTextOf), when that text names
+// one ("Máy 15 kVA: Động cơ … EU; G7" beside "Máy 11 kVA: Động cơ … EU; G7, G20", IB2500280002: each size its own group, before
+// both were read as the widest). Only a size with a line that NAMES it ("Máy 15 kVA: …", sizeBlocks `tags`) and states a group:
+// the others keep the tender's (a size sizesOf reads from a standby figure, "10 kVA" of IB2500460613's 8.5 kVA machine, has no
+// line of its own, and a block that figure opens is not one genset's).
+export function originOfHsmt(text, sizing = null) {
+  if (sizing?.sizes?.length > 1) {
+    const whole = originOfHsmt(text), part = whole && sizeTextOf(text, sizing.size, sizing.sizes);
+    const mine = part && originOfHsmt(part.named) ? originOfHsmt(part.all) : null;
+    return mine || whole;
+  }
   let bestG = null, bestP = null, whole = false, kinds = new Set();
   const L = String(text ?? "").split("\n").map((x) => x.replace(/\s+/g, " ").trim());
   L.forEach((l, i) => {
@@ -349,6 +372,11 @@ export function originOfHsmt(text) {
     // origin here picks the engine, so it is not one.
     const near = [L[i - 1], l].join(" ");
     if (/b[ảa]ng điều khiển|b[ộo] điều khiển|controller|đầu phát|alternator|vật tư|phụ tùng|linh kiện/i.test(near) && !/động cơ|tổ máy|máy phát điện|engine|genset|hàng hóa|thương hiệu/i.test(near)) return;
+    // Each part its own group (Khoa 12/12/2026: "nếu động cơ và đầu phát yêu cầu khác nhau thì phải tách ra thành 2 yêu cầu"):
+    // a line whose label names the alternator or the controller nearest the group, and no engine, is that part's group, not
+    // the engine's, even with "thương hiệu" in it ("4.2 Thương hiệu bộ điều khiển: EU/G7" beside "2.2 Thương hiệu động
+    // cơ: G7", IB2600309163: the engine was filtered by G7 + EU). madeChecks reads each part's group from its own line.
+    if (partOfGroupLine(l) === "other") return;
     const group = /\bG\s?-?20\b/.test(l) ? "g20" : "g7";
     // EU on the line, or on the cell's other line: the next one when this one ends with a comma / "hoặc" or the next is
     // only that word; the one before when it ends so ("Các nước EU," / "G7").
@@ -382,9 +410,9 @@ export function originOfHsmt(text) {
 }
 // The group of the genset's suppliers: the HSMT's genset line when it asks another group than its engine line (R230);
 // else the origin. Only for the origin read from that HSMT (a group chosen on the web keeps it).
-export function gensetOriginOf(origin, hsmtText) {
+export function gensetOriginOf(origin, hsmtText, sizing = null) {
   if (!GROUP_ORIGIN.has(origin)) return origin;
-  const a = originOfHsmt(hsmtText);
+  const a = originOfHsmt(hsmtText, sizing);
   return a && a.origin === origin && a.gensetOrigin ? a.gensetOrigin : origin;
 }
 // Thương hiệu or nơi sản xuất of EACH part (Khoa, 2026-11-16/17: "nên phân biệt rõ thương hiệu và nơi sản xuất", for the
@@ -553,7 +581,7 @@ export function brandMakers(suppliers, origin) {
     return (s.relatedIds || []).some((id) => { const r = by.get(id); return r && inGroup(r) && famOf(r) === f; });
   }).map((s) => s.id);
 }
-export const partsOnlyOf = (origin, hsmtText) => GROUP_ORIGIN.has(origin) && originOfHsmt(hsmtText)?.scope === "parts";
+export const partsOnlyOf = (origin, hsmtText, sizing = null) => GROUP_ORIGIN.has(origin) && originOfHsmt(hsmtText, sizing)?.scope === "parts";
 const groupName = (origin) => GROUP_NAME[origin] || "Trung Quốc";
 const COUNTRY_VI = { CN: "Trung Quốc", TR: "Thổ Nhĩ Kỳ", IN: "Ấn Độ", KR: "Hàn Quốc", ES: "Tây Ban Nha", SE: "Thụy Điển", AE: "UAE", SG: "Singapore", VN: "Việt Nam" };
 const countryVi = (c) => (c ? COUNTRY_VI[c] || c : "chưa ghi nước");
@@ -2171,6 +2199,28 @@ function phaseForSize(L, tags, sizes, j) {
   if (new Set(stated.flatMap((x) => [...x.kinds])).size > 1) return { phase: null, how: "both, not tied" };
   return null;
 }
+// The text of one size for its origin (originOfHsmt `sizing`); null when the size is not one of `sizes`. `named` = the lines
+// that name the size ("Máy 15 kVA: …", sizeBlocks `tags`) and the section under a heading of it (SIZE_HEAD: "A Yêu cầu kỹ thuật của “Máy phát điện Diesel 15KVA/3pha, vỏ cách âm”", to the next
+// heading of another size; the HSMT states a size's origin above its first power figure, so the figure blocks of sizeBlocks miss
+// it); `all` = `named` + the lines of no size. A heading names one size: its one figure is that size's prime (±5 %).
+const SIZE_HEAD = /^\s*(?:[A-Z]|[IVX]{1,4}|\d{1,2}|ph[ầa]n\s+\S+|h[ạa]ng\s+m[ụu]c\s+\S+|m[ụu]c\s+\S+)[.):\s–-]/i;
+export function sizeTextOf(text, size, sizes) {
+  const t = technicalPart(text), { L, tags } = sizeBlocks(t, sizes), j = sizes.findIndex((s) => s === size || (s.cap?.unit === size.cap?.unit && s.cap?.value === size.cap?.value));
+  if (j < 0) return null;
+  const sec = [];
+  for (let i = 0, cur = -1; i < L.length; i++) {
+    const l = L[i];
+    if (l.length <= 200 && SIZE_HEAD.test(l) && /yêu\s*cầu|máy\s*phát|tổ\s*máy|\bmáy\b/i.test(l)) {
+      const figs = [...l.matchAll(/(\d{1,4}(?:[.,]\d+)?)\s*(kVA)\b/gi)].map((m) => Number(m[1].replace(",", ".")));
+      const hit = figs.length === 1 ? sizes.flatMap((s, k) => (s.cap?.unit === "kVA" && Math.abs(figs[0] - s.cap.value) <= 0.05 * s.cap.value ? [k] : [])) : [];
+      if (hit.length === 1) cur = hit[0];
+    }
+    sec.push(cur);
+  }
+  const kind = (i) => (tags[i] === -2 ? "common" : tags[i] >= 0 ? (tags[i] === j ? "own" : "other") : sec[i] >= 0 ? (sec[i] === j ? "own" : "other") : "common");
+  const ks = L.map((_, i) => kind(i));
+  return { all: L.filter((_, i) => ks[i] !== "other").join("\n"), named: L.filter((_, i) => ks[i] === "own").join("\n") };
+}
 // The minimums of the run of `size` among `sizes` (sizesOf) in the HSMT text `t`; `extra` (the requests added on the web)
 // is outside every block. `how` says per key where the figure came from: own, common, none (and why).
 export function minsForSize(t, size, sizes, extra = "") {
@@ -3775,7 +3825,9 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   // origin (Khoa, 2026-11-04). Trung Quốc, G7, G20 or Khác chosen on the web stays.
   const fromHsmt = reqData.from === "sync" || originOfReq(reqData.origin) === "all", asked = fromHsmt ? "all" : originOfReq(reqData.origin);
   // The whole text, the notice's webform chapters too (Codex R240): check reads the origin from the same hsmt.txt.
-  const auto = fromHsmt ? originOfHsmt(text) : null;
+  // A tender of several sizes: the group of this run's size (originOfHsmt `sizing`, Khoa 13/12/2026).
+  const sizing = multi ? { size: multi.size, sizes: multi.sizes } : null;
+  const auto = fromHsmt ? originOfHsmt(text, sizing) : null;
   const sync = BP.brandSyncOf(text);
   // The genset make / model the HSMT names (named-genset.mjs): the analysis' lines checked against the HSMT, else the
   // HSMT's own rows. A tender of several sizes with a model each: the rows of those models are scored, not let past the
@@ -3785,7 +3837,7 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   // `use`: NCC Gợi ý được dùng (bỏ incomplete, usableSuppliers). `all` (cả incomplete) chỉ còn cho suppliers.json: Tìm NCC liệt kê
   // mọi NCC trong hệ thống để không gợi ý lại NCC đã ẩn; check() tự lọc lại.
   const use = usableSuppliers(all);
-  const origin = auto?.origin || asked, full = CAT.build(use), cn = cnSuppliers(use), partsOnly = partsOnlyOf(origin, text), brand = auto?.basis === "brand" && !partsOnly, grp = groupSuppliers(use, gensetOriginOf(origin, text), !!sync, partsOnly, brand);
+  const origin = auto?.origin || asked, full = CAT.build(use), cn = cnSuppliers(use), partsOnly = partsOnlyOf(origin, text, sizing), brand = auto?.basis === "brand" && !partsOnly, grp = groupSuppliers(use, gensetOriginOf(origin, text, sizing), !!sync, partsOnly, brand);
   // Its sellers stay whatever the origin rule keeps (Khoa 2026-11-12: "chỉ NCC đặt tại Trung Quốc" never drops the named genset).
   if (grp && namedG) for (const id of NG.namedSuppliers(use, namedG)) grp.add(id);
   const cat = { ...full, engines: byOrigin(full.engines, origin, cn, grp) };
@@ -7881,6 +7933,31 @@ const PRP_HEAD = /prime|\bPRP\b|主用|常用/i;
 const ceilOf = (t) => /≤|<=|<|t[ốo]i\s*đa|kh[ôo]ng\s*(l[ớo]n|v[ưượ]t|qu[áa])|max/i.test(t);
 const floorOf = (t) => /≥|>=|>|t[ốo]i\s*thi[ểe]u|kh[ôo]ng\s*(nh[ỏo]|th[ấa]p)|min|đ[ếe]n\s*\d/i.test(t);
 const mmOf = (t) => { const n = numbersIn(String(t).replace(/(\d)\.(\d{3})\b/g, "$1$2")); return n.length >= 3 ? n.slice(0, 3).map((v) => (v < 20 ? v * 1000 : v)) : null; };
+// Máy trần / máy có vỏ giảm thanh (vo-giam-thanh PR 3, Khoa duyệt 12/12/2026): the build the HSMT asks, from the requirement itself
+// and the HSMT's "Vỏ cách âm" (canopy) / "Loại tổ máy" (genset_type) requirements. The canopy: "vỏ" + cách âm / giảm âm / giảm thanh /
+// chống ồn, canopy, soundproof, silent type ("giảm âm" alone is also the exhaust silencer: not read). Open: máy trần, loại / kiểu trần,
+// khung trần, open type / frame / skid. A text that says it is not asked or optional ("không yêu cầu", "tùy chọn") is not read. Both
+// builds, or none: null (the rule keeps what it did before).
+// Whole words only (soát #1520: "máy trang bị" was read as "máy tran"): `\b` of JS does not know Vietnamese letters with marks, so the
+// boundary is "no letter / digit" before and after (`u` flag, \p{L} \p{N}).
+const ASK_ENCLOSED = /(?<![\p{L}\p{N}])(?:v[ỏo]\s*(?:m[áa]y\s*)?(?:c[áa]ch\s*[âa]m|gi[ảa]m\s*[âa]m|gi[ảa]m\s*thanh|ch[ốo]ng\s*[ồo]n)|canopy|sound\s*-?\s*proof|sound\s*attenuated|silent\s*type|super\s*silent)(?![\p{L}\p{N}])/iu;
+const ASK_OPEN = /(?<![\p{L}\p{N}])(?:m[áa]y\s*tr[ầa]n|(?:lo[ạa]i|ki[ểe]u)\s*tr[ầa]n|khung\s*tr[ầa]n|open\s*(?:type|frame|skid))(?![\p{L}\p{N}])/iu;
+const ASK_NOT = /kh[ôo]ng\s*(?:y[êe]u\s*c[ầa]u|c[ầa]n|c[óo]|bao\s*g[ồo]m|k[èe]m|b[ắa]t\s*bu[ộo]c)|t[ùu]y\s*ch[ọo]n|\boption/i;
+export const BUILD_VI = { open: "máy trần", enclosed: "máy có vỏ giảm thanh" };
+export function buildAsked(reqs, r) {
+  const texts = [r, ...(reqs || []).filter((q) => q !== r && (q.code === "canopy" || q.code === "genset_type"))].map((q) => `${q?.requirement || ""} ${q?.quote || ""}`).filter((t) => !ASK_NOT.test(t));
+  const got = new Set();
+  for (const t of texts) { if (ASK_ENCLOSED.test(t)) got.add("enclosed"); if (ASK_OPEN.test(t)) got.add("open"); }
+  return got.size === 1 ? [...got][0] : null;
+}
+// The figures of one key on a genset row with their build: `specs` (a value catalog.js tagged with its build in `encSpecs`, `same`,
+// takes it) and the values `encSpecs` adds (the other build, a cell the first reading did not keep), each normalized with its build.
+export function rowBuilds(row, key, unit) {
+  const enc = row?.encSpecs || [], ctx = useNormCtx(row);
+  const tagged = (s) => enc.find((x) => x.same && x.key === s.key && x.label === s.label && x.value === s.value)?.build;
+  const list = [...(row?.specs || []).filter((s) => s.key === key).map((s) => (tagged(s) ? { ...s, build: tagged(s) } : s)), ...enc.filter((x) => !x.same && x.key === key).map(({ same, ...x }) => x)];
+  return list.map((s) => { const n = normFig(s, ctx, { unit }); return { s, n, build: n.r?.cond?.enclosure || null }; });
+}
 export function khoaRules(c, reqs, row, { origin } = {}) {
   // A confirm keeps what the check already offered and quoted (điều phối 2026-11-11: "3550 kg" of the agent was wiped).
   const set = (r, x, status, extra) => putCheck(c, x, { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", offered: x?.offered || "", ...(x?.sourceQuote ? { sourceQuote: x.sourceQuote } : {}), part: r.part || "genset", level: r.level === "option" ? "option" : "core", status, byCode: true, ...extra });
@@ -7932,6 +8009,42 @@ export function khoaRules(c, reqs, row, { origin } = {}) {
     const has = specs.length > 0 || (code === "ambient" && /ambient|nhi[ệe]t\s*đ[ộo]\s*m[ôo]i|°C|℃|环境/i.test(all));
     const fixed = (code === "dimensions" || code === "weight") && !ceilOf(t) && !floorOf(t) && /\d/.test(req);
     const fixNote = fixed ? ` HSMT ghi ${code === "weight" ? "khối lượng" : "kích thước"} là số cố định (không có ≤ / ≥), có thể chép từ một model cụ thể.` : "";
+    // Máy trần / máy có vỏ giảm thanh (vo-giam-thanh PR 3, Khoa duyệt 12/12/2026): the HSMT asks one build and gives a ceiling → only
+    // the figure of THAT build counts. The row writes it (once, or the same figure more than once): compared. The row writes only the
+    // other build's figure(s): "xác nhận khi đặt hàng", the source has not written this build's, the other build's figure is not used.
+    // Figures with no build, or two different figures of the build: as before (below). No build asked: as before.
+    const asked = key ? buildAsked(reqs, r) : null, want = asked && !fixed && ceilOf(t) && !/±/.test(t) ? asked : null;
+    if (want) {
+      const unit = code === "weight" ? "kg" : code === "dimensions" ? "mm" : ["dB(A)", "dB"];
+      const B = rowBuilds(row, key, unit), mine = B.filter((x) => x.build === want), other = B.filter((x) => x.build && x.build !== want);
+      const field = code === "weight" ? "khối lượng" : code === "dimensions" ? "kích thước" : "độ ồn";
+      if (!mine.length && other.length && !B.some((x) => !x.build)) {
+        set(r, o.x, "confirm", { confirm: "order", rule: "vo-may", why: `nguồn chưa ghi ${field} của ${BUILD_VI[want]}`,
+          note: `Code ghi: HSMT đòi ${BUILD_VI[want]}; nguồn chưa ghi ${field} của ${BUILD_VI[want]} (dòng tổ máy chỉ ghi ${other.map((x) => `${x.s.value} của ${BUILD_VI[x.build]}`).join("; ")}), không dùng số của ${BUILD_VI[other[0].build]} để so; NCC xác nhận khi đặt hàng.` });
+        continue;
+      }
+      if (mine.length && new Set(mine.map((x) => x.s.value)).size === 1) {
+        const s = mine[0].s, ctx = useNormCtx(row), lab = `${BUILD_VI[want]}, ${s.label}`;
+        let ok = null, off = `${s.value} (${lab})`, n = null;
+        if (code === "weight") {
+          const lim = oneFig(req, /(\d[\d.,]*)\s*kg\b/gi);
+          n = normFig(s, ctx, { unit: "kg", enclosure: want });
+          if (lim != null && n.ok && n.r.num != null) { ok = n.r.num <= lim; off = `${figVi(n.r.num)} kg (${lab})`; }
+        } else if (code === "dimensions") {
+          const lim = mmOf(req);
+          n = normFig(s, ctx, { unit: "mm", enclosure: want });
+          const d = n.ok && n.r.dims, v = d ? (d.asWritten || [d.L, d.W, d.H]) : null;
+          if (lim && v && v.every((x) => x != null)) { ok = v.every((x, i) => x <= lim[i]) ? true : v.some((x, i) => x > lim[i]) ? false : null; off = `${s.value} mm (${lab})`; }
+        } else if (code === "noise") {
+          const lim = oneFig(req, /(\d{2,3}(?:[.,]\d)?)\s*dB/gi), dist = Number((req.match(/(\d{1,2})\s*m\b/) || [])[1]) || null;
+          n = normFig(s, ctx, { unit: ["dB(A)", "dB"], distance: dist, measure: "LpA", enclosure: want });
+          if (lim != null && dist && n.ok && n.r.num != null) { ok = n.r.num <= lim; off = `${figVi(n.r.num)} dB(A) (${lab})`; }
+        }
+        if (ok == null) set(r, o.x, "unclear", { offered: off, sourceQuote: row.line, rule: "chuan-hoa", note: `Code chưa so: số ${field} của ${BUILD_VI[want]} trên dòng tổ máy ${n && !n.ok ? normWhyVi(n.why) : "không ra một số đủ đơn vị / điều kiện để so với mức HSMT"} (lớp chuẩn hoá).` });
+        else set(r, o.x, ok ? "met" : "not_met", { offered: off, sourceQuote: row.line, rule: "vo-may", note: `Code so số ${field} của ${BUILD_VI[want]} (HSMT đòi ${BUILD_VI[want]}) của dòng tổ máy với mức HSMT.` });
+        continue;
+      }
+    }
     // The check already offers a figure (found in another source of the configuration): under a limit it stays "unclear".
     const agentFig = /\d/.test(String(o.x?.offered || ""));
     if (!fixed && !has && agentFig) continue;
@@ -7942,7 +8055,8 @@ export function khoaRules(c, reqs, row, { origin } = {}) {
     // The row gives a figure: compare when it is one build (no open / canopy pair) and the HSMT gives a ceiling.
     if (specs.length !== 1 || /open|soundproof|silent|canopy|开架|静音|防音/i.test(head) || !ceilOf(t) || /±/.test(t)) continue;
     // The HSMT asks the canopied set ("có vỏ giảm âm") and the row does not say which build its figure is: unchanged.
-    if (code !== "noise" && /v[ỏo]\s*(gi[ảa]m|c[áa]ch)\s*[âa]m|canopy|silent|soundproof|c[áa]ch\s*[âa]m/i.test(t) && !/silent|canopy|soundproof|enclos|静音|防音/i.test(`${all} ${specs[0].label}`)) continue;
+    // The build may be asked in the HSMT's canopy / genset type requirement, not in this one (`asked`, vo-giam-thanh PR 3).
+    if (code !== "noise" && (asked || /v[ỏo]\s*(gi[ảa]m|c[áa]ch)\s*[âa]m|canopy|silent|soundproof|c[áa]ch\s*[âa]m/i.test(t)) && !/silent|canopy|soundproof|enclos|静音|防音/i.test(`${all} ${specs[0].label}`)) continue;
     const s = specs[0];
     let ok = null, off = "";
     if (code === "weight") {
@@ -7959,7 +8073,7 @@ export function khoaRules(c, reqs, row, { origin } = {}) {
     // them, the size open or canopied as the source says (the canopied one when the HSMT asks it), the noise at the HSMT's
     // distance. Not comparable where the old reading compared → "Chưa rõ" with why.
     if (specNormOn("other")) {
-      const old = ok, canopy = /v[ỏo]\s*(gi[ảa]m|c[áa]ch)\s*[âa]m|canopy|silent|soundproof|c[áa]ch\s*[âa]m/i.test(t) ? "enclosed" : null;
+      const old = ok, canopy = /v[ỏo]\s*(gi[ảa]m|c[áa]ch)\s*[âa]m|canopy|silent|soundproof|c[áa]ch\s*[âa]m/i.test(t) ? "enclosed" : asked;
       let n = null;
       ok = null;
       if (code === "weight") {

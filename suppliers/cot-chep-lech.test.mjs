@@ -73,7 +73,9 @@ test("C3 agestar n104 b5 / n118 b29: phần phải chép từ b4 / b28 → bỏ 
 
 test("C4 agestar n110 b15: kích thước của bản có vỏ cách âm (n121 b33) ở 33 / 33 dòng → bỏ kích thước, giữ khối lượng; b14 giữ", () => {
   const b15 = at("agestar", 110, 15), b14 = at("agestar", 110, 14);
-  assert.equal(b15.length, 33);
+  // 32 bản ghi động cơ (33 dòng): dòng GR138 "R6 l 05AZLDS1 | … | ASG274E" không còn bản ghi động cơ ASG274E (ô động cơ OCR vỡ,
+  // ASG274E là đầu phát; no-nho-bo-doc 12/12/2026, ROLE_FIX_ROWS); bản ghi đầu phát của dòng đó vẫn bỏ kích thước như mọi dòng của b15.
+  assert.equal(b15.length, 32);
   for (const r of b15) { assert.equal(spec(r, "dims"), undefined, r.genset); assert.ok(spec(r, "weight"), r.genset); }
   assert.ok(b14.every((r) => spec(r, "dims")), "bảng 50 Hz bản mở giữ kích thước");
   const alt = at("agestar", 110, 15, "alternator");

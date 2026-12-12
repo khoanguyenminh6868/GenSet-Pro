@@ -11,12 +11,13 @@
 // Điều kiện DỪNG (ghi `_dung.json`, ocr-sheets-run không đọc tiếp): tờ loại > 10 % lượt; một trường đọc được ít hơn kỳ vọng quá
 // `LIMIT` = max(min(25 % ô có in, 50 % kỳ vọng), 3 độ lệch chuẩn nhị thức) khi lượt có ≥ 15 ô tờ CÓ in giá trị của trường (kỳ vọng
 // = Σ tỉ lệ đọc của nhóm công suất ≤ 50 / 50–300 / > 300 kW ở 48 tờ; ô "không thấy nhãn" tính là ô có in khi trường có hàng trên
-// ≥ 80 % tờ cùng nhóm của mốc; dưới 15 ô chỉ cảnh báo); ≥ 3 tờ "không thấy nhãn / lưới"; nhãn lạ trên ≥ 2 tờ; lượt dừng vì 401 /
+// ≥ 80 % tờ cùng nhóm của mốc; dưới 15 ô chỉ cảnh báo); một nhóm công suất in trường ở ≥ 8 tờ mà thiếu > max(80 % kỳ vọng
+// nhóm, 3σ nhóm) (soát lần 3 #1494 S2); ≥ 3 tờ "không thấy nhãn / lưới"; nhãn lạ trên ≥ 2 tờ; lượt dừng vì 401 /
 // 403 / 429 / CAPTCHA; tệp hỏng (`<mã>.json`, `_gate-*.json`, `_status.json` đọc lỗi / thiếu khoá, soát lần 2 #1494 G1b). Không
 // dừng thì ghi `_cho-soat.json`: lượt kế chỉ chạy khi người soát xoá tệp này; thấy 1 số sai trong mẫu soát thì đổi tên thành `_dung.json`.
 import fs from "node:fs";
 import path from "node:path";
-import { TEMPLATES, plain, dist } from "./ocr-sheets.mjs";
+import { TEMPLATES, plain, dist, POWER_RATIO_WHY, POWER_ORDER_WHY } from "./ocr-sheets.mjs";
 
 const RAND_SHEETS = 3, RAND_CELLS = 30, MIN_PRINTED = 15, ALWAYS = [["coolant", 1], ["weight", 1]];
 // Hãng của tờ: ô hãng động cơ đã nhận, không có thì chữ trước "Engine" trong tiêu đề trang máy.
@@ -68,16 +69,34 @@ export function baselineOf(recs, T) {
 // So tỉ lệ đọc của lượt với kỳ vọng theo nhóm: { key: { n, got, expect, sd, short, verdict: "dừng" | "cảnh báo" | null } }.
 export const LIMIT = ({ n, expect, sd }) => Math.max(Math.min(0.25 * n, 0.5 * expect), 3 * sd);
 export const LIMIT_TEXT = "max(min(25 % ô có in, 50 % kỳ vọng), 3σ)";
-export function fillCheck(ok, T, base, limit = LIMIT) {
+// Soát lần 3 #1494 S2: ngưỡng cả lượt bỏ lọt MỘT nhóm công suất mất hết ô trong lượt trộn (nhóm 50–300 kW = 23 % lượt 94 tờ mất
+// 100 % ô: thiếu 22 < 25 % × 94). Thêm điều kiện theo từng nhóm: trường có in ở ≥ GROUP_MIN_SHEETS tờ của nhóm mà thiếu
+// > max(GROUP_SHARE × kỳ vọng nhóm, 3σ nhị thức của nhóm) → dừng (GROUP_SHARE 0,8: điều phối chọn 12/12/2026, #1522). Đo trên
+// 2.000 lượt rút có hoàn lại từ 48 tờ mốc, lượt dừng oan thêm chỉ vì luật nhóm (48 / 94 tờ): 50 % không 3σ 77 % / 61 %; 50 % + 3σ
+// 9 % / 7 %; 80 % + 3σ 2,9 % / 1,6 %. Một nhóm mất 100 % ô trong lượt trộn 94 tờ dừng ở 146 / 154 cặp trường × nhóm với mọi ngưỡng
+// có 3σ (8 cặp không dừng: nhóm chỉ đọc được ở ≤ 6 tờ). `groups` của mỗi trường:
+// { nhóm: { sheets, n, got, expect, sd, short, limit, verdict } }.
+export const GROUP_MIN_SHEETS = 8, GROUP_SHARE = 0.8;
+export const GROUP_LIMIT = ({ expect, sd }) => Math.max(GROUP_SHARE * expect, 3 * sd);
+export function fillCheck(ok, T, base, limit = LIMIT, groupLimit = GROUP_LIMIT) {
   const out = {}, st = ok.map((r) => { const g = groupOf(r); return [g, cellStats(r, T, shareOf(base, g))]; });
   for (const k of T.blocks.flatMap((b) => b.rows.map((r) => r.key))) {
     let n = 0, got = 0, expect = 0, v = 0;
-    for (const [g, s] of st) { const a = base.groups?.[k]?.[g]; if (!a || !a[1]) continue; const p = a[0] / a[1]; for (const c of s[k]) if (c.printed) { n++; got += c.filled ? 1 : 0; expect += p; v += p * (1 - p); } }
+    const byGroup = {};
+    for (const [g, s] of st) {
+      const a = base.groups?.[k]?.[g]; if (!a || !a[1]) continue;
+      const p = a[0] / a[1], G = (byGroup[g] ||= { sheets: 0, n: 0, got: 0, expect: 0, v: 0 });
+      if (s[k].some((c) => c.printed)) G.sheets++;
+      for (const c of s[k]) if (c.printed) { n++; got += c.filled ? 1 : 0; expect += p; v += p * (1 - p); G.n++; G.got += c.filled ? 1 : 0; G.expect += p; G.v += p * (1 - p); }
+    }
     const sd = Math.sqrt(v), short = expect - got, lim = limit({ n, expect, sd }), over = n && short > lim;
-    out[k] = { n, got, expect: +expect.toFixed(1), sd: +sd.toFixed(2), short: +short.toFixed(1), limit: +lim.toFixed(1), verdict: over ? (n >= MIN_PRINTED ? "dừng" : "cảnh báo") : null };
+    const groups = Object.fromEntries(Object.entries(byGroup).map(([g, G]) => { const sh = G.expect - G.got, gsd = Math.sqrt(G.v), gl = groupLimit({ expect: G.expect, sd: gsd });
+      return [g, { sheets: G.sheets, n: G.n, got: G.got, expect: +G.expect.toFixed(1), sd: +gsd.toFixed(2), short: +sh.toFixed(1), limit: +gl.toFixed(1), verdict: G.sheets >= GROUP_MIN_SHEETS && sh > gl ? "dừng" : null }]; }));
+    out[k] = { n, got, expect: +expect.toFixed(1), sd: +sd.toFixed(2), short: +short.toFixed(1), limit: +lim.toFixed(1), verdict: over ? (n >= MIN_PRINTED ? "dừng" : "cảnh báo") : null, groups };
   }
   return out;
 }
+const GROUP_NAME = { le50: "≤ 50 kW", "50-300": "50–300 kW", gt300: "> 300 kW" };
 // Số giả ngẫu nhiên theo hạt (mulberry32), trộn danh sách.
 const rng = (seed) => { let a = [...String(seed)].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261); return () => { a = (a + 0x6d2b79f5) >>> 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; };
 const shuffle = (xs, r) => { const a = [...xs]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -90,6 +109,9 @@ export function gateOf(recs, T, status, base, seed) {
   const full = (rec, why) => cellsOf(rec).forEach((c) => add(c, why));
   // 100 % ô eye (công suất tờ khác web) và ô định danh của tờ bị loại.
   for (const x of ok) for (const k of x.judge.eye ?? []) add({ id: x.id, key: "power", col: k === "standby" ? 2 : 1 }, "eye: công suất tờ khác web");
+  // Ô công suất bị `judge` bỏ vì kW / kVA lệch 0,8 hoặc PRP > ESP (giai đoạn 2 lượt 3, p274): soát ảnh, không lấy số khác thay.
+  // Soát #1533 N1: luật PRP > ESP bỏ CẢ HAI cột nhưng chỉ ghi `drop.power` → đưa cả cột 2 vào danh sách.
+  for (const x of ok) for (const [k, col] of [["power", 1], ["power#2", 2]]) { const why = x.judge.drop?.[k] ?? ""; if (why.includes(POWER_RATIO_WHY) || why.includes(POWER_ORDER_WHY)) for (const c of k === "power" && why.includes(POWER_ORDER_WHY) ? [1, 2] : [col]) add({ id: x.id, key: "power", col: c }, `công suất bị bỏ: ${why.split(":")[0]}`); }
   for (const x of rejected) for (const c of cellsOf(x)) if (ID_KEYS.includes(c.key)) add(c, `tờ bị loại: ${x.judge.reject}`);
   // Soát lần 2 #1494 N3: tờ nhận theo đường C1 (model chưa đọc được, nhận nhờ công suất + Hz + mã động cơ / tiêu hao khớp trang;
   // tiêu hao trùng giữa hai máy cùng công suất có thật) → mọi ô định danh vào danh sách soát.
@@ -109,6 +131,8 @@ export function gateOf(recs, T, status, base, seed) {
   // 30 ô ngẫu nhiên của các trường C2 (có khoảng hợp lý) đã nhận.
   const c2 = ok.flatMap((x) => Object.keys(T.ranges ?? {}).flatMap((k) => (x.judge.keep[k] ?? []).map((v, i) => v != null && { id: x.id, key: k, col: i + 1 }).filter(Boolean)));
   for (const c of shuffle(c2, r).slice(0, RAND_CELLS)) add(c, "ô C2 ngẫu nhiên");
+  // Giai đoạn 2 (điều phối 12/12/2026, sau p274): MỌI ô công suất đã cắt của tờ nhận vào danh sách soát, sau mọi luật khác (lý do của luật khác giữ) (ảnh hàng công suất được giữ).
+  for (const x of ok) for (const c of cellsOf(x)) if (c.key === "power") add(c, "công suất: soát mọi ô của tờ nhận");
   // Số liệu tự động + điều kiện dừng.
   const keys = T.blocks.flatMap((b) => b.rows.map((x) => x.key)), fill = fillCheck(ok, T, base);
   const noLabel = read.filter((x) => Object.entries(x.sheet.bad ?? {}).some(([k, w]) => /^không thấy lưới/.test(w) || (base.core.includes(k) && missing(w))));
@@ -118,6 +142,8 @@ export function gateOf(recs, T, status, base, seed) {
   if (status?.error) warn.push(`lượt lỗi giữa chừng: ${status.error} (các tờ đã đọc vẫn được chốt)`);
   if (read.length && rejected.length / read.length > 0.1) stop.push(`tờ bị loại ${rejected.length} / ${read.length} > 10 %`);
   for (const [k, f] of Object.entries(fill)) if (f.verdict) (f.verdict === "dừng" ? stop : warn).push(`trường ${k} đọc ${f.got} / ${f.n} ô có in (${pct(f.got, f.n)} %), kỳ vọng ${f.expect} (${pct(f.expect, f.n)} %), thiếu ${f.short} > ngưỡng ${f.limit} = ${LIMIT_TEXT} (25 % = ${(0.25 * f.n).toFixed(1)}, 50 % kỳ vọng = ${(0.5 * f.expect).toFixed(1)}, 3σ = ${(3 * f.sd).toFixed(1)})${f.verdict === "cảnh báo" ? ` — dưới ${MIN_PRINTED} ô có in nên chỉ cảnh báo` : ""}`);
+  for (const [k, f] of Object.entries(fill)) if (f.verdict !== "dừng") for (const [gr, G] of Object.entries(f.groups ?? {})) if (G.verdict === "dừng")
+    stop.push(`trường ${k} nhóm ${GROUP_NAME[gr] ?? gr}: in ở ${G.sheets} tờ, đọc ${G.got} / ${G.n} ô có in, kỳ vọng ${G.expect}, thiếu ${G.short} > ngưỡng ${G.limit} = max(${Math.round(100 * GROUP_SHARE)} % kỳ vọng nhóm = ${(GROUP_SHARE * G.expect).toFixed(1)}, 3σ = ${(3 * G.sd).toFixed(1)})`);
   if (noLabel.length >= 3) stop.push(`${noLabel.length} tờ "không thấy nhãn / lưới" (mẫu tờ mới?): ${noLabel.map((x) => x.id).join(" ")}`);
   for (const [l, ids] of strange) if (ids.length >= 2) stop.push(`nhãn lạ "${l}" trên ${ids.length} tờ: ${ids.join(" ")}`);
   return {
@@ -207,9 +233,16 @@ export function gateDir(dir, T, run, { keep = null, ncc = "" } = {}) {
   }
   g.broken = broken;
   g.stop.push(...broken.map((b) => `tệp hỏng ${b} (tờ này chưa chốt; sửa tệp rồi chốt lại)`));
-  writeJsonAtomic(path.join(dir, `_gate-${run}.json`), { run, at: new Date().toISOString(), ids: recs.map((x) => x.id), ...g });
+  // Soát lần 3 #1494 S3: "Re-run" workflow giữ nguyên run_id → `_gate-<run>.json` có sẵn KHÔNG ghi đè (tờ của lần chạy trước sẽ
+  // thành "chưa chốt"): ghi `_gate-<run>-2.json`, `-3`…
+  let gateName = `_gate-${run}.json`;
+  for (let i = 2; fs.existsSync(path.join(dir, gateName)); i++) gateName = `_gate-${run}-${i}.json`;
+  g.gateFile = gateName;
+  // Soát lần 3 #1494 S1: tệp chặn (`_dung.json` / `_cho-soat.json`) ghi TRƯỚC `_gate-*.json`. Bị giết giữa hai lệnh ghi thì còn tệp
+  // chặn mà tờ chưa chốt: lượt kế dừng, bước Checkpoint chốt lại. Thứ tự ngược lại để lại tờ đã chốt mà không có danh sách soát.
   if (g.stop.length) dung(g.stop, { review: g.review.length, broken });
-  else writeJsonAtomic(path.join(dir, "_cho-soat.json"), { run, stop: [], review: g.review.length, note: `Soát ${g.review.length} ô của _gate-${run}.json (ảnh: nhánh tmp/${ncc}-crops-${run}). Đúng hết: xoá tệp này rồi push. Có 1 số sai: đổi tên thành _dung.json.` });
+  else writeJsonAtomic(path.join(dir, "_cho-soat.json"), { run, stop: [], review: g.review.length, note: `Soát ${g.review.length} ô của ${gateName} (ảnh: nhánh tmp/${ncc}-crops-${run}). Đúng hết: xoá tệp này rồi push. Có 1 số sai: đổi tên thành _dung.json.` });
+  writeJsonAtomic(path.join(dir, gateName), { run, at: new Date().toISOString(), ids: recs.map((x) => x.id), ...g });
   if (st) writeJsonAtomic(stFile, { ...st, gated: run });
   clearCrops((id, key, col) => g.review.some((c) => c.id === id && c.key === key && c.col === col));
   return g;

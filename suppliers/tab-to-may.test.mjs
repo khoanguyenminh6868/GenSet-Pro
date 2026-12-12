@@ -38,7 +38,7 @@ test("C: dòng tổ máy biao-xiamen AI-1500 ghi '≥5%' → doc tổ máy có 5
 
 test("danh sách (từ danh mục) = bản chuẩn: cùng model, tên, công suất, tần số, động cơ, đầu phát; chi tiết vẽ đủ mục", () => {
   const list = ["superwatt-swt", "awt-aiweite", "biao-xiamen", "acepow-fuan"].map(sup);
-  const rows = TM.indexOf(CAT.build(list), CAT.keyOf);
+  const rows = TM.indexOf(CAT.build(list), CAT.gensetKeyOf);
   const std = new Map();
   for (const d of standardOf(list).filter((x) => x.part === "genset")) for (const [k, m] of Object.entries(d.models)) std.set(`${d.supplierId}|${k}`, m);
   assert.deepEqual(rows.map((r) => r.id).sort(), [...std.keys()].sort());
@@ -77,5 +77,9 @@ test("chữ trên màn: mức công suất, bản trần / vỏ, thiếu đơn v
   const bad = TM.detailHtml({ sid: "a" }, { fields: { weight: [{ value: 3300, unit: "kg", src: { n: 7 } }] } }, { srcUrl: () => "javascript:alert(1)" });
   assert.match(bad, /Nguồn \[7\]/);
   assert.doesNotMatch(bad, /javascript:|href="[^#]/);
-  assert.match(html, /Trường chưa có giá trị \(34\): để trống/);
+  // Trường trống (to-may-tach-dong-co PR 2): tên trường + "Chưa có số" ngay trong khối, không gập.
+  assert.match(html, /1 \/ 35 trường có giá trị/);
+  assert.equal((html.match(/>Chưa có số</g) || []).length, 34);
+  assert.match(html, /<dt data-tmf="noise" class="tmnone">Độ ồn<\/dt><dd data-tmf="noise" class="tmnone">/);
+  assert.doesNotMatch(html, /<details/);
 });

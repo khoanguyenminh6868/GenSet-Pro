@@ -21,15 +21,17 @@ const order = opt("--order");
 const pageList = order === "ten" ? list.slice().sort((a, b) => String(a.names?.en || a.names?.zh || a.id).localeCompare(String(b.names?.en || b.names?.zh || b.id)))
   : order === "nguoc" ? list.slice().reverse() : list;
 const built = CAT.build(pageList);
-const rows = TM.indexOf(built, CAT.keyOf);
-console.log(`danh mục: ${rows.length} model tổ máy, ${new Set(rows.map((r) => r.sid)).size} NCC (${Date.now() - t0} ms)`);
+const rows = TM.indexOf(built, CAT.gensetKeyOf);
+console.log(`danh mục: ${rows.length} dòng tổ máy (NCC + model + động cơ) = ${TM.countsOf(rows).models} model, ${new Set(rows.map((r) => r.sid)).size} NCC (${Date.now() - t0} ms)`);
 
-let docs;
+let docs, partDocs = null;
 if (opt("--std")) {
   docs = fs.readdirSync(opt("--std")).filter((f) => f.startsWith("genset-")).map((f) => JSON.parse(fs.readFileSync(path.join(opt("--std"), f), "utf8")));
 } else {
   const { standardOf } = await import("./spec-standard.mjs");
-  docs = standardOf(list, order ? {} : { built }).filter((d) => d.part === "genset");
+  const all = standardOf(list, order ? {} : { built });
+  docs = all.filter((d) => d.part === "genset");
+  partDocs = new Map(all.filter((d) => d.part !== "genset").map((d) => [d.id, d]));
 }
 const std = new Map();
 for (const d of docs) for (const [k, m] of Object.entries(d.models)) std.set(`${d.supplierId}|${k}`, m);
@@ -58,6 +60,23 @@ for (const [id, m] of std) {
   if (set((m.fields.alternator_model || []).map((x) => TM.joinKey(x.value))) !== set(r.alternators.map((x) => TM.joinKey(x.model)))) bad.dauPhat.push(`${id}\t${set(r.alternators.map((x) => x.model))}\t${set((m.fields.alternator_model || []).map((x) => x.value))}`);
 }
 console.log(`chi tiết: ${values} giá trị bản chuẩn, vẽ ${shown}`);
+// Khối thông số bộ phận của chi tiết (PR 2 to-may-tach-dong-co): mọi động cơ / đầu phát của mọi dòng có doc `<part>:<khoá>` (khoá danh
+// mục = khoá doc), khối vẽ đủ mục của doc. Chỉ khi dựng bản chuẩn tại chỗ (không --std).
+if (partDocs) {
+  bad.boPhan = [];
+  let refs = 0, items = 0, drawn = 0;
+  const done = new Set();
+  for (const r of rows) for (const [part, list] of [["engine", r.engines], ["alternator", r.alternators]]) for (const m of list) {
+    refs++;
+    const d = partDocs.get(`${part}:${m.key}`);
+    if (!d) { bad.boPhan.push(`${r.id}\t${part}:${m.key} không có doc`); continue; }
+    if (done.has(d.id)) continue;
+    done.add(d.id);
+    const html = TM.partHtml(part, d, { country: (x) => x });
+    for (const f of TM.PART_FIELDS[part]) for (const it of d.fields[f.id] || []) { items++; if (html.includes(TM.esc(TM.partItem(part, f.id, it, { country: (x) => x }).text))) drawn++; else bad.boPhan.push(`${d.id}\t${f.id} thiếu chữ`); }
+  }
+  console.log(`bộ phận: ${refs} lượt động cơ / đầu phát trên ${rows.length} dòng, ${done.size} doc, ${items} mục, vẽ ${drawn}`);
+}
 let total = 0;
 for (const [k, xs] of Object.entries(bad)) { total += xs.length; console.log(`lệch ${k}: ${xs.length}${xs.length ? `  vd. ${xs.slice(0, 3).join(" ¦ ")}` : ""}`); }
 if (opt("--tsv")) fs.writeFileSync(opt("--tsv"), Object.entries(bad).flatMap(([k, xs]) => xs.map((x) => `${k}\t${x}`)).join("\n") + "\n");
