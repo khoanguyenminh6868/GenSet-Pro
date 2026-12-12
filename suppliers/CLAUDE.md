@@ -56,7 +56,14 @@
   (`eye`) vẫn vào `keep` → bỏ phiếu thắng số thừa chữ số đầu ("8900/1125", ảnh "900/1125", p274 giai đoạn 2) lọt vào: `judge`
   bỏ ô khi kW lệch 0,8 × kVA quá max(2 %, sai số làm tròn của hai số in — máy nhỏ in 9/11, 7/9) và bỏ cả hai cột khi PRP > ESP;
   không lấy số web thay; chốt kiểm đưa ô bỏ vào danh sách soát. ĐỪNG kiểm theo số trong tên model (p1144 KPX-YC1875P in 1687.5
-  kVA, đúng ảnh). Khung tờ không có ô dòng điện nên không kiểm dòng ↔ kVA ↔ điện áp được.
+  kVA, đúng ảnh). Khung tờ không có ô dòng điện nên không kiểm dòng ↔ kVA ↔ điện áp được. Luật 0,8 cố định, KHÔNG đọc ô
+  `pf` / `phase` (soát #1533 N3): chỉ đúng cho khung tờ in cos φ 0,8 (Keypower 192 / 192 tờ "3-PH", pf "0.8"); tờ 1 pha cos φ 1
+  ("10/10") bị bỏ cả hai cột. NCC mới dùng chung `judge` mà có tờ pf khác 0,8 thì phải lấy hệ số từ ô `pf` trước. Ô không đúng
+  dạng a/b ("900,5/1125", "900kW/1125kVA") không qua phép kiểm này (N4; dữ liệu Keypower 356 / 356 ô đúng dạng). Chốt kiểm đưa cả
+  cột ESP vào danh sách soát khi luật PRP > ESP bỏ hai cột (N1), và (từ lượt 4 giai đoạn 2) MỌI ô công suất của tờ nhận: ảnh hàng
+  công suất kèm hàng tiêu đề cột PRP / ESP phía trên (`HEAD_ROWS` của `keepRows`) được giữ cho mọi tờ nhận. Tờ đã đọc mà thiếu ảnh:
+  workflow `sheets-power-crops.yml` (`ocr-power-crops.mjs`, chạy tay hoặc push `ocr/<ncc>-powercrops`) tải lại PDF trên runner,
+  băm phải trùng `pdfSha256`, cắt bằng `cropRows` theo `sheet.boxes` đã lưu (không OCR lại), ảnh lên `tmp/<ncc>-crops-power-<run>`.
 - Tìm Thông Số một NCC: `config-bot.mjs spec --id X` (skill `tim-thong-so-ncc`). NCC không có `website` thì `specPrep` dừng ngay, không chạy agent (`specSkip`, Khoa 13/11); yêu cầu nhận lỗi "chưa có website".
 - NCC còn cần tìm thông số: `spec-todo.mjs` (chưa có dòng bảng, trừ `spec-none.json`). Đã thử tìm website + cào + Tìm Thông Số mà không ra bảng → `spec-todo.mjs --mark <id> --why "…"` để lần sau không tìm lại (gaps.mjs cũng không gửi specreq cho chúng); có nguồn mới thì `--unmark`.
 
