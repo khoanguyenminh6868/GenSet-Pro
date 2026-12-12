@@ -4,7 +4,7 @@
 // về mục 0 thì trang vẽ trang chủ rồi tự history.forward() sang mục 1 (cũng là trang chủ) để Back không rời trang.
 // Kiểm: Forward sau Back về lại đúng bước đã bỏ; Forward sau khi Back hết (về trang chủ) không làm gì và không lỗi; đóng
 // bằng nút rồi Forward; bước mới sau Back xoá nhánh Forward.
-import { test, expect, SEED, RICH, openApp } from "./fixtures.mjs";
+import { test, expect, SEED, RICH, openApp, invAt } from "./fixtures.mjs";
 
 const tender = (k) => SEED.colls.feed.current.tenders.find((t) => t.notifyNo === k) || SEED.colls.bidhist[k];
 const INV = ["IB2500258586", "IB2500313344", "IB2600241796"];
@@ -18,7 +18,7 @@ async function atHome(page) {
 }
 // Back chỉ có mục đệm "trang chủ" sau lần chạm đầu tiên (navTap): chưa chạm gì thì Back rời trang như mọi trang web. Các ca
 // dưới luôn chạm (bấm nút) trước khi Back; ca chỉ mở link rồi Back ngay không thuộc phạm vi (xem báo cáo).
-const touch = (page) => page.locator("#dtitle, #bdList, #supBody, #catList").first().click({ position: { x: 2, y: 2 }, force: true });
+const touch = (page) => page.locator("#dtitle, #bdList, #invBody, #supBody, #catList").first().click({ position: { x: 2, y: 2 }, force: true });
 // Địa chỉ trang vẫn là của trang (Forward / Back không đưa sang about:blank hay trang khác).
 const onPage = (page) => expect(page.url()).toMatch(/^http:\/\/127\.0\.0\.1:\d+\//);
 
@@ -28,13 +28,13 @@ const LINKS = [
     hash: "#goi/" + RICH,
     at: async (page) => { await expect(page.locator("#drawer")).toHaveClass(/\bopen\b/); await expect(page.locator("#dtitle")).toHaveText(tender(RICH).bidName); },
     step: (page) => page.locator("#dbody [data-invopen]").first().click(),
-    next: (page) => expect(page.locator("#dtitle")).toHaveText(tender(RICH).investorName),
+    next: (page) => invAt(page, tender(RICH).investorName),
   },
   {
     name: "#cdt/<tên> → một gói",
     hash: "#cdt/" + encodeURIComponent(INVESTOR),
-    at: (page) => expect(page.locator("#dtitle")).toHaveText(INVESTOR),
-    step: (page) => page.locator(`#dbody .lrow[data-openkey="${INV[0]}"]`).click(),
+    at: (page) => invAt(page, INVESTOR),
+    step: (page) => page.locator(`#invBody [data-invtender="${INV[0]}"]`).first().click(),
     next: (page) => expect(page.locator("#dtitle")).toHaveText(tender(INV[0]).bidName),
   },
   {
@@ -135,17 +135,17 @@ for (const device of ["máy tính", "điện thoại"]) {
     test("mở thẳng #goi/<TBMT> → chủ đầu tư, Back, rồi bấm bước KHÁC: nhánh Forward cũ bị bỏ, Forward không mở lại chủ đầu tư", async ({ page }) => {
       await openApp(page, "#goi/" + RICH);
       await page.locator("#dbody [data-invopen]").first().click();
-      await expect(page.locator("#dtitle")).toHaveText(tender(RICH).investorName);
+      await invAt(page, tender(RICH).investorName);
       await page.goBack();
       await expect(page.locator("#dtitle")).toHaveText(tender(RICH).bidName);
       await page.locator('#dtabs [data-dt="analysis"]').click();
       await page.locator('#dtabs [data-dt="info"]').click();
       await page.locator("#dbody [data-invopen]").first().click(); // chủ đầu tư lại: bước mới (cùng màn với nhánh cũ)
-      await expect(page.locator("#dtitle")).toHaveText(tender(RICH).investorName);
+      await invAt(page, tender(RICH).investorName);
       await page.goBack();
       await expect(page.locator("#dtitle")).toHaveText(tender(RICH).bidName);
       await page.goForward();
-      await expect(page.locator("#dtitle")).toHaveText(tender(RICH).investorName);
+      await invAt(page, tender(RICH).investorName);
       await page.goBack();
       await page.goBack();
       await atHome(page);
@@ -156,18 +156,18 @@ for (const device of ["máy tính", "điện thoại"]) {
       await page.locator(`#grid tr[data-key="${RICH}"] td.c-name`).click();
       await expect(page.locator("#dtitle")).toHaveText(tender(RICH).bidName);
       await page.locator("#dbody [data-invopen]").first().click();
-      await expect(page.locator("#dtitle")).toHaveText(tender(RICH).investorName);
+      await invAt(page, tender(RICH).investorName);
       await page.goBack();
       await expect(page.locator("#dtitle")).toHaveText(tender(RICH).bidName);
       await page.goForward();
-      await expect(page.locator("#dtitle")).toHaveText(tender(RICH).investorName);
+      await invAt(page, tender(RICH).investorName);
       await page.goBack();
       await page.goBack();
       await atHome(page);
       await page.goForward();
       await expect(page.locator("#dtitle")).toHaveText(tender(RICH).bidName);
       await page.goForward();
-      await expect(page.locator("#dtitle")).toHaveText(tender(RICH).investorName);
+      await invAt(page, tender(RICH).investorName);
     });
   });
 }
