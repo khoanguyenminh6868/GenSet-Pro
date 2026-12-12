@@ -26,6 +26,16 @@ test.describe("có làm rõ", () => {
       if (process.env.LAMRO_SHOT) { await box.scrollIntoViewIfNeeded(); await page.screenshot({ path: `${process.env.LAMRO_SHOT}/lamro-${vp.width}.png` }); }
     });
   }
+  for (const width of [1280, 375]) test(`lưới: nhãn dưới hình thức đấu thầu, chỉ ở gói có làm rõ (${width}px)`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await openApp(page);
+    const cell = page.locator(`#grid tr[data-key="${RICH}"] td.c-name`);
+    await expect(cell.locator(".lrline")).toBeVisible();
+    await expect(cell.locator(".lrline")).toHaveText("Làm rõ E-HSMT (2)");
+    await expect(page.locator("#grid .lrline")).toHaveCount(1);
+    expect(await cell.evaluate((e) => !!(e.querySelector(".fline").compareDocumentPosition(e.querySelector(".lrline")) & 4))).toBe(true);
+    if (process.env.LAMRO_SHOT) { await cell.scrollIntoViewIfNeeded(); await page.screenshot({ path: `${process.env.LAMRO_SHOT}/luoi-${width}.png` }); }
+  });
   test("bấm tệp: lấy đúng địa chỉ tệp làm rõ", async ({ page }) => {
     await openApp(page, "#goi/" + RICH);
     await page.evaluate(() => { window.__got = []; window.genbidFetch = async (u) => { window.__got.push(u); return new Blob(["x"]); }; });

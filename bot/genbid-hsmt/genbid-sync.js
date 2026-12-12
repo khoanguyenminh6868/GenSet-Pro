@@ -529,7 +529,9 @@ const pdfComplete = (f) => { if (!/\.pdf$/i.test(f)) return true; try { const b 
 // Download the given report files (the VNeGP Agent through GenBid-HSMT.ps1), again up to twice when one is cut short, while
 // the deadline allows. Returns the complete ones as [{id, file, bytes, md5}].
 // `base`: the folder it works in (also used by Làm rõ HSMT).
-function bcdgDownload(key, todo, deadline, base = BCDG_DIR) {
+// fileSec: one file per call of the script, stopped after this long, so a stalled file costs neither the others nor the whole round
+// (-TimeoutSec of PowerShell 5.1 does not cover a stalled body).
+function bcdgDownload(key, todo, deadline, base = BCDG_DIR, fileSec = 0) {
 
   if (!agentStarted) { ps("GenBid-HSMT.ps1", ["-StartOnly"], 5); agentStarted = true; }
   const dir = path.join(base, key), list = path.join(base, `files-${key}.txt`);
@@ -541,8 +543,11 @@ function bcdgDownload(key, todo, deadline, base = BCDG_DIR) {
       const bad = todo.filter((x) => !got.some((m) => m.id === x.id.toLowerCase()));
       if (!bad.length || deadline - Date.now() < 60e3) break;
       if (attempt) log(`    tải lại ${bad.length} tệp bị cắt ngắn hoặc chưa tải được`);
-      fs.writeFileSync(list, [`# ${key}`, ...bad.map((x) => `${x.id},${x.name}`)].join("\r\n"), "utf8");
-      ps("GenBid-HSMT.ps1", ["-List", list, "-OutDir", base], Math.max(1, Math.min(10, Math.floor((deadline - Date.now()) / 60e3))));
+      for (const part of fileSec ? bad.map((x) => [x]) : [bad]) {
+        if (fileSec && deadline - Date.now() < 30e3) break;
+        fs.writeFileSync(list, [`# ${key}`, ...part.map((x) => `${x.id},${x.name}`)].join("\r\n"), "utf8");
+        ps("GenBid-HSMT.ps1", ["-List", list, "-OutDir", base, ...(fileSec ? ["-TimeoutSec", String(fileSec)] : [])], fileSec ? fileSec / 60 : Math.max(1, Math.min(10, Math.floor((deadline - Date.now()) / 60e3))));
+      }
       const byId = new Map(got.map((m) => [m.id, m]));
       for (const m of readManifest(dir)) if (fs.existsSync(m.file) && pdfComplete(m.file)) byId.set(m.id, m);
       got = [...byId.values()];
@@ -582,7 +587,7 @@ async function bcdgMarkFail(key, why) {
 // The tender page only loads it when the tab is clicked (its own request, with its own reCAPTCHA v3 token). lamro-step.js turns
 // the answer into lamro/<TBMT>; the files are public like the HSMT, so they go to the same GitHub Release hsmt-<TBMT>, as
 // lamro-<id>.<ext> (Publish-GenBidHsmt.ps1 leaves those names alone when it drops the files of an older round).
-const LAMRO_DIR = path.join(ROOT, "genbid-work", "lamro"), LAMRO_BUDGET_MS = 10 * 60e3;
+const LAMRO_DIR = path.join(ROOT, "genbid-work", "lamro"), LAMRO_BUDGET_MS = 10 * 60e3, LAMRO_TENDER_MS = 5 * 60e3, LAMRO_FILE_SEC = 90;
 const GH_REPO = "khoanguyenminh6868/GenSet-Pro";
 function ghRun(ghArgs) {
   const r = cp.spawnSync("gh", [...ghArgs, "--repo", GH_REPO], { encoding: "utf8", maxBuffer: 16 << 20, timeout: 10 * 60e3 });
@@ -610,7 +615,7 @@ function lamroUpload(key, files) {
 }
 // The page must be open at the tender (null when it is not). Returns a line for the summary, "" when there is nothing new. Only
 // a Captcha is thrown.
-async function lamroOfPage(page, key, deadline = Date.now() + LAMRO_BUDGET_MS) {
+async function lamroOfPage(page, key, deadline = Date.now() + LAMRO_TENDER_MS) {
   // Before the try: its finally deletes the folder named by the key.
   if (!/^IB\d{6,}$/.test(key) || new URL(page.url()).searchParams.get("notifyNo") !== key) return null;
   try {
@@ -626,7 +631,7 @@ async function lamroOfPage(page, key, deadline = Date.now() + LAMRO_BUDGET_MS) {
     if (opt("dry")) { const d = lamroOf(data); return `${key}: [dry] ${d.items.length} yêu cầu làm rõ, ${d.files.length} tệp`; }
     // Read before the files are fetched: without the stored copy every file would be uploaded again.
     const prev = (await doc("lamro", key)) || null;
-    const s = await lamroStep({ key, data, prev, deps: { now, download: (todo) => bcdgDownload(key, todo, deadline, LAMRO_DIR), upload: (files) => lamroUpload(key, files) } });
+    const s = await lamroStep({ key, data, prev, deps: { now, download: (todo) => bcdgDownload(key, todo, deadline, LAMRO_DIR, LAMRO_FILE_SEC), upload: (files) => lamroUpload(key, files) } });
     if (s.doc) await post([{ coll: "lamro", id: key, data: s.doc }], { retry: 2 });
     return s.line;
   } catch (e) {
@@ -645,7 +650,7 @@ async function lamroRound(page, tenders, skip = new Set()) {
     if (Date.now() >= deadline) { lines.push(`${open.length - i} gói để lượt sau (hết giờ)`); break; }
     try {
       await page.goto(t.sourceUrl, { waitUntil: "domcontentloaded" });
-      const line = await lamroOfPage(page, t.notifyNo, deadline);
+      const line = await lamroOfPage(page, t.notifyNo); // its own 5 minutes: one tender must not use up the others' time
       if (line) lines.push(line);
     } catch (e) {
       if (e instanceof Captcha) { lines.push("dừng: muasamcong yêu cầu xác minh"); break; }
