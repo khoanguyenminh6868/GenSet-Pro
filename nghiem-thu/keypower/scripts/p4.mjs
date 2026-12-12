@@ -1,0 +1,7 @@
+import fs from "node:fs";
+const f = "C:/Projects/GenSet Pro/wt-crawl-luot/suppliers/CLAUDE.md";
+let s = fs.readFileSync(f, "utf8"); const nl = s.includes("\r\n") ? "\r\n" : "\n";
+const head = "## Bẫy cào / gộp" + nl;
+if (s.split(head).length !== 2) throw new Error("head");
+s = s.replace(head, () => head + "- Thứ tự đọc trang của `crawl-specs` (cao-keypower, 12/12/2026; `crawlQueue` / `readSite` / `sitemapUrls`, test `crawl-queue.test.mjs`): trước đây link có kW / kVA luôn lên ĐẦU hàng đợi nên danh mục thấy sau cùng ăn hết ngân sách trang (keypower: 100 bảng đều Yuchai, 16 hãng kia 0). Nay cứ hai trang thì một là link danh mục của trang đầu, còn lại chia lượt theo hãng động cơ trong địa chỉ (không có thì theo trang chứa link); địa chỉ chỉ có trong `/sitemap.xml` đứng sau link thấy trên trang. Trang cũ mà lượt này CHƯA đọc tới thì giữ bảng (như trang lỗi); 404 / 410 vẫn bỏ. Vì vậy trang đã gỡ mà không link nào dẫn tới sẽ còn mãi: ngày `Accessed` cũ là dấu hiệu. `--urls <tệp>` đọc đúng danh sách trang, không theo link, 403 / 429 thì dừng; `--delay <ms>`; `--force` ghi dù ít dòng hơn (tự so bản ghi trước). Khối \"Related Products\" ở trang một model là máy KHÁC: `tablesOf` bỏ khi phần trên đã đủ một tờ (yongcai-elecmama 38 trang, elitech-power 5 trang đang lưu dòng thừa kiểu này, sẽ hết khi cào lại). `<title>` dạng \"X Manufacturer,X supplier\" → tên bảng lấy h1 (`pageTitle`)." + nl);
+fs.writeFileSync(f, s);
