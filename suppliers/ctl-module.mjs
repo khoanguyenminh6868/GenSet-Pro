@@ -33,6 +33,10 @@ export const moduleIn = (line) => COMM_MODULES.filter((m) => m.re.test(String(li
 // The functions a part may name. `vi`: in the HSMT's words (the part's name); `src`: in a datasheet line; `mod`: a module may
 // give it (Q2). BMS: `src` says it outright, `via` through a protocol (Q3).
 export const SUBS = [
+  // "Internet/5G" (IB2600601812), "4G/5G": internet over the cellular network, 4G or 5G either (bdk-ghep-dieu-kien-hsmt, Khoa
+  // 11/12/2026 "Sao không xử lý luôn đi"; Khoa confirmed 12/12/2026 "4G hay 5G đều được"; to ask 5G itself again, empty CELL_EITHER).
+  // Never read by `vi` (it never matches): subsOf puts it in place of 4G / 5G when the name writes them that way.
+  { k: "4G/5G", vi: /(?!)/, src: /\b[45]G\b|\bLTE\b/i, mod: true, either: ["4G", "5G"] },
   { k: "5G", vi: /\b5G\b/i, src: /\b5G\b/i, mod: true },
   { k: "4G", vi: /\b4G\b|\bLTE\b/i, src: /\b4G\b|\bLTE\b/i, mod: true },
   { k: "GSM/SMS", vi: /\bGSM\b|\bGPRS\b|\bSMS\b|\b3G\b/i, src: /\bGSM\b|\bGPRS\b|\bSMS\b|\b3G\b|cellular/i, mod: true },
@@ -49,7 +53,15 @@ export const SUBS = [
   { k: "SNMP", vi: /\bSNMP\b/i, src: /\bSNMP\b/i, mod: false },
   { k: "CAN", vi: /\bCAN\b|J1939/, src: /\bCAN(?:bus)?\b|J1939/, mod: false },
 ];
-export const subsOf = (name) => SUBS.filter((s) => s.vi.test(String(name || "")));
+export const CELL_EITHER = /internet\s*\/\s*5G\b|\b5G\s*\/\s*internet|\b4G\s*\/\s*5G\b|\b5G\s*\/\s*4G\b|^4G\/5G$/gi;
+export const subsOf = (name) => {
+  const t = String(name || "");
+  CELL_EITHER.lastIndex = 0;
+  if (!CELL_EITHER.test(t)) return SUBS.filter((s) => s.vi.test(t));
+  // The words outside the "x/5G" pairs still count: "Internet/5G" asks Internet too; a 4G or 5G named on its own stays asked.
+  const rest = t.replace(CELL_EITHER, (m) => (/internet/i.test(m) ? " internet " : " ")), out = SUBS.filter((s) => s.vi.test(rest));
+  return out.some((s) => s.k === "4G" || s.k === "5G") ? out : SUBS.filter((s) => s.k === "4G/5G" || out.includes(s));
+};
 // A communication part that asks for remote monitoring / control and names no function ("Cổng kết nối với hệ thống kiểm soát
 // từ xa"; Khoa 2026-11-21 "Có"): met when the controller has RS485 / Modbus on its own lines, or Ethernet / 4G on its lines or
 // a module's. Not one tied to something else (dry contact, I/O, an app, a remote panel, a state "đang ở chế độ…").
@@ -97,7 +109,7 @@ export function ctlShows(line, sub) {
   return null;
 }
 // The same of a fact of the controller's datasheet: `lacks` = the functions this line cannot show for this model (withLacks).
-export const factShows = (f, sub) => (f?.lacks?.includes(sub.k) ? null : ctlShows(f?.line, sub));
+export const factShows = (f, sub) => ((sub.either ? sub.either.every((k) => f?.lacks?.includes(k)) : f?.lacks?.includes(sub.k)) ? null : ctlShows(f?.line, sub));
 
 // The functions a variant sheet gives to some models only (ctl-variants.mjs fids → the SUBS of this file).
 const FID_SUBS = { rs485: ["RS485"], rs232: ["RS232"], can: ["CAN"], ethernet: ["Ethernet"], usb: ["USB"], cellular_sms: ["GSM/SMS", "4G", "5G"], modbus: ["Modbus"], snmp: ["SNMP"] };
