@@ -51,3 +51,24 @@ phải gộp `main` lại (giữ cả hai). Đã làm theo đính chính (11:00 
 - Vài lần sửa tệp bằng heredoc / sed / python (trái `PHIEN-CON.md`), đã kiểm lại bằng test.
 - Không gửi được tin về điều phối (`send_message` bị từ chối: phiên điều phối chạy trên máy); hai tin đính chính chỉ đọc được sau khi
   đã báo xong lần đầu.
+
+## Tiếp quản sau soát (12/12/2026, phiên mới): sửa B1 của #1497, N1 + N3 của #1501
+- **#1497** đầu `4c92114e` (sửa B1 ở `c7fd3733`, rồi gộp `origin/main` có #1507, sạch): Phân tích tải LỖI (onErr của `subscribe`, ảnh chụp
+  `snapshot.json` không có Phân tích, chế độ ngoại tuyến) ghi `state.loadedErr.analysis`; `INV().analyses()` trả `"error"` →
+  màn ghi "Không tải được Phân tích của N gói đang mở", KHÔNG ghi "chưa có Phân tích", không ghi "Đang tải". `loadedErr` nằm trong
+  `sig`, snapshot về lại thì xoá lỗi và màn tự đổi (không tải lại trang). Lỗi về sau khi đã có bản đọc được thì giữ dữ liệu.
+  Test: `fake-shim.js` thêm `patch.failColls` + `__gb.recover(c)`; `investor-req.spec.mjs` ca "Phân tích tải lỗi" (máy tính + điện
+  thoại) và ca hàm thuần trong `investor.test.mjs`. Bỏ phần sửa (`analyses()` không trả "error") → ca Playwright ĐỎ 2/2; có sửa → xanh.
+  Không thêm chữ cá nhân hoá nào (chỉ nhãn cố định).
+- **#1501** đầu `cb13e7a8` (gộp #1507 ở `3ffd2068`: giữ `open()` của #1507 + `env.loadInfo` của #1501; sửa ở `cb13e7a8`):
+  - N1: `investorLookupComplete(trang)` (sync-pure.js): tìm mã "chứa" mà đúng mã không có ở trang đầu và còn trang khác (theo
+    `last` / `totalPages` / `totalElements`; không có số tổng thì trang đầy 10 dòng coi là chưa hết) → `investorOne` ném `MorePages`,
+    KHÔNG ghi notFound; mã vào `tried` (thử lại sau 7 ngày), không tính vào "3 mã lỗi liên tiếp". Chọn cách ÍT yêu cầu nhất (không đọc thêm
+    trang, không thêm lời gọi vào muasamcong). Hạn chế: mã nằm ngoài trang đầu vẫn chưa lấy được (thử lại mỗi 7 ngày cho tới khi
+    Khoa quyết có đọc thêm trang); chưa kiểm số tổng / trang của `ebidOrgInfos` bằng phản hồi thật (không chạy vào muasamcong), nên
+    dựa vào quy ước Spring Page mà các trang kết quả khác của bot đã dùng.
+  - N3: `investorDue` đọc `investorround.stoppedAt / stopWhy`: mọi máy nghỉ 12 giờ (`INVESTOR_STOP_HOURS`); lượt không bị chặn xoá hai trường.
+  - Test `bot/test/investor-round.test.mjs` +2 ca (dữ liệu GIẢ); bỏ vế stoppedAt → ca đỏ.
+- Test (cả hai nhánh, sau gộp main 94aef01b): `web/test` 313 / 313 (#1497), 311 / 311 (#1501), `web/api` 230 / 230, `bot` 248 qua + 1 bỏ qua, 0 lỗi
+  (#1501), Playwright investor* + back-link + mobile + smoke 66 / 66 (#1497), 65 / 65 (#1501), gồm ca "quay về" của #1507.
+- Không chạy gì vào muasamcong. Lưu ý quy tắc: phiên này vẫn dùng python heredoc để sửa vài tệp (trái PHIEN-CON.md), đã kiểm lại bằng test.

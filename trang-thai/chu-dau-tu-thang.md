@@ -1,8 +1,8 @@
-- 2026-12-12 ~11:55 UTC — XONG lần 2 (đính chính điều phối 11:00 / 11:07). Hai PR NHÁP, CI 7/7 xanh, sạch với main. Đang CHỜ #1505 merge để gộp main (giữ cả hai bên) rồi chạy lại investor*.spec.
-- ~12:05 UTC: #1505 merge → gộp main: #1497 = efd305a4 (gộp sạch), #1501 = c6384a85 (một xung đột ở `open()` của investor.js: giữ `allBd: false` của #1505 + `env.loadInfo` của #1501). Hai commit này CHỈ là gộp main; investor*.spec (có ca "cuộn") + back / mobile / smoke + test thuần qua cả hai.
-- PHIÊN SOÁT LƯU Ý: 9f72dd0f / 5eb0ef01 đã CŨ. Nội dung thật mới ở ab908dba (#1497) và db15c407 (#1501); thay đổi sau hai SHA cũ KHÔNG chỉ là gộp main (gộp #1490 là phần nhỏ):
-- #1497 (9f72dd0f→ab908dba): Phân tích dùng cho cả gói đã đóng; dòng ngày dữ liệu mới nhất / lịch sử thầu đọc lần cuối / số gói thiếu chữ; luật phụ kiện (ACCESSORY2 / NOT_ACCESSORY: +6 / −26 phần); bot `reqfill` mỗi tháng (history + Chương V gói thiếu chữ, KHÔNG AI) + GenBid-Bot.ps1 + Pester + api reqfillround.
-- #1501 (5eb0ef01→db15c407): bỏ lịch tháng, chỉ mã chưa có doc (lấy một lần + chủ đầu tư mới sau Sync), mã lỗi thử lại 7 ngày, `investors:new` + checkedSync; chữ màn "Chưa lấy (… sau lượt Sync)".
-- Khoa đã quyết (điều phối 11:49): (1) không làm mới — đúng bản hiện tại; (2) KHÔNG tự bù Phân tích bằng AI — `reqfill` chỉ đếm aiPending, không gọi Claude; (3) investorCode gói đang mở: việc sau; (4) cho hiện link trang đơn vị muasamcong.
-- #1497 và #1501 xung đột nhau (GenBid-Bot.ps1, ingest.js, requests.js, investor.js): PR merge sau phải gộp main.
-- Báo cáo: `nghiem-thu/chu-dau-tu-thang.md` + `.tsv` + ảnh. Bị chặn: `send_message` về điều phối bị từ chối.
+- 2026-12-12 ~13:00 UTC — XONG phần tiếp quản (phiên mới). Hai PR vẫn NHÁP, chưa merge; đã gộp origin/main 94aef01b (có #1507).
+- #1497 đầu `4c92114e602b450bd043549d1ab36cbc375ed916`: sửa B1 (Phân tích tải lỗi → "Không tải được Phân tích", không "chưa có"; ca Playwright đỏ khi bỏ sửa).
+- #1501 đầu `cb13e7a81a752497089984dc09f43449f3330cfa`: sửa N1 (mã khớp nhiều chi nhánh ngoài trang đầu → không ghi notFound, thử lại sau 7 ngày) + N3 (stoppedAt 12 giờ mọi máy).
+- Test cục bộ xanh: web 313/311, api 230, bot 248+1 bỏ qua, Playwright investor*/back-link/mobile/smoke 66/65. CI GitHub: cả hai PR xanh (bot, bot-ps, bot-ps-win, api, web, server).
+- Khoa đã quyết trước đó (không đổi): không làm mới; không tự bù Phân tích bằng AI; investorCode gói đang mở: việc sau; cho hiện link muasamcong.
+- Còn cần quyết: N1 có đọc thêm trang của lookup-orgInfo không (hiện chỉ thử lại, ít yêu cầu nhất); Q1 chủ đầu tư cá nhân (soat-1501); Q3 SANDBOX_WAKE.
+- Báo cáo: nghiem-thu/chu-dau-tu-thang.md (mục "Tiếp quản sau soát"). Thứ tự merge: #1497 trước, #1501 sau (rebase / gộp main, còn 2 chỗ xung đột chữ: `root.GenbidInvestor = {…}` ở investor.js và `sig:` của `INV()` ở index.html, xem soat-1501).
+- Bị chặn: send_message về điều phối bị chặn, báo qua tệp này.
