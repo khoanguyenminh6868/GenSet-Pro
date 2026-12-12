@@ -206,7 +206,7 @@ td.locc{white-space:normal!important;min-width:90px;max-width:130px}
 .aicon.mut{background:var(--panel2);color:var(--dim);border:1px solid var(--line)}
 .aline{margin-top:5px;display:flex}
 .closed-at{color:var(--rose)!important}
-.pline{color:var(--mint);font-weight:600;margin-top:4px}.mprice{display:none}.fline{color:var(--dim);font-size:12.5px;margin-top:2px}.mform{display:none}
+.pline{color:var(--mint);font-weight:600;margin-top:4px}.mprice{display:none}.fline{color:var(--dim);font-size:12.5px;margin-top:2px}.mform{display:none}.lrline{margin-top:4px}
 .bpline{color:var(--cyan);font-weight:600;margin-top:2px}
 .stepbtns{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
 /* Each move button takes the colour of the stage it moves to (st-* class). */
@@ -1191,6 +1191,11 @@ const formOf = (t) => BID_FORM[t.bidForm] || t.bidForm || "";
 const formLine = (t) => (formOf(t) ? h`<div class="fline">${formOf(t)}</div>` : "");
 const mForm = (t) => (formOf(t) ? h`<div class="mform" data-l="Hình thức">${formOf(t)}</div>` : "");
 const noteOf = (t) => String(state.tracked[t._key]?.note || "").trim();
+// Gói có yêu cầu làm rõ E-HSMT (lamro/<TBMT>, Khoa 12/12/2026): nhãn dưới hình thức đấu thầu ở cột Tên gói thầu. Ngoài .dprice, vì
+// điện thoại ẩn khối đó (hình thức nằm ở ô Chủ đầu tư).
+const lamroOf = (t) => state.lamro?.[t._key]?.items || [];
+const lamroText = (t) => { const n = lamroOf(t).length; return n ? "Làm rõ E-HSMT" + (n > 1 ? ` (${n})` : "") : ""; };
+const lamroLine = (t) => (lamroOf(t).length ? h`<div class="lrline"><span class="chip run" title="Xem nội dung ở tab Tổng quan">${lamroText(t)}</span></div>` : "");
 const noteLine = (t) => (noteOf(t) ? h`<div class="nline">${noteOf(t)}</div>` : "");
 const mNote = (t) => (noteOf(t) ? h`<div class="mnote" data-l="Ghi chú">${noteOf(t)}</div>` : "");
 const mPrice = (t) => { const p = priceLine(t); return p ? `<div class="mprice">${p}</div>` : ""; };
@@ -1474,7 +1479,7 @@ const COLS = [
     cell: (t) => { if (isProject(t)) return h`<span class="kcell st-project">${projectNo(t)}</span>${raw(copyCodeBtn(projectNo(t), "cc-d"))}${raw(mStage(t))}${raw(copyCodeBtn(projectNo(t), "cc-m"))}<div class="src num">Tạo ${fmtDate(t.addedAt) || "—"}</div>`;
       const tl = timeLeft(t.bidCloseDate); return h`<a class="kcell tlink st-${shownStage(t).key}" href="${statusLink(t)}" target="_blank" rel="noopener" title="${statusLinkTitle(t)}">${t.notifyNo || "Mở trang"} ↗</a>${raw(copyCodeBtn(t.notifyNo, "cc-d"))}${raw(t.isManual ? ' <span class="badge">Thêm tay</span>' : "")}${raw(mStage(t))}${raw(copyCodeBtn(t.notifyNo, "cc-m"))}${raw(mPrice(t))}
       <div class="src num">Đăng ${fmtDate(pubOf(t)) || "—"}</div><div class="src num closed-at">Đóng ${fmtDate(t.bidCloseDate) || "—"}</div>${raw(isCancelled(t) ? '<div class="tleft closed-at">Đã hủy TBMT</div>' : stageOf(t) === "dropped" ? "" : tl ? h`<div class="tleft ${tl.urgent ? "urgent" : ""}">${tl.text}</div>` : "")}`; } },
-  { k: "name", label: "Tên gói thầu", cls: "wrap", val: (t) => t.bidName || "", text: (t) => `${t.bidName || ""} ${priceShort(t.estimatedPrice)} ${formOf(t)} ${noteOf(t)}`, cell: (t) => { const bp = state.tracked[t._key]?.bidPrice; return h`${t.bidName}<div class="dprice">${raw(priceLine(t))}${raw(formLine(t))}${raw(noteLine(t))}</div>${raw(bidLine(t))}${raw(resultLine(t))}` + anaInline(t); } },
+  { k: "name", label: "Tên gói thầu", cls: "wrap", val: (t) => t.bidName || "", text: (t) => `${t.bidName || ""} ${priceShort(t.estimatedPrice)} ${formOf(t)} ${lamroText(t)} ${noteOf(t)}`, cell: (t) => { const bp = state.tracked[t._key]?.bidPrice; return h`${t.bidName}<div class="dprice">${raw(priceLine(t))}${raw(formLine(t))}</div>${raw(lamroLine(t))}<div class="dprice">${raw(noteLine(t))}</div>${raw(bidLine(t))}${raw(resultLine(t))}` + anaInline(t); } },
   { k: "offerer", label: "Chủ Đầu Tư", pick: true, cls: "org", val: (t) => t.investorName || offererOf(t)?.text || "", cell: (t) => { const v = t.investorName || offererOf(t)?.text; return (v ? h`${v}` : '<span class="muted">Chưa có</span>') + mForm(t); } },
   { k: "cap", label: "Công Suất", cls: "capc", num: true, numUnit: "kVA", val: (t) => capacityOf(t)?.n ?? null, text: (t) => capacityOf(t)?.text || "", cell: (t) => { const c = capacityOf(t); if (c) return h`<span class="cap">${c.text}</span>`; if (capScan.pending.has(t._key)) return '<span class="muted small">Đang đọc HSMT...</span>'; const a = analysisOf(t._key), ae = analysisReqError(t._key) || (a?.status === "done" ? analysisEmptyWhy(a) : ""); return ae ? h`<span class="chip warn" title="${ae}">Phân tích lỗi</span>` : '<span class="muted">Chưa rõ</span>'; } },
   { k: "stage", label: "Trạng thái", pick: true, val: (t) => TABS.find((x) => x.key === tabOf(t))?.label, cell: (t) => { const st = stageOf(t), p = stepPrev(t), n = stepNext(t), drop = movesOf(t).includes("dropped");

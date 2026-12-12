@@ -53,7 +53,9 @@ test("lượt đầu tải và đăng hai tệp; lượt sau không đổi thì 
   const first = await lamroStep({ key: "IB1", data: wrap({ ...REAL, signResDate: null }), prev: null, deps: deps() });
   assert.deepEqual(first.doc.files, [{ id: Q, name: REAL.clarify_file_name, size: 1000, url: "/_gh/1" }]);
   const none = deps({ download: async () => assert.fail("không được tải lại") });
-  const prev = JSON.parse(JSON.stringify(first.doc));
+  // Khoá đảo thứ tự như jsonb của Supabase trả về (12/12/2026: bản không đổi vẫn bị ghi lại).
+  const flip = (v) => Array.isArray(v) ? v.map(flip) : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).reverse().map(([k, x]) => [k, flip(x)])) : v;
+  const prev = flip(JSON.parse(JSON.stringify(first.doc)));
   assert.equal((await lamroStep({ key: "IB1", data: wrap({ ...REAL, signResDate: null }), prev, deps: none })).doc, null);
   let asked;
   const next = await lamroStep({ key: "IB1", data: wrap(REAL), prev, deps: deps({ download: async (t) => { asked = t.map((f) => f.id); return t.map((f) => ({ id: f.id, file: "f", bytes: 5 })); } }) });
