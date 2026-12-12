@@ -1,1 +1,199 @@
-{"id":"cummins-china-investment","done":false,"error":"URI malformed"}
+{
+ "id": "cummins-china-investment",
+ "at": "2026-12-12T18:42:04.562Z",
+ "sites": [
+  "https://www.cummins.com.cn/"
+ ],
+ "models": 1,
+ "have": {
+  "model": 1,
+  "power": 1,
+  "frequency": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.cummins.com.cn/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 6,
+   "fetched": 43,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.cummins.com.cn/sites/default/files/china-public-files/%E5%BA%B7%E6%98%8E%E6%96%AF%E5%9B%BD%E5%85%AD%E5%8F%91%E5%8A%A8%E6%9C%BA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 8678250
+  },
+  {
+   "url": "https://www.cummins.com.cn/sites/default/files/china-public-files/PureParts_0.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3634997
+  },
+  {
+   "url": "https://www.cummins.com.cn/sites/default/files/china-public-files/asiaparts_0.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3145080
+  },
+  {
+   "url": "https://www.cummins.com.cn/sites/default/files/china-public-files/EngineRepreduction_0.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 747267
+  },
+  {
+   "url": "https://www.cummins.com.cn/sites/default/files/china-public-files/PartsRepreduction_0.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1711424
+  },
+  {
+   "url": "https://www.cummins.com.cn/sites/default/files/china-public-files/antifake_0.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1961597
+  },
+  {
+   "url": "https://www.cummins.com.cn/sites/default/files/china-public-files/PowerGenerators%20_0.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2200547
+  },
+  {
+   "url": "https://www.cummins.com.cn/sites/default/files/china-public-files/antifakemanual_0.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1647521
+  },
+  {
+   "url": "https://www.cummins.com/sites/default/files/2020-01/Form-1-Do-Not-Sell-ccpa.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 77267
+  },
+  {
+   "url": "https://www.cummins.com/sites/default/files/2020-01/Form-2-Request-Access-ccpa.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 82283
+  },
+  {
+   "url": "https://www.cummins.com/sites/default/files/2020-01/Form-3-Request-Deletion-ccpa.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 82898
+  }
+ ],
+ "probes": 1,
+ "samples": [
+  {
+   "url": "https://www.cummins.com.cn/sites/default/files/china-public-files/PureParts_0.pdf",
+   "kind": "khac",
+   "from": "https://www.cummins.com.cn/%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D",
+   "size": 3634997,
+   "pages": 2,
+   "producer": "Adobe PDF Library 2.0",
+   "creator": "Adobe Acrobat 8.0 Combine Files",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.cummins.com.cn/sites/default/files/china-public-files/asiaparts_0.pdf",
+   "kind": "khac",
+   "from": "https://www.cummins.com.cn/%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D",
+   "size": 3145080,
+   "pages": 2,
+   "producer": "Adobe Photoshop for Windows",
+   "creator": "Adobe Photoshop 7.0",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe Photoshop for Windows",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.cummins.com.cn/sites/default/files/china-public-files/EngineRepreduction_0.pdf",
+   "kind": "khac",
+   "from": "https://www.cummins.com.cn/%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D",
+   "size": 747267,
+   "pages": 12,
+   "producer": "Adobe PDF Library 7.0",
+   "creator": "Adobe InDesign CS2 (4.0.5)",
+   "fonts": 8,
+   "chars": 4361,
+   "perPage": 363,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "dimensions"
+   ],
+   "layout": {
+    "keys": [
+     "engPower",
+     "oil",
+     "eff",
+     "bearing",
+     "dims"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "e70b3aab"
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 43
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 1,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}
