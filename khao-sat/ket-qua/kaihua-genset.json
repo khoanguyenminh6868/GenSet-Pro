@@ -1,0 +1,2222 @@
+{
+ "id": "kaihua-genset",
+ "at": "2026-12-12T07:33:27.530Z",
+ "sites": [
+  "https://www.kaihuagenset.com/",
+  "https://www.hichaipower.com/"
+ ],
+ "models": 428,
+ "have": {
+  "model": 428,
+  "power": 419,
+  "dimensions": 409,
+  "weight": 260,
+  "frequency": 101,
+  "fuel": 36
+ },
+ "perSite": [
+  {
+   "site": "https://www.kaihuagenset.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 73,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  },
+  {
+   "site": "https://www.hichaipower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 2,
+   "fetched": 1095,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 178,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 69,
+ "pdf": [
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830100059997.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1779308
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830100024880.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1756699
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830095951404.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1810486
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830095919793.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1733666
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830095848836.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1734927
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830095815339.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1716241
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830095723710.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1717630
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830095649795.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1728151
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830095614596.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1673796
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830095540174.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1669385
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830095505666.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1798482
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830095430272.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1742511
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830095359597.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1749311
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830095329203.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1748690
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830095253142.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1743026
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830095222994.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1749405
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830095149630.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1743654
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830095116940.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1729314
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830095038516.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1729792
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830095009974.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1730192
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830094938271.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2260586
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830094910867.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1730237
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830094841363.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1739933
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830094811193.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2234999
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830094744851.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1985163
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830094712988.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1739472
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830094639252.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2246065
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250906084735939.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 10959254
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250906084736981.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1728716
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd70.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 384489
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd90.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 559256
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd110.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 547682
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd140.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 582982
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd150.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 590029
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd165.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 876504
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd220.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 371368
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd275.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 556323
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd330.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 920864
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd350.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 374718
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd440.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 374235
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd550.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 374540
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd660.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 533316
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd700.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 533567
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd715.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 373969
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd760.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 382461
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd825.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 627662
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd880.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 372023
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 899720
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 374401
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1250.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 383011
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1375.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 384089
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 399111
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1650.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 537685
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1800.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 523461
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1900.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 507959
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 886239
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2250.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 403038
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 512694
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2750.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 906563
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd3000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 403428
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd3100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 403419
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd3300.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 403724
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd3750.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 523907
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd4000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 406413
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd100-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1139962
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd125-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1016847
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd140-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1016566
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd165-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1017257
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd200-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1030486
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd220-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1031724
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd250-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1031647
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd275-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1047975
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd315-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1031324
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd385-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1047932
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd415-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1039217
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd490-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1165485
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd550-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1178487
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd710-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 897657
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1100-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1168796
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1250-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1237905
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1375-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1239689
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1500-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1171954
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1600-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1172009
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1900-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1170732
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2060-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1138129
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2200-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1138486
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2500-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1112209
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2750-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1078491
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2800-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1076869
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd3000-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1078401
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-20gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2703809
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-24gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2755087
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-32gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1761360
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-44gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2879257
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-64gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1524312
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-75gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2905119
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-100gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2055371
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-120gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1978483
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-150gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2824823
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-180gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1898592
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-200gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1797067
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-250gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2827002
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-275gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2858119
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-320gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2977521
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-360gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2808949
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-400gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3111046
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-480gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3107975
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-500gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1388884
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-600gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2791390
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-640gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1721085
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-720gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1725516
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-800gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1755956
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-900gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1798452
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-1000gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1759566
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-01/hc-1200gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 997803
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-28gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1645829
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-40gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1645763
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-65gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1646169
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-70gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1646300
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-75gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1646327
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-80gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1646181
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-90gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1646210
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-105gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2782421
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-110gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2782397
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-125gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1736222
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-142gf2-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1802557
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-170gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1843926
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-200gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1760704
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-220gf2-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1789302
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-275gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1792667
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-300gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2497976
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-312gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2497654
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-360gf2-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2497697
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-400gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2352670
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-440gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2547653
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-500gf2-500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2380926
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-500gf2-512.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2380963
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-500gf2-dq.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2387063
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-550gf2-g3a.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2380883
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-550gf2-g4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2386508
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-688gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1384279
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-700gf2-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2318375
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-700gf2-q.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2317867
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-825gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2491453
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1000gf2-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1325077
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1100gf2-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1326630
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1250gf2-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1474117
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1375gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1474309
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1600gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1467292
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2500gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1989767
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-10gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 782102
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-14gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 380355
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-16gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1793808
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-22gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 381941
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-34gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1786829
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-50gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1779283
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-68gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 390835
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-70gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1778773
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-88gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1778959
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-110gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1368048
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-150gf-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1368478
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-165gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 802769
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-200gf-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1235298
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-220gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1428444
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-250gf-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 294134
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-275gf-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 293719
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-330gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1314051
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-400gf-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1314335
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-450gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1356305
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-500gf-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 762495
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-550gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 762336
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-660gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 284649
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-700gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 368534
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-825gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1166818
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-880gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1167598
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1110gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1168703
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1250gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1168727
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1375gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 799451
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1650gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1064751
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1800gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 384269
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1875gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 799409
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2000gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1165807
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2250gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1165546
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2500gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1158793
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-10gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 450924
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-14gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 414434
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-16gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 413245
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-24gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 412176
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-32gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 420093
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-34gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 422073
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-50gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 419567
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-65gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 413864
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-70gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 412100
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-88gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 382171
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-110gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 383620
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-140gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 386079
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-150gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 384665
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-165gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 418498
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-200gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 420930
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-230gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 419822
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-275gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 388178
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-300gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 389175
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-330gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 435452
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-400gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 388273
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-450gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 397608
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-500gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 402278
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-510gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 390485
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-550gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 378189
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-625gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 380465
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-720gf-60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 427557
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-68gf-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2746658
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-75gf-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2764117
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-80gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2813092
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-90gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 909991
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-100gf-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 907617
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-120gf-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 925673
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-150gf-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 921403
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-180gf-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 920150
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-200gf-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 882792
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-250gf-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 905463
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-280gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2746297
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-300gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2523364
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-320gf-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2539583
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-360gf-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2539363
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-400gf-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 860882
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-450gf-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 861006
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-500gf-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2698339
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-142gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 837594
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-206gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 838857
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-220gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 816773
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-275gf2-8l.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 564751
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-330gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 567739
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-350gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 568389
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-360gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 567755
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-385gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 568294
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-415gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 548064
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-450gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 546271
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-550gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 548335
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-550gf2-13l.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 544097
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-670gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 546207
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-700gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 553933
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-700gf2-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 550871
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-770gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 549770
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-836gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 766452
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-640gf-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1969369
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-728gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1050236
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-800gf-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1923133
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-910gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1923713
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1000gf-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2832262
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1150gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1122681
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1280gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1719501
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1360gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1726351
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1450gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1726340
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1640gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1397903
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1880gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1398465
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2000gf-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2311398
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2330gf.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2120161
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2500gf-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2168064
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-880gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1814165
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1000gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1819841
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1100gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1814168
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1250gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1814256
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1350gf2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1816046
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1700gf2-14s.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1837083
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2000gf2-g24s.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1837111
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2250gf2-g14s.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2109920
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2500gf2-g24s.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2109922
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2750gf2-g14s.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2108592
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-3000gf2-g24s.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2108503
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-3250gf2-g44s.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2108953
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1700gf2-g43.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1837093
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1800gf2-g43.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1837005
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2000gf2-g83.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1837136
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2250gf2-g43.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2109911
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2750gf2-g43.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2108614
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-3000gf2-g83.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2108503
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-3250gf2-g83ls.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1844983
+  }
+ ],
+ "probes": 150,
+ "samples": [
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd70.pdf",
+   "kind": "to-may",
+   "from": "https://www.hichaipower.com/hichai-baudouin-generator-set-series-model-product/",
+   "size": 384489,
+   "pages": 7,
+   "producer": "Acrobat Distiller 11.0 (Windows)",
+   "creator": "PScript5.dll Version 5.2.2",
+   "fonts": 18,
+   "chars": 4341,
+   "perPage": 620,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 2,
+   "fields": [
+    "frequency",
+    "voltage",
+    "power",
+    "phases",
+    "power_factor",
+    "overload",
+    "standards",
+    "brand",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "ambient",
+    "freq_regulation",
+    "breaker",
+    "tank",
+    "genset_type",
+    "dimensions",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "phase",
+     "pf",
+     "asp",
+     "fuelsys",
+     "cyl",
+     "disp",
+     "bore",
+     "compr",
+     "speed",
+     "gov",
+     "fuel"
+    ],
+    "producer": "Acrobat Distiller  (Windows)",
+    "sig": "cd2aa2d4"
+   }
+  },
+  {
+   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd90.pdf",
+   "kind": "to-may",
+   "from": "https://www.hichaipower.com/hichai-baudouin-generator-set-series-model-product/",
+   "size": 559256,
+   "pages": 7,
+   "producer": "Adobe PDF Library 19.21.90",
+   "creator": "Acrobat PDFMaker 19 Word 版",
+   "fonts": 18,
+   "chars": 4165,
+   "perPage": 595,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 3,
+   "fields": [
+    "frequency",
+    "voltage",
+    "power",
+    "phases",
+    "power_factor",
+    "overload",
+    "standards",
+    "brand",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "ambient",
+    "freq_regulation",
+    "breaker",
+    "tank",
+    "genset_type",
+    "dimensions",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "phase",
+     "pf",
+     "asp",
+     "fuelsys",
+     "cyl",
+     "disp",
+     "bore",
+     "compr",
+     "speed",
+     "gov",
+     "fuel"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "cd2aa2d4"
+   }
+  },
+  {
+   "url": "https://static.yybcdn.com/sites/95000/95303/20250830100059997.pdf",
+   "kind": "khac",
+   "from": "https://www.kaihuagenset.com/Home/Download/did/98673/relation_id/411675",
+   "size": 1779308,
+   "pages": 4,
+   "producer": "Microsoft® Excel® 2016",
+   "creator": "Microsoft® Excel® 2016",
+   "fonts": 12,
+   "chars": 6373,
+   "perPage": 1593,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 4,
+   "fields": [
+    "power",
+    "voltage",
+    "phases",
+    "breaker",
+    "battery",
+    "dimensions",
+    "weight",
+    "tank",
+    "genset_type",
+    "brand",
+    "overload",
+    "standards",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "power_factor",
+    "frequency",
+    "noise"
+   ],
+   "layout": {
+    "keys": [
+     "start",
+     "dims",
+     "weight",
+     "tank",
+     "speed",
+     "engPower",
+     "cyl",
+     "asp",
+     "bore",
+     "compr",
+     "fuelsys",
+     "fuel"
+    ],
+    "producer": "Microsoft® Excel®",
+    "sig": "b74c5231"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.kaihuagenset.com/products/By-Power/200-600KW.html",
+   "name": "200-600KW-TAIZHOU KAIHUA DIESEL GENERATOR SETS CO. LTD",
+   "rows": 74,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "voltage",
+    "power",
+    "weight",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "https://www.hichaipower.com/hichai-200-600kw-generator-set-product/",
+   "name": "Hichai 200-600KW Generator Set",
+   "rows": 74,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "voltage",
+    "power",
+    "weight",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "https://www.kaihuagenset.com/products/By-Power/10-200KW.html",
+   "name": "10-200KW-TAIZHOU KAIHUA DIESEL GENERATOR SETS CO. LTD",
+   "rows": 66,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "voltage",
+    "power",
+    "weight",
+    "dimensions"
+   ]
+  }
+ ],
+ "status": {
+  "200": 1168,
+  "404": 266
+ },
+ "refusals": [],
+ "robotsSkipped": 172,
+ "maybeLinks": 197,
+ "productFieldPages": {
+  "genset_type": 178,
+  "voltage": 178,
+  "power": 158,
+  "weight": 28,
+  "dimensions": 26,
+  "current": 1,
+  "battery": 23,
+  "overload": 6,
+  "fuel_100": 6,
+  "power_factor": 13,
+  "ambient": 2,
+  "noise": 19,
+  "standards": 97,
+  "brand": 19,
+  "phases": 51,
+  "made_in": 9,
+  "frequency": 7,
+  "load_step": 2
+ },
+ "stopped": false,
+ "minutes": 44,
+ "done": true
+}
