@@ -1,0 +1,4 @@
+- 2026-12-12T08:55Z: XONG lượt thử 10 NCC; ĐANG chạy lượt toàn bộ (≈ 357 NCC có website, trừ keypower) trên GitHub Actions, nhánh `khao-sat/pdf-ncc` (tự chạy tiếp tới khi hết).
+- Thử 10: 3 NCC có tờ PDF chữ cho gần đủ model (pauway 499 tờ, voltgent 2.407, kaihua 277; 0 OCR; 15–21 trường); 5 NCC không PDF; green-power 429 (dừng, không lách); landtop chạy lại (lỗi tách link đã sửa).
+- Báo cáo thử: nghiem-thu/khao-sat-pdf-ncc-thu-10.md (+ .tsv). Báo cáo cuối: nghiem-thu/khao-sat-pdf-ncc.md (+ .tsv), chưa có.
+- PR: không (nhánh khảo sát, không merge). Không đổi suppliers/, không lưu PDF. Câu chờ Khoa: không. Bị chặn: không.
