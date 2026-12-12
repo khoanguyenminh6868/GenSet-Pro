@@ -3,18 +3,11 @@
 **Kết luận:** xong N1–N3 của `soat-1478-lan-2.md`. PR nháp **#1489**, nhánh `fix/crawl-trang-may` (từ origin/main e4948264), SHA cuối
 **3e11b0c65e87e44111020ba7f929bd860d41aee4**. CI xanh (suppliers, server). KHÔNG merge. Không đổi dữ liệu: spec-diff toàn bộ 65.301 → 65.301, 0 đổi.
 
-- Keypower trên Actions (run 48957963487, nhánh thử `crawl/thu-trinh-cao-lan-3`, commit 77432608, không PR), so lượt 2 (61bd8f6a):
-  | | lượt 2 | lượt 3 |
-  |---|--:|--:|
-  | trang đọc | 5.000 (chạm chốt) | 5.000 (chạm chốt, CÒN 219 link) |
-  | trang có bảng lưu | 2.778 | 2.483 |
-  | trang máy `_pNNN` có bảng / 1.071 trang máy bàn giao | 933 | **981** (+48, 0 mất) |
-  | trang không lưu vì trùng | — | **281** |
-  | dòng | 20.599 | 18.370 |
-  | dòng khác nhau | 3.778 | **3.881** (+103) |
-  90 trang máy bàn giao chưa có bảng đều KHÔNG phải tổ máy: 72 tải giả (load bank), 9 bơm, 9 bồn dầu (`trinh-cao-lan-3-thieu.tsv`);
-  0 trang tổ máy thiếu. verify trên nhánh thử 0 lỗi. Dòng kết quả nguyên văn: `keypower: 5000 trang đọc, 2483 trang có bảng, 18370 dòng,
-  bỏ 281 trang mà mọi dòng đã có ở trang khác, lỗi: 1 × HTTP 404, CÒN 219 link chưa đọc ở https://www.keypower.com/ (chạm chốt 5000 trang)`.
+- Keypower trên Actions (run 48957963487, nhánh thử `crawl/thu-trinh-cao-lan-3`, commit 77432608, không PR), lượt 3 ↔ lượt 2 (61bd8f6a):
+  trang máy `_pNNN` có bảng **981 / 1.071** trang máy bàn giao (lượt 2: 933; +48, 0 mất); **281 trang không lưu vì trùng**; trang có bảng
+  2.483 (2.778); dòng 18.370 (20.599); **dòng khác nhau 3.881 (3.778, +103)**; vẫn 5.000 trang đọc, chạm chốt, CÒN 219 link.
+  90 trang máy bàn giao chưa có bảng đều KHÔNG phải tổ máy: 72 tải giả (load bank), 9 bơm, 9 bồn dầu (`trinh-cao-lan-3-thieu.tsv`).
+  verify trên nhánh thử 0 lỗi. Dòng kết quả nguyên văn ở mục "Run 48957963487".
 - N1 luật chung (`isListUrl`, `dropRepeats`): trang danh sách đọc sau mọi trang khác; chỉ bỏ trang DANH SÁCH mà mọi dòng cùng tiêu đề cột +
   cùng TÊN TRANG + cùng chữ Hz / nhiên liệu trong địa chỉ đã có ở trang lưu trước. Đo nội dung bản ghi `fromSupplier` (bỏ trường chỉ nơi
   lấy): mọi `specs/` bỏ 12 trang, 0 mất / 0 thêm; keypower lượt 2 bỏ 317 trang danh sách, 0 mất / 0 thêm.
@@ -62,6 +55,7 @@ và mọi trang đều lỗi kết nối → "cả N trang bắt đầu không t
 Workflow: `[ -n "$lines" ] || lines="<id>: không có tệp kết quả của lượt nào"` → đỏ.
 
 ### Run 48957963487
+`keypower: 5000 trang đọc, 2483 trang có bảng, 18370 dòng, bỏ 281 trang mà mọi dòng đã có ở trang khác, lỗi: 1 × HTTP 404, CÒN 219 link chưa đọc ở https://www.keypower.com/ (chạm chốt 5000 trang)`.
 Job 09:29:52–09:52:51 UTC (Pass 1 23 phút, render=false). `merge-specs keypower`: "1 nhà cung cấp có bảng cấu hình, 15817 dòng model".
 Commit 77432608 trên nhánh thử: 2.047 tệp. Trang có bảng theo dạng: trang máy 981, `_sp` 844, `_sp_N` 167, danh mục `_cN` / `_brN` 369,
 `products_N` 122. So danh sách 1.071 trang máy (`ocr/keypower-run:ocr-data/keypower/_sitemap.tsv`).
