@@ -1,0 +1,76 @@
+                                                                          Excellent Power Solution
+
+Control Panel                             PANEL CUTOUT
+                                          218mm x 158mm
+   Model: AGC150
+
+      HYBRID CONTROLLER.
+
+   DIMENSIONS
+
+    OVERALL
+    233mm x 173mm x 45mm
+
+GENERAL DESCRIPTION                                     Ø Three synchronisation methods: Dynamic, Static and
+
+Ø AGC 150 is a controller containing all necessary functions Close before excitation
+
+for protection and control of a genset, a mains breaker, Ø 12 digital outputs (configurable)
+
+and a bus tie breaker. It can be used as a single controller Ø 12 digital inputs (configurable)
+
+for one genset, or a number of controllers can be       Ø Two analogue outputs (-10 to 10 V)
+
+connected in a complete power management system for Ø Four multi-inputs:
+
+synchronising projects, island applications or running   ▫ Resistor, 0 to 4000 Ω
+
+parallel to mains.                                       ▫ Voltage, 0 to 10 V
+
+KEY FEATURES                                             ▫ Current, 4 to 20 mA
+
+Ø Automatic genset start/stop                            ▫ Digital input
+
+Ø PV power control                                      Ø Deadbus sensoring
+
+Ø PV active/reactive power counters                     Ø Ground relay
+
+Ø Inverter monitoring                                   Ø Mains support for stand-alone system (AMF)
+
+Ø Weather station support                               Ø Analogue load sharing with external box
+
+Ø Engine start sequences                                Ø ROCOF and Vector jump protection
+
+Ø Engine and generator protections                      Ø Fuel usage monitoring
+
+Ø Engine communication via CANbus                       Ø Maintenance alarms
+
+Ø Run coil and crank configurable when using electric   Ø Grid support
+
+engine                                                  Ø Ethernet interface as standard
+
+Ø Tier 4 Final support with clear alarm indications     Ø PV inverter communication (Modbus Master) on RS-485
+
+Ø Diesel and gas genset support                          port 2
+
+Ø 3-phase generator and busbar sensoring                 KEY FUNCTIONS
+
+Ø Phase compensation for D/Y transformer                Ø Easy and user-friendly interface
+
+Ø Four current sensing inputs                           Ø New design - Easy to mount
+
+Ø Integrated governor and AVR outputs for control       Ø PLC functions
+
+Ø State-of-the-art synchronisation and load sharing     Ø Alarm and Event logging
+
+Ø Synchroscope and sync check                           Ø Built-in analogue AVR and GOV control
+
+Ø Digital voltage regulation support for different DVR  Ø Stage V and Tier 4 Final
+
+Ø Voltage and frequency matching
+
+                  GUANGDONG WESTINPOWER CO., LTD ! ADD:Westinpower Industrial Zone,Shantou Free Tax Zone,Guangdong Province, China
+                         Tel: +86-754-89692708 ! Fax: +86-754-88177099 ! Email: overseas@westinpower.com ! Http:// www.westinpower.com
+
+!
+
