@@ -3335,7 +3335,18 @@
     const pair = (c) => { const m = c.match(/^(\d+(?:\.\d+)?)(?:kW)?\/(\d+(?:\.\d+)?)(?:kVA)?$/i); return m ? { kW: +m[1], kVA: +m[2] } : null; };
     const ri = L.findIndex((l) => { const c = cellsOf(l); return l.startsWith("|") && c.length === 7 && c[0].startsWith(volt + "/") && /^(50|60)$/.test(c[1]) && pair(c[5]) && pair(c[6]); });
     const ratingsHead = L.findIndex((l) => /^\| GENERATOR \| RATINGS$/.test(l));
-    if (ri >= 0 && ratingsHead >= 0 && ri > ratingsHead && ri - ratingsHead < 12 && volt) {
+    // The column titles between "| GENERATOR | RATINGS" and the first row, as the PDF splits them (kept): the layouts seen on
+    // the 248 sheets. Two sheets title the amps column "Prime … Amps": no current read there (which level is not "Standby").
+    const first = ratingsHead >= 0 ? L.findIndex((l, k) => k > ratingsHead && /^\| \d{3}\/\d{3} \|/.test(l)) : -1;
+    const titles = first > ratingsHead ? L.slice(ratingsHead + 1, first).join(" ¦ ") : "";
+    const HC_TITLES = [
+      "| Voltage | Hz ¦ | Phase | PF ¦ | Standby | Standby Ratings ¦ Prime Ratings ¦ | （COSΦ） | Amps ¦ | (kW / kVA) | (kW / kVA)",
+      "| PF | Standby ¦ | Standby Ratings | Prime Ratings ¦ | Voltage | Hz ¦ | Phase | （COSΦ） ¦ | Amps | (kW / kVA) | (kW / kVA)",
+      "| PF | Standby ¦ | Standby Ratings | Prime Ratings ¦ | Voltage | Hz ¦ | Phase | （COSΦ） ¦ | Amps | (kW / kVA) ¦ ( kW / kVA)",
+      "| PF | Standby | Standby ¦ | Ratings | Prime Ratings ¦ | Voltage | Hz ¦ | Phase | （COSΦ） ¦ | Amps | (kW / ¦ | kVA) | ( kW / kVA)",
+    ];
+    const primeAmps = titles === "| Voltage | Hz ¦ | Phase | PF ¦ | Prime | Standby Ratings ¦ Prime Ratings ¦ | （COSΦ） | Amps ¦ | (kW / kVA) | (kW / kVA)";
+    if (ri >= 0 && first >= 0 && ri >= first && ri - ratingsHead < 12 && volt && (HC_TITLES.includes(titles) || primeAmps)) {
       const c = cellsOf(L[ri]), sb = pair(c[5]), pr = pair(c[6]);
       // The head's ESP / PRP kVA must be the row's: otherwise the order of the columns is not sure.
       const esp = L.find((l) => /^\| ESP \| /.test(l)), prp = L.find((l) => /^\| PRP \| /.test(l));
@@ -3343,9 +3354,12 @@
       if (+c[1] === o.freq && kva(esp) === sb.kVA && kva(prp) === pr.kVA) {
         o.power = { standby: sb, prime: pr };
         keep(ri); keep(L.indexOf(esp)); keep(L.indexOf(prp)); keep(ratingsHead);
-        o.specs.push({ key: "voltage", label: "Voltage", value: c[0] }, { key: "phase", label: "Phase", value: c[2] }, { key: "pf", label: "PF", value: c[3] }, { key: "current", label: "Standby Amps", value: c[4] });
+        for (let k = ratingsHead + 1; k < first; k++) keep(k);
+        o.specs.push({ key: "voltage", label: "Voltage", value: c[0] }, { key: "phase", label: "Phase", value: c[2] }, { key: "pf", label: "PF", value: c[3] });
+        if (primeAmps) o.notes.push(["cột dòng điện ghi \"Prime … Amps\": không đọc", "current", c[4]]);
+        else o.specs.push({ key: "current", label: "Standby Amps", value: c[4] });
       } else o.notes.push(["dòng định mức không khớp ESP / PRP hoặc tần số", "power", L[ri]]);
-    }
+    } else if (ri >= 0) o.notes.push(["tiêu đề cột định mức khác mẫu: không đọc", "power", titles]);
     const S = [[/^ENGINE SPECIFICATION$/, "engine"], [/^ALTERNATOR SPECIFICATION$/, "alternator"], [/^GENERATING SET DATA$/, "genset"], [/^STANDARD FEATURES$/, null]];
     const D = [
       ["engine", "asp", /^Air intake system$/], ["engine", "fuelsys", /^Fuel system$/], ["engine", "cyl", /^Cylinder arrangement$/],
