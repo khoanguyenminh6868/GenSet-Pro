@@ -77,6 +77,6 @@ Mỗi PR một commit mới, đều đúng phạm vi:
 **Chuỗi gộp #1500 → #1504 → #1503 → #1506 lên main ee8285e3** (đã có #1536, #1541, #1542, #1545):
 - Xung đột: vẫn DUY NHẤT `suppliers/quality-baseline.json`, ở #1503 và #1506; #1500 → #1504 sạch. Cách gỡ như phần đầu (checkout --ours, rồi `quality.mjs --write-baseline` sau MỖI merge, `--check` qua, commit).
 - Trên cây gộp cuối: test 2.898, 2.896 qua, 0 hỏng, 2 bỏ qua; verify 0 lỗi (440 bản ghi); tab-to-may-so 0 lệch cả 9 nhóm; spec-diff `--gate` main → chuỗi thoát 0, đảo vai 0 → 0 (bản ghi 66.154 → 72.229); quality `--check` hỏng 4 chỉ số (fuel75 thiếu đơn vị 10,2 %, tank thiếu enclosure 64,1 %, engPower thiếu speed 61,7 %, bore 54 model mâu thuẫn) cho tới khi `--write-baseline`; sau đó qua.
-- CI từng PR ở SHA lần 2 xanh; chưa kiểm CI ở SHA lần 3 (đẩy sau lần soát; xem trạng thái PR trước khi merge).
+- CI ở SHA lần 3 xanh cả 4 PR (suppliers, server, web; spec-diff với #1504 / #1503 / #1506).
 
 **Không còn câu chặn.** Còn mở: câu 3 (acepow n112 ngày Accessed), câu 4 (powerzoo Y12P5), lỗi "nên sửa" lần 1 ngoài phạm vi (URL hai số n của elitech 3001 + 174, powerzoo 2002 + 398, genlitec 2002 + 552; 147 dòng hình học mới tự mâu thuẫn).

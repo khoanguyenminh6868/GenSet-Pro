@@ -4,4 +4,4 @@
 - #1503 ĐẠT 9006df3ed167aa5b0e5e6cf126e9cefd267e69df · #1506 ĐẠT 69654a791e1c94c00eecce2a99e40396af3713f4
 - Chuỗi lên main ee8285e3: chỉ xung đột quality-baseline.json (#1503, #1506); 2.896/2.898 test qua 0 hỏng, verify 0, tab-to-may 0 lệch, spec-diff gate đạt; quality hỏng 4 chỉ số tới khi `--write-baseline` sau mỗi merge.
 - Chờ Khoa (không chặn): acepow n112 ngày Accessed; powerzoo Y12P5 33TNV88-GGE; acepow CA6 dims "9300".
-- Chưa kiểm CI ở SHA lần 3. send_message về điều phối bị chặn, báo qua tệp.
+- CI ở SHA lần 3 xanh cả 4 PR. send_message về điều phối bị chặn, báo qua tệp.
