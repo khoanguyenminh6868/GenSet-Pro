@@ -103,6 +103,23 @@ test("ca âm: nguồn chỉ có một bản → không thêm gì", () => {
   assert.deepEqual(builds(h, "dims"), ["open=4500*2100*2080"]);
 });
 
+test("weiman n101 GF-240 và shengfeng n101 GF/GFS-90: khối lượng không ghi bản lấy bản của ô bản đứng trước / cùng khối", () => {
+  const w = rec("weiman-fujian", 101, byLine("| GF-240 | 160 | 200 | 184 | 230 | WT10D238E |"));
+  assert.deepEqual(builds(w, "weight"), ["enclosed=2920", "open=2130"]);
+  assert.deepEqual(builds(w, "dims"), ["enclosed=3900*1400*2260", "open=3280*1050*1750"]);
+  const s = rec("shengfeng-fuan", 101, byLine("| GF/GFS-90 | 90 | 113 |"));
+  assert.deepEqual(builds(s, "weight"), ["enclosed=2100", "open=1900"]);
+});
+
+test("ca âm: keliang n116 WT-C1400 chỉ một kích thước (ô kia \"40HQ\"); penlucky \"ISO 20’ft GP\" là tên container", () => {
+  for (const o of recs("keliang-fuan").filter((o) => String(o.line || "").startsWith("| WT-C1400 |"))) {
+    assert.equal(builds(o, "dims").length, 1);
+    assert.ok(!(o.encSpecs || []).some((x) => x.key === "dims" && !x.same));
+  }
+  const p = rec("penlucky", 102, byLine("| PLC825 | 825 | 750 | KTA38-G2 |"));
+  assert.deepEqual(builds(p, "dims"), ["open=4550*2100*2320"]);
+});
+
 test("ca âm: ô ghép kích thước / khối lượng (xinhengxin \"2300x850x1300/1300\") và tiêu đề phủ hai ô (shunfeng) không đọc, không tách", () => {
   const x = recs("xinhengxin-fujian").filter((o) => String(o.line || "").startsWith("| XHX-C100 | 100/125 |"));
   assert.ok(x.length);

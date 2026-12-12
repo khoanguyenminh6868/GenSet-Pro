@@ -1887,6 +1887,11 @@
       const kl = j ? specKey(h[j - 1]) : null;
       if (j && !specKey(x) && BUILD_ONLY.test(tidy(x)) && ENC_KEYS.has(kl) && b[j] && b[j - 1] && b[j - 1] !== b[j]) k[j] = kl;
     });
+    // "Open type | Weight | Silent type | Weight" (shengfeng-fuan; the size key of "Open type" is only in a line above): a size /
+    // weight title naming no build right after a cell that is ONLY build words, two such pairs or more with different builds → the
+    // title has the build of the cell before it.
+    const after = h.map((x, j) => (j && !b[j] && ENC_KEYS.has(specKey(x)) && !specKey(h[j - 1]) && BUILD_ONLY.test(tidy(h[j - 1])) ? b[j - 1] : null));
+    if (new Set(after.filter(Boolean)).size >= 2) after.forEach((x, j) => { if (x) b[j] = x; });
     const keyAt = (j) => { const x = specKey(h[j]) || k[j]; return ENC_KEYS.has(x) ? x : null; };
     const F = h.map((x, j) => (keyAt(j) ? j : -1)).filter((j) => j >= 0);
     if (F.length < 2 || F.every((j) => b[j]) || F.some((j, n) => n && j !== F[n - 1] + 1)) return { b, k };
