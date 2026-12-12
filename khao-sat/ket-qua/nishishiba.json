@@ -1,0 +1,229 @@
+{
+ "id": "nishishiba",
+ "at": "2026-12-12T16:03:27.458Z",
+ "sites": [
+  "https://www.nishishiba.co.jp/nsdk/english/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.nishishiba.co.jp/nsdk/english/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 7,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.nishishiba.co.jp/nsdk/anzeneisei/pdf/0067716-OHSAS-ENGUS-UKAS_COPY.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 106849
+  },
+  {
+   "url": "https://www.nishishiba.co.jp/nsdk/topics/pdf/211206.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 361497
+  },
+  {
+   "url": "https://www.nishishiba.co.jp/nsdk/english/topics/pdf/20200416/200416.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 39770
+  },
+  {
+   "url": "https://www.nishishiba.co.jp/nsdk/seihin/pdf/g98_2023.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6241825
+  },
+  {
+   "url": "https://www.nishishiba.co.jp/nsdk/seihin/pdf/g103_2023.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 443582
+  },
+  {
+   "url": "https://www.nishishiba.co.jp/nsdk/seihin/pdf/v50_2023.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 333460
+  },
+  {
+   "url": "https://www.nishishiba.co.jp/nsdk/seihin/pdf/m115.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 7471428
+  },
+  {
+   "url": "https://www.nishishiba.co.jp/nsdk/seihin/pdf/gm112.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 902523
+  },
+  {
+   "url": "https://www.nishishiba.co.jp/nsdk/seihin/pdf/mm113.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1011370
+  },
+  {
+   "url": "https://www.nishishiba.co.jp/nsdk/seihin/pdf/om114.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 907724
+  },
+  {
+   "url": "https://www.nishishiba.co.jp/nsdk/seihin/pdf/g60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.nishishiba.co.jp/nsdk/seihin/pdf/zm115.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.nishishiba.co.jp/nsdk/seihin/pdf/p108.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.nishishiba.co.jp/nsdk/seihin/pdf/g77_2023.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://www.nishishiba.co.jp/nsdk/english/topics/pdf/20200416/200416.pdf",
+   "kind": "to-may",
+   "from": "https://www.nishishiba.co.jp/nsdk/english/",
+   "size": 39770,
+   "pages": 1,
+   "producer": "Adobe PDF Library 15.0",
+   "creator": "Word 用 Acrobat PDFMaker 17",
+   "fonts": 1,
+   "chars": 1724,
+   "perPage": 1724,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [
+     "gov"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.nishishiba.co.jp/nsdk/seihin/pdf/m115.pdf",
+   "kind": "to-may",
+   "from": "https://www.nishishiba.co.jp/nsdk/english/products/catalog.htm",
+   "size": 7471428,
+   "pages": 10,
+   "producer": "Adobe PDF library 17.00",
+   "creator": "Adobe Illustrator 29.8 (Windows)",
+   "fonts": 13,
+   "chars": 11706,
+   "perPage": 1171,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "battery",
+    "fuel_100",
+    "noise",
+    "phases",
+    "voltage"
+   ],
+   "layout": {
+    "keys": [
+     "eff",
+     "emission",
+     "fuel",
+     "speed",
+     "noise",
+     "phase",
+     "ip"
+    ],
+    "producer": "Adobe PDF library",
+    "sig": "781de0e9"
+   }
+  },
+  {
+   "url": "https://www.nishishiba.co.jp/nsdk/topics/pdf/211206.pdf",
+   "kind": "khac",
+   "from": "https://www.nishishiba.co.jp/nsdk/english/",
+   "size": 361497,
+   "pages": 1,
+   "producer": "Microsoft® Word 2016",
+   "creator": "Microsoft® Word 2016",
+   "fonts": 6,
+   "chars": 982,
+   "perPage": 982,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Microsoft® Word",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 7,
+  "404": 4
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

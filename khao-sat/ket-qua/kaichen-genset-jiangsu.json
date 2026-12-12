@@ -1,0 +1,124 @@
+{
+ "id": "kaichen-genset-jiangsu",
+ "at": "2026-12-12T14:47:21.042Z",
+ "sites": [
+  "http://www.shuibengfx.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "http://www.shuibengfx.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 2992,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 2353,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 547,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.shuibengfx.com/Products-39528830.html",
+   "name": "描述： 新疆铁路工务段8KW静音柴油发电机 应用于矿山、铁路、野外工地、道路交通维护、以及工厂、企业、医院等部门，作为备用电源或临时电源。",
+   "rows": 6,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "voltage",
+    "freq_regulation",
+    "power",
+    "phases",
+    "power_factor",
+    "tank",
+    "fuel_100",
+    "dimensions",
+    "brand"
+   ]
+  },
+  {
+   "url": "http://www.shuibengfx.com/Products-39528827.html",
+   "name": "描述： 机房供电静音式8KW柴油发电机 应用于矿山、铁路、野外工地、道路交通维护、以及工厂、企业、医院等部门，作为备用电源或临时电源。",
+   "rows": 6,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "voltage",
+    "tank",
+    "frequency",
+    "power",
+    "phases",
+    "power_factor",
+    "fuel_100",
+    "dimensions",
+    "brand"
+   ]
+  },
+  {
+   "url": "http://www.shuibengfx.com/Products-39560733.html",
+   "name": "描述： 移动式8KW静音柴油发电机220V 汽（柴）油机泵用于应急抢险中排水作业任务。流量≥100m3/h，扬程≥20m，功率≥15kW，汽柴油驱动，出口软管≥100m ，含配件包。",
+   "rows": 6,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "voltage",
+    "frequency",
+    "power",
+    "phases",
+    "power_factor",
+    "tank",
+    "fuel_100",
+    "dimensions",
+    "brand"
+   ]
+  }
+ ],
+ "status": {
+  "200": 2992,
+  "404": 2,
+  "503": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 1084,
+  "frequency": 949,
+  "voltage": 1002,
+  "freq_regulation": 187,
+  "power": 1316,
+  "phases": 739,
+  "power_factor": 850,
+  "tank": 1736,
+  "fuel_100": 1153,
+  "dimensions": 1971,
+  "brand": 502,
+  "noise": 370,
+  "current": 412,
+  "fuel": 37,
+  "ambient": 167,
+  "battery": 115,
+  "overload": 104,
+  "weight": 835,
+  "breaker": 14,
+  "fuel_75": 44,
+  "fuel_50": 21,
+  "standards": 1,
+  "load_step": 2
+ },
+ "stopped": false,
+ "minutes": 76,
+ "done": true
+}

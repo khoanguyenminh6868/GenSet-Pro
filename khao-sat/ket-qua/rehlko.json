@@ -1,0 +1,349 @@
+{
+ "id": "rehlko",
+ "at": "2026-12-12T14:44:40.715Z",
+ "sites": [
+  "https://www.powersystems.rehlko.com/"
+ ],
+ "models": 5,
+ "have": {
+  "model": 5,
+  "power": 5,
+  "frequency": 5
+ },
+ "perSite": [
+  {
+   "site": "https://www.powersystems.rehlko.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 28,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 4,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://techcomm.rehlko.com/techcomm/pdf/G12-595_KD_Series_80-600_brochure.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 5375987
+  },
+  {
+   "url": "https://techcomm.rehlko.com/techcomm/pdf/G12-626_KD_Series_Spec_Guide_80-300.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 638883
+  },
+  {
+   "url": "https://techcomm.rehlko.com/techcomm/pdf/G12-625_KD_Series_80-300_sellsheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 489414
+  },
+  {
+   "url": "https://assets.ctfassets.net/zlhl2y58oyef/7ILAE48tA8Bfbq7hULGhPW/656fba33cabacf4b56113d1b011ce415/Fluid_Testing_User_Guide_Final.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1172164
+  },
+  {
+   "url": "https://assets.ctfassets.net/zlhl2y58oyef/2j1IUTlyURN4p7ZiRShYDX/9b82e0fd215d6fc878f59e296a7033c6/Fluid_Testing_FAQ_Final.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 289662
+  },
+  {
+   "url": "https://assets.ctfassets.net/zlhl2y58oyef/V2NLDeAb4U8T05PD4UZqC/b4b2b0eb51ab3a8cd8500a65c3e1d100/Fluid_Analysis_Quick_Reference_Final.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 79171
+  },
+  {
+   "url": "https://assets.ctfassets.net/zlhl2y58oyef/4J0aosCctjDrKdFjlMRScI/79c70f84062a61ec31e38f5e497b0200/Rehlko_PEP_Blog_FINAL.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1006659
+  },
+  {
+   "url": "https://assets.ctfassets.net/zlhl2y58oyef/6xNLW3pGUEbf8frUSnpNva/0b827ae14526ac603c3bfe6a16a6c1bd/Rehlko_Engine_Optimization__Article_FINAL.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 795013
+  },
+  {
+   "url": "https://assets.ctfassets.net/zlhl2y58oyef/19eYGOJokKknwNdpfnpdbN/f54a14495c735be6212bd1f54b9a3fb3/Rehlko_Energy-Resiliency_Blog_PDF.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 609408
+  },
+  {
+   "url": "https://www.powersystems.rehlko.com/Rehlko_Energy-Resiliency_Blog_PDF.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://assets.ctfassets.net/zlhl2y58oyef/32w1cI6siY3jewNdCmYQfr/76ab96a0f715ade9fe01e8cfd67e99f9/Rehlko_Fuel_Cell_Infographic_FINAL.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1013878
+  },
+  {
+   "url": "https://assets.ctfassets.net/zlhl2y58oyef/6NH5mRqAsHj9D0D4yOjP0E/7dee24cb1257f2959b4c6fe1b655d07d/REH_Fuel_Cell_sell_sheet.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 969799
+  },
+  {
+   "url": "https://assets.ctfassets.net/zlhl2y58oyef/6Y8uHHuh0M9B52ZmSGgDdG/4cf8aa5cdc43fdeb5408ffba1d7e0e5b/ConsciousCare_Infographic-USLetter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 7567759
+  },
+  {
+   "url": "https://assets.ctfassets.net/zlhl2y58oyef/5mM15cOnTlPwmF0Ok47hkF/7a2bd10b91ff82b32b4cf92c4c2fca80/ConsciousCare_2-pageSellSheet-US_Letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1638964
+  },
+  {
+   "url": "https://assets.ctfassets.net/zlhl2y58oyef/2HZpFnUTwGnNOCmi5QHnyV/6daa58bf683e203b18345facb16e925e/G26-41_Benefits_of_No-Load_Exercising_for_Diesel_Generators_WP.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1374039
+  },
+  {
+   "url": "https://www.powersystems.rehlko.com/ConsciousCare_Infographic-USLetter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powersystems.rehlko.com/ConsciousCare_2-pageSellSheet-US_Letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://techcomm.rehlko.com/techcomm/pdf/G12-626_KD_Series_Spec_Guide_80-300.pdf",
+   "kind": "to-may",
+   "from": "https://www.powersystems.rehlko.com/new-kd-series",
+   "size": 638883,
+   "pages": 4,
+   "producer": "Adobe PDF Library 18.0",
+   "creator": "Adobe InDesign 21.0 (Windows)",
+   "fonts": 4,
+   "chars": 8417,
+   "perPage": 2104,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "noise",
+    "frequency",
+    "weight",
+    "power",
+    "ambient",
+    "breaker",
+    "battery",
+    "fuel",
+    "voltage",
+    "standards"
+   ],
+   "layout": {
+    "keys": [
+     "noise",
+     "disp",
+     "cyl",
+     "bore",
+     "eff",
+     "ip",
+     "start",
+     "vreg",
+     "excit",
+     "insul",
+     "avr"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "9687ed7a"
+   }
+  },
+  {
+   "url": "https://techcomm.rehlko.com/techcomm/pdf/G12-625_KD_Series_80-300_sellsheet.pdf",
+   "kind": "to-may",
+   "from": "https://www.powersystems.rehlko.com/new-kd-series",
+   "size": 489414,
+   "pages": 2,
+   "producer": "Adobe PDF Library 18.0",
+   "creator": "Adobe InDesign 21.0 (Windows)",
+   "fonts": 5,
+   "chars": 2695,
+   "perPage": 1348,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "voltage",
+    "iso8528_class",
+    "standards",
+    "frequency",
+    "load_step",
+    "noise",
+    "power",
+    "dimensions"
+   ],
+   "layout": {
+    "keys": [
+     "start",
+     "ip",
+     "eff",
+     "noise",
+     "dims",
+     "speed"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "15bc6250"
+   }
+  },
+  {
+   "url": "https://techcomm.rehlko.com/techcomm/pdf/G12-595_KD_Series_80-600_brochure.pdf",
+   "kind": "catalogue",
+   "from": "https://www.powersystems.rehlko.com/new-kd-series",
+   "size": 5375987,
+   "pages": 9,
+   "producer": "Adobe PDF Library 18.0",
+   "creator": "Adobe InDesign 21.0 (Windows)",
+   "fonts": 7,
+   "chars": 15033,
+   "perPage": 1670,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "phases",
+    "frequency",
+    "tank",
+    "load_step",
+    "iso8528_class",
+    "standards",
+    "noise",
+    "voltage",
+    "power",
+    "dimensions",
+    "weight",
+    "breaker",
+    "battery"
+   ],
+   "layout": {
+    "keys": [
+     "ip",
+     "start",
+     "speed",
+     "voltage",
+     "noise",
+     "dims",
+     "vreg",
+     "weight",
+     "excit",
+     "engPower",
+     "insul",
+     "emission"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "06ff2d19"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.powersystems.rehlko.com/new-kd-series",
+   "name": "KD Series diesel generators (80-600 kW)",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "frequency",
+    "voltage",
+    "breaker",
+    "battery",
+    "brand"
+   ]
+  },
+  {
+   "url": "https://www.powersystems.rehlko.com/rehlko-introduces-redesigned-kg-series-generators",
+   "name": "Rehlko introduces six redesigned KG Series generators for 80–200 kW applications",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "frequency",
+    "noise",
+    "standards",
+    "power",
+    "brand"
+   ]
+  },
+  {
+   "url": "https://www.powersystems.rehlko.com/rehlko-kd-series-generator-bronze-2026-product-of-the-year",
+   "name": "Award-Winning Power : Rehlko KD Series™ Generator Earns Bronze in Plant Engineering’s 2026 Product of the Year List",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "brand"
+   ]
+  }
+ ],
+ "status": {
+  "200": 28,
+  "404": 3
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "frequency": 2,
+  "voltage": 1,
+  "breaker": 1,
+  "battery": 1,
+  "brand": 4,
+  "noise": 1,
+  "standards": 1,
+  "power": 1,
+  "weight": 1
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

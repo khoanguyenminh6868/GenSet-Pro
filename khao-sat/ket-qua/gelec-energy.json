@@ -1,0 +1,78 @@
+{
+ "id": "gelec-energy",
+ "at": "2026-12-12T14:46:26.450Z",
+ "sites": [
+  "https://www.gelecenergy.fr/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.gelecenergy.fr/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 31,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 13,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.gelecenergy.fr/",
+   "name": "Groupes électrogènes industriels diesel insonorisés du 9 au 2 000 kVA",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "standards"
+   ]
+  },
+  {
+   "url": "http://www.gelecenergy.fr/installation-dun-groupe-electrogene-1000kva-a-locp/",
+   "name": "INSTALLATION D&rsquo;UN GROUPE ÉLECTROGENE 1000kVA à l&rsquo;OCP",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power"
+   ]
+  },
+  {
+   "url": "http://www.gelecenergy.fr/installation-of-a-1000-kva-generating-set-at-ocp/",
+   "name": "INSTALLATION OF A 1,000 KVA GENERATING SET AT OCP",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 31
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 13,
+  "standards": 1,
+  "tank": 1,
+  "phases": 1,
+  "fuel_100": 1,
+  "genset_type": 1
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

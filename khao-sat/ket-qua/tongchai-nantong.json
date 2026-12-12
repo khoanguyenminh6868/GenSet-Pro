@@ -1,0 +1,60 @@
+{
+ "id": "tongchai-nantong",
+ "at": "2026-12-12T16:04:28.980Z",
+ "sites": [
+  "http://www.ntdec.cn/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "http://www.ntdec.cn/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 697,
+   "left": 13149,
+   "why": "một địa chỉ có hơn 300 bộ lọc / phân trang",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 1,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 1,
+ "pdf": [],
+ "probes": 1,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.ntdec.cn/Product/12V170.aspx",
+   "name": "南通柴油机股份有限公司",
+   "rows": 3,
+   "matched": false,
+   "fields": [
+    "power",
+    "fuel_100",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 697
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "power": 1,
+  "fuel_100": 1,
+  "dimensions": 1,
+  "weight": 1
+ },
+ "stopped": false,
+ "minutes": 18,
+ "done": true
+}

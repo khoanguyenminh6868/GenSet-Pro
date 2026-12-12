@@ -1,0 +1,59 @@
+{
+ "id": "sime-darby-elco-foshan",
+ "at": "2026-12-12T14:44:12.634Z",
+ "sites": [
+  "https://en.elco-sime.com/"
+ ],
+ "models": 14,
+ "have": {
+  "model": 14,
+  "power": 14
+ },
+ "perSite": [
+  {
+   "site": "https://en.elco-sime.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 15,
+   "left": 492,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "200": 15,
+  "403": 3
+ },
+ "refusals": [
+  {
+   "url": "https://en.elco-sime.com/product/37",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://en.elco-sime.com/product/36",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://en.elco-sime.com/product/38",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": true,
+ "minutes": 0,
+ "done": true
+}

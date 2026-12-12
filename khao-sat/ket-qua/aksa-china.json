@@ -1,0 +1,74 @@
+{
+ "id": "aksa-china",
+ "at": "2026-12-12T14:45:47.091Z",
+ "sites": [
+  "https://cn.aksapowergen.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://cn.aksapowergen.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 1,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://cn.aksapowergen.com/uploads/20250729/9be6d313246470b024867b57e0fa7db0.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 15527944
+  }
+ ],
+ "probes": 1,
+ "samples": [
+  {
+   "url": "https://cn.aksapowergen.com/uploads/20250729/9be6d313246470b024867b57e0fa7db0.pdf",
+   "kind": "khac",
+   "from": "https://cn.aksapowergen.com/",
+   "size": 15527944,
+   "pages": 14,
+   "producer": "Adobe Acrobat 19.8 Image Conversion Plug-in",
+   "creator": "Adobe Acrobat 19.8",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe Acrobat  Image Conversion Plug-in",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 1,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 1,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}
