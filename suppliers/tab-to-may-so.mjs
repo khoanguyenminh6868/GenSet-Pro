@@ -21,7 +21,7 @@ const order = opt("--order");
 const pageList = order === "ten" ? list.slice().sort((a, b) => String(a.names?.en || a.names?.zh || a.id).localeCompare(String(b.names?.en || b.names?.zh || b.id)))
   : order === "nguoc" ? list.slice().reverse() : list;
 const built = CAT.build(pageList);
-const rows = TM.indexOf(built, CAT.keyOf);
+const rows = TM.indexOf(built, CAT.gensetKeyOf);
 console.log(`danh mục: ${rows.length} model tổ máy, ${new Set(rows.map((r) => r.sid)).size} NCC (${Date.now() - t0} ms)`);
 
 let docs;
