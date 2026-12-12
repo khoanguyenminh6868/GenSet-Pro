@@ -1,0 +1,46 @@
+{
+ "id": "hanma-tech",
+ "at": "2026-12-12T14:50:10.900Z",
+ "sites": [
+  "https://www.camc.cc/"
+ ],
+ "models": 5,
+ "have": {
+  "model": 5,
+  "power": 5,
+  "fuel_100": 5
+ },
+ "perSite": [
+  {
+   "site": "https://www.camc.cc/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 1,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "200": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

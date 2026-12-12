@@ -1,0 +1,137 @@
+{
+ "id": "fpt-industrial",
+ "at": "2026-12-12T15:26:15.081Z",
+ "sites": [
+  "https://www.fptindustrial.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.fptindustrial.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 14,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.fptindustrial.com/-/media/FPT/Brochures/Engines/MARINE/PLEASURE/Marine_Pleasure_EN_2026.pdf?rev=f2213a3947a0480db1e0e20e0e5016c8",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1232712
+  },
+  {
+   "url": "https://www.fptindustrial.com/-/media/FPT/Brochures/Engines/MARINE/LINE_UP/FPT_Marine_Line_up_EN_02_2026.pdf?rev=781c5b56a3e6407092443dcab5c35c5f",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 85842
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://www.fptindustrial.com/-/media/FPT/Brochures/Engines/MARINE/PLEASURE/Marine_Pleasure_EN_2026.pdf?rev=f2213a3947a0480db1e0e20e0e5016c8",
+   "kind": "catalogue",
+   "from": "https://www.fptindustrial.com/en/engines/Marine/Pleasure",
+   "size": 1232712,
+   "pages": 35,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 20.5 (Windows)",
+   "fonts": 11,
+   "chars": 28805,
+   "perPage": 823,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "brand",
+    "weight",
+    "battery",
+    "noise",
+    "fuel_100",
+    "ambient",
+    "dimensions",
+    "fuel",
+    "made_in"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "disp",
+     "eff",
+     "noise",
+     "engPower",
+     "emission",
+     "dims",
+     "cyl",
+     "fuelsys",
+     "weight",
+     "aircool",
+     "fuel"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "8615bdde"
+   }
+  },
+  {
+   "url": "https://www.fptindustrial.com/-/media/FPT/Brochures/Engines/MARINE/LINE_UP/FPT_Marine_Line_up_EN_02_2026.pdf?rev=781c5b56a3e6407092443dcab5c35c5f",
+   "kind": "khac",
+   "from": "https://www.fptindustrial.com/en/engines/Marine/Pleasure",
+   "size": 85842,
+   "pages": 3,
+   "producer": "Adobe PDF Library 18.0",
+   "creator": "Adobe InDesign 21.2 (Windows)",
+   "fonts": 11,
+   "chars": 4035,
+   "perPage": 1345,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "made_in",
+    "dimensions",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "cyl",
+     "dims",
+     "fuelsys",
+     "disp",
+     "weight",
+     "asp"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "9ed47463"
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 14
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

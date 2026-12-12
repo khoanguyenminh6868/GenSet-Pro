@@ -1,0 +1,141 @@
+{
+ "id": "tesla-fujian",
+ "at": "2026-12-12T16:17:14.670Z",
+ "sites": [
+  "https://www.tesla-power.net/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.tesla-power.net/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 3993,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 3312,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 2809,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.tesla-power.net/50Hz-60Hz-China-Famous-Brand-100kVA-Weichai-Diesel-Engine-Generator-Set-pd42482091.html",
+   "name": "50Hz 60Hz China Famous Brand 100kVA Weichai Diesel Engine Generator Set",
+   "rows": 61,
+   "matched": false,
+   "fields": [
+    "power",
+    "frequency",
+    "brand",
+    "genset_type",
+    "phases",
+    "noise",
+    "made_in",
+    "current",
+    "fuel_75",
+    "fuel_50",
+    "standards",
+    "overload"
+   ]
+  },
+  {
+   "url": "https://www.tesla-power.net/China-Deutz-Engine-Diesel-Generator-50Hz-60Hz-Three-Phase-pd40693091.html",
+   "name": "China Deutz Engine Diesel Generator 50Hz 60Hz Three Phase",
+   "rows": 61,
+   "matched": false,
+   "fields": [
+    "frequency",
+    "phases",
+    "genset_type",
+    "power",
+    "noise",
+    "voltage",
+    "made_in",
+    "current",
+    "fuel_75",
+    "fuel_50",
+    "standards",
+    "overload",
+    "brand"
+   ]
+  },
+  {
+   "url": "https://www.tesla-power.net/50Hz-60Hz-China-Famous-Brand-80kw-100kVA-Open-Soundproof-Weichai-Diesel-Engine-Generator-Set-pd43482091.html",
+   "name": "50Hz 60Hz China Famous Brand 80kw 100kVA Open Soundproof Weichai Diesel Engine Generator Set",
+   "rows": 61,
+   "matched": false,
+   "fields": [
+    "power",
+    "frequency",
+    "genset_type",
+    "brand",
+    "phases",
+    "noise",
+    "made_in",
+    "current",
+    "fuel_75",
+    "fuel_50",
+    "standards",
+    "overload"
+   ]
+  }
+ ],
+ "status": {
+  "200": 3993,
+  "404": 3
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 571,
+ "webNewExamples": [
+  "BC164A",
+  "BC164B",
+  "BC164C",
+  "BC164D",
+  "BC184E",
+  "BC184F",
+  "BC184G",
+  "BC184H",
+  "BC184J",
+  "UC224C",
+  "UC224D",
+  "UC224E"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 3309,
+  "frequency": 3220,
+  "brand": 2016,
+  "genset_type": 3312,
+  "phases": 3215,
+  "noise": 2705,
+  "made_in": 3005,
+  "current": 2679,
+  "fuel_75": 2721,
+  "fuel_50": 2721,
+  "standards": 3135,
+  "overload": 2915,
+  "voltage": 2538,
+  "power_factor": 163,
+  "weight": 164,
+  "dimensions": 118,
+  "fuel_100": 447,
+  "tank": 806,
+  "breaker": 306,
+  "fuel": 4,
+  "battery": 272,
+  "ambient": 11
+ },
+ "stopped": false,
+ "minutes": 100,
+ "done": true
+}

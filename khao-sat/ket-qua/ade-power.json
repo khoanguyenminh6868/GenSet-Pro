@@ -1,0 +1,102 @@
+{
+ "id": "ade-power",
+ "at": "2026-12-12T14:50:14.018Z",
+ "sites": [
+  "https://ade-power.com.au/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://ade-power.com.au/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 121,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 61,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 1,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://ade-power.com.au/generators/5kva",
+   "name": "5 kVA Generators",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "tank",
+    "phases",
+    "frequency",
+    "voltage",
+    "brand",
+    "fuel"
+   ]
+  },
+  {
+   "url": "https://ade-power.com.au/generators/10kva",
+   "name": "10 kVA Generators",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "tank",
+    "phases",
+    "frequency",
+    "voltage",
+    "brand",
+    "fuel"
+   ]
+  },
+  {
+   "url": "https://ade-power.com.au/generators/15kva",
+   "name": "15 kVA Generators",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "tank",
+    "phases",
+    "frequency",
+    "voltage",
+    "brand",
+    "fuel"
+   ]
+  }
+ ],
+ "status": {
+  "200": 121,
+  "404": 6,
+  "timeout": 48
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "power": 61,
+  "genset_type": 61,
+  "tank": 61,
+  "phases": 61,
+  "frequency": 61,
+  "voltage": 61,
+  "brand": 61,
+  "fuel": 61
+ },
+ "stopped": false,
+ "minutes": 36,
+ "done": true
+}

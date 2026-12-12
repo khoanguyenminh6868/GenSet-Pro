@@ -1,0 +1,134 @@
+{
+ "id": "longhong-foshan",
+ "at": "2026-12-12T14:42:06.190Z",
+ "sites": [
+  "https://www.gdfsfdj.com/"
+ ],
+ "models": 15,
+ "have": {
+  "model": 15,
+  "power": 15
+ },
+ "perSite": [
+  {
+   "site": "https://www.gdfsfdj.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 307,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 219,
+ "productPagesMatched": 111,
+ "ourModelsOnWeb": 15,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 6,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.gdfsfdj.com/new_20/336.html",
+   "name": "WEICHAI 潍柴动力发电机 山东潍柴 48KW潍柴发电机 60HZ 佛山发电机-WEICHAI, 潍柴发电机，潍柴动力、潍柴股份，潍柴、发电机、潍柴官网，静音发电机，潍柴售后服务，佛山潍柴服务，广东潍柴服务，潍柴OEM，佛山潍柴",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "genset_type",
+    "power",
+    "current",
+    "voltage",
+    "power_factor",
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "brand",
+    "freq_regulation",
+    "ambient",
+    "battery",
+    "tank"
+   ]
+  },
+  {
+   "url": "https://www.gdfsfdj.com/products_30/514.html",
+   "name": "大型发电机组 1500KW（1875KVA）低噪音柴油发电机组 潍柴动力 WEICHAI-WEICHAI, 潍柴发电机，潍柴动力、潍柴股份，潍柴、发电机、潍柴官网，静音发电机，潍柴售后服务，佛山潍柴服务，广东潍柴服务，潍柴OEM，佛山潍柴",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "power",
+    "noise",
+    "genset_type",
+    "frequency",
+    "brand",
+    "weight",
+    "ambient",
+    "voltage",
+    "tank",
+    "freq_regulation",
+    "current",
+    "power_factor",
+    "fuel_100",
+    "dimensions",
+    "battery"
+   ]
+  },
+  {
+   "url": "https://www.gdfsfdj.com/products_27/454.html",
+   "name": "1100KW柴油发电机组 潍柴动力 1375KVA大型发动机 大功率常用-WEICHAI, 潍柴发电机，潍柴动力、潍柴股份，潍柴、发电机、潍柴官网，静音发电机，潍柴售后服务，佛山潍柴服务，广东潍柴服务，潍柴OEM，佛山潍柴",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "frequency",
+    "brand",
+    "ambient",
+    "noise",
+    "standards",
+    "fuel_100",
+    "current",
+    "voltage",
+    "power_factor",
+    "dimensions",
+    "weight",
+    "freq_regulation",
+    "battery",
+    "tank"
+   ]
+  }
+ ],
+ "status": {
+  "200": 307,
+  "404": 15
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 6,
+ "productFieldPages": {
+  "frequency": 219,
+  "genset_type": 219,
+  "power": 219,
+  "current": 214,
+  "voltage": 215,
+  "power_factor": 215,
+  "fuel_100": 216,
+  "dimensions": 215,
+  "weight": 215,
+  "brand": 216,
+  "freq_regulation": 214,
+  "ambient": 214,
+  "battery": 215,
+  "tank": 215,
+  "noise": 213,
+  "standards": 62,
+  "made_in": 1
+ },
+ "stopped": false,
+ "minutes": 8,
+ "done": true
+}
