@@ -27,3 +27,4 @@ Khoa 12/12 ~23:15: đi ngủ, điều phối làm tiếp việc còn lại / ch�
 - #1520 (Gợi ý so đúng máy trần / máy có vỏ HSMT đòi) đã merge; top 30 giống hệt trước.
 - #1523 (số gió hipower, teksan) đã merge; top 30 đổi 180 lượt do đầu phát hipower có thêm số gió, đúng nguồn.
 - #1497 (màn Chủ đầu tư: yêu cầu kỹ thuật tự cập nhật theo Sync) đã merge, bot trên máy đã cập nhật, vẫn tắt.
+- #1524 (bộ đọc koten, camda) đã merge.

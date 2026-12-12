@@ -33,7 +33,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 - ĐÊM 12–13/12 (Khoa ~23:15: đi ngủ, điều phối làm tiếp việc còn lại / chưa giao; việc cần duyệt gom lại sáng trình): danh sách ở `nghiem-thu/trinh-khoa-sang-13-12.md`, cập nhật trong đêm. Việc đang HOÃN vẫn hoãn.
 - Đọc datasheet PDF đợt 1 (pauway, voltgent, kaihua; mỗi NCC một PR nháp): `session_011tAj4NPjJpVJu6miEKmSnF` → `pdf-dot-1.md`.
 - Trình cào (vòng link powerpack, chuyển hướng host khác): `session_011tAj4PiZQyWNnUFGwi53m9` → `trinh-cao-vong-link.md`.
-- GIAO SAU, khi #1519 + #1523 + #1524 đã merge (cùng đụng `catalog.js`), một phiên "nợ nhỏ bộ đọc": minPrime IB2400159665; engine_model nhiễm model đầu phát ở 6 tổ máy; longkai "Prime power | KW" của động cơ đọc thành công suất tổ máy (21 số); luật spec-value cho scfm + airflow "cfm" / "m3/h" ở NCC khác; Modbus HGM6110U / 6120U.
+- Nợ nhỏ bộ đọc (7 mục): `session_011tAj4PYFJLvUg6c2jCdLWq` → `no-nho-bo-doc.md`; có PR thì soát.
 - GIAO SAU, khi #1528 + ba việc màn hình đã merge: tab Tổ máy nhớ danh sách đã sắp + debounce ô tìm (43 nghìn dòng).
 
 Chờ Khoa / chờ ngày:
@@ -52,7 +52,7 @@ Chờ Khoa / chờ ngày:
 - Khoa DUYỆT 12/12 ~22:25 ba việc màn hình, làm TRƯỚC việc tách động cơ (23:06 chuyển sang phiên mới `session_011tAj4R5NpfC3Ys1EUyQgjn` → `ba-viec-man-hinh.md`, vì phiên kia chưa nhận tin): (1) chi tiết Tổ máy hiện bảng gốc của máy là tờ riêng (2.485 model); (2) Gợi ý bấm tổ máy tham chiếu mở thẳng chi tiết Tổ máy; (3) "Cấu hình các model" → "Bảng gốc từ website", cuối trang, chỉ superadmin thấy.
 - HOÃN (Khoa 12/12 ~22:25: "đợi cào lại datasheet xong đã"): tự so số Gợi ý dùng ↔ bản chuẩn, lệch thì báo. Nhắc Khoa khi khảo sát PDF + cào lại xong.
 - 22:35: #1521 (khoá tổ máy dấu chấm) MERGED 6db52814, 33.712 model; còn kiểm web sau lượt đăng 48991903266. #1522 soát ĐẠT, CI xanh, MERGED; đã nhắn phiên Keypower làm phần 2. CI nghẽn hàng đợi (khảo sát PDF + nhiều PR).
-- #1523 MERGED (hipower scfm, teksan). #1524 (soát ĐẠT ở 03838a84) đã gộp main, chờ CI rồi merge; xong mở phiên "nợ nhỏ bộ đọc".
+- #1523, #1524 MERGED (cba3c857).
 - #1525 (Gợi ý câu đồng bộ / cấm OEM): CHƯA merge, chờ #1529 (sửa `brandSyncOf`, 4ac4916e) ở `session_011tAj4NNgYRdzw27g9q2XYg` → `sua-brandsyncof.md`; phiên này còn phải thêm luật ghép / tách theo bộ phận (Khoa quyết 22:40) rồi mới soát. Phiên tác giả #1525 đã đóng (bộ nhớ 49 %): merge #1529 xong mở phiên mới gộp main + đo lại.
 - Khoa QUYẾT 12/12 ~22:40: HSMT ghi mỗi bộ phận một dòng: cùng đòi một điều (cùng thương hiệu) thì GHÉP thành một yêu cầu; động cơ và đầu phát đòi khác nhau (vd. động cơ G7, đầu phát G20) thì TÁCH hai yêu cầu. Bổ sung luật 18/11. Đã nhắn `session_011tAj4NNgYRdzw27g9q2XYg`, kiểm cả đường đọc xuất xứ.
 - 22:40: chạy bù thấy #1497 ghi trống chữ yêu cầu dù web có chữ (IB2300279095) + sai tên tệp nguồn; đã nhắn phiên #1497 sửa, phiên chạy bù rà lại dữ liệu.
