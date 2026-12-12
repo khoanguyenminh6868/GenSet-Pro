@@ -5057,7 +5057,8 @@ function cfgCtlMoreHtml(p) {
 // Xuất xứ (Khoa, 2026-10-29): Trung Quốc leaves out engines of foreign makes (Perkins, Cummins, Volvo Penta,
 // Baudouin, Kubota, Yanmar...) and engines whose source gives no make; Khác keeps only foreign makes. The list is web/catalog.js FOREIGN_ENGINE.
 // Tất cả is the default (Khoa, 2026-11-04; was Trung Quốc).
-const CFG_ORIGIN = [["all", "Tất cả"], ["cn", "Trung Quốc"], ["g7", "G7"], ["g20", "G20"], ["other", "Khác"]];
+// G20 bỏ khỏi bộ chọn, "T.Quốc" cho vừa một dòng trên điện thoại (Khoa 13/12/2026); "Tất cả" vẫn theo G20 khi HSMT đòi (config-bot.mjs).
+const CFG_ORIGIN = [["all", "Tất cả"], ["cn", "T.Quốc"], ["g7", "G7"], ["other", "Khác"]];
 const cfgOrigin = {};
 // Yêu cầu khác (Khoa, 2026-11-01): requirements typed here go with Gợi ý and Tìm NCC (configreq / findreq extra) and
 // are checked like the HSMT's own (config-prompt.md, find-prompt.md); the box starts with the last request's text.
