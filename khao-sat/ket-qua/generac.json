@@ -1,0 +1,2975 @@
+{
+ "id": "generac",
+ "at": "2026-12-12T17:59:07.780Z",
+ "sites": [
+  "https://www.generac.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.generac.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 587,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 195,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 22,
+ "pdf": [
+  {
+   "url": "https://www.generac.com/globalassets/residential/resources/cold-weather-prep-guide/campaign_brochure_winterpreparedness.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 9399434
+  },
+  {
+   "url": "https://www.weather.gov/media/publications/assessments/16Northeast_Blizzard.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5158411
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/2026_Hurricane_Checklist.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 33200
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/ev-chargers/manuals/productmanual_ev-charger_40a-plus_2024.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 696165
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/ev-chargers/manuals/productmanual_ev-charger_48a-plus_2024.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 696175
+  },
+  {
+   "url": "https://www.generac.com/globalassets/business/brochure_industrial_pdss_2024_v09_digital.pdf?returnUrl=/home?utm_source=lp&utm_medium=web-ref&utm_campaign=pdp-updates-generac&utm_id=pdp-promo&utm_term=lp-hr-btn",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2737504
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/transfer-switches/automatic-transfer-switches/spec-sheets/rtsn100r3-rtsn200r3-rtsn400r3-auto-transfer-switch-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 385847
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/transfer-switches/automatic-transfer-switches/owners-manual/rtsn100r3-rtsn200r3-rtsn400r3-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2230812
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/transfer-switches/automatic-transfer-switches/warranty/2-year-limited-warranty-stationary-transfer-switch-systems.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 32437
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/owners-manual/gp-series-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 13859655
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/warranty/3-year-warranty-portable-generator.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 699096
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/warranty/3-year-limited-warranty-portable-generators.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 699096
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/energy-solutions/transfer-switches--controllers/industrial-transfer-switches/spec-sheets/tx301-100-400a-series-transfer-switch-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 366297
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/portable-power-solutions/aftermarket--parts/generac-homelink-portable-transfer-switch-upgrade_brochure--compr.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 947593
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/transfer-switches/homelink-manual-transfer-switches/spec-sheets/6852-6853-6854-9854-9855-homelink-transfer-switch-specsheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 509964
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/warranty/7672-gp6500-cosense-portable-generator-warranty.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 46770
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/portable-power-solutions/aftermarket--parts/0198280-a-portable-maint-kits.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 207906
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/portable-power-solutions/aftermarket--parts/0196860-a-portable-power-inlet-boxes.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 422392
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/portable-power-solutions/aftermarket--parts/0196880-a-plugs-and-connectors.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 543123
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/portable-power-solutions/aftermarket--parts/power-cords-spec-sheet_a0000001964.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 469888
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/portable-power-solutions/aftermarket--parts/500514b-pib-flip-lid-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 585601
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/portable-power-solutions/aftermarket--parts/0196870-a-flush-mounting-plate-spec.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 466988
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/portable-power-solutions/aftermarket--parts/0195040-b-gentran-switches-model-6924-6925-6926.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 358807
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/brochure/7153-gp3300i-cosense-portable-generator-brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1762134
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/dealers--installers/generac-installer-programs/solar--battery-installer-support/pwrmicro_specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2144936
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/dealers--installers/generac-installer-programs/solar--battery-installer-support/sellsheet_pwrmicro.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3365495
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/dealers--installers/generac-installer-programs/solar--battery-installer-support/pwrmicro_warranty_a0009298671.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 81333
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generator-transfer-switches/spec-sheets/g0063340-g0063340-single-load-manual-transfer-switch-specsheet.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 944804
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/warranty/2-year-limited-warranty-portable-generator.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 82290
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generator-transfer-switches/owners-manual/g0063340-single-load-manual-transfer-switch-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 3356230
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/warranty/3-year-limited-warranty-commercial-pressure-washer.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 249554
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/transfer-switches/homelink-manual-transfer-switches/owners-manual/homelink-transfer-switch-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2359635
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/transfer-switches/homelink-manual-transfer-switches/warranty/5-year-limited-warranty-homelink-transfer-switches.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 113872
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/transfer-switches/automatic-transfer-switches/spec-sheets/600-800amp-three-phase-auto-transfer-switch-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 914621
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/transfer-switches/automatic-transfer-switches/owners-manual/600-800amp-auto-transfer-switch-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1028674
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/transfer-switches/automatic-transfer-switches/spec-sheets/100-400amp-three-phase-auto-transfer-switch-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 361839
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/transfer-switches/automatic-transfer-switches/owners-manual/rts-automatic-transfer-switch-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1600387
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/warranty/7675-gp8000e-cosense-portable-generator-warranty.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 46770
+  },
+  {
+   "url": "https://www.generac.com/globalassets/business/products/energy-solutions/gie-bess-ratingsguide-2025.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 852210
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/transfer-switches--controllers---industrial/a0002846630.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3238179
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/spec-sheets/7721-gp3600-cosense-49st-portable-generator-spec-sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2277152
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/owners-manual/gp-series-portable-generator-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 15527747
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/products/8944/89440-portable-inverter-spec-sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1751772
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/flyer_portable_iq_batteryconnection_2025_v04_bilingual-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 562187
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/warranty/3-year-limited-warranty-iq-inverters.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 119759
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/owners-manual/89440-8946-portable-inverter-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 24366986
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/spec-sheet/g0066020-onewash-pressure-washer-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 307901
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/owners-manual/g0066021-pressure-washer-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 16777216
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/warranty/2-year-limited-warranty-pressure-washer.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 51590
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/spec-sheets/7722-gp3600-cosense-50st-portable-generator-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2277152
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/transfer-switches--controllers---industrial/a0004097169.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4328513
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/transfer-switches--controllers---industrial/a0004097167.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4332196
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/transfer-switches/automatic-transfer-switches/warranty/5-year-limited-warranty-stationary-transfer-switch-systems.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 164942
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/alabama/athens-utilities-approval-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 99406
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/alaska/matanuska-electric-association-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 321669
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/arizona/arizona-coop-approval-list.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 148576
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/arkansas/aep-approval-letter-.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 138473
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/arkansas/entergy--approval-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 117118
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/arkansas/oklahoma-gas-and-electric.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 300933
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/california/pacificorp-approval-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 119653
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/california/california-pacific-gas-and-electric-company.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 102102
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/colorado/colorado-springs-utility-approval-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 116848
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/florida/clay-electric-coop-letter-of-approval.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 114470
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/florida/florida-duke-energy.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 300972
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/florida/jacksonville-electric-authoriy-jea-approval-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 100447
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/florida/new-smyrna-beach-utilities-letter-of-approval.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 116853
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/florida/ocala-electric-utility-approval-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 123496
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/georgia/georgia-power-approval-letter_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 116549
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/idaho/inland-power-light-letter-of-approval.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 115064
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/illinois/midamerican-energy-approval-letter-for-integrated-meter-socket-ats.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 116554
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/indiana/center-point-energy-approval-letter_03-17-23_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 109469
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/ohio/firstenergy_approvalletter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 111439
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/massachusetts/national-grid-approval-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 100118
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/michigan/cloverland-electric-coop-power-approval-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 100139
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/mississippi/pearl-river-valley-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 173197
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/montana/flathead-electric-cooperative-approval-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 99442
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/nebraska/midamerican-energy-approval-letter-for-integrated-meter-socket-ats.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 116554
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/nebraska/northeast-power-approval-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 100340
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/nebraska/nebraska-omaha-public-power-district.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 134667
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/nebraska/south-central-public-power-district-approval-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 100028
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/new-hampshire/new-hampshire-electric-coop-approval-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 91291
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/texas/el-paso-electric-utility-approval-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 116371
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/new-york/central-hudson-approval-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 110789
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/ohio/firelands-electric-coop-approval-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 116589
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/ohio/ohio-edison-approval-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 116427
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/arkansas/arkansas-oklahoma-gas-and-electric_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 300950
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/oregon/portland-general-electric-pge-approval-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 123253
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/texas/bandera-utility-cooperative-approval-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 114560
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/texas/grayson-collin-electric-coop-approval-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 66344
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/texas/jackson-electric-coop-letter-of-approval.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 132323
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/texas/mid-south-electric-coop-approval-letter_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 20613
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/texas/nueces-electirc-coop-approval-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 89580
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/texas/oncor-approval-letter-for-integrated-meter-socket-ats.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 116567
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/utah/spring-city-utility-letter-of-approval.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 113742
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/green-mountain-power-letter-of-approval-for-integrated-meter-socket-ats.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 114309
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/virginia/rappahannock-electric-coop_letterhead_authorize-solar-approval-letter-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 202929
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/washington/mason-county-pud-district-1-approval.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 105447
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/wisconsin/richland-electric-coop-approval-letter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 148477
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/home-standby-generators/integrated-meter-approvals/we-energies-wisconsin-public-service-approval-letter-wi.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 346627
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/products/8063/gp-series-multi-fuel-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 10259778
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/spec-sheets/7723-iq3500-cosense-portable-generator-spec-sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4646442
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/owners-manual/7723-iq3500-cosense-portable-generator-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 10843988
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/transfer-switches--controllers---industrial/a0002846632.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3459036
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/spec-sheets/8945-47-portable-inverter-spec-sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1737665
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generator-transfer-switches/spec-sheets/g0063770-30amp-1-2-circuit-manual-transfer-switch-specsheet.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1010023
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generator-transfer-switches/owners-manual/g0063750-g0063770-30amp-1-2-circuit-manual-transfer-switch-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 398423
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/mobile-power--light-solutions/pumps/2in-semi-trash-pump-spec-sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 623772
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/spec-sheet/g0088700-g0088710-g0088701-g0088711-commercial-pressure-washer-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 8388608
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/owners-manual/8011-gp5700e-dual-fuel-portable-generator-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 13408977
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/transfer-switches--controllers---industrial/a00021558962.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2756963
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/mobile-power--light-solutions/mobile-generators/gie-marketing-mobile-linecard-1025_stationarygens_digital.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 694950
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/owners-manual/8250-gp2500i-portable-generator-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 9667002
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/spec-sheets/gb1000-gb2000-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1372634
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/spec-sheets/a0003302876---200w-charge-enhancer-spec-sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2091474
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/spec-sheets/a0003302838---450w-charge-enhancer-spec-sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2075099
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/spec-sheets/solar-panel-spec-sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1593051
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/owners-manual/gb1000-gb2000-owners-manual_compressed.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2529140
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/warranty/portable-power-station-warranty.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 676388
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/transfer-switches--controllers---industrial/a0002846631.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3459363
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generator-transfer-switches/whole-house-transfer-switches/spec-sheets/whole-panel-200a-utility---30a-generator-manual-transfer-switch-model-6382_ss.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 1030270
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generator-transfer-switches/whole-house-transfer-switches/owners-manual/g0063350-g0063830-manual-transfer-switch-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 3281343
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/water--trash-pumps/spec-sheets/g0069170-water-pump-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 524288
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/water--trash-pumps/warranty/1-year-limited-warranty-water-pumps.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 131072
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/water--trash-pumps/owners-manual/1-1.5in-water-pump-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 8388608
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/spec-sheet/g0088720-g0088721-commercial-pressure-washer-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1048576
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/transfer-switches/automatic-transfer-switches/spec-sheets/100-200amp-three-phase-transfer-switch-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 126818
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/transfer-switches/automatic-transfer-switches/owners-manual/100-200amp-auto-three-phase-transfer-switch-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1519078
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/owners-manual/6864-xd5000e-portable-generator-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 10447624
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/transfer-switches--controllers---industrial/a0002155899.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1199328
+  },
+  {
+   "url": "https://www.generac.com/globalassets/business/products/products/mobile-power--light-solutions/light-towers/gip-marketing-mobile-lighttower-cube-sellsheet_2023.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1137240
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/water--trash-pumps/spec-sheets/g0068210-water-pump-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 879062
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/spec-sheet/g0088730-g0088731-commercial-pressure-washer-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2097152
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/brochure/7713-gp6500e-portable-generator-brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1329083
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/transfer-switches--controllers---industrial/a0002155902.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1199066
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/transfer-switches/automatic-transfer-switches/owners-manual/rtsw300a3-rtsc400a3-rtsw400a3-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 937652
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/mobile-power--light-solutions/heaters/sellsheet_mobile_mih1m-heater_2026_digital.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 547470
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/transfer-switches/automatic-transfer-switches/spec-sheets/rbu150a3-rbu200a3-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 936208
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/transfer-switches/automatic-transfer-switches/owners-manual/rxuw150a3-200a3_rbu150a3-200a3_ownersmanual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 4059562
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/brochure/7715-gp8000e-cosense-portable-generator-brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1329083
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/transfer-switches--controllers---industrial/a0002155900.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1198674
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/transfer-switches--controllers---industrial/a0002155903.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1198227
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/energy-solutions/transfer-switches--controllers/industrial-transfer-switches/spec-sheets/psts-100-1200a-industrial-transfer-switch-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 766202
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/energy-solutions/transfer-switches--controllers/industrial-transfer-switches/spec-sheets/psts-100-1600a-open-delayed-transition-industrial-transfer-switch-spe.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 712654
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/energy-solutions/transfer-switches--controllers/industrial-transfer-switches/spec-sheets/psts-2000-5000a-open-delayed-transition-industrial-transfer-switch-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 877416
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/water--trash-pumps/spec-sheets/cw20-cw20k-water-pump-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 879062
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/water--trash-pumps/owners-manual/1.5-2in-water-pump-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 8388608
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/spec-sheet/g0088740-residential-pressure-washer-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1048576
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/owners-manual/g0088740-pressure-washer-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 8388608
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/transfer-switches/automatic-transfer-switches/spec-sheets/rxguw200a3_specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 266394
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/transfer-switches/automatic-transfer-switches/owners-manual/rxguw200a3_ownersmanual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 3387747
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/energy-solutions/transfer-switches--controllers/industrial-transfer-switches/spec-sheets/psts-1200-5000a-open-delayed-transition-transfer-switch-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 890718
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/energy-solutions/transfer-switches--controllers/industrial-transfer-switches/spec-sheets/psts-1000-5000a-closed-transition-industrial-transfer-switch-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 897332
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/energy-solutions/transfer-switches--controllers/industrial-transfer-switches/spec-sheets/psts-200-5000a-bypass-open-delayed-transfer-switch-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 788998
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/energy-solutions/transfer-switches--controllers/industrial-transfer-switches/spec-sheets/psts-1000-5000a-bypass-closed-transition-transfer-switch-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 798179
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/energy-solutions/transfer-switches--controllers/industrial-transfer-switches/spec-sheets/psts-100-1200a-bypass-open-delayed-transfer-switch-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1352684
+  },
+  {
+   "url": "https://www.generac.com/globalassets/business/products/products/mobile-power--light-solutions/light-towers/sellsheet_mobile_mltwidebody4080kvlighttower_2024_v01.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 823183
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/energy-solutions/transfer-switches--controllers/industrial-transfer-switches/spec-sheets/psts-1600-5000a-closed-transition-industrial-transfer-switch-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 879579
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/mobile-power--light-solutions/pumps/spec-sheets/magnum-diaphragm-ss-web.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 956589
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/spec-sheets/7705-gp15500efi-portable-generator-spec-sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3133853
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/owners-manual/gp15500efi-gp18000efi-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 12887195
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/energy-solutions/transfer-switches--controllers/industrial-transfer-switches/spec-sheets/psts-100-1200a-bypass-closed-transfer-switch-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1478602
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/energy-solutions/transfer-switches--controllers/industrial-transfer-switches/spec-sheets/psts-2000-5000a-bypass-closed-transition-transfer-switch-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 767749
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/energy-solutions/transfer-switches--controllers/industrial-transfer-switches/spec-sheets/psts-100-1200a-double-throw-manual-transfer-switch-specsheet.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 824337
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/spec-sheet/g007899-g007900-speedwash-pressure-washer-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1465690
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/owners-manual/g0079000-speedwash-pressure-washer-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 8388608
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/warranty/3-year-limited-warranty-pressure-washer.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 258347
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/products/8929/8929-gp8000e-spec-sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2203873
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/products/8929/gp-series-portable-generator-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 12934715
+  },
+  {
+   "url": "https://www.generac.com/globalassets/business/products/products/mobile-power--light-solutions/light-towers/a0001293340-rev-c.pdf?d=8b00d8c9-12e5-4228-a821-72651a974264",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1289383
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/energy-solutions/transfer-switches--controllers/industrial-transfer-switches/spec-sheets/psts-100-1000a-open-delayed-transition-transfer-switch-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 949829
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/transfer-switches/automatic-transfer-switches/spec-sheets/rtsi100m3-rtsi200m3-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 385092
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/transfer-switches/automatic-transfer-switches/owners-manual/rtsi100m3-rtsi200m3-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2230812
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/spec-sheets/8917-gp18000efi-50st-portable-generator-spec-sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2884494
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/owners-manual/8917-gp18000efi-50st-portable-generator-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 12887195
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/water--trash-pumps/spec-sheets/g0068220-st20k-water-pump-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 947511
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/spec-sheet/g0079540-residential-pressure-washer-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1048576
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/owners-manual/g0079540-onewash-pressure-washer-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 8388608
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/portable-generators/products/8063/8063-portable-spec-sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2052995
+  },
+  {
+   "url": "https://www.generac.com/globalassets/business/products/products/generators/gie-4.5l-gasgen-sellsheet-industrial-2026-digital.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 157437
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/mobile-power--light-solutions/pumps/generac-water-pumps-t20-s_spec-sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1114591
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/spec-sheet/g0088940-g0088941-electric-pressure-washer-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1048576
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/owners-manual/g0088940-pressure-washer-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 16777216
+  },
+  {
+   "url": "https://www.generac.com/globalassets/business/products/products/mobile-power--light-solutions/light-towers/gip-marketing-mobile-lighttowers-mlt6series-flyer_202405.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1054186
+  },
+  {
+   "url": "https://www.generac.com/globalassets/business/products/business-product-images/mobile-power-light-images/mobile-generators/gie-marketing-mobilebigpowergens-brochure-0526_digital.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 2253296
+  },
+  {
+   "url": "https://www.generac.com/globalassets/business/products/products/mobile-power--light-solutions/light-towers/gie-marketing-mobile-vt-solar-sellsheet-102025.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 3291560
+  },
+  {
+   "url": "https://www.generac.com/globalassets/business/products/business-product-images/mobile-power-light-images/mobile-generators/gie-marketing-mobile-mde1450-sellsheet-0425.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 515404
+  },
+  {
+   "url": "https://www.generac.com/globalassets/business/products/business-product-images/mobile-power-light-images/mobile-generators/gie-marketing-mobile-mde2900-sell-sheet-digital-0426.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 190408
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/water--trash-pumps/spec-sheets/g0071260-c20-water-pump-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1175475
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/water--trash-pumps/owners-manual/2in-chemical-water-pump-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 8388608
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/spec-sheet/g0067120-g0067121-belt-drive-pressure-washer-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2097152
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/owners-manual/g0067120-belt-drive-pressure-washer-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 8388608
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/spec-sheet/g0088950-g0088951-electric-pressure-washer-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2097152
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/owners-manual/g0088950-3100psi-pressure-washer-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 16777216
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/owners-manual/g0065650-4100psi-pressure-washer-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 16777216
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/spec-sheet/g0069240-g0069241-professional-pressure-washer-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1048576
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/owners-manual/g0069240-3200-3600psi-pressure-washer-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 8388608
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/business/mobile-power--light-solutions/pumps/proxc3000p-trash-pump.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1006069
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/water--trash-pumps/owners-manual/g0077250-pro-trash-water-pump-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 8388608
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/water--trash-pumps/warranty/3-year-limited-warranty-water-pump.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 131072
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/transfer-switches/automatic-transfer-switches/spec-sheets/rxuw150a3-200a3_specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 320322
+  },
+  {
+   "url": "https://www.generac.com/globalassets/business/products/products/mobile-power--light-solutions/light-towers/gip-marketing-mobile-lighttowers-mltbsellsheet-20240920.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 9430831
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/business/generator-specifying-sizing-and-comparison-tools/power-design-pro/gip-marketing-engineering-awareness-pdp-campaign-brochure-final.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 3996795
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/business/generator-specifying-sizing-and-comparison-tools/power-design-pro/gip-marketing-engineering-awareness-pdp-campaign--e-book-the-essential-how-to-guide-to-power-system-sizing-finalcompr.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1989835
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/business/generator-specifying-sizing-and-comparison-tools/power-design-pro/gip-marketing-engineering-awareness---pdp-campaign_infographic_final.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1808300
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/spec-sheet/g0088870-pressure-washer-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1048576
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/owners-manual/g0088870-electric-pressure-washer-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 16777216
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/warranty/2-year-limited-warranty-electric-pressure-washer.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 262144
+  },
+  {
+   "url": "https://www.generac.com/globalassets/business/products/products/generators/gie-sellsheet-industrial-g8.8l-2026_digital.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 464172
+  },
+  {
+   "url": "https://www.generac.com/globalassets/business/products/products/generators/gie-sellsheet-d6.7l-t4f_dieselgen_2026_digital.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1875979
+  },
+  {
+   "url": "https://www.generac.com/globalassets/business/products/products/generators/d6.7/gie-sellsheet-d6.7l-t4f_dieselgen_2026_digital.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1875979
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/spec-sheets/10-18kw-guardian-standby-generator-specsheet-en.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1048576
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/owners-manual/g-10-26kw-60hz-standby-generator-owners-manual-en.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 8388608
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/warranty/5-year-limited-warranty-residential-commercial-standby-generators.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 65536
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/spec-sheets/g0070770-20kw-2022-spec-sheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1048576
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/owners-manual/g-20kw-60hz-standby-generator-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 4194304
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/brochure/32-40kw-protector-standby-generator-brochure.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 2416505
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/spec-sheets/20kw-22kw-24kw_guardian-series_aircooled-gasengine_specsheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1005675
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/brochure/10-26kw_hsb_brochure.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 674132
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/spec-sheets/100kw-protector-standby-generator-specsheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 5031225
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/brochure/100kw-protector-standby-generator-brochure.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 222897
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/brochure/130-150kw_protector-standby-generator-brochure.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1837417
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/spec-sheets/g-8-13kva-50hz-ce-standby-generator-specsheet-en.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 2097152
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/owners-manual/g-8-13kva-50hz-ce-standby-generator-owners-manual.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 8388608
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/spec-sheets/16-22kw-guardian-standby-generator-specsheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1048576
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/owners-manual/g-9-22kw-60hz-standby-generator-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 8388608
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/warranty/5-year-limited-warranty-air-cooled-standby-generator-warranty.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 262144
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/spec-sheets/10kw-13kw-16kw_guardianseries_residentialstandby_aircooled-gasengine_specsheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1055296
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/owners-manual/g-10-22kw-60hz-standby-generator-owners-manual-en.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 8388608
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/spec-sheets/20-24kw-guardian-standby-generator-specsheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1048576
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/warranty/5-year-limited-warranty-standby-generators.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 112565
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/spec-sheets/10kw-14kw-18kw_guardian-series_aircooled-gasengine_specsheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1054845
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/owners-manual/10kw-24kw_60-hz-aircooled-generators_owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 5863799
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/spec-sheets/g007290-g007291-26kw-guardian-res-standby-generator-specsheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1048576
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/spec-sheets/ecogen-15kw-spec-sh-rev-e-10000032973.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 754537
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/owners-manual/g0071630-15kw-60hz-ecogen-standby-generator-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 8388608
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/spec-sheet/g0088880-electric-pressure-washer-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 652607
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/owners-manual/g0088880-electric-pressure-washer-owners-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 12821403
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/spec-sheets/30kw-residentialstandbygenerator-a0001780251-spec-sheet_-dw-fuel-tanks-_-required-for-us--canada.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2321066
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/spec-sheets/30kw-residentialstandbygenerator-a0003726482-spec-sheet_-sw-fuel-tanks-_-other-export-markets.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2008077
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/brochure/15-50kw-protector-standby-generator-brochure.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 3191166
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/standby-generators/spec-sheets/15kw-protector-standby-generator-specsheet-domestic.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 7308697
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/spec-sheet/g0078990-7900-electric-pressure-washer-specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1465690
+  },
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/home-maintenance/pressure-washers/brochure/g0078990-pressure-washer-brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 3487176
+  },
+  {
+   "url": "https://www.generac.com/globalassets/business/products/products/generators/gie-d8-7l-sellsheet_digital.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 222144
+  },
+  {
+   "url": "https://www.generac.com/globalassets/business/products/products/generators/gie-d10-3l-sellsheet_digital.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 352829
+  },
+  {
+   "url": "https://www.generac.com/globalassets/business/products/products/generators/gie-marketing-d46l-sellsheet-1125_digital.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 608645
+  },
+  {
+   "url": "https://www.generac.com/globalassets/business/products/products/generators/gie-sellsheet-ndustrial-missioncritical-2025-digital.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1742121
+  },
+  {
+   "url": "https://www.generac.com/globalassets/business/products/products/generators/gie-brochure-industrial-missioncritical-2025-digital.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 6083683
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=ccdd9eb4-37f4-4f99-b876-280e608c0a78",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1116139
+  },
+  {
+   "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0073230/A0005151081/0",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1205983
+  },
+  {
+   "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0076802/10000038347/0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 2315415
+  },
+  {
+   "url": "https://productmanuals.generac.com/api/manualfiles/G0076722/10000032664/0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 3180060
+  },
+  {
+   "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0071531/A0001004680/0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1705626
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=76b0492e-b958-4e01-bc53-0f50738dd28a",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 5791281
+  },
+  {
+   "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0076754/A0001025753/0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 3164275
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=c04a51d1-f807-471b-ab87-789ee85f1533",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 719947
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=a6c8f73c-c09e-4440-b8ff-9629ab514844",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1033419
+  },
+  {
+   "url": "https://productmanuals.generac.com/api/manualfiles/G0099490/A0010611336/0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 599800
+  },
+  {
+   "url": "https://productmanuals.generac.com/api/manualfiles/G0099410/A0010611352/0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 611422
+  },
+  {
+   "url": "https://productmanuals.generac.com/api/manualfiles/G0099470/A0010611346/0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 955741
+  },
+  {
+   "url": "https://productmanuals.generac.com/api/manualfiles/G0080630/A0006826678/0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 988209
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=c186118d-00d7-45b3-a1a8-25f7389594db",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 816614
+  },
+  {
+   "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0080112/A0001920610/0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 2287008
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=88759745-72f6-4a4f-a34b-563786c143dc",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 817120
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=0dee3b7b-c232-478c-9500-362f51f2407c",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1991525
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=0e48adee-98e3-4831-9df3-b0c17acbe50e",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 882837
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=0e575cbc-9868-455c-8904-2503da28afab",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2496581
+  },
+  {
+   "url": "https://productmanuals.generac.com/api/manualfiles/G0099340/A0006813756/0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 6727747
+  },
+  {
+   "url": "https://productmanuals.generac.com/api/manualfiles/G0099670/A0010611344/0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 281372
+  },
+  {
+   "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0082511/A0000702338/0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 2794030
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=c08d956a-c72c-4dac-bfa2-3e62d4510c18",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 343551
+  },
+  {
+   "url": "https://productmanuals.generac.com/api/manualfiles/G0068640/0L3627/0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 2002931
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwdoc.axd?d=5c9c6a8d-1378-4126-b862-031eda5e5988",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1816312
+  },
+  {
+   "url": "https://productmanuals.generac.com/api/manualfiles/G0099780/A0010611345/0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 537682
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=695c1aac-b275-4161-bdc1-6e0cdff3508c",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 511336
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=2909b6d4-e60b-4c73-92b4-d45203849df6",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 817079
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=65bede0b-c1e0-429b-bc3d-564648a01ad0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 573214
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=8b00d8c9-12e5-4228-a821-72651a974264",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 4760986
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=d91e99d6-5217-4bd8-afb4-7149ea6d36a2",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1033354
+  },
+  {
+   "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0073240/A0005151081/0",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1205983
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=4df2d1bd-5410-4b97-a3f7-76c0e9276d1f",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 481938
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=17fde7d0-6e54-47c9-8a23-96d0eb49fb10",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 324783
+  },
+  {
+   "url": "https://productmanuals.generac.com/api/manualfiles/G0077130/10000041060/0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1595230
+  },
+  {
+   "url": "https://productmanuals.generac.com/api/manualfiles/G0099390/A0010611340/0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 633633
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=ed2c5312-d64e-4da0-950a-62685a3f0e02",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1120937
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=0eba0cd7-5054-4db5-8c8d-a99c189050de",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 864483
+  },
+  {
+   "url": "https://productmanuals.generac.com/api/manualfiles/G0077150/A0001025747/0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 13186601
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=bf853485-0e26-4025-a271-c013887935ac",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 674104
+  },
+  {
+   "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0081500/A0008368195/0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 22514975
+  },
+  {
+   "url": "https://productmanuals.generac.com/api/manualfiles/G0099480/A0010611342/0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 95217
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=ed7ebbca-6a9e-4db3-b999-1eb0deab4673",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2693194
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=3a6f971a-b906-449a-b3e7-21dafdfb23e1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 15800439
+  },
+  {
+   "url": "https://productmanuals.generac.com/api/manualfiles/G0072710/A0005171494/0",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 13655030
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=5e7367bf-a4b2-4b86-9fe6-fc62b8ab50da",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1467841
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=9df2a595-28af-4cfe-ae72-f2ad1a684ef4",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 742800
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=552ca62d-9f9f-4364-b556-4a5d787b1eaf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 518974
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=aeefefb8-5128-4798-959c-a209180d25e9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1217276
+  },
+  {
+   "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0072600/A0005151077/0",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1269129
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=234fd494-46b0-4fba-aebe-cb4d2ae7c618",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1901982
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=570b7bc8-9f4f-4cb8-92d6-7d33cba7a858",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 5030085
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=60b3ffdc-b7b5-44b8-a440-9c288ed7cb91",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1486459
+  },
+  {
+   "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0073250/A0005151077/0",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1269129
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=644fe302-62d2-4f02-9b20-8759bb9a8c73",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1863651
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=0b11d84a-b2c7-4c91-b36d-bbaa12b6e5db",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 775734
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=17953904-ae57-4cd0-87d5-77dfb8717628",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1446836
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=61006763-d02a-43aa-a3ed-51ff7a90bf06",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1054783
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=a72bcebe-5732-4619-bd5e-435c35754d17",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2199089
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=b1143530-0b2c-46c5-94e8-bba52e9c10d1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 10428164
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=945a5bed-7c26-4633-922c-91487de50578",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 14469685
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=b86b4046-81dd-479a-8155-e936ad422122",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1013222
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=21a2835a-3e22-4d49-8abf-da8a480ffc3e",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1054531
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=8b7e2ec3-3b39-4edd-b610-7697a8513aa3",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 4962061
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=39eb05ef-173e-4689-8d3a-3c2e9cff8d01",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 896600
+  },
+  {
+   "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0073270/A0005151077/0",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1269129
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=505d962c-baa0-44f1-a66d-f7fa98877b4a",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 798644
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=f70d8fb9-1318-4280-9a0c-52c75844b0c9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2072882
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=65e29cd3-e2d3-4711-bd15-25dbf7479bb7",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2070123
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=c323aff4-7793-443f-b05e-31420b7e8bf7",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2802226
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=f8665089-0d89-48fc-9cd8-acd438be7d4d",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 416747
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=53a228d2-5d0c-4621-8b47-ad8700d6b76f",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 970167
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=4a6586f2-a542-4148-936a-1a91bf1f74d1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1722679
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=6817cbc7-504e-4610-9902-3db9bf74ebf2",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1062574
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=b13a0803-579f-4f27-9b65-05af87620864",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2074611
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=66d14d4d-852f-4f21-95a6-90f9f3240a09",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1361647
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=3094db93-f76d-4155-b94b-d8cb8cee5624",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1281717
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=dca4a355-a989-4b4d-b119-3a485c60545c",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1401712
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=1fe1cea0-e4b9-43c7-89a8-4a7b2acac4d5",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1363456
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=15606d30-697f-4eed-8753-744e15806f19",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2317573
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=016500ca-9cac-4e1b-97b9-a592ee614568",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1752001
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=1e3b9364-d328-477e-94f2-1e0752af51ef",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 9758276
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=66bb9565-0fb8-47fa-ba5e-0e46574615f8",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2338764
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=3217f6a8-e981-4d33-a9c3-eeb31de94f77",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1790608
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=f1564259-17b3-4c1a-bb9a-1815ce425743",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2360590
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=38b0507a-f1d1-4e2b-b018-f4154cb756e3",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 5667845
+  },
+  {
+   "url": "https://productmanuals.generac.com/api/manualfiles/XG03025CNAX/A0010408477/0",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 10387438
+  },
+  {
+   "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/XG03245CNAX/A0005286945/0",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2228257
+  },
+  {
+   "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/RG15090ANAC/A0002505135/0",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 3411172
+  },
+  {
+   "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/RG02515ANAX/0L0037SBY/0",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 7466180
+  },
+  {
+   "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/XG04845ANAX/A0008700859/0",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 19914734
+  },
+  {
+   "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/XG04845ANAC/A0008700859/0",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 19914734
+  },
+  {
+   "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/rg03015anax/0L0037SBY/0",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 7466180
+  },
+  {
+   "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/XG04845CNAC/A0005286945/0",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2228257
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=5902b4db-1e76-4463-91b5-5577d985309f",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2360463
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=cc3dfc16-1450-4db0-ae4e-d77351d3c3e8",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1790771
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=a4b37b84-93cc-44d7-a710-bc796022b82f",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 5667686
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=360d71ae-c585-4dfe-9d30-41d61414db4a",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1790327
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=fc878cd8-032b-4024-bbae-db10602faed1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2463410
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=5ee039bd-baf5-4e7a-a5d6-97c4373b6e20",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2463297
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=038406f7-2b78-4351-8bca-daac0a1934a1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 846557
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=dc37a7ff-aa7f-439a-ade3-200b82829edf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 5667739
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=bb3bd42e-f9e4-4084-abee-3b709be52367",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2455972
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=947fdd7a-1346-4427-b0c4-b9ad0c0a1f76",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1895824
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=37ba24e8-dac2-4d4e-8e23-51092565a217",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 5667647
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=633f5365-f837-487f-802e-6ab8f0062c85",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1642488
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=6780da3b-9cbf-46eb-9f02-6e781fa71382",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2655010
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=8b692144-847e-4405-9c68-6d0dc806d4c6",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1097748
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=d915cf27-e062-4bde-980d-b0228d9f8b06",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2617985
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=690f1f15-ce7d-4820-8922-0eaf9a2ffae0",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 3336485
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=dbf93132-078a-409c-8129-5adcc1a713fc",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2950834
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=f00c03d7-74f3-4a42-a05f-721cac8cd5a8",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2617925
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=5990da61-f56e-46c4-a6f4-2a0f1af9ca0a",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1083898
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=794494cd-5b83-44b2-a3c3-9da48f27e66a",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1695570
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=4f7a5569-5586-443e-92e2-d4596e680dc8",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 3336299
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=93fef8b8-e062-4d9e-9bff-b522ee76c200",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1105554
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=e644b3bf-2436-4826-a311-28a9b3415c5f",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 3684236
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=419cb9b5-2883-4905-b20f-60c5c48add42",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 12464079
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=bb284edc-3b12-494f-b3b0-54dc2c49dc42",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 12464483
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=c649cbf9-1f0c-4e91-bf96-7133922984bd",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 12464145
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=d14f5755-15b9-407a-997d-660a3f29c484",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1123755
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=e7ab7ed9-48fa-49b5-ad46-e8b898645d71",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2684323
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=1dcf64ba-9607-49ef-b564-41ecc1d50287",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 12463890
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=65055033-0c74-42b6-8c07-1c4f8dff7674",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 10234092
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=b59ddd5e-b956-44fd-9919-d7a81127606e",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1279328
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=8d81516b-83af-41ed-89d8-f3374c7f143c",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 4919744
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=50061994-dd01-41fc-8bae-be3a10f75a71",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 37691771
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=eed0b625-7b22-4742-badd-7b6d833a745e",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 3003319
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=a5578b3c-1efa-4b1d-bd3e-7340b1b97210",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1834575
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=07122222-5451-44d7-b36b-d3412b3fdd48",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2640234
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=ddbb06c4-c9ec-4cbb-9ae9-b3d03aebf1af",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 5394927
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=83917ae5-28d0-4d60-9ead-65ea750c022f",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 4749527
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=b5a4d302-236a-4d14-8c7c-7727cb417673",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 5788513
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=7dd51c6e-b169-4841-b8d2-b6d33573aba7",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 5789252
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=4932e773-7e42-4d09-85be-d64753378326",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 567809
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=f7c809c6-8360-4311-9f7f-3c9c51966284",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 3503047
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=849e05d9-fc00-488b-a510-96c8ef1f3adb",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1863372
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=29eb8834-166f-4228-8059-d90dc01390b0",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 4326702
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=3ed0bdd8-7b2b-4ef7-b1ca-15e41e0816d1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 3524956
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=5be39f50-7e9c-450f-b494-491c6ceb5c53",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 3576550
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=54786e7e-3da6-4d06-b5f6-a401eb37b3e9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1175392
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=59755abd-f5b1-4919-81b0-87b5cb9cac62",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1668588
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=5f359b7f-931a-404c-899c-6b6bdb1bff98",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1186919
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=01615783-93a2-4399-8fa1-ff4b266dc494",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1186950
+  },
+  {
+   "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=39cf4f2e-af84-419c-88e0-805c17323baa",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1191043
+  }
+ ],
+ "probes": 148,
+ "samples": [
+  {
+   "url": "https://www.generac.com/globalassets/products/residential/transfer-switches/homelink-manual-transfer-switches/spec-sheets/6852-6853-6854-9854-9855-homelink-transfer-switch-specsheet.pdf",
+   "kind": "to-may",
+   "from": "https://www.generac.com/portable-power-solutions/homelink/",
+   "size": 509964,
+   "pages": 2,
+   "producer": "Acrobat Distiller 19.0 (Windows)",
+   "creator": "FrameMaker 2019.0.3",
+   "fonts": 5,
+   "chars": 4082,
+   "perPage": 2041,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "phases",
+    "power",
+    "breaker",
+    "dimensions",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "phase",
+     "poles",
+     "dims",
+     "weight"
+    ],
+    "producer": "Acrobat Distiller  (Windows)",
+    "sig": "88f029bc"
+   }
+  },
+  {
+   "url": "https://www.generac.com/globalassets/business/products/products/mobile-power--light-solutions/light-towers/a0001293340-rev-c.pdf?d=8b00d8c9-12e5-4228-a821-72651a974264",
+   "kind": "to-may",
+   "from": "https://www.generac.com/industrial-products/mobile-power-light-solutions/light-towers/light-tower-mlt4150mv/",
+   "size": 1289383,
+   "pages": 6,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "FrameMaker 17",
+   "fonts": 17,
+   "chars": 11166,
+   "perPage": 1861,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "frequency",
+    "genset_type",
+    "voltage",
+    "ambient",
+    "tank",
+    "battery",
+    "breaker",
+    "overload",
+    "noise",
+    "fuel_100",
+    "weight",
+    "fuel",
+    "power",
+    "dimensions"
+   ],
+   "layout": {
+    "keys": [
+     "tank",
+     "vreg",
+     "elecv",
+     "start",
+     "noise",
+     "fuel",
+     "weight",
+     "insul",
+     "excit",
+     "cyl",
+     "disp",
+     "compr"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "7ef86bfa"
+   }
+  },
+  {
+   "url": "https://www.generac.com/globalassets/residential/resources/cold-weather-prep-guide/campaign_brochure_winterpreparedness.pdf",
+   "kind": "catalogue",
+   "from": "https://www.generac.com/resources/emergency-preparedness/winter-energy-preparedness-tips/",
+   "size": 9399434,
+   "pages": 24,
+   "producer": "Adobe PDF Library 18.0",
+   "creator": "Adobe InDesign 21.6 (Macintosh)",
+   "fonts": 10,
+   "chars": 23976,
+   "perPage": 999,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power",
+    "phases",
+    "battery",
+    "genset_type",
+    "overload",
+    "brand"
+   ],
+   "layout": {
+    "keys": [
+     "phase",
+     "start",
+     "insul",
+     "gov"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "7511c597"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.generac.com/residential-products/standby-generators/gaseous/?page=3",
+   "name": "Gaseous Generators",
+   "rows": 24,
+   "matched": false,
+   "fields": [
+    "power",
+    "battery",
+    "fuel",
+    "phases",
+    "voltage"
+   ]
+  },
+  {
+   "url": "https://www.generac.com/residential-products/standby-generators/gaseous/?page=4",
+   "name": "Gaseous Generators",
+   "rows": 24,
+   "matched": false,
+   "fields": [
+    "power",
+    "battery",
+    "fuel",
+    "phases",
+    "voltage"
+   ]
+  },
+  {
+   "url": "https://www.generac.com/residential-products/standby-generators/?page=3",
+   "name": "Standby Generators",
+   "rows": 24,
+   "matched": false,
+   "fields": [
+    "power",
+    "battery",
+    "fuel",
+    "phases",
+    "voltage"
+   ]
+  }
+ ],
+ "status": {
+  "200": 588,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 148,
+ "productFieldPages": {
+  "power": 177,
+  "battery": 195,
+  "fuel": 172,
+  "phases": 52,
+  "voltage": 47,
+  "frequency": 37,
+  "dimensions": 170,
+  "load_step": 16,
+  "noise": 99,
+  "ambient": 73,
+  "standards": 75,
+  "weight": 153,
+  "breaker": 61,
+  "fuel_100": 45,
+  "fuel_50": 37,
+  "made_in": 1,
+  "tank": 24,
+  "genset_type": 24,
+  "fuel_75": 12,
+  "freq_regulation": 7,
+  "overload": 1
+ },
+ "stopped": false,
+ "minutes": 24,
+ "done": true
+}

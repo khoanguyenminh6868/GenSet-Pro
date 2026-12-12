@@ -1,0 +1,3519 @@
+{
+ "id": "atlas-copco-power",
+ "at": "2026-12-12T16:09:59.916Z",
+ "sites": [
+  "https://www.atlascopco.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.atlascopco.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 1,
+   "sitemapsInRobots": 2,
+   "fetched": 1979,
+   "left": 1062,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 155,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 70,
+ "pdf": [
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/local-countries/belgium/documents/Chemwatch%20Guidelines_How%20to%20find%20SDS.PDF",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/local-countries/belgium/documents/9845016500-01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/local-countries/belgium/documents/shelf-life-desiccant-atlas-copco.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/local-countries/united-kingdom/documents/2025%20Modern%20Slavery%20Statement.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/air-dryers/compressed-air-filters/filters-2021/Filters_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/air-dryers/compressed-air-filters/filters-2021/Filters__FR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/Atlas%20Copco%20GAP%20Driving%20Centrifugal%20Compressor%20Technology.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/Atlas%20Copco%20GAP%208%20Stage%20200%20bar%20CO2%20compressor.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/Atlas%20Copco%20GAP%20Aftermarket%20Services.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/2937016013%20whitepaper%20EN%20LR.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/low_pressure_air_drying_whitepaper_LR_ineko.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/brochures/LFx_antwerp_leaflet_EN_2935084242.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/compressors/automan/automan-range-update-2021/Automan_range_leaflet.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/compressors/automan/automan-range-update-2021/AutomanRange_EN.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/brochures/CondensateManangement_antwerp_leaflet_EN_2935083846.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/Energy%20recovery%20brochure_A4_LargeBox_150ppi_SCREEN.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/CO2%20booster%20Leaflet%20EN%20.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/brochures/air-treatment/dryers/F_dryers_leaflet_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/hx_hn_compressors_brochure_2015_0318_lr.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/aga/ohp/documents/LT-LF-LTB_Robassomero_leaflet_EN_2935084642.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/Cooling%20ancillaries.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/brochures/air-treatment/air-receivers/Starting_and_working_air_receivers_datasheet_EN.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/compressors/automan/ac,-ab,-petrol---diesel-series/update-2024-ac-ab-petrol-diesel/Automan%20Range_brochure%20update%202024.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/Atlas%20Copco%20GAP%20Driving%20Expander%20Technology.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/HX_HN_series_leaflet_EN_Antwerp_2935052813.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/DX_DN%20_leaflet_EN_Antwerp_2935056611.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/oxygen-generators/ogp-3-30/210365_AC_GP+%20datasheet_LR6.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/aga/ohp/documents/LFB%2040%20Sales%20Leaflet%20EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/BAP12_142plus_Breathing_Air_Purifiers_ISO_Sales_Leaflet_EN_2212021836.03.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2458408
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/TCX%20Pdf%20Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/OGV+%20VPSA%20Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/gas-generators/oxygen-filters/Oxygen_Filters_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/aga/olp/olpdocuments/AtlasCopco_ZB%205_6_7%20VSD+_Sales_Leaflet_ENG_0012020004_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/air-and-gas-treatment/condensate-management/Condensate_%20management_brochure_EN.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/air-and-gas-treatment/condensate-management/OSC-Datasheet-2026-EN.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/brochures/air-compressors/railway-compressors/oil-free-scroll/2009-Oil-free-Scroll%20SFR%202-12%20Brochure_LR.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/brochures/air-compressors/railway-compressors/general-mobility/2128_Mobility%20General%20Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/aga/olp/olpdocuments/AtlasCopco_ZS4_VSD+_37-90_Sales_Leaflet_ENG_0012%200200%2003_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/aga/olp/olpdocuments/zs%20l%20vsd%20plus%20digital%20brochure%20leaflet.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/medical-gas-solutions/documents/brochures/process-filtration/Process_Filtration_Sales_Leaflet_EN_.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/BWF-and-BSF-felt-filter-bag-technical-datasheet-EN_MET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1658411
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/BMN-Filter-Bags-Leaflet-EN_MET.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1688630
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/brochures/air-compressors/railway-compressors/oil-injected-screw/2010-%20Oil%20injected%20Screw%20GAR%205-37%20Brochure_LR.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/medical-gas-solutions/documents/brochures/process-filtration/Filtration%20systems%20and%20skids.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/Whitepaper%20The%20future%20of%20electronics.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/brochures/Railway_leaflet.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/5567-IG-Turbocompressors-LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/compressor-technique-service/documents/22_0931_Heat%20Pump%20Brochure_LR.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/dry-vacuum-pumps/dry-claw-vacuum-pumps/dzs-a-series/documents/lr-files/6996027314-DZS-DZM%20Series-PL-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/dry-vacuum-pumps/dry-claw-vacuum-pumps/dzs-a-series/documents/lr-files/6996027303-DZS-DZM%20Series-FR-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/dry-vacuum-pumps/dry-claw-vacuum-pumps/dzs-a-series/documents/lr-files/6996027305-DZS-DZM%20Series-ES-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/dry-vacuum-pumps/dry-claw-vacuum-pumps/dzs-a-series/documents/lr-files/6996027396-DZS-DZM%20Series-PT-BR-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/dry-vacuum-pumps/dry-claw-vacuum-pumps/dzs-a-series/documents/lr-files/6996027307-DZS-DZM%20Series-IT-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/dry-vacuum-pumps/dry-claw-vacuum-pumps/dzs-a-series/documents/lr-files/6996027393-DZS-DZM%20Series-EN-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/dry-vacuum-pumps/dry-claw-vacuum-pumps/dzs-a-series/documents/lr-files/New-DZS-DZM-Series-DE-DACH2024.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/dry-vacuum-pumps/dry-rotary-vane-vacuum-pumps/documents/lr-files/6996023693-DVS%20Brochure-EN-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-screw-pumps/old-ghs-vsd-series/documents/ghs-vsd/6996007493-ghs-3800-5400-vsd/ghs-3000-5000-vsd-8p-brochure-2017-0609.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-screw-pumps/old-ghs-vsd-series/documents/ghs-vsd/6996007493-ghs-3800-5400-vsd/6996007403-GHS%203800-5400%20VSD+-FR-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-screw-pumps/old-ghs-vsd-series/documents/ghs-vsd/ghs-350-900-vsd%E2%81%BA/lr-files/6996%200048%2000%20GHS%20350-1900%20VSD+_16p_brochure_2017_0216_LR.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/news-and-stories/customer-success-stories/atlantic-styro/brochure/6996010415-Atlantic%20Styro-EN-Web.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/liquid-ring-vacuum-pumps/intelligent-liquid-ring-vacuum-pumps/documents/6996%200066%2000_LRP%20VSD+_Brochure%20Update_12P_EN_2022_Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/liquid-ring-vacuum-pumps/awk-liquid-ring-compressor/documents/6996025893-AWK-Datasheet-EN-Web.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/industry-4-0-controllers---accessories/elec-cab-multi-pump-controllers/documents/elac-cab/6996%200048%2000%20AC%20ELEC%20CAB_leaflet_2017_0328_LR_ineko.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/oxygen-generators/ogp-2-360/AtlasCopco_OGP_2-360_Sales_Leaflet_ENG.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-rotary-piston-pumps/documents/gls/6996%200034%2000_GLS%20250-500_sales_brochure_2015_0326_LR_ineko.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-rotary-piston-pumps/documents/gls1/gls_250_datasheet_2015_0325_LR_ineko.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-rotary-piston-pumps/documents/gls1/gls_500_datasheet_2015_0325_LR_ineko.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/gas-generators/ngp-8-130-plus/AtlasCopco_NGP_8-130_plus_Sales_Leaflet_ENG_00120200060_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/gas-generators/ngp-160-360/NGP+160-360_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/aga/ngp/NGP+%20450%202800.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-rotary-vane-pumps/gvc/documents/gvc/GVC-range-brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/oxygen-generators/ogp-2-360/AtlasCopco_OGP_2-360_Sales_Leaflet_FR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/industry-4-0-controllers---accessories/hex@grid%E2%84%A2-controller/documents/lr-files/6996006793-HEX@GRID-EN-Web.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/industry-4-0-controllers---accessories/hex@%E2%84%A2-controller/documents/HEX@-Security-Connectivity-EN-2026-Web.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/news-and-stories/customer-success-stories/isola/brochure/lr-files/6996%200104%2014_Isola_EN_LR.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/industry-4-0-controllers---accessories/hex@%E2%84%A2-controller/documents/hex@---hex@grid/6996%200066%2008_HEX@%20Brochure_Web.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/gas-generators/ngp-8-130-plus/AtlasCopco_NGP_8-130_plus_Sales_Leaflet_FR_00120210060_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/gas-generators/ngp-160-360/NGP+160-360_FR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/industrial-technique/e-mobility-battery/documents/Assembly%20Solutions%20for%20Electromobility.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/pim/itba/saltus/marketing/Saltus_handbook.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/zr-zt-55-90.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/zrzt-75-160-vsd-final.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/zrzt-200-355-vsd-plus.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/zr-zt-160-315-vsd.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/compressors/le-lt-lf-lb/LE-LT-LF-LB_antwerp_leaflet_EN_2935084649.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/air-and-gas-treatment/refrigerant-dryers/FD-FX_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/local-countries/united-kingdom/documents/rental/atlas-copco-rental_industrial-terms-conditions_rev-01-06-17.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/5_specialty_portable/boosters/boosters-guide-brochure-english.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/8_handheld_tools/tools-book/2024/handheld-tools-book-2025-en.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/8_handheld_tools/tools-factbook/Handheld-tools-factbook-EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/8_handheld_tools/tools-factbook/22-1301_2958175002_Tools%20facts%20book_Ver2023-02-EN-LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/8_handheld_tools/pneumatic-pumps-dip-dop/Atlas-Copco-Pneumatic-pumps-range-En.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/1_compressors/diesel-range/8-series-st-v/small-air-st-v-range-brochure-v2024.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/ess-portable-canopy/Brochure-Energy-Storage-Systems-Spanish-v7.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/ess-portable-canopy/Brochure-Energy-Storage-Systems-Italian-v7.pdf.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/ess-portable-canopy/Brochure-Energy-Storage-Systems-Swedish-v7.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/ess-portable-canopy/Brochure-Energy-Storage-Systems-French-v7.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/ess-portable-canopy/Brochure-Energy-Storage-Systems-German-v7.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/ess-portable-canopy/Brochure%20Energy%20Storage%20Systems%20Netherlands%20v7.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/ess-portable-canopy/Brochure-Energy-Storage-Systems-Polish-v7.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/ess-portable-canopy/Brochure-Energy-Storage-Systems-English-v7.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/energy-storage-systems/zbc-zsc-fcp-/ZBC%20Container%20Energy%20Storage%20System%20Brochure_LR_EN.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/energy-storage-systems/ESS%20Crane%20Application%20.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/spain/qhs-eu/qhs-brochure/2958_2550_00_Integrated_Hybrid_Generator_EN_LR.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/spain/qhs-eu/Crane%20Application%20Case%20Study.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/pas-dewatering-pumps/Brochure-PAS-VAR-dewatering-pumps-English_v06.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/pas-dewatering-pumps/Brochure-PAS-VAR-dewatering-pumps-Polish_v06.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/pas-dewatering-pumps/Brochure-PAS-VAR-dewatering-pumps-Spanish_v06.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/pas-dewatering-pumps/Brochure-PAS-VAR-dewatering-pumps-Swedish_v06.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/pas-dewatering-pumps/Brochure-PAS-VAR-dewatering-pumps-Czech_v06.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/pas-dewatering-pumps/Brochure-PAS-VAR-dewatering-pumps-French_v06.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/pas-dewatering-pumps/Brochure-PAS-VAR-dewatering-pumps-German_v06.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/pas-dewatering-pumps/Brochure-PAS-VAR-dewatering-pumps-Italian_v06-2.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/pas-dewatering-pumps/Pumping%20solutions%20for%20sewage%20bypass.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/weda-pumps/weda-brochure/2958_1890_00_WEDA_Brochure_50Hz_EN_LR.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/weda-pumps/weda-brochure/2958_1900_00_WEDA_Brochure_60hz_EN_LR.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/pac-h-high-head-pumps/Stream%20Bypass%20Use%20Case%202.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/pac-h-high-head-pumps/PAC%20SH%20Pump%20Brochure_EN.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/Process%20Gas%20Filtration..pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/applications-pocket-guide/Dewatering%20pumps%20range%20Booklet%20English.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/applications-pocket-guide/Applications%20Surface%20pumps%20English.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/small-dewatering-pumps/small-dewatering-pumps-leaflet-english.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/wel-dewatering-pumps/Brochure-WEL-pumps-range-English-v01.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/wel-dewatering-pumps/WEL-pumps-range-leaflet-French.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/wel-dewatering-pumps/WEL-pumps-range-leaflet-Spanish.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/wel-dewatering-pumps/WEL-pumps-range-leaflet-Polish.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/wel-dewatering-pumps/WEL-pumps-range-leaflet-German.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/wel-dewatering-pumps/WEL-pumps-range-leaflet-Russian.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/wel-dewatering-pumps/Brochure-WEL-pumps-range-Italian-v01.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/wel-dewatering-pumps/WEL-pumps-range-leaflet-Swedish.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/12_mobile-fast-chargers/2958%202560%2000_PPF_Fast%20Charging%20Station_EN_LR.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/mobile-air-compressors/diesel-powered/s-xas-stv/small-air-st-v-range-brochure-v2025-en.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/divisonal-ppf/eph-generators/25-0283_PPF_Modular%20Hybrid%20Generator%20Brochure_LR.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/china/qac-1000-twinpower/QAC%20TwinPower%20range%20brochure_%20EN.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/spain/portable-generators/Brochure-Portable-Generators-range-English-3.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/spain/portable-generators/Brochure-Portable-Generators-range-DE-v3.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/spain/portable-generators/Brochure-Portable-Generators-range-ES-v3.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/spain/portable-generators/Brochure-Portable-Generators-range-FR-v3.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/spain/portable-generators/Brochure-Portable-Generators-range-IT-v3.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/spain/portable-generators/Brochure-Portable-Generators-range-PL-v3.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/spain/portable-generators/Brochure-Portable-Generators-range-RU-v3.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/spain/portable-generators/Brochure-Portable-Generators-range-SV-v3.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/spain/portable-generators/Brochure-Portable-Generators-range-HU-v4.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/spain/portable-generators/Brochure-Portable-Generators-range-CZ-v4.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/spain/qas-eu/2958%202450%2000_QAS%20Range%20Brochure_IT_New%20Branding.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/spain/qas-eu/2958%202450%2000_QAS%20Range%20Brochure_ES_New%20Branding.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/spain/qas-eu/2958%202450%2000_QAS%20Range%20Brochure_DE_New%20Branding.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/spain/qas-eu/2958%202450%2000_QAS%20Range%20Brochure_NL_New%20Branding.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/spain/qas-eu/2958%202450%2000_QAS%20Range%20Brochure_FR_New%20Branding.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/spain/qas-eu/25-1178%20QAS%20Range%20Brochure_EN_New%20Branding.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/spain/qas-eu/2958%202450%2000_QAS%20Range%20Brochure_SV_New%20Branding.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/3_light_towers/spain/brochure/HiLight%20Light%20towers%20brochure%20EN.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/compressors/automan/automan-silent/Automan_Silent_en.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/compressors/automan/automan-silent/Automan_silent_FR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/aga/ohp/documents/AtlasCopco_LTB_40_Sales_Leaflet_ENG_00120200010_LR.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/gas-generators/nitrogen-high-pressure-skid-2022/HPN2_Skid_datasheet_EN.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/ga-355-500/2935036820%20GA%20355-500%20leaflet%20EN%20Antwerp_LR.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/g-110-250-&-g-160-vsd/2935069801_G110-250_G160_VSD_EU_EN_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "robots"
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/compressors/g2-22/G15L-22_EN.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/TCS%20Chillers%20Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/brochures/air-compressors/marine-compressors/Marine_solutions.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/marine/leaflets-2022-update/Marine_GenuineParts_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/marine/leaflets-2022-update/Marine_Starting_Air_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/marine/leaflets-2022-update/Marine_Inert_Gases_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/marine/leaflets-2022-update/Marine_Feed_Bulk_Handling_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/marine/leaflets-2022-update/Marine_Fuel_Gas_Systems_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/marine/leaflets-2022-update/Marine_Hull_Lubrication_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/marine/leaflets-2022-update/Marine_Parts_ServicesEN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/marine/leaflets-2022-update/Marine_Smartlink_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/Atlas%20Copco%20GAP%20ECOTS%20-%20ECOTS-M%20Expanders.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/Atlas%20Copco%20GAP%20All%20Brand%20Aftermarket%20Services.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/Hydrogen-Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/brochures/air-compressors/railway-compressors/railway-filtration/CDR%20Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/brochures/air-compressors/railway-compressors/oil-free-auxiliary/1996-Oil-free-Auxiliary%20Piston%20Brochure_LR.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/local-countries/united-states/documents/0678%20New%20Energy%20LeafletD2-lowres.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/Hydrogen%20plant%20safety%20takeway.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/air-dryers/compressed-air-filters/CompressedAirFilters-2023/CompresseAirFilters_antwerp_leaflet_EN_2935093248.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/air-dryers/compressed-air-filters/Filters_antwerp_leaflet_EN_2935093244.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-screw-pumps/ghs-vsd--series-with-hex@/documents/lr-files/6996006596-GHS%201202-2002%20VSD+-PT-BR-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-screw-pumps/ghs-vsd--series-with-hex@/documents/lr-files/6996006502-GHS%201202-2002%20VSD+-SV-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-screw-pumps/ghs-vsd--series-with-hex@/documents/lr-files/699600653-GHS%201202-2002%20VSD+-FR-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-screw-pumps/ghs-vsd--series-with-hex@/documents/lr-files/6996006514-GHS%201202-2002%20VSD+-PL-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-screw-pumps/ghs-vsd--series-with-hex@/documents/lr-files/6996006507-GHS%201202-2002%20VSD+-IT-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-screw-pumps/ghs-vsd--series-with-hex@/documents/lr-files/6996006559-GHS%201202-2002%20VSD+-ZH-CN-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-screw-pumps/ghs-vsd--series-with-hex@/documents/lr-files/6996006504-GHS%201202-2002%20VSD+-DE-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-screw-pumps/ghs-vsd--series-with-hex@/documents/lr-files/6996006593-GHS%201202-2002%20VSD%E2%81%BA-EN-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/news-and-stories/customer-success-stories/saccardo(food-packaging)-italy/6998010505-Food%20packaging-Italy-GHS1402-VSD-EN-Web.PDF",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/gas-generators/industrial-gases/2935097745_L.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/gg_compressors_12p_brochure_2015_0617_LR_ineko.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/driving-centrifugal-compressor-technology.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/Aftermarket_Bro.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/gas-generators/industrial-gases/2935597745_L.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/gas-generators/industrial-gases/2935497745_L.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/engineered-solutions-/aircube/Aircube%20Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/engineered-solutions-/aircube/Aircube%20Leaflet.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/pictures/air-compressors/zh-and-zh-/zh1000-4000-centrifugal-compressors.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/pictures/air-compressors/zh-and-zh-/zh355-2000-centrifugal-compressors.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/specialty-rental/documents/datasheet/PTS1600%20T4%20datasheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/specialty-rental/documents/datasheet/140709_2956%205002%2000_PTS%20IIIB%201600_EN_LR.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/specialty-rental/documents/air/35-bar-twinair-2800-and-y35/Leaflet_35bar_compressed_air_English.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 429"
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/specialty-rental/documents/power/leaflet-energy-storage/energy_storage_module_leaflet_english.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/compressed-air-dryers/cdr-tdr-range/cdr-tdr-range-brochure-en.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/compressed-air-dryers/cdr-plus-range/cdr-plus-dryers-brochure-en.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/mobile-air-compressors/electric-powered/vsd-s-m-range/brochure-e-air-vsd-en.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/mobile-air-compressors/diesel-powered/s-box/truck-mounted-air-compressor-range-en.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/GR%20110-200%20FF_Leaflet_UPDATE%20150ppi_SCREEN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/brochures/air-compressors/railway-compressors/oil-lubricated-piston/1997_Oil%20lub%20Brochure_LR.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/compressed-air-dryers/cdr-range/cdr-dryers-brochure-en.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/md,-nd,-mdg-series/2935068802%20MD%20ND%20MDG%20series%20leaflet%20EN_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/local-countries/thailand/documents/corporate/EN-Atlas%20Copco%20Home%20of%20Industrial%20Ideas%20Company%20Profile.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/local-countries/thailand/documents/corporate/TH-Atlas%20Copco%20Home%20of%20Industrial%20Ideas%20Company%20Profile.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/local-countries/thailand/documents/2935097745_L.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/OFA_Marine_brochure_compressed_air.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/OFA_Marine_brochure_smartlink.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/OFA_Marine_brochure_Inert%20gas%20systems.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/OFA_Marine_brochure_parts_and_services.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/25-1107_OFA%20Marine%20brochure_Organic%20Rankie%20cycle%20v2%201.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/25-1107_OFA%20Marine%20brochure_N2%20feed%20bulk%20handling%20air%20systems%20v3.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/OFA%20Marine%20brochure_Steam%20screw%20expanders.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/brochures/air-compressors/marine-compressors/LTKE_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/compressors/lz_7-20/LZ_7-20_antwerp_leaflet_EN_2935080544.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/1285%20-%20CO2%20Flyer_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/compressors/automan/automan-pro/AutomanPro_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/gas-generators/ngm-7-70/NGM+7-70_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/TCA%20brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/condensate-managment/condensate-management-accesoires/CondensateManangement_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/atlas-copco-aftermarket-services-new.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-screw-pumps/402-1002-ghs-vsd-plus/documents/6996024193-GHS-402-1002-VSD%E2%81%BA-EN-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/pfl-downloads/stage-v-generators/Stage-v-generators-ebook.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/6_general/whitepapers/5805_Stage%205%20Technical%20Guide-A4_Size_D6_LR.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/mobile-air-compressors/battery-powered/b-air-185-12/b-air-brochure-en-2025.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/mobile-air-compressors/diesel-powered/m-hh-stv/xahs108-xats138-stv-en.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/spain/qes-eu/2958%202470%2000_QES%20Brochure_Europe_EN_LR.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/ga-180-315-plus-series.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/air-gas-applications/gas-generation-purification/nitrogen-generators/laser-cutting-lc-range/lc-n2/application-leaflets/lc-range-application-leaflet/Atlas_Copco_LC_range_Application_Leaflet_ENG_2935083340_LR.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/air-gas-applications/gas-generation-purification/nitrogen-generators/laser-cutting-lc-range/lc-n2/leaflets/AtlasCopco_LC_N2_13-50_Sales_Leaflet_ENG_2935098241_LR.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/air-gas-applications/gas-generation-purification/nitrogen-generators/laser-cutting-lc-range/lc-mix/sales-leaflets/AtlasCopco_LC_MIX_Sales_Leaflet_ENG_2935094141_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/specialty-rental/documents/power/leaflet-power-modules/Power-Modules-leaflet-English.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/specialty-rental/documents/power/leaflet-power-modules/leaflet-modular-power-solutions-europe.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/specialty-rental/documents/power/leaflet-power-modules/Power%20Modules%20leaflet%20English.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/mobile-air-compressors/electric-powered/vsd-l-range/brochure-e-air-v1100-vsd-en.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/ClassZero_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/2935036619_leaflet%20ZR300-900_LR_ineko.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/2935053813_leaflet%20ZRZT110-275_LR_ineko.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/ZH350plus%20brochure_LR_ineko.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/ZH_plus_ZH_355-900_ZH_630-1600_leaflet_EN_LR_ineko.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/2935057014_leaflet%20ZEZA_2-6_LR_ineko.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/ZD_leaflet_EN_Antwerp_2935049214.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/ZS_18_315_355_VSD_Sales_leaflet_Antwerp_EN_2935057616.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/2935044318%20ZB%20100_250%20VSD%20LR.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/P_range_leaflet_EN_Antwerp_2935042814.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/zt-15-55-vsd-ff.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/zrzt-30-55-flx2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/zrzt-30-50-vsd-/zrzt-30-50-vsd-en.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/xdg-2100-5400-sales-leaflet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/air-gas-applications/gas-generation-purification/nitrogen-generators/laser-cutting-lc-range/lc-guard/leaflets/AtlasCopco_LC_GUARD_Sales_Leaflet_ENG_2935094741_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/ISO%20regulations%20Best%20practise%20guide%20leaflet.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/EH%20industrial%20heat%20pumps%20brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/local-countries/france/documents/CERADES_leaflet_FR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/air-and-gas-compressors/oil-free-scroll-compressors/sf-1-6/SF-range-EN.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/air-and-gas-compressors/oil-free-scroll-compressors/sfe/SFe2-6-EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/air-and-gas-compressors/oil-free-scroll-compressors/sf-range-/SFrange-EN%20.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/air-and-gas-compressors/oil-free-scroll-compressors/application-leaflets/sf-laboratory-application-leaflet/sf-application-leaflet-laboratory-EN-2935%200861%2040.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/air-and-gas-compressors/oil-free-scroll-compressors/application-leaflets/sf-f-b-application-leaflet/sf-applicaton-leaflet-food-beverage-EN-2935%202850%2040.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/air-and-gas-compressors/oil-free-scroll-compressors/application-leaflets/sf-scientific-application-leaflet/sf-application-leaflet-scientific-instruments-EN-2935%201850%2040.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/air-and-gas-compressors/oil-free-scroll-compressors/application-leaflets/sf-electronic-application-leaflet/sf-appliction-leaflet-electronics-EN-2935%200850%2040.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/2025-updated-brochures-for-web/GAP%20booklet%20new%20brand_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/driving-centrifugal-compressor-technology-new.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/Atlas_Copco_Gas_and_Process_Expander_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/energy-conversion/Energy%20conversion%20industrial%20heat%20pumps%20and%20steam.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-rotary-vane-pumps/gvd-series/gvd-045-085/documents/lr-files/6996009800-GVD%20045-085-EN-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-rotary-vane-pumps/gvd-series/documents/gvd/vacuum_gvd_small_sales_brochure_nocrop.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-rotary-vane-pumps/gvd-series/documents/gvd/gvd_large_sales_brochure_2014_0729_nocrop.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/air-gas-applications/gas-generation-purification/nitrogen-generators/laser-cutting-lc-range/lc-n2/leaflets/AtlasCopco_LC_N2_13-50_Sales_Leaflet_FR_2935298241_LR.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/air-gas-applications/gas-generation-purification/nitrogen-generators/laser-cutting-lc-range/lc-mix/sales-leaflets/AtlasCopco_LC_MIX_Sales_Leaflet_FR_2935294141_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/air-gas-applications/gas-generation-purification/nitrogen-generators/laser-cutting-lc-range/lc-guard/leaflets/AtlasCopco_LC_GUARD_Sales_Leaflet_FR_2935294741_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/compressors/le-lt-lf-lb/LT_40_datasheet_EN.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/industrial-technique/service/documents/ToolsNet-8-Leaflet.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/local-countries/united-states/documents/itba/Automated%20Tightening%20Centric%20Feeding%20Portfolio.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/local-countries/united-states/documents/itba/Parts%20Feeding%20Reference%20Guide.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/local-countries/united-states/documents/itba/Technical%20Feeding%20Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://itba.atlascopco.com/l/1097862/2026-10-02/2wtl1v/1097862/1790954748wpuidF87/Airway_Feeder_One_Pagers___AWF1_C.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://go.industrialtechnique.com/l/1097862/2026-09-22/2wsx5y/1097862/1790105752UHL7z5jI/Air_Way_Feeder_One_Pagers___Model_AWF1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://go.industrialtechnique.com/l/1097862/2026-09-22/2wsx65/1097862/1790105753Jl9YDH4k/Air_Way_Feeder_One_Pagers___Model_AWF3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://go.industrialtechnique.com/l/1097862/2026-09-22/2wsx62/1097862/17901057536jnquDjm/Air_Way_Feeder_One_Pagers___Model_AWF7.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://go.industrialtechnique.com/l/1097862/2026-09-22/2wsx68/1097862/179010575329rQgMRb/Air_Way_Feeder_One_Pagers___Model_AWF7W.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://go.industrialtechnique.com/l/1097862/2026-09-22/2wsx6c/1097862/1790105754OsEcNRjz/Air_Way_Feeder_One_Pagers___Model_AWF8.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://go.industrialtechnique.com/l/1097862/2026-09-22/2wsx6g/1097862/1790105754L25HfP2n/Air_Way_Feeder_One_Pagers___Model_AWF8W.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://itba.atlascopco.com/l/1097862/2026-09-29/2wtc9b/1097862/17907091144h4Ok11n/Air_Way_Feeder_One_Pagers___Model_14.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://itba.atlascopco.com/l/1097862/2026-10-02/2wtl22/1097862/1790955038TEbtJr0Z/Airway_Feeder_One_Pagers___SF_V_36_CoRe.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://itba.atlascopco.com/l/1097862/2026-10-02/2wtl1y/1097862/1790954858r1Dzc0lb/Airway_Feeder_One_Pagers___SF_V_812_CoRe.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/driving-centrifugal-compressor-technology-06-2019.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/nitrogen-generators/nm-range-brochure/nm-range-brochure-01-en.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/8_handheld_tools/cobra-leaflet/Cobra-leaflet-English.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/1_compressors/battery-powered/b-air-185-12/b-air-brochure-en-2025.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/1_compressors/belgium/xats-138-air-compressor/XATS%20-138-air-compressor-leaflet-english.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/1_compressors/belgium/xats-138-air-compressor/xahs108-xats138-stv-en.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/1_compressors/belgium/xats-138-air-compressor/xahs108-xats138-stv-pt.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/1_compressors/belgium/xats-138-air-compressor/xahs108-xats138-stv-pl.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/1_compressors/belgium/xats-138-air-compressor/xahs108-xats138-stv-es.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/1_compressors/belgium/xats-138-air-compressor/xahs108-xats138-stv-nl.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/1_compressors/belgium/xats-138-air-compressor/xahs108-xats138-stv-sv.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/1_compressors/belgium/xats-138-air-compressor/xahs108-xats138-stv-hu.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/1_compressors/belgium/xats-138-air-compressor/xahs108-xats138-stv-tr.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/1_compressors/belgium/xats-138-air-compressor/xahs108-xats138-stv-ro.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/1_compressors/belgium/xats-138-air-compressor/xahs108-xats138-stv-it.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/1_compressors/belgium/size-1-5/Brochure%20XAS%20188-288%20PACE%20Stage%20V%20EN.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/1_compressors/belgium/size-2-lp-stage-v/m-air-xavs378-xahs408-stv-2026-en.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/1_compressors/control-and-monitoring/xc1004-onepager/Intro-alarmcodes-Xc1004-EN.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/1_compressors/control-and-monitoring/Xc4004_controller_english.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/1_compressors/diesel-range/drillair-range-st-v/drillair-stv-brochure-v2026-en.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/1_compressors/diesel-range/drillair-range-st-ll/drillair-stage-ll-brochure-v2026-en.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/1_compressors/pace/PACE-technology-leaflet-english.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/mobile-air-compressors/diesel-powered/m-hh-pace-stv/m-air-xas188-288-pace-stv-pl.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/mobile-air-compressors/diesel-powered/m-hh-pace-stv/m-air-xas188-288-pace-stv-ro.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/mobile-air-compressors/diesel-powered/m-hh-pace-stv/m-air-xas188-288-pace-stv-sv.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/mobile-air-compressors/diesel-powered/m-hh-pace-stv/m-air-xas188-288-pace-stv-de.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/mobile-air-compressors/diesel-powered/m-hh-pace-stv/m-air-xas188-288-pace-stv-cs.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/mobile-air-compressors/diesel-powered/m-hh-pace-stv/m-air-xas188-288-pace-stv-it.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/mobile-air-compressors/diesel-powered/m-hh-pace-stv/m-air-xas188-288-pace-stv-tr.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/mobile-air-compressors/diesel-powered/m-hh-pace-stv/m-air-xas188-288-pace-stv-es.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/mobile-air-compressors/diesel-powered/m-hh-pace-stv/m-air-xas188-288-pace-stv-fr.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/mobile-air-compressors/diesel-powered/m-hh-pace-stv/m-air-xas188-288-pace-stv-nl.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/mobile-air-compressors/diesel-powered/m-hh-pace-stv/m-air-xas188-288-pace-stv-pt.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/mobile-air-compressors/diesel-powered/m-hh-pace-stv/m-air-xas188-288-pace-stv-hu.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/fb-n2-skid-packages/sales-leaflet/ce/AtlasCopco_FB%20N2_Sales_Leaflet_ENG.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/fb-n2-skid-packages/sales-leaflet/asme/AtlasCopco_FB%20N2_Sales_Leaflet_ENG.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/fb-n2-skid-packages/AtlasCopco_FB-N2_Sales_Leaflet_ENG_00120200160_LR-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/fb-n2-skid-packages/AtlasCopco_FB%20N2_Sales_Leaflet_ENG_00120200210_LR-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/fb-n2-skid-packages/application-leaflets/brew-n2/AtlasCopco_FB%20N2_Brew%20N2%20app_Leaflet_ENG.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/fb-n2-skid-packages/AtlasCopco_FB%20N2_Brew%20N2%20app_Leaflet_ENG_00120200170_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/fb-n2-skid-packages/application-leaflets/cr-n2/AtlasCopco_FB%20N2_CR%20N2%20app_Leaflet_ENG.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/fb-n2-skid-packages/AtlasCopco_FB-N2_CR%20N2%20app_Leaflet_ENG_00120200190_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/compressors/aq15-55/AQ_antwerp_leaflet_EN_2935087845.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/fb-n2-skid-packages/application-leaflets/map-n2/AtlasCopco_FB%20N2_MAP%20N2%20app_Leaflet_ENG.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/fb-n2-skid-packages/MAP%20N2%20app_Leaflet_ENG_00120200200_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-purifiers-through-hydrogen/NPH_Datasheet_Antwerp_EN_2935085240.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/air-gas-applications/gas-generation-purification/nitrogen-purifiers/nph--375-3500/sales-leaflet/AtlasCopco_NPH+_375-3500_Sales_Leaflet_ENG_%2000120200220_HR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/tons-campaign/TONS-Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/engineered-solutions-/aircube/Aircube_Leaflet_2_pages.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/air-and-gas-compressors/oil-lubricated-piston-compressors/professional/automan-at/Automan%20AT-EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/compressors/automan-at-cast-iron/2935%200815%2045x.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-rotary-vane-pumps/gvs-a-series/documents/gvs-a/lr-files/6996%200059%2000%20GVS%2016-630%20A_8p_brochure_2017_0613_LR_ineko.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/gas-generators/nitrogen-high-pressure-skid-2022/HPN2_Skid_datasheet_FR.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/ga-355-500/2935236820%20GA%20355-500%20leaflet%20FR%20Antwerp_LR.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/g-110-250-&-g-160-vsd/2935269801%20G%20110-250%20leaflet%20FR_LR.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/industrial-technique/general/documents/catalogs/archived/2001%2001%20Fabrication%20and%20Maintenance.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/energy-conversion/English%20Steam%20brochure.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/md,-nd,-mdg-series/2935268802%20MDG%20leaflet%20FR_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/DFp%20MFs%20EP%20Class%200%20particle%20filtration%20TUV%20GMH_21270817.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/mobile-air-compressors/diesel-powered/m-metal-stv/m-air-xavs378-xahs408-stv-2026-en.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://author-atlascopco-prod.adobecqms.net/content/dam/atlas-copco/construction-technique/specialty-rental/documents/power/leaflet-power-modules/Power%20Modules%20leaflet%20English.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/fb-n2-skid-packages/application-leaflets/vin-n2/AtlasCopco_FB%20N2_VIN%20N2%20app_Leaflet_ENG.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/fb-n2-skid-packages/AtlasCopco_FB-N2_VIN-N2-app_Leaflet_ENG_00120200180_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/GA%2090+%20-%20160%20(VSD+)_EN.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/nph-20-90/sales-leaflet/AtlasCopco_NPH_20-90_Sales_Leaflet_ENG_00120200050_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/nph-20-90/uv-curing/AtlasCopco_NPH_skid_UV_curing_app_Leaflet_ENG_00120200090_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/nph-20-90/pcb-soldering/AtlasCopco_NPH_skid_soldering_app_Leaflet_ENG_00120200080_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/AtlasCopco_AeroBlock.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/2025-updated-brochures-for-web/25-0764_AM_CW_Aftermarket%20complete_LR.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/SMARTLINK_3_fold_2026_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/2025-updated-brochures-for-web/GAP_Gas%20Connectivity%20brochure_LR.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/local-countries/united-states/documents/AR%20and%20CR%20Piston%20Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/local-countries/united-states/documents/Atlas-Copco-CR-Piston-Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/local-countries/united-states/documents/Meet%20the%20ZD%20Flex.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-rotary-vane-pumps/gvs-vsd-series/documents/gsv-80-400/6996005907-GVS-VSD-IT-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-rotary-vane-pumps/gvs-vsd-series/documents/gsv-80-400/6996005903-GVS-VSD-FR-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-rotary-vane-pumps/gvs-vsd-series/documents/gsv-80-400/gvs-vsd-plus-rotary-vane-vacuum-pump-brochure.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-rotary-vane-pumps/gvs-vsd-series/documents/gsv-80-400/6996005904-GVS-VSD-DE-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-rotary-vane-pumps/gvs-vsd-series/documents/gsv-80-400/6996005905-GVS-VSD-ES-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-rotary-vane-pumps/gvs-vsd-series/documents/gsv-80-400/6996605993-GVS-VSD-RU-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/oil-sealed-vacuum-pumps/oil-sealed-rotary-vane-pumps/gvs-vsd-series/documents/gsv-80-400/6996005938-GVS-VSD-TR-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/fb-n2-skid-packages/sales-leaflet/ce/AtlasCopco_FB%20N2_Sales_Leaflet_FR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/fb-n2-skid-packages/application-leaflets/brew-n2/AtlasCopco_FB%20N2_Brew%20N2%20app_Leaflet_FR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/fb-n2-skid-packages/application-leaflets/cr-n2/AtlasCopco_FB%20N2_CR%20N2%20app_Leaflet_FR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/fb-n2-skid-packages/application-leaflets/map-n2/AtlasCopco_FB%20N2_MAP%20N2%20app_Leaflet_FR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/fb-n2-skid-packages/application-leaflets/vin-n2/AtlasCopco_FB%20N2_VIN%20N2%20app_Leaflet_FR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/industrial-technique/general/documents/brochures-leaflets/segment-oriented/2021%2001%20Foundry.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/industrial-technique/general/documents/catalogs/9833%202001%2001-FabricationMaintenance-Catalog-June-2018_web_version.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/mobile-air-compressors/diesel-powered/drillair-st-v/drillair-stv-brochure-v2026-en.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/mobile-air-compressors/diesel-powered/drillair-st-2/drillair-lrc-brochure-v2025-en.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/compressors/dental/Dental_English.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/Atlas_Copco_Centrifugal_Fuel_Gas_Boosters.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://bp-ct-hosting.atlascopco.com/bp-public-files/bp_editor_div_mgs/SalesMarketing/ASC-sintered-carbon-block-filter-technical-datasheet-_EN_MET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/compressors/automan/automan-pro/AutomanPro_FR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/compressors/lz_7-20/LZ_7-20_antwerp_leaflet_FR_2935280544.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/dry-vacuum-pumps/mechanical-booster-pumps/drb-series/documents/lr-files/6996%200049%2000-DRB%20250-2000-brochure-EN-LR.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/industrial-technique/general/documents/pocketguides/Pocket-guide_Sockets-Bits_9833224201_spread.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/condensate-managment/ewd---wd/Condensate-Accessories_English.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/condensate-managment/condensate-management-accesoires/CondensateManangement__EN.pdf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/ape/documents/mobile-air-compressors/diesel-powered/high-flow-eu/xats528-xavs448-spp-en.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/OFA10stepsefficientprodFlyer.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/Matrix%20medium%20pressure%20prioducts.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://unfccc.int/files/essential_background/convention/application/pdf/english_paris_agreement.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/819673/ECA272__July_2019.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.economie.gouv.fr/files/files/directions_services/cge/certificats-energie.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/Atlas%20Copco%20GAP%20Plastics%20Production.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/PBP-Melt-Blown-PP-Filter-Cartridge-Leaflet-EN_MET.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/PBP-A-Melt-Blown-PP-Filter-Cartridge-Leaflet-EN_MET.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/PBP-L-Melt-Blown-PP-Filter-Cartridge-Leaflet-EN_MET.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/dry-vacuum-pumps/mechanical-booster-pumps/zrs-series/documents/6996%200025%2000_ZRS%20250-4200_sales_brochure_EN_LR.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/dry-vacuum-pumps/mechanical-booster-pumps/zrs-series/documents/zrs1/vacuum_ZRS_250_datasheet_2014_0730_nocrop.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/dry-vacuum-pumps/mechanical-booster-pumps/zrs-series/documents/zrs1/vacuum_ZRS_500_datasheet_2014_0730_nocrop.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/dry-vacuum-pumps/mechanical-booster-pumps/zrs-series/documents/zrs1/vacuum_ZRS%201200_datasheet_2014_0730_nocrop.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/dry-vacuum-pumps/mechanical-booster-pumps/zrs-series/documents/zrs1/vacuum_ZRS_2600_datasheet_2014_0730_nocrop.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/dry-vacuum-pumps/mechanical-booster-pumps/zrs-series/documents/zrs1/vacuum_ZRS_4200_datasheet_2014_0730_nocrop.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/industrial-technique/ias-division/leaflets-onepager-/documents/K-Flow%208000%20General%20Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/industrial-technique/ias-division/leaflets-onepager-/documents/K-Flow%208000%20Flyer%20K.Motion_web.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/industrial-technique/ias-division/leaflets-onepager-/documents/K-Flow%208000%20Flyer%20Common%20Control%20Platform.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/industrial-technique/ias-division/leaflets-onepager-/documents/K-Flow%208000%20Flyer%20Modular%20Joining%20Tool.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/4_pumps/italy/weda-pumps/Submersible%20Dewatering%20Pump%20Application%202.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/5_specialty_portable/twinair/Twinair-brochure-english.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/Atlas%20Copco%20GAP%20Small%20Scale%20LNG.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/Atlas%20Copco%20GAP%20Large%20Scale%20LNG.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://bp-ct-hosting.atlascopco.com/bp-public-files/bp_editor_div_mgs/SalesMarketing/PFP-plus-_Pleated-Fiber-PP-Filter-Cartridge-Technical-Datasheet-_EN_2935-0085-50_MET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://bp-ct-hosting.atlascopco.com/bp-public-files/bp_editor_div_mgs/SalesMarketing/PFP-plus-A_Pleated-Fiber-PP-Filter-Cartridge-Technical-Datasheet-_EN_2935-0086-50_MET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://bp-ct-hosting.atlascopco.com/bp-public-files/bp_editor_div_mgs/SalesMarketing/PFP-plus-B_Pleated-Fiber-PP-Filter-Cartridge-Technical-Datasheet-_EN_2935-0087-50_MET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://bp-ct-hosting.atlascopco.com/bp-public-files/bp_editor_div_mgs/SalesMarketing/PFP-plus-C_Pleated-Fiber-PP-Filter-Cartridge-Technical-Datasheet-_EN_2935-0088-50_MET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://bp-ct-hosting.atlascopco.com/bp-public-files/bp_editor_div_mgs/SalesMarketing/PFP-plus-D_Pleated-Fiber-PP-Filter-Cartridge-Technical-Datasheet-_EN_2935-0089-50_MET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/PFP-Pleated-Fiber-PP-Filter-Cartridge-Leaflet-EN_MET.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/PFP-A-Pleated-Fiber-PP-Filter-Cartridge-Leaflet-EN_MET.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/PFP-B-Pleated-Fiber-PP-Filter-Cartridge-Leaflet-EN_MET.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/PFP-D-Pleated-Fiber-PP-Filter-Cartridge-Leaflet-EN_MET.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/PFP-L-Pleated-Fiber-PP-Filter-Cartridge-Leaflet-EN_MET.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/PFG-Pleated-Fiber-GF-Filter-Cartridge-Leaflet-EN_MET.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/dry-vacuum-pumps/dry-screw-vacuum-pumps/dhs-vsd-/documents/6996027793-DHS-3000-VSD+EN-2026-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/MED12_142plus_Medical_Air_Purifier_ISO_Sales_Leaflet_EN_2212021829.04.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/md-1400.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://bp-ct-hosting.atlascopco.com/bp-public-files/bp_editor_div_mgs/SalesMarketing/SME-plus-P-Pharma-Pleated-Membrane-PES-Filter-Cartridge-Technical-Datasheet-EN-2935-0081-50-MET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://bp-ct-hosting.atlascopco.com/bp-public-files/bp_editor_div_mgs/SalesMarketing/SME-X-plus-P-Pharma-Pleated-Membrane-PES-Filter-Cartridge-Technical-Datasheet-EN-2935-0082-50-MET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://bp-ct-hosting.atlascopco.com/bp-public-files/bp_editor_div_mgs/SalesMarketing/SME-plus-BW-Bottled-Water-Pleated-Membrane-PES-Filter-Cartridge-Technical-Datasheet-EN-2935-0083-50-MET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://bp-ct-hosting.atlascopco.com/bp-public-files/bp_editor_div_mgs/SalesMarketing/SME-plus-Pleated-Membrane-PES-Filter-Cartridge-Technical-Datasheet-EN-2935-0110-50-MET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://bp-ct-hosting.atlascopco.com/bp-public-files/bp_editor_div_mgs/SalesMarketing/BME-plus-Pleated-Membrane-PES-Filter-Cartridge-Technical-Datasheet-EN-2935-0112-50-MET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://bp-ct-hosting.atlascopco.com/bp-public-files/bp_editor_div_mgs/SalesMarketing/SME-X-plus-Pleated-Membrane-PES-Filter-Cartridge-Technical-Datasheet-EN-2935-0111-50-MET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/SME-Pleated-Membrane-PES-Filter-Cartridge-Leaflet-EN_MET.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/BME-Pleated-Membrane-PES-Filter-Cartridge-Technical-Datasheet-EN_MET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/SME-X-Pleated-Membrane-PES-Filter-Cartridge-Leaflet-EN_MET.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/SMV-Pleated-Membrane-PVDF-Filter-Cartridge-Leaflet-EN_MET.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/SMV-X-Pleated-Membrane-PVDF-Filter-Cartridge-Leaflet-EN_MET.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/SMT-H-Pleated-Membrane-PTFE-Filter-Cartridge-Leaflet-EN_MET.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/SMN-XZ-pleated-membrane-filter-cartridge-technical-datasheet_EN_MET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/SMN-X-pleated-membrane-filter-cartridge-Technical-Datasheet-EN_Met.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/SMT-P-pleated-membrane-PTFE-filter-cartridge-technical-datasheet-EN-2935-0131-50_met.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/SMT-Membrane-Filter-Cartridge-Leaflet_EN_MET.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/air-dryers/compressed-air-filters/Filters_antwerp_leaflet_FR_2935293244.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/dry-vacuum-pumps/dry-screw-vacuum-pumps/dws-series/documents/dry-screw-vaccum-pump-dws-200-500-brochure.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/nph-20-90/sales-leaflet/AtlasCopco_NPH_20-90_Sales_Leaflet_FR_00120210050_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/nph-20-90/uv-curing/AtlasCopco_NPH_skid_UV_curing_app_Leaflet_FR_00120210090_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/industrial-gases-equipment/nitrogen-generators/nph-20-90/pcb-soldering/AtlasCopco_NPH_skid_soldering_app_Leaflet_FR_00120210080_LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/air-and-gas-treatment/membrane-dryers/SMD3-35-EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/MSS-Stainless-Steel-Sintered-Filters-Leaflet_EN_2935-0064-50_HR-for-web.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/MPSC-Stainless-Steel-Sintered-Filters-Leaflet_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/25-1627%20-%20ENS_CW_Fuel_Brochure%20revamp_web.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/dry-vacuum-pumps/dry-screw-vacuum-pumps/dws-vsd-plus-series/documents/dws-vsd/DWS-VSD-brochure.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/dry-vacuum-pumps/dry-screw-vacuum-pumps/dws-vsd-plus-series/documents/dws-vsd/DWS%20750%20VSD+Datasheet-EN-2026.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/IH_Industrial_Filter_Housing_Leaflet_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/ILH_S_Industrial_Liquid_Filters_Housing_Liquid_Sales_Leaflet_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/IFH-Industrial-Gas-Housing-Leaflet_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/ILH_M_Industrial_Liquid_Filters_Housing_Liquid_Sales_Leaflet_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/dry-vacuum-pumps/side-channel-blowers/documents/6996027293-DB%20Series-EN-Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/5_specialty_portable/pto/Leaflet_power_take_over_English.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/SLH-Sanitary-Liquid-Housing.PDF",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/SHM_Sanitary_Mini_Filter_Leaflet_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/SGH_Sanitary_Filter_Housing_Leaflet_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://acprodbponlinebcc5.blob.core.windows.net/bp-public-files/bp_editor_div_mgs/SalesMarketing/SVH-Sanitary-Venting-Housing-EN_MET.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/zrzt-30-50-vsd-plus.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/Theoretical%20study%20on%20energy%20efficiency%20of%20screw%20blowers%20compared%20to%20rotary%20lobe%20blowers.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/local-countries/united-states/documents/Atlas%20Copco%20GAP%20CO2_CCUS.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/2025-updated-brochures-for-web/GAP_CCUS_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/2025-updated-brochures-for-web/25-0941-ENS_Carrier%20LNG%20Marine_LR.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/liquid-ring-vacuum-pumps/aw-range/aw-range/awc/lr-files/AWC%2025-350-A_Datasheet_4P_EN_2020_LR.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/liquid-ring-vacuum-pumps/aw-range/aw-range/awc/lr-files/AWC-series-datasheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.atlascopco.co.uk/content/dam/atlas-copco/construction-technique/portable-energy/documents/5_specialty_portable/twinair/Twinair-brochure-english.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/gas-and-process/documents/new-folder/AC%20GAP%20Marine%20Fuel%20Systems%20LR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/liquid-ring-vacuum-pumps/aw-range/aw-range/awd/lr-files/6996004900-AWD-A-Datasheet-EN-Web.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/liquid-ring-vacuum-pumps/aw-range/aw-range/awd/lr-files/6996%200046%2000%20AWD_series_datasheet_2015_1203.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/compressors/g-2-7-vsd/g-2-7-vsd-leaflets/G2-7VSD_G2-7_G7L-15_G15L-22_montecchio_leaflet_EN_2935086943.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/compressors/g-2-7-fixed-speed-2024/G%202-7_datasheet_EN_2024.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/compressors/brendola/G2-7_English.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/vacuum-technique/industrial-vacuum/products/liquid-ring-vacuum-pumps/aw-range/aw-range/awl/lr-files/6996-0044-00-AWL_series_datasheet_2017_0913.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 121,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.atlascopco.com/en-uk/construction-equipment/products/mobile-air-compressors/diesel-powered/drillair-stv",
+   "name": "High-performance mobile air compressors for drilling",
+   "rows": 47,
+   "matched": false,
+   "fields": [
+    "breaker",
+    "genset_type",
+    "noise",
+    "ambient",
+    "brand",
+    "dimensions",
+    "weight",
+    "tank"
+   ]
+  },
+  {
+   "url": "https://www.atlascopco.com/en-uk/construction-equipment/products/energy-storage-systems/medium",
+   "name": "Container Energy Storage Systems",
+   "rows": 39,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "breaker",
+    "power",
+    "fuel_100",
+    "noise",
+    "weight",
+    "battery",
+    "ambient",
+    "voltage",
+    "frequency",
+    "current",
+    "dimensions",
+    "power_factor",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://www.atlascopco.com/en-uk/construction-equipment/products/energy-storage-systems/small",
+   "name": "Canopy Energy Storage Systems",
+   "rows": 35,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "breaker",
+    "power",
+    "fuel_100",
+    "noise",
+    "weight",
+    "voltage",
+    "frequency",
+    "battery",
+    "current",
+    "ambient",
+    "dimensions",
+    "power_factor"
+   ]
+  }
+ ],
+ "status": {
+  "200": 1986,
+  "403": 2,
+  "404": 43,
+  "429": 1
+ },
+ "refusals": [
+  {
+   "url": "https://1106.vacuumshop.atlascopco.com/en/GBP/Catalog/Spares/c/spares?utm_source=web&utm_medium=prod&utm_campaign=vin_webtoshop&utm_content=cta_button",
+   "why": "HTTP 403 (PDF)"
+  },
+  {
+   "url": "https://1106.vacuumshop.atlascopco.com/en/GBP/Catalog/Oils-%EF%BC%86-Lubricants/c/oils_and_lubricants?utm_source=web&utm_medium=prod&utm_campaign=vin_webtoshop&utm_content=cta_button",
+   "why": "HTTP 403 (PDF)"
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/specialty-rental/documents/air/35-bar-twinair-2800-and-y35/Leaflet_35bar_compressed_air_English.pdf",
+   "why": "HTTP 429 (PDF)"
+  }
+ ],
+ "robotsSkipped": 89,
+ "webNewCodes": 34,
+ "webNewExamples": [
+  "DT60EVO",
+  "DT100EVO",
+  "DT200EVO",
+  "RATEDVOLTAGE50HZ1",
+  "RATEDCAPACITY25C",
+  "NOMINALVOLTAGE50HZ1",
+  "ENERGYAUTONOMY0",
+  "ESSRATEDPOWER25C",
+  "ESSRATEDPOWER40C",
+  "RATEDFREQUENCY1",
+  "RATEDVOLTAGE2",
+  "GHS1202VSD"
+ ],
+ "maybeLinks": 121,
+ "productFieldPages": {
+  "breaker": 36,
+  "genset_type": 59,
+  "noise": 74,
+  "ambient": 38,
+  "brand": 28,
+  "dimensions": 43,
+  "weight": 38,
+  "tank": 16,
+  "power": 13,
+  "fuel_100": 22,
+  "battery": 65,
+  "voltage": 24,
+  "frequency": 36,
+  "current": 8,
+  "power_factor": 5,
+  "standards": 10,
+  "made_in": 33,
+  "fuel_75": 2,
+  "fuel_50": 4,
+  "fuel": 9,
+  "phases": 12,
+  "load_step": 1,
+  "iso8528_class": 1,
+  "overload": 2
+ },
+ "stopped": true,
+ "minutes": 109,
+ "done": true
+}

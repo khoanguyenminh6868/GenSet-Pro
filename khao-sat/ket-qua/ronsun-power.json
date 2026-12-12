@@ -1,0 +1,111 @@
+{
+ "id": "ronsun-power",
+ "at": "2026-12-12T14:42:37.772Z",
+ "sites": [
+  "https://www.ronsunpower.com/"
+ ],
+ "models": 5,
+ "have": {
+  "model": 5,
+  "power": 5,
+  "phases": 5,
+  "current": 5,
+  "fuel": 3
+ },
+ "perSite": [
+  {
+   "site": "https://www.ronsunpower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 3494,
+   "left": 404,
+   "why": "một địa chỉ có hơn 300 bộ lọc / phân trang",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 59,
+ "productPagesMatched": 5,
+ "ourModelsOnWeb": 5,
+ "tablePages": 59,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.ronsunpower.com/product/1000kw-1250kva-natural-gas-generator-set/17",
+   "name": "Products",
+   "rows": 15,
+   "matched": true,
+   "fields": [
+    "power",
+    "current",
+    "brand",
+    "fuel_100",
+    "frequency",
+    "phases",
+    "power_factor"
+   ]
+  },
+  {
+   "url": "https://www.ronsunpower.com/product/1000kw-1250kva-biogas-generator-set/33",
+   "name": "Products",
+   "rows": 15,
+   "matched": true,
+   "fields": [
+    "power",
+    "current",
+    "brand",
+    "fuel_100",
+    "frequency",
+    "phases",
+    "power_factor"
+   ]
+  },
+  {
+   "url": "https://www.ronsunpower.com/product/120kw---150kva-diesel-generator-set/80",
+   "name": "Products",
+   "rows": 14,
+   "matched": true,
+   "fields": [
+    "power",
+    "current",
+    "brand",
+    "fuel_100",
+    "frequency",
+    "phases",
+    "power_factor",
+    "voltage",
+    "genset_type"
+   ]
+  }
+ ],
+ "status": {
+  "200": 3494
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 59,
+  "current": 59,
+  "brand": 59,
+  "fuel_100": 59,
+  "frequency": 59,
+  "phases": 59,
+  "power_factor": 59,
+  "voltage": 23,
+  "genset_type": 34,
+  "overload": 1,
+  "noise": 12,
+  "load_step": 4,
+  "made_in": 2,
+  "standards": 2
+ },
+ "stopped": false,
+ "minutes": 87,
+ "done": true
+}

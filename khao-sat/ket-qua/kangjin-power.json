@@ -1,0 +1,113 @@
+{
+ "id": "kangjin-power",
+ "at": "2026-12-12T18:23:07.690Z",
+ "sites": [
+  "https://kangjinpower.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://kangjinpower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 340,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 17,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 11,
+ "pdf": [
+  {
+   "url": "https://kangjinpower.com/wp-content/uploads/2026/03/QSB6.7-M400-Operation-Manual-1.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 532854
+  },
+  {
+   "url": "https://kangjinpower.com/wp-content/uploads/2026/03/QSB6.7-M400-%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 712061
+  }
+ ],
+ "probes": 1,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://kangjinpower.com/products/6bta5-9-diesel-engine/",
+   "name": "6BTA5.9 Diesel Engine",
+   "rows": 16,
+   "matched": false,
+   "fields": [
+    "standards",
+    "power"
+   ]
+  },
+  {
+   "url": "https://kangjinpower.com/products/qsb6-7-diesel-engine/",
+   "name": "QSB6.7 Diesel Engine",
+   "rows": 12,
+   "matched": false,
+   "fields": [
+    "standards",
+    "power",
+    "weight",
+    "fuel_100"
+   ]
+  },
+  {
+   "url": "https://kangjinpower.com/products/6ltaa8-9-diesel-engine/",
+   "name": "6LTAA8.9 Diesel Engine",
+   "rows": 10,
+   "matched": false,
+   "fields": [
+    "standards",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 340
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 11,
+ "webNewExamples": [
+  "QSB67C13030",
+  "QSB67C15530",
+  "QSB67C21531",
+  "QSB67C22030",
+  "QSB67C26030",
+  "QSB67C26031",
+  "QSZ13C55030",
+  "QSB45C11030",
+  "QSB45C11031",
+  "QSB45C13030",
+  "QSB45C16030"
+ ],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "standards": 17,
+  "power": 17,
+  "weight": 1,
+  "fuel_100": 9,
+  "noise": 4,
+  "ambient": 4,
+  "load_step": 1,
+  "frequency": 2,
+  "voltage": 2,
+  "genset_type": 2
+ },
+ "stopped": false,
+ "minutes": 9,
+ "done": true
+}

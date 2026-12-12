@@ -1,0 +1,46 @@
+{
+ "id": "electra-molins",
+ "at": "2026-12-12T14:42:05.483Z",
+ "sites": [
+  "https://www.electramolins.com/"
+ ],
+ "models": 13,
+ "have": {
+  "model": 13,
+  "power": 13,
+  "fuel": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.electramolins.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 18,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 13,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 150,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "200": 18
+ },
+ "refusals": [],
+ "robotsSkipped": 150,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 159,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

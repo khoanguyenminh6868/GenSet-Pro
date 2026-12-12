@@ -1,0 +1,144 @@
+{
+ "id": "owell-generators",
+ "at": "2026-12-12T18:31:50.601Z",
+ "sites": [
+  "https://www.owellgenerators.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.owellgenerators.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 340,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 74,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 30,
+ "pdf": [
+  {
+   "url": "https://www.owellgenerators.com/wp-content/uploads/2025/09/2025092305093337.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 46018833
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://www.owellgenerators.com/wp-content/uploads/2025/09/2025092305093337.pdf",
+   "kind": "khac",
+   "err": "quá 30 MB"
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.owellgenerators.com/1500kva-baudouin-gas-generator-set-tailored-for-your-needs/",
+   "name": "1500KVA Baudouin Gas Generator Set – Tailored for Your Needs",
+   "rows": 21,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "frequency",
+    "breaker",
+    "battery",
+    "made_in",
+    "noise",
+    "weight",
+    "dimensions",
+    "voltage",
+    "current",
+    "power_factor",
+    "brand",
+    "phases"
+   ]
+  },
+  {
+   "url": "https://www.owellgenerators.com/two-cylinder-12kw-silent-diesel-generator/",
+   "name": "Two-Cylinder 12kW Silent Diesel Generator",
+   "rows": 12,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "voltage",
+    "phases",
+    "noise",
+    "power",
+    "tank",
+    "fuel",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.owellgenerators.com/portable-16kw-silent-diesel-generator/",
+   "name": "Portable 16kW Silent Diesel Generator",
+   "rows": 12,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "voltage",
+    "phases",
+    "noise",
+    "power",
+    "tank",
+    "fuel",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 340,
+  "404": 3
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 6,
+ "webNewExamples": [
+  "NOISELEVELAT7MDB",
+  "G12V190ZLDT2",
+  "G12V190ZLDT1",
+  "DC09320A",
+  "DC13320A",
+  "DC16320A"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 54,
+  "genset_type": 74,
+  "frequency": 24,
+  "breaker": 16,
+  "battery": 3,
+  "made_in": 1,
+  "noise": 62,
+  "weight": 28,
+  "dimensions": 55,
+  "voltage": 36,
+  "current": 1,
+  "power_factor": 27,
+  "brand": 1,
+  "phases": 30,
+  "tank": 29,
+  "fuel": 30,
+  "fuel_100": 9,
+  "ambient": 4,
+  "standards": 2,
+  "fuel_50": 1,
+  "load_step": 1,
+  "overload": 2
+ },
+ "stopped": false,
+ "minutes": 9,
+ "done": true
+}
