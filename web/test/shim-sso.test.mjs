@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 const SRC = fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "shim.js"), "utf8");
 const tick = () => new Promise((r) => setTimeout(r, 20));
 
-async function open({ signedIn = false, member = true, cookie = "", hash = "", session = {}, host = "bidding.247power.store" } = {}) {
+async function open({ signedIn = false, member = true, cookie = "", hash = "", session = {}, host = "bidding.247power.store", lateBody = false } = {}) {
   const seen = { oauth: [], gates: [], urls: [], reloads: 0, wipes: 0, cookies: [] };
   const storage = (init) => {
     const m = new Map(Object.entries(init));
@@ -19,17 +19,19 @@ async function open({ signedIn = false, member = true, cookie = "", hash = "", s
   const ss = storage(session), clicks = {};
   const query = { select: () => query, eq: () => query, then: (a, b) => Promise.resolve({ data: member ? [{ email: "a@b.c", role: "member" }] : [] }).then(a, b) };
   const win = {};
+  const body = { appendChild: (e) => seen.gates.push(e.innerHTML) };
+  const onLoaded = [];
+  const document = { readyState: lateBody ? "loading" : "complete", addEventListener: (_, fn) => onLoaded.push(fn), getElementById: () => null,
+    get cookie() { return cookie; }, set cookie(v) { seen.cookies.push(v); },
+    createElement: () => ({ innerHTML: "", querySelector: (q) => ({ textContent: "", addEventListener: (_, fn) => { clicks[q] = fn; } }) }),
+    body: lateBody ? null : body };
   const ctx = vm.createContext({ window: win,
     supabase: { createClient: () => ({ from: () => query, rpc: () => Promise.resolve(), auth: {
       getSession: async () => ({ data: { session: signedIn ? { access_token: "t", user: { email: "a@b.c" } } : null } }),
       signInWithOAuth: async (o) => { seen.oauth.push(o); return { error: null }; }, signOut: async () => {},
     } }) },
     fetch: async () => new Response(JSON.stringify({ url: "https://x.supabase.co", anonKey: "k" })),
-    localStorage: storage({}), sessionStorage: ss,
-    document: { readyState: "complete", addEventListener() {}, getElementById: () => null,
-      get cookie() { return cookie; }, set cookie(v) { seen.cookies.push(v); },
-      createElement: () => ({ innerHTML: "", querySelector: (q) => ({ textContent: "", addEventListener: (_, fn) => { clicks[q] = fn; } }) }),
-      body: { appendChild: (e) => seen.gates.push(e.innerHTML) } },
+    localStorage: storage({}), sessionStorage: ss, document,
     history: { replaceState: (a, b, u) => seen.urls.push(u) },
     navigator: { userAgent: "node", storage: {} },
     location: { origin: "https://" + host, hostname: host, pathname: "/", hash, reload() { seen.reloads++; } },
@@ -37,8 +39,16 @@ async function open({ signedIn = false, member = true, cookie = "", hash = "", s
     console, crypto: globalThis.crypto, TextEncoder, Response, setTimeout, clearTimeout, AbortController, Intl, URL, URLSearchParams, JSON });
   vm.runInContext(SRC, ctx);
   await tick();
-  return { seen, win, clicks, ss: ss.m };
+  const bodyReady = async () => { document.body = body; document.readyState = "interactive"; onLoaded.forEach((fn) => fn()); await tick(); };
+  return { seen, win, clicks, ss: ss.m, bodyReady };
 }
+
+test("kiểm phiên xong trước khi trang có <body> → chờ rồi vẫn hiện nút đăng nhập (không để trang trống)", async () => {
+  const { seen, bodyReady } = await open({ lateBody: true, session: { gbSsoAt: Date.now() } });
+  assert.equal(seen.gates.length, 0);
+  await bodyReady();
+  assert.match(seen.gates[0], /Đăng nhập bằng Google/);
+});
 
 test("chưa đăng nhập → hỏi Google ngầm, kèm email gợi ý; không hiện nút, không xoá bản trên máy", async () => {
   const { seen } = await open({ cookie: "x=1; tq_google=a%40b.c", hash: "#goi/IB1" });
