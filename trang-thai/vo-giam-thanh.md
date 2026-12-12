@@ -1,8 +1,7 @@
 # vo-giam-thanh (phiên con, 3 PR nháp, Khoa duyệt 12/12/2026)
-- Cập nhật: 2026-12-12 ~14:40 UTC (giờ máy). XONG cả ba PR, dừng.
-- PR 1 #1515 (chữ): XONG, CI xanh, đã được merge vào main (acfe9a21).
-- PR 2 #1519 (đọc 4 bố cục): XONG, CI xanh, nháp. Nhánh `claude/vo-giam-thanh-doc`, đầu fd7ba67b (gộp main fae41787 + nhãn genset_type Khoa duyệt). +1.650 giá trị bản chuẩn, 0 mất.
-- PR 3 #1520 (Gợi ý theo đúng bản): XONG, nháp, base = nhánh PR 2. Nhánh `claude/vo-giam-thanh-goi-y`, đầu f75998a8. Top 30 main ↔ nhánh giống từng byte.
-- Báo cáo: `nghiem-thu/vo-giam-thanh.md`.
-- Câu chờ Khoa: 3 câu ở báo cáo (SV500 41149 kg; khối lượng cạnh ô container; 8 quy tắc tự đặt của PR 3).
-- Bị chặn: không. (Không gửi được tin về phiên điều phối: brief không có id.)
+- Cập nhật: 2026-12-12 ~15:40 UTC (giờ máy). XONG, DỪNG (theo điều phối 14:33Z).
+- PR 1 #1515 (chữ máy trần / máy có vỏ giảm thanh): đã merge vào main (acfe9a21).
+- PR 2 #1519 (đọc 4 bố cục + nhãn genset_type + dropspec SV500 builds: open): nháp, CI xanh (suppliers, web, spec-diff, server). Nhánh `claude/vo-giam-thanh-doc`, đầu 4d1e9bdd0b7a94bb554bd78a257d55419e21e1bd.
+- PR 3 #1520 (Gợi ý so đúng bản HSMT đòi; base = nhánh #1519): nháp, CI xanh (suppliers, server). Nhánh `claude/vo-giam-thanh-goi-y`, đầu 70bf18206f186c398397c0d839ee2ce428a0117f. Top 30 do-gop main ↔ nhánh giống từng byte.
+- Báo cáo: `nghiem-thu/vo-giam-thanh.md` (+ `.tsv`). Câu 1–3 Khoa đã quyết và đã làm; còn câu 4 (8 quy tắc tự đặt của PR 3, đề xuất giữ).
+- Bị chặn: send_message về điều phối bị từ chối (phiên cloud không được nhắn vào phiên trên máy Khoa); thông tin ở tệp này.
