@@ -1,7 +1,8 @@
 # keypower-ocr
-- 12/12/2026 ~08:05 UTC. DỪNG, CẦN PHIÊN MỚI (context ~45 %). Bàn giao: `nghiem-thu/keypower-ocr-ban-giao.md`.
-- Xong lõi giai đoạn 1: PR nháp #1483 (nhánh `ocr/keypower-sheets`, 4d9f888a), kết quả `ocr/keypower-run` (a2790c6e). Báo cáo `nghiem-thu/keypower-ocr-33.md`.
-- Đo 35 tờ: 1.065 ô nhận, soát mắt hết, 0 sai; IP 0 / 35 (trống).
-- CHƯA làm (tin điều phối 07:11 / 07:25): 13 tờ gốc chưa đo (trial.json), đọc đủ mọi ô, trang 3–4 BĐK, tách khung thành cấu hình cho NCC khác, bảng bù động cơ.
-- Chờ quyết: p762 (tờ KPX-I20P cho trang KPX-I25P), IP lấy từ web.
-- Bị chặn: xoá 5 nhánh `tmp/keypower-crops-*` (proxy 403) → nhờ xoá tay.
+- 12/12/2026 ~10:05 UTC. XONG giai đoạn 1 mở rộng (mục 1–5 của bàn giao), DỪNG chờ điều phối soát. Chưa chạy ~900 tờ còn lại.
+- PR nháp #1483 (nhánh `ocr/keypower-sheets`, đầu nhánh 3ea96a09, đã gộp main). Kết quả `ocr/keypower-run` 0d8a7af9 (48 JSON). KHÔNG merge.
+- Báo cáo `nghiem-thu/keypower-ocr-33-lan-2.md` (+ `-truong.tsv`, `.tsv`, `-dong-co-repo.tsv`).
+- 33 tờ gốc: 32 nhận (p762 không nhận), 1.469 ô + 11 câu cố định / tờ + IP từ web. Soát mắt mọi ô mới: 0 số sai. Có 3 ô chữ sai, đã thêm luật, bản cuối 0.
+- Khung tờ theo NCC: `suppliers/sheet-templates/<ncc>.json`; workflow chung `sheets-ocr.yml` (nhánh `ocr/<ncc>-run`).
+- Chờ quyết: hãng động cơ lưu VIẾT HOA (OCR không giữ chắc hoa / thường); ký hiệu ≤ ≥ ± theo hình nét; p492 PRP động cơ hãng 556 ↔ tờ 540.
+- Bị chặn: xoá 12 nhánh `tmp/keypower-crops-*` (proxy cấm xoá ref): 48945076678, 48946233451, 48946957995, 48947987658, 48948830969, 48951329255, 48953186607, 48954419688, 48954736456, 48954748266, 48957579563, 48957819122.
