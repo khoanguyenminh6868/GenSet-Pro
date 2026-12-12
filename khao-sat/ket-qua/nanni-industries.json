@@ -1,0 +1,1137 @@
+{
+ "id": "nanni-industries",
+ "at": "2026-12-12T14:50:15.331Z",
+ "sites": [
+  "https://www.nannienergy.com/"
+ ],
+ "models": 1,
+ "have": {
+  "model": 1,
+  "power": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.nannienergy.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 233,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 54,
+ "productPagesMatched": 1,
+ "ourModelsOnWeb": 1,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2024/10/Nanni_Brochure_10_2024_ENG.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 6877411
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01010B_N4.115-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 289556
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01011B_N4.140-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 287600
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01001B_N2.10-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 227345
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01002B_N2.14-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 243645
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2024/09/DGBXXC01179_EN_Q1100-8WM50-8CM50_9WM60-9CM60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 628898
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2026/09/DGBXXC01307_NOVA-SYSTEM.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1016764
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2025/11/DGBXXC01073B_T4.150_EVO3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4597560
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2025/11/DGBXXC01072B_T4.180_EVO3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3333120
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/brochure-MAN-SCR_en.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1698775
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/brochure-MAN-hybride_en.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2562853
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/i6-730.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 184903
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/i6-800.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 184686
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01003B_N3.21-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 311924
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01004B_N3.30-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 294711
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/DGBXXC01198A_EN_Q500-5CM50-5WM50.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 277471
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2025/11/DGBXXC01071B_T4.230_EVO3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3333744
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/V8-1000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 214443
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2025/07/V8-1120.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 162692
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/i6-850.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 144270
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/V8-1200.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 186497
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2025/11/T4_180_EVO3_07112025.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 403192
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2025/11/T4_150_EVO3_07112025-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 450053
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01005B_N4.38-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 233206
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2024/09/DGBXXC01180_EN_Q1100-8WT50-8CT50_9WT60-9CT60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 628967
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2025/11/DGBXXC01070B_T4.260_EV03.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3332582
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/V12-1400.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 186420
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/V12-1550.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 186515
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/V12-1650.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 183007
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/V8-1300.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 98786
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2025/11/T4_230_EVO3_07112025.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 398386
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/V12-1800.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 183139
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/DGBXXC01022-T8V.320.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 317643
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/DGBXXC01023-T8V.350.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 315504
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/DGBXXC01024-T8V.370.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 315613
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01006B_N4.40-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 275510
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2676-LE432.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 177509
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2676-LE435.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 179519
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2676-LE422.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 177422
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2676-LE425.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 179589
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2025/11/T4_260_EVO3_07112025-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 398674
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/V12-1900.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 180760
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2024/04/DGBXXC01024A_T8V.370_Z8V.370.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 346644
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01007B_N4.50-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 296441
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2868-LE422.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 214687
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2868-LE425.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 216835
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2868-LE443.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 272650
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/V12-2000.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 98532
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/DGBXXC01064B_N16.1000_CR3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 338165
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/DGBXXC01062B_N16.900_CR3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 335279
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/DGBXXC01057B_N16.1100_CR3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 337880
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/DGBXXC01063A-N16.1150-CR3-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1192436
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/DGBXXC01050B_N16.1200_CR3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 330445
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01008B_N4.65-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 237518
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2024/09/DGBXXC01181_EN_Q1500-10WM50-10CM50_12WM60-12CM60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 732216
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2024/09/DGBXXC01182_EN_Q1500-10WT50-10CT50_12WT60-12CT60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 732054
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2024/09/DGBXXC01183_EN_Q2400-18WM50-18CM50_20WM60-20CM60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 698471
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2024/09/DGBXXC01184_EN_Q2400-20WM50-20CM50-20SM50_23WM60-23CM60-23SM60-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 590036
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2024/09/DGBXXC01185_EN_Q2400-20WT50-20CT50-20ST50_23WT60-23CT60-23ST60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 545699
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2862-LE422.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 190449
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2862-LE428.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 114774
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2862-LE432.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 190436
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2862-LE435.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 104301
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2862-LE438.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 114850
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2862-LE469.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 115046
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2862-LE463.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 190791
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01009B_N4.80-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 526994
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2676-LE461.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 176696
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2676-LE451.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 176785
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2676-LE441.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 176969
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2676-LE421.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 177002
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2676-LE424.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 179015
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2862-LE466.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 104307
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01026B_N5.160_CR2-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 289661
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01027B_N5.180_CR2-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 290152
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DFRXXC01034B_N6.285_CR2-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 239124
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01035B_N6.325_CR2-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 242437
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01028B_N5.200_CR2-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 283607
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01036B_N6.360_CR2-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 242842
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01038B_N9.330_CR2-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 271267
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01039B_N9.380_CR2-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 263931
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01040B_N9.430_CR2-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 268432
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01029B_N5.230_CR2-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 288410
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01037B_N6.405_CR2-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 241150
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01041B_N9.510_CR2-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 266255
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/DGBXXC01056B_N13.700_HD_CR3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 305738
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/DGBXXC01053B_N13.700_CR3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 261991
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/DGBXXC01054B_N13.750_CR3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 262989
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/DGBXXC01048B_N13.800_CR3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 272881
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01055B_N6.250_CR2-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 239004
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/11/DGBXXC01042B_N9.600_CR2-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 263342
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2024/01/DGBXXC01059-N13.900-CR3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 383187
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2026/01/data-sheet-D3872LE435.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 111549
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2026/01/data-sheet-D3872LE432.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 99640
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2026/01/data-sheet-D3872LE421.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 111304
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2026/01/data-sheet-D3872LE424.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 106992
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2026/01/data-sheet-D3872LE433.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 100512
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2026/01/data-sheet-D3872LE427.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 102897
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/DGBXXC01049B_N13.930_CR3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 271320
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2868-LE421.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 214056
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2868-LE424.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 216149
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2862-LE483.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 97179
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2862-LE437.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 114784
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2862-LE421.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 190014
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2862-LE427.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 114330
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2862-LE441.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 105159
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2862-LE444.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 192113
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2862-LE447.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 114464
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2024/09/DGBXXC01186_EN_Q3300-23WM50-23CM50-29WM60-29CM60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 811047
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2024/09/DGBXXC01187_EN_Q3300-23WT50-23CT50-29WT60-29CT60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 809974
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/D2862-LE489.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 100828
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2024/09/DGBXXC01184_EN_Q2400-20WM50-20CM50-20SM50_23WM60-23CM60-23SM60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 545522
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2024/09/DGBXXC01188_EN_Q3600-30WM50-30CM50_37WM60-37CM60-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1129620
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2024/09/DGBXXC01189_EN_Q3600-30WT50-30CT50_37WT60-37CT60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1130702
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2024/09/DGBXXC01190_EN_Q3800-36WM50-36CM50.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1128355
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2024/09/DGBXXC01191_EN_Q3800-36WT50-36CT50_converted.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1128220
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2024/09/DGBXXC01188_EN_Q3600-30WM50-30CM50_37WM60-37CM60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1129610
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2025/02/DGBXXC01192_EN_Q4500-45ST50-45WT50_47ST60-47WT60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1960735
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2025/02/DGBXXC01193_EN_Q4500-60ST50-60WT50_70ST60-70WT60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1896062
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2025/02/DGBXXC01194_EN_Q4500-75ST50-75WT50_80ST60-80WT60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1894788
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2025/02/DGBXXC01195_EN_Q4500-85ST50-85WT50_98ST60-98WT60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1895148
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2025/02/DGBXXC01196_EN_Q6800-100ST50-100WT50_106ST60-106WT60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1661372
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2024/08/DGBXXC01197A_EN_Q6800-125ST50-125WT50_125ST60-125WT60.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1645085
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2025/08/DGBXXC01400_Tier-II-Q12000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 912077
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2025/08/DGBXXC01401_Tier-III-Q12000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 891235
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2025/08/DGBXXC01402_Tier-II-Q24000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1450600
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2025/08/DGBXXC01403_Tier-III-Q24000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1400271
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2026/09/DGBXXC01404_Tier-II_50Hz-Q30000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 259858
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2026/09/DGBXXC01406_Tier-III_50Hz-Q30000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 276455
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2026/09/DGBXXC01405_Tier-II_60Hz-Q30000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 258593
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2026/09/DGBXXC01407_Tier-III_60Hz-Q30000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 274353
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2025/12/DGBXXC13001-SI-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 368318
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/V12-1400.pdf",
+   "kind": "to-may",
+   "from": "https://nannienergy.com/product/v12-1400/",
+   "size": 186420,
+   "pages": 3,
+   "producer": "GPL Ghostscript 9.10",
+   "creator": "PDFCreator Version 1.7.3",
+   "fonts": 4,
+   "chars": 3514,
+   "perPage": 1171,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power",
+    "fuel_100",
+    "fuel_50",
+    "phases",
+    "standards",
+    "dimensions",
+    "weight",
+    "noise"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "bore",
+     "disp",
+     "compr",
+     "fuel",
+     "cyl",
+     "cooling",
+     "oil",
+     "fuelsys",
+     "start",
+     "dims",
+     "weight"
+    ],
+    "producer": "GPL Ghostscript",
+    "sig": "0577a2ab"
+   }
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2023/08/V12-1550.pdf",
+   "kind": "to-may",
+   "from": "https://nannienergy.com/product/v12-1550/",
+   "size": 186515,
+   "pages": 3,
+   "producer": "GPL Ghostscript 9.10",
+   "creator": "PDFCreator Version 1.7.3",
+   "fonts": 4,
+   "chars": 3517,
+   "perPage": 1172,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power",
+    "fuel_100",
+    "fuel_50",
+    "phases",
+    "standards",
+    "dimensions",
+    "weight",
+    "noise"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "bore",
+     "disp",
+     "compr",
+     "fuel",
+     "cyl",
+     "cooling",
+     "oil",
+     "fuelsys",
+     "start",
+     "dims",
+     "weight"
+    ],
+    "producer": "GPL Ghostscript",
+    "sig": "0577a2ab"
+   }
+  },
+  {
+   "url": "https://nannienergy.com/wp-content/uploads/2024/10/Nanni_Brochure_10_2024_ENG.pdf",
+   "kind": "catalogue",
+   "from": "https://nannienergy.com/",
+   "size": 6877411,
+   "pages": 36,
+   "producer": "GPL Ghostscript 9.55.0",
+   "creator": "Adobe InDesign 19.2 (Macintosh)",
+   "fonts": 9,
+   "chars": 18624,
+   "perPage": 517,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "phases",
+    "frequency",
+    "genset_type",
+    "noise",
+    "fuel_100",
+    "made_in",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "eff",
+     "phase",
+     "engPower",
+     "start",
+     "disp",
+     "cyl",
+     "fuel",
+     "asp",
+     "aircool",
+     "speed",
+     "emission",
+     "weight"
+    ],
+    "producer": "GPL Ghostscript",
+    "sig": "d11c3feb"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://nannienergy.com/nanni-launches-q30000-marine-generator-range-for-superyachts-megayachts-and-commercial-vessels/",
+   "name": "Nanni launches Q30000 marine generator range for superyachts, megayachts and commercial vessels",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "frequency"
+   ]
+  },
+  {
+   "url": "https://nannienergy.com/product/v12-1400/",
+   "name": "V12-1400",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://nannienergy.com/product/v12-1550/",
+   "name": "V12-1550",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 233
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "frequency": 1,
+  "dimensions": 53,
+  "weight": 53,
+  "fuel_100": 11
+ },
+ "stopped": false,
+ "minutes": 10,
+ "done": true
+}

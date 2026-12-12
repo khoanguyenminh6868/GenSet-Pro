@@ -1,0 +1,115 @@
+{
+ "id": "hutai-fujian",
+ "at": "2026-12-12T15:00:21.616Z",
+ "sites": [
+  "http://hutaifdj.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "http://hutaifdj.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 411,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 304,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 8,
+ "pdf": [],
+ "probes": 1,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://hutaifdj.com/products_98/974.html",
+   "name": "10KW 小型汽油发电机 家用商用停电应急户外备用供电设备-互泰发电机",
+   "rows": 13,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "power",
+    "voltage",
+    "frequency",
+    "tank",
+    "weight",
+    "dimensions",
+    "noise",
+    "fuel_100"
+   ]
+  },
+  {
+   "url": "http://hutaifdj.com/products_98/973.html",
+   "name": "110/220V两相发电机 8kw 8000W 小型汽油发电机 家用工地露营应急备用电源-互泰发电机",
+   "rows": 13,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "genset_type",
+    "power",
+    "frequency",
+    "tank",
+    "weight",
+    "dimensions",
+    "noise",
+    "fuel_100"
+   ]
+  },
+  {
+   "url": "http://hutaifdj.com/products_98/972.html",
+   "name": "8000W 8KW便携汽油发电机 单相小型户外停电应急供电设备-互泰发电机",
+   "rows": 13,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "power",
+    "voltage",
+    "frequency",
+    "tank",
+    "weight",
+    "dimensions",
+    "noise",
+    "fuel_100"
+   ]
+  }
+ ],
+ "status": {
+  "200": 411,
+  "404": 21
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "genset_type": 304,
+  "power": 304,
+  "voltage": 283,
+  "frequency": 283,
+  "tank": 282,
+  "weight": 282,
+  "dimensions": 282,
+  "noise": 282,
+  "fuel_100": 282,
+  "phases": 4,
+  "power_factor": 279,
+  "fuel": 4,
+  "standards": 56,
+  "overload": 1,
+  "current": 278,
+  "brand": 274,
+  "freq_regulation": 274,
+  "ambient": 274,
+  "battery": 274
+ },
+ "stopped": false,
+ "minutes": 11,
+ "done": true
+}

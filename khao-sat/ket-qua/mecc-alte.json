@@ -1,0 +1,3695 @@
+{
+ "id": "mecc-alte",
+ "at": "2026-12-12T15:11:18.795Z",
+ "sites": [
+  "https://www.meccalte.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.meccalte.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 49,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 178
+  }
+ ],
+ "productPages": 3,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 3,
+ "pdf": [
+  {
+   "url": "https://www.meccalte.com/downloads/COVID_19_Statement.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 949399
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MxK_Manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 10576106
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Manuale_MxK_IT.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 10442832
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MxK_Manual_FR.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 10531328
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MxKs_CANBus_Tech_Guide_Eng.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2227481
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MA0823_Mecc_Alte_App.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 9355385
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Manuale_DSR_EN.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2977686
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Manuale_DSR_IT.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2848464
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DSR_Digitalregler_DE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 3348208
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Manuale_DER1_EN.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1742371
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Manuale_DER1_IT.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1769653
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DER1_Digitalregler_rev06_DE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 3704200
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Manual_DER2_EN.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 4172820
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Manuale_DER2_IT.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 4166275
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Manual_DER2_DE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 4928031
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/meccalte_decs150_manual_en.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 8414552
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/meccalte_decs150_manual_ru.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 6481666
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/meccalte_decs150_manual_es.PDF",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 8386898
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ASR_Manual_Rev05.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 989329
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/regulators.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1887931
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/regulators_de.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1129180
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/P_Term_Manual_rev2.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1710693
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/parallel_manual_PD500.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 4205271
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/PD500_parallel_manual_rev05_DE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 3672471
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Usb2DxR_03.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 3086359
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/USB2DxR_DE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 3748833
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DI_Visual_Manual_rev00.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1859169
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Modbus_Guide_rev00.PDF",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 994738
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/rcm2_rev05.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 670271
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/RCM_2_deutsch_2006.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 277576
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/LDC_eng_R02.PDF",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 603534
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/LDC50_eng_R00.PDF",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 585801
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/rt.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 428534
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/REGOL_RT_DC_.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 730815
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Mercurio_Manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2852506
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/INVERTER_MANUAL.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1328718
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Man_ECP3_rev04.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 4213671
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECP_C_EN.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 22607984
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECP_C_DE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 22650298
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECP_C_FR.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 22953173
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECP_C_ES.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 22926859
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECP_C_AR.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 22489240
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECO_C_EN.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 24875657
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECO_C_FR.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 25252332
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECO_C_DE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 25189884
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECO_C_ES.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 25237343
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECO_C_AR.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 25098718
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECO_C_RU.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 26172831
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Series_ECP_EN.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 15760068
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Series_ECP_PT.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 15744848
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECO_EN.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 29629744
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECO_DE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 30071655
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECO_ES.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 30222206
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECO_PT.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 30364731
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECO_FR.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 30176981
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECO_AR.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 29756989
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECO_RU.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 30276957
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/NPE_C_EN.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 29405758
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/NPE_C_DE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 29701956
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/NPE_C_ES.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 29864822
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/NPE_C_FR.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 29895063
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Man_hco_hcp_rev04.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2069669
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/man_ecso_rev04.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1697657
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAOMAPPA27___ECO47_LV___Installation__Use_and_Maintenance_Manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 3070761
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAOMAPPA023_Manual_ECO43_46_MV_HV.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 9997032
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ECO43_46_MV_HV_ES.pdf.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 15587017
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAOMAPPA022_Manual_ECO47_49_MV_HV.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 7893419
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Manuale_ECO46_49_HV_MV_RU.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 7712019
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU6125_PTO_Manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 5649702
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Manu_ecsp_zanardi_0313.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2162175
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Man_TE_01.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1403648
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Heater_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4043669
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Heater_ES.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4099385
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Heater_PT.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4091801
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Heater_DE.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4054143
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Heater_FR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4066283
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Heater_RU.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4058335
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/PD500_Retrofitting.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2869149
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/SW_EN.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 12684847
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/SW_DE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 12845631
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/SW_ES.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 12950597
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/SW_FR.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 12866820
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/SF_EN.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 14640968
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/SF_DE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 14868548
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/SF_ES.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 14914492
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/SF_FR.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 14873041
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/TF_EN.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 14748101
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/TF_DE.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 14904347
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/TF_ES.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 15015728
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/TF_FR.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 14976371
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/man_spe_rev00.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 977097
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/LT3N_EN.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 9270825
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MANUALE_PE_28_.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 4540877
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Man_BTP3.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1017823
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Manu_ctp3_zan_rev03_13.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1197482
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MANUALE_ATO_ATEB_28_32.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 4942144
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/man_eogen.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1362973
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/PW2_EL.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 745532
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MANUALE_HM1rev12.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 537151
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MANUALE_PW2_3.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1207098
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Manual_PW3_SCR.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2555021
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MANUALE_EPW345_m.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2146300
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MANUAL_AL3A.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1468059
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/PMG_INV_DC.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 6095970
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU7703_Controller_Catalogue_Update_3.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2331767
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/SMARTCLOUD_Technical_Manual_EAAM086702EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 5162811
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/GC250_User_Manual___EAAM057703EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1197383
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/GC315_GC400_User_Manual___EAAM045503EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1384667
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/GC315_Remote_User_Manual___EAAM075101EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1004706
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/GC315Link_GC400Link_User_Manual___EAAM051206EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1225766
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/GC600_User_Manual___EAAM055704EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1225720
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/GC600_Remote_User_Manual___EAAM076900EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1047036
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/BTB200_User_Manual___EAAM059601EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1144759
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DST4602__All_Models__User_Manual___EAAM051100EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1272606
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ATS115_User_Manual___EAAM048103EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1689776
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DC250_User_Manual___EAAM075501EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1104007
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/RN200_User_Manual___EAAM072501EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1087192
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MP250_User_Manual___EAAM067801EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 755605
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MC400_User_Manual_EAAM089200EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1176064
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/CL100_User_Manual_EAAM087300EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 4849392
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Dance_User_Manual___EAAM044401EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1532023
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/REWIND3_User_Manual___EAAM069702EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1983585
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DITHERM_User_Manual___EAAM035205EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 982055
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DIGRIN_User_Manual___EAAM035507EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1164961
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DIVIT_User_Manual___EAAM036904EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1128117
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DANOUT_User_Manual___EAAM037301EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1357322
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DITEL_User_Manual___EAAM076001EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1271594
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/SS3_User_Manual___EAAM078400EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 16331206
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DIPOT_User_Manual___EAAM024505EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 859167
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DIRES_User_Manual___EAAM015806EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 630798
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/GC250_Technical_Manual_EAAM057621EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 4384679
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/GC250_Technical_Manual_EAAM057621DE_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 4466101
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Technical_Manual___PTO250__EAAM088601EN_.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2496956
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Technical_Manual___PTO250__EAAM088601EN__fr_FR.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 3371465
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/EAAM045629EN.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 6222089
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/EAAM060810EN.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 3927330
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/GC600M_Technical_Manual_EAAM052222EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 5915142
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/GC600_GC200_NEPTUNE_Technical_Manual_Supplement_EAAM068503EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1609681
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/GC800_Technical_Manual_EAAM083103EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 7732990
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/GC800_HMI_Technical_Manual_EAAM082901EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 5174892
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MC200_Technical_Manual_EAAM058713EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 6687636
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/BTB200_Technical_Manual___EAAM059503EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 3545536
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DST4602__All_Models__Technical_Manual___EAAM039133EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 6812938
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ATS115_Technical_Manual___EAAM047510EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2924015
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DC250_Technical_Manual_EAAM075410EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 3509329
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/HS315_Technical_Manual_EAAM058630EN.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 6067076
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/RN200_Technical_Manual___EAAM072404EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 3165498
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MP250_Technical_Manual___EAAM067301EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1964247
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/CANBRIDGE_Technical_Manual___EAAM036603EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1404699
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Parallel_Function_Manual___EAAM046518EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2174653
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/PLC_Environment_description___EAAM041221EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2026513
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/D_PRO_Technical_Manual___EAAM050906EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1781773
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU5192_uCharge_Installation_and_Operating_Instructions.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 214084
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU5192_sCharge_Installation_and_Operating_Instructions.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 281093
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU6596_fCharge_Installation_and_Operating_Instructions.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 511915
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU6633_Insulation_System_Guide_Update_12.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3093525
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU4148_PP_Insulation_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1025381
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU4397_French_MAPP_Insulation_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2772372
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Thermal_Probes_Heater.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1841248
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Shaft_Stiffness.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 661904
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU2673_European_Grid_Codes.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1514023
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU5528_Controller_Catalogue.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 4968036
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU3498_Zanardi_PMG_Leaflet.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3251062
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/IP55_IC616_611.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 7860803
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Mecc_Alte_PMG_Z_Fold_leaflet.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2041430
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU5397_Counterfeit_Leaflet_6pp.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4522096
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Short_Circuit_Bulletin.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 632572
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MA0308_Bulletin_ECO40C.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 231881
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MA0605_Bulletin_IP.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 727731
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU4256_RoHS3_Bulletin.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 297351
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU4447_EMC_Bulletin.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 284148
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU7703_New_Battery_Charger_Range_3.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 7538965
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU7668_PCS_Brochure_3.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1908729
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU7668_ONE_Platform_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6985620
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU7668_Inverter_Datasheet_2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 268664
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU7668_BESS_200_Datasheet_2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2377355
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU7543_T_Type_Brochure_2.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 5474893
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU7437_PMG_Brochure_6.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 8836068
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU7031_MxK_Product_Launch_Leaflet_10_PUBLIC.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3311142
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/InverterONE_InvDS_BESSDS_.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 6610132
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU7095_Industrial_ONE___1_pager_3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 382358
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU7044_Bauma_Press_Pack_2025___Rental_page_7.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 471372
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU7099_The_Lighting_ONE_One_Page_PDF_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 291480
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU7044_Bauma_Press_Pack_2025___Hybrid_page_3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 702638
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU7044_Bauma_Press_Pack_2025___Mobile_page_6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 294257
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/4718___Mecc_Alte_flyer.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3173169
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU3767_Corporate_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2084124
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU3767_Industrial_Alternator_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 12528008
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU3767_Power_Products_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 6163688
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU3767_Portable_Alternator_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 24666304
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU3767_Zanardi_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 4090145
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU3767_Irrigation_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 17093324
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU5973_Marine_Alternator.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 34207340
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU3767_Rail_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 906510
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU3767_Telecoms_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 25489668
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU3767_400Hz_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 13703955
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU3767_PTO_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 9647530
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Mecc_Alte_C_Type_brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 3496647
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU4351_PP_ECO43_ECO47_leaflet_MEE2019.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 5517106
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU4026_DECS_150_Digital_Excitation_Control_System_Leaflet_3b.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2307348
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ESG_Report_2024_KK.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3258975
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/D01_2025.02.14_Politica_HSE_Sostenibilit___ENG_signed.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 230998
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/2022_11_15_Politicy_Politica_dual_language.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 156519
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Reference_standards_list.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 179957
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/HSE_Policy_VECO.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 215536
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Quality_Policy_VECO.PDF",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 189555
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ISO_9001_2015_MECC_IQNET.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 154803
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ISO_9001_2015_MECC_RINA.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 580712
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ISO_9001_2015_IQNET_MAHL.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 155131
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/CERT_2026.11_MECC_ALTE__________.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 254919
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/iso_9001_iqnet_veco.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 155005
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ISO_9001_RINA_VECO.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 539829
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ISO_14001___RINA___MECC_ALTE.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 928339
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ISO_14001_2015_VECO.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 580045
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/1492761642_ISO_14001___IQNET___MECC_ALTE.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 155081
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/IQNET_ISO_14001_2015_VECO.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 664392
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/CERT_RINA_MECC_45001.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 763340
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/IQNET_45001_2018_MASPA.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 390133
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ISO45001_VECO.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 1094451
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/IQNET_ISO45001_VECO.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 2098992
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/UL.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 155986
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/UL_Certificate_Listed.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 135001
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/UL_Listed_HV.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 370452
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/UL_certificate_for_series_C.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 113423
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Certificate_of_Compliance_NPE32C.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 242409
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/UL_Certificate_for_portable.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 246944
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/UL_LT3.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 162299
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/CSA_portable.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 98172
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/PDA_MASPA.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 1820962
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/PDA_certificate.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 1796544
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/66172_BV.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 500807
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/66171_A1_BV.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 542722
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/32147_C0_BV.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 573686
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/SMS_W_II_7046.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 532349
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/BV_MODE1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 531427
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/29021_B0_BV.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1173209
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/SMS.W.II._139290_A.0.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 531231
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/TAA000039X.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 190034
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/TAE000017N_revision2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 350595
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DNV_Type_Approval_GC600_MC200.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 205070
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/CRS_meccalte.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 1196247
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MECC_ALTE_ADNOC_APPROVAL_LETTER.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 276109
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/RINA_TAC.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 707295
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/s15w.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1272495
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/s16w.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1745254
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/S16W_HD.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2314411
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/s20w.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2364950
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/s16f.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1107932
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/S20F_P_TYPE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4403677
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ES16F.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1228841
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ES20F_P_TYPE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 8259256
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/T16F.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2164445
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/T20F_P_TYPE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4769739
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ET16F.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1152469
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ET20F_P_TYPE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4725439
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/SA20.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1477115
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/LT3N_2pole.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1558747
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/LT3N_4pole.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2903219
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/LT3N_DF_4pole.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2643749
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ECP3_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1401216
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ECP28_C_2pole.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2403278
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ECP32_C_2pole.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2819688
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ECO_46_6_pole.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 621635
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ECP34_A_2pole.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1725158
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/HCP3_14.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 694798
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/HCP32_20.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2718376
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/HCP34_20.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1670085
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/HCP34_24.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1711088
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/HM1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1231209
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/PW2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 688331
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/scheda_tecnica_depliant_PW2_EL.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 203767
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/PW3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 396235
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/PW3_SCR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 89753
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/EPW3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 719402
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/EPW4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1198333
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/EPW5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 880119
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/BTP3_2_.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1224183
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ATO_28_2p.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 190600
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/scheda_tecnica_depliant_CTP3_2P.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 441810
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/scheda_tecnica_depliant_ECSP_28_2P_.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 136552
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/scheda_tecnica_depliant_PE_28.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 322662
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/BTP3_4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1225169
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ATO_28_4p.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 191515
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/CTP3_4_POLI.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1004404
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ECSP28_4_POLI.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 907860
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ECSP32_4_POLI.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1780733
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/AL3_A__.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 465792
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/AL3_A_60hz.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 455490
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/AL16_20.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 458267
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/AL28_28_A_.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 889650
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU7134_GC800_Controller_Datasheet_Initial_Style_9.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2960750
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MM_MeccAlte_MEC1275.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 556775
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ControllersTechDataSheets_GC250_GC250Plus_v10.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4725567
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ControllersTechDataSheets_DC250.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 464337
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU7134_GC315_Controller_Datasheet_3_WEB.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1933674
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ControllersTechDataSheets_GC400.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 546818
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ControllersTechDataSheets_GC600.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 683445
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ControllersTechDataSheets_GC600M__Neptune_.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 456477
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ControllersTechDataSheets_HS315.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 412468
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ControllersTechDataSheets_RN200.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 812142
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ControllersTechDataSheets_MC200.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ControllersTechDataSheets_MC400.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ControllersTechDataSheets_BTB200.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU6604_Controller_Datasheets___ATS115_3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU6604_Controller_Datasheets___DST4602_Evolution__3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU6604_Controller_Datasheets___DST4602_Remote_2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU6604_Controller_Datasheets___Dance_2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU7122_CL100_Datasheet_2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU6604_Controller_Datasheets___Ditherm_5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU6604_Controller_Datasheets___Digrin_5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU6604_Controller_Datasheets___Divit_5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU6604_Controller_Datasheets___Danout_5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU6604_Controller_Datasheets___Ditel_5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU7703_pCharge_Tech_Sheet_3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU5192_uCharge_Tech_Sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU5192_sCharge_Tech_Sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU6596_fCharge_Tech_Sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU5192_SmartCharge_Tech_Sheet.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU5192_SmartCharge_DC120_LC__Tech_Sheet.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/PROCEDURA_WBL_MeccAlte.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/PROCEDURA_WBL_Comeccfin.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/PROCEDURA_WBL_Veco.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/CodiceEticoMecc-en.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/CodiceEticoCMF-en.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/CodiceEticoVeco-en.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Terms_and_Conditions-Italia-ITA.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Terms_and_Conditions-EU-ENG.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Terms_and_Conditions-FR.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Terms_and_Conditions-DE-ENG.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Terms_and_Conditions-DE.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Terms_and_Conditions-ES.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Terms_and_Conditions-US.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Terms_and_Conditions-UK.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Terms_and_Conditions-China.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Terms_and_Conditions-India.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Terms_and_Conditions_AU.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Terms_and_Conditions_FA.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Quick_Selection_Guide_REV_8.1.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Quick_Guide_X_Type_Accessories.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/BROCHURE_DECS_150.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DNV_TAE000017N_revision1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/50919_A0_BV.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/32147_B0_BV.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/SMS_W_II__7046_B_0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/BV_Mecc_Alte_Mode_I_SMS.W.I._27248_A.0.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/RRR_TA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/BKI_Type_Approval.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU3767%20Mercurio%20Leaflet%20Landscape.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ES16W_HD.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/eogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Njorgen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU6876_Controller_Catalogue_Updates_v12025.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/uploads/MAU6596_fCharge_Tech_Sheet.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/uploads/MAU6596_fCharge_Installation_and_Operating_Instructions.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/CodiceEticoMecc-it.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/CodiceEticoCMF-it.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/CodiceEticoVeco-it.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Guida_Rapida_Accessori_Serie_X_Type.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU3767%20Zanardi%20Brochure.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU3767%20PTO%20Brochure.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU3767%20400Hz%20Brochure.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/SW_IT.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/SF_IT.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/TF_IT.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/LT3N_IT.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECP_C.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECO_C.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECP_IT.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECO_IT.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/NPE_C_IT.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAOMAPPA023_Manuale_ECO43_46_MV_HV.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAOMAPPA022_Manuale_ECO47_49_MV_HV.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Heater_IT.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Insulation_system.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DC250_Technical_Manual_EAAM075410IT_MA.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/GC250_Technical_Manual_EAAM057621IT_MA.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/EAAM045629IT.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/GC600M_Technical_Manual_EAAM052222IT_MA.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/HS315_Technical_Manual_EAAM058630IT.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MC200_Technical_Manual_EAAM058713IT_MA.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/EAAM060810IT.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MC400_User_Manual_EAAM089200IT_MA.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/D01_2025.02.14_Politica_HSE_Sostenibilit___ITA.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ISO_9001_2015_RINA_MAHL.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/CTP3_4_POLI_.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Man_v1.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Man_ap.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Man_ar1.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ar1_russian.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Man_ar2.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Man_mr1.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Man_mr2.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MR2_russian.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Man_tr1.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Man_tr2.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Man_c2.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/man_ec3.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/man_bta3.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/1207239089_man_ct3.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/man_pe.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/pe_japanese.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/man_aco3_rev06.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/man_bto3_rev10.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/man_cto3_rev03.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/man_eco3_rev16.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Man_eco_rev32_2012.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/iManual_ECO_ECP_rev03.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/eco_7l_rev03.PDF",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Eco_orie.PDF",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/VISPA_vpc004.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DIRCI_en_rev04.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DIRCI04_deutsch_271006.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/parallel_manual.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/parallel_manual_de.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ET20F.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/T20F.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ES20F.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/s20f.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ECP28_4pole.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ECP28_A_4pole.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ECO32_4pole.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ECP32_A_4pole.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ECP34_4pole.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ECP34_A_4pole.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ECO38N_4.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ECO40_4.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ECO43N_4pole.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ECO46_4.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Targa_Meccalte.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Attestato_mobilit___garantita.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Manuale_DER1_EN_rev06.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Manuale_DER1_IT_rev06.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DER2_Digitalregler_rev01_DE.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Manuale_ECO46_49_HV_MV_EN.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/LT3N_rev09_9513019069.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ControllersTechDataSheets_GC600_CN.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Certificate_of_Compliance_Volume_1.pdf",
+   "kind": "chung-chi",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Certificate_of_Compliance_volume_5.pdf",
+   "kind": "chung-chi",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/CSA_new_industrial.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Certification_record_CSA.pdf",
+   "kind": "chung-chi",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/CSA_supplement.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/CSA_new_industrial_LT3.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/CSA_new_industrial_NPE_SPE.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/OHSAS18001_MASPA_IQNET.PDF",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/OHSAS18001_MASPA_RINA.PDF",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MANUALE_HRD.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ZEUS_MMA_ENGLISH.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MANUAL_AS.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/uploads/GC250-Technical-Manual_EAAM057616EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU6603_Controller_Catalogue_Updates_2_86_.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/uploads/GC250-User-Manual_EAAM057703EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ControllersTechDataSheets_GC315.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/uploads/Parallel-Function-Manual_EAAM046518EN_MA.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DST4602remote_Datasheet_EN_REV._1.8.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DST4602remote_Datasheet_IT_REV._1.8.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DST4602remote_Datasheet_DE_REV._1.8.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DST4602remote_Datasheet_FR_REV._1.8.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DST4602remote_Datasheet_ES_REV._1.8.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DST4602remote_Datasheet_PT_REV._1.8.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/D_MONITOR_Datasheet_EN_REV._1.8.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/D_MONITOR_Datasheet_IT_REV._1.8.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ATS115_Datasheet_EN_REV._1.8.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ATS115_Datasheet_IT_REV._1.8.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ATS115_Datasheet_DE_REV._1.8.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ATS115_Datasheet_FR_REV._1.8.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ATS115_Datasheet_ES_REV._1.8.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ATS115_Datasheet_PT_REV._1.8.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/REWIND_DANCE_ENG.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ZEUS_MMA_ITALIANO.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Volantino_Bike_to_Work.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Case_Study___Deman.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/A_Hot_Opportunity_for_Mecc_Alte_ES_Translations.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/New_CEOs__October_2020_.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Covid_8th_April_Customer_Letter.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Covid_8th_April_2020_Italian.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU4447_EMC_Bulletin_3.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Mecc_Voice_04.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Incontriamo_le_imprese_2019.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/2018_MODAL_VIBRATION_ANALYSIS.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/standard_conditions_of_sales.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ControllersTechDataSheets_RN400.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DST4602Evolution_Datasheet_EN_REV._1.8.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DST4602Evolution__Datasheet_IT_REV._1.8.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DST4602Evolutionevo__Datasheet_DE_REV._1.8.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DST4602evo__Datasheet_FR_REV._1.8.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DST4602evo_Datasheet_ES_REV._1.8.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/DST4602evo_Datasheet_PT_REV._1.8.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU3767_Marine_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECO_43_46_EN.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Serie_ECO_43_46.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Manuale_DSR_IT_rev08.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ECP28_A_2pole.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/ECP32_A_2pole.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Series_ECO_EN.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Series_ECP_C_EN.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Manuale_DSR_EN_rev08.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/Manual_ECO_ECP_rev03.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 2,
+ "samples": [
+  {
+   "url": "https://www.meccalte.com/downloads/COVID_19_Statement.pdf",
+   "kind": "to-may",
+   "from": "https://www.meccalte.com/",
+   "size": 949399,
+   "pages": 1,
+   "producer": "",
+   "creator": "",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/PD500_Retrofitting.pdf",
+   "kind": "to-may",
+   "from": "https://www.meccalte.com/en/download-area",
+   "size": 2869149,
+   "pages": 18,
+   "producer": "Adobe Acrobat Pro 11.0.23",
+   "creator": "Adobe Acrobat Pro 11.0.23",
+   "fonts": 10,
+   "chars": 8241,
+   "perPage": 458,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 1,
+   "fields": [
+    "power",
+    "voltage",
+    "dimensions",
+    "phases"
+   ],
+   "layout": {
+    "keys": [
+     "avr",
+     "dims",
+     "poles",
+     "wires",
+     "phase",
+     "voltage"
+    ],
+    "producer": "Adobe Acrobat Pro",
+    "sig": "eaf7b5cb"
+   }
+  },
+  {
+   "url": "https://www.meccalte.com/downloads/MAU7703_Controller_Catalogue_Update_3.pdf",
+   "kind": "catalogue",
+   "from": "https://www.meccalte.com/en/download-area",
+   "size": 2331767,
+   "pages": 15,
+   "producer": "Adobe PDF Library 18.0",
+   "creator": "Adobe InDesign 21.3 (Macintosh)",
+   "fonts": 10,
+   "chars": 30167,
+   "perPage": 2011,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "battery",
+    "phases",
+    "dimensions",
+    "power",
+    "voltage",
+    "breaker",
+    "fuel_100",
+    "frequency",
+    "load_step"
+   ],
+   "layout": {
+    "keys": [
+     "gov",
+     "ip",
+     "controller",
+     "dims",
+     "voltage",
+     "insul",
+     "start",
+     "speed",
+     "eff",
+     "vreg"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "d23799e7"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.meccalte.com/en/products/alternators/zanardi-products/alternators",
+   "name": "SINGLE PHASE AND THREE PHASE ALTERNATORS",
+   "rows": 50,
+   "matched": false,
+   "fields": [
+    "power",
+    "phases",
+    "battery",
+    "frequency"
+   ]
+  },
+  {
+   "url": "https://www.meccalte.com/en/products/alternators/zanardi-products/alternators",
+   "name": "SINGLE PHASE AND THREE PHASE ALTERNATORS",
+   "rows": 50,
+   "matched": false,
+   "fields": [
+    "power",
+    "phases",
+    "battery",
+    "frequency"
+   ]
+  },
+  {
+   "url": "https://www.meccalte.com/en/products/alternators/zanardi-products/pmg",
+   "name": "OUR PERMANENT MAGNET GENERATORS (PMG) RANGE",
+   "rows": 16,
+   "matched": false,
+   "fields": [
+    "power",
+    "battery",
+    "voltage",
+    "dimensions",
+    "fuel_100",
+    "weight",
+    "noise"
+   ]
+  }
+ ],
+ "status": {
+  "200": 54,
+  "403": 2
+ },
+ "refusals": [
+  {
+   "url": "https://www.meccalte.com/en/products/alternators/%7B%7B%20entity.url%20%7D%7D",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.meccalte.com/en/products/alternators/power-products-mvhv/%7B%7B%20entity.url%20%7D%7D",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 61,
+ "webNewExamples": [
+  "PM3GLENTO",
+  "PM3GMEDIO",
+  "PM5G42LENTO",
+  "PM5G42MEDIO",
+  "PM5G60LENTO",
+  "PM5G60MEDIO",
+  "PM5G80LENTO",
+  "PM5G80MEDIO",
+  "PM5G100LENTO",
+  "PM5G100MEDIO",
+  "PM7G40LENTO",
+  "PM7G40MEDIO"
+ ],
+ "maybeLinks": 2,
+ "productFieldPages": {
+  "power": 3,
+  "phases": 2,
+  "battery": 3,
+  "frequency": 2,
+  "voltage": 1,
+  "dimensions": 1,
+  "fuel_100": 1,
+  "weight": 1,
+  "noise": 1
+ },
+ "stopped": false,
+ "minutes": 9,
+ "done": true
+}

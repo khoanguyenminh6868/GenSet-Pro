@@ -1,0 +1,278 @@
+{
+ "id": "innio-jenbacher",
+ "at": "2026-12-12T14:42:50.176Z",
+ "sites": [
+  "https://www.jenbacher.com/"
+ ],
+ "models": 7,
+ "have": {
+  "model": 7,
+  "power": 7,
+  "fuel": 7
+ },
+ "perSite": [
+  {
+   "site": "https://www.jenbacher.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 133,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 40,
+ "productPagesMatched": 24,
+ "ourModelsOnWeb": 7,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.jenbacher.com/wp-content/uploads/2025/02/INNIO_FS_Containerized_Solutions_A4_ZH_Screen_IJB-123005-ZH.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2796000
+  },
+  {
+   "url": "https://www.jenbacher.com/wp-content/uploads/2025/02/INNIO_AppSheet_Biogas_A4_Screen_IJB-323003-ZH.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6158600
+  },
+  {
+   "url": "https://www.jenbacher.com/wp-content/uploads/2025/03/INNIO_AppSheet_Coal_Mine_Gas_A4_Screen_IJB-323004-ZH.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3513206
+  },
+  {
+   "url": "https://www.jenbacher.com/wp-content/uploads/2025/01/BR_T4_IJB-126004-ZH.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 372163
+  },
+  {
+   "url": "https://www.jenbacher.com/wp-content/uploads/2025/02/INNIO_AppSheet_Flare_Gas_A4_Screen_IJB-323008-ZH.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3430145
+  },
+  {
+   "url": "https://www.jenbacher.com/wp-content/uploads/2025/01/BR_T2_IJB-126002-ZH.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 364587
+  },
+  {
+   "url": "https://www.jenbacher.com/wp-content/uploads/2025/01/BR_T6_IJB-126006-ZH.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 349258
+  },
+  {
+   "url": "https://www.jenbacher.com/wp-content/uploads/2025/01/BR_T3_IJB-126003-ZH.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 366239
+  },
+  {
+   "url": "https://www.jenbacher.com/wp-content/uploads/2025/02/INNIO_AppSheet_SteelGas_A4_ZH_Screen_IJB-320007-ZH.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1429305
+  },
+  {
+   "url": "https://www.jenbacher.com/wp-content/uploads/2025/02/INNIO_AppSheet_Sewage-Gas_A4_Screen_IJB-322006-ZH.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3884047
+  }
+ ],
+ "probes": 49,
+ "samples": [
+  {
+   "url": "https://www.jenbacher.com/wp-content/uploads/2025/02/INNIO_FS_Containerized_Solutions_A4_ZH_Screen_IJB-123005-ZH.pdf",
+   "kind": "khac",
+   "from": "https://www.jenbacher.com/zh/brochures/factsheet-containerized-solutions-zh/",
+   "size": 2796000,
+   "pages": 5,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 18.0 (Macintosh)",
+   "fonts": 13,
+   "chars": 2217,
+   "perPage": 443,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "dimensions",
+    "tank",
+    "noise",
+    "ambient",
+    "brand"
+   ],
+   "layout": {
+    "keys": [
+     "dims",
+     "engType",
+     "ambient",
+     "tank"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "31972a31"
+   }
+  },
+  {
+   "url": "https://www.jenbacher.com/wp-content/uploads/2025/02/INNIO_AppSheet_Biogas_A4_Screen_IJB-323003-ZH.pdf",
+   "kind": "khac",
+   "from": "https://www.jenbacher.com/zh/brochures/biogas-brochure/",
+   "size": 6158600,
+   "pages": 13,
+   "producer": "Adobe PDF Library 18.0",
+   "creator": "Adobe InDesign 21.1 (Macintosh)",
+   "fonts": 28,
+   "chars": 7642,
+   "perPage": 588,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "voltage",
+    "frequency",
+    "brand"
+   ],
+   "layout": {
+    "keys": [
+     "emission",
+     "voltage",
+     "eff"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.jenbacher.com/wp-content/uploads/2025/03/INNIO_AppSheet_Coal_Mine_Gas_A4_Screen_IJB-323004-ZH.pdf",
+   "kind": "khac",
+   "from": "https://www.jenbacher.com/zh/brochures/coal-mine-gas-brochure-zh/",
+   "size": 3513206,
+   "pages": 11,
+   "producer": "Adobe PDF Library 18.0",
+   "creator": "Adobe InDesign 21.1 (Macintosh)",
+   "fonts": 25,
+   "chars": 6657,
+   "perPage": 605,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "ambient",
+    "fuel_100",
+    "weight",
+    "voltage",
+    "breaker",
+    "brand"
+   ],
+   "layout": {
+    "keys": [
+     "emission",
+     "eff",
+     "fuel",
+     "weight",
+     "voltage",
+     "oil",
+     "breaker"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "0eaf24e2"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.jenbacher.com/en/gas-engines/type-2/j208/",
+   "name": "Jenbacher Type 2: J208",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "fuel_100",
+    "ambient",
+    "standards",
+    "frequency",
+    "fuel",
+    "voltage"
+   ]
+  },
+  {
+   "url": "https://www.jenbacher.com/en/gas-engines/type-3/j312/",
+   "name": "Jenbacher J312",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "fuel_100",
+    "ambient",
+    "standards",
+    "frequency",
+    "fuel",
+    "voltage"
+   ]
+  },
+  {
+   "url": "https://www.jenbacher.com/en/gas-engines/type-4/j420/",
+   "name": "Jenbacher J420 D/E",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "fuel_100",
+    "ambient",
+    "standards",
+    "frequency",
+    "fuel",
+    "voltage"
+   ]
+  }
+ ],
+ "status": {
+  "200": 133
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 49,
+ "productFieldPages": {
+  "brand": 40,
+  "genset_type": 36,
+  "fuel_100": 21,
+  "ambient": 25,
+  "standards": 21,
+  "frequency": 29,
+  "fuel": 33,
+  "voltage": 37,
+  "phases": 2,
+  "dimensions": 2
+ },
+ "stopped": false,
+ "minutes": 7,
+ "done": true
+}

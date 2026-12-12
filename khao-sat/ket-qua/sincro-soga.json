@@ -1,0 +1,1086 @@
+{
+ "id": "sincro-soga",
+ "at": "2026-12-12T15:20:28.254Z",
+ "sites": [
+  "https://www.sogaenergyteam.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.sogaenergyteam.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 91,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 75,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 74,
+ "pdf": [
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2023/12/Soga-SpA-informativa-privacy-nel-caso-di-segnalazione-di-illeciti.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 242720
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2023/12/Soga-SpA-whistleblowing-policy.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 251127
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/07/IEC-MOTORS-SOGA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2657765
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/10/Low-Center-Motors.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1489497
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2024/01/SOGA-PMM-permanent-magnet-motors.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2103521
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2025/01/GEARMOTORS-SOGA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 740631
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2023/07/soga-hollow-shaft-motors.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 290988
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2025/03/EC-MC-SOGA-POKERWATT.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1119204
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/02/SSG-IP54-alternators.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 921355
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/01/INDUSTRIAL-RANGE-SINCRO.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 802472
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/06/DC-ALTERNATORS-SINCRO.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1175751
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2025/06/SINCRO-PORTABLE-MOBILE-ALTERNATORS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3318605
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2015/12/WELDERS-RANGE-SINCRO.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 3165554
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2021/03/asynchronous-alternators-IP54-2-poles.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 371192
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2017/12/CSA-UL-INDUSTRIAL-RANGE-SINCRO.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 742288
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/07/SINCRO-MARINE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1224021
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2024/01/CHP-COMPLETE-PROGRAMME-SINCRO_2024.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5618810
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2023/09/THE-PERFECT-COMBINATION@50Hz.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 218790
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2015/12/FB2-SINCRO.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3522427
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2015/12/FB4-SINCRO.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3482695
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2015/12/HB4-SINCRO.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1440182
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/01/IB2-SINCRO.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 664777
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/01/IB4-SINCRO.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 732607
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2015/12/SK160-2-POLES-SINCRO.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3847608
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2015/12/SK160-4-POLES-SINCRO.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3800343
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2025/04/SK225-SINCRO.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 536304
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2025/03/SK280-SINCRO.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 751148
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2025/07/SK355-SINCRO.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 987801
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2018/04/SK400-450-SINCRO.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4088893
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2015/12/SK500-SINCRO.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2116932
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2023/12/EK-EK-R-sincro-alternators.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 262946
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2023/12/EP-sincro-alternators.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1090384
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2023/12/ER-ER-R-sincro-alternators.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 242175
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2023/12/ET-ET-R-sincro-alternators.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 272027
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2023/12/FK-FK-R-sincro-alternators.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 227221
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2023/12/FK-STEEL-sincro-alternators.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 261189
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2023/12/FK-R-FT-R-FT-STEEL-sincro-alternators.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1627860
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2023/12/FT-FT-R-sincro-alternators.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 234332
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2023/12/GK-GK-R-GT-GT-R-sincro-alternators.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 611986
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2023/12/R80-sincro-alternators.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 153902
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2017/04/ARC280-ARC400-SINCRO.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 186405
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2015/12/ARC300-SINCRO.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 191914
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2015/12/EA-ED-SINCRO.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 413759
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2017/10/SW-SINCRO-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1486916
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2017/10/SW-SINCRO-60HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1782659
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2024/10/EW-AC-SINCRO.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 559939
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2024/10/EW-DC-SINCRO.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 580949
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/10/Agrowatt-2026.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 5078901
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/10/Agrowatt-Deutschland-2026.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 736578
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2021/12/EVM-SOGAENERGIES.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1072281
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2015/12/EV-SOGAENERGIES-.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 803489
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2015/12/VS-SOGAENERGIES1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 570282
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2024/01/PMG_SOGAENERGIES.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1446896
+  },
+  {
+   "url": "https://www.cmz.it/wp-content/uploads/2026/10/CMZ-General-Catalogue-2027.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 5107685
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/07/soga-manual-mm1-mme1.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1724475
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/07/soga-manual-mmd1.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1175697
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/07/soga-manual-mt1-63-112.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1517581
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/07/soga-manual-mt1-132-200.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1895261
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/07/soga-manual-mt3-80-112.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1506599
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/07/soga-manual-mt3-132-200.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2109782
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/07/soga-manual-mr.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2142168
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/ASG-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 828509
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/02/DC-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 6581330
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/01/EK-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2783895
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/01/EKR-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2676244
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/01/EP-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1124192
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/01/ER-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1151212
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/01/ERR-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1263500
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/01/ET-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2657731
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/01/ETR-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2672079
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/FB-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 6509752
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/FK-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1906140
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/FKR-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2003289
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/FK-Steel-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2118206
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/FKR-Steel-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1964590
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/FT-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2167670
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/FTR-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2174734
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/FT-Steel-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2043294
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/FTR-Steel-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1986895
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/GK-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1533982
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/GKR-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1800404
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/GT-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1551961
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/GTR-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1656510
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/02/HB-IB-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 4976192
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/R80-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1109439
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/02/sk160-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 7326709
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/SK225-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 7295186
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/02/SK280-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 6188980
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/SK315-355-400-450-500-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 5255405
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/SSG132-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2005124
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/SSG112-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1296212
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/EW-DC-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1795856
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/EW-AC-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1483157
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/ED-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 3192137
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/EA-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 3110751
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/ARC280-ARC400-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2152109
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/ARC300-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1781713
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/SW-sincro-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 3218266
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/agrowatt-brushes-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 4596316
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/02/AGROWATT-brushless-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 4521359
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/02/AGROWATT-BUD-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2425526
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/agrowatt-austria-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 4109534
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/03/agrowatt-germany-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 5178475
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/07/sogaenergies-manual-pmg.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1644413
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2015/11/SOGA-IEC-MOTORS-SINGLE-PHASE-MM1-MMD1-MME1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 562188
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2015/10/MM1-single-phase-motors_1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2020/06/CMZ-IBD-motors.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1316411
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2015/12/SKV-SINCRO.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2016/02/FK-R-FT-R-STEEL-SINCRO.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1691449
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2016/02/SKA-SINCRO.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 437533
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2015/12/IB2-SINCRO.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1014328
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2015/12/SK160-2-POLES-SINCRO.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3847608
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2015/12/IB4-SINCRO.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1018928
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2015/12/SK500-SINCRO.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2116932
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2015/12/EV-AND-VS-A-COMPLETE-RANGE-OF-POWERS.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 199747
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2024/09/AGROWATT-24.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 3525657
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2019/10/AGROWATT.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1170655
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2025/10/AGROWATT-2025.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 5079057
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2019/06/PMG-SOGAENERGIES.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2669665
+  }
+ ],
+ "probes": 3,
+ "samples": [
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2015/12/SK160-2-POLES-SINCRO.pdf",
+   "kind": "to-may",
+   "from": "https://www.sogaenergyteam.com/products/alternators-constant-speed-synchronous-ip23-low-voltage-ac-2-poles-3-phase-brushless-avr-supercompact/",
+   "size": 3847608,
+   "pages": 4,
+   "producer": "3-Heights(TM) PDF Optimization Shell 4.6.19.0 (http://www.pdf-tools.com)",
+   "creator": "PDFCreator Version 1.5.0",
+   "fonts": 19,
+   "chars": 8605,
+   "perPage": 2151,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 3,
+   "fields": [
+    "power",
+    "frequency",
+    "voltage",
+    "phases",
+    "power_factor",
+    "standards",
+    "dimensions",
+    "ambient",
+    "overload",
+    "weight",
+    "brand"
+   ],
+   "layout": {
+    "keys": [
+     "poles",
+     "voltage",
+     "phase",
+     "speed",
+     "avr",
+     "insul",
+     "wires",
+     "excit",
+     "thd",
+     "thf",
+     "vreg",
+     "dims"
+    ],
+    "producer": "-Heights(TM) PDF Optimization Shell  (ht",
+    "sig": "04d1e530"
+   }
+  },
+  {
+   "url": "http://www.sogaenergyteam.com/wp-content/uploads/2015/12/SK500-SINCRO.pdf",
+   "kind": "to-may",
+   "from": "https://www.sogaenergyteam.com/products/alternators-constant-speed-synchronous-ip23-low-voltage-ac-4-poles-3-phase-brushless-avr/",
+   "size": 2116932,
+   "pages": 4,
+   "producer": "GPL Ghostscript 9.05",
+   "creator": "PDFCreator Version 1.5.0",
+   "fonts": 55,
+   "chars": 7749,
+   "perPage": 1937,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 3,
+   "fields": [
+    "power",
+    "frequency",
+    "voltage",
+    "phases",
+    "power_factor",
+    "standards",
+    "dimensions",
+    "ambient",
+    "overload",
+    "weight",
+    "brand"
+   ],
+   "layout": {
+    "keys": [
+     "poles",
+     "voltage",
+     "avr",
+     "speed",
+     "insul",
+     "scirc",
+     "excit",
+     "thd",
+     "dims",
+     "phase",
+     "pf",
+     "ambient"
+    ],
+    "producer": "GPL Ghostscript",
+    "sig": "8c53ae75"
+   }
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/wp-content/uploads/2026/07/IEC-MOTORS-SOGA.pdf",
+   "kind": "catalogue",
+   "from": "https://www.sogaenergyteam.com/catalogues/",
+   "size": 2657765,
+   "pages": 28,
+   "producer": "Adobe PDF Library 18.0",
+   "creator": "Adobe InDesign 21.4 (Macintosh)",
+   "fonts": 36,
+   "chars": 46153,
+   "perPage": 1648,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "made_in",
+    "brand",
+    "voltage",
+    "phases",
+    "dimensions",
+    "ambient",
+    "standards",
+    "frequency",
+    "power",
+    "noise",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "dims",
+     "speed",
+     "eff",
+     "voltage",
+     "insul",
+     "phase",
+     "ambient",
+     "poles",
+     "standards",
+     "weight"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "81b14926"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.sogaenergyteam.com/products/alternators-constant-speed-synchronous-ip23-low-voltage-ac-4-poles-3-phase-brushless-avr/",
+   "name": "ALTERNATORS &#8211; CONSTANT SPEED &#8211; SYNCHRONOUS LOW VOLTAGE AC IP23 &#8211; 4 POLES &#8211; THREE PHASE &#8211; BRUSHLESS / AVR",
+   "rows": 50,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "phases",
+    "standards",
+    "power",
+    "frequency"
+   ]
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/products/double-speed-three-phase-iec-motors/",
+   "name": "MOTORS IEC STANDARD INDUCTION LOW VOLTAGE AC – IE1 STANDARD EFFICIENCY – DOUBLE POLARITIES",
+   "rows": 49,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "standards",
+    "phases",
+    "made_in",
+    "frequency"
+   ]
+  },
+  {
+   "url": "https://www.sogaenergyteam.com/products/motors-three-phase-standard-induction-low-voltage-ac-single-speed-2-poles/",
+   "name": "MOTORS IEC STANDARD INDUCTION LOW VOLTAGE AC - IE1 STANDARD EFFICIENCY - 2 POLES",
+   "rows": 36,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "standards",
+    "phases",
+    "made_in",
+    "frequency",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 92,
+  "404": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 620,
+ "webNewExamples": [
+  "MM263MA2",
+  "MM263MB2",
+  "MME271MA2",
+  "MME271MC2",
+  "MME271MD2",
+  "MMD280MC2",
+  "MMD280MD2",
+  "MMD290LA2",
+  "MMD2100LA2",
+  "MMD2100LB2",
+  "MMD2112MB2",
+  "MM163MA2"
+ ],
+ "maybeLinks": 3,
+ "productFieldPages": {
+  "voltage": 73,
+  "phases": 75,
+  "standards": 75,
+  "power": 54,
+  "frequency": 66,
+  "made_in": 15,
+  "fuel_100": 2,
+  "battery": 11,
+  "load_step": 8,
+  "breaker": 9,
+  "dimensions": 1,
+  "genset_type": 1
+ },
+ "stopped": false,
+ "minutes": 13,
+ "done": true
+}
