@@ -8,6 +8,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { modelFacts, factsFor } from "./config-bot.mjs";
 import * as CM from "./ctl-module.mjs";
 import { checkValue } from "./spec-value-check.mjs";
+import { standardOf, dropHalfPower } from "./spec-standard.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 for (const f of ["catalog.js", "conversions.js", "spec-norm.js", "to-may.js"]) await import(pathToFileURL(path.join(ROOT, "..", "web", f)).href);
@@ -73,4 +74,19 @@ test("5. HGM6110U / 6120U: dòng gãy 'MODBUS protocol;' (dòng trên nêu RS485
   const has = (model, name) => { const e = CM.commEval(name, factsFor(facts, "controller", model), []); return e.subs.length > 0 && e.per.every((p) => p.by); };
   for (const m of ["HGM6110U", "HGM6120U"]) for (const k of ["Modbus", "BMS"]) assert.equal(has(m, k), false, `${m} × ${k}`);
   for (const m of ["HGM6110UC", "HGM6120UC"]) assert.equal(has(m, "Modbus"), true, `${m} có RS485`);
+});
+
+test("6. tổ máy: mục công suất chỉ có kVA bỏ khi đã có mục cùng mức / kVA / Hz đủ kW (bản chuẩn và tab Tổ máy cùng luật)", () => {
+  const list = [{ rating: "prime", kva: 15, kw: 12, hz: 60 }, { rating: "prime", kva: 15, kw: null, hz: 60 }, { rating: "standby", kva: 16, kw: null, hz: 60 },
+    { rating: "prime", kva: 15, kw: null, hz: 50 }, { rating: "prime", kva: null, kw: 12, hz: 60 }];
+  const want = [list[0], list[2], list[3], list[4]];
+  assert.deepEqual(dropHalfPower(list, (p) => p), want);
+  assert.deepEqual(TM.dropHalfPower(list, (p) => p), want);
+  const doc = standardOf([cn("teksan")]).find((d) => d.id === "genset:teksan");
+  let half = 0;
+  for (const m of Object.values(doc.models)) {
+    const pw = (m.fields.power || []).map((it) => it.value);
+    half += pw.filter((p) => p.kw == null && pw.some((q) => q !== p && q.kw != null && q.rating === p.rating && q.kva === p.kva && q.hz === p.hz)).length;
+  }
+  assert.equal(half, 0);
 });

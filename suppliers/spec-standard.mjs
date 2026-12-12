@@ -953,7 +953,9 @@ export function standardOf(suppliers, opts = {}) {
   const perSupplier = new Map();
   for (const x of [...sets.values()].sort((a, b) => cmp(a.key, b.key))) {
     if (!perSupplier.has(x.supplierId)) perSupplier.set(x.supplierId, {});
-    perSupplier.get(x.supplierId)[x.key] = { model: x.model, fields: x.bag.fields() };
+    const fields = x.bag.fields();
+    if (fields.power) { fields.power = dropHalfPower(fields.power, (it) => it.value); if (!fields.power.length) delete fields.power; }
+    perSupplier.get(x.supplierId)[x.key] = { model: x.model, fields };
   }
   for (const [sid, models] of perSupplier) {
     const doc = { id: `genset:${sid}`, part: "genset", key: sid, supplierId: sid, models };
@@ -961,6 +963,14 @@ export function standardOf(suppliers, opts = {}) {
     docs.push(doc);
   }
   return docs.sort((a, b) => cmp(a.id, b.id));
+}
+
+// A genset rating read with kVA only (kw null) when another item of the same set gives the same rating, kVA and Hz WITH its kW is the
+// same figure read short (no-nho-bo-doc 12/12/2026, soát #1523 N1: teksan "| Standby (ESP) | kVA | 16" whose "| kW | 12.8" line is not
+// in the stored table): left out. BẢN SAO luật `dropHalfPower` của web/to-may.js (tab Tổ máy): sửa cả hai (test no-nho-bo-doc).
+export function dropHalfPower(list, get) {
+  const full = new Set(list.map(get).filter((p) => p && p.kva != null && p.kw != null).map((p) => `${p.rating} ${p.kva} ${p.hz}`));
+  return list.filter((x) => { const p = get(x); return !(p && p.kva != null && p.kw == null && full.has(`${p.rating} ${p.kva} ${p.hz}`)); });
 }
 
 // ---------- Độ phủ ----------
