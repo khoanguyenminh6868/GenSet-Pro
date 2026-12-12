@@ -1,0 +1,108 @@
+{
+ "id": "frs-shenyang",
+ "at": "2026-12-12T12:11:34.342Z",
+ "sites": [
+  "http://frs-power.com/"
+ ],
+ "models": 234,
+ "have": {
+  "model": 234,
+  "power": 234,
+  "phases": 37,
+  "power_factor": 37,
+  "dimensions": 234,
+  "weight": 229,
+  "fuel_100": 175,
+  "fuel": 7
+ },
+ "perSite": [
+  {
+   "site": "http://frs-power.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 93,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 15,
+ "productPagesMatched": 9,
+ "ourModelsOnWeb": 234,
+ "tablePages": 12,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://frs-power.com/pd.jsp?id=14",
+   "name": "玉柴系列发电机组",
+   "rows": 66,
+   "matched": true,
+   "fields": [
+    "voltage",
+    "fuel_100",
+    "brand",
+    "genset_type",
+    "power",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "http://frs-power.com/pd.jsp?id=15",
+   "name": "上柴新动力系列发电机组",
+   "rows": 53,
+   "matched": true,
+   "fields": [
+    "voltage",
+    "brand",
+    "genset_type",
+    "power",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "http://frs-power.com/pd.jsp?id=10",
+   "name": "康明斯系列发电机组",
+   "rows": 38,
+   "matched": true,
+   "fields": [
+    "voltage",
+    "brand",
+    "genset_type",
+    "power",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 93
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "voltage": 15,
+  "fuel_100": 1,
+  "brand": 9,
+  "genset_type": 8,
+  "power": 8,
+  "dimensions": 12,
+  "weight": 11,
+  "phases": 1,
+  "power_factor": 1,
+  "noise": 4,
+  "tank": 2,
+  "battery": 1
+ },
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

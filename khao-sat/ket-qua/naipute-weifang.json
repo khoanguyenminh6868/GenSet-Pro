@@ -1,0 +1,130 @@
+{
+ "id": "naipute-weifang",
+ "at": "2026-12-12T13:50:56.518Z",
+ "sites": [
+  "https://www.nptgasgenset.com/"
+ ],
+ "models": 11,
+ "have": {
+  "model": 11,
+  "power": 11,
+  "fuel": 11
+ },
+ "perSite": [
+  {
+   "site": "https://www.nptgasgenset.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 1511,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 346,
+ "productPagesMatched": 18,
+ "ourModelsOnWeb": 11,
+ "tablePages": 28,
+ "pdf": [],
+ "probes": 2,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.nptgasgenset.com/product/product-specifications-for-200kw-natural-gas-biogas-generator/",
+   "name": "Product Specifications For 200KW Natural Gas / Biogas Generator",
+   "rows": 18,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "current",
+    "voltage",
+    "frequency",
+    "power_factor",
+    "freq_regulation",
+    "dimensions",
+    "weight",
+    "noise",
+    "fuel",
+    "brand",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://www.nptgasgenset.com/product/product-specifications-for-30-kw-natural-gas-biogas-generator/",
+   "name": "Product Specifications For 30 KW Natural Gas / Biogas Generator",
+   "rows": 18,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "current",
+    "voltage",
+    "frequency",
+    "power_factor",
+    "freq_regulation",
+    "dimensions",
+    "weight",
+    "noise",
+    "fuel",
+    "brand"
+   ]
+  },
+  {
+   "url": "https://www.nptgasgenset.com/product/product-specifications-for-100kw-natural-gas-biogas-generator/",
+   "name": "Product Specifications For 100KW Natural Gas / Biogas Generator",
+   "rows": 18,
+   "matched": true,
+   "fields": [
+    "made_in",
+    "genset_type",
+    "power",
+    "current",
+    "voltage",
+    "frequency",
+    "power_factor",
+    "freq_regulation",
+    "dimensions",
+    "weight",
+    "noise",
+    "fuel",
+    "brand"
+   ]
+  }
+ ],
+ "status": {
+  "200": 1511
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 2,
+ "productFieldPages": {
+  "genset_type": 346,
+  "power": 236,
+  "current": 28,
+  "voltage": 48,
+  "frequency": 35,
+  "power_factor": 27,
+  "freq_regulation": 27,
+  "dimensions": 33,
+  "weight": 28,
+  "noise": 58,
+  "fuel": 35,
+  "brand": 42,
+  "made_in": 14,
+  "ambient": 1,
+  "phases": 73,
+  "fuel_100": 24,
+  "load_step": 3,
+  "overload": 13,
+  "breaker": 2,
+  "tank": 1
+ },
+ "stopped": false,
+ "minutes": 38,
+ "done": true
+}

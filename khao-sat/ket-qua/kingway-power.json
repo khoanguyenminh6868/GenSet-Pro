@@ -1,0 +1,164 @@
+{
+ "id": "kingway-power",
+ "at": "2026-12-12T13:10:48.927Z",
+ "sites": [
+  "https://www.kingwaygenerator.com/"
+ ],
+ "models": 19,
+ "have": {
+  "model": 19,
+  "power": 19,
+  "voltage": 3,
+  "frequency": 1,
+  "fuel": 2,
+  "fuel_75": 13,
+  "dimensions": 16
+ },
+ "perSite": [
+  {
+   "site": "https://www.kingwaygenerator.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 2,
+   "fetched": 168,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 78,
+ "productPagesMatched": 6,
+ "ourModelsOnWeb": 19,
+ "tablePages": 38,
+ "pdf": [
+  {
+   "url": "https://www.kingwaygenerator.com/uploads/44496/files/60HZ-Open-Diesel-Generator.pdf?rnd=489",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 241731
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://www.kingwaygenerator.com/uploads/44496/files/60HZ-Open-Diesel-Generator.pdf?rnd=489",
+   "kind": "khac",
+   "from": "https://www.kingwaygenerator.com/high-end-diesel-generator/open-diesel-generator/60hz-open-diesel-generator.html",
+   "size": 241731,
+   "pages": 3,
+   "producer": "Microsoft: Print To PDF",
+   "creator": "",
+   "fonts": 4,
+   "chars": 1331,
+   "perPage": 444,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 16,
+   "kvaValues": 2,
+   "fields": [
+    "phases",
+    "frequency",
+    "power",
+    "fuel",
+    "genset_type",
+    "dimensions",
+    "made_in"
+   ],
+   "layout": {
+    "keys": [
+     "dims"
+    ],
+    "producer": "Microsoft: Print To PDF",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.kingwaygenerator.com/gas-generagtor-set/lpg-geneartor-set/250kw-lpg-power-dual-fuel-inverter-emergency.html",
+   "name": "250KW LPG Power Dual Fuel Inverter Emergency Use Recoil Start Generator",
+   "rows": 18,
+   "matched": true,
+   "fields": [
+    "standards",
+    "genset_type",
+    "power",
+    "fuel",
+    "voltage",
+    "frequency"
+   ]
+  },
+  {
+   "url": "https://www.kingwaygenerator.com/gas-generagtor-set/biogas-generator-set/70kw-double-membrane-biogas-storage-tank-for.html",
+   "name": "70KW Double Membrane Biogas Storage Tank For Waste Water Treatment",
+   "rows": 18,
+   "matched": true,
+   "fields": [
+    "standards",
+    "genset_type",
+    "power",
+    "fuel",
+    "voltage",
+    "frequency"
+   ]
+  },
+  {
+   "url": "https://www.kingwaygenerator.com/high-end-diesel-generator/",
+   "name": "High-end Diesel Generator",
+   "rows": 16,
+   "matched": true,
+   "fields": [
+    "standards",
+    "genset_type",
+    "frequency",
+    "noise",
+    "power",
+    "dimensions",
+    "fuel",
+    "fuel_75",
+    "fuel_50",
+    "fuel_100",
+    "tank"
+   ]
+  }
+ ],
+ "status": {
+  "200": 168,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "standards": 78,
+  "genset_type": 78,
+  "power": 78,
+  "fuel": 11,
+  "voltage": 51,
+  "frequency": 75,
+  "noise": 44,
+  "dimensions": 12,
+  "fuel_75": 7,
+  "fuel_50": 4,
+  "fuel_100": 4,
+  "tank": 21,
+  "phases": 68,
+  "brand": 42,
+  "made_in": 42,
+  "current": 8,
+  "power_factor": 14,
+  "overload": 4,
+  "freq_regulation": 4,
+  "battery": 8,
+  "breaker": 2,
+  "weight": 8,
+  "ambient": 7
+ },
+ "stopped": false,
+ "minutes": 4,
+ "done": true
+}

@@ -1,0 +1,68 @@
+{
+ "id": "hengke-jiangsu",
+ "at": "2026-12-12T13:50:12.908Z",
+ "sites": [
+  "http://www.yzhkdl.com/"
+ ],
+ "models": 13,
+ "have": {
+  "model": 13,
+  "power": 13,
+  "fuel": 12
+ },
+ "perSite": [
+  {
+   "site": "http://www.yzhkdl.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 25,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 1,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.yzhkdl.com/?list_9/1459.html",
+   "name": "120KW 固定式潍柴静音机组试机完毕，待客户验收-公司新闻-江苏恒科动力设备有限公司-官网",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "fuel_100",
+    "noise",
+    "brand",
+    "frequency",
+    "voltage"
+   ]
+  }
+ ],
+ "status": {
+  "200": 25
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 1,
+  "fuel_100": 1,
+  "noise": 1,
+  "brand": 1,
+  "frequency": 1,
+  "voltage": 1
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

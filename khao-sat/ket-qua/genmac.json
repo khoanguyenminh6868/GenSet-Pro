@@ -1,0 +1,794 @@
+{
+ "id": "genmac",
+ "at": "2026-12-12T12:13:59.382Z",
+ "sites": [
+  "https://www.genmac.it/"
+ ],
+ "models": 144,
+ "have": {
+  "model": 144,
+  "power": 144,
+  "frequency": 144,
+  "fuel": 11
+ },
+ "perSite": [
+  {
+   "site": "https://www.genmac.it/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 40,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 3,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Industrial.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 11366930
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC_CG60Hz-Industrial.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6060641
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Professional.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 8268397
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-professional-60Hz-1-2016-sp.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2500516
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-professional-cat-living-itEN-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1542319
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC_power-products-COMBIPRO-itEN-def.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1553093
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-product-Powersmart.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4127800
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC_power-products-LIGHTING-TOWER-itEN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3543666
+  },
+  {
+   "url": "http://www.genmac.it/media/GENMAC_power-products-GSU-itEN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3186351
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-SRL-QRCode_01224860351.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 51536
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-ISO9001-2015.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 1398345
+  },
+  {
+   "url": "https://genmac.it/media/GENMAC-politica-aziendale-mod-520-1-it.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 662704
+  },
+  {
+   "url": "https://genmac.it/media/GENMAC-condizioni-generali-vendita.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 242488
+  },
+  {
+   "url": "https://genmac.it/media/GENMAC-general-conditions-of-sale.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 152375
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-50Hz22018-open-perkins.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 878663
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-50Hz22018-open-fpt.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 865877
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-50Hz22018-open-cummins.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 874221
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-50Hz22018-open-jdeere.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 867121
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-50Hz22018-open-deutz.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 867975
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-50Hz22018-open-volvo.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 877969
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-50Hz22018-open-doosan.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 881531
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-50Hz22018-open-yanmar.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 834480
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-50Hz22018-open-kohler.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 837790
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-50Hz22018-silent-perkins.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 876785
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-50Hz22018-silent-fpt.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 874219
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-50Hz22018-silent-cummins.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 858708
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-50Hz22018-silent-jdeere.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 874748
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-50Hz22018-silent-deutz.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 862884
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-50Hz22018-silent-volvo.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 865396
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-50Hz22018-silent-doosan.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 869008
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-50Hz22018-silent-yanmar.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 901561
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-50Hz22018-silent-kohler.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 904955
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-50Hz22018-open-silent-aircooled-deutz.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 931577
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-50Hz22018-open-silent-gpl-powertrain.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 930210
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-50Hz22018-open-silent-gpl-metano-powertrain.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 930230
+  },
+  {
+   "url": "http://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-60Hz-open-perkins.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 411726
+  },
+  {
+   "url": "http://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-60Hz-open-fpt.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 404430
+  },
+  {
+   "url": "http://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-60Hz-open-cummins.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 400110
+  },
+  {
+   "url": "http://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-60Hz-open-johndeere.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 403902
+  },
+  {
+   "url": "http://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-60Hz-open-deutz.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 588935
+  },
+  {
+   "url": "http://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-60Hz-open-volvo.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 391161
+  },
+  {
+   "url": "http://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-60Hz-open-yanmar.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 384191
+  },
+  {
+   "url": "http://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-60Hz-open-kohler.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 389233
+  },
+  {
+   "url": "http://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-60Hz-silent-perkins.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 426768
+  },
+  {
+   "url": "http://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-60Hz-silent-fpt.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 419527
+  },
+  {
+   "url": "http://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-60Hz-silent-cummins.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 415052
+  },
+  {
+   "url": "http://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-60Hz-silent-johndeere.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 419361
+  },
+  {
+   "url": "http://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-60Hz-silent-deutz.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 604387
+  },
+  {
+   "url": "http://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-60Hz-silent-volvo.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 406218
+  },
+  {
+   "url": "http://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-60Hz-silent-yanmar.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 402759
+  },
+  {
+   "url": "http://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-60Hz-silent-kohler.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 407621
+  },
+  {
+   "url": "http://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-60Hz-open-silent-aircooled-deutz.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 481287
+  },
+  {
+   "url": "http://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-60Hz-open-silent-gas-powertrain.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 482178
+  },
+  {
+   "url": "http://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-industrial-60Hz-open-silent-ese-perkins.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 497386
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-products-professional-50Hz-gasoline-portables-honda.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 498571
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-products-professional-50Hz-gasoline-semisilent-honda.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 332705
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-products-professional-50Hz-worx-honda-kohler.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 430417
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-products-professional-50Hz-diesel-portables-yanmar-kohler.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 645451
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-products-professional-50Hz-diesel-portables-perkins.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 338822
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-products-professional-50Hz-worx-yanmar-kohler.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 368147
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-products-professional-50Hz-dacia-yanmar-kohler.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 359328
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-products-professional-50Hz-construction-yanmar-kohler.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 545050
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-products-professional-50hz-construction-perkins.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 514997
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-products-professional-50Hz-construction-raywin.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 348514
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-products-professional-50Hz-construction-rent-kohler.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 396545
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-products-professional-50Hz-construction-rent-perkins-fpt-yanmar.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 390648
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-products-professional-50Hz-gas-honda-kohler.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 376760
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-products-professional-50Hz-electrode-portables-honda-kohler.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 478577
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-products-professional-50Hz-farming-space.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4843975
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-product-powersmart-generators.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 412830
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-product-powersmart-generators-ats.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 314641
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-product-powersmart-generators-inverter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 747802
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-product-powersmart-clean-water-pumps.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 603603
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-product-powersmart-semitrash-water-pumps.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 335158
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-product-powersmart-trash-water-pumps.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 415073
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC-power-products-professional-50Hz-dacia-yanmar-kohler.pdf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-professional-60Hz-portables-subaru-sp.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 906234
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-professional-60Hz-openpro-kohler-yanmar-perkins-sp.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 881797
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-professional-60Hz-openproepa-kohler-sp.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 879419
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-professional-60Hz-silentpro-kohler-yanmar-perkins-sp.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1080317
+  },
+  {
+   "url": "https://www.genmac.it/wp-content/uploads/2017/05/GENMAC-power-products-professional-60Hz-silentproepa-kohler-sp.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 966049
+  }
+ ],
+ "probes": 5,
+ "samples": [
+  {
+   "url": "https://genmac.it/media/GENMAC-politica-aziendale-mod-520-1-it.pdf",
+   "kind": "to-may",
+   "from": "https://www.genmac.it/downloads/",
+   "size": 662704,
+   "pages": 2,
+   "producer": "RICOH MP C3003",
+   "creator": "RICOH MP C3003",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "RICOH MP C",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Industrial.pdf",
+   "kind": "khac",
+   "from": "https://www.genmac.it/downloads/",
+   "size": 11366930,
+   "pages": 48,
+   "producer": "Adobe PDF Library 18.0",
+   "creator": "Adobe InDesign 21.5 (Macintosh)",
+   "fonts": 24,
+   "chars": 96186,
+   "perPage": 2004,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 144,
+   "kvaValues": 9,
+   "fields": [
+    "frequency",
+    "noise",
+    "brand",
+    "power",
+    "genset_type",
+    "power_factor",
+    "fuel_100",
+    "dimensions",
+    "standards",
+    "ambient",
+    "weight",
+    "voltage",
+    "overload",
+    "phases",
+    "fuel_75",
+    "tank",
+    "breaker",
+    "battery",
+    "made_in"
+   ],
+   "layout": {
+    "keys": [
+     "pf",
+     "fuel",
+     "noise",
+     "dims",
+     "ambient",
+     "engPower",
+     "weight",
+     "emission",
+     "cyl",
+     "phase",
+     "tank",
+     "start"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "ba4332c9"
+   }
+  },
+  {
+   "url": "https://www.genmac.it/media/GENMAC_CG60Hz-Industrial.pdf",
+   "kind": "khac",
+   "from": "https://www.genmac.it/downloads/",
+   "size": 6060641,
+   "pages": 52,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 19.2 (Macintosh)",
+   "fonts": 25,
+   "chars": 91479,
+   "perPage": 1759,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 5,
+   "fields": [
+    "frequency",
+    "noise",
+    "brand",
+    "power",
+    "genset_type",
+    "power_factor",
+    "fuel_100",
+    "standards",
+    "ambient",
+    "weight",
+    "dimensions",
+    "overload",
+    "voltage",
+    "phases",
+    "fuel_75",
+    "tank",
+    "breaker",
+    "battery",
+    "made_in"
+   ],
+   "layout": {
+    "keys": [
+     "pf",
+     "fuel",
+     "ambient",
+     "dims",
+     "weight",
+     "altType",
+     "cyl",
+     "controller",
+     "start",
+     "noise",
+     "phase",
+     "speed"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "bb26f1f5"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.genmac.it/",
+   "name": "Produciamo Gruppi Elettrogeni di Qualità dal 1983",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "made_in",
+    "frequency",
+    "power",
+    "battery",
+    "voltage",
+    "power_factor"
+   ]
+  },
+  {
+   "url": "https://www.genmac.it/gruppi-elettrogeni-generatori-benzina-diesel-gas/",
+   "name": "Produciamo Gruppi Elettrogeni di Qualità dal 1983",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "made_in",
+    "frequency",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.genmac.it/en/gasoline-diesel-gas-generators/",
+   "name": "We have been manufacturing Quality Generating Sets since 1983",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "made_in",
+    "frequency",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 40,
+  "404": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 5,
+ "productFieldPages": {
+  "made_in": 3,
+  "frequency": 3,
+  "power": 3,
+  "battery": 1,
+  "voltage": 1,
+  "power_factor": 1
+ },
+ "stopped": false,
+ "minutes": 3,
+ "done": true
+}

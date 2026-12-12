@@ -1,0 +1,218 @@
+{
+ "id": "aj-power",
+ "at": "2026-12-12T12:22:37.343Z",
+ "sites": [
+  "https://ajpower.net/"
+ ],
+ "models": 59,
+ "have": {
+  "model": 59,
+  "power": 59,
+  "frequency": 59
+ },
+ "perSite": [
+  {
+   "site": "https://ajpower.net/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 2,
+   "fetched": 211,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 139,
+ "productPagesMatched": 139,
+ "ourModelsOnWeb": 59,
+ "tablePages": 4,
+ "pdf": [
+  {
+   "url": "https://ajpower.s3-assets.com/AJ-Power-The-Range-Brochure-May-2006.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 2906177
+  },
+  {
+   "url": "https://ajpower.s3-assets.com/AJ-Power-BESS-QT4590_2026-02-19-104810_bupg.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 795000
+  }
+ ],
+ "probes": 150,
+ "samples": [
+  {
+   "url": "https://ajpower.s3-assets.com/AJ-Power-The-Range-Brochure-May-2006.pdf",
+   "kind": "catalogue",
+   "from": "https://ajpower.net/products/diesel-generators/3-series",
+   "size": 2906177,
+   "pages": 19,
+   "producer": "Adobe PDF Library 18.0",
+   "creator": "Adobe InDesign 21.2 (Windows)",
+   "fonts": 15,
+   "chars": 30886,
+   "perPage": 1626,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 50,
+   "kvaValues": 12,
+   "fields": [
+    "power",
+    "made_in",
+    "voltage",
+    "genset_type",
+    "fuel_100",
+    "noise",
+    "ambient",
+    "breaker",
+    "tank",
+    "standards",
+    "battery",
+    "phases",
+    "frequency",
+    "fuel",
+    "power_factor",
+    "overload"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "noise",
+     "breaker",
+     "asp",
+     "fuel",
+     "tank",
+     "ip",
+     "battery",
+     "coolant",
+     "phase",
+     "gov",
+     "oil"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "f0778f54"
+   }
+  },
+  {
+   "url": "https://ajpower.s3-assets.com/AJ-Power-BESS-QT4590_2026-02-19-104810_bupg.pdf",
+   "kind": "catalogue",
+   "from": "https://ajpower.net/products/battery-energy-storage",
+   "size": 795000,
+   "pages": 5,
+   "producer": "Adobe PDF Library 18.0",
+   "creator": "Adobe InDesign 21.0 (Windows)",
+   "fonts": 7,
+   "chars": 4359,
+   "perPage": 872,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 4,
+   "fields": [
+    "battery",
+    "power",
+    "voltage",
+    "frequency",
+    "current",
+    "ambient",
+    "overload",
+    "phases",
+    "breaker",
+    "dimensions",
+    "genset_type",
+    "weight",
+    "noise",
+    "fuel_100"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "ambient",
+     "overload",
+     "ip",
+     "phase",
+     "start",
+     "battery",
+     "dims",
+     "weight",
+     "cooling"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "ed03919c"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://ajpower.net/products/diesel-generators/9-series",
+   "name": "9 Series",
+   "rows": 37,
+   "matched": true,
+   "fields": [
+    "power",
+    "battery",
+    "frequency",
+    "voltage",
+    "phases",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://ajpower.net/products/diesel-generators/3-series",
+   "name": "3 Series",
+   "rows": 36,
+   "matched": true,
+   "fields": [
+    "power",
+    "battery",
+    "frequency",
+    "tank",
+    "phases",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://ajpower.net/products/diesel-generators/5-series",
+   "name": "5 Series",
+   "rows": 35,
+   "matched": true,
+   "fields": [
+    "power",
+    "battery",
+    "frequency",
+    "fuel_100",
+    "tank",
+    "phases",
+    "genset_type",
+    "made_in"
+   ]
+  }
+ ],
+ "status": {
+  "200": 211,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 268,
+ "productFieldPages": {
+  "power": 139,
+  "battery": 139,
+  "frequency": 129,
+  "voltage": 1,
+  "phases": 91,
+  "made_in": 139,
+  "tank": 3,
+  "fuel_100": 1,
+  "genset_type": 1
+ },
+ "stopped": false,
+ "minutes": 9,
+ "done": true
+}

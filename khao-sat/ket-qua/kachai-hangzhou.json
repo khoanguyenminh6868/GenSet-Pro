@@ -1,0 +1,640 @@
+{
+ "id": "kachai-hangzhou",
+ "at": "2026-12-12T12:07:08.009Z",
+ "sites": [
+  "https://www.kachai.com/"
+ ],
+ "models": 337,
+ "have": {
+  "model": 337,
+  "power": 337,
+  "frequency": 201,
+  "dimensions": 85,
+  "weight": 85,
+  "breaker": 79
+ },
+ "perSite": [
+  {
+   "site": "https://www.kachai.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 79,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 48,
+ "productPagesMatched": 7,
+ "ourModelsOnWeb": 9,
+ "tablePages": 10,
+ "pdf": [
+  {
+   "url": "https://www.kachai.com/SE-K1000S6-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K440S5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K413S5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K125S5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K110S5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K69S5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/PT-K1250C6-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/PT-K1000C6-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/PT-K650C6-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SE-K1650C6-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SE-K1375C6-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SE-K825C6-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SE-K500C6-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SE-K165C5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SE-K110C5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K1675C5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K1375C5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K1250C5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K800C5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K750C5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K688C5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K578C5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K525C5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K500C6-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K350C5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/I22D5-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/I22M5-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/I28D5-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/I28M5-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/I33D5-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/I33M5-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/I45D5-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/I45M5-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/I55D5-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/I55M5-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K300C5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K220C6-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K206C5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K125C5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K83C5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K69C5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K55C5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K33C5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K50S6-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/S550D5-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/S11E5-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/S14E5-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/W20E5-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/W22D5-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SE-K1650B6-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SE-K1375B6-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SE-K825B6-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SE-K550B5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SE-K220B5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SE-K110B5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SE-K55B5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SE-K33B5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SE-K25B5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K550B5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K220B5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K110B5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K55B5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K33B5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/SA-K25B5-Spec-v2.0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/C28D5-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kachai.com/C22M5-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  }
+ ],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.kachai.com/1000KW-1250KVA-Diesel-Generator-pd560526868.html",
+   "name": "1000KW/1250KVA Diesel Generator",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "tank",
+    "ambient",
+    "fuel_100",
+    "standards",
+    "brand"
+   ]
+  },
+  {
+   "url": "https://www.kachai.com/300KW-375KVA-320KW-400KVA-Diesel-Generator-pd592344868.html",
+   "name": "300KW/375KVA-320KW/400KVA Diesel Generator",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "tank",
+    "ambient",
+    "standards",
+    "brand"
+   ]
+  },
+  {
+   "url": "https://www.kachai.com/120KW-135KVA-144KW-180KVA-Diesel-Generator-pd589625868.html",
+   "name": "120KW/135KVA -144KW/180KVA Diesel Generator",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "tank",
+    "ambient",
+    "standards",
+    "brand"
+   ]
+  }
+ ],
+ "status": {
+  "200": 79,
+  "404": 66
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 48,
+  "genset_type": 48,
+  "tank": 48,
+  "ambient": 48,
+  "fuel_100": 16,
+  "standards": 48,
+  "brand": 48,
+  "voltage": 6,
+  "overload": 4,
+  "noise": 9,
+  "fuel": 3,
+  "dimensions": 3,
+  "made_in": 5,
+  "current": 1,
+  "frequency": 2,
+  "battery": 1
+ },
+ "stopped": false,
+ "minutes": 4,
+ "done": true
+}

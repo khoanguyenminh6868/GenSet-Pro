@@ -1,0 +1,152 @@
+{
+ "id": "tecgen-fujian",
+ "at": "2026-12-12T12:34:48.266Z",
+ "sites": [
+  "https://www.dgdieselgenerator.com/"
+ ],
+ "models": 40,
+ "have": {
+  "model": 40,
+  "power": 40,
+  "frequency": 26,
+  "voltage": 23,
+  "fuel_100": 14,
+  "phases": 9,
+  "tank": 10,
+  "weight": 7,
+  "power_factor": 4,
+  "ambient": 6,
+  "noise": 3,
+  "fuel": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.dgdieselgenerator.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 1361,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 882,
+ "productPagesMatched": 75,
+ "ourModelsOnWeb": 40,
+ "tablePages": 811,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.dgdieselgenerator.com/sale-44948374-cummins-series-diesiel-generators-cummins-genset-range-from-21kva-to-1500kva.html",
+   "name": "Cummins Series Diesiel Generators Cummins Genset Range From 21kVA To 1500kVA",
+   "rows": 61,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "made_in",
+    "brand",
+    "standards",
+    "frequency",
+    "voltage",
+    "phases",
+    "noise",
+    "overload",
+    "fuel_100",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "https://www.dgdieselgenerator.com/sale-47849850-3-phase-cummins-genset-ac-diesel-generator-with-open-silent-mobile-type-up-to-1500kva.html",
+   "name": "3 Phase Cummins Genset AC Diesel Generator With Open / Silent / Mobile Type Up To 1500kVA",
+   "rows": 61,
+   "matched": true,
+   "fields": [
+    "power",
+    "phases",
+    "genset_type",
+    "made_in",
+    "brand",
+    "standards",
+    "frequency",
+    "voltage",
+    "fuel_100",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "https://www.dgdieselgenerator.com/sale-41341090-60hz-cummins-3-phase-diesel-generator-25kva-1500kva.html",
+   "name": "60Hz Cummins 3 Phase Diesel Generator 25kVA-1500kVA",
+   "rows": 42,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "phases",
+    "genset_type",
+    "made_in",
+    "brand",
+    "standards",
+    "voltage",
+    "battery",
+    "overload",
+    "breaker",
+    "tank"
+   ]
+  }
+ ],
+ "status": {
+  "200": 1361
+ },
+ "refusals": [],
+ "robotsSkipped": 1,
+ "webNewCodes": 537,
+ "webNewExamples": [
+  "NOISELEVELDBA7M",
+  "TG28C",
+  "TG50C",
+  "TG69C",
+  "TG80C",
+  "TG110C",
+  "TG138C",
+  "TG152C",
+  "TG165C",
+  "TG207C",
+  "TG220C",
+  "TG275C"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 882,
+  "genset_type": 882,
+  "made_in": 716,
+  "brand": 868,
+  "standards": 719,
+  "frequency": 882,
+  "voltage": 838,
+  "phases": 791,
+  "noise": 620,
+  "overload": 129,
+  "fuel_100": 656,
+  "dimensions": 544,
+  "battery": 634,
+  "breaker": 328,
+  "tank": 617,
+  "ambient": 477,
+  "current": 151,
+  "weight": 489,
+  "fuel_75": 259,
+  "fuel_50": 258,
+  "power_factor": 309,
+  "freq_regulation": 60,
+  "fuel": 168,
+  "load_step": 3
+ },
+ "stopped": false,
+ "minutes": 34,
+ "done": true
+}

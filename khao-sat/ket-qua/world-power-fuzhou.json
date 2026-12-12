@@ -1,0 +1,47 @@
+{
+ "id": "world-power-fuzhou",
+ "at": "2026-12-12T12:13:55.260Z",
+ "sites": [
+  "http://worldpowergen.com/"
+ ],
+ "models": 186,
+ "have": {
+  "model": 186,
+  "power": 186,
+  "fuel": 2
+ },
+ "perSite": [
+  {
+   "site": "http://worldpowergen.com/",
+   "robots": 503,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 0,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0,
+   "home": "HTTP 503"
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "503": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

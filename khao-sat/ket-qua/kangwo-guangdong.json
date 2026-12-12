@@ -1,0 +1,52 @@
+{
+ "id": "kangwo-guangdong",
+ "at": "2026-12-12T12:17:10.996Z",
+ "sites": [
+  "https://www.alternator-kangwo.com/"
+ ],
+ "models": 123,
+ "have": {
+  "model": 123,
+  "power": 123,
+  "frequency": 38,
+  "dimensions": 123,
+  "weight": 123,
+  "current": 84,
+  "fuel_100": 82,
+  "fuel": 8
+ },
+ "perSite": [
+  {
+   "site": "https://www.alternator-kangwo.com/",
+   "robots": -1,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 0,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0,
+   "home": "fetch failed"
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "err": 4
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

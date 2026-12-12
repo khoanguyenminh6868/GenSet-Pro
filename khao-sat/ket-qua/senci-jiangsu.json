@@ -1,0 +1,120 @@
+{
+ "id": "senci-jiangsu",
+ "at": "2026-12-12T13:08:50.729Z",
+ "sites": [
+  "https://www.jssenci.com/"
+ ],
+ "models": 27,
+ "have": {
+  "model": 27,
+  "power": 27,
+  "fuel_100": 27
+ },
+ "perSite": [
+  {
+   "site": "https://www.jssenci.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 72,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 14,
+ "productPagesMatched": 2,
+ "ourModelsOnWeb": 27,
+ "tablePages": 12,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.jssenci.com/pd41948601.html",
+   "name": "上柴柴油发电机组",
+   "rows": 27,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "noise",
+    "voltage",
+    "battery",
+    "power",
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "tank",
+    "breaker"
+   ]
+  },
+  {
+   "url": "https://www.jssenci.com/pd48661701.html",
+   "name": "汉马柴油发电机组",
+   "rows": 5,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "noise",
+    "power",
+    "fuel_100",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.jssenci.com/pd41438601.html",
+   "name": "重庆康明斯柴油发电机组",
+   "rows": 86,
+   "matched": false,
+   "fields": [
+    "brand",
+    "genset_type",
+    "noise",
+    "fuel_100",
+    "weight",
+    "power",
+    "dimensions",
+    "tank",
+    "battery",
+    "breaker"
+   ]
+  }
+ ],
+ "status": {
+  "200": 72
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "brand": 14,
+  "genset_type": 14,
+  "noise": 14,
+  "voltage": 4,
+  "battery": 8,
+  "power": 12,
+  "fuel_100": 10,
+  "dimensions": 10,
+  "weight": 11,
+  "tank": 8,
+  "breaker": 9,
+  "standards": 1,
+  "frequency": 3,
+  "current": 2,
+  "freq_regulation": 1,
+  "ambient": 3,
+  "overload": 1,
+  "power_factor": 2,
+  "phases": 1,
+  "fuel": 1
+ },
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

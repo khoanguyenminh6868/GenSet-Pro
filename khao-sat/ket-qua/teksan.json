@@ -1,0 +1,489 @@
+{
+ "id": "teksan",
+ "at": "2026-12-12T09:11:06.895Z",
+ "sites": [
+  "https://www.teksan.com/"
+ ],
+ "models": 511,
+ "have": {
+  "model": 511,
+  "power": 497,
+  "frequency": 498,
+  "voltage": 498,
+  "phases": 498,
+  "tank": 13,
+  "weight": 13
+ },
+ "perSite": [
+  {
+   "site": "https://www.teksan.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 2445,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 1212,
+ "productPagesMatched": 1212,
+ "ourModelsOnWeb": 511,
+ "tablePages": 1190,
+ "pdf": [
+  {
+   "url": "https://cdn.teksan.com/files/corporate.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 8062135
+  },
+  {
+   "url": "https://cdn.teksan.com/files/Diesel-GenSet-User-Manual.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 4238861
+  },
+  {
+   "url": "https://cdn.teksan.com/files/Teksan-Rental-Global.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 3235316
+  },
+  {
+   "url": "https://cdn.teksan.com/files/twin-en.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://cdn.teksan.com/files/hybrid-generator-sets.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 10342032
+  },
+  {
+   "url": "https://www.teksan.com/files/TeksanMini_A4diplomatLeaflet_EN.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2970701
+  },
+  {
+   "url": "https://www.teksan.com/files/TJmini_DataSheet_Eng_TM2800.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 704934
+  },
+  {
+   "url": "https://www.teksan.com/files/TJmini_DataSheet_Eng_TM3300.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 996301
+  },
+  {
+   "url": "https://www.teksan.com/files/TJmini_DataSheet_Eng_TM3300EX.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1060844
+  },
+  {
+   "url": "https://www.teksan.com/files/TJmini_DataSheet_Eng_TM6600EX.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1135471
+  },
+  {
+   "url": "https://www.teksan.com/files/TJmini_DataSheet_Eng_TM8300EX.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1091610
+  },
+  {
+   "url": "https://www.teksan.com/files/TJmini_DataSheet_Eng_TM1000I.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 947067
+  },
+  {
+   "url": "https://www.teksan.com/files/TJmini_DataSheet_Eng_TM2000I.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 965589
+  },
+  {
+   "url": "https://www.teksan.com/files/TJmini_DataSheet_Eng_TM3000I.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1028907
+  },
+  {
+   "url": "https://www.teksan.com/files/TJmini_DataSheet_Eng_TM3000IE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1011261
+  },
+  {
+   "url": "https://www.teksan.com/files/TJmini_DataSheet_Eng_TM6500DSE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 956556
+  },
+  {
+   "url": "https://cdn.teksan.com/files/vma-53266-02c.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1117773
+  },
+  {
+   "url": "https://cdn.teksan.com/files/vma-53266-01c.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 647341
+  },
+  {
+   "url": "https://www.teksan.com/en/seismic-generator-set-solutions/vma-53266-02c.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.teksan.com/en/seismic-generator-set-solutions/vma-53266-01c.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.teksan.com/Files/tj3000hd-deutz.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1176178
+  },
+  {
+   "url": "https://www.teksan.com/Files/tj3000hd-perkins.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1176514
+  },
+  {
+   "url": "https://www.teksan.com/Files/tj6000hd-deutz.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1178773
+  },
+  {
+   "url": "https://www.teksan.com/Files/tj6000hd-perkins.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1178699
+  },
+  {
+   "url": "https://www.teksan.com/Files/tj10000hd-perkins.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1159276
+  },
+  {
+   "url": "https://www.teksan.com/en/pdf/7077/TJ30-RPE/400/",
+   "kind": "khac",
+   "from": "product",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.teksan.com/en/pdf/5939/TJT4F36HD/208/",
+   "kind": "khac",
+   "from": "product",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.teksan.com/en/pdf/7078/TJ45-RPE/400/",
+   "kind": "khac",
+   "from": "product",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.teksan.com/en/pdf/4774/TJ45S5-RH/400/",
+   "kind": "khac",
+   "from": "product",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.teksan.com/en/pdf/4789/TJT4F49HD/208/",
+   "kind": "khac",
+   "from": "product",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.teksan.com/en/pdf/7964/TJ53S5-RH/400/",
+   "kind": "khac",
+   "from": "product",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.teksan.com/en/pdf/8990/TJ59S5-RJ/400/",
+   "kind": "khac",
+   "from": "product",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.teksan.com/en/pdf/5941/TJT4F65JD/208/",
+   "kind": "khac",
+   "from": "product",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.teksan.com/en/pdf/5942/TJT4F78JD/208/",
+   "kind": "khac",
+   "from": "product",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.teksan.com/en/pdf/7079/TJ80-RPE/400/",
+   "kind": "khac",
+   "from": "product",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.teksan.com/en/pdf/7936/TJ87S5-RH/400/",
+   "kind": "khac",
+   "from": "product",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.teksan.com/en/pdf/4791/TJT4F92HD/208/",
+   "kind": "khac",
+   "from": "product",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.teksan.com/en/pdf/5943/TJT4F97JD/208/",
+   "kind": "khac",
+   "from": "product",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.teksan.com/en/pdf/7080/TJ100-RPE/400/",
+   "kind": "khac",
+   "from": "product",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.teksan.com/en/pdf/4779/TJ100S5-RJ/400/",
+   "kind": "khac",
+   "from": "product",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.teksan.com/en/pdf/4780/TJ124S5-RP/400/",
+   "kind": "khac",
+   "from": "product",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.teksan.com/en/pdf/5944/TJT4F128JD/208/",
+   "kind": "khac",
+   "from": "product",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.teksan.com/en/pdf/7081/TJ150-RPE/400/",
+   "kind": "khac",
+   "from": "product",
+   "noExt": true,
+   "size": null
+  }
+ ],
+ "probes": 150,
+ "samples": [
+  {
+   "url": "https://www.teksan.com/Files/tj3000hd-deutz.pdf",
+   "kind": "to-may",
+   "from": "https://www.teksan.com/en/hybrid-generator-TJ3000HD-DE-48-1/",
+   "size": 1176178,
+   "pages": 2,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 18.2 (Macintosh)",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.teksan.com/Files/tj3000hd-perkins.pdf",
+   "kind": "to-may",
+   "from": "https://www.teksan.com/en/hybrid-generator-TJ3000HD-PE-48-1/",
+   "size": 1176514,
+   "pages": 2,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 18.2 (Macintosh)",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://cdn.teksan.com/files/corporate.pdf",
+   "kind": "catalogue",
+   "from": "https://www.teksan.com/en/diesel-generator/",
+   "size": 8062135,
+   "pages": 36,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 19.3 (Macintosh)",
+   "fonts": 2,
+   "chars": 143,
+   "perPage": 4,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.teksan.com/en/diesel-generator/",
+   "name": "Diesel Generator",
+   "rows": 960,
+   "matched": true,
+   "fields": [
+    "power",
+    "standards",
+    "voltage",
+    "phases",
+    "genset_type",
+    "noise",
+    "load_step",
+    "battery"
+   ]
+  },
+  {
+   "url": "https://www.teksan.com/en/diesel-generator/",
+   "name": "Diesel Generator",
+   "rows": 960,
+   "matched": true,
+   "fields": [
+    "power",
+    "standards",
+    "voltage",
+    "phases",
+    "genset_type",
+    "noise",
+    "load_step",
+    "battery"
+   ]
+  },
+  {
+   "url": "https://www.teksan.com/en/natural-gas-generator/",
+   "name": "Natural Gas Generator",
+   "rows": 110,
+   "matched": true,
+   "fields": [
+    "power",
+    "standards",
+    "voltage",
+    "phases",
+    "tank",
+    "fuel_100",
+    "noise"
+   ]
+  }
+ ],
+ "status": {
+  "200": 2445,
+  "404": 3
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 1200,
+ "productFieldPages": {
+  "power": 1212,
+  "standards": 1212,
+  "voltage": 1205,
+  "phases": 1199,
+  "genset_type": 4,
+  "noise": 1208,
+  "load_step": 2,
+  "battery": 1209,
+  "tank": 1209,
+  "fuel_100": 1202,
+  "weight": 1206,
+  "frequency": 1200,
+  "power_factor": 1194,
+  "brand": 1,
+  "made_in": 1,
+  "ambient": 5,
+  "fuel": 5
+ },
+ "stopped": false,
+ "minutes": 72,
+ "done": true
+}

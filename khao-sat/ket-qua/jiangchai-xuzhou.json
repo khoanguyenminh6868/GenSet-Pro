@@ -1,0 +1,145 @@
+{
+ "id": "jiangchai-xuzhou",
+ "at": "2026-12-12T12:10:46.849Z",
+ "sites": [
+  "https://www.jc-zc.net/"
+ ],
+ "models": 285,
+ "have": {
+  "model": 285,
+  "power": 285,
+  "current": 285,
+  "fuel_100": 277,
+  "dimensions": 283,
+  "weight": 285,
+  "fuel": 6
+ },
+ "perSite": [
+  {
+   "site": "https://www.jc-zc.net/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 30,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 11,
+ "productPagesMatched": 11,
+ "ourModelsOnWeb": 285,
+ "tablePages": 11,
+ "pdf": [],
+ "probes": 1,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.jc-zc.net/product/product.php?id=23",
+   "name": "康明斯_发电机组厂家_江柴控股集团有限公司",
+   "rows": 82,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "fuel_100",
+    "power",
+    "current",
+    "dimensions",
+    "weight",
+    "voltage",
+    "frequency",
+    "tank",
+    "power_factor",
+    "standards",
+    "overload",
+    "battery",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.jc-zc.net/product/product.php?id=24",
+   "name": "玉柴_发电机组厂家_江柴控股集团有限公司",
+   "rows": 56,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "fuel_100",
+    "power",
+    "current",
+    "dimensions",
+    "weight",
+    "voltage",
+    "frequency",
+    "tank",
+    "power_factor",
+    "standards",
+    "overload",
+    "battery",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.jc-zc.net/product/product.php?id=27",
+   "name": "潍柴_发电机组厂家_江柴控股集团有限公司",
+   "rows": 51,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "ambient",
+    "power",
+    "current",
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "voltage",
+    "frequency",
+    "tank",
+    "power_factor",
+    "standards",
+    "overload",
+    "battery",
+    "noise"
+   ]
+  }
+ ],
+ "status": {
+  "200": 30,
+  "403": 1
+ },
+ "refusals": [
+  {
+   "url": "https://www.jc-zc.net/upload/",
+   "why": "HTTP 403 (PDF)"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "brand": 11,
+  "genset_type": 11,
+  "fuel_100": 11,
+  "power": 11,
+  "current": 11,
+  "dimensions": 11,
+  "weight": 11,
+  "voltage": 11,
+  "frequency": 11,
+  "tank": 11,
+  "power_factor": 11,
+  "standards": 11,
+  "overload": 11,
+  "battery": 11,
+  "noise": 11,
+  "ambient": 2,
+  "load_step": 2
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

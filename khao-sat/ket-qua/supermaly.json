@@ -1,0 +1,158 @@
+{
+ "id": "supermaly",
+ "at": "2026-12-12T13:15:07.645Z",
+ "sites": [
+  "https://www.sdsupermaly.com/"
+ ],
+ "models": 15,
+ "have": {
+  "model": 15,
+  "power": 15,
+  "voltage": 7,
+  "fuel": 15,
+  "dimensions": 15,
+  "weight": 15,
+  "frequency": 6,
+  "noise": 7
+ },
+ "perSite": [
+  {
+   "site": "https://www.sdsupermaly.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 2,
+   "fetched": 1324,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 1094,
+ "productPagesMatched": 58,
+ "ourModelsOnWeb": 15,
+ "tablePages": 100,
+ "pdf": [],
+ "probes": 72,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.sdsupermaly.com/products/page/8/",
+   "name": "Products",
+   "rows": 138,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "voltage",
+    "power_factor",
+    "frequency",
+    "freq_regulation",
+    "fuel_100",
+    "noise",
+    "dimensions",
+    "weight",
+    "brand",
+    "phases",
+    "battery",
+    "made_in",
+    "tank",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://www.sdsupermaly.com/products/page/7/",
+   "name": "Products",
+   "rows": 95,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "voltage",
+    "power_factor",
+    "frequency",
+    "freq_regulation",
+    "fuel_100",
+    "noise",
+    "dimensions",
+    "weight",
+    "brand",
+    "phases",
+    "battery",
+    "made_in",
+    "tank",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://www.sdsupermaly.com/generator-powered-by-cummins-engine/page/2/",
+   "name": "Generator Powered By Cummins Engine",
+   "rows": 87,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "voltage",
+    "power_factor",
+    "frequency",
+    "freq_regulation",
+    "fuel_100",
+    "noise",
+    "dimensions",
+    "weight",
+    "brand",
+    "phases",
+    "battery",
+    "made_in",
+    "tank",
+    "standards"
+   ]
+  }
+ ],
+ "status": {
+  "200": 1324,
+  "404": 71
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 435,
+ "webNewExamples": [
+  "GENSETMODELSC700GFK",
+  "VOLTAGE400V230V",
+  "CURRENT900A",
+  "SIZEMM470021002400",
+  "MODELKTAA19G6A",
+  "DISPLACEMENT19L",
+  "MODELHC534FS",
+  "GENSETMODELSC85GFK",
+  "VOLTAGEFLUCTUATION05",
+  "CURRENT108A",
+  "NOISELP1M100DBA",
+  "SIZEMM19008001500"
+ ],
+ "maybeLinks": 72,
+ "productFieldPages": {
+  "genset_type": 1094,
+  "power": 1094,
+  "voltage": 135,
+  "power_factor": 134,
+  "frequency": 136,
+  "freq_regulation": 129,
+  "fuel_100": 128,
+  "noise": 232,
+  "dimensions": 140,
+  "weight": 137,
+  "brand": 131,
+  "phases": 222,
+  "battery": 151,
+  "made_in": 132,
+  "tank": 140,
+  "standards": 129,
+  "ambient": 6,
+  "breaker": 8,
+  "overload": 1
+ },
+ "stopped": false,
+ "minutes": 35,
+ "done": true
+}

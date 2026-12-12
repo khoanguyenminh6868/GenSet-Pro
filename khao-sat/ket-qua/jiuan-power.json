@@ -1,0 +1,156 @@
+{
+ "id": "jiuan-power",
+ "at": "2026-12-12T12:31:53.761Z",
+ "sites": [
+  "https://www.jiuangenerator.com/"
+ ],
+ "models": 48,
+ "have": {
+  "model": 48,
+  "power": 48,
+  "voltage": 19,
+  "phases": 48,
+  "dimensions": 48,
+  "weight": 41,
+  "noise": 44,
+  "fuel_100": 5,
+  "fuel_75": 5,
+  "fuel_50": 5,
+  "tank": 11
+ },
+ "perSite": [
+  {
+   "site": "https://www.jiuangenerator.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 111,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 91,
+ "productPagesMatched": 67,
+ "ourModelsOnWeb": 48,
+ "tablePages": 73,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.jiuangenerator.com/275kva-perkins-diesel-generator553",
+   "name": "275KVA Perkins diesel generator",
+   "rows": 23,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "phases",
+    "voltage",
+    "power_factor",
+    "noise",
+    "tank",
+    "dimensions",
+    "weight",
+    "genset_type",
+    "ambient",
+    "overload",
+    "brand",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://www.jiuangenerator.com/275kva-perkins-diesel-generator688",
+   "name": "275KVA Perkins diesel generator",
+   "rows": 23,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "frequency",
+    "phases",
+    "voltage",
+    "power_factor",
+    "noise",
+    "tank",
+    "dimensions",
+    "weight",
+    "overload",
+    "brand",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://www.jiuangenerator.com/150kva-perkins-diesel-generator-",
+   "name": "150KVA Perkins diesel generator",
+   "rows": 22,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "frequency",
+    "phases",
+    "voltage",
+    "power_factor",
+    "noise",
+    "tank",
+    "dimensions",
+    "weight",
+    "overload",
+    "brand",
+    "standards"
+   ]
+  }
+ ],
+ "status": {
+  "200": 111
+ },
+ "refusals": [],
+ "robotsSkipped": 1,
+ "webNewCodes": 3,
+ "webNewExamples": [
+  "FUELCONSUMPTION100",
+  "FUELCONSUMPTION75",
+  "FUELCONSUMPTION50"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 91,
+  "frequency": 84,
+  "fuel_100": 37,
+  "fuel_75": 12,
+  "fuel_50": 11,
+  "phases": 74,
+  "voltage": 83,
+  "power_factor": 73,
+  "noise": 84,
+  "tank": 46,
+  "dimensions": 75,
+  "weight": 68,
+  "genset_type": 85,
+  "ambient": 21,
+  "overload": 73,
+  "brand": 82,
+  "standards": 81,
+  "battery": 9,
+  "freq_regulation": 5,
+  "breaker": 8,
+  "made_in": 22,
+  "load_step": 8,
+  "current": 1
+ },
+ "stopped": false,
+ "minutes": 3,
+ "done": true
+}

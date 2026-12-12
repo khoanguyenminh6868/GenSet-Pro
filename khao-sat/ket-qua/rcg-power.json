@@ -1,0 +1,174 @@
+{
+ "id": "rcg-power",
+ "at": "2026-12-12T10:23:13.862Z",
+ "sites": [
+  "https://www.rcgpower.com/"
+ ],
+ "models": 418,
+ "have": {
+  "model": 418,
+  "power": 418,
+  "fuel": 11
+ },
+ "perSite": [
+  {
+   "site": "https://www.rcgpower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 775,
+   "left": 318,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 677,
+ "productPagesMatched": 675,
+ "ourModelsOnWeb": 415,
+ "tablePages": 607,
+ "pdf": [
+  {
+   "url": "https://images.yybcdn.com/sites/96500/96924/20251120131740759.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 69287152
+  },
+  {
+   "url": "https://images.yybcdn.com/sites/101500/101599/20251120131740759.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 69287152
+  },
+  {
+   "url": "https://images.yybcdn.com/sites/96500/96924/20251120131436920.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 7158049
+  },
+  {
+   "url": "https://images.yybcdn.com/sites/101500/101599/20251120131436920.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 7158049
+  }
+ ],
+ "probes": 150,
+ "samples": [
+  {
+   "url": "https://images.yybcdn.com/sites/96500/96924/20251120131436920.pdf",
+   "kind": "catalogue",
+   "from": "https://www.rcgpower.com/Home1.html",
+   "size": 7158049,
+   "pages": 22,
+   "producer": "Adobe Acrobat 9.0 Image Conversion Plug-in",
+   "creator": "Adobe Acrobat 9.0",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe Acrobat  Image Conversion Plug-in",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://images.yybcdn.com/sites/96500/96924/20251120131740759.pdf",
+   "kind": "khac",
+   "err": "quá 30 MB"
+  },
+  {
+   "url": "https://images.yybcdn.com/sites/101500/101599/20251120131740759.pdf",
+   "kind": "khac",
+   "err": "quá 30 MB"
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.rcgpower.com/products/Diesel-Generator-Set/R-H-Series.html",
+   "name": "R-WB Series (Baudouin)",
+   "rows": 194,
+   "matched": true,
+   "fields": [
+    "made_in",
+    "genset_type",
+    "frequency",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.rcgpower.com/products/Diesel-Generator-Set/Powered-by-Baudouin/50Hz_1542283/R-WB-Series-LSA-/R-WB18D5-S-Stage-2-.html",
+   "name": "R-WB18D5-S（Stage 2）",
+   "rows": 194,
+   "matched": true,
+   "fields": [
+    "made_in",
+    "frequency",
+    "genset_type",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.rcgpower.com/products/Diesel-Generator-Set/Powered-by-Baudouin/50Hz_1542283/R-WB-Series-LSA-/R-WB23D5-S-Stage-2-.html",
+   "name": "R-WB23D5-S（Stage 2）",
+   "rows": 194,
+   "matched": true,
+   "fields": [
+    "made_in",
+    "frequency",
+    "genset_type",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 775,
+  "404": 3368
+ },
+ "refusals": [],
+ "robotsSkipped": 86,
+ "webNewCodes": 68,
+ "webNewExamples": [
+  "RWB2000D5SSTAGE3",
+  "RWB1875D5SSTAGE3",
+  "RWB1750D5SSTAGE3",
+  "RWB1500D5SSTAGE3",
+  "RWB1375D5SSTAGE3",
+  "RWB1250D5SSTAGE3",
+  "RWB1125D5SSTAGE3",
+  "RWB1000D5SSTAGE3",
+  "RWB900D5SSTAGE3",
+  "RWB800D5SSTAGE3",
+  "RWB750D5SSTAGE3",
+  "RWB650D5SSTAGE3"
+ ],
+ "maybeLinks": 3230,
+ "productFieldPages": {
+  "made_in": 550,
+  "genset_type": 454,
+  "frequency": 669,
+  "power": 675,
+  "tank": 200,
+  "overload": 1,
+  "ambient": 247,
+  "noise": 311,
+  "weight": 71,
+  "voltage": 1,
+  "phases": 1,
+  "power_factor": 1,
+  "standards": 1,
+  "dimensions": 2
+ },
+ "stopped": false,
+ "minutes": 104,
+ "done": true
+}

@@ -1,0 +1,906 @@
+{
+ "id": "superwatt-swt",
+ "at": "2026-12-12T12:17:52.951Z",
+ "sites": [
+  "https://swt.cn/"
+ ],
+ "models": 78,
+ "have": {
+  "model": 78,
+  "power": 65,
+  "frequency": 78,
+  "voltage": 68,
+  "phases": 30,
+  "power_factor": 11,
+  "fuel_100": 1,
+  "fuel_75": 1,
+  "ambient": 1
+ },
+ "perSite": [
+  {
+   "site": "https://swt.cn/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 97,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 54,
+ "productPagesMatched": 24,
+ "ourModelsOnWeb": 78,
+ "tablePages": 44,
+ "pdf": [
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/753d9d17f556-_-__-_60HZ-SC1250X-KTA38-G4-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 557569
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/493e023b53cf-_-__-_50HZ-SC1250-QSK38-G2-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 556920
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/906840be7c6c-_-__-_50HZ-SC1250-KTA38-G9-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 557860
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/9ea5135f8287-60HZ-SK40.4X-V3300-BG-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 506172
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/1a099ffc3146-60HZ-SK40.4X-1P-V3300-BG-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 505727
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/c1c243bb1104-50HZ-SK32.5-1P-V3300-BG-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 509042
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/e8d5709c3bcf-50HZ-SK32.5-V3300-BG-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 505564
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/9f00e1589c7e-_-__-_SW413X-WP13D385E201-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 524487
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/b4b1dbb67060-_-__-_SW400-WP13D385E310-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 526046
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/9206115763cd-_-__-_SW400-WP13D385E200-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 524729
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/619f2eac00f5-_-__-_SY688-YC6TD840-D31-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 519306
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/035dde92acf4-_-__-_SB2750X-20M33G2200-6-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 545731
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/e5bd55db06d3-_-__-_SB2750X-12M55G2250-6-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 545303
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/963f1552211a-_-__-_SB2750-12M55G2750-5-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 545535
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/9dd5ccbaaa74-_-__-_SB2750-12M55G4D3-5-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 545771
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/210d709ddd0b-_-__-_SS413-6ETAA11.8-G31-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 521126
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/c86a330b71b6-_-__-_SM2500-50HZ-EN-16V4000G24F-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 548828
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/47836e7dbcfd-_-__-_SP220-50HZ-1206D-E70TTAG1-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 529522
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/44e59228b4c2-_-__-_SP220-50HZ-1206A-E70TTAG1-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 529478
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/c872dc60f8e6-50HZ-SC500-KTA19-G3-EN-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 556258
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/a4e66c1cd199-SML715-12V1600G20F-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 507560
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/c9ec2637192c-SML660-12V1600G10F-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 506385
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/5f1a9245c762-SML550-10V1600G20F-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 506073
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/42362effb282-SML500-10V1600G10F-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 506196
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/d3cc4dbe9dc2-60HZ-SK49X-EN-V3300-T-BG.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 508726
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/cb866a30f5b2-60HZ-SK49X-1P-EN-V3300-T-BG.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 506684
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/1c8425b0a076-50HZ-SK40-1P-EN-V3300-T-BG.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 506480
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/6963066cc507-50HZ-SK40-EN-V3300-T-BG.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 506297
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/3cdae54b73e6-_-__-_SY2750-YC16VC3300-D31-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 537899
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/0a8aa03cf53d-SV770-EN-TWD1645GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 520810
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/9af3a4f42047-_-__-_SP250X-60HZ-1206D-E70TTAG1-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 529653
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/bc008d9c286e-_-__-_SP250X-60HZ-1206A-E70TTAG1-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 529670
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/bf5e7e513850-_-__-_SP250-50HZ-1206D-E70TTAG2-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 529489
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/af38f8338738-_-__-_SP250-50HZ-1206A-E70TTAG2-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 529478
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/3bb7bd1576fb-SY550-YC6T660L-D31-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 519321
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/e83244f6f73a-SY550-YC6K660-D30-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 519575
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/5a6f670e9e6b-SY480-YC6K600-D30-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 520193
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/1194ec55c60b-SY440-YC6K520-D30-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 521009
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/e9a64a307bec-SY413-YC6K500-D31-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 520175
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/d1a7d9b25126-SY95-YC4D120-D31-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 520924
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/10b022373784-SY83-YC4D105-D34-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 520108
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/07ea4c8426d0-SY69-YC4D90-D34-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 521243
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/9fd2aac74693-SY55-YCD4V33H6-75-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 519230
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/c21789d1d1f8-SY55-YC4D80-D34-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 521068
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/8b05ad3053ed-SY3000-YC16VC3600-D31-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 537077
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/d0371a3541d3-SY2750-YC16VC3300-D31-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 537899
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/5a9be7962dbd-SY2500-YC16VC3000-D31-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 537904
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/3be2c5ea83c0-SY880-YC6TH1070-D31-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 520174
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/d3e3c6ee0627-SY880-YC6C1070-D31-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 521205
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/44ceb4a6eb46-SY825-YC6TD1000-D30-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 520284
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/25e93b9e409f-SY825-YC6C1020-D31-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 521164
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/782de4e4eaa6-SY750-YC6TD900-D31-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 520641
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/c3e58121cba4-SY688-YC6TD840-D31-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 519306
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/beac2e601533-SY605-YC6TD780-D31-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 520305
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/dc79a38300bd-_-__-_SC715-QSKTAA19-G4-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 558210
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/9ee1132b1167-_-__-_SC715-KT38-G-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 557759
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/98b1f1675e90-_-__-_SC688X-QSKTAA19-G4-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 559699
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/807ff0056929-_-__-_SC688-KTA19-G8A-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 558153
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/536da9834810-_-__-_SP2200-4016TAG2A-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 564205
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/09158154e336-60HZ-SC633X-KTA19-G4-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 555982
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/df55fb76d259-50HZ-SC550-QSX15-G8-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 555117
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/2157c886e7af-50HZ-SC550-KTA19-G4-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 553814
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/189a87296c43-24kW-diesel-generator-SCM30X-4B3.9-G2-EN-CumminsMecc-alte-.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 506506
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/c72b31d536c0-24kW-diesel-generator-SCM30-4B3.9-G2-EN-CumminsMecc-alte-.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 506262
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/c4748bcebf67-_-__-_50HZ-SC2500-QSK60-G21-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 556156
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/6cd8dbe62f7a-_-__-_50HZ-SC2500-QSK60-G13-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 553997
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/5d81a474eedd-_-__-_50HZ-SC2500-QSK60-G8-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 556278
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/a2159848cfa3-_-__-_SC375-NTA855-G2A-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 556669
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/f6d7459e3931-50HZ-SC2500-QSK60-G21-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 556156
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/f768985e6165-50HZ-SC2500-QSK60-G13-EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 553997
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/442d74f7d879-440kW-60HZ-diesel-generator-SCM550-QSX15-G8ECO40-3S-4B-EN-CumminsMecc-alte.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 501596
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/e22a489e49cb-392kW-60HZ-diesel-generator-SCM490X-KTA19-G2ECO40-1S-4B-EN-CumminsMecc-alte.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 509836
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/fdfa5dff4206-386kW-50HZ-diesel-generator-SCM483-6ZTAA13-G2-EN-CumminsMecc-alte.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 506640
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/097c0e462da1-332kW-60HZ-diesel-generator-SCM415X-6ZTAA13-G3-EN-CumminsMecc-alte.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 506627
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/8017770d9780-280kW-50HZ-diesel-generator-SCM350-MTA11-G3ECO38-3L-4A-EN-CumminsMecc-alte.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 508818
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/31d1d3769b46-160kW-50HZ-diesel-generator-SCM200-6CTA8.3-G1-EN-CumminsMecc-alte.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 505629
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/a8b5a93cd2e9-114kW-60HZ-diesel-generator-SCM143X-6BTA5.9-G2-EN-CumminsMecc-alte.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 506220
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/5e243538150b-34kW-50HZ-diesel-generator-SCM43-4BT3.9-G1-EN-CumminsMecc-alte.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 506606
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/b1d840ff2e2b-24kW-60HZ-diesel-generator-SCM30X-4B3.9-G2-EN-CumminsMecc-alte.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 506506
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/3e3e975311f4-50HZ-SC250-6LTAA8.9-G2-EN-4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 672472
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/e7caefc29883-50HZ-SC250-6LTAA8.9-G2-EN-3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 564346
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/ebbec947b76a-50HZ-SC250-6LTAA8.9-G2-EN-2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 212947
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/4c6caa8d8ea4-50HZ-SC250-6LTAA8.9-G2-EN-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 566519
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/753d9d17f556-_-__-_60HZ-SC1250X-KTA38-G4-EN.pdf",
+   "kind": "to-may",
+   "from": "https://swt.cn/products/cummins-series-1000kw-1250kva-diesel-generator-set/",
+   "size": 557569,
+   "pages": 8,
+   "producer": "",
+   "creator": "WPS 文字",
+   "fonts": 10,
+   "chars": 7131,
+   "perPage": 891,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 3,
+   "fields": [
+    "weight",
+    "power",
+    "frequency",
+    "voltage",
+    "dimensions",
+    "genset_type",
+    "ambient",
+    "overload",
+    "fuel_75",
+    "fuel_50",
+    "fuel_100",
+    "made_in",
+    "battery",
+    "phases",
+    "power_factor",
+    "breaker",
+    "brand",
+    "tank"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "voltage",
+     "dims",
+     "start",
+     "ambient",
+     "asp",
+     "cooling",
+     "cyl",
+     "fuel50",
+     "disp",
+     "bore",
+     "compr"
+    ],
+    "producer": "WPS 文字",
+    "sig": "4ca9377c"
+   }
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/493e023b53cf-_-__-_50HZ-SC1250-QSK38-G2-EN.pdf",
+   "kind": "to-may",
+   "from": "https://swt.cn/products/cummins-series-1000kw-1250kva-diesel-generator-set/",
+   "size": 556920,
+   "pages": 8,
+   "producer": "",
+   "creator": "WPS 文字",
+   "fonts": 10,
+   "chars": 7132,
+   "perPage": 892,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 3,
+   "fields": [
+    "weight",
+    "power",
+    "frequency",
+    "voltage",
+    "dimensions",
+    "genset_type",
+    "ambient",
+    "overload",
+    "fuel_75",
+    "fuel_50",
+    "fuel_100",
+    "made_in",
+    "battery",
+    "phases",
+    "power_factor",
+    "breaker",
+    "brand",
+    "tank"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "voltage",
+     "dims",
+     "start",
+     "ambient",
+     "asp",
+     "cooling",
+     "cyl",
+     "fuel50",
+     "disp",
+     "bore",
+     "compr"
+    ],
+    "producer": "WPS 文字",
+    "sig": "4ca9377c"
+   }
+  },
+  {
+   "url": "https://swt.cn/wp-content/uploads/swt-products/906840be7c6c-_-__-_50HZ-SC1250-KTA38-G9-EN.pdf",
+   "kind": "to-may",
+   "from": "https://swt.cn/products/cummins-series-1000kw-1250kva-diesel-generator-set/",
+   "size": 557860,
+   "pages": 8,
+   "producer": "",
+   "creator": "WPS 文字",
+   "fonts": 10,
+   "chars": 7121,
+   "perPage": 890,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 2,
+   "fields": [
+    "weight",
+    "power",
+    "frequency",
+    "voltage",
+    "dimensions",
+    "genset_type",
+    "ambient",
+    "overload",
+    "fuel_75",
+    "fuel_50",
+    "fuel_100",
+    "made_in",
+    "battery",
+    "phases",
+    "power_factor",
+    "breaker",
+    "brand",
+    "tank"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "voltage",
+     "dims",
+     "start",
+     "ambient",
+     "asp",
+     "cooling",
+     "cyl",
+     "fuel50",
+     "disp",
+     "bore",
+     "compr"
+    ],
+    "producer": "WPS 文字",
+    "sig": "4ca9377c"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://swt.cn/products/300kw-375kva-sdec-diesel-generator-set/",
+   "name": "300kW / 375kVA SDEC Diesel Generator Set",
+   "rows": 22,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "voltage",
+    "genset_type",
+    "power_factor",
+    "ambient",
+    "dimensions",
+    "weight",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "phases",
+    "noise",
+    "tank",
+    "brand",
+    "breaker",
+    "battery",
+    "overload"
+   ]
+  },
+  {
+   "url": "https://swt.cn/products/baudouin-series-2000-kw-2500-kva-diesel-generator-set/",
+   "name": "Baudouin Series ( 2000 )kW ( 2500 )kVA Diesel Generator Set",
+   "rows": 20,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "voltage",
+    "genset_type",
+    "power_factor",
+    "brand",
+    "fuel_75",
+    "fuel_50",
+    "dimensions",
+    "weight",
+    "ambient",
+    "phases",
+    "breaker",
+    "overload"
+   ]
+  },
+  {
+   "url": "https://swt.cn/products/swt-cummins-series-360kw-450kva-diesel-generator-set/",
+   "name": "SWT Cummins Series 360kW / 450kVA Diesel Generator Set",
+   "rows": 20,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "voltage",
+    "genset_type",
+    "fuel_75",
+    "fuel_50",
+    "power_factor",
+    "ambient",
+    "dimensions",
+    "weight",
+    "brand",
+    "fuel_100",
+    "battery",
+    "phases",
+    "breaker",
+    "tank",
+    "overload"
+   ]
+  }
+ ],
+ "status": {
+  "200": 98
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 25,
+ "webNewExamples": [
+  "SK40",
+  "SK401P",
+  "SK49X",
+  "SK49X1P",
+  "SV770",
+  "SY33",
+  "SY41",
+  "SY55",
+  "SY69",
+  "SY83",
+  "SY156",
+  "SY180"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 45,
+  "frequency": 50,
+  "voltage": 46,
+  "genset_type": 46,
+  "power_factor": 38,
+  "ambient": 26,
+  "dimensions": 31,
+  "weight": 32,
+  "fuel_100": 8,
+  "fuel_75": 26,
+  "fuel_50": 26,
+  "phases": 25,
+  "noise": 20,
+  "tank": 41,
+  "brand": 54,
+  "breaker": 40,
+  "battery": 28,
+  "overload": 15,
+  "made_in": 2,
+  "fuel": 8,
+  "load_step": 1
+ },
+ "stopped": false,
+ "minutes": 5,
+ "done": true
+}
