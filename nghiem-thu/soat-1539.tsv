@@ -1,0 +1,485 @@
+supplierId	tenToMay	gensetFrom	dongCo	dauPhat	congSuat	nguon(n:bang:dong)	soNguon	kiem	ghiChu
+gb-power	GB-C1000	ô của dòng	KTA38-G2A		standby 1100kVA 880kW; prime 1000kVA 800kW	113:12:20	1	ĐÚNG ô nguồn	
+gb-power	GB-C1000	ô của dòng	KTA38-G5		standby 1100kVA 880kW; prime 1000kVA 800kW	114:13:24	1	ĐÚNG ô nguồn	
+gb-power	GB-C100	ô của dòng	6BT5.9-G1		standby 110kVA 88kW; prime 100kVA 80kW	113:12:4	1	ĐÚNG ô nguồn	
+gb-power	GB-C100	ô của dòng	6BT5.9-G2		standby 110kVA 88kW; prime 100kVA 80kW	114:13:6	1	ĐÚNG ô nguồn	
+gb-power	GB-C1125	ô của dòng	KTA38-G4		standby 1238kVA 990kW; prime 1125kVA 900kW	113:12:21	1	ĐÚNG ô nguồn	
+gb-power	GB-C1125	ô của dòng	KTA38-G9		standby 1237kVA 990kW; prime 1125kVA 900kW	114:13:25	1	ĐÚNG ô nguồn	
+gb-power	GB-C125	ô của dòng	6BTA5.9-G2		standby 138kVA 110kW; prime 125kVA 100kW; standby 138kVA 110kW; prime 125kVA 100kW	113:12:5	2	ĐÚNG ô nguồn	
+gb-power	GB-C1250	ô của dòng	KTA38-G9		standby 1375kVA 1100kW; prime 1250kVA 1000kW	113:12:22	1	ĐÚNG ô nguồn	
+gb-power	GB-C1250	ô của dòng	KTA50-G3		standby 1375kVA 1100kW; prime 1250kVA 1000kW	114:13:26	1	ĐÚNG ô nguồn	
+gb-power	GB-C140	ô của dòng	6BTAA5.9-G2		standby 154kVA 123kW; prime 140kVA 112kW	114:13:8	1	ĐÚNG ô nguồn	
+gb-power	GB-C1400	ô của dòng	KTA50-G8		standby 1540kVA 1232kW; prime 1400kVA 1120kW	114:13:27	1	ĐÚNG ô nguồn	
+gb-power	GB-C150	ô của dòng	6BTAA5.9-G2		standby 165kVA 132kW; prime 150kVA 120kW	113:12:6	1	ĐÚNG ô nguồn	
+gb-power	GB-C1500	ô của dòng	KTA50-G9		standby 1650kVA 1320kW; prime 1500kVA 1200kW	113:12:23	1	ĐÚNG ô nguồn	
+gb-power	GB-C1500	ô của dòng	KTA50-GS8		standby 1650kVA 1320kW; prime 1500kVA 1200kW	114:13:28	1	ĐÚNG ô nguồn	
+gb-power	GB-C175	ô của dòng	6CTA8.3-G2		standby 193kVA 154kW; prime 175kVA 140kW	113:12:7	1	ĐÚNG ô nguồn	
+gb-power	GB-C180	ô của dòng	6CTA8.3-G2		standby 200kVA 160kW; prime 180kVA 144kW	114:13:9	1	ĐÚNG ô nguồn	
+gb-power	GB-C1875	ô của dòng	QSK60-G3		standby 2062kVA 1650kW; prime 1875kVA 1500kW	114:13:29	1	ĐÚNG ô nguồn	
+gb-power	GB-C200	ô của dòng	6CTA8.3-G2		standby 212kVA 170kW; prime 200kVA 160kW	113:12:8	1	ĐÚNG ô nguồn	
+gb-power	GB-C200	ô của dòng	6CTAA8.3-G2		standby 220kVA 176kW; prime 200kVA 160kW	114:13:10	1	ĐÚNG ô nguồn	
+gb-power	GB-C2045	ô của dòng	QSK60-G4		standby 2250kVA 1800kW; prime 2050kVA 1636kW	114:13:30	1	ĐÚNG ô nguồn	
+gb-power	GB-C220	ô của dòng	6CTAA8.3-G2		standby 242kVA 194kW; prime 220kVA 176kW	113:12:9	1	ĐÚNG ô nguồn	
+gb-power	GB-C250	ô của dòng	6LTAA8.9-G2		standby 275kVA 220kW; prime 250kVA 200kW; standby 275kVA 220kW; prime 250kVA 200kW	113:12:10	2	ĐÚNG ô nguồn	
+gb-power	GB-C25	ô của dòng	4B3.9-G		standby 28kVA 22kW; prime 25kVA 20kW	114:13:0	1	ĐÚNG ô nguồn	
+gb-power	GB-C25	ô của dòng	4B3.9-G1		standby 28kVA 22kW; prime 25kVA 20kW	113:12:0	1	ĐÚNG ô nguồn	
+gb-power	GB-C30	ô của dòng	4B3.9-G2		standby 33kVA 26.4kW; prime 30kVA 24kW	113:12:1	1	ĐÚNG ô nguồn	
+gb-power	GB-C300	ô của dòng	NTA855-G1		standby 330kVA 264kW; prime 300kVA 240kW	113:12:11	1	ĐÚNG ô nguồn	
+gb-power	GB-C300	ô của dòng	NTA855-G1A		standby 330kVA 264kW; prime 300kVA 240kW	114:13:12	1	ĐÚNG ô nguồn	
+gb-power	GB-C325	ô của dòng	NTA855-G1B		standby 358kVA 286kW; prime 325kVA 260kW	114:13:13	1	ĐÚNG ô nguồn	
+gb-power	GB-C35	ô của dòng	4BT3.9-G1		standby 39kVA 31kW; prime 35kVA 28kW	114:13:1	1	ĐÚNG ô nguồn	
+gb-power	GB-C350	ô của dòng	NTA855-G1B		standby 385kVA 308kW; prime 350kVA 280kW	113:12:12	1	ĐÚNG ô nguồn	
+gb-power	GB-C350	ô của dòng	NTA855-G2A		standby 385kVA 308kW; prime 350kVA 280kW	114:13:14	1	ĐÚNG ô nguồn	
+gb-power	GB-C400	ô của dòng	NTA855-G3		standby 440kVA 352kW; prime 400kVA 320kW	113:12:13	1	ĐÚNG ô nguồn	
+gb-power	GB-C400	ô của dòng	NTAA855-G7A		standby 440kVA 352kW; prime 400kVA 320kW	114:13:15	1	ĐÚNG ô nguồn	
+gb-power	GB-C40	ô của dòng	4BT3.9-G1		standby 44kVA 35.2kW; prime 40kVA 32kW	113:12:2	1	ĐÚNG ô nguồn	
+gb-power	GB-C40	ô của dòng	4BT3.9-G2		standby 44kVA 35kW; prime 40kVA 32kW	114:13:2	1	ĐÚNG ô nguồn	
+gb-power	GB-C450	ô của dòng	KTA19-G2		standby 495kVA 396kW; prime 450kVA 360kW	113:12:14	1	ĐÚNG ô nguồn	
+gb-power	GB-C450	ô của dòng	KTA19-G3		standby 500kVA 400kW; prime 450kVA 360kW	114:13:16	1	ĐÚNG ô nguồn	
+gb-power	GB-C50	ô của dòng	4BTA3.9-G2		standby 55kVA 44kW; prime 50kVA 40kW	114:13:3	1	ĐÚNG ô nguồn	
+gb-power	GB-C500	ô của dòng	KTA19-G3		standby 550kVA 440kW; prime 500kVA 400kW	113:12:15	1	ĐÚNG ô nguồn	
+gb-power	GB-C500	ô của dòng	KTA19-G4		standby 550kVA 440kW; prime 500kVA 400kW	114:13:17	1	ĐÚNG ô nguồn	
+gb-power	GB-C550	ô của dòng	KTAA19-G5		standby 605kVA 484kW; prime 550kVA 440kW	114:13:18	1	ĐÚNG ô nguồn	
+gb-power	GB-C562	ô của dòng	KTA19-G4		standby 625kVA 500kW; prime 562kVA 450kW	113:12:16	1	ĐÚNG ô nguồn	
+gb-power	GB-C60	ô của dòng	4BTA3.9-G2		standby 66kVA 52.8kW; prime 60kVA 48kW	114:13:4	1	ĐÚNG ô nguồn	
+gb-power	GB-C600	ô của dòng	KTAA19-G8		standby 660kVA 528kW; prime 600kVA 480kW	114:13:19	1	ĐÚNG ô nguồn	
+gb-power	GB-C625	ô của dòng	KTAA19-G6A		standby 688kVA 550kW; prime 625kVA 500kW	114:13:20	1	ĐÚNG ô nguồn	
+gb-power	GB-C63	ô của dòng	4BTA3.9-G1		standby 69kVA 55kW; prime 63kVA 50kW	113:12:3	1	ĐÚNG ô nguồn	
+gb-power	GB-C688	ô của dòng	KTAA19-G6A		standby 756kVA 605kW; prime 688kVA 550kW	113:12:17	1	ĐÚNG ô nguồn	
+gb-power	GB-C750	ô của dòng	KT38-G		standby 825kVA 660kW; prime 750kVA 600kW	113:12:18	1	ĐÚNG ô nguồn	
+gb-power	GB-C750	ô của dòng	KTA38-G2		standby 825kVA 660kW; prime 750kVA 600kW	114:13:21	1	ĐÚNG ô nguồn	
+gb-power	GB-C800	ô của dòng	KTA38-G2B		standby 880kVA 704kW; prime 800kVA 640kW	114:13:22	1	ĐÚNG ô nguồn	
+gb-power	GB-C90	ô của dòng	6BTA5.9-G		standby 100kVA 80kW; prime 90kVA 72kW	114:13:5	1	ĐÚNG ô nguồn	
+gb-power	GB-C900	ô của dòng	KTA38-G2		standby 990kVA 792kW; prime 900kVA 720kW	113:12:19	1	ĐÚNG ô nguồn	
+gb-power	GB-C900	ô của dòng	KTA38-G2A		standby 1000kVA 800kW; prime 900kVA 720kW	114:13:23	1	ĐÚNG ô nguồn	
+gb-power	GB-D100	ô của dòng	BF4M1013E		standby 110kVA 88kW	104:3:2	1	ĐÚNG ô nguồn	
+gb-power	GB-D100	ô của dòng	BF4M1013EC		standby 110kVA 88kW	103:2:2	1	ĐÚNG ô nguồn	
+gb-power	GB-D100	ô của dòng	TD226B-6D	UCI274C	prime 100kVA 80kW; standby 110kVA 88kW	1038:51:tờ dọc	1	ĐÚNG ô nguồn	
+gb-power	GB-D112	ô của dòng	BF4M1013EC		standby 125kVA 100kW; prime 112kVA 90kW; standby 125kVA 100kW; prime 112kVA 90kW	103:2:3	2	ĐÚNG ô nguồn	
+gb-power	GB-D125	ô của dòng	BF4M1013FC		standby 138kVA 110kW; prime 125kVA 100kW; standby 138kVA 110kW; prime 125kVA 100kW	103:2:4	2	ĐÚNG ô nguồn	
+gb-power	GB-D162	ô của dòng	BF6M1013EC		standby 180kVA 144kW; prime 162kVA 130kW; standby 179kVA 143kW; prime 162kVA 130kW	103:2:5	2	ĐÚNG ô nguồn	
+gb-power	GB-D188	ô của dòng	BF6M1013FCG2		standby 207kVA 165kW; prime 188kVA 150kW	103:2:6	1	ĐÚNG ô nguồn	
+gb-power	GB-D200	ô của dòng	BF6M1013FCG2		standby 220kVA 176kW; prime 200kVA 160kW	104:3:6	1	ĐÚNG ô nguồn	
+gb-power	GB-D200	ô của dòng	BF6M1013FCG3		standby 220kVA 176kW; prime 200kVA 160kW	103:2:7	1	ĐÚNG ô nguồn	
+gb-power	GB-D225	ô của dòng	BF6M1013FCG3		standby 248kVA 198kW; prime 220kVA 180kW	104:3:7	1	ĐÚNG ô nguồn	
+gb-power	GB-D225	ô của dòng	BF6M1015C-LA GA		standby 248kVA 198kW; prime 225kVA 180kW	103:2:8	1	ĐÚNG ô nguồn	
+gb-power	GB-D225	ô của dòng	BF6M1015C-LA GB		standby 248kVA 198kW; prime 225kVA 180kW	104:3:8	1	ĐÚNG ô nguồn	
+gb-power	GB-D250	ô của dòng	BF6M1015C-LA G1A		standby 275kVA 220kW; prime 250kVA 200kW	103:2:9	1	ĐÚNG ô nguồn	
+gb-power	GB-D250	ô của dòng	BF6M1015C-LA G1B		standby 275kVA 220kW; prime 250kVA 200kW	104:3:9	1	ĐÚNG ô nguồn	
+gb-power	GB-D300	ô của dòng	BF6M1015C-LA G28		standby 313kVA 250kW; prime 300kVA 240kW	104:3:10	1	ĐÚNG ô nguồn	
+gb-power	GB-D300	ô của dòng	BF6M1015C-LA G3A		standby 330kVA 264kW; prime 300kVA 240kW	103:2:10	1	ĐÚNG ô nguồn	
+gb-power	GB-D312	ô của dòng	BF6M1015C-LA G3B		standby 344kVA 275kW; prime 312kVA 250kW	104:3:11	1	ĐÚNG ô nguồn	
+gb-power	GB-D350	ô của dòng	BF6M1015C-LA G4		standby 386kVA 308kW; prime 350kVA 280kW	103:2:11	1	ĐÚNG ô nguồn	
+gb-power	GB-D375	ô của dòng	BF6M1015CP-LA G		standby 413kVA 330kW; prime 375kVA 300kW	103:2:12	1	ĐÚNG ô nguồn	
+gb-power	GB-D438	ô của dòng	BF8M1015C-LA G1A		standby 480kVA 385kW; prime 438kVA 350kW	103:2:13	1	ĐÚNG ô nguồn	
+gb-power	GB-D438	ô của dòng	BF8M1015C-LA G1B		standby 480kVA 385kW; prime 438kVA 350kW	104:3:12	1	ĐÚNG ô nguồn	
+gb-power	GB-D450	ô của dòng	BF8M1015C-LA G2		standby 495kVA 396kW; prime 450kVA 360kW	103:2:14	1	ĐÚNG ô nguồn	
+gb-power	GB-D475	ô của dòng	BF8M1015C-LA G1A		standby 513kVA 410kW; prime 475kVA 380kW	103:2:15	1	ĐÚNG ô nguồn	
+gb-power	GB-D475	ô của dòng	BF8M1015C-LA G1B		standby 513kVA 410kW; prime 475kVA 380kW	104:3:13	1	ĐÚNG ô nguồn	
+gb-power	GB-D500	ô của dòng	BF8M1015C-LA G2		standby 550kVA 440kW; prime 500kVA 400kW	103:2:16	1	ĐÚNG ô nguồn	
+gb-power	GB-D525	ô của dòng	BF8M1015CP-LA G3		standby 575kVA 460kW; prime 525kVA 420kW	103:2:17	1	ĐÚNG ô nguồn	
+gb-power	GB-D562	ô của dòng	BF8M1015CP-LA G4		standby 619kVA 495kW; prime 562kVA 450kW	103:2:18	1	ĐÚNG ô nguồn	
+gb-power	GB-D60	ô của dòng	BF4M2012		standby 66kVA 53kW; prime 60kVA 48kW; standby 66kVA 52.8kW	103:2:0	2	ĐÚNG ô nguồn	
+gb-power	GB-D62.5	ô của dòng	BF4M2012		standby 69kVA 55kW	104:3:0	1	ĐÚNG ô nguồn	
+gb-power	GB-D625	ô của dòng	BF8M1015CP-LA G5		standby 650kVA 520kW; prime 625kVA 500kW	103:2:19	1	ĐÚNG ô nguồn	
+gb-power	GB-D80	ô của dòng	BF4M2012C		standby 88kVA 70kW; prime 80kVA 64kW	103:2:1	1	ĐÚNG ô nguồn	
+gb-power	GB-D88	ô của dòng	BF4M2012C		standby 96kVA 77kW; prime 88kVA 70kW	104:3:1	1	ĐÚNG ô nguồn	
+gb-power	GB-DA113	ô của dòng	BF6L913C		standby 125kVA 100kW; prime 113kVA 90kW	106:5:10	1	ĐÚNG ô nguồn	
+gb-power	GB-DA113	ô của dòng	F8L413F		standby 124kVA 99kW; prime 113kVA 90kW; standby 124kVA 99kW; prime 113kVA 90kW	105:4:9	2	ĐÚNG ô nguồn	
+gb-power	GB-DA15	ô của dòng	F2L912		standby 18kVA 14kW; prime 15kVA 12kW	105:4:0	1	ĐÚNG ô nguồn	
+gb-power	GB-DA150	ô của dòng	BF8L513		standby 165kVA 132kW; prime 150kVA 120kW; standby 165kVA 132kW; prime 150kVA 120kW	105:4:10	2	ĐÚNG ô nguồn	
+gb-power	GB-DA17.5	ô của dòng	F2L912		standby 20kVA 16kW; prime 17.5kVA 14kW	106:5:0	1	ĐÚNG ô nguồn	
+gb-power	GB-DA188	ô của dòng	BF8L513C		standby 206kVA 165kW; prime 188kVA 150kW; standby 206kVA 165kW; prime 188kVA 150kW	105:4:11	2	ĐÚNG ô nguồn	
+gb-power	GB-DA20	ô của dòng	F3L912		standby 23kVA 18kW; prime 20kVA 16kW	105:4:1	1	ĐÚNG ô nguồn	
+gb-power	GB-DA25	ô của dòng	F3L913		standby 28kVA 22kW; prime 25kVA 20kW	105:4:2	1	ĐÚNG ô nguồn	
+gb-power	GB-DA30	ô của dòng	F3L912		standby 33kVA 26kW; prime 30kVA 24kW	106:5:1	1	ĐÚNG ô nguồn	
+gb-power	GB-DA30	ô của dòng	F4L912		standby 34kVA 27kW; prime 30kVA 24kW	105:4:3	1	ĐÚNG ô nguồn	
+gb-power	GB-DA33	ô của dòng	F3L913		standby 35kVA 28kW; prime 33kVA 26kW	106:5:2	1	ĐÚNG ô nguồn	
+gb-power	GB-DA38	ô của dòng	F4L913		standby 41kVA 33kW; prime 38kVA 30kW	105:4:4	1	ĐÚNG ô nguồn	
+gb-power	GB-DA43	ô của dòng	F4L913		standby 45kVA 38kW; prime 43kVA 34kW	106:5:3	1	ĐÚNG ô nguồn	
+gb-power	GB-DA50	ô của dòng	F4L912T		standby 55kVA 44kW; prime 50kVA 40kW	106:5:4	1	ĐÚNG ô nguồn	
+gb-power	GB-DA50	ô của dòng	F6L912		standby 56kVA 45kW; prime 50kVA 40kW	105:4:5	1	ĐÚNG ô nguồn	
+gb-power	GB-DA60	ô của dòng	BF4L913		standby 66kVA 53kW; prime 60kVA 48kW	106:5:5	1	ĐÚNG ô nguồn	
+gb-power	GB-DA62	ô của dòng	F6L912T		standby 68kVA 55kW; prime 62kVA 50kW	105:4:7	1	ĐÚNG ô nguồn	
+gb-power	GB-DA62	ô của dòng	F6L913		standby 68kVA 55kW; prime 62kVA 50kW	105:4:6	1	ĐÚNG ô nguồn	
+gb-power	GB-DA63	ô của dòng	F6L912		standby 69kVA 55kW; prime 63kVA 50kW	106:5:6	1	ĐÚNG ô nguồn	
+gb-power	GB-DA70	ô của dòng	F6L913		standby 75kVA 60kW; prime 70kVA 56kW	106:5:7	1	ĐÚNG ô nguồn	
+gb-power	GB-DA76	ô của dòng	F6L912T		standby 84kVA 67kW; prime 76kVA 61kW	106:5:8	1	ĐÚNG ô nguồn	
+gb-power	GB-DA80	ô của dòng	BF6L913C		standby 88kVA 70kW; prime 80kVA 64kW; standby 88kVA 70kW; prime 80kVA 64kW	105:4:8	2	ĐÚNG ô nguồn	
+gb-power	GB-DA94	ô của dòng	BF6L913		standby 104kVA 83kW; prime 94kVA 75kW	106:5:9	1	ĐÚNG ô nguồn	
+gb-power	GB-I25	ô của dòng	4JB1		standby 27.5kVA 22kW; prime 25kVA 20kW	109:8:0	1	ĐÚNG ô nguồn	
+gb-power	GB-I30	ô của dòng	4JB1		standby 33kVA 26.4kW; prime 30kVA 24kW	110:9:0	1	ĐÚNG ô nguồn	
+gb-power	GB-I30	ô của dòng	4JB1T		standby 33kVA 26.4kW; prime 30kVA 24kW	109:8:1	1	ĐÚNG ô nguồn	
+gb-power	GB-I38	ô của dòng	4JB1T		standby 42kVA 33kW; prime 38kVA 30kW	110:9:1	1	ĐÚNG ô nguồn	
+gb-power	GB-I40	ô của dòng	4JB1TA		standby 44kVA 35kW; prime 40kVA 32kW	109:8:2	1	ĐÚNG ô nguồn	
+gb-power	GB-I45	ô của dòng	4JB1TA		standby 50kVA 40kW; prime 45kVA 36kW	110:9:2	1	ĐÚNG ô nguồn	
+gb-power	GB-P10	ô của dòng	403D-11G	PI044E	standby 11kVA 8.8kW; prime 10kVA 8kW; prime 10kVA 8kW; standby 11kVA 8.8kW	101:0:0	3	ĐÚNG ô nguồn	
+gb-power	GB-P1000	ô của dòng	4008TAG2		standby 1100kVA 880kW; prime 1000kVA 800kW	117:15:23	1	ĐÚNG ô nguồn	
+gb-power	GB-P1000	ô của dòng	4008TAG2A	STAFMORD LVI634E	standby 1100kVA 880kW; prime 1000kVA 800kW; prime 1000kVA 800kW; standby 1100kVA 880kW	101:0:29	2	ĐÚNG ô nguồn	
+gb-power	GB-P100	ô của dòng	1004C-44TAG2	UCI274C	prime 100kVA 80kW; standby 110kVA 88kW	1013:28:tờ dọc	1	ĐÚNG ô nguồn	
+gb-power	GB-P100	ô của dòng	1104C-44TAG2		standby 110kVA 88kW; prime 100kVA 80kW	101:0:12	2	ĐÚNG ô nguồn	
+gb-power	GB-P12.5	ô của dòng	403D-11G		standby 14kVA 11kW; prime 12.5kVA 10kW	117:15:0	1	ĐÚNG ô nguồn	
+gb-power	GB-P12.5	ô của dòng	403D-15G		standby 14kVA 11kW; prime 12.5kVA 10kW	101:0:1	2	ĐÚNG ô nguồn	
+gb-power	GB-P125	ô của dòng	1106A-70TG1		standby 138kVA 110kW	117:15:10	1	ĐÚNG ô nguồn	
+gb-power	GB-P1250	ô của dòng	4012-46TWG2A	STAFMORD LVI634G/1250KVA	standby 1375kVA 1100kW; prime 1250kVA 1000kW; standby 1375kVA 1100kW; prime 1250kVA 1000kW; prime 1250kVA 1000kW; standby 1375kVA 1100kW	101:0:30	4	ĐÚNG ô nguồn	
+gb-power	GB-P130	ô của dòng	1006A-70TG1		standby 143kVA 114kW; prime 130kVA 104kW	101:0:13	1	ĐÚNG ô nguồn	
+gb-power	GB-P130	ô của dòng	1106A-70TG1	UCI274E	prime 130kVA 104kW; standby 143kVA 114kW	1014:29:tờ dọc	1	ĐÚNG ô nguồn	
+gb-power	GB-P135	ô của dòng	1006TAG		standby 150kVA 120kW; prime 135kVA 108kW	116:14:13	1	ĐÚNG ô nguồn	
+gb-power	GB-P1400	ô của dòng	4012-46TWG3A		standby 1540kVA 1232kW; prime 1400kVA 1120kW	117:15:25	1	ĐÚNG ô nguồn	
+gb-power	GB-P15	ô của dòng	403D-15G	PI044F	standby 16.5kVA 14kW; prime 15kVA 12kW; prime 12.5kVA 10kW; standby 14kVA 11kW	117:15:1	2	ĐÚNG ô nguồn	
+gb-power	GB-P1500	ô của dòng	4012-46TAG2A	PI734D/1650KVA	standby 1650kVA 1320kW; prime 1500kVA 1200kW; standby 1650kVA 1320kW; prime 1500kVA 1200kW; prime 1500kVA 1200kW; standby 1650kVA 1320kW	101:0:31	3	ĐÚNG ô nguồn	
+gb-power	GB-P150	ô của dòng	1006A-70TAG2	UCI274F	prime 150kVA 120kW; standby 165kVA 132kW	1015:30:tờ dọc	1	ĐÚNG ô nguồn	
+gb-power	GB-P150	ô của dòng	1006A-70TG2		standby 165kVA 132kW; prime 150kVA 120kW	102:1:14	1	ĐÚNG ô nguồn	
+gb-power	GB-P150	ô của dòng	1006TAG2		standby 165kVA 132kW; prime 150kVA 120kW; standby 165kVA 132kW; prime 150kVA 120kW	101:0:14	2	ĐÚNG ô nguồn	
+gb-power	GB-P150	ô của dòng	1106A-70TG1		standby 165kVA 132kW; prime 150kVA 120kW	117:15:11	1	ĐÚNG ô nguồn	
+gb-power	GB-P1650	ô của dòng	4012-46TAG3A	PI734D/1650KVA	standby 1815kVA 1452kW; prime 1650kVA 1320kW; prime 1650kVA 1320kW; standby 1815kVA 1452kW	101:0:32	2	ĐÚNG ô nguồn	
+gb-power	GB-P170	ô của dòng	1106A-70TAG2		standby 187kVA 150kW; prime 170kVA 136kW	117:15:12	1	ĐÚNG ô nguồn	
+gb-power	GB-P1750	ô của dòng	4012-46TAG3A		standby 1925kVA 1540kW; prime 1750kVA 1400kW	117:15:27	1	ĐÚNG ô nguồn	
+gb-power	GB-P180	ô của dòng	1106C-E66TAG4	UCI274G	standby 198kVA 158.4kW; prime 180kVA 144kW; prime 180kVA 144kW; standby 198kVA 158.4kW	101:0:15	3	ĐÚNG ô nguồn	
+gb-power	GB-P1850	ô của dòng	4016-TAG1A	PI734E/1850KVA	standby 2035kVA 1628kW; prime 1850kVA 1480kW; prime 1850kVA 1480kW; standby 2035kVA 1628kW	101:0:33	2	ĐÚNG ô nguồn	
+gb-power	GB-P200	ô của dòng	1106A-70TAG3		standby 220kVA 176kW; prime 200kVA 160kW	117:15:13	1	ĐÚNG ô nguồn	
+gb-power	GB-P200	ô của dòng	1106A-E70TAG4		standby 220kVA 176kW; prime 200kVA 160kW	101:0:16	2	ĐÚNG ô nguồn	
+gb-power	GB-P200	ô của dòng	1306C-E87TAG3		prime 200kVA 160kW; standby 220kVA 176kW	1017:32:tờ dọc	1	ĐÚNG ô nguồn	
+gb-power	GB-P20	ô của dòng	403A-15G2		standby 22kVA 17.6kW; prime 20kVA 16kW	117:15:2	1	ĐÚNG ô nguồn	
+gb-power	GB-P20	ô của dòng	404A-22G	STAFMORD PI144D	prime 20kVA 16kW; standby 22kVA 17.6kW	1003:18:tờ dọc	1	ĐÚNG ô nguồn	
+gb-power	GB-P20	ô của dòng	404D-22G		standby 22kVA 17.6kW; prime 20kVA 16kW	101:0:2	2	ĐÚNG ô nguồn	
+gb-power	GB-P2200	ô của dòng	4016-61TRG3A		standby 2420kVA 1936kW; prime 2200kVA 1760kW	101:0:34	1	ĐÚNG ô nguồn	
+gb-power	GB-P2250	ô của dòng	4016-61TRG3	PI734G/2250KVA	prime 2200kVA 1760kW; standby 2420kVA 1936kW	1034:49:tờ dọc	1	ĐÚNG ô nguồn	
+gb-power	GB-P230	ô của dòng	1306C-E87TAG4	UCI274J	standby 253kVA 202kW; prime 230kVA 184kW; prime 230kVA 184kW; standby 253kVA 202kW	101:0:17	2	ĐÚNG ô nguồn	
+gb-power	GB-P250	ô của dòng	1306A-E87TAG6	UCD274K	standby 275kVA 220kW; prime 250kVA 200kW; prime 250kVA 200kW; standby 275kVA 220kW	101:0:18	3	ĐÚNG ô nguồn	
+gb-power	GB-P250	ô của dòng	1506A-E88TAG2		standby 275kVA 220kW; prime 250kVA 200kW	117:15:14	1	ĐÚNG ô nguồn	
+gb-power	GB-P25	ô của dòng	404D-22G		standby 27.5kVA 22kW; prime 25kVA 20kW	117:15:3	1	ĐÚNG ô nguồn	
+gb-power	GB-P25	ô của dòng	404D-22TG	PI144E	standby 27.5kVA 22kW; prime 25kVA 20kW; prime 25kVA 20kW; standby 27.5kVA 22kW	101:0:3	3	ĐÚNG ô nguồn	
+gb-power	GB-P300	ô của dòng	1606A-E93TAG5	HCI 444D	standby 330kVA 264kW; prime 300kVA 240kW; prime 300kVA 240kW; standby 330kVA 264kW	101:0:19	3	ĐÚNG ô nguồn	
+gb-power	GB-P30	ô của dòng	1103A-33G	PI144G	standby 33kVA 26.4kW; prime 30kVA 24kW; prime 30kVA 24kW; standby 33kVA 26.4kW	101:0:4	3	ĐÚNG ô nguồn	
+gb-power	GB-P30	ô của dòng	404D-22TG		standby 33kVA 26.4kW; prime 30kVA 24kW	117:15:4	1	ĐÚNG ô nguồn	
+gb-power	GB-P35	ô của dòng	1103A-33G		standby 39kVA 31kW; prime 35kVA 28kW	117:15:5	1	ĐÚNG ô nguồn	
+gb-power	GB-P350	ô của dòng	2206A-E13TAG2	HCI444E	standby 385kVA 308kW; prime 350kVA 280kW; prime 350kVA 280kW; standby 385kVA 308kW	101:0:20	3	ĐÚNG ô nguồn	
+gb-power	GB-P375	ô của dòng	2206A-E13TAG5		standby 413kVA 330kW; prime 375kVA 300kW	117:15:15	1	ĐÚNG ô nguồn	
+gb-power	GB-P40	ô của dòng	1103A-33TG1	STAFMORD PI144K	standby 44kVA 35.2kW; prime 40kVA 32kW; prime 40kVA 32kW; standby 44kVA 35.2kW	101:0:5	3	ĐÚNG ô nguồn	
+gb-power	GB-P400	ô của dòng	2206A-E13TAG3	HCI444F	standby 440kVA 352kW; prime 400kVA 320kW; prime 375kVA 300kW; standby 412kVA 330kW	101:0:21	3	ĐÚNG ô nguồn	
+gb-power	GB-P438	ô của dòng	2206A-E13TAG6		standby 481kVA 385kW; prime 438kVA 350kW	117:15:16	1	ĐÚNG ô nguồn	
+gb-power	GB-P45	ô của dòng	1103A-33TG1	STAFMORD PI144K	standby 50kVA 40kW; prime 45kVA 36kW; prime 45kVA 36kW; standby 50kVA 40kW	101:0:6	3	ĐÚNG ô nguồn	
+gb-power	GB-P500	ô của dòng	2506C-E15TAG1	HCI544C	standby 550kVA 440kW; prime 500kVA 400kW; prime 500kVA 400kW; standby 550kVA 440kW	101:0:22	3	ĐÚNG ô nguồn	
+gb-power	GB-P500	ô của dòng	2506C-E15TAG2	HCI544C	standby 550kVA 440kW; prime 500kVA 400kW; prime 500kVA 400kW; standby 550kVA 440kW	101:0:23	3	ĐÚNG ô nguồn	
+gb-power	GB-P500	ô của dòng	2506D-E15TAG1		standby 550kVA 440kW; prime 500kVA 400kW	117:15:17	1	ĐÚNG ô nguồn	
+gb-power	GB-P50	ô của dòng	1103A-33TG1	STAFMORD UCI224D	standby 55kVA 44kW; prime 50kVA 40kW; prime 50kVA 40kW; standby 55kVA 44kW	117:15:6	2	ĐÚNG ô nguồn	
+gb-power	GB-P50	ô của dòng	1103A-33TG2		standby 55kVA 44kW; prime 50kVA 40kW	101:0:7	2	ĐÚNG ô nguồn	
+gb-power	GB-P562	ô của dòng	2506C-E15TAG2		standby 619kVA 495kW; prime 562kVA 450kW	117:15:18	1	ĐÚNG ô nguồn	
+gb-power	GB-P60	ô của dòng	1103A-33TG2	STAFMORD 224E	standby 66kVA 52kW; prime 60kVA 48kW; standby 66kVA 53kW; prime 60kVA 48kW; prime 60kVA 48kW; standby 66kVA 53kW	101:0:8	4	ĐÚNG ô nguồn	
+gb-power	GB-P600	ô của dòng	2806A-E18TAG1A	HCI544FS	standby 660kVA 528kW; prime 600kVA 480kW; prime 625kVA 500kW; standby 688kVA 550kW	101:0:24	3	ĐÚNG ô nguồn	
+gb-power	GB-P625	ô của dòng	2806A-E18TAG2	HCI544FS	standby 688kVA 550kW; prime 625kVA 500kW; prime 625kVA 500kW; standby 687.5kVA 550kW	117:15:19	2	ĐÚNG ô nguồn	
+gb-power	GB-P625	ô của dòng	2806C-E18TAG2		standby 687.5kVA 550kW; prime 625kVA 500kW	101:0:25	2	ĐÚNG ô nguồn	
+gb-power	GB-P65	ô của dòng	1104A-44TG1	LSA 43.2 L6	standby 71.5kVA 57.2kW; prime 65kVA 52kW; prime 65kVA 52kW; standby 71.5kVA 57kW	101:0:9	3	ĐÚNG ô nguồn	
+gb-power	GB-P680	ô của dòng	2806A-E18TAG3		standby 750kVA 600kW; prime 680kVA 545kW	117:15:20	1	ĐÚNG ô nguồn	
+gb-power	GB-P700	ô của dòng	4006-23TAG2A	LVI634B	standby 770kVA 616kW; prime 700kVA 560kW; prime 700kVA 560kW; standby 770kVA 616kW	101:0:26	2	ĐÚNG ô nguồn	
+gb-power	GB-P725	ô của dòng	4006-23TAG2A		standby 798kVA 638kW; prime 725kVA 580kW	117:15:21	1	ĐÚNG ô nguồn	
+gb-power	GB-P75	ô của dòng	1104A-44TG1		standby 82.5kVA 66kW; prime 75kVA 60kW	117:15:8	1	ĐÚNG ô nguồn	
+gb-power	GB-P750	ô của dòng	4006-23TAG2A		standby 825kVA 660kW; prime 750kVA 600kW	101:0:27	2	ĐÚNG ô nguồn	
+gb-power	GB-P800	ô của dòng	4006-23TAG3A		standby 880kVA 704kW; prime 800kVA 640kW; standby 880kVA 704kW; prime 800kVA 640kW	101:0:28	3	ĐÚNG ô nguồn	
+gb-power	GB-P800	ô của dòng	4008TAG	LVI634C	prime 800kVA 640kW; standby 880kVA 704kW	1028:43:tờ dọc	1	ĐÚNG ô nguồn	
+gb-power	GB-P80	ô của dòng	1104A-44TG2		standby 88kVA 70.4kW; prime 80kVA 64kW	101:0:10	2	ĐÚNG ô nguồn	
+gb-power	GB-P80	ô của dòng	1104C-E44TAG1	UCI224G	prime 80kVA 64kW; standby 88kVA 70.4kW	1011:26:tờ dọc	1	ĐÚNG ô nguồn	
+gb-power	GB-P90	ô của dòng	1006TG1A	UCI274C	prime 90kVA 72kW; standby 100kVA 80kW	1012:27:tờ dọc	1	ĐÚNG ô nguồn	
+gb-power	GB-P90	ô của dòng	1104D-44TG2		standby 100kVA 80kW; prime 90kVA 72kW	117:15:9	1	ĐÚNG ô nguồn	
+gb-power	GB-P90	ô của dòng	1106TG1A		standby 100kVA 80kW; prime 90kVA 72kW	101:0:11	1	ĐÚNG ô nguồn	
+gb-power	GB-YM10	ô của dòng	3TNV76-GGE		standby 11kVA 8.8kW; prime 10kVA 8kW	108:7:1	1	ĐÚNG ô nguồn	
+gb-power	GB-YM10	ô của dòng	3TNV82A-GGE		standby 11kVA 8.8kW; prime 10kVA 8kW	107:6:2	1	ĐÚNG ô nguồn	
+gb-power	GB-YM12.5	ô của dòng	3TNV82A-GGE		standby 14kVA 11kW; prime 12.5kVA 10kW	108:7:2	1	ĐÚNG ô nguồn	
+gb-power	GB-YM12.5	ô của dòng	3TNV88-GGE		standby 14kVA 11kW; prime 12.5kVA 10kW	107:6:3	1	ĐÚNG ô nguồn	
+gb-power	GB-YM15	ô của dòng	3TNV84T-GGE		standby 16.5kVA 13.2kW; prime 15kVA 12kW	107:6:4	1	ĐÚNG ô nguồn	
+gb-power	GB-YM15	ô của dòng	3TNV88-GGE		standby 16.5kVA 13kW; prime 15kVA 12kW	108:7:3	1	ĐÚNG ô nguồn	
+gb-power	GB-YM17.5	ô của dòng	3TNV84T-GGE		standby 19kVA 15kW; prime 17.5kVA 14kW	108:7:4	1	ĐÚNG ô nguồn	
+gb-power	GB-YM17.5	ô của dòng	4TNV88-GGE		standby 19kVA 15.4kW; prime 17.5kVA 14kW	107:6:5	1	ĐÚNG ô nguồn	
+gb-power	GB-YM20	ô của dòng	4TNV84T-GGE		standby 22kVA 17.6kW; prime 20kVA 16kW	107:6:6	1	ĐÚNG ô nguồn	
+gb-power	GB-YM20	ô của dòng	4TNV88-GGE		standby 22kVA 17.6kW; prime 20kVA 16kW	108:7:5	1	ĐÚNG ô nguồn	
+gb-power	GB-YM25	ô của dòng	4TNV84T-GGE		standby 27.5kVA 22kW; prime 25kVA 20kW	108:7:6	1	ĐÚNG ô nguồn	
+gb-power	GB-YM30	ô của dòng	4TNV98-GGE		standby 33kVA 26.4kW; prime 30kVA 24kW	107:6:7	1	ĐÚNG ô nguồn	
+gb-power	GB-YM37.5	ô của dòng	4TNV98-GGE		standby 41kVA 33kW; prime 37.5kVA 30kW	108:7:7	1	ĐÚNG ô nguồn	
+gb-power	GB-YM40	ô của dòng	4TNV98T-GGE		standby 44kVA 35.2kW; prime 40kVA 32kW	107:6:8	1	ĐÚNG ô nguồn	
+gb-power	GB-YM50	ô của dòng	4TNV106-GGE		standby 55kVA 44kW; prime 50kVA 40kW	107:6:9	1	ĐÚNG ô nguồn	
+gb-power	GB-YM50	ô của dòng	4TNV98T-GGE		standby 55kVA 44kW; prime 50kVA 40kW	108:7:8	1	ĐÚNG ô nguồn	
+gb-power	GB-YM56	ô của dòng	4TNV106-GGE		standby 63kVA 50kW; prime 56kVA 45kW	108:7:9	1	ĐÚNG ô nguồn	
+gb-power	GB-YM56	ô của dòng	4TNV106T-GGE		standby 62kVA 50kW; prime 56kVA 45kW	107:6:10	1	ĐÚNG ô nguồn	
+gb-power	GB-YM6	ô của dòng	3TNM68-GGE		standby 6.6kVA 5.2kW; prime 6kVA 4.7kW	107:6:0	1	ĐÚNG ô nguồn	
+gb-power	GB-YM62.5	ô của dòng	4TNV106T-GGE		standby 69kVA 55kW; prime 62.5kVA 50kW	108:7:10	1	ĐÚNG ô nguồn	
+gb-power	GB-YM7.5	ô của dòng	3TNM68-GGE		standby 8.3kVA 6.6kW; prime 7.5kVA 6kW	108:7:0	1	ĐÚNG ô nguồn	
+gb-power	GB-YM9	ô của dòng	3TNV76-GGE		standby 9.9kVA 7.7kW; prime 8.8kVA 7kW	107:6:1	1	ĐÚNG ô nguồn	
+geko-gemmingen	100015 ED-S/IEDA SS	tiêu đề trang	N45TE2F		rated 100kVA	2001:0:22	1	ĐÚNG ô nguồn	
+geko-gemmingen	15014 ED-S/MEDA SS IS10	tiêu đề trang	S4L2		rated 15kVA	2005:4:29	1	ĐÚNG ô nguồn	
+geko-gemmingen	20014 ED-S/DEDA offen	tiêu đề trang	F3M2011		rated 20kVA	2004:3:26	1	ĐÚNG ô nguồn	
+geko-gemmingen	35019 ED-S/ZEDA RSS 'Stage V'	tiêu đề trang	4H50 TICD		rated 35kVA	2003:2:35	1	ĐÚNG ô nguồn	
+geko-gemmingen	60015 ED-S/IEDA SS	tiêu đề trang	N45SM1F		rated 60kVA	2002:1:24	1	ĐÚNG ô nguồn	
+gillette-generators	GPE-125EH	tiêu đề trang	GX630			103:2:7	1	ĐÚNG ô nguồn	
+gillette-generators	GPE-75EH	tiêu đề trang	GX390			101:0:7	1	ĐÚNG ô nguồn	
+gillette-generators	GPED-65EK-3	tiêu đề trang	KD440			105:4:9	1	ĐÚNG ô nguồn	
+himoinsa-china	HSY-10 M5	tiêu đề trang	3TNV76HSPU	ECP28.2S4C		139:26:tờ dọc	3	ĐÚNG ô nguồn	
+himoinsa-china	HSY-10 M5	tiêu đề trang	3TNV80FNGGEH			144:30:tờ dọc	1	ĐÚNG ô nguồn	
+himoinsa-china	HSY-10 M6	tiêu đề trang	3TNV76GGEH6R	S0L1.L1		146:31:tờ dọc	1	ĐÚNG ô nguồn	
+himoinsa-china	HSY-10 M6	tiêu đề trang	3TNV76HSPU	ECP28.1S4C		142:28:tờ dọc	2	ĐÚNG ô nguồn	
+himoinsa-china	HYW-13 M5	tiêu đề trang	3TNV88BGGEH	PI044H; ECP28.3S4C		117:12:tờ dọc	4	ĐÚNG ô nguồn	
+himoinsa-china	HYW-13 T5	tiêu đề trang	3TNV88BGGEH	ECP28.1S4C		114:10:tờ dọc	2	ĐÚNG ô nguồn	
+himoinsa-china	HYW-17 T5	tiêu đề trang	4TNV88BGGEH	S0L2.F1		101:0:tờ dọc	3	ĐÚNG ô nguồn	
+himoinsa-china	HYW-20 M5	tiêu đề trang	4TNV88BGGEH	S1L2.J1; ECP28.VL4C		105:3:tờ dọc	7	ĐÚNG ô nguồn	
+himoinsa-china	HYW-8 T5	tiêu đề trang	3TNV76GGEH	S0L1.H1; ECP28.2VS4C		124:17:tờ dọc	4	ĐÚNG ô nguồn	
+himoinsa-china	HYW-9 M5	tiêu đề trang	3TNV76GGEH	S0L1.P1; ECP28.1S4C		130:21:tờ dọc	3	ĐÚNG ô nguồn	
+himoinsa-china	HZA1-4C M5	tiêu đề trang	1D81C			137:25:tờ dọc	1	ĐÚNG ô nguồn	
+himoinsa-china	HZA3-10C T5	tiêu đề trang	1D81C			122:16:tờ dọc	1	ĐÚNG ô nguồn	
+himoinsa-china	HZA3-8C M5	tiêu đề trang	1D81C			132:22:tờ dọc	1	ĐÚNG ô nguồn	
+himoinsa	HYW-13 M5	tiêu đề trang	3TNV88BGGEH	ECP28.3S4C		127:20:tờ dọc	2	ĐÚNG ô nguồn	
+himoinsa	HYW-13 M5 S5	tiêu đề trang	3TNV88FUGGEHR	ECP28.3S4C		124:18:tờ dọc	2	ĐÚNG ô nguồn	
+himoinsa	HYW-13 T5	tiêu đề trang	3TNV88BGGEH	S0L1.L1; ECP28.1S4C		112:8:tờ dọc	10	ĐÚNG ô nguồn	
+himoinsa	HYW-13 T5 S5	tiêu đề trang	3TNV88FUGGEHR	S0L1.L1; ECP28.1S4C		106:4:tờ dọc	4	ĐÚNG ô nguồn	
+himoinsa	HYW-20 M5	tiêu đề trang	4TNV88BGGEH	S1L2.J1		101:0:tờ dọc	4	ĐÚNG ô nguồn	
+himoinsa	HYW-8 T5	tiêu đề trang	3TNV76GGEH	S0L1.H1; ECP28.2VS4C		133:24:tờ dọc	4	ĐÚNG ô nguồn	
+himoinsa	HYW-8 T5 S5	tiêu đề trang	3TNV80FNGGEH	S0L1.H1; ECP28.2VS4C		130:22:tờ dọc	4	ĐÚNG ô nguồn	
+himoinsa	HYW-9 M5	tiêu đề trang	3TNV76GGEH	S0L1.P1		145:32:tờ dọc	2	ĐÚNG ô nguồn	
+himoinsa	HYW-9 M5 S5	tiêu đề trang	3TNV80FNGGEH	S0L1.P1		142:30:tờ dọc	2	ĐÚNG ô nguồn	
+hipower	HRIW-125 T4F	tiêu đề trang	4HK1X	UCI274D		120:12:tờ dọc	2	ĐÚNG ô nguồn	
+hipower	HRIW-25 T4F	tiêu đề trang	4LE2T	S0L2.P1		129:18:tờ dọc	2	ĐÚNG ô nguồn	
+hipower	HRIW-45 T4F	tiêu đề trang	4LE2X	UCI224D		126:16:tờ dọc	2	ĐÚNG ô nguồn	
+hipower	HRIW-70 T4F	tiêu đề trang	4JJ1X	UCI224F		123:14:tờ dọc	2	ĐÚNG ô nguồn	
+hipower	HRJW-190 T4F	tiêu đề trang	6068HFG05	UCI274G		117:10:tờ dọc	2	ĐÚNG ô nguồn	
+hipower	HRJW-240 T4F	tiêu đề trang	6068HFG06	UCDI274J		114:8:tờ dọc	2	ĐÚNG ô nguồn	
+hipower	HRJW-325 T4F	tiêu đề trang	6090HFG06	S4L1S.D		112:7:tờ dọc	1	ĐÚNG ô nguồn	
+hipower	HRVW-1250 T4F	tiêu đề trang	TWD1682GE	S5L1D.E4		104:2:tờ dọc	1	ĐÚNG ô nguồn	
+hipower	HRVW-1375 T4F	tiêu đề trang	TWD1683GE	S5L1D.F4		102:1:tờ dọc	1	ĐÚNG ô nguồn	
+hipower	HRVW-625 T4F	tiêu đề trang	TWD1682GE	S5L1S.E4		109:5:tờ dọc	2	ĐÚNG ô nguồn	
+hipower	HRVW-685 T4F	tiêu đề trang	TWD1683GE	S5L1S.F4		106:3:tờ dọc	2	ĐÚNG ô nguồn	
+honny-dongguan	HGM1000E	ô của dòng	PTAA12V-EG900	GP900-4P	standby 1000kVA 800kW; prime 900kVA 720kW	101:0:6	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1100E	ô của dòng	PTAA16V-EG980	GP1000-4P	standby 1100kVA 880kW; prime 1000kVA 800kW	101:0:7	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1100EHV10.5	ô của dòng	PTAA16V-EG980	GPH-1000-4P	standby 1100kVA 880kW; prime 1000kVA 800kW	102:1:0	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1250E	ô của dòng	PTAA16V-EG1120	GP1125-4P	standby 1250kVA 1000kW; prime 1125kVA 900kW	101:0:8	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1250EHV10.5	ô của dòng	PTAA16V-EG1120	GPH-1125-4P	standby 1250kVA 1000kW; prime 1125kVA 900kW	102:1:1	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1375 E	ô của dòng	QTA8V-EG1230D	GP1250-4P	standby 1375kVA 1100kW; prime 1250kVA 1000kW	101:0:13	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1375 EA	ô của dòng	QTAA8V-EG1230	GP1250-4P	standby 1375kVA 1100kW; prime 1250kVA 1000kW	101:0:12	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1375EAHV10.5	ô của dòng	QTAA8V-EG1230	GPH-1250-4P	standby 1375kVA 1100kW; prime 1250kVA 1000kW	102:1:5	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1375 EB	ô của dòng	PTAA16V-EG1225	GP1250-4P	standby 1375kVA 1100kW; prime 1250kVA 1000kW	101:0:9	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1375EBHV10.5	ô của dòng	PTAA16V-EG1225	GPH-1250-4P	standby 1375kVA 1100kW; prime 1250kVA 1000kW	102:1:2	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1375EHV10.5	ô của dòng	QTA8V-EG1230D	GPH-1250-4P	standby 1375kVA 1100kW; prime 1250kVA 1000kW	102:1:6	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1500E	ô của dòng	QTA8V-EG1350D	GP1375-4P	standby 1500kVA 1200kW; prime 1375kVA 1100kW	101:0:15	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1500EA	ô của dòng	QTAA8V-EG1350	GP1375-4P	standby 1500kVA 1200kW; prime 1375kVA 1100kW	101:0:14	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1500EAHV10.5	ô của dòng	QTAA8V-EG1350	GPH-1375-4P	standby 1500kVA 1200kW; prime 1375kVA 1100kW	102:1:7	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1500EB	ô của dòng	PTAA20V-EG1345	GP1375-4P	standby 1500kVA 1200kW; prime 1375kVA 1100kW	101:0:10	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1500EBHV10.5	ô của dòng	PTAA20V-EG1345	GPH-1375-4P	standby 1500kVA 1200kW; prime 1375kVA 1100kW	102:1:3	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1500EHV10.5	ô của dòng	QTA8V-EG1350D	GPH-1375-4P	standby 1500kVA 1200kW; prime 1375kVA 1100kW	102:1:8	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1650E	ô của dòng	QTA8V-EG1490	GP1500-4P	standby 1650kVA 1320kW; prime 1500kVA 1200kW	101:0:17	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1650EA	ô của dòng	QTAA8V-EG1490	GP1500-4P	standby 1650kVA 1320kW; prime 1500kVA 1200kW	101:0:16	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1650EAHV10.5	ô của dòng	QTAA8V-EG1490	GPH-1500-4P	standby 1650kVA 1320kW; prime 1500kVA 1200kW	102:1:9	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1650EB	ô của dòng	PTAA20V-EG1480	GP1500-4P	standby 1650kVA 1320kW; prime 1500kVA 1200kW	101:0:11	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1650EBHV10.5	ô của dòng	PTAA20V-EG1480	GPH-1500-4P	standby 1650kVA 1320kW; prime 1500kVA 1200kW	102:1:4	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1650EHV10.5	ô của dòng	QTA8V-EG1490	GPH-1500-4P	standby 1650kVA 1320kW; prime 1500kVA 1200kW	102:1:10	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1875 E	ô của dòng	QTA10V-EG1670 D	GP1688-4P	standby 1875kVA 1500kW; prime 1688kVA 1350kW	101:0:19	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1875 EA	ô của dòng	QTAA10V-EG1670	GP1688-4P	standby 1875kVA 1500kW; prime 1688kVA 1350kW	101:0:18	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1875EAHV10.5	ô của dòng	QTAA10V-EG1670	GPH-1750-4P	standby 1875kVA 1500kW; prime 1688kVA 1350kW	102:1:11	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM1875EHV10.5	ô của dòng	QTA10V-EG1670D	GPH-1750-4P	standby 1875kVA 1500kW; prime 1688kVA 1350kW	102:1:12	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2063E	ô của dòng	QTA10V-EG1850D	GP1875-4P	standby 2063kVA 1650kW; prime 1875kVA 1500kW	101:0:21	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2063EA	ô của dòng	QTAA10V-EG1850	GP1875-4P	standby 2063kVA 1650kW; prime 1875kVA 1500kW	101:0:20	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2063EAHV10.5	ô của dòng	QTAA10V-EG1850	GPH-1875-4P	standby 2063kVA 1650kW; prime 1875kVA 1500kW	102:1:13	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2063EHV10.5	ô của dòng	QTA10-EG1850D	GPH-1875-4P	standby 2063kVA 1650kW; prime 1875kVA 1500kW	102:1:14	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2200E	ô của dòng	QTA12V-EG1960D	GP2050-4P	standby 2200kVA 1760kW; prime 2000kVA 1600kW	101:0:23	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2200EA	ô của dòng	QTAA12V-EG1960	GP2050-4P	standby 2200kVA 1760kW; prime 2000kVA 1600kW	101:0:22	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2200EAHV10.5	ô của dòng	QTAA12V-EG1960	GPH-2000-4P	standby 2200kVA 1760kW; prime 2000kVA 1600kW	102:1:15	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2200EHV10.5	ô của dòng	QTA12V-EG1960D	GPH-2000-4P	standby 2200kVA 1760kW; prime 2000kVA 1600kW	102:1:16	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2250E	ô của dòng	QTA12V-EG1990D	GP2050-4P	standby 2250kVA 1800kW; prime 2050kVA 1640kW	101:0:25	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2250EA	ô của dòng	QTAA12V-EG1990	GP2050-4P	standby 2250kVA 1800kW; prime 2050kVA 1640kW	101:0:24	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2250EAHV10.5	ô của dòng	QTAA12V-EG1990	GPH-2250-4P	standby 2250kVA 1800kW; prime 2050kVA 1640kW	102:1:17	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2250EHV10.5	ô của dòng	QTA12V-EG1990D	GPH-2250-4P	standby 2250kVA 1800kW; prime 2050kVA 1640kW	102:1:18	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2500E	ô của dòng	QTA16V-EG2220 D	GP2250-4P	standby 2500kVA 2000kW; prime 2250kVA 1800kW	101:0:29	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2500EA	ô của dòng	QTAA16V-EG2220	GP2250-4P	standby 2500kVA 2000kW; prime 2250kVA 1800kW	101:0:28	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2500EAHV10.5	ô của dòng	QTAA16V-EG2220	GPH-2250-4P	standby 2500kVA 2000kW; prime 2250kVA 1800kW	102:1:21	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2500EB	ô của dòng	QTA12V-EG2210	GP2250-4P	standby 2500kVA 2000kW; prime 2250kVA 1800kW	101:0:27	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2500EBHV10.5	ô của dòng	QTA12V-EG2210	GPH-2250-4P	standby 2500kVA 2000kW; prime 2250kVA 1800kW	102:1:20	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2500EC	ô của dòng	QTAA12V-EG2210	GP2250-4P	standby 2500kVA 2000kW; prime 2250kVA 1800kW	101:0:26	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2500ECHV10.5	ô của dòng	QTAA12V-EG2210	GPH-2250-4P	standby 2500kVA 2000kW; prime 2250kVA 1800kW	102:1:19	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2500EHV10.5	ô của dòng	QTA16V-EG2220D	GPH-2250-4P	standby 2500kVA 2000kW; prime 2250kVA 1800kW	102:1:22	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2750E	ô của dòng	QTA16V-EG2440 D	GP2500-4P	standby 2750kVA 2200kW; prime 2500kVA 2000kW	101:0:31	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2750EA	ô của dòng	QTAA16V-EG2440	GP2500-4P	standby 2750kVA 2200kW; prime 2500kVA 2000kW	101:0:30	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2750EAHV10.5	ô của dòng	QTAA16V-EG2440	GPH-2500-4P	standby 2750kVA 2200kW; prime 2500kVA 2000kW	102:1:23	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM2750EHV10.5	ô của dòng	QTA16V-EG2440D	GPH-2500-4P	standby 2750kVA 2200kW; prime 2500kVA 2000kW	102:1:24	2	ĐÚNG ô nguồn	
+honny-dongguan	HGM3000E	ô của dòng	QTA16V-EG2660D	GP2750-4P	standby 3000kVA 2400kW; prime 2750kVA 2200kW	101:0:33	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM3000EA	ô của dòng	QTAA16V-EG2660	GP2750-4P	standby 3000kVA 2400kW; prime 2750kVA 2200kW	101:0:32	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM3000EAHV10.5	ô của dòng	QTAA16V-EG2660	GPH-2750-4P	standby 3000kVA 2400kW; prime 2750kVA 2200kW	102:1:25	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM3000EHV10.5	ô của dòng	QTA16V-EG2660D	GPH-2750-4P	standby 3300kVA 2400kW; prime 3000kVA 2200kW	102:1:26	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM3300E	ô của dòng	QTA20V-EG2950D	GP3000-4P	standby 3300kVA 2640kW; prime 3000kVA 2400kW	101:0:36	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM3300EA	ô của dòng	QTA16V-EG2940	GP3000-4P	standby 3300kVA 2640kW; prime 3000kVA 2400kW	101:0:35	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM3300EAHV10.5	ô của dòng	QTA16V-EG2940	GPH-3000-4P	standby 3300kVA 2640kW; prime 3000kVA 2400kW	102:1:28	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM3300EB	ô của dòng	QTAA16V-EG2940	GP3000-4P	standby 3300kVA 2640kW; prime 3000kVA 2400kW	101:0:34	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM3300EBHV10.5	ô của dòng	QTAA16V-EG2940	GPH-3000-4P	standby 3300kVA 2640kW; prime 3000kVA 2400kW	102:1:27	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM3300EHV10.5	ô của dòng	QTA20V-EG2950D	GPH-3000-4P	standby 3300kVA 2640kW; prime 3000kVA 2400kW	102:1:29	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM3438E	ô của dòng	QTA20V-EG3100D	GP3125-4P	standby 3438kVA 2750kW; prime 3125kVA 2500kW	101:0:38	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM3438EA	ô của dòng	QTAA20V-EG3100	GP3125-4P	standby 3438kVA 2750kW; prime 3125kVA 2500kW	101:0:37	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM3438EAHV10.5	ô của dòng	QTAA20V-EG3100	GPH-3250-4P	standby 3438kVA 2750kW; prime 3125kVA 2500kW	102:1:30	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM3438EHV10.5	ô của dòng	QTA20V-EG3100D	GPH-3250-4P	standby 3438kVA 2750kW; prime 3125kVA 2500kW	102:1:31	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM3575E	ô của dòng	QTA20V-EG3200D	GP3250-4P	standby 3575kVA 2860kW; prime 3250kVA 2600kW	101:0:40	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM3575 EA	ô của dòng	QTAA20V-EG3200	GP3250-4P	standby 3575kVA 2860kW; prime 3250kVA 2600kW	101:0:39	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM3575EAHV10.5	ô của dòng	QTAA20V-EG3200	GPH-3250-4P	standby 3575kVA 2860kW; prime 3250kVA 2600kW	102:1:32	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM3575EHV10.5	ô của dòng	QTA20V-EG3200D	GPH-3250-4P	standby 3575kVA 2860kW; prime 3250kVA 2600kW	102:1:33	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM3750E	ô của dòng	QTA20V-EG3330D	GP3500-4P	standby 3750kVA 3000kW; prime 3375kVA 2700kW	101:0:42	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM3750EA	ô của dòng	QTAA20V-EG3330	GP3500-4P	standby 3750kVA 3000kW; prime 3375kVA 2700kW	101:0:41	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM3750EAHV10.5	ô của dòng	QTAA20V-EG3330	GPH-3500-4P	standby 3750kVA 3000kW; prime 3375kVA 2700kW	102:1:34	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM3750EHV10.5	ô của dòng	QTA20V-EG3330D	GPH-3500-4P	standby 3750kVA 3000kW; prime 3375kVA 2700kW	102:1:35	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM4125E	ô của dòng	QTA20V-EG3600	GP3750-4P	standby 4125kVA 3300kW; prime 3750kVA 3000kW	101:0:44	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM4125EA	ô của dòng	QTAA20V-EG3600	GP3750-4P	standby 4125kVA 3300kW; prime 3750kVA 3000kW	101:0:43	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM4125EAHV10.5	ô của dòng	QTAA20V-EG3600	GPH-3750-4P	standby 4125kVA 3300kW; prime 3750kVA 3000kW	102:1:36	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM4125EHV10.5	ô của dòng	QTA20V-EG3600	GPH-3750-4P	standby 4125kVA 3300kW; prime 3750kVA 3000kW	102:1:37	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM550E	ô của dòng	PTAA6L-EG490	GP500-4P	standby 550kVA 440kW; prime 500kVA 400kW	101:0:0	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM625E	ô của dòng	PTAA8V-EG575	GP563-4P	standby 625kVA 500kW; prime 563kVA 450kW	101:0:1	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM688E	ô của dòng	PTAA8V-EG620	GP6250-4P	standby 688kVA 550kW; prime 625kVA 500kW	101:0:2	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM755E	ô của dòng	PTAA10V-EG690	GP700-4P	standby 775kVA 620kW; prime 700kVA 560kW	101:0:3	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM775E	ô của dòng	PTAA10V-EG740	GP750-4P	standby 825kVA 660kW; prime 750kVA 600kW	101:0:4	1	ĐÚNG ô nguồn	
+honny-dongguan	HGM880E	ô của dòng	PTAA12V-EG815	GP800-4P	standby 880kVA 704kW; prime 800kVA 640kW	101:0:5	1	ĐÚNG ô nguồn	
+mase-generators	MPF 22 BA	tiêu đề trang	4TNV88		rated 22kVA	2012:11:0	1	ĐÚNG ô nguồn	
+mase-generators	MPF 33 Y 5B	tiêu đề trang	4TNV98C		rated 33kVA	2011:10:0	1	ĐÚNG ô nguồn	
+mase-generators	MPF 44 BA	tiêu đề trang	4TNV98T		rated 44kVA	2010:9:0	1	ĐÚNG ô nguồn	
+mase-generators	MPL 110 SS-I	tiêu đề trang	NEF45TM2A		standby 110kVA	2004:3:0	1	ĐÚNG ô nguồn	
+mase-generators	MPL 132 SS-I	tiêu đề trang	NEF45TM3		standby 132kVA	2003:2:0	1	ĐÚNG ô nguồn	
+mase-generators	MPL 16 I-SY	tiêu đề trang	3TNV88		standby 16kVA	2009:8:0	1	ĐÚNG ô nguồn	
+mase-generators	MPL 176 S-I	tiêu đề trang	NEF67TM4		standby 176kVA	2002:1:0	1	ĐÚNG ô nguồn	
+mase-generators	MPL 220 S-I	tiêu đề trang	NEF67TM7		standby 220kVA	2001:0:0	1	ĐÚNG ô nguồn	
+mase-generators	MPL 33 I-SY	tiêu đề trang	4TNV98		standby 33kVA	2008:7:0	1	ĐÚNG ô nguồn	
+mase-generators	MPL 35 SS-Y	tiêu đề trang	4TNV98T		standby 33kVA	2007:6:0	1	ĐÚNG ô nguồn	
+mase-generators	MPL 50 I-SY	tiêu đề trang	4TNV98T		standby 44kVA	2006:5:0	1	ĐÚNG ô nguồn	
+mase-generators	MPL 50 SS-Y	tiêu đề trang	4TNV98T		standby 44kVA	2005:4:0	1	ĐÚNG ô nguồn	
+saudi-diesel	MGS0600R-C	tiêu đề trang	S6A3-PTAR	S54D	prime 512.5kVA 410kW; standby 568.75kVA 455kW	127:23:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	MGS0700R-C	tiêu đề trang	S6A3-PTAA		prime 537.5kVA 430kW; standby 581.25kVA 465kW	128:24:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	MGS0800R-C	tiêu đề trang	S6R-PTAR		prime 700kVA 560kW; standby 787.5kVA 630kW	132:28:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	MGS1100R-C	tiêu đề trang	S12A2-PTA2		prime 987.5kVA 790kW; standby 1087.5kVA 870kW	130:26:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	MGS1300R-C	tiêu đề trang	S12R-PTAR1		prime 1125kVA 900kW; standby 1250kVA 1000kW	129:25:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	MGS1600R-C	tiêu đề trang	S12R-PTAR		prime 1425kVA 1140kW; standby 1575kVA 1260kW	131:27:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	MGS1600R-L	tiêu đề trang	S12R-PTAR	L50L78	prime 1437.5kVA 1150kW; standby 1587.5kVA 1270kW	137:33:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	MGS1900R-C	tiêu đề trang	S12R-PTA3		prime 1687.5kVA 1350kW; standby 1875kVA 1500kW	133:29:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	MGS1900R-L	tiêu đề trang	S12R-PTA3		prime 1687.5kVA 1350kW; standby 1875kVA 1500kW	138:34:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	MGS2200R-C	tiêu đề trang	S16R-PTAR		prime 1937.5kVA 1550kW; standby 2125kVA 1700kW	134:30:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	MGS2200R-L	tiêu đề trang	S16R-PTAR		prime 1937.5kVA 1550kW; standby 2125kVA 1700kW	139:35:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	MGS2400R-C	tiêu đề trang	S16R-PTA3		prime 2162.5kVA 1730kW; standby 2375kVA 1900kW	135:31:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	MGS2400R-L	tiêu đề trang	S16R-PTA3		prime 2162.5kVA 1730kW; standby 2375kVA 1900kW	140:36:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	MGS2500R-C	tiêu đề trang	S16R-PTA3		prime 2250kVA 1800kW; standby 2500kVA 2000kW	136:32:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	MGS2500R-L	tiêu đề trang	S16R-PTA3		prime 2262.5kVA 1810kW; standby 2500kVA 2000kW	141:37:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	PG110W	tiêu đề trang	TAD531GE	TAL-44-D		121:17:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	PG165W	tiêu đề trang	TAD731GE	TAL-A44-M		122:18:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	PG20W	tiêu đề trang	4TNV88	S0L2-G1		123:19:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	PG220W	tiêu đề trang	P086TI	TAL-A44-M		109:5:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	PG300W	tiêu đề trang	P126TI	TAL-A46-F		110:6:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	PG30W	tiêu đề trang	4TNV98	S0L2-P1		124:20:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	PG330W	tiêu đề trang	P126TI-II	TAL-A46-H		111:7:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	PG450W	tiêu đề trang	P158LE	TAL-A47-A		112:8:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	PG500W	tiêu đề trang	P158LE	TAL-A47-A		113:9:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	PG50W	tiêu đề trang	4TNV98T	S1L2-N1		125:21:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	PG550W	tiêu đề trang	DP158LD	TAL-A47-C		114:10:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	PG60W	tiêu đề trang	4TNV106T	S1L2-Y1		126:22:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	PG610W	tiêu đề trang	DP180LA	TAL-A47-F		115:11:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	PG710W	tiêu đề trang	DP180LB	TAL-A47-F		116:12:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	PG750W	tiêu đề trang	DP222LB	TAL-A49-C		117:13:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	PG770W	tiêu đề trang	DP222LA	TAL-A49-B1	prime 744kVA; standby 800kVA	118:14:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	PG820W	tiêu đề trang	DP222LC	TAL-A49-C		119:15:tờ dọc	1	ĐÚNG ô nguồn	
+saudi-diesel	PG90W	tiêu đề trang	TAD530GE	TAL-44-B		120:16:tờ dọc	1	ĐÚNG ô nguồn	
+taylor-power	TA100P	ô của dòng	1104D-E44TAG2		rated 100kW	101:0:5	1	ĐÚNG ô nguồn	
+taylor-power	TA105JD	ô của dòng	4045HF285I		rated 105kW	101:0:6	1	ĐÚNG ô nguồn	
+taylor-power	TA125JD	ô của dòng	6068HFG82B		rated 125kW	101:0:7	1	ĐÚNG ô nguồn	
+taylor-power	TA125P	ô của dòng	1106D-E70TAG2		rated 125kW	101:0:8	1	ĐÚNG ô nguồn	
+taylor-power	TA140P	ô của dòng	1106D-E70TAG2		rated 140kW	101:0:9	1	ĐÚNG ô nguồn	
+taylor-power	TA150P	ô của dòng	1106D-E70TAG3		rated 150kW	101:0:10	1	ĐÚNG ô nguồn	
+taylor-power	TA165JD	ô của dòng	6068HF285K		rated 165kW	101:0:11	1	ĐÚNG ô nguồn	
+taylor-power	TA180P	ô của dòng	1106D-E70TAG3		rated 180kW	101:0:12	1	ĐÚNG ô nguồn	
+taylor-power	TA185JD	ô của dòng	6068HFG85U		rated 185kW	101:0:13	1	ĐÚNG ô nguồn	
+taylor-power	TA200P	ô của dòng	1106D-E70TAG5		rated 200kW	101:0:14	1	ĐÚNG ô nguồn	
+taylor-power	TA210JD	ô của dòng	6068HFG85U		rated 210kW	101:0:15	1	ĐÚNG ô nguồn	
+taylor-power	TA225JD	ô của dòng	6090HF484C		rated 225kW	101:0:16	1	ĐÚNG ô nguồn	
+taylor-power	TA250JD	ô của dòng	6090HF484B		rated 250kW	101:0:17	1	ĐÚNG ô nguồn	
+taylor-power	TA250P	ô của dòng	1506D-E88TAG3		rated 250kW	101:0:18	1	ĐÚNG ô nguồn	
+taylor-power	TA275JD	ô của dòng	6090HF484B		rated 275kW	101:0:19	1	ĐÚNG ô nguồn	
+taylor-power	TA55P	ô của dòng	1104D-44TG1		rated 55kW	101:0:0	1	ĐÚNG ô nguồn	
+taylor-power	TA60P	ô của dòng	1104D-E44TG1		rated 60kW	101:0:1	1	ĐÚNG ô nguồn	
+taylor-power	TA65JD	ô của dòng	4045HF280D		rated 65kW	101:0:2	1	ĐÚNG ô nguồn	
+taylor-power	TA80JD	ô của dòng	4045HF285J		rated 80kW	101:0:3	1	ĐÚNG ô nguồn	
+taylor-power	TA80P	ô của dòng	1104D-E44TAG1		rated 80kW	101:0:4	1	ĐÚNG ô nguồn	
+taylor-power	TM1000	ô của dòng	TWD1672GE		rated 1000kW	102:1:8	1	ĐÚNG ô nguồn	kW 1000 > 555 kW lớn nhất của động cơ ở NCC khác
+taylor-power	TM1250	ô của dòng	TWD1683GE		rated 1250kW	102:1:9	1	ĐÚNG ô nguồn	kW 1250 > 616 kW lớn nhất của động cơ ở NCC khác
+taylor-power	TM130	ô của dòng	NEF45		rated 130kW	102:1:3	1	ĐÚNG ô nguồn	
+taylor-power	TM170	ô của dòng	NEF67		rated 170kW	102:1:4	1	ĐÚNG ô nguồn	
+taylor-power	TM225	ô của dòng	NEF67		rated 225kW	102:1:5	1	ĐÚNG ô nguồn	
+taylor-power	TM25	ô của dòng	4LE2T		rated 25kW	102:1:0	1	ĐÚNG ô nguồn	
+taylor-power	TM330	ô của dòng	Cursor9		rated 330kW	102:1:6	1	ĐÚNG ô nguồn	
+taylor-power	TM50	ô của dòng	KDI2504TCR		rated 50kW	102:1:1	1	ĐÚNG ô nguồn	
+taylor-power	TM704	ô của dòng	TWD1683GE		rated 704kW	102:1:7	1	ĐÚNG ô nguồn	kW 704 > 616 kW lớn nhất của động cơ ở NCC khác
+taylor-power	TM80	ô của dòng	KDI3404TCR		rated 80kW	102:1:2	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC100	ô của dòng	YC6B135Z-D20	BS274C	standby 100kVA 80kW	143:4:5	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC1000	ô của dòng	YC6C1320L-D20	LVI634E	standby 1000kVA 800kW	143:4:26	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC1125	ô của dòng	YC6C1520-D31	LVI634F	standby 1125kVA 900kW	143:4:27	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC113	ô của dòng	YC6B155L-D21	BS274D	standby 113kVA 90kW	143:4:6	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC125	ô của dòng	YC6B180L-D20	BS274D	standby 125kVA 100kW	143:4:7	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC1250	ô của dòng	YC12VC1680L-D20	LVI634G	standby 1250kVA 1000kW	143:4:28	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC150	ô của dòng	YC6A205L-D20	BS274F	standby 150kVA 120kW	143:4:8	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC1500	ô của dòng	YC12VC2070L-D20	PI734C	standby 1500kVA 1200kW	143:4:29	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC1688	ô của dòng	YC12VC2270L-D20	PI734D	standby 1688kVA 1350kW	143:4:30	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC180	ô của dòng	YC6A230L-D20	BS274G	standby 180kVA 144kW	143:4:9	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC1875	ô của dòng	YC12VC2510L-D20	PI734E	standby 1875kVA 1500kW	143:4:31	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC188	ô của dòng	YC6A245L-D21	BS274G	standby 188kVA 150kW	143:4:10	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC200	ô của dòng	YC6G270L-D20	BS274H	standby 200kVA 160kW	143:4:11	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC2000	ô của dòng	YC12VC2700L-D20	PI734F	standby 2000kVA 1600kW	143:4:32	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC250	ô của dòng	YC6MJ480L-D20	HCI444E	standby 350kVA 280kW	143:4:14	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC250	ô của dòng	YC6MK350L-D20	BS274K	standby 250kVA 200kW	143:4:12	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC325	ô của dòng	YC6MK420L-D20	HCI444ES	standby 325kVA 260kW	143:4:13	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC375	ô của dòng	YC6K500-D30	HCI444FS	standby 375kVA 300kW	143:4:15	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC38	ô của dòng	YC4D60-D21	BS184H	standby 38kVA 30kW	143:4:0	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC413	ô của dòng	YC6K520-D30	HCI444F	standby 413kVA 330kW	143:4:16	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC438	ô của dòng	YC6K570-D30	HCI544C	standby 438kVA 350kW	143:4:17	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC45	ô của dòng	YC4D60-D21	BS224C	standby 45kVA 36kW	143:4:1	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC450	ô của dòng	YC6T600L-D22	HCI544C	standby 450kVA 360kW	143:4:18	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC500	ô của dòng	YC6T660L-D20	HCI544C	standby 500kVA 400kW	143:4:19	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC563	ô của dòng	YC6TD780L-D20	HCI544E	standby 563kVA 450kW	143:4:20	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC60	ô của dòng	YC4D85Z-D20	BS224E	standby 60kVA 48kW	143:4:2	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC625	ô của dòng	YC6TD840L-D20	HCI544FS	standby 625kVA 500kW	143:4:21	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC63	ô của dòng	YC4D90Z-D21	BS224E	standby 63kVA 50kW	143:4:3	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC675	ô của dòng	YC6TD900-D31	HCI544F	standby 675kVA 540kW	143:4:22	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC75	ô của dòng	YC4A100Z-D20	BS224F	standby 75kVA 60kW	143:4:4	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC750	ô của dòng	YC6C1020L-D20	LVI634B	standby 750kVA 600kW	143:4:23	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC800	ô của dòng	YC6C1070L-D20	LVI634C	standby 800kVA 640kW	143:4:24	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YC900	ô của dòng	YC6C1220L-D20	LVI634D	standby 900kVA 720kW	143:4:25	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD10	ô của dòng	YD380D	BS164B	rated 10kVA 8kW	167:6:0	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD11	ô của dòng	YD385D	BS164B	rated 11kVA 9kW	167:6:1	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD12	ô của dòng	YD380D	BS164B	rated 12kVA 9.6kW	167:7:0	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD13	ô của dòng	YD385D	BS164B	rated 12.5kVA 10kW	167:7:1	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD13	ô của dòng	YD480D	BS164C	rated 12.5kVA 10kW	167:6:2	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD15	ô của dòng	YD4KD	BS164D	rated 15kVA 12kW	167:6:3	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD16	ô của dòng	YD480D	BS164C	rated 16.3kVA 13kW	167:7:2	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD16	ô của dòng	YND485D	BS164D	rated 16kVA 13kW	167:6:4	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD19	ô của dòng	YD4KD	BS164D	rated 18.8kVA 15kW	167:7:3	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD19	ô của dòng	YND490D	BS184ES	rated 19kVA 15kW	167:6:5	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD20	ô của dòng	YND485D	BS164D	rated 20kVA 16kW	167:7:4	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD20	ô của dòng	YSD490D	BS184E	rated 20kVA 16kW	167:6:6	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD24	ô của dòng	Y490PD	BS184E	rated 24kVA 19kW	167:6:7	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD24	ô của dòng	YND490D	BS184E	rated 23.8kVA 19kW	167:7:5	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD25	ô của dòng	Y495D	BS184F	rated 25kVA 20kW	167:6:8	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD25	ô của dòng	YSD490D	BS184E	rated 25kVA 20kW	167:7:6	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD26	ô của dòng	Y490PD	BS184E	rated 26.3kVA 21kW	167:7:7	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD30	ô của dòng	Y4100D	BS184G	rated 30kVA 24kW	167:6:9	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD30	ô của dòng	Y495D	BS184F	rated 30kVA 24kW	167:7:8	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD31	ô của dòng	Y4102D	BS184G	rated 31kVA 25kW	167:6:10	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD35	ô của dòng	Y4100D	BS184F	rated 35kVA 28kW	167:7:9	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD38	ô của dòng	Y4105D	BS184H	rated 37.5kVA 30kW	167:6:11	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD40	ô của dòng	Y4102D	BS184H	rated 40kVA 32kW	167:7:10	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD40	ô của dòng	Y4102ZD	BS184J	rated 40kVA 32kW	167:6:12	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD45	ô của dòng	Y4105D	BS184H	rated 45kVA 36kW	167:7:11	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD48	ô của dòng	Y4102ZD	BS184J	rated 47.5kVA 38kW	167:7:12	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD53	ô của dòng	Y4102ZLD	BS224C	rated 52.5kVA 42kW	167:7:13	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YD56	ô của dòng	Y4105ZLD	BS224D	rated 56.3kVA 45kW	167:7:14	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YT100	ô của dòng	LR4N5LP-D	BS274C	rated 100kVA 80kW	147:5:6	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YT125	ô của dòng	LR6A3L-D	BS274D	rated 125kVA 100kW	147:5:7	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YT150	ô của dòng	LR6B3L-D	BS274F	rated 150kVA 120kW	147:5:8	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YT163	ô của dòng	LR6M3L-D	BS274F	rated 163kVA 130kW	147:5:9	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YT200	ô của dòng	YM6H4L-D	BS274H	rated 200kVA 160kW	147:5:10	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YT225	ô của dòng	YM6H4LF-D	BS274J	rated 225kVA 180kW	147:5:11	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YT250	ô của dòng	YM6S4L-D	BS274K	rated 250kVA 200kW	147:5:12	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YT275	ô của dòng	YM6S4LF-D	BS314D	rated 275kVA 220kW	147:5:13	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YT31	ô của dòng	YT3B2-D	BS184G	rated 31kVA 25kW	147:5:0	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YT313	ô của dòng	YM6S9L-D	BS314ES	rated 313kVA 250kW	147:5:14	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YT350	ô của dòng	YM6S9L-DB	BS314FS	rated 350kVA 280kW	147:5:15	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YT375	ô của dòng	YM6S9LF-D	BS314F	rated 375kVA 300kW	147:5:16	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YT38	ô của dòng	YT3A2Z-D	BS184H	rated 37.5kVA 30kW	147:5:1	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YT400	ô của dòng	YM6S9LF-DA	BS354C	rated 400kVA 320kW	147:5:17	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YT50	ô của dòng	LR4B5-D	BS224D	rated 50kVA 40kW	147:5:2	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YT63	ô của dòng	YT4B2Z-D	BS224E	rated 62.5kVA 50kW	147:5:3	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YT65	ô của dòng	LR4B3Z-D	BS224F	rated 65kVA 52kW	147:5:4	1	ĐÚNG ô nguồn	
+tesla-fujian	BS-YT94	ô của dòng	LR4M3L-D	BS274C	rated 94kVA 75kW	147:5:5	1	ĐÚNG ô nguồn	
