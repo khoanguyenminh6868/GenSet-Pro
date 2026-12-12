@@ -2,7 +2,8 @@
 - Trước: bidhist 1.623 doc, đọc lần cuối 26/11/2026; 1.573 gói máy phát, 285 thiếu chữ yêu cầu; 765 chủ đầu tư.
 - Phần 1 lịch sử: xong lượt thường: +7 gói (5 có kết quả), 8 gói cũ nay có kết quả, 0 mất trường; 2 gói lỗi trang (IB2500344109, IB2500371581). Lượt dừng sớm ở trang 11/40; CHƯA quét trang 12–40 (`--full` bị bộ kiểm quyền từ chối, không chạy): khoảng 50 gói cũ chưa có kết quả ở đó chưa kiểm lại.
 - Phần 2 chữ yêu cầu: XONG. Gói có chữ 1.181 → 1.405; còn thiếu 286 → 62 (51 gói HSMT không có tệp yêu cầu kỹ thuật, 11 gói có tệp nhưng không ra chữ yêu cầu, đang rà). Sao lưu, so từng doc: 0 mất chữ. Cắt OCR / dọn genbid-ocrrun trên máy thật: đạt.
-- PR nháp #1556 (giải nén .rar tên tiếng Việt, .doc trong gói nén), đầu nhánh 9e32bc08, chờ soát; chưa chép sang genbid-hsmt.
+- PR nháp #1556, đầu nhánh e98c112d: đã sửa N1, N3, N4; N2 giữ luật, thêm test. Thử Windows thật: RAR5 tên tiếng Việt đủ tệp; hết giờ chỉ tắt UnRAR của lượt đó (UnRAR khác vẫn sống); .doc trong RAR qua Word đúng chữ, không sót WINWORD; tên CON/NUL/aux/dấu : không ra ngoài. Chưa thử Word treo quá 180 s. Test 309 đạt, 0 lỗi. Chưa chép sang genbid-hsmt.
 - Phần 3 thông tin chủ đầu tư: #1501 đã merge; chạy sau `--full`, thử khô 8–10 mã trước.
 - Lỗi `historyRound` xoá config của PR 1497: đã sửa trong main 95f0688b (điều phối báo).
-- `--full` trang 12–40: Khoa đã cho phép trực tiếp; đang chạy nền từ 04:11 ngày 13/12 (giờ VN), sao lưu `truoc-full`.
+- `--full` trang 12–40: XONG, 49 gói cũ chưa có kết quả đều đã kiểm, 0 gói có thêm kết quả, 0 mất dữ liệu.
+- 62 gói thiếu chữ: 26 có tệp yêu cầu nhưng luật tên tệp bỏ qua (Chương III, YCKT, TCKT, HSYC; đang đọc bằng script tạm, repo chưa có), 25 chỉ đính quyết định / hợp đồng mẫu, 11 đọc được nhưng không có dòng yêu cầu máy phát.
