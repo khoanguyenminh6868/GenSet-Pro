@@ -25,7 +25,7 @@ test("Bot không được đọc bộ sưu tập ngoài danh sách (botstatus, q
     const r = await get(h, { kind: "docs", coll });
     assert.equal(r.statusCode, 400, coll);
   }
-  for (const coll of ["bcdg", "bidhist", "specmatch", "supexcl", "supdeleted", "supplier", "analysis"]) {
+  for (const coll of ["bcdg", "lamro", "bidhist", "specmatch", "supexcl", "supdeleted", "supplier", "analysis"]) {
     assert.equal((await get(h, { kind: "docs", coll })).statusCode, 200, coll);
   }
 });

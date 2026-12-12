@@ -708,7 +708,7 @@ const SHOW_SRC = false;
 const SHOW_FIND_NOTE = false;
 const state = {
   db: null,
-  feed: null, manual: {}, tracked: {}, hsmt: {}, analysis: {}, compare: {}, hsdt: {}, tlkt: {}, quote: {}, supplier: {}, supdeleted: {}, supfav: {}, supalias: {}, supexcl: {}, rowflags: {}, rowok: {}, suppliermatch: {}, supplierreq: {}, configmatch: {}, configreq: {}, findmatch: {}, findreq: {}, specmatch: {}, specreq: {}, bidprice: {}, bidpricereq: {}, hsmtreq: {}, analysisreq: {}, translationreq: {}, comparereq: {}, hsdtreq: {}, tlktreq: {}, bidders: {}, portalids: {}, bcdg: {}, deleted: {}, sel: new Set(), limit: pageSize(),
+  feed: null, manual: {}, tracked: {}, hsmt: {}, analysis: {}, compare: {}, hsdt: {}, tlkt: {}, quote: {}, supplier: {}, supdeleted: {}, supfav: {}, supalias: {}, supexcl: {}, rowflags: {}, rowok: {}, suppliermatch: {}, supplierreq: {}, configmatch: {}, configreq: {}, findmatch: {}, findreq: {}, specmatch: {}, specreq: {}, bidprice: {}, bidpricereq: {}, hsmtreq: {}, analysisreq: {}, translationreq: {}, comparereq: {}, hsdtreq: {}, tlktreq: {}, bidders: {}, portalids: {}, bcdg: {}, lamro: {}, deleted: {}, sel: new Set(), limit: pageSize(),
   loaded: { feed: false, tracked: false, hsmt: false, analysis: false, seen: false, deleted: false, hist: false, supplier: false, supdeleted: false }, seen: {}, list: null,
   stage: local.get("stage", "all"),
   // Every status tab opens on newest posting date first (Khoa 2026-11-07); a header click resorts only until the tab changes.
@@ -1294,6 +1294,7 @@ async function initDb() {
   subscribe("bidders", "bidders");
   subscribe("portalids", "portalids");
   subscribe("bcdg", "bcdg");
+  subscribe("lamro", "lamro");
   subscribe("deleted", "deleted");
   subscribe("hsmtreq", "hsmtreq");
   subscribe("analysisreq", "analysisreq");
@@ -1761,7 +1762,7 @@ function renderDrawer(force = true) {
   if (state.dtab === "compare" && !canCompare) state.dtab = "info";
   if (state.dtab === "supplier") state.dtab = "info"; // tab Nhà cung cấp đang ẩn
   // Re-render the body only when what it shows has changed, so typing is not interrupted.
-  const sig = JSON.stringify([key, state.dtab, stg, projUp[key], state.quote[key]?.updatedAt, state.quote[QUOTE_ALL]?.updatedAt, quoteUp[key],  state.analysis[key], state.compare[key]?.at, state.bidders[key]?.at, state.bcdg[key]?.at, state.tracked[key]?.bidPrice, state.hsdt[key]?.at, state.hsmt[key]?.updatedAt, state.hsmtreq?.[key], state.analysisreq?.[key], state.translationreq?.[key], state.comparereq?.[key], state.hsdtreq?.[key], state.tlkt[key]?.at, state.tlkt[key]?.resultEnAt, state.tlktreq?.[key], state.suppliermatch[key]?.at, state.supplierreq?.[key], state.configmatch[key]?.at, state.configmatch[key]?.editedAt, state.configreq?.[key], state.findmatch[key]?.at, state.findreq?.[key], state.bidprice[key]?.at, state.bidpricereq?.[key], Object.keys(state.supplier || {}).length, Object.keys(state.supexcl || {}).filter(supExcl).join(), Date.now() < areqNoteUntil, state.tracked[key]?.note, profitScen[key], profitRow[key], !!state.loaded.hist, Object.keys(state.bidhist || {}).length]);
+  const sig = JSON.stringify([key, state.dtab, stg, projUp[key], state.quote[key]?.updatedAt, state.quote[QUOTE_ALL]?.updatedAt, quoteUp[key],  state.analysis[key], state.compare[key]?.at, state.bidders[key]?.at, state.bcdg[key]?.at, state.lamro[key]?.at, state.tracked[key]?.bidPrice, state.hsdt[key]?.at, state.hsmt[key]?.updatedAt, state.hsmtreq?.[key], state.analysisreq?.[key], state.translationreq?.[key], state.comparereq?.[key], state.hsdtreq?.[key], state.tlkt[key]?.at, state.tlkt[key]?.resultEnAt, state.tlktreq?.[key], state.suppliermatch[key]?.at, state.supplierreq?.[key], state.configmatch[key]?.at, state.configmatch[key]?.editedAt, state.configreq?.[key], state.findmatch[key]?.at, state.findreq?.[key], state.bidprice[key]?.at, state.bidpricereq?.[key], Object.keys(state.supplier || {}).length, Object.keys(state.supexcl || {}).filter(supExcl).join(), Date.now() < areqNoteUntil, state.tracked[key]?.note, profitScen[key], profitRow[key], !!state.loaded.hist, Object.keys(state.bidhist || {}).length]);
   if (!force && sig === drawerSig) return;
   drawerSig = sig;
   const body = $("#dbody");
@@ -1790,7 +1791,32 @@ function infoHtml(t) {
         ${raw(!state.readOnly ? h`<button class="btn sm" data-pdel="${i}" title="Bỏ tệp này" aria-label="Bỏ tệp ${f.name}">${raw(TRASH_SVG)}</button>` : "")}</div>`).join("")}</div>` : '<div class="note">Hồ sơ của gói này chưa được tải về.</div>')}
       ${raw(refetchHtml(t))}
     </div>
+    ${raw(lamroHtml(key))}
     ${raw(competeHtml(t))}${raw(rivalsHtml(t))}`;
+}
+// Làm rõ HSMT (Khoa 12/12/2026): questions and answers of tab "Làm rõ HSMT" on muasamcong with their files, lamro/<TBMT> written by
+// the bot (bot/genbid-hsmt/lamro-step.js). Nothing on the page = no section.
+function lamroHtml(key) {
+  const d = state.lamro?.[key], items = d?.items || [], files = d?.files || [];
+  if (!items.length) return "";
+  const day = (v) => fmtDate(v) || v || "";
+  const file = (id, label) => {
+    const i = files.findIndex((f) => f.id === id), f = files[i];
+    if (!f) return "";
+    const btn = !f.url ? h`<span class="muted small">${f.skipped || "Chưa tải được, bot sẽ thử lại"}</span>`
+      : /\.pdf$/i.test(f.name) ? h`<button class="btn sm" data-openpdf="${i}" data-fcoll="${"lamro"}" title="Xem tệp" aria-label="Xem tệp ${f.name}">${raw(PDF_SVG)}</button>`
+      : h`<a class="btn sm" href="#" role="button" data-dlfile="${i}" data-fcoll="${"lamro"}" title="Tải tệp" aria-label="Tải tệp ${f.name}">${raw(DL_SVG)}</a>`;
+    return h`<div class="muted small">${label}</div><div class="docrow"><span class="fn">${f.name}</span><span class="muted num small">${f.size ? (f.size / 1048576).toFixed(2) + " MB" : ""}</span>${raw(btn)}</div>`;
+  };
+  const part = (label, txt) => txt ? h`<div class="small" style="white-space:pre-wrap;overflow-wrap:anywhere"><b>${label}:</b> ${txt}</div>` : "";
+  const round = (x) => (x.rows || []).map((r) => (r.subject ? h`<div class="muted small">${r.subject}</div>` : "") + part("Hỏi", r.question) + part("Trả lời", r.answer)).join("")
+    + file(x.reqFile, "Tệp câu hỏi") + file(x.resFile, "Tệp trả lời");
+  const item = (q) => {
+    const ans = (q.rounds || []).map((x) => x.resAt).filter(Boolean).sort().pop();
+    return h`<details class="sec lamro" open><summary><span style="min-width:0;overflow-wrap:anywhere">${q.name || "Yêu cầu làm rõ"} <span class="muted small" style="font-weight:400">gửi ${day(q.reqAt)}${ans ? ", trả lời " + day(ans) : ""}</span></span>${raw(ans ? "" : '<span class="chip warn" style="white-space:nowrap;flex:none">Chưa trả lời</span>')}</summary>
+      <div style="display:flex;flex-direction:column;gap:8px">${raw((q.rounds || []).map(round).join(""))}${raw((q.more || []).map((m) => part("Trả lời bổ sung" + (m.at ? " " + day(m.at) : ""), m.text || "xem tệp") + file(m.file, "Tệp trả lời bổ sung")).join(""))}</div></details>`;
+  };
+  return h`<div id="lamro" style="display:flex;flex-direction:column;gap:8px"><div class="row"><h2>Làm rõ HSMT (${items.length})</h2></div>${raw(items.map(item).join(""))}</div>`;
 }
 // ---------- Báo giá của Nhà Cung Cấp (quote/<key>; the files live in the private Supabase bucket "quote", api/quote.js) ----------
 // One supplier to start with, Thêm adds another; each supplier takes several files (Khoa, 2026-11-01).
@@ -2840,8 +2866,9 @@ const fileSafe = (s) => String(s).replace(/[\\/:*?"<>|]+/g, " ").replace(/\s+/g,
 
 // A tender file (/_gh/<id>) needs the member's token, so it is fetched with it, never opened as a plain link.
 const fetchSiteFile = (u) => !/^\/(?![\/\\])/.test(String(u)) ? Promise.reject(new Error("địa chỉ tệp không hợp lệ")) : window.genbidFetch ? window.genbidFetch(u) : fetch(u).then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.blob(); });
-async function downloadHsmtFile(key, i) {
-  const f = state.hsmt[key]?.files?.[i];
+// `coll`: the document holding the file list, hsmt (default) or lamro (Làm rõ HSMT).
+async function downloadHsmtFile(key, i, coll = "hsmt") {
+  const f = state[coll][key]?.files?.[i];
   if (!f?.url) return;
   try {
     const u = URL.createObjectURL(await fetchSiteFile(f.url)), a = document.createElement("a");
@@ -2850,8 +2877,8 @@ async function downloadHsmtFile(key, i) {
   } catch (e) { toast("Không tải được tệp: " + (e?.message || "lỗi không rõ"), 6000); }
 }
 // In-page PDF viewer: attachments are fetched from the artifact's own storage and drawn with pdf.js.
-async function openPdf(key, i) {
-  const f = state.hsmt[key].files[i];
+async function openPdf(key, i, coll = "hsmt") {
+  const f = state[coll][key].files[i];
   modal(h`<div class="row"><h2 style="flex:1;min-width:0;overflow-wrap:anywhere">${f.name}</h2><button class="btn sm" id="pvSave" style="display:inline-flex;align-items:center;gap:6px">${raw(DL_SVG.replace(/width="20" height="20"/, 'width="16" height="16"'))}Tải về</button>${raw(CLOSE_BTN)}</div>
     <div id="pvBody" class="pv"><div class="loading">${raw(progress("Đang mở tệp..."))}</div></div>`, null, "wide pvdlg");
   // R324: giữ phần tử của CHÍNH trình xem này; đóng trình xem hay mở tệp khác trong lúc tải thì bỏ kết quả.
@@ -5936,9 +5963,9 @@ document.addEventListener("click", async (e) => {
   if (e.target.id === "fok") { closeFilter(); return; }
   if (e.target.id === "moreBtn") { state.limit += pageSize(); renderGrid(); return; }
   const op = e.target.closest("[data-openpdf]");
-  if (op) { openPdf(state.open, +op.dataset.openpdf); return; }
+  if (op) { openPdf(state.open, +op.dataset.openpdf, op.dataset.fcoll); return; }
   const dl = e.target.closest("[data-dlfile]");
-  if (dl) { e.preventDefault(); downloadHsmtFile(state.open, +dl.dataset.dlfile); return; }
+  if (dl) { e.preventDefault(); downloadHsmtFile(state.open, +dl.dataset.dlfile, dl.dataset.fcoll); return; }
   if (e.target.closest("#trPdf")) { translationPdf(e.target.closest("#trPdf").dataset.key); return; }
   if (e.target.id === "hsRun") { runHsdt(e.target.dataset.key); return; }
   if (e.target.closest("#hsDocx")) { hsdtDocx(e.target.closest("#hsDocx").dataset.key); return; }
