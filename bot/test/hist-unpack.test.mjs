@@ -14,18 +14,19 @@ const SRC = fs.readFileSync(new URL("../genbid-hsmt/genbid-sync.js", import.meta
 const fnSrc = (name) => { const m = SRC.match(new RegExp(`^(?:async )?function ${name}\\(`, "m")); assert.ok(m, name); return SRC.slice(m.index, SRC.indexOf("\n}\n", m.index) + 3); };
 const line = (re) => { const m = SRC.match(re); assert.ok(m, String(re)); return m[0]; };
 
-function env({ UNRAR = "unrar", TAR = "tar", spawn = null } = {}) {
+function env({ UNRAR = "unrar", TAR = "tar", spawn = null, more = {} } = {}) {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), "histunpack-"));
   const notes = [], runs = [], read = [];
   const sandbox = {
     ...P, path, fs, UNRAR, TAR, console, histTmpN: 0, log: () => {},
     readNote: (name, why) => notes.push(`${name}: ${why}`),
     cp: { spawnSync: (exe, args, o) => { runs.push([exe, ...args]); return spawn ? spawn(exe, args) : cp.spawnSync(exe, args, o); } },
-    unzipPlain: () => {},
-    fileText: (f) => (read.push(path.basename(f)), fs.readFileSync(f, "utf8")),
+    PLAT, os, process, IMG_EXT: [".jpg", ".png"],
+    fileText: (f, _find, name) => (read.push(name), fs.readFileSync(f, "utf8")),
+    ...more,
   };
   vm.createContext(sandbox);
-  vm.runInContext([fnSrc("archiveTooBig"), line(/^const plainFiles = .*$/m), line(/^const HIST_DOC_RE = .*$/m), fnSrc("histUnpack"), fnSrc("histFileText")].join("\n"), sandbox);
+  vm.runInContext([fnSrc("bcdgText"), ...(more.unzipPlain ? [] : [fnSrc("unzipPlain")]), fnSrc("archiveTooBig"), line(/^const plainFiles = .*$/m), line(/^const HIST_DOC_RE = .*$/m), fnSrc("histUnpack"), fnSrc("histFileText")].join("\n"), sandbox);
   const src = path.join(root, "f0.rar");
   fs.writeFileSync(src, "x");
   return { root, src, notes, runs, read, call: (fn, ...a) => Array.from(sandbox[fn] ? [].concat(sandbox[fn](...a) ?? [null]) : []), end: () => fs.rmSync(root, { recursive: true, force: true }) };
@@ -51,6 +52,7 @@ test("histFileText: chữ của tệp .doc trong .rar vào kết quả; dòng l�
   const e = env({ spawn: fakeUnrar({ "Chương V.doc": "máy phát điện 500 kVA" }) });
   const f = path.join(e.root, "Chương V và Bản vẽ.rar"); fs.writeFileSync(f, "x");
   assert.match(e.call("histFileText", f, path.join(e.root, "_x"))[0], /500 kVA/);
+  assert.deepEqual(e.read, ["Chương V.doc"], "dòng lý do của tệp bên trong nêu tên thật, không phải f<N>.doc (N4)");
   e.end();
   const bad = env({ spawn: fakeUnrar({}, { status: 11 }) });
   const g = path.join(bad.root, "Chương V.rar"); fs.writeFileSync(g, "x");
@@ -110,4 +112,65 @@ test("RAR5 thật, tên tiếng Việt: UnRAR của máy ra đủ tệp; mục .
   assert.ok(got[0] === null || got.every((x) => x.includes(`${path.sep}x`)), JSON.stringify(got));
   assert.ok(!fs.existsSync(path.join(e.root, "thoat.txt")) && !fs.existsSync(path.join(path.dirname(e.root), "thoat.txt")));
   e.end();
+});
+
+// ---------- soát #1556: N1 (không liệt kê được thì không giải nén), N2 (tên dành riêng của Windows), N3 (thư mục tạm) ----------
+test("N1: lệnh liệt kê hết giờ / lỗi → từ chối, có lý do, không giải nén; lỗi nhẹ mà có danh sách thì vẫn đọc", () => {
+  const lt = (ls, ok = fakeUnrar({ "a.pdf": "a" })) => (x, a) => (a[0] === "lt" || a[0] === "-tvf" ? { stdout: "", stderr: "", ...ls } : ok(x, a));
+  const cases = [[{ status: null, error: { code: "ETIMEDOUT" } }, /quá thời gian/], [{ status: null, error: { code: "ENOBUFS" } }, /danh sách quá dài/],
+    [{ status: null, error: { code: "ENOENT" } }, /không chạy được lệnh \(ENOENT\)/], [{ status: 3 }, /hỏng/], [{ status: 11 }, /mật khẩu/], [{ status: 1 }, /hỏng hoặc thiếu/]];
+  for (const [ls, re] of cases) {
+    const e = env({ spawn: lt(ls) });
+    assert.deepEqual(e.call("histUnpack", e.src, e.root, "Chương V.rar"), [null]);
+    assert.equal(e.runs.length, 1, "chỉ chạy lệnh liệt kê");
+    assert.match(e.notes[0], /^Chương V\.rar: không liệt kê được tệp nén: .*không giải nén$/); assert.match(e.notes[0], re);
+    e.end();
+  }
+  const warn = env({ spawn: lt({ status: 1, stdout: "Name: a.pdf\nType: File\nSize: 1\n" }) });
+  assert.equal(warn.call("histUnpack", warn.src, warn.root).length, 1);
+  warn.end();
+  const z7 = env({ spawn: lt({ status: 1, stderr: "tar: Unrecognized archive format" }) });
+  const f = path.join(z7.root, "a.7z"); fs.writeFileSync(f, "x");
+  assert.deepEqual(z7.call("histUnpack", f, z7.root), [null]); assert.equal(z7.runs.length, 1);
+  z7.end();
+});
+
+test("N1: .zip liệt kê ra rỗng đi qua unzipPlain, quá giới hạn của unzipPlain thì ghi lý do", () => {
+  const run = (why) => { const e = env({ spawn: () => ({ status: 1, stdout: "", stderr: "tar: Archive entry has empty or unreadable filename ... skipping" }),
+    more: { unzipPlain: (_s, out) => { if (!why) fs.writeFileSync(path.join(out, "e0-Chng V.pdf"), "a"); return why; } } });
+    const f = path.join(e.root, "a.zip"); fs.writeFileSync(f, "x"); const got = e.call("histUnpack", f, e.root, "HSMT.zip"); e.end(); return { got, notes: e.notes }; };
+  assert.equal(run("").got.length, 1); assert.deepEqual(run("").notes, []);
+  assert.equal(run("quá giới hạn").got.length, 0); assert.deepEqual(run("quá giới hạn").notes, ["HSMT.zip: quá giới hạn"]);
+});
+
+test("N3: bcdgText xoá thư mục tạm genbid-bcdg-<pid> kể cả khi đọc lỗi", () => {
+  const dir = path.join(os.tmpdir(), "genbid-bcdg-" + process.pid);
+  for (const bad of [false, true]) {
+    const e = env({ spawn: fakeUnrar({ "a.txt": "chữ" }), more: bad ? { fileText: () => { throw new Error("hỏng"); } } : {} });
+    if (bad) assert.throws(() => e.call("bcdgText", e.src, 1000, "")); else assert.equal(e.call("bcdgText", e.src, 1000, "")[0].text, "chữ");
+    assert.ok(!fs.existsSync(dir));
+    e.end();
+  }
+});
+
+test("N2: tên dành riêng / dấu ':' / dấu chấm cuối trong RAR5 thật: không ra ngoài, không treo, thư mục tạm xoá được", { skip: !(PLAT.IS_WIN && PLAT.UNRAR) && "chỉ chạy trên Windows có UnRAR" }, () => {
+  const e = env({ UNRAR: PLAT.UNRAR, TAR: PLAT.TAR });
+  fs.writeFileSync(e.src, rar5({ "CON.pdf": "a", "NUL": "a", "aux/x.pdf": "a", "COM1.doc": "a", "b.pdf:x.exe": "a", "Gói 1: ABC.pdf": "a", "d.pdf.": "a", "ok.txt": "a" }));
+  const got = e.call("histUnpack", e.src, e.root);
+  assert.ok(got.some((x) => path.basename(x) === "Gói 1_ ABC.pdf") && got.some((x) => path.basename(x) === "ok.txt"));
+  for (const x of got) assert.equal(fs.readFileSync(x, "utf8"), "a");
+  assert.deepEqual(fs.readdirSync(e.root).sort(), ["f0.rar", "x0"]);
+  e.end(); assert.ok(!fs.existsSync(e.root));
+});
+
+test("unzipPlain thật: giải được tệp, quá số mục thì không giải và trả lý do", { skip: !PLAT.IS_WIN && "PowerShell của Windows" }, () => {
+  const run = (entries) => {
+    const e = env({ TAR: PLAT.TAR, more: { ARCHIVE_LIMITS: { ...P.ARCHIVE_LIMITS, entries } } });
+    for (const n of ["a.txt", "b.txt"]) fs.writeFileSync(path.join(e.root, n), n);
+    const z = path.join(e.root, "t.zip"), out = path.join(e.root, "o"); fs.mkdirSync(out);
+    assert.equal(cp.spawnSync(PLAT.TAR, ["-a", "-cf", z, "-C", e.root, "a.txt", "b.txt"]).status, 0);
+    const why = e.call("unzipPlain", z, out)[0], n = fs.readdirSync(out).length; e.end(); return { why, n };
+  };
+  assert.deepEqual(run(500), { why: "", n: 2 });
+  const over = run(1); assert.equal(over.n, 0); assert.match(over.why, /quá giới hạn 1 mục/);
 });
