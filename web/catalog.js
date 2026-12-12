@@ -6284,6 +6284,12 @@
   // every other dot is still dropped (WP4.1D100E200 = WP41D100E200). "\u0001" holds the dot through the strip.
   const CAT_DOT = /(?<![A-Z0-9])((?:CAT(?:ERPILLAR)?[\s\-_–—]*)?C[\s\-_–—]*)(1\.1|1\.5|4\.4|7\.1)(?![\d.])/g;
   const keyOf = (m) => String(m).normalize("NFKC").toUpperCase().replace(CAT_DOT, (x, c, d) => c + d.replace(".", "\u0001")).replace(/[\s\-_.·–—]/g, "").replace(/\u0001/g, ".").replace(/[*†‡×]+$/, "").replace(DOOSAN_II, "$1II");
+  // The key of a GENSET name (to-may-dau-cham, Khoa duyệt 12/12/2026): keyOf, but a dot between two digits stays. A genset
+  // name carries its power, so "GKW-1.5GF" (1,5 kW) and "GKW-15GF" (15 kW) of kangwo-guangdong, "EP-CU27.5" / "EP-CU275" of
+  // excel-power-ningde are two sets (60 keys of 15 suppliers were one, all checked against their source rows). Engine /
+  // alternator / controller codes keep keyOf: there the dot is often written or left out for ONE code (6KTAA25-G31.1 / G311,
+  // WP4.1). Used for build().gensets, the "Genset rows" of spec-standard.mjs and the Tổ máy tab (GenbidToMay.indexOf).
+  const gensetKeyOf = (m) => keyOf(String(m).normalize("NFKC").replace(/(?<=\d)\.(?=\d)/g, "\u0001"));
   const MARK_TAIL = /\s*[*＊†‡★☆×]+$/;
   // A mark a supplier's note gives a meaning that tells the model apart (catalog-b, not merged with the bare model): ettes-power
   // n146 "Models with mark of "★" means the engine made by Perkins China, other models are made in UK" (the place of
@@ -6665,7 +6671,7 @@
   function builder(suppliers) {
     useManufacturing(suppliers);
     // `genset`: the rows of gensetsOf (genset tables naming no engine model), one entry per supplier + model (a genset's
-    // name is its supplier's own: "200GF" is many suppliers' sets), keyed `supplierId|keyOf(model)`.
+    // name is its supplier's own: "200GF" is many suppliers' sets), keyed `supplierId|gensetKeyOf(model)`.
     const maps = { engine: new Map(), alternator: new Map(), controller: new Map(), genset: new Map() };
     // A controller: from the supplier's `controllers` (suppliers/controllers.mjs, each with its source line) and from
     // the genset rows of its tables that name one (then with that row's genset, power and engine).
@@ -6686,7 +6692,7 @@
       if (!s.specTables?.length) return;
       const { rows, ctrls, gensets } = rowsOf(s);
       for (const o of gensets) {
-        const k = `${s.id}|${keyOf(o.model)}`, m = maps.genset;
+        const k = `${s.id}|${gensetKeyOf(o.model)}`, m = maps.genset;
         let e = m.get(k);
         if (!e) { e = { key: k, kind: "genset", model: o.model, names: new Set(), makes: [], uses: [], suppliers: new Set(), freq: new Set() }; m.set(k, e); }
         e.names.add(o.model);
@@ -7188,7 +7194,7 @@
 
   // fuelOf(table, url, line?): { fuel, from, why } or null (the rule of the section "Fuel of a table and of its rows").
   const fuelOf = (t, url, line = null) => fuelFrom(fuelSigns(t, url), line);
-  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, adjustCell, lineKey, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, V_SECOND_ENGINE, sheetPick, SHEET_FORMATS, makerAcrossFacts, isPageNo, isSheetNo };
+  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, adjustCell, lineKey, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, gensetKeyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, V_SECOND_ENGINE, sheetPick, SHEET_FORMATS, makerAcrossFacts, isPageNo, isSheetNo };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.GenbidCatalog = api;
 })(typeof window !== "undefined" ? window : globalThis);
