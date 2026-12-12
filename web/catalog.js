@@ -4435,8 +4435,11 @@
     for (const o of list) {
       if (!o.line || o.fromLine) { out.push(o); continue; }
       // A row in both a 50 Hz and a 60 Hz table (wintpower WT-SC138) stays twice: one record per frequency.
-      const k = `${o.kind}\n${keyOf(o.model)}\n${String(o.line).trim()}`, f = first.get(k);
-      if (!f || (f.freq && o.freq && f.freq !== o.freq)) { if (!f) first.set(k, o); out.push(o); continue; }
+      // Every record kept stays in the list of its row: a third record of the 60 Hz table must merge into the
+      // 60 Hz record, not stay alone because the first record of the row is 50 Hz (R303: 33 repeats of nenjo-generator).
+      const k = `${o.kind}\n${keyOf(o.model)}\n${String(o.line).trim()}`, kept = first.get(k) || [];
+      const f = kept.find((x) => !(x.freq && o.freq && x.freq !== o.freq));
+      if (!f) { kept.push(o); first.set(k, kept); out.push(o); continue; }
       for (const m of o.makes || []) if (!f.makes.some((x) => x.name === m.name && x.via === m.via)) f.makes.push(m);
       // A new array: the engine and alternator records of one row share theirs.
       const add = (o.specs || []).filter((sp) => !f.specs.some((x) => x.key === sp.key && x.value === sp.value));
