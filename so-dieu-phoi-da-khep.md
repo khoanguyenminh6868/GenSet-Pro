@@ -482,3 +482,4 @@ Phiên đang chạy khác:
 - 12/12/2026: #1507 màn Chủ đầu tư quay về đúng vị trí, MERGED 94aef01b, kiểm trên kayenxps.
 - 12/12/2026: #1491 sửa nhãn gió / khí nạp, MERGED 38e9d171 (nghiem-thu/soat-1491.md).
 - 12/12/2026: #1493 dữ liệu Keypower 970 trang máy, MERGED 980c1e91 (nghiem-thu/soat-1493.md).
+- 12/12/2026: #1514 nút Thông số chỉ còn icon cạnh nút Sync, tab Tổ máy đứng đầu, MERGED.
