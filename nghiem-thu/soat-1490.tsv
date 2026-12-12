@@ -1,0 +1,31 @@
+phần	kiểm	phần tử	lệch thật	ghi chú
+A	danh sách ↔ bản chuẩn (tên, NCC, công suất, tần số, động cơ, đầu phát, số dòng)	32937 model	0	tập model thiếu 0 thừa 0
+A	chi tiết vẽ ↔ mục bản chuẩn (số mục, chữ giá trị, nguồn, dòng trường trống)	281857 mục	0	16 cảnh báo của bộ so đã xác minh tay là không lỗi (phần B)
+A	Nguồn [n] có địa chỉ trong hồ sơ NCC	215983 mục	0	
+A	khoá model hợp lệ với gensetQueryOf	32937 khoá	0	1942 khoá có ký tự ( ) / , * # ^ ★ ※ ☆
+B	lọc (tâm, biên ±1e-9, ô tìm ký tự đặc biệt, ô số lạ, NCC, tần số)	3043 phép	0	cùng công thức v*1,35 như Danh mục
+B	sắp xếp công suất / model / NCC (đảo thứ tự, ổn định)	3 kiểu	0	2619 model chỉ kW và 2058 không công suất xếp cuối
+C	mục Tổ máy hồ sơ NCC cũ → mới	845 (NCC×model)	0 mất	157 chênh = tập cha (gộp dòng cùng model ở bảng có mã); 73 model nay hiện động cơ
+D	bản chuẩn main ↔ nhánh	9870 doc	0	chỉ thêm genset.voltage_adjust_range: biao-xiamen|AI1500 5 % ≥; sunkings|SHX500 5 % ≥
+E	dung lượng Vercel→trình duyệt mỗi model	32937	-	trung vị 829 B, p95 1547, p99 2293, max 6276 (kaihua-genset|KH400GF)
+E	doc NCC (đường dự phòng)	229	-	trung vị 58036 B, max 1182611 B (mecca-power), tổng 37562914 B
+F	Playwright toàn bộ trên nhánh	287	0 do PR	282 xanh; 5 đỏ cũng đỏ trên main 264f8307 (file-transfer x3, lam-ro x1, web3 R324)
+G	đếm trần/vỏ thiếu một bản: tác giả vs riêng	1011 vs 1455 model	-	tác giả là cận dưới (weiman-fujian GF-240 thiếu); xem soat-1490-tran-vo.tsv
+
+phần	loại cảnh báo	id	trên màn	bản chuẩn (đã xác minh: KHÔNG phải lỗi)
+H	số-lạ	cgm-italia|12,5DZA#model	"12,5"	"|12,5DZa| |Nguồn [1001]|"
+H	số-lạ	cgm-italia|12,5DZO#model	"12,5"	"|12,5DZo| |Nguồn [1001]|"
+H	số-lạ	cgm-italia|V10,5LW#model	"10,5"	"|v10,5LW| |Nguồn [101]|"
+H	số-lạ	cgm-italia|V7,5LW#model	"7,5"	"|v7,5LW| |Nguồn [101]|"
+H	số-lạ	cgm-italia|V8,5Y#model	"8,5"	"|v8,5Y| |Nguồn [101]|"
+H	số-lạ	endress-stromerzeuger|4B39G11#runtime	"12,5"	"|12,5| |(nguồn không ghi mức tải; chữ nguồn, chưa đọc ra số)| |Nguồn [1014]|"
+H	số-lạ	endress-stromerzeuger|4B39G12#runtime	"9,3"	"|9,3| |(nguồn không ghi mức tải; chữ nguồn, chưa đọc ra số)| |Nguồn [1016]|"
+H	số-lạ	endress-stromerzeuger|4B39G2#runtime	"10,3"	"|10,3| |(nguồn không ghi mức tải; chữ nguồn, chưa đọc ra số)| |Nguồn [1015]|"
+H	số-lạ	endress-stromerzeuger|4BT39G2#runtime	"8,3"	"|8,3| |(nguồn không ghi mức tải; chữ nguồn, chưa đọc ra số)| |Nguồn [1017]|"
+H	số-lạ	endress-stromerzeuger|4TNV88BIGE#runtime	"21,2"	"|21,2| |(nguồn không ghi mức tải; chữ nguồn, chưa đọc ra số)| |Nguồn [1024]|"
+H	số-lạ	endress-stromerzeuger|4TNV88GGE#runtime	"24,8"	"|24,8| |(nguồn không ghi mức tải; chữ nguồn, chưa đọc ra số)| |Nguồn [1013]|"
+H	số-lạ	endress-stromerzeuger|4TNV98CIYE#runtime	"15,3"	"|15,3| |(nguồn không ghi mức tải; chữ nguồn, chưa đọc ra số)| |Nguồn [1019]|"
+H	số-lạ	endress-stromerzeuger|4TNV98CTIYE#runtime	"12,1"	"|12,1| |(nguồn không ghi mức tải; chữ nguồn, chưa đọc ra số)| |Nguồn [1020]|"
+H	số-lạ	endress-stromerzeuger|F34TEVP01#runtime	"24,6"	"|24,6| |(nguồn không ghi mức tải; chữ nguồn, chưa đọc ra số)| |Nguồn [1021]|"
+H	số-lạ	jiangchai-xuzhou|J20S13M#engine_model	"2.3.3"	"|4Z2.3.3-G21| |Nguồn [108]|"
+H	đơn-vị-tự-thêm	koten-power|KB450D6#fuel_50	"|50| |(Liên tục (prime); 50% tải; nguồn không ghi đơn vị)| |Nguồn [125]|"	"50"
