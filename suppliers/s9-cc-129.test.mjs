@@ -46,8 +46,10 @@ test("gillette n101–n105: bản ghi động cơ GX390 / GX630 / KD440 có hãn
     [103, "GX630", "Honda", null, [["ENGINE DISPLACEMENT", "41.97 CU. IN. (688 CC)"]], [104]],
     [105, "KD440", "Kohler", null, [["ENGINE DISPLACEMENT", "26.9 CU. IN. (440 CC)"]], []],
   ]);
-  // Bản ghi cũ (vai đầu phát của dòng "GENERATOR MODEL") giữ nguyên: danh sách không đụng.
-  assert.deepEqual(all.filter((r) => r.kind === "alternator").map((r) => [r.n, r.model]), [[101, "GPE-75EH"], [102, "GPE-75EH"], [103, "GPE-125EH"], [104, "GPE-125EH"], [105, "GPED-65EK-3"]]);
+  // Dòng "GENERATOR MODEL" (nghĩa Mỹ: cả tổ máy) từng ra bản ghi ĐẦU PHÁT GPE-75EH…: 45-ncc-0-model (13/12/2026, TITLE_GENSET
+  // `dropAlt`) bỏ chúng, tên đó là tổ máy của bản ghi động cơ (test 45-ncc-0-model.test.mjs).
+  assert.deepEqual(all.filter((r) => r.kind === "alternator").map((r) => [r.n, r.model]), []);
+  assert.deepEqual(all.filter((r) => r.kind === "engine").map((r) => [r.n, r.genset]), [[101, "GPE-75EH"], [103, "GPE-125EH"], [105, "GPED-65EK-3"]]);
   const n = (v) => SN.normalize({ key: "disp", label: "ENGINE DISPLACEMENT", value: v });
   assert.equal(n("23.7 CU. IN. (390 CC)").num, 0.39); assert.equal(n("41.97 CU. IN. (688 CC)").num, 0.688); assert.equal(n("26.9 CU. IN. (440 CC)").num, 0.44);
 });
