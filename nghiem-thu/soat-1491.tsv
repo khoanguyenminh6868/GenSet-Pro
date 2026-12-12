@@ -1,0 +1,481 @@
+NCC	n	bảng	loại	model	khoá main	khoá nhánh	nhãn nguồn	ô nguồn	dòng trong tệp nguồn	số chuẩn hoá	đơn vị chuẩn hoá	thiếu	điều kiện
+himoinsa-china	101	0	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa-china	101	0	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,105 m3/s	Alternator fan air flow: 0,105 m3/s	0.105	m3/s		
+himoinsa-china	101	0	alternator	S0L2.F1	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa-china	101	0	alternator	S0L2.F1	∅	airflow	Alternator fan air flow	0,105 m3/s	Alternator fan air flow: 0,105 m3/s	0.105	m3/s		
+himoinsa-china	102	1	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa-china	102	1	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,105 m3/s	Alternator fan air flow: 0,105 m3/s	0.105	m3/s		
+himoinsa-china	102	1	alternator	S0L2.F1	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa-china	102	1	alternator	S0L2.F1	∅	airflow	Alternator fan air flow	0,105 m3/s	Alternator fan air flow: 0,105 m3/s	0.105	m3/s		
+himoinsa-china	103	2	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa-china	103	2	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,105 m3/s	Alternator fan air flow: 0,105 m3/s	0.105	m3/s		
+himoinsa-china	103	2	alternator	S0L2.F1	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa-china	103	2	alternator	S0L2.F1	∅	airflow	Alternator fan air flow	0,105 m3/s	Alternator fan air flow: 0,105 m3/s	0.105	m3/s		
+himoinsa-china	105	3	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa-china	105	3	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	105	3	alternator	ECP28.VL4C	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa-china	105	3	alternator	ECP28.VL4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	106	4	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa-china	106	4	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	106	4	alternator	ECP28.VL4C	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa-china	106	4	alternator	ECP28.VL4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	107	5	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa-china	107	5	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	107	5	alternator	ECP28.VL4C	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa-china	107	5	alternator	ECP28.VL4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	109	6	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa-china	109	6	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,177 m3/s	Alternator fan air flow: 0,177 m3/s	0.177	m3/s		
+himoinsa-china	109	6	alternator	S1L2.J1	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa-china	109	6	alternator	S1L2.J1	∅	airflow	Alternator fan air flow	0,177 m3/s	Alternator fan air flow: 0,177 m3/s	0.177	m3/s		
+himoinsa-china	110	7	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa-china	110	7	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,177 m3/s	Alternator fan air flow: 0,177 m3/s	0.177	m3/s		
+himoinsa-china	110	7	alternator	S1L2.J1	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa-china	110	7	alternator	S1L2.J1	∅	airflow	Alternator fan air flow	0,177 m3/s	Alternator fan air flow: 0,177 m3/s	0.177	m3/s		
+himoinsa-china	111	8	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa-china	111	8	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,177 m3/s	Alternator fan air flow: 0,177 m3/s	0.177	m3/s		
+himoinsa-china	111	8	alternator	S1L2.J1	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa-china	111	8	alternator	S1L2.J1	∅	airflow	Alternator fan air flow	0,177 m3/s	Alternator fan air flow: 0,177 m3/s	0.177	m3/s		
+himoinsa-china	112	9	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa-china	112	9	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,177 m3/s	Alternator fan air flow: 0,177 m3/s	0.177	m3/s		
+himoinsa-china	112	9	alternator	S1L2.J1	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa-china	112	9	alternator	S1L2.J1	∅	airflow	Alternator fan air flow	0,177 m3/s	Alternator fan air flow: 0,177 m3/s	0.177	m3/s		
+himoinsa-china	114	10	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa-china	114	10	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	114	10	alternator	ECP28.1S4C	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa-china	114	10	alternator	ECP28.1S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	115	11	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa-china	115	11	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	115	11	alternator	ECP28.1S4C	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa-china	115	11	alternator	ECP28.1S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	117	12	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa-china	117	12	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,09 m3/s	Alternator fan air flow: 0,09 m3/s	0.09	m3/s		
+himoinsa-china	117	12	alternator	PI044H	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa-china	117	12	alternator	PI044H	∅	airflow	Alternator fan air flow	0,09 m3/s	Alternator fan air flow: 0,09 m3/s	0.09	m3/s		
+himoinsa-china	118	13	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa-china	118	13	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,09 m3/s	Alternator fan air flow: 0,09 m3/s	0.09	m3/s		
+himoinsa-china	118	13	alternator	PI044H	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa-china	118	13	alternator	PI044H	∅	airflow	Alternator fan air flow	0,09 m3/s	Alternator fan air flow: 0,09 m3/s	0.09	m3/s		
+himoinsa-china	120	14	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa-china	120	14	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	120	14	alternator	ECP28.3S4C	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa-china	120	14	alternator	ECP28.3S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	121	15	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa-china	121	15	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	121	15	alternator	ECP28.3S4C	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa-china	121	15	alternator	ECP28.3S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	122	16	engine	1D81C	airflow	coolAir	Cooling Air Flow	0,175 m3/s	Cooling Air Flow: 0,175 m3/s	0.175	m³/s		
+himoinsa-china	122	16	engine	1D81C	∅	airflow	Alternator fan air flow	0,078 m3/s	Alternator fan air flow: 0,078 m3/s	0.078	m3/s		
+himoinsa-china	124	17	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa-china	124	17	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	124	17	alternator	ECP28.2VS4C	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa-china	124	17	alternator	ECP28.2VS4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	125	18	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa-china	125	18	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	125	18	alternator	ECP28.2VS4C	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa-china	125	18	alternator	ECP28.2VS4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	127	19	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa-china	127	19	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa-china	127	19	alternator	S0L1.H1	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa-china	127	19	alternator	S0L1.H1	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa-china	128	20	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa-china	128	20	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa-china	128	20	alternator	S0L1.H1	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa-china	128	20	alternator	S0L1.H1	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa-china	130	21	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa-china	130	21	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa-china	130	21	alternator	S0L1.P1	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa-china	130	21	alternator	S0L1.P1	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa-china	134	23	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa-china	134	23	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	134	23	alternator	ECP28.1S4C	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa-china	134	23	alternator	ECP28.1S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	135	24	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa-china	135	24	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	135	24	alternator	ECP28.1S4C	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa-china	135	24	alternator	ECP28.1S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	137	25	engine	1D81C	airflow	coolAir	Cooling Air Flow	0,0875 m3/s	Cooling Air Flow: 0,0875 m3/s	0.0875	m³/s		
+himoinsa-china	137	25	engine	1D81C	∅	airflow	Alternator fan air flow	0,07 m3/s	Alternator fan air flow: 0,07 m3/s	0.07	m3/s		
+himoinsa-china	139	26	engine	3TNV76HSPU	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa-china	139	26	engine	3TNV76HSPU	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	139	26	alternator	ECP28.2S4C	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa-china	139	26	alternator	ECP28.2S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	140	27	engine	3TNV76HSPU	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa-china	140	27	engine	3TNV76HSPU	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	140	27	alternator	ECP28.2S4C	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa-china	140	27	alternator	ECP28.2S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	144	30	engine	3TNV80FNGGEH	airflow	coolAir	Cooling Air Flow	0,693 m3/s	Cooling Air Flow: 0,693 m3/s	0.693	m³/s		
+himoinsa-china	144	30	engine	3TNV80FNGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa-china	146	31	engine	3TNV76GGEH6R	airflow	coolAir	Cooling Air Flow	0,693 m3/s	Cooling Air Flow: 0,693 m3/s	0.693	m³/s		
+himoinsa-china	146	31	engine	3TNV76GGEH6R	∅	airflow	Alternator fan air flow	0,07 m3/s	Alternator fan air flow: 0,07 m3/s	0.07	m3/s		
+himoinsa-china	146	31	alternator	S0L1.L1	airflow	coolAir	Cooling Air Flow	0,693 m3/s	Cooling Air Flow: 0,693 m3/s	0.693	m³/s		
+himoinsa-china	146	31	alternator	S0L1.L1	∅	airflow	Alternator fan air flow	0,07 m3/s	Alternator fan air flow: 0,07 m3/s	0.07	m3/s		
+himoinsa-china	148	32	engine	3TNV76HSPU	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa-china	148	32	engine	3TNV76HSPU	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	101	0	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa	101	0	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,177 m3/s	Alternator fan air flow: 0,177 m3/s	0.177	m3/s		
+himoinsa	101	0	alternator	S1L2.J1	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa	101	0	alternator	S1L2.J1	∅	airflow	Alternator fan air flow	0,177 m3/s	Alternator fan air flow: 0,177 m3/s	0.177	m3/s		
+himoinsa	102	1	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa	102	1	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,177 m3/s	Alternator fan air flow: 0,177 m3/s	0.177	m3/s		
+himoinsa	102	1	alternator	S1L2.J1	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa	102	1	alternator	S1L2.J1	∅	airflow	Alternator fan air flow	0,177 m3/s	Alternator fan air flow: 0,177 m3/s	0.177	m3/s		
+himoinsa	103	2	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa	103	2	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,177 m3/s	Alternator fan air flow: 0,177 m3/s	0.177	m3/s		
+himoinsa	103	2	alternator	S1L2.J1	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa	103	2	alternator	S1L2.J1	∅	airflow	Alternator fan air flow	0,177 m3/s	Alternator fan air flow: 0,177 m3/s	0.177	m3/s		
+himoinsa	104	3	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa	104	3	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,177 m3/s	Alternator fan air flow: 0,177 m3/s	0.177	m3/s		
+himoinsa	104	3	alternator	S1L2.J1	airflow	coolAir	Cooling Air Flow	0,8 m3/s	Cooling Air Flow: 0,8 m3/s	0.8	m³/s		
+himoinsa	104	3	alternator	S1L2.J1	∅	airflow	Alternator fan air flow	0,177 m3/s	Alternator fan air flow: 0,177 m3/s	0.177	m3/s		
+himoinsa	106	4	engine	3TNV88FUGGEHR	airflow	coolAir	Cooling Air Flow	0,753 m3/s	Cooling Air Flow: 0,753 m3/s	0.753	m³/s		
+himoinsa	106	4	engine	3TNV88FUGGEHR	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	106	4	alternator	ECP28.1S4C	airflow	coolAir	Cooling Air Flow	0,753 m3/s	Cooling Air Flow: 0,753 m3/s	0.753	m³/s		
+himoinsa	106	4	alternator	ECP28.1S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	107	5	engine	3TNV88FUGGEHR	airflow	coolAir	Cooling Air Flow	0,753 m3/s	Cooling Air Flow: 0,753 m3/s	0.753	m³/s		
+himoinsa	107	5	engine	3TNV88FUGGEHR	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	107	5	alternator	ECP28.1S4C	airflow	coolAir	Cooling Air Flow	0,753 m3/s	Cooling Air Flow: 0,753 m3/s	0.753	m³/s		
+himoinsa	107	5	alternator	ECP28.1S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	109	6	engine	3TNV88FUGGEHR	airflow	coolAir	Cooling Air Flow	0,753 m3/s	Cooling Air Flow: 0,753 m3/s	0.753	m³/s		
+himoinsa	109	6	engine	3TNV88FUGGEHR	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	109	6	alternator	S0L1.L1	airflow	coolAir	Cooling Air Flow	0,753 m3/s	Cooling Air Flow: 0,753 m3/s	0.753	m³/s		
+himoinsa	109	6	alternator	S0L1.L1	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	110	7	engine	3TNV88FUGGEHR	airflow	coolAir	Cooling Air Flow	0,753 m3/s	Cooling Air Flow: 0,753 m3/s	0.753	m³/s		
+himoinsa	110	7	engine	3TNV88FUGGEHR	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	110	7	alternator	S0L1.L1	airflow	coolAir	Cooling Air Flow	0,753 m3/s	Cooling Air Flow: 0,753 m3/s	0.753	m³/s		
+himoinsa	110	7	alternator	S0L1.L1	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	112	8	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	112	8	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	112	8	alternator	ECP28.1S4C	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	112	8	alternator	ECP28.1S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	113	9	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	113	9	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	113	9	alternator	ECP28.1S4C	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	113	9	alternator	ECP28.1S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	114	10	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	114	10	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	114	10	alternator	ECP28.1S4C	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	114	10	alternator	ECP28.1S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	116	11	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	116	11	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	116	11	alternator	ECP28.1S4C	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	116	11	alternator	ECP28.1S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	117	12	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	117	12	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	117	12	alternator	ECP28.1S4C	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	117	12	alternator	ECP28.1S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	118	13	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	118	13	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	118	13	alternator	S0L1.L1	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	118	13	alternator	S0L1.L1	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	119	14	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	119	14	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	119	14	alternator	S0L1.L1	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	119	14	alternator	S0L1.L1	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	120	15	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	120	15	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	120	15	alternator	S0L1.L1	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	120	15	alternator	S0L1.L1	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	122	16	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	122	16	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	122	16	alternator	S0L1.L1	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	122	16	alternator	S0L1.L1	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	123	17	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	123	17	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	123	17	alternator	S0L1.L1	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	123	17	alternator	S0L1.L1	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	124	18	engine	3TNV88FUGGEHR	airflow	coolAir	Cooling Air Flow	0,753 m3/s	Cooling Air Flow: 0,753 m3/s	0.753	m³/s		
+himoinsa	124	18	engine	3TNV88FUGGEHR	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	124	18	alternator	ECP28.3S4C	airflow	coolAir	Cooling Air Flow	0,753 m3/s	Cooling Air Flow: 0,753 m3/s	0.753	m³/s		
+himoinsa	124	18	alternator	ECP28.3S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	125	19	engine	3TNV88FUGGEHR	airflow	coolAir	Cooling Air Flow	0,753 m3/s	Cooling Air Flow: 0,753 m3/s	0.753	m³/s		
+himoinsa	125	19	engine	3TNV88FUGGEHR	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	125	19	alternator	ECP28.3S4C	airflow	coolAir	Cooling Air Flow	0,753 m3/s	Cooling Air Flow: 0,753 m3/s	0.753	m³/s		
+himoinsa	125	19	alternator	ECP28.3S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	127	20	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	127	20	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	127	20	alternator	ECP28.3S4C	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	127	20	alternator	ECP28.3S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	128	21	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	128	21	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	128	21	alternator	ECP28.3S4C	airflow	coolAir	Cooling Air Flow	0,7 m3/s	Cooling Air Flow: 0,7 m3/s	0.7	m³/s		
+himoinsa	128	21	alternator	ECP28.3S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	130	22	engine	3TNV80FNGGEH	airflow	coolAir	Cooling Air Flow	0,693 m3/s	Cooling Air Flow: 0,693 m3/s	0.693	m³/s		
+himoinsa	130	22	engine	3TNV80FNGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	130	22	alternator	ECP28.2VS4C	airflow	coolAir	Cooling Air Flow	0,693 m3/s	Cooling Air Flow: 0,693 m3/s	0.693	m³/s		
+himoinsa	130	22	alternator	ECP28.2VS4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	131	23	engine	3TNV80FNGGEH	airflow	coolAir	Cooling Air Flow	0,693 m3/s	Cooling Air Flow: 0,693 m3/s	0.693	m³/s		
+himoinsa	131	23	engine	3TNV80FNGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	131	23	alternator	ECP28.2VS4C	airflow	coolAir	Cooling Air Flow	0,693 m3/s	Cooling Air Flow: 0,693 m3/s	0.693	m³/s		
+himoinsa	131	23	alternator	ECP28.2VS4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	133	24	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa	133	24	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	133	24	alternator	ECP28.2VS4C	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa	133	24	alternator	ECP28.2VS4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	134	25	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa	134	25	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	134	25	alternator	ECP28.2VS4C	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa	134	25	alternator	ECP28.2VS4C	∅	airflow	Alternator fan air flow	0,11 m3/s	Alternator fan air flow: 0,11 m3/s	0.11	m3/s		
+himoinsa	136	26	engine	3TNV80FNGGEH	airflow	coolAir	Cooling Air Flow	0,693 m3/s	Cooling Air Flow: 0,693 m3/s	0.693	m³/s		
+himoinsa	136	26	engine	3TNV80FNGGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	136	26	alternator	S0L1.H1	airflow	coolAir	Cooling Air Flow	0,693 m3/s	Cooling Air Flow: 0,693 m3/s	0.693	m³/s		
+himoinsa	136	26	alternator	S0L1.H1	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	137	27	engine	3TNV80FNGGEH	airflow	coolAir	Cooling Air Flow	0,693 m3/s	Cooling Air Flow: 0,693 m3/s	0.693	m³/s		
+himoinsa	137	27	engine	3TNV80FNGGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	137	27	alternator	S0L1.H1	airflow	coolAir	Cooling Air Flow	0,693 m3/s	Cooling Air Flow: 0,693 m3/s	0.693	m³/s		
+himoinsa	137	27	alternator	S0L1.H1	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	139	28	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa	139	28	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	139	28	alternator	S0L1.H1	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa	139	28	alternator	S0L1.H1	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	140	29	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa	140	29	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	140	29	alternator	S0L1.H1	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa	140	29	alternator	S0L1.H1	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	142	30	engine	3TNV80FNGGEH	airflow	coolAir	Cooling Air Flow	0,693 m3/s	Cooling Air Flow: 0,693 m3/s	0.693	m³/s		
+himoinsa	142	30	engine	3TNV80FNGGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	142	30	alternator	S0L1.P1	airflow	coolAir	Cooling Air Flow	0,693 m3/s	Cooling Air Flow: 0,693 m3/s	0.693	m³/s		
+himoinsa	142	30	alternator	S0L1.P1	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	143	31	engine	3TNV80FNGGEH	airflow	coolAir	Cooling Air Flow	0,693 m3/s	Cooling Air Flow: 0,693 m3/s	0.693	m³/s		
+himoinsa	143	31	engine	3TNV80FNGGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	143	31	alternator	S0L1.P1	airflow	coolAir	Cooling Air Flow	0,693 m3/s	Cooling Air Flow: 0,693 m3/s	0.693	m³/s		
+himoinsa	143	31	alternator	S0L1.P1	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	145	32	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa	145	32	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	145	32	alternator	S0L1.P1	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa	145	32	alternator	S0L1.P1	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	146	33	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa	146	33	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+himoinsa	146	33	alternator	S0L1.P1	airflow	coolAir	Cooling Air Flow	0,583 m3/s	Cooling Air Flow: 0,583 m3/s	0.583	m³/s		
+himoinsa	146	33	alternator	S0L1.P1	∅	airflow	Alternator fan air flow	0,058 m3/s	Alternator fan air flow: 0,058 m3/s	0.058	m3/s		
+shanhua	1001	16	engine	KTA50-GS8	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1001	16	alternator	S6L1D-C41	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1002	18	engine	12M33D1450E310	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1002	18	alternator	HLG-1200	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1003	20	engine	16M33D1800E310	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1003	20	alternator	S7L1D-F41	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1004	22	engine	16V4000G23F	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1004	22	alternator	862FDMC434	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1005	24	engine	WP2.3D33E200	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1005	24	alternator	HLF-24	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1006	25	engine	YC4D60-D25	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1006	25	alternator	HLF-30	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1007	28	engine	1103A-33TG1	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1007	28	alternator	S1L2-K1	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1008	30	engine	WP2.3D40E200	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1008	30	alternator	HLF-30	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1009	32	engine	YC4D60-D25	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1009	32	alternator	HLF-30	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1010	35	engine	4BTA3.9-G2	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1010	35	alternator	S1L2-Y1	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1011	39	engine	1103A-33TG2	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1011	39	alternator	UCI224D14	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1012	42	engine	4BTA3.9-G2	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1012	42	alternator	UCI224D	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1013	44	engine	4BTA3.9-G2	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1013	44	alternator	S1L2-Y1	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1014	46	engine	WP4.1D66E200	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1014	46	alternator	S1L2-Y1	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1015	48	engine	YC4D90Z-D25	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1015	48	alternator	HLF-50	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1016	52	engine	1104A-44TG2	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1016	52	alternator	UCI224G	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1017	55	engine	6BT5.9-G2	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1017	55	alternator	HLF-80	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1018	58	engine	1104C-44TAG2	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1018	58	alternator	UCI274C14	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1019	61	engine	6BTAA5.9-G2	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1019	61	alternator	UCI274E14	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1020	63	engine	WP6D132E200	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1020	63	alternator	HLF-100	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1021	65	engine	YC6B180L-D20	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1021	65	alternator	HLF-100	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1022	67	alternator	HLF-120	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1023	69	engine	1106A-70TAG2	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1023	69	alternator	UCI274F14	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1024	72	engine	6LTAA8.9-G2	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1024	72	alternator	UCDI274K14	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1025	74	engine	WP10D264E200	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1025	74	alternator	HLF-200	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1026	76	engine	YC6MK350L-D20	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1026	76	alternator	HLF-200	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1027	79	engine	NTA855-G1	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1027	79	alternator	HLF-240	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1028	81	engine	WP12D317E201	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1028	81	alternator	HLF-240	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1029	83	engine	YC6MK420L-D21	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1029	83	alternator	HLF-300	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1030	86	engine	NTA855-G1B	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1030	86	alternator	HCI444ES1	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1031	89	engine	NTA855-G3	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1031	89	alternator	HCI444D	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1032	91	engine	WP13D385E200	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1032	91	alternator	HCI444FS1	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1033	93	engine	YC6T660L-D21	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1033	93	alternator	HLF-400	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1034	96	alternator	HCI544FS	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1035	98	engine	WP13D490E310	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1035	98	alternator	HLF-400	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1036	100	engine	6M33D633E200	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1036	100	alternator	HLF-500	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1037	102	engine	YC6TD840L-D31	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1037	102	alternator	HCI544FS	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1038	105	engine	QSZ13-G10	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1038	105	alternator	UCDI274K	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1039	108	engine	KTA19-G3	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1039	108	alternator	HCI544C	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1040	111	engine	QSNT-G3	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1040	111	alternator	HCI444E	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1041	114	engine	QSNT-G3	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1041	114	alternator	S4L1D-F41	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1042	117	engine	QSK19-G3	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1042	117	alternator	HCI544D	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1046	120	alternator	S5L1D-H41	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1047	122	engine	12M26D902E200	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1047	122	alternator	HLF-630	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1048	125	engine	4008TAG2	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1048	125	alternator	S6L1D-E41	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1049	128	engine	KTA50-G3	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1049	128	alternator	S6L1D-F41	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1050	130	engine	12M33D1210E200	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+shanhua	1050	130	alternator	HLF-1000	∅	vAdjust	Voltage regulation	≥±5%	| Voltage regulation | (电压整定范围)： | ≥±5%	5	%		{"op":"≥","pm":true}
+westinpower	1001	30	engine	4016-61TRG3	∅	intakeAir	Engine air flow	175L/min	| Engine air flow | 175L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1002	31	engine	4016-61TRG3	∅	intakeAir	Engine air flow	175L/min	| Engine air flow | 175L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1003	32	engine	20V4000G14F	∅	intakeAir	Engine air flow	2.6 m3/s	| Engine air flow | 2.6 m3/s	2.6	m³/s		
+westinpower	1004	33	engine	20V4000G14F	∅	intakeAir	Engine air flow	2.6 m3/s	| Engine air flow | 2.6 m3/s	2.6	m³/s		
+westinpower	1005	34	engine	20V4000G24F	∅	intakeAir	Engine air flow	3.0 m3/s	| Engine air flow | 3.0 m3/s	3	m³/s		
+westinpower	1006	35	engine	20V4000G24F	∅	intakeAir	Engine air flow	3.0 m3/s	| Engine air flow | 3.0 m3/s	3	m³/s		
+westinpower	1007	36	engine	20V4000G34F	∅	intakeAir	Engine air flow	3.2m3/s	| Engine air flow | 3.2m3/s	3.2	m³/s		
+westinpower	1008	37	engine	20V4000G34F	∅	intakeAir	Engine air flow	3.2m3/s	| Engine air flow | 3.2m3/s	3.2	m³/s		
+westinpower	1009	38	engine	20M33G2500/5	∅	intakeAir	Engine air flow	157m³/min	| Engine air flow | 157m³/min	157	m³/min		
+westinpower	1010	39	engine	20M33G2500/5	∅	intakeAir	Engine air flow	157m³/min	| Engine air flow | 157m³/min	157	m³/min		
+westinpower	1011	40	engine	16V4000G14S	∅	intakeAir	Engine air flow	3.1m³/s	| Engine air flow | 3.1m³/s	3.1	m³/s		
+westinpower	1012	41	engine	16V4000G14S	∅	intakeAir	Engine air flow	3.1m³/s	| Engine air flow | 3.1m³/s	3.1	m³/s		
+westinpower	1013	42	engine	4012-46TWG2A	∅	intakeAir	Engine air flow	109L/min	| Engine air flow | 109L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1014	43	engine	4012-46TWG2A	∅	intakeAir	Engine air flow	109L/min	| Engine air flow | 109L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1015	44	engine	4012-46TWG2A	∅	intakeAir	Engine air flow	109L/min	| Engine air flow | 109L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1016	45	engine	4012-46TAG2A	∅	intakeAir	Engine air flow	120L/min	| Engine air flow | 120L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1017	46	engine	4012-46TAG2A	∅	intakeAir	Engine air flow	120L/min	| Engine air flow | 120L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1018	47	engine	4012-46TAG2A	∅	intakeAir	Engine air flow	120L/min	| Engine air flow | 120L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1019	48	engine	4016TAG2A	∅	intakeAir	Engine air flow	145L/min	| Engine air flow | 145L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1020	49	engine	4016TAG2A	∅	intakeAir	Engine air flow	145L/min	| Engine air flow | 145L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1021	50	engine	4016TAG2A	∅	intakeAir	Engine air flow	145L/min	| Engine air flow | 145L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1022	51	engine	YC6C1660-D30	∅	intakeAir	Engine air flow	97.2m³/min	| Engine air flow | 97.2m³/min	97.2	m³/min		
+westinpower	1023	52	engine	YC12VC2070-D31	∅	intakeAir	Engine air flow	138m³/min	| Engine air flow | 138m³/min	138	m³/min		
+westinpower	1024	53	engine	S12R-PTAA2-C	∅	intakeAir	Engine air flow	126 m³/min	| Engine air flow | 126 m³/min	126	m³/min		
+westinpower	1025	54	engine	S12R-PTAA2-C	∅	intakeAir	Engine air flow	126 m³/min	| Engine air flow | 126 m³/min	126	m³/min		
+westinpower	1026	55	engine	S12R-PTAA2-C	∅	intakeAir	Engine air flow	126 m³/min	| Engine air flow | 126 m³/min	126	m³/min		
+westinpower	1027	56	engine	S16R-PTA-C	∅	intakeAir	Engine air flow	142 m³/min	| Engine air flow | 142 m³/min	142	m³/min		
+westinpower	1028	57	engine	S16R-PTA-C	∅	intakeAir	Engine air flow	142 m³/min	| Engine air flow | 142 m³/min	142	m³/min		
+westinpower	1029	58	engine	S16R-PTA-C	∅	intakeAir	Engine air flow	142 m³/min	| Engine air flow | 142 m³/min	142	m³/min		
+westinpower	1030	59	engine	S16R-PTA2-C	∅	intakeAir	Engine air flow	157 m³/min	| Engine air flow | 157 m³/min	157	m³/min		
+westinpower	1031	60	engine	S16R-PTA2-C	∅	intakeAir	Engine air flow	157 m³/min	| Engine air flow | 157 m³/min	157	m³/min		
+westinpower	1032	61	engine	S16R-PTA2-C	∅	intakeAir	Engine air flow	157 m³/min	| Engine air flow | 157 m³/min	157	m³/min		
+westinpower	1033	62	engine	S16R-PTAA2-C	∅	intakeAir	Engine air flow	171 m³/min	| Engine air flow | 171 m³/min	171	m³/min		
+westinpower	1034	63	engine	S16R-PTAA2-C	∅	intakeAir	Engine air flow	171 m³/min	| Engine air flow | 171 m³/min	171	m³/min		
+westinpower	1035	64	engine	S16R-PTAA2-C	∅	intakeAir	Engine air flow	171 m³/min	| Engine air flow | 171 m³/min	171	m³/min		
+westinpower	1036	65	engine	S16R2-PTAW-C	∅	intakeAir	Engine air flow	191 m³/min	| Engine air flow | 191 m³/min	191	m³/min		
+westinpower	1037	66	engine	S16R2-PTAW-C	∅	intakeAir	Engine air flow	191 m³/min	| Engine air flow | 191 m³/min	191	m³/min		
+westinpower	1038	67	engine	18V2000G26F	∅	intakeAir	Engine air flow	1.47 m³/s	| Engine air flow | 1.47 m³/s	1.47	m³/s		
+westinpower	1039	68	engine	18V2000G26F	∅	intakeAir	Engine air flow	1.47 m³/s	| Engine air flow | 1.47 m³/s	1.47	m³/s		
+westinpower	1040	69	engine	18V2000G26F	∅	intakeAir	Engine air flow	1.47 m³/s	| Engine air flow | 1.47 m³/s	1.47	m³/s		
+westinpower	1044	73	engine	12V4000G24F	∅	intakeAir	Engine air flow	2.0m3/s	| Engine air flow | 2.0m3/s	2	m³/s		
+westinpower	1045	74	engine	12V4000G24F	∅	intakeAir	Engine air flow	2.0m3/s	| Engine air flow | 2.0m3/s	2	m³/s		
+westinpower	1046	75	engine	12V4000G63F	∅	intakeAir	Engine air flow	2m³/s	| Engine air flow | 2m³/s	2	m³/s		
+westinpower	1047	76	engine	16V4000G14F	∅	intakeAir	Engine air flow	2.3 m3/s	| Engine air flow | 2.3 m3/s	2.3	m³/s		
+westinpower	1048	77	engine	16V4000G14F	∅	intakeAir	Engine air flow	2.3 m3/s	| Engine air flow | 2.3 m3/s	2.3	m³/s		
+westinpower	1049	78	engine	16V4000G14F	∅	intakeAir	Engine air flow	2.3 m3/s	| Engine air flow | 2.3 m3/s	2.3	m³/s		
+westinpower	1050	79	engine	12M33G1650/5	∅	intakeAir	Engine air flow	101.1m³/min	| Engine air flow | 101.1m³/min	101.1	m³/min		
+westinpower	1051	80	engine	12M33G1650/5	∅	intakeAir	Engine air flow	101.1m³/min	| Engine air flow | 101.1m³/min	101.1	m³/min		
+westinpower	1052	81	engine	4012-46TWG2A	∅	intakeAir	Engine air flow	116L/min	| Engine air flow | 116L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1053	82	engine	4012-46TWG2A	∅	intakeAir	Engine air flow	116L/min	| Engine air flow | 116L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1054	83	engine	4012-46TAG2A	∅	intakeAir	Engine air flow	133L/min	| Engine air flow | 133L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1055	84	engine	4012-46TWG2A	∅	intakeAir	Engine air flow	116L/min	| Engine air flow | 116L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1056	85	engine	4012-46TWG2A	∅	intakeAir	Engine air flow	116L/min	| Engine air flow | 116L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1057	86	engine	4012-46TAG2A	∅	intakeAir	Engine air flow	133L/min	| Engine air flow | 133L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1058	87	engine	4012-46TAG2A	∅	intakeAir	Engine air flow	133L/min	| Engine air flow | 133L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1063	92	engine	4006-23TAG3A	∅	intakeAir	Engine air flow	71L/min	| Engine air flow | 71L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1064	93	engine	4006-23TAG3A	∅	intakeAir	Engine air flow	71L/min	| Engine air flow | 71L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1065	94	engine	4006-23TAG3A	∅	intakeAir	Engine air flow	71L/min	| Engine air flow | 71L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1066	95	engine	4008TAG2A	∅	intakeAir	Engine air flow	80.5L/min	| Engine air flow | 80.5L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1067	96	engine	4008TAG2A	∅	intakeAir	Engine air flow	80.5L/min	| Engine air flow | 80.5L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1068	97	engine	4008TAG2A	∅	intakeAir	Engine air flow	80.5L/min	| Engine air flow | 80.5L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1069	98	engine	16V2000G25	∅	intakeAir	Engine air flow	1.1 m³/s	| Engine air flow | 1.1 m³/s	1.1	m³/s		
+westinpower	1070	99	engine	16V2000G25	∅	intakeAir	Engine air flow	1.1 m³/s	| Engine air flow | 1.1 m³/s	1.1	m³/s		
+westinpower	1071	100	engine	16V2000G25	∅	intakeAir	Engine air flow	1.1 m³/s	| Engine air flow | 1.1 m³/s	1.1	m³/s		
+westinpower	1072	101	engine	16V2000G65	∅	intakeAir	Engine air flow	1.2 m³/s	| Engine air flow | 1.2 m³/s	1.2	m³/s		
+westinpower	1073	102	engine	16V2000G65	∅	intakeAir	Engine air flow	1.2 m³/s	| Engine air flow | 1.2 m³/s	1.2	m³/s		
+westinpower	1074	103	engine	16V2000G65	∅	intakeAir	Engine air flow	1.2 m³/s	| Engine air flow | 1.2 m³/s	1.2	m³/s		
+westinpower	1075	104	engine	12M26G1000/5	∅	intakeAir	Engine air flow	66.2m³/min	| Engine air flow | 66.2m³/min	66.2	m³/min		
+westinpower	1076	105	engine	12M26G1000/5	∅	intakeAir	Engine air flow	66.2m³/min	| Engine air flow | 66.2m³/min	66.2	m³/min		
+westinpower	1077	106	engine	12M26G1100/5	∅	intakeAir	Engine air flow	75.8m³/min	| Engine air flow | 75.8m³/min	75.8	m³/min		
+westinpower	1078	107	engine	12M26G1100/5	∅	intakeAir	Engine air flow	75.8m³/min	| Engine air flow | 75.8m³/min	75.8	m³/min		
+westinpower	1079	108	engine	YC12VTD1350-D30	∅	intakeAir	Engine air flow	118m³/min	| Engine air flow | 118m³/min	118	m³/min		
+westinpower	1080	109	engine	4008TAG2	∅	intakeAir	Engine air flow	77L/min	| Engine air flow | 77L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1081	110	engine	4008TAG2	∅	intakeAir	Engine air flow	77L/min	| Engine air flow | 77L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1082	111	engine	4008TAG2	∅	intakeAir	Engine air flow	77L/min	| Engine air flow | 77L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1083	112	engine	4008TAG2	∅	intakeAir	Engine air flow	77L/min	| Engine air flow | 77L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1084	113	engine	4008TAG2	∅	intakeAir	Engine air flow	77L/min	| Engine air flow | 77L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1085	114	engine	2506C-E15TAG1	∅	intakeAir	Engine air flow	35.8L/min	| Engine air flow | 35.8L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1086	115	engine	2506C-E15TAG1	∅	intakeAir	Engine air flow	35.8L/min	| Engine air flow | 35.8L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1087	116	engine	2506C-E15TAG1	∅	intakeAir	Engine air flow	35.8L/min	| Engine air flow | 35.8L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1088	117	engine	2506C-E15TAG2	∅	intakeAir	Engine air flow	36.6L/min	| Engine air flow | 36.6L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1089	118	engine	2506C-E15TAG2	∅	intakeAir	Engine air flow	36.6L/min	| Engine air flow | 36.6L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1090	119	engine	2506C-E15TAG2	∅	intakeAir	Engine air flow	36.6L/min	| Engine air flow | 36.6L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1091	120	engine	2806C-E18TAG1A	∅	intakeAir	Engine air flow	41L/min	| Engine air flow | 41L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1092	121	engine	2806C-E18TAG1A	∅	intakeAir	Engine air flow	41L/min	| Engine air flow | 41L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1093	122	engine	2806C-E18TAG1A	∅	intakeAir	Engine air flow	41L/min	| Engine air flow | 41L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1094	123	engine	2806A-E18TAG2	∅	intakeAir	Engine air flow	36L/min	| Engine air flow | 36L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1095	124	engine	2806A-E18TAG2	∅	intakeAir	Engine air flow	36L/min	| Engine air flow | 36L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1096	125	engine	2806A-E18TAG2	∅	intakeAir	Engine air flow	36L/min	| Engine air flow | 36L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1097	126	engine	YC6C1020-D31	∅	intakeAir	Engine air flow	67m³/min	| Engine air flow | 67m³/min	67	m³/min		
+westinpower	1098	127	engine	6M21G550/5	∅	intakeAir	Engine air flow	34.8m³/min	| Engine air flow | 34.8m³/min	34.8	m³/min		
+westinpower	1099	128	engine	6M21G550/5	∅	intakeAir	Engine air flow	34.8m³/min	| Engine air flow | 34.8m³/min	34.8	m³/min		
+westinpower	1100	129	engine	1206A-E70TTAG3	∅	intakeAir	Engine air flow	15.7L/min	| Engine air flow | 15.7L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1101	130	engine	1206A-E70TTAG3	∅	intakeAir	Engine air flow	15.7L/min	| Engine air flow | 15.7L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1102	131	engine	1206A-E70TTAG3	∅	intakeAir	Engine air flow	15.7L/min	| Engine air flow | 15.7L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1103	132	engine	1706A-E93TAG2	∅	intakeAir	Engine air flow	18.53m³/min	| Engine air flow | 18.53m³/min	18.53	m³/min		
+westinpower	1104	133	engine	1706A-E93TAG2	∅	intakeAir	Engine air flow	18.53m³/min	| Engine air flow | 18.53m³/min	18.53	m³/min		
+westinpower	1105	134	engine	1706A-E93TAG2	∅	intakeAir	Engine air flow	18.53m³/min	| Engine air flow | 18.53m³/min	18.53	m³/min		
+westinpower	1106	135	engine	YC6MK350-D30	∅	intakeAir	Engine air flow	15.8m³/min	| Engine air flow | 15.8m³/min	15.8	m³/min		
+westinpower	1107	136	engine	6M16G275/5	∅	intakeAir	Engine air flow	18m³/min	| Engine air flow | 18m³/min	18	m³/min		
+westinpower	1108	137	engine	6M16G275/5	∅	intakeAir	Engine air flow	18m³/min	| Engine air flow | 18m³/min	18	m³/min		
+westinpower	1109	138	engine	1506A-E88TAG5	∅	intakeAir	Engine air flow	23.6L/min	| Engine air flow | 23.6L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1110	139	engine	1506A-E88TAG5	∅	intakeAir	Engine air flow	23.6L/min	| Engine air flow | 23.6L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1111	140	engine	1506A-E88TAG5	∅	intakeAir	Engine air flow	23.6L/min	| Engine air flow | 23.6L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1112	141	engine	1506A-E88TAG5	∅	intakeAir	Engine air flow	23.6L/min	| Engine air flow | 23.6L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1113	142	engine	1506A-E88TAG5	∅	intakeAir	Engine air flow	23.6L/min	| Engine air flow | 23.6L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1114	143	engine	1106A-70TAG2	∅	intakeAir	Engine air flow	10.67L/min	| Engine air flow | 10.67L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1115	144	engine	1106A-70TAG2	∅	intakeAir	Engine air flow	10.67L/min	| Engine air flow | 10.67L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1116	145	engine	1106A-70TAG2	∅	intakeAir	Engine air flow	10.67L/min	| Engine air flow | 10.67L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1118	147	engine	1106A-70TAG3	∅	intakeAir	Engine air flow	16.37L/min	| Engine air flow | 16.37L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1120	149	engine	1106A-70TAG3	∅	intakeAir	Engine air flow	16.37L/min	| Engine air flow | 16.37L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1122	151	engine	1106A-70TAG3	∅	intakeAir	Engine air flow	16.37L/min	| Engine air flow | 16.37L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1123	152	engine	4M10G110/5	∅	intakeAir	Engine air flow	6.34m³/min	| Engine air flow | 6.34m³/min	6.34	m³/min		
+westinpower	1124	153	engine	4M10G110/5	∅	intakeAir	Engine air flow	6.34m³/min	| Engine air flow | 6.34m³/min	6.34	m³/min		
+westinpower	1125	154	engine	1106A-70TAG3	∅	intakeAir	Engine air flow	16.37L/min	| Engine air flow | 16.37L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1126	155	engine	1106A-70TAG3	∅	intakeAir	Engine air flow	16.37L/min	| Engine air flow | 16.37L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1128	156	engine	1106A-70TAG3	∅	intakeAir	Engine air flow	16.37L/min	| Engine air flow | 16.37L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1130	157	engine	6HTAA6.5-G21	∅	intakeAir	Engine air flow	12.3m³/min	| Engine air flow | 12.3m³/min	12.3	m³/min		
+westinpower	1131	158	engine	6HTAA6.5-G21	∅	intakeAir	Engine air flow	12.3m³/min	| Engine air flow | 12.3m³/min	12.3	m³/min		
+westinpower	1132	159	engine	404A-22G1	∅	intakeAir	Engine air flow	1.45L/min	| Engine air flow | 1.45L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1133	160	engine	404D-22G	∅	intakeAir	Engine air flow	1.45L/min	| Engine air flow | 1.45L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1134	161	engine	404A-22G1	∅	intakeAir	Engine air flow	1.45L/min	| Engine air flow | 1.45L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1135	162	engine	404D-22G	∅	intakeAir	Engine air flow	1.45L/min	| Engine air flow | 1.45L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1136	163	engine	404A-22G1	∅	intakeAir	Engine air flow	1.45L/min	| Engine air flow | 1.45L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1137	164	engine	404D-22G	∅	intakeAir	Engine air flow	1.45L/min	| Engine air flow | 1.45L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1138	165	engine	1103A-33G	∅	intakeAir	Engine air flow	2.15L/min	| Engine air flow | 2.15L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1139	166	engine	1103A-33G	∅	intakeAir	Engine air flow	2.15L/min	| Engine air flow | 2.15L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1140	167	engine	1103A-33G	∅	intakeAir	Engine air flow	2.15L/min	| Engine air flow | 2.15L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1141	168	engine	1103A-33TG1	∅	intakeAir	Engine air flow	3.1L/min	| Engine air flow | 3.1L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1142	169	engine	1103A-33TG1	∅	intakeAir	Engine air flow	3.1L/min	| Engine air flow | 3.1L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1143	170	engine	1103A-33TG1	∅	intakeAir	Engine air flow	3.1L/min	| Engine air flow | 3.1L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1144	171	engine	1103A-33TG2	∅	intakeAir	Engine air flow	3.9L/min	| Engine air flow | 3.9L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1145	172	engine	1103A-33TG2	∅	intakeAir	Engine air flow	3.9L/min	| Engine air flow | 3.9L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1146	173	engine	1103A-33TG2	∅	intakeAir	Engine air flow	3.9L/min	| Engine air flow | 3.9L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1147	174	engine	1104C-44TAG2	∅	intakeAir	Engine air flow	6.27L/min	| Engine air flow | 6.27L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1148	175	engine	1104C-44TAG2	∅	intakeAir	Engine air flow	6.27L/min	| Engine air flow | 6.27L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1149	176	engine	1104C-44TAG2	∅	intakeAir	Engine air flow	6.27L/min	| Engine air flow | 6.27L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1150	177	engine	4M06G44/5	∅	intakeAir	Engine air flow	2.22m³/min	| Engine air flow | 2.22m³/min	2.22	m³/min		
+westinpower	1117	146	engine	1106A-70TAG4	∅	intakeAir	Engine air flow	13.2L/min	| Engine air flow | 13.2L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1119	148	engine	1106A-70TAG4	∅	intakeAir	Engine air flow	13.2L/min	| Engine air flow | 13.2L/min			unitDoubt	{"unitWritten":"L/min"}
+westinpower	1121	150	engine	1106A-70TAG4	∅	intakeAir	Engine air flow	13.2L/min	| Engine air flow | 13.2L/min			unitDoubt	{"unitWritten":"L/min"}
