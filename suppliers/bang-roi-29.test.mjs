@@ -12,6 +12,8 @@ await import(pathToFileURL(path.join(ROOT, "..", "web", "catalog.js")).href);
 const C = globalThis.GenbidCatalog;
 const cn = (id) => JSON.parse(fs.readFileSync(path.join(ROOT, "cn", id + ".json"), "utf8"));
 const only = (s, n) => ({ ...s, specTables: s.specTables.filter((t) => t.n === n) });
+// The n of the page whose table has a row matching `re` (a crawl numbers pages again: xingguang n108 became n200).
+const nOf = (id, re) => { const t = cn(id).specTables.find((x) => x.rows.some((r) => re.test(r))); assert.ok(t, String(re)); return t.n; };
 const recs = (id, n, notes) => C.fromSupplier(only(cn(id), n), notes);
 
 // Số bản ghi theo bảng (sau mergeRepeats: nenjo n111 / shengfeng n111 chép nguyên dòng của n101 / n106).
@@ -105,7 +107,8 @@ test("tiêu đề đổi thì bảng không đọc, có note; NCC khác cùng b�
 
 test("xingguang n108: ô động cơ hai mã 'ZS1110或295D' → không bản ghi động cơ, STC-12 là đầu phát (OR_ENGINE_CELLS)", () => {
   const notes = [];
-  const r = C.fromSupplier(only(cn("xingguang-jiangsu"), 108), notes);
+  const n108 = nOf("xingguang-jiangsu", /ZS1110或295D/), n110 = nOf("xingguang-jiangsu", /TZHW或TFW/);
+  const r = C.fromSupplier(only(cn("xingguang-jiangsu"), n108), notes);
   for (const m of ["STC-12", "STC-15"]) {
     assert.ok(!r.some((o) => o.kind === "engine" && o.model === m), m);
     const a = r.find((o) => o.kind === "alternator" && o.model === m);
@@ -115,9 +118,22 @@ test("xingguang n108: ô động cơ hai mã 'ZS1110或295D' → không bản gh
   assert.deepEqual(r.find((o) => o.model === "STC-12").power, { rated: { kW: 12, kVA: 15 } });
   assert.deepEqual(notes.filter((x) => x.reason === "một ô ghi hai mã").map((x) => x.detail), ["ZS1110或295D", "ZS1115或2100D"]);
   // n110 ghi "或" ở ô ĐẦU PHÁT ("TZHW或TFW"): động cơ đọc như cũ.
-  const r110 = C.fromSupplier(only(cn("xingguang-jiangsu"), 110));
+  const r110 = C.fromSupplier(only(cn("xingguang-jiangsu"), n110));
   assert.ok(r110.some((o) => o.kind === "engine" && o.model === "Z12V190B"));
   // NCC khác cùng dòng: không áp danh sách.
-  const other = { ...only(cn("xingguang-jiangsu"), 108), id: "ncc-khac" };
+  const other = { ...only(cn("xingguang-jiangsu"), n108), id: "ncc-khac" };
   assert.ok(C.fromSupplier(other).some((o) => o.kind === "engine" && o.model === "STC-12"));
+});
+
+test("xingguang: OR_ENGINE_CELLS áp cả khi lượt cào đánh số lại trang (n108 → n200); tiêu đề thiếu cột đầu phát liền sau thì không", () => {
+  const n = nOf("xingguang-jiangsu", /ZS1110或295D/), s = only(cn("xingguang-jiangsu"), n), to = 19999;
+  const renum = { ...s, specTables: s.specTables.map((t) => ({ ...t, n: to })), sources: s.sources.filter((x) => x.n !== to).map((x) => (x.n === n ? { ...x, n: to } : x)) };
+  const r = C.fromSupplier(renum);
+  for (const m of ["STC-12", "STC-15"]) {
+    assert.ok(!r.some((o) => o.kind === "engine" && o.model === m), m);
+    assert.ok(r.some((o) => o.kind === "alternator" && o.model === m && o.n === to), m);
+  }
+  // Tiêu đề không có "柴油机型号Motor Type | 发电机型号Gen Type" liền nhau: danh sách không áp (luật nhãn chặt).
+  const loose = { ...renum, specTables: renum.specTables.map((t) => ({ ...t, header: (t.header || []).map((h) => h.replace("| 发电机型号Gen Type", "| Gen Type")) })) };
+  assert.ok(C.fromSupplier(loose).some((o) => o.kind === "engine" && o.model === "STC-12"));
 });
