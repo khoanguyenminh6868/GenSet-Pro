@@ -1,6 +1,6 @@
 - 2026-12-12 ~13:00 UTC — XONG phần tiếp quản (phiên mới). Hai PR vẫn NHÁP, chưa merge; đã gộp origin/main 94aef01b (có #1507).
 - #1497 đầu `4c92114e602b450bd043549d1ab36cbc375ed916`: sửa B1 (Phân tích tải lỗi → "Không tải được Phân tích", không "chưa có"; ca Playwright đỏ khi bỏ sửa).
-- #1501 đầu `cb13e7a81a752497089984dc09f43449f3330cfa`: sửa N1 (mã khớp nhiều chi nhánh ngoài trang đầu → không ghi notFound, thử lại sau 7 ngày) + N3 (stoppedAt 12 giờ mọi máy).
+- #1501 đầu MỚI `09ff7a5193f8f1e951807805d0719414a0d4639c` (CI xanh; thêm chủ đầu tư CÁ NHÂN: idTypes khác TAX_CODE / loại hình "Cá nhân…" → không lưu doc, không in mã, dấu HMAC trong investorround.skipped, test hai phía; đã gộp main). Trước đó `cb13e7a81a752497089984dc09f43449f3330cfa`: sửa N1 (mã khớp nhiều chi nhánh ngoài trang đầu → không ghi notFound, thử lại sau 7 ngày) + N3 (stoppedAt 12 giờ mọi máy).
 - Test cục bộ xanh: web 313/311, api 230, bot 248+1 bỏ qua, Playwright investor*/back-link/mobile/smoke 66/65. CI GitHub: cả hai PR xanh (bot, bot-ps, bot-ps-win, api, web, server).
 - Khoa đã quyết trước đó (không đổi): không làm mới; không tự bù Phân tích bằng AI; investorCode gói đang mở: việc sau; cho hiện link muasamcong.
 - Còn cần quyết: N1 có đọc thêm trang của lookup-orgInfo không (hiện chỉ thử lại, ít yêu cầu nhất); Q1 chủ đầu tư cá nhân (soat-1501); Q3 SANDBOX_WAKE.
