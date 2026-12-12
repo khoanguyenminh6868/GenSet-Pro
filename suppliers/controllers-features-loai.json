@@ -1207,6 +1207,22 @@
     "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
    },
    {
+    "line": "| • Sends SMS messages to | Fully Isolated",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
+    "line": "| over speed, charge fail, emergency | • SMS alert messaging",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
+    "line": "| Smoke limiting control timer | SMS Messaging",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
+    "line": "| Breaker pulse control timers | an SMS message to a dedicated",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
     "line": "| Advanced SMS messaging | application requirements",
     "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
    },

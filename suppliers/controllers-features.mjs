@@ -866,6 +866,9 @@ export const KHOA_DROP = [
 // model nên không loại theo dòng (controllers-features-loai.json) được: NGOẠI LỆ TƯỜNG MINH theo NCC + số nguồn + model + trường.
 export const SHEET_MODEL_DROP = [
   { supplierId: "deep-sea-electronics", n: 1045, model: "DSE7410", fid: "mains_failure" },
+  { supplierId: "deep-sea-electronics", n: 1050, model: "DSE4310", fid: "mains_failure" },
+  { supplierId: "deep-sea-electronics", n: 1052, model: "DSE4410", fid: "mains_failure" },
+  { supplierId: "deep-sea-electronics", n: 1043, model: "DSE4510", fid: "mains_failure" },
 ];
 // Mục cảnh báo có đề mục loại (bộ đọc B) của tờ viết chung cho cả họ — NGOẠI LỆ TƯỜNG MINH (Khoa 03/12/2026, bộ đọc C): tiêu đề tờ
 // nêu mọi model dưới đây, chương bảo vệ / cảnh báo không nêu model nào, nhưng `controllerSheetFacts` (config-bot.mjs, không sửa ở
