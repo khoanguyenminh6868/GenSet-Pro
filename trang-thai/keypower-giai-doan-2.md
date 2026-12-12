@@ -1,6 +1,6 @@
 # Keypower OCR giai đoạn 2
 
-- 2026-12-12T22:00Z: **lượt 8 đang chạy** (run 49030485034, đầu `820ba466`). Điều phối duyệt câu 5 → #1554 đầu `fd1a05c9` (thêm: ô công suất đề nhiều máy đề + ô gần như mọi phiếu TBD không tính là có in; mốc sinh lại lần 2), đã gộp vào nhánh chạy, `--rejudge` 0 đổi. Lượt 1–7 chạy lại chốt kiểm bằng mã mới: chỉ lượt 3 / 6 dừng vì tỉ lệ loại. Từ nay tự chạy tiếp khi dừng CHỈ vì tỉ lệ đọc / nhãn lạ mà 0 sai và loại ≤ 15 % (điều phối 21:46).
+- 2026-12-12T21:52Z: lượt 8 (run 49030485034) lỗi ConnectTimeout www.keypower.com:443 ở sitemap (21:49Z, 0 tờ, không phải 401 / 403 / 429). Theo điều phối: chờ 30 phút rồi chạy lại, tối đa 3 lần (rerun-failed-jobs, không tăng tốc). #1554 đầu `fd1a05c9` đã gộp vào nhánh chạy (đầu `820ba466`).
 - Hai nhãn mẫu tờ mới (`coolantcapacityengine`, `exhaustgastemperature`, p547 / p68) vào `gate.knownLabels` của khung (bỏ qua, không sinh số; nhãn lạ khác vẫn dừng): commit trên #1541, đã gộp vào `ocr/keypower-run`. Kiểm: lượt 4 chạy lại phép nhãn lạ → 0 nhãn còn lại.
 - NỢ: thêm các hàng nước động cơ, nhiệt độ khí xả, tốc độ piston, công suất đề nhiều máy đề vào khung tờ (cuối đợt, một lần; đổi khung → đo lại cả tờ + sinh lại mốc).
 - Đã xong: gộp main + `--rejudge`; soát lại công suất 133 tờ lượt 1–3 (266 ô, 0 sai); lượt 4: 43 đọc / 42 nhận / 1 loại (p1006 oan) / 7 không PDF.
