@@ -1,0 +1,86 @@
+{
+ "id": "lovato-electric",
+ "at": "2026-12-12T16:48:37.659Z",
+ "sites": [
+  "https://www.lovatoelectric.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.lovatoelectric.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 2,
+   "fetched": 47,
+   "left": 205,
+   "why": "site dừng sớm",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://download.lovatoelectric.com/Brochure%20EV/PD151GB03_24.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://download.lovatoelectric.com/soluzioni/en/PD075GB02_23.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://download.lovatoelectric.com/soluzioni/en/PD071GB11_14.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.lovatoelectric.com/wp-content/uploads/2021/12/PD071GB11_14.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 30,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "200": 47,
+  "404": 1,
+  "429": 3
+ },
+ "refusals": [
+  {
+   "url": "https://www.lovatoelectric.com/ca_en/products-declarations",
+   "why": "HTTP 429"
+  },
+  {
+   "url": "https://www.lovatoelectric.com/gl_en/download/leaflets/",
+   "why": "HTTP 429 (PDF)"
+  },
+  {
+   "url": "https://www.lovatoelectric.com/gl_en/download/app/",
+   "why": "HTTP 429 (PDF)"
+  }
+ ],
+ "robotsSkipped": 28,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 457,
+ "productFieldPages": {},
+ "stopped": true,
+ "minutes": 2,
+ "done": true
+}

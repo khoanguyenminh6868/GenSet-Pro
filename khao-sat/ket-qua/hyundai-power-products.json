@@ -1,0 +1,484 @@
+{
+ "id": "hyundai-power-products",
+ "at": "2026-12-12T14:43:29.035Z",
+ "sites": [
+  "https://www.hyundaipower-de.com/"
+ ],
+ "models": 1,
+ "have": {
+  "model": 1,
+  "power": 1,
+  "frequency": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.hyundaipower-de.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 3988,
+   "left": 78,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 393,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 1,
+ "tablePages": 1,
+ "pdf": [
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Generatoren/Benzin/20260119_MA_HY6500LEK_HY8500LEK_HY8500LEK-T_011.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3245514
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Bilder/Information%20zur%20R%C3%BCcknahme%20von%20b2b%20Elektro-%20und%20Elektronikger%C3%A4ten%20der%20%20HPP%20Pro%20GmbH%20durch%20Lightcycle.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 128317
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Rasenm%C3%A4her/Benzin/20241010_MA_LM4622G_003_RL.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1943974
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Nass_Trockensauger/20240927_MA_VCWD1220E_005_IW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 985132
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Vertikutierer/20251202_MA_SC4002G_001_RL.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 10504290
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Generatoren/Inverter/20260207_MA_HY1000Si%20D_HY2300Si%20D_014_RL.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 5484975
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Generatoren/Diesel/HY_DHY~2.PDF",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 31533507
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Generatoren/Diesel/Electric%20Diagram%20DHY11000SEI-T_DC30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 443421
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Generatoren/Diesel/Datenblatt/HY_DHY11000SEi-T_FichaTecnica_EN-1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1440050
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Rasenm%C3%A4her/Benzin/20241010_MA_LM5122G_003_RL.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1938121
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Generatoren/Diesel/20260918_MA_DHY6000SE_DHY8600SE_DHY8600SE-T_017.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 5170084
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Generatoren/Inverter/20260223_MA_HY3201Si_001.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 4539986
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Generatoren/Inverter/20260217_MA_HY3000i_HY3800i_002_RL.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3882053
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Kompressoren/20260803_MA_SAC25004LI_001.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1121801
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/20v-akkugeraete/gartengeraete/20260906_MA_LM4037LI_002.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1710790
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/gartenhaecksler/20241125_MA_GH25040E_001_RL.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 761044
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Generatoren/Diesel/HY_DHY10000SE_DHY10000SE-T_Manual_EN_FR_DE_IT_ES_PT_NL.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 6396366
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Generatoren/Diesel/Datenblatt/HY_DHY10000SE_FichaTecnica_EN.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1902634
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Generatoren/Inverter/20260923_MA_HY3501SEi_HY4500SEI_002.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 6115620
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Kompressoren/kolbenkompressor/20251007_MA_BAC3100E_BAC3150E_BAC3200E_003_RL.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 622513
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/20v-akkugeraete/gartengeraete/20260906_MA_LM2033LI_002.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1500276
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/20v-akkugeraete/gartengeraete/20260306_MA_HT2051LI_001.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2023488
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/20v-akkugeraete/MA_BI20-2_BI20-4_20240218_V1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 694954
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/20v-akkugeraete/gartengeraete/20260115_MA_CS2010LI_001.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1228608
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Generatoren/Diesel/Datenblatt/HY_DHY10000SE-T_FichaTecnica_EN.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1880995
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Kompressoren/20221021_MA_ACZ55902_002.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 509157
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Generatoren/Inverter/20260217_MA_HY5000iE_002_RL.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3637543
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/20v-akkugeraete/gartengeraete/20260115_MA_LB02040LI_001_RL.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 862161
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/20v-akkugeraete/gartengeraete/20260115_MA_LB04050LI_001_RL.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1013247
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Kettens%C3%A4gen/20240724_MA_CS3616G_002.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1865901
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Generatoren/Inverter/20260223_MA_HY5500SEI_001.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 5787012
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/20v-akkugeraete/gartengeraete/20260306_MA_CS2005LI_001.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 7494974
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Kettens%C3%A4gen/DE-M-CS2005LI%20HY20CCS5-CCS18BH.9-20251218-V1-%E7%A1%AE%E8%AE%A4%E4%B8%AD.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 7494974
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/20v-akkugeraete/gartengeraete/20261501_MA_CS4016LI_001.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1264995
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Vertikutierer/20230711_MA_SC3601E_003_RL.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2246233
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/20v-akkugeraete/gartengeraete/20260306_MA_GT2030LI_001.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 7380741
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Nass_Trockensauger/20240927_MA_VCWD1620E_005_IW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1097743
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/20v-akkugeraete/MA_HD20X-60_20240424_V1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 7484904
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/20v-akkugeraete/MA_ID20X-230-230FT_20240425_V1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6225587
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/20v-akkugeraete/MA_IW20X-350_20240410_V1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1918226
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/20v-akkugeraete/MA_IW20X-700_20240418_V1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3767731
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Kompressoren/20221021_MA_ACZ55901_002.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 569272
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/20v-akkugeraete/MA_AG20X-125_20240411_V1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3710957
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Werkstattwagen/59007_MANUAL.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2442764
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/20v-akkugeraete/MA_RH20X-20_20240410_V1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2813516
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Generatoren/Benzin/20260119_MA_HY6500LEK_HY8500LEK_HY8500LEK-T_011.pdf",
+   "kind": "to-may",
+   "from": "https://www.hyundaipower-de.com/hyundai-benzin-generator-hy8500lek-t",
+   "size": 3245514,
+   "pages": 36,
+   "producer": "macOS Version 26.2 (Build 25C56) Quartz PDFContext",
+   "creator": "Word",
+   "fonts": 31,
+   "chars": 48039,
+   "perPage": 1334,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "phases",
+    "brand",
+    "made_in",
+    "voltage",
+    "power",
+    "frequency",
+    "noise",
+    "standards"
+   ],
+   "layout": {
+    "keys": [
+     "avr",
+     "start",
+     "noise",
+     "phase",
+     "emission"
+    ],
+    "producer": "macOS Version  (Build C) Quartz PDFConte",
+    "sig": "9441edbe"
+   }
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Rasenm%C3%A4her/Benzin/20241010_MA_LM4622G_003_RL.pdf",
+   "kind": "to-may",
+   "from": "https://www.hyundaipower-de.com/hyundai-benzin-rasenmaeher-lm4622g",
+   "size": 1943974,
+   "pages": 30,
+   "producer": "Microsoft® Word 2019",
+   "creator": "Microsoft® Word 2019",
+   "fonts": 8,
+   "chars": 32890,
+   "perPage": 1096,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "made_in",
+    "noise",
+    "brand",
+    "power"
+   ],
+   "layout": {
+    "keys": [
+     "start"
+    ],
+    "producer": "Microsoft® Word",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/mediafiles/Anleitungen/Generatoren/Diesel/HY_DHY~2.PDF",
+   "kind": "khac",
+   "err": "quá 30 MB"
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.hyundaipower-de.com/inverter-stromerzeuger-hy3201si",
+   "name": "Inverter Generator HY3201Si",
+   "rows": 10,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "voltage",
+    "frequency",
+    "noise",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/hyundai-benzin-generator-hy8500lek-t",
+   "name": "Benzin Generator HY8500LEK-T",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "genset_type",
+    "power",
+    "frequency",
+    "noise",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://www.hyundaipower-de.com/72-kW-230V-10-kVA-400V",
+   "name": "7.2 kW (230V) / 10 kVA (400V)",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "voltage",
+    "genset_type"
+   ]
+  }
+ ],
+ "status": {
+  "200": 3988,
+  "404": 11
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 1,
+ "webNewExamples": [
+  "LAUFZEITBEI50LAST"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 393,
+  "voltage": 339,
+  "frequency": 13,
+  "noise": 15,
+  "made_in": 16,
+  "power": 112,
+  "phases": 1
+ },
+ "stopped": false,
+ "minutes": 101,
+ "done": true
+}

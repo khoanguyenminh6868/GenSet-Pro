@@ -1,0 +1,2664 @@
+{
+ "id": "deif",
+ "at": "2026-12-12T16:24:42.066Z",
+ "sites": [
+  "https://www.deif.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.deif.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 611,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 35,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/y13nnhu3/ie-150-marine-product-sheet-4189341444a-br.pdf?rnd=134204009425300000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 192995
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/pyynzkwf/ie-150-marine-product-sheet-4189341444a-cn.pdf?rnd=134193417298430000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 268109
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/r21de0te/ie-150-marine-product-sheet-4189341444a-de.pdf?rnd=134221019930530000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 193134
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/2j1fsh30/ie-150-marine-product-sheet-4189341444a-uk.pdf?rnd=134030877260200000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 190110
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/e3nh1mao/gs-box-data-sheet-4921240651-br.pdf?rnd=134203915831970000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 283147
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/dyrpfwpj/gs-box-data-sheet-4921240651-cn.pdf?rnd=134203917780100000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 363438
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/tltbtszl/gs-box-data-sheet-4921240651-de.pdf?rnd=134221018731030000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 284528
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/wlsppc4b/gs-box-data-sheet-4921240651-es.pdf?rnd=134203920052030000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 282609
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/53cn2zh3/gs-box-data-sheet-4921240651-fr.pdf?rnd=134203919061800000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 283457
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/3cfjnlda/gs-box-data-sheet-4921240651-uk.pdf?rnd=133924763486430000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 265970
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ngtnfix3/ie-150-marine-battery-data-sheet-4921240681-br.pdf?rnd=134203909089170000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1050690
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ziibx2ko/ie-150-marine-battery-data-sheet-4921240681-de.pdf?rnd=134375822949500000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1050109
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/dcmjruqd/ie-150-marine-battery-data-sheet-4921240681-es.pdf?rnd=134243551891730000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1051910
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/r0tjvudf/ie-150-marine-battery-data-sheet-4921240681-fr.pdf?rnd=134243561013600000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1053034
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/gkwlvkny/ie-150-marine-battery-data-sheet-4921240681-uk.pdf?rnd=134164998896500000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1043109
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/0etp5i0o/ie-150-marine-engine-drive-data-sheet-4921240686-br.pdf?rnd=134243533465430000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 762335
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/e0rdixvl/ie-150-marine-engine-drive-data-sheet-4921240686-cn.pdf?rnd=134190878221170000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 915169
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/bo3jrrlp/ie-150-marine-engine-drive-data-sheet-4921240686-de.pdf?rnd=134221027921570000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 734398
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/bx5dm03v/ie-150-marine-engine-drive-data-sheet-4921240686-es.pdf?rnd=134243625395230000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 767430
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/5ladkjuw/ie-150-marine-engine-drive-data-sheet-4921240686-fr.pdf?rnd=134243626262470000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 764385
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/1pxbpz2n/ie-150-marine-engine-drive-data-sheet-4921240686-uk.pdf?rnd=134127159244670000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 761534
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/d5xdcdoo/ie-150-marine-generator-core-data-sheet-4921240688-br.pdf?rnd=134243533543900000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 734928
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/v0pnetph/ie-150-marine-generator-core-data-sheet-4921240688-de.pdf?rnd=134243547055200000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 733910
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ibep2vlo/ie-150-marine-generator-core-data-sheet-4921240688-es.pdf?rnd=134243551799800000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 737822
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/l5zb3ndt/ie-150-marine-generator-core-data-sheet-4921240688-fr.pdf?rnd=134243561298570000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 736069
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/4qlbxdhu/ie-150-marine-generator-core-data-sheet-4921240688-uk.pdf?rnd=134141482767770000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 727543
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/q5djw5o3/ie-150-marine-generator-shore-btb-data-sheet-4921240680-br.pdf?rnd=134203908755830000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 928639
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/rlinwk13/ie-150-marine-generator-shore-btb-data-sheet-4921240680-cn.pdf?rnd=134203909929770000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1094031
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/y4bhtebr/ie-150-marine-generator-shore-btb-data-sheet-4921240680-de.pdf?rnd=134221023272000000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 928608
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/togn4ooe/ie-150-marine-generator-shore-btb-data-sheet-4921240680-es.pdf?rnd=134203912286630000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 930416
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ptah0da4/ie-150-marine-generator-shore-btb-data-sheet-4921240680-fr.pdf?rnd=134203911480270000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 929426
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/pfqpw4pf/ie-150-marine-generator-shore-btb-data-sheet-4921240680-uk.pdf?rnd=133951662463430000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 900023
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/yzkdzzhe/ie-150-marine-solar-data-sheet-4921240729-es.pdf?rnd=134376084281770000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 594865
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/hjxoxvck/ie-150-marine-solar-data-sheet-4921240729-fr.pdf?rnd=134375685072030000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 595731
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/3wxhjk24/ie-150-marine-solar-data-sheet-4921240729-uk.pdf?rnd=134164999833570000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 587316
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/2agicvg5/ie-150-remote-display-data-sheet-4921240691-br.pdf?rnd=134243532966700000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 589841
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/34cpswgp/ie-150-remote-display-data-sheet-4921240691-cn.pdf?rnd=134190877754830000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 586782
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/anzarq3q/ie-150-remote-display-data-sheet-4921240691-de.pdf?rnd=134221033274430000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 593833
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/2ziba40f/ie-150-remote-display-data-sheet-4921240691-es.pdf?rnd=134243551430730000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 591350
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/nvoheej5/ie-150-remote-display-data-sheet-4921240691-fr.pdf?rnd=134243561896730000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 590168
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/5hynb3xg/ie-150-remote-display-data-sheet-4921240691-uk.pdf?rnd=134002314307930000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 570330
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/gxccwmis/iom-200-data-sheet-4921240366-uk.pdf?rnd=134060529439530000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 356990
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/hs2a2v2c/application-notes-getting-started-usw-3x-4189341454-uk.pdf?rnd=134160864696070000&v=9",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 748779
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/u5ad2f21/application-notes-hybrid-controller-compatibility-4189341288-uk.pdf?rnd=134151824781530000&v=9",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 550354
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/jv2cxtqd/sdu-104-application-notes-4189341406-uk.pdf?rnd=133921332407100000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 567498
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ypslnc2w/ie-150-battery-designers-handbook-4189341451-cn.pdf?rnd=134221011403470000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3943591
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/4xtjael3/ie-150-battery-designers-handbook-4189341451-uk.pdf?rnd=134076880025100000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3644933
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/52mdb1tw/ie-150-marine-engine-drive-designers-handbook-4189341443-uk.pdf?rnd=134021453471000000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2043549
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ly0c2cuf/ie-150-marine-generator-shore-btb-designers-handbook-4189341448-de.pdf?rnd=134221038554600000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3623532
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/5qylcarv/ie-150-marine-generator-shore-btb-designers-handbook-4189341448-uk.pdf?rnd=134065773173670000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3548316
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/0ldnadqb/ie-150-marine-genset-core-designers-handbook-4189341455-uk.pdf?rnd=134215006092170000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2108722
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/coobtl2f/ie-150-installation-instructions-4189341437-br.pdf?rnd=134376052271100000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 1254354
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/fqoba5nf/ie-150-installation-instructions-4189341437-cn.pdf?rnd=134193383009170000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 1490008
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/qesjicpj/ie-150-installation-instructions-4189341437-de.pdf?rnd=134376060466830000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 1252612
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/fs3dnhyq/ie-150-installation-instructions-4189341437-es.pdf?rnd=134376091923530000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 1232147
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/irjjbjpm/ie-150-installation-instructions-4189341437-fr.pdf?rnd=134375746505230000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 1248301
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/cgxbwgag/ie-150-installation-instructions-4189341437-it.pdf?rnd=134387316519830000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 1247616
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/goxfpxjw/ie-150-installation-instructions-4189341437-uk.pdf?rnd=134244484046430000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 1241095
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/dzhid54r/ie-150-marine-generator-shore-btb-operators-manual-4189341439-uk.pdf?rnd=134260685491000000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 1204071
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/l42gzpyq/ie-150-marine-operators-manual-4189341439-es.pdf?rnd=134204008336730000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 1236545
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/eckgtpkd/ie-150-marine-operators-manual-4189341439-fr.pdf?rnd=134204006901800000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 1237517
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/3jpbbx0m/ce-doc-4910290115-uk.pdf?rnd=134098233131530000&v=9",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 198464
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/jdfly3eu/dnv-taa000038d-uk.pdf?rnd=133898885688700000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 10370826
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/o5eljvbb/lr_lr22239394ta-01_uk.pdf?rnd=134303881007270000&v=9",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 635474
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/4nbd5gkg/ul-coc-e339342-20191121-ul-listed-2022-08-uk.pdf?rnd=134100057342800000&v=9",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 288348
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/t3ddpscm/ie-150-agc-150-engine-communication-4189341302-uk.pdf?rnd=134285079498100000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2460708
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/nlrdfisu/ie-150-asc-150-modbus-client-user-manual-4189341367-uk.pdf?rnd=134014592411830000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 368407
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/izklirvn/ie-150-battery-and-solar-modbus-server-user-manual-4189341482-uk.pdf?rnd=134263482323800000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 554776
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/cqil3xlm/ie-150-modbus-server-user-manual-4189341481-uk.pdf?rnd=134263482648930000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 554984
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/tahh3fes/ie-150-2d-pdf.pdf?rnd=133987770520870000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 156177
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/5fedhbbm/ie-150-3d-pdf.pdf?rnd=133987771650530000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 4791206
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/t3ofzpjw/general-safety-note-4189341189-uk-fr.pdf?rnd=134383553280000000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 685328
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/qzsp3uzd/tdu-107-product-sheet-4189390003-de.pdf?rnd=134122528564170000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1289625
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/fjjdwbnc/tdu-series-product-sheet-4189390003-es.pdf?rnd=134204024824870000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1286458
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/kkyjtsds/tdu-series-product-sheet-4189390003-fr.pdf?rnd=134204026127930000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1286220
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/43bn2ms5/tdu-series-product-sheet-4189390003-uk.pdf?rnd=134375778378930000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1277474
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/orho1ssa/tdu-data-sheet-4921240602-de.pdf?rnd=134376054651530000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 549791
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ponoggmp/tdu-data-sheet-4921240602-fr.pdf?rnd=134375716598670000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 549946
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/g0udhyow/tdu-series-data-sheet-4921240602-es.pdf?rnd=134203925124530000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 549333
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ahtfmhe4/tdu-series-data-sheet-4921240602-uk.pdf?rnd=134164023119800000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 547665
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/0bwp4y2f/tdu-107-core-installation-instruction-4189390004-uk.pdf?rnd=133631878100930000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 586040
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/uf4fktet/tdu-107-extended-installation-instruction-4189390005-uk.pdf?rnd=133631878868700000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 513664
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/2iid3rew/tdu-series-connection-guidelines-4189341369-uk.pdf?rnd=133934125865530000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 950395
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/qpfn0jg0/tdu-series-operators-manual-4189341218-cn.pdf?rnd=134375758966800000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2906767
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/acpnsmdp/tdu-series-operators-manual-4189341218-de.pdf?rnd=134204015866000000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2760345
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/0x2ifsa0/tdu-series-operators-manual-4189341218-es.pdf?rnd=134204017273570000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2743682
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/3mhioqds/tdu-series-operators-manual-4189341218-fr.pdf?rnd=134204018929770000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2756748
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/yx1lzggx/tdu-series-operators-manual-4189341218-uk.pdf?rnd=134164024094370000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2733417
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/bmlexgdu/ce-doc-4910290111-uk.pdf?rnd=134314407374800000&v=9",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 148552
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/onxlflrj/ce-doc-4910290114-uk.pdf?rnd=133631901943030000&v=9",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 81247
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/1iolsmg5/ukca-doc-4910290614-uk.pdf?rnd=133631905908600000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 82371
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ld5n4kjk/ul-coc-20190207-e314309-agiplustdu_ext-uk.pdf?rnd=133631913673670000&v=9",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 455091
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/zxnhpage/ul-coc-20190219-e314309-tdu_core-uk.pdf?rnd=133631914274830000&v=9",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 478556
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/0qdeuja3/ulex-coc-20190207-e466008-agiplustdu_ext-uk.pdf?rnd=133631916112900000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 465586
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/y3slrcrm/ulex-coc-20190207-e466008-tdu_core-uk.pdf?rnd=133631916634870000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 482232
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ofdnbr25/series-300-modules-data-sheet-4921240645-uk.pdf?rnd=134267625199800000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1150352
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/hjykmdxy/gpc-3-gas-data-sheet-4921240397-es.pdf?rnd=133849529179170000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 732035
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/kudhj5x1/gpc-3-gas-data-sheet-4921240397-fr.pdf?rnd=133850318797070000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 734804
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/gwmjdnco/gpc-3-gas-data-sheet-4921240397-uk.pdf?rnd=133849526821900000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 709303
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/gztl0l3j/application-notes-interfacing-deif-equipment-4189340670-de.pdf?rnd=133651776724770000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 577736
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/cleef1wr/application-notes-interfacing-deif-equipment-4189340670-es.pdf?rnd=133651786645630000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 557808
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/2dmkwd3h/application-notes-interfacing-deif-equipment-4189340670-fr.pdf?rnd=133651783061230000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 552089
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/4cthrgel/application-notes-interfacing-deif-equipment-4189340670-ko.pdf?rnd=133651784819900000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 651591
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/mzwfwjw2/application-notes-interfacing-deif-equipment-4189340670-uk.pdf?rnd=133651779196400000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 562487
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/lzyjrehm/ml-2-application-notes-getting-started-usw-3x-4189340867-uk.pdf?rnd=134160858526930000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1103191
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/nfph1dqn/ml-2-application-notes-m-logic-4189340677s-uk.pdf?rnd=133578853280370000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2633549
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/fd3b4kpc/ml-2-application-notes-translations-usw-3-4189340630-uk.pdf?rnd=133631853634070000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 897149
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/g01po2yp/gpc-3-designers-handbook-4189340587-de.pdf?rnd=133578853784270000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2424243
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/kjsfwt30/gpc-3-drh-4189340587-es.pdf?rnd=133578854038200000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2425395
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/r4okeiei/gpc-3-drh-4189340587-fr.pdf?rnd=133578853949500000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2409083
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/0y2nrzfn/gpc-3-drh-4189340587l-uk.pdf?rnd=133578853700330000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2362373
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/a0zjzmvb/ml-2-installation-instructions-4189340582-fr.pdf?rnd=133578853332730000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 745900
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ba4lcdqy/ml-2-installation-instructions-4189340582-uk.pdf?rnd=133578850563100000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 908205
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/st0fjpvk/ml-2-installation-instructions-4189341014-de.pdf?rnd=133578853423000000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1383198
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/pt2hfoss/ml-2-operators-manual-4189340579-de.pdf?rnd=133578853537230000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 749915
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/nscptwwb/ml-2-operators-manual-4189340579-es.pdf?rnd=133578853841000000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 754407
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/u2kg2hjk/ml-2-operators-manual-4189340579-fr.pdf?rnd=133578853554230000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 751437
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/pjxbxvvc/ml-2-operators-manual-4189340579-uk.pdf?rnd=133578853961970000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 738748
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/h2fadbrp/ml-2-operators-manual-4189340744-it.pdf?rnd=133578852912300000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2075684
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/zunakxlm/ml-2-quick-start-guide-4189340603-uk.pdf?rnd=133578852358970000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2287288
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/dpbcjrtb/ce-doc-4910290040-uk.pdf?rnd=133833165229000000&v=9",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 213018
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/iufl4cl1/type-certificate-4124030043-uk.pdf?rnd=133578850878930000&v=9",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 1402824
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/cjqf3ra0/ukca-doc-4910290540-uk.pdf?rnd=133833165009930000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 215330
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/fr1hourc/ul-coc-20160610-e233044-uk-ul508-listed.pdf?rnd=133833161016800000&v=9",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 174029
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/mvxgpwzs/ul-coc-e339342-20021213-ul-ul6200-recognized.pdf?rnd=133833161522570000&v=9",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 186471
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/wsml5eug/option-a1-mains-protection-package-4189340684e-uk.pdf?rnd=133578854014470000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 549674
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/nsnjtvjv/option-a1-netzschutzpaket-4189340544g-de.pdf?rnd=133578854186600000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 549150
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/1r2jwcg2/option-a4-loss-of-mains-protection-package-4189340691-uk.pdf?rnd=133631926891630000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 325658
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/nc0de4ht/option-a5-directional-over-current-protection-4189340692-uk.pdf?rnd=133631927440700000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 495506
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/2xebf2q4/option-c2-generator-add-on-protection-package-4189340693-es.pdf?rnd=133632606158300000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1014488
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/0cxjqltm/option-c2-generator-add-on-protection-package-4189340693-de.pdf?rnd=133632603874170000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1021138
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/wrqc35ue/option-c2-generator-add-on-protection-package-4189340693-uk.pdf?rnd=133632593689730000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1013209
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/tzzdc4mm/option-d1-voltage-var-cos-phi-control-4189340694-de.pdf?rnd=133578853410270000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 849057
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/hjtd23al/option-d1-voltage-var-cos-phi-control-4189340694-es.pdf?rnd=133578854197170000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 852540
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/euadpz4n/option-d1-voltage-var-cos-phi-control-4189340694h-uk.pdf?rnd=133578854095600000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 843564
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ifzh0bmn/option-e-and-f-analogue-controller-transducer-outputs-4189340681d-uk.pdf?rnd=133578850515230000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 416230
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/tbjblsho/option-e-und-f-analoge-regler-und-messumformerausg-4189340538-de.pdf?rnd=133578853989100000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 493341
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/crdn5gko/option-g9-canshare-4189340747-uk.pdf?rnd=133578853178470000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 755052
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/qmtcw1ih/option-h2-and-h9-modbus-communication-4189340442-uk.pdf?rnd=133578852841870000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 7233347
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/44tbbqd2/option-h3-serial-communication-profibus-dp-4189340443-es.pdf?rnd=134061166335100000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1492697
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/w0sehhmc/option-h3-serial-communication-profibus-dp-4189340443-uk.pdf?rnd=133632597008970000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1718986
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/3qfettn5/option-h5-h7-h12-and-h13-mtu-mdec-adec-j1939-canbus-engine-interface-4189340674-uk.pdf?rnd=133578854286930000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 923882
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/0jhbh53p/option-h8-and-h12-external-io-modules-4189340675g-uk.pdf?rnd=133632597690970000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 822734
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/qfodcm3t/option-m13-ea-erweiterungskarten-7-binaereing-4189340700-de.pdf?rnd=133632604424630000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 326284
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/opae4ahf/option-m13-io-extension-card-7-dig-inputs-4189340700-uk.pdf?rnd=133632597936100000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 323182
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/yfadluom/option-m14-io-extension-card-4-relay-outputs-4189340682-uk.pdf?rnd=133632598066600000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 305754
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/kulduylz/option-m15-ea-erweiterungskarten-4x-4-20-ma-eing-4189340542d-de.pdf?rnd=133632604560800000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 671528
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/equlfe04/option-m15-io-extension-card-4-analogue-inputs-4189340683d-uk.pdf?rnd=133632598265330000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 575556
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/1wmpt0yc/option-m4-engine-control-and-protection-4189340585i-uk.pdf?rnd=133578853797370000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1024682
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/k4cidfdz/option-n-modbus-tcp-ip-4189340701-de.pdf?rnd=133632604874230000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1594608
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/vlkbf1y3/option-n-modbus-tcp-ip-4189340701-uk.pdf?rnd=133632598856730000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1587260
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/bg2nta30/option-x-additional-display-and-operator-panel-4189340702-uk.pdf?rnd=133632599442670000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1037901
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/kxjku3pb/option-x-zusaetzliche-displayeinheit-und-bedientafel-4189340702-de.pdf?rnd=133632605394900000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1049239
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/52bd32ga/ml-2-controller-2d-pdf.pdf?rnd=133627494291970000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 122842
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/e0blafoo/ml-2-controller-3d-pdf.pdf?rnd=133698354405000000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1169024
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/hfrbvbya/general-guidelines-for-commissioning-4189340703-uk.pdf?rnd=133632608465900000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 780259
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/gfllpzaf/parameter-list-4189340580-es.pdf?rnd=133578854057200000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3088347
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/x0xjlzjh/parameter-list-4189340580-uk.pdf?rnd=133578854031500000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1475648
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/5pypduqj/ie-250-marine-product-sheet-4189341407-br.pdf?rnd=134375810627830000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1709960
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/2yej50tx/ie-250-marine-product-sheet-4189341407-uk.pdf?rnd=134236523933400000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2578305
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/uekhd3zs/ie-250-marine-data-sheet-4921240655-br.pdf?rnd=134375823920670000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2890516
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/bvkb5rah/ie-250-marine-data-sheet-4921240655-cn.pdf?rnd=134375686943330000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3075924
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/1svppllw/ie-250-marine-data-sheet-4921240655-de.pdf?rnd=134375831540830000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2890400
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/2pmenq1y/ie-250-marine-data-sheet-4921240655-es.pdf?rnd=134376088737970000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2884417
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/l5khhgr0/ie-250-marine-data-sheet-4921240655-fr.pdf?rnd=134375694488430000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2884603
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/rqhp0vob/ie-250-marine-data-sheet-4921240655-jp.pdf?rnd=134375801762800000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3045820
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/5xmblhpv/ie-250-marine-data-sheet-4921240655-uk.pdf?rnd=134334199751270000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2945085
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/cnjbolnd/ie-250-marine-core-designers-handbook-4189341383-uk.pdf?rnd=134334205878770000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3420309
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/imdlrth1/ie-250-marine-power-management-designers-handbook-4189341396-uk.pdf?rnd=134334208508100000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 5100316
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/v5mjlznr/ie-250-installation-instructions-4189341417-br.pdf?rnd=134381820799600000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 3973273
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/yj4kydew/ie-250-installation-instructions-4189341417-de.pdf?rnd=134381817154170000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 3512127
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/zdglzzgi/ie-250-installation-instructions-4189341417-es.pdf?rnd=134381821371230000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 3527437
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/kzibfxda/ie-250-installation-instructions-4189341417-fr.pdf?rnd=134381819910130000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 3506151
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/odehpdkf/ie-250-installation-instructions-4189341417-uk.pdf?rnd=134405053927570000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 3535030
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/z1ufrlxm/ie-display-operators-manual-4189341416-br.pdf?rnd=134376055255700000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 909899
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/e2bcklux/ie-display-operators-manual-4189341416-de.pdf?rnd=134376087383530000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 906093
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/3kub0ikt/ie-display-operators-manual-4189341416-es.pdf?rnd=134376104915430000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 908813
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/xcedheg4/ie-display-operators-manual-4189341416-fr.pdf?rnd=134375771619800000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 883338
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/osbf35ef/ie-display-operators-manual-4189341416-it.pdf?rnd=134243566064330000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 841543
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/bw4ccr4s/ie-display-operators-manual-4189341416-pl.pdf?rnd=134243566694230000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 861269
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/n1zluq45/ie-display-operators-manual-4189341416-uk.pdf?rnd=134388582306800000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 860208
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/m4xnmdjn/ie-display-operators-manual-4189341416b-cn.pdf?rnd=134412095660170000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 1006110
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/h0anmqfk/omni-codesys-integration-manual-4189341438.pdf?rnd=134169247976130000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 1239057
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/tthingmu/picus-manual-4189341362-br.pdf?rnd=134376056659630000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 3544627
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/uzgjeujy/picus-manual-4189341362-de.pdf?rnd=134376088392570000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 3564738
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/y1dkoeci/picus-manual-4189341362-es.pdf?rnd=134376100664430000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 3543088
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/wu0aehgp/picus-manual-4189341362-fr.pdf?rnd=134375782470300000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 3547418
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/0copth3j/picus-manual-4189341362-it.pdf?rnd=134340101910470000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 3563767
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/bwmh044t/picus-manual-4189341362-uk.pdf?rnd=134376667594670000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 3466599
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/qgpd52q2/abs-25-0278636-1-1-pda-uk.pdf?rnd=133971389543800000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 389329
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/fosa44nk/abs-25-0283426-pda-cybersecurity-uk.pdf?rnd=134000607398630000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 347376
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/sxajtqm3/bv-80121-a1-bv-cybersecurity-uk.pdf?rnd=133971393137030000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1161835
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/fmwcdbcj/bv-80626-b0-bv-uk.pdf?rnd=134164952367870000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1084052
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/1wml3bma/ccs-gb25ptb00024-cyber-security-uk.pdf?rnd=134176113095300000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 406366
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/5yjhr0ty/ce-doc-4910290122-uk.pdf?rnd=133735603001600000&v=9",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 169027
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/sagfw2dc/cnk-ta26269m-cybersecurity-uk.pdf?rnd=134249521423600000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 6938403
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ywflgn4d/cnk-ta26309m-26a025-uk.pdf?rnd=134249526149300000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 343364
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/5ijitfbt/crs-03-002207031515_cyber_security_uk.pdf?rnd=134247949981600000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 614079
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/paxn5ht0/crs_03-002205031915_hardware_uk.pdf?rnd=134247948884330000&v=9",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 638382
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/l2gjmori/crs_03-002205031915_software_uk.pdf?rnd=134247949507630000&v=9",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 617808
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/vv4lbrer/dnv-taa00003fb-uk.pdf?rnd=133755410620030000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 9752531
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/byzbr0cx/dnv-taa00003g3-cybersecurity-uk.pdf?rnd=133771817270970000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 4148732
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/dnphhzry/dnv-taa00003h9-uk.pdf?rnd=133755395678130000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 9287244
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/cniabyhs/iex50-e27-recovery-plan-uk.pdf?rnd=134051773330700000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 180350
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/vkcb0jib/krs-cph06107-ac008-uk.pdf?rnd=134248583362570000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 332263
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/qrbjcxdc/krs-cph06107-cs001-cybersecurity-uk.pdf?rnd=134248550167770000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 303928
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ubzjwwtd/lr-lr2528513ta-cybersecurity-uk.pdf?rnd=133971380261770000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 897865
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/254k5jpn/rina-ele060125xp-001-uk.pdf?rnd=134097591399570000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2348311
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/eqqohsqv/rina-ele060325xp-uk-cyber-security.pdf?rnd=134096555033470000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1144994
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ksccxfs3/ukca-doc-4910290622-uk.pdf?rnd=133743360404600000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 169516
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/yl3m3njl/ul-coc-e339342-20240827-uk.pdf?rnd=133700993161930000&v=9",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 127793
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/vtaghavu/omni-engine-interface-communication-4189341306-uk.pdf?rnd=134347124728770000&v=9",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1473573
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/r04l2lsx/omni-modbus-server-manual-4189341464-uk.pdf?rnd=134226128703930000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 706048
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ofbhyzca/ie-250-base-mounted-with-mio-2d-pdf.pdf?rnd=133807889288770000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 390597
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/uexm15n1/ie-250-base-mounted-with-mio-3d-pdf.pdf?rnd=133807891933300000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 4509611
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/wmnlfo1f/ie-250-base-mounted-without-mio-2d-pdf.pdf?rnd=133807889799670000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 344328
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/rohetmr1/ie-250-base-mounted-without-mio-3d-pdf.pdf?rnd=133807892452900000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 5508882
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/xibkfhh5/ie-250-front-mounted-with-mio-2d-pdf.pdf?rnd=133807880978570000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 423135
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/zjnjrpjp/ie-7-local-display-2d-pdf.pdf?rnd=133819168823300000&v=9",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 686427
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/u2dg2og2/ie-7-local-display-3d-pdf.pdf?rnd=133819168975300000&v=9",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 3055119
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/hehbozvp/gpu-3-gas-data-sheet-4921240399-uk.pdf?rnd=133849527413800000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 659967
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/0fil1xfg/application-notes-separate-synchronisation-relay-4189340622-uk.pdf?rnd=133578853341270000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 531511
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/24gb540q/gpu-3-application-notes-genset-control-and-protection-with-safety-system-4189340620-uk.pdf?rnd=133578853867130000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1530431
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/0euip1qg/gpu-3-and-gpu-3-gas-designers-handbook-4189340584-de.pdf?rnd=133578853844500000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1703302
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/20dpftcx/gpu-3-and-gpu-3-gas-drh-4189340584h-uk.pdf?rnd=133578853128070000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2236275
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/yzhoyfan/profibus-pno_632-1-uk.pdf?rnd=133578850586800000&v=9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 173047
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/v4perapk/type-certificate-4124030048-uk.pdf?rnd=133578851641100000&v=9",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 911017
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/wbzj3t1m/option-m12-ea-erweiterungskarten-13-binaereing-4-relaisausg-4189340699-de.pdf?rnd=133632604322970000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 343951
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/wfgmcp42/option-m12-io-extension-card-13-dig-inputs-4-relay-outputs-4189340699-uk.pdf?rnd=133631923128870000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 340865
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/pulga3nb/parameter-list-4189340581-uk.pdf?rnd=133578853810870000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1416778
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/uufj5vac/ie-350-marine-product-sheet-4189341462-uk.pdf?rnd=134236531975300000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2341844
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/iecfz1vg/ie-350-marine-data-sheet-4921240657-cn.pdf?rnd=134194150197530000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3318500
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/vatpqi45/ie-350-marine-data-sheet-4921240657-de.pdf?rnd=134389600300370000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3275292
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/dmjll2ph/ie-350-marine-data-sheet-4921240657-fr.pdf?rnd=134375707983670000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3273529
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/i04pjcuq/ie-350-marine-data-sheet-4921240657-jp.pdf?rnd=134375803617000000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3443212
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/avkjdkwb/ie-350-marine-data-sheet-4921240657-uk.pdf?rnd=134334202106570000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3255373
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/dkojyxss/ie-350-marine-core-designers-handbook-4189341385-uk.pdf?rnd=134334232154600000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3470676
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/n4kndgzq/ie-350-marine-power-management-designers-handbook-4189341397-uk.pdf?rnd=134334233101630000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 5151336
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/b5sn21ee/ie-350-installation-instructions-4189341436-uk.pdf?rnd=134237559227730000&v=9",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 7823289
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/xeoeup1d/ccs-gb25ptb00023-cyber-security-uk.pdf?rnd=134140758966700000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 406502
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/2ebnavm3/ce-doc-4910290104-uk.pdf?rnd=134126968733170000&v=9",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 169512
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/onsj4nnt/cnk-ta26310m-26a026-uk.pdf?rnd=134249525158600000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354316
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/k5zifs1c/dnv-taa00003fc-uk.pdf?rnd=134100377407270000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 10404251
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/zw3pq5vt/krs-cph06107-ac005-uk.pdf?rnd=134248555275330000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 317200
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/x0lnvzad/lr-lr2024766ta-03-cybersecurity-uk.pdf?rnd=134003195570970000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 939134
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/mucbjgzg/lr-swc-lr23367708ss-02-uk.pdf?rnd=133971369314900000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 781266
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/5s3pymf4/rina-ele060125xp-uk.pdf?rnd=134408586474270000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2368070
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/duqb1yxp/ukca-doc-4910290604-uk.pdf?rnd=133743358663030000&v=9",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 170092
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/qubdfdng/ul-coc-e314309-20140627-ul-listed-2025-05-uk.pdf?rnd=134106233026370000&v=9",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 377197
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/iban3rwl/ul-coc-e339342-20140927-ul-listed-2025-11-uk.pdf?rnd=134106235302800000&v=9",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 374937
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/bxrmilyx/series-600-plc-racks-data-sheet-4921240694-uk.pdf?rnd=134309931451300000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3065944
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/aj3kcg2c/agc-150-engine-drive-data-sheet-4921240617-br.pdf?rnd=134375814747170000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 787209
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/tyrfmolr/agc-150-engine-drive-data-sheet-4921240617-de.pdf?rnd=134375786750130000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 787000
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/efmnktt4/agc-150-engine-drive-data-sheet-4921240617-es.pdf?rnd=134057870672870000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 986548
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/kael2sbr/agc-150-engine-drive-data-sheet-4921240617-fr.pdf?rnd=134375650291400000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 809643
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/h43dmlbo/agc-150-engine-drive-data-sheet-4921240617-uk.pdf?rnd=134122545921130000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 787555
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/nboadmj5/agc-150-remote-display-data-sheet-4921240616-br.pdf?rnd=134375816905730000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 687807
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/1bmnm1wv/agc-150-remote-display-data-sheet-4921240616-de.pdf?rnd=134375789670430000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 691879
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/3sthkow0/agc-150-remote-display-data-sheet-4921240616-es.pdf?rnd=134376067791700000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 689665
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/qngkeeby/agc-150-remote-display-data-sheet-4921240616-fr.pdf?rnd=134375644517900000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 712016
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/at4o5fft/agc-150-remote-display-data-sheet-4921240616-uk.pdf?rnd=134002308382300000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 668866
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/hayh3gn4/iom-200-data-sheet-4921240366-es.pdf?rnd=134060367488230000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 358752
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/t5zl1izy/agc-150-engine-drive-designers-handbook-4189341308-br.pdf?rnd=134412111703670000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2185043
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/pvrjokkm/agc-150-engine-drive-designers-handbook-4189341308-cn.pdf?rnd=134412055950870000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2381424
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/n03jxlwt/agc-150-engine-drive-designers-handbook-4189341308-de.pdf?rnd=134412109936800000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2185043
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/5jqeb5x2/agc-150-engine-drive-designers-handbook-4189341308-uk.pdf?rnd=134021446193870000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2121754
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/i5fj0s0u/agc-150-and-asc-150-installation-instructions-4189341185-br.pdf?rnd=134057828968230000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1757566
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/bb0lchgp/agc-150-and-asc-150-installation-instructions-4189341185-cn.pdf?rnd=134096743213930000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1906770
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/b5vhulc4/agc-150-and-asc-150-installation-instructions-4189341185-de.pdf?rnd=134057826225500000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1754694
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/asmo2kor/agc-150-and-asc-150-installation-instructions-4189341185-es.pdf?rnd=134057830385200000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1754935
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/bg4pq1nt/agc-150-and-asc-150-installation-instructions-4189341185-fr.pdf?rnd=134057824583130000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1752674
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/4b0em54c/agc-150-and-asc-150-installation-instructions-4189341185-ko.pdf?rnd=133578853919270000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1051839
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/q4tdla2a/agc-150-and-asc-150-installation-instructions-4189341185-uk.pdf?rnd=134402720802700000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1185513
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/c4dhc0wr/agc-150-and-asc-150-installation-instructions-4189341185-vi.pdf?rnd=133578853876370000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1007909
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/b3xfkyk0/agc-150-engine-drive-operators-manual-4189341305-cn.pdf?rnd=134375744626170000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1170117
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/dd4ibyve/agc-150-engine-drive-operators-manual-4189341305-de.pdf?rnd=134376067309430000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1045315
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/sfigtgwr/agc-150-engine-drive-operators-manual-4189341305-fr.pdf?rnd=134375755332300000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1043847
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/gxifhohl/agc-150-engine-drive-operators-manual-4189341305-uk.pdf?rnd=134164187324000000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1038103
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/cj3hxmwj/type-certificate-agc-150-4124030088.pdf?rnd=133578853332300000&v=9",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 103862
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/q2ee1d0t/ukca-doc-4910290615-uk.pdf?rnd=133578853000700000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 203467
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/tcdpp3fy/ul-coc-e339342-20191121-ul-recognized-2021-09-uk.pdf?rnd=134100108840300000&v=9",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 167213
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/w25puznj/agc-150-modbus-server-user-manual-4189341435-uk.pdf?rnd=134263396531900000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 555088
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ukulz4yr/agc-150-2d-pdf.pdf?rnd=133987733967370000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 156177
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/cvvpvesq/agc-150-3d-pdf.pdf?rnd=133621448837770000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2580382
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/qc5htrru/dlq72-dlq96-dlq144-dlq192-data-sheet-4921250014-uk.pdf?rnd=133578852409300000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2002706
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/grjnmwez/dlq72-dlq96-dlq144-dlq192-data-sheet-4921250015-de.pdf?rnd=133578852453370000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1202557
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/3s4nam1l/dlq72-dlq96-dlq144-installation-instructions-4189340162-dk.pdf?rnd=133578852547770000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 498028
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/hyonr5le/dlq72-dlq96-dlq144-installation-instructions-4189340162-uk.pdf?rnd=133578852816100000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 498074
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/5x2bkts5/dlq72-dlq96-dlq144-installation-instructions-4189340162-de.pdf?rnd=133578852224400000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 502986
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ywnpsjev/ccs-gb09t00016-03-uk.pdf?rnd=133578851186600000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1855885
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/xgbpes4w/dlq_dlqa_dlqw-green-passport-41000001a-mepc-197-62.pdf?rnd=133578851405000000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 380082
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ytljhsrk/type-certificate-4124010006-uk.pdf?rnd=133578852074070000&v=9",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 253082
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ykypvftm/dlq72-dlq96-dlq144-change-of-scale-8888888881dlq-uk.pdf?rnd=133578852671270000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 861881
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/2flnepz2/dlqa96-dlq1a44-data-sheet-4921250055-uk.pdf?rnd=133578851562670000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1450971
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/giypcsfn/dlqa96-dlqa144-installation-instructions-4189350016-uk.pdf?rnd=133578851746270000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 189549
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/d0bi5xfx/doc-4910290049-uk.pdf?rnd=133578851327900000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1316202
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/vs2ad4nz/type-certificate-4124040015-uk.pdf?rnd=133578851522230000&v=9",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 363688
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/jiukhjvj/agc-150-generator-product-sheet-4189341400-uk.pdf?rnd=134279792341600000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 289743
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/t02fed5x/agc-150-generator-mains-btb-data-sheet-4921240618-br.pdf?rnd=134060349076700000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1221351
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/j3nnnvfr/agc-150-generator-mains-btb-data-sheet-4921240618-de.pdf?rnd=134060349835800000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1219091
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/o3bn3xtw/agc-150-generator-mains-btb-data-sheet-4921240618-es.pdf?rnd=134060350904330000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/hlnjs543/agc-150-generator-mains-btb-data-sheet-4921240618-fr.pdf?rnd=134060351856900000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/s4od5hvz/agc-150-generator-mains-btb-data-sheet-4921240618-uk.pdf?rnd=134407868260430000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/fglmlbyz/agc-150-generator-mains-btb-designers-handbook-4189341307-br.pdf?rnd=134060396361930000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/q1plhfmk/agc-150-generator-mains-btb-designers-handbook-4189341307-cn.pdf?rnd=134096734686230000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/hqpb4zsb/agc-150-generator-mains-btb-designers-handbook-4189341307-de.pdf?rnd=134060352743330000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/y4sgwxqv/agc-150-generator-mains-btb-designers-handbook-4189341307-uk.pdf?rnd=133699276475000000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/sakciybf/agc-150-generator-mains-btb-operators-manual-4189341312-br.pdf?rnd=134060340421230000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/d0mpaovv/agc-150-generator-mains-btb-operators-manual-4189341312-cn.pdf?rnd=134375748879470000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/rfsbo02f/agc-150-generator-mains-btb-operators-manual-4189341312-de.pdf?rnd=134376072372430000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/yfdhyk3n/agc-150-generator-mains-btb-operators-manual-4189341312-fr.pdf?rnd=134375759934500000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/fsoojuz1/agc-150-generator-mains-btb-operators-manual-4189341312-uk.pdf?rnd=134193659921000000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/i3jeriba/power-supply-product-sheet-4189320061-uk.pdf?rnd=133661825394630000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/hxphncyk/dlqw72-dlqw96-data-sheet-4921250050-uk.pdf?rnd=133578852036530000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/wwhfy5lb/dlqw72-dlqw96-data-sheet-4921250051-de.pdf?rnd=133578852144600000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/fzxcozf3/dlqw72-dlqw96-installation-instructions-4189340224-dk.pdf?rnd=133578852235730000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/swxpr55a/dlqw72-dlqw96-installation-instructions-4189340224-uk.pdf?rnd=133578852433170000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/zwcp0unl/dlqw72-dlqw96-installation-instructions-4189340224-de.pdf?rnd=133578851024670000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/lxgdxrmn/doc-4910290035-uk.pdf?rnd=133578851947170000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/vyabvi0q/type-certificate-4124040011-uk.pdf?rnd=133578851803700000&v=9",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ykcog3ea/agc-150-engine-drive-marine-data-sheet-4921240621-br.pdf?rnd=134060329522830000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/o5ylznay/agc-150-engine-drive-marine-data-sheet-4921240621-de.pdf?rnd=134060330481100000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/jocdnlhy/agc-150-engine-drive-marine-data-sheet-4921240621-es.pdf?rnd=134060331407570000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/po2byliu/agc-150-engine-drive-marine-data-sheet-4921240621-fr.pdf?rnd=134060335584400000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/aqvjgzx5/agc-150-engine-drive-marine-data-sheet-4921240621-uk.pdf?rnd=134124370334130000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/2k4nrvh4/agc-150-marine-engine-drive-designers-handbook-4189341442-uk.pdf?rnd=134021449345200000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/5nhirjf1/agc-150-engine-drive-marine-operators-manual-4189341316-cn.pdf?rnd=134375745824970000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/wxlh0pef/agc-150-engine-drive-marine-operators-manual-4189341316-de.pdf?rnd=134376063505470000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/eu1hmiyk/agc-150-engine-drive-marine-operators-manual-4189341316-fr.pdf?rnd=134375758216670000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ppffrhez/agc-150-engine-drive-marine-operators-manual-4189341316-uk.pdf?rnd=134164188762430000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/3aqdtsc3/dnv-taa000038d-uk.pdf?rnd=133578852700530000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/xqjhavr4/acm32-data-sheet-4921240635-uk.pdf?rnd=134267626862430000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/hk4jhq1d/racks-r41-r71-data-sheet-4921240646-uk.pdf?rnd=134267635025930000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/qmbgtlbi/agc-150-generator-marine-stand-alone-data-sheet-4921240622-br.pdf?rnd=134060353798830000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/0wtipc5b/agc-150-generator-marine-stand-alone-data-sheet-4921240622-de.pdf?rnd=134060354627270000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/5tifkmkm/agc-150-generator-marine-stand-alone-data-sheet-4921240622-es.pdf?rnd=134060355275700000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/fw0bwsjc/agc-150-generator-marine-stand-alone-data-sheet-4921240622-fr.pdf?rnd=134060356003470000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/cxlintrf/agc-150-marine-generator-stand-alone-data-sheet-4921240622-uk.pdf?rnd=134153764078030000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/odrgresm/agc-150-stand-alone-designers-handbook-4189341315-uk.pdf?rnd=133699281364730000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/r5gobrpf/agc-150-generator-marine-stand-alone-operators-manual-4189341314-cn.pdf?rnd=134375751370730000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/cntdb0zd/agc-150-generator-marine-stand-alone-operators-manual-4189341314-de.pdf?rnd=134376074625170000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/n02igfom/agc-150-generator-marine-stand-alone-operators-manual-4189341314-fr.pdf?rnd=134375761949670000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/b0fkn42r/agc-150-generator-marine-stand-alone-operators-manual-4189341314-uk.pdf?rnd=134164186960230000&v=9",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/jciktptv/acm31-data-sheet-4921240634-uk.pdf?rnd=134327218563570000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/o3ajr5zn/eim31-data-sheet-4921240636-uk.pdf?rnd=134267627705870000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/rfed1mve/gam31-data-sheet-4921240637-uk.pdf?rnd=134267631302170000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/ft3a4dsp/gam32-data-sheet-4921240638-uk.pdf?rnd=134267632038570000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/o2udltna/iom31-data-sheet-4921240639-uk.pdf?rnd=134267628466370000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/eb2hjfh0/iom32-data-sheet-4921240640-uk.pdf?rnd=134267629072070000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/y1ul53et/iom33-data-sheet-4921240641-uk.pdf?rnd=134267629667800000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/lbbnegj4/iom34-data-sheet-4921240642-uk.pdf?rnd=134267630230330000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/x3qk5zo1/psm31-data-sheet-4921240643-uk.pdf?rnd=134267633575100000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/2dhbvocu/psm32-data-sheet-4921240644-uk.pdf?rnd=134267634196170000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/uownlqzb/pcm33-data-sheet-4921240654-uk.pdf?rnd=134267632992830000&v=9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 6,
+ "samples": [
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/y13nnhu3/ie-150-marine-product-sheet-4189341444a-br.pdf?rnd=134204009425300000&v=9",
+   "kind": "to-may",
+   "from": "https://www.deif.com/documentation/ie-150-marine",
+   "size": 192995,
+   "pages": 2,
+   "producer": "Antenna House PDF Output Library 6.6.1307 (Linux64)",
+   "creator": "AH XSL Formatter V6.6 R1 for Linux64 : 6.6.1.34539 (2018/08/29 13:12JST)",
+   "fonts": 4,
+   "chars": 5662,
+   "perPage": 2831,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Antenna House PDF Output Library  (Linux",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/pyynzkwf/ie-150-marine-product-sheet-4189341444a-cn.pdf?rnd=134193417298430000&v=9",
+   "kind": "to-may",
+   "from": "https://www.deif.com/documentation/ie-150-marine",
+   "size": 268109,
+   "pages": 2,
+   "producer": "Antenna House PDF Output Library 6.6.1307 (Linux64)",
+   "creator": "AH XSL Formatter V6.6 R1 for Linux64 : 6.6.1.34539 (2018/08/29 13:12JST)",
+   "fonts": 5,
+   "chars": 1791,
+   "perPage": 896,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "breaker",
+    "fuel_100",
+    "voltage",
+    "current",
+    "brand"
+   ],
+   "layout": {
+    "keys": [
+     "breaker",
+     "fuel",
+     "gov",
+     "current",
+     "voltage"
+    ],
+    "producer": "Antenna House PDF Output Library  (Linux",
+    "sig": "99455c7d"
+   }
+  },
+  {
+   "url": "https://deif-cdn-umbraco.azureedge.net/media/hs2a2v2c/application-notes-getting-started-usw-3x-4189341454-uk.pdf?rnd=134160864696070000&v=9",
+   "kind": "khac",
+   "from": "https://www.deif.com/documentation/ie-150-marine",
+   "size": 748779,
+   "pages": 18,
+   "producer": "Antenna House PDF Output Library 6.6.1307 (Linux64)",
+   "creator": "AH XSL Formatter V6.6 R1 for Linux64 : 6.6.1.34539 (2018/08/29 13:12JST)",
+   "fonts": 6,
+   "chars": 15559,
+   "perPage": 864,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [
+     "start",
+     "ip",
+     "controller"
+    ],
+    "producer": "Antenna House PDF Output Library  (Linux",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.deif.com/land-power/the-agc-150-series",
+   "name": "The AGC 150 series",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "battery",
+    "phases",
+    "made_in",
+    "breaker"
+   ]
+  },
+  {
+   "url": "https://www.deif.com/documentation/ie-150-marine",
+   "name": "Documentation for iE 150 Marine",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "battery",
+    "phases",
+    "standards",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://www.deif.com/products/hmi-control-panels/agi-400-advanced-graphical-interface",
+   "name": "AGI 400",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "battery",
+    "phases",
+    "breaker",
+    "standards",
+    "power",
+    "ambient",
+    "made_in"
+   ]
+  }
+ ],
+ "status": {
+  "200": 611,
+  "404": 7
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 6,
+ "productFieldPages": {
+  "voltage": 35,
+  "battery": 35,
+  "phases": 35,
+  "made_in": 35,
+  "breaker": 15,
+  "standards": 10,
+  "power": 23,
+  "ambient": 7,
+  "frequency": 21,
+  "power_factor": 2,
+  "fuel_100": 7,
+  "current": 17,
+  "dimensions": 16,
+  "load_step": 1,
+  "overload": 3
+ },
+ "stopped": false,
+ "minutes": 23,
+ "done": true
+}

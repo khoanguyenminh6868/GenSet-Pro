@@ -1,0 +1,138 @@
+{
+ "id": "sevenpower-chengdu",
+ "at": "2026-12-12T16:50:17.719Z",
+ "sites": [
+  "https://www.gas-chp.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.gas-chp.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 357,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 222,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 136,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.gas-chp.com/sale-12669844-3-phase-natural-gas-combined-heat-and-power-machine-60hz-40kw-ce-approved.html",
+   "name": "3 Phase Natural Gas Combined Heat And Power Machine 60Hz 40KW CE Approved",
+   "rows": 31,
+   "matched": false,
+   "fields": [
+    "frequency",
+    "phases",
+    "standards",
+    "brand",
+    "made_in",
+    "genset_type",
+    "fuel",
+    "power_factor",
+    "voltage",
+    "battery",
+    "breaker",
+    "power",
+    "dimensions",
+    "weight",
+    "fuel_100",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.gas-chp.com/sale-13537329-20kw-chp-biogas-power-generator-with-silent-soundproof-canopy.html",
+   "name": "20kw CHP Biogas Power Generator With Silent Soundproof Canopy",
+   "rows": 31,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "brand",
+    "made_in",
+    "standards",
+    "fuel",
+    "frequency",
+    "fuel_100",
+    "power",
+    "voltage",
+    "dimensions",
+    "weight",
+    "noise",
+    "phases"
+   ]
+  },
+  {
+   "url": "https://www.gas-chp.com/sale-14402276-biogas-chp-bhkw-30kw-40kva-ce-certified-for-heating-hot-water-farm-power-supply.html",
+   "name": "Biogas CHP BHKW 30KW 40KVA CE Certified For Heating Hot Water Farm Power Supply",
+   "rows": 31,
+   "matched": false,
+   "fields": [
+    "power",
+    "standards",
+    "brand",
+    "made_in",
+    "frequency",
+    "genset_type",
+    "fuel",
+    "power_factor",
+    "voltage",
+    "dimensions",
+    "weight",
+    "fuel_100",
+    "noise",
+    "phases"
+   ]
+  }
+ ],
+ "status": {
+  "200": 357
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 5,
+ "webNewExamples": [
+  "DBA7M",
+  "CO5O2",
+  "STANDARDTYPEDBA7M",
+  "NOISELEVEL1METER",
+  "STANDARDTYPEDBA1M"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "frequency": 216,
+  "phases": 166,
+  "standards": 218,
+  "brand": 207,
+  "made_in": 215,
+  "genset_type": 202,
+  "fuel": 206,
+  "power_factor": 51,
+  "voltage": 209,
+  "battery": 44,
+  "breaker": 9,
+  "power": 207,
+  "dimensions": 133,
+  "weight": 134,
+  "fuel_100": 154,
+  "noise": 169,
+  "fuel_75": 24,
+  "fuel_50": 24,
+  "overload": 34,
+  "ambient": 38,
+  "current": 3
+ },
+ "stopped": false,
+ "minutes": 9,
+ "done": true
+}

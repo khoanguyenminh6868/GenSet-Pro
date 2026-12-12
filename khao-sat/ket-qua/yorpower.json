@@ -1,0 +1,392 @@
+{
+ "id": "yorpower",
+ "at": "2026-12-12T16:59:13.574Z",
+ "sites": [
+  "https://www.yorpower.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.yorpower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 288,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 133,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 8,
+ "pdf": [
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2024/06/Terms-Conditions-of-Sale.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 279233
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2025/05/Terms-Conditions-for-the-supply-of-Goods-and-Services-May-2025.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 280930
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2024/06/Terms-Conditions-for-Hire.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 282811
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2023/05/YorPower-Tank-Specification-Generic-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 657312
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2024/06/YADIS1400.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 241173
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2024/06/YADIS1800.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 241186
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2024/06/YADIS2500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 134028
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2024/06/YADIS3600.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 135424
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2024/06/YADIS5000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 135845
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2024/06/YADIS6000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 136048
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2024/06/YADIS10000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 135716
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2026/03/Service-Partner-Certificate-YorPower-1.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 801730
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2025/07/YXP60RSC-RS-TAL.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 439175
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2025/09/YP-Stock-List-17.09.25-pricing.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 197069
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2025/07/YTP9RS-YTP9RSC-UK.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 594303
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2019/08/YCAT400RSC.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 262053
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2025/07/YXP1000RSC-RS-TAL-Containerised.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 578555
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2025/07/YTP1250RS-YTP1250RSC-Export.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 369535
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2025/07/C220-D5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 218274
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2021/09/YorPower_Catalogue-5.2KVA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 3817974
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2021/09/YorPower_Catalouge_6.2KVA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 476860
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2024/10/YP-Defence-GT.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 450080
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2025/07/YXP60RSC-RS-TAL.pdf",
+   "kind": "to-may",
+   "from": "https://yorpower.com/product/60kva-diesel-generator/",
+   "size": 439175,
+   "pages": 2,
+   "producer": "Canva",
+   "creator": "Canva",
+   "fonts": 14,
+   "chars": 2402,
+   "perPage": 1201,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "frequency",
+    "phases",
+    "power_factor",
+    "power",
+    "overload",
+    "tank",
+    "breaker",
+    "battery",
+    "genset_type",
+    "voltage",
+    "standards",
+    "brand",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "dimensions",
+    "weight",
+    "noise"
+   ],
+   "layout": {
+    "keys": [
+     "pf",
+     "ip",
+     "coolant",
+     "oil",
+     "speed",
+     "bore",
+     "cyl",
+     "asp",
+     "compr",
+     "disp",
+     "gov",
+     "cooling"
+    ],
+    "producer": "Canva",
+    "sig": "2058ae46"
+   }
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2025/07/YTP9RS-YTP9RSC-UK.pdf",
+   "kind": "to-may",
+   "from": "https://yorpower.com/product/9kva-silent-perkins-generator/",
+   "size": 594303,
+   "pages": 2,
+   "producer": "Canva",
+   "creator": "Canva",
+   "fonts": 14,
+   "chars": 2506,
+   "perPage": 1253,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "frequency",
+    "phases",
+    "power_factor",
+    "power",
+    "overload",
+    "tank",
+    "breaker",
+    "battery",
+    "genset_type",
+    "brand",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "voltage",
+    "weight",
+    "noise"
+   ],
+   "layout": {
+    "keys": [
+     "pf",
+     "ip",
+     "gov",
+     "coolant",
+     "oil",
+     "speed",
+     "airflow",
+     "cyl",
+     "asp",
+     "disp",
+     "cooling",
+     "wires"
+    ],
+    "producer": "Canva",
+    "sig": "d4266c62"
+   }
+  },
+  {
+   "url": "https://yorpower.com/wp-content/uploads/2021/09/YorPower_Catalogue-5.2KVA.pdf",
+   "kind": "catalogue",
+   "from": "https://yorpower.com/diesel-generators/generators-for-export/asia/",
+   "size": 3817974,
+   "pages": 1,
+   "producer": "Adobe Photoshop for Windows -- Image Conversion Plug-in",
+   "creator": "Microsoft® Word 2010 Trial",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe Photoshop for Windows -- Image Con",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://yorpower.com/product/25kva-cummins-diesel-generator-c/",
+   "name": "25kVA Cummins Diesel Generator (C)",
+   "rows": 9,
+   "matched": false,
+   "fields": [
+    "power",
+    "dimensions",
+    "tank",
+    "noise",
+    "weight",
+    "fuel",
+    "phases",
+    "frequency"
+   ]
+  },
+  {
+   "url": "https://yorpower.com/product/60kva-diesel-generator/",
+   "name": "60kVA Diesel Generator",
+   "rows": 8,
+   "matched": false,
+   "fields": [
+    "power",
+    "dimensions",
+    "tank",
+    "genset_type",
+    "noise",
+    "weight",
+    "fuel",
+    "phases",
+    "frequency"
+   ]
+  },
+  {
+   "url": "https://yorpower.com/product/9kva-silent-perkins-generator/",
+   "name": "9kVA Silent Perkins Generator",
+   "rows": 8,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "dimensions",
+    "tank",
+    "noise",
+    "weight",
+    "fuel",
+    "phases",
+    "frequency"
+   ]
+  }
+ ],
+ "status": {
+  "200": 288,
+  "404": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 133,
+  "dimensions": 133,
+  "tank": 133,
+  "noise": 13,
+  "weight": 77,
+  "fuel": 62,
+  "phases": 16,
+  "frequency": 46,
+  "genset_type": 57,
+  "voltage": 1,
+  "brand": 125,
+  "fuel_75": 1,
+  "fuel_100": 5
+ },
+ "stopped": false,
+ "minutes": 8,
+ "done": true
+}

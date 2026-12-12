@@ -1,0 +1,128 @@
+{
+ "id": "jinlongteng-fujian",
+ "at": "2026-12-12T14:42:05.207Z",
+ "sites": [
+  "https://www.jlt-power.com/"
+ ],
+ "models": 50,
+ "have": {
+  "model": 50,
+  "power": 50,
+  "frequency": 50,
+  "dimensions": 50,
+  "weight": 50,
+  "fuel_100": 5
+ },
+ "perSite": [
+  {
+   "site": "https://www.jlt-power.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 53,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 28,
+ "productPagesMatched": 6,
+ "ourModelsOnWeb": 50,
+ "tablePages": 15,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.jlt-power.com/products/1000kva/800kw-silent-diesel-generators-powered-by-cummins.html",
+   "name": "1000kVA/800kW silent diesel generators powered by cummins",
+   "rows": 64,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "frequency",
+    "voltage",
+    "phases",
+    "weight",
+    "fuel_100",
+    "tank"
+   ]
+  },
+  {
+   "url": "https://www.jlt-power.com/products/2200kva/1760kw-standby-power-open-type-industrial-diesel-generator-set-powered-by-cummins.html",
+   "name": "2200kVA/1760kw standby power open type industrial diesel generator set powered by Cummins",
+   "rows": 64,
+   "matched": true,
+   "fields": [
+    "power",
+    "brand",
+    "genset_type",
+    "made_in",
+    "frequency",
+    "voltage",
+    "phases",
+    "weight",
+    "fuel_100",
+    "tank"
+   ]
+  },
+  {
+   "url": "https://www.jlt-power.com/products/800kva/640kw-power-generator-silent-diesel-generator-set-powered-by-cummins.html",
+   "name": "800kVA/640kW power Generator Silent Diesel Generator Set Powered by Cummins",
+   "rows": 64,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "frequency",
+    "voltage",
+    "phases",
+    "weight",
+    "fuel_100",
+    "tank"
+   ]
+  }
+ ],
+ "status": {
+  "200": 53
+ },
+ "refusals": [],
+ "robotsSkipped": 1,
+ "webNewCodes": 70,
+ "webNewExamples": [
+  "JC28",
+  "JC33",
+  "JC41",
+  "JC55",
+  "JC66",
+  "JC80",
+  "JC94",
+  "JC110",
+  "JC124",
+  "JC150",
+  "JC165",
+  "JC206"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 28,
+  "power": 28,
+  "frequency": 26,
+  "voltage": 26,
+  "phases": 22,
+  "weight": 25,
+  "fuel_100": 16,
+  "tank": 19,
+  "brand": 1,
+  "made_in": 17,
+  "noise": 11,
+  "fuel": 7,
+  "dimensions": 10,
+  "overload": 5
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}
