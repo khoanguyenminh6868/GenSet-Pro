@@ -5,18 +5,16 @@
   "Bản trần" → **"Máy trần"**, "Bản vỏ (cách âm)" → **"Máy có vỏ giảm thanh"**, "Không ghi bản" → **"Không ghi máy trần hay máy có vỏ giảm thanh"**;
   ghi chú thiếu "nguồn không ghi máy trần hay máy có vỏ giảm thanh" (tab Tổ máy, hồ sơ NCC, `spec-std.js`); lý do "Code chưa so" của Gợi ý cấu hình
   ("là số của máy trần" / "là số của máy có vỏ giảm thanh" thay chữ khoá trơ "bản open" / "bản enclosed"). Khoá dữ liệu `open` / `enclosed` và chữ nguồn không đổi.
-- **PR 2 #1519** (nháp, nhánh `claude/vo-giam-thanh-doc`, SHA e1ca77ed = c795a6f5 + gộp main e17f3b17; CI suppliers / web / spec-diff / server xanh):
+- **PR 2 #1519** (nháp, nhánh `claude/vo-giam-thanh-doc`, SHA fd7ba67b = c795a6f5 + gộp main fae41787 + nhãn genset_type; CI suppliers / web / spec-diff / server xanh):
   đọc 4 bố cục bằng danh sách TƯỜNG MINH `ENC_LAYOUTS`, chỉ thêm `encSpecs` (bản chuẩn). Bản chuẩn: **1.650 giá trị thêm, 0 mất**, 40 giá trị cũ
   đổi (39 kích thước chỉ thêm `enclosure: open`, 1 khối lượng giữ số, đổi `src` sang dòng sớm hơn ghi cùng số); 9.886 / 9.890 doc y hệt; model có đủ
   hai bản **2.347 → 2.743** (shunfeng +71, rise +33, long-gen +30, xinhengxin +262). Truy nguồn 1.650 / 1.650 đúng ô, đúng tiêu đề.
-- **PR 3 #1520** (nháp, nhánh `claude/vo-giam-thanh-goi-y`, SHA 393a37a0, **xếp trên #1519**: base = nhánh PR 2; CI suppliers / server xanh): `khoaRules` so khối lượng /
+- **PR 3 #1520** (nháp, nhánh `claude/vo-giam-thanh-goi-y`, SHA f75998a8 (mã 393a37a0 + gộp nhánh PR 2), **xếp trên #1519**: base = nhánh PR 2; CI suppliers / server xanh): `khoaRules` so khối lượng /
   kích thước / độ ồn với ĐÚNG bản HSMT đòi; nguồn chỉ có số bản kia → "xác nhận khi đặt hàng", không mượn số. **Top 30 do-gop main ↔ nhánh: 1.016 / 1.016
   lượt giống từng byte** (892 gói, cùng bidhist + cn, 0 lỗi): không dòng vào / ra / đổi hạng (`candidates` không đọc ba trường này; `khoaRules` chạy sau agent).
 
 **Câu cần Khoa quyết (kèm đề xuất):**
-1. Nhãn trường `genset_type` "Loại máy (trần / vỏ cách âm, cố định / di động)" (tên trường trong `spec-fields.json`, tab Tổ máy hiện y chữ này) CHƯA đổi:
-   nó là bản sao `spec-fields.json` (test so), tệp đó dùng chung cho bộ tìm giá trị một nguồn. Đề xuất: đổi thành "Loại máy (máy trần / máy có vỏ giảm thanh,
-   cố định / di động)" ở cả hai nơi trong một PR nhỏ riêng nếu Khoa muốn; hiện trường này 0 giá trị trên màn.
+1. ~~Nhãn `genset_type`~~ ĐÃ LÀM (Khoa duyệt qua điều phối 12/12): "Loại máy (máy trần / máy có vỏ giảm thanh, cố định / di động)" ở `spec-fields.json` + `web/to-may.js`, commit riêng fd7ba67b trong #1519; bộ tìm giá trị một nguồn chỉ dùng id / key / type, không dùng chữ nhãn; doc bản chuẩn không chứa nhãn (hash không đổi).
 2. shunfeng n101 SV500: ô khối lượng máy trần "41149" kg (máy có vỏ 6480, SV450 cùng bảng 3555): gần như chắc gõ thừa số. Giá trị MỚI do PR 2 đưa vào
    bản chuẩn (chữ nguồn đúng là 41149). Đề xuất: ngoại lệ dòng `dropspec` weight riêng dòng này (`encLayouts` tôn trọng `ROW_EXCEPTIONS`), không sửa số.
 3. Ô container: shunfeng SP-480…SP-1364 ô kích thước máy có vỏ "20′/40′标准集装箱" không đọc, nhưng khối lượng cùng tiêu đề "静音机组…重量" (7.848–17.520 kg)
