@@ -340,6 +340,17 @@ export const basisOfLine = (L, i) => {
   const t = ctx.map((_, k) => ctx.slice(ctx.length - 1 - k).join(" ")).find(has) || "";
   return BASIS_BRAND.test(t) && !BASIS_ORIGIN.test(t) ? "brand" : "origin";
 };
+const GROUP_PART = /động cơ|engine|đầu phát|củ phát|alternator|(bộ|bảng|hệ thống|màn hình) điều khiển|controller|control (panel|module)|tổ máy|máy phát điện|genset|generator set/gi;
+// "engine" / "genset" / "other" (alternator or controller) by the part named nearest before the G7 / G20 of the line; null
+// when the label names none. A label naming the engine anywhere before the group is the engine's ("Động cơ, đầu phát, bộ
+// điều khiển có xuất xứ G7").
+export function partOfGroupLine(l) {
+  const g = String(l || "").search(/\bG\s?-?(7|20)\b/), head = g < 0 ? "" : l.slice(0, g);
+  if (/động cơ|engine/i.test(head)) return "engine";
+  const all = [...head.matchAll(GROUP_PART)];
+  if (!all.length) return null;
+  return /tổ máy|máy phát điện|genset|generator set/i.test(all[all.length - 1][0]) ? "genset" : "other";
+}
 export function originOfHsmt(text) {
   let bestG = null, bestP = null, whole = false, kinds = new Set();
   const L = String(text ?? "").split("\n").map((x) => x.replace(/\s+/g, " ").trim());
@@ -350,6 +361,11 @@ export function originOfHsmt(text) {
     // origin here picks the engine, so it is not one.
     const near = [L[i - 1], l].join(" ");
     if (/b[ảa]ng điều khiển|b[ộo] điều khiển|controller|đầu phát|alternator|vật tư|phụ tùng|linh kiện/i.test(near) && !/động cơ|tổ máy|máy phát điện|engine|genset|hàng hóa|thương hiệu/i.test(near)) return;
+    // Each part its own group (Khoa 12/12/2026: "nếu động cơ và đầu phát yêu cầu khác nhau thì phải tách ra thành 2 yêu cầu"):
+    // a line whose label names the alternator or the controller nearest the group, and no engine, is that part's group, not
+    // the engine's, even with "thương hiệu" in it ("4.2 Thương hiệu bộ điều khiển: EU/G7" beside "2.2 Thương hiệu động
+    // cơ: G7", IB2600309163: the engine was filtered by G7 + EU). madeChecks reads each part's group from its own line.
+    if (partOfGroupLine(l) === "other") return;
     const group = /\bG\s?-?20\b/.test(l) ? "g20" : "g7";
     // EU on the line, or on the cell's other line: the next one when this one ends with a comma / "hoặc" or the next is
     // only that word; the one before when it ends so ("Các nước EU," / "G7").
