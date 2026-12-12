@@ -1,0 +1,208 @@
+          Function Contrast for PAUWAY AUTO MAINS (UTILITY) FAILURE CONTROL MODULES
+
+                         Modules      PEC4.52         PEC4.62         PEC6.02         PEC6.12  PEC7.32   PEC7.42
+
+Features
+
+          Display language            Large back-lit  Large back-lit  Large back-lit     18        18        18
+                                       icon display    icon display    icon display       2         7         7
+          Languages can be stored in                                                     ■         ■         ■
+          the module                          -               -               -           -        ■         ■
+                                                             ■               ■           ■         ■         ■
+          Front panel configuration   ■                       -               -          ■         ■         ■
+                                                             ■               ■        ■ (100)  ■ (1024)  ■ (1024)
+          3 level permissions via Front panel edit -          -               -          ■         ■         ■
+                                                              -               -          ■         ■         ■
+          PIN protection              ■                                                  ■         ■         ■
+                                                                                          -        ■         ■
+          Customisable power up text and images -                                         -        ■         ■
+                                                                                          -        ■         ■
+          Integral PLC editor         -                                                  ■         ■         ■
+                                                                                         ■         ■         ■
+          Power save mode             ■               ■               ■                   -        ■         ■
+                                                                                         ■*        ■         ■
+          Supports escape mode        -               -               -                 ■**       ■**        ■
+                                                                                       ■***      ■***        ■
+          Fast Loading Feature        ■               ■               ■                  ■         ■         ■
+                                                                                         ■         ■         ■
+          Redundant Feature           -               -               -                  ■         ■         ■
+                                                                                         ■         ■         ■
+          Dual Mutual standby         -               -               -                   4         6         6
+
+General
+
+          Internal buzzer             -               -               -
+
+          Flexible LED indicators     -               -               -
+
+          USB communication           ■               ■               ■
+
+          RS232 port                  -               -               -
+
+          RS485 port                  ■*              ■*              ■*
+
+          Ethernet port               ■**             ■**             ■**
+
+          SNMP protocol               ■***            ■***            ■***
+
+          CAN port                    ■               -               -
+
+          Modbus protocol             ■               ■               ■
+
+          Expansion compatibility     -               -               -
+
+          Support Battery chargers    -               -               -
+
+          Analogue inputs             3               3               4
+                     Modules
+
+Features                               PEC4.52  PEC4.62  PEC6.02  PEC6.12  PEC7.32  PEC7.42
+
+          Digital inputs/outputs          4/6      4/6      6/6      8/8     8/10     8/10
+                                           4        2        2        2        6        6
+          Alternative configuration       ■        ■        ■        ■        ■        ■
+                                           -        -        -       10       10       20
+General Exercise Scheduler                50       50       50      100
+                                          ■        ■        ■        ■       250      250
+          Data logging facility           ■        ■        ■        ■        ■        ■
+                                          ■        ■        ■        ■        ■        ■
+          Event log                        -        -        -        -       ■        ■
+                                           -        -        -       ■        ■        ■
+          Auto mains Failure              ■        ■        ■        ■        ■        ■
+                                          ■         -       ■        ■        ■        ■
+          Cancel AMF detection            ■         -        -       ■        ■        ■
+                                          ■        ■        ■        ■        ■        ■
+Mains     ATS control                      1        -        1        2       ■        ■
+                                           -        -        1        2        2        2
+          Closed transition support       ■        ■        ■        ■         2        2
+          with check sync                 ■        ■        ■        ■        ■        ■
+                                          ■        ■        ■        ■        ■        ■
+          Power/current display           ■        ■        ■        ■        ■        ■
+                                          ■        ■        ■        ■        ■        ■
+          Instrumentation                 ■         -        -        -       ■        ■
+          suppression                      -        -        -        -       ■        ■
+          Compatible with a wide          ■        ■        ■        ■        ■        ■
+          range of CAN engines            ■        ■        ■        ■        ■        ■
+                                          ■        ■        ■        ■         -        -
+          DTC ignore                                                          ■        ■
+
+          Gas engine
+
+          Support for 0 V to 10 V
+          sensors
+          Support for 4
+          mA to 20 mA sensors
+
+          Sensor open circuit
+
+          Overspeed protection
+
+Engine    Low oil pressure protection
+
+          High coolant temperature
+          protection
+
+          Low fuel level alarm
+
+          Abnormal fuel consumption
+          alarm
+
+          Fuel usage monitor
+
+          Battery voltage protection
+
+          Start on low battery
+
+          Engine pre-heat
+                       Modules
+
+Features                             PEC4.52  PEC4.62  PEC6.02  PEC6.12  PEC7.32  PEC7.42
+
+          Engine post-heat              ■         -        -       ■        ■        ■
+                                        ■         -        -       ■        ■        ■
+          Coolant heater control        ■         -        -       ■        ■        ■
+                                         -        -        -       ■        ■        ■
+          Fan control                   ■        ■        ■        ■        ■        ■
+                                        ■        ■        ■        ■        ■        ■
+Engine    Fuel pump control             ■        ■        ■        ■        ■        ■
+          Idle control for starting      3        3        3        3        3        3
+                                       719      719      719      719      719      719
+          Idle control for stopping     ■        ■        ■        ■        ■        ■
+                                        ■        ■        ■        ■        ■        ■
+          Charge alternator failure     ■        ■        ■        ■        ■        ■
+          alarm（D+）                      -        -        -       ■        ■        ■
+          Configurable maintenance      ■        ■        ■        ■        ■        ■
+          alarms                         -        -        -       ■        ■        ■
+                                         -        -        -        -       ■        ■
+          Maximum AC Voltage            ■        ■        ■        ■        ■        ■
+                                         -        -        -       ■        ■        ■
+          Power/current detection        -        -        -       ■        ■        ■
+                                         -        -        -        -       ■        ■
+          Over/under voltage             -        -        -        -       ■        ■
+          protection                     -        -        -        -       ■        ■
+          Over/under frequency           -        -        -        -       ■        ■
+          protection                     -        -        -       ■        ■        ■
+                                         -        -        -       ■        ■        ■
+          Phase rotation alarm           -        -        -       ■        ■        ■
+                                        ■        ■        ■        ■        ■        ■
+          Overload protection
+
+          low load protection
+
+          Fail to close alarm
+
+          Overcurrent protection
+
+Generator IDMT alarm
+
+          Short circuit protection
+
+          Negative phase sequence
+          protection
+
+          Earth fault protection
+
+          Reverse power protection
+
+          Positive/negative Var
+
+          Filter voltage display
+
+          Supports High voltage
+          generator
+
+          Dummy load control
+
+          Delay load output
+                       Modules
+
+Features                                PEC4.52     PEC4.62     PEC6.02     PEC6.12     PEC7.32                                           PEC7.42
+
+            load shedding control             -           -           -           ■           ■                                                 ■
+                                              -           -           ■           ■           ■                                                 ■
+Generator   Breaker control via fascia        ■           ■           ■           ■           ■                                                 ■
+            buttons                           ■           ■           ■           ■           ■                                                 ■
+                                           8～35        8～35        8～35        8～35        8～35                                              8～35
+            Auto Breaker control         -30~70℃     -30~70℃     -30~70℃     -30~70℃     -30~70℃                                           -30~70℃
+                                         -40~70℃     -40~70℃     -40~70℃     -40~70℃     -40~70℃                                           -40~70℃
+            Instrumentation                   ■           ■           ■           ■           ■                                                 ■
+            suppression                       ■           ■           ■           ■           ■                                                 ■
+                                        140*113*43  140*113*43  216*158*43  216*158*43  245*184*51                                        245*184*51
+            DC supply                     118 x 92    118 x 92   184 x 137   184 x 137   220 x 160                                         220 x 160
+
+            Operating temperature
+
+Performance Heated display variant
+
+            UL Certification
+
+            CE Certification
+
+Dimensions  Overall mm（W*H*D )
+            Cut-out mm（W*H )
+
+The option with“■”indicate that the product has this function; The option with“-”indicates that the product does not have this function.
+
+*indicates that PEC8.57 communication module needs to be added. **indicates that PEC8.55 communication module needs to be added. ***indicates that
+PEC8.92 communication module needs to be added.
+

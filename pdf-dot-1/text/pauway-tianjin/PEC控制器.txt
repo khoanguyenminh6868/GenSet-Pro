@@ -1,0 +1,178 @@
+| Function Contrast for PAUWAY AUTO MAINS | (UTILITY) FAILURE CONTROL MODULES
+| Modules | PEC4.52 | PEC4.62 | PEC6.02 | PEC6.12 | PEC7.32 | PEC7.42
+Features
+| Display language | Large back-lit | Large back-lit | Large back-lit | 18 | 18 | 18
+| icon display | icon display | icon display
+| Languages can be stored in | - | - | - | 2 | 7 | 7
+the module
+| Front panel configuration | ■ | ■ | ■ | ■ | ■ | ■
+| 3 level permissions via Front | - | - | - | -
+| ■ | ■
+panel edit
+| PIN protection | ■ | ■ | ■ | ■ | ■ | ■
+| Customisable power up text | - | - | -
+| ■ | ■ | ■
+and images
+| Integral PLC editor | - | - | - | ■ (100) | ■ (1024)
+| ■ | (1024)
+| Power save mode | ■ | ■ | ■ | ■ | ■ | ■
+| Supports escape mode | - | - | -
+| ■ | ■ | ■
+| Fast Loading Feature | ■ | ■ | ■ | ■ | ■ | ■
+| Redundant Feature | - | - | - | -
+| ■ | ■
+| Dual Mutual standby | - | - | - | -
+| ■ | ■
+General
+| Internal buzzer | - | - | - | -
+| ■ | ■
+| Flexible LED indicators | - | - | -
+| ■ | ■ | ■
+| USB communication | ■ | ■ | ■ | ■ | ■ | ■
+| RS232 port | - | - | - | -
+| ■ | ■
+| RS485 port | ■* | ■* | ■* | ■*
+| ■ | ■
+| Ethernet port | ■** | ■** | ■** | ■** | ■**
+■
+| SNMP protocol | ■*** | ■*** | ■*** | ■*** | ■***
+■
+| CAN port | ■
+| - | -
+| ■ | ■ | ■
+| Modbus protocol | ■ | ■ | ■ | ■ | ■ | ■
+| Expansion compatibility | - | - | -
+| ■ | ■ | ■
+| Support Battery chargers | - | - | -
+| ■ | ■ | ■
+| Analogue inputs | 3 | 3 | 4 | 4 | 6 | 6
+Modules
+| PEC4.52 | PEC4.62 | PEC6.02 | PEC6.12 | PEC7.32 | PEC7.42
+Features
+| Digital inputs/outputs | 4/6 | 4/6 | 6/6 | 8/8 | 8/10 | 8/10
+| Alternative configuration | 4 | 2 | 2 | 2 | 6 | 6
+| General | Exercise Scheduler
+| ■ | ■ | ■ | ■ | ■ | ■
+| Data logging facility | - | - | - | 10 | 10 | 20
+| Event log | 50 | 50 | 50 | 100 | 250 | 250
+| Auto mains Failure | ■ | ■ | ■ | ■ | ■ | ■
+| Cancel AMF detection | ■ | ■ | ■ | ■ | ■ | ■
+| ATS control | ■ | ■ | ■ | ■ | ■ | ■
+Mains
+| Closed transition support | - | - | - | -
+| ■ | ■
+with check sync
+| Power/current display | - | - | -
+| ■ | ■ | ■
+| Instrumentation | ■ | ■ | ■ | ■ | ■ | ■
+suppression
+| Compatible with a wide | ■
+| - | ■ | ■ | ■ | ■
+range of CAN engines
+| DTC ignore | ■
+| - | -
+| ■ | ■ | ■
+| Gas engine | ■ | ■ | ■ | ■ | ■ | ■
+| Support for 0 V to 10 | V | 1
+| - | 1 | 2 | 2 | 2
+sensors
+| Support for 4 | - | - | 1 | 2 | 2 | 2
+mA to 20 mA sensors
+| Sensor open circuit | ■ | ■ | ■ | ■ | ■ | ■
+| Overspeed protection | ■ | ■ | ■ | ■ | ■ | ■
+| Engine | Low oil pressure protection
+| ■ | ■ | ■ | ■ | ■ | ■
+| High coolant temperature | ■ | ■ | ■ | ■ | ■ | ■
+protection
+| Low fuel level alarm | ■ | ■ | ■ | ■ | ■ | ■
+| Abnormal fuel consumption | ■
+| - | - | -
+| ■ | ■
+alarm
+| Fuel usage monitor | - | - | - | -
+| ■ | ■
+| Battery voltage protection | ■ | ■ | ■ | ■ | ■ | ■
+| Start on low battery | ■ | ■ | ■ | ■
+| - | -
+| Engine pre-heat | ■ | ■ | ■ | ■ | ■ | ■
+Modules
+| PEC4.52 | PEC4.62 | PEC6.02 | PEC6.12 | PEC7.32 | PEC7.42
+Features
+| Engine post-heat | ■
+| - | -
+| ■ | ■ | ■
+| Coolant heater control | ■
+| - | -
+| ■ | ■ | ■
+| Fan control | ■
+| - | -
+| ■ | ■ | ■
+| Fuel pump control | - | - | -
+| ■ | ■ | ■
+Engine
+| Idle control for starting | ■ | ■ | ■ | ■ | ■ | ■
+| Idle control for stopping | ■ | ■ | ■ | ■ | ■ | ■
+| Charge alternator failure | ■ | ■ | ■ | ■ | ■ | ■
+alarm（D+）
+| Configurable maintenance | 3 | 3 | 3 | 3 | 3 | 3
+alarms
+| Maximum AC Voltage | 719 | 719 | 719 | 719 | 719 | 719
+| Power/current detection | ■ | ■ | ■ | ■ | ■ | ■
+| Over/under voltage | ■ | ■ | ■ | ■ | ■ | ■
+protection
+| Over/under frequency | ■ | ■ | ■ | ■ | ■ | ■
+protection
+| Phase rotation alarm | - | - | -
+| ■ | ■ | ■
+| Overload protection | ■ | ■ | ■ | ■ | ■ | ■
+| low load protection | - | - | -
+| ■ | ■ | ■
+| Fail to close alarm | - | - | - | -
+| ■ | ■
+| Overcurrent protection | ■ | ■ | ■ | ■ | ■ | ■
+| Generator | IDMT alarm
+| - | - | -
+| ■ | ■ | ■
+| Short circuit protection | - | - | -
+| ■ | ■ | ■
+| Negative phase sequence | - | - | - | -
+| ■ | ■
+protection
+| Earth fault protection | - | - | - | -
+| ■ | ■
+| Reverse power protection | - | - | - | -
+| ■ | ■
+| Positive/negative Var | - | - | - | -
+| ■ | ■
+| Filter voltage display | - | - | -
+| ■ | ■ | ■
+| Supports High voltage | - | - | -
+| ■ | ■ | ■
+generator
+| Dummy load control | - | - | -
+| ■ | ■ | ■
+| Delay load output | ■ | ■ | ■ | ■ | ■ | ■
+Modules
+| PEC4.52 | PEC4.62 | PEC6.02 | PEC6.12 | PEC7.32 | PEC7.42
+Features
+| load shedding control | - | - | -
+| ■ | ■ | ■
+| Breaker control via fascia | - | -
+| ■ | ■ | ■ | ■
+buttons
+Generator
+| Auto Breaker control | ■ | ■ | ■ | ■ | ■ | ■
+| Instrumentation | ■ | ■ | ■ | ■ | ■ | ■
+suppression
+| DC supply | 8～35 | 8～35 | 8～35 | 8～35 | 8～35 | 8～35
+| Operating temperature | -30~70℃ | -30~70℃ | -30~70℃ | -30~70℃ | -30~70℃ | -30~70℃
+| Performance | Heated display variant | -40~70℃ | -40~70℃ | -40~70℃ | -40~70℃ | -40~70℃ | -40~70℃
+| UL Certification | ■ | ■ | ■ | ■ | ■ | ■
+| CE Certification | ■ | ■ | ■ | ■ | ■ | ■
+| Overall mm（W*H*D ) | 140*113*43 | 140*113*43 | 216*158*43 | 216*158*43 | 245*184*51 | 245*184*51
+Dimensions
+| Cut-out mm（W*H ) | 118 x 92 | 118 x 92 | 184 x 137 | 184 x 137 | 220 x 160 | 220 x 160
+| The option with“■”indicate that the product has | this function; The
+| option with“-”indicates that the product does not have | this function.
+*indicates that PEC8.57 communication module needs to be added. **indicates that PEC8.55 communication module needs to be added. ***indicates that
+PEC8.92 communication module needs to be added.
