@@ -23,9 +23,12 @@ const C = new Proxy({}, { get: (_, k) => globalThis.GenbidCatalog[k] });
 export const REASONS = {
   absurd: "số vô lý so với công suất của dòng",
   cylMaj: "số xi lanh lệch số đông NCC khác",
+  doubt: "công suất cần xác nhận",
 };
 // "drop": dòng bị loại khỏi Gợi ý cấu hình (trừ khi Khoa cho dùng); "show": chỉ hiện cờ.
-export const LEVEL = { absurd: "drop", cylMaj: "show" };
+// `doubt` (soat-1539 L3, điều phối 12/12/2026): bản ghi mang `powerDoubt` của danh sách TƯỜNG MINH `POWER_DOUBT` (catalog.js), không
+// phải luật; chữ / số nguồn giữ nguyên.
+export const LEVEL = { absurd: "drop", cylMaj: "show", doubt: "drop" };
 // Dòng bị loại khi có ít nhất một lý do mức "drop".
 export const dropped = (f) => f.reasons.some((r) => LEVEL[r.code] === "drop");
 
@@ -135,6 +138,8 @@ export function flagRows(S) {
     for (const { o, s, x } of list) if (x != null && x !== BLOCK && x !== mj.win)
       add(o, "cylMaj", `"${s.value}" = ${x}, số đông ${Object.entries(mj.votes).map(([v, c]) => `${v} × ${c}`).join(", ")}`);
   }
+  // 3. công suất cần xác nhận (danh sách tường minh POWER_DOUBT của catalog.js)
+  for (const o of recs) if (o.powerDoubt) add(o, "doubt", o.powerDoubt.why);
   // Theo NCC: bảng có bản ghi, bảng có ≥ 1 dòng bị cờ; drop = dòng bị loại (mức "drop").
   const bySup = new Map();
   const sup = (id) => { if (!bySup.has(id)) bySup.set(id, { tables: new Set(), flagged: new Set(), recs: 0, rows: 0, drop: 0, by: {} }); return bySup.get(id); };

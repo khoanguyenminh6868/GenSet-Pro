@@ -16,9 +16,12 @@ const load = (id) => JSON.parse(fs.readFileSync(path.join(ROOT, "cn", id + ".jso
 const only = (s, tables) => ({ ...s, specTables: tables });
 const pw = (p) => JSON.stringify(p);
 
-test("koten n108 (bảng gộp tổ máy + động cơ + tiêu hao): tổ máy có tần số từng cột, tiêu hao L/h, không đọc '8hrs', không gán công suất động cơ cho tổ máy", () => {
-  const s = load("koten-power"), t = s.specTables.find((x) => x.n === 108);
-  assert.ok(t.rows.includes("| Frequency | 50Hz | 60Hz") && t.rows.some((r) => r.startsWith("| Engine Model | WP2.3D25E200")), "bảng gộp của n108");
+// n107 (cào lại 12/12/2026, cao-lai-15-ncc-2): bản chụp 24/11 cùng URL ở n108 bị bỏ hẳn (trang trùng URL, điều phối 12/12/2026);
+// bảng gộp của n107 nay y nguyên từng dòng bảng n108 cũ nên mọi số kiểm dưới đây giữ nguyên.
+test("koten n107 (bảng gộp tổ máy + động cơ + tiêu hao): tổ máy có tần số từng cột, tiêu hao L/h, không đọc '8hrs', không gán công suất động cơ cho tổ máy", () => {
+  const s = load("koten-power"), t = s.specTables.find((x) => x.n === 107);
+  assert.ok(t.rows.includes("| Frequency | 50Hz | 60Hz") && t.rows.some((r) => r.startsWith("| Engine Model | WP2.3D25E200")), "bảng gộp của n107");
+  assert.ok(!s.specTables.some((x) => x.n === 108), "n108 (trang trùng URL) đã bỏ");
   const notes = [], rs = C.fromSupplier(only(s, [t]), notes);
   const sets = rs.filter((r) => r.genset);
   assert.deepEqual(sets.map((r) => [r.genset, r.model, r.freq]), [["KW20D5", "WP2.3D25E200", 50], ["KW25D6", "WP2.3D30E201", 60]]);
@@ -38,8 +41,8 @@ test("koten: bảng tổ máy đã tách (lượt cào cũ, n102) đọc y như 
   assert.equal(ts.length, 3);
   const rs = C.fromSupplier(only(s, ts));
   assert.deepEqual(rs.filter((r) => r.genset).map((r) => [r.genset, r.freq, r.specs.map((x) => x.key).join(",")]), [["KW38D5", 50, "phase,voltage"], ["KW45D6", 60, "phase,voltage"]]);
-  // Cùng bảng gộp n108 dưới id khác: đọc bằng bảng nhãn như trước (không tần số).
-  const t = s.specTables.find((x) => x.n === 108);
+  // Cùng bảng gộp n107 dưới id khác: đọc bằng bảng nhãn như trước (không tần số).
+  const t = s.specTables.find((x) => x.n === 107);
   const other = C.fromSupplier({ ...s, id: "koten-khac", specTables: [t] });
   assert.ok(other.length && other.every((r) => r.freq == null));
 });
