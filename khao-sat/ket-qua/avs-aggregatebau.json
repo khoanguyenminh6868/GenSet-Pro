@@ -1,0 +1,178 @@
+{
+ "id": "avs-aggregatebau",
+ "at": "2026-12-12T11:39:03.892Z",
+ "sites": [
+  "https://www.avs-aggregatebau.de/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.avs-aggregatebau.de/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 1,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.avs-aggregatebau.de/wp-content/uploads/2026/10/Zertifikat-ISO-9001_2015-AVS-Aggregatebau-2026.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 795678
+  },
+  {
+   "url": "https://www.avs-aggregatebau.de/wp-content/uploads/2026/01/Zertifikat-DIN-EN-ISO-3834-3.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 287786
+  },
+  {
+   "url": "https://www.avs-aggregatebau.de/wp-content/uploads/2026/01/Zertifikat-ISO-14001_2015-vorg.-RZ-AVS-Aggregatebau.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 416361
+  },
+  {
+   "url": "https://www.avs-aggregatebau.de/wp-content/uploads/2026/01/Solutionprovider-Zertifikat-AVS.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 493046
+  },
+  {
+   "url": "https://www.avs-aggregatebau.de/wp-content/uploads/2026/01/AVS_Imagebrosch_2017.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1684339
+  },
+  {
+   "url": "https://www.avs-aggregatebau.de/wp-content/uploads/2026/11/AllgemeineLiefer-undZahlungsbedingungen_AVS_202611.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 218133
+  },
+  {
+   "url": "https://www.avs-aggregatebau.de/wp-content/uploads/2026/11/AllgemeineLiefer-undZahlungsbedingungen_AVS_202611EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 208214
+  },
+  {
+   "url": "https://www.avs-aggregatebau.de/wp-content/uploads/2026/11/AllgemeineEinkaufsbedingungen_AVS_202611.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 197641
+  },
+  {
+   "url": "https://www.avs-aggregatebau.de/wp-content/uploads/2026/11/AllgemeineEinkaufsbedingungen_AVS_202611EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 185118
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://www.avs-aggregatebau.de/wp-content/uploads/2026/01/Solutionprovider-Zertifikat-AVS.pdf",
+   "kind": "khac",
+   "from": "https://www.avs-aggregatebau.de/",
+   "size": 493046,
+   "pages": 1,
+   "producer": "Microsoft: Print To PDF",
+   "creator": "",
+   "fonts": 3,
+   "chars": 252,
+   "perPage": 252,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Microsoft: Print To PDF",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.avs-aggregatebau.de/wp-content/uploads/2026/01/AVS_Imagebrosch_2017.pdf",
+   "kind": "khac",
+   "from": "https://www.avs-aggregatebau.de/",
+   "size": 1684339,
+   "pages": 18,
+   "producer": "Adobe PDF Library 15.0",
+   "creator": "Adobe InDesign CC 13.1 (Macintosh)",
+   "fonts": 7,
+   "chars": 4880,
+   "perPage": 271,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 4,
+   "fields": [
+    "power",
+    "genset_type"
+   ],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.avs-aggregatebau.de/wp-content/uploads/2026/11/AllgemeineLiefer-undZahlungsbedingungen_AVS_202611.pdf",
+   "kind": "khac",
+   "from": "https://www.avs-aggregatebau.de/",
+   "size": 218133,
+   "pages": 7,
+   "producer": "Microsoft® Word für Microsoft 365",
+   "creator": "Microsoft® Word für Microsoft 365",
+   "fonts": 5,
+   "chars": 27440,
+   "perPage": 3920,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "made_in"
+   ],
+   "layout": {
+    "keys": [],
+    "producer": "Microsoft® Word für Microsoft",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

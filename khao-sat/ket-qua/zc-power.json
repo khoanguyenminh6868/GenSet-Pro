@@ -1,0 +1,474 @@
+{
+ "id": "zc-power",
+ "at": "2026-12-12T10:57:27.829Z",
+ "sites": [
+  "https://zccpower.com/"
+ ],
+ "models": 9,
+ "have": {
+  "model": 9,
+  "power": 9,
+  "voltage": 9,
+  "fuel": 9,
+  "tank": 9,
+  "weight": 9,
+  "noise": 9
+ },
+ "perSite": [
+  {
+   "site": "https://zccpower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 203,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 93,
+ "productPagesMatched": 1,
+ "ourModelsOnWeb": 9,
+ "tablePages": 59,
+ "pdf": [
+  {
+   "url": "https://www.ifc.org/content/dam/ifc/doc/2000/2007-general-ehs-guidelines-en.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.usa-svc.com/PDF/InfoSheets/17.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 530383
+  },
+  {
+   "url": "https://powersuite.cummins.com/sites/powersuite/files/2024-04/t030.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 403"
+  },
+  {
+   "url": "https://www.cummins.com/sites/default/files/2021-02/External%20(Final)%20NFPA%20110%20Testing%20and%20service%20requirements%20for%20Standby%20Power%20Systems_12.15.2020.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 403"
+  },
+  {
+   "url": "https://resources.kohler.com/power/kohler/industrial/pdf/Managing_Emergency_Generators_with_Nonlinear_Loads.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 284141
+  },
+  {
+   "url": "https://www.cummins.com/sites/default/files/2024-08/t030-Liquid-cooled-gen-set-application-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 403"
+  },
+  {
+   "url": "https://openjicareport.jica.go.jp/pdf/12308300_04.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_520_01_2010_c1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://peg.atis.org/wp-content/uploads/2025/03/PEG25_Stationary-Engine-Starting_Curtis-Ashton_FINAL-1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.wbdg.org/FFC/DOD/UFC/ufm_3_540_07_2026.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.wbdg.org/FFC/DOD/UFC/ufc_4_010_06_2023.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.teksan.com/files/Diesel-GenSet-User-Manual.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.atlascopco.com/content/dam/atlas-copco/construction-technique/portable-energy/documents/2_generators/spain/containerized-generator-qec/QEC-container-generator-leaflet-english.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.nrel.gov/docs/fy19osti/72509.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.wolterinc.com/wp-content/uploads/2026/02/Natrual-Gas-Guidelines.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://dxp-prod.generac.com/globalassets/pdfs/industrial/whitepapers/understanding-bifuel-as-a-reliable-fuel-for-backup-power.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.epa.gov/sites/default/files/2020-10/documents/c03s02.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.generac.com/globalassets/business/whitepapers/gie-marketing-whitepaper-envregadvnggens2025-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://mart.cummins.com/imagelibrary/data/assetfiles/0058629.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://techcomm.kohler.com/techcomm/pdf/ISO%208528-5%20and%20Generator%20Transient%20Performance_WP.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.cummins.com/sites/default/files/2021-04/AtE-NFPA110_EXT_3.25.21.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/Downloads/som107ap_z_emergprep.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.generac.com/globalassets/pdfs/industrial/whitepapers/201901187-guide-to-gen-maint-wp.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://r5.ieee.org/houston-dev-dev/wp-content/uploads/sites/54/2016/10/2016-09-27-4-Generator-Mechanical-Design-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.chevron.com/-/media/chevron/operations/documents/diesel-fuel-tech-review.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://files.engineering.com/files/2186d7ea-d70f-4c09-a190-a73e122fcc34/CAT_EP_Selcetion_and_Sizing_Guide.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.ips.us/wp-content/uploads/2023/02/Gas-Generator-Set-Performance-Characteristics.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.cummins.com/sites/default/files/2024-08/t016-Paralleling-application-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk-stg.cummins.com/sites/stamfordavk/files/AGNs/AGN-035_B-Overload-and-Fault-Protection.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/2019-07/AGN022_B.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.cummins.com/sites/default/files/2024-08/t037-PowerCommand-control-application-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.deif.com/media/b3bmrsbi/ppm-300-designer-s-handbook-4189340911-uk.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGN071_C.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://mart.cummins.com/imagelibrary/data/assetfiles/0056597.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/stamford-avk/stamford-avk/sites/stamfordavk/files/AGNs/AGN-022_B-Conditions-for-Parallel-Operation.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.deif.com/media/i1ef3vxh/agc-4-mk-ii-designers-handbook-4189341275-uk.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.deif.com/media/5a4bx0xv/agc-3-option-g4-g5-and-g8-power-management-4189340696-uk.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://techcomm.kohler.com/techcomm/pdf/Rehlko_G26-20_Identifying%20Load%20Management%20System%20Applications%3B%20Part%203%20of%203.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.cummins.com/sites/default/files/2020-04/PowerHour_Paralleling%20Power%20Sytem%20Design%20Considerations%20and%20System%20Level%20Control.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGN017_E.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.legislation.gov.au/F2006L03060/asmade/2006-09-15/text/original/pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 378170
+  },
+  {
+   "url": "https://www.pramac.com/file/114855",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 180872
+  },
+  {
+   "url": "https://selinc.com/api/download/9145/?lang=en",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 555407
+  }
+ ],
+ "probes": 7,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://zccpower.com/electric-generators/gasoline-generators/",
+   "name": "Gasoline Generators: Factory-Direct Portable Power Solutions",
+   "rows": 15,
+   "matched": true,
+   "fields": [
+    "phases",
+    "power",
+    "genset_type",
+    "frequency",
+    "standards",
+    "voltage",
+    "freq_regulation",
+    "fuel_100",
+    "noise",
+    "fuel",
+    "tank",
+    "weight",
+    "dimensions",
+    "made_in",
+    "ambient"
+   ]
+  },
+  {
+   "url": "https://zccpower.com/commercial-standby-generator-cost/",
+   "name": "Commercial Standby Generator Cost: 2026 Pricing by Capacity (50-2,000+ kW)",
+   "rows": 35,
+   "matched": false,
+   "fields": [
+    "power",
+    "phases",
+    "genset_type",
+    "frequency",
+    "brand",
+    "fuel",
+    "standards",
+    "fuel_100",
+    "noise",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "https://zccpower.com/commercial-generator-buyers-guide/",
+   "name": "Commercial Generator: Complete Buyer&#8217;s Guide 2026 [Sizing, Costs &#038; Installation]",
+   "rows": 20,
+   "matched": false,
+   "fields": [
+    "phases",
+    "power",
+    "genset_type",
+    "frequency",
+    "voltage",
+    "overload",
+    "fuel_50",
+    "dimensions",
+    "fuel",
+    "noise",
+    "ambient",
+    "breaker",
+    "tank",
+    "battery",
+    "standards"
+   ]
+  }
+ ],
+ "status": {
+  "200": 203,
+  "403": 3,
+  "404": 1
+ },
+ "refusals": [
+  {
+   "url": "https://powersuite.cummins.com/sites/powersuite/files/2024-04/t030.pdf",
+   "why": "HTTP 403 (PDF)"
+  },
+  {
+   "url": "https://www.cummins.com/sites/default/files/2021-02/External%20(Final)%20NFPA%20110%20Testing%20and%20service%20requirements%20for%20Standby%20Power%20Systems_12.15.2020.pdf",
+   "why": "HTTP 403 (PDF)"
+  },
+  {
+   "url": "https://www.cummins.com/sites/default/files/2024-08/t030-Liquid-cooled-gen-set-application-manual.pdf",
+   "why": "HTTP 403 (PDF)"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 35,
+ "webNewExamples": [
+  "NOISELEVELAT7M",
+  "NOISELEVEL7MDBA",
+  "RUNTIME50LOADHRS",
+  "FUEL10YEARS",
+  "NOISELEVEL7M",
+  "HERC500KWTIER4FINAL",
+  "HERC500KWTIER2",
+  "JCBG625RS500KWPRIME",
+  "DOOSANG570456KWPRIME",
+  "ROOFTOPHVACUNIT20TON",
+  "FIREPUMP100HP",
+  "KTA19G3"
+ ],
+ "maybeLinks": 7,
+ "productFieldPages": {
+  "phases": 93,
+  "power": 93,
+  "genset_type": 93,
+  "frequency": 93,
+  "standards": 93,
+  "voltage": 70,
+  "freq_regulation": 18,
+  "fuel_100": 55,
+  "noise": 52,
+  "fuel": 33,
+  "tank": 47,
+  "weight": 15,
+  "dimensions": 61,
+  "made_in": 12,
+  "ambient": 48,
+  "brand": 32,
+  "overload": 29,
+  "fuel_50": 23,
+  "breaker": 21,
+  "battery": 41,
+  "power_factor": 35,
+  "current": 15,
+  "fuel_75": 25,
+  "load_step": 16,
+  "iso8528_class": 5
+ },
+ "stopped": true,
+ "minutes": 5,
+ "done": true
+}

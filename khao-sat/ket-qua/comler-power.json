@@ -1,0 +1,120 @@
+{
+ "id": "comler-power",
+ "at": "2026-12-12T10:11:51.008Z",
+ "sites": [
+  "http://www.comler.cn/"
+ ],
+ "models": 64,
+ "have": {
+  "model": 64,
+  "voltage": 64,
+  "power_factor": 64,
+  "current": 64,
+  "dimensions": 64,
+  "weight": 64,
+  "fuel": 7
+ },
+ "perSite": [
+  {
+   "site": "http://www.comler.cn/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 28,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 11,
+ "productPagesMatched": 11,
+ "ourModelsOnWeb": 64,
+ "tablePages": 11,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.comler.cn/cp1.asp?id=54",
+   "name": "山东康姆勒电力集团—发电机组事业部",
+   "rows": 41,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "power",
+    "frequency",
+    "voltage",
+    "power_factor",
+    "current",
+    "dimensions",
+    "weight",
+    "fuel_100"
+   ]
+  },
+  {
+   "url": "http://www.comler.cn/cp.asp?id=67",
+   "name": "山东康姆勒电力集团—发电机组事业部",
+   "rows": 40,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "frequency",
+    "fuel_100",
+    "ambient",
+    "noise",
+    "power",
+    "voltage",
+    "power_factor",
+    "current",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "http://www.comler.cn/cp1.asp?id=55",
+   "name": "山东康姆勒电力集团—发电机组事业部",
+   "rows": 40,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "power",
+    "frequency",
+    "voltage",
+    "power_factor",
+    "current",
+    "dimensions",
+    "weight",
+    "fuel_100"
+   ]
+  }
+ ],
+ "status": {
+  "200": 28
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "brand": 11,
+  "genset_type": 11,
+  "power": 11,
+  "frequency": 11,
+  "voltage": 11,
+  "power_factor": 11,
+  "current": 11,
+  "dimensions": 11,
+  "weight": 11,
+  "fuel_100": 11,
+  "ambient": 2,
+  "noise": 2
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

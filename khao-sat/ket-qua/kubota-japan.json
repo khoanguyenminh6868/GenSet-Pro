@@ -1,0 +1,132 @@
+{
+ "id": "kubota-japan",
+ "at": "2026-12-12T10:14:45.099Z",
+ "sites": [
+  "https://generator.kubota.com/"
+ ],
+ "models": 27,
+ "have": {
+  "model": 27,
+  "power": 27,
+  "frequency": 27,
+  "voltage": 19,
+  "fuel": 27,
+  "dimensions": 13
+ },
+ "perSite": [
+  {
+   "site": "https://generator.kubota.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 49,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 35,
+ "productPagesMatched": 35,
+ "ourModelsOnWeb": 27,
+ "tablePages": 35,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://generator.kubota.com/products/50hz/sq_3140.html",
+   "name": "SQ-3140 | SQ Series | 50Hz | Products | Kubota Generator",
+   "rows": 20,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "power",
+    "voltage",
+    "phases",
+    "power_factor",
+    "fuel",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "tank",
+    "battery",
+    "dimensions",
+    "weight",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://generator.kubota.com/products/50hz/sq_3200.html",
+   "name": "SQ-3200 | SQ Series | 50Hz | Products | Kubota Generator",
+   "rows": 20,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "power",
+    "voltage",
+    "phases",
+    "power_factor",
+    "fuel",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "tank",
+    "battery",
+    "dimensions",
+    "weight",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://generator.kubota.com/products/50hz/sq_3300.html",
+   "name": "SQ-3300 | SQ Series | 50Hz | Products | Kubota Generator",
+   "rows": 20,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "power",
+    "voltage",
+    "phases",
+    "power_factor",
+    "fuel",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "tank",
+    "battery",
+    "dimensions",
+    "weight",
+    "noise"
+   ]
+  }
+ ],
+ "status": {
+  "200": 49,
+  "404": 10
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "frequency": 35,
+  "power": 35,
+  "voltage": 35,
+  "phases": 35,
+  "power_factor": 35,
+  "fuel": 35,
+  "fuel_100": 35,
+  "fuel_75": 35,
+  "fuel_50": 35,
+  "tank": 35,
+  "battery": 35,
+  "dimensions": 35,
+  "weight": 35,
+  "noise": 35
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

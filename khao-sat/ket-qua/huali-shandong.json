@@ -1,0 +1,87 @@
+{
+ "id": "huali-shandong",
+ "at": "2026-12-12T11:37:40.119Z",
+ "sites": [
+  "http://www.hualijidian.com/"
+ ],
+ "models": 3,
+ "have": {
+  "model": 3,
+  "power": 3,
+  "frequency": 1,
+  "voltage": 1,
+  "phases": 1,
+  "power_factor": 1,
+  "current": 1
+ },
+ "perSite": [
+  {
+   "site": "http://www.hualijidian.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 46,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 8,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.hualijidian.com/index.php?m=content&c=index&a=show&catid=9&id=18",
+   "name": "800KW-3000KW - 按机组功率 - 山东华力机电",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "brand",
+    "noise"
+   ]
+  },
+  {
+   "url": "http://www.hualijidian.com/index.php?m=content&c=index&a=show&catid=9&id=17",
+   "name": "200KW-800KW - 按机组功率 - 山东华力机电",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "brand",
+    "noise"
+   ]
+  },
+  {
+   "url": "http://www.hualijidian.com/index.php?m=content&c=index&a=show&catid=9&id=16",
+   "name": "20KW-200KW - 按机组功率 - 山东华力机电",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "brand",
+    "noise"
+   ]
+  }
+ ],
+ "status": {
+  "200": 46
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "brand": 8,
+  "noise": 5,
+  "genset_type": 1,
+  "frequency": 1,
+  "voltage": 1
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

@@ -1,0 +1,76 @@
+{
+ "id": "saintshine-shenzhen",
+ "at": "2026-12-12T13:31:06.667Z",
+ "sites": [
+  "https://www.saintshinepower.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.saintshinepower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 45,
+   "left": 27,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 1,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.saintshinepower.com/Saintshine-Trailer-Type-Diesel-Generator-Portable-Generator-for-50kVA-100kVA-200kVA-250kVA-500kVA-pd532969468.html",
+   "name": "Saintshine Trailer Type Diesel Generator Portable Generator for 50kVA 100kVA 200kVA 250kVA 500kVA",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "tank",
+    "power",
+    "voltage",
+    "noise"
+   ]
+  }
+ ],
+ "status": {
+  "200": 48,
+  "404": 1
+ },
+ "refusals": [
+  {
+   "url": "https://www.saintshinepower.com/Filters-pl67667967.html",
+   "why": "CAPTCHA"
+  },
+  {
+   "url": "https://www.saintshinepower.com/phone-number.html",
+   "why": "CAPTCHA"
+  },
+  {
+   "url": "https://www.saintshinepower.com/online-inquiry-form.html",
+   "why": "CAPTCHA"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 1,
+  "tank": 1,
+  "power": 1,
+  "voltage": 1,
+  "noise": 1
+ },
+ "stopped": true,
+ "minutes": 1,
+ "done": true
+}

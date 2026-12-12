@@ -1,0 +1,1891 @@
+{
+ "id": "mase-generators",
+ "at": "2026-12-12T13:01:07.165Z",
+ "sites": [
+  "https://www.masegenerators.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.masegenerators.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 1,
+   "sitemapsInRobots": 0,
+   "fetched": 361,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 118,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/08/politica-della-sicurezza.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 300162
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/08/politica-della-qualita.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1010149
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/08/condizioni-di-vendita.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 386492
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/08/iso-9001.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 1836965
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/10/43990_Garanzia-Mase-ENG-ITA-A3-rev-0.3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 538619
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/08/privacy-policy.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 284410
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/08/cookie-policy.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 358311
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/08/garanzia-mase.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 538619
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/Press-release-Cannes_2026_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 347595
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/12/Press-release_new-website20261201.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 151911
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE-Generators-IT-2025_WEB.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 21416866
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2996954
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/COMUNICATO-STAMPA_Easy-Tracker_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 822127
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/08/Articolo-THE-ONE-Mase.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 686319
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/Voyager_6202_H_ITA_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1825680
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/Voyager_6202_HS_ITA_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1836591
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/Voyager-4010-DM_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1889496
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/Mariner-550-S_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1753519
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_VS_12.5-12.6_ITA-4.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1637497
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/Work-in-progress.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 76698
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/EA-30-BS_ITA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2457086
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/WELDBABY-180_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2251521
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/LT-5000-Y_ITA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2444428
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_610-710-S_ITA-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 915845
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_VS_15.5_ITA-2.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1280608
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/EA_30_GH_ITA_NEW_03.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2140554
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/Weldbaby_180i_ITA_01-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2048463
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/LT-5500-SY-L_ITA-2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2294346
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/08/MASE_SCHEDA-TECNICA_VS_6.5-6.6_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1908900
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_610-710_ITA-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1144837
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_VS_6.5-6.6_ITA-4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1908900
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_VS_500_SV_ITA.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 757123
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/EA-40-BS_ITA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2245632
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MW-5-170-I-CX-H_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2573575
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/LT-10000-K_ITA-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2293973
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/08/MASE_SCHEDA-TECNICA_VS_8.5-8.6_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1713124
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_910-960-S_ITA-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1070515
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_VS_8.5-8.6_ITA-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1713124
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_VS_180_VLS_ITA.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 626781
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/EA_40_GH_ITA_NEW_01.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2071773
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MW-5-200-I-EL-H_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2573904
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/LT-5000-SSY_ITA-2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3463534
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/Voyager-5010-DM_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1862018
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/08/MASE_SCHEDA-TECNICA_VS_10.5-10.6_ITA-1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 890452
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_910-960_ITA-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 823358
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_VS_10.5-10.6_ITA-6.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1689578
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/EA-50-BS_ITA-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2256283
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MW-5-225-I-EBH_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2577089
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/LT-5000-SSH-Y-Hybrid_ITA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2015255
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/Voyager-6020-DM_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1943486
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/08/MASE_SCHEDA-TECNICA_VS_12.5-12.6_ITA-1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1880066
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_1200-1460_ITA-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1080897
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_VS_13.6_DV_LOW_ITA-2.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1377182
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/EA_50_GH_ITA_NEW_02.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2194183
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MW-5-180-I-DAE-Y_ITA_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2186845
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/LT-7000-SSH-K-Hybrid_ITA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2015165
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/Voyager-9010-DM_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1870589
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/08/MASE_SCHEDA-TECNICA_VS_12.8_Y_ITA.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1866731
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_2400-2800_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 935714
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_VS_12.5-12.6_ITA-5.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1880066
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/EA-80-BS_ITA-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2248288
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MW-6-230-SYi-monofase-_ITA-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2026070
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/Voyager-5050-DMi_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1894238
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_2700_3100-ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1462911
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_VS_8.6_DV_ITA-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1537330
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/EA_80_GH_ITA_NEW_01.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2296745
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MW-6-230-SYi-_ITA-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5446976
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/Voyager-6050-DMi_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1894382
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_VS_17.5_LOW_ITA-5.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1167052
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MARINER-2500-T_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2130831
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_VS_10.6_DV_ITA-3.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1643377
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/EA-7-3-BS_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2482458
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MW-8-300-I-K_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2255788
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/VOYAGER-7050-DMi_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1903055
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_VS_22_LOW_ITA.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1381287
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MARINER-3000-T_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2130725
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_VS_12.6_DV_ITA-3.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1556086
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/EA_7-3_GH_ITA_NEW_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2238441
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MW-9-310-SSY_ITA-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2216204
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/VOYAGER-8050-DMi_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1903201
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/08/MASE_SCHEDA-TECNICA_VS_27_LOW_ITA-1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 734002
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_3400T-4200T_ITA-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1228703
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_VS_15.6_DV_ITA-6.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1357396
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_FX_50_HA_ITA.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1162268
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MW-9_300-SS-K_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2190902
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/VOYAGER-8.05-DM_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1833659
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_VS_6.5-6.6_ITA-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1484146
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_1050-TS-1160-TS_ITA-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 969153
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_45MT-54MT_ITA-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1061129
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MW-15-400-I-K_ITA-2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2103635
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/Voyager-12-DM_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1856506
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_1050-T-1160-T_ITA-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 848954
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_2.6_2.7_ITA-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1456944
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MW-16-400-SS-Y_ITA-2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2042461
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/VOYAGER-15i-_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2178848
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_1450TS-1680TS_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1007039
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_4.04_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1496040
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_4.05i_4.06i_ENG.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1581909
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_6.06i_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1294560
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_6.1_7.1_ITA-4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1498356
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_6.2_YS_7.2_YS_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1585420
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_9.1_9.6_ITA-4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1187707
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_10.5-T_11.6-T_ITA-1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 909635
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/IS-29-T_ENG.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1803153
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MARINER-560-S_ENG.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1830170
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_7_8.1_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1440581
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/FX-12001-GH_ITA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2044397
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/Voyager-16-DM_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1875945
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_1450T-1680T_ITA-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1076374
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_12_14.6_ITA-5.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1251067
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_16_19_ITA-5.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1052104
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_22_K_24.6_K_ITA-4.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1370858
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_26_30_ITA-3.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1039705
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_24_K_28.06_K_ITA-5.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1426108
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_700-810-S_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1108538
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_29-IS-35_ITA-4.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1314698
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_700-810-ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1393969
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_27_K_34.06_K_ITA.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1312486
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_1600-1900_PRO_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1086740
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_805-906-S_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 955756
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_805-906_ITA-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1089611
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_950-KS-1060-KS_ITA-3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1283136
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_2200-2460_K_PRO_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1331585
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/FX_12-4_GH_ITA.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2024728
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_8.05_9.06_ITA-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1750682
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_950-K-1060-K_ITA-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1081258
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/VOYAGER-10.3-DT-_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1833788
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_VS_8.6_DV_ENG-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1528726
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_150_JDTS-150.06-JDTS_ITA-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1435469
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_1600-1900_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 954940
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_2700-3060_K_PRO_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1244858
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MARINER-1960-KS_ENG-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1764350
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_10.5-T_11.6-T_ITA-4.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 909551
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_2900-3500_PRO_ITA-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1087601
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_850KS_960KS_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1227307
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_14.5-T_16.8-T_ITA-6.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 947504
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_2200-KS-2460-KS_ITA-3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1272931
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_20-T_23-T_ITA-1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1109733
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_2200-K-2460-K_ITA-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1125671
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_850-960_K_PRO_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1109473
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_28_KT_30.6_KT_ITA-4.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1160785
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_2400S-2800S_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 971988
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_33.05_37.06_K_ITA-4.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1407594
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_2800KTS-3060KTS_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1075809
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/SILENT_8000_B-A_ITA_NEW_01.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2335690
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_1150-1360_K_PRO_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1695356
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_36_T_37_T_ITA-2.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 922972
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/Voyager-15-DT_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1856670
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_VS_10.6_DV_ITA-1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1439297
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_150_JDT-150.06-JDT_ITA-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1144066
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_2700KS_3406KS_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1312789
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_88MTS-100MTS_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 923775
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_150_JDTS-150.06-JDTS_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1249188
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_88MT-100MT_ITA-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 833083
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_2800KT-3060KT_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 988360
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_3305KTS-3706KTS_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1184584
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_3305KT-3706KT_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1004326
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_2000TS-2300TS_ITA-4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 994729
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_2000T-2300T_ITA-4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 959694
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MARINER-2900-TS_ENG.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1773120
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/PD-40-Y_ITA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2112879
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_8.5_K_9.6_K_ITA-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1322462
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_1200S-1460S_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 991984
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_2700K_3406K_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1373590
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_3000TS-3600TS_ITA-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1033594
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/Voyager-20-DT_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1876263
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_3000T-3600T_ITA-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1402804
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_52MT-60MT_ITA-4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1182983
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_70MTS-84MTS_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 906512
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_70MT-84MT_ITA-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 958911
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_114MTS-130MTS_ITA-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 974752
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_114MT-130MT_ITA-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1017919
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_135MTS-160MTS_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 988696
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_135MT-160MT_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 968464
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_55-JDTS-70-JDTS_ITA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1571253
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_55-JDT-70-JDT_ITA-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1401931
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_65-JDTS-80-JDTS_ITA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1519953
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_65-JDT-80-JDT_ITA-3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1351211
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_90-JDTS-110-JDTS_ITA-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1192829
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_90-JDT-110-JDT_ITA-3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 973494
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_100_JDTS-130-JDTS_ITA-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1513331
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_100_JDTS-130-JDTS_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1666598
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/PD-70-Y_ITA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2082167
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_2700S_3100S_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1291395
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_3400TS-4200TS_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1020108
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/PD-7.4-Y_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2097317
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_9.5_K_10.6_K_ITA-9.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1454308
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_1600S-1900S_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 970159
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MARINER-2900-T_ENG.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2138177
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_45MTS-54MTS_ITA-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1150399
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/PD-50-S_ITA-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2108611
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_11.5_K_13.6_K_ITA-6.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1519137
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_2600-3000_PRO_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1095946
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_52MTS-60MTS_ITA-4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1138697
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_3.5_ITA-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1519864
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/Mariner-2500-TS_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1709631
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_55-JDTS-70-JDTS_ITA-3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1450832
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_65-JDTS-80-JDTS_ITA-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1374191
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/PD-70-S_ITA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2106616
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/PD-10-S_ITA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1927234
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/PD_10000_SKL_ITA_01-1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1947425
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/PD-7.4-S_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2086470
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/PD-10.6-S_ITA-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2074001
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/PD_10_S-KL_ITA_02-1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1960769
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/PD-6001-SS-Y_ITA-01-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2191629
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/PD-10001-SS-K_ITA-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1985651
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/PD_10001_SS-KL_ITA.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1983732
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/PD_10-8_SS-K_ITA_01-1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1961317
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/PD_10-8_SS-KL_ITA_01.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1964638
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MPF-16000-BA_ITA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1857591
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MPF-16-BA_ITA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1875588
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MPF-22-BA_ITA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1880225
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MPF-33-BA_ITA-3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1851306
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MPF_33_Y_ITA.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1437401
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MPF-44-BA_ITA-2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1835091
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MPL-16-I-SY_ITA-Stage-0.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2062052
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MPL-23-I-SY_ITA-stage-0.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2048916
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MPL-33-I-SY_ITA-stage-0.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2043701
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_4.05i_4.06i_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1587690
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_90-JDTS-110-JDTS_ITA-4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1498306
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_90-JDT-110-JDT_ITA-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1022797
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_100_JDT-130-JDT_ITA-4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1367572
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_2800KTS-3060KTS_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1114329
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_2400-K-2806-K_ITA-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1159685
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_1200-1460_PRO_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1387738
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MPL-50-I-SY_ITA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2013206
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MPL-16-US-Y_ITA_1Stage-0.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2039783
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MPL-23-US-Y_ITA_Stage-0.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2064131
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MPL-35-SS-Y_ITA_Stage-0.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1880198
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MPL-50-SS-Y_ITA_01-2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1867452
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MPL-110-SS-I_ITA-3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1942289
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MPL-132-SS-I_ITA-3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1942650
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MPL-176-S-I_ITA-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2588110
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MPL-220-S-I_ITA-01.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2587875
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_5.0_ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1427428
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_6.05i_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1438510
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_8.05_9.06_ENG-7.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1498893
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_20_K_ITA.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1332170
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_MARINER_2600-3000_PRO_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1095946
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/08/MASE-SCHEDA-TECNICA-IS-25.05i-25.06i-ITA-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 864260
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_36_ITA-2.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1097012
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_31_T_ITA-3.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1095808
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_45_T_ITA-4.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 996503
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_IS_43_T_ITA-5.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1030756
+  }
+ ],
+ "probes": 2,
+ "samples": [
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/EA-30-BS_ITA.pdf",
+   "kind": "to-may",
+   "from": "https://www.masegenerators.com/prodotto/ea-30-bs/",
+   "size": 2457086,
+   "pages": 2,
+   "producer": "Adobe PDF Library 15.0",
+   "creator": "Adobe InDesign CC 2017 (Macintosh)",
+   "fonts": 16,
+   "chars": 1220,
+   "perPage": 610,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 1,
+   "fields": [
+    "power",
+    "frequency",
+    "voltage",
+    "noise",
+    "dimensions",
+    "ambient"
+   ],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/LT-5000-Y_ITA.pdf",
+   "kind": "to-may",
+   "from": "https://www.masegenerators.com/prodotto/lt-5000-y/",
+   "size": 2444428,
+   "pages": 2,
+   "producer": "Adobe PDF Library 15.0",
+   "creator": "Adobe InDesign CC 2017 (Macintosh)",
+   "fonts": 18,
+   "chars": 1969,
+   "perPage": 985,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "fuel_100",
+    "power",
+    "voltage",
+    "frequency",
+    "noise",
+    "dimensions",
+    "ambient"
+   ],
+   "layout": {
+    "keys": [
+     "fuel",
+     "ip"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.masegenerators.com/wp-content/uploads/2026/09/MASE_SCHEDA-TECNICA_VS_12.5-12.6_ITA-4.pdf",
+   "kind": "khac",
+   "from": "https://www.masegenerators.com/prodotto/vs-12-5-2/",
+   "size": 1637497,
+   "pages": 4,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 19.5 (Windows)",
+   "fonts": 6,
+   "chars": 4587,
+   "perPage": 1147,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "fuel_100",
+    "made_in",
+    "frequency",
+    "dimensions",
+    "noise"
+   ],
+   "layout": {
+    "keys": [
+     "fuel",
+     "oil",
+     "scirc",
+     "cyl",
+     "compr",
+     "dims"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "950404e1"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.masegenerators.com/categoria/marini/60-hz/",
+   "name": "Generatori marini 60 Hz per mercati internazionali",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "frequency",
+    "power",
+    "ambient",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://www.masegenerators.com/prodotto/vs-12-5-2/",
+   "name": "VS 12.5",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "frequency",
+    "ambient",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://www.masegenerators.com/prodotto/vs-180-j-4p/",
+   "name": "VS-180-J-4P",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "frequency",
+    "ambient",
+    "made_in"
+   ]
+  }
+ ],
+ "status": {
+  "200": 361
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 2,
+ "productFieldPages": {
+  "frequency": 118,
+  "power": 73,
+  "ambient": 118,
+  "made_in": 118,
+  "voltage": 7,
+  "genset_type": 1
+ },
+ "stopped": false,
+ "minutes": 29,
+ "done": true
+}

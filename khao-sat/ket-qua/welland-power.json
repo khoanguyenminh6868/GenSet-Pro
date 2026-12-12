@@ -1,0 +1,89 @@
+{
+ "id": "welland-power",
+ "at": "2026-12-12T09:25:09.998Z",
+ "sites": [
+  "https://www.wellandpower.net/"
+ ],
+ "models": 297,
+ "have": {
+  "model": 297,
+  "power": 297,
+  "phases": 297
+ },
+ "perSite": [
+  {
+   "site": "https://www.wellandpower.net/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 12,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 6,
+ "productPagesMatched": 6,
+ "ourModelsOnWeb": 297,
+ "tablePages": 6,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.wellandpower.net/collections/diesel-generators",
+   "name": "Welland UK Diesel Generators",
+   "rows": 322,
+   "matched": true,
+   "fields": [
+    "brand",
+    "frequency",
+    "phases",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.wellandpower.net/collections/uk-diesel-generators",
+   "name": "Welland UK Diesel Generators",
+   "rows": 322,
+   "matched": true,
+   "fields": [
+    "brand",
+    "frequency",
+    "phases",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.wellandpower.net/collections/perkins-powered-generators",
+   "name": "Welland UK Diesel Generators",
+   "rows": 148,
+   "matched": true,
+   "fields": [
+    "brand",
+    "frequency",
+    "phases",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 12,
+  "500": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "brand": 6,
+  "frequency": 6,
+  "phases": 6,
+  "power": 6
+ },
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

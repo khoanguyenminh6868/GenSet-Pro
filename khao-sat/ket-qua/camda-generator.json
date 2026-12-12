@@ -1,0 +1,148 @@
+{
+ "id": "camda-generator",
+ "at": "2026-12-12T09:25:59.911Z",
+ "sites": [
+  "https://www.camda-generator.com/"
+ ],
+ "models": 195,
+ "have": {
+  "model": 195,
+  "power": 152,
+  "frequency": 195,
+  "dimensions": 152,
+  "weight": 151
+ },
+ "perSite": [
+  {
+   "site": "https://www.camda-generator.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 104,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 73,
+ "productPagesMatched": 30,
+ "ourModelsOnWeb": 195,
+ "tablePages": 68,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.camda-generator.com/product/perkins-powered-open-diesel-generator.html",
+   "name": "Perkins Powered Open Diesel Generator",
+   "rows": 72,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "voltage",
+    "phases",
+    "genset_type",
+    "power",
+    "dimensions",
+    "weight",
+    "battery",
+    "standards",
+    "fuel_100",
+    "noise",
+    "freq_regulation",
+    "load_step",
+    "tank"
+   ]
+  },
+  {
+   "url": "https://www.camda-generator.com/product/perkins-powered-silent-diesel-generator.html",
+   "name": "Perkins Powered Silent Diesel Generator",
+   "rows": 72,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "noise",
+    "frequency",
+    "voltage",
+    "phases",
+    "dimensions",
+    "weight",
+    "power",
+    "overload",
+    "standards",
+    "made_in",
+    "iso8528_class"
+   ]
+  },
+  {
+   "url": "https://www.camda-generator.com/product/cummins-powered-open-diesel-generator.html",
+   "name": "Cummins Powered Open Diesel Generator",
+   "rows": 69,
+   "matched": true,
+   "fields": [
+    "fuel_100",
+    "weight",
+    "noise",
+    "frequency",
+    "voltage",
+    "phases",
+    "genset_type",
+    "power",
+    "dimensions",
+    "standards"
+   ]
+  }
+ ],
+ "status": {
+  "200": 104,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 39,
+ "webNewExamples": [
+  "GASFLOWNM3H",
+  "SS304",
+  "Q235A",
+  "KDGY55SG",
+  "KDGY83SG",
+  "KDGY88SG",
+  "KDGY132SG",
+  "KDGY200SG",
+  "KDGY240SG",
+  "KDGY275SGK",
+  "KDGY275SG",
+  "KDGY385SG"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "frequency": 73,
+  "voltage": 72,
+  "phases": 69,
+  "genset_type": 71,
+  "power": 71,
+  "dimensions": 71,
+  "weight": 69,
+  "battery": 43,
+  "standards": 49,
+  "fuel_100": 71,
+  "noise": 72,
+  "freq_regulation": 19,
+  "load_step": 7,
+  "tank": 15,
+  "overload": 21,
+  "made_in": 2,
+  "iso8528_class": 8,
+  "brand": 64,
+  "breaker": 62,
+  "fuel_75": 32,
+  "fuel_50": 31,
+  "power_factor": 45,
+  "fuel": 28,
+  "ambient": 10
+ },
+ "stopped": false,
+ "minutes": 3,
+ "done": true
+}

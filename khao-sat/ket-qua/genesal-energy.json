@@ -1,0 +1,510 @@
+{
+ "id": "genesal-energy",
+ "at": "2026-12-12T10:54:34.339Z",
+ "sites": [
+  "https://www.genesalenergy.com/"
+ ],
+ "models": 13,
+ "have": {
+  "model": 13,
+  "power": 13,
+  "frequency": 13,
+  "fuel": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.genesalenergy.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 16,
+   "fetched": 4,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://genesalenergy.com/2025-codigo-de-etica-firmada.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/uploads/2025_codigo_de_etica_firmada_ea1dbb20f1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/2025-politica-DD-HH.-firmada.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/uploads/2025_politica_DD_HH_firmada_6470dd57e6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/2025-politica-anticorrupcion-firmada.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/uploads/2025_politica_anticorrupcion_firmada_66f1034f65.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/2025-politica-de-CA-MA-ECO-ID-y-SST-firmada.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/uploads/2025_politica_de_CA_MA_ECO_ID_y_SST_firmada_5e4be316de.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/ES_Por-que-Genesal.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/uploads/ES_Por_que_Genesal_20d959e0e6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://api.genesalenergy.com/uploads/ISO_9001_10000443348_MSC_ENAC_ESP_2_es_ES_20230331_20230331134943_de02a7d9b3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 104644
+  },
+  {
+   "url": "https://api.genesalenergy.com/uploads/ISO_14001_10000443347_MSC_ENAC_ESP_2_es_ES_20230331_20230331135357_09ae3a4867.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 104655
+  },
+  {
+   "url": "https://api.genesalenergy.com/uploads/Grupo_Genesal_14006_2025_02_35a7d7ac2c.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 197340
+  },
+  {
+   "url": "https://api.genesalenergy.com/uploads/CERTIFICADO_INSCRIPCION_2025_C_f16e05b544.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 156875
+  },
+  {
+   "url": "https://genesalenergy.com/fichas-tecnicas/GEN31KC_60Hz_KDI-2504-M_ECP-28-2L4A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 338994
+  },
+  {
+   "url": "https://genesalenergy.com/fichas-tecnicas/GEN14-5KC_60Hz_KDW-1404_ECP-3-1L4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 298326
+  },
+  {
+   "url": "https://genesalenergy.com/fichas-tecnicas/GEN700SC_DC16-093A-02-54_ECO-40-2L4B.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 837372
+  },
+  {
+   "url": "https://genesalenergy.com/fichas-tecnicas/GEN700SC_50HZ_DC16-093A-02-54_ECO-40-2L4B.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 837372
+  },
+  {
+   "url": "https://genesalenergy.com/fichas-tecnicas/GEN220FC_50Hz_NEF67-TM7_ECO-38-2S4A-Mecanico.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 336816
+  },
+  {
+   "url": "https://genesalenergy.com/fichas-tecnicas/GEN176FC_50Hz_NEF67-TM4_ECP-34-3L4A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 336844
+  },
+  {
+   "url": "https://genesalenergy.com/fichas-tecnicas/GEN149FC_50Hz_NEF67-TM4_ECP-34-1L4A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 840895
+  },
+  {
+   "url": "https://genesalenergy.com/fichas-tecnicas/GEN110FC_50Hz_NEF45-TM2A_ECP-34-2S4A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 336699
+  },
+  {
+   "url": "https://genesalenergy.com/fichas-tecnicas/GEN66KC_50Hz_KDI-3404-TM_ECP-32-2M4B.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 336809
+  },
+  {
+   "url": "https://genesalenergy.com/fichas-tecnicas/GEN44KC_50Hz_KDI-2504-TM-40_ECP-32-3S4B.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 337049
+  },
+  {
+   "url": "https://genesalenergy.com/fichas-tecnicas/GEN27KC_50Hz_KDI-2504-M_ECP-28-2L4A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 336780
+  },
+  {
+   "url": "https://genesalenergy.com/fichas-tecnicas/GEN22KC_50Hz_KDI-1903-M_ECP-28-M4A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 336934
+  },
+  {
+   "url": "https://genesalenergy.com/fichas-tecnicas/GEN16KC_50Hz_KDW-1603_ECP-3-3L4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 336862
+  },
+  {
+   "url": "https://genesalenergy.com/fichas-tecnicas/GEN5-5KC_50Hz_KDW-702_ECP-3-1S4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 500250
+  },
+  {
+   "url": "https://genesalenergy.com/fichas-tecnicas/GEN2540HC_60Hz_S16R-PTAA2_ECO%2046-1L4A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 293044
+  },
+  {
+   "url": "https://genesalenergy.com/catalogo/2025-codigo-de-etica-firmada.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/catalogo/2025-politica-DD-HH.-firmada.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/catalogo/2025-politica-anticorrupcion-firmada.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/catalogo/2025-politica-de-CA-MA-ECO-ID-y-SST-firmada.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/catalogo/ES_Por-que-Genesal.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/uploads/ES_Genesal_Energy_Dossier_Corporativo_5d30057a10.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/uploads/ES_Por_que_Genesal_3447606a47.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/uploads/ES_Genesal_Energy_Dossier_Data_Center_10177953be.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/uploads/ES_Genesal_Energy_Dossier_Salud_y_Hospitales_d7c3aa71c7.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/uploads/ES_Genesal_Energy_Dossier_Sector_Defensa_b55096d6e3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/descargas/2025-codigo-de-etica-firmada.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/descargas/2025-politica-DD-HH.-firmada.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/descargas/2025-politica-anticorrupcion-firmada.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/descargas/2025-politica-de-CA-MA-ECO-ID-y-SST-firmada.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/descargas/ES_Por-que-Genesal.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/tipologia/grupos-electrogenos-diesel/2025-codigo-de-etica-firmada.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/tipologia/grupos-electrogenos-diesel/2025-politica-DD-HH.-firmada.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/tipologia/grupos-electrogenos-diesel/2025-politica-anticorrupcion-firmada.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/tipologia/grupos-electrogenos-diesel/2025-politica-de-CA-MA-ECO-ID-y-SST-firmada.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://genesalenergy.com/tipologia/grupos-electrogenos-diesel/ES_Por-que-Genesal.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  }
+ ],
+ "probes": 3,
+ "samples": [
+  {
+   "url": "https://genesalenergy.com/fichas-tecnicas/GEN14-5KC_60Hz_KDW-1404_ECP-3-1L4.pdf",
+   "kind": "to-may",
+   "from": "https://genesalenergy.com/catalogo/",
+   "size": 298326,
+   "pages": 1,
+   "producer": "Adobe PDF Library 15.0",
+   "creator": "Acrobat PDFMaker 17 para Word",
+   "fonts": 5,
+   "chars": 6124,
+   "perPage": 6124,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power",
+    "power_factor",
+    "fuel_100",
+    "tank",
+    "genset_type",
+    "weight",
+    "voltage",
+    "standards",
+    "noise",
+    "ambient",
+    "overload"
+   ],
+   "layout": {
+    "keys": [
+     "cooling",
+     "pf",
+     "speed",
+     "fuel",
+     "tank",
+     "airflow"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "0c458af4"
+   }
+  },
+  {
+   "url": "https://api.genesalenergy.com/uploads/ISO_9001_10000443348_MSC_ENAC_ESP_2_es_ES_20230331_20230331134943_de02a7d9b3.pdf",
+   "kind": "khac",
+   "from": "https://genesalenergy.com/",
+   "size": 104644,
+   "pages": 1,
+   "producer": "OpenText PDF Writer: 5.10.0.72",
+   "creator": "Microsoft® Word 2016",
+   "fonts": 5,
+   "chars": 918,
+   "perPage": 918,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "OpenText PDF Writer:",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://api.genesalenergy.com/uploads/ISO_14001_10000443347_MSC_ENAC_ESP_2_es_ES_20230331_20230331135357_09ae3a4867.pdf",
+   "kind": "khac",
+   "from": "https://genesalenergy.com/",
+   "size": 104655,
+   "pages": 1,
+   "producer": "OpenText PDF Writer: 5.10.0.72",
+   "creator": "Microsoft® Word 2016",
+   "fonts": 5,
+   "chars": 924,
+   "perPage": 924,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "ambient"
+   ],
+   "layout": {
+    "keys": [],
+    "producer": "OpenText PDF Writer:",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 4,
+  "404": 30
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 3,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

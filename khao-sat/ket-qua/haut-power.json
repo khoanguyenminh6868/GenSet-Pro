@@ -1,0 +1,132 @@
+{
+ "id": "haut-power",
+ "at": "2026-12-12T11:40:55.906Z",
+ "sites": [
+  "https://www.haut-power.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.haut-power.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 204,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 145,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 145,
+ "pdf": [],
+ "probes": 1,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.haut-power.com/product/1000kw-perkins-diesel-generator-1250kva-industrial-generator-3-phase-generator-china-supplier/",
+   "name": "1000kW Perkins diesel generator 1250kVA industrial generator 3 phase generator China supplier",
+   "rows": 9,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "standards",
+    "phases",
+    "made_in",
+    "dimensions",
+    "weight",
+    "frequency",
+    "voltage",
+    "current",
+    "brand",
+    "fuel_100",
+    "battery",
+    "noise",
+    "breaker"
+   ]
+  },
+  {
+   "url": "https://www.haut-power.com/product/generator-trailers-200kw-trailer-diesel-generator-sets-with-soundproof-box-250kva-movable-generator/",
+   "name": "200kW trailer diesel generator sets with soundproof box 250kVA movable generator",
+   "rows": 9,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "standards",
+    "power",
+    "made_in",
+    "dimensions",
+    "weight",
+    "frequency",
+    "tank",
+    "voltage",
+    "noise",
+    "brand",
+    "fuel_100",
+    "phases",
+    "battery",
+    "breaker"
+   ]
+  },
+  {
+   "url": "https://www.haut-power.com/product/200kw-chinese-factory-diesel-generator-sets-with-soundproof-canopy-250kva-electric-generator-set-supplier/",
+   "name": "200kW Chinese factory diesel generator sets with soundproof canopy 250kVA electric generator set supplier",
+   "rows": 9,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "standards",
+    "made_in",
+    "dimensions",
+    "weight",
+    "frequency",
+    "tank",
+    "voltage",
+    "noise",
+    "brand",
+    "fuel_100",
+    "phases",
+    "battery",
+    "breaker"
+   ]
+  }
+ ],
+ "status": {
+  "200": 206,
+  "404": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "power": 145,
+  "genset_type": 145,
+  "standards": 145,
+  "phases": 145,
+  "made_in": 145,
+  "dimensions": 145,
+  "weight": 145,
+  "frequency": 145,
+  "voltage": 145,
+  "current": 129,
+  "brand": 145,
+  "fuel_100": 123,
+  "battery": 145,
+  "noise": 145,
+  "breaker": 122,
+  "tank": 29,
+  "power_factor": 14,
+  "ambient": 1
+ },
+ "stopped": false,
+ "minutes": 5,
+ "done": true
+}

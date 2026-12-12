@@ -1,0 +1,264 @@
+{
+ "id": "huachai-deutz",
+ "at": "2026-12-12T10:16:14.294Z",
+ "sites": [
+  "https://deutzchbdp.com/"
+ ],
+ "models": 20,
+ "have": {
+  "model": 20,
+  "power": 20,
+  "frequency": 20,
+  "voltage": 20,
+  "power_factor": 20,
+  "current": 17,
+  "dimensions": 16,
+  "weight": 16,
+  "phases": 4
+ },
+ "perSite": [
+  {
+   "site": "https://deutzchbdp.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 55,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 44,
+ "productPagesMatched": 23,
+ "ourModelsOnWeb": 20,
+ "tablePages": 41,
+ "pdf": [
+  {
+   "url": "https://deutzchbdp.com/upload/3295/download/1/pdf/28_4-marine-diesel-engine_02.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 58666
+  },
+  {
+   "url": "https://deutzchbdp.com/upload/3295/download/1/pdf/1-3-gas-generator-sets.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 45457
+  },
+  {
+   "url": "https://deutzchbdp.com/upload/3295/download/1/pdf/2-2-diesel-engines-for-vehicles.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 44657
+  },
+  {
+   "url": "https://deutzchbdp.com/upload/3295/download/1/pdf/2-3-deutz-diesel-engines.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 41246
+  },
+  {
+   "url": "https://deutzchbdp.com/upload/3295/download/1/pdf/4-outboard-diesel-engine.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1316972
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://deutzchbdp.com/upload/3295/download/1/pdf/1-3-gas-generator-sets.pdf",
+   "kind": "khac",
+   "from": "https://deutzchbdp.com/1-3-gas-generator-sets/221661/",
+   "size": 45457,
+   "pages": 2,
+   "producer": "Acrobat Distiller 10.1.0 (Windows)",
+   "creator": "PScript5.dll Version 5.2.2",
+   "fonts": 2,
+   "chars": 1022,
+   "perPage": 511,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "brand"
+   ],
+   "layout": {
+    "keys": [],
+    "producer": "Acrobat Distiller  (Windows)",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://deutzchbdp.com/upload/3295/download/1/pdf/2-2-diesel-engines-for-vehicles.pdf",
+   "kind": "khac",
+   "from": "https://deutzchbdp.com/2-2-diesel-engines-for-vehicles/221667/",
+   "size": 44657,
+   "pages": 1,
+   "producer": "Acrobat Distiller 10.1.0 (Windows)",
+   "creator": "Acrobat PDFMaker 10.1 Word 版",
+   "fonts": 2,
+   "chars": 572,
+   "perPage": 572,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [
+     "speed"
+    ],
+    "producer": "Acrobat Distiller  (Windows)",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://deutzchbdp.com/upload/3295/download/1/pdf/2-3-deutz-diesel-engines.pdf",
+   "kind": "khac",
+   "from": "https://deutzchbdp.com/2-3-deutz-diesel-engines/221669/",
+   "size": 41246,
+   "pages": 3,
+   "producer": "Acrobat Distiller 10.1.0 (Windows)",
+   "creator": "PScript5.dll Version 5.2.2",
+   "fonts": 2,
+   "chars": 2739,
+   "perPage": 913,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "fuel",
+    "dimensions",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "bore",
+     "speed",
+     "dims",
+     "aircool"
+    ],
+    "producer": "Acrobat Distiller  (Windows)",
+    "sig": "d8c3ed2c"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://deutzchbdp.com/1-1-water-cooled-diesel-generator-sets/221657/",
+   "name": "Deutz Diesel Generator Sets | Power Supplies | Huachai",
+   "rows": 22,
+   "matched": true,
+   "fields": [
+    "brand",
+    "power",
+    "frequency",
+    "phases"
+   ]
+  },
+  {
+   "url": "https://deutzchbdp.com/1-2-11-air-cooled-diesel-generator-sets/221711/",
+   "name": "10kW Deutz Diesel Generator Sets | Air-Cooled Generators | Huachai",
+   "rows": 12,
+   "matched": true,
+   "fields": [
+    "power",
+    "voltage",
+    "frequency",
+    "current",
+    "power_factor",
+    "fuel_100",
+    "freq_regulation",
+    "weight",
+    "phases",
+    "dimensions",
+    "made_in",
+    "brand",
+    "genset_type",
+    "standards",
+    "ambient",
+    "breaker",
+    "battery"
+   ]
+  },
+  {
+   "url": "https://deutzchbdp.com/1-1-3-water-cooled-diesel-generator-sets/221675/",
+   "name": "450kW Deutz Diesel Generator Sets | Power Supplies | Huachai",
+   "rows": 11,
+   "matched": true,
+   "fields": [
+    "power",
+    "voltage",
+    "frequency",
+    "current",
+    "power_factor",
+    "fuel_100",
+    "freq_regulation",
+    "weight",
+    "phases",
+    "dimensions",
+    "made_in",
+    "brand",
+    "genset_type",
+    "standards",
+    "ambient",
+    "breaker",
+    "battery"
+   ]
+  }
+ ],
+ "status": {
+  "200": 55
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 15,
+ "webNewExamples": [
+  "BF6M1015C",
+  "TCD2015V06",
+  "BF6M1015",
+  "BF6M1015CP",
+  "BF8M1015C",
+  "BF8M1015CP",
+  "TCD2015V08",
+  "TCD120V6",
+  "TCD160V8",
+  "F8L413F",
+  "BF8L513",
+  "BF8L513C"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "brand": 24,
+  "power": 42,
+  "frequency": 38,
+  "phases": 24,
+  "voltage": 35,
+  "current": 21,
+  "power_factor": 22,
+  "fuel_100": 36,
+  "freq_regulation": 21,
+  "weight": 39,
+  "dimensions": 37,
+  "made_in": 21,
+  "genset_type": 21,
+  "standards": 36,
+  "ambient": 34,
+  "breaker": 21,
+  "battery": 34,
+  "noise": 16,
+  "fuel": 1
+ },
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

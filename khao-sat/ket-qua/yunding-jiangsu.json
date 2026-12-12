@@ -1,0 +1,49 @@
+{
+ "id": "yunding-jiangsu",
+ "at": "2026-12-12T09:25:32.063Z",
+ "sites": [
+  "https://fdjze.com/"
+ ],
+ "models": 244,
+ "have": {
+  "model": 244,
+  "power": 244,
+  "current": 244,
+  "fuel_100": 244,
+  "dimensions": 244,
+  "weight": 243
+ },
+ "perSite": [
+  {
+   "site": "https://fdjze.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 17,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "200": 17
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

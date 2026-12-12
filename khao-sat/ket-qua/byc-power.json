@@ -1,0 +1,121 @@
+{
+ "id": "byc-power",
+ "at": "2026-12-12T10:13:11.747Z",
+ "sites": [
+  "https://www.bycpower.com/"
+ ],
+ "models": 41,
+ "have": {
+  "model": 41,
+  "power": 40,
+  "power_factor": 1,
+  "fuel_100": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.bycpower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 61,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 10,
+ "productPagesMatched": 2,
+ "ourModelsOnWeb": 41,
+ "tablePages": 4,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.bycpower.com/Diesel-Generator-Powered-By-YuChai-pd561363178.html",
+   "name": "Diesel Generator Powered By YuChai",
+   "rows": 49,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "brand",
+    "fuel_100",
+    "noise",
+    "tank",
+    "voltage",
+    "frequency",
+    "fuel_75"
+   ]
+  },
+  {
+   "url": "https://www.bycpower.com/Self-Starting-600kw-Container-Generator-Manufacturer-pd517297758.html",
+   "name": "Self Starting 600kw Container Generator Manufacturer",
+   "rows": 14,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "voltage",
+    "phases",
+    "fuel_100",
+    "frequency",
+    "dimensions",
+    "weight",
+    "power_factor",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.bycpower.com/High-performance-10-Kva-Open-Diesel-Generator-for-Mining-pd540497758.html",
+   "name": "High-performance 10 Kva Open Diesel Generator for Mining",
+   "rows": 14,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "frequency",
+    "voltage",
+    "power_factor",
+    "phases",
+    "fuel",
+    "tank",
+    "dimensions",
+    "brand"
+   ]
+  }
+ ],
+ "status": {
+  "200": 61
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 7,
+  "genset_type": 10,
+  "brand": 3,
+  "fuel_100": 5,
+  "noise": 4,
+  "tank": 3,
+  "voltage": 7,
+  "frequency": 5,
+  "fuel_75": 2,
+  "phases": 5,
+  "dimensions": 3,
+  "weight": 6,
+  "power_factor": 2,
+  "fuel": 2,
+  "made_in": 6,
+  "load_step": 3,
+  "standards": 1,
+  "current": 2,
+  "battery": 4,
+  "fuel_50": 2
+ },
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

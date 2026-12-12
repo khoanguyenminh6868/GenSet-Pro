@@ -1,0 +1,129 @@
+{
+ "id": "nenjo-generator",
+ "at": "2026-12-12T09:23:09.002Z",
+ "sites": [
+  "https://en.nenjo.cn/"
+ ],
+ "models": 364,
+ "have": {
+  "model": 364,
+  "frequency": 57,
+  "fuel": 10
+ },
+ "perSite": [
+  {
+   "site": "https://en.nenjo.cn/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 79,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 47,
+ "productPagesMatched": 28,
+ "ourModelsOnWeb": 364,
+ "tablePages": 42,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://en.nenjo.cn/products_details/49.html",
+   "name": "30-3000KVA Yuchai Series",
+   "rows": 187,
+   "matched": true,
+   "fields": [
+    "voltage",
+    "standards",
+    "power",
+    "phases",
+    "genset_type",
+    "frequency",
+    "brand",
+    "tank",
+    "noise",
+    "battery"
+   ]
+  },
+  {
+   "url": "https://en.nenjo.cn/products_details/72.html",
+   "name": "30-3000KVA Yuchai Silent Type",
+   "rows": 187,
+   "matched": true,
+   "fields": [
+    "voltage",
+    "standards",
+    "power",
+    "genset_type",
+    "phases",
+    "frequency",
+    "brand",
+    "tank",
+    "noise",
+    "battery"
+   ]
+  },
+  {
+   "url": "https://en.nenjo.cn/products_details/50.html",
+   "name": "30-3000KVA Yuchai Container Type",
+   "rows": 187,
+   "matched": true,
+   "fields": [
+    "voltage",
+    "standards",
+    "power",
+    "genset_type",
+    "phases",
+    "frequency",
+    "brand",
+    "tank",
+    "noise",
+    "battery"
+   ]
+  }
+ ],
+ "status": {
+  "200": 79
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 113,
+ "webNewExamples": [
+  "CENTERHEIGHT160",
+  "HJI88",
+  "HJI108",
+  "HJI128",
+  "CENTERHEIGHT180",
+  "HJI22",
+  "HJI25",
+  "HJI30",
+  "CENTERHEIGHT225",
+  "HJI40",
+  "HJI48",
+  "HJI58"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "voltage": 47,
+  "standards": 47,
+  "power": 47,
+  "phases": 47,
+  "genset_type": 32,
+  "frequency": 45,
+  "brand": 33,
+  "tank": 32,
+  "noise": 32,
+  "battery": 32,
+  "ambient": 9,
+  "dimensions": 9,
+  "weight": 9,
+  "fuel": 1
+ },
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

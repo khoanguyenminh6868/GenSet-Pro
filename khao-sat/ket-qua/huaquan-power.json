@@ -1,0 +1,175 @@
+{
+ "id": "huaquan-power",
+ "at": "2026-12-12T11:46:19.683Z",
+ "sites": [
+  "https://huaquanpower.net/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://huaquanpower.net/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 1157,
+   "left": 2513,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 381,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 182,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://huaquanpower.net/550kw-diesel-generator-mexico/",
+   "name": "550kW Diesel Generator Mexico — Complete Procurement Guide for Industrial Buyers",
+   "rows": 20,
+   "matched": false,
+   "fields": [
+    "noise",
+    "genset_type",
+    "power",
+    "frequency",
+    "voltage",
+    "fuel",
+    "standards",
+    "ambient",
+    "battery",
+    "tank",
+    "fuel_75",
+    "dimensions",
+    "weight",
+    "brand",
+    "iso8528_class",
+    "load_step",
+    "fuel_100",
+    "current",
+    "phases",
+    "made_in",
+    "fuel_50"
+   ]
+  },
+  {
+   "url": "https://huaquanpower.net/500kw-diesel-generator-united-kingdom/",
+   "name": "500kW Diesel Generator in the UK: Industrial Backup Power Solution for Factories and Commercial Facilities",
+   "rows": 19,
+   "matched": false,
+   "fields": [
+    "noise",
+    "genset_type",
+    "frequency",
+    "voltage",
+    "power",
+    "phases",
+    "standards",
+    "fuel_100",
+    "power_factor",
+    "brand",
+    "tank",
+    "fuel_75",
+    "ambient",
+    "battery",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://huaquanpower.net/600kw-diesel-generator-greece/",
+   "name": "600kW Diesel Generator Greece: Reliable Power Solution for Industrial and Commercial Applications",
+   "rows": 19,
+   "matched": false,
+   "fields": [
+    "noise",
+    "genset_type",
+    "frequency",
+    "voltage",
+    "power",
+    "phases",
+    "standards",
+    "fuel_100",
+    "power_factor",
+    "brand",
+    "tank",
+    "fuel_75",
+    "ambient",
+    "battery",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 1157,
+  "403": 3,
+  "404": 571,
+  "410": 19
+ },
+ "refusals": [
+  {
+   "url": "https://huaquanpower.net/--",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://huaquanpower.net/categoria/2-diagnosis-and-maintenance-of-diesel-generator-faults",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://huaquanpower.net//--",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 43,
+ "webNewExamples": [
+  "YC50",
+  "YC75",
+  "YC120",
+  "YC200",
+  "YC250",
+  "SC20",
+  "SC30",
+  "SC50",
+  "NOISELEVEL7MSILENT",
+  "SMALLOFFICE50PEOPLE",
+  "HOSPITAL200BEDS",
+  "DATACENTER1MWIT"
+ ],
+ "maybeLinks": 2,
+ "productFieldPages": {
+  "noise": 319,
+  "genset_type": 290,
+  "power": 312,
+  "frequency": 263,
+  "voltage": 346,
+  "fuel": 22,
+  "standards": 128,
+  "ambient": 200,
+  "battery": 43,
+  "tank": 211,
+  "fuel_75": 196,
+  "dimensions": 293,
+  "weight": 110,
+  "brand": 223,
+  "iso8528_class": 3,
+  "load_step": 12,
+  "fuel_100": 289,
+  "current": 97,
+  "phases": 84,
+  "made_in": 25,
+  "fuel_50": 94,
+  "power_factor": 159,
+  "overload": 46,
+  "breaker": 6,
+  "freq_regulation": 20
+ },
+ "stopped": true,
+ "minutes": 72,
+ "done": true
+}

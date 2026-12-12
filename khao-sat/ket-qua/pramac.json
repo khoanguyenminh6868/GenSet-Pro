@@ -1,0 +1,564 @@
+{
+ "id": "pramac",
+ "at": "2026-12-12T11:02:49.090Z",
+ "sites": [
+  "https://www.pramac.com/"
+ ],
+ "models": 6,
+ "have": {
+  "model": 6,
+  "power": 6,
+  "frequency": 5
+ },
+ "perSite": [
+  {
+   "site": "https://www.pramac.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 609,
+   "left": 1589,
+   "why": "một địa chỉ có hơn 300 bộ lọc / phân trang",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 52,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 1,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.pramac.com/files/eu_data_act_information_notice_and_terms.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 510356
+  },
+  {
+   "url": "https://www.pramac.com/file/112203",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 257954
+  },
+  {
+   "url": "https://www.pramac.com/file/116380",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 3469774
+  },
+  {
+   "url": "https://www.pramac.com/file/117590",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 10254587
+  },
+  {
+   "url": "https://www.pramac.com/file/115894",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 420911
+  },
+  {
+   "url": "https://www.pramac.com/file/112374",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 97399
+  },
+  {
+   "url": "https://www.pramac.com/file/115342",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 269524
+  },
+  {
+   "url": "https://www.pramac.com/file/110917",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 332047
+  },
+  {
+   "url": "https://www.pramac.com/file/112373",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 1126259
+  },
+  {
+   "url": "https://www.pramac.com/file/110555",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 1659027
+  },
+  {
+   "url": "https://www.pramac.com/file/110927",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 429444
+  },
+  {
+   "url": "https://www.pramac.com/file/115358",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 268036
+  },
+  {
+   "url": "https://www.pramac.com/file/114573",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 690020
+  },
+  {
+   "url": "https://www.pramac.com/file/110932",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 324865
+  },
+  {
+   "url": "https://www.pramac.com/file/110908",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 282990
+  },
+  {
+   "url": "https://www.pramac.com/file/110922",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 318557
+  },
+  {
+   "url": "https://www.pramac.com/file/110749",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 135145
+  },
+  {
+   "url": "https://www.pramac.com/file/115893",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 419036
+  },
+  {
+   "url": "https://www.pramac.com/file/113797",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 779875
+  },
+  {
+   "url": "https://www.pramac.com/file/110937",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 1165279
+  },
+  {
+   "url": "https://www.pramac.com/file/42427",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 2775042
+  },
+  {
+   "url": "https://www.pramac.com/file/50832",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 2628798
+  },
+  {
+   "url": "https://www.pramac.com/file/113046",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 780392
+  },
+  {
+   "url": "https://www.pramac.com/file/50734",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 896777
+  },
+  {
+   "url": "https://www.pramac.com/file/51144",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 1019806
+  },
+  {
+   "url": "https://www.pramac.com/file/97959",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 492756
+  },
+  {
+   "url": "https://www.pramac.com/file/42425",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 276837
+  },
+  {
+   "url": "https://www.pramac.com/file/114590",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 676761
+  },
+  {
+   "url": "https://www.pramac.com/file/51114",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 720525
+  },
+  {
+   "url": "https://www.pramac.com/file/51095",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 461052
+  },
+  {
+   "url": "https://www.pramac.com/file/46609",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 843832
+  },
+  {
+   "url": "https://www.pramac.com/file/96665",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 3328855
+  },
+  {
+   "url": "https://www.pramac.com/file/112209",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 1552593
+  },
+  {
+   "url": "https://www.pramac.com/file/113572",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 2528697
+  },
+  {
+   "url": "https://www.pramac.com/file/91615",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 233248
+  },
+  {
+   "url": "https://www.pramac.com/file/46472",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 1251088
+  },
+  {
+   "url": "https://www.pramac.com/file/113106",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 1171033
+  },
+  {
+   "url": "https://www.pramac.com/file/118116",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 1687017
+  },
+  {
+   "url": "https://www.pramac.com/file/51176",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 794028
+  },
+  {
+   "url": "https://www.pramac.com/file/118483",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 2892618
+  },
+  {
+   "url": "https://www.pramac.com/file/51061",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 449453
+  },
+  {
+   "url": "https://www.pramac.com/file/113081",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 217489
+  },
+  {
+   "url": "https://www.pramac.com/file/91436",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 5119188
+  },
+  {
+   "url": "https://www.pramac.com/file/39298",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 730724
+  },
+  {
+   "url": "https://www.pramac.com/file/113198",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 397981
+  },
+  {
+   "url": "https://www.pramac.com/file/110727",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 1042235
+  },
+  {
+   "url": "https://www.pramac.com/file/51074",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 531057
+  },
+  {
+   "url": "https://www.pramac.com/file/42424",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 13774026
+  },
+  {
+   "url": "https://www.pramac.com/file/51079",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 445267
+  },
+  {
+   "url": "https://www.pramac.com/file/100273",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 260803
+  },
+  {
+   "url": "https://www.pramac.com/file/51088",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 903726
+  }
+ ],
+ "probes": 52,
+ "samples": [
+  {
+   "url": "https://www.pramac.com/file/97959",
+   "kind": "to-may",
+   "from": "https://www.pramac.com/product-category?folder=284",
+   "size": 492756,
+   "pages": 2,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 18.1 (Windows)",
+   "fonts": 8,
+   "chars": 7063,
+   "perPage": 3532,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 6,
+   "fields": [
+    "power",
+    "voltage",
+    "genset_type",
+    "frequency",
+    "tank",
+    "battery",
+    "fuel"
+   ],
+   "layout": {
+    "keys": [
+     "tank",
+     "controller",
+     "voltage"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.pramac.com/file/42427",
+   "kind": "catalogue",
+   "from": "https://www.pramac.com/product-category?folder=4335",
+   "size": 2775042,
+   "pages": 9,
+   "producer": "Adobe PDF Library 18.0",
+   "creator": "Adobe InDesign 21.1 (Windows)",
+   "fonts": 9,
+   "chars": 10803,
+   "perPage": 1200,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "dimensions",
+    "battery",
+    "genset_type",
+    "standards",
+    "weight",
+    "overload"
+   ],
+   "layout": {
+    "keys": [
+     "dims",
+     "eff",
+     "speed",
+     "battery",
+     "start",
+     "weight",
+     "ip"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "e650640f"
+   }
+  },
+  {
+   "url": "https://www.pramac.com/files/eu_data_act_information_notice_and_terms.pdf",
+   "kind": "khac",
+   "from": "https://www.pramac.com/",
+   "size": 510356,
+   "pages": 16,
+   "producer": "Microsoft® Word per Microsoft 365",
+   "creator": "Microsoft® Word per Microsoft 365",
+   "fonts": 9,
+   "chars": 39025,
+   "perPage": 2439,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "made_in",
+    "frequency",
+    "voltage"
+   ],
+   "layout": {
+    "keys": [
+     "ip",
+     "voltage",
+     "speed"
+    ],
+    "producer": "Microsoft® Word per Microsoft",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.pramac.com/product?product=15218&folder=37",
+   "name": "HX10M",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "battery",
+    "weight",
+    "standards",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "https://www.pramac.com/product-category?folder=287",
+   "name": "Diesel Generators <830 kVA",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "battery",
+    "weight",
+    "standards",
+    "power",
+    "genset_type",
+    "tank"
+   ]
+  },
+  {
+   "url": "https://www.pramac.com/product?product=587&folder=43",
+   "name": "GS/P25",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "battery",
+    "weight",
+    "standards",
+    "dimensions"
+   ]
+  }
+ ],
+ "status": {
+  "200": 612,
+  "403": 1
+ },
+ "refusals": [
+  {
+   "url": "https://www.pramac.com/file/42426",
+   "why": "HTTP 403 (PDF)"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 52,
+ "productFieldPages": {
+  "battery": 52,
+  "weight": 52,
+  "standards": 52,
+  "dimensions": 48,
+  "power": 10,
+  "genset_type": 7,
+  "tank": 1,
+  "phases": 9,
+  "frequency": 9,
+  "voltage": 9,
+  "brand": 9,
+  "power_factor": 6
+ },
+ "stopped": false,
+ "minutes": 35,
+ "done": true
+}

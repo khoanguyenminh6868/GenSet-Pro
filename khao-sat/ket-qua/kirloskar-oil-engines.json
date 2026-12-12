@@ -1,0 +1,396 @@
+{
+ "id": "kirloskar-oil-engines",
+ "at": "2026-12-12T10:17:55.005Z",
+ "sites": [
+  "https://www.kirloskaroilengines.com/"
+ ],
+ "models": 15,
+ "have": {
+  "model": 15,
+  "power": 15
+ },
+ "perSite": [
+  {
+   "site": "https://www.kirloskaroilengines.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 140,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 16
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 3,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/541738/556812/Kirloskar-Non-listed-engine-Brochure-14092021.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/541738/585104/mega_t_15_12-min+%281%29.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/541738/585104/mega_t_12_lw-s-min.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/541738/585104/min_t_5_p-min+%281%29.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/541738/585104/min_t_8_5-min+DIESEL+%281%29.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/541738/585104/min_t_8_5-min+HP+DIESEL+%281%29.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/541738/585104/min_t_dlx-min+%281%29.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/541738/585104/univator_manual-min+%281%29.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/541738/585104/kubix_-_243-min+%281%29.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/541738/1595231/13_KOEL_Chairman%27s+speech+AGM_11+Aug+2022.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/541738/o/Share%20Capital%20details.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/541738/o/Earnings%20Call%20Presentation_September%202022_Q2%20FY23.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/541738/o/KOEL%20-%20Investor%20Day%20Presentation%20-%2023rd%20August%202022_updated.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/541738/o/SE_Investor%20Call_10th%20February%202023.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/541738/1595231/Investor+Contact_as+on+September+2022.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/541738/1596350/Kirloskar-iLand-Brochure.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/microgrid_new.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/6887317/8805464/KOEL_Q2FY27_Financials.pdf/b1f35d02-03d6-a771-e34b-5b37294b0f05?t=1793795154866",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1939670
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/6887317/8805788/KOEL_Q2FY27_Earnings+Call+Invite.pdf/08d13332-519a-b879-c316-f4585a9e2750?t=1793800574574",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 819763
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/6887317/8805775/KOEL_Q2FY27_Earnings+Presentation.pdf/09a522fd-f4b4-d8f4-685e-6eb59606cb83?t=1793800476305",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 1290362
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/6887317/8832724/KOEL_Q2FY27_Earnings+Call+Transcript.pdf/51406475-7885-5671-9f39-62c5a0b4a48a?t=1794390715955",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/6887317/8805477/KOEL_Q2FY27_Press+Release.pdf/79c1f0c1-29f1-6cce-cfea-99465898792c?t=1793795184074",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/6887317/7009757/Notice%20of%20Book%20Closure%20published%20in%20the%20newspaper%20-%20July%202017.pdf/fbc02b7a-1861-9034-de95-ec70b4ee9913",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/6887317/7009755/Notice%20of%20Book%20Closure%20published%20in%20the%20newspaper%20-%20July%202016.pdf/05ae2d5a-abbf-6948-c0b4-25529d43c7a2",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/6887317/7009753/Notice%20of%20Book%20Closure%20published%20in%20the%20newspaper%20-%20July%202015.pdf/ee6275a5-d462-1ddb-41d3-534575040871",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/6887317/7012932/Annual%20Return%20FY%202024-25.pdf/a2eb0c53-451b-b534-3016-2276e43fda4e",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/6887317/7012930/Annual%20Return_FY%202023-24.pdf/4534dadc-37e0-07d4-5056-2457f91c6a80",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/6887317/7012928/Annual%20Return_FY%202022-23.pdf/d16dce1f-7be8-9abf-24fb-f9af2fea9c69",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/6887317/7012926/Annual%20Return_FY%202021-22.pdf/bb0fb12a-df75-ed11-3444-3d7aa4266614",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/6887317/7012924/Annual%20Retun_FY%202020-21.pdf/65de294a-c064-c44e-799e-a9dc25ab57c5",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/6887317/7012922/Annual%20Return_FY%202019-20.pdf/b9b0df94-0502-e99d-cdda-d0a291237005",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/6887317/7007749/7_Intimation%20to%20SE%20for%204th%20report%20on%20re-lodgement%20-%2028.11.2025.pdf/8d93351e-2517-bd9a-5548-c742fe8ec762",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/6887317/7007749/4%20Intimation%20to%20SE%20for%202nd%20report%20on%20re-lodgement%20-%2030.09.2025.pdf/119d6975-2936-fe05-d154-24633fd890e1",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/6887317/7007749/3%20Intimation%20to%20SE%20for%201st%20report%20on%20re-lodgement%20-%2029.08.2025.pdf/05bd4a69-d571-2b56-6e0c-4459ebb23ce0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/6887317/7007749/2%20Intimation%20for%201st%20newspaper%20advertisement%20for%20re-lodgement%20of%20transfer%20requests_13%20Aug%2025.pdf/d97251a5-9f8f-7db8-4ef9-d32cc4e05732",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": null
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/6887317/7007749/1%20SEBI%20Circular%20for%20Special%20Window%20for%20Re-lodgement%20of%20Transfer%20Requests%20of%20Physical%20Shares.pdf/b6d2511f-e8c3-c6cb-1e78-54991c2b55dc",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": null
+  }
+ ],
+ "probes": 20,
+ "samples": [
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/6887317/8805464/KOEL_Q2FY27_Financials.pdf/b1f35d02-03d6-a771-e34b-5b37294b0f05?t=1793795154866",
+   "kind": "to-may",
+   "from": "https://www.kirloskaroilengines.com/investors",
+   "size": 1939670,
+   "pages": 15,
+   "producer": "Adobe Acrobat (64-bit) 26 Paper Capture Plug-in",
+   "creator": "Canon iR C3326  PDF",
+   "fonts": 73,
+   "chars": 44137,
+   "perPage": 2942,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "fuel_100",
+    "power_factor",
+    "standards",
+    "noise"
+   ],
+   "layout": {
+    "keys": [
+     "fuel",
+     "gov",
+     "pf"
+    ],
+    "producer": "Adobe Acrobat (-bit)  Paper Capture Plug",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/6887317/8805788/KOEL_Q2FY27_Earnings+Call+Invite.pdf/08d13332-519a-b879-c316-f4585a9e2750?t=1793800574574",
+   "kind": "to-may",
+   "from": "https://www.kirloskaroilengines.com/investors",
+   "size": 819763,
+   "pages": 2,
+   "producer": "Adobe PDF Library 26.2.15",
+   "creator": "Acrobat PDFMaker 26 for Word",
+   "fonts": 9,
+   "chars": 2075,
+   "perPage": 1038,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.kirloskaroilengines.com/documents/6887317/8805775/KOEL_Q2FY27_Earnings+Presentation.pdf/09a522fd-f4b4-d8f4-685e-6eb59606cb83?t=1793800476305",
+   "kind": "khac",
+   "from": "https://www.kirloskaroilengines.com/investors",
+   "size": 1290362,
+   "pages": 18,
+   "producer": "Microsoft® PowerPoint® for Microsoft 365",
+   "creator": "Microsoft® PowerPoint® for Microsoft 365",
+   "fonts": 7,
+   "chars": 13709,
+   "perPage": 762,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "noise"
+   ],
+   "layout": {
+    "keys": [
+     "engPower"
+    ],
+    "producer": "Microsoft® PowerPoint® for Microsoft",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 1396,
+  "404": 27
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 20,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 37,
+ "done": true
+}

@@ -1,0 +1,89 @@
+{
+ "id": "engga",
+ "at": "2026-12-12T11:39:52.458Z",
+ "sites": [
+  "https://en.engga.cn/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://en.engga.cn/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 37,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 23,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 23,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://en.engga.cn/Products.html",
+   "name": "Engga (Yangjiang) Electric Co., Ltd.",
+   "rows": 32,
+   "matched": false,
+   "fields": [
+    "standards",
+    "power",
+    "voltage",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://en.engga.cn/Product/1465400917624324096-0-8.html",
+   "name": "Engga (Yangjiang) Electric Co., Ltd.",
+   "rows": 32,
+   "matched": false,
+   "fields": [
+    "standards",
+    "power",
+    "voltage",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://en.engga.cn/Product_1/54.html",
+   "name": "Z SERIES MEDIUM &amp; LOW SPPED GENERATORS",
+   "rows": 22,
+   "matched": false,
+   "fields": [
+    "power",
+    "voltage",
+    "power_factor",
+    "frequency",
+    "standards",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 37
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "standards": 5,
+  "power": 23,
+  "voltage": 23,
+  "weight": 23,
+  "power_factor": 5,
+  "frequency": 2,
+  "phases": 1
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

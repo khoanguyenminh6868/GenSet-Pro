@@ -1,0 +1,133 @@
+{
+ "id": "wiseke-taizhou",
+ "at": "2026-12-12T09:28:38.130Z",
+ "sites": [
+  "https://wisekepower.com/"
+ ],
+ "models": 150,
+ "have": {
+  "model": 150,
+  "power": 150,
+  "dimensions": 149,
+  "weight": 149,
+  "frequency": 1
+ },
+ "perSite": [
+  {
+   "site": "https://wisekepower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 55,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 21,
+ "productPagesMatched": 3,
+ "ourModelsOnWeb": 150,
+ "tablePages": 11,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://wisekepower.com/weichai-power/",
+   "name": "Weichai Power Diesel Generator",
+   "rows": 74,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "frequency",
+    "dimensions",
+    "noise",
+    "fuel_75",
+    "fuel_50",
+    "power_factor",
+    "ambient",
+    "weight",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://wisekepower.com/cummins/ccec-generator/",
+   "name": "Diesel Generator Powered by CCEC Cummins",
+   "rows": 66,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "power",
+    "ambient",
+    "standards",
+    "dimensions",
+    "weight",
+    "power_factor"
+   ]
+  },
+  {
+   "url": "https://wisekepower.com/cummins/dcec-generator/",
+   "name": "Diesel Generator Powered by DCEC Cummins (18–480 kW)",
+   "rows": 56,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "standards",
+    "power",
+    "dimensions",
+    "weight",
+    "power_factor"
+   ]
+  }
+ ],
+ "status": {
+  "200": 55,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 358,
+ "webNewExamples": [
+  "WDL8P1",
+  "WDL11P1",
+  "WDL13P1",
+  "WDL18P1",
+  "WDL24P1",
+  "WDL26P1",
+  "WDL28P1",
+  "WDL35P1",
+  "WDL40P1",
+  "WDL53P1",
+  "WDL57P1",
+  "WDL70P1"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 21,
+  "power": 21,
+  "frequency": 10,
+  "dimensions": 11,
+  "noise": 3,
+  "fuel_75": 7,
+  "fuel_50": 7,
+  "power_factor": 7,
+  "ambient": 6,
+  "weight": 11,
+  "standards": 4,
+  "fuel": 1,
+  "made_in": 3,
+  "voltage": 1,
+  "phases": 1,
+  "tank": 3,
+  "breaker": 1,
+  "brand": 1,
+  "fuel_100": 1
+ },
+ "stopped": false,
+ "minutes": 6,
+ "done": true
+}

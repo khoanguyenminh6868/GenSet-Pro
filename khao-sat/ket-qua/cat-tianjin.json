@@ -1,0 +1,185 @@
+{
+ "id": "cat-tianjin",
+ "at": "2026-12-12T10:56:09.198Z",
+ "sites": [
+  "https://www.cat-cn.com/"
+ ],
+ "models": 11,
+ "have": {
+  "model": 11,
+  "power": 11,
+  "frequency": 11
+ },
+ "perSite": [
+  {
+   "site": "https://www.cat-cn.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 35,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.cat-cn.com/by-industry/pdf/Cat_industrial_ratings_guide_ENGLISH_LR.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1152058
+  },
+  {
+   "url": "https://www.cat-cn.com/by-industry/electric-power/pdf/LCXE22745-20.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 13073639
+  },
+  {
+   "url": "https://www.cat-cn.com/by-industry/pdf/LCCW2462-20_cn.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 64067302
+  },
+  {
+   "url": "https://www.cat-cn.com/by-industry/pdf/LECW2462-30.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 14508801
+  },
+  {
+   "url": "https://www.cat-cn.com/by-industry/oil-and-gas/product-support/CAT_Consumables_Brochure_Filters_FINAL_CN-LR.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1731385
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20221013-0b2d8-a3487",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1756228
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20260216-860b7-eb21a",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 841009
+  }
+ ],
+ "probes": 2,
+ "samples": [
+  {
+   "url": "https://www.cat-cn.com/by-industry/electric-power/pdf/LCXE22745-20.pdf",
+   "kind": "to-may",
+   "from": "https://www.cat-cn.com/by-industry/electric-power/industries-applications.html",
+   "size": 13073639,
+   "pages": 64,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 19.4 (Windows)",
+   "fonts": 12,
+   "chars": 26482,
+   "perPage": 414,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 11,
+   "kvaValues": 12,
+   "fields": [
+    "power",
+    "frequency",
+    "fuel_100",
+    "power_factor",
+    "overload",
+    "voltage",
+    "noise",
+    "breaker",
+    "current"
+   ],
+   "layout": {
+    "keys": [
+     "controller",
+     "emission",
+     "fuel",
+     "pf",
+     "speed",
+     "voltage",
+     "noise",
+     "breaker",
+     "bore",
+     "disp",
+     "eff"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "68a3f9dd"
+   }
+  },
+  {
+   "url": "https://www.cat-cn.com/by-industry/pdf/LCCW2462-20_cn.pdf",
+   "kind": "to-may",
+   "err": "quá 30 MB"
+  },
+  {
+   "url": "https://www.cat-cn.com/by-industry/pdf/Cat_industrial_ratings_guide_ENGLISH_LR.pdf",
+   "kind": "catalogue",
+   "from": "https://www.cat-cn.com/by-industry/industrial-power.html",
+   "size": 1152058,
+   "pages": 36,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 19.1 (Windows)",
+   "fonts": 8,
+   "chars": 18763,
+   "perPage": 521,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "fuel_50",
+    "overload",
+    "dimensions",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "asp",
+     "aircool",
+     "cyl",
+     "bore",
+     "weight"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "b049a4a6"
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 36,
+  "404": 5
+ },
+ "refusals": [
+  {
+   "url": "https://www.cat-cn.com/by-industry/electric-power/request-a-quote.html",
+   "why": "CAPTCHA"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 2,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

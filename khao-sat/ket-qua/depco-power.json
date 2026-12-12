@@ -1,0 +1,52 @@
+{
+ "id": "depco-power",
+ "at": "2026-12-12T09:11:19.309Z",
+ "sites": [
+  "https://www.depcogenerator.com/"
+ ],
+ "models": 519,
+ "have": {
+  "model": 519,
+  "power": 517,
+  "frequency": 519,
+  "voltage": 513,
+  "phases": 513,
+  "fuel": 509,
+  "tank": 490,
+  "dimensions": 512
+ },
+ "perSite": [
+  {
+   "site": "https://www.depcogenerator.com/",
+   "robots": -1,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 0,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0,
+   "home": "fetch failed"
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "err": 4
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}
