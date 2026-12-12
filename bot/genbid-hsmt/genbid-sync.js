@@ -61,7 +61,7 @@ const {
   checkResult, comparedNothing, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
   ARCHIVE_LIMITS, archiveOrder, unreadList, ocrFailNote, unrarList, tarList, archiveRefusal, unrarFail, tarFail, isNulFile, pdfNeedsOcr, batchRows,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk, translationParts, syncTodo, hsmtTextId, newTextSet,
-  INVESTOR_LIST_URL, INVESTOR_STOP_HOURS, investorLookupComplete, investorId, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
+  INVESTOR_LIST_URL, INVESTOR_STOP_HOURS, investorLookupComplete, investorIsIndividual, investorId, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
 } = require("./sync-pure.js");
 
 // ---------- web (Vercel) ----------
@@ -2483,6 +2483,8 @@ async function runFinish() {
 const INVESTOR_FILE = path.join(ROOT, ".genbid-investors.json"); // { checkedSync, nextAt } của máy này (GenBid-Bot.ps1 đọc)
 const INVESTOR_GAP_MS = 5000;
 class SiteStop extends Error {}
+// Dấu "đã xem, là cá nhân": HMAC của mã bằng khoá bot (không lưu mã, không lộ số định danh; không đảo ngược được nếu không có khoá).
+const investorMark = (code) => require("crypto").createHmac("sha256", token()).update(String(code).toLowerCase()).digest("hex").slice(0, 16);
 class MorePages extends Error {} // mã khớp "chứa" nhiều đơn vị mà trang đầu không có đúng mã: không ghi notFound, thử lại sau
 async function investorCodes() {
   // Mã chủ đầu tư của mọi gói máy phát đã biết (bidhist + danh sách gói đang theo dõi), gói mới trước.
@@ -2502,6 +2504,7 @@ async function investorOne(page, seen, code) {
   const found = (await (await list).json())?.ebidOrgInfos, rows = Array.isArray(found?.content) ? found.content : [];
   const row = rows.find((r) => String(r?.orgCode || "").replace(/^vn/i, "").toLowerCase() === code.toLowerCase());
   if (!row && !investorLookupComplete(found)) throw new MorePages(`kết quả tìm mã nhiều hơn một trang (${rows.length} dòng), không thấy đúng mã ở trang đầu`);
+  if (row && investorIsIndividual({ row })) return { individual: true }; // cá nhân: không mở trang chi tiết, không đọc thêm
   if (!row) return { code, notFound: true, fetchedAt: now(), src: INVESTOR_LIST_URL };
   await page.waitForTimeout(1200);
   // Thẻ kết quả: dòng mã "vn<mã>" (h4) + tên đơn vị (h2, bấm được) → trang chi tiết "detail-cdt".
@@ -2514,6 +2517,7 @@ async function investorOne(page, seen, code) {
   await page.waitForTimeout(1500);
   if (await challenged(page)) throw new SiteStop("muasamcong yêu cầu xác minh");
   const pick = (re) => seen.filter((s) => re.test(s.url)).flatMap((s) => (Array.isArray(s.body) ? s.body : []));
+  if (investorIsIndividual({ detail: info, row, types: pick(/get-business-type-list/) })) return { individual: true }; // không ghi gì về cá nhân
   const d = investorDoc({ code, detail: info, row, url: page.url(), at: now(),
     areas: pick(/get-area-by-code/), agencies: pick(/categories-by-cat-type/), types: pick(/get-business-type-list/) });
   if (!d) throw new Error("trang chi tiết không phải của mã này");
@@ -2542,10 +2546,10 @@ async function runInvestors() {
     if (back?.host !== host) return `Chủ đầu tư: máy ${back?.host} đang làm, nhường`;
     round = back;
     have = Object.fromEntries((await allDocs("investor")).map((d) => [d.id, d.data]));
-    targets = investorTargets(await investorCodes(), have, { tried: round.tried || {} });
+    targets = investorTargets(await investorCodes(), have, { tried: round.tried || {}, skipped: round.skipped || {}, hashOf: investorMark });
   }
-  const tried = { ...(round?.tried || {}) }, rows = [], lines = [];
-  let stop = "", done = 0, missing = 0, failed = 0, streak = 0, i = 0;
+  const tried = { ...(round?.tried || {}) }, skipped = { ...(round?.skipped || {}) }, rows = [], lines = [];
+  let stop = "", done = 0, missing = 0, personal = 0, failed = 0, streak = 0, i = 0;
   if (targets.length) {
     const { ctx, page } = await openBrowser();
     const seen = [];
@@ -2569,6 +2573,7 @@ async function runInvestors() {
         try {
           const d = await investorOne(page, seen, code);
           if (stop) break;
+          if (d.individual) { personal++; if (!sample) skipped[investorMark(code)] = now().slice(0, 10); if (dry) log("  (cá nhân, bỏ qua, không in mã)"); streak = 0; await page.waitForTimeout(INVESTOR_GAP_MS); continue; }
           if (d.notFound) missing++; else done++;
           if (investorKeep(have[code], d)) rows.push({ coll: "investor", id: code, data: d });
           if (dry) log(`  ${code}: ${JSON.stringify(d)}`);
@@ -2587,16 +2592,16 @@ async function runInvestors() {
     } finally { await ctx.close().catch(() => {}); }
   }
   if (!dry && rows.length) await post(rows.splice(0), { retry: 2 });
-  const left = targets.length - done - missing - failed;
+  const left = targets.length - done - missing - failed - personal;
   if (!sample && !dry) {
     const finished = !stop && left <= 0;
-    await post([{ coll: "investorround", id: "current", data: { ...round, host, tried, leaseUntil: now(), lastRunAt: now(), left: Math.max(0, left),
+    await post([{ coll: "investorround", id: "current", data: { ...round, host, tried, skipped, leaseUntil: now(), lastRunAt: now(), left: Math.max(0, left),
       ...(finished ? { doneAt: now() } : {}), ...(stop ? { stoppedAt: now(), stopWhy: stop } : { stoppedAt: "", stopWhy: "" }) } }]);
     // Hết mã mới sau mốc Sync này: GenBid-Bot.ps1 thôi khởi động lượt tới khi có Sync mới (checkedSync). Bị chặn (xác minh, 401 /
     // 403 / 429): máy này thôi thử trong 12 giờ.
     writeJson(INVESTOR_FILE, { checkedSync: finished ? lastSync : "", nextAt: stop ? new Date(Date.now() + INVESTOR_STOP_HOURS * 3600e3).toISOString() : "" });
   }
-  return `Chủ đầu tư: ${targets.length} mã mới cần lấy, lấy được ${done}, không có trên muasamcong ${missing}, lỗi ${failed}, còn ${Math.max(0, left)}${stop ? `; DỪNG: ${stop}` : ""}${lines.length ? `; ${lines.join("; ")}` : ""}`;
+  return `Chủ đầu tư: ${targets.length} mã mới cần lấy, lấy được ${done}, không có trên muasamcong ${missing}, cá nhân (không lưu) ${personal}, lỗi ${failed}, còn ${Math.max(0, left)}${stop ? `; DỪNG: ${stop}` : ""}${lines.length ? `; ${lines.join("; ")}` : ""}`;
 }
 
 // ---------- main ----------

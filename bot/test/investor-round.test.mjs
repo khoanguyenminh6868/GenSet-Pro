@@ -159,3 +159,26 @@ test("lịch: máy khác tôn trọng stoppedAt 12 giờ của investorround; qu
   // Chính máy bị chặn cũng nghỉ (cùng quy tắc, không chỉ tệp của máy).
   assert.equal(P.investorDue({ ...base, host: "sandbox", round: stopped(1) }).due, false);
 });
+
+// Chủ đầu tư là cá nhân (điều phối 12/12/2026): không lưu tên / địa chỉ / số định danh; nhận biết bằng trường trang trả về.
+test("nhận biết cá nhân bằng idTypes / loại hình của trang, không đoán theo tên hay theo mã; đơn vị mã z… không bị bỏ nhầm", () => {
+  const types = [{ code: "LLC1", name: "Công ty trách nhiệm hữu hạn một thành viên" }, { code: "CN", name: "Cá nhân, hộ kinh doanh" }]; // danh mục GIẢ
+  const is = (o) => P.investorIsIndividual(o);
+  assert.equal(is({ detail: { idTypes: "TAX_CODE", businessType: "LLC1" }, types }), false); // đơn vị
+  assert.equal(is({ detail: { idTypes: "CITIZEN_ID_GIA", businessType: "LLC1" }, types }), true); // loại giấy tờ khác MST
+  assert.equal(is({ row: { idTypes: "PASSPORT_GIA" } }), true); // chỉ có ở dòng danh sách
+  assert.equal(is({ detail: { businessType: "CN" }, types }), true); // loại hình "Cá nhân…"
+  assert.equal(is({ detail: { orgCode: "vnz000055565", orgFullName: "Nguyễn Văn Giả", businessType: "LLC1", idTypes: "TAX_CODE" }, types }), false); // mã z…, tên giống người: không đoán
+  assert.equal(is({ detail: { orgCode: "vnz000055565" }, types }), false); // thiếu cả hai trường: không coi là cá nhân
+  assert.equal(is({}), false);
+  assert.equal(is({ detail: { idTypes: null, businessType: null } }), false);
+});
+
+test("mã cá nhân đã xem (chỉ dấu băm, không lưu mã) không bị đọc lại; mã khác vẫn lấy", () => {
+  const hashOf = (id) => "h:" + id.length + id.slice(-2); // băm GIẢ
+  const codes = ["0100000001", "0100000002", "z000055565"];
+  const skipped = { [hashOf("0100000002")]: "2026-12-12" };
+  assert.deepEqual(P.investorTargets(codes, {}, { skipped, hashOf }), ["0100000001", "z000055565"]);
+  assert.deepEqual(P.investorTargets(codes, {}, { skipped }), codes); // không có hashOf: không lọc (lượt thử --codes)
+  assert.ok(!JSON.stringify(skipped).includes("0100000002")); // dấu không chứa mã
+});

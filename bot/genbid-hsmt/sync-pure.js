@@ -1343,6 +1343,18 @@ function officeWebOf(s) {
   const w = String(s ?? "").trim();
   return w && !/[@\s]/.test(w) && /^(https?:\/\/)?[\p{L}\p{N}-]+(\.[\p{L}\p{N}-]+)+(\/\S*)?$/iu.test(w) ? w : "";
 }
+// Chủ đầu tư là CÁ NHÂN (Khoa duyệt 12/12/2026 qua điều phối): không lưu tên, địa chỉ, số định danh. Nhận biết bằng trường trang trả về,
+// không đoán theo tên hay theo mã: `idTypes` (loại giấy tờ; đơn vị có MST là "TAX_CODE", loại khác = giấy tờ cá nhân) hoặc loại hình
+// (`businessType` đã dịch qua danh mục) bắt đầu bằng "Cá nhân". Thiếu cả hai → KHÔNG coi là cá nhân (không bỏ nhầm đơn vị). Mã "z…"
+// của đơn vị không phải dấu hiệu cá nhân. (Giá trị `idTypes` của cá nhân chưa đo trên trang thật: mọi giá trị khác TAX_CODE tính là cá nhân.)
+function investorIsIndividual({ detail, row, types = [] } = {}) {
+  const o = detail || {}, r = row || {};
+  const idType = String(o.idTypes ?? r.idTypes ?? "").trim().toUpperCase();
+  if (idType && idType !== "NULL" && idType !== "TAX_CODE") return true;
+  const code = String(o.businessType ?? r.businessType ?? "").trim();
+  const name = String((Array.isArray(types) ? types : []).find((x) => x && code && String(x.code) === code)?.name || "").trim();
+  return /^cá nhân/iu.test(name);
+}
 // Một doc investor/<mã> từ dữ liệu trang đã tải. null khi chi tiết không phải của đúng mã (tìm "contains" trả cả chi nhánh).
 // at: giờ lấy (ISO); url: trang chi tiết đã mở (link nguồn). Trường nguồn không có → "".
 function investorDoc({ code, detail, row, areas = [], agencies = [], types = [], url = "", at = "" }) {
@@ -1367,7 +1379,8 @@ function investorDoc({ code, detail, row, areas = [], agencies = [], types = [],
 // thử lại sau INVESTOR_RETRY_DAYS ngày.
 const INVESTOR_RETRY_DAYS = 7;
 const INVESTOR_STOP_HOURS = 12; // bị chặn (xác minh, 401 / 403 / 429): MỌI máy thôi thử trong chừng này giờ (investorround.stoppedAt)
-function investorTargets(codes, have, { now = Date.now(), tried = {} } = {}) {
+// skipped: { <dấu của mã>: ngày } các mã đã xác định là cá nhân (KHÔNG lưu mã, chỉ dấu băm do hashOf(mã) tính): không đọc lại.
+function investorTargets(codes, have, { now = Date.now(), tried = {}, skipped = {}, hashOf = null } = {}) {
   const out = [], seen = new Set();
   for (const c of codes || []) {
     const id = investorId(c);
@@ -1375,6 +1388,7 @@ function investorTargets(codes, have, { now = Date.now(), tried = {} } = {}) {
     seen.add(id);
     const t = tried?.[id], at = Date.parse(t?.at || "");
     if (t && Number.isFinite(at) && now - at < INVESTOR_RETRY_DAYS * 864e5) continue;
+    if (hashOf && skipped?.[hashOf(id)]) continue;
     if (!have?.[id]) out.push(id);
   }
   return out;
@@ -1422,7 +1436,7 @@ function investorDue({ now = Date.now(), offsetH = 7, slots = ["10:10", "14:10",
 }
 
 module.exports = {
-  INVESTOR_RETRY_DAYS, INVESTOR_STOP_HOURS, investorLookupComplete, INVESTOR_LIST_URL, investorId, officePhoneOf, officeWebOf, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
+  INVESTOR_RETRY_DAYS, INVESTOR_STOP_HOURS, investorLookupComplete, investorIsIndividual, INVESTOR_LIST_URL, investorId, officePhoneOf, officeWebOf, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
   hsmtTextId, newTextSet, hsmtTextIds,
   ANALYSIS_FIELDS, unwrapAnalysis, analysisEmpty, missedAuto,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk,
