@@ -38,7 +38,7 @@ test("C: dòng tổ máy biao-xiamen AI-1500 ghi '≥5%' → doc tổ máy có 5
 
 test("danh sách (từ danh mục) = bản chuẩn: cùng model, tên, công suất, tần số, động cơ, đầu phát; chi tiết vẽ đủ mục", () => {
   const list = ["superwatt-swt", "awt-aiweite", "biao-xiamen", "acepow-fuan"].map(sup);
-  const rows = TM.indexOf(CAT.build(list), CAT.keyOf);
+  const rows = TM.indexOf(CAT.build(list), CAT.gensetKeyOf);
   const std = new Map();
   for (const d of standardOf(list).filter((x) => x.part === "genset")) for (const [k, m] of Object.entries(d.models)) std.set(`${d.supplierId}|${k}`, m);
   assert.deepEqual(rows.map((r) => r.id).sort(), [...std.keys()].sort());

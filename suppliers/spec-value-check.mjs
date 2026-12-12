@@ -206,7 +206,11 @@ export const looseCode = (m) => String(m ?? "").normalize("NFKC").toUpperCase().
 // writes on purpose: kept apart like ^ / ★. "khoa-tach": groups Khoa chose to keep apart that no mark tells (explicit list, not a
 // rule): rcg-power "R-C…D5/S" ↔ "R-C…D5-S" (Khoa 24/11/2026).
 export const KEEP_APART = new Set(["genset|rcg-power|RC1375D5S", "genset|rcg-power|RC1500D5S", "genset|rcg-power|RC1875D5S"]);
-export const dupKind = (models, group = null) => (models.some((m) => /[\^★#※]/.test(String(m))) ? "dau-co-nghia" : models.some((m) => /\([ME]\)/.test(String(m))) ? "ngoac-m-e" : group && KEEP_APART.has(group) ? "khoa-tach" : "khac");
+// "dau-cham": genset names told apart only by a dot between two digits ("GKW-1.5GF" / "GKW-15GF": 1,5 / 15 kW), kept apart by
+// catalog.js gensetKeyOf (to-may-dau-cham, Khoa duyệt 12/12/2026); engine / alternator codes still merge them (keyOf).
+const dotKey = (m) => String(m ?? "").normalize("NFKC").toUpperCase().replace(/(?<=\d)\.(?=\d)/g, "\u0001").replace(/[^\p{L}\p{N}\u0001]/gu, "");
+export const dupKind = (models, group = null) => (models.some((m) => /[\^★#※]/.test(String(m))) ? "dau-co-nghia" : models.some((m) => /\([ME]\)/.test(String(m))) ? "ngoac-m-e" : group && KEEP_APART.has(group) ? "khoa-tach"
+  : String(group).startsWith("genset|") && new Set(models.map(dotKey)).size === models.length ? "dau-cham" : "khac");
 // Same code under several keys. Keys scoped to a supplier (`id|code`, "STC-10" of different factories) are different
 // machines by design and are counted apart. Genset names belong to their supplier: compared inside one supplier only.
 export function dupCodes(docs) {
@@ -300,7 +304,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   for (const [k, s] of Object.entries(stats)) if (s.hasRule) console.log(`${k} | ${s.values} | ${s.bad} | ${s.soft} | ${Object.entries(s.rules).map(([r, c]) => `${r} ${c}`).join(", ")}`);
   console.log(`\nTổng: ${Object.values(stats).reduce((a, s) => a + s.values, 0)} giá trị, ${violations.filter((v) => v.level === "sai").length} sai, ${violations.filter((v) => v.level === "chua-chuan").length} chưa chuẩn, ${violations.filter((v) => v.level === "can-xac-nhan").length} cần xác nhận.`);
   const dupN = (k) => dups.list.filter((d) => d.kind === k).length;
-  console.log(`Trùng mã: ${dups.list.length} nhóm (dấu ^ / ★ / # / ※ cố ý tách ${dupN("dau-co-nghia")}, Khoa chốt giữ riêng ${dupN("khoa-tach")}, ngoặc (M) / (E) ${dupN("ngoac-m-e")}, còn lại ${dupN("khac")}); khoá theo NCC cùng mã (cố ý, không tính): ${dups.scoped}.`);
+  console.log(`Trùng mã: ${dups.list.length} nhóm (dấu ^ / ★ / # / ※ cố ý tách ${dupN("dau-co-nghia")}, Khoa chốt giữ riêng ${dupN("khoa-tach")}, ngoặc (M) / (E) ${dupN("ngoac-m-e")}, tổ máy khác dấu chấm giữa hai chữ số ${dupN("dau-cham")}, còn lại ${dupN("khac")}); khoá theo NCC cùng mã (cố ý, không tính): ${dups.scoped}.`);
   console.log(`Chưa có luật (${noRule.length} trường): ${noRule.map((x) => x.field).join(", ")}`);
   fs.mkdirSync(out, { recursive: true });
   fs.writeFileSync(path.join(out, "violations.jsonl"), violations.map((v) => JSON.stringify(v)).join("\n") + "\n");
