@@ -49,6 +49,10 @@ const NAMING = {
 const compact = (x) => String(x).toUpperCase().replace(/\.PDF$/, "").replace(/[^A-Z0-9]/g, "");
 const byFile = (file) => ({ group: file, variant: "", byText: true, fits: (g) => /^\d+\.pdf$|^[0-9a-f]{12,}\.pdf$/i.test(file) || compact(file).startsWith(compact(g)) });
 NAMING["kaihua-genset"] = byFile;
+// hosem-power (PDF đợt 1b): "Specification of A-C200.pdf" names the set; "Specification of 1000kVA Cummins Generator Set.pdf"
+// names none (the sheet's text decides).
+NAMING["hosem-power"] = (file) => ({ group: file, variant: "", byText: true,
+  fits: (g) => { const m = file.match(/\bA-[A-Z]+\d+[A-Z]?(?![A-Z0-9])/i); return m ? C.keyOf(m[0]) === C.keyOf(g) : true; } });
 const ORDER = ["ST", "LE", "LI", "MC", ""];
 // The web rows of the supplier (cn/<id>.json, its tables other than the sheets read now): for each set, the engines and the
 // frequencies they are written with. A sheet is kept only for a set the web names with the SAME engine (keyOf) and, when the
