@@ -1,0 +1,104 @@
+{
+ "id": "nianfeng-fujian",
+ "at": "2026-12-12T12:42:20.858Z",
+ "sites": [
+  "https://www.zgnfmotor.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.zgnfmotor.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 96,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 5,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://omo-oss-file110.thefastfile.com/portal-saas/pg2026091418045863452/cms/file/%E5%B9%B4%E4%B8%B0%E4%BD%8E%E5%8E%8B%E7%94%BB%E5%86%8C2024%E7%89%88.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 403"
+  },
+  {
+   "url": "https://omo-oss-file110.thefastfile.com/portal-saas/pg2026091418045863452/cms/file/%E5%B9%B4%E4%B8%B0%E7%94%BB%E5%86%8C(%E7%BB%88%E7%A8%BF).pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 403"
+  }
+ ],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.zgnfmotor.com/products_detail/10.html",
+   "name": "NF274L（J&amp;K)",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.zgnfmotor.com/products_detail/2.html",
+   "name": "NF184L",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.zgnfmotor.com/products_detail/1.html",
+   "name": "NF164L",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 96,
+  "403": 2,
+  "504": 9
+ },
+ "refusals": [
+  {
+   "url": "https://omo-oss-file110.thefastfile.com/portal-saas/pg2026091418045863452/cms/file/%E5%B9%B4%E4%B8%B0%E4%BD%8E%E5%8E%8B%E7%94%BB%E5%86%8C2024%E7%89%88.pdf",
+   "why": "HTTP 403 (PDF)"
+  },
+  {
+   "url": "https://omo-oss-file110.thefastfile.com/portal-saas/pg2026091418045863452/cms/file/%E5%B9%B4%E4%B8%B0%E7%94%BB%E5%86%8C(%E7%BB%88%E7%A8%BF).pdf",
+   "why": "HTTP 403 (PDF)"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "voltage": 5,
+  "power": 5
+ },
+ "stopped": false,
+ "minutes": 6,
+ "done": true
+}

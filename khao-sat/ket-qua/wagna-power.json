@@ -1,0 +1,191 @@
+{
+ "id": "wagna-power",
+ "at": "2026-12-12T12:48:55.962Z",
+ "sites": [
+  "https://www.wagnapower.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.wagnapower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 3,
+   "fetched": 351,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 125,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 15,
+ "pdf": [
+  {
+   "url": "https://www.wagnapower.com/Content/upload/pdf/202014319/DC17W-50P.pdf?rnd=414",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1103189
+  }
+ ],
+ "probes": 1,
+ "samples": [
+  {
+   "url": "https://www.wagnapower.com/Content/upload/pdf/202014319/DC17W-50P.pdf?rnd=414",
+   "kind": "to-may",
+   "from": "https://www.wagnapower.com/diesel-generator/cummins-diesel-generator/stamford-alternator-16kw-20kva-perkins-diesel.html",
+   "size": 1103189,
+   "pages": 10,
+   "producer": "",
+   "creator": "WPS 文字",
+   "fonts": 10,
+   "chars": 10051,
+   "perPage": 1005,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "power",
+    "frequency",
+    "voltage",
+    "genset_type",
+    "dimensions",
+    "weight",
+    "fuel_100",
+    "overload",
+    "standards",
+    "power_factor",
+    "battery",
+    "brand",
+    "tank",
+    "noise"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "voltage",
+     "dims",
+     "weight",
+     "overload",
+     "engType",
+     "bore",
+     "disp",
+     "compr",
+     "asp",
+     "fuelsys",
+     "gov"
+    ],
+    "producer": "WPS 文字",
+    "sig": "f1f6d04c"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.wagnapower.com/gas-generator/biogas-generator/heat-efficiency-practical-120kw-150kva-biogas.html",
+   "name": "169KVA Biogas Generator",
+   "rows": 22,
+   "matched": false,
+   "fields": [
+    "power",
+    "brand",
+    "frequency",
+    "voltage",
+    "fuel",
+    "made_in",
+    "current",
+    "standards",
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "noise",
+    "ambient"
+   ]
+  },
+  {
+   "url": "https://www.wagnapower.com/gas-generator/natural-gas-generator/green-power-natural-gas-generator-factory.html",
+   "name": "Green Power Natural Gas Generator",
+   "rows": 14,
+   "matched": false,
+   "fields": [
+    "standards",
+    "power",
+    "genset_type",
+    "brand",
+    "frequency",
+    "voltage",
+    "fuel",
+    "made_in",
+    "phases",
+    "current",
+    "breaker",
+    "battery",
+    "fuel_100",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.wagnapower.com/diesel-generator/perkins-diesel-generator/200kw-250kva-perkins-diesel-generator.html",
+   "name": "310kva Diesel Generator silent type",
+   "rows": 8,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "brand",
+    "frequency",
+    "standards",
+    "fuel"
+   ]
+  }
+ ],
+ "status": {
+  "200": 351,
+  "404": 15
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 7,
+ "webNewExamples": [
+  "W10000W12500P",
+  "W6000W7100P",
+  "W5500W6000P",
+  "W3000W3100P",
+  "W2200W2500P",
+  "W1000W1100P",
+  "W6800W7500P"
+ ],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "power": 125,
+  "brand": 120,
+  "frequency": 121,
+  "voltage": 120,
+  "fuel": 45,
+  "made_in": 11,
+  "current": 2,
+  "standards": 50,
+  "fuel_100": 42,
+  "dimensions": 14,
+  "weight": 13,
+  "noise": 37,
+  "ambient": 3,
+  "genset_type": 94,
+  "phases": 15,
+  "breaker": 10,
+  "battery": 13,
+  "tank": 20,
+  "overload": 55,
+  "fuel_75": 2,
+  "fuel_50": 2,
+  "load_step": 1
+ },
+ "stopped": false,
+ "minutes": 9,
+ "done": true
+}

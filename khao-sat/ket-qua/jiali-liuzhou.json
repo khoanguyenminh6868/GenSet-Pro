@@ -1,0 +1,43 @@
+{
+ "id": "jiali-liuzhou",
+ "at": "2026-12-12T12:19:37.570Z",
+ "sites": [
+  "http://www.lzjldj.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "http://www.lzjldj.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 15,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "200": 15,
+  "504": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

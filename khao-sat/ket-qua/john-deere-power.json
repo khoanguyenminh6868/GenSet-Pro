@@ -1,0 +1,45 @@
+{
+ "id": "john-deere-power",
+ "at": "2026-12-12T11:46:10.488Z",
+ "sites": [
+  "https://www.deere.com/en/generator-drive-engines/"
+ ],
+ "models": 12,
+ "have": {
+  "model": 12,
+  "power": 12
+ },
+ "perSite": [
+  {
+   "site": "https://www.deere.com/en/generator-drive-engines/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 1,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "200": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

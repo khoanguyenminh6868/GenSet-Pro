@@ -1,0 +1,148 @@
+{
+ "id": "jinjia-power",
+ "at": "2026-12-12T09:52:26.164Z",
+ "sites": [
+  "https://www.jinjiapower.com/"
+ ],
+ "models": 253,
+ "have": {
+  "model": 253,
+  "power": 253,
+  "fuel_100": 253,
+  "dimensions": 253,
+  "weight": 253,
+  "fuel": 6
+ },
+ "perSite": [
+  {
+   "site": "https://www.jinjiapower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 24,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 10,
+ "productPagesMatched": 4,
+ "ourModelsOnWeb": 253,
+ "tablePages": 9,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://jinjiadongli.com/cummins-generators.html",
+   "name": "Cummins Diesel Generators &amp; Genset Sets",
+   "rows": 94,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "fuel_100",
+    "power",
+    "frequency",
+    "voltage",
+    "phases",
+    "fuel",
+    "dimensions",
+    "weight",
+    "noise",
+    "ambient",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://jinjiadongli.com/perkins-generators.html",
+   "name": "Perkins Diesel Generators &amp; Genset Sets",
+   "rows": 41,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "fuel_100",
+    "power",
+    "frequency",
+    "voltage",
+    "phases",
+    "fuel",
+    "dimensions",
+    "weight",
+    "noise",
+    "ambient",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://jinjiadongli.com/sdec-generators.html",
+   "name": "SDEC Genset &mdash; Shanghai Diesel Generators 60&ndash;2400kW",
+   "rows": 37,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "fuel_100",
+    "power",
+    "frequency",
+    "voltage",
+    "phases",
+    "fuel",
+    "dimensions",
+    "weight",
+    "noise",
+    "ambient",
+    "made_in"
+   ]
+  }
+ ],
+ "status": {
+  "200": 24
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 202,
+ "webNewExamples": [
+  "KDGC20S",
+  "KDGC22S",
+  "KDGC24S",
+  "KDGC27S",
+  "KDGC35S",
+  "KDGC50S",
+  "KDGC55S",
+  "KDGC70S",
+  "KDGC80S",
+  "KDGC88S",
+  "KDGC100S",
+  "KDGC120S"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 10,
+  "fuel_100": 9,
+  "power": 10,
+  "frequency": 8,
+  "voltage": 10,
+  "phases": 8,
+  "fuel": 6,
+  "dimensions": 8,
+  "weight": 7,
+  "noise": 8,
+  "ambient": 9,
+  "made_in": 4,
+  "brand": 5,
+  "load_step": 1,
+  "current": 2,
+  "breaker": 4,
+  "tank": 4,
+  "standards": 3,
+  "overload": 1,
+  "fuel_75": 1,
+  "battery": 1,
+  "fuel_50": 1,
+  "power_factor": 3,
+  "freq_regulation": 1
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

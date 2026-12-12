@@ -1,0 +1,127 @@
+{
+ "id": "eastern-lion-fuan",
+ "at": "2026-12-12T09:34:03.475Z",
+ "sites": [
+  "https://easternlion.net/"
+ ],
+ "models": 396,
+ "have": {
+  "model": 396,
+  "power": 396,
+  "frequency": 396
+ },
+ "perSite": [
+  {
+   "site": "https://easternlion.net/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 58,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 53,
+ "productPagesMatched": 46,
+ "ourModelsOnWeb": 389,
+ "tablePages": 52,
+ "pdf": [],
+ "probes": 2,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://easternlion.net/products/diesel-generator-set/engine-by-yuchai-series/",
+   "name": "Engine By Yuchai Series",
+   "rows": 68,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "voltage",
+    "genset_type",
+    "power",
+    "brand",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "noise",
+    "ambient"
+   ]
+  },
+  {
+   "url": "https://easternlion.net/products/diesel-generator-set/engine-by-perkins-series/",
+   "name": "Engine By Perkins Series",
+   "rows": 62,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "voltage",
+    "genset_type",
+    "power",
+    "brand",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "noise",
+    "ambient"
+   ]
+  },
+  {
+   "url": "https://easternlion.net/products/diesel-generator-set/engine-by-yuchai-series/datasheet",
+   "name": "Engine By Yuchai Series",
+   "rows": 60,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "power",
+    "genset_type",
+    "voltage",
+    "ambient",
+    "standards"
+   ]
+  }
+ ],
+ "status": {
+  "200": 80
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 71,
+ "webNewExamples": [
+  "ENGINEBYCUMMINS2",
+  "EL164A",
+  "EL164B",
+  "EL164C",
+  "EL164D",
+  "EL184E",
+  "EL184F",
+  "EL184G",
+  "EL184H",
+  "EL184J",
+  "EL224C",
+  "EL224D"
+ ],
+ "maybeLinks": 2,
+ "productFieldPages": {
+  "frequency": 53,
+  "voltage": 53,
+  "genset_type": 50,
+  "power": 52,
+  "brand": 23,
+  "fuel_100": 22,
+  "fuel_75": 22,
+  "fuel_50": 22,
+  "noise": 26,
+  "ambient": 50,
+  "standards": 28,
+  "dimensions": 7,
+  "tank": 2,
+  "current": 1,
+  "battery": 2,
+  "breaker": 1
+ },
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

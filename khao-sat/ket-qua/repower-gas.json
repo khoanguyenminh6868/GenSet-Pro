@@ -1,0 +1,341 @@
+{
+ "id": "repower-gas",
+ "at": "2026-12-12T11:47:46.639Z",
+ "sites": [
+  "https://www.repowergas.com/"
+ ],
+ "models": 1,
+ "have": {
+  "model": 1,
+  "power": 1,
+  "frequency": 1,
+  "voltage": 1,
+  "power_factor": 1,
+  "current": 1,
+  "fuel": 1,
+  "dimensions": 1,
+  "weight": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.repowergas.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 159,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 22,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 14,
+ "pdf": [
+  {
+   "url": "https://img.waimaoniu.net/1159/500Kw%2060hz%20Gas%20Genset%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 727348
+  },
+  {
+   "url": "https://img.waimaoniu.net/1159/300kw%2050Hz%20Technical%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 507217
+  },
+  {
+   "url": "https://img.waimaoniu.net/1159/1900kw%20Natural%20Gas%20Genset(20V).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 279245
+  },
+  {
+   "url": "https://img.waimaoniu.net/1159/Main%20specification%20of%201.2MW%20gas%20genset.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 674206
+  },
+  {
+   "url": "https://img.waimaoniu.net/1159/Gas%20generator%20introduction.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 6360137
+  },
+  {
+   "url": "https://img.waimaoniu.net/1159/10%20tubes%20H2%20Skid%20Container-200Bar.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 226111
+  },
+  {
+   "url": "https://img.waimaoniu.net/1159/10%20tubes%20H2%20Skid%20Container-250Bar.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 109798
+  },
+  {
+   "url": "https://img.waimaoniu.net/1159/Gas%20Genset%20Introduction%20and%20Checking%20List(1).pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1461222
+  },
+  {
+   "url": "https://img.waimaoniu.net/1159/Gas%20Genset%20Introduction%20and%20Checking%20List(2).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1461222
+  },
+  {
+   "url": "https://img.waimaoniu.net/1159/Main%20specification%20of%203.5MW%20gas%20genset.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 904113
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://img.waimaoniu.net/1159/500Kw%2060hz%20Gas%20Genset%20Specification.pdf",
+   "kind": "to-may",
+   "from": "https://www.repowergas.com/product/gas-generator-500kw-with-three-years-warranty",
+   "size": 727348,
+   "pages": 6,
+   "producer": "Microsoft® Word 2010",
+   "creator": "Microsoft® Word 2010",
+   "fonts": 8,
+   "chars": 4678,
+   "perPage": 780,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 0,
+   "fields": [
+    "frequency",
+    "power",
+    "voltage",
+    "power_factor",
+    "phases",
+    "dimensions",
+    "weight",
+    "fuel_100",
+    "current",
+    "ambient"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "voltage",
+     "pf",
+     "vreg",
+     "gov",
+     "start",
+     "cooling",
+     "dims",
+     "weight",
+     "cyl",
+     "aircool",
+     "fuel"
+    ],
+    "producer": "Microsoft® Word",
+    "sig": "39257316"
+   }
+  },
+  {
+   "url": "https://img.waimaoniu.net/1159/300kw%2050Hz%20Technical%20Specification.pdf",
+   "kind": "to-may",
+   "from": "https://www.repowergas.com/product/300kw50hz-gas-generating-set-for-oilfield-and-power-station",
+   "size": 507217,
+   "pages": 6,
+   "producer": "Microsoft® Word 2010",
+   "creator": "Microsoft® Word 2010",
+   "fonts": 6,
+   "chars": 5526,
+   "perPage": 921,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 1,
+   "fields": [
+    "power",
+    "overload",
+    "ambient",
+    "voltage",
+    "frequency",
+    "power_factor",
+    "phases",
+    "dimensions",
+    "weight",
+    "fuel_100",
+    "current",
+    "battery"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "voltage",
+     "pf",
+     "vreg",
+     "gov",
+     "start",
+     "cooling",
+     "dims",
+     "weight",
+     "cyl",
+     "fuel",
+     "bore"
+    ],
+    "producer": "Microsoft® Word",
+    "sig": "ec510340"
+   }
+  },
+  {
+   "url": "https://img.waimaoniu.net/1159/1900kw%20Natural%20Gas%20Genset(20V).pdf",
+   "kind": "to-may",
+   "from": "https://www.repowergas.com/product/1900-kw-natural-gas-generating-set",
+   "size": 279245,
+   "pages": 3,
+   "producer": "Microsoft® Word 2010",
+   "creator": "Microsoft® Word 2010",
+   "fonts": 9,
+   "chars": 4076,
+   "perPage": 1359,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power",
+    "frequency",
+    "standards",
+    "voltage",
+    "phases",
+    "weight",
+    "dimensions",
+    "fuel_100",
+    "ambient"
+   ],
+   "layout": {
+    "keys": [
+     "bore",
+     "disp",
+     "asp",
+     "gov",
+     "speed",
+     "excit",
+     "avr",
+     "insul",
+     "ip",
+     "coolant",
+     "voltage",
+     "vreg"
+    ],
+    "producer": "Microsoft® Word",
+    "sig": "aab21e62"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.repowergas.com/product/marine-purpose-power-engine-for-ship",
+   "name": "Marine Purpose Power Engine For Ship",
+   "rows": 58,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "standards",
+    "made_in",
+    "power",
+    "fuel_100",
+    "frequency"
+   ]
+  },
+  {
+   "url": "https://www.repowergas.com/product/2000nm3h-gas-booster",
+   "name": "2000NM3/H Gas Booster",
+   "rows": 19,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "standards",
+    "brand",
+    "made_in",
+    "dimensions",
+    "ambient",
+    "frequency",
+    "voltage"
+   ]
+  },
+  {
+   "url": "https://www.repowergas.com/product/hydraulic-piston-daughter-station-compressor-1600nm3h",
+   "name": "Hydraulic Piston Daughter Station Compressor 1600NM3/H",
+   "rows": 19,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "standards",
+    "brand",
+    "made_in",
+    "dimensions",
+    "ambient",
+    "frequency",
+    "voltage"
+   ]
+  }
+ ],
+ "status": {
+  "200": 159
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 44,
+ "webNewExamples": [
+  "G6190ZLC2",
+  "G6190ZLC1",
+  "G6190ZLC3",
+  "G6190ZLC",
+  "C6190ZLC2",
+  "C6190ZLC1",
+  "C6190ZLC3",
+  "C6190ZLC",
+  "L6190ZLC2",
+  "L6190ZLC1",
+  "L6190ZLC",
+  "C8190ZLC2"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 22,
+  "standards": 22,
+  "made_in": 13,
+  "power": 11,
+  "fuel_100": 3,
+  "frequency": 15,
+  "brand": 12,
+  "dimensions": 12,
+  "ambient": 6,
+  "voltage": 12,
+  "fuel": 2,
+  "noise": 3,
+  "power_factor": 4,
+  "phases": 5,
+  "weight": 7,
+  "current": 2,
+  "battery": 1
+ },
+ "stopped": false,
+ "minutes": 4,
+ "done": true
+}

@@ -1,0 +1,113 @@
+{
+ "id": "huayuan-weifang",
+ "at": "2026-12-12T10:05:53.653Z",
+ "sites": [
+  "http://en.wf-hy.com/"
+ ],
+ "models": 138,
+ "have": {
+  "model": 138,
+  "power": 122,
+  "fuel_100": 56,
+  "dimensions": 59,
+  "weight": 53,
+  "fuel": 19
+ },
+ "perSite": [
+  {
+   "site": "http://en.wf-hy.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 136,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 55,
+ "productPagesMatched": 11,
+ "ourModelsOnWeb": 138,
+ "tablePages": 20,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://en.wf-hy.com/product/Generator/Perkins/0830/156.html",
+   "name": "Standby generator set - Perkins series Generator Set - Weifang Huayuan Diesel Engine manufacture Co.,Ltd.",
+   "rows": 40,
+   "matched": true,
+   "fields": [
+    "power",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "http://en.wf-hy.com/product/Generator/Exp/0830/133.html",
+   "name": "Weichai, Hua Chai and MWM series Deutsch generator sets - Export , Water Pump Set - Weifang Huayuan Diesel Engine manufacture Co.,Ltd.",
+   "rows": 39,
+   "matched": true,
+   "fields": [
+    "weight",
+    "dimensions",
+    "overload",
+    "power"
+   ]
+  },
+  {
+   "url": "http://en.wf-hy.com/product/Generator/Cummins/0830/129.html",
+   "name": "20KW - 1000KW Cummins series Generator Set - Cummins series Generator Set - Weifang Huayuan Diesel Engine manufacture Co.,Ltd.",
+   "rows": 20,
+   "matched": true,
+   "fields": [
+    "noise",
+    "genset_type",
+    "brand",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 136
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 29,
+ "webNewExamples": [
+  "HY15GF",
+  "HY20GF",
+  "HY24GF",
+  "HY40GF",
+  "HY50GF",
+  "HY75GF",
+  "HY180GF",
+  "HY250S",
+  "HY300S",
+  "HY350S",
+  "HY400S",
+  "HY450S"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 18,
+  "dimensions": 11,
+  "weight": 9,
+  "overload": 1,
+  "noise": 7,
+  "genset_type": 7,
+  "brand": 4,
+  "voltage": 7,
+  "frequency": 6,
+  "phases": 6,
+  "fuel_100": 7,
+  "current": 3,
+  "power_factor": 3,
+  "fuel": 3
+ },
+ "stopped": false,
+ "minutes": 4,
+ "done": true
+}

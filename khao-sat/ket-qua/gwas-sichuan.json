@@ -1,0 +1,55 @@
+{
+ "id": "gwas-sichuan",
+ "at": "2026-12-12T12:17:32.604Z",
+ "sites": [
+  "https://www.china-gwas.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.china-gwas.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 64,
+   "left": 1443,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "200": 72
+ },
+ "refusals": [
+  {
+   "url": "https://www.china-gwas.com/products?id=19&cat=0&brand=0&power=0&type=0",
+   "why": "CAPTCHA"
+  },
+  {
+   "url": "https://www.china-gwas.com/products?id=12",
+   "why": "CAPTCHA"
+  },
+  {
+   "url": "https://www.china-gwas.com/products?id=9",
+   "why": "CAPTCHA"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 13,
+ "productFieldPages": {},
+ "stopped": true,
+ "minutes": 2,
+ "done": true
+}

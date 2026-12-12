@@ -1,0 +1,317 @@
+{
+ "id": "long-gen",
+ "at": "2026-12-12T09:36:14.282Z",
+ "sites": [
+  "https://www.long-gen.com/"
+ ],
+ "models": 302,
+ "have": {
+  "model": 302,
+  "power": 302,
+  "dimensions": 195,
+  "weight": 191,
+  "fuel": 29
+ },
+ "perSite": [
+  {
+   "site": "https://www.long-gen.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 598,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 229,
+ "productPagesMatched": 10,
+ "ourModelsOnWeb": 302,
+ "tablePages": 13,
+ "pdf": [
+  {
+   "url": "https://www.long-gen.com/uploads/Opreation-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 7722582
+  },
+  {
+   "url": "https://www.long-gen.com/uploads/Product-catalogue.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2462425
+  },
+  {
+   "url": "https://www.long-gen.com/uploads/CATALOGUE-GENSET-LGXL-17.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 620187
+  },
+  {
+   "url": "https://www.long-gen.com/uploads/CATALOGUE-GENSET-LGFS-187.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 520595
+  }
+ ],
+ "probes": 150,
+ "samples": [
+  {
+   "url": "https://www.long-gen.com/uploads/Product-catalogue.pdf",
+   "kind": "catalogue",
+   "from": "https://www.long-gen.com/data-download/",
+   "size": 2462425,
+   "pages": 22,
+   "producer": "Adobe PDF library 15.00",
+   "creator": "Adobe Illustrator CC 22.0 (Windows)",
+   "fonts": 24,
+   "chars": 49376,
+   "perPage": 2244,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 288,
+   "kvaValues": 8,
+   "fields": [
+    "power",
+    "voltage",
+    "genset_type",
+    "noise",
+    "tank",
+    "breaker",
+    "battery",
+    "frequency",
+    "dimensions",
+    "weight",
+    "standards",
+    "overload",
+    "power_factor",
+    "made_in",
+    "brand"
+   ],
+   "layout": {
+    "keys": [
+     "noise",
+     "tank",
+     "start",
+     "ip",
+     "dims",
+     "weight",
+     "voltage",
+     "pf",
+     "excit"
+    ],
+    "producer": "Adobe PDF library",
+    "sig": "0c5b9007"
+   }
+  },
+  {
+   "url": "https://www.long-gen.com/uploads/CATALOGUE-GENSET-LGXL-17.pdf",
+   "kind": "catalogue",
+   "from": "https://www.long-gen.com/economical-and-durable-longen-diesel-generator-8kw-1000kw-product/",
+   "size": 620187,
+   "pages": 6,
+   "producer": "Foxit PDF Creator Version 11.2.0.4535",
+   "creator": "Foxit Software Inc.",
+   "fonts": 21,
+   "chars": 9502,
+   "perPage": 1584,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 4,
+   "fields": [
+    "frequency",
+    "power",
+    "made_in",
+    "battery",
+    "current",
+    "breaker",
+    "standards",
+    "voltage",
+    "freq_regulation",
+    "tank",
+    "genset_type",
+    "noise",
+    "phases",
+    "power_factor",
+    "overload",
+    "brand",
+    "dimensions",
+    "weight",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "vreg",
+     "freg",
+     "tank",
+     "ip",
+     "cooling",
+     "noise",
+     "voltage",
+     "pf",
+     "start",
+     "dims",
+     "asp"
+    ],
+    "producer": "Foxit PDF Creator Version",
+    "sig": "33bad51d"
+   }
+  },
+  {
+   "url": "https://www.long-gen.com/uploads/CATALOGUE-GENSET-LGFS-187.pdf",
+   "kind": "catalogue",
+   "from": "https://www.long-gen.com/adapted-to-complex-environments-fpt-diesel-generator-36kw-480kw-product/",
+   "size": 520595,
+   "pages": 5,
+   "producer": "Foxit PDF Creator Version 11.2.0.4535",
+   "creator": "Foxit Software Inc.",
+   "fonts": 11,
+   "chars": 7776,
+   "perPage": 1555,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 4,
+   "fields": [
+    "frequency",
+    "power",
+    "battery",
+    "standards",
+    "noise",
+    "fuel_75",
+    "tank",
+    "voltage",
+    "genset_type",
+    "phases",
+    "power_factor",
+    "overload",
+    "brand",
+    "dimensions",
+    "weight",
+    "fuel_100",
+    "fuel_50",
+    "ambient",
+    "breaker"
+   ],
+   "layout": {
+    "keys": [
+     "start",
+     "noise",
+     "tank",
+     "voltage",
+     "pf",
+     "dims",
+     "aircool",
+     "speed",
+     "elecv",
+     "runtime",
+     "fuelsys",
+     "emission"
+    ],
+    "producer": "Foxit PDF Creator Version",
+    "sig": "5c3063ee"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.long-gen.com/high-quality-cummins-diesel-generator-17kw-1340kw-product/",
+   "name": "HIGH QUALITY CUMMINS DIESEL GENERATOR 20kVA-1675kVA",
+   "rows": 101,
+   "matched": true,
+   "fields": [
+    "power",
+    "voltage",
+    "genset_type",
+    "standards",
+    "brand",
+    "frequency",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.long-gen.com/popular-perkins-diesel-generator-7kw-1800kw-product/",
+   "name": "POPULAR PERKINS DIESEL GENERATOR 7KW-1800KW",
+   "rows": 82,
+   "matched": true,
+   "fields": [
+    "power",
+    "voltage",
+    "genset_type",
+    "standards",
+    "brand",
+    "frequency",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.long-gen.com/stable-performance-volvo-diesel-generator-202kw-520kw-product/",
+   "name": "STABLE PERFORMANCE VOLVO DIESEL GENERATOR 202KW-520KW",
+   "rows": 39,
+   "matched": true,
+   "fields": [
+    "power",
+    "voltage",
+    "genset_type",
+    "standards",
+    "brand",
+    "noise",
+    "frequency"
+   ]
+  }
+ ],
+ "status": {
+  "200": 598,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 56,
+ "webNewExamples": [
+  "LGP1100HV",
+  "LGP1238HV",
+  "LGP1375HV",
+  "LGP1650HV",
+  "LGP1815HV",
+  "LGP2000HV",
+  "LGP2250HV",
+  "LGP2500HV",
+  "LGC1100HV",
+  "LGC1375HV",
+  "LGC1650HV",
+  "LGM1400HV"
+ ],
+ "maybeLinks": 453,
+ "productFieldPages": {
+  "power": 229,
+  "voltage": 229,
+  "genset_type": 229,
+  "standards": 229,
+  "brand": 47,
+  "frequency": 12,
+  "dimensions": 9,
+  "weight": 8,
+  "noise": 55,
+  "fuel_100": 18,
+  "battery": 117,
+  "made_in": 1,
+  "tank": 25,
+  "phases": 54,
+  "overload": 12,
+  "load_step": 2
+ },
+ "stopped": false,
+ "minutes": 16,
+ "done": true
+}

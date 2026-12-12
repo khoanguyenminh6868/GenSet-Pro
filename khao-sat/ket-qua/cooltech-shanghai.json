@@ -1,0 +1,152 @@
+{
+ "id": "cooltech-shanghai",
+ "at": "2026-12-12T11:44:41.398Z",
+ "sites": [
+  "https://www.cooltechsh.com/"
+ ],
+ "models": 15,
+ "have": {
+  "model": 15,
+  "power": 15,
+  "frequency": 15
+ },
+ "perSite": [
+  {
+   "site": "https://www.cooltechsh.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 53,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 3,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 1,
+ "pdf": [
+  {
+   "url": "https://omo-oss-file110.thefastfile.com/portal-saas/pg2024071112152757801/cms/file/%E7%A7%91%E6%B3%B0%E7%94%B5%E6%BA%90%EF%BC%9A%E6%8A%95%E8%B5%84%E8%80%85%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E4%BF%A1%E6%81%AF20250106.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 403"
+  },
+  {
+   "url": "https://omo-oss-file110.thefastfile.com/portal-saas/pg2024071112152757801/cms/file/%E7%A7%91%E6%B3%B0%E7%94%B5%E6%BA%902024%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%B8%B4%E6%97%B6%E8%82%A1%E4%B8%9C%E5%A4%A7%E4%BC%9A%E5%86%B3%E8%AE%AE%E5%85%AC%E5%91%8A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 403"
+  },
+  {
+   "url": "https://omo-oss-file110.thefastfile.com/portal-saas/pg2024071112152757801/cms/file/%E7%A7%91%E6%B3%B0%E7%94%B5%E6%BA%90%E7%AC%AC%E5%85%AD%E5%B1%8A%E8%91%A3%E4%BA%8B%E4%BC%9A%E7%AC%AC%E5%85%AD%E6%AC%A1%E4%BC%9A%E8%AE%AE%E5%86%B3%E8%AE%AE%E5%85%AC%E5%91%8A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 403"
+  },
+  {
+   "url": "https://omo-oss-file110.thefastfile.com/portal-saas/pg2024071112152757801/cms/file/%E7%A7%91%E6%B3%B0%E7%94%B5%E6%BA%90%E5%85%B3%E4%BA%8E2024%E5%B9%B4%E5%89%8D%E4%B8%89%E5%AD%A3%E5%BA%A6%E8%AE%A1%E6%8F%90%E8%B5%84%E4%BA%A7%E5%87%8F%E5%80%BC%E5%87%86%E5%A4%87%E7%9A%84%E5%85%AC%E5%91%8A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file110.thefastfile.com/portal-saas/pg2024071112152757801/cms/file/%E7%A7%91%E6%B3%B0%E7%94%B5%E6%BA%90%E4%B8%8A%E6%B5%B7%E7%A7%91%E6%B3%B0%E7%94%B5%E6%BA%90%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E4%BC%9A%E8%AE%A1%E5%B8%88%E4%BA%8B%E5%8A%A1%E6%89%80%E9%80%89%E8%81%98%E5%88%B6%E5%BA%A6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file110.thefastfile.com/portal-saas/pg2024071112152757801/cms/file/%E7%A7%91%E6%B3%B0%E7%94%B5%E6%BA%90%E7%AC%AC%E5%85%AD%E5%B1%8A%E7%9B%91%E4%BA%8B%E4%BC%9A%E7%AC%AC%E5%85%AD%E6%AC%A1%E4%BC%9A%E8%AE%AE%E5%86%B3%E8%AE%AE%E5%85%AC%E5%91%8A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.cooltechsh.com/Product_details/33.html",
+   "name": "ESS-215kWh 储能柜-上海科泰电源股份有限公司",
+   "rows": 4,
+   "matched": false,
+   "fields": [
+    "dimensions",
+    "weight",
+    "power",
+    "voltage",
+    "frequency",
+    "current"
+   ]
+  },
+  {
+   "url": "https://www.cooltechsh.com/Product_details/36.html",
+   "name": "P48516NCS 电池组-上海科泰电源股份有限公司",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "current",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.cooltechsh.com/Product_details/1270769378315481088.html",
+   "name": "DC143.36kWh 储能柜-上海科泰电源股份有限公司",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "current",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 53,
+  "403": 3
+ },
+ "refusals": [
+  {
+   "url": "https://omo-oss-file110.thefastfile.com/portal-saas/pg2024071112152757801/cms/file/%E7%A7%91%E6%B3%B0%E7%94%B5%E6%BA%90%EF%BC%9A%E6%8A%95%E8%B5%84%E8%80%85%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E4%BF%A1%E6%81%AF20250106.pdf",
+   "why": "HTTP 403 (PDF)"
+  },
+  {
+   "url": "https://omo-oss-file110.thefastfile.com/portal-saas/pg2024071112152757801/cms/file/%E7%A7%91%E6%B3%B0%E7%94%B5%E6%BA%902024%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%B8%B4%E6%97%B6%E8%82%A1%E4%B8%9C%E5%A4%A7%E4%BC%9A%E5%86%B3%E8%AE%AE%E5%85%AC%E5%91%8A.pdf",
+   "why": "HTTP 403 (PDF)"
+  },
+  {
+   "url": "https://omo-oss-file110.thefastfile.com/portal-saas/pg2024071112152757801/cms/file/%E7%A7%91%E6%B3%B0%E7%94%B5%E6%BA%90%E7%AC%AC%E5%85%AD%E5%B1%8A%E8%91%A3%E4%BA%8B%E4%BC%9A%E7%AC%AC%E5%85%AD%E6%AC%A1%E4%BC%9A%E8%AE%AE%E5%86%B3%E8%AE%AE%E5%85%AC%E5%91%8A.pdf",
+   "why": "HTTP 403 (PDF)"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "dimensions": 3,
+  "weight": 3,
+  "power": 1,
+  "voltage": 3,
+  "frequency": 1,
+  "current": 3
+ },
+ "stopped": true,
+ "minutes": 1,
+ "done": true
+}

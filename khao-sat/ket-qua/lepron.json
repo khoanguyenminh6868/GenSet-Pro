@@ -1,0 +1,82 @@
+{
+ "id": "lepron",
+ "at": "2026-12-12T11:46:16.928Z",
+ "sites": [
+  "https://www.lepron-sa.com/"
+ ],
+ "models": 7,
+ "have": {
+  "model": 7,
+  "power": 7,
+  "fuel": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.lepron-sa.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 2,
+   "fetched": 3,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 2,
+ "productPagesMatched": 2,
+ "ourModelsOnWeb": 6,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.lepron-sa.com/fr/categorie/gammes/groupes-electrogenes-1000kva.html",
+   "name": "Groupes Électrogènes jusqu'à 1000 kVA ⚡️ LEPRON",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "power",
+    "standards",
+    "frequency",
+    "voltage"
+   ]
+  },
+  {
+   "url": "https://www.lepron-sa.com/fr/categorie/gammes/groupes-electrogenes-industriels-4500kva.html",
+   "name": "Groupes Électrogènes industriels jusqu'à 4500 kVA ⚡️ LEPRON",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "power",
+    "standards",
+    "frequency",
+    "voltage"
+   ]
+  }
+ ],
+ "status": {
+  "200": 4,
+  "404": 2
+ },
+ "refusals": [
+  {
+   "url": "https://www.lepron-sa.com/fr/categorie/gammes/groupes-electrogenes-portables.html",
+   "why": "CAPTCHA"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 2,
+  "standards": 2,
+  "frequency": 2,
+  "voltage": 2
+ },
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

@@ -1,0 +1,113 @@
+{
+ "id": "cldj-fujian",
+ "at": "2026-12-12T11:38:35.849Z",
+ "sites": [
+  "http://www.fjcldj.com/"
+ ],
+ "models": 21,
+ "have": {
+  "model": 21,
+  "power": 21,
+  "current": 21,
+  "fuel_100": 21,
+  "dimensions": 21,
+  "weight": 21
+ },
+ "perSite": [
+  {
+   "site": "http://www.fjcldj.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 238,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 4,
+ "productPagesMatched": 1,
+ "ourModelsOnWeb": 21,
+ "tablePages": 1,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.fjcldj.com/item/113.html",
+   "name": "上柴股份 发电机组",
+   "rows": 21,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "brand",
+    "noise",
+    "ambient",
+    "current",
+    "power",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "http://www.fjcldj.com/item/75.html",
+   "name": "TZH交流同步有刷发电机200KW",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "brand",
+    "standards",
+    "power",
+    "ambient",
+    "voltage",
+    "frequency",
+    "freq_regulation",
+    "fuel_100",
+    "noise",
+    "current"
+   ]
+  },
+  {
+   "url": "http://www.fjcldj.com/item/7.html",
+   "name": "广东华斯达学院两台机组并机安装现场（600KW和800KW）",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "brand",
+    "fuel_100",
+    "noise"
+   ]
+  }
+ ],
+ "status": {
+  "200": 238
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 4,
+  "brand": 4,
+  "noise": 4,
+  "ambient": 3,
+  "current": 3,
+  "power": 3,
+  "dimensions": 2,
+  "weight": 2,
+  "standards": 2,
+  "voltage": 2,
+  "frequency": 2,
+  "freq_regulation": 2,
+  "fuel_100": 3,
+  "power_factor": 1,
+  "battery": 1
+ },
+ "stopped": false,
+ "minutes": 6,
+ "done": true
+}

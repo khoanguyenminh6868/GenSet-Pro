@@ -1,0 +1,247 @@
+{
+ "id": "weichai-heavy-machinery",
+ "at": "2026-12-12T10:13:49.853Z",
+ "sites": [
+  "http://en.weichaihm.com/"
+ ],
+ "models": 70,
+ "have": {
+  "model": 70,
+  "power": 55,
+  "fuel": 10
+ },
+ "perSite": [
+  {
+   "site": "http://en.weichaihm.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 1396,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 393,
+ "productPagesMatched": 27,
+ "ourModelsOnWeb": 69,
+ "tablePages": 224,
+ "pdf": [
+  {
+   "url": "http://en.weichaihm.com/subsidiary/weichaihm/cn/investor-relations/periodic-reports/2026120409344045203/2026120409342334277.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 693947
+  },
+  {
+   "url": "http://en.weichaihm.com/subsidiary/weichaihm/cn/investor-relations/lsbg/2026120409331267741/2026120409325261333.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 106178
+  },
+  {
+   "url": "http://en.weichaihm.com/subsidiary/weichaihm/cn/investor-relations/lsbg/2026120409321772675/2026120409315722337.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 92830
+  },
+  {
+   "url": "http://en.weichaihm.com/subsidiary/weichaihm/cn/investor-relations/lsbg/2026120409313262951/2026120409310338254.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 84204
+  },
+  {
+   "url": "http://en.weichaihm.com/subsidiary/weichaihm/cn/investor-relations/lsbg/2026120409303868586/2026120409301017518.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 209907
+  },
+  {
+   "url": "http://en.weichaihm.com/subsidiary/weichaihm/cn/investor-relations/lsbg/2026120409292954389/2026120409285388549.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 135430
+  },
+  {
+   "url": "http://en.weichaihm.com/subsidiary/weichaihm/cn/investor-relations/lsbg/2026120409283283540/2026120409280276448.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 72242
+  },
+  {
+   "url": "http://en.weichaihm.com/subsidiary/weichaihm/cn/investor-relations/lsbg/2026120409273498228/2026120409254787704.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 70347
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "http://en.weichaihm.com/subsidiary/weichaihm/cn/investor-relations/periodic-reports/2026120409344045203/2026120409342334277.pdf",
+   "kind": "khac",
+   "from": "http://en.weichaihm.com/subsidiary/weichaihm/cn/investor-relations/periodic-reports/2026120409344045203/index.html",
+   "size": 693947,
+   "pages": 11,
+   "producer": "Microsoft® Word 2013",
+   "creator": "Microsoft® Word 2013",
+   "fonts": 4,
+   "chars": 10763,
+   "perPage": 978,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Microsoft® Word",
+    "sig": null
+   }
+  },
+  {
+   "url": "http://en.weichaihm.com/subsidiary/weichaihm/cn/investor-relations/lsbg/2026120409331267741/2026120409325261333.pdf",
+   "kind": "khac",
+   "from": "http://en.weichaihm.com/subsidiary/weichaihm/cn/investor-relations/lsbg/2026120409331267741/index.html",
+   "size": 106178,
+   "pages": 5,
+   "producer": "",
+   "creator": "WPS 文字",
+   "fonts": 2,
+   "chars": 3171,
+   "perPage": 634,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "WPS 文字",
+    "sig": null
+   }
+  },
+  {
+   "url": "http://en.weichaihm.com/subsidiary/weichaihm/cn/investor-relations/lsbg/2026120409321772675/2026120409315722337.pdf",
+   "kind": "khac",
+   "from": "http://en.weichaihm.com/subsidiary/weichaihm/cn/investor-relations/lsbg/2026120409321772675/index.html",
+   "size": 92830,
+   "pages": 3,
+   "producer": "",
+   "creator": "WPS 文字",
+   "fonts": 2,
+   "chars": 3064,
+   "perPage": 1021,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [
+     "oil"
+    ],
+    "producer": "WPS 文字",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "http://en.weichaihm.com/subsidiary/weichaihm/en/products&solutions/land-based-generator-set/diesel-generator-set/2026101609385372821/index.html",
+   "name": "15 kVA-63 kVA Standard Land-based Generator Set Series",
+   "rows": 11,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "tank",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "http://en.weichaihm.com/subsidiary/weichaihm/en/products&solutions/land-based-generator-set/diesel-generator-set/2026101609385546429/index.html",
+   "name": "200 kVA-375 kVA Standard Land-based Generator Set Series",
+   "rows": 8,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "ambient",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "http://en.weichaihm.com/subsidiary/weichaihm/en/products&solutions/land-based-generator-set/diesel-generator-set/2026101609385543067/index.html",
+   "name": "625 kVA-1000 kVA Standard Land-based Generator Set Series",
+   "rows": 8,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "breaker",
+    "brand",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 1396,
+  "500": 19
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 354,
+ "webNewExamples": [
+  "WP32",
+  "WP23N",
+  "WP3N",
+  "WD10",
+  "WP41N",
+  "WD12",
+  "WPG16514",
+  "WPG2214",
+  "WPG27514",
+  "WPG3314",
+  "WPG4114",
+  "WPGC1500B3"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 282,
+  "genset_type": 69,
+  "tank": 10,
+  "dimensions": 319,
+  "weight": 307,
+  "ambient": 59,
+  "breaker": 25,
+  "brand": 31,
+  "fuel_100": 106,
+  "noise": 133,
+  "frequency": 16,
+  "overload": 3,
+  "phases": 1,
+  "voltage": 42,
+  "fuel": 31,
+  "battery": 6,
+  "standards": 4,
+  "current": 9,
+  "load_step": 5
+ },
+ "stopped": false,
+ "minutes": 37,
+ "done": true
+}

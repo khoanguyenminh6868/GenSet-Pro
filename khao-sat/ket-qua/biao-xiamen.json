@@ -1,0 +1,937 @@
+{
+ "id": "biao-xiamen",
+ "at": "2026-12-12T11:15:48.591Z",
+ "sites": [
+  "https://www.biaopower.com/"
+ ],
+ "models": 30,
+ "have": {
+  "model": 30,
+  "power": 30,
+  "frequency": 1,
+  "voltage": 1,
+  "power_factor": 1,
+  "fuel_100": 26,
+  "dimensions": 28,
+  "weight": 28
+ },
+ "perSite": [
+  {
+   "site": "https://www.biaopower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 771,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 407,
+ "productPagesMatched": 3,
+ "ourModelsOnWeb": 30,
+ "tablePages": 17,
+ "pdf": [
+  {
+   "url": "https://www.biaopower.com/uploadfile/downloads/12.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 565390
+  },
+  {
+   "url": "https://www.biaopower.com/uploadfile/downloads/4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 427521
+  },
+  {
+   "url": "https://www.biaopower.com/uploadfile/downloads/8.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 469444
+  },
+  {
+   "url": "https://www.biaopower.com/uploadfile/downloads/7.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 679102
+  },
+  {
+   "url": "https://www.biaopower.com/uploadfile/downloads/9.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 771804
+  },
+  {
+   "url": "https://www.biaopower.com/uploadfile/downloads/10.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 325040
+  },
+  {
+   "url": "https://www.biaopower.com/uploadfile/downloads/5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 621561
+  },
+  {
+   "url": "https://www.biaopower.com/uploadfile/downloads/6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 368039
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144157_94417.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181697
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144207_27657.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181509
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144215_72237.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181059
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144239_43692.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181136
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144250_36809.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182050
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144344_35090.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181278
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144356_57001.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181676
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144404_64649.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181960
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144412_15446.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182860
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144423_35645.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181821
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144433_86404.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181805
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144441_13748.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181648
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144459_36832.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181433
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144507_75855.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181715
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144517_36398.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181675
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144524_88937.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181959
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144531_85411.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182029
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144544_39419.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182300
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144552_94119.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181987
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144559_84246.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182219
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144610_85461.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182099
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144617_47521.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181574
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144630_22041.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182143
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144638_39329.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181939
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144650_55820.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 180788
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144659_81477.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181736
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144725_58123.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181196
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144908_12174.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 180866
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144915_17712.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181813
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144932_18957.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182318
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144940_56510.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181456
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144948_71546.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181557
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144956_59912.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182350
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122145004_11652.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181446
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122145011_19452.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181804
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122145027_66333.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182338
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122145035_26273.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182487
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122145045_15532.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181996
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122145053_86732.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181775
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122145102_20744.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181478
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122145111_96359.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181460
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122145119_57751.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181733
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142115_73921.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181697
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142127_81729.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181509
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142135_71906.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181059
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142143_23186.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181059
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142158_27886.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182050
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142215_89751.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181278
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142228_41127.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181676
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142242_84291.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181960
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142255_31209.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182860
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142307_29707.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181821
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142319_47139.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181805
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142328_38913.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181648
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142621_53117.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181433
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142629_77278.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181715
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142641_39245.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181675
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142650_59177.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181959
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142701_29749.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182029
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142712_49801.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182300
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142725_24969.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181987
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142811_97040.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182219
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142820_84239.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182099
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142829_63150.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181574
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142840_53151.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182143
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142850_86845.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181939
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142900_10317.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 180788
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142911_96053.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181736
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142929_64121.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181196
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142940_47085.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 180866
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142948_13081.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181813
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122142957_58959.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182318
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122143010_75994.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181456
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122143020_16266.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181557
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122143056_35807.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182350
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122143107_79138.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181446
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122143116_62277.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181804
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122143127_97484.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182338
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122143241_52890.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182487
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122143250_32606.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181996
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122143301_67771.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181775
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122143309_77074.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181478
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122143317_52184.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181460
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122143325_86774.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181733
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260116/20260116171614_32002.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 673370
+  }
+ ],
+ "probes": 80,
+ "samples": [
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144157_94417.pdf",
+   "kind": "khac",
+   "from": "https://www.biaopower.com/the-complete-data-sheet-of-ukkms-diesel-generator-set-on-show_p137.html",
+   "size": 181697,
+   "pages": 3,
+   "producer": "",
+   "creator": "WPS 表格",
+   "fonts": 6,
+   "chars": 3802,
+   "perPage": 1267,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "frequency",
+    "voltage",
+    "power",
+    "phases",
+    "overload",
+    "fuel_100",
+    "current",
+    "ambient",
+    "dimensions",
+    "weight",
+    "genset_type",
+    "battery",
+    "standards",
+    "made_in"
+   ],
+   "layout": {
+    "keys": [
+     "phase",
+     "cyl",
+     "disp",
+     "asp",
+     "bore",
+     "compr",
+     "speed",
+     "fuel",
+     "current",
+     "voltage",
+     "ip",
+     "ambient"
+    ],
+    "producer": "WPS 表格",
+    "sig": "5857efe5"
+   }
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144207_27657.pdf",
+   "kind": "khac",
+   "from": "https://www.biaopower.com/the-complete-data-sheet-of-ukkms-diesel-generator-set-on-show_p137.html",
+   "size": 181509,
+   "pages": 3,
+   "producer": "",
+   "creator": "WPS 表格",
+   "fonts": 6,
+   "chars": 3802,
+   "perPage": 1267,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "frequency",
+    "voltage",
+    "power",
+    "phases",
+    "overload",
+    "fuel_100",
+    "current",
+    "ambient",
+    "dimensions",
+    "weight",
+    "genset_type",
+    "battery",
+    "standards",
+    "made_in"
+   ],
+   "layout": {
+    "keys": [
+     "phase",
+     "cyl",
+     "disp",
+     "asp",
+     "bore",
+     "compr",
+     "speed",
+     "fuel",
+     "current",
+     "voltage",
+     "ip",
+     "ambient"
+    ],
+    "producer": "WPS 表格",
+    "sig": "5857efe5"
+   }
+  },
+  {
+   "url": "https://www.biaopower.com/js/htmledit/kindeditor/attached/20260122/20260122144215_72237.pdf",
+   "kind": "khac",
+   "from": "https://www.biaopower.com/the-complete-data-sheet-of-ukkms-diesel-generator-set-on-show_p137.html",
+   "size": 181059,
+   "pages": 3,
+   "producer": "",
+   "creator": "WPS 表格",
+   "fonts": 6,
+   "chars": 3800,
+   "perPage": 1267,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "frequency",
+    "voltage",
+    "power",
+    "phases",
+    "overload",
+    "fuel_100",
+    "current",
+    "ambient",
+    "dimensions",
+    "weight",
+    "genset_type",
+    "battery",
+    "standards",
+    "made_in"
+   ],
+   "layout": {
+    "keys": [
+     "phase",
+     "cyl",
+     "disp",
+     "asp",
+     "bore",
+     "compr",
+     "speed",
+     "fuel",
+     "current",
+     "voltage",
+     "ip",
+     "ambient"
+    ],
+    "producer": "WPS 表格",
+    "sig": "5857efe5"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.biaopower.com/ba-power-diesel-driven-generator-1000kva_p81.html",
+   "name": "BA Power Diesel Driven Generator 1000kva",
+   "rows": 28,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "brand",
+    "made_in",
+    "fuel_100",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.biaopower.com/cummins-generating-set-1100kw-1375kva_p105.html",
+   "name": "Cummins generating set 1100kw 1375kva",
+   "rows": 19,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "brand",
+    "made_in",
+    "fuel_100",
+    "voltage",
+    "frequency",
+    "power_factor",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.biaopower.com/ba-power-200kva-cummins-diesel-generator-set_p68.html",
+   "name": "BA Power 200kva Cummins diesel generator set",
+   "rows": 4,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "brand",
+    "made_in",
+    "battery",
+    "breaker",
+    "tank"
+   ]
+  }
+ ],
+ "status": {
+  "200": 771
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 44,
+ "webNewExamples": [
+  "UC24",
+  "UC30",
+  "UC36",
+  "UC40",
+  "UC45",
+  "UC50",
+  "UC55",
+  "UC60",
+  "UC65",
+  "UC75",
+  "UC80",
+  "UC90"
+ ],
+ "maybeLinks": 80,
+ "productFieldPages": {
+  "power": 407,
+  "genset_type": 407,
+  "brand": 102,
+  "made_in": 87,
+  "fuel_100": 31,
+  "dimensions": 13,
+  "weight": 11,
+  "voltage": 68,
+  "frequency": 57,
+  "power_factor": 20,
+  "battery": 31,
+  "breaker": 30,
+  "tank": 35,
+  "noise": 50,
+  "phases": 43,
+  "overload": 1,
+  "ambient": 10,
+  "standards": 20,
+  "current": 5,
+  "fuel_75": 2,
+  "fuel_50": 2
+ },
+ "stopped": false,
+ "minutes": 23,
+ "done": true
+}

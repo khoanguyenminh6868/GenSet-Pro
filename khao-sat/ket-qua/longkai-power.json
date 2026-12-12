@@ -1,0 +1,1773 @@
+{
+ "id": "longkai-power",
+ "at": "2026-12-12T09:10:57.372Z",
+ "sites": [
+  "https://www.longkaipower.com/"
+ ],
+ "models": 583,
+ "have": {
+  "model": 583,
+  "power": 583,
+  "dimensions": 40,
+  "voltage": 126,
+  "phases": 125,
+  "power_factor": 126,
+  "current": 126,
+  "fuel_100": 117,
+  "fuel_75": 80,
+  "fuel_50": 81,
+  "tank": 126,
+  "weight": 117
+ },
+ "perSite": [
+  {
+   "site": "https://www.longkaipower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 595,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 206,
+ "productPagesMatched": 188,
+ "ourModelsOnWeb": 583,
+ "tablePages": 190,
+ "pdf": [
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG17C-aidloBpjKopllSRjjirklkqio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477320
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG22C-aidlnBpjKopllSRjjirplopiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477089
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG22C.xls2-aidliBpjKopllSRjjjrnorrio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477139
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG25C-aidloBpjKopllSRjjirplqpiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477326
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG32C-aidlqBpjKopllSRjjirplppiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477171
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG32C.xls2-aidlpBpjKopllSRjjirplmpiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477308
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG48C-aidlmBpjKopllSRjjjroolkio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 468092
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG50C-aidliBpjKopllSRjjirplimiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 465669
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG50C++2-aidljBpjKopllSRjjirpljmiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 476532
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG60C%E5%81%9C%E4%BA%A7-aidlnBpjKopllSRjjirplnmiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477511
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG64CQSB%E6%97%A0%E5%8F%82%E6%95%B0%E8%B5%84%E6%96%99-aidliBpjKopllSRjjjrpoioiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 467408
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG68C-aidlkBpjKopllSRjjirplkmiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 465233
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG75C%E6%97%A0-aidlpBpjKopllSRjjirplpmiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477622
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG80C.xls2-aidloBpjKopllSRjjirplomiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477881
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG80C-aidlqBpjKopllSRjjirplqmiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477508
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG84C-aidlmBpjKopllSRjjirplmmiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 478005
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG90C-1-aidllBpjKopllSRjjirplnpiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477110
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG84C-aidlmBpjKopllSRjjirplmmiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 478005
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG100C-aidlrBpjKopllSRjjjrjqkpiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 467027
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG100CQSB%E6%97%A0%E5%8F%82%E6%95%B0%E8%B5%84%E6%96%99.xls2-aidlqBpjKopllSRjjjrjqrpio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 467545
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG110C-aidlnBpjKopllSRjjjrjqmqiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 455077
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG120C-aidlpBpjKopllSRjjjrjqipio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 467148
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG120CQSB%E6%97%A0%E5%8F%82%E6%95%B0%E8%B5%84%E6%96%99.xls2-aidloBpjKopllSRjjjrjqmpiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 467661
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG144CQSB%E6%97%A0%E5%8F%82%E6%95%B0%E8%B5%84%E6%96%99-aidlkBpjKopllSRjjjrjqopiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 467630
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG145C-aidljBpjKopllSRjjjrjqnpiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 467638
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG145C.xls2-aidliBpjKopllSRjjjrjqlpiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 467663
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG160C-aidlnBpjKopllSRjjjrjqppiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 466437
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG160C.xls2-aidllBpjKopllSRjjjrjqqpiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 466699
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG180C-aidlmBpjKopllSRjjjrjqjpio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 466771
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG200CM-4-aidlnBpjKopllSRjjjrnqjiio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 466211
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG200C-1-aidliBpjKopllSRjjjrnqmriq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 466363
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG200C-2-aidllBpjKopllSRjjjrnqiiio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 466511
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG200C-aidllBpjKopllSRjjjrnqkmiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 466355
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG250CQSNT%E6%97%A0%E5%8F%82%E6%95%B0%E8%B5%84%E6%96%99+++4-aidllBpjKopllSRjjjrqqjpiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 424414
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG220C-aidlkBpjKopllSRjjjrqqipiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 424563
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG250C-3-aidloBpjKopllSRjjjrqqlpiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 424288
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG260C-aidlrBpjKopllSRjjjripjmiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 467595
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG280C-aidlmBpjKopllSRjjjripimio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 424553
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG288C%E6%97%A0%E5%9E%8B%E5%8F%B7-aidlrBpjKopllSRjjkrnoqiiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435554
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG288C.xls2-aidliBpjKopllSRjjkrnopiiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436480
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG310C-aidloBpjKopllSRjjkroolmiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435749
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG320C+NEW-aidloBpjKopllSRjjkroonpiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435209
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG320C-aidlkBpjKopllSRjjkrpoqiiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 434453
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG360C1-aidliBpjKopllSRjjkrqpmoip.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435654
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG360C++++2-aidlqBpjKopllSRjjkrqpnoiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435671
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG360C+1-aidlpBpjKopllSRjjkrimjnio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436011
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG360C-aidlmBpjKopllSRjjkrqpqoiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435295
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG360C++3-aidlrBpjKopllSRjjkrqppoip.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435722
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG380C++NEW-aidlmBpjKopllSRjjkrjmlkio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436177
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG400C-1-aidliBpjKopllSRjjkrjmpiiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 434675
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG400C-aidlrBpjKopllSRjjkrjmqiiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 434447
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG440CK-aidlmBpjKopllSRjjkrjmoiio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 434125
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG460C-aidlrBpjKopllSRjjkrjmiqiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 434815
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG460C1-aidliBpjKopllSRjjkrjmjqiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435297
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG460C+STB-aidllBpjKopllSRjjkrlmqkiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 434568
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG470CK-aidloBpjKopllSRjjkrkmkrio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 422555
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG500C++3-aidlpBpjKopllSRjjkrnmnpiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 420799
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG520C-aidlpBpjKopllSRjjkrqmmjiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421629
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG550C++1-aidllBpjKopllSRjjkrqmioiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421681
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG550C-aidlnBpjKopllSRjjkrqmjoiq.pdfhttps://rororwxhjkqjlj5q-static.micyjz.com/LG550C-aidlnBpjKopllSRjjkrqmjoiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG570C-aidlrBpjKopllSRjjkrpmplip.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421871
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG600C+%E6%97%A02-aidlkBpjKopllSRjjkrpmrniq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421481
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG600C-aidllBpjKopllSRjjkrpminiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421605
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG600C1-aidllBpjKopllSRjjkrmmliiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421960
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG640C1-aidloBpjKopllSRjjorpikrio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421864
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG720C1-aidlkBpjKopllSRjjkrmmmnip.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 422884
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG720C-aidloBpjKopllSRjjkrpmkniq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 422356
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG800C-aidlqBpjKopllSRjjoroiniio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421062
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG800C1-aidlpBpjKopllSRjjoroioiio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421482
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG900C+STB-aidlmBpjKopllSRjjoroiqiio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421389
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG900C-aidliBpjKopllSRjjoroimiiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421867
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG1000C+2-aidlrBpjKopllSRjjoroipiiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421384
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG1000C-aidloBpjKopllSRjjoroiliio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 422070
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG1100C1-aidliBpjKopllSRjjorqiokiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 422045
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG1100C-aidlrBpjKopllSRjjorqinkiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421353
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG1180C-aidlmBpjKopllSRjjorqilkio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 422519
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG1350C-aidloBpjKopllSRjjorqiopiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 422089
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG18WP-aidliBpjKopllSRjjmjjqijiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 512198
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG24WP-aidlqBpjKopllSRjjmjjqqjiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 513276
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG30WP-aidllBpjKopllSRjjmjjqljiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477421
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG40WP-aidllBpjKopllSRjjmjjqkkiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 511551
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG50WP-aidlkBpjKopllSRjjmjjqkjiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 466638
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG60WP-aidlnBpjKopllSRjjmjjqnjiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477198
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG75WP-aidloBpjKopllSRjjmjjqojiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 476866
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG100WP-aidlnBpjKopllSRjjmjjqlkiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 514019
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG120WP-aidloBpjKopllSRjjmjjqnkiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 514457
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG136WP-aidlqBpjKopllSRjjmjjqokiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 514737
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG160WP-aidlmBpjKopllSRjjmjjqpkiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 511770
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG180WP-aidlpBpjKopllSRjjmjjqqkiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 513981
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG200WP-aidlrBpjKopllSRjjmjjqmkip.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 512601
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG250WP-aidlpBpjKopllSRjjmjjqpjiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 470006
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG250WP-1-aidliBpjKopllSRjjmjjqrkiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 470590
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG300WP-aidloBpjKopllSRjjjjjjpjio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 469714
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG320WP-aidljBpjKopllSRjjmjjqikiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 469560
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG350WP-aidlkBpjKopllSRjjmjjqjkiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 470233
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG400WP-aidlpBpjKopllSRjjmjjqmiiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 468930
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG400WP-aidljBpjKopllSRjjmjoqkqip.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 469433
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG450WP-aidliBpjKopllSRjjmjoqipip.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 494982
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG520WP-aidllBpjKopllSRjjmjoqnqip.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 481364
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG550WP-aidljBpjKopllSRjjmjoqjpip.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 494850
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG640WP-aidlnBpjKopllSRjjmjoqoqip.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 481469
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG640WP-aidlnBpjKopllSRjjmjoqoqip.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 481469
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG800WP-aidloBpjKopllSRjjmjoqqqip.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 481203
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG900WP-aidlpBpjKopllSRjjmjoqmqip.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 481964
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG1000WP-aidlkBpjKopllSRjjmjoqlqip.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 481244
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG1100WP-aidlrBpjKopllSRjjkjipojiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 481297
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG1200WP-aidlnBpjKopllSRjjkjipijio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 482052
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG1250WP-aidlmBpjKopllSRjjkjipnjio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 482353
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG1300WP-aidlqBpjKopllSRjjkjipkjio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 482650
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG1400WP-aidliBpjKopllSRjjkjipqjiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 481501
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG1500WP-aidloBpjKopllSRjjkjipjjio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 482069
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG1600WP-aidlpBpjKopllSRjjkjipljio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 481493
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG1600WP-1-aidlpBpjKopllSRjjkjipniio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 459650
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG1800WP-aidljBpjKopllSRjjkjippjiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 495101
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG1800WP-1-aidlkBpjKopllSRjjkjipmjiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 495757
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG2000WP-aidlnBpjKopllSRjjkjiprkio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 494675
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG2200WP-aidlqBpjKopllSRjjkjipjkio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 537518
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG2400WP-aidloBpjKopllSRjjkjipikio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 537557
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG2600WP.xls2-aidlpBpjKopllSRjjkjipkkio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 537875
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG3000WP-aidlkBpjKopllSRjjkjipriio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 537499
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG100WP-60HZ-aidlnBpjKopllSRmijolnmnip.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 476887
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG84C-aidlmBpjKopllSRjjirplmmiq.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 478005
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG55SC-aidloBpjKopllSRjjorkjnjio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477224
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG68SC-aidlpBpjKopllSRjjorkjqjio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 476849
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG90SC-aidlrBpjKopllSRjjorkjmjiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 476779
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG100SC-aidliBpjKopllSRjjorkjooiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 476830
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG128SC-aidljBpjKopllSRjjorkjrkio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477456
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG136SC-aidlrBpjKopllSRjjorkjlqiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477454
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG150SC-aidllBpjKopllSRjjorkjjkio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477360
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG160SC-aidljBpjKopllSRjjorkjoqiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 476171
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG180SC-aidlkBpjKopllSRjjorkjikio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477588
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG200SC-aidlnBpjKopllSRjjorkjmqiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 476752
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG220SC-aidlmBpjKopllSRjjorkjpjio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 434664
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG250SC-aidliBpjKopllSRjjorkjnqiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435100
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG250SCE-aidlkBpjKopllSRjjorkjqqiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435281
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG280SC-aidllBpjKopllSRjjorkjpqiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435118
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG300SC-aidlqBpjKopllSRjjorkjrpio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 434754
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG350SC-aidlpBpjKopllSRjjorkjipio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435528
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG400SC-aidlmBpjKopllSRjjorkjjpio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 434003
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG450SC-aidljBpjKopllSRjjorkjnpiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435323
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG500SC-aidlkBpjKopllSRjjorkjopiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435053
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG540SC-aidlrBpjKopllSRjjorkjkpiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421735
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG600SC-aidliBpjKopllSRjjorkjlpiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421740
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG700SC-aidlrBpjKopllSRjjorkjnoiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 422353
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG45SD-aidlrBpjKopllSRjjorqnqqip.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 422710
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG55SD-aidlnBpjKopllSRjjorqnjqiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 422614
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG68SD-aidlnBpjKopllSRjjorqoqiiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 423232
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG80SD-aidlmBpjKopllSRjjorqnpniq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421775
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG90SD-aidlqBpjKopllSRjjorqnlqiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 426534
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG100SD-aidlkBpjKopllSRjjorqnioiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 426439
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG110SD-aidloBpjKopllSRjjorqnkqiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 426644
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG120SD-aidlmBpjKopllSRjjorqnoqiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 426816
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG150SD-aidlpBpjKopllSRjjorqnnqiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 426965
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG160SD-aidlmBpjKopllSRjjorqnqoiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 426534
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG180SD-aidlqBpjKopllSRjjorqnnoiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 427547
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG200SD-aidllBpjKopllSRjjorqnjoiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 426615
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG280SD-aidloBpjKopllSRjjorqnnniq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 384300
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG300SD-aidliBpjKopllSRjjorqnmoip.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 384490
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG320SD-aidljBpjKopllSRjjorqnroiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 422554
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG360SD-aidllBpjKopllSRjjorqniqiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 427199
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG400SD-aidlnBpjKopllSRjjorjqrjio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 422013
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG460SD-aidlnBpjKopllSRjjorjqkmiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 427398
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG510SD-aidlnBpjKopllSRjjornqpiiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 423139
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG550SD-aidljBpjKopllSRjjornqqmip.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 423141
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG600SD-aidliBpjKopllSRjjorqnpqip.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 409149
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG650SD-aidlpBpjKopllSRjjorqnqniq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 385742
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG728SD-aidllBpjKopllSRjjorqnkniq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 353446
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG800SD-aidlpBpjKopllSRjjorqqpjiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 352412
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG60C%E5%81%9C%E4%BA%A7-aidlnBpjKopllSRjjirplnmiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477511
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG64CQSB%E6%97%A0%E5%8F%82%E6%95%B0%E8%B5%84%E6%96%99-aidliBpjKopllSRjjjrpoioiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 467408
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG68C-aidlkBpjKopllSRjjirplkmiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 465233
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG75C%E6%97%A0-aidlpBpjKopllSRjjirplpmiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477622
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG80C.xls2-aidloBpjKopllSRjjirplomiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477881
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG80C-aidlqBpjKopllSRjjirplqmiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477508
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG90C-1-aidllBpjKopllSRjjirplnpiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477110
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG100C-aidlrBpjKopllSRjjjrjqkpiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 467027
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG100CQSB%E6%97%A0%E5%8F%82%E6%95%B0%E8%B5%84%E6%96%99.xls2-aidlqBpjKopllSRjjjrjqrpio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 467545
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG110C-aidlnBpjKopllSRjjjrjqmqiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 455077
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG120C-aidlpBpjKopllSRjjjrjqipio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 467148
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG120CQSB%E6%97%A0%E5%8F%82%E6%95%B0%E8%B5%84%E6%96%99.xls2-aidloBpjKopllSRjjjrjqmpiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 467661
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG144CQSB%E6%97%A0%E5%8F%82%E6%95%B0%E8%B5%84%E6%96%99-aidlkBpjKopllSRjjjrjqopiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 467630
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG145C-aidljBpjKopllSRjjjrjqnpiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 467638
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG145C.xls2-aidliBpjKopllSRjjjrjqlpiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 467663
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG160C-aidlnBpjKopllSRjjjrjqppiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 466437
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG160C.xls2-aidllBpjKopllSRjjjrjqqpiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 466699
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG180C-aidlmBpjKopllSRjjjrjqjpio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 466771
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG200CM-4-aidlnBpjKopllSRjjjrnqjiio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 466211
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG200C-1-aidliBpjKopllSRjjjrnqmriq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 466363
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG200C-2-aidllBpjKopllSRjjjrnqiiio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 466511
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG200C-aidllBpjKopllSRjjjrnqkmiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 466355
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG220C-aidlkBpjKopllSRjjjrqqipiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 424563
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG250C-3-aidloBpjKopllSRjjjrqqlpiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 424288
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG260C-aidlrBpjKopllSRjjjripjmiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 467595
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG280C-aidlmBpjKopllSRjjjripimio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 424553
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG288C%E6%97%A0%E5%9E%8B%E5%8F%B7-aidlrBpjKopllSRjjkrnoqiiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435554
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG288C.xls2-aidliBpjKopllSRjjkrnopiiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436480
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG310C-aidloBpjKopllSRjjkroolmiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435749
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG360C-aidlmBpjKopllSRjjkrqpqoiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435295
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG400C-1-aidliBpjKopllSRjjkrjmpiiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 434675
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG400C-aidlrBpjKopllSRjjkrjmqiiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 434447
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG440CK-aidlmBpjKopllSRjjkrjmoiio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 434125
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG460C-aidlrBpjKopllSRjjkrjmiqiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 434815
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG460C1-aidliBpjKopllSRjjkrjmjqiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435297
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG470CK-aidloBpjKopllSRjjkrkmkrio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 422555
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG600C-aidllBpjKopllSRjjkrpminiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421605
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG600C1-aidllBpjKopllSRjjkrmmliiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421960
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG640C1-aidloBpjKopllSRjjorpikrio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421864
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG720C1-aidlkBpjKopllSRjjkrmmmnip.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 422884
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG720C-aidloBpjKopllSRjjkrpmkniq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 422356
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG800C-aidlqBpjKopllSRjjoroiniio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421062
+  },
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG800C1-aidlpBpjKopllSRjjoroioiio.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421482
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG900C-aidliBpjKopllSRjjoroimiiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421867
+  }
+ ],
+ "probes": 2,
+ "samples": [
+  {
+   "url": "https://iqrorwxhjkqjlj5q-static.micyjz.com/LG17C-aidloBpjKopllSRjjirklkqio.pdf",
+   "kind": "to-may",
+   "from": "https://www.longkaipower.com/LG-C-Serial-Powered-by-CUMMINS-pd49594443.html",
+   "size": 477320,
+   "pages": 3,
+   "producer": "",
+   "creator": "WPS 表格",
+   "fonts": 8,
+   "chars": 3312,
+   "perPage": 1104,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 4,
+   "fields": [
+    "power",
+    "voltage",
+    "phases",
+    "current",
+    "noise",
+    "power_factor",
+    "frequency",
+    "ambient",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "tank",
+    "dimensions",
+    "breaker",
+    "genset_type",
+    "weight",
+    "battery"
+   ],
+   "layout": {
+    "keys": [
+     "eff",
+     "voltage",
+     "phase",
+     "current",
+     "noise",
+     "bearing",
+     "asp",
+     "fuelsys",
+     "excit",
+     "cyl",
+     "vreg",
+     "disp"
+    ],
+    "producer": "WPS 表格",
+    "sig": "ceb37cb9"
+   }
+  },
+  {
+   "url": "https://rororwxhjkqjlj5q-static.micyjz.com/LG22C-aidlnBpjKopllSRjjirplopiq.pdf",
+   "kind": "to-may",
+   "from": "https://www.longkaipower.com/LG-C-Serial-Powered-by-CUMMINS-pd49594443.html",
+   "size": 477089,
+   "pages": 3,
+   "producer": "",
+   "creator": "WPS 表格",
+   "fonts": 8,
+   "chars": 3307,
+   "perPage": 1102,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 4,
+   "fields": [
+    "power",
+    "voltage",
+    "phases",
+    "current",
+    "noise",
+    "power_factor",
+    "frequency",
+    "ambient",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "tank",
+    "dimensions",
+    "breaker",
+    "genset_type",
+    "weight",
+    "battery"
+   ],
+   "layout": {
+    "keys": [
+     "eff",
+     "voltage",
+     "phase",
+     "current",
+     "noise",
+     "bearing",
+     "asp",
+     "fuelsys",
+     "excit",
+     "cyl",
+     "vreg",
+     "disp"
+    ],
+    "producer": "WPS 表格",
+    "sig": "ceb37cb9"
+   }
+  },
+  {
+   "url": "https://jprorwxhjkqjlj5q-static.micyjz.com/LG22C.xls2-aidliBpjKopllSRjjjrnorrio.pdf",
+   "kind": "to-may",
+   "from": "https://www.longkaipower.com/LG-C-Serial-Powered-by-CUMMINS-pd49594443.html",
+   "size": 477139,
+   "pages": 3,
+   "producer": "",
+   "creator": "WPS 表格",
+   "fonts": 8,
+   "chars": 3314,
+   "perPage": 1105,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 4,
+   "fields": [
+    "power",
+    "voltage",
+    "phases",
+    "current",
+    "noise",
+    "power_factor",
+    "frequency",
+    "ambient",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "tank",
+    "dimensions",
+    "breaker",
+    "genset_type",
+    "weight",
+    "battery"
+   ],
+   "layout": {
+    "keys": [
+     "eff",
+     "voltage",
+     "phase",
+     "current",
+     "noise",
+     "bearing",
+     "asp",
+     "fuelsys",
+     "excit",
+     "cyl",
+     "vreg",
+     "disp"
+    ],
+    "producer": "WPS 表格",
+    "sig": "ceb37cb9"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.longkaipower.com/LG-C-Serial-Powered-by-CUMMINS-pd49594443.html",
+   "name": "LG-C Serial Powered by CUMMINS",
+   "rows": 146,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "dimensions",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.longkaipower.com/amp/LG-C-Serial-Powered-by-CUMMINS-pd49594443.html",
+   "name": "LG-C Serial Powered by CUMMINS",
+   "rows": 146,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "dimensions",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.longkaipower.com/LG-YC-Serial-Powered-by-YUCHAI-pd46718243.html",
+   "name": "LG-YC Serial Powered by YUCHAI",
+   "rows": 87,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "dimensions",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 595,
+  "404": 7
+ },
+ "refusals": [],
+ "robotsSkipped": 4,
+ "webNewCodes": 57,
+ "webNewExamples": [
+  "LG65DS",
+  "LG74DSI",
+  "LK164A",
+  "LK164B",
+  "LK164C",
+  "LK164D",
+  "LK184ES",
+  "LK184E",
+  "LK184FS",
+  "LK184F",
+  "LK184G",
+  "LK184H"
+ ],
+ "maybeLinks": 2,
+ "productFieldPages": {
+  "genset_type": 206,
+  "frequency": 193,
+  "dimensions": 194,
+  "power": 197,
+  "standards": 28,
+  "weight": 2,
+  "voltage": 3,
+  "made_in": 6,
+  "noise": 6,
+  "brand": 5,
+  "fuel_100": 5,
+  "fuel": 4,
+  "fuel_50": 2,
+  "fuel_75": 2,
+  "phases": 5,
+  "tank": 3,
+  "overload": 4,
+  "breaker": 2,
+  "power_factor": 1,
+  "battery": 2
+ },
+ "stopped": false,
+ "minutes": 17,
+ "done": true
+}

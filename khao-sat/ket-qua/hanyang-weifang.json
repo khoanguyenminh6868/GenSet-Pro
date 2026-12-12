@@ -1,0 +1,124 @@
+{
+ "id": "hanyang-weifang",
+ "at": "2026-12-12T10:09:44.017Z",
+ "sites": [
+  "https://www.hy-genset.com/"
+ ],
+ "models": 88,
+ "have": {
+  "model": 88,
+  "fuel_100": 88,
+  "dimensions": 88,
+  "weight": 88
+ },
+ "perSite": [
+  {
+   "site": "https://www.hy-genset.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 139,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 89,
+ "productPagesMatched": 28,
+ "ourModelsOnWeb": 87,
+ "tablePages": 35,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.hy-genset.com/products_detail/30.html",
+   "name": "Yuchai generator set",
+   "rows": 72,
+   "matched": true,
+   "fields": [
+    "standards",
+    "brand",
+    "power",
+    "fuel_100",
+    "noise",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.hy-genset.com/products_detail/39.html",
+   "name": "750-1000KVA YuChai Generator Set",
+   "rows": 72,
+   "matched": true,
+   "fields": [
+    "power",
+    "standards",
+    "brand",
+    "fuel_100",
+    "noise",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.hy-genset.com/products_detail/55.html",
+   "name": "1000KVA YuChai Generator Set",
+   "rows": 72,
+   "matched": true,
+   "fields": [
+    "power",
+    "standards",
+    "brand",
+    "fuel_100",
+    "noise",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 139,
+  "403": 1
+ },
+ "refusals": [
+  {
+   "url": "https://www.hy-genset.com/DigitalCard_detail_v2_3_1/undefined",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 1,
+ "webNewExamples": [
+  "UPTO50TCHILLED"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "standards": 89,
+  "brand": 36,
+  "power": 89,
+  "fuel_100": 31,
+  "noise": 16,
+  "dimensions": 29,
+  "weight": 29,
+  "ambient": 5,
+  "genset_type": 10,
+  "current": 2,
+  "power_factor": 2,
+  "battery": 3,
+  "phases": 1,
+  "breaker": 2,
+  "fuel": 1,
+  "voltage": 3,
+  "load_step": 2,
+  "fuel_75": 1,
+  "fuel_50": 1,
+  "tank": 2,
+  "frequency": 1,
+  "overload": 1
+ },
+ "stopped": false,
+ "minutes": 4,
+ "done": true
+}

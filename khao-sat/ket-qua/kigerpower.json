@@ -1,0 +1,57 @@
+{
+ "id": "kigerpower",
+ "at": "2026-12-12T11:46:13.760Z",
+ "sites": [
+  "https://kin-power.com/"
+ ],
+ "models": 10,
+ "have": {
+  "model": 10,
+  "power": 10,
+  "frequency": 8,
+  "fuel": 1
+ },
+ "perSite": [
+  {
+   "site": "https://kin-power.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 0,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0,
+   "home": "HTTP 403"
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "403": 2
+ },
+ "refusals": [
+  {
+   "url": "https://kin-power.com/",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://kin-power.com",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

@@ -1,0 +1,147 @@
+{
+ "id": "acepow-fuan",
+ "at": "2026-12-12T09:53:06.250Z",
+ "sites": [
+  "http://www.acepow.net/"
+ ],
+ "models": 215,
+ "have": {
+  "model": 215,
+  "voltage": 7,
+  "power_factor": 3,
+  "tank": 2,
+  "noise": 1,
+  "power": 213,
+  "frequency": 132,
+  "phases": 30,
+  "fuel_100": 3,
+  "dimensions": 3
+ },
+ "perSite": [
+  {
+   "site": "http://www.acepow.net/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 302,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 224,
+ "productPagesMatched": 84,
+ "ourModelsOnWeb": 215,
+ "tablePages": 153,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.acepow.net/sale-13576740-cummins-engine-1000kva-containerized-genset-containerised-diesel-generator.html",
+   "name": "Cummins Engine 1000KVA Containerized Genset , Containerised Diesel Generator",
+   "rows": 40,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "made_in",
+    "brand",
+    "standards",
+    "tank",
+    "frequency",
+    "voltage",
+    "phases"
+   ]
+  },
+  {
+   "url": "http://www.acepow.net/sale-13597475-160kw-200kva-3-phase-industrial-emergency-generators.html",
+   "name": "160KW 200KVA 3 Phase Industrial Emergency Generators",
+   "rows": 40,
+   "matched": true,
+   "fields": [
+    "power",
+    "phases",
+    "genset_type",
+    "made_in",
+    "brand",
+    "standards",
+    "breaker",
+    "frequency",
+    "tank",
+    "noise",
+    "battery",
+    "voltage"
+   ]
+  },
+  {
+   "url": "http://www.acepow.net/sale-13597416-250kva-200kw-diesel-powered-generator-water-cooled-diesel-generator.html",
+   "name": "250KVA 200KW Diesel Powered Generator , Water Cooled Diesel Generator",
+   "rows": 38,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "made_in",
+    "brand",
+    "standards",
+    "battery",
+    "breaker",
+    "noise",
+    "phases",
+    "voltage"
+   ]
+  }
+ ],
+ "status": {
+  "200": 303,
+  "404": 58
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 236,
+ "webNewExamples": [
+  "ACNGLS32",
+  "ACNGLS36",
+  "ACNGLS48",
+  "ACNGLS56",
+  "ACNGLS80",
+  "ACNGLS100",
+  "ACNGLS120",
+  "ACNGLS132",
+  "ACNGLS144",
+  "ACNGLS184",
+  "ACNGLS200",
+  "ACNGLS240"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 224,
+  "genset_type": 224,
+  "made_in": 200,
+  "brand": 206,
+  "standards": 199,
+  "tank": 113,
+  "frequency": 184,
+  "voltage": 224,
+  "phases": 224,
+  "breaker": 84,
+  "noise": 107,
+  "battery": 108,
+  "fuel_100": 87,
+  "dimensions": 59,
+  "current": 27,
+  "power_factor": 53,
+  "weight": 48,
+  "ambient": 22,
+  "fuel_75": 13,
+  "fuel_50": 20,
+  "overload": 26,
+  "fuel": 23,
+  "freq_regulation": 1
+ },
+ "stopped": false,
+ "minutes": 9,
+ "done": true
+}

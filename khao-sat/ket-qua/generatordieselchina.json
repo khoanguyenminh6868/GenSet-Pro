@@ -1,0 +1,233 @@
+{
+ "id": "generatordieselchina",
+ "at": "2026-12-12T10:02:14.004Z",
+ "sites": [
+  "https://generatordieselchina.com/"
+ ],
+ "models": 155,
+ "have": {
+  "model": 155,
+  "power": 152,
+  "fuel_75": 152,
+  "frequency": 15,
+  "fuel_100": 15,
+  "dimensions": 15,
+  "weight": 15
+ },
+ "perSite": [
+  {
+   "site": "https://generatordieselchina.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 139,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 56,
+ "productPagesMatched": 30,
+ "ourModelsOnWeb": 155,
+ "tablePages": 48,
+ "pdf": [
+  {
+   "url": "https://incal.cummins.com/www/literature/applicationmanuals/t030-ch-7-en_may2010.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1333
+  },
+  {
+   "url": "https://stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-113_D-Application-General-Guidance-and-Rating-Adjustments.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.cpsc.gov/s3fs-public/468-WhattoKnowGenerators_2022.pdf?VersionId=85FZNkEbkk6ScRPBImEX1m2U2OWHLL40",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 135408
+  },
+  {
+   "url": "https://techcomm.kohler.com/techcomm/pdf/ISO%208528-5%20and%20Generator%20Transient%20Performance_WP.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 584345
+  },
+  {
+   "url": "https://resources.kohler.com/power/kohler/industrial/pdf/tp7070.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 6412791
+  },
+  {
+   "url": "https://incal.cummins.com/www/common/templatehtml/technicaldocument/SpecSheets/Diesel/ap/C330-D5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1355
+  },
+  {
+   "url": "https://www.finning.com/content/dam/finning/en_gb/Documents/Industries/ElectricPower/cat-white-papers-march-2024/Wet%20Stacking%20Prevention%20Technologies%20for%20Cat%203500%20Diesel%20Generator%20Sets%20(LEXE20210-00).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  }
+ ],
+ "probes": 1,
+ "samples": [
+  {
+   "url": "https://incal.cummins.com/www/literature/applicationmanuals/t030-ch-7-en_may2010.pdf",
+   "kind": "to-may",
+   "err": "không phải PDF: text/html; charset=utf-8"
+  },
+  {
+   "url": "https://www.cpsc.gov/s3fs-public/468-WhattoKnowGenerators_2022.pdf?VersionId=85FZNkEbkk6ScRPBImEX1m2U2OWHLL40",
+   "kind": "to-may",
+   "from": "https://generatordieselchina.com/do-generators-need-to-be-turned-off-overnight/",
+   "size": 135408,
+   "pages": 2,
+   "producer": "Adobe PDF Library 16.0.5",
+   "creator": "Adobe InDesign 17.1 (Macintosh)",
+   "fonts": 7,
+   "chars": 1683,
+   "perPage": 842,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "fuel_100",
+    "battery"
+   ],
+   "layout": {
+    "keys": [
+     "fuel"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-113_D-Application-General-Guidance-and-Rating-Adjustments.pdf",
+   "kind": "khac",
+   "err": "không phải PDF: text/html; charset=utf-8"
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://generatordieselchina.com/products/cummins-diesel-generator/",
+   "name": "Cummins Diesel Generator Sets 16–1,340kW",
+   "rows": 93,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "frequency",
+    "iso8528_class",
+    "standards",
+    "brand",
+    "ambient",
+    "fuel_100",
+    "fuel_75",
+    "noise",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://generatordieselchina.com/products/perkins-diesel-generator/",
+   "name": "Perkins Diesel Generator Sets 7–1800kW",
+   "rows": 38,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "frequency",
+    "standards",
+    "made_in",
+    "voltage",
+    "fuel_100",
+    "brand",
+    "fuel_75",
+    "noise",
+    "dimensions",
+    "weight",
+    "ambient",
+    "iso8528_class"
+   ]
+  },
+  {
+   "url": "https://generatordieselchina.com/products/mitsubishi-diesel-generator/",
+   "name": "Mitsubishi Diesel Generator Sets 520–1800kW",
+   "rows": 21,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "frequency",
+    "standards",
+    "overload",
+    "load_step",
+    "ambient",
+    "voltage",
+    "fuel_100",
+    "dimensions",
+    "brand",
+    "fuel_75",
+    "noise",
+    "weight",
+    "iso8528_class"
+   ]
+  }
+ ],
+ "status": {
+  "200": 139,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 1,
+ "webNewExamples": [
+  "FUEL75LH"
+ ],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "power": 56,
+  "genset_type": 56,
+  "frequency": 45,
+  "iso8528_class": 36,
+  "standards": 42,
+  "brand": 29,
+  "ambient": 18,
+  "fuel_100": 42,
+  "fuel_75": 31,
+  "noise": 35,
+  "dimensions": 46,
+  "weight": 27,
+  "made_in": 8,
+  "voltage": 18,
+  "overload": 10,
+  "load_step": 3,
+  "phases": 11,
+  "power_factor": 11,
+  "current": 4,
+  "breaker": 4,
+  "battery": 2,
+  "fuel_50": 3,
+  "fuel": 3,
+  "tank": 1
+ },
+ "stopped": false,
+ "minutes": 4,
+ "done": true
+}

@@ -1,0 +1,115 @@
+{
+ "id": "meao-jiangsu",
+ "at": "2026-12-12T10:50:47.503Z",
+ "sites": [
+  "http://www.meaopower.cn/"
+ ],
+ "models": 54,
+ "have": {
+  "model": 54,
+  "power": 54,
+  "dimensions": 54,
+  "weight": 54,
+  "fuel": 2
+ },
+ "perSite": [
+  {
+   "site": "http://www.meaopower.cn/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 32,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 16,
+ "productPagesMatched": 5,
+ "ourModelsOnWeb": 54,
+ "tablePages": 5,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.meaopower.cn/products/20.html",
+   "name": "康明斯发电机组_江苏美奥动力科技有限公司",
+   "rows": 59,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "standards",
+    "voltage",
+    "weight",
+    "brand",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "http://www.meaopower.cn/products/25.html",
+   "name": "珀金斯发电机组_江苏美奥动力科技有限公司",
+   "rows": 41,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "weight",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "http://www.meaopower.cn/products/23.html",
+   "name": "玉柴发电机组_江苏美奥动力科技有限公司",
+   "rows": 32,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "noise",
+    "weight",
+    "dimensions",
+    "frequency",
+    "voltage"
+   ]
+  }
+ ],
+ "status": {
+  "200": 32
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 24,
+ "webNewExamples": [
+  "MP20GF",
+  "MP32GF",
+  "MP44GF",
+  "MP60GF",
+  "MP96GF",
+  "MP260GF",
+  "MP304GF",
+  "MP440GF",
+  "MP460GF",
+  "MP900GF",
+  "MP1120GF",
+  "MP380GF"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 16,
+  "genset_type": 16,
+  "standards": 1,
+  "voltage": 2,
+  "weight": 5,
+  "brand": 2,
+  "dimensions": 5,
+  "noise": 1,
+  "frequency": 1,
+  "fuel_100": 1
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

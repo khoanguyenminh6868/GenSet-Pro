@@ -1,0 +1,127 @@
+{
+ "id": "lanzhou-electric",
+ "at": "2026-12-12T12:21:15.664Z",
+ "sites": [
+  "https://www.lec.cn/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.lec.cn/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 138,
+   "left": 1105,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 9,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 9,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.lec.cn/product/26.html",
+   "name": "Y、YR系列10kV大型三相异步电动机",
+   "rows": 261,
+   "matched": false,
+   "fields": [
+    "noise",
+    "voltage",
+    "weight",
+    "dimensions",
+    "frequency",
+    "power_factor",
+    "current"
+   ]
+  },
+  {
+   "url": "https://www.lec.cn/product/26",
+   "name": "Y、YR系列10kV大型三相异步电动机",
+   "rows": 261,
+   "matched": false,
+   "fields": [
+    "noise",
+    "voltage",
+    "weight",
+    "dimensions",
+    "frequency",
+    "power_factor",
+    "current"
+   ]
+  },
+  {
+   "url": "https://www.lec.cn/product/148.html",
+   "name": "YPTZ、YPTQ系列三相交流调速异步电动机",
+   "rows": 160,
+   "matched": false,
+   "fields": [
+    "noise",
+    "voltage",
+    "current",
+    "weight",
+    "power",
+    "power_factor"
+   ]
+  }
+ ],
+ "status": {
+  "200": 138,
+  "403": 3,
+  "404": 23,
+  "503": 21,
+  "err": 8,
+  "timeout": 1
+ },
+ "refusals": [
+  {
+   "url": "https://www.lec.cn/product/21",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.lec.cn/product/76",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.lec.cn/product/79",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 109,
+ "webNewExamples": [
+  "TZH180S4TH",
+  "TZH200S4TH",
+  "TZH200AA4TH",
+  "TZH22554TH",
+  "T7H225M4TH",
+  "TZH225L4TH",
+  "TZH250AV4TH",
+  "TZH25014TH",
+  "TZH280S4TH",
+  "TZH28014TH",
+  "TZH355S4TH",
+  "TZN355M4TH"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "noise": 9,
+  "voltage": 9,
+  "weight": 9,
+  "dimensions": 2,
+  "frequency": 6,
+  "power_factor": 8,
+  "current": 9,
+  "power": 7
+ },
+ "stopped": true,
+ "minutes": 21,
+ "done": true
+}

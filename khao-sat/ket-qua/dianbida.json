@@ -1,0 +1,112 @@
+{
+ "id": "dianbida",
+ "at": "2026-12-12T12:05:36.535Z",
+ "sites": [
+  "https://www.dbddl.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.dbddl.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 439,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 419,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 419,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.dbddl.com/index.php/shangchai/599.html",
+   "name": "DD-500-上柴发电机组-柴油发电机组厂家_价格_移动/静音发电机组-电必达动力设备(江苏)有限公司-官网",
+   "rows": 11,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "brand",
+    "power",
+    "current",
+    "weight",
+    "dimensions",
+    "voltage",
+    "fuel_100",
+    "overload",
+    "tank",
+    "battery"
+   ]
+  },
+  {
+   "url": "https://www.dbddl.com/index.php/yuchai/620.html",
+   "name": "DD-16-玉柴发电机组-柴油发电机组厂家_价格_移动/静音发电机组-电必达动力设备(江苏)有限公司-官网",
+   "rows": 9,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "brand",
+    "power",
+    "current",
+    "weight",
+    "dimensions",
+    "voltage",
+    "fuel_100",
+    "overload",
+    "tank",
+    "battery"
+   ]
+  },
+  {
+   "url": "https://www.dbddl.com/index.php/shangchai/540.html",
+   "name": "DD-40-上柴发电机组-柴油发电机组厂家_价格_移动/静音发电机组-电必达动力设备(江苏)有限公司-官网",
+   "rows": 9,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "brand",
+    "power",
+    "current",
+    "weight",
+    "dimensions",
+    "voltage",
+    "fuel_100",
+    "overload",
+    "tank",
+    "battery"
+   ]
+  }
+ ],
+ "status": {
+  "200": 439
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 419,
+  "brand": 419,
+  "power": 419,
+  "current": 419,
+  "weight": 419,
+  "dimensions": 419,
+  "voltage": 419,
+  "fuel_100": 419,
+  "overload": 419,
+  "tank": 419,
+  "battery": 419
+ },
+ "stopped": false,
+ "minutes": 11,
+ "done": true
+}

@@ -1,0 +1,114 @@
+{
+ "id": "astra-fuan",
+ "at": "2026-12-12T10:51:44.329Z",
+ "sites": [
+  "https://www.intelecgen.com/"
+ ],
+ "models": 44,
+ "have": {
+  "model": 44,
+  "power": 44,
+  "frequency": 44,
+  "voltage": 44,
+  "power_factor": 44,
+  "fuel_100": 44
+ },
+ "perSite": [
+  {
+   "site": "https://www.intelecgen.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 959,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 865,
+ "productPagesMatched": 67,
+ "ourModelsOnWeb": 44,
+ "tablePages": 836,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.intelecgen.com/proDetail/201.html",
+   "name": "WP2.3D25E200, 50 Hz, 16 kW, 20 kVA WEICHAI silent diesel generator set",
+   "rows": 12,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "genset_type",
+    "voltage",
+    "fuel_100",
+    "power_factor",
+    "brand",
+    "battery"
+   ]
+  },
+  {
+   "url": "https://www.intelecgen.com/proDetail/202.html",
+   "name": "WP2.3D33E200, 50 Hz, 24 kW, 30 kVA WEICHAI silent diesel generator set",
+   "rows": 12,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "genset_type",
+    "voltage",
+    "fuel_100",
+    "power_factor",
+    "brand",
+    "battery"
+   ]
+  },
+  {
+   "url": "https://www.intelecgen.com/proDetail/203.html",
+   "name": "WP2.3D40E200, 50 Hz, 30 kW, 38 kVA WEICHAI silent diesel generator set",
+   "rows": 12,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "genset_type",
+    "voltage",
+    "fuel_100",
+    "power_factor",
+    "brand",
+    "battery"
+   ]
+  }
+ ],
+ "status": {
+  "200": 959
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 865,
+  "frequency": 865,
+  "genset_type": 767,
+  "voltage": 864,
+  "fuel_100": 724,
+  "power_factor": 864,
+  "brand": 725,
+  "battery": 724,
+  "phases": 140,
+  "dimensions": 140,
+  "weight": 140,
+  "fuel": 42,
+  "tank": 42,
+  "current": 18,
+  "breaker": 22
+ },
+ "stopped": false,
+ "minutes": 24,
+ "done": true
+}

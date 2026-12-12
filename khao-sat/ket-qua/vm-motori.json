@@ -1,0 +1,171 @@
+{
+ "id": "vm-motori",
+ "at": "2026-12-12T11:46:27.435Z",
+ "sites": [
+  "https://www.vmmotori.it/"
+ ],
+ "models": 4,
+ "have": {
+  "model": 4,
+  "power": 4
+ },
+ "perSite": [
+  {
+   "site": "https://www.vmmotori.it/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 1,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.vmmotori.it/wp-content/uploads/PrivacyPolicy_IT.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 94273
+  },
+  {
+   "url": "https://www.vmmotori.it/wp-content/uploads/CookiePolicy_IT.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 69319
+  },
+  {
+   "url": "https://www.vmmotori.it/wp-content/uploads/2026/03/INFORMATIVA-PRIVACY-WHISTLEBLOWING-IT.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 149440
+  },
+  {
+   "url": "https://www.vmmotori.it/wp-content/uploads/2026/03/PS-008-DPL-rev.0-IT.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 251760
+  },
+  {
+   "url": "https://www.vmmotori.it/wp-content/uploads/Codice_etico_VM_Motori_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 411154
+  },
+  {
+   "url": "https://www.vmmotori.it/wp-content/uploads/Politica_per_lambiente_IT.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 572538
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://www.vmmotori.it/wp-content/uploads/2026/03/PS-008-DPL-rev.0-IT.pdf",
+   "kind": "to-may",
+   "from": "https://www.vmmotori.it/",
+   "size": 251760,
+   "pages": 13,
+   "producer": "Microsoft® Word per Microsoft 365",
+   "creator": "Microsoft® Word per Microsoft 365",
+   "fonts": 10,
+   "chars": 21597,
+   "perPage": 1661,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "ambient",
+    "fuel_100",
+    "dimensions"
+   ],
+   "layout": {
+    "keys": [
+     "engPower",
+     "fuel",
+     "dims"
+    ],
+    "producer": "Microsoft® Word per Microsoft",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.vmmotori.it/wp-content/uploads/PrivacyPolicy_IT.pdf",
+   "kind": "khac",
+   "from": "https://www.vmmotori.it/",
+   "size": 94273,
+   "pages": 5,
+   "producer": "Microsoft® Word per Microsoft 365",
+   "creator": "Microsoft® Word per Microsoft 365",
+   "fonts": 9,
+   "chars": 9753,
+   "perPage": 1951,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "made_in"
+   ],
+   "layout": {
+    "keys": [
+     "ip"
+    ],
+    "producer": "Microsoft® Word per Microsoft",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.vmmotori.it/wp-content/uploads/CookiePolicy_IT.pdf",
+   "kind": "khac",
+   "from": "https://www.vmmotori.it/",
+   "size": 69319,
+   "pages": 4,
+   "producer": "Microsoft® Word per Microsoft 365",
+   "creator": "Microsoft® Word per Microsoft 365",
+   "fonts": 5,
+   "chars": 6286,
+   "perPage": 1572,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "standards"
+   ],
+   "layout": {
+    "keys": [
+     "ip"
+    ],
+    "producer": "Microsoft® Word per Microsoft",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

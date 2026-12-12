@@ -1,0 +1,700 @@
+{
+ "id": "stamford-avk-china",
+ "at": "2026-12-12T12:48:46.363Z",
+ "sites": [
+  "https://www.stamford-avk.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.stamford-avk.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 3,
+   "left": 17,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-002_B-Customer-Training.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/2024-04/AGN003_E.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-004_E-Operating-Charts.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-005_D-Fault-Currents-and-Short-Circuit-Decrement-Curves.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/2024-04/AGN006_D.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN007_D.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-008_C-Vibration.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-009_C-Bearing-Life.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGN010_C.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-011_D-Electromagnetic-Compatibility-%2528EMC%2529.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-011_D-Electromagnetic-Compatibility-%28EMC%29.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN012_J.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-013_C-Alternator-Ratings-and-Overload.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-014_D-Marine-Alternators.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/2024-04/AGN015_D.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-016_D-Negative-Phase-Sequence-Currents.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-017_E-Unbalanced-Loads.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-018_B-Regenerative-Loads-and-Reverse-Power.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/2024-04/AGN020_D.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-021_C-Alternator-Life-Expectancy.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-022_B-Conditions-for-Parallel-Operation.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-023_B-AVR-Features.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-024_F-AVR-Selection.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-025_B-Non-Linear-Loads.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-026_B-Harmonic-Voltage-Distortion.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-027_C-Winding-and-Bearing-Temperature-Sensors.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-029_B-Paint-Finishing.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/2024-04/AGN030_D.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-031_B-Alternator-Storage.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-032_B-Motor-Starting-Methods.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-033_C-Shaft-Bearing-Currents.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/2024-04/AGN034_D.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-035_B-Overload-and-Fault-Protection.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/2024-04/AGN037_F.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN038_B-Earthing.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-039_C-Marine-Shaft-Generators.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-040_E-Winding-Insulation-System.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-041_D-Alternator-Operating-Speed.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-045_B-Alternators-for-Parallel-Operation.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-046_C-Alternator-Operating-Voltages.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-047_B-Telecommunication-Applications.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-048_B-Rubber-Tyred-Gantry-%2528RTG%2529-Cranes.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-048_B-Rubber-Tyred-Gantry-%28RTG%29-Cranes.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-055_B-Arc-Furnaces.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/2024-04/AGN065_C.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/2024-04/AGN066_E.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-068_B-Motor-Starting-and-Generating-Set-Considerations.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-070_B-Magnetizing-Transformers.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-071_C-Load-Sharing-with-Quadrature-Droop.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/2024-04/AGN072_E.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/2024-04/AGN076_C.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-079_B-Alternators-for-Welders.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-087_C-Power-Factor.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-088_C-Air-Flow-and-Cooling.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-089_B-Deutz-Engine-Fitting.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-090_B-Motor-Starting-Fundamentals.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-091_B-Disposal-of-Alternator-Materials.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/2024-04/AGN093_F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-102_B-Markon-Alternators.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-113_D-Application-General-Guidance-and-Rating-Adjustments.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-120_B-Light-Flicker.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-122_B-Lightning-Strikes.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-123_B-Rotor-Balancing.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/2024-04/AGN124_D.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-133_C-Water-Turbine-Applications.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-140_B-Mobile-Generating-Sets.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-142_B-Pole-Slipping-and-Reverse-Power.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-150_B-High-Intensity-Discharge-Lamps.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGN154_D.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-156_H-STAMFORD-Alternators-Direction-of-Rotation.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGN168_B.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-173_B-Residual-Voltage-and-Residual-Magnetism.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-180_B-Unbalanced-Magnetic-Pull-%2528UMP%2529.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-180_B-Unbalanced-Magnetic-Pull-%28UMP%29.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-181_B-Winding-Temperature-Rise-Measurement.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-182_B-Operating-Efficiency-of-an-Alternator.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-183_B-Rotor-Inertia.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-186_B-Rail-Applications.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-187_D-Noise-Levels.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-193_B-Application-of-Multiple-Loads.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-203_B-Japanese-National-Electrical-Distribution-System.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-209_B-LED-Lighting.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-222_B-Onshore-Oil-and-Gas-Applications.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/2024-04/AGN227_E.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGN230_B.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-232_B-Generating-Set-Assembly-Coupling-Arrangements.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-233_A-Generating-Set-Assembly-Mounting-Arrangements.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-234_A-Generating-Set-Assembly-Alignment.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-235_A-Generating-Set-Assembly-Torsional-Vibration-Analysis.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-236_A-UL-Underwriters-Laboratories.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-237_A-EREC-G99-Grid-Code-for-Great-Britain.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-238_A-General-Application-and-Operational-Conditions-for-STAMFORD-Alternators.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "200": 6
+ },
+ "refusals": [
+  {
+   "url": "https://www.stamford-avk.com/custom-datasheet-tool",
+   "why": "CAPTCHA"
+  },
+  {
+   "url": "https://www.stamford-avk.com/downloads",
+   "why": "CAPTCHA"
+  },
+  {
+   "url": "https://www.stamford-avk.com/alternators/product-selector",
+   "why": "CAPTCHA"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 4,
+ "productFieldPages": {},
+ "stopped": true,
+ "minutes": 0,
+ "done": true
+}

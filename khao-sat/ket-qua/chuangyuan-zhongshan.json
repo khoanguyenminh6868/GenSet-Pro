@@ -1,0 +1,106 @@
+{
+ "id": "chuangyuan-zhongshan",
+ "at": "2026-12-12T11:52:07.330Z",
+ "sites": [
+  "http://www.cypower.com.cn"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "http://www.cypower.com.cn",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 535,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 31,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 24,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.cypower.com.cn/displayproduct.html?id=6045979586237760",
+   "name": "开架型发电机组",
+   "rows": 97,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "voltage",
+    "ambient",
+    "power",
+    "power_factor",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.cypower.com.cn/en/displayproduct.html?id=6217248929207631",
+   "name": "开架型发电机组",
+   "rows": 97,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "standards",
+    "frequency",
+    "voltage",
+    "ambient",
+    "power",
+    "power_factor",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.cypower.com.cn/displayproduct.html?id=6045979586237760&mdId=com_206",
+   "name": "开架型发电机组",
+   "rows": 97,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "voltage",
+    "ambient",
+    "power",
+    "power_factor",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 535
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 20,
+  "frequency": 16,
+  "voltage": 16,
+  "ambient": 16,
+  "power": 24,
+  "power_factor": 24,
+  "dimensions": 25,
+  "weight": 16,
+  "standards": 16,
+  "tank": 4,
+  "brand": 4,
+  "battery": 1,
+  "load_step": 2
+ },
+ "stopped": false,
+ "minutes": 13,
+ "done": true
+}

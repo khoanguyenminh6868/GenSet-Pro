@@ -1,0 +1,153 @@
+{
+ "id": "victory-generator",
+ "at": "2026-12-12T09:27:53.614Z",
+ "sites": [
+  "https://www.victorygenerator.com/"
+ ],
+ "models": 434,
+ "have": {
+  "model": 434,
+  "power": 434,
+  "voltage": 26,
+  "fuel_100": 337,
+  "dimensions": 345,
+  "weight": 303,
+  "frequency": 6,
+  "fuel": 25,
+  "phases": 13,
+  "tank": 13,
+  "noise": 13,
+  "power_factor": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.victorygenerator.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 237,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 157,
+ "productPagesMatched": 53,
+ "ourModelsOnWeb": 433,
+ "tablePages": 73,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.victorygenerator.com/cummins/20kva-1718kva-cummins-diesel-generating-set.html",
+   "name": "20KVA~1718KVA Cummins Diesel Generator Set",
+   "rows": 117,
+   "matched": true,
+   "fields": [
+    "power",
+    "standards",
+    "brand",
+    "fuel",
+    "frequency",
+    "genset_type",
+    "ambient",
+    "voltage",
+    "power_factor",
+    "phases",
+    "freq_regulation",
+    "fuel_100",
+    "weight",
+    "battery",
+    "dimensions",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://www.victorygenerator.com/perkins/7kva-2500kva-perkins-diesel-generator.html",
+   "name": "7KVA~2500KVA Perkins Diesel Generator",
+   "rows": 67,
+   "matched": true,
+   "fields": [
+    "power",
+    "standards",
+    "brand",
+    "fuel",
+    "frequency",
+    "made_in",
+    "genset_type",
+    "battery",
+    "fuel_100",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.victorygenerator.com/650kva-1500kva/7kva-2500kva-perkins-diesel-generator-set.html",
+   "name": "7KVA~2500KVA Perkins Diesel Generator Set",
+   "rows": 67,
+   "matched": true,
+   "fields": [
+    "power",
+    "standards",
+    "brand",
+    "fuel",
+    "frequency",
+    "made_in",
+    "genset_type",
+    "battery",
+    "fuel_100",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 237
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 81,
+ "webNewExamples": [
+  "V33Y",
+  "V45Y",
+  "V55Y",
+  "V70Y",
+  "V88Y",
+  "V100Y",
+  "V110Y",
+  "V143Y",
+  "V160Y",
+  "V176Y",
+  "V200Y",
+  "V220Y"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 157,
+  "standards": 157,
+  "brand": 157,
+  "fuel": 157,
+  "frequency": 76,
+  "genset_type": 77,
+  "ambient": 7,
+  "voltage": 70,
+  "power_factor": 69,
+  "phases": 70,
+  "freq_regulation": 4,
+  "fuel_100": 51,
+  "weight": 58,
+  "battery": 68,
+  "dimensions": 64,
+  "made_in": 33,
+  "breaker": 55,
+  "noise": 30,
+  "tank": 61,
+  "current": 7,
+  "overload": 1
+ },
+ "stopped": false,
+ "minutes": 6,
+ "done": true
+}
