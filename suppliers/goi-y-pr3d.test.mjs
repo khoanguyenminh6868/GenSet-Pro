@@ -10,7 +10,10 @@ import * as B from "./config-bot.mjs";
 
 const withFlag = (on, fn) => { const was = process.env.GENBID_COMPOSED; process.env.GENBID_COMPOSED = on ? "1" : "0"; try { return fn(); } finally { if (was === undefined) delete process.env.GENBID_COMPOSED; else process.env.GENBID_COMPOSED = was; } };
 const rt = (model, volt, kVA, supplierId = "mk") => ({ part: "alternator", hz: 50, duty: "Cont.", phase: 3, rise: "H 125/40 °C", volt, kVA, lines: [`| ${model} | ${volt} | ${kVA}`], supplierId, n: 1001, model });
-const RT = { alt: new Map([["OWN1", [rt("OWN1", 400, 120)]], ["OWN2", [rt("OWN2", 400, 90)]], ["LOW1", [rt("LOW1", 400, 50)]]]) };
+// Tờ hãng của đầu phát NCC chào ghi cấp cách điện H (NEED đòi H): không thì đầu phát đó "tờ không ghi cấp cách điện" và xếp sau tờ
+// hãng ghi đủ (altSheetGate, IB2600603983).
+const ins = (model, supplierId = "mk", n = 1001) => [model, [{ key: "insulation", value: "H", supplierId, n, model, lines: [] }]];
+const RT = { alt: new Map([["OWN1", [rt("OWN1", 400, 120)]], ["OWN2", [rt("OWN2", 400, 90)]], ["LOW1", [rt("LOW1", 400, 50)]]]), attr: new Map([ins("OWN1"), ins("OWN2"), ins("LOW1")]) };
 const NEED = { kva: 80, hz: 50, volts: [400], ins: "H", exc: [], sc: false, vreg: null, makes: [], equivalent: false, origin: null, site: null, model: "" };
 const MAKER = { make: "Leroy-Somer", supplierId: "leroy-somer-fuzhou", n: 1003, url: "u", model: "TAL 044 B", kva: 85, label: "Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 400 V", lines: ["| TAL 044 B | 85"], options: [], unknown: [] };
 const row = (supplierId, n, engine, alt, make = "Stamford", extra = {}) => ({ e: { key: engine, model: engine }, u: { supplierId, n, genset: `G-${supplierId}${n}`, line: `| G | ${engine} |${alt ? ` ${alt} |` : ""}` }, a: alt ? { key: alt, model: alt, make } : null, ruled: [], score: 10, ...extra });
@@ -30,7 +33,7 @@ test("PR 3d: altFillOf — dòng không ghi đầu phát nhận danh sách đầ
   assert.equal(g.cands.length, 2); assert.equal(g.total, 3);
   // Soát #1430: dành ít nhất một chỗ cho ứng viên tờ hãng khi có (OWN1 bị đẩy, không phải TAL 044 B).
   assert.deepEqual(g.cands.map((c) => c.model), ["OWN2", "TAL 044 B"]);
-  const four = [...top, row("e", 5, "E5", "OWN3")], RT4 = { alt: new Map([...RT.alt, ["OWN3", [rt("OWN3", 400, 100)]]]) };
+  const four = [...top, row("e", 5, "E5", "OWN3")], RT4 = { alt: new Map([...RT.alt, ["OWN3", [rt("OWN3", 400, 100)]]]), attr: new Map([...RT.attr, ins("OWN3")]) };
   assert.deepEqual(B.altFillOf({ top: four, rows: four, need: NEED, makerList: [MAKER], RT: RT4 }).cands.map((c) => c.model), ["OWN2", "OWN3", "TAL 044 B"]);
   // Không có tờ hãng: cả 3 chỗ cho NCC chào.
   assert.deepEqual(B.altFillOf({ top: four, rows: four, need: NEED, makerList: [], RT: RT4 }).cands.map((c) => c.model), ["OWN2", "OWN3", "OWN1"]);
@@ -139,7 +142,7 @@ test("PR 3d (soát #1409 L1): không còn đường điền đầu phát sau che
 // thật stamford-avk-china [1021] ("3% for every 5°C … exceeds 40°C").
 test("PR 3d (soát #1430 L1): ứng viên có suy giảm hiện trường — câu và `sheet` giữ số của tờ, số suy giảm ghi riêng kèm hệ số", () => {
   const st = { ...rt("S6X", 400, 810, "stamford-avk-china"), n: 1021 };
-  const RTs = { alt: new Map([["S6X", [st]]]) }, top = [row("a", 1, "E1", null), row("b", 2, "E2", "S6X")];
+  const RTs = { alt: new Map([["S6X", [st]]]), attr: new Map([ins("S6X", "stamford-avk-china", 1021)]) }, top = [row("a", 1, "E1", null), row("b", 2, "E2", "S6X")];
   const f = B.altFillOf({ top, rows: top, need: { ...NEED, kva: 750, site: { temp: 45 } }, makerList: [{ ...MAKER, kva: 800, derated: 776, derate: { f: 0.97 } }], RT: RTs });
   const [o, m] = f.cands;
   assert.equal(o.model, "S6X");
