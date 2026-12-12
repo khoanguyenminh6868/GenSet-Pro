@@ -1,0 +1,160 @@
+khoa_goc	ten	n	cong_suat	dong_co_trong_dong
+agestar|GF165	GF16.5	102	standby 16.5kVA/13.2kW; prime 15kVA/12kW	4DW81-23D
+agestar|GF165	GF165	102	standby 165kVA/132kW; prime 150kVA/120kW	CA60F2-19D
+agestar|GF165(S)	GF16.5(S)	101	standby 16.5kVA/13.2kW; prime 15kVA/12kW	4DW81-23D
+agestar|GF165(S)	GF165(S)	101	standby 165kVA/132kW; prime 150kVA/120kW	CA60F2-19D
+agg-fuzhou|AS165D5	AS16.5D5	103	standby 16.5kVA/13kW; prime 15kVA/12kW	AS2300-G21
+agg-fuzhou|AS165D5	AS16.5D5	104	standby 16.5kVA/13kW; prime 15kVA/12kW	AS2300-G21
+agg-fuzhou|AS165D5	AS165D5	103	standby 165kVA/132kW; prime 150kVA/120kW	AS6500-G22
+agg-fuzhou|AS165D5	AS165D5	104	standby 165kVA/132kW; prime 150kVA/120kW	AS6500-G22
+agg-fuzhou|B165D5	B165D5	107	standby 165kVA/132kW; prime 150kVA/120kW	6M11G165/5
+agg-fuzhou|B165D5	B16.5D5	107	standby 16.5kVA/13kW; prime 15kVA/12kW	4M06G20/5
+agg-fuzhou|P165D5	P165D5	106	standby 165kVA/132kW; prime 150kVA/120kW	1106A-70TAG2
+agg-fuzhou|P165D5	P16.5D5	106	standby 17kVA/13kW; prime 15kVA/12kW	403A-15G2
+bobig-power|BC12375S	BC123.75S	101	prime 113kVA/90kW; standby 124kVA/99kW	6BT5.9-G2
+bobig-power|BC12375S	BC1237.5S	101	prime 1125kVA/900kW; standby 1238kVA/990kW	KTA38-G4
+bobig-power|BC12375S	BC123.75S	101	prime 113kVA/90kW; standby 124kVA/99kW	4BTA3.9-G13
+bobig-power|BC15125S	BC1512.5S	101	prime 1375kVA/1100kW; standby 1513kVA/1210kW	KTA50-G3
+bobig-power|BC15125S	BC151.25S	101	prime 138kVA/110kW; standby 151kVA/121kW	6BTA5.9-G2
+bobig-power|BC15125S	BC1512.5S	101	prime 1375kVA/1100kW; standby 1513kVA/1210kW	KTA38-G9
+bobig-power|BC4125S	BC412.5S	101	prime 375kVA/300kW; standby 413kVA/330kW	6ZTAA13-G3
+bobig-power|BC4125S	BC41.25S	101	prime 38kVA/30kW; standby 41kVA/33kW	4B3.9-G12
+bobig-power|BC495S	BC49.5S	101	prime 45kVA/36kW; standby 50kVA/40kW	4BT3.9-G2
+bobig-power|BC495S	BC495S	101	prime 450kVA/360kW; standby 495kVA/396kW	6ZTAA13-G4
+bobig-power|BC6875S	BC68.75S	101	prime 63kVA/50kW; standby 69kVA/55kW	4BTA3.9-G2
+bobig-power|BC6875S	BC687.5S	101	prime 625kVA/500kW; standby 688kVA/550kW	KTAA19-G5
+elitech-power|EPS125BDA3	EPS12.5BDA-3	1001	prime 12.5kVA/-kW; standby 15kVA/-kW	4M06G20/5
+elitech-power|EPS125BDA3	EPS125BDA-3	1001	prime 125kVA/-kW; standby 140kVA/-kW	4M10G125/5
+elitech-power|EPS125KFA3	EPS125KFA-3	1001	prime 125kVA/-kW; standby 138kVA/-kW	4RT55-110D
+elitech-power|EPS125KFA3	EPS12.5KFA-3	1001	prime 12.5kVA/-kW; standby 14kVA/-kW	4YT23-20D
+elitech-power|EPS125WCA3	EPS12.5WCA-3	1001	prime 12.5kVA/-kW; standby 14kVA/-kW	WP2.3D25E200
+elitech-power|EPS125WCA3	EPS125WCA-3	1001	prime 125kVA/-kW; standby 138kVA/-kW	WP4.1D100E200
+elitech-power|EPS375KFA3	EPS37.5KFA-3	1001	prime 37.5kVA/-kW; standby 41kVA/-kW	N4105DS-38
+elitech-power|EPS375KFA3	EPS375KFA-3	1001	prime 375kVA/-kW; standby 413kVA/-kW	WT13B-330DE
+elitech-power|EPS375WCA3	EPS37.5WCA-3	1001	prime 37.5kVA/-kW; standby 40kVA/-kW	WP2.3D33E200
+elitech-power|EPS375WCA3	EPS375WCA-3	1001	prime 375kVA/-kW; standby 413kVA/-kW	WP12D353E200
+excel-power-ningde|EPCU275	EP-CU275	106	prime 275kVA/220kW; standby 303kVA/242kW	6LTAA8.9-G3
+excel-power-ningde|EPCU275	EP-CU27.5	106	prime 27.5kVA/22kW; standby 30kVA/24kW	4B3.9-G1
+excel-power-ningde|EPDE225	EP-DE225	118	prime 225kVA/180kW; standby 250kVA/200kW	BF6M1013FC G3
+excel-power-ningde|EPDE225	EP-DE22.5	118	prime 22.5kVA/18kW; standby 25kVA/20kW	BFM3 G1
+excel-power-ningde|EPDE225	EP-DE225	118	prime 225kVA/180kW; standby 247.5kVA/198kW	BF6M1015C-LA GA
+excel-power-ningde|EPDE275	EP-DE275	118	prime 275kVA/220kW; standby 302.5kVA/242kW	BF6M1015C-LA G2A
+excel-power-ningde|EPDE275	EP-DE27.5	118	prime 27.5kVA/22kW; standby 30kVA/24kW	BFM3 G1
+excel-power-ningde|EPDE275	EP-DE275	118	prime 275kVA/220kW; standby 302.5kVA/242kW	BF6M1015C-LA G1B
+excel-power-ningde|EPDE375	EP-DE375	118	prime 375kVA/300kW; standby 412.5kVA/330kW	BF6M1015CP-LA G
+excel-power-ningde|EPDE375	EP-DE37.5	118	prime 37.5kVA/30kW; standby 41kVA/33kW	BFM3T
+excel-power-ningde|EPDE475	EP-DE47.5	118	prime 47.5kVA/38kW; standby 52kVA/42kW	BFM3T
+excel-power-ningde|EPDE475	EP-DE475	118	prime 475kVA/380kW; standby 522.5kVA/418kW	BF8M1015CP-LA G1B
+excel-power-ningde|EPKF275	EP-KF27.5	111	prime 27.5kVA/22kW; standby 30kVA/24kW	N4100DS-30
+excel-power-ningde|EPKF275	EP-KF275	111	prime 275kVA/220kW; standby 302.5kVA/242kW	6126-42D2-E
+excel-power-ningde|EPKF375	EP-KF37.5	111	prime 37.5kVA/30kW; standby 41kVA/33kW	N4105DS-38
+excel-power-ningde|EPKF375	EP-KF375	111	prime 375kVA/300kW; standby 412.5kVA/330kW	WT13-330D2-E
+excel-power-ningde|EPPE1125	EP-PE11.25	112	prime 11.25kVA/9kW; standby 12kVA/10kW	403D-11G
+excel-power-ningde|EPPE1125	EP-PE1125	112	prime 1125kVA/900kW; standby 1237.5kVA/990kW	4008-30TAG3
+excel-power-ningde|EPPE1125	EP-PE112.5	112	prime 112.5kVA/90kW; standby 125kVA/100kW	1104D-E44TAG2
+excel-power-ningde|EPPE675	EP-PE67.5	112	prime 67.5kVA/54kW; standby 74.25kVA/59.4kW	1104D-44TG1
+excel-power-ningde|EPPE675	EP-PE675	112	prime 675kVA/540kW; standby 742.5kVA/594kW	2506C-E15TAG4
+excel-power-ningde|EPSC625	EP-SC625	110	prime 625kVA/500kW; standby 687.5kVA/550kW	SC27G830D2
+excel-power-ningde|EPSC625	EP-SC62.5	110	prime 62.5kVA/50kW; standby 69kVA/55kW	4HT4.3-G21
+excel-power-ningde|EPWC1125	EP-WC1125	109	prime 1125kVA/900kW	12M33D1108E200
+excel-power-ningde|EPWC1125	EP-WC112.5	109	prime 112.5kVA/90kW; standby 125kVA/100kW	WP4.1D115E201
+excel-power-ningde|EPWC225	EP-WC225	109	prime 225kVA/180kW	WP10D238E200
+excel-power-ningde|EPWC225	EP-WC22.5	109	prime 22.5kVA/18kW; standby 24.75kVA/19.8kW	WP2.3D25E200
+excel-power-ningde|EPWC225	EP-WC225	109	prime 225kVA/180kW; standby 247.5kVA/198kW	WP10D238E201
+excel-power-ningde|EPWC375	EP-WC375	109	prime 375kVA/300kW	WP13D385E200
+excel-power-ningde|EPWC375	EP-WC37.5	109	prime 37.5kVA/30kW	WP2.3D40E200
+excel-power-ningde|EPXC375	EP-XC37.5	116	prime 37.5kVA/30kW; standby 41.25kVA/33kW	4DX21-53D
+excel-power-ningde|EPXC375	EP-XC375	116	prime 375kVA/300kW; standby 412.5kVA/330kW	CA6DN1J-45D
+excel-power-ningde|EPXC375	EP-XC37.5	116	prime 37.5kVA/30kW; standby 41.25kVA/33kW	4DW93-50D
+excel-power-ningde|EPXC375	EP-XC375	116	prime 375kVA/300kW; standby 412.5kVA/330kW	CA6DN1J-46D
+excel-power-ningde|EPYC725	EP-YC725	103	prime 725kVA/580kW; standby 797.5kVA/638kW	YC6TD940-D32
+excel-power-ningde|EPYC725	EP-YC72.5	103	prime 72.5kVA/58kW; standby 80kVA/64kW	YCD4Y22D-95
+kangwo-guangdong|GKW15GF	GKW-15GF	110	rated 20kVA/15kW	L28M
+kangwo-guangdong|GKW15GF	GKW-1.5GF	110	rated 1.875kVA/1.5kW	170F
+kanpor-fuan|KPC275	KPC275	102	standby 275kVA/220kW; rated 250kVA/200kW	6LTAA8.9-G3
+kanpor-fuan|KPC275	KPC27.5	104	standby 27.5kVA/22kW; rated 25kVA/20kW	4B3.9-G1
+legapower|LG1375C	LG1375C	101	standby 1375kVA/-kW; prime 1250kVA/-kW	KTA50G3
+legapower|LG1375C	LG1375C	105	standby 1375kVA/-kW; prime 1250kVA/-kW	KTA50G3
+legapower|LG1375C	LG137.5C	101	standby 137.5kVA/-kW; prime 125kVA/-kW	6BT5.9-G2
+legapower|LG1375C	LG137.5C	105	standby 137.5kVA/-kW; prime 125kVA/-kW	6BT5.9-G2
+legapower|LG1375C	LG1375C	101	standby 1375kVA/-kW; prime 1250kVA/-kW	KTA38-G9
+legapower|LG1375C	LG1375C	105	standby 1375kVA/-kW; prime 1250kVA/-kW	KTA38-G9
+legapower|LG1375C	LG1375C	101	standby 1375kVA/-kW; prime 1250kVA/-kW	QSK38-G5
+legapower|LG1375C	LG1375C	105	standby 1375kVA/-kW; prime 1250kVA/-kW	QSK38-G5
+legapower|LG138P	LG138P	107	standby 138kVA/-kW; prime 125kVA/-kW	1106A-70TG1
+legapower|LG138P	LG13.8P	107	standby 13.8kVA/-kW; prime 12.5kVA/-kW	403D-15G
+legapower|LG138P	LG13.8P	107	standby 13.8kVA/-kW; prime 12.5kVA/-kW	403A-15G1
+legapower|LG275C	LG275C	101	standby 275kVA/-kW; prime 250kVA/-kW	6LTAA8.9G2
+legapower|LG275C	LG275C	105	standby 275kVA/-kW; prime 250kVA/-kW	6LTAA8.9G2
+legapower|LG275C	LG27.5C	101	standby 27.5kVA/-kW; prime 25kVA/-kW	4B3.9G2
+legapower|LG275C	LG27.5C	105	standby 27.5kVA/-kW; prime 25kVA/-kW	4B3.9G2
+legapower|LG275C	LG275C	101	standby 275kVA/-kW; prime 250kVA/-kW	NT855GA
+legapower|LG275C	LG275C	105	standby 275kVA/-kW; prime 250kVA/-kW	NT855GA
+legapower|LG275C	LG275C	101	standby 275kVA/-kW; prime 250kVA/-kW	6LTAA8.9-G3
+legapower|LG275C	LG275C	105	standby 275kVA/-kW; prime 250kVA/-kW	6LTAA8.9-G3
+legapower|LG275C	LG275C	101	standby 275kVA/-kW; prime 250kVA/-kW	MTA11-G2
+legapower|LG275C	LG275C	105	standby 275kVA/-kW; prime 250kVA/-kW	MTA11-G2
+legapower|LG275C	LG275C	101	standby 275kVA/-kW; prime 250kVA/-kW	MTA11G2A
+legapower|LG275C	LG275C	105	standby 275kVA/-kW; prime 250kVA/-kW	MTA11G2A
+legapower|LG275P	LG27.5P	107	standby 27.5kVA/-kW; prime 25kVA/-kW	404D-22TG
+legapower|LG275P	LG275P	107	standby 275kVA/-kW; prime 250kVA/-kW	1506A-E88TAG3
+legapower|LG385P	LG38.5P	107	standby 38.5kVA/-kW; prime 35kVA/-kW	1103A-33G
+legapower|LG385P	LG385P	107	standby 385kVA/-kW; prime 350kVA/-kW	1506A-E88TAG5
+legapower|LG385P	LG38.5P	107	standby 38.5kVA/-kW; prime 35kVA/-kW	404D-22TAG
+legapower|LG575P	LG57.5P	107	standby 57.5kVA/-kW; prime 52.5kVA/-kW	1103A-33TG1
+legapower|LG575P	LG575P	107	standby 575kVA/-kW; prime 525kVA/-kW	2506A-E15TAG3
+legapower|LG825P	LG825P	107	standby 825kVA/-kW; prime 750kVA/-kW	4006-23TAG2A
+legapower|LG825P	LG82.5P	107	standby 82.5kVA/-kW; prime 75kVA/-kW	1104A-44TG1
+mecca-power|MC165P	MC165P	104	standby 165kVA/132kW; prime 150kVA/120kW	1106A-70TAG2
+mecca-power|MC165P	MC16.5P	104	standby 16.5kVA/13kW; prime 15kVA/12kW	403A-15G2
+minsun-motor|GFC375	GF-C37.5	105	rated 37.5kVA/30kW	4BT3.9-G2
+minsun-motor|GFC375	GF-C375	102	rated 375kVA/300kW	NTAA855-G7
+minsun-motor|GFC375	GF-C375	105	rated 375kVA/300kW	NTA855-G3
+minsun-motor|GFF125	GF-F125	114	rated 125kVA/100kW	CA6DF2-17D
+minsun-motor|GFF125	GF-F12.5	114	rated 12.5kVA/10kW	4DW81-28D
+minsun-motor|GFP125	GF-P125	101	rated 125kVA/100kW	1106A-70TG1
+minsun-motor|GFP125	GF-P12.5	112	rated 12.5kVA/10kW	403A-15G
+minsun-motor|GFS375	GF-S375	109	rated 375kVA/300kW	6ETAA12.8-G32
+minsun-motor|GFS375	GF-S375	109	rated 375kVA/300kW	6ETAA12.8-G22
+minsun-motor|GFS375	GF-S37.5	109	rated 37.5kVA/30kW	4Z3.2-G12
+minsun-motor|GFS625	GF-S625	109	rated 625kVA/500kW	6KTAA25-G39
+minsun-motor|GFS625	GF-S625	109	rated 625kVA/500kW	6KTAA25-G310
+minsun-motor|GFS625	GF-S62.5	109	rated 62.5kVA/50kW	4ZT4.1-G21
+minsun-motor|GFW375	GF-W37.5	108	rated 37.5kVA/30kW	WP2.3D40E200
+minsun-motor|GFW375	GF-W375	108	rated 375kVA/300kW	WP13D385E201
+minsun-motor|GFW625	GF-W62.5	108	rated 62.5kVA/50kW	WP4.1D66E200
+minsun-motor|GFW625	GF-W625	108	rated 625kVA/500kW	6M33D633E200
+minsun-motor|GFY125	GF-Y125	117	rated 125kVA/100kW	YC6B180L-D20
+minsun-motor|GFY125	GF-Y12.5	118	rated 12.5kVA/10kW	YD385D
+minsun-motor|GFY125	GF-Y125	117	rated 125kVA/100kW	YC6B160Z-D20
+minsun-motor|GFY375	GF-Y37.5	118	rated 37.5kVA/30kW	Y4102D
+minsun-motor|GFY375	GF-Y375	117	rated 375kVA/300kW	YC6MJ500L-D21
+minsun-motor|GFY375	GF-Y37.5	117	rated 37.5kVA/30kW	YC4D65-D20
+minsun-motor|GFY375	GF-Y375	117	rated 375kVA/300kW	YC6MJ515L-D22
+minsun-motor|GFY625	GF-Y625	117	rated 625kVA/500kW	YC6TD840-D31
+minsun-motor|GFY625	GF-Y62.5	118	rated 62.5kVA/50kW	Y4105ZLD
+minsun-motor|GFY625	GF-Y62.5	117	rated 62.5kVA/50kW	YC4D90Z-D21
+minsun-motor|GFY625	GF-Y62.5	117	rated 62.5kVA/50kW	YC4D80Z-D20
+minsun-motor|GFY625	GF-Y625	117	rated 625kVA/500kW	YC6TD840-D32
+sanq-power|SQIC275	SQIC275	103	standby 275kVA/220kW; prime 250kVA/200kW	QSL9-G3
+sanq-power|SQIC275	SQIC275	108	standby 275kVA/220kW; prime 250kVA/200kW	QSL9-G3
+sanq-power|SQIC275	SQIC27.5	103	standby 27.5kVA/22kW; prime 25kVA/20kW	X2.5-G2
+sanq-power|SQIC275	SQIC27.5	108	standby 27.5kVA/22kW; prime 25kVA/20kW	X2.5-G2
+sanq-power|SQY1375	SQY13.75	112	standby 13.75kVA/11kW; prime 12.5kVA/10kW	3TNV88-GGE
+sanq-power|SQY1375	SQY1375	122		YC12VC1680L-D20
+sanq-power|SQY165	SQY165	122		YC6A200L-D20
+sanq-power|SQY165	SQY16.5	112	standby 16.5kVA/13.2kW; prime 15kVA/12kW	3TNV84T-GGE
+voltgent|VP1655	VP165-5	104	standby 165kVA/132kW; prime 150kVA/120kW	1106A-70TAG2
+voltgent|VP1655	VP16.5-5	104	standby 16.5kVA/13kW; prime 15kVA/12kW	403A-15G2
+voltgent|VSC1655	VSC165-5	111	standby 165kVA/132kW; prime 150kVA/120kW	6HTAA6.5-G22
+voltgent|VSC1655	VSC16.5-5	111	standby 16.5kVA/13.2kW; prime 15kVA/12kW	4Z2.3-G11
+voltgent|VSC2755	VSC275-5	111	standby 275kVA/220kW; prime 250kVA/200kW	6DTAA8.9-G23
+voltgent|VSC2755	VSC27.5-5	111	standby 27.5kVA/22kW; prime 25kVA/20kW	4Z3.0-G11
+weiman-fujian|WTWP275	WT-WP275	112	prime 250kVA/200kW; standby 275kVA/220kW	WP10D264E200
+weiman-fujian|WTWP275	WT-WP27.5	112	prime 25kVA/20kW; standby 28kVA/22kW	WP2.3D33E200
+weiman-fujian|WTWT275	WT-WT27.5	105	prime 25kVA/20kW; standby 28kVA/22kW	WT2.3D33E
+weiman-fujian|WTWT275	WT-WT275	105	prime 250kVA/200kW; standby 275kVA/220kW	WT10D264E
+yanfa-yancheng|YC88GF	YC-88GF	107	rated 110kVA/88kW	QSB5-G5
+yanfa-yancheng|YC88GF	YC-8.8GF	107	standby 11kVA/8.8kW; prime 10kVA/8kW	X1.3-G2
+yingtai-jiangsu|45GF	45GF	103	prime 56.25kVA/45kW; standby 62.5kVA/50kW	4BTA3.9-G2
+yingtai-jiangsu|45GF	4.5GF	104	prime 5.6kVA/4.5kW; standby 6.4kVA/4.9kW	
