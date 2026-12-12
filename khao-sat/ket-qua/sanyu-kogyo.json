@@ -1,0 +1,150 @@
+{
+ "id": "sanyu-kogyo",
+ "at": "2026-12-12T14:45:00.836Z",
+ "sites": [
+  "http://www.sanyu-group.com/dynamo/"
+ ],
+ "models": 1,
+ "have": {
+  "model": 1,
+  "power": 1
+ },
+ "perSite": [
+  {
+   "site": "http://www.sanyu-group.com/dynamo/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 5,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "http://www.sanyu-group.com/dynamo/pdf/SQP_SQPF_SCF_2022_06.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2894811
+  },
+  {
+   "url": "http://www.sanyu-group.com/dynamo/pdf/SEGS_SGDS_2022_06.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3010346
+  },
+  {
+   "url": "http://www.sanyu-group.com/dynamo/pdf/fuka_2022_04.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1935843
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "http://www.sanyu-group.com/dynamo/pdf/SQP_SQPF_SCF_2022_06.pdf",
+   "kind": "khac",
+   "from": "http://www.sanyu-group.com/dynamo/",
+   "size": 2894811,
+   "pages": 12,
+   "producer": "Adobe PDF Library 15.0",
+   "creator": "Adobe InDesign 15.1 (Windows)",
+   "fonts": 79,
+   "chars": 15477,
+   "perPage": 1290,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 4,
+   "fields": [
+    "voltage",
+    "power",
+    "frequency",
+    "phases",
+    "fuel_100"
+   ],
+   "layout": {
+    "keys": [
+     "cooling",
+     "phase",
+     "bore"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "http://www.sanyu-group.com/dynamo/pdf/SEGS_SGDS_2022_06.pdf",
+   "kind": "khac",
+   "from": "http://www.sanyu-group.com/dynamo/",
+   "size": 3010346,
+   "pages": 8,
+   "producer": "Adobe PDF Library 15.0",
+   "creator": "Adobe InDesign 15.1 (Windows)",
+   "fonts": 52,
+   "chars": 7121,
+   "perPage": 890,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power",
+    "noise",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "noise"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "http://www.sanyu-group.com/dynamo/pdf/fuka_2022_04.pdf",
+   "kind": "khac",
+   "from": "http://www.sanyu-group.com/dynamo/",
+   "size": 1935843,
+   "pages": 1,
+   "producer": "",
+   "creator": "WPS Presentation",
+   "fonts": 1,
+   "chars": 202,
+   "perPage": 202,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "WPS Presentation",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 5
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

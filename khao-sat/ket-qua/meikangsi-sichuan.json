@@ -1,0 +1,86 @@
+{
+ "id": "meikangsi-sichuan",
+ "at": "2026-12-12T15:31:28.131Z",
+ "sites": [
+  "http://www.scmks.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "http://www.scmks.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 79,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 21,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.scmks.com/index.php?m=content&c=index&a=show&catid=40&id=65",
+   "name": "200KW沃尔沃柴油发电机组 - 沃尔沃 - 四川美康斯发电设备有限公司",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "noise",
+    "weight",
+    "fuel_100",
+    "ambient"
+   ]
+  },
+  {
+   "url": "http://www.scmks.com/index.php?m=content&c=index&a=show&catid=40&id=66",
+   "name": "400KW沃尔沃柴油发电机组 - 沃尔沃 - 四川美康斯发电设备有限公司",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "noise",
+    "weight",
+    "fuel_100",
+    "ambient"
+   ]
+  },
+  {
+   "url": "http://www.scmks.com/index.php?m=content&c=index&a=show&catid=40&id=146",
+   "name": "600KW沃尔沃柴油发电机组 - 沃尔沃 - 四川美康斯发电设备有限公司",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "noise",
+    "weight",
+    "fuel_100",
+    "ambient"
+   ]
+  }
+ ],
+ "status": {
+  "200": 79
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "noise": 21,
+  "weight": 6,
+  "fuel_100": 12,
+  "ambient": 12,
+  "brand": 6,
+  "power": 6
+ },
+ "stopped": false,
+ "minutes": 3,
+ "done": true
+}

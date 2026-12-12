@@ -1,0 +1,326 @@
+{
+ "id": "zichai",
+ "at": "2026-12-12T15:34:28.940Z",
+ "sites": [
+  "https://www.zichai.net/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.zichai.net/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 2,
+   "fetched": 77,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 57,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 46,
+ "pdf": [
+  {
+   "url": "https://www.zichai.net/Content/upload/pdf/20205300/NATURAL-Technical-paramater.pdf?rnd=550",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 98566
+  },
+  {
+   "url": "https://www.zichai.net/Content/upload/pdf/20205300/Z180-Technical-paramater.pdf?rnd=205",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 945172
+  },
+  {
+   "url": "https://www.zichai.net/Content/upload/pdf/20205300/N26-Technical-paramater.pdf?rnd=337",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 504496
+  },
+  {
+   "url": "https://www.zichai.net/Content/upload/pdf/20195300/ZC6200-Series-Diesel-Engine.pdf?rnd=245",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 512476
+  },
+  {
+   "url": "https://www.zichai.net/Content/upload/pdf/20195300/Marine-medium-speed-diesel-engine-L250-series.pdf?rnd=663",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1537705
+  },
+  {
+   "url": "https://www.zichai.net/Content/upload/pdf/20225300/6160-Diesel-Engine.pdf?rnd=989",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 4618794
+  },
+  {
+   "url": "https://www.zichai.net/Content/upload/pdf/20195300/Marine-medium-speed-diesel-engine-Z210.pdf?rnd=71",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 340479
+  },
+  {
+   "url": "https://www.zichai.net/Content/upload/pdf/20205300/COAL-Technical-paramater.pdf?rnd=35",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 85234
+  },
+  {
+   "url": "https://www.zichai.net/Content/upload/pdf/20205300/SYNGAS-Technical-paramater.pdf?rnd=960",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 98320
+  },
+  {
+   "url": "https://www.zichai.net/Content/upload/pdf/20205300/SYNGAS-Technical-paramater.pdf?rnd=373",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 98320
+  },
+  {
+   "url": "https://www.zichai.net/Content/upload/pdf/20205300/Biomass-Technical-paramater.pdf?rnd=872",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 85397
+  },
+  {
+   "url": "https://www.zichai.net/Content/upload/pdf/20205300/L250-Technical-paramater.pdf?rnd=59",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1091240
+  },
+  {
+   "url": "https://www.zichai.net/Content/upload/pdf/20205300/Z150-Technical-paramater.pdf?rnd=666",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 399906
+  },
+  {
+   "url": "https://www.zichai.net/Content/upload/pdf/20205300/210-Technical-paramater.pdf?rnd=516",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 340263
+  },
+  {
+   "url": "https://www.zichai.net/Content/upload/pdf/20205300/Z170-Technical-paramater.pdf?rnd=536",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 744876
+  },
+  {
+   "url": "https://www.zichai.net/Content/upload/pdf/20205300/L230-Technical-paramater.pdf?rnd=185",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 398830
+  }
+ ],
+ "probes": 1,
+ "samples": [
+  {
+   "url": "https://www.zichai.net/Content/upload/pdf/20205300/NATURAL-Technical-paramater.pdf?rnd=550",
+   "kind": "to-may",
+   "from": "https://www.zichai.net/chinese-1500kw-natural-gas-generator-set",
+   "size": 98566,
+   "pages": 1,
+   "producer": "Microsoft® PowerPoint® 2016",
+   "creator": "Microsoft® PowerPoint® 2016",
+   "fonts": 3,
+   "chars": 915,
+   "perPage": 915,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power",
+    "fuel_100",
+    "frequency",
+    "voltage",
+    "current",
+    "power_factor",
+    "phases",
+    "dimensions",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "bore",
+     "cyl",
+     "speed",
+     "fuel",
+     "start",
+     "voltage",
+     "pf",
+     "phase",
+     "dims",
+     "weight"
+    ],
+    "producer": "Microsoft® PowerPoint®",
+    "sig": "a0247457"
+   }
+  },
+  {
+   "url": "https://www.zichai.net/Content/upload/pdf/20205300/N26-Technical-paramater.pdf?rnd=337",
+   "kind": "to-may",
+   "from": "https://www.zichai.net/zichai-n26-series-marine-diesel-engine",
+   "size": 504496,
+   "pages": 2,
+   "producer": "Microsoft® PowerPoint® 2016",
+   "creator": "Microsoft® PowerPoint® 2016",
+   "fonts": 5,
+   "chars": 2332,
+   "perPage": 1166,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "fuel_100",
+    "fuel_75",
+    "dimensions"
+   ],
+   "layout": {
+    "keys": [
+     "cyl",
+     "bore",
+     "emission",
+     "compr",
+     "speed",
+     "fuel",
+     "start",
+     "dims"
+    ],
+    "producer": "Microsoft® PowerPoint®",
+    "sig": "7f0ed4d6"
+   }
+  },
+  {
+   "url": "https://www.zichai.net/Content/upload/pdf/20195300/ZC6200-Series-Diesel-Engine.pdf?rnd=245",
+   "kind": "to-may",
+   "from": "https://www.zichai.net/786-hp-1500-hp-marine-medium-speed-diesel",
+   "size": 512476,
+   "pages": 2,
+   "producer": "",
+   "creator": "",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.zichai.net/t4a",
+   "name": "steam turbine generator set T4",
+   "rows": 36,
+   "matched": false,
+   "fields": [
+    "power",
+    "fuel_100",
+    "weight",
+    "dimensions",
+    "ambient"
+   ]
+  },
+  {
+   "url": "https://www.zichai.net/products",
+   "name": "China Generator Sets Manufacturers, Suppliers, Factory - Wholesale Diesel Generator Sets Products - ZICHAI",
+   "rows": 30,
+   "matched": false,
+   "fields": [
+    "power",
+    "fuel_100",
+    "fuel",
+    "standards",
+    "frequency",
+    "power_factor"
+   ]
+  },
+  {
+   "url": "https://www.zichai.net/marine-diesel-engine-1",
+   "name": "Marine Diesel Engine",
+   "rows": 22,
+   "matched": false,
+   "fields": [
+    "power",
+    "fuel_100"
+   ]
+  }
+ ],
+ "status": {
+  "200": 77
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 106,
+ "webNewExamples": [
+  "Z6170ZLC",
+  "Z6170ZLC1",
+  "Z6170ZLC2",
+  "Z6170ZLC3",
+  "Z6170ZLC4",
+  "Z6170ZLC5",
+  "Z6170ZLC6",
+  "Z6170ZLC7",
+  "Z6170ZLC8",
+  "Z6170ZLC9",
+  "Z6170ZLC14",
+  "Z6170ZLC18"
+ ],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "power": 19,
+  "fuel_100": 22,
+  "weight": 37,
+  "dimensions": 34,
+  "ambient": 5,
+  "fuel": 3,
+  "standards": 1,
+  "frequency": 7,
+  "power_factor": 7,
+  "voltage": 6,
+  "current": 2,
+  "phases": 6,
+  "freq_regulation": 1,
+  "overload": 1,
+  "fuel_75": 2,
+  "genset_type": 2,
+  "made_in": 3,
+  "noise": 1
+ },
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

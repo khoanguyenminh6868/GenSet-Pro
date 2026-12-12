@@ -1,0 +1,5380 @@
+{
+ "id": "isuzu-motors",
+ "at": "2026-12-12T14:54:50.600Z",
+ "sites": [
+  "https://www.isuzu.co.jp/world/product/industrial/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.isuzu.co.jp/world/product/industrial/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 1153,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://renrakuda.mlit.go.jp/renrakuda/common/images/carsafety/carsafety033/carsafety033_lv5bousai.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4983780
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20260421_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2308280
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20230615_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 180423
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20210331_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 383745
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20210712_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 415947
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20210226_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 594594
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20201001_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 150515
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20200924_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1501998
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20200226_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 454149
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20190726_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6801353
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20181115_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1416461
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20181108_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 243840
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20180906_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 337169
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20180903_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 319162
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20180820_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 240822
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20180710_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 311040
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20180131_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 962993
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20170428_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 247308
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20170216_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 276283
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20160826_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 272345
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20160425_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 246726
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20160120_02.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 622464
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20151126_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1416461
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20151002_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 577931
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20151001_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 238984
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20150911_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 420395
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20150416_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 560007
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20140826_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 272691
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20140602_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 687348
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20140402_02.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 406516
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20140402_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 241068
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20130927_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 675045
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20130905_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 827738
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20130628_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 133231
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20121226_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 554925
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20121221_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 661907
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20121128_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1538187
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20120703_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 711368
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/elf_hybrid_rescue.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2681433
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20110426_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 407176
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20110325_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 431357
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20040420_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 701366
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20261106_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 650969
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/elf/ev/pdf/ev_bodysoubi.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 276977
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/elf/ev/pdf/ev_tenkai.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 242300
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/elf/evision/pdf/elf_ev_lca.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 154650
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/elfmio/assets/pdf/ELFmio_AccessoryList.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2280874
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/elfmio/assets/pdf/ELFmio_OnlineCatalog.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 26736830
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/elfmio/assets/pdf/ELFmio_VAN_low.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5025470
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/isuzu/group/images/ISUZU_family.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6788367
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/ci/notice/pdf/20260204.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 210650
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/ci/rescue/pdf/europe_en_2020.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1966771
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/ci/rescue/pdf/europe_de_2020.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1919489
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/ci/rescue/pdf/europe_es_2020.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1919370
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/ci/rescue/pdf/europe_fr_2020.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1919877
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/ci/rescue/pdf/australia_en_2020.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2073475
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/ci/rescue/pdf/australia_en_2021.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2347423
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/ci/audio_connect/pdf/android_auto_en_2024.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 356050
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/ci/audio_connect/pdf/android_auto_en_2025.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 353123
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/ci/rf-certification/pdf/AC1000T.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 379191
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/ci/rf-certification/pdf/5G4T.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 248102
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/usage_guide/Usage_Guide_20260428_JP.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2120486
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/brochure/brochure_2024_JP.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 3329477
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/Insta_kiyaku/ISZ_Instagram_Terms.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 625912
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/plaza/info/usage_guide_EN/Usage_Guide_20260501_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2366116
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/plaza/info/brochure/brochure_2024_EN.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 3282220
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/plaza/info/20220511/index_01E.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 105575
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/plaza/info/20200421/Card_ELF.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 45978
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/plaza/info/20200421/Howto_ELF.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 742216
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/plaza/info/20200421/GIGA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1058052
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/plaza/info/20200421/FORWARD.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1077613
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/plaza/info/20200421/BUS.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 984122
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/plaza/info/20200421/ELF.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 893161
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/exhibition/education/pdf/Guidelines_R_2026_03.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 522544
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/exhibition/education/pdf/Guidelines_V_2026_03.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 500279
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/drawing/dl/ELF_bookcover.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 10381619
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/drawing/dl/GIGA_bookcover.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5755007
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/drawing/dl/SDGs_bookcover.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 11806221
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/drawing/dl/GIGA_card.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5976379
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/drawing/dl/GIGA_PLAZA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1066806
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/drawing/dl/FORWARD_PLAZA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 194298
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/drawing/dl/ERGADUO_PLAZA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 988553
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/drawing/dl/ELF_PLAZA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 160464
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/elf/assets/pdf/model/dump/elf_dump_soubi.pdf?202506",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 671242
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/20270111_designWS/index_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 339840
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/2026_christmas/index_03.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 480427
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/2026_christmas/index_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 600462
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/20261123/index_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 322246
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/20261107/index_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 952459
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/20261012/index_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 342023
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/20261012/index_02.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 340701
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/20260923_bousai/index_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 949201
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/20260923_designWS/index_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 342625
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/20260825/index_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 300779
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/2026summer/index_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1037933
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/2026summer/index_02.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 957336
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/2026summer/index_03.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1072229
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/20260612/fujisawa-WS2026.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 340128
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/20260627/index_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 982552
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/20260606/index_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 759616
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/20260223/index_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 293990
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/20260211/index_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 684988
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/20260112/index_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 324189
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/20251220/index_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 442593
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/20251206/index_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 308194
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/20220511/index_01J.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 289661
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/20241221/index_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 857461
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/innovation/pdf/terms-en.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 154481
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/innovation/pdf/prize-en.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 110973
+  },
+  {
+   "url": "https://www.isuzu.co.jp/world/innovation/pdf/qa-en.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 144267
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/craft/dl/BUS_penA4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 235997
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/craft/dl/TRUCK_bank.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 256379
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/giga/lineup/g_cargo/pdf/g_cargo_shogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 154506
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/giga/lineup/g_cargo/pdf/g_cargo_super_shogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 119908
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/giga/lineup/g_cargo/pdf/g_cargo_eco_shogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 113232
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/giga/lineup/g_cargo/pdf/g_cargo_snow_shogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 154193
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/giga/lineup/g_cargo/pdf/g_cool_van_shogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 134825
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/giga/lineup/g_cargo/pdf/g_cool_wing_shogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 112474
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/giga/lineup/g_cargo/pdf/g_cool_van_syokuhin.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 71771
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/giga/lineup/g_cargo/pdf/g_cool_wing_ondotai.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 51683
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/giga/lineup/g_cargo/pdf/g_cool_van_body.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 108950
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/giga/lineup/g_cargo/pdf/cool_van_bodysoubi.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 339775
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/giga/lineup/g_cargo/pdf/cool_wing_bodysoubi.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 350442
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/giga/lineup/g_cargo/pdf/dry_bodysoubi.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 259359
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/giga/lineup/dump/pdf/dump_shogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 118322
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/sugoroku/dl/truck_sugoroku.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3050137
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/create/anime/dl/ELF_card.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/create/anime/dl/ELF_normal.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/create/anime/dl/ERGA_card.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4477470
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/create/anime/dl/ERGA_normal.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4473772
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/create/anime/dl/parents.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 393299
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/create/block/pdf/ELF_partslist.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 769417
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/create/block/pdf/ELF_howto.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 10189638
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/create/block/pdf/ELF_seal.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 182265
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/create/block/pdf/BUS_partslist.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 356821
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/create/block/pdf/BUS_howto.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 10443098
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/create/block/pdf/BUS_seal.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 723174
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/create/block/pdf/D-MAX_partslist.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 701047
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/create/block/pdf/D-MAX_howto.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 13518721
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/create/block/pdf/D-MAX_seal.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 710919
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/create/programming/pdf/programming.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 966864
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/create/block/pdf/GIGA_partslist.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 759734
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/create/block/pdf/GIGA_howto.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 13200746
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/play/create/block/pdf/GIGA_seal.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 758645
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/cng/common/images/giga/giga-9.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 373394
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/20231223/index_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1007254
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/ergaduo/common/pdf/ERGADUO_equipment.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 127086
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/ergaduo/common/pdf/ERGADUO_soubi.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 361123
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/ergaduo/common/pdf/ERGADUO_main_drawing.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 188023
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/elf/assets/pdf/model/carrier/elf_carrier_soubi.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 205980
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/erga_ev/common/pdf/erga_ev_syogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 125959
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/erga_ev/common/pdf/erga_ev_soubi.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 323276
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/erga_ev/common/pdf/erga_ev_sunpou.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 209327
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/erga_ev/evision/pdf/erga_ev_bodysoubi.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 226906
+  },
+  {
+   "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/kodomo/2023/0312isuzukizou.files/0003_20240311.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 652679
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/erga_fcv/common/pdf/erga_fcv_syogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 128494
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/erga_fcv/common/pdf/erga_fcv_soubi.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 134604
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/erga_fcv/common/pdf/erga_fcv_sunpou.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 207589
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 550815
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-ans1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 933351
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 577904
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-ans2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 581696
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 588631
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-ans3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 590448
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 634623
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-ans4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 635649
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 618243
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-ans5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 623619
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 580336
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-ans6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 582820
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-7.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 614968
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-ans7.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 616215
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-8.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 579383
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-ans8.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 581600
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-9.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 571585
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-ans9.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 574172
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-10.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 592410
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-ans10.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 915946
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-11.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 591716
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-ans11.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 861250
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-12.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 589565
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-youji-ans12.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 684914
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU1-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 648733
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU1-ans1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 573516
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU1-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 643334
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU1-ans2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 573331
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU1-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 653514
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU1-ans3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 584519
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU1-4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 634058
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU1-ans4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 555267
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO1-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 539816
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO1-ans1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 542465
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO1-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 581446
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO1-ans2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 587722
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO1-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 568935
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO1-ans3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1023342
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO1-4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 566583
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO1-ans4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 569689
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU2-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 701089
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU2-ans1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 627430
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU2-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 647103
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU2-ans2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 919137
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU2-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 632239
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU2-ans3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 573073
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU2-4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 659982
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU2-ans4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 582637
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO2-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 516654
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO2-ans1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 759213
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO2-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 552893
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO2-ans2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 559623
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO2-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 538330
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO2-ans3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 546686
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO2-4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 600173
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO2-ans4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 602365
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU3-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 738876
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU3-ans1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 707314
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU3-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 694201
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU3-ans2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 645831
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU3-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 722860
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU3-ans3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 670180
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO3-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 586702
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO3-ans1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 600901
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO3-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 668791
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO3-ans2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 679693
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO3-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 695315
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO3-ans3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 708713
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU4-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 747868
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU4-ans1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 675666
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU4-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 627748
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU4-ans2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 573914
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU4-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 630568
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-SANSU4-ans3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 558777
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO4-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 603286
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO4-ans1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 639676
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO4-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 598825
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO4-ans2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 649461
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO4-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 592764
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/drill/images/dl/ISUZU-Drill-KOKUGO4-ans3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 620870
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/erga_rt/common/pdf/diesel/syogen_diesel.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 168111
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/erga_rt/common/pdf/diesel/soubi_diesel.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 195044
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/erga_rt/common/pdf/diesel/sunpou_diesel.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 219195
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/erga_rt/common/pdf/pv_spec/erga_pv_syogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 219007
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/erga_rt/common/pdf/pv_spec/erga_pv_soubi.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 109102
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/erga_rt/common/pdf/pv_spec/erga_pv_sunpou.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 189080
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/worksheet/images/worksheet-a.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 437454
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/worksheet/images/worksheet-b.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 449165
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/worksheet/images/worksheet-c.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 392822
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/worksheet/images/A3_Newspaper_Template_01_Lined.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 89469
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/worksheet/images/A3_Newspaper_Template_02_Simple.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 83326
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/study/worksheet/images/A3_Newspaper_Template_03_Blank.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 37061
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/ergamio_rt/common/pdf/ergamio_rt_syogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 160773
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/ergamio_rt/common/pdf/ergamio_rt_soubi.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 164016
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/ergamio_rt/common/pdf/ergamio_rt_sunpou.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 189599
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/gala/common/pdf/gala_syogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 539555
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/gala/common/pdf/gala_soubi.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 280624
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/gala/common/pdf/gala_sunpou.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 281346
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/details/pdf/20220930_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1408784
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/details/pdf/20220930_02.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2269065
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/details/pdf/20220930_03.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 568765
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/details/pdf/20220930_04.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 543327
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/galamio/common/pdf/galamio_syogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 159442
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/galamio/common/pdf/galamio_soubi.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 231322
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/galamio/common/pdf/galamio_sunpou.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 138990
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/como/PDF/variation.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1271467
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/como/PDF/equipment_list.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 368792
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/como/PDF/specification_table.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 651625
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/trafficsafety/rules_cyclists/images/01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 18415958
+  },
+  {
+   "url": "https://www.isuzu.co.jp/town/trafficsafety/rules_cyclists/images/02.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 18647534
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/201112a.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 656883
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/201112b.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1292537
+  },
+  {
+   "url": "https://www.mlit.go.jp/road/tokusya/pdf/seido-gaiyo.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 241434
+  },
+  {
+   "url": "https://www.mlit.go.jp/road/tokusya/pdf/gaiyo.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://jta.or.jp/wp-content/uploads/2022/03/koutsuhou20220513kaisei.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1346670
+  },
+  {
+   "url": "https://www.npa.go.jp/publications/statistics/koutsuu/menkyo/r02/r02_main.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 517351
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/giga/01shogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 314502
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/giga/01kiseki.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 95948
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/giga/02shogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 332983
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/giga/02kiseki.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 95973
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/giga/03shogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 319208
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/giga/03kiseki.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 95750
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/giga/05shogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 245603
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/giga/05kiseki.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 95889
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/forward_post/01shogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 137083
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/forward_post/01kiseki.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 95855
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/forward_post/02shogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 137269
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/forward_post/02kiseki.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 95780
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/forward_post/03shogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 137714
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/forward_post/03kiseki.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 95748
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/forward_post/04shogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 127618
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/forward_post/04kiseki.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 95911
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/elf/01shogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 101329
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/elf/01kiseki.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 29337
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/elf/02shogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 109311
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/elf/02kiseki.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 76038
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/elf/03shogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 116583
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/elf/03kiseki.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 95680
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/elf/04shogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 110339
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/elf/04kiseki.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 95835
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/elf/05shogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 115840
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/elf/05kiseki.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 95847
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/elf/06shogen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/elf/06kiseki.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/bus/01kiseki.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/bus/02kiseki.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/bus/05kiseki.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/bus/11kiseki.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/bus/12kiseki.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/data/pdf/bus/06kiseki.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.mlit.go.jp/jidosha/content/001765731.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/wheel_fall_off/pdf/TightenTheWheel_leaf2_202508.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/content/001397006.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/recall_improvement.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/recall_sticker.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/rv_s/2020/pdf/s114400.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/1733_2706.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/1649.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2429frg.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/1479_2073.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l170400.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l170800.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l170700.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s130100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l170100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l169700.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l166900.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l166600.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l166300.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l165800.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l165300.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l165200.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l169400.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l164800.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s124400.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s124900.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l161600.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l161500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s123800.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l161100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s123600.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l169000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l164400.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s123400.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l159600.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l159700.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l159500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l159000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s122300.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s121900.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l158000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s121200.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l167800.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l164500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l157500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l156800.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s120700.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l156900.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l156700.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l156000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l156100_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l156100_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l155200.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l155000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l154500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l167700.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s125700.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s119400.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l153200.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l153000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l153100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l152600.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l151400.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/tb/2021/pdf/l150800.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/tb/2021/pdf/s117600.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/tb/2021/pdf/s118100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/tb/2021/pdf/l151800.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/tb/2021/pdf/l151100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l167500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s126000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l154400.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/tb/2021/pdf/l151500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s116500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l149700.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s116400.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l149800.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l149400_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l149400_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l148600.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l148700.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l148300_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l148300_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l147000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l147700.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l147600.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l167100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s126300.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l153600.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/tb/2021/pdf/l151000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s113700_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s113700_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l147100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s113600.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l146800.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l146600.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l146300.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l145100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s112800.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s112900.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l145500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l145600.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l144200.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l144500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l163800.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l154100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/tb/2021/pdf/l150700.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/tb/2020/pdf/s114100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l144700.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s111300.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l142600.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l142700.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s110700.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l142100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s110400.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l141700.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l141300.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l140900_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l140900_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l140900_3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l140700.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s109500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s109700.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l140600.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l164000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s119000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/tb/2021/pdf/s117200.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s112000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s109100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l139900.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s108200.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s108700.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s108600.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/4126como.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/4119giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/530erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/4125gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/4116gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/4102elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/4093fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/526.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/4084erga-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/4084erga-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/4069giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l164100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l154000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/pdf/l150100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l144600.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l140200.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/4068giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3949erga_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3949erga_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3932como.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3914gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3901gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3899fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3869elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3870como.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3865gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3842gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3844gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3792erg.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3764frg.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3757gara.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3752erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3754erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l163500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l154200.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l144300.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l140300.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/4073giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3745como.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3719giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3694fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/479gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3644como.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3623erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3613elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3601como.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3573fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3569como.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3543elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3540gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3521fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3517como_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3517como_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3518.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3508elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3502como.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l163000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s112100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/4054gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3744como_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3744como_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3484.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3492como.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3487fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/456.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3460giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3445fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3444fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3418erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3401gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3398erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3396giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3381como.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3364giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3359erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3360erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3340erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3337elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l143700.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/4052giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3336fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/210607.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/141030.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/130228.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/121025.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/120831.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/111020.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/101125.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/101014.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/100325.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/090701.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/080715.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/080701.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l143400.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/4040erga-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/4040erga-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/4040erga-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/4040erga-4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/4040erga-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3324gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l143300.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3975giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3317erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/s111500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3319fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/l143000.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3310elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3303como.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3291cub.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3273gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3274elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3270como.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3266jst.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3265elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3251giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3219erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3212erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3195erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3193elf_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3193elf_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3159fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/toratans_toretans/pdf/papercraft_001.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/toratans_toretans/pdf/papercraft_002.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/toratans_toretans/pdf/papercraft_003.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/toratans_toretans/pdf/papercraft_004.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/toratans_toretans/pdf/papercraft_005.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/toratans_toretans/pdf/papercraft_006.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/toratans_toretans/pdf/papercraft_007.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/toratans_toretans/pdf/papercraft_008.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/toratans_toretans/pdf/map_001.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/toratans_toretans/pdf/map_002.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/toratans_toretans/pdf/map_003.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/toratans_toretans/pdf/map_004.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/toratans_toretans/pdf/map_005.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/toratans_toretans/pdf/map_006.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/toratans_toretans/pdf/nurie_001.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/toratans_toretans/pdf/nurie_002.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/toratans_toretans/pdf/nurie_003.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/toratans_toretans/pdf/nurie_004.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/toratans_toretans/pdf/nurie_005.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/toratans_toretans/pdf/nurie_006.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3148jst.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/support/information/environment/pdf/genzei.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3139como.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/innovation/pdf/terms-jp.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/innovation/pdf/prize-jp.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/innovation/pdf/qa-jp.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3138frg.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3130erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3126fwd_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3126fwd_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3126fwd_3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3126fwd_4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3126fwd_5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3132erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3110fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3107elf_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3107elf_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3107elf_3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3107elf_4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3080fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3081erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3073erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3063gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3058gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3043giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3044elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3045elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3017fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/3012erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2997jou.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2967fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2964elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2947giga_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2947giga_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2947giga_3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2938como_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2938como_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2938como_3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2938como_4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2938como_5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2925giga_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2925giga_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2925giga_3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/416giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2898erga_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2898erga_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2900fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2889erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2883gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2888elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2870.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2868elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2866jny.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2852elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2847elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2846elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2839giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2830gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/410fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2813erga_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2813erga_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2809erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2811erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2792giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2791elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2788elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2773giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/407fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2759elf_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2759elf_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2750giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2740giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2734gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2715gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2702fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2701elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2677erg.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2683frg.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2668elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2670giga_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2670giga_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2659giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2658fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2643erg.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2641erg.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2638giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2621gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2614giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2615giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2594erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2589.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2580jou_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2580jou_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2580jou_3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2571fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2553fwd_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2553fwd_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2553fwd_3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2535giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2513gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2510jouj.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2505elf_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2505elf_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2494giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2495erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2477erg.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2465elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2462erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2448elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2422erg.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2395giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2398.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2367giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2357giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2340giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2341fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2322erg.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/383erg.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2324fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2317erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2314gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/382gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2299erg_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2299erg_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2294giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2295fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2290giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2283fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2282fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2277elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2276elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2269.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2265cub.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2275gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2258fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2262elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2252giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2254erg.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2249elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2250fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2239jou.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2229giga_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2229giga_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2229giga_3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2214gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2211erg.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2180elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2176como.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2157erg.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2150elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2149elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2140giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2132giga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2131fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2119como_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2119como_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2119como_3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2117elf.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2115fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2111gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2096gala_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2096gala_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2105gala.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2085fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2062qemio.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2060erga.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2057fwd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2048jou.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.isuzu.co.jp/recall/assets/pdf/2043.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 4,
+ "samples": [
+  {
+   "url": "https://www.isuzu.co.jp/world/ci/notice/pdf/20260204.pdf",
+   "kind": "to-may",
+   "from": "https://www.isuzu.co.jp/world/ci/notice/20260204.html",
+   "size": 210650,
+   "pages": 7,
+   "producer": "Microsoft® Word for Microsoft 365",
+   "creator": "Microsoft® Word for Microsoft 365",
+   "fonts": 7,
+   "chars": 15982,
+   "perPage": 2283,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "fuel_100"
+   ],
+   "layout": {
+    "keys": [
+     "fuel"
+    ],
+    "producer": "Microsoft® Word for Microsoft",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.isuzu.co.jp/plaza/info/20260612/fujisawa-WS2026.pdf",
+   "kind": "to-may",
+   "from": "https://www.isuzu.co.jp/plaza/info/",
+   "size": 340128,
+   "pages": 1,
+   "producer": "Microsoft® PowerPoint® for Microsoft 365",
+   "creator": "Microsoft® PowerPoint® for Microsoft 365",
+   "fonts": 6,
+   "chars": 586,
+   "perPage": 586,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Microsoft® PowerPoint® for Microsoft",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/elfmio/assets/pdf/ELFmio_OnlineCatalog.pdf",
+   "kind": "catalogue",
+   "from": "https://www.isuzu.co.jp/product/elfmio/elfmiostore/",
+   "size": 26736830,
+   "pages": 20,
+   "producer": "Adobe PDF library 17.00",
+   "creator": "Adobe Illustrator 30.0 (Macintosh)",
+   "fonts": 12,
+   "chars": 18444,
+   "perPage": 922,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "weight",
+     "speed"
+    ],
+    "producer": "Adobe PDF library",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 1153,
+  "403": 1,
+  "404": 8,
+  "502": 2
+ },
+ "refusals": [
+  {
+   "url": "https://www.isuzu.co.jp/product/giga/lineup/dump/pdf",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 4,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 37,
+ "done": true
+}

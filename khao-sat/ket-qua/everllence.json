@@ -1,0 +1,1371 @@
+{
+ "id": "everllence",
+ "at": "2026-12-12T14:45:18.353Z",
+ "sites": [
+  "https://www.everllence.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.everllence.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 125,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 28,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 9,
+ "pdf": [
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/everllence-marine-engine-programme-2026.pdf?sfvrsn=88c90321_25",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 17508700
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2026-09-15.pdf?sfvrsn=8dfb32f1_7",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 44434
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2026-09-01.pdf?sfvrsn=89e6d20b_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 90291
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2026-08-13.pdf?sfvrsn=46be9b51_7",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 203551
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2026-03-10.pdf?sfvrsn=ad1a4312_6",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 148012
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2025-12-11d3217783c18546618341c5223d13a475.pdf?sfvrsn=d7a43197_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 94542
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2025-03-05-1.pdf?sfvrsn=579193a5_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 59462
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2025-12-1003154afe16cf4172b66f0d3746c76a0a.pdf?sfvrsn=18da0b86_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 516063
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2025-03-05_2784168d185b0483492e959bdd8c4417b.pdf?sfvrsn=a4f1209e_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 210210
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2025-09-181e2cb48e81db45509e21c74e70822333.pdf?sfvrsn=58f7f1ed_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 105549
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2025-12-11.pdf?sfvrsn=cad92031_5",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 94449
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2023-11-24542f711122d54dd7a52b363c3d999c79.pdf?sfvrsn=40fa3cbf_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 285273
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2024-10-09.pdf?sfvrsn=a7c925ee_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 964564
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2024-07-10106fa6255fba48f1a197448b2124c2fe.pdf?sfvrsn=bd5ee2a_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1203753
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2024-03-061946afef5e3146518af43f24b2524742.pdf?sfvrsn=7877e9fc_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 269035
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2024-04-10f831d5dcfa474d9b8feb8c0a637aa1eb.pdf?sfvrsn=8e7698ac_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 40751
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2024-03-051359b0d2181f466a811bb8f57bb8ed0c.pdf?sfvrsn=b346f6b4_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 406566
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2024-04-167614dabbc18946aa8ba3f60ea0daa02e.pdf?sfvrsn=419d9c3f_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 542323
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2023-11-227bde2a531f634e1f887b7beed642551a.pdf?sfvrsn=1fbd6456_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 45134
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2023-11-233130661faea34ebba4d63bd6f6616eaf.pdf?sfvrsn=a493280b_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 216147
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2023-12-1813017e0f383d42648071f624a92e002f.pdf?sfvrsn=dd3c3c44_5",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 108617
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2023-04-28078ae237ffa04585ba72ab488395abaf.pdf?sfvrsn=532aa71d_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 219319
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2023-03-01fb37a65de09d4e25a8416cd494d4be38.pdf?sfvrsn=77aae840_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 216600
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2023-08-15fcf0215427e945e193e871254f8c2899.pdf?sfvrsn=aa19642c_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 43374
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2023-09-19e5b96c36831e4f3ea8f6dc16052c4542.pdf?sfvrsn=baa7234a_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 44551
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2023-01-18826321128ce34bc18cf1dd71e2958d72.pdf?sfvrsn=d3806aa1_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 61203
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2022-11-14.pdf?sfvrsn=11db8d55_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 333999
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2022-03-04.pdf?sfvrsn=7ad0ade4_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 429073
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2021-02-03.pdf?sfvrsn=7ae39e53_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 294318
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2021-12-20.pdf?sfvrsn=5c0b7e75_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 207908
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2021-09-03.pdf?sfvrsn=b5d78251_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 76327
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2020-02-28.pdf?sfvrsn=f8754302_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 667360
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2019-02-25.pdf?sfvrsn=98b0626b_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1021185
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2019-06-04.pdf?sfvrsn=1394b178_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 392432
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2019-07-05.pdf?sfvrsn=fae82c30_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 341998
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2018-02-07.pdf?sfvrsn=9437cf96_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 842922
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/market-update-notes/mun2017-01-11.pdf?sfvrsn=f818470b_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 130101
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/technical-papers/5510-0288.pdf?sfvrsn=a1538d72_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 8125209
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/technical-papers/5510-0248-01.pdf?sfvrsn=7fb287ea_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3843432
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/technical-papers/efficiency-improvements_5510-0201.pdf?sfvrsn=a6731078_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6475228
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/evr_cr2_2_technicalpaper_l4_2509_final_preview_spreads.pdf?sfvrsn=726616b4_6",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 789632
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/technical-papers/the-methanol-fuelled-everllence-b-w-lgim-engine.pdf?sfvrsn=91a0a405_6",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 12697314
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/technical-papers/5510-0241-03.pdf?sfvrsn=611e8442_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2842249
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/technical-papers/evr_5510-0213-01.pdf?sfvrsn=8cbb9eb_5",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2338034
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/technical-papers/5510-0282-00.pdf?sfvrsn=f40100aa_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6663780
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/technical-papers/5510-0283-00.pdf?sfvrsn=79a83a08_4",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4234463
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/technical-papers/5510-0284-00.pdf?sfvrsn=6022c417_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 8384154
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/technical-papers/synchrophasing.pdf?sfvrsn=fa5375e0_6",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3271037
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/technical-papers/5510-0102-07ppr.pdf?sfvrsn=8e6a4961_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 11235406
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/poster/poster_sl_bw_s40_me-c_9-5_scrhp.pdf?sfvrsn=c469bd4_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1494423
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/poster/poster_sl_bw_g50_me-c_9-6_hpscr.pdf?sfvrsn=5db1bfbc_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1848075
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/poster/poster_sl_bw_s50_me-c_9-7_scrhp.pdf?sfvrsn=81be4659_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1901536
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/poster/poster_sl_bw_g60_me-c_10-5_hpscr.pdf?sfvrsn=e3c6f39c_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 12531058
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/poster/poster_sl_bw_s60_me-c_10-5_egrbp.pdf?sfvrsn=366a1c89_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 446441
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/poster/poster_sl_bw_7g80me-c_with_egr_low.pdf?sfvrsn=dd8b01c8_5",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 17425090
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/poster/poster_sl_bw_g60me-c10-5-gi_low.pdf?sfvrsn=c977ad19_5",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 23965869
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/poster/poster_sl_bw-s60me-c10-5-gi-ecoegr_low.pdf?sfvrsn=bc442602_7",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 29705095
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/poster/poster_sl_bw_g70me-c10-5-gi_low.pdf?sfvrsn=5e53973b_5",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 28541326
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/poster/poster_sl_bw_g80me-c10-5-gi_low.pdf?sfvrsn=10f723f1_5",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 28624146
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/poster/poster_sl_bw-g95me-c10-5-gi-ecoegr_high.pdf?sfvrsn=d79dfe83_5",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2620267
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/poster/poster_sl_bw_me-lgi_low.pdf?sfvrsn=b85b5545_7",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 942467
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/poster/poster_sl_bw_me-lgim_g95.pdf?sfvrsn=78bf455f_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 825002
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/poster/poster_sl_bw_me-lgip_low.pdf?sfvrsn=c11d665d_5",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 13049064
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/poster/poster_sl_bw_s35_me-c_9-7_lgip.pdf?sfvrsn=ba5cb979_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1641483
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/poster/poster_sl_bw_6g50me-c9-6-lgip_low.pdf?sfvrsn=dbd12e1_5",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1001625
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/poster/poster_sl_bw_6g60me-c10-5-lgip_low.pdf?sfvrsn=3827f891_5",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 743991
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/poster/poster_sf_l21-31df-m_landscape_low.pdf?sfvrsn=c2cf47e9_9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1449007
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/poster/poster_sl_l23-30df_low.pdf?sfvrsn=c39ec81_9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 11243098
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/poster/poster_sl_l23-30h_mk_3_low.pdf?sfvrsn=ac8defe8_11",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 28766673
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/poster/poster_sf_l27-38df-m_landscape_low.pdf?sfvrsn=162af98e_11",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 573113
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/poster/poster_sf_l27-38df-m_portrait_low.pdf?sfvrsn=50daa910_9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 518357
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/press-releases/pr-ethanol-bulker-project.pdf?sfvrsn=8ba256a6_1",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 138427
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/services-factsheets/everllence-seaahead-factsheet.pdf?sfvrsn=cd908a6f_5",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 110854
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/evr000306en-250800_lx_ecoload_advisory_tool_low_singlepages.pdf?sfvrsn=50705474_5",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 586028
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/four-stroke/evr_000043en_l3_sacos5000_digital.pdf?sfvrsn=dd89c8c3_4",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 897143
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/press-releases/pr-seaspan_yangtze-retrofit_en_2.pdf?sfvrsn=f5597695_1",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 156918
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/two-stroke/everllence-b-w-me-gi.pdf?sfvrsn=13bd5a96_3",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 226970
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/two-stroke/service-experience-for-everllence-b-w-me-gi-two-stroke-engines.pdf?sfvrsn=c3b58933_5",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 8384154
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/press-releases/pr-cldn-6700m-roro.pdf?sfvrsn=1334d168_1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 136551
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/press-releases/pr-ammonia-engine-market-introduction_en.pdf?sfvrsn=537419a8_1",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 290151
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/two-stroke/technical-paper-service-experience-for-everllence-b-w-me-lgim-engines.pdf?sfvrsn=785b781c_4",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 8377145
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/two-stroke/evr000054en-250600_l3_sl_b-w_me-lgim_low.pdf?sfvrsn=42db8624_7",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 176431
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/press-releases/pr-ethanol-test-frederikshavn_en.pdf?sfvrsn=314f1c1_1",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 103951
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/services-factsheets/evr-synchrophasing_leaflet_l5_2505_final_preview.pdf?sfvrsn=8758430d_9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 101230
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/services-factsheets/evr-pto_leaflet_l5_2505_final_preview.pdf?sfvrsn=1d582f8f_9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 78192
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/services-factsheets/pmi-adaptive-cylinder-control.pdf?sfvrsn=47adc0d6_7",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 49379
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/services-factsheets/evr-flyer_-autotorquer_leaflet_preview_final.pdf?sfvrsn=df211cf9_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 278786
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/primeserv/pto_powermax-leaflet.pdf?sfvrsn=4e14d391_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 87313
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/services-factsheets/stay-compliant-with-dcl.pdf?sfvrsn=d5560456_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 7034890
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/four-stroke/evr-175d_genset_factsheet_l3_2505.pdf?sfvrsn=d0ea6e9b_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 305152
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/four-stroke/evr-175d_propulsion_factsheet_l3_2505.pdf?sfvrsn=3bebfd9d_6",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 313531
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/four-stroke/evr-l-v32_44cr_genset_factsheet_l3_2505.pdf?sfvrsn=6f087fb0_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 396631
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/four-stroke/evr-l-v32-44cr_propulsion_factsheet_l3_2505.pdf?sfvrsn=d20f7059_4",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 558276
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/four-stroke/evr_l-v49-60df_factsheet_l3_2505.pdf?sfvrsn=b3ef21a_4",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 649242
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/four-stroke/evr000053en-250600_l3_sf_l21-31df-m_low.pdf?sfvrsn=29fc7f87_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 114506
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/four-stroke/evr000057en-250600_l3_sf_l27-38-mk2_propulsion_low.pdf?sfvrsn=bc1171f6_6",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 103040
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/four-stroke/evr000055en-250600_l3_sf_l27-38df-m_low.pdf?sfvrsn=2d1d1825_7",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 145708
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/four-stroke/evr-l35-44cd_genset_factsheet_l3_2607_low.pdf?sfvrsn=a7478d5d_11",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 327452
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/four-stroke/evr-l35-44df-cd_genset_factsheet_l3_2505.pdf?sfvrsn=97c7e52b_8",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 191042
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/press-releases/pr-mk10-7-platform_en.pdf?sfvrsn=a6639058_1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 65075
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/evr_175df-m_factsheet_preview.pdf?sfvrsn=20ee28cf_7",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4358507
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/press-releases/pr-frederikshavn-175df-m_en.pdf?sfvrsn=7af8f945_1",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 105074
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/four-stroke/evr_l35-44df_propulsion_factsheet_l3_2505.pdf?sfvrsn=2446a3b4_4",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 196371
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/four-stroke/evr_v28-33d-stc_propulsion_factsheet_l3_2505.pdf?sfvrsn=b739afef_6",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 501561
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/press-releases/pr-container-me-gi-package_en30396d73d39b4caa8b0321c53911f27e.pdf?sfvrsn=c2a221a7_1",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 209229
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/services-factsheets/evr000053en-250600_l3_sf_l21-31df-m_low.pdf?sfvrsn=ae4c186a_5",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 114506
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/evr000001en-250601_l1_sf_small-bore_low_singlepages.pdf?sfvrsn=b9f4efba_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1715433
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/press-releases/pr-g80-me-lgime-ethanol-korea_en.pdf?sfvrsn=d5c8370d_1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 184279
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/evr000309en-250800_l4_hyprop_eco_low_singlepages.pdf?sfvrsn=efc7a99a_5",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1315065
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/press-releases/pr-hhi--lgia-fat_en.pdf?sfvrsn=379b9eda_1",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 185726
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/four-stroke/evr000053en-250600_l3_sf_l21-31df-m_low4ce51ef2-f790-4e59-8b9b-53df33454d93.pdf?sfvrsn=c87457cf_5",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 114506
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/four-stroke/evr000056en-250600_l3_sf_l27-38-mk2_genset_low.pdf?sfvrsn=ececc7fd_9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 103812
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/evr000304en-250800_l4_eprox-dc_low_singlepages.pdf?sfvrsn=2856c96b_11",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 610400
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/four-stroke/evr000367en-251000_l3_sf_l23-30df_genset_low.pdf?sfvrsn=32f7d4f1_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 379377
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/four-stroke/evr000369en-251000_l3_sf_l23-30h_mk3_genset_low.pdf?sfvrsn=c2b74d9a_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 143818
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/four-stroke/evr000368en-251000_l3_sf_l28-32df_genset_low.pdf?sfvrsn=8f9f3500_6",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 346943
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/press-releases/pr-ethanol-japan---final-version.pdf?sfvrsn=22847cfa_1",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 212356
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/four-stroke/evr000366en-251000_l3_sf_l21-31_mk2_genset_low.pdf?sfvrsn=9c395024_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 400478
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/press-releases/pr-175df-m-methanol-superyacht_de.pdf?sfvrsn=8b4cde53_1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 132614
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/press-releases/pr-175df-m-methanol-superyacht_en.pdf?sfvrsn=c19c3e36_1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 129052
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/press-releases/pr-first-s90-methanol-engine-retrofit_en.pdf?sfvrsn=32372663_1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 128383
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/turbocharger/evr-000154en_l1_turbocharger_preview.pdf?sfvrsn=8240562d_5",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3209363
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/turbocharger/evr-000153en_l3_scr-hp_preview.pdf?sfvrsn=8dc3b018_6",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 128821
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/turbocharger/evr-000071en_l3_tcp_preview.pdf?sfvrsn=85a48dac_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 127076
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/turbocharger/evr-000070en_l3_tcf_preview.pdf?sfvrsn=10c23f5a_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 453939
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/turbocharger/evr-000152en_l3_tct_preview.pdf?sfvrsn=3c96b895_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 152064
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/turbocharger/evr-000073en_l3_tca_preview.pdf?sfvrsn=ec468fb7_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 206292
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/turbocharger/evr-000072en_l3_tcr_preview.pdf?sfvrsn=2c726a0f_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 210782
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/propeller-after-ship/everllence_propeller-and-aft-ship-solutions-brochure_l1_spreads.pdf?sfvrsn=82ce8c0f_1",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 11164825
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/146076-evr_prop-n-aft-ship-brochure_l1_-10-_cn_zh_cn_tok_hq-spreads_compr.pdf?sfvrsn=229b11a4_4",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 11158448
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/services-factsheets/145923_everllence_at3k-tech-paper-3.pdf?sfvrsn=2e961d0d_5",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6209322
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/press-releases/pr-first-orders-g70me-c10-7-platform_en.pdf?sfvrsn=6dc2c040_1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 129394
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/propeller-after-ship/everllence-alpha-clad-welding-4_pager-6-_preview.pdf?sfvrsn=76310ad9_5",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 194838
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/propeller-after-ship/4_evr_alpha_cpp_175d_2506_preview.pdf?sfvrsn=49c42581_11",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 170754
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/propeller-after-ship/5_evr_cp_propellers_49-60df_2506_preview.pdf?sfvrsn=64daf353_7",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 221177
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/propeller-after-ship/1-evr_ecobulb_rudderbulb_2506_preview.pdf?sfvrsn=901fac97_11",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 510352
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/propeller-after-ship/2-evr_alpha_water_treatment_2506_preview.pdf?sfvrsn=f2994784_5",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 561655
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/propeller-after-ship/6_evr_batt-hybrid-wellboat-njord_preview.pdf?sfvrsn=60b7c6f3_9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2836965
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/propeller-after-ship/3-evr_ecooptimizer_2505_preview.pdf?sfvrsn=d5e2d836_8",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 734193
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/propeller-after-ship/8_evr_navalpropellers_2507_preview.pdf?sfvrsn=a54fca41_7",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2895667
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/propeller-after-ship/7_evr_speedpilot-at3000_2506_preview.pdf?sfvrsn=cf2835a8_9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 251051
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/propeller-after-ship/9_evr_cirk_pump_system_2506_preview.pdf?sfvrsn=40fd0d8c_7",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 170726
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/propeller-after-ship/basic-principles-of-ship-propulsion.pdf?sfvrsn=da8a534c_1",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 11170894
+  },
+  {
+   "url": "https://www.man-es.com/docs/default-source/document-sync/basic-principles-of-ship-propulsion-eng.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 18848264
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/propeller-after-ship/2_evr_flanged_fpp_2506_preview.pdf?sfvrsn=20852a1e_5",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 748548
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/propeller-after-ship/3_evr_replaceable_fpp_2506_preview.pdf?sfvrsn=13ff341a_5",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 982740
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/propeller-after-ship/underwater-radiated-noise-brochure_preview.pdf?sfvrsn=9b706714_3",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1613082
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/evr000059en-r1-250800_l2_sf_lng-shipping_low_single.pdf?sfvrsn=9ba67cff_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1897412
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/evr000052en-250600_l4_cryo_service_for_lng_fgss_low_spreads.pdf?sfvrsn=c9ece561_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 758899
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/evr000051en-250600_l4_cryo_cryo_low_spreads.pdf?sfvrsn=cb29f446_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1060882
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/services-factsheets/evr-adaptive_cooling_leaflet_l5_2505_final_preview.pdf?sfvrsn=be8bb773_8",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 93811
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/services-factsheets/evr-two_stage_cooler_leaflet_l5_2505_final_preview.pdf?sfvrsn=f533cc9_10",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 69208
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/services-factsheets/everllence-primeserv-assist-fourstroke-stealth-factsheet.pdf?sfvrsn=5bdc71e4_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 122264
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/diesel-generating-sets-for-submarine-(final).pdf?sfvrsn=650869b2_5",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1818966
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/four-stroke/evr000060en-250600_l2_sf_cruise_and_ferry_low_spreads.pdf?sfvrsn=8ea1c918_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4972972
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/evr000308en-250800_lx_optimized_propulsion_systems_low_singlepages.pdf?sfvrsn=6eadfa04_6",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 243920
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/evr000307en-250800_lx_hybrid_marine_propulsion_systems_low_singlepages.pdf?sfvrsn=e60b7f3b_6",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 349659
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/evr000062en-250600_l2_sf_osv_and_workboat_low_singlepages.pdf?sfvrsn=590eb710_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2482162
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/energy-factsheets/evr-000488en_l3_syncon_preview.pdf?sfvrsn=3cbe3c4f_13",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 146562
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/energy-factsheets/evr-000014en_l3_emergency-diesel-generators_preview.pdf?sfvrsn=a1eb3e70_7",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1114713
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/energy-factsheets/evr-000131en_l3_peak-load-and-balancing-solutions_preview.pdf?sfvrsn=ac8321a4_8",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 156699
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/energy-factsheets/evr-000276en_l3_chp_preview.pdf?sfvrsn=780fa7c0_6",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 138485
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/energy-factsheets/evr-000092en_l3_base-load-power-solutions_preview.pdf?sfvrsn=179c4e6c_4",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 318874
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/industries/evr-en_a2_turbomachinery_poster.pdf?sfvrsn=96c1af51_7",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 245427
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/industries/evr-000348en_l2_turbomachinery_digital.pdf?sfvrsn=d48d2b8f_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1157325
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/primeserv/evr000236en-250600_l2_primeserv_service_solutions_low_spreads.pdf?sfvrsn=4011d0d9_3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3167517
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/primeserv/evr-000292en_l3_primeserv-assist-for-turbair_preview.pdf?sfvrsn=828d92e1_7",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 378774
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/evr_nexus_online_planing_tool_2507_01.pdf?sfvrsn=90dee67_3",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 661931
+  }
+ ],
+ "probes": 62,
+ "samples": [
+  {
+   "url": "https://www.everllence.com/docs/default-source/press-releases/pr-cldn-6700m-roro.pdf?sfvrsn=1334d168_1",
+   "kind": "to-may",
+   "from": "https://www.everllence.com/company/press-releases/details/2026/11/17/everllence-secures-first-order-for-8s50me-gi-mk10.7-engine",
+   "size": 136551,
+   "pages": 3,
+   "producer": "Adobe PDF Library 26.2.15",
+   "creator": "Acrobat PDFMaker 26 für Word",
+   "fonts": 5,
+   "chars": 4522,
+   "perPage": 1507,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power",
+    "brand"
+   ],
+   "layout": {
+    "keys": [
+     "eff",
+     "bore"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/two-stroke/technical-paper-service-experience-for-everllence-b-w-me-lgim-engines.pdf?sfvrsn=785b781c_4",
+   "kind": "to-may",
+   "from": "https://www.everllence.com/marine/products/two-stroke-engines/b-w-me-lgim",
+   "size": 8377145,
+   "pages": 20,
+   "producer": "Adobe PDF Library 18.0",
+   "creator": "Adobe InDesign 21.2 (Windows)",
+   "fonts": 19,
+   "chars": 19754,
+   "perPage": 988,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "genset_type",
+    "made_in",
+    "frequency",
+    "dimensions",
+    "power"
+   ],
+   "layout": {
+    "keys": [
+     "bore",
+     "cyl",
+     "runtime",
+     "fuelsys",
+     "dims"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "3e8beea3"
+   }
+  },
+  {
+   "url": "https://www.everllence.com/docs/default-source/marine-documents/propeller-after-ship/everllence_propeller-and-aft-ship-solutions-brochure_l1_spreads.pdf?sfvrsn=82ce8c0f_1",
+   "kind": "catalogue",
+   "from": "https://www.everllence.com/marine/products/propeller-aft-ship",
+   "size": 11164825,
+   "pages": 33,
+   "producer": "Adobe PDF Library 18.0",
+   "creator": "Adobe InDesign 21.3 (Macintosh)",
+   "fonts": 10,
+   "chars": 35190,
+   "perPage": 1066,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "fuel_100",
+    "power",
+    "noise",
+    "genset_type",
+    "battery",
+    "breaker",
+    "overload",
+    "brand"
+   ],
+   "layout": {
+    "keys": [
+     "eff",
+     "engPower",
+     "emission",
+     "fuel",
+     "speed",
+     "noise",
+     "start",
+     "oil",
+     "bearing",
+     "gov",
+     "ip",
+     "bore"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "73b9c042"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.everllence.com/marine/products/two-stroke-engines",
+   "name": "Two-stroke marine engines: Navigate the future of shipping",
+   "rows": 10,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "power",
+    "fuel"
+   ]
+  },
+  {
+   "url": "https://www.everllence.com/marine/products/two-stroke-engines/two-stroke-fuel-oil-engines",
+   "name": "Modularity to rely on: Everllence B&amp;W ME-C two-stroke engines",
+   "rows": 8,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.everllence.com/marine/products/two-stroke-engines/me-gi",
+   "name": "Everllence B&amp;W ME-GI: Highest efficiency, inherently low methane slip &#x2013; proven at scale",
+   "rows": 8,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "power",
+    "ambient",
+    "fuel",
+    "fuel_100"
+   ]
+  }
+ ],
+ "status": {
+  "200": 125
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 62,
+ "productFieldPages": {
+  "genset_type": 28,
+  "power": 28,
+  "fuel": 4,
+  "ambient": 2,
+  "fuel_100": 7,
+  "phases": 2,
+  "noise": 2,
+  "weight": 1,
+  "frequency": 1
+ },
+ "stopped": false,
+ "minutes": 10,
+ "done": true
+}
