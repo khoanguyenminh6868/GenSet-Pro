@@ -1,0 +1,144 @@
+{
+ "id": "xinshengan-shandong",
+ "at": "2026-12-12T14:47:20.244Z",
+ "sites": [
+  "http://www.xsasd.com/"
+ ],
+ "models": 4,
+ "have": {
+  "model": 4,
+  "power": 4,
+  "weight": 3,
+  "fuel": 1
+ },
+ "perSite": [
+  {
+   "site": "http://www.xsasd.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 47,
+   "left": 160,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 19,
+ "productPagesMatched": 10,
+ "ourModelsOnWeb": 4,
+ "tablePages": 11,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.xsasd.com/product/220.html",
+   "name": "燃气发电机组",
+   "rows": 19,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "dimensions",
+    "weight",
+    "power",
+    "frequency",
+    "battery",
+    "voltage",
+    "current",
+    "power_factor",
+    "overload"
+   ]
+  },
+  {
+   "url": "http://www.xsasd.com/product/219.html",
+   "name": "天燃气发电机组",
+   "rows": 19,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "dimensions",
+    "weight",
+    "power",
+    "frequency",
+    "current",
+    "tank",
+    "power_factor",
+    "overload",
+    "voltage"
+   ]
+  },
+  {
+   "url": "http://www.xsasd.com/product/213.html",
+   "name": "拖车发电机组",
+   "rows": 19,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "dimensions",
+    "weight",
+    "power",
+    "frequency",
+    "battery",
+    "ambient"
+   ]
+  }
+ ],
+ "status": {
+  "200": 47,
+  "403": 3
+ },
+ "refusals": [
+  {
+   "url": "http://www.xsasd.com/product/5",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "http://www.xsasd.com/product/6",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "http://www.xsasd.com/product/7",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 18,
+ "webNewExamples": [
+  "XSA20GFNG",
+  "XSA25GFNG",
+  "XSA30GFNG",
+  "XSA40GFNG",
+  "XSA50GFNG",
+  "XSA60GFNG",
+  "XSA80GFNG",
+  "XSA100GFNG",
+  "XSA120GFNG",
+  "XSA150GFNG",
+  "XSA200GFNG",
+  "XSA250GFNG"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 19,
+  "dimensions": 10,
+  "weight": 8,
+  "power": 11,
+  "frequency": 8,
+  "battery": 2,
+  "voltage": 5,
+  "current": 8,
+  "power_factor": 3,
+  "overload": 2,
+  "tank": 5,
+  "ambient": 1,
+  "noise": 6,
+  "standards": 5,
+  "brand": 3,
+  "freq_regulation": 2,
+  "fuel_100": 1
+ },
+ "stopped": true,
+ "minutes": 1,
+ "done": true
+}

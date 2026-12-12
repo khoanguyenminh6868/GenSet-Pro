@@ -1,0 +1,94 @@
+{
+ "id": "usuper-power",
+ "at": "2026-12-12T15:32:53.876Z",
+ "sites": [
+  "https://usuperpower.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://usuperpower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 59,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 18,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://usuperpower.com/100kva-yuchai-generator-specs/",
+   "name": "100kVA Yuchai YC4A140L-D20 Generator Specs - Usuper Power",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "standards",
+    "brand",
+    "genset_type",
+    "fuel_100",
+    "battery"
+   ]
+  },
+  {
+   "url": "https://usuperpower.com/150kva-yuchai-generator-specs/",
+   "name": "150kVA Yuchai YC6B205L-D20 Engine Generator - Usuper Power",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "standards",
+    "brand",
+    "genset_type",
+    "battery"
+   ]
+  },
+  {
+   "url": "https://usuperpower.com/250kva-yuchai-generator-specs/",
+   "name": "250kVA Yuchai YC6MK350L-D20 Generator Specs - Usuper Power",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "standards",
+    "brand",
+    "genset_type",
+    "frequency",
+    "voltage",
+    "battery"
+   ]
+  }
+ ],
+ "status": {
+  "200": 59
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 18,
+  "standards": 18,
+  "brand": 18,
+  "genset_type": 18,
+  "fuel_100": 2,
+  "battery": 18,
+  "frequency": 1,
+  "voltage": 1
+ },
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

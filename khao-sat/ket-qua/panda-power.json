@@ -1,0 +1,144 @@
+{
+ "id": "panda-power",
+ "at": "2026-12-12T15:10:20.190Z",
+ "sites": [
+  "https://www.jspandapower.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.jspandapower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 665,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 206,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 116,
+ "pdf": [],
+ "probes": 116,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.jspandapower.com/professional-china-diesel-power-generator-30kw-40kw-50kw-silent-30kva-40kva-50kva-generator-diesel-product/",
+   "name": "Professional China Diesel Power Generator 30kw 40kw 50kw Silent 30kVA 40kVA 50kVA Generator Diesel",
+   "rows": 27,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "brand",
+    "phases",
+    "voltage",
+    "current",
+    "frequency",
+    "made_in",
+    "standards",
+    "power_factor",
+    "tank",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "battery",
+    "breaker"
+   ]
+  },
+  {
+   "url": "https://www.jspandapower.com/900kw1125kva-electric-power-dynamo-generator-open-diesel-generators-powered-by-brands-engine-product/",
+   "name": "900KW/1125KVA electric power dynamo generator open diesel generators powered by brands engine",
+   "rows": 27,
+   "matched": false,
+   "fields": [
+    "power",
+    "brand",
+    "genset_type",
+    "phases",
+    "voltage",
+    "current",
+    "frequency",
+    "made_in",
+    "standards",
+    "power_factor",
+    "tank",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "battery",
+    "breaker"
+   ]
+  },
+  {
+   "url": "https://www.jspandapower.com/heavy-duty-open-genset-600kw750kva-power-dynamo-generator-diesel-electric-generators-set-product/",
+   "name": "Heavy duty open genset 600KW/750KVA power dynamo generator diesel electric generators set",
+   "rows": 27,
+   "matched": false,
+   "fields": [
+    "power",
+    "brand",
+    "genset_type",
+    "phases",
+    "voltage",
+    "current",
+    "frequency",
+    "made_in",
+    "standards",
+    "power_factor",
+    "noise",
+    "tank",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "battery",
+    "breaker"
+   ]
+  }
+ ],
+ "status": {
+  "200": 665,
+  "404": 232
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 4,
+ "webNewExamples": [
+  "FUELCONSUMPTION100",
+  "FUELCONSUMPTION75",
+  "FUELCONSUMPTION50",
+  "FUELCONSUMPTION25"
+ ],
+ "maybeLinks": 116,
+ "productFieldPages": {
+  "power": 206,
+  "genset_type": 206,
+  "brand": 206,
+  "phases": 193,
+  "voltage": 144,
+  "current": 71,
+  "frequency": 119,
+  "made_in": 93,
+  "standards": 96,
+  "power_factor": 116,
+  "tank": 133,
+  "fuel_100": 145,
+  "fuel_75": 116,
+  "fuel_50": 116,
+  "battery": 116,
+  "breaker": 116,
+  "noise": 149,
+  "dimensions": 37,
+  "fuel": 2,
+  "weight": 4,
+  "overload": 15
+ },
+ "stopped": false,
+ "minutes": 23,
+ "done": true
+}

@@ -1,0 +1,103 @@
+{
+ "id": "gensyntop",
+ "at": "2026-12-12T14:53:17.011Z",
+ "sites": [
+  "https://www.gensyntoppower-generator.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.gensyntoppower-generator.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 2,
+   "fetched": 672,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 260,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.gensyntoppower-generator.com/showroom/5kva-generator/",
+   "name": "China 5kva generator Manufacturers Factory Suppliers",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "phases",
+    "voltage"
+   ]
+  },
+  {
+   "url": "https://www.gensyntoppower-generator.com/diesel-generator/30kw-diesel-generator.html",
+   "name": "30kw Diesel Generator",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "voltage",
+    "phases",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://www.gensyntoppower-generator.com/showroom/diesel-generator-25kw/",
+   "name": "China Diesel Generator 25kw Manufacturers Factory Suppliers",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "brand",
+    "phases",
+    "genset_type"
+   ]
+  }
+ ],
+ "status": {
+  "200": 672,
+  "404": 4
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 255,
+  "genset_type": 253,
+  "phases": 254,
+  "voltage": 132,
+  "brand": 27,
+  "frequency": 70,
+  "iso8528_class": 21,
+  "standards": 24,
+  "power_factor": 16,
+  "fuel_100": 21,
+  "overload": 4,
+  "fuel": 8,
+  "tank": 17,
+  "made_in": 11,
+  "noise": 19,
+  "breaker": 1,
+  "dimensions": 4,
+  "battery": 2,
+  "fuel_50": 4,
+  "current": 3,
+  "weight": 4,
+  "load_step": 1
+ },
+ "stopped": false,
+ "minutes": 17,
+ "done": true
+}

@@ -1,0 +1,931 @@
+{
+ "id": "baudouin",
+ "at": "2026-12-12T14:48:36.357Z",
+ "sites": [
+  "https://www.baudouin.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.baudouin.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 65,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 4,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 4,
+ "pdf": [
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/08/Marine-Product-Guide-2025-V2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 7537917
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2026/05/Baudouin-Tugboat-digital-120526.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2800688
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/01/10707_6F21_Spec-Sheet_revF.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2380130
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/6m16-imo-II-baudouin-marine-propulsion-engine.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 586790
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/6m26.3-imo-II-baudouin-marine-propulsion-engine.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 385150
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/6m26.3-imo-III-baudouin-marine-propulsion-engine.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 385150
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/6m33.2-imo-II-baudouin-marine-propulsion-engine.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 707946
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/6w105m-baudouin-marine-propulsion-engine.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 451167
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/6w126m-baudouin-marine-propulsion-engine.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 453856
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/12/8F21-Spec-Sheet-MB-2025.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4653782
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/12m26.2-imo-II-baudouin-marine-engine.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 474894
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/03/10707_12M26.3_Spec-Sheet_revD.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4076486
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_12M26.3-SCR_Spec-Sheet_revD.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2150660
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_12M33.2_Spec-Sheet_revD.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 5545001
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/12/16M33.3-Spec-Sheet-MB-2025.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2448035
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/12/12M55-Spec-Sheet-MB-2025.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2011119
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/4w105s-baudouin-marine-genset.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 252454
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/4w105es-baudouin-marine-genset.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 338628
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/6w105s-baudouin-marine-gense.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 442485
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/6w126-baudouin-marine-genset.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 393528
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/6w105es-baudouin-marine-genset.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 461583
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/6m16-baudouin-marine-genset.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 533480
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/6m26.3-imo-II-baudouin-marine-genset.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 406770
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/6m26.3-imo-III-baudouin-marine-genset.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 383504
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/6m33.2-baudouin-marine-genset.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 646112
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/12m26.2-baudouin-marine-genset.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 415222
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/12m33.2-baudouin-marine-genset.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 369449
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2022/11/Baudouin-Powerkit-brochure-1126-format-web.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2546075
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2026/10/Baudouin_RatingCard_Diesel_50Hz-031126.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 502321
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2026/11/Baudouin_RatingCard_Diesel_60Hz-112026.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 455707
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/04/Baudouin_RatingCard_powerkit-DCP-50-60-Hz-1126.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 583047
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/4M06_10403C_PK.S.308.EN_.06.22.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4082524
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/4M10_10403D_PK.S.308.EN_.06.22-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4212004
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/6M11_10403C_PK.S.308.EN_.06.22.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4208990
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/6M16_10403C_PK.S.308.EN_.06.22.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4056626
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/6M21_10403E_PK.S.308.EN_.06.22.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4265442
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/6M33_10403E_PK.S.308.EN_.06.22.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4237967
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/8M21_10403D_PK.S.308.EN_.06.22.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4131438
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_8M33_Spec_Sheet_revE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4941487
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10403_12M26_Spec_Sheet_revB_-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4333761
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/12M33_10403E_PK.S.308.EN_.06.22.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4296192
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/12M55_10403E_PK.S.308.EN_.06.22.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4147960
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/03/16M33_Spec_Sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4394441
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10403_16M55_Spec_Sheet_revH.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 5252032
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2022/11/20M33_10403G_PK.S.308.EN_.06.22.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4256166
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/08/Baudouin_RatingCard_lGas-0425.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 506819
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/08/10012_MB_NG_4M11_Spec_Sheet_revG_converted-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4100072
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/08/10012_MB_NG_6M11_Spec_Sheet_revG_converted.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4113252
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/08/10012_MB_NG_6M16_Spec_Sheet_revG_converted.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4133335
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/08/10012_MB_NG_6M21_Spec_Sheet_revG_converted.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4076822
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/04/MB_NG_6M33_Specsheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3955949
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/04/MB_NG_12M26_Spec_Sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4018973
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/04/MB_NG_12M33_Spec_Sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4031086
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_12M33_Biogas_Spec_Sheet_revJ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 6632117
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/08/10403_12M55_Gas_Spec_Sheet_revC_-3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4031702
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/08/10012_MB_NG_16M33_Spec_Sheet_revG_converted.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4266798
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/1373929-AW2023_Baudouin_RatingCard_Gas_X1A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 6503741
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_PSI-2.4LNA_specsheet_RevB.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1453939
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_PSI-4X-4.3L-Specsheet_RevB.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1599376
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_PSI-4.5LNA_specsheet_RevA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 926793
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_PSI-5.7LNA_specsheet_RevA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1381095
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_PSI-5.7LTCAC_specsheet_RevB.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1623506
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_PSI-6.7LNA_specsheet_RevA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1112600
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_PSI-6.7LT_specsheet_RevB.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1099826
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_PSI-8.1LNA_specsheet_RevB.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1141613
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_PSI-8.1LT_specsheet_RevA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1632725
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_PSI-8.8LNA_specsheet_RevA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1868332
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_PSI-8.8LT_specsheet_RevB.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1170114
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_PSI-8.8LTCAC_Specsheet_RevE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4480775
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_PSI-10LT_specsheet_RevB.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 970882
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_PSI-10NA_specsheet_RevB.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 988953
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_PSI-13LT_specsheet_RevB.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 971783
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_PSI-22LT_specsheet_RevA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1080194
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_PSI-32L_specsheet_RevA_.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1293780
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_PSI-40L_specsheet_RevA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1287770
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2023/10/10707_PSI-53L_specsheet_RevA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1376524
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/Baudouin_RatingCard_Genset-Data-Center-50Hz-1025.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 440167
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/Baudouin_RatingCard_Genset-Data-Center-60Hz-1025.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 433183
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/04/A4-Baudouin-for-Data-Centre-041125.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2540395
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/10/BAUDOUIN-STAGE-V-BROCHURE.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2131973
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2026/10/RC-off-highway-mobile-1026-WEB.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2845668
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2026/10/Rating-Cards-off-highway-stationary-1026-WEB.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3169757
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/03/Baudouin-6M16-SpecSheet-0824.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 517463
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/03/10707_MB_VS_6M21_Spec_Sheet_revD.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1820327
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/03/Baudouin-6M33-SpecSheet-0824.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 511601
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/03/Baudouin-12M26-SpecSheet-0824.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 554780
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/03/Baudouin-12M33-SpecSheet-0824.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 502093
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/24720478-SOCIETE-INTERNATIONALE-DES-MOTEURS-BAUDOIN-ISO-9001-V1.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 144153
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2026/08/24720478-SOCIETE-INTERNATIONALE-DES-MOTEURS-BAUDOIN-ISO-14001-V1.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 146043
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/08/Marine-Product-Guide-2025-V2-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3353236
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/07/AquaDelta_ABATO_Baudouin-Case-Study.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 826016
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/04/BAUDOUIN-MARINE-CASE-STUDY-Jana-Marine.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 617876
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/06/Case_Study_Alcatraz_Clipper.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4936956
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/04/PRINT-BAUDOUIN-Green-Solutions-030425.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 527437317
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2026/10/Baudouin_Rating_Cards_Diesel_50Hz-031126.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 502321
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/02/Rapport-ESG-2023-24-EN-210125.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 10335448
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/12/ESG-REPORT-2024-MOTEURS-BAUDOUIN.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 28796070
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/09/MB-16pp-A5-Yachting-Brochure_revK-1.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 18112253
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/03/10707_6F21_Spec-Sheet_Yachting_revK-Cannes-Version.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2038240
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2024/03/Datasheet-MARINE-ENGINE-8F21-YACHTING-EN.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1955766
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2026/03/Baudouin-6F21-Ferretti-F580-Yacht-Case-Study-Final.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 873364
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/6f21-yachting-baudouin-marine-propulsion-engine.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2038240
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/6f21-imo-II-epa-3-baudouin-marine-propulsion-engine.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 444947
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/8f21-imo-II-baudouin-marine-propulsion-engine.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 968893
+  }
+ ],
+ "probes": 5,
+ "samples": [
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/6f21-yachting-baudouin-marine-propulsion-engine.pdf",
+   "kind": "to-may",
+   "from": "https://baudouin.com/engine_product/6f21/",
+   "size": 2038240,
+   "pages": 4,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 19.0 (Macintosh)",
+   "fonts": 3,
+   "chars": 2488,
+   "perPage": 622,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "fuel_100",
+    "power",
+    "dimensions",
+    "weight",
+    "voltage",
+    "battery",
+    "standards",
+    "ambient"
+   ],
+   "layout": {
+    "keys": [
+     "cyl",
+     "bore",
+     "disp",
+     "speed",
+     "fuel",
+     "engPower",
+     "dims",
+     "cooling",
+     "eff",
+     "oil",
+     "fuelsys",
+     "asp"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "a1905d11"
+   }
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2025/11/6f21-imo-II-epa-3-baudouin-marine-propulsion-engine.pdf",
+   "kind": "to-may",
+   "from": "https://baudouin.com/engine_product/6f21/",
+   "size": 444947,
+   "pages": 4,
+   "producer": "Adobe PDF library 15.00",
+   "creator": "Adobe Illustrator 25.2 (Windows)",
+   "fonts": 5,
+   "chars": 5560,
+   "perPage": 1390,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "fuel_100",
+    "power",
+    "dimensions",
+    "weight",
+    "battery",
+    "breaker",
+    "standards",
+    "ambient"
+   ],
+   "layout": {
+    "keys": [
+     "cyl",
+     "bore",
+     "disp",
+     "speed",
+     "fuel",
+     "dims",
+     "cooling",
+     "oil",
+     "fuelsys",
+     "asp",
+     "eff",
+     "aircool"
+    ],
+    "producer": "Adobe PDF library",
+    "sig": "c3605d55"
+   }
+  },
+  {
+   "url": "https://baudouin.com/wp-content/uploads/2026/05/Baudouin-Tugboat-digital-120526.pdf",
+   "kind": "catalogue",
+   "from": "https://baudouin.com/downloads",
+   "size": 2800688,
+   "pages": 12,
+   "producer": "Adobe PDF library 15.00",
+   "creator": "Adobe Illustrator 25.2 (Windows)",
+   "fonts": 7,
+   "chars": 7074,
+   "perPage": 590,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "load_step",
+    "battery",
+    "fuel_100",
+    "noise",
+    "standards",
+    "frequency",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "emission",
+     "eff",
+     "fuel",
+     "noise",
+     "standards",
+     "cyl",
+     "disp",
+     "speed",
+     "weight"
+    ],
+    "producer": "Adobe PDF library",
+    "sig": "c7921e97"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://baudouin.com/engine_product/6m33-stage-v/",
+   "name": "6M33 PowerKit Stage V",
+   "rows": 10,
+   "matched": false,
+   "fields": [
+    "frequency",
+    "power"
+   ]
+  },
+  {
+   "url": "https://baudouin.com/engine_product/12m33-stagev/",
+   "name": "12M33 Stage V",
+   "rows": 9,
+   "matched": false,
+   "fields": [
+    "frequency",
+    "power"
+   ]
+  },
+  {
+   "url": "https://baudouin.com/engine_product/6f21/",
+   "name": "6F21 marine propulsion engine",
+   "rows": 3,
+   "matched": false,
+   "fields": []
+  }
+ ],
+ "status": {
+  "200": 65
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 5,
+ "productFieldPages": {
+  "frequency": 2,
+  "power": 2
+ },
+ "stopped": false,
+ "minutes": 5,
+ "done": true
+}
