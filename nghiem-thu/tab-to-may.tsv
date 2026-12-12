@@ -1,0 +1,162 @@
+# phần 1: giá trị genset.voltage_adjust_range của bản chuẩn (12/12/2026, nhánh claude/tab-to-may)
+NCC	khoá	model	giá trị	đơn vị	điều kiện	thiếu	ô nguồn	n/bảng/dòng	dòng nguồn	tiêu đề bảng
+biao-xiamen	AI1500	AI-1500	5	%	{"op":"≥"}		≥5%	101/0/null	(bảng nhãn / không có dòng)	
+sunkings	SHX500	SHX500	5	%	{"op":"≥"}		≥5%	114/13/null	(bảng nhãn / không có dòng)	
+
+# phần 2: mọi dòng nguồn có nhãn dải chỉnh điện áp trong suppliers/cn (155 dòng); dòng không có ở phần 1 thì bộ đọc chung không ra số tổ máy
+NCC	n	bảng	dòng	dòng nguồn
+biao-xiamen	101	0	16	| Voltage adjust range | ≥5%
+biao-xiamen	103	2	12	| Voltage adjust range | ≥5%
+changchai	2002	1	32	| 电压调整范围 | ≥5%
+changchai	2003	2	30	| 电压调整范围 | ≥5%
+jichai-huanneng	105	5	18	| Voltage adjustment range: idle Load voltage adjusted: 95~105% rated voltage.
+kc-generatorset	101	0	4	| Altitude requirements | ≤1000m | Excitation system | Brushless self-excited magnet | Insulation class/temperature rise class | H/H | Telephone Influence Factor (TIF) | ＜50 | Telephone harmonic coefficient THF | ＜2% | Unit performance parameters | Voltage setting range
+kc-generatorset	102	1	4	| Altitude requirements | ≤1000m | Excitation system | Brushless self-excited magnet | Insulation class/temperature rise class | H/H | Telephone Influence Factor (TIF) | ＜50 | Telephone harmonic coefficient THF | ＜2% | Unit performance parameters | Voltage setting range
+kc-generatorset	103	2	5	| Insulation class/temperature rise class | H/H | Telephone Influence Factor (TIF) | ＜50 | Telephone harmonic coefficient THF | ＜2% | Unit performance parameters | Voltage setting range | ≥±5% | Steady-state voltage regulation | ≤±1% | Transient voltage deviation (100% sudden power reduction)
+kc-generatorset	104	3	4	| Altitude requirements | ≤1000m | Excitation system | Brushless self-excited magnet | Insulation class/temperature rise class | H/H | Telephone Influence Factor (TIF) | ＜50 | Telephone harmonic coefficient THF | ＜2% | Unit performance parameters | Voltage setting range
+kc-generatorset	105	4	5	| Insulation class/temperature rise class | H/H | Telephone Influence Factor (TIF) | ＜50 | Telephone harmonic coefficient THF | ＜2% | Unit performance parameters | Voltage setting range | ≥±5% | Steady-state voltage regulation | ≤±1% | Transient voltage deviation (100% sudden power reduction)
+kc-generatorset	106	5	4	| Altitude requirements | ≤1000m | Excitation system | Brushless self-excited magnet | Insulation class/temperature rise class | H/H | Telephone Influence Factor (TIF) | ＜50 | Telephone harmonic coefficient THF | ＜2% | Unit performance parameters | Voltage setting range
+kc-generatorset	107	6	4	| Altitude requirements | ≤1000m | Excitation system | Brushless self-excited magnet | Insulation class/temperature rise class | H/H | Telephone Influence Factor (TIF) | ＜50 | Telephone harmonic coefficient THF | ＜2% | Unit performance parameters | Voltage setting range
+kc-generatorset	108	7	4	| Altitude requirements | ≤1000m | Excitation system | Brushless self-excited magnet | Insulation class/temperature rise class | H/H | Telephone Influence Factor (TIF) | ＜50 | Telephone harmonic coefficient THF | ＜2% | Unit performance parameters | Voltage setting range
+kc-generatorset	109	8	5	| Insulation class/temperature rise class | H/H | Telephone Influence Factor (TIF) | ＜50 | Telephone harmonic coefficient THF | ＜2% | Unit performance parameters | Voltage setting range | ≥±5% | Steady-state voltage regulation | ≤±1% | Transient voltage deviation (100% sudden power reduction)
+kc-generatorset	110	9	4	| Altitude requirement | ≤1000m | Excitation system | Brushless self-excited magnet | Insulation class/Temperature rise class | H/H | Telephone impact factor (TIF) | ＜50 | Telephone harmonic factor (THF) | ＜2% | Unit performance parameters | Voltage Setting Range
+kc-generatorset	111	10	4	| Altitude requirement | ≤1000m | Excitation system | Brushless self-excited magnet | Insulation class/Temperature rise class | H/H | Telephone impact factor (TIF) | ＜50 | Telephone harmonic factor (THF) | ＜2% | Unit performance parameters | Voltage Setting Range
+kc-generatorset	112	11	4	| Altitude requirements | ≤1000m | Excitation system | Brushless self-excited magnet | Insulation class/temperature rise class | H/H | Telephone Influence Factor (TIF) | ＜50 | Telephone Harmonic Factor (THF) | ＜2% | Unit performance parameters | Voltage Setting Range
+kc-generatorset	113	12	4	| Altitude requirement | ≤1000m | Excitation system | Brushless self-excited magnet | Insulation class/Temperature rise class | H/H | Telephone impact factor (TIF) | ＜50 | Telephone harmonic factor (THF) | ＜2% | Unit performance parameters | Voltage Setting Range
+kc-generatorset	114	13	4	| Altitude requirement | ≤1000m | Excitation system | Brushless self-excited magnet | Insulation class/Temperature rise class | H/H | Telephone impact factor (TIF) | ＜50 | Telephone harmonic factor (THF) | ＜2% | Unit performance parameters | Voltage Setting Range
+kc-generatorset	115	14	4	| Altitude requirements | ≤1000m | Excitation system | Brushless self-excited magnet | Insulation class/temperature rise class | H/H | Telephone Influence Factor (TIF) | ＜50 | Telephone harmonic coefficient THF | ＜2% | Unit performance parameters | Voltage setting range
+kc-generatorset	116	15	4	| Altitude requirements | ≤1000m | Excitation system | Brushless self-excited magnet | Insulation class/temperature rise class | H/H | Telephone Influence Factor (TIF) | ＜50 | Telephone harmonic coefficient THF | ＜2% | Unit performance parameters | Voltage setting range
+kc-generatorset	117	16	4	| Altitude requirements | ≤1000m | Excitation system | Brushless self-excited magnet | Insulation class/temperature rise class | H/H | Telephone Influence Factor (TIF) | ＜50 | Telephone harmonic factor (THF) | ＜2% | Unit performance parameters | Voltage setting range
+kc-generatorset	118	17	4	| Altitude requirement | ≤1000m | Excitation system | Brushless self-excited magnet | Insulation class/Temperature rise class | H/H | Telephone impact factor (TIF) | ＜50 | Telephone harmonic factor (THF) | ＜2% | Unit performance parameters | Voltage Setting Range
+kc-generatorset	119	18	4	| Altitude requirements | ≤1000m | Excitation system | Brushless self-excited magnet | Insulation class/temperature rise class | H/H | Telephone Influence Factor (TIF) | ＜50 | Telephone harmonic coefficient THF | ＜2% | Unit performance parameters | Voltage setting range
+kc-generatorset	120	19	4	| Altitude requirements | ≤1000m | Excitation system | Brushless self-excited magnet | Insulation class/temperature rise class | H/H | Telephone Influence Factor (TIF) | ＜50 | Telephone harmonic coefficient THF | ＜2% | Unit performance parameters | Voltage setting range
+kc-generatorset	121	20	4	| Altitude requirements | ≤1000m | Excitation system | Brushless self-excited magnet | Insulation class/temperature rise class | H/H | Telephone Influence Factor (TIF) | ＜50 | Telephone harmonic coefficient THF | ＜2% | Unit performance parameters | Voltage setting range
+kc-generatorset	122	21	4	| Altitude requirement | ≤1000m | Excitation system | Brushless self-excited magnet | Insulation class/Temperature rise class | H/H | Telephone influence factor (TIF) | ＜50 | Telephone harmonic factor (THF) | ＜2% | Unit performance parameters | Voltage Setting Range
+kc-generatorset	123	22	4	| Altitude requirements | ≤1000m | Excitation system | Brushless self-excited magnet | Insulation class/temperature rise class | H/H | Telephone Influence Factor (TIF) | ＜50 | Telephone harmonic coefficient THF | ＜2% | Unit performance parameters | Voltage setting range
+kc-generatorset	124	23	4	| Altitude requirements | ≤1000m | Excitation system | Brushless self-excited magnet | Insulation class/temperature rise class | H/H | Telephone Influence Factor (TIF) | ＜50 | Telephone harmonic coefficient THF | ＜2% | Unit performance parameters | Voltage setting range
+liangdi-fujian	101	0	0	| 功率 | 800 KW | 电压调整范围 | ≤±5%
+liangdi-fujian	102	3	0	| 功率 | 460 KW | 电压调整范围 | ≤±5%
+liangdi-fujian	103	6	0	| 功率 | 330 KW | 电压调整范围 | ≤±5%
+liangdi-fujian	104	9	0	| 功率 | 128 KW | 电压调整范围 | ≤±5%
+long-gen	1002	22	7	| 11 | Voltage adjust range | ≥5%
+longhong-foshan	2001	0	36	| 电压调整范围： Voltage regulation range | ≥5％
+longhong-foshan	2002	1	36	| 电压调整范围： Voltage regulation range | ≥5％
+longhong-foshan	2003	2	37	| 电压调整范围： Voltage regulation range | ≥5％
+longhong-foshan	2004	3	37	| 电压调整范围： Voltage regulation range | ≥5％
+longhong-foshan	2005	4	36	| 电压调整范围： Voltage regulation range | ≥5％
+longhong-foshan	2006	5	36	| 电压调整范围： Voltage regulation range | ≥5％
+longhong-foshan	2007	6	37	| 电压调整范围： Voltage regulation range | ≥5％
+longhong-foshan	2008	7	37	| 电压调整范围： Voltage regulation range | ≥5％
+longhong-foshan	2009	8	37	| 电压调整范围： Voltage regulation range | ≥5％
+longhong-foshan	2010	9	36	| 电压调整范围： Voltage regulation range | ≥5％
+longhong-foshan	2011	10	37	| 电压调整范围： Voltage regulation range | ≥5％
+longhong-foshan	2012	11	37	| 电压调整范围： Voltage regulation range | ≥5％
+longhong-foshan	2013	12	36	| 电压调整范围： Voltage regulation range | ≥5％
+longhong-foshan	2014	13	37	| 电压调整范围： Voltage regulation range | ≥5％
+longhong-foshan	2015	14	36	| 电压调整范围： Voltage regulation range | ≥5％
+naipute-weifang	2001	0	7	| No Load Voltage Range | 95% ~ 105%
+naipute-weifang	2002	1	7	| No Load Voltage Range | 95% ~ 105%
+naipute-weifang	2003	2	7	| No Load Voltage Range | 95% ~ 105%
+naipute-weifang	2004	3	7	| No Load Voltage Range | 95% ~ 105%
+naipute-weifang	2005	4	7	| No Load Voltage Range | 95% ~ 105%
+naipute-weifang	2006	5	7	| No Load Voltage Range | 95% ~ 105%
+naipute-weifang	2007	6	7	| No Load Voltage Range | 95% ~ 105%
+naipute-weifang	2008	7	7	| No Load Voltage Range | 95% ~ 105%
+naipute-weifang	2009	8	7	| No Load Voltage Range | 95% ~ 105%
+naipute-weifang	2010	9	7	| No Load Voltage Range | 95% ~ 105%
+naipute-weifang	2011	10	7	| No Load Voltage Range | 95% ~ 105%
+naipute-weifang	2012	11	7	| No Load Voltage Range | 95% ~ 105%
+naipute-weifang	2013	12	7	| No Load Voltage Range | 95% ~ 105%
+naipute-weifang	2014	13	7	| No Load Voltage Range | 95% ~ 105%
+senci-jiangsu	113	11	31	| 防护等级 | IP23 | 电压调节范围 | ≧±5%
+shanhua	1001	14	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1001	16	12	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1002	17	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1002	18	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1003	19	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1003	20	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1004	21	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1004	22	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1005	23	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1005	24	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1006	25	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1007	28	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1008	29	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1008	30	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1009	31	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1009	32	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1010	33	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1010	35	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1011	39	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1012	40	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1012	42	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1013	43	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1013	44	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1014	45	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1014	46	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1015	47	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1015	48	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1016	52	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1017	53	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1017	55	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1018	56	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1018	58	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1019	59	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1019	61	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1020	62	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1020	63	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1021	64	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1021	65	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1022	66	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1022	67	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1023	68	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1023	69	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1024	70	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1024	72	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1025	73	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1025	74	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1026	75	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1026	76	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1027	77	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1027	79	12	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1028	80	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1028	81	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1029	82	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1029	83	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1030	84	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1030	86	12	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1031	87	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1031	89	12	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1032	90	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1032	91	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1033	92	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1033	93	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1034	96	2	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1035	97	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1035	98	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1036	99	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1036	100	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1037	101	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1037	102	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1038	103	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1038	105	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1039	106	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1039	108	12	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1040	109	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1040	111	12	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1041	112	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1041	114	12	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1042	115	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1042	117	12	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1046	120	2	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1047	121	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1047	122	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1048	125	2	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1049	126	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1049	128	12	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1050	129	6	| Voltage regulation | (电压整定范围)： | ≥±5%
+shanhua	1050	130	10	| Voltage regulation | (电压整定范围)： | ≥±5%
+sunkings	101	0	13	| Voltage adjust | ≥5%
+sunkings	114	13	10	| Voltage adjust range | ≥5%
+xinhengxin-fujian	1002	24	42	| Related range of voltage setting | ≥±5%
+xinhengxin-fujian	1004	27	41	| Related range of voltage setting | ≥±5%

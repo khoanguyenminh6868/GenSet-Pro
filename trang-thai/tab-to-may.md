@@ -1,0 +1,9 @@
+# tab-to-may (phiên con cloud: tab Tổ máy của Danh mục, mục Tổ máy hồ sơ NCC, genset.voltage_adjust_range)
+- 2026-12-12 ~12:30Z: XONG A, B, C. PR NHÁP #1490 (nhánh `claude/tab-to-may`, từ `claude/them-truong-chuan` #1484, đã gộp 09e6c781), đầu nhánh ea74f59c. Không merge.
+- CI trên ea74f59c xanh: CI, spec-diff, test-api, test-web, test-suppliers. Xem trước Vercel: không có (Canceled by Ignored Build Step, chỉ main deploy).
+- So toàn bộ: danh sách tab = bản chuẩn 32.937 / 32.937 model, 0 lệch; chi tiết vẽ 281.857 / 281.857 giá trị (`node suppliers/tab-to-may-so.mjs`).
+- Byte: danh sách 0; chi tiết một model ~0,8 KB tới trình duyệt / ~1 KB Supabase (dự phòng cả doc NCC tới 1,18 MB nếu PostgREST không nhận khoá trong ngoặc kép: kiểm `via` sau deploy).
+- C: bản chuẩn 9.870 doc y gốc ngoài trường mới; genset.voltage_adjust_range 0 → 2 model. Gợi ý cấu hình không đổi (catalog.js không đụng).
+- Báo cáo: nghiem-thu/tab-to-may.md (+ .tsv, ảnh nghiem-thu/tab-to-may/*.png).
+- Chờ Khoa: 5 câu đầu báo cáo (vị trí tab, shanhua 电压整定范围, bảng dải chỉnh không đọc, kiểm `via` sau deploy, luật spec-value cho trường mới).
+- Khi #1484 merge: gộp main vào `claude/tab-to-may` cho diff chỉ còn phần này. Không việc bị chặn.
