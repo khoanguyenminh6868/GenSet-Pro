@@ -14,6 +14,8 @@ const str = (v) => (v == null ? "" : String(v)).replace(/\r\n?/g, "\n").trim();
 // Giờ của trang là giờ Việt Nam, không ghi múi giờ (có lúc kèm "Z" sai, trang tự bỏ). Không phải ISO thì giữ nguyên chữ.
 const time = (v) => { const s = str(v); return /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}/.test(s) ? s.replace(/Z$/, "").replace(/([+-]\d{2}:?\d{2})$/, "") + "+07:00" : s; };
 const list = (s) => { if (Array.isArray(s)) return s; try { const a = JSON.parse(s); return Array.isArray(a) ? a : []; } catch { return []; } };
+// Không phụ thuộc thứ tự khoá: jsonb của Supabase trả khoá theo thứ tự khác lúc ghi.
+const canon = (v) => Array.isArray(v) ? v.map(canon) : v && typeof v === "object" ? Object.fromEntries(Object.keys(v).sort().map((k) => [k, canon(v[k])])) : v;
 const desc = (a, b) => (Date.parse(b) || 0) - (Date.parse(a) || 0);
 
 // Câu trả lời của trang → { items, files: [{id, name}] }, mới nhất trước. Ném lỗi khi trang không trả dữ liệu (nó trả một con
@@ -73,7 +75,7 @@ async function lamroStep({ key, data, prev, deps }) {
   });
   const bad = files.filter((f) => f.error).length;
   const line = `${key}: ${cur.items.length} yêu cầu làm rõ, ${files.length - bad}/${files.length} tệp`;
-  const same = prev && JSON.stringify([prev.items, prev.files]) === JSON.stringify([cur.items, files]);
+  const same = prev && JSON.stringify(canon([prev.items, prev.files])) === JSON.stringify(canon([cur.items, files]));
   return { line: same ? "" : line, doc: same ? null : { notifyNo: key, items: cur.items, files, at: deps.now() } };
 }
 module.exports = { lamroOf, lamroStep, MAX_BYTES };
