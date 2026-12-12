@@ -1,7 +1,7 @@
 // Test khói giao diện web (việc T7, 13/11/2026): web/index.html thật, DB giả trong bộ nhớ (fake-shim.js) với dữ liệu
 // mẫu fixtures/seed.json. Mỗi ca tự kiểm không có lỗi console / pageerror (fixtures.mjs).
 // Số mong đợi lấy từ quy tắc nghiệp vụ (web/CLAUDE.md, chú thích trong index.html), không chép đầu ra của trang.
-import { test, expect, SEED, SRC_MARK, RICH, openApp, writesOf, gridKeys, byPubDesc } from "./fixtures.mjs";
+import { test, expect, SEED, SRC_MARK, RICH, openApp, writesOf, gridKeys, byPubDesc, invAt } from "./fixtures.mjs";
 
 // Gói mẫu (fixtures/make-seed.mjs).
 const G = {
@@ -176,11 +176,12 @@ test("mở thẳng /#nha-thau hiện danh sách nhà thầu, giữ hash", async 
   expect(new URL(page.url()).hash).toBe("#nha-thau");
 });
 
-test("trang Chủ đầu tư #cdt/<tên>: mọi gói của chủ đầu tư, mới đăng trước", async ({ page }) => {
+test("trang Chủ đầu tư #cdt/<tên>: màn Chủ đầu tư, lịch sử mọi gói của chủ đầu tư, mới đăng trước", async ({ page }) => {
   await openApp(page, "#cdt/" + encodeURIComponent(INVESTOR));
-  await expect(page.locator("#dtitle")).toHaveText(INVESTOR);
-  await expect(page.locator("#dmeta")).toContainText(`${G.inv.length} gói`);
-  await expect.poll(() => page.locator("#dbody .lrow").evaluateAll((rs) => rs.map((r) => r.dataset.openkey))).toEqual(byPubDesc(G.inv));
+  await invAt(page, INVESTOR);
+  await expect(page.locator("#invBody .invkpi").first()).toContainText(String(G.inv.length));
+  await expect.poll(() => page.locator("#invHist [data-invtender]").evaluateAll((rs) => [...new Set(rs.map((r) => r.dataset.invtender))])).toEqual(byPubDesc(G.inv));
+  expect(new URL(page.url()).hash).toBe("#cdt/" + encodeURIComponent(INVESTOR));
 });
 
 test("Back: gói → trang chủ đầu tư → gói khác, Back ba lần về đúng từng màn trước", async ({ page }) => {
@@ -191,12 +192,12 @@ test("Back: gói → trang chủ đầu tư → gói khác, Back ba lần về �
   await page.locator(`#grid tr[data-key="${x}"] td.c-name`).click();
   await expect(title).toHaveText(tender(x).bidName);
   await page.locator("#dbody [data-invopen]").click();
-  await expect(title).toHaveText(INVESTOR);
-  await page.locator(`#dbody .lrow[data-openkey="${y}"]`).click();
+  await invAt(page, INVESTOR);
+  await page.locator(`#invHist [data-invtender="${y}"]`).first().click();
   await expect(title).toHaveText(tender(y).bidName);
 
   await page.goBack();
-  await expect(title).toHaveText(INVESTOR);
+  await invAt(page, INVESTOR);
   await page.goBack();
   await expect(title).toHaveText(tender(x).bidName);
   await expect(drawer).toHaveClass(/\bopen\b/);

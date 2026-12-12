@@ -1340,7 +1340,8 @@ export function modelFacts(cat, suppliers = [], { stdKeys = false } = {}) {
         // "| Cylinders 6", "| Bore & Stroke (mm) 149x177", "| Cylinders: 4": label and figure in one cell (series pages of a maker).
         let c = CAT.cellsOf(line);
         if (c.length === 1 && own === "engine") { const m = c[0].match(/^([^\d:：]{3,60}?)\s*[:：]?\s*(\d.*)$/); if (m) c = [m[1].trim(), m[2].trim()]; }
-        const key = c.length >= 2 ? CAT.specKey(c[0]) : null;
+        const key0 = c.length >= 2 ? CAT.specKey(c[0]) : null;
+        const key = CAT.lineKey ? CAT.lineKey(key0, c) : key0; // shanhua "(电压整定范围)：" (sua-3-nhan-thong-so lượt 2)
         if (key === "engPower" && kind === "engine") { for (const f of ratedFacts(c[0], c.slice(1).join(" | "), { maker: s.role === "engine_maker" })) for (const m of covered) add(`${kind}:${m}`, { ...f, supplierId: s.id, n: t.n, line, text: line }); continue; }
         if (!key || CAT.SPEC[key]?.scope !== kind || ROW_ONLY.has(key)) continue;
         // "| Bore | 123mm" và "| Stroke | 155mm" hai dòng riêng (tờ HD Hyundai, soát #1357 L4): khoá `bore` là CẶP đường kính × hành
@@ -1457,6 +1458,8 @@ export function sheetFacts(sh) {
       if (cs.length < 2) continue;
       const label = cs[0], value = cs[cs.length - 1], unit = cs.length > 2 ? cs.slice(1, -1).join(" ") : "";
       let key = CAT.specKey(label) || (block && head === "keep" ? CAT.specKey(`${block} ${label}`) : null);
+      // "| Voltage regulation | (电压整定范围)： | ≥±5%" (shanhua, sua-3-nhan-thong-so lượt 2): ô chữ Hán là dải chỉnh, không là ổn định điện áp.
+      if (CAT.lineKey) key = CAT.lineKey(key, cs);
       // A value of another shape than its kind ("Stable time | Sec | 2.0" read as a voltage) is no figure of it.
       if (key && CAT.SPEC[key] && !CAT.SPEC[key].ok.test(`${value} ${unit}`.trim())) key = null;
       // An alternator's own output in its block ("Prime power | kVA | 100"): catalog.js reads no power by label.

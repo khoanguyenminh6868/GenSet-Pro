@@ -836,6 +836,15 @@
     // catalog.js ROW_EXCEPTIONS `unsurespec` (gia-tri-sai, Khoa 24/11/2026): the source does not say whose figure this is
     // (googol "Weight (kg)": engine or set). The figure is read as written, but missing "confirm": nothing compares with it.
     if (spec.unconfirmed) miss(r, "confirm");
+    // catalog.js HEADING_KEYS `doubt` (sua-3-nhan-thong-so lượt 2, Khoa duyệt 12/12/2026): westinpower ghi "L/min" cho khí nạp, đơn vị nghi sai
+    // ở nguồn → "chưa đọc được": không số, không đơn vị, không quy đổi; đơn vị nguồn ghi giữ ở cond.unitWritten, chữ nguồn ở raw.
+    if (spec.unitDoubt) {
+      if (r.unit) r.cond.unitWritten = r.unit;
+      for (const k of ["num", "range", "options"]) delete r[k];
+      r.unit = null;
+      r.missing = r.missing.filter((m) => m !== "unit");
+      miss(r, "unitDoubt");
+    }
     if (!Object.keys(r.cond).length) delete r.cond;
     return r;
   }
