@@ -2,10 +2,10 @@
 
 **Tóm tắt (30 dòng đầu cố định)**
 - Việc: đọc tờ PDF một tổ máy (có lớp chữ, không OCR) của 3 NCC vào bảng `cn/`, đủ phần tổ máy / động cơ / đầu phát / BĐK.
-- 3 PR nháp từ `origin/main`, đã gộp main (pauway / kaihua: baf08c94, voltgent: baf08c94), KHÔNG merge:
-  - #1544 pauway — `pdf-dot-1/pauway` 1bbe2508b9e5fcaea6b2160e9ce6069bd3ad8805 — CI xanh.
-  - #1546 voltgent — `pdf-dot-1/voltgent` 99d682957fc0e72d289509b35d8b2f14762a29c7.
-  - #1552 kaihua — `pdf-dot-1/kaihua` 9c68ed508e3b239cb4c44d48817476d6acb5fe38.
+- 3 PR nháp từ `origin/main`, đã gộp main (pauway / kaihua: 6e9078ca, voltgent: 6e9078ca), KHÔNG merge:
+  - #1544 pauway — `pdf-dot-1/pauway` 684c140feace7b9d718d9ed46aea8e4d18b27190 — CI xanh.
+  - #1546 voltgent — `pdf-dot-1/voltgent` 56ef63458b372bbdbf06113a18c9a2a7835b511b.
+  - #1552 kaihua — `pdf-dot-1/kaihua` 68bd45c4e281080d550450e654d42ba561a33d88.
 - Nhánh thử tải / tách chữ: `pdf-dot-1/tai` f2984f1652ea5de9ac93561c9d73da9bc901d006 (Actions, max-parallel 3, 2 s / tệp, robots.txt; không 401/403/429).
 - Tờ có chữ / nạp: pauway 500/508 → 460 · voltgent 2.407/2.407 → 535 (EN; 1.797 bản dịch) · kaihua 277/277 → 153.
 - Soát mắt trước khi chạy hết (toạ độ chữ poppler / soát tay): pauway 20 tờ 0 sai · voltgent 25 tờ 0 sai · kaihua 20 tờ 0 sai.
