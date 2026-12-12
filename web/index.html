@@ -4629,7 +4629,7 @@ let gsView = { q: "", sup: "", make: "", freq: "", power: "", unit: "kVA", ratin
 let gsMemo = { cat: null, rows: [], byId: new Map() };
 function gsIndex() {
   const cat = catalog();
-  if (gsMemo.cat !== cat) { const rows = window.GenbidToMay.indexOf(cat, window.GenbidCatalog.keyOf); gsMemo = { cat, rows, byId: new Map(rows.map((r) => [r.id, r])) }; }
+  if (gsMemo.cat !== cat) { const rows = window.GenbidToMay.indexOf(cat, window.GenbidCatalog.gensetKeyOf); gsMemo = { cat, rows, byId: new Map(rows.map((r) => [r.id, r])) }; }
   return gsMemo.rows;
 }
 const gsSupName = (sid) => supName(state.supplier?.[sid]) || sid;
