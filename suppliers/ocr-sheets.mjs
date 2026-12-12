@@ -60,8 +60,8 @@ export const TEMPLATES = {
         L("fuel75", "Consumption @ 75% load PRP", LPH), L("fuel50", "Consumption @ 50% load PRP", LPH)] },
       { page: 2, x: [0.05, 0.278], y: 0.74, pitch: 0.0248, n: 3, cols: [[0.29, 0.476]], rows: [L("excit", "Exciter type", re("[A-Z,\\- ]{6,}"))] },
       { page: 2, x: [0.528, 0.755], y: 0.74, pitch: 0.0248, n: 3, cols: [[0.768, 0.956]], rows: [L("insul", "Insulation grade", re("[BFH]")), // "I" của "IP23" là một nét mảnh: mô hình "best" bỏ mất ở cỡ thường (lượt 12/12: 6 / 6 lượt đọc "P23"), nên ô IP đọc
-        // bằng các lượt giãn ngang riêng.
-        { ...L("ip", "Protection grade", re("IP\\d{2}")), passes: [[1, "", 1.8], [1.5, "", 1.8], [2, "", 1.5], [1, "bold", 1.8], [1.5, "bold", 1.8], [2, "", 2.2]] }] },
+        // bằng các lượt riêng chỉ cho phép chữ I, P và chữ số (giãn ngang làm tệ hơn: ",23", "IsP23").
+        { ...L("ip", "Protection grade", re("IP\\d{2}")), passes: [1, 1.5, 2, 2.5].map((k) => [k, "", 1, "IP0123456789"]).concat([[1, "bold", 1, "IP0123456789"], [1.5, "", 1.4, "IP0123456789"]]) }] },
     ],
   },
 };
@@ -101,8 +101,8 @@ function trim({ w, h, d }) {
   for (let y = 0; y < H; y++) o.set(d.subarray((y0 + y) * w + x0, (y0 + y) * w + x0 + W), y * W);
   return { w: W, h: H, d: o };
 }
-const tess = async (img, psm) => {
-  const { stdout } = await run(TESSERACT, [img, "stdout", "-l", "eng", "--oem", "1", "--psm", String(psm), "--dpi", String(DPI), ...(fs.existsSync(TESSDATA) ? ["--tessdata-dir", TESSDATA] : []), "-c", "tessedit_create_tsv=1"], { maxBuffer: 32 << 20, env: { ...process.env, OMP_THREAD_LIMIT: "1" } });
+const tess = async (img, psm, only = "") => {
+  const { stdout } = await run(TESSERACT, [img, "stdout", "-l", "eng", "--oem", "1", "--psm", String(psm), "--dpi", String(DPI), ...(only ? ["-c", `tessedit_char_whitelist=${only}`] : []), ...(fs.existsSync(TESSDATA) ? ["--tessdata-dir", TESSDATA] : []), "-c", "tessedit_create_tsv=1"], { maxBuffer: 32 << 20, env: { ...process.env, OMP_THREAD_LIMIT: "1" } });
   return stdout.split(/\r?\n/).slice(1).map((l) => l.split("\t")).filter((c) => c[0] === "5" && c[11]?.trim()).map((c) => ({ x: +c[6], y: +c[7], w: +c[8], h: +c[9], line: c.slice(2, 5).join("."), t: c[11].trim() }));
 };
 const plain = (s) => s.toLowerCase().replace(/[^a-z0-9%]/g, "");
@@ -110,13 +110,14 @@ const plain = (s) => s.toLowerCase().replace(/[^a-z0-9%]/g, "");
 const dist = (a, b) => { let r = [...Array(b.length + 1).keys()]; for (let i = 1; i <= a.length; i++) { let p = r[0]; r[0] = i; for (let j = 1; j <= b.length; j++) { const q = r[j]; r[j] = Math.min(r[j] + 1, r[j - 1] + 1, p + (a[i - 1] === b[j - 1] ? 0 : 1)); p = q; } } return r[b.length]; };
 
 // Xếp các ô thành một ảnh dọc, đọc một lần, trả chữ của từng ô (ô nhiều dòng nối bằng dấu cách).
-async function readCells(cells, [k, how, sx = 1], dir, keep = null) {
+// Một lượt: [phóng k lần, kiểu ("" | "bw" | "bold"), giãn ngang, chỉ nhận các ký tự (tuỳ chọn)].
+async function readCells(cells, [k, how, sx = 1, only = ""], dir, keep = null) {
   const parts = cells.map((c) => trim(cut(c.im, c.box, k, how, sx))), pad = Math.round(40 * k), w = Math.max(...parts.map((p) => p.w)) + 2 * pad;
   const h = parts.reduce((a, p) => a + p.h + pad, pad), big = { w, h, d: new Uint8Array(w * h).fill(255) };
   let y = pad; const at = parts.map((p) => { for (let r = 0; r < p.h; r++) big.d.set(p.d.subarray(r * p.w, (r + 1) * p.w), (y + r) * w + pad); const s = [y, y + p.h]; y += p.h + pad; return s; });
-  const f = path.join(dir, `m${k}${how}${sx}.pgm`); pgmFile(f, big);
+  const f = path.join(dir, `m${k}${how}${sx}${only ? "w" : ""}.pgm`); pgmFile(f, big);
   if (keep && k === 1 && !how && sx === 1) fs.copyFileSync(f, path.join(keep, `cells-${cells.length}.pgm`));
-  const ws = await tess(f, 6);
+  const ws = await tess(f, 6, only);
   return at.map(([a, b]) => { const ls = new Map(); for (const v of ws) if (v.y + v.h / 2 >= a - pad / 2 && v.y + v.h / 2 < b + pad / 2) (ls.get(v.line) || ls.set(v.line, []).get(v.line)).push(v); return [...ls.values()].sort((p, q) => p[0].y - q[0].y).map((l) => l.map((v) => v.t).join(" ")).join(" ").trim(); });
 }
 export const PASSES = process.env.OCR_PASSES ? JSON.parse(process.env.OCR_PASSES) : [[1, ""], [1, "", 0.85], [1.5, "", 0.7], [0.7, ""], [1, "bold"], [1.5, "bold"]];
