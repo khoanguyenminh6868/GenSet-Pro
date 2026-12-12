@@ -1,0 +1,89 @@
+{
+ "id": "bdadl-shanghai",
+ "at": "2026-12-12T07:33:11.436Z",
+ "sites": [
+  "http://www.bdadl.cn/"
+ ],
+ "models": 304,
+ "have": {
+  "model": 304,
+  "power": 213,
+  "fuel_100": 296,
+  "dimensions": 303,
+  "weight": 304,
+  "fuel": 14
+ },
+ "perSite": [
+  {
+   "site": "http://www.bdadl.cn/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 47,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 26,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 35,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.bdadl.cn/?products_53/76.html",
+   "name": "300KW-上海博杜安动力科技有限公司",
+   "rows": 23,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "brand",
+    "power",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "http://www.bdadl.cn/?products_52/74.html",
+   "name": "200KW-上海博杜安动力科技有限公司",
+   "rows": 19,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "brand",
+    "power",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "http://www.bdadl.cn/?products_54/78.html",
+   "name": "400KW-上海博杜安动力科技有限公司",
+   "rows": 19,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "brand",
+    "power",
+    "dimensions"
+   ]
+  }
+ ],
+ "status": {
+  "200": 47
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 26,
+  "brand": 26,
+  "power": 26,
+  "dimensions": 26
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}
