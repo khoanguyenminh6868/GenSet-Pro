@@ -45,7 +45,7 @@
       { "id": "dimensions", "vi": "Kích thước D × R × C", "type": "text", "unit": "mm", "cond": ["enclosure"], "req": "dimensions", "key": "dims" },
       { "id": "weight", "vi": "Khối lượng", "type": "number", "unit": "kg", "cond": ["enclosure"], "req": "weight", "key": "weight" },
       { "id": "noise", "vi": "Độ ồn", "type": "number", "unit": "dB(A)", "cond": ["distance"], "req": "noise", "key": "noise" },
-      { "id": "genset_type", "vi": "Loại máy (trần / vỏ cách âm, cố định / di động)", "type": "text", "req": "genset_type" },
+      { "id": "genset_type", "vi": "Loại máy (máy trần / máy có vỏ giảm thanh, cố định / di động)", "type": "text", "req": "genset_type" },
       { "id": "overload", "vi": "Khả năng quá tải", "type": "text", "req": "overload", "key": "overload" },
       { "id": "load_step", "vi": "Nhận tải một bước", "type": "number", "unit": "%", "req": "load_step" },
       { "id": "iso8528_class", "vi": "Cấp vận hành ISO 8528-5", "type": "enum", "values": ["G1", "G2", "G3", "G4"], "req": "iso8528_class" },
