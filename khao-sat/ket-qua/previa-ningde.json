@@ -1,0 +1,45 @@
+{
+ "id": "previa-ningde",
+ "at": "2026-12-12T07:33:02.692Z",
+ "sites": [
+  "https://www.priuspower.com/"
+ ],
+ "models": 583,
+ "have": {
+  "model": 583,
+  "power": 583,
+  "dimensions": 40
+ },
+ "perSite": [
+  {
+   "site": "https://www.priuspower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 108,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 28,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "200": 108,
+  "404": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 3,
+ "done": true
+}
