@@ -1491,7 +1491,7 @@
     "KPX-M2200S"
    ],
    "power": [
-    "NA",
+    null,
     "1760/ 2200"
    ],
    "rpm": [
@@ -1539,9 +1539,6 @@
    ],
    "cyl": [
     "12"
-   ],
-   "layout": [
-    "Vertical in-line"
    ],
    "cycle": [
     "Four stroke"
@@ -1630,7 +1627,9 @@
    "fuel75": "tờ ghi N/A",
    "fuel50": "tờ ghi N/A",
    "vadj": "không đủ phiếu: \"25%\" \"=>5%\"",
-   "ip": "không đủ phiếu: \"P23\""
+   "ip": "không đủ phiếu: \"P23\"",
+   "power": "tờ ghi \"NA\": để trống như N/A",
+   "layout": "tờ in \"Vertical in-line\" trái với mã động cơ \"12V 4000 G84S\" là máy chữ V: để trống"
   },
   "eye": [],
   "facts": {

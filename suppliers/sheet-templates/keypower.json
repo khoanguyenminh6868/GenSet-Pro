@@ -28,6 +28,40 @@
   "TEMP": "{N}°C",
   "TEXT": "[A-Z][A-Za-z0-9,\\-\\/&() ]{3,}"
  },
+ "rangesNote": "Khoảng hợp lý (soát #1483 C2) cho ô số không có phép kiểm chéo: giá trị × units[đơn vị in] phải trong [lo · kW^b, hi · kW^b], kW = PRP điện của tờ (ESP khi tờ không có PRP). Đặt 12/12/2026 từ các ô đã soát mắt của 48 tờ (ocr/keypower-run 0d8a7af9): b = hồi quy log(giá trị) theo log(kW), lo / hi = nhỏ / lớn nhất của giá trị / kW^b nới 1,25 lần mỗi phía; n = số điểm, kw / v = dải đã thấy. Bỏ khối lượng + bồn của p106 (320 kW in 400 / 610 kg, 100 / 50 L: khối kích thước của máy nhỏ). Trường dưới 5 điểm thì không có khoảng → ô để trống. Đổi đơn vị chỉ để so khoảng (1 m3 = 1000 L, 1 mbar = 0,1 kPa), giá trị lưu vẫn như tờ in. Danh sách điểm: nghiem-thu/keypower-ocr-sua-c1-c2-khoang.tsv (nhánh dieu-phoi).",
+ "ranges": {
+  "startKw": { "base": "kW", "units": { "": 1 }, "cols": [{ "n": 42, "kw": [5.5, 2640], "v": [0.9, 15], "b": 0.35, "lo": 0.376, "hi": 2.28 }] },
+  "battAh": { "base": "Ah", "units": { "": 1 }, "cols": [{ "n": 45, "kw": [5.5, 1825], "v": [45, 180], "b": 0.11, "lo": 26.9, "hi": 126 }] },
+  "chargeA": { "base": "A", "units": { "": 1 }, "cols": [{ "n": 2 }] },
+  "exhTemp": { "base": "°C", "units": { "°c": 1 }, "cols": [{ "n": 26, "kw": [7, 2640], "v": [368, 750], "b": 0.04, "lo": 240, "hi": 736 }] },
+  "exhFlow": { "base": "m3/min", "units": { "m3/min": 1, "l/s": 0.06, "m3/h": 0.016667, "l/min": 0.001, "m3/s": 60 }, "cols": [{ "n": 28, "kw": [6.4, 1520], "v": [1.66, 378], "b": 0.91, "lo": 0.188, "hi": 0.897 }] },
+  "backP": { "base": "kPa", "units": { "kpa": 1, "mbar": 0.1 }, "cols": [{ "n": 33, "kw": [5.6, 1600], "v": [1.5, 12], "b": 0.04, "lo": 1.04, "hi": 11.9 }] },
+  "intake": { "base": "m3/min", "units": { "m3/min": 1, "l/s": 0.06, "m3/h": 0.016667, "l/min": 0.001, "m3/s": 60 }, "cols": [{ "n": 27, "kw": [5.6, 1520], "v": [0.65, 143], "b": 0.89, "lo": 0.0974, "hi": 0.384 }] },
+  "coolAir": { "base": "m3/min", "units": { "m3/min": 1, "l/s": 0.06, "m3/h": 0.016667, "l/min": 0.001, "m3/s": 60 }, "cols": [{ "n": 7, "kw": [10.4, 500], "v": [78.7, 700], "b": 0.49, "lo": 14.5, "hi": 45.6 }] },
+  "waterFlow": { "base": "m3/min", "units": { "m3/min": 1, "l/s": 0.06, "m3/h": 0.016667, "l/min": 0.001, "m3/s": 60 }, "cols": [{ "n": 0 }] },
+  "coolSysAir": { "base": "m3/min", "units": { "m3/min": 1, "l/s": 0.06, "m3/h": 0.016667, "l/min": 0.001, "m3/s": 60 }, "cols": [{ "n": 0 }] },
+  "oil": { "base": "L", "units": { "l": 1 }, "cols": [{ "n": 33, "kw": [10.4, 2640], "v": [3.2, 390], "b": 0.74, "lo": 0.274, "hi": 1.89 }] },
+  "coolant": { "base": "L", "units": { "l": 1 }, "cols": [{ "n": 23, "kw": [12.8, 2640], "v": [2.3, 554], "b": 0.92, "lo": 0.06, "hi": 0.913 }] },
+  "coolantPlain": { "base": "L", "units": { "l": 1 }, "cols": [{ "n": 1 }] },
+  "fanKw": { "base": "kW", "units": { "kw": 1 }, "cols": [{ "n": 0 }] },
+  "tank": { "base": "L", "units": { "": 1 }, "cols": [{ "n": 24, "kw": [5.5, 360], "v": [50, 780], "b": 0.51, "lo": 8.85, "hi": 48.5 }, { "n": 26, "kw": [5.5, 360], "v": [50, 780], "b": 0.59, "lo": 6.88, "hi": 39.7 }] },
+  "weight": { "base": "kg", "units": { "": 1 }, "cols": [{ "n": 27, "kw": [5.5, 1825], "v": [130, 14000], "b": 0.57, "lo": 18.9, "hi": 392 }, { "n": 28, "kw": [5.5, 1825], "v": [450, 23900], "b": 0.57, "lo": 65.3, "hi": 618 }] }
+ },
+ "gateNote": "Mốc của chốt kiểm giai đoạn 2 (ocr-sheets-gate.mjs), sinh 12/12/2026 bằng `ocr-sheets-gate.mjs --baseline <48 mã> --phase1 <33 mã gốc>` trên kết quả --rejudge của 48 tờ với luật C1 / C2 / N1 / N2: fill = tỉ lệ có giá trị theo trường trên 32 tờ gốc được nhận; core = khoá có nhãn trên mọi tờ; knownLabels = nhãn lạ đã gặp (hàng tờ có mà khung không đọc); makes / shapes = hãng / mẫu tờ đã có.",
+ "gate": {
+  "fill": {"model":0.906,"power":1,"rpm":1,"volt":1,"hz":1,"phase":1,"pf":1,"fuel":0.875,"startKw":0.906,"battAh":0.875,"battN":1,"auxV":1,"chargeA":0,"type":1,"length":0.656,"width":0.625,"height":0.656,"weight":0.563,"tank":0.5,"engineMake":0.875,"engine":0.625,"cyl":0.813,"layout":0.875,"cycle":1,"asp":0.719,"combustion":0.063,"bore":0.813,"disp":0.813,"compr":0.781,"engPrime":0.563,"engStandby":0.781,"ratedOut":0.063,"contRating":0.063,"gov":0.75,"fuelSys":0.031,"coolOpen":1,"coolSilent":1,"oil":0.813,"coolant":0.625,"coolantPlain":0,"speedStab":0.875,"start":1,"exhTemp":0.563,"exhFlow":0.625,"backP":0.688,"intake":0.563,"coolAir":0.188,"waterFlow":0,"ambLimit":0,"coolantRatio":0,"fanKw":0,"coolSysAir":0,"coolDesign":0,"fuelEsp":0.719,"fuel100":0.781,"fuel75":0.688,"fuel50":0.688,"excit":1,"altPf":1,"vadj":0.875,"vreg":1,"insul":1,"ip":0},
+  "core": ["model","power","rpm","volt","hz","phase","pf","fuel","battAh","battN","auxV","type","length","width","height","weight","tank","engineMake","engine","cyl","layout","cycle","bore","disp","compr","coolOpen","coolSilent","oil","speedStab","start","fuelEsp","fuel100","fuel75","fuel50","excit","altPf","vadj","vreg","insul","ip"],
+  "knownLabels": ["enginewaterflow","generatorspecifications","governortype"],
+  "makes": ["BAUDOUIN","CUMMINS","DEUTZ","FAWDE","HYUNDAI","ISUZU","KOHLER","KUBOTA","MITSUBISHI","MTU","PERKINS","SCANIA","SDEC","VOLVO","WEICHAI","YANMAR","YUCHAI"],
+  "shapes": [
+   "altPf,ambLimit,asp,auxV,battAh,battN,bore,chargeA,compr,coolDesign,coolOpen,coolSilent,coolSysAir,coolantPlain,coolantRatio,cycle,cyl,disp,engPrime,engStandby,engine,engineMake,excit,fanKw,fuel,fuel100,fuel50,fuel75,fuelEsp,fuelSys,height,hz,insul,ip,layout,length,model,oil,pf,phase,power,rpm,speedStab,start,tank,type,vadj,volt,vreg,weight,width",
+   "altPf,asp,auxV,backP,battAh,battN,bore,chargeA,compr,coolOpen,coolSilent,coolant,cycle,cyl,disp,engPrime,engStandby,engine,engineMake,excit,exhFlow,exhTemp,fuel,fuel100,fuel50,fuel75,fuelEsp,gov,height,hz,insul,intake,ip,layout,length,model,oil,pf,phase,power,rpm,speedStab,start,tank,type,vadj,volt,vreg,weight,width",
+   "altPf,asp,auxV,backP,battAh,battN,bore,compr,coolAir,coolOpen,coolSilent,coolant,cycle,cyl,disp,engPrime,engStandby,engine,engineMake,excit,exhFlow,exhTemp,fuel,fuel100,fuel50,fuel75,fuelEsp,gov,height,hz,insul,intake,ip,layout,length,model,oil,pf,phase,power,rpm,speedStab,start,startKw,tank,type,vadj,volt,vreg,weight,width",
+   "altPf,asp,auxV,backP,battAh,battN,bore,compr,coolOpen,coolSilent,coolant,cycle,cyl,disp,engPrime,engStandby,engine,engineMake,excit,exhFlow,exhTemp,fuel,fuel100,fuel50,fuel75,fuelEsp,gov,height,hz,insul,intake,ip,layout,length,model,oil,pf,phase,power,rpm,speedStab,start,startKw,tank,type,vadj,volt,vreg,waterFlow,weight,width",
+   "altPf,auxV,backP,battAh,battN,bore,combustion,compr,contRating,coolOpen,coolSilent,coolantPlain,cycle,cyl,disp,engine,engineMake,excit,exhFlow,exhTemp,fuel,fuel100,fuel50,fuel75,fuelEsp,gov,height,hz,insul,intake,ip,layout,length,model,oil,pf,phase,power,ratedOut,rpm,speedStab,start,startKw,tank,type,vadj,volt,vreg,waterFlow,weight,width",
+   "altPf,auxV,backP,battAh,battN,bore,combustion,compr,contRating,coolOpen,coolSilent,coolantPlain,cycle,cyl,disp,engine,engineMake,excit,exhFlow,exhTemp,fuel,fuel100,fuel50,fuel75,fuelEsp,height,hz,insul,intake,ip,layout,length,model,oil,pf,phase,power,ratedOut,rpm,speedStab,start,startKw,tank,type,vadj,volt,vreg,waterFlow,weight,width"
+  ]
+ },
  "pages": [
   1,
   2
@@ -281,7 +315,9 @@
     {
      "key": "engine",
      "label": "Engine model",
-     "form": "[A-Z0-9][A-Z0-9\\-\\/().]{2,}"
+     "form": "[A-Z0-9][A-Z0-9\\-\\/().]{2,}",
+     "spaced": true,
+     "note": "Mã Scania in dấu cách giữa hai chữ số (\"DC13 071A 02-02\"): không áp luật bỏ lượt đọc có dấu cách giữa hai chữ số; mã phải trùng web từng ký tự."
     },
     {
      "key": "cyl",

@@ -1477,9 +1477,6 @@
    "auxV": [
     "24V"
    ],
-   "chargeA": [
-    "35"
-   ],
    "type": [
     "OPEN TYPE",
     "SILENT TYPE"
@@ -1612,7 +1609,8 @@
    "fanKw": "không thấy nhãn (Start type)",
    "coolSysAir": "không thấy nhãn (Intake air flow)",
    "coolDesign": "không thấy nhãn (Engine water flow)",
-   "ip": "không đủ phiếu: \"P23\""
+   "ip": "không đủ phiếu: \"P23\"",
+   "chargeA": "chưa đủ dữ liệu đặt khoảng hợp lý (2 tờ đã soát có ô này, cần ≥ 5): để trống"
   },
   "eye": [],
   "facts": {

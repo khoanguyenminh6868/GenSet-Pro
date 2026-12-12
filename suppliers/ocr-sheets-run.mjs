@@ -37,12 +37,16 @@ if (process.argv.includes("--rejudge")) {
   for (const f of fs.readdirSync(out).filter((f) => /^p?\w+\.json$/.test(f) && !f.startsWith("_"))) {
     const rec = JSON.parse(fs.readFileSync(path.join(out, f), "utf8"));
     if (!rec.sheet) continue;
-    rec.judge = judge(rec.sheet, rec.web);
+    rec.judge = judge(rec.sheet, rec.web, NCC);
     fs.writeFileSync(path.join(out, f), JSON.stringify(rec, null, 1) + "\n");
   }
   process.exit(0);
 }
 fs.mkdirSync(out, { recursive: true });
+// Chốt kiểm giai đoạn 2 (ocr-sheets-gate.mjs): lượt trước chưa soát mắt xong (`_cho-soat.json`) hoặc đã chạm điều kiện dừng
+// (`_dung.json`) thì không đọc tờ mới. Soát xong thì xoá `_cho-soat.json` rồi push (= chạy lượt kế); `_dung.json` chỉ xoá khi
+// điều phối / Khoa cho chạy tiếp.
+for (const f of ["_dung.json", "_cho-soat.json"]) if (fs.existsSync(path.join(out, f))) { console.log(`DỪNG: có ${f}: ${fs.readFileSync(path.join(out, f), "utf8").slice(0, 400)}`); process.exit(f === "_dung.json" ? 3 : 0); }
 const ids = fs.readFileSync(queue, "utf8").split(/\r?\n/).map((l) => l.replace(/#.*/, "").trim()).filter(Boolean);
 const todo = ids.filter((id) => !fs.existsSync(path.join(out, `${id}.json`))).slice(0, max);
 console.log(`hàng đợi ${ids.length} tờ, đã có ${ids.length - ids.filter((id) => !fs.existsSync(path.join(out, `${id}.json`))).length}, lượt này ${todo.length}`);
@@ -60,7 +64,6 @@ try {
       if (!page.buf) { status.failed.push({ id, why: `trang máy trả ${page.status}` }); continue; }
       const html = page.buf.toString("utf8"), web = webOf(html, T.site);
       const pdfs = [...new Set([...html.matchAll(new RegExp(T.site.pdf, "gi"))].map((m) => new URL(m[1].replace(/&amp;/g, "&"), url).href))];
-      if (keep) { fs.mkdirSync(path.join(keep, id), { recursive: true }); fs.writeFileSync(path.join(keep, id, "page.html"), html); }
       if (pdfs.length !== 1) { fs.writeFileSync(path.join(out, `${id}.json`), JSON.stringify({ id, url, web, pdfs, sheet: null, why: pdfs.length ? "trang có nhiều tờ PDF" : "trang không có tờ PDF" }, null, 1) + "\n"); status.failed.push({ id, why: `${pdfs.length} tờ PDF` }); continue; }
       const pdf = await get(pdfs[0], "pdf");
       if (!pdf.buf) { status.failed.push({ id, why: `PDF trả ${pdf.status}` }); continue; }
@@ -68,7 +71,7 @@ try {
       try {
         fs.writeFileSync(file, pdf.buf);
         const sheet = await readSheet(file, NCC, keep ? path.join(keep, id) : null);
-        const verdict = judge(sheet, web);
+        const verdict = judge(sheet, web, NCC);
         const rec = { id, url, pdf: pdfs[0], pdfBytes: pdf.buf.length, pdfSha256: crypto.createHash("sha256").update(pdf.buf).digest("hex"), readAt: new Date().toISOString(), web, sheet, judge: verdict };
         fs.writeFileSync(path.join(out, `${id}.json`), JSON.stringify(rec, null, 1) + "\n");
         status.done.push(id);

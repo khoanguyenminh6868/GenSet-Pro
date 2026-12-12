@@ -1615,7 +1615,7 @@
    "fanKw": "không thấy nhãn (Start type)",
    "coolSysAir": "không thấy nhãn (Cooling air flow)",
    "coolDesign": "không thấy nhãn (Cooling air flow)",
-   "model": "không đủ phiếu: \"KP-K7P\" \"KPK7P\"",
+   "model": "không đủ phiếu: \"KP-K7P\" \"KPK7P\"; nhận tờ vì công suất + Hz + tiêu hao 100 % 2.1 L/h khớp trang",
    "length": "chỉ đọc được một cột: 1480 | 1720",
    "engine": "không đủ phiếu: \"DI05-E2BG\" \"D905-E2BG\" \"DS05-E2BG\" \"DO05-E2BG\"",
    "compr": "tờ in \"23:01\" (lỗi in tỉ số nén): để trống",

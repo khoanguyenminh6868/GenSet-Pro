@@ -1512,14 +1512,6 @@
     "1000",
     "850"
    ],
-   "weight": [
-    "400",
-    "610"
-   ],
-   "tank": [
-    "100",
-    "50"
-   ],
    "engineMake": [
     "PERKINS"
    ],
@@ -1614,7 +1606,9 @@
    "ip": "không đủ phiếu: \"P23\"",
    "engine": "chỉ khớp web khi bỏ dấu câu (\"2206CE13TAG3\" ↔ \"2206C-E13TAG3\"): để trống, web bù",
    "bore": "thiếu một trong ba số nên không kiểm được",
-   "cyl": "thiếu một trong ba số nên không kiểm được"
+   "cyl": "thiếu một trong ba số nên không kiểm được",
+   "tank": "cột 1: \"100\" ngoài khoảng hợp lý 168–919 L ở 320 kW (soát #1483 C2): để trống, không sửa số; cột 2: \"50\" ngoài khoảng hợp lý 207–1190 L ở 320 kW (soát #1483 C2): để trống, không sửa số",
+   "weight": "cột 1: \"400\" ngoài khoảng hợp lý 506–10500 kg ở 320 kW (soát #1483 C2): để trống, không sửa số; cột 2: \"610\" ngoài khoảng hợp lý 1750–16600 kg ở 320 kW (soát #1483 C2): để trống, không sửa số"
   },
   "eye": [],
   "facts": {

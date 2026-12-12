@@ -1506,9 +1506,6 @@
    "auxV": [
     "24V"
    ],
-   "chargeA": [
-    "55"
-   ],
    "type": [
     "OPEN TYPE",
     "SILENT TYPE"
@@ -1624,7 +1621,8 @@
    "coolSysAir": "tờ ghi TBD",
    "coolDesign": "không đủ phiếu: \"2 pump - 2 loop\"",
    "ip": "không đủ phiếu: \"P23\"",
-   "engine": "mã đọc \"QSKB0-G7\" chỉ khác web \"QSK60-G7\" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được"
+   "engine": "mã đọc \"QSKB0-G7\" chỉ khác web \"QSK60-G7\" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được",
+   "chargeA": "chưa đủ dữ liệu đặt khoảng hợp lý (2 tờ đã soát có ô này, cần ≥ 5): để trống"
   },
   "eye": [],
   "facts": {

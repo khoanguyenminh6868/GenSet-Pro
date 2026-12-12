@@ -1578,9 +1578,6 @@
    "coolSilent": [
     "50°C tropical radiator"
    ],
-   "coolantPlain": [
-    "1L"
-   ],
    "speedStab": [
     "≤5%"
    ],
@@ -1636,7 +1633,8 @@
    "intake": "tờ ghi TBD",
    "waterFlow": "không đủ phiếu: \"TBD\" \"BD\"",
    "ip": "không đủ phiếu: \"P23\"",
-   "engine": "mã đọc \"3TNMB8-GGE\" chỉ khác web \"3TNM68-GGE\" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được"
+   "engine": "mã đọc \"3TNMB8-GGE\" chỉ khác web \"3TNM68-GGE\" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được",
+   "coolantPlain": "chưa đủ dữ liệu đặt khoảng hợp lý (1 tờ đã soát có ô này, cần ≥ 5): để trống"
   },
   "eye": [],
   "facts": {

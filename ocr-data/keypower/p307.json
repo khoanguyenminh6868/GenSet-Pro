@@ -1484,7 +1484,7 @@
     "KP-M3300S"
    ],
    "power": [
-    "NA",
+    null,
     "2640/ 3300"
    ],
    "rpm": [
@@ -1527,9 +1527,6 @@
    ],
    "cyl": [
     "20"
-   ],
-   "layout": [
-    "Vertical in-line"
    ],
    "cycle": [
     "Four stroke"
@@ -1626,7 +1623,9 @@
    "vadj": "không đủ phiếu: \"25%\" \"=>5%\"",
    "ip": "không đủ phiếu: \"P23\"",
    "length": "bản có vỏ nhỏ hơn bản trần",
-   "width": "bản có vỏ nhỏ hơn bản trần"
+   "width": "bản có vỏ nhỏ hơn bản trần",
+   "power": "tờ ghi \"NA\": để trống như N/A",
+   "layout": "tờ in \"Vertical in-line\" trái với mã động cơ \"20V4000G84F\" là máy chữ V: để trống"
   },
   "eye": [],
   "facts": {

@@ -1589,7 +1589,7 @@
    "fanKw": "không thấy nhãn (Start type)",
    "coolSysAir": "không thấy nhãn (Intake air flow)",
    "coolDesign": "không thấy nhãn (Coolant capacity)",
-   "model": "không đủ phiếu: \"KP-Y50P\" \"KP-YS0P\" \"KP-YS50P\"",
+   "model": "không đủ phiếu: \"KP-Y50P\" \"KP-YS0P\" \"KP-YS50P\"; nhận tờ vì công suất + Hz + mã động cơ \"4TNV106-GGE\" + tiêu hao 100 % 12.69 L/h khớp trang",
    "bore": "không đủ phiếu: \"108 x 125 mm\" \"106 x 125 mm\"",
    "disp": "không đủ phiếu: \"4.412 L\" \"4.412L\" \"4412\" \"4412 L\" \"4.4121L\" \"44121L\"",
    "compr": "tờ in \"18:01\" (lỗi in tỉ số nén): để trống",
