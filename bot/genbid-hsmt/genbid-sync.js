@@ -62,7 +62,7 @@ const {
   checkResult, comparedNothing, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
   ARCHIVE_LIMITS, archiveOrder, unreadList, ocrFailNote, unrarList, tarList, archiveRefusal, unrarFail, tarFail, isNulFile, pdfNeedsOcr, batchRows,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk, translationParts, syncTodo, hsmtTextId, newTextSet,
-  reqFillTargets, histPickConfig, histFileSrc, histConfigKeep, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, REQ_ROUND_MS, REQ_SCAN_FIND, reqStopWhy, reqSlowMark, reqRunStoppable, reqReadEach, histArchivePick, yieldPending, investorRoundClean, noticeReqText, histFromFeed, histKeepFuller, histRoundDoc, histReadFromDocs, reqFailTally,
+  reqFillTargets, histPickConfig, histFileSrc, histConfigKeep, killTreeOf, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, REQ_ROUND_MS, REQ_SCAN_FIND, reqStopWhy, reqSlowMark, reqRunStoppable, reqReadEach, histArchivePick, yieldPending, investorRoundClean, noticeReqText, histFromFeed, histKeepFuller, histRoundDoc, histReadFromDocs, reqFailTally,
   INVESTOR_LIST_URL, INVESTOR_STOP_HOURS, investorMarkKey, investorMarkOf, investorMarksOnly, investorStep, investorLookupComplete, investorIsIndividual, investorKindUnknown, investorId, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
 } = require("./sync-pure.js");
 
@@ -985,7 +985,7 @@ async function historyConfigRound(page, ctx, { max = 2000, list = null, until = 
       log(`    ${d.notifyNo}: ${cfg.kvas.length ? cfg.kvas.map((p) => p.v + " " + p.u).slice(0, 5).join(", ") : "không thấy công suất"} (${cfg.src})`);
       // Post the tender again with its config (the newest copy on the web, in case a history round just rewrote it).
       const cur = (await docs("bidhist", d.notifyNo))[0]?.data || d;
-      await post([{ coll: "bidhist", id: d.notifyNo, data: { ...cur, config: histConfigKeep(cur.config, cfg) } }]);
+      await post([{ coll: "bidhist", id: d.notifyNo, data: { ...cur, config: histConfigKeep(cur.config, cfg, { force: !!key }) } }]);
       // Counted and remembered as read only once on the web: a tender whose write failed is read again.
       done++;
       if (cfg.kvas.length) found++;
@@ -1787,12 +1787,17 @@ function ocrResult(r, f, t0, name) {
 }
 async function ocrTextStoppable(f, find, ro, name = path.basename(f)) {
   const t0 = Date.now();
-  const p = cp.spawn(process.execPath, [path.join(KIT, "ocr-pdf.js"), f, "--find", String(find)], { windowsHide: true });
+  // Thư mục tạm RIÊNG của lượt này (TEMP / TMP / TMPDIR cho ocr-pdf.js): bị giết cứng thì khối finally của nó không chạy và để lại
+  // genbid-ocr-* (ảnh từng trang); xoá đúng thư mục này sau khi xong / sau khi giết, không đụng thư mục của lượt khác.
+  const ownTmp = fs.mkdtempSync(path.join(os.tmpdir(), "genbid-ocrrun-"));
+  const p = cp.spawn(process.execPath, [path.join(KIT, "ocr-pdf.js"), f, "--find", String(find)], { windowsHide: true, env: { ...process.env, TEMP: ownTmp, TMP: ownTmp, TMPDIR: ownTmp } });
   const r = { stdout: "", stderr: "" };
   p.stdout.on("data", (d) => (r.stdout += d)); p.stderr.on("data", (d) => (r.stderr += d));
   const done = new Promise((res) => { p.on("close", (code) => { r.status = code; res(); }); p.on("error", (e) => { r.error = e; r.status = 1; res(); }); });
-  const kill = () => { if (IS_WIN && p.pid) cp.spawnSync("taskkill", ["/pid", String(p.pid), "/T", "/F"], { windowsHide: true }); else p.kill(); };
-  const res = await reqRunStoppable({ done, kill, now: Date.now, sleep: (ms) => new Promise((x) => setTimeout(x, ms)), until: ro.until, yieldIf: ro.yieldIf });
+  const kill = () => killTreeOf({ pid: p.pid, isWin: IS_WIN, run: (c, a) => cp.spawnSync(c, a, { windowsHide: true }), killOne: () => p.kill() });
+  let res;
+  try { res = await reqRunStoppable({ done, kill, now: Date.now, sleep: (ms) => new Promise((x) => setTimeout(x, ms)), until: ro.until, yieldIf: ro.yieldIf }); }
+  finally { try { fs.rmSync(ownTmp, { recursive: true, force: true, maxRetries: 5, retryDelay: 300 }); } catch {} }
   if (res.stopped) { log(`    OCR dừng (${res.stopped}) sau ${Math.round((Date.now() - t0) / 1000)} s: ${path.basename(f)}`); return { stopped: res.stopped }; }
   return ocrResult(r, f, t0, name);
 }

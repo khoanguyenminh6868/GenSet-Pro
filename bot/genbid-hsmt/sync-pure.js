@@ -143,11 +143,33 @@ function histConfigOf(text, src) {
   const lines = all.filter((l) => l.length > 4 && l.length < 400 && want.test(l));
   return { kvas, text: configText(lines, CONFIG_TEXT_MAX, all), src, at: now() };
 }
-// Chọn config trong các nguồn đã đọc của một gói (chữ HSMT sẵn có trên web, webform, tệp): nguồn thấy công suất trước, không thì nguồn
-// CÓ CHỮ đầu tiên (không ghi trống như thể gói không có yêu cầu), không thì null. cands: config hoặc null, theo thứ tự ưu tiên.
-const histPickConfig = (cands) => (cands || []).find((c) => c && c.kvas && c.kvas.length) || (cands || []).find((c) => c && String(c.text || "").trim()) || null;
-// Config mới rỗng chữ không đè config đang có chữ trên bidhist.
-const histConfigKeep = (old, cfg) => (!String(cfg?.text || "").trim() && String(old?.text || "").trim() ? old : cfg);
+// LUẬT SO config của một gói (soát #1497 lần 4, 12/12/2026) — cùng luật ở hai hàm dưới:
+//  1. Nguồn THẤY công suất (kvas) thắng nguồn không thấy; cùng thấy thì nguồn đứng trước trong cands.
+//  2. Cùng không thấy công suất: lấy bản NHIỀU CHỮ NHẤT (chữ trim); bằng nhau thì nguồn đứng trước. Toàn rỗng chữ → null.
+//  3. Ghi lên bidhist (histConfigKeep): config mới RỖNG chữ không đè config có chữ; bản cũ thấy công suất mà bản mới không thì giữ cũ;
+//     bản mới ngắn hơn QUÁ NỬA bản cũ (cùng không có / cùng có công suất) thì giữ cũ. Trừ force (--key: chủ ý đọc lại): bản mới có chữ đè,
+//     nhưng bản rỗng chữ vẫn không đè. Bản mới thấy công suất mà cũ không thì luôn thắng.
+const cfgLen = (c) => String(c?.text || "").trim().length;
+const histPickConfig = (cands) => {
+  const list = (cands || []).filter(Boolean);
+  const power = list.find((c) => c.kvas && c.kvas.length);
+  if (power) return power;
+  return list.reduce((best, c) => (cfgLen(c) > (best ? cfgLen(best) : 0) ? c : best), null);
+};
+function histConfigKeep(old, cfg, { force = false } = {}) {
+  if (!cfgLen(old)) return cfg;
+  if (!cfgLen(cfg)) return old;
+  const po = !!(old.kvas && old.kvas.length), pn = !!(cfg.kvas && cfg.kvas.length);
+  if (pn && !po) return cfg;
+  if (force) return cfg;
+  if (po && !pn) return old;
+  return cfgLen(cfg) * 2 < cfgLen(old) ? old : cfg;
+}
+// Dừng cả cây tiến trình của MỘT lần chạy (Windows: taskkill /T /F theo pid của chính lần chạy đó, không theo tên → không đụng Sync hay
+// egp-edoc-agent; nơi khác: giết tiến trình). run(lệnh, đối số), killOne() tiêm vào để test.
+function killTreeOf({ pid, isWin, run, killOne }) {
+  if (isWin && pid) run("taskkill", ["/pid", String(pid), "/T", "/F"]); else killOne();
+}
 // Nguồn của config đọc từ tệp: CHỈ tệp đã cho chữ (tệp bỏ qua / quá lớn / scan không đọc được không được nêu như nguồn). texts cùng thứ tự got.
 function histFileSrc(got, texts) {
   const names = (got || []).filter((_, i) => String(texts?.[i] || "").trim());
@@ -1412,7 +1434,9 @@ function noticeReqText(notice) {
 // .genbid-histcfg.json (chỉ dùng khi bản trên web chưa có config; máy này thiếu tệp thì không mất config.text của web). Mọi trường chỉ có ở
 // bản cũ được giữ (histKeepFuller). Trả doc cần ghi, hoặc null (bản cũ đầy đủ hơn).
 function histRoundDoc(old, fresh, cfg = null, opts = {}) {
-  return histKeepFuller(old, { ...fresh, ...(cfg && !fresh.config && !old?.config ? { config: cfg } : {}) }, opts);
+  // Config máy dùng khi web chưa có config, HOẶC web chỉ có dấu "không đọc được" (chữ rỗng) mà máy có chữ (soát lần 4 N4).
+  const useCfg = cfg && !fresh.config && (!old?.config || (cfgLen(cfg) > 0 && cfgLen(old.config) === 0));
+  return histKeepFuller(old, { ...fresh, ...(useCfg ? { config: cfg } : {}) }, opts);
 }
 // .genbid-history.json (danh sách gói đã đọc) mất / máy mới: dựng lại từ bidhist trên web để lượt `history` không đọc lại cả ngàn gói.
 // docs: [{ id, data }] hoặc mảng doc. Chỉ gói có trang kết quả (url) và bước đã biết.
@@ -1635,7 +1659,7 @@ module.exports = {
   feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, FIELDS, FIELD_DEFAULT, fieldsOf, searchTermsOf, mergeFound, API_PRICE, usageUsd, spendMeter,
   sig, isDecisionFile, isGpkd, HIST_PREFIX, has, GENSET_RE, PLANT_RE, SET_RE, isGenset, vnTime, histUrl, histTender, histWinningPrice,
   POWER_RE, POWER_PAIR_RE, histNum, histPower, histNeedsConfig, CONFIG_TEXT_MAX, CONFIG_KEY, configText, setsOf,
-  histConfigOf, histPickConfig, histFileSrc, histConfigKeep, histTbmtUrl, CFG_FILE_RE, CFG_SKIP_RE, SPEC_TITLE_RE, plainVi, chapterV, specsPick, specsFinish,
+  histConfigOf, histPickConfig, histFileSrc, histConfigKeep, killTreeOf, histTbmtUrl, CFG_FILE_RE, CFG_SKIP_RE, SPEC_TITLE_RE, plainVi, chapterV, specsPick, specsFinish,
   SERVICE_RE, BUY_SET_RE, isServiceTender, AUTO_RE, isAutoTender, NOTICE_MAX, GOODS_MAX, WEBFORM_MAX, KEEP, splitSections,
   technicalOfIII, chapterRuns, trimHsmt, compact, lineOf, linesIn, headCut, noticeBody, SPEC_HIT, densestCut,
   SPECS_PART_OVERLAP, SPECS_PARTS_MAX, partsOf, SET_FIELDS, SET_POWER, setLabel, numSet, capFig, capCovers,

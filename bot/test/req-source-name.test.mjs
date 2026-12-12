@@ -22,9 +22,17 @@ test("histPickConfig: thấy công suất trước; không thì nguồn CÓ CH�
   assert.ok(power.kvas.length);
   assert.equal(P.histPickConfig([power, known]), power);
   assert.equal(P.histPickConfig([known, power]), power);
-  // Nguồn có chữ đầu tiên (tệp có chữ, không công suất) thắng chữ web cũng không công suất.
+  // Cùng không thấy công suất: lấy bản NHIỀU CHỮ NHẤT, tệp ngắn không đè chữ web dài (soát lần 4 N1).
   const fileText = P.histConfigOf("Xuất xứ: Mỹ; hãng sản xuất: Cummins", "tệp HSMT: b.pdf");
-  assert.equal(P.histPickConfig([fileText, known]), fileText);
+  assert.ok(fileText.text.length > 0 && fileText.text.length < known.text.length);
+  assert.equal(P.histPickConfig([fileText, known]), known);
+  assert.equal(P.histPickConfig([known, fileText]), known);
+  assert.equal(P.histPickConfig([fileText, null]), fileText);
+  // Bằng chữ: nguồn đứng trước.
+  const twin = { ...known, src: "khác" };
+  assert.equal(P.histPickConfig([twin, known]), twin);
+  // Thấy công suất thắng dù ngắn hơn.
+  assert.equal(P.histPickConfig([known, P.histConfigOf("Máy 100 kVA", "t")]).kvas.length > 0, true);
   assert.equal(P.histPickConfig([empty, null]), null);
   assert.equal(P.histPickConfig(null), null);
 });
@@ -33,8 +41,23 @@ test("histConfigKeep: config mới rỗng chữ không đè config đang có ch�
   const old = { text: "Xuất xứ G7", kvas: [] }, empty = { text: "  ", kvas: [], src: "không có tệp HSMT" };
   assert.equal(P.histConfigKeep(old, empty), old);
   assert.equal(P.histConfigKeep(null, empty), empty);
-  const neu = { text: "mới", kvas: [] };
+  // Bản mới có chữ, dài ngang: đè. Ngắn hơn QUÁ NỬA: giữ cũ (soát lần 4 N1).
+  const neu = { text: "Xuất xứ G7, mới", kvas: [] };
   assert.equal(P.histConfigKeep(old, neu), neu);
+  const long = { text: "x".repeat(5941), kvas: [] }, short = { text: "Số lượng: 01 bộ", kvas: [] };
+  assert.equal(P.histConfigKeep(long, short), long);
+  const half = { text: "y".repeat(2970), kvas: [] }, lessHalf = { text: "y".repeat(2971), kvas: [] };
+  assert.equal(P.histConfigKeep(long, half), long, "2970×2 < 5941: giữ cũ");
+  assert.equal(P.histConfigKeep(long, lessHalf), lessHalf, "2971×2 ≥ 5941: đè");
+  // Công suất: cũ thấy mà mới không → giữ cũ; mới thấy mà cũ không → mới thắng dù ngắn.
+  const pw = { text: "Máy 500 kVA " + "z".repeat(100), kvas: [{ v: 500, u: "kVA" }] }, noPw = { text: "z".repeat(1000), kvas: [] };
+  assert.equal(P.histConfigKeep(pw, noPw), pw);
+  assert.equal(P.histConfigKeep(noPw, pw), pw);
+  // force (--key): bản mới có chữ đè kể cả ngắn / mất công suất; bản rỗng chữ vẫn không đè.
+  assert.equal(P.histConfigKeep(long, short, { force: true }), short);
+  assert.equal(P.histConfigKeep(pw, noPw, { force: true }), noPw);
+  assert.equal(P.histConfigKeep(long, { text: "", kvas: [] }, { force: true }), long);
+  assert.equal(P.histConfigKeep(null, short), short); assert.equal(P.histConfigKeep({ text: "" }, short), short);
 });
 
 test("histFileSrc: nguồn chỉ nêu tệp đã cho chữ; tệp bỏ qua / không đọc được không được nêu", () => {
@@ -57,5 +80,5 @@ test("dây histReadConfig: chữ sẵn có / webform giữ làm phương án d�
   assert.ok(!/tệp HSMT: \$\{got\.join/.test(b), "không còn ghi tên mọi tệp đã tải");
   assert.match(b, /texts = r\.texts;/);
   assert.match(b, /else texts = got\.map\(/);
-  assert.match(body("historyConfigRound"), /config: histConfigKeep\(cur\.config, cfg\)/);
+  assert.match(body("historyConfigRound"), /config: histConfigKeep\(cur\.config, cfg, \{ force: !!key \}\)/);
 });
