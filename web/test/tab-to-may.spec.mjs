@@ -119,6 +119,8 @@ test("hồ sơ NCC: mục Tổ máy cùng bảng với tab, bảng không ghi m�
   await expect(d.locator("a, q")).toHaveCount(0);
   // Mục cũ "Tổ máy (bảng không ghi mã động cơ)" gộp vào bảng này; các mục khác của hồ sơ còn nguyên.
   await expect(page.locator("#supModels details", { hasText: "Tổ máy (bảng không ghi mã động cơ)" })).toHaveCount(0);
+  await row.scrollIntoViewIfNeeded();
+  await shot(page, "ncc-muc-to-may-may-tinh.png");
   await row.locator(".hlname").click();
   await expect(page.locator("#catBody h3")).toHaveText("SC688");
   await expect(page.locator('dd[data-tmf="power"]')).toContainText("Dự phòng (standby): 688 kVA / 550 kW");
