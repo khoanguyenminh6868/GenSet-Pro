@@ -1,0 +1,53 @@
+name: PDF dot 1 bbox
+
+# PDF đợt 1, soát 20 tờ mỗi NCC: toạ độ từng chữ (poppler pdftotext -bbox-layout) để ghép nhãn ↔ giá trị theo vị trí trên
+# trang, độc lập với cách tách bảng của xpdf. Đầu vào pdf-dot-1/soat/<id>.txt (một URL mỗi dòng), đầu ra
+# pdf-dot-1/bbox/<id>/<tên tệp>.html. KHÔNG lưu PDF / ảnh. 3 s / yêu cầu; 401 / 403 / 429 thì dừng NCC đó.
+on:
+  push:
+    branches: ['pdf-dot-1/**']
+    paths: ['pdf-dot-1/soat/**', '.github/workflows/pdf-dot-1-bbox.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pdf-dot-1-bbox-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  bbox:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: poppler
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils > /dev/null
+      - name: Toạ độ chữ
+        run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
+          for f in pdf-dot-1/soat/*.txt; do
+            id=$(basename "$f" .txt); mkdir -p "pdf-dot-1/bbox/$id"
+            while read -r url; do
+              [ -z "$url" ] && continue
+              name=$(basename "${url%%\?*}" .pdf); name=$(printf '%b' "${name//%/\\x}")
+              [ -s "pdf-dot-1/bbox/$id/$name.html" ] && continue
+              code=$(curl -sS -L -A "$UA" -o /tmp/s.pdf -w '%{http_code}' "$url" || echo 000)
+              sleep 3
+              case "$code" in 401|403|429) echo "HTTP $code $url: dừng $id"; break;; esac
+              [ "$code" = 200 ] && head -c 5 /tmp/s.pdf | grep -q '%PDF-' || { echo "bỏ $code $url"; continue; }
+              pdftotext -bbox-layout -enc UTF-8 /tmp/s.pdf "pdf-dot-1/bbox/$id/$name.html" || echo "lỗi tách $url"
+            done < "$f"
+          done
+          rm -f /tmp/s.pdf
+      - name: Ghi về nhánh
+        if: always()
+        run: |
+          git config user.name "genbid-pdf[bot]"
+          git config user.email "genbid-pdf@users.noreply.github.com"
+          git add pdf-dot-1/bbox
+          git diff --cached --quiet && { echo "Không có gì mới."; exit 0; }
+          git commit -q -m "PDF đợt 1: toạ độ chữ 20 tờ soát mỗi NCC [skip ci]"
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep $((i * 9)); done
+          exit 1
