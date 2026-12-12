@@ -1,0 +1,54 @@
+lượt	cỡ	Hz HSMT	xuất xứ HSMT	vào/ra	NCC	động cơ	tổ máy keypower	mức công suất (prime kW/kVA | standby)	Hz bản ghi	prime/cỡ	Hz	trang nguồn	hạng	hạng 1 đổi
+IB2200006257#1	5kVA	50	all	VÀO	keypower	D905-E2BG (Kubota)	KP-K7P	5.6/7 | 6/7.5	50	1.40	khớp	n207	24	
+IB2200029975#0	20kVA	50	all	VÀO	keypower	V2403-E2BG (Kubota)	KP-K20P	16/20 | 18/22.5	50	1.00	khớp	n398	24	
+IB2200066148#1	5kVA	∅	all	VÀO	keypower	L3E (không hãng)	KP-MB7P	5.4/6.8 | 6/7.5	50	1.36	HSMT không ghi Hz	n132	25	
+IB2300046353#1	20kVA	50	all	VÀO	keypower	S4Q2 (không hãng)	KP-MB20P	16/20 | 17.6/22	50	1.00	khớp	n215	2	
+IB2300102941#1	20kVA	50	all	VÀO	keypower	S4Q2 (không hãng)	KP-MB20P	16/20 | 17.6/22	50	1.00	khớp	n215	2	
+IB2300116904#0	8kVA	50	all	VÀO	keypower	KDW 1003 (không hãng)	KP-KL8P	6.4/8 | 7/8.8	50	1.00	khớp	n134	18	
+IB2300130364#0	5kVA	50	all	VÀO	keypower	D905-E2BG (Kubota)	KP-K7P	5.6/7 | 6/7.5	50	1.40	khớp	n207	24	
+IB2300236743#0	10kVA	50	g7	VÀO	keypower	S4L2 (không hãng)	KP-MB14P	11.2/14 | 12.3/15.4	50	1.40	khớp	n192	27	
+IB2300236743#0	10kVA	50	g7	VÀO	keypower	KDW 1404 (không hãng)	KP-KL13P	10.4/13 | 11.2/14	50	1.30	khớp	n171	30	
+IB2300236743#1	18kVA	50	g7	VÀO	keypower	S4Q2 (không hãng)	KP-MB20P	16/20 | 17.6/22	50	1.11	khớp	n215	25	
+IB2300245556#1	10.5kVA	50	all	VÀO	keypower	S4L2 (không hãng)	KP-MB14P	11.2/14 | 12.3/15.4	50	1.33	khớp	n192	2	
+IB2300245556#2	12.5kVA	50	all	VÀO	keypower	S4L2 (không hãng)	KP-MB14P	11.2/14 | 12.3/15.4	50	1.12	khớp	n192	1	CÓ
+IB2300245748#1	10kVA	50	all	VÀO	keypower	S4L2 (không hãng)	KP-MB14P	11.2/14 | 12.3/15.4	50	1.40	khớp	n192	2	
+IB2300245748#2	12kVA	50	all	VÀO	keypower	S4L2 (không hãng)	KP-MB14P	11.2/14 | 12.3/15.4	50	1.17	khớp	n192	1	CÓ
+IB2300249535#0	5kVA	50	all	VÀO	keypower	D905-E2BG (Kubota)	KP-K7P	5.6/7 | 6/7.5	50	1.40	khớp	n207	24	
+IB2300320688#0	5.5kVA	50	all	VÀO	keypower	3TNM68-GGE (Yanmar)	KP-Y6P	5/6 | 5.5/6.8	50	1.09	khớp	n186	19	
+IB2300320688#0	5.5kVA	50	all	VÀO	keypower	D905-E2BG (Kubota)	KP-K7P	5.6/7 | 6/7.5	50	1.27	khớp	n207	25	
+IB2300337008#0	5.6kVA	∅	all	VÀO	keypower	3TNM68-GGE (Yanmar)	KP-Y6P	5/6 | 5.5/6.8	50	1.07	HSMT không ghi Hz	n186	17	
+IB2300337008#0	5.6kVA	∅	all	VÀO	keypower	D905-E2BG (Kubota)	KP-K7P	5.6/7 | 6/7.5	50	1.25	HSMT không ghi Hz	n207	24	
+IB2300337008#0	5.6kVA	∅	all	VÀO	keypower	L3E (không hãng)	KP-MB7P	5.4/6.8 | 6/7.5	50	1.21	HSMT không ghi Hz	n132	30	
+IB2400060910#0	40kVA	50	g7eu	VÀO	keypower	KDI 2504TCR (không hãng)	KP-KL46P	36.8/46 | 40/50	50	1.15	khớp	n254	30	
+IB2400100405#0	2500kVA	50	all	VÀO	keypower	QSK60-G8 (Cummins)	KP-C2250P	1800/2250 | 2000/2500	50	0.90	khớp	n689	6	
+IB2400125924#1	12.5kVA	50	all	VÀO	keypower	S4L2 (không hãng)	KP-MB14P	11.2/14 | 12.3/15.4	50	1.12	khớp	n192	1	CÓ
+IB2400183966#0	5.1kVA	∅	all	VÀO	keypower	3TNM68-GGE (Yanmar)	KP-Y6P	5/6 | 5.5/6.8	50	1.18	HSMT không ghi Hz	n186	17	
+IB2400183966#0	5.1kVA	∅	all	VÀO	keypower	D905-E2BG (Kubota)	KP-K7P	5.6/7 | 6/7.5	50	1.37	HSMT không ghi Hz	n207	23	
+IB2400186078#0	6kVA	50	g7eu	VÀO	keypower	3TNM68-GGE (Yanmar)	KP-Y6P	5/6 | 5.5/6.8	50	1.00	khớp	n186	27	
+IB2400186078#1	12kVA	50	g7eu	VÀO	keypower	S4L2 (không hãng)	KP-MB14P	11.2/14 | 12.3/15.4	50	1.17	khớp	n192	1	CÓ
+IB2400215103#0	5kVA	∅	all	VÀO	keypower	D905-E2BG (Kubota)	KP-K7P	5.6/7 | 6/7.5	50	1.40	HSMT không ghi Hz	n207	22	
+IB2400224420#0	12kVA	50	all	VÀO	keypower	S4L2 (không hãng)	KP-MB14P	11.2/14 | 12.3/15.4	50	1.17	khớp	n192	27	
+IB2400362458#0	60kVA	50	g7eu	VÀO	keypower	4M10G70/5 (Baudouin)	KP-B60P	48/60 | 52/65	50	1.00	khớp	n10023	28	
+IB2400384429#0	5.5kVA	∅	all	VÀO	keypower	3TNM68-GGE (Yanmar)	KP-Y6P	5/6 | 5.5/6.8	50	1.09	HSMT không ghi Hz	n186	7	
+IB2400384429#0	5.5kVA	∅	all	VÀO	keypower	L3E (không hãng)	KP-MB7P	5.4/6.8 | 6/7.5	50	1.24	HSMT không ghi Hz	n132	11	
+IB2400427929#1	20kVA	50	g7eu	VÀO	keypower	S4Q2 (không hãng)	KP-MB20P	16/20 | 17.6/22	50	1.00	khớp	n215	28	
+IB2400427929#2	30kVA	50	g7eu	VÀO	keypower	S4S (không hãng)	KP-MB30P	24/30 | 26.4/33	50	1.00	khớp	n235	27	
+IB2400427929#2	30kVA	50	g7eu	VÀO	keypower	KDI 2504TM (không hãng)	KP-KL39P	31.2/39 | 34.4/43	50	1.30	khớp	n236	30	
+IB2400440445#0	15kVA	50	all	VÀO	keypower	S4Q2 (không hãng)	KP-MB20P	16/20 | 17.6/22	50	1.33	khớp	n215	14	
+IB2400440704#0	5kVA	50	all	VÀO	keypower	D905-E2BG (Kubota)	KP-K7P	5.6/7 | 6/7.5	50	1.40	khớp	n207	24	
+IB2400495407#0	60kVA	50	g7eu	VÀO	keypower	4M10G70/5 (Baudouin)	KP-B60P	48/60 | 52/65	50	1.00	khớp	n10023	28	
+IB2400508791#0	7kVA	50	g20	VÀO	keypower	KDW 1003 (không hãng)	KP-KL8P	6.4/8 | 7/8.8	50	1.14	khớp	n134	29	
+IB2400508791#0	7kVA	50	g20	VÀO	keypower	D905-E2BG (Kubota)	KP-K7P	5.6/7 | 6/7.5	50	1.00	khớp	n207	30	
+IB2400508791#1	11kVA	50	g20	VÀO	keypower	S4L2 (không hãng)	KP-MB14P	11.2/14 | 12.3/15.4	50	1.27	khớp	n192	27	
+IB2400508791#1	11kVA	50	g20	VÀO	keypower	KDW 1404 (không hãng)	KP-KL13P	10.4/13 | 11.2/14	50	1.18	khớp	n171	29	
+IB2400513782#0	12.5kVA	50	g7	VÀO	keypower	D1803-E2BG (Kubota)	KP-K15P	12/15 | 14.4/18	50	1.20	khớp	n342	30	
+IB2500084609#0	15kVA	50	g7	VÀO	keypower	V2403-E2BG (Kubota)	KP-K20P	16/20 | 18/22.5	50	1.33	khớp	n398	17	
+IB2500144659#0	6.5kVA	∅	all	VÀO	keypower	3TNM74F-NGGE (Yanmar)	KPX-Y8P	6.4/8 | 7.2/9	60	1.23	HSMT không ghi Hz	n413	17	
+IB2500144659#0	6.5kVA	∅	all	VÀO	keypower	3TNV80F-NGGE (Yanmar)	KPX-Y9P	7.2/9 | 8/10	60	1.38	HSMT không ghi Hz	n427	18	
+IB2500144659#0	6.5kVA	∅	all	VÀO	keypower	L3E (không hãng)	KP-MB7P	5.4/6.8 | 6/7.5	50	1.05	HSMT không ghi Hz	n132	20	
+IB2500271331#0	12kVA	∅	all	VÀO	keypower	S4L2 (không hãng)	KP-MB14P	11.2/14 | 12.3/15.4	50	1.17	HSMT không ghi Hz	n192	1	CÓ
+IB2500271331#1	30kVA	∅	all	VÀO	keypower	S4S (không hãng)	KP-MB30P	24/30 | 26.4/33	50	1.00	HSMT không ghi Hz	n235	4	
+IB2500416364#0	8.5kVA	∅	g7	VÀO	keypower	KDW 1003 (không hãng)	KPX-KL9P	7.2/9 | 8/10	60	1.06	HSMT không ghi Hz	n191	21	
+IB2500416364#0	8.5kVA	∅	g7	VÀO	keypower	D1105-E2BG (Kubota)	KP-K9P	7.2/9 | 8/10	50	1.06	HSMT không ghi Hz	n284	23	
+IB2600350338#0	20kVA	50	g7eu	VÀO	keypower	S4Q2 (không hãng)	KP-MB20P	16/20 | 17.6/22	50	1.00	khớp	n215	29	
+IB2600434462#0	12kVA	50	all	VÀO	keypower	S4L2 (không hãng)	KP-MB14P	11.2/14 | 12.3/15.4	50	1.17	khớp	n192	1	CÓ
