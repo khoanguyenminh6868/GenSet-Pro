@@ -1,0 +1,78 @@
+{
+ "id": "hd-hyundai-heavy",
+ "at": "2026-12-12T15:57:13.919Z",
+ "sites": [
+  "https://www.hd-hhi.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.hd-hhi.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 3,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://hd-hhi.com/resources/front/assets/file/210K001.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6541302
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://hd-hhi.com/resources/front/assets/file/210K001.pdf",
+   "kind": "khac",
+   "from": "https://hd-hhi.com/kr/business/marine-energy",
+   "size": 6541302,
+   "pages": 2,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 19.3 (Macintosh)",
+   "fonts": 7,
+   "chars": 5432,
+   "perPage": 2716,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "dimensions"
+   ],
+   "layout": {
+    "keys": [
+     "gov",
+     "dims"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 3
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

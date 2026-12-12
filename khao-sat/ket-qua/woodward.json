@@ -1,0 +1,414 @@
+{
+ "id": "woodward",
+ "at": "2026-12-12T15:58:32.691Z",
+ "sites": [
+  "https://www.woodward.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.woodward.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 3,
+   "fetched": 42,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.woodward.com/wp-content/uploads/sites/2/2025/11/General_Conditions_of_Sale_WLO_English.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 250377
+  },
+  {
+   "url": "https://www.woodward.com/wp-content/uploads/sites/2/2025/11/Allg_Verkaufsbedingungen_WLO_Deutsch.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 251803
+  },
+  {
+   "url": "https://www.woodward.com/wp-content/uploads/sites/2/2024/09/General-Conditions-of-SaleWoodward-LOrange-China201810ENCN.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 296043
+  },
+  {
+   "url": "https://www.woodward.com/wp-content/uploads/sites/2/2024/09/Fluid-Terms-Conditions-of-Sale.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 269571
+  },
+  {
+   "url": "https://www.woodward.com/wp-content/uploads/sites/2/2024/09/WLO-BEDARFSSPEKTRUM.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 230353
+  },
+  {
+   "url": "https://www.woodward.com/wp-content/uploads/sites/2/2024/09/Anzahlungsbuergschaft.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 198199
+  },
+  {
+   "url": "https://www.woodward.com/wp-content/uploads/sites/2/2024/09/Gewaehrleistungsbuergschaft.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 197873
+  },
+  {
+   "url": "https://www.woodward.com/wp-content/uploads/sites/2/2025/11/LON-197EN.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 97595
+  },
+  {
+   "url": "https://www.woodward.com/wp-content/uploads/sites/2/2025/11/LON-197.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 101339
+  },
+  {
+   "url": "https://www.woodward.com/wp-content/uploads/sites/2/2024/10/Manual-Deburring-Guide-Leitfaden-Manuelle-Entgratung.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 296782
+  },
+  {
+   "url": "https://www.woodward.com/wp-content/uploads/sites/2/2026/08/WLO-Reklamationsmanagement-deutsch.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 354099
+  },
+  {
+   "url": "https://www.woodward.com/wp-content/uploads/sites/2/2026/08/WLO-Reklamationsmanagement-english.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 345905
+  },
+  {
+   "url": "https://www.woodward.com/wp-content/uploads/sites/2/2024/09/Reklamationsmanagement_-_Questionnaire_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 436744
+  },
+  {
+   "url": "https://www.woodward.com/wp-content/uploads/sites/2/2024/09/Claim-Questionnaire.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1118506
+  },
+  {
+   "url": "https://www.woodward.com/wp-content/uploads/sites/2/2024/09/2021-Woodward-LOrange-Integrierte-Politik.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 488094
+  },
+  {
+   "url": "https://www.woodward.com/wp-content/uploads/sites/2/2024/09/Quality-_-12-01-Woodward-Quality-Policy-rev-07-12-2018.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 203333
+  },
+  {
+   "url": "https://www.woodward.com/wp-content/uploads/sites/2/2024/09/EHS-Policy-Statement-Blankenship-and-Cromwell-28MAR2023.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 354028
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2024/09/W-SOGAV-EN-_-WEB.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1183026
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2024/09/W-SOGAV-1118-EN-_-WEB.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 956641
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2025/05/Heavy-Duty-Gas-Turbine-Electric-Valve-Conversion-Brochure_FINAL_May14th2025.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 11286383
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2024/09/W-LECM-EN-_-WEB.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1081258
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2024/09/W-CR-LECM-CN-_-WEB.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 575812
+  },
+  {
+   "url": "https://digitalassets.woodward.com/asset/225d126a-b4ce-4cfa-a8d2-910d1bcda907/W_Engine_Tecjet_Brochure_51462.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1461610
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2025/11/B37944_F.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2754183
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2025/05/B45027_A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2402349
+  },
+  {
+   "url": "https://wss.woodward.com/manuals/PGC/easYgen-3000XT_series/easYgen-3400XT-3500XT-P2/01_Technical_Manuals/B37581_TM_easYgen-3400-3500-XT-P2_N.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "robots"
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2025/04/Power-Management_Application-Guide.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5319755
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2025/04/Easygen-Brochure-Ver-10-3.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 7576377
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2024/09/W-HPDF-EN-_-WEB.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 680312
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2024/09/WL-Development-EN-_-WEB.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1066571
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2024/09/WL-PLN-EN-_-WEB.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 723839
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2024/09/WL-Common-rail-EN-_-WEB.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 852752
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2024/09/W-Valves-and-actuation-EN-_-WEB.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 955464
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2024/08/03433_C.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 788841
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2024/08/26640_A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2662349
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2024/08/26612_C.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1608404
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2024/08/03376_D.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 229352
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2024/08/03455_-.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 243944
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2025/02/B37951_B.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1104030
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2024/08/B37913_C.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 773618
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2024/08/37661_NEW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 803521
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2024/08/37665_NEW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 792088
+  }
+ ],
+ "probes": 7,
+ "samples": [
+  {
+   "url": "https://www.woodward.com/wp-content/uploads/sites/2/2024/09/WLO-BEDARFSSPEKTRUM.pdf",
+   "kind": "to-may",
+   "from": "https://www.woodward.com/about/downloads-supplier-portal/",
+   "size": 230353,
+   "pages": 2,
+   "producer": "Microsoft® PowerPoint® 2010",
+   "creator": "Microsoft® PowerPoint® 2010",
+   "fonts": 3,
+   "chars": 2731,
+   "perPage": 1366,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "bearing"
+    ],
+    "producer": "Microsoft® PowerPoint®",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.woodward.com/wp-content/uploads/sites/2/2024/09/Quality-_-12-01-Woodward-Quality-Policy-rev-07-12-2018.pdf",
+   "kind": "to-may",
+   "from": "https://www.woodward.com/about/downloads-supplier-portal/",
+   "size": 203333,
+   "pages": 1,
+   "producer": "Microsoft® Word 2013",
+   "creator": "Microsoft® Word 2013",
+   "fonts": 5,
+   "chars": 762,
+   "perPage": 762,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Microsoft® Word",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.woodward.com/wp-content/uploads/sites/2/2025/11/General_Conditions_of_Sale_WLO_English.pdf",
+   "kind": "catalogue",
+   "from": "https://www.woodward.com/about/downloads-supplier-portal/",
+   "size": 250377,
+   "pages": 3,
+   "producer": "Microsoft® Word 2010",
+   "creator": "Microsoft® Word 2010",
+   "fonts": 5,
+   "chars": 18617,
+   "perPage": 6206,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "dimensions",
+    "weight",
+    "fuel_100",
+    "made_in"
+   ],
+   "layout": {
+    "keys": [],
+    "producer": "Microsoft® Word",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 45
+ },
+ "refusals": [],
+ "robotsSkipped": 7,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 7,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

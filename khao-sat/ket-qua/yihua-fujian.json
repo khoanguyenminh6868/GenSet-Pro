@@ -1,0 +1,170 @@
+{
+ "id": "yihua-fujian",
+ "at": "2026-12-12T14:42:21.148Z",
+ "sites": [
+  "https://www.yihua-genset.com/"
+ ],
+ "models": 2,
+ "have": {
+  "model": 2,
+  "power": 2,
+  "frequency": 1,
+  "voltage": 1,
+  "power_factor": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.yihua-genset.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 60,
+   "left": 206,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 18,
+ "productPagesMatched": 1,
+ "ourModelsOnWeb": 1,
+ "tablePages": 7,
+ "pdf": [
+  {
+   "url": "https://images.51microshop.com/15859/Catalogue-Fujian_Yihua_Gen_Sets.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.yihua-genset.com/1000kva-open-type-diesel-generator-set-Cumm-insOEM-factory-with-stamford-p5525600.html",
+   "name": "Open Type Diesel Generator Set Cummins(OEM factory) with Stamford Alternator",
+   "rows": 2,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "brand",
+    "power",
+    "phases",
+    "ambient",
+    "breaker",
+    "battery",
+    "weight",
+    "voltage",
+    "frequency",
+    "overload",
+    "standards",
+    "fuel_100",
+    "power_factor",
+    "noise",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://www.yihua-genset.com/50kw-65-625kVA-Silent-Fawde-Xichai-Electric-Diesel-Generator-p5544959.html",
+   "name": "50kw 62.5kVA Silent Fawde Xichai Electric Diesel Generator Power Range 10-300kW",
+   "rows": 16,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "brand",
+    "standards",
+    "voltage",
+    "frequency",
+    "phases",
+    "tank",
+    "current",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://www.yihua-genset.com/16kw20kVA-Soundproof-Silent-Diesel-Generator-with-EPA-Yanmar-and-Stamford-p5544573.html",
+   "name": "Yanmar with Stamford Soundproof Silent Diesel Generator",
+   "rows": 16,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "brand",
+    "power",
+    "standards",
+    "voltage",
+    "frequency",
+    "phases",
+    "tank",
+    "fuel_100",
+    "noise",
+    "weight",
+    "breaker",
+    "battery",
+    "made_in",
+    "current"
+   ]
+  }
+ ],
+ "status": {
+  "200": 63,
+  "404": 1
+ },
+ "refusals": [
+  {
+   "url": "https://www.yihua-genset.com/member",
+   "why": "đăng nhập"
+  },
+  {
+   "url": "https://www.yihua-genset.com/mycoupon",
+   "why": "đăng nhập"
+  },
+  {
+   "url": "https://www.yihua-genset.com/mymessage",
+   "why": "đăng nhập"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 11,
+ "webNewExamples": [
+  "STC3",
+  "STC5",
+  "STC75",
+  "STC10",
+  "STC12",
+  "STC15",
+  "STC20",
+  "STC24",
+  "STC30",
+  "STC40",
+  "STC50"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 18,
+  "brand": 18,
+  "power": 18,
+  "phases": 18,
+  "ambient": 2,
+  "breaker": 3,
+  "battery": 2,
+  "weight": 5,
+  "voltage": 18,
+  "frequency": 18,
+  "overload": 1,
+  "standards": 14,
+  "fuel_100": 3,
+  "power_factor": 4,
+  "noise": 8,
+  "made_in": 18,
+  "tank": 15,
+  "current": 12,
+  "fuel": 1,
+  "dimensions": 2,
+  "load_step": 1
+ },
+ "stopped": true,
+ "minutes": 2,
+ "done": true
+}
