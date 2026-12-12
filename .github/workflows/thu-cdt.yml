@@ -1,0 +1,32 @@
+name: thu-cdt (nhánh thử, không merge)
+
+# Đọc MẪU vài chủ đầu tư trên trang công khai muasamcong để biết cấu trúc trang (PR B màn Chủ đầu tư, điều phối 12/12/2026).
+# Chỉ đọc, không ghi Supabase, không secret. Chỉ chạy khi push nhánh này.
+on:
+  push:
+    branches: ['claude/thu-cdt-muasamcong']
+
+permissions:
+  contents: read
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OUT: out
+      DELAY: '6'
+      NAMES: 'Cục Dự trữ Nhà nước|Bệnh viện Mắt Huế|0100109106|Kho bạc Nhà nước'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm i --no-save playwright@1.48.2 && npx playwright install --with-deps chromium
+      - run: xvfb-run -a node thu-cdt/sample.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: thu-cdt
+          path: out
+          retention-days: 1
