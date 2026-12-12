@@ -2694,8 +2694,7 @@ function biddersHtml(t) {
   const hb = state.bidders[t._key] ? histBidders(t._key) : null, digits = (v) => String(v || "").replace(/\D/g, "");
   const goodsOf = (x) => x.goods || (x.won && hb?.list.find((y) => y.goods && digits(y.taxCode) === digits(x.taxCode))?.goods) || null;
   const num = (v) => (v == null || isNaN(v) ? "" : Number(v).toLocaleString("vi-VN"));
-  const body = list.length ? h`<div class="tablewrap"><table class="bdtbl"><thead><tr><th>#</th><th>Nhà thầu</th><th>MST</th><th>Giá dự thầu</th></tr></thead><tbody>${raw(list.map((x, i) => h`<tr class="${OUR_RE.test(x.name || "") ? "us" : ""}"><td class="num c-rk">${x.rank ?? i + 1}</td><td><span class="rk">${x.rank ?? i + 1}. </span>${raw(bdNameLink(x))}${raw(x.won ? ' <span class="chip ok">Trúng thầu</span>' : "")}${raw(x.note ? h`<div class="src">${x.note}</div>` : "")}${raw(goodsOf(x) ? bdGoodsHtml(goodsOf(x)) : "")}</td><td class="num" data-l="MST">${x.taxCode || ""}</td><td class="num" data-l="Giá dự thầu">${num(x.priceAfterDiscount ?? x.bidPrice)}</td></tr>`).join(""))}</tbody></table></div>
-    <div class="muted small">${list.length} nhà thầu${n && n !== list.length ? ` (muasamcong ghi ${n} nhà thầu dự thầu)` : ""} · đọc từ ${b.source || "biên bản mở thầu"} lúc ${fmtDate(b.at)}</div>`
+  const body = list.length ? h`<div class="tablewrap"><table class="bdtbl"><thead><tr><th>#</th><th>Nhà thầu</th><th>MST</th><th>Giá dự thầu</th></tr></thead><tbody>${raw(list.map((x, i) => h`<tr class="${OUR_RE.test(x.name || "") ? "us" : ""}"><td class="num c-rk">${x.rank ?? i + 1}</td><td><span class="rk">${x.rank ?? i + 1}. </span>${raw(bdNameLink(x))}${raw(x.won ? ' <span class="chip ok">Trúng thầu</span>' : "")}${raw(x.note ? h`<div class="src">${x.note}</div>` : "")}${raw(goodsOf(x) ? bdGoodsHtml(goodsOf(x)) : "")}</td><td class="num" data-l="MST">${x.taxCode || ""}</td><td class="num" data-l="Giá dự thầu">${num(x.priceAfterDiscount ?? x.bidPrice)}</td></tr>`).join(""))}</tbody></table></div>`
     : h`<div class="muted small">Chưa có biên bản mở thầu${n ? ` (muasamcong ghi ${n} nhà thầu dự thầu)` : ""}.</div>`;
   // Before muasamcong posts the result the list is only the bid-opening minutes: say so, so the lowest price is not read as
   // the winner (Khoa, 2026-11-11).
@@ -2705,15 +2704,20 @@ function biddersHtml(t) {
 }
 // Báo cáo đánh giá E-HSDT (BCĐG) of a tender we bid on: the worker keeps the file in the private bucket "bcdg" (api/bcdg.js) and
 // bcdg/<TBMT> holds the list and `reason`, the lines of the report around our name ("" when none was found; no AI, Khoa 2026-11-12).
+// The decision approving the result (quyết định phê duyệt KQLCNT, Khoa 12/12/2026) is in the same list, with kind "decision".
 function bcdgHtml(key) {
-  const d = state.bcdg?.[key], all = d?.files || [], files = all.filter((f) => f.path);
+  const d = state.bcdg?.[key], isDec = (f) => f.kind === "decision", all = (d?.files || []).filter((f) => !isDec(f)), files = all.filter((f) => f.path);
   if (!d) return "";
   const mb = (n) => (n >= 1048576 ? (n / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(n / 1024)) + " KB");
   // The file name is a source: only its size and number are shown, the name goes with SHOW_SRC.
-  const rows = files.map((f, i) => h`<button class="btn sm" data-bcdg="${f.path}" data-name="${f.name}" ${raw(SHOW_SRC ? h`title="${f.name}"` : "")} style="display:inline-flex;align-items:center;gap:6px">${raw(/\.pdf$/i.test(f.name || "") ? PDF_SVG : "")}Tải báo cáo đánh giá${files.length > 1 ? " " + (i + 1) : ""} · ${mb(f.size || 0)}</button>`).join(" ");
-  const big = all.filter((f) => f.skipped).map((f) => h`<span class="muted small">${SHOW_SRC ? f.name + ": " : ""}${f.skipped}</span>`).join(" ");
+  const btns = (list, label) => list.map((f, i) => h`<button class="btn sm" data-bcdg="${f.path}" data-name="${f.name}" ${raw(SHOW_SRC ? h`title="${f.name}"` : "")} style="display:inline-flex;align-items:center;gap:6px">${raw(/\.pdf$/i.test(f.name || "") ? PDF_SVG : "")}${label}${list.length > 1 ? " " + (i + 1) : ""} · ${mb(f.size || 0)}</button>`).join(" ");
+  const bigs = (list) => list.filter((f) => f.skipped).map((f) => h`<span class="muted small">${SHOW_SRC ? f.name + ": " : ""}${f.skipped}</span>`).join(" ");
+  const line = (title, html) => h`<div class="row" style="flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px"><b class="small">${title}</b> ${raw(html)}</div>`;
+  const rows = btns(files, "Tải báo cáo đánh giá"), big = bigs(all);
+  const decs = d.files?.filter(isDec) || [], decHtml = [btns(decs.filter((f) => f.path), "Tải quyết định phê duyệt"), bigs(decs)].filter(Boolean).join(" ");
+  const dec = decHtml ? line("Quyết định phê duyệt KQLCNT", decHtml) : "";
   // Nothing in the store: the worker is still trying, or gave up.
-  if (!files.length && !big) return d.error ? h`<div class="muted small" style="margin-top:10px">${d.giveUp ? "Chưa lấy được báo cáo đánh giá E-HSDT (đã thử nhiều lần, mở trên muasamcong để xem)." : "Đang lấy báo cáo đánh giá E-HSDT."}</div>` : "";
+  if (!files.length && !big) return (d.error ? h`<div class="muted small" style="margin-top:10px">${d.giveUp ? "Chưa lấy được báo cáo đánh giá E-HSDT (đã thử nhiều lần, mở trên muasamcong để xem)." : "Đang lấy báo cáo đánh giá E-HSDT."}</div>` : "") + dec;
   const part = d.error && !d.giveUp ? h`<div class="muted small">Còn tệp chưa lấy được, bot sẽ thử lại.</div>` : "";
   // d.verdict (bot, Khoa 2026-11-12): "fail" = our part of the report says we did not pass, "pass" = we passed every step (then the
   // text is only the clarification of the E-HSDT, if any), "" or missing (old documents) = not known: shown as before.
@@ -2722,8 +2726,8 @@ function bcdgHtml(key) {
   const why = d.verdict === "pass"
     ? h`<div class="small" style="margin-top:6px">Đạt các bước đánh giá</div>${raw(d.reason ? h`<details class="bcdgwhy"><summary class="small">Nội dung làm rõ E-HSDT${scanNote}</summary>${raw(body(d.reason))}</details>` : "")}`
     : d.reason ? h`<details class="bcdgwhy" open><summary class="small">${d.verdict === "fail" ? "Lý do không đạt (trích báo cáo đánh giá)" : "Trích báo cáo đánh giá"}${scanNote}</summary>${raw(body(d.reason))}</details>`
-    : files.length ? h`<div class="muted small">Chưa trích được lý do từ báo cáo${d.scan ? " (bản scan)" : ""}, mở tệp để xem.</div>` : "";
-  return h`<div class="bcdg" style="margin-top:10px"><div class="row" style="flex-wrap:wrap;gap:6px;align-items:center"><b class="small">Báo cáo đánh giá E-HSDT</b> ${raw(rows)} ${raw(big)}</div>${raw(part)}${raw(why)}</div>`;
+    : "";
+  return h`<div class="bcdg">${raw(line("Báo cáo đánh giá E-HSDT", rows + " " + big))}${raw(part)}${raw(why)}${raw(dec)}</div>`;
 }
 async function openBcdgFile(path, name) {
   if (!window.genbidFetch) return;

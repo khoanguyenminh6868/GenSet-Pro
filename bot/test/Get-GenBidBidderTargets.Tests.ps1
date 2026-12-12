@@ -166,14 +166,19 @@ Describe 'Get-GenBidBidderTargets.ps1' {
             Assert-Eq (Keys $r) ''
         }
         It 'đã có bcdg thành công thì thôi' {
-            $r = Run-Targets @{ Feed = @(); Bidders = @((Doc 'B1' (Bid @('4101623015')))); Bcdg = @((Doc 'B1' @{ at = (Iso 1) })) }
+            $r = Run-Targets @{ Feed = @(); Bidders = @((Doc 'B1' (Bid @('4101623015')))); Bcdg = @((Doc 'B1' @{ at = (Iso 1); decisionDone = $true })) }
             Assert-Eq (Keys $r) ''
+        }
+        It 'bcdg ghi trước khi có quyết định phê duyệt KQLCNT (thiếu decisionDone): lấy bù, kể cả gói đã giveUp; đang lỗi thì vẫn chờ giờ thử lại' {
+            $r = Run-Targets @{ Feed = @(); Bidders = @('D1', 'D2', 'D3' | ForEach-Object { Doc $_ (Bid @('4101623015')) })
+                Bcdg = @((Doc 'D1' @{ at = (Iso 1) }), (Doc 'D2' @{ error = 'x'; tries = 3; at = (Iso 1); giveUp = $true }), (Doc 'D3' @{ error = 'x'; tries = 1; at = (Iso 0.5) })) }
+            Assert-Eq (Keys $r) 'D1,D2'
         }
         It 'lần lấy trước lỗi: thử lại sau 1 giờ (lần lỗi 1); lỗi lần 2 chờ 6 giờ; giveUp thì bỏ' {
             $r = Run-Targets @{ Feed = @(); Bidders = @('E1a', 'E1b', 'E2a', 'E2b', 'GU' | ForEach-Object { Doc $_ (Bid @('4101623015')) })
                 Bcdg = @((Doc 'E1a' @{ error = 'x'; tries = 1; at = (Iso 2) }), (Doc 'E1b' @{ error = 'x'; tries = 1; at = (Iso 0.5) }),
                          (Doc 'E2a' @{ error = 'x'; tries = 2; at = (Iso 4) }), (Doc 'E2b' @{ error = 'x'; tries = 2; at = (Iso 7) }),
-                         (Doc 'GU' @{ error = 'x'; tries = 3; at = (Iso 99); giveUp = $true })) }
+                         (Doc 'GU' @{ error = 'x'; tries = 3; at = (Iso 99); giveUp = $true; decisionDone = $true })) }
             Assert-Eq (Keys $r) 'E1a,E2b'
         }
         It '-BcdgMax giới hạn số gói lấy báo cáo; 0 thì tắt hẳn' {
