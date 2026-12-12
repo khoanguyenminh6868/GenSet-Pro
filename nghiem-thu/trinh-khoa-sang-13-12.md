@@ -21,6 +21,8 @@ Khoa 12/12 ~23:15: đi ngủ, điều phối làm tiếp việc còn lại / ch�
    a. Câu cho CHỌN, vd. IB2500287209 "một trong bốn tổ hợp: cùng thương hiệu với tổ máy; động cơ G7 + đầu phát cùng thương hiệu…", IB2600511196 "cùng một hãng hoặc cấu hình được nhà sản xuất xác nhận đồng bộ": đề xuất KHÔNG coi là đòi đồng bộ (đang làm vậy).
    b. Một dòng có cả "thương hiệu G7" và "xuất xứ ASEAN" (IB2500553750, IB2500084609, IB2500211376, IB2500386628): nay bỏ cả dòng. Đề xuất: lấy thương hiệu G7 làm điều kiện, bỏ phần xuất xứ ASEAN.
    c. Gói nhiều phần cùng cỡ, mỗi phần đòi khác nhau (IB2400592848: máy diesel 8,5 kVA đòi G7, máy xăng 8,5 kVA cho G20 + đồng bộ): nay áp chung. Đề xuất: đọc riêng từng phần.
+5. kingway KGD250B (trang 117): nhiên liệu đang để trống theo anh quyết 20–22/11, nên Gợi ý coi là máy dầu (51 lượt gói có nó ngoài top 30). Nay thấy chính bảng trang đó ghi "Fuel | Biogas". Đề xuất: ghi là máy khí để không lọt vào Gợi ý.
+6. taylor TM25 / TM50 / TM80: công suất web ghi cao hơn cùng động cơ ở NCC khác (TM25 25 kW ↔ 20–22 kW), có thể là mức 60 Hz mà trang không ghi. TM25 đang đứng hạng 11 ở IB2500001551. Đề xuất: đưa cả ba vào "cần xác nhận" tới khi có tờ thông số ghi tần số.
 (Các câu khác Khoa đã trả lời 13/12 ~00:25, ghi ở sổ.)
 
 ## Cần Khoa tự làm
@@ -49,3 +51,7 @@ Khoa 12/12 ~23:15: đi ngủ, điều phối làm tiếp việc còn lại / ch�
 - #1529 và #1534 đã merge: đọc câu đồng bộ theo từng bộ phận (gồm ba gói anh chốt), động cơ và đầu phát đòi nước khác nhau thì tách riêng.
 - #1540 đã merge: trình cào hỏi đúng địa chỉ trang; đang cào lại Xingguang.
 - Keypower: soát lại 266 ô công suất của 133 tờ đầu, 0 sai; lượt 4 thêm 42 tờ, 0 sai; đang chạy tiếp.
+- #1536 đã merge: gói nhiều cỡ máy đọc nhóm nước riêng từng cỡ (IB2500280002 15 kVA ra EU/G7).
+- #1545 đã merge: tab Tổ máy gõ ô tìm nhanh hơn 3–6 lần; phần dựng chỉ mục trong worker đang làm tiếp.
+- #1542 đã merge: sửa công suất động cơ longkai bị đọc thành công suất tổ máy, mã đầu phát lẫn vào động cơ ở 10 NCC; 9 tờ longkai tự mâu thuẫn rút khỏi Gợi ý.
+- #1541 đã merge: OCR Keypower giữ ảnh ô công suất của mọi tờ để soát.
