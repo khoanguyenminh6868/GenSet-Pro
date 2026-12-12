@@ -16,7 +16,10 @@
 1. 31 số lệch thật giữa tờ và trang (longkai LG460C web 460 kW ↔ tờ 520 kW; endress ECP32 khối lượng 1.047 ↔ 1.809 kg, kích thước
    2230×1050×1423 ↔ 4671×2145×2680): theo luật (a) giữ số tờ. Đề xuất: giữ luật, soát tay 31 dòng trước khi merge (có thể tờ là
    bản khác của tổ máy: endress tờ ghi kích thước container).
-2. Cào lại 15 NCC nhóm 2–10 của `cao-thieu-ncc.md` trên Actions, mỗi NCC một PR dữ liệu nháp? Đề xuất: có, bắt đầu powerpack, koten-power.
+2. Keypower không đọc được từ GitHub Actions (run 48946209507: 0 trang). Việc cào Keypower đầy đủ phải chạy ở máy khác máy Khoa
+   có IP đọc được site, hoặc dùng bản tải sẵn trên máy Khoa (`genbid-work\keypower\cache\`, `--urls` + cache). Đề xuất: phiên Keypower
+   dựng dữ liệu từ bản tải sẵn, không cào lại.
+3. Cào lại 15 NCC nhóm 2–10 của `cao-thieu-ncc.md` trên Actions, mỗi NCC một PR dữ liệu nháp? Đề xuất: có, bắt đầu powerpack, koten-power.
 
 ## Chi tiết
 
@@ -42,7 +45,11 @@
 - Giữ `timeout -k 60 150m` mỗi lượt, `timeout-minutes: 340` của job, `CRAWL_SUPPLIER_MIN` 90 phút / NCC trong `crawl-specs`.
 - `commit.sh`: `merge-specs.mjs $IDS` (trước gộp cả 440 hồ sơ ở mỗi lượt, kể cả yto / yuchai / kubota-japan đang lệch sẵn với `merge-specs`).
 - Thử thật: run 48946209507 (`ids=keypower`, `render=false`) trên nhánh `crawl/thu-trinh-cao-1478` (nhánh thử, không PR, không merge).
-  Kết quả: xem mục "Thử trên web thật" (ghi khi run xong).
+  Kết quả: workflow chạy đúng (lượt Chromium bỏ qua theo `render=false`, lượt đọc thường không `--max`, `merge-specs keypower`,
+  verify, "No changes."), nhưng `keypower: 0 trang đọc, 100 trang có bảng, 4428 dòng, giữ 100 trang cũ chưa đọc lại` sau 18 phút:
+  www.keypower.com không trả trang nào cho máy GitHub Actions (log không ghi mã lỗi; bàn giao Keypower tải được cả 1.207 trang từ
+  máy Khoa). Dữ liệu cũ giữ nguyên đúng luật "trang lỗi giữ bảng". Thử một NCC khác (powerpack) bị từ chối quyền ở phiên này: chưa
+  chạy. Vậy trình cào không giới hạn trang CHƯA được thử trên site thật nào; chỉ có test trên site giả.
 
 ### 4. Tờ PDF trước trang web
 - Chỗ quyết số là `web/catalog.js` (bản ghi → `build()` → candidates, bản chuẩn, quality); `merge-specs` chỉ gộp bảng (đổi thứ tự / xoá
