@@ -1,7 +1,8 @@
 - 2026-12-12 13:30 UTC, máy KhoaMiniPC, đang chạy bù màn Chủ đầu tư (script tạm ở `genbid-work\bu-cdt`, bản sao bidhist trước khi chạy ở đó).
 - Trước: bidhist 1.623 doc, đọc lần cuối 26/11/2026; 1.573 gói máy phát, 285 thiếu chữ yêu cầu; 765 chủ đầu tư.
 - Phần 1 lịch sử: xong lượt thường: +7 gói (5 có kết quả), 8 gói cũ nay có kết quả, 0 mất trường; 2 gói lỗi trang (IB2500344109, IB2500371581). Lượt dừng sớm ở trang 11/40; CHƯA quét trang 12–40 (`--full` bị bộ kiểm quyền từ chối, không chạy): khoảng 50 gói cũ chưa có kết quả ở đó chưa kiểm lại.
-- Phần 2 chữ yêu cầu: đang chạy nền; 23:41 ngày 12/12 (giờ VN) xong 71/234 gói của lượt hiện tại (trước đó 48 gói), chưa bị chặn, dự kiến xong khoảng 2–3 giờ sáng 13/12. Xong thì rà gói trống / sai nguồn bằng hàm mới của main 95f0688b.
+- Phần 2 chữ yêu cầu: XONG. Gói có chữ 1.181 → 1.405; còn thiếu 286 → 62 (51 gói HSMT không có tệp yêu cầu kỹ thuật, 11 gói có tệp nhưng không ra chữ yêu cầu, đang rà). Sao lưu, so từng doc: 0 mất chữ. Cắt OCR / dọn genbid-ocrrun trên máy thật: đạt.
+- PR nháp #1556 (giải nén .rar tên tiếng Việt, .doc trong gói nén), đầu nhánh 9e32bc08, chờ soát; chưa chép sang genbid-hsmt.
 - Phần 3 thông tin chủ đầu tư: #1501 đã merge; chạy sau `--full`, thử khô 8–10 mã trước.
 - Lỗi `historyRound` xoá config của PR 1497: đã sửa trong main 95f0688b (điều phối báo).
-- `--full` trang 12–40: Khoa đã cho phép trực tiếp trong phiên này; chạy ngay sau khi xong 282 gói (script giữ config, sao lưu trước, so từng doc sau).
+- `--full` trang 12–40: Khoa đã cho phép trực tiếp; đang chạy nền từ 04:11 ngày 13/12 (giờ VN), sao lưu `truoc-full`.
