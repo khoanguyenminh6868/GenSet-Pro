@@ -29,6 +29,8 @@ const FIELDS = JSON.parse(fs.readFileSync(path.join(LIB, "spec-fields.json"), "u
 const COVER = JSON.parse(fs.readFileSync(path.join(HERE, "do-phu-ncc.json"), "utf8"));
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36";
 const T0 = Date.now();
+// decodeURIComponent không ném lỗi với "%" lẻ (cummins-china-investment: URI malformed).
+const dec = (s) => { try { return decodeURIComponent(s); } catch { return s; } };
 const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\.|^m\./, ""); } catch { return ""; } };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -270,7 +272,7 @@ async function survey(id) {
       if (!(await allowed(u))) return ""; await wait(u);
       const r = await fetch(u, { headers: { "User-Agent": UA }, redirect: "follow", signal: AbortSignal.timeout(25000) }).catch(() => null);
       const xml = r && r.ok ? await r.text() : "";
-      for (const m of xml.matchAll(/<loc>\s*(?:<!\[CDATA\[)?\s*([^<\]\s]+\.pdf)\b/gi)) { const u2 = m[1].replace(/&amp;/g, "&"); if (!pdfs.has(u2)) { pdfs.set(u2, { url: u2, text: "", from: "sitemap", kind: kindOf(decodeURIComponent(u2)) }); one.sitemapPdf++; } }
+      for (const m of xml.matchAll(/<loc>\s*(?:<!\[CDATA\[)?\s*([^<\]\s]+\.pdf)\b/gi)) { const u2 = m[1].replace(/&amp;/g, "&"); if (!pdfs.has(u2)) { pdfs.set(u2, { url: u2, text: "", from: "sitemap", kind: kindOf(dec(u2)) }); one.sitemapPdf++; } }
       return xml;
     };
     const r = await CS.readSite({ site, starts, stop: st.stop, deadline, getPage, readSitemap: (s, h) => CS.sitemapUrls(s, h, readXml), onPage: (page) => {
@@ -294,7 +296,7 @@ async function survey(id) {
       }
       if (isProduct) { res.productPages++; if (hit.length) res.productPagesMatched++; product.push({ url: page.url, name, rows, matched: hit.length > 0, fields: fieldsIn(text).fields }); }
       for (const l of linksAll(html, page.url)) {
-        const u = l.url.replace(/#.*/, ""), label = (l.text + " " + decodeURIComponent(u.split("/").pop() || "")).slice(0, 200);
+        const u = l.url.replace(/#.*/, ""), label = (l.text + " " + dec(u.split("/").pop() || "")).slice(0, 200);
         if (isPdfUrl(u)) { const was = pdfs.get(u); if (!was || (was.from === "sitemap")) pdfs.set(u, { url: u, text: l.text.slice(0, 120), from: page.url, onProduct: isProduct, kind: kindOf(label) }); }
         else if (!NOT_FILE.test(u) && DL_LINK.test(l.text + " " + u) && !maybe.has(u) && !/\.html?(\?|$)/i.test(u)) maybe.set(u, { url: u, text: l.text.slice(0, 120), from: page.url, onProduct: isProduct, kind: kindOf(label) });
       }
@@ -349,7 +351,9 @@ for (const id of ids) {
     const r = await survey(id);
     fs.writeFileSync(f, JSON.stringify(r, null, 1) + "\n");
     console.log(`${id}: ${r.perSite.map((s) => s.fetched).join("+")} trang, ${r.productPages} trang sản phẩm (${r.productPagesMatched} khớp model), ${r.pdf.length} PDF, mẫu ${r.samples.length}${r.refusals.length ? `, TỪ CHỐI ${r.refusals.length}` : ""}`);
-  } catch (e) { console.log(`${id}: lỗi ${e.stack || e.message}`); fs.writeFileSync(f, JSON.stringify({ id, done: false, error: String(e.message) }) + "\n"); }
+  } catch (e) { console.log(`${id}: lỗi ${e.stack || e.message}`); // Lỗi lần 2 trở đi: ghi done để lượt sau không chạy lại mãi (báo cáo xếp vào "không làm được: lỗi script").
+    let tries = 0; try { tries = JSON.parse(fs.readFileSync(f, "utf8")).tries || 0; } catch {}
+    fs.writeFileSync(f, JSON.stringify({ id, done: tries >= 1, tries: tries + 1, error: String(e.message), stack: String(e.stack || "").slice(0, 1500) }) + "\n"); }
 }
 await CS.closeBrowser?.().catch(() => {});
 process.exit(0);

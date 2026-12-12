@@ -11,10 +11,11 @@ const FIELDS = JSON.parse(fs.readFileSync(path.join(HERE, "..", "suppliers", "sp
 const COVER = JSON.parse(fs.readFileSync(path.join(HERE, "do-phu-ncc.json"), "utf8"));
 const norm = (s) => String(s || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
 const rs = fs.readdirSync(DIR).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(fs.readFileSync(path.join(DIR, f), "utf8")));
+const dec = (s) => { try { return decodeURIComponent(s); } catch { return s; } };
 const MB = (b) => Math.round((b / 1048576) * 10) / 10;
 const rows = [];
 for (const r of rs) {
-  if (!r.done) { rows.push({ id: r.id, error: r.error || "chưa xong" }); continue; }
+  if (r.error || !r.done) { rows.push({ id: r.id, error: r.error || "chưa xong" }); continue; }
   const kinds = {}; for (const p of r.pdf) kinds[p.kind] = (kinds[p.kind] || 0) + 1;
   const sized = r.pdf.filter((p) => p.size), avg = sized.length ? sized.reduce((a, p) => a + p.size, 0) / sized.length : 0;
   const okS = r.samples.filter((s) => !s.err), ocrS = okS.filter((s) => s.ocr).length;
@@ -31,7 +32,7 @@ for (const r of rs) {
   const reachPdf = M ? Math.min(1, (sheetLike + Math.max(0, ...okS.filter((s) => !single(s)).map((s) => s.ourModels || 0))) / M) : 0;
   // Mã trong tên tệp PDF mà dữ liệu mình chưa có (ước model / dòng máy chưa cào).
   const keys = new Set((COVER.suppliers[r.id]?.keys || []).map(norm));
-  const pdfNew = [...new Set(r.pdf.filter((p) => sheetKinds.has(p.kind) || p.kind === "to-may").map((p) => norm(decodeURIComponent(p.url.split("/").pop()).replace(/\.pdf.*$/i, "").split(/[-_\s]/)[0])))].filter((k) => k.length >= 4 && /[A-Z]/.test(k) && /\d/.test(k) && !/^\d/.test(k) && !keys.has(k));
+  const pdfNew = [...new Set(r.pdf.filter((p) => sheetKinds.has(p.kind) || p.kind === "to-may").map((p) => norm(dec(p.url.split("/").pop()).replace(/\.pdf.*$/i, "").split(/[-_\s]/)[0])))].filter((k) => k.length >= 4 && /[A-Z]/.test(k) && /\d/.test(k) && !/^\d/.test(k) && !keys.has(k));
   const reachWeb = M ? Math.min(1, (r.ourModelsOnWeb || 0) / M) : 0;
   const cells = {}; let total = 0;
   for (const f of FIELDS) {
