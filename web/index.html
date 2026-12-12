@@ -120,6 +120,8 @@ html.kbd .banner a.home:focus-visible{outline:2px solid var(--violet);outline-of
 .syncline .ibtn{width:30px;height:30px}
 /* Chỉ lấy gói mới and Cấu hình hệ thống: the superadmin only (Khoa, 2026-11-13); shown by initDb. */
 .syncline .ibtn[hidden]{display:none}
+/* Phones: closer together, so the superadmin's four icons stay on the "Cập nhật" line (Khoa, 2026-12-13). The row gap stays. */
+@media (max-width:640px){.syncline{column-gap:3px}}
 .aicfg{display:grid;grid-template-columns:1fr auto;gap:8px 12px;align-items:center}
 .navbtns{display:flex;gap:8px;flex-wrap:wrap}
 #stageTabs .tshort{display:none}
