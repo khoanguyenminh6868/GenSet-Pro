@@ -4,4 +4,5 @@
 - Không đổi dữ liệu: spec-diff 65.301 → 65.301, 0 đổi. Nội dung bản ghi fromSupplier khi áp luật bỏ trùng: 0 mất / 0 thêm (mọi specs/ và keypower lượt 2). Test suppliers 2.694 pass / 0 fail, bot 237, web 33, verify 0 lỗi.
 - Run 48957963487 (nhánh thử `crawl/thu-trinh-cao-lan-3`, commit 77432608, không PR): trang máy 981 / 1.071 bàn giao (lượt 2: 933), 90 thiếu đều là load bank / bơm / bồn dầu; bỏ 281 trang trùng; 18.370 dòng, 3.881 dòng khác nhau (lượt 2: 20.599 / 3.778); vẫn chạm chốt 5.000.
 - Báo cáo: `nghiem-thu/trinh-cao-lan-3.md` (+ `trinh-cao-lan-3-thieu.tsv`).
+- Bị chặn: send_message về phiên điều phối bị từ chối (elevated_session_untrusted_device: phiên cloud không được nhắn tới phiên trên máy Khoa); không lách, báo qua tệp này.
 - Chờ Khoa: (1) giữ chốt 5.000; (2) PR dữ liệu keypower từ 77432608 ở phiên riêng; (3) bỏ thêm danh sách khi catalog đọc ra cùng hãng / Hz (việc riêng).
