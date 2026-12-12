@@ -1,0 +1,322 @@
+{
+ "id": "jichai-huanneng",
+ "at": "2026-12-12T15:09:42.205Z",
+ "sites": [
+  "https://m.jichaipower.com/"
+ ],
+ "models": 1,
+ "have": {
+  "model": 1,
+  "power": 1,
+  "frequency": 1,
+  "voltage": 1,
+  "current": 1,
+  "fuel": 1,
+  "noise": 1
+ },
+ "perSite": [
+  {
+   "site": "https://m.jichaipower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 2,
+   "fetched": 2559,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 1741,
+ "productPagesMatched": 75,
+ "ourModelsOnWeb": 1,
+ "tablePages": 468,
+ "pdf": [
+  {
+   "url": "https://m.jichaipower.com/Content/upload/pdf/201910914/1.pdf?rnd=366",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 69758
+  },
+  {
+   "url": "https://m.jichaipower.com/Content/upload/pdf/201910914/1.pdf?rnd=244",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 69758
+  },
+  {
+   "url": "https://m.jichaipower.com/Content/upload/pdf/201910914/Technical-data.pdf?rnd=504",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1955441
+  },
+  {
+   "url": "https://m.jichaipower.com/Content/upload/pdf/201910914/TECHNICAL-DATA.pdf?rnd=224",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1955441
+  },
+  {
+   "url": "https://m.jichaipower.com/Content/upload/pdf/202010914/natural-gas-generator.pdf?rnd=563",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 538194
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://m.jichaipower.com/Content/upload/pdf/201910914/Technical-data.pdf?rnd=504",
+   "kind": "to-may",
+   "from": "https://m.jichaipower.com/gas-generator/biogas-generator/1000kw-biogas-generator-set.html",
+   "size": 1955441,
+   "pages": 13,
+   "producer": "",
+   "creator": "WPS 文字",
+   "fonts": 9,
+   "chars": 8957,
+   "perPage": 689,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 1,
+   "fields": [
+    "fuel_100",
+    "power",
+    "current",
+    "voltage",
+    "frequency",
+    "power_factor",
+    "phases",
+    "weight",
+    "ambient",
+    "brand",
+    "overload",
+    "breaker",
+    "genset_type"
+   ],
+   "layout": {
+    "keys": [
+     "eff",
+     "runtime",
+     "current",
+     "voltage",
+     "speed",
+     "compr",
+     "fuel",
+     "pf",
+     "start",
+     "gov",
+     "bore",
+     "aircool"
+    ],
+    "producer": "WPS 文字",
+    "sig": "e82393aa"
+   }
+  },
+  {
+   "url": "https://m.jichaipower.com/Content/upload/pdf/201910914/TECHNICAL-DATA.pdf?rnd=224",
+   "kind": "to-may",
+   "from": "https://m.jichaipower.com/diesel-generator/diesel-generator-set/800gf4-7-diesel-generator.html",
+   "size": 1955441,
+   "pages": 13,
+   "producer": "",
+   "creator": "WPS 文字",
+   "fonts": 9,
+   "chars": 8957,
+   "perPage": 689,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 1,
+   "fields": [
+    "fuel_100",
+    "power",
+    "current",
+    "voltage",
+    "frequency",
+    "power_factor",
+    "phases",
+    "weight",
+    "ambient",
+    "brand",
+    "overload",
+    "breaker",
+    "genset_type"
+   ],
+   "layout": {
+    "keys": [
+     "eff",
+     "runtime",
+     "current",
+     "voltage",
+     "speed",
+     "compr",
+     "fuel",
+     "pf",
+     "start",
+     "gov",
+     "bore",
+     "aircool"
+    ],
+    "producer": "WPS 文字",
+    "sig": "e82393aa"
+   }
+  },
+  {
+   "url": "https://m.jichaipower.com/Content/upload/pdf/201910914/1.pdf?rnd=366",
+   "kind": "khac",
+   "from": "https://m.jichaipower.com/gas-generator/natural-gas-generator/200kw-gas-piston-unit.html",
+   "size": 69758,
+   "pages": 1,
+   "producer": "",
+   "creator": "WPS 文字",
+   "fonts": 2,
+   "chars": 1323,
+   "perPage": 1323,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power_factor",
+    "power",
+    "voltage",
+    "fuel_100",
+    "frequency",
+    "phases",
+    "weight",
+    "dimensions",
+    "battery"
+   ],
+   "layout": {
+    "keys": [
+     "pf",
+     "speed",
+     "voltage",
+     "fuel",
+     "excit",
+     "start",
+     "weight",
+     "dims",
+     "cooling",
+     "bore",
+     "disp"
+    ],
+    "producer": "WPS 文字",
+    "sig": "4a22f6b6"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://m.jichaipower.com/showroom/combined-gas-generators-gas-genset-300kw-800kw-1000kw-for-sale.html",
+   "name": "Combined Gas Generators Gas Genset 300kw 800kw 1000kw for Sale",
+   "rows": 19,
+   "matched": true,
+   "fields": [
+    "power",
+    "brand",
+    "voltage",
+    "current",
+    "frequency",
+    "power_factor",
+    "phases",
+    "fuel_100",
+    "weight",
+    "dimensions",
+    "noise",
+    "genset_type",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://m.jichaipower.com/showroom/cchp-10-1000kw-genset-with-cchp-systems.html",
+   "name": "Cchp 10-1000kw Genset with Cchp Systems",
+   "rows": 19,
+   "matched": true,
+   "fields": [
+    "power",
+    "brand",
+    "voltage",
+    "current",
+    "frequency",
+    "power_factor",
+    "phases",
+    "fuel_100",
+    "weight",
+    "dimensions",
+    "noise",
+    "genset_type",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://m.jichaipower.com/showroom/wood-ship-power-biomass-generator-set-for-gasifier.html",
+   "name": "Wood Ship Power Biomass Generator Set for Gasifier",
+   "rows": 19,
+   "matched": true,
+   "fields": [
+    "power",
+    "brand",
+    "voltage",
+    "current",
+    "frequency",
+    "power_factor",
+    "phases",
+    "fuel_100",
+    "weight",
+    "dimensions",
+    "noise",
+    "genset_type",
+    "standards"
+   ]
+  }
+ ],
+ "status": {
+  "200": 2559,
+  "404": 12,
+  "timeout": 18
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 1,
+ "webNewExamples": [
+  "RATEDPOWER1H"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 1492,
+  "brand": 585,
+  "voltage": 1202,
+  "current": 611,
+  "frequency": 1165,
+  "power_factor": 729,
+  "phases": 928,
+  "fuel_100": 879,
+  "weight": 913,
+  "dimensions": 800,
+  "noise": 355,
+  "genset_type": 1502,
+  "standards": 1386,
+  "made_in": 363,
+  "fuel": 160,
+  "ambient": 286,
+  "freq_regulation": 64,
+  "breaker": 4,
+  "overload": 102,
+  "battery": 111,
+  "fuel_75": 1,
+  "fuel_50": 2,
+  "tank": 15,
+  "iso8528_class": 1
+ },
+ "stopped": false,
+ "minutes": 70,
+ "done": true
+}

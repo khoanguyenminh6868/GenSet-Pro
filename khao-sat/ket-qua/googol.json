@@ -1,0 +1,115 @@
+{
+ "id": "googol",
+ "at": "2026-12-12T14:42:14.478Z",
+ "sites": [
+  "http://www.googol-power.com/en/"
+ ],
+ "models": 40,
+ "have": {
+  "model": 40,
+  "power": 40,
+  "frequency": 11,
+  "voltage": 11,
+  "dimensions": 11,
+  "weight": 11,
+  "fuel_100": 18
+ },
+ "perSite": [
+  {
+   "site": "http://www.googol-power.com/en/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 742,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 64,
+ "productPagesMatched": 23,
+ "ourModelsOnWeb": 40,
+ "tablePages": 28,
+ "pdf": [],
+ "probes": 2,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.googol-power.com/en/products/79.html",
+   "name": "DATA CENTER",
+   "rows": 16,
+   "matched": true,
+   "fields": [
+    "power",
+    "fuel_100",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "http://www.googol-power.com/en/products/104.html",
+   "name": "R-Series Gas Engine",
+   "rows": 12,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "voltage"
+   ]
+  },
+  {
+   "url": "http://www.googol-power.com/en/products/103.html",
+   "name": "Gas Genset COP:350-750kVA",
+   "rows": 12,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "voltage"
+   ]
+  }
+ ],
+ "status": {
+  "200": 742,
+  "404": 222,
+  "err": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 15,
+ "webNewExamples": [
+  "PTAA6LEG490C",
+  "GPDG550E",
+  "PTAA8LEG580C",
+  "GPDG625E",
+  "GPDG688E",
+  "GPDG775E",
+  "GPDG1000E",
+  "PTAA14VEG905C",
+  "GPDG825E",
+  "GPDG880E",
+  "PTAA16VEG980C",
+  "GPDG1100E"
+ ],
+ "maybeLinks": 2,
+ "productFieldPages": {
+  "power": 54,
+  "fuel_100": 7,
+  "dimensions": 30,
+  "weight": 29,
+  "frequency": 9,
+  "voltage": 20,
+  "fuel": 9,
+  "ambient": 5,
+  "current": 4,
+  "battery": 2,
+  "phases": 3,
+  "power_factor": 3,
+  "tank": 4,
+  "noise": 1
+ },
+ "stopped": false,
+ "minutes": 27,
+ "done": true
+}

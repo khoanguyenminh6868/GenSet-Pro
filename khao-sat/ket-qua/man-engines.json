@@ -1,0 +1,292 @@
+{
+ "id": "man-engines",
+ "at": "2026-12-12T16:20:20.430Z",
+ "sites": [
+  "https://www.man.eu/engines/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.man.eu/engines/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 51,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 21,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 11,
+ "pdf": [
+  {
+   "url": "https://www.man.eu/content/dam/man/man-engines/doc/produkte/marine-1/Marine-Pleasure-EN.pdf/_jcr_content/renditions/original./Marine-Pleasure-EN.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 3591342
+  },
+  {
+   "url": "https://www.man.eu/content/dam/man/man-engines/doc/produkte/marine-1/man-engines-marine-pleasure-brochure-en.pdf/_jcr_content/renditions/original./man-engines-marine-pleasure-brochure-en.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 6370477
+  },
+  {
+   "url": "https://www.man.eu/content/dam/man/man-engines/doc/produkte/marine-1/24-7-Hotline-Flyer-DE.pdf/_jcr_content/renditions/original./24-7-Hotline-Flyer-DE.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 938036
+  },
+  {
+   "url": "https://www.man.eu/content/dam/man/man-engines/doc/produkte/marine-1/Marine_Commercial_EN_260519_screen.pdf/_jcr_content/renditions/original./Marine_Commercial_EN_260519_screen.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 5577685
+  },
+  {
+   "url": "https://www.man.eu/content/dam/man/man-engines/doc/produkte/marine-1/marine-auxiliary-en.pdf/_jcr_content/renditions/original./marine-auxiliary-en.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 3050522
+  },
+  {
+   "url": "https://www.man.eu/content/dam/man/man-engines/doc/produkte/marine-1/Marine-Hybrid-Brochure-EN.pdf/_jcr_content/renditions/original./Marine-Hybrid-Brochure-EN.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1167759
+  },
+  {
+   "url": "https://www.man.eu/content/dam/man/man-engines/doc/Power_Gas_EN_261015.pdf/_jcr_content/renditions/original./Power_Gas_EN_261015.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 5715349
+  },
+  {
+   "url": "https://www.man.eu/content/dam/man/man-engines/doc/produkte/power-1/Sonderdruck-Gasmotor-MAN-E3872-MTZextra-ONLINE-englisch.pdf/_jcr_content/renditions/original./Sonderdruck-Gasmotor-MAN-E3872-MTZextra-ONLINE-englisch.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 774018
+  },
+  {
+   "url": "https://www.man.eu/content/dam/man/man-engines/doc/Delivery-Conditions-for-Engines-Components-Parts.pdf/_jcr_content/renditions/original./Delivery-Conditions-for-Engines-Components-Parts.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 179913
+  },
+  {
+   "url": "https://www.man.eu/content/dam/man/man-engines/doc/man-engines---components-geschaeftsbedingungen1.pdf/_jcr_content/renditions/original./man-engines---components-geschaeftsbedingungen1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 68989
+  },
+  {
+   "url": "https://www.man.eu/content/dam/man/man-engines/doc/produkte/marine-1/brochure-man-i6x-en.pdf/_jcr_content/renditions/original./brochure-man-i6x-en.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1634142
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://www.man.eu/content/dam/man/man-engines/doc/produkte/power-1/Sonderdruck-Gasmotor-MAN-E3872-MTZextra-ONLINE-englisch.pdf/_jcr_content/renditions/original./Sonderdruck-Gasmotor-MAN-E3872-MTZextra-ONLINE-englisch.pdf",
+   "kind": "to-may",
+   "from": "https://www.man.eu/engines/en/products/power-generation/gas/man-motor-e3872.html",
+   "size": 774018,
+   "pages": 7,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 19.4 (Macintosh)",
+   "fonts": 13,
+   "chars": 13068,
+   "perPage": 1867,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "eff",
+     "cyl",
+     "weight",
+     "bore",
+     "bearing",
+     "asp",
+     "coolant",
+     "compr",
+     "start",
+     "emission"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "1cf2c1db"
+   }
+  },
+  {
+   "url": "https://www.man.eu/content/dam/man/man-engines/doc/produkte/marine-1/man-engines-marine-pleasure-brochure-en.pdf/_jcr_content/renditions/original./man-engines-marine-pleasure-brochure-en.pdf",
+   "kind": "catalogue",
+   "from": "https://www.man.eu/engines/en/products/marine/yacht-engines/yacht.html",
+   "size": 6370477,
+   "pages": 56,
+   "producer": "Adobe PDF Library 18.0",
+   "creator": "Adobe InDesign 21.3 (Macintosh)",
+   "fonts": 25,
+   "chars": 27850,
+   "perPage": 497,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "fuel_50",
+    "dimensions",
+    "fuel",
+    "weight",
+    "standards",
+    "fuel_100",
+    "power",
+    "made_in"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "disp",
+     "cyl",
+     "aircool",
+     "dims",
+     "oil",
+     "cooling",
+     "weight",
+     "fuel",
+     "bore",
+     "eff",
+     "start"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "08644de5"
+   }
+  },
+  {
+   "url": "https://www.man.eu/content/dam/man/man-engines/doc/produkte/marine-1/Marine-Pleasure-EN.pdf/_jcr_content/renditions/original./Marine-Pleasure-EN.pdf",
+   "kind": "khac",
+   "from": "https://www.man.eu/engines/en/products/marine/yacht-engines/yacht.html",
+   "size": 3591342,
+   "pages": 48,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 18.5 (Macintosh)",
+   "fonts": 24,
+   "chars": 24718,
+   "perPage": 515,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "weight",
+    "fuel_100",
+    "dimensions",
+    "made_in",
+    "fuel_50",
+    "fuel",
+    "standards",
+    "power"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "dims",
+     "weight",
+     "eff",
+     "start",
+     "emission",
+     "cyl",
+     "oil",
+     "disp",
+     "fuel",
+     "bore"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "89393689"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.man.eu/engines/en/products/marine/engines-for-commercial-shipping/commercial-shipping.html",
+   "name": "MAN diesel engines for commercial shipping",
+   "rows": 26,
+   "matched": false,
+   "fields": [
+    "fuel_50",
+    "frequency",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.man.eu/engines/en/products/marine/engines-for-commercial-shipping/man-in-line-six-cylinder-motor.html",
+   "name": "MAN in-line six-cylinder engine",
+   "rows": 22,
+   "matched": false,
+   "fields": [
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.man.eu/engines/en/products/power-generation/gas/man-motor-e3262.html",
+   "name": "MAN E3262 GAS ENGINE",
+   "rows": 15,
+   "matched": false,
+   "fields": [
+    "weight",
+    "standards"
+   ]
+  }
+ ],
+ "status": {
+  "200": 51
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 4,
+ "webNewExamples": [
+  "ISOSTANDARDPOWER1",
+  "EFFICIENCY2",
+  "MECHANICAL1",
+  "COMBUSTION3"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "fuel_50": 2,
+  "frequency": 4,
+  "weight": 21,
+  "fuel_100": 7,
+  "dimensions": 6,
+  "power": 9,
+  "standards": 3,
+  "overload": 1,
+  "fuel": 1
+ },
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

@@ -1,0 +1,94 @@
+{
+ "id": "yuchai-equipment",
+ "at": "2026-12-12T16:24:03.113Z",
+ "sites": [
+  "https://www.yuchaicm.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.yuchaicm.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 6,
+   "left": 439,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 1,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 1,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.yuchaicm.com/electric-power-systems/16kw-generator-set.html",
+   "name": "16KW Generator Set",
+   "rows": 30,
+   "matched": false,
+   "fields": [
+    "breaker",
+    "power",
+    "current",
+    "frequency",
+    "power_factor",
+    "voltage",
+    "fuel_100",
+    "genset_type",
+    "overload",
+    "noise",
+    "freq_regulation",
+    "phases",
+    "weight",
+    "dimensions"
+   ]
+  }
+ ],
+ "status": {
+  "200": 6,
+  "403": 3
+ },
+ "refusals": [
+  {
+   "url": "https://www.yuchaicm.com/products/products/index_2.html",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.yuchaicm.com/products/yuchai-et",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.yuchaicm.com/electric-power-systems/electric-power-systems/20kw-generator-set.html",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 30,
+ "productFieldPages": {
+  "breaker": 1,
+  "power": 1,
+  "current": 1,
+  "frequency": 1,
+  "power_factor": 1,
+  "voltage": 1,
+  "fuel_100": 1,
+  "genset_type": 1,
+  "overload": 1,
+  "noise": 1,
+  "freq_regulation": 1,
+  "phases": 1,
+  "weight": 1,
+  "dimensions": 1
+ },
+ "stopped": true,
+ "minutes": 0,
+ "done": true
+}

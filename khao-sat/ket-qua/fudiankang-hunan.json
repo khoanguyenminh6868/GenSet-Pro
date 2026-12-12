@@ -1,0 +1,59 @@
+{
+ "id": "fudiankang-hunan",
+ "at": "2026-12-12T15:09:15.137Z",
+ "sites": [
+  "https://www.fudiankang.cn/"
+ ],
+ "models": 8,
+ "have": {
+  "model": 8,
+  "power": 8
+ },
+ "perSite": [
+  {
+   "site": "https://www.fudiankang.cn/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 14,
+   "left": 51,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "200": 14,
+  "403": 3
+ },
+ "refusals": [
+  {
+   "url": "https://www.fudiankang.cn/product/16",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.fudiankang.cn/product/17",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.fudiankang.cn/product/18",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": true,
+ "minutes": 0,
+ "done": true
+}

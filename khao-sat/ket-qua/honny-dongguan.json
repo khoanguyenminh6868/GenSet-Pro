@@ -1,0 +1,105 @@
+{
+ "id": "honny-dongguan",
+ "at": "2026-12-12T16:20:03.920Z",
+ "sites": [
+  "https://www.honny1992.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.honny1992.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 10,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 3,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 3,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.honny1992.com/product/2025-11/diyacaiyou.html",
+   "name": "产品中心",
+   "rows": 46,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "dimensions",
+    "weight",
+    "power",
+    "current",
+    "ambient"
+   ]
+  },
+  {
+   "url": "https://www.honny1992.com/product/2025-11/gaoyacaiyou.html",
+   "name": "产品中心",
+   "rows": 38,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "dimensions",
+    "weight",
+    "power",
+    "current",
+    "ambient"
+   ]
+  },
+  {
+   "url": "https://www.honny1992.com/product/2025-11/shujuzhongxingaoya.html",
+   "name": "产品中心",
+   "rows": 7,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "dimensions",
+    "weight",
+    "power",
+    "current",
+    "ambient"
+   ]
+  }
+ ],
+ "status": {
+  "200": 10
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 83,
+ "webNewExamples": [
+  "HGM550E",
+  "HGM625E",
+  "HGM688E",
+  "HGM755E",
+  "HGM775E",
+  "HGM880E",
+  "HGM1000E",
+  "HGM1100E",
+  "HGM1250E",
+  "HGM1375EB",
+  "HGM1500EB",
+  "HGM1650EB"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 3,
+  "dimensions": 3,
+  "weight": 3,
+  "power": 3,
+  "current": 3,
+  "ambient": 3
+ },
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

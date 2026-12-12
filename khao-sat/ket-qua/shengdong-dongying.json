@@ -1,0 +1,93 @@
+{
+ "id": "shengdong-dongying",
+ "at": "2026-12-12T16:22:12.210Z",
+ "sites": [
+  "http://www.slpmg.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "http://www.slpmg.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 32,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 3,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 3,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.slpmg.com/product/product50.html",
+   "name": "1FC6系列、JFG系列三相交流同步发电机",
+   "rows": 12,
+   "matched": false,
+   "fields": [
+    "power",
+    "frequency",
+    "voltage",
+    "power_factor",
+    "current"
+   ]
+  },
+  {
+   "url": "http://www.slpmg.com/product/product55.html",
+   "name": "系列固井泵组",
+   "rows": 8,
+   "matched": false,
+   "fields": [
+    "dimensions"
+   ]
+  },
+  {
+   "url": "http://www.slpmg.com/product/product56.html",
+   "name": "系列泥浆泵组",
+   "rows": 7,
+   "matched": false,
+   "fields": [
+    "dimensions"
+   ]
+  }
+ ],
+ "status": {
+  "200": 32,
+  "404": 38
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 10,
+ "webNewExamples": [
+  "JFG700610500",
+  "JFG70066300",
+  "JFG1000610500",
+  "JFG100066300",
+  "JFG1200610500",
+  "JFG120066300",
+  "JFG1500610500",
+  "JFG150066300",
+  "JFG2000610500",
+  "JFG200066300"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 1,
+  "frequency": 1,
+  "voltage": 1,
+  "power_factor": 1,
+  "current": 1,
+  "dimensions": 2
+ },
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}
