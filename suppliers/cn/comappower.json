@@ -118,11 +118,11 @@
     },
     {
       "n": 103,
-      "url": "https://comappower.com/product/100kva-80kw-deutz-silent-diesel-generator-set-model-com-d110/",
+      "url": "https://comappower.com/product/60kva-48kw-deutz-silent-diesel-generator-set-model-com-d66/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
-        "| Generator Model | COM-D110 (Super Silent Canopy / Open Frame Optional)"
+        "| Generator Model | COM-D66 (Super Silent Canopy / Open Frame Optional)"
       ],
       "file": "sources/comappower/103.md"
     },
@@ -138,11 +138,11 @@
     },
     {
       "n": 105,
-      "url": "https://comappower.com/product/50kva-40kw-isuzu-silent-diesel-generator-set-model-com-is55/",
+      "url": "https://comappower.com/product/100kva-80kw-isuzu-silent-diesel-generator-set-model-com-is110/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
-        "| Generator Model | COM-IS55 (Super Silent Canopy / Open Frame Optional)"
+        "| Generator Model | COM-IS110 (Super Silent Canopy / Open Frame Optional)"
       ],
       "file": "sources/comappower/105.md"
     },
@@ -318,11 +318,11 @@
     },
     {
       "n": 123,
-      "url": "https://comappower.com/product/30kva-24kw-kofo-silent-diesel-generator-set-model-com-kf33/",
+      "url": "https://comappower.com/product/200kva-160kw-woling-silent-diesel-generator-set-model-com-wl220/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
-        "| Generator Model | COM-KF33 (Super Silent Canopy / Open Frame Optional)"
+        "| Generator Model | COM-WL220 (Super Silent Canopy / Open Frame Optional)"
       ],
       "file": "sources/comappower/123.md"
     },
@@ -338,21 +338,21 @@
     },
     {
       "n": 125,
-      "url": "https://comappower.com/product/300kva-240kw-perkins-silent-diesel-generator-set-model-com-p330/",
+      "url": "https://comappower.com/product/30kva-24kw-kofo-silent-diesel-generator-set-model-com-kf33/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
-        "| Generator Model | COM-P330 (Super Silent Canopy / Open Frame Optional)"
+        "| Generator Model | COM-KF33 (Super Silent Canopy / Open Frame Optional)"
       ],
       "file": "sources/comappower/125.md"
     },
     {
       "n": 127,
-      "url": "https://comappower.com/product/40kva-32kw-cummins-silent-diesel-generator-set-model-com-c44/",
+      "url": "https://comappower.com/product/300kva-240kw-perkins-silent-diesel-generator-set-model-com-p330/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
-        "| Generator Model | COM-C44 (Super Silent Canopy / Open Frame Optional)"
+        "| Generator Model | COM-P330 (Super Silent Canopy / Open Frame Optional)"
       ],
       "file": "sources/comappower/127.md"
     },
@@ -368,101 +368,101 @@
     },
     {
       "n": 129,
-      "url": "https://comappower.com/product/60kva-48kw-deutz-silent-diesel-generator-set-model-com-d66/",
+      "url": "https://comappower.com/product/100kva-80kw-cummins-silent-diesel-generator-set-model-com-c110/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
-        "| Generator Model | COM-D66 (Super Silent Canopy / Open Frame Optional)"
+        "| Generator Model | COM-C110 (Super Silent Canopy / Open Frame Optional)"
       ],
       "file": "sources/comappower/129.md"
     },
     {
       "n": 130,
-      "url": "https://comappower.com/product/100kva-80kw-isuzu-silent-diesel-generator-set-model-com-is110/",
+      "url": "https://comappower.com/product/30kva-24kw-deutz-silent-diesel-generator-set-model-com-d33/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
-        "| Generator Model | COM-IS110 (Super Silent Canopy / Open Frame Optional)"
+        "| Generator Model | COM-D33 (Super Silent Canopy / Open Frame Optional)"
       ],
       "file": "sources/comappower/130.md"
     },
     {
       "n": 131,
+      "url": "https://comappower.com/product/30kva-24kw-yangdong-silent-diesel-generator-set-model-com-yd33/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-YD33 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/131.md"
+    },
+    {
+      "n": 132,
       "url": "https://comappower.com/product/500kva-400kw-dongfeng-open-frame-diesel-generator-set-model-com-df550/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Generator Model | COM-DF550 (Super Silent Canopy / Open Frame Optional)"
       ],
-      "file": "sources/comappower/131.md"
+      "file": "sources/comappower/132.md"
     },
     {
-      "n": 132,
+      "n": 133,
+      "url": "https://comappower.com/product/250kva-200kw-kofo-silent-diesel-generator-set-model-com-kf275/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-KF275 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/133.md"
+    },
+    {
+      "n": 134,
+      "url": "https://comappower.com/product/50kva-40kw-isuzu-silent-diesel-generator-set-model-com-is55/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-IS55 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/134.md"
+    },
+    {
+      "n": 135,
       "url": "https://comappower.com/product/30kva-24kw-yanmar-silent-diesel-generator-set-model-com-ym33/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Generator Model | COM-YM33 (Super Silent Canopy / Open Frame Optional)"
       ],
-      "file": "sources/comappower/132.md"
+      "file": "sources/comappower/135.md"
     },
     {
-      "n": 133,
+      "n": 136,
       "url": "https://comappower.com/product/300kva-240kw-doosan-silent-diesel-generator-set-model-com-ds330/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Generator Model | COM-DS330 (Super Silent Canopy / Open Frame Optional)"
       ],
-      "file": "sources/comappower/133.md"
-    },
-    {
-      "n": 134,
-      "url": "https://comappower.com/product/25kva-20kw-ricardo-silent-diesel-generator-set-model-com-w28/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-W28 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/134.md"
-    },
-    {
-      "n": 135,
-      "url": "https://comappower.com/product/62-5kva-50kw-fawde-silent-diesel-generator-set-model-com-fw62-5/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-FW62.5 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/135.md"
-    },
-    {
-      "n": 136,
-      "url": "https://comappower.com/product/30kva-24kw-weichai-silent-diesel-generator-set-model-com-wp33/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-WP33 (Super Silent Canopy / Open Frame Optional)"
-      ],
       "file": "sources/comappower/136.md"
     },
     {
       "n": 137,
-      "url": "https://comappower.com/product/1250kva-1000kw-yuchai-open-frame-diesel-generator-set-model-com-yc1000/",
+      "url": "https://comappower.com/product/200kva-160kw-ricardo-silent-diesel-generator-set-model-com-w220/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
-        "| Generator Model | COM-YC1000 (Super Silent Canopy / Open Frame Optional)"
+        "| Generator Model | COM-W220 (Super Silent Canopy / Open Frame Optional)"
       ],
       "file": "sources/comappower/137.md"
     },
     {
       "n": 138,
-      "url": "https://comappower.com/product/250kva-200kw-sdec-silent-diesel-generator-set-model-com-sd200/",
+      "url": "https://comappower.com/product/62-5kva-50kw-fawde-silent-diesel-generator-set-model-com-fw62-5/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
-        "| Generator Model | COM-SD200 (Super Silent Canopy / Open Frame Optional)"
+        "| Generator Model | COM-FW62.5 (Super Silent Canopy / Open Frame Optional)"
       ],
       "file": "sources/comappower/138.md"
     },
@@ -478,441 +478,441 @@
     },
     {
       "n": 140,
-      "url": "https://comappower.com/product/500kva-400kw-kaixun-open-frame-diesel-generator-set-model-com-kp550/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-KP550 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/140.md"
-    },
-    {
-      "n": 141,
-      "url": "https://comappower.com/product/60kva-48kw-kofo-silent-diesel-generator-set-model-com-kf66/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-KF66 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/141.md"
-    },
-    {
-      "n": 142,
-      "url": "https://comappower.com/product/200kva-160kw-perkins-silent-diesel-generator-set-model-com-p220/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-P220 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/142.md"
-    },
-    {
-      "n": 143,
-      "url": "https://comappower.com/product/100kva-80kw-cummins-silent-diesel-generator-set-model-com-c110/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-C110 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/143.md"
-    },
-    {
-      "n": 144,
-      "url": "https://comappower.com/product/30kva-24kw-deutz-silent-diesel-generator-set-model-com-d33/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-D33 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/144.md"
-    },
-    {
-      "n": 145,
-      "url": "https://comappower.com/product/30kva-24kw-isuzu-silent-diesel-generator-set-model-com-is33/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-IS33 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/145.md"
-    },
-    {
-      "n": 146,
-      "url": "https://comappower.com/product/50kva-40kw-yanmar-silent-diesel-generator-set-model-com-ym55/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-YM55 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/146.md"
-    },
-    {
-      "n": 147,
-      "url": "https://comappower.com/product/450kva-360kw-doosan-silent-diesel-generator-set-model-com-ds500/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-DS500 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/147.md"
-    },
-    {
-      "n": 148,
-      "url": "https://comappower.com/product/200kva-160kw-ricardo-silent-diesel-generator-set-model-com-w220/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-W220 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/148.md"
-    },
-    {
-      "n": 149,
-      "url": "https://comappower.com/product/125kva-100kw-fawde-silent-diesel-generator-set-model-com-fw125/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-FW125 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/149.md"
-    },
-    {
-      "n": 150,
-      "url": "https://comappower.com/product/800kva-640kw-weichai-open-frame-diesel-generator-set-model-com-wb880/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-WB880 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/150.md"
-    },
-    {
-      "n": 151,
-      "url": "https://comappower.com/product/500kva-400kw-yuchai-silent-diesel-generator-set-model-com-yc400/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-YC400 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/151.md"
-    },
-    {
-      "n": 152,
-      "url": "https://comappower.com/product/125kva-100kw-sdec-silent-diesel-generator-set-model-com-sd100/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-SD100 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/152.md"
-    },
-    {
-      "n": 153,
-      "url": "https://comappower.com/product/500kva-400kw-woling-open-frame-diesel-generator-set-model-com-wl550/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-WL550 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/153.md"
-    },
-    {
-      "n": 154,
-      "url": "https://comappower.com/product/250kva-200kw-kofo-silent-diesel-generator-set-model-com-kf275/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-KF275 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/154.md"
-    },
-    {
-      "n": 155,
-      "url": "https://comappower.com/product/100kva-80kw-perkins-silent-diesel-generator-set-model-com-p110/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-P110 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/155.md"
-    },
-    {
-      "n": 156,
-      "url": "https://comappower.com/product/250kva-200kw-cummins-silent-diesel-generator-set-model-com-c275/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-C275 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/156.md"
-    },
-    {
-      "n": 157,
-      "url": "https://comappower.com/product/200kva-160kw-deutz-silent-diesel-generator-set-model-com-d220/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-D220 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/157.md"
-    },
-    {
-      "n": 158,
-      "url": "https://comappower.com/product/750kva-600kw-doosan-open-frame-diesel-generator-set-model-com-ds825/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-DS825 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/158.md"
-    },
-    {
-      "n": 159,
-      "url": "https://comappower.com/product/50kva-40kw-ricardo-silent-diesel-generator-set-model-com-w55/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-W55 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/159.md"
-    },
-    {
-      "n": 160,
-      "url": "https://comappower.com/product/300kva-240kw-fawde-silent-diesel-generator-set-model-com-fw300/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-FW300 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/160.md"
-    },
-    {
-      "n": 161,
       "url": "https://comappower.com/product/200kva-160kw-weichai-silent-diesel-generator-set-model-com-wp220/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Generator Model | COM-WP220 (Super Silent Canopy / Open Frame Optional)"
       ],
-      "file": "sources/comappower/161.md"
+      "file": "sources/comappower/140.md"
     },
     {
-      "n": 162,
-      "url": "https://comappower.com/product/40kva-32kw-yuchai-silent-diesel-generator-set-model-com-yc32/",
+      "n": 141,
+      "url": "https://comappower.com/product/1250kva-1000kw-yuchai-open-frame-diesel-generator-set-model-com-yc1000/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
-        "| Generator Model | COM-YC32 (Super Silent Canopy / Open Frame Optional)"
+        "| Generator Model | COM-YC1000 (Super Silent Canopy / Open Frame Optional)"
       ],
-      "file": "sources/comappower/162.md"
+      "file": "sources/comappower/141.md"
     },
     {
-      "n": 163,
-      "url": "https://comappower.com/product/500kva-400kw-sdec-silent-diesel-generator-set-model-com-sd400/",
+      "n": 142,
+      "url": "https://comappower.com/product/125kva-100kw-sdec-silent-diesel-generator-set-model-com-sd100/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
-        "| Generator Model | COM-SD400 (Super Silent Canopy / Open Frame Optional)"
+        "| Generator Model | COM-SD100 (Super Silent Canopy / Open Frame Optional)"
       ],
-      "file": "sources/comappower/163.md"
+      "file": "sources/comappower/142.md"
     },
     {
-      "n": 164,
-      "url": "https://comappower.com/product/15kva-12kw-yangdong-silent-diesel-generator-set-model-com-yd17/",
+      "n": 143,
+      "url": "https://comappower.com/product/500kva-400kw-kaixun-open-frame-diesel-generator-set-model-com-kp550/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
-        "| Generator Model | COM-YD17 (Super Silent Canopy / Open Frame Optional)"
+        "| Generator Model | COM-KP550 (Super Silent Canopy / Open Frame Optional)"
       ],
-      "file": "sources/comappower/164.md"
+      "file": "sources/comappower/143.md"
     },
     {
-      "n": 165,
-      "url": "https://comappower.com/product/45kva-36kw-perkins-silent-diesel-generator-set-model-com-p50/",
+      "n": 144,
+      "url": "https://comappower.com/product/60kva-48kw-kofo-silent-diesel-generator-set-model-com-kf66/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
-        "| Generator Model | COM-P50 (Super Silent Canopy / Open Frame Optional)"
+        "| Generator Model | COM-KF66 (Super Silent Canopy / Open Frame Optional)"
       ],
-      "file": "sources/comappower/165.md"
+      "file": "sources/comappower/144.md"
     },
     {
-      "n": 166,
-      "url": "https://comappower.com/product/150kva-120kw-cummins-silent-diesel-generator-set-model-com-c165/",
+      "n": 145,
+      "url": "https://comappower.com/product/100kva-80kw-perkins-silent-diesel-generator-set-model-com-p110/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
-        "| Generator Model | COM-C165 (Super Silent Canopy / Open Frame Optional)"
+        "| Generator Model | COM-P110 (Super Silent Canopy / Open Frame Optional)"
       ],
-      "file": "sources/comappower/166.md"
+      "file": "sources/comappower/145.md"
     },
     {
-      "n": 167,
-      "url": "https://comappower.com/product/500kva-400kw-deutz-open-frame-diesel-generator-set-model-com-d550/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-D550 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/167.md"
-    },
-    {
-      "n": 168,
-      "url": "https://comappower.com/product/500kva-400kw-lambert-silent-diesel-generator-set-model-com-lr500/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-LR500 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/168.md"
-    },
-    {
-      "n": 169,
-      "url": "https://comappower.com/product/312-5kva-250kw-ricardo-silent-diesel-generator-set-model-com-w344/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-W344 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/169.md"
-    },
-    {
-      "n": 170,
-      "url": "https://comappower.com/product/400kva-320kw-weichai-silent-diesel-generator-set-model-com-wp440/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-WP440 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/170.md"
-    },
-    {
-      "n": 171,
-      "url": "https://comappower.com/product/250kva-200kw-yuchai-silent-diesel-generator-set-model-com-yc200/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-YC200 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/171.md"
-    },
-    {
-      "n": 172,
-      "url": "https://comappower.com/product/30kva-24kw-yangdong-silent-diesel-generator-set-model-com-yd33/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-YD33 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/172.md"
-    },
-    {
-      "n": 173,
-      "url": "https://comappower.com/product/500kva-400kw-perkins-silent-diesel-generator-set-model-com-p550/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-P550 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/173.md"
-    },
-    {
-      "n": 174,
+      "n": 146,
       "url": "https://comappower.com/product/312-5kva-250kw-cummins-silent-diesel-generator-set-model-com-c350/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Generator Model | COM-C350 (Super Silent Canopy / Open Frame Optional)"
       ],
-      "file": "sources/comappower/174.md"
+      "file": "sources/comappower/146.md"
     },
     {
-      "n": 175,
+      "n": 147,
+      "url": "https://comappower.com/product/100kva-80kw-deutz-silent-diesel-generator-set-model-com-d110/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-D110 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/147.md"
+    },
+    {
+      "n": 148,
+      "url": "https://comappower.com/product/30kva-24kw-isuzu-silent-diesel-generator-set-model-com-is33/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-IS33 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/148.md"
+    },
+    {
+      "n": 149,
+      "url": "https://comappower.com/product/50kva-40kw-yanmar-silent-diesel-generator-set-model-com-ym55/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-YM55 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/149.md"
+    },
+    {
+      "n": 150,
+      "url": "https://comappower.com/product/450kva-360kw-doosan-silent-diesel-generator-set-model-com-ds500/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-DS500 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/150.md"
+    },
+    {
+      "n": 151,
+      "url": "https://comappower.com/product/25kva-20kw-ricardo-silent-diesel-generator-set-model-com-w28/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-W28 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/151.md"
+    },
+    {
+      "n": 152,
+      "url": "https://comappower.com/product/125kva-100kw-fawde-silent-diesel-generator-set-model-com-fw125/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-FW125 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/152.md"
+    },
+    {
+      "n": 153,
+      "url": "https://comappower.com/product/30kva-24kw-weichai-silent-diesel-generator-set-model-com-wp33/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-WP33 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/153.md"
+    },
+    {
+      "n": 154,
+      "url": "https://comappower.com/product/250kva-200kw-yuchai-silent-diesel-generator-set-model-com-yc200/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-YC200 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/154.md"
+    },
+    {
+      "n": 155,
+      "url": "https://comappower.com/product/500kva-400kw-sdec-silent-diesel-generator-set-model-com-sd400/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-SD400 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/155.md"
+    },
+    {
+      "n": 156,
+      "url": "https://comappower.com/product/500kva-400kw-woling-open-frame-diesel-generator-set-model-com-wl550/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-WL550 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/156.md"
+    },
+    {
+      "n": 157,
+      "url": "https://comappower.com/product/15kva-12kw-yangdong-silent-diesel-generator-set-model-com-yd17/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-YD17 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/157.md"
+    },
+    {
+      "n": 158,
+      "url": "https://comappower.com/product/45kva-36kw-perkins-silent-diesel-generator-set-model-com-p50/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-P50 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/158.md"
+    },
+    {
+      "n": 159,
+      "url": "https://comappower.com/product/500kva-400kw-cummins-silent-diesel-generator-set-model-com-c550/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-C550 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/159.md"
+    },
+    {
+      "n": 160,
+      "url": "https://comappower.com/product/200kva-160kw-deutz-silent-diesel-generator-set-model-com-d220/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-D220 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/160.md"
+    },
+    {
+      "n": 161,
+      "url": "https://comappower.com/product/750kva-600kw-doosan-open-frame-diesel-generator-set-model-com-ds825/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-DS825 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/161.md"
+    },
+    {
+      "n": 162,
+      "url": "https://comappower.com/product/50kva-40kw-ricardo-silent-diesel-generator-set-model-com-w55/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-W55 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/162.md"
+    },
+    {
+      "n": 163,
+      "url": "https://comappower.com/product/300kva-240kw-fawde-silent-diesel-generator-set-model-com-fw300/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-FW300 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/163.md"
+    },
+    {
+      "n": 164,
+      "url": "https://comappower.com/product/800kva-640kw-weichai-open-frame-diesel-generator-set-model-com-wb880/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-WB880 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/164.md"
+    },
+    {
+      "n": 165,
+      "url": "https://comappower.com/product/40kva-32kw-yuchai-silent-diesel-generator-set-model-com-yc32/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-YC32 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/165.md"
+    },
+    {
+      "n": 166,
+      "url": "https://comappower.com/product/250kva-200kw-sdec-silent-diesel-generator-set-model-com-sd200/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-SD200 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/166.md"
+    },
+    {
+      "n": 167,
       "url": "https://comappower.com/product/50kva-40kw-yangdong-silent-diesel-generator-set-model-com-yd55/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Generator Model | COM-YD55 (Super Silent Canopy / Open Frame Optional)"
       ],
-      "file": "sources/comappower/175.md"
+      "file": "sources/comappower/167.md"
     },
     {
-      "n": 176,
-      "url": "https://comappower.com/product/2250kva-1800kw-perkins-open-frame-diesel-generator-set-model-com-p2500/",
+      "n": 168,
+      "url": "https://comappower.com/product/500kva-400kw-perkins-silent-diesel-generator-set-model-com-p550/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
-        "| Generator Model | COM-P2500 (Super Silent Canopy / Open Frame Optional)"
+        "| Generator Model | COM-P550 (Super Silent Canopy / Open Frame Optional)"
       ],
-      "file": "sources/comappower/176.md"
+      "file": "sources/comappower/168.md"
     },
     {
-      "n": 177,
-      "url": "https://comappower.com/product/350kva-280kw-cummins-silent-diesel-generator-set-model-com-c385/",
+      "n": 169,
+      "url": "https://comappower.com/product/40kva-32kw-cummins-silent-diesel-generator-set-model-com-c44/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
-        "| Generator Model | COM-C385 (Super Silent Canopy / Open Frame Optional)"
+        "| Generator Model | COM-C44 (Super Silent Canopy / Open Frame Optional)"
       ],
-      "file": "sources/comappower/177.md"
+      "file": "sources/comappower/169.md"
     },
     {
-      "n": 178,
+      "n": 170,
+      "url": "https://comappower.com/product/500kva-400kw-deutz-open-frame-diesel-generator-set-model-com-d550/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-D550 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/170.md"
+    },
+    {
+      "n": 171,
+      "url": "https://comappower.com/product/312-5kva-250kw-ricardo-silent-diesel-generator-set-model-com-w344/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-W344 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/171.md"
+    },
+    {
+      "n": 172,
+      "url": "https://comappower.com/product/400kva-320kw-weichai-silent-diesel-generator-set-model-com-wp440/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-WP440 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/172.md"
+    },
+    {
+      "n": 173,
+      "url": "https://comappower.com/product/500kva-400kw-yuchai-silent-diesel-generator-set-model-com-yc400/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-YC400 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/173.md"
+    },
+    {
+      "n": 174,
       "url": "https://comappower.com/product/250kva-200kw-lambert-silent-diesel-generator-set-model-com-lr250/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Generator Model | COM-LR250 (Super Silent Canopy / Open Frame Optional)"
       ],
+      "file": "sources/comappower/174.md"
+    },
+    {
+      "n": 175,
+      "url": "https://comappower.com/product/200kva-160kw-perkins-silent-diesel-generator-set-model-com-p220/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-P220 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/175.md"
+    },
+    {
+      "n": 176,
+      "url": "https://comappower.com/product/350kva-280kw-cummins-silent-diesel-generator-set-model-com-c385/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-C385 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/176.md"
+    },
+    {
+      "n": 177,
+      "url": "https://comappower.com/product/500kva-400kw-lambert-silent-diesel-generator-set-model-com-lr500/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-LR500 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/177.md"
+    },
+    {
+      "n": 178,
+      "url": "https://comappower.com/product/2250kva-1800kw-perkins-open-frame-diesel-generator-set-model-com-p2500/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-P2500 (Super Silent Canopy / Open Frame Optional)"
+      ],
       "file": "sources/comappower/178.md"
     },
     {
       "n": 179,
+      "url": "https://comappower.com/product/250kva-200kw-cummins-silent-diesel-generator-set-model-com-c275/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-C275 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/179.md"
+    },
+    {
+      "n": 180,
+      "url": "https://comappower.com/product/250kva-200kw-dongfeng-silent-diesel-generator-set-model-com-df275/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-DF275 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/180.md"
+    },
+    {
+      "n": 181,
       "url": "https://comappower.com/product/1025kva-820kw-perkins-open-frame-diesel-generator-set-model-com-p1125/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Generator Model | COM-P1125 (Super Silent Canopy / Open Frame Optional)"
       ],
-      "file": "sources/comappower/179.md"
-    },
-    {
-      "n": 180,
-      "url": "https://comappower.com/product/200kva-160kw-cummins-silent-diesel-generator-set-model-com-c220/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-C220 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/180.md"
-    },
-    {
-      "n": 181,
-      "url": "https://comappower.com/product/200kva-160kw-woling-silent-diesel-generator-set-model-com-wl220/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-WL220 (Super Silent Canopy / Open Frame Optional)"
-      ],
       "file": "sources/comappower/181.md"
     },
     {
       "n": 182,
-      "url": "https://comappower.com/product/60kva-48kw-cummins-silent-diesel-generator-set-model-com-c66/",
+      "url": "https://comappower.com/product/150kva-120kw-cummins-silent-diesel-generator-set-model-com-c165/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
-        "| Generator Model | COM-C66 (Super Silent Canopy / Open Frame Optional)"
+        "| Generator Model | COM-C165 (Super Silent Canopy / Open Frame Optional)"
       ],
       "file": "sources/comappower/182.md"
     },
     {
       "n": 183,
-      "url": "https://comappower.com/product/250kva-200kw-dongfeng-silent-diesel-generator-set-model-com-df275/",
+      "url": "https://comappower.com/product/200kva-160kw-kaixun-silent-diesel-generator-set-model-com-kp220/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
-        "| Generator Model | COM-DF275 (Super Silent Canopy / Open Frame Optional)"
+        "| Generator Model | COM-KP220 (Super Silent Canopy / Open Frame Optional)"
       ],
       "file": "sources/comappower/183.md"
     },
@@ -928,71 +928,71 @@
     },
     {
       "n": 185,
-      "url": "https://comappower.com/product/200kva-160kw-kaixun-silent-diesel-generator-set-model-com-kp220/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-KP220 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/185.md"
-    },
-    {
-      "n": 186,
-      "url": "https://comappower.com/product/910kva-728kw-cummins-open-frame-diesel-generator-set-model-com-c1000/",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Generator Model | COM-C1000 (Super Silent Canopy / Open Frame Optional)"
-      ],
-      "file": "sources/comappower/186.md"
-    },
-    {
-      "n": 187,
       "url": "https://comappower.com/product/50kva-40kw-yto-silent-diesel-generator-set-model-com-yt50/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Generator Model | COM-YT50 (Super Silent Canopy / Open Frame Optional)"
       ],
-      "file": "sources/comappower/187.md"
+      "file": "sources/comappower/185.md"
     },
     {
-      "n": 188,
-      "url": "https://comappower.com/product/625kva-500kw-cummins-open-frame-diesel-generator-set-model-com-c688/",
+      "n": 186,
+      "url": "https://comappower.com/product/60kva-48kw-cummins-silent-diesel-generator-set-model-com-c66/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
-        "| Generator Model | COM-C688 (Super Silent Canopy / Open Frame Optional)"
+        "| Generator Model | COM-C66 (Super Silent Canopy / Open Frame Optional)"
       ],
-      "file": "sources/comappower/188.md"
+      "file": "sources/comappower/186.md"
     },
     {
-      "n": 189,
+      "n": 187,
       "url": "https://comappower.com/product/125kva-100kw-yto-silent-diesel-generator-set-model-com-yt125/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Generator Model | COM-YT125 (Super Silent Canopy / Open Frame Optional)"
       ],
-      "file": "sources/comappower/189.md"
+      "file": "sources/comappower/187.md"
     },
     {
-      "n": 190,
-      "url": "https://comappower.com/product/500kva-400kw-cummins-silent-diesel-generator-set-model-com-c550/",
+      "n": 188,
+      "url": "https://comappower.com/product/910kva-728kw-cummins-open-frame-diesel-generator-set-model-com-c1000/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
-        "| Generator Model | COM-C550 (Super Silent Canopy / Open Frame Optional)"
+        "| Generator Model | COM-C1000 (Super Silent Canopy / Open Frame Optional)"
       ],
-      "file": "sources/comappower/190.md"
+      "file": "sources/comappower/188.md"
     },
     {
-      "n": 191,
+      "n": 189,
       "url": "https://comappower.com/product/250kva-200kw-yto-silent-diesel-generator-set-model-com-yt250/",
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Generator Model | COM-YT250 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/189.md"
+    },
+    {
+      "n": 190,
+      "url": "https://comappower.com/product/625kva-500kw-cummins-open-frame-diesel-generator-set-model-com-c688/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-C688 (Super Silent Canopy / Open Frame Optional)"
+      ],
+      "file": "sources/comappower/190.md"
+    },
+    {
+      "n": 191,
+      "url": "https://comappower.com/product/200kva-160kw-cummins-silent-diesel-generator-set-model-com-c220/",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generator Model | COM-C220 (Super Silent Canopy / Open Frame Optional)"
       ],
       "file": "sources/comappower/191.md"
     },
@@ -1045,15 +1045,15 @@
     },
     {
       "n": 103,
-      "title": "100kVA 110kVA Deutz Silent Diesel Generator | Factory Price",
+      "title": "60kVA 66kVA Deutz Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
-        "| Generator Model | COM-D110 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 100 kVA / 80 kW",
-        "| Standby Power | 110 kVA / 88 kW",
-        "| Engine Brand & Model | Deutz BF4M2012C G2 (Water-cooled, 4-Stroke Diesel)",
+        "| Generator Model | COM-D66 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 60 kVA / 48 kW",
+        "| Standby Power | 66 kVA / 52.8 kW",
+        "| Engine Brand & Model | Deutz BF4M2012 (Water-cooled, 4-Stroke Diesel)",
         "| Displacement | 4.04L",
-        "| Fuel Consumption (100% Load) | 21.3 L/h",
+        "| Fuel Consumption (100% Load) | 12.5 L/h",
         "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
         "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
         "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
@@ -1193,15 +1193,15 @@
     },
     {
       "n": 105,
-      "title": "50kVA 55kVA Isuzu Silent Diesel Generator | Factory Price",
+      "title": "100kVA 110kVA Isuzu Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
-        "| Generator Model | COM-IS55 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 50 kVA / 40 kW",
-        "| Standby Power | 55 kVA / 44 kW",
-        "| Engine Brand & Model | Isuzu 4BD1-Z (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 3.856L",
-        "| Fuel Consumption (100% Load) | 12.2 L/h",
+        "| Generator Model | COM-IS110 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 100 kVA / 80 kW",
+        "| Standby Power | 110 kVA / 88 kW",
+        "| Engine Brand & Model | Isuzu 6BG1-Z1 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 5.885L",
+        "| Fuel Consumption (100% Load) | 24.1 L/h",
         "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
         "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
         "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
@@ -1989,15 +1989,15 @@
     },
     {
       "n": 123,
-      "title": "30kVA 33kVA Kofo Silent Diesel Generator | Factory Price",
+      "title": "200kVA 220kVA Woling Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
-        "| Generator Model | COM-KF33 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 30 kVA / 24 kW",
-        "| Standby Power | 33 kVA / 26.4 kW",
-        "| Engine Brand & Model | Kofo N4100DS-30 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 3.61L",
-        "| Fuel Consumption (100% Load) | 7.2 L/h",
+        "| Generator Model | COM-WL220 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 200 kVA / 160 kW",
+        "| Standby Power | 220 kVA / 176 kW",
+        "| Engine Brand & Model | Woling WLD206 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 8.27L",
+        "| Fuel Consumption (100% Load) | 205 g/kW.h",
         "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
         "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
         "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
@@ -2064,6 +2064,22 @@
     },
     {
       "n": 125,
+      "title": "30kVA 33kVA Kofo Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-KF33 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 30 kVA / 24 kW",
+        "| Standby Power | 33 kVA / 26.4 kW",
+        "| Engine Brand & Model | Kofo N4100DS-30 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 3.61L",
+        "| Fuel Consumption (100% Load) | 7.2 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 127,
       "title": "300kVA 330kVA Perkins Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
@@ -2073,22 +2089,6 @@
         "| Engine Brand & Model | Perkins 1506A-E88TAG5 (Water-cooled, 4-Stroke Diesel)",
         "| Displacement | 8.8L",
         "| Fuel Consumption (100% Load) | 65.0 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 127,
-      "title": "40kVA 44kVA Cummins Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-C44 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 40 kVA / 32 kW",
-        "| Standby Power | 44 kVA / 35.2 kW",
-        "| Engine Brand & Model | Cummins 4BT3.9-G2 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 3.9L",
-        "| Fuel Consumption (100% Load) | 9.3 L/h",
         "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
         "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
         "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
@@ -2146,15 +2146,15 @@
     },
     {
       "n": 129,
-      "title": "60kVA 66kVA Deutz Silent Diesel Generator | Factory Price",
+      "title": "100kVA 110kVA Cummins Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
-        "| Generator Model | COM-D66 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 60 kVA / 48 kW",
-        "| Standby Power | 66 kVA / 52.8 kW",
-        "| Engine Brand & Model | Deutz BF4M2012 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 4.04L",
-        "| Fuel Consumption (100% Load) | 12.5 L/h",
+        "| Generator Model | COM-C110 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 100 kVA / 80 kW",
+        "| Standby Power | 110 kVA / 88 kW",
+        "| Engine Brand & Model | Cummins 6BT5.9-G2 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 5.9L",
+        "| Fuel Consumption (100% Load) | 24.0 L/h",
         "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
         "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
         "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
@@ -2162,15 +2162,15 @@
     },
     {
       "n": 130,
-      "title": "100kVA 110kVA Isuzu Silent Diesel Generator | Factory Price",
+      "title": "30kVA 33kVA Deutz Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
-        "| Generator Model | COM-IS110 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 100 kVA / 80 kW",
-        "| Standby Power | 110 kVA / 88 kW",
-        "| Engine Brand & Model | Isuzu 6BG1-Z1 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 5.885L",
-        "| Fuel Consumption (100% Load) | 24.1 L/h",
+        "| Generator Model | COM-D33 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 30 kVA / 24 kW",
+        "| Standby Power | 33 kVA / 26.4 kW",
+        "| Engine Brand & Model | Deutz BFM3 G2 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 3.168L",
+        "| Fuel Consumption (100% Load) | 7.7 L/h",
         "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
         "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
         "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
@@ -2178,6 +2178,22 @@
     },
     {
       "n": 131,
+      "title": "30kVA 33kVA Yangdong Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-YD33 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 30 kVA / 24 kW",
+        "| Standby Power | 33 kVA / 26.4 kW",
+        "| Engine Brand & Model | Yangdong Y4100D (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 3.707L",
+        "| Fuel Consumption (100% Load) | 8.4 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 132,
       "title": "500kVA 550kVA Dongfeng Open Frame Diesel Generator | Factory Price",
       "header": [],
       "rows": [
@@ -2193,7 +2209,39 @@
       ]
     },
     {
-      "n": 132,
+      "n": 133,
+      "title": "250kVA 275kVA Kofo Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-KF275 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 250 kVA / 200 kW",
+        "| Standby Power | 275 kVA / 220 kW",
+        "| Engine Brand & Model | Kofo WT108-231DE (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 9.73L",
+        "| Fuel Consumption (100% Load) | 50.0 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 134,
+      "title": "50kVA 55kVA Isuzu Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-IS55 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 50 kVA / 40 kW",
+        "| Standby Power | 55 kVA / 44 kW",
+        "| Engine Brand & Model | Isuzu 4BD1-Z (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 3.856L",
+        "| Fuel Consumption (100% Load) | 12.2 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 135,
       "title": "30kVA 33kVA Yanmar Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
@@ -2209,7 +2257,7 @@
       ]
     },
     {
-      "n": 133,
+      "n": 136,
       "title": "300kVA 330kVA Doosan Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
@@ -2225,23 +2273,23 @@
       ]
     },
     {
-      "n": 134,
-      "title": "25kVA 27.5kVA Ricardo Silent Diesel Generator | Factory Price",
+      "n": 137,
+      "title": "200kVA 220kVA Ricardo Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
-        "| Generator Model | COM-W28 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 25 kVA / 20 kW",
-        "| Standby Power | 27.5 kVA / 22 kW",
-        "| Engine Brand & Model | Ricardo K495D (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 3.26L",
-        "| Fuel Consumption (100% Load) | 7.3 L/h",
+        "| Generator Model | COM-W220 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 200 kVA / 160 kW",
+        "| Standby Power | 220 kVA / 176 kW",
+        "| Engine Brand & Model | Ricardo 6126-68DE (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 9.73L",
+        "| Fuel Consumption (100% Load) | 50.6 L/h",
         "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
         "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
         "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
       ]
     },
     {
-      "n": 135,
+      "n": 138,
       "title": "62.5kVA 68.8kVA FAWDE Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
@@ -2253,54 +2301,6 @@
         "| Fuel Consumption (100% Load) | 215 g/kW.h",
         "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
         "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 136,
-      "title": "30kVA 33kVA Weichai Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-WP33 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 30 kVA / 24 kW",
-        "| Standby Power | 33 kVA / 26.4 kW",
-        "| Engine Brand & Model | Weichai WP2.3D33E200 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 2.289L",
-        "| Fuel Consumption (100% Load) | 7.5 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 137,
-      "title": "1250kVA 1375kVA Yuchai Open Frame Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-YC1000 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 1250 kVA / 1000 kW",
-        "| Standby Power | 1375 kVA / 1100 kW",
-        "| Engine Brand & Model | Yuchai YC12VC1680L-D31 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 79.17L",
-        "| Fuel Consumption (100% Load) | 195 g/kW.h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 138,
-      "title": "250kVA 275kVA SDEC Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-SD200 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 250 kVA / 200 kW",
-        "| Standby Power | 275 kVA / 220 kW",
-        "| Engine Brand & Model | SDEC 6DTAA8.9-G23 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 8.9L",
-        "| Fuel Consumption (100% Load) | 198 g/kW.h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
         "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
       ]
     },
@@ -2319,342 +2319,6 @@
     },
     {
       "n": 140,
-      "title": "500kVA 550kVA Kaixun Open Frame Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-KP550 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 500 kVA / 400 kW",
-        "| Standby Power | 550 kVA / 440 kW",
-        "| Engine Brand & Model | Kaixun KPV510 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 25.8L",
-        "| Fuel Consumption (100% Load) | 198 g/kW.h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 141,
-      "title": "60kVA 66kVA Kofo Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-KF66 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 60 kVA / 48 kW",
-        "| Standby Power | 66 kVA / 53 kW",
-        "| Engine Brand & Model | Kofo N4105ZDS (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 4.15L",
-        "| Fuel Consumption (100% Load) | 15.2 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 142,
-      "title": "200kVA 220kVA Perkins Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-P220 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 200 kVA / 160 kW",
-        "| Standby Power | 220 kVA / 176 kW",
-        "| Engine Brand & Model | Perkins 1106A-70TAG4 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 7.01L",
-        "| Fuel Consumption (100% Load) | 45.8 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 143,
-      "title": "100kVA 110kVA Cummins Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-C110 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 100 kVA / 80 kW",
-        "| Standby Power | 110 kVA / 88 kW",
-        "| Engine Brand & Model | Cummins 6BT5.9-G2 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 5.9L",
-        "| Fuel Consumption (100% Load) | 24.0 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 144,
-      "title": "30kVA 33kVA Deutz Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-D33 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 30 kVA / 24 kW",
-        "| Standby Power | 33 kVA / 26.4 kW",
-        "| Engine Brand & Model | Deutz BFM3 G2 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 3.168L",
-        "| Fuel Consumption (100% Load) | 7.7 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 145,
-      "title": "30kVA 33kVA Isuzu Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-IS33 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 30 kVA / 24 kW",
-        "| Standby Power | 33 kVA / 26.4 kW",
-        "| Engine Brand & Model | Isuzu 4JB1T (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 2.779L",
-        "| Fuel Consumption (100% Load) | 7.27 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 146,
-      "title": "50kVA 55kVA Yanmar Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-YM55 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 50 kVA / 40 kW",
-        "| Standby Power | 55 kVA / 44 kW",
-        "| Engine Brand & Model | Yanmar 4TNV106-GGE (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 4.412L",
-        "| Fuel Consumption (100% Load) | 12.6 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 147,
-      "title": "450kVA 500kVA Doosan Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-DS500 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 450 kVA / 360 kW",
-        "| Standby Power | 500 kVA / 400 kW",
-        "| Engine Brand & Model | Doosan DP158LC (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 14.6L",
-        "| Fuel Consumption (100% Load) | 72.9 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 148,
-      "title": "200kVA 220kVA Ricardo Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-W220 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 200 kVA / 160 kW",
-        "| Standby Power | 220 kVA / 176 kW",
-        "| Engine Brand & Model | Ricardo 6126-68DE (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 9.73L",
-        "| Fuel Consumption (100% Load) | 50.6 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 149,
-      "title": "125kVA 137.5kVA FAWDE Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-FW125 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 125 kVA / 100 kW",
-        "| Standby Power | 137.5 kVA / 110 kW",
-        "| Engine Brand & Model | FAWDE CA6DF2-17D-YFD10W (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 7.13L",
-        "| Fuel Consumption (100% Load) | 202 g/kW.h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 150,
-      "title": "800kVA 880kVA Weichai Open Frame Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-WB880 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 800 kVA / 640 kW",
-        "| Standby Power | 880 kVA / 704 kW",
-        "| Engine Brand & Model | Weichai 12M26D792E200 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 31.8L",
-        "| Fuel Consumption (100% Load) | 162.0 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 151,
-      "title": "500kVA 550kVA Yuchai Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-YC400 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 500 kVA / 400 kW",
-        "| Standby Power | 550 kVA / 440 kW",
-        "| Engine Brand & Model | Yuchai YC6T660L-D20 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 16.3L",
-        "| Fuel Consumption (100% Load) | 195 g/kW.h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 152,
-      "title": "125kVA 138kVA SDEC Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-SD100 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 125 kVA / 100 kW",
-        "| Standby Power | 138 kVA / 110 kW",
-        "| Engine Brand & Model | SDEC 4HTAA4.3-G22 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 4.3L",
-        "| Fuel Consumption (100% Load) | 202 g/kW.h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 153,
-      "title": "500kVA 550kVA Woling Open Frame Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-WL550 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 500 kVA / 400 kW",
-        "| Standby Power | 550 kVA / 440 kW",
-        "| Engine Brand & Model | Woling WLV510 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 25.8L",
-        "| Fuel Consumption (100% Load) | 200 g/kW.h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 154,
-      "title": "250kVA 275kVA Kofo Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-KF275 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 250 kVA / 200 kW",
-        "| Standby Power | 275 kVA / 220 kW",
-        "| Engine Brand & Model | Kofo WT108-231DE (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 9.73L",
-        "| Fuel Consumption (100% Load) | 50.0 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 155,
-      "title": "100kVA 110kVA Perkins Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-P110 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 100 kVA / 80 kW",
-        "| Standby Power | 110 kVA / 88 kW",
-        "| Engine Brand & Model | Perkins 1104C-44TAG2 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 4.41L",
-        "| Fuel Consumption (100% Load) | 22.6 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 156,
-      "title": "250kVA 275kVA Cummins Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-C275 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 250 kVA / 200 kW",
-        "| Standby Power | 275 kVA / 220 kW",
-        "| Engine Brand & Model | Cummins 6LTAA8.9-G2 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 8.9L",
-        "| Fuel Consumption (100% Load) | 53.0 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 157,
-      "title": "200kVA 220kVA Deutz Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-D220 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 200 kVA / 160 kW",
-        "| Standby Power | 220 kVA / 176 kW",
-        "| Engine Brand & Model | Deutz BF6M1013FCG3 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 7.15L",
-        "| Fuel Consumption (100% Load) | 45.6 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 158,
-      "title": "750kVA 825kVA Doosan Open Frame Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-DS825 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 750 kVA / 600 kW",
-        "| Standby Power | 825 kVA / 660 kW",
-        "| Engine Brand & Model | Doosan DP222LC (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 21.9L",
-        "| Fuel Consumption (100% Load) | 119.1 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 159,
-      "title": "50kVA 55kVA Ricardo Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-W55 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 50 kVA / 40 kW",
-        "| Standby Power | 55 kVA / 44 kW",
-        "| Engine Brand & Model | Ricardo N4105ZD (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 4.15L",
-        "| Fuel Consumption (100% Load) | 14.64 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 160,
-      "title": "300kVA 330kVA FAWDE Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-FW300 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 300 kVA / 240 kW",
-        "| Standby Power | 330 kVA / 264 kW",
-        "| Engine Brand & Model | FAWDE CA6DM21-39D (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 11.04L",
-        "| Fuel Consumption (100% Load) | 189 g/kW.h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 161,
       "title": "200kVA 220kVA Weichai Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
@@ -2670,31 +2334,15 @@
       ]
     },
     {
-      "n": 162,
-      "title": "40kVA 44kVA Yuchai Silent Diesel Generator | Factory Price",
+      "n": 141,
+      "title": "1250kVA 1375kVA Yuchai Open Frame Diesel Generator | Factory Price",
       "header": [],
       "rows": [
-        "| Generator Model | COM-YC32 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 40 kVA / 32 kW",
-        "| Standby Power | 44 kVA / 35 kW",
-        "| Engine Brand & Model | Yuchai YC4D60-D21 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 4.21L",
-        "| Fuel Consumption (100% Load) | 232 g/kW.h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 163,
-      "title": "500kVA 550kVA SDEC Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-SD400 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 500 kVA / 400 kW",
-        "| Standby Power | 550 kVA / 440 kW",
-        "| Engine Brand & Model | SDEC 6KTAA25-G36 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 25.0L",
+        "| Generator Model | COM-YC1000 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 1250 kVA / 1000 kW",
+        "| Standby Power | 1375 kVA / 1100 kW",
+        "| Engine Brand & Model | Yuchai YC12VC1680L-D31 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 79.17L",
         "| Fuel Consumption (100% Load) | 195 g/kW.h",
         "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
         "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
@@ -2702,167 +2350,71 @@
       ]
     },
     {
-      "n": 164,
-      "title": "15kVA 16.5kVA Yangdong Silent Diesel Generator | Factory Price",
+      "n": 142,
+      "title": "125kVA 138kVA SDEC Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
-        "| Generator Model | COM-YD17 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 15 kVA / 12 kW",
-        "| Standby Power | 16.5 kVA / 13.2 kW",
-        "| Engine Brand & Model | Yangdong YND485D (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 2.043L",
-        "| Fuel Consumption (100% Load) | 4.35 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 165,
-      "title": "45kVA 50kVA Perkins Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-P50 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 45 kVA / 36 kW",
-        "| Standby Power | 50 kVA / 40 kW",
-        "| Engine Brand & Model | Perkins 1103A-33TG1 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 3.3L",
-        "| Fuel Consumption (100% Load) | 10.8 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 166,
-      "title": "150kVA 165kVA Cummins Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-C165 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 150 kVA / 120 kW",
-        "| Standby Power | 165 kVA / 132 kW",
-        "| Engine Brand & Model | Cummins 6BTAA5.9-G12 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 5.9L",
-        "| Fuel Consumption (100% Load) | 32.5 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 167,
-      "title": "500kVA 550kVA Deutz Open Frame Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-D550 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 500 kVA / 400 kW",
-        "| Standby Power | 550 kVA / 440 kW",
-        "| Engine Brand & Model | Deutz BF8M1015CP-LAG2 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 15.874L",
-        "| Fuel Consumption (100% Load) | 106.0 L/h",
+        "| Generator Model | COM-SD100 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 125 kVA / 100 kW",
+        "| Standby Power | 138 kVA / 110 kW",
+        "| Engine Brand & Model | SDEC 4HTAA4.3-G22 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 4.3L",
+        "| Fuel Consumption (100% Load) | 202 g/kW.h",
         "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
         "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
         "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
       ]
     },
     {
-      "n": 168,
-      "title": "500kVA 550kVA Lambert Silent Diesel Generator | Factory Price",
+      "n": 143,
+      "title": "500kVA 550kVA Kaixun Open Frame Diesel Generator | Factory Price",
       "header": [],
       "rows": [
-        "| Generator Model | COM-LR500 (Super Silent Canopy / Open Frame Optional)",
+        "| Generator Model | COM-KP550 (Super Silent Canopy / Open Frame Optional)",
         "| Prime Power | 500 kVA / 400 kW",
         "| Standby Power | 550 kVA / 440 kW",
-        "| Engine Brand & Model | Lambert D2765A1-1 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 12.6L",
-        "| Fuel Consumption (100% Load) | 209 g/kW.h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 169,
-      "title": "312.5kVA 343.75kVA Ricardo Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-W344 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 312.5 kVA / 250 kW",
-        "| Standby Power | 343.75 kVA / 275 kW",
-        "| Engine Brand & Model | Ricardo WT12D-308 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 11.6L",
-        "| Fuel Consumption (100% Load) | 72.85 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 170,
-      "title": "400kVA 440kVA Weichai Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-WP440 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 400 kVA / 320 kW",
-        "| Standby Power | 440 kVA / 352 kW",
-        "| Engine Brand & Model | Weichai WP13D405E200 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 12.54L",
-        "| Fuel Consumption (100% Load) | 84.5 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 171,
-      "title": "250kVA 275kVA Yuchai Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-YC200 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 250 kVA / 200 kW",
-        "| Standby Power | 275 kVA / 220 kW",
-        "| Engine Brand & Model | Yuchai YC6MK350L-D20 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 10.34L",
-        "| Fuel Consumption (100% Load) | 195 g/kW.h",
+        "| Engine Brand & Model | Kaixun KPV510 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 25.8L",
+        "| Fuel Consumption (100% Load) | 198 g/kW.h",
         "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
         "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
         "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
       ]
     },
     {
-      "n": 172,
-      "title": "30kVA 33kVA Yangdong Silent Diesel Generator | Factory Price",
+      "n": 144,
+      "title": "60kVA 66kVA Kofo Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
-        "| Generator Model | COM-YD33 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 30 kVA / 24 kW",
-        "| Standby Power | 33 kVA / 26.4 kW",
-        "| Engine Brand & Model | Yangdong Y4100D (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 3.707L",
-        "| Fuel Consumption (100% Load) | 8.4 L/h",
+        "| Generator Model | COM-KF66 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 60 kVA / 48 kW",
+        "| Standby Power | 66 kVA / 53 kW",
+        "| Engine Brand & Model | Kofo N4105ZDS (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 4.15L",
+        "| Fuel Consumption (100% Load) | 15.2 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 145,
+      "title": "100kVA 110kVA Perkins Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-P110 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 100 kVA / 80 kW",
+        "| Standby Power | 110 kVA / 88 kW",
+        "| Engine Brand & Model | Perkins 1104C-44TAG2 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 4.41L",
+        "| Fuel Consumption (100% Load) | 22.6 L/h",
         "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
         "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
         "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
       ]
     },
     {
-      "n": 173,
-      "title": "500kVA 550kVA Perkins Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-P550 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 500 kVA / 400 kW",
-        "| Standby Power | 550 kVA / 440 kW",
-        "| Engine Brand & Model | Perkins 2506C-E15TAG2 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 15.2L",
-        "| Fuel Consumption (100% Load) | 106.0 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 174,
+      "n": 146,
       "title": "312.5kVA 350kVA Cummins Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
@@ -2878,7 +2430,327 @@
       ]
     },
     {
-      "n": 175,
+      "n": 147,
+      "title": "100kVA 110kVA Deutz Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-D110 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 100 kVA / 80 kW",
+        "| Standby Power | 110 kVA / 88 kW",
+        "| Engine Brand & Model | Deutz BF4M2012C G2 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 4.04L",
+        "| Fuel Consumption (100% Load) | 21.3 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 148,
+      "title": "30kVA 33kVA Isuzu Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-IS33 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 30 kVA / 24 kW",
+        "| Standby Power | 33 kVA / 26.4 kW",
+        "| Engine Brand & Model | Isuzu 4JB1T (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 2.779L",
+        "| Fuel Consumption (100% Load) | 7.27 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 149,
+      "title": "50kVA 55kVA Yanmar Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-YM55 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 50 kVA / 40 kW",
+        "| Standby Power | 55 kVA / 44 kW",
+        "| Engine Brand & Model | Yanmar 4TNV106-GGE (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 4.412L",
+        "| Fuel Consumption (100% Load) | 12.6 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 150,
+      "title": "450kVA 500kVA Doosan Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-DS500 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 450 kVA / 360 kW",
+        "| Standby Power | 500 kVA / 400 kW",
+        "| Engine Brand & Model | Doosan DP158LC (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 14.6L",
+        "| Fuel Consumption (100% Load) | 72.9 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 151,
+      "title": "25kVA 27.5kVA Ricardo Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-W28 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 25 kVA / 20 kW",
+        "| Standby Power | 27.5 kVA / 22 kW",
+        "| Engine Brand & Model | Ricardo K495D (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 3.26L",
+        "| Fuel Consumption (100% Load) | 7.3 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 152,
+      "title": "125kVA 137.5kVA FAWDE Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-FW125 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 125 kVA / 100 kW",
+        "| Standby Power | 137.5 kVA / 110 kW",
+        "| Engine Brand & Model | FAWDE CA6DF2-17D-YFD10W (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 7.13L",
+        "| Fuel Consumption (100% Load) | 202 g/kW.h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 153,
+      "title": "30kVA 33kVA Weichai Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-WP33 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 30 kVA / 24 kW",
+        "| Standby Power | 33 kVA / 26.4 kW",
+        "| Engine Brand & Model | Weichai WP2.3D33E200 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 2.289L",
+        "| Fuel Consumption (100% Load) | 7.5 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 154,
+      "title": "250kVA 275kVA Yuchai Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-YC200 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 250 kVA / 200 kW",
+        "| Standby Power | 275 kVA / 220 kW",
+        "| Engine Brand & Model | Yuchai YC6MK350L-D20 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 10.34L",
+        "| Fuel Consumption (100% Load) | 195 g/kW.h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 155,
+      "title": "500kVA 550kVA SDEC Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-SD400 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 500 kVA / 400 kW",
+        "| Standby Power | 550 kVA / 440 kW",
+        "| Engine Brand & Model | SDEC 6KTAA25-G36 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 25.0L",
+        "| Fuel Consumption (100% Load) | 195 g/kW.h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 156,
+      "title": "500kVA 550kVA Woling Open Frame Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-WL550 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 500 kVA / 400 kW",
+        "| Standby Power | 550 kVA / 440 kW",
+        "| Engine Brand & Model | Woling WLV510 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 25.8L",
+        "| Fuel Consumption (100% Load) | 200 g/kW.h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 157,
+      "title": "15kVA 16.5kVA Yangdong Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-YD17 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 15 kVA / 12 kW",
+        "| Standby Power | 16.5 kVA / 13.2 kW",
+        "| Engine Brand & Model | Yangdong YND485D (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 2.043L",
+        "| Fuel Consumption (100% Load) | 4.35 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 158,
+      "title": "45kVA 50kVA Perkins Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-P50 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 45 kVA / 36 kW",
+        "| Standby Power | 50 kVA / 40 kW",
+        "| Engine Brand & Model | Perkins 1103A-33TG1 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 3.3L",
+        "| Fuel Consumption (100% Load) | 10.8 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 159,
+      "title": "500kVA 550kVA Cummins Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-C550 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 500 kVA / 400 kW",
+        "| Standby Power | 550 kVA / 440 kW",
+        "| Engine Brand & Model | Cummins QSZ13-G3 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 13.0L",
+        "| Fuel Consumption (100% Load) | 101.0 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 160,
+      "title": "200kVA 220kVA Deutz Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-D220 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 200 kVA / 160 kW",
+        "| Standby Power | 220 kVA / 176 kW",
+        "| Engine Brand & Model | Deutz BF6M1013FCG3 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 7.15L",
+        "| Fuel Consumption (100% Load) | 45.6 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 161,
+      "title": "750kVA 825kVA Doosan Open Frame Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-DS825 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 750 kVA / 600 kW",
+        "| Standby Power | 825 kVA / 660 kW",
+        "| Engine Brand & Model | Doosan DP222LC (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 21.9L",
+        "| Fuel Consumption (100% Load) | 119.1 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 162,
+      "title": "50kVA 55kVA Ricardo Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-W55 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 50 kVA / 40 kW",
+        "| Standby Power | 55 kVA / 44 kW",
+        "| Engine Brand & Model | Ricardo N4105ZD (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 4.15L",
+        "| Fuel Consumption (100% Load) | 14.64 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 163,
+      "title": "300kVA 330kVA FAWDE Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-FW300 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 300 kVA / 240 kW",
+        "| Standby Power | 330 kVA / 264 kW",
+        "| Engine Brand & Model | FAWDE CA6DM21-39D (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 11.04L",
+        "| Fuel Consumption (100% Load) | 189 g/kW.h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 164,
+      "title": "800kVA 880kVA Weichai Open Frame Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-WB880 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 800 kVA / 640 kW",
+        "| Standby Power | 880 kVA / 704 kW",
+        "| Engine Brand & Model | Weichai 12M26D792E200 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 31.8L",
+        "| Fuel Consumption (100% Load) | 162.0 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 165,
+      "title": "40kVA 44kVA Yuchai Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-YC32 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 40 kVA / 32 kW",
+        "| Standby Power | 44 kVA / 35 kW",
+        "| Engine Brand & Model | Yuchai YC4D60-D21 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 4.21L",
+        "| Fuel Consumption (100% Load) | 232 g/kW.h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 166,
+      "title": "250kVA 275kVA SDEC Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-SD200 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 250 kVA / 200 kW",
+        "| Standby Power | 275 kVA / 220 kW",
+        "| Engine Brand & Model | SDEC 6DTAA8.9-G23 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 8.9L",
+        "| Fuel Consumption (100% Load) | 198 g/kW.h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 167,
       "title": "50kVA 55kVA Yangdong Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
@@ -2894,39 +2766,103 @@
       ]
     },
     {
-      "n": 176,
-      "title": "2250kVA 2500kVA Perkins Open Frame Diesel Generator | Factory Price",
+      "n": 168,
+      "title": "500kVA 550kVA Perkins Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
-        "| Generator Model | COM-P2500 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 2250 kVA / 1800 kW",
-        "| Standby Power | 2500 kVA / 2000 kW",
-        "| Engine Brand & Model | Perkins 4016-61TRG3 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 61.123L",
-        "| Fuel Consumption (100% Load) | 470.0 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 177,
-      "title": "350kVA 385kVA Cummins Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-C385 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 350 kVA / 280 kW",
-        "| Standby Power | 385 kVA / 308 kW",
-        "| Engine Brand & Model | Cummins NTA855-G2A (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 14.0L",
-        "| Fuel Consumption (100% Load) | 71.9 L/h",
+        "| Generator Model | COM-P550 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 500 kVA / 400 kW",
+        "| Standby Power | 550 kVA / 440 kW",
+        "| Engine Brand & Model | Perkins 2506C-E15TAG2 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 15.2L",
+        "| Fuel Consumption (100% Load) | 106.0 L/h",
         "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
         "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
         "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
       ]
     },
     {
-      "n": 178,
+      "n": 169,
+      "title": "40kVA 44kVA Cummins Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-C44 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 40 kVA / 32 kW",
+        "| Standby Power | 44 kVA / 35.2 kW",
+        "| Engine Brand & Model | Cummins 4BT3.9-G2 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 3.9L",
+        "| Fuel Consumption (100% Load) | 9.3 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 170,
+      "title": "500kVA 550kVA Deutz Open Frame Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-D550 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 500 kVA / 400 kW",
+        "| Standby Power | 550 kVA / 440 kW",
+        "| Engine Brand & Model | Deutz BF8M1015CP-LAG2 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 15.874L",
+        "| Fuel Consumption (100% Load) | 106.0 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 171,
+      "title": "312.5kVA 343.75kVA Ricardo Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-W344 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 312.5 kVA / 250 kW",
+        "| Standby Power | 343.75 kVA / 275 kW",
+        "| Engine Brand & Model | Ricardo WT12D-308 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 11.6L",
+        "| Fuel Consumption (100% Load) | 72.85 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 172,
+      "title": "400kVA 440kVA Weichai Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-WP440 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 400 kVA / 320 kW",
+        "| Standby Power | 440 kVA / 352 kW",
+        "| Engine Brand & Model | Weichai WP13D405E200 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 12.54L",
+        "| Fuel Consumption (100% Load) | 84.5 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 173,
+      "title": "500kVA 550kVA Yuchai Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-YC400 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 500 kVA / 400 kW",
+        "| Standby Power | 550 kVA / 440 kW",
+        "| Engine Brand & Model | Yuchai YC6T660L-D20 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 16.3L",
+        "| Fuel Consumption (100% Load) | 195 g/kW.h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 174,
       "title": "250kVA 275kVA Lambert Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
@@ -2942,7 +2878,103 @@
       ]
     },
     {
+      "n": 175,
+      "title": "200kVA 220kVA Perkins Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-P220 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 200 kVA / 160 kW",
+        "| Standby Power | 220 kVA / 176 kW",
+        "| Engine Brand & Model | Perkins 1106A-70TAG4 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 7.01L",
+        "| Fuel Consumption (100% Load) | 45.8 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 176,
+      "title": "350kVA 385kVA Cummins Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-C385 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 350 kVA / 280 kW",
+        "| Standby Power | 385 kVA / 308 kW",
+        "| Engine Brand & Model | Cummins NTA855-G2A (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 14.0L",
+        "| Fuel Consumption (100% Load) | 71.9 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 177,
+      "title": "500kVA 550kVA Lambert Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-LR500 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 500 kVA / 400 kW",
+        "| Standby Power | 550 kVA / 440 kW",
+        "| Engine Brand & Model | Lambert D2765A1-1 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 12.6L",
+        "| Fuel Consumption (100% Load) | 209 g/kW.h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 178,
+      "title": "2250kVA 2500kVA Perkins Open Frame Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-P2500 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 2250 kVA / 1800 kW",
+        "| Standby Power | 2500 kVA / 2000 kW",
+        "| Engine Brand & Model | Perkins 4016-61TRG3 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 61.123L",
+        "| Fuel Consumption (100% Load) | 470.0 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
       "n": 179,
+      "title": "250kVA 275kVA Cummins Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-C275 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 250 kVA / 200 kW",
+        "| Standby Power | 275 kVA / 220 kW",
+        "| Engine Brand & Model | Cummins 6LTAA8.9-G2 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 8.9L",
+        "| Fuel Consumption (100% Load) | 53.0 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 180,
+      "title": "250kVA 275kVA Dongfeng Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-DF275 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 250 kVA / 200 kW",
+        "| Standby Power | 275 kVA / 220 kW",
+        "| Engine Brand & Model | Dongfeng SYD88TAD26 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 8.82L",
+        "| Fuel Consumption (100% Load) | 202 g/kW.h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 181,
       "title": "1025kVA 1125kVA Perkins Open Frame Diesel Generator | Factory Price",
       "header": [],
       "rows": [
@@ -2958,48 +2990,16 @@
       ]
     },
     {
-      "n": 180,
-      "title": "200kVA 220kVA Cummins Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-C220 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 200 kVA / 160 kW",
-        "| Standby Power | 220 kVA / 176 kW",
-        "| Engine Brand & Model | Cummins 6CTAA8.3-G2 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 8.3L",
-        "| Fuel Consumption (100% Load) | 45.0 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 181,
-      "title": "200kVA 220kVA Woling Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-WL220 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 200 kVA / 160 kW",
-        "| Standby Power | 220 kVA / 176 kW",
-        "| Engine Brand & Model | Woling WLD206 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 8.27L",
-        "| Fuel Consumption (100% Load) | 205 g/kW.h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
       "n": 182,
-      "title": "60kVA 66kVA Cummins Silent Diesel Generator | Factory Price",
+      "title": "150kVA 165kVA Cummins Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
-        "| Generator Model | COM-C66 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 60 kVA / 48 kW",
-        "| Standby Power | 66 kVA / 52.8 kW",
-        "| Engine Brand & Model | Cummins 4BTA3.9-G2 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 3.9L",
-        "| Fuel Consumption (100% Load) | 14.1 L/h",
+        "| Generator Model | COM-C165 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 150 kVA / 120 kW",
+        "| Standby Power | 165 kVA / 132 kW",
+        "| Engine Brand & Model | Cummins 6BTAA5.9-G12 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 5.9L",
+        "| Fuel Consumption (100% Load) | 32.5 L/h",
         "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
         "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
         "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
@@ -3007,15 +3007,15 @@
     },
     {
       "n": 183,
-      "title": "250kVA 275kVA Dongfeng Silent Diesel Generator | Factory Price",
+      "title": "200kVA 220kVA Kaixun Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
-        "| Generator Model | COM-DF275 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 250 kVA / 200 kW",
-        "| Standby Power | 275 kVA / 220 kW",
-        "| Engine Brand & Model | Dongfeng SYD88TAD26 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 8.82L",
-        "| Fuel Consumption (100% Load) | 202 g/kW.h",
+        "| Generator Model | COM-KP220 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 200 kVA / 160 kW",
+        "| Standby Power | 220 kVA / 176 kW",
+        "| Engine Brand & Model | Kaixun KP8D280D2 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 8.27L",
+        "| Fuel Consumption (100% Load) | 205 g/kW.h",
         "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
         "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
         "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
@@ -3039,38 +3039,6 @@
     },
     {
       "n": 185,
-      "title": "200kVA 220kVA Kaixun Silent Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-KP220 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 200 kVA / 160 kW",
-        "| Standby Power | 220 kVA / 176 kW",
-        "| Engine Brand & Model | Kaixun KP8D280D2 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 8.27L",
-        "| Fuel Consumption (100% Load) | 205 g/kW.h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 186,
-      "title": "910kVA 1000kVA Cummins Open Frame Diesel Generator | Factory Price",
-      "header": [],
-      "rows": [
-        "| Generator Model | COM-C1000 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 910 kVA / 728 kW",
-        "| Standby Power | 1000 kVA / 800 kW",
-        "| Engine Brand & Model | Cummins KTA38-G2A (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 37.8L",
-        "| Fuel Consumption (100% Load) | 191.0 L/h",
-        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
-        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
-      ]
-    },
-    {
-      "n": 187,
       "title": "50kVA 55kVA YTO Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
@@ -3086,23 +3054,23 @@
       ]
     },
     {
-      "n": 188,
-      "title": "625kVA 687.5kVA Cummins Open Frame Diesel Generator | Factory Price",
+      "n": 186,
+      "title": "60kVA 66kVA Cummins Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
-        "| Generator Model | COM-C688 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 625 kVA / 500 kW",
-        "| Standby Power | 687.5 kVA / 550 kW",
-        "| Engine Brand & Model | Cummins KTAA19-G6A (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 18.9L",
-        "| Fuel Consumption (100% Load) | 138.0 L/h",
+        "| Generator Model | COM-C66 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 60 kVA / 48 kW",
+        "| Standby Power | 66 kVA / 52.8 kW",
+        "| Engine Brand & Model | Cummins 4BTA3.9-G2 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 3.9L",
+        "| Fuel Consumption (100% Load) | 14.1 L/h",
         "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
         "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
         "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
       ]
     },
     {
-      "n": 189,
+      "n": 187,
       "title": "125kVA 137.5kVA YTO Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
@@ -3118,23 +3086,23 @@
       ]
     },
     {
-      "n": 190,
-      "title": "500kVA 550kVA Cummins Silent Diesel Generator | Factory Price",
+      "n": 188,
+      "title": "910kVA 1000kVA Cummins Open Frame Diesel Generator | Factory Price",
       "header": [],
       "rows": [
-        "| Generator Model | COM-C550 (Super Silent Canopy / Open Frame Optional)",
-        "| Prime Power | 500 kVA / 400 kW",
-        "| Standby Power | 550 kVA / 440 kW",
-        "| Engine Brand & Model | Cummins QSZ13-G3 (Water-cooled, 4-Stroke Diesel)",
-        "| Displacement | 13.0L",
-        "| Fuel Consumption (100% Load) | 101.0 L/h",
+        "| Generator Model | COM-C1000 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 910 kVA / 728 kW",
+        "| Standby Power | 1000 kVA / 800 kW",
+        "| Engine Brand & Model | Cummins KTA38-G2A (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 37.8L",
+        "| Fuel Consumption (100% Load) | 191.0 L/h",
         "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
         "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
         "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
       ]
     },
     {
-      "n": 191,
+      "n": 189,
       "title": "250kVA 275kVA YTO Silent Diesel Generator | Factory Price",
       "header": [],
       "rows": [
@@ -3144,6 +3112,38 @@
         "| Engine Brand & Model | YTO YM6S4L-D (Water-cooled, 4-Stroke Diesel)",
         "| Displacement | 9.726L",
         "| Fuel Consumption (100% Load) | 205.0 g/kW.h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 190,
+      "title": "625kVA 687.5kVA Cummins Open Frame Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-C688 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 625 kVA / 500 kW",
+        "| Standby Power | 687.5 kVA / 550 kW",
+        "| Engine Brand & Model | Cummins KTAA19-G6A (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 18.9L",
+        "| Fuel Consumption (100% Load) | 138.0 L/h",
+        "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
+        "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
+        "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+      ]
+    },
+    {
+      "n": 191,
+      "title": "200kVA 220kVA Cummins Silent Diesel Generator | Factory Price",
+      "header": [],
+      "rows": [
+        "| Generator Model | COM-C220 (Super Silent Canopy / Open Frame Optional)",
+        "| Prime Power | 200 kVA / 160 kW",
+        "| Standby Power | 220 kVA / 176 kW",
+        "| Engine Brand & Model | Cummins 6CTAA8.3-G2 (Water-cooled, 4-Stroke Diesel)",
+        "| Displacement | 8.3L",
+        "| Fuel Consumption (100% Load) | 45.0 L/h",
         "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
         "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
         "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
