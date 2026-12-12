@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 350
     env:
-      MAX: '40'
+      MAX: '50'
       BRANCH: ${{ github.ref_name }}
       DELAY: '6'
     steps:
