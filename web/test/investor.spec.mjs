@@ -83,7 +83,8 @@ for (const device of ["máy tính", "điện thoại"]) {
       await expect(price).toContainText("thấp nhất 80%");
       await expect(price).toContainText("cao nhất 98%");
       await tap(price.locator("a.invn").first());
-      await expect(page.locator("#invHist .invfocus")).toBeVisible();
+      await expect(page.locator("#invHist h4")).toBeInViewport();
+      await expect(page.locator("#invHist .invfocus")).toHaveCount(0); // số gồm mọi gói: không lọc gì nên không có "Xem hết"
       expect((await histKeys(page)).sort()).toEqual([...ALL_A].sort());
       // Lý do: một lượt "Không đạt kỹ thuật" → bảng chỉ còn gói đó.
       await tap(body.locator("section", { hasText: "Lý do nhà thầu" }).locator("li", { hasText: "Không đạt kỹ thuật" }).locator("a.invn").first());
@@ -158,3 +159,27 @@ for (const theme of ["dark", "light"]) {
     expect(ratio(text, bg)).toBeGreaterThan(4.5);
   });
 }
+
+// Khoa 12/12/2026: màn không cuộn được vì #invBody thiếu trong luật khung cuộn (.modal.pane ẩn phần thừa): phải lăn chuột tới
+// được dòng cuối của danh sách và của chi tiết, và tiêu đề Lịch sử gói không nằm khuất dưới phần tên dính trên đầu.
+test.describe("cuộn", () => {
+  const MANY = Object.fromEntries(Array.from({ length: 40 }, (_, i) => [`IB25972${String(i).padStart(5, "0")}`, H(`IB25972${String(i).padStart(5, "0")}`, { investorName: `Chủ đầu tư BỊA số ${i}`, investorCode: "",
+    lots: [L(1000000000, [B("Nhà thầu BỊA Một", "9991000001", 900000000, true)])] })]));
+  test.use({ patch: { colls: { bidhist: { ...A, ...MANY } } }, viewport: { width: 1272, height: 634 } });
+  const wheelEnd = async (page) => { const box = await page.locator("#mdl").boundingBox(); await page.mouse.move(box.x + box.width / 2, box.y + box.height * 0.7); for (let i = 0; i < 12; i++) { await page.mouse.wheel(0, 1500); await page.waitForTimeout(30); } };
+  test("lăn chuột tới dòng cuối danh sách và cuối chi tiết; số bấm được đưa tới tiêu đề Lịch sử gói", async ({ page }) => {
+    await openApp(page, "#chu-dau-tu");
+    await expect(page.locator("#invList tr[data-invgo]").first()).toBeVisible();
+    await wheelEnd(page);
+    await expect(page.locator("#invList tr[data-invgo]").last()).toBeInViewport();
+    await expect(page.locator("#invQ")).toBeInViewport(); // ô tìm đứng yên
+    await openApp(page, "#cdt/" + encodeURIComponent(INV_A));
+    await page.reload();
+    await invAt(page, INV_A);
+    await wheelEnd(page);
+    await expect(page.locator("#invHist tbody tr").last()).toBeInViewport();
+    await page.locator("#invBody .invfacts .invn").first().click();
+    const [h4, head] = await page.evaluate(() => [document.querySelector("#invHist h4").getBoundingClientRect().top, document.querySelector("#invBody .dethead").getBoundingClientRect().bottom]);
+    expect(h4).toBeGreaterThanOrEqual(head - 1);
+  });
+});
