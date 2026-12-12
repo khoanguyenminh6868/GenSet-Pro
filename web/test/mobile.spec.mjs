@@ -234,3 +234,23 @@ test("màn Nhà cung cấp (danh sách, chi tiết) trên điện thoại: khôn
   await noPageOverflow(page, "chi tiết NCC");
   expect(await sticking(page)).toEqual([]);
 });
+
+// Superadmin có bốn nút (Đồng bộ, Thông số, Nhật ký, Cấu hình) cạnh "Cập nhật …": nút Cấu hình từng rớt xuống dòng riêng.
+// DB giả không có nút Nhật ký (shim.js thêm khi đăng nhập), nên chèn một nút cùng lớp vào đúng chỗ.
+test("đầu trang superadmin: dòng Cập nhật và bốn nút cùng một dòng ở 360, 375, 390 px", async ({ page }) => {
+  await openApp(page);
+  await expect(page.locator("#cfgBtn")).toBeVisible();
+  await page.evaluate(() => {
+    const b = document.createElement("button");
+    b.className = "ibtn"; b.id = "logBtn";
+    document.getElementById("syncNewBtn").after(b);
+    document.getElementById("stext").textContent = "Cập nhật 20:58 12/28/26";
+  });
+  for (const width of [360, 375, 390]) {
+    await page.setViewportSize({ width, height: 844 });
+    const mids = await page.locator("#stext, .syncline > .ibtn:visible").evaluateAll((els) => els.map((e) => { const r = e.getBoundingClientRect(); return r.top + r.height / 2; }));
+    expect(mids.length).toBe(5);
+    expect(Math.max(...mids) - Math.min(...mids), `rớt dòng ở ${width} px`).toBeLessThan(4);
+    await noPageOverflow(page, `đầu trang ${width} px`);
+  }
+});
