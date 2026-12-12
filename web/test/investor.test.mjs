@@ -162,6 +162,12 @@ test("yêu cầu kỹ thuật: thêm Phân tích của gói ĐANG MỞ, mỗi g�
   assert.equal(L.reqSrc.openNoAna.n, 0);
   assert.deepEqual(L.reqSrc.loading.ids.sort(), ["o1", "o3", "o4", "o5"]);
   assert.equal(L.withText.n, 2); // c1, o2 (Chương V)
+  // Tải Phân tích LỖI (analyses = "error"): ghi riêng "không tải được", KHÔNG ghi chưa có, cũng không "đang tải".
+  const F = INV.detail(INV.build(tenders, docs, { analyses: "error" }).find("Bệnh viện A"));
+  assert.equal(F.reqSrc.openNoAna.n, 0);
+  assert.equal(F.reqSrc.loading.n, 0);
+  assert.deepEqual(F.reqSrc.failed.ids.sort(), ["o1", "o3", "o4", "o5"]);
+  assert.equal(F.withText.n, 2);
   // Tự cập nhật: Phân tích mới về thì lần dựng sau có (không lịch, không lưu).
   const D2 = INV.detail(INV.build(tenders, docs, { analyses: (k) => ({ ...ANA, o5: done({ summary: "Yêu cầu xuất xứ Việt Nam" }) })[k] || null }).find("Bệnh viện A"));
   assert.equal(D2.reqSrc.openNoAna.n, 2);

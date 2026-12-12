@@ -176,7 +176,7 @@
   // ana: Phân tích (lite) của gói; analysesReady false: trang chưa tải xong Phân tích. Điều phối 12/12/2026: gói Phân tích lúc còn
   // mở thì sau khi đóng vẫn dùng Phân tích đó (cả bản `specs` bot đọc Chương V của gói cũ); gói đã đóng không có Phân tích thì
   // không ghi "chưa có Phân tích" (nguồn của gói đã đóng là Chương V / xuất xứ yêu cầu của lịch sử thầu).
-  function tenderOf(t, d, ownTax, ana = null, analysesReady = true) {
+  function tenderOf(t, d, ownTax, ana = null, analysesReady = true, analysesFailed = false) {
     const key = t?._key || t?.notifyNo || d?.notifyNo;
     const live = !!t?.open && !(!!t?.cancelled || d?.status === "DHTBMT");
     const anaText = anaTextOf(ana);
@@ -191,9 +191,9 @@
       price: Number(t?.estimatedPrice ?? d?.estimatedPrice) || null, form: t?.bidForm || d?.bidForm || "", field: t?.field || d?.field || "",
       open: !!t?.open, cancelled: !!t?.cancelled || d?.status === "DHTBMT", hist: !!d, final: !!d?.final, url: d?.url || t?.sourceUrl || "",
       cfg, cfgSrc: String(d?.config?.src || ""), lots,
-      // anaState: "done" có chữ Phân tích; gói đang mở: "none" chưa có / chưa xong / lỗi, "loading" trang chưa tải Phân tích; gói đã đóng
+      // anaState: "done" có chữ Phân tích; gói đang mở: "none" chưa có / chưa xong / lỗi, "loading" trang chưa tải Phân tích, "failed" tải Phân tích bị lỗi (không phải chưa có); gói đã đóng
       // không có Phân tích: "". anaAt: giờ Phân tích; histAt: giờ bot đọc lịch sử thầu của gói (ngày dữ liệu mới nhất của mục).
-      live, ana: anaText, anaState: anaText ? "done" : !live ? "" : analysesReady ? "none" : "loading",
+      live, ana: anaText, anaState: anaText ? "done" : !live ? "" : analysesFailed ? "failed" : analysesReady ? "none" : "loading",
       anaAt: anaText ? String(ana?.analyzedAt || "") : "", histAt: String(d?.config?.at || d?.at || ""),
     };
   }
@@ -203,13 +203,13 @@
   // Gói chỉ có trong docs cũng được tính, khi là gói máy phát (isGensetName, như màn Nhà thầu); gói của danh sách trang đã là
   // gói máy phát (bot lọc khi lấy, Khoa thêm tay) nên không lọc lại, để bấm tên chủ đầu tư ở gói nào cũng ra trang.
   // deleted: gói người dùng đã xoá (state.deleted) không hiện, như danh sách gói (soát #1488 mục 2).
-  // analyses: (key) => Phân tích của gói (bản lite đã tải; null khi không có), hoặc null khi trang chưa tải xong Phân tích.
+  // analyses: (key) => Phân tích của gói (bản lite đã tải; null khi không có), null khi trang chưa tải xong Phân tích, hoặc chuỗi "error" khi tải Phân tích bị lỗi.
   function build(tenders, docs, { ownTax = "", now = Date.now(), deleted = null, analyses = undefined } = {}) {
     const B = BP(), isG = B.isGensetName || (() => true), byKey = new Map(), gone = (k) => !!deleted?.[k];
     for (const t of tenders || []) { const k = t._key || t.notifyNo; if (k && !gone(k)) byKey.set(k, t); }
     for (const [k, d] of Object.entries(docs || {})) if (!byKey.has(k) && !gone(k) && isG(d.bidName)) byKey.set(k, { _key: k, notifyNo: d.notifyNo || k, bidName: d.bidName });
     const anaOf = typeof analyses === "function" ? analyses : () => null;
-    const rows = [...byKey.entries()].map(([k, t]) => tenderOf({ ...t, _key: k }, docs?.[k], ownTax, anaOf(k), analyses !== null)).filter((r) => r.inv || r.code);
+    const rows = [...byKey.entries()].map(([k, t]) => tenderOf({ ...t, _key: k }, docs?.[k], ownTax, anaOf(k), analyses !== null, analyses === "error")).filter((r) => r.inv || r.code);
     // Hợp nhất: cùng khoá tên, hoặc cùng MST.
     const parent = new Map(), find = (x) => { while (parent.get(x) !== x) { parent.set(x, parent.get(parent.get(x))); x = parent.get(x); } return x; };
     const node = (x) => { if (!parent.has(x)) parent.set(x, x); return x; }, join = (a, b) => { a = find(node(a)); b = find(node(b)); if (a !== b) parent.set(b, a); };
@@ -324,6 +324,7 @@
       latest: withText.reduce((a, r) => [r.anaState === "done" ? r.anaAt : "", r.cfg || r.lots.some((l) => l.reqOrigins.length) ? r.histAt : "", a].sort().pop() || "", ""),
       // Gói đang mở chưa có Phân tích (chưa chạy, đang chạy, lỗi, rỗng) và không có chữ nào khác: ghi "chưa có Phân tích".
       openNoAna: idsOf(ts.filter((r) => r.anaState === "none" && !reqText(r))), loading: idsOf(ts.filter((r) => r.anaState === "loading" && !reqText(r))),
+      failed: idsOf(ts.filter((r) => r.anaState === "failed" && !reqText(r))),
       closedNo: idsOf(ts.filter((r) => !live(r) && !reqText(r))),
     };
     // Lý do không trúng / bị loại (mỗi lượt dự một lần).
@@ -523,7 +524,7 @@
       const nMiss = S.openNoAna.n + S.closedNo.n, histAt = env.histAt ? env.histAt() : "";
       // Ngày dữ liệu mới nhất của mục + số gói còn thiếu chữ (điều phối 12/12/2026) + ngày bot đọc lịch sử thầu lần cuối (toàn bộ).
       const fresh = h`<div class="muted small invfresh">Dữ liệu mới nhất của mục này: ${S.latest ? day(S.latest) : "—"}${histAt ? ` · lịch sử thầu bot đọc lần cuối ${day(histAt)}` : ""}${raw(nMiss ? h` · còn ${raw(fl(`${nMiss} gói`, "gói chưa có chữ yêu cầu", [...S.openNoAna.ids, ...S.closedNo.ids]))} chưa có chữ yêu cầu${S.closedNo.n ? ` (${S.closedNo.n} đã đóng)` : ""}` : "")}.</div>`;
-      const pend = h`${raw(S.openNoAna.n ? h`<div class="muted small invnoana">${raw(fl(`${S.openNoAna.n} gói đang mở`, "gói đang mở chưa có Phân tích", S.openNoAna.ids))} chưa có Phân tích.</div>` : "")}${raw(S.loading.n ? h`<div class="muted small">Đang tải Phân tích của ${S.loading.n} gói đang mở...</div>` : "")}${raw(fresh)}`;
+      const pend = h`${raw(S.openNoAna.n ? h`<div class="muted small invnoana">${raw(fl(`${S.openNoAna.n} gói đang mở`, "gói đang mở chưa có Phân tích", S.openNoAna.ids))} chưa có Phân tích.</div>` : "")}${raw(S.loading.n ? h`<div class="muted small">Đang tải Phân tích của ${S.loading.n} gói đang mở...</div>` : "")}${raw(S.failed.n ? h`<div class="muted small invanaerr">Không tải được Phân tích của ${S.failed.n} gói đang mở.</div>` : "")}${raw(fresh)}`;
       if (!D.withText.n) return sec("Yêu cầu kỹ thuật hay gặp", h`<div class="muted small">Không gói nào có chữ yêu cầu (Chương V bot đọc, cột xuất xứ yêu cầu hay Phân tích) trong ${g.n} gói.</div>${raw(pend)}`);
       const show = D.withText.n >= MIN_N;
       const part = (n, ids, what, label) => (n ? fl(`${n} ${what}`, label, ids) : `0 ${what}`);

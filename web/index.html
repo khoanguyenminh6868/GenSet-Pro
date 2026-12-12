@@ -710,6 +710,7 @@ const SHOW_FIND_NOTE = false;
 const state = {
   db: null,
   feed: null, manual: {}, tracked: {}, hsmt: {}, analysis: {}, compare: {}, hsdt: {}, tlkt: {}, quote: {}, supplier: {}, supdeleted: {}, supfav: {}, supalias: {}, supexcl: {}, rowflags: {}, rowok: {}, suppliermatch: {}, supplierreq: {}, configmatch: {}, configreq: {}, findmatch: {}, findreq: {}, specmatch: {}, specreq: {}, bidprice: {}, bidpricereq: {}, hsmtreq: {}, analysisreq: {}, translationreq: {}, comparereq: {}, hsdtreq: {}, tlktreq: {}, bidders: {}, portalids: {}, bcdg: {}, lamro: {}, deleted: {}, sel: new Set(), limit: pageSize(),
+  loadedErr: {}, // collection → true khi tải bị lỗi (loaded vẫn true để màn khỏi đợi mãi); tải lại được thì xoá
   loaded: { feed: false, tracked: false, hsmt: false, analysis: false, seen: false, deleted: false, hist: false, supplier: false, supdeleted: false }, seen: {}, list: null,
   stage: local.get("stage", "all"),
   // Every status tab opens on newest posting date first (Khoa 2026-11-07); a header click resorts only until the tab changes.
@@ -1228,7 +1229,9 @@ function askBidPrice(key, edit = false) {
 }
 const docStamp = new WeakMap(); // a document's data → its updated_at, from the same snapshot (catSig)
 function subscribe(coll, field, after) {
+  let got = false; // đã có một bản đọc được: lỗi về sau không xoá dữ liệu đang có
   state.db.collection(coll).onSnapshot((snap) => {
+    got = true;
     const next = {};
     snap.docs.forEach((d) => {
       const v = (next[d.id] = d.data());
@@ -1236,9 +1239,10 @@ function subscribe(coll, field, after) {
     });
     state[field] = next;
     if (field in state.loaded) state.loaded[field] = true;
+    delete state.loadedErr[field];
     after?.();
     renderSoon();
-  }, () => { if (field in state.loaded) state.loaded[field] = true; renderSoon(); });
+  }, () => { if (field in state.loaded) { state.loaded[field] = true; if (!got) state.loadedErr = { ...state.loadedErr, [field]: true }; } renderSoon(); });
 }
 // ~35 collections arrive one after another when the page opens: draw once for a burst, not once per collection
 // (a timer, not requestAnimationFrame, which waits while the tab is in the background).
@@ -1264,12 +1268,14 @@ async function initDb() {
         state.feed = snap.feed || null; state.readOnly = snap.builtAt || true;
         document.body.classList.add("ro");
         Object.keys(state.loaded).forEach((k) => (state.loaded[k] = true));
+        if (!snap.analysis) state.loadedErr = { analysis: true }; // ảnh chụp không có Phân tích: không phải "chưa có"
         renderAll();
         return;
       }
     } catch {}
     state.tracked = local.get("tracked", {}); state.manual = local.get("manual", {}); state.feed = local.get("feed", null);
     Object.keys(state.loaded).forEach((k) => (state.loaded[k] = true));
+    state.loadedErr = { analysis: true }; // ngoại tuyến không có Phân tích
     renderAll();
     return;
   }
@@ -1689,11 +1695,11 @@ const INV = () => (invScr ||= window.GenbidInvestor.screen({
   h, raw, fmtVnd, fmtDate, modal, mBanner, mScroll, filtToggle, bindFilt, filtNote, timeLeft, keyLink, BID_FORM, OUR_TAX, setScreenUrl,
   load: () => loadHist(), ready: () => !!state.bidhist, docs: () => histDocs(), rawDocs: () => state.bidhist, deleted: () => state.deleted,
   // Phân tích (bản lite trang đã tải) của gói đang mở cho mục Yêu cầu kỹ thuật; Phân tích rỗng / lỗi coi như chưa có (Khoa 12/12/2026).
-  analyses: () => (state.loaded.analysis ? (k) => { const a = analysisOf(k); return a && !analysisEmptyWhy(a) ? a : null; } : null),
+  analyses: () => (state.loaded.analysis ? state.loadedErr.analysis ? "error" : (k) => { const a = analysisOf(k); return a && !analysisEmptyWhy(a) ? a : null; } : null),
   // Lần cuối bot đọc lịch sử thầu (bidhist `at` mới nhất): mục Yêu cầu kỹ thuật ghi để biết nguồn đã cũ chưa.
   histAt: () => { const b = state.bidhist; if (b !== invHistAtOf) { invHistAtOf = b; invHistAt = Object.values(b || {}).reduce((a, d) => (d?.at > a ? d.at : a), ""); } return invHistAt; },
   tenders: () => allTenders().filter((t) => !isProject(t)).map((t) => ({ ...t, open: !isClosed(t), cancelled: isCancelled(t) })),
-  sig: () => [state.bidhist, state.bidders, state.feed, state.seen, state.tracked, state.manual, state.deleted, state.analysis, state.loaded.analysis],
+  sig: () => [state.bidhist, state.bidders, state.feed, state.seen, state.tracked, state.manual, state.deleted, state.analysis, state.loaded.analysis, state.loadedErr.analysis],
   bdLink: (id, name) => bdNameLink({ taxCode: id, name }),
   // Một gói từ màn Chủ đầu tư: đóng màn, mở gói; đóng gói thì về lại đúng chủ đầu tư (closeDrawer, back.inv).
   openTender: (key, back) => {

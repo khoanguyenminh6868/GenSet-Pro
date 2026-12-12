@@ -68,5 +68,26 @@ for (const device of ["máy tính", "điện thoại"]) {
       await expect(reqSec(page).locator(".invnoana")).toContainText("2 gói đang mở");
       await expect(reqSec(page).locator("li", { hasText: "Việt Nam" })).toContainText("1 gói");
     });
+
+    // Soát #1497 B1: Phân tích tải LỖI không được hiện như "N gói đang mở chưa có Phân tích".
+    test.describe("Phân tích tải lỗi", () => {
+      test.use({ patch: { colls: { analysis: ANALYSIS, bidhist: BIDHIST }, failColls: ["analysis"] } });
+      test("ghi riêng \"Không tải được Phân tích\", không ghi chưa có; tải lại được thì màn tự đổi", async ({ page }) => {
+        await openApp(page, "#cdt/" + encodeURIComponent(INV));
+        await invAt(page, INV);
+        const sec = reqSec(page);
+        await expect(sec.locator(".invanaerr")).toContainText("Không tải được Phân tích của 4 gói đang mở");
+        await expect(sec.locator(".invnoana")).toHaveCount(0);
+        await expect(sec).not.toContainText("chưa có Phân tích");
+        await expect(sec).not.toContainText("Đang tải Phân tích");
+        // Chữ từ Chương V của gói đã đóng vẫn hiện.
+        await expect(sec).toContainText("1 gói đã đóng");
+        // Tải lại được: màn tự đổi, không cần tải lại trang.
+        await page.evaluate(() => window.__gb.recover("analysis"));
+        await expect(sec.locator(".invanaerr")).toHaveCount(0);
+        await expect(sec.locator(".invnoana")).toContainText("3 gói đang mở chưa có Phân tích");
+        await expect(sec).toContainText("1 gói đang mở (1 từ Phân tích)");
+      });
+    });
   });
 }
