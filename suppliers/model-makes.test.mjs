@@ -101,6 +101,9 @@ test("dữ liệu thật: mọi mục áp vào khoá chưa có hãng, via 'ngu�
     const e = findOf(r);
     if (!e) { miss.push(`${r[1]}: không có khoá`); continue; }
     const m = e.makes.find((x) => x.via === "nguồn ngoài bảng");
+    // Khoá nay có ĐÚNG hãng đó từ nguồn của chính NCC (cào lại 15 NCC 12/12/2026: C7.1 có "Caterpillar" ở tên trang aoke-yangzhou):
+    // mục danh sách không cần áp nữa, hãng không đổi.
+    if (!m && e.makes.length === 1 && e.makes[0].name === r[2]) continue;
     if (!m || e.makes.length !== 1 || m.name !== r[2] || m.supplierId !== r[3] || m.n !== r[4]) miss.push(`${r[1]}: ${e.make}`);
   }
   assert.deepEqual(miss, []);

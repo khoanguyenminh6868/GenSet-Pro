@@ -831,6 +831,916 @@
         "| Model | P | Hz | KW | kva | Model | Output | Engine"
       ],
       "file": "sources/acepow-fuan/155.md"
+    },
+    {
+      "n": 156,
+      "url": "http://www.acepow.net/sale-13504887-30kva-900a-380v-noiseless-portable-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model Number: | API-30"
+      ],
+      "file": "sources/acepow-fuan/156.md"
+    },
+    {
+      "n": 157,
+      "url": "http://www.acepow.net/sale-13455418-625kva-380v-natural-gas-standby-generator-cummins-gas-engine-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Genst Model | Phase | Frequency | Genset Power | Engine model | Engine power"
+      ],
+      "file": "sources/acepow-fuan/157.md"
+    },
+    {
+      "n": 158,
+      "url": "http://www.acepow.net/sale-13594798-water-cooling-20kva-24kw-standby-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model | 60Hz,1800rpm | | Engine |"
+      ],
+      "file": "sources/acepow-fuan/158.md"
+    },
+    {
+      "n": 159,
+      "url": "http://www.acepow.net/quality-13507573-50kw-diesel-emergency-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model Number: | APL-60G"
+      ],
+      "file": "sources/acepow-fuan/159.md"
+    },
+    {
+      "n": 160,
+      "url": "http://www.acepow.net/quality-13562373-5kva-air-cooled-standby-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| GENERATOR | Model | AP6500SE"
+      ],
+      "file": "sources/acepow-fuan/160.md"
+    },
+    {
+      "n": 161,
+      "url": "http://www.acepow.net/sale-13575190-electric-starting-100kva-85kw-natural-gas-standby-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| GENSET MODEL | APC-85G | APC-113G"
+      ],
+      "file": "sources/acepow-fuan/161.md"
+    },
+    {
+      "n": 162,
+      "url": "http://www.acepow.net/quality-13576728-500kva-40ft-container-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Output(kw) | Output(kva) | Engine Model | Engine (kw) | Cylinder No. | Displace ment | Bore×Stroke (mm) | Compre ssion rata | Fuel comsumption (L/H)"
+      ],
+      "file": "sources/acepow-fuan/162.md"
+    },
+    {
+      "n": 163,
+      "url": "http://www.acepow.net/sale-13564474-air-cooled-76m-portable-generator-light-tower-diesel-generator-light-tower.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model | Type | Rated power (KW) | Rated power (KVA) | Standby Power (KW) | Standby Power (KVA) | Lamp Power With Bulb"
+      ],
+      "file": "sources/acepow-fuan/163.md"
+    },
+    {
+      "n": 164,
+      "url": "http://www.acepow.net/quality-13577543-24kw-marine-genset-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Phase | Genset KW | Engine | Alternator"
+      ],
+      "file": "sources/acepow-fuan/164.md"
+    },
+    {
+      "n": 165,
+      "url": "http://www.acepow.net/quality-13453651-24kw-generator-powered-water-pump.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| TYPE | Power kw | Admission mehtod | Bore/Stroke (mm) | MAX POWER(KW) | Engine Speed (RPM) | Fuel Consumption rate (g/kW.h)"
+      ],
+      "file": "sources/acepow-fuan/165.md"
+    },
+    {
+      "n": 166,
+      "url": "http://www.acepow.net/quality-13592445-30kva-stamford-type-alternator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model | Prime Output (1500rpm/50Hz) 400V | Prime Output (1800rpm/60Hz) 440V"
+      ],
+      "file": "sources/acepow-fuan/166.md"
+    },
+    {
+      "n": 167,
+      "url": "http://www.acepow.net/sale-13504943-4-cylinder-20kw-fawde-water-cooling-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generating Set Model | Prime | Standby"
+      ],
+      "file": "sources/acepow-fuan/167.md"
+    },
+    {
+      "n": 168,
+      "url": "http://www.acepow.net/sale-13575219-cummins-250kw-380v-3-phase-natural-gas-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| GENSET MODEL | APC-160G | APC-210G | APC-280G | APC-500G"
+      ],
+      "file": "sources/acepow-fuan/168.md"
+    },
+    {
+      "n": 169,
+      "url": "http://www.acepow.net/sale-13594540-yangdong-y4102g-30kva-diesel-power-generator-for-home.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | APY-10 | APY15 | APY-20 | APY-25 | APY-30"
+      ],
+      "file": "sources/acepow-fuan/169.md"
+    },
+    {
+      "n": 170,
+      "url": "http://www.acepow.net/sale-13594803-30kva-ac-4-wire-400v-brushless-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Prime Power (kw/kva) | 25/30 | Standby Power(kw/kva) | 28/33"
+      ],
+      "file": "sources/acepow-fuan/170.md"
+    },
+    {
+      "n": 171,
+      "url": "http://www.acepow.net/quality-13507496-50kva-natural-gas-standby-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model Number: | APL-40G"
+      ],
+      "file": "sources/acepow-fuan/171.md"
+    },
+    {
+      "n": 172,
+      "url": "http://www.acepow.net/quality-13560456-12kw-air-cooled-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| MODEL | APD-15 | |"
+      ],
+      "file": "sources/acepow-fuan/172.md"
+    },
+    {
+      "n": 173,
+      "url": "http://www.acepow.net/sale-13575093-60hz-60kw-75kva-industrial-natural-gas-generators.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model Number: | APNG-50"
+      ],
+      "file": "sources/acepow-fuan/173.md"
+    },
+    {
+      "n": 174,
+      "url": "http://www.acepow.net/sale-13576722-1000kva-20-feet-1800rpm-containerized-genset-containerized-generator-set.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Genset model | Genset power | Engine | Alternator Model"
+      ],
+      "file": "sources/acepow-fuan/174.md"
+    },
+    {
+      "n": 175,
+      "url": "http://www.acepow.net/sale-13453281-4-wheels-7m-1-phase-5kva-lighting-tower-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model Number: | APLT-50"
+      ],
+      "file": "sources/acepow-fuan/175.md"
+    },
+    {
+      "n": 176,
+      "url": "http://www.acepow.net/quality-13577504-100kva-marine-diesel-genset.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Engine | Frequency | Voltage | Speed"
+      ],
+      "file": "sources/acepow-fuan/176.md"
+    },
+    {
+      "n": 177,
+      "url": "http://www.acepow.net/sale-13581560-380v-180kw-generator-powered-water-pump-diesel-engine-driven-water-pumps.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Power | Engine Speed (RPM) | TYPE | MAX POWER(KW) | Fuel Consumption rate (g/kW.h) | Oil Consummption (L/h) | PACKAGE SIZE MM"
+      ],
+      "file": "sources/acepow-fuan/177.md"
+    },
+    {
+      "n": 178,
+      "url": "http://www.acepow.net/quality-13592457-40kw-brushless-ac-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model | PRIME OUTPUT(1500RPM/50HZ)400V | PRIME OUTPUT(1800RPM/60HZ)440V"
+      ],
+      "file": "sources/acepow-fuan/178.md"
+    },
+    {
+      "n": 179,
+      "url": "http://www.acepow.net/sale-13444314-steel-30kva-380v-portable-silent-diesel-generator-silent-generator-for-home-use.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | API-30 | |"
+      ],
+      "file": "sources/acepow-fuan/179.md"
+    },
+    {
+      "n": 181,
+      "url": "http://www.acepow.net/quality-13505952-150kva-fawde-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| GENSET MODEL | APX-100 | APX-125 | APX-150"
+      ],
+      "file": "sources/acepow-fuan/181.md"
+    },
+    {
+      "n": 182,
+      "url": "http://www.acepow.net/sale-13596629-saso-22kva-water-cooled-silent-diesel-generator-set.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model | JE493DB-04 | JE493DB-02"
+      ],
+      "file": "sources/acepow-fuan/182.md"
+    },
+    {
+      "n": 183,
+      "url": "http://www.acepow.net/sale-13576740-cummins-engine-1000kva-containerized-genset-containerised-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Prime(kW) | Prime(kVA) | Brand | Model | Prime kWh | Standby kWh"
+      ],
+      "file": "sources/acepow-fuan/183.md"
+    },
+    {
+      "n": 184,
+      "url": "http://www.acepow.net/sale-13520890-smartgen-400v-1500rmp-small-silent-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model Number: | APN-20"
+      ],
+      "file": "sources/acepow-fuan/184.md"
+    },
+    {
+      "n": 185,
+      "url": "http://www.acepow.net/sale-13594806-three-phase-12kw-1500-rpm-standby-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Prime Power (kw/kva) | 12/15 | Standby Power(kw/kva) | 13/17"
+      ],
+      "file": "sources/acepow-fuan/185.md"
+    },
+    {
+      "n": 186,
+      "url": "http://www.acepow.net/sale-13575055-steel-5-kva-20kw-220v-natural-gas-standby-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Prime output(KW/KVA) | 20/25 | Standby output (KW/KVA) | 22/28"
+      ],
+      "file": "sources/acepow-fuan/186.md"
+    },
+    {
+      "n": 187,
+      "url": "http://www.acepow.net/sale-13576022-industrial-750kva-three-phase-380v-containerized-genset.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Genset model | Output | Output | Engine | Engine (kw) | Alternator Model"
+      ],
+      "file": "sources/acepow-fuan/187.md"
+    },
+    {
+      "n": 188,
+      "url": "http://www.acepow.net/sale-13594539-soundproof-1500-rpm-75kva-silent-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Kw | Kva | Alternator | Engine model | Rated Power | Governor | Number of cylinder | Total Displace ment(L) | Fuel consump tion (g/kw.h)"
+      ],
+      "file": "sources/acepow-fuan/188.md"
+    },
+    {
+      "n": 189,
+      "url": "http://www.acepow.net/sale-13453404-40kw-3-phase-ship-diesel-generator-marine-diesel-generator-set.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Phase | Prime Power | Engine | Alternator"
+      ],
+      "file": "sources/acepow-fuan/189.md"
+    },
+    {
+      "n": 190,
+      "url": "http://www.acepow.net/sale-13581585-saso-300kw-220v-generator-powered-water-pump-diesel-generator-water-pump.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| TYPE | Power kw | Admission mehtod | Bore/Stroke (mm) | MAX POWER(KW) | Engine Speed (RPM) | Fuel Consumption rate (g/kW.h)"
+      ],
+      "file": "sources/acepow-fuan/190.md"
+    },
+    {
+      "n": 191,
+      "url": "http://www.acepow.net/sale-13581621-water-cooled-ss-26kw-generator-powered-water-pump.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| TYPE | MAX POWER(KW) RPM | compression ratio | Oil capacity(L) | cooling water capacity(L) | G.W KG | Bore/Stroke (mm)"
+      ],
+      "file": "sources/acepow-fuan/191.md"
+    },
+    {
+      "n": 192,
+      "url": "http://www.acepow.net/sale-13598298-singel-phase-100kw-125-kva-silent-diesel-generators-for-home-use.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| 50Hz | | Engine | Engine | Speed(rpm) | Emission"
+      ],
+      "file": "sources/acepow-fuan/192.md"
+    },
+    {
+      "n": 193,
+      "url": "http://www.acepow.net/sale-13594805-open-frame-20kva-15kw-super-quiet-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Prime Power (kw/kva) | 16/20 | Standby Power(kw/kva) | 18/22"
+      ],
+      "file": "sources/acepow-fuan/193.md"
+    },
+    {
+      "n": 194,
+      "url": "http://www.acepow.net/quality-13504927-1500rpm-diesel-powered-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model Number: | API-94"
+      ],
+      "file": "sources/acepow-fuan/194.md"
+    },
+    {
+      "n": 195,
+      "url": "http://www.acepow.net/quality-13576116-40hp-diesel-generator-container.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Genset power | Engine | Alternator Model"
+      ],
+      "file": "sources/acepow-fuan/195.md"
+    },
+    {
+      "n": 196,
+      "url": "http://www.acepow.net/sale-13577539-ccs-6-cylinders-30kva-ship-diesel-generator-genset-generator-for-boats.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Genset KW | Genset KVA | Engine | Alternator"
+      ],
+      "file": "sources/acepow-fuan/196.md"
+    },
+    {
+      "n": 197,
+      "url": "http://www.acepow.net/sale-13581615-single-stage-6-inch-310kw-generator-powered-water-pump.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| TYPE | MAX POWER(KW) | compression ratio | Oil capacity(L) | cooling water capacity(L) | G.W KG | Bore/Stroke (mm)"
+      ],
+      "file": "sources/acepow-fuan/197.md"
+    },
+    {
+      "n": 198,
+      "url": "http://www.acepow.net/sale-13594432-100-percent-copper-250kva-200kw-stamford-type-alternator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model | Prime Output (1500rpm/50Hz) 400V | Prime Output (1800rpm/60Hz) 440V"
+      ],
+      "file": "sources/acepow-fuan/198.md"
+    },
+    {
+      "n": 199,
+      "url": "http://www.acepow.net/sale-13505918-water-cooled-125kva-100kw-fawde-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model Number: | APF-125"
+      ],
+      "file": "sources/acepow-fuan/199.md"
+    },
+    {
+      "n": 200,
+      "url": "http://www.acepow.net/quality-13520957-silent-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Type : | Silent | ATS : | Optional"
+      ],
+      "file": "sources/acepow-fuan/200.md"
+    },
+    {
+      "n": 201,
+      "url": "http://www.acepow.net/sale-13504352-three-phase-vertical-50kva-40kw-canopy-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generating Set Model | Prime | Standby"
+      ],
+      "file": "sources/acepow-fuan/201.md"
+    },
+    {
+      "n": 202,
+      "url": "http://www.acepow.net/sale-13504222-30kva-25kw-1500-rpm-single-phase-silent-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generating Set Model | Prime | Standby"
+      ],
+      "file": "sources/acepow-fuan/202.md"
+    },
+    {
+      "n": 203,
+      "url": "http://www.acepow.net/sale-13598293-waterproof-300kva-copper-400v-silent-backup-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model | 50Hz | | 3Phases/50Hz/400V/PF=0.8 | Engine | Engine"
+      ],
+      "file": "sources/acepow-fuan/203.md"
+    },
+    {
+      "n": 204,
+      "url": "http://www.acepow.net/sale-13452924-32a-1500rpm-4-stroke-standby-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Prime Power (kw/kva) | 16/20 | Standby Power(kw/kva) | 18/22"
+      ],
+      "file": "sources/acepow-fuan/204.md"
+    },
+    {
+      "n": 205,
+      "url": "http://www.acepow.net/sale-13660608-25kva-20kw-3-cylinder-deutz-diesel-powered-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Rated Voltage: | 400/230,380/220,etc | Rated Power(kW): | 24"
+      ],
+      "file": "sources/acepow-fuan/205.md"
+    },
+    {
+      "n": 206,
+      "url": "http://www.acepow.net/sale-13661199-75kva-60kw-4-cylinder-deutz-diesel-generator-set.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Rated Voltage(V): | 400/230,380/220,etc | Rated Power(KVA/KW): | 71"
+      ],
+      "file": "sources/acepow-fuan/206.md"
+    },
+    {
+      "n": 207,
+      "url": "http://www.acepow.net/sale-13453356-4-wire-220v-20kva-residential-diesel-standby-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Materials: | Steel | Type: | Diesel Powered Generator"
+      ],
+      "file": "sources/acepow-fuan/207.md"
+    },
+    {
+      "n": 208,
+      "url": "http://www.acepow.net/sale-13453390-soundproof-25kva-4-stroke-diesel-powered-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Prime Power (kw/kva) | 20/25 | Standby Power(kw/kva) | 26.4/33"
+      ],
+      "file": "sources/acepow-fuan/208.md"
+    },
+    {
+      "n": 209,
+      "url": "http://www.acepow.net/sale-13657532-40kw-50kva-4-cylinders-cummins-diesel-powered-generator-set.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model Number: | 4BTA3.9-G2"
+      ],
+      "file": "sources/acepow-fuan/209.md"
+    },
+    {
+      "n": 210,
+      "url": "http://www.acepow.net/sale-13561342-3-cylinder-50kva-40kw-air-cooled-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| PRIME POWER (KVA/KW) | 50/40 | Rated voltage(V) | 400/230"
+      ],
+      "file": "sources/acepow-fuan/210.md"
+    },
+    {
+      "n": 211,
+      "url": "http://www.acepow.net/quality-13453194-20ft-containerised-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Genset | Engine | Alternator model"
+      ],
+      "file": "sources/acepow-fuan/211.md"
+    },
+    {
+      "n": 212,
+      "url": "http://www.acepow.net/sale-13577551-iso9001-50kva-40kw-380v-ship-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Engine | Frequency | Voltage | Speed"
+      ],
+      "file": "sources/acepow-fuan/212.md"
+    },
+    {
+      "n": 213,
+      "url": "http://www.acepow.net/sale-13452897-emergency-crew-125kva-100kw-heavy-duty-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generating Set Model | Prime | Standby"
+      ],
+      "file": "sources/acepow-fuan/213.md"
+    },
+    {
+      "n": 214,
+      "url": "http://www.acepow.net/sale-13654117-3cylinders-7kw-9kva-perkins-diesel-generator-set-open-skid.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model Number: | 403A-11G"
+      ],
+      "file": "sources/acepow-fuan/214.md"
+    },
+    {
+      "n": 215,
+      "url": "http://www.acepow.net/sale-13658140-24kw-29kva-perkins-diesel-powered-generator-ecm-govenor.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model Number: | 404D-22TG"
+      ],
+      "file": "sources/acepow-fuan/215.md"
+    },
+    {
+      "n": 216,
+      "url": "http://www.acepow.net/sale-13594434-single-bearing-230kva-1800rpm-brushless-alternator-ac-synchronous-alternator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| MODEL | Core Length | 3-PHASE 50Hz /1500RPM 380V-440V | 3-PHASE 60Hz /1800RPM 440V-480V | DIMENSION | WEIGHT"
+      ],
+      "file": "sources/acepow-fuan/216.md"
+    },
+    {
+      "n": 217,
+      "url": "http://www.acepow.net/sale-13504417-1800-rpm-150kva-120kw-ultra-silent-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generating Set Model | Prime | Standby"
+      ],
+      "file": "sources/acepow-fuan/217.md"
+    },
+    {
+      "n": 218,
+      "url": "http://www.acepow.net/quality-13506805-1500-rpm-residential-diesel-backup-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generating Set Model | Prime | Standby"
+      ],
+      "file": "sources/acepow-fuan/218.md"
+    },
+    {
+      "n": 219,
+      "url": "http://www.acepow.net/quality-13504422-1800-rpm-water-cooled-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Type: | Silent Diesel Generator | Place Of Origin: | Fujian, China"
+      ],
+      "file": "sources/acepow-fuan/219.md"
+    },
+    {
+      "n": 220,
+      "url": "http://www.acepow.net/quality-13507585-1500rpm-natural-gas-emergency-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | APL-60G | APL-70G | APL-80G | APL-90G"
+      ],
+      "file": "sources/acepow-fuan/220.md"
+    },
+    {
+      "n": 221,
+      "url": "http://www.acepow.net/sale-13657832-16-2kw-20kva-perkins-diesel-powered-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| R.P.M: | 1500 | Power Standby(KW/KVA): | 18/22"
+      ],
+      "file": "sources/acepow-fuan/221.md"
+    },
+    {
+      "n": 222,
+      "url": "http://www.acepow.net/sale-13659324-20-kva-16kw-three-cylinders-deutz-diesel-generator-set-air-cooled.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Rated Voltage(V): | 400/230,380/220,etc | Rated Power(kw): | 24"
+      ],
+      "file": "sources/acepow-fuan/222.md"
+    },
+    {
+      "n": 223,
+      "url": "http://www.acepow.net/sale-13655310-80kw-100kva-cummins-diesel-powered-generator-set.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Rated Output(kw): | 92 | Governing Method: | Electrical"
+      ],
+      "file": "sources/acepow-fuan/223.md"
+    },
+    {
+      "n": 224,
+      "url": "http://www.acepow.net/sale-13561404-4-cylinder-60kva-48kw-4-cylinder-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model Number: | APD-60"
+      ],
+      "file": "sources/acepow-fuan/224.md"
+    },
+    {
+      "n": 225,
+      "url": "http://www.acepow.net/sale-13453211-1500rpm-40-feet-containerized-genset-diesel-generator-container.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Frequency | Genset Power | Engine | Alternator model"
+      ],
+      "file": "sources/acepow-fuan/225.md"
+    },
+    {
+      "n": 226,
+      "url": "http://www.acepow.net/sale-13564403-mobile-single-phase-1000w-lighting-tower-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model | AP-LTS-4000 | AP-LTS-4000"
+      ],
+      "file": "sources/acepow-fuan/226.md"
+    },
+    {
+      "n": 227,
+      "url": "http://www.acepow.net/quality-13577468-ccs-ship-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Prime Power | Engine | Alternator"
+      ],
+      "file": "sources/acepow-fuan/227.md"
+    },
+    {
+      "n": 228,
+      "url": "http://www.acepow.net/sale-13594436-three-phase-50kw-220v-1500rpm-brushless-alternator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| AP-224C | Rated Capacity(KVA) | 42.5 | 42.5 | 42.5 | 40 | 50 | 52.5 | 52.5 | 52.5 | 55"
+      ],
+      "file": "sources/acepow-fuan/228.md"
+    },
+    {
+      "n": 229,
+      "url": "http://www.acepow.net/sale-13657450-32kw-40kva-mechanical-cummins-diesel-generator-set.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Rated Ouput(KW): | 37 | Governing Method: | Mechanical"
+      ],
+      "file": "sources/acepow-fuan/229.md"
+    },
+    {
+      "n": 230,
+      "url": "http://www.acepow.net/sale-13506523-6-cylinder-350kva-280kw-silent-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| GENSET MODEL | APX-100 | APX-125 | APX-150 | APX-250 | APX-313"
+      ],
+      "file": "sources/acepow-fuan/230.md"
+    },
+    {
+      "n": 231,
+      "url": "http://www.acepow.net/sale-13594542-20kw-three-phase-25-kva-silent-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Kw | Kva | Alternator | Engine model | Rated Power | kWe"
+      ],
+      "file": "sources/acepow-fuan/231.md"
+    },
+    {
+      "n": 232,
+      "url": "http://www.acepow.net/sale-13594502-open-type-8kva-yangdong-diesel-generator-silent-power-generator-for-home.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Kw | Alternator | Engine model | Rated Power | Total Displace ment(L) | Fuel consumption (g/kw.h) | Intake Type | Cooling Methed | Starting Methed"
+      ],
+      "file": "sources/acepow-fuan/232.md"
+    },
+    {
+      "n": 233,
+      "url": "http://www.acepow.net/sale-13575253-240v-4-wires-natural-gas-standby-generator-diesel-backup-generator-for-house.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Genset | Genset Model | APL-70G | APL-80G"
+      ],
+      "file": "sources/acepow-fuan/233.md"
+    },
+    {
+      "n": 235,
+      "url": "http://www.acepow.net/sale-13453396-vertical-1500rpm-ship-diesel-generator-water-cooled-marine-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Frequency | Prime Power | Engine | Alternator"
+      ],
+      "file": "sources/acepow-fuan/235.md"
+    },
+    {
+      "n": 236,
+      "url": "http://www.acepow.net/sale-13654015-1500rpm-21kw-26kva-cummins-diesel-powered-generator-set.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model Number: | 4B3.9-G1"
+      ],
+      "file": "sources/acepow-fuan/236.md"
+    },
+    {
+      "n": 237,
+      "url": "http://www.acepow.net/sale-13455459-electric-start-6-5kw-three-phase-brushless-alternator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model | PRIME OUTPUT(1500RPM/50HZ)400V | PRIME OUTPUT(1800RPM/60HZ)440V"
+      ],
+      "file": "sources/acepow-fuan/237.md"
+    },
+    {
+      "n": 238,
+      "url": "http://www.acepow.net/quality-13453607-3600rpm-small-portable-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model Number: | AP1600-3S"
+      ],
+      "file": "sources/acepow-fuan/238.md"
+    },
+    {
+      "n": 239,
+      "url": "http://www.acepow.net/quality-13566844-1500rpm-small-three-phase-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model | 50Hz,1500rpm | Engine | |"
+      ],
+      "file": "sources/acepow-fuan/239.md"
+    },
+    {
+      "n": 240,
+      "url": "http://www.acepow.net/quality-13592477-1800rpm-alternator-synchronous-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| MODEL | Core Length | 3-PHASE 50Hz /1500RPM 380V-440V | 3-PHASE 60Hz /1800RPM 440V-480V | DIMENSION | WEIGHT"
+      ],
+      "file": "sources/acepow-fuan/240.md"
+    },
+    {
+      "n": 241,
+      "url": "http://www.acepow.net/sale-13452984-6-cylinders-3-phase-mobile-electric-power-generators.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model Number: | API-94"
+      ],
+      "file": "sources/acepow-fuan/241.md"
+    },
+    {
+      "n": 242,
+      "url": "http://www.acepow.net/sale-13504898-water-cooled-8a-30kw-40kva-3-phase-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Prime Power (kw/kva) | 30/38 | Standby Power(kw/kva) | 33/42"
+      ],
+      "file": "sources/acepow-fuan/242.md"
+    },
+    {
+      "n": 243,
+      "url": "http://www.acepow.net/sale-13504903-900a-50kva-40kw-emergency-diesel-generator-4-cylinder-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Prime Power (kw/kva) | 40/50 | Standby Power(kw/kva) | 44/55"
+      ],
+      "file": "sources/acepow-fuan/243.md"
+    },
+    {
+      "n": 244,
+      "url": "http://www.acepow.net/sale-13573853-40kw-50kva-natural-gas-standby-generator-natural-gas-powered-electric-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Prime output(KW/KVA) | 40/50 | Standby output (KW/KVA) | 44/55"
+      ],
+      "file": "sources/acepow-fuan/244.md"
+    },
+    {
+      "n": 245,
+      "url": "http://www.acepow.net/sale-13504910-1800rpm-60kva-6-cylinders-diesel-powered-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model Number: | API-60"
+      ],
+      "file": "sources/acepow-fuan/245.md"
+    },
+    {
+      "n": 246,
+      "url": "http://www.acepow.net/sale-13455395-1500rpm-3-phase-30kw-natural-gas-powered-backup-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | APL-30G | APL-40G | APL-50G"
+      ],
+      "file": "sources/acepow-fuan/246.md"
+    },
+    {
+      "n": 247,
+      "url": "http://www.acepow.net/sale-13504936-1500rpm-113kva-90kw-diesel-powered-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Generating Set Model | Prime | Standby"
+      ],
+      "file": "sources/acepow-fuan/247.md"
+    },
+    {
+      "n": 248,
+      "url": "http://www.acepow.net/sale-13505863-four-stroke-100kva-80kw-water-cooled-silent-diesel-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| Model Number: | APF-100"
+      ],
+      "file": "sources/acepow-fuan/248.md"
     }
   ],
   "confidence": "medium",
@@ -2385,6 +3295,2026 @@
         "| APW-25 | 3 | 50 | 25 | 28 | 31 | 34 | BC184G | 25 | 28 | N4100DS-30",
         "| APW-15 | 3 | 50 | 15 | 17 | 19 | 21 | BC164E | 15 | 17 | K4102DS",
         "| APW-20 | 3 | 50 | 20 | 22 | 25 | 28 | BC184ES | 20 | 22 | K4102DS"
+      ]
+    },
+    {
+      "n": 156,
+      "title": "30KVA 900A 380V Noiseless Portable Generator",
+      "header": [],
+      "rows": [
+        "| Model Number: | API-30",
+        "| Alternator: | Stamford/Marathon/Meccatle | Control Panel: | Smartgen HGM6120 Control System",
+        "| Rated Current: | 8-900A | Option For Genset: | Exhaust System",
+        "Rated power: 5kVA-2500kVA",
+        "Frequency: 50/60Hz",
+        "Speed: 1500/1800rpm",
+        "Voltage: 110/220V, 230/400V, 220/380V",
+        "Fuel tank: 8, 12, 24, 48 hours operation fuel tank",
+        "Noise level: Below 72dB @7meters",
+        "Protection: IP23",
+        "Rated Power Factor: 0.8",
+        "| Genset Model | API-30",
+        "| Prime Power (kw/kva) | 24/30",
+        "| Voltage (v) | 220/ 380V",
+        "| Frequency (Hz) | 50",
+        "| Engine Model: | 4JB1T",
+        "| Dimensions (mm)-Open | 1550*700*1050",
+        "| Cylinder numbers | 4 cylinders",
+        "| Displacement: | 2.77 L",
+        "| Bore x Stroke | 93 x 102 mm",
+        "| Standby Power(kw/kva) | 26.4/33",
+        "| Rated Speed (rpm) | 1500",
+        "| Rated Current (A) | 45.1",
+        "| Power Factor: | 0.8",
+        "| Alternator Model: | BC184F",
+        "| Dimensions (mm)-Silent | 2100*1150*1150"
+      ]
+    },
+    {
+      "n": 157,
+      "title": "625KVA 380V Natural Gas Standby Generator , Cummins Gas Engine Generator",
+      "header": [
+        "| Genst Model | Phase | Frequency | Genset Power | Engine model | Engine power",
+        "| kW | kVA | Prime | Standby"
+      ],
+      "rows": [
+        "| ACNGLS32 | 3 | 50 | 32 | 40 | AC4BTA3.9G-G45 | 45 | 50",
+        "| ACNGLS36 | 3 | 50 | 36 | 45 | AC4BTA3.9G-G45 | 45 | 50",
+        "| ACNGLS48 | 3 | 50 | 48 | 60 | AC4BTAA3.9G-G60 | 60 | 66",
+        "| ACNGLS56 | 3 | 50 | 56 | 70 | AC4BTAA3.9G-G60 | 60 | 66",
+        "| ACNGLS80 | 3 | 50 | 80 | 100 | AC6BT5.9G-G110 | 110 | 121",
+        "| ACNGLS100 | 3 | 50 | 100 | 125 | AC6BT5.9G-G110 | 110 | 121",
+        "| ACNGLS120 | 3 | 50 | 120 | 150 | AC6CTA8.3G-G150 | 120 | 132",
+        "| ACNGLS132 | 3 | 50 | 132 | 165 | AC6CTA8.3G-G150 | 150 | 165",
+        "| ACNGLS144 | 3 | 50 | 144 | 180 | AC6LTA8.9G-G176 | 176 | 194",
+        "| ACNGLS184 | 3 | 50 | 184 | 230 | AC6LTAA8.9G-G200 | 200 | 220",
+        "| ACNGLS200 | 3 | 50 | 200 | 250 | ACNT855G-G220 | 220 | 242",
+        "| ACNGLS200 | 3 | 50 | 200 | 250 | ACDC11G-G230 | 230 | 253",
+        "| ACNGLS240 | 3 | 50 | 240 | 300 | ACK19G-G330 | 330 | 363",
+        "| ACNGLS260 | 3 | 50 | 260 | 325 | ACK19G-G330 | 330 | 363",
+        "| ACNGLS292 | 3 | 50 | 292 | 365 | ACK19G-G330 | 330 | 363",
+        "| ACNGLS480 | 3 | 50 | 480 | 600 | ACK38G-G550 | 550 | 605",
+        "| ACNGLS500 | 3 | 50 | 500 | 625 | ACK38G-G550 | 550 | 605"
+      ]
+    },
+    {
+      "n": 158,
+      "title": "Water Cooling 20KVA 24KW Standby Diesel Generator",
+      "header": [
+        "| Model | 60Hz,1800rpm | | Engine |",
+        "| Generating Sets | Acepow | Prime | Standby",
+        "| Prime Power (kW) | Prime Power (kVA) | Standby Power (kW) | Standby Power (KVA) | Alternator | KW | KW"
+      ],
+      "rows": [
+        "| APYN-18 | 18 | 19.8 | 22.5 | 25 | BC184E | YN25GB | 23 | 25.3",
+        "| APYN-22 | 22 | 24.2 | 27.5 | 30 | BC184F | YN27GB | 28 | 30.8",
+        "| APYN-25 | 25 | 28 | 31.25 | 35 | BC184G | YN36GB | 30 | 33",
+        "| APYN-32 | 32 | 35.2 | 40 | 44 | BC184J | YN38GB | 40 | 44",
+        "| APYN-40 | 40 | 44 | 50 | 55 | UC224D | YN38GBZ | 53 | 58.3",
+        "| APYN-50 | 50 | 55 | 62.5 | 69 | UC224E | YN48GBZ | 66 | 72.6",
+        "| APYN-68 | 68 | 72 | 85 | 90 | UC224G | YN48GBZ | 85 | 93.5"
+      ]
+    },
+    {
+      "n": 159,
+      "title": "50KW Diesel Emergency Generator",
+      "header": [],
+      "rows": [
+        "| Model Number: | APL-60G",
+        "| Speed: | 1500rpm Or 1800rpm | Type: | Gas Engine Generator Plus Alternator",
+        "Power Range : 10KW to 1200KW",
+        "| Genset Model | APL-60G",
+        "| Rated Power (KW/KVA) | 50/63",
+        "| Standby Power (KW/KVA) | 55/69",
+        "| Rated Voltage | 220/380,230/400;etc",
+        "| Engine Model | 1006NG",
+        "| Bore×Stroke(mm) | 100×127",
+        "| Noise Level (dBA) | ≦95",
+        "| Rated gas Consumption(CUM/kwh) | 0.36",
+        "| Displacement(L) | 5.98",
+        "| Alternator Model | UC224E",
+        "| Rated Output (KW) | 50",
+        "| Rated Frequency (Hz) | 50/60",
+        "| Power Factor | 0.8"
+      ]
+    },
+    {
+      "n": 160,
+      "title": "5KVA Air Cooled Standby Generator",
+      "header": [
+        "| GENERATOR | Model | AP6500SE"
+      ],
+      "rows": [
+        "| Frequency(HZ) | 50 | 60",
+        "| Max. output(kw) | 5 | 5.5",
+        "| Rated output(kw) | 4.6 | 5",
+        "| Continues work(hr) | 9.4 | 8.4",
+        "| ENGINE | Model | AP186FA",
+        "| STANDARD FEATURES | Voltmeter | yes",
+        "| OPTIONAL FEATURES | DC circuit breaker | optional",
+        "| DIMENSIONS | Dimension(L× W× H)(mm) | 950× 560× 710",
+        "| 20FT | 72"
+      ]
+    },
+    {
+      "n": 161,
+      "title": "Electric Starting 100KVA 85KW Natural Gas Standby Generator",
+      "header": [
+        "| GENSET MODEL | APC-85G | APC-113G"
+      ],
+      "rows": [
+        "| Prime output(KW/KVA) | 85/100 | 113/141",
+        "| Standby output (KW/KVA) | 97/110 | 133/155"
+      ]
+    },
+    {
+      "n": 161,
+      "title": "Electric Starting 100KVA 85KW Natural Gas Standby Generator",
+      "header": [
+        "| Rated Voltage(V) | 220/380,230/400;etc",
+        "| Frequency (HZ) | 50HZ/60HZ",
+        "| DIESEL ENGINE MODEL | 6BTAA5.9 | 6CTAA8.3"
+      ],
+      "rows": [
+        "| Rated ouput (kw) | 100 | 133",
+        "| Cylinder Numbers | 6 | 6",
+        "| Rated Speed (rpm) | 1500 | 1500",
+        "| Bore x store (mm) | 102x120 | 114x135",
+        "| Compression Ration | 10.5:1 | 10.5:1",
+        "| Displacement (L) | 5.9 | 8.3",
+        "| ALTERNATOR BRAND | Stamford |",
+        "| Model | UCI274D | UCI274E",
+        "| Rated Output KW | 96 | 112",
+        "| Rated Speed rpm | 1500 | 1500",
+        "| Genset Weight open type(kgs) | 1200 | 1400",
+        "| Genset Size open type (mm) | 2350*1100*1400 | 2500*1100*1400"
+      ]
+    },
+    {
+      "n": 162,
+      "title": "500KVA 40FT Container Generator",
+      "header": [
+        "| Output(kw) | Output(kva) | Engine Model | Engine (kw) | Cylinder No. | Displace ment | Bore×Stroke (mm) | Compre ssion rata | Fuel comsumption (L/H)",
+        "| Prime | Prime | Rated"
+      ],
+      "rows": [
+        "| 210 | 263 | D11A2 | 240 | V6 | 10.964L | 128×142 | 14.6:1 | 57.1",
+        "| 230 | 288 | D11A1 | 265 | V6 | 10.964L | 128×142 | 14.6:1 | 63.4",
+        "| 250 | 313 | D11A | 285 | V6 | 10.964L | 128×142 | 14.6:1 | 67.8",
+        "| 280 | 350 | D11 | — | V6 | 10.964L | 128×142 | 14.6:1 | 85.7",
+        "| 300 | 375 | D15A2 | 330 | V8 | 14.618L | 128×142 | 14.6:1 | 80.2",
+        "| 330 | 413 | D15A1 | 365 | V8 | 14.618L | 128×142 | 14.6:1 | 88.7",
+        "| 360 | 450 | D15A | 405 | V8 | 14.618L | 128×142 | 14.6:1 | 101.0",
+        "| 400 | 500 | D15 | — | V8 | 14.618L | 128×142 | 14.6:1 | 124.7",
+        "| 400 | 500 | D22A3 | 455 | V12 | 21.972L | 128×142 | 14.6:1 | 109.4",
+        "| 450 | 563 | D22A2 | 515 | V12 | 21.972L | 128×142 | 14.6:1 | 123.5",
+        "| 500 | 625 | D22A | 555 | V12 | 21.972L | 128×142 | 14.6:1 | 133.1",
+        "| 550 | 688 | D22 | 630 | V12 | 21.972L | 128×142 | 14.6:1 | 157.3",
+        "| 580 | 725 | D22Z | — | V12 | 21.972L | 128×142 | 14.6:1 | 185.1",
+        "| 600 | 750 | D30A3 | 705 | V16 | 29.235L | 128×142 | 14.6:1 | 175.0",
+        "| 700 | 875 | D30A2 | 795 | V16 | 29.235L | 128×142 | 14.6:1 | 200.3",
+        "| 730 | 913 | D30A1 | 875 | V16 | 29.235L | 128×142 | 14.6:1 | 223.1",
+        "| 800 | 1000 | D30A | — | V16 | 29.235L | 128×142 | 14.6:1 | 242.3"
+      ]
+    },
+    {
+      "n": 163,
+      "title": "Air Cooled 76m Portable Generator Light Tower , Diesel Generator Light Tower",
+      "header": [
+        "| Model | Type | Rated power (KW) | Rated power (KVA) | Standby Power (KW) | Standby Power (KVA) | Lamp Power With Bulb"
+      ],
+      "rows": [
+        "| AP-LTS-4000 | Simple type | 4.6 | 5.75 | 5 | 6.25 | 4* 1000W",
+        "| AP-LTS-1600 | Simple type | 4.6 | 5.75 | 5 | 6.25 | 4* 400W",
+        "| AP-LTS-1400 | Simple type | 4.6 | 5.75 | 5 | 6.25 | 4* 350W",
+        "| AP-LTD-4000 | Deluxe type | 4.6 | 5.75 | 5 | 6.25 | 4* 1000W",
+        "| AP-LTD-1600 | Deluxe type | 4.6 | 5.75 | 5 | 6.25 | 4* 400W",
+        "| AP-LTD-1400 | Deluxe type | 4.6 | 5.75 | 5 | 6.25 | 4* 350W"
+      ]
+    },
+    {
+      "n": 164,
+      "title": "24KW Marine Genset Generator",
+      "header": [
+        "| Genset Model | Phase | Genset KW | Engine | Alternator",
+        "| Brand | Model | Prime Power"
+      ],
+      "rows": [
+        "| APW-30 | 3 | 30 | RICARDO | K4100CD | 30.1 | BC184F",
+        "| APW-30 | 3 | 30 | RICARDO | ZH4100D3-1 | 30.1 | BC184F",
+        "| APW-46 | 3 | 46 | RICARDO | K4102ZCD | 44 | UC224D",
+        "| APW-46 | 3 | 46 | RICARDO | R4105CD | 42 | UC224D",
+        "| APW-56 | 3 | 56 | RICARDO | R4105ZCD | 56 | UC224E",
+        "| APW-56 | 3 | 56 | RICARDO | R6105CD | 58 | UC224E",
+        "| APW-84 | 3 | 84 | RICARDO | R6105AZCD | 88 | UC224G",
+        "| APW-103 | 3 | 103 | RICARDO | R6105BZCD | 92 | UC274C"
+      ]
+    },
+    {
+      "n": 165,
+      "title": "24KW Generator Powered Water Pump",
+      "header": [
+        "| TYPE | Power kw | Admission mehtod | Bore/Stroke (mm) | MAX POWER(KW) | Engine Speed (RPM) | Fuel Consumption rate (g/kW.h)"
+      ],
+      "rows": [
+        "| 3TNV88-GGS | 24 | ASPIRATED | 88*90 | 26 | 3000 | 220",
+        "| 4TNV88-GGS | 34 | ASPIRATED | 88*90 | 37 | 3000 | 220",
+        "| | | | | | |",
+        "| 4JB1-G1 | 45 | ASPIRATED | 93*102 | 45 | 3000 | 228",
+        "| 4JB1T-G1 | 66 | TURBO | 93*102 | 66 | 3000 | 228",
+        "| 4JB1T-G2 | 75 | TURBO&INTER-COOLING | 93*102 | 75 | 3000 | 228",
+        "| 4BD-G | 66 | ASPIRATED | 102*118 | 72 | 3000 | 228",
+        "| 4BD-Z | 90 | TURBO | 102*118 | 90 | 3000 | 228",
+        "| 4BD-ZL | 100 | TURBO&INTER-COOLING | 102*118 | 100 | 3000 | 228",
+        "| 6BD-G | 110 | ASPIRATED | 102*118 | 110 | 3000 | 248",
+        "| 6BD-Z | 130 | TURBO | 102*118 | 125 | 3000 | 245",
+        "| 6BD-ZL | 150 | TURBO&INTER-COOLING | 102*118 | 150 | 3000 | 238",
+        "| 6BD-WL | 170 | TURBO&INTER-COOLING | 102*118 | 170 | 3000 | 243"
+      ]
+    },
+    {
+      "n": 166,
+      "title": "30KVA Stamford Type Alternator",
+      "header": [
+        "| Model | Prime Output (1500rpm/50Hz) 400V | Prime Output (1800rpm/60Hz) 440V",
+        "| KVA | KW | KVA | KW"
+      ],
+      "rows": [
+        "| AP-164A | 8.1 | 6.5 | 10.2 | 8.2",
+        "| AP-164B | 11 | 8.8 | 13.8 | 11",
+        "| AP-164C | 13.5 | 10.8 | 16.9 | 13.5",
+        "| AP-164D | 16 | 12.8 | 20 | 16",
+        "| AP-184E | 22.5 | 18 | 28.8 | 23",
+        "| AP-184F | 27.5 | 22 | 34.4 | 27.5",
+        "| AP-184G | 31.3 | 24 | 37.5 | 30",
+        "| AP-184H | 37.5 | 30 | 46.9 | 37.5",
+        "| AP-184J | 40 | 32 | 50 | 40",
+        "| AP-224C | 42.5 | 34 | 52.5 | 42",
+        "| AP-224D | 50 | 40 | 62.5 | 50",
+        "| AP-224E | 60 | 48 | 70 | 56",
+        "| AP-224F | 72.5 | 58 | 87.5 | 70",
+        "| AP-224G | 85 | 68 | 97.5 | 78",
+        "| AP-274C | 100 | 80 | 117.5 | 94",
+        "| AP-274D | 120 | 96 | 137.5 | 110",
+        "| AP-274E | 140 | 112 | 167.5 | 134",
+        "| AP-274F | 160 | 128 | 190 | 152",
+        "| AP-274G | 180 | 144 | 218.5 | 174.8",
+        "| AP-274H | 200 | 160 | 245 | 196",
+        "| AP-274J | 230 | 184 | 281 | 224.8",
+        "| AP-274K | 250 | 200 | 299 | 239.2",
+        "| AP-314C | 250 | 200 | 294 | 235",
+        "| AP-314D | 295 | 236 | 350 | 280",
+        "| AP-314E | 325 | 260 | 394 | 315",
+        "| AP-314F | 380 | 304 | 456 | 365",
+        "| AP-354C | 450 | 360 | 550 | 440",
+        "| AP-354D | 500 | 400 | 594 | 475",
+        "| AP-354E | 600 | 480 | 713 | 570",
+        "| AP-354F | 670 | 536 | 775 | 620"
+      ]
+    },
+    {
+      "n": 167,
+      "title": "4 Cylinder 20KW Fawde Water Cooling Generator",
+      "header": [
+        "| Generating Set Model | Prime | Standby"
+      ],
+      "rows": [
+        "| APX-25 | 25KVA/20KW | 28KVA/22KW",
+        "| APX-25 | 1550 | 650 | 1050 | 550 | 600",
+        "| APXS-25 | 1900 | 850 | 1100 | 730 | 780"
+      ]
+    },
+    {
+      "n": 168,
+      "title": "Cummins 250KW 380V 3 Phase Natural Gas Generator",
+      "header": [
+        "| GENSET MODEL | APC-160G | APC-210G | APC-280G | APC-500G"
+      ],
+      "rows": [
+        "| Prime output(KW/KVA) | 160/200 | 210/263 | 280/350 | 500/625",
+        "| Standby output (KW/KVA) | 175/220 | 231/288 | 300/385 | 550/688"
+      ]
+    },
+    {
+      "n": 168,
+      "title": "Cummins 250KW 380V 3 Phase Natural Gas Generator",
+      "header": [
+        "| Rated Voltage(V) | 220/380,230/400;etc",
+        "| Frequency (HZ) | 50HZ/60HZ",
+        "| DIESEL ENGINE MODEL | 6LTAA8.9 | NTAA855 | KTAA19 | KTAA38"
+      ],
+      "rows": [
+        "| Rated ouput (kw) | 176 | 231 | 330 | 560",
+        "| Cylinder Numbers | 6 | 6 | 6 | 12",
+        "| Rated Speed (rpm) | 1500 | 1500 | 1500 | 1500",
+        "| Bore x store (mm) | 114x145 | 140x152 | 159x159 | 159x159",
+        "| Compression Ration | 10.5:1 | 10.5:1 | 10.5:1 | 10.5:1",
+        "| Displacement (L) | 8.9 | 14 | 19 | 38",
+        "| Model | HCI444D | HCI444ES | HCI444E | MP-500-4",
+        "| Rated Output KW | 160 | 260 | 280 | 500",
+        "| Rated Speed rpm | 1500 | 1500 | 1500 | 1500",
+        "| Genset Weight open type(kgs) | 1450 | 3000 | 3850 | 6750",
+        "| Genset Size open type (mm) | 2500*1100*1500 | 3100*1200*2000 | 3500*1530*2000 | 4370*2060*2450"
+      ]
+    },
+    {
+      "n": 169,
+      "title": "Yangdong Y4102G 30KVA Diesel Power Generator For Home",
+      "header": [],
+      "rows": [
+        "| Genset Model | APY-10 | APY15 | APY-20 | APY-25 | APY-30",
+        "| Rated Power(KW/KVA) | 8/10 | 12/15 | 15/20 | 20/25 | 24/30",
+        "| Max Power(KW/KVA) | 9/11 | 13/17 | 17/22 | 22/28 | 26/33",
+        "| Rated current (A) | 15.2 | 22.8 | 28.5 | 38.0 | 47.5",
+        "| Engine Model | YSAD380G | YND485G | YSD490G | Y4100G | Y4102G",
+        "| Rated output(Kw) | 10 | 17 | 21 | 27 | 33",
+        "| Fuel consumption(g/ke.h) | ≤247 | ≤249 | ≤247.5 | ≤237 | ≤238",
+        "| BorexStroke(mm) | 80*85 | 85*90 | 90*100 | 100*115 | 102*118",
+        "| Displacement(L) | 1.63 | 2.45 | 2.7 | 3.26",
+        "| Alternator Model | BC164B | BC164D | BC184E | BC184F | BC184G",
+        "| PI 044E | PI 044H | PI 144D | PI 144E | PI 144G",
+        "| Rated output(kw) | 8 | 12 | 15 | 20 | 25",
+        "| NET WET (kg / Open type) | 650 | 780 | 820 | 820 | 950",
+        "| PACKING SIZE (mm / Open type) | 1500x640x1050 | 1600×640×1200 | 1650×640×1200 | 1650×640×1200 | 2000x850x1250",
+        "| NET WET (kg / Silent type) | 950 | 1000 | 1120 | 1120 | 1250",
+        "| PACKING SIZE (mm / Silent type) | 1800×850×1100 | 1900×900×1250 | 2000×900×1250 | 2000×900×1250 | 2100×1100×1300"
+      ]
+    },
+    {
+      "n": 170,
+      "title": "30KVA AC 4 Wire 400V Brushless Diesel Generator",
+      "header": [],
+      "rows": [
+        "| Prime Power (kw/kva) | 25/30 | Standby Power(kw/kva) | 28/33",
+        "| Voltage (v) | 230/400V | Rated Speed (rpm) | 1500",
+        "| Frequency (Hz) | 50 | Rated Current (A) | 45.11",
+        "| Connection: | 3 phase 4 wire | Power Factor: | 0.8",
+        "| Engine Model: | YN27GBZ | Alternator Model: | BC184G",
+        "| Net Weight (kgs)-Open | 630 | Net Weight (kgs)-Silent | 850",
+        "| Dimensions (mm)-Open | 1650x750x1150 | Dimensions (mm)-Silent | 2050X850X1250"
+      ]
+    },
+    {
+      "n": 171,
+      "title": "50KVA Natural Gas Standby Generator",
+      "header": [],
+      "rows": [
+        "| Model Number: | APL-40G",
+        "| Speed: | 1500RPM | Warranty: | 12 Months/1000 Hours",
+        "| Alternator: | 100% Copper Wire,Stamford Or Leroy Somer",
+        "| Genset Model | APL-40G",
+        "| Rated Power (KW/KVA) | 40/50",
+        "| Standby Power (KW/KVA) | 44/55",
+        "| Engine Model | 1004NG",
+        "| Bore×Stroke(mm) | 100×127",
+        "| Rated gas Consumption(CUM/kwh) | 0.36",
+        "| Displacement(L) | 5.98",
+        "| Alternator Model | UC224D",
+        "| Rated Output (KW) | 40",
+        "| Rated Voltage | 220/380,230/400;etc",
+        "| Rated Frequency (Hz) | 50/60",
+        "| Power Factor | 0.8"
+      ]
+    },
+    {
+      "n": 172,
+      "title": "12KW Air Cooled Diesel Generator",
+      "header": [
+        "| MODEL | APD-15 | |"
+      ],
+      "rows": [
+        "| PRIME POWER (KVA/KW) | 15'/12 | STANDBY POWER(KVA/KW) | 16.5/13.2",
+        "| Rated voltage(V) | 400/230 | Rated speed(rpm) | 1500",
+        "| Power factor | 0.8 | Rated frequency(Hz) | 50",
+        "| Connection type | 3 phase 4 wires | Ambient temperature(°C) | 40",
+        "| | | Altitude(m) | 1000",
+        "| ENGINE MANUFACTURER | AIR-COOLED DEUTZ | |",
+        "| Model | F3L912 | Starting system | DC 12V Electronic start",
+        "| Rated Power(kW) | 24 | Cooling method | Air-cooled & naturally aspiration",
+        "| No. of cylinders & configuration | In-Line 3 cylinders | Total displacement(L) | 2.827",
+        "| Method of operation | 4-stroke | Bore x Stroke(mm) | 100*120",
+        "| Speed regulation | Mechanical governor | 100% Load fuel consumption(L/h) | ≤ 3",
+        "| ALTERNATOR MANUFACTURER | STAMFORD | |",
+        "| Number of Phase | 3 | Cooling Fan | Cast alloy aluminum",
+        "| Connection Type | 3Phase and 4Wires | Exciter Type | Brushless, Self-Exciting",
+        "| Number of Bearing | 1 | Insulation Class, Temperature Rise | H/H",
+        "| Power Factor | 0.8 | Telephone Influence Factor( TIF) | TIF <50 / THF<2%",
+        "| Protection Grade | IP23 | Total Harmonic TGH/THC | <1.5% at no load / < 5% at load",
+        "| Terminal | 12 | Voltage Regulation, Steady State | ≤± 1%",
+        "| Winding/ Pitch | 100% Copper 2/3 Pitch | Sustained Short-Circuit Current | 300%(3 in): 10s"
+      ]
+    },
+    {
+      "n": 173,
+      "title": "60Hz 60KW 75KVA Industrial Natural Gas Generators",
+      "header": [],
+      "rows": [
+        "| Model Number: | APNG-50",
+        "| Output Type: | AC Single/Three Phase | Product Name: | 25kw Natural Gas Generator",
+        "| GENSET MODEL | APC-60G",
+        "| Prime output(KW/KVA) | 60/75",
+        "| Standby output (KW/KVA) | 66/83",
+        "| Rated Voltage(V) | 220/380,230/400;etc",
+        "| Frequency (HZ) | 50HZ/60HZ",
+        "| Rated ouput (kw) | 68",
+        "| Cylinder Numbers | 4",
+        "| Rated Speed (rpm) | 1500",
+        "| Bore x store (mm) | 102x120",
+        "| Displacement (L) | 5.9",
+        "| Model | UCI224E",
+        "| Rated Output KW | 48",
+        "| Rated Speed rpm | 1500",
+        "| Phase Connection | 3 phase"
+      ]
+    },
+    {
+      "n": 174,
+      "title": "1000KVA 20 Feet 1800RPM Containerized Genset , Containerized Generator Set",
+      "header": [
+        "| Genset model | Genset power | Engine | Alternator Model",
+        "| KW | KVA | Brand | Model | KW"
+      ],
+      "rows": [
+        "| APM-650 | 520 | 650 | MITSUBISHI | S6R2-PTA-C | 575 | HC534F",
+        "| APM-750 | 600 | 750 | MITSUBISHI | S6R2-PTAA-C | 645 | LV634B",
+        "| APM-1250 | 1000 | 1250 | MITSUBISHI | S12R-PTA-C | 1080 | LV634G",
+        "| APM-1375 | 1100 | 1375 | MITSUBISHI | S12R-PTA2-C | 1165 | PI734C",
+        "| APM-1500 | 1200 | 1500 | MITSUBISHI | S12R-PTAA2-C | 1277 | PI734D",
+        "| APM-1700 | 1360 | 1700 | MITSUBISHI | S16R-PTA-C | 1450 | PI734E",
+        "| APM-1875 | 1500 | 1875 | MITSUBISHI | S16R-PTA2-C | 1600 | PI734F",
+        "| APM-2000 | 1600 | 2000 | MITSUBISHI | S16R-PTAA2-C | 1684 | PI734G"
+      ]
+    },
+    {
+      "n": 175,
+      "title": "4 Wheels 7m 1 Phase 5KVA Lighting Tower Generator",
+      "header": [],
+      "rows": [
+        "| Model Number: | APLT-50",
+        "| Model | AP-LTS-4000",
+        "| Frequency (Hz) | 50HZ",
+        "| Voltage(V) | 230V",
+        "| Phase | 1 phase",
+        "| Rated Power(KW) | 4.6KW",
+        "| Standby Power(KW) | 5KW",
+        "| Engine | Air-Cooling186FA",
+        "| Engine Type | Single-cylinder,4 stroke, air-cooled",
+        "| Engine speed(rpm) | 3000",
+        "| Fuel tank capacity(L) | 15"
+      ]
+    },
+    {
+      "n": 176,
+      "title": "100KVA Marine Diesel Genset",
+      "header": [
+        "| Engine | Frequency | Voltage | Speed",
+        "| Brand | Model | Prime Power"
+      ],
+      "rows": [
+        "| DEUTZ | WP2.1D18E2 | 17.5 | 50/60HZ | 220/380,230/400V | 1500/1800RPM",
+        "| DEUTZ | WP2.3D25E200 | 23 | 50/60HZ | 220/380,230/400V | 1500/1800RPM",
+        "| DEUTZ | WP2.3D33E200 | 30 | 50/60HZ | 220/380,230/400V | 1500/1800RPM",
+        "| DEUTZ | WP2.3D40E200 | 36 | 50/60HZ | 220/380,230/400V | 1500/1800RPM",
+        "| DEUTZ | WP2.3D48E200 | 44 | 50/60HZ | 220/380,230/400V | 1500/1800RPM",
+        "| DEUTZ | WP4.1D66E200 | 60 | 50/60HZ | 220/380,230/400V | 1500/1800RPM",
+        "| DEUTZ | WP4.1D80E200 | 72 | 50/60HZ | 220/380,230/400V | 1500/1800RPM",
+        "| DEUTZ | WP4.1D100E210 | 90 | 50/60HZ | 220/380,230/400V | 1500/1800RPM"
+      ]
+    },
+    {
+      "n": 177,
+      "title": "380V 180KW Generator Powered Water Pump, Diesel Engine Driven Water Pumps",
+      "header": [
+        "| Power | Engine Speed (RPM) | TYPE | MAX POWER(KW) | Fuel Consumption rate (g/kW.h) | Oil Consummption (L/h) | PACKAGE SIZE MM"
+      ],
+      "rows": [
+        "| 180 | 3000 | ISG4.5-G1 | 180 | 245 | 4.5 | 1160×870×1130",
+        "| 230 | 3000 | ISG6.7-G1 | 230 | 258 | 6.7 | 1430×870×1130",
+        "| 270 | 3000 | ISG8.9-G1 | 270 | 245 | 8.9 | 1400×1220×1440",
+        "| 300 | 3000 | ISG8.9-G2 | 310 | 245 | 8.9 | 1400×1220×1440"
+      ]
+    },
+    {
+      "n": 178,
+      "title": "40KW Brushless AC Generator",
+      "header": [
+        "| Model | PRIME OUTPUT(1500RPM/50HZ)400V | PRIME OUTPUT(1800RPM/60HZ)440V",
+        "| KW | KVA | A | KW | KVA | A"
+      ],
+      "rows": [
+        "| BC164A | 6.5 | 8.1 | 11.7 | 8.2 | 10.2 | 14.8",
+        "| BC164B | 8.8 | 11 | 15.8 | 11 | 13.8 | 19.88",
+        "| BC164C | 10.8 | 13.5 | 19.4 | 13.5 | 16.9 | 24.38",
+        "| BC164D | 12.8 | 16 | 23 | 16 | 20 | 28.88",
+        "| BC184E | 18 | 22.5 | 32.4 | 23 | 28.8 | 41.5",
+        "| BC184F | 22 | 27.5 | 39.6 | 27.5 | 34.4 | 49.68",
+        "| BC184G | 25 | 31.3 | 45 | 30 | 37.5 | 548",
+        "| BC184H | 30 | 37.5 | 54 | 37.5 | 46.9 | 67.68",
+        "| BC184J | 34 | 42.5 | 61.3 | 40 | 50 | 728",
+        "| UC224C | 34 | 42.5 | 61.3 | 42 | 52.5 | 75.78",
+        "| UC224D | 40 | 50 | 72 | 50 | 62.5 | 90.28",
+        "| UC224E | 48 | 60 | 86.6 | 56 | 70 | 1018",
+        "| UC224F | 58 | 72.5 | 104.6 | 70 | 87.5 | 126.3",
+        "| UC224G | 68 | 85 | 122.6 | 78 | 97.5 | 140.7",
+        "| UC274C | 80 | 100 | 144.3 | 94 | 117.5 | 169.6",
+        "| UC274D | 96 | 120 | 173.2 | 110 | 137.5 | 198.4",
+        "| UC274E | 112 | 140 | 202 | 134 | 167.5 | 241.7",
+        "| UC274F | 128 | 160 | 230.9 | 152 | 190 | 274.2",
+        "| UC274G | 145.6 | 182 | 262.7 | 174.8 | 218.5 | 315.3",
+        "| UC274H | 160 | 200 | 288.6 | 196 | 245 | 353.6",
+        "| UC274J | 184 | 230 | 331.9 | 224.8 | 281 | 405.6",
+        "| UC274K | 200 | 250 | 360.8 | 239.2 | 299 | 431.5",
+        "| HC314C | 200 | 250 | 360.8 | 240 | 300 | 433",
+        "| HC314D | 240 | 300 | 433 | 288 | 360 | 519.6",
+        "| HC314ES | 260 | 325 | 469 | 315.2 | 394 | 568.7",
+        "| HC314E | 280 | 350 | 505 | 336 | 420 | 606.2",
+        "| HC314FS | 304 | 380 | 548.4 | 365 | 456 | 658.5",
+        "| HC314F | 320 | 400 | 577.3 | 384 | 480 | 692.8",
+        "| HC354C | 360 | 450 | 649.5 | 440 | 550 | 793.8",
+        "| HC354D | 400 | 500 | 721.7 | 475.2 | 594 | 857.4",
+        "| HC354ES | 480 | 600 | 866 | 570.4 | 713 | 1029",
+        "| HC354E | 480 | 600 | 866 | 570.4 | 713 | 1029",
+        "| HC354FS | 536 | 670 | 967 | 580 | 725 | 1046.4",
+        "| HC354F | 536 | 670 | 967 | 620 | 775 | 1118.6",
+        "| HC404B | 600 | 750 | 1082.5 | 684 | 855 | 1234",
+        "| HC404C | 640 | 800 | 1154.7 | 733 | 916 | 1322.5",
+        "| HC404D | 728 | 910 | 1313.5 | 834 | 1043 | 1504.7",
+        "| HC404E | 800 | 1000 | 1443.4 | 916 | 1145 | 1652.7",
+        "| HC404F | 904 | 1130 | 1631 | 1019 | 1274 | 1838.5",
+        "| HC404G | 1000 | 1250 | 1804.2 | 1109 | 1386 | 2000.9"
+      ]
+    },
+    {
+      "n": 179,
+      "title": "Steel 30KVA 380V Portable Silent Diesel Generator , Silent Generator For Home Use",
+      "header": [
+        "| Genset Model | API-30 | |"
+      ],
+      "rows": [
+        "| Prime Power (kw/kva) | 24/30 | Standby Power(kw/kva) | 26.4/33",
+        "| Voltage (v) | 220/ 380V | Rated Speed (rpm) | 1500",
+        "| Frequency (Hz) | 50 | Rated Current (A) | 45.1",
+        "| Connection: | 3 phase 4 wire | Power Factor: | 0.8",
+        "| Engine Model: | 4JB1T | Alternator Model: | BC184F",
+        "| Net Weight (kgs)-Open | 580 | Net Weight (kgs)-Silent | 1050",
+        "| Dimensions (mm)-Open | 1550*700*1050 | Dimensions (mm)-Silent | 2100*1150*1150",
+        "| Manufacturer/Model: | ISUZU 4JB1T, 4 stroke | Exhaust Volume: | 5.24m³/min",
+        "| Aspiration: | Turbocharged | Exhaust temperature: | 500 ℃"
+      ]
+    },
+    {
+      "n": 181,
+      "title": "150KVA Fawde Diesel Generator",
+      "header": [],
+      "rows": [
+        "| GENSET MODEL | APX-100 | APX-125 | APX-150",
+        "| Prime output (KVA/KW) | 100/80 | 125/100 | 150/120",
+        "| Standby output(KVA/KW) | 110/88 | 138/110 | 165/132",
+        "| Rated voltage(V) | 400/230 | 400/230 | 400/230",
+        "| DIESEL ENGINE MODEL | 4DX23-65D | CA6DF2-17D | CA6DF2-19D",
+        "| Rated Power(kW) | 53 | 110 | 132",
+        "| Total displacement(L) | 3.86 | 3.86 | 3.86",
+        "| Compression ratio | 17.0:1 | 17.0:1 | 17.0:1",
+        "| Bore*Stroke(mm) | 102*118 | 102*118 | 102*118",
+        "| Fuel consumption(L/h) | 11 | 7 | 7",
+        "| ALTERNATOR MODEL | UC274C | UC274DS | UC274F",
+        "| Rated Power(kW) | 80 | 100 | 120",
+        "| NET WET(kg/Open type) | 1070 | 1350 | 1350",
+        "| PACKING SIZE(mm/Open type) | 1950x860x1330 | 2480x9300x1400 | 2480x9300x1400"
+      ]
+    },
+    {
+      "n": 182,
+      "title": "SASO 22KVA Water Cooled Silent Diesel Generator Set",
+      "header": [],
+      "rows": [
+        "| Model | JE493DB-04 | JE493DB-02",
+        "| Number of cylinders | 4 |",
+        "| Bore×Stroke | 93×102 |",
+        "| Rated output(kW) | 24 | 28",
+        "| Maximum power(kW) | 27 | 31",
+        "| Rated speed(r/min) | 1500 | 1800"
+      ]
+    },
+    {
+      "n": 183,
+      "title": "Cummins Engine 1000KVA Containerized Genset , Containerised Diesel Generator",
+      "header": [
+        "| Prime(kW) | Prime(kVA) | Brand | Model | Prime kWh | Standby kWh"
+      ],
+      "rows": [
+        "| APC-400 | 400 | 500 | HC534D | CUMMINS | KTA19-G3A | 448 | 504",
+        "| APC-400 | 400 | 500 | HC534D | CUMMINS | KTA19-G4 | 448 | 503",
+        "| APC-420 | 420 | 525 | HC534D | CUMMINS | KTAA19-G5 | 470 | 555",
+        "| APC-460 | 460 | 575 | HC534E | CUMMINS | KTAA19-G6 | 520 | 570",
+        "| APC-500 | 500 | 625 | HC534F | CUMMINS | KTAA19-G6A | | 610",
+        "| APC-460 | 460 | 575 | HC534E | CUMMINS | KTA19-G8 | ----- | 575",
+        "| APC-520 | 520 | 650 | HC534FS | CUMMINS | QSK19-G4 | 575 | 634",
+        "| APC-550 | 550 | 688 | HC534FS | CUMMINS | QSK19-G11X | ----- | 667",
+        "| APC-500 | 500 | 625 | HC534FS | CUMMINS | KT38-G | 560 | 615",
+        "| APC-580 | 580 | 725 | HC534G | CUMMINS | KT38-GA | 647 | 711",
+        "| APC-570 | 570 | 713 | HC534G | CUMMINS | KTA38-G1 | 634 | 701",
+        "| APC-600 | 600 | 750 | LV634B | CUMMINS | KTA38-G2 | 664 | 731",
+        "| APC-640 | 640 | 800 | LV634C | CUMMINS | KTA38-G2B | 711 | 789",
+        "| APC-728 | 728 | 910 | LV634D | CUMMINS | KTA38-G2A | 813 | 895",
+        "| APC-800 | 800 | 1000 | LV634E | CUMMINS | KTA38-G4 | 880 | 970",
+        "| APC-800 | 800 | 1000 | LV634E | CUMMINS | KTA38-G5 | 880 | 970",
+        "| APC-900 | 900 | 1125 | LV634F | CUMMINS | KTA38-G9 | ----- | 1089",
+        "| APC-1000 | 1000 | 1250 | LV634G | CUMMINS | QSK38-G5 | 1107 | 1224",
+        "| APC-1000 | 1000 | 1250 | LV634G | CUMMINS | KTA50-G3 | 1097 | 1227",
+        "| APC-1100 | 1100 | 1375 | PI734C | CUMMINS | KTA50-G8 | 1200 | 1429",
+        "| APC-1180 | 1180 | 1475 | PI734D | CUMMINS | KTA50-GS8 | 1287 | 1429",
+        "| APC-1350 | 1350 | 1688 | PI734E | CUMMINS | KTA50-G15 | ----- | 1656"
+      ]
+    },
+    {
+      "n": 183,
+      "title": "Cummins Engine 1000KVA Containerized Genset , Containerised Diesel Generator",
+      "header": [
+        "| Prime(kW) | Prime(kVA) | Brand | Model | Prime kWh | Standby kWh"
+      ],
+      "rows": [
+        "| APC-410 | 410 | 513 | 354D | CUMMINS | KTA19-G3 | 463 | 511",
+        "| APC-440 | 440 | 550 | 354D | CUMMINS | KTA19-G3A | 507 | 563",
+        "| APC-450 | 450 | 563 | 354E | CUMMINS | KTA19-G4- | 507 | 563",
+        "| APC-470 | 470 | 588 | 354E | CUMMINS | KTAA19-G5 | 533 | 605",
+        "| APC-550 | 550 | 688 | 354F | CUMMINS | KTAA19-G6A | ----- | 664",
+        "| APC-500 | 500 | 625 | 354E | CUMMINS | QSK19-G4 | 560 | 634",
+        "| APC-550 | 550 | 688 | 354F | CUMMINS | QSK19-G5 | 608 | 669",
+        "| APC-620 | 620 | 775 | 404C | CUMMINS | KT38-G- | 679 | 747",
+        "| APC-700 | 700 | 875 | 404D | CUMMINS | KTA38-G1 | 768 | 847",
+        "| APC-700 | 700 | 875 | 404D | CUMMINS | KTA38-G2 | 809 | 895",
+        "| APC-750 | 750 | 938 | 404E | CUMMINS | KTA38-G2B | 830 | 920",
+        "| APC-800 | 800 | 1000 | 404E | CUMMINS | KTA38-G2A | 915 | 1007",
+        "| APC-900 | 900 | 1125 | 404F | CUMMINS | KTA38-G4- | 1007 | 1112",
+        "| APC-1000 | 1000 | 1250 | 404G | CUMMINS | KTA38-G9- | ----- | 1220",
+        "| APC-1100 | 1100 | 1375 | 404H | CUMMINS | QSK38-G4 | 1231 | 1376",
+        "| APC-960 | 960 | 1200 | 404G | CUMMINS | QSK38-G5 | 1063 | 1280",
+        "| APC-1100 | 1100 | 1375 | 404H | CUMMINS | KTA50-G3 | 1220 | 1380",
+        "| APC-1260 | 1260 | 1575 | 404I | CUMMINS | KTA50-G9 | 1384 | 1657"
+      ]
+    },
+    {
+      "n": 184,
+      "title": "Smartgen 400V 1500RMP Small Silent Diesel Generator",
+      "header": [],
+      "rows": [
+        "| Model Number: | APN-20",
+        "| Frequency: | 50HZ 60HZ | Speed: | 1500RMP 1800RPM",
+        "| Rated Voltage: | 400/230V,220/380V, 110V, 220V | Control Panel: | Deepsea / ComAp / Harsen / Smartgen",
+        "| Genset model : APN-20",
+        "| Fuel Tank running hours: | 8/10/12H",
+        "| Prime Power (KW/KVA): | 16/20",
+        "| Standby Power (KW/KVA): | 18/22",
+        "| Model : | NM-522",
+        "| Speed (r/min): | 1500",
+        "| Engine Size(mm) | 770x520x680",
+        "| Prime power(KW): | 22",
+        "| Standby power(KW): | 24.0",
+        "| Cylinder No.&Config.: | 4-cylinder in-line",
+        "| Fuel tank Vol.(L): | 50",
+        "| Displacement (L): | 2.7"
+      ]
+    },
+    {
+      "n": 185,
+      "title": "Three Phase 12KW 1500 RPM Standby Diesel Generator",
+      "header": [],
+      "rows": [
+        "| Prime Power (kw/kva) | 12/15 | Standby Power(kw/kva) | 13/17",
+        "| Voltage (v) | 220/380 | Rated Speed (rpm) | 1500",
+        "| Frequency (Hz) | 50 | Rated Current (A) | 22.79",
+        "| Connection: | 3 phase 4 wires | Power Factor: | 0.8",
+        "| Engine Model: | YN25GB | Alternator Model: | BC164D",
+        "| Net Weight (kgs)-Open | | Net Weight (kgs)-Silent | 700",
+        "| Dimensions (mm)-Open | | Dimensions (mm)-Silent | 1850X850X1150",
+        "| Manufacturer/Model: | YUNNEI YN25GB, 4 stroke | Manufacturer: | ACEPOW,BC164D",
+        "| Aspiration: | Turbocharged, Inercooled | Phases: | 3"
+      ]
+    },
+    {
+      "n": 186,
+      "title": "Steel 5 KVA 20KW 220V Natural Gas Standby Generator",
+      "header": [],
+      "rows": [
+        "| Prime output(KW/KVA) | 20/25 | Standby output (KW/KVA) | 22/28",
+        "| Frequency (HZ) | 50HZ/60HZ | Rated Voltage(V) | 220/380,230/400;etc",
+        "| DIESEL ENGINE MODEL | 4B3.9 | ALTERNATOR BRAND | Stamford",
+        "| Rated ouput (kw) | 24 | Model | PI144E",
+        "| Intaking method | Nature | Rated Output KW | 20",
+        "| Cylinder Numbers | 4 | Rated Speed rpm | 1500",
+        "| Rated Speed (rpm) | 1500 | Phase Connection | 3 phase",
+        "| Bore x store (mm) | 102x120 | Winding connection | 4 wires connected",
+        "| Compression Ration | 10.5:1 | Excitation method | Brushless",
+        "| Displacement (L) | 3.9 | Insulation class | H",
+        "| Governing method | Electric | Genset Weight open type(kgs) | 800",
+        "| Start method | 24V Electric starting | Genset Size open type (mm) | 1750*710*1260"
+      ]
+    },
+    {
+      "n": 187,
+      "title": "Industrial 750KVA Three Phase 380V Containerized Genset",
+      "header": [
+        "| Genset model | Output | Output | Engine | Engine (kw) | Alternator Model",
+        "| Prime(kw) | Prime(kva) | Brand | Model | Rated | Standby"
+      ],
+      "rows": [
+        "| APVM-250 | 250 | 312.5 | VMAN | D11B2 | 288 | 317 | 314D",
+        "| APVM-280 | 280 | 350 | VMAN | D11B1 | 318 | 340 | 314E",
+        "| APVM-300 | 300 | 375 | VMAN | D11B | 342 | 390 | 314F",
+        "| APVM-320 | 320 | 400 | VMAN | D15B2 | 370 | 405 | 314F",
+        "| APVM-360 | 360 | 450 | VMAN | D15B1 | 405 | 460 | 354C",
+        "| APVM-390 | 390 | 487.5 | VMAN | D15B | 440 | 500 | 354C",
+        "| APVM-470 | 470 | 587.5 | VMAN | D22B3 | 525 | 577 | 354E",
+        "| APVM-500 | 500 | 625 | VMAN | D22B2 | 565 | 627 | 354E",
+        "| APVM-540 | 540 | 675 | VMAN | D22B1 | 620 | 682 | 354F",
+        "| APVM-590 | 590 | 737.5 | VMAN | D22B | 671 | 739 | 354F",
+        "| APVM-630 | 630 | 787.5 | VMAN | D22.2 | 718 | 790 | 404C",
+        "| APVM-660 | 660 | 825 | VMAN | D22.1 | 756 | 832 | 404C",
+        "| APVM-660 | 660 | 825 | VMAN | D30B4 | 750 | 850 | 404C",
+        "| APVM-700 | 700 | 875 | VMAN | D30B3 | 825 | 910 | 404D",
+        "| APVM-750 | 750 | 937.5 | VMAN | D30B2 | 880 | 965 | 404E",
+        "| APVM-800 | 800 | 1000 | VMAN | D30B1 | 930 | 1020 | 404E"
+      ]
+    },
+    {
+      "n": 188,
+      "title": "Soundproof 1500 RPM 75KVA Silent Diesel Generator",
+      "header": [
+        "| Genset Model | Kw | Kva | Alternator | Engine model | Rated Power | Governor | Number of cylinder | Total Displace ment(L) | Fuel consump tion (g/kw.h)",
+        "| Rated | Rated | Model"
+      ],
+      "rows": [
+        "| APYD-7 | 7 | 8.8 | BC164B | YD380D | 10KW/1500rpm | Mechanical | 3 | 1.357 | ≤260",
+        "| APYD-9 | 9 | 11.3 | BC164C | YD385D | 12KW/1500rpm | Mechanical | 4 | 15.32 | ≤255",
+        "| APYD-10 | 10 | 12.5 | BC164C | YD480D | 14KW/1500rpm | Mechanical | 4 | 1.809 | ≤250.5",
+        "| APYD-12 | 12 | 15.0 | BC164D | YD4KD | 15KW/1500rpm | Mechanical | 4 | 1.809 | ≤250.5",
+        "| APYD-13 | 13 | 16.3 | BC164E | YND485D | 17KW/1500rpm | Mechanical | 4 | 2.156 | ≤247",
+        "| APYD-16 | 16 | 20 | BC184E | YSD490D | 21KW/1500rpm | Mechanical | 4 | 2.54 | ≤247.5",
+        "| APYD-19 | 19 | 24 | BC184ES | Y490D-P | 24KW/1500rpm | Mechanical | 4 | 2.54 | ≤247.5",
+        "| APYD-20 | 20 | 25 | BC184ES | Y495D | 27KW/1500rpm | Mechanical | 4 | 2.977 | ≤240",
+        "| APYD-24 | 24 | 30 | BC184G | Y4100D | 30KW/1500rpm | Mechanical | 4 | 3.707 | ≤237",
+        "| APYD-25 | 25 | 31 | BC184G | Y4102D | 33KW/1500rpm | Mechanical | 4 | 3.857 | ≤235",
+        "| APYD-30 | 30 | 38 | BC184H | Y4105D | 38KW/1500rpm | Mechanical | 4 | 4.087 | ≤235",
+        "| APYD-30 | 30 | 38 | BC184H | Y4102ZD | 40KW/1500rpm | Mechanical | 4 | 3.857 | ≤225",
+        "| APYD-38 | 38 | 48 | UC224D | Y4102ZLD | 48KW/1500rpm | Mechanical | 4 | 3.857 | ≤225",
+        "| APYD-44 | 44 | 55 | UC224E | Y4105ZLD | 55KW/1500rpm | Electrical | 4 | 4.087 | ≤220",
+        "| APYD-50 | 50 | 63 | UC224E | YD4EZLD | 63KW/1500rpm | Electrical | 4 | 4.087 | ≤220",
+        "| APYD-60 | 60 | 75 | UC224F | Y4110ZLD | 80KW/1500rpm | Electrical | 4 | 4.484 | ≤220"
+      ]
+    },
+    {
+      "n": 189,
+      "title": "40KW 3 Phase Ship Diesel Generator , Marine Diesel Generator Set",
+      "header": [
+        "| Genset Model | Phase | Prime Power | Engine | Alternator",
+        "| KW | KVA | Brand | Model | Prime Power"
+      ],
+      "rows": [
+        "| APD-15 | 3 | 12 | 15 | DEUTZ | WP2.1D18E2 | 17.5 | BC164D",
+        "| APD-25 | 3 | 20 | 25 | DEUTZ | WP2.3D25E200 | 23 | BC184E",
+        "| APD-31 | 3 | 25 | 31 | DEUTZ | WP2.3D33E200 | 30 | BC184G",
+        "| APD-38 | 3 | 30 | 38 | DEUTZ | WP2.3D40E200 | 36 | BC184J",
+        "| APD-50 | 3 | 40 | 50 | DEUTZ | WP2.3D48E200 | 44 | UC224D",
+        "| APD-63 | 3 | 50 | 63 | DEUTZ | WP4.1D66E200 | 60 | UC224E",
+        "| APD-75 | 3 | 60 | 75 | DEUTZ | WP4.1D80E200 | 72 | UC224F",
+        "| APD-94 | 3 | 75 | 94 | DEUTZ | WP4.1D100E210 | 90 | UC274C"
+      ]
+    },
+    {
+      "n": 190,
+      "title": "SASO 300KW 220V Generator Powered Water Pump , Diesel Generator Water Pump",
+      "header": [
+        "| TYPE | Power kw | Admission mehtod | Bore/Stroke (mm) | MAX POWER(KW) | Engine Speed (RPM) | Fuel Consumption rate (g/kW.h)"
+      ],
+      "rows": [
+        "| ISG4.5-G1 | 180 | INTER-COOLING | 107*124 | 180 | 3000 | 245",
+        "| ISG6.7-G1 | 230 | INTER-COOLING | 107*124 | 230 | 3000 | 258",
+        "| ISG8.9-G1 | 270 | INTER-COOLING | 114*144 | 270 | 3000 | 245",
+        "| ISG8.9-G2 | 300 | INTER-COOLING | 114*144 | 310 | 3000 | 245"
+      ]
+    },
+    {
+      "n": 191,
+      "title": "Water Cooled SS 26KW Generator Powered Water Pump",
+      "header": [
+        "| TYPE | MAX POWER(KW) RPM | compression ratio | Oil capacity(L) | cooling water capacity(L) | G.W KG | Bore/Stroke (mm)"
+      ],
+      "rows": [
+        "| 3TNV88-GGS | 26/ 300RPM | 18.2:1 | 4 | 5.8 | 160 | 88*90",
+        "| 4TNV88-GGS | 37/ 300RPM | 18.2:1 | 4 | 6.2 | 180 | 88*90",
+        "| | | | | | |",
+        "| 4JB1-G1 | 45/ 300RPM | 17.4:1 | 4.5 | 7 | 226 | 93*102",
+        "| 4JB1T-G1 | 66/ 300RPM | 17.4:1 | 4.5 | 7 | 226 | 93*102",
+        "| 4JB1T-G2 | 75/ 300RPM | 17.4:1 | 4.5 | 7 | 226 | 93*102",
+        "| 4BD-G | 72/ 300RPM | 17.5:1 | 5.7 | 8 | 342 | 102*118",
+        "| 4BD-Z | 90/ 300RPM | 17.5:1 | 5.7 | 8 | 342 | 102*118",
+        "| 4BD-ZL | 100/ 300RPM | 17.5:1 | 5.7 | 8 | 342 | 102*118",
+        "| 6BD-G | 110/ 300RPM | 17.5:1 | 12.5 | 12 | 550 | 102*118",
+        "| 6BD-Z | 125/ 300RPM | 17.5:1 | 12.5 | 12 | 568 | 102*118",
+        "| 6BD-ZL | 150/ 300RPM | 17.5:1 | 12.5 | 12 | 578 | 102*118",
+        "| 6BD-WL | 170/ 300RPM | 17.5:1 | 12.5 | 12 | 578 | 102*118"
+      ]
+    },
+    {
+      "n": 192,
+      "title": "Singel Phase 100KW 125 KVA Silent Diesel Generators For Home Use",
+      "header": [
+        "| 50Hz | | Engine | Engine | Speed(rpm) | Emission",
+        "| Generating Sets | Acepow | Prime | Standby",
+        "| Prime Power (KW) | Prime Power (KVA) | Alternator | KW | KW"
+      ],
+      "rows": [
+        "| 18 | 23 | BC184E | WP2.3D25E200 | 23 | 25 | 1500 | T2",
+        "| 24 | 30 | BC184G | WP2.3D33E200 | 30 | 33 | 1500 | T2",
+        "| 30 | 38 | BC184H | WP2.3D40E200 | 36 | 40 | 1500 | T2",
+        "| 36 | 45 | UC224D | WP2.3D48E200 | 44 | 48 | 1500 | T2",
+        "| 36 | 45 | UC224D | WP2.3D48E200 | 44 | 48 | 1500 | T2",
+        "| 50 | 63 | UC224E | WP4.1D66E200 | 60 | 66 | 1500 | T2",
+        "| 50 | 63 | UC224E | WP4.1D66E200 | 60 | 66 | 1500 | T2",
+        "| 64 | 80 | UC224G | WP4.1D80E200 | 72 | 80 | 1500 | T2",
+        "| 80 | 100 | UC274C | WP4.1D100E200 | 90 | 100 | 1500 | T2",
+        "| 80 | 100 | UC274C | WP4.1D100E200 | 90 | 100 | 1500 | T2",
+        "| 80 | 100 | UC274C | WP2.3ND105E313 | 96 | 105 | 3000 | T3",
+        "| 100 | 125 | UC274DS | WP3ND132E313 | 120 | 132 | 3000 | T3",
+        "| 80 | 100 | UC274C | WP4D100E200 | 90 | 100 | 1500 | T2",
+        "| 80 | 100 | UC274C | WP4D100E200 | 90 | 100 | 1500 | T2",
+        "| 82 | 103 | UC274C | WP4D108E200 | 98 | 108 | 1500 | T2",
+        "| 100 | 125 | UC274DS | WP6D132E200 | 120 | 132 | 1500 | T2",
+        "| 100 | 125 | UC274DS | WP6D132E200 | 120 | 132 | 1500 | T2",
+        "| 120 | 150 | UC274F | WP6D152E200 | 138 | 152 | 1500 | T2",
+        "| 120 | 150 | UC274F | WP6D152E200 | 138 | 152 | 1500 | T2",
+        "| 130 | 163 | UC274F | WP6D167E200 | 152 | 167 | 1500 | T2",
+        "| 150 | 188 | UC274H | WP10D200E200 | 182 | 200 | 1500 | T2",
+        "| 150 | 188 | UC274H | WP10D200E200 | 182 | 200 | 1500 | T2",
+        "| 180 | 225 | UC274J | WP10D238E200 | 216 | 238 | 1500 | T2",
+        "| 180 | 225 | UC274J | WP10D238E200 | 216 | 238 | 1500 | T2",
+        "| 200 | 250 | HC434CS | WP10D264E200 | 240 | 264 | 1500 | T2",
+        "| 200 | 250 | HC434CS | WP10D264E200 | 240 | 264 | 1500 | T2",
+        "| 250 | 313 | HC434DS | WP12D317E200 | 288 | 317 | 1500 | T2",
+        "| 250 | 313 | HC434DS | WP12D317E200 | 288 | 317 | 1500 | T2",
+        "| 250 | 313 | HC434DS | WP10D320E200 | 290 | 320 | 1500 | T2",
+        "| 250 | 313 | HC434DS | WP10D320E200 | 290 | 320 | 1500 | T2"
+      ]
+    },
+    {
+      "n": 193,
+      "title": "Open Frame 20KVA 15KW Super Quiet Diesel Generator",
+      "header": [],
+      "rows": [
+        "| Prime Power (kw/kva) | 16/20 | Standby Power(kw/kva) | 18/22",
+        "| Voltage (v) | 230/400V | Rated Speed (rpm) | 1500",
+        "| Frequency (Hz) | 50 | Rated Current (A) |",
+        "| Connection: | 3 phase 4 wire | Power Factor: | 0.8",
+        "| Engine Model: | YN25GB | Alternator Model: | BC184ES",
+        "| Net Weight (kgs)-Open | | Net Weight (kgs)-Silent | 700",
+        "| Dimensions (mm)-Open | | Dimensions (mm)-Silent | 1850X850X1150"
+      ]
+    },
+    {
+      "n": 194,
+      "title": "1500RPM Diesel Powered Generator",
+      "header": [],
+      "rows": [
+        "| Model Number: | API-94",
+        "Starting motor capactiy (V.kw): 24V 3.7KW",
+        "Protection: IP23",
+        "Rated Power Factor: 0.8",
+        "| Engine Model | 6BG1-Z1",
+        "| Alternator Model | UC274C / UCI274C",
+        "| Fuel Consumption rate (g/kW.h) | 231",
+        "| Noise Level@7m (dBA) | 70",
+        "| Bore/Stroke (mm) | 105*125",
+        "| Speed (RPM) | 1500",
+        "| Displacement (L) | 5.885",
+        "| Prime power (g/kw.h) | 231",
+        "| Standby Power (g/kw.h) | 254"
+      ]
+    },
+    {
+      "n": 195,
+      "title": "40HP Diesel Generator Container",
+      "header": [
+        "| Genset power | Engine | Alternator Model",
+        "| KW | KVA | Brand | Model | KW | KVA"
+      ],
+      "rows": [
+        "| 520 | 650 | Mitsubishi | S6R2-PTA-C | 575 | 635 | HC534F",
+        "| 600 | 750 | Mitsubishi | S6R2-PTAA-C | 645 | 710 | LV634B",
+        "| 1000 | 1250 | Mitsubishi | S12R-PTA-C | 1080 | 1190 | LV634G",
+        "| 1100 | 1375 | Mitsubishi | S12R-PTA2-C | 1165 | 1285 | PI734C",
+        "| 1200 | 1500 | Mitsubishi | S12R-PTAA2-C | 1277 | 1404 | PI734D",
+        "| 1360 | 1700 | Mitsubishi | S16R-PTA-C | 1450 | 1590 | PI734E",
+        "| 1500 | 1875 | Mitsubishi | S16R-PTA2-C | 1600 | 1760 | PI734F",
+        "| 1600 | 2000 | Mitsubishi | S16R-PTAA2-C | 1684 | 1895 | PI734G"
+      ]
+    },
+    {
+      "n": 196,
+      "title": "CCS 6 Cylinders 30KVA Ship Diesel Generator , Genset Generator For Boats",
+      "header": [
+        "| Genset KW | Genset KVA | Engine | Alternator",
+        "| Prime | Standby | Prime | Standby | Brand | Model | Prime Power"
+      ],
+      "rows": [
+        "| 24 | 26 | 30 | 32 | RICARDO | K4100CD | 30.1 | BC184F",
+        "| 24 | 26 | 30 | 32 | RICARDO | ZH4100D3-1 | 30.1 | BC184F",
+        "| 37 | 41 | 46 | 51 | RICARDO | K4102ZCD | 44 | UC224D",
+        "| 37 | 41 | 46 | 51 | RICARDO | R4105CD | 42 | UC224D",
+        "| 50 | 50 | 56 | 63 | RICARDO | R4105ZCD | 56 | UC224E",
+        "| 50 | 50 | 56 | 63 | RICARDO | R6105CD | 58 | UC224E",
+        "| 70 | 74 | 84 | 93 | RICARDO | R6105AZCD | 88 | UC224G",
+        "| 82 | 90 | 103 | 113 | RICARDO | R6105BZCD | 92 | UC274C"
+      ]
+    },
+    {
+      "n": 197,
+      "title": "Single Stage 6 Inch 310KW Generator Powered Water Pump",
+      "header": [
+        "| TYPE | MAX POWER(KW) | compression ratio | Oil capacity(L) | cooling water capacity(L) | G.W KG | Bore/Stroke (mm)"
+      ],
+      "rows": [
+        "| ISG4.5-G1 | 180/ 300RPM | 17.3:1 | 13 | 8.5 | 381 | 107*124",
+        "| ISG6.7-G1 | 230/ 300RPM | 17.3:1 | 19.7 | 10 | 519 | 107*124",
+        "| ISG8.9-G1 | 270/ 300RPM | 16.6:1 | 27.4 | 11.1 | 706 | 114*144",
+        "| ISG8.9-G2 | 310/ 300RPM | 16.6:1 | 27.4 | 11.1 | 760 | 114*144"
+      ]
+    },
+    {
+      "n": 198,
+      "title": "100 Percent Copper 250KVA 200KW Stamford Type Alternator",
+      "header": [
+        "| Model | Prime Output (1500rpm/50Hz) 400V | Prime Output (1800rpm/60Hz) 440V",
+        "| KVA | KW | KVA | KW"
+      ],
+      "rows": [
+        "| AP-164A | 8.1 | 6.5 | 10.2 | 8.2",
+        "| AP-164B | 11 | 8.8 | 13.8 | 11",
+        "| AP-164C | 13.5 | 10.8 | 16.9 | 13.5",
+        "| AP-164D | 16 | 12.8 | 20 | 16",
+        "| AP-184E | 22.5 | 18 | 28.8 | 23",
+        "| AP-184F | 27.5 | 22 | 34.4 | 27.5",
+        "| AP-184G | 31.3 | 24 | 37.5 | 30",
+        "| AP-184H | 37.5 | 30 | 46.9 | 37.5",
+        "| AP-184J | 40 | 32 | 50 | 40",
+        "| AP-224C | 42.5 | 34 | 52.5 | 42",
+        "| AP-224D | 50 | 40 | 62.5 | 50",
+        "| AP-224E | 60 | 48 | 70 | 56",
+        "| AP-224F | 72.5 | 58 | 87.5 | 70",
+        "| AP-224G | 85 | 68 | 97.5 | 78",
+        "| AP-274C | 100 | 80 | 117.5 | 94",
+        "| AP-274D | 120 | 96 | 137.5 | 110",
+        "| AP-274E | 140 | 112 | 167.5 | 134",
+        "| AP-274F | 160 | 128 | 190 | 152",
+        "| AP-274G | 180 | 144 | 218.5 | 174.8",
+        "| AP-274H | 200 | 160 | 245 | 196",
+        "| AP-274J | 230 | 184 | 281 | 224.8",
+        "| AP-274K | 250 | 200 | 299 | 239.2",
+        "| AP-314C | 250 | 200 | 294 | 235"
+      ]
+    },
+    {
+      "n": 199,
+      "title": "Water Cooled 125KVA 100KW Fawde Diesel Generator",
+      "header": [],
+      "rows": [
+        "| Model Number: | APF-125",
+        "| Engine: | Water-Cooled Engine | Engine 2: | Battery Switch",
+        "| Engine 3: | Draining Oil Pump | Engine Brand: | Fawde",
+        "| Alternator: | Stamford/Leroy Somer/Marathon | Cooling Method: | 50℃ Radiator, External Water Inlet",
+        "| MODEL | APF-125",
+        "| PRIME POWER (KVA/KW) | 125/100",
+        "| STANDBY POWER(KVA/KW) | 138/110",
+        "| Rated voltage(V) | 400/230",
+        "| Rated speed(rpm) | 1500",
+        "| Rated frequency(Hz) | 50",
+        "| Power factor | 0.8",
+        "| Model | CA6DF2-17D",
+        "| Rated Power(kW) | 110",
+        "| Bore×Stroke(mm) | 102*118",
+        "| Power Factor | 0.8",
+        "| Protection Grade | IP23"
+      ]
+    },
+    {
+      "n": 200,
+      "title": "Silent Diesel Generator",
+      "header": [
+        "| Type : | Silent | ATS : | Optional",
+        "| Fuel Tank running hours: | 8/10/12H | Socket: | Optional"
+      ],
+      "rows": [
+        "| Prime Power (KW/KVA): | 24/30 | Frequency, (HZ) : | 50HZ",
+        "| Standby Power (KW/KVA): | 27/33 | Voltage (V): | 230V/400V",
+        "| Genset size(mm) (L×W×H): | 1730*740*1100 | Phase No. : | 3",
+        "| N.W.(kgs): | 680 | G.W.(kgs) | 686",
+        "| Packing | Plastic Films | Controller : | HGM 6120",
+        "| Model : | NM-528 | Model : | BC184G",
+        "| Governor type: | Mechanical Governor | Capacity (kVA): | 30",
+        "| Speed (r/min): | 1500 | Power factor: | 0.8",
+        "| Prime power(KW): | 30 | Efficiency: | 0.817",
+        "| Standby power(KW): | 33.0 | Bearing number: | 1",
+        "| Cylinder No.&Config.: | 4-cylinder in-line | Leads number: | 12",
+        "| Fuel tank Vol.(L): | 50 | Voltage(V): | 400",
+        "| Displacement (L): | 2.7 | Voltage accuracy: | ≤1.5%"
+      ]
+    },
+    {
+      "n": 201,
+      "title": "Three Phase Vertical 50KVA 40KW Canopy Diesel Generator",
+      "header": [
+        "| Generating Set Model | Prime | Standby"
+      ],
+      "rows": [
+        "| APW-50 | 50kVA/40kW | 55kVA/44kW",
+        "| APW-50 | 1750 | 800 | 1200 | 750 | 800",
+        "| APWS-50 | 2250 | 930 | 1200 | 930 | 980"
+      ]
+    },
+    {
+      "n": 202,
+      "title": "30KVA 25KW 1500 RPM Single Phase Silent Generator",
+      "header": [
+        "| Generating Set Model | Prime | Standby"
+      ],
+      "rows": [
+        "| APW-30 | 30kVA/25kW | 33kVA/28kW",
+        "| APW-30 | 1650 | 750 | 1150 | 620 | 670",
+        "| APWS-30 | 2050 | 850 | 1150 | 840 | 890"
+      ]
+    },
+    {
+      "n": 203,
+      "title": "Waterproof 300KVA Copper 400V Silent Backup Generator",
+      "header": [
+        "| Model | 50Hz | | 3Phases/50Hz/400V/PF=0.8 | Engine | Engine",
+        "| Generating Sets | Acepow | Prime | Standby | Prime",
+        "| Prime Power (KW) | Prime Power (KVA) | Standby Power (KW) | Standby Power (KVA) | Alternator | KW | KW | KW"
+      ],
+      "rows": [
+        "| APW-18 | 18 | 23 | 20 | 25 | BC184E | 18 | 20 | WP2.3D25E200 | 23",
+        "| APW-18 | 18 | 23 | 20 | 25 | BC184E | 18 | 20 | WP2.3D25E200 | 23",
+        "| APW-24 | 24 | 30 | 27 | 34 | BC184G | 25 | 28 | WP2.3D33E200 | 30",
+        "| APW-24 | 24 | 30 | 27 | 34 | BC184G | 25 | 28 | WP2.3D33E200 | 30",
+        "| APW-30 | 30 | 38 | 33 | 41 | BC184H | 30 | 33 | WP2.3D40E200 | 36",
+        "| APW-30 | 30 | 38 | 33 | 41 | BC184H | 30 | 33 | WP2.3D40E200 | 36",
+        "| APW-36 | 36 | 45 | 40 | 50 | UC224D | 40 | 44 | WP2.3D48E200 | 44",
+        "| APW-36 | 36 | 45 | 40 | 50 | UC224D | 40 | 44 | WP2.3D48E200 | 44",
+        "| APW-50 | 50 | 63 | 55 | 69 | UC224E | 50 | 55 | WP4.1D66E200 | 60",
+        "| APW-50 | 50 | 63 | 55 | 69 | UC224E | 50 | 55 | WP4.1D66E200 | 60",
+        "| APW-64 | 64 | 80 | 70 | 88 | UC224G | 70 | 77 | WP4.1D80E200 | 72",
+        "| APW-80 | 80 | 100 | 88 | 110 | UC274C | 80 | 88 | WP4.1D100E200 | 90",
+        "| APW-80 | 80 | 100 | 88 | 110 | UC274C | 80 | 88 | WP4.1D100E200 | 90",
+        "| APW-80 | 80 | 100 | 88 | 110 | UC274C | 80 | 88 | WP2.3ND105E313 | 96",
+        "| APW-100 | 100 | 125 | 110 | 138 | UC274DS | 100 | 110 | WP3ND132E313 | 120",
+        "| APW-80 | 80 | 100 | 88 | 110 | UC274C | 80 | 88 | WP4D100E200 | 90",
+        "| APW-80 | 80 | 100 | 88 | 110 | UC274C | 80 | 88 | WP4D100E200 | 90",
+        "| APW-82 | 82 | 103 | 90 | 113 | UC274C | 80 | 88 | WP4D108E200 | 98",
+        "| APW-100 | 100 | 125 | 110 | 138 | UC274DS | 100 | 110 | WP6D132E200 | 120",
+        "| APW-100 | 100 | 125 | 110 | 138 | UC274DS | 100 | 110 | WP6D132E200 | 120",
+        "| APW-120 | 120 | 150 | 132 | 165 | UC274F | 130 | 143 | WP6D152E200 | 138",
+        "| APW-120 | 120 | 150 | 132 | 165 | UC274F | 130 | 143 | WP6D152E200 | 138",
+        "| APW-130 | 130 | 163 | 143 | 179 | UC274F | 130 | 143 | WP6D167E200 | 152",
+        "| APW-150 | 150 | 188 | 165 | 206 | UC274H | 160 | 176 | WP10D200E200 | 182",
+        "| APW-150 | 150 | 188 | 165 | 206 | UC274H | 160 | 176 | WP10D200E200 | 182",
+        "| APW-180 | 180 | 225 | 200 | 250 | UC274J | 180 | 198 | WP10D238E200 | 216",
+        "| APW-180 | 180 | 225 | 200 | 250 | UC274J | 180 | 198 | WP10D238E200 | 216",
+        "| APW-220 | 200 | 250 | 220 | 275 | HC434CS | 220 | 242 | WP10D264E200 | 240",
+        "| APW-220 | 200 | 250 | 220 | 275 | HC434CS | 220 | 242 | WP10D264E200 | 240",
+        "| APW-250 | 250 | 313 | 275 | 344 | HC434DS | 250 | 275 | WP12D317E200 | 288",
+        "| APW-250 | 250 | 313 | 275 | 344 | HC434DS | 250 | 275 | WP12D317E200 | 288",
+        "| APW-250 | 250 | 313 | 275 | 344 | HC434DS | 250 | 275 | WP10D320E200 | 290",
+        "| APW-250 | 250 | 313 | 275 | 344 | HC434DS | 250 | 275 | WP10D320E200 | 290"
+      ]
+    },
+    {
+      "n": 204,
+      "title": "32A 1500RPM 4 Stroke Standby Diesel Generator",
+      "header": [],
+      "rows": [
+        "| Prime Power (kw/kva) | 16/20 | Standby Power(kw/kva) | 18/22",
+        "| Voltage (v) | 220/380V | Rated Speed (rpm) | 1500",
+        "| Frequency (Hz) | 50 | Rated Current (A) | 30.39",
+        "| Connection: | 3 phase 4 wire | Power Factor: | 0.8",
+        "| Engine Model: | 4JB1 | Alternator Model: | BC184E",
+        "| Net Weight (kgs)-Open | 565 | Net Weight (kgs)-Silent | 950",
+        "| Dimensions (mm)-Open | 1550*700*1050 | Dimensions (mm)-Silent | 2100*1150*1150"
+      ]
+    },
+    {
+      "n": 205,
+      "title": "25KVA 20KW 3 Cylinder Deutz Diesel Powered Generator",
+      "header": [],
+      "rows": [
+        "| Rated Voltage: | 400/230,380/220,etc | Rated Power(kW): | 24",
+        "| No.of Cylinders & Configuration: | In-Line 3 Cylinders | Method Of Operation: | 4-stroke",
+        "| Speed Ragulation: | Mechanical Governor | Starting System: | DC 12V Electronic Start",
+        "| Cooling Method: | Air-cooled & Naturally Aspiration | Total Diasplacement(L): | 4.03"
+      ]
+    },
+    {
+      "n": 206,
+      "title": "75KVA 60KW 4 Cylinder Deutz Diesel Generator Set",
+      "header": [],
+      "rows": [
+        "| Rated Voltage(V): | 400/230,380/220,etc | Rated Power(KVA/KW): | 71",
+        "| No.of Cylinders & Configuration: | In-Line 4 Cylinders | Method Of Operation: | 4-stroke",
+        "| Speed Regulation: | Electronic Governor | Starting System: | DC 24V Electronic Start",
+        "| Cooling Method: | Closed-circuit Cooling System | Total Displacement(L): | 4.03"
+      ]
+    },
+    {
+      "n": 207,
+      "title": "4 Wire 220V 20KVA Residential Diesel Standby Generator",
+      "header": [
+        "| Materials: | Steel | Type: | Diesel Powered Generator",
+        "| Place Of Origin: | Fujian, China | Usage: | Common Units, Standby Unit, Emergency Crew",
+        "| After-sales Service Provided: | Video Technical Support,Online Support,Free Spare Parts | Condition: | New",
+        "| Packaging Type: | Film,Case | Driven Type: | Electric"
+      ],
+      "rows": [
+        "| Voltage: | 220V/380V | Frequency: | 50Hz Or 60Hz"
+      ]
+    },
+    {
+      "n": 207,
+      "title": "4 Wire 220V 20KVA Residential Diesel Standby Generator",
+      "header": [],
+      "rows": [
+        "| Prime Power (kw/kva) | 16/20 | Standby Power(kw/kva) | 18/22",
+        "| Voltage (v) | 220/380V | Rated Speed (rpm) | 1500",
+        "| Frequency (Hz) | 50 | Rated Current (A) | 30.39",
+        "| Connection: | 3 phase 4 wire | Power Factor: | 0.8",
+        "| Engine Model: | K4100DS | Alternator Model: | BC164E",
+        "| Net Weight (kgs)-Open | 820 | Net Weight (kgs)-Silent | 900",
+        "| Dimensions (mm)-Open | 1700*700*1100 | Dimensions (mm)-Silent | 2050*850*1200"
+      ]
+    },
+    {
+      "n": 208,
+      "title": "Soundproof 25KVA 4 Stroke Diesel Powered Generator",
+      "header": [],
+      "rows": [
+        "| Prime Power (kw/kva) | 20/25 | Standby Power(kw/kva) | 26.4/33",
+        "| Voltage (v) | 230/400V | Rated Speed (rpm) | 1500",
+        "| Frequency (Hz) | 50 | Rated Current (A) | 43.3",
+        "| Connection: | 3 phase 4 wire | Power Factor: | 0.8",
+        "| Engine Model: | K4100DS | Alternator Model: | BC184ES",
+        "| Net Weight (kgs)-Open | 820 | Net Weight (kgs)-Silent | 900",
+        "| Dimensions (mm)-Open | 1700*700*1100 | Dimensions (mm)-Silent | 2050*850*1200"
+      ]
+    },
+    {
+      "n": 208,
+      "title": "Soundproof 25KVA 4 Stroke Diesel Powered Generator",
+      "header": [
+        "| APW-25 | 100% Load | 90% Load | 70% Load | 50% Load | 20% Load"
+      ],
+      "rows": [
+        "| g/kw.h | 260 | 275 | 310 | 370 | 485"
+      ]
+    },
+    {
+      "n": 209,
+      "title": "40KW 50KVA 4 Cylinders Cummins Diesel Powered Generator Set",
+      "header": [],
+      "rows": [
+        "| Model Number: | 4BTA3.9-G2",
+        "| Rated Voltage(V): | 220/380,230/440;etc | Frequency(HZ): | 50",
+        "| Rated Ouput(KW): | 50 | Governing Method: | Electrical",
+        "| Displacement(L): | 4.92 | Cooling Starting Method: | Closed Water Cooled/electric Starting",
+        "| Engine Model | 4BTA3.9-G2",
+        "| Prime power/Standby power (kw) | 40/50",
+        "| Bore/Stroke (mm) | 102/120",
+        "| Speed (RPM) | 1500",
+        "| Displacement (L) | 4.92",
+        "| Prime power (L/h) | 17.0",
+        "| Standby Power (L/h) | 15",
+        "| Governor Regulation | ≤3%"
+      ]
+    },
+    {
+      "n": 210,
+      "title": "3 Cylinder 50KVA 40KW Air Cooled Diesel Generator",
+      "header": [],
+      "rows": [
+        "| PRIME POWER (KVA/KW) | 50/40 | Rated voltage(V) | 400/230",
+        "| STANDBY POWER(KVA/KW) | 55/44 | Rated speed(rpm) | 1500",
+        "| Power factor | 0.8 | Rated frequency(Hz) | 50",
+        "| Model | F6L912D | Starting system | DC 12V Electronic start",
+        "| Rated Power(kW) | 48 | Cooling method | Air-cooled & naturally aspiration",
+        "| No. of cylinders & configuration | In-Line 6 cylinders | Total displacement(L) | 5.655",
+        "| Method of operation | 4-stroke | Bore×Stroke(mm) | 100* 120",
+        "| Speed regulation | Mechanical governor | 100% Load fuel consumption(L/h) | ≤ 11",
+        "| Number of Phase | 3 | Power Factor | 0.8",
+        "| Connection Type | 3Phase and 4Wires | Protection Grade | IP23",
+        "| Number of Bearing | 1 | Terminal | 12"
+      ]
+    },
+    {
+      "n": 211,
+      "title": "20FT Containerised Diesel Generator",
+      "header": [
+        "| Genset Model | Genset | Engine | Alternator model",
+        "| Prime(kW) | Prime(kVA) | Brand | Model | Prime power | Standby power"
+      ],
+      "rows": [
+        "| APC-280 | 280 | 350 | CUMMINS | NTA855-G4 | 317 | 351 | HC434ES",
+        "| APC-300 | 300 | 375 | CUMMINS | NTAA855-G7 | 343 | 377 | HC434F",
+        "| APC-330 | 330 | 413 | CUMMINS | NTAA855-G7A | ----- | 407 | HC534C",
+        "| APC-300 | 300 | 375 | CUMMINS | KTA19-G2 | 336 | 369 | HC434F",
+        "| APC-360 | 360 | 450 | CUMMINS | KTA19-G3 | 403 | 448 | HC534C",
+        "| APC-400 | 400 | 500 | CUMMINS | KTA19-G3A | 448 | 504 | HC534D",
+        "| APC-400 | 400 | 500 | CUMMINS | KTA19-G4 | 448 | 503 | HC534D",
+        "| APC-420 | 420 | 525 | CUMMINS | KTAA19-G5 | 470 | 555 | HC534D",
+        "| APC-460 | 460 | 575 | CUMMINS | KTAA19-G6 | 520 | 570 | HC534E",
+        "| APC-500 | 500 | 625 | CUMMINS | KTAA19-G6A | | 610 | HC534F",
+        "| APC-460 | 460 | 575 | CUMMINS | KTA19-G8 | ----- | 575 | HC534E",
+        "| APC-520 | 520 | 650 | CUMMINS | QSK19-G4 | 575 | 634 | HC534FS",
+        "| APC-550 | 550 | 688 | CUMMINS | QSK19-G11X | ----- | 667 | HC534FS",
+        "| APC-500 | 500 | 625 | CUMMINS | KT38-G | 560 | 615 | HC534FS",
+        "| APC-580 | 580 | 725 | CUMMINS | KT38-GA | 647 | 711 | HC534G",
+        "| APC-570 | 570 | 713 | CUMMINS | KTA38-G1 | 634 | 701 | HC534G",
+        "| APC-600 | 600 | 750 | CUMMINS | KTA38-G2 | 664 | 731 | LV634B",
+        "| APC-640 | 640 | 800 | CUMMINS | KTA38-G2B | 711 | 789 | LV634C",
+        "| APC-728 | 728 | 910 | CUMMINS | KTA38-G2A | 813 | 895 | LV634D",
+        "| APC-800 | 800 | 1000 | CUMMINS | KTA38-G4 | 880 | 970 | LV634E",
+        "| APC-800 | 800 | 1000 | CUMMINS | KTA38-G5 | 880 | 970 | LV634E",
+        "| APC-900 | 900 | 1125 | CUMMINS | KTA38-G9 | ----- | 1089 | LV634F",
+        "| APC-1000 | 1000 | 1250 | CUMMINS | QSK38-G5 | 1107 | 1224 | LV634G",
+        "| APC-1000 | 1000 | 1250 | CUMMINS | KTA50-G3 | 1097 | 1227 | LV634G",
+        "| APC-1100 | 1100 | 1375 | CUMMINS | KTA50-G8 | 1200 | 1429 | PI734C",
+        "| APC-1180 | 1180 | 1475 | CUMMINS | KTA50-GS8 | 1287 | 1429 | PI734D",
+        "| APC-1350 | 1350 | 1688 | CUMMINS | KTA50-G15 | ----- | 1656 | PI734E"
+      ]
+    },
+    {
+      "n": 212,
+      "title": "ISO9001 50KVA 40KW 380V Ship Diesel Generator",
+      "header": [
+        "| Engine | Frequency | Voltage | Speed",
+        "| Brand | Model | Prime Power"
+      ],
+      "rows": [
+        "| RICARDO | K4100CD | 30.1 | 50/60HZ | 220/380,230/400V | 1500/1800RPM",
+        "| RICARDO | ZH4100D3-1 | 30.1 | 50/60HZ | 220/380,230/400V | 1500/1800RPM",
+        "| RICARDO | K4102ZCD | 44 | 50/60HZ | 220/380,230/400V | 1500/1800RPM",
+        "| RICARDO | R4105CD | 42 | 50/60HZ | 220/380,230/400V | 1500/1800RPM",
+        "| RICARDO | R4105ZCD | 56 | 50/60HZ | 220/380,230/400V | 1500/1800RPM",
+        "| RICARDO | R6105CD | 58 | 50/60HZ | 220/380,230/400V | 1500/1800RPM",
+        "| RICARDO | R6105AZCD | 88 | 50/60HZ | 220/380,230/400V | 1500/1800RPM",
+        "| RICARDO | R6105BZCD | 92 | 50/60HZ | 220/380,230/400V | 1500/1800RPM"
+      ]
+    },
+    {
+      "n": 213,
+      "title": "Emergency Crew 125KVA 100KW Heavy Duty Diesel Generator",
+      "header": [
+        "| Generating Set Model | Prime | Standby"
+      ],
+      "rows": [
+        "| APW-125 | 125kVA/100kW | 138kVA/110kW"
+      ]
+    },
+    {
+      "n": 213,
+      "title": "Emergency Crew 125KVA 100KW Heavy Duty Diesel Generator",
+      "header": [
+        "| APW-125 | 100% Load | 90% Load | 70% Load | 50% Load | 20% Load"
+      ],
+      "rows": [
+        "| g/kw.h | 227 | 232 | 240 | 245 | 358"
+      ]
+    },
+    {
+      "n": 214,
+      "title": "3Cylinders 7KW 9KVA Perkins Diesel Generator Set Open Skid",
+      "header": [],
+      "rows": [
+        "| Model Number: | 403A-11G",
+        "| Power Factor: | 0.8 | Cylinders: | 3",
+        "| POWER P.R.P(KW/KVA) | 7/9",
+        "| POWER STANDBY(KW/KVA) | 8/10",
+        "| POWER FACTOR | 0.8",
+        "| CYLINDERS | 3",
+        "| DIMENSIONS(LxWxH) | 1410x715x1080",
+        "| WEIGHT(KG) | 386",
+        "| DIMENSIONS(LxWxH)(MM) | 1815x741x1324",
+        "| WEIGHT(KG) | 634",
+        "Voltage Available: 50Hz: 380-400-415V/220-230-240V;",
+        "Prime Power: comply with GB/T2820-97(eqv.ISO8528). Genset can run unlimitedly under certain power range. One hour 10% over load in every 12 running hours is allowed;"
+      ]
+    },
+    {
+      "n": 215,
+      "title": "24KW 29KVA Perkins Diesel Powered Generator ECM Govenor",
+      "header": [],
+      "rows": [
+        "| Model Number: | 404D-22TG",
+        "| Power Factor: | 0.8 | Aspiration: | NA",
+        "| Dimensions(LxWxH): | 1800x820x1460 | Weight(kg): | 789",
+        "| Power P.R.P(KW/KVA) | 21.4/27",
+        "| Power Standby(KW/KVA) | 24/29",
+        "| Power Factor | 0.8",
+        "| Cylinders | 4",
+        "| Dimensions(LxWxH) | 1800x820x1460",
+        "| Weight(kg) | 789",
+        "| Dimensions(LxWxH)(mm) | 2396x1056x1723",
+        "| Weight(kg) | 1234",
+        "Voltage Available: 50Hz: 380-400-415V/220-230-240V;",
+        "Prime Power: comply with GB/T2820-97(eqv.ISO8528). Genset can run unlimitedly under certain power range. One hour 10% over load in every 12 running hours is allowed;"
+      ]
+    },
+    {
+      "n": 216,
+      "title": "Single Bearing 230KVA 1800RPM Brushless Alternator , AC Synchronous Alternator",
+      "header": [
+        "| MODEL | Core Length | 3-PHASE 50Hz /1500RPM 380V-440V | 3-PHASE 60Hz /1800RPM 440V-480V | DIMENSION | WEIGHT",
+        "| (KVA) | (KW) | (KVA) | (KW) | CM | KG"
+      ],
+      "rows": [
+        "| AP- 164A | L=65mm | 8.1 | 6.5 | 10.2 | 8.2 | 64×54×72 | 95",
+        "| AP- 164B | L=80mm | 11 | 8.8 | 13.8 | 11 | 64×54×72 | 102",
+        "| AP- 164C | L=100mm | 13.5 | 10.8 | 16.9 | 13.5 | 64×54×72 | 110",
+        "| AP- 164D | L=115mm | 16 | 12.8 | 20 | 16 | 64×54×72 | 116",
+        "| AP- 184E | L=150mm | 22.5 | 18 | 28.8 | 23 | 84×59×75 | 133",
+        "| AP- 184F | L=190mm | 27.5 | 22 | 34.4 | 27.5 | 84×59×75 | 156",
+        "| AP- 184G | L=230mm | 31.3 | 25 | 37.5 | 30 | 84×59×75 | 172",
+        "| AP- 184H | L=255mm | 37.5 | 30 | 46.9 | 37.5 | 84×59×75 | 226",
+        "| AP- 184J | L=285mm | 40 | 32 | 50 | 40 | 84×59×75 | 236",
+        "| AP- 224C | L=134mm | 42.5 | 34 | 52.5 | 42 | 96×66×102 | 275",
+        "| AP- 224D | L=160mm | 50 | 40 | 62.5 | 50 | 96×66×102 | 295",
+        "| AP- 224E | L=186mm | 60 | 48 | 70 | 56 | 96×66×102 | 315",
+        "| AP- 224F | L=248mm | 72.5 | 58 | 87.5 | 70 | 96×66×102 | 345",
+        "| AP- 224G | L=309mm | 85 | 68 | 97.5 | 78 | 96×66×102 | 385",
+        "| AP- 274C | L=165mm | 100 | 80 | 118 | 94 | 126×76×102 | 415",
+        "| AP- 274D | L=205mm | 114 | 91 | 138 | 110 | 126×76×102 | 435",
+        "| AP- 274E | L=230mm | 140 | 112 | 168 | 134 | 126×76×102 | 485",
+        "| AP- 274F | L=285mm | 160 | 128 | 190 | 152 | 126×76×102 | 530",
+        "| AP- 274G | L=340mm | 175 | 140 | 213 | 170 | 126×76×102 | 580",
+        "| AP- 274H | L=375mm | 200 | 160 | 245 | 196 | 126×76×102 | 630",
+        "| AP- 274J | L=410mm | 230 | 184 | 281 | 224.8 | 130×76×102 | 750"
+      ]
+    },
+    {
+      "n": 217,
+      "title": "1800 RPM 150KVA 120KW Ultra Silent Generator",
+      "header": [
+        "| Generating Set Model | Prime | Standby"
+      ],
+      "rows": [
+        "| APW-150 | 150kVA/120kW | 165kVA/132kW"
+      ]
+    },
+    {
+      "n": 217,
+      "title": "1800 RPM 150KVA 120KW Ultra Silent Generator",
+      "header": [
+        "| APW-150 | 100% Load | 90% Load | 70% Load | 50% Load | 20% Load"
+      ],
+      "rows": [
+        "| g/kw.h | 218 | 219 | 224 | 229 | 241"
+      ]
+    },
+    {
+      "n": 218,
+      "title": "1500 RPM Residential Diesel Backup Generator",
+      "header": [
+        "| Generating Set Model | Prime | Standby"
+      ],
+      "rows": [
+        "| APS-125 | 125KVA/100KW | 149KVA/119KW",
+        "| APS-125 | 2300 | 900 | 1300 | 1420 | 1470",
+        "| APSS-125 | 2920 | 1080 | 1670 | 1760 | 1810"
+      ]
+    },
+    {
+      "n": 219,
+      "title": "1800 RPM Water Cooled Diesel Generator",
+      "header": [
+        "| Type: | Silent Diesel Generator | Place Of Origin: | Fujian, China",
+        "| Condition: | New | Key Selling Points: | Easy To Operate,Automatic,Energy Saving",
+        "| Packaging Type: | Film,Case | Driven Type: | Electric"
+      ],
+      "rows": [
+        "| Rated Voltage: | 400/230V,380 | Speed: | 1500/1800rpm",
+        "| Frequency: | 50Hz Or 60Hz | Product Name: | Mobile Portable Diesel Genset 50 Kva Silent Diesel Generator"
+      ]
+    },
+    {
+      "n": 219,
+      "title": "1800 RPM Water Cooled Diesel Generator",
+      "header": [
+        "| Generating Set Model | Prime | Standby"
+      ],
+      "rows": [
+        "| APW-200 | 200kVA/160kW | 220kVA/176kW"
+      ]
+    },
+    {
+      "n": 219,
+      "title": "1800 RPM Water Cooled Diesel Generator",
+      "header": [
+        "| APW-200 | 100% Load | 90% Load | 70% Load | 50% Load | 20% Load"
+      ],
+      "rows": [
+        "| g/kw.h | 220 | 222 | 227 | 238 | /"
+      ]
+    },
+    {
+      "n": 220,
+      "title": "1500RPM Natural Gas Emergency Generator",
+      "header": [
+        "| Genset Model | APL-60G | APL-70G | APL-80G | APL-90G"
+      ],
+      "rows": [
+        "| Rated Power (KW/KVA) | 60/75 | 70/88 | 80/100 | 90/113",
+        "| Standby Power (KW/KVA) | 66/83 | 77/96 | 88/110 | 99/124",
+        "| Engine Brand | Lovol | Lovol | Lovol | Lovol",
+        "| Engine Model | 1006TANG | 1006TANG | 1006TANG | 1006TANG",
+        "| Alternator Model | UC224F | UC224G | UC274C | UC274D",
+        "| Rated Output (KW) | 60 | 70 | 80 | 90",
+        "| Genset Weight open type(kgs) | 1200 | 1200 | 1200 | 1200",
+        "| Genset Size open type (mm) | 2350*1100*1400 | 2350*1100*1400 | 2350*1100*1400 | 2350*1100*1400"
+      ]
+    },
+    {
+      "n": 221,
+      "title": "16.2KW 20KVA Perkins Diesel Powered Generator",
+      "header": [],
+      "rows": [
+        "| R.P.M: | 1500 | Power Standby(KW/KVA): | 18/22",
+        "| Out Voltage(v): | 400 | Power Factor: | 0.8",
+        "| Aspiration: | NA | Governor: | MECH",
+        "| Constructive Version: | Open Skid | Weight(kg): | 556"
+      ]
+    },
+    {
+      "n": 221,
+      "title": "16.2KW 20KVA Perkins Diesel Powered Generator",
+      "header": [],
+      "rows": [
+        "| Prime Power (kw/kva) | 16.2/20 | Standby Power(kw/kva) | 18/22",
+        "| Voltage (v) | 400V | Rated Speed (rpm) | 1500",
+        "| Frequency (Hz) | 60 | Rated Current (A) | 62",
+        "| Connection | 3 phase 4 wire | Power Factor | 0.8",
+        "| Engine Model | 404D-22G | Governor | MECH",
+        "| Net Weight (kgs)-Open | 556 | Net Weight (kgs)-Silent | 806",
+        "| Dimensions (mm)-Open | 1410x715x1080 | Dimensions (mm)-Silent | 1815x741x1324"
+      ]
+    },
+    {
+      "n": 222,
+      "title": "20 KVA 16KW Three Cylinders Deutz Diesel Generator Set Air Cooled",
+      "header": [],
+      "rows": [
+        "| Rated Voltage(V): | 400/230,380/220,etc | Rated Power(kw): | 24",
+        "| No.of Cylinders & Configuration: | In-Line 3 Cylinders | Method Of Operation: | 4-stroke",
+        "| Speed Ragulation: | Mechanical Governor | Starting System: | DC 12V Electronic Start",
+        "| Cooling Method: | Air-cooled & Naturally Aspiration | 100% Load Fuel Consumption(L/h): | ≤13"
+      ]
+    },
+    {
+      "n": 223,
+      "title": "80KW 100KVA Cummins Diesel Powered Generator Set",
+      "header": [
+        "| Rated Output(kw): | 92 | Governing Method: | Electrical",
+        "| Intaking Method: | Turbocharged And AfterCooled | Oil Volume(L): | 16"
+      ],
+      "rows": [
+        "| Displacement(L): | 5.88 | Compression Ration: | 16.5:1",
+        "| Cylinder Numbers: | 6 | Bore X Stroke(mm): | 102x120"
+      ]
+    },
+    {
+      "n": 224,
+      "title": "4 Cylinder 60KVA 48KW 4 Cylinder Diesel Generator",
+      "header": [],
+      "rows": [
+        "| Model Number: | APD-60",
+        "| Engine Model: | BF4M2012 | Alternator Type: | Brushless Type",
+        "Controller: DSE6120, DSE7320, DSE8610 and other deepsea models, Comap MRS10, MRS16, AMF20, AMF25 for option.",
+        "| MODEL | APD-60",
+        "| PRIME POWER (KVA/KW) | 60/48",
+        "| STANDBY POWER(KVA/KW) | 66/53",
+        "| Model | BF4M2012",
+        "| Rated Power ( kW ) | 54",
+        "| Starting system | DC 24V Electronic start",
+        "| Bore×Stroke ( mm ) | 101*126",
+        "| Rated voltage ( V ) | 400/230",
+        "| Rated speed ( rpm ) | 1500",
+        "| Rated frequency ( Hz ) | 50",
+        "| Power factor | 0.8",
+        "| Power Factor | 0.8",
+        "| Protection Grade | IP23"
+      ]
+    },
+    {
+      "n": 225,
+      "title": "1500RPM 40 Feet Containerized Genset , Diesel Generator Container",
+      "header": [
+        "| Frequency | Genset Power | Engine | Alternator model",
+        "| kW | kVA | Brand | Model | Prime kW"
+      ],
+      "rows": [
+        "| 50HZ | 280 | 350 | PERKINS | 2206C-E13TAG2 | 305 | S4L1D-E41",
+        "| 50HZ | 320 | 400 | PERKINS | 2206C-E13TAG3 | 349 | S4L1D-F41",
+        "| 50HZ | 364 | 455 | PERKINS | 2506C-E15TAG1 | 396 | S4L1D-G41",
+        "| 50HZ | 400 | 500 | PERKINS | 2506C-E15TAG2 | 435 | HCI544C",
+        "| 50HZ | 480 | 591 | PERKINS | 2806C-E18TAG1A | 514 | HCI544E",
+        "| 50HZ | 520 | 650 | PERKINS | 2806A-E18TAG2 | 565 | HCI544F",
+        "| 50HZ | 597 | 746 | PERKINS | 4006-23TAG2A | 658 | LVI634B",
+        "| 50HZ | 641 | 802 | PERKINS | 4006-23TAG3A | 705 | LVI634C",
+        "| 50HZ | 728 | 911 | PERKINS | 4008TAG1A | 767 | LVI634D",
+        "| 50HZ | 818 | 1022 | PERKINS | 4008TAG2A | 899 | LVI634E",
+        "| 50HZ | 818 | 1022 | PERKINS | 4008TAG2 | 899 | LVI634E",
+        "| 50HZ | 1000 | 1250 | PERKINS | 4012-46TWG2A | 1113 | LVI634G",
+        "| 50HZ | 1200 | 1500 | PERKINS | 4012-46TAG2A | 1331 | PI734B",
+        "| 50HZ | 1350 | 1710 | PERKINS | 4012-46TAG3A | 1500 | PI734C",
+        "| 50HZ | 1480 | 1850 | PERKINS | 4016-61TRG1 | 1558 | PI734D",
+        "| 50HZ | 1600 | 2000 | PERKINS | 4016-61TRG2 | 1774 | PI734E",
+        "| 50HZ | 1800 | 2250 | PERKINS | 4016-61TRG3 | 1975 | PI734F"
+      ]
+    },
+    {
+      "n": 226,
+      "title": "Mobile Single Phase 1000W Lighting Tower Generator",
+      "header": [
+        "| Model | AP-LTS-4000 | AP-LTS-4000"
+      ],
+      "rows": [
+        "| Frequency (Hz) | 50HZ | 60HZ",
+        "| Voltage(V) | 230V | 230V",
+        "| Phase | 1 phase | 1 phase",
+        "| Rated Power(KW) | 4.6KW | 5KW",
+        "| Standby Power(KW) | 5KW | 5.5KW",
+        "| Fuel | Diesel | Diesel",
+        "| Engine | Air-Cooling186FA | Air-Cooling186FA",
+        "| Engine Type | Single-cylinder,4 stroke, air-cooled | Single-cylinder,4 stroke, air-cooled",
+        "| Max power output(HP) | 9 | 9",
+        "| Engine speed(rpm) | 3000 | 3600",
+        "| Starting system | Electric | Electric",
+        "| Fuel tank capacity(L) | 15 | 15",
+        "| Lube oil capacity (L) | 1.65 | 1.65",
+        "| Lamp Power With Bulb | 4*1000W | 4*1000W",
+        "| Lamp | Metal Halide Lamps | Metal Halide Lamps",
+        "| Lamp model | TG1000 | TG1000",
+        "| Lamp Weight | 7.5kg | 7.5kg",
+        "| Lamp rated output | 110000LM | 110000LM",
+        "| Avg.life | 10000Hrs | 10000Hrs",
+        "| CCT | 4200K | 4200K",
+        "| Lamp CRI | 65 | 65",
+        "| Light Pole Style | 3 liters moving up | 3 liters moving up",
+        "| Max Extension of Mast (m) | 7m | 7m",
+        "| Anti Wind Capacity | 6(Class) | 6(Class)",
+        "| Moving Way | Hand push or pull | Hand push or pull",
+        "| Wheel Number | 2 or 4 | 2 or 4",
+        "| Wheel | 80-250High strength,wear-resistant 80-250 | 80-250High strength,wear-resistant 80-250",
+        "| Lift Way | Hand crank mechanical | Hand crank mechanical"
+      ]
+    },
+    {
+      "n": 227,
+      "title": "CCS Ship Diesel Generator",
+      "header": [
+        "| Prime Power | Engine | Alternator",
+        "| KW | KVA | Brand | Model | Prime Power"
+      ],
+      "rows": [
+        "| 12 | 15 | DEUTZ | WP2.1D18E2 | 17.5 | BC164D",
+        "| 20 | 25 | DEUTZ | WP2.3D25E200 | 23 | BC184E",
+        "| 25 | 31 | DEUTZ | WP2.3D33E200 | 30 | BC184G",
+        "| 30 | 38 | DEUTZ | WP2.3D40E200 | 36 | BC184J",
+        "| 40 | 50 | DEUTZ | WP2.3D48E200 | 44 | UC224D",
+        "| 50 | 63 | DEUTZ | WP4.1D66E200 | 60 | UC224E",
+        "| 60 | 75 | DEUTZ | WP4.1D80E200 | 72 | UC224F",
+        "| 75 | 94 | DEUTZ | WP4.1D100E210 | 90 | UC274C"
+      ]
+    },
+    {
+      "n": 228,
+      "title": "Three Phase 50KW 220V 1500RPM Brushless Alternator",
+      "header": [],
+      "rows": [
+        "| AP-224C | Rated Capacity(KVA) | 42.5 | 42.5 | 42.5 | 40 | 50 | 52.5 | 52.5 | 52.5 | 55",
+        "| Rated Output(KW) | 34 | 34 | 34 | 32 | 40 | 42 | 42 | 42 | 44",
+        "| Efficiency(%) | 86.5 | 87.1 | 87.4 | 88.2 | 86.8 | 87.2 | 87.5 | 87.7 | 87.9",
+        "| Input Power(KW) | 39.3 | 39 | 38.9 | 36.3 | 46.1 | 48.2 | 48 | 47.9 | 50.1"
+      ]
+    },
+    {
+      "n": 228,
+      "title": "Three Phase 50KW 220V 1500RPM Brushless Alternator",
+      "header": [],
+      "rows": [
+        "| AP-224D | Rated Capacity(KVA) | 50 | 50 | 50 | 48 | 60 | 62.5 | 62.5 | 62.5 | 65",
+        "| Rated Output(KW) | 40 | 40 | 40 | 38.4 | 48 | 50 | 50 | 50 | 52",
+        "| Efficiency(%) | 87.8 | 88.2 | 88.5 | 89 | 87.8 | 88.2 | 88.4 | 88.6 | 88.8",
+        "| Input Power(KW) | 45.6 | 45.4 | 45.2 | 43.1 | 54.7 | 56.7 | 56.6 | 56.4 | 58.6"
+      ]
+    },
+    {
+      "n": 229,
+      "title": "32KW 40KVA Mechanical Cummins Diesel Generator Set",
+      "header": [
+        "| Rated Ouput(KW): | 37 | Governing Method: | Mechanical",
+        "| Intaking Method: | Natural | Oil Volume(L): | 9"
+      ],
+      "rows": [
+        "| Displacement(L): | 3.92 | Compression Ration: | 16.5:1",
+        "| Cylinder Numbers: | 4 | Bore X Stroke(mm): | 102x120"
+      ]
+    },
+    {
+      "n": 230,
+      "title": "6 Cylinder 350KVA 280KW Silent Diesel Generator",
+      "header": [],
+      "rows": [
+        "| GENSET MODEL | APX-100 | APX-125 | APX-150 | APX-250 | APX-313",
+        "| Prime output (KVA/KW) | 100/80 | 125/100 | 150/120 | 250/200 | 313/250",
+        "| Standby output(KVA/KW) | 110/88 | 138/110 | 165/132 | 275/220 | 344/275",
+        "| Rated voltage(V) | 400/230 | 400/230 | 400/230 | 400/230 |",
+        "| DIESEL ENGINE MODEL | 4DX23-65D | CA6DF2-17D | CA6DF2-19D | CA6DL2-30 | CA6DM2J-39D",
+        "| Rated Power(kW) | 53 | 110 | 132 | 220 | 275",
+        "| Total displacement(L) | 3.86 | 3.86 | 3.86 | 3.86 | 3.86",
+        "| Compression ratio | 17.0:1 | 17.0:1 | 17.0:1 | 17.0:1 | 17.0:1",
+        "| Bore*Stroke(mm) | 102*118 | 102*118 | 102*118 | 102*118 | 102*118",
+        "| Fuel consumption(L/h) | 11 | 7 | 7 | 7 | ≤7",
+        "| ALTERNATOR MODEL | UC274C | UC274DS | UC274F | UC274K | HC434ES",
+        "| Rated Power(kW) | 80 | 100 | 120 | 200 | 250",
+        "| NET WET(kg/Open type) | 1070 | 1350 | 1350 | 2800 | 3000",
+        "| PACKING SIZE(mm/Open type) | 1950x860x1330 | 2480x9300x1400 | 2480x9300x1400 | 2700x1120x1380 | 3150x1000x1500"
+      ]
+    },
+    {
+      "n": 231,
+      "title": "20KW Three Phase 25 KVA Silent Diesel Generator",
+      "header": [
+        "| Genset Model | Kw | Kva | Alternator | Engine model | Rated Power | kWe",
+        "| Rated | Standby | Rated | Standby | Model | Kw"
+      ],
+      "rows": [
+        "| APYD-7 | 7 | 7.7 | 8.8 | 9.6 | BC164B | 8.8 | YD380D | 10KW/1500rpm | 7KW",
+        "| APYD-9 | 9 | 9.9 | 11.3 | 12.4 | BC164C | 10.8 | YD385D | 12KW/1500rpm | 9KW",
+        "| APYD-10 | 10 | 11 | 12.5 | 13.8 | BC164C | 10.8 | YD480D | 14KW/1500rpm | 10KW",
+        "| APYD-12 | 12 | 13.2 | 15.0 | 16.5 | BC164D | 12.8 | YD4KD | 15KW/1500rpm | 12KW",
+        "| APYD-13 | 13 | 14.3 | 16.3 | 17.9 | BC164E | 15 | YND485D | 17KW/1500rpm | 13KW",
+        "| APYD-16 | 16 | 17.6 | 20 | 22 | BC184E | 18 | YSD490D | 21KW/1500rpm | 16KW",
+        "| APYD-19 | 19 | 20.9 | 24 | 26 | BC184ES | 20 | Y490D-P | 24KW/1500rpm | 19KW",
+        "| APYD-20 | 20 | 22 | 25 | 28 | BC184ES | 20 | Y495D | 27KW/1500rpm | 20KW",
+        "| APYD-24 | 24 | 26.4 | 30 | 33 | BC184G | 25 | Y4100D | 30KW/1500rpm | 24KW",
+        "| APYD-25 | 25 | 27.5 | 31 | 34 | BC184G | 25 | Y4102D | 33KW/1500rpm | 25KW",
+        "| APYD-30 | 30 | 33 | 38 | 41 | BC184H | 30 | Y4105D | 38KW/1500rpm | 30KW",
+        "| APYD-30 | 30 | 33 | 38 | 41 | BC184H | 30 | Y4102ZD | 40KW/1500rpm | 30KW",
+        "| APYD-38 | 38 | 41.8 | 48 | 52 | UC224D | 40 | Y4102ZLD | 48KW/1500rpm | 38KW",
+        "| APYD-44 | 44 | 48.4 | 55 | 61 | UC224E | 50 | Y4105ZLD | 55KW/1500rpm | 44KW",
+        "| APYD-50 | 50 | 55 | 63 | 69 | UC224E | 50 | YD4EZLD | 63KW/1500rpm | 50KW",
+        "| APYD-60 | 60 | 66 | 75 | 83 | UC224F | 60 | Y4110ZLD | 80KW/1500rpm | 60KW"
+      ]
+    },
+    {
+      "n": 232,
+      "title": "Open Type 8KVA Yangdong Diesel Generator , Silent Power Generator For Home",
+      "header": [
+        "| Genset Model | Kw | Alternator | Engine model | Rated Power | Total Displace ment(L) | Fuel consumption (g/kw.h) | Intake Type | Cooling Methed | Starting Methed",
+        "| Rated | Standby | Model"
+      ],
+      "rows": [
+        "| APYD-9 | 9 | 9.9 | APS164B | YD380D | 12KW/1800rpm | 1.357 | ≤260 | Natural | Water Cooled | Electric",
+        "| APYD-11 | 11 | 12.1 | APS164C | YD385D | 14KW/1800rpm | 15.32 | ≤255 | Natural | Water Cooled | Electric",
+        "| APYD-13 | 13 | 14.3 | APS164D | YD480D | 17KW/1800rpm | 1.809 | ≤250.5 | Natural | Water Cooled | Electric",
+        "| APYD-15 | 15 | 16.5 | APS164D | (YD485D) | 18KW/1800rpm | 1.809 | ≤250.5 | Natural | Water Cooled | Electric",
+        "| APYD-16 | 16 | 17.6 | APS184E | YND485D | 20KW/1800rpm | 2.156 | ≤247 | Natural | Water Cooled | Electric",
+        "| APYD-20 | 20 | 22 | APS184E | YSD490D | 25KW/1800rpm | 2.54 | ≤247.5 | Natural | Water Cooled | Electric",
+        "| APYD-21 | 21 | 23.1 | APS184F | Y490D-P | 28KW/1800rpm | 2.54 | ≤247.5 | Natural | Water Cooled | Electric",
+        "| APYD-24 | 24 | 26.4 | APS184F | Y495D | 30KW/1800rpm | 2.977 | ≤240 | Natural | Water Cooled | Electric",
+        "| APYD-28 | 28 | 30.8 | APS184G | Y4100D | 36KW/1800rpm | 3.707 | ≤237 | Natural | Water Cooled | Electric",
+        "| APYD-32 | 32 | 35.2 | APS184H | Y4102D | 40KW/1800rpm | 3.857 | ≤235 | Natural | Water Cooled | Electric",
+        "| APYD-36 | 36 | 39.6 | APS184J | Y4105D | 45KW/1800rpm | 4.087 | ≤235 | Natural | Water Cooled | Electric",
+        "| APYD-38 | 38 | 41.8 | APS184J | Y4102ZD | 48KW/1800rpm | 3.857 | ≤225 | Natural | Water Cooled | Electric",
+        "| APYD-42 | 42 | 46.2 | APS224D | Y4102ZLD | 53KW/1800rpm | 3.857 | ≤225 | Turbo charger | Water Cooled | Electric",
+        "| APYD-48 | 48 | 52.8 | APS224E | Y4105ZLD | 60KW/1800rpm | 4.087 | ≤220 | Turbo charger | Water Cooled | Electric",
+        "| APYD-55 | 55 | 60.5 | APS224E | YD4EZLD | 68KW/1800rpm | 4.087 | ≤220 | Turbo charger | Water Cooled | Electric",
+        "| APYD-65 | 65 | 71.5 | APS224F | Y4110ZLD | 85KW/1800rpm | 4.484 | ≤220 | Turbo charger | Water Cooled | Electric"
+      ]
+    },
+    {
+      "n": 233,
+      "title": "240V 4 Wires Natural Gas Standby Generator , Diesel Backup Generator For House",
+      "header": [
+        "| Genset | Genset Model | APL-70G | APL-80G"
+      ],
+      "rows": [
+        "| Rated Power (KW/KVA) | 70/88 | 80/100",
+        "| Standby Power (KW/KVA) | 77/96 | 88/110",
+        "| Genset Weight open type(kgs) | 1200 | 1200",
+        "| Genset Size open type (mm) | 2350*1100*1400 | 2350*1100*1400",
+        "| Engine Model | 1006TANG | 1006TANG",
+        "| Alternator | Alternator Model | UC224G | UC274C",
+        "| Rated Output (KW) | 70 | 80"
+      ]
+    },
+    {
+      "n": 235,
+      "title": "Vertical 1500RPM Ship Diesel Generator , Water Cooled Marine Generator",
+      "header": [
+        "| Frequency | Prime Power | Engine | Alternator",
+        "| KW | KVA | Brand | Model | Prime Power | Standby Power"
+      ],
+      "rows": [
+        "| 50HZ | 12 | 15 | DEUTZ | WP2.1D18E2 | 17.5 | 19 | BC164D",
+        "| 50HZ | 20 | 25 | DEUTZ | WP2.3D25E200 | 23 | 25 | BC184E",
+        "| 50HZ | 25 | 31 | DEUTZ | WP2.3D33E200 | 30 | 33 | BC184G",
+        "| 50HZ | 30 | 38 | DEUTZ | WP2.3D40E200 | 36 | 40 | BC184J",
+        "| 50HZ | 40 | 50 | DEUTZ | WP2.3D48E200 | 44 | 48 | UC224D",
+        "| 50HZ | 50 | 63 | DEUTZ | WP4.1D66E200 | 60 | 66 | UC224E",
+        "| 50HZ | 60 | 75 | DEUTZ | WP4.1D80E200 | 72 | 80 | UC224F",
+        "| 50HZ | 75 | 94 | DEUTZ | WP4.1D100E210 | 90 | 100 | UC274C"
+      ]
+    },
+    {
+      "n": 236,
+      "title": "1500RPM 21KW 26KVA Cummins Diesel Powered Generator Set",
+      "header": [],
+      "rows": [
+        "| Model Number: | 4B3.9-G1",
+        "| Engine Model: | 4B3.9-G1 | Rated Output: | 24kw",
+        "| Engine Model | 4B3.9-G1",
+        "| Prime power/Standby power (kw) | 24/27",
+        "| Bore/Stroke (mm) | 102/120",
+        "| Speed (RPM) | 1500",
+        "| Displacement (L) | 3.9",
+        "| Prime power (L/h) | 7.1",
+        "| Standby Power (L/h) | 8",
+        "| Governor Regulation | ≤8%",
+        "| Fuel Tank Capacity (L) | 60"
+      ]
+    },
+    {
+      "n": 237,
+      "title": "Electric Start 6.5KW Three Phase Brushless Alternator",
+      "header": [
+        "| Model | PRIME OUTPUT(1500RPM/50HZ)400V | PRIME OUTPUT(1800RPM/60HZ)440V",
+        "| KW | KVA | A | KW | KVA | A"
+      ],
+      "rows": [
+        "| BC164A | 6.5 | 8.1 | 11.7 | 8.2 | 10.2 | 14.8",
+        "| BC164B | 8.8 | 11 | 15.8 | 11 | 13.8 | 19.88",
+        "| BC164C | 10.8 | 13.5 | 19.4 | 13.5 | 16.9 | 24.38",
+        "| BC164D | 12.8 | 16 | 23 | 16 | 20 | 28.88",
+        "| BC184E | 18 | 22.5 | 32.4 | 23 | 28.8 | 41.5",
+        "| BC184F | 22 | 27.5 | 39.6 | 27.5 | 34.4 | 49.68",
+        "| BC184G | 25 | 31.3 | 45 | 30 | 37.5 | 548",
+        "| BC184H | 30 | 37.5 | 54 | 37.5 | 46.9 | 67.68",
+        "| BC184J | 34 | 42.5 | 61.3 | 40 | 50 | 728",
+        "| UC224C | 34 | 42.5 | 61.3 | 42 | 52.5 | 75.78",
+        "| UC224D | 40 | 50 | 72 | 50 | 62.5 | 90.28",
+        "| UC224E | 48 | 60 | 86.6 | 56 | 70 | 1018",
+        "| UC224F | 58 | 72.5 | 104.6 | 70 | 87.5 | 126.3",
+        "| UC224G | 68 | 85 | 122.6 | 78 | 97.5 | 140.7",
+        "| UC274C | 80 | 100 | 144.3 | 94 | 117.5 | 169.6",
+        "| UC274D | 96 | 120 | 173.2 | 110 | 137.5 | 198.4",
+        "| UC274E | 112 | 140 | 202 | 134 | 167.5 | 241.7",
+        "| UC274F | 128 | 160 | 230.9 | 152 | 190 | 274.2",
+        "| UC274G | 145.6 | 182 | 262.7 | 174.8 | 218.5 | 315.3",
+        "| UC274H | 160 | 200 | 288.6 | 196 | 245 | 353.6",
+        "| UC274J | 184 | 230 | 331.9 | 224.8 | 281 | 405.6",
+        "| UC274K | 200 | 250 | 360.8 | 239.2 | 299 | 431.5"
+      ]
+    },
+    {
+      "n": 238,
+      "title": "3600RPM Small Portable Diesel Generator",
+      "header": [],
+      "rows": [
+        "| Model Number: | AP1600-3S",
+        "| Model | AP16000S(-3)",
+        "| Frequency [Hz] | 50 60",
+        "| Voltage [V] | 220,230,240,110/220,115/230,120/240,220/380,230/400,240/415",
+        "| Rated Power [Kva] | 11.0(13.75) 12.0(15.0)",
+        "| Power Factor Cos &Phi; | 1.0(0.8)",
+        "| Fuel Capacity [L] | 26",
+        "| Noise Level [Db](@ 7m) | 75",
+        "| Engine Model | AP292F",
+        "| Engine Type | 2-cylinder ,4-Stroke, Air-cooled",
+        "| Displacement [L] | 0.997",
+        "| Rated Rotation Speed [rpm] | 3000 3600",
+        "| Rated Power [Kw] | 14.0 15.0",
+        "| Fuel Type | 0#(summer), -10#(winter) diesel oil"
+      ]
+    },
+    {
+      "n": 239,
+      "title": "1500RPM Small Three Phase Generator",
+      "header": [
+        "| Model | 50Hz,1500rpm | Engine | |",
+        "| Generating Sets | Engine power |",
+        "| Prime Power (kW) | Standby Power (kW) | Prime Power (KVA) | Standby Power (KVA) | KW | KVA | Alternator"
+      ],
+      "rows": [
+        "| APYN-13 | 13 | 14 | 16 | 18 | YN25GB | 18 | 19.8 | BC164D",
+        "| APYN-18 | 18 | 20 | 23 | 25 | YN25GB | 21 | 23.1 | BC184E",
+        "| APYN-20 | 20 | 22 | 25 | 28 | YN27GB | 25 | 27.5 | BC184F",
+        "| APYN-24 | 24 | 26 | 30 | 33 | YN27GBZ | 30 | 33 | BC184G",
+        "| APYN-24 | 24 | 26 | 30 | 33 | YN36GB | 30 | 33 | BC184G",
+        "| APYN-29 | 29 | 32 | 36 | 40 | YN38GB | 36 | 39.6 | BC184H",
+        "| APYN-40 | 40 | 44 | 50 | 55 | YN38GBZ | 50 | 55 | UC224D",
+        "| APYN-48 | 48 | 53 | 60 | 66 | YN38GBZ | 60 | 66 | UC224E",
+        "| APYN-62 | 62 | 68 | 78 | 85 | YN48GBZ | 77 | 84.7 | UC224G",
+        "| APYN-72 | 72 | 79 | 90 | 99 | YN48GBZL | 90 | 99 | UC274C"
+      ]
+    },
+    {
+      "n": 240,
+      "title": "1800RPM Alternator Synchronous Generator",
+      "header": [
+        "| MODEL | Core Length | 3-PHASE 50Hz /1500RPM 380V-440V | 3-PHASE 60Hz /1800RPM 440V-480V | DIMENSION | WEIGHT",
+        "| (KVA) | (KW) | (KVA) | (KW) | CM | KG"
+      ],
+      "rows": [
+        "| AP- 164A | L=65mm | 8.1 | 6.5 | 10.2 | 8.2 | 64×54×72 | 95",
+        "| AP- 164B | L=80mm | 11 | 8.8 | 13.8 | 11 | 64×54×72 | 102",
+        "| AP- 164C | L=100mm | 13.5 | 10.8 | 16.9 | 13.5 | 64×54×72 | 110",
+        "| AP- 164D | L=115mm | 16 | 12.8 | 20 | 16 | 64×54×72 | 116",
+        "| AP- 184E | L=150mm | 22.5 | 18 | 28.8 | 23 | 84×59×75 | 133",
+        "| AP- 184F | L=190mm | 27.5 | 22 | 34.4 | 27.5 | 84×59×75 | 156",
+        "| AP- 184G | L=230mm | 31.3 | 25 | 37.5 | 30 | 84×59×75 | 172",
+        "| AP- 184H | L=255mm | 37.5 | 30 | 46.9 | 37.5 | 84×59×75 | 226",
+        "| AP- 184J | L=285mm | 40 | 32 | 50 | 40 | 84×59×75 | 236",
+        "| AP- 224C | L=134mm | 42.5 | 34 | 52.5 | 42 | 96×66×102 | 275",
+        "| AP- 224D | L=160mm | 50 | 40 | 62.5 | 50 | 96×66×102 | 295",
+        "| AP- 224E | L=186mm | 60 | 48 | 70 | 56 | 96×66×102 | 315",
+        "| AP- 224F | L=248mm | 72.5 | 58 | 87.5 | 70 | 96×66×102 | 345",
+        "| AP- 224G | L=309mm | 85 | 68 | 97.5 | 78 | 96×66×102 | 385",
+        "| AP- 274C | L=165mm | 100 | 80 | 118 | 94 | 126×76×102 | 415",
+        "| AP- 274D | L=205mm | 114 | 91 | 138 | 110 | 126×76×102 | 435",
+        "| AP- 274E | L=230mm | 140 | 112 | 168 | 134 | 126×76×102 | 485",
+        "| AP- 274F | L=285mm | 160 | 128 | 190 | 152 | 126×76×102 | 530",
+        "| AP- 274G | L=340mm | 175 | 140 | 213 | 170 | 126×76×102 | 580",
+        "| AP- 274H | L=375mm | 200 | 160 | 245 | 196 | 126×76×102 | 630",
+        "| AP- 274J | L=410mm | 230 | 184 | 281 | 224.8 | 130×76×102 | 750",
+        "| AP- 274K | L=450mm | 250 | 200 | 299 | 239.2 | 130×76×102 | 760"
+      ]
+    },
+    {
+      "n": 241,
+      "title": "6 Cylinders 3 Phase Mobile Electric Power Generators",
+      "header": [],
+      "rows": [
+        "| Model Number: | API-94",
+        "Starting motor capactiy (V.kw): 24V 3.7KW",
+        "Protection: IP23",
+        "Rated Power Factor: 0.8",
+        "| Engine Model | 6BG1-Z1",
+        "| Alternator Model | UC274C / UCI274C",
+        "| Fuel Consumption rate (g/kW.h) | 231",
+        "| Noise Level@7m (dBA) | 70",
+        "| Bore/Stroke (mm) | 105*125"
+      ]
+    },
+    {
+      "n": 242,
+      "title": "Water Cooled 8A 30KW 40KVA 3 Phase Generator",
+      "header": [],
+      "rows": [
+        "| Prime Power (kw/kva) | 30/38 | Standby Power(kw/kva) | 33/42",
+        "| Voltage (v) | 220/ 380V | Rated Speed (rpm) | 1500",
+        "| Frequency (Hz) | 50 | Rated Current (A) | 54.1",
+        "| Connection: | 3 phase 4 wire | Power Factor: | 0.8",
+        "| Engine Model: | 4JB1TA | Alternator Model: | BC184H",
+        "| Net Weight (kgs)-Open | 580 | Net Weight (kgs)-Silent | 1050",
+        "| Dimensions (mm)-Open | 1550*700*1050 | Dimensions (mm)-Silent | 2100* 1150* 1150",
+        "| Manufacturer/Model: | ISUZU 4JB1TA, 4 stroke | Manufacturer: | Copy stamford, BC184H",
+        "| Aspiration: | Turbocharged | Phases: | 3",
+        "| Fuel System: | Direct type Fuel Pump, | Connection: | 3 phase 4 wire, Y type",
+        "| Cylinder numbers | 4 cylinders | Bearing numbers: | 1",
+        "| Displacement: | 2.77 L | Power Factor: | 0.8",
+        "| Bore x Stroke | 93 x 102 mm | Protection Class: | IP23",
+        "| Compression Ratio: | 18.2:1 | Altitude Condition: | ≦1000M",
+        "| Max. Power: | 31KW /41.331HP | Excitation: | Brushless, self-excitation",
+        "| Governing System: | Electrical | Insulation class/Temp. rise class: | H / H"
+      ]
+    },
+    {
+      "n": 243,
+      "title": "900A 50KVA 40KW Emergency Diesel Generator , 4 Cylinder Diesel Generator",
+      "header": [],
+      "rows": [
+        "| Prime Power (kw/kva) | 40/50 | Standby Power(kw/kva) | 44/55",
+        "| Net Weight (kgs)-Open | 820 | Net Weight (kgs)-Silent | 1030",
+        "| Dimensions (mm)-Open | 1950x800x1200 | Dimensions (mm)-Silent | 2400x930x1250",
+        "| | | |"
+      ]
+    },
+    {
+      "n": 244,
+      "title": "40KW 50KVA Natural Gas Standby Generator , Natural Gas Powered Electric Generator",
+      "header": [],
+      "rows": [
+        "| Prime output(KW/KVA) | 40/50 | Standby output (KW/KVA) | 44/55",
+        "| Rated Voltage(V) | 220/380,230/400;etc | Frequency (HZ) | 50HZ/60HZ",
+        "| DIESEL ENGINE MODEL | 4BTAA3.9 | Bore x store (mm) | 102x120",
+        "| Rated ouput (kw) | 45 | Compression Ration | 10.5:1",
+        "| Intaking method | Turbocharged and after cooled | Displacement (L) | 3.9",
+        "| Cylinder Numbers | 4 | Governing method | Electric",
+        "| Rated Speed (rpm) | 1500 | Start method | 24V Electric starting",
+        "| ALTERNATOR BRAND | Stamford | Phase Connection | 3 phase",
+        "| Model | UCI224D | Winding connection | 4 wires connected",
+        "| Rated Output KW | 40 | Excitation method | Brushless",
+        "| Rated Speed rpm | 1500 | Insulation class | H",
+        "| Genset Weight open type(kgs) | 900 | Genset Size open type (mm) | 1940*840*1150"
+      ]
+    },
+    {
+      "n": 245,
+      "title": "1800RPM 60KVA 6 Cylinders Diesel Powered Generator",
+      "header": [],
+      "rows": [
+        "| Model Number: | API-60",
+        "Fuel tank: Big fuel tank for 8 hours continuous working, 12/ 24/ 48 hours built in or external fuel tank Optional",
+        "Starting motor capactiy (V.kw): 24V 3.7KW",
+        "| Engine Model | 4BG1-Z",
+        "| Alternator Model | UC224E / S1L2-Y1",
+        "| Frequency / Phase | 50Hz/ Three phase",
+        "| Engine Speed ( RPM) | 1500Rpm",
+        "| Prime power (kw) | 59",
+        "| Standby Power (kw) | 65",
+        "| Bore/Stroke (mm) | 105*125",
+        "| Speed (RPM) | 1500",
+        "| Displacement (L) | 4.333"
+      ]
+    },
+    {
+      "n": 246,
+      "title": "1500RPM 3 Phase 30KW Natural Gas Powered Backup Generator",
+      "header": [
+        "| Genset Model | APL-30G | APL-40G | APL-50G"
+      ],
+      "rows": [
+        "| Rated Power (KW/KVA) | 30/38 | 40/50 | 50/63",
+        "| Standby Power (KW/KVA) | 33/41 | 44/55 | 55/69",
+        "| Engine Brand | Lovol | Lovol | Lovol",
+        "| Engine Model | 1004NG | 1006NG | 1006NG",
+        "| No. of Cylinder | 4.L | 6.L",
+        "| Displacement(L) | 3.99 | 5.98",
+        "| Alternator Model | BC184H | UC224D | UC224E",
+        "| Rated Output (KW) | 30 | 40 | 50",
+        "| Genset Weight open type(kgs) | 900 | 900 | 1100",
+        "| Genset Size open type (mm) | 1940*840*1150 | 1940*840*1150 | 2200*830*1400"
+      ]
+    },
+    {
+      "n": 247,
+      "title": "1500RPM 113KVA 90KW Diesel Powered Generator",
+      "header": [
+        "| Generating Set Model | Prime | Standby"
+      ],
+      "rows": [
+        "| API-113 | 113KVA/90KW | 124KVA/99KW"
+      ]
+    },
+    {
+      "n": 247,
+      "title": "1500RPM 113KVA 90KW Diesel Powered Generator",
+      "header": [
+        "| Engine Model | 6BG1-ZL1 | Lubrication System | |",
+        "| Engine Brand | ISUZU | Maximum Oil Temp.(°C) | /"
+      ],
+      "rows": [
+        "| Prime power (kw) | 105 | Oil capacity(L) | 11",
+        "| Standby Power (kw) | 110 | Lubricating system | Pressure splashed",
+        "| Number of Cylinders | 6 | Fuel Tank | Steel",
+        "| Cylinders Arrangerment | Vertical in-line | Fuel Tank Capacity (L) |",
+        "| Bore/Stroke (mm) | 105*125 | Fuel tank type | Bottom",
+        "| Speed (RPM) | 1500 | Recommended Fuel Type | 0# or ASTM2",
+        "| Displacement (L) | 5.885 | Injection System | Direct injection",
+        "| Compression Ratio | 17.5 | Maximum Oil Temp.(°C) | /",
+        "| Aspiration | Turbo & Inter cooler | Oil capacity(L) | 11",
+        "| Starting method | Electric motor start | Lubricating system | Pressure splashed"
+      ]
+    },
+    {
+      "n": 248,
+      "title": "Four Stroke 100KVA 80KW Water Cooled Silent Diesel Generator",
+      "header": [],
+      "rows": [
+        "| Model Number: | APF-100",
+        "| Engine 1: | Standard Air Filter | Engine 2: | Electronic Governor",
+        "| Engine 3: | Radiator Core Guard | Warranty: | 12 Months/1000 Hours",
+        "| Rated Power: | 80KW/100KVA | Color: | Customized",
+        "| MODEL | APF-100",
+        "| PRIME POWER (KVA/KW) | 100/80",
+        "| STANDBY POWER(KVA/KW) | 110/88",
+        "| Rated voltage ( V ) | 400/230",
+        "| Rated speed ( rpm ) | 1500",
+        "| Rated frequency ( Hz ) | 50",
+        "| Power factor | 0.8",
+        "| Model | 4DX23-65D",
+        "| Rated Power ( kW ) | 53",
+        "| Starting system | DC 24V Electronic start",
+        "| BoreXStroke ( mm ) | 102*118",
+        "| Power Factor | 0.8",
+        "| Protection Grade | IP23"
       ]
     }
   ],
