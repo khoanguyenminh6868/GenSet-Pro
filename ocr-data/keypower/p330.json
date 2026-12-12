@@ -1,0 +1,624 @@
+{
+ "id": "p330",
+ "url": "https://www.keypower.com/kp-mb1900p-50hz-1520kw-1900kva-mitsubushi-engine-s16r-pta2-c-diesel-generator_p330.html",
+ "pdf": "https://www.keypower.com/uploadfile/attachment/KP-MB1900P(S16R-PTA2-C).pdf",
+ "pdfBytes": 3504343,
+ "pdfSha256": "1f70042f1312c902c135994f0d595c4d320f5ea95f5d944e8cbaa05eaf3e522d",
+ "readAt": "2026-12-12T07:07:54.388Z",
+ "web": {
+  "model": "KP-MB1900P",
+  "prime": "1520/1900",
+  "standby": "1600/2000",
+  "hz": "50",
+  "fuel": "406.6",
+  "engine": "S16R-PTA2-C",
+  "ip": "IP23",
+  "title": "KP-MB1900P 50Hz 1520kW 1900kVA  Mitsubushi Engine S16R-PTA2-C Diesel Generator Manufacturer,KP-MB1900P 50Hz 1520kW 1900kVA  Mitsubushi Engine S16R-PTA2-C Diesel Generator supplier"
+ },
+ "sheet": {
+  "fields": {
+   "model": [
+    "KP-MB1900P"
+   ],
+   "power": [
+    "1520/ 1900",
+    "1600/ 2000"
+   ],
+   "rpm": [
+    "1500"
+   ],
+   "volt": [
+    "380~415"
+   ],
+   "hz": [
+    "50"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    "406.6"
+   ],
+   "length": [
+    null,
+    null
+   ],
+   "width": [
+    null,
+    null
+   ],
+   "height": [
+    null,
+    null
+   ],
+   "weight": [
+    null,
+    null
+   ],
+   "tank": [
+    null,
+    null
+   ],
+   "engine": [
+    "16R-PTA2-C"
+   ],
+   "cyl": [
+    "6"
+   ],
+   "layout": [
+    "ov"
+   ],
+   "cycle": [
+    null
+   ],
+   "asp": [
+    "arbocharged with after cooler"
+   ],
+   "bore": [
+    "70*180 mm"
+   ],
+   "disp": [
+    "537L"
+   ],
+   "compr": [
+    null
+   ],
+   "engPrime": [
+    "600/1500 (kW/rpm)"
+   ],
+   "engStandby": [
+    "760/1500 (kW/rpm)"
+   ],
+   "gov": [
+    "lectronic"
+   ],
+   "oil": [
+    "30L"
+   ],
+   "coolant": [
+    "70 L"
+   ],
+   "start": [
+    "ectrical"
+   ],
+   "fuelEsp": [
+    "47.3 L/H"
+   ],
+   "fuel100": [
+    "06.6 L/H"
+   ],
+   "fuel75": [
+    "05 L/H"
+   ],
+   "fuel50": [
+    "03.3 L/H"
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "insul": [
+    "H"
+   ],
+   "ip": [
+    null
+   ]
+  },
+  "bad": {
+   "length": "không đủ phiếu: \"TBD\" \"8D\"",
+   "length#2": "không đủ phiếu: \"TBD\" \"8D\"",
+   "width": "không đủ phiếu: \"TBD\" \"8D\"",
+   "width#2": "không đủ phiếu: \"TBD\" \"8D\"",
+   "height": "không đủ phiếu: \"TBD\" \"T8D\"",
+   "height#2": "không đủ phiếu: \"TBD\" \"T8D\"",
+   "weight": "không đủ phiếu: \"TBD\" \"T8D\"",
+   "weight#2": "không đủ phiếu: \"TBD\" \"T8D\"",
+   "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
+   "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
+   "cycle": "không đủ phiếu: \"our stroke\"",
+   "compr": "không đủ phiếu: \"3.5:1\" \"3.51\"",
+   "ip": "không đủ phiếu: \"P23\" \"IP23\""
+  },
+  "raw": {
+   "model": [
+    [
+     "KP-MB1900P",
+     "KP-MB1900P",
+     "KP-MB1900P",
+     "KP-MB1900P",
+     "KP-MB1900P",
+     "KP-MB1900P"
+    ]
+   ],
+   "power": [
+    [
+     "1520/ 1900",
+     "1520/ 1900",
+     "1520/ 1900",
+     "1620/ 1900",
+     "1520/ 1900",
+     "1520/ 1900"
+    ],
+    [
+     "1600/ 2000",
+     "1600/ 2000",
+     "1600/ 2000",
+     "1600/ 2000",
+     "1600/ 2000",
+     "1600/ 2000"
+    ]
+   ],
+   "rpm": [
+    [
+     "1500",
+     "1500",
+     "1500",
+     "1500",
+     "1500",
+     "1500"
+    ]
+   ],
+   "volt": [
+    [
+     "380~415",
+     "380~415",
+     "380~415",
+     "380~415",
+     "380~415",
+     "380~415"
+    ]
+   ],
+   "hz": [
+    [
+     "50",
+     "50",
+     "50",
+     "50",
+     "50",
+     "50"
+    ]
+   ],
+   "phase": [
+    [
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH"
+    ]
+   ],
+   "pf": [
+    [
+     "0.8",
+     "0.8",
+     "08",
+     "0.8",
+     "0.8",
+     "0.8"
+    ]
+   ],
+   "fuel": [
+    [
+     "406.6",
+     "406.6",
+     "406.6",
+     "406.6",
+     "406.6",
+     "406.6"
+    ]
+   ],
+   "length": [
+    [
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "8D",
+     "TBD"
+    ],
+    [
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "8D",
+     "TBD"
+    ]
+   ],
+   "width": [
+    [
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "8D",
+     "TBD"
+    ],
+    [
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "8D",
+     "TBD"
+    ]
+   ],
+   "height": [
+    [
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "T8D",
+     "TBD"
+    ],
+    [
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "T8D",
+     "TBD"
+    ]
+   ],
+   "weight": [
+    [
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "T8D",
+     "TBD"
+    ],
+    [
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "T8D",
+     "TBD"
+    ]
+   ],
+   "tank": [
+    [
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "T8D",
+     "TBD"
+    ],
+    [
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "T8D",
+     "TBD"
+    ]
+   ],
+   "engine": [
+    [
+     "16R-PTA2-C",
+     "16R-PTA2C",
+     "16R-PTA2-C",
+     "16R-PTA2-C",
+     "16R-PTA2C",
+     "16R-PTA2-C"
+    ]
+   ],
+   "cyl": [
+    [
+     "6",
+     "6",
+     "B",
+     "6",
+     "6",
+     "6"
+    ]
+   ],
+   "layout": [
+    [
+     "ov",
+     "ov",
+     "ov",
+     "ov",
+     "ov",
+     "o°Vv"
+    ]
+   ],
+   "cycle": [
+    [
+     "our stroke",
+     "our stroke",
+     "our stroke",
+     "our stroke",
+     "our stroke",
+     "our stroke"
+    ]
+   ],
+   "asp": [
+    [
+     "arbocharged with after cooler",
+     "arbocharged with after cooler",
+     "arbocharged with after cooler",
+     "arbocharged with after cooler",
+     "arbocharged with after cooler",
+     "arbocharged with after cooler"
+    ]
+   ],
+   "bore": [
+    [
+     "70*180 mm",
+     "70*180 mm",
+     "70*180 mm",
+     "70*180 mm",
+     "70*180 mm",
+     "70*180 mm"
+    ]
+   ],
+   "disp": [
+    [
+     "537L",
+     "537L",
+     "5.37L",
+     "537L",
+     "5.37L",
+     "5.37L"
+    ]
+   ],
+   "compr": [
+    [
+     "3.5:1",
+     "3.51",
+     "3.51",
+     "3.5:1",
+     "3.5:1",
+     "3.5:1"
+    ]
+   ],
+   "engPrime": [
+    [
+     "6000/1500 (kW /rpm)",
+     "8600/1500 (kW/rpm)",
+     "6800/1500 (kW/rpm]",
+     "600/1500 (kW/rpm)",
+     "600/1500 (kW/rpm)",
+     "600/1500 (kW/rpm)"
+    ]
+   ],
+   "engStandby": [
+    [
+     "7760/1500 (kW /rpm)",
+     "760/1500 (kW/rpm)",
+     "7607/1500 (kW/rpm]",
+     "7860/1500 (kW/rpm)",
+     "760/1500 (kW/rpm)",
+     "760/1500 (kW/rpm)"
+    ]
+   ],
+   "gov": [
+    [
+     "lectronic",
+     "lectronic",
+     "lectronic",
+     "lectronic",
+     "lectronic",
+     "lectronic"
+    ]
+   ],
+   "oil": [
+    [
+     "30L",
+     "30L",
+     "30L",
+     "30L",
+     "30L",
+     "30L"
+    ]
+   ],
+   "coolant": [
+    [
+     "70 L",
+     "70L",
+     "70L",
+     "70L",
+     "70L",
+     "70L"
+    ]
+   ],
+   "start": [
+    [
+     "ectrical",
+     "ectrical",
+     "ectrical",
+     "ectrical",
+     "ectrical",
+     "ectrical"
+    ]
+   ],
+   "fuelEsp": [
+    [
+     "47.3 L/H",
+     "47.3 L/H",
+     "47.3 L/H",
+     "47.3 L/H",
+     "47.3 L/H",
+     "47.3 L/H"
+    ]
+   ],
+   "fuel100": [
+    [
+     "06.6 L/H",
+     "06.6 L/H",
+     "06.6 L/H",
+     "06.6 L/H",
+     "06.6 L/H",
+     "06.6 L/H"
+    ]
+   ],
+   "fuel75": [
+    [
+     "05 L/H",
+     "05L/H",
+     "05 L/H",
+     "05 L/H",
+     "05L/H",
+     "05 L/H"
+    ]
+   ],
+   "fuel50": [
+    [
+     "03.3 L/H",
+     "03.3 L/H",
+     "03.3 L/H",
+     "03.3 L/H",
+     "03.3 L/H",
+     "03.3 L/H"
+    ]
+   ],
+   "excit": [
+    [
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited"
+    ]
+   ],
+   "insul": [
+    [
+     "H",
+     "H",
+     "H",
+     "H",
+     "H",
+     "H"
+    ]
+   ],
+   "ip": [
+    [
+     "P23",
+     "P23",
+     "IP23",
+     "P23",
+     "P23",
+     "P23"
+    ]
+   ]
+  }
+ },
+ "judge": {
+  "ok": false,
+  "off": [
+   {
+    "key": "engine",
+    "sheet": "16R-PTA2-C",
+    "web": "S16R-PTA2-C",
+    "why": "khác trang web"
+   }
+  ],
+  "keep": {
+   "model": [
+    "KP-MB1900P"
+   ],
+   "power": [
+    "1520/ 1900",
+    "1600/ 2000"
+   ],
+   "rpm": [
+    "1500"
+   ],
+   "volt": [
+    "380~415"
+   ],
+   "hz": [
+    "50"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    "406.6"
+   ],
+   "engine": [
+    "16R-PTA2-C"
+   ],
+   "layout": [
+    "ov"
+   ],
+   "asp": [
+    "arbocharged with after cooler"
+   ],
+   "gov": [
+    "lectronic"
+   ],
+   "oil": [
+    "30L"
+   ],
+   "coolant": [
+    "70 L"
+   ],
+   "start": [
+    "ectrical"
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "insul": [
+    "H"
+   ]
+  },
+  "drop": {
+   "length": "không đủ phiếu: \"TBD\" \"8D\"",
+   "length#2": "không đủ phiếu: \"TBD\" \"8D\"",
+   "width": "không đủ phiếu: \"TBD\" \"8D\"",
+   "width#2": "không đủ phiếu: \"TBD\" \"8D\"",
+   "height": "không đủ phiếu: \"TBD\" \"T8D\"",
+   "height#2": "không đủ phiếu: \"TBD\" \"T8D\"",
+   "weight": "không đủ phiếu: \"TBD\" \"T8D\"",
+   "weight#2": "không đủ phiếu: \"TBD\" \"T8D\"",
+   "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
+   "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
+   "cycle": "không đủ phiếu: \"our stroke\"",
+   "compr": "không đủ phiếu: \"3.5:1\" \"3.51\"",
+   "ip": "không đủ phiếu: \"P23\" \"IP23\"",
+   "engPrime": "600 kWm không hợp 1520 kWe",
+   "engStandby": "760 kWm không hợp 1600 kWe",
+   "bore": "xi lanh × đường kính × hành trình = 4.16 L, tờ ghi 537 L",
+   "cyl": "xi lanh × đường kính × hành trình = 4.16 L, tờ ghi 537 L",
+   "disp": "xi lanh × đường kính × hành trình = 4.16 L, tờ ghi 537 L",
+   "fuel100": "6.6 L/h không hợp 406.6 L/h ở 100 %",
+   "fuelEsp": "47.3 L/h không hợp 406.6 L/h ở 100 %",
+   "fuel75": "5 L/h không hợp 406.6 L/h ở 100 %",
+   "fuel50": "3.3 L/h không hợp 406.6 L/h ở 100 %"
+  }
+ }
+}

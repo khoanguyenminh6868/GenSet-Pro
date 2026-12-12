@@ -1,0 +1,623 @@
+{
+ "id": "p629",
+ "url": "https://www.keypower.com/kpx-b200p-60hz-160kw-200kva-baudouin-engine-6m11g176-6-diesel-generator_p629.html",
+ "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-B200P(6M11G1766).pdf",
+ "pdfBytes": 3537269,
+ "pdfSha256": "4423e892a86850b84572e704187360e2a8745331f8fe98f52b6c0bf6317d67ea",
+ "readAt": "2026-12-12T07:07:42.302Z",
+ "web": {
+  "model": "KPX-B200P",
+  "prime": "160/200",
+  "standby": "176/220",
+  "hz": "60",
+  "fuel": "43.7",
+  "engine": "6M11G176/6",
+  "ip": "IP23",
+  "title": "KPX-B200P 60Hz 160kW 200kVA Baudouin Engine 6M11G176/6 Diesel Generator Manufacturer,KPX-B200P 60Hz 160kW 200kVA Baudouin Engine 6M11G176/6 Diesel Generator supplier"
+ },
+ "sheet": {
+  "fields": {
+   "model": [
+    "KPX-B200P"
+   ],
+   "power": [
+    "160/200",
+    "176/220"
+   ],
+   "rpm": [
+    "1800"
+   ],
+   "volt": [
+    "220~480"
+   ],
+   "hz": [
+    "60"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    "43.7"
+   ],
+   "length": [
+    "2400",
+    "3312"
+   ],
+   "width": [
+    "950",
+    "1100"
+   ],
+   "height": [
+    "1510",
+    "1760"
+   ],
+   "weight": [
+    "1243",
+    "2043"
+   ],
+   "tank": [
+    "200",
+    "290"
+   ],
+   "engine": [
+    null
+   ],
+   "cyl": [
+    "3"
+   ],
+   "layout": [
+    "1 line"
+   ],
+   "cycle": [
+    null
+   ],
+   "asp": [
+    null
+   ],
+   "bore": [
+    "105 x 130 mm"
+   ],
+   "disp": [
+    "3.75 L"
+   ],
+   "compr": [
+    "18:1"
+   ],
+   "engPrime": [
+    "82/1800 (kW /rpm)"
+   ],
+   "engStandby": [
+    null
+   ],
+   "gov": [
+    "lectronic"
+   ],
+   "oil": [
+    "0L"
+   ],
+   "coolant": [
+    null
+   ],
+   "start": [
+    "lectrical"
+   ],
+   "fuelEsp": [
+    "18.6 L/H"
+   ],
+   "fuel100": [
+    "13.7 L/H"
+   ],
+   "fuel75": [
+    "12.6 L/H"
+   ],
+   "fuel50": [
+    "2.6 L/H"
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "insul": [
+    "H"
+   ],
+   "ip": [
+    null
+   ]
+  },
+  "bad": {
+   "engine": "không đủ phiếu: \"IM11G176/6\" \"M11G176/6\" \"M11G176/86\" \"3SM11G176/6\" \"iM11G176/6\" \"iIM11G176/6\"",
+   "cycle": "không đủ phiếu: \"‘our stroke\"",
+   "asp": "không đủ phiếu: \"‘urbocharged and Aftercooled\" \"urbocharged and Aftercooled\"",
+   "engStandby": "không đủ phiếu: \"2000/1800 (kW /rpm)\" \"200/1800 (kW /rpm])\" \"200/1800 (KW /rpm)\" \"200/1800 (kW /rpm)\" \"00/1800 (kW /rpm)\" \"00/1800 (kW /rpm]\"",
+   "coolant": "không đủ phiếu: \"JL\" \"IL\"",
+   "ip": "không đủ phiếu: \"P23\" \"IP23\""
+  },
+  "raw": {
+   "model": [
+    [
+     "KPX-B200P",
+     "KPX-B200P",
+     "KPX-B200P",
+     "KPX-B200P",
+     "KPX-B200P",
+     "KPX-B200P"
+    ]
+   ],
+   "power": [
+    [
+     "160/200",
+     "160/200",
+     "160/200",
+     "160/200",
+     "160/200",
+     "160/200"
+    ],
+    [
+     "176/220",
+     "176/220",
+     "176/220",
+     "176/220",
+     "176/220",
+     "176/220"
+    ]
+   ],
+   "rpm": [
+    [
+     "1800",
+     "1800",
+     "1800",
+     "1800",
+     "1800",
+     "1800"
+    ]
+   ],
+   "volt": [
+    [
+     "220~480",
+     "220~480",
+     "220~480",
+     "220~480",
+     "220~480",
+     "220~480"
+    ]
+   ],
+   "hz": [
+    [
+     "60",
+     "60",
+     "60",
+     "60",
+     "60",
+     "60"
+    ]
+   ],
+   "phase": [
+    [
+     "3-PH",
+     "3PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH"
+    ]
+   ],
+   "pf": [
+    [
+     "0.8",
+     "0.8",
+     "08",
+     "0.8",
+     "0.8",
+     "0.8"
+    ]
+   ],
+   "fuel": [
+    [
+     "43.7",
+     "43.7",
+     "43.7",
+     "43.7",
+     "43.7",
+     "43.7"
+    ]
+   ],
+   "length": [
+    [
+     "2400",
+     "2400",
+     "2400",
+     "2400",
+     "2400",
+     "2400"
+    ],
+    [
+     "3312",
+     "3312",
+     "3312",
+     "3312",
+     "3312",
+     "3312"
+    ]
+   ],
+   "width": [
+    [
+     "950",
+     "950",
+     "950",
+     "950",
+     "950",
+     "950"
+    ],
+    [
+     "1100",
+     "1100",
+     "1100",
+     "1100",
+     "1100",
+     "1100"
+    ]
+   ],
+   "height": [
+    [
+     "1510",
+     "1510",
+     "1510",
+     "1510",
+     "1510",
+     "1510"
+    ],
+    [
+     "1760",
+     "1760",
+     "1760",
+     "1780",
+     "1760",
+     "1760"
+    ]
+   ],
+   "weight": [
+    [
+     "1243",
+     "1243",
+     "1243",
+     "1243",
+     "1243",
+     "1243"
+    ],
+    [
+     "2043",
+     "2043",
+     "2043",
+     "2043",
+     "2043",
+     "2043"
+    ]
+   ],
+   "tank": [
+    [
+     "200",
+     "200",
+     "200",
+     "200",
+     "200",
+     "200"
+    ],
+    [
+     "290",
+     "290",
+     "290",
+     "290",
+     "290",
+     "290"
+    ]
+   ],
+   "engine": [
+    [
+     "IM11G176/6",
+     "M11G176/6",
+     "M11G176/86",
+     "3SM11G176/6",
+     "iM11G176/6",
+     "iIM11G176/6"
+    ]
+   ],
+   "cyl": [
+    [
+     "3",
+     "3",
+     "}",
+     "3",
+     "b",
+     "}"
+    ]
+   ],
+   "layout": [
+    [
+     "1 line",
+     "1 line",
+     "1line",
+     "1 line",
+     "1 line",
+     "1 line"
+    ]
+   ],
+   "cycle": [
+    [
+     "‘our stroke",
+     "‘our stroke",
+     "‘our stroke",
+     "‘our stroke",
+     "‘our stroke",
+     "‘our stroke"
+    ]
+   ],
+   "asp": [
+    [
+     "‘urbocharged and Aftercooled",
+     "‘urbocharged and Aftercooled",
+     "urbocharged and Aftercooled",
+     "‘urbocharged and Aftercooled",
+     "‘urbocharged and Aftercooled",
+     "‘urbocharged and Aftercooled"
+    ]
+   ],
+   "bore": [
+    [
+     "[05 x 130 mm",
+     "[05 x 130 mm",
+     "105 x 130 mm",
+     "105 x 130 mm",
+     "105 x 130 mm",
+     "105 x 130 mm"
+    ]
+   ],
+   "disp": [
+    [
+     "3.75 L",
+     "3.75L",
+     "3.75 L",
+     "5.75 L",
+     "3.75L",
+     "3.75 L"
+    ]
+   ],
+   "compr": [
+    [
+     "18:1",
+     "18:1",
+     "18:1",
+     "18:1",
+     "18:1",
+     "18:1"
+    ]
+   ],
+   "engPrime": [
+    [
+     "182/1800 (kW /rpm)",
+     "[82/1800 (kW /rpm])",
+     "182/1800 (KW/rpm)",
+     "82/1800 (kW /rpm)",
+     "82/1800 (kW /rpm)",
+     "82/1800 (kW /rpm)"
+    ]
+   ],
+   "engStandby": [
+    [
+     "2000/1800 (kW /rpm)",
+     "200/1800 (kW /rpm])",
+     "200/1800 (KW /rpm)",
+     "200/1800 (kW /rpm)",
+     "00/1800 (kW /rpm)",
+     "00/1800 (kW /rpm]"
+    ]
+   ],
+   "gov": [
+    [
+     "Jlectronic",
+     "lectronic",
+     "lectronic",
+     "Jlectronic",
+     "lectronic",
+     "lectronic"
+    ]
+   ],
+   "oil": [
+    [
+     "0L",
+     "0L",
+     "OL",
+     "0L",
+     "0L",
+     "0L"
+    ]
+   ],
+   "coolant": [
+    [
+     "JL",
+     "IL",
+     "JL",
+     "JL",
+     "JL",
+     "JL"
+    ]
+   ],
+   "start": [
+    [
+     "lectrical",
+     "lectrical",
+     "lectrical",
+     "Jlectrical",
+     "lectrical",
+     "lectrical"
+    ]
+   ],
+   "fuelEsp": [
+    [
+     "18.6 L/H",
+     "18.6 L/H",
+     "18.6 L/H",
+     "18.6 L/H",
+     "18.6 L/H",
+     "18.6 L/H"
+    ]
+   ],
+   "fuel100": [
+    [
+     "13.7 L/H",
+     "13.7 L/H",
+     "13.7 L/H",
+     "13.7 L/H",
+     "13.7 L/H",
+     "13.7 L/H"
+    ]
+   ],
+   "fuel75": [
+    [
+     "12.6 L/H",
+     "12.6 L/H",
+     "12.6 L/H",
+     "32.6 L/H",
+     "12.6 L/H",
+     "12.6 L/H"
+    ]
+   ],
+   "fuel50": [
+    [
+     "2.6 L/H",
+     "2.6 L/H",
+     "2.6 L/H",
+     "2.6 L/H",
+     "2.6 L/H",
+     "22.6 L/H"
+    ]
+   ],
+   "excit": [
+    [
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited"
+    ]
+   ],
+   "insul": [
+    [
+     "H",
+     "H",
+     "H",
+     "H",
+     "H",
+     "H"
+    ]
+   ],
+   "ip": [
+    [
+     "P23",
+     "P23",
+     "IP23",
+     "P23",
+     "P23",
+     "P23"
+    ]
+   ]
+  }
+ },
+ "judge": {
+  "ok": false,
+  "off": [
+   {
+    "key": "engine",
+    "sheet": null,
+    "web": "6M11G176/6",
+    "why": "không đủ phiếu: \"IM11G176/6\" \"M11G176/6\" \"M11G176/86\" \"3SM11G176/6\" \"iM11G176/6\" \"iIM11G176/6\""
+   }
+  ],
+  "keep": {
+   "model": [
+    "KPX-B200P"
+   ],
+   "power": [
+    "160/200",
+    "176/220"
+   ],
+   "rpm": [
+    "1800"
+   ],
+   "volt": [
+    "220~480"
+   ],
+   "hz": [
+    "60"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    "43.7"
+   ],
+   "length": [
+    "2400",
+    "3312"
+   ],
+   "width": [
+    "950",
+    "1100"
+   ],
+   "height": [
+    "1510",
+    "1760"
+   ],
+   "weight": [
+    "1243",
+    "2043"
+   ],
+   "tank": [
+    "200",
+    "290"
+   ],
+   "layout": [
+    "1 line"
+   ],
+   "compr": [
+    "18:1"
+   ],
+   "gov": [
+    "lectronic"
+   ],
+   "oil": [
+    "0L"
+   ],
+   "start": [
+    "lectrical"
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "insul": [
+    "H"
+   ]
+  },
+  "drop": {
+   "engine": "không đủ phiếu: \"IM11G176/6\" \"M11G176/6\" \"M11G176/86\" \"3SM11G176/6\" \"iM11G176/6\" \"iIM11G176/6\"",
+   "cycle": "không đủ phiếu: \"‘our stroke\"",
+   "asp": "không đủ phiếu: \"‘urbocharged and Aftercooled\" \"urbocharged and Aftercooled\"",
+   "engStandby": "không đủ phiếu: \"2000/1800 (kW /rpm)\" \"200/1800 (kW /rpm])\" \"200/1800 (KW /rpm)\" \"200/1800 (kW /rpm)\" \"00/1800 (kW /rpm)\" \"00/1800 (kW /rpm]\"",
+   "coolant": "không đủ phiếu: \"JL\" \"IL\"",
+   "ip": "không đủ phiếu: \"P23\" \"IP23\"",
+   "engPrime": "82 kWm không hợp 160 kWe",
+   "bore": "xi lanh × đường kính × hành trình = 3.38 L, tờ ghi 3.75 L",
+   "cyl": "xi lanh × đường kính × hành trình = 3.38 L, tờ ghi 3.75 L",
+   "disp": "xi lanh × đường kính × hành trình = 3.38 L, tờ ghi 3.75 L",
+   "fuel100": "13.7 L/h không hợp 43.7 L/h ở 100 %",
+   "fuelEsp": "18.6 L/h không hợp 43.7 L/h ở 100 %",
+   "fuel75": "12.6 L/h không hợp 43.7 L/h ở 100 %",
+   "fuel50": "2.6 L/h không hợp 43.7 L/h ở 100 %"
+  }
+ }
+}

@@ -1,0 +1,646 @@
+{
+ "id": "p310",
+ "url": "https://www.keypower.com/kp-i25p-50hz-20kw-25kva-isuzu-engine-je493db-02-diesel-generator_p310.html",
+ "pdf": "https://www.keypower.com/uploadfile/attachment/KP-I25P%EF%BC%88JE493DB-02%EF%BC%89.pdf",
+ "pdfBytes": 4014050,
+ "pdfSha256": "a7d72faf77482fc424f0bce1d518a854100d9e2c5f44f4f5cdf3ba76c2608980",
+ "readAt": "2026-12-12T07:09:07.599Z",
+ "web": {
+  "model": "KP-I25P",
+  "prime": "20/25",
+  "standby": "22/27.5",
+  "hz": "50",
+  "fuel": "6.6",
+  "engine": "JJE493DB-02",
+  "ip": "IP23",
+  "title": "KP-I25P 50Hz 20kW 25kVA  ISUZU Engine JE493DB-02 Diesel Generator Manufacturer,KP-I25P 50Hz 20kW 25kVA  ISUZU Engine JE493DB-02 Diesel Generator supplier"
+ },
+ "sheet": {
+  "fields": {
+   "model": [
+    "KP-125P"
+   ],
+   "power": [
+    "20/25",
+    "22/27.5"
+   ],
+   "rpm": [
+    "1500"
+   ],
+   "volt": [
+    "380~415"
+   ],
+   "hz": [
+    "50"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    "6.6"
+   ],
+   "length": [
+    "1450",
+    "1450"
+   ],
+   "width": [
+    "750",
+    "800"
+   ],
+   "height": [
+    "750",
+    "900"
+   ],
+   "weight": [
+    "130",
+    "450"
+   ],
+   "tank": [
+    "100",
+    "55"
+   ],
+   "engine": [
+    "JE493DB-02"
+   ],
+   "cyl": [
+    "4"
+   ],
+   "layout": [
+    "Vertical in-line"
+   ],
+   "cycle": [
+    "Four stroke"
+   ],
+   "asp": [
+    "Naturally aspirated"
+   ],
+   "bore": [
+    "93*102 mm"
+   ],
+   "disp": [
+    "2.771L"
+   ],
+   "compr": [
+    "18.2:1"
+   ],
+   "engPrime": [
+    "28 /1500 (kW /rpm)"
+   ],
+   "engStandby": [
+    "30.8/1500(kW /rpm)"
+   ],
+   "gov": [
+    "Mechanical"
+   ],
+   "oil": [
+    "45L"
+   ],
+   "coolant": [
+    null
+   ],
+   "start": [
+    "Electrical"
+   ],
+   "fuelEsp": [
+    null
+   ],
+   "fuel100": [
+    "6.6 L/H"
+   ],
+   "fuel75": [
+    null
+   ],
+   "fuel50": [
+    null
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "insul": [
+    "H"
+   ],
+   "ip": [
+    null
+   ]
+  },
+  "bad": {
+   "coolant": "tờ ghi TBD",
+   "fuelEsp": "tờ ghi TBD",
+   "fuel75": "tờ ghi TBD",
+   "fuel50": "tờ ghi TBD",
+   "ip": "không đủ phiếu: \"P23\" \"IP23\""
+  },
+  "raw": {
+   "model": [
+    [
+     "KP-125P",
+     "KP-125P",
+     "KP-I25P",
+     "KP-125P",
+     "KP125P",
+     "KP-125P"
+    ]
+   ],
+   "power": [
+    [
+     "20/25",
+     "20/25",
+     "20/25",
+     "20/25",
+     "20/25",
+     "20/25"
+    ],
+    [
+     "22/27.5",
+     "22/27.5",
+     "22/27.5",
+     "22/27.5",
+     "22/27.5",
+     "e2/27.5"
+    ]
+   ],
+   "rpm": [
+    [
+     "1500",
+     "1500",
+     "1500",
+     "1500",
+     "1500",
+     "1500"
+    ]
+   ],
+   "volt": [
+    [
+     "380~415",
+     "380~415",
+     "380~415",
+     "380~415",
+     "380~415",
+     "380~415"
+    ]
+   ],
+   "hz": [
+    [
+     "50",
+     "50",
+     "50",
+     "50",
+     "50",
+     "50"
+    ]
+   ],
+   "phase": [
+    [
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH"
+    ]
+   ],
+   "pf": [
+    [
+     "0.8",
+     "0.8",
+     "08",
+     "0.8",
+     "0.8",
+     "0.8"
+    ]
+   ],
+   "fuel": [
+    [
+     "6.6",
+     "6.6",
+     "6.6",
+     "6.6",
+     "6.6",
+     "6.6"
+    ]
+   ],
+   "length": [
+    [
+     "1450",
+     "1450",
+     "1450",
+     "1450",
+     "1450",
+     "1450"
+    ],
+    [
+     "1450",
+     "1450",
+     "1450",
+     "1450",
+     "1450",
+     "1450"
+    ]
+   ],
+   "width": [
+    [
+     "750",
+     "750",
+     "750",
+     "750",
+     "750",
+     "750"
+    ],
+    [
+     "800",
+     "800",
+     "800",
+     "800",
+     "800",
+     "800"
+    ]
+   ],
+   "height": [
+    [
+     "750",
+     "750",
+     "750",
+     "750",
+     "750",
+     "750"
+    ],
+    [
+     "900",
+     "800",
+     "900",
+     "900",
+     "900",
+     "900"
+    ]
+   ],
+   "weight": [
+    [
+     "130",
+     "130",
+     "130",
+     "130",
+     "130",
+     "130"
+    ],
+    [
+     "450",
+     "450",
+     "450",
+     "450",
+     "450",
+     "450"
+    ]
+   ],
+   "tank": [
+    [
+     "100",
+     "100",
+     "100",
+     "100",
+     "100",
+     "100"
+    ],
+    [
+     "55",
+     "55",
+     "55",
+     "B55",
+     "55",
+     "55"
+    ]
+   ],
+   "engine": [
+    [
+     "JE493DB-02",
+     "JE493DB-02",
+     "JE4930B-02",
+     "JE493DB-02",
+     "JE493DB-02",
+     "JE493DB-02"
+    ]
+   ],
+   "cyl": [
+    [
+     "4",
+     "4",
+     "4",
+     "4",
+     "4",
+     "4"
+    ]
+   ],
+   "layout": [
+    [
+     "Vertical in-line",
+     "Vertical in-line",
+     "Vertical in-iine",
+     "Vertical in-line",
+     "Vertical inline",
+     "Vertical in-line"
+    ]
+   ],
+   "cycle": [
+    [
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke"
+    ]
+   ],
+   "asp": [
+    [
+     "Naturally aspirated",
+     "Naturally aspirated",
+     "Naturally aspirated",
+     "Naturally aspirated",
+     "Naturally aspirated",
+     "Naturally aspirated"
+    ]
+   ],
+   "bore": [
+    [
+     "93*102 mm",
+     "893*102 mm",
+     "93*102 mm",
+     "93*102 mm",
+     "93*102 mm",
+     "93*102 mm"
+    ]
+   ],
+   "disp": [
+    [
+     "2.771L",
+     "2.771L",
+     "2771L",
+     "2.771L",
+     "2.771L",
+     "2.771L"
+    ]
+   ],
+   "compr": [
+    [
+     "18.2:1",
+     "18.2:1",
+     "18.2.1",
+     "18.21",
+     "18.2:1",
+     "18.2:1"
+    ]
+   ],
+   "engPrime": [
+    [
+     "28 /1500 (kW /rpm)",
+     "28 /1500 (kW/rpm)",
+     "28 /1500 (kW/rpm)",
+     "28 /1500 (kW/rpm)",
+     "28 /1500 (kW/rpm)",
+     "28 /1500 (kW/rpm)"
+    ]
+   ],
+   "engStandby": [
+    [
+     "30.8/1500(kW /rpm)",
+     "30.8/1500(kW /rpm])",
+     "30.8/1500(kW /rpm)",
+     "30.8/1500(kW /rpm)",
+     "30.8/1500(kW /rpm)",
+     "30.8/1500(kW /rpm)"
+    ]
+   ],
+   "gov": [
+    [
+     "Mechanical",
+     "Mechanical",
+     "Mechanical",
+     "Mechanical",
+     "Mechanical",
+     "Mechanical"
+    ]
+   ],
+   "oil": [
+    [
+     "45L",
+     "45L",
+     "45L",
+     "45L",
+     "451L",
+     "45L"
+    ]
+   ],
+   "coolant": [
+    [
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD"
+    ]
+   ],
+   "start": [
+    [
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical"
+    ]
+   ],
+   "fuelEsp": [
+    [
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD"
+    ]
+   ],
+   "fuel100": [
+    [
+     "6.6 L/H",
+     "6.6 L/H",
+     "6.6 L/H",
+     "6.6 L/H",
+     "6.6 L/H",
+     "6.6 L/H"
+    ]
+   ],
+   "fuel75": [
+    [
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD"
+    ]
+   ],
+   "fuel50": [
+    [
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD"
+    ]
+   ],
+   "excit": [
+    [
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited"
+    ]
+   ],
+   "insul": [
+    [
+     "H",
+     "H",
+     "H",
+     "H",
+     "H",
+     "H"
+    ]
+   ],
+   "ip": [
+    [
+     "P23",
+     "P23",
+     "IP23",
+     "P23",
+     "P23",
+     "P23"
+    ]
+   ]
+  }
+ },
+ "judge": {
+  "ok": false,
+  "off": [
+   {
+    "key": "model",
+    "sheet": "KP-125P",
+    "web": "KP-I25P",
+    "why": "khác trang web"
+   },
+   {
+    "key": "engine",
+    "sheet": "JE493DB-02",
+    "web": "JJE493DB-02",
+    "why": "khác trang web"
+   }
+  ],
+  "keep": {
+   "model": [
+    "KP-125P"
+   ],
+   "power": [
+    "20/25",
+    "22/27.5"
+   ],
+   "rpm": [
+    "1500"
+   ],
+   "volt": [
+    "380~415"
+   ],
+   "hz": [
+    "50"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    "6.6"
+   ],
+   "length": [
+    "1450",
+    "1450"
+   ],
+   "width": [
+    "750",
+    "800"
+   ],
+   "height": [
+    "750",
+    "900"
+   ],
+   "weight": [
+    "130",
+    "450"
+   ],
+   "tank": [
+    "100",
+    "55"
+   ],
+   "engine": [
+    "JE493DB-02"
+   ],
+   "cyl": [
+    "4"
+   ],
+   "layout": [
+    "Vertical in-line"
+   ],
+   "cycle": [
+    "Four stroke"
+   ],
+   "asp": [
+    "Naturally aspirated"
+   ],
+   "bore": [
+    "93*102 mm"
+   ],
+   "disp": [
+    "2.771L"
+   ],
+   "compr": [
+    "18.2:1"
+   ],
+   "engPrime": [
+    "28 /1500 (kW /rpm)"
+   ],
+   "engStandby": [
+    "30.8/1500(kW /rpm)"
+   ],
+   "gov": [
+    "Mechanical"
+   ],
+   "oil": [
+    "45L"
+   ],
+   "start": [
+    "Electrical"
+   ],
+   "fuel100": [
+    "6.6 L/H"
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "insul": [
+    "H"
+   ]
+  },
+  "drop": {
+   "coolant": "tờ ghi TBD",
+   "fuelEsp": "tờ ghi TBD",
+   "fuel75": "tờ ghi TBD",
+   "fuel50": "tờ ghi TBD",
+   "ip": "không đủ phiếu: \"P23\" \"IP23\""
+  }
+ }
+}

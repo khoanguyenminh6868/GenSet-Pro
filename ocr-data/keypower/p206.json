@@ -1,0 +1,635 @@
+{
+ "id": "p206",
+ "url": "https://www.keypower.com/kp-w38p-50hz-30kw-37-5kva-weichai-engine-wp2-3d40e200-diesel-generator_p206.html",
+ "pdf": "https://www.keypower.com/uploadfile/attachment/KP-W38P(WP2.3D40E200).pdf",
+ "pdfBytes": 4058793,
+ "pdfSha256": "2b7fa0f1e85046ebce7693925a03a969b92bce437ca7406974b4f403d720ffc7",
+ "readAt": "2026-12-12T07:09:44.799Z",
+ "web": {
+  "model": "KP-W38P",
+  "prime": "30/37.5",
+  "standby": "32/40",
+  "hz": "50",
+  "fuel": "9.3",
+  "engine": "WP2.3D40E200",
+  "ip": "IP23",
+  "title": "KP-W38P 50Hz 30kW 37.5kVA Weichai Engine WP2.3D40E200 Diesel Generator Manufacturer,KP-W38P 50Hz 30kW 37.5kVA Weichai Engine WP2.3D40E200 Diesel Generator supplier"
+ },
+ "sheet": {
+  "fields": {
+   "model": [
+    "KP-W38P"
+   ],
+   "power": [
+    "30/37.5",
+    "32/40"
+   ],
+   "rpm": [
+    "1500"
+   ],
+   "volt": [
+    "380~415"
+   ],
+   "hz": [
+    "50"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    "9.3"
+   ],
+   "length": [
+    "1650",
+    "2100"
+   ],
+   "width": [
+    "650",
+    "860"
+   ],
+   "height": [
+    "1030",
+    "1100"
+   ],
+   "weight": [
+    "645",
+    "765"
+   ],
+   "tank": [
+    "100",
+    "80"
+   ],
+   "engine": [
+    "WP2.3D40E200"
+   ],
+   "cyl": [
+    "4"
+   ],
+   "layout": [
+    "Vertical in-line"
+   ],
+   "cycle": [
+    "Four stroke"
+   ],
+   "asp": [
+    "Turbocharged"
+   ],
+   "bore": [
+    "89 x 92 mm"
+   ],
+   "disp": [
+    "2.3L"
+   ],
+   "compr": [
+    "17.5:1"
+   ],
+   "engPrime": [
+    "36/1500 (kW /rpm)"
+   ],
+   "engStandby": [
+    "40/1500 (kW /rpm)"
+   ],
+   "gov": [
+    "Electronic"
+   ],
+   "oil": [
+    "8L"
+   ],
+   "coolant": [
+    "5L"
+   ],
+   "start": [
+    "Electrical"
+   ],
+   "fuelEsp": [
+    "10.4 L/H"
+   ],
+   "fuel100": [
+    "9.3 L/H"
+   ],
+   "fuel75": [
+    "6.7 L/H"
+   ],
+   "fuel50": [
+    "46 L/H"
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "insul": [
+    "H"
+   ],
+   "ip": [
+    null
+   ]
+  },
+  "bad": {
+   "ip": "không đủ phiếu: \"P23\" \"IP23\""
+  },
+  "raw": {
+   "model": [
+    [
+     "KP-W38P",
+     "KP-W38P",
+     "KP-W38p",
+     "KP-W38P",
+     "KP-W38P",
+     "KP-W38P"
+    ]
+   ],
+   "power": [
+    [
+     "30/37.5",
+     "30/37.5",
+     "30/37.5",
+     "30/37.5",
+     "30/37.5",
+     "30/37.5"
+    ],
+    [
+     "32/40",
+     "32/40",
+     "32/40",
+     "32/40",
+     "32/40",
+     "32/40"
+    ]
+   ],
+   "rpm": [
+    [
+     "1500",
+     "1500",
+     "1500",
+     "1500",
+     "1500",
+     "1500"
+    ]
+   ],
+   "volt": [
+    [
+     "380~415",
+     "380~415",
+     "380~415",
+     "380~415",
+     "380~415",
+     "380~415"
+    ]
+   ],
+   "hz": [
+    [
+     "50",
+     "50",
+     "50",
+     "50",
+     "50",
+     "50"
+    ]
+   ],
+   "phase": [
+    [
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH"
+    ]
+   ],
+   "pf": [
+    [
+     "0.8",
+     "0.8",
+     "08",
+     "0.8",
+     "0.8",
+     "0.8"
+    ]
+   ],
+   "fuel": [
+    [
+     "9.3",
+     "9.3",
+     "9.3",
+     "9.3",
+     "9.3",
+     "9.3"
+    ]
+   ],
+   "length": [
+    [
+     "1850",
+     "1850",
+     "1650",
+     "1650",
+     "1650",
+     "1650"
+    ],
+    [
+     "2100",
+     "2100",
+     "2100",
+     "2100",
+     "2100",
+     "2100"
+    ]
+   ],
+   "width": [
+    [
+     "650",
+     "650",
+     "650",
+     "650",
+     "650",
+     "650"
+    ],
+    [
+     "860",
+     "860",
+     "860",
+     "860",
+     "860",
+     "860"
+    ]
+   ],
+   "height": [
+    [
+     "1030",
+     "1030",
+     "1030",
+     "1030",
+     "1030",
+     "1030"
+    ],
+    [
+     "1100",
+     "1100",
+     "1100",
+     "1100",
+     "1100",
+     "1100"
+    ]
+   ],
+   "weight": [
+    [
+     "645",
+     "645",
+     "645",
+     "645",
+     "645",
+     "645"
+    ],
+    [
+     "765",
+     "765",
+     "765",
+     "765",
+     "765",
+     "765"
+    ]
+   ],
+   "tank": [
+    [
+     "100",
+     "100",
+     "100",
+     "100",
+     "100",
+     "100"
+    ],
+    [
+     "80",
+     "80",
+     "80",
+     "80",
+     "80",
+     "80"
+    ]
+   ],
+   "engine": [
+    [
+     "WP2.3D40E200",
+     "WP2.3D40E200",
+     "WP2.3D40E200",
+     "WP2.3D40E200",
+     "WP2.3D40E200",
+     "WP2.3D40E200"
+    ]
+   ],
+   "cyl": [
+    [
+     "4",
+     "4",
+     "4",
+     "4",
+     "4",
+     "4"
+    ]
+   ],
+   "layout": [
+    [
+     "Vertical in-line",
+     "Vertical in-line",
+     "Vertical in-iine",
+     "Vertical inline",
+     "Vertical in-line",
+     "Vertical in-line"
+    ]
+   ],
+   "cycle": [
+    [
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke"
+    ]
+   ],
+   "asp": [
+    [
+     "Turbocharged",
+     "Turbocharged",
+     "Turbocharged",
+     "Turbocharged",
+     "Turbocharged",
+     "Turbocharged"
+    ]
+   ],
+   "bore": [
+    [
+     "89 x 92 mm",
+     "89 x 92 mm",
+     "89 x 92 mm",
+     "89 x 92 mm",
+     "89 x 92 mm",
+     "89 x 92 mm"
+    ]
+   ],
+   "disp": [
+    [
+     "2.3L",
+     "2.3L",
+     "23L",
+     "23L",
+     "2.3L",
+     "2.3L"
+    ]
+   ],
+   "compr": [
+    [
+     "17.81",
+     "17.5.1",
+     "17.5:",
+     "17.5:1",
+     "17.5:1",
+     "17.51"
+    ]
+   ],
+   "engPrime": [
+    [
+     "36/1500 (kW /rpm)",
+     "36/1500 (kW /rpm)",
+     "36/1500 (KW /rpm)",
+     "36/1500 (kW /rpm)",
+     "36/1500 (kW/rpm)",
+     "36/1500 (kW /rpm)"
+    ]
+   ],
+   "engStandby": [
+    [
+     "40/1500 (kW /rpm)",
+     "40/1500 (kW /rpm)",
+     "40/1500 (kW /rpm)",
+     "40/1500 (kW /rpm)",
+     "40/1500 (kW /rpm)",
+     "40/1500 (kW /rpm)"
+    ]
+   ],
+   "gov": [
+    [
+     "Electronic",
+     "Electronic",
+     "Electronic",
+     "Electronic",
+     "Electronic",
+     "Electronic"
+    ]
+   ],
+   "oil": [
+    [
+     "8L",
+     "8L",
+     "BL",
+     "8L",
+     "8L",
+     "8L"
+    ]
+   ],
+   "coolant": [
+    [
+     "5L",
+     "5L",
+     "5L",
+     "5L",
+     "5L",
+     "5L"
+    ]
+   ],
+   "start": [
+    [
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical"
+    ]
+   ],
+   "fuelEsp": [
+    [
+     "10.4 L/H",
+     "10.4 L/H",
+     "104 L/H",
+     "10.4 L/H",
+     "10.4 L/H",
+     "104 L/H"
+    ]
+   ],
+   "fuel100": [
+    [
+     "9.3 L/H",
+     "9.3 L/H",
+     "9.3 L/H",
+     "9.3 L/H",
+     "9.3L/H",
+     "9.3 L/H"
+    ]
+   ],
+   "fuel75": [
+    [
+     "6.7 L/H",
+     "6.7 L/H",
+     "6.7 L/H",
+     "6.7 L/H",
+     "6.7 L/H",
+     "6.7 L/H"
+    ]
+   ],
+   "fuel50": [
+    [
+     "46 L/H",
+     "46 L/H",
+     "48 L/H",
+     "46 L/H",
+     "46L/H",
+     "46 L/H"
+    ]
+   ],
+   "excit": [
+    [
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited"
+    ]
+   ],
+   "insul": [
+    [
+     "H",
+     "H",
+     "H",
+     "H",
+     "H",
+     "H"
+    ]
+   ],
+   "ip": [
+    [
+     "P23",
+     "P23",
+     "IP23",
+     "P23",
+     "P23",
+     "P23"
+    ]
+   ]
+  }
+ },
+ "judge": {
+  "ok": true,
+  "off": [],
+  "keep": {
+   "model": [
+    "KP-W38P"
+   ],
+   "power": [
+    "30/37.5",
+    "32/40"
+   ],
+   "rpm": [
+    "1500"
+   ],
+   "volt": [
+    "380~415"
+   ],
+   "hz": [
+    "50"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    "9.3"
+   ],
+   "length": [
+    "1650",
+    "2100"
+   ],
+   "width": [
+    "650",
+    "860"
+   ],
+   "height": [
+    "1030",
+    "1100"
+   ],
+   "weight": [
+    "645",
+    "765"
+   ],
+   "tank": [
+    "100",
+    "80"
+   ],
+   "engine": [
+    "WP2.3D40E200"
+   ],
+   "cyl": [
+    "4"
+   ],
+   "layout": [
+    "Vertical in-line"
+   ],
+   "cycle": [
+    "Four stroke"
+   ],
+   "asp": [
+    "Turbocharged"
+   ],
+   "bore": [
+    "89 x 92 mm"
+   ],
+   "disp": [
+    "2.3L"
+   ],
+   "compr": [
+    "17.5:1"
+   ],
+   "engPrime": [
+    "36/1500 (kW /rpm)"
+   ],
+   "engStandby": [
+    "40/1500 (kW /rpm)"
+   ],
+   "gov": [
+    "Electronic"
+   ],
+   "oil": [
+    "8L"
+   ],
+   "coolant": [
+    "5L"
+   ],
+   "start": [
+    "Electrical"
+   ],
+   "fuelEsp": [
+    "10.4 L/H"
+   ],
+   "fuel100": [
+    "9.3 L/H"
+   ],
+   "fuel75": [
+    "6.7 L/H"
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "insul": [
+    "H"
+   ]
+  },
+  "drop": {
+   "ip": "không đủ phiếu: \"P23\" \"IP23\"",
+   "fuel50": "46 L/h không hợp 9.3 L/h ở 100 %"
+  }
+ }
+}
