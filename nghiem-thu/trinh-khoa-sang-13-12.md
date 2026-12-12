@@ -4,7 +4,19 @@ Khoa 12/12 ~23:15: đi ngủ, điều phối làm tiếp việc còn lại / ch�
 
 ## Cần Khoa duyệt
 
-1. Tổ máy có tên gần giống nhau, chưa chắc là một hay hai máy: hosem A-P226H, pauway PWY60-60, kaihua HC-65GF-60, huayuan HY20MC, kingway YC6C935N-D30; đầu phát KH420-1-4 ↔ KH420-14. Phải mở nguồn lấy số rồi mới hỏi.
+1. Năm tổ máy tên lạ: đã mở nguồn, KHÔNG có ca nào là hai máy bị gộp, chỉ là web NCC gõ sai. Đề xuất giữ nguyên chữ web, không tự sửa, trừ chỗ ghi dưới:
+   - hosem A-P226H: 26 / 24 kVA, Perkins 404D-22G (các máy cùng bảng đặt tên theo kVA dự phòng, nên có lẽ là A-P26H).
+   - huayuan HY20MC: 200 kW, NTA885-G1(M), nằm giữa HY180MC và HY250MC (có lẽ là HY200MC).
+   - kaihua HC-65GF-60: 38 / 35 kVA, 1103A-33G, trùng hết số với dòng HC-34GF-60; nằm giữa 57 và 82 kVA nên công suất web rất có thể sai. Đề xuất: bỏ trống công suất, cùng nhóm "web NCC ghi sai" đang hoãn.
+   - pauway PWY60-60: 30 kW / 38 kVA, YC4D65-D20: bình thường, đợt đọc PDF sẽ có số từ tờ hãng.
+   - kingway YC6C935N-D30: đây là mã động cơ khí biogas; tổ máy thật là KGD625BS 500 kW / 625 kVA. Lỗi bộ đọc, điều phối tự sửa, không cần duyệt.
+2. Đầu phát pingchang KH420-1-4 và KH420-14: hai trang ghi y hệt (380 kW chính, 420 kW dự phòng, 230/400 V, IP23), bảng tổng cũng dùng KH420-1-4. Đề xuất: coi là một đầu phát KH420-1-4.
+3. 45 NCC có bảng mà 0 tổ máy (PR #1539): sửa bộ đọc được 11 NCC, thêm 484 tổ máy. 34 NCC còn lại (chi tiết `45-ncc-0-model.tsv`):
+   a. Xoá 10 NCC không có tổ máy nào: 8 NCC không còn dữ liệu dùng được + mhi-china (tuabin khí) + genpower-turkey (chỉ bán đầu phát). Danh sách tên và kết quả soát lại ghi ở đây trước khi trình.
+   b. Giữ 5 NCC không có tổ máy nhưng còn số động cơ dùng được: usuper, huazhong, kc-generatorset, zhongdong, huaquan. Đề xuất: giữ.
+   c. 11 NCC có model nhưng trang không ghi mã động cơ (haut, dianbida, grupel, kaichen, liyu, itc, generac, sevenpower, stemac, wagna, mtu-rolls-royce). Đề xuất: làm tiếp bộ đọc cho các NCC này.
+   d. 5 NCC web có model mà bản lưu thiếu (molong, kerui-gas, owell, atlas-copco, haitai). Đề xuất: cào lại.
+   e. 3 NCC bán sản phẩm khác (bruno tháp đèn, mwm động cơ khí, hiearns động cơ rời). Đề xuất: đổi vai, không xoá.
 (Các câu khác Khoa đã trả lời 13/12 ~00:25, ghi ở sổ.)
 
 ## Cần Khoa tự làm
