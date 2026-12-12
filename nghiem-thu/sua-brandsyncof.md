@@ -1,99 +1,117 @@
-# Sửa brandSyncOf theo luật 18/11 (12/12/2026)
+# Sửa brandSyncOf theo luật 18/11 + ghép dòng từng bộ phận + nhóm nước theo bộ phận (12/12/2026)
 
-**Kết luận.** PR #1529 (NHÁP; nhánh `claude/sua-brandsyncof`, commit `4ac4916e0d2f6579cdc8f779860f86f1c1e20388`; gốc main `6db52814d799aaa0418b8847b5dcece2f6bf4587`) sửa `web/bidprice.js brandSyncOf` theo đúng luật Khoa chốt 18/11: chỉ đòi bộ phận mà chính vế câu "cùng một hãng / nhãn hiệu" nêu, dưới 2 bộ phận thì không đòi. Không đổi luật. PR này cần merge TRƯỚC #1525.
-- **Đã sửa 27 / 27 gói mà báo cáo #1525 ghi đọc sai, dư hoặc nghi:**
-  - 15 gói nay ra 0 hoặc 2 bộ phận đúng câu.
-  - 3 gói nay đọc câu thật 3/3 của chính gói (trước đó ghép dòng kề).
-  - 9 gói "mỗi bộ phận một dòng riêng" nay theo luật 18/11 là không đòi (chờ Khoa, câu 1).
-- **Gói sót trước đây:** đọc được 12 / 18. 5 gói mỗi bộ phận một dòng vẫn không đòi. IB2400446772 giữ như cũ (câu 3).
-- **Dữ liệu đo:** toàn bộ, không lấy mẫu, tải qua API web.
-  - 1.556 HSMT có chữ (hsmttext + thông báo, như `hsmtTextOf`; 10 gói không có chữ).
-  - 1.703 lô lịch sử (bidhist, chữ như `sync-hist.mjs`).
-  - 12 gói chỉ có Phân tích.
-- **Kết quả đo:**
-  - HSMT: 81 giống, 22 đổi (19 thêm yêu cầu, 2 bỏ, 1 chỉ đổi dòng trích).
-  - Lịch sử: 90 giống, 59 đổi.
-  - Phân tích: 0 đổi.
-  - Đánh giá tay 81 mục đổi: 69 đúng, 10 chờ Khoa (mỗi bộ phận một dòng), 1 nghi (IB2400120387), 1 thiếu bộ điều khiển vì OCR (IB2400496799 HSMT; lô lịch sử của gói này đọc 3/3).
-  - Gói đọc đúng ở main: 0 gói bị đổi số bộ phận. 4 gói chỉ đổi câu trích (sang câu thật của gói).
-- **Top 30** (`do-gop.mjs`, cùng bidhist 15:50:42Z, 1.057 lượt, 0 lỗi mỗi bên):
-  - 1.014 lượt y hệt, 43 lượt đổi (36 gói).
-  - 100 % lượt đổi ở gói có câu đồng bộ đổi; gói có câu đồng bộ giữ nguyên: 0 lượt đổi.
-  - Điểm của mọi dòng có ở cả hai bên: y hệt. Tập dòng đổi do `groupSuppliers(…, !!sync)`.
-  - Hạng 1 đổi ở 3 lượt: IB2400043707#0, IB2500287209#0, IB2500287209#1.
-- **Check:** trên 22 Gợi ý cấu hình đã lưu (configmatch), câu đồng bộ y hệt (số bộ phận, bộ phận, câu trích) → `check` không đổi kết quả nào.
-- **Test:** `node --test suppliers/*.test.mjs`: 2.796 test, 0 lỗi. Hai test mới (`sua-brandsyncof`, câu thật cho từng kiểu câu) đỏ trên main.
+**Kết luận.** Hai PR NHÁP, chưa merge. #1529 phải merge TRƯỚC #1525; #1534 độc lập, không đụng `brandSyncOf`.
+- **#1529** (nhánh `claude/sua-brandsyncof`, đầu `1fc2887275d2c8591d50e6de6a849cd384d4db52`, gốc main `6db52814d799aaa0418b8847b5dcece2f6bf4587`): `web/bidprice.js brandSyncOf` theo luật 18/11, cộng quyết định Khoa 12/12 ghép các dòng "mỗi bộ phận một dòng" của cùng một tổ máy thành một yêu cầu.
+- **#1534** (nhánh `claude/xuat-xu-tung-bo-phan`, đầu `2631b84c67c719ace35c50168d4843eeb06244a9`, gốc main `192732f5`): `originOfHsmt` (nhóm nước mà `candidates` lọc ĐỘNG CƠ) bỏ dòng G7 / G20 chỉ của đầu phát / bộ điều khiển. Nhóm của mỗi bộ phận vẫn chấm theo chính yêu cầu của bộ phận đó.
+- **Đo brandSyncOf** (#1529, mọi dữ liệu tải qua API web, không lấy mẫu):
+  - 1.556 HSMT có chữ: 81 giống, 32 đổi.
+  - 1.703 lô lịch sử: 93 giống, 61 đổi.
+  - 12 Phân tích: 0 đổi.
+  - 93 mục đổi, đánh giá tay: 53 đúng, 22 đúng nhờ ghép dòng, 13 đúng vì không đòi, 3 đúng 2/2, 1 nghi (IB2400120387), 1 thiếu BĐK vì OCR (IB2400496799 HSMT).
+  - 27/27 gói sai / dư / nghi của báo cáo #1525 đã xử lý; 6/6 gói "mỗi bộ phận một dòng" nay đòi đúng bộ phận được nêu.
+  - Gói main đã đọc đúng: 0 gói bị đổi số bộ phận.
+- **Top 30 #1529** (`do-gop`, cùng bidhist 15:50:42Z, 1.057 lượt, 0 lỗi mỗi bên):
+  - 1.019 lượt y hệt, 38 lượt đổi (31 gói), 100 % ở gói có câu đồng bộ đổi.
+  - Điểm của mọi dòng có ở cả hai bên: 0 khác. Hạng 1 đổi 3 lượt.
+- **Đo originOfHsmt** (#1534):
+  - HSMT: 207 giống, 2 đổi. Lô lịch sử: 161 giống, 14 đổi.
+  - 14 mục bỏ hẳn nhóm lọc động cơ: dòng G7 chỉ của đầu phát / BĐK / ATS.
+  - 2 mục chuyển sang nhóm của động cơ: IB2600309163 g7eu → g7; IB2500386455 g7eu → g7.
+- **Top 30 #1534**: 1.043 lượt y hệt, 14 lượt đổi (12 gói), 100 % ở gói có nhóm đổi. Điểm chỉ khác ở các lượt đó (nhóm có cộng điểm). Hạng 1 đổi 6 lượt.
+- **Check:** trên 22 Gợi ý cấu hình đã lưu, cả câu đồng bộ lẫn nhóm đều y hệt ở cả hai PR → `check` không đổi.
+- **Test:** #1529 có 2.797 test, 0 lỗi; #1534 có 2.815 test, 0 lỗi. Test mới đỏ trên main. CI của #1529 xanh.
+- **Quét nhóm nước khác nhau giữa động cơ và đầu phát** (bảng G): 5 gói. Main đọc sai 1 gói (IB2600309163, nay sửa ở #1534). 1 gói nhiều cỡ (IB2500280002) chưa sửa (câu 1). 3 gói đọc đúng: IB2300191244 và IB2600448676 không lọc, vì dòng ghi "tương đương" / ASIA không phải luật; IB2500573995 lọc G20 + EU, đúng theo dòng động cơ rộng nhất.
+- **Web:** không tự đọc nhóm nước của HSMT, chỉ có ô chọn "Tất cả / Trung Quốc / G7 / G20 / Khác"; "Tất cả" thì bot theo HSMT (`originOfHsmt`).
 
 **Câu cần Khoa quyết**
-1. **Mỗi bộ phận một dòng riêng** (bảng C, 16 gói). Ví dụ IB2500372309: "Động cơ: Nhãn hiệu, kiểu, dung tích: Nhãn hiệu đồng bộ cùng hãng sản xuất máy phát điện" ‖ "Đầu phát: Nhãn hiệu, loại: Nhãn hiệu đồng bộ cùng hãng sản xuất máy phát điện".
-   - PR giữ luật 18/11: tính từng vế, nên không đòi. Trước đây main ghép dòng kề ở 10 lô, nay 10 lô đó không còn yêu cầu.
-   - Đề xuất: GHÉP các dòng của cùng một tổ máy thành một yêu cầu (đúng ý HSMT). Làm ở PR riêng, đo lại top 30.
-2. **IB2400120387**: "Máy phát điện và động cơ được sản xuất đồng bộ cùng một hãng sản xuất/thương hiệu". Code không coi "máy phát điện" là đầu phát, nên câu chỉ còn 1 bộ phận → không đòi. Đề xuất: giữ như vậy (không đoán).
-3. **Ba câu PR giữ như main (không đòi), không đoán:**
-   - IB2400446772: "…được thiết kế và bảo hành bởi 1 nhà sản xuất" (danh sách có "phụ tùng").
-   - IB2400030643: "…do hãng sản xuất máy phát điện thiết kế và lắp đặt đồng bộ".
-   - IB2600573539: "Tổ máy được nhà sản xuất tổ máy thiết kế, lắp ráp đồng bộ … (động cơ, đầu phát, bộ điều khiển, …)".
-   - Đề xuất: không đòi cả ba (chủ ngữ là tổ máy, hoặc động từ "bảo hành / lắp đặt" không nói ai làm bộ phận).
+1. **Gói nhiều cỡ, mỗi cỡ một nhóm** (IB2500280002): "Máy 15 kVA: Động cơ … xuất xứ thương hiệu thuộc nhóm nước EU; G7" và "Máy 11 kVA: Động cơ … nhóm nước EU; G7, G20". Hiện cả hai cỡ lọc theo G20 + EU. Đề xuất: việc riêng, đọc nhóm theo từng cỡ (`minsForSize`).
+2. **IB2400120387**: "Máy phát điện và động cơ được sản xuất đồng bộ cùng một hãng sản xuất/thương hiệu". Code không coi "máy phát điện" là đầu phát → không đòi. Đề xuất: giữ (không đoán).
+3. **Giữ không đòi (như main) cho các câu nghi** IB2400446772 ("thiết kế và bảo hành bởi 1 nhà sản xuất"), IB2400030643 ("thiết kế và lắp đặt"), IB2600573539 (chủ ngữ là tổ máy), và tiêu chí chấm điểm IB2600126365 / IB2600304011 ("15 điểm: … cùng hãng với tổ máy"). Đề xuất: giữ.
 
 ## 1. Luật trước khi sửa (main 6db52814)
-- Mỗi chữ "cùng / bởi một / đồng bộ thương hiệu" lấy cửa sổ ghép dòng i-1 đến i+3. Câu được cắt từ ". " / " - " / ": " phía trước tới ". " phía sau.
-- Chữ chặn `SYNC_NOT` (ATS, đấu nối, bồn, phụ tùng, hiện hữu…) xét trong ±60 ký tự trên chữ đã ghép. Bộ phận đọc theo `syncListParts` (cắt mảnh ở "," ";").
-- Mỗi dòng chỉ thử chữ "cùng" đầu tiên.
+- **Cửa sổ:** mỗi chữ "cùng / bởi một / đồng bộ thương hiệu" lấy cửa sổ ghép dòng i-1 tới i+3.
+- **Câu:** cắt từ ". " / " - " / ": " phía trước tới ". " phía sau.
+- **Chữ chặn:** `SYNC_NOT` xét trong ±60 ký tự trên chữ đã ghép.
+- **Bộ phận:** theo `syncListParts`.
+- **Lỗi hệ quả:** mỗi dòng chỉ thử chữ "cùng" đầu tiên; dòng một bộ phận ăn bộ phận của dòng kề.
 
-## 2. Sửa (web/bidprice.js, một hàm)
-- (a) **Dòng "Nhãn: giá trị" (`SYNC_ROW`) là một vế.** Cửa sổ không đi qua đầu dòng của mục khác. Không lùi về dòng trước khi cả dòng này và dòng trước đều là đầu mục. Trong dòng đầu mục, " - " là một phần của nhãn ("Động cơ - xuất xứ, thương hiệu:"), không phải gạch đầu dòng.
-- (b) **Chữ chặn chỉ xét trong câu** (`seg`) của chữ "cùng". "ATS" đứng sau "," hoặc "và" là một mục của danh sách thì không chặn.
-- (c) **Ranh giới vế câu:**
-  - mảnh sau ";" đứng sau chữ "cùng" là vế khác;
+## 2. Sửa trong #1529 (một hàm, web/bidprice.js)
+- **(a) Vế câu:** mỗi dòng "Nhãn: giá trị" (`SYNC_ROW`) là một vế. Cửa sổ không đi qua đầu mục khác. Trong dòng đầu mục, " - " là một phần của nhãn.
+- **(b) Chữ chặn** chỉ xét trong câu (`seg`) của chữ "cùng". "ATS" là một mục của danh sách thì không chặn.
+- **(c) Ranh giới:**
+  - mảnh sau ";" (đứng sau chữ "cùng") là vế khác;
   - "..." không là hết câu;
-  - " - " đứng sau là mục kế tiếp;
+  - " - " phía sau là mục kế;
   - mọi chữ "cùng" của dòng đều được thử.
-- (d) **Không đòi:**
-  - `SYNC_CHOICE` "một trong N tổ hợp / yêu cầu / phương án…" (xét cả 3 dòng trên);
-  - `SYNC_OR` "… hoặc (là) cấu hình / tổ hợp";
-  - `SYNC_IF` / `SYNC_THEN` "Đối với máy phát điện có … / trong trường hợp / nếu …" và "…: (cần cung cấp) CO".
-- (e) **Đọc thêm:**
+- **(d) Không đòi:**
+  - `SYNC_CHOICE` ("một trong N tổ hợp / yêu cầu / phương án", xét cả 3 dòng trên);
+  - `SYNC_OR` ("… hoặc (là) cấu hình");
+  - `SYNC_IF` / `SYNC_THEN` ("Đối với máy phát điện có … / trong trường hợp / nếu", "…: (cần cung cấp) CO").
+- **(e) Đọc thêm:**
   - "cùng 01 / 1 / 01 (một)", "cùng với (nhãn hiệu…)";
   - "(từ|bởi|do) (cùng) một / 01 hãng / nhà sản xuất";
   - "(do|bởi|được) hãng / nhà sản xuất tổ máy / máy phát (điện) sản xuất / chế tạo";
   - BĐK nhận "bộ phận giám sát (,) điều khiển".
-- Ghi bẫy vào `suppliers/CLAUDE.md` (mục Đồng bộ thương hiệu).
+- **(f) Ghép dòng (Khoa 12/12)**, sau lượt quét, chỉ khi không vế nào nêu ≥ 2 bộ phận:
+  - mỗi dòng chỉ một bộ phận, và đòi cùng hãng TỔ MÁY (`SYNC_GENSET` sau chữ "cùng");
+  - cùng một tổ máy (`SYNC_UNIT`: tiêu đề đầu dòng gần nhất "Máy 15 kVA", "Tổ máy 650kVA", "Phần A", "Hạng mục 2"; hai cỡ không ghép);
+  - không phải tiêu chí chấm điểm (`SYNC_SCORE`, "N điểm" trong ±3 dòng);
+  - kết quả: `{ need = số bộ phận, parts, quote = dòng đầu, text = các vế nối " ‖ ", rows }`.
+  - Nhóm nước của từng dòng KHÔNG ghép (xem #1534).
+- **CLAUDE.md:** ghi bẫy ở `suppliers/CLAUDE.md` (mục Đồng bộ thương hiệu).
 
 ## 3. Kết quả theo nhóm lỗi đã biết (báo cáo #1525)
 - **SAI 13:**
-  - 236144, 278731, 335255 (vỏ cách âm / BĐK một dòng), 416364 (Khoa 18/11), 287209 + 511196 (câu lựa chọn), 450087 + 450900 (vế sau ";") → không đòi.
-  - 489270, 177769 → 3/3, câu thật của gói.
-  - 364714, 372309, 473200 → không đòi. Báo cáo #1525 ghi "chỉ một bộ phận", nhưng thật ra mỗi bộ phận có dòng riêng (câu 1).
+  - không đòi: 236144, 278731, 335255, 416364, 287209, 511196, 450087, 450900;
+  - 3/3, câu thật: 489270, 177769;
+  - ghép đúng bộ phận: 364714 2/2, 372309 3/3, 473200 2/2 đầu phát + BĐK.
 - **DƯ 5:**
-  - 484488, 606080 → 2/2 động cơ + đầu phát.
-  - 440257, 459891 → 3/3, câu thật.
-  - 120387 → không đòi (câu 2).
+  - 2/2: 484488, 606080;
+  - 3/3, câu thật: 440257, 459891;
+  - không đòi: 120387 (câu 2).
 - **NGHI 9:**
-  - 164837, 186078, 355977, 280002, 405459, 570880, 184587 → không đòi (mỗi bộ phận một dòng, câu 1).
-  - 494037, 189560 → không đòi (chỉ dòng đầu phát có câu, BĐK trước đây lấy từ dòng kề).
+  - ghép: 164837 3/3, 186078 2/2, 355977 2/2, 280002 2/2 (dòng máy 11 kVA), 405459 2/2 đầu phát + BĐK, 570880 2/2, 184587 3/3;
+  - không đòi (chỉ dòng đầu phát có câu): 494037, 189560.
 - **SÓT 18:**
-  - Chữ chặn ở dòng kề: 6 / 6 đọc được.
-  - Chữ chặn trong câu: 3 / 4 đọc được (446772 giữ, câu 3).
-  - "cùng 01": 2 / 2 đọc được.
-  - Mỗi bộ phận một dòng: 5 / 6 vẫn không đòi; 194231 → 3/3 nhờ câu thật "phải do một hãng duy nhất sản xuất".
-- **Nhóm tìm thêm khi đo trên mọi chữ:**
-  - "..." (7 lô, 3 HSMT);
-  - "do một hãng" (6 lô, 4 HSMT);
-  - "cùng với nhãn hiệu đầu phát" (6 lô, 3 HSMT);
-  - mục kế "- Hoà đồng bộ … hiện hữu" / "2 Tủ ats" (HSMT);
-  - câu điều kiện CO (IB2300020482, 349583, 386535, 2400588970: main không đòi, nhánh không đòi; chỉ bản nháp giữa chừng mới đòi, đã chặn).
+  - chữ chặn dòng kề: 6/6 đọc được;
+  - chữ chặn trong câu: 3/4 đọc được (446772 giữ, câu 3);
+  - "cùng 01": 2/2;
+  - mỗi bộ phận một dòng: 6/6 ghép (194231 đọc câu thật 3/3).
+- **Nhóm tìm thêm:** "..." (7 lô, 3 HSMT), "do một hãng" (6 lô, 4 HSMT), "cùng với nhãn hiệu đầu phát" (6 lô, 3 HSMT), mục kế "- Hoà đồng bộ … hiện hữu" / "2 Tủ ats".
 
 ## 4. Còn sót (bảng D)
-- **PDF hai cột:** nhãn chen giữa câu, hoặc " - " cắt danh sách.
-  - IB2400367420 (gói cấm OEM), IB2400339967, IB2500039578, IB2500056085, IB2400313213. Lô lịch sử của các gói này đều đọc đủ.
-  - Gợi ý cấu hình đọc chữ HSMT, nên ở các gói này `check` vẫn không có yêu cầu. Chưa sửa: muốn đọc thì phải ghép cột theo vị trí ký tự, là việc riêng.
-- **OCR / chữ rỗng:** IB2400155713 ("Đông cơ"), IB2300188511 (bản scan), IB2400043707 (bảng dàn một dòng dài).
-- **"bộ phận điều khiển"** (không có "giám sát"): IB2300194512, 230061 vẫn ra 2/2. Test cũ khoá 2/2; đổi thì đổi gói đang đọc.
+- **PDF hai cột:** IB2400367420 (cấm OEM), IB2400339967, IB2500039578, IB2500056085, IB2400313213. Lô lịch sử của các gói này đọc đủ. Muốn đọc cần ghép cột theo vị trí ký tự: việc riêng.
+- **OCR / chữ rỗng:** IB2400155713, IB2300188511, IB2400043707.
+- **IB2200063776:** "Cùng được sản xuất bởi nhà sản xuất tổ máy" không khớp chữ nào.
+- **"bộ phận điều khiển"** (không có "giám sát"): IB2300194512, 230061 vẫn ra 2/2.
 
-## 5. Tệp
-- `sua-brandsyncof.tsv`:
-  - A = 81 mục đổi (nguồn, trước / sau, nhóm, lý do, đánh giá, câu nguyên văn trước / sau);
-  - B = 43 lượt top 30 đổi (sync trước / sau, hạng 1, số dòng vào / ra / đổi hạng);
-  - C = mỗi bộ phận một dòng (câu từng dòng);
-  - D = còn sót / giữ như main.
-- Script ở scratchpad phiên (không commit): `dl.mjs` (tải qua API, proxy gắn token), `corpus.mjs`, `ab.mjs`, `miss.mjs`, `perpart.mjs`, `cmp.mjs`, `gen.mjs`.
+## 5. Ghép dòng: kiểm cả hai phía (bảng C)
+- **Phạm vi:** 25 mục (10 HSMT + 15 lô) đọc bằng cách ghép. Mỗi mục có các dòng đã ghép, và chỉ ghép bộ phận mà dòng của nó nêu.
+- **Lô main đã ghép dòng kề** nay đúng bộ phận hơn:
+  - 405459: 3/3 → 2/2, chỉ đầu phát + BĐK có dòng;
+  - 473200: động cơ → BĐK;
+  - 570880: BĐK → động cơ.
+- **HSMT** không có tiêu đề cỡ máy đầu dòng thì mọi dòng tính một tổ máy. Gói nhiều cỡ trong HSMT chưa tách được, trong khi lô lịch sử có tiêu đề cỡ nên tách đúng (IB2500280002).
+
+## 6. Nhóm nước theo bộ phận (#1534; bảng E, F, G)
+- **Main:**
+  - `originOfHsmt` lấy nhóm rộng nhất trong các dòng bộ phận.
+  - Dòng chỉ của đầu phát / BĐK chỉ bị bỏ khi dòng KHÔNG có chữ "thương hiệu / tổ máy / máy phát điện". Vì vậy "4.2 Thương hiệu bộ điều khiển: EU/G7" và "Đầu phát: Thương hiệu G7" thành nhóm lọc động cơ.
+  - `madeChecks` (chấm) đọc nhóm theo từng yêu cầu của bộ phận: đúng theo bộ phận.
+  - `altNeedOf` (đầu phát theo tờ hãng): theo yêu cầu đầu phát.
+- **Sửa:** `partOfGroupLine` chọn bộ phận được nêu gần nhất trước chữ G7 / G20. Nhãn có nêu động cơ thì là của động cơ. Đầu phát / BĐK thì không tính vào nhóm lọc động cơ.
+- **Test** (`xuat-xu-tung-bo-phan.test.mjs`):
+  - cùng điều kiện → một yêu cầu;
+  - G7 / G20 → hai yêu cầu (động cơ g7, đầu phát giữ dòng G20 riêng ở `partOriginOfHsmt`);
+  - gói có cả hai: câu cùng hãng ghép ở #1529, nhóm tách theo bộ phận.
+
+## 7. Tệp
+- **`sua-brandsyncof.tsv`:**
+  - A = 93 mục brandSyncOf đổi (nguồn, trước / sau, nhóm, lý do, đánh giá, câu nguyên văn trước / sau);
+  - B = 38 lượt top 30 đổi của #1529;
+  - C = 25 mục ghép dòng;
+  - D = còn sót / giữ như main;
+  - E = 16 mục `originOfHsmt` đổi (#1534);
+  - F = 14 lượt top 30 đổi của #1534;
+  - G = quét gói động cơ ≠ đầu phát.
+- **Script:** ở scratchpad phiên, không commit: `dl.mjs`, `corpus.mjs`, `ab.mjs`, `ab-origin.mjs`, `miss.mjs`, `xuatxu.mjs`, `cmp.mjs`, `cmp2.mjs`, `gen.mjs`.
