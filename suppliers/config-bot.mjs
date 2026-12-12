@@ -1754,6 +1754,22 @@ export function freqSilentOf(text) {
   const t = freqText(text);
   return !/\b(?:50|60)\s?(?:hz|hertz)\b/i.test(t) && ![...t.matchAll(FREQ_PAIR)].some((m) => /hz|hertz/i.test(m[0]));
 }
+// Câu cấm tổ máy lắp ráp OEM (goi-y-oem-dong-bo, Khoa duyệt 12/12/2026; IB2400367420 "tổ máy lắp ráp OEM không được chấp nhận",
+// IB2600395994 "không chấp nhận lắp ráp dạng OEM"). Chỉ câu CẤM: "chứng nhận OEM", "thương hiệu của nhà tổ hợp chính thức (OEM)",
+// "phụ tùng OEM" không phải. → { quote: dòng nguyên văn } hoặc null. `candidates` xếp sau dòng mà NCC không phải hãng của động cơ.
+const OEM_BAN = [
+  /(?:tổ\s*máy\s*(?:phát\s*điện\s*)?lắp\s*ráp(?:\s*(?:dạng|kiểu|theo)?\s*OEM)?|lắp\s*ráp\s*(?:dạng|kiểu|theo)?\s*OEM|\bOEM\s*(?:assembl\w*|lắp\s*ráp))\s*(?:là\s*|sẽ\s*)?(?:không|ko)\s*(?:được\s*)?(?:chấp\s*nhận|chấp\s*thuận)/iu,
+  /(?:không|ko)\s*(?:được\s*)?(?:chấp\s*nhận|chấp\s*thuận|chào)\s*(?:các\s*)?(?:tổ\s*máy\s*(?:phát\s*điện\s*)?)?(?:lắp\s*ráp\s*(?:dạng|kiểu|theo)?\s*OEM|\bOEM\b|tổ\s*máy\s*lắp\s*ráp)/iu,
+];
+export function oemBanOf(text) {
+  for (const l of String(text || "").normalize("NFC").split(/\n/)) {
+    if (!OEM_BAN.some((re) => re.test(l))) continue;
+    // `clause`: vế câu (cắt ở ";") có chữ cấm, để ghi chú của dòng ứng viên không cắt mất nó.
+    const clause = l.split(";").find((p) => OEM_BAN.some((re) => re.test(p)))?.trim() || l.trim();
+    return { quote: l.trim(), clause };
+  }
+  return null;
+}
 export function hintsOf(text, extra = "", sizing = null) {
   const t = `${technicalPart(text)}\n${String(extra ?? "").normalize("NFC")}`;
   const names = (list) => list.filter(([re]) => re.test(t)).map(([, n]) => n);
@@ -1764,11 +1780,11 @@ export function hintsOf(text, extra = "", sizing = null) {
   // (E-TVCS → Kubota) → only that make (rule 1, candidates / check / rankConfigs); written with "hoặc tương đương" → that
   // make counts as named (points, no filter: Khoa câu 3); a controller term (PowerCommand, EMCP…) → that controller,
   // the engine make untouched (rule 5).
-  const trait = ET.filterOf(t);
+  const trait = ET.filterOf(t), oemBan = oemBanOf(t);
   const engineMakes = names(CAT.ENGINE_BRANDS);
   for (const m of [trait.engineMake, ...trait.unused.filter((u) => u.equivalent && u.at === "engine").map((u) => u.makeName)]) if (m && !engineMakes.includes(m)) engineMakes.push(m);
   return { engineMakes, trait, altMakes: names(CAT.ALT_BRANDS), ctrlMakes: ctrl, ctrlModels: CAT.controllersIn(t).filter((c) => c.model).map((c) => CAT.keyOf(c.model)),
-    freq: freqOfHsmt(t), ...(freqSilentOf(t) ? { freqSilent: true } : {}), phase: phaseOf(t), cylLayout: cylLayoutOf(t), fuel: fuelOfHsmt(technicalPart(text)).fuel, madeRule: partOriginOfHsmt(text), ...squashTokens(t), ...engineMins(t), ...comprOf(t), ...(sized ? { multiSize: true, ...sized.mins } : {}), ...(sized?.note ? { sizeNote: sized.note } : {}) };
+    freq: freqOfHsmt(t), ...(freqSilentOf(t) ? { freqSilent: true } : {}), ...(oemBan ? { oemBan } : {}), phase: phaseOf(t), cylLayout: cylLayoutOf(t), fuel: fuelOfHsmt(technicalPart(text)).fuel, madeRule: partOriginOfHsmt(text), ...squashTokens(t), ...engineMins(t), ...comprOf(t), ...(sized ? { multiSize: true, ...sized.mins } : {}), ...(sized?.note ? { sizeNote: sized.note } : {}) };
 }
 // The engine minimums the HSMT states ("Dung tích xy lanh ≥ 11,05 L", "Tối thiểu 06 xi lanh"), one value each: a tender
 // of several gensets that gives two values is left alone. candidates() ranks an engine a source shows below them lower
@@ -2834,6 +2850,10 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // Tần số của CHÍNH dòng (ô tần số, cột tốc độ, tên kaihua "-60"), không theo NCC khác.
       const silent60 = !!hints.freqSilent && (hzOfRow(u) || hzOfName(u) || hzOfCode(e)) === 60;
       if (silent60) why.push("máy 60 Hz, HSMT không nêu tần số (mặc định 50 Hz): xếp sau");
+      // Đồng bộ thương hiệu / cấm tổ máy lắp ráp OEM (syncRowVerdict): dòng không đạt xếp sau, không loại.
+      const sv = syncRowVerdict(sync, hints.oemBan, { e, a, s, ctl: rowCtrl, altAsk: !!altAsk });
+      why.push(...sv.why);
+      const syncOff = sv.off;
       const byTwin = (ruled.includes("cyl") && !srcOf.cyl?.std && borrowed.some((f) => f.key === "cyl")) || ((ruled.includes("disp") || ruled.includes("maxDisp")) && !srcOf.disp?.std && !srcOf.maxDisp?.std && borrowed.some((f) => f.key === "disp" || f.key === "bore")) || ((hzV?.kind === "makerList" || hzV?.kind === "only50") && twinUses.some(hzOfRow));
       if (byTwin) why.push(`có dùng số của mã ${caretTwin(e.key)} (mã cùng gốc, khác dấu "^")`);
       if (cap && cap.rating !== "standby" && isEspCode(e)) { score -= 600; ruled.push("esp"); why.push(`mã "^": tờ hãng ghi chủ yếu cho dự phòng (ESP), HSMT đòi công suất liên tục`); }
@@ -2860,7 +2880,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const cnPlant = !placed && !madeOut && (origin === "g7" || origin === "g7eu") ? chinaPlantInRow(e, u) : null;
       if (cnPlant) { score -= 600; ruled.push("made"); why.push(`NCC ghi động cơ sản xuất tại Trung Quốc («${cnPlant.cell}»), HSMT đòi ${GROUP_NAME[origin]}`); }
       if (ruled.length && !isNamed) { dropped.push({ e, u, ruled, why, src: srcOf, ...(NORM ? { normSkip } : {}) }); continue; }
-      rows.push({ e, u, a, score, why, offers, rowCtrl, named: isNamed, maker, ruled, fuelOver, fuelNoLoad, ...(silent60 ? { silent60 } : {}), ...(hzV?.ask ? { freqAsk: hzV.kind } : {}), ...(altAsk ? { altAsk } : {}), ...(Object.keys(made).length ? { made } : {}), ...(NORM ? { normSkip } : {}) });
+      rows.push({ e, u, a, score, why, offers, rowCtrl, named: isNamed, maker, ruled, fuelOver, fuelNoLoad, ...(silent60 ? { silent60 } : {}), ...(syncOff ? { syncOff } : {}), ...(hzV?.ask ? { freqAsk: hzV.kind } : {}), ...(altAsk ? { altAsk } : {}), ...(Object.keys(made).length ? { made } : {}), ...(NORM ? { normSkip } : {}) });
     }
   }
   // The prime output (standby ÷ 1.1 when only that is given), in steps of 5% above the HSMT's size; a row below the
@@ -2881,7 +2901,8 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
   // Hash of the row's identity (choiceKey), once per row; the last two keys only break a hash collision.
   const hashes = new WeakMap(), hashOf = (r) => { let h = hashes.get(r); if (h === undefined) hashes.set(r, h = fnv1a(choiceKey(r))); return h; };
   // `late` (máy 60 Hz khi HSMT không nêu tần số) đứng đầu MỌI lần xếp, kể cả các lần xếp theo `gap` trước và hạng ghim của luật B.
-  const late = (x, y) => (x.silent60 ? 1 : 0) - (y.silent60 ? 1 : 0);
+  // Trái câu đồng bộ thương hiệu / cấm OEM (`syncOff`, yêu cầu chính) xếp sau cả máy 60 Hz.
+  const tier = (r) => (r.syncOff ? 2 : 0) + (r.silent60 ? 1 : 0), late = (x, y) => tier(x) - tier(y);
   const rowOrder = (x, y) => late(x, y) || y.score - x.score || gap(x) - gap(y) || hashOf(x) - hashOf(y) || cmpStr(choiceKey(x), choiceKey(y)) || cmpStr(String(x.u.other || ""), String(y.u.other || ""));
   rows.sort(rowOrder);
   // Chọn dòng hai lần khi luật B bật (Khoa 20/11/2026, đo cloud: B đẩy cả dòng hạng 1 cũ khỏi 30 dòng): `choose(false)` là
@@ -2930,7 +2951,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
   // China with two rows each (Jet-Power, Bobig, Wintpower) and none to Rehlko, FG Wilson or Cummins at 300 kVA.
   if (sync) {
     const order = (x, y) => late(x, y) || gap(x) - gap(y) || rowOrder(x, y), bySup = new Map();
-    for (const r of rows.filter((r) => r.maker && r.score > 0).sort(order)) {
+    for (const r of rows.filter((r) => r.maker && r.score > 0 && !r.syncOff).sort(order)) {
       const list = bySup.get(r.u.supplierId) || [];
       if (list.length < SYNC_PER_SUPPLIER && !list.some((x) => x.e.key === r.e.key)) bySup.set(r.u.supplierId, [...list, r]);
     }
@@ -2943,7 +2964,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
   // more datasheet figures and would otherwise fill the rows. Not when the HSMT names an engine make or model.
   // Luật B cũng áp ở đây (Khoa 20/11/2026 "áp luôn cho các hãng trung quốc"): trong 12 chỗ, mỗi hãng TQ chia cho các
   // model của nó trước (SDEC SC9D340D2 từng chiếm 3 chỗ).
-  if (patches && origin === "all" && !hints.engineMakes.length && !rows.some((r) => r.named)) pick(rows.filter((r) => CAT.originOf(r.e) === "cn"), Math.min(CN_ROWS, max), { models: true });
+  if (patches && origin === "all" && !hints.engineMakes.length && !rows.some((r) => r.named)) pick(rows.filter((r) => CAT.originOf(r.e) === "cn" && !r.syncOff), Math.min(CN_ROWS, max), { models: true });
   // G7 / G20 asked, no make named (Khoa, 2026-11-11, IB2600603983): every make of the group with a fitting row keeps
   // MAKE_ROWS rows of different engines, best make first. Cummins and Perkins have the most datasheet figures and filled
   // the 30 rows; Baudouin 6M31G825/5 (750 kVA prime, offered by four suppliers) stood 361st. A row the HSMT rules out
@@ -2952,7 +2973,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
     const byMake = new Map();
     for (const r of rows) {
       const m = makeGroup(realMake(r.e).split(" / ")[0]);
-      if (m && r.score > 0) byMake.set(m, [...(byMake.get(m) || []), r]);
+      if (m && r.score > 0 && !r.syncOff) byMake.set(m, [...(byMake.get(m) || []), r]);
     }
     // Within a make, the size nearest the HSMT's first (gap, in steps of 5%), then the score: Baudouin's 12M26G900/5
     // (815 kVA) had more figures than 6M31G825/5 (750 kVA) for 700 kVA.
@@ -6985,6 +7006,39 @@ export function syncCheck(sync, fam, makers = [], models = {}) {
     return { ...out, status: "not_met", note: `Code ghi: tổ máy do ${who} làm, chỉ ${byMaker.n}/${parts.length} bộ phận là của hãng tổ máy${best >= need ? `; cần tổ máy do chính ${top} sản xuất` : ""}.` };
   }
   return { ...out, status: "unclear", note: best >= need ? `Code ghi: ${best} bộ phận cùng hãng ${top}; cần tổ máy do chính ${top} sản xuất (nhà cung cấp trong cấu hình không phải ${top}).` : `Code ghi: chưa rõ hãng của ${parts.filter((p) => !fam[p]).map((p) => SYNC_VI[p]).join(", ")}.` };
+}
+// Một dòng ứng viên trước câu đồng bộ thương hiệu (`sync`, brandSyncOf) và câu cấm tổ máy lắp ráp OEM (`oem`, oemBanOf):
+// goi-y-oem-dong-bo, Khoa duyệt 12/12/2026 (IB2400229394, IB2400367420: welland-power Perkins + Stamford hạng 1). Đánh giá
+// bằng CHÍNH syncCheck của bước chấm: hãng động cơ / đầu phát (catalog đọc, hãng cần xác nhận thì coi là chưa rõ) / bộ điều
+// khiển của dòng (chỉ khi dòng ghi đúng một hãng BĐK), hãng tổ máy = hồ sơ NCC (gensetMakerOf; NCC phân phối không là hãng).
+// Hồ sơ ghi một họ hãng nhưng gensetMakerOf không nhận (NCC đặt tại Trung Quốc mang tên hãng ngoại) thì CHƯA RÕ NCC có phải
+// hãng đó không: không tính NCC là xưởng lắp ráp ("cần xác nhận"). → { off, why[] }: off = không đạt câu nào đó; dòng
+// `off` xếp sau mọi dòng khác (như máy 60 Hz), KHÔNG bị loại, nên danh sách không rỗng khi không dòng nào đạt.
+export function syncRowVerdict(sync, oem, { e, a = null, s = null, ctl = [], altAsk = false } = {}) {
+  if (!sync && !oem) return { off: false, why: [] };
+  const brands = [...new Set((ctl || []).map((c) => c.brand).filter(Boolean))];
+  const fam = {
+    engine: familyOf(e?.make, e?.model) || null,
+    alternator: a && !altAsk ? familyOf(a.make, a.model) || null : null,
+    controller: brands.length === 1 ? familyOf(brands[0], ...(ctl || []).map((c) => c.model).filter(Boolean)) || null : null,
+  };
+  const maker = s && s.role !== "distributor", gm = maker ? gensetMakerOf(s) : null, unsure = maker && !gm && !!supplierFamily(s, true);
+  const who = s?.names?.en || s?.id || "NCC";
+  const out = { off: false, why: [] }, cut = (q) => (q.length > 140 ? `${q.slice(0, 140)}…` : q);
+  if (sync) {
+    const v = syncCheck(sync, fam, maker && !unsure ? [{ name: who, fam: gm }] : []);
+    if (v.status === "not_met") { out.off = true; out.why.push(`trái câu đồng bộ thương hiệu HSMT "${cut(sync.quote)}": ${v.note.replace(/^Code ghi: /, "")} Xếp sau.`); }
+    else if (unsure) out.why.push(`đồng bộ thương hiệu cần xác nhận (hồ sơ ${who} mang tên hãng ${supplierFamily(s, true)}, chưa rõ là chính hãng hay xưởng lắp ráp)`);
+    else if (v.status === "unclear") out.why.push(`đồng bộ thương hiệu cần xác nhận: ${v.note.replace(/^Code ghi: /, "")}`);
+  }
+  if (oem) {
+    const q = `trái câu HSMT "${cut(oem.clause || oem.quote)}"`;
+    if (!maker) out.why.push("tổ máy lắp ráp OEM: cần xác nhận hãng tổ máy (NCC phân phối)");
+    else if (!fam.engine) out.why.push("tổ máy lắp ráp OEM: cần xác nhận (chưa rõ hãng động cơ)");
+    else if (unsure) out.why.push(`tổ máy lắp ráp OEM: cần xác nhận (hồ sơ ${who} mang tên hãng ${supplierFamily(s, true)}, chưa rõ là chính hãng hay xưởng lắp ráp)`);
+    else if (gm !== fam.engine) { out.off = true; out.why.push(`${q}: động cơ hãng ${fam.engine}, ${gm ? `NCC là hãng ${gm}` : `hồ sơ ${who} không ghi là hãng động cơ nào`}: tổ máy lắp ráp. Xếp sau.`); }
+  }
+  return out;
 }
 function noController(c, reqs) {
   const has = !!c.controller?.model && !c.controller.unverified, mine = (x) => x.byCode && (x.item === NO_CONTROLLER || x.item === "Bảng điều khiển của cấu hình");
