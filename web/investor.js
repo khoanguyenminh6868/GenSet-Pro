@@ -1,0 +1,515 @@
+// Màn Chủ đầu tư (Khoa 12/12/2026: "làm luôn 1 màn hình Chủ Đầu Tư, anh cần xem các thông tin chi tiết của Chủ đầu tư").
+// Hai phần:
+//  1. Hàm thuần (GenbidInvestor.build / detail / dupes...): gom gói theo chủ đầu tư và tính số liệu mô tả từ lịch sử thầu
+//     (bidhist, đã tải cho màn Nhà thầu) + gói trong danh sách của trang. Không tải thêm gì. Test: web/test/investor.test.mjs.
+//  2. Màn hình (GenbidInvestor.screen(env)): index.html đưa vào các hàm vẽ / mở của nó (env), tệp này vẽ danh sách + chi tiết.
+// Nguyên tắc (brief điều phối 12/12/2026): không bịa, không suy ra; mỗi số bấm được tới gói nguồn; dưới MIN_N phần thì không
+// hiện tỉ lệ / trung vị / khoảng; chỗ nguồn không có thì ghi không có. Chỉ thống kê mô tả, không khẳng định thông thầu.
+// Gộp tên: CHỈ theo khoá tên đã có (GenbidBidprice.invKeyOf) hoặc cùng MST (investorCode dạng 10 số / 10-3 số). Mã "z…" của
+// muasamcong KHÔNG gộp: đo 12/12/2026 trên 1.623 gói, 9 mã z… dùng chung cho nhiều chi nhánh khác nhau (Vietcombank Bình Tây
+// / Sài Gòn Chợ Lớn, Điện lực Phú Thọ / Thuận An), nên chỉ hiện là gợi ý "có thể cùng chủ đầu tư".
+(function (root) {
+  "use strict";
+  const BP = () => root.GenbidBidprice || {}, CAT = () => root.GenbidCatalog || null;
+  const MIN_N = 3; // ít hơn số phần này: không hiện tỉ lệ, trung vị, khoảng (chỉ liệt kê từng giá trị)
+  const SOON_DAYS = 7; // gói đang mở đóng thầu trong ngần này ngày: "sắp đóng"
+  const RATIO_LO = 0.3, RATIO_HI = 1.02; // giá trúng / giá gói dùng cho thống kê: như compRows của bidprice.js
+  const DAY = 864e5;
+
+  const fold = (v) => String(v ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase();
+  const invKeyOf = (v) => (BP().invKeyOf ? BP().invKeyOf(v) : fold(v).replace(/[^a-z0-9]+/g, " ").trim());
+  const mstOf = (c) => { const s = String(c || "").trim(); return /^\d{10}(-\d{3})?$/.test(s) ? s : ""; };
+  const timeOf = (v) => { const t = v ? Date.parse(v) : NaN; return Number.isFinite(t) ? t : null; };
+  // Năm theo giờ Việt Nam.
+  const yearOf = (iso) => { const t = timeOf(iso); return t == null ? "" : String(new Date(t + 7 * 36e5).getUTCFullYear()); };
+  const PROV_PREFIX = /^(tỉnh|thành\s*phố|tp\.?)\s+/i;
+  // Tỉnh để hiện: cùng cách chọn phần như provinceOf của bidprice.js ("Xã A, Huyện B, Tỉnh C" → C), giữ dấu.
+  function provName(loc) {
+    const parts = String(loc || "").split(/\s*[,;]\s*/).map((x) => x.trim()).filter(Boolean);
+    const p = parts.find((x) => PROV_PREFIX.test(x)) || parts[parts.length - 1] || "";
+    return p.replace(PROV_PREFIX, "").trim();
+  }
+  const provKeyOf = (loc) => (BP().provinceOf ? BP().provinceOf(loc) : invKeyOf(provName(loc)));
+  const median = (xs) => { const a = [...xs].sort((x, y) => x - y), n = a.length; return n ? (n % 2 ? a[(n - 1) / 2] : (a[n / 2 - 1] + a[n / 2]) / 2) : null; };
+  const countBy = (items, keyOf) => {
+    const m = new Map();
+    for (const it of items) for (const k of [].concat(keyOf(it)).filter((x) => x != null && x !== "")) { const e = m.get(k) || { key: k, n: 0, ids: [] }; e.n++; e.ids.push(it.id ?? it.key); m.set(k, e); }
+    return [...m.values()].sort((a, b) => b.n - a.n || String(a.key).localeCompare(String(b.key)));
+  };
+
+  // ---------- Một gói, một phần (lô) ----------
+  // Lý do nhà thầu không trúng / bị loại theo chữ nguồn ghi (thứ tự quyết định: câu "không đánh giá do xếp thứ 3" là xếp hạng).
+  const REASONS = [
+    ["rank", "Không xét tiếp vì xếp hạng sau", /xếp\s*(hạng|thứ)|không\s*(được\s*)?(xem\s*xét|đánh\s*giá)\s*(tiếp|do|vì)|giá\s*(dự\s*thầu\s*)?(sau\s*giảm\s*giá\s*)?cao\s*hơn/i],
+    ["tech", "Không đạt kỹ thuật", /kỹ\s*thuật|E-?HSĐXKT|\bYCKT\b|chương\s*V\b/i],
+    ["cap", "Không đạt năng lực, kinh nghiệm", /năng\s*lực|kinh\s*nghiệm|hợp\s*đồng\s*tương\s*tự|doanh\s*thu|tài\s*chính/i],
+    ["valid", "Hồ sơ không hợp lệ", /hợp\s*lệ|bảo\s*đảm|bảo\s*lãnh|tư\s*cách/i],
+    ["other", "Lý do khác", /[^\s]/],
+  ];
+  const reasonKind = (s) => (REASONS.find(([, , re]) => re.test(String(s || ""))) || REASONS[REASONS.length - 1])[0];
+  // Yêu cầu kỹ thuật hay gặp: đọc ở bản tóm tắt Chương V do bot đọc (bidhist config.text) và cột "xuất xứ yêu cầu" của
+  // dòng hàng (goods.reqOrigin). Chỉ là chữ có mặt, không suy ra.
+  const REQS = [
+    ["g7", "Xuất xứ / thương hiệu G7", /(?<![\p{L}\p{N}])G\s*7(?![\p{L}\p{N}])/iu],
+    ["eu", "Châu Âu / EU", /(?:[cC]hâu|CHÂU)\s*(?:[âÂ]u|ÂU)|(?<![\p{L}\p{N}])(?:EU|E\.U\.|Europe(?:an)?|EUROPE)(?![\p{L}\p{N}])/u],
+    ["cn", "Nêu Trung Quốc", /trung\s*qu[ốô]c|(?<![\p{L}])china(?![\p{L}])/iu],
+    ["vn", "Nêu Việt Nam (xuất xứ)", /xuất\s*xứ[^.;\n]{0,40}việt\s*nam|việt\s*nam[^.;\n]{0,20}xuất\s*xứ/iu],
+  ];
+
+  function lotRowsOf(key, d, ownTax) {
+    const B = BP(), lots = d?.lots || [], multi = lots.length > 1, genset = B.isGensetName ? B.isGensetName(d.bidName) : true;
+    return lots.map((lot, i) => {
+      const bs = lot.bidders || [], name = (multi && lot.lotName) || d.bidName || "";
+      const price = Number(lot.price ?? (multi ? null : d.estimatedPrice)) || null;
+      const w = bs.find((b) => b.won), wp = w ? Number(w.winPrice ?? (B.bdPrice ? B.bdPrice(w) : w.bidPrice)) || null : null;
+      const supply = !B.bidKind || B.bidKind(name) === "supply";
+      const raw = price > 0 && wp > 0 ? wp / price : null;
+      const goods = B.lotGoods ? B.lotGoods(lot) : lot.goods || [];
+      const kva = (B.kvaOf && (B.kvaOf(lot.lotName) || (multi ? null : B.kvaOf(d.bidName)))) || (B.cfgKva ? B.cfgKva(d, multi) : null) || null;
+      let perKva = null, units = null;
+      if (wp && genset && supply && B.setsOf && B.unitsOf) {
+        const sets = B.setsOf(goods, wp);
+        units = B.unitsOf(name, goods, wp);
+        perKva = sets.unsized ? null : sets.kva ? wp / sets.kva : kva ? wp / (kva * (units || 1)) : null;
+      }
+      const tax = (b) => (B.taxKey ? B.taxKey(b) : String(b.taxCode || "").replace(/\D/g, "") || String(b.name || "").trim().toUpperCase());
+      const own = ownTax ? bs.filter((b) => String(b.taxCode || "").replace(/\D/g, "") === ownTax) : [];
+      // Hàng trúng: chỉ dòng là tổ máy (wonSetRow), hãng / nhãn hiệu / mã / xuất xứ như nguồn ghi; động cơ / đầu phát / bộ điều
+      // khiển đọc từ ô cấu hình bằng catalog.js partsIn (như màn Nhà thầu).
+      const sets = w ? goods.filter((g) => (B.wonSetRow ? B.wonSetRow(g) : true)).map((g) => {
+        const parts = CAT()?.partsIn ? CAT().partsIn([g.code, g.desc].filter(Boolean).join(" | ")) : [];
+        const part = (k) => { const p = parts.find((x) => x.kind === k); return p ? { make: p.make || "", model: p.model || "" } : null; };
+        return { name: g.name || "", maker: String(g.maker || "").trim(), label: String(g.label || "").trim(), code: String(g.code || "").trim(), origin: String(g.origin || "").trim(), qty: g.qty ?? null,
+          engine: part("engine"), alternator: part("alternator"), controller: part("controller") };
+      }) : [];
+      return {
+        id: `${key}|${i}`, key, i, lotNo: lot.lotNo || "", lotName: multi ? lot.lotName || "" : "", multi, name, price, wp, nb: bs.length, supply, genset,
+        ratioRaw: raw, ratio: raw && raw >= RATIO_LO && raw <= RATIO_HI && genset && supply ? raw : null, kva, units, perKva,
+        winner: w ? { name: w.name || "", id: tax(w), venture: w.venture || "" } : null,
+        bidders: bs.map((b) => ({ name: b.name || "", id: tax(b), price: Number(B.bdPrice ? B.bdPrice(b) : b.bidPrice) || null, won: !!b.won, reason: String(b.reason || "").trim() })),
+        reqOrigins: (lot.goods || []).map((g) => String(g.reqOrigin || "").trim()).filter(Boolean),
+        sets, own: own.length ? { won: own.some((b) => b.won) } : null, final: !!d.final,
+      };
+    });
+  }
+
+  // t: một gói của trang ({ _key, notifyNo, bidName, investorName, location, publicDate, bidCloseDate, estimatedPrice, bidForm,
+  // field, open, cancelled }); d: bidhist/<key> (có thể không có).
+  function tenderOf(t, d, ownTax) {
+    const key = t?._key || t?.notifyNo || d?.notifyNo;
+    const loc = t?.location || d?.location || "";
+    const lots = d ? lotRowsOf(key, d, ownTax) : [];
+    const cfg = String(d?.config?.text || "");
+    return {
+      key, notifyNo: t?.notifyNo || d?.notifyNo || key, bidName: t?.bidName || d?.bidName || "", inv: String(t?.investorName || d?.investorName || "").trim(),
+      code: String(d?.investorCode || t?.investorCode || "").trim(), loc, prov: provName(loc), provKey: provKeyOf(loc),
+      proc: String(d?.procuringEntityName || t?.procuringEntityName || "").trim(),
+      pub: t?.publicDate || d?.publicDate || "", close: t?.bidCloseDate || d?.bidCloseDate || "", opened: d?.openedAt || "",
+      price: Number(t?.estimatedPrice ?? d?.estimatedPrice) || null, form: t?.bidForm || d?.bidForm || "", field: t?.field || d?.field || "",
+      open: !!t?.open, cancelled: !!t?.cancelled || d?.status === "DHTBMT", hist: !!d, final: !!d?.final, url: d?.url || t?.sourceUrl || "",
+      cfg, cfgSrc: String(d?.config?.src || ""), lots,
+    };
+  }
+
+  // ---------- Gom theo chủ đầu tư ----------
+  // tenders: gói của trang (allTenders, không có dự án); docs: histDocs() (bidhist máy phát + bidders/<key> của gói theo dõi).
+  // Gói chỉ có trong docs cũng được tính, khi là gói máy phát (isGensetName, như màn Nhà thầu); gói của danh sách trang đã là
+  // gói máy phát (bot lọc khi lấy, Khoa thêm tay) nên không lọc lại, để bấm tên chủ đầu tư ở gói nào cũng ra trang.
+  function build(tenders, docs, { ownTax = "", now = Date.now() } = {}) {
+    const B = BP(), isG = B.isGensetName || (() => true), byKey = new Map();
+    for (const t of tenders || []) { const k = t._key || t.notifyNo; if (k) byKey.set(k, t); }
+    for (const [k, d] of Object.entries(docs || {})) if (!byKey.has(k) && isG(d.bidName)) byKey.set(k, { _key: k, notifyNo: d.notifyNo || k, bidName: d.bidName });
+    const rows = [...byKey.entries()].map(([k, t]) => tenderOf({ ...t, _key: k }, docs?.[k], ownTax)).filter((r) => r.inv || r.code);
+    // Hợp nhất: cùng khoá tên, hoặc cùng MST.
+    const parent = new Map(), find = (x) => { while (parent.get(x) !== x) { parent.set(x, parent.get(parent.get(x))); x = parent.get(x); } return x; };
+    const node = (x) => { if (!parent.has(x)) parent.set(x, x); return x; }, join = (a, b) => { a = find(node(a)); b = find(node(b)); if (a !== b) parent.set(b, a); };
+    for (const r of rows) {
+      const a = r.inv ? "n:" + invKeyOf(r.inv) : "t:" + r.key; node(a);
+      if (mstOf(r.code)) join(a, "m:" + mstOf(r.code));
+    }
+    const groups = new Map();
+    for (const r of rows) { const g = find(r.inv ? "n:" + invKeyOf(r.inv) : "t:" + r.key); (groups.get(g) || groups.set(g, []).get(g)).push(r); }
+    const list = [...groups.values()].map((ts) => summaryOf(ts, now));
+    const byName = new Map();
+    for (const g of list) for (const n of g.names) byName.set(invKeyOf(n.name), g);
+    return { list, find: (name) => byName.get(invKeyOf(name)) || null, now };
+  }
+  const tenderAt = (r) => r.close || r.opened || r.pub || "";
+  function summaryOf(ts, now) {
+    ts = [...ts].sort((a, b) => String(b.pub || tenderAt(b)).localeCompare(String(a.pub || tenderAt(a))) || String(b.key).localeCompare(String(a.key)));
+    const names = countBy(ts, (r) => r.inv).map((x) => ({ name: x.key, n: x.n, ids: x.ids }));
+    // Tên hiện: cách viết nhiều gói nhất; bằng nhau thì cách viết của gói mới nhất.
+    const latest = new Map(ts.map((r, i) => [r.inv, i]).reverse());
+    names.sort((a, b) => b.n - a.n || (latest.get(a.name) ?? 0) - (latest.get(b.name) ?? 0));
+    const lots = ts.flatMap((r) => r.lots), withB = lots.filter((l) => l.nb > 0);
+    const provs = countBy(ts.filter((r) => r.provKey), (r) => r.provKey).map((x) => ({ key: x.key, name: (ts.find((r) => r.provKey === x.key) || {}).prov || x.key, n: x.n, ids: x.ids }));
+    const priced = ts.filter((r) => r.price > 0);
+    const last = ts.reduce((a, r) => { const v = r.pub || tenderAt(r); return v > a ? v : a; }, "");
+    return {
+      id: names[0]?.name || ts[0].key, name: names[0]?.name || "", names, tenders: ts, n: ts.length,
+      open: ts.filter((r) => r.open && !r.cancelled), sum: priced.reduce((a, r) => a + r.price, 0), nPriced: priced.length,
+      last, lastKey: (ts.find((r) => (r.pub || tenderAt(r)) === last) || {}).key || "", provs,
+      codes: countBy(ts.filter((r) => r.code), (r) => r.code).map((x) => ({ code: x.key, mst: !!mstOf(x.key), n: x.n, ids: x.ids })),
+      lotsWithBidders: withB.length, avgNb: withB.length ? withB.reduce((a, l) => a + l.nb, 0) / withB.length : null,
+      search: fold([...names.map((x) => x.name), ...ts.map((r) => r.code)].join(" | ")), tok: tokensOf(names[0]?.name || ""),
+    };
+  }
+
+  // ---------- Gợi ý nghi trùng (không tự gộp) ----------
+  const ABBR = [[/\bcp\b/g, "co phan"], [/\btnhh\b/g, "trach nhiem huu han"], [/\bmtv\b/g, "mot thanh vien"], [/\btp\b/g, "thanh pho"], [/\bbv\b/g, "benh vien"], [/\bubnd\b/g, "uy ban nhan dan"], [/\bbqlda\b/g, "ban quan ly du an"], [/\bdtxd\b/g, "dau tu xay dung"]];
+  const LOOSE = new Set(["tinh", "thanh", "pho", "so", "va", "cua"]);
+  function tokensOf(name) {
+    let s = invKeyOf(name);
+    for (const [re, to] of ABBR) s = s.replace(re, to);
+    return s.split(" ").filter(Boolean);
+  }
+  // Nhóm khác có thể cùng chủ đầu tư: cùng mã z… của muasamcong, hay tên chỉ khác chữ viết tắt / chữ "tỉnh", "thành phố", "số".
+  // Chỉ gợi ý kèm lý do.
+  function dupes(g, idx, limit = 6) {
+    const out = [], mine = new Set(g.codes.filter((c) => !c.mst).map((c) => c.code));
+    const core = (tok) => tok.filter((w) => !LOOSE.has(w)).join(" ");
+    const ac = core(g.tok);
+    for (const o of idx.list) {
+      if (o === g) continue;
+      const z = o.codes.find((c) => !c.mst && mine.has(c.code));
+      let why = z ? `cùng mã đơn vị ${z.code} trên muasamcong (mã này có lúc dùng chung cho nhiều chi nhánh)` : "";
+      // Luật "một tên là tên kia thêm vài chữ" đã thử 12/12/2026 và BỎ: ra cả MobiFone miền Bắc ↔ miền Trung, Kho bạc Nhà nước ↔
+      // Kho bạc Nhà nước Hà Giang (đơn vị khác nhau).
+      if (!why && ac && core(o.tok) === ac) why = "tên chỉ khác chữ viết tắt hoặc chữ tỉnh / thành phố / số";
+      if (why) out.push({ g: o, why });
+    }
+    return out.sort((x, y) => y.g.n - x.g.n).slice(0, limit);
+  }
+
+  // ---------- Chi tiết một chủ đầu tư ----------
+  // rawDocs: state.bidhist nguyên (cho tỉ lệ đo trên toàn lịch sử của lockStats); now: mốc giờ.
+  function detail(g, { now = Date.now(), rawDocs = null } = {}) {
+    const B = BP(), ts = g.tenders, lots = ts.flatMap((r) => r.lots.map((l) => ({ ...l, t: r })));
+    const open = g.open.slice().sort((a, b) => String(a.close || "9").localeCompare(String(b.close || "9")))
+      .map((r) => { const ms = timeOf(r.close); return { ...r, left: ms == null ? null : ms - now, soon: ms != null && ms - now > 0 && ms - now <= SOON_DAYS * DAY }; });
+    const stat = (items, val) => { const xs = items.map(val); const n = xs.length; return { n, ids: items.map((x) => x.id), ...(n >= MIN_N ? { median: median(xs), min: Math.min(...xs), max: Math.max(...xs) } : {}), values: items.map((x) => ({ id: x.id, v: val(x) })) }; };
+    const ratioLots = lots.filter((l) => l.ratio), kvaLots = lots.filter((l) => l.perKva > 0);
+    const withB = lots.filter((l) => l.nb > 0);
+    const bucket = B.nbBucket || ((n) => (n <= 1 ? 0 : n <= 3 ? 1 : n <= 5 ? 2 : 3)), labels = B.NB_LABELS || ["1 nhà thầu", "2–3 nhà thầu", "4–5 nhà thầu", "từ 6 nhà thầu"];
+    const buckets = labels.map((label, b) => { const xs = withB.filter((l) => bucket(l.nb) === b); return { label, n: xs.length, ids: xs.map((l) => l.id) }; });
+    // Nhà thầu: trúng / dự theo MST (taxKey), tên hiện là tên nhiều lượt nhất.
+    const people = new Map();
+    for (const l of withB) for (const b of l.bidders) {
+      if (!b.id) continue;
+      const p = people.get(b.id) || { id: b.id, names: {}, bids: 0, wins: 0, ids: [], winIds: [] };
+      p.names[b.name] = (p.names[b.name] || 0) + 1; p.bids++; p.ids.push(l.id);
+      if (b.won) { p.wins++; p.winIds.push(l.id); }
+      people.set(b.id, p);
+    }
+    const bidders = [...people.values()].map((p) => ({ ...p, name: Object.entries(p.names).sort((a, b) => b[1] - a[1])[0][0] })).sort((a, b) => b.wins - a.wins || b.bids - a.bids || a.name.localeCompare(b.name));
+    const decided = withB.filter((l) => l.final);
+    // Dấu hiệu "quen" / "chỉ 1 nhà thầu" theo đúng luật lockSigns của bidprice.js (Cạnh tranh dự báo), trên mọi phần có nhà
+    // thầu của chủ đầu tư (gộp theo tên + MST như màn này); tỉ lệ đo trên toàn lịch sử từ lockStats.
+    const signs = B.lockSigns ? B.lockSigns(withB.map((l) => ({ win: l.winner?.id || "", winName: l.winner?.name || "", taxes: l.bidders.map((b) => b.id), nb: l.nb }))) : null;
+    const lockStats = rawDocs && B.lockStats ? B.lockStats(rawDocs) : null;
+    // Hàng trúng theo hãng.
+    const setRows = lots.flatMap((l) => l.sets.map((s) => ({ ...s, id: l.id })));
+    const makeOf = (s) => s.maker || s.label || "";
+    const goods = {
+      lotsWon: lots.filter((l) => l.winner).length, lotsWithSets: new Set(setRows.map((s) => s.id)).size,
+      genset: countBy(setRows.filter(makeOf), (s) => makeOf(s).toUpperCase()), noMaker: countBy(setRows.filter((s) => !makeOf(s)), () => "x")[0]?.ids || [],
+      engine: countBy(setRows.filter((s) => s.engine?.make), (s) => s.engine.make), alternator: countBy(setRows.filter((s) => s.alternator?.make), (s) => s.alternator.make),
+      controller: countBy(setRows.filter((s) => s.controller?.make), (s) => s.controller.make), origin: countBy(setRows.filter((s) => s.origin), (s) => s.origin),
+    };
+    // Yêu cầu kỹ thuật: theo gói (một gói một lần).
+    const reqText = (r) => [r.cfg, ...r.lots.flatMap((l) => l.reqOrigins)].filter(Boolean).join("\n");
+    const withText = ts.filter((r) => reqText(r));
+    const reqs = REQS.map(([id, label, re]) => { const xs = withText.filter((r) => re.test(reqText(r))); return { id, label, n: xs.length, ids: xs.map((r) => r.key) }; });
+    const syncs = withText.filter((r) => B.brandSyncOf && B.brandSyncOf(r.cfg));
+    reqs.push({ id: "sync", label: "Đồng bộ thương hiệu (động cơ / đầu phát / bộ điều khiển cùng hãng tổ máy)", n: syncs.length, ids: syncs.map((r) => r.key) });
+    const named = countBy(withText.filter((r) => r.cfg), (r) => (B.profileOf ? B.profileOf(r.cfg).tags.filter((x) => /^(động cơ|đầu phát|bộ điều khiển) /.test(x)) : []));
+    // Lý do không trúng / bị loại (mỗi lượt dự một lần).
+    const outs = withB.flatMap((l) => l.bidders.filter((b) => !b.won && b.reason).map((b) => ({ id: l.id, kind: reasonKind(b.reason), reason: b.reason.replace(/\s+/g, " ") })));
+    const reasons = REASONS.map(([id, label]) => { const xs = outs.filter((o) => o.kind === id); return { id, label, n: xs.length, ids: xs.map((o) => o.id), texts: countBy(xs, (o) => o.reason) }; }).filter((x) => x.n);
+    // Công ty mình (MST của trang): đã dự / trúng / không trúng / chưa có kết quả.
+    const mine = lots.filter((l) => l.own), mk = (xs) => ({ n: xs.length, ids: xs.map((l) => l.id) });
+    const own = { joined: mk(mine), won: mk(mine.filter((l) => l.own.won)), lost: mk(mine.filter((l) => !l.own.won && l.final)), pending: mk(mine.filter((l) => !l.own.won && !l.final)) };
+    // Theo năm (năm đăng; không có thì năm đóng thầu).
+    const years = countBy(ts.filter((r) => yearOf(r.pub || tenderAt(r))), (r) => yearOf(r.pub || tenderAt(r))).map((y) => {
+      const rs = ts.filter((r) => y.ids.includes(r.key)), pr = rs.filter((r) => r.price > 0);
+      return { year: y.key, n: y.n, ids: y.ids, sum: pr.reduce((a, r) => a + r.price, 0), nPriced: pr.length };
+    }).sort((a, b) => b.year.localeCompare(a.year));
+    return {
+      open, lots, ratio: stat(ratioLots, (l) => l.ratio), perKva: stat(kvaLots, (l) => l.perKva),
+      competition: { n: withB.length, ids: withB.map((l) => l.id), avg: withB.length ? withB.reduce((a, l) => a + l.nb, 0) / withB.length : null, buckets },
+      bidders, decided: { n: decided.length, ids: decided.map((l) => l.id) }, signs, lockStats, goods,
+      reqs, named, withText: { n: withText.length, ids: withText.map((r) => r.key) }, noText: ts.filter((r) => !reqText(r)).map((r) => r.key),
+      reasons, outs: outs.length, own, years,
+      forms: countBy(ts.filter((r) => r.form), (r) => r.form), fields: countBy(ts.filter((r) => r.field), (r) => r.field),
+      procs: countBy(ts.filter((r) => r.proc), (r) => r.proc),
+    };
+  }
+
+  // ---------- Màn hình ----------
+  // env (index.html): h, raw, fmtVnd, fmtDate, modal, mBanner, mScroll, progress, filtToggle, bindFilt, filtNote, timeLeft, keyLink,
+  // BID_FORM, OUR_TAX, setScreenUrl(k), load() (bidhist), ready() (bidhist đã có), tenders(), docs(), rawDocs(), sig(),
+  // openTender(key, back), bdLink(id, name).
+  function screen(env) {
+    const { h, raw } = env;
+    let view = { id: null, q: "", prov: "", sort: "n", limit: 200, focus: null };
+    let memo = { sig: null, idx: null }, listScroll = 0;
+    const $ = (s) => document.querySelector(s);
+    const SORT = { n: ["Số gói máy phát", (g) => g.n], open: ["Gói đang mở", (g) => g.open.length], sum: ["Tổng giá gói", (g) => g.sum], last: ["Gói gần nhất", (g) => g.last], nb: ["Nhà thầu / phần", (g) => g.avgNb ?? -1], name: ["Tên A–Z", null] };
+    function index() {
+      const sig = env.sig();
+      if (!memo.idx || sig.length !== memo.sig.length || sig.some((x, i) => x !== memo.sig[i])) memo = { sig, idx: build(env.tenders(), env.docs(), { ownTax: env.OUR_TAX, now: Date.now() }) };
+      return memo.idx;
+    }
+    const vnd = (n) => (n ? env.fmtVnd(n) : "—");
+    const pct = (x) => (x == null ? "—" : (100 * x).toLocaleString("vi-VN", { maximumFractionDigits: 1 }) + "%");
+    const num1 = (x) => (x == null ? "—" : x.toLocaleString("vi-VN", { maximumFractionDigits: 1 }));
+    const day = (iso) => env.fmtDate(iso, false) || "—";
+    let focusReg = [];
+    // Một số bấm được: mở danh sách gói / phần nguồn của nó ở bảng Lịch sử gói.
+    const fl = (text, label, ids) => { if (!ids?.length) return h`${text}`; focusReg.push({ label, ids }); return h`<a href="#invHist" class="invn" data-invfocus="${focusReg.length - 1}" title="Xem ${ids.length} gói / phần nguồn">${text}</a>`; };
+    const setUrl = () => { try { if (view.id) history.replaceState(history.state, "", "#cdt/" + encodeURIComponent(view.id)); else env.setScreenUrl("inv"); } catch {} };
+    function open(name = null, scroll) {
+      view = { ...view, id: name || null, focus: null, limit: 200 };
+      env.modal(env.mBanner("inv", "Chủ đầu tư", "Bên mua máy phát điện trên muasamcong: gói đã mời, giá trúng, nhà thầu", "", "#chu-dau-tu") + '<div id="invBody"><div class="mscroll"><div class="note">Đang tải lịch sử thầu...</div></div></div>',
+        () => env.load().then(() => { render(); if (scroll) env.mScroll().scrollTop = scroll; }), "wide pane");
+      setUrl();
+    }
+    function render() {
+      const body = $("#invBody");
+      if (!body || !env.ready()) return;
+      const idx = index();
+      if (view.id) {
+        const g = idx.find(view.id);
+        focusReg = [];
+        body.innerHTML = h`<div class="mscroll">${raw(g ? detailHtml(g, idx) : h`<div class="dethead"><div class="row"><button class="btn sm" id="invBack">← Danh sách</button></div></div><div class="note">Không có gói máy phát nào của chủ đầu tư "${view.id}" trong dữ liệu đã tải.</div>`)}</div>`;
+        return;
+      }
+      const provs = new Map();
+      for (const g of idx.list) for (const p of g.provs) if (!provs.has(p.key)) provs.set(p.key, p.name);
+      const opt = (v, l, cur) => h`<option value="${v}" ${v === cur ? "selected" : ""}>${l}</option>`;
+      body.innerHTML = h`${raw(env.filtToggle("invFilt"))}<div class="row suprow">
+          <input type="search" id="invQ" placeholder="Tìm tên chủ đầu tư, MST... (gõ không dấu được)" value="${view.q}" style="flex:1;min-width:180px">
+          <select id="invProv" aria-label="Tỉnh / thành">${raw(opt("", "Tỉnh / thành", view.prov) + [...provs].sort((a, b) => a[1].localeCompare(b[1], "vi")).map(([k, n]) => opt(k, n, view.prov)).join(""))}</select>
+          <select id="invSort" aria-label="Sắp xếp">${raw(Object.entries(SORT).map(([k, [l]]) => opt(k, "Xếp: " + l, view.sort)).join(""))}</select>
+          <span class="spacer"></span><span class="muted small" id="invCount"></span>
+        </div></div>
+        <div class="mscroll"><div id="invList"></div></div>`;
+      renderList();
+      env.bindFilt("invFilt");
+      const set = (k, v) => { view = { ...view, [k]: v, limit: 200 }; renderList(); };
+      $("#invQ").oninput = (e) => set("q", e.target.value);
+      $("#invProv").onchange = (e) => set("prov", e.target.value);
+      $("#invSort").onchange = (e) => set("sort", e.target.value);
+    }
+    function renderList() {
+      const box = $("#invList");
+      if (!box) return;
+      const idx = index(), q = fold(view.q.trim()), digits = view.q.replace(/\D/g, "");
+      const key = SORT[view.sort]?.[1];
+      const list = idx.list.filter((g) => (!q || g.search.includes(q) || (digits.length >= 4 && g.search.includes(digits))) && (!view.prov || g.provs.some((p) => p.key === view.prov)))
+        .sort((a, b) => (key ? (key(b) > key(a) ? 1 : key(b) < key(a) ? -1 : 0) : 0) || a.name.localeCompare(b.name, "vi"));
+      const nT = list.reduce((a, g) => a + g.n, 0);
+      $("#invCount").textContent = `${list.length} chủ đầu tư · ${nT} gói máy phát`;
+      env.filtNote("invFilt", [q, view.prov].filter(Boolean).length, `${list.length} chủ đầu tư`);
+      box.innerHTML = list.length ? h`<div class="tablewrap"><table class="suptable supcards invmain"><thead><tr><th>Chủ đầu tư</th><th>Số gói máy phát</th><th>Đang mở</th><th>Tổng giá gói</th><th>Gói gần nhất</th><th>Nhà thầu / phần</th></tr></thead><tbody>${raw(list.slice(0, view.limit).map((g) => h`<tr data-invgo="${g.name}">
+          <td><b class="hlname">${g.name}</b><div class="muted small">${[g.provs.map((p) => p.name).join(", "), g.codes.filter((c) => c.mst).map((c) => "MST " + c.code).join(", "), g.names.length > 1 ? `${g.names.length} cách viết tên` : ""].filter(Boolean).join(" · ")}</div></td>
+          <td class="num" data-l="Số gói máy phát">${g.n}</td>
+          <td class="num" data-l="Đang mở">${raw(g.open.length ? h`<span class="chip ok">${g.open.length}</span>` : "0")}</td>
+          <td class="num" data-l="Tổng giá gói">${vnd(g.sum)}${raw(g.nPriced < g.n ? h`<div class="muted small">${g.nPriced}/${g.n} gói có giá</div>` : "")}</td>
+          <td data-l="Gói gần nhất">${day(g.last)}</td>
+          <td class="num" data-l="Nhà thầu / phần">${g.avgNb == null ? "—" : num1(g.avgNb)}${raw(g.lotsWithBidders ? h`<div class="muted small">${g.lotsWithBidders} phần đã mở thầu</div>` : "")}</td></tr>`).join(""))}</tbody></table></div>${raw(list.length > view.limit ? h`<div class="row"><button class="btn sm" id="invMore">Xem thêm (${list.length - view.limit})</button></div>` : "")}`
+        : h`<div class="note">Không có chủ đầu tư nào khớp.</div>`;
+    }
+
+    // ---------- Chi tiết ----------
+    const sec = (title, inner, id = "") => h`<section class="sec invsec" ${raw(id ? `id="${id}"` : "")}><h4>${title}</h4>${raw(inner)}</section>`;
+    const few = (n, what = "phần") => h`<span class="muted small">Chỉ có ${n} ${what} (cần ít nhất ${MIN_N} để tính trung vị, khoảng hay tỉ lệ).</span>`;
+    function detailHtml(g, idx) {
+      const D = detail(g, { now: Date.now(), rawDocs: env.rawDocs() });
+      const allIds = g.tenders.map((r) => r.key);
+      const mst = g.codes.filter((c) => c.mst), zc = g.codes.filter((c) => !c.mst), sug = dupes(g, idx);
+      const facts = [
+        ["Các cách viết tên", g.names.length > 1 ? g.names.map((x) => h`<div>${x.name} · ${raw(fl(`${x.n} gói`, `tên "${x.name}"`, x.ids))}</div>`).join("") : h`${g.name}`],
+        ["Mã số thuế", mst.length ? mst.map((c) => h`<div>${c.code} · ${raw(fl(`${c.n} gói`, `MST ${c.code}`, c.ids))}</div>`).join("") : h`<span class="muted">Nguồn không ghi (hoặc chỉ có mã đơn vị muasamcong)</span>`],
+        ...(zc.length ? [["Mã đơn vị muasamcong", zc.map((c) => h`<div>${c.code} · ${raw(fl(`${c.n} gói`, `mã ${c.code}`, c.ids))}</div>`).join("")]] : []),
+        ["Tỉnh / thành", g.provs.length ? g.provs.map((p) => h`<div>${p.name} · ${raw(fl(`${p.n} gói`, `tỉnh ${p.name}`, p.ids))}</div>`).join("") : h`<span class="muted">Nguồn không ghi địa điểm</span>`],
+        ["Bên mời thầu", D.procs.length ? D.procs.map((p) => h`<div>${p.key} · ${raw(fl(`${p.n} gói`, `bên mời thầu ${p.key}`, p.ids))}</div>`).join("") : h`<span class="muted">Nguồn không ghi</span>`],
+        ["Địa chỉ", h`<span class="muted">Dữ liệu đã lấy từ muasamcong (lịch sử thầu, danh sách gói) không có địa chỉ chủ đầu tư</span>`],
+      ];
+      const kpi = (label, value, sub, ids, flabel) => h`<div class="kpi invkpi"><span class="kl">${label}</span><span class="kv">${raw(ids ? fl(value, flabel || label, ids) : h`${value}`)}</span><span class="ks">${sub}</span></div>`;
+      const nLots = D.competition.n;
+      return h`<div class="dethead"><div class="row"><button class="btn sm" id="invBack">← Danh sách</button></div>
+          <h3 class="hlname" id="invName" style="margin:8px 0 2px">${g.name}</h3>
+          <div class="muted small">${[g.provs.map((p) => p.name).join(", "), mst.length ? "MST " + mst.map((c) => c.code).join(", ") : "", `${g.n} gói máy phát`].filter(Boolean).join(" · ")}</div></div>
+        <div class="kpis invkpis">
+          ${raw(kpi("Gói máy phát", String(g.n), `${g.tenders.filter((r) => r.hist).length} gói có lịch sử thầu`, allIds, "mọi gói"))}
+          ${raw(kpi("Đang mở", String(g.open.length), D.open.filter((r) => r.soon).length ? `${D.open.filter((r) => r.soon).length} gói đóng trong ${SOON_DAYS} ngày` : "", g.open.map((r) => r.key), "gói đang mở"))}
+          ${raw(kpi("Tổng giá gói", vnd(g.sum), `${g.nPriced}/${g.n} gói có giá gói`, g.tenders.filter((r) => r.price > 0).map((r) => r.key), "gói có giá gói"))}
+          ${raw(kpi("Gói gần nhất", day(g.last), "ngày đăng", g.lastKey ? [g.lastKey] : null, "gói gần nhất"))}
+          ${raw(kpi("Nhà thầu / phần", D.competition.avg == null ? "—" : num1(D.competition.avg), nLots ? `trung bình trên ${nLots} phần đã mở thầu` : "chưa phần nào mở thầu", D.competition.ids, "phần đã mở thầu"))}
+        </div>
+        <dl class="kv kvw invfacts">${raw(facts.map(([k, v]) => h`<dt>${k}</dt><dd>${raw(v)}</dd>`).join(""))}</dl>
+        ${raw(sug.length ? h`<div class="note small invdup"><b>Có thể cùng chủ đầu tư (chưa gộp, chỉ để xem):</b><ul class="clean">${raw(sug.map((s) => h`<li><a href="#" data-invgo="${s.g.name}">${s.g.name}</a> · ${s.g.n} gói · <span class="muted">${s.why}</span></li>`).join(""))}</ul></div>` : "")}
+        ${raw(openHtml(D))}
+        ${raw(priceHtml(D))}
+        ${raw(competeHtml(D))}
+        ${raw(biddersHtml(D))}
+        ${raw(goodsHtml(D))}
+        ${raw(reqHtml(D, g))}
+        ${raw(reasonHtml(D))}
+        ${raw(ownHtml(D))}
+        ${raw(formHtml(D))}
+        ${raw(yearHtml(D))}
+        ${raw(histHtml(g, D))}`;
+    }
+    function openHtml(D) {
+      if (!D.open.length) return sec("Gói đang mở", '<div class="muted small">Không có gói nào đang mở trong danh sách của trang.</div>');
+      return sec(`Gói đang mở (${D.open.length})`, h`<div class="tablewrap"><table class="suptable supcards"><thead><tr><th>Gói thầu</th><th>Đóng thầu</th><th>Giá gói</th><th>Hình thức</th></tr></thead><tbody>${raw(D.open.map((r) => { const tl = env.timeLeft(r.close); return h`<tr>
+          <td><a href="#" data-invtender="${r.key}"><b>${r.bidName}</b></a><div class="muted small">${r.notifyNo}</div></td>
+          <td data-l="Đóng thầu">${env.fmtDate(r.close) || "—"}${raw(tl ? h` <span class="tleft ${r.soon ? "urgent" : ""}" style="margin:0">${tl.text}</span>` : "")}</td>
+          <td class="num" data-l="Giá gói">${vnd(r.price)}</td><td data-l="Hình thức">${env.BID_FORM[r.form] || r.form || "—"}</td></tr>`; }).join(""))}</tbody></table></div>`);
+    }
+    function statLine(s, fmt, what) {
+      if (!s.n) return h`<span class="muted small">Chưa có ${what}.</span>`;
+      if (s.median == null) return h`${raw(fl(`${s.n} phần`, what, s.ids))}: ${s.values.map((x) => fmt(x.v)).join("; ")}. ${raw(few(s.n))}`;
+      return h`Trung vị <b>${fmt(s.median)}</b> · thấp nhất ${fmt(s.min)} · cao nhất ${fmt(s.max)} · từ ${raw(fl(`${s.n} phần`, what, s.ids))}`;
+    }
+    function priceHtml(D) {
+      return sec("Giá trúng so với giá gói", h`<div>${raw(statLine(D.ratio, pct, "phần mua sắm máy phát có giá gói và giá trúng"))}</div>
+        <div style="margin-top:6px">Giá trúng theo kVA: ${raw(statLine(D.perKva, (v) => env.fmtVnd(Math.round(v)) + "/kVA", "phần đọc được công suất và số máy"))}</div>
+        <div class="muted small" style="margin-top:6px">Chỉ tính phần mua sắm máy phát (không sửa chữa, bảo dưỡng, di dời), giá trúng 30–102% giá gói như Gợi ý giá; giá theo kVA chia cho công suất × số máy đọc được từ tên phần / hàng trúng (cách của Gợi ý giá). Phần khác vẫn có ở bảng Lịch sử gói.</div>`);
+    }
+    function competeHtml(D) {
+      const c = D.competition;
+      if (!c.n) return sec("Mức cạnh tranh", '<div class="muted small">Chưa có phần nào mở thầu.</div>');
+      const show = c.n >= MIN_N;
+      return sec("Mức cạnh tranh", h`<div>Trung bình <b>${num1(c.avg)}</b> nhà thầu mỗi phần, trên ${raw(fl(`${c.n} phần đã mở thầu`, "phần đã mở thầu", c.ids))}.</div>
+        <div class="invbars">${raw(c.buckets.map((b) => h`<div class="invbar"><span class="invbl">${b.label}</span><span class="invbt"><i style="width:${String(c.n ? Math.round((100 * b.n) / c.n) : 0)}%"></i></span><span class="num">${raw(fl(String(b.n), b.label, b.ids))}${show ? ` (${Math.round((100 * b.n) / c.n)}%)` : ""}</span></div>`).join(""))}</div>
+        ${raw(show ? "" : few(c.n))}`);
+    }
+    function biddersHtml(D) {
+      if (!D.bidders.length) return sec("Nhà thầu đã dự", '<div class="muted small">Chưa có nhà thầu nào (chưa phần nào mở thầu).</div>');
+      const s = D.signs, st = D.lockStats, rate = (x) => (x && x.n >= 20 ? Math.round((100 * x.again) / x.n) + "%" : null), rate1 = (x) => (x && x.n >= 20 ? Math.round((100 * x.one) / x.n) + "%" : null);
+      const top = s?.top, notes = [];
+      if (s && s.quen && top) notes.push(h`${top.name} trúng ${top.wins} / ${s.n} phần đã mở thầu (từ 2 phần và từ một nửa trở lên).${rate(st?.quen) ? ` Trên toàn lịch sử, ở chủ đầu tư có dấu hiệu này, nhà thầu đó trúng lại ${rate(st.quen)} gói kế tiếp (${st.quen.n} gói; mọi gói: ${rate(st.all)}).` : ""}`);
+      if (s && s.single) notes.push(h`${s.one} / ${s.n} phần chỉ có 1 nhà thầu (từ 2/3 trở lên).${rate1(st?.single) ? ` Trên toàn lịch sử, gói kế tiếp của chủ đầu tư có dấu hiệu này chỉ 1 nhà thầu ở ${rate1(st.single)} gói (${st.single.n} gói; mọi gói: ${rate1(st.all)}).` : ""}`);
+      const rows = D.bidders.slice(0, 15);
+      return sec(`Nhà thầu đã dự (${D.bidders.length})`, h`${raw(notes.length ? h`<div class="note small"><b>Thống kê mô tả (luật dấu hiệu của Cạnh tranh dự báo), không phải kết luận:</b><ul class="clean">${raw(notes.map((n) => `<li>${n}</li>`).join(""))}</ul></div>` : "")}
+        <div class="tablewrap"><table class="suptable supcards"><thead><tr><th>Nhà thầu</th><th>Trúng</th><th>Lượt dự</th></tr></thead><tbody>${raw(rows.map((p) => h`<tr>
+          <td>${raw(env.bdLink(p.id, p.name))}${raw(/^\d+$/.test(p.id) ? h`<div class="muted small">MST ${p.id}</div>` : "")}</td>
+          <td class="num" data-l="Trúng">${raw(fl(String(p.wins), `${p.name} trúng`, p.winIds))}</td>
+          <td class="num" data-l="Lượt dự">${raw(fl(String(p.bids), `${p.name} dự`, p.ids))}</td></tr>`).join(""))}</tbody></table></div>
+        ${raw(D.bidders.length > rows.length ? h`<div class="muted small">Còn ${D.bidders.length - rows.length} nhà thầu khác dự ít hơn.</div>` : "")}`);
+    }
+    function goodsHtml(D) {
+      const G = D.goods;
+      if (!G.lotsWon) return sec("Hàng trúng", '<div class="muted small">Chưa có phần nào có nhà thầu trúng.</div>');
+      const line = (label, list) => (list.length ? h`<div><span class="muted">${label}:</span> ${raw(list.map((x) => h`${x.key} ${raw(fl(`(${x.n})`, `${label} ${x.key}`, x.ids))}`).join(", "))}</div>` : h`<div><span class="muted">${label}:</span> <span class="muted small">nguồn không ghi</span></div>`);
+      return sec("Hàng trúng (dòng tổ máy)", h`<div class="muted small" style="margin-bottom:4px">${G.lotsWon} phần có nhà thầu trúng, ${G.lotsWithSets} phần có dòng tổ máy trong hàng trúng. Số trong ngoặc là số dòng tổ máy.</div>
+        ${raw(line("Hãng / nhãn hiệu tổ máy", G.genset))}${raw(G.noMaker.length ? h`<div class="muted small">${raw(fl(`${G.noMaker.length} dòng`, "dòng tổ máy không ghi hãng", G.noMaker))} không ghi hãng tổ máy.</div>` : "")}
+        ${raw(line("Động cơ", G.engine))}${raw(line("Đầu phát", G.alternator))}${raw(line("Bộ điều khiển", G.controller))}${raw(line("Xuất xứ ghi ở hàng trúng", G.origin))}
+        <div class="muted small" style="margin-top:4px">Động cơ / đầu phát / bộ điều khiển đọc từ ô cấu hình của hàng trúng (như màn Nhà thầu); dòng không ghi thì không có.</div>`);
+    }
+    function reqHtml(D, g) {
+      if (!D.withText.n) return sec("Yêu cầu kỹ thuật hay gặp", h`<div class="muted small">Không gói nào có chữ Chương V đã đọc hay cột xuất xứ yêu cầu (${g.n} gói).</div>`);
+      const show = D.withText.n >= MIN_N;
+      return sec("Yêu cầu kỹ thuật hay gặp", h`<div class="muted small" style="margin-bottom:4px">Trên ${raw(fl(`${D.withText.n} gói`, "gói có chữ yêu cầu", D.withText.ids))} có bản tóm tắt Chương V do bot đọc hoặc cột "xuất xứ yêu cầu" của hàng hoá${D.noText.length ? `; ${D.noText.length} gói không có` : ""}. Chỉ là chữ có trong đó, không suy ra.</div>
+        <ul class="clean">${raw(D.reqs.map((r) => h`<li>${r.label}: ${raw(fl(`${r.n} gói`, r.label, r.ids))}${show && r.n ? ` (${Math.round((100 * r.n) / D.withText.n)}%)` : ""}</li>`).join(""))}</ul>
+        ${raw(D.named.length ? h`<div><span class="muted">Hãng nêu tên trong Chương V (kể cả "hoặc tương đương"):</span> ${raw(D.named.map((x) => h`${x.key} ${raw(fl(`(${x.n})`, x.key, x.ids))}`).join(", "))}</div>` : '<div class="muted small">Chương V không nêu tên hãng nào.</div>')}
+        ${raw(show ? "" : few(D.withText.n, "gói"))}`);
+    }
+    function reasonHtml(D) {
+      if (!D.outs) return sec("Lý do nhà thầu không trúng / bị loại", '<div class="muted small">Nguồn không ghi lý do nào (hoặc chưa phần nào có kết quả).</div>');
+      return sec("Lý do nhà thầu không trúng / bị loại", h`<ul class="clean">${raw(D.reasons.map((r) => h`<li>${r.label}: ${raw(fl(`${r.n} lượt`, r.label, r.ids))}<details><summary class="small muted">Chữ nguồn ghi (${r.texts.length})</summary><ul class="clean small">${raw(r.texts.map((x) => h`<li>${x.key} · ${raw(fl(`${x.n} lượt`, x.key.slice(0, 60), x.ids))}</li>`).join(""))}</ul></details></li>`).join(""))}</ul>
+        <div class="muted small">Xếp nhóm theo chữ nguồn ghi (kỹ thuật, năng lực, xếp hạng…); mỗi lượt dự không trúng có ghi lý do tính một lần.</div>`);
+    }
+    function ownHtml(D) {
+      const o = D.own;
+      if (!o.joined.n) return sec("Công ty mình", '<div class="muted small">Công ty chưa dự phần nào của chủ đầu tư này (theo MST trong lịch sử thầu).</div>');
+      return sec("Công ty mình", h`Đã dự ${raw(fl(`${o.joined.n} phần`, "phần công ty đã dự", o.joined.ids))} · trúng ${raw(fl(String(o.won.n), "phần công ty trúng", o.won.ids))} · không trúng ${raw(fl(String(o.lost.n), "phần công ty không trúng", o.lost.ids))}${raw(o.pending.n ? h` · chưa có kết quả ${raw(fl(String(o.pending.n), "phần chưa có kết quả", o.pending.ids))}` : "")}`);
+    }
+    function formHtml(D) {
+      const FIELD = { HH: "Hàng hoá", XL: "Xây lắp", PTV: "Phi tư vấn", TV: "Tư vấn", HON_HOP: "Hỗn hợp" };
+      if (!D.forms.length && !D.fields.length) return "";
+      return sec("Hình thức lựa chọn, lĩnh vực", h`<div>${raw(D.forms.map((x) => h`${env.BID_FORM[x.key] || x.key} ${raw(fl(`(${x.n})`, env.BID_FORM[x.key] || x.key, x.ids))}`).join(" · "))}</div>
+        <div class="muted small" style="margin-top:4px">${raw(D.fields.map((x) => h`${FIELD[x.key] || x.key} ${raw(fl(`(${x.n})`, FIELD[x.key] || x.key, x.ids))}`).join(" · "))}</div>`);
+    }
+    function yearHtml(D) {
+      if (!D.years.length) return "";
+      const max = Math.max(...D.years.map((y) => y.n));
+      return sec("Số gói mời theo năm", h`<div class="invbars">${raw(D.years.map((y) => h`<div class="invbar"><span class="invbl">${y.year}</span><span class="invbt"><i style="width:${String(Math.round((100 * y.n) / max))}%"></i></span><span class="num">${raw(fl(`${y.n} gói`, `năm ${y.year}`, y.ids))}${y.sum ? ` · ${env.fmtVnd(y.sum)}${y.nPriced < y.n ? ` (${y.nPriced} gói có giá)` : ""}` : ""}</span></div>`).join(""))}</div>
+        <div class="muted small">Theo năm đăng gói (gói không ghi ngày đăng: năm đóng thầu).</div>`);
+    }
+    function histHtml(g, D) {
+      const f = view.focus, has = (r, l) => !f || f.ids.includes(r.key) || (l && f.ids.includes(l.id));
+      const rows = [];
+      for (const r of g.tenders) {
+        if (!r.lots.length) { if (has(r)) rows.push({ r, l: null }); continue; }
+        for (const l of r.lots) if (has(r, l)) rows.push({ r, l });
+      }
+      const status = (r, l) => (r.cancelled ? h`<span class="chip mut">Đã huỷ</span>` : r.open ? h`<span class="chip ok">Đang mở</span>` : !l || !l.nb ? h`<span class="chip mut">Chưa có kết quả</span>` : l.winner ? "" : r.final ? h`<span class="chip bad">Không có nhà thầu trúng</span>` : h`<span class="chip mut">Chưa có kết quả</span>`);
+      const setText = (l) => l.sets.slice(0, 3).map((s) => [s.maker || s.label, s.code, s.engine?.make && `động cơ ${[s.engine.make, s.engine.model].filter(Boolean).join(" ")}`, s.alternator?.make && `đầu phát ${s.alternator.make}`, s.controller?.make && `BĐK ${s.controller.make}`, s.origin && `xuất xứ ${s.origin}`].filter(Boolean).join(" · ")).filter(Boolean);
+      return h`<section class="sec invsec" id="invHist"><h4>Lịch sử gói (${rows.length}${f ? ` / ${g.tenders.reduce((a, r) => a + Math.max(1, r.lots.length), 0)}` : ""} dòng)</h4>
+        ${raw(f ? h`<div class="note small invfocus">Đang xem: <b>${f.label}</b> (${rows.length} dòng) <button class="btn sm" id="invUnfocus">Xem hết</button></div>` : "")}
+        <div class="tablewrap"><table class="suptable supcards invhist"><thead><tr><th>Ngày</th><th>Gói thầu / phần</th><th>Giá gói</th><th>Giá trúng</th><th>Nhà thầu</th></tr></thead><tbody>${raw(rows.map(({ r, l }) => h`<tr>
+          <td data-l="Ngày">${day(r.close || r.opened || r.pub)}</td>
+          <td><div><a href="#" data-invtender="${r.key}"><b>${r.bidName || r.key}</b></a></div>${raw(l?.lotName ? h`<div class="small">${l.lotName}</div>` : "")}
+            <div class="muted small"><a href="${env.keyLink(r.key, r.url)}" target="_blank" rel="noopener" title="Mở trên muasamcong">${r.notifyNo} ↗</a>${[l?.kva ? `${l.kva.toLocaleString("vi-VN")} kVA${l.units > 1 ? ` × ${l.units} máy` : ""}` : "", env.BID_FORM[r.form] || r.form].filter(Boolean).map((x) => " · " + x).join("")} ${raw(status(r, l))}</div>
+            ${raw(l && setText(l).length ? h`<div class="muted small">Hàng trúng: ${setText(l).join(" | ")}</div>` : "")}</td>
+          <td class="num" data-l="Giá gói">${vnd(l ? l.price : r.price)}</td>
+          <td class="num" data-l="Giá trúng">${raw(l?.wp ? h`<b>${env.fmtVnd(l.wp)}</b>${raw(l.ratioRaw ? h`<div class="muted small">${pct(l.ratioRaw)} giá gói</div>` : "")}${raw(l.perKva ? h`<div class="muted small">${env.fmtVnd(Math.round(l.perKva))}/kVA</div>` : "")}` : "—")}</td>
+          <td data-l="Nhà thầu">${raw(l?.nb ? h`<div class="small">${l.nb} nhà thầu</div>${raw(l.winner ? h`<div class="small">Trúng: ${raw(env.bdLink(l.winner.id, l.winner.name))}</div>` : "")}${raw(l.own ? h`<div><span class="chip ${l.own.won ? "ok" : l.final ? "bad" : "mut"}">Công ty mình ${l.own.won ? "trúng" : l.final ? "không trúng" : "đã dự"}</span></div>` : "")}` : "—")}</td></tr>`).join(""))}</tbody></table></div>`;
+    }
+
+    // ---------- Sự kiện ----------
+    document.addEventListener("click", (e) => {
+      if (!$("#invBody") || !e.target.closest?.("#invBody")) return;
+      const go = e.target.closest("[data-invgo]");
+      if (go) { e.preventDefault(); if (!view.id) listScroll = env.mScroll().scrollTop; view = { ...view, id: go.dataset.invgo, focus: null }; render(); env.mScroll().scrollTop = 0; setUrl(); return; }
+      if (e.target.id === "invBack") { view = { ...view, id: null, focus: null }; render(); env.mScroll().scrollTop = listScroll; setUrl(); return; }
+      if (e.target.id === "invMore") { view = { ...view, limit: view.limit + 200 }; renderList(); return; }
+      const fo = e.target.closest("[data-invfocus]");
+      if (fo) { e.preventDefault(); const f = focusReg[Number(fo.dataset.invfocus)]; if (f) { view = { ...view, focus: f }; render(); $("#invHist")?.scrollIntoView({ block: "start" }); } return; }
+      if (e.target.id === "invUnfocus") { view = { ...view, focus: null }; render(); $("#invHist")?.scrollIntoView({ block: "start" }); return; }
+      const tk = e.target.closest("[data-invtender]");
+      if (tk && !(e.ctrlKey || e.metaKey || e.shiftKey || e.button)) { e.preventDefault(); env.openTender(tk.dataset.invtender, { inv: view.id, scroll: env.mScroll().scrollTop }); }
+    });
+    if (!document.getElementById("invCss")) {
+      const st = document.createElement("style");
+      st.id = "invCss";
+      st.textContent = `.invn{color:inherit;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}.invn:hover{color:var(--violet)}
+.invkpis{margin:10px 0}.invkpi{cursor:default}.invkpi .kv{font-size:20px}.invkpi .kv .invn{text-decoration-thickness:1px}
+.invfacts{margin:6px 0 10px}.invsec{margin-top:12px}.invsec ul.clean{margin:4px 0;padding-left:18px}
+.invbars{display:flex;flex-direction:column;gap:4px;margin:6px 0}.invbar{display:grid;grid-template-columns:110px minmax(40px,1fr) auto;gap:8px;align-items:center;font-size:13px}
+.invbt{height:8px;border-radius:4px;background:var(--panel2);overflow:hidden}.invbt i{display:block;height:100%;background:var(--violet)}
+.invfocus{display:flex;gap:8px;align-items:center;flex-wrap:wrap}tr[data-invgo]{cursor:pointer}
+#invBody td.num[data-l]::before,#invBody td.num .muted{font-family:var(--f-body)}
+@media (max-width:640px){.invbar{grid-template-columns:84px minmax(30px,1fr) auto}.invkpi .kv{font-size:18px}}`;
+      document.head.appendChild(st);
+    }
+    return {
+      open,
+      // Back / tải lại trang: dựng lại đúng bước (chi tiết name hoặc danh sách khi null).
+      restore(name, scroll) { if ($("#invBody")) { view = { ...view, id: name || null, focus: null }; render(); setUrl(); } else open(name, scroll); },
+      current: () => ($("#invBody") ? view.id : null),
+      fromUrl() {
+        const hs = location.hash, name = hs.startsWith("#cdt/") ? decodeURIComponent(hs.slice(5)) : hs === "#chu-dau-tu" ? null : undefined;
+        if (name === undefined) return;
+        if ($("#invBody")) { if (view.id !== name) { view = { ...view, id: name, focus: null }; render(); } return; }
+        open(name);
+      },
+      // Dữ liệu đổi (bidhist / danh sách về): vẽ lại khi màn đang mở; danh sách chỉ vẽ lại phần bảng (giữ ô tìm đang gõ).
+      refresh() {
+        if (!$("#invBody") || !env.ready()) return;
+        const sig = env.sig(), same = memo.sig && sig.length === memo.sig.length && sig.every((x, i) => x === memo.sig[i]);
+        if (same && ($("#invList") || $("#invName") || view.id)) return;
+        if (!view.id && $("#invList")) { renderList(); return; }
+        const sc = env.mScroll().scrollTop;
+        render();
+        env.mScroll().scrollTop = sc;
+      },
+    };
+  }
+
+  root.GenbidInvestor = { build, detail, dupes, tenderOf, lotRowsOf, provName, mstOf, reasonKind, tokensOf, screen, MIN_N, SOON_DAYS, REASONS, REQS };
+})(typeof window !== "undefined" ? window : globalThis);
