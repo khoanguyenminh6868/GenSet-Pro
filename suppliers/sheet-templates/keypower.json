@@ -1,0 +1,662 @@
+{
+ "ncc": "keypower",
+ "note": "Khung tờ thông số PDF ảnh của Keypower (ocr-sheets.mjs). Toạ độ theo tỉ lệ khổ trang, chỉ để khoanh vùng khối và chọn vạch chia gần nhất; ô thật lấy theo lưới dò được. Dạng giá trị (form) là regex dạng chuỗi, so với chữ đã bỏ dấu cách, khớp trọn ô, không phân biệt hoa thường; {N} = số. Đơn vị (unit) giữ như tờ in.",
+ "site": {
+  "base": "https://www.keypower.com",
+  "sitemap": "/sitemap.xml",
+  "page": "<loc>\\s*([^<]+?_(p\\d+)\\.html)\\s*</loc>",
+  "pdf": "href=\"([^\"]*uploadfile/attachment/[^\"]+\\.pdf)\"",
+  "cut": "Related\\s+Products",
+  "web": {
+   "model": "^Model\\s*:\\s*(\\S+)",
+   "prime": "^Prime Power\\s*\\(kW\\/kVA\\)\\s*:\\s*(.+)$",
+   "standby": "^Standby Power\\s*\\(kW\\/kVA\\)\\s*:\\s*(.+)$",
+   "hz": "^Frequency\\s*:\\s*(\\d+)\\s*Hz",
+   "fuel": "^Fuel cons(?:umption)? 100\\s*%\\s*\\(L\\/H\\)\\s*:\\s*(\\S+)",
+   "engine": "^Engine Model\\s*:\\s*(.+)$",
+   "ip": "^Protection grade\\s*:\\s*(\\S+)"
+  }
+ },
+ "forms": {
+  "NUM": "{N}",
+  "PAIR": "{N}\\/{N}|N\\.?A\\.?",
+  "SIZE": "\\d{3,5}",
+  "LPH": "{N}L\\/H",
+  "ENGKW": "{N}\\/(?:1500|1800|3000|3600)\\(kW\\/rpm\\)",
+  "LIT": "{N}L",
+  "FLOW": "{N}(?:,\\d+)?(?:m[3³]\\/(?:min|s|h)|L\\/(?:S|min))",
+  "TEMP": "{N}°C",
+  "TEXT": "[A-Z][A-Za-z0-9,\\-\\/&() ]{3,}"
+ },
+ "pages": [
+  1,
+  2
+ ],
+ "blocks": [
+  {
+   "page": 1,
+   "x": [
+    0.546,
+    0.79
+   ],
+   "cols": [
+    [
+     0.794,
+     0.956
+    ]
+   ],
+   "y": 0.1162,
+   "pitch": 0.0447,
+   "n": 1,
+   "dark": true,
+   "rows": [
+    {
+     "key": "model",
+     "label": "GENERATOR MODEL",
+     "form": "[A-Z]{2,5}-?[A-Z]*\\d+[A-Z0-9]*"
+    }
+   ]
+  },
+  {
+   "page": 1,
+   "x": [
+    0.565,
+    0.719
+   ],
+   "cols": [
+    [
+     0.794,
+     0.956
+    ]
+   ],
+   "y": 0.1618,
+   "pitch": 0.03771,
+   "n": 12,
+   "rows": [
+    {
+     "key": "power",
+     "label": "Power",
+     "form": "PAIR",
+     "unit": "kW/kVA",
+     "cols": [
+      [
+       0.794,
+       0.874
+      ],
+      [
+       0.8755,
+       0.956
+      ]
+     ]
+    },
+    {
+     "key": "rpm",
+     "label": "Rated speed",
+     "form": "1500|1800|3000|3600",
+     "unit": "r.p.m."
+    },
+    {
+     "key": "volt",
+     "label": "Available voltages",
+     "form": "\\d{3,5}(?:[~\\-\\/]\\d{3,5})*",
+     "unit": "V"
+    },
+    {
+     "key": "hz",
+     "label": "Frequency",
+     "form": "50|60",
+     "unit": "Hz"
+    },
+    {
+     "key": "phase",
+     "label": "Phase",
+     "form": "[13]-PH"
+    },
+    {
+     "key": "pf",
+     "label": "Power factor",
+     "form": "0\\.8|1(?:\\.0)?",
+     "unit": "Cosφ"
+    },
+    {
+     "key": "fuel",
+     "label": "Fuel cons 100%",
+     "form": "NUM",
+     "unit": "L/H"
+    },
+    {
+     "key": "startKw",
+     "label": "Starting power",
+     "form": "NUM",
+     "unit": "kW"
+    },
+    {
+     "key": "battAh",
+     "label": "Recommended battery",
+     "form": "\\d{2,4}",
+     "unit": "Ah"
+    },
+    {
+     "key": "battN",
+     "label": "Number of batteries",
+     "form": "[1-9]"
+    },
+    {
+     "key": "auxV",
+     "label": "Auxiliary voltage",
+     "form": "(?:12|24)V?",
+     "unit": "VDC"
+    },
+    {
+     "key": "chargeA",
+     "label": "Battery charging system,negative ground",
+     "form": "\\d{1,3}",
+     "unit": "A"
+    }
+   ]
+  },
+  {
+   "page": 1,
+   "x": [
+    0.546,
+    0.7
+   ],
+   "cols": [
+    [
+     0.715,
+     0.83
+    ],
+    [
+     0.835,
+     0.956
+    ]
+   ],
+   "y": 0.7084,
+   "pitch": 0.046,
+   "n": 1,
+   "dark": true,
+   "grid": false,
+   "rows": [
+    {
+     "key": "type",
+     "label": "DIMENSION",
+     "form": "OPEN TYPE|SILENT TYPE"
+    }
+   ]
+  },
+  {
+   "page": 1,
+   "x": [
+    0.578,
+    0.682
+   ],
+   "cols": [
+    [
+     0.735,
+     0.822
+    ],
+    [
+     0.838,
+     0.955
+    ]
+   ],
+   "y": 0.7543,
+   "pitch": 0.034,
+   "n": 5,
+   "grid": false,
+   "rows": [
+    {
+     "key": "length",
+     "label": "Length (L)",
+     "form": "SIZE",
+     "unit": "mm"
+    },
+    {
+     "key": "width",
+     "label": "Width (W)",
+     "form": "SIZE",
+     "unit": "mm"
+    },
+    {
+     "key": "height",
+     "label": "Height (H)",
+     "form": "SIZE",
+     "unit": "mm"
+    },
+    {
+     "key": "weight",
+     "label": "Dry weight",
+     "form": "SIZE",
+     "unit": "kg"
+    },
+    {
+     "key": "tank",
+     "label": "Fuel tank",
+     "form": "\\d{2,5}",
+     "unit": "L"
+    }
+   ]
+  },
+  {
+   "page": 2,
+   "x": [
+    0.05,
+    0.278
+   ],
+   "cols": [
+    [
+     0.284,
+     0.476
+    ]
+   ],
+   "y": 0.1445,
+   "pitch": 0.0265,
+   "n": 1,
+   "dark": true,
+   "rows": [
+    {
+     "key": "engineMake",
+     "label": "ENGINE",
+     "form": "[A-Z][A-Za-z\\-]{1,20}[®°]?"
+    }
+   ]
+  },
+  {
+   "page": 2,
+   "x": [
+    0.05,
+    0.278
+   ],
+   "y": 0.1721,
+   "pitch": 0.02489,
+   "n": 13,
+   "cols": [
+    [
+     0.284,
+     0.476
+    ]
+   ],
+   "rows": [
+    {
+     "key": "engine",
+     "label": "Engine model",
+     "form": "[A-Z0-9][A-Z0-9\\-\\/().]{2,}"
+    },
+    {
+     "key": "cyl",
+     "label": "Number of cylinders",
+     "form": "\\d{1,2}"
+    },
+    {
+     "key": "layout",
+     "label": "Cylinder arrangement",
+     "form": "[A-Z°0-9,\\- ]+"
+    },
+    {
+     "key": "cycle",
+     "label": "Cycle",
+     "form": "(?:[24]|two|four)-?strokes?"
+    },
+    {
+     "key": "asp",
+     "label": "Aspiration",
+     "form": "[A-Z,\\-\\/& ]{6,}"
+    },
+    {
+     "key": "combustion",
+     "label": "Combustion system",
+     "form": "TEXT"
+    },
+    {
+     "key": "bore",
+     "label": "Bore x Stroke",
+     "form": "{N}[*x×]{N}mm"
+    },
+    {
+     "key": "disp",
+     "label": "Displacement",
+     "form": "{N}L"
+    },
+    {
+     "key": "compr",
+     "label": "Compression ratio",
+     "form": "\\d{2}(?:\\.\\d+)?:1"
+    },
+    {
+     "key": "engPrime",
+     "label": "Prime power/Speed",
+     "form": "ENGKW"
+    },
+    {
+     "key": "engStandby",
+     "label": "Standby power/Speed",
+     "form": "ENGKW"
+    },
+    {
+     "key": "ratedOut",
+     "label": "Rated output/Speed",
+     "form": "ENGKW"
+    },
+    {
+     "key": "contRating",
+     "label": "Continuous rating/Speed",
+     "form": "ENGKW"
+    },
+    {
+     "key": "gov",
+     "label": "Speed governor",
+     "form": "[A-Z][A-Z\\-\\/ ]{2,}"
+    },
+    {
+     "key": "fuelSys",
+     "label": "Fuel system",
+     "form": "TEXT"
+    },
+    {
+     "key": "coolOpen",
+     "label": "Cooling system (open type)",
+     "form": "\\d{2}°Ctropicalradiator"
+    },
+    {
+     "key": "coolSilent",
+     "label": "Cooling system (silent type)",
+     "form": "\\d{2}°Ctropicalradiator"
+    }
+   ]
+  },
+  {
+   "page": 2,
+   "x": [
+    0.528,
+    0.755
+   ],
+   "y": 0.1721,
+   "pitch": 0.02489,
+   "n": 13,
+   "cols": [
+    [
+     0.764,
+     0.956
+    ]
+   ],
+   "rows": [
+    {
+     "key": "oil",
+     "label": "Total lubrication system capacity",
+     "form": "LIT"
+    },
+    {
+     "key": "coolant",
+     "label": "Coolant capacity (with radiator)",
+     "form": "LIT",
+     "note": "Giữ điều kiện \"with radiator\" như tờ in; tờ in \"Coolant capacity\" trơn là trường coolantPlain."
+    },
+    {
+     "key": "coolantPlain",
+     "label": "Coolant capacity",
+     "form": "LIT"
+    },
+    {
+     "key": "speedStab",
+     "label": "Speed stability (%)",
+     "form": "≤{N}%",
+     "note": "Lưu nhưng KHÔNG gán vào ổn định tần số (điều phối 12/12/2026). Ký hiệu ≤ phải đọc đúng (\"<\" không nhận)."
+    },
+    {
+     "key": "start",
+     "label": "Start type",
+     "form": "[A-Z ]{4,}"
+    },
+    {
+     "key": "exhTemp",
+     "label": "Maximum exhaust temperature",
+     "form": "TEMP"
+    },
+    {
+     "key": "exhFlow",
+     "label": "Exhaust gas flow",
+     "form": "FLOW"
+    },
+    {
+     "key": "backP",
+     "label": "Maximum allowed back pressure",
+     "form": "{N}(?:mbar|kPa)"
+    },
+    {
+     "key": "intake",
+     "label": "Intake air flow",
+     "form": "FLOW"
+    },
+    {
+     "key": "coolAir",
+     "label": "Cooling air flow",
+     "form": "FLOW"
+    },
+    {
+     "key": "waterFlow",
+     "label": "Water flow to engine",
+     "form": "FLOW"
+    },
+    {
+     "key": "ambLimit",
+     "label": "Limiting ambient temp.",
+     "form": "TEMP"
+    },
+    {
+     "key": "coolantRatio",
+     "label": "Coolant ratio",
+     "form": "TEXT"
+    },
+    {
+     "key": "fanKw",
+     "label": "Fan power",
+     "form": "{N}kW"
+    },
+    {
+     "key": "coolSysAir",
+     "label": "Cooling system air flow",
+     "form": "FLOW"
+    },
+    {
+     "key": "coolDesign",
+     "label": "Cooling system design",
+     "form": "TEXT"
+    },
+    {
+     "key": "fuelEsp",
+     "label": "Consumption @ 100% load ESP",
+     "form": "LPH"
+    },
+    {
+     "key": "fuel100",
+     "label": "Consumption @ 100% load PRP",
+     "form": "LPH"
+    },
+    {
+     "key": "fuel75",
+     "label": "Consumption @ 75% load PRP",
+     "form": "LPH"
+    },
+    {
+     "key": "fuel50",
+     "label": "Consumption @ 50% load PRP",
+     "form": "LPH"
+    }
+   ]
+  },
+  {
+   "page": 2,
+   "x": [
+    0.05,
+    0.278
+   ],
+   "y": 0.74,
+   "pitch": 0.0248,
+   "n": 3,
+   "cols": [
+    [
+     0.29,
+     0.476
+    ]
+   ],
+   "rows": [
+    {
+     "key": "excit",
+     "label": "Exciter type",
+     "form": "[A-Z,\\- ]{6,}"
+    },
+    {
+     "key": "altPf",
+     "label": "Power factor",
+     "form": "0\\.8|1(?:\\.0)?"
+    },
+    {
+     "key": "vadj",
+     "label": "Voltage adjust range",
+     "form": "≥{N}%"
+    }
+   ]
+  },
+  {
+   "page": 2,
+   "x": [
+    0.528,
+    0.755
+   ],
+   "y": 0.74,
+   "pitch": 0.0248,
+   "n": 3,
+   "cols": [
+    [
+     0.768,
+     0.956
+    ]
+   ],
+   "rows": [
+    {
+     "key": "vreg",
+     "label": "Voltage regulation NL-FL",
+     "form": "≤±{N}%"
+    },
+    {
+     "key": "insul",
+     "label": "Insulation grade",
+     "form": "[BFH]"
+    },
+    {
+     "key": "ip",
+     "label": "Protection grade",
+     "form": "IP\\d{2}",
+     "passes": [
+      [
+       1,
+       "",
+       1,
+       "IP0123456789"
+      ],
+      [
+       1.5,
+       "",
+       1,
+       "IP0123456789"
+      ],
+      [
+       2,
+       "",
+       1,
+       "IP0123456789"
+      ],
+      [
+       2.5,
+       "",
+       1,
+       "IP0123456789"
+      ],
+      [
+       1,
+       "bold",
+       1,
+       "IP0123456789"
+      ],
+      [
+       1.5,
+       "",
+       1.4,
+       "IP0123456789"
+      ]
+     ],
+     "note": "Mô hình best đọc IP23 thành P23 (12/12/2026): trường để trống, IP lấy từ web (Protection grade, điều phối 12/12/2026)."
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "page": 1,
+   "box": [
+    0.035,
+    0.3,
+    0.495,
+    0.635
+   ],
+   "note": "Đoạn chữ cố định trang 1 (ESP / PRP / COP, chỉ thị CE, điều kiện chuẩn). Chỉ nhận câu khớp trọn một mẫu dưới đây ở ≥ 3 / 6 lượt; giá trị lưu là câu in trên tờ.",
+   "facts": [
+    {
+     "key": "en12100",
+     "text": "EN 12100: 2010",
+     "re": "en12100:2010"
+    },
+    {
+     "key": "en8528_13",
+     "text": "EN ISO 8528-13: 2016",
+     "re": "eniso8528-13:2016"
+    },
+    {
+     "key": "en60204",
+     "text": "EN 60204-1: 2018",
+     "re": "en60204-1:2018"
+    },
+    {
+     "key": "en61000",
+     "text": "EN 61000-6-2: 2019",
+     "re": "en61000-6-2:2019"
+    },
+    {
+     "key": "md",
+     "text": "2006/42/CE Machinery safety",
+     "re": "2006\\/42\\/cemachinerysafety"
+    },
+    {
+     "key": "lvd",
+     "text": "2014/35/EU Low voltage",
+     "re": "2014\\/35\\/eulowvoltage"
+    },
+    {
+     "key": "emc",
+     "text": "2014/30/EU Electromagnetic compatibility",
+     "re": "2014\\/30\\/euelectromagneticcompatibility"
+    },
+    {
+     "key": "ce",
+     "text": "Keypower generators are CE certified",
+     "re": "keypowergeneratorsarececertified"
+    },
+    {
+     "key": "powerIso",
+     "text": "Power according to ISO 8528 and ISO 3046",
+     "re": "poweraccordingtoiso8528andiso3046"
+    },
+    {
+     "key": "overloadPrp",
+     "text": "Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514",
+     "re": "primepower\\(prp\\):(?:(?!continuous).)*tenpercentoverloadcapabili?tyisavai?lableinaccordancewithiso3046,as2789,din6271andbs5514"
+    },
+    {
+     "key": "refCond",
+     "text": "Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity",
+     "re": "ambientreferenceconditions1000mbar,25°?c,30%relativehumidity"
+    }
+   ]
+  }
+ ]
+}
