@@ -2,6 +2,10 @@
 
 Kết luận: đã sửa cả ba lỗi ghi ở `bdk-bac-theo-so-model.md` và nạp lại tờ DSE5510, DSE4310/20, DSE4410/20, DSE4510/20 đời cũ.
 PR NHÁP #1466, nhánh `bdk-bac-theo-so-model`, đầu `6127b3b360674b4d935318becdee55a4e7517af2` (gốc main ab1b667). Chưa mở cho duyệt, chưa merge.
+Đo gộp 12/12 03:50Z (Khoa "đo gộp 1 lần"): bản gộp chỉ để đo #1466 + #1467 (5ff251b1) + #1468 (e435cd6a), không đẩy, test 2.641 / 0.
+Top 30 đủ so main ab1b667 trên bản chụp bidhist 1.556 hồ sơ (dau-vao/cyl-ky/bidhist-snap.json, 926 gói, 1.056 lượt): kết quả giống từng byte.
+63 gói thu nhỏ (có IB2600612866 / 613475): 0 đổi. 6 Gợi ý fixtures: BĐK chọn không đổi, chỉ thêm ghi chú "thấp hơn" (HGM9420N, DSE4520 MKII).
+Bản chụp không có IB2600603983 / 612866 / 613475 bản trên web: phần đó vẫn cần phiên GenSet-Cloud.
 Thêm 07:35Z (Khoa chốt "3 kiểu, DSE7220 ghi tay"): `CM.ctlKinds` đọc thêm ba kiểu dàn chữ tờ hãng (dòng có model tham chiếu bị cắt câu,
 "HGMxxxx/xxxx_HGMxxxx:" và ký tự đại diện "HGM7X" chỉ lấy model có ở tên bảng), kindOf cho đuôi MPU / CAN theo model gốc, DSE7220 ghi tay
 (`CTL_KIND_BY_HAND`, dẫn câu tờ DSE #1011). 15 model chào thêm có loại, không loại cũ nào đổi. Test 2.627 / 0 lỗi, verify 0,
