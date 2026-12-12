@@ -41,12 +41,15 @@ export const groupOf = (rec) => { const kw = kwOf(rec.judge?.keep?.power?.[0]) ?
 // Ô của một trường trên tờ đã nhận: [{ col, printed, filled }]. Ô KHÔNG in giá trị: tờ ghi TBD / TBA / N/A / NA, hoặc hàng không
 // có trên tờ (không thấy nhãn / lưới) — trừ khi `share(key)` ≥ 80 %: mốc cho thấy trường in trên ≥ 80 % tờ cùng nhóm, nên mất
 // nhãn được tính là ô có in mà không đọc được (soát lần 2 #1494 N1: mất nhãn của trường ngoài `core` trước đây rời mẫu số).
+// Tờ tự in lỗi tỉ số nén ("17:01", `judge` bỏ ô): không có số để đọc, như TBD (lượt 6 giai đoạn 2, điều phối 12/12/2026: 10 / 16 ô
+// tỉ số nén trống của lượt là tờ in lỗi mà phép đếm tính là "có in, đọc hỏng" → dừng oan).
+const MISPRINT = /\(lỗi in tỉ số nén\)/;
 export const ROW_SHARE = 0.8;
 export function cellStats(rec, T, share = () => 0) {
   const out = {};
   for (const b of T.blocks) for (const r of b.rows) {
     const n = (r.cols ?? b.cols).length, bad = rec.sheet?.bad ?? {}, drop = rec.judge?.drop ?? {}, lost = missing(bad[r.key]) && share(r.key) < ROW_SHARE;
-    out[r.key] = Array.from({ length: n }, (_, i) => { const k = `${r.key}${i ? "#2" : ""}`, none = lost || /^tờ ghi/.test(bad[k] ?? "") || /^tờ ghi/.test(drop[k] ?? "");
+    out[r.key] = Array.from({ length: n }, (_, i) => { const k = `${r.key}${i ? "#2" : ""}`, none = lost || /^tờ ghi/.test(bad[k] ?? "") || /^tờ ghi/.test(drop[k] ?? "") || MISPRINT.test(drop[k] ?? "");
       return { col: i + 1, printed: !none, filled: rec.judge?.keep?.[r.key]?.[i] != null }; });
   }
   return out;
