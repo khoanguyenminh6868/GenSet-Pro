@@ -1,4 +1,4 @@
-# Keypower OCR giai đoạn 2 — DỪNG ở lượt 6 (12/12/2026; lượt 4 xem dưới)
+# Keypower OCR giai đoạn 2 — DỪNG ở lượt 7 (12/12/2026; lượt 4–6 xem dưới)
 
 **Kết luận:** soát lại MỌI ô công suất của 133 tờ nhận ở lượt 1–3 bằng ảnh mới cắt trên runner: **266 ô, 250 ô có số khớp ảnh, 0 sai**
 (16 ô trống có lý do đúng); p274 3 ô mới khớp. Lượt 4 (run 49013171018-1): 43 tờ đọc, 42 nhận, 1 loại, 7 trang không PDF; soát 440 ô
@@ -26,6 +26,12 @@ temperature" trên 2 tờ p547, p68 (mẫu tờ mới). `_dung.json` GIỮ NGUY�
    nén)" như TBD (không phải ô có in); không nới ngưỡng.
    (c) nhãn lạ "pistonspeed" (p521 p533 p551) là hàng thật của tờ → thêm vào `gate.knownLabels` như hai nhãn lượt 4 (NỢ: thêm hàng vào khung).
    Nợ nhỏ: mã động cơ chỉ khác hoa / thường được nhận theo chữ OCR (p749 "12v4000G24S", p752 "20v4000G14S"): nên lưu viết hoa.
+
+5. **(MỚI) Lượt 7 (49025885745-1): 45 đọc, 43 nhận, 394 ô soát, 0 sai — DỪNG vì công suất đề (startKw) 28 / 43.** 6 / 15 ô trống là tờ
+   in NHIỀU máy đề ("2x10", "2x8.5", "6/5.5", "4.2/5.0"): khung chỉ nhận một số nên bỏ theo thiết kế, OCR đọc đúng; 3 tờ không thấy
+   nhãn; 4 ô OCR lẫn dấu thập phân / 6↔8 (không đủ phiếu, không sinh số sai); p287 TBD bị một phiếu "8D" nên tính là có in; p538 tờ tự
+   lệch hàng. Đề xuất (như câu 4b): `cellStats` coi ô startKw dạng nhiều máy đề ("NxA", "A/B") là không có số đọc được (không nhận
+   số, không nới ngưỡng) và ô mà mọi phiếu khác đều "TBD" là tờ ghi TBD; xoá `_dung.json`. Không nhận "2x10" làm số: phải quyết cách lưu.
 
 Câu cần điều phối quyết:
 1. **Gộp #1541 vào nhánh chạy trước khi review.** Đã làm để lượt 4 giữ ảnh công suất (theo brief "nếu tiện"). Nếu điều phối muốn
