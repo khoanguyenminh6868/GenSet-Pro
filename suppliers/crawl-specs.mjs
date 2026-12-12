@@ -125,20 +125,24 @@ const sameSite = (u, host, lang) => /^https?:/.test(u) && hostOf(u) === host && 
 // seen on a page go before addresses only the sitemap names.
 const MAKE_IN_URL = /(cummins|perkins|weichai|yuchai|sdec|shangchai|deutz|volvo|mtu|mitsubishi|doosan|hyundai|baudouin|kubota|yanmar|isuzu|ricardo|fawde|lovol|scania|kohler|iveco|fpt)/i;
 const bareUrl = (u) => String(u || "").replace(/#0kva$/, "").replace(/\/$/, "");
+// One page however a site writes its address: http / https, with or without "www." / "m.", with or without the last "/"
+// (crawl-so-tran.test.mjs: a site linking both "www.x.com/p" and "x.com/p" had every page read twice). Only to tell
+// addresses apart; the address fetched and saved is the one first seen.
+export const urlKey = (u) => bareUrl(u).replace(/^https?:\/\/(?:www\.|m\.)?/i, "//").replace(/^(\/\/[^/?#]+)/, (h) => h.toLowerCase());
 export function crawlQueue() {
   const items = new Map(), reads = new Map(), done = new Set();
   let seq = 0, menuTurn = true;
   // from: the page the link was found on; null = the sitemap. start: that page is one of the start pages.
   const add = (link, from = null, start = false) => {
-    const u = bareUrl(link), was = items.get(u);
-    if (done.has(u) || (was && (was.from !== null || from === null))) return;
+    const u = bareUrl(link), k = urlKey(u), was = items.get(k);
+    if (done.has(k) || (was && (was.from !== null || from === null))) return;
     const strong = STRONG.test(link), make = (new URL(u).pathname.match(MAKE_IN_URL) || [])[1];
     const group = start && !strong ? "menu" : make ? make.toLowerCase() : from ?? "sitemap";
     const sub = group + " " + (from ?? "");
-    for (const k of [group, sub]) if (!reads.has(k)) reads.set(k, { n: 0, seq: seq++ });
-    items.set(u, { from, group, sub, seq: seq++, rank: (from === null ? 3 : 0) + (strong ? 0 : MODELISH.test(u) ? 1 : 2) });
+    for (const g of [group, sub]) if (!reads.has(g)) reads.set(g, { n: 0, seq: seq++ });
+    items.set(k, { url: u, from, group, sub, seq: seq++, rank: (from === null ? 3 : 0) + (strong ? 0 : MODELISH.test(u) ? 1 : 2) });
   };
-  const first = (ok) => { let best = null; for (const [u, x] of items) if (ok(x) && (!best || x.rank < best.x.rank || (x.rank === best.x.rank && x.seq < best.x.seq))) best = { u, x }; return best; };
+  const first = (ok) => { let best = null; for (const [k, x] of items) if (ok(x) && (!best || x.rank < best.x.rank || (x.rank === best.x.rank && x.seq < best.x.seq))) best = { k, x }; return best; };
   const next = () => {
     if (!items.size) return null;
     const menu = first((x) => x.group === "menu");
@@ -151,10 +155,10 @@ export function crawlQueue() {
       pick = g === undefined ? menu : first((x) => x.sub === sub);
     }
     menuTurn = !menuTurn;
-    items.delete(pick.u); done.add(pick.u); reads.get(pick.x.group).n++; reads.get(pick.x.sub).n++;
-    return pick.u;
+    items.delete(pick.k); done.add(pick.k); reads.get(pick.x.group).n++; reads.get(pick.x.sub).n++;
+    return pick.x.url;
   };
-  return { add, next, left: () => items.size, skip: (u) => { done.add(bareUrl(u)); items.delete(bareUrl(u)); } };
+  return { add, next, left: () => items.size, skip: (u) => { done.add(urlKey(u)); items.delete(urlKey(u)); } };
 }
 // Addresses of /sitemap.xml (an index: its first 5 files, those named after products first) that look like a product or
 // a series. No sitemap, or one that does not answer: none.
@@ -177,12 +181,13 @@ async function readXml(url) {
 // only the start pages are read, and a page refused with 403 / 429 ends the reading (a chosen list is not pushed
 // through a site that refuses). Returns { read: addresses asked for, failed, fetched }.
 export async function readSite({ site, starts, max = Infinity, extra = [], onPage, stop = {}, follow = true, delay = 0, deadline = Infinity, getPage = get, readSitemap = sitemapUrls }) {
-  const host = hostOf(site), q = crawlQueue(), asked = new Set(), failed = [], paths = new Map();
+  const host = hostOf(site), q = crawlQueue(), asked = new Set(), seen = new Set(), failed = [], paths = new Map();
+  const had = (u) => seen.has(urlKey(u));
   let cut = 0;
   const limit = follow ? Math.min(max, PAGE_GUARD) : Infinity, time = () => !stop.done && Date.now() < deadline;
   let lang = null, fetched = 0;
   const open = async (u, start) => {
-    asked.add(u); q.skip(u);
+    asked.add(u); seen.add(urlKey(u)); q.skip(u);
     if (delay) await new Promise((r) => setTimeout(r, delay));
     let page; try { page = await getPage(u); fetched++; } catch (e) {
       if (!/^HTTP (404|410)\b/.test(e.message)) failed.push(u);
@@ -190,27 +195,27 @@ export async function readSite({ site, starts, max = Infinity, extra = [], onPag
       return follow || !/^HTTP (403|429)\b/.test(e.message);
     }
     if (process.env.DEBUG) console.log("  +", u);
-    asked.add(bareUrl(page.url)); q.skip(page.url);
+    asked.add(bareUrl(page.url)); seen.add(urlKey(page.url)); q.skip(page.url);
     // The home page answered in another language (/vi/ for a visit from Vietnam): that language is followed too.
     if (u === bareUrl(site)) lang = (new URL(page.url).pathname.match(/^\/([a-z]{2})(\/|$)/) || [])[1] || null;
     onPage(page);
     if (follow) for (const l of linksOf(page.html, page.url, host, lang)) q.add(l, u, start);
     return true;
   };
-  for (const s of starts.map(bareUrl)) if (fetched < limit && time() && !asked.has(s) && !(await open(s, true))) return { read: asked, failed, fetched, refused: s };
+  for (const s of starts.map(bareUrl)) if (fetched < limit && time() && !had(s) && !(await open(s, true))) return { read: asked, failed, fetched, refused: s };
   if (follow && fetched < limit && time()) for (const l of await readSitemap(site, host)) q.add(l);
   // A site where most addresses fail ends too: four addresses for each page of the limit.
   while (fetched < limit && asked.size < limit * 4 && time()) {
     const u = q.next(); if (!u) break;
-    if (asked.has(u)) continue;
+    if (had(u)) continue;
     const { pathname, search } = new URL(u), k = search ? paths.get(pathname) || 0 : 0;
     if (k >= QUERY_GUARD) { cut++; continue; }
     if (search) paths.set(pathname, k + 1);
     await open(u, false);
   }
   // Pages with tables from the last crawl that nothing links to any more: asked once, so a page that is gone (404) goes.
-  for (const u of extra.map(bareUrl)) if (hostOf(u) === host && !asked.has(u) && !q.left() && fetched < limit && time()) await open(u, false);
-  const left = follow ? q.left() + cut : starts.filter((u) => !asked.has(bareUrl(u))).length;
+  for (const u of extra.map(bareUrl)) if (hostOf(u) === host && !had(u) && !q.left() && fetched < limit && time()) await open(u, false);
+  const left = follow ? q.left() + cut : starts.filter((u) => !had(u)).length;
   return { read: asked, failed, fetched, left, why: !left ? "" : cut && !q.left() ? `một địa chỉ có hơn ${QUERY_GUARD} bộ lọc / phân trang` : !time() ? "hết giờ" : fetched >= limit || asked.size >= limit * 4 ? `chạm chốt ${limit} trang` : "" };
 }
 // The title a table is saved under. Some sites fill <title> with the page heading twice for search engines
@@ -498,7 +503,7 @@ async function crawl(id, stop = {}) {
   if (stop.done) return { id, fetched, pages: 0, rows: 0 };
   // A page that did not answer this time keeps its tables, even when other pages make up the number of lines. So does a
   // page of the same site this crawl did not come to: past the page budget is not gone.
-  const unread = oldUrls.filter((u) => hosts.has(hostOf(u)) && !asked.has(bareUrl(u)));
+  const askedKeys = new Set([...asked].map(urlKey)), unread = oldUrls.filter((u) => hosts.has(hostOf(u)) && !askedKeys.has(urlKey(u)));
   const back = carryOver(old, [...failed, ...unread], found, n, (m) => { const f = path.join(dir, `${m}.md`); return fs.existsSync(f) ? fs.readFileSync(f, "utf8") : null; });
   found.push(...back.found); pages.push(...back.pages);
   const rows = found.reduce((a, t) => a + t.rows.length, 0);

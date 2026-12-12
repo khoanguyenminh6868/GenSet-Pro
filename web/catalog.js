@@ -2458,7 +2458,63 @@
       if (f) { o.fuel = f.fuel; o.fuelFrom = f.from; o.fuelWhy = f.why; }
     }
     if (notes) silentRows(s, out, notes, note);
-    return meccaFreq(s, altMakeAsk(mergeRepeats(splitEngineCells(s, namedPower(s, tableDrops(s, rowExceptions(s, comboCyls(s, columnSpecs(s, out, note), note), note), note), note), note))));
+    return meccaFreq(s, altMakeAsk(preferSheet(s, notes, mergeRepeats(splitEngineCells(s, namedPower(s, tableDrops(s, rowExceptions(s, comboCyls(s, columnSpecs(s, out, note), note), note), note), note), note)))));
+  }
+  // Datasheet before web page (uu-tien-pdf, Khoa 12/12/2026 "mọi NCC có datasheet PDF thì lấy số từ PDF thay số trên trang
+  // web, web chỉ bù chỗ PDF không có"). Records of ONE supplier with the same part, model (keyOf) and frequency (both
+  // unstated counts as the same; one stated and one not does not): a figure of a page record (n 101–999, 10001–19999) whose
+  // key a datasheet record (n 1001–1999, 20001–29999) also gives, with other numbers than every datasheet value of that key,
+  // is left out of the page record; so is a power level + unit the datasheet gives otherwise. What only the page gives stays
+  // (other keys, other levels, models / frequencies no datasheet has). A set's own figures and power only between records of
+  // the same genset model (see sameSet). Same numbers in other words ("6" ↔ "6L") is no
+  // difference. Each figure left out is noted ("ưu tiên tờ PDF"), so unread-tables / the measure list every one.
+  const isPageN = (n) => (n >= 101 && n <= 999) || (n >= 10001 && n <= 19999);
+  const isSheetN = (n) => (n >= 1001 && n <= 1999) || (n >= 20001 && n <= 29999);
+  // "2,100" is 2100 (a comma + exactly three digits is a thousands mark, Khoa 14/11), any other comma a decimal point.
+  const sameFig = (a, b) => {
+    const th = (v) => String(v).replace(/(\d),(\d{3})(?![\d,])/g, "$1$2");
+    const x = numbersOf(th(a)), y = numbersOf(th(b));
+    if (x.length || y.length) return x.length === y.length && x.every((v, i) => Math.abs(v - y[i]) < 1e-9);
+    const w = (v) => String(v).toLowerCase().replace(/[\s\p{P}]+/gu, "");
+    return w(a) === w(b);
+  };
+  function preferSheet(s, notes, list) {
+    const keyOfRec = (o) => `${o.kind}\n${keyOf(o.model || "")}\n${o.freq || ""}`;
+    const sheets = new Map();
+    for (const o of list) if (o.model && isSheetN(+o.n)) { const k = keyOfRec(o); sheets.set(k, [...(sheets.get(k) || []), o]); }
+    if (!sheets.size) return list;
+    // A figure of the part itself (bore, displacement… of an engine; poles, IP… of an alternator) is the same for every set
+    // with that part; a set's figure (power, fuel, weight, dimensions…) only between records naming the same genset model:
+    // one engine is often in two sets of one supplier with other ratings (aosif S6R2-PTA-C 500 / 520 kW).
+    const partOwn = (o, key) => SPEC[key]?.scope === o.kind;
+    const sameSet = (o) => (x) => !!(o.genset && x.genset && keyOf(o.genset) === keyOf(x.genset));
+    const say = (o, key, web, sheet, n) => notes && notes.push({ supplierId: s.id, n: o.n, table: o.table, title: String(o.title || ""), row: o.row, reason: "ưu tiên tờ PDF: bỏ số trang web khác tờ", detail: `${o.kind} ${o.model}${o.freq ? ` ${o.freq} Hz` : ""} ${key}: web "${web}" ↔ tờ n${n} "${sheet}"`.slice(0, 200) });
+    return list.map((o) => {
+      const g = o.model && isPageN(+o.n) && sheets.get(keyOfRec(o));
+      if (!g) return o;
+      let specs = o.specs, power = o.power;
+      if ((o.specs || []).length) specs = o.specs.filter((sp) => {
+        const theirs = (partOwn(o, sp.key) ? g : g.filter(sameSet(o))).flatMap((x) => (x.specs || []).filter((y) => y.key === sp.key).map((y) => ({ v: y.value, n: x.n })));
+        if (!theirs.length || theirs.some((y) => sameFig(sp.value, y.v))) return true;
+        say(o, sp.key, sp.value, theirs.map((y) => y.v).join(" / "), theirs[0].n);
+        return false;
+      });
+      if (o.power) {
+        const kept = {};
+        for (const [rt, p] of Object.entries(o.power)) {
+          if (!p) continue;
+          const q = {};
+          for (const [u, v] of Object.entries(p)) {
+            const theirs = g.filter(sameSet(o)).map((x) => ({ v: x.power?.[rt]?.[u], n: x.n })).filter((y) => y.v != null);
+            if (theirs.length && !theirs.some((y) => Math.abs(+y.v - +v) < 1e-9)) { say(o, `${rt} ${u}`, v, theirs.map((y) => y.v).join(" / "), theirs[0].n); continue; }
+            q[u] = v;
+          }
+          if (Object.keys(q).length) kept[rt] = q;
+        }
+        power = Object.keys(kept).length ? kept : null;
+      }
+      return specs === o.specs && JSON.stringify(power) === JSON.stringify(o.power) ? o : { ...o, specs, power };
+    });
   }
   // A machine row (a code cell + at least two figures) of a table that DID give records, which gave none and was not said anywhere
   // (buoc-3-p2, "dòng bị bỏ phải ghi note": kaihua "P086T1-1", fengmao "U I224D", ettes "1104C-44TAG1/ 1104D-E44TAG 1 ★", jianghao
