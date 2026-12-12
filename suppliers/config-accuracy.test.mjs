@@ -739,13 +739,33 @@ test("a table whose models run across: any row may be quoted, each figure from t
   const s = [{ id: "cam", country: "CN", confidence: "medium", role: "genset_oem", specTables: [{ n: 103, title: "Cameo diesel generators", header: [],
     rows: ["| Rated Frequency(Hz) | 50 | 50 | 50", "| Rated Power(kva) | 6.5 | 7 | 8", eng, "| Displacement(CC) | 499 | 531 | 633"] }] }];
   const src = { kind: "catalog", supplierId: "cam", n: 103, line: eng };
-  const r = (offered) => ({ requirements: [{ item: "Dung tích", requirement: "≥ 600 cc", quote: "Dung tích xi lanh ≥ 11 lít", part: "engine", level: "core" }],
+  // Codex R229: the HSMT quote states the threshold (was "≥ 600 cc" quoting "Dung tích xi lanh ≥ 11 lít").
+  const small = `${hsmt}\nDung tích xi lanh ≥ 600 cc`;
+  const r = (offered, quote = "Dung tích xi lanh ≥ 600 cc") => ({ requirements: [{ item: "Dung tích", requirement: "≥ 600 cc", quote, part: "engine", level: "core" }],
     configs: [{ rank: 1, engine: { model: "CP198FE", src }, suppliers: [{ supplierId: "cam", n: 103, line: eng }],
       checks: [{ item: "Dung tích", part: "engine", status: "met", offered, sourceQuote: "| Displacement(CC) | 499 | 531 | 633" }] }] });
-  const ok = check(r("633 cc (cột CP198FE)"), { hsmtText: hsmt, suppliers: s, readWeb: () => null, origin: "all" });
+  const ok = check(r("633 cc (cột CP198FE)"), { hsmtText: small, suppliers: s, readWeb: () => null, origin: "all" });
   assert.equal(ok.result.configs[0].checks[0].status, "met");
-  const wrong = check(r("531 cc"), { hsmtText: hsmt, suppliers: s, readWeb: () => null, origin: "all" });
+  const wrong = check(r("531 cc"), { hsmtText: small, suppliers: s, readWeb: () => null, origin: "all" });
   assert.equal(wrong.result.configs[0].checks[0].status, "unclear");
+  // The threshold the HSMT never states (≥ 600 cc against "≥ 11 lít"): not met, whatever the source says.
+  const off = check(r("633 cc (cột CP198FE)", "Dung tích xi lanh ≥ 11 lít"), { hsmtText: hsmt, suppliers: s, readWeb: () => null, origin: "all" });
+  assert.equal(off.result.configs[0].checks[0].status, "unclear");
+  assert.ok(off.problems.some((p) => /ngưỡng "≥ 600 cc" không có trong câu trích HSMT/.test(p)), off.problems.join("\n"));
+});
+
+test("Codex R229: a requirement's threshold is compared with its HSMT quote (figure and unit kind)", async () => {
+  const { reqQuoteOff, hsmtFigsOf } = await import("./config-bot.mjs");
+  assert.equal(reqQuoteOff("≥ 600 cc", ["Dung tích xi lanh ≥ 11 lít"]), 'ngưỡng "≥ 600 cc" không có trong câu trích HSMT');
+  assert.equal(reqQuoteOff("≥ 11 cc", ["Dung tích xi lanh ≥ 11 lít"]), 'ngưỡng "≥ 11 cc" khác đơn vị câu trích HSMT');
+  assert.equal(reqQuoteOff("≥ 11 L", ["Dung tích xi lanh ≥ 11 lít"]), "");
+  assert.equal(reqQuoteOff("≤ 15,2 L", ["Dung tích ≤ 15.2 lít"]), "");
+  assert.equal(reqQuoteOff("≤ 1.500 vòng/phút", ["Tốc độ quay vòng/phút ≤ 1500"]), "");
+  // A figure the HSMT states on another line counts.
+  const figs = hsmtFigsOf("Công suất liên tục kWm ≥ 600\nCông suất tối đa kWm ≥ 660");
+  assert.equal(reqQuoteOff("Liên tục ≥ 600 kWm; tối đa ≥ 660 kWm", ["Công suất liên tục kWm ≥ 600"], figs), "");
+  // No quote: nothing to compare.
+  assert.equal(reqQuoteOff("≥ 600 cc", []), "");
 });
 
 test("a largest displacement of the HSMT ('≤ 15,2 L') leaves larger engines out", () => {
@@ -772,10 +792,11 @@ test("a table whose models run across is read from the right: rows with two labe
   const s = [{ id: "lp", country: "CN", confidence: "medium", role: "genset_oem", specTables: [{ n: 103, title: "LPG generators", header: [],
     rows: [eng, "| Rated.AC output (KVA) | 2.0 | 5.0 | 8.5"] }] }];
   const src = { kind: "catalog", supplierId: "lp", n: 103, line: eng };
-  const r = (offered) => ({ requirements: [{ item: "Công suất", requirement: "≥ 5 kVA", quote: "Dung tích xi lanh ≥ 11 lít", part: "genset", level: "core" }],
+  // Codex R229: quotes the HSMT line of its threshold (was "≥ 5 kVA" quoting "Dung tích xi lanh ≥ 11 lít").
+  const r = (offered) => ({ requirements: [{ item: "Công suất", requirement: "≥ 5 kVA", quote: "Công suất ≥ 5 kVA", part: "genset", level: "core" }],
     configs: [{ rank: 1, engine: { model: "LPG420", src }, suppliers: [{ supplierId: "lp", n: 103, line: eng }],
       checks: [{ item: "Công suất", part: "genset", status: "met", offered, sourceQuote: "| Rated.AC output (KVA) | 2.0 | 5.0 | 8.5" }] }] });
-  const opts = { hsmtText: hsmt, suppliers: s, readWeb: () => null, origin: "all" };
+  const opts = { hsmtText: `${hsmt}\nCông suất ≥ 5 kVA`, suppliers: s, readWeb: () => null, origin: "all" };
   assert.equal(check(r("5.0 kVA"), opts).result.configs[0].checks[0].status, "met");
   assert.equal(check(r("8.5 kVA"), opts).result.configs[0].checks[0].status, "unclear");
 });

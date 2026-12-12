@@ -54,6 +54,10 @@ test("datasheet một model: các khối cùng nguồn tier A ghi đúng model, 
   assert.deepEqual(sh.quotes.map((q) => q.line), ["Denyo Co., Ltd.", "Diesel generator DXG100ESX"]);
   assert.equal(gensetSheetOf(sup("C"), 5001, "DXG100ESX"), null);
   assert.equal(gensetSheetOf(sup(), 5001, "ZX4B140-G1"), null);
+  // Codex R232: a tier A page of two gensets gives only the quotes of this one, not the other's figures.
+  const two = sup();
+  two.sources[0].quote = ["Denyo Co., Ltd.", "Diesel generator DXG100ESX", "DXG100ESX Prime 100 kVA", "DXG80ESX Prime 80 kVA"];
+  assert.deepEqual(gensetSheetOf(two, 5001, "DXG100ESX").quotes.map((q) => q.line), ["Diesel generator DXG100ESX", "DXG100ESX Prime 100 kVA"]);
   const f = sheetFacts(sh);
   assert.deepEqual(f.filter((x) => x.key === "vreg").map((x) => [x.part, x.value, x.block]), [["alternator", "≤±0.5", "Voltage"]]);
   assert.deepEqual(f.filter((x) => x.key === "altKva").map((x) => [x.part, x.value]), [["alternator", "100"]]);
