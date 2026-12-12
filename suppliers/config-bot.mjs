@@ -2277,6 +2277,9 @@ export function minsForSize(t, size, sizes, extra = "") {
 // genset in kVA is an engine section whose heading is lines above ("Loại động cơ ... Công suất liên tục ≥ 15,5 kW"): none.
 // A kW figure well below the kVA one (12.5 kVA and 5 kW) is a second, smaller genset: none.
 const PRIME_W = /prime|li[êe]n t[ụu]c|continuous|c[ơo] b[ảa]n|th[ưư][ờo]ng xuy[êe]n/gi, STANDBY_W = /standby|d[ựu] ph[òo]ng|emergency|kh[ẩa]n c[ấa]p/gi;
+const SET_W = /t[ổo] m[áa]y|genset|generating set|generator set/i;
+const ALT_W = /đ[ầa]u ph[áa]t|alternator/i;
+const ALT_LINE = /^\s*(?:[-+*•]|\d{1,2}(?:\.\d{1,2})*\.?)?\s*(?:đ[ầa]u ph[áa]t|alternator)\b/i;
 const ENGINE_W = /đ[ộo]ng c[ơo]|engine|t[ốo]i [đd]a|max/i, KVA_FIG = /c[ôo]ng su[ấa]t[^\n]{0,60}\n?\s*(?:≥|>=)?\s*\d[\d.,]*\s*kVA/i;
 const nearest = (t, i, re) => { let best = Infinity; for (const m of t.matchAll(re)) best = Math.min(best, Math.abs(m.index - i)); return best; };
 export const powerMins = (t) => powerRead(t).mins;
@@ -2326,9 +2329,21 @@ export function powerRead(t) {
   for (const m of text.matchAll(/(?:≥|>=|tối thiểu|không (?:nhỏ|thấp) hơn)\s*:?\s*(\d{1,3}(?:[.,]\d{3})+|\d{1,4}(?:[.,]\d+)?)\s*(kVA|kW)\b(?:\s*\/\s*(\d{1,3}(?:[.,]\d{3})+|\d{1,4}(?:[.,]\d+)?)\s*(kVA|kW)\b)?/gi)) {
     const around = text.slice(Math.max(0, m.index - 160), m.index + 160), at = Math.min(m.index, 160);
     const p = nearest(around, at, PRIME_W), sb = nearest(around, at, STANDBY_W);
-    if (!(p < sb && p <= 120) || ENGINE_W.test(text.slice(Math.max(0, m.index - 300), m.index).split("\n").slice(-2).join(" "))) continue;
-    prime.push(pair(m[1], m[2], m[3], m[4], m.index));
+    // The engine's words of the line before do not reach a figure whose own line names the SET ("Năm sản xuất: Động cơ, đầu phát, …"
+    // then "Công suất liên tục của tổ máy: ≥ 8,5 kVA / 8,5 kW", IB2400159665; no-nho-bo-doc 12/12/2026: the 8,5 was left out and the
+    // alternator's 11 kVA / 11 kW of a later line became the minimum). Only when the own line has no engine word itself.
+    const own = text.slice(text.lastIndexOf("\n", m.index - 1) + 1, m.index);
+    // (not "Tổ máy phát điện 35 kVA: Đầu phát - công suất liên tục: ≥ 30 kVA", IB2300343943: the set's heading, the alternator's line)
+    const ofSet = SET_W.test(own) && !ENGINE_W.test(own) && !ALT_W.test(own);
+    if (!(p < sb && p <= 120) || (!ofSet && ENGINE_W.test(text.slice(Math.max(0, m.index - 300), m.index).split("\n").slice(-2).join(" ")))) continue;
+    const v = pair(m[1], m[2], m[3], m[4], m.index);
+    Object.defineProperty(v, "of", { value: ofSet ? "set" : ALT_LINE.test(own) && !SET_W.test(own) ? "alt" : null });
+    prime.push(v);
   }
+  // The alternator's own line ("Đầu phát: loại, điện áp, công suất: … công suất liên tục ≥ 11 kVA/11 kW", same HSMT) gives the
+  // alternator's rating: left out ONLY when a line naming the set gave its figure (the alternator's line may be the only figure an HSMT
+  // gives, and it stays then, as before).
+  if (prime.some((v) => v.of === "set")) for (let i = prime.length - 1; i >= 0; i--) if (prime[i].of === "alt") prime.splice(i, 1);
   // 2026-11-04 regression: "Công suất liên tục (100% tải) 125kVA / 100 kW", "Công suất liên tục (kVA/kW) 100/80" and the
   // figure on the next line ("Công suất liên tục:" / "2.250kVA/1.800kW") were missed.
   // Also "(Kw/KVA) 60/75", "200/160 (kVA/kW)", "liên tục/ dự phòng: 6/6,5 KVA" and "Continuous 110KVA" (2026-11-04).
