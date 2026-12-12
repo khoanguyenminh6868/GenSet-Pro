@@ -21,7 +21,7 @@
 - **Top 30 #1534**: 1.043 lượt y hệt, 14 lượt đổi (12 gói), 100 % ở gói có nhóm đổi. Điểm chỉ khác ở các lượt đó (nhóm có cộng điểm). Hạng 1 đổi 6 lượt.
 - **Đo nhóm theo cỡ** (#1536): 146 gói nhiều cỡ, 335 lượt cỡ lô + 325 lượt cỡ HSMT. Đổi đúng 2 gói: IB2500280002 cỡ 15 kVA g20eu → g7eu (lô + HSMT), IB2400494037 cỡ 50 kVA g20 → g7. Top 30: 1.055 lượt y hệt, 2 lượt đổi (đúng 2 lượt đó), điểm 0 khác, hạng 1 không đổi.
 - **Check:** trên 22 Gợi ý cấu hình đã lưu, cả câu đồng bộ lẫn nhóm đều y hệt ở #1529 và #1534 → `check` không đổi.
-- **Test:** #1529 có 2.798 test, 0 lỗi; #1534 có 2.815 test, 0 lỗi; #1536: 3 tệp liên quan 12/12 đạt (một test cũ đọc chữ `originOfHsmt(text)` đã nới), bộ đầy đủ chờ CI. Test mới đỏ trên gốc.
+- **Test:** #1529 có 2.798 test, 0 lỗi; #1534 có 2.815 test, 0 lỗi; #1536: 3 tệp liên quan 12/12 đạt (một test cũ đọc chữ `originOfHsmt(text)` đã nới), CI `suppliers` xanh. Test mới đỏ trên gốc.
 - **Quét nhóm nước khác nhau giữa động cơ và đầu phát** (bảng G): 5 gói. Main đọc sai 1 gói (IB2600309163, sửa ở #1534); 1 gói nhiều cỡ (IB2500280002, sửa ở #1536); 3 gói đọc đúng.
 - **Web:** không tự đọc nhóm nước của HSMT, chỉ có ô chọn "Tất cả / Trung Quốc / G7 / G20 / Khác"; "Tất cả" thì bot theo HSMT (`originOfHsmt`).
 

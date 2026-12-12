@@ -3,7 +3,7 @@
 - XONG #1534 (NHÁP, đầu 2631b84c67c719ace35c50168d4843eeb06244a9, gốc main 192732f5): originOfHsmt không lấy nhóm của đầu phát / BĐK làm nhóm lọc động cơ. CI xanh.
 - XONG #1536 (NHÁP, đầu 4c6fae2cf725479ab496d1843a528f3560538fa6, gốc #1534): gói nhiều cỡ đọc nhóm nước theo từng cỡ (IB2500280002 15 kVA → EU/G7).
 - Đo mọi dữ liệu (1.556 HSMT, 1.703 lô, 12 Phân tích): brandSyncOf đổi 34 HSMT / 62 lô (96 mục soát tay); top 30: 1.019 y hệt, 38 đổi, điểm 0 khác, hạng 1 đổi 4. originOfHsmt (#1534) đổi 2 HSMT / 14 lô; top 30 14 đổi. Theo cỡ (#1536): 660 lượt cỡ, đổi 2 gói; top 30 2 đổi, hạng 1 0. 22 configmatch: 0 đổi.
-- Test: #1529 2.798 / 0 lỗi, #1534 2.815 / 0 lỗi, #1536 tệp liên quan 12 / 0 (bộ đủ: CI).
+- Test: #1529 2.798 / 0 lỗi, #1534 2.815 / 0 lỗi, #1536 tệp liên quan 12 / 0; CI cả ba PR xanh.
 - Báo cáo: nghiem-thu/sua-brandsyncof.md + .tsv (bảng A–H2).
 - Chờ Khoa: thứ tự merge; PDF hai cột (việc riêng); giữ "một tổ máy" khi HSMT không có tiêu đề cỡ.
 - Bị chặn: send_message về phiên cha session_011tAj4PjqoKhorAt48WnvbA bị từ chối (elevated_session_untrusted_device). Không lách.
