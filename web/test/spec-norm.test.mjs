@@ -176,12 +176,58 @@ const CASES = [
   ["pf", "Power factor", "1(0.8)", null, { options: [1, 0.8], missing: ["ambiguous"] }], // bison-zhejiang
   ["pf", "Power factor", "0.8（Lag）", null, { num: 0.8, cond: { lagging: true }, missing: [] }], // jichai-huanneng
   // tank
-  ["tank", "Fuel Tank", "60 L", null, { unit: "L", num: 60, missing: [] }], // himoinsa-china
-  ["tank", "Fuel Tank Capacity (L)", "25", null, { unit: "L", num: 25, missing: [] }], // victory-generator
-  ["tank", "Fuel tank capacity", "780", null, { unit: null, num: 780, missing: ["unit"] }], // longkai-power
-  ["tank", "FuelTank (lt)", "2 x 950", null, { unit: "L", num: 950, cond: { count: 2 }, missing: [] }], // teksan
+  // Trần / vỏ của bồn (Khoa 12/12/2026, them-truong-chuan): nguồn không ghi thì missing "enclosure", như kích thước / khối lượng.
+  ["tank", "Fuel Tank", "60 L", null, { unit: "L", num: 60, missing: ["enclosure"] }], // himoinsa-china
+  ["tank", "Fuel Tank Capacity (L)", "25", null, { unit: "L", num: 25, missing: ["enclosure"] }], // victory-generator
+  ["tank", "Fuel tank capacity", "780", null, { unit: null, num: 780, missing: ["unit", "enclosure"] }], // longkai-power
+  ["tank", "FuelTank (lt)", "2 x 950", null, { unit: "L", num: 950, cond: { count: 2 }, missing: ["enclosure"] }], // teksan
   ["tank", "Fuel tank", "Capable of continuous use for over 10 hours", null, { cond: { runtime_h: 10 }, missing: ["value"] }], // kaichen-jiangsu
-  ["tank", "FUEL TANK GAL. (LITERS)", "4.0 GAL. (15 L.) METAL FUEL TANK WITH GAUGE, TWIST-CAP, & SLOSH VALVE", null, { unit: "L", num: 15, cond: { gal: 4 }, missing: [] }], // gillette-generators
+  ["tank", "FUEL TANK GAL. (LITERS)", "4.0 GAL. (15 L.) METAL FUEL TANK WITH GAUGE, TWIST-CAP, & SLOSH VALVE", null, { unit: "L", num: 15, cond: { gal: 4 }, missing: ["enclosure"] }], // gillette-generators
+  ["tank", "Fuel Tank (Open Type)", "200 L", null, { unit: "L", num: 200, cond: { enclosure: "open" }, missing: [] }],
+  ["tank", "Fuel tank capacity", "200 L", { title: "HYW-13 T5 Soundproof" }, { unit: "L", num: 200, cond: { enclosure: "enclosed" }, missing: [] }],
+  // Trường mới Khoa duyệt 12/12/2026 (them-truong-chuan): số + đơn vị NGUỒN GHI, không quy đổi; điều kiện chỉ từ nhãn.
+  ["exhTemp", "Exhaust Gas Temperature: Prime", "500 (932)", { header: [] }, { unit: null, num: 500, cond: { rating: "prime" }, missing: ["unit"] }], // genlitec: không có ô đơn vị
+  ["exhTemp", "Exhaust Gas Temperature (Standby)", "423°C", null, { unit: "°C", num: 423, cond: { rating: "standby" }, missing: [] }], // aosif n1104
+  ["exhTemp", "排气温度（℃）", "≤650", null, { unit: "°C", num: 650, cond: { op: "≤" }, missing: [] }], // wudong-wuxi n102
+  ["exhTemp", "排烟温度", "405/410(℃)", null, { unit: "°C", options: [405, 410], missing: ["ambiguous"] }], // hengke-jiangsu: hai số không ghi của gì
+  ["exhTemp", "Exhaust Gas Temp.", "600", { header: ["| Genset Model | Engine Model | Exhaust Gas Temp. | Battery Vol.", "| KVA/KW | L | ºC | V"] }, { unit: "°C", num: 600, missing: [] }], // wintpower n145
+  ["exhFlow", "Exhaust Gas Flow: Standby", "13.3 (470)", null, { num: 13.3, cond: { rating: "standby" }, missing: ["unit"] }],
+  ["exhFlow", "• Exhaust Gas Flow @Standby Rating", "280L/S", null, { unit: "L/s", num: 280, cond: { rating: "standby" }, missing: [] }], // sanq n1087
+  ["exhFlow", "Exhaust gas flow (L/s)", "1633", null, { unit: "L/s", num: 1633, missing: [] }], // gfe-power: đơn vị ở nhãn
+  ["backPress", "Max Back Pressure at Standby Power", "6.8 kPa", null, { unit: "kPa", num: 6.8, cond: { rating: "standby" }, missing: [] }], // aosif
+  ["backPress", "Max back pressure", "85mbar", null, { unit: "mbar", num: 85, missing: [] }], // westinpower: giữ mbar, không đổi kPa
+  ["backPress", "允许背压", "10(KPa)", null, { unit: "kPa", num: 10, missing: [] }], // hengke
+  ["intakeAir", "进气流量 Air intake flow (L/sec)", "1655", null, { unit: "L/s", num: 1655, missing: [] }], // shanhua
+  ["intakeAir", "Intake air flow", "14.22m³/min", null, { unit: "m³/min", num: 14.22, missing: [] }], // voltgent n1011: chữ số 3 của m³ không là số
+  ["intakeAir", "Intake air flow", "3.22", null, { num: 3.22, missing: ["unit"] }], // voltgent n1001: không đoán đơn vị
+  ["intakeAir", "INTAKE AIR CONSUMPTION", "67.54 CFM", null, { unit: "cfm", num: 67.54, missing: [] }], // winco
+  ["coolAir", "Cooling Fan Air Flow", "130", null, { num: 130, missing: ["unit"] }], // hosem n111: ô đơn vị "m3/min" catalog.js đưa vào unitCell (test bảng ở catalog)
+  ["coolAir", "Radiator Cooling Airflow:", "121.2 (4280)", null, { num: 121.2, missing: ["unit"] }], // genlitec n1014
+  ["coolAir", "Fan air flow w/o restriction (m3/s)", "1,86", null, { unit: "m³/s", num: 1.86, missing: [] }], // gfe-power n1001
+  ["coolAir", "Cooling Air Flow 60 Hz", "35,4 m3/min", null, { unit: "m³/min", num: 35.4, cond: { hz: 60 }, missing: [] }], // dạng nhãn teksan (nhãn này catalog.js để ở airflow đầu phát)
+  ["exhFlow", "Exhaust Gas flow m3/min", "235", null, { unit: "m³/min", num: 235, missing: [] }], // wintpower n102
+  ["exhFlow", "最大排气流量 Exhaust flow (L/sec)", "1253", null, { unit: "L/s", num: 1253, missing: [] }], // shanhua n1027
+  ["backPress", "Maximum Allowable Back Pressure:", "6 (1.8)", null, { num: 6, missing: ["unit"] }], // genlitec n1013 (ô đơn vị ở unitCell)
+  ["backPress", "Max Back Pressure, Standby Power, Turbo", "10.1 kPa", null, { unit: "kPa", num: 10.1, cond: { rating: "standby" }, missing: [] }], // aosif n1055
+  ["intakeAir", "Combustion Air Flow Prime", "69 (2437)", null, { num: 69, cond: { rating: "prime" }, missing: ["unit"] }], // genlitec n1013
+  ["starterKw", "Starting power", "7 kW", null, { unit: "kW", num: 7, missing: [] }], // hipower n102
+  ["starterKw", "Starting power", "2.5 kW", null, { unit: "kW", num: 2.5, missing: [] }], // hipower n120
+  ["starterKw", "Starting power", "7", null, { num: 7, missing: ["unit"] }], // không đoán đơn vị
+  ["chargeA", "Battery Charging System, Negative Ground", "40 A", null, { unit: "A", num: 40, missing: [] }], // aosif n1016
+  ["chargeA", "Charging current", "5A(DC)", null, { unit: "A", num: 5, missing: [] }], // sevenpower-chengdu n103
+  ["chargeA", "• Battery Charging Alternator", "• Permanent Magnet Excitation", null, { missing: ["value"] }], // hipower n1002: không có số
+  ["vAdjust", "Voltage setting range", "≥±5%", null, { unit: "%", num: 5, cond: { op: "≥", pm: true }, missing: [] }], // kc-generatorset n103
+  ["vAdjust", "电压调节范围", "≧±5%", null, { unit: "%", num: 5, cond: { op: "≥", pm: true }, missing: [] }], // senci-jiangsu n113
+  ["vAdjust", "Voltage adjust range", "≥5", null, { num: 5, missing: ["unit"] }], // không đoán đơn vị
+  ["coolAir", "Fan air flow w/o restriction (m3/s)", "11,40", null, { unit: "m³/s", num: 11.4, missing: [] }], // gfe-power: phẩy thập phân
+  ["starterKw", "Starting power", "1,4 kW", null, { unit: "kW", num: 1.4, missing: [] }], // himoinsa
+  ["starterKw", "Starting power", "1,9 CV", null, { unit: "CV", num: 1.9, missing: [] }], // himoinsa: CV giữ nguyên, không đổi kW
+  ["chargeA", "Battery Charging Alternator", "35A", null, { unit: "A", num: 35, missing: [] }], // aosif
+  ["chargeA", "Charging Alternator", "24V, 35A, negative", null, { unit: "A", num: 35, missing: [] }], // aosif: chỉ số kèm A
+  ["chargeA", "Charging voltage/current", "12V/6A(DC)", null, { unit: "A", num: 6, missing: [] }], // sevenpower
+  ["vAdjust", "Voltage adjust range", "≥5%", null, { unit: "%", num: 5, cond: { op: "≥" }, missing: [] }], // biao-xiamen
+  ["vAdjust", "电压整定范围", "≥±5%", null, { unit: "%", num: 5, cond: { op: "≥", pm: true }, missing: [] }],
+  ["vAdjust", "No Load Voltage Range", "95% ~ 105%", null, { unit: "%", range: [95, 105], missing: [] }], // naipute-weifang
   ["tank", "Fuel Tank running hours:", "8/10/12H", null, { missing: ["kind"] }], // acepow-fuan
   // engPower
   ["engPower", "Rated Engine Output", "12,2kW prp ; 13,2kW standby", null, { unit: "kW", options: [12.2, 13.2], cond: { ratings: ["prime", "standby"] }, missing: ["speed"] }], // himoinsa-china

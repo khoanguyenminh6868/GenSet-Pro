@@ -1274,10 +1274,14 @@ export function sectionPhaseOf(supplierId, n, line, dir = path.join(ROOT, "sourc
 // Fact / thuộc tính của tờ một pha chỉ cho tổ máy MỘT pha (số pha của chính dòng, không có thì số pha HSMT nêu); tờ ba pha không
 // cho tổ máy một pha. Tổ máy chưa rõ số pha: tờ một pha KHÔNG dùng (không tách chắc được thì bỏ), tờ ba pha giữ như trước.
 export const phaseFits = (f, phase) => !f?.phase || (f.phase === 1 ? phase === 1 : phase !== 1);
-export function modelFacts(cat, suppliers = []) {
+// Khoá chỉ của bản chuẩn (them-truong-chuan, Khoa duyệt 12/12/2026: khí xả, khí nạp, gió làm mát, đề, sạc, dải chỉnh điện áp; catalog.js
+// NEW_KEYS): KHÔNG vào fact của Gợi ý cấu hình (không loại, không chấm điểm: `candidates` cộng điểm theo SỐ khoá fact, không in cho agent).
+// Chỉ spec-standard.mjs xin chúng (`{ stdKeys: true }`, tờ hãng động cơ của makerSheetUses).
+export const STD_ONLY_KEYS = new Set(CAT.NEW_KEYS || []);
+export function modelFacts(cat, suppliers = [], { stdKeys = false } = {}) {
   suppliers = usableSuppliers(suppliers);
   const facts = new Map(), single = new Map(), roleOf = new Map((suppliers || []).map((s) => [s?.id, s?.role])), rowsMap = normRowsOf(suppliers);
-  const add = (k, f) => { const out = facts.get(k) || []; if (!out.some((g) => g.key === f.key && g.supplierId === f.supplierId && g.line === f.line)) out.push(f); facts.set(k, out); };
+  const add = (k, f) => { if (!stdKeys && STD_ONLY_KEYS.has(f.key)) return; const out = facts.get(k) || []; if (!out.some((g) => g.key === f.key && g.supplierId === f.supplierId && g.line === f.line)) out.push(f); facts.set(k, out); };
   const partKeys = new Set([...(cat.engines || []), ...(cat.alternators || [])].map((e) => e.key)), engineOf = new Map((cat.engines || []).map((e) => [e.key, e]));
   const addMakerConst = (s, t, model) => {
     const e = engineOf.get(model);
@@ -1358,6 +1362,7 @@ export function modelFacts(cat, suppliers = []) {
   for (const [kind, list] of parts) for (const e of list) {
     const out = facts.get(`${kind}:${e.key}`) || [];
     for (const u of e.uses) for (const s of u.specs || []) {
+      if (!stdKeys && STD_ONLY_KEYS.has(s.key)) continue;
       const rated = kind === "engine" && s.key === "engPower" ? ratedFacts(s.label, s.value, { maker: roleOf.get(u.supplierId) === "engine_maker", setPower: u.power }) : [];
       // Fuel is a genset figure, except on the engine maker's own table: there it is the engine's (bo-doc-tieu-hao, fuelChecks).
       const makerFuel = kind === "engine" && /^fuel(75|50)?$/.test(s.key) && roleOf.get(u.supplierId) === "engine_maker";
@@ -3261,7 +3266,8 @@ export function catalogMd(cat, cap, hints, opts = {}) {
     if (u.header?.length) headers.set(`${u.supplierId} n ${u.n}\u0000${u.table ?? ""}`, u.header.join(" "));
     out.push(`### ${i + 1}. ${u.genset || (r.why.some((w) => w.startsWith("tổ máy đúng model")) && u.title ? `bảng "${u.title}" (tổ máy HSMT nêu)` : "(không ghi model tổ máy)")} — động cơ ${e.model}${e.make ? ` (hãng ${e.make}, theo ${[...new Set(e.makes.map((m) => m.via))].join(", ")})` : e.makeConflict ? ` (chưa rõ hãng: nguồn ghi khác nhau ${e.makeConflict.map((x) => x.name).join(" / ")})` : " (nguồn không ghi hãng)"}, đầu phát ${a ? `${a.model}${r.altAsk ? ` (CẦN XÁC NHẬN HÃNG: NCC ghi ${r.altAsk}; không ghi make cho đầu phát của dòng này)` : a.make ? ` (${a.make})` : ""}` : u.other || "không ghi"}`,
       `- supplierId: ${u.supplierId}, n: ${u.n}${s ? `, quốc gia: ${s.country || "?"}, độ tin cậy: ${s.confidence}, vai trò: ${s.role}` : ""}`, rowText(u));
-    if (u.specs?.length) out.push(`  thông số trong dòng: ${u.specs.map((x) => `${x.label} = ${x.value}`).join(" ; ")}`);
+    const rowSpecs = (u.specs || []).filter((x) => !STD_ONLY_KEYS.has(x.key)); // khoá chỉ của bản chuẩn: không in cho agent
+    if (rowSpecs.length) out.push(`  thông số trong dòng: ${rowSpecs.map((x) => `${x.label} = ${x.value}`).join(" ; ")}`);
     // The genset's one-model datasheet (gensetSheetOf), every block, once per source.
     const gm = u.genset || (titleCodes({ title: u.title }).length === 1 ? titleCodes({ title: u.title })[0] : null), sh = gm && gensetSheetOf(s, u.n, gm);
     if (sh && sh.tables.length > 1) {
