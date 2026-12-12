@@ -2944,7 +2944,41 @@
       if (f) { o.fuel = f.fuel; o.fuelFrom = f.from; o.fuelWhy = f.why; }
     }
     if (notes) silentRows(s, out, notes, note);
-    return powerDoubts(s, titleGensets(s, meccaFreq(s, altMakeAsk(mergeRepeats(splitEngineCells(s, namedPower(s, tableDrops(s, rowExceptions(s, comboCyls(s, headingDoubts(s, columnSpecs(s, out, note)), note), note), note), note), note))))));
+    return sheetConfigs(s, powerDoubts(s, titleGensets(s, meccaFreq(s, altMakeAsk(mergeRepeats(splitEngineCells(s, namedPower(s, tableDrops(s, rowExceptions(s, comboCyls(s, headingDoubts(s, columnSpecs(s, out, note)), note), note), note), note), note)))))), note);
+  }
+  // PDF câu 8 (d), Khoa 13/12/2026: the sheet (a `parts` format of SHEET_FORMATS) of a set the web writes in ONE row with the sheet's
+  // engine AND another code ("| HC-BD350 | 350 | 320 | WP10D320E200 6M16G350/5 |", "4M10G83/6 WP4.1D95E201", "6M33G8D3/5
+  // (6M33G825/5)": Weichai's and Baudouin's names of one engine) belongs to the configuration of that row, not to one of its own: its
+  // records carry `cfgRow` = { n, table, row, name } of the web row, and the configuration rule (configsOf of web/to-may.js, "Genset
+  // rows" of suppliers/spec-standard.mjs) takes that row's engine keys for the sheet's row. Only when every web row of the set naming
+  // the sheet's engine names it with the SAME other codes, and no web row names the sheet's engine alone (then the sheet is already
+  // that row's configuration). The same for a web cell writing the sheet's engine with one word more, which no code (pauway
+  // "403D-15G L": key 403D15GL ≠ the sheet's 403D15G; sheet-datasheets already takes the sheet as the web row's engine, the two
+  // configurations of PDF đợt 1 were the same engine: 11 PWP sets). Other sheets, and every other table, are untouched.
+  function sheetConfigs(s, list, note) {
+    const parts = new Set();
+    (s.specTables || []).forEach((t, ti) => { const f = sheetFormatOf(s, t); if (f && f.parts) parts.add(ti); });
+    if (!parts.size) return list;
+    const web = new Map();
+    for (const o of list) {
+      if (o.kind !== "engine" || !o.genset || parts.has(o.table)) continue;
+      const g = gensetKeyOf(o.genset), id = JSON.stringify([o.n, o.table, o.row, o.genset]);
+      if (!web.has(g)) web.set(g, new Map());
+      const r = web.get(g).get(id) || { n: o.n, table: o.table, row: o.row, name: o.genset, models: [], keys: new Set() };
+      r.models.push(o.model); r.keys.add(keyOf(o.model));
+      web.get(g).set(id, r);
+    }
+    const link = new Map();
+    for (const o of list) {
+      if (o.kind !== "engine" || !parts.has(o.table) || link.has(o.table)) continue;
+      const k = keyOf(o.model), rs = [...(web.get(gensetKeyOf(o.genset)) || new Map()).values()];
+      const hit = rs.filter((r) => r.keys.has(k) || r.models.some((m) => String(m).split(/[\s+()（）,，]+/).some((w) => w && keyOf(w) === k)));
+      if (!hit.length || hit.some((r) => r.keys.size === 1 && r.keys.has(k))) continue;
+      const sig = (r) => [...r.keys].sort().join("+");
+      if (new Set(hit.map(sig)).size !== 1) { note(s.specTables[o.table], o.table, o.row ?? null, "tờ của dòng web hai động cơ: các dòng web ghi khác nhau, để cấu hình riêng", hit.map(sig).join(" / ")); continue; }
+      link.set(o.table, { n: hit[0].n, table: hit[0].table, row: hit[0].row, name: hit[0].name });
+    }
+    return link.size ? list.map((o) => (link.has(o.table) ? { ...o, cfgRow: link.get(o.table) } : o)) : list;
   }
   // A machine row (a code cell + at least two figures) of a table that DID give records, which gave none and was not said anywhere
   // (buoc-3-p2, "dòng bị bỏ phải ghi note": kaihua "P086T1-1", fengmao "U I224D", ettes "1104C-44TAG1/ 1104D-E44TAG 1 ★", jianghao
@@ -3918,7 +3952,7 @@
     const scoped = (sp, part) => SPEC[sp.key] && (SPEC[sp.key].scope === "genset" || SPEC[sp.key].scope === part);
     const alt = o.alt && o.alt.model && isCode(o.alt.model) ? o.alt : null;
     if (o.alt && o.alt.model && !alt) note(null, "tờ trong danh sách SHEET_FORMATS: model đầu phát không đọc được", o.alt.model);
-    const eng = { ...rec, power: Object.keys(power).length ? power : null, other: alt ? alt.model : null, specs: gen.filter((sp) => scoped(sp, "engine")), ...enc };
+    const eng = { ...rec, power: Object.keys(power).length ? power : null, other: alt ? alt.model : null, specs: gen.filter((sp) => scoped(sp, "engine")), ...enc, sheetParts: true };
     if (!alt) return [eng];
     const am = [], ab = brandIn(alt.brand || "", ALT_BRANDS);
     if (ab.length === 1) addMake(am, ab[0], "dòng hãng của tờ");
@@ -5539,7 +5573,10 @@
       // A row in both a 50 Hz and a 60 Hz table (wintpower WT-SC138) stays twice: one record per frequency.
       // Every record kept stays in the list of its row: a third record of the 60 Hz table must merge into the
       // 60 Hz record, not stay alone because the first record of the row is 50 Hz (R303: 33 repeats of nenjo-generator).
-      const k = `${o.kind}\n${keyOf(o.model)}\n${String(o.line).trim()}`, kept = first.get(k) || [];
+      // A record of a `parts` sheet (PDF đợt 1) stays its sheet's own (PDF câu 8, 13/12/2026): two sheets of one set name with
+      // two engines (kaihua KH-250GF NTA855-G1 / QSM11-G1, "Model: 312.5kVA KH-250GF" on both) share the head line and often the
+      // alternator; merged, the figures of two configurations met in one alternator record.
+      const k = `${o.kind}\n${keyOf(o.model)}\n${String(o.line).trim()}${o.sheetParts ? `\n${o.n}` : ""}`, kept = first.get(k) || [];
       const f = kept.find((x) => !(x.freq && o.freq && x.freq !== o.freq));
       if (!f) { kept.push(o); first.set(k, kept); out.push(o); continue; }
       for (const m of o.makes || []) if (!f.makes.some((x) => x.name === m.name && x.via === m.via)) f.makes.push(m);

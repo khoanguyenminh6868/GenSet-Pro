@@ -56,8 +56,9 @@ test("tờ in model của NCC khác không được nạp: hc-220gf.pdf in \"BF-
   assert.ok(!S.sources.some((s) => /\/hc-220gf\.pdf$/.test(s.url)));
 });
 
-test("dòng web ghi hai động cơ (\"4M10G83/6 WP4.1D95E201\", \"WP10D320E200 6M16G350/5\"): tờ một động cơ chưa nạp; dòng web khác cùng tên tổ máy thì vẫn nạp", () => {
-  for (const g of ["HC-BD100-60", "HC-BD350", "HC-BD825"]) assert.ok(!sheets.some((t) => t.title === `Datasheet: ${g}`), g);
+// PDF câu 8 (d), Khoa 13/12/2026: tờ một động cơ của dòng web ghi hai mã nay nạp, vào cấu hình của dòng web (pdf-cau-8.test.mjs).
+test("dòng web ghi hai động cơ (\"4M10G83/6 WP4.1D95E201\", \"WP10D320E200 6M16G350/5\"): tờ nạp (PDF câu 8 d); dòng web khác cùng tên tổ máy thì vẫn nạp", () => {
+  for (const g of ["HC-BD100-60", "HC-BD350", "HC-BD825"]) assert.ok(sheets.some((t) => t.title === `Datasheet: ${g}`), g);
   assert.ok(sheets.some((t) => t.title === "Datasheet: HC-150GF")); // web: 1106A-70TG1 / TAD732GE / … ở các dòng khác nhau
 });
 
