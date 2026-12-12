@@ -1,0 +1,1984 @@
+tờ	model web	khoá	nhãn trên tờ	đơn vị	giá trị (bản trần | bản vỏ / PRP | ESP)	nguồn hoặc lý do trống
+p451	KP-B375P	model	GENERATOR MODEL		KP-B375P	PDF
+p451	KP-B375P	power	Power	kW/kVA	300/375 | 320/400	PDF
+p451	KP-B375P	rpm	Rated speed	r.p.m.	1500	PDF
+p451	KP-B375P	volt	Available voltages	V	380~415	PDF
+p451	KP-B375P	hz	Frequency	Hz	50	PDF
+p451	KP-B375P	phase	Phase		3-PH	PDF
+p451	KP-B375P	pf	Power factor	Cosφ	0.8	PDF
+p451	KP-B375P	fuel	Fuel cons 100%	L/H	82.1	PDF
+p451	KP-B375P	startKw	Starting power	kW	7.5	PDF
+p451	KP-B375P	battAh	Recommended battery	Ah	120	PDF
+p451	KP-B375P	battN	Number of batteries		2	PDF
+p451	KP-B375P	auxV	Auxiliary voltage	VDC	24V	PDF
+p451	KP-B375P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p451	KP-B375P	length	Length (L)	mm	2990 | 4212	PDF
+p451	KP-B375P	width	Width (W)	mm	1300 | 1500	PDF
+p451	KP-B375P	height	Height (H)	mm	1790 | 2236	PDF
+p451	KP-B375P	weight	Dry weight	kg		chỉ đọc được một cột: 2568 | 3748
+p451	KP-B375P	tank	Fuel tank	L	 | 650	PDF
+p451	KP-B375P	engineMake	ENGINE		BAUDOUIN	PDF
+p451	KP-B375P	engine	Engine model			không đủ phiếu: "BM21G400/5" "6M21G400/5" "B6M21G400/5"
+p451	KP-B375P	cyl	Number of cylinders		6	PDF
+p451	KP-B375P	layout	Cylinder arrangement		In line	PDF
+p451	KP-B375P	cycle	Cycle		Four stroke	PDF
+p451	KP-B375P	asp	Aspiration		Turbocharged and Aftercooled	PDF
+p451	KP-B375P	bore	Bore x Stroke		127 x 165 mm	PDF
+p451	KP-B375P	disp	Displacement		12.54 L	PDF
+p451	KP-B375P	compr	Compression ratio			tờ in "16:01" (lỗi in tỉ số nén): để trống
+p451	KP-B375P	engPrime	Prime power/Speed		350/1500 (kW /rpm)	PDF
+p451	KP-B375P	engStandby	Standby power/Speed		385/1500 (kW/rpm)	PDF
+p451	KP-B375P	gov	Speed governor		Electronic	PDF
+p451	KP-B375P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p451	KP-B375P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p451	KP-B375P	oil	Total lubrication system capacity		34 L	PDF
+p451	KP-B375P	coolant	Coolant capacity (with radiator)		25L	PDF
+p451	KP-B375P	speedStab	Speed stability (%)		≤5%	PDF
+p451	KP-B375P	start	Start type		Electrical	PDF
+p451	KP-B375P	exhTemp	Maximum exhaust temperature		740°C	PDF
+p451	KP-B375P	exhFlow	Exhaust gas flow		60 m3/min	PDF
+p451	KP-B375P	backP	Maximum allowed back pressure		120 mBar	PDF
+p451	KP-B375P	intake	Intake air flow		22,2 m3/min	PDF
+p451	KP-B375P	coolAir	Cooling air flow		398 m3/min	PDF
+p451	KP-B375P	fuelEsp	Consumption @ 100% load ESP		91.3 L/H	PDF
+p451	KP-B375P	fuel100	Consumption @ 100% load PRP		82.1 L/H	PDF
+p451	KP-B375P	fuel75	Consumption @ 75% load PRP		60.7 L/H	PDF
+p451	KP-B375P	fuel50	Consumption @ 50% load PRP		41 L/H	PDF
+p451	KP-B375P	excit	Exciter type		Brushless, self-excited	PDF
+p451	KP-B375P	altPf	Power factor		0.8	PDF
+p451	KP-B375P	vadj	Voltage adjust range		≥5%	PDF
+p451	KP-B375P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p451	KP-B375P	insul	Insulation grade		H	PDF
+p451	KP-B375P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p451	KP-B375P	fact:en12100			EN 12100: 2010	PDF
+p451	KP-B375P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p451	KP-B375P	fact:en60204			EN 60204-1: 2018	PDF
+p451	KP-B375P	fact:en61000			EN 61000-6-2: 2019	PDF
+p451	KP-B375P	fact:md			2006/42/CE Machinery safety	PDF
+p451	KP-B375P	fact:lvd			2014/35/EU Low voltage	PDF
+p451	KP-B375P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p451	KP-B375P	fact:ce			Keypower generators are CE certified	PDF
+p451	KP-B375P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p451	KP-B375P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p451	KP-B375P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p629	KPX-B200P	model	GENERATOR MODEL		KPX-B200P	PDF
+p629	KPX-B200P	power	Power	kW/kVA	160/200 | 176/220	PDF
+p629	KPX-B200P	rpm	Rated speed	r.p.m.	1800	PDF
+p629	KPX-B200P	volt	Available voltages	V	220~480	PDF
+p629	KPX-B200P	hz	Frequency	Hz	60	PDF
+p629	KPX-B200P	phase	Phase		3-PH	PDF
+p629	KPX-B200P	pf	Power factor	Cosφ	0.8	PDF
+p629	KPX-B200P	fuel	Fuel cons 100%	L/H	43.7	PDF
+p629	KPX-B200P	startKw	Starting power	kW	4	PDF
+p629	KPX-B200P	battAh	Recommended battery	Ah	100	PDF
+p629	KPX-B200P	battN	Number of batteries		2	PDF
+p629	KPX-B200P	auxV	Auxiliary voltage	VDC	12V	PDF
+p629	KPX-B200P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p629	KPX-B200P	length	Length (L)	mm	2400 | 3312	PDF
+p629	KPX-B200P	width	Width (W)	mm	950 | 1100	PDF
+p629	KPX-B200P	height	Height (H)	mm		chỉ đọc được một cột: 1510 | 1780
+p629	KPX-B200P	weight	Dry weight	kg	1243 | 2043	PDF
+p629	KPX-B200P	tank	Fuel tank	L	200 | 290	PDF
+p629	KPX-B200P	engineMake	ENGINE		BAUDOUIN	PDF
+p629	KPX-B200P	engine	Engine model			mã đọc "BM11G176/6" chỉ khác web "6M11G176/6" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được
+p629	KPX-B200P	cyl	Number of cylinders		6	PDF
+p629	KPX-B200P	layout	Cylinder arrangement		In line	PDF
+p629	KPX-B200P	cycle	Cycle		Four stroke	PDF
+p629	KPX-B200P	asp	Aspiration		Turbocharged and Aftercooled	PDF
+p629	KPX-B200P	bore	Bore x Stroke		105 x 130 mm	PDF
+p629	KPX-B200P	disp	Displacement		6.75 L	PDF
+p629	KPX-B200P	compr	Compression ratio		18:1	PDF
+p629	KPX-B200P	engPrime	Prime power/Speed			không đủ phiếu: "182/1800 (KW /rpm)" "182/1800 (kW /rpm)"
+p629	KPX-B200P	engStandby	Standby power/Speed		200/1800 (kW /rpm)	PDF
+p629	KPX-B200P	gov	Speed governor		Electronic	PDF
+p629	KPX-B200P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p629	KPX-B200P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p629	KPX-B200P	oil	Total lubrication system capacity		20L	PDF
+p629	KPX-B200P	coolant	Coolant capacity (with radiator)		8L	PDF
+p629	KPX-B200P	speedStab	Speed stability (%)			phần sau ký hiệu có 9 nét chữ, chữ đọc: "<+/-05%"
+p629	KPX-B200P	start	Start type		Electrical	PDF
+p629	KPX-B200P	exhTemp	Maximum exhaust temperature		700°C	PDF
+p629	KPX-B200P	exhFlow	Exhaust gas flow		34.5 m3/min	PDF
+p629	KPX-B200P	backP	Maximum allowed back pressure		60 mBar	PDF
+p629	KPX-B200P	intake	Intake air flow		12.72 m3/min	PDF
+p629	KPX-B200P	coolAir	Cooling air flow		358 m3/min	PDF
+p629	KPX-B200P	fuelEsp	Consumption @ 100% load ESP		48.6 L/H	PDF
+p629	KPX-B200P	fuel100	Consumption @ 100% load PRP		43.7 L/H	PDF
+p629	KPX-B200P	fuel75	Consumption @ 75% load PRP		32.6 L/H	PDF
+p629	KPX-B200P	fuel50	Consumption @ 50% load PRP		22.6 L/H	PDF
+p629	KPX-B200P	excit	Exciter type		Brushless, self-excited	PDF
+p629	KPX-B200P	altPf	Power factor		0.8	PDF
+p629	KPX-B200P	vadj	Voltage adjust range		≥5%	PDF
+p629	KPX-B200P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p629	KPX-B200P	insul	Insulation grade		H	PDF
+p629	KPX-B200P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p629	KPX-B200P	fact:en12100			EN 12100: 2010	PDF
+p629	KPX-B200P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p629	KPX-B200P	fact:en60204			EN 60204-1: 2018	PDF
+p629	KPX-B200P	fact:en61000			EN 61000-6-2: 2019	PDF
+p629	KPX-B200P	fact:md			2006/42/CE Machinery safety	PDF
+p629	KPX-B200P	fact:lvd			2014/35/EU Low voltage	PDF
+p629	KPX-B200P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p629	KPX-B200P	fact:ce			Keypower generators are CE certified	PDF
+p629	KPX-B200P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p629	KPX-B200P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p629	KPX-B200P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p43	KP-C450P	model	GENERATOR MODEL		KP-C450P	PDF
+p43	KP-C450P	power	Power	kW/kVA	360/450 | 400/500	PDF
+p43	KP-C450P	rpm	Rated speed	r.p.m.	1500	PDF
+p43	KP-C450P	volt	Available voltages	V	380~415	PDF
+p43	KP-C450P	hz	Frequency	Hz	50	PDF
+p43	KP-C450P	phase	Phase		3-PH	PDF
+p43	KP-C450P	pf	Power factor	Cosφ	0.8	PDF
+p43	KP-C450P	fuel	Fuel cons 100%	L/H	97	PDF
+p43	KP-C450P	battAh	Recommended battery	Ah	120	PDF
+p43	KP-C450P	battN	Number of batteries		2	PDF
+p43	KP-C450P	auxV	Auxiliary voltage	VDC	24V	PDF
+p43	KP-C450P	chargeA	Battery charging system,negative ground	A	35	PDF
+p43	KP-C450P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p43	KP-C450P	length	Length (L)	mm	3210 | 4906	PDF
+p43	KP-C450P	width	Width (W)	mm	1400 | 1600	PDF
+p43	KP-C450P	height	Height (H)	mm	2180 | 2245	PDF
+p43	KP-C450P	weight	Dry weight	kg	3850 | 5370	PDF
+p43	KP-C450P	tank	Fuel tank	L	780 | 780	PDF
+p43	KP-C450P	engineMake	ENGINE		CUMMINS	PDF
+p43	KP-C450P	engine	Engine model		KTA19-G3	PDF
+p43	KP-C450P	cyl	Number of cylinders		6	PDF
+p43	KP-C450P	layout	Cylinder arrangement		Vertical in-line	PDF
+p43	KP-C450P	cycle	Cycle		Four stroke	PDF
+p43	KP-C450P	asp	Aspiration		Turbocharged, Aftercooled	PDF
+p43	KP-C450P	bore	Bore x Stroke		159 x 159 mm	PDF
+p43	KP-C450P	disp	Displacement		18.9L	PDF
+p43	KP-C450P	compr	Compression ratio		13.9:1	PDF
+p43	KP-C450P	engPrime	Prime power/Speed		403/1500 (kW /rpm)	PDF
+p43	KP-C450P	engStandby	Standby power/Speed		448/1500 (kW /rpm)	PDF
+p43	KP-C450P	gov	Speed governor		Electronic	PDF
+p43	KP-C450P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p43	KP-C450P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p43	KP-C450P	oil	Total lubrication system capacity		50 L	PDF
+p43	KP-C450P	coolant	Coolant capacity (with radiator)		66 L	PDF
+p43	KP-C450P	speedStab	Speed stability (%)		≤3%	PDF
+p43	KP-C450P	start	Start type		Electrical	PDF
+p43	KP-C450P	exhTemp	Maximum exhaust temperature		532°C	PDF
+p43	KP-C450P	exhFlow	Exhaust gas flow		1489 L/S	PDF
+p43	KP-C450P	backP	Maximum allowed back pressure		10 kPa	PDF
+p43	KP-C450P	intake	Intake air flow		533 L/S	PDF
+p43	KP-C450P	fuelEsp	Consumption @ 100% load ESP		107 L/H	PDF
+p43	KP-C450P	fuel100	Consumption @ 100% load PRP		97 L/H	PDF
+p43	KP-C450P	fuel75	Consumption @ 75% load PRP		73 L/H	PDF
+p43	KP-C450P	fuel50	Consumption @ 50% load PRP		51 L/H	PDF
+p43	KP-C450P	excit	Exciter type		Brushless, self-excited	PDF
+p43	KP-C450P	altPf	Power factor		0.8	PDF
+p43	KP-C450P	vadj	Voltage adjust range		≥5%	PDF
+p43	KP-C450P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p43	KP-C450P	insul	Insulation grade		H	PDF
+p43	KP-C450P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p43	KP-C450P	fact:en12100			EN 12100: 2010	PDF
+p43	KP-C450P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p43	KP-C450P	fact:en60204			EN 60204-1: 2018	PDF
+p43	KP-C450P	fact:en61000			EN 61000-6-2: 2019	PDF
+p43	KP-C450P	fact:md			2006/42/CE Machinery safety	PDF
+p43	KP-C450P	fact:lvd			2014/35/EU Low voltage	PDF
+p43	KP-C450P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p43	KP-C450P	fact:ce			Keypower generators are CE certified	PDF
+p43	KP-C450P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p43	KP-C450P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p43	KP-C450P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p549	KPX-C2281P	model	GENERATOR MODEL		KPX-C2281P	PDF
+p549	KPX-C2281P	power	Power	kW/kVA	1825/2281 | 2000/2500	PDF
+p549	KPX-C2281P	rpm	Rated speed	r.p.m.	1800	PDF
+p549	KPX-C2281P	volt	Available voltages	V	220~480	PDF
+p549	KPX-C2281P	hz	Frequency	Hz	60	PDF
+p549	KPX-C2281P	phase	Phase		3-PH	PDF
+p549	KPX-C2281P	pf	Power factor	Cosφ	0.8	PDF
+p549	KPX-C2281P	fuel	Fuel cons 100%	L/H	471	PDF
+p549	KPX-C2281P	battAh	Recommended battery	Ah	120	PDF
+p549	KPX-C2281P	battN	Number of batteries		4	PDF
+p549	KPX-C2281P	auxV	Auxiliary voltage	VDC	24V	PDF
+p549	KPX-C2281P	chargeA	Battery charging system,negative ground	A	55	PDF
+p549	KPX-C2281P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p549	KPX-C2281P	length	Length (L)	mm	5795 | 12192	PDF
+p549	KPX-C2281P	width	Width (W)	mm	2200 | 2438	PDF
+p549	KPX-C2281P	height	Height (H)	mm	2565 | 2896	PDF
+p549	KPX-C2281P	weight	Dry weight	kg	12000 | 18200	PDF
+p549	KPX-C2281P	tank	Fuel tank	L		chỉ đọc được một cột: TBD | 2000
+p549	KPX-C2281P	engineMake	ENGINE		CUMMINS	PDF
+p549	KPX-C2281P	engine	Engine model			mã đọc "QSKB0-G7" chỉ khác web "QSK60-G7" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được
+p549	KPX-C2281P	cyl	Number of cylinders		16	PDF
+p549	KPX-C2281P	layout	Cylinder arrangement			ô có 1 nét chữ, chữ đọc "Vv" cần 2
+p549	KPX-C2281P	cycle	Cycle		Four stroke	PDF
+p549	KPX-C2281P	asp	Aspiration		Turbocharged, aftercooled	PDF
+p549	KPX-C2281P	bore	Bore x Stroke		159 x 190 mm	PDF
+p549	KPX-C2281P	disp	Displacement		60.2 L	PDF
+p549	KPX-C2281P	compr	Compression ratio		14.5:1	PDF
+p549	KPX-C2281P	engPrime	Prime power/Speed		1975/1800 (kW /rpm)	PDF
+p549	KPX-C2281P	engStandby	Standby power/Speed		2180/1800 (kW /rpm)	PDF
+p549	KPX-C2281P	fuelSys	Fuel system		Cummins HPI	PDF
+p549	KPX-C2281P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p549	KPX-C2281P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p549	KPX-C2281P	oil	Total lubrication system capacity		280 L	PDF
+p549	KPX-C2281P	coolantPlain	Coolant capacity			tờ ghi TBD
+p549	KPX-C2281P	speedStab	Speed stability (%)		≤1%	PDF
+p549	KPX-C2281P	start	Start type		Electrical	PDF
+p549	KPX-C2281P	ambLimit	Limiting ambient temp.			không đủ phiếu: "TBD" "8D"
+p549	KPX-C2281P	coolantRatio	Coolant ratio			không đủ phiếu: "50% ethylene glycol; 50% water"
+p549	KPX-C2281P	fanKw	Fan power			không đủ phiếu: "TBD" "8D"
+p549	KPX-C2281P	coolSysAir	Cooling system air flow			tờ ghi TBD
+p549	KPX-C2281P	coolDesign	Cooling system design			không đủ phiếu: "2 pump - 2 loop"
+p549	KPX-C2281P	fuelEsp	Consumption @ 100% load ESP		520 L/H	PDF
+p549	KPX-C2281P	fuel100	Consumption @ 100% load PRP		471 L/H	PDF
+p549	KPX-C2281P	fuel75	Consumption @ 75% load PRP		360 L/H	PDF
+p549	KPX-C2281P	fuel50	Consumption @ 50% load PRP		254 L/H	PDF
+p549	KPX-C2281P	excit	Exciter type		Brushless, self-excited	PDF
+p549	KPX-C2281P	altPf	Power factor		0.8	PDF
+p549	KPX-C2281P	vadj	Voltage adjust range		≥5%	PDF
+p549	KPX-C2281P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p549	KPX-C2281P	insul	Insulation grade		H	PDF
+p549	KPX-C2281P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p549	KPX-C2281P	fact:en12100			EN 12100: 2010	PDF
+p549	KPX-C2281P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p549	KPX-C2281P	fact:en60204			EN 60204-1: 2018	PDF
+p549	KPX-C2281P	fact:en61000			EN 61000-6-2: 2019	PDF
+p549	KPX-C2281P	fact:md			2006/42/CE Machinery safety	PDF
+p549	KPX-C2281P	fact:lvd			2014/35/EU Low voltage	PDF
+p549	KPX-C2281P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p549	KPX-C2281P	fact:ce			Keypower generators are CE certified	PDF
+p549	KPX-C2281P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p549	KPX-C2281P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p549	KPX-C2281P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p196	KP-D475P	model	GENERATOR MODEL		KP-D475P	PDF
+p196	KP-D475P	power	Power	kW/kVA	380/475 | 420/525	PDF
+p196	KP-D475P	rpm	Rated speed	r.p.m.	1500	PDF
+p196	KP-D475P	volt	Available voltages	V	380~415	PDF
+p196	KP-D475P	hz	Frequency	Hz	50	PDF
+p196	KP-D475P	phase	Phase		3-PH	PDF
+p196	KP-D475P	pf	Power factor	Cosφ	0.8	PDF
+p196	KP-D475P	fuel	Fuel cons 100%	L/H	96.94	PDF
+p196	KP-D475P	startKw	Starting power	kW	9	PDF
+p196	KP-D475P	battAh	Recommended battery	Ah	100	PDF
+p196	KP-D475P	battN	Number of batteries		2	PDF
+p196	KP-D475P	auxV	Auxiliary voltage	VDC	24V	PDF
+p196	KP-D475P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p196	KP-D475P	length	Length (L)	mm	3040 | 4856	PDF
+p196	KP-D475P	width	Width (W)	mm		bản có vỏ nhỏ hơn bản trần
+p196	KP-D475P	height	Height (H)	mm	1990 | 2453	PDF
+p196	KP-D475P	weight	Dry weight	kg		không đủ phiếu: "TBD" "T8D"
+p196	KP-D475P	tank	Fuel tank	L		không đủ phiếu: "TBD" "T8D"
+p196	KP-D475P	engineMake	ENGINE		DEUTZ	PDF
+p196	KP-D475P	engine	Engine model		BF8M1015CP-LA G1A	PDF
+p196	KP-D475P	cyl	Number of cylinders		8	PDF
+p196	KP-D475P	layout	Cylinder arrangement		V-form 90° angle	PDF
+p196	KP-D475P	cycle	Cycle		Four stroke	PDF
+p196	KP-D475P	asp	Aspiration		Turbocharged	PDF
+p196	KP-D475P	bore	Bore x Stroke		132*145 mm	PDF
+p196	KP-D475P	disp	Displacement		15.874 L	PDF
+p196	KP-D475P	compr	Compression ratio		16.5:1	PDF
+p196	KP-D475P	engPrime	Prime power/Speed			không đủ phiếu: "413/1500 (kW /rpm)" "413/1500 (KW /rpm)" "413/1500 (kW/rpm)"
+p196	KP-D475P	engStandby	Standby power/Speed			không đủ phiếu: "458,/1500 (kW /rpm)" "459/1500 (KW /rpm)" "4539/1500 (KW /rpm)" "458/1500 (kW /rpm)" "459/1500 (kW /rpm)"
+p196	KP-D475P	gov	Speed governor		M/E	PDF
+p196	KP-D475P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p196	KP-D475P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p196	KP-D475P	oil	Total lubrication system capacity		48 L	PDF
+p196	KP-D475P	coolant	Coolant capacity (with radiator)		21L	PDF
+p196	KP-D475P	speedStab	Speed stability (%)			phần sau ký hiệu có 6 nét chữ, chữ đọc: "<x5%" "<#5%" "<+5%"
+p196	KP-D475P	start	Start type		Electrical	PDF
+p196	KP-D475P	exhTemp	Maximum exhaust temperature		540°C	PDF
+p196	KP-D475P	exhFlow	Exhaust gas flow			không đủ phiếu: "2320 kg/h"
+p196	KP-D475P	backP	Maximum allowed back pressure		50 mbar	PDF
+p196	KP-D475P	intake	Intake air flow		1909 m3/h	PDF
+p196	KP-D475P	coolAir	Cooling air flow			tờ ghi TBD
+p196	KP-D475P	fuelEsp	Consumption @ 100% load ESP			tờ ghi TBD
+p196	KP-D475P	fuel100	Consumption @ 100% load PRP		96.94 L/H	PDF
+p196	KP-D475P	fuel75	Consumption @ 75% load PRP			tờ ghi TBD
+p196	KP-D475P	fuel50	Consumption @ 50% load PRP			tờ ghi TBD
+p196	KP-D475P	excit	Exciter type		Brushless, self-excited	PDF
+p196	KP-D475P	altPf	Power factor		0.8	PDF
+p196	KP-D475P	vadj	Voltage adjust range		≥5%	PDF
+p196	KP-D475P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p196	KP-D475P	insul	Insulation grade		H	PDF
+p196	KP-D475P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p196	KP-D475P	fact:en12100			EN 12100: 2010	PDF
+p196	KP-D475P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p196	KP-D475P	fact:en60204			EN 60204-1: 2018	PDF
+p196	KP-D475P	fact:en61000			EN 61000-6-2: 2019	PDF
+p196	KP-D475P	fact:md			2006/42/CE Machinery safety	PDF
+p196	KP-D475P	fact:lvd			2014/35/EU Low voltage	PDF
+p196	KP-D475P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p196	KP-D475P	fact:ce			Keypower generators are CE certified	PDF
+p196	KP-D475P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p196	KP-D475P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p196	KP-D475P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p829	KPX-D25P	model	GENERATOR MODEL		KPX-D25P	PDF
+p829	KPX-D25P	power	Power	kW/kVA	20/25 | 22/27.5	PDF
+p829	KPX-D25P	rpm	Rated speed	r.p.m.	1800	PDF
+p829	KPX-D25P	volt	Available voltages	V	220-480	PDF
+p829	KPX-D25P	hz	Frequency	Hz	60	PDF
+p829	KPX-D25P	phase	Phase		3-PH	PDF
+p829	KPX-D25P	pf	Power factor	Cosφ	0.8	PDF
+p829	KPX-D25P	fuel	Fuel cons 100%	L/H	6.6	PDF
+p829	KPX-D25P	startKw	Starting power	kW	3	PDF
+p829	KPX-D25P	battAh	Recommended battery	Ah	80	PDF
+p829	KPX-D25P	battN	Number of batteries		1	PDF
+p829	KPX-D25P	auxV	Auxiliary voltage	VDC	12V	PDF
+p829	KPX-D25P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p829	KPX-D25P	length	Length (L)	mm	1300 | 2250	PDF
+p829	KPX-D25P	width	Width (W)	mm		chỉ đọc được một cột: 800 | 960
+p829	KPX-D25P	height	Height (H)	mm	1400 | 1200	PDF
+p829	KPX-D25P	weight	Dry weight	kg		không đủ phiếu: "TBD" "T8D"
+p829	KPX-D25P	tank	Fuel tank	L		không đủ phiếu: "TBD" "T8D"
+p829	KPX-D25P	engineMake	ENGINE		DEUTZ	PDF
+p829	KPX-D25P	engine	Engine model		BFM3 G1	PDF
+p829	KPX-D25P	cyl	Number of cylinders		4	PDF
+p829	KPX-D25P	layout	Cylinder arrangement		Vertical in-line	PDF
+p829	KPX-D25P	cycle	Cycle		Four stroke	PDF
+p829	KPX-D25P	asp	Aspiration		Natural	PDF
+p829	KPX-D25P	bore	Bore x Stroke		98*105 mm	PDF
+p829	KPX-D25P	disp	Displacement		3.168 L	PDF
+p829	KPX-D25P	compr	Compression ratio		18.5:1	PDF
+p829	KPX-D25P	engPrime	Prime power/Speed			không đủ phiếu: "25/1800 (kW /rpm)" "25/1800 (kW/rpm)" "25/1800 (KW /rpm)"
+p829	KPX-D25P	engStandby	Standby power/Speed		28/1800 (kW /rpm)	PDF
+p829	KPX-D25P	gov	Speed governor		Electronic	PDF
+p829	KPX-D25P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p829	KPX-D25P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p829	KPX-D25P	oil	Total lubrication system capacity			không đủ phiếu: "75L" "7.5L"
+p829	KPX-D25P	coolant	Coolant capacity (with radiator)			không đủ phiếu: "4.8L" "48L" "481L"
+p829	KPX-D25P	speedStab	Speed stability (%)			phần sau ký hiệu có 6 nét chữ, chữ đọc: "<x5%" "<#5%" "<+5%"
+p829	KPX-D25P	start	Start type		Electrical	PDF
+p829	KPX-D25P	exhTemp	Maximum exhaust temperature		530°C	PDF
+p829	KPX-D25P	exhFlow	Exhaust gas flow		360 m3/h	PDF
+p829	KPX-D25P	backP	Maximum allowed back pressure		100 mbar	PDF
+p829	KPX-D25P	intake	Intake air flow		180 m3/h	PDF
+p829	KPX-D25P	coolAir	Cooling air flow		4720 m3/h	PDF
+p829	KPX-D25P	fuelEsp	Consumption @ 100% load ESP			tờ ghi TBD
+p829	KPX-D25P	fuel100	Consumption @ 100% load PRP		6.6 L/H	PDF
+p829	KPX-D25P	fuel75	Consumption @ 75% load PRP			không đủ phiếu: "52L/H" "5.2 L/H" "5.2L/H"
+p829	KPX-D25P	fuel50	Consumption @ 50% load PRP		3.6 L/H	PDF
+p829	KPX-D25P	excit	Exciter type		Brushless, self-excited	PDF
+p829	KPX-D25P	altPf	Power factor		0.8	PDF
+p829	KPX-D25P	vadj	Voltage adjust range		≥5%	PDF
+p829	KPX-D25P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p829	KPX-D25P	insul	Insulation grade		H	PDF
+p829	KPX-D25P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p829	KPX-D25P	fact:en12100			EN 12100: 2010	PDF
+p829	KPX-D25P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p829	KPX-D25P	fact:en60204			EN 60204-1: 2018	PDF
+p829	KPX-D25P	fact:en61000			EN 61000-6-2: 2019	PDF
+p829	KPX-D25P	fact:md			2006/42/CE Machinery safety	PDF
+p829	KPX-D25P	fact:lvd			2014/35/EU Low voltage	PDF
+p829	KPX-D25P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p829	KPX-D25P	fact:ce			Keypower generators are CE certified	PDF
+p829	KPX-D25P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p829	KPX-D25P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p829	KPX-D25P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p861	KP-40P	model	GENERATOR MODEL		KP-40P	PDF
+p861	KP-40P	power	Power	kW/kVA	32/40 | 35/44	PDF
+p861	KP-40P	rpm	Rated speed	r.p.m.	1500	PDF
+p861	KP-40P	volt	Available voltages	V	380~415	PDF
+p861	KP-40P	hz	Frequency	Hz	50	PDF
+p861	KP-40P	phase	Phase		3-PH	PDF
+p861	KP-40P	pf	Power factor	Cosφ	0.8	PDF
+p861	KP-40P	fuel	Fuel cons 100%	L/H	10.4	PDF
+p861	KP-40P	startKw	Starting power	kW	4.5	PDF
+p861	KP-40P	battAh	Recommended battery	Ah	100	PDF
+p861	KP-40P	battN	Number of batteries		2	PDF
+p861	KP-40P	auxV	Auxiliary voltage	VDC	24V	PDF
+p861	KP-40P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p861	KP-40P	length	Length (L)	mm		chỉ đọc được một cột: 1830 | 1980
+p861	KP-40P	width	Width (W)	mm	770 | 900	PDF
+p861	KP-40P	height	Height (H)	mm	1120 | 1150	PDF
+p861	KP-40P	weight	Dry weight	kg	750 | 1000	PDF
+p861	KP-40P	tank	Fuel tank	L	100 | 100	PDF
+p861	KP-40P	engineMake	ENGINE		FAWDE	PDF
+p861	KP-40P	engine	Engine model		4DX21-53D-HMS20W	PDF
+p861	KP-40P	cyl	Number of cylinders		4	PDF
+p861	KP-40P	layout	Cylinder arrangement		Vertical in-line	PDF
+p861	KP-40P	cycle	Cycle		Four stroke	PDF
+p861	KP-40P	asp	Aspiration			tờ ghi NA
+p861	KP-40P	bore	Bore x Stroke		102*118 mm	PDF
+p861	KP-40P	disp	Displacement		3.86 L	PDF
+p861	KP-40P	compr	Compression ratio			tờ in "17:01" (lỗi in tỉ số nén): để trống
+p861	KP-40P	engPrime	Prime power/Speed		39/1500 (kW /rpm)	PDF
+p861	KP-40P	engStandby	Standby power/Speed		43/1500 (kW /rpm)	PDF
+p861	KP-40P	gov	Speed governor			không đủ phiếu: "E"
+p861	KP-40P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p861	KP-40P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p861	KP-40P	oil	Total lubrication system capacity		13L	PDF
+p861	KP-40P	coolant	Coolant capacity (with radiator)		8L	PDF
+p861	KP-40P	speedStab	Speed stability (%)		≤3%	PDF
+p861	KP-40P	start	Start type		Electrical	PDF
+p861	KP-40P	exhTemp	Maximum exhaust temperature		480°C	PDF
+p861	KP-40P	exhFlow	Exhaust gas flow		121.67 L/S	PDF
+p861	KP-40P	backP	Maximum allowed back pressure			không đủ phiếu: "8.3 kPa" "6.3 kPa"
+p861	KP-40P	intake	Intake air flow		44.33 L/S	PDF
+p861	KP-40P	coolAir	Cooling air flow			tờ ghi TBD
+p861	KP-40P	fuelEsp	Consumption @ 100% load ESP		11.332 L/H	PDF
+p861	KP-40P	fuel100	Consumption @ 100% load PRP			10.186 L/h không hợp 10.4 L/h ở 100 %
+p861	KP-40P	fuel75	Consumption @ 75% load PRP		7.743 L/H	PDF
+p861	KP-40P	fuel50	Consumption @ 50% load PRP			không đủ phiếu: "5.508 L/H" "5.506 L/H"
+p861	KP-40P	excit	Exciter type		Brushless, self-excited	PDF
+p861	KP-40P	altPf	Power factor		0.8	PDF
+p861	KP-40P	vadj	Voltage adjust range		≥5%	PDF
+p861	KP-40P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p861	KP-40P	insul	Insulation grade		H	PDF
+p861	KP-40P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p861	KP-40P	fact:en12100			EN 12100: 2010	PDF
+p861	KP-40P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p861	KP-40P	fact:en60204			EN 60204-1: 2018	PDF
+p861	KP-40P	fact:en61000			EN 61000-6-2: 2019	PDF
+p861	KP-40P	fact:md			2006/42/CE Machinery safety	PDF
+p861	KP-40P	fact:lvd			2014/35/EU Low voltage	PDF
+p861	KP-40P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p861	KP-40P	fact:ce			Keypower generators are CE certified	PDF
+p861	KP-40P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p861	KP-40P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p861	KP-40P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p824	KPX-F214P	model	GENERATOR MODEL		KPX-F214P	PDF
+p824	KPX-F214P	power	Power	kW/kVA	171/214 | 188/235	PDF
+p824	KPX-F214P	rpm	Rated speed	r.p.m.	1800	PDF
+p824	KPX-F214P	volt	Available voltages	V	220~415	PDF
+p824	KPX-F214P	hz	Frequency	Hz	60	PDF
+p824	KPX-F214P	phase	Phase		3-PH	PDF
+p824	KPX-F214P	pf	Power factor	Cosφ	0.8	PDF
+p824	KPX-F214P	fuel	Fuel cons 100%	L/H	48.1	PDF
+p824	KPX-F214P	startKw	Starting power	kW	6	PDF
+p824	KPX-F214P	battAh	Recommended battery	Ah	100	PDF
+p824	KPX-F214P	battN	Number of batteries		2	PDF
+p824	KPX-F214P	auxV	Auxiliary voltage	VDC	24V	PDF
+p824	KPX-F214P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p824	KPX-F214P	length	Length (L)	mm	2500 | 3310	PDF
+p824	KPX-F214P	width	Width (W)	mm	980 | 1180	PDF
+p824	KPX-F214P	height	Height (H)	mm		chỉ đọc được một cột: 1550 | 1800
+p824	KPX-F214P	weight	Dry weight	kg	2100 | 2600	PDF
+p824	KPX-F214P	tank	Fuel tank	L	410 | 410	PDF
+p824	KPX-F214P	engineMake	ENGINE		FAWDE	PDF
+p824	KPX-F214P	engine	Engine model			mã đọc "CABDL1-27D" chỉ khác web "CA6DL1-27D" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được
+p824	KPX-F214P	cyl	Number of cylinders		6	PDF
+p824	KPX-F214P	layout	Cylinder arrangement		Vertical in-line	PDF
+p824	KPX-F214P	cycle	Cycle		Four stroke	PDF
+p824	KPX-F214P	asp	Aspiration			không đủ phiếu: "TC"
+p824	KPX-F214P	bore	Bore x Stroke		110 x 135 mm	PDF
+p824	KPX-F214P	disp	Displacement		7.7L	PDF
+p824	KPX-F214P	compr	Compression ratio		17.5:1	PDF
+p824	KPX-F214P	engPrime	Prime power/Speed			không đủ phiếu: "195/1800 (KW /rpm)" "1985/1800 (KW /rpm)" "1985/1800 (kW/rpm)" "1985/1800 (kW /rpm)" "195/1800 (kW /rpm)"
+p824	KPX-F214P	engStandby	Standby power/Speed		215/1800 (kW /rpm)	PDF
+p824	KPX-F214P	gov	Speed governor			không đủ phiếu: "E"
+p824	KPX-F214P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p824	KPX-F214P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p824	KPX-F214P	oil	Total lubrication system capacity		28 L	PDF
+p824	KPX-F214P	coolant	Coolant capacity (with radiator)		10L	PDF
+p824	KPX-F214P	speedStab	Speed stability (%)		≤3%	PDF
+p824	KPX-F214P	start	Start type		Electrical	PDF
+p824	KPX-F214P	exhTemp	Maximum exhaust temperature		450°C	PDF
+p824	KPX-F214P	exhFlow	Exhaust gas flow		578.33 L/S	PDF
+p824	KPX-F214P	backP	Maximum allowed back pressure		6.7 kPa	PDF
+p824	KPX-F214P	intake	Intake air flow		248.33 L/S	PDF
+p824	KPX-F214P	coolAir	Cooling air flow			tờ ghi TBD
+p824	KPX-F214P	fuelEsp	Consumption @ 100% load ESP		52.612 L/H	PDF
+p824	KPX-F214P	fuel100	Consumption @ 100% load PRP			không đủ phiếu: "47.259 L/H" "47.258 L/H"
+p824	KPX-F214P	fuel75	Consumption @ 75% load PRP		35.616 L/H	PDF
+p824	KPX-F214P	fuel50	Consumption @ 50% load PRP		24.776 L/H	PDF
+p824	KPX-F214P	excit	Exciter type		Brushless, self-excited	PDF
+p824	KPX-F214P	altPf	Power factor		0.8	PDF
+p824	KPX-F214P	vadj	Voltage adjust range		≥5%	PDF
+p824	KPX-F214P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p824	KPX-F214P	insul	Insulation grade		H	PDF
+p824	KPX-F214P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p824	KPX-F214P	fact:en12100			EN 12100: 2010	PDF
+p824	KPX-F214P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p824	KPX-F214P	fact:en60204			EN 60204-1: 2018	PDF
+p824	KPX-F214P	fact:en61000			EN 61000-6-2: 2019	PDF
+p824	KPX-F214P	fact:md			2006/42/CE Machinery safety	PDF
+p824	KPX-F214P	fact:lvd			2014/35/EU Low voltage	PDF
+p824	KPX-F214P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p824	KPX-F214P	fact:ce			Keypower generators are CE certified	PDF
+p824	KPX-F214P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p824	KPX-F214P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p824	KPX-F214P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p492	KPH625P	model	GENERATOR MODEL			chỉ khớp web khi bỏ dấu câu ("KP-H625P" ↔ "KPH625P"): để trống, web bù
+p492	KPH625P	power	Power	kW/kVA	500/625 | 550/688	PDF
+p492	KPH625P	rpm	Rated speed	r.p.m.	1500	PDF
+p492	KPH625P	volt	Available voltages	V	380~415	PDF
+p492	KPH625P	hz	Frequency	Hz	50	PDF
+p492	KPH625P	phase	Phase		3-PH	PDF
+p492	KPH625P	pf	Power factor	Cosφ	0.8	PDF
+p492	KPH625P	fuel	Fuel cons 100%	L/H	136.4	PDF
+p492	KPH625P	startKw	Starting power	kW	7	PDF
+p492	KPH625P	battAh	Recommended battery	Ah	120	PDF
+p492	KPH625P	battN	Number of batteries		2	PDF
+p492	KPH625P	auxV	Auxiliary voltage	VDC	24V	PDF
+p492	KPH625P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p492	KPH625P	length	Length (L)	mm		không đủ phiếu: "TBD" "8D"
+p492	KPH625P	width	Width (W)	mm		không đủ phiếu: "TBD" "8D"
+p492	KPH625P	height	Height (H)	mm		không đủ phiếu: "TBD" "T8D"
+p492	KPH625P	weight	Dry weight	kg		không đủ phiếu: "TBD" "T8D"
+p492	KPH625P	tank	Fuel tank	L		không đủ phiếu: "TBD" "T8D"
+p492	KPH625P	engineMake	ENGINE		HYUNDAI	PDF
+p492	KPH625P	engine	Engine model		DP180LB	PDF
+p492	KPH625P	cyl	Number of cylinders			thiếu một trong ba số nên không kiểm được
+p492	KPH625P	layout	Cylinder arrangement		V-type	PDF
+p492	KPH625P	cycle	Cycle		Four stroke	PDF
+p492	KPH625P	asp	Aspiration		Turbo charged & intercooled	PDF
+p492	KPH625P	bore	Bore x Stroke			không đủ phiếu: "128*142"
+p492	KPH625P	disp	Displacement			thiếu một trong ba số nên không kiểm được
+p492	KPH625P	compr	Compression ratio		15:1	PDF
+p492	KPH625P	engPrime	Prime power/Speed		540/1500 (kW /rpm)	PDF
+p492	KPH625P	engStandby	Standby power/Speed			không đủ phiếu: "596,/1500 (kW /rpm)" "596/1500 (kW/rpm)" "5986/1500 (kW /rpm)" "5986/1500 (kW/rpm)"
+p492	KPH625P	gov	Speed governor		Electronic	PDF
+p492	KPH625P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p492	KPH625P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p492	KPH625P	oil	Total lubrication system capacity		34 L	PDF
+p492	KPH625P	coolant	Coolant capacity (with radiator)			không đủ phiếu: "81L" "91L" "ML" "21k" "911L"
+p492	KPH625P	speedStab	Speed stability (%)		≤5%	PDF
+p492	KPH625P	start	Start type		Electrical	PDF
+p492	KPH625P	exhTemp	Maximum exhaust temperature			không đủ phiếu: "563"
+p492	KPH625P	exhFlow	Exhaust gas flow		107 m3/min	PDF
+p492	KPH625P	backP	Maximum allowed back pressure		5.9 kPa	PDF
+p492	KPH625P	intake	Intake air flow		33.4 m3/min	PDF
+p492	KPH625P	coolAir	Cooling air flow		700 m3/min	PDF
+p492	KPH625P	fuelEsp	Consumption @ 100% load ESP		149.5 L/H	PDF
+p492	KPH625P	fuel100	Consumption @ 100% load PRP		136.4 L/H	PDF
+p492	KPH625P	fuel75	Consumption @ 75% load PRP		103.8 L/H	PDF
+p492	KPH625P	fuel50	Consumption @ 50% load PRP		71.2L/H	PDF
+p492	KPH625P	excit	Exciter type		Brushless, self-excited	PDF
+p492	KPH625P	altPf	Power factor		0.8	PDF
+p492	KPH625P	vadj	Voltage adjust range		≥5%	PDF
+p492	KPH625P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p492	KPH625P	insul	Insulation grade		H	PDF
+p492	KPH625P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p492	KPH625P	fact:en12100			EN 12100: 2010	PDF
+p492	KPH625P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p492	KPH625P	fact:en60204			EN 60204-1: 2018	PDF
+p492	KPH625P	fact:en61000			EN 61000-6-2: 2019	PDF
+p492	KPH625P	fact:md			2006/42/CE Machinery safety	PDF
+p492	KPH625P	fact:lvd			2014/35/EU Low voltage	PDF
+p492	KPH625P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p492	KPH625P	fact:ce			Keypower generators are CE certified	PDF
+p492	KPH625P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p492	KPH625P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p492	KPH625P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p1000	KPX-H300P	model	GENERATOR MODEL		KPX-H300P	PDF
+p1000	KPX-H300P	power	Power	kW/kVA	240/300 | 256/320	PDF
+p1000	KPX-H300P	rpm	Rated speed	r.p.m.	1800	PDF
+p1000	KPX-H300P	volt	Available voltages	V	380~415	PDF
+p1000	KPX-H300P	hz	Frequency	Hz	60	PDF
+p1000	KPX-H300P	phase	Phase		3-PH	PDF
+p1000	KPX-H300P	pf	Power factor	Cosφ	0.8	PDF
+p1000	KPX-H300P	fuel	Fuel cons 100%	L/H	70.3	PDF
+p1000	KPX-H300P	startKw	Starting power	kW	6	PDF
+p1000	KPX-H300P	battAh	Recommended battery	Ah		ô có 2 nét chữ, chữ đọc "100" cần 3
+p1000	KPX-H300P	battN	Number of batteries		2	PDF
+p1000	KPX-H300P	auxV	Auxiliary voltage	VDC	24V	PDF
+p1000	KPX-H300P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p1000	KPX-H300P	length	Length (L)	mm		không đủ phiếu: "TBD" "BD"
+p1000	KPX-H300P	width	Width (W)	mm		không đủ phiếu: "TBD" "BD"
+p1000	KPX-H300P	height	Height (H)	mm		không đủ phiếu: "TBD" "BD"
+p1000	KPX-H300P	weight	Dry weight	kg		không đủ phiếu: "TBD" "BD"
+p1000	KPX-H300P	tank	Fuel tank	L		không đủ phiếu: "TBD" "BD"
+p1000	KPX-H300P	engineMake	ENGINE		HYUNDAI	PDF
+p1000	KPX-H300P	engine	Engine model		P126TI	PDF
+p1000	KPX-H300P	cyl	Number of cylinders			thiếu một trong ba số nên không kiểm được
+p1000	KPX-H300P	layout	Cylinder arrangement		Vertical in-line	PDF
+p1000	KPX-H300P	cycle	Cycle		Four stroke	PDF
+p1000	KPX-H300P	asp	Aspiration		Turbo charged & intercooled	PDF
+p1000	KPX-H300P	bore	Bore x Stroke			không đủ phiếu: "123*155"
+p1000	KPX-H300P	disp	Displacement			thiếu một trong ba số nên không kiểm được
+p1000	KPX-H300P	compr	Compression ratio			không đủ phiếu: "173A" "12.1:" "1741" "17.9:" "17.91" "1724"
+p1000	KPX-H300P	engPrime	Prime power/Speed			ô có 17 nét chữ, chữ đọc "278/1800 (kW /rpm)" cần 16
+p1000	KPX-H300P	engStandby	Standby power/Speed		298/1800 (kW /rpm)	PDF
+p1000	KPX-H300P	gov	Speed governor			ô có 12 nét chữ, chữ đọc "Electronic" cần 11
+p1000	KPX-H300P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p1000	KPX-H300P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p1000	KPX-H300P	oil	Total lubrication system capacity		23 L	PDF
+p1000	KPX-H300P	coolant	Coolant capacity (with radiator)		51L	PDF
+p1000	KPX-H300P	speedStab	Speed stability (%)		≤5%	PDF
+p1000	KPX-H300P	start	Start type		Electrical	PDF
+p1000	KPX-H300P	exhTemp	Maximum exhaust temperature			không đủ phiếu: "560"
+p1000	KPX-H300P	exhFlow	Exhaust gas flow		42.9 m3/min	PDF
+p1000	KPX-H300P	backP	Maximum allowed back pressure		5.9 kPa	PDF
+p1000	KPX-H300P	intake	Intake air flow		19.35 m3/min	PDF
+p1000	KPX-H300P	coolAir	Cooling air flow			ô có 11 nét chữ, chữ đọc "370 m3/min" cần 10
+p1000	KPX-H300P	fuelEsp	Consumption @ 100% load ESP		76.5 L/H	PDF
+p1000	KPX-H300P	fuel100	Consumption @ 100% load PRP		70.3 L/H	PDF
+p1000	KPX-H300P	fuel75	Consumption @ 75% load PRP		52.3 L/H	PDF
+p1000	KPX-H300P	fuel50	Consumption @ 50% load PRP		36.2 L/H	PDF
+p1000	KPX-H300P	excit	Exciter type		Brushless, self-excited	PDF
+p1000	KPX-H300P	altPf	Power factor		0.8	PDF
+p1000	KPX-H300P	vadj	Voltage adjust range			không đủ phiếu: "25%" "=>5%"
+p1000	KPX-H300P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p1000	KPX-H300P	insul	Insulation grade		H	PDF
+p1000	KPX-H300P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p1000	KPX-H300P	fact:en12100			EN 12100: 2010	PDF
+p1000	KPX-H300P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p1000	KPX-H300P	fact:en60204			EN 60204-1: 2018	PDF
+p1000	KPX-H300P	fact:en61000			EN 61000-6-2: 2019	PDF
+p1000	KPX-H300P	fact:md			2006/42/CE Machinery safety	PDF
+p1000	KPX-H300P	fact:lvd			2014/35/EU Low voltage	PDF
+p1000	KPX-H300P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p1000	KPX-H300P	fact:ce			Keypower generators are CE certified	PDF
+p1000	KPX-H300P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p1000	KPX-H300P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p1000	KPX-H300P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p310	KP-I25P	model	GENERATOR MODEL			chữ I / 1 dễ lẫn: tờ đọc "KP-125P", trang "KP-I25P"
+p310	KP-I25P	power	Power	kW/kVA	20/25 | 22/27.5	PDF
+p310	KP-I25P	rpm	Rated speed	r.p.m.	1500	PDF
+p310	KP-I25P	volt	Available voltages	V	380~415	PDF
+p310	KP-I25P	hz	Frequency	Hz	50	PDF
+p310	KP-I25P	phase	Phase		3-PH	PDF
+p310	KP-I25P	pf	Power factor	Cosφ	0.8	PDF
+p310	KP-I25P	fuel	Fuel cons 100%	L/H	6.6	PDF
+p310	KP-I25P	startKw	Starting power	kW		không đủ phiếu: "3.5" "35"
+p310	KP-I25P	battAh	Recommended battery	Ah	100	PDF
+p310	KP-I25P	battN	Number of batteries		2	PDF
+p310	KP-I25P	auxV	Auxiliary voltage	VDC	12V	PDF
+p310	KP-I25P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p310	KP-I25P	length	Length (L)	mm	1450 | 1450	PDF
+p310	KP-I25P	width	Width (W)	mm	750 | 800	PDF
+p310	KP-I25P	height	Height (H)	mm	750 | 900	PDF
+p310	KP-I25P	weight	Dry weight	kg	130 | 450	PDF
+p310	KP-I25P	tank	Fuel tank	L	100 | 55	PDF
+p310	KP-I25P	engineMake	ENGINE		ISUZU	PDF
+p310	KP-I25P	engine	Engine model			khác trang web ("JE493DB-02" ↔ "JJE493DB-02"), cần nhìn ảnh
+p310	KP-I25P	cyl	Number of cylinders		4	PDF
+p310	KP-I25P	layout	Cylinder arrangement		Vertical in-line	PDF
+p310	KP-I25P	cycle	Cycle		Four stroke	PDF
+p310	KP-I25P	asp	Aspiration		Naturally aspirated	PDF
+p310	KP-I25P	bore	Bore x Stroke		93*102 mm	PDF
+p310	KP-I25P	disp	Displacement		2.771L	PDF
+p310	KP-I25P	compr	Compression ratio		18.2:1	PDF
+p310	KP-I25P	engPrime	Prime power/Speed		28 /1500 (kW/rpm)	PDF
+p310	KP-I25P	engStandby	Standby power/Speed		30.8/1500(kW /rpm)	PDF
+p310	KP-I25P	gov	Speed governor		Mechanical	PDF
+p310	KP-I25P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p310	KP-I25P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p310	KP-I25P	oil	Total lubrication system capacity			ô có 4 nét chữ, chữ đọc "45L" cần 3
+p310	KP-I25P	coolant	Coolant capacity (with radiator)			tờ ghi TBD
+p310	KP-I25P	speedStab	Speed stability (%)		≤5%	PDF
+p310	KP-I25P	start	Start type		Electrical	PDF
+p310	KP-I25P	exhTemp	Maximum exhaust temperature		500°C	PDF
+p310	KP-I25P	exhFlow	Exhaust gas flow		87.33 L/S	PDF
+p310	KP-I25P	backP	Maximum allowed back pressure			không đủ phiếu: "TBD" "BD" "8D"
+p310	KP-I25P	intake	Intake air flow			tờ ghi TBD
+p310	KP-I25P	coolAir	Cooling air flow			không đủ phiếu: "TBD" "BD"
+p310	KP-I25P	fuelEsp	Consumption @ 100% load ESP			tờ ghi TBD
+p310	KP-I25P	fuel100	Consumption @ 100% load PRP		6.6 L/H	PDF
+p310	KP-I25P	fuel75	Consumption @ 75% load PRP			tờ ghi TBD
+p310	KP-I25P	fuel50	Consumption @ 50% load PRP			không đủ phiếu: "TBD" "BD"
+p310	KP-I25P	excit	Exciter type		Brushless, self-excited	PDF
+p310	KP-I25P	altPf	Power factor		0.8	PDF
+p310	KP-I25P	vadj	Voltage adjust range		≥5%	PDF
+p310	KP-I25P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p310	KP-I25P	insul	Insulation grade		H	PDF
+p310	KP-I25P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p310	KP-I25P	fact:en12100			EN 12100: 2010	PDF
+p310	KP-I25P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p310	KP-I25P	fact:en60204			EN 60204-1: 2018	PDF
+p310	KP-I25P	fact:en61000			EN 61000-6-2: 2019	PDF
+p310	KP-I25P	fact:md			2006/42/CE Machinery safety	PDF
+p310	KP-I25P	fact:lvd			2014/35/EU Low voltage	PDF
+p310	KP-I25P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p310	KP-I25P	fact:ce			Keypower generators are CE certified	PDF
+p310	KP-I25P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p310	KP-I25P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p310	KP-I25P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p762	KPX-I25P	(cả tờ)				KHÔNG NHẬN TỜ: tờ ghi model "KPX-120P", trang là "KPX-I25P"
+p257	KP-K29P	model	GENERATOR MODEL		KP-K29P	PDF
+p257	KP-K29P	power	Power	kW/kVA	23.2/29 | 25.6/32	PDF
+p257	KP-K29P	rpm	Rated speed	r.p.m.	1500	PDF
+p257	KP-K29P	volt	Available voltages	V	380~415	PDF
+p257	KP-K29P	hz	Frequency	Hz	50	PDF
+p257	KP-K29P	phase	Phase		3-PH	PDF
+p257	KP-K29P	pf	Power factor	Cosφ	0.8	PDF
+p257	KP-K29P	fuel	Fuel cons 100%	L/H		không đủ phiếu: "7.85" "7.65"
+p257	KP-K29P	startKw	Starting power	kW	2.5	PDF
+p257	KP-K29P	battAh	Recommended battery	Ah	80	PDF
+p257	KP-K29P	battN	Number of batteries		1	PDF
+p257	KP-K29P	auxV	Auxiliary voltage	VDC	12V	PDF
+p257	KP-K29P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p257	KP-K29P	length	Length (L)	mm	1900 | 2100	PDF
+p257	KP-K29P	width	Width (W)	mm	750 | 860	PDF
+p257	KP-K29P	height	Height (H)	mm	1170 | 1100	PDF
+p257	KP-K29P	weight	Dry weight	kg	900 | 1040	PDF
+p257	KP-K29P	tank	Fuel tank	L	55 | 55	PDF
+p257	KP-K29P	engineMake	ENGINE		KUBOTA	PDF
+p257	KP-K29P	engine	Engine model		V3300-E2BG	PDF
+p257	KP-K29P	cyl	Number of cylinders		4	PDF
+p257	KP-K29P	layout	Cylinder arrangement		Vertical	PDF
+p257	KP-K29P	cycle	Cycle		Four stroke	PDF
+p257	KP-K29P	asp	Aspiration		Naturally aspirated	PDF
+p257	KP-K29P	bore	Bore x Stroke		98*110 mm	PDF
+p257	KP-K29P	disp	Displacement		3.318 L	PDF
+p257	KP-K29P	compr	Compression ratio		22.6 : 1	PDF
+p257	KP-K29P	engPrime	Prime power/Speed		26.3/1500 (kW /rpm)	PDF
+p257	KP-K29P	engStandby	Standby power/Speed		28.9/1500 (kW /rpm)	PDF
+p257	KP-K29P	gov	Speed governor		Mechanical	PDF
+p257	KP-K29P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p257	KP-K29P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p257	KP-K29P	oil	Total lubrication system capacity		13.2 L	PDF
+p257	KP-K29P	coolant	Coolant capacity (with radiator)			tờ ghi N/A
+p257	KP-K29P	speedStab	Speed stability (%)		≤5%	PDF
+p257	KP-K29P	start	Start type		Electrical	PDF
+p257	KP-K29P	exhTemp	Maximum exhaust temperature		550°C	PDF
+p257	KP-K29P	exhFlow	Exhaust gas flow		7.16 m3/min	PDF
+p257	KP-K29P	backP	Maximum allowed back pressure		7.07 kPa	PDF
+p257	KP-K29P	intake	Intake air flow		2.6 m3/min	PDF
+p257	KP-K29P	coolAir	Cooling air flow			tờ ghi N/A
+p257	KP-K29P	fuelEsp	Consumption @ 100% load ESP		8.26 L/H	PDF
+p257	KP-K29P	fuel100	Consumption @ 100% load PRP			không đủ phiếu: "7.65 L/H" "7.85 L/H" "7.65L/H"
+p257	KP-K29P	fuel75	Consumption @ 75% load PRP		5.64 L/H	PDF
+p257	KP-K29P	fuel50	Consumption @ 50% load PRP		3.76 L/H	PDF
+p257	KP-K29P	excit	Exciter type		Brushless, self-excited	PDF
+p257	KP-K29P	altPf	Power factor		0.8	PDF
+p257	KP-K29P	vadj	Voltage adjust range		≥5%	PDF
+p257	KP-K29P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p257	KP-K29P	insul	Insulation grade		H	PDF
+p257	KP-K29P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p257	KP-K29P	fact:en12100			EN 12100: 2010	PDF
+p257	KP-K29P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p257	KP-K29P	fact:en60204			EN 60204-1: 2018	PDF
+p257	KP-K29P	fact:en61000			EN 61000-6-2: 2019	PDF
+p257	KP-K29P	fact:md			2006/42/CE Machinery safety	PDF
+p257	KP-K29P	fact:lvd			2014/35/EU Low voltage	PDF
+p257	KP-K29P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p257	KP-K29P	fact:ce			Keypower generators are CE certified	PDF
+p257	KP-K29P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p257	KP-K29P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p257	KP-K29P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p707	KPX-K20P	model	GENERATOR MODEL		KPX-K20P	PDF
+p707	KPX-K20P	power	Power	kW/kVA	16/20 | 	PDF
+p707	KPX-K20P	rpm	Rated speed	r.p.m.	1800	PDF
+p707	KPX-K20P	volt	Available voltages	V	220-480	PDF
+p707	KPX-K20P	hz	Frequency	Hz	60	PDF
+p707	KPX-K20P	phase	Phase		3-PH	PDF
+p707	KPX-K20P	pf	Power factor	Cosφ	0.8	PDF
+p707	KPX-K20P	fuel	Fuel cons 100%	L/H	4.67	PDF
+p707	KPX-K20P	startKw	Starting power	kW	1.4	PDF
+p707	KPX-K20P	battAh	Recommended battery	Ah	60	PDF
+p707	KPX-K20P	battN	Number of batteries		1	PDF
+p707	KPX-K20P	auxV	Auxiliary voltage	VDC	12V	PDF
+p707	KPX-K20P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p707	KPX-K20P	length	Length (L)	mm	1500 | 1800	PDF
+p707	KPX-K20P	width	Width (W)	mm	730 | 750	PDF
+p707	KPX-K20P	height	Height (H)	mm	1170 | 850	PDF
+p707	KPX-K20P	weight	Dry weight	kg	620 | 740	PDF
+p707	KPX-K20P	tank	Fuel tank	L	50 | 50	PDF
+p707	KPX-K20P	engineMake	ENGINE		KUBOTA	PDF
+p707	KPX-K20P	engine	Engine model		D1803-E2BG	PDF
+p707	KPX-K20P	cyl	Number of cylinders		3	PDF
+p707	KPX-K20P	layout	Cylinder arrangement		Vertical	PDF
+p707	KPX-K20P	cycle	Cycle		Four stroke	PDF
+p707	KPX-K20P	asp	Aspiration		Naturally Aspirated	PDF
+p707	KPX-K20P	bore	Bore x Stroke		87*102.4 mm	PDF
+p707	KPX-K20P	disp	Displacement		1.826 L	PDF
+p707	KPX-K20P	compr	Compression ratio		20.2: 1	PDF
+p707	KPX-K20P	engPrime	Prime power/Speed		18.5/1800 (kW /rpm)	PDF
+p707	KPX-K20P	engStandby	Standby power/Speed		20.4/1800 (kW /rpm)	PDF
+p707	KPX-K20P	gov	Speed governor		Mechanical	PDF
+p707	KPX-K20P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p707	KPX-K20P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p707	KPX-K20P	oil	Total lubrication system capacity			tờ ghi N/A
+p707	KPX-K20P	coolant	Coolant capacity (with radiator)			ô có 4 nét chữ, chữ đọc "58L" cần 3
+p707	KPX-K20P	speedStab	Speed stability (%)			ký hiệu đầu ô theo hình nét là "", khung cần "≤"
+p707	KPX-K20P	start	Start type		Electrical	PDF
+p707	KPX-K20P	exhTemp	Maximum exhaust temperature			ô có 6 nét chữ, chữ đọc "550°C" cần 5
+p707	KPX-K20P	exhFlow	Exhaust gas flow		4.12 m3/min	PDF
+p707	KPX-K20P	backP	Maximum allowed back pressure		7.07 kPa	PDF
+p707	KPX-K20P	intake	Intake air flow		1.96 m3/min	PDF
+p707	KPX-K20P	coolAir	Cooling air flow			tờ ghi N/A
+p707	KPX-K20P	fuelEsp	Consumption @ 100% load ESP		5.08 L/H	PDF
+p707	KPX-K20P	fuel100	Consumption @ 100% load PRP		4.67 L/H	PDF
+p707	KPX-K20P	fuel75	Consumption @ 75% load PRP		3.60 L/H	PDF
+p707	KPX-K20P	fuel50	Consumption @ 50% load PRP			không đủ phiếu: "2.49 L/H" "249 L/H"
+p707	KPX-K20P	excit	Exciter type		Brushless, self-excited	PDF
+p707	KPX-K20P	altPf	Power factor		0.8	PDF
+p707	KPX-K20P	vadj	Voltage adjust range		≥5%	PDF
+p707	KPX-K20P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p707	KPX-K20P	insul	Insulation grade		H	PDF
+p707	KPX-K20P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p707	KPX-K20P	fact:en12100			EN 12100: 2010	PDF
+p707	KPX-K20P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p707	KPX-K20P	fact:en60204			EN 60204-1: 2018	PDF
+p707	KPX-K20P	fact:en61000			EN 61000-6-2: 2019	PDF
+p707	KPX-K20P	fact:md			2006/42/CE Machinery safety	PDF
+p707	KPX-K20P	fact:lvd			2014/35/EU Low voltage	PDF
+p707	KPX-K20P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p707	KPX-K20P	fact:ce			Keypower generators are CE certified	PDF
+p707	KPX-K20P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p707	KPX-K20P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p707	KPX-K20P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p390	KP-KL46P	model	GENERATOR MODEL		KP-KL46P	PDF
+p390	KP-KL46P	power	Power	kW/kVA	36.8/46 | 40/50	PDF
+p390	KP-KL46P	rpm	Rated speed	r.p.m.	1500	PDF
+p390	KP-KL46P	volt	Available voltages	V	380~415	PDF
+p390	KP-KL46P	hz	Frequency	Hz	50	PDF
+p390	KP-KL46P	phase	Phase		3-PH	PDF
+p390	KP-KL46P	pf	Power factor	Cosφ	0.8	PDF
+p390	KP-KL46P	fuel	Fuel cons 100%	L/H	9.1	PDF
+p390	KP-KL46P	startKw	Starting power	kW	3.5	PDF
+p390	KP-KL46P	battAh	Recommended battery	Ah	100	PDF
+p390	KP-KL46P	battN	Number of batteries		2	PDF
+p390	KP-KL46P	auxV	Auxiliary voltage	VDC	12V	PDF
+p390	KP-KL46P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p390	KP-KL46P	length	Length (L)	mm	1750 | 2050	PDF
+p390	KP-KL46P	width	Width (W)	mm	750 | 860	PDF
+p390	KP-KL46P	height	Height (H)	mm	1200 | 1200	PDF
+p390	KP-KL46P	weight	Dry weight	kg	730 | 900	PDF
+p390	KP-KL46P	tank	Fuel tank	L	120 | 80	PDF
+p390	KP-KL46P	engineMake	ENGINE		KOHLER	PDF
+p390	KP-KL46P	engine	Engine model		KDI 2504TCR	PDF
+p390	KP-KL46P	cyl	Number of cylinders		4	PDF
+p390	KP-KL46P	layout	Cylinder arrangement		Vertical in-line	PDF
+p390	KP-KL46P	cycle	Cycle		Four stroke	PDF
+p390	KP-KL46P	asp	Aspiration			không đủ phiếu: "TC"
+p390	KP-KL46P	bore	Bore x Stroke		88*102 mm	PDF
+p390	KP-KL46P	disp	Displacement		2.482 L	PDF
+p390	KP-KL46P	compr	Compression ratio			tờ ghi NA
+p390	KP-KL46P	engPrime	Prime power/Speed		42.8 /1500 (kW /rpm)	PDF
+p390	KP-KL46P	engStandby	Standby power/Speed		47.1 /1500(kW/rpm)	PDF
+p390	KP-KL46P	gov	Speed governor		ECU	PDF
+p390	KP-KL46P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p390	KP-KL46P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p390	KP-KL46P	oil	Total lubrication system capacity			không đủ phiếu: "11.5L" "1156L" "1.5L"
+p390	KP-KL46P	coolant	Coolant capacity (with radiator)			tờ ghi TBD
+p390	KP-KL46P	speedStab	Speed stability (%)		≤3%	PDF
+p390	KP-KL46P	start	Start type		Electrical	PDF
+p390	KP-KL46P	exhTemp	Maximum exhaust temperature			không đủ phiếu: "TBD" "8D"
+p390	KP-KL46P	exhFlow	Exhaust gas flow			không đủ phiếu: "TBD" "8D"
+p390	KP-KL46P	backP	Maximum allowed back pressure		1.5 kPa	PDF
+p390	KP-KL46P	intake	Intake air flow			tờ ghi TBD
+p390	KP-KL46P	coolAir	Cooling air flow			tờ ghi TBD
+p390	KP-KL46P	fuelEsp	Consumption @ 100% load ESP			tờ ghi TBD
+p390	KP-KL46P	fuel100	Consumption @ 100% load PRP		9.1 L/H	PDF
+p390	KP-KL46P	fuel75	Consumption @ 75% load PRP			tờ ghi TBD
+p390	KP-KL46P	fuel50	Consumption @ 50% load PRP			tờ ghi TBD
+p390	KP-KL46P	excit	Exciter type		Brushless, self-excited	PDF
+p390	KP-KL46P	altPf	Power factor		0.8	PDF
+p390	KP-KL46P	vadj	Voltage adjust range		≥5%	PDF
+p390	KP-KL46P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p390	KP-KL46P	insul	Insulation grade		H	PDF
+p390	KP-KL46P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p390	KP-KL46P	fact:en12100			EN 12100: 2010	PDF
+p390	KP-KL46P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p390	KP-KL46P	fact:en60204			EN 60204-1: 2018	PDF
+p390	KP-KL46P	fact:en61000			EN 61000-6-2: 2019	PDF
+p390	KP-KL46P	fact:md			2006/42/CE Machinery safety	PDF
+p390	KP-KL46P	fact:lvd			2014/35/EU Low voltage	PDF
+p390	KP-KL46P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p390	KP-KL46P	fact:ce			Keypower generators are CE certified	PDF
+p390	KP-KL46P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p390	KP-KL46P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p390	KP-KL46P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p803	KPX-KL20P	model	GENERATOR MODEL		KPX-KL20P	PDF
+p803	KPX-KL20P	power	Power	kW/kVA	16/20 | 	PDF
+p803	KPX-KL20P	rpm	Rated speed	r.p.m.	1800	PDF
+p803	KPX-KL20P	volt	Available voltages	V	380~415	PDF
+p803	KPX-KL20P	hz	Frequency	Hz	60	PDF
+p803	KPX-KL20P	phase	Phase		3-PH	PDF
+p803	KPX-KL20P	pf	Power factor	Cosφ	0.8	PDF
+p803	KPX-KL20P	fuel	Fuel cons 100%	L/H	4.3	PDF
+p803	KPX-KL20P	startKw	Starting power	kW	3.2	PDF
+p803	KPX-KL20P	battAh	Recommended battery	Ah	110~120	PDF
+p803	KPX-KL20P	battN	Number of batteries		2	PDF
+p803	KPX-KL20P	auxV	Auxiliary voltage	VDC	12V	PDF
+p803	KPX-KL20P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p803	KPX-KL20P	length	Length (L)	mm	1750 | 2250	PDF
+p803	KPX-KL20P	width	Width (W)	mm	860 | 960	PDF
+p803	KPX-KL20P	height	Height (H)	mm	1375 | 1200	PDF
+p803	KPX-KL20P	weight	Dry weight	kg	700 | 900	PDF
+p803	KPX-KL20P	tank	Fuel tank	L	50 | 100	PDF
+p803	KPX-KL20P	engineMake	ENGINE		KOHLER	PDF
+p803	KPX-KL20P	engine	Engine model			không đủ phiếu: "KDI 1903M" "KDI 1803M"
+p803	KPX-KL20P	cyl	Number of cylinders		3	PDF
+p803	KPX-KL20P	layout	Cylinder arrangement		Vertical in-line	PDF
+p803	KPX-KL20P	cycle	Cycle		Four stroke	PDF
+p803	KPX-KL20P	asp	Aspiration		Naturally aspirated	PDF
+p803	KPX-KL20P	bore	Bore x Stroke		88 x 102 mm	PDF
+p803	KPX-KL20P	disp	Displacement		1.861 L	PDF
+p803	KPX-KL20P	compr	Compression ratio			không đủ phiếu: "TBD" "18D"
+p803	KPX-KL20P	engPrime	Prime power/Speed			tốc độ khác dòng Rated speed
+p803	KPX-KL20P	engStandby	Standby power/Speed			tốc độ khác dòng Rated speed
+p803	KPX-KL20P	gov	Speed governor			không đủ phiếu: "M"
+p803	KPX-KL20P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p803	KPX-KL20P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p803	KPX-KL20P	oil	Total lubrication system capacity			tờ ghi TBD
+p803	KPX-KL20P	coolant	Coolant capacity (with radiator)			tờ ghi TBD
+p803	KPX-KL20P	speedStab	Speed stability (%)		≤5%	PDF
+p803	KPX-KL20P	start	Start type		Electrical	PDF
+p803	KPX-KL20P	exhTemp	Maximum exhaust temperature		550°C	PDF
+p803	KPX-KL20P	exhFlow	Exhaust gas flow			không đủ phiếu: "TBD" "8D"
+p803	KPX-KL20P	backP	Maximum allowed back pressure		10kpa	PDF
+p803	KPX-KL20P	intake	Intake air flow			tờ ghi TBD
+p803	KPX-KL20P	coolAir	Cooling air flow			tờ ghi TBA
+p803	KPX-KL20P	fuelEsp	Consumption @ 100% load ESP			8.133 L/h không hợp 4.3 L/h ở 100 %
+p803	KPX-KL20P	fuel100	Consumption @ 100% load PRP			không đủ phiếu: "4.3 L/H" "4.3L/H" "43 L/H"
+p803	KPX-KL20P	fuel75	Consumption @ 75% load PRP			tờ ghi TBD
+p803	KPX-KL20P	fuel50	Consumption @ 50% load PRP			tờ ghi TBD
+p803	KPX-KL20P	excit	Exciter type		Brushless, self-excited	PDF
+p803	KPX-KL20P	altPf	Power factor		0.8	PDF
+p803	KPX-KL20P	vadj	Voltage adjust range		≥5%	PDF
+p803	KPX-KL20P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p803	KPX-KL20P	insul	Insulation grade		H	PDF
+p803	KPX-KL20P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p803	KPX-KL20P	fact:en12100			EN 12100: 2010	PDF
+p803	KPX-KL20P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p803	KPX-KL20P	fact:en60204			EN 60204-1: 2018	PDF
+p803	KPX-KL20P	fact:en61000			EN 61000-6-2: 2019	PDF
+p803	KPX-KL20P	fact:md			2006/42/CE Machinery safety	PDF
+p803	KPX-KL20P	fact:lvd			2014/35/EU Low voltage	PDF
+p803	KPX-KL20P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p803	KPX-KL20P	fact:ce			Keypower generators are CE certified	PDF
+p803	KPX-KL20P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p803	KPX-KL20P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p803	KPX-KL20P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p307	KP-M3300S	model	GENERATOR MODEL		KP-M3300S	PDF
+p307	KP-M3300S	power	Power	kW/kVA	NA | 2640/ 3300	PDF
+p307	KP-M3300S	rpm	Rated speed	r.p.m.	1500	PDF
+p307	KP-M3300S	volt	Available voltages	V	380~415	PDF
+p307	KP-M3300S	hz	Frequency	Hz	50	PDF
+p307	KP-M3300S	phase	Phase		3-PH	PDF
+p307	KP-M3300S	pf	Power factor	Cosφ	0.8	PDF
+p307	KP-M3300S	fuel	Fuel cons 100%	L/H	595.5	PDF
+p307	KP-M3300S	startKw	Starting power	kW	9	PDF
+p307	KP-M3300S	battAh	Recommended battery	Ah		không đủ phiếu: "TBD" "8D"
+p307	KP-M3300S	battN	Number of batteries		2	PDF
+p307	KP-M3300S	auxV	Auxiliary voltage	VDC	24V	PDF
+p307	KP-M3300S	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p307	KP-M3300S	length	Length (L)	mm		bản có vỏ nhỏ hơn bản trần
+p307	KP-M3300S	width	Width (W)	mm		bản có vỏ nhỏ hơn bản trần
+p307	KP-M3300S	height	Height (H)	mm	2320 | 	PDF
+p307	KP-M3300S	weight	Dry weight	kg		tờ ghi TBD
+p307	KP-M3300S	tank	Fuel tank	L		tờ ghi TBD
+p307	KP-M3300S	engineMake	ENGINE			ô có 7 nét chữ, chữ đọc "MTU®" cần 5
+p307	KP-M3300S	engine	Engine model		20V4000G84F	PDF
+p307	KP-M3300S	cyl	Number of cylinders		20	PDF
+p307	KP-M3300S	layout	Cylinder arrangement		Vertical in-line	PDF
+p307	KP-M3300S	cycle	Cycle		Four stroke	PDF
+p307	KP-M3300S	asp	Aspiration		Turbocharged	PDF
+p307	KP-M3300S	bore	Bore x Stroke		170*210 mm	PDF
+p307	KP-M3300S	disp	Displacement		95.4 L	PDF
+p307	KP-M3300S	compr	Compression ratio		16.4:1	PDF
+p307	KP-M3300S	engPrime	Prime power/Speed			không đủ phiếu: "NA/1500 (kW/ rpm)" "NA/1500 (kW/rpm)"
+p307	KP-M3300S	engStandby	Standby power/Speed		2850/1500 (kW /rpm)	PDF
+p307	KP-M3300S	gov	Speed governor		ECU	PDF
+p307	KP-M3300S	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p307	KP-M3300S	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p307	KP-M3300S	oil	Total lubrication system capacity		390 L	PDF
+p307	KP-M3300S	coolant	Coolant capacity (with radiator)		205 L	PDF
+p307	KP-M3300S	speedStab	Speed stability (%)		≤5%	PDF
+p307	KP-M3300S	start	Start type		Electrical	PDF
+p307	KP-M3300S	exhTemp	Maximum exhaust temperature		565°C	PDF
+p307	KP-M3300S	exhFlow	Exhaust gas flow			không đủ phiếu: "7.7 m¥/s" "7.7 m3/s"
+p307	KP-M3300S	backP	Maximum allowed back pressure			ô có 7 nét chữ, chữ đọc "85 mbar" cần 6
+p307	KP-M3300S	intake	Intake air flow			không đủ phiếu: "2.9 mé/s" "2.9 m¥/s" "2.9 m/s" "2.9 m3/s"
+p307	KP-M3300S	coolAir	Cooling air flow			ô có 7 nét chữ, chữ đọc "80 m3/h" cần 6
+p307	KP-M3300S	fuelEsp	Consumption @ 100% load ESP			tờ ghi TBD
+p307	KP-M3300S	fuel100	Consumption @ 100% load PRP		595.5 L/H	PDF
+p307	KP-M3300S	fuel75	Consumption @ 75% load PRP		446.7 L/H	PDF
+p307	KP-M3300S	fuel50	Consumption @ 50% load PRP		310.2 L/H	PDF
+p307	KP-M3300S	excit	Exciter type		Brushless, self-excited	PDF
+p307	KP-M3300S	altPf	Power factor		0.8	PDF
+p307	KP-M3300S	vadj	Voltage adjust range			không đủ phiếu: "25%" "=>5%"
+p307	KP-M3300S	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p307	KP-M3300S	insul	Insulation grade		H	PDF
+p307	KP-M3300S	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p307	KP-M3300S	fact:en12100			EN 12100: 2010	PDF
+p307	KP-M3300S	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p307	KP-M3300S	fact:en60204			EN 60204-1: 2018	PDF
+p307	KP-M3300S	fact:en61000			EN 61000-6-2: 2019	PDF
+p307	KP-M3300S	fact:md			2006/42/CE Machinery safety	PDF
+p307	KP-M3300S	fact:lvd			2014/35/EU Low voltage	PDF
+p307	KP-M3300S	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p307	KP-M3300S	fact:ce			Keypower generators are CE certified	PDF
+p307	KP-M3300S	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p307	KP-M3300S	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p307	KP-M3300S	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p756	KPX-M2200S	model	GENERATOR MODEL		KPX-M2200S	PDF
+p756	KPX-M2200S	power	Power	kW/kVA	NA | 1760/ 2200	PDF
+p756	KPX-M2200S	rpm	Rated speed	r.p.m.	1800	PDF
+p756	KPX-M2200S	volt	Available voltages	V	220~480	PDF
+p756	KPX-M2200S	hz	Frequency	Hz	60	PDF
+p756	KPX-M2200S	phase	Phase		3-PH	PDF
+p756	KPX-M2200S	pf	Power factor	Cosφ	0.8	PDF
+p756	KPX-M2200S	fuel	Fuel cons 100%	L/H	471.2	PDF
+p756	KPX-M2200S	startKw	Starting power	kW	9	PDF
+p756	KPX-M2200S	battAh	Recommended battery	Ah		không đủ phiếu: "TBD" "8D"
+p756	KPX-M2200S	battN	Number of batteries		2	PDF
+p756	KPX-M2200S	auxV	Auxiliary voltage	VDC	24V	PDF
+p756	KPX-M2200S	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p756	KPX-M2200S	length	Length (L)	mm	5785 | 12230	PDF
+p756	KPX-M2200S	width	Width (W)	mm	2233 | 2438	PDF
+p756	KPX-M2200S	height	Height (H)	mm	2320 | 2895	PDF
+p756	KPX-M2200S	weight	Dry weight	kg		tờ ghi TBD
+p756	KPX-M2200S	tank	Fuel tank	L		tờ ghi TBD
+p756	KPX-M2200S	engineMake	ENGINE			ô có 7 nét chữ, chữ đọc "MTU®" cần 5
+p756	KPX-M2200S	engine	Engine model			không đủ phiếu: "12V 4000 GB4S" "12V 4000 G84S" "12V 4000 GB84S"
+p756	KPX-M2200S	cyl	Number of cylinders		12	PDF
+p756	KPX-M2200S	layout	Cylinder arrangement		Vertical in-line	PDF
+p756	KPX-M2200S	cycle	Cycle		Four stroke	PDF
+p756	KPX-M2200S	asp	Aspiration		Turbocharged	PDF
+p756	KPX-M2200S	bore	Bore x Stroke		170*210 mm	PDF
+p756	KPX-M2200S	disp	Displacement		57.2L	PDF
+p756	KPX-M2200S	compr	Compression ratio		16.4:1	PDF
+p756	KPX-M2200S	engPrime	Prime power/Speed			không đủ phiếu: "NA/1800 (kW / rpm)" "NA/1800 (kW/ rpm)" "NA/1800 (kW/rpm)"
+p756	KPX-M2200S	engStandby	Standby power/Speed		1910/1800 (kW /rpm)	PDF
+p756	KPX-M2200S	gov	Speed governor		ECU	PDF
+p756	KPX-M2200S	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p756	KPX-M2200S	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p756	KPX-M2200S	oil	Total lubrication system capacity		260 L	PDF
+p756	KPX-M2200S	coolant	Coolant capacity (with radiator)		160 L	PDF
+p756	KPX-M2200S	speedStab	Speed stability (%)		≤5%	PDF
+p756	KPX-M2200S	start	Start type		Electrical	PDF
+p756	KPX-M2200S	exhTemp	Maximum exhaust temperature		405°C	PDF
+p756	KPX-M2200S	exhFlow	Exhaust gas flow			không đủ phiếu: "5.5 mé/s" "5.5 m¥/s" "5.5 m3/s"
+p756	KPX-M2200S	backP	Maximum allowed back pressure			ô có 7 nét chữ, chữ đọc "85 mbar" cần 6
+p756	KPX-M2200S	intake	Intake air flow			không đủ phiếu: "2.3 mé/s" "2.3 m¥/s" "2.3 m3/s"
+p756	KPX-M2200S	coolAir	Cooling air flow			ô có 7 nét chữ, chữ đọc "67 m3/h" cần 6
+p756	KPX-M2200S	fuelEsp	Consumption @ 100% load ESP		471.2 L/H	PDF
+p756	KPX-M2200S	fuel100	Consumption @ 100% load PRP			tờ ghi N/A
+p756	KPX-M2200S	fuel75	Consumption @ 75% load PRP			tờ ghi N/A
+p756	KPX-M2200S	fuel50	Consumption @ 50% load PRP			tờ ghi N/A
+p756	KPX-M2200S	excit	Exciter type		Brushless, self-excited	PDF
+p756	KPX-M2200S	altPf	Power factor		0.8	PDF
+p756	KPX-M2200S	vadj	Voltage adjust range			không đủ phiếu: "25%" "=>5%"
+p756	KPX-M2200S	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p756	KPX-M2200S	insul	Insulation grade		H	PDF
+p756	KPX-M2200S	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p756	KPX-M2200S	fact:en12100			EN 12100: 2010	PDF
+p756	KPX-M2200S	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p756	KPX-M2200S	fact:en60204			EN 60204-1: 2018	PDF
+p756	KPX-M2200S	fact:en61000			EN 61000-6-2: 2019	PDF
+p756	KPX-M2200S	fact:md			2006/42/CE Machinery safety	PDF
+p756	KPX-M2200S	fact:lvd			2014/35/EU Low voltage	PDF
+p756	KPX-M2200S	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p756	KPX-M2200S	fact:ce			Keypower generators are CE certified	PDF
+p756	KPX-M2200S	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p756	KPX-M2200S	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p756	KPX-M2200S	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p330	KP-MB1900P	model	GENERATOR MODEL		KP-MB1900P	PDF
+p330	KP-MB1900P	power	Power	kW/kVA	1520/ 1900 | 1600/ 2000	PDF
+p330	KP-MB1900P	rpm	Rated speed	r.p.m.	1500	PDF
+p330	KP-MB1900P	volt	Available voltages	V	380~415	PDF
+p330	KP-MB1900P	hz	Frequency	Hz	50	PDF
+p330	KP-MB1900P	phase	Phase		3-PH	PDF
+p330	KP-MB1900P	pf	Power factor	Cosφ	0.8	PDF
+p330	KP-MB1900P	fuel	Fuel cons 100%	L/H		không đủ phiếu: "408.8" "406.6"
+p330	KP-MB1900P	startKw	Starting power	kW	15	PDF
+p330	KP-MB1900P	battAh	Recommended battery	Ah	120	PDF
+p330	KP-MB1900P	battN	Number of batteries		4	PDF
+p330	KP-MB1900P	auxV	Auxiliary voltage	VDC	24V	PDF
+p330	KP-MB1900P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p330	KP-MB1900P	length	Length (L)	mm		không đủ phiếu: "TBD" "8D"
+p330	KP-MB1900P	width	Width (W)	mm		không đủ phiếu: "TBD" "8D"
+p330	KP-MB1900P	height	Height (H)	mm		không đủ phiếu: "TBD" "T8D"
+p330	KP-MB1900P	weight	Dry weight	kg		không đủ phiếu: "TBD" "T8D"
+p330	KP-MB1900P	tank	Fuel tank	L		không đủ phiếu: "TBD" "T8D"
+p330	KP-MB1900P	engineMake	ENGINE		MITSUBISHI	PDF
+p330	KP-MB1900P	engine	Engine model		S16R-PTA2-C	PDF
+p330	KP-MB1900P	cyl	Number of cylinders		16	PDF
+p330	KP-MB1900P	layout	Cylinder arrangement			không đủ phiếu: "B60°V" "B80°V" "B0°V" "60°V"
+p330	KP-MB1900P	cycle	Cycle		Four stroke	PDF
+p330	KP-MB1900P	asp	Aspiration		Tarbocharged with after cooler	PDF
+p330	KP-MB1900P	bore	Bore x Stroke		170*180 mm	PDF
+p330	KP-MB1900P	disp	Displacement		65.37 L	PDF
+p330	KP-MB1900P	compr	Compression ratio		13.5:1	PDF
+p330	KP-MB1900P	engPrime	Prime power/Speed		1600/1500 (kW /rpm)	PDF
+p330	KP-MB1900P	engStandby	Standby power/Speed		1760/1500 (kW/rpm)	PDF
+p330	KP-MB1900P	gov	Speed governor		Electronic	PDF
+p330	KP-MB1900P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p330	KP-MB1900P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p330	KP-MB1900P	oil	Total lubrication system capacity		230 L	PDF
+p330	KP-MB1900P	coolant	Coolant capacity (with radiator)		170 L	PDF
+p330	KP-MB1900P	speedStab	Speed stability (%)		≤5%	PDF
+p330	KP-MB1900P	start	Start type		Electrical	PDF
+p330	KP-MB1900P	exhTemp	Maximum exhaust temperature			không đủ phiếu: "TBD" "8D"
+p330	KP-MB1900P	exhFlow	Exhaust gas flow		378 m3/min	PDF
+p330	KP-MB1900P	backP	Maximum allowed back pressure			tờ ghi TBD
+p330	KP-MB1900P	intake	Intake air flow		143 m3/min	PDF
+p330	KP-MB1900P	coolAir	Cooling air flow			tờ ghi TBD
+p330	KP-MB1900P	fuelEsp	Consumption @ 100% load ESP		447.3 L/H	PDF
+p330	KP-MB1900P	fuel100	Consumption @ 100% load PRP			không đủ phiếu: "408.6 L/H" "406.6 L/H" "4086.6 L/H"
+p330	KP-MB1900P	fuel75	Consumption @ 75% load PRP		305 L/H	PDF
+p330	KP-MB1900P	fuel50	Consumption @ 50% load PRP		203.3 L/H	PDF
+p330	KP-MB1900P	excit	Exciter type		Brushless, self-excited	PDF
+p330	KP-MB1900P	altPf	Power factor		0.8	PDF
+p330	KP-MB1900P	vadj	Voltage adjust range		≥5%	PDF
+p330	KP-MB1900P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p330	KP-MB1900P	insul	Insulation grade		H	PDF
+p330	KP-MB1900P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p330	KP-MB1900P	fact:en12100			EN 12100: 2010	PDF
+p330	KP-MB1900P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p330	KP-MB1900P	fact:en60204			EN 60204-1: 2018	PDF
+p330	KP-MB1900P	fact:en61000			EN 61000-6-2: 2019	PDF
+p330	KP-MB1900P	fact:md			2006/42/CE Machinery safety	PDF
+p330	KP-MB1900P	fact:lvd			2014/35/EU Low voltage	PDF
+p330	KP-MB1900P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p330	KP-MB1900P	fact:ce			Keypower generators are CE certified	PDF
+p330	KP-MB1900P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p330	KP-MB1900P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p330	KP-MB1900P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p106	KP-P400P	model	GENERATOR MODEL		KP-P400P	PDF
+p106	KP-P400P	power	Power	kW/kVA	320/400 | 360/450	PDF
+p106	KP-P400P	rpm	Rated speed	r.p.m.	1500	PDF
+p106	KP-P400P	volt	Available voltages	V	380~415	PDF
+p106	KP-P400P	hz	Frequency	Hz	50	PDF
+p106	KP-P400P	phase	Phase		3-PH	PDF
+p106	KP-P400P	pf	Power factor	Cosφ	0.8	PDF
+p106	KP-P400P	fuel	Fuel cons 100%	L/H	85	PDF
+p106	KP-P400P	startKw	Starting power	kW	7.8	PDF
+p106	KP-P400P	battAh	Recommended battery	Ah	120	PDF
+p106	KP-P400P	battN	Number of batteries		2	PDF
+p106	KP-P400P	auxV	Auxiliary voltage	VDC	24V	PDF
+p106	KP-P400P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p106	KP-P400P	length	Length (L)	mm	1400 | 1800	PDF
+p106	KP-P400P	width	Width (W)	mm	680 | 750	PDF
+p106	KP-P400P	height	Height (H)	mm	1000 | 850	PDF
+p106	KP-P400P	weight	Dry weight	kg	400 | 610	PDF
+p106	KP-P400P	tank	Fuel tank	L	100 | 50	PDF
+p106	KP-P400P	engineMake	ENGINE		PERKINS	PDF
+p106	KP-P400P	engine	Engine model			chỉ khớp web khi bỏ dấu câu ("2206CE13TAG3" ↔ "2206C-E13TAG3"): để trống, web bù
+p106	KP-P400P	cyl	Number of cylinders			thiếu một trong ba số nên không kiểm được
+p106	KP-P400P	layout	Cylinder arrangement		Vertical in-line	PDF
+p106	KP-P400P	cycle	Cycle		Four stroke	PDF
+p106	KP-P400P	asp	Aspiration			mực chạm mép dưới của ô (ô bị cắt)
+p106	KP-P400P	bore	Bore x Stroke			thiếu một trong ba số nên không kiểm được
+p106	KP-P400P	disp	Displacement			không đủ phiếu: "1251." "125L" "1251L"
+p106	KP-P400P	compr	Compression ratio		16.3:1	PDF
+p106	KP-P400P	engPrime	Prime power/Speed		368.4/1500 (kW /rpm)	PDF
+p106	KP-P400P	engStandby	Standby power/Speed		412.5/1500 (kW /rpm)	PDF
+p106	KP-P400P	gov	Speed governor		ECU	PDF
+p106	KP-P400P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p106	KP-P400P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p106	KP-P400P	oil	Total lubrication system capacity		40L	PDF
+p106	KP-P400P	coolant	Coolant capacity (with radiator)		51.4 L	PDF
+p106	KP-P400P	speedStab	Speed stability (%)		≤5%	PDF
+p106	KP-P400P	start	Start type		Electrical	PDF
+p106	KP-P400P	exhTemp	Maximum exhaust temperature			không đủ phiếu: "830°C" "630°C"
+p106	KP-P400P	exhFlow	Exhaust gas flow		72 m3/min	PDF
+p106	KP-P400P	backP	Maximum allowed back pressure		10.0 kPa	PDF
+p106	KP-P400P	intake	Intake air flow			tờ ghi TBD
+p106	KP-P400P	coolAir	Cooling air flow			tờ ghi TBD
+p106	KP-P400P	fuelEsp	Consumption @ 100% load ESP		93 L/H	PDF
+p106	KP-P400P	fuel100	Consumption @ 100% load PRP		85 L/H	PDF
+p106	KP-P400P	fuel75	Consumption @ 75% load PRP		65 L/H	PDF
+p106	KP-P400P	fuel50	Consumption @ 50% load PRP		46 L/H	PDF
+p106	KP-P400P	excit	Exciter type		Brushless, self-excited	PDF
+p106	KP-P400P	altPf	Power factor		0.8	PDF
+p106	KP-P400P	vadj	Voltage adjust range		≥5%	PDF
+p106	KP-P400P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p106	KP-P400P	insul	Insulation grade		H	PDF
+p106	KP-P400P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p106	KP-P400P	fact:en12100			EN 12100: 2010	PDF
+p106	KP-P400P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p106	KP-P400P	fact:en60204			EN 60204-1: 2018	PDF
+p106	KP-P400P	fact:en61000			EN 61000-6-2: 2019	PDF
+p106	KP-P400P	fact:md			2006/42/CE Machinery safety	PDF
+p106	KP-P400P	fact:lvd			2014/35/EU Low voltage	PDF
+p106	KP-P400P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p106	KP-P400P	fact:ce			Keypower generators are CE certified	PDF
+p106	KP-P400P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p106	KP-P400P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p106	KP-P400P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p556	KPX-P18P	model	GENERATOR MODEL		KPX-P18P	PDF
+p556	KPX-P18P	power	Power	kW/kVA	14/17.5 | 16/20	PDF
+p556	KPX-P18P	rpm	Rated speed	r.p.m.	1800	PDF
+p556	KPX-P18P	volt	Available voltages	V	220~480	PDF
+p556	KPX-P18P	hz	Frequency	Hz	60	PDF
+p556	KPX-P18P	phase	Phase		3-PH	PDF
+p556	KPX-P18P	pf	Power factor	Cosφ	0.8	PDF
+p556	KPX-P18P	fuel	Fuel cons 100%	L/H	5	PDF
+p556	KPX-P18P	startKw	Starting power	kW	2	PDF
+p556	KPX-P18P	battAh	Recommended battery	Ah	45	PDF
+p556	KPX-P18P	battN	Number of batteries		1	PDF
+p556	KPX-P18P	auxV	Auxiliary voltage	VDC	12V	PDF
+p556	KPX-P18P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p556	KPX-P18P	length	Length (L)	mm	1620 | 2602	PDF
+p556	KPX-P18P	width	Width (W)	mm	950 | 1100	PDF
+p556	KPX-P18P	height	Height (H)	mm	1400 | 1525	PDF
+p556	KPX-P18P	weight	Dry weight	kg	950 | 1500	PDF
+p556	KPX-P18P	tank	Fuel tank	L	100 | 100	PDF
+p556	KPX-P18P	engineMake	ENGINE		PERKINS	PDF
+p556	KPX-P18P	engine	Engine model		403A-15G2	PDF
+p556	KPX-P18P	cyl	Number of cylinders		3	PDF
+p556	KPX-P18P	layout	Cylinder arrangement		Vertical in-line	PDF
+p556	KPX-P18P	cycle	Cycle		Four stroke	PDF
+p556	KPX-P18P	asp	Aspiration		Naturally aspirated	PDF
+p556	KPX-P18P	bore	Bore x Stroke		84*90mm	PDF
+p556	KPX-P18P	disp	Displacement		1.496 L	PDF
+p556	KPX-P18P	compr	Compression ratio		22.5:1	PDF
+p556	KPX-P18P	engPrime	Prime power/Speed		16.33/1800 (kW /rpm)	PDF
+p556	KPX-P18P	engStandby	Standby power/Speed		17.96/1800 (kW /rpm)	PDF
+p556	KPX-P18P	gov	Speed governor		Mechanical	PDF
+p556	KPX-P18P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p556	KPX-P18P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p556	KPX-P18P	oil	Total lubrication system capacity			không đủ phiếu: "BL" "6L"
+p556	KPX-P18P	coolant	Coolant capacity (with radiator)			không đủ phiếu: "BL" "6L"
+p556	KPX-P18P	speedStab	Speed stability (%)		≤5%	PDF
+p556	KPX-P18P	start	Start type		Electrical	PDF
+p556	KPX-P18P	exhTemp	Maximum exhaust temperature		480°C	PDF
+p556	KPX-P18P	exhFlow	Exhaust gas flow		2.6 m3/min	PDF
+p556	KPX-P18P	backP	Maximum allowed back pressure		10.2 kPa	PDF
+p556	KPX-P18P	intake	Intake air flow			tờ ghi TBA
+p556	KPX-P18P	coolAir	Cooling air flow			tờ ghi TBA
+p556	KPX-P18P	fuelEsp	Consumption @ 100% load ESP		5.12 L/H	PDF
+p556	KPX-P18P	fuel100	Consumption @ 100% load PRP			4.32 L/h không hợp 5 L/h ở 100 %
+p556	KPX-P18P	fuel75	Consumption @ 75% load PRP		3.1L/H	PDF
+p556	KPX-P18P	fuel50	Consumption @ 50% load PRP		2.25 L/H	PDF
+p556	KPX-P18P	excit	Exciter type		Brushless, self-excited	PDF
+p556	KPX-P18P	altPf	Power factor		0.8	PDF
+p556	KPX-P18P	vadj	Voltage adjust range		≥5%	PDF
+p556	KPX-P18P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p556	KPX-P18P	insul	Insulation grade		H	PDF
+p556	KPX-P18P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p556	KPX-P18P	fact:en12100			EN 12100: 2010	PDF
+p556	KPX-P18P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p556	KPX-P18P	fact:en60204			EN 60204-1: 2018	PDF
+p556	KPX-P18P	fact:en61000			EN 61000-6-2: 2019	PDF
+p556	KPX-P18P	fact:md			2006/42/CE Machinery safety	PDF
+p556	KPX-P18P	fact:lvd			2014/35/EU Low voltage	PDF
+p556	KPX-P18P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p556	KPX-P18P	fact:ce			Keypower generators are CE certified	PDF
+p556	KPX-P18P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p556	KPX-P18P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p556	KPX-P18P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p171	KP-SN550P	model	GENERATOR MODEL		KP-SN550P	PDF
+p171	KP-SN550P	power	Power	kW/kVA	440/550 | 480/600	PDF
+p171	KP-SN550P	rpm	Rated speed	r.p.m.	1500	PDF
+p171	KP-SN550P	volt	Available voltages	V	380~415	PDF
+p171	KP-SN550P	hz	Frequency	Hz	50	PDF
+p171	KP-SN550P	phase	Phase		3-PH	PDF
+p171	KP-SN550P	pf	Power factor	Cosφ	0.8	PDF
+p171	KP-SN550P	fuel	Fuel cons 100%	L/H		không đủ phiếu: "114.8" "114.6"
+p171	KP-SN550P	startKw	Starting power	kW	7	PDF
+p171	KP-SN550P	battAh	Recommended battery	Ah	120	PDF
+p171	KP-SN550P	battN	Number of batteries		2	PDF
+p171	KP-SN550P	auxV	Auxiliary voltage	VDC	24V	PDF
+p171	KP-SN550P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p171	KP-SN550P	length	Length (L)	mm		chỉ đọc được một cột: TBD | 4662
+p171	KP-SN550P	width	Width (W)	mm		chỉ đọc được một cột: TBD | 1456
+p171	KP-SN550P	height	Height (H)	mm		chỉ đọc được một cột: TBD | 2452
+p171	KP-SN550P	weight	Dry weight	kg		chỉ đọc được một cột: TBD | 4615
+p171	KP-SN550P	tank	Fuel tank	L		chỉ đọc được một cột: TBD | 850
+p171	KP-SN550P	engineMake	ENGINE		SCANIA	PDF
+p171	KP-SN550P	engine	Engine model		DC16 320A 02-63	PDF
+p171	KP-SN550P	cyl	Number of cylinders			thiếu một trong ba số nên không kiểm được
+p171	KP-SN550P	layout	Cylinder arrangement		90° V Type	PDF
+p171	KP-SN550P	cycle	Cycle		Four stroke	PDF
+p171	KP-SN550P	asp	Aspiration		Turbocharged	PDF
+p171	KP-SN550P	bore	Bore x Stroke			thiếu một trong ba số nên không kiểm được
+p171	KP-SN550P	disp	Displacement			không đủ phiếu: "18.4 L" "16.4 L"
+p171	KP-SN550P	compr	Compression ratio		16.7:1	PDF
+p171	KP-SN550P	engPrime	Prime power/Speed			không đủ phiếu: "481/1500 (kW /rpm)" "481/1500 (KW /rpm)" "481/1500 (kW/rpm)"
+p171	KP-SN550P	engStandby	Standby power/Speed			tờ ghi N/A
+p171	KP-SN550P	gov	Speed governor		EMS	PDF
+p171	KP-SN550P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p171	KP-SN550P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p171	KP-SN550P	oil	Total lubrication system capacity		48 L	PDF
+p171	KP-SN550P	coolant	Coolant capacity (with radiator)			không đủ phiếu: "18 L" "18L" "16L" "16 L"
+p171	KP-SN550P	speedStab	Speed stability (%)		≤5%	PDF
+p171	KP-SN550P	start	Start type		Electrical	PDF
+p171	KP-SN550P	exhTemp	Maximum exhaust temperature			không đủ phiếu: "480"
+p171	KP-SN550P	exhFlow	Exhaust gas flow			không đủ phiếu: "41" "a1"
+p171	KP-SN550P	backP	Maximum allowed back pressure			không đủ phiếu: "100"
+p171	KP-SN550P	intake	Intake air flow			không đủ phiếu: "40"
+p171	KP-SN550P	coolAir	Cooling air flow			tờ ghi TBD
+p171	KP-SN550P	fuelEsp	Consumption @ 100% load ESP			tờ ghi N/A
+p171	KP-SN550P	fuel100	Consumption @ 100% load PRP		114.6 L/H	PDF
+p171	KP-SN550P	fuel75	Consumption @ 75% load PRP		83.8 L/H	PDF
+p171	KP-SN550P	fuel50	Consumption @ 50% load PRP		57.3 L/H	PDF
+p171	KP-SN550P	excit	Exciter type		Brushless, self-excited	PDF
+p171	KP-SN550P	altPf	Power factor		0.8	PDF
+p171	KP-SN550P	vadj	Voltage adjust range		≥5%	PDF
+p171	KP-SN550P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p171	KP-SN550P	insul	Insulation grade		H	PDF
+p171	KP-SN550P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p171	KP-SN550P	fact:en12100			EN 12100: 2010	PDF
+p171	KP-SN550P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p171	KP-SN550P	fact:en60204			EN 60204-1: 2018	PDF
+p171	KP-SN550P	fact:en61000			EN 61000-6-2: 2019	PDF
+p171	KP-SN550P	fact:md			2006/42/CE Machinery safety	PDF
+p171	KP-SN550P	fact:lvd			2014/35/EU Low voltage	PDF
+p171	KP-SN550P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p171	KP-SN550P	fact:ce			Keypower generators are CE certified	PDF
+p171	KP-SN550P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p171	KP-SN550P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p171	KP-SN550P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p974	KPX-SN413P	model	GENERATOR MODEL		KPX-SN413P	PDF
+p974	KPX-SN413P	power	Power	kW/kVA	330/413 | 	PDF
+p974	KPX-SN413P	rpm	Rated speed	r.p.m.	1800	PDF
+p974	KPX-SN413P	volt	Available voltages	V	220-480	PDF
+p974	KPX-SN413P	hz	Frequency	Hz	60	PDF
+p974	KPX-SN413P	phase	Phase		3-PH	PDF
+p974	KPX-SN413P	pf	Power factor	Cosφ	0.8	PDF
+p974	KPX-SN413P	fuel	Fuel cons 100%	L/H	92.4	PDF
+p974	KPX-SN413P	startKw	Starting power	kW	6	PDF
+p974	KPX-SN413P	battAh	Recommended battery	Ah	120	PDF
+p974	KPX-SN413P	battN	Number of batteries		2	PDF
+p974	KPX-SN413P	auxV	Auxiliary voltage	VDC	24V	PDF
+p974	KPX-SN413P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p974	KPX-SN413P	length	Length (L)	mm		chỉ đọc được một cột: TBD | 4512
+p974	KPX-SN413P	width	Width (W)	mm		chỉ đọc được một cột: TBD | 1350
+p974	KPX-SN413P	height	Height (H)	mm		chỉ đọc được một cột: TBD | 2350
+p974	KPX-SN413P	weight	Dry weight	kg		chỉ đọc được một cột: TBD | 3885
+p974	KPX-SN413P	tank	Fuel tank	L		không đủ phiếu: "TBD" "T8D"
+p974	KPX-SN413P	engineMake	ENGINE		SCANIA	PDF
+p974	KPX-SN413P	engine	Engine model		DC13 071A 02-02	PDF
+p974	KPX-SN413P	cyl	Number of cylinders		6	PDF
+p974	KPX-SN413P	layout	Cylinder arrangement		Vertical in-line	PDF
+p974	KPX-SN413P	cycle	Cycle		Four stroke	PDF
+p974	KPX-SN413P	asp	Aspiration		Turbocharged	PDF
+p974	KPX-SN413P	bore	Bore x Stroke		130*160 mm	PDF
+p974	KPX-SN413P	disp	Displacement		12.7 L	PDF
+p974	KPX-SN413P	compr	Compression ratio		17.3:1	PDF
+p974	KPX-SN413P	engPrime	Prime power/Speed			không đủ phiếu: "371/1800 (KW /rpm)" "371/1800 (kW /rpm)" "371/1800 (KW /rpm]" "3711/1800 (kW /rpm)" "371/1800 (KW/rpm)"
+p974	KPX-SN413P	engStandby	Standby power/Speed			tờ ghi N/A
+p974	KPX-SN413P	gov	Speed governor		EMS	PDF
+p974	KPX-SN413P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p974	KPX-SN413P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p974	KPX-SN413P	oil	Total lubrication system capacity		36 L	PDF
+p974	KPX-SN413P	coolant	Coolant capacity (with radiator)		17 L	PDF
+p974	KPX-SN413P	speedStab	Speed stability (%)		≤5%	PDF
+p974	KPX-SN413P	start	Start type		Electrical	PDF
+p974	KPX-SN413P	exhTemp	Maximum exhaust temperature			không đủ phiếu: "502"
+p974	KPX-SN413P	exhFlow	Exhaust gas flow			không đủ phiếu: "32"
+p974	KPX-SN413P	backP	Maximum allowed back pressure			không đủ phiếu: "100"
+p974	KPX-SN413P	intake	Intake air flow			không đủ phiếu: "31"
+p974	KPX-SN413P	coolAir	Cooling air flow			không đủ phiếu: "14"
+p974	KPX-SN413P	fuelEsp	Consumption @ 100% load ESP			tờ ghi N/A
+p974	KPX-SN413P	fuel100	Consumption @ 100% load PRP		92.4 L/H	PDF
+p974	KPX-SN413P	fuel75	Consumption @ 75% load PRP		70.3 L/H	PDF
+p974	KPX-SN413P	fuel50	Consumption @ 50% load PRP		47.8 L/H	PDF
+p974	KPX-SN413P	excit	Exciter type		Brushless, self-excited	PDF
+p974	KPX-SN413P	altPf	Power factor		0.8	PDF
+p974	KPX-SN413P	vadj	Voltage adjust range		≥5%	PDF
+p974	KPX-SN413P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p974	KPX-SN413P	insul	Insulation grade		H	PDF
+p974	KPX-SN413P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p974	KPX-SN413P	fact:en12100			EN 12100: 2010	PDF
+p974	KPX-SN413P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p974	KPX-SN413P	fact:en60204			EN 60204-1: 2018	PDF
+p974	KPX-SN413P	fact:en61000			EN 61000-6-2: 2019	PDF
+p974	KPX-SN413P	fact:md			2006/42/CE Machinery safety	PDF
+p974	KPX-SN413P	fact:lvd			2014/35/EU Low voltage	PDF
+p974	KPX-SN413P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p974	KPX-SN413P	fact:ce			Keypower generators are CE certified	PDF
+p974	KPX-SN413P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p974	KPX-SN413P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p974	KPX-SN413P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p349	KP-S50P	model	GENERATOR MODEL		KP-S50P	PDF
+p349	KP-S50P	power	Power	kW/kVA	40/50 | 44/55	PDF
+p349	KP-S50P	rpm	Rated speed	r.p.m.	1500	PDF
+p349	KP-S50P	volt	Available voltages	V	380~415	PDF
+p349	KP-S50P	hz	Frequency	Hz	50	PDF
+p349	KP-S50P	phase	Phase		3-PH	PDF
+p349	KP-S50P	pf	Power factor	Cosφ	0.8	PDF
+p349	KP-S50P	fuel	Fuel cons 100%	L/H	12.8	PDF
+p349	KP-S50P	startKw	Starting power	kW	4.5	PDF
+p349	KP-S50P	battAh	Recommended battery	Ah	120	PDF
+p349	KP-S50P	battN	Number of batteries		2	PDF
+p349	KP-S50P	auxV	Auxiliary voltage	VDC	12V	PDF
+p349	KP-S50P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p349	KP-S50P	length	Length (L)	mm	1750 | 2250	PDF
+p349	KP-S50P	width	Width (W)	mm	750 | 960	PDF
+p349	KP-S50P	height	Height (H)	mm	1115 | 1200	PDF
+p349	KP-S50P	weight	Dry weight	kg	750 | 1250	PDF
+p349	KP-S50P	tank	Fuel tank	L	180 | 140	PDF
+p349	KP-S50P	engineMake	ENGINE		SDEC	PDF
+p349	KP-S50P	engine	Engine model			không đủ phiếu: "4HT4.3-G21" "4HT4.3G21" "4HT4.36G21"
+p349	KP-S50P	cyl	Number of cylinders			thiếu một trong ba số nên không kiểm được
+p349	KP-S50P	layout	Cylinder arrangement		Vertical in-line	PDF
+p349	KP-S50P	cycle	Cycle		Four stroke	PDF
+p349	KP-S50P	asp	Aspiration			không đủ phiếu: "TC"
+p349	KP-S50P	bore	Bore x Stroke			thiếu một trong ba số nên không kiểm được
+p349	KP-S50P	disp	Displacement			không đủ phiếu: "4.3L" "43L"
+p349	KP-S50P	compr	Compression ratio			tờ in "18:01" (lỗi in tỉ số nén): để trống
+p349	KP-S50P	engPrime	Prime power/Speed			không đủ phiếu: "51/1500 (kW /rpm)" "51/1500 (KW /rpm)" "51/1500 (kW/rpm)"
+p349	KP-S50P	engStandby	Standby power/Speed		56/1500 (kW /rpm)	PDF
+p349	KP-S50P	gov	Speed governor			không đủ phiếu: "E"
+p349	KP-S50P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p349	KP-S50P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p349	KP-S50P	oil	Total lubrication system capacity		6.5L	PDF
+p349	KP-S50P	coolant	Coolant capacity (with radiator)		8.54L	PDF
+p349	KP-S50P	speedStab	Speed stability (%)		≤3%	PDF
+p349	KP-S50P	start	Start type		Electrical	PDF
+p349	KP-S50P	exhTemp	Maximum exhaust temperature			không đủ phiếu: "800°C" "600°C"
+p349	KP-S50P	exhFlow	Exhaust gas flow		171.67 L/S	PDF
+p349	KP-S50P	backP	Maximum allowed back pressure		10 kpa	PDF
+p349	KP-S50P	intake	Intake air flow		71.76 L/S	PDF
+p349	KP-S50P	coolAir	Cooling air flow			tờ ghi TBD
+p349	KP-S50P	fuelEsp	Consumption @ 100% load ESP		13.9 L/H	PDF
+p349	KP-S50P	fuel100	Consumption @ 100% load PRP		12.8 L/H	PDF
+p349	KP-S50P	fuel75	Consumption @ 75% load PRP		9.7 L/H	PDF
+p349	KP-S50P	fuel50	Consumption @ 50% load PRP		7.3 L/H	PDF
+p349	KP-S50P	excit	Exciter type		Brushless, self-excited	PDF
+p349	KP-S50P	altPf	Power factor		0.8	PDF
+p349	KP-S50P	vadj	Voltage adjust range		≥5%	PDF
+p349	KP-S50P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p349	KP-S50P	insul	Insulation grade		H	PDF
+p349	KP-S50P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p349	KP-S50P	fact:en12100			EN 12100: 2010	PDF
+p349	KP-S50P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p349	KP-S50P	fact:en60204			EN 60204-1: 2018	PDF
+p349	KP-S50P	fact:en61000			EN 61000-6-2: 2019	PDF
+p349	KP-S50P	fact:md			2006/42/CE Machinery safety	PDF
+p349	KP-S50P	fact:lvd			2014/35/EU Low voltage	PDF
+p349	KP-S50P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p349	KP-S50P	fact:ce			Keypower generators are CE certified	PDF
+p349	KP-S50P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p349	KP-S50P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p349	KP-S50P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p789	KPX-S250P	model	GENERATOR MODEL		KPX-S250P	PDF
+p789	KPX-S250P	power	Power	kW/kVA	200/250 | 220/275	PDF
+p789	KPX-S250P	rpm	Rated speed	r.p.m.	1800	PDF
+p789	KPX-S250P	volt	Available voltages	V	380~415	PDF
+p789	KPX-S250P	hz	Frequency	Hz	60	PDF
+p789	KPX-S250P	phase	Phase		3-PH	PDF
+p789	KPX-S250P	pf	Power factor	Cosφ	0.8	PDF
+p789	KPX-S250P	fuel	Fuel cons 100%	L/H	50.9	PDF
+p789	KPX-S250P	startKw	Starting power	kW	7.5	PDF
+p789	KPX-S250P	battAh	Recommended battery	Ah	180	PDF
+p789	KPX-S250P	battN	Number of batteries		2	PDF
+p789	KPX-S250P	auxV	Auxiliary voltage	VDC	24V	PDF
+p789	KPX-S250P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p789	KPX-S250P	length	Length (L)	mm	3100 | 4200	PDF
+p789	KPX-S250P	width	Width (W)	mm	1000 | 1420	PDF
+p789	KPX-S250P	height	Height (H)	mm	1850 | 2100	PDF
+p789	KPX-S250P	weight	Dry weight	kg	2800 | 3800	PDF
+p789	KPX-S250P	tank	Fuel tank	L		chỉ đọc được một cột: OPTION | 520
+p789	KPX-S250P	engineMake	ENGINE		SDEC	PDF
+p789	KPX-S250P	engine	Engine model			không đủ phiếu: "BDTAAB.9-G24" "BDTAAB.9G24" "6DTAAB.9G24" "BDTAAB.S-G24" "6DTAA8.9-G24" "6DTAAB.9-G24"
+p789	KPX-S250P	cyl	Number of cylinders		6	PDF
+p789	KPX-S250P	layout	Cylinder arrangement		Vertical in-line	PDF
+p789	KPX-S250P	cycle	Cycle		Four stroke	PDF
+p789	KPX-S250P	asp	Aspiration			không đủ phiếu: "TCA"
+p789	KPX-S250P	bore	Bore x Stroke		114 x 144 mm	PDF
+p789	KPX-S250P	disp	Displacement		8.82 L	PDF
+p789	KPX-S250P	compr	Compression ratio		18:1	PDF
+p789	KPX-S250P	engPrime	Prime power/Speed		228/1800 (kW /rpm)	PDF
+p789	KPX-S250P	engStandby	Standby power/Speed		250/1800 (kW /rpm)	PDF
+p789	KPX-S250P	gov	Speed governor			không đủ phiếu: "E"
+p789	KPX-S250P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p789	KPX-S250P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p789	KPX-S250P	oil	Total lubrication system capacity		19L	PDF
+p789	KPX-S250P	coolant	Coolant capacity (with radiator)		12L	PDF
+p789	KPX-S250P	speedStab	Speed stability (%)		≤3%	PDF
+p789	KPX-S250P	start	Start type		Electrical	PDF
+p789	KPX-S250P	exhTemp	Maximum exhaust temperature			không đủ phiếu: "800°C" "600°C"
+p789	KPX-S250P	exhFlow	Exhaust gas flow		691.67 L/S	PDF
+p789	KPX-S250P	backP	Maximum allowed back pressure		10 kPa	PDF
+p789	KPX-S250P	intake	Intake air flow		380L/S	PDF
+p789	KPX-S250P	coolAir	Cooling air flow			tờ ghi TBD
+p789	KPX-S250P	fuelEsp	Consumption @ 100% load ESP		57.2 L/H	PDF
+p789	KPX-S250P	fuel100	Consumption @ 100% load PRP		50.9 L/H	PDF
+p789	KPX-S250P	fuel75	Consumption @ 75% load PRP		37.4 L/H	PDF
+p789	KPX-S250P	fuel50	Consumption @ 50% load PRP		26.2 L/H	PDF
+p789	KPX-S250P	excit	Exciter type		Brushless, self-excited	PDF
+p789	KPX-S250P	altPf	Power factor		0.8	PDF
+p789	KPX-S250P	vadj	Voltage adjust range		≥5%	PDF
+p789	KPX-S250P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p789	KPX-S250P	insul	Insulation grade		H	PDF
+p789	KPX-S250P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p789	KPX-S250P	fact:en12100			EN 12100: 2010	PDF
+p789	KPX-S250P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p789	KPX-S250P	fact:en60204			EN 60204-1: 2018	PDF
+p789	KPX-S250P	fact:en61000			EN 61000-6-2: 2019	PDF
+p789	KPX-S250P	fact:md			2006/42/CE Machinery safety	PDF
+p789	KPX-S250P	fact:lvd			2014/35/EU Low voltage	PDF
+p789	KPX-S250P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p789	KPX-S250P	fact:ce			Keypower generators are CE certified	PDF
+p789	KPX-S250P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p789	KPX-S250P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p789	KPX-S250P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p133	KP-V450P	model	GENERATOR MODEL		KP-V450P	PDF
+p133	KP-V450P	power	Power	kW/kVA	360/450 | 400/500	PDF
+p133	KP-V450P	rpm	Rated speed	r.p.m.	1500	PDF
+p133	KP-V450P	volt	Available voltages	V	380~415	PDF
+p133	KP-V450P	hz	Frequency	Hz	50	PDF
+p133	KP-V450P	phase	Phase		3-PH	PDF
+p133	KP-V450P	pf	Power factor	Cosφ	0.8	PDF
+p133	KP-V450P	fuel	Fuel cons 100%	L/H	89.5	PDF
+p133	KP-V450P	startKw	Starting power	kW	7.0	PDF
+p133	KP-V450P	battAh	Recommended battery	Ah	120	PDF
+p133	KP-V450P	battN	Number of batteries		2	PDF
+p133	KP-V450P	auxV	Auxiliary voltage	VDC	24V	PDF
+p133	KP-V450P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p133	KP-V450P	length	Length (L)	mm		không đủ phiếu: "TBD" "8D"
+p133	KP-V450P	width	Width (W)	mm		không đủ phiếu: "TBD" "8D"
+p133	KP-V450P	height	Height (H)	mm		không đủ phiếu: "TBD" "T8D"
+p133	KP-V450P	weight	Dry weight	kg		không đủ phiếu: "TBD" "T8D"
+p133	KP-V450P	tank	Fuel tank	L		không đủ phiếu: "TBD" "T8D"
+p133	KP-V450P	engineMake	ENGINE		VOLVO	PDF
+p133	KP-V450P	engine	Engine model		TAD1345GE	PDF
+p133	KP-V450P	cyl	Number of cylinders		6	PDF
+p133	KP-V450P	layout	Cylinder arrangement		Vertical in-line	PDF
+p133	KP-V450P	cycle	Cycle		Four stroke	PDF
+p133	KP-V450P	asp	Aspiration			mực chạm mép dưới của ô (ô bị cắt)
+p133	KP-V450P	bore	Bore x Stroke		131*158 mm	PDF
+p133	KP-V450P	disp	Displacement		12.78 L	PDF
+p133	KP-V450P	compr	Compression ratio		18.1:1	PDF
+p133	KP-V450P	engPrime	Prime power/Speed		388/1500 (kW /rpm)	PDF
+p133	KP-V450P	engStandby	Standby power/Speed		431/1500 (kW /rpm)	PDF
+p133	KP-V450P	gov	Speed governor		ECU	PDF
+p133	KP-V450P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p133	KP-V450P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p133	KP-V450P	oil	Total lubrication system capacity		30L	PDF
+p133	KP-V450P	coolant	Coolant capacity (with radiator)		24L	PDF
+p133	KP-V450P	speedStab	Speed stability (%)		≤5%	PDF
+p133	KP-V450P	start	Start type		Electrical	PDF
+p133	KP-V450P	exhTemp	Maximum exhaust temperature		475°C	PDF
+p133	KP-V450P	exhFlow	Exhaust gas flow		56.8 m3/min	PDF
+p133	KP-V450P	backP	Maximum allowed back pressure		9 kPa	PDF
+p133	KP-V450P	intake	Intake air flow		27.6 m3/min	PDF
+p133	KP-V450P	coolAir	Cooling air flow		6.7 m3/s	PDF
+p133	KP-V450P	fuelEsp	Consumption @ 100% load ESP		99.4 L/H	PDF
+p133	KP-V450P	fuel100	Consumption @ 100% load PRP		89.5 L/H	PDF
+p133	KP-V450P	fuel75	Consumption @ 75% load PRP			90 L/h không hợp 89.5 L/h ở 100 %
+p133	KP-V450P	fuel50	Consumption @ 50% load PRP			90.4 L/h không hợp 89.5 L/h ở 100 %
+p133	KP-V450P	excit	Exciter type		Brushless, self-excited	PDF
+p133	KP-V450P	altPf	Power factor		0.8	PDF
+p133	KP-V450P	vadj	Voltage adjust range		≥5%	PDF
+p133	KP-V450P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p133	KP-V450P	insul	Insulation grade		H	PDF
+p133	KP-V450P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p133	KP-V450P	fact:en12100			EN 12100: 2010	PDF
+p133	KP-V450P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p133	KP-V450P	fact:en60204			EN 60204-1: 2018	PDF
+p133	KP-V450P	fact:en61000			EN 61000-6-2: 2019	PDF
+p133	KP-V450P	fact:md			2006/42/CE Machinery safety	PDF
+p133	KP-V450P	fact:lvd			2014/35/EU Low voltage	PDF
+p133	KP-V450P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p133	KP-V450P	fact:ce			Keypower generators are CE certified	PDF
+p133	KP-V450P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p133	KP-V450P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p133	KP-V450P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p587	KPX-V220P	model	GENERATOR MODEL		KPX-V220P	PDF
+p587	KPX-V220P	power	Power	kW/kVA	176/220 | 187/234	PDF
+p587	KPX-V220P	rpm	Rated speed	r.p.m.	1800	PDF
+p587	KPX-V220P	volt	Available voltages	V	220-480	PDF
+p587	KPX-V220P	hz	Frequency	Hz	60	PDF
+p587	KPX-V220P	phase	Phase		3-PH	PDF
+p587	KPX-V220P	pf	Power factor	Cosφ	0.8	PDF
+p587	KPX-V220P	fuel	Fuel cons 100%	L/H	50.2	PDF
+p587	KPX-V220P	startKw	Starting power	kW	5.0	PDF
+p587	KPX-V220P	battAh	Recommended battery	Ah		ô có 2 nét chữ, chữ đọc "100" cần 3
+p587	KPX-V220P	battN	Number of batteries		2	PDF
+p587	KPX-V220P	auxV	Auxiliary voltage	VDC	24V	PDF
+p587	KPX-V220P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p587	KPX-V220P	length	Length (L)	mm		không đủ phiếu: "TBD" "BD"
+p587	KPX-V220P	width	Width (W)	mm		không đủ phiếu: "TBD" "BD"
+p587	KPX-V220P	height	Height (H)	mm		không đủ phiếu: "TBD" "BD"
+p587	KPX-V220P	weight	Dry weight	kg		không đủ phiếu: "TBD" "BD"
+p587	KPX-V220P	tank	Fuel tank	L		không đủ phiếu: "TBD" "BD"
+p587	KPX-V220P	engineMake	ENGINE			ô có 9 nét chữ, chữ đọc "voLvo®" cần 7
+p587	KPX-V220P	engine	Engine model		TAD733GE	PDF
+p587	KPX-V220P	cyl	Number of cylinders		6	PDF
+p587	KPX-V220P	layout	Cylinder arrangement		Vertical in-line	PDF
+p587	KPX-V220P	cycle	Cycle		Four stroke	PDF
+p587	KPX-V220P	asp	Aspiration		Turbocharged and air-to-air charge cooled	PDF
+p587	KPX-V220P	bore	Bore x Stroke		108*130 mm	PDF
+p587	KPX-V220P	disp	Displacement		7.15L	PDF
+p587	KPX-V220P	compr	Compression ratio		18:1	PDF
+p587	KPX-V220P	engPrime	Prime power/Speed			không đủ phiếu: "1982/1800 (kW/rpm)" "192/1800 (kW/rpm)"
+p587	KPX-V220P	engStandby	Standby power/Speed		213/1800 (kW/rpm)	PDF
+p587	KPX-V220P	gov	Speed governor		ECU	PDF
+p587	KPX-V220P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p587	KPX-V220P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p587	KPX-V220P	oil	Total lubrication system capacity		31L	PDF
+p587	KPX-V220P	coolant	Coolant capacity (with radiator)		9.8L	PDF
+p587	KPX-V220P	speedStab	Speed stability (%)		≤5%	PDF
+p587	KPX-V220P	start	Start type		Electrical	PDF
+p587	KPX-V220P	exhTemp	Maximum exhaust temperature		509°C	PDF
+p587	KPX-V220P	exhFlow	Exhaust gas flow		40.4 m3/min	PDF
+p587	KPX-V220P	backP	Maximum allowed back pressure		7.5 kPa	PDF
+p587	KPX-V220P	intake	Intake air flow		14.2 m3/min	PDF
+p587	KPX-V220P	coolAir	Cooling air flow		4.9 m3/s	PDF
+p587	KPX-V220P	fuelEsp	Consumption @ 100% load ESP		57.1 L/H	PDF
+p587	KPX-V220P	fuel100	Consumption @ 100% load PRP		50.2 L/H	PDF
+p587	KPX-V220P	fuel75	Consumption @ 75% load PRP			49.7 L/h không hợp 50.2 L/h ở 100 %
+p587	KPX-V220P	fuel50	Consumption @ 50% load PRP			50.1 L/h không hợp 50.2 L/h ở 100 %
+p587	KPX-V220P	excit	Exciter type		Brushless, self-excited	PDF
+p587	KPX-V220P	altPf	Power factor		0.8	PDF
+p587	KPX-V220P	vadj	Voltage adjust range			không đủ phiếu: "25%" "=>5%"
+p587	KPX-V220P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p587	KPX-V220P	insul	Insulation grade		H	PDF
+p587	KPX-V220P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p587	KPX-V220P	fact:en12100			EN 12100: 2010	PDF
+p587	KPX-V220P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p587	KPX-V220P	fact:en60204			EN 60204-1: 2018	PDF
+p587	KPX-V220P	fact:en61000			EN 61000-6-2: 2019	PDF
+p587	KPX-V220P	fact:md			2006/42/CE Machinery safety	PDF
+p587	KPX-V220P	fact:lvd			2014/35/EU Low voltage	PDF
+p587	KPX-V220P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p587	KPX-V220P	fact:ce			Keypower generators are CE certified	PDF
+p587	KPX-V220P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p587	KPX-V220P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p587	KPX-V220P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p206	KP-W38P	model	GENERATOR MODEL		KP-W38P	PDF
+p206	KP-W38P	power	Power	kW/kVA	30/37.5 | 32/40	PDF
+p206	KP-W38P	rpm	Rated speed	r.p.m.	1500	PDF
+p206	KP-W38P	volt	Available voltages	V	380~415	PDF
+p206	KP-W38P	hz	Frequency	Hz	50	PDF
+p206	KP-W38P	phase	Phase		3-PH	PDF
+p206	KP-W38P	pf	Power factor	Cosφ	0.8	PDF
+p206	KP-W38P	fuel	Fuel cons 100%	L/H	9.3	PDF
+p206	KP-W38P	startKw	Starting power	kW	3	PDF
+p206	KP-W38P	battAh	Recommended battery	Ah	80	PDF
+p206	KP-W38P	battN	Number of batteries		1	PDF
+p206	KP-W38P	auxV	Auxiliary voltage	VDC	12V	PDF
+p206	KP-W38P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p206	KP-W38P	length	Length (L)	mm		chỉ đọc được một cột: 1850 | 2100
+p206	KP-W38P	width	Width (W)	mm	650 | 860	PDF
+p206	KP-W38P	height	Height (H)	mm	1030 | 1100	PDF
+p206	KP-W38P	weight	Dry weight	kg	645 | 765	PDF
+p206	KP-W38P	tank	Fuel tank	L	100 | 80	PDF
+p206	KP-W38P	engineMake	ENGINE		WEICHAI	PDF
+p206	KP-W38P	engine	Engine model		WP2.3D40E200	PDF
+p206	KP-W38P	cyl	Number of cylinders		4	PDF
+p206	KP-W38P	layout	Cylinder arrangement		Vertical in-line	PDF
+p206	KP-W38P	cycle	Cycle		Four stroke	PDF
+p206	KP-W38P	asp	Aspiration		Turbocharged	PDF
+p206	KP-W38P	bore	Bore x Stroke		89 x 92 mm	PDF
+p206	KP-W38P	disp	Displacement		2.3L	PDF
+p206	KP-W38P	compr	Compression ratio		17.5:1	PDF
+p206	KP-W38P	engPrime	Prime power/Speed		36/1500 (kW /rpm)	PDF
+p206	KP-W38P	engStandby	Standby power/Speed		40/1500 (kW /rpm)	PDF
+p206	KP-W38P	gov	Speed governor		Electronic	PDF
+p206	KP-W38P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p206	KP-W38P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p206	KP-W38P	oil	Total lubrication system capacity		8L	PDF
+p206	KP-W38P	coolant	Coolant capacity (with radiator)		5L	PDF
+p206	KP-W38P	speedStab	Speed stability (%)		≤5%	PDF
+p206	KP-W38P	start	Start type		Electrical	PDF
+p206	KP-W38P	exhTemp	Maximum exhaust temperature			không đủ phiếu: "850°C" "650°C"
+p206	KP-W38P	exhFlow	Exhaust gas flow			không đủ phiếu: "1568.6 kg/h" "159.6 kg/h"
+p206	KP-W38P	backP	Maximum allowed back pressure		8 kPa	PDF
+p206	KP-W38P	intake	Intake air flow			không đủ phiếu: "152 kg/h" "162 kg/h"
+p206	KP-W38P	coolAir	Cooling air flow			không đủ phiếu: "TBD" "BD"
+p206	KP-W38P	fuelEsp	Consumption @ 100% load ESP			không đủ phiếu: "10.4 L/H" "104 L/H"
+p206	KP-W38P	fuel100	Consumption @ 100% load PRP		9.3 L/H	PDF
+p206	KP-W38P	fuel75	Consumption @ 75% load PRP			không đủ phiếu: "8.7 L/H" "6.7 L/H"
+p206	KP-W38P	fuel50	Consumption @ 50% load PRP			không đủ phiếu: "46 L/H" "48 L/H" "46L/H"
+p206	KP-W38P	excit	Exciter type		Brushless, self-excited	PDF
+p206	KP-W38P	altPf	Power factor		0.8	PDF
+p206	KP-W38P	vadj	Voltage adjust range		≥5%	PDF
+p206	KP-W38P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p206	KP-W38P	insul	Insulation grade		H	PDF
+p206	KP-W38P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p206	KP-W38P	fact:en12100			EN 12100: 2010	PDF
+p206	KP-W38P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p206	KP-W38P	fact:en60204			EN 60204-1: 2018	PDF
+p206	KP-W38P	fact:en61000			EN 61000-6-2: 2019	PDF
+p206	KP-W38P	fact:md			2006/42/CE Machinery safety	PDF
+p206	KP-W38P	fact:lvd			2014/35/EU Low voltage	PDF
+p206	KP-W38P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p206	KP-W38P	fact:ce			Keypower generators are CE certified	PDF
+p206	KP-W38P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p206	KP-W38P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p206	KP-W38P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p696	KPX-W2000P	model	GENERATOR MODEL		KPX-W2000P	PDF
+p696	KPX-W2000P	power	Power	kW/kVA	1600/ 2000 | 1800/ 2250	PDF
+p696	KPX-W2000P	rpm	Rated speed	r.p.m.	1800	PDF
+p696	KPX-W2000P	volt	Available voltages	V	220~480	PDF
+p696	KPX-W2000P	hz	Frequency	Hz	60	PDF
+p696	KPX-W2000P	phase	Phase		3-PH	PDF
+p696	KPX-W2000P	pf	Power factor	Cosφ	0.8	PDF
+p696	KPX-W2000P	fuel	Fuel cons 100%	L/H		không đủ phiếu: "494" "484"
+p696	KPX-W2000P	startKw	Starting power	kW	10	PDF
+p696	KPX-W2000P	battAh	Recommended battery	Ah	100	PDF
+p696	KPX-W2000P	battN	Number of batteries		8	PDF
+p696	KPX-W2000P	auxV	Auxiliary voltage	VDC	24V	PDF
+p696	KPX-W2000P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p696	KPX-W2000P	length	Length (L)	mm	5800 | 12192	PDF
+p696	KPX-W2000P	width	Width (W)	mm		bản có vỏ nhỏ hơn bản trần
+p696	KPX-W2000P	height	Height (H)	mm	3400 | 2591	PDF
+p696	KPX-W2000P	weight	Dry weight	kg	 | 23850	PDF
+p696	KPX-W2000P	tank	Fuel tank	L		tờ ghi N/A
+p696	KPX-W2000P	engineMake	ENGINE		WEICHAI	PDF
+p696	KPX-W2000P	engine	Engine model		20M33D2230E311	PDF
+p696	KPX-W2000P	cyl	Number of cylinders		20	PDF
+p696	KPX-W2000P	layout	Cylinder arrangement		V-Type	PDF
+p696	KPX-W2000P	cycle	Cycle		Four stroke	PDF
+p696	KPX-W2000P	asp	Aspiration		Turbocharging and intercooling	PDF
+p696	KPX-W2000P	bore	Bore x Stroke		150x185 mm	PDF
+p696	KPX-W2000P	disp	Displacement		65.4 L	PDF
+p696	KPX-W2000P	compr	Compression ratio		15:1	PDF
+p696	KPX-W2000P	engPrime	Prime power/Speed		2027/1800 (kW /rpm)	PDF
+p696	KPX-W2000P	engStandby	Standby power/Speed		2230/1800 (kW /rpm)	PDF
+p696	KPX-W2000P	gov	Speed governor		ECU	PDF
+p696	KPX-W2000P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p696	KPX-W2000P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p696	KPX-W2000P	oil	Total lubrication system capacity		240 L	PDF
+p696	KPX-W2000P	coolant	Coolant capacity (with radiator)		114 L	PDF
+p696	KPX-W2000P	speedStab	Speed stability (%)		≤1%	PDF
+p696	KPX-W2000P	start	Start type		Electrical	PDF
+p696	KPX-W2000P	exhTemp	Maximum exhaust temperature		750°C	PDF
+p696	KPX-W2000P	exhFlow	Exhaust gas flow			không đủ phiếu: "11446.1 kg/h"
+p696	KPX-W2000P	backP	Maximum allowed back pressure		7.5 kPa	PDF
+p696	KPX-W2000P	intake	Intake air flow			không đủ phiếu: "11033.4 kg/h"
+p696	KPX-W2000P	coolAir	Cooling air flow			tờ ghi N/A
+p696	KPX-W2000P	fuelEsp	Consumption @ 100% load ESP		556.9L/H	PDF
+p696	KPX-W2000P	fuel100	Consumption @ 100% load PRP		494 L/H	PDF
+p696	KPX-W2000P	fuel75	Consumption @ 75% load PRP		364.4L/H	PDF
+p696	KPX-W2000P	fuel50	Consumption @ 50% load PRP		252.7 L/H	PDF
+p696	KPX-W2000P	excit	Exciter type		Brushless, self-excited	PDF
+p696	KPX-W2000P	altPf	Power factor		0.8	PDF
+p696	KPX-W2000P	vadj	Voltage adjust range		≥5%	PDF
+p696	KPX-W2000P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p696	KPX-W2000P	insul	Insulation grade		H	PDF
+p696	KPX-W2000P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p696	KPX-W2000P	fact:en12100			EN 12100: 2010	PDF
+p696	KPX-W2000P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p696	KPX-W2000P	fact:en60204			EN 60204-1: 2018	PDF
+p696	KPX-W2000P	fact:en61000			EN 61000-6-2: 2019	PDF
+p696	KPX-W2000P	fact:md			2006/42/CE Machinery safety	PDF
+p696	KPX-W2000P	fact:lvd			2014/35/EU Low voltage	PDF
+p696	KPX-W2000P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p696	KPX-W2000P	fact:ce			Keypower generators are CE certified	PDF
+p696	KPX-W2000P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p696	KPX-W2000P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p696	KPX-W2000P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p268	KP-Y50P	model	GENERATOR MODEL			không đủ phiếu: "KP-Y50P" "KP-YS0P" "KP-YS50P"
+p268	KP-Y50P	power	Power	kW/kVA	40/50 | 44/55	PDF
+p268	KP-Y50P	rpm	Rated speed	r.p.m.	1500	PDF
+p268	KP-Y50P	volt	Available voltages	V	380~415	PDF
+p268	KP-Y50P	hz	Frequency	Hz	50	PDF
+p268	KP-Y50P	phase	Phase		3-PH	PDF
+p268	KP-Y50P	pf	Power factor	Cosφ	0.8	PDF
+p268	KP-Y50P	fuel	Fuel cons 100%	L/H	12.69	PDF
+p268	KP-Y50P	startKw	Starting power	kW	3	PDF
+p268	KP-Y50P	battAh	Recommended battery	Ah	120	PDF
+p268	KP-Y50P	battN	Number of batteries		1	PDF
+p268	KP-Y50P	auxV	Auxiliary voltage	VDC	12V	PDF
+p268	KP-Y50P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p268	KP-Y50P	length	Length (L)	mm	1910 | 2200	PDF
+p268	KP-Y50P	width	Width (W)	mm	730 | 880	PDF
+p268	KP-Y50P	height	Height (H)	mm	1170 | 1100	PDF
+p268	KP-Y50P	weight	Dry weight	kg	840 | 990	PDF
+p268	KP-Y50P	tank	Fuel tank	L	100 | 100	PDF
+p268	KP-Y50P	engineMake	ENGINE		YANMAR	PDF
+p268	KP-Y50P	engine	Engine model		4TNV106-GGE	PDF
+p268	KP-Y50P	cyl	Number of cylinders			thiếu một trong ba số nên không kiểm được
+p268	KP-Y50P	layout	Cylinder arrangement		Vertical in-line	PDF
+p268	KP-Y50P	cycle	Cycle		Four stroke	PDF
+p268	KP-Y50P	combustion	Combustion system		Direct injection	PDF
+p268	KP-Y50P	bore	Bore x Stroke			không đủ phiếu: "108 x 125 mm" "106 x 125 mm"
+p268	KP-Y50P	disp	Displacement			không đủ phiếu: "4.412 L" "4.412L" "4412" "4412 L" "4.4121L" "44121L"
+p268	KP-Y50P	compr	Compression ratio			tờ in "18:01" (lỗi in tỉ số nén): để trống
+p268	KP-Y50P	ratedOut	Rated output/Speed		49.4/1500 (kW /rpm)	PDF
+p268	KP-Y50P	contRating	Continuous rating/Speed		44.9/1500 (kW /rpm)	PDF
+p268	KP-Y50P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p268	KP-Y50P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p268	KP-Y50P	oil	Total lubrication system capacity		14 L	PDF
+p268	KP-Y50P	coolantPlain	Coolant capacity			không đủ phiếu: "BL" "6L"
+p268	KP-Y50P	speedStab	Speed stability (%)		≤5%	PDF
+p268	KP-Y50P	start	Start type		Electrical	PDF
+p268	KP-Y50P	exhTemp	Maximum exhaust temperature			không đủ phiếu: "TBD" "8D"
+p268	KP-Y50P	exhFlow	Exhaust gas flow			không đủ phiếu: "TBD" "8D"
+p268	KP-Y50P	backP	Maximum allowed back pressure			không đủ phiếu: "TBD" "8D"
+p268	KP-Y50P	intake	Intake air flow			tờ ghi TBD
+p268	KP-Y50P	waterFlow	Water flow to engine			tờ ghi TBD
+p268	KP-Y50P	fuelEsp	Consumption @ 100% load ESP		13.73 L/H	PDF
+p268	KP-Y50P	fuel100	Consumption @ 100% load PRP		12.69 L/H	PDF
+p268	KP-Y50P	fuel75	Consumption @ 75% load PRP		9.52 L/H	PDF
+p268	KP-Y50P	fuel50	Consumption @ 50% load PRP		6.35 L/H	PDF
+p268	KP-Y50P	excit	Exciter type		Brushless, self-excited	PDF
+p268	KP-Y50P	altPf	Power factor		0.8	PDF
+p268	KP-Y50P	vadj	Voltage adjust range		≥5%	PDF
+p268	KP-Y50P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p268	KP-Y50P	insul	Insulation grade		H	PDF
+p268	KP-Y50P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p268	KP-Y50P	fact:en12100			EN 12100: 2010	PDF
+p268	KP-Y50P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p268	KP-Y50P	fact:en60204			EN 60204-1: 2018	PDF
+p268	KP-Y50P	fact:en61000			EN 61000-6-2: 2019	PDF
+p268	KP-Y50P	fact:md			2006/42/CE Machinery safety	PDF
+p268	KP-Y50P	fact:lvd			2014/35/EU Low voltage	PDF
+p268	KP-Y50P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p268	KP-Y50P	fact:ce			Keypower generators are CE certified	PDF
+p268	KP-Y50P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p268	KP-Y50P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p268	KP-Y50P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p721	KPX-Y26P	model	GENERATOR MODEL		KPX-Y26P	PDF
+p721	KPX-Y26P	power	Power	kW/kVA	20.4/25.5 | 22.8/28.5	PDF
+p721	KPX-Y26P	rpm	Rated speed	r.p.m.	1800	PDF
+p721	KPX-Y26P	volt	Available voltages	V	220~480	PDF
+p721	KPX-Y26P	hz	Frequency	Hz	60	PDF
+p721	KPX-Y26P	phase	Phase		3-PH	PDF
+p721	KPX-Y26P	pf	Power factor	Cosφ	0.8	PDF
+p721	KPX-Y26P	fuel	Fuel cons 100%	L/H	7.05	PDF
+p721	KPX-Y26P	startKw	Starting power	kW	1.4	PDF
+p721	KPX-Y26P	battAh	Recommended battery	Ah	60	PDF
+p721	KPX-Y26P	battN	Number of batteries		1	PDF
+p721	KPX-Y26P	auxV	Auxiliary voltage	VDC	12V	PDF
+p721	KPX-Y26P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p721	KPX-Y26P	length	Length (L)	mm		chỉ đọc được một cột: 1830 | 1800
+p721	KPX-Y26P	width	Width (W)	mm	730 | 750	PDF
+p721	KPX-Y26P	height	Height (H)	mm	1170 | 1050	PDF
+p721	KPX-Y26P	weight	Dry weight	kg		chỉ đọc được một cột: 850 | 750
+p721	KPX-Y26P	tank	Fuel tank	L	55 | 55	PDF
+p721	KPX-Y26P	engineMake	ENGINE		YANMAR	PDF
+p721	KPX-Y26P	engine	Engine model			không đủ phiếu: "4ATNVBAT-BGGE" "4TNVBAT-BGGE" "ATNVBAT-BGGE" "4TNV84T-BGGE" "4TNVB4T-BGGE"
+p721	KPX-Y26P	cyl	Number of cylinders		4	PDF
+p721	KPX-Y26P	layout	Cylinder arrangement		Vertical in-line	PDF
+p721	KPX-Y26P	cycle	Cycle		Four stroke	PDF
+p721	KPX-Y26P	combustion	Combustion system		Direct injection	PDF
+p721	KPX-Y26P	bore	Bore x Stroke		84 x 90 mm	PDF
+p721	KPX-Y26P	disp	Displacement		1.995 L	PDF
+p721	KPX-Y26P	compr	Compression ratio		18.9:1	PDF
+p721	KPX-Y26P	ratedOut	Rated output/Speed		26.8/1800 (kW /rpm)	PDF
+p721	KPX-Y26P	contRating	Continuous rating/Speed		24.2/1800 (kW /rpm)	PDF
+p721	KPX-Y26P	gov	Speed governor		Mechanical	PDF
+p721	KPX-Y26P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p721	KPX-Y26P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p721	KPX-Y26P	oil	Total lubrication system capacity		7.4L	PDF
+p721	KPX-Y26P	coolantPlain	Coolant capacity			không đủ phiếu: "2.7L" "2.7" "7." "27k" "27." "27.1"
+p721	KPX-Y26P	speedStab	Speed stability (%)		≤5%	PDF
+p721	KPX-Y26P	start	Start type		Electrical	PDF
+p721	KPX-Y26P	exhTemp	Maximum exhaust temperature			không đủ phiếu: "TBD" "8D"
+p721	KPX-Y26P	exhFlow	Exhaust gas flow			không đủ phiếu: "TBD" "8D"
+p721	KPX-Y26P	backP	Maximum allowed back pressure			không đủ phiếu: "TBD" "8D"
+p721	KPX-Y26P	intake	Intake air flow			tờ ghi TBD
+p721	KPX-Y26P	waterFlow	Water flow to engine			tờ ghi TBD
+p721	KPX-Y26P	fuelEsp	Consumption @ 100% load ESP		7.81 L/H	PDF
+p721	KPX-Y26P	fuel100	Consumption @ 100% load PRP		7.05 L/H	PDF
+p721	KPX-Y26P	fuel75	Consumption @ 75% load PRP		5.29 L/H	PDF
+p721	KPX-Y26P	fuel50	Consumption @ 50% load PRP		3.51 L/H	PDF
+p721	KPX-Y26P	excit	Exciter type		Brushless, self-excited	PDF
+p721	KPX-Y26P	altPf	Power factor		0.8	PDF
+p721	KPX-Y26P	vadj	Voltage adjust range		≥5%	PDF
+p721	KPX-Y26P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p721	KPX-Y26P	insul	Insulation grade		H	PDF
+p721	KPX-Y26P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p721	KPX-Y26P	fact:en12100			EN 12100: 2010	PDF
+p721	KPX-Y26P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p721	KPX-Y26P	fact:en60204			EN 60204-1: 2018	PDF
+p721	KPX-Y26P	fact:en61000			EN 61000-6-2: 2019	PDF
+p721	KPX-Y26P	fact:md			2006/42/CE Machinery safety	PDF
+p721	KPX-Y26P	fact:lvd			2014/35/EU Low voltage	PDF
+p721	KPX-Y26P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p721	KPX-Y26P	fact:ce			Keypower generators are CE certified	PDF
+p721	KPX-Y26P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p721	KPX-Y26P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p721	KPX-Y26P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p1074	KP-YC375P	model	GENERATOR MODEL		KP-YC375P	PDF
+p1074	KP-YC375P	power	Power	kW/kVA	300/375 | 330/412.5	PDF
+p1074	KP-YC375P	rpm	Rated speed	r.p.m.	1500	PDF
+p1074	KP-YC375P	volt	Available voltages	V	380~415	PDF
+p1074	KP-YC375P	hz	Frequency	Hz	50	PDF
+p1074	KP-YC375P	phase	Phase		3-PH	PDF
+p1074	KP-YC375P	pf	Power factor	Cosφ	0.8	PDF
+p1074	KP-YC375P	fuel	Fuel cons 100%	L/H	82.0	PDF
+p1074	KP-YC375P	startKw	Starting power	kW	9	PDF
+p1074	KP-YC375P	battAh	Recommended battery	Ah	100	PDF
+p1074	KP-YC375P	battN	Number of batteries		2	PDF
+p1074	KP-YC375P	auxV	Auxiliary voltage	VDC	24V	PDF
+p1074	KP-YC375P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p1074	KP-YC375P	length	Length (L)	mm	2700 | 3500	PDF
+p1074	KP-YC375P	width	Width (W)	mm	1100 | 1300	PDF
+p1074	KP-YC375P	height	Height (H)	mm		không đủ phiếu: "1550" "15650"
+p1074	KP-YC375P	weight	Dry weight	kg	1900 | 2300	PDF
+p1074	KP-YC375P	tank	Fuel tank	L	 | 500	PDF
+p1074	KP-YC375P	engineMake	ENGINE		YUCHAI	PDF
+p1074	KP-YC375P	engine	Engine model			không đủ phiếu: "YCBMJ500-D30" "YCEMJ500-D30" "YC6MJ500-D30"
+p1074	KP-YC375P	cyl	Number of cylinders		6	PDF
+p1074	KP-YC375P	layout	Cylinder arrangement		Vertical, In-Line	PDF
+p1074	KP-YC375P	cycle	Cycle		4 stroke	PDF
+p1074	KP-YC375P	asp	Aspiration		Turbocharged, air-air intercooled	PDF
+p1074	KP-YC375P	bore	Bore x Stroke		131*145mm	PDF
+p1074	KP-YC375P	disp	Displacement		11.73 L	PDF
+p1074	KP-YC375P	compr	Compression ratio		16.8:1	PDF
+p1074	KP-YC375P	engPrime	Prime power/Speed		334/1500 (kW /rpm)	PDF
+p1074	KP-YC375P	engStandby	Standby power/Speed		367/1500 (kW /rpm)	PDF
+p1074	KP-YC375P	gov	Speed governor		ECU	PDF
+p1074	KP-YC375P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p1074	KP-YC375P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p1074	KP-YC375P	oil	Total lubrication system capacity		37L	PDF
+p1074	KP-YC375P	coolant	Coolant capacity (with radiator)		62 L	PDF
+p1074	KP-YC375P	speedStab	Speed stability (%)		≤3%	PDF
+p1074	KP-YC375P	start	Start type		Electrical	PDF
+p1074	KP-YC375P	exhTemp	Maximum exhaust temperature		550°C	PDF
+p1074	KP-YC375P	exhFlow	Exhaust gas flow		55.9 m3/min	PDF
+p1074	KP-YC375P	backP	Maximum allowed back pressure		10 kPa	PDF
+p1074	KP-YC375P	intake	Intake air flow		22.0 m3/min	PDF
+p1074	KP-YC375P	coolAir	Cooling air flow			tờ ghi TBA
+p1074	KP-YC375P	fuelEsp	Consumption @ 100% load ESP		89.4 L/H	PDF
+p1074	KP-YC375P	fuel100	Consumption @ 100% load PRP		82.0 L/H	PDF
+p1074	KP-YC375P	fuel75	Consumption @ 75% load PRP			không đủ phiếu: "84.5 L/H" "64.5 L/H"
+p1074	KP-YC375P	fuel50	Consumption @ 50% load PRP		43.1 L/H	PDF
+p1074	KP-YC375P	excit	Exciter type		Brushless, self-excited	PDF
+p1074	KP-YC375P	altPf	Power factor		0.8	PDF
+p1074	KP-YC375P	vadj	Voltage adjust range		≥5%	PDF
+p1074	KP-YC375P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p1074	KP-YC375P	insul	Insulation grade		H	PDF
+p1074	KP-YC375P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p1074	KP-YC375P	fact:en12100			EN 12100: 2010	PDF
+p1074	KP-YC375P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p1074	KP-YC375P	fact:en60204			EN 60204-1: 2018	PDF
+p1074	KP-YC375P	fact:en61000			EN 61000-6-2: 2019	PDF
+p1074	KP-YC375P	fact:md			2006/42/CE Machinery safety	PDF
+p1074	KP-YC375P	fact:lvd			2014/35/EU Low voltage	PDF
+p1074	KP-YC375P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p1074	KP-YC375P	fact:ce			Keypower generators are CE certified	PDF
+p1074	KP-YC375P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p1074	KP-YC375P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p1074	KP-YC375P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF
+p1144	KPX-YC1875P	model	GENERATOR MODEL		KPX-YC1875P	PDF
+p1144	KPX-YC1875P	power	Power	kW/kVA	1350/ 1687.5 | 1500/ 1875	PDF
+p1144	KPX-YC1875P	rpm	Rated speed	r.p.m.	1800	PDF
+p1144	KPX-YC1875P	volt	Available voltages	V	220~480	PDF
+p1144	KPX-YC1875P	hz	Frequency	Hz	60	PDF
+p1144	KPX-YC1875P	phase	Phase		3-PH	PDF
+p1144	KPX-YC1875P	pf	Power factor	Cosφ	0.8	PDF
+p1144	KPX-YC1875P	fuel	Fuel cons 100%	L/H	408.1	PDF
+p1144	KPX-YC1875P	startKw	Starting power	kW	8.5	PDF
+p1144	KPX-YC1875P	battAh	Recommended battery	Ah	120	PDF
+p1144	KPX-YC1875P	battN	Number of batteries		4	PDF
+p1144	KPX-YC1875P	auxV	Auxiliary voltage	VDC	24V	PDF
+p1144	KPX-YC1875P	type	DIMENSION		OPEN TYPE | SILENT TYPE	PDF
+p1144	KPX-YC1875P	length	Length (L)	mm	5800 | 14192	PDF
+p1144	KPX-YC1875P	width	Width (W)	mm		bản có vỏ nhỏ hơn bản trần
+p1144	KPX-YC1875P	height	Height (H)	mm		chỉ đọc được một cột: 2593 | 2590
+p1144	KPX-YC1875P	weight	Dry weight	kg	14000 | 18500	PDF
+p1144	KPX-YC1875P	tank	Fuel tank	L		tờ ghi N/A
+p1144	KPX-YC1875P	engineMake	ENGINE			không đủ phiếu: "YUCHAI®" "YUCHAI°"
+p1144	KPX-YC1875P	engine	Engine model		YC16VTD2510-D32	PDF
+p1144	KPX-YC1875P	cyl	Number of cylinders		16	PDF
+p1144	KPX-YC1875P	layout	Cylinder arrangement		V type	PDF
+p1144	KPX-YC1875P	cycle	Cycle		4 stroke	PDF
+p1144	KPX-YC1875P	asp	Aspiration		Turbocharged, water-air intercooled	PDF
+p1144	KPX-YC1875P	bore	Bore x Stroke		152* 180mm	PDF
+p1144	KPX-YC1875P	disp	Displacement		52.26 L	PDF
+p1144	KPX-YC1875P	compr	Compression ratio		14:1	PDF
+p1144	KPX-YC1875P	engPrime	Prime power/Speed		1680 /1800 (kW /rpm)	PDF
+p1144	KPX-YC1875P	engStandby	Standby power/Speed		1850/1800 (kW /rpm)	PDF
+p1144	KPX-YC1875P	gov	Speed governor		ECU	PDF
+p1144	KPX-YC1875P	coolOpen	Cooling system (open type)		40°C tropical radiator	PDF
+p1144	KPX-YC1875P	coolSilent	Cooling system (silent type)		50°C tropical radiator	PDF
+p1144	KPX-YC1875P	oil	Total lubrication system capacity		310L	PDF
+p1144	KPX-YC1875P	coolant	Coolant capacity (with radiator)		554 L	PDF
+p1144	KPX-YC1875P	speedStab	Speed stability (%)		≤3%	PDF
+p1144	KPX-YC1875P	start	Start type		Electrical	PDF
+p1144	KPX-YC1875P	exhTemp	Maximum exhaust temperature		550°C	PDF
+p1144	KPX-YC1875P	exhFlow	Exhaust gas flow		269.7 m3/min	PDF
+p1144	KPX-YC1875P	backP	Maximum allowed back pressure		10 kPa	PDF
+p1144	KPX-YC1875P	intake	Intake air flow		129.1 m3/min	PDF
+p1144	KPX-YC1875P	coolAir	Cooling air flow			tờ ghi TBA
+p1144	KPX-YC1875P	fuelEsp	Consumption @ 100% load ESP		456.0 L/H	PDF
+p1144	KPX-YC1875P	fuel100	Consumption @ 100% load PRP		408.1 L/H	PDF
+p1144	KPX-YC1875P	fuel75	Consumption @ 75% load PRP		304.5 L/H	PDF
+p1144	KPX-YC1875P	fuel50	Consumption @ 50% load PRP		214.3 L/H	PDF
+p1144	KPX-YC1875P	excit	Exciter type		Brushless, self-excited	PDF
+p1144	KPX-YC1875P	altPf	Power factor		0.8	PDF
+p1144	KPX-YC1875P	vadj	Voltage adjust range		≥5%	PDF
+p1144	KPX-YC1875P	vreg	Voltage regulation NL-FL		≤±1.0%	PDF
+p1144	KPX-YC1875P	insul	Insulation grade		H	PDF
+p1144	KPX-YC1875P	ip	Protection grade		IP23	web: Protection grade (tờ đọc 'P23')
+p1144	KPX-YC1875P	fact:en12100			EN 12100: 2010	PDF
+p1144	KPX-YC1875P	fact:en8528_13			EN ISO 8528-13: 2016	PDF
+p1144	KPX-YC1875P	fact:en60204			EN 60204-1: 2018	PDF
+p1144	KPX-YC1875P	fact:en61000			EN 61000-6-2: 2019	PDF
+p1144	KPX-YC1875P	fact:md			2006/42/CE Machinery safety	PDF
+p1144	KPX-YC1875P	fact:lvd			2014/35/EU Low voltage	PDF
+p1144	KPX-YC1875P	fact:emc			2014/30/EU Electromagnetic compatibility	PDF
+p1144	KPX-YC1875P	fact:ce			Keypower generators are CE certified	PDF
+p1144	KPX-YC1875P	fact:powerIso			Power according to ISO 8528 and ISO 3046	PDF
+p1144	KPX-YC1875P	fact:overloadPrp			Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514	PDF
+p1144	KPX-YC1875P	fact:refCond			Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity	PDF

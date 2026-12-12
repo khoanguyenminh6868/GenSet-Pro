@@ -1,0 +1,312 @@
+ma	ncc	n	truong	gia_tri_hoac_TRONG	ghi_chu
+2206C-E13TAG3	perkins	1001,5001	so_xi_lanh	TRONG	n1001 (cn+datasheets) va n5001 chi co bang cong suat
+2206C-E13TAG3	perkins	1001,5001	kieu_xep_xi_lanh	TRONG	n1001 (cn+datasheets) va n5001 chi co bang cong suat
+2206C-E13TAG3	perkins	1001,5001	duong_kinh_x_hanh_trinh	TRONG	n1001 (cn+datasheets) va n5001 chi co bang cong suat
+2206C-E13TAG3	perkins	1001,5001	dung_tich	TRONG	n1001 (cn+datasheets) va n5001 chi co bang cong suat
+2206C-E13TAG3	perkins	1001,5001	ti_so_nen	TRONG	n1001 (cn+datasheets) va n5001 chi co bang cong suat
+2206C-E13TAG3	perkins	1001,5001	nap_khi	TRONG	n1001 (cn+datasheets) va n5001 chi co bang cong suat
+2206C-E13TAG3	perkins	1001,5001	dieu_toc	TRONG	n1001 (cn+datasheets) va n5001 chi co bang cong suat
+2206C-E13TAG3	perkins	1001,5001	dung_tich_dau_boi_tron	TRONG	n1001 (cn+datasheets) va n5001 chi co bang cong suat
+2206C-E13TAG3	perkins	1001,5001	dung_tich_nuoc_lam_mat	TRONG	n1001 (cn+datasheets) va n5001 chi co bang cong suat
+2206C-E13TAG3	perkins	1001,5001	kieu_khoi_dong	TRONG	n1001 (cn+datasheets) va n5001 chi co bang cong suat
+2206C-E13TAG3	perkins	1001,5001	dien_ap_phu_VDC	TRONG	n1001 (cn+datasheets) va n5001 chi co bang cong suat
+2206C-E13TAG3	perkins	1001,5001	he_thong_nhien_lieu	TRONG	n1001 (cn+datasheets) va n5001 chi co bang cong suat
+2206C-E13TAG3	perkins	1001,5001	prime_kWm	n1001: 1500 rpm Prime Gross 368 (493) / Net 349 (468); 1800 rpm Prime Gross 373 (500) / Net 349 (468) | n5001 tr.8 (50Hz): Prime kWm 349	n1001 cot "Gross kW (hp)" / "Net kW (hp)"
+2206C-E13TAG3	perkins	1001,5001	standby_kWm	n1001: 1500 rpm Standby Gross 413 (554) / Net 392 (526); 1800 rpm Standby Gross 407 (546) / Net 381 (511) | n5001 tr.8: Standby kWm 392	
+2206C-E13TAG3	perkins	1001,5001	luu_luong_khi_xa	TRONG	n1001 (cn+datasheets) va n5001 chi co bang cong suat
+2206C-E13TAG3	perkins	1001,5001	nhiet_do_khi_xa	TRONG	n1001 (cn+datasheets) va n5001 chi co bang cong suat
+2206C-E13TAG3	perkins	1001,5001	ap_suat_nguoc_khi_xa	TRONG	n1001 (cn+datasheets) va n5001 chi co bang cong suat
+2206C-E13TAG3	perkins	1001,5001	luu_luong_khi_nap	TRONG	n1001 (cn+datasheets) va n5001 chi co bang cong suat
+2206C-E13TAG3	perkins	1001,5001	gio_lam_mat	TRONG	n1001 (cn+datasheets) va n5001 chi co bang cong suat
+2206C-E13TAG3	perkins	1001,5001	cong_suat_de	TRONG	n1001 (cn+datasheets) va n5001 chi co bang cong suat
+2206C-E13TAG3	perkins	1001,5001	dong_sac	TRONG	n1001 (cn+datasheets) va n5001 chi co bang cong suat
+403A-15G2	perkins	1025,1026,5001	so_xi_lanh	TRONG	chi co bang cong suat
+403A-15G2	perkins	1025,1026,5001	kieu_xep_xi_lanh	TRONG	chi co bang cong suat
+403A-15G2	perkins	1025,1026,5001	duong_kinh_x_hanh_trinh	TRONG	chi co bang cong suat
+403A-15G2	perkins	1025,1026,5001	dung_tich	TRONG	chi co bang cong suat
+403A-15G2	perkins	1025,1026,5001	ti_so_nen	TRONG	chi co bang cong suat
+403A-15G2	perkins	1025,1026,5001	nap_khi	TRONG	chi co bang cong suat
+403A-15G2	perkins	1025,1026,5001	dieu_toc	TRONG	chi co bang cong suat
+403A-15G2	perkins	1025,1026,5001	dung_tich_dau_boi_tron	TRONG	chi co bang cong suat
+403A-15G2	perkins	1025,1026,5001	dung_tich_nuoc_lam_mat	TRONG	chi co bang cong suat
+403A-15G2	perkins	1025,1026,5001	kieu_khoi_dong	TRONG	chi co bang cong suat
+403A-15G2	perkins	1025,1026,5001	dien_ap_phu_VDC	TRONG	chi co bang cong suat
+403A-15G2	perkins	1025,1026,5001	he_thong_nhien_lieu	TRONG	chi co bang cong suat
+403A-15G2	perkins	1025,1026,5001	prime_kWm	n1025 (50Hz): Gross engine power kWb Prime 14 | n1026 (60Hz): 16.33 | n5001 tr.16: Prime kWm 14	don vi nguon ghi kWb
+403A-15G2	perkins	1025,1026,5001	standby_kWm	n1025: Standby 15.4 | n1026: 17.96 | n5001 tr.16: Standby kWm 15	
+403A-15G2	perkins	1025,1026,5001	luu_luong_khi_xa	TRONG	chi co bang cong suat
+403A-15G2	perkins	1025,1026,5001	nhiet_do_khi_xa	TRONG	chi co bang cong suat
+403A-15G2	perkins	1025,1026,5001	ap_suat_nguoc_khi_xa	TRONG	chi co bang cong suat
+403A-15G2	perkins	1025,1026,5001	luu_luong_khi_nap	TRONG	chi co bang cong suat
+403A-15G2	perkins	1025,1026,5001	gio_lam_mat	TRONG	chi co bang cong suat
+403A-15G2	perkins	1025,1026,5001	cong_suat_de	TRONG	chi co bang cong suat
+403A-15G2	perkins	1025,1026,5001	dong_sac	TRONG	chi co bang cong suat
+403A-11G1	perkins	1023,5001	so_xi_lanh	TRONG	chi co bang cong suat
+403A-11G1	perkins	1023,5001	kieu_xep_xi_lanh	TRONG	chi co bang cong suat
+403A-11G1	perkins	1023,5001	duong_kinh_x_hanh_trinh	TRONG	chi co bang cong suat
+403A-11G1	perkins	1023,5001	dung_tich	TRONG	chi co bang cong suat
+403A-11G1	perkins	1023,5001	ti_so_nen	TRONG	chi co bang cong suat
+403A-11G1	perkins	1023,5001	nap_khi	TRONG	chi co bang cong suat
+403A-11G1	perkins	1023,5001	dieu_toc	TRONG	chi co bang cong suat
+403A-11G1	perkins	1023,5001	dung_tich_dau_boi_tron	TRONG	chi co bang cong suat
+403A-11G1	perkins	1023,5001	dung_tich_nuoc_lam_mat	TRONG	chi co bang cong suat
+403A-11G1	perkins	1023,5001	kieu_khoi_dong	TRONG	chi co bang cong suat
+403A-11G1	perkins	1023,5001	dien_ap_phu_VDC	TRONG	chi co bang cong suat
+403A-11G1	perkins	1023,5001	he_thong_nhien_lieu	TRONG	chi co bang cong suat
+403A-11G1	perkins	1023,5001	prime_kWm	n1023 (1500 rpm): Prime Gross kWm 8.6 / Net kWm 8.4 | n5001 tr.16: Prime kWm 8	
+403A-11G1	perkins	1023,5001	standby_kWm	n1023: Standby Gross kWm 9.5 / Net kWm 9.2 | n5001 tr.16: Standby kWm 9	
+403A-11G1	perkins	1023,5001	luu_luong_khi_xa	TRONG	chi co bang cong suat
+403A-11G1	perkins	1023,5001	nhiet_do_khi_xa	TRONG	chi co bang cong suat
+403A-11G1	perkins	1023,5001	ap_suat_nguoc_khi_xa	TRONG	chi co bang cong suat
+403A-11G1	perkins	1023,5001	luu_luong_khi_nap	TRONG	chi co bang cong suat
+403A-11G1	perkins	1023,5001	gio_lam_mat	TRONG	chi co bang cong suat
+403A-11G1	perkins	1023,5001	cong_suat_de	TRONG	chi co bang cong suat
+403A-11G1	perkins	1023,5001	dong_sac	TRONG	chi co bang cong suat
+403D-11G	perkins	2009	so_xi_lanh	Number of Cylinders | 3 inline 3 inline	
+403D-11G	perkins	2009	kieu_xep_xi_lanh	3 inline	cung o "Number of Cylinders"
+403D-11G	perkins	2009,5001	duong_kinh_x_hanh_trinh	TRONG	
+403D-11G	perkins	2009	dung_tich	Displacement | 69 in³ 1.1 l	
+403D-11G	perkins	2009,5001	ti_so_nen	TRONG	
+403D-11G	perkins	2009	nap_khi	Aspiration | Naturally aspirated	
+403D-11G	perkins	2009,5001	dieu_toc	TRONG	
+403D-11G	perkins	2009,5001	dung_tich_dau_boi_tron	TRONG	
+403D-11G	perkins	2009,5001	dung_tich_nuoc_lam_mat	TRONG	
+403D-11G	perkins	2009,5001	kieu_khoi_dong	TRONG	
+403D-11G	perkins	2009,5001	dien_ap_phu_VDC	TRONG	
+403D-11G	perkins	2009,5001	he_thong_nhien_lieu	TRONG	
+403D-11G	perkins	5001	prime_kWm	n5001 tr.7 (50Hz): Prime kWm 8; tr.11 (60Hz): 10; tr.14 ESE (60Hz): 10	n2009 chi co "Gross Mechanical Output | 8.6 -11.8 kWm" (khong tach prime/standby)
+403D-11G	perkins	5001	standby_kWm	n5001 tr.7 (50Hz): Standby kWm 9; tr.11 (60Hz): 11; tr.14 ESE: ESP kWm 11	
+403D-11G	perkins	2009,5001	luu_luong_khi_xa	TRONG	
+403D-11G	perkins	2009,5001	nhiet_do_khi_xa	TRONG	
+403D-11G	perkins	2009,5001	ap_suat_nguoc_khi_xa	TRONG	
+403D-11G	perkins	2009,5001	luu_luong_khi_nap	TRONG	
+403D-11G	perkins	2009,5001	gio_lam_mat	TRONG	
+403D-11G	perkins	2009,5001	cong_suat_de	TRONG	
+403D-11G	perkins	2009,5001	dong_sac	TRONG	
+TAD1345GE-B (GAN GIONG, khong phai TAD1345GE)	volvo-penta	105	so_xi_lanh	Number of cylinders | 6	
+TAD1345GE-B (GAN GIONG, khong phai TAD1345GE)	volvo-penta	105,1011	kieu_xep_xi_lanh	TRONG	repo khong co TAD1345GE tron; chi co TAD1345GE-B
+TAD1345GE-B (GAN GIONG, khong phai TAD1345GE)	volvo-penta	1011	duong_kinh_x_hanh_trinh	Bore × Stroke, mm | 131 × 158	
+TAD1345GE-B (GAN GIONG, khong phai TAD1345GE)	volvo-penta	1011	dung_tich	Displacement, l | 12.78	
+TAD1345GE-B (GAN GIONG, khong phai TAD1345GE)	volvo-penta	1011	ti_so_nen	Compression ratio | 18.1:1	
+TAD1345GE-B (GAN GIONG, khong phai TAD1345GE)	volvo-penta	105,1011	nap_khi	TRONG	repo khong co TAD1345GE tron; chi co TAD1345GE-B
+TAD1345GE-B (GAN GIONG, khong phai TAD1345GE)	volvo-penta	105,1011	dieu_toc	TRONG	repo khong co TAD1345GE tron; chi co TAD1345GE-B
+TAD1345GE-B (GAN GIONG, khong phai TAD1345GE)	volvo-penta	105,1011	dung_tich_dau_boi_tron	TRONG	repo khong co TAD1345GE tron; chi co TAD1345GE-B
+TAD1345GE-B (GAN GIONG, khong phai TAD1345GE)	volvo-penta	105,1011	dung_tich_nuoc_lam_mat	TRONG	repo khong co TAD1345GE tron; chi co TAD1345GE-B
+TAD1345GE-B (GAN GIONG, khong phai TAD1345GE)	volvo-penta	105,1011	kieu_khoi_dong	TRONG	repo khong co TAD1345GE tron; chi co TAD1345GE-B
+TAD1345GE-B (GAN GIONG, khong phai TAD1345GE)	volvo-penta	105,1011	dien_ap_phu_VDC	TRONG	repo khong co TAD1345GE tron; chi co TAD1345GE-B
+TAD1345GE-B (GAN GIONG, khong phai TAD1345GE)	volvo-penta	105	he_thong_nhien_lieu	High-pressure fuel injection | Electronic unit injectors	
+TAD1345GE-B (GAN GIONG, khong phai TAD1345GE)	volvo-penta	105,1011	prime_kWm	50 Hz: 388 kWm (n105 Prime power; n1011 Net engine prime power 388 kWm / 1500 rpm); 60 Hz: 392 kWm	
+TAD1345GE-B (GAN GIONG, khong phai TAD1345GE)	volvo-penta	105,1011	standby_kWm	50 Hz: 431 kWm; 60 Hz: 431 kWm	
+TAD1345GE-B (GAN GIONG, khong phai TAD1345GE)	volvo-penta	105,1011	luu_luong_khi_xa	TRONG	repo khong co TAD1345GE tron; chi co TAD1345GE-B
+TAD1345GE-B (GAN GIONG, khong phai TAD1345GE)	volvo-penta	105,1011	nhiet_do_khi_xa	TRONG	repo khong co TAD1345GE tron; chi co TAD1345GE-B
+TAD1345GE-B (GAN GIONG, khong phai TAD1345GE)	volvo-penta	105,1011	ap_suat_nguoc_khi_xa	TRONG	repo khong co TAD1345GE tron; chi co TAD1345GE-B
+TAD1345GE-B (GAN GIONG, khong phai TAD1345GE)	volvo-penta	105,1011	luu_luong_khi_nap	TRONG	repo khong co TAD1345GE tron; chi co TAD1345GE-B
+TAD1345GE-B (GAN GIONG, khong phai TAD1345GE)	volvo-penta	105,1011	gio_lam_mat	TRONG	repo khong co TAD1345GE tron; chi co TAD1345GE-B
+TAD1345GE-B (GAN GIONG, khong phai TAD1345GE)	volvo-penta	105,1011	cong_suat_de	TRONG	repo khong co TAD1345GE tron; chi co TAD1345GE-B
+TAD1345GE-B (GAN GIONG, khong phai TAD1345GE)	volvo-penta	105,1011	dong_sac	TRONG	repo khong co TAD1345GE tron; chi co TAD1345GE-B
+6M11G176/6	baudouin	111	so_xi_lanh	Cylinders: 6	bang chung dong 6M11 cung trang n111
+6M11G176/6	baudouin	111	kieu_xep_xi_lanh	Cylinders Arrangement: In line	bang chung dong 6M11
+6M11G176/6	baudouin	111	duong_kinh_x_hanh_trinh	Bore & Stroke (mm): 105x130	bang chung dong 6M11
+6M11G176/6	baudouin	111	dung_tich	Total Displacement (L): 6.75	bang chung dong 6M11
+6M11G176/6	baudouin	111,1006	ti_so_nen	TRONG	
+6M11G176/6	baudouin	111	nap_khi	Aspiration (Asp.): Turbocharged & air-to-air cooled	bang chung dong 6M11
+6M11G176/6	baudouin	111	dieu_toc	Governor (Gov.): Electronic	bang chung dong 6M11
+6M11G176/6	baudouin	111,1006	dung_tich_dau_boi_tron	TRONG	
+6M11G176/6	baudouin	111,1006	dung_tich_nuoc_lam_mat	TRONG	
+6M11G176/6	baudouin	111,1006	kieu_khoi_dong	TRONG	
+6M11G176/6	baudouin	111,1006	dien_ap_phu_VDC	TRONG	
+6M11G176/6	baudouin	111	he_thong_nhien_lieu	Fuel System: Mechanical	bang chung dong 6M11
+6M11G176/6	baudouin	111,1006	prime_kWm	6M11G176/6 | 182 (Gross Engine Output PRP kWm, 60Hz)	n1006 ghi "6M11G176/6^"; header nhieu dong, lech nhan
+6M11G176/6	baudouin	111,1006	standby_kWm	200 (Gross Engine Output ESP kWm, 60Hz)	
+6M11G176/6	baudouin	111,1006	luu_luong_khi_xa	TRONG	
+6M11G176/6	baudouin	111,1006	nhiet_do_khi_xa	TRONG	
+6M11G176/6	baudouin	111,1006	ap_suat_nguoc_khi_xa	TRONG	
+6M11G176/6	baudouin	111,1006	luu_luong_khi_nap	TRONG	
+6M11G176/6	baudouin	111,1006	gio_lam_mat	TRONG	
+6M11G176/6	baudouin	111,1006	cong_suat_de	TRONG	
+6M11G176/6	baudouin	111,1006	dong_sac	TRONG	
+S16R-PTA2-C	sdec	2006	so_xi_lanh	TRONG	bang to may SDEC SR series (D1500MG), dong co S16R-PTA2-C
+S16R-PTA2-C	sdec	2006	kieu_xep_xi_lanh	TRONG	bang to may SDEC SR series (D1500MG), dong co S16R-PTA2-C
+S16R-PTA2-C	sdec	2006	duong_kinh_x_hanh_trinh	TRONG	bang to may SDEC SR series (D1500MG), dong co S16R-PTA2-C
+S16R-PTA2-C	sdec	2006	dung_tich	TRONG	bang to may SDEC SR series (D1500MG), dong co S16R-PTA2-C
+S16R-PTA2-C	sdec	2006	ti_so_nen	TRONG	bang to may SDEC SR series (D1500MG), dong co S16R-PTA2-C
+S16R-PTA2-C	sdec	2006	nap_khi	TRONG	bang to may SDEC SR series (D1500MG), dong co S16R-PTA2-C
+S16R-PTA2-C	sdec	2006	dieu_toc	Type of governor | Electronic speed controller	bang to may D1500MG cua SDEC
+S16R-PTA2-C	sdec	2006	dung_tich_dau_boi_tron	TRONG	bang to may SDEC SR series (D1500MG), dong co S16R-PTA2-C
+S16R-PTA2-C	sdec	2006	dung_tich_nuoc_lam_mat	TRONG	bang to may SDEC SR series (D1500MG), dong co S16R-PTA2-C
+S16R-PTA2-C	sdec	2006	kieu_khoi_dong	TRONG	bang to may SDEC SR series (D1500MG), dong co S16R-PTA2-C
+S16R-PTA2-C	sdec	2006	dien_ap_phu_VDC	TRONG	bang to may SDEC SR series (D1500MG), dong co S16R-PTA2-C
+S16R-PTA2-C	sdec	2006	he_thong_nhien_lieu	TRONG	bang to may SDEC SR series (D1500MG), dong co S16R-PTA2-C
+S16R-PTA2-C	sdec	2006	prime_kWm	Engine Rated Power kW | 1600	nguon khong noi prime hay standby
+S16R-PTA2-C	sdec	2006	standby_kWm	TRONG	bang to may SDEC SR series (D1500MG), dong co S16R-PTA2-C
+S16R-PTA2-C	sdec	2006	luu_luong_khi_xa	TRONG	bang to may SDEC SR series (D1500MG), dong co S16R-PTA2-C
+S16R-PTA2-C	sdec	2006	nhiet_do_khi_xa	TRONG	bang to may SDEC SR series (D1500MG), dong co S16R-PTA2-C
+S16R-PTA2-C	sdec	2006	ap_suat_nguoc_khi_xa	TRONG	bang to may SDEC SR series (D1500MG), dong co S16R-PTA2-C
+S16R-PTA2-C	sdec	2006	luu_luong_khi_nap	TRONG	bang to may SDEC SR series (D1500MG), dong co S16R-PTA2-C
+S16R-PTA2-C	sdec	2006	gio_lam_mat	TRONG	bang to may SDEC SR series (D1500MG), dong co S16R-PTA2-C
+S16R-PTA2-C	sdec	2006	cong_suat_de	TRONG	bang to may SDEC SR series (D1500MG), dong co S16R-PTA2-C
+S16R-PTA2-C	sdec	2006	dong_sac	TRONG	bang to may SDEC SR series (D1500MG), dong co S16R-PTA2-C
+DP180LB	hd-hyundai-infracore	2009	so_xi_lanh	Cylinder | V10	
+DP180LB	hd-hyundai-infracore	2009	kieu_xep_xi_lanh	V10	cung o "Cylinder"
+DP180LB	hd-hyundai-infracore	2009	duong_kinh_x_hanh_trinh	Bore x Stroke | 128 x 142 mm	
+DP180LB	hd-hyundai-infracore	2009	dung_tich	Displacement | 18.3 ℓ	
+DP180LB	hd-hyundai-infracore	2009	ti_so_nen	TRONG	
+DP180LB	hd-hyundai-infracore	2009	nap_khi	Aspiration | Turbo Charger & Inter Cooler	
+DP180LB	hd-hyundai-infracore	2009	dieu_toc	TRONG	
+DP180LB	hd-hyundai-infracore	2009	dung_tich_dau_boi_tron	TRONG	
+DP180LB	hd-hyundai-infracore	2009	dung_tich_nuoc_lam_mat	TRONG	
+DP180LB	hd-hyundai-infracore	2009	kieu_khoi_dong	TRONG	
+DP180LB	hd-hyundai-infracore	2009	dien_ap_phu_VDC	TRONG	
+DP180LB	hd-hyundai-infracore	2009	he_thong_nhien_lieu	TRONG	
+DP180LB	hd-hyundai-infracore	2009	prime_kWm	50Hz Prime 556 @ 1,500; 60Hz Prime 601 @ 1,800	
+DP180LB	hd-hyundai-infracore	2009	standby_kWm	50Hz Standby 612 @ 1,500; 60Hz Standby 661 @ 1,800	
+DP180LB	hd-hyundai-infracore	2009	luu_luong_khi_xa	TRONG	
+DP180LB	hd-hyundai-infracore	2009	nhiet_do_khi_xa	TRONG	
+DP180LB	hd-hyundai-infracore	2009	ap_suat_nguoc_khi_xa	TRONG	
+DP180LB	hd-hyundai-infracore	2009	luu_luong_khi_nap	TRONG	
+DP180LB	hd-hyundai-infracore	2009	gio_lam_mat	TRONG	
+DP180LB	hd-hyundai-infracore	2009	cong_suat_de	TRONG	
+DP180LB	hd-hyundai-infracore	2009	dong_sac	TRONG	
+P126TI	hd-hyundai-infracore	2004	so_xi_lanh	Cylinder | L6	
+P126TI	hd-hyundai-infracore	2004	kieu_xep_xi_lanh	L6	cung o "Cylinder"
+P126TI	hd-hyundai-infracore	2004,1001	duong_kinh_x_hanh_trinh	n2004: Bore x Stroke | 123 x 155 mm; n1001: Bore 123mm, Stroke 155mm	
+P126TI	hd-hyundai-infracore	2004,1001	dung_tich	n2004: 11.1 ℓ; n1001: Displacement liter | 11.05	
+P126TI	hd-hyundai-infracore	2004,1001	ti_so_nen	TRONG	nuoc lam mat: chi co "Cooling method | Jacket Water and Charge Air Cooled" (n1001), khong co dung tich
+P126TI	hd-hyundai-infracore	2004	nap_khi	Aspiration | Turbo Charger & Inter Cooler	
+P126TI	hd-hyundai-infracore	2004,1001	dieu_toc	TRONG	nuoc lam mat: chi co "Cooling method | Jacket Water and Charge Air Cooled" (n1001), khong co dung tich
+P126TI	hd-hyundai-infracore	1001	dung_tich_dau_boi_tron	Lube oil capacity (l) | Max. 23 liters , Min. 20 liters	
+P126TI	hd-hyundai-infracore	2004,1001	dung_tich_nuoc_lam_mat	TRONG	nuoc lam mat: chi co "Cooling method | Jacket Water and Charge Air Cooled" (n1001), khong co dung tich
+P126TI	hd-hyundai-infracore	2004,1001	kieu_khoi_dong	TRONG	nuoc lam mat: chi co "Cooling method | Jacket Water and Charge Air Cooled" (n1001), khong co dung tich
+P126TI	hd-hyundai-infracore	1001	dien_ap_phu_VDC	Starting voltage | 24V	nhan nguon la "Starting voltage"
+P126TI	hd-hyundai-infracore	1001	he_thong_nhien_lieu	Fuel system | Mechanical Injection Pump	
+P126TI	hd-hyundai-infracore	2004	prime_kWm	50Hz Prime 241 @ 1,500; 60Hz Prime 278 @ 1,800	
+P126TI	hd-hyundai-infracore	2004	standby_kWm	50Hz Standby 272 @ 1,500; 60Hz Standby 298 @ 1,800	
+P126TI	hd-hyundai-infracore	2004,1001	luu_luong_khi_xa	TRONG	nuoc lam mat: chi co "Cooling method | Jacket Water and Charge Air Cooled" (n1001), khong co dung tich
+P126TI	hd-hyundai-infracore	2004,1001	nhiet_do_khi_xa	TRONG	nuoc lam mat: chi co "Cooling method | Jacket Water and Charge Air Cooled" (n1001), khong co dung tich
+P126TI	hd-hyundai-infracore	2004,1001	ap_suat_nguoc_khi_xa	TRONG	nuoc lam mat: chi co "Cooling method | Jacket Water and Charge Air Cooled" (n1001), khong co dung tich
+P126TI	hd-hyundai-infracore	2004,1001	luu_luong_khi_nap	TRONG	nuoc lam mat: chi co "Cooling method | Jacket Water and Charge Air Cooled" (n1001), khong co dung tich
+P126TI	hd-hyundai-infracore	2004,1001	gio_lam_mat	TRONG	nuoc lam mat: chi co "Cooling method | Jacket Water and Charge Air Cooled" (n1001), khong co dung tich
+P126TI	hd-hyundai-infracore	2004,1001	cong_suat_de	TRONG	nuoc lam mat: chi co "Cooling method | Jacket Water and Charge Air Cooled" (n1001), khong co dung tich
+P126TI	hd-hyundai-infracore	2004,1001	dong_sac	TRONG	nuoc lam mat: chi co "Cooling method | Jacket Water and Charge Air Cooled" (n1001), khong co dung tich
+P086TI-1	hd-hyundai-infracore	1003	so_xi_lanh	TRONG	Cooling method | Fresh water forced circulation; khong co dung tich nuoc, khong co cong suat
+P086TI-1	hd-hyundai-infracore	1003	kieu_xep_xi_lanh	TRONG	Cooling method | Fresh water forced circulation; khong co dung tich nuoc, khong co cong suat
+P086TI-1	hd-hyundai-infracore	1003	duong_kinh_x_hanh_trinh	Bore | 111mm; Stroke | 139mm	
+P086TI-1	hd-hyundai-infracore	1003	dung_tich	Displacement liter | 8.07	
+P086TI-1	hd-hyundai-infracore	1003	ti_so_nen	TRONG	Cooling method | Fresh water forced circulation; khong co dung tich nuoc, khong co cong suat
+P086TI-1	hd-hyundai-infracore	1003	nap_khi	TRONG	Cooling method | Fresh water forced circulation; khong co dung tich nuoc, khong co cong suat
+P086TI-1	hd-hyundai-infracore	1003	dieu_toc	TRONG	Cooling method | Fresh water forced circulation; khong co dung tich nuoc, khong co cong suat
+P086TI-1	hd-hyundai-infracore	1003	dung_tich_dau_boi_tron	Lube oil capacity (l) | Max. 15.5 liters , Min. 12 liters	
+P086TI-1	hd-hyundai-infracore	1003	dung_tich_nuoc_lam_mat	TRONG	Cooling method | Fresh water forced circulation; khong co dung tich nuoc, khong co cong suat
+P086TI-1	hd-hyundai-infracore	1003	kieu_khoi_dong	TRONG	Cooling method | Fresh water forced circulation; khong co dung tich nuoc, khong co cong suat
+P086TI-1	hd-hyundai-infracore	1003	dien_ap_phu_VDC	Starting voltage | 24V	nhan nguon la "Starting voltage"
+P086TI-1	hd-hyundai-infracore	1003	he_thong_nhien_lieu	Fuel system | Mechanical Injection Pump	
+P086TI-1	hd-hyundai-infracore	1003	prime_kWm	TRONG	Cooling method | Fresh water forced circulation; khong co dung tich nuoc, khong co cong suat
+P086TI-1	hd-hyundai-infracore	1003	standby_kWm	TRONG	Cooling method | Fresh water forced circulation; khong co dung tich nuoc, khong co cong suat
+P086TI-1	hd-hyundai-infracore	1003	luu_luong_khi_xa	TRONG	Cooling method | Fresh water forced circulation; khong co dung tich nuoc, khong co cong suat
+P086TI-1	hd-hyundai-infracore	1003	nhiet_do_khi_xa	TRONG	Cooling method | Fresh water forced circulation; khong co dung tich nuoc, khong co cong suat
+P086TI-1	hd-hyundai-infracore	1003	ap_suat_nguoc_khi_xa	TRONG	Cooling method | Fresh water forced circulation; khong co dung tich nuoc, khong co cong suat
+P086TI-1	hd-hyundai-infracore	1003	luu_luong_khi_nap	TRONG	Cooling method | Fresh water forced circulation; khong co dung tich nuoc, khong co cong suat
+P086TI-1	hd-hyundai-infracore	1003	gio_lam_mat	TRONG	Cooling method | Fresh water forced circulation; khong co dung tich nuoc, khong co cong suat
+P086TI-1	hd-hyundai-infracore	1003	cong_suat_de	TRONG	Cooling method | Fresh water forced circulation; khong co dung tich nuoc, khong co cong suat
+P086TI-1	hd-hyundai-infracore	1003	dong_sac	TRONG	Cooling method | Fresh water forced circulation; khong co dung tich nuoc, khong co cong suat
+YC6MJ500-D30	yuchai	1008	so_xi_lanh	Cylinder quantity - bore/stroke (mm) | 6-131×145	cot YCMJ12500-G30 (YC6MJ500-D30); header 2 dong lech 1 cot
+YC6MJ500-D30	yuchai	1008	kieu_xep_xi_lanh	TRONG	
+YC6MJ500-D30	yuchai	1008	duong_kinh_x_hanh_trinh	6-131×145	cung o "Cylinder quantity - bore/stroke"
+YC6MJ500-D30	yuchai	1008	dung_tich	Displacement (L) | 11.73	
+YC6MJ500-D30	yuchai	1008	ti_so_nen	TRONG	
+YC6MJ500-D30	yuchai	1008	nap_khi	Aspiration | TAA	
+YC6MJ500-D30	yuchai	1008	dieu_toc	TRONG	
+YC6MJ500-D30	yuchai	1008	dung_tich_dau_boi_tron	TRONG	
+YC6MJ500-D30	yuchai	1008	dung_tich_nuoc_lam_mat	TRONG	
+YC6MJ500-D30	yuchai	1008	kieu_khoi_dong	TRONG	
+YC6MJ500-D30	yuchai	1008	dien_ap_phu_VDC	TRONG	
+YC6MJ500-D30	yuchai	1008	he_thong_nhien_lieu	Fuel System | HPCR	
+YC6MJ500-D30	yuchai	1008	prime_kWm	PRP/Speed(kW/rpm) | 334/1500	
+YC6MJ500-D30	yuchai	1008	standby_kWm	ESP/Speed(kW/rpm) | 367/1500	
+YC6MJ500-D30	yuchai	1008	luu_luong_khi_xa	TRONG	
+YC6MJ500-D30	yuchai	1008	nhiet_do_khi_xa	TRONG	
+YC6MJ500-D30	yuchai	1008	ap_suat_nguoc_khi_xa	TRONG	
+YC6MJ500-D30	yuchai	1008	luu_luong_khi_nap	TRONG	
+YC6MJ500-D30	yuchai	1008	gio_lam_mat	TRONG	
+YC6MJ500-D30	yuchai	1008	cong_suat_de	TRONG	
+YC6MJ500-D30	yuchai	1008	dong_sac	TRONG	
+YC16VTD2510-D32	yuchai	1011	so_xi_lanh	Cylinder quantity - bore/stroke (mm) | 16- 152×180	cot YC16VTD2510-D32
+YC16VTD2510-D32	yuchai	1011	kieu_xep_xi_lanh	TRONG	
+YC16VTD2510-D32	yuchai	1011	duong_kinh_x_hanh_trinh	16- 152×180	cung o "Cylinder quantity - bore/stroke"
+YC16VTD2510-D32	yuchai	1011	dung_tich	Displacement (L) | 52.26	
+YC16VTD2510-D32	yuchai	1011	ti_so_nen	TRONG	
+YC16VTD2510-D32	yuchai	1011	nap_khi	Aspiration | TAW	
+YC16VTD2510-D32	yuchai	1011	dieu_toc	TRONG	
+YC16VTD2510-D32	yuchai	1011	dung_tich_dau_boi_tron	TRONG	
+YC16VTD2510-D32	yuchai	1011	dung_tich_nuoc_lam_mat	TRONG	
+YC16VTD2510-D32	yuchai	1011	kieu_khoi_dong	TRONG	
+YC16VTD2510-D32	yuchai	1011	dien_ap_phu_VDC	TRONG	
+YC16VTD2510-D32	yuchai	1011	he_thong_nhien_lieu	Fuel System | HPCR	
+YC16VTD2510-D32	yuchai	1011	prime_kWm	PRP/Speed(kW/rpm) | 1680/1800	
+YC16VTD2510-D32	yuchai	1011	standby_kWm	ESP/Speed(kW/rpm) | 1850/1800	
+YC16VTD2510-D32	yuchai	1011	luu_luong_khi_xa	TRONG	
+YC16VTD2510-D32	yuchai	1011	nhiet_do_khi_xa	TRONG	
+YC16VTD2510-D32	yuchai	1011	ap_suat_nguoc_khi_xa	TRONG	
+YC16VTD2510-D32	yuchai	1011	luu_luong_khi_nap	TRONG	
+YC16VTD2510-D32	yuchai	1011	gio_lam_mat	TRONG	
+YC16VTD2510-D32	yuchai	1011	cong_suat_de	TRONG	
+YC16VTD2510-D32	yuchai	1011	dong_sac	TRONG	
+YC6C1520-D31	yuchai	1005	so_xi_lanh	Cylinder quantity - bore/stroke (mm) | 6-200×210	cot YCC401520-G31 (YC6C1520-D31)
+YC6C1520-D31	yuchai	1005	kieu_xep_xi_lanh	TRONG	
+YC6C1520-D31	yuchai	1005	duong_kinh_x_hanh_trinh	6-200×210	cung o "Cylinder quantity - bore/stroke"
+YC6C1520-D31	yuchai	1005	dung_tich	Displacement (L) | 39.58	
+YC6C1520-D31	yuchai	1005	ti_so_nen	TRONG	
+YC6C1520-D31	yuchai	1005	nap_khi	Aspiration | TAA	
+YC6C1520-D31	yuchai	1005	dieu_toc	TRONG	
+YC6C1520-D31	yuchai	1005	dung_tich_dau_boi_tron	TRONG	
+YC6C1520-D31	yuchai	1005	dung_tich_nuoc_lam_mat	TRONG	
+YC6C1520-D31	yuchai	1005	kieu_khoi_dong	TRONG	
+YC6C1520-D31	yuchai	1005	dien_ap_phu_VDC	TRONG	
+YC6C1520-D31	yuchai	1005	he_thong_nhien_lieu	Fuel System | EUP	
+YC6C1520-D31	yuchai	1005	prime_kWm	PRP/Speed(kW/rpm) | 1016/1500	
+YC6C1520-D31	yuchai	1005	standby_kWm	ESP/Speed(kW/rpm) | 1118/1500	
+YC6C1520-D31	yuchai	1005	luu_luong_khi_xa	TRONG	
+YC6C1520-D31	yuchai	1005	nhiet_do_khi_xa	TRONG	
+YC6C1520-D31	yuchai	1005	ap_suat_nguoc_khi_xa	TRONG	
+YC6C1520-D31	yuchai	1005	luu_luong_khi_nap	TRONG	
+YC6C1520-D31	yuchai	1005	gio_lam_mat	TRONG	
+YC6C1520-D31	yuchai	1005	cong_suat_de	TRONG	
+YC6C1520-D31	yuchai	1005	dong_sac	TRONG	
+KTA19-G3	-	-	(tat ca)	KHONG CO DU LIEU HANG	GAN GIONG: cummins-inc co KTA19-G4. Ma chinh xac chi o power-hf n114 (bang to may Huafeng-Cummins, NCC to may, loai)
+TAD1345GE	-	-	(tat ca)	KHONG CO DU LIEU HANG	GAN GIONG: volvo-penta n105,n1011 chi co TAD1345GE-B (xem dong TAD1345GE-B)
+DC16 320A 02-63	-	-	(tat ca)	KHONG CO DU LIEU HANG	GAN GIONG: scania-engines n2001, n2010 co "DC16 320A" (khong co duoi 02-63)
+BF8M1015CP-LA G1A	-	-	(tat ca)	KHONG CO DU LIEU HANG	GAN GIONG: huachai-deutz co BF8M1015CP-LA G3 (n105), G4 (n110), G5 (n114) - bang to may; deutz-ag khong co
+WP2.3D40E200	-	-	(tat ca)	KHONG CO DU LIEU HANG	GAN GIONG: weichai-heavy-machinery n114 co WP2.3D20E200/D25E200/D33E200/D41E201/D48E200...; ma chinh xac chi o cameo-power n108 (trang to may 30 kVA, loai)
+V3300-E2BG	-	-	(tat ca)	KHONG CO DU LIEU HANG	GAN GIONG: kubota-japan n105, n111 chi ghi "V3300" (bang to may Kubota SQ-3300 / KJ-T300)
+4TNV106-GGE	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay (yanmar, yanmar-shandong khong co 4TNV)
+20V4000G84F	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay; mtu-rolls-royce chi co 20V4000 DS2500/DS2800 (ma to may)
+JE493DB-02	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay (isuzu-motors khong co JE493)
+4HT4.3-G21	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay
+KDI 2504TCR	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay (rehlko khong co KDI/KDW)
+6M21G400/5	-	-	(tat ca)	KHONG CO DU LIEU HANG	GAN GIONG: baudouin n114, n1006 co 6M21G400/6 (60Hz), 6M21G440/5; weichai-power n102 co 6M21G4D3/5
+QSK60-G7	-	-	(tat ca)	KHONG CO DU LIEU HANG	GAN GIONG: cummins-engines n1008 co QSK60-G6
+TAD733GE	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay o volvo-penta; ma chi o power-hf n117 (bang to may Huafeng-Volvo, loai)
+20M33D2230E311	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay; weichai-power chi co 20M33G2000/6, G2250/5, G2D2/5...
+D1803-E2BG	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay
+4TNV84T-BGGE	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay
+12V4000G84S	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay; mtu-rolls-royce chi co 12V4000 DS1250/1500/1750
+JE493DBE-03	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay
+6DTAA8.9-G24	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay
+KDI 1903M	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay
+CA6DL1-27D	-	-	(tat ca)	KHONG CO DU LIEU HANG	GAN GIONG: fawde specs n101 co CA6DL1-26, CA6DL1-28, CA6DL1-31
+BFM3 G1	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay
+4DX21-53D	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay
+DC13 071A 02-02	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay; scania-engines chi co DC13 505A/506A/507A
+DC09 072A 02-11	-	-	(tat ca)	KHONG CO DU LIEU HANG	GAN GIONG: scania-engines n2001, n2003 co "DC09 072A" (khong co duoi 02-11)
+D905-E2BG	-	-	(tat ca)	KHONG CO DU LIEU HANG	GAN GIONG: kubota-japan n1002 "Datasheet: D905-E2B"
+3TNM68-GGE	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay
+4Z2.3-G11	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay
+KDW 1003	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay
+KDW 1404	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay
+4DW81-23D	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay
+TAD530GE	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay; power-hf (to may) chi co TAD531GE/TAD532GE
+4B3.9-G1	-	-	(tat ca)	KHONG CO DU LIEU HANG	khong thay o hang Cummins; chi power-hf n114 "4B3.9-G1/G2" (bang to may, loai)
+2206C-E13TAG3	power-hf	115	ghi chu	-	cung xuat hien o bang to may Huafeng-Perkins (NCC to may, khong dung)
+403A-15G2	power-hf	115	ghi chu	-	cung xuat hien o bang to may Huafeng-Perkins (khong dung)
+403A-11G1	power-hf	115	ghi chu	-	cung xuat hien o bang to may Huafeng-Perkins (khong dung)
+S16R-PTA2-C	mitsubishi-engines / mhiet	1006 / 101	ghi chu	-	GAN GIONG: mitsubishi-engines n1006 S16R-PTA2; mhiet n101 S16R-PTA2-S (khong gop)

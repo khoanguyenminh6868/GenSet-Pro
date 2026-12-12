@@ -1,0 +1,76 @@
+khoá	nhãn trên tờ	đơn vị	có giá trị / 32	tờ ghi TBD/NA	tờ không có hàng	bỏ (đọc không chắc / kiểm chéo)
+model	GENERATOR MODEL		29	0	0	3
+power	Power	kW/kVA	32	0	0	0
+rpm	Rated speed	r.p.m.	32	0	0	0
+volt	Available voltages	V	32	0	0	0
+hz	Frequency	Hz	32	0	0	0
+phase	Phase		32	0	0	0
+pf	Power factor	Cosφ	32	0	0	0
+fuel	Fuel cons 100%	L/H	28	0	0	4
+startKw	Starting power	kW	29	0	2	1
+battAh	Recommended battery	Ah	28	0	0	4
+battN	Number of batteries		32	0	0	0
+auxV	Auxiliary voltage	VDC	32	0	0	0
+chargeA	Battery charging system,negative ground	A	2	0	30	0
+type	DIMENSION		32	0	0	0
+length	Length (L)	mm	21	0	0	11
+width	Width (W)	mm	20	0	0	12
+height	Height (H)	mm	21	0	0	11
+weight	Dry weight	kg	19	2	0	11
+tank	Fuel tank	L	17	4	0	11
+engineMake	ENGINE		28	0	0	4
+engine	Engine model		20	0	0	12
+cyl	Number of cylinders		26	0	0	6
+layout	Cylinder arrangement		30	0	0	2
+cycle	Cycle		32	0	0	0
+asp	Aspiration		23	1	2	6
+combustion	Combustion system		2	0	30	0
+bore	Bore x Stroke		26	0	0	6
+disp	Displacement		26	0	0	6
+compr	Compression ratio		25	1	0	6
+engPrime	Prime power/Speed		18	0	2	12
+engStandby	Standby power/Speed		25	2	2	3
+ratedOut	Rated output/Speed		2	0	30	0
+contRating	Continuous rating/Speed		2	0	30	0
+gov	Speed governor		24	0	2	6
+fuelSys	Fuel system		1	0	31	0
+coolOpen	Cooling system (open type)		32	0	0	0
+coolSilent	Cooling system (silent type)		32	0	0	0
+oil	Total lubrication system capacity		26	2	0	4
+coolant	Coolant capacity (with radiator)		20	4	3	5
+coolantPlain	Coolant capacity		0	1	29	2
+speedStab	Speed stability (%)		28	0	0	4
+start	Start type		32	0	0	0
+exhTemp	Maximum exhaust temperature		18	0	1	13
+exhFlow	Exhaust gas flow		20	0	1	11
+backP	Maximum allowed back pressure		22	1	1	8
+intake	Intake air flow		18	7	1	6
+coolAir	Cooling air flow		6	16	4	6
+waterFlow	Water flow to engine		0	2	30	0
+ambLimit	Limiting ambient temp.		0	0	31	1
+coolantRatio	Coolant ratio		0	0	31	1
+fanKw	Fan power		0	0	31	1
+coolSysAir	Cooling system air flow		0	1	31	0
+coolDesign	Cooling system design		0	0	31	1
+fuelEsp	Consumption @ 100% load ESP		23	7	0	2
+fuel100	Consumption @ 100% load PRP		25	1	0	6
+fuel75	Consumption @ 75% load PRP		22	5	0	5
+fuel50	Consumption @ 50% load PRP		22	4	0	6
+excit	Exciter type		32	0	0	0
+altPf	Power factor		32	0	0	0
+vadj	Voltage adjust range		28	0	0	4
+vreg	Voltage regulation NL-FL		32	0	0	0
+insul	Insulation grade		32	0	0	0
+ip	Protection grade		0	0	0	32
+fact:en12100	EN 12100: 2010		32			
+fact:en8528_13	EN ISO 8528-13: 2016		32			
+fact:en60204	EN 60204-1: 2018		32			
+fact:en61000	EN 61000-6-2: 2019		32			
+fact:md	2006/42/CE Machinery safety		32			
+fact:lvd	2014/35/EU Low voltage		32			
+fact:emc	2014/30/EU Electromagnetic compatibility		32			
+fact:ce	Keypower generators are CE certified		32			
+fact:powerIso	Power according to ISO 8528 and ISO 3046		32			
+fact:overloadPrp	Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514		32			
+fact:refCond	Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity		32			
+ip (web)	Protection grade (trang máy)		32			
