@@ -566,15 +566,21 @@
  {
   "n": 162,
   "url": "https://elitechpower.com/product/8kva-prime-kubota-diesel-generator/",
-  "title": "8kVA Kubota Diesel Generator | Elitech Power",
+  "title": "8kVA Kubota Diesel Generator | Diesel Generator | Elitech Power",
   "header": [],
   "rows": [
    "Model: EPS8KBA-3S | 8kVA | 1-Phase, 3-Phase | 50Hz, 60Hz",
    "| Power (kVA) | 8",
-   "| Engine Model | D1105",
+   "| Engine Model | D722",
    "| Phase | 1-Phase , 3-Phase",
    "| Frequency (Hz) | 50Hz , 60Hz",
-   "| Fuel Tank Capacity | 8 Hours | Extended Option Available"
+   "| Fuel Tank Capacity | 8 Hours | Extended Option Available",
+   "Power(kVA): 30",
+   "Phase: 3-Phase",
+   "Power(kVA): 40",
+   "Power(kVA): 100.0",
+   "Power(kVA): 125.0",
+   "Power(kVA): 15"
   ]
  },
  {
