@@ -1327,6 +1327,10 @@ const hasReqOrigin = (d) => (d?.lots || []).some((l) => (l?.goods || []).some((g
 // Gói thiếu chữ yêu cầu: không config.text, không cột xuất xứ yêu cầu, không Phân tích (anaIds: id của analysis/<TBMT>), không reqtext.
 const reqTextMissing = (d, anaIds, reqIds) => !String(d?.config?.text || "").trim() && !hasReqOrigin(d) && !anaIds?.has?.(d?.notifyNo) && !reqIds?.has?.(d?.notifyNo);
 const REQ_BACKFILL_MAX = 10, REQ_UNREADABLE_TRIES = 2;
+// Chương V gói cũ trong Sync: ngân sách mỗi Sync; "lỗi cả lượt" (mất mạng) chỉ xét khi lượt có đủ ngần ấy gói (soát 12/12/2026 N1).
+const REQ_ROUND_MS = 5 * 60e3, REQ_ROUND_MIN = 3;
+// Có Lấy tệp / Sync đang chờ thì nhường (lượt Chương V gói cũ, lượt chủ đầu tư).
+const yieldPending = (sync, files) => !!(sync && sync.pending) || (Array.isArray(files) && files.length > 0);
 // Gói cũ cần đọc Chương V: gói máy phát có trang kết quả (url), thiếu chữ, chưa đọc HSMT lần nào (cache của history-config), chưa bị
 // đánh dấu không đọc được; mới nhất trước; tối đa max.
 function reqFillTargets(bidhist, anaIds, cache = {}, { reqIds = null, max = REQ_BACKFILL_MAX } = {}) {
@@ -1385,7 +1389,7 @@ function histKeepFuller(old, fresh, { allowEmpty = false, force = false } = {}) 
 // đều ném lỗi, ví dụ mất mạng) không tính cho từng gói. fails: { key: số lần }. Trả { fails, mark: [key đủ max lần → ghi "không đọc được"] }.
 function reqFailTally(fails, outcomes, max = REQ_UNREADABLE_TRIES) {
   const out = { ...(fails || {}) }, mark = [], list = outcomes || [];
-  const roundWide = list.length > 0 && list.every((o) => o.kind === "thrown");
+  const roundWide = list.length >= REQ_ROUND_MIN && list.every((o) => o.kind === "thrown"); // lượt 1–2 gói ném lỗi: vẫn đếm (không đủ mẫu để nói mất mạng)
   for (const o of list) {
     if (o.kind === "ok") { delete out[o.key]; continue; }
     if (o.kind === "thrown" && roundWide) continue;
@@ -1489,6 +1493,8 @@ const investorMarkOf = (key, code) => require("crypto").createHmac("sha256", key
 const isInvestorMark = (k) => /^[0-9a-f]{16}$/.test(String(k));
 // Chỉ giữ các khoá là dấu: khoá theo mã (bản cũ của `tried`) bị bỏ khi ghi lại.
 const investorMarksOnly = (o) => Object.fromEntries(Object.entries(o && typeof o === "object" ? o : {}).filter(([k]) => isInvestorMark(k)));
+// Doc investorround đọc từ web: bỏ khoá theo mã của bản cũ ngay khi đọc (soát #1501 N1), để lượt ghi khoá / lượt chết giữa chừng không ghi lại chúng.
+const investorRoundClean = (round) => (round && typeof round === "object" ? { ...round, tried: investorMarksOnly(round.tried), skipped: investorMarksOnly(round.skipped) } : round);
 // Lý do lỗi một dòng, mã (và dạng "vn<mã>") thay bằng "<mã>": lỗi của trình duyệt hay ghi cả bộ chọn có mã.
 function investorFailWhy(msg, code) {
   const esc = String(code || "").replace(/^vn/i, "").replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -1558,7 +1564,7 @@ function investorDue({ now = Date.now(), offsetH = 7, slots = ["10:10", "14:10",
 }
 
 module.exports = {
-  hasReqOrigin, reqTextMissing, reqFillTargets, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, noticeReqText, histFromFeed, histKeepFuller, histRoundDoc, histReadFromDocs, reqFailTally,
+  hasReqOrigin, reqTextMissing, reqFillTargets, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, REQ_ROUND_MS, REQ_ROUND_MIN, yieldPending, investorRoundClean, noticeReqText, histFromFeed, histKeepFuller, histRoundDoc, histReadFromDocs, reqFailTally,
   INVESTOR_RETRY_DAYS, INVESTOR_MORE_MAX, investorMarkKey, investorMarkOf, isInvestorMark, investorMarksOnly, investorFailWhy, investorStep, INVESTOR_STOP_HOURS, investorLookupComplete, investorIsIndividual, investorKindUnknown, INVESTOR_LIST_URL, investorId, officePhoneOf, officeWebOf, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
   hsmtTextId, newTextSet, hsmtTextIds,
   ANALYSIS_FIELDS, unwrapAnalysis, analysisEmpty, missedAuto,

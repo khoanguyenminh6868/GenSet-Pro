@@ -62,7 +62,7 @@ const {
   checkResult, comparedNothing, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
   ARCHIVE_LIMITS, archiveOrder, unreadList, ocrFailNote, unrarList, tarList, archiveRefusal, unrarFail, tarFail, isNulFile, pdfNeedsOcr, batchRows,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk, translationParts, syncTodo, hsmtTextId, newTextSet,
-  reqFillTargets, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, noticeReqText, histFromFeed, histKeepFuller, histRoundDoc, histReadFromDocs, reqFailTally,
+  reqFillTargets, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, REQ_ROUND_MS, yieldPending, investorRoundClean, noticeReqText, histFromFeed, histKeepFuller, histRoundDoc, histReadFromDocs, reqFailTally,
   INVESTOR_LIST_URL, INVESTOR_STOP_HOURS, investorMarkKey, investorMarkOf, investorMarksOnly, investorStep, investorLookupComplete, investorIsIndividual, investorKindUnknown, investorId, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
 } = require("./sync-pure.js");
 
@@ -974,8 +974,8 @@ async function reqBackfill(page, ctx) {
   const list = reqFillTargets((await allDocs("bidhist")).map((x) => x.data), anaIds, readJson(HISTCFG_FILE, {}), { reqIds });
   if (!list.length) return "";
   // Ngân sách 5 phút mỗi Sync; trước mỗi gói nhường nếu có Lấy tệp / Sync đang chờ (như lượt chủ đầu tư).
-  const yieldIf = async () => { const sy = await apiGet("?kind=sync").catch(() => null), f = await pendingFiles().catch(() => []); return !!(sy?.pending || f.length); };
-  return "Chương V gói cũ: " + (await historyConfigRound(page, ctx, { list, until: Date.now() + 5 * 60e3, yieldIf }));
+  const yieldIf = async () => yieldPending(await apiGet("?kind=sync").catch(() => null), await pendingFiles().catch(() => []));
+  return "Chương V gói cũ: " + (await historyConfigRound(page, ctx, { list, until: Date.now() + REQ_ROUND_MS, yieldIf }));
 }
 async function runHistoryConfig() {
   const { ctx, page } = await openBrowser();
@@ -2606,7 +2606,7 @@ async function runInvestors() {
   const lastSync = [typeof opt("last-sync") === "string" ? opt("last-sync") : "", readJson(SCHEDULE_FILE, {})?.last || ""].sort().pop();
   let round = null, targets = sample || [], have = {};
   if (!sample) {
-    round = (await doc("investorround", "current")) || null;
+    round = investorRoundClean((await doc("investorround", "current")) || null);
     const due = opt("force") ? { due: true } : investorDue({ round, host, lastSync });
     if (!due.due) {
       writeJson(INVESTOR_FILE, { checkedSync: local.checkedSync || "", nextAt: new Date(Date.now() + 30 * 60e3).toISOString() });
@@ -2619,7 +2619,7 @@ async function runInvestors() {
     await new Promise((r) => setTimeout(r, 3000));
     const back = await doc("investorround", "current");
     if (back?.host !== host) return `Chủ đầu tư: máy ${back?.host} đang làm, nhường`;
-    round = back;
+    round = investorRoundClean(back);
     have = Object.fromEntries((await allDocs("investor")).map((d) => [d.id, d.data]));
     targets = investorTargets(await investorCodes(), have, { tried: investorMarksOnly(round.tried), skipped: investorMarksOnly(round.skipped), hashOf: investorMark });
   }
@@ -2642,8 +2642,7 @@ async function runInvestors() {
         if (stop || Date.now() - start > budget) break;
         // Không chen Sync / Lấy tệp: có yêu cầu web đang chờ thì dừng, lượt sau làm tiếp.
         if (!sample && i && i % 4 === 0) {
-          const s = await apiGet("?kind=sync").catch(() => null), f = await pendingFiles().catch(() => []);
-          if (s?.pending || f.length) { lines.push("nhường Sync / Lấy tệp"); break; }
+          if (yieldPending(await apiGet("?kind=sync").catch(() => null), await pendingFiles().catch(() => []))) { lines.push("nhường Sync / Lấy tệp"); break; }
         }
         const code = targets[i];
         try {
