@@ -18,23 +18,19 @@ không đổi). Danh sách đủ: `web-dot-5.tsv` (bản ghi), `web-dot-5-top30.
 Câu 3 cho Khoa: minsun n109 tên trang "50Hz SDEC…" mà bảng thứ hai có đề mục + chú thích "60Hz": chú thích của bảng thắng tên trang
 (→ 60, 46 bản ghi)? — Đề xuất: có (chú thích gắn đúng bảng, tên trang là cả trang).
 
-**Ca bỏ, liệt kê (trang tự mâu thuẫn):** ettes n158 (chú thích 60Hz ↔ câu dưới bảng 50Hz/400V), ettes n171 bảng EC-30B6 (chú thích 50Hz
-↔ câu dưới "60Hz, 1800rpm"); 16 dòng ghi nguyên văn ở cả bảng 50 Hz và 60 Hz cùng trang (walter n102 / n106 / n107, ettes n143 / n186):
-để trống tần số.
+Câu 1 cho Khoa: khối thông số CHUNG (walter "Diesel Generator Details": PF 0.8, CE/ISO9001; ettes câu dưới bảng "Above gensets are based on
+50Hz, 1500rpm, 400V, 3 Phases & 4 Wires, Power Factor 0.8") gán cho mọi model của bảng / trang? — Đề xuất: câu dưới bảng ettes là của ĐÚNG
+bảng trên nó → đọc điện áp / số pha / PF bằng danh sách tường minh; khối walter ghi khoảng / nhiều lựa chọn → không lấy (trừ PF 0.8, CE nếu cho).
+Câu 2: jet-power / agestar ghi điện áp ở tiêu đề cột ("400V / 50Hz / 1500RPM", "Specification 50HZ 400-230V"): đọc cho mọi dòng của bảng?
+— Đề xuất: có, danh sách tường minh theo bảng (≈ 500 model jet, ≈ 600 agestar).
+Việc tiếp: xem `web-dot-5-ban-giao.md` (comappower tờ dọc + ghép bản cào, victory, jet, agestar, camda / shunfeng).
 
-**Câu cần Khoa quyết (kèm đề xuất):**
-1. Khối thông số CHUNG của trang (walter "Diesel Generator Details": Power Factor 0.8, Certificate CE/ISO9001, Insulation H, IP23;
-   ettes câu dưới bảng "Above gensets are based on 50Hz, 1500rpm, 400V, 3 Phases & 4 Wires, Power Factor 0.8"): gán cho mọi model của
-   bảng / trang đó không? — Đề xuất: câu dưới bảng ettes ("Above gensets…") là của ĐÚNG bảng trên nó → cho đọc điện áp / số pha / PF bằng
-   danh sách tường minh như TABLE_CAPTIONS; khối chung của walter ghi khoảng / nhiều lựa chọn ("60-75 dB", "Single/Three Phase") → không lấy,
-   chỉ PF 0.8 và CE/ISO9001 nếu Khoa cho.
-2. jet-power / agestar ghi điện áp ở tiêu đề cột ("400V / 50Hz / 1500RPM", "Specification 50HZ 400-230V"): đọc điện áp từ tiêu đề bảng
-   cho mọi dòng của bảng? — Đề xuất: có, danh sách tường minh theo bảng (≈ 500 model jet, ≈ 600 agestar).
+## Chi tiết (sau 30 dòng tóm tắt)
 
-Việc tiếp (theo thứ tự brief): comappower (bộ đọc tờ dọc trang chi tiết + bản cào mới, giữ số n theo URL), victory-generator, jet-power,
-agestar, rồi awt-aiweite / minsun-motor (có dòng chú thích Hz như walter). Chi tiết bên dưới.
-
-## Chi tiết
+### Ca bỏ, liệt kê (trang tự mâu thuẫn)
+ettes n158 (chú thích 60Hz ↔ câu dưới bảng 50Hz/400V), ettes n171 bảng EC-30B6 (chú thích 50Hz ↔ câu dưới "60Hz, 1800rpm"); 16 dòng ghi
+nguyên văn ở cả bảng 50 Hz và 60 Hz cùng trang (walter n102 / n106 / n107, ettes n143 / n186): để trống tần số. #1568: minsun n105 GF-C25,
+n109 GF-S15, acepow n101 APYD-20 / YND485D, n233 (dòng ngay dưới bảng ghi tần số kia); rise n106, awt n102 ("50/60Hz").
 
 ### Cách kiểm "chữ đã lưu có số mà bộ đọc chưa lấy"
 Mỗi bảng `specTables`: tìm dòng đầu trong `sources/<id>/<n>.md`, đi ngược qua các dòng bảng; dòng "|" gần nhất có chữ Hz là chú thích khi
