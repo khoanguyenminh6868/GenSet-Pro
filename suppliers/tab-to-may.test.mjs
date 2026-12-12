@@ -62,7 +62,13 @@ test("chữ trên màn: mức công suất, bản trần / vỏ, thiếu đơn v
   assert.deepEqual(TM.powerLines([{ rating: "standby", kva: 688, kw: 550 }, { rating: "prime", kva: 625, kw: 500 }, { rating: "prime", kva: 630, kw: null }]).map((x) => `${x.label}: ${x.text}`),
     ["Liên tục (prime): 625–630 kVA / 500 kW", "Dự phòng (standby): 688 kVA / 550 kW"]);
   const xs = TM.itemsOf("weight", [{ value: 4600, unit: "kg", cond: { enclosure: "enclosed" } }, { value: 3300, unit: "kg", cond: { enclosure: "open" } }, { value: 3000, missing: ["enclosure", "unit"] }]);
-  assert.deepEqual(xs.map((x) => [x.head, x.text, x.notes]), [["Bản trần", "3.300 kg", []], ["Bản vỏ (cách âm)", "4.600 kg", []], ["Không ghi bản", "3.000", ["nguồn không ghi đơn vị"]]]);
+  assert.deepEqual(xs.map((x) => [x.head, x.text, x.notes]), [["Máy trần", "3.300 kg", []], ["Máy có vỏ giảm thanh", "4.600 kg", []], ["Không ghi máy trần hay máy có vỏ giảm thanh", "3.000", ["nguồn không ghi đơn vị"]]]);
+  // Chữ trên màn (Khoa 12/12/2026): "Máy trần" / "Máy có vỏ giảm thanh", ghi chú thiếu dùng cùng từ; khoá dữ liệu giữ open / enclosed.
+  assert.deepEqual(TM.ENCLOSURE, { open: "Máy trần", enclosed: "Máy có vỏ giảm thanh" });
+  assert.equal(TM.MISSING.enclosure, "nguồn không ghi máy trần hay máy có vỏ giảm thanh");
+  assert.ok(TM.SECTIONS.some(([t]) => t === "Kích thước, khối lượng, độ ồn (theo máy trần / máy có vỏ giảm thanh)"));
+  assert.deepEqual(TM.itemsOf("tank", [{ value: 200, unit: "L", cond: { enclosure: "open" } }, { value: 300, unit: "L", missing: ["enclosure"] }]).map((x) => [x.head, x.notes]), [["Máy trần", []], ["Không ghi máy trần hay máy có vỏ giảm thanh", []]]);
+  assert.deepEqual(TM.condText({ enclosure: "enclosed" }), ["máy có vỏ giảm thanh"]);
   const html = TM.detailHtml({ sid: "a" }, { fields: { weight: [{ value: 3300, unit: "kg", raw: "3300 SRCQ", src: { n: 7, table: 1, row: 2 } }] } }, { srcUrl: () => "https://x/7" });
   assert.match(html, /Nguồn \[7\]/);
   assert.doesNotMatch(html, /SRCQ|<q>/);
