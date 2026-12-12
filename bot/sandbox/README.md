@@ -67,6 +67,18 @@ Tìm thông số NCC (cần biến `FIRECRAWL_KEY` trên Vercel: Settings → En
   máy bật lại sau đó không chạy bù mốc đó.
 - Sandbox thức vì yêu cầu web trong ngày thường mà mốc gần nhất chưa ai Sync thì cũng chạy bù mốc đó, như máy Windows.
 
+## Nguồn chữ của mục "Yêu cầu kỹ thuật hay gặp": làm trong Sync hằng ngày (điều phối 12/12/2026, Khoa chốt)
+- KHÔNG còn lịch tháng (đã gỡ `reqfill`, `monthlyDue`, `ReqFillDays`, `reqfillround`), không dùng AI, không tự bù Phân tích.
+- Nguồn của mục (màn Chủ đầu tư): bidhist `config.text` (Chương V), cột xuất xứ yêu cầu của hàng trúng, Phân tích (cả gói đã đóng) và
+  `reqtext/<TBMT>` (gói MỚI).
+- Gói mới: Sync đã đọc thông báo mời thầu (`notice/<TBMT>`); nếu có Chương V webform, `noticeReqText` tóm tắt như `config.text` vào
+  `reqtext/<TBMT>` (chỉ gói máy phát; không mở thêm trang). Đo (dữ liệu giả): chương 12 / 30 / 60 KB → doc ≈ 366 byte; trần
+  `CONFIG_TEXT_MAX` 6.000 ký tự (≈ 12 KB UTF-8) / gói. Trang chỉ tải `reqtext` MỘT lần khi mở màn Chủ đầu tư lần đầu (như bidhist).
+- Gói vừa có kết quả: lượt `bidders` của Sync mở trang kết quả / biên bản thì ghi luôn `bidhist/<TBMT>` cùng dạng `historyRound`
+  (`histFromFeed` + `history-extract.js`), CHỈ gói máy phát Sync đang theo dõi, không quét lịch sử; `histKeepFuller` không ghi đè bản
+  đầy đủ hơn bằng bản thiếu (đã có kết quả cuối / nhiều nhà thầu hơn) và giữ `config`.
+- Gói cũ thiếu chữ: sau mỗi Sync đọc Chương V tối đa 10 gói (`REQ_BACKFILL_MAX`, mới nhất trước); hết thì tự dừng; tệp HSMT không tải được
+  2 lần (`.genbid-reqfail.json`) thì ghi dấu `config.unreadable` vào bidhist + cache, không thử mãi. Xác minh / CAPTCHA: dừng phần đó.
 ## Thông tin đơn vị chủ đầu tư (Khoa 12/12/2026: lấy một lần, sau đó chỉ chủ đầu tư mới)
 - `genbid-sync.js investors` lấy thông tin ĐƠN VỊ từ trang công khai muasamcong "Tổ chức, cá nhân được phê duyệt" (tab Chủ đầu
   tư → tìm mã → trang chi tiết; đọc phản hồi JSON trang tự tải) vào `investor/<mã>` (mã như bidhist ghi: MST, MST-3 số, mã z…;

@@ -100,7 +100,9 @@ test("toàn bộ cn/: bản ghi bảng dọc chỉ ở bảng không cho bản g
     for (const o of r.filter(V)) {
       n++;
       assert.ok(!parts.has(C.keyOf(o.genset)), `${s.id} n${o.n}: model ${o.genset} là mã động cơ / đầu phát (thêm vào V_PART_MODELS)`);
-      assert.ok(!r.some((x) => !V(x) && (x.table === o.table || (x.also || []).some((a) => a.table === o.table))), `${s.id} n${o.n}: bảng đã cho bản ghi khác`);
+      // COLUMN_FIRST (bo-doc-4-ncc): bảng gộp của koten cho bản ghi tổ máy theo cột VÀ bản ghi động cơ không tổ máy của phần động cơ.
+      const cfEngine = (x) => C.COLUMN_FIRST.includes(s.id) && x.kind === "engine" && !x.genset;
+      assert.ok(!r.some((x) => !V(x) && !cfEngine(x) && (x.table === o.table || (x.also || []).some((a) => a.table === o.table))), `${s.id} n${o.n}: bảng đã cho bản ghi khác`);
       assert.ok(o.power && (o.power.prime || o.power.standby) && !o.power.rated, `${s.id} n${o.n}: phải có prime / standby`);
     }
   }

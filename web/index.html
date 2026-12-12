@@ -439,6 +439,9 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
 .gspow input[type=number],.gspow select{border:0;border-radius:0;background:transparent;height:100%}.gspow input[type=number]{flex:1 1 44px!important;width:44px!important;padding:0 6px;appearance:textfield;-moz-appearance:textfield}.gspow input::-webkit-inner-spin-button,.gspow input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}.gspow :is(input,select){order:0!important}.gspow :is(input,select):focus-visible{outline:0;box-shadow:none}.gspow:has(:focus-visible){outline:2px solid var(--violet);outline-offset:1px}.gspow select{flex:0 0 auto!important;width:auto!important;border-left:1px solid var(--line)}.gspow option{background:var(--panel2)}
 .gsinfo{grid-column:span 2;display:flex;align-items:center;gap:10px;padding-left:2px;min-height:30px}
 @media (max-width:640px){.filtrows>.gsfilt{flex:1 1 100%;grid-template-columns:repeat(2,minmax(0,1fr))}.gsfilt>#gsQ,.gsfilt>.gspow{grid-column:1/-1}.gsfilt>input,.gsfilt>select,.gspow{height:40px}.gsfilt>select{padding:6px 8px}.gsfilt>.gspow{order:1}.gsinfo{grid-column:1/-1;order:2}.filttg+.filtrows .gsinfo:has(#gsClear[hidden]){display:none}}
+/* Tờ riêng của một tổ máy trong chi tiết Tổ máy (ba-viec-man-hinh, Khoa 12/12/2026): nhãn | giá trị nguyên văn, tờ dài gập phần sau. */
+.tmsheetkv{display:grid;grid-template-columns:minmax(90px,38%) minmax(0,1fr);gap:2px 10px;margin:4px 0}.tmsheetkv dt{color:var(--dim);overflow-wrap:anywhere}.tmsheetkv dd{margin:0;overflow-wrap:anywhere}.tmsheetkv .tmsheetfull{grid-column:1/-1}.tmsheetkv .tmsheethead{font-weight:600}
+.tmsheetmore>summary{cursor:pointer;color:var(--violet);min-height:28px;display:flex;align-items:center}
 .supcard{padding:12px;display:flex;flex-direction:column;gap:6px;margin:8px 0}.suprow select,.suprow input{min-width:0}
 .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px}
 .tablewrap table{font-size:13px}
@@ -717,6 +720,7 @@ const SHOW_FIND_NOTE = false;
 const state = {
   db: null,
   feed: null, manual: {}, tracked: {}, hsmt: {}, analysis: {}, compare: {}, hsdt: {}, tlkt: {}, quote: {}, supplier: {}, supdeleted: {}, supfav: {}, supalias: {}, supexcl: {}, rowflags: {}, rowok: {}, suppliermatch: {}, supplierreq: {}, configmatch: {}, configreq: {}, findmatch: {}, findreq: {}, specmatch: {}, specreq: {}, bidprice: {}, bidpricereq: {}, hsmtreq: {}, analysisreq: {}, translationreq: {}, comparereq: {}, hsdtreq: {}, tlktreq: {}, bidders: {}, portalids: {}, bcdg: {}, lamro: {}, deleted: {}, sel: new Set(), limit: pageSize(),
+  loadedErr: {}, // collection → true khi tải bị lỗi (loaded vẫn true để màn khỏi đợi mãi); tải lại được thì xoá
   loaded: { feed: false, tracked: false, hsmt: false, analysis: false, seen: false, deleted: false, hist: false, supplier: false, supdeleted: false }, seen: {}, list: null,
   stage: local.get("stage", "all"),
   // Every status tab opens on newest posting date first (Khoa 2026-11-07); a header click resorts only until the tab changes.
@@ -1235,7 +1239,9 @@ function askBidPrice(key, edit = false) {
 }
 const docStamp = new WeakMap(); // a document's data → its updated_at, from the same snapshot (catSig)
 function subscribe(coll, field, after) {
+  let got = false; // đã có một bản đọc được: lỗi về sau không xoá dữ liệu đang có
   state.db.collection(coll).onSnapshot((snap) => {
+    got = true;
     const next = {};
     snap.docs.forEach((d) => {
       const v = (next[d.id] = d.data());
@@ -1243,9 +1249,10 @@ function subscribe(coll, field, after) {
     });
     state[field] = next;
     if (field in state.loaded) state.loaded[field] = true;
+    delete state.loadedErr[field];
     after?.();
     renderSoon();
-  }, () => { if (field in state.loaded) state.loaded[field] = true; renderSoon(); });
+  }, () => { if (field in state.loaded) { state.loaded[field] = true; if (!got) state.loadedErr = { ...state.loadedErr, [field]: true }; } renderSoon(); });
 }
 // ~35 collections arrive one after another when the page opens: draw once for a burst, not once per collection
 // (a timer, not requestAnimationFrame, which waits while the tab is in the background).
@@ -1271,12 +1278,14 @@ async function initDb() {
         state.feed = snap.feed || null; state.readOnly = snap.builtAt || true;
         document.body.classList.add("ro");
         Object.keys(state.loaded).forEach((k) => (state.loaded[k] = true));
+        if (!snap.analysis) state.loadedErr = { analysis: true }; // ảnh chụp không có Phân tích: không phải "chưa có"
         renderAll();
         return;
       }
     } catch {}
     state.tracked = local.get("tracked", {}); state.manual = local.get("manual", {}); state.feed = local.get("feed", null);
     Object.keys(state.loaded).forEach((k) => (state.loaded[k] = true));
+    state.loadedErr = { analysis: true }; // ngoại tuyến không có Phân tích
     renderAll();
     return;
   }
@@ -1330,6 +1339,7 @@ async function initDb() {
   // Past generator tenders (bidhist, a few MB) sit in the tabs too: the list waits for them, so its count does not jump
   // from the open tenders to every past one after a reload (Khoa, 2026-11-02).
   loadHist();
+  if (invScr) loadReqText(); // màn Chủ đầu tư đã mở trước khi có db (mở thẳng bằng link): chữ yêu cầu của gói mới (reqtext) nạp ở đây
   // Màn Chủ đầu tư mở thẳng bằng link (/#cdt/…) trước khi có db: tải thông tin đơn vị bây giờ.
   if (invScr) loadInvestorInfo();
   // Mở thẳng bằng link (/#dong-co, /#nha-cung-cap…): openScreenFromUrl() đã chạy khi chưa có state.db nên needSup() thoát sớm;
@@ -1692,13 +1702,17 @@ function openList(k) {
 // cũ /#cdt/<tên> và danh sách "inv:<tên>" cũ đều mở màn này (trước đây là một danh sách trong ngăn kéo).
 const invHref = (name) => "#cdt/" + encodeURIComponent(name);
 const invOfUrl = () => (location.hash.startsWith("#cdt/") ? window.GenbidInvestor.decodeHash(location.hash.slice(5)) : null);
-let invScr = null;
+let invScr = null, invHistAtOf = null, invHistAt = "";
 // Tạo lúc dùng lần đầu: các hàm vẽ (mBanner, filtToggle…) khai báo sau đoạn này trong tệp.
 const INV = () => (invScr ||= window.GenbidInvestor.screen({
   h, raw, fmtVnd, fmtDate, modal, mBanner, mScroll, filtToggle, bindFilt, filtNote, timeLeft, keyLink, BID_FORM, OUR_TAX, setScreenUrl,
-  load: () => loadHist(), ready: () => !!state.bidhist, docs: () => histDocs(), rawDocs: () => state.bidhist, deleted: () => state.deleted,
+  load: () => Promise.all([loadHist(), loadReqText()]).then(() => {}), ready: () => !!state.bidhist, reqtexts: () => (state.reqtextErr && !state.reqtext ? "error" : state.reqtext), docs: () => histDocs(), rawDocs: () => state.bidhist, deleted: () => state.deleted,
+  // Phân tích (bản lite trang đã tải) của gói đang mở cho mục Yêu cầu kỹ thuật; Phân tích rỗng / lỗi coi như chưa có (Khoa 12/12/2026).
+  analyses: () => (state.loaded.analysis ? state.loadedErr.analysis ? "error" : (k) => { const a = analysisOf(k); return a && !analysisEmptyWhy(a) ? a : null; } : null),
+  // Lần cuối bot đọc lịch sử thầu (bidhist `at` mới nhất): mục Yêu cầu kỹ thuật ghi để biết nguồn đã cũ chưa.
+  histAt: () => { const b = state.bidhist; if (b !== invHistAtOf) { invHistAtOf = b; invHistAt = Object.values(b || {}).reduce((a, d) => (d?.at > a ? d.at : a), ""); } return invHistAt; },
   tenders: () => allTenders().filter((t) => !isProject(t)).map((t) => ({ ...t, open: !isClosed(t), cancelled: isCancelled(t) })),
-  sig: () => [state.bidhist, state.bidders, state.feed, state.seen, state.tracked, state.manual, state.deleted, state.investorInfo],
+  sig: () => [state.bidhist, state.bidders, state.feed, state.seen, state.tracked, state.manual, state.deleted, state.investorInfo, state.analysis, state.loaded.analysis, state.loadedErr.analysis, state.reqtext, state.reqtextErr],
   // Thông tin đơn vị chủ đầu tư (investor/<mã>, bot lấy từ trang công khai muasamcong một lần, sau đó chỉ chủ đầu tư mới; Khoa 12/12/2026): tải khi mở màn.
   info: () => state.investorInfo, loadInfo: () => loadInvestorInfo(),
   bdLink: (id, name) => bdNameLink({ taxCode: id, name }),
@@ -3905,12 +3919,12 @@ function supDetailHtml(s) {
       <td class="small" data-l="Khác">${[p.fuel && p.kind !== "alternator" ? p.fuel : "", ...(p.frequency || []), ...(p.types || []), ...(p.emission || []), ...(p.standards || [])].filter(Boolean).join(" · ")}</td></tr>`).join(""))}</tbody></table></div></details>` : '<h4>Dòng máy phân phối</h4><div class="muted small">Chưa có dữ liệu.</div>')}
     ${raw(supModelsHtml(s))}
     ${raw(rowFlagsHtml(s))}
-    ${raw(supSpecHtml(s))}
     ${raw(supWonHtml(s))}
     <h4>Chứng chỉ</h4>${raw(list(s.certifications, (c) => h`<li>${c.name} ${raw(supRefs(c.src))}</li>`))}
     ${raw(s.missing?.length ? h`<h4>Chưa tìm thấy / lưu ý</h4>${raw(list(s.missing, (m) => h`<li>${m}</li>`))}` : "")}
     <details class="supsec" id="supSrcBox"><summary>Nguồn (${(s.sources || []).length})</summary><ol class="supsrc">${raw((s.sources || []).map((x) => h`<li id="sup-src-${x.n}" value="${x.n}"><a href="${safeUrl(x.url)}" target="_blank" rel="noopener">${x.url}</a> <span class="chip mut" title="${SUP_TIER[x.tier] || ""}">Nguồn ${x.tier}: ${SUP_TIER[x.tier] || ""}</span> <span class="muted small">đọc ngày ${x.accessedAt}</span>
-      <ul>${raw((Array.isArray(x.quote) ? x.quote : [x.quote]).map((q) => h`<li class="small"><q>${q}</q></li>`).join(""))}</ul></li>`).join(""))}</ol></details>`;
+      <ul>${raw((Array.isArray(x.quote) ? x.quote : [x.quote]).map((q) => h`<li class="small"><q>${q}</q></li>`).join(""))}</ul></li>`).join(""))}</ol></details>
+    ${raw(supSpecHtml(s))}`;
 }
 // The supplier list (button "Nhà cung cấp") is open to every member (Khoa, 2026-10-28).
 // Engines and alternators a supplier offers: the catalog models (web/catalog.js) whose rows come from this supplier's
@@ -3980,12 +3994,15 @@ const supCells = (line) => {
   if (c.length > 1 && !c[c.length - 1]) c.pop();
   return c;
 };
+// "Bảng gốc từ website" (trước: "Cấu hình các model"; ba-viec-man-hinh, Khoa 12/12/2026): cuối hồ sơ, CHỈ superadmin thấy
+// (isSuperadmin). Chỉ ẩn trên màn: specTables vẫn tải như cũ (danh mục, tab Tổ máy, tờ riêng của chi tiết Tổ máy đọc chúng).
+// Người khác không có link nào tới mục này: tổ máy tham chiếu của Gợi ý mở chi tiết Tổ máy, cách cũ (supFocusRow) chỉ mở hồ sơ.
 function supSpecHtml(s) {
   const t = s.specTables || [];
-  if (!t.length) return "";
+  if (!t.length || !isSuperadmin()) return "";
   const rows = t.reduce((a, x) => a + x.rows.length, 0);
   // Closed when the supplier opens (Khoa, 2026-11-10): a supplier can have a hundred tables.
-  return h`<details class="supspec"><summary><b>Cấu hình các model</b> · ${rows} dòng · <span class="muted">${t.length} bảng</span></summary><div class="muted small">Chép nguyên văn từ bảng thông số trên website của hãng; tiêu đề cột giữ như nguồn.</div>${raw(t.map((x, i) => h`<details class="supspec" data-spect="${s.id}|${i}"><summary>${x.title || "Bảng thông số"} · ${x.rows.length} dòng ${raw(supRefs([x.n]))}</summary></details>`).join(""))}</details>`;
+  return h`<details class="supspec" id="supRawTables"><summary><b>Bảng gốc từ website</b> · ${rows} dòng · <span class="muted">${t.length} bảng</span></summary><div class="muted small">Chép nguyên văn từ bảng thông số trên website của hãng; tiêu đề cột giữ như nguồn.</div>${raw(t.map((x, i) => h`<details class="supspec" data-spect="${s.id}|${i}"><summary>${x.title || "Bảng thông số"} · ${x.rows.length} dòng ${raw(supRefs([x.n]))}</summary></details>`).join(""))}</details>`;
 }
 // A model table is drawn when it is opened (a supplier can have 10,000 rows in closed tables).
 function supSpecTable(x) {
@@ -4697,6 +4714,12 @@ function gsPartKey(kind, model) {
   return gsPartMemo.keys[kind]?.has(k) ? k : null;
 }
 const gsMakeOf = (kind, key) => (key ? gsPartMemo.keys?.[kind]?.get(key)?.make || "" : "");
+// Ô "Dòng nguyên văn" của dòng nguồn là tờ riêng (không có `line`; ba-viec-man-hinh, Khoa 12/12/2026): đủ các dòng của tờ, chép
+// nguyên văn từ specTables của NCC đã có trên máy (0 byte tải thêm); tờ dài gập phần sau. Tờ không còn thì giữ câu cũ.
+function gsSheetCell(r, u) {
+  const t = window.GenbidToMay.sheetOf(state.supplier?.[r.sid], u);
+  return t ? window.GenbidToMay.sheetHtml(t, { cells: supCells }) : h`<span class="muted">Bảng thông số một model (${u.title || ""})</span>`;
+}
 // Các dòng bảng của tổ máy (dòng nguyên văn + nguồn, như "Các dòng bảng ghi model này" của chi tiết Danh mục) và cờ dòng nghi sai
 // của dòng đó (rowFlagsOf / rowOkOf: trạng thái "cho dùng" / "bỏ hẳn"; nút duyệt vẫn ở mục "Dòng nghi sai" của hồ sơ NCC).
 function gsRowsHtml(r) {
@@ -4705,7 +4728,7 @@ function gsRowsHtml(r) {
   const src = (u) => { const url = catSrcUrl(r.sid, u.n); return url ? h`<a href="${safeUrl(url)}" target="_blank" rel="noopener" title="${url}">Nguồn [${u.n}]</a>` : h`Nguồn [${u.n}]`; };
   const st = (f) => { const d = rowOkOf(r.sid, f.key); return d === "ok" ? '<span class="chip ok">Đã cho dùng</span>' : d === "drop" ? '<span class="chip bad">Đã bỏ hẳn</span>' : f.drop ? '<span class="chip bad">Bị loại khỏi gợi ý</span>' : '<span class="chip mut">Chỉ cảnh báo</span>'; };
   return h`<h4>Các dòng bảng ghi tổ máy này (${r.uses.length})</h4><div class="tablewrap"><table class="suptable supcards"><thead><tr><th>Dòng nguyên văn</th><th>Công suất trong dòng</th><th>Nguồn</th></tr></thead><tbody>${raw(r.uses.map((u) => { const f = flagOf(u); return h`<tr>
-      <td data-l="Dòng" class="small" style="white-space:normal;overflow-wrap:anywhere">${raw(u.line ? h`<code>${u.line}</code>${raw(u.header?.length ? h`<div class="muted small">Tiêu đề bảng: ${u.header.join(" ")}</div>` : "")}` : h`<span class="muted">Bảng thông số một model (${u.title || ""})</span>`)}${raw(f ? h`<div class="small"><span class="chip warn">Dòng nghi sai</span> ${raw(st(f))} <a href="#" data-supopen="${r.sid}">Xem ở hồ sơ nhà cung cấp</a></div>` : "")}</td>
+      <td data-l="Dòng" class="small" style="white-space:normal;overflow-wrap:anywhere">${raw(u.line ? h`<code>${u.line}</code>${raw(u.header?.length ? h`<div class="muted small">Tiêu đề bảng: ${u.header.join(" ")}</div>` : "")}` : gsSheetCell(r, u))}${raw(f ? h`<div class="small"><span class="chip warn">Dòng nghi sai</span> ${raw(st(f))} <a href="#" data-supopen="${r.sid}">Xem ở hồ sơ nhà cung cấp</a></div>` : "")}</td>
       <td data-l="Công suất" class="small">${raw(Object.entries(u.power || {}).map(([k, p]) => h`<div>${CAT_RATING[k] || k}: <b>${catPow(p)}</b></div>`).join("") || "—")}</td>
       <td data-l="Nguồn" class="small">${raw(src(u))}</td></tr>`; }).join(""))}</tbody></table></div>`;
 }
@@ -5151,7 +5174,7 @@ function cfgResultHtml(r, { key = "", size = "", busy = "" } = {}) {
     // Tiêu đề ghi kèm hãng như các dòng bên dưới (Khoa, 2026-11-18): "V2203-K3A (Kubota) + InteliLite 4 MRS16 (ComAp)".
     const parts = [c.engine, c.alternator, c.controller].filter((p) => p?.model).map((p) => (p.make ? `${p.model} (${p.make})` : p.model)).join(" + ");
     return h`<details class="card supcard sizebox cfgcard" data-sizebox="${cid}" data-def="${first ? "open" : ""}" ${boxOpen(cid, first) ? "open" : ""}><summary title="Bấm để thu gọn / mở rộng"><span class="chev" aria-hidden="true">▾</span><b style="font-size:15px">#${rk}</b><span class="chip ${fit[1]}">${fit[0]}</span>${raw(run ? cfgKindChip(c) : "")}${raw(cfgPowerChip(c))}${raw(cfgNamedChip(c))}<span class="small cfgparts">${parts}</span><span class="cfgsupdel">${raw(cfgSups(c).length ? h`<span class="muted small">· ${supName(state.supplier?.[cfgSups(c)[0].supplierId]) || cfgSups(c)[0].supplierId}${cfgSups(c).length > 1 ? ` +${cfgSups(c).length - 1}` : ""}</span>` : "")}${raw(key ? h`<button class="btn sm cfgdelbtn" data-cfgdel="${key}" data-size="${size}" data-rank="${rk}" title="Xoá cấu hình này khỏi danh sách gợi ý" aria-label="Xoá cấu hình">${raw(TRASH_SVG)}</button>` : "")}</span></summary>${raw(c.fromFind ? h`<div class="row">${raw(c.fromFind ? `<span class="chip mut" title="${c.findChecked ? "Thêm từ dòng bảng của nhà cung cấp Tìm NCC vừa bổ sung, đã đối chiếu với các yêu cầu HSMT" : "Thêm bằng code từ dòng bảng của nhà cung cấp Tìm NCC vừa bổ sung, chưa đối chiếu đủ HSMT"}">Bổ sung từ Tìm NCC</span>` : "")}</div>` : "")}
-      ${raw(run ? cfgDevHtml(c) : "")}${raw(part("Động cơ", c.engine, "engine", ["catalog", "maker"].includes(c.engine?.src?.kind)))}${raw(part("Đầu phát", c.alternator, "alternator", ["catalog", "maker"].includes(c.alternator?.src?.kind)))}${raw(part("Bộ điều khiển", c.controller, "controller", !!c.controller?.model))}${raw(c.genset ? h`<div class="small cfgblk">Tổ máy tham chiếu: <b>${raw(cfgGensetLink(c.genset))}</b>${raw(cfgSrcHtml(c.genset.src))}</div>` : "")}
+      ${raw(run ? cfgDevHtml(c) : "")}${raw(part("Động cơ", c.engine, "engine", ["catalog", "maker"].includes(c.engine?.src?.kind)))}${raw(part("Đầu phát", c.alternator, "alternator", ["catalog", "maker"].includes(c.alternator?.src?.kind)))}${raw(part("Bộ điều khiển", c.controller, "controller", !!c.controller?.model))}${raw(c.genset ? h`<div class="small cfgblk">Tổ máy tham chiếu: <b>${raw(cfgGensetLink(c.genset, c.engine?.model))}</b>${raw(cfgSrcHtml(c.genset.src))}</div>` : "")}
       ${raw(cfgWonHtml(c, key, size))}${raw(cfgLossHtml(c))}
       ${raw(c.checks?.length ? cfgGridBox(`cfggrid|${key}|${size}|${c.rank || i + 1}`, c.checks, h`<div class="tablewrap"><table class="suptable supcards cfgcols"><thead><tr><th>Yêu cầu HSMT</th><th>Cấu hình chào</th><th>Kết quả</th></tr></thead><tbody>${raw(c.checks.map((x) => {
         const st = cfgStOf(x);
@@ -5169,10 +5192,22 @@ function cfgResultHtml(r, { key = "", size = "", busy = "" } = {}) {
 // Chỉ tiêu từng làm công ty bị loại (config-bot.mjs lossWarnOf, Khoa 2026-11-12, cfg-bcdg): chỉ đọc c.lossWarn đã lưu
 // (kết quả cũ không có trường thì không hiện), không tự tính lại; không câu trích nên không cần SHOW_SRC.
 const CFG_LOSS_CHIP = { not_met: "bad", unclear: "warn", missing: "warn", order: "cfm", document: "cfm" };
-// Tổ máy tham chiếu → dòng của nó trong hồ sơ nhà cung cấp; gói từng bị loại → gói trong app, chưa có thì tìm trên muasamcong (Khoa, 2026-11-13).
-const cfgGensetLink = (g) => (g.src?.supplierId && state.supplier?.[g.src.supplierId]
-  ? h`<a href="#" data-supopen="${g.src.supplierId}" data-supline="${g.src.line || ""}" data-supmodel="${g.model}" title="Xem tổ máy này trong hồ sơ ${supName(state.supplier[g.src.supplierId]) || g.src.supplierId}">${g.model}</a>`
+// Tổ máy tham chiếu → chi tiết Tổ máy của đúng NCC + model (+ động cơ của cấu hình, `eng`) ở màn Thông số cấu hình (ba-viec-man-hinh,
+// Khoa 12/12/2026; cfgGensetOpen); Back / Escape đóng màn đó, về Gợi ý đang xem. Không tìm được dòng Tổ máy thì giữ cách cũ (Khoa,
+// 2026-11-13): hồ sơ NCC, dòng gốc tô sáng (data-supopen / data-supline / data-supmodel, supFocusRow). Gói từng bị loại → gói trong
+// app, chưa có thì tìm trên muasamcong (Khoa, 2026-11-13).
+const cfgGensetLink = (g, eng = "") => (g.src?.supplierId && state.supplier?.[g.src.supplierId]
+  ? h`<a href="#" data-gsfind="${g.src.supplierId}" data-gseng="${eng || ""}" data-supopen="${g.src.supplierId}" data-supline="${g.src.line || ""}" data-supmodel="${g.model}" title="Xem thông số tổ máy này (${supName(state.supplier[g.src.supplierId]) || g.src.supplierId})">${g.model}</a>`
   : h`${g.model}`);
+const gsFindId = (q) => { gsIndex(); return window.GenbidToMay.findRow(gsMemo.rows, q, window.GenbidCatalog.gensetKeyOf, window.GenbidCatalog.keyOf); };
+function cfgGensetOpen(el) {
+  const q = { sid: el.dataset.gsfind, model: el.dataset.supmodel || "", engine: el.dataset.gseng || "", line: el.dataset.supline || "" };
+  const old = () => { supFocus = { id: q.sid, line: q.line, model: q.model }; if ($("#supBody")) { supOpenId = q.sid; renderSuppliers(); } else openSuppliers(q.sid); };
+  const go = () => { const id = window.GenbidToMay?.findRow && window.GenbidCatalog?.gensetKeyOf ? gsFindId(q) : null; if (id) openCatalog("genset", id); else old(); };
+  // Danh mục chưa dựng (mở gói ngay sau khi tải trang): chờ dựng xong rồi mới mở, lỗi thì cách cũ. Màn mở sau lượt bấm nên tự ghi
+  // bước lịch sử (navSync), không thì Back bỏ qua màn này và đóng luôn gói.
+  if (catReady() || !window.GenbidCatalog?.builder) go(); else window.genbidBusy(catEnsure().then(go, old).then(navSync));
+}
 function lossTenderLink(no) {
   allTenders();
   const key = tenderMemo.byKey.has(no) ? no : [...tenderMemo.byKey.keys()].find((k) => k.startsWith(no + "-") || k.startsWith(no + "_"));
@@ -5604,6 +5639,19 @@ function loadHist() {
       if ($("#bdBody")) renderBidders();
       invScr?.refresh();
     }, () => { state.bidhist ||= {}; state.loaded.hist = true; res(); renderAll(); });
+  }));
+}
+// reqtext/<TBMT>: chữ yêu cầu kỹ thuật (Chương V) của gói MỚI do Sync lấy từ thông báo mời thầu, gọn (≤ ~6 KB / gói, thường vài trăm byte).
+// Chỉ màn Chủ đầu tư cần: tải MỘT lần khi mở màn lần đầu (như bidhist), không tải lúc mở trang; lỗi thì thôi (không có chữ này).
+let reqLoad = null;
+function loadReqText() {
+  if (!state.db) return Promise.resolve();
+  return (reqLoad ||= new Promise((res) => {
+    state.db.collection("reqtext").onSnapshot((snap) => {
+      const next = {};
+      snap.docs.forEach((d) => { next[d.id] = d.data(); });
+      state.reqtext = next; state.reqtextErr = false; res(); renderSoon(); invScr?.refresh();
+    }, () => { if (!state.reqtext) state.reqtextErr = true; res(); renderSoon(); invScr?.refresh(); }); // tải lỗi: màn nói không tải được, không hiện như thiếu chữ
   }));
 }
 // Power in a name, genset names, supply vs repair, the power the bot read from a past HSMT: web/bidprice.js, shared with the bot.
@@ -6141,6 +6189,8 @@ document.addEventListener("click", async (e) => {
   if (e.target.closest("tr[data-supopen] a[href]")) return; // e-mail / phone link in a list row: no detail
   const supsrc = e.target.closest("[data-supsrc]");
   if (supsrc) { e.preventDefault(); const box = $("#supSrcBox"); if (box) box.open = true; $("#sup-src-" + supsrc.dataset.supsrc)?.scrollIntoView({ behavior: "smooth", block: "center" }); return; }
+  const gsf = e.target.closest("[data-gsfind]"); // Gợi ý cấu hình: tổ máy tham chiếu → chi tiết Tổ máy (cfgGensetOpen)
+  if (gsf) { e.preventDefault(); cfgGensetOpen(gsf); return; }
   const supo = e.target.closest("[data-supopen]");
   if (supo) { supFocus = supo.dataset.supline != null ? { id: supo.dataset.supopen, line: supo.dataset.supline, model: supo.dataset.supmodel || "" } : null;
     if ($("#supBody")) { if (!supOpenId) listScroll.sup = mScroll().scrollTop; supOpenId = supo.dataset.supopen || null; renderSuppliers(); } else openSuppliers(supo.dataset.supopen); return; }
