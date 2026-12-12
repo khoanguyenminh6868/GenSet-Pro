@@ -670,6 +670,17 @@
       return r.json();
     });
   };
+  // One engine / alternator / controller doc of the spec standard (api/specstd.js ?part=<part>&key=<khoá>; chi tiết tổ máy,
+  // to-may-tach-dong-co PR 2): the doc, or null when there is none; throws { message, status } on HTTP errors.
+  window.genbidSpecStdPart = async (part, key) => {
+    await ready;
+    const { data: { session } } = await sb.auth.getSession();
+    return specStdTimed(`specstd ${part} ${key}`, async (signal) => {
+      const r = await fetch(`/api/specstd?part=${encodeURIComponent(part)}&key=${encodeURIComponent(key)}`, { headers: { Authorization: `Bearer ${session?.access_token || ""}` }, signal });
+      if (!r.ok) throw { message: `specstd ${part}: HTTP ${r.status}`, status: r.status };
+      return r.json();
+    });
+  };
   // The shared version stamp of the spec standard (api/specstd.js ?meta=1 | head; Q1 bước 5): the stamp object, or null when
   // there is none yet; throws { message } on any failure.
   window.genbidSpecStdMeta = async (head = false) => {
