@@ -52,16 +52,16 @@ test("tab Tổ máy: danh sách mọi NCC, lọc, chi tiết đủ thông số c
   await page.goto("/#to-may");
   await listReady(page);
   await expect(page.locator('#catBody [data-catkind="genset"]')).toHaveAttribute("aria-selected", "true");
-  await expect(page.locator('#catBody [data-catkind="genset"] .c')).toHaveText(String(ROWS.length));
-  await expect(page.locator("#catCount")).toHaveText(`${ROWS.length} model`);
+  await expect(page.locator('#catBody [data-catkind="genset"] .c')).toHaveText(String(TM.countsOf(ROWS).models));
+  await expect(page.locator("#catCount")).toHaveText(TM.countText(ROWS)); // hai con số: model và cấu hình theo động cơ
   await expect(page.locator("#catList thead th")).toHaveText(["Model tổ máy", "Nhà cung cấp", "Công suất", "Tần số", "Động cơ lắp kèm", "Đầu phát lắp kèm", "Số dòng"]);
   await shot(page, "tab-to-may-danh-sach-may-tinh.png");
   // Lọc công suất 500 kVA, chỉ mức liên tục: số model = luật của web/to-may.js trên danh sách.
   await page.locator("#gsPower").fill("500");
   await page.locator("#gsRating").selectOption("prime");
-  const want = ROWS.filter((r) => TM.matches(r, { power: "500", unit: "kVA", rating: "prime" })).length;
-  expect(want).toBeGreaterThan(0);
-  await expect(page.locator("#catCount")).toHaveText(`${want} model`);
+  const hit = ROWS.filter((r) => TM.matches(r, { power: "500", unit: "kVA", rating: "prime" }));
+  expect(hit.length).toBeGreaterThan(0);
+  await expect(page.locator("#catCount")).toHaveText(TM.countText(hit));
   await page.locator("#gsPower").fill("");
   await page.locator("#gsRating").selectOption("");
   // Chi tiết awt-aiweite AWTP379: máy trần / máy có vỏ giảm thanh, mỗi mục có nguồn, chỉ tải đúng một model.
@@ -106,9 +106,9 @@ test("hồ sơ NCC: mục Tổ máy cùng bảng với tab, bảng không ghi m�
   await page.locator("#supBtn").click();
   await page.locator('#supBody tr[data-supopen="superwatt-swt"] .hlname').click();
   await expect(page.locator("#supModels:not([data-id])")).toBeVisible({ timeout: 60000 });
-  const mine = ROWS.filter((r) => r.sid === "superwatt-swt"), nc = mine.filter((r) => r.noCode).length;
+  const mine = ROWS.filter((r) => r.sid === "superwatt-swt"), nc = mine.filter((r) => r.noCode).length, cn = TM.countsOf(mine);
   const d = page.locator("#supModels details", { has: page.locator("summary", { hasText: /^Tổ máy · / }) });
-  await expect(d.locator("summary")).toHaveText(`Tổ máy · ${mine.length} model${nc ? ` · ${nc} bảng không ghi mã động cơ` : ""}`);
+  await expect(d.locator("summary")).toHaveText(`Tổ máy · ${cn.models} model${cn.configs !== cn.models ? ` · ${cn.configs} cấu hình theo động cơ` : ""}${nc ? ` · ${nc} bảng không ghi mã động cơ` : ""}`);
   if (mine.length > 15) await d.locator("summary").click();
   await expect(d.locator("thead th")).toHaveText(["Model tổ máy", "Công suất", "Tần số", "Động cơ lắp kèm", "Đầu phát lắp kèm", "Số dòng"]);
   await expect(d).toContainText("Gợi ý cấu hình chưa dùng");
@@ -203,5 +203,5 @@ for (const [name, width] of [["máy tính", 1272], ["điện thoại", 375]]) te
   await page.locator("#gsClear").click();
   await expect(page.locator("#gsClear")).toBeHidden();
   for (const id of ["gsQ", "gsSup", "gsPower", "gsRating"]) await expect(page.locator("#" + id)).toHaveValue("");
-  await expect(page.locator('#catBody [data-catkind="genset"] .c')).toHaveText(String(ROWS.length));
+  await expect(page.locator('#catBody [data-catkind="genset"] .c')).toHaveText(String(TM.countsOf(ROWS).models));
 });
