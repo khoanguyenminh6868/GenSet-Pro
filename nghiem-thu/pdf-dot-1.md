@@ -2,16 +2,16 @@
 
 **Tóm tắt (30 dòng đầu cố định)**
 - Việc: đọc tờ PDF một tổ máy (có lớp chữ, không OCR) của 3 NCC vào bảng `cn/`, đủ phần tổ máy / động cơ / đầu phát / BĐK.
-- 3 PR nháp từ `origin/main`, đã gộp main ee8285e317e62d6fe3cbd6ddb1338ff67bfd934b, KHÔNG merge:
-  - #1544 pauway — `pdf-dot-1/pauway` 22585eb6e29dfeb745fd937b74506177fd6c2842 — CI xanh.
+- 3 PR nháp từ `origin/main`, đã gộp main (pauway / kaihua: baf08c94, voltgent: ee8285e3 — GitHub báo không xung đột với baf08c94), KHÔNG merge:
+  - #1544 pauway — `pdf-dot-1/pauway` 1bbe2508b9e5fcaea6b2160e9ce6069bd3ad8805 — CI xanh.
   - #1546 voltgent — `pdf-dot-1/voltgent` 7b3c04146b9a93af3c58d17224600373e47f3d46.
-  - #1552 kaihua — `pdf-dot-1/kaihua` a4fb24fe0791ebabbd05511e5750d57508051c78.
+  - #1552 kaihua — `pdf-dot-1/kaihua` 9c68ed508e3b239cb4c44d48817476d6acb5fe38.
 - Nhánh thử tải / tách chữ: `pdf-dot-1/tai` f2984f1652ea5de9ac93561c9d73da9bc901d006 (Actions, max-parallel 3, 2 s / tệp, robots.txt; không 401/403/429).
 - Tờ có chữ / nạp: pauway 500/508 → 460 · voltgent 2.407/2.407 → 535 (EN; 1.797 bản dịch) · kaihua 277/277 → 153.
 - Soát mắt trước khi chạy hết (toạ độ chữ poppler / soát tay): pauway 20 tờ 0 sai · voltgent 25 tờ 0 sai · kaihua 20 tờ 0 sai.
 - Độ phủ 26 trường: pauway 2 → 12 · voltgent 2 → 14 · kaihua 6 → 16 (số model không đổi ở cả 3 NCC).
 - spec-diff (0 đổi ở cả 3): pauway 0 mất / 919 thêm · voltgent 50 mất (bảng "[EN]" cũ cùng URL được thay, soát từng bảng) / 535 thêm · kaihua 0 mất / 306 thêm. Đảo vai 0, chuẩn hoá 0.
-- tab-to-may-so 0 lệch · verify 0 lỗi · test suppliers 0 lỗi (pauway 2.881, voltgent 2.881 sau gộp main; kaihua 2.857 trước gộp, sau gộp đang chạy + CI).
+- tab-to-may-so 0 lệch · verify 0 lỗi · test suppliers 0 lỗi (pauway 2.881, voltgent 2.881 sau gộp main; kaihua 2.883 sau gộp main ee8285e3).
 - quality: pauway và kaihua viết lại mốc (lý do trong PR); hai PR cùng sửa `quality-baseline.json` → PR gộp sau chạy lại `--write-baseline`.
 - Bản chuẩn NCC khác: doc tổ máy không đổi; doc động cơ / đầu phát chỉ đổi ở phần NCC của PR (geoOk, mục đại diện, hãng Stamford đọc từ tờ kaihua). generatordieselchina: 2 model hai đầu phát một dòng đổi thứ tự (phụ thuộc thứ tự có từ trước).
 - Top 30 Gợi ý (cùng bidhist, gốc main): pauway 744 / voltgent 763 / kaihua 636 trên 1.112 lượt đổi — MỌI dòng đổi xếp được nguyên nhân (dòng mới của tờ, động cơ / đầu phát nhận fact từ tờ, chỉ đổi chỗ), 0 dòng phải soát.
