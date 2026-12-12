@@ -3,7 +3,7 @@
 // vị / mức tải / khoảng cách / trần-vỏ, hoặc nhiều giá trị, không được so → "Chưa rõ", ứng viên giữ lại không trừ điểm.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { candidates, hintsOf, khoaRules, normFig, enginePowerOf, specNormOn } from "./config-bot.mjs";
+import { candidates, hintsOf, khoaRules, normFig, normWhyVi, enginePowerOf, specNormOn } from "./config-bot.mjs";
 
 const C = globalThis.GenbidCatalog;
 // The flag is on by default now; "0" is the old behaviour these tests compare against.
@@ -54,6 +54,10 @@ test("normFig: fuel needs L/h at the HSMT's load; noise its distance; weight / s
   assert.deepEqual(normFig({ key: "weight", label: "Gross Weight(kg)", value: "3550" }, { header: [] }, { unit: "kg", enclosure: "enclosed" }).why, ["enclosure"]);
   assert.equal(normFig({ key: "weight", label: "Weight (kg)", value: "3550" }, { title: "Open type diesel generator", header: [] }, { unit: "kg" }).ok, true);
   assert.deepEqual(normFig({ key: "weight", label: "Weight (kg)", value: "3550" }, { title: "Open type diesel generator", header: [] }, { unit: "kg", enclosure: "enclosed" }).why, ["bản open"]);
+  // Chữ hiện cho người dùng (Khoa 12/12/2026): "máy trần" / "máy có vỏ giảm thanh", không "bản open" / "bản enclosed".
+  assert.equal(normWhyVi(["bản open"]), "là số của máy trần");
+  assert.equal(normWhyVi(["bản enclosed"]), "là số của máy có vỏ giảm thanh");
+  assert.equal(normWhyVi(["enclosure"]), "không ghi máy trần hay máy có vỏ giảm thanh");
   // Displacement in cc: l_from_cc of web/conversions.js (S8-1, Khoa 22/11/2026) → litres, compared.
   assert.deepEqual(normFig({ key: "disp", label: "Displacement (cc)", value: "11000" }, { header: [] }, { unit: "L" }).why, []);
   assert.equal(normFig({ key: "disp", label: "Displacement (cc)", value: "11000" }, { header: [] }, { unit: "L" }).r.num, 11);
