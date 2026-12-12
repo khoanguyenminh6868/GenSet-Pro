@@ -155,7 +155,8 @@
   }
   // Hai con số của một danh sách: model (NCC + model) và dòng cấu hình (NCC + model + động cơ).
   const countsOf = (rows) => ({ models: new Set(rows.map((r) => r.mid || r.id)).size, configs: rows.length });
-  const countText = (rows) => { const c = countsOf(rows); return c.configs === c.models ? `${c.models} model` : `${c.models} model · ${c.configs} cấu hình theo động cơ`; };
+  // short: dòng tóm tắt nút "Tìm kiếm / lọc" (điện thoại 390 cắt chữ bản dài; soát #1530): bỏ "theo động cơ".
+  const countText = (rows, short = false) => { const c = countsOf(rows); return c.configs === c.models ? `${c.models} model` : `${c.models} model · ${c.configs} cấu hình${short ? "" : " theo động cơ"}`; };
   // Bộ lọc: q (model tổ máy / động cơ / đầu phát), sup, make, freq, power + unit ("kva" | "kw") + rating ("" | "prime" | "standby"):
   // tổ máy có mức công suất (cùng đơn vị, không quy đổi) từ mức cần đến cao hơn 35 %, như ô "Tổ máy cần" của Danh mục.
   function matches(r, f) {
@@ -414,8 +415,12 @@
     if (!hit.length && q.line) hit = rows.filter((r) => r.sid === q.sid && has(r, q.line));
     if (hit.length <= 1) return hit[0]?.id ?? null;
     if (q.engine && engKeyOf) {
-      const k = engKeyOf(q.engine), e = hit.filter((r) => (r.eng != null ? String(r.eng).split("+").includes(k) : r.engines.some((m) => engKeyOf(m.model) === k)));
+      // Khớp theo khoá động cơ của dòng (r.eng) HOẶC chữ ghi (keyOf của tên khác e.key ở 19 tên). Dòng CHỈ một động cơ khớp
+      // thắng dòng ô hai mã "A + B" chứa nó (victory V220C: 6LTAA8.9-G2 và 6LTAA8.9-G2 + G3; to-may-tach-dong-co PR 2).
+      const k = engKeyOf(q.engine), keysOf = (r) => [...(r.eng ? String(r.eng).split("+") : []), ...r.engines.map((m) => engKeyOf(m.model))];
+      const e = hit.filter((r) => keysOf(r).includes(k)), only = e.filter((r) => new Set(r.eng ? String(r.eng).split("+") : r.engines.map((m) => engKeyOf(m.model))).size === 1);
       if (e.length === 1) return e[0].id;
+      if (only.length === 1) return only[0].id;
       if (e.length) hit = e;
     }
     if (q.line) { const l = hit.filter((r) => has(r, q.line)); if (l.length === 1) return l[0].id; }

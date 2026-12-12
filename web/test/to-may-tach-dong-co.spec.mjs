@@ -80,6 +80,27 @@ const oldLink = (page, key) => page.evaluate((k) => {
   a.dataset.catopen = "genset"; a.dataset.catkey = k; a.id = "oldLink";
   document.body.append(a); a.click(); a.remove();
 }, key);
+// Gợi ý cấu hình: tổ máy tham chiếu (cfgGensetLink: data-gsfind + data-gseng = c.engine.model của ứng viên) mở đúng dòng model + động cơ.
+const gsFind = (page, sid, model, eng) => page.evaluate(([s, m, e]) => {
+  const a = Object.assign(document.createElement("a"), { href: "#", textContent: m });
+  Object.assign(a.dataset, { gsfind: s, gseng: e, supopen: s, supline: "", supmodel: m });
+  document.body.append(a); a.click(); a.remove();
+}, [sid, model, eng]);
+test("Gợi ý → Tổ máy: tổ máy tham chiếu kèm mã động cơ mở đúng cấu hình động cơ; không mã thì bảng các cấu hình", async ({ page }) => {
+  test.setTimeout(120000);
+  // Gợi ý chỉ vẽ link khi hồ sơ NCC đã nạp (cfgGensetLink đòi state.supplier): mở danh mục cho NCC nạp + dựng xong rồi đóng.
+  await page.goto("/#to-may");
+  await listReady(page);
+  await page.locator("#mdl .mclose, #mdl [aria-label='Đóng']").first().click();
+  await gsFind(page, "longkai-power", "LG22C", "4B3.9-G2");
+  await expect(page.locator("#catBody h3")).toHaveText(/LG22C · động cơ .*4B3\.9-G2/, { timeout: 60000 });
+  await page.locator("#mdl .mclose, #mdl [aria-label='Đóng']").first().click();
+  await gsFind(page, "longkai-power", "LG22C", "4B3.9-G1");
+  await expect(page.locator("#catBody h3")).toHaveText(/4B3\.9-G1/);
+  await page.locator("#mdl .mclose, #mdl [aria-label='Đóng']").first().click();
+  await gsFind(page, "longkai-power", "LG22C", "");
+  await expect(page.locator("#catBody .note")).toContainText("Model này có 2 cấu hình theo động cơ");
+});
 test("link cũ (khoá model không động cơ) mở được: hiện các cấu hình của model, bấm một dòng mở chi tiết", async ({ page }) => {
   test.setTimeout(120000);
   await openApp(page);
@@ -119,6 +140,10 @@ test.describe("điện thoại 390", () => {
     await page.locator("#gsQ").fill("LG22C");
     await expect(page.locator(`#catList tr[data-catitem="${G1}"]`)).toBeVisible();
     expect(await wide()).toBeLessThanOrEqual(0);
+    // Dòng tóm tắt nút "Tìm kiếm / lọc" (soát #1530): chữ ngắn, không bị cắt.
+    await expect(page.locator("#catFiltN")).toHaveText("2 bộ lọc · 1 model · 2 cấu hình");
+    const cut = await page.locator("#catFiltN").evaluate((e) => [e, e.parentElement].some((x) => x.scrollWidth > x.clientWidth + 1));
+    expect(cut).toBe(false);
     await shot(page, "tach-dong-co-danh-sach-dien-thoai.png");
     await page.locator(`#catList tr[data-catitem="${G1}"] .hlname`).click();
     await expect(page.locator(".tmcfgs")).toBeVisible();
@@ -131,7 +156,7 @@ test.describe("điện thoại 390", () => {
 });
 
 // PR 2: chi tiết hiện thông số chuẩn của ĐÚNG động cơ / đầu phát đi kèm cấu hình, tải chỉ khi mở chi tiết.
-test("chi tiết LG22C @ 4B3.9-G1: khối 'Thông số động cơ Cummins 4B3.9-G1' đủ mục của doc, trường trống 'Nguồn không ghi'; đầu phát; tải khi mở", async ({ page }) => {
+test("chi tiết LG22C @ 4B3.9-G1: khối 'Thông số động cơ Cummins 4B3.9-G1' đủ mục của doc, trường trống 'Chưa có số'; đầu phát; tải khi mở", async ({ page }) => {
   test.setTimeout(120000);
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto("/#to-may");

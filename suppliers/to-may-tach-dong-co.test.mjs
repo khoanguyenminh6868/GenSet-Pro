@@ -122,3 +122,18 @@ test("luật khoá (danh mục giả): mỗi khoá động cơ một dòng, ô h
   const one = TM.indexOf({ ...FAKE, engines: [FAKE.engines[0]] }, CAT.gensetKeyOf);
   assert.deepEqual(one.map((r) => [r.id, r.rows, r.split]), [["x|G100", 4, false]]);
 });
+
+// Gợi ý cấu hình bấm tổ máy tham chiếu (cfgGensetOpen → findRow với c.engine.model của ứng viên) mở ĐÚNG dòng model + động cơ.
+// Đo toàn bộ 12/12/2026: 15.636 lượt (mọi dòng tách × mọi tên động cơ ghi của dòng), 0 sai.
+test("findRow (Gợi ý → Tổ máy): đúng dòng động cơ; dòng một động cơ thắng ô hai mã 'A + B' (victory V220C)", () => {
+  const list = ["longkai-power", "victory-generator"].map(sup);
+  const rows = TM.indexOf(CAT.build(list), CAT.gensetKeyOf);
+  const f = (sid, model, engine) => TM.findRow(rows, { sid, model, engine }, CAT.gensetKeyOf, CAT.keyOf);
+  assert.equal(f("longkai-power", "LG22C", "4B3.9-G1"), "longkai-power|LG22C@4B39G1");
+  assert.equal(f("longkai-power", "LG22C", "4B3.9-G2"), "longkai-power|LG22C@4B39G2");
+  assert.equal(f("longkai-power", "LG22C", ""), "longkai-power|LG22C"); // không mã động cơ: khoá model → bảng các cấu hình
+  const v = rows.filter((r) => r.mid === "victory-generator|V220C");
+  assert.ok(v.some((r) => r.eng === "6LTAA89G2") && v.some((r) => r.eng.includes("+") && r.eng.split("+").includes("6LTAA89G2")), v.map((r) => r.eng).join(", "));
+  assert.equal(f("victory-generator", "V220C", "6LTAA8.9-G2"), "victory-generator|V220C@6LTAA89G2");
+  for (const r of rows) if (r.split && r.engines.length && !r.eng.includes("+")) for (const m of r.engines) assert.equal(f(r.sid, r.model, m.model), r.id, `${r.id} ${m.model}`);
+});

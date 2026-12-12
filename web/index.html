@@ -4849,7 +4849,7 @@ function renderGsList() {
   if ($("#catCount")) $("#catCount").textContent = count;
   const on = { gsQ: !!gsView.q.trim(), gsSup: !!gsView.sup, gsMake: !!gsView.make, gsFreq: !!gsView.freq, gsPower: Number(gsView.power) > 0 };
   const n = Object.values(on).filter(Boolean).length;
-  filtNote("catFilt", n, count);
+  filtNote("catFilt", n, TM.countText(list, true));
   for (const id in on) (id === "gsPower" ? $("#gsPower")?.parentElement : $("#" + id))?.classList.toggle("on", on[id]);
   if ($("#gsClear")) $("#gsClear").hidden = !n && !gsView.rating;
   const shown = list.slice(0, catView.limit);
