@@ -1,18 +1,37 @@
-// Finds the spec tables of each supplier's gensets: node suppliers/crawl-specs.mjs [id ...] [--max 40]
-// From the website in cn/<id>.json it follows same-site product/series links (two levels), saves every page that
-// has a power table as sources/<id>/<n>.md (n from 101), and writes specs/<id>.json = [{ n, url, title, header, rows }]
+// Finds the spec tables of each supplier's gensets: node suppliers/crawl-specs.mjs [id ...] [--max <pages>]
+// From the website in cn/<id>.json it follows same-site product/series links until none is left (no page limit, Khoa
+// 12/12/2026; --max sets one for a trial), saves every page that has a power table as sources/<id>/<n>.md (n from 101,
+// see pageNo), and writes specs/<id>.json = [{ n, url, title, header, rows }]
 // with the table lines exactly as saved. merge-specs.mjs then adds them to the record; verify.mjs checks each line.
+// --urls <file>: reads exactly the addresses of the file (one a line, in that order), follows no link; for a site read
+// from a chosen list of pages. --delay <ms>: a pause before each page. --force: write even when there are fewer table
+// lines than last time (only with a supplier named; compare the records yourself).
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
-const MAX = Number(args[args.indexOf("--max") + 1]) || 40;
+const MAX = (args.includes("--max") && Number(args[args.indexOf("--max") + 1])) || Infinity;
+// Only against sites that make new addresses for ever (filters, calendars, endless paging): a site stops at PAGE_GUARD
+// pages, and one path is opened with at most QUERY_GUARD different "?…" parts. What is left over is always reported.
+const PAGE_GUARD = Number(process.env.CRAWL_PAGE_GUARD) || 5000, QUERY_GUARD = Number(process.env.CRAWL_QUERY_GUARD) || 300;
+// Numbers of the saved files. 101–999 and 1001–1999 were enough while a crawl stopped at 150 pages; a site with more goes
+// on at 10001 (product pages) and 20001 (datasheets). 2001–9999 belong to other tools (suppliers/CLAUDE.md "Số nguồn").
+export const pageNo = (i) => (i < 899 ? 101 + i : 10001 + i - 899);
+export const sheetNo = (i) => (i < 999 ? 1001 + i : 20001 + i - 999);
+export const isPageNo = (n) => (n >= 101 && n <= 999) || (n >= 10001 && n <= 19999);
+export const isSheetNo = (n) => (n >= 1001 && n <= 1999) || (n >= 20001 && n <= 29999);
+export const nextPageNo = (n) => (n === 999 ? 10001 : n + 1);
+export const nextSheetNo = (n) => (n === 1999 ? 20001 : n + 1);
+// The number of a saved file ("10001.md" → 10001), null for another file.
+export const fileNo = (f) => (/^\d+\.md$/.test(f) ? parseInt(f, 10) : null);
 // Links naming a power (address or visible text) are read first, then pages that look like one model or series.
 const STRONG = /(\d\s?k\s?va|\d\s?kw)/i;
 const MODELISH = /(\d+\s?k?va|\d+\s?kw|-pd\d|\/pd\d|product[-_/]?(detail|show)|\/products?\/[^/]+\.html|series|_p\d|\/p\d+|detail)/i;
-const only = args.filter((a, i) => !a.startsWith("--") && args[i - 1] !== "--max");
+const valueOf = (k) => (args.includes(k) ? args[args.indexOf(k) + 1] : null);
+const DELAY = Number(valueOf("--delay")) || 0, URLS = valueOf("--urls"), FORCE = args.includes("--force");
+const only = args.filter((a, i) => !a.startsWith("--") && !["--max", "--delay", "--urls"].includes(args[i - 1]));
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36";
 const LINK = /(product|engine|generator|genset|gen-set|diesel|series|cummins|perkins|weichai|yuchai|sdec|shangchai|deutz|volvo|mtu|mitsubishi|doosan|baudouin|kubota|yanmar|isuzu|ricardo|fawde|lovol|kva|kw|silent|open|container|gas|marine|alternator|power|chanpin|产品|机组|发动机|柴油机|发电机|pd\d|pl\d)/i;
 // Globalso sites (Google Translate) link ~100 language copies of each page; they used up the crawl budget
@@ -90,7 +109,119 @@ export async function get(url) {
 export const linksOf = (html, base, host, lang = null) => [...new Set([...html.matchAll(/<a\b[^>]*?href\s*=\s*(?:"([^"#]+)[^"]*"|'([^'#]+)[^']*'|([^\s>"'#]+)[^\s>]*)[^>]*>([\s\S]{0,400}?)<\/a>/gi)].map((m) => {
   m = [m[0], m[1] || m[2] || m[3], m[4]];
   try { const u = new URL(m[1].replace(/&amp;/g, "&"), base).href; const label = m[2].replace(/<[^>]+>/g, " "); return LINK.test(u) || (LINK.test(label) && !SKIP.test(label)) ? (STRONG.test(label) && !STRONG.test(u) ? u + "#0kva" : u) : null; } catch { return null; }
-}).filter((u) => u && /^https?:/.test(u) && new URL(u).hostname.replace(/^www\.|^m\./, "") === host && !SKIP.test(lang ? u.replace(`/${lang}/`, "/") : u)))];
+}).filter((u) => u && sameSite(u, host, lang)))];
+const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\.|^m\./, ""); } catch { return ""; } };
+const sameSite = (u, host, lang) => /^https?:/.test(u) && hostOf(u) === host && !SKIP.test(lang ? u.replace(`/${lang}/`, "/") : u);
+
+// The reading order of one site (cao-keypower, 12/12/2026). Links naming a power used to go to the very front of one
+// queue, so the group found last (Yuchai, the last entry of keypower.com's menu) took the whole page budget and 16 other
+// engine makes were never read. Now the links stand in groups and the groups take turns:
+// - "menu": links of the start pages that name no power (category pages). Every second page read is one of these, so
+//   each category is opened early;
+// - the other links, grouped by the engine make in the address, else by the page they were found on. The group with the
+//   fewest pages read goes first (the older one when equal), and inside it the page whose links were read least, so two
+//   categories of one make share that make's turns.
+// Within a group: a power in the address or text, then pages that look like one model or series, then the rest; links
+// seen on a page go before addresses only the sitemap names.
+const MAKE_IN_URL = /(cummins|perkins|weichai|yuchai|sdec|shangchai|deutz|volvo|mtu|mitsubishi|doosan|hyundai|baudouin|kubota|yanmar|isuzu|ricardo|fawde|lovol|scania|kohler|iveco|fpt)/i;
+const bareUrl = (u) => String(u || "").replace(/#0kva$/, "").replace(/\/$/, "");
+export function crawlQueue() {
+  const items = new Map(), reads = new Map(), done = new Set();
+  let seq = 0, menuTurn = true;
+  // from: the page the link was found on; null = the sitemap. start: that page is one of the start pages.
+  const add = (link, from = null, start = false) => {
+    const u = bareUrl(link), was = items.get(u);
+    if (done.has(u) || (was && (was.from !== null || from === null))) return;
+    const strong = STRONG.test(link), make = (new URL(u).pathname.match(MAKE_IN_URL) || [])[1];
+    const group = start && !strong ? "menu" : make ? make.toLowerCase() : from ?? "sitemap";
+    const sub = group + " " + (from ?? "");
+    for (const k of [group, sub]) if (!reads.has(k)) reads.set(k, { n: 0, seq: seq++ });
+    items.set(u, { from, group, sub, seq: seq++, rank: (from === null ? 3 : 0) + (strong ? 0 : MODELISH.test(u) ? 1 : 2) });
+  };
+  const first = (ok) => { let best = null; for (const [u, x] of items) if (ok(x) && (!best || x.rank < best.x.rank || (x.rank === best.x.rank && x.seq < best.x.seq))) best = { u, x }; return best; };
+  const next = () => {
+    if (!items.size) return null;
+    const menu = first((x) => x.group === "menu");
+    let pick = menuTurn ? menu : null;
+    if (!pick) {
+      const left = [...items.values()].filter((x) => x.group !== "menu"), linked = (x) => x.from !== null;
+      const least = (keys) => [...new Set(keys)].sort((a, b) => reads.get(a).n - reads.get(b).n || reads.get(a).seq - reads.get(b).seq)[0];
+      const g = least(left.map((x) => x.group)), mine = left.filter((x) => x.group === g);
+      const sub = least((mine.some(linked) ? mine.filter(linked) : mine).map((x) => x.sub));
+      pick = g === undefined ? menu : first((x) => x.sub === sub);
+    }
+    menuTurn = !menuTurn;
+    items.delete(pick.u); done.add(pick.u); reads.get(pick.x.group).n++; reads.get(pick.x.sub).n++;
+    return pick.u;
+  };
+  return { add, next, left: () => items.size, skip: (u) => { done.add(bareUrl(u)); items.delete(bareUrl(u)); } };
+}
+// Addresses of /sitemap.xml (an index: its first 5 files, those named after products first) that look like a product or
+// a series. No sitemap, or one that does not answer: none.
+const SITEMAP_MAX = 5000;
+export async function sitemapUrls(site, host, read = readXml) {
+  const locs = (xml) => [...String(xml || "").matchAll(/<loc>\s*(?:<!\[CDATA\[)?\s*([^<\]\s]+)/gi)].map((m) => m[1].replace(/&amp;/g, "&"));
+  const xml = await read(new URL("/sitemap.xml", site).href).catch(() => "");
+  let urls = locs(xml);
+  if (/<sitemapindex/i.test(xml)) {
+    const files = urls.filter((u) => hostOf(u) === host).sort((a, b) => /product/i.test(b) - /product/i.test(a)).slice(0, 5);
+    urls = []; for (const f of files) urls.push(...locs(await read(f).catch(() => "")));
+  }
+  return [...new Set(urls)].filter((u) => sameSite(u, host, null) && LINK.test(u) && (STRONG.test(u) || MODELISH.test(u))).slice(0, SITEMAP_MAX);
+}
+async function readXml(url) {
+  const r = await fetch(url, { headers: { "User-Agent": UA }, redirect: "follow", signal: AbortSignal.timeout(25000) });
+  return r.ok ? await r.text() : "";
+}
+// Reads one site: the start pages, then the links in the order of crawlQueue, at most `max` pages. With `follow` false
+// only the start pages are read, and a page refused with 403 / 429 ends the reading (a chosen list is not pushed
+// through a site that refuses). Returns { read: addresses asked for, failed, fetched }.
+export async function readSite({ site, starts, max = Infinity, extra = [], onPage, stop = {}, follow = true, delay = 0, deadline = Infinity, getPage = get, readSitemap = sitemapUrls }) {
+  const host = hostOf(site), q = crawlQueue(), asked = new Set(), failed = [], paths = new Map();
+  let cut = 0;
+  const limit = follow ? Math.min(max, PAGE_GUARD) : Infinity, time = () => !stop.done && Date.now() < deadline;
+  let lang = null, fetched = 0;
+  const open = async (u, start) => {
+    asked.add(u); q.skip(u);
+    if (delay) await new Promise((r) => setTimeout(r, delay));
+    let page; try { page = await getPage(u); fetched++; } catch (e) {
+      if (!/^HTTP (404|410)\b/.test(e.message)) failed.push(u);
+      if (process.env.DEBUG) console.log("  x", u, e.message);
+      return follow || !/^HTTP (403|429)\b/.test(e.message);
+    }
+    if (process.env.DEBUG) console.log("  +", u);
+    asked.add(bareUrl(page.url)); q.skip(page.url);
+    // The home page answered in another language (/vi/ for a visit from Vietnam): that language is followed too.
+    if (u === bareUrl(site)) lang = (new URL(page.url).pathname.match(/^\/([a-z]{2})(\/|$)/) || [])[1] || null;
+    onPage(page);
+    if (follow) for (const l of linksOf(page.html, page.url, host, lang)) q.add(l, u, start);
+    return true;
+  };
+  for (const s of starts.map(bareUrl)) if (fetched < limit && time() && !asked.has(s) && !(await open(s, true))) return { read: asked, failed, fetched, refused: s };
+  if (follow && fetched < limit && time()) for (const l of await readSitemap(site, host)) q.add(l);
+  // A site where most addresses fail ends too: four addresses for each page of the limit.
+  while (fetched < limit && asked.size < limit * 4 && time()) {
+    const u = q.next(); if (!u) break;
+    if (asked.has(u)) continue;
+    const { pathname, search } = new URL(u), k = search ? paths.get(pathname) || 0 : 0;
+    if (k >= QUERY_GUARD) { cut++; continue; }
+    if (search) paths.set(pathname, k + 1);
+    await open(u, false);
+  }
+  // Pages with tables from the last crawl that nothing links to any more: asked once, so a page that is gone (404) goes.
+  for (const u of extra.map(bareUrl)) if (hostOf(u) === host && !asked.has(u) && !q.left() && fetched < limit && time()) await open(u, false);
+  const left = follow ? q.left() + cut : starts.filter((u) => !asked.has(bareUrl(u))).length;
+  return { read: asked, failed, fetched, left, why: !left ? "" : cut && !q.left() ? `một địa chỉ có hơn ${QUERY_GUARD} bộ lọc / phân trang` : !time() ? "hết giờ" : fetched >= limit || asked.size >= limit * 4 ? `chạm chốt ${limit} trang` : "" };
+}
+// The title a table is saved under. Some sites fill <title> with the page heading twice for search engines
+// ("X Manufacturer,X supplier", keypower.com): there the heading alone is the title.
+export function pageTitle(html) {
+  const t = decode((html.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [, ""])[1]).replace(/\s+/g, " ").trim();
+  const twice = t.match(/^(.+?) Manufacturer,\s*(.+?) supplier$/i);
+  if (!twice || twice[1].trim() !== twice[2].trim()) return t.slice(0, 200);
+  const h1 = decode((html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i) || [, ""])[1].replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
+  return (h1 || twice[1].trim()).slice(0, 200);
+}
 const isNumCell = (c) => /\d/.test(c) && c.replace(/[\d.,~\-–/()%\s]|kva|kw|v|hz|rpm|l\/h|mm|kg|db|a\b/gi, "").length <= 3;
 // A machine row: its first cell with text is a model code (letters and digits) and at least two cells are plain numbers
 // ("| BF-V770-T2 | 770 | 700 | VOLVO | TWD1645GE | …"). A title line has no two plain numbers ("| Model | 50Hz | 60Hz").
@@ -306,8 +437,12 @@ export function tablesOf(text) {
   // them about power). Kept as a table without header, one line per spec, exactly as on the page.
   if (!out.length) {
     const LABEL = /^(\|\s*)?(model|genset model|prime|standby|rated|continuous|output|power|engine|engine model|engine brand|alternator|alternator model|generator|voltage|frequency|speed|rpm|phase|current|fuel|consumption|cylinder|displacement|bore|governor|cooling|controller|dimension|size|weight|noise|tank|emission|starting|insulation|protection|机组型号|常用功率|备用功率|额定功率|柴油机|发动机|发电机|电压|频率|转速|油耗|尺寸|重量|噪音)[^|:：]{0,40}(\||:|：)/i;
-    const spec = lines.filter((l) => LABEL.test(l) && /\d/.test(l) && l.length < 200);
-    if (spec.length >= 4 && spec.filter((l) => POWER.test(l)).length >= 2) out.push({ header: [], rows: [...new Set(spec)], sheet: true });
+    const sheet = (ls) => { const k = ls.filter((l) => LABEL.test(l) && /\d/.test(l) && l.length < 200); return k.length >= 4 && k.filter((l) => POWER.test(l)).length >= 2 ? k : null; };
+    // Under "Related Products" the page repeats the spec lines of OTHER models (keypower.com: 8 lines of its own, then 8
+    // more sets). When the lines above that heading are a sheet by themselves, only they are this page's model.
+    const rel = lines.findIndex((l) => /^related products?:?$/i.test(l.trim()));
+    const spec = (rel > 0 && sheet(lines.slice(0, rel))) || sheet(lines);
+    if (spec) out.push({ header: [], rows: [...new Set(spec)], sheet: true });
   }
   return [...out, ...cut];
 }
@@ -320,16 +455,17 @@ export function carryOver(old, failed, found, n, read) {
   for (const t of old) {
     if (!lost.has(bare(t.url)) || have.has(bare(t.url))) continue;
     if (!numbered.has(t.n)) {
-      const body = n <= 999 ? read(t.n) : null;
+      const body = read(t.n);
       // The file of that number must be this page's own (numbers are given again on every crawl).
       numbered.set(t.n, body && bare(body.split("\n", 1)[0].replace(/^URL:\s*/, "")) === bare(t.url) ? n : null);
-      if (numbered.get(t.n)) out.pages.push({ n: n++, body });
+      if (numbered.get(t.n)) { out.pages.push({ n, body }); n = nextPageNo(n); }
     }
     if (numbered.get(t.n)) out.found.push({ ...t, n: numbered.get(t.n) });
   }
   return out;
 }
 
+const SOFT_MS = (Number(process.env.CRAWL_SUPPLIER_MIN) || 90) * 60e3;
 async function crawl(id, stop = {}) {
   const rec = JSON.parse(fs.readFileSync(path.join(ROOT, "cn", `${id}.json`), "utf8"));
   if (!rec.website) return { id, pages: 0, rows: 0 };
@@ -337,57 +473,57 @@ async function crawl(id, stop = {}) {
   // lines as the last one (a site that is down or blocks the crawler never wipes what was found before).
   // A company with a second website (otherWebsites: hichaipower.com of kaihua-genset) has each site crawled in turn,
   // each with its own page budget.
-  const seen = new Set(), found = [], pages = [], failed = []; let fetched = 0, n = 101;
+  const found = [], pages = [], failed = [], asked = new Set(), hosts = new Set(), left = []; let fetched = 0, n = 101, refused = null;
+  const specFile = path.join(ROOT, "specs", `${id}.json`), dir = path.join(ROOT, "sources", id);
+  const old = fs.existsSync(specFile) ? JSON.parse(fs.readFileSync(specFile, "utf8")) : [], oldUrls = [...new Set(old.map((t) => t.url))];
+  const deadline = Date.now() + SOFT_MS;
+  const list = URLS ? fs.readFileSync(URLS, "utf8").split(/\r?\n/).map((l) => l.trim()).filter(Boolean) : null;
   for (const site of websitesOf(rec)) {
-  const host = new URL(site).hostname.replace(/^www\.|^m\./, "");
-  const queue = [...rec.sources.filter((s) => s.n < 101).map((s) => s.url).filter((u) => { try { return new URL(u).hostname.replace(/^www\.|^m\./, "") === host; } catch { return false; } }), site];
-  let lang = null, read = 0;
-  while (queue.length && read < MAX && !stop.done) {
-    const u = queue.shift().replace(/\/$/, "");
-    if (seen.has(u)) continue; seen.add(u);
-    let page; try { page = await get(u); fetched++; read++; } catch (e) { if (!/^HTTP (404|410)\b/.test(e.message)) failed.push(u); if (process.env.DEBUG) console.log("  x", u, e.message); continue; }
-    if (process.env.DEBUG) console.log("  +", u);
-    // The home page answered in another language (/vi/ for a visit from Vietnam): that language is followed too.
-    if (u === site.replace(/\/$/, "")) lang = (new URL(page.url).pathname.match(/^\/([a-z]{2})(\/|$)/) || [])[1] || null;
-    const text = htmlToText(page.html);
-    const tables = tablesOf(text);
-    if (tables.length && tables.reduce((a, t) => a + t.rows.length, 0) >= 2 && n <= 999) {
-      const title = (page.html.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [, ""])[1].replace(/\s+/g, " ").trim().slice(0, 200);
+    const host = hostOf(site);
+    hosts.add(host);
+    const starts = list ? list.filter((u) => hostOf(u) === host) : [...rec.sources.filter((s) => s.n < 101).map((s) => s.url).filter((u) => hostOf(u) === host), site];
+    const r = await readSite({ site, starts, max: MAX, extra: oldUrls, stop, follow: !list, delay: DELAY, deadline, onPage: (page) => {
+      const text = htmlToText(page.html), tables = tablesOf(text);
+      if (!tables.length || tables.reduce((a, t) => a + t.rows.length, 0) < 2) return;
+      const title = pageTitle(page.html);
       pages.push({ n, body: `URL: ${page.url}\nAccessed: ${new Date().toISOString().slice(0, 10)}\n\n${text}\n` });
-      for (const t of tables) { delete t.sheet; found.push({ n, url: page.url, title: decode(title), ...t }); }
-      n++;
-    }
-    for (const l of linksOf(page.html, page.url, host, lang)) if (!seen.has(l.replace(/\/$/, ""))) (STRONG.test(l) ? queue.unshift(l) : MODELISH.test(l) ? queue.splice(Math.min(queue.length, 20), 0, l) : queue.push(l));
-  }
+      for (const t of tables) { delete t.sheet; found.push({ n, url: page.url, title, ...t }); }
+      n = nextPageNo(n);
+    } });
+    fetched += r.fetched; failed.push(...r.failed); for (const u of r.read) asked.add(u);
+    refused ||= r.refused;
+    if (r.left) left.push({ site, n: r.left, why: r.why });
   }
   // Past its time limit: this supplier was reported as keeping its old tables, so nothing is written.
   if (stop.done) return { id, fetched, pages: 0, rows: 0 };
-  const specFile = path.join(ROOT, "specs", `${id}.json`), dir = path.join(ROOT, "sources", id);
-  const old = fs.existsSync(specFile) ? JSON.parse(fs.readFileSync(specFile, "utf8")) : [];
-  // A page that did not answer this time keeps its tables, even when other pages make up the number of lines.
-  const back = carryOver(old, failed, found, n, (m) => { const f = path.join(dir, `${m}.md`); return fs.existsSync(f) ? fs.readFileSync(f, "utf8") : null; });
+  // A page that did not answer this time keeps its tables, even when other pages make up the number of lines. So does a
+  // page of the same site this crawl did not come to: past the page budget is not gone.
+  const unread = oldUrls.filter((u) => hosts.has(hostOf(u)) && !asked.has(bareUrl(u)));
+  const back = carryOver(old, [...failed, ...unread], found, n, (m) => { const f = path.join(dir, `${m}.md`); return fs.existsSync(f) ? fs.readFileSync(f, "utf8") : null; });
   found.push(...back.found); pages.push(...back.pages);
   const rows = found.reduce((a, t) => a + t.rows.length, 0);
   const oldRows = old.reduce((a, t) => a + t.rows.length, 0);
-  if (rows < oldRows || (!rows && !oldRows && fs.existsSync(specFile))) return { id, fetched, pages: pages.length, rows, kept: oldRows };
-  for (const f of fs.existsSync(dir) ? fs.readdirSync(dir) : []) if (/^\d{3}\.md$/.test(f)) fs.rmSync(path.join(dir, f));
+  const more = { left, refused, carried: back.pages.length };
+  if ((rows < oldRows && !(FORCE && only.length)) || (!rows && !oldRows && fs.existsSync(specFile))) return { id, fetched, pages: pages.length, rows, kept: oldRows, ...more };
+  for (const f of fs.existsSync(dir) ? fs.readdirSync(dir) : []) if (isPageNo(fileNo(f))) fs.rmSync(path.join(dir, f));
   if (pages.length) fs.mkdirSync(dir, { recursive: true });
   for (const p of pages) fs.writeFileSync(path.join(dir, `${p.n}.md`), p.body, "utf8");
   fs.mkdirSync(path.join(ROOT, "specs"), { recursive: true });
   fs.writeFileSync(specFile, JSON.stringify(found, null, 1) + "\n", "utf8");
-  return { id, fetched, pages: pages.length, rows };
+  return { id, fetched, pages: pages.length, rows, ...more };
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const ids = only.length ? only : fs.readdirSync(path.join(ROOT, "cn")).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5));
   // A site can hold a page (or Chromium) for hours (2026-11-09: the render pass of crawl/g7-2026-11 ran past 2 h): each
-  // supplier gets CRAWL_SUPPLIER_MIN minutes (default 20), then the worker moves on and the supplier keeps its old
-  // tables. Each supplier writes its specs/<id>.json as soon as it is done, so a run stopped from outside (the workflow's
+  // supplier gets CRAWL_SUPPLIER_MIN minutes (default 90), then what it read is written and the links left over are
+  // reported; a page that hangs past 5 minutes more makes the worker move on, and the supplier keeps its old tables. Each supplier writes its specs/<id>.json as soon as it is done, so a run stopped from outside (the workflow's
   // `timeout`) still leaves the suppliers done before it for merge-specs.mjs.
-  const PER_MS = (Number(process.env.CRAWL_SUPPLIER_MIN) || 20) * 60e3;
+  const PER_MS = SOFT_MS + 5 * 60e3;
+  if (URLS && only.length !== 1) { console.error("--urls cần đúng một nhà cung cấp"); process.exit(2); }
   const limit = (p, ms, what, stop) => { let t; return Promise.race([p, new Promise((_, no) => { t = setTimeout(() => { stop.done = true; no(new Error(what)); }, ms); })]).finally(() => clearTimeout(t)); };
   let next = 0;
-  const work = async () => { while (next < ids.length) { const id = ids[next++], stop = {}; try { const r = await limit(crawl(id, stop), PER_MS, `quá ${PER_MS / 60e3} phút, bỏ qua (giữ bảng cũ)`, stop); console.log(`${r.id}: ${r.fetched ?? 0} trang đọc, ${r.pages} trang có bảng, ${r.rows} dòng${r.kept != null ? ` (ít hơn lần trước, giữ ${r.kept} dòng cũ)` : ""}`); } catch (e) { console.log(`${id}: lỗi ${e.message}`); } } };
+  const work = async () => { while (next < ids.length) { const id = ids[next++], stop = {}; try { const r = await limit(crawl(id, stop), PER_MS, `quá ${PER_MS / 60e3} phút, bỏ qua (giữ bảng cũ)`, stop); console.log(`${r.id}: ${r.fetched ?? 0} trang đọc, ${r.pages} trang có bảng, ${r.rows} dòng${r.kept != null ? ` (ít hơn lần trước, giữ ${r.kept} dòng cũ)` : ""}${r.carried ? `, giữ ${r.carried} trang cũ chưa đọc lại` : ""}${(r.left || []).map((x) => `, CÒN ${x.n} link chưa đọc ở ${x.site} (${x.why || "dừng giữa chừng"})`).join("")}${r.refused ? `, DỪNG vì trang từ chối: ${r.refused}` : ""}`); } catch (e) { console.log(`${id}: lỗi ${e.message}`); } } };
   await Promise.all(Array.from({ length: RENDER ? 4 : 6 }, work));
   // Closing Chromium has hung before: a minute at most, then the process ends anyway (a crawl still running after its
   // time limit would otherwise keep it alive).

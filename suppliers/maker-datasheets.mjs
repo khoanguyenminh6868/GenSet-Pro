@@ -13,7 +13,7 @@ import { execFileSync } from "node:child_process";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { pdfText } from "./crawl-datasheets.mjs";
 import { brochureRatings } from "./brochure-ratings.mjs";
-import { htmlToText, tablesOf } from "./crawl-specs.mjs";
+import { htmlToText, tablesOf, isSheetNo, nextSheetNo } from "./crawl-specs.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 await import(pathToFileURL(path.join(ROOT, "..", "web", "catalog.js")).href);
@@ -187,7 +187,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const dir = path.join(ROOT, "sources", id), out = path.join(ROOT, "datasheets", `${id}.json`);
   fs.mkdirSync(dir, { recursive: true });
   const found = fs.existsSync(out) ? JSON.parse(fs.readFileSync(out, "utf8")) : [];
-  let n = Math.max(1000, ...fs.readdirSync(dir).map((f) => parseInt(f, 10)).filter((x) => x >= 1001 && x < 2000)) + 1;
+  let n = nextSheetNo(Math.max(1000, ...fs.readdirSync(dir).map((f) => parseInt(f, 10)).filter(isSheetNo)));
   if (html) for (let i = 1; i < urls.length; i += 2) {
     const [url, file] = [urls[i], urls[i + 1]];
     if (found.some((t) => t.url === url)) { console.log("đã có", url); continue; }
@@ -198,7 +198,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     fs.writeFileSync(path.join(dir, `${n}.md`), `URL: ${d.url}\nAccessed: ${d.accessed}\n\n# ${title}\n\n${table.join("\n")}\n`, "utf8");
     for (const t of sheets) found.push({ n, url: d.url, title: t.title, from: url, header: t.header, rows: t.rows });
     console.log("+", n, title, sheets.length, "bảng", rows, "dòng");
-    n++;
+    n = nextSheetNo(n);
   }
   for (const url of html ? [] : urls) {
     if (found.some((t) => t.url === url)) { console.log("đã có", url); continue; }
@@ -216,7 +216,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     fs.writeFileSync(path.join(dir, `${n}.md`), `URL: ${stable}\nAccessed: ${new Date().toISOString().slice(0, 10)}\n\n${d.text}\n`, "utf8");
     found.push({ n, url: stable, title: `Datasheet: ${title}`, from: url, header: [], rows: isCtl || title.length < 8 ? rows : [title, ...rows] });
     console.log("+", n, title, rows.length, "dòng");
-    n++;
+    n = nextSheetNo(n);
   }
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, JSON.stringify(found, null, 1) + "\n", "utf8");

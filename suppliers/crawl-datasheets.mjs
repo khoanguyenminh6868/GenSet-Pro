@@ -1,4 +1,4 @@
-// Reads the datasheets linked from the product pages: node suppliers/crawl-datasheets.mjs [id ...] [--max 40] [--render]
+// Reads the datasheets linked from the product pages: node suppliers/crawl-datasheets.mjs [id ...] [--max <links>] [--render]
 // For each page with a spec table (specs/<id>.json) it follows the links that are a datasheet: a PDF, or a link
 // named "Datasheet", "Detail data", "Technical data"... on the same site. Each datasheet is saved as
 // sources/<id>/<n>.md (n from 1001, so crawl-specs.mjs never removes it) and its spec lines go to
@@ -13,13 +13,14 @@ import path from "node:path";
 import os from "node:os";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { get, htmlToText, tablesOf, closeBrowser } from "./crawl-specs.mjs";
+import { get, htmlToText, tablesOf, closeBrowser, isSheetNo, nextSheetNo, fileNo } from "./crawl-specs.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 await import(pathToFileURL(path.join(ROOT, "..", "web", "catalog.js")).href);
 const C = globalThis.GenbidCatalog;
 const args = process.argv.slice(2);
-const MAX = Number(args[args.indexOf("--max") + 1]) || 40;
+// No limit by default (Khoa 12/12/2026); --max for a trial, and then the links left over are reported.
+const MAX = (args.includes("--max") && Number(args[args.indexOf("--max") + 1])) || Infinity;
 const only = args.filter((a, i) => !a.startsWith("--") && args[i - 1] !== "--max");
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36";
 const FIRST = 1001;
@@ -118,12 +119,12 @@ async function crawl(id) {
   const hostOf = (u) => new URL(u).hostname.replace(/^www\.|^m\./, "");
   const pages = [...new Set(JSON.parse(fs.readFileSync(specFile, "utf8")).map((t) => t.url))];
   const seen = new Set(), found = [], saved = [];
-  let n = FIRST, read = 0, tried = 0, failed = 0;
+  let n = FIRST, read = 0, tried = 0, failed = 0, left = 0;
   for (const page of pages) {
-    if (tried >= MAX) break;
     let html; try { ({ html } = await get(page)); read++; } catch { failed++; continue; }
     for (const link of datasheetLinks(html, page, hostOf(page))) {
-      if (seen.has(link.url) || tried >= MAX || n > 9999) continue;
+      if (seen.has(link.url) ) continue;
+      if (tried >= MAX) { left++; continue; }
       seen.add(link.url); tried++;
       let d; try { d = await download(link.url); } catch (e) { failed++; if (process.env.DEBUG) console.log("  x", link.url, e.message); continue; }
       // A PDF with (almost) no text is a scan: listed in datasheets/_scans.json for OCR (ocr-specs.mjs), not read here.
@@ -137,7 +138,7 @@ async function crawl(id) {
       for (const t of tables) found.push({ n, url: d.url, title, from: page, header: t.header, rows: t.rows });
       if (sheet.length) found.push({ n, url: d.url, title, from: page, header: [], rows: sheet });
       if (process.env.DEBUG) console.log("  +", n, d.url, tables.length, sheet.length);
-      n++;
+      n = nextSheetNo(n);
     }
   }
   const rows = found.reduce((a, t) => a + t.rows.length, 0);
@@ -147,7 +148,7 @@ async function crawl(id) {
   if (rows < oldRows || !rows) return { id, read, tried, failed, sheets: saved.length, rows, kept: oldRows || null };
   const dir = path.join(ROOT, "sources", id);
   // Only the datasheets (1001–1999): internet finds (2001+), controller pages (3001+) and OCR (4001+) stay (2026-11-04).
-  for (const f of fs.existsSync(dir) ? fs.readdirSync(dir) : []) if (/^1\d{3}\.md$/.test(f)) fs.rmSync(path.join(dir, f));
+  for (const f of fs.existsSync(dir) ? fs.readdirSync(dir) : []) if (isSheetNo(fileNo(f))) fs.rmSync(path.join(dir, f));
   fs.mkdirSync(dir, { recursive: true });
   for (const p of saved) fs.writeFileSync(path.join(dir, `${p.n}.md`), p.body, "utf8");
   fs.mkdirSync(path.dirname(outFile), { recursive: true });
