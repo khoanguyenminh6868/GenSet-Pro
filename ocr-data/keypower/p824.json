@@ -1,0 +1,1106 @@
+{
+ "id": "p824",
+ "url": "https://www.keypower.com/kpx-f214p-60hz-171kw-214kva-fawde-engine-ca6dl1-27d-diesel-generator_p824.html",
+ "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-F214P%EF%BC%88CA6DL1-27D).pdf",
+ "pdfBytes": 3042348,
+ "pdfSha256": "c0c5b03e8175b4c04b22c9e90a0677fe2d20600d0cd66159252630529223e841",
+ "readAt": "2026-12-12T07:41:23.888Z",
+ "web": {
+  "model": "KPX-F214P",
+  "prime": "171/214",
+  "standby": "188/235",
+  "hz": "60",
+  "fuel": "48.1",
+  "engine": "CA6DL1-27D",
+  "ip": "IP23",
+  "title": "KPX-F214P 60Hz 171kW 214kVA  FAWDE Engine CA6DL1-27D Diesel Generator Manufacturer,KPX-F214P 60Hz 171kW 214kVA  FAWDE Engine CA6DL1-27D Diesel Generator supplier"
+ },
+ "sheet": {
+  "fields": {
+   "model": [
+    "KPX-F214P"
+   ],
+   "power": [
+    "171/214",
+    "188/235"
+   ],
+   "rpm": [
+    "1800"
+   ],
+   "volt": [
+    "220~415"
+   ],
+   "hz": [
+    "60"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    "48.1"
+   ],
+   "length": [
+    "2500",
+    "3310"
+   ],
+   "width": [
+    "980",
+    "1180"
+   ],
+   "height": [
+    "1550",
+    "1800"
+   ],
+   "weight": [
+    "2100",
+    "2600"
+   ],
+   "tank": [
+    "410",
+    "410"
+   ],
+   "engine": [
+    null
+   ],
+   "cyl": [
+    "6"
+   ],
+   "layout": [
+    "Vertical in-line"
+   ],
+   "cycle": [
+    "Four stroke"
+   ],
+   "asp": [
+    null
+   ],
+   "bore": [
+    "110 x 135 mm"
+   ],
+   "disp": [
+    null
+   ],
+   "compr": [
+    "17.5:1"
+   ],
+   "engPrime": [
+    null
+   ],
+   "engStandby": [
+    null
+   ],
+   "gov": [
+    null
+   ],
+   "oil": [
+    "28 L"
+   ],
+   "coolant": [
+    "10L"
+   ],
+   "start": [
+    "Electrical"
+   ],
+   "fuelEsp": [
+    "52.612 L/H"
+   ],
+   "fuel100": [
+    null
+   ],
+   "fuel75": [
+    "35.616 L/H"
+   ],
+   "fuel50": [
+    "24.776 L/H"
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "insul": [
+    "H"
+   ],
+   "ip": [
+    null
+   ]
+  },
+  "bad": {
+   "engine": "không đủ phiếu: \"CABDL1-27D\" \"CA6DL1-27D\"",
+   "asp": "không đủ phiếu: \"TC\"",
+   "disp": "không đủ phiếu: \"7.7 \\.\" \"Z7 \\\" \"7.7L\" \"77 L\" \"ZZ L\" \"2.7L\"",
+   "engPrime": "không đủ phiếu: \"195/1800 (kW /rpm)\" \"1985/1800 (kW /rpm)\" \"1985/1800 (kW/rpm)\" \"195/1800 (KW /rpm)\"",
+   "engStandby": "không đủ phiếu: \"2115/1800 (kW /rpm)\" \"215/1800 (kW /rpm)\" \"215/1800 (kW/rpm)\" \"215/1800 (KW/rpm)\" \"2155/1800 (kW /rpm)]\"",
+   "gov": "không đủ phiếu: \"E\"",
+   "fuel100": "không đủ phiếu: \"47.259 L/H\" \"47.258 L/H\"",
+   "ip": "không đủ phiếu: \"P23\" \"P,23\" \"m23\" \"Is_,23\""
+  },
+  "raw": {
+   "model": [
+    [
+     "KPX-F214P",
+     "KPX-F214P",
+     "KPX-F214P",
+     "KPX-F214P",
+     "KPX-F214P",
+     "KPX-F214P"
+    ]
+   ],
+   "power": [
+    [
+     "171/214",
+     "171/214",
+     "171/214",
+     "171/214",
+     "171/214",
+     "171/214"
+    ],
+    [
+     "188/235",
+     "188/235",
+     "188/235",
+     "188/235",
+     "188/235",
+     "188/235"
+    ]
+   ],
+   "rpm": [
+    [
+     "1800",
+     "1800",
+     "1800",
+     "1800",
+     "1800",
+     "1800"
+    ]
+   ],
+   "volt": [
+    [
+     "220~415",
+     "220~415",
+     "220~415",
+     "220~415",
+     "220~415",
+     "220~415"
+    ]
+   ],
+   "hz": [
+    [
+     "60",
+     "60",
+     "60",
+     "60",
+     "60",
+     "60"
+    ]
+   ],
+   "phase": [
+    [
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH"
+    ]
+   ],
+   "pf": [
+    [
+     "0.8",
+     "0.8",
+     "0.8",
+     "0.8",
+     "0.8",
+     "0.8"
+    ]
+   ],
+   "fuel": [
+    [
+     "48.1",
+     "48.1",
+     "48.1",
+     "48.1",
+     "48.1",
+     "48.1"
+    ]
+   ],
+   "length": [
+    [
+     "2500",
+     "2500",
+     "2500",
+     "2500",
+     "2500",
+     "2500"
+    ],
+    [
+     "3310",
+     "3310",
+     "3310",
+     "3310",
+     "3310",
+     "3310"
+    ]
+   ],
+   "width": [
+    [
+     "980",
+     "980",
+     "980",
+     "980",
+     "980",
+     "980"
+    ],
+    [
+     "1180",
+     "1180",
+     "1180",
+     "1180",
+     "1180",
+     "1180"
+    ]
+   ],
+   "height": [
+    [
+     "1550",
+     "1550",
+     "15650",
+     "1550",
+     "1550",
+     "1550"
+    ],
+    [
+     "1800",
+     "1800",
+     "1800",
+     "1800",
+     "1800",
+     "1800"
+    ]
+   ],
+   "weight": [
+    [
+     "2100",
+     "2100",
+     "2100",
+     "2100",
+     "2100",
+     "2100"
+    ],
+    [
+     "2600",
+     "2600",
+     "2600",
+     "2600",
+     "2600",
+     "2600"
+    ]
+   ],
+   "tank": [
+    [
+     "410",
+     "410",
+     "410",
+     "410",
+     "410",
+     "410"
+    ],
+    [
+     "410",
+     "410",
+     "410",
+     "410",
+     "410",
+     "410"
+    ]
+   ],
+   "engine": [
+    [
+     "CABDL1-27D",
+     "CABDL1-27D",
+     "CA6DL1-27D",
+     "CABDL1-27D",
+     "CA6DL1-27D",
+     "CABDL1-27D"
+    ]
+   ],
+   "cyl": [
+    [
+     "5]",
+     "6",
+     "6",
+     "6",
+     "6",
+     "6"
+    ]
+   ],
+   "layout": [
+    [
+     "Vertical in-line",
+     "Vertical in-line",
+     "Vertical inine",
+     "Vertical in-line",
+     "Vertical in-line",
+     "Vertical in-line"
+    ]
+   ],
+   "cycle": [
+    [
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke"
+    ]
+   ],
+   "asp": [
+    [
+     "TC",
+     "TC",
+     "TC",
+     "TC",
+     "TC",
+     "TC"
+    ]
+   ],
+   "bore": [
+    [
+     "110 x 135 mm",
+     "110 x 135 mm",
+     "110 x 135 mm",
+     "110 x 135 mm",
+     "110 x 135 mm",
+     "110 x 135 mm"
+    ]
+   ],
+   "disp": [
+    [
+     "7.7 \\.",
+     "Z7 \\",
+     "7.7L",
+     "77 L",
+     "ZZ L",
+     "2.7L"
+    ]
+   ],
+   "compr": [
+    [
+     "17.511",
+     "17.51",
+     "17.5.1",
+     "17.5:1",
+     "17.5:1",
+     "17.5.1"
+    ]
+   ],
+   "engPrime": [
+    [
+     "195/1800 (kW /rpm)",
+     "1985/1800 (kW /rpm)",
+     "1985/1800 (kW/rpm)",
+     "1985/1800 (kW /rpm)",
+     "195/1800 (KW /rpm)",
+     "195/1800 (kW /rpm)"
+    ]
+   ],
+   "engStandby": [
+    [
+     "2115/1800 (kW /rpm)",
+     "215/1800 (kW /rpm)",
+     "215/1800 (kW/rpm)",
+     "2115/1800 (kW /rpm)",
+     "215/1800 (KW/rpm)",
+     "2155/1800 (kW /rpm)]"
+    ]
+   ],
+   "gov": [
+    [
+     "E",
+     "E",
+     "E",
+     "E",
+     "E",
+     "E"
+    ]
+   ],
+   "oil": [
+    [
+     "28 L",
+     "es L",
+     "esl",
+     "28 L",
+     "28L",
+     "28 L"
+    ]
+   ],
+   "coolant": [
+    [
+     "10L",
+     "10L",
+     "10L",
+     "10L",
+     "10L",
+     "10L"
+    ]
+   ],
+   "start": [
+    [
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical"
+    ]
+   ],
+   "fuelEsp": [
+    [
+     "52.612 L/H",
+     "52.612 L/H",
+     "52.612 L/H",
+     "52.612 L/H",
+     "52.612 L/H",
+     "52.612 L/H"
+    ]
+   ],
+   "fuel100": [
+    [
+     "47.259 L/H",
+     "47.258 L/H",
+     "47.258 L/H",
+     "47.258 L/H",
+     "47.259 L/H",
+     "47.259 L/H"
+    ]
+   ],
+   "fuel75": [
+    [
+     "35.616 L/H",
+     "35.616 L/H",
+     "35.616 L/H",
+     "35.616 L/H",
+     "35.616 L/H",
+     "35.616 L/H"
+    ]
+   ],
+   "fuel50": [
+    [
+     "24.776 L/H",
+     "24.776 L/H",
+     "24.776 L/H",
+     "24.776 L/H",
+     "24.776 L/H",
+     "24.776 L/H"
+    ]
+   ],
+   "excit": [
+    [
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited"
+    ]
+   ],
+   "insul": [
+    [
+     "H",
+     "H",
+     "H",
+     "H",
+     "H",
+     "H"
+    ]
+   ],
+   "ip": [
+    [
+     "P23",
+     "P,23",
+     "P23",
+     "P23",
+     "m23",
+     "Is_,23"
+    ]
+   ]
+  },
+  "boxes": {
+   "model": [
+    [
+     1,
+     1967,
+     392,
+     2370,
+     540
+    ]
+   ],
+   "power": [
+    [
+     1,
+     1967,
+     679,
+     2168,
+     796
+    ],
+    [
+     1,
+     2173,
+     679,
+     2372,
+     796
+    ]
+   ],
+   "rpm": [
+    [
+     1,
+     1967,
+     803,
+     2372,
+     926
+    ]
+   ],
+   "volt": [
+    [
+     1,
+     1967,
+     933,
+     2372,
+     1050
+    ]
+   ],
+   "hz": [
+    [
+     1,
+     1967,
+     1057,
+     2372,
+     1178
+    ]
+   ],
+   "phase": [
+    [
+     1,
+     1967,
+     1187,
+     2372,
+     1304
+    ]
+   ],
+   "pf": [
+    [
+     1,
+     1967,
+     1311,
+     2372,
+     1431
+    ]
+   ],
+   "fuel": [
+    [
+     1,
+     1967,
+     1438,
+     2372,
+     1558
+    ]
+   ],
+   "length": [
+    [
+     1,
+     1827,
+     2545,
+     2036,
+     2651
+    ],
+    [
+     1,
+     2082,
+     2545,
+     2373,
+     2651
+    ]
+   ],
+   "width": [
+    [
+     1,
+     1827,
+     2658,
+     2036,
+     2766
+    ],
+    [
+     1,
+     2082,
+     2658,
+     2373,
+     2766
+    ]
+   ],
+   "height": [
+    [
+     1,
+     1827,
+     2773,
+     2036,
+     2880
+    ],
+    [
+     1,
+     2082,
+     2773,
+     2373,
+     2880
+    ]
+   ],
+   "weight": [
+    [
+     1,
+     1827,
+     2887,
+     2036,
+     2994
+    ],
+    [
+     1,
+     2082,
+     2887,
+     2373,
+     2994
+    ]
+   ],
+   "tank": [
+    [
+     1,
+     1827,
+     3001,
+     2036,
+     3108
+    ],
+    [
+     1,
+     2082,
+     3001,
+     2373,
+     3108
+    ]
+   ],
+   "engine": [
+    [
+     2,
+     696,
+     581,
+     1185,
+     658
+    ]
+   ],
+   "cyl": [
+    [
+     2,
+     696,
+     667,
+     1185,
+     742
+    ]
+   ],
+   "layout": [
+    [
+     2,
+     696,
+     751,
+     1185,
+     825
+    ]
+   ],
+   "cycle": [
+    [
+     2,
+     696,
+     834,
+     1185,
+     908
+    ]
+   ],
+   "asp": [
+    [
+     2,
+     696,
+     915,
+     1185,
+     994
+    ]
+   ],
+   "bore": [
+    [
+     2,
+     696,
+     1003,
+     1185,
+     1078
+    ]
+   ],
+   "disp": [
+    [
+     2,
+     696,
+     1087,
+     1185,
+     1165
+    ]
+   ],
+   "compr": [
+    [
+     2,
+     696,
+     1172,
+     1185,
+     1247
+    ]
+   ],
+   "engPrime": [
+    [
+     2,
+     696,
+     1254,
+     1185,
+     1332
+    ]
+   ],
+   "engStandby": [
+    [
+     2,
+     696,
+     1339,
+     1185,
+     1413
+    ]
+   ],
+   "gov": [
+    [
+     2,
+     696,
+     1422,
+     1185,
+     1500
+    ]
+   ],
+   "oil": [
+    [
+     2,
+     1881,
+     581,
+     2376,
+     658
+    ]
+   ],
+   "coolant": [
+    [
+     2,
+     1881,
+     667,
+     2376,
+     742
+    ]
+   ],
+   "start": [
+    [
+     2,
+     1881,
+     834,
+     2376,
+     908
+    ]
+   ],
+   "fuelEsp": [
+    [
+     2,
+     1881,
+     1339,
+     2376,
+     1413
+    ]
+   ],
+   "fuel100": [
+    [
+     2,
+     1881,
+     1422,
+     2376,
+     1500
+    ]
+   ],
+   "fuel75": [
+    [
+     2,
+     1881,
+     1507,
+     2376,
+     1583
+    ]
+   ],
+   "fuel50": [
+    [
+     2,
+     1881,
+     1592,
+     2376,
+     1666
+    ]
+   ],
+   "excit": [
+    [
+     2,
+     696,
+     2494,
+     1185,
+     2573
+    ]
+   ],
+   "insul": [
+    [
+     2,
+     1884,
+     2580,
+     2376,
+     2654
+    ]
+   ],
+   "ip": [
+    [
+     2,
+     1884,
+     2661,
+     2376,
+     2738
+    ]
+   ]
+  },
+  "grid": {
+   "0": {
+    "bands": 1,
+    "lines": [
+     0.7918
+    ],
+    "left": 0.522,
+    "right": 0.9557,
+    "labels": [
+     "GENERATOR MODEL"
+    ]
+   },
+   "1": {
+    "bands": 12,
+    "lines": [
+     0.5625,
+     0.7197,
+     0.7918
+    ],
+    "left": 0.5349,
+    "right": 0.9565,
+    "labels": [
+     "Generator specifications",
+     "Power",
+     "Rated speed",
+     "Available voltages",
+     "Frequency",
+     "Phase",
+     "Power factor",
+     "Fuel cons 100%",
+     "Starting power",
+     "Recommended battery",
+     "Number of batteries",
+     "Auxiliary voltage"
+    ]
+   },
+   "2": {
+    "bands": 5,
+    "lines": [],
+    "left": 0.5482,
+    "right": 0.9569,
+    "labels": [
+     "Length (L)",
+     "Width (W)",
+     "Height (H)",
+     "Dry weight",
+     "Fuel tank"
+    ]
+   },
+   "3": {
+    "bands": 13,
+    "lines": [
+     0.2795
+    ],
+    "left": 0.0435,
+    "right": 0.478,
+    "labels": [
+     "Engine model",
+     "Number of cylinders",
+     "Cylinder arrangement",
+     "Cycle",
+     "Aspiration",
+     "Bore x Stroke",
+     "Displacement",
+     "Compression ratio",
+     "Prime power/Speed",
+     "Standby power /Speed",
+     "Speed governor",
+     "Cooling system (open type)",
+     "Cooling system (silent type)"
+    ]
+   },
+   "4": {
+    "bands": 13,
+    "lines": [
+     0.7572
+    ],
+    "left": 0.5236,
+    "right": 0.9581,
+    "labels": [
+     "Total lubrication system capacity",
+     "Coolant capacity (with radiator)",
+     "Speed stability (%)",
+     "Start type",
+     "Maximum exhaust temperature",
+     "Exhaust gas flow",
+     "Maximum allowed back pressure",
+     "Intake air flow",
+     "Cooling air flow",
+     "Consumption @ 100% load ESP",
+     "Consumption @ 100% load PRP",
+     "Consumption @ 75% load PRP",
+     "Consumption @ 50% load PRP"
+    ]
+   },
+   "5": {
+    "bands": 3,
+    "lines": [
+     0.2795
+    ],
+    "left": 0.0435,
+    "right": 0.478,
+    "labels": [
+     "Exciter type",
+     "Power factor",
+     "Voltage adjust range"
+    ]
+   },
+   "6": {
+    "bands": 3,
+    "lines": [
+     0.7584
+    ],
+    "left": 0.5236,
+    "right": 0.9581,
+    "labels": [
+     "Voltage regulation NL-FL",
+     "Insulation grade",
+     "Protection grade"
+    ]
+   }
+  }
+ },
+ "judge": {
+  "ok": false,
+  "off": [
+   {
+    "key": "engine",
+    "sheet": null,
+    "web": "CA6DL1-27D",
+    "why": "không đủ phiếu: \"CABDL1-27D\" \"CA6DL1-27D\""
+   }
+  ],
+  "keep": {
+   "model": [
+    "KPX-F214P"
+   ],
+   "power": [
+    "171/214",
+    "188/235"
+   ],
+   "rpm": [
+    "1800"
+   ],
+   "volt": [
+    "220~415"
+   ],
+   "hz": [
+    "60"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    "48.1"
+   ],
+   "length": [
+    "2500",
+    "3310"
+   ],
+   "width": [
+    "980",
+    "1180"
+   ],
+   "height": [
+    "1550",
+    "1800"
+   ],
+   "weight": [
+    "2100",
+    "2600"
+   ],
+   "tank": [
+    "410",
+    "410"
+   ],
+   "layout": [
+    "Vertical in-line"
+   ],
+   "cycle": [
+    "Four stroke"
+   ],
+   "compr": [
+    "17.5:1"
+   ],
+   "oil": [
+    "28 L"
+   ],
+   "coolant": [
+    "10L"
+   ],
+   "start": [
+    "Electrical"
+   ],
+   "fuelEsp": [
+    "52.612 L/H"
+   ],
+   "fuel75": [
+    "35.616 L/H"
+   ],
+   "fuel50": [
+    "24.776 L/H"
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "insul": [
+    "H"
+   ]
+  },
+  "drop": {
+   "engine": "không đủ phiếu: \"CABDL1-27D\" \"CA6DL1-27D\"",
+   "asp": "không đủ phiếu: \"TC\"",
+   "disp": "không đủ phiếu: \"7.7 \\.\" \"Z7 \\\" \"7.7L\" \"77 L\" \"ZZ L\" \"2.7L\"",
+   "engPrime": "không đủ phiếu: \"195/1800 (kW /rpm)\" \"1985/1800 (kW /rpm)\" \"1985/1800 (kW/rpm)\" \"195/1800 (KW /rpm)\"",
+   "engStandby": "không đủ phiếu: \"2115/1800 (kW /rpm)\" \"215/1800 (kW /rpm)\" \"215/1800 (kW/rpm)\" \"215/1800 (KW/rpm)\" \"2155/1800 (kW /rpm)]\"",
+   "gov": "không đủ phiếu: \"E\"",
+   "fuel100": "không đủ phiếu: \"47.259 L/H\" \"47.258 L/H\"",
+   "ip": "không đủ phiếu: \"P23\" \"P,23\" \"m23\" \"Is_,23\"",
+   "bore": "thiếu một trong ba số nên không kiểm được",
+   "cyl": "thiếu một trong ba số nên không kiểm được"
+  },
+  "eye": []
+ }
+}
