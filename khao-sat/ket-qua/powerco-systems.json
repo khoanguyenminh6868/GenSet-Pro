@@ -1,0 +1,929 @@
+{
+ "id": "powerco-systems",
+ "at": "2026-12-12T14:42:02.340Z",
+ "sites": [
+  "https://generatorsets.co.uk/"
+ ],
+ "models": 11,
+ "have": {
+  "model": 11,
+  "power": 11
+ },
+ "perSite": [
+  {
+   "site": "https://generatorsets.co.uk/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 12,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 10,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/PowerCo-Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 752858
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/06/ISO-9001-cert.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 432396
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/06/COND-OF-SALE-27-09-10.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 101809
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/06/WARRANTY-STATEMENT.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 224400
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/10/Data-Sheet-PCS8P-PCS20P.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 207662
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/403A-11G1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 217775
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/TAL040.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3750004
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/ECP3-Family.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 7775210
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S0L1H.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1161550
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/403A-15G1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 244858
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S0L1-P.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1164007
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/403A-15G2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 244258
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/404A-22G1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 228565
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/ECP28-Family.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 8787641
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S0L2-G.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1174922
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/10/Data-Sheet-PCS30P-PCS60P.pdf30P-PCS60P.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/1103A-33G.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 276668
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/TAL042.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3896651
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S0L2-P.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1242062
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/10/Data-Sheet-PCS30P-PCS60P.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 223560
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/1103A-33TG1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 276670
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/ECP32-Family.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 9967636
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S1L2-N.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1240584
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/1103A-33TG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 276687
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/UCI224E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 406852
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/10/Data-Sheet-PCS65P-PCS100P.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 223587
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/1104A-44TG1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 718148
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/TAL044.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4168626
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/UCI224F.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 309219
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/1104A-44TG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 718257
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/UCI224G.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 253371
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/1104C-44TAG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 726851
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/ECP34-Family.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 10185520
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/UCI274C.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 362560
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/10/Data-Sheet-PCS135-PCS200P.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 208300
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/1106A-70TG1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 238461
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/UCI274E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 411703
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/1106A-70TAG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 238469
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/UCI274F.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 402550
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/1106A-70TAG3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 238714
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/ECO38-Family.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 9422951
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/UCI274G.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 396935
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/1106A-70TAG4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 238066
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/UCI274H.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 396453
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/10/Data-Sheet-PCS225P-PCS250P-1206.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 223040
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/1206A-E70TTAG2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 588086
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/TAL046.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3877993
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/UCDI274J.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 233103
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/1206A-E70TTAG3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 588094
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/UCDI274K.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 368573
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/10/Data-Sheet-PCS225P-PCS300P-1506.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 224219
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/1506A-E88TAG4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 240279
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S4L1D-D.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 802118
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/1506A-E88TAG5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 240024
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/10/Data-Sheet-PCS350P-PCS400P.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 207092
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/2206A-E13TAG2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 224491
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S4L1D-E.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1257152
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/2206A-E13TAG3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 224438
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/TAL0473.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3988818
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/ECO40-Family.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 9439146
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S4L1D-F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 855204
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/10/Data-Sheet-PCS450P-PCS500P.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 223134
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/2506A-E15TAG1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 234610
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S4L1D-G.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 828608
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/2506A-E15TAG2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 234297
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S5L1D-C.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1836874
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/10/Data-Sheet-PCS600P-PCS750P.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 207961
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/2806A-E18TAG1A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 239463
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S5L1D-E.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1816881
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/2806A-E18TAG2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 239228
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/2806A-E18TTAG4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 227826
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/TAL049.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3592093
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S5L1D-G.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1811231
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/2806A-E18TTAG5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 315999
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S5L1D-H.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1834803
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/10/Data-Sheet-PCS745P-PCS800P.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 194270
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/4006-23TAG2A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 247361
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/4006-23TAG3A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 247464
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/ECO43-Family.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 9101232
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S6L1D-C.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1455577
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/10/Data-Sheet-PCS910P-PCS1125P.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 194557
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/4008TAG2A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 238668
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S6L1D-E.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1499730
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/4008-30TAG3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 228665
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/LSA50.2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3978994
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S6L1D-F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1498769
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/10/Data-Sheet-PCS1250P-PCS1700P.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 199740
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/4012-46TWG2A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 243779
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S6L1D-G.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1517503
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/4012-46TWG3A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 241682
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S6L1D-H.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1508779
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/4012-46TAG2A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 365105
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/ECO46-Family.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 13776111
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S7L1D-C.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1378291
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/4012-46TAG3A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 225396
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/LSA52.3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 5003408
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S7L1D-E.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1417499
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/10/Data-Sheet-PCS1860P-PCS2500P.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 200220
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/4016-61TRG1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 219726
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S7L1D-F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1397357
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/4016-61TRG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 219893
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S7L1D-G.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1413831
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/4016-61TRG3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 219737
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S7L1D-H.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1420617
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/4016-61TRG3X.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 255331
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/S7L1D-J.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1411514
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/06/CGT-ISO9001-2008-Cert-2009.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 157007
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/06/Perkins-ISO-EXP-31.01.2011.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 392816
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/06/ISO-multi-site-Certificate-ISO-9001-14001-2008-2011.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 1429337
+  }
+ ],
+ "probes": 2,
+ "samples": [
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/06/COND-OF-SALE-27-09-10.pdf",
+   "kind": "to-may",
+   "from": "https://generatorsets.co.uk/",
+   "size": 101809,
+   "pages": 2,
+   "producer": "GPL Ghostscript 8.15",
+   "creator": "PScript5.dll Version 5.2.2",
+   "fonts": 6,
+   "chars": 12117,
+   "perPage": 6059,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "dimensions"
+   ],
+   "layout": {
+    "keys": [],
+    "producer": "GPL Ghostscript",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/10/Data-Sheet-PCS8P-PCS20P.pdf",
+   "kind": "to-may",
+   "from": "https://generatorsets.co.uk/datasheets/",
+   "size": 207662,
+   "pages": 3,
+   "producer": "GPL Ghostscript 8.15",
+   "creator": "PScript5.dll Version 5.2.2",
+   "fonts": 4,
+   "chars": 5899,
+   "perPage": 1966,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 2,
+   "fields": [
+    "noise",
+    "fuel_100",
+    "frequency",
+    "voltage",
+    "power",
+    "overload",
+    "dimensions",
+    "tank",
+    "battery",
+    "genset_type",
+    "standards",
+    "power_factor",
+    "phases"
+   ],
+   "layout": {
+    "keys": [
+     "noise",
+     "fuel",
+     "dims",
+     "cyl",
+     "disp",
+     "engType",
+     "cooling",
+     "bore",
+     "oil",
+     "coolant",
+     "compr",
+     "speed"
+    ],
+    "producer": "GPL Ghostscript",
+    "sig": "d8fb4da7"
+   }
+  },
+  {
+   "url": "https://generatorsets.co.uk/wp-content/uploads/2025/09/PowerCo-Brochure.pdf",
+   "kind": "catalogue",
+   "from": "https://generatorsets.co.uk/",
+   "size": 752858,
+   "pages": 9,
+   "producer": "Acrobat Distiller 5.0.5 (Windows)",
+   "creator": "QuarkXPress.: AdobePS 8.7.2 (104)",
+   "fonts": 7,
+   "chars": 6769,
+   "perPage": 752,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 3,
+   "fields": [
+    "power",
+    "frequency",
+    "genset_type",
+    "noise",
+    "voltage",
+    "power_factor",
+    "battery",
+    "tank"
+   ],
+   "layout": {
+    "keys": [
+     "start",
+     "noise",
+     "ip",
+     "compr",
+     "cooling",
+     "oil",
+     "cyl",
+     "pf",
+     "speed",
+     "gov",
+     "insul",
+     "asp"
+    ],
+    "producer": "Acrobat Distiller  (Windows)",
+    "sig": "331f7081"
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 12,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 2,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 3,
+ "done": true
+}

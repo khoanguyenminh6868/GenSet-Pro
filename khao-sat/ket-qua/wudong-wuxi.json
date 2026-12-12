@@ -1,0 +1,93 @@
+{
+ "id": "wudong-wuxi",
+ "at": "2026-12-12T16:49:33.600Z",
+ "sites": [
+  "http://www.wdpower.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "http://www.wdpower.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 37,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 10,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 10,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.wdpower.com/product_item.asp?plt=80&Pone=131",
+   "name": "消防泵水泵用柴油机",
+   "rows": 142,
+   "matched": false,
+   "fields": [
+    "fuel_100"
+   ]
+  },
+  {
+   "url": "http://www.wdpower.com/product_item.asp?plt=95&pone=130",
+   "name": "原厂一体机",
+   "rows": 42,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "http://www.wdpower.com/product_item.asp?plt=95&Pone=130",
+   "name": "原厂一体机",
+   "rows": 42,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "dimensions"
+   ]
+  }
+ ],
+ "status": {
+  "200": 37
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 260,
+ "webNewExamples": [
+  "WD250",
+  "WD275",
+  "WD313",
+  "WD350",
+  "WD375",
+  "WD400",
+  "WD438",
+  "WD450",
+  "WD500",
+  "WD525",
+  "WD563",
+  "WD625"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "fuel_100": 8,
+  "power": 5,
+  "genset_type": 2,
+  "dimensions": 4,
+  "weight": 1
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

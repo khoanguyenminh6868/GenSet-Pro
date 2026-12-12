@@ -1,0 +1,1267 @@
+{
+ "id": "caterpillar",
+ "at": "2026-12-12T14:45:14.155Z",
+ "sites": [
+  "https://www.cat.com/"
+ ],
+ "models": 1,
+ "have": {
+  "model": 1,
+  "power": 1,
+  "frequency": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.cat.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 3609,
+   "left": 9984,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 181,
+ "productPagesMatched": 2,
+ "ourModelsOnWeb": 1,
+ "tablePages": 93,
+ "pdf": [
+  {
+   "url": "https://afdc.energy.gov/files/u/publication/biodiesel_handling_use_guide.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3430945
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250430-201b7-afd5b",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 10411266
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240202-e7e0c-54f40",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 524847
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240202-afd49-ab0c9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 528424
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190910-aa774-d865b",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1444348
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190909-bc7fc-aeda7",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1063937
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230410-f2afb-0ed93",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1350702
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241120-1aaa6-a1c80",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 464504
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241120-84ec4-1a45b",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 387555
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241118-8c8dc-96016",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1625654
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240621-91897-37d87",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1083374
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240517-c54dc-edae3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 305772
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190424-ca49e-0dde9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 785563
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250417-81b07-86212",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 3642585
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200624-abb88-d896e",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 355141
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20260609-9866a-7cf8d",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1095700
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251027-7034a-cc72f",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 11957037
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240809-2d81f-3972d",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 813489
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250612-7b49d-b6119",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 50142473
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250212-20d9b-39c42",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 39839410
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250612-211eb-bd647",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 5648281
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231011-c1d1e-6b69d",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 432720
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20260416-8182a-b75b1",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 2106359
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240227-bdbe0-f7eaa",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 4197157
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240823-89146-ac428",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 4851193
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220712-284eb-9a855",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 278973
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241030-5b9e0-105b9",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 11503970
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250416-f861b-e13d9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1638647
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240927-4003c-0efbc",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 745156
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250610-85fb3-52e41",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": true,
+   "size": 7038663
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241218-b3c4a-79d55",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 214776
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250918-0e76b-1368a",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": true,
+   "size": 2916297
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190206-46250-52179",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 170134
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250506-64a37-32cda",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 910929
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210209-3fe77-167b3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 529037
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20260825-f30b9-eba7f",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 3269366
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20260226-8b114-3934f",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 2045116
+  },
+  {
+   "url": "http://s7d2.scene7.com/is/content/Caterpillar/CM20190726-b8481-63663?_ga=2.191421994.1493424929.1687465166-1479982826.1659359410",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 7580883
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230307-1ccd7-4640b",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 8637805
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230227-283b3-5f8ec?_ga=2.206339600.2057935302.1689579951-802468656.1659943778",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 93483
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230227-078e1-885e1?_ga=2.248691076.2057935302.1689579951-802468656.1659943778",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1852174
+  },
+  {
+   "url": "http://s7d2.scene7.com/is/content/Caterpillar/CM20190726-b8481-63663",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 7580883
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251017-0e3fa-1b366",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 985447
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231011-1ad80-0431b",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 9357940
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231011-57526-de4e4",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 577233
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231011-7201d-4887e",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 729936
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240807-1dfe1-45216",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1396868
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231206-62373-9cd46",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 2216201
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231011-9a494-63757",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 560386
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231011-193f1-abeac",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 551515
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231011-5dcce-cb597",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 530950
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231011-38473-72f9a",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 500586
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231011-c1fe9-7b010",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 332138
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231011-3f395-28ca0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 421995
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231011-30bfd-c10d0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 516537
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231011-d9f26-74edd",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 2178487
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231011-bbc68-2616f",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 494661
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240903-5ad9d-815d1",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 466628
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231011-0871a-63f9f",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 477525
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231218-0a9b1-d1218",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 8132491
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231011-4d8b0-bd19a",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1620603
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231011-a6ea0-a04b8",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1560673
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231011-5f655-229a8",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 1035954
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201019-52e46-f1ad4",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 1128055
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230628-e6d56-8b385",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 917799
+  },
+  {
+   "url": "http://s7d2.scene7.com/is/content/Caterpillar/CM20231013-e47a1-0c1fa",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 2441075
+  },
+  {
+   "url": "http://s7d2.scene7.com/is/content/Caterpillar/CM20240227-af690-dfa8d",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 20953041
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240215-eddff-80b54",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 5227690
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210209-e645b-f7f51",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 416111
+  },
+  {
+   "url": "http://s7d2.scene7.com/is/content/Caterpillar/CM20231201-ea59a-5dacd",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 347385
+  },
+  {
+   "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=LEXE7582-",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 656996
+  },
+  {
+   "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE1467-",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1262431
+  },
+  {
+   "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=LEXE7582-",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 656996
+  },
+  {
+   "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=LEHE1244-",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 3132449
+  },
+  {
+   "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=LEHE1256-",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2989362
+  },
+  {
+   "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=LEHE22676-",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2367763
+  },
+  {
+   "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=LEHE20028-",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2190375
+  },
+  {
+   "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=LEHE20481-",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2541767
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241120-22004-1afb3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 310219
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240131-242d3-d2f21",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 3982485
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240131-f61ae-1f87c",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 178534
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240131-e2e34-eed87",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 534520
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190425-0af15-44b9a",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 151928
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250107-6993c-dae53",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 2227594
+  },
+  {
+   "url": "http://s7d2.scene7.com/is/content/Caterpillar/CM20180319-16263-55470",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 878697
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250114-411bf-d52ac",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1779378
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/LEHW0048-01",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 560071
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250221-ee0bf-a978d",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 11179529
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250116-bba5b-2c75d",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1831388
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240923-4ade4-64a51",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 11931585
+  },
+  {
+   "url": "http://s7d2.scene7.com/is/content/Caterpillar/CM20231011-d9f26-74edd",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 2178487
+  },
+  {
+   "url": "http://s7d2.scene7.com/is/content/Caterpillar/CM20231011-c1fe9-7b010",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 332138
+  },
+  {
+   "url": "http://s7d2.scene7.com/is/content/Caterpillar/CM20231011-3f395-28ca0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 421995
+  },
+  {
+   "url": "http://s7d2.scene7.com/is/content/Caterpillar/CM20231011-bbc68-2616f",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 494661
+  },
+  {
+   "url": "http://s7d2.scene7.com/is/content/Caterpillar/CM20231011-9a494-63757",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 560386
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250106-bd25b-8f612",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 563014
+  },
+  {
+   "url": "http://s7d2.scene7.com/is/content/Caterpillar/CM20220609-8c5e6-7c296",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 2542435
+  },
+  {
+   "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=LEHE1757-",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 7504489
+  },
+  {
+   "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=LEHE20569-",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1688357
+  },
+  {
+   "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=LEHE20568-",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1611067
+  },
+  {
+   "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=LEHE20573-",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2009966
+  },
+  {
+   "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=LEHE20684-",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 2391422
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20181109-35292-43528",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 300897
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200624-1e547-b3652",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 143643
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250113-9c0a0-fe8bc",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 397515
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210308-47fc1-be4ca",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 547544
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190905-31832-b80d3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1348313
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200701-3de92-95dad",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1714838
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160908-36228-30594",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 8275022
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200610-ce3c4-81d65",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1360475
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210910-71fbd-0d4cc",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 455486
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210311-782e8-16588",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1829253
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210406-662a2-e2404",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 544439
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20260925-f89b3-e14ff",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 754621
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240611-1bb85-05fe3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 496288
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240909-c65b1-7536b",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 7773198
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201217-d33ea-a3fdc",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1038015
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/C637177",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 7421349
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251029-fcd93-67a4f",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1856111
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251021-0b5df-2c185",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 703732
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250306-3cf7e-c8a94",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 12816226
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240821-01baf-b730a",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 473572
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220720-6d3a9-ffe89",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 210921
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201221-d076d-07895",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1222597
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240510-684c4-384ed",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 69231
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240401-0cdce-0778b",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 1370199
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240513-93fef-4900e",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 68558
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240513-c72d4-d6398",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 67595
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f147e-143ac",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 73847
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-12d9d-355bb",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 73848
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240426-3d91f-84ef3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 3744201
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240426-260bd-65f35",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 275812
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240426-faab7-abb5f",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 538867
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200831-e10c7-ef4de",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 8118773
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20260217-6ec96-df501",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 2624516
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250610-4f453-9237e",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 11659016
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20171023-48934-49842",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": true,
+   "size": 2300025
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201102-bc2b8-6a37a",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 1092839
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20261026-8e96e-ab359",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": true,
+   "size": 20377762
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201218-7e610-25b01",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 922488
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201218-7fb08-80e64",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": true,
+   "size": 977296
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240515-c8327-2bbc6",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 2685644
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200124-a18b5-72e01",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 261894
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200305-9ad77-25992",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 1436729
+  }
+ ],
+ "probes": 150,
+ "samples": [
+  {
+   "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=LEXE7582-",
+   "kind": "to-may",
+   "from": "https://www.cat.com/en_US/products/new/power-systems/electric-power/gas-generator-sets/1000022761.html",
+   "size": 656996,
+   "pages": 32,
+   "producer": "Adobe PDF Library 18.0",
+   "creator": "Adobe InDesign 21.2 (Windows)",
+   "fonts": 8,
+   "chars": 19854,
+   "perPage": 620,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 10,
+   "fields": [
+    "phases",
+    "frequency",
+    "power",
+    "overload",
+    "voltage"
+   ],
+   "layout": {
+    "keys": [
+     "phase",
+     "speed",
+     "emission",
+     "overload",
+     "voltage"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "11b30e6a"
+   }
+  },
+  {
+   "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE1467-",
+   "kind": "to-may",
+   "from": "https://www.cat.com/en_US/products/new/power-systems/electric-power/diesel-generator-sets/117246.html",
+   "size": 1262431,
+   "pages": 5,
+   "producer": "Adobe PDF Library 15.0",
+   "creator": "Adobe InDesign CC 2017 (Macintosh)",
+   "fonts": 42,
+   "chars": 9409,
+   "perPage": 1882,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 6,
+   "fields": [
+    "power",
+    "frequency",
+    "fuel_100",
+    "fuel",
+    "load_step",
+    "iso8528_class",
+    "standards",
+    "ambient",
+    "breaker",
+    "noise",
+    "tank",
+    "voltage",
+    "battery",
+    "power_factor",
+    "fuel_75",
+    "fuel_50",
+    "dimensions",
+    "weight",
+    "overload"
+   ],
+   "layout": {
+    "keys": [
+     "bore",
+     "disp",
+     "compr",
+     "asp",
+     "fuelsys",
+     "gov",
+     "emission",
+     "fuel",
+     "start",
+     "cooling",
+     "poles",
+     "noise"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "5af0f55e"
+   }
+  },
+  {
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251027-7034a-cc72f",
+   "kind": "catalogue",
+   "from": "https://www.cat.com/en_US/by-industry/industrial-power.html",
+   "size": 11957037,
+   "pages": 16,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 19.5 (Macintosh)",
+   "fonts": 15,
+   "chars": 16578,
+   "perPage": 1036,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "fuel_100",
+    "ambient"
+   ],
+   "layout": {
+    "keys": [
+     "eff",
+     "ambient",
+     "speed",
+     "emission",
+     "ip",
+     "fuelsys"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "9767e157"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.cat.com/en_US/products/new/power-systems/electric-power/diesel-generator-sets/1000001184.html",
+   "name": "Cat® DE9.5E3S 50Hz (1-Ph) Diesel Generator Sets",
+   "rows": 8,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "power",
+    "phases",
+    "battery",
+    "breaker",
+    "iso8528_class",
+    "standards",
+    "fuel_100",
+    "weight",
+    "ambient",
+    "voltage",
+    "dimensions",
+    "tank"
+   ]
+  },
+  {
+   "url": "https://www.cat.com/en_US/products/new/power-systems/electric-power/diesel-generator-sets/1000028902.html",
+   "name": "C1.1 (60 Hz) Diesel Generator Sets",
+   "rows": 8,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "power",
+    "phases",
+    "battery",
+    "breaker",
+    "iso8528_class",
+    "standards",
+    "weight",
+    "ambient",
+    "voltage",
+    "dimensions",
+    "tank"
+   ]
+  },
+  {
+   "url": "https://www.cat.com/en_US/products/new/equipment/dozers/large-dozers/115080.html",
+   "name": "D10 Large Dozers",
+   "rows": 29,
+   "matched": false,
+   "fields": [
+    "weight",
+    "fuel_100",
+    "fuel_50",
+    "tank",
+    "ambient",
+    "standards",
+    "noise",
+    "dimensions",
+    "genset_type",
+    "battery"
+   ]
+  }
+ ],
+ "status": {
+  "200": 3609,
+  "404": 17
+ },
+ "refusals": [],
+ "robotsSkipped": 1660,
+ "webNewCodes": 5,
+ "webNewExamples": [
+  "ENGINEPOWERISO14396",
+  "ENGINEPOWER1",
+  "ENGINEMODEL1",
+  "FUELTANK1",
+  "FUELTANK2"
+ ],
+ "maybeLinks": 882,
+ "productFieldPages": {
+  "frequency": 54,
+  "power": 48,
+  "phases": 43,
+  "battery": 105,
+  "breaker": 50,
+  "iso8528_class": 17,
+  "standards": 52,
+  "fuel_100": 76,
+  "weight": 165,
+  "ambient": 106,
+  "voltage": 30,
+  "dimensions": 147,
+  "tank": 109,
+  "fuel_50": 4,
+  "noise": 64,
+  "genset_type": 48,
+  "load_step": 15,
+  "power_factor": 5,
+  "overload": 23,
+  "fuel": 30,
+  "brand": 14,
+  "current": 1
+ },
+ "stopped": false,
+ "minutes": 104,
+ "done": true
+}

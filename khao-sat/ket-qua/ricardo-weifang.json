@@ -1,0 +1,90 @@
+{
+ "id": "ricardo-weifang",
+ "at": "2026-12-12T16:44:51.052Z",
+ "sites": [
+  "https://www.ricardoengine.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.ricardoengine.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 180,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 134,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 55,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.ricardoengine.com/a/RicardoGenerator/OpenType/82.html",
+   "name": "150kw Ricardo Diesel Generator",
+   "rows": 13,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "power",
+    "frequency",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.ricardoengine.com/a/RicardoGenerator/OpenType/81.html",
+   "name": "120kw Ricardo Diesel Generator",
+   "rows": 13,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "power",
+    "frequency",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.ricardoengine.com/a/RicardoGenerator/OpenType/80.html",
+   "name": "100kw Ricardo Diesel Generator",
+   "rows": 13,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "power",
+    "frequency",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 180,
+  "404": 4
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 134,
+  "power": 55,
+  "frequency": 15,
+  "dimensions": 59,
+  "weight": 59,
+  "fuel_100": 44
+ },
+ "stopped": false,
+ "minutes": 5,
+ "done": true
+}

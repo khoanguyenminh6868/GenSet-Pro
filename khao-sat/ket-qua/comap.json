@@ -1,0 +1,531 @@
+{
+ "id": "comap",
+ "at": "2026-12-12T16:28:46.379Z",
+ "sites": [
+  "https://www.comap-control.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.comap-control.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 443,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 5,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.comap-control.com/getmedia/e2724159-c8d6-43d7-bff2-838ee9cd7aa5/gtc%201.0.2%20en.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 406599
+  },
+  {
+   "url": "https://www.comap-control.com/getmedia/35dc8693-6590-4a22-9830-1a9f6a0c8676/Privacy-Policy.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 111548
+  },
+  {
+   "url": "https://www.comap-control.com/getmedia/9577103c-7923-4c26-9b58-ca6b0bd8178c/Hybrid_Microgrid_brochure_web2025.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 7607632
+  },
+  {
+   "url": "https://www.comap-control.com/getmedia/8a9182e9-5bf9-4445-abe8-d8474fb077e1/Comap_CHP_brochure_web_2025-5-1.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 7666692
+  },
+  {
+   "url": "https://www.comap-control.com/getmedia/625393fd-61a9-4a0f-b952-961b1929963a/Comap_Bifuel_brochure_2025_web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 9261342
+  },
+  {
+   "url": "https://www.comap-control.com/getmedia/fd70b620-7f28-4ac7-a470-cb950ab3d615/Square210_folded_flyer_datacentre_2025_web-(1).pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 13582004
+  },
+  {
+   "url": "https://www.comap-control.com/getmedia/790cd953-8baf-4c42-98d6-9312083362fc/ComAp_Hydrogen_2023.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 7080025
+  },
+  {
+   "url": "https://www.comap-control.com/getmedia/ca084019-7415-46cb-b36b-450a3463cfe4/Square210_folded_flyer_PG_march_2025_web.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1950391
+  },
+  {
+   "url": "https://www.comap-control.com/getmedia/734ffd3b-26d7-439c-bce7-b92e72a94ac1/ComAp_Marine_ACDC_PowerManagement_brochure_2023.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 12068149
+  },
+  {
+   "url": "https://www.comap-control.com/getmedia/aeb54ac7-f974-4353-bb9a-5f4294d93859/marine_engine_brochure_2026.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 10192359
+  },
+  {
+   "url": "https://www.comap-control.com/getmedia/a7b88819-292b-4d43-8d2e-5a0e82ef1a28/Consent-With-Personal-Data-Processing.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 159542
+  },
+  {
+   "url": "https://www.comap-control.com/getmedia/ee0499f0-2695-41fe-96e6-e272472bea7e/Consent-With-Receiving-Commercial-Notices.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 86689
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/7bebf8f5-6f32-4ec3-9224-d7bd29ce9019",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1907483
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/dad1c3bf-ab56-4677-936d-46ff62edf7e7",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 839004
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/f8ab798c-e0e7-4995-8f19-c1a4fde1057f",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 2308224
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/94667eb4-6492-4299-b066-5bb07ac68cd3",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1194483
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/c92b7f72-c56e-4bba-8c88-4305db839da8",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 687606
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/dc3edea5-9311-4dbd-87a8-38d629882c73",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1403562
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/8186531b-57c2-4246-bb55-a6bfeff2b151",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 695538
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/e751598d-29e9-46d7-85e2-9d00d711247c",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1371119
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/176abff9-47f0-41a3-9d51-fc6e262cbbda",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 457355
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/9c552988-73f9-4773-b149-e72013dafde2",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 943201
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/54d7d5b7-5808-47b6-a174-5758f04fb513",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1944117
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/18cfcd8c-b396-42f7-903c-215e60776661",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 2966172
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/71c1dd91-82bf-49b5-9356-33f806f656a2",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 934327
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/67212aee-078d-4b85-bd52-4881c20aec54",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 4969267
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/72943fd8-1c4e-4d5f-9f6d-6273bc13ddcd",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 2261504
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/e8159a13-0a73-444b-90d2-5f0e20ffc28f",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 388672
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/b5c34605-6ee4-4fb4-b458-7a13986e6fda",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 502386
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/cbf50b54-8e93-42be-a4e1-29b6cea05ba7",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 424880
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/ddf586ed-b88f-48b9-bd47-da96b579fe04",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 2700778
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/d6fbbffe-35ff-4a33-a645-dbc3c5ff1d5b",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 408823
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/f1fcb269-ab64-4e01-b79c-5b2fff36aa8d",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 980804
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/2034f071-aa22-4cc4-8502-42401bace2d9",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1412680
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/01a736cd-8646-4e7a-8a9a-d2adb606ae25",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 655038
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/7cea3853-792c-49dc-ab25-8858d0823acc",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 2161544
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/3aa8863f-3516-486a-b15f-70189cb001ea",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 2892303
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/6b3f31be-213e-4621-bb6d-669e60057198",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 7891899
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/b81ca225-1b03-489a-8d12-fd6a36bce0e0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 6975145
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/7a711fdd-da32-4400-b4f5-67ee5cd7324c",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1153991
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/c1880222-d87b-4680-870a-04ef612e4ed1",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1457808
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/a019394e-02d5-4599-916e-a1e6e97178bd",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 1461662
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/536194d3-98ae-4c4c-949e-74c9604a8c3a",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 2036342
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/df2da8df-b134-4776-a13b-0f39a457934c",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 685307
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/760df01e-bc87-4c87-98c2-310bdcf5549d",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 604727
+  }
+ ],
+ "probes": 33,
+ "samples": [
+  {
+   "url": "https://www.comap-control.com/productfile/7bebf8f5-6f32-4ec3-9224-d7bd29ce9019",
+   "kind": "to-may",
+   "from": "https://www.comap-control.com/products/controllers/microgrid-controllers/intelineo/intelineo-6000/",
+   "size": 1907483,
+   "pages": 5,
+   "producer": "madbuild",
+   "creator": "",
+   "fonts": 4,
+   "chars": 8928,
+   "perPage": 1786,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "battery",
+    "dimensions",
+    "fuel_100",
+    "frequency",
+    "ambient",
+    "current",
+    "overload",
+    "voltage",
+    "weight",
+    "breaker",
+    "power_factor"
+   ],
+   "layout": {
+    "keys": [
+     "ip",
+     "start",
+     "dims",
+     "fuel",
+     "ambient",
+     "voltage",
+     "controller",
+     "thd",
+     "breaker",
+     "pf"
+    ],
+    "producer": "madbuild",
+    "sig": "762d1f46"
+   }
+  },
+  {
+   "url": "https://www.comap-control.com/productfile/dad1c3bf-ab56-4677-936d-46ff62edf7e7",
+   "kind": "to-may",
+   "from": "https://www.comap-control.com/products/controllers/paralleling-gen-set-controllers/inteligen/inteligen-1000/",
+   "size": 839004,
+   "pages": 6,
+   "producer": "madbuild",
+   "creator": "",
+   "fonts": 4,
+   "chars": 10632,
+   "perPage": 1772,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "breaker",
+    "frequency",
+    "dimensions",
+    "fuel_100",
+    "battery",
+    "voltage",
+    "ambient",
+    "phases",
+    "overload",
+    "current",
+    "weight",
+    "power_factor"
+   ],
+   "layout": {
+    "keys": [
+     "ip",
+     "dims",
+     "fuel",
+     "voltage",
+     "excit",
+     "ambient",
+     "thd",
+     "weight",
+     "start",
+     "speed",
+     "breaker",
+     "pf"
+    ],
+    "producer": "madbuild",
+    "sig": "5b5fe361"
+   }
+  },
+  {
+   "url": "https://www.comap-control.com/getmedia/9577103c-7923-4c26-9b58-ca6b0bd8178c/Hybrid_Microgrid_brochure_web2025.pdf",
+   "kind": "catalogue",
+   "from": "https://www.comap-control.com/application-areas/power-generation/hybrid/",
+   "size": 7607632,
+   "pages": 6,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 20.2 (Windows)",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.comap-control.com/application-areas/power-generation/bifuel-and-hydrogen/",
+   "name": "Optimise your fleet&#x2019;s operations and eco footprint with bi-fuel technology",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "battery",
+    "standards",
+    "made_in",
+    "phases",
+    "fuel_100",
+    "brand"
+   ]
+  },
+  {
+   "url": "https://www.comap-control.com/application-areas/power-generation/mission-critical/datacenters/",
+   "name": "Datacentre Power Control Systems for Mission&#x2011;Critical Sites",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "battery",
+    "standards",
+    "breaker",
+    "fuel_100",
+    "frequency",
+    "voltage"
+   ]
+  },
+  {
+   "url": "https://www.comap-control.com/application-areas/marine/ac-dc-power-management/",
+   "name": "Enhance your marine power management system (PMS) with ComAp&#x27;s flexible controllers",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "battery",
+    "standards",
+    "breaker",
+    "fuel_100",
+    "voltage"
+   ]
+  }
+ ],
+ "status": {
+  "200": 570,
+  "404": 14
+ },
+ "refusals": [],
+ "robotsSkipped": 196,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 33,
+ "productFieldPages": {
+  "power": 5,
+  "battery": 5,
+  "standards": 5,
+  "made_in": 1,
+  "phases": 1,
+  "fuel_100": 3,
+  "brand": 1,
+  "breaker": 2,
+  "frequency": 1,
+  "voltage": 2
+ },
+ "stopped": false,
+ "minutes": 16,
+ "done": true
+}
