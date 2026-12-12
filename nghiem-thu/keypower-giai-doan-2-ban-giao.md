@@ -1,37 +1,35 @@
-# Keypower OCR giai đoạn 2 — BÀN GIAO (12/12/2026 ~17:55 UTC, context phiên cũ 53 %)
+# Keypower OCR giai đoạn 2 — BÀN GIAO lần 2 (12/12/2026 ~23:10 UTC)
 
-**Việc dở (theo tin điều phối 17:51 UTC, làm đúng thứ tự):**
-1. Worktree từ `origin/ocr/keypower-run` (đầu `471d93e905cbb8823e722680ebdf13458bb12d78`), gộp `origin/main` (≥ `3f4d6d19`, #1533). Xung đột
-   chỉ ở mã (ngoài `ocr-data/`) → lấy bản main (`git checkout --theirs`); kiểm `git diff origin/main -- . ':!ocr-data'` rỗng. Commit
-   kèm `[skip ci]` (không thì push chạy lượt OCR).
-2. `node suppliers/ocr-sheets-run.mjs --ncc keypower --rejudge --out ocr-data/keypower`; so trước ↔ sau bằng `cmpjudge.mjs`
-   (công cụ dưới). Kỳ vọng (đo bằng mã #1533 trên 198 tờ): chỉ p274 (bỏ prime "8900/1125"; nhận thêm oil 130 L, coolant 120 L,
-   intake 1.15 m3/s), p101 (bỏ prime "220/250"), p781 (bỏ cả hai cột). Commit `[skip ci]`.
-3. Soát mắt MỌI ô công suất (c1 + c2) của 133 tờ đã nhận lượt 1–3 + 3 ô mới p274; ghi TỪNG TỜ vào `nghiem-thu/keypower-giai-doan-2.tsv`
-   (bảng mới: tờ | lượt | c1 nhận | c2 nhận | ảnh | khớp?). Ảnh: nhánh `tmp/keypower-crops-48992381254-1`, `-48995392804-1`,
-   `-48996885975-1` (ảnh hàng công suất có cho tờ ngẫu nhiên / mẫu mới / eye; tờ khác KHÔNG có ảnh hàng công suất trong nhánh tmp →
-   phải lấy ảnh khác, xem "Bẫy" dưới).
-4. Xoá `ocr-data/keypower/_dung.json` (lượt 3), push → lượt 4. 4 tờ loại đúng (p1107, p681, p269, p729) giữ loại.
-5. Mỗi lượt: soát `_cho-soat.json` + MỌI ô công suất của tờ mới nhận, rồi mới xoá `_cho-soat.json` / push. Gặp ô nhận sai → dừng, báo.
-6. Song song (PR nhỏ riêng từ main, `nghiem-thu/soat-1532-1533.md` N1–N4): chốt kiểm thêm cột ESP của luật PRP > ESP, test vế kVA,
-   tờ ghi hệ số công suất khác 0,8 hoặc 1 pha. Không phải chờ PR này để chạy tiếp.
+Phiên trước làm từ lượt 4 tới lượt 9 (bàn giao lần 1 đã xong hết 6 bước). Bàn giao vì context phiên dài, không vì bị chặn.
 
-**Trạng thái:** 3 / ~19 lượt (144 tờ đọc, 133 nhận, 11 loại, 6 trang không PDF). Lượt 1–2: 740 ô soát 0 sai; lượt 3: 1 sai (p274) → #1533.
-Queue: 48 mốc + 920 mã (thứ tự trộn sha1), workflow MAX 50 / lượt, `concurrency` 1 lượt / nhánh.
+**Đang chạy:** lượt 10 (run 49036350839, nhánh `ocr/keypower-run` đầu `bc2d6917`). Lượt xong → làm "Mỗi lượt" dưới.
 
-**Công cụ** (`nghiem-thu/keypower/giai-doan-2-cong-cu/`, chép vào scratchpad, sửa đường dẫn `S=` / worktree `/home/user/wt-kprun`):
-- `prep.sh <n>`: kéo nhánh, in tóm tắt gate mới nhất + `_dung`, tải ảnh tmp của lượt, ghép trang soát `r<n>/page*.png` (2 cột / trang,
-  ô c1 / c2 cùng hàng gộp một ảnh) bằng `sheetrev.py <ảnh> <ocr-data/keypower> <_gate.json> <ra> 18`.
-- `waitrun.sh <sha8>`: chờ run "Sheets PDF OCR" của commit xong (chạy nền).
-- `cmpjudge.mjs <trước> <sau>`: so judge mọi tờ; `powchk.mjs <dir> <keypower.json>`: phép chéo công suất trên mọi tờ.
-- Soát ảnh: giao agent con (Agent, general-purpose) xem đủ trang, trả danh sách lệch; tự xem lại ≥ 1 trang + mọi ô agent nêu.
-  Lượt 1 tự xem 27 trang tốn ~40 k token context → dùng agent con.
+**Mỗi lượt (luật điều phối 12/12 21:46, khỏi chờ điều phối):**
+1. `bash prep.sh <n>` (công cụ ở `nghiem-thu/keypower/giai-doan-2-cong-cu/`, chép vào scratchpad, sửa `S=` đầu tệp, giữ `N=$1`;
+   worktree `/home/user/wt-kprun` từ `origin/ocr/keypower-run`, cần `sheetrev.py` cạnh `prep.sh`). In tóm tắt gate + `_dung` / `_cho-soat`, ghép trang `r<n>/`.
+2. Giao agent con (general-purpose) soát trang 1..cuối (prompt mẫu: so chữ đỏ ↔ ảnh từng chữ số; c1 = PRP, c2 = ESP; "∅" không phải sai; báo ô lệch,
+   ô công suất ∅ + chữ in, nhãn đỏ bị cắt). Tự xem trang 0 và kiểm theo dữ liệu MỌI ô agent nói không thấy đủ nhãn (`judge.keep.power`).
+   Từ lượt 4 gate đã đưa MỌI ô công suất của tờ nhận vào danh sách soát (#1541).
+3. 0 ô sai và lượt không dừng → xoá `_cho-soat.json`, commit, push (= lượt kế).
+   Lượt dừng (`_dung.json`) CHỈ vì tỉ lệ đọc thấp / nhãn lạ mà 0 sai và tờ loại ≤ 15 % → ghi nguyên nhân vào báo cáo, xử kiểu câu 4 / 5
+   (nhãn lạ là hàng thật → `gate.knownLabels`; ô không có số đọc được → `cellStats`; KHÔNG nhận số, KHÔNG nới ngưỡng; PR nháp từ main,
+   gộp vào nhánh chạy `[skip ci]`, `--rejudge`, sinh lại `groups` của mốc nếu đổi `cellStats` — xem `suppliers/CLAUDE.md`), xoá `_dung.json`, chạy tiếp.
+   Dừng chỉ vì loại 10–15 % (0 sai) → xoá `_dung.json`, chạy tiếp.
+   DỪNG VÀ CHỜ điều phối khi: có ô sai, loại > 15 %, 401 / 403 / 429, hoặc phải đổi luật nhận số.
+4. Lỗi ConnectTimeout www.keypower.com (đã gặp 3 lần): chờ 30 phút, `gh api -X POST repos/khoanguyenminh6868/genset-pro/actions/runs/<id>/rerun-failed-jobs`, tối đa 3 lần.
+5. Sau mỗi lượt: thêm dòng `.tsv`, cập nhật `trang-thai/keypower-giai-doan-2.md` (≤ 10 dòng), báo cáo `.md` nếu có quyết định mới.
 
-**Bẫy:**
-- Ảnh tmp chỉ có ô trong danh sách soát của lượt đó (gate xoá ảnh khác): đếm 17:55 UTC, chỉ 36 / 133 tờ đã nhận có ảnh hàng công
-  suất trong 3 nhánh tmp → bước 3 BỊ CHẶN cho 97 tờ cho tới khi có ảnh. Soát lại công suất của tờ không có ảnh hàng công suất: không
-  tải lại PDF trong container (cấm lưu PDF vào repo; tải trên máy / runner). Cách đề xuất: thêm mã trang vào lượt "chỉ ảnh công suất"
-  KHÔNG có sẵn — phải hỏi điều phối (vd. workflow phụ cắt hàng công suất từ PDF của các tờ đã đọc, đẩy nhánh tmp).
-- `send_message` về điều phối bị từ chối (elevated_session_untrusted_device): báo qua `trang-thai/keypower-giai-doan-2.md`.
-- Proxy cấm xoá ref: nhánh `tmp/keypower-crops-*` (4 nhánh) cần xoá tay.
-- Lỗi OCR thấy: 6 → 8 (kích thước / khối lượng: tự bỏ), 6 → E ở model (p228 loại oan), thừa chữ số đầu ô công suất (p274, nay #1533 bỏ).
+**PR:** #1541 MERGE (`63546756`). #1554 NHÁP, đầu `fd1a05c9`, CI xanh, điều phối đang soát độc lập — đã gộp vào nhánh chạy; khi merge thì gộp main vào nhánh chạy (`[skip ci]`), kiểm `git diff origin/main -- . ':!ocr-data'` rỗng.
+
+**Nợ (cuối đợt, một lần):** thêm vào khung tờ các hàng nước động cơ (`coolantcapacityengine`), nhiệt độ khí xả (`exhaustgastemperature`), tốc độ piston
+(`pistonspeed`), và cách lưu công suất đề nhiều máy đề ("2x10", "6/5.5"); đổi khung → đo lại cả tờ + sinh lại mốc.
+
+**Bẫy mới:**
+- `prep.sh`: dòng đầu phải là `S=…; N=$1` (sửa `S` bằng sed từng làm mất `N`, ảnh rơi vào `r/` thay vì `r<n>/`).
+- Sửa `keypower.json` bằng python: chuỗi `gateNote` KHÔNG được chứa dấu nháy kép (hỏng JSON) — dùng backtick.
+- Nhãn đỏ dài ở `sheetrev.py` đè cột phải → agent không thấy c2: luôn kiểm c2 theo dữ liệu.
+- Lỗi OCR lặp: model 6 → E (oan, mất tờ, không sinh số), công suất "8900/1125" (luật 0,8 bỏ đúng), kích thước 6 → 8 (tự bỏ "chỉ đọc được một cột").
+- `send_message` về điều phối bị từ chối (elevated_session_untrusted_device): chỉ báo qua tệp; điều phối nhắn vào được.
+- Nhánh cần xoá tay: `tmp/keypower-crops-*` (mọi lượt), `tmp/keypower-crops-power-*`, `ocr/keypower-powercrops`.
+
+**Số liệu:** 9 / ~19 lượt xong, 421 tờ đọc, 392 nhận; mọi lượt 0 ô sai sau #1533. Chi tiết từng lượt: `keypower-giai-doan-2.tsv`.
