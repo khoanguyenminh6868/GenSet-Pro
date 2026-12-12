@@ -60,3 +60,23 @@ Kết luận: hợp lý tạm thời, KHÔNG đẹp lâu dài. Chốt thật: te
 2. acepow CA6 "5 dòng": trường nào bỏ trống, dòng nào là 5 (tôi đếm 6 bản ghi / 4 mã APX ở n181, n231)? Quyết định "Khoa 13/12" không có ở repo; xin điều phối chép nguyên văn vào brief.
 3. acepow n112: ngày `Accessed` mới trên thân cũ có chấp nhận không (câu 3 lỗi)?
 4. powerzoo Y12P5 / `33TNV88-GGE`: giữ như web (đề xuất) hay đánh dấu "cần xác nhận"?
+
+---
+## Lần 3 (12/12/2026, soát chỉ commit mới sau lần 2; theo tin điều phối chuyển quyết định Khoa 13/12 ~00:25 "ok")
+
+**#1500 ĐẠT** 2784e0151e03886b5c3a47be697ef17fa4d7549c · **#1504 ĐẠT** c80c391e6fc171d79fdf74a840055410a3b21933 · **#1503 ĐẠT** 9006df3ed167aa5b0e5e6cf126e9cefd267e69df · **#1506 ĐẠT** 69654a791e1c94c00eecce2a99e40396af3713f4
+
+Mỗi PR một commit mới, đều đúng phạm vi:
+- **#1500** `2784e015`: bỏ hẳn koten n108 / n145, n107 lấy bản mới; test bo-doc-4-ncc đổi sang n107 (không nới: vẫn kiểm tần số từng cột, tiêu hao, thêm assert "không còn n108"). So bản ghi main ee8285e3 ↔ đầu nhánh: giá trị n108 (KW20D5 / KW25D6) và n145 (KS20D5 / KS20D6) còn NGUYÊN ở n107 / n142; KW45D5 / KW50D6 ở n106 đúng ô; chỉ mất KW50D5 p50/40 (quyết định 12/12). Hai test koten của #1524 qua.
+- **#1504** `c80c391e`: elitech n162 nhận D1105 (bản ghi `EPS8KBA-3S` D1105, p8, đúng bản mới); giữ n1001, `203.md` bỏ (hết tệp mồ côi / đổi n: 467 bản ghi giờ y nguyên, 0 mất ngoài ettes n105 như cũ). Test `cao-lai-ban-moi-elitech`. Ca tường minh ở `buoc-3-to-doc.test.mjs` (3 dòng): chỉ bỏ qua khi `kubota-japan` + mã `D722` + không NCC nào khác chào (`every(y === kubota-japan)`); mã khác và NCC khác vẫn bị kiểm. **6 bản ghi kubota-japan D722 (GL-9000, J108, J310, J110, J313, GL-11000) y nguyên so với main** (0 mất, 0 đổi).
+- **#1503** `9006df3e`: 6 dropspec `{disp, compr, bore}` cho CA6 n181 (APX-125, APX-150) và n231 (APX-125, 150, 250, 313), mỗi mục có `khoa: "Khoa 13/12/2026"`, line riêng, genset riêng; không đụng dòng khác. Đo thật: 6 bản ghi CA6 hết dung tích / tỉ số nén / bore; công suất (p125/100 … p313/250), tiêu hao 7 / ≤7, kích thước giữ; cột 4DX23-65D (APX-100, 4 xi lanh) giữ 3.86 / 17.0:1 / 102*118. n250 API-60: tần số 50 theo dòng bảng (`setfreq`, chỉ khi đọc ra đúng 60). Test `acepow-ca6-tan-so.test.mjs` (4 test, kiểm cả nguồn).
+- **#1506** `69654a79`: 5 `setfreq` genlitec n433 / 465 / 481 / 493 / 504, khoá theo dòng `Frequency: …Hz` của bảng, chỉ đổi khi bản ghi đọc ra tần số `from`; test kiểm nguồn (tên trang ↔ dòng Frequency / Speed) + bản ghi. `setfreq` là nhánh mới của `applyException` (3 dòng mã, cùng ở #1503 và #1506: **hai PR cùng thêm cùng một khối `setfreq`, git gộp sạch, không trùng lặp** vì hai bản y hệt).
+
+**Lưu ý nhỏ (không chặn):** CA6 còn `dims 2480x9300x1400` (n181 / n231 APX-125 / 150): "9300" gần chắc gõ sai (máy cùng cỡ 2480×930×1400), Khoa nói giữ số khác nên đúng ý, nhưng đáng một câu hỏi riêng sau. Powerzoo Y12P5 `33TNV88-GGE` và acepow n112 `Accessed` mới trên thân cũ (câu 3, 4 ở trên) chưa có trả lời.
+
+**Chuỗi gộp #1500 → #1504 → #1503 → #1506 lên main ee8285e3** (đã có #1536, #1541, #1542, #1545):
+- Xung đột: vẫn DUY NHẤT `suppliers/quality-baseline.json`, ở #1503 và #1506; #1500 → #1504 sạch. Cách gỡ như phần đầu (checkout --ours, rồi `quality.mjs --write-baseline` sau MỖI merge, `--check` qua, commit).
+- Trên cây gộp cuối: test 2.898, 2.896 qua, 0 hỏng, 2 bỏ qua; verify 0 lỗi (440 bản ghi); tab-to-may-so 0 lệch cả 9 nhóm; spec-diff `--gate` main → chuỗi thoát 0, đảo vai 0 → 0 (bản ghi 66.154 → 72.229); quality `--check` hỏng 4 chỉ số (fuel75 thiếu đơn vị 10,2 %, tank thiếu enclosure 64,1 %, engPower thiếu speed 61,7 %, bore 54 model mâu thuẫn) cho tới khi `--write-baseline`; sau đó qua.
+- CI từng PR ở SHA lần 2 xanh; chưa kiểm CI ở SHA lần 3 (đẩy sau lần soát; xem trạng thái PR trước khi merge).
+
+**Không còn câu chặn.** Còn mở: câu 3 (acepow n112 ngày Accessed), câu 4 (powerzoo Y12P5), lỗi "nên sửa" lần 1 ngoài phạm vi (URL hai số n của elitech 3001 + 174, powerzoo 2002 + 398, genlitec 2002 + 552; 147 dòng hình học mới tự mâu thuẫn).
