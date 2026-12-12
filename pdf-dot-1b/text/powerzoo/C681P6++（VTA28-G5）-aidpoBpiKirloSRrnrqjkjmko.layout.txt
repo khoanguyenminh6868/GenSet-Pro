@@ -1,0 +1,195 @@
+  C681P6                                                                      GENERATOR MODEL                    C681P6
+
+    Powered by Cummins®                                                       Generator                    PRP           ESP
+                                                                              specificationsl
+Emergency Standby Power (ESP):                                                                     kW/kVA 545/681 600/750
+Applicable for supplying power to varying electrical load for the duration    Power
+of power interruption of a reliable utili ty source. Emergency Standby Power
+(ESP) is in accordance with ISO 8528. Fuel Stop power in accordance with ISO  Rated speed          r.p.m.        1800
+3046, AS 2789, DIN 6271 and BS 5514.
+Prime Power (PRP):                                                            Available voltages   V            220~480
+Applicable for supplying power to varying electrical load for unlimited
+hours. Prime Power (PRP) is in accordance with ISO 8528. Ten percent          Frequency            Hz            60
+overload capabili ty is avai lable in accordance with ISO 3046, AS 2789, DIN
+6271 and BS 5514.                                                             Phase                              3-PH
+Continuous Power (COP):
+Applicable for supplying power continuously to a constant electrical load     Power factor         Cosφ          0.8
+for unlimi ted hours. Continuous Power (COP) in accordance wi th ISO 8528,
+ISO 3046, AS 2789, DIN6271 and BS 5514.                                       Fuel cons 100%       L/H           154
+Powerzoo generators are CE certified and conform to the following
+Directives:                                                                   Starting power       VDC           24V
+•EN 12100: 2010, EN ISO 8528-13: 2016, EN 60204-1: 2018,                                            Ah           120
+•EN 61000-6-2: 2019, 2006/42/CE Machinery safety                              Recommended
+•2014/35/EU Low voltage                                                       battery                              2
+•2014/30/EU Electromagnetic compatibility
+•Power according to ISO 8528 and ISO 3046                                     Number of batteries
+•Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity.
+Information based on standard specification equipment unless otherwise
+stated.
+
+                                                                              Auxiliary voltage    A             35
+
+Dimension and Weight                                                           DIMENSION                   OPEN  SILENT TYPE
+                                                                                                           TYPE
+                                                                              Length (L)
+                                                                              Width (W)            mm      3800        5812
+                                                                              Height (H)                               2090
+                                                                              Dry Weight           mm      1494        2520
+                                                                               Fuel tank                               9780
+                                                                                                   mm      2383        1000
+
+                                                                                                   kg      5675
+
+                                                                                                   L       1000
+
+Powerzoo has the right to modify any feature without prior notice. Weights and dimensions based on standard products. Illustrations
+may include optional equipment. Technical data described in this catalogue correspond to the available information at the moment of
+printing. The illustrations and images are indicative and may not coincide in their entirety with the product. Industrial design under
+patent.
+
+                      www.powerzoos.com                                                                    E-mail: info@powerzoos.com
+                                                                                                               Tel: +86 13358296663
+C681P6
+
+Powered by Cummins®
+
+                                                                                              Engine Specifications
+
+ENGINE                                    Cummins®                 ENGINE                                         Cummins®
+
+Engine model                              VTA28-G5                 Total lubrication system capacity  83 L
+Number of cylinders                       12                       Coolant capacity (with radiator)   83 L
+Cylinder arrangement                      Vertical in-line         Speed stability (%)                ≤3%
+Cycle                                     Four stroke              Start type                         Electrical
+Aspiration                                                                                            Jacket water after cooled
+Bore × Stroke                             Turbocharged, and aftercooCleodoling system design          50% ethylene glycol; 50% water
+Displacement                                                                                          50℃
+Fuel system                               140 × 152 mm             Coolant ratio                      19.6 kWm
+Prime power/Speed                                                  limiting ambient temp.             12.5 m³ /S
+Standby power/Speed                       28 L                     Fan power                          173 L/H
+                                          Direct injection         Cooling system air flow            154 L/H
+Speed governor                            Cummins PT               Consumption @ 100% load ESP        118 L/H
+                                          608/1800 (kW/rpm)        Consumption @ 100% load PRP        84 L/H
+Cooling system (open type)                671/1800 (kW/rpm)        Consumption @ 75% load PRP
+Cooling system (silent type)                                       Consumption @ 50% load PRP
+                                          Electronic
+                    Features:
+                                          40℃ tropical radiator
+                         •Diesel engine   50℃ tropical radiator
+                         •4-stroke cycle
+                         •Water-cooled    •Dry air filter                                     •Jacket coolant heater (Optional)
+                                          •Radiator with pusher fan                           •Lube oil heater (Optional)
+ALTERNATOR                                •Moving parts protection                            •Engine filter heater (Optional)
+                                          •Radiator water level sensor (Optional)             •Fuel inlet line heater (Optional)
+Exciter type                              •55 degree radiator (Optional)                      •Heavy duty air filter (Optional)
+Power factor
+Voltage adjust range                                                                          Alternator Specification
+
+                                                                   ALTERNATOR
+
+                                          Brushless, self-excited  Voltage regulation NL-FL           ≤±1.0%
+                                          0.8                      Insulation grade                   H
+                                          ≥5%                      Protection grade                   IP23
+
+Options:                                  •Space heater                                       •Rotor sensor
+                                          •Digital AVR                                        •Double bearing
+•AREP/PMG/EBS                             •Severe environmental impregnation                  •Drip proof cover
+•Air inlet filter (5% deration)           •Stator sensor                                      •Terminal box IP44
+•louver (5% deration)                     •PT100
+                                                                                                            E-mail: info@powerzoos.com
+                                                            www.powerzoos.com                                    Tel: +86 13358296663
+C681P6
+
+Powered by Cummins®
+
+                                                                   Controller Brands
+
+                                                                   Controller Functions
+
+OPTIONAL CONFIGURATION             Stand-alone   Stand-alone    Synchronization  Synchronization
+                                       Basic      Advanced            Basic         Advanced
+Voltage between phases
+Voltage between neutral and phase             ●              ●  ●                ●
+Current intensities                           ●              ●
+Frequency                                     ●              ●  ●                ●
+Apparent power (kVA)                          ●              ●
+Active power (kW)                             ●              ●  ●                ●
+Reactive power (kVAr)                         ●              ●
+Power factor                                  ●              ●  ●                ●
+Coolant temperature                           ●              ●
+Oil pressure                                  ●              ●  ●                ●
+Battery voltage                               ●              ●
+R.P.M.                                        ●              ●  ●                ●
+Battery charge alternator voltage             ●              ●
+High water temperature by sensor              ●              ●  ●                ●
+Low oil pressure by sensor                    ●              ●
+Unexpected shutdown                           ●              ●  ●                ●
+Fuel storage by sensor                        ●              ●
+Stop failure/Start failure                    ●              ●  ●                ●
+Overspeed/Underspeed                          ●              ●
+● Standard ○ Optional                         ●              ●  ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                   www.powerzoos.com                             E-mail: info@powerzoos.com
+                                                                                     Tel: +86 13358296663
+ C681P6                             Stand-alone   Stand-alone    Synchronization    Synchronization
+                                        Basic      Advanced            Basic           Advanced
+   Powered by Cummins®
+                                               ●              ●                  ●                  ●
+OPTIONAL CONFIGURATION                         ●              ●                  ●                  ●
+                                               ●              ●                  ●                  ●
+Emergency stop                                 ●              ●                  ●                  ●
+High/Low frequency                             ●              ●                  ●                  ●
+High/Low voltage                               ●              ●                  ●                  ●
+Short-circuit                                  ●              ●                  ●                  ●
+Incorrect phase sequence                       ●              ●                  ●                  ●
+Inverse power                                  ●              ●                  ●                  ●
+Overload                                       ●              ●                  ●                  ●
+Total hour counter                             ●              ●                  ●                  ●
+Kilowatt meter                                 ●              ●                  ●                  ●
+Starts valid counters                          ●              ●                  ●                  ●
+Maintenance                                    ●              ●                  ●                  ●
+USB                                            ●              ●                  ●                  ●
+Software for PC                                ●              ●                  ●                  ●
+Alarm history                                  ●              ●                  ●                  ●
+External start                                 ●              ●                  ●                  ●
+Start inhibition                               ●              ●                  ●                  ●
+Mains failure start                            ●              ●                  ●                  ●
+Pre-heating engine control                     ●              ●                  ●                  ●
+Fuel transfer control                          ●              ●                  ●                  ●
+Engine temperature control                     ●              ●                  ●                  ●
+Programmable alarms                            ●              ●                  ●                  ●
+Genset start function in test mode                            ●                  ●                  ●
+Programmable outputs                                          ●                  ●                  ●
+Multilingual                                                  ●                  ●                  ●
+RS485                                                                            ●                  ●
+Modbus IP                                                                                           ●
+J1939                               ○                  ○         ○                                  ○
+Synchronization                                                                                     ○
+Mains synchronization               ○                  ○         ○                                  ○
+Fuel level (%)                                                                                      ○
+Low water level                     ○                  ○         ○
+GSM/GPRS modem
+Remote screen                       ○                  ○         ○
+● Standard ○ Optional
+
+                                    www.powerzoos.com                               E-mail: info@powerzoos.com
+                                                                                        Tel: +86 13358296663
+

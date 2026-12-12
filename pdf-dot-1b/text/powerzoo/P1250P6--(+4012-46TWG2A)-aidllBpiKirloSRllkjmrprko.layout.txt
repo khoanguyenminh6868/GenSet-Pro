@@ -1,0 +1,190 @@
+  P1250P6                                                                     GENERATOR MODEL                    P1250P6
+
+    Powered by Perkins®                                                       Generator                    PRP                 ESP
+                                                                              specificationsl
+Emergency Standby Power (ESP):                                                Power                kW/kVA 1000/125 1100/1365
+Applicable for supplying power to varying electrical load for the duration                                               0
+of power interruption of a reliable utili ty source. Emergency Standby Power  Rated speed
+(ESP) is in accordance with ISO 8528. Fuel Stop power in accordance with ISO                       r.p.m.        1800
+3046, AS 2789, DIN 6271 and BS 5514.
+Prime Power (PRP):                                                            Available voltages   V            220~480
+Applicable for supplying power to varying electrical load for unlimited
+hours. Prime Power (PRP) is in accordance with ISO 8528. Ten percent          Frequency            Hz            60
+overload capabili ty is avai lable in accordance with ISO 3046, AS 2789, DIN
+6271 and BS 5514.                                                             Phase                              3-PH
+Continuous Power (COP):
+Applicable for supplying power continuously to a constant electrical load     Power factor         Cosφ          0.8
+for unlimi ted hours. Continuous Power (COP) in accordance wi th ISO 8528,
+ISO 3046, AS 2789, DIN6271 and BS 5514.                                       Fuel cons 100%       L/H           266
+POWERZOO generators are CE certified and conform to the following
+Directives:                                                                   Starting power       kW            16.4
+•EN 12100: 2010, EN ISO 8528-13: 2016, EN 60204-1: 2018,                                                         100
+•EN 61000-6-2: 2019, 2006/42/CE Machinery safety                              Recommended Ah
+•2014/35/EU Low voltage                                                       battery                              2
+•2014/30/EU Electromagnetic compatibility
+•Power according to ISO 8528 and ISO 3046                                     Number of batteries
+•Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity.
+Information based on standard specification equipment unless otherwise
+stated.
+
+                                                                              Auxiliary voltage    VDC           24V
+
+Dimension and Weight                                                          DIMENSION                    OPEN  SILENT TYPE
+                                                                                                           TYPE
+                                                                              Length (L)
+                                                                              Width (W)            mm      4410        5812
+                                                                              Height (H)
+                                                                              Dry weight           mm      2000        2240
+                                                                               Fuel tank
+                                                                                                   mm      2250        2550
+
+                                                                                                   kg      7850        10970
+
+                                                                                                   L       TBD                 TBD
+
+POWERZOO has the right to modify any feature without prior notice. Weights and dimensions based on standard products. Illustrations
+may include optional equipment. Technical data described in this catalogue correspond to the available information at the moment of
+printing. The illustrations and images are indicative and may not coincide in their entirety with the product. Industrial design under
+patent.
+
+                      www.powerzoos.com                                                            E-mail: info@powerzoos.com
+                                                                                                       Tel: +86 13358296663
+P1250P6
+
+Powered by Perkins®
+
+                                                                                                 Engine Specifications
+
+ENGINE                                    Perkins®                     ENGINE                                          Perkins®
+
+Engine model                              4012-46TWG2A                 Total lubrication system capacity  196L
+Number of cylinders                       12                           Coolant capacity (with radiator)   177L
+Cylinder arrangement                      60°V                         Speed stability (%)                ≤5%
+Cycle                                     Four stroke                  Start type                         Electrical
+Aspiration                                Turbocharged and air to air  Maximum exhaust temperature        430°C
+Bore × Stroke                             charge cooled                Exhaust gas flow                   235 m³/min
+Displacement                              160*190 mm                   Maximum allowed back pressure      5.0 kPa
+Compression ratio                         45.84L                       Intake air flow                    TBD
+Prime power/Speed                         13:1                         Cooling air flow                   TBD
+Standby power/Speed                       1106/1800 (kW/rpm)           Consumption @ 100% load ESP        298L/H
+Speed governor                            1217/1800 (kW/rpm)           Consumption @ 100% load PRP        266L/H
+Cooling system (open type)                Electronical                 Consumption @ 75% load PRP         TBDL/H
+Cooling system (silent type)              40℃ tropical radiator        Consumption @ 50% load PRP         TBDL/H
+                                          50℃ tropical radiator
+                    Features:
+                                          •Dry air filter                                        •Jacket coolant heater (Optional)
+                         •Diesel engine   •Radiator with pusher fan                              •Lube oil heater (Optional)
+                         •4-stroke cycle  •Moving parts protection                               •Engine filter heater (Optional)
+                         •Water-cooled    •Radiator water level sensor (Optional)                •Fuel inlet line heater (Optional)
+                                          •55 degree radiator (Optional)                         •Heavy duty air filter (Optional)
+ALTERNATOR
+                                                                                                 Alternator Specification
+Exciter type
+Power factor                                                           ALTERNATOR
+Voltage adjust range
+                                          Brushless, self-excited      Voltage regulation NL-FL           ≤±1.0%
+                                          0.8                          Insulation grade                   H
+                                          ≥5%                          Protection grade                   IP23
+
+Options:                                  •Space heater                                          •Rotor sensor
+                                          •Digital AVR                                           •Double bearing
+•AREP/PMG/EBS                             •Severe environmental impregnation                     •Drip proof cover
+•Air inlet filter (5% deration)           •Stator sensor                                         •Terminal box IP44
+•louver (5% deration)                     •PT100
+                                                                                                 E-mail: info@powerzoos.com
+                                                    www.powerzoos.com                                 Tel: +86 13358296663
+P1250P6
+
+Powered by Perkins®
+
+                                                                   Controller Brands
+
+                                                                   Controller Functions
+
+OPTIONAL CONFIGURATION             Stand-alone   Stand-alone    Synchronization  Synchronization
+                                       Basic      Advanced            Basic         Advanced
+Voltage between phases
+Voltage between neutral and phase             ●              ●  ●                ●
+Current intensities                           ●              ●
+Frequency                                     ●              ●  ●                ●
+Apparent power (kVA)                          ●              ●
+Active power (kW)                             ●              ●  ●                ●
+Reactive power (kVAr)                         ●              ●
+Power factor                                  ●              ●  ●                ●
+Coolant temperature                           ●              ●
+Oil pressure                                  ●              ●  ●                ●
+Battery voltage                               ●              ●
+R.P.M.                                        ●              ●  ●                ●
+Battery charge alternator voltage             ●              ●
+High water temperature by sensor              ●              ●  ●                ●
+Low oil pressure by sensor                    ●              ●
+Unexpected shutdown                           ●              ●  ●                ●
+Fuel storage by sensor                        ●              ●
+Stop failure/Start failure                    ●              ●  ●                ●
+Overspeed/Underspeed                          ●              ●
+● Standard ○ Optional                         ●              ●  ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                   www.powerzoos.com               E-mail: info@powerzoos.com
+                                                                       Tel: +86 13358296663
+ P1250P6                            Stand-alone   Stand-alone    Synchronization    Synchronization
+                                        Basic      Advanced            Basic           Advanced
+   Powered by Perkins®
+                                               ●              ●                  ●                  ●
+OPTIONAL CONFIGURATION                         ●              ●                  ●                  ●
+                                               ●              ●                  ●                  ●
+Emergency stop                                 ●              ●                  ●                  ●
+High/Low frequency                             ●              ●                  ●                  ●
+High/Low voltage                               ●              ●                  ●                  ●
+Short-circuit                                  ●              ●                  ●                  ●
+Incorrect phase sequence                       ●              ●                  ●                  ●
+Inverse power                                  ●              ●                  ●                  ●
+Overload                                       ●              ●                  ●                  ●
+Total hour counter                             ●              ●                  ●                  ●
+Kilowatt meter                                 ●              ●                  ●                  ●
+Starts valid counters                          ●              ●                  ●                  ●
+Maintenance                                    ●              ●                  ●                  ●
+USB                                            ●              ●                  ●                  ●
+Software for PC                                ●              ●                  ●                  ●
+Alarm history                                  ●              ●                  ●                  ●
+External start                                 ●              ●                  ●                  ●
+Start inhibition                               ●              ●                  ●                  ●
+Mains failure start                            ●              ●                  ●                  ●
+Pre-heating engine control                     ●              ●                  ●                  ●
+Fuel transfer control                          ●              ●                  ●                  ●
+Engine temperature control                     ●              ●                  ●                  ●
+Programmable alarms                            ●              ●                  ●                  ●
+Genset start function in test mode                            ●                  ●                  ●
+Programmable outputs                                          ●                  ●                  ●
+Multilingual                                                  ●                  ●                  ●
+RS485                                                                            ●                  ●
+Modbus IP                                                                                           ●
+J1939                               ○                  ○         ○                                  ○
+Synchronization                                                                                     ○
+Mains synchronization               ○                  ○         ○                                  ○
+Fuel level (%)                                                                                      ○
+Low water level                     ○                  ○         ○
+GSM/GPRS modem
+Remote screen                       ○                  ○         ○
+● Standard ○ Optional
+
+                                    www.powerzoos.com               E-mail: info@powerzoos.com
+                                                                        Tel: +86 13358296663
+

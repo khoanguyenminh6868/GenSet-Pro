@@ -1,0 +1,192 @@
+  W3000P5                                                                     GENERATOR MODEL                    W3000P5
+
+    Powered by Weichai®                                                       Generator                    PRP                 ESP
+                                                                              specificationsl
+Emergency Standby Power (ESP):                                                Power                kW/kVA 2400/300 2640/3300
+Applicable for supplying power to varying electrical load for the duration                                               0
+of power interruption of a reliable utili ty source. Emergency Standby Power  Rated speed
+(ESP) is in accordance with ISO 8528. Fuel Stop power in accordance with ISO                       r.p.m.        1500
+3046, AS 2789, DIN 6271 and BS 5514.
+Prime Power (PRP):                                                            Available voltages   V            380~415
+Applicable for supplying power to varying electrical load for unlimited
+hours. Prime Power (PRP) is in accordance with ISO 8528. Ten percent          Frequency            Hz            50
+overload capabili ty is avai lable in accordance with ISO 3046, AS 2789, DIN
+6271 and BS 5514.                                                             Phase                              3-PH
+Continuous Power (COP):
+Applicable for supplying power continuously to a constant electrical load     Power factor         Cosφ          0.8
+for unlimi ted hours. Continuous Power (COP) in accordance wi th ISO 8528,
+ISO 3046, AS 2789, DIN6271 and BS 5514.                                       Fuel cons 100%       L/H           608
+POWERZOO generators are CE certified and conform to the following
+Directives:                                                                   Starting power       kW            2×10
+•EN 12100: 2010, EN ISO 8528-13: 2016, EN 60204-1: 2018,                                                         100
+•EN 61000-6-2: 2019, 2006/42/CE Machinery safety                              Recommended Ah
+•2014/35/EU Low voltage                                                       battery                              8
+•2014/30/EU Electromagnetic compatibility
+•Power according to ISO 8528 and ISO 3046                                     Number of batteries
+•Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity.
+Information based on standard specification equipment unless otherwise
+stated.
+
+                                                                              Auxiliary voltage    VDC           24V
+
+Dimension and Weight                                                          DIMENSION                    OPEN  SILENT TYPE
+                                                                                                           TYPE
+                                                                              Length (L)
+                                                                              Width (W)            mm      6500        12192
+                                                                              Height (H)
+                                                                              Dry weight           mm      2850        2438
+                                                                               Fuel tank
+                                                                                                   mm      3290        2591
+
+                                                                                                   kg      NA                  NA
+
+                                                                                                   L       NA                  NA
+
+POWERZOO has the right to modify any feature without prior notice. Weights and dimensions based on standard products. Illustrations
+may include optional equipment. Technical data described in this catalogue correspond to the available information at the moment of
+printing. The illustrations and images are indicative and may not coincide in their entirety with the product. Industrial design under
+patent.
+
+                      www.powerzoos.com                                                            E-mail: info@powerzoos.com
+                                                                                                       Tel: +86 13358296663
+W3000P5
+
+Powered by Weichai®
+
+                                                                                 Engine Specifications
+
+ENGINE                           Weichai®              ENGINE                                          Weichai®
+
+Engine model                  16M55D2900E310           Total lubrication system capacity  500 L
+Number of cylinders           16                       Coolant capacity (engine only)     261.3 L
+Cylinder arrangement          V-Type                   Speed stability (%)                ≤3%
+Cycle                         Four stroke              Start type                         Electrical
+Aspiration                    Turbocharging and                                           740℃
+Bore × Stroke                 intercooling             Maximum exhaust temperature        13266 kg/h
+Displacement                  180×215 mm                                                  15 kPa
+Compression ratio             87.5 L                   Exhaust gas flow                   12759 kg/h
+Prime power/Speed             16.5:1                   Maximum allowed back pressure      TBD
+Standby power/Speed           2646/1500 (kW/rpm)       Intake air flow                    668.8 L/H
+Speed governor                2900/1500 (kW/rpm)       Cooling air flow                   608 L/H
+Cooling system (open type)    ECU                      Consumption @ 100% load ESP        456 L/H
+Cooling system (silent type)  40℃ tropical radiator    Consumption @ 100% load PRP        304 L/H
+                              50℃ tropical radiator    Consumption @ 75% load PRP
+                                                       Consumption @ 50% load PRP
+
+Features:                        •Dry air filter                                 •Jacket coolant heater (Optional)
+                                 •Radiator with pusher fan                       •Lube oil heater (Optional)
+•Diesel engine                   •Moving parts protection                        •Engine filter heater (Optional)
+•4-stroke cycle                  •Radiator water level sensor (Optional)         •Fuel inlet line heater (Optional)
+•Water-cooled                    •55 degree radiator (Optional)                  •Heavy duty air filter (Optional)
+
+                                                                                 Alternator Specification
+
+ALTERNATOR                    Brushless, self-excited  ALTERNATOR                         ≤±1.0%
+                              0.8                                                         H
+Exciter type                  ≥5%                      Voltage regulation NL-FL           IP23
+Power factor                                           Insulation grade
+Voltage adjust range                                   Protection grade
+
+Options:                         •Space heater                                   •Rotor sensor
+                                 •Digital AVR                                    •Double bearing
+•AREP/PMG/EBS                    •Severe environmental impregnation              •Drip proof cover
+•Air inlet filter (5% deration)  •Stator sensor                                  •Terminal box IP44
+•louver (5% deration)            •PT100                                          •Double bearing
+
+                                 www.powerzoos.com                               E-mail: info@powerzoos.com
+                                                                                     Tel: +86 13358296663
+W3000P5
+
+Powered by Weichai®
+
+                                                                   Controller Brands
+
+                                                                   Controller Functions
+
+OPTIONAL CONFIGURATION             Stand-alone   Stand-alone    Synchronization  Synchronization
+                                       Basic      Advanced            Basic         Advanced
+Voltage between phases
+Voltage between neutral and phase             ●              ●  ●                ●
+Current intensities                           ●              ●
+Frequency                                     ●              ●  ●                ●
+Apparent power (kVA)                          ●              ●
+Active power (kW)                             ●              ●  ●                ●
+Reactive power (kVAr)                         ●              ●
+Power factor                                  ●              ●  ●                ●
+Coolant temperature                           ●              ●
+Oil pressure                                  ●              ●  ●                ●
+Battery voltage                               ●              ●
+R.P.M.                                        ●              ●  ●                ●
+Battery charge alternator voltage             ●              ●
+High water temperature by sensor              ●              ●  ●                ●
+Low oil pressure by sensor                    ●              ●
+Unexpected shutdown                           ●              ●  ●                ●
+Fuel storage by sensor                        ●              ●
+Stop failure/Start failure                    ●              ●  ●                ●
+Overspeed/Underspeed                          ●              ●
+● Standard ○ Optional                         ●              ●  ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                   www.powerzoos.com               E-mail: info@powerzoos.com
+                                                                       Tel: +86 13358296663
+  W3000P5                           Stand-alone   Stand-alone    Synchronization    Synchronization
+                                        Basic      Advanced            Basic           Advanced
+   Powered by Weichai®
+                                               ●              ●                  ●                  ●
+OPTIONAL CONFIGURATION                         ●              ●                  ●                  ●
+                                               ●              ●                  ●                  ●
+Emergency stop                                 ●              ●                  ●                  ●
+High/Low frequency                             ●              ●                  ●                  ●
+High/Low voltage                               ●              ●                  ●                  ●
+Short-circuit                                  ●              ●                  ●                  ●
+Incorrect phase sequence                       ●              ●                  ●                  ●
+Inverse power                                  ●              ●                  ●                  ●
+Overload                                       ●              ●                  ●                  ●
+Total hour counter                             ●              ●                  ●                  ●
+Kilowatt meter                                 ●              ●                  ●                  ●
+Starts valid counters                          ●              ●                  ●                  ●
+Maintenance                                    ●              ●                  ●                  ●
+USB                                            ●              ●                  ●                  ●
+Software for PC                                ●              ●                  ●                  ●
+Alarm history                                  ●              ●                  ●                  ●
+External start                                 ●              ●                  ●                  ●
+Start inhibition                               ●              ●                  ●                  ●
+Mains failure start                            ●              ●                  ●                  ●
+Pre-heating engine control                     ●              ●                  ●                  ●
+Fuel transfer control                          ●              ●                  ●                  ●
+Engine temperature control                     ●              ●                  ●                  ●
+Programmable alarms                            ●              ●                  ●                  ●
+Genset start function in test mode                            ●                  ●                  ●
+Programmable outputs                                          ●                  ●                  ●
+Multilingual                                                  ●                  ●                  ●
+RS485                                                                            ●                  ●
+Modbus IP                                                                                           ●
+J1939                               ○                  ○         ○                                  ○
+Synchronization                                                                                     ○
+Mains synchronization               ○                  ○         ○                                  ○
+Fuel level (%)                                                                                      ○
+Low water level                     ○                  ○         ○
+GSM/GPRS modem
+Remote screen                       ○                  ○         ○
+● Standard ○ Optional
+
+                                    www.powerzoos.com               E-mail: info@powerzoos.com
+                                                                        Tel: +86 13358296663
+

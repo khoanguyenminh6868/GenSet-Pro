@@ -1,0 +1,190 @@
+  YC2200P5                                                                    GENERATOR MODEL                   YC2200P5
+
+    Powered by YUCHAI®                                                        Generator                    PRP          ESP
+                                                                              specificationsl
+Emergency Standby Power (ESP):                                                Power                kW/kVA 1760/220 1936/2420
+Applicable for supplying power to varying electrical load for the duration                                               0
+of power interruption of a reliable utili ty source. Emergency Standby Power  Rated speed
+(ESP) is in accordance with ISO 8528. Fuel Stop power in accordance with ISO                       r.p.m.        1500
+3046, AS 2789, DIN 6271 and BS 5514.
+Prime Power (PRP):                                                            Available voltages   V            380~415
+Applicable for supplying power to varying electrical load for unlimited
+hours. Prime Power (PRP) is in accordance with ISO 8528. Ten percent          Frequency            Hz            50
+overload capabili ty is avai lable in accordance with ISO 3046, AS 2789, DIN
+6271 and BS 5514.                                                             Phase                              3-PH
+Continuous Power (COP):
+Applicable for supplying power continuously to a constant electrical load     Power factor         Cosφ          0.8
+for unlimi ted hours. Continuous Power (COP) in accordance wi th ISO 8528,
+ISO 3046, AS 2789, DIN6271 and BS 5514.                                       Fuel cons 100%       L/H           493.9
+POWERZOO generators are CE certified and conform to the following
+Directives:                                                                   Starting power       kW             11
+•EN 12100: 2010, EN ISO 8528-13: 2016, EN 60204-1: 2018,                                                         100
+•EN 61000-6-2: 2019, 2006/42/CE Machinery safety                              Recommended Ah
+•2014/35/EU Low voltage                                                       battery                              8
+•2014/30/EU Electromagnetic compatibility
+•Power according to ISO 8528 and ISO 3046                                     Number of batteries
+•Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity.
+Information based on standard specification equipment unless otherwise
+stated.
+
+                                                                              Auxiliary voltage    VDC           24V
+
+Dimension and Weight                                                          DIMENSION                    OPEN  SILENT TYPE
+                                                                                                           TYPE
+                                                                              Length (L)
+                                                                              Width (W)            mm      5410        14192
+                                                                              Height (H)
+                                                                              Dry weight           mm      2600         2438
+                                                                               Fuel tank
+                                                                                                   mm      2985         2590
+
+                                                                                                   kg      NA                  NA
+
+                                                                                                   L       NA                  NA
+
+POWERZOO has the right to modify any feature without prior notice. Weights and dimensions based on standard products. Illustrations
+may include optional equipment. Technical data described in this catalogue correspond to the available information at the moment of
+printing. The illustrations and images are indicative and may not coincide in their entirety with the product. Industrial design
+under patent.
+
+                      www.powerzoos.com                                                            E-mail: info@powerzoos.com
+                                                                                                       Tel: +86 13358296663
+YC2200P5
+
+Powered by YUCHAI®
+
+                                                                                             Engine Specifications
+
+ENGINE                                                 YUCHAI®     ENGINE                                          YUCHAI®
+
+Engine model                              YC16VC3000-D31           Total lubrication system capacity  520 L
+Number of cylinders                       16                       Coolant capacity (with radiator)   800 L
+Cylinder arrangement                      Vertical, V-type         Speed stability (%)                ≤3%
+Cycle                                     4 stroke                 Start type                         Electrical
+Aspiration                                Turbocharged, air-air    Maximum exhaust temperature        570 °C
+Bore × Stroke                             intercooled              Exhaust gas flow                   426 m³/min
+Displacement                              200*210mm                Maximum allowed back pressure      10 kPa
+Compression ratio                         105.56L                  Intake air flow                    194 m³/min
+Prime power/Speed                         13.5:1                   Cooling air flow                   TBA
+Standby power/Speed                       2005 /1500 (kW/rpm)      Consumption @ 100% load ESP        566.2 L/H
+Speed governor                             2206/1500 (kW/rpm)      Consumption @ 100% load PRP        493.9 L/H
+Cooling system (open type)                ECU                      Consumption @ 75% load PRP         376.4 L/H
+Cooling system (silent type)              40℃ tropical radiator    Consumption @ 50% load PRP         269.3 L/H
+                                          50℃ tropical radiator
+                    Features:
+                                          •Dry air filter                                    •Jacket coolant heater (Optional)
+                         •Diesel engine   •Radiator with pusher fan                          •Lube oil heater (Optional)
+                         •4-stroke cycle  •Moving parts protection                           •Engine filter heater (Optional)
+                         •Water-cooled    •Radiator water level sensor (Optional)            •Fuel inlet line heater (Optional)
+                                          •55 degree radiator (Optional)                     •Heavy duty air filter (Optional)
+ALTERNATOR
+                                                                                             Alternator Specification
+Exciter type
+Power factor                                                       ALTERNATOR
+Voltage adjust range
+                                          Brushless, self-excited  Voltage regulation NL-FL           ≤±1.0%
+                                          0.8                      Insulation grade                   H
+                                          ≥5%                      Protection grade                   IP23
+
+Options:                                  •Space heater                                      •Rotor sensor
+                                          •Digital AVR                                       •Double bearing
+•AREP/PMG/EBS                             •Severe environmental impregnation                 •Drip proof cover
+•Air inlet filter (5% deration)           •Stator sensor                                     •Terminal box IP44
+•louver (5% deration)                     •PT100
+                                                                                              E-mail: info@powerzoos.com
+                                          www.powerzoos.com                                        Tel: +86 13358296663
+YC2200P5
+
+Powered by YUCHAI®
+
+                                                                   Controller Brands
+
+                                                                   Controller Functions
+
+OPTIONAL CONFIGURATION             Stand-alone   Stand-alone    Synchronization  Synchronization
+                                       Basic      Advanced            Basic         Advanced
+Voltage between phases
+Voltage between neutral and phase             ●              ●  ●                ●
+Current intensities                           ●              ●
+Frequency                                     ●              ●  ●                ●
+Apparent power (kVA)                          ●              ●
+Active power (kW)                             ●              ●  ●                ●
+Reactive power (kVAr)                         ●              ●
+Power factor                                  ●              ●  ●                ●
+Coolant temperature                           ●              ●
+Oil pressure                                  ●              ●  ●                ●
+Battery voltage                               ●              ●
+R.P.M.                                        ●              ●  ●                ●
+Battery charge alternator voltage             ●              ●
+High water temperature by sensor              ●              ●  ●                ●
+Low oil pressure by sensor                    ●              ●
+Unexpected shutdown                           ●              ●  ●                ●
+Fuel storage by sensor                        ●              ●
+Stop failure/Start failure                    ●              ●  ●                ●
+Overspeed/Underspeed                          ●              ●
+● Standard ○ Optional                         ●              ●  ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                                                ●                ●
+
+                                   www.powerzoos.com               E-mail: info@powerzoos.com
+                                                                       Tel: +86 13358296663
+ YC2200P5                           Stand-alone   Stand-alone    Synchronization    Synchronization
+                                        Basic      Advanced            Basic           Advanced
+   Powered by YUCHAI®
+                                               ●              ●                  ●                  ●
+OPTIONAL CONFIGURATION                         ●              ●                  ●                  ●
+                                               ●              ●                  ●                  ●
+Emergency stop                                 ●              ●                  ●                  ●
+High/Low frequency                             ●              ●                  ●                  ●
+High/Low voltage                               ●              ●                  ●                  ●
+Short-circuit                                  ●              ●                  ●                  ●
+Incorrect phase sequence                       ●              ●                  ●                  ●
+Inverse power                                  ●              ●                  ●                  ●
+Overload                                       ●              ●                  ●                  ●
+Total hour counter                             ●              ●                  ●                  ●
+Kilowatt meter                                 ●              ●                  ●                  ●
+Starts valid counters                          ●              ●                  ●                  ●
+Maintenance                                    ●              ●                  ●                  ●
+USB                                            ●              ●                  ●                  ●
+Software for PC                                ●              ●                  ●                  ●
+Alarm history                                  ●              ●                  ●                  ●
+External start                                 ●              ●                  ●                  ●
+Start inhibition                               ●              ●                  ●                  ●
+Mains failure start                            ●              ●                  ●                  ●
+Pre-heating engine control                     ●              ●                  ●                  ●
+Fuel transfer control                          ●              ●                  ●                  ●
+Engine temperature control                     ●              ●                  ●                  ●
+Programmable alarms                            ●              ●                  ●                  ●
+Genset start function in test mode                            ●                  ●                  ●
+Programmable outputs                                          ●                  ●                  ●
+Multilingual                                                  ●                  ●                  ●
+RS485                                                                            ●                  ●
+Modbus IP                                                                                           ●
+J1939                               ○                  ○         ○                                  ○
+Synchronization                                                                                     ○
+Mains synchronization               ○                  ○         ○                                  ○
+Fuel level (%)                                                                                      ○
+Low water level                     ○                  ○         ○
+GSM/GPRS modem
+Remote screen                       ○                  ○         ○
+● Standard ○ Optional
+
+                                    www.powerzoos.com               E-mail: info@powerzoos.com
+                                                                        Tel: +86 13358296663
+
