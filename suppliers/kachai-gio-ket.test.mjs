@@ -115,11 +115,14 @@ test("NCC khác cùng nhãn trơn không đổi: bản sao bảng n142 dưới i
   for (const list of Object.values(coolKeys(copy2, 999))) assert.deepEqual(list, ["airflow=0,693 m3/s"]);
 });
 
-test("hipower / teksan: KHÔNG đổi (khảo sát, không sửa) — nhãn 'Cooling Air Flow' vẫn không ra số nào", () => {
+// Khảo sát của PR này (hipower / teksan) đã làm ở gio-scfm-teksan (Khoa duyệt 12/12/2026; test gio-scfm-teksan.test.mjs): nay hipower đọc
+// coolAir / airflow scfm, teksan 11 bảng có bản ghi động cơ. Ở đây chỉ giữ ca ngoài danh sách: teksan n152–n154 (máy khí, không số) vẫn 0.
+test("hipower / teksan: đã đọc ở gio-scfm-teksan; teksan n152–n154 vẫn không bản ghi", () => {
   const h = sup("hipower"), te = sup("teksan");
   for (const n of [102, 104, 106, 108, 109, 111, 123, 125, 126, 128, 129, 131]) {
     const keys = CAT.fromSupplier(only(h, n)).flatMap((o) => o.specs.map((x) => x.key));
-    assert.ok(!keys.includes("coolAir") && !keys.includes("airflow"), `hipower n${n}`);
+    assert.ok(keys.includes("coolAir") && keys.includes("airflow"), `hipower n${n}`);
   }
-  for (const n of [115, 122, 123, 131, 132, 152, 153, 154]) assert.equal(CAT.fromSupplier(only(te, n)).length, 0, `teksan n${n}`);
+  for (const n of [152, 153, 154]) assert.equal(CAT.fromSupplier(only(te, n)).length, 0, `teksan n${n}`);
+  for (const n of [115, 122, 123, 131, 132]) assert.equal(CAT.fromSupplier(only(te, n)).length, 1, `teksan n${n}`);
 });
