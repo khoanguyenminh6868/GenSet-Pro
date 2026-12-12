@@ -29,42 +29,15 @@ const DPI = 300;
 
 const N = "\\d+(?:\\.\\d+)?";
 const re = (s) => new RegExp(`^(?:${s})$`, "i");
-const NUM = re(N), PAIR = re(`${N}\\/${N}|N\\.?A\\.?`), SIZE = re("\\d{3,5}"), LPH = re(`${N}L\\/H`);
-// Một nhãn: [khoá, chữ in trên tờ, đơn vị in ở cột riêng ("" = không có), dạng giá trị (đã bỏ dấu cách), tìm nhãn theo chữ].
-const L = (key, label, form, unit = "") => ({ key, label, form, unit });
-export const TEMPLATES = {
-  keypower: {
-    pages: [1, 2],
-    // page; x = [trái, phải] ô nhãn; cols = các ô giá trị; y = mép trên dòng đầu, pitch = chiều cao dòng, n = số dòng: chỉ để
-    // khoanh vùng khối và chọn vạch chia gần nhất, ô thật lấy theo lưới dò được. grid: false = khối không có vạch chia dọc
-    // (bảng kích thước, chữ canh giữa): cột lấy theo khung, chỉ còn phép kiểm mực chạm mép giữ an toàn.
-    blocks: [
-      { page: 1, x: [0.546, 0.79], cols: [[0.794, 0.956]], y: 0.1162, pitch: 0.0447, n: 1, dark: true, rows: [L("model", "GENERATOR MODEL", re("[A-Z]{2,5}-?[A-Z]*\\d+[A-Z0-9]*"))] },
-      { page: 1, x: [0.565, 0.719], cols: [[0.794, 0.956]], y: 0.1618, pitch: 0.03771, n: 12, rows: [
-        { ...L("power", "Power", PAIR, "kW/kVA"), cols: [[0.794, 0.874], [0.8755, 0.956]] }, // hai ô PRP | ESP
-        L("rpm", "Rated speed", re("1500|1800|3000|3600"), "r.p.m."), L("volt", "Available voltages", re("\\d{3,5}(?:[~\\-\\/]\\d{3,5})*"), "V"),
-        L("hz", "Frequency", re("50|60"), "Hz"), L("phase", "Phase", re("[13]-PH")), L("pf", "Power factor", re("0\\.8|1(?:\\.0)?"), "Cosφ"),
-        L("fuel", "Fuel cons 100%", NUM, "L/H")] },
-      { page: 1, x: [0.578, 0.682], cols: [[0.735, 0.822], [0.838, 0.955]], y: 0.7543, pitch: 0.034, n: 5, grid: false, rows: [
-        L("length", "Length (L)", SIZE, "mm"), L("width", "Width (W)", SIZE, "mm"), L("height", "Height (H)", SIZE, "mm"),
-        L("weight", "Dry weight", SIZE, "kg"), L("tank", "Fuel tank", re("\\d{2,5}"), "L")] },
-      { page: 2, x: [0.05, 0.278], y: 0.1721, pitch: 0.02489, n: 13, cols: [[0.284, 0.476]], rows: [
-        L("engine", "Engine model", re("[A-Z0-9][A-Z0-9\\-\\/().]{2,}")), L("cyl", "Number of cylinders", re("\\d{1,2}")),
-        L("layout", "Cylinder arrangement", re("[A-Z°0-9,\\- ]+")), L("cycle", "Cycle", re("(?:[24]|two|four)-?strokes?")), L("asp", "Aspiration", re("[A-Z,\\-\\/& ]{6,}")),
-        L("bore", "Bore x Stroke", re(`${N}[*x×]${N}mm`)), L("disp", "Displacement", re(`${N}L`)), L("compr", "Compression ratio", re("\\d{2}(?:\\.\\d+)?:1")),
-        L("engPrime", "Prime power/Speed", re(`${N}\\/(?:1500|1800)\\(kW\\/rpm\\)`)), L("engStandby", "Standby power/Speed", re(`${N}\\/(?:1500|1800)\\(kW\\/rpm\\)`)),
-        L("gov", "Speed governor", re("[A-Z][A-Z\\-\\/ ]{2,}"))] },
-      { page: 2, x: [0.528, 0.755], y: 0.1721, pitch: 0.02489, n: 13, cols: [[0.764, 0.956]], rows: [
-        L("oil", "Total lubrication system capacity", re(`${N}L`)), L("coolant", "Coolant capacity (with radiator)", re(`${N}L`)),
-        L("start", "Start type", re("[A-Z ]{4,}")), L("fuelEsp", "Consumption @ 100% load ESP", LPH), L("fuel100", "Consumption @ 100% load PRP", LPH),
-        L("fuel75", "Consumption @ 75% load PRP", LPH), L("fuel50", "Consumption @ 50% load PRP", LPH)] },
-      { page: 2, x: [0.05, 0.278], y: 0.74, pitch: 0.0248, n: 3, cols: [[0.29, 0.476]], rows: [L("excit", "Exciter type", re("[A-Z,\\- ]{6,}"))] },
-      { page: 2, x: [0.528, 0.755], y: 0.74, pitch: 0.0248, n: 3, cols: [[0.768, 0.956]], rows: [L("insul", "Insulation grade", re("[BFH]")), // "I" của "IP23" là một nét mảnh: mô hình "best" bỏ mất ở cỡ thường (lượt 12/12: 6 / 6 lượt đọc "P23"), nên ô IP đọc
-        // bằng các lượt riêng chỉ cho phép chữ I, P và chữ số (giãn ngang làm tệ hơn: ",23", "IsP23").
-        { ...L("ip", "Protection grade", re("IP\\d{2}")), passes: [1, 1.5, 2, 2.5].map((k) => [k, "", 1, "IP0123456789"]).concat([[1, "bold", 1, "IP0123456789"], [1.5, "", 1.4, "IP0123456789"]]) }] },
-    ],
-  },
-};
+// Khung tờ theo NCC: suppliers/sheet-templates/<ncc>.json (dùng lại cho NCC khác: khung khối, nhãn, dạng giá trị, cách tìm trang
+// máy / link PDF / số web). Dạng giá trị là regex dạng chuỗi; tên trong `forms` dùng lại được; {N} = số.
+export function compileTemplate(t) {
+  const sub = (s) => s.replace(/\{N\}/g, N), forms = Object.fromEntries(Object.entries(t.forms ?? {}).map(([k, v]) => [k, sub(v)]));
+  const form = (f) => re(forms[f] ?? sub(f));
+  return { ...t, blocks: t.blocks.map((b) => ({ ...b, rows: b.rows.map((r) => ({ unit: "", ...r, form: form(r.form) })) })) };
+}
+const TPL_DIR = path.join(ROOT, "sheet-templates");
+export const TEMPLATES = Object.fromEntries(fs.readdirSync(TPL_DIR).filter((f) => f.endsWith(".json")).map((f) => [path.basename(f, ".json"), compileTemplate(JSON.parse(fs.readFileSync(path.join(TPL_DIR, f), "utf8")))]));
 
 // Ảnh PGM xám (P5) ↔ { w, h, d }.
 function pgm(buf) {
@@ -176,27 +149,55 @@ export function inkTouches(im, [x0, y0, x1, y1], tone = TONES.light) {
   return null;
 }
 // Số nét chữ (vùng mực liền nhau, nối 8 hướng, ≥ 3 điểm ảnh) trong ô.
-export function glyphs(im, [x0, y0, x1, y1], tone = TONES.light) {
+export const glyphs = (im, box, tone = TONES.light) => blobs(im, box, tone).length;
+// Các vùng mực (≥ 3 điểm ảnh) của ô: { x0, y0, x1, y1, px: [[x, y]…] } theo toạ độ trong ô, xếp trái → phải.
+export function blobs(im, [x0, y0, x1, y1], tone = TONES.light) {
   x0 = Math.round(x0); y0 = Math.round(y0); x1 = Math.round(x1); y1 = Math.round(y1);
   const w = x1 - x0 + 1, h = y1 - y0 + 1, seen = new Uint8Array(w * h), ink = (x, y) => tone.ink(im.d[(y0 + y) * im.w + x0 + x]);
-  let n = 0;
+  const out = [];
   for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
     if (seen[y * w + x] || !ink(x, y)) continue;
-    let size = 0; const st = [[x, y]]; seen[y * w + x] = 1;
+    const st = [[x, y]], px = []; seen[y * w + x] = 1;
     while (st.length) {
-      const [cx, cy] = st.pop(); size++;
+      const [cx, cy] = st.pop(); px.push([cx, cy]);
       for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) {
         const nx = cx + dx, ny = cy + dy;
         if (nx < 0 || ny < 0 || nx >= w || ny >= h || seen[ny * w + nx] || !ink(nx, ny)) continue;
         seen[ny * w + nx] = 1; st.push([nx, ny]);
       }
     }
-    if (size >= 3) n++;
+    if (px.length >= 3) out.push({ x0: Math.min(...px.map((p) => p[0])), x1: Math.max(...px.map((p) => p[0])), y0: Math.min(...px.map((p) => p[1])), y1: Math.max(...px.map((p) => p[1])), px });
   }
-  return n;
+  return out.sort((a, b) => a.x0 - b.x0);
+}
+// Ký hiệu đầu ô có gạch dưới (≤ ≥ ±) mà mô hình không có (đọc "<5%", "25%", "<+1.0%"): xác định bằng hình nét trong ảnh.
+// Cột ký hiệu = các vùng mực chồng nhau theo chiều ngang; ký hiệu có gạch = đúng hai vùng, vùng dưới là gạch ngang dẹt (cao ≤
+// ¼ rộng) nằm dưới hẳn vùng trên. Vùng trên: "<" khi điểm mực trái nhất ở giữa chiều cao, ">" khi ở trên + dưới, "+" khi có
+// nét dọc và nét ngang cắt nhau ở giữa (cột giữa và hàng giữa đều có mực suốt ≥ 60 %). Trả chuỗi ký hiệu của các cột đầu
+// trước chữ số đầu tiên + số vùng mực còn lại (so với số nét chữ phần sau: "≥" đọc thành "2" thì "25%" thừa một nét), hoặc null
+// khi một cột không đúng hình nào.
+export function barredSymbols(im, box, tone = TONES.light, n = 2) {
+  const bl = blobs(im, box, tone), cols = [];
+  for (const b of bl) { const c = cols.find((c) => b.x0 <= c.x1 && b.x1 >= c.x0); if (c) { c.b.push(b); c.x0 = Math.min(c.x0, b.x0); c.x1 = Math.max(c.x1, b.x1); } else cols.push({ x0: b.x0, x1: b.x1, b: [b] }); }
+  cols.sort((a, b) => a.x0 - b.x0);
+  let s = "";
+  for (const c of cols.slice(0, n)) {
+    if (c.b.length !== 2) break;
+    const [up, bar] = [...c.b].sort((a, b) => a.y0 - b.y0), bw = bar.x1 - bar.x0 + 1, bh = bar.y1 - bar.y0 + 1;
+    const H = up.y1 - up.y0 + 1, W = up.x1 - up.x0 + 1;
+    // Gạch: nét mảnh (ngang, hoặc xiên như ⩽ ⩾ của phông Keypower), rộng gần bằng vùng trên, xuống thấp hơn vùng trên.
+    if (!(bar.y1 > up.y1 + 1 && bw >= 0.6 * W && (bh * 4 <= bw || bar.px.length <= 0.5 * bw * bh))) return null;
+    const left = up.px.filter((p) => p[0] <= up.x0 + 1).map((p) => (p[1] - up.y0) / H);
+    const midCol = up.px.filter((p) => Math.abs(p[0] - (up.x0 + up.x1) / 2) <= 1), midRow = up.px.filter((p) => Math.abs(p[1] - (up.y0 + up.y1) / 2) <= 1);
+    if (new Set(midCol.map((p) => p[1])).size >= 0.6 * H && new Set(midRow.map((p) => p[0])).size >= 0.6 * W) s += "±";
+    else if (left.length && left.every((v) => v > 0.3 && v < 0.7)) s += "≤";
+    else if (left.length && left.some((v) => v < 0.25) && left.some((v) => v > 0.75)) s += "≥";
+    else return null;
+  }
+  return { s, rest: bl.length - 2 * [...s].length };
 }
 // Số nét chữ mà chữ đọc ra phải có: mỗi ký tự một nét, trừ i j : ; = " (hai nét) và % (ba nét); dấu cách không tính.
-const EXTRA = { i: 2, j: 2, ":": 2, ";": 2, "=": 2, '"': 2, "%": 3 };
+const EXTRA = { i: 2, j: 2, ":": 2, ";": 2, "=": 2, '"': 2, "%": 3, "≤": 2, "≥": 2, "±": 2, "®": 2 };
 export const glyphsOf = (s) => [...String(s)].reduce((a, c) => a + (/\s/.test(c) ? 0 : EXTRA[c] ?? 1), 0);
 // Ô nhận được mà số nét chữ không hợp số ký tự: nhiều nét hơn = bộ đọc bỏ sót ký tự (lượt 12/12: 5 ô "4.5 L" đọc "45L", mọi
 // lượt giống nhau, chỉ phép kiểm này bắt được); ít nét hơn ở chữ ≤ 3 ký tự = đọc thêm ký tự ("V" → "Vv"). Chữ dài ít nét hơn
@@ -218,6 +219,10 @@ export async function readSheet(pdf, template, keep = null) {
       if (keep) for (const [j, b] of T.blocks.entries()) if (b.page === p) {
         const im = ims[p], x0 = Math.round((b.x[0] - 0.02) * im.w), y0 = Math.round((b.y - 0.01) * im.h), x1 = Math.round(Math.min(0.99, Math.max(...b.cols.flat()) + 0.02) * im.w), y1 = Math.round((b.y + b.n * b.pitch + 0.01) * im.h);
         await run("pdftoppm", ["-r", String(DPI), "-gray", "-png", "-singlefile", "-f", String(p), "-l", String(p), "-x", String(x0), "-y", String(y0), "-W", String(x1 - x0), "-H", String(y1 - y0), pdf, path.join(keep, `b${j}-p${p}-x${x0}-y${y0}`)]);
+      }
+      if (keep) for (const [j, t] of (T.texts ?? []).entries()) if (t.page === p) {
+        const im = ims[p], [x0, y0, x1, y1] = [t.box[0] * im.w, t.box[1] * im.h, t.box[2] * im.w, t.box[3] * im.h].map(Math.round);
+        await run("pdftoppm", ["-r", String(DPI), "-gray", "-png", "-singlefile", "-f", String(p), "-l", String(p), "-x", String(x0), "-y", String(y0), "-W", String(x1 - x0), "-H", String(y1 - y0), pdf, path.join(keep, `t${j}-p${p}-x${x0}-y${y0}`)]);
       }
     }
     return await readImages(ims, template, dir, keep);
@@ -246,7 +251,7 @@ export async function readImages(ims, template, dir, keep = null) {
       const box = [col[0], band[0] + 3, col[1], band[1] - 3], edge = inkTouches(im, box, g.tone);
       (boxes[row.key] ||= [])[i] = [b.page, ...box.map(Math.round)];
       if (edge) { (fields[row.key] ||= [])[i] = null; bad[k] = `mực chạm mép ${edge} của ô (ô bị cắt)`; return; }
-      cells.push({ key: row.key, i, form: row.form, im, box, tone: g.tone, passes: row.passes ?? PASSES });
+      cells.push({ key: row.key, i, row, form: row.form, im, box, tone: g.tone, passes: row.passes ?? PASSES });
     });
   }
   if (cells.length) {
@@ -255,8 +260,18 @@ export async function readImages(ims, template, dir, keep = null) {
       for (const [ps, cs] of groups) { const rs = await Promise.all(ps.map((p) => readCells(cs, p, dir, ps === PASSES ? keep : null))); cs.forEach((c, j) => { c.all = rs.map((r) => r[j]); }); }
       const s = (x) => x.replace(/\s+/g, "");
       cells.forEach((c) => {
-        const all = c.all, good = all.filter((x) => c.form.test(s(x)) || c.form.test(x)), votes = new Map();
+        // `sym`: ô mở đầu bằng ký hiệu mô hình không có (≤ ≥ ±): bỏ phiếu phần sau ký hiệu, ký hiệu lấy từ hình nét (barredSymbols)
+        // và phải đúng `sym` của khung. `upper`: chữ in hoa trên tờ ("24V"), bỏ phiếu không phân biệt hoa thường.
+        const tail = (x) => c.row.sym ? x.replace(/^[^\d]*/, "") : c.row.upper ? x.toUpperCase() : x;
+        const all = c.all, good = all.map(tail).filter((x) => c.form.test(s(x)) || c.form.test(x)), votes = new Map();
         for (const x of good) votes.set(s(x), [...(votes.get(s(x)) || []), x]);
+        if (c.row.sym && votes.size) {
+          const bs = barredSymbols(c.im, c.box, c.tone, [...c.row.sym].length), sy = bs?.s;
+          // "≥" đọc thành chữ số ("25%" cho "≥5%"): bỏ dần ký tự đầu tới khi số nét bằng số vùng mực sau ký hiệu.
+          if (bs) for (const [k, v] of [...votes]) { let t = k; while (t.length > 1 && glyphsOf(t) > bs.rest) t = t.slice(1); votes.delete(k); if (glyphsOf(t) === bs.rest && c.form.test(t)) votes.set(t, [...(votes.get(t) || []), ...v.map(() => t)]); }
+          if (sy !== c.row.sym || !votes.size) { (raw[c.key] ||= [])[c.i] = all; (fields[c.key] ||= [])[c.i] = null; bad[`${c.key}${c.i ? "#2" : ""}`] = sy !== c.row.sym ? `ký hiệu đầu ô theo hình nét là "${sy ?? "?"}", khung cần "${c.row.sym}"` : `phần sau ký hiệu có ${bs.rest} nét chữ, chữ đọc: ${[...new Set(all)].map((x) => `"${x}"`).join(" ")}`; return; }
+          for (const [k, v] of [...votes]) votes.set(k, v.map((x) => c.row.sym + x));
+        }
         // Nhận: ≥ 3 lượt giống nhau và không giá trị đúng dạng nào khác có ≥ 2 lượt; hoặc 2 lượt giống nhau, không giá trị khác.
         const [top, second] = [...votes.values()].sort((a, b) => b.length - a.length);
         let ok = top && ((top.length >= 3 && !(second?.length >= 2)) || (top.length === 2 && votes.size === 1));
@@ -268,12 +283,29 @@ export async function readImages(ims, template, dir, keep = null) {
         else if (!ok) bad[`${c.key}${c.i ? "#2" : ""}`] = all.every((x) => /^N\.?\/?A\.?$|^TB[DA]$/i.test(s(x))) ? "tờ ghi " + all[0] : `không đủ phiếu: ${[...new Set(all)].map((x) => `"${x}"`).join(" ")}`;
       });
   }
+  const facts = await readFacts(ims, T, dir);
   const frac = (g, im) => g && { bands: g.bands.length, lines: g.lines.map(([a, c]) => +((a + c) / 2 / im.w).toFixed(4)), left: +(g.left / im.w).toFixed(4), right: +(g.right / im.w).toFixed(4) };
   const labelsOf = (b) => labels.filter((l) => l.b === b).map((l) => l.t);
   // boxes: ô đã cắt của từng trường, [trang, x0, y0, x1, y1] điểm ảnh 300 dpi (để đối chiếu mắt).
-  return { fields, bad, raw, boxes, grid: Object.fromEntries(T.blocks.map((b, j) => [j, grids[j] && { ...frac(grids[j], ims[b.page]), labels: labelsOf(b) }])) };
+  return { fields, bad, raw, boxes, facts, grid: Object.fromEntries(T.blocks.map((b, j) => [j, grids[j] && { ...frac(grids[j], ims[b.page]), labels: labelsOf(b) }])) };
 }
 
+// Đoạn chữ cố định của tờ (`texts` của khung): đọc cả vùng SÁU lượt, so chữ đã gộp (chữ thường, bỏ dấu cách) với từng mẫu
+// `re`; mẫu khớp ở ≥ 3 lượt thì nhận câu `text` (câu in trên tờ, mẫu đòi đúng từng chữ số). Không khớp → không ghi gì.
+export const squash = (s) => String(s).toLowerCase().replace(/\s+/g, "");
+export async function readFacts(ims, T, dir) {
+  const out = {};
+  for (const t of T.texts ?? []) {
+    const im = ims[t.page]; if (!im) continue;
+    const box = [t.box[0] * im.w, t.box[1] * im.h, t.box[2] * im.w, t.box[3] * im.h];
+    const reads = await Promise.all(PASSES.map(([k, how, sx = 1], i) => { const f = path.join(dir, `t${i}.pgm`); pgmFile(f, cut(im, box, k, how, sx)); return tess(f, 6).then((ws) => ws.map((w) => w.t).join(" ")); }));
+    for (const fct of t.facts) {
+      const rx = new RegExp(fct.re), hits = reads.filter((r) => rx.test(squash(r))).length;
+      out[fct.key] = hits >= 3 ? { text: fct.text, hits } : { text: null, hits };
+    }
+  }
+  return out;
+}
 const n1 = (s) => { const m = String(s ?? "").match(/\d+(?:\.\d+)?/); return m ? Number(m[0]) : null; };
 const same = (a, b) => a != null && b != null && String(a).toUpperCase().replace(/[^A-Z0-9/]/g, "") === String(b).toUpperCase().replace(/[^A-Z0-9/]/g, "");
 // "N.A" / "NA" là không có công suất ở mức đó.
@@ -285,14 +317,28 @@ export const confusable = (a, b) => a != null && b != null && !same(a, b) && con
 // So tờ với trang web của chính máy đó. ok = mọi trường định danh khớp; `keep` = trường được nhận; `drop` = trường bỏ + lý do;
 // `off` = trường định danh khác web (công suất khác web: Khoa 12/12/2026 lấy theo PDF, nên vẫn giữ ở `keep`, chỉ liệt kê).
 export function judge(sheet, web) {
+  // Model in trên tờ phải đúng model của trang (điều phối 12/12/2026: p762 tờ KPX-I20P cho trang KPX-I25P → không nhận tờ).
+  // Tờ khác model, hoặc không đọc được model để đối chiếu: không nhận trường nào, chỉ liệt kê.
+  // Chữ I mảnh của phông tờ hay đọc thành 1 (p310 "KP-I25P" → "KP-125P", như ô IP): model chỉ khác web ở I / 1 là CHƯA đọc
+  // được, không phải lệch. Model chưa đọc được thì nhận tờ khi công suất PRP và ESP và tần số đọc được đều khớp trang.
+  const iKey = (x) => String(x).toUpperCase().replace(/[^A-Z0-9]/g, "").replace(/I/g, "1");
+  let sm = sheet.fields.model?.[0] ?? null;
+  if (sm != null && !same(sm, web.model) && web.model != null && iKey(sm) === iKey(web.model)) sm = null;
+  const idOk = pairOf(sheet.fields.power?.[0]) != null && pairOf(sheet.fields.power?.[0]) === pairOf(web.prime) && pairOf(sheet.fields.power?.[1]) === pairOf(web.standby) && n1(sheet.fields.hz?.[0]) === n1(web.hz) && n1(web.hz) != null;
+  if (sm == null && idOk) sheet = { ...sheet, fields: { ...sheet.fields, model: [null] }, bad: { ...sheet.bad, model: sheet.bad?.model ?? `chữ I / 1 dễ lẫn: tờ đọc "${sheet.fields.model?.[0]}", trang "${web.model}"` } };
+  else if (!same(sm, web.model)) return { ok: false, reject: sm == null ? "không đọc được model trên tờ để đối chiếu" : `tờ ghi model "${sm}", trang là "${web.model}"`, off: [{ key: "model", sheet: sm, web: web.model ?? null }], keep: {}, drop: { ...sheet.bad }, eye: [], facts: {}, fromWeb: {} };
   const f = sheet.fields, one = (k) => f[k]?.[0] ?? null, drop = { ...sheet.bad }, off = [], engConf = confusable(one("engine"), web.engine);
-  const must = [["model", same(one("model"), web.model)], ["prime", pairOf(f.power?.[0]) != null && pairOf(f.power?.[0]) === pairOf(web.prime)], ["standby", pairOf(f.power?.[1]) != null && pairOf(f.power?.[1]) === pairOf(web.standby)],
+  const must = [["model", one("model") == null || same(one("model"), web.model)], ["prime", pairOf(f.power?.[0]) != null && pairOf(f.power?.[0]) === pairOf(web.prime)], ["standby", pairOf(f.power?.[1]) != null && pairOf(f.power?.[1]) === pairOf(web.standby)],
     ["hz", n1(one("hz")) != null && n1(one("hz")) === n1(web.hz)], ["engine", engConf || same(one("engine"), web.engine)], ["fuel", n1(web.fuel) == null || (n1(one("fuel")) != null && n1(one("fuel")) === n1(web.fuel))]];
   const got = { model: one("model"), prime: f.power?.[0], standby: f.power?.[1], hz: one("hz"), engine: one("engine"), fuel: one("fuel") };
   for (const [k, ok] of must) if (!ok) off.push({ key: k, sheet: got[k] ?? null, web: web[k] ?? null, why: got[k] == null ? drop[k] || drop[k === "standby" ? "power#2" : k === "prime" ? "power" : k] || "không đọc được" : "khác trang web" });
   const keep = {}; for (const [k, v] of Object.entries(f)) if (v.some((x) => x != null)) keep[k] = v;
   const no = (k, why) => { if (keep[k]) { delete keep[k]; drop[k] = why; } };
   if (engConf) no("engine", `mã đọc "${one("engine")}" chỉ khác web "${web.engine}" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được`);
+  // Model / mã động cơ khớp web chỉ khi bỏ dấu câu (soát mắt 12/12: p106 tờ "2206C-E13TAG3" đọc "2206CE13TAG3", mất gạch nối):
+  // phải trùng từng ký tự (chỉ bỏ dấu cách, không phân biệt hoa thường), không thì bỏ, web của chính máy bù.
+  const exact = (a, b) => String(a).replace(/\s+/g, "").toUpperCase() === String(b).replace(/\s+/g, "").toUpperCase();
+  for (const k of ["model", "engine"]) if (keep[k] && same(one(k), web[k]) && !exact(one(k), web[k])) no(k, `chỉ khớp web khi bỏ dấu câu ("${one(k)}" ↔ "${web[k]}"): để trống, web bù`);
   // Trường định danh khác web (không phải công suất): bỏ, chờ nhìn ảnh. Lượt 12/12 có ô đủ phiếu mà đọc sai ("DC09" → "DCOS",
   // "D905" → "DS05", "4Z2.3-G11" → "472.3G11"), nên không nhận chữ tờ khi web của chính máy ghi khác. Công suất khác web
   // thì giữ theo PDF (Khoa 12/12/2026) nhưng đánh dấu `eye` để nhìn ảnh xác nhận trước khi dùng.
@@ -310,6 +356,9 @@ export function judge(sheet, web) {
   if (geo != null && Math.abs(geo / disp - 1) > 0.05) for (const k of ["bore", "cyl", "disp"]) no(k, `xi lanh × đường kính × hành trình = ${geo.toFixed(2)} L, tờ ghi ${disp} L`);
   if (geo == null) for (const k of ["bore", "cyl", "disp"]) no(k, "thiếu một trong ba số nên không kiểm được");
   const cr = n1(one("compr")); if (cr && (cr < 10 || cr > 25)) no("compr", "ngoài 10–25");
+  // Tờ in tỉ số nén kiểu "16:01" / "18:01" (lỗi in của tờ, điều phối 12/12/2026): để trống và liệt kê.
+  const misprint = (sheet.raw?.compr?.[0] ?? []).map((x) => String(x).replace(/\s+/g, "")).filter((x) => /^\d{2}:0\d$/.test(x));
+  if (!keep.compr && misprint.length >= 3) drop.compr = `tờ in "${misprint[0]}" (lỗi in tỉ số nén): để trống`;
   // Tiêu hao: 100 % bằng dòng "Fuel cons 100%"; ESP > 100 % > 75 % > 50 %, tỉ lệ hợp lý.
   const F = n1(web.fuel) ?? n1(one("fuel")), r = (k, lo, hi) => { const v = n1(one(k)); if (v && (!F || v < F * lo || v > F * hi)) no(k, F ? `${v} L/h không hợp ${F} L/h ở 100 %` : "không có số 100 % để kiểm"); };
   r("fuel100", 1, 1); r("fuelEsp", 1, 1.3); r("fuel75", 0.6, 0.95); r("fuel50", 0.35, 0.75);
@@ -320,23 +369,32 @@ export function judge(sheet, web) {
   // Không áp cho chiều cao: bản trần đặt khung bồn dầu / ống xả có thể cao hơn vỏ (lượt thử 12/12: 9 tờ đọc đúng bị bỏ oan).
   for (const k of ["length", "width", "weight"]) if (keep[k] && n1(keep[k][1]) < n1(keep[k][0])) no(k, "bản có vỏ nhỏ hơn bản trần");
   if (keep.length && keep.width && keep.length.some((v, i) => n1(v) < n1(keep.width[i]))) { no("length", "dài nhỏ hơn rộng"); no("width", "rộng lớn hơn dài"); }
-  return { ok: !off.length, off, keep, drop, eye };
+  // Hãng động cơ (ô tiêu đề "ENGINE | Baudouin®") phải là hãng nêu ở tiêu đề trang của chính máy. Tiêu đề Keypower tự viết
+  // sai tên hãng ("Kholer", "Mitsubushi"): tên ≥ 6 chữ lệch tối đa 2 chữ với một từ của tiêu đề vẫn là hãng đó; tên ngắn phải đúng.
+  if (keep.engineMake) { const mk = String(one("engineMake")).replace(/[®°]/g, "").trim(); if (!web.title || !web.title.split(/[^A-Za-z0-9]+/).some((w) => w.length >= 3 && dist(w.toLowerCase(), mk.toLowerCase()) <= (mk.length >= 6 ? 2 : 0))) no("engineMake", `"${mk}" không có trong tiêu đề trang "${web.title}"`);
+    // Chữ hoa / thường của ô này không đọc chắc (soát mắt 12/12: "VOLVO" → "voLvo", "ISUZU" → "Isuzu"): lưu tên hãng VIẾT HOA, bỏ ®.
+    else keep.engineMake = [mk.toUpperCase()]; }
+  // Công suất động cơ kiểu Yanmar (Rated output / Continuous rating): tốc độ đúng dòng Rated speed, liên tục ≤ định mức.
+  for (const k of ["ratedOut", "contRating"]) { const m = String(one(k) ?? "").match(/\/\s*(\d{4})/); if (m && rpm && Number(m[1]) !== rpm) no(k, "tốc độ khác dòng Rated speed"); }
+  if (keep.ratedOut && keep.contRating && n1(one("contRating")) > n1(one("ratedOut"))) { no("ratedOut", "nhỏ hơn Continuous rating"); no("contRating", "lớn hơn Rated output"); }
+  // Câu cố định đọc được (tiêu chuẩn, quá tải của PRP, điều kiện chuẩn).
+  const facts = Object.fromEntries(Object.entries(sheet.facts ?? {}).filter(([, v]) => v.text).map(([k, v]) => [k, v.text]));
+  // IP: tờ không đọc được (mô hình best đọc "P23") → lấy "Protection grade" của trang máy, ghi nguồn web (điều phối 12/12/2026).
+  const fromWeb = !keep.ip && web.ip ? { ip: { value: web.ip, src: "web: Protection grade" } } : {};
+  return { ok: !off.length, off, keep, drop, eye, facts, fromWeb };
 }
 // Số trên trang web của chính máy (Keypower: "Model: …", "Prime Power (kW/kVA): 900/1125"…), chỉ phần trước "Related Products".
-export function webOf(html) {
-  const text = html.split(/Related\s+Products/i)[0].replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ").replace(/<br\s*\/?>|<\/?(?:p|div|li|tr|td|h\d|title)\b[^>]*>/gi, "\n").replace(/<[^>]+>/g, " ")
+export function webOf(html, site = TEMPLATES.keypower.site) {
+  const text = html.split(new RegExp(site.cut, "i"))[0].replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ").replace(/<br\s*\/?>|<\/?(?:p|div|li|tr|td|h\d|title)\b[^>]*>/gi, "\n").replace(/<[^>]+>/g, " ")
     .replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&#8203;|&#x200b;/gi, "").replace(/[​ ]/g, " ");
   const lines = text.split("\n").map((l) => l.replace(/\s+/g, " ").trim()).filter(Boolean);
   const at = (re) => { for (const l of lines) { const m = l.match(re); if (m) return m[1].trim(); } return null; };
-  return {
-    model: at(/^Model\s*:\s*(\S+)/i), prime: at(/^Prime Power\s*\(kW\/kVA\)\s*:\s*(.+)$/i), standby: at(/^Standby Power\s*\(kW\/kVA\)\s*:\s*(.+)$/i),
-    hz: at(/^Frequency\s*:\s*(\d+)\s*Hz/i), fuel: at(/^Fuel cons(?:umption)? 100\s*%\s*\(L\/H\)\s*:\s*(\S+)/i), engine: at(/^Engine Model\s*:\s*(.+)$/i), ip: at(/^Protection grade\s*:\s*(\S+)/i),
-    title: (html.match(/<title>([^<]*)<\/title>/i) || [])[1]?.trim() ?? null,
-  };
+  return { ...Object.fromEntries(Object.entries(site.web).map(([k, r]) => [k, at(new RegExp(r, "i"))])), title: (html.match(/<title>([^<]*)<\/title>/i) || [])[1]?.trim() ?? null };
 }
 // Các dòng lưu của tờ: nhãn như in trên tờ, đơn vị ở cột riêng như tờ.
-export function rowsOf(keep, template) {
+export function rowsOf(keep, template, facts = {}) {
   const out = [];
+  for (const t of TEMPLATES[template].texts ?? []) for (const f of t.facts) if (facts[f.key]) out.push(`| ${facts[f.key]}`);
   for (const b of TEMPLATES[template].blocks) for (const r of b.rows) {
     const v = keep[r.key]; if (!v) continue;
     if (r.key === "power") { out.push(`| Prime Power (PRP) (kW/kVA) | ${v[0]}`, `| Standby Power (ESP) (kW/kVA) | ${v[1]}`); continue; }

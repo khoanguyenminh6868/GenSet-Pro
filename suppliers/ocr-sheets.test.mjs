@@ -2,7 +2,7 @@
 // trang web. Ảnh tổng hợp theo đúng tông bảng Keypower (nền hàng 239 / 221 xen kẽ, đường kẻ trắng, mực đen).
 import test from "node:test";
 import assert from "node:assert/strict";
-import { gridOf, colOf, inkTouches, linesIn, judge, confusable, webOf, glyphs, glyphsOf, glyphMismatch } from "./ocr-sheets.mjs";
+import { gridOf, colOf, inkTouches, linesIn, judge, confusable, webOf, glyphs, glyphsOf, glyphMismatch, TEMPLATES, compileTemplate, rowsOf, barredSymbols } from "./ocr-sheets.mjs";
 
 const W = 1000, H = 1000;
 // Bảng 10 hàng cao 40 điểm ảnh từ y = 200, cách nhau 3 điểm ảnh trắng; vạch chia dọc trắng rộng 3 điểm ảnh tại các x cho trước.
@@ -126,4 +126,104 @@ test("webOf reads the machine's own figures and ignores Related Products", () =>
     <p>Standby Power (kW/kVA): 1000/1250</p><p>Fuel cons 100%(L/H): 253.3</p><p>Engine Model: YC6C1520-D31</p><p>Protection grade: IP23&#8203;</p></div>
     <h2>Related Products</h2><p>Model: KP-YC22P</p><p>Prime Power (kW/kVA): 17.6/22</p>`;
   assert.deepEqual(webOf(html), { model: "KP-YC1125P", prime: "900/1125", standby: "1000/1250", hz: "50", fuel: "253.3", engine: "YC6C1520-D31", ip: "IP23", title: "KP-YC1125P 50Hz" });
+});
+
+// ---- Khung theo NCC, luật mới (12/12/2026, lần 2) ----
+test("the Keypower template loads from sheet-templates/keypower.json with string regexes compiled", () => {
+  const T = TEMPLATES.keypower, rows = T.blocks.flatMap((b) => b.rows), row = (k) => rows.find((r) => r.key === k);
+  assert.ok(T.site.pdf && T.site.page && T.site.web.model);
+  assert.equal(row("bore").form.test("127x165mm"), true);
+  assert.equal(row("exhFlow").form.test("22,2m³/min"), true);
+  // Ô có ký hiệu: dạng là phần số, ký hiệu (sym) lấy theo hình nét.
+  assert.equal(row("speedStab").form.test("5%"), true);
+  assert.equal(row("speedStab").sym, "≤");
+  assert.equal(row("vreg").sym, "≤±");
+  assert.equal(new Set(rows.map((r) => r.key)).size, rows.length);
+  const t = compileTemplate({ forms: { X: "{N}kW" }, blocks: [{ rows: [{ key: "a", label: "A", form: "X" }, { key: "b", label: "B", form: "{N}L" }] }] });
+  assert.equal(t.blocks[0].rows[0].form.test("7.5kW"), true);
+  assert.equal(t.blocks[0].rows[1].form.test("4.5L"), true);
+  assert.equal(t.blocks[0].rows[1].unit, "");
+});
+
+test("a sheet printed for another model is not taken at all (p762: KPX-I20P sheet on the KPX-I25P page)", () => {
+  const j = judge(sheet({ ...base, model: ["KPX-I20P"] }), { ...web, model: "KPX-I25P" });
+  assert.match(j.reject, /KPX-I20P/);
+  assert.deepEqual(j.keep, {});
+  const k = judge(sheet({ ...base, model: [null], power: ["1"] }), web);
+  assert.match(k.reject, /không đọc được model/);
+  // Chỉ khác ở I / 1 (p310 "KP-125P" cho "KP-I25P"), công suất + Hz khớp: nhận tờ, model để trống.
+  const m = judge(sheet({ ...base, model: ["KP-125P"] }), { ...web, model: "KP-I25P" });
+  assert.equal(m.reject, undefined);
+  assert.equal(m.keep.model, undefined);
+  assert.ok(m.keep.power);
+});
+
+test("IP comes from the machine page when the sheet cell is not read, marked as web", () => {
+  const j = judge(sheet(base), { ...web, ip: "IP23" });
+  assert.deepEqual(j.fromWeb, { ip: { value: "IP23", src: "web: Protection grade" } });
+  const k = judge(sheet({ ...base, ip: ["IP23"] }), { ...web, ip: "IP23" });
+  assert.deepEqual(k.fromWeb, {});
+});
+
+test("a 16:01 compression ratio is a misprint: left empty and listed", () => {
+  const s = { ...sheet(base), raw: { compr: [["16:01", "16:01", "16:01", "16:01", "16:01", "16:01"]] } };
+  const j = judge(s, web);
+  assert.equal(j.keep.compr, undefined);
+  assert.match(j.drop.compr, /lỗi in/);
+});
+
+test("the engine make cell must be the make in the machine page title", () => {
+  const j = judge(sheet({ ...base, engineMake: ["Yuchai®"] }), { ...web, title: "KP-YC1125P 50Hz 900kW Yuchai Engine YC6C1520-D31 Diesel Generator" });
+  assert.deepEqual(j.keep.engineMake, ["YUCHAI"]); // hoa / thường không đọc chắc: lưu viết hoa, bỏ ®
+  // Tiêu đề Keypower viết sai tên hãng ("Kholer", "Mitsubushi"): lệch ≤ 2 chữ với tên ≥ 6 chữ vẫn nhận; tên ngắn phải đúng.
+  assert.deepEqual(judge(sheet({ ...base, engineMake: ["KOHLER®"] }), { ...web, title: "KP-KL8P 50Hz 6.4kW 8kVA Kholer Engine KDW 1003" }).keep.engineMake, ["KOHLER"]);
+  assert.equal(judge(sheet({ ...base, engineMake: ["MTU®"] }), { ...web, title: "KP-M3300S 50Hz MTV Engine" }).keep.engineMake, undefined);
+  const k = judge(sheet({ ...base, engineMake: ["Cummins®"] }), { ...web, title: "KP-YC1125P 50Hz Yuchai Engine" });
+  assert.equal(k.keep.engineMake, undefined);
+});
+
+test("model / engine matching the web only without punctuation are dropped (p106 2206C-E13TAG3 read 2206CE13TAG3)", () => {
+  const j = judge(sheet({ ...base, engine: ["YC6C1520D31"] }), web);
+  assert.equal(j.keep.engine, undefined);
+  assert.match(j.drop.engine, /dấu câu/);
+  assert.deepEqual(judge(sheet({ ...base, engine: ["YC6C1520 -D31"] }), web).keep.engine, ["YC6C1520 -D31"]);
+});
+
+test("Yanmar rated output / continuous rating must run at the rated speed", () => {
+  const j = judge(sheet({ ...base, rpm: ["1500"], ratedOut: ["26.8/1800 (kW/rpm)"], contRating: ["24.2/1500 (kW/rpm)"] }), web);
+  assert.equal(j.keep.ratedOut, undefined);
+  assert.deepEqual(j.keep.contRating, ["24.2/1500 (kW/rpm)"]);
+});
+
+test("fixed sentences are kept as printed and listed in rowsOf", () => {
+  const rows = rowsOf({ model: ["KP-YC1125P"] }, "keypower", { refCond: "Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity" });
+  assert.ok(rows.includes("| Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity"));
+  assert.ok(rows.includes("| GENERATOR MODEL | KP-YC1125P"));
+});
+
+test("glyph counts of ≤ ≥ ± ® are two strokes each", () => {
+  assert.equal(glyphsOf("≤±1.0%"), 2 + 2 + 3 + 3);
+  assert.equal(glyphsOf("Perkins®"), 10);
+});
+
+// Vẽ ký hiệu tại x: "<" / ">" (hai nét chéo), "+" (nét dọc + ngang), có / không gạch dưới; một chữ số "1" sau cùng.
+function symbolCell(kinds) {
+  const im = { w: 400, h: 100, d: new Uint8Array(400 * 100).fill(239) }, dot = (x, y) => { for (let dy = 0; dy < 2; dy++) for (let dx = 0; dx < 2; dx++) im.d[(y + dy) * 400 + x + dx] = 40; };
+  let x = 20;
+  for (const k of kinds) {
+    const base = k.replace("_", "");
+    if (base === "<" || base === ">") for (let t = 0; t <= 15; t++) { const dx = base === "<" ? 15 - t : t; dot(x + dx, 20 + t); dot(x + dx, 50 - t); }
+    if (base === "+") { for (let t = 0; t <= 24; t++) { dot(x + 12, 22 + t); dot(x + t, 34); } }
+    if (k.endsWith("_")) for (let t = 0; t <= 20; t++) dot(x + t, 58);
+    x += 40;
+  }
+  for (let y = 20; y <= 60; y++) dot(x + 5, y);
+  return { im, box: [5, 5, 395, 95] };
+}
+test("barredSymbols tells ≤ ≥ ± apart by stroke shape and refuses a bare <", () => {
+  const sym = (k, n = 2) => { const { im, box } = symbolCell(k); return barredSymbols(im, box, undefined, n); };
+  assert.deepEqual(sym(["<_"], 1), { s: "≤", rest: 1 });
+  assert.deepEqual(sym([">_"], 1), { s: "≥", rest: 1 });
+  assert.deepEqual(sym(["<_", "+_"]), { s: "≤±", rest: 1 });
+  assert.equal(sym(["<"], 1).s, ""); // "<" không gạch: không phải ≤ → khung cần "≤" sẽ không nhận
 });

@@ -1,18 +1,21 @@
-// Tải và đọc tờ thông số PDF của Keypower trên runner GitHub Actions (workflow keypower-ocr.yml; Khoa 12/12/2026: có PDF thì
+// Tải và đọc tờ thông số PDF của một NCC trên runner GitHub Actions (workflow sheets-ocr.yml; Khoa 12/12/2026: có PDF thì
 // lấy số từ PDF, web chỉ bù chỗ PDF không có; việc nặng không chạy trên máy Khoa).
-//   node suppliers/ocr-keypower.mjs --queue <tệp mã trang> --out <thư mục kết quả> [--max 40] [--delay 6] [--keep <thư mục ảnh>]
-// Mỗi mã trang (`p1092`) lấy địa chỉ trang máy từ /sitemap.xml, đọc trang máy (số web để kiểm chéo), tải tờ PDF được trang đó
-// liên kết, đọc bằng ocr-sheets (readSheet + judge), ghi `<out>/<mã>.json` (đủ các lượt đọc từng ô) rồi xoá PDF.
+//   node suppliers/ocr-sheets-run.mjs --ncc keypower --queue <tệp mã trang> --out <thư mục kết quả> [--max 40] [--delay 6] [--keep <thư mục ảnh>]
+// Phần riêng của NCC ở `site` của suppliers/sheet-templates/<ncc>.json: sitemap, regex lấy (địa chỉ, mã) trang máy, regex link
+// PDF, regex số web. Mỗi mã trang lấy địa chỉ trang máy từ sitemap, đọc trang máy (số web để kiểm chéo), tải tờ PDF được trang
+// đó liên kết, đọc bằng ocr-sheets (readSheet + judge), ghi `<out>/<mã>.json` (đủ các lượt đọc từng ô) rồi xoá PDF.
 // Tờ đã có kết quả thì bỏ qua: chạy lại là chạy tiếp. Giãn `delay` giây giữa hai lần gọi web, tuần tự.
 // Trả 401 / 403 / 429, trang lạ (không phải trang máy / không phải PDF) thì DỪNG cả lượt, ghi `<out>/_status.json`, thoát mã 3.
 import fs from "node:fs";
 import path from "node:path";
 import os from "node:os";
 import crypto from "node:crypto";
-import { readSheet, judge, webOf } from "./ocr-sheets.mjs";
+import { readSheet, judge, webOf, TEMPLATES } from "./ocr-sheets.mjs";
 
-const BASE = "https://www.keypower.com";
 const arg = (k, d) => { const i = process.argv.indexOf(`--${k}`); return i > 0 ? process.argv[i + 1] : d; };
+const NCC = arg("ncc"), T = TEMPLATES[NCC];
+if (!T?.site) { console.error(`không có khung tờ suppliers/sheet-templates/${NCC}.json (có site)`); process.exit(2); }
+const BASE = T.site.base;
 const queue = arg("queue"), out = arg("out"), max = Number(arg("max", "40")), delay = Number(arg("delay", "6")) * 1000, keep = arg("keep");
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let last = 0;
@@ -29,6 +32,16 @@ async function get(url, want) {
   return { status: r.status, buf, type: r.headers.get("content-type") };
 }
 
+// --rejudge: chỉ tính lại judge (luật kiểm chéo đổi) trên các `<out>/<mã>.json` đã đọc, không gọi web, không OCR lại.
+if (process.argv.includes("--rejudge")) {
+  for (const f of fs.readdirSync(out).filter((f) => /^p?\w+\.json$/.test(f) && !f.startsWith("_"))) {
+    const rec = JSON.parse(fs.readFileSync(path.join(out, f), "utf8"));
+    if (!rec.sheet) continue;
+    rec.judge = judge(rec.sheet, rec.web);
+    fs.writeFileSync(path.join(out, f), JSON.stringify(rec, null, 1) + "\n");
+  }
+  process.exit(0);
+}
 fs.mkdirSync(out, { recursive: true });
 const ids = fs.readFileSync(queue, "utf8").split(/\r?\n/).map((l) => l.replace(/#.*/, "").trim()).filter(Boolean);
 const todo = ids.filter((id) => !fs.existsSync(path.join(out, `${id}.json`))).slice(0, max);
@@ -36,17 +49,17 @@ console.log(`hàng đợi ${ids.length} tờ, đã có ${ids.length - ids.filter
 const status = { at: new Date().toISOString(), done: [], failed: [], stop: null };
 try {
   if (todo.length) {
-    const sm = await get(`${BASE}/sitemap.xml`, "html");
+    const sm = await get(`${BASE}${T.site.sitemap}`, "html");
     if (!sm.buf) throw new Stop(`sitemap trả ${sm.status}`);
-    const urls = new Map([...sm.buf.toString("utf8").matchAll(/<loc>\s*([^<]+?_(p\d+)\.html)\s*<\/loc>/g)].map((m) => [m[2], m[1]]));
+    const urls = new Map([...sm.buf.toString("utf8").matchAll(new RegExp(T.site.page, "g"))].map((m) => [m[2], m[1]]));
     fs.writeFileSync(path.join(out, "_sitemap.tsv"), [...urls].map(([id, u]) => `${id}\t${u}`).join("\n") + "\n");
     for (const id of todo) {
       const t0 = Date.now(), url = urls.get(id);
       if (!url) { status.failed.push({ id, why: "không có trong sitemap" }); continue; }
       const page = await get(url, "html");
       if (!page.buf) { status.failed.push({ id, why: `trang máy trả ${page.status}` }); continue; }
-      const html = page.buf.toString("utf8"), web = webOf(html);
-      const pdfs = [...new Set([...html.matchAll(/href="([^"]*uploadfile\/attachment\/[^"]+\.pdf)"/gi)].map((m) => new URL(m[1].replace(/&amp;/g, "&"), url).href))];
+      const html = page.buf.toString("utf8"), web = webOf(html, T.site);
+      const pdfs = [...new Set([...html.matchAll(new RegExp(T.site.pdf, "gi"))].map((m) => new URL(m[1].replace(/&amp;/g, "&"), url).href))];
       if (keep) { fs.mkdirSync(path.join(keep, id), { recursive: true }); fs.writeFileSync(path.join(keep, id, "page.html"), html); }
       if (pdfs.length !== 1) { fs.writeFileSync(path.join(out, `${id}.json`), JSON.stringify({ id, url, web, pdfs, sheet: null, why: pdfs.length ? "trang có nhiều tờ PDF" : "trang không có tờ PDF" }, null, 1) + "\n"); status.failed.push({ id, why: `${pdfs.length} tờ PDF` }); continue; }
       const pdf = await get(pdfs[0], "pdf");
@@ -54,12 +67,12 @@ try {
       const dir = fs.mkdtempSync(path.join(os.tmpdir(), "kp-")), file = path.join(dir, "sheet.pdf");
       try {
         fs.writeFileSync(file, pdf.buf);
-        const sheet = await readSheet(file, "keypower", keep ? path.join(keep, id) : null);
+        const sheet = await readSheet(file, NCC, keep ? path.join(keep, id) : null);
         const verdict = judge(sheet, web);
         const rec = { id, url, pdf: pdfs[0], pdfBytes: pdf.buf.length, pdfSha256: crypto.createHash("sha256").update(pdf.buf).digest("hex"), readAt: new Date().toISOString(), web, sheet, judge: verdict };
         fs.writeFileSync(path.join(out, `${id}.json`), JSON.stringify(rec, null, 1) + "\n");
         status.done.push(id);
-        console.log(`${id} ${web.model ?? "?"}: ${verdict.ok ? "khớp web" : "lệch " + verdict.off.map((o) => o.key).join(",")}; nhận ${Object.keys(verdict.keep).length} trường; ${((Date.now() - t0) / 1000).toFixed(0)} s`);
+        console.log(`${id} ${web.model ?? "?"}: ${verdict.reject ? "KHÔNG NHẬN TỜ: " + verdict.reject : verdict.ok ? "khớp web" : "lệch " + verdict.off.map((o) => o.key).join(",")}; nhận ${Object.keys(verdict.keep).length} trường; ${((Date.now() - t0) / 1000).toFixed(0)} s`);
       } finally { fs.rmSync(dir, { recursive: true, force: true }); }
     }
   }
