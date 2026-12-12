@@ -305,3 +305,20 @@ test("yêu cầu kỹ thuật: reqtext (Chương V Sync đã đọc cho gói M�
   const g0 = INV.build(tenders, docs, { analyses: () => null }).find("Bệnh viện A");
   assert.equal(INV.detail(g0).withText.n, 1);
 });
+
+test("thông tin đơn vị (investor/<mã>): mỗi mã một mục, không gộp z…; trang không có / chưa lấy / đang tải; link nguồn chỉ muasamcong", () => {
+  const g = { codes: [{ code: "0100000001", mst: true, n: 2, ids: ["a"] }, { code: "z000000001", mst: false, n: 1, ids: ["b"] }, { code: "z000000002", mst: false, n: 1, ids: ["c"] }] };
+  const info = {
+    "0100000001": { code: "0100000001", street: "Số 1 (giả)", ward: "Phường A (giả)", province: "Tỉnh B (giả)", fetchedAt: "2026-12-01T00:00:00Z", src: "https://muasamcong.mof.gov.vn/x" },
+    z000000001: { code: "z000000001", notFound: true, fetchedAt: "2026-12-01T00:00:00Z", src: "javascript:alert(1)" },
+  };
+  const r = INV.infoOf(g, info);
+  assert.deepEqual(r.map((x) => [x.code, x.state, x.address, x.src]), [
+    ["0100000001", "ok", "Số 1 (giả), Phường A (giả), Tỉnh B (giả)", "https://muasamcong.mof.gov.vn/x"],
+    ["z000000001", "notFound", "", ""],
+    ["z000000002", "none", "", ""],
+  ]);
+  assert.deepEqual(INV.infoOf(g, undefined).map((x) => x.state), ["loading", "loading", "loading"]);
+  assert.deepEqual(INV.infoOf({ codes: [] }, info), []);
+  assert.equal(INV.addressOf({ street: "", ward: "Xã C", province: null }), "Xã C");
+});

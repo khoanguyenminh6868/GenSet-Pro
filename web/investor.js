@@ -350,6 +350,20 @@
     };
   }
 
+  // ---------- Thông tin đơn vị từ trang công khai muasamcong (investor/<mã>, bot lấy một lần, sau đó chỉ chủ đầu tư mới; Khoa 12/12/2026) ----------
+  // Mỗi mã của nhóm (MST hay mã z… như nguồn ghi, KHÔNG gộp mã z… của chi nhánh) một mục: "ok" có doc, "notFound" trang không có
+  // mã đó, "none" bot chưa lấy (hay trang chưa tải xong investor: loading). Không có mã nào → nhóm không lấy được.
+  const infoId = (c) => String(c || "").trim().replace(/^vn/i, "");
+  const SRC_OK = /^https:\/\/muasamcong\.(mof|mpi)\.gov\.vn\//;
+  const addressOf = (d) => [d?.street, d?.ward, d?.province].map((x) => String(x || "").trim()).filter(Boolean).join(", ");
+  function infoOf(g, info) {
+    return (g?.codes || []).map((c) => {
+      const doc = info ? info[infoId(c.code)] || null : null;
+      const state = !info ? "loading" : !doc ? "none" : doc.notFound ? "notFound" : "ok";
+      return { code: c.code, mst: c.mst, n: c.n, ids: c.ids, state, doc, address: state === "ok" ? addressOf(doc) : "", src: doc && SRC_OK.test(String(doc.src || "")) ? doc.src : "" };
+    });
+  }
+
   // ---------- Màn hình ----------
   // env (index.html): h, raw, fmtVnd, fmtDate, modal, mBanner, mScroll, progress, filtToggle, bindFilt, filtNote, timeLeft, keyLink,
   // BID_FORM, OUR_TAX, setScreenUrl(k), load() (bidhist), ready() (bidhist đã có), tenders(), docs(), rawDocs(), sig(), analyses()
@@ -377,6 +391,7 @@
     function open(name = null, scroll) {
       // Quay về từ một gói (có scroll) ở đúng màn vừa rời: giữ phần đã mở rộng / đang lọc, không thì trang ngắn lại và vị trí cuộn lệch.
       if (!(scroll != null && (name || null) === view.id)) view = { ...view, id: name || null, focus: null, limit: 200, allBd: false };
+      env.loadInfo?.(); // investor/<mã> (thông tin đơn vị): tải khi mở màn lần đầu, về thì màn vẽ lại (refresh, sig)
       env.modal(env.mBanner("inv", "Chủ đầu tư", "Gói đã mời và giá trúng", "", "#chu-dau-tu") + '<div id="invBody"><div class="mscroll"><div class="note">Đang tải lịch sử thầu...</div></div></div>',
         () => env.load().then(() => { render(); if (scroll) env.mScroll().scrollTop = scroll; }), "wide pane");
       setUrl();
@@ -441,7 +456,7 @@
         ...(zc.length ? [["Mã đơn vị muasamcong", zc.map((c) => h`<div>${c.code} · ${raw(fl(`${c.n} gói`, `mã ${c.code}`, c.ids))}</div>`).join("")]] : []),
         ["Tỉnh / thành", g.provs.length ? g.provs.map((p) => h`<div>${p.name} · ${raw(fl(`${p.n} gói`, `tỉnh ${p.name}`, p.ids))}</div>`).join("") : h`<span class="muted">Nguồn không ghi địa điểm</span>`],
         ["Bên mời thầu", D.procs.length ? D.procs.map((p) => h`<div>${p.key} · ${raw(fl(`${p.n} gói`, `bên mời thầu ${p.key}`, p.ids))}</div>`).join("") : h`<span class="muted">Nguồn không ghi</span>`],
-        ["Địa chỉ", h`<span class="muted">Dữ liệu đã lấy từ muasamcong (lịch sử thầu, danh sách gói) không có địa chỉ chủ đầu tư</span>`],
+        ["Địa chỉ", addrHtml(infoOf(g, env.info ? env.info() : undefined))],
       ];
       const kpi = (label, value, sub, ids, flabel) => h`<div class="kpi invkpi"><span class="kl">${label}</span><span class="kv">${raw(ids ? fl(value, flabel || label, ids) : h`${value}`)}</span><span class="ks">${sub}</span></div>`;
       const nLots = D.competition.n;
@@ -456,6 +471,7 @@
           ${raw(kpi("Nhà thầu / phần", D.competition.avg == null ? "—" : num1(D.competition.avg), nLots ? `trung bình trên ${nLots} phần đã mở thầu` : "chưa phần nào mở thầu", D.competition.ids, "phần đã mở thầu"))}
         </div>
         <dl class="kv kvw invfacts">${raw(facts.map(([k, v]) => h`<dt>${k}</dt><dd>${raw(v)}</dd>`).join(""))}</dl>
+        ${raw(unitHtml(infoOf(g, env.info ? env.info() : undefined)))}
         ${raw(sug.length ? h`<div class="note small invdup"><b>Có thể cùng chủ đầu tư (chưa gộp, chỉ để xem):</b><ul class="clean">${raw(sug.map((s) => h`<li><a href="#" data-invgo="${s.g.name}">${s.g.name}</a> · ${s.g.n} gói · <span class="muted">${s.why}</span></li>`).join(""))}</ul></div>` : "")}
         ${raw(openHtml(D))}
         ${raw(priceHtml(D))}
@@ -468,6 +484,28 @@
         ${raw(formHtml(D))}
         ${raw(yearHtml(D))}
         ${raw(histHtml(g, D))}`;
+    }
+    // Địa chỉ + thông tin đơn vị (investor/<mã>): kèm ngày lấy và link trang nguồn (brief điều phối 12/12/2026, Khoa duyệt).
+    const srcLink = (x) => (x.src ? h` · <a href="${x.src}" target="_blank" rel="noopener" title="Trang đơn vị trên muasamcong">nguồn ↗</a>` : "");
+    const gotAt = (x) => h`<span class="muted small">lấy ${day(x.doc?.fetchedAt)}${raw(srcLink(x))}</span>`;
+    function addrHtml(items) {
+      if (!items.length) return h`<span class="muted">Nguồn không ghi mã đơn vị nên chưa lấy được thông tin từ muasamcong</span>`;
+      if (items.every((x) => x.state === "loading")) return h`<span class="muted">Đang tải thông tin đơn vị...</span>`;
+      return items.map((x) => h`<div class="invaddr">${raw(items.length > 1 ? h`<span class="muted small">${x.code}:</span> ` : "")}${raw(
+        x.state === "ok" ? (x.address ? h`${x.address} ${raw(gotAt(x))}` : h`<span class="muted">Trang muasamcong không ghi địa chỉ</span> ${raw(gotAt(x))}`)
+        : x.state === "notFound" ? h`<span class="muted">Trang công khai muasamcong không có mã này</span> ${raw(gotAt(x))}`
+        : x.state === "loading" ? h`<span class="muted">Đang tải...</span>` : h`<span class="muted">Chưa lấy (bot lấy thông tin chủ đầu tư mới sau lượt Sync)</span>`)}</div>`).join("");
+    }
+    function unitHtml(items) {
+      const ok = items.filter((x) => x.state === "ok");
+      if (!ok.length) return "";
+      const row = (k, v) => (v ? h`<dt>${k}</dt><dd>${v}</dd>` : "");
+      return sec("Thông tin đơn vị (muasamcong)", ok.map((x) => { const d = x.doc; return h`<dl class="kv kvw invunit">
+          ${raw(ok.length > 1 ? row("Mã", x.code) : "")}${raw(row("Tên đầy đủ", d.fullName))}${raw(row("Tên tiếng Anh", d.enName))}${raw(row("Mã định danh", d.orgCode))}
+          ${raw(row("Mã số thuế", d.taxCode))}${raw(row("Tình hình pháp lý", d.businessType))}${raw(row("Cơ quan chủ quản", d.agency))}${raw(row("Mã quan hệ ngân sách", d.budgetCode))}
+          ${raw(row("Tỉnh / thành", d.province))}${raw(row("Địa chỉ trụ sở", x.address))}${raw(row("Điện thoại cơ quan", d.phone))}${raw(row("Website", d.web))}
+          <dt>Ngày lấy</dt><dd>${day(d.fetchedAt)}${raw(srcLink(x))}</dd></dl>`; }).join("")
+        + h`<div class="muted small">Chỉ thông tin của đơn vị trên trang công khai "Tổ chức, cá nhân được phê duyệt"; không lưu thông tin cá nhân (người đại diện, số di động). Trường trang không ghi thì không hiện.</div>`);
     }
     function openHtml(D) {
       if (!D.open.length) return sec("Gói đang mở", '<div class="muted small">Không có gói nào đang mở trong danh sách của trang.</div>');
@@ -643,5 +681,5 @@
     };
   }
 
-  root.GenbidInvestor = { build, detail, dupes, tenderOf, anaTextOf, lotRowsOf, provName, mstOf, reasonKind, decodeHash, otherGoods, tokensOf, screen, MIN_N, SOON_DAYS, REASONS, REQS };
+  root.GenbidInvestor = { build, detail, dupes, tenderOf, anaTextOf, infoOf, addressOf, lotRowsOf, provName, mstOf, reasonKind, decodeHash, otherGoods, tokensOf, screen, MIN_N, SOON_DAYS, REASONS, REQS };
 })(typeof window !== "undefined" ? window : globalThis);

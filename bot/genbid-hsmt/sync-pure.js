@@ -1375,8 +1375,171 @@ function histKeepFuller(old, fresh, { allowEmpty = false } = {}) {
   return { ...old, ...fresh, ...(old.config && !fresh.config ? { config: old.config } : {}) };
 }
 
+// ---------- Thông tin chủ đầu tư từ muasamcong (Khoa duyệt 12/12/2026; genbid-sync.js investors) ----------
+// Trang công khai "Tổ chức, cá nhân được phê duyệt" → tab Chủ đầu tư → tìm theo mã → trang chi tiết. Bot đọc các phản hồi JSON
+// trang tự tải (đo trên GitHub Actions 12/12/2026, nhánh thử claude/thu-cdt-muasamcong): danh sách `tenderer/um/lookup-orgInfo`
+// (ebidOrgInfos.content[]), chi tiết `tenderer/um/org/get-detail-info` (orgInfo), tên tỉnh / phường `tenderer/get-area-by-code`,
+// tên cơ quan chủ quản `tenderer/cat/categories-by-cat-type` (code = orgInfo.agencyName), tình hình pháp lý
+// `tenderer/get-business-type-list`. CHỈ thông tin ĐƠN VỊ: repName / repPosition / repFullname / userName (người đại diện, tài
+// khoản) không bao giờ được chép; điện thoại chỉ giữ số máy bàn / tổng đài (số di động có thể là của cá nhân).
+const INVESTOR_LIST_URL = "https://muasamcong.mof.gov.vn/web/guest/approved-contractors-list";
+// Mã chủ đầu tư như bidhist ghi (investorCode, đã bỏ "vn"): MST 10 số, MST-3 số chi nhánh, hoặc mã đơn vị "z…" của muasamcong.
+// Mỗi mã một doc investor/<mã>; mã z… của các chi nhánh KHÔNG gộp (mỗi mã một đơn vị như trang ghi).
+function investorId(code) {
+  const c = String(code || "").trim().replace(/^vn/i, "");
+  return /^[A-Za-z0-9][A-Za-z0-9-]{3,40}$/.test(c) ? c : "";
+}
+// Điện thoại cơ quan: chỉ số máy bàn (02x, 10–11 chữ số) và tổng đài 1800 / 1900; số di động (03/05/07/08/09…) bỏ.
+function officePhoneOf(s) {
+  const parts = String(s ?? "").split(/[;,/|]|\s[-–]\s|\s{2,}/).map((p) => p.replace(/[\s.()\-]/g, "").replace(/^\+?84(?=\d{9,10}$)/, "0")).filter(Boolean);
+  return [...new Set(parts.filter((p) => /^02\d{8,9}$/.test(p) || /^(1800|1900)\d{4,6}$/.test(p)))].join(", ");
+}
+// Website: chỉ địa chỉ web (có dấu chấm, không "@", không khoảng trắng); giữ như trang ghi.
+function officeWebOf(s) {
+  const w = String(s ?? "").trim();
+  return w && !/[@\s]/.test(w) && /^(https?:\/\/)?[\p{L}\p{N}-]+(\.[\p{L}\p{N}-]+)+(\/\S*)?$/iu.test(w) ? w : "";
+}
+// Chủ đầu tư là CÁ NHÂN (Khoa duyệt 12/12/2026 qua điều phối): không lưu tên, địa chỉ, số định danh. Nhận biết bằng trường trang trả về,
+// không đoán theo tên hay theo mã: `idTypes` (loại giấy tờ; đơn vị có MST là "TAX_CODE", loại khác = giấy tờ cá nhân) hoặc loại hình
+// (`businessType` đã dịch qua danh mục) bắt đầu bằng "Cá nhân", hoặc mã loại hình là hộ kinh doanh / cá nhân. Mã "z…" của đơn vị không
+// phải dấu hiệu cá nhân. ĐO THẬT 12/12/2026 (GitHub Actions, 14 dòng, chỉ số đếm): dòng của DANH SÁCH `lookup-orgInfo` KHÔNG có `idTypes`
+// (chỉ trang chi tiết có) mà có `businessType` (mã: LLC1, NON_BUSINESS_UNIT, HO_KD…); một dòng thiếu cả hai. Giá trị `idTypes` của cá
+// nhân vẫn chưa gặp: mọi giá trị khác TAX_CODE tính là cá nhân. Thiếu CẢ idTypes lẫn loại hình ở trang chi tiết: chưa rõ → investorKindUnknown.
+const INVESTOR_PERSONAL_TYPE_RE = /^(HO_?KD|HKD|CA_?NHAN|INDIVIDUAL|PERSON(AL)?)$/i;
+function investorIsIndividual({ detail, row, types = [] } = {}) {
+  const o = detail || {}, r = row || {};
+  const idType = String(o.idTypes ?? r.idTypes ?? "").trim().toUpperCase();
+  if (idType && idType !== "NULL" && idType !== "TAX_CODE") return true;
+  const code = String(o.businessType ?? r.businessType ?? "").trim();
+  const name = String((Array.isArray(types) ? types : []).find((x) => x && code && String(x.code) === code)?.name || "").trim();
+  return /^cá nhân/iu.test(name) || INVESTOR_PERSONAL_TYPE_RE.test(code);
+}
+// Không biết là đơn vị hay cá nhân: thiếu CẢ idTypes lẫn loại hình → không lưu (coi như chưa rõ, ghi dấu băm).
+function investorKindUnknown({ detail, row } = {}) {
+  const v = (x) => { const t = String(x ?? "").trim(); return t && t.toLowerCase() !== "null"; };
+  const o = detail || {}, r = row || {};
+  return !(v(o.idTypes) || v(r.idTypes) || v(o.businessType) || v(r.businessType));
+}
+// Một doc investor/<mã> từ dữ liệu trang đã tải. null khi chi tiết không phải của đúng mã (tìm "contains" trả cả chi nhánh).
+// at: giờ lấy (ISO); url: trang chi tiết đã mở (link nguồn). Trường nguồn không có → "".
+function investorDoc({ code, detail, row, areas = [], agencies = [], types = [], url = "", at = "" }) {
+  const id = investorId(code), o = detail || {}, r = row || {};
+  const org = String(o.orgCode || r.orgCode || "").trim();
+  if (!id || org.replace(/^vn/i, "").toLowerCase() !== id.toLowerCase()) return null;
+  const str = (...v) => { for (const x of v) { const s = x == null ? "" : String(x).trim(); if (s && s !== "null") return s; } return ""; };
+  const nameOf = (list, c) => (c ? str((Array.isArray(list) ? list : []).find((x) => x && String(x.code) === String(c))?.name) : "");
+  const provinceCode = str(o.officePro, r.officePro), wardCode = str(o.officeWar, o.officeDis, r.officeWar, r.officeDis);
+  const typeCode = str(o.businessType, r.businessType), agencyCode = str(o.agencyName);
+  return {
+    code: id, orgCode: org, fullName: str(o.orgFullName, r.orgFullname), enName: str(o.orgEnName, r.orgEnName),
+    taxCode: str(o.taxCode, r.taxCode), businessType: nameOf(types, typeCode), businessTypeCode: typeCode,
+    agency: nameOf(agencies, agencyCode), agencyCode, budgetCode: str(o.budgetCode),
+    province: nameOf(areas, provinceCode), provinceCode, ward: nameOf(areas, wardCode), wardCode, street: str(o.officeAdd, r.officeAdd),
+    phone: officePhoneOf(str(o.officePhone, r.officePhone)), web: officeWebOf(str(o.officeWeb, r.officeWeb)),
+    fetchedAt: at, src: url,
+  };
+}
+// Mã cần lấy: CHỈ mã chưa có doc (Khoa 12/12/2026 qua điều phối: lấy một lần cho chủ đầu tư đang có, sau đó chỉ chủ đầu tư MỚI;
+// không làm mới bản đã có). Doc "không có trên trang" (notFound) cũng tính là đã lấy. Mã lỗi gần đây (tried[id] = { at, why })
+// thử lại sau INVESTOR_RETRY_DAYS ngày.
+const INVESTOR_RETRY_DAYS = 7;
+const INVESTOR_STOP_HOURS = 12; // bị chặn (xác minh, 401 / 403 / 429): MỌI máy thôi thử trong chừng này giờ (investorround.stoppedAt)
+// skipped: { <dấu của mã>: ngày } các mã đã xác định là cá nhân (KHÔNG lưu mã, chỉ dấu băm do hashOf(mã) tính): không đọc lại.
+function investorTargets(codes, have, { now = Date.now(), tried = {}, skipped = {}, hashOf = null } = {}) {
+  const out = [], seen = new Set();
+  for (const c of codes || []) {
+    const id = investorId(c);
+    if (!id || seen.has(id)) continue;
+    seen.add(id);
+    // Có hashOf (bot thật): `tried` và `skipped` khoá bằng DẤU của mã, không bao giờ bằng mã (soát 12/12/2026). Không có (test cũ): theo mã.
+    const t = tried?.[hashOf ? hashOf(id) : id], at = Date.parse(t?.at || "");
+    if (t && Number.isFinite(at) && now - at < INVESTOR_RETRY_DAYS * 864e5) continue;
+    if (hashOf && skipped?.[hashOf(id)]) continue;
+    if (!have?.[id]) out.push(id);
+  }
+  return out;
+}
+// Dấu của mã (cá nhân / không có trên trang / lỗi): KHÔNG lưu mã ở investorround và log. HMAC-SHA256 trên "investor-mark:" + mã (tách miền),
+// khoá riêng dẫn xuất (HKDF) từ khoá bot, không dùng thẳng khoá bot; 16 hex. Không in khoá / khoá bot ở đâu.
+function investorMarkKey(secret) {
+  const c = require("crypto");
+  return Buffer.from(c.hkdfSync("sha256", Buffer.from(String(secret)), Buffer.from("genbid-investor-mark"), Buffer.from("investor-mark-key-v1"), 32));
+}
+const investorMarkOf = (key, code) => require("crypto").createHmac("sha256", key).update("investor-mark:" + String(code).trim().toLowerCase()).digest("hex").slice(0, 16);
+const isInvestorMark = (k) => /^[0-9a-f]{16}$/.test(String(k));
+// Chỉ giữ các khoá là dấu: khoá theo mã (bản cũ của `tried`) bị bỏ khi ghi lại.
+const investorMarksOnly = (o) => Object.fromEntries(Object.entries(o && typeof o === "object" ? o : {}).filter(([k]) => isInvestorMark(k)));
+// Lý do lỗi một dòng, mã (và dạng "vn<mã>") thay bằng "<mã>": lỗi của trình duyệt hay ghi cả bộ chọn có mã.
+function investorFailWhy(msg, code) {
+  const esc = String(code || "").replace(/^vn/i, "").replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const line = String(msg ?? "").split("\n")[0];
+  return (esc ? line.replace(new RegExp(`(vn)?${esc}`, "gi"), "<mã>") : line).slice(0, 120);
+}
+const INVESTOR_MORE_MAX = 3; // mã khớp nhiều chi nhánh mà không thấy ở trang đầu: sau chừng này lần thì ngừng thử
+// Quyết định của vòng lặp runInvestors cho MỘT mã (hàm thuần, kiểm bằng test): kết quả / lỗi → ghi gì, log gì. result: doc của
+// investorOne ({ individual } | { notFound } | doc đơn vị); error: lỗi ném (không phải SiteStop); more: lỗi là MorePages. mark: dấu của mã.
+// Không chuỗi nào ở skip / tried / log chứa mã; doc đơn vị (id = mã) chỉ có với đơn vị có doc. streak: có tính vào "3 mã lỗi liên tiếp".
+function investorStep({ code, mark, now, prev = null, result = null, error = null, more = false }) {
+  const at = now;
+  if (error) {
+    if (more) {
+      const n = (Number(prev?.more) || 0) + 1;
+      if (n >= INVESTOR_MORE_MAX) return { kind: "skip", doc: null, tried: null, skip: { [mark]: { at, why: `nhiều kết quả, không thấy ở trang đầu (${n} lần)` } }, streak: false, log: `dấu ${mark.slice(0, 4)}: nhiều kết quả, bỏ sau ${n} lần` };
+      return { kind: "more", doc: null, skip: null, tried: { [mark]: { at, why: "nhiều kết quả, không thấy ở trang đầu", more: n } }, streak: false, log: `dấu ${mark.slice(0, 4)}: nhiều kết quả (lần ${n}), thử lại sau` };
+    }
+    const why = investorFailWhy(error.message, code);
+    return { kind: "error", doc: null, skip: null, tried: { [mark]: { at, why, ...(prev?.more ? { more: prev.more } : {}) } }, streak: true, log: `dấu ${mark.slice(0, 4)}: lỗi ${why}` };
+  }
+  if (result?.individual) { const why = result.unknown ? "chưa rõ loại hình" : "cá nhân"; return { kind: "personal", doc: null, tried: null, skip: { [mark]: { at, why } }, streak: false, log: `dấu ${mark.slice(0, 4)}: ${why}, không lưu` }; }
+  // Không thấy trên trang: không biết có phải cá nhân không → KHÔNG ghi doc theo mã, chỉ dấu (màn hiện như "chưa lấy được").
+  if (!result || result.notFound) return { kind: "missing", doc: null, tried: null, skip: { [mark]: { at, why: "không có trên trang" } }, streak: false, log: `dấu ${mark.slice(0, 4)}: không có trên trang` };
+  return { kind: "doc", doc: { coll: "investor", id: code, data: result }, tried: null, skip: null, streak: false, log: "" };
+}
+// Mã chủ đầu tư của mọi gói máy phát (bidhist: isGenset nhận cả ĐỐI TƯỢNG gói) + gói của danh sách trang (feed; gói tìm được
+// lúc Sync hiện không mang investorCode), gói mới trước. Gói không ghi mã: không lấy được (tìm theo tên trả nhiều đơn vị).
+function investorCodesOf(bidhist, tenders) {
+  const list = [];
+  for (const x of bidhist || []) if (x && isGenset(x)) list.push([x.investorCode, x.publicDate || x.bidCloseDate || ""]);
+  for (const t of tenders || []) if (t) list.push([t.investorCode, t.publicDate || ""]);
+  return list.filter(([c]) => c).sort((a, b) => String(b[1]).localeCompare(String(a[1]))).map(([c]) => c);
+}
+// Trang kết quả tìm mã (`ebidOrgInfos`: content[] + totalElements / totalPages / last, như các trang kết quả khác của muasamcong) đã
+// chứa HẾT kết quả chưa? Tìm theo mã là "chứa" nên có thể trả nhiều chi nhánh; mã đúng không nằm trang đầu thì KHÔNG được ghi
+// "không có trên trang" (doc notFound không bao giờ đọc lại). Chưa chắc (không có số tổng) thì coi trang đầy 10 dòng là chưa hết.
+function investorLookupComplete(page, size = 10) {
+  const rows = Array.isArray(page?.content) ? page.content : [];
+  if (page?.last === true) return true;
+  const pages = Number(page?.totalPages), total = Number(page?.totalElements);
+  if (page?.totalPages != null && Number.isFinite(pages)) return pages <= 1;
+  if (page?.totalElements != null && Number.isFinite(total)) return total <= rows.length;
+  return rows.length < size;
+}
+// Bản mới thay bản cũ? Không: lượt làm mới mà trang không còn thấy mã (notFound) thì GIỮ bản cũ có dữ liệu (lỗi giữ bản cũ).
+const investorKeep = (old, fresh) => (!fresh || (fresh.notFound && old && !old.notFound) ? null : fresh);
+// Lịch (Khoa 12/12/2026 qua điều phối: KHÔNG lịch tháng): chạy SAU lượt Sync theo lịch trong ngày (máy nào Sync cũng được), ngày
+// làm việc, không bắt đầu khi mốc Sync kế còn < gapMin phút; máy khác giữ khoá investorround/current còn hạn thì chờ. Lần đầu lấy
+// mọi chủ đầu tư đang có (nhiều lượt 20 phút, lượt sau làm tiếp); sau đó lượt chỉ có việc khi có mã mới. Trả { due, why }.
+function investorDue({ now = Date.now(), offsetH = 7, slots = ["10:10", "14:10", "18:10"], round = null, host = "", lastSync = "", gapMin = 30 } = {}) {
+  const vn = new Date(now + offsetH * 3600e3), y = vn.getUTCFullYear(), m = vn.getUTCMonth(), d = vn.getUTCDate(), dow = vn.getUTCDay();
+  const p2 = (n) => String(n).padStart(2, "0"), today = `${y}-${p2(m + 1)}-${p2(d)}`;
+  const no = (why) => ({ due: false, why });
+  if (dow === 0 || dow === 6) return no("cuối tuần");
+  const mins = vn.getUTCHours() * 60 + vn.getUTCMinutes(), at = (s) => { const [h, mm] = String(s).split(":").map(Number); return h * 60 + mm; };
+  const sorted = [...slots].sort((a, b) => at(a) - at(b));
+  if (!sorted.length || mins < at(sorted[0])) return no("chờ Sync đầu ngày");
+  if (String(lastSync || "") < `${today} ${sorted[0]}`) return no("Sync hôm nay chưa chạy xong");
+  const next = sorted.find((s) => at(s) > mins);
+  if (next && at(next) - mins < gapMin) return no(`sắp tới Sync ${next}`);
+  if (round && round.host && round.host !== host && Date.parse(round.leaseUntil) > now) return no(`máy ${round.host} đang làm`);
+  // Máy nào bị chặn thì máy khác cũng nghỉ (stoppedAt ghi ở investorround, không chỉ ở tệp của máy bị chặn).
+  const stopAt = Date.parse(round?.stoppedAt || "");
+  if (round?.stopWhy && Number.isFinite(stopAt) && now - stopAt < INVESTOR_STOP_HOURS * 3600e3 && now >= stopAt) return no(`bị chặn lúc ${round.stoppedAt} (${round.stopWhy}), nghỉ ${INVESTOR_STOP_HOURS} giờ`);
+  return { due: true, why: "" };
+}
+
 module.exports = {
   hasReqOrigin, reqTextMissing, reqFillTargets, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, noticeReqText, histFromFeed, histKeepFuller, histRoundDoc, histReadFromDocs,
+  INVESTOR_RETRY_DAYS, INVESTOR_MORE_MAX, investorMarkKey, investorMarkOf, isInvestorMark, investorMarksOnly, investorFailWhy, investorStep, INVESTOR_STOP_HOURS, investorLookupComplete, investorIsIndividual, investorKindUnknown, INVESTOR_LIST_URL, investorId, officePhoneOf, officeWebOf, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
   hsmtTextId, newTextSet, hsmtTextIds,
   ANALYSIS_FIELDS, unwrapAnalysis, analysisEmpty, missedAuto,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk,

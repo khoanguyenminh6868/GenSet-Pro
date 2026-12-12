@@ -74,7 +74,8 @@ for (const device of ["máy tính", "điện thoại"]) {
       const body = page.locator("#invBody");
       await expect(body.locator(".invfacts")).toContainText("9990001112");
       await expect(body.locator(".invfacts")).toContainText("Quảng Nam");
-      await expect(body.locator(".invfacts")).toContainText("không có địa chỉ");
+      // Chưa có investor/<mã> (bot chưa lấy): ghi rõ, không suy ra. Có doc: web/test/investor-info.spec.mjs.
+      await expect(body.locator(".invfacts")).toContainText("Chưa lấy (bot lấy thông tin chủ đầu tư mới sau lượt Sync)");
       expect(await histKeys(page)).toEqual(ALL_A);
       // Giá trúng / giá gói: 3 phần, trung vị 90%, thấp nhất 80%, cao nhất 98%.
       const price = body.locator("section", { hasText: "Giá trúng so với giá gói" });

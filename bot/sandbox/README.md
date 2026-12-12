@@ -79,6 +79,19 @@ Tìm thông số NCC (cần biến `FIRECRAWL_KEY` trên Vercel: Settings → En
   đầy đủ hơn bằng bản thiếu (đã có kết quả cuối / nhiều nhà thầu hơn) và giữ `config`.
 - Gói cũ thiếu chữ: sau mỗi Sync đọc Chương V tối đa 10 gói (`REQ_BACKFILL_MAX`, mới nhất trước); hết thì tự dừng; tệp HSMT không tải được
   2 lần (`.genbid-reqfail.json`) thì ghi dấu `config.unreadable` vào bidhist + cache, không thử mãi. Xác minh / CAPTCHA: dừng phần đó.
+## Thông tin đơn vị chủ đầu tư (Khoa 12/12/2026: lấy một lần, sau đó chỉ chủ đầu tư mới)
+- `genbid-sync.js investors` lấy thông tin ĐƠN VỊ từ trang công khai muasamcong "Tổ chức, cá nhân được phê duyệt" (tab Chủ đầu
+  tư → tìm mã → trang chi tiết; đọc phản hồi JSON trang tự tải) vào `investor/<mã>` (mã như bidhist ghi: MST, MST-3 số, mã z…;
+  không gộp), kèm `fetchedAt` + `src`. Không lưu người đại diện / số di động / email. Không dùng Claude.
+- Không lịch định kỳ (làm trong lượt sau Sync hằng ngày), không làm mới bản đã có: chỉ mã CHƯA có `investor/<mã>` (lần đầu: mọi chủ đầu tư đang có, 765 mã; sau đó: chủ
+  đầu tư mới xuất hiện trong bidhist / danh sách gói). `GenBid-Bot.ps1` giao lượt `investors:new` ở làn trình duyệt khi không có
+  Sync / Lấy tệp chờ, tối đa mỗi 10 phút (`InvestorDays`, mặc định thứ Hai–Sáu); lệnh tự xét `investorDue` (sync-pure.js): sau Sync
+  của ngày, không sát mốc Sync kế (30 phút), khoá hai máy `investorround/current`. Mỗi lượt ≤ 20 phút, kiểm yêu cầu Sync / Lấy tệp
+  mỗi 4 đơn vị; lượt sau làm tiếp. Hết mã mới thì ghi `checkedSync` = mốc Sync đó vào `.genbid-investors.json`, bot chờ mốc Sync kế.
+  Sandbox chạy cùng vòng nên Vercel Cron (đánh thức lúc Sync) cũng đưa nó vào lượt này khi mọi máy Windows tắt.
+- Lỗi một mã: không ghi (bản cũ giữ), vào `tried`, thử lại sau 7 ngày. Xác minh / CAPTCHA / 401 / 403 / 429: dừng lượt, `stopWhy`
+  ở `investorround/current`, máy đó thôi thử 12 giờ.
+- Đo trên GitHub Actions 12/12/2026 (chính mã bot, `--codes … --dry`): ~15,6 giây / đơn vị (giãn cách 5 giây), không gặp xác minh.
 
 ## Sổ tiền API chung
 Mỗi máy (máy Windows, sandbox) vẫn ghi sổ riêng `.anthropic-api-spend.jsonl`. Nhịp tim gửi phần riêng (`own`, tên máy, lần sửa
