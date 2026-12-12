@@ -37,6 +37,11 @@ jobs:
           curl -sSfL -o "$RUNNER_TEMP/tessdata/eng.traineddata" https://github.com/tesseract-ocr/tessdata_best/raw/main/eng.traineddata
           ls -l "$RUNNER_TEMP/tessdata"
           echo "OCR_TESSDATA=$RUNNER_TEMP/tessdata" >> "$GITHUB_ENV"
+      - name: Survey (tạm)
+        if: hashFiles('ocr-data/keypower/survey.txt') != ''
+        run: |
+          mkdir -p "$RUNNER_TEMP/keep"
+          node suppliers/ocr-survey.mjs --list ocr-data/keypower/survey.txt --sitemap ocr-data/keypower/_sitemap.tsv --keep "$RUNNER_TEMP/keep" --out ocr-data/keypower/_survey.json
       - name: Read sheets
         run: |
           mkdir -p "$RUNNER_TEMP/keep"
