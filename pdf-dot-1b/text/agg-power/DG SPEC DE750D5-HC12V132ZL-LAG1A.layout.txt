@@ -1,0 +1,80 @@
+DE750D5 Industrial Range Powered By DEUTZ
+
+                                                                        GENERATOR SPECIFICATION
+
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low                 ITEMS                             PRP     EPS
+voltage, EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO
+8528-13: 2016, ENISO 13849-1 : 2015, EN 60204-1 : 2018                  Power                             688kVA  750kVA
+PRP: Prime power is available for an unlimited number of annual         Power
+operating hours in variable load applications , in accordance with ISO  Frequency / Phase / Power factor  550kW   600kW
+8528-1.                                                                 Standard voltage
+ESP : The standby power rating is applicable for suppling emergency     Available voltage                 50Hz / 3P / PF0.8
+power in variable load applications in accordance with ISO 8528-
+1.overload is not allowed.                                                                                400/230V
+Conditions : According to the standard, the nominal power assigned
+by the genset is given for 25°C air inlet temperature, of a barometric                                    380/220V · 415/240V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+
+                                                                        Water-cooled      Three Phase     50Hz      Diesel
+
+GENERAL INSTALLATION
+
+ITEMS                 OPEN                     SILENT                   PERFORMANCE DATA
+
+Dimension(L*W*H) (mm) 3860*1730*2355       5252*2267*2550               Engine brand                             DEUTZ
+                                                   7500                 Engine model
+Weight(kg)            5060                         1000                 Fuel                              HC12V132ZL-LA G1A
+Fuel tank(L)          1000                                                                                        Diesel
+                                                  TBA
+Sound pressure level                              TBA                   Aspiration                          Turbocharged &
+                                                                                                           Charge Air Cooled
+@75% load&1m dB(A)                                                      Cooling
+@75% load&7m dB(A)                                                      Governor                             Water-cooled
+                                                                        Cyl arrangement                         Electronic
+                                                                        Application                                 8V
+
+NOTE：Weights and dimensions based on standard products. According       Fuel consumption  100% ESP(L/H)   Prime & Standby
+to 2000/14/CE , sound data is provided at 7m for 75% prime power. For                     100% PRP(L/H)
+actual installation, please contact the manufacturer.                                     75% PRP(L/H)            141.9
+                                                                                          50% PRP(L/H)            130.0
+                                                                                                                   97.5
+                                                                                                                   65.0
+ENGINE SPECIFICATION
+
+BASIC DATA                                    DEUTZ       COOLING SYSTEM                            19 m³/s
+                                       HC12V132ZL-LA G1A                                              54 L
+Engine brand                                              Radiator air flow                          130 L
+Engine model                                 23.812L      Total oil capacity
+Displacement                                    12V       Total coolant capacity
+No. of cyl / arrangement
+Bore x stroke                              132x145mm      ELECTRICAL SYSTEM                   DC24V
+Compression ratio                             16.5 : 1                                 2x60Ah(720CCA)
+Engine speed                                              Starter motor rated voltage
+Engine type                                  1500rpm      Start battery                   DC24V/55A
+                                        4-stroke diesel   Battery charging alternator
+
+EXHAUST SYSTEM                           560 °C           INLET AIR
+                                       2742 kg/h
+Exhaust stack gas temperature (max. )   50 mbar           Air filter
+                                                          Max. combustion air Intake restriction
+Exhaust gas flow rate (max. )                             Combustion air inlet flow rate
+Exhaust system backpressure (maximum                      Max. allowable combustion air inlet temp
+allowable)
+
+FUEL SYSTEM                              TBA                                                         Dry type
+                                       190L/H                                                        50 mbar
+Maximum restriction at lift pump                                                                    2288 m³/h
+Max. fuel flow
+                                                                                                        50°C
+
+ALTERNATOR SPECIFICATION
+
+BASIC DATA                              Class H/H         BASIC DATA                           Brushless
+                                       Self-excited                                         Single bearing
+Insulation & temperature rise                             Type                               Flexible disc
+Excitation type                               12          No. of bearings
+Winding leads                               Star          Coupling system                      2250 RPM
+Winding connections (standard)          Two thirds        Maximum over speed           Vacuum impregnation
+Winding pitch                          Three phase        Coating type
+Number of phase                                           IP rating                                IP23
+

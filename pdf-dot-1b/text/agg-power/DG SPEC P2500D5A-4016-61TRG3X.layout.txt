@@ -1,0 +1,82 @@
+P2500D5 Industrial Range Powered By PERKINS
+
+                                                                        GENERATOR SPECIFICATION
+
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low voltage,        ITEMS                             PRP            EPS
+EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO 8528-13:
+2016, ENISO 13849-1 : 2015, EN 60204-1 : 2018                           Power                             2250kVA 2500kVA
+PRP: Prime power is available for an unlimited number of annual         Power
+operating hours in variable load applications , in accordance with ISO  Frequency / Phase / Power factor  1800kW  2000kW
+8528-1.                                                                 Standard voltage
+ESP : The standby power rating is applicable for suppling emergency     Available voltage                 50Hz / 3P / PF0.8
+power in variable load applications in accordance with ISO 8528-
+1.overload is not allowed.                                                                                400/230V
+Conditions : According to the standard, the nominal power assigned
+by the genset is given for 25°C air inlet temperature, of a barometric                                    380/220V · 415/240V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+
+                                                                        Water-cooled      Three Phase     50Hz           Diesel
+
+GENERAL INSTALLATION
+
+ITEMS                 OPEN                        SILENT                PERFORMANCE DATA
+
+Dimension(L*W*H) (mm) 6000*2294*2688         12050*2438*2896            Engine brand                              PERKINS
+                                                     25000              Engine model                           4016-61TRG3X
+Weight(kg)            12280                           2000              Fuel
+Fuel tank(L)           N/A                                                                                          Diesel
+                                                    TBA                 Aspiration                        Quad turbocharged and
+Sound pressure level                                TBA
+@75% load&1m dB(A)                                                      Cooling                                  Aftercooled
+@75% load&7m dB(A)                                                      Governor                                Water-cooled
+                                                                        Cyl arrangement
+                                                                        Application                               Electronic
+                                                                                                                      16V
+
+                                                                                                            Prime & Standby
+
+NOTE：Weights and dimensions based on standard products. According       Fuel consumption  100% ESP(L/H)            TBA
+to 2000/14/CE , sound data is provided at 7m for 75% prime power. For                     100% PRP(L/H)           536.8
+actual installation, please contact the manufacturer.                                     75% PRP(L/H)            387.2
+                                                                                          50% PRP(L/H)            259.4
+ENGINE SPECIFICATION
+
+BASIC DATA                                              COOLING SYSTEM
+
+Engine brand                               PERKINS      Radiator air flow                         TBA m³/s
+Engine model                           4016-61TRG3X                                                  213 L
+Displacement                                            Total oil capacity                          275 L
+No. of cyl / arrangement                     61.12 L    ElectropaK coolant capacity (with           297 L
+Bore x stroke                                  16V      radiator)-Temperate
+Compression ratio                                       ElectropaK coolant capacity (with
+Engine speed                             160x190mm      radiator)-Tropical
+Engine type                                  12.8 : 1
+                                                        ELECTRICAL SYSTEM                         DC24V
+                                           1500rpm                                         4x120Ah(850CCA)
+                                       4-stroke diesel  Starter motor rated voltage
+                                                        Start battery                          DC24V/55A
+EXHAUST SYSTEM                                          Battery charging alternator
+
+Exhaust stack gas temperature (max. )          560 °C   INLET AIR
+                                            525 m³/min
+Exhaust gas flow rate (max. )                           Air filter
+Exhaust system backpressure (maximum            4 kPa   Max. combustion air Intake restriction
+allowable)                                              Combustion air inlet flow rate
+                                                        Max. allowable combustion air inlet temp
+FUEL SYSTEM                                 300 kPa                                                Dry type
+                                            1710 L/H                                                3.71 kPa
+Maximum low-pressure system pressure                                                              175 m³/min
+Maximum low-pressure system fuel flow rate
+                                                                                                      50°C
+
+ALTERNATOR SPECIFICATION
+
+BASIC DATA                              Class H/H       BASIC DATA                                 Brushless
+                                       Self-excited                                             Single bearing
+Insulation & temperature rise                           Type                                     Flexible disc
+Excitation type                               6         No. of bearings
+Winding leads                               Star        Coupling system                            2250 RPM
+Winding connections (standard)          Two thirds      Maximum over speed                 Vacuum impregnation
+Winding pitch                          Three phase      Coating type
+Number of phase                                         IP rating                                      IP23
+

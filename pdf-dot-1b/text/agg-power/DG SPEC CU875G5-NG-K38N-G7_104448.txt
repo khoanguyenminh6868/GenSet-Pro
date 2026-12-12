@@ -1,0 +1,154 @@
+CU875G5-NG
+Industrial Range Powered By Cummins
+GENERATOR SPECIFICATION
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low
+| voltage, EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO | ITEMS
+COP
+8528-13:2016,ENISO13849-1: 2015,EN60204-1:2018
+| PRP: Prime power is available for an unlimited number of annual | Power | 875kVA
+operating hours in variable load applications , in accordance with ISO
+| 8528. | Power | 700kW
+COP: The continuous power rating is applicable for suppling utility
+| power in a constant load applications in accordance with ISO 8528. | Frequency / Phase / Power factor | 50Hz / 3P / PF0.8
+| overload is not allowed. | Standard voltage | 400/230V
+Conditions : According to the standard, the nominal power assigned
+| by the genset is givenfor25°Cair inlet temperature,of a barometric | Available voltage | 380/220V · 415/240V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+| Water-cooled | Three Phase | 50Hz
+Gas
+GENERAL INSTALLATION
+| ITEMS | OPEN
+| SILENT | PERFORMANCE
+DATA
+| Dimension(L*W*H) (mm) | 4995*2200*2250 | 6058*2438*2591
+| Engine brand | CUMMINS
+| Weight(kg) | 9500 | 12500
+| Engine model | K38N-G7
+| Fuel tank(L) | N/A | N/A
+| Fuel | Gas
+| Sound pressure level | Aspiration
+Turbocharged and
+| @75% load&1m | dB(A)
+| —— | Aftercooled
+| @75% load&7m | dB(A)
+| —— | Cooling
+Water-cooled
+| Governor | ECU
+| Cyl arrangement | 12V
+| Application | Continuous
+| NOTE：Weights and dimensions based on standard products. According | 100% COP(MJ/H) | 6973
+| to 2000/14/CE , sound data is provided at 7m for 75% prime power. For | Fuelconsumption | 75% COP(MJ/H) | 5456
+| actualinstallation,pleasecontactthemanufacturer. | 50% COP(MJ/H) | 3980
+ENGINE SPECIFICATION
+| BASIC DATA | COOLING SYSTEM
+| Engine brand | CUMMINS
+| Radiator air flow | TBA m³/min
+| Engine model | K38N-G7
+| Total oil capacity | 170.3L
+| Displacement | 38L
+| Total coolant capacity | 400L
+| No. of cyl / arrangement | 12V
+| Bore x stroke | 159x159mm
+| Compression ratio | 11.5:1
+| Engine speed | 1500rpm
+ELECTRICAL SYSTEM
+| Engine type | 4-stroke Gas
+| Starter motor rated voltage | DC24V
+| Start battery | 2x60Ah(720CCA)
+| EXHAUST SYSTEM | Battery charging alternator | DC24V/TBA
+| Exhauststack gas temperature (max. ) | 461°C
+| Exhaustgas flowrate (max. ) | 2148 L/s
+| Exhaustsystem backpressure (maximum | INLET AIR
+| allowable) | 10 kPa
+| Air filter | Dry type
+| Max. combustion air Intake restriction | 6.2kPa
+| FUEL SYSTEM | Combustion air inlet flow rate | 918 L/S
+| Maximum inlet pressure | 10~30 kPa
+| Max. allowable combustion air inlet temp | 50°C
+| Acceptable Fuel | Pipeline Quality
+Natural Gas
+| Minimum Fuel Methane Number | 75 MN
+| NOTE：using dry processed gas natural gas fuel with | 905 BTU/CUFT
+per
+| Minimum Fuel Energy Content | 30 MJ/m³
+standardcubicfootlowerheatingvalue.
+ALTERNATOR SPECIFICATION
+| BASIC DATA | BASIC DATA
+| Insulation & temperature rise | Class H/H
+| Type | Brushless
+| Excitation type | Self-excited
+| No. of bearings | Single bearing
+| Winding leads | 6
+| Coupling system | Flexible disc
+| Winding connections (standard) | Star
+| Maximum over speed | 2250 RPM
+| Winding pitch | Two thirds
+| Coating type | Vacuum impregnation
+| Number of phase | Three phase
+| IP rating | IP23
+CONTROL SYSTEM
+Key features
+| Single | generator
+| set | Manual and remote
+| start, | Auto mains
+| failure, | AMF
+| controllercan be used in | MRS application
+application
+prime or standby scenarios
+| Genset power / frequency | Engine/alternator/generat
+Event log / running hours
+| / factor / voltage / current | or protections, emergency
+history/maintenance
+| detection | stop
+warning, LCD screen
+| User access management, | Input or output configuration,
+| software and tools are easy | USB communication port
+to use
+LOAD
+MAINS
+CONTROLLER
+Remote control
+and Cloud services
+GENSET
+GENSET VERSION
+| STANDARD FEATURES | OPTIONAL
+FEATURES
+| ◆ Gas engine，50 degrees radiator, brushless alternator | ◆
+Water jacket preheater
+| ◆ Intelligent controller | ◆
+Oil Preheater, oil level maintainer,
+| ◆ Output circuit breaker (up to1250A) | oil manual pump
+| ◆ Maintenance-free start battery, battery charge, battery | ENGINE
+| ◆ | Heavy air filtration
+| switch | ◆
+Residential silencer
+| ◆ Steel industrial silencer, exhaust bellows and elbows | ◆
+Remote radiator, heat exchanger
+◆ Steel chasis and anti-vibration shock absorbers
+◆ Lifting and moving structure, expansion of oil and
+coolant discharge
+| ◆ Moving parts protection, hot parts protection | ◆
+PMG/AREP excitation system
+| ◆ Special toolbox, delivery attached documentation | ◆
+Anti-condensation heater
+| ALTERNATOR | ◆
+Winding/bearing RTD
+| ◆ | Double bearing structure
+| ◆ | IP44 protection class
+| ◆ | Synchronizing panel, remote
+control panel
+| ◆ | RS232/485, 4G & GPS wireless,
+| CONTROL | ethernet communication card
+| SYSTEM | ◆
+Additional digital/analog
+input/output
+| ◆ | Monitoring software, mobile APP
+| ◆ | Ni-Cad batteries
+| ◆ | Waste heat recovery
+| ◆ | ATS / output / combining
+/
+| GENERATING | distribution cabinet
+| SET | ◆
+Load test cabinet
+| ◆ | Mobile trailer
+| ◆ | Customized design

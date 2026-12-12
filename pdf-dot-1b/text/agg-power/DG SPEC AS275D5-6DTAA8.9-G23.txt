@@ -1,0 +1,85 @@
+AS275D5
+Industrial Range Powered By AGG
+GENERATOR SPECIFICATION
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low
+| voltage, EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO | ITEMS
+| PRP | EPS
+8528-13:2016,ENISO13849-1: 2015,EN60204-1:2018
+| PRP: Prime power is available for an unlimited number of annual | Power | 250kVA | 275kVA
+operating hours in variable load applications , in accordance with ISO
+| 8528-1. | Power | 200kW | 220kW
+ESP : The standby power rating is applicable for suppling emergency
+| power in variable load applications in accordance with ISO 8528- | Frequency / Phase / Power factor | 50Hz / 3P / PF0.8
+| 1.overload is not allowed. | Standard voltage | 400/230V
+Conditions : According to the standard, the nominal power assigned
+| by the genset is givenfor25°Cair inlet temperature,of a barometric | Available voltage | 380/220V · 415/240V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+| Water-cooled | Three Phase | 50Hz
+Diesel
+GENERAL INSTALLATION
+| ITEMS | OPEN
+| SILENT | PERFORMANCE
+DATA
+| Dimension(L*W*H) (mm) | 2600*1015*1852 | 3608*1144*2007
+| Engine brand | AGG
+| Weight(kg) | 2200 | 2650
+| Engine model | AS8900-G23
+| Fuel tank(L) | 450 | 580
+| Fuel | Diesel
+| Sound pressure level | Aspiration
+Turbo charged
+| @75% load&1m | dB(A)
+| TBA | With aftercooler
+| @75% load&7m | dB(A)
+| TBA | Cooling
+Water-cooled
+| Governor | Electronic
+| Cyl arrangement | 6L
+| Application | Prime & Standby
+| 100% ESP(L/H) | 61.3
+| NOTE：Weights and dimensions based on standard products. According | 100% PRP(L/H) | 55.1
+| to 2000/14/CE , sound data is provided at 7m for 75% prime power. For | Fuelconsumption | 75% PRP(L/H) | 40.7
+| actualinstallation,pleasecontactthemanufacturer. | 50% PRP(L/H) | 27.7
+ENGINE SPECIFICATION
+| BASIC DATA | COOLING SYSTEM
+| Engine brand | AGG
+| Radiator air flow | 354 m³/min
+| Engine model | AS8900-G23
+| Total oil capacity | 25L
+| Displacement | 8.82L
+| Total coolant capacity | 42.8 L
+| No. of cyl / arrangement | 6L
+| Bore x stroke | 114x144mm
+| Compression ratio | 16.5 : 1
+| Engine speed | 1500rpm
+ELECTRICAL SYSTEM
+| Engine type | 4-stroke diesel
+| Starter motor rated voltage | DC24V
+| Start battery | 2x60Ah(720CCA)
+| EXHAUST SYSTEM | Battery charging alternator | DC28V/55A
+| Exhauststack gas temperature (max. ) | 600°C
+| Exhaustgas flowrate (max. ) | 31.6 m³/min
+| Exhaustsystem backpressure (maximum | 6 kPa
+INLET AIR
+allowable)
+| Air filter | Dry type
+| FUEL SYSTEM | Max. combustion air Intake restriction | 6kPa
+| Maximum restriction | at
+| lift | pump | 45 kPa
+| Combustion air inlet flow rate | 17.7 m³/min
+| Max. fuel flow | 500 L/H
+| Max. allowable combustion air inlet temp | 50°C
+ALTERNATOR SPECIFICATION
+| BASIC DATA | BASIC DATA
+| Insulation & temperature rise | Class H/H
+| Type | Brushless
+| Excitation type | Self-excited
+| No. of bearings | Single bearing
+| Winding leads | 12
+| Coupling system | Flexible disc
+| Winding connections (standard) | Star
+| Maximum over speed | 2250 RPM
+| Winding pitch | Two thirds
+| Coating type | Vacuum impregnation
+| Number of phase | 3P
+| IP rating | IP23

@@ -1,0 +1,77 @@
+DE330E5 Industrial Range Powered By DEUTZ
+
+                                                                        GENERATOR SPECIFICATION
+
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low                 ITEMS                             PRP     EPS
+voltage, EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO
+8528-13: 2016, ENISO 13849-1 : 2015, EN 60204-1 : 2018                  Power                             300kVA  330kVA
+PRP: Prime power is available for an unlimited number of annual         Power
+operating hours in variable load applications , in accordance with ISO  Frequency / Phase / Power factor  240kW   264kW
+8528-1.                                                                 Standard voltage
+ESP : The standby power rating is applicable for suppling emergency     Available voltage                 50Hz / 3P / PF0.8
+power in variable load applications in accordance with ISO 8528-
+1.overload is not allowed.                                                                                400/230V
+Conditions : According to the standard, the nominal power assigned
+by the genset is given for 25°C air inlet temperature, of a barometric                                    380/220V · 415/240V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+
+                                                                        Water-cooled      Three Phase     50Hz      Diesel
+
+GENERAL INSTALLATION
+
+ITEMS                 OPEN                    SILENT                    PERFORMANCE DATA
+
+Dimension(L*W*H) (mm) 3500*1100*2100       4140*1254*2120               Engine brand                             DEUTZ
+                                                  3036                  Engine model
+Weight(kg)            2800                        900L                  Fuel                                     TCD8.7
+Fuel tank(L)          900L                                                                                       Diesel
+                                                 TBA                                                       Turbocharged &
+Sound pressure level                             TBA                    Aspiration                        Charge Air Cooled
+                                                                                                             Water-cooled
+@75% load&1m dB(A)                                                      Cooling                                    ECU
+@75% load&7m dB(A)                                                      Governor
+                                                                        Cyl arrangement                             6L
+                                                                        Application                       Prime & Standby
+
+NOTE：Weights and dimensions based on standard products. According       Fuel consumption  100% ESP(L/H)          57.49
+to 2000/14/CE , sound data is provided at 7m for 75% prime power. For                     100% PRP(L/H)           51.57
+actual installation, please contact the manufacturer.                                     75% PRP(L/H)           37.98
+                                                                                          50% PRP(L/H)            26.0
+ENGINE SPECIFICATION
+
+BASIC DATA                                  DEUTZ       COOLING SYSTEM               360 m³/min
+                                             TCD8.7                                       28L
+Engine brand                                            Radiator air flow                 34L
+Engine model                                  8.7L      Total oil capacity
+Displacement                                   6L       Total coolant capacity
+No. of cyl / arrangement                  117x135mm
+Bore x stroke                                17.5 : 1   ELECTRICAL SYSTEM                   DC24V
+Compression ratio                          1500rpm                                   2x60Ah(720CCA)
+Engine speed                           4-stroke diesel  Starter motor rated voltage
+Engine type                                             Start battery                   DC24V/55A
+                                                        Battery charging alternator
+EXHAUST SYSTEM
+                                         680 °C         INLET AIR
+Exhaust stack gas temperature (max. )  1500 m³/h
+                                        100 mbar        Air filter
+Exhaust gas flow rate (max. )                           Max. combustion air Intake restriction
+Exhaust system backpressure (maximum                    Combustion air inlet flow rate
+allowable)                                              Max. allowable combustion air inlet temp
+
+FUEL SYSTEM                            65 kPa                                                      Dry type
+                                       84 L/H                                                      50 mbar
+Maximum restriction at lift pump                                                                  1029 m³/h
+Max. fuel flow
+                                                                                                     50°C
+
+ALTERNATOR SPECIFICATION
+
+BASIC DATA                              Class H/H       BASIC DATA                           Brushless
+                                       Self-excited                                       Single bearing
+Insulation & temperature rise                           Type                               Flexible disc
+Excitation type                               12        No. of bearings
+Winding leads                               Star        Coupling system                      2250 RPM
+Winding connections (standard)          Two thirds      Maximum over speed           Vacuum impregnation
+Winding pitch                          Three phase      Coating type
+Number of phase                                         IP rating                                IP23
+

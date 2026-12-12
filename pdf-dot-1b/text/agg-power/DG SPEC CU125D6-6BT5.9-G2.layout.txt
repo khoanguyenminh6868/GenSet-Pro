@@ -1,0 +1,107 @@
+CU125D6 Industrial Range Powered By Cummins
+
+                                                                        GENERATOR SPECIFICATION
+
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low                 ITEMS                             PRP     EPS
+voltage, EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO
+8528-13: 2016, ENISO 13849-1 : 2015, EN 60204-1 : 2018                  Power                             113kVA  125kVA
+PRP: Prime power is available for an unlimited number of annual         Power
+operating hours in variable load applications , in accordance with ISO  Frequency / Phase / Power factor  90kW    100kW
+8528-1.                                                                 Standard voltage
+ESP : The standby power rating is applicable for suppling emergency     Available voltage                 60Hz / 3P / PF0.8
+power in variable load applications in accordance with ISO 8528-
+1.overload is not allowed.                                                                                230/133V
+Conditions : According to the standard, the nominal power assigned
+by the genset is given for 25°C air inlet temperature, of a barometric                                    400/231V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+
+                                                                        Water-cooled      Three Phase     60Hz      Diesel
+
+GENERAL INSTALLATION
+
+ITEMS                      OPEN                  SILENT                 PERFORMANCE DATA
+
+Dimension(L*W*H) (mm)  2150*992*1523         2968*1054*1250             Engine brand                           CUMMINS
+                              1200                   1460               Engine model                           6BT5.9-G2
+Weight(kg)                    260                     164               Fuel
+                                                                        Aspiration                               Diesel
+Fuel tank(L)                                        76.7                Cooling                              Turbocharger
+                                                     67                 Governor                             Water-cooled
+Sound pressure level                                                    Cyl arrangement
+@75% load&1m dB(A)                                                      Application                            Electronic
+@75% load&7m dB(A)                                                                                                  6L
+
+NOTE：Weights and dimensions based on standard products. According       Fuel consumption  100% ESP(L/H)   Prime & Standby
+to 2000/14/CE , sound data is provided at 7m for 75% prime power. For                     100% PRP(L/H)
+actual installation, please contact the manufacturer.                                     75% PRP(L/H)             31.3
+                                                                                          50% PRP(L/H)            28.5
+                                                                                                                  20.7
+                                                                                                                   14.4
+ENGINE SPECIFICATION
+
+BASIC DATA                                CUMMINS       COOLING SYSTEM               204 m³/min
+                                          6BT5.9-G2                                      16.4L
+Engine brand                                            Radiator air flow                22.4L
+Engine model                                  5.9L      Total oil capacity
+Displacement                                   6L       Total coolant capacity
+No. of cyl / arrangement                 102x120mm
+Bore x stroke                                17.3 : 1   ELECTRICAL SYSTEM                   DC24V
+Compression ratio                          1800rpm                                   2x60Ah(580CCA)
+Engine speed                           4-stroke diesel  Starter motor rated voltage
+Engine type                                             Start battery                   DC24V/40A
+                                                        Battery charging alternator
+EXHAUST SYSTEM
+                                       577 °C           INLET AIR
+Exhaust stack gas temperature (max. )  319 L/S
+                                       10 kPa           Air filter
+Exhaust gas flow rate (max. )                           Max. combustion air Intake restriction
+Exhaust system backpressure (maximum                    Combustion air inlet flow rate
+allowable)                                              Max. allowable combustion air inlet temp
+
+FUEL SYSTEM                            13.6 kPa                                                   Dry type
+                                       30 L/H                                                      6.2kPa
+Maximum restriction at lift pump                                                                   112 L/S
+Max. fuel flow                                                                                      50°C
+
+ALTERNATOR SPECIFICATION
+
+BASIC DATA                              Class H/H       BASIC DATA                           Brushless
+                                       Self-excited                                       Single bearing
+Insulation & temperature rise                           Type                               Flexible disc
+Excitation type                               12        No. of bearings
+Winding leads                               Star        Coupling system                      2250 RPM
+Winding connections (standard)          Two thirds      Maximum over speed           Vacuum impregnation
+Winding pitch                          Three phase      Coating type
+Number of phase                                         IP rating                                IP23
+GENSET VERSION
+
+STANDARD FEATURES                                                 OPTIONAL FEATURES
+
+• Diesel engine, 50 degrees radiator, brushless alternator        ENGINE      • Water jacket preheater
+• Intelligent controller                                                      • Oil Preheater, oil level maintainer,
+• Output circuit breaker (up to1250A)
+• Maintenance-free start battery, battery charge, battery switch                 oil manual pump
+• Steel industrial silencer, exhaust bellows and elbows                       • Heavy air filtration
+• Steel chasis and anti-vibration shock absorbers                             • Residential silencer
+• Lifting and moving structure, expansion of oil and                          • Remote radiator, heat exchanger
+
+    coolant discharge                                             ALTERNATOR  • PMG/AREP excitation system
+• Moving parts protection, hot parts protection                               • Anti-condensation heater
+• Special toolbox, delivery attached documentation                            • Winding/bearing RTD
+                                                                              • Double bearing structure
+曰巴巴口口                                                                         ♦ IP44 protection class
+
+                                                                  CONTROL     ♦ Synchronizing panel, remote control panel
+                                                                  SYSTEM      ♦ RS232/485, 4G & GPS wireless, ethernet
+
+                                                                                 communication card
+                                                                              • Additional digital/analog input/output
+                                                                              • Monitoring software, mobile APP
+                                                                              • Ni-Cad batteries
+
+                                                                  GENERATING  ♦ External fuel tank, automatic fuel feeding
+                                                                  SET         • ATS/output /combining/distribution cabinet
+                                                                              • Load test cabinet
+                                                                              • Mobile trailer
+                                                                              • Customized design
+

@@ -1,0 +1,83 @@
+CU3000E5
+
+Industrial Range Powered By Cummins
+
+                                                                        GENERATOR SPECIFICATION
+
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low voltage,        ITEMS                             PRP     ESP
+EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO 8528-13:
+2016, ENISO 13849-1 : 2015, EN 60204-1 : 2018                           Power                             2750kVA 3000kVA
+PRP: Prime power is available for an unlimited number of annual         Power
+operating hours in variable load applications , in accordance with ISO  Frequency / Phase / Power factor  2200kW  2400kW
+8528-1.                                                                 Standard voltage
+ESP : The standby power rating is applicable for suppling emergency     Available voltage                 50Hz / 3P / PF0.8
+power in variable load applications in accordance with ISO 8528-
+1.overload is not allowed.                                                                                400/230V
+Conditions : According to the standard, the nominal power assigned
+by the genset is given for 25°C air inlet temperature, of a barometric                                    380/220V · 415/240V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+
+                                                                        Water-cooled      Three Phase     50Hz      Diesel
+
+GENERAL INSTALLATION
+
+ITEMS                  OPEN       SILENT                                PERFORMANCE DATA                       CUMMINS
+
+Dimension(L*W*H) (mm)    TBA  12192*2438*2896                           Engine brand                           QSK78-G9
+                         TBA         26500                              Engine model
+Weight(kg)               N/A          2000                              Fuel                                     Diesel
+                                                                                                          Turbocharged and
+Fuel tank(L)                           TBA                              Aspiration                        Low Temperature
+                                       TBA
+Sound pressure level                                                                                          Aftercooled
+@75% load&1m dB(A)                                                                                           Water-cooled
+@75% load&7m dB(A)
+                                                                                                                  ECM
+                                                                        Cooling                                    18V
+                                                                        Governor
+                                                                        Cyl arrangement                   Prime & Standby
+                                                                        Application
+                                                                                                                  569
+NOTE：Weights and dimensions based on standard products. According       Fuel consumption  100% ESP(L/H)            528
+to 2000/14/CE , sound data is provided at 7m for 75% prime power. For                     100% PRP(L/H)           406
+actual installation, please contact the manufacturer.                                     75% PRP(L/H)             291
+                                                                                          50% PRP(L/H)
+ENGINE SPECIFICATION
+
+BASIC DATA                                              COOLING SYSTEM
+
+Engine brand                              CUMMINS       Radiator air flow            TBA m³/s
+Engine model                               QSK78-G9     Total oil capacity             466 L
+Displacement                                            Total coolant capacity         650 L
+No. of cyl / arrangement                     77.6L
+Bore x stroke                                  18V      ELECTRICAL SYSTEM                   DC24V
+Compression ratio                        170x190mm                                   4x60Ah(720CCA)
+Engine speed                                 15.5 : 1   Starter motor rated voltage
+Engine type                                1500rpm      Start battery                   DC24V/TBA
+                                       4-stroke diesel  Battery charging alternator
+
+EXHAUST SYSTEM                          427 °C          INLET AIR
+                                       7208 L/S
+Exhaust stack gas temperature (max. )   6.8 kPa         Air filter
+                                                        Max. combustion air Intake restriction
+Exhaust gas flow rate (max. )                           Combustion air inlet flow rate
+Exhaust system backpressure (maximum                    Max. allowable combustion air inlet temp
+allowable)
+
+FUEL SYSTEM                            33.9 kPa                                                   Dry type
+                                       2225 L/H                                                    6.2 kPa
+Maximum restriction at lift pump                                                                  3219 L/S
+Max. fuel flow
+                                                                                                    50°C
+
+ALTERNATOR SPECIFICATION
+
+BASIC DATA                              Class H/H       BASIC DATA                           Brushless
+                                            PMG                                           Single bearing
+Insulation & temperature rise                 6         Type                               Flexible disc
+Excitation type                             Star        No. of bearings
+Winding leads                                           Coupling system                      2250 RPM
+Winding connections (standard)          Two thirds      Maximum over speed           Vacuum impregnation
+Winding pitch                          Three phase      Coating type
+Number of phase                                         IP rating                                IP23
+

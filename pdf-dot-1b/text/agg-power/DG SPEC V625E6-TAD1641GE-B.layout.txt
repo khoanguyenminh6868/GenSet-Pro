@@ -1,0 +1,77 @@
+V625E6 Industrial Range Powered By VOLVO
+
+                                                                        GENERATOR SPECIFICATION
+
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low                 ITEMS                             PRP     EPS
+voltage, EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO
+8528-13: 2016, ENISO 13849-1 : 2015, EN 60204-1 : 2018                  Power                             563kVA  625kVA
+PRP: Prime power is available for an unlimited number of annual         Power
+operating hours in variable load applications , in accordance with ISO  Frequency / Phase / Power factor  450kW   500kW
+8528-1.                                                                 Standard voltage
+ESP : The standby power rating is applicable for suppling emergency     Available voltage                 60Hz / 3P / PF0.8
+power in variable load applications in accordance with ISO 8528-
+1.overload is not allowed.                                                                                440/257V
+Conditions : According to the standard, the nominal power assigned
+by the genset is given for 25°C air inlet temperature, of a barometric                                    440/257V · 480/277V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+
+                                                                        Water-cooled      Three Phase     60Hz      Diesel
+
+GENERAL INSTALLATION
+
+ITEMS                 OPEN                    SILENT                    PERFORMANCE DATA
+
+Dimension(L*W*H) (mm) 3420*1460*2170      4912*1600*2480                Engine brand                             VOLVO
+                                                 6000                   Engine model                         TAD1641GE-B
+Weight(kg)            4800                        1000                  Fuel
+Fuel tank(L)          800                                               Aspiration                               Diesel
+                                                 TBA                    Cooling                              Turbocharged
+Sound pressure level                             TBA                    Governor                             Water-cooled
+                                                                        Cyl arrangement
+@75% load&1m dB(A)                                                      Application                                ECU
+@75% load&7m dB(A)                                                                                                  6L
+                                                                                                          Prime & Standby
+NOTE：Weights and dimensions based on standard products. According       Fuel consumption  100% ESP(L/H)
+to 2000/14/CE , sound data is provided at 7m for 75% prime power. For                     100% PRP(L/H)           122.4
+actual installation, please contact the manufacturer.                                     75% PRP(L/H)            111.8
+                                                                                          50% PRP(L/H)            83.1
+                                                                                                                  56.7
+ENGINE SPECIFICATION
+
+BASIC DATA                                  VOLVO       COOLING SYSTEM               10.0 m³/s
+                                         TAD1641DE-B                                     48L
+Engine brand                                            Radiator air flow               60L
+Engine model                                 16.12L     Total oil capacity
+Displacement                                   6L       Total coolant capacity
+No. of cyl / arrangement
+Bore x stroke                            144x165mm      ELECTRICAL SYSTEM                   DC24V
+Compression ratio                            16.8 : 1                                2x60Ah(720CCA)
+Engine speed                                            Starter motor rated voltage
+Engine type                                1800rpm      Start battery                   DC24V/80A
+                                       4-stroke diesel  Battery charging alternator
+
+EXHAUST SYSTEM                             469 °C       INLET AIR
+                                       110.4 m³/min
+Exhaust stack gas temperature (max. )                   Air filter
+                                           10 kPa       Max. combustion air Intake restriction
+Exhaust gas flow rate (max. )                           Combustion air inlet flow rate
+Exhaust system backpressure (maximum                    Max. allowable combustion air inlet temp
+allowable)
+
+FUEL SYSTEM                             20 kPa                                                      Dry type
+                                       200 L/H                                                       5.0 kPa
+Maximum restriction at lift pump                                                                  45.8 m³/min
+Max. fuel flow
+                                                                                                       50°C
+
+ALTERNATOR SPECIFICATION
+
+BASIC DATA                              Class H/H       BASIC DATA                           Brushless
+                                       Self-excited                                       Single bearing
+Insulation & temperature rise                           Type                               Flexible disc
+Excitation type                               12        No. of bearings
+Winding leads                               Star        Coupling system                      2250 RPM
+Winding connections (standard)          Two thirds      Maximum over speed           Vacuum impregnation
+Winding pitch                          Three phase      Coating type
+Number of phase                                         IP rating                                IP23
+

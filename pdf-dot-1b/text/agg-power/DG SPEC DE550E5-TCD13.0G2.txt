@@ -1,0 +1,84 @@
+DE550E5 Industrial Range Powered By DEUTZ
+GENERATOR SPECIFICATION
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low
+| voltage, EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO | ITEMS
+| PRP | EPS
+8528-13:2016,ENISO13849-1: 2015,EN60204-1:2018
+| PRP: Prime power is available for an unlimited number of annual | Power | 500kVA | 550kVA
+operating hours in variable load applications , in accordance with ISO
+| 8528-1. | Power | 400kW | 440kW
+ESP : The standby power rating is applicable for suppling emergency
+| power in variable load applications in accordance with ISO 8528- | Frequency / Phase / Power factor | 50Hz / 3P / PF0.8
+| 1.overload is not allowed. | Standard voltage | 400/230V
+Conditions : According to the standard, the nominal power assigned
+| by the genset is givenfor25°Cair inlet temperature,of a barometric | Available voltage | 380/220V · 415/240V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+| Water-cooled | Three Phase | 50Hz
+Diesel
+GENERAL INSTALLATION
+| ITEMS | OPEN
+| SILENT | PERFORMANCE
+DATA
+| Dimension(L*W*H) (mm) | 3500*1350*2450 | 4783*1484*2417
+| Engine brand | DEUTZ
+| Weight(kg) | 3200 | 4100
+| Engine model | TCD13.0 G2
+| Fuel tank(L) | 1000 | 1050
+| Fuel | Diesel
+| Sound pressure level | Aspiration
+Turbocharged &
+| @75% load&1m | dB(A)
+| TBA | Charge Air Cooled
+| @75% load&7m | dB(A)
+| TBA | Cooling
+Water-cooled
+| Governor | ECU
+| Cyl arrangement | 6L
+| Application | Prime & Standby
+| 100% ESP(L/H) | 105.61
+| NOTE：Weights and dimensions based on standard products. According | 100% PRP(L/H) | 98.87
+| to 2000/14/CE , sound data is provided at 7m for 75% prime power. For | Fuelconsumption | 75% PRP(L/H) | 72.69
+| actualinstallation,pleasecontactthemanufacturer. | 50% PRP(L/H) | 49.06
+ENGINE SPECIFICATION
+| BASIC DATA | COOLING SYSTEM
+| Engine brand | DEUTZ
+| Radiator air flow | 10.7 m³/s
+| Engine model | TCD13.0 G2
+| Total oil capacity | 30L
+| Displacement | 12.94L
+| Total coolant capacity | 80L
+| No. of cyl / arrangement | 6L
+| Bore x stroke | 131x160mm
+| Compression ratio | 19.0 : 1
+| Engine speed | 1500rpm
+ELECTRICAL SYSTEM
+| Engine type | 4-stroke diesel
+| Starter motor rated voltage | DC24V
+| Start battery | 2x60Ah(720CCA)
+| EXHAUST SYSTEM | Battery charging alternator | DC24V/80A
+| Exhauststack gas temperature (max. ) | 557 °C
+| Exhaustgas flowrate (max. ) | 4805 m³/h
+| Exhaustsystem backpressure (maximum | 50 mbar
+INLET AIR
+allowable)
+| Air filter | Dry type
+| FUEL SYSTEM | Max. combustion air Intake restriction | 50 mbar
+| Maximum restriction | at
+| lift | pump | 65 kPa
+| Combustion air inlet flow rate | 1687 m³/h
+| Max. fuel flow | 113 L/H
+| Max. allowable combustion air inlet temp | 50°C
+ALTERNATOR SPECIFICATION
+| BASIC DATA | BASIC DATA
+| Insulation & temperature rise | Class H/H
+| Type | Brushless
+| Excitation type | Self-excited
+| No. of bearings | Single bearing
+| Winding leads | 6
+| Coupling system | Flexible disc
+| Winding connections (standard) | Star
+| Maximum over speed | 2250 RPM
+| Winding pitch | Two thirds
+| Coating type | Vacuum impregnation
+| Number of phase | Three phase
+| IP rating | IP23

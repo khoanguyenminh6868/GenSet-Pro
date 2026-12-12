@@ -1,0 +1,85 @@
+V275E6 Industrial Range Powered By VOLVO
+GENERATOR SPECIFICATION
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low
+| voltage, EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO | ITEMS
+| PRP | EPS
+8528-13:2016,ENISO13849-1: 2015,EN60204-1:2018
+| PRP: Prime power is available for an unlimited number of annual | Power | 250kVA | 275kVA
+operating hours in variable load applications , in accordance with ISO
+| 8528-1. | Power | 200kW | 220kW
+ESP : The standby power rating is applicable for suppling emergency
+| power in variable load applications in accordance with ISO 8528- | Frequency / Phase / Power factor | 60Hz / 3P / PF0.8
+| 1.overload is not allowed. | Standard voltage | 220/127V
+Conditions : According to the standard, the nominal power assigned
+| by the genset is givenfor25°Cair inlet temperature,of a barometric | Available voltage | 220/127V · 240/138V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+| Water-cooled | Three Phase | 60Hz
+Diesel
+GENERAL INSTALLATION
+| ITEMS | OPEN
+| SILENT | PERFORMANCE
+DATA
+| Dimension(L*W*H) (mm) | 2965*1140*1758 | 4216*1267*2343
+| Engine brand | VOLVO
+| Weight(kg) | 2465 | 3650
+| Engine model | TAD841GE
+| Fuel tank(L) | 600 | 650
+| Fuel | Diesel
+| Sound pressure level | Aspiration
+Turbocharged
+| @75% load&1m | dB(A)
+| TBA | Cooling
+Water-cooled
+| @75% load&7m | dB(A)
+TBA
+| Governor | ECU
+| Cyl arrangement | 6L
+| Application | Prime & Standby
+| 100% ESP(L/H) | 53.6
+| Fuelconsumption | 100% PRP(L/H) | 48.9
+| NOTE：Weights and dimensions based on standard products. According | 75% PRP(L/H) | 37.3
+| to 2000/14/CE , sound data is provided at 7m for 75% prime power. For | 50% PRP(L/H) | 26.4
+actualinstallation,pleasecontactthemanufacturer.
+ENGINE SPECIFICATION
+| BASIC DATA | COOLING SYSTEM
+| Engine brand | VOLVO
+| Radiator air flow | 6.2 m³/s
+| Engine model | TAD841GE
+| Total oil capacity | 27L
+| Displacement | 7.7L
+| Total coolant capacity | 24L
+| No. of cyl / arrangement | 6L
+| Bore x stroke | 110x135mm
+| Compression ratio | 17.5 : 1
+| Engine speed | 1800rpm
+ELECTRICAL SYSTEM
+| Engine type | 4-stroke diesel
+| Starter motor rated voltage | DC24V
+| Start battery | 2x60Ah(720CCA)
+| EXHAUST SYSTEM | Battery charging alternator | DC24V/110A
+| Exhauststack gas temperature (max. ) | 435 °C
+| Exhaustgas flowrate (max. ) | 69.8 m³/min
+| Exhaustsystem backpressure (maximum | 10 kPa
+INLET AIR
+allowable)
+| Air filter | Dry type
+| FUEL SYSTEM | Max. combustion air Intake restriction | 5.0 kPa
+| Maximum restriction | at
+| lift | pump | 20 kPa
+| Combustion air inlet flow rate | 20.5 m³/min
+| Max. fuel flow | 130 L/H
+| Max. allowable combustion air inlet temp | 50°C
+ALTERNATOR SPECIFICATION
+| BASIC DATA | BASIC DATA
+| Insulation & temperature rise | Class H/H
+| Type | Brushless
+| Excitation type | Self-excited
+| No. of bearings | Single bearing
+| Winding leads | 12
+| Coupling system | Flexible disc
+| Winding connections (standard) | Star
+| Maximum over speed | 2250 RPM
+| Winding pitch | Two thirds
+| Coating type | Vacuum impregnation
+| Number of phase | Three phase
+| IP rating | IP23

@@ -1,0 +1,77 @@
+CU220D5 Industrial Range Powered By Cummins
+
+                                                                        GENERATOR SPECIFICATION
+
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low voltage,        ITEMS                             PRP     ESP
+EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO 8528-13:
+2016, ENISO 13849-1 : 2015, EN 60204-1 : 2018                           Power                             200kVA  220kVA
+PRP: Prime power is available for an unlimited number of annual         Power
+operating hours in variable load applications , in accordance with ISO  Frequency / Phase / Power factor  160kW   176kW
+8528-1.                                                                 Standard voltage
+ESP : The standby power rating is applicable for suppling emergency     Available voltage                 50Hz / 3P / PF0.8
+power in variable load applications in accordance with ISO 8528-
+1.overload is not allowed.                                                                                400/230V
+Conditions : According to the standard, the nominal power assigned
+by the genset is given for 25°C air inlet temperature, of a barometric                                    380/220V · 415/240V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+
+                                                                        Water-cooled      Three Phase     50Hz      Diesel
+
+GENERAL INSTALLATION
+
+ITEMS                      OPEN                 SILENT                  PERFORMANCE DATA                       CUMMINS
+
+Dimension(L*W*H) (mm)  2570*1028*1723        3608*1110*2001             Engine brand                         6CTAA8.3-G2
+                               1810                 2385                Engine model                             Diesel
+Weight(kg)                     400                   580                Fuel
+                                                                                                          Turbocharged and
+Fuel tank(L)                                       TBA                  Aspiration                        Charge Air Cooled
+                                                   TBA
+Sound pressure level                                                    Cooling                              Water-cooled
+@75% load&1m dB(A)                                                      Governor                               Electronic
+@75% load&7m dB(A)                                                      Cyl arrangement                             6L
+                                                                        Application
+                                                                                                          Prime & Standby
+NOTE：Weights and dimensions based on standard products. According       Fuel consumption  100% ESP(L/H)
+to 2000/14/CE , sound data is provided at 7m for 75% prime power. For                     100% PRP(L/H)             51
+actual installation, please contact the manufacturer.                                     75% PRP(L/H)             45
+                                                                                          50% PRP(L/H)             34
+                                                                                                                   23
+ENGINE SPECIFICATION
+
+BASIC DATA                                              COOLING SYSTEM
+
+Engine brand                              CUMMINS       Radiator air flow            264 m³/min
+Engine model                             6CTAA8.3-G2    Total oil capacity               23.8L
+Displacement                                            Total coolant capacity           33.5L
+No. of cyl / arrangement                      8.3L
+Bore x stroke                                  6L       ELECTRICAL SYSTEM                   DC24V
+Compression ratio                        114x135mm                                   2x50Ah(640CCA)
+Engine speed                                18.0 : 1    Starter motor rated voltage
+Engine type                                1500rpm      Start battery                   DC24V/40A
+                                       4-stroke diesel  Battery charging alternator
+
+EXHAUST SYSTEM                         580 °C           INLET AIR
+                                       547 L/S
+Exhaust stack gas temperature (max. )  10.1 kPa         Air filter
+                                                        Max. combustion air Intake restriction
+Exhaust gas flow rate (max. )                           Combustion air inlet flow rate
+Exhaust system backpressure (maximum                    Max. allowable combustion air inlet temp
+allowable)
+
+FUEL SYSTEM                            20.3 kPa                                                   Dry type
+                                        83 L/H                                                     6.2kPa
+Maximum restriction at lift pump                                                                  191 L/S
+Max. fuel flow                                                                                      50°C
+
+ALTERNATOR SPECIFICATION
+
+BASIC DATA                              Class H/H       BASIC DATA                           Brushless
+                                       Self-excited                                       Single bearing
+Insulation & temperature rise                           Type                               Flexible disc
+Excitation type                               12        No. of bearings
+Winding leads                               Star        Coupling system                      2250 RPM
+Winding connections (standard)          Two thirds      Maximum over speed           Vacuum impregnation
+Winding pitch                          Three phase      Coating type
+Number of phase                                         IP rating                                IP23
+

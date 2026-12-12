@@ -1,0 +1,95 @@
+CU400E5 Industrial Range Powered By Cummins
+GENERATOR SPECIFICATION
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low
+| voltage, EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO | ITEMS
+| PRP | EPS
+8528-13:2016,ENISO13849-1: 2015,EN60204-1:2018
+| PRP: Prime power is available for an unlimited number of annual | Power | 360kVA | 400kVA
+operating hours in variable load applications , in accordance with ISO
+| 8528-1. | Power | 288kW | 320kW
+ESP : The standby power rating is applicable for suppling emergency
+| power in variable load applications in accordance with ISO 8528- | Frequency / Phase / Power factor | 50Hz / 3P / PF0.8
+| 1.overload is not allowed. | Standard voltage | 400/230V
+Conditions : According to the standard, the nominal power assigned
+| by the genset is givenfor25°Cair inlet temperature,of a barometric | Available voltage | 380/220V · 415/240V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+| Water-cooled | Three Phase | 50Hz
+Diesel
+GENERAL INSTALLATION
+| ITEMS | OPEN
+| SILENT | PERFORMANCE
+DATA
+| Dimension(L*W*H) (mm) | 3000*1205*2100
+| TBA | Engine brand
+CUMMINS
+| Weight(kg) | 2690
+| TBA | Engine model | QSG12-G3
+| Fuel tank(L) | 700
+| TBA | Fuel
+Diesel
+| Sound pressure level | Aspiration
+Turbocharged and
+| @75% load&1m | dB(A)
+| TBA | Charge Air Cooled
+| @75% load&7m | dB(A)
+| TBA | Cooling
+Water-cooled
+| Governor | ECM
+| Cyl arrangement | 6L
+| Application | Prime & Standby
+| 100% ESP(L/H) | 82
+| NOTE：Weights and dimensions based on standard products. According | 100% PRP(L/H) | 72
+| to 2000/14/CE , sound data is provided at 7m for 75% prime power. For | Fuelconsumption | 75% PRP(L/H) | 54
+| actualinstallation,pleasecontactthemanufacturer. | 50% PRP(L/H) | 37
+ENGINE SPECIFICATION
+| BASIC DATA | COOLING SYSTEM
+| Engine brand | CUMMINS
+| Radiator air flow | 8.4 m³/s
+| Engine model | QSG12-G3
+| Total oil capacity | 34.1L
+| Displacement | 11.8L
+| Total coolant capacity | 48L
+| No. of cyl / arrangement | 6L
+ELECTRICAL SYSTEM
+| Bore x stroke | 132x144mm
+| Compression ratio | 17.0 : 1
+| Starter motor rated voltage | DC24V
+| Engine speed | 1500rpm
+| Start battery | 2x60Ah(720CCA)
+| Engine type | 4-stroke diesel
+| Battery charging alternator | DC24V/TBA
+| CONTROLLER | SYSTEM
+EXHAUST SYSTEM
+| Controller | DSE7320MKII
+| Exhauststack gas temperature (max. ) | 494 °C
+| Breaker | AGG
+| Exhaustgas flowrate (max. ) | 1925 L/S
+AGM Maintain
+| Battery | free battery
+| Exhaustsystem backpressure (maximum | 10 kPa
+| allowable) | Battery charger | DSE9924/3A
+| FUEL SYSTEM | INLET AIR
+| Maximum restriction | at
+| lift | pump | 40.6 kPa
+| Air filter | Dry type
+| Max. fuel flow | 182 L/H
+| Max. combustion air Intake restriction | 6.2 kPa
+| Combustion air inlet flow rate | 799 L/S
+| Max. allowable combustion air inlet temp | 50°C
+ALTERNATOR SPECIFICATION
+| BASIC DATA | BASIC DATA
+| Alternator brand | LEROY-SOMER
+| Insulation & temperature | rise
+Class H/H
+| Model | TAL-A46-H
+| Type | Brushless
+| Excitation type | Self-excited
+| No. of bearings | Single bearing
+| Winding leads | 12
+| Coupling system | Flexible disc
+| Winding connections | (standard)
+| Star | Maximum over speed | 2250 RPM
+| Winding pitch | Two thirds
+| Coating type | Vacuum impregnation
+| Number of phase | Three phase
+| IP rating | IP23

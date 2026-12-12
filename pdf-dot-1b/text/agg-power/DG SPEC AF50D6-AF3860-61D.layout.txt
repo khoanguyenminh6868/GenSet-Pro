@@ -1,0 +1,77 @@
+AF50D6 Industrial Range Powered By AGG
+
+                                                                        GENERATOR SPECIFICATION
+
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low                 ITEMS                             PRP    EPS
+voltage, EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO
+8528-13: 2016, ENISO 13849-1 : 2015, EN 60204-1 : 2018                  Power                             45kVA  50kVA
+PRP: Prime power is available for an unlimited number of annual         Power
+operating hours in variable load applications , in accordance with ISO  Frequency / Phase / Power factor  36kW   40kW
+8528-1.                                                                 Standard voltage
+ESP : The standby power rating is applicable for suppling emergency     Available voltage                 60Hz / 3P / PF0.8
+power in variable load applications in accordance with ISO 8528-
+1.overload is not allowed.                                                                                220/127V
+Conditions : According to the standard, the nominal power assigned
+by the genset is given for 25°C air inlet temperature, of a barometric                                    240/138V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+
+                                                                        Water-cooled      Three Phase     60Hz      Diesel
+
+GENERAL INSTALLATION
+
+ITEMS                      OPEN             SILENT                      PERFORMANCE DATA
+
+Dimension(L*W*H) (mm)  2020*750*1190    2298*1055*1250                  Engine brand                              AGG
+                              850               1100                    Engine model                         AF3860-61D
+Weight(kg)                     180               100                    Fuel
+                                                                        Aspiration                               Diesel
+Fuel tank(L)                                   TBA                      Cooling                                  Natural
+                                               TBA                      Governor                             Water-cooled
+Sound pressure level                                                    Cyl arrangement                        Electronic
+@75% load&1m dB(A)                                                      Application
+@75% load&7m dB(A)                                                                                                  4L
+                                                                                                          Prime & Standby
+NOTE：Weights and dimensions based on standard products. According       Fuel consumption  100% ESP(L/H)
+to 2000/14/CE , sound data is provided at 7m for 75% prime power. For                     100% PRP(L/H)           10.8
+actual installation, please contact the manufacturer.                                     75% PRP(L/H)             9.8
+                                                                                          50% PRP(L/H)             7.5
+                                                                                                                   5.3
+ENGINE SPECIFICATION
+
+BASIC DATA                                    AGG       COOLING SYSTEM               79.2 m³/min
+                                         AF3860-61D                                        13L
+Engine brand                                            Radiator air flow                 20L
+Engine model                                 3.86L      Total oil capacity
+Displacement                                   4L       Total coolant capacity
+No. of cyl / arrangement
+Bore x stroke                            102x118mm      ELECTRICAL SYSTEM                   DC24V
+Compression ratio                            17.0 : 1                                2X60Ah(580CCA)
+Engine speed                                            Starter motor rated voltage
+Engine type                                1800rpm      Start battery                    DC24V/35A
+                                       4-stroke diesel  Battery charging alternator
+
+EXHAUST SYSTEM                            560°C         INLET AIR
+                                       8.9 m³/min
+Exhaust stack gas temperature (max. )                   Air filter
+                                         6.7 kPa        Max. combustion air Intake restriction
+Exhaust gas flow rate (max. )                           Combustion air inlet flow rate
+Exhaust system backpressure (maximum                    Max. allowable combustion air inlet temp
+allowable)
+
+FUEL SYSTEM                                                                                        Dry type
+                                                                                                    6.3kPa
+Maximum restriction at lift pump       TBA                                                        3.2 m³/min
+                                                                                                      50°C
+Max. fuel flow                         TBA
+
+ALTERNATOR SPECIFICATION
+
+BASIC DATA                              Class H/H       BASIC DATA                           Brushless
+                                       Self-excited                                       Single bearing
+Insulation & temperature rise                           Type                               Flexible disc
+Excitation type                               12        No. of bearings
+Winding leads                               Star        Coupling system                      2250 RPM
+Winding connections (standard)          Two thirds      Maximum over speed           Vacuum impregnation
+Winding pitch                          Three phase      Coating type
+Number of phase                                         IP rating                                IP23
+

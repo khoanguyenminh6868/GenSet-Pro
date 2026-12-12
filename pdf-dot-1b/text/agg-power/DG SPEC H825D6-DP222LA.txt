@@ -1,0 +1,84 @@
+H825D6 Industrial Range Powered By HYUNDIA
+GENERATOR SPECIFICATION
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low
+| voltage, EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO | ITEMS
+| PRP | EPS
+8528-13:2016,ENISO13849-1: 2015,EN60204-1:2018
+| PRP: Prime power is available for an unlimited number of annual | Power | 750kVA | 825kVA
+operating hours in variable load applications , in accordance with ISO
+| 8528-1. | Power | 600kW | 660kW
+ESP : The standby power rating is applicable for suppling emergency
+| power in variable load applications in accordance with ISO 8528- | Frequency / Phase / Power factor | 60Hz / 3P / PF0.8
+| 1.overload is not allowed. | Standard voltage | 440/257V
+Conditions : According to the standard, the nominal power assigned
+| by the genset is givenfor25°Cair inlet temperature,of a barometric | Available voltage | 440/257V · 480/277V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+| Water-cooled | Three Phase | 60Hz
+Diesel
+GENERAL INSTALLATION
+| ITEMS | OPEN
+| SILENT | PERFORMANCE
+DATA
+| Dimension(L*W*H) (mm) | 3520*1640*2338 | 5112*1850*2550
+| Engine brand | HYUNDAI
+| Weight(kg) | 4550 | 5888
+| Engine model | DP222LA
+| Fuel tank(L) | 1000 | 1045
+| Fuel | Diesel
+| Sound pressure level | Turbo charged &
+| @75% load&1m | dB(A)
+| TBA | Aspiration
+intercooled
+| @75% load&7m | dB(A)
+| TBA | ( air to air )
+| Cooling | Water-cooled
+| Governor | ECU
+| Cyl arrangement | 12 V
+| Application | Prime & Standby
+| NOTE：Weights and dimensions based on standard products. According | 100% ESP(L/H) | 179.9
+| to 2000/14/CE , sound data is provided at 7m for 75% prime power. For | 100% PRP(L/H) | 161.7
+| actualinstallation,pleasecontactthemanufacturer. | Fuelconsumption | 75% PRP(L/H) | 120.4
+| 50% PRP(L/H) | 82.6
+ENGINE SPECIFICATION
+| BASIC DATA | COOLING SYSTEM
+| Engine brand | HYUNDAI
+| Radiator air flow | 1050 m³/min
+| Engine model | DP222LA
+| Total oil capacity | 40 L
+| Displacement | 21.927 L
+| Total coolant capacity | 114 L
+| No. of cyl / arrangement | 12 V
+| Bore x stroke | 128 x 142mm
+| Compression ratio | 15 : 1
+| Engine speed | 1800rpm
+ELECTRICAL SYSTEM
+| Engine type | 4-stroke diesel
+| Starter motor rated voltage | DC24V
+| Start battery | 2x60Ah(720CCA)
+| EXHAUST SYSTEM | Battery charging alternator | DC27.5V/45A
+| Exhauststack gas temperature (max. ) | 473 °C
+| Exhaustgas flowrate (max. ) | 149 m³/min
+| Exhaustsystem backpressure (maximum | 5.9 kPa
+INLET AIR
+allowable)
+| Air filter | Dry type
+| FUEL SYSTEM | Max. combustion air Intake restriction | 6.2 kPa
+| Maximum restriction | at
+| lift | pump | 60 kPa
+| Combustion air inlet flow rate | 54.4 m³/min
+| Max. fuel flow | 630 L/H
+| Max. allowable combustion air inlet temp | 50°C
+ALTERNATOR SPECIFICATION
+| BASIC DATA | BASIC DATA
+| Insulation & temperature rise | Class H/H
+| Type | Brushless
+| Excitation type | Self-excited
+| No. of bearings | Single bearing
+| Winding leads | 6
+| Coupling system | Flexible disc
+| Winding connections (standard) | Star
+| Maximum over speed | 2250 RPM
+| Winding pitch | Two thirds
+| Coating type | Vacuum impregnation
+| Number of phase | Three phase
+| IP rating | IP23

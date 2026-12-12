@@ -1,0 +1,85 @@
+CU250D6-1P
+Industrial Range Powered By Cummins
+GENERATOR SPECIFICATION
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low
+| voltage, EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO | ITEMS
+| PRP | EPS
+8528-13:2016,ENISO13849-1: 2015,EN60204-1:2018
+| PRP: Prime power is available for an unlimited number of annual | Power | 225kVA | 250kVA
+operating hours in variable load applications , in accordance with ISO
+| 8528-1. | Power | 225kW | 250kW
+ESP : The standby power rating is applicable for suppling emergency
+| power in variable load applications in accordance with ISO 8528- | Frequency / Phase / Power factor | 60Hz / 1P / PF1.0
+| 1.overload is not allowed. | Standard voltage | 240/120V
+Conditions : According to the standard, the nominal power assigned
+| by the genset is givenfor25°Cair inlet temperature,of a barometric | Available voltage | 240/120V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+| Water-cooled | SinglePhase | 60Hz
+Diesel
+GENERAL INSTALLATION
+| ITEMS | OPEN
+| SILENT | PERFORMANCE
+DATA
+| Dimension(L*W*H) (mm) | 2600*1033*1830 | 3653*1144*2095
+| Engine brand | CUMMINS
+| Weight(kg) | 1932 | 2563
+| Engine model | 6LTAA8.9-G3
+| Fuel tank(L) | 450 | 550
+| Fuel | Diesel
+| Sound pressure level | Aspiration
+Turbocharged and
+| @75% load&1m | dB(A)
+| TBA | Charge Air Cooled
+| @75% load&7m | dB(A)
+| TBA | Cooling
+Water-cooled
+| Governor | Electronic
+| Cyl arrangement | 6L
+| Application | Prime & Standby
+| 100% ESP(L/H) | 70
+| NOTE：Weights and dimensions based on standard products. According | 100% PRP(L/H) | 62
+| to 2000/14/CE , sound data is provided at 7m for 75% prime power. For | Fuelconsumption | 75% PRP(L/H) | 46
+| actualinstallation,pleasecontactthemanufacturer. | 50% PRP(L/H) | 31
+ENGINE SPECIFICATION
+| BASIC DATA | COOLING SYSTEM
+| Engine brand | CUMMINS
+| Radiator air flow | 6.2 m³/s
+| Engine model | 6LTAA8.9-G3
+| Total oil capacity | 27.6L
+| Displacement | 8.9L
+| Total coolant capacity | 34L
+| No. of cyl / arrangement | 6L
+| Bore x stroke | 114x145mm
+| Compression ratio | 16.6 : 1
+| Engine speed | 1800rpm
+ELECTRICAL SYSTEM
+| Engine type | 4-stroke diesel
+| Starter motor rated voltage | DC24V
+| Start battery | 2x60Ah(720CCA)
+| EXHAUST SYSTEM | Battery charging alternator | DC24V/40A
+| Exhauststack gas temperature (max. ) | 520 °C
+| Exhaustgas flowrate (max. ) | 838 L/S
+| Exhaustsystem backpressure (maximum | 10 kPa
+INLET AIR
+allowable)
+| Air filter | Dry type
+| FUEL SYSTEM | Max. combustion air Intake restriction | 6 kPa
+| Maximum restriction | at
+| lift | pump | 20.3 kPa
+| Combustion air inlet flow rate | 315 L/S
+| Max. fuel flow | 83 L/H
+| Max. allowable combustion air inlet temp | 50°C
+ALTERNATOR SPECIFICATION
+| BASIC DATA | BASIC DATA
+| Insulation & temperature rise | Class H/H
+| Type | Brushless
+| Excitation type | Self-excited
+| No. of bearings | Single bearing
+| Winding leads | 4
+| Coupling system | Flexible disc
+| Winding connections (standard) | Star
+| Maximum over speed | 2250 RPM
+| Winding pitch | Two thirds
+| Coating type | Vacuum impregnation
+| Number of phase | Single phase
+| IP rating | IP23

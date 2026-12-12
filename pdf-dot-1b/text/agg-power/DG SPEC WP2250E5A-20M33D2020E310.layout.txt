@@ -1,0 +1,77 @@
+WP2250E5A
+
+Industrial Range Powered By WeiChai
+
+                                                                        GENERATOR SPECIFICATION
+
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low                 ITEMS                             PRP     EPS
+voltage, EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO
+8528-13: 2016, ENISO 13849-1 : 2015, EN 60204-1 : 2018                  Power                             2000kVA 2250kVA
+PRP: Prime power is available for an unlimited number of annual         Power
+operating hours in variable load applications , in accordance with ISO  Frequency / Phase / Power factor  1600kW  1800kW
+8528-1.                                                                 Standard voltage
+ESP : The standby power rating is applicable for suppling emergency     Available voltage                 50Hz / 3P / PF0.8
+power in variable load applications in accordance with ISO 8528-
+1.overload is not allowed.                                                                                400/230V
+Conditions : According to the standard, the nominal power assigned
+by the genset is given for 25°C air inlet temperature, of a barometric                                    380/220V · 415/240V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+
+                                                                        Water-cooled      Three Phase     50Hz      Diesel
+
+GENERAL INSTALLATION
+
+ITEMS                       OPEN           SILENT                       PERFORMANCE DATA                        WeiChai
+
+Dimension(L*W*H) (mm)  6260*2400*2998  12192*2438*2896                  Engine brand                      20M33D2020E310
+                               15230          23000                     Engine model                             Diesel
+Weight(kg)                      N/A            2000                     Fuel
+                                                                                                          Turbocharged and
+Fuel tank(L)                                    TBA                     Aspiration                            Intercooling
+                                                TBA                                                          Water-cooled
+Sound pressure level                                                    Cooling                                    ECU
+@75% load&1m dB(A)                                                      Governor                                   20V
+@75% load&7m dB(A)                                                      Cyl arrangement
+                                                                        Application                       Prime & Standby
+
+NOTE：Weights and dimensions based on standard products. According       Fuel consumption  100% ESP(L/H)           477.5
+to 2000/14/CE , sound data is provided at 7m for 75% prime power. For                     100% PRP(L/H)           417.8
+actual installation, please contact the manufacturer.                                     75% PRP(L/H)           309.5
+                                                                                          50% PRP(L/H)            212.0
+ENGINE SPECIFICATION
+
+BASIC DATA                                   WEICHAI      COOLING SYSTEM               TBA m³/min
+                                       20M33D2020E310                                      240 L
+Engine brand                                              Radiator air flow                550 L
+Engine model                                   65.4 L     Total oil capacity
+Displacement                                     20V      Total coolant capacity
+No. of cyl / arrangement                   150x185mm
+Bore x stroke                                  15.0 : 1   ELECTRICAL SYSTEM                   DC24V
+Compression ratio                            1500rpm                                   4x60Ah(720CCA)
+Engine speed                             4-stroke diesel  Starter motor rated voltage
+Engine type                                               Start battery                   DC24V/55A
+                                                          Battery charging alternator
+EXHAUST SYSTEM
+                                         750°C            INLET AIR
+Exhaust stack gas temperature (max. )  11418 kg/h
+                                                          Air filter
+Exhaust gas flow rate (max. )            7.5 kPa          Max. combustion air Intake restriction
+Exhaust system backpressure (maximum                      Combustion air inlet flow rate
+allowable)                                                Max. allowable combustion air inlet temp
+
+FUEL SYSTEM                             50 kPa                                                       Dry type
+                                       TBA kg/h                                                       7.5 kPa
+Maximum restriction at lift pump                                                                    11016 kg/h
+Max. fuel flow                                                                                         50°C
+
+ALTERNATOR SPECIFICATION
+
+BASIC DATA                              Class H/H         BASIC DATA                           Brushless
+                                       Self-excited                                         Single bearing
+Insulation & temperature rise                             Type                               Flexible disc
+Excitation type                               6           No. of bearings
+Winding leads                               Star          Coupling system                      2250 RPM
+Winding connections (standard)          Two thirds        Maximum over speed           Vacuum impregnation
+Winding pitch                          Three phase        Coating type
+Number of phase                                           IP rating                                IP23
+

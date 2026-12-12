@@ -1,0 +1,78 @@
+B63D6 Industrial Range Powered By BAUDOUIN
+
+                                                                        GENERATOR SPECIFICATION
+
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low                 ITEMS                             PRP    EPS
+voltage, EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO
+8528-13: 2016, ENISO 13849-1 : 2015, EN 60204-1 : 2018                  Power                             56kVA  63kVA
+PRP: Prime power is available for an unlimited number of annual         Power
+operating hours in variable load applications , in accordance with ISO  Frequency / Phase / Power factor  45kW   50kW
+8528-1.                                                                 Standard voltage
+ESP : The standby power rating is applicable for suppling emergency     Available voltage                 60Hz / 3P / PF0.8
+power in variable load applications in accordance with ISO 8528-
+1.overload is not allowed.                                                                                220/127V
+Conditions : According to the standard, the nominal power assigned
+by the genset is given for 25°C air inlet temperature, of a barometric                                    240/138V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+
+                                                                        Water-cooled      Three Phase     60Hz      Diesel
+
+GENERAL INSTALLATION
+
+ITEMS                 OPEN               SILENT                         PERFORMANCE DATA
+
+Dimension(L*W*H) (mm) 1670*840*1450  2298*1054*1250                     Engine brand                          BAUDOUIN
+                                             1250                       Engine model
+Weight(kg)            700                     100                       Fuel                                 4M06G50/6
+                                                                                                                 Diesel
+Fuel tank(L)          160                     TBA
+                                              TBA                                                         Turbocharged and
+Sound pressure level                                                    Aspiration                            Aftercooled
+                                                                                                             Water-cooled
+@75% load&1m dB(A)                                                      Cooling                                Electronic
+@75% load&7m dB(A)                                                      Governor                                    4L
+                                                                        Cyl arrangement
+                                                                        Application                       Prime & Standby
+
+NOTE：Weights and dimensions based on standard products. According       Fuel consumption  100% ESP(L/H)            14.4
+to 2000/14/CE , sound data is provided at 7m for 75% prime power. For                     100% PRP(L/H)            13.1
+actual installation, please contact the manufacturer.                                     75% PRP(L/H)             9.6
+                                                                                          50% PRP(L/H)             6.7
+ENGINE SPECIFICATION
+
+BASIC DATA                               BAUDOUIN       COOLING SYSTEM               130 m³/min
+                                         4M06G50/6                                       11.5 L
+Engine brand                                            Radiator air flow                8.4 L
+Engine model                                  2.3L      Total oil capacity
+Displacement                                   4L       Total coolant capacity
+No. of cyl / arrangement                  89x92mm
+Bore x stroke                                17.5 : 1   ELECTRICAL SYSTEM                  DC12V
+Compression ratio                          1800rpm                                   50Ah(640CCA)
+Engine speed                           4-stroke diesel  Starter motor rated voltage
+Engine type                                             Start battery                  DC12V/55A
+                                                        Battery charging alternator
+EXHAUST SYSTEM
+                                           700°C        INLET AIR
+Exhaust stack gas temperature (max. )  11.88 m³/min
+                                                        Air filter
+Exhaust gas flow rate (max. )            80 mBar        Max. combustion air Intake restriction
+Exhaust system backpressure (maximum                    Combustion air inlet flow rate
+allowable)                                              Max. allowable combustion air inlet temp
+
+FUEL SYSTEM                            0.5 Bar                                                      Dry type
+                                       45 L/H                                                       60 mBar
+Maximum restriction at lift pump                                                                  3.36 m³/min
+Max. fuel flow
+                                                                                                      50°C
+
+ALTERNATOR SPECIFICATION
+
+BASIC DATA                              Class H/H       BASIC DATA                           Brushless
+                                       Self-excited                                       Single bearing
+Insulation & temperature rise                           Type                               Flexible disc
+Excitation type                               12        No. of bearings
+Winding leads                               Star        Coupling system                      2250 RPM
+Winding connections (standard)          Two thirds      Maximum over speed           Vacuum impregnation
+Winding pitch                          Three phase      Coating type
+Number of phase                                         IP rating                                IP23
+

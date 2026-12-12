@@ -1,0 +1,141 @@
+AS825E6
+
+Industrial Range Powered By AGG
+
+                                                                        GENERATOR SPECIFICATION
+
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low                 ITEMS                             PRP     EPS
+voltage, EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO
+8528-13: 2016, ENISO 13849-1 : 2015, EN 60204-1 : 2018                  Power                             750kVA  825kVA
+PRP: Prime power is available for an unlimited number of annual         Power
+operating hours in variable load applications , in accordance with ISO  Frequency / Phase / Power factor  600kW   660kW
+8528-1.                                                                 Standard voltage
+ESP : The standby power rating is applicable for suppling emergency     Available voltage                 60Hz / 3P / PF0.8
+power in variable load applications in accordance with ISO 8528-
+1.overload is not allowed.                                                                                440/254V
+Conditions : According to the standard, the nominal power assigned
+by the genset is given for 25°C air inlet temperature, of a barometric                                    480/277V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+
+                                                                        Water-cooled      Three Phase     60Hz      Diesel
+
+GENERAL INSTALLATION
+
+ITEMS                 OPEN                SILENT                        PERFORMANCE DATA
+
+Dimension(L*W*H) (mm) 4000*1620*2318  5612*2190*2520                    Engine brand                                AGG
+                                             11000                      Engine model
+Weight(kg)            5700                    1300                      Fuel                                 AS25000-G32.1
+Fuel tank(L)          N/A                                                                                          Diesel
+                                             ——
+Sound pressure level                         ——                         Aspiration                            Turbo charged
+                                                                                                          Air-to-air intercooled
+@75% load&1m dB(A)                                                      Cooling
+@75% load&7m dB(A)                                                      Governor                              Water-cooled
+                                                                        Cyl arrangement                             ECU
+                                                                        Application                                  6L
+
+NOTE：Weights and dimensions based on standard products. According       Fuel consumption  100% ESP(L/H)    Prime & Standby
+to 2000/14/CE , sound data is provided at 7m for 75% prime power. For                     100% PRP(L/H)
+actual installation, please contact the manufacturer.                                     75% PRP(L/H)             189.4
+                                                                                          50% PRP(L/H)             163.7
+                                                                                                                   132.9
+                                                                                                                   92.8
+ENGINE SPECIFICATION
+
+BASIC DATA                                    AGG       COOLING SYSTEM               1100m³/min
+                                       AS25000-G32.1                                      75 L
+Engine brand                                            Radiator air flow                164 L
+Engine model                                  25.2L     Total oil capacity
+Displacement                                    6L      Total coolant capacity
+No. of cyl / arrangement
+Bore x stroke                            170x185mm      ELECTRICAL SYSTEM                   DC24V
+Compression ratio                             14.5:1                                 2x60Ah(720CCA)
+Engine speed                                            Starter motor rated voltage
+Engine type                                1800rpm      Start battery                   DC28V/55A
+                                       4-stroke diesel  Battery charging alternator
+
+EXHAUST SYSTEM                           600°C          INLET AIR
+                                       154m³/min
+Exhaust stack gas temperature (max. )                   Air filter
+                                         10 kPa         Max. combustion air Intake restriction
+Exhaust gas flow rate (max. )                           Combustion air inlet flow rate
+Exhaust system backpressure (maximum                    Max. allowable combustion air inlet temp
+allowable)
+
+FUEL SYSTEM                             50kPa                                                       Dry type
+                                       1600L/H                                                        6kPa
+Maximum restriction at lift pump
+Max. fuel flow                                                                                    57.8m³/min
+                                                                                                      50°C
+
+ALTERNATOR SPECIFICATION
+
+BASIC DATA                              Class H/H       BASIC DATA                           Brushless
+                                       Self-excited                                       Single bearing
+Insulation & temperature rise                           Type                               Flexible disc
+Excitation type                               6         No. of bearings
+Winding leads                               Star        Coupling system                      2250 RPM
+Winding connections (standard)          Two thirds      Maximum over speed           Vacuum impregnation
+Winding pitch                              3P4W         Coating type
+Number of phase                                         IP rating                                IP23
+CONTROL SYSTEM
+
+ Key features
+
+Single generator set          Manual and remote start,        Auto mains failure, AMF
+controllercan be used in      MRS application                 application
+prime or standby scenarios
+
+Genset power / frequency      Engine/alternator/generat       Event log / running hours
+/ factor / voltage / current  or protections, emergency       history/maintenance
+detection                     stop                            warning, LCD screen
+
+User access management,       Input or output configuration,
+software and tools are easy   USB communication port
+to use
+
+MAINS                         CONTROLLER                                LOAD
+              GENSET
+                                                                Remote control
+                                                              and Cloud services
+GENSET VERSION                                                 OPTIONAL FEATURES
+
+   STANDARD FEATURES                                           ENGINE      ◆ Water jacket preheater
+                                                                           ◆ Oil Preheater, oil level maintainer,
+    ◆ Diesel engine，50 degrees radiator, brushless alternator
+    ◆ Intelligent controller                                                  oil manual pump
+    ◆ Output circuit breaker (up to1250A)                                  ◆ Heavy air filtration
+    ◆ Maintenance-free start battery, battery charge, battery              ◆ Residential silencer
+    switch                                                                 ◆ Remote radiator, heat exchanger
+    ◆ Steel industrial silencer, exhaust bellows and elbows
+    ◆ Steel chasis and anti-vibration shock absorbers                      ◆ PMG/AREP excitation system
+    ◆ Lifting and moving structure, expansion of oil and                   ◆ Anti-condensation heater
+     coolant discharge                                                     ◆ Winding/bearing RTD
+    ◆ Moving parts protection, hot parts protection                        ◆ Double bearing structure
+    ◆ Special toolbox, delivery attached documentation                     ◆ IP44 protection class
+
+                                                               ALTERNATOR
+
+                                                               CONTROL     ◆ Synchronizing panel, remote
+                                                               SYSTEM         control panel
+
+                                                                           ◆ RS232/485, 4G & GPS wireless,
+                                                                              ethernet communication card
+
+                                                                           ◆ Additional digital/analog
+                                                                              input/output
+
+                                                                           ◆ Monitoring software, mobile APP
+                                                                           ◆ Ni-Cad batteries
+
+                                                               GENERATING  ◆ External fuel tank, automatic fuel
+                                                               SET            feeding
+
+                                                                           ◆ ATS / output / combining /
+                                                                              distribution cabinet
+
+                                                                           ◆ Load test cabinet
+                                                                           ◆ Mobile trailer
+                                                                           ◆ Customized design
+

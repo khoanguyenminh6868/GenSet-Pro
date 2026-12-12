@@ -1,0 +1,79 @@
+MT1100D5 Industrial Range Powered By MITSUBISHI
+
+                                                                        GENERATOR SPECIFICATION
+
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low                 ITEMS                             PRP    EPS
+voltage, EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO
+8528-13: 2016, ENISO 13849-1 : 2015, EN 60204-1 : 2018                  Power                             1000kVA 1100kVA
+PRP: Prime power is available for an unlimited number of annual         Power
+operating hours in variable load applications , in accordance with ISO  Frequency / Phase / Power factor  800kW  880kW
+8528-1.                                                                 Standard voltage
+ESP : The standby power rating is applicable for suppling emergency     Available voltage                 50Hz / 3P / PF0.8
+power in variable load applications in accordance with ISO 8528-
+1.overload is not allowed.                                                                                400/230V
+Conditions : According to the standard, the nominal power assigned
+by the genset is given for 25°C air inlet temperature, of a barometric                                    380/220V · 415/240V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+
+                                                                        Water-cooled      Three Phase     50Hz      Diesel
+
+GENERAL INSTALLATION
+
+ITEMS                 OPEN                SILENT                        PERFORMANCE DATA
+
+Dimension(L*W*H) (mm) 4260*1940*2255  6058*2438*2591                    Engine brand                          MITSUBISHI
+                                             13000                      Engine model
+Weight(kg)            8000                    1000                      Fuel                                   S12H-PTA
+Fuel tank(L)           N/A                                                                                       Diesel
+                                             TBA
+Sound pressure level                         TBA                        Aspiration                         Turbo-changed,
+                                                                                                              After Cooled
+@75% load&1m dB(A)                                                      Cooling                              Water-cooled
+@75% load&7m dB(A)                                                      Governor                               Electronic
+                                                                        Cyl arrangement                            12V
+                                                                        Application
+                                                                                                          Prime & Standby
+NOTE：Weights and dimensions based on standard products. According       Fuel consumption  100% ESP(L/H)
+to 2000/14/CE , sound data is provided at 7m for 75% prime power. For                     100% PRP(L/H)            216
+actual installation, please contact the manufacturer.                                     75% PRP(L/H)             196
+                                                                                          50% PRP(L/H)             188
+                                                                                                                   105
+ENGINE SPECIFICATION
+
+BASIC DATA                                MITSUBISHI    COOLING SYSTEM               1800 m³/min
+                                           S12H-PTA                                       180 L
+Engine brand                                            Radiator air flow                200 L
+Engine model                                 37.11L     Total oil capacity
+Displacement                                   12V      Total coolant capacity
+No. of cyl / arrangement
+Bore x stroke                            150x175mm      ELECTRICAL SYSTEM                   DC24V
+Compression ratio                            14.0 : 1                                4x60Ah(720CCA)
+Engine speed                                            Starter motor rated voltage
+Engine type                                1500rpm      Start battery                   DC24V/TBA
+                                       4-stroke diesel  Battery charging alternator
+
+EXHAUST SYSTEM                            500 °C        INLET AIR
+                                       220 m³/min
+Exhaust stack gas temperature (max. )                   Air filter
+                                          5.8 kPa       Max. combustion air Intake restriction
+Exhaust gas flow rate (max. )                           Combustion air inlet flow rate
+Exhaust system backpressure (maximum                    Max. allowable combustion air inlet temp
+allowable)
+
+FUEL SYSTEM                             10 kPa                                                     Dry type
+                                       TBA L/H                                                      6.2 kPa
+Maximum restriction at lift pump                                                                  83 m³/min
+Max. fuel flow
+                                                                                                     50°C
+
+ALTERNATOR SPECIFICATION
+
+BASIC DATA                              Class H/H       BASIC DATA                           Brushless
+                                       Self-excited                                       Single bearing
+Insulation & temperature rise                           Type                               Flexible disc
+Excitation type                               6         No. of bearings
+Winding leads                               Star        Coupling system                      2250 RPM
+Winding connections (standard)          Two thirds      Maximum over speed           Vacuum impregnation
+Winding pitch                          Three phase      Coating type
+Number of phase                                         IP rating                                IP23
+

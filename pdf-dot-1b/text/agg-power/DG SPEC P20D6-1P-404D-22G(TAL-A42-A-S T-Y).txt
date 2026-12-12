@@ -1,0 +1,86 @@
+P20D6-1P
+Industrial Range Powered By PERKINS
+GENERATOR SPECIFICATION
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low voltage,
+| EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO 8528-13: | ITEMS
+| PRP | EPS
+2016, ENISO 13849-1 : 2015, EN 60204-1 : 2018
+| PRP: Prime power is available for an unlimited number of annual | Power | 19kVA | 20kVA
+operating hours in variable load applications , in accordance with ISO
+| 8528-1. | Power | 19kW | 20kW
+| ESP : The standby power rating is applicable for suppling emergency | Frequency / Phase / Power factor | 60Hz / 1P / PF0.8
+power in variable load applications in accordance with ISO 8528-
+| 1.overload is not allowed. | Standard voltage | 240/120V
+Conditions : According to the standard, the nominal power assigned
+| by the genset is given for 25°C air inlet temperature, of a barometric | Available voltage
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+| Water-cooled | Three Phase | 60Hz
+Diesel
+GENERAL INSTALLATION
+| ITEMS | OPEN
+| SILENT | PERFORMANCE
+DATA
+| Dimension(L*W*H) (mm) | 2115*950*1260 | 2017*955*1150
+| Engine brand | PERKINS
+| Weight(kg) | 642.3 | 763
+| Engine model | 404D-22G
+| Fuel tank(L) | 260 | 60
+| Fuel | Diesel
+| Sound pressure level | Aspiration
+Naturally
+| @75% load&1m | dB(A)
+| TBA | Cooling
+Water-cooled
+| @75% load&7m | dB(A)
+TBA
+| Governor | Mechanical
+| Cyl arrangement | 4 L
+| Application | Prime & Standby
+| 100% ESP(L/H) | 6.9
+| Fuel consumption | 100% PRP(L/H) | 6.2
+| NOTE：Weights and dimensions based on standard products. According | 75% PRP(L/H) | 4.8
+| to 2000/14/CE , sound data is provided at 7m for 75% prime power. For | 50% PRP(L/H) | 3.5
+actual installation, please contact the manufacturer.
+ENGINE SPECIFICATION
+| BASIC DATA | COOLING SYSTEM
+| Engine brand | PERKINS
+| Radiator air flow | TBD m³/min
+| Engine model | 404D-22G
+| Total oil capacity | 10.6 L
+| Displacement | 2.216 L
+| Total coolant capacity | 7 L
+| No. of cyl / arrangement | 4 L
+| Bore x stroke | 84 x 100mm
+| Compression ratio | 23.3 : 1
+| Engine speed | 1800rpm
+ELECTRICAL SYSTEM
+| Engine type | 4-stroke diesel
+| Starter motor rated voltage | DC12V
+| Start battery | 60Ah(580CCA)
+| EXHAUST SYSTEM | Battery charging alternator | DC12V/65A
+| Exhaust stack gas temperature (max. ) | 510 °C
+| Exhaust gas flow rate (max. ) | 4.76 m³/min
+| Exhaust system backpressure (maximum | 10.2 kPa
+INLET AIR
+allowable)
+| Air filter | Dry type
+| FUEL SYSTEM | Max. combustion air Intake restriction | 6.4 kPa
+| Maximum restriction | at
+| lift | pump | 10 kPa
+| Combustion air inlet flow rate | TBD m³/min
+| Max. fuel flow | 63 L/H
+| Max. allowable combustion air inlet temp | 50°C
+ALTERNATOR SPECIFICATION
+| BASIC DATA | BASIC DATA
+| Insulation & temperature rise | Class H/H
+| Type | Brushless
+| Excitation type | Self-excited
+| No. of bearings | Single bearing
+| Winding leads | 4
+| Coupling system | Flexible disc
+| Winding connections (standard) | Series
+| Maximum over speed | 2250 RPM
+| Winding pitch | Two thirds
+| Coating type | Vacuum impregnation
+| Number of phase | Single phase
+| IP rating | IP23

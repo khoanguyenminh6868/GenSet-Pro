@@ -1,0 +1,81 @@
+H825D5 Industrial Range Powered By HYUNDIA
+
+                                                                        GENERATOR SPECIFICATION
+
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low                 ITEMS                             PRP     EPS
+voltage, EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO
+8528-13: 2016, ENISO 13849-1 : 2015, EN 60204-1 : 2018                  Power                             750kVA  825kVA
+PRP: Prime power is available for an unlimited number of annual         Power
+operating hours in variable load applications , in accordance with ISO  Frequency / Phase / Power factor  600kW   660kW
+8528-1.                                                                 Standard voltage
+ESP : The standby power rating is applicable for suppling emergency     Available voltage                 50Hz / 3P / PF0.8
+power in variable load applications in accordance with ISO 8528-
+1.overload is not allowed.                                                                                400/230V
+Conditions : According to the standard, the nominal power assigned
+by the genset is given for 25°C air inlet temperature, of a barometric                                    380/220V · 415/240V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+
+                                                                        Water-cooled      Three Phase     50Hz      Diesel
+
+GENERAL INSTALLATION
+
+ITEMS                 OPEN                     SILENT                   PERFORMANCE DATA
+
+Dimension(L*W*H) (mm) 3520*1640*2338        5112*1850*2550              Engine brand                           HYUNDAI
+                                                   5888                 Engine model
+Weight(kg)            4550                         1045                 Fuel                                   DP222LC
+Fuel tank(L)          1000
+                                                  TBA                                                            Diesel
+Sound pressure level                              TBA                   Aspiration                         Turbo charged &
+
+@75% load&1m dB(A)                                                                                            intercooled
+@75% load&7m dB(A)                                                                                             ( air to air )
+                                                                                                             Water-cooled
+                                                                        Cooling
+                                                                        Governor                                   ECU
+                                                                        Cyl arrangement                            12 V
+                                                                        Application
+                                                                                                          Prime & Standby
+NOTE：Weights and dimensions based on standard products. According       Fuel consumption  100% ESP(L/H)
+to 2000/14/CE , sound data is provided at 7m for 75% prime power. For                     100% PRP(L/H)           172.8
+actual installation, please contact the manufacturer.                                     75% PRP(L/H)             161
+                                                                                          50% PRP(L/H)            119.1
+                                                                                                                  79.3
+ENGINE SPECIFICATION
+
+BASIC DATA                                HYUNDAI       COOLING SYSTEM               860 m³/min
+                                           DP222LC                                        40 L
+Engine brand                                21.927 L    Radiator air flow                 114 L
+Engine model                                            Total oil capacity
+Displacement                                  12 V      Total coolant capacity
+No. of cyl / arrangement                128 x 142mm
+Bore x stroke                                           ELECTRICAL SYSTEM                   DC24V
+Compression ratio                             15 : 1                                 2x60Ah(720CCA)
+Engine speed                               1500rpm      Starter motor rated voltage
+Engine type                            4-stroke diesel  Start battery                  DC27.5V/45A
+                                                        Battery charging alternator
+EXHAUST SYSTEM
+                                          502 °C        INLET AIR
+Exhaust stack gas temperature (max. )  108 m³/min
+                                                        Air filter
+Exhaust gas flow rate (max. )            5.9 kPa        Max. combustion air Intake restriction
+Exhaust system backpressure (maximum                    Combustion air inlet flow rate
+allowable)                                              Max. allowable combustion air inlet temp
+
+FUEL SYSTEM                             60 kPa                                                     Dry type
+                                       630 L/H                                                      6.2 kPa
+Maximum restriction at lift pump                                                                  45 m³/min
+Max. fuel flow
+                                                                                                     50°C
+
+ALTERNATOR SPECIFICATION
+
+BASIC DATA                              Class H/H       BASIC DATA                           Brushless
+                                       Self-excited                                       Single bearing
+Insulation & temperature rise                           Type                               Flexible disc
+Excitation type                               6         No. of bearings
+Winding leads                               Star        Coupling system                      2250 RPM
+Winding connections (standard)          Two thirds      Maximum over speed           Vacuum impregnation
+Winding pitch                          Three phase      Coating type
+Number of phase                                         IP rating                                IP23
+

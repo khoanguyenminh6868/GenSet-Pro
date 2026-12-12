@@ -1,0 +1,81 @@
+AS110D6
+
+Industrial Range Powered By AGG
+
+                                                                        GENERATOR SPECIFICATION
+
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low                 ITEMS                             PRP     EPS
+voltage, EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO
+8528-13: 2016, ENISO 13849-1 : 2015, EN 60204-1 : 2018                  Power                             100kVA  110kVA
+PRP: Prime power is available for an unlimited number of annual         Power
+operating hours in variable load applications , in accordance with ISO  Frequency / Phase / Power factor  80kW    88kW
+8528-1.                                                                 Standard voltage
+ESP : The standby power rating is applicable for suppling emergency     Available voltage                 60Hz / 3P / PF0.8
+power in variable load applications in accordance with ISO 8528-
+1.overload is not allowed.                                                                                220/127V
+Conditions : According to the standard, the nominal power assigned
+by the genset is given for 25°C air inlet temperature, of a barometric                                    240/138V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+
+                                                                        Water-cooled      Three Phase     60Hz      Diesel
+
+GENERAL INSTALLATION
+
+ITEMS                 OPEN              SILENT                          PERFORMANCE DATA
+
+Dimension(L*W*H) (mm) 1980*960*1490  2817*1054*1250                     Engine brand                              AGG
+                                            1465                        Engine model
+Weight(kg)            1280                   164                        Fuel                                 AS4300-G21A
+Fuel tank(L)          210                                                                                        Diesel
+                                            TBA
+Sound pressure level                        TBA                         Aspiration                          Turbo charged
+                                                                                                           With aftercooler
+@75% load&1m dB(A)                                                      Cooling                              Water-cooled
+@75% load&7m dB(A)                                                      Governor
+                                                                        Cyl arrangement                        Electronic
+                                                                        Application                                 4L
+
+NOTE：Weights and dimensions based on standard products. According       Fuel consumption  100% ESP(L/H)   Prime & Standby
+to 2000/14/CE , sound data is provided at 7m for 75% prime power. For                     100% PRP(L/H)
+actual installation, please contact the manufacturer.                                     75% PRP(L/H)            28.7
+                                                                                          50% PRP(L/H)            25.6
+                                                                                                                  19.5
+                                                                                                                   13.5
+ENGINE SPECIFICATION
+
+BASIC DATA                                    AGG       COOLING SYSTEM               178.2 m³/min
+                                        AS4300-G21A                                        13L
+Engine brand                                            Radiator air flow
+Engine model                                  4.3L      Total oil capacity                19.3 L
+Displacement                                   4L       Total coolant capacity
+No. of cyl / arrangement                 105x124mm
+Bore x stroke                                 16 : 1    ELECTRICAL SYSTEM                   DC24V
+Compression ratio                          1800rpm                                   2x60Ah(580CCA)
+Engine speed                           4-stroke diesel  Starter motor rated voltage
+Engine type                                             Start battery                   DC24V/55A
+                                                        Battery charging alternator
+EXHAUST SYSTEM
+                                          600°C         INLET AIR
+Exhaust stack gas temperature (max. )  22.2m³/min
+                                                        Air filter
+Exhaust gas flow rate (max. )             8 kPa         Max. combustion air Intake restriction
+Exhaust system backpressure (maximum                    Combustion air inlet flow rate
+allowable)                                              Max. allowable combustion air inlet temp
+
+FUEL SYSTEM                              20 kPa                                                    Dry type
+                                       29.25 L/H                                                     6kPa
+Maximum restriction at lift pump
+Max. fuel flow                                                                                    9.4m³/min
+                                                                                                     50°C
+
+ALTERNATOR SPECIFICATION
+
+BASIC DATA                              Class H/H       BASIC DATA                           Brushless
+                                       Self-excited                                       Single bearing
+Insulation & temperature rise                           Type                               Flexible disc
+Excitation type                               12        No. of bearings
+Winding leads                               Star        Coupling system                      2250 RPM
+Winding connections (standard)          Two thirds      Maximum over speed           Vacuum impregnation
+Winding pitch                          Three phase      Coating type
+Number of phase                                         IP rating                                IP23
+

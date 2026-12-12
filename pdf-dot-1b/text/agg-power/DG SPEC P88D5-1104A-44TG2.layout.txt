@@ -1,0 +1,78 @@
+P88D5 Industrial Range Powered By PERKINS
+
+                                                                        GENERATOR SPECIFICATION
+
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low voltage,        ITEMS                             PRP    ESP
+EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO 8528-13:
+2016, ENISO 13849-1 : 2015, EN 60204-1 : 2018                           Power                             80kVA  88kVA
+PRP: Prime power is available for an unlimited number of annual         Power
+operating hours in variable load applications , in accordance with ISO  Frequency / Phase / Power factor  64kW   70kW
+8528-1.                                                                 Standard voltage
+ESP : The standby power rating is applicable for suppling emergency     Available voltage                 50Hz / 3P / PF0.8
+power in variable load applications in accordance with ISO 8528-
+1.overload is not allowed.                                                                                400/230V
+Conditions : According to the standard, the nominal power assigned
+by the genset is given for 25°C air inlet temperature, of a barometric                                    380/220V · 415/240V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+
+                                                                        Water-cooled      Three Phase     50Hz      Diesel
+
+GENERAL INSTALLATION
+
+ITEMS                 OPEN                    SILENT                    PERFORMANCE DATA
+
+Dimension(L*W*H) (mm) 2070*800*1372        2618*1054*1250               Engine brand                            PERKINS
+                                                  1700                  Engine model                         1104A-44TG2
+Weight(kg)            1050                         170                  Fuel
+Fuel tank(L)          160                                               Aspiration                               Diesel
+                                                 TBA                    Cooling                              Turbocharged
+Sound pressure level                             TBA                    Governor                             Water-cooled
+@75% load&1m dB(A)                                                      Cyl arrangement
+@75% load&7m dB(A)                                                      Application                           Mechanical
+                                                                                                                   4 L
+NOTE：Weights and dimensions based on standard products. According       Fuel consumption  100% ESP(L/H)
+to 2000/14/CE , sound data is provided at 7m for 75% prime power. For                     100% PRP(L/H)   Prime & Standby
+actual installation, please contact the manufacturer.                                     75% PRP(L/H)
+                                                                                          50% PRP(L/H)            20.5
+                                                                                                                   18.7
+                                                                                                                  14.0
+                                                                                                                   9.7
+ENGINE SPECIFICATION
+
+BASIC DATA                                              COOLING SYSTEM
+
+Engine brand                               PERKINS      Radiator air flow            89 m³/min
+Engine model                            1104A-44TG2     Total oil capacity              8.0 L
+Displacement                                            Total coolant capacity           13 L
+No. of cyl / arrangement                      4.4 L
+Bore x stroke                                  4 L      ELECTRICAL SYSTEM                  DC12V
+Compression ratio                       105 x 127mm                                  50Ah(640CCA)
+Engine speed                                17.25 : 1   Starter motor rated voltage
+Engine type                                1500rpm      Start battery                  DC12V/65A
+                                       4-stroke diesel  Battery charging alternator
+
+EXHAUST SYSTEM                            580 °C        INLET AIR
+                                       13.3 m³/min
+Exhaust stack gas temperature (max. )                   Air filter
+                                          10 kPa        Max. combustion air Intake restriction
+Exhaust gas flow rate (max. )                           Combustion air inlet flow rate
+Exhaust system backpressure (maximum                    Max. allowable combustion air inlet temp
+allowable)
+
+FUEL SYSTEM                            75 kPa                                                       Dry type
+                                       150 L/H                                                        8 kPa
+Maximum restriction at lift pump
+Max. fuel flow                                                                                    5.14 m³/min
+                                                                                                      50°C
+
+ALTERNATOR SPECIFICATION
+
+BASIC DATA                              Class H/H       BASIC DATA                           Brushless
+                                       Self-excited                                       Single bearing
+Insulation & temperature rise                           Type                               Flexible disc
+Excitation type                               12        No. of bearings
+Winding leads                               Star        Coupling system                      2250 RPM
+Winding connections (standard)          Two thirds      Maximum over speed           Vacuum impregnation
+Winding pitch                          Three phase      Coating type
+Number of phase                                         IP rating                                IP23
+

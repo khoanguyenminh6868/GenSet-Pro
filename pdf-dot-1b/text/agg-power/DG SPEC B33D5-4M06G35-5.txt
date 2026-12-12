@@ -1,0 +1,85 @@
+B33D5 Industrial Range Powered By BAUDOUIN
+GENERATOR SPECIFICATION
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low voltage,
+| EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO 8528-13: | ITEMS
+| PRP | ESP
+2016, ENISO 13849-1 : 2015, EN 60204-1 : 2018
+| PRP: Prime power is available for an unlimited number of annual | Power | 30kVA | 33kVA
+operating hours in variable load applications , in accordance with ISO
+| 8528-1. | Power | 24kW | 26kW
+| ESP : The standby power rating is applicable for suppling emergency | Frequency / Phase / Power factor | 50Hz / 3P / PF0.8
+power in variable load applications in accordance with ISO 8528-
+| 1.overload is not allowed. | Standard voltage | 400/230V
+Conditions : According to the standard, the nominal power assigned
+| by the genset is given for 25°C air inlet temperature, of a barometric | Available voltage | 380/220V · 415/240V
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+| Water-cooled | Three Phase | 50Hz
+Diesel
+GENERAL INSTALLATION
+| ITEMS | OPEN
+| SILENT | PERFORMANCE
+DATA
+| Dimension(L*W*H) (mm) | 1670*840*1450 | 2298*1054*1250
+| Engine brand | BAUDOUIN
+| Weight(kg) | 650 | 1150
+| Engine model | 4M06G35/5
+| Fuel tank(L) | 160 | 100
+| Fuel | Diesel
+| Sound pressure level | Aspiration
+Turbocharged
+| @75% load&1m | dB(A)
+| TBA | Cooling
+Water-cooled
+| @75% load&7m | dB(A)
+TBA
+| Governor | Electronic
+| Cyl arrangement | 4L
+| Application | Prime & Standby
+| 100% ESP(L/H) | 8.4
+| Fuel consumption | 100% PRP(L/H) | 7.6
+| NOTE：Weights and dimensions based on standard products. According | 75% PRP(L/H) | 5.7
+| to 2000/14/CE , sound data is provided at 7m for 75% prime power. For | 50% PRP(L/H) | 4.0
+actual installation, please contact the manufacturer.
+ENGINE SPECIFICATION
+| BASIC DATA | COOLING SYSTEM
+| Engine brand | BAUDOUIN
+| Radiator air flow | 48 m³/min
+| Engine model | 4M06G35/5
+| Total oil capacity | 11.5 L
+| Displacement | 2.3L
+| Total coolant capacity | 9.5 L
+| No. of cyl / arrangement | 4L
+| Bore x stroke | 89x92mm
+| Compression ratio | 17.5 : 1
+| Engine speed | 1500rpm
+ELECTRICAL SYSTEM
+| Engine type | 4-stroke diesel
+| Starter motor rated voltage | DC12V
+| Start battery | 50Ah(640CCA)
+| EXHAUST SYSTEM | Battery charging alternator | DC12V/55A
+| Exhaust stack gas temperature (max. ) | 700°C
+| Exhaust gas flow rate (max. ) | 6.48 m³/min
+| Exhaust system backpressure (maximum | 80 mBar
+INLET AIR
+allowable)
+| Air filter | Dry type
+| FUEL SYSTEM | Max. combustion air Intake restriction | 60 mBar
+| Maximum restriction | at
+| lift | pump | 0.5 Bar
+| Combustion air inlet flow rate | 1.98 m³/min
+| Max. fuel flow | 40.2 L/H
+| Max. allowable combustion air inlet temp | 50°C
+ALTERNATOR SPECIFICATION
+| BASIC DATA | BASIC DATA
+| Insulation & temperature rise | Class H/H
+| Type | Brushless
+| Excitation type | Self-excited
+| No. of bearings | Single bearing
+| Winding leads | 12
+| Coupling system | Flexible disc
+| Winding connections (standard) | Star
+| Maximum over speed | 2250 RPM
+| Winding pitch | Two thirds
+| Coating type | Vacuum impregnation
+| Number of phase | Three phase
+| IP rating | IP23

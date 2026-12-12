@@ -1,0 +1,138 @@
+CU750G6-NG
+
+Industrial Range Powered By Cummins
+
+                                                                        GENERATOR SPECIFICATION
+
+Standards : 2006/42/EC Machinery safety, 2006/95/EC Low                 ITEMS                                     COP
+voltage, EN 60204-1 : 2006+A1 : 2009, EN ISO 12100 : 2010, EN ISO
+8528-13: 2016, ENISO 13849-1 : 2015, EN 60204-1 : 2018                  Power                                      750kVA
+PRP: Prime power is available for an unlimited number of annual         Power                                       600kW
+operating hours in variable load applications , in accordance with ISO  Frequency / Phase / Power factor    60Hz / 3P / PF0.8
+8528.                                                                   Standard voltage                          480/277V
+COP: The continuous power rating is applicable for suppling utility     Available voltage                 440/254V · 480/277V
+power in a constant load applications in accordance with ISO 8528.
+overload is not allowed.
+Conditions : According to the standard, the nominal power assigned
+by the genset is given for 25°C air inlet temperature, of a barometric
+pressure of 100 kPA (100 m A.S.L), and 30 % relative humidity.
+
+                                                                        Water-cooled      Three Phase     60Hz        Gas
+
+GENERAL INSTALLATION
+
+ITEMS                 OPEN                SILENT                        PERFORMANCE DATA
+
+Dimension(L*W*H) (mm) 4995*2200*2250  6058*2438*2591                    Engine brand                           CUMMINS
+                                             12000                      Engine model                          K38N-G6S
+Weight(kg)            9500                     N/A                      Fuel
+Fuel tank(L)          N/A                                                                                         Gas
+                                              ——                        Aspiration                        Turbocharged and
+Sound pressure level                          ——
+                                                                        Cooling                               Aftercooled
+@75% load&1m dB(A)                                                      Governor                            Water-cooled
+@75% load&7m dB(A)                                                      Cyl arrangement
+                                                                        Application                               ECU
+                                                                                                                   12V
+                                                                                                              Continuous
+
+NOTE：Weights and dimensions based on standard products. According       Fuel consumption  100% COP(MJ/H)        6638
+to 2000/14/CE , sound data is provided at 7m for 75% prime power. For                     75% COP(MJ/H)         5280
+actual installation, please contact the manufacturer.                                     50% COP(MJ/H)         3943
+ENGINE SPECIFICATION
+
+BASIC DATA                               CUMMINS         COOLING SYSTEM               TBA m³/min
+                                        K38N-G6S                                          170.3L
+Engine brand                                             Radiator air flow                400L
+Engine model                                 38L         Total oil capacity
+Displacement                                 12V         Total coolant capacity
+No. of cyl / arrangement               159x159mm
+Bore x stroke                               11.5:1       ELECTRICAL SYSTEM                   DC24V
+Compression ratio                        1800rpm                                      2x120Ah(850CCA)
+Engine speed                           4-stroke Gas      Starter motor rated voltage
+Engine type                                              Start battery                    DC24V/TBA
+                                                         Battery charging alternator
+EXHAUST SYSTEM
+                                         510°C           INLET AIR
+Exhaust stack gas temperature (max. )  2024 L/S
+                                                         Air filter
+Exhaust gas flow rate (max. )            10 kPa          Max. combustion air Intake restriction
+Exhaust system backpressure (maximum                     Combustion air inlet flow rate
+allowable)                                               Max. allowable combustion air inlet temp
+
+FUEL SYSTEM                               10~30 kPa                                                Dry type
+                                                                                                    6.2kPa
+Maximum inlet pressure                 Pipeline Quality                                            809 L/S
+Acceptable Fuel                          Natural Gas                                                 50°C
+Minimum Fuel Methane Number                  75 MN
+Minimum Fuel Energy Content                30 MJ/m³      NOTE：using dry processed gas natural gas fuel with 905 BTU/CUFT per
+                                                         standard cubic foot lower heating value.
+
+ALTERNATOR SPECIFICATION
+
+BASIC DATA                              Class H/H        BASIC DATA                           Brushless
+                                       Self-excited                                        Single bearing
+Insulation & temperature rise                            Type                               Flexible disc
+Excitation type                               6          No. of bearings
+Winding leads                               Star         Coupling system                      2250 RPM
+Winding connections (standard)          Two thirds       Maximum over speed           Vacuum impregnation
+Winding pitch                          Three phase       Coating type
+Number of phase                                          IP rating                                IP23
+CONTROL SYSTEM
+
+ Key features
+
+Single generator set          Manual and remote start,        Auto mains failure, AMF
+controllercan be used in      MRS application                 application
+prime or standby scenarios
+
+Genset power / frequency      Engine/alternator/generat       Event log / running hours
+/ factor / voltage / current  or protections, emergency       history/maintenance
+detection                     stop                            warning, LCD screen
+
+User access management,       Input or output configuration,
+software and tools are easy   USB communication port
+to use
+
+MAINS                         CONTROLLER                                LOAD
+              GENSET
+                                                                Remote control
+                                                              and Cloud services
+GENSET VERSION                                                 OPTIONAL FEATURES
+
+   STANDARD FEATURES                                           ENGINE      ◆ Water jacket preheater
+                                                                           ◆ Oil Preheater, oil level maintainer,
+    ◆ Gas engine，50 degrees radiator, brushless alternator
+    ◆ Intelligent controller                                                  oil manual pump
+    ◆ Output circuit breaker (up to1250A)                                  ◆ Heavy air filtration
+    ◆ Maintenance-free start battery, battery charge, battery              ◆ Residential silencer
+    switch                                                                 ◆ Remote radiator, heat exchanger
+    ◆ Steel industrial silencer, exhaust bellows and elbows
+    ◆ Steel chasis and anti-vibration shock absorbers                      ◆ PMG/AREP excitation system
+    ◆ Lifting and moving structure, expansion of oil and                   ◆ Anti-condensation heater
+     coolant discharge                                                     ◆ Winding/bearing RTD
+    ◆ Moving parts protection, hot parts protection                        ◆ Double bearing structure
+    ◆ Special toolbox, delivery attached documentation                     ◆ IP44 protection class
+
+                                                               ALTERNATOR
+
+                                                               CONTROL     ◆ Synchronizing panel, remote
+                                                               SYSTEM         control panel
+
+                                                                           ◆ RS232/485, 4G & GPS wireless,
+                                                                              ethernet communication card
+
+                                                                           ◆ Additional digital/analog
+                                                                              input/output
+
+                                                                           ◆ Monitoring software, mobile APP
+                                                                           ◆ Ni-Cad batteries
+
+                                                               GENERATING  ◆ Waste heat recovery
+                                                               SET         ◆ ATS / output / combining /
+
+                                                                              distribution cabinet
+                                                                           ◆ Load test cabinet
+                                                                           ◆ Mobile trailer
+                                                                           ◆ Customized design
+
