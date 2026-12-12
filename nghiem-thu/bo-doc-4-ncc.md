@@ -1,6 +1,6 @@
 # Bộ đọc cho lượt cào lại 15 NCC (12/12/2026, việc Khoa duyệt; nguồn `cao-lai-15-ncc-lech.md` + nhánh `thu-cao/15ncc-*`)
 
-**Kết luận:** 2 / 5 mục là lỗi BỘ ĐỌC, sửa ở PR nháp **#1524** (`fix/bo-doc-4-ncc`, `8a6d44b7e451fb8951a8f95352d25e0029dcf529`); 3 mục còn lại
+**Kết luận:** 2 / 5 mục là lỗi BỘ ĐỌC, sửa ở PR nháp **#1524** (`fix/bo-doc-4-ncc`, `03838a8468bf6e5c009bc0ee5ed40b06cee3c520`, đã gộp main 47d770ff); 3 mục còn lại
 KHÔNG phải bộ đọc (chữ đã lưu vẫn đọc y bản cũ) mà là trang sống / địa chỉ / bộ cào.
 - **koten** (sửa, `COLUMN_FIRST` chỉ koten): bảng gộp đọc tổ máy theo cột. Dữ liệu cào lại: 32 / 32 tổ máy có lại Hz, 42 / 42 bản ghi động
   cơ riêng trở lại, 28 tổ máy thêm tiêu hao, 0 số cũ đổi.
@@ -13,7 +13,7 @@ KHÔNG phải bộ đọc (chữ đã lưu vẫn đọc y bản cũ) mà là tra
   địa chỉ mới); elitech 8 danh sách bị `dropRepeats` bỏ (đúng luật), 2 đổi địa chỉ (đủ dòng); ettes 13 + elitech n163 web gỡ trang (chuyển hướng).
 **Đo** (mọi bản ghi `fromSupplier`, ghép URL + vai + tổ máy): `cn/` hôm nay CHỈ koten đổi (5 bảng gộp sẵn: 10 tổ máy thêm Hz, bỏ "8hrs" và
 `rated` = số của động cơ, +4 bản ghi động cơ, 6 khoá chỉ đổi n); NCC khác y hệt (`spec-diff --gate` 1 NCC, 0 đảo vai). Test 2.789 + spec-norm
-251, verify 0 lỗi, quality không xấu đi; CI #1524: suppliers / spec-diff / server xanh (web đang chạy lúc ghi). MỌI dòng đổi: `bo-doc-4-ncc.tsv`.
+251, verify 0 lỗi, quality không xấu đi; CI #1524 tại 03838a84: suppliers, spec-diff, server, web xanh; sau gộp main (#1521 đổi catalog.js) số đo y hệt. MỌI dòng đổi: `bo-doc-4-ncc.tsv`.
 **Câu cần Khoa quyết (kèm đề xuất):**
 1. koten "100% / 75% / 50% Prime power" (trang ghi "Fuel Comsuption (L/Hr)" ngoài bảng lưu) đọc là tiêu hao, như main đã đọc ở 5 bảng gộp,
    nay thêm 28 tổ máy. Đề xuất **nhận** (đơn vị vẫn ghi thiếu, không đoán).
