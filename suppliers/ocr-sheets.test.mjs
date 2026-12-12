@@ -2,7 +2,7 @@
 // trang web. Ảnh tổng hợp theo đúng tông bảng Keypower (nền hàng 239 / 221 xen kẽ, đường kẻ trắng, mực đen).
 import test from "node:test";
 import assert from "node:assert/strict";
-import { gridOf, colOf, inkTouches, linesIn, judge, confusable, webOf } from "./ocr-sheets.mjs";
+import { gridOf, colOf, inkTouches, linesIn, judge, confusable, webOf, glyphs, glyphsOf, glyphMismatch } from "./ocr-sheets.mjs";
 
 const W = 1000, H = 1000;
 // Bảng 10 hàng cao 40 điểm ảnh từ y = 200, cách nhau 3 điểm ảnh trắng; vạch chia dọc trắng rộng 3 điểm ảnh tại các x cho trước.
@@ -60,6 +60,22 @@ test("inkTouches catches a value cut at the cell edge, and passes the same value
   const im2 = table({ dividers: [280] }), b2 = gridOf(im2, block).bands[0];
   ink(im2, 300, b2[1] - 5, 320, b2[1]);
   assert.equal(inkTouches(im2, [284, b2[0] + 3, 476, b2[1] - 3]), "dưới");
+});
+
+test("glyph count catches a dropped decimal point and an invented letter", () => {
+  const im = table({ dividers: [262] }), band = gridOf(im, block).bands[0], y0 = band[0] + 10, y1 = band[1] - 10;
+  // "4.5 L": bốn nét (4 · 5 L).
+  ink(im, 270, y0, 280, y1); ink(im, 286, y1 - 3, 288, y1); ink(im, 294, y0, 304, y1); ink(im, 315, y0, 325, y1);
+  const box = [265, band[0] + 3, 477, band[1] - 3];
+  assert.equal(glyphs(im, box), 4);
+  assert.equal(glyphMismatch(4, "4.5 L"), null);
+  assert.match(glyphMismatch(4, "45L"), /4 nét chữ/);
+  assert.match(glyphMismatch(1, "Vv"), /cần 2/);
+  assert.equal(glyphMismatch(1, "V"), null);
+  // Chữ dài dính nét (ít nét hơn) thì không bỏ; i, : , % tính đúng số nét.
+  assert.equal(glyphMismatch(9, "Four stroke"), null);
+  assert.equal(glyphsOf("Brushless, self-excited"), 23);
+  assert.equal(glyphsOf("13.5:1"), 7);
 });
 
 test("gridOf gives null when the block has no shaded rows (another sheet style)", () => {

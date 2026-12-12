@@ -59,7 +59,9 @@ export const TEMPLATES = {
         L("start", "Start type", re("[A-Z ]{4,}")), L("fuelEsp", "Consumption @ 100% load ESP", LPH), L("fuel100", "Consumption @ 100% load PRP", LPH),
         L("fuel75", "Consumption @ 75% load PRP", LPH), L("fuel50", "Consumption @ 50% load PRP", LPH)] },
       { page: 2, x: [0.05, 0.278], y: 0.74, pitch: 0.0248, n: 3, cols: [[0.29, 0.476]], rows: [L("excit", "Exciter type", re("[A-Z,\\- ]{6,}"))] },
-      { page: 2, x: [0.528, 0.755], y: 0.74, pitch: 0.0248, n: 3, cols: [[0.768, 0.956]], rows: [L("insul", "Insulation grade", re("[BFH]")), L("ip", "Protection grade", re("IP\\d{2}"))] },
+      { page: 2, x: [0.528, 0.755], y: 0.74, pitch: 0.0248, n: 3, cols: [[0.768, 0.956]], rows: [L("insul", "Insulation grade", re("[BFH]")), // "I" của "IP23" là một nét mảnh: mô hình "best" bỏ mất ở cỡ thường (lượt 12/12: 6 / 6 lượt đọc "P23"), nên ô IP đọc
+        // bằng các lượt giãn ngang riêng.
+        { ...L("ip", "Protection grade", re("IP\\d{2}")), passes: [[1, "", 1.8], [1.5, "", 1.8], [2, "", 1.5], [1, "bold", 1.8], [1.5, "bold", 1.8], [2, "", 2.2]] }] },
     ],
   },
 };
@@ -172,6 +174,36 @@ export function inkTouches(im, [x0, y0, x1, y1], tone = TONES.light) {
   for (let x = x0; x <= x1; x++) for (const y of [y0, y0 + 1, y1 - 1, y1]) if (ink(x, y)) return y <= y0 + 1 ? "trên" : "dưới";
   return null;
 }
+// Số nét chữ (vùng mực liền nhau, nối 8 hướng, ≥ 3 điểm ảnh) trong ô.
+export function glyphs(im, [x0, y0, x1, y1], tone = TONES.light) {
+  x0 = Math.round(x0); y0 = Math.round(y0); x1 = Math.round(x1); y1 = Math.round(y1);
+  const w = x1 - x0 + 1, h = y1 - y0 + 1, seen = new Uint8Array(w * h), ink = (x, y) => tone.ink(im.d[(y0 + y) * im.w + x0 + x]);
+  let n = 0;
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    if (seen[y * w + x] || !ink(x, y)) continue;
+    let size = 0; const st = [[x, y]]; seen[y * w + x] = 1;
+    while (st.length) {
+      const [cx, cy] = st.pop(); size++;
+      for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) {
+        const nx = cx + dx, ny = cy + dy;
+        if (nx < 0 || ny < 0 || nx >= w || ny >= h || seen[ny * w + nx] || !ink(nx, ny)) continue;
+        seen[ny * w + nx] = 1; st.push([nx, ny]);
+      }
+    }
+    if (size >= 3) n++;
+  }
+  return n;
+}
+// Số nét chữ mà chữ đọc ra phải có: mỗi ký tự một nét, trừ i j : ; = " (hai nét) và % (ba nét); dấu cách không tính.
+const EXTRA = { i: 2, j: 2, ":": 2, ";": 2, "=": 2, '"': 2, "%": 3 };
+export const glyphsOf = (s) => [...String(s)].reduce((a, c) => a + (/\s/.test(c) ? 0 : EXTRA[c] ?? 1), 0);
+// Ô nhận được mà số nét chữ không hợp số ký tự: nhiều nét hơn = bộ đọc bỏ sót ký tự (lượt 12/12: 5 ô "4.5 L" đọc "45L", mọi
+// lượt giống nhau, chỉ phép kiểm này bắt được); ít nét hơn ở chữ ≤ 3 ký tự = đọc thêm ký tự ("V" → "Vv"). Chữ dài ít nét hơn
+// là chữ dính nhau (kerning "tr", "ff"), bỏ qua.
+export function glyphMismatch(n, text) {
+  const e = glyphsOf(text), len = String(text).replace(/\s/g, "").length;
+  return n > e || (n < e && len <= 3) ? `ô có ${n} nét chữ, chữ đọc "${text}" cần ${e}` : null;
+}
 const colsOf = (row, block) => row.cols ?? block.cols;
 // Đọc một tờ: { fields: { khoá: [chữ ô | null, …] }, bad: { khoá: lý do }, raw: { khoá: [các lượt đọc] }, grid: { khối: lưới } }.
 export async function readSheet(pdf, template, keep = null) {
@@ -213,20 +245,26 @@ export async function readImages(ims, template, dir, keep = null) {
       const box = [col[0], band[0] + 3, col[1], band[1] - 3], edge = inkTouches(im, box, g.tone);
       (boxes[row.key] ||= [])[i] = [b.page, ...box.map(Math.round)];
       if (edge) { (fields[row.key] ||= [])[i] = null; bad[k] = `mực chạm mép ${edge} của ô (ô bị cắt)`; return; }
-      cells.push({ key: row.key, i, form: row.form, im, box });
+      cells.push({ key: row.key, i, form: row.form, im, box, tone: g.tone, passes: row.passes ?? PASSES });
     });
   }
   if (cells.length) {
-      const passes = await Promise.all(PASSES.map((p) => readCells(cells, p, dir, keep))), s = (x) => x.replace(/\s+/g, "");
-      cells.forEach((c, j) => {
-        const all = passes.map((p) => p[j]), good = all.filter((x) => c.form.test(s(x)) || c.form.test(x)), votes = new Map();
+      // Ô cùng bộ lượt đọc thì đọc chung một ảnh xếp dọc mỗi lượt.
+      const groups = new Map(); for (const c of cells) (groups.get(c.passes) || groups.set(c.passes, []).get(c.passes)).push(c);
+      for (const [ps, cs] of groups) { const rs = await Promise.all(ps.map((p) => readCells(cs, p, dir, ps === PASSES ? keep : null))); cs.forEach((c, j) => { c.all = rs.map((r) => r[j]); }); }
+      const s = (x) => x.replace(/\s+/g, "");
+      cells.forEach((c) => {
+        const all = c.all, good = all.filter((x) => c.form.test(s(x)) || c.form.test(x)), votes = new Map();
         for (const x of good) votes.set(s(x), [...(votes.get(s(x)) || []), x]);
         // Nhận: ≥ 3 lượt giống nhau và không giá trị đúng dạng nào khác có ≥ 2 lượt; hoặc 2 lượt giống nhau, không giá trị khác.
         const [top, second] = [...votes.values()].sort((a, b) => b.length - a.length);
-        const ok = top && ((top.length >= 3 && !(second?.length >= 2)) || (top.length === 2 && votes.size === 1));
+        let ok = top && ((top.length >= 3 && !(second?.length >= 2)) || (top.length === 2 && votes.size === 1));
         (raw[c.key] ||= [])[c.i] = all;
+        const gm = ok && glyphMismatch(glyphs(c.im, c.box, c.tone), top[0]);
+        if (gm) ok = false;
         (fields[c.key] ||= [])[c.i] = ok ? top[0] : null;
-        if (!ok) bad[`${c.key}${c.i ? "#2" : ""}`] = all.every((x) => /^N\.?\/?A\.?$|^TB[DA]$/i.test(s(x))) ? "tờ ghi " + all[0] : `không đủ phiếu: ${[...new Set(all)].map((x) => `"${x}"`).join(" ")}`;
+        if (gm) bad[`${c.key}${c.i ? "#2" : ""}`] = gm;
+        else if (!ok) bad[`${c.key}${c.i ? "#2" : ""}`] = all.every((x) => /^N\.?\/?A\.?$|^TB[DA]$/i.test(s(x))) ? "tờ ghi " + all[0] : `không đủ phiếu: ${[...new Set(all)].map((x) => `"${x}"`).join(" ")}`;
       });
   }
   const frac = (g, im) => g && { bands: g.bands.length, lines: g.lines.map(([a, c]) => +((a + c) / 2 / im.w).toFixed(4)), left: +(g.left / im.w).toFixed(4), right: +(g.right / im.w).toFixed(4) };
