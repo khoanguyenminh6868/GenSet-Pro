@@ -159,14 +159,18 @@ test("checkpoint: review list (eye, rejected model, every coolant / open-weight 
 test("checkpoint stop rules: fill measured on cells the sheet prints, expected per power group, stop only with ≥ 15 printed cells", () => {
   const many = (n, o = {}) => Array.from({ length: n }, (_, i) => rec(`p${100 + i}`, { make: ["BAUDOUIN", "CUMMINS", "PERKINS", "YUCHAI"][i % 4], ...o }));
   assert.deepEqual(gateOf(many(20), T, null, base4, "1").stop, []);
-  // Dầu không đọc được ở 20 ô có in (kỳ vọng 20): dừng. 10 ô: chỉ cảnh báo.
+  // Dầu không đọc được ở 20 ô có in (kỳ vọng 20): dừng. 10 ô: điều kiện cả lượt chỉ cảnh báo, nhưng nhóm 50–300 kW in ở 10 ≥ 8
+  // tờ mà mất 100 % kỳ vọng nhóm → dừng theo nhóm (soát lần 3 #1494 S2). 7 ô (7 tờ < 8): chỉ cảnh báo.
   const noOil = (rs) => rs.map((r) => ({ ...r, judge: { ...r.judge, keep: { ...r.judge.keep, oil: undefined } } }));
   const g20 = gateOf(noOil(many(20)), T, null, base4, "1");
   assert.ok(g20.stop.some((s) => /trường oil đọc 0 \/ 20 ô có in/.test(s)));
   assert.equal(g20.fill.oil.verdict, "dừng");
   const g10 = gateOf(noOil(many(10)), T, null, base4, "1");
-  assert.ok(!g10.stop.some((s) => /oil/.test(s)));
+  assert.ok(g10.stop.some((s) => /trường oil nhóm 50–300 kW: in ở 10 tờ/.test(s)));
   assert.ok(g10.warn.some((s) => /oil .*chỉ cảnh báo/.test(s)));
+  const g7 = gateOf(noOil(many(7)), T, null, base4, "1");
+  assert.ok(!g7.stop.some((s) => /oil/.test(s)));
+  assert.ok(g7.warn.some((s) => /oil .*chỉ cảnh báo/.test(s)));
   // Tờ ghi TBD / không có hàng: không phải ô có in → không tính vào mẫu số.
   const tbd = noOil(many(20, { bad: { oil: "tờ ghi TBD" } }));
   assert.equal(gateOf(tbd, T, null, base4, "1").fill.oil.n, 0);

@@ -1330,6 +1330,8 @@ async function initDb() {
   // Past generator tenders (bidhist, a few MB) sit in the tabs too: the list waits for them, so its count does not jump
   // from the open tenders to every past one after a reload (Khoa, 2026-11-02).
   loadHist();
+  // Màn Chủ đầu tư mở thẳng bằng link (/#cdt/…) trước khi có db: tải thông tin đơn vị bây giờ.
+  if (invScr) loadInvestorInfo();
   // Mở thẳng bằng link (/#dong-co, /#nha-cung-cap…): openScreenFromUrl() đã chạy khi chưa có state.db nên needSup() thoát sớm;
   // nạp nhà cung cấp ở đây, màn hình đang mở tự vẽ lại khi dữ liệu về (supChanged).
   if (!$("#ov").hidden) needSup(); // modal() đã xoá hash khỏi URL, nên hỏi màn hình đang mở thay vì screenOfUrl()
@@ -1696,7 +1698,9 @@ const INV = () => (invScr ||= window.GenbidInvestor.screen({
   h, raw, fmtVnd, fmtDate, modal, mBanner, mScroll, filtToggle, bindFilt, filtNote, timeLeft, keyLink, BID_FORM, OUR_TAX, setScreenUrl,
   load: () => loadHist(), ready: () => !!state.bidhist, docs: () => histDocs(), rawDocs: () => state.bidhist, deleted: () => state.deleted,
   tenders: () => allTenders().filter((t) => !isProject(t)).map((t) => ({ ...t, open: !isClosed(t), cancelled: isCancelled(t) })),
-  sig: () => [state.bidhist, state.bidders, state.feed, state.seen, state.tracked, state.manual, state.deleted],
+  sig: () => [state.bidhist, state.bidders, state.feed, state.seen, state.tracked, state.manual, state.deleted, state.investorInfo],
+  // Thông tin đơn vị chủ đầu tư (investor/<mã>, bot lấy từ trang công khai muasamcong một lần, sau đó chỉ chủ đầu tư mới; Khoa 12/12/2026): tải khi mở màn.
+  info: () => state.investorInfo, loadInfo: () => loadInvestorInfo(),
   bdLink: (id, name) => bdNameLink({ taxCode: id, name }),
   // Một gói từ màn Chủ đầu tư: đóng màn, mở gói; đóng gói thì về lại đúng chủ đầu tư (closeDrawer, back.inv).
   openTender: (key, back) => {
@@ -1704,6 +1708,19 @@ const INV = () => (invScr ||= window.GenbidInvestor.screen({
     $("#ov").hidden = true; $("#mdl").innerHTML = ""; if (screenOfUrl()) setScreenUrl(); openDrawer(key, "", back);
   },
 }));
+// investor/<mã> (~800 doc nhỏ): chỉ tải khi màn Chủ đầu tư mở lần đầu, không tải lúc mở trang. Lỗi / chưa có db: {} (màn ghi
+// "chưa lấy"), không treo "đang tải".
+let invInfoLoad = null;
+function loadInvestorInfo() {
+  if (!state.db) return Promise.resolve();
+  return (invInfoLoad ||= new Promise((res) => {
+    state.db.collection("investor").onSnapshot((snap) => {
+      const next = {};
+      snap.docs.forEach((d) => { next[d.id] = d.data(); });
+      state.investorInfo = next; res(); renderSoon();
+    }, () => { state.investorInfo ||= {}; res(); renderSoon(); });
+  }));
+}
 function openInvestor(name) { INV().open(name || null); }
 function openInvestorFromUrl() { if (invOfUrl()) INV().fromUrl(); }
 window.addEventListener("hashchange", () => navHashOk() && openInvestorFromUrl());
