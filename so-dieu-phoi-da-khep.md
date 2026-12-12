@@ -488,3 +488,4 @@ Phiên đang chạy khác:
 - 12/12/2026: #1510 bỏ khối Related Products, MERGED 948f8a99; #1512 Welland đọc đúng cột ESP, MERGED eea06049 (nghiem-thu/soat-1510-1512.md).
 - 12/12/2026: #1516 bộ lọc tab Tổ máy gọn, MERGED 10a8f3c5; #1515 chữ "Máy trần" / "Máy có vỏ giảm thanh", MERGED acfe9a21.
 - 12/12/2026: SQL R024 (#1443, ghi docs theo vai trò) Khoa đã áp lên Supabase.
+- 12/12/2026: #1513 Kachai SPI/U24M vỏ 1000 kg, himoinsa-china gió két, MERGED 4cfcee64 (nghiem-thu/kachai-gio-ket.md).
