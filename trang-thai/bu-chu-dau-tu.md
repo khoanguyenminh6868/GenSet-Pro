@@ -1,7 +1,7 @@
 - 2026-12-12 13:30 UTC, máy KhoaMiniPC, đang chạy bù màn Chủ đầu tư (script tạm ở `genbid-work\bu-cdt`, bản sao bidhist trước khi chạy ở đó).
 - Trước: bidhist 1.623 doc, đọc lần cuối 26/11/2026; 1.573 gói máy phát, 285 thiếu chữ yêu cầu; 765 chủ đầu tư.
 - Phần 1 lịch sử: xong lượt thường: +7 gói (5 có kết quả), 8 gói cũ nay có kết quả, 0 mất trường; 2 gói lỗi trang (IB2500344109, IB2500371581). Lượt dừng sớm ở trang 11/40; CHƯA quét trang 12–40 (`--full` bị bộ kiểm quyền từ chối, không chạy): khoảng 50 gói cũ chưa có kết quả ở đó chưa kiểm lại.
-- Phần 2 chữ yêu cầu: thử 3 gói đạt (2 có chữ), đang chạy 282 gói còn lại, khoảng 5 giờ.
-- Phần 3 thông tin chủ đầu tư: chờ PR 1501 merge + web deploy.
-- LỖI PR 1497 (đã nhắn điều phối): `historyRound` ghi đè cả doc, lấy lại config từ tệp máy chứ không từ web; chạy trên sandbox sẽ mất `config.text`. Máy này chạy `history` bằng lệnh gốc cũng bị: tệp có 41 config, web có 1.193.
+- Phần 2 chữ yêu cầu: đang chạy nền; 23:41 ngày 12/12 (giờ VN) xong 71/234 gói của lượt hiện tại (trước đó 48 gói), chưa bị chặn, dự kiến xong khoảng 2–3 giờ sáng 13/12. Xong thì rà gói trống / sai nguồn bằng hàm mới của main 95f0688b.
+- Phần 3 thông tin chủ đầu tư: #1501 đã merge; chạy sau `--full`, thử khô 8–10 mã trước.
+- Lỗi `historyRound` xoá config của PR 1497: đã sửa trong main 95f0688b (điều phối báo).
 - `--full` trang 12–40: Khoa đã cho phép trực tiếp trong phiên này; chạy ngay sau khi xong 282 gói (script giữ config, sao lưu trước, so từng doc sau).
