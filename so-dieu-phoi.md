@@ -38,7 +38,7 @@ Chờ Khoa / chờ ngày:
 - XONG 22:50: #1526 MERGED 3bcb7a25 (băm `spec-norm.js` bản cũ làm ẩn thông số chuẩn). Kiểm web thật trên Edge kayenxps: LG22C hiện đủ thông số, 4 tệp mã khớp dấu.
 - 22:50: #1519 (4d1e9bdd) + #1520 (70bf1820) soát ĐẠT; tác giả `session_011tAj4RB6NhbAvFnhFb9EQT` đang gộp main + sửa `ASK_OPEN` ("máy trang bị") → `vo-giam-thanh.md`, xong xem phần đổi rồi merge #1519 → #1520.
 - 22:50: #1524 (bộ đọc koten, camda) soát ở phiên "Soát #1524" → `soat-1524.md`. Điều phối nhận: koten % Prime power là tiêu hao (như main đang đọc, soát kiểm căn cứ); powerzoo 14 trang đổi địa chỉ coi là cùng trang; camda 3 trang mới thêm `TABLE_CAPTIONS` ở PR dữ liệu.
-- powerpack: 31 trang thừa của lượt cào mới là máy ổn áp, không phải tổ máy → không lấy (điều phối quyết), giữ pg1000-b. CHỜ KHOA (22:50): web đã gỡ trang của ettes EC-150N5 và elitech EPS125IZA-3S (12 model ettes còn lại có ở trang mới, lấy trang mới): bỏ hẳn hai model (đề xuất) hay giữ bản cũ như quyết định 21:25.
+- powerpack: 31 trang thừa của lượt cào mới là máy ổn áp, không phải tổ máy → không lấy (điều phối quyết), giữ pg1000-b. Khoa QUYẾT 12/12 ~23:10: BỎ HẲN ettes EC-150N5 và elitech EPS125IZA-3S (web đã gỡ trang); 12 model ettes còn lại lấy trang mới. Làm trong PR dữ liệu 4 NCC (đã nhắn `session_011tAj4R2J3Jp4uvezRXJMTq`), sau khi 5 PR cào lại + #1524 merge.
 - Khảo sát PDF: 244 / 367 NCC, ước xong ~07:30 VN 13/12, báo cáo ~08:30.
 - 23:08: tách động cơ = #1528 nháp (33.712 model → 43.423 dòng, tách 6.000 model; 48.996 dòng bảng trước = sau); tác giả đang làm PR 2 (thông số bộ phận) rồi đổi base sang main → xong thì soát cả hai.
 - 23:08: #1519 (73f47d04) + #1520 (12d2c351): điều phối đã xem phần đổi, đúng; CI xanh thì merge #1519 → đổi base → #1520.
