@@ -11,7 +11,8 @@
 // Điều kiện DỪNG (ghi `_dung.json`, ocr-sheets-run không đọc tiếp): tờ loại > 10 % lượt; một trường đọc được ít hơn kỳ vọng quá
 // `LIMIT` = max(min(25 % ô có in, 50 % kỳ vọng), 3 độ lệch chuẩn nhị thức) khi lượt có ≥ 15 ô tờ CÓ in giá trị của trường (kỳ vọng
 // = Σ tỉ lệ đọc của nhóm công suất ≤ 50 / 50–300 / > 300 kW ở 48 tờ; ô "không thấy nhãn" tính là ô có in khi trường có hàng trên
-// ≥ 80 % tờ cùng nhóm của mốc; dưới 15 ô chỉ cảnh báo); ≥ 3 tờ "không thấy nhãn / lưới"; nhãn lạ trên ≥ 2 tờ; lượt dừng vì 401 /
+// ≥ 80 % tờ cùng nhóm của mốc; dưới 15 ô chỉ cảnh báo); một nhóm công suất in trường ở ≥ 8 tờ mà thiếu > max(50 % kỳ vọng
+// nhóm, 3σ nhóm) (soát lần 3 #1494 S2); ≥ 3 tờ "không thấy nhãn / lưới"; nhãn lạ trên ≥ 2 tờ; lượt dừng vì 401 /
 // 403 / 429 / CAPTCHA; tệp hỏng (`<mã>.json`, `_gate-*.json`, `_status.json` đọc lỗi / thiếu khoá, soát lần 2 #1494 G1b). Không
 // dừng thì ghi `_cho-soat.json`: lượt kế chỉ chạy khi người soát xoá tệp này; thấy 1 số sai trong mẫu soát thì đổi tên thành `_dung.json`.
 import fs from "node:fs";
@@ -70,22 +71,26 @@ export const LIMIT = ({ n, expect, sd }) => Math.max(Math.min(0.25 * n, 0.5 * ex
 export const LIMIT_TEXT = "max(min(25 % ô có in, 50 % kỳ vọng), 3σ)";
 // Soát lần 3 #1494 S2: ngưỡng cả lượt bỏ lọt MỘT nhóm công suất mất hết ô trong lượt trộn (nhóm 50–300 kW = 23 % lượt 94 tờ mất
 // 100 % ô: thiếu 22 < 25 % × 94). Thêm điều kiện theo từng nhóm: trường có in ở ≥ GROUP_MIN_SHEETS tờ của nhóm mà thiếu
-// > GROUP_SHARE × kỳ vọng của nhóm → dừng. `groups` của mỗi trường: { nhóm: { sheets, n, got, expect, short, limit, verdict } }.
+// > max(GROUP_SHARE × kỳ vọng nhóm, 3σ nhị thức của nhóm) → dừng. Chặn 3σ: không có nó thì 77 % lượt 48 tờ rút có hoàn lại từ
+// chính mốc dừng oan (trường đọc thấp ở nhóm ~10 tờ), có nó 9 %; một nhóm mất 100 % ô trong lượt trộn 94 tờ vẫn dừng ở 146 / 154
+// cặp trường × nhóm (8 cặp không dừng: nhóm chỉ đọc được ở ≤ 6 tờ). `groups` của mỗi trường:
+// { nhóm: { sheets, n, got, expect, sd, short, limit, verdict } }.
 export const GROUP_MIN_SHEETS = 8, GROUP_SHARE = 0.5;
-export function fillCheck(ok, T, base, limit = LIMIT) {
+export const GROUP_LIMIT = ({ expect, sd }) => Math.max(GROUP_SHARE * expect, 3 * sd);
+export function fillCheck(ok, T, base, limit = LIMIT, groupLimit = GROUP_LIMIT) {
   const out = {}, st = ok.map((r) => { const g = groupOf(r); return [g, cellStats(r, T, shareOf(base, g))]; });
   for (const k of T.blocks.flatMap((b) => b.rows.map((r) => r.key))) {
     let n = 0, got = 0, expect = 0, v = 0;
     const byGroup = {};
     for (const [g, s] of st) {
       const a = base.groups?.[k]?.[g]; if (!a || !a[1]) continue;
-      const p = a[0] / a[1], G = (byGroup[g] ||= { sheets: 0, n: 0, got: 0, expect: 0 });
+      const p = a[0] / a[1], G = (byGroup[g] ||= { sheets: 0, n: 0, got: 0, expect: 0, v: 0 });
       if (s[k].some((c) => c.printed)) G.sheets++;
-      for (const c of s[k]) if (c.printed) { n++; got += c.filled ? 1 : 0; expect += p; v += p * (1 - p); G.n++; G.got += c.filled ? 1 : 0; G.expect += p; }
+      for (const c of s[k]) if (c.printed) { n++; got += c.filled ? 1 : 0; expect += p; v += p * (1 - p); G.n++; G.got += c.filled ? 1 : 0; G.expect += p; G.v += p * (1 - p); }
     }
     const sd = Math.sqrt(v), short = expect - got, lim = limit({ n, expect, sd }), over = n && short > lim;
-    const groups = Object.fromEntries(Object.entries(byGroup).map(([g, G]) => { const sh = G.expect - G.got, gl = GROUP_SHARE * G.expect;
-      return [g, { sheets: G.sheets, n: G.n, got: G.got, expect: +G.expect.toFixed(1), short: +sh.toFixed(1), limit: +gl.toFixed(1), verdict: G.sheets >= GROUP_MIN_SHEETS && sh > gl ? "dừng" : null }]; }));
+    const groups = Object.fromEntries(Object.entries(byGroup).map(([g, G]) => { const sh = G.expect - G.got, gsd = Math.sqrt(G.v), gl = groupLimit({ expect: G.expect, sd: gsd });
+      return [g, { sheets: G.sheets, n: G.n, got: G.got, expect: +G.expect.toFixed(1), sd: +gsd.toFixed(2), short: +sh.toFixed(1), limit: +gl.toFixed(1), verdict: G.sheets >= GROUP_MIN_SHEETS && sh > gl ? "dừng" : null }]; }));
     out[k] = { n, got, expect: +expect.toFixed(1), sd: +sd.toFixed(2), short: +short.toFixed(1), limit: +lim.toFixed(1), verdict: over ? (n >= MIN_PRINTED ? "dừng" : "cảnh báo") : null, groups };
   }
   return out;
@@ -132,7 +137,7 @@ export function gateOf(recs, T, status, base, seed) {
   if (read.length && rejected.length / read.length > 0.1) stop.push(`tờ bị loại ${rejected.length} / ${read.length} > 10 %`);
   for (const [k, f] of Object.entries(fill)) if (f.verdict) (f.verdict === "dừng" ? stop : warn).push(`trường ${k} đọc ${f.got} / ${f.n} ô có in (${pct(f.got, f.n)} %), kỳ vọng ${f.expect} (${pct(f.expect, f.n)} %), thiếu ${f.short} > ngưỡng ${f.limit} = ${LIMIT_TEXT} (25 % = ${(0.25 * f.n).toFixed(1)}, 50 % kỳ vọng = ${(0.5 * f.expect).toFixed(1)}, 3σ = ${(3 * f.sd).toFixed(1)})${f.verdict === "cảnh báo" ? ` — dưới ${MIN_PRINTED} ô có in nên chỉ cảnh báo` : ""}`);
   for (const [k, f] of Object.entries(fill)) if (f.verdict !== "dừng") for (const [gr, G] of Object.entries(f.groups ?? {})) if (G.verdict === "dừng")
-    stop.push(`trường ${k} nhóm ${GROUP_NAME[gr] ?? gr}: in ở ${G.sheets} tờ, đọc ${G.got} / ${G.n} ô có in, kỳ vọng ${G.expect}, thiếu ${G.short} > ${Math.round(100 * GROUP_SHARE)} % kỳ vọng nhóm = ${G.limit}`);
+    stop.push(`trường ${k} nhóm ${GROUP_NAME[gr] ?? gr}: in ở ${G.sheets} tờ, đọc ${G.got} / ${G.n} ô có in, kỳ vọng ${G.expect}, thiếu ${G.short} > ngưỡng ${G.limit} = max(${Math.round(100 * GROUP_SHARE)} % kỳ vọng nhóm = ${(GROUP_SHARE * G.expect).toFixed(1)}, 3σ = ${(3 * G.sd).toFixed(1)})`);
   if (noLabel.length >= 3) stop.push(`${noLabel.length} tờ "không thấy nhãn / lưới" (mẫu tờ mới?): ${noLabel.map((x) => x.id).join(" ")}`);
   for (const [l, ids] of strange) if (ids.length >= 2) stop.push(`nhãn lạ "${l}" trên ${ids.length} tờ: ${ids.join(" ")}`);
   return {

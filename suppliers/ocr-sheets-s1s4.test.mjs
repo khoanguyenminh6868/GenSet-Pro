@@ -76,7 +76,7 @@ test("S2: one power group losing most cells in a mixed run stops even when the w
   const g = gateOf(run(10), T, null, base, "1");
   // Cả lượt: 50 ô, kỳ vọng 45, đọc 40, thiếu 5 < ngưỡng 12.5 → điều kiện cả lượt không dừng.
   assert.equal(g.fill.oil.verdict, null);
-  assert.deepEqual(g.fill.oil.groups["50-300"], { sheets: 10, n: 10, got: 0, expect: 9, short: 9, limit: 4.5, verdict: "dừng" });
+  assert.deepEqual(g.fill.oil.groups["50-300"], { sheets: 10, n: 10, got: 0, expect: 9, sd: 0.95, short: 9, limit: 4.5, verdict: "dừng" });
   assert.ok(g.stop.some((s) => /^trường oil nhóm 50–300 kW: in ở 10 tờ, đọc 0 \/ 10/.test(s)), g.stop.join("\n"));
   assert.equal(g.fill.oil.groups.le50.verdict, null);
   // Dưới 8 tờ có in trong nhóm: không dừng theo nhóm.
@@ -86,6 +86,11 @@ test("S2: one power group losing most cells in a mixed run stops even when the w
   assert.ok(!gateOf(run(10, 5), T, null, base, "1").stop.some((s) => /oil/.test(s)));
   // Đọc 4 / 10 (thiếu 5 > 4.5): dừng.
   assert.ok(gateOf(run(10, 4), T, null, base, "1").stop.some((s) => /oil nhóm 50–300 kW/.test(s)));
+  // Trường đọc thấp: mốc 30 %, 10 tờ mất hết (thiếu 3 > 50 % kỳ vọng = 1.5 nhưng < 3σ = 4.35) → không dừng (dao động nhị thức;
+  // không có chặn 3σ thì 77 % lượt 48 tờ rút từ chính mốc dừng oan).
+  const low = { ...base, groups: { ...base.groups, oil: { le50: [90, 100, 100, 100], "50-300": [30, 100, 100, 100] } } };
+  const gl = gateOf(run(10), T, null, low, "1").fill.oil.groups["50-300"];
+  assert.equal(gl.limit, 4.3); assert.equal(gl.verdict, null);
 });
 
 test("S3: gating twice with the same run id (workflow Re-run) keeps the first _gate file; the workflow names runs by attempt", () => {
