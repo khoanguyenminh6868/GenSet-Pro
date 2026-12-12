@@ -12,9 +12,9 @@
    "Phase number : 3 Phase",
    "Power output : 8kw to 70kw",
    "Power factor : 0.8 lagging",
-   "Speed : 1500 rpm",
    "Engine set model : 380J-3",
-   "Rated output : 19.7 kW"
+   "Rated output : 19.7 kW",
+   "Speed : 1500 rpm"
   ]
  },
  {
@@ -130,34 +130,6 @@
   ]
  },
  {
-  "n": 106,
-  "url": "https://www.elecmama.com/ycm-c-series-powered-by-cummins/150kw-cummins-diesel-generator.html",
-  "title": "150kw Cummins Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [
-   "| Genset Model | YCM150DCM | YCM150DCE"
-  ],
-  "rows": [
-   "| Genset Standby Power – ESP | KVA | 206kva | 206kva",
-   "| Genset Standby Power – ESP | KW | 165kw | 165w",
-   "| Genset Prime Power – PRP | KVA | 188kva | 188kva",
-   "| Genset Prime Power – PRP | KW | 150kw | 150kw",
-   "| Genset Frequency | 50 HZ | 50 HZ",
-   "| 3 Phase Voltage | 400/230V | 400/230V",
-   "| DCEC Cummins Diesel Engine | Engine Manufacturer | Dongfeng Cummins Engine Co., Ltd. in China | Dongfeng Cummins Engine Co., Ltd. in China",
-   "| Engine Power | 163~180kw | 163~180kw",
-   "| Bore x Stroke | 114 x 135 mm | 114 x 135 mm",
-   "| Displacement | 8.3 L | 8.3 L",
-   "| Engine Speed | 1500 rpm | 1500 rpm",
-   "| Brushless Generator | Generator Manufacturer | Cummins Generator Technologies (China) Co., Ltd. | Cummins Generator Technologies (China) Co., Ltd.",
-   "| Rated Power | 145.6kw | 145.6kw",
-   "| Ingress Protection | IP23 | IP23",
-   "| Packing Information — open type genset | Dimension (LxWxH) | 2400 x 930 x 1540 (mm) | 2400 x 930 x 1540 (mm)",
-   "| Weight | 1500 kgs | 1500 kgs",
-   "| Packing Information — silent type genset | Dimension (LxWxH) | 3170 x 1180 x 1750 (mm) | 3170 x 1180 x 1750 (mm)",
-   "| Weight | 2200 kgs | 2200 kgs"
-  ]
- },
- {
   "n": 107,
   "url": "https://www.elecmama.com/ycm-c-series-powered-by-cummins/24kw-cummins-diesel-generator.html",
   "title": "24kw Cummins Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
@@ -211,22 +183,6 @@
    "| Weight | 800 kgs | 800 kgs",
    "| Packing Information — silent type genset | Dimension (LxWxH) | 2220 x 960 x 1200 (mm) | 2220 x 960 x 1200 (mm)",
    "| Weight | 1100 kgs | 1100 kgs"
-  ]
- },
- {
-  "n": 109,
-  "url": "https://www.elecmama.com/ycm-c-series-powered-by-cummins/cummins-30kw-generator.html",
-  "title": "Cummins 30kw Generator Supplier | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [
-   "| Genset Model | YCM30DCM | YCM30DCE"
-  ],
-  "rows": [
-   "| Genset Standby Power – ESP | KVA | 41kva | 41kva",
-   "| Genset Standby Power – ESP | KW | 33kw | 33kw",
-   "| Genset Prime Power – PRP | KVA | 38kva | 38kva",
-   "| Genset Prime Power – PRP | KW | 30kw | 30kw",
-   "| Genset Frequency | 50 HZ | 50 HZ",
-   "| 3 Phase Voltage | 400/230V | 400/230V"
   ]
  },
  {
@@ -378,34 +334,6 @@
   ]
  },
  {
-  "n": 115,
-  "url": "https://www.elecmama.com/ycm-c-series-powered-by-cummins/20kw-cummins-diesel-generator.html",
-  "title": "20kw Cummins Diesel Generator Supplier | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [
-   "| Genset Model | YCM20DCM | YCM20DCE"
-  ],
-  "rows": [
-   "| Genset Standby Power – ESP | KVA | 28kva | 28kva",
-   "| Genset Standby Power – ESP | KW | 22kw | 22kw",
-   "| Genset Prime Power – PRP | KVA | 25kva | 25kva",
-   "| Genset Prime Power – PRP | KW | 20kw | 20kw",
-   "| Genset Frequency | 50 HZ | 50 HZ",
-   "| 3 Phase Voltage | 400/230V | 400/230V",
-   "| China Cummins Diesel Engine | Engine Manufacturer | Dongfeng Cummins Engine Co., Ltd. in China | Dongfeng Cummins Engine Co., Ltd. in China",
-   "| Engine Power | 24~27kw | 24~27kw",
-   "| Bore x Stroke | 102 x 120 mm | 102 x 120 mm",
-   "| Displacement | 3.9 L | 3.9 L",
-   "| Engine Speed | 1500 rpm | 1500 rpm",
-   "| Brushless Generator | Generator Manufacturer | Cummins Generator Technologies (China) Co., Ltd. | Cummins Generator Technologies (China) Co., Ltd.",
-   "| Rated Power | 20kw | 20kw",
-   "| Ingress Protection | IP23 | IP23",
-   "| Packing Information — open type genset | Dimension (LxWxH) | 1750 x 800 x 1200 (mm) | 1750 x 800 x 1200 (mm)",
-   "| Weight | 800 kgs | 800 kgs",
-   "| Packing Information — silent type genset | Dimension (LxWxH) | 2220 x 960 x 1200 (mm) | 2220 x 960 x 1200 (mm)",
-   "| Weight | 1100 kgs | 1100 kgs"
-  ]
- },
- {
   "n": 116,
   "url": "https://www.elecmama.com/ycm-c-series-powered-by-cummins/30kw-cummins-diesel-generator.html",
   "title": "30kw Cummins Diesel Generator Supplier | Yangzhou Yongcai Machinery Co., Ltd.",
@@ -492,11 +420,7 @@
    "| Bore (mm) | 95",
    "| Displacement ( L ) | 2.977",
    "| Rated power ( KW/rpm ) | 27/1500 30/1800",
-   "| Dimensions ( LxWxH ) | 716 x 530 x 670 (mm)",
-   "Genset model : YCM13YD-50",
-   "Genset model : YCM10YD-50",
-   "Genset model : YCM9YD-50",
-   "Genset model : YCM30YD-50"
+   "| Dimensions ( LxWxH ) | 716 x 530 x 670 (mm)"
   ]
  },
  {
@@ -525,12 +449,7 @@
    "| Bore (mm) | 85",
    "| Displacement ( L ) | 2.043",
    "| Rated power ( KW/rpm ) | 15/1500 18/1800",
-   "| Dimensions ( LxWxH ) | 820 x 590 x 638 (mm)",
-   "Genset model : YCM20YD-50",
-   "Genset model : YCM9YD-50",
-   "Genset model : YCM50YD-50",
-   "Genset model : YCM24YD-50",
-   "Genset model : YCM22YD-50"
+   "| Dimensions ( LxWxH ) | 820 x 590 x 638 (mm)"
   ]
  },
  {
@@ -560,12 +479,7 @@
    "| Bore (mm) | 100",
    "| Displacement ( L ) | 3.707",
    "| Rated power ( KW/rpm ) | 30/1500 33/1800",
-   "| Dimensions ( LxWxH ) | 892 x 618 x 718 (mm)",
-   "Genset model : YCM40YD-50",
-   "Genset model : YCM20YD-50",
-   "Genset model : YCM64YD-50",
-   "Genset model : YCM13YD-50",
-   "Genset model : YCM50YD-50"
+   "| Dimensions ( LxWxH ) | 892 x 618 x 718 (mm)"
   ]
  },
  {
@@ -595,12 +509,7 @@
    "| Bore (mm) | 105",
    "| Displacement ( L ) | 4.807",
    "| Rated power ( KW/rpm ) | 55/1500 60/1800",
-   "| Dimensions ( LxWxH ) | 892 x 618 x 740 (mm)",
-   "Genset model : YCM32YD-50",
-   "Genset model : YCM40YD-50",
-   "Genset model : YCM22YD-50",
-   "Genset model : YCM56YD-50",
-   "Genset model : YCM20YD-50"
+   "| Dimensions ( LxWxH ) | 892 x 618 x 740 (mm)"
   ]
  },
  {
@@ -630,12 +539,7 @@
    "| Bore (mm) | 90",
    "| Displacement ( L ) | 2.67",
    "| Rated power ( KW/rpm ) | 24/1500 28/1800",
-   "| Dimensions ( LxWxH ) | 716 x 530 x 670 (mm)",
-   "Genset model : YCM13YD-50",
-   "Genset model : YCM22YD-50",
-   "Genset model : YCM8YD",
-   "Genset model : YCM10YD-50",
-   "Genset model : YCM24YD-50"
+   "| Dimensions ( LxWxH ) | 716 x 530 x 670 (mm)"
   ]
  },
  {
@@ -665,12 +569,7 @@
    "| Bore (mm) | 80",
    "| Displacement ( L ) | 1.809",
    "| Rated power ( KW/rpm ) | 14/1500 16/1800",
-   "| Dimensions ( LxWxH ) | 687 x 494 x 610 (mm)",
-   "Genset model : YCM9YD-50",
-   "Power output : 8kw to 70kw",
-   "Genset model : YCM13YD-50",
-   "Genset model : YCM40YD-50",
-   "Genset model : YCM64YD-50"
+   "| Dimensions ( LxWxH ) | 687 x 494 x 610 (mm)"
   ]
  },
  {
@@ -700,12 +599,7 @@
    "| Bore (mm) | 110",
    "| Displacement ( L ) | 4.484",
    "| Rated power ( KW/rpm ) | 80/1500 85/1800",
-   "| Dimensions ( LxWxH ) | 892 x 618 x 740 (mm)",
-   "Genset model : YCM8YD",
-   "Power output : 8kw to 70kw",
-   "Genset model : YCM56YD-50",
-   "Genset model : YCM10YD-50",
-   "Genset model : YCM9YD-50"
+   "| Dimensions ( LxWxH ) | 892 x 618 x 740 (mm)"
   ]
  },
  {
@@ -735,12 +629,7 @@
    "| Bore (mm) | 85",
    "| Displacement ( L ) | 1.532",
    "| Rated power ( KW/rpm ) | 11/1500 13/1800",
-   "| Dimensions ( LxWxH ) | 587 x 474 x 615 (mm)",
-   "Genset model : YCM8YD",
-   "Genset model : YCM30YD-50",
-   "Genset model : YCM50YD-50",
-   "Genset model : YCM10YD-50",
-   "Genset model : YCM32YD-50"
+   "| Dimensions ( LxWxH ) | 587 x 474 x 615 (mm)"
   ]
  },
  {
@@ -770,11 +659,7 @@
    "| Bore (mm) | 105",
    "| Displacement ( L ) | 4.087",
    "| Rated power ( KW/rpm ) | 38/1500 45/1800",
-   "| Dimensions ( LxWxH ) | 892 x 618 x 740 (mm)",
-   "Genset model : YCM64YD-50",
-   "Genset model : YCM9YD-50",
-   "Power output : 8kw to 70kw",
-   "Genset model : YCM24YD-50"
+   "| Dimensions ( LxWxH ) | 892 x 618 x 740 (mm)"
   ]
  },
  {
@@ -804,12 +689,7 @@
    "| Bore (mm) | 102",
    "| Displacement ( L ) | 3.857",
    "| Rated power ( KW/rpm ) | 33/1500 36/1800",
-   "| Dimensions ( LxWxH ) | 892 x 618 x 740 (mm)",
-   "Genset model : YCM13YD-50",
-   "Genset model : YCM32YD-50",
-   "Genset model : YCM10YD-50",
-   "Genset model : YCM64YD-50",
-   "Genset model : YCM16YD-50"
+   "| Dimensions ( LxWxH ) | 892 x 618 x 740 (mm)"
   ]
  },
  {
@@ -839,12 +719,7 @@
    "| Bore (mm) | 90",
    "| Displacement ( L ) | 2.54",
    "| Rated power ( KW/rpm ) | 21/1500 25/1800",
-   "| Dimensions ( LxWxH ) | 716 x 530 x 670 (mm)",
-   "Genset model : YCM8YD",
-   "Genset model : YCM13YD-50",
-   "Genset model : YCM32YD-50",
-   "Genset model : YCM40YD-50",
-   "Genset model : YCM24YD-50"
+   "| Dimensions ( LxWxH ) | 716 x 530 x 670 (mm)"
   ]
  },
  {
@@ -874,11 +749,7 @@
    "| Bore (mm) | 102",
    "| Displacement ( L ) | 3.857",
    "| Rated power ( KW/rpm ) | 48/1500 53/1800",
-   "| Dimensions ( LxWxH ) | 892 x 618 x 740 (mm)",
-   "Genset model : YCM22YD-50",
-   "Genset model : YCM20YD-50",
-   "Genset model : YCM10YD-50",
-   "Genset model : YCM32YD-50"
+   "| Dimensions ( LxWxH ) | 892 x 618 x 740 (mm)"
   ]
  },
  {
@@ -908,11 +779,7 @@
    "| Bore (mm) | 85",
    "| Displacement ( L ) | 2.156",
    "| Rated power ( KW/rpm ) | 17/1500 20/1800",
-   "| Dimensions ( LxWxH ) | 820 x 590 x 638 (mm)",
-   "Genset model : YCM8YD",
-   "Genset model : YCM10YD-50",
-   "Genset model : YCM56YD-50",
-   "Genset model : YCM30YD-50"
+   "| Dimensions ( LxWxH ) | 820 x 590 x 638 (mm)"
   ]
  },
  {
@@ -942,12 +809,7 @@
    "| Bore (mm) | 105",
    "| Displacement ( L ) | 4.807",
    "| Rated power ( KW/rpm ) | 63/1500 70/1800",
-   "| Dimensions ( LxWxH ) | 892 x 618 x 740 (mm)",
-   "Genset model : YCM8YD",
-   "Genset model : YCM50YD-50",
-   "Genset model : YCM24YD-50",
-   "Genset model : YCM40YD-50",
-   "Genset model : YCM16YD-50"
+   "| Dimensions ( LxWxH ) | 892 x 618 x 740 (mm)"
   ]
  },
  {
@@ -977,11 +839,7 @@
    "| Bore (mm) | 80",
    "| Displacement ( L ) | 1.357",
    "| Rated power ( KW/rpm ) | 10/1500 12/1800",
-   "| Dimensions ( LxWxH ) | 587 x 474 x 628 (mm)",
-   "Genset model : YCM50YD-50",
-   "Genset model : YCM13YD-50",
-   "Power output : 8kw to 70kw",
-   "Genset model : YCM32YD-50"
+   "| Dimensions ( LxWxH ) | 587 x 474 x 628 (mm)"
   ]
  },
  {
@@ -1010,12 +868,7 @@
    "| Bore (mm) | 85",
    "| Displacement ( L ) | 2.043",
    "| Rated power ( KW/rpm ) | 15/1500 18/1800",
-   "| Dimensions ( LxWxH ) | 820 x 590 x 638 (mm)",
-   "Power output : 8kw to 70kw",
-   "Genset model : YCM64YD-50",
-   "Genset model : YCM50YD-50",
-   "Genset model : YCM10YD-50",
-   "Genset model : YCM30YD-50"
+   "| Dimensions ( LxWxH ) | 820 x 590 x 638 (mm)"
   ]
  },
  {
@@ -1045,10 +898,7 @@
    "| Bore (mm) | 80",
    "| Displacement ( L ) | 1.357",
    "| Rated power ( KW/rpm ) | 10/1500 12/1800",
-   "| Dimensions ( LxWxH ) | 587 x 474 x 628 (mm)",
-   "Power output : 8kw to 70kw",
-   "Genset model : YCM30YD-50",
-   "Genset model : YCM50YD-50"
+   "| Dimensions ( LxWxH ) | 587 x 474 x 628 (mm)"
   ]
  },
  {
@@ -1132,326 +982,6 @@
   ]
  },
  {
-  "n": 136,
-  "url": "https://www.elecmama.com/quanchai-diesel-generator/9kw-11kva-quanchai-diesel-generator.html",
-  "title": "9kw 11kva Quanchai Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [
-   "| Genset Model | 50HZ Quanchai Diesel Generator | 50HZ 1500rpm Water-cooled Quanchai Diesel Engine | 50HZ 400/230V Generator",
-   "| Standby Power | Prime Power | Engine Brand | Engine Model | Rated Output (KW) | Brushless Generator",
-   "| KVA | KW | KVA | KW | Generator Model | Rated Power"
-  ],
-  "rows": [
-   "| YCM8QC-50 | 11 | 9 | 10 | 8 | Quanchai | QC380D | 9-10 | Elecmama-164B | 8.8kw",
-   "| YCM9QC-50 | 12 | 10 | 11 | 9 | Quanchai | QC385D | 10-11 | Elecmama-164B | 8.8kw",
-   "| YCM10QC-50 | 14 | 11 | 13 | 10 | Quanchai | QC480D | 12.5-14 | Elecmama-164C | 10.8kw",
-   "| YCM12QC-50 | 17 | 13 | 15 | 12 | Quanchai | N485D | 15.5-17 | Elecmama-164D | 12.8kw",
-   "| YCM16QC-50 | 22 | 18 | 20 | 16 | Quanchai | QC490D | 20-22 | Elecmama-184E | 18kw",
-   "| YCM20QC-50 | 28 | 22 | 25 | 20 | Quanchai | QC498D | 22.5-25 | Elecmama-184F | 22kw",
-   "| YCM24QC-50 | 33 | 26 | 30 | 24 | Quanchai | QC4102D | 30-33 | Elecmama-184G | 25kw",
-   "| YCM30QC-50 | 41 | 33 | 38 | 30 | Quanchai | QC4105D | 34.5-38 | Elecmama-184H | 30kw"
-  ]
- },
- {
-  "n": 136,
-  "url": "https://www.elecmama.com/quanchai-diesel-generator/9kw-11kva-quanchai-diesel-generator.html",
-  "title": "9kw 11kva Quanchai Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [
-   "| Genset Model | 60HZ Quanchai Diesel Generator | 60HZ 1800rpm Water-cooled Quanchai Diesel Engine | 60HZ 440/254V Generator",
-   "| Standby Power | Prime Power | Engine Brand | Engine Model | Rated Output (KW) | Brushless Generator",
-   "| KVA | KW | KVA | KW | Generator Model | Rated Power"
-  ],
-  "rows": [
-   "| YCM8QC-60 | 11 | 9 | 10 | 8 | Quanchai | QC380D | 11-12 | Elecmama-164A | 8.2kw",
-   "| YCM10QC-60 | 14 | 11 | 13 | 10 | Quanchai | QC385D | 12-13.2 | Elecmama-164B | 11kw",
-   "| YCM12QC-60 | 17 | 13 | 15 | 12 | Quanchai | QC480D | 15.5-17 | Elecmama-164C | 13.5kw",
-   "| YCM16QC-60 | 22 | 18 | 20 | 16 | Quanchai | N485D | 18-20 | Elecmama-164D | 16kw",
-   "| YCM20QC-60 | 28 | 22 | 25 | 20 | Quanchai | QC490D | 23.5-26 | Elecmama-184E | 23kw",
-   "| YCM24QC-60 | 33 | 26 | 30 | 24 | Quanchai | QC498D | 27-30 | Elecmama-184F | 27.5kw",
-   "| YCM30QC-60 | 41 | 33 | 38 | 30 | Quanchai | QC4102D | 36-39.6 | Elecmama-184G | 30kw",
-   "| YCM32QC-60 | 44 | 35 | 40 | 32 | Quanchai | QC4105D | 40-45 | Elecmama-184H | 37.5kw"
-  ]
- },
- {
-  "n": 136,
-  "url": "https://www.elecmama.com/quanchai-diesel-generator/9kw-11kva-quanchai-diesel-generator.html",
-  "title": "9kw 11kva Quanchai Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [],
-  "rows": [
-   "| Quanchai Diesel Engine Model | QC380D | QC385D | QC480D | N485D",
-   "| Cylinder No. | 3 | 3 | 4 | 4",
-   "| Bore * Stroke (mm) | 80 x 90 | 85 x 90 | 80 x 90 | 85 x 95",
-   "| Displacement (L) | 1.357 | 1.532 | 1.809 | 2.156",
-   "| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20",
-   "| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800",
-   "| Smooth Speed Rate (%) | ≤5% | ≤5% | ≤5% | ≤5%",
-   "| Fuel Consumption Rate（g/kW·h） | ≤255 | ≤255 | ≤245 | ≤240",
-   "| Cylinder Line Type | Wet | Dry | Dry | Wet",
-   "| Diesel Engine Type | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke",
-   "| Cooling Way | Water-Cooled | Water-Cooled | Water-Cooled | Water-Cooled",
-   "| Air Intake Type | Natural aspiration | Natural aspiration | Natural aspiration | Natural aspiration",
-   "| Lubricating Type | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid",
-   "| Flywheel Cover Type | SAE4# | SAE4# | SAE4# | SAE4#",
-   "| Flywheel Type | SAE7.5″ | SAE7.5″ | SAE7.5″ | SAE7.5″",
-   "| Fan Diameter | Φ410 | Φ410 | Φ410 | Φ410",
-   "| Quanchai Diesel Engine Model | QC490D | QC498D | QC4102D | QC4105D",
-   "| Cylinder No. | 4 | 4 | 4 | 4",
-   "| Bore * Stroke (mm) | 90 x 105 | 98 x 105 | 102 x 118 | 105 x 118",
-   "| Displacement (L) | 2.67 | 2.98 | 3.857 | 4.087",
-   "| Standby Power Output (kw) | 22 | 26 | 25 | 30 | 33 | 39.6 | 38 | 45",
-   "| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800",
-   "| Smooth Speed Rate (%) | ≤5% | ≤5% | ≤5% | ≤5%",
-   "| Fuel Consumption Rate（g/kW·h） | ≤235 | ≤235 | ≤230 | ≤230",
-   "| Cylinder Line Type | Wet | Dry | Dry | Dry",
-   "| Diesel Engine Type | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke",
-   "| Cooling Way | Water-Cooled | Water-Cooled | Water-Cooled | Water-Cooled",
-   "| Air Intake Type | Natural aspiration | Natural aspiration | Natural aspiration | Natural aspiration",
-   "| Lubricating Type | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid",
-   "| Flywheel Cover Type | SAE4# | SAE4# | SAE3# | SAE3#",
-   "| Flywheel Type | SAE7.5″ | SAE7.5″ | SAE11.5″ | SAE11.5″",
-   "| Fan Diameter | Φ410 | Φ410 | Φ450 | Φ450"
-  ]
- },
- {
-  "n": 137,
-  "url": "https://www.elecmama.com/quanchai-diesel-generator/16kw-20kva-quanchai-diesel-generator.html",
-  "title": "16kw Quanchai Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [
-   "| Genset Model | 50HZ Quanchai Diesel Generator | 50HZ 1500rpm Water-cooled Quanchai Diesel Engine | 50HZ 400/230V Generator",
-   "| Standby Power | Prime Power | Engine Brand | Engine Model | Rated Output (KW) | Brushless Generator",
-   "| KVA | KW | KVA | KW | Generator Model | Rated Power"
-  ],
-  "rows": [
-   "| YCM8QC-50 | 11 | 9 | 10 | 8 | Quanchai | QC380D | 9-10 | Elecmama-164B | 8.8kw",
-   "| YCM9QC-50 | 12 | 10 | 11 | 9 | Quanchai | QC385D | 10-11 | Elecmama-164B | 8.8kw",
-   "| YCM10QC-50 | 14 | 11 | 13 | 10 | Quanchai | QC480D | 12.5-14 | Elecmama-164C | 10.8kw",
-   "| YCM12QC-50 | 17 | 13 | 15 | 12 | Quanchai | N485D | 15.5-17 | Elecmama-164D | 12.8kw",
-   "| YCM16QC-50 | 22 | 18 | 20 | 16 | Quanchai | QC490D | 20-22 | Elecmama-184E | 18kw",
-   "| YCM20QC-50 | 28 | 22 | 25 | 20 | Quanchai | QC498D | 22.5-25 | Elecmama-184F | 22kw",
-   "| YCM24QC-50 | 33 | 26 | 30 | 24 | Quanchai | QC4102D | 30-33 | Elecmama-184G | 25kw",
-   "| YCM30QC-50 | 41 | 33 | 38 | 30 | Quanchai | QC4105D | 34.5-38 | Elecmama-184H | 30kw"
-  ]
- },
- {
-  "n": 137,
-  "url": "https://www.elecmama.com/quanchai-diesel-generator/16kw-20kva-quanchai-diesel-generator.html",
-  "title": "16kw Quanchai Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [
-   "| Genset Model | 60HZ Quanchai Diesel Generator | 60HZ 1800rpm Water-cooled Quanchai Diesel Engine | 60HZ 440/254V Generator",
-   "| Standby Power | Prime Power | Engine Brand | Engine Model | Rated Output (KW) | Brushless Generator",
-   "| KVA | KW | KVA | KW | Generator Model | Rated Power"
-  ],
-  "rows": [
-   "| YCM8QC-60 | 11 | 9 | 10 | 8 | Quanchai | QC380D | 11-12 | Elecmama-164A | 8.2kw",
-   "| YCM10QC-60 | 14 | 11 | 13 | 10 | Quanchai | QC385D | 12-13.2 | Elecmama-164B | 11kw",
-   "| YCM12QC-60 | 17 | 13 | 15 | 12 | Quanchai | QC480D | 15.5-17 | Elecmama-164C | 13.5kw",
-   "| YCM16QC-60 | 22 | 18 | 20 | 16 | Quanchai | N485D | 18-20 | Elecmama-164D | 16kw",
-   "| YCM20QC-60 | 28 | 22 | 25 | 20 | Quanchai | QC490D | 23.5-26 | Elecmama-184E | 23kw",
-   "| YCM24QC-60 | 33 | 26 | 30 | 24 | Quanchai | QC498D | 27-30 | Elecmama-184F | 27.5kw",
-   "| YCM30QC-60 | 41 | 33 | 38 | 30 | Quanchai | QC4102D | 36-39.6 | Elecmama-184G | 30kw",
-   "| YCM32QC-60 | 44 | 35 | 40 | 32 | Quanchai | QC4105D | 40-45 | Elecmama-184H | 37.5kw"
-  ]
- },
- {
-  "n": 137,
-  "url": "https://www.elecmama.com/quanchai-diesel-generator/16kw-20kva-quanchai-diesel-generator.html",
-  "title": "16kw Quanchai Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [],
-  "rows": [
-   "| Quanchai Diesel Engine Model | QC380D | QC385D | QC480D | N485D",
-   "| Cylinder No. | 3 | 3 | 4 | 4",
-   "| Bore * Stroke (mm) | 80 x 90 | 85 x 90 | 80 x 90 | 85 x 95",
-   "| Displacement (L) | 1.357 | 1.532 | 1.809 | 2.156",
-   "| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20",
-   "| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800",
-   "| Smooth Speed Rate (%) | ≤5% | ≤5% | ≤5% | ≤5%",
-   "| Fuel Consumption Rate（g/kW·h） | ≤255 | ≤255 | ≤245 | ≤240",
-   "| Cylinder Line Type | Wet | Dry | Dry | Wet",
-   "| Diesel Engine Type | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke",
-   "| Cooling Way | Water-Cooled | Water-Cooled | Water-Cooled | Water-Cooled",
-   "| Air Intake Type | Natural aspiration | Natural aspiration | Natural aspiration | Natural aspiration",
-   "| Lubricating Type | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid",
-   "| Flywheel Cover Type | SAE4# | SAE4# | SAE4# | SAE4#",
-   "| Flywheel Type | SAE7.5″ | SAE7.5″ | SAE7.5″ | SAE7.5″",
-   "| Fan Diameter | Φ410 | Φ410 | Φ410 | Φ410",
-   "| Quanchai Diesel Engine Model | QC490D | QC498D | QC4102D | QC4105D",
-   "| Cylinder No. | 4 | 4 | 4 | 4",
-   "| Bore * Stroke (mm) | 90 x 105 | 98 x 105 | 102 x 118 | 105 x 118",
-   "| Displacement (L) | 2.67 | 2.98 | 3.857 | 4.087",
-   "| Standby Power Output (kw) | 22 | 26 | 25 | 30 | 33 | 39.6 | 38 | 45",
-   "| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800",
-   "| Smooth Speed Rate (%) | ≤5% | ≤5% | ≤5% | ≤5%",
-   "| Fuel Consumption Rate（g/kW·h） | ≤235 | ≤235 | ≤230 | ≤230",
-   "| Cylinder Line Type | Wet | Dry | Dry | Dry",
-   "| Diesel Engine Type | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke",
-   "| Cooling Way | Water-Cooled | Water-Cooled | Water-Cooled | Water-Cooled",
-   "| Air Intake Type | Natural aspiration | Natural aspiration | Natural aspiration | Natural aspiration",
-   "| Lubricating Type | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid",
-   "| Flywheel Cover Type | SAE4# | SAE4# | SAE3# | SAE3#",
-   "| Flywheel Type | SAE7.5″ | SAE7.5″ | SAE11.5″ | SAE11.5″",
-   "| Fan Diameter | Φ410 | Φ410 | Φ450 | Φ450"
-  ]
- },
- {
-  "n": 138,
-  "url": "https://www.elecmama.com/quanchai-diesel-generator/30kw-38kva-quanchai-diesel-generator.html",
-  "title": "30kw Quanchai Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [
-   "| Genset Model | 50HZ Quanchai Diesel Generator | 50HZ 1500rpm Water-cooled Quanchai Diesel Engine | 50HZ 400/230V Generator",
-   "| Standby Power | Prime Power | Engine Brand | Engine Model | Rated Output (KW) | Brushless Generator",
-   "| KVA | KW | KVA | KW | Generator Model | Rated Power"
-  ],
-  "rows": [
-   "| YCM8QC-50 | 11 | 9 | 10 | 8 | Quanchai | QC380D | 9-10 | Elecmama-164B | 8.8kw",
-   "| YCM9QC-50 | 12 | 10 | 11 | 9 | Quanchai | QC385D | 10-11 | Elecmama-164B | 8.8kw",
-   "| YCM10QC-50 | 14 | 11 | 13 | 10 | Quanchai | QC480D | 12.5-14 | Elecmama-164C | 10.8kw",
-   "| YCM12QC-50 | 17 | 13 | 15 | 12 | Quanchai | N485D | 15.5-17 | Elecmama-164D | 12.8kw",
-   "| YCM16QC-50 | 22 | 18 | 20 | 16 | Quanchai | QC490D | 20-22 | Elecmama-184E | 18kw",
-   "| YCM20QC-50 | 28 | 22 | 25 | 20 | Quanchai | QC498D | 22.5-25 | Elecmama-184F | 22kw",
-   "| YCM24QC-50 | 33 | 26 | 30 | 24 | Quanchai | QC4102D | 30-33 | Elecmama-184G | 25kw",
-   "| YCM30QC-50 | 41 | 33 | 38 | 30 | Quanchai | QC4105D | 34.5-38 | Elecmama-184H | 30kw"
-  ]
- },
- {
-  "n": 138,
-  "url": "https://www.elecmama.com/quanchai-diesel-generator/30kw-38kva-quanchai-diesel-generator.html",
-  "title": "30kw Quanchai Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [
-   "| Genset Model | 60HZ Quanchai Diesel Generator | 60HZ 1800rpm Water-cooled Quanchai Diesel Engine | 60HZ 440/254V Generator",
-   "| Standby Power | Prime Power | Engine Brand | Engine Model | Rated Output (KW) | Brushless Generator",
-   "| KVA | KW | KVA | KW | Generator Model | Rated Power"
-  ],
-  "rows": [
-   "| YCM8QC-60 | 11 | 9 | 10 | 8 | Quanchai | QC380D | 11-12 | Elecmama-164A | 8.2kw",
-   "| YCM10QC-60 | 14 | 11 | 13 | 10 | Quanchai | QC385D | 12-13.2 | Elecmama-164B | 11kw",
-   "| YCM12QC-60 | 17 | 13 | 15 | 12 | Quanchai | QC480D | 15.5-17 | Elecmama-164C | 13.5kw",
-   "| YCM16QC-60 | 22 | 18 | 20 | 16 | Quanchai | N485D | 18-20 | Elecmama-164D | 16kw",
-   "| YCM20QC-60 | 28 | 22 | 25 | 20 | Quanchai | QC490D | 23.5-26 | Elecmama-184E | 23kw",
-   "| YCM24QC-60 | 33 | 26 | 30 | 24 | Quanchai | QC498D | 27-30 | Elecmama-184F | 27.5kw",
-   "| YCM30QC-60 | 41 | 33 | 38 | 30 | Quanchai | QC4102D | 36-39.6 | Elecmama-184G | 30kw",
-   "| YCM32QC-60 | 44 | 35 | 40 | 32 | Quanchai | QC4105D | 40-45 | Elecmama-184H | 37.5kw"
-  ]
- },
- {
-  "n": 138,
-  "url": "https://www.elecmama.com/quanchai-diesel-generator/30kw-38kva-quanchai-diesel-generator.html",
-  "title": "30kw Quanchai Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [],
-  "rows": [
-   "| Quanchai Diesel Engine Model | QC380D | QC385D | QC480D | N485D",
-   "| Cylinder No. | 3 | 3 | 4 | 4",
-   "| Bore * Stroke (mm) | 80 x 90 | 85 x 90 | 80 x 90 | 85 x 95",
-   "| Displacement (L) | 1.357 | 1.532 | 1.809 | 2.156",
-   "| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20",
-   "| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800",
-   "| Smooth Speed Rate (%) | ≤5% | ≤5% | ≤5% | ≤5%",
-   "| Fuel Consumption Rate（g/kW·h） | ≤255 | ≤255 | ≤245 | ≤240",
-   "| Cylinder Line Type | Wet | Dry | Dry | Wet",
-   "| Diesel Engine Type | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke",
-   "| Cooling Way | Water-Cooled | Water-Cooled | Water-Cooled | Water-Cooled",
-   "| Air Intake Type | Natural aspiration | Natural aspiration | Natural aspiration | Natural aspiration",
-   "| Lubricating Type | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid",
-   "| Flywheel Cover Type | SAE4# | SAE4# | SAE4# | SAE4#",
-   "| Flywheel Type | SAE7.5″ | SAE7.5″ | SAE7.5″ | SAE7.5″",
-   "| Fan Diameter | Φ410 | Φ410 | Φ410 | Φ410",
-   "| Quanchai Diesel Engine Model | QC490D | QC498D | QC4102D | QC4105D",
-   "| Cylinder No. | 4 | 4 | 4 | 4",
-   "| Bore * Stroke (mm) | 90 x 105 | 98 x 105 | 102 x 118 | 105 x 118",
-   "| Displacement (L) | 2.67 | 2.98 | 3.857 | 4.087",
-   "| Standby Power Output (kw) | 22 | 26 | 25 | 30 | 33 | 39.6 | 38 | 45",
-   "| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800",
-   "| Smooth Speed Rate (%) | ≤5% | ≤5% | ≤5% | ≤5%",
-   "| Fuel Consumption Rate（g/kW·h） | ≤235 | ≤235 | ≤230 | ≤230",
-   "| Cylinder Line Type | Wet | Dry | Dry | Dry",
-   "| Diesel Engine Type | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke",
-   "| Cooling Way | Water-Cooled | Water-Cooled | Water-Cooled | Water-Cooled",
-   "| Air Intake Type | Natural aspiration | Natural aspiration | Natural aspiration | Natural aspiration",
-   "| Lubricating Type | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid",
-   "| Flywheel Cover Type | SAE4# | SAE4# | SAE3# | SAE3#",
-   "| Flywheel Type | SAE7.5″ | SAE7.5″ | SAE11.5″ | SAE11.5″",
-   "| Fan Diameter | Φ410 | Φ410 | Φ450 | Φ450"
-  ]
- },
- {
-  "n": 139,
-  "url": "https://www.elecmama.com/quanchai-diesel-generator/24kw-30kva-quanchai-diesel-generator.html",
-  "title": "24kw 30kva Quanchai Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [
-   "| Genset Model | 50HZ Quanchai Diesel Generator | 50HZ 1500rpm Water-cooled Quanchai Diesel Engine | 50HZ 400/230V Generator",
-   "| Standby Power | Prime Power | Engine Brand | Engine Model | Rated Output (KW) | Brushless Generator",
-   "| KVA | KW | KVA | KW | Generator Model | Rated Power"
-  ],
-  "rows": [
-   "| YCM8QC-50 | 11 | 9 | 10 | 8 | Quanchai | QC380D | 9-10 | Elecmama-164B | 8.8kw",
-   "| YCM9QC-50 | 12 | 10 | 11 | 9 | Quanchai | QC385D | 10-11 | Elecmama-164B | 8.8kw",
-   "| YCM10QC-50 | 14 | 11 | 13 | 10 | Quanchai | QC480D | 12.5-14 | Elecmama-164C | 10.8kw",
-   "| YCM12QC-50 | 17 | 13 | 15 | 12 | Quanchai | N485D | 15.5-17 | Elecmama-164D | 12.8kw",
-   "| YCM16QC-50 | 22 | 18 | 20 | 16 | Quanchai | QC490D | 20-22 | Elecmama-184E | 18kw",
-   "| YCM20QC-50 | 28 | 22 | 25 | 20 | Quanchai | QC498D | 22.5-25 | Elecmama-184F | 22kw",
-   "| YCM24QC-50 | 33 | 26 | 30 | 24 | Quanchai | QC4102D | 30-33 | Elecmama-184G | 25kw",
-   "| YCM30QC-50 | 41 | 33 | 38 | 30 | Quanchai | QC4105D | 34.5-38 | Elecmama-184H | 30kw"
-  ]
- },
- {
-  "n": 139,
-  "url": "https://www.elecmama.com/quanchai-diesel-generator/24kw-30kva-quanchai-diesel-generator.html",
-  "title": "24kw 30kva Quanchai Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [
-   "| Genset Model | 60HZ Quanchai Diesel Generator | 60HZ 1800rpm Water-cooled Quanchai Diesel Engine | 60HZ 440/254V Generator",
-   "| Standby Power | Prime Power | Engine Brand | Engine Model | Rated Output (KW) | Brushless Generator",
-   "| KVA | KW | KVA | KW | Generator Model | Rated Power"
-  ],
-  "rows": [
-   "| YCM8QC-60 | 11 | 9 | 10 | 8 | Quanchai | QC380D | 11-12 | Elecmama-164A | 8.2kw",
-   "| YCM10QC-60 | 14 | 11 | 13 | 10 | Quanchai | QC385D | 12-13.2 | Elecmama-164B | 11kw",
-   "| YCM12QC-60 | 17 | 13 | 15 | 12 | Quanchai | QC480D | 15.5-17 | Elecmama-164C | 13.5kw",
-   "| YCM16QC-60 | 22 | 18 | 20 | 16 | Quanchai | N485D | 18-20 | Elecmama-164D | 16kw",
-   "| YCM20QC-60 | 28 | 22 | 25 | 20 | Quanchai | QC490D | 23.5-26 | Elecmama-184E | 23kw",
-   "| YCM24QC-60 | 33 | 26 | 30 | 24 | Quanchai | QC498D | 27-30 | Elecmama-184F | 27.5kw",
-   "| YCM30QC-60 | 41 | 33 | 38 | 30 | Quanchai | QC4102D | 36-39.6 | Elecmama-184G | 30kw",
-   "| YCM32QC-60 | 44 | 35 | 40 | 32 | Quanchai | QC4105D | 40-45 | Elecmama-184H | 37.5kw"
-  ]
- },
- {
-  "n": 139,
-  "url": "https://www.elecmama.com/quanchai-diesel-generator/24kw-30kva-quanchai-diesel-generator.html",
-  "title": "24kw 30kva Quanchai Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [],
-  "rows": [
-   "| Quanchai Diesel Engine Model | QC380D | QC385D | QC480D | N485D",
-   "| Cylinder No. | 3 | 3 | 4 | 4",
-   "| Bore * Stroke (mm) | 80 x 90 | 85 x 90 | 80 x 90 | 85 x 95",
-   "| Displacement (L) | 1.357 | 1.532 | 1.809 | 2.156",
-   "| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20",
-   "| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800",
-   "| Smooth Speed Rate (%) | ≤5% | ≤5% | ≤5% | ≤5%",
-   "| Fuel Consumption Rate（g/kW·h） | ≤255 | ≤255 | ≤245 | ≤240",
-   "| Cylinder Line Type | Wet | Dry | Dry | Wet",
-   "| Diesel Engine Type | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke",
-   "| Cooling Way | Water-Cooled | Water-Cooled | Water-Cooled | Water-Cooled",
-   "| Air Intake Type | Natural aspiration | Natural aspiration | Natural aspiration | Natural aspiration",
-   "| Lubricating Type | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid",
-   "| Flywheel Cover Type | SAE4# | SAE4# | SAE4# | SAE4#",
-   "| Flywheel Type | SAE7.5″ | SAE7.5″ | SAE7.5″ | SAE7.5″",
-   "| Fan Diameter | Φ410 | Φ410 | Φ410 | Φ410",
-   "| Quanchai Diesel Engine Model | QC490D | QC498D | QC4102D | QC4105D",
-   "| Cylinder No. | 4 | 4 | 4 | 4",
-   "| Bore * Stroke (mm) | 90 x 105 | 98 x 105 | 102 x 118 | 105 x 118",
-   "| Displacement (L) | 2.67 | 2.98 | 3.857 | 4.087",
-   "| Standby Power Output (kw) | 22 | 26 | 25 | 30 | 33 | 39.6 | 38 | 45",
-   "| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800",
-   "| Smooth Speed Rate (%) | ≤5% | ≤5% | ≤5% | ≤5%",
-   "| Fuel Consumption Rate（g/kW·h） | ≤235 | ≤235 | ≤230 | ≤230",
-   "| Cylinder Line Type | Wet | Dry | Dry | Dry",
-   "| Diesel Engine Type | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke",
-   "| Cooling Way | Water-Cooled | Water-Cooled | Water-Cooled | Water-Cooled",
-   "| Air Intake Type | Natural aspiration | Natural aspiration | Natural aspiration | Natural aspiration",
-   "| Lubricating Type | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid",
-   "| Flywheel Cover Type | SAE4# | SAE4# | SAE3# | SAE3#",
-   "| Flywheel Type | SAE7.5″ | SAE7.5″ | SAE11.5″ | SAE11.5″",
-   "| Fan Diameter | Φ410 | Φ410 | Φ450 | Φ450"
-  ]
- },
- {
   "n": 140,
   "url": "https://www.elecmama.com/quanchai-diesel-generator/12kw-15kva-quanchai-diesel-generator.html",
   "title": "12kw 15kva Quanchai Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
@@ -1495,166 +1025,6 @@
   "n": 140,
   "url": "https://www.elecmama.com/quanchai-diesel-generator/12kw-15kva-quanchai-diesel-generator.html",
   "title": "12kw 15kva Quanchai Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [],
-  "rows": [
-   "| Quanchai Diesel Engine Model | QC380D | QC385D | QC480D | N485D",
-   "| Cylinder No. | 3 | 3 | 4 | 4",
-   "| Bore * Stroke (mm) | 80 x 90 | 85 x 90 | 80 x 90 | 85 x 95",
-   "| Displacement (L) | 1.357 | 1.532 | 1.809 | 2.156",
-   "| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20",
-   "| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800",
-   "| Smooth Speed Rate (%) | ≤5% | ≤5% | ≤5% | ≤5%",
-   "| Fuel Consumption Rate（g/kW·h） | ≤255 | ≤255 | ≤245 | ≤240",
-   "| Cylinder Line Type | Wet | Dry | Dry | Wet",
-   "| Diesel Engine Type | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke",
-   "| Cooling Way | Water-Cooled | Water-Cooled | Water-Cooled | Water-Cooled",
-   "| Air Intake Type | Natural aspiration | Natural aspiration | Natural aspiration | Natural aspiration",
-   "| Lubricating Type | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid",
-   "| Flywheel Cover Type | SAE4# | SAE4# | SAE4# | SAE4#",
-   "| Flywheel Type | SAE7.5″ | SAE7.5″ | SAE7.5″ | SAE7.5″",
-   "| Fan Diameter | Φ410 | Φ410 | Φ410 | Φ410",
-   "| Quanchai Diesel Engine Model | QC490D | QC498D | QC4102D | QC4105D",
-   "| Cylinder No. | 4 | 4 | 4 | 4",
-   "| Bore * Stroke (mm) | 90 x 105 | 98 x 105 | 102 x 118 | 105 x 118",
-   "| Displacement (L) | 2.67 | 2.98 | 3.857 | 4.087",
-   "| Standby Power Output (kw) | 22 | 26 | 25 | 30 | 33 | 39.6 | 38 | 45",
-   "| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800",
-   "| Smooth Speed Rate (%) | ≤5% | ≤5% | ≤5% | ≤5%",
-   "| Fuel Consumption Rate（g/kW·h） | ≤235 | ≤235 | ≤230 | ≤230",
-   "| Cylinder Line Type | Wet | Dry | Dry | Dry",
-   "| Diesel Engine Type | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke",
-   "| Cooling Way | Water-Cooled | Water-Cooled | Water-Cooled | Water-Cooled",
-   "| Air Intake Type | Natural aspiration | Natural aspiration | Natural aspiration | Natural aspiration",
-   "| Lubricating Type | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid",
-   "| Flywheel Cover Type | SAE4# | SAE4# | SAE3# | SAE3#",
-   "| Flywheel Type | SAE7.5″ | SAE7.5″ | SAE11.5″ | SAE11.5″",
-   "| Fan Diameter | Φ410 | Φ410 | Φ450 | Φ450"
-  ]
- },
- {
-  "n": 141,
-  "url": "https://www.elecmama.com/quanchai-diesel-generator/20kw-25kva-quanchai-diesel-generator.html",
-  "title": "20kw Quanchai Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [
-   "| Genset Model | 50HZ Quanchai Diesel Generator | 50HZ 1500rpm Water-cooled Quanchai Diesel Engine | 50HZ 400/230V Generator",
-   "| Standby Power | Prime Power | Engine Brand | Engine Model | Rated Output (KW) | Brushless Generator",
-   "| KVA | KW | KVA | KW | Generator Model | Rated Power"
-  ],
-  "rows": [
-   "| YCM8QC-50 | 11 | 9 | 10 | 8 | Quanchai | QC380D | 9-10 | Elecmama-164B | 8.8kw",
-   "| YCM9QC-50 | 12 | 10 | 11 | 9 | Quanchai | QC385D | 10-11 | Elecmama-164B | 8.8kw",
-   "| YCM10QC-50 | 14 | 11 | 13 | 10 | Quanchai | QC480D | 12.5-14 | Elecmama-164C | 10.8kw",
-   "| YCM12QC-50 | 17 | 13 | 15 | 12 | Quanchai | N485D | 15.5-17 | Elecmama-164D | 12.8kw",
-   "| YCM16QC-50 | 22 | 18 | 20 | 16 | Quanchai | QC490D | 20-22 | Elecmama-184E | 18kw",
-   "| YCM20QC-50 | 28 | 22 | 25 | 20 | Quanchai | QC498D | 22.5-25 | Elecmama-184F | 22kw",
-   "| YCM24QC-50 | 33 | 26 | 30 | 24 | Quanchai | QC4102D | 30-33 | Elecmama-184G | 25kw",
-   "| YCM30QC-50 | 41 | 33 | 38 | 30 | Quanchai | QC4105D | 34.5-38 | Elecmama-184H | 30kw"
-  ]
- },
- {
-  "n": 141,
-  "url": "https://www.elecmama.com/quanchai-diesel-generator/20kw-25kva-quanchai-diesel-generator.html",
-  "title": "20kw Quanchai Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [
-   "| Genset Model | 60HZ Quanchai Diesel Generator | 60HZ 1800rpm Water-cooled Quanchai Diesel Engine | 60HZ 440/254V Generator",
-   "| Standby Power | Prime Power | Engine Brand | Engine Model | Rated Output (KW) | Brushless Generator",
-   "| KVA | KW | KVA | KW | Generator Model | Rated Power"
-  ],
-  "rows": [
-   "| YCM8QC-60 | 11 | 9 | 10 | 8 | Quanchai | QC380D | 11-12 | Elecmama-164A | 8.2kw",
-   "| YCM10QC-60 | 14 | 11 | 13 | 10 | Quanchai | QC385D | 12-13.2 | Elecmama-164B | 11kw",
-   "| YCM12QC-60 | 17 | 13 | 15 | 12 | Quanchai | QC480D | 15.5-17 | Elecmama-164C | 13.5kw",
-   "| YCM16QC-60 | 22 | 18 | 20 | 16 | Quanchai | N485D | 18-20 | Elecmama-164D | 16kw",
-   "| YCM20QC-60 | 28 | 22 | 25 | 20 | Quanchai | QC490D | 23.5-26 | Elecmama-184E | 23kw",
-   "| YCM24QC-60 | 33 | 26 | 30 | 24 | Quanchai | QC498D | 27-30 | Elecmama-184F | 27.5kw",
-   "| YCM30QC-60 | 41 | 33 | 38 | 30 | Quanchai | QC4102D | 36-39.6 | Elecmama-184G | 30kw",
-   "| YCM32QC-60 | 44 | 35 | 40 | 32 | Quanchai | QC4105D | 40-45 | Elecmama-184H | 37.5kw"
-  ]
- },
- {
-  "n": 141,
-  "url": "https://www.elecmama.com/quanchai-diesel-generator/20kw-25kva-quanchai-diesel-generator.html",
-  "title": "20kw Quanchai Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [],
-  "rows": [
-   "| Quanchai Diesel Engine Model | QC380D | QC385D | QC480D | N485D",
-   "| Cylinder No. | 3 | 3 | 4 | 4",
-   "| Bore * Stroke (mm) | 80 x 90 | 85 x 90 | 80 x 90 | 85 x 95",
-   "| Displacement (L) | 1.357 | 1.532 | 1.809 | 2.156",
-   "| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20",
-   "| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800",
-   "| Smooth Speed Rate (%) | ≤5% | ≤5% | ≤5% | ≤5%",
-   "| Fuel Consumption Rate（g/kW·h） | ≤255 | ≤255 | ≤245 | ≤240",
-   "| Cylinder Line Type | Wet | Dry | Dry | Wet",
-   "| Diesel Engine Type | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke",
-   "| Cooling Way | Water-Cooled | Water-Cooled | Water-Cooled | Water-Cooled",
-   "| Air Intake Type | Natural aspiration | Natural aspiration | Natural aspiration | Natural aspiration",
-   "| Lubricating Type | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid",
-   "| Flywheel Cover Type | SAE4# | SAE4# | SAE4# | SAE4#",
-   "| Flywheel Type | SAE7.5″ | SAE7.5″ | SAE7.5″ | SAE7.5″",
-   "| Fan Diameter | Φ410 | Φ410 | Φ410 | Φ410",
-   "| Quanchai Diesel Engine Model | QC490D | QC498D | QC4102D | QC4105D",
-   "| Cylinder No. | 4 | 4 | 4 | 4",
-   "| Bore * Stroke (mm) | 90 x 105 | 98 x 105 | 102 x 118 | 105 x 118",
-   "| Displacement (L) | 2.67 | 2.98 | 3.857 | 4.087",
-   "| Standby Power Output (kw) | 22 | 26 | 25 | 30 | 33 | 39.6 | 38 | 45",
-   "| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800",
-   "| Smooth Speed Rate (%) | ≤5% | ≤5% | ≤5% | ≤5%",
-   "| Fuel Consumption Rate（g/kW·h） | ≤235 | ≤235 | ≤230 | ≤230",
-   "| Cylinder Line Type | Wet | Dry | Dry | Dry",
-   "| Diesel Engine Type | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke",
-   "| Cooling Way | Water-Cooled | Water-Cooled | Water-Cooled | Water-Cooled",
-   "| Air Intake Type | Natural aspiration | Natural aspiration | Natural aspiration | Natural aspiration",
-   "| Lubricating Type | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid",
-   "| Flywheel Cover Type | SAE4# | SAE4# | SAE3# | SAE3#",
-   "| Flywheel Type | SAE7.5″ | SAE7.5″ | SAE11.5″ | SAE11.5″",
-   "| Fan Diameter | Φ410 | Φ410 | Φ450 | Φ450"
-  ]
- },
- {
-  "n": 142,
-  "url": "https://www.elecmama.com/quanchai-diesel-generator/8kw-10kva-quanchai-diesel-generator.html",
-  "title": "8kw Quanchai Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [
-   "| Genset Model | 50HZ Quanchai Diesel Generator | 50HZ 1500rpm Water-cooled Quanchai Diesel Engine | 50HZ 400/230V Generator",
-   "| Standby Power | Prime Power | Engine Brand | Engine Model | Rated Output (KW) | Brushless Generator",
-   "| KVA | KW | KVA | KW | Generator Model | Rated Power"
-  ],
-  "rows": [
-   "| YCM8QC-50 | 11 | 9 | 10 | 8 | Quanchai | QC380D | 9-10 | Elecmama-164B | 8.8kw",
-   "| YCM9QC-50 | 12 | 10 | 11 | 9 | Quanchai | QC385D | 10-11 | Elecmama-164B | 8.8kw",
-   "| YCM10QC-50 | 14 | 11 | 13 | 10 | Quanchai | QC480D | 12.5-14 | Elecmama-164C | 10.8kw",
-   "| YCM12QC-50 | 17 | 13 | 15 | 12 | Quanchai | N485D | 15.5-17 | Elecmama-164D | 12.8kw",
-   "| YCM16QC-50 | 22 | 18 | 20 | 16 | Quanchai | QC490D | 20-22 | Elecmama-184E | 18kw",
-   "| YCM20QC-50 | 28 | 22 | 25 | 20 | Quanchai | QC498D | 22.5-25 | Elecmama-184F | 22kw",
-   "| YCM24QC-50 | 33 | 26 | 30 | 24 | Quanchai | QC4102D | 30-33 | Elecmama-184G | 25kw",
-   "| YCM30QC-50 | 41 | 33 | 38 | 30 | Quanchai | QC4105D | 34.5-38 | Elecmama-184H | 30kw"
-  ]
- },
- {
-  "n": 142,
-  "url": "https://www.elecmama.com/quanchai-diesel-generator/8kw-10kva-quanchai-diesel-generator.html",
-  "title": "8kw Quanchai Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [
-   "| Genset Model | 60HZ Quanchai Diesel Generator | 60HZ 1800rpm Water-cooled Quanchai Diesel Engine | 60HZ 440/254V Generator",
-   "| Standby Power | Prime Power | Engine Brand | Engine Model | Rated Output (KW) | Brushless Generator",
-   "| KVA | KW | KVA | KW | Generator Model | Rated Power"
-  ],
-  "rows": [
-   "| YCM8QC-60 | 11 | 9 | 10 | 8 | Quanchai | QC380D | 11-12 | Elecmama-164A | 8.2kw",
-   "| YCM10QC-60 | 14 | 11 | 13 | 10 | Quanchai | QC385D | 12-13.2 | Elecmama-164B | 11kw",
-   "| YCM12QC-60 | 17 | 13 | 15 | 12 | Quanchai | QC480D | 15.5-17 | Elecmama-164C | 13.5kw",
-   "| YCM16QC-60 | 22 | 18 | 20 | 16 | Quanchai | N485D | 18-20 | Elecmama-164D | 16kw",
-   "| YCM20QC-60 | 28 | 22 | 25 | 20 | Quanchai | QC490D | 23.5-26 | Elecmama-184E | 23kw",
-   "| YCM24QC-60 | 33 | 26 | 30 | 24 | Quanchai | QC498D | 27-30 | Elecmama-184F | 27.5kw",
-   "| YCM30QC-60 | 41 | 33 | 38 | 30 | Quanchai | QC4102D | 36-39.6 | Elecmama-184G | 30kw",
-   "| YCM32QC-60 | 44 | 35 | 40 | 32 | Quanchai | QC4105D | 40-45 | Elecmama-184H | 37.5kw"
-  ]
- },
- {
-  "n": 142,
-  "url": "https://www.elecmama.com/quanchai-diesel-generator/8kw-10kva-quanchai-diesel-generator.html",
-  "title": "8kw Quanchai Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
   "rows": [
    "| Quanchai Diesel Engine Model | QC380D | QC385D | QC480D | N485D",
@@ -1716,30 +1086,6 @@
   ]
  },
  {
-  "n": 144,
-  "url": "https://www.elecmama.com/quanchai-diesel-generator/single-phase-8kw-10kva-quanchai-diesel-generator.html",
-  "title": "Single Phase 8kw 10kva Quanchai Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [],
-  "rows": [
-   "| Quanchai Diesel Engine Model | QC380D | QC385D | QC480D | N485D",
-   "| Cylinder No. | 3 | 3 | 4 | 4",
-   "| Bore * Stroke (mm) | 80 x 90 | 85 x 90 | 80 x 90 | 85 x 95",
-   "| Displacement (L) | 1.357 | 1.532 | 1.809 | 2.156",
-   "| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20",
-   "| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800",
-   "| Smooth Speed Rate (%) | ≤5% | ≤5% | ≤5% | ≤5%",
-   "| Fuel Consumption Rate（g/kW·h） | ≤255 | ≤255 | ≤245 | ≤240",
-   "| Cylinder Line Type | Wet | Dry | Dry | Wet",
-   "| Diesel Engine Type | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke | In-Line, Four-Stroke",
-   "| Cooling Way | Water-Cooled | Water-Cooled | Water-Cooled | Water-Cooled",
-   "| Air Intake Type | Natural aspiration | Natural aspiration | Natural aspiration | Natural aspiration",
-   "| Lubricating Type | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid | Pressure, Flying Hybrid",
-   "| Flywheel Cover Type | SAE4# | SAE4# | SAE4# | SAE4#",
-   "| Flywheel Type | SAE7.5″ | SAE7.5″ | SAE7.5″ | SAE7.5″",
-   "| Fan Diameter | Φ410 | Φ410 | Φ410 | Φ410"
-  ]
- },
- {
   "n": 145,
   "url": "https://www.elecmama.com/fawde-diesel-generator/12kw-15kva-faw-diesel-generator.html",
   "title": "12kw 15kva Fawde Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
@@ -1761,43 +1107,6 @@
   "n": 145,
   "url": "https://www.elecmama.com/fawde-diesel-generator/12kw-15kva-faw-diesel-generator.html",
   "title": "12kw 15kva Fawde Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [],
-  "rows": [
-   "| Dry weight of base(kg) | 220 | 220 | 240 | 240",
-   "| Dry weight of Gen Pac(kg) | 240 | 240 | 260 | 280",
-   "| Overall dimension (base)(mm) | 750×555×680 | 750×555×680 | 750×600×735",
-   "| Overall dimension (G.P)(mm) | 920×610×760 | 1120×810×760",
-   "| Fan consumption（kW） | 1.2 | 1.6 | 1.8 | 2",
-   "| 27℃ air consumption（m3/min） | 1.4 | 1.7 | 2.1 | 2.4",
-   "| Heat rejection of exhaust（kW） | 17.2 | 17.4 | 20.6 | 23.1",
-   "| Exhaust gas temperature after turbine（℃） | 550 | 450 | 450 | 450",
-   "| Exhaust gas flow（m3/min） | 4.2 | 4.6 | 5.9 | 6.7",
-   "| Heat rejection from engine（kW） | 1.1 | 1.3 | 1.6 | 1.9",
-   "| Heat rejection of coolant（kW） | 11 | 13.7 | 16.9 | 17.1"
-  ]
- },
- {
-  "n": 146,
-  "url": "https://www.elecmama.com/fawde-diesel-generator/24kw-30kva-faw-diesel-generator-set.html",
-  "title": "24kw 30kva FAW Diesel Generator Set Powered By 4DW93-42D | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [],
-  "rows": [
-   "| Engine model | 4DW81-23D | 4DW91-29D | 4DW92-35D | 4DW93-42D",
-   "| Air intake type | Natural | Natural | Turbocharged | Turbo & intercool",
-   "| Bore × Stroke (mm） | 85×100 | 90×100",
-   "| Displacement (L) | 2.27 | 2.54",
-   "| Rated power (without fan)(kW) | 17 | 21 | 26 | 31",
-   "| Standby power (without fan)(kW) | 19 | 23 | 29 | 34",
-   "| Fuel consumption (g/kWh) | 240 | 240 | 230 | 216",
-   "| Oil consumption (L/h) | 0.05 | 0.05 | 0.04 | 0.04",
-   "| Steady state speed regulation(%) | ≤5 | ≤5 | ≤5 | ≤5",
-   "| Oil capacity including filter(L) | 7.8 | 8 | 8 | 8"
-  ]
- },
- {
-  "n": 146,
-  "url": "https://www.elecmama.com/fawde-diesel-generator/24kw-30kva-faw-diesel-generator-set.html",
-  "title": "24kw 30kva FAW Diesel Generator Set Powered By 4DW93-42D | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
   "rows": [
    "| Dry weight of base(kg) | 220 | 220 | 240 | 240",
@@ -1842,11 +1151,7 @@
    "| Rated power (without fan)(kW) | 33",
    "| Standby power (without fan)(kW) | 36",
    "| Fuel consumption (g/kWh) | 230",
-   "| Alternator 35A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard",
-   "Genset model : YCM30FA",
-   "Genset model : YCM20FA",
-   "Genset model : YCM100FA",
-   "Genset model : YCM40FA"
+   "| Alternator 35A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard"
   ]
  },
  {
@@ -1878,12 +1183,7 @@
    "| Rated power (without fan)(kW) | 48",
    "| Standby power (without fan)(kW) | 53",
    "| Fuel consumption (g/kWh) | 220",
-   "| Alternator 35A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard",
-   "Genset model : YCM50FA",
-   "Genset model : YCM30FA",
-   "Genset model : YCM24FA",
-   "Genset model : YCM80FA",
-   "Genset model : YCM12FA"
+   "| Alternator 35A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard"
   ]
  },
  {
@@ -1915,12 +1215,7 @@
    "| Rated power (without fan)(kW) | 96",
    "| Standby power (without fan)(kW) | 105",
    "| Fuel consumption (g/kWh) | 202",
-   "| Alternator 65A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard",
-   "Genset model : YCM16FA",
-   "Genset model : YCM68FA",
-   "Power output : 12kw to 300kw",
-   "Genset model : YCM100FA",
-   "Genset model : YCM50FA"
+   "| Alternator 65A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard"
   ]
  },
  {
@@ -1952,11 +1247,7 @@
    "| Rated power (without fan)(kW) | 57",
    "| Standby power (without fan)(kW) | 63",
    "| Fuel consumption (g/kWh) | 220",
-   "| Alternator 35A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard",
-   "Genset model : YCM30FA",
-   "Genset model : YCM12FA",
-   "Genset model : YCM24FA",
-   "Genset model : YCM40FA"
+   "| Alternator 35A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard"
   ]
  },
  {
@@ -1988,49 +1279,7 @@
    "| Rated power (without fan)(kW) | 48",
    "| Standby power (without fan)(kW) | 53",
    "| Fuel consumption (g/kWh) | 215",
-   "| Alternator 35A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard",
-   "Genset model : YCM24FA",
-   "Genset model : YCM30FA",
-   "Genset model : YCM16FA",
-   "Power output : 12kw to 300kw",
-   "Genset model : YCM12FA"
-  ]
- },
- {
-  "n": 152,
-  "url": "https://www.elecmama.com/fawde-diesel-generator/16kw-20kva-faw-diesel-generator.html",
-  "title": "16kw 20kva Fawde Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [],
-  "rows": [
-   "| Engine model | 4DW81-23D | 4DW91-29D | 4DW92-35D | 4DW93-42D",
-   "| Air intake type | Natural | Natural | Turbocharged | Turbo & intercool",
-   "| Bore × Stroke (mm） | 85×100 | 90×100",
-   "| Displacement (L) | 2.27 | 2.54",
-   "| Rated power (without fan)(kW) | 17 | 21 | 26 | 31",
-   "| Standby power (without fan)(kW) | 19 | 23 | 29 | 34",
-   "| Fuel consumption (g/kWh) | 240 | 240 | 230 | 216",
-   "| Oil consumption (L/h) | 0.05 | 0.05 | 0.04 | 0.04",
-   "| Steady state speed regulation(%) | ≤5 | ≤5 | ≤5 | ≤5",
-   "| Oil capacity including filter(L) | 7.8 | 8 | 8 | 8"
-  ]
- },
- {
-  "n": 152,
-  "url": "https://www.elecmama.com/fawde-diesel-generator/16kw-20kva-faw-diesel-generator.html",
-  "title": "16kw 20kva Fawde Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [],
-  "rows": [
-   "| Dry weight of base(kg) | 220 | 220 | 240 | 240",
-   "| Dry weight of Gen Pac(kg) | 240 | 240 | 260 | 280",
-   "| Overall dimension (base)(mm) | 750×555×680 | 750×555×680 | 750×600×735",
-   "| Overall dimension (G.P)(mm) | 920×610×760 | 1120×810×760",
-   "| Fan consumption（kW） | 1.2 | 1.6 | 1.8 | 2",
-   "| 27℃ air consumption（m3/min） | 1.4 | 1.7 | 2.1 | 2.4",
-   "| Heat rejection of exhaust（kW） | 17.2 | 17.4 | 20.6 | 23.1",
-   "| Exhaust gas temperature after turbine（℃） | 550 | 450 | 450 | 450",
-   "| Exhaust gas flow（m3/min） | 4.2 | 4.6 | 5.9 | 6.7",
-   "| Heat rejection from engine（kW） | 1.1 | 1.3 | 1.6 | 1.9",
-   "| Heat rejection of coolant（kW） | 11 | 13.7 | 16.9 | 17.1"
+   "| Alternator 35A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard"
   ]
  },
  {
@@ -2062,49 +1311,7 @@
    "| Rated power (without fan)(kW) | 65",
    "| Standby power (without fan)(kW) | 72",
    "| Fuel consumption (g/kWh) | 215",
-   "| Alternator 65A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard",
-   "Genset model : YCM30FA",
-   "Genset model : YCM24FA",
-   "Genset model : YCM80FA",
-   "Genset model : YCM20FA",
-   "Genset model : YCM40FA"
-  ]
- },
- {
-  "n": 154,
-  "url": "https://www.elecmama.com/fawde-diesel-generator/20kw-25kva-faw-diesel-generator.html",
-  "title": "20kw 25kva Fawde Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [],
-  "rows": [
-   "| Engine model | 4DW81-23D | 4DW91-29D | 4DW92-35D | 4DW93-42D",
-   "| Air intake type | Natural | Natural | Turbocharged | Turbo & intercool",
-   "| Bore × Stroke (mm） | 85×100 | 90×100",
-   "| Displacement (L) | 2.27 | 2.54",
-   "| Rated power (without fan)(kW) | 17 | 21 | 26 | 31",
-   "| Standby power (without fan)(kW) | 19 | 23 | 29 | 34",
-   "| Fuel consumption (g/kWh) | 240 | 240 | 230 | 216",
-   "| Oil consumption (L/h) | 0.05 | 0.05 | 0.04 | 0.04",
-   "| Steady state speed regulation(%) | ≤5 | ≤5 | ≤5 | ≤5",
-   "| Oil capacity including filter(L) | 7.8 | 8 | 8 | 8"
-  ]
- },
- {
-  "n": 154,
-  "url": "https://www.elecmama.com/fawde-diesel-generator/20kw-25kva-faw-diesel-generator.html",
-  "title": "20kw 25kva Fawde Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
-  "header": [],
-  "rows": [
-   "| Dry weight of base(kg) | 220 | 220 | 240 | 240",
-   "| Dry weight of Gen Pac(kg) | 240 | 240 | 260 | 280",
-   "| Overall dimension (base)(mm) | 750×555×680 | 750×555×680 | 750×600×735",
-   "| Overall dimension (G.P)(mm) | 920×610×760 | 1120×810×760",
-   "| Fan consumption（kW） | 1.2 | 1.6 | 1.8 | 2",
-   "| 27℃ air consumption（m3/min） | 1.4 | 1.7 | 2.1 | 2.4",
-   "| Heat rejection of exhaust（kW） | 17.2 | 17.4 | 20.6 | 23.1",
-   "| Exhaust gas temperature after turbine（℃） | 550 | 450 | 450 | 450",
-   "| Exhaust gas flow（m3/min） | 4.2 | 4.6 | 5.9 | 6.7",
-   "| Heat rejection from engine（kW） | 1.1 | 1.3 | 1.6 | 1.9",
-   "| Heat rejection of coolant（kW） | 11 | 13.7 | 16.9 | 17.1"
+   "| Alternator 65A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard"
   ]
  },
  {
@@ -2136,12 +1343,7 @@
    "| Rated power (without fan)(kW) | 29",
    "| Standby power (without fan)(kW) | 32",
    "| Fuel consumption (g/kWh) | 230",
-   "| Alternator 500W 14V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard",
-   "Genset model : YCM20FA",
-   "Genset model : YCM12FA",
-   "Genset model : YCM100FA",
-   "Genset model : YCM50FA",
-   "Genset model : YCM40FA"
+   "| Alternator 500W 14V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard"
   ]
  },
  {
@@ -2173,12 +1375,7 @@
    "| Rated power (without fan)(kW) | 125",
    "| Standby power (without fan)(kW) | 138",
    "| Fuel consumption (g/kWh) | 202",
-   "| Alternator 65A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard",
-   "Genset model : YCM40FA",
-   "Genset model : YCM80FA",
-   "Genset model : YCM24FA",
-   "Genset model : YCM55FA",
-   "Genset model : YCM50FA"
+   "| Alternator 65A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard"
   ]
  },
  {
@@ -2210,12 +1407,7 @@
    "| Rated power (without fan)(kW) | 37",
    "| Standby power (without fan)(kW) | 41",
    "| Fuel consumption (g/kWh) | 220",
-   "| Alternator 35A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard",
-   "Genset model : YCM68FA",
-   "Genset model : YCM50FA",
-   "Genset model : YCM16FA",
-   "Genset model : YCM100FA",
-   "Genset model : YCM20FA"
+   "| Alternator 35A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard"
   ]
  },
  {
@@ -2247,11 +1439,7 @@
    "| Rated power (without fan)(kW) | 84",
    "| Standby power (without fan)(kW) | 92",
    "| Fuel consumption (g/kWh) | 205",
-   "| Alternator 65A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard",
-   "Genset model : YCM20FA",
-   "Genset model : YCM30FA",
-   "Genset model : YCM50FA",
-   "Genset model : YCM24FA"
+   "| Alternator 65A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard"
   ]
  },
  {
@@ -2283,10 +1471,7 @@
    "| Rated power (without fan)(kW) | 39",
    "| Standby power (without fan)(kW) | 43",
    "| Fuel consumption (g/kWh) | 230",
-   "| Alternator 35A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard",
-   "Genset model : YCM40FA",
-   "Genset model : YCM80FA",
-   "Genset model : YCM24FA"
+   "| Alternator 35A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard"
   ]
  },
  {
@@ -2318,11 +1503,7 @@
    "| Rated power (without fan)(kW) | 332",
    "| Standby power (without fan)(kW) | 365",
    "| Fuel consumption (g/kWh) | 191",
-   "| Alternator 75A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard",
-   "Genset model : YCM55FA",
-   "Genset model : YCM24FA",
-   "Power output : 12kw to 300kw",
-   "Genset model : YCM80FA"
+   "| Alternator 75A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard"
   ]
  },
  {
@@ -2354,11 +1535,7 @@
    "| Rated power (without fan)(kW) | 332",
    "| Standby power (without fan)(kW) | 365",
    "| Fuel consumption (g/kWh) | 195",
-   "| Alternator 75A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard",
-   "Genset model : YCM40FA",
-   "Genset model : YCM20FA",
-   "Genset model : YCM50FA",
-   "Genset model : YCM24FA"
+   "| Alternator 75A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard"
   ]
  },
  {
@@ -2390,11 +1567,7 @@
    "| Rated power (without fan)(kW) | 300",
    "| Standby power (without fan)(kW) | 330",
    "| Fuel consumption (g/kWh) | 189",
-   "| Alternator 75A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard",
-   "Genset model : YCM40FA",
-   "Genset model : YCM30FA",
-   "Genset model : YCM24FA",
-   "Genset model : YCM80FA"
+   "| Alternator 75A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard"
   ]
  },
  {
@@ -2426,11 +1599,7 @@
    "| Rated power (without fan)(kW) | 300",
    "| Standby power (without fan)(kW) | 330",
    "| Fuel consumption (g/kWh) | 195",
-   "| Alternator 75A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard",
-   "Genset model : YCM12FA",
-   "Genset model : YCM40FA",
-   "Power output : 12kw to 300kw",
-   "Genset model : YCM24FA"
+   "| Alternator 75A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard"
   ]
  },
  {
@@ -2462,11 +1631,7 @@
    "| Rated power (without fan)(kW) | 287",
    "| Standby power (without fan)(kW) | 316",
    "| Fuel consumption (g/kWh) | 189",
-   "| Alternator 75A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard",
-   "Genset model : YCM30FA",
-   "Genset model : YCM55FA",
-   "Genset model : YCM80FA",
-   "Genset model : YCM50FA"
+   "| Alternator 75A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard"
   ]
  },
  {
@@ -2498,11 +1663,7 @@
    "| Rated power (without fan)(kW) | 287",
    "| Standby power (without fan)(kW) | 316",
    "| Fuel consumption (g/kWh) | 195",
-   "| Alternator 75A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard",
-   "Genset model : YCM24FA",
-   "Genset model : YCM55FA",
-   "Genset model : YCM50FA",
-   "Genset model : YCM40FA"
+   "| Alternator 75A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard"
   ]
  },
  {
@@ -2534,12 +1695,7 @@
    "| Rated power (without fan)(kW) | 227",
    "| Standby power (without fan)(kW) | 251",
    "| Fuel consumption (g/kWh) | 195",
-   "| Alternator 75A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard",
-   "Genset model : YCM12FA",
-   "Genset model : YCM55FA",
-   "Genset model : YCM68FA",
-   "Genset model : YCM80FA",
-   "Power output : 12kw to 300kw"
+   "| Alternator 75A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard"
   ]
  },
  {
@@ -2571,11 +1727,7 @@
    "| Rated power (without fan)(kW) | 205",
    "| Standby power (without fan)(kW) | 226",
    "| Fuel consumption (g/kWh) | 195",
-   "| Alternator 75A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard",
-   "Genset model : YCM24FA",
-   "Genset model : YCM68FA",
-   "Genset model : YCM30FA",
-   "Power output : 12kw to 300kw"
+   "| Alternator 75A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard"
   ]
  },
  {
@@ -2607,11 +1759,7 @@
    "| Rated power (without fan)(kW) | 176",
    "| Standby power (without fan)(kW) | 194",
    "| Fuel consumption (g/kWh) | 196",
-   "| Alternator 75A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard",
-   "Genset model : YCM20FA",
-   "Genset model : YCM40FA",
-   "Genset model : YCM30FA",
-   "Genset model : YCM50FA"
+   "| Alternator 75A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard"
   ]
  },
  {
@@ -2643,11 +1791,7 @@
    "| Rated power (without fan)(kW) | 140",
    "| Standby power (without fan)(kW) | 154",
    "| Fuel consumption (g/kWh) | 200",
-   "| Alternator 65A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard",
-   "Genset model : YCM55FA",
-   "Genset model : YCM30FA",
-   "Genset model : YCM20FA",
-   "Genset model : YCM24FA"
+   "| Alternator 65A 28V | Cooling system: Radiator, Connecting pipes, Fan guard, Belt guard"
   ]
  },
  {
@@ -3107,7 +2251,7 @@
   ]
  },
  {
-  "n": 184,
+  "n": 185,
   "url": "https://www.elecmama.com/yangdong-diesel-engine/yd385d-yangdong-diesel-engine-for-genset.html",
   "title": "YD385D Yangdong Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3123,7 +2267,7 @@
   ]
  },
  {
-  "n": 185,
+  "n": 186,
   "url": "https://www.elecmama.com/quanchai-diesel-engine/qc4102d-quanchai-diesel-engine-for-genset.html",
   "title": "QC4102D Quanchai Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3133,7 +2277,7 @@
   ]
  },
  {
-  "n": 186,
+  "n": 187,
   "url": "https://www.elecmama.com/yangdong-diesel-generator/single-phase-10kw-yangdong-diesel-generator.html",
   "title": "Single Phase 10kw Yangdong Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3161,7 +2305,7 @@
   ]
  },
  {
-  "n": 187,
+  "n": 188,
   "url": "https://www.elecmama.com/faw-diesel-engine/fawde-diesel-engine-for-genset.html",
   "title": "Fawde Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3194,7 +2338,7 @@
   ]
  },
  {
-  "n": 187,
+  "n": 188,
   "url": "https://www.elecmama.com/faw-diesel-engine/fawde-diesel-engine-for-genset.html",
   "title": "Fawde Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -3231,7 +2375,7 @@
   ]
  },
  {
-  "n": 188,
+  "n": 190,
   "url": "https://www.elecmama.com/yangdong-diesel-engine/yd480d-yangdong-diesel-engine-for-genset.html",
   "title": "YD480D Yangdong Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3247,7 +2391,7 @@
   ]
  },
  {
-  "n": 189,
+  "n": 191,
   "url": "https://www.elecmama.com/quanchai-diesel-engine/qc4105d-quanchai-diesel-engine-for-genset.html",
   "title": "QC4105D Quanchai Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3257,7 +2401,7 @@
   ]
  },
  {
-  "n": 190,
+  "n": 192,
   "url": "https://www.elecmama.com/yangdong-diesel-generator/single-phase-20kw-yangdong-diesel-generator.html",
   "title": "Single Phase 20kw Yangdong Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3285,7 +2429,7 @@
   ]
  },
  {
-  "n": 191,
+  "n": 194,
   "url": "https://www.elecmama.com/yangdong-diesel-engine/yd4kd-yangdong-diesel-engine-for-genset.html",
   "title": "YD4KD Yangdong Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3301,7 +2445,7 @@
   ]
  },
  {
-  "n": 192,
+  "n": 196,
   "url": "https://www.elecmama.com/faw-diesel-engine/faw-4dw81-23d-diesel-engine-for-genset.html",
   "title": "FAW 4DW81-23D Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3319,7 +2463,7 @@
   ]
  },
  {
-  "n": 192,
+  "n": 196,
   "url": "https://www.elecmama.com/faw-diesel-engine/faw-4dw81-23d-diesel-engine-for-genset.html",
   "title": "FAW 4DW81-23D Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3338,7 +2482,7 @@
   ]
  },
  {
-  "n": 193,
+  "n": 197,
   "url": "https://www.elecmama.com/yangdong-diesel-engine/y490d-yangdong-diesel-engine-for-genset.html",
   "title": "Y490D Yangdong Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3354,7 +2498,7 @@
   ]
  },
  {
-  "n": 194,
+  "n": 200,
   "url": "https://www.elecmama.com/yangdong-diesel-engine/y495d-yangdong-diesel-engine-for-genset.html",
   "title": "Y495D Yangdong Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3370,7 +2514,7 @@
   ]
  },
  {
-  "n": 195,
+  "n": 203,
   "url": "https://www.elecmama.com/yangdong-diesel-engine/y4100d-yangdong-diesel-engine-for-genset.html",
   "title": "Y4100D Yangdong Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3386,7 +2530,7 @@
   ]
  },
  {
-  "n": 196,
+  "n": 205,
   "url": "https://www.elecmama.com/marathon-generator/marathon-marine-generator.html",
   "title": "Marathon Marine Brushless Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -3433,7 +2577,7 @@
   ]
  },
  {
-  "n": 197,
+  "n": 206,
   "url": "https://www.elecmama.com/faw-diesel-engine/faw-4dw92-39d-hms20w-diesel-engine.html",
   "title": "FAW 4DW92-39D-HMS20W Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3451,7 +2595,7 @@
   ]
  },
  {
-  "n": 198,
+  "n": 207,
   "url": "https://www.elecmama.com/yangdong-diesel-engine/y4102d-yangdong-diesel-engine-for-genset.html",
   "title": "Y4102D Yangdong Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3467,7 +2611,7 @@
   ]
  },
  {
-  "n": 199,
+  "n": 210,
   "url": "https://www.elecmama.com/yangdong-diesel-engine/y4105d-yangdong-diesel-engine-for-genset.html",
   "title": "Y4105D Yangdong Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3483,7 +2627,7 @@
   ]
  },
  {
-  "n": 200,
+  "n": 212,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-yuchai/24kw-yuchai-marine-diesel-generator.html",
   "title": "24kw Yuchai Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -3508,7 +2652,7 @@
   ]
  },
  {
-  "n": 201,
+  "n": 213,
   "url": "https://www.elecmama.com/faw-diesel-engine/faw-4dx21-45d-diesel-engine-for-genset.html",
   "title": "FAW 4DX21-45D Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3524,7 +2668,7 @@
   ]
  },
  {
-  "n": 201,
+  "n": 213,
   "url": "https://www.elecmama.com/faw-diesel-engine/faw-4dx21-45d-diesel-engine-for-genset.html",
   "title": "FAW 4DX21-45D Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3543,7 +2687,7 @@
   ]
  },
  {
-  "n": 202,
+  "n": 214,
   "url": "https://www.elecmama.com/yangdong-diesel-engine/y4102zld-yangdong-diesel-engine-for-genset.html",
   "title": "Y4102ZLD Yangdong Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3559,7 +2703,7 @@
   ]
  },
  {
-  "n": 203,
+  "n": 216,
   "url": "https://www.elecmama.com/faw-diesel-engine/faw-4dx21-53d-hms20w-diesel-engine.html",
   "title": "FAW 4DX21-53D-HMS20W Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3577,7 +2721,7 @@
   ]
  },
  {
-  "n": 204,
+  "n": 217,
   "url": "https://www.elecmama.com/yangdong-diesel-engine/y4105zld-yangdong-diesel-engine-for-genset.html",
   "title": "Y4105ZLD Yangdong Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3593,7 +2737,7 @@
   ]
  },
  {
-  "n": 205,
+  "n": 221,
   "url": "https://www.elecmama.com/yangdong-diesel-engine/yd4ezld-yangdong-diesel-engine-for-genset.html",
   "title": "YD4EZLD Yangdong Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3609,7 +2753,7 @@
   ]
  },
  {
-  "n": 206,
+  "n": 223,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-yuchai/30kw-38kva-yuchai-marine-diesel-generator.html",
   "title": "30kw 38kva Yuchai Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -3634,7 +2778,7 @@
   ]
  },
  {
-  "n": 207,
+  "n": 224,
   "url": "https://www.elecmama.com/faw-diesel-engine/faw-4dx22-65d-hms20w-diesel-engine.html",
   "title": "FAW 4DX22-65D-HMS20W Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3652,7 +2796,7 @@
   ]
  },
  {
-  "n": 208,
+  "n": 225,
   "url": "https://www.elecmama.com/yangdong-diesel-engine/y4110zld-yangdong-diesel-engine-for-genset.html",
   "title": "Y4110ZLD Yangdong Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3668,7 +2812,7 @@
   ]
  },
  {
-  "n": 209,
+  "n": 227,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-yuchai/40kw-50kva-yuchai-marine-diesel-generator.html",
   "title": "40kw 50kva Yuchai Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -3693,7 +2837,7 @@
   ]
  },
  {
-  "n": 210,
+  "n": 229,
   "url": "https://www.elecmama.com/yangdong-diesel-engine/yangdong-diesel-engines-for-genset.html",
   "title": "Yangdong Diesel Engines For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3715,7 +2859,7 @@
   ]
  },
  {
-  "n": 211,
+  "n": 231,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-yuchai/50kw-60kva-yuchai-marine-diesel-generator.html",
   "title": "50kw 60kva Yuchai Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -3740,7 +2884,7 @@
   ]
  },
  {
-  "n": 212,
+  "n": 232,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-weichai/12kw-weichai-marine-diesel-generator.html",
   "title": "12kw Weichai Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -3765,7 +2909,7 @@
   ]
  },
  {
-  "n": 213,
+  "n": 233,
   "url": "https://www.elecmama.com/faw-diesel-engine/faw-4dx23-78d-hms20w-diesel-engine.html",
   "title": "FAW 4DX23-78D-HMS20W Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3783,7 +2927,7 @@
   ]
  },
  {
-  "n": 214,
+  "n": 234,
   "url": "https://www.elecmama.com/yangdong-diesel-engine/yd480de-yangdong-diesel-engine-for-genset.html",
   "title": "YD480DE Yangdong Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3799,7 +2943,7 @@
   ]
  },
  {
-  "n": 215,
+  "n": 235,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-yuchai/64kw-80kva-yuchai-marine-diesel-generator.html",
   "title": "64kw 80kva Yuchai Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -3824,7 +2968,7 @@
   ]
  },
  {
-  "n": 216,
+  "n": 237,
   "url": "https://www.elecmama.com/faw-diesel-engine/faw-4110-125z-09d-diesel-engine-for-genset.html",
   "title": "FAW 4110/125Z-09D Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -3846,7 +2990,7 @@
   ]
  },
  {
-  "n": 216,
+  "n": 237,
   "url": "https://www.elecmama.com/faw-diesel-engine/faw-4110-125z-09d-diesel-engine-for-genset.html",
   "title": "FAW 4110/125Z-09D Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3862,7 +3006,7 @@
   ]
  },
  {
-  "n": 217,
+  "n": 238,
   "url": "https://www.elecmama.com/yangdong-diesel-engine/ynd485de-yangdong-diesel-engine-for-genset.html",
   "title": "YND485DE Yangdong Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3878,7 +3022,19 @@
   ]
  },
  {
-  "n": 219,
+  "n": 239,
+  "url": "https://www.elecmama.com/quanchai-diesel-engine/quanchai-qc380q-diesel-engine.html",
+  "title": "Quanchai QC380Q Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
+  "header": [],
+  "rows": [
+   "Engine model : QC4102D",
+   "Rated power ( KW/rpm ) : 33/1500 39.6/1800",
+   "Engine model : QC480D",
+   "Rated power ( KW/rpm ) : 14/1500 17/1800"
+  ]
+ },
+ {
+  "n": 240,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-yuchai/90kw-110kva-yuchai-marine-diesel-generator.html",
   "title": "90kw 110kva Yuchai Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -3903,7 +3059,7 @@
   ]
  },
  {
-  "n": 220,
+  "n": 241,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-weichai/16kw-weichai-marine-diesel-generator.html",
   "title": "16kw Weichai Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -3928,7 +3084,7 @@
   ]
  },
  {
-  "n": 221,
+  "n": 243,
   "url": "https://www.elecmama.com/yangdong-diesel-engine/ynd490de-yangdong-diesel-engine-for-genset.html",
   "title": "YND490DE Yangdong Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -3944,7 +3100,20 @@
   ]
  },
  {
-  "n": 223,
+  "n": 244,
+  "url": "https://www.elecmama.com/quanchai-diesel-engine/quanchai-qc385q-diesel-engine.html",
+  "title": "Quanchai QC385Q Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
+  "header": [],
+  "rows": [
+   "Frequency : 50Hz or 60Hz",
+   "Engine model : QC490D",
+   "Rated power ( KW/rpm ) : 22/1500 26/1800",
+   "Engine model : QC380D",
+   "Rated power ( KW/rpm ) : 10/1500 12/1800"
+  ]
+ },
+ {
+  "n": 245,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-yuchai/100kw-125kva-yuchai-marine-diesel-generator.html",
   "title": "100kw 125kva Yuchai Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -3969,7 +3138,7 @@
   ]
  },
  {
-  "n": 224,
+  "n": 247,
   "url": "https://www.elecmama.com/faw-diesel-engine/faw-ca6df2d-14d-diesel-engine-for-genset.html",
   "title": "FAW CA6DF2D-14D Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -3991,7 +3160,7 @@
   ]
  },
  {
-  "n": 224,
+  "n": 247,
   "url": "https://www.elecmama.com/faw-diesel-engine/faw-ca6df2d-14d-diesel-engine-for-genset.html",
   "title": "FAW CA6DF2D-14D Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4007,7 +3176,20 @@
   ]
  },
  {
-  "n": 226,
+  "n": 249,
+  "url": "https://www.elecmama.com/quanchai-diesel-engine/quanchai-qc480q-diesel-engine.html",
+  "title": "Quanchai QC480Q Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
+  "header": [],
+  "rows": [
+   "Frequency : 50Hz or 60Hz",
+   "Engine model : QC4102D",
+   "Rated power ( KW/rpm ) : 33/1500 39.6/1800",
+   "Engine model : QC385D",
+   "Rated power ( KW/rpm ) : 11/1500 13/1800"
+  ]
+ },
+ {
+  "n": 250,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-yuchai/120kw-150kva-yuchai-marine-diesel-generator.html",
   "title": "120kw 150kva Yuchai Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -4032,7 +3214,7 @@
   ]
  },
  {
-  "n": 227,
+  "n": 251,
   "url": "https://www.elecmama.com/products.html",
   "title": "Products | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4068,7 +3250,7 @@
   ]
  },
  {
-  "n": 228,
+  "n": 252,
   "url": "https://www.elecmama.com/yunnei-engine-starter/qdj2519b-p-starter-for-yunnei-engine.html",
   "title": "QDJ2519B-P Starter For Yunnei Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4078,7 +3260,7 @@
   ]
  },
  {
-  "n": 229,
+  "n": 253,
   "url": "https://www.elecmama.com/yunnei-engine-starter/qdj2658-p-starter-for-yunnei-engine.html",
   "title": "QDJ2658-P Starter For Yunnei Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4088,7 +3270,7 @@
   ]
  },
  {
-  "n": 230,
+  "n": 254,
   "url": "https://www.elecmama.com/yunnei-engine-starter/qdj1409e-p-starter-for-yunnei-engine.html",
   "title": "QDJ1409E-P Starter For Yunnei Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4098,7 +3280,7 @@
   ]
  },
  {
-  "n": 231,
+  "n": 255,
   "url": "https://www.elecmama.com/yunnei-engine-starter/qdj2519h-p-starter-for-yunnei-engine.html",
   "title": "QDJ2519H-P Starter For Yunnei Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4108,7 +3290,7 @@
   ]
  },
  {
-  "n": 232,
+  "n": 256,
   "url": "https://www.elecmama.com/yunnei-engine-starter/qdj2508-l-starter-for-yunnei-engine.html",
   "title": "QDJ2508-L Starter For Yunnei Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4118,7 +3300,7 @@
   ]
  },
  {
-  "n": 233,
+  "n": 257,
   "url": "https://www.elecmama.com/yunnei-engine-starter/qdj2519-l-starter-for-yunnei-engine.html",
   "title": "QDJ2519-L Starter For Yunnei Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4128,7 +3310,7 @@
   ]
  },
  {
-  "n": 234,
+  "n": 258,
   "url": "https://www.elecmama.com/yunnei-engine-starter/qdj2519j-starter-for-yunnei-engine.html",
   "title": "QDJ2519J Starter For Yunnei Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4138,7 +3320,22 @@
   ]
  },
  {
-  "n": 236,
+  "n": 261,
+  "url": "https://www.elecmama.com/quanchai-diesel-engine/quanchai-n485qa-diesel-engine.html",
+  "title": "Quanchai N485QA Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
+  "header": [],
+  "rows": [
+   "Engine model : QC380D",
+   "Rated power ( KW/rpm ) : 10/1500 12/1800",
+   "Engine model : QC4105D",
+   "Rated power ( KW/rpm ) : 38/1500 45/1800",
+   "Engine model : QC385BT",
+   "Rated output : 18.8 KW",
+   "Engine speed : 2350 rpm"
+  ]
+ },
+ {
+  "n": 262,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-yuchai/150kw-180kva-yuchai-marine-diesel-generator.html",
   "title": "150kw 180kva Yuchai Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -4163,7 +3360,19 @@
   ]
  },
  {
-  "n": 238,
+  "n": 266,
+  "url": "https://www.elecmama.com/quanchai-diesel-engine/quanchai-qc490q-diesel-engine.html",
+  "title": "Quanchai QC490Q Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
+  "header": [],
+  "rows": [
+   "Engine model : QC490D",
+   "Rated power ( KW/rpm ) : 22/1500 26/1800",
+   "Engine model : QC480D",
+   "Rated power ( KW/rpm ) : 14/1500 17/1800"
+  ]
+ },
+ {
+  "n": 267,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-yuchai/160kw-200kva-yuchai-marine-diesel-generator.html",
   "title": "160kw 200kva Yuchai Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -4188,7 +3397,7 @@
   ]
  },
  {
-  "n": 239,
+  "n": 268,
   "url": "https://www.elecmama.com/faw-diesel-engine/faw-ca6dl1-24d-diesel-engine-for-genset.html",
   "title": "FAW CA6DL1-24D Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -4209,7 +3418,7 @@
   ]
  },
  {
-  "n": 239,
+  "n": 268,
   "url": "https://www.elecmama.com/faw-diesel-engine/faw-ca6dl1-24d-diesel-engine-for-genset.html",
   "title": "FAW CA6DL1-24D Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4226,7 +3435,7 @@
   ]
  },
  {
-  "n": 240,
+  "n": 271,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-yuchai/180kw-225kva-yuchai-marine-diesel-generator.html",
   "title": "180kw 225kva Yuchai Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -4251,7 +3460,7 @@
   ]
  },
  {
-  "n": 241,
+  "n": 275,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-yuchai/200kw-250kva-yuchai-marine-diesel-generator.html",
   "title": "200kw 250kva Yuchai Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -4276,7 +3485,7 @@
   ]
  },
  {
-  "n": 242,
+  "n": 277,
   "url": "https://www.elecmama.com/yd380d-yangdong-engine-parts/yangdong-yd380d-fuel-injector.html",
   "title": "Yangdong YD380D Fuel Injector | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4298,7 +3507,7 @@
   ]
  },
  {
-  "n": 243,
+  "n": 279,
   "url": "https://www.elecmama.com/yangdong-diesel-engine/yangdong-natural-gas-engine-for-genset.html",
   "title": "Yangdong Natural Gas Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -4324,7 +3533,7 @@
   ]
  },
  {
-  "n": 244,
+  "n": 280,
   "url": "https://www.elecmama.com/faw-diesel-engine/faw-ca6dm2j-39d-diesel-engine-for-genset.html",
   "title": "FAW CA6DM2J-39D Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -4346,7 +3555,7 @@
   ]
  },
  {
-  "n": 244,
+  "n": 280,
   "url": "https://www.elecmama.com/faw-diesel-engine/faw-ca6dm2j-39d-diesel-engine-for-genset.html",
   "title": "FAW CA6DM2J-39D Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4360,7 +3569,7 @@
   ]
  },
  {
-  "n": 245,
+  "n": 282,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-yuchai/yuchai-marine-diesel-generators.html",
   "title": "Yuchai Marine Diesel Generators | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -4392,7 +3601,7 @@
   ]
  },
  {
-  "n": 245,
+  "n": 282,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-yuchai/yuchai-marine-diesel-generators.html",
   "title": "Yuchai Marine Diesel Generators | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -4418,7 +3627,7 @@
   ]
  },
  {
-  "n": 246,
+  "n": 284,
   "url": "https://www.elecmama.com/ysd490d-yangdong-engine-parts/yangdong-ysd490d-alternator-jf11a.html",
   "title": "Yangdong YSD490D Alternator JF11A | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -4441,7 +3650,7 @@
   ]
  },
  {
-  "n": 247,
+  "n": 286,
   "url": "https://www.elecmama.com/faw-diesel-engine/faw-ca6dn1j-45d-diesel-engine-for-genset.html",
   "title": "FAW CA6DN1J-45D Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -4464,7 +3673,7 @@
   ]
  },
  {
-  "n": 248,
+  "n": 288,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-weichai/weichai-marine-diesel-generators.html",
   "title": "Weichai Marine Diesel Generators | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -4495,7 +3704,7 @@
   ]
  },
  {
-  "n": 248,
+  "n": 288,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-weichai/weichai-marine-diesel-generators.html",
   "title": "Weichai Marine Diesel Generators | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -4519,7 +3728,7 @@
   ]
  },
  {
-  "n": 249,
+  "n": 289,
   "url": "https://www.elecmama.com/changchai-diesel-engine/cz380q-changchai-diesel-engine-for-genset.html",
   "title": "CZ380Q Changchai Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4541,7 +3750,7 @@
   ]
  },
  {
-  "n": 250,
+  "n": 290,
   "url": "https://www.elecmama.com/changchai-diesel-engine/zn385q-changchai-diesel-engine-for-genset.html",
   "title": "ZN385Q Changchai Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4563,7 +3772,7 @@
   ]
  },
  {
-  "n": 251,
+  "n": 291,
   "url": "https://www.elecmama.com/changchai-diesel-engine/cz480q-changchai-diesel-engine-for-genset.html",
   "title": "CZ480Q Changchai Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4585,7 +3794,7 @@
   ]
  },
  {
-  "n": 252,
+  "n": 292,
   "url": "https://www.elecmama.com/changchai-diesel-engine/zn485q-changchai-diesel-engine-for-genset.html",
   "title": "ZN485Q Changchai Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4607,7 +3816,7 @@
   ]
  },
  {
-  "n": 253,
+  "n": 293,
   "url": "https://www.elecmama.com/changchai-diesel-engine/zn490b-changchai-diesel-engine-for-genset.html",
   "title": "ZN490B Changchai Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4629,7 +3838,7 @@
   ]
  },
  {
-  "n": 254,
+  "n": 294,
   "url": "https://www.elecmama.com/lovol-diesel-generator/lovol-diesel-generators.html",
   "title": "Lovol Diesel Generators Supplier | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -4661,7 +3870,7 @@
   ]
  },
  {
-  "n": 255,
+  "n": 295,
   "url": "https://www.elecmama.com/changchai-diesel-engine/4l68-changchai-diesel-engine-for-genset.html",
   "title": "4L68 Changchai Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4683,7 +3892,7 @@
   ]
  },
  {
-  "n": 256,
+  "n": 296,
   "url": "https://www.elecmama.com/changchai-diesel-engine/4l88-changchai-diesel-engine-for-genset.html",
   "title": "4L88 Changchai Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4705,7 +3914,7 @@
   ]
  },
  {
-  "n": 257,
+  "n": 297,
   "url": "https://www.elecmama.com/changchai-diesel-engine/4g33-changchai-diesel-engine-for-genset.html",
   "title": "4G33 Changchai Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4727,7 +3936,7 @@
   ]
  },
  {
-  "n": 258,
+  "n": 299,
   "url": "https://www.elecmama.com/changchai-diesel-engine/4g33tc-changchai-diesel-engine-for-genset.html",
   "title": "4G33TC Changchai Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4745,11 +3954,12 @@
    "| Rated Speed | 1500rpm | 1800rpm | 1500rpm | 1500rpm | 1500rpm",
    "| Bore x Stroke | 95 x 100 | 95 x 100 | 95 x 115 | 95 x 115",
    "| Displacement | 2.834 L | 2.834 L | 3.26 L | 3.26 L",
-   "| Dimension (LxWxH) mm | 747 x 510 x 650 | 758 x 545 x 692 | 696 x 542 x 736 | 732 x 660 x 795"
+   "| Dimension (LxWxH) mm | 747 x 510 x 650 | 758 x 545 x 692 | 696 x 542 x 736 | 732 x 660 x 795",
+   "Engine model : 4G33"
   ]
  },
  {
-  "n": 259,
+  "n": 300,
   "url": "https://www.elecmama.com/changchai-diesel-engine/ev80-changchai-diesel-engine.html",
   "title": "EV80 Changchai Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4765,7 +3975,7 @@
   ]
  },
  {
-  "n": 260,
+  "n": 301,
   "url": "https://www.elecmama.com/changchai-diesel-engine/3m78-changchai-diesel-engine.html",
   "title": "3M78 Changchai Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4781,7 +3991,7 @@
   ]
  },
  {
-  "n": 261,
+  "n": 302,
   "url": "https://www.elecmama.com/quanchai-diesel-engine/qc380d-quanchai-diesel-engine-for-genset.html",
   "title": "QC380D Quanchai Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4791,7 +4001,7 @@
   ]
  },
  {
-  "n": 262,
+  "n": 303,
   "url": "https://www.elecmama.com/quanchai-diesel-engine/qc385d-quanchai-diesel-engine-for-genset.html",
   "title": "QC385D Quanchai Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4801,7 +4011,7 @@
   ]
  },
  {
-  "n": 263,
+  "n": 304,
   "url": "https://www.elecmama.com/quanchai-diesel-engine/qc480d-quanchai-diesel-engine-for-genset.html",
   "title": "QC480D Quanchai Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4811,7 +4021,7 @@
   ]
  },
  {
-  "n": 264,
+  "n": 305,
   "url": "https://www.elecmama.com/quanchai-diesel-engine/n485d-quanchai-diesel-engine-for-genset.html",
   "title": "N485D Quanchai Diesel Engine For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -4821,7 +4031,7 @@
   ]
  },
  {
-  "n": 265,
+  "n": 306,
   "url": "https://www.elecmama.com/sensor-for-cummins/oil-pressure-sensor-3967251.html",
   "title": "Cummins Oil Pressure Sensor C3967251 | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -4864,7 +4074,7 @@
   ]
  },
  {
-  "n": 265,
+  "n": 306,
   "url": "https://www.elecmama.com/sensor-for-cummins/oil-pressure-sensor-3967251.html",
   "title": "Cummins Oil Pressure Sensor C3967251 | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -4896,7 +4106,7 @@
   ]
  },
  {
-  "n": 266,
+  "n": 307,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-cummins/24kw-cummins-marine-diesel-generator.html",
   "title": "24kw Cummins Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -4921,7 +4131,7 @@
   ]
  },
  {
-  "n": 267,
+  "n": 308,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-cummins/30kw-cummins-marine-diesel-generator.html",
   "title": "30kw Cummins Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -4946,7 +4156,7 @@
   ]
  },
  {
-  "n": 268,
+  "n": 309,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-cummins/40kw-cummins-marine-diesel-generator.html",
   "title": "40kw Cummins Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -4971,7 +4181,7 @@
   ]
  },
  {
-  "n": 269,
+  "n": 310,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-cummins/50kw-cummins-marine-diesel-generator.html",
   "title": "50kw Cummins Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -4996,7 +4206,7 @@
   ]
  },
  {
-  "n": 270,
+  "n": 311,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-cummins/64kw-cummins-marine-diesel-generator.html",
   "title": "64kw Cummins Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -5021,7 +4231,7 @@
   ]
  },
  {
-  "n": 271,
+  "n": 312,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-cummins/75kw-cummins-marine-diesel-generator.html",
   "title": "75kw Cummins Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -5046,7 +4256,7 @@
   ]
  },
  {
-  "n": 272,
+  "n": 313,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-cummins/90kw-cummins-marine-diesel-generator.html",
   "title": "90kw Cummins Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -5071,7 +4281,7 @@
   ]
  },
  {
-  "n": 273,
+  "n": 314,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-cummins/100kw-cummins-marine-diesel-generator.html",
   "title": "100kw Cummins Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -5096,7 +4306,7 @@
   ]
  },
  {
-  "n": 274,
+  "n": 315,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-cummins/120kw-cummins-marine-diesel-generator.html",
   "title": "120kw Cummins Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -5121,7 +4331,7 @@
   ]
  },
  {
-  "n": 275,
+  "n": 316,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-cummins/150kw-cummins-marine-diesel-generator.html",
   "title": "150kw Cummins Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -5146,7 +4356,7 @@
   ]
  },
  {
-  "n": 276,
+  "n": 317,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-cummins/180kw-cummins-marine-diesel-generator.html",
   "title": "180kw Cummins Marine Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -5171,7 +4381,7 @@
   ]
  },
  {
-  "n": 277,
+  "n": 318,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-cummins/cummins-marine-diesel-generators.html",
   "title": "Cummins Diesel Generators For Marine Use | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -5204,7 +4414,7 @@
   ]
  },
  {
-  "n": 277,
+  "n": 318,
   "url": "https://www.elecmama.com/marine-diesel-generator-powered-by-cummins/cummins-marine-diesel-generators.html",
   "title": "Cummins Diesel Generators For Marine Use | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -5231,7 +4441,7 @@
   ]
  },
  {
-  "n": 278,
+  "n": 319,
   "url": "https://www.elecmama.com/qc480q-quanchai-engine-parts/quanchai-qc480q-piston-rings.html",
   "title": "Quanchai QC480Q Piston Rings | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5244,7 +4454,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -5294,7 +4504,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5304,7 +4514,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5314,7 +4524,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5324,7 +4534,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5334,7 +4544,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5344,7 +4554,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5354,7 +4564,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5364,7 +4574,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5374,7 +4584,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5384,7 +4594,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5394,7 +4604,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5404,7 +4614,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5414,7 +4624,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5424,7 +4634,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5434,7 +4644,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5444,7 +4654,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5454,7 +4664,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5464,7 +4674,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5474,7 +4684,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5484,7 +4694,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5494,7 +4704,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5504,7 +4714,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5514,7 +4724,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5524,7 +4734,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5534,7 +4744,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5544,7 +4754,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5554,7 +4764,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5564,7 +4774,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5574,7 +4784,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5584,7 +4794,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5594,7 +4804,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5604,7 +4814,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5614,7 +4824,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5624,7 +4834,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5634,7 +4844,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5644,7 +4854,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5654,7 +4864,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5664,7 +4874,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5674,7 +4884,7 @@
   ]
  },
  {
-  "n": 279,
+  "n": 320,
   "url": "https://www.elecmama.com/brushless-generator.html",
   "title": "Brushless Generator For Land Use Diesel Generator Set | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5684,7 +4894,7 @@
   ]
  },
  {
-  "n": 280,
+  "n": 321,
   "url": "https://www.elecmama.com/foton-diesel-generator.html",
   "title": "Foton Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -5699,7 +4909,7 @@
   ]
  },
  {
-  "n": 280,
+  "n": 321,
   "url": "https://www.elecmama.com/foton-diesel-generator.html",
   "title": "Foton Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5717,7 +4927,7 @@
   ]
  },
  {
-  "n": 280,
+  "n": 321,
   "url": "https://www.elecmama.com/foton-diesel-generator.html",
   "title": "Foton Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -5768,7 +4978,7 @@
   ]
  },
  {
-  "n": 280,
+  "n": 321,
   "url": "https://www.elecmama.com/foton-diesel-generator.html",
   "title": "Foton Diesel Generator | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -5789,7 +4999,7 @@
   ]
  },
  {
-  "n": 281,
+  "n": 322,
   "url": "https://www.elecmama.com/quanchai-diesel-engines-for-genset.html",
   "title": "Quanchai Diesel Engines For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5818,7 +5028,7 @@
   ]
  },
  {
-  "n": 281,
+  "n": 322,
   "url": "https://www.elecmama.com/quanchai-diesel-engines-for-genset.html",
   "title": "Quanchai Diesel Engines For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5834,7 +5044,7 @@
   ]
  },
  {
-  "n": 281,
+  "n": 322,
   "url": "https://www.elecmama.com/quanchai-diesel-engines-for-genset.html",
   "title": "Quanchai Diesel Engines For Genset | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5855,7 +5065,7 @@
   ]
  },
  {
-  "n": 282,
+  "n": 323,
   "url": "https://www.elecmama.com/quanchai-diesel-generators-made-in-china.html",
   "title": "Quanchai Diesel Generators Made In China | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -5888,7 +5098,7 @@
   ]
  },
  {
-  "n": 282,
+  "n": 323,
   "url": "https://www.elecmama.com/quanchai-diesel-generators-made-in-china.html",
   "title": "Quanchai Diesel Generators Made In China | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -5908,7 +5118,7 @@
   ]
  },
  {
-  "n": 282,
+  "n": 323,
   "url": "https://www.elecmama.com/quanchai-diesel-generators-made-in-china.html",
   "title": "Quanchai Diesel Generators Made In China | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5937,7 +5147,7 @@
   ]
  },
  {
-  "n": 282,
+  "n": 323,
   "url": "https://www.elecmama.com/quanchai-diesel-generators-made-in-china.html",
   "title": "Quanchai Diesel Generators Made In China | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5953,7 +5163,7 @@
   ]
  },
  {
-  "n": 283,
+  "n": 331,
   "url": "https://www.elecmama.com/engine-starter",
   "title": "Engine Starter | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5975,7 +5185,7 @@
   ]
  },
  {
-  "n": 284,
+  "n": 332,
   "url": "https://www.elecmama.com/yunnei-engine-starter",
   "title": "Yunnei Engine Starter | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -5992,7 +5202,7 @@
   ]
  },
  {
-  "n": 285,
+  "n": 333,
   "url": "https://www.elecmama.com/changchai-diesel-engine",
   "title": "Changchai Diesel Engine | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [],
@@ -6022,7 +5232,7 @@
   ]
  },
  {
-  "n": 286,
+  "n": 334,
   "url": "https://www.elecmama.com/fawde-diesel-generator/faw-diesel-generators.html",
   "title": "FAW Diesel Generator Supplier | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -6059,7 +5269,7 @@
   ]
  },
  {
-  "n": 286,
+  "n": 334,
   "url": "https://www.elecmama.com/fawde-diesel-generator/faw-diesel-generators.html",
   "title": "FAW Diesel Generator Supplier | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
@@ -6110,7 +5320,7 @@
   ]
  },
  {
-  "n": 286,
+  "n": 334,
   "url": "https://www.elecmama.com/fawde-diesel-generator/faw-diesel-generators.html",
   "title": "FAW Diesel Generator Supplier | Yangzhou Yongcai Machinery Co., Ltd.",
   "header": [
