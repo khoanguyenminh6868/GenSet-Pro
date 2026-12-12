@@ -64,15 +64,16 @@ test("tab Tổ máy: danh sách mọi NCC, lọc, chi tiết đủ thông số c
   await expect(page.locator("#catCount")).toHaveText(`${want} model`);
   await page.locator("#gsPower").fill("");
   await page.locator("#gsRating").selectOption("");
-  // Chi tiết awt-aiweite AWTP379: bản trần / bản vỏ, mỗi mục có nguồn, chỉ tải đúng một model.
+  // Chi tiết awt-aiweite AWTP379: máy trần / máy có vỏ giảm thanh, mỗi mục có nguồn, chỉ tải đúng một model.
   await openRow(page, "awt-aiweite", "AWTP379");
   await expect(page.locator("#catBody h3")).toHaveText("AWT-P379");
   const n = await allShown(page, "awt-aiweite", "AWTP379");
   expect(n).toBeGreaterThan(5);
   // Model này: nguồn ghi bản trần ở khối lượng, bản vỏ ở kích thước và khối lượng.
   const encText = (await page.locator('dd[data-tmf="dimensions"], dd[data-tmf="weight"]').allInnerTexts()).join("\n");
-  expect(encText).toContain("Bản trần:");
-  expect(encText).toContain("Bản vỏ (cách âm):");
+  expect(encText).toContain("Máy trần:");
+  expect(encText).toContain("Máy có vỏ giảm thanh:");
+  expect(encText).not.toMatch(/Bản trần|Bản vỏ/);
   await expect(page.locator('dd[data-tmf="power"]')).toContainText("Liên tục (prime):");
   expect(await page.locator("#catBody .tmkv .tmsrc").count()).toBeGreaterThan(0);
   await expect(page.locator("#catBody details.tmempty summary")).toContainText("Trường chưa có giá trị");
@@ -182,3 +183,25 @@ for (const theme of ["dark", "light"]) {
     await shot(page, `tab-to-may-chi-tiet-may-tinh-${theme}.png`);
   });
 }
+
+// Bộ lọc xếp theo lưới (Khoa 12/12/2026): mép các ô thẳng cột, không ô nào tràn; "Xoá lọc" trả mọi ô về trống.
+for (const [name, width] of [["máy tính", 1272], ["điện thoại", 375]]) test(`tab Tổ máy: bộ lọc thẳng cột, Xoá lọc (${name})`, async ({ page }) => {
+  await page.setViewportSize({ width, height: 812 });
+  await page.goto("/#to-may");
+  await listReady(page);
+  const box = async (sel) => { const b = await page.locator(sel).boundingBox(); return { l: Math.round(b.x), r: Math.round(b.x + b.width), t: Math.round(b.y), h: Math.round(b.height) }; };
+  const [q, sup, make, freq, pow, sort] = [await box("#gsQ"), await box("#gsSup"), await box("#gsMake"), await box("#gsFreq"), await box(".gspow"), await box("#gsSort")];
+  expect([pow.l, pow.r]).toEqual([q.l, q.r]);
+  expect(new Set([q, sup, make, freq, pow, sort].map((b) => b.h)).size).toBe(1);
+  if (width > 640) { expect([sort.l, sort.r]).toEqual([freq.l, freq.r]); expect(new Set([q, sup, make, freq].map((b) => b.t)).size).toBe(1); }
+  else { expect([sup.l, make.r]).toEqual([q.l, q.r]); expect([freq.l, sort.r]).toEqual([q.l, q.r]); expect(sort.t).toBe(freq.t); }
+  await expect(page.locator("#gsClear")).toBeHidden();
+  await page.locator("#gsSup").selectOption("awt-aiweite");
+  await page.locator("#gsPower").fill("500");
+  await page.locator("#gsRating").selectOption("prime");
+  await expect(page.locator("#gsSup")).toHaveClass(/on/);
+  await page.locator("#gsClear").click();
+  await expect(page.locator("#gsClear")).toBeHidden();
+  for (const id of ["gsQ", "gsSup", "gsPower", "gsRating"]) await expect(page.locator("#" + id)).toHaveValue("");
+  await expect(page.locator('#catBody [data-catkind="genset"] .c')).toHaveText(String(ROWS.length));
+});
