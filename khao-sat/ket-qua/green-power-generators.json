@@ -1,0 +1,221 @@
+{
+ "id": "green-power-generators",
+ "at": "2026-12-12T08:22:14.604Z",
+ "sites": [
+  "https://www.greenpowergen.it/"
+ ],
+ "models": 346,
+ "have": {
+  "model": 346,
+  "dimensions": 32,
+  "weight": 53,
+  "frequency": 316,
+  "power": 289,
+  "fuel_75": 24,
+  "tank": 48,
+  "fuel_100": 24,
+  "fuel": 29
+ },
+ "perSite": [
+  {
+   "site": "https://www.greenpowergen.it/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 2,
+   "left": 32,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.greenpowergen.it/wp-content/uploads/2026/11/GREEN_POWER_-COMPANY_PROFILE_2026_ITA-.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.greenpowergen.it/wp-content/uploads/2026/11/Epta-Group-Profile-2026-ITA.02.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.greenpowergen.it/wp-content/uploads/2024/06/GP_catalogo_1500_RPM_07_2019.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.greenpowergen.it/wp-content/uploads/2026/12/Green-Power-3000RPM-.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.greenpowergen.it/wp-content/uploads/2024/06/Green-Power-Construction-sing-low-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.greenpowergen.it/wp-content/uploads/2024/06/Emach_catalogo_Feb_2022_singole_low.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.greenpowergen.it/wp-content/uploads/2024/06/Depliant_GP_cardano_PTO_web-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.greenpowergen.it/wp-content/uploads/2024/06/Green_Power_catalogo_gruppi_GAS-2.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.greenpowergen.it/wp-content/uploads/2025/07/Green-Power-Emergency-2024.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.greenpowergen.it/wp-content/uploads/2026/07/Green-Power-Solar-Deplaint-2026-.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.greenpowergen.com/wp-content/uploads/2026/03/Green-Power-Lighting-Depliant.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.greenpowergen.it/wp-content/uploads/2024/06/Green_Power__Technical_Guide_Treatments_and_Painting.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.greenpowergen.it/wp-content/uploads/2024/06/Green_Power_Data_Center_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.greenpowergen.it/wp-content/uploads/2024/06/ISO_9001certificate-signed.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.greenpowergen.it/wp-content/uploads/2024/06/ISO_14001certificate-signed-1.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.greenpowergen.it/wp-content/uploads/2024/06/ISO_45001certificate-signed-1.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.greenpowergen.it/wp-content/uploads/2026/03/Green-Power-Politica-della-Qualita-2026.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.greenpowergen.it/wp-content/uploads/2025/07/Green-Power-Codice-Etico-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.greenpowergen.it/wp-content/uploads/2025/07/Green-Power-Politica-e-Inclusione-Parita-di-Genere.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.greenpowergen.it/wp-content/uploads/2025/07/Green-Power-Politica-del-Lavoro-e-dei-Diritti-Umani-2025.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.greenpowergen.it/wp-content/uploads/2025/07/Green-Power-Politica-della-Diversita-e-Inclusione-2025.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.greenpowergen.it/wp-content/uploads/2025/03/UNI-PDR_125_certificate-signed.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "200": 2,
+  "429": 3
+ },
+ "refusals": [
+  {
+   "url": "https://www.greenpowergen.it/lavora-con-noi",
+   "why": "HTTP 429"
+  },
+  {
+   "url": "https://www.greenpowergen.it/racingteam",
+   "why": "HTTP 429"
+  },
+  {
+   "url": "https://www.greenpowergen.it/azienda",
+   "why": "HTTP 429"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 2,
+ "productFieldPages": {},
+ "stopped": true,
+ "minutes": 1,
+ "done": true
+}
