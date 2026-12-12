@@ -6023,7 +6023,7 @@ export function makerAlts(suppliers, RT, need, { all = false, engineFamily = nul
   for (const list of RT.alt.values()) for (const x of list) {
     if (seen.has(x)) continue;
     seen.add(x);
-    if (!MAKER_ALT_MAKE[x.supplierId] || sup.get(x.supplierId)?.role !== "alternator_maker" || !(Number(x.n) >= 1001 && Number(x.n) < 2000)) continue;
+    if (!MAKER_ALT_MAKE[x.supplierId] || sup.get(x.supplierId)?.role !== "alternator_maker" || !CAT.isSheetNo(Number(x.n))) continue;
     const k = `${x.supplierId}|${x.n}|${x.model}`;
     groups.set(k, [...(groups.get(k) || []), x]);
   }
