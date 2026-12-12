@@ -49,8 +49,12 @@ test.describe("gói có tệp HSMT, bot đang chạy", () => {
     await openTab(page, "config");
     const row = page.locator('#dbody .radios[aria-label="Xuất xứ động cơ"]'), labels = row.locator("label");
     await expect(labels).toHaveText(["Tất cả", "T.Quốc", "G7", "Khác"]);
-    const tops = await labels.evaluateAll((l) => l.map((x) => Math.round(x.getBoundingClientRect().top)));
-    expect(new Set(tops).size, tops.join(", ")).toBe(1);
+    // Đo cả khi phông rộng hơn (máy CI, điện thoại khác phông): chữ giãn thêm 0,5 px mỗi ký tự vẫn phải một dòng.
+    for (const ls of ["0px", "0.5px"]) {
+      await row.evaluate((el, v) => { el.style.letterSpacing = v; }, ls);
+      const tops = await labels.evaluateAll((l) => l.map((x) => Math.round(x.getBoundingClientRect().top)));
+      expect(new Set(tops).size, `${ls}: ${tops.join(", ")}`).toBe(1);
+    }
     const title = await row.locator("b").boundingBox(), last = await labels.last().boundingBox();
     expect(title.y + title.height).toBeGreaterThan(last.y); // tiêu đề cùng dòng với các lựa chọn
     expect(last.x + last.width).toBeLessThanOrEqual(360);
