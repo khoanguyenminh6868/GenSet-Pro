@@ -1,0 +1,9 @@
+{
+ "run": "49030485034-2",
+ "stop": [
+  "tờ bị loại 5 / 48 > 10 %"
+ ],
+ "review": 482,
+ "broken": [],
+ "note": "Chạm điều kiện dừng: chỉ xoá khi điều phối / Khoa cho chạy tiếp."
+}
