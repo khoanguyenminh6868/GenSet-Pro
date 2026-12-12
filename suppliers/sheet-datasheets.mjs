@@ -49,6 +49,10 @@ const NAMING = {
 const compact = (x) => String(x).toUpperCase().replace(/\.PDF$/, "").replace(/[^A-Z0-9]/g, "");
 const byFile = (file) => ({ group: file, variant: "", byText: true, fits: (g) => /^\d+\.pdf$|^[0-9a-f]{12,}\.pdf$/i.test(file) || compact(file).startsWith(compact(g)) });
 NAMING["kaihua-genset"] = byFile;
+// sanq-power (PDF đợt 1b): "SQP10（S）  403A-11G1.pdf", "SQC125-6（S） 6BT5.9-G2.pdf": the name before "（S）" is the set (the
+// sheet prints "Model ：SQP10（S）", read as SQP10); a file name without "（S）" must start with the set ("SQP16.pdf").
+NAMING["sanq-power"] = (file) => ({ group: file, variant: "", byText: true,
+  fits: (g) => { const m = file.match(/^(.+?)\s*[（(]S[）)]/); return m ? C.keyOf(m[1]) === C.keyOf(g) : compact(file).startsWith(compact(g)); } });
 const ORDER = ["ST", "LE", "LI", "MC", ""];
 // The web rows of the supplier (cn/<id>.json, its tables other than the sheets read now): for each set, the engines and the
 // frequencies they are written with. A sheet is kept only for a set the web names with the SAME engine (keyOf) and, when the
