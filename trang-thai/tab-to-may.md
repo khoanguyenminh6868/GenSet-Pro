@@ -7,4 +7,5 @@
 - Báo cáo: nghiem-thu/tab-to-may.md (+ .tsv, ảnh nghiem-thu/tab-to-may/*.png).
 - Chờ Khoa: 5 câu đầu báo cáo (vị trí tab, shanhua 电压整定范围, bảng dải chỉnh không đọc, kiểm `via` sau deploy, luật spec-value cho trường mới).
 - 2026-12-12 10:10Z: #1484 đã merge (5b6b4578); đã gộp main vào nhánh (gỡ xung đột spec-fields.json / suppliers/CLAUDE.md, giữ cả hai phần), đầu nhánh mới 9267997b, diff chỉ còn phần tab-to-may. CI trên 9267997b xanh (CI, test-api, test-web, test-suppliers; spec-diff không chạy vì catalog.js không đổi so main), PR gộp được.
-- 10:30Z: trần / vỏ thiếu một bản (AWT-P379 4.600 kg bản vỏ): lỗi BỘ ĐỌC catalog.js từ trước (khoá weight thứ hai cùng dòng bị bỏ), màn vẽ đủ bản chuẩn. Nghi 1.011 model / 6 NCC (nghiem-thu/tab-to-may-tran-vo.tsv). Không sửa ở PR này (câu 6 báo cáo). Không việc bị chặn.
+- 10:30Z: trần / vỏ thiếu một bản (AWT-P379 4.600 kg bản vỏ): lỗi BỘ ĐỌC catalog.js từ trước (khoá weight thứ hai cùng dòng bị bỏ), màn vẽ đủ bản chuẩn. Nghi 1.011 model / 6 NCC (nghiem-thu/tab-to-may-tran-vo.tsv). Không sửa ở PR này (câu 6 báo cáo).
+- Bị chặn: send_message về phiên điều phối bị từ chối (elevated_session_untrusted_device: phiên cloud không được nhắn phiên trên máy của Khoa); không lách, báo cáo nằm ở tệp này.
