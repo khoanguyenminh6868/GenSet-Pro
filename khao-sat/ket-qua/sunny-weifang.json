@@ -1,0 +1,137 @@
+{
+ "id": "sunny-weifang",
+ "at": "2026-12-12T12:35:10.298Z",
+ "sites": [
+  "https://www.wfsunnymachinery.com/"
+ ],
+ "models": 48,
+ "have": {
+  "model": 48,
+  "power": 46,
+  "dimensions": 48,
+  "weight": 15
+ },
+ "perSite": [
+  {
+   "site": "https://www.wfsunnymachinery.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 2,
+   "fetched": 378,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 10,
+ "productPagesMatched": 2,
+ "ourModelsOnWeb": 48,
+ "tablePages": 3,
+ "pdf": [
+  {
+   "url": "https://www.wfsunnymachinery.com/uploads/41032/files/Weifang-Sunny-Profile.pdf?rnd=177",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 2170376
+  }
+ ],
+ "probes": 1,
+ "samples": [
+  {
+   "url": "https://www.wfsunnymachinery.com/uploads/41032/files/Weifang-Sunny-Profile.pdf?rnd=177",
+   "kind": "catalogue",
+   "from": "https://www.wfsunnymachinery.com/diesel-generator/heavy-duty-diesel-generator-powered-20-2000kw.html",
+   "size": 2170376,
+   "pages": 12,
+   "producer": "",
+   "creator": "",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.wfsunnymachinery.com/diesel-generator/movable-diesel-generator.html",
+   "name": "Movable Diesel Generator",
+   "rows": 33,
+   "matched": true,
+   "fields": [
+    "power",
+    "dimensions",
+    "genset_type",
+    "frequency"
+   ]
+  },
+  {
+   "url": "https://www.wfsunnymachinery.com/diesel-generator/weichai-diesel-generator-set.html",
+   "name": "Weichai Diesel Generator Set",
+   "rows": 16,
+   "matched": true,
+   "fields": [
+    "fuel_100",
+    "noise",
+    "power",
+    "dimensions",
+    "weight",
+    "genset_type",
+    "frequency"
+   ]
+  },
+  {
+   "url": "https://www.wfsunnymachinery.com/diesel-engine/multi-function-diesel-engine.html",
+   "name": "Multi Function Diesel Engine",
+   "rows": 4,
+   "matched": false,
+   "fields": [
+    "power",
+    "brand",
+    "genset_type",
+    "frequency"
+   ]
+  }
+ ],
+ "status": {
+  "200": 378,
+  "404": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "power": 8,
+  "dimensions": 2,
+  "genset_type": 10,
+  "frequency": 10,
+  "fuel_100": 2,
+  "noise": 6,
+  "weight": 2,
+  "brand": 4,
+  "phases": 2,
+  "voltage": 2,
+  "tank": 5,
+  "battery": 3,
+  "breaker": 3,
+  "overload": 4,
+  "made_in": 1,
+  "power_factor": 1,
+  "fuel": 1
+ },
+ "stopped": false,
+ "minutes": 10,
+ "done": true
+}

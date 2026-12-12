@@ -1,0 +1,3301 @@
+{
+ "id": "genlitec",
+ "at": "2026-12-12T13:20:52.378Z",
+ "sites": [
+  "https://www.genlitecpower.com"
+ ],
+ "models": 17,
+ "have": {
+  "model": 17,
+  "power": 17,
+  "dimensions": 6,
+  "weight": 17,
+  "frequency": 11,
+  "voltage": 11,
+  "phases": 11,
+  "power_factor": 11,
+  "fuel_50": 6
+ },
+ "perSite": [
+  {
+   "site": "https://www.genlitecpower.com",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 733,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 638,
+ "productPagesMatched": 638,
+ "ourModelsOnWeb": 17,
+ "tablePages": 568,
+ "pdf": [
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P900-1-FG-Wilson-900kVA-Diesel-Generator-442-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1129120
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-120kw-cummins-6btaa5-9-g2-diesel-generator-30-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 352643
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/800KVA-Doosan-Diesel-Generator-50Hz.203.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/250KVA-Perkins-Diesel-Generator-50Hz-127-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 356830
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/35KVA-Diesel-Generator-60Hz-46-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 410788
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/750KVA-Weichai-Diesel-Generator-50Hz-407-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2609108
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-8kva-kubota-d905-e2bg-diesel-generator-471-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 682355
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-63kva-sdec-4zt35-g21-diesel-generator-554-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 411035
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/6KVA-Yanmar-Diesel-Generator-50Hz-323-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 632366
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/25KVA-Diesel-Generator-50Hz-453-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1392543
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P850-1-FG-Wilson-850kVA-Diesel-Generator-441-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1016799
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/25KVA-Cummins-Diesel-Generator-60Hz-44-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 410623
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DE33GC-Standby-33KVA-Caterpillar-Diesel-Generator-50Hz-306-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 299128
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/Hydraulic-Light-Tower-4x1000w-Metal-Halide-Quanchai-450-file-1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 447148
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P110-3-FG-Wilson-110kVA-Diesel-Generator-425-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 90430
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/GTS125-125A-Automatic-Transfer-Switch-Panel-414-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 431173
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P780-1-FG-Wilson-780kVA-Diesel-Generator-440-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1013901
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/GTS2000-2000A-Automatic-Transfer-Switch-Panel-444-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435627
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/9m-Manual-Lifting-1600W-Led-Quanchai-Light-Tower-283-file-1.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 491776
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/9M-Manual-4x400W-LED-KOHLER-Light-Tower-409-file-1.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 471079
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/7m-Vertical-Manual-1600W-Led-Quanchai-Light-Tower-292-file-1.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 458653
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/GTS100-100A-Automatic-Transfer-Switch-Panel-412-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 430114
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/7m-manual-4x1000w-rehlko-light-tower-455-file-1.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 422407
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P715-3-FG-Wilson-715kVA-Diesel-Generator-439-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 201680
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DG12000S-10KW-Portable-Diesel-Generator-365-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 364268
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/GTS630-630A-Automatic-Transfer-Switch-Panel-417-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 432329
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/9m-Manual-Lifting-1600W-Led-Kubota-Light-Tower-278-file-1.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 480317
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/7m-Vertical-Manual-1600W-Led-Yanmar-Light-Tower-289-file-1.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 459569
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/Hydraulic-1600W-Led-Kubota-Light-Tower-380-file-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 461964
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P660-3-FG-Wilson-660kVA-Diesel-Generator-438-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 201695
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P605-3-FG-Wilson-605kVA-Diesel-Generator-437-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 201789
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P550-3-FG-Wilson-550kVA-Diesel-Generator-436-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 204354
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P500-3-FG-Wilson-500kVA-Diesel-Generator-435-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 204366
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P450-3-FG-Wilson-450kVA-Diesel-Generator-434-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 204367
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P400-3-FG-Wilson-400kVA-Diesel-Generator-433-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 204308
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DE200GC-Standby-200KVA-Caterpillar-Diesel-Generator-50Hz-313-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 344436
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/20KVA-Diesel-Generator-50Hz-21-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1182265
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/750KVA-Doosan-Diesel-Generator-60Hz.189.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/150KVA-Perkins-Diesel-Generator-60Hz-111-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 382433
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50KVA-Diesel-Generator-60Hz-47-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 411535
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/625KVA-Weichai-Diesel-Generator-50Hz.406.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2730207
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/6KVA-Kubota-Diesel-Generator-50Hz-141-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 342401
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/15KVA-SDEC-Diesel-Generator-MG-50Hz-333-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 389366
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/28KVA-Diesel-Generator-50Hz-14-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1393170
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P33-3-FG-Wilson-33kVA-Diesel-Generator-421-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1066757
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/30KVA-Diesel-Generator-60Hz-45-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 410691
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/63KVA-Diesel-Generator-60Hz-50-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 409043
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DE50GC-Standby-50KVA-Caterpillar-Diesel-Generator-50Hz-307-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 306028
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P150-5-FG-Wilson-110kVA-Diesel-Generator-426-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 212876
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/9m-Manual-Lifting-4000W-MH-Quanchai-Light-Tower-296-file-1.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 459144
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/9m-manual-4x1000w-rehlko-light-tower-454-file-1.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 457384
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/7M-Vertical-Manual-4x400W-LED-KOHLER-Light-Tower-410-file-1.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 464456
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/hydraulic-lifting-4x400w-led-quanchai-light-tower-452-file-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 468788
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/Hydraulic-Light-Tower-4x1000w-Metal-Halide-Rehlko-451-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 446677
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/GTS160-160A-Automatic-Transfer-Switch-Panel-413-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 429845
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/7m-Vertical-Manual-4000W-MH-Quanchai-Light-Tower-303-file-1.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 423400
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DG15000S-11KW-Portable-Diesel-Generator-366-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 364268
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/GTS800-800A-Automatic-Transfer-Switch-Panel-418-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 442956
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/90KVA-Cummins-Diesel-Generator-60Hz-51-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 409521
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/8-5M-Hydraulic-Lifting-4x400W-LED-KOHLER-Light-Tower-411-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1023562
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/785KVA-Doosan-Diesel-Generator-60Hz.190.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/170KVA-Perkins-Diesel-Generator-60Hz-112-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 382751
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DE500GC-Standby-500KVA-Caterpillar-Diesel-Generator-50Hz-318-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 415094
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/375KVA-Weichai-Diesel-Generator-50Hz.403.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2563465
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/8KVA-Kubota-Diesel-Generator-50Hz-382-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 342733
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/688KVA-Deutz-Diesel-Generator-60Hz-262-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 836844
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-2250kva-sdec-12kta58-g31-diesel-generator-542-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 409618
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/12KVA-Yanmar-Diesel-Generator-50Hz-326-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 632366
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P50-3-FG-Wilson-50kVA-Diesel-Generator-422-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 206189
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DE55GC-Standby-55KVA-Caterpillar-Diesel-Generator-50Hz-315-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 306281
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P165-5-FG-Wilson-165kVA-Diesel-Generator-427-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 212213
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/GTS250-250A-Automatic-Transfer-Switch-Panel-415-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 430162
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DG22000S-15KW-Portable-Diesel-Generator-367-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 364268
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/GTS1000-1000A-Automatic-Transfer-Switch-Panel-419-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 442547
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/225KVA-Doosan-Diesel-Generator-50Hz.194.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/15KVA-Perkins-Diesel-Generator-50Hz-90-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 368628
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DE550GC-Standby-550KVA-Caterpillar-Diesel-Generator-50Hz-319-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 416977
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/563KVA-Weichai-Diesel-Generator-50Hz.405.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2493621
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/15KVA-SDEC-Diesel-Generator-EG-50Hz-334-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 389441
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/9m-Manual-Lifting-4000W-MH-Yanmar-Light-Tower-298-file-1.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 456609
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P65-5-FG-Wilson-65kVA-Diesel-Generator-423-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 206135
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DE65GC-Standby-65KVA-Caterpillar-Diesel-Generator-50Hz-308-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 306830
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P200-3-FG-Wilson-200kVA-Diesel-Generator-428-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 212152
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/GTS400-400A-Automatic-Transfer-Switch-Panel-416-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 418396
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DG12000E-10KW-Portable-Diesel-Generator-368-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 364268
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/GTS1250-1250A-Automatic-Transfer-Switch-Panel-420-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2273317
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/675KVA-Doosan-Diesel-Generator-60Hz.188.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-600kw-cummins-kta38-g2-diesel-generator-468-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 351096
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/250KVA-Doosan-Diesel-Generator-60Hz.180.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-10kw-perkins-403d-15g-diesel-generator-491-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 368627
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DE605GC-Standby-605KVA-Caterpillar-Diesel-Generator-50Hz-320-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 391592
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/13KVA-Kubota-Diesel-Generator-50Hz-384-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 342076
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-20kva-sdec-4z23-g12-diesel-generator-543-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 412399
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/9m-Manual-Lifting-1600W-Led-Yanmar-Light-Tower-281-file-1.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 479302
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P88-3-FG-Wilson-88kVA-Diesel-Generator-424-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 90556
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DE88GC-Standby-88KVA-Caterpillar-Diesel-Generator-50Hz-309-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 300928
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P220-3-FG-Wilson-220kVA-Diesel-Generator-429-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 209719
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DG15000E-11KW-Portable-Diesel-Generator-369-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 364268
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/GTS1600-1600A-Automatic-Transfer-Switch-Panel-443-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 434870
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-280kw-cummins-nta855-g4-diesel-generator-457-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354945
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/350KVA-Doosan-Diesel-Generator-60Hz.182.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/9m-Manual-Lifting-4000W-MH-Perkins-Light-Tower-297-file-1.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 455921
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DE660GC-Standby-660KVA-Caterpillar-Diesel-Generator-50Hz-321-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 397074
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/500KVA-Weichai-Diesel-Generator-50Hz.404.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2853005
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/9m-Manual-Lifting-4000W-MH-Kubota-Light-Tower-299-file-1.pdf,9m-Manual-Lifting-4000W-MH-Kubota-Light-Tower-299-file-2.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-20kva-sdec-4z23-g21-diesel-generator-546-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 412434
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/7m-Vertical-Manual-4000W-MH-Yanmar-Light-Tower-301-file-1.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 420708
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DE110GC-Standby-110KVA-Caterpillar-Diesel-Generator-50Hz-310-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 341796
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P250-5-FG-Wilson-250kVA-Diesel-Generator-430-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1201997
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DG22000E-15KW-Portable-Diesel-Generator-370-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 364268
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/GTS2500-2500A-Automatic-Transfer-Switch-Panel-445-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 434734
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/450KVA-Doosan-Diesel-Generator-60Hz.184.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/9m-Manual-Lifting-1600W-Led-Perkins-Light-Tower-282-file-1.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 482731
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DE715GC-Standby-715KVA-Caterpillar-Diesel-Generator-50Hz-322-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 404509
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/7m-Vertical-Manual-1600W-Led-Kubota-Light-Tower-288-file-1.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 460069
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/165KVA-Deutz-Diesel-Generator-60Hz.210.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 836844
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/20KVA-SDEC-Diesel-Generator-MG-50Hz-335-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 387634
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-15kva-yanmar-3tnv88-gge-diesel-generator-485-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 632366
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DE150GC-Standby-150KVA-Caterpillar-Diesel-Generator-50Hz-311-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 291326
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P275-5-FG-Wilson-275kVA-Diesel-Generator-431-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1202007
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/GTS3200-3200A-Automatic-Transfer-Switch-Panel-446-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435812
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/563KVA-Doosan-Diesel-Generator-60Hz.186.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/7m-Vertical-Manual-1600W-Led-Perkins-Light-Tower-291-file-1.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 426134
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/450KVA-Weichai-Diesel-Generator-50Hz-401-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 405749
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/7m-Vertical-Manual-4000W-MH-Kubota-Light-Tower-302-file-1.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 417916
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/275KVA-Deutz-Diesel-Generator-60Hz.215.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 836844
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-25kva-sdec-4z27-g12-diesel-generator-544-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 411799
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/Hydraulic-1600W-Led-Yanmar-Light-Tower-350-file-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 460666
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DE165GC-Standby-165KVA-Caterpillar-Diesel-Generator-50Hz-312-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 290527
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P330-5-FG-Wilson-330kVA-Diesel-Generator-432-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1202000
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/850KVA-Doosan-Diesel-Generator-60Hz.191.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/7m-Vertical-Manual-4000W-MH-Perkins-Light-Tower-300-file-1.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 409973
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-30kva-sdec-4z30-g12-diesel-generator-548-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 411835
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-20kva-yanmar-4tnv88-gge-diesel-generator-486-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 632366
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DE220GC-Standby-220KVA-Caterpillar-Diesel-Generator-50Hz-314-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 283709
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/100KVA-Cummins-Diesel-Generator-60Hz-54-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 408511
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/150KVA-Doosan-Diesel-Generator-50Hz.173.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/125KVA-Deutz-Diesel-Generator-60Hz.242.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 836844
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/68KVA-SDEC-Diesel-Generator-50Hz-346-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 396311
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/Hydraulic-Light-Tower-4x1000w-Metal-Halide-Yanmar-447-file-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 444637
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DE400GC-Standby-400KVA-Caterpillar-Diesel-Generator-50Hz-316-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 293064
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/200KVA-Cummins-Diesel-Generator-60Hz-356-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 412301
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/275KVA-Doosan-Diesel-Generator-50Hz.195.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/200KVA-Perkins-Diesel-Generator-50Hz-125-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 367952
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-2000kva-sdec-12kta58-g32-diesel-generator-541-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 409721
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/30KVA-Yanmar-Diesel-Generator-50Hz-copy-487-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 632366
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/DE450GC-Standby-450KVA-Caterpillar-Diesel-Generator-50Hz-317-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 415805
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/313KVA-Doosan-Diesel-Generator-60Hz.181.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-18kva-perkins-403a-15g2-diesel-generator-596-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 369084
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-40kva-sdec-4z32-g12-diesel-generator-550-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 411757
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-56kva-yanmar-4tnv106-gge-diesel-generator-489-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 632366
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/de1100gc-standby-1100kva-caterpillar-diesel-generator-611-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 266731
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/de1250gc-standby-1250kva-caterpillar-diesel-generator-612-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 274192
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/de1400gc-standby-1400kva-caterpillar-diesel-generator-613-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 272284
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/de1500gc-standby-1500kva-caterpillar-diesel-generator-614-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 630025
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/180KVA-Cummins-Diesel-Generator-60Hz-63-file-1.pdf,180KVA-Cummins-Diesel-Generator-60Hz-63-file-2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/400KVA-Doosan-Diesel-Generator-60Hz.183.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-225kva-perkins-1206a-e70ttag2-diesel-generator-495-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 340528
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/Hydraulic-Light-Tower-4x1000w-Metal-Halide-Kubota-448-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 442082
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/75KVA-SDEC-Diesel-Generator-50Hz-347-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 395824
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/113KVA-Cummins-Diesel-Generator-60Hz-56-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 391026
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/525KVA-Doosan-Diesel-Generator-60Hz.185.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-31kva-perkins-404d-22tg-diesel-generator-597-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 376387
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-44kva-sdec-4zt32-g12-diesel-generator-552-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 411964
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-138kva-cummins-6bta59-g2-diesel-generator-582-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 409641
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/625KVA-Doosan-Diesel-Generator-60Hz.187.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-35kva-kubota-v3300-e2bg-diesel-generator-479-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 682355
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-75kva-sdec-4zt41-g21-diesel-generator-555-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 420628
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-160kva-cummins-6btaa59-g12-diesel-generator-583-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 409522
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/910KVA-Doosan-Diesel-Generator-60Hz.192.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-68kva-perkins-1103a-33tg2-diesel-generator-598-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 375186
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-40kva-kubota-v3300-t-e2bg-diesel-generator-480-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 682355
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-85kva-sdec-4ht43-g23-diesel-generator-557-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 411290
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/17KVA-Yanmar-Diesel-Generator-50Hz-327-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 632366
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-225kva-cummins-6ctaa83-g2-diesel-generator-586-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 412357
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/188KVA-Doosan-Diesel-Generator-60Hz.178.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/90KVA-Perkins-Diesel-Generator-60Hz-106-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 380177
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/11KVA-Kubota-Diesel--Generator-50Hz-383-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 351760
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-125kva-sdec-4htaa43-g22-diesel-generator-560-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 411828
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-50kva-yanmar-4tnv98t-gge-diesel-generator-488-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 632366
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/275KVA-Cummins-Diesel-Generator-60Hz-358-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 412325
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/300KVA-Doosan-Diesel-Generator-50Hz.196.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/200KVA-Perkins-Diesel-Generator-60Hz-113-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 380828
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/18KVA-Kubota-Diesel-Generator-50Hz-386-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 341764
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-225kva-sdec-6dtaa89-g21-diesel-generator-565-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 413365
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-65kva-yanmar-4tnv106t-gge-diesel-generator-490-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 632366
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/375KVA-Cummins-Diesel-Generator-60Hz-364-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 422848
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/1025KVA-Doosan-Diesel-Generator-60Hz.193.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/180KVA-Perkins-Diesel-Generator-50Hz-124-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 368349
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-350kva-sdec-6etaa118-g21-diesel-generator-569-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 417932
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/200KVA-Doosan-Diesel-Generator-50Hz.174.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/225KVA-Perkins-Diesel-Generator-60Hz-114-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 366311
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/16KVA-Kubota-Diesel-Generator-50Hz-385-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 341753
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-500kva-sdec-6etaa128-g3101-diesel-generator-573-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 418950
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/20KVA-Yanmar-Diesel-Generator-50Hz-328-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 632366
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/375KVA-Doosan-Diesel-Generator-50Hz.197.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/400KVA-Perkins-Diesel-Generator-60Hz-117-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 384649
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/20KVA-Kubota-Diesel-Generator-50Hz-387-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 396956
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/200KVA-Deutz-Diesel-Generator-60Hz.212.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 836844
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-750kva-sdec-6ktaa25-g321-diesel-generator-578-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 417096
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/30KVA-Yanmar-Diesel-Generator-50Hz-329-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 632366
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/225KVA-Doosan-Diesel-Generator-60Hz.179.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/625KVA-Perkins-Diesel-Generator-60Hz-121-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 379446
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/22KVA-Kubota-Diesel-Generator-50Hz-388-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 343871
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/313KVA-Deutz-Diesel-Generator-60Hz.217.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 836844
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-313kva-sdec-sc12e420d2-diesel-generator-530-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 417669
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/40KVA-Yanmar-Diesel-Generator-50Hz-330-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 632366
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/400KVA-Doosan-Diesel-Generator-50Hz.198.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-850kva-perkins-4006-23tag3a-diesel-generator-599-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 394989
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/28KVA-Kubota-Diesel-Generator-50Hz-389-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 343127
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/138KVA-Deutz-Diesel-Generator-60Hz.243.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 836844
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-125kva-sdec-sc7h180d2-diesel-generator-529-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 396824
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/45KVA-Yanmar-Diesel-Generator-50Hz-331-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 632366
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-144kw-cummins-6cta8-3-g2-diesel-generator-355-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 351370
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/450KVA-Doosan-Diesel-Generator-50Hz.199.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/1700KVA-Perkins-Diesel-Generator-60Hz-135-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 360330
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/35KVA-Kubota-Diesel-Generator-50Hz-390-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 373693
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-80kva-sdec-4ht43-g23-diesel-generator-501-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 380197
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/55KVA-Yanmar-Diesel-Generator-50Hz-332-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 632366
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-200kw-Cummins-6ltaa8-9-g2-diesel-generator-33-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 351839
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/500KVA-Doosan-Diesel-Generator-50Hz.200.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-perkins-2206c-e13tag2-diesel-generator-498-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 367003
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-100kva-sdec-sc4h140d2-diesel-generator-526-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 385603
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-220kw-cummins-nta855-g1a-diesel-generator-359-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 353494
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/625KVA-Doosan-Diesel-Generator-50Hz.201.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-135kva-perkins-1106A-70tg1-diesel-generator-494-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 367958
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-125kva-sdec-4htaa43-g22-diesel-generator-504-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 380947
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-250kw-cummins-nta855-g1b-diesel-generator-456-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 359554
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/910KVA-Doosan-Diesel-Generator-50Hz.204.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628573
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-250kva-perkins-1506a-e88tag3-diesel-generator-496-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 352709
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-138kva-sdec-6htaa65-g21-diesel-generator-505-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 413156
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-300kw-cummins-nta855-g7-diesel-generator-458-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 364042
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-300kva-perkins-1706a-e93tag1-diesel-generator-497-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 351876
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/163KVA-SDEC-Diesel-Generator-50Hz-269-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 420578
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-350kw-cummins-6ztaa13-g4-diesel-generator-459-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 356153
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/450KVA-Perkins-Diesel-Generator-50Hz-140-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 367189
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-200kva-sdec-6dtaa89-g21-diesel-generator-508-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 415375
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-380kw-cummins-qsz13-g3-diesel-generator-462-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 356121
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/750KVA-Perkins-Diesel-Generator-50Hz-157-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 358619
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/225KVA-SDEC-Diesel-Generator-50Hz-267-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421656
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-400kw-cummins-kta19-g4-diesel-generator-464-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 404213
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/800KVA-Perkins-Diesel-Generator-50Hz-161-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 380235
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-313kva-sdec-6etaa118-g22-diesel-generator-511-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 414846
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-580kw-cummins-kta38-ga-diesel-generator-467-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 350863
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/1125KVA-Perkins-Diesel-Generator-50Hz-168-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 388755
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/225KVA-Deutz-Diesel-Generator-60Hz.213.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 836844
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-375kva-sdec-6etaa128-g22-diesel-generator-513-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 413045
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-1000kw-cummins-kta50-g3-diesel-generator-72-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 364050
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-1850kva-perkins-4016tag1a-diesel-generator-500-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 378185
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/350KVA-Deutz-Diesel-Generator-60Hz.218.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 836844
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-625kva-sdec-6ktaa25-g39-diesel-generator-520-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 393261
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/9KVA-Perkins-Diesel-Generator-50Hz-87-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 368284
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/450KVA-Deutz-Diesel-Generator-60Hz.253.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 836844
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-1550kva-sdec-12kta58-g35-diesel-generator-538-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 409574
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/20KVA-Perkins-Diesel-Generator-50Hz-88-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 375649
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/20KVA-SDEC-Diesel-Generator-EG-50Hz-336-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 387777
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/30KVA-Diesel-Generator-50Hz-13-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1393411
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/Hydraulic-1600W-Led-Perkins-Light-Tower-381-file-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 460121
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/350KVA-Deutz-Diesel-Generator-50Hz-222-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 836844
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-25kva-sdec-4z27-g21-diesel-generator-547-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 402621
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/Hydraulic-Light-Tower-4x1000w-Metal-Halide-Perkins-449-file-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 443928
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-30kva-sdec-4z30-g21-diesel-generator-549-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 411754
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/24KVA-Perkins-Diesel-Generator-60Hz-95-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 376272
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-40kva-sdec-4z32-g21-diesel-generator-551-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 412028
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/35KVA-Perkins-Diesel-Generator-60Hz-97-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 375706
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/688KVA-Deutz-Diesel-Generator-50Hz-254-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 836844
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-44kva-sdec-4zt32-g21-diesel-generator-553-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 412234
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/75KVA-Perkins-Diesel-Generator-60Hz-100-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 380020
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/40KVA-Deutz-Diesel-Generator-50Hz-231-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 416063
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-80kva-sdec-4ztaa41-g21-diesel-generator-556-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 409235
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/125KVA-Cummins-Diesel-Generator-60Hz-57-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 409061
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/113KVA-Perkins-Diesel-Generator-60Hz-107-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 376733
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-112kva-sdec-4htaa43-g21-diesel-generator-558-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 411640
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/150KVA-Cummins-Diesel-Generator-60Hz-61-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 408486
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/280KVA-Perkins-Diesel-Generator-60Hz-115-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 367979
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/250KVA-Deutz-Diesel-Generator-60Hz.214.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 836844
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-150kva-sdec-6htaa65-g21-diesel-generator-561-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 409813
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/250KVA-Cummins-Diesel-Generator-60Hz-357-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 415292
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/450KVA-Perkins-Diesel-Generator-60Hz-118-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 384950
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/363KVA-Deutz-Diesel-Generator-60Hz.219.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 836844
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-250kva-sdec-6dtaa89-g24-diesel-generator-566-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 413453
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/313KVA-Cummins-6LTAA9-5-G1-Diesel-Generator-60Hz-361-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 418551
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/688KVA-Perkins-Diesel-Generator-60Hz-122-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 379879
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/475KVA-Deutz-Diesel-Generator-60Hz.258.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 836844
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-400kva-sdec-6etaa128-g22-diesel-generator-570-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 419284
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/400KVA-Cummins-Diesel-Generator-60Hz-371-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 415802
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/900KVA-Perkins-Diesel-Generator-60Hz-128-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 395265
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-563kva-sdec-6ktaa25-g311-diesel-generator-574-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 415356
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/150KVA-Perkins-Diesel-Generator-50Hz-109-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 368093
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-825kva-sdec-6ktaa25-g31-diesel-generator-copy-579-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 410265
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/300KVA-Perkins-Diesel-Generator-50Hz-136-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 359313
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/25KVA-Deutz-Diesel-Generator-60Hz.225.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 836844
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-100kva-sdec-4htaa43-g21-diesel-generator-502-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 380281
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-1375kva-cummins-kta50-g3-diesel-generator-594-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 349693
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/350KVA-Perkins-Diesel-Generator-50Hz-138-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 325640
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/500KVA-Deutz-Diesel-Generator-60Hz.259.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 836844
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-112kva-sdec-4htaa43-g23-diesel-generator-503-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 380194
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-160kw-cummins-6ctaa8-3-g2-diesel-generator-32-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 351359
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/500KVA-Perkins-Diesel-Generator-50Hz-148-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 364094
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-125kva-sdec-sc4h180d2-diesel-generator-528-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 381190
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-200kw-cummins-nta855-ga-diesel-generator-360-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/750KVA-Perkins-Diesel-Generator-50Hz-4006-23TAG2A-158-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/38KVA-Deutz-Diesel-Generator-60Hz.226.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-150kva-sdec-6htaa65-g22-diesel-generator-506-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-250kw-cummins-6ltaa9-5-g1-diesel-generator-36-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/900KVA-Perkins-Diesel-Generator-50Hz-163-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/563KVA-Deutz-Diesel-Generator-60Hz.260.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-188kva-sdec-6htaa65-g23-diesel-generator-507-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-275kw-cummins-nta855-g2a-diesel-generator-37-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/1250KVA-Perkins-Diesel-Generator-50Hz-170-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/200KVA-SDEC-Diesel-Generator-50Hz-266-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-320kw-cummins-6ztaa13-g2-diesel-generator-40-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/2050KVA-Perkins-Diesel-Generator-50Hz-83-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50KVA-Deutz-Diesel-Generator-60Hz.227.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-250kva-sdec-6dtaa89-g23-diesel-generator-510-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-360kw-cummins-qsz13-g5-diesel-generator-460-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/11KVA-Perkins-Diesel-Generator-60Hz-89-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/750KVA-Deutz-Diesel-Generator-60Hz-263-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/313KVA-SDEC-Diesel-Generator-50Hz-271-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-400kw-cummins-qsz13-g10-diesel-generator-41-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-22kw-perkins-404d-22tg-diesel-generator-492-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/375KVA-SDEC-Diesel-Generator-50Hz-349-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-420kw-cummins-ktaa19-g5-diesel-generator-465-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50KVA-Perkins-Diesel-Generator-60Hz-99-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60KVA-Deutz-Diesel-Generator-60Hz.228.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-700kva-sdec-6ktaa25-g38-diesel-generator-521-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/338KVA-Perkins-Diesel-Generator-60Hz-116-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-1688kva-sdec-12kta58-g34-diesel-generator-539-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-640kw-cummins-kta38-g2b-diesel-generator-66-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/500KVA-Perkins-Diesel-Generator-60Hz-119-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/25KVA-SDEC-Diesel-Generator-MG-50Hz-337-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/750KVA-Perkins-Diesel-Generator-60Hz-123-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-125kva-sdec-4htaa43-g23-diesel-generator-559-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-1200kw-cummins-kta50-gs8-diesel-generator-73-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/1000KVA-Perkins-Diesel-Generator-60Hz-130-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/68KVA-Deutz-Diesel-Generator-60Hz.229.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-160kva-sdec-6htaa65-g22-diesel-generator-562-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-32kw-cummins-4bt3-9-g2-diesel-generator-22-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/400KVA-Perkins-Diesel-Generator-50Hz-139-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-275kva-sdec-6dtaa89-g23-diesel-generator-567-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/600KVA-Perkins-Diesel-Generator-50Hz-152-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-400kva-sdec-6etaa128-g21-diesel-generator-571-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/1000KVA-Perkins-Diesel-Generator-50Hz-165-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/82KVA-Deutz-Diesel-Generator-60Hz.239.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-625kva-sdec-6ktaa25-g310-diesel-generator-575-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/1500KVA-Perkins-Diesel-Generator-50Hz-172-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-900kva-sdec-6ktaa25-g3201-diesel-generator-580-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/313KVA-Cummins-NTA855-G1-Diesel-Generator-60Hz-362-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/2250KVA-Perkins-Diesel-Generator-50Hz-82-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/100KVA-Deutz-Diesel-Generator-60Hz.240.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-112kva-sdec-sc4h160d2-diesel-generator-527-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/13KVA-Perkins-Diesel-Generator-50Hz-91-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/112KVA-Deutz-Diesel-Generator-60Hz.241.2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/150KVA-SDEC-Diesel-Generator-50Hz-354-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/30KVA-Perkins-Diesel-Generator-50Hz-94-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-188kva-sdec-sc7h250d2-diesel-generator-265-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/563KVA-Perkins-Diesel-Generator-60Hz-120-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-225kva-sdec-6dtaa89-g24-diesel-generator-509-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/1250KVA-Perkins-Diesel-Generator-60Hz-132-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/250KVA-SDEC-Diesel-Generator-50Hz-268-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-220kw-cummins-6ltaa9-5-g3-diesel-generator-35-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/650KVA-Perkins-Diesel-Generator-50Hz-155-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-350kva-sdec-6etaa118-g21-diesel-generator-512-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-300kw-cummins-6ztaa13-g3-diesel-generator-38-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-1650kva-perkins-4012-46tag3a-diesel-generator-499-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-400kva-sdec-6etaa128-g21-diesel-generator-514-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-360kw-cummins-kta19-g3-diesel-generator-461-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/15KVA-Perkins-Diesel-Generator-60Hz-93-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-750kva-sdec-6ktaa25-g32-diesel-generator-522-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-400kw-cummins-kta19-g3a-diesel-generator-463-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/45KVA-Perkins-Diesel-Generator-50Hz-96-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-1875kva-sdec-12kta58-g33-diesel-generator-540-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-460kw-cummins-ktaa19-g6-diesel-generator-49-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/1500KVA-Perkins-Diesel-Generator-60Hz-134-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/25KVA-SDEC-Diesel-Generator-EG-50Hz-338-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60KVA-Perkins-Diesel-Generator-50Hz-98-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-188kva-sdec-6htaa65-g23-diesel-generator-563-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-728kw-cummins-kta38-g2a-diesel-generator-68-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-65kva-perkins-1104a-44tg1-diesel-generator-493-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-350kva-sdec-6etaa118-g22-diesel-generator-568-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/80KVA-Perkins-Diesel-Generator-50Hz-101-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-450kva-sdec-6etaa128-g32-diesel-generator-572-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-1100kw-cummins-kta50-g8-diesel-generator-470-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/100KVA-Perkins-Diesel-Generator-50Hz-102-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-700kva-sdec-6ktaa25-g39-diesel-generator-576-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-40kw-cummins-4bta3-9-g2-diesel-generator-23-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-1000kva-sdec-6ktaa25-g3211-diesel-generator-581-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/275KVA-SDEC-Diesel-Generator-50Hz-270-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/350KVA-SDEC-Diesel-Generator-50Hz-353-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/350KVA-Cummins-Diesel-Generator-60Hz-363-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-400kva-sdec-6etaa128-g32-diesel-generator-515-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-750kva-sdec-sc25k990d2-diesel-generator-532-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/31KVA-SDEC-Diesel-Generator-MG-50Hz-339-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60hz-700kva-sdec-6ktaa25-g38-diesel-generator-577-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-500kw-cummins-ktaa19-g6a-diesel-generator-466-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-363kva-sdec-sc12e480d2-diesel-generator-531-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-800kw-cummins-kta38-g5-diesel-generator-70-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/400KVA-SDEC-Diesel-Generator-50Hz-274-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-825kva-sdec-6ktaa25-g31-diesel-generator-523-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-48kw-cummins-4bta3-9-g2-diesel-generator-24-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/31KVA-SDEC-Diesel-Generator-EG-50Hz-340-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-450kva-sdec-6etaa128-g31-diesel-generator-516-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-900kva-sdec-6ktaa25-g320-diesel-generator-524-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-40kva-sdec-4zt32-g11-diesel-generator-341-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-500kva-sdec-6etaa128-g310-diesel-generator-517-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-520kw-cummins-qsk19-g4-diesel-generator-52-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-900kva-sdec-6wtaa35-g32-diesel-generator-533-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/40KVA-SDEC-Diesel-Generator-50Hz-342-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-standby-1000kw-cummins-kta38-g9-diesel-generator-71-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-500kva-sdec-6ktaa25-g311-diesel-generator-518-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-64kw-cummins-4bta3-9-g11-diesel-generator-25-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-1000kva-sdec-6ktaa25-g321-diesel-generator-525-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50KVA-SDEC-Diesel-Generator-50Hz-343-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-563kva-sdec-6ktaa25-g310-diesel-generator-519-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/1000KVA-Cummins-Diesel-Generator-60Hz-81-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-1000kva-sdec-6wtaa35-g31-diesel-generator-534-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-80kw-cummins-6bt5-9-g2-diesel-generator-26-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/60KVA-SDEC-Diesel-Generator-50Hz-344-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-1125kva-sdec-6wtaa35-g310-diesel-generator-535-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-90kw-cummins-6bta5-9-g2-diesel-generator-27-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-1250kva-sdec-6wtaa35-g311-diesel-generator-536-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-100kw-cummins-6btaa5-9-g2-diesel-generator-28-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-110kw-cummins-6btaa5-9-g2-diesel-generator-29-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-1375kva-sdec-12kta58-g36-diesel-generator-537-file-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/P900-1-FG-Wilson-900kVA-Diesel-Generator-442-file-1.pdf",
+   "kind": "to-may",
+   "from": "https://www.genlitecpower.com/P900-1-FG-Wilson-900kVA-Diesel-Generator-p.html",
+   "size": 1129120,
+   "pages": 6,
+   "producer": "Adobe PDF Library 15.0",
+   "creator": "Adobe InDesign 16.1 (Windows)",
+   "fonts": 3,
+   "chars": 5334,
+   "perPage": 889,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 1,
+   "fields": [
+    "voltage",
+    "power",
+    "frequency",
+    "power_factor",
+    "dimensions",
+    "weight",
+    "standards",
+    "overload",
+    "fuel_100",
+    "noise",
+    "breaker",
+    "tank",
+    "battery",
+    "fuel",
+    "fuel_75",
+    "fuel_50",
+    "ambient"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "dims",
+     "weight",
+     "controller",
+     "breaker",
+     "speed",
+     "tank",
+     "fuel",
+     "cyl",
+     "engType",
+     "bore",
+     "cooling"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "8b81bba3"
+   }
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/50hz-120kw-cummins-6btaa5-9-g2-diesel-generator-30-file-1.pdf",
+   "kind": "to-may",
+   "from": "https://www.genlitecpower.com/50hz-120kw-cummins-6btaa5-9-g2-diesel-generator-p.html",
+   "size": 352643,
+   "pages": 3,
+   "producer": "iLovePDF",
+   "creator": "",
+   "fonts": 29,
+   "chars": 4964,
+   "perPage": 1655,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 0,
+   "fields": [
+    "power",
+    "brand",
+    "voltage",
+    "power_factor",
+    "phases",
+    "frequency",
+    "standards",
+    "fuel_100",
+    "fuel",
+    "fuel_75",
+    "fuel_50",
+    "tank",
+    "genset_type",
+    "dimensions",
+    "weight",
+    "overload",
+    "ambient",
+    "battery",
+    "breaker"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "voltage",
+     "pf",
+     "phase",
+     "elecv",
+     "fuel",
+     "dims",
+     "gov",
+     "weight",
+     "cyl",
+     "asp",
+     "cooling"
+    ],
+    "producer": "iLovePDF",
+    "sig": "49689bc8"
+   }
+  },
+  {
+   "url": "https://www.genlitecpower.com/Uploads/pro/Hydraulic-Light-Tower-4x1000w-Metal-Halide-Quanchai-450-file-1.pdf",
+   "kind": "khac",
+   "from": "https://www.genlitecpower.com/Hydraulic-Light-Tower-4x1000w-Metal-Halide-Quanchai-p.html",
+   "size": 447148,
+   "pages": 4,
+   "producer": "iLovePDF",
+   "creator": "",
+   "fonts": 36,
+   "chars": 5947,
+   "perPage": 1487,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "frequency",
+    "brand",
+    "power_factor",
+    "phases",
+    "voltage",
+    "standards",
+    "fuel_100",
+    "tank",
+    "power",
+    "dimensions",
+    "weight",
+    "overload",
+    "genset_type",
+    "ambient",
+    "breaker",
+    "battery"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "pf",
+     "phase",
+     "voltage",
+     "elecv",
+     "tank",
+     "gov",
+     "cyl",
+     "asp",
+     "cooling",
+     "bore",
+     "compr"
+    ],
+    "producer": "iLovePDF",
+    "sig": "af693856"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.genlitecpower.com/90KVA-Deutz-Diesel-Generator-50Hz-p.html",
+   "name": "50Hz 72kW 90kVA Deutz BF4M2012C G2 Diesel Generator",
+   "rows": 20,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "made_in",
+    "fuel_100",
+    "genset_type",
+    "phases",
+    "power_factor",
+    "voltage",
+    "tank",
+    "iso8528_class",
+    "standards",
+    "weight",
+    "fuel_50",
+    "fuel_75",
+    "ambient",
+    "breaker",
+    "battery",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.genlitecpower.com/80KVA-Deutz-Diesel-Generator-50Hz-p.html",
+   "name": "50Hz 64kW 80kVA Deutz BF4M2012C G1 Diesel Generator",
+   "rows": 19,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "made_in",
+    "fuel_100",
+    "genset_type",
+    "phases",
+    "power_factor",
+    "voltage",
+    "tank",
+    "brand",
+    "weight",
+    "battery",
+    "fuel_75",
+    "fuel_50",
+    "ambient",
+    "breaker",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.genlitecpower.com/50hz-400kva-sdec-6etaa128-g32-diesel-generator-p.html",
+   "name": "50Hz 320kW 400kVA SDEC 6ETAA12.8-G32 Diesel Generator",
+   "rows": 19,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "fuel_100",
+    "genset_type",
+    "phases",
+    "power_factor",
+    "voltage",
+    "tank",
+    "battery",
+    "weight",
+    "dimensions",
+    "fuel_75",
+    "fuel_50",
+    "ambient",
+    "breaker",
+    "brand",
+    "noise"
+   ]
+  }
+ ],
+ "status": {
+  "200": 733,
+  "404": 19,
+  "err": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 12,
+ "webNewExamples": [
+  "STANDBY100",
+  "PRIME100",
+  "PRIME75",
+  "PRIME50",
+  "PRIME25",
+  "CONTINUOUS100",
+  "MODELGPD25D6GPD25S6",
+  "MODELGPD38D6GPD38S6",
+  "MODELGPD50D6GPD50S6",
+  "MODELGPD60D6GPD60S6",
+  "MODELGPD68D6GPD68S6",
+  "MODELGPD82D6GPD82S6"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 638,
+  "frequency": 638,
+  "made_in": 241,
+  "fuel_100": 507,
+  "genset_type": 484,
+  "phases": 638,
+  "power_factor": 382,
+  "voltage": 476,
+  "tank": 432,
+  "iso8528_class": 21,
+  "standards": 27,
+  "weight": 14,
+  "fuel_50": 388,
+  "fuel_75": 388,
+  "ambient": 358,
+  "breaker": 459,
+  "battery": 344,
+  "noise": 257,
+  "brand": 275,
+  "dimensions": 21,
+  "overload": 4,
+  "fuel": 6,
+  "freq_regulation": 1,
+  "current": 13
+ },
+ "stopped": false,
+ "minutes": 26,
+ "done": true
+}

@@ -1,0 +1,234 @@
+{
+ "id": "penlucky",
+ "at": "2026-12-12T11:14:55.333Z",
+ "sites": [
+  "https://penlucky.com/"
+ ],
+ "models": 263,
+ "have": {
+  "model": 263,
+  "power": 250,
+  "fuel": 21,
+  "dimensions": 251
+ },
+ "perSite": [
+  {
+   "site": "https://penlucky.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 113,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 90,
+ "productPagesMatched": 6,
+ "ourModelsOnWeb": 263,
+ "tablePages": 45,
+ "pdf": [
+  {
+   "url": "https://penluckypower.msupernova.com/wp-content/uploads/sites/233/2024/06/PENLUCKY-POWER-CATALOG.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 820325
+  },
+  {
+   "url": "https://penluckypower.msupernova.com/wp-content/uploads/sites/233/2024/02/00-Weichai-Marine-Guide_2023_S.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4234955
+  }
+ ],
+ "probes": 4,
+ "samples": [
+  {
+   "url": "https://penluckypower.msupernova.com/wp-content/uploads/sites/233/2024/06/PENLUCKY-POWER-CATALOG.pdf",
+   "kind": "catalogue",
+   "from": "https://penlucky.com/parts-and-service/downloads/",
+   "size": 820325,
+   "pages": 15,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 18.0 (Windows)",
+   "fonts": 8,
+   "chars": 20130,
+   "perPage": 1342,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 195,
+   "kvaValues": 12,
+   "fields": [
+    "genset_type",
+    "power",
+    "frequency",
+    "voltage",
+    "dimensions"
+   ],
+   "layout": {
+    "keys": [
+     "start",
+     "dims"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://penluckypower.msupernova.com/wp-content/uploads/sites/233/2024/02/00-Weichai-Marine-Guide_2023_S.pdf",
+   "kind": "khac",
+   "from": "https://penlucky.com/parts-and-service/downloads/",
+   "size": 4234955,
+   "pages": 78,
+   "producer": "Adobe PDF Library 16.0.3",
+   "creator": "Adobe InDesign 17.0 (Windows)",
+   "fonts": 35,
+   "chars": 103913,
+   "perPage": 1332,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "battery",
+    "fuel_100",
+    "standards",
+    "ambient",
+    "power",
+    "overload",
+    "noise",
+    "weight",
+    "frequency",
+    "genset_type",
+    "dimensions",
+    "fuel",
+    "phases"
+   ],
+   "layout": {
+    "keys": [
+     "emission",
+     "fuel",
+     "speed",
+     "ambient",
+     "gov",
+     "engPower",
+     "runtime",
+     "noise",
+     "bore",
+     "disp",
+     "asp",
+     "dims"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "af122b59"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://penlucky.com/generator/diesel-industrial-generators/yuchai-generator/",
+   "name": "Yuchai Generator",
+   "rows": 130,
+   "matched": true,
+   "fields": [
+    "standards",
+    "frequency",
+    "voltage",
+    "power",
+    "dimensions",
+    "genset_type",
+    "brand",
+    "breaker",
+    "tank",
+    "noise",
+    "battery"
+   ]
+  },
+  {
+   "url": "https://penlucky.com/generator/diesel-industrial-generators/cummins-generator/",
+   "name": "Cummins Generator",
+   "rows": 112,
+   "matched": true,
+   "fields": [
+    "standards",
+    "frequency",
+    "voltage",
+    "power",
+    "dimensions",
+    "genset_type",
+    "brand",
+    "breaker",
+    "tank",
+    "noise",
+    "battery"
+   ]
+  },
+  {
+   "url": "https://penlucky.com/generator/diesel-industrial-generators/weichai-generator/",
+   "name": "Weichai Generator",
+   "rows": 96,
+   "matched": true,
+   "fields": [
+    "standards",
+    "frequency",
+    "voltage",
+    "power",
+    "dimensions",
+    "genset_type",
+    "brand",
+    "breaker",
+    "tank",
+    "noise",
+    "battery"
+   ]
+  }
+ ],
+ "status": {
+  "200": 113,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 180,
+ "webNewExamples": [
+  "SC25K62015CA1",
+  "SC25K67013CA1",
+  "SC25K66515CA1",
+  "SC25K70018CA1",
+  "SC25K75018CA1",
+  "SC25K76015CA1",
+  "SC25K80015CA1",
+  "SC25K80018CA1",
+  "SC25K57010CF1",
+  "SC25K57015CF1",
+  "SC25K65010CF1",
+  "SC25K65015CF1"
+ ],
+ "maybeLinks": 4,
+ "productFieldPages": {
+  "standards": 90,
+  "frequency": 30,
+  "voltage": 31,
+  "power": 90,
+  "dimensions": 46,
+  "genset_type": 14,
+  "brand": 21,
+  "breaker": 4,
+  "tank": 4,
+  "noise": 32,
+  "battery": 5,
+  "fuel_100": 33,
+  "weight": 49,
+  "fuel_50": 3,
+  "made_in": 11,
+  "overload": 1,
+  "fuel": 24,
+  "phases": 24
+ },
+ "stopped": false,
+ "minutes": 3,
+ "done": true
+}

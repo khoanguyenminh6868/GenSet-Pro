@@ -1,0 +1,113 @@
+{
+ "id": "mingbang-mbkl",
+ "at": "2026-12-12T11:20:21.447Z",
+ "sites": [
+  "http://www.generatorset-china.com/"
+ ],
+ "models": 142,
+ "have": {
+  "model": 142,
+  "power": 142,
+  "dimensions": 77,
+  "fuel_100": 135,
+  "fuel": 2
+ },
+ "perSite": [
+  {
+   "site": "http://www.generatorset-china.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 2,
+   "fetched": 129,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 78,
+ "productPagesMatched": 52,
+ "ourModelsOnWeb": 142,
+ "tablePages": 76,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.generatorset-china.com/diesel-generator-set/open-type-diesel-generator-set/cummins-diesel-generator-set.html",
+   "name": "CUMMINS Diesel Generator Set",
+   "rows": 51,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "brand",
+    "frequency",
+    "power",
+    "fuel_100"
+   ]
+  },
+  {
+   "url": "http://www.generatorset-china.com/diesel-generator-set/silent-type-diesel-generator-set/cummins-silent-diesel-generator-set.html",
+   "name": "CUMMINS Silent Diesel Generator Set",
+   "rows": 51,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "brand",
+    "ambient",
+    "noise",
+    "power",
+    "fuel_100",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "http://www.generatorset-china.com/diesel-generator-set/trailer-type-diesel-generator-set/cummins-trailer-type-generator-set.html",
+   "name": "CUMMINS Trailer Type Generator Set",
+   "rows": 51,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "brand",
+    "dimensions",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 129,
+  "404": 8
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 1,
+ "webNewExamples": [
+  "NOISE7M"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 62,
+  "brand": 78,
+  "frequency": 62,
+  "power": 78,
+  "fuel_100": 50,
+  "ambient": 7,
+  "noise": 24,
+  "dimensions": 61,
+  "fuel_75": 6,
+  "fuel_50": 6,
+  "battery": 15,
+  "tank": 24,
+  "voltage": 61,
+  "phases": 64,
+  "breaker": 6,
+  "power_factor": 48,
+  "weight": 36,
+  "made_in": 2,
+  "overload": 3,
+  "standards": 9
+ },
+ "stopped": false,
+ "minutes": 4,
+ "done": true
+}

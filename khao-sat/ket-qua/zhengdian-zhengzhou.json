@@ -1,0 +1,115 @@
+{
+ "id": "zhengdian-zhengzhou",
+ "at": "2026-12-12T11:23:55.048Z",
+ "sites": [
+  "http://www.wfcyfdj.net/"
+ ],
+ "models": 114,
+ "have": {
+  "model": 114,
+  "power": 98,
+  "current": 104,
+  "dimensions": 114,
+  "weight": 109,
+  "fuel_100": 87,
+  "fuel": 2
+ },
+ "perSite": [
+  {
+   "site": "http://www.wfcyfdj.net/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 20,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 11,
+ "productPagesMatched": 10,
+ "ourModelsOnWeb": 114,
+ "tablePages": 11,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.wfcyfdj.net/sbkms.htm",
+   "name": "康明斯发电机组|康明斯柴油发电机组|康明斯发电机|康明斯柴油发电机---郑州郑电发电机有限公司专业生产柴油发电机组",
+   "rows": 34,
+   "matched": true,
+   "fields": [
+    "current",
+    "dimensions",
+    "weight",
+    "noise",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "http://www.wfcyfdj.net/sbsc.htm",
+   "name": "上柴柴油发电机组|上柴发电机组|上股柴油发电机组|上股发电机组---郑州郑电发电机有限公司专业生产柴油发电机组",
+   "rows": 28,
+   "matched": true,
+   "fields": [
+    "brand",
+    "power",
+    "current",
+    "dimensions",
+    "noise",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "http://www.wfcyfdj.net/sbcyfdj.htm",
+   "name": "船用柴油发电机组|船用发电机组|船用机组|船用柴油发电机---郑州郑电发电机有限公司专业生产柴油发电机组",
+   "rows": 22,
+   "matched": true,
+   "fields": [
+    "current",
+    "dimensions",
+    "weight",
+    "power",
+    "noise",
+    "genset_type"
+   ]
+  }
+ ],
+ "status": {
+  "200": 20
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 39,
+ "webNewExamples": [
+  "ZS195",
+  "ZS195S",
+  "ZS195M",
+  "ZS195N",
+  "ZS195NM",
+  "ZS1100A2",
+  "ZL1100",
+  "ZS1100S",
+  "ZS1100Y",
+  "ZS1100M",
+  "ZS1100M1",
+  "ZS1100N"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "current": 9,
+  "dimensions": 10,
+  "weight": 9,
+  "noise": 11,
+  "genset_type": 11,
+  "brand": 3,
+  "power": 2,
+  "load_step": 1,
+  "fuel_100": 1
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

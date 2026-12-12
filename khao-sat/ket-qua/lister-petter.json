@@ -1,0 +1,453 @@
+{
+ "id": "lister-petter",
+ "at": "2026-12-12T11:24:31.922Z",
+ "sites": [
+  "https://listerpetter.com/"
+ ],
+ "models": 76,
+ "have": {
+  "model": 76,
+  "power": 76
+ },
+ "perSite": [
+  {
+   "site": "https://listerpetter.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 695,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 215,
+ "productPagesMatched": 214,
+ "ourModelsOnWeb": 60,
+ "tablePages": 13,
+ "pdf": [
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/Lister-Petter-Price-List-20250626%EF%BC%88FOB-UK-OR-FOB-FUZHOU-USD-Industrial.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 255503
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/Lister-Petter-Price-List-20250626%EF%BC%88FOB-UK-OR-FOB-FUZHOU-USD-TRUK.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 206111
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/Lister-Petter-Price-List-20250626%EF%BC%88FOB-UK-OR-FOB-FUZHOU-USD-BESS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 260218
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/Lister-Petter-Price-List-20250626%EF%BC%88FOB-UK-OR-FOB-FUZHOU-USD-IndustrialUK.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 194492
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/Lister-Petter-Price-List-20250626%EF%BC%88FOB-UK-OR-FOB-FUZHOU-USD-Venus.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 272083
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/Lister-Petter-Price-List-20250626%EF%BC%88FOB-UK-OR-FOB-FUZHOU-USD-Alpha.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 431396
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/Lister-Petter-Price-List-20250626%EF%BC%88FOB-UK-OR-FOB-FUZHOU-USD-Gas.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 181089
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/Lister-Petter-Price-List-20250626%EF%BC%88FOB-UK-OR-FOB-FUZHOU-USD-Industrial-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 255503
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/Lister-Petter-Price-List-20250626%EF%BC%88FOB-UK-OR-FOB-FUZHOU-USD-Mercury-Max-Venus-Max-Mars-Max.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 524294
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/Lister-Petter-Price-List-20250626%EF%BC%88FOB-UK-OR-FOB-FUZHOU-USD-Portable-.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 247441
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/Lister-Petter-Price-List-20250626%EF%BC%88FOB-UK-OR-FOB-FUZHOU-USD-Starlite-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 255606
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/Lister-Petter-Price-List-20250626%EF%BC%88FOB-UK-OR-FOB-FUZHOU-USD-TR-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 220421
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/G-Drive-Engine-Jupiter-Range-Guide1.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1690083
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/G-Drive-Engine-Range-Guide-V2509.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 4177142
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/Generating-Set-Power-Selector-V2509.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2522036
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/Industrial-Engine-Selector-V2407.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11193015
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/Lister-Petter-Energy-Storage-System-V202510.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4534214
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/Petrol-Genset-catalogue-2024.9.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 3603458
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/LP4B27NG1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 496540
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/LP4E36NG1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 521035
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/LP4E51NG1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 525862
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/LP6E77NG1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 483805
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/LP6E128NG1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 514334
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/LP6E156NG1-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 519290
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/10733-LPW-Engines-TDS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2537701
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/10736-LPWX-Engines-TDS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2493116
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/10739-TR-Engines-TDS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1975489
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/10739-TR-Industrial-Engines-TDS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4123741
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/10774-TR-Water-Pump-Engines-TDS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3380699
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/10807-LP-Water-Pump-Engines-TDS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4362658
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/10816-TR-Generator-Engines-TDS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2670610
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/10819-LP-Industrial-Engines-TDS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4532699
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/TR219G1-data-sheet-2024.2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 833376
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/TR328G1-data-sheet-2024.2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 789062
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/TR438G1-data-sheet-2024.2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 874089
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/TR441G1-data-sheet-2024.2-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 864571
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/TR661G1-data-sheet-2024.2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 865793
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/TR661G2-data-sheet-2024.2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 827091
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2026/12/LP613EG3-1500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 589547
+  }
+ ],
+ "probes": 74,
+ "samples": [
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/Lister-Petter-Price-List-20250626%EF%BC%88FOB-UK-OR-FOB-FUZHOU-USD-Industrial.pdf",
+   "kind": "to-may",
+   "from": "https://listerpetter.com/lp-price-list/",
+   "size": 255503,
+   "pages": 2,
+   "producer": "Adobe PDF Library 20.6.66",
+   "creator": "Acrobat PDFMaker 20 Excel 版",
+   "fonts": 3,
+   "chars": 1786,
+   "perPage": 893,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "genset_type"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "emission"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/Lister-Petter-Price-List-20250626%EF%BC%88FOB-UK-OR-FOB-FUZHOU-USD-TRUK.pdf",
+   "kind": "to-may",
+   "from": "https://listerpetter.com/lp-price-list/",
+   "size": 206111,
+   "pages": 1,
+   "producer": "Adobe PDF Library 20.6.66",
+   "creator": "Acrobat PDFMaker 20 Excel 版",
+   "fonts": 2,
+   "chars": 1404,
+   "perPage": 1404,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power",
+    "battery",
+    "iso8528_class",
+    "standards"
+   ],
+   "layout": {
+    "keys": [
+     "engPower"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://listerpetter.com/wp-content/uploads/2025/10/G-Drive-Engine-Jupiter-Range-Guide1.pdf",
+   "kind": "catalogue",
+   "from": "https://listerpetter.com/zh/catalogue/",
+   "size": 1690083,
+   "pages": 2,
+   "producer": "",
+   "creator": "",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://listerpetter.com/product/industrial-engine-sa435i1/",
+   "name": "Industrial Engine SA435i1",
+   "rows": 6,
+   "matched": true,
+   "fields": [
+    "power",
+    "dimensions",
+    "fuel",
+    "battery",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://listerpetter.com/product/industrial-engine-lp430evi1/",
+   "name": "Industrial Engine LP430EVi1",
+   "rows": 6,
+   "matched": true,
+   "fields": [
+    "power",
+    "dimensions",
+    "fuel",
+    "battery",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://listerpetter.com/product/industrial-engine-lp311evi1/",
+   "name": "Industrial Engine LP311EVi1",
+   "rows": 6,
+   "matched": true,
+   "fields": [
+    "power",
+    "dimensions",
+    "fuel",
+    "battery",
+    "genset_type"
+   ]
+  }
+ ],
+ "status": {
+  "200": 695
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 74,
+ "productFieldPages": {
+  "power": 133,
+  "dimensions": 50,
+  "fuel": 200,
+  "battery": 110,
+  "genset_type": 111,
+  "ambient": 142,
+  "weight": 188,
+  "frequency": 51,
+  "noise": 58,
+  "voltage": 15,
+  "standards": 34,
+  "fuel_100": 34,
+  "overload": 12,
+  "brand": 1
+ },
+ "stopped": false,
+ "minutes": 53,
+ "done": true
+}

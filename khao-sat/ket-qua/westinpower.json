@@ -1,0 +1,1464 @@
+{
+ "id": "westinpower",
+ "at": "2026-12-12T11:09:20.954Z",
+ "sites": [
+  "https://power-gensets.com/"
+ ],
+ "models": 415,
+ "have": {
+  "model": 415,
+  "power": 415,
+  "dimensions": 266,
+  "fuel": 71,
+  "weight": 32,
+  "current": 160,
+  "breaker": 24,
+  "battery": 24,
+  "power_factor": 136,
+  "freq_regulation": 130,
+  "fuel_100": 150,
+  "fuel_75": 123,
+  "fuel_50": 123,
+  "voltage": 70,
+  "frequency": 3
+ },
+ "perSite": [
+  {
+   "site": "https://power-gensets.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 42,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 21,
+ "productPagesMatched": 19,
+ "ourModelsOnWeb": 408,
+ "tablePages": 18,
+ "pdf": [
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP22/TP22T-404A-22G1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 682380
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP22/TP22T-404D-22G.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 682903
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP22/TP22L-404A-22G1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 690906
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP22/TP22L-404D-22G.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 691503
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP22/TP22Z-404A-22G1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 668081
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP22/TP22Z-404D-22G.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 668580
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP33/TP33T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 682618
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP33/TP33L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 690964
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP33/TP33Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 668198
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP50/TP50T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 682750
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP50/TP50L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 691359
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP50/TP50Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 668383
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP66/TP66T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 683433
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP66/TP66L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 691501
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP66/TP66Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 668309
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP110/TP110T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 682234
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP110/TP110L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 691387
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP110/TP110Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 668696
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP165/TP165T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 704401
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP165/TP165L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 713813
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP165/TP165Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 690584
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP220/TP220T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 705091
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP220/TP220TS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 888448
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP220/TP220L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 714070
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP220/TP220LS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 897224
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP220/TP220Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 690574
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP220/TP220ZS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 885902
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP275/TP275T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 689797
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP275/TP275L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 691216
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP275/TP275Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 686446
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP385/TP385T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 704678
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP385/TP385L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 712270
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP385/TP385Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 702255
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP500/TP500T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 688993
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP500/TP500L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 696659
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP500/TP500Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 685956
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP550/TP550T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 689361
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP550/TP550L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 774395
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP550/TP550Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 763642
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP660/TP660L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 693012
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP660/TP660T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 687947
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP660/TP660Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 681878
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP700/TP700L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 692402
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP700/TP700T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 687806
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP700/TP700Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 681602
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP880/TP880T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 688295
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP880/TP880L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 695591
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP880/TP880Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 684437
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP1100/TP1100T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 700017
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP1100/TP1100L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 707732
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP1100/TP1100Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 696745
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP1375/TP1375L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 761905
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP1375/TP1375T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 716520
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP1375/TP1375Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 712937
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP1650/TP1650L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 723184
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP1650/TP1650T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 716126
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP1650/TP1650Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 713270
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP2250/TP2250T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 715883
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP2250/TP2250L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 722952
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP2250/TP2250Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 712892
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP2500/TP2500T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 716709
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP2500/TP2500L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 723951
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX1000/TX1000T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 701846
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX1000/TX1000L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 716355
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX1000/TX1000Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 696193
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX1100/TX1100T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 702324
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX1100/TX1100L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 717479
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX1100/TX1100Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 693889
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX1375/TX1375L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 716180
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX1375/TX1375T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 707878
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX1375/TX1375Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 685206
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX1500/TX1500T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 708323
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX1500/TX1500L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 691349
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX1500/TX1500Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 688963
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX2000/TX2000T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 708342
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX2000/TX2000L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 696780
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX2000/TX2000Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 686036
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX2250/TX2250T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 755881
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX2250/TX2250L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 702287
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX2250/TX2250Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 688024
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX2750/TX2750T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 849419
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX2750/TX2750L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 701447
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX3000/TX3000T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 705946
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX3000/TX3000L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 701847
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX3300/TX3300T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 705964
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TX/TX3300/TX3300L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 701668
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TMC/TMC1650/TMC1650T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 652357
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TMC/TMC1650/TMC1650L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 658939
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TMC/TMC1650/TMC1650Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 648416
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TMC/TMC1900/TMC1900T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 670196
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TMC/TMC1900/TMC1900L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 676791
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TMC/TMC1900/TMC1900Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 665835
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TMC/TMC2000/TMC2000T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 670160
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TMC/TMC2000/TMC2000L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 676606
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TMC/TMC2000/TMC2000Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 676771
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TMC/TMC2250/TMC2250T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 670010
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TMC/TMC2250/TMC2250L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 676407
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TMC/TMC2250/TMC2250Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 666095
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TMC/TMC2500/TMC2500T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 773785
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TMC/TMC2500/TMC2500L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 779423
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TB/TB44/TB44T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 802295
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TB/TB44/TB44L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 810570
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TB/TB110/TB110T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 804234
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TB/TB110/TB110L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 812082
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TB/TB275/TB275T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 804321
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TB/TB275/TB275L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 812300
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TB/TB550/TB550T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 765126
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TB/TB550/TB550L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 773193
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TB/TB1000/TB1000T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 821151
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TB/TB1000/TB1000L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 812144
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TB/TB1120/TB1120T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 829275
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TB/TB1120/TB1120L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 836206
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TB/TB1650/TB1650T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 828925
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TB/TB1650/TB1650L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 836041
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TB/TB2500/TB2500T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 829623
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TB/TB2500/TB2500L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 836073
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TY/TY275Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 622615
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TY/TY825Z-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 617946
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TY/TY1100Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 619656
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TY/TY1375Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 619389
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TY/TY1650Z.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 620241
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TP/TP220(127%20220V)/TP220TS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 888554
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TP/TP220(127%20220V)/TP220LS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 897230
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TP/TP220(127%20220V)/TP220ZS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 885902
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TP/TP220(220%20380V)/TP220TS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 888326
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TP/TP220(220%20380V)/TP220LS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 897224
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TP/TP385(127%20220V)/TP385TS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 888479
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TP/TP385(127%20220V)/TP385LS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 897418
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TP/TP385(127%20220V)/TP385ZS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 885897
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TP/TP385(220%20380V)/TP385TS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 887911
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TP/TP385(220%20380V)/TP385LS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 897393
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TP/TP1100(127%20220V)/TP1100TS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 891041
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TP/TP1100(127%20220V)/TP1100LS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 891829
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TP/TP1100(127%20220V)/TP1100ZS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 888047
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TP/TP1100(220%20380V)/TP1100TS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 891044
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TP/TP1100(220%20380V)/TP1100LS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 893821
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TP/TP1375(127%20220V)/TP1375TS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 900201
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TP/TP1375(127%20220V)/TP1375LS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 900206
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TP/TP1375(220%20380V)/TP1375TS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 900114
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TP/TP1375(220%20380V)/TP1375LS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 907894
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TP/TP1650(127%20220V)/TP1650LS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 905643
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TP/TP1650(220%20380V)/TP1650TS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 900196
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TP/TP1650(220%20380V)/TP1650LS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 907786
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TS0/TS0165(127%20220V)/TSO165ZS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 799240
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TS0/TS0165(220%20380V)/TSO165ZS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 799080
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TX/TX1500(127%20220V)/TX1500TS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 886772
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TX/TX1500(127%20220V)/TX1150LS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 904226
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TX/TX1500(220%20380V)/TX1500TS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 886706
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TX/TX1500(220%20380V)/TX1500LS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 857540
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TX/TX2500(220%20380V)/TX2500TS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 885301
+  },
+  {
+   "url": "https://power-gensets.com/pdf/60Hz/TX/TX2500(220%20380V)/TX2500LS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 894403
+  },
+  {
+   "url": "https://power-gensets.com/pdf/gas/RN-NT/RN255NT.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1180989
+  },
+  {
+   "url": "https://power-gensets.com/pdf/gas/RN-NT/RN320NT.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1479208
+  },
+  {
+   "url": "https://power-gensets.com/pdf/gas/RN-NT/RN370NT.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1317251
+  },
+  {
+   "url": "https://power-gensets.com/pdf/gas/RN-NT/RN425NT.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1170163
+  },
+  {
+   "url": "https://power-gensets.com/pdf/gas/RN-NT/RN650NT.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1400371
+  },
+  {
+   "url": "https://power-gensets.com/pdf/gas/RN-PT/RN384PT.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 593095
+  },
+  {
+   "url": "https://power-gensets.com/pdf/gas/RN-PT/RN468PT.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 599420
+  },
+  {
+   "url": "https://power-gensets.com/pdf/gas/RN-PT/RN510PT.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 593694
+  },
+  {
+   "url": "https://power-gensets.com/pdf/gas/RN-PT/RN625PT.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 594795
+  },
+  {
+   "url": "https://power-gensets.com/pdf/gas/RN-PT/RN1094PT.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 598737
+  },
+  {
+   "url": "https://power-gensets.com/pdf/gas/RN-PT/RN1250PT.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 594927
+  },
+  {
+   "url": "https://power-gensets.com/pdf/gas/LY/LY1200-T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 375592
+  },
+  {
+   "url": "https://power-gensets.com/pdf/gas/LY/LY1600-T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 375573
+  },
+  {
+   "url": "https://power-gensets.com/pdf/gas/RN-BT/RN1750BT.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 508385
+  },
+  {
+   "url": "https://power-gensets.com/pdf/Controller/AGC150.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 839848
+  },
+  {
+   "url": "https://power-gensets.com/pdf/Controller/SGC420.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 824481
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP22/TP22T-404A-22G1.pdf",
+   "kind": "to-may",
+   "from": "https://power-gensets.com/download.html",
+   "size": 682380,
+   "pages": 4,
+   "producer": "Microsoft® Word 2010",
+   "creator": "Microsoft® Word 2010",
+   "fonts": 12,
+   "chars": 5702,
+   "perPage": 1426,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 0,
+   "fields": [
+    "frequency",
+    "voltage",
+    "phases",
+    "power",
+    "current",
+    "power_factor",
+    "fuel_100",
+    "tank",
+    "genset_type",
+    "noise",
+    "dimensions",
+    "weight",
+    "standards",
+    "overload",
+    "battery",
+    "freq_regulation",
+    "fuel_75",
+    "fuel_50",
+    "ambient"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "current",
+     "speed",
+     "pf",
+     "fuel",
+     "tank",
+     "noise",
+     "dims",
+     "weight",
+     "standards",
+     "cyl",
+     "disp"
+    ],
+    "producer": "Microsoft® Word",
+    "sig": "3f016966"
+   }
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP22/TP22T-404D-22G.pdf",
+   "kind": "to-may",
+   "from": "https://power-gensets.com/download.html",
+   "size": 682903,
+   "pages": 4,
+   "producer": "Microsoft® Word 2010",
+   "creator": "Microsoft® Word 2010",
+   "fonts": 12,
+   "chars": 5699,
+   "perPage": 1425,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 0,
+   "fields": [
+    "frequency",
+    "voltage",
+    "phases",
+    "power",
+    "current",
+    "power_factor",
+    "fuel_100",
+    "tank",
+    "genset_type",
+    "noise",
+    "dimensions",
+    "weight",
+    "standards",
+    "overload",
+    "battery",
+    "freq_regulation",
+    "fuel_75",
+    "fuel_50",
+    "ambient"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "current",
+     "speed",
+     "pf",
+     "fuel",
+     "tank",
+     "noise",
+     "dims",
+     "weight",
+     "standards",
+     "cyl",
+     "disp"
+    ],
+    "producer": "Microsoft® Word",
+    "sig": "3f016966"
+   }
+  },
+  {
+   "url": "https://power-gensets.com/pdf/50Hz/TP/TP22/TP22L-404A-22G1.pdf",
+   "kind": "to-may",
+   "from": "https://power-gensets.com/download.html",
+   "size": 690906,
+   "pages": 4,
+   "producer": "Microsoft® Word 2010",
+   "creator": "Microsoft® Word 2010",
+   "fonts": 12,
+   "chars": 5987,
+   "perPage": 1497,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 0,
+   "fields": [
+    "frequency",
+    "voltage",
+    "phases",
+    "power",
+    "current",
+    "power_factor",
+    "fuel_100",
+    "tank",
+    "genset_type",
+    "noise",
+    "dimensions",
+    "weight",
+    "standards",
+    "overload",
+    "battery",
+    "freq_regulation",
+    "fuel_75",
+    "fuel_50",
+    "ambient"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "current",
+     "speed",
+     "pf",
+     "fuel",
+     "tank",
+     "noise",
+     "dims",
+     "weight",
+     "standards",
+     "cyl",
+     "disp"
+    ],
+    "producer": "Microsoft® Word",
+    "sig": "3f016966"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://power-gensets.com/1-diesel-generators.html",
+   "name": "Diesel Generators | Industrial Generator Set | Westinpower",
+   "rows": 157,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "fuel",
+    "power",
+    "voltage"
+   ]
+  },
+  {
+   "url": "https://power-gensets.com/3-1-2-perkins-diesel-engine-series.html",
+   "name": "Diesel Generator Sets with Perkins Engines | Westinpower",
+   "rows": 91,
+   "matched": true,
+   "fields": [
+    "power",
+    "fuel_100",
+    "noise",
+    "tank",
+    "genset_type",
+    "standards",
+    "battery",
+    "voltage",
+    "frequency",
+    "power_factor",
+    "phases",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "https://power-gensets.com/3-1-3-sdec-diesel-engine-series.html",
+   "name": "Diesel Generator Sets with SDEC Engines | Westinpower",
+   "rows": 72,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "standards",
+    "battery",
+    "voltage",
+    "fuel_100",
+    "frequency",
+    "power_factor",
+    "phases",
+    "dimensions"
+   ]
+  }
+ ],
+ "status": {
+  "200": 42
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 18,
+  "frequency": 21,
+  "fuel": 11,
+  "power": 21,
+  "voltage": 17,
+  "fuel_100": 10,
+  "noise": 2,
+  "tank": 1,
+  "standards": 10,
+  "battery": 10,
+  "power_factor": 10,
+  "phases": 10,
+  "dimensions": 10,
+  "current": 2,
+  "weight": 3,
+  "breaker": 2,
+  "ambient": 1
+ },
+ "stopped": false,
+ "minutes": 5,
+ "done": true
+}

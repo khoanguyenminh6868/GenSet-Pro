@@ -1,0 +1,133 @@
+{
+ "id": "elitech-power",
+ "at": "2026-12-12T09:29:07.117Z",
+ "sites": [
+  "https://elitechpower.com/"
+ ],
+ "models": 485,
+ "have": {
+  "model": 485,
+  "power": 478,
+  "frequency": 474,
+  "phases": 485
+ },
+ "perSite": [
+  {
+   "site": "https://elitechpower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 3976,
+   "left": 41,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 3823,
+ "productPagesMatched": 1398,
+ "ourModelsOnWeb": 484,
+ "tablePages": 2616,
+ "pdf": [],
+ "probes": 9,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://elitechpower.com/technical-data-center/",
+   "name": "Elitech Power Technical Resource Center",
+   "rows": 417,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "brand",
+    "phases",
+    "standards",
+    "frequency"
+   ]
+  },
+  {
+   "url": "https://elitechpower.com/product/40kva-deutz-diesel-generator/",
+   "name": "40kVA Deutz Diesel Generator | Engine Model BFM3G2",
+   "rows": 18,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "brand",
+    "phases",
+    "standards",
+    "frequency",
+    "tank",
+    "battery",
+    "voltage",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://elitechpower.com/product/20kva-deutz-diesel-generator/",
+   "name": "20kVA Deutz Diesel Generator | Engine Model D226B3D",
+   "rows": 17,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "brand",
+    "phases",
+    "standards",
+    "frequency",
+    "tank",
+    "battery",
+    "voltage",
+    "made_in"
+   ]
+  }
+ ],
+ "status": {
+  "200": 3976,
+  "404": 16
+ },
+ "refusals": [],
+ "robotsSkipped": 1,
+ "webNewCodes": 50,
+ "webNewExamples": [
+  "EPS22PKV",
+  "EPS55CU3S",
+  "EPS110CU3S",
+  "EPS200PK3S",
+  "EPS330CU3H",
+  "EPS550PK3S",
+  "EPS880CU3S",
+  "EPS1250CU3S",
+  "EPS1650PK3S",
+  "EPS2500CU3S",
+  "EPS11YAV",
+  "EPS17YAV"
+ ],
+ "maybeLinks": 9,
+ "productFieldPages": {
+  "genset_type": 3823,
+  "power": 3823,
+  "brand": 3823,
+  "phases": 3823,
+  "standards": 3823,
+  "frequency": 3823,
+  "tank": 1193,
+  "battery": 1030,
+  "voltage": 53,
+  "made_in": 1449,
+  "fuel_100": 476,
+  "noise": 28,
+  "dimensions": 26,
+  "breaker": 4,
+  "current": 3,
+  "ambient": 4,
+  "power_factor": 20,
+  "weight": 17,
+  "fuel_75": 10,
+  "fuel": 2
+ },
+ "stopped": false,
+ "minutes": 100,
+ "done": true
+}

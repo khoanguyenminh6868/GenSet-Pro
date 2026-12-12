@@ -1,0 +1,56 @@
+{
+ "id": "pengpai-yangzhou",
+ "at": "2026-12-12T11:18:03.798Z",
+ "sites": [
+  "http://yzppdl.cn/"
+ ],
+ "models": 227,
+ "have": {
+  "model": 227,
+  "power": 198,
+  "fuel_100": 205,
+  "dimensions": 227,
+  "weight": 226,
+  "fuel": 10
+ },
+ "perSite": [
+  {
+   "site": "http://yzppdl.cn/",
+   "robots": -1,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 0,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0,
+   "home": "The operation was aborted due to timeout"
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "403": 1,
+  "timeout": 1
+ },
+ "refusals": [
+  {
+   "url": "http://yzppdl.cn",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

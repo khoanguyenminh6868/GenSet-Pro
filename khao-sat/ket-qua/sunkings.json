@@ -1,0 +1,160 @@
+{
+ "id": "sunkings",
+ "at": "2026-12-12T12:44:45.199Z",
+ "sites": [
+  "https://www.dieselpowergeneratorset.com/"
+ ],
+ "models": 39,
+ "have": {
+  "model": 39,
+  "power": 38,
+  "fuel_100": 36,
+  "voltage": 3,
+  "fuel": 1,
+  "tank": 1,
+  "dimensions": 3,
+  "frequency": 3,
+  "weight": 1,
+  "power_factor": 3,
+  "phases": 1,
+  "current": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.dieselpowergeneratorset.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 1444,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 1162,
+ "productPagesMatched": 250,
+ "ourModelsOnWeb": 39,
+ "tablePages": 320,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.dieselpowergeneratorset.com/sale-26630367-avr-cummins-500kw-diesel-generator-auto-start-noiseless-electric-generator.html",
+   "name": "AVR Cummins 500kw Diesel Generator Auto Start Noiseless Electric Generator",
+   "rows": 68,
+   "matched": true,
+   "fields": [
+    "noise",
+    "genset_type",
+    "voltage",
+    "power",
+    "brand",
+    "made_in",
+    "standards",
+    "frequency",
+    "phases",
+    "fuel_100",
+    "breaker",
+    "battery",
+    "fuel_75",
+    "fuel_50"
+   ]
+  },
+  {
+   "url": "https://www.dieselpowergeneratorset.com/sale-36764189-500kva-diesel-generator-with-cummins-engine-set-super-silent.html",
+   "name": "500kva Diesel Generator With Cummins Engine Set Super Silent",
+   "rows": 38,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "voltage",
+    "brand",
+    "made_in",
+    "standards",
+    "frequency",
+    "current",
+    "phases",
+    "dimensions",
+    "power_factor",
+    "tank",
+    "weight",
+    "fuel_100"
+   ]
+  },
+  {
+   "url": "https://www.dieselpowergeneratorset.com/sale-32276302-water-cooled-3-phase-mega-silent-generator-1000kw-ecu-speed-governor.html",
+   "name": "Water Cooled 3 Phase Mega Silent Generator 1000kw ECU Speed Governor",
+   "rows": 26,
+   "matched": true,
+   "fields": [
+    "phases",
+    "genset_type",
+    "voltage",
+    "power",
+    "brand",
+    "made_in",
+    "standards",
+    "current",
+    "dimensions",
+    "frequency",
+    "power_factor",
+    "tank",
+    "weight",
+    "fuel_100"
+   ]
+  }
+ ],
+ "status": {
+  "200": 1444
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 61,
+ "webNewExamples": [
+  "NOISELEVELLP7M",
+  "SCF2500",
+  "SHX1250",
+  "SHX800",
+  "C1000D5",
+  "SHX2000",
+  "SHX150",
+  "SHX10002",
+  "SCL1375",
+  "SHX1500",
+  "SYF1375",
+  "SCF1238"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "noise": 218,
+  "genset_type": 1162,
+  "voltage": 1162,
+  "power": 1162,
+  "brand": 1106,
+  "made_in": 1095,
+  "standards": 1073,
+  "frequency": 1096,
+  "phases": 771,
+  "fuel_100": 688,
+  "breaker": 125,
+  "battery": 169,
+  "fuel_75": 43,
+  "fuel_50": 44,
+  "current": 816,
+  "dimensions": 309,
+  "power_factor": 531,
+  "tank": 338,
+  "weight": 411,
+  "fuel": 50,
+  "overload": 114,
+  "ambient": 39,
+  "freq_regulation": 6,
+  "load_step": 1
+ },
+ "stopped": false,
+ "minutes": 36,
+ "done": true
+}

@@ -1,0 +1,200 @@
+{
+ "id": "mecca-power",
+ "at": "2026-12-12T09:10:57.471Z",
+ "sites": [
+  "https://www.meccapower.com.cn/"
+ ],
+ "models": 993,
+ "have": {
+  "model": 993,
+  "power": 992,
+  "frequency": 714,
+  "fuel_100": 100,
+  "dimensions": 412,
+  "weight": 412,
+  "fuel": 16
+ },
+ "perSite": [
+  {
+   "site": "https://www.meccapower.com.cn/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 720,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 433,
+ "productPagesMatched": 242,
+ "ourModelsOnWeb": 524,
+ "tablePages": 250,
+ "pdf": [
+  {
+   "url": "https://jmrorwxhnjnrln5q-static.micyjz.com/MC110YT+Generator+Set+Technical+Data-aidllBprKpilnSRokimmlikiq.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 458414
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://jmrorwxhnjnrln5q-static.micyjz.com/MC110YT+Generator+Set+Technical+Data-aidllBprKpilnSRokimmlikiq.pdf",
+   "kind": "to-may",
+   "from": "https://www.meccapower.com.cn/80KW-100KVA-Chinese-Engine-YTO-Diesel-Generator-Set-Silent-Type-pd45094424.html",
+   "size": 458414,
+   "pages": 3,
+   "producer": "",
+   "creator": "WPS 表格",
+   "fonts": 6,
+   "chars": 3612,
+   "perPage": 1204,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "breaker",
+    "tank",
+    "battery",
+    "genset_type",
+    "power",
+    "frequency",
+    "voltage",
+    "power_factor",
+    "phases",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "dimensions",
+    "weight",
+    "overload",
+    "standards",
+    "brand",
+    "ambient",
+    "noise"
+   ],
+   "layout": {
+    "keys": [
+     "tank",
+     "speed",
+     "voltage",
+     "pf",
+     "phase",
+     "fuel",
+     "fuel75",
+     "fuel50",
+     "dims",
+     "weight",
+     "engPower",
+     "bore"
+    ],
+    "producer": "WPS 表格",
+    "sig": "ffc0eff9"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.meccapower.com.cn/50KW-200KW-Industrial-Silent-Type-SDEC-Chinese-Diesel-Generator-pd40550624.html",
+   "name": "50KW-200KW Industrial Silent Type SDEC Chinese Diesel Generator",
+   "rows": 71,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "voltage",
+    "frequency",
+    "tank",
+    "breaker",
+    "noise",
+    "made_in",
+    "brand",
+    "fuel_100"
+   ]
+  },
+  {
+   "url": "https://www.meccapower.com.cn/20KVA-500KVA-Industrial-DCEC-Cummins-Silent-Diesel-Generator-pd40730264.html",
+   "name": "20KVA-500KVA Industrial DCEC Cummins Silent Diesel Generator",
+   "rows": 71,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "voltage",
+    "frequency",
+    "made_in",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.meccapower.com.cn/2000KW-2500KW-High-Voltage-Perkins-Diesel-Generator-for-Military-pd41990234.html",
+   "name": "2000KW-2500KW High Voltage Perkins Diesel Generator for Military",
+   "rows": 68,
+   "matched": true,
+   "fields": [
+    "voltage",
+    "power",
+    "frequency",
+    "weight",
+    "dimensions",
+    "made_in",
+    "genset_type"
+   ]
+  }
+ ],
+ "status": {
+  "200": 720,
+  "404": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 143,
+ "webNewExamples": [
+  "MC1132C",
+  "MC3300C",
+  "MC3760C",
+  "MC3750C",
+  "MC94V",
+  "MC110V",
+  "MC143V",
+  "MC165V",
+  "MC200V",
+  "MC220V",
+  "MC275V",
+  "MC344V"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 412,
+  "power": 433,
+  "voltage": 433,
+  "frequency": 294,
+  "tank": 135,
+  "breaker": 2,
+  "noise": 136,
+  "made_in": 242,
+  "brand": 95,
+  "fuel_100": 190,
+  "weight": 247,
+  "dimensions": 271,
+  "phases": 112,
+  "battery": 37,
+  "standards": 30,
+  "load_step": 25,
+  "current": 10,
+  "freq_regulation": 1,
+  "power_factor": 15,
+  "overload": 3,
+  "fuel_75": 2,
+  "fuel_50": 2,
+  "fuel": 1
+ },
+ "stopped": false,
+ "minutes": 18,
+ "done": true
+}

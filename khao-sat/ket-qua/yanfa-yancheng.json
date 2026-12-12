@@ -1,0 +1,100 @@
+{
+ "id": "yanfa-yancheng",
+ "at": "2026-12-12T11:18:54.110Z",
+ "sites": [
+  "http://www.yanfapower.cn/"
+ ],
+ "models": 173,
+ "have": {
+  "model": 173,
+  "power": 173
+ },
+ "perSite": [
+  {
+   "site": "http://www.yanfapower.cn/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 56,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 13,
+ "productPagesMatched": 13,
+ "ourModelsOnWeb": 173,
+ "tablePages": 13,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.yanfapower.cn/product1.asp?Product_ID=1524",
+   "name": "盐城发电设备有限公司",
+   "rows": 45,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "power",
+    "fuel_100",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "http://www.yanfapower.cn/product1.asp?Product_ID=1528",
+   "name": "盐城发电设备有限公司",
+   "rows": 30,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "power",
+    "fuel_100",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "http://www.yanfapower.cn/product1.asp?Product_ID=1529",
+   "name": "盐城发电设备有限公司",
+   "rows": 28,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "voltage",
+    "power",
+    "fuel_100",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 56,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 13,
+  "frequency": 13,
+  "power": 13,
+  "fuel_100": 13,
+  "dimensions": 13,
+  "weight": 13,
+  "voltage": 3,
+  "overload": 1,
+  "ambient": 1
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

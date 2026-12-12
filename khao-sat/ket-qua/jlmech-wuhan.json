@@ -1,0 +1,140 @@
+{
+ "id": "jlmech-wuhan",
+ "at": "2026-12-12T12:17:26.520Z",
+ "sites": [
+  "https://www.whjlmech.com/"
+ ],
+ "models": 56,
+ "have": {
+  "model": 56,
+  "power": 55,
+  "frequency": 22,
+  "fuel_100": 56,
+  "dimensions": 54,
+  "weight": 54
+ },
+ "perSite": [
+  {
+   "site": "https://www.whjlmech.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 699,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 295,
+ "productPagesMatched": 221,
+ "ourModelsOnWeb": 56,
+ "tablePages": 212,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.whjlmech.com/weichai-diesel-generator/weichai-20kw-generator",
+   "name": "weichai 20kw generator",
+   "rows": 48,
+   "matched": true,
+   "fields": [
+    "brand",
+    "power",
+    "voltage",
+    "frequency",
+    "phases",
+    "genset_type",
+    "standards",
+    "noise",
+    "weight",
+    "tank"
+   ]
+  },
+  {
+   "url": "https://www.whjlmech.com/weichai-diesel-generator/weichai-diesel-generator-33kva",
+   "name": "weichai diesel generator 33kva",
+   "rows": 48,
+   "matched": true,
+   "fields": [
+    "power",
+    "brand",
+    "voltage",
+    "frequency",
+    "phases",
+    "genset_type",
+    "standards",
+    "weight",
+    "fuel_100"
+   ]
+  },
+  {
+   "url": "https://www.whjlmech.com/20-3000kw-diesel-generator/45kva-diesel-generator",
+   "name": "45kVA diesel generator",
+   "rows": 48,
+   "matched": true,
+   "fields": [
+    "power",
+    "brand",
+    "voltage",
+    "frequency",
+    "phases",
+    "genset_type",
+    "standards",
+    "weight",
+    "tank"
+   ]
+  }
+ ],
+ "status": {
+  "200": 699
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 32,
+ "webNewExamples": [
+  "JL64GF",
+  "JL0250B",
+  "JL0300B",
+  "JL0400B",
+  "JL0450B",
+  "JL0500B",
+  "JL0650B",
+  "JL0700B",
+  "JL0900B",
+  "JL1000B",
+  "JL1200B",
+  "JL1400B"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "brand": 41,
+  "power": 283,
+  "voltage": 248,
+  "frequency": 252,
+  "phases": 239,
+  "genset_type": 266,
+  "standards": 244,
+  "noise": 174,
+  "weight": 230,
+  "tank": 58,
+  "fuel_100": 194,
+  "freq_regulation": 11,
+  "overload": 37,
+  "power_factor": 27,
+  "fuel_75": 23,
+  "ambient": 44,
+  "battery": 31,
+  "load_step": 3,
+  "dimensions": 81,
+  "fuel_50": 8,
+  "current": 159,
+  "breaker": 5,
+  "fuel": 13,
+  "iso8528_class": 4
+ },
+ "stopped": false,
+ "minutes": 18,
+ "done": true
+}
