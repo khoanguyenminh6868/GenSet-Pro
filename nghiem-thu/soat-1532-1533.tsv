@@ -34,3 +34,22 @@ mục	PR	mã	chi tiết	kết quả
 5 đột biến #1533	1533	bỏ dòng chốt kiểm	ĐỎ
 5 đột biến #1533	1533	chốt kiểm chỉ ô eye (không-eye không vào)	ĐỎ
 5 đột biến #1533	1533	PRP ≤ ESP chỉ so kW	XANH	N2
+6 URL đã lưu (tự đo, 440 NCC, 29.429 dòng URL kể trùng nơi lưu)	1532	A đoạn lặp	huipu-power n2 (about-us/about-us), krauter n2001-2003 (Uploads/Uploads)	4 URL nguồn chọn tay, 0 trang cào → 0 đổi
+6 URL đã lưu	1532	B host khác website (trang cào n101-999 / 10001-19999)	genpower-turkey n101 www.genpower.com/en/products/alternators (website genpower.com.tr, trang ghi info@genpower.com.tr); xingguang-jiangsu n120-123 www.starlightgenset.com (website jsxggx.com; cùng Jiangsu Starlight Electricity Equipment Co., Ltd.)	5 URL / 2 NCC: nay lỗi "chuyển sang host khác", bảng cũ giữ, không đọc lại tới khi thêm otherWebsites; 0 tên miền phụ
+6 URL đã lưu	1532	C cùng urlKey > 1 số n	27 nhóm	shanhua 5 nhóm cùng ngày 28/10 → lưu 1 bản; 22 nhóm khác ngày → không đổi
+7 ca dựng link (trang → href): [] = bị chặn	1532	L1 /products/ + products/x-generator.html	[]	chặn (đích lặp đoạn, link không tự lặp)
+7 ca dựng link	1532	L2 /news/2024/10/ + 10/x ; L3 /diesel/ + diesel/x ; L4 /en/ + en/x ; L5 /product/p1/ + p1/x ; L8 /50kva/ + 50kva/x ; L10 /products/ + ./products/x	[]	chặn (cùng loại L1)
+7 ca dựng link	1532	L6 / + products/x ; L7 /products/a.html + ../products/x ; L11 /products?x=1 + products/x ; L12 /products + products/x	giữ	không chặn
+7 ca dựng link	1532	L9 trang /a/a/p.html + a/x	[]	chặn (lặp thêm một tầng, đúng thiết kế)
+7 ca dựng base	1532	B1 <!-- <base href="http://dev.local/"> --> + link tương đối	[]	LỖI M1: base trong chú thích được dùng, mọi link bị lọc
+7 ca dựng base	1532	B2 base trong chuỗi <script>	[]	LỖI M1
+7 ca dựng base	1532	B3 <base href="http://staging.other.com/">	[]	M1 (trình duyệt cũng đi sang host đó, nhưng trước PR vẫn đi được)
+7 ca dựng base	1532	B4 base http://www.example.com/ cho trang https://example.com	link ra http://www.example.com/…	giữ (cùng host)
+7 ca dựng base	1532	B5 hai thẻ base ; B6 href="#" ; B7 href="/" ; B8 thuộc tính xuống dòng ; B9 <basefont>	đúng như trình duyệt (thẻ đầu; basefont không tính)	đúng
+7 ca dựng chuyển hướng host (readSite, site example.com)	1532	x → www.x ; http → https ; → m.x ; → X:443 chữ hoa ; → x:8443 ; www.x → x/en/a	trang được ghi, không lỗi	không chặn nhầm
+7 ca dựng chuyển hướng host	1532	x → en.x ; x → shop.x ; x → x.com.cn ; x → x.co.uk ; x → cdn.example-static.net ; x → "x.com." (chấm cuối)	lỗi "chuyển sang host khác", failed = [hỏi, đích], không ghi chữ	tính host khác (M4; chấm cuối là hiếm)
+7 ca dựng trang đã gỡ	1532	soft-404: old-50kw → "/" (đã đọc)	onPage chỉ "https://example.com"; moved [{from old, to "/"}]; failed []	đúng
+7 ca dựng trang đã gỡ	1532	trang mới a,b → series.html chưa đọc	ghi một lần dưới series.html; moved []	đúng
+8 đột biến #1532 (test crawl*.test.mjs)	1532	baseOf luôn địa chỉ trang ; loopLink luôn false ; bỏ vế "trang chứa nó đã lặp" ; bỏ chốt host khác ; failed thiếu địa chỉ đích ; không DỪNG khi mọi trang bắt đầu chuyển đi ; hostOf không bỏ www/m ; bỏ "đích đã đọc không đọc lại" ; bỏ moved ; ghi chữ dưới địa chỉ hỏi ; resultLine không in trang đã gỡ	ĐỎ	cả 11
+8 đột biến #1532	1532	datasheetLinks bỏ <base>	XANH	M2 (không test nào gọi datasheetLinks)
+9 gộp thử	1533+1532	main 3684b314 + a5838ea7 ; main + 0a2d0d97 ; main + cả hai	sạch	2.828 test (1533) / 2.836 test (1532 + cả hai test mới 16/16), 0 lỗi, 2 bỏ qua; verify 0 lỗi (exit 0)
