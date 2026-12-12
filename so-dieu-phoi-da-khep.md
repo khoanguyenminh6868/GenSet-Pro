@@ -485,3 +485,5 @@ Phiên đang chạy khác:
 - 12/12/2026: #1514 nút Thông số chỉ còn icon cạnh nút Sync, tab Tổ máy đứng đầu, MERGED.
 - 12/12/2026: #1498 bản chuẩn giữ đủ bản trần và bản vỏ, MERGED b841e381 (nghiem-thu/soat-1498.md).
 - 12/12/2026: màn đăng nhập trống khi chưa có body, sửa ở #1509 (phiên khác của Khoa), MERGED 6a64c12e.
+- 12/12/2026: #1510 bỏ khối Related Products, MERGED 948f8a99; #1512 Welland đọc đúng cột ESP, MERGED eea06049 (nghiem-thu/soat-1510-1512.md).
+- 12/12/2026: #1516 bộ lọc tab Tổ máy gọn, MERGED 10a8f3c5; #1515 chữ "Máy trần" / "Máy có vỏ giảm thanh", MERGED acfe9a21.
