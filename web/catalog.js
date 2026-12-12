@@ -3039,6 +3039,36 @@
     ["mecca-power", 188, "| MC41M | 41 | 33 | 37.5 | 30 | 4BTA3.9-GM47 | 47 | 12.0 | 4L | 3.9 | 1750*750*1130 | 850", "| CUMMINS Marine Series 50HZ 400/230 V 41-1100KVA"],
     ["mecca-power", 190, "| CCFJ-20 | 28 | 22 | 25 | 20 | 4BTA3.9-GM47 | 12 | 4L | 3.9 | E | 1670*850*1270 | 800", "| DCEC Cummins Marine Diesel Generator Set 50HZ 430/230V 20-132KW"],
     ["mecca-power", 190, "| CCFJ-150 | 206 | 165 | 188 | 150 | NT855-D(M) | 47 | 6L | 14 | E | 2760*1000*1790 | 2700", "| CCEC Cummins Marine Diesel Generator Set 50HZ 400/230V 150-1500KW"],
+    // web-dot-5 PR 2 (điều phối 13/12/2026, Khoa duyệt đợt 5): dòng một ô ngay trên tiêu đề bảng của minsun-motor "| … QUOTATION (50Hz)",
+    // acepow-fuan "| 50HZ YANGDONG DIESEL GENERATOR …", rise-power "| Deutz Series Generator Set 50Hz …". Bỏ, không đưa vào: rise n106
+    // "50/60Hz" (hai tần số); minsun n105 bảng GF-C25 "(60Hz)" và n109 bảng GF-S15 "(50Hz)", acepow n101 bảng APYD-20 / YND485D "60HZ …" và
+    // n233 "60HZ …" (dòng ngay dưới bảng ghi tần số kia: không rõ dòng nào của bảng nào, để trống); rise n121 (dòng đầu trùng bảng khác của
+    // trang). awt-aiweite có chú thích như vậy nhưng tiêu đề / tên trang đã cho tần số, thêm vào không đổi bản ghi nào: không đưa vào.
+    ["minsun-motor", 101, "| GF-P80 | 80 | 64 | 1104A-44TG2 | SY-A 224G", "| PERKINS DIESEL GENERATOR SET QUOTATION (50Hz)"],
+    ["minsun-motor", 101, "| GF-P80 | 80 | 100 | 1104A-44TG2 | SY-A 224G", "| PERKINS DIESEL GENERATOR SET QUOTATION (60Hz)"],
+    ["minsun-motor", 105, "| GF-C20 | 20 | 16 | 4B3.9-G11 | SY-A 184ES", "| CUMMINS DIESEL GENERATOR SET QUOTATION (50Hz)"],
+    ["minsun-motor", 108, "| GF-W20 | 20 | 16 | WP2.3D25E200 | SY-A 184ES", "| WEICHAI DIESEL GENERATOR SET QUOTATION (50Hz)"],
+    ["minsun-motor", 108, "| GF-W20 | 20 | 16 | WP2.3D30E201 | SY-A 184ES", "| WEICHAI DIESEL GENERATOR SET QUOTATION (60Hz)"],
+    ["minsun-motor", 109, "| GF-S20 | 20 | 16 | 4Z2.3-G12 | SY-A 184ES", "| SDEC SHANGCHAI DIESEL GENERATOR SET QUOTATION (60Hz)"],
+    ["minsun-motor", 111, "| GF-P20 | 20 | 16 | 404A-22G1 | SY-A 184E", "| PERKINS DIESEL GENERATOR SET QUOTATION (50Hz)"],
+    ["minsun-motor", 111, "| GF-P30 | 30 | 24 | 1103A-33G | SY-A 184F", "| PERKINS DIESEL GENERATOR SET QUOTATION (50Hz)"],
+    ["minsun-motor", 112, "| GF-P9 | 9 | 7 | 403D-11G | SY-A 164B", "| PERKINS DIESEL GENERATOR SET QUOTATION (50Hz)"],
+    ["minsun-motor", 112, "| GF-P10 | 10 | 12.5 | 403D-15G | SY-A 164B", "| PERKINS DIESEL GENERATOR SET QUOTATION (60Hz)"],
+    ["minsun-motor", 113, "| GF-I15 | 15 | 12 | JE493DB-04 | SY-A 164D", "| ISUZU DIESEL GENERATOR SET QUOTATION (50Hz)"],
+    ["minsun-motor", 113, "| GF-I20 | 20 | 16 | JE493DB-03 | SY-A 184ES", "| ISUZU DIESEL GENERATOR SET QUOTATION (60Hz)"],
+    ["minsun-motor", 114, "| GF-F15 | 15 | 12 | 4DW81-23D | SY-A 164D", "| FAWDE DIESEL GENERATOR SET QUOTATION (50Hz)"],
+    ["minsun-motor", 114, "| GF-F12.5 | 12.5 | 10 | 4DW81-28D | SY-A 164B", "| FAWDE DIESEL GENERATOR SET QUOTATION (60Hz)"],
+    ["minsun-motor", 115, "| GF-R25 | 25 | 20 | K4100D | SY-A 184E", "| RICARDO DIESEL GENERATOR SET QUOTATION (50Hz)"],
+    ["minsun-motor", 117, "| GF-Y25 | 25 | 20 | YC4V45Z-D20 | SY-A 184E", "| YUCHAI DIESEL GENERATOR SET QUOTATION (50Hz)"],
+    ["minsun-motor", 117, "| GF-Y37.5 | 37.5 | 30 | YC4D65-D20 | SY-A 184G", "| YUCHAI DIESEL GENERATOR SET QUOTATION (60Hz)"],
+    ["minsun-motor", 118, "| GF-Y10 | 10 | 8 | YD385D | SY-A 164B", "| YANGDONG DIESEL GENERATOR SET QUOTATION (50Hz)"],
+    ["minsun-motor", 118, "| GF-Y10 | 10 | 8 | YD380D | SY-A 164A", "| YANGDONG DIESEL GENERATOR SET QUOTATION (60Hz)"],
+    ["acepow-fuan", 101, "| APYD-20 | 16 | 17.6 | 20 | 22 | BC184E | 18", "| 50HZ YANGDONG DIESEL GENERATOR 20KVA"],
+    ["acepow-fuan", 101, "| YSD490D | 21KW/1500rpm | 16KW | Mechanical | Vertical, Water cooling, four stroke | Direct injector | 4", "| 50HZ YANGDONG DIESEL GENERATOR 20KVA"],
+    ["acepow-fuan", 113, "| APYD-12 | 12 | 13.2 | 15.0 | 16.5 | BC164D | 12.8", "| 50HZ YANGDONG DIESEL GENERATOR 15KVA SPECIFICATION"],
+    ["acepow-fuan", 188, "| APYD-7 | 7 | 8.8 | BC164B | YD380D | 10KW/1500rpm | Mechanical | 3 | 1.357 | ≤260", "| 50HZ YANGDONG DIESEL GENERATOR SPECIFICATION"],
+    ["rise-power", 110, "| RDL28 | 28/35 | 30.8/38.5 | D226B-3D | LSA43.2S1 | 1650×760×1350 | 2500×1000×1500 | 720 | 1450", "| Deutz Series Generator Set 50Hz 230V/400V"],
+    ["rise-power", 110, "| RDL32-60 | 32/40 | 35.2/44 | D226B-3D | LSA43.2S1 | 1650×760×1350 | 2500×1000×1500 | 720 | 1450", "| Deutz Series Generator Set 60Hz 220V/440V"],
   ];
   const captionOf = (s, t) => { const r0 = String(t.rows?.[0] ?? "").trim(); const x = TABLE_CAPTIONS.find((e) => e[0] === s.id && e[1] === +t.n && e[2] === r0); return x ? x[3] : ""; };
   // mecca-power records still without a frequency (mecca-freq-532, Khoa 25/11/2026: "tìm cùng mã trong hệ thống / internet, có thì lấy tần số, không
