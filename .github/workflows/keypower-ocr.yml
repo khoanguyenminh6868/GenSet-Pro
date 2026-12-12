@@ -1,0 +1,61 @@
+name: Keypower PDF OCR
+
+# Tải tờ thông số PDF của Keypower và đọc bằng Tesseract trên runner (container cloud và máy Khoa không chạy việc này; Khoa
+# 12/12/2026). Chạy khi push vào nhánh `ocr/keypower-run`: đọc hàng đợi `ocr-data/keypower/queue.txt` của nhánh đó (mỗi dòng
+# một mã trang `p1234`), bỏ qua tờ đã có kết quả, đọc tối đa MAX tờ, giãn DELAY giây giữa hai lần gọi web, rồi commit kết quả
+# JSON (`ocr-data/keypower/<mã>.json`) về chính nhánh đó. Chạy tiếp = push lại nhánh. Gặp 401 / 403 / 429 / CAPTCHA thì dừng
+# cả lượt (ghi `_status.json`), không thử lách. Không lưu PDF vào repo; ảnh cắt ô để nhìn mắt nằm ở artifact (giữ 5 ngày).
+on:
+  push:
+    branches: ['ocr/keypower-run']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keypower-ocr
+  cancel-in-progress: false
+
+jobs:
+  ocr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      MAX: '40'
+      DELAY: '6'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Tesseract 5 + eng "best", poppler
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr poppler-utils > /dev/null
+          tesseract --version | head -1
+          mkdir -p "$RUNNER_TEMP/tessdata"
+          curl -sSfL -o "$RUNNER_TEMP/tessdata/eng.traineddata" https://github.com/tesseract-ocr/tessdata_best/raw/main/eng.traineddata
+          ls -l "$RUNNER_TEMP/tessdata"
+          echo "OCR_TESSDATA=$RUNNER_TEMP/tessdata" >> "$GITHUB_ENV"
+      - name: Read sheets
+        run: |
+          mkdir -p "$RUNNER_TEMP/keep"
+          node suppliers/ocr-keypower.mjs --queue ocr-data/keypower/queue.txt --out ocr-data/keypower --max "$MAX" --delay "$DELAY" --keep "$RUNNER_TEMP/keep"
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "genbid-ocr[bot]"
+          git config user.email "genbid-ocr@users.noreply.github.com"
+          git add ocr-data/keypower
+          git diff --cached --quiet && exit 0
+          git commit -q -m "OCR Keypower: $(git diff --cached --name-only | grep -c '/p[0-9]*\.json$') tờ"
+          for i in 1 2 3 4; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep $((i * 10)); done
+          exit 1
+      - name: Cell crops for checking by eye
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: keypower-crops-${{ github.run_id }}
+          path: ${{ runner.temp }}/keep
+          retention-days: 5
+          if-no-files-found: ignore

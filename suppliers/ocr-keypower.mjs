@@ -1,0 +1,71 @@
+// Tải và đọc tờ thông số PDF của Keypower trên runner GitHub Actions (workflow keypower-ocr.yml; Khoa 12/12/2026: có PDF thì
+// lấy số từ PDF, web chỉ bù chỗ PDF không có; việc nặng không chạy trên máy Khoa).
+//   node suppliers/ocr-keypower.mjs --queue <tệp mã trang> --out <thư mục kết quả> [--max 40] [--delay 6] [--keep <thư mục ảnh>]
+// Mỗi mã trang (`p1092`) lấy địa chỉ trang máy từ /sitemap.xml, đọc trang máy (số web để kiểm chéo), tải tờ PDF được trang đó
+// liên kết, đọc bằng ocr-sheets (readSheet + judge), ghi `<out>/<mã>.json` (đủ các lượt đọc từng ô) rồi xoá PDF.
+// Tờ đã có kết quả thì bỏ qua: chạy lại là chạy tiếp. Giãn `delay` giây giữa hai lần gọi web, tuần tự.
+// Trả 401 / 403 / 429, trang lạ (không phải trang máy / không phải PDF) thì DỪNG cả lượt, ghi `<out>/_status.json`, thoát mã 3.
+import fs from "node:fs";
+import path from "node:path";
+import os from "node:os";
+import crypto from "node:crypto";
+import { readSheet, judge, webOf } from "./ocr-sheets.mjs";
+
+const BASE = "https://www.keypower.com";
+const arg = (k, d) => { const i = process.argv.indexOf(`--${k}`); return i > 0 ? process.argv[i + 1] : d; };
+const queue = arg("queue"), out = arg("out"), max = Number(arg("max", "40")), delay = Number(arg("delay", "6")) * 1000, keep = arg("keep");
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+let last = 0;
+class Stop extends Error {}
+async function get(url, want) {
+  const wait = last + delay - Date.now(); if (wait > 0) await sleep(wait);
+  last = Date.now();
+  const r = await fetch(url, { redirect: "follow", signal: AbortSignal.timeout(120000) });
+  if ([401, 403, 407, 429].includes(r.status)) throw new Stop(`${r.status} ở ${url}`);
+  if (!r.ok) return { status: r.status };
+  const buf = Buffer.from(await r.arrayBuffer());
+  if (want === "pdf" && buf.subarray(0, 5).toString() !== "%PDF-") throw new Stop(`không phải PDF (${r.headers.get("content-type")}) ở ${url}`);
+  if (want === "html" && /captcha|verify you are human|access denied/i.test(buf.toString("utf8").slice(0, 20000))) throw new Stop(`trang chặn / CAPTCHA ở ${url}`);
+  return { status: r.status, buf, type: r.headers.get("content-type") };
+}
+
+fs.mkdirSync(out, { recursive: true });
+const ids = fs.readFileSync(queue, "utf8").split(/\r?\n/).map((l) => l.replace(/#.*/, "").trim()).filter(Boolean);
+const todo = ids.filter((id) => !fs.existsSync(path.join(out, `${id}.json`))).slice(0, max);
+console.log(`hàng đợi ${ids.length} tờ, đã có ${ids.length - ids.filter((id) => !fs.existsSync(path.join(out, `${id}.json`))).length}, lượt này ${todo.length}`);
+const status = { at: new Date().toISOString(), done: [], failed: [], stop: null };
+try {
+  if (todo.length) {
+    const sm = await get(`${BASE}/sitemap.xml`, "html");
+    if (!sm.buf) throw new Stop(`sitemap trả ${sm.status}`);
+    const urls = new Map([...sm.buf.toString("utf8").matchAll(/<loc>\s*([^<]+?_(p\d+)\.html)\s*<\/loc>/g)].map((m) => [m[2], m[1]]));
+    for (const id of todo) {
+      const t0 = Date.now(), url = urls.get(id);
+      if (!url) { status.failed.push({ id, why: "không có trong sitemap" }); continue; }
+      const page = await get(url, "html");
+      if (!page.buf) { status.failed.push({ id, why: `trang máy trả ${page.status}` }); continue; }
+      const html = page.buf.toString("utf8"), web = webOf(html);
+      const pdfs = [...new Set([...html.matchAll(/href="([^"]*uploadfile\/attachment\/[^"]+\.pdf)"/gi)].map((m) => new URL(m[1].replace(/&amp;/g, "&"), url).href))];
+      if (keep) { fs.mkdirSync(path.join(keep, id), { recursive: true }); fs.writeFileSync(path.join(keep, id, "page.html"), html); }
+      if (pdfs.length !== 1) { fs.writeFileSync(path.join(out, `${id}.json`), JSON.stringify({ id, url, web, pdfs, sheet: null, why: pdfs.length ? "trang có nhiều tờ PDF" : "trang không có tờ PDF" }, null, 1) + "\n"); status.failed.push({ id, why: `${pdfs.length} tờ PDF` }); continue; }
+      const pdf = await get(pdfs[0], "pdf");
+      if (!pdf.buf) { status.failed.push({ id, why: `PDF trả ${pdf.status}` }); continue; }
+      const dir = fs.mkdtempSync(path.join(os.tmpdir(), "kp-")), file = path.join(dir, "sheet.pdf");
+      try {
+        fs.writeFileSync(file, pdf.buf);
+        const sheet = await readSheet(file, "keypower", keep ? path.join(keep, id) : null);
+        const verdict = judge(sheet, web);
+        const rec = { id, url, pdf: pdfs[0], pdfBytes: pdf.buf.length, pdfSha256: crypto.createHash("sha256").update(pdf.buf).digest("hex"), readAt: new Date().toISOString(), web, sheet, judge: verdict };
+        fs.writeFileSync(path.join(out, `${id}.json`), JSON.stringify(rec, null, 1) + "\n");
+        status.done.push(id);
+        console.log(`${id} ${web.model ?? "?"}: ${verdict.ok ? "khớp web" : "lệch " + verdict.off.map((o) => o.key).join(",")}; nhận ${Object.keys(verdict.keep).length} trường; ${((Date.now() - t0) / 1000).toFixed(0)} s`);
+      } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+    }
+  }
+} catch (e) {
+  if (!(e instanceof Stop)) throw e;
+  status.stop = e.message; console.log(`DỪNG: ${e.message}`);
+}
+fs.writeFileSync(path.join(out, "_status.json"), JSON.stringify(status, null, 1) + "\n");
+if (status.failed.length) console.log("lỗi:", JSON.stringify(status.failed));
+process.exitCode = status.stop ? 3 : 0;
