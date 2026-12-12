@@ -10,7 +10,7 @@ Không merge. Trường mới chỉ ở bản chuẩn và màn Thông số. Gợ
   `missing enclosure` / `cond.enclosure` (1.736 thông số, số và đơn vị y gốc).
 - Bản chuẩn: 9.870 / 9.870 doc y gốc từng byte sau khi bỏ trường mới; bồn 32.937 model y số / đơn vị / NCC / nguồn.
 - Màn Thông số: mỗi trường một nhóm bản chuẩn (8 nhóm, `FIG_GROUPS`). Mọi model đường cũ có khoá mới đều có nhóm bản chuẩn, không thừa không thiếu (50 / 12 / 9 / 75 / 5 / 17 / 16 / 1).
-- Test: suppliers 2.660 / 0 lỗi (2 skip); `web/test/spec-norm.test.mjs` 251 / 0; static + shim 33 / 0; Playwright 269 / 274 (5 ca tải / xem tệp hỏng y như vậy trên gốc trong container cloud, không liên quan). `verify.mjs` 0 lỗi; `quality --check` đạt (mốc bồn thêm `enclosure` 88,6 %: chủ ý).
+- Test: suppliers 2.660 / 0 lỗi (2 skip); `web/test/spec-norm.test.mjs` 251 / 0; static + shim 33 / 0; Playwright 269 / 274 (5 ca tải / xem tệp hỏng y như vậy trên gốc trong container cloud, không liên quan); CI của PR xanh (spec-diff, suppliers, web, server). `verify.mjs` 0 lỗi; `quality --check` đạt (mốc bồn thêm `enclosure` 88,6 %: chủ ý).
 - Soát MỌI giá trị: `them-truong-chuan.tsv` phần 1 (505 giá trị, nhãn + ô + ô đơn vị + số + đơn vị + điều kiện + dòng nguồn), nhóm theo nhãn + đơn vị ở mục "Soát" dưới.
 - Phần tổ máy (tốc độ, bồn trần / vỏ) CHƯA hiện trên web: web chưa có màn thông số tổ máy (việc mới, xem câu 4).
 
