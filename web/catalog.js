@@ -1090,7 +1090,7 @@
     const twoCol = lines0.some((l) => /^(engine|alternator|controller)\s*[-–]\s*[a-z]/i.test(cellsOf(l)[0] || ""));
     // GFE datasheets head the sheet with "| Engine | Alternator", then "| Cummins | Stamford | GFE2200CSC" (makes and
     // the genset model) and "| QSK50-G17 | S7L1D-G41" (models): stack counts the lines read after that heading.
-    let stack = 0, engBlock = false;
+    let stack = 0, engBlock = false, engLead = false;
     // The cells of the last line of fuel units ("| Rating | gr/kWh | L/hr"): the unit of each column of the fuel lines below.
     let fuelUnits = null, pendBS = null;
     // Models running across line up at the right: a row with a second label cell ("| Engine | Engine Model | LPG210 |
@@ -1264,7 +1264,7 @@
       // longkai): the heading starts the part, the rest is read as a line. Without it the engine's "Model" below was
       // read under "Alternator" (rà soát 18/11/2026: 136 engines read as alternators).
       const lead = c.length >= 3 && c[0].match(/^(engine|alternator)\s*[-–]\s*[a-z][a-z ]*$/i);
-      if (lead) { part = lead[1].toLowerCase(); splitHead = false; c = c.slice(1); }
+      if (lead) { part = lead[1].toLowerCase(); splitHead = false; c = c.slice(1); if (part === "engine") engLead = true; }
       // "| 发动机 | 参" / "| 发动机 | 参 数 DIESEL ENGINE SPECIFICATION" (shanhua n1024 / n1028; L1-B8, 24/11/2026): the heading
       // "发动机参数" split by the PDF into two cells, the second starting with "参" (of 参数, parameters). Read as the heading it is.
       const split = c.length === 2 && /^参/.test(c[1]) && /^(发动机|柴油机|发电机|电球)$/.test(c[0]);
@@ -1404,7 +1404,7 @@
         const cylValves = sk === "cyl" && /cylinders?\s*\/\s*valves/i.test(label);
         // Phases under "Alternator": the alternator's (`altPhase`) AND, as before this key, the set's `phase` (partKey).
         for (const k of sk === "altPhase" ? ["phase", "altPhase"] : [sk])
-          svAt.forEach(([j, v]) => { const val = specVal(v); if (val && (specFits(k, val) || (cylValves && /^\d{1,2}\s*\/\s*\d{1,3}$/.test(val)))) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === k && dupKey(k, x.label) === dupKey(k, label) && (!MULTI.has(k) || x.value === val))) col.specs.push({ key: k, label, value: val, ...(k === "elecv" && c.slice(1).some((x) => /^v\s*dc$/i.test(x)) ? { unitCell: "VDC" } : {}), ...(nUnit.length === 1 ? { unitCell: nUnit[0] } : {}) }); } });
+          svAt.forEach(([j, v]) => { const val = specVal(v); if (val && (specFits(k, val) || (cylValves && /^\d{1,2}\s*\/\s*\d{1,3}$/.test(val)))) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === k && dupKey(k, x.label) === dupKey(k, label) && (!MULTI.has(k) || x.value === val) && !x.engPrime)) col.specs.push({ key: k, label, value: val, ...(k === "elecv" && c.slice(1).some((x) => /^v\s*dc$/i.test(x)) ? { unitCell: "VDC" } : {}), ...(nUnit.length === 1 ? { unitCell: nUnit[0] } : {}) }); } });
         // "| 缸数-缸径x行程(mm) | 4-95×115 | 4-105×127" (comboSpecs): each column's cell that did not fit the bore.
         if (sk === "bore") svAt.forEach(([j, v]) => { const val = specVal(v), cb = val && !specFits("bore", val) && comboSpecs(label, v); if (cb) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === "bore")) col.specs.push(cb); } });
         // A bore line (boreStroke): its figures wait for a stroke line right under it. Only when each column tookthis line's figure.
@@ -1434,6 +1434,18 @@
         // gross power with its fan (575 against a set's 572 kW standby): kept as the engine's power spec, never as the set's.
         if (kind === "standby" && /max(imum)?\s*power\s*\(\s*with\s*fan/i.test(L) && !STANDBY_NAMED.test(L)) { note("công suất tối đa (with fan) là của động cơ, không là công suất tổ máy", l); continue; }
         if (kind === "standby" && MAX_POWER.test(L) && !STANDBY_NAMED.test(L) && engBlock) { note("công suất tối đa ghi dưới dòng động cơ, không là công suất tổ máy", l); continue; }
+        // no-nho-bo-doc (12/12/2026): on a flattened two-column sheet (longkai "| Engine-SDEC | Power factor | 0.8" opens the engine's
+        // column) the set writes its ratings "| Rated prime power | kva | 113" and the engine "| Prime power | KW | 96": a line of exactly
+        // that label with a "KW" unit cell after an "Engine-…" heading is the ENGINE's prime power, never the set's (the merge rule let
+        // 184 kW through for a 225 kVA / 180 kW set, and 200 kW for a 200 kVA one). Read as the engine's power spec, the unit cell kept.
+        // Same for "| Rated net power(with fan) | Kw | 358" of these sheets (the engine's column, n1089 QSNT-G3: read as the set's `rated`
+        // 358 kW beside its 400 kVA prime, it then made the engine's 320 kW look absurd to row-flags).
+        const netFan = /^rated\s*net\s*power\s*\(\s*with\s*fan\s*\)$/.test(bare);
+        if (twoCol && engLead && ((kind === "prime" && /^prime\s*power$/.test(bare)) || (kind === "rated" && netFan)) && /^kw$/i.test(unitCell || "")) {
+          valsAt.forEach(([j, v]) => { if (/^\d+(\.\d+)?$/.test(String(v).trim())) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === "engPower" && x.label === label)) col.specs.push({ key: "engPower", label, value: String(v).trim(), unitCell, engPrime: true }); } });
+          // (`engPrime`: the sheet's own "Max power(with fan) | Kw | 1007" below is a second engine power, kept beside it, as before)
+          note(netFan ? "công suất \"Rated net power(with fan) | Kw\" của tờ hai cột (sau tiêu đề Engine-) là của động cơ, không là công suất tổ máy" : "công suất \"Prime power | KW\" dưới tiêu đề Engine- của tờ hai cột là của động cơ, không là công suất tổ máy", l); continue;
+        }
         if (kind === "rated" && listedOut.has(L.trim())) { note("dòng công suất không ghi mức lặp lại với số khác (danh sách máy khác)", l); continue; }
         // An output in kW only, one figure, under the engine's heading recognised from a heading split in two cells ("常用功率 Base
         // Output Power (kW) | 240" under "| 发动机 | 参", shanhua; L1-B8) is the engine's, not the set's. Only after such a heading:
