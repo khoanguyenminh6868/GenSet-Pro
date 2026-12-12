@@ -5,6 +5,8 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { modelFacts, factsFor } from "./config-bot.mjs";
+import * as CM from "./ctl-module.mjs";
 import { checkValue } from "./spec-value-check.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
@@ -64,4 +66,11 @@ test("4. alternator.air_flow: scfm có dải riêng theo đơn vị, không quy 
   assert.deepEqual(checkValue("alternator", "air_flow", { value: 0.5, unit: "m3/s" }), []);
   assert.deepEqual(checkValue("alternator", "air_flow", { value: 2839, unit: "m3/s" }).map((x) => x.rule), ["ngoai-dai"], "dải m3/s giữ nguyên");
   assert.deepEqual(checkValue("alternator", "air_flow", { value: 2, unit: "L/s" }).map((x) => x.rule), ["don-vi"]);
+});
+
+test("5. HGM6110U / 6120U: dòng gãy 'MODBUS protocol;' (dòng trên nêu RS485) không cho Modbus / BMS", () => {
+  const sups = [cn("smartgen")], facts = modelFacts(C.build(sups), sups);
+  const has = (model, name) => { const e = CM.commEval(name, factsFor(facts, "controller", model), []); return e.subs.length > 0 && e.per.every((p) => p.by); };
+  for (const m of ["HGM6110U", "HGM6120U"]) for (const k of ["Modbus", "BMS"]) assert.equal(has(m, k), false, `${m} × ${k}`);
+  for (const m of ["HGM6110UC", "HGM6120UC"]) assert.equal(has(m, "Modbus"), true, `${m} có RS485`);
 });
