@@ -83,6 +83,9 @@ jobs:
       - name: Pass 1, plain requests
         if: github.event_name == 'push' || github.event.inputs.plain != 'false'
         run: |
+          # Nhánh thử xingguang-starlight, bước 1: chỉ đọc chứng cứ cùng công ty, chưa cào. Không merge.
+          node probe/xg-cung-cty.mjs
+          exit 0
           timeout -k 60 150m node suppliers/crawl-specs.mjs $IDS ${MAX:+--max "$MAX"} | tee "$RUNNER_TEMP/pass1.txt" || echo "Pass 1 dừng sau 150 phút: ghi các hãng đã xong." | tee -a "$RUNNER_TEMP/pass1.txt"
           bash "$RUNNER_TEMP/commit.sh" "Nhà cung cấp: cào lại bảng thông số (đọc thường${MAX:+, tối đa $MAX trang mỗi hãng}${IDS:+: $IDS})"
       - name: Pass 2, headless Chromium
