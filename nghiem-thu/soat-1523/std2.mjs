@@ -1,0 +1,10 @@
+import fs from "node:fs"; import path from "node:path"; import { pathToFileURL } from "node:url";
+const root = process.argv[2], out = process.argv[3];
+const { standardOf } = await import(pathToFileURL(path.join(root, "suppliers/spec-standard.mjs")).href);
+const dir = path.join(root, "suppliers/cn");
+const list = fs.readdirSync(dir).filter((f) => f.endsWith(".json")).sort().map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"))).filter((s) => s && s.status !== "incomplete");
+const docs = standardOf(list);
+const flat = {};
+const walk = (v, p) => { if (v && typeof v === "object") { for (const k of Object.keys(v)) walk(v[k], p + "/" + k); if (!Object.keys(v).length) flat[p] = JSON.stringify(v); } else flat[p] = JSON.stringify(v); };
+for (const d of docs) walk(d, d.id);
+fs.writeFileSync(out, JSON.stringify(flat)); console.log(root, docs.length, Object.keys(flat).length);
