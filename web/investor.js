@@ -579,7 +579,7 @@
 .invbt{height:8px;border-radius:4px;background:var(--panel2);overflow:hidden}.invbt i{display:block;height:100%;background:var(--violet)}
 .invfocus{display:flex;gap:8px;align-items:center;flex-wrap:wrap}tr[data-invgo]{cursor:pointer}
 #invBody td.num[data-l]::before,#invBody td.num .muted{font-family:var(--f-body)}
-@media (max-width:640px){.invbar{grid-template-columns:84px minmax(30px,1fr) auto}.invkpi{padding:10px 10px;min-width:0}.invkpi .kv{font-size:15px;white-space:nowrap}}`;
+@media (max-width:640px){.invbar{grid-template-columns:84px minmax(30px,1fr) auto}.invkpi{padding:10px 10px;min-width:0}.invkpi .kv{font-size:14px}}`;
       document.head.appendChild(st);
     }
     return {
