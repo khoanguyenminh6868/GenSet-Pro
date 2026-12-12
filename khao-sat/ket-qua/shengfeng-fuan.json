@@ -1,0 +1,171 @@
+{
+ "id": "shengfeng-fuan",
+ "at": "2026-12-12T11:35:29.188Z",
+ "sites": [
+  "http://sf-motor.com/"
+ ],
+ "models": 72,
+ "have": {
+  "model": 72,
+  "power": 72,
+  "weight": 19,
+  "frequency": 53
+ },
+ "perSite": [
+  {
+   "site": "http://sf-motor.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 54,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 5,
+ "productPagesMatched": 1,
+ "ourModelsOnWeb": 72,
+ "tablePages": 5,
+ "pdf": [
+  {
+   "url": "http://sf-motor.com/pic/2024628164743954.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 406626
+  }
+ ],
+ "probes": 3,
+ "samples": [
+  {
+   "url": "http://sf-motor.com/pic/2024628164743954.pdf",
+   "kind": "khac",
+   "from": "http://sf-motor.com/product_view.asp?id=128",
+   "size": 406626,
+   "pages": 3,
+   "producer": "Foxit PDF Creator Version 11.2.0.4535",
+   "creator": "Foxit Software Inc.",
+   "fonts": 9,
+   "chars": 5487,
+   "perPage": 1829,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "frequency",
+    "breaker",
+    "power",
+    "voltage",
+    "genset_type",
+    "weight",
+    "tank",
+    "noise",
+    "fuel_100",
+    "fuel_75",
+    "overload",
+    "battery",
+    "ambient",
+    "power_factor",
+    "standards"
+   ],
+   "layout": {
+    "keys": [
+     "bearing",
+     "insul",
+     "ip",
+     "excit",
+     "gov",
+     "voltage",
+     "cyl",
+     "bore",
+     "disp",
+     "asp",
+     "engType",
+     "weight"
+    ],
+    "producer": "Foxit PDF Creator Version",
+    "sig": "255abb71"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "http://sf-motor.com/product_view.asp?id=116",
+   "name": "福安市晟丰电机有限公司",
+   "rows": 19,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "noise",
+    "dimensions",
+    "power",
+    "weight"
+   ]
+  },
+  {
+   "url": "http://sf-motor.com/product_view.asp?id=99",
+   "name": "福安市晟丰电机有限公司",
+   "rows": 34,
+   "matched": false,
+   "fields": [
+    "frequency",
+    "voltage",
+    "ambient",
+    "power"
+   ]
+  },
+  {
+   "url": "http://sf-motor.com/product_view.asp?id=100",
+   "name": "福安市晟丰电机有限公司",
+   "rows": 33,
+   "matched": false,
+   "fields": [
+    "frequency",
+    "voltage",
+    "ambient",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 54
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 45,
+ "webNewExamples": [
+  "STC3",
+  "STC5",
+  "STC75",
+  "STC10",
+  "STC12",
+  "STC15",
+  "STC20",
+  "STC24",
+  "STC30",
+  "STC40",
+  "STC50",
+  "TFW210"
+ ],
+ "maybeLinks": 3,
+ "productFieldPages": {
+  "genset_type": 1,
+  "frequency": 4,
+  "noise": 1,
+  "dimensions": 2,
+  "power": 5,
+  "weight": 2,
+  "voltage": 2,
+  "ambient": 2,
+  "power_factor": 1,
+  "current": 1,
+  "fuel_100": 1
+ },
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

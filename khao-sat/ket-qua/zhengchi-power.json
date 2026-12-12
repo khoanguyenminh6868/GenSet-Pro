@@ -1,0 +1,133 @@
+{
+ "id": "zhengchi-power",
+ "at": "2026-12-12T09:20:15.067Z",
+ "sites": [
+  "https://www.zcdl.com.cn/"
+ ],
+ "models": 471,
+ "have": {
+  "model": 471,
+  "power": 471,
+  "frequency": 471,
+  "voltage": 471,
+  "fuel_100": 456,
+  "weight": 471,
+  "current": 90,
+  "dimensions": 89,
+  "fuel": 8
+ },
+ "perSite": [
+  {
+   "site": "https://www.zcdl.com.cn/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 301,
+   "left": 13,
+   "why": "một địa chỉ có hơn 300 bộ lọc / phân trang",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 96,
+ "productPagesMatched": 67,
+ "ourModelsOnWeb": 425,
+ "tablePages": 67,
+ "pdf": [],
+ "probes": 2,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.zcdl.com.cn/index.php?m=content&c=index&a=lists&catid=31",
+   "name": "磐谷发电机 - 【官网】|柴油发电机组厂家，康明斯发电机，柴油发电机，玉柴柴油发电机组，正驰动力",
+   "rows": 57,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "frequency",
+    "voltage",
+    "current",
+    "dimensions",
+    "weight",
+    "tank",
+    "noise",
+    "ambient"
+   ]
+  },
+  {
+   "url": "https://www.zcdl.com.cn/index.php?m=content&c=index&a=lists&catid=36",
+   "name": "凯普发电机 - 【官网】|柴油发电机组厂家，康明斯发电机，柴油发电机，玉柴柴油发电机组，正驰动力",
+   "rows": 46,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "frequency",
+    "voltage",
+    "current",
+    "dimensions",
+    "weight",
+    "tank",
+    "noise",
+    "ambient"
+   ]
+  },
+  {
+   "url": "https://www.zcdl.com.cn/index.php?m=content&c=index&a=lists&catid=32",
+   "name": "帕金斯发电机 - 【官网】|柴油发电机组厂家，康明斯发电机，柴油发电机，玉柴柴油发电机组，正驰动力",
+   "rows": 44,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "frequency",
+    "voltage",
+    "current",
+    "dimensions",
+    "weight",
+    "tank",
+    "noise",
+    "ambient"
+   ]
+  }
+ ],
+ "status": {
+  "200": 301,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 1,
+ "webNewCodes": 151,
+ "webNewExamples": [
+  "ZCDLC90",
+  "ZCDLC310",
+  "ZCDLC440",
+  "ZCDLC520",
+  "ZCDLC640",
+  "ZCDLC2400",
+  "ZCDLY45",
+  "ZCDLY65",
+  "ZCDLY150",
+  "ZCDLY180",
+  "ZCDLY270",
+  "ZCDLY350"
+ ],
+ "maybeLinks": 2,
+ "productFieldPages": {
+  "brand": 96,
+  "genset_type": 96,
+  "frequency": 66,
+  "voltage": 66,
+  "current": 14,
+  "dimensions": 14,
+  "weight": 67,
+  "tank": 14,
+  "noise": 15,
+  "ambient": 14,
+  "power": 53
+ },
+ "stopped": false,
+ "minutes": 8,
+ "done": true
+}

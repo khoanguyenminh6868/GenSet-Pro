@@ -1,0 +1,1362 @@
+{
+ "id": "mhiet",
+ "at": "2026-12-12T11:37:01.209Z",
+ "sites": [
+  "https://www.mhi.com/"
+ ],
+ "models": 47,
+ "have": {
+  "model": 47,
+  "power": 4,
+  "weight": 4
+ },
+ "perSite": [
+  {
+   "site": "https://www.mhi.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 84,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.mhi.com/sustainability/library/pdf/material-issues.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 903508
+  },
+  {
+   "url": "https://www.mhi.com/jp/sustainability/library/pdf/material-issues.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1079041
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/emea/pdf/FY2025-Modern-Slavery-and-Human-Trafficking-Statement.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2649433
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/emea/pdf/FY2024-Modern-Slavery-and-Human-Trafficking-Statement.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1137632
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/emea/pdf/FY2023-Modern-Slavery-and-Human-Trafficking-Statement.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3372313
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/emea/pdf/FY2022-Modern-Slavery-and-Human-Trafficking-Statement.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3280124
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/emea/pdf/FY2021-Modern-Slavery-and-Human-Trafficking-Statement.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 940712
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/emea/pdf/FY2020-Modern-Slavery-and-Human-Trafficking-Statement-v2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 463338
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/emea/pdf/FY2019-Modern-Slavery-and-Human-Trafficking-Statement-v2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1147582
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/emea/pdf/FY2018-Modern-Slavery-and-Human-Trafficking-Statement.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 663900
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/emea/pdf/FY2017-Modern-Slavery-and-Human-Trafficking-Statement.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 132862
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/emea/pdf/FY2016-Modern-Slavery-and-Human-Trafficking-Statement.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 62687
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/emea/pdf/FY2015-Modern-Slavery-and-Human-Trafficking-Statement.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 339796
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/emea/pdf/MHIE-Approach-to-Tax-Strategy-G-of-companies-FY-25.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 372470
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/apac/pdf/MHI-APAC-Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 3945488
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/mhit/pdf/map_mhit.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 210506
+  },
+  {
+   "url": "https://www.mhi.com/business/products-services/mobility/urban-mobility-railway-system/agt-lrt-metro/pdf/mobility-business-brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2054026
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/FAA_AD_2026-13-02.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 741283
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_131.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 468526
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_104_72-043.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 468526
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_096B.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 424452
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_069_20-001B.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 424469
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_130.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1002929
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_103_25-008.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1002960
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_034_00-001U.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 877039
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_047AB.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 887427
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_084_00-010B.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1211834
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_130B.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 828989
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_215.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 459195
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_162_32-021.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 459195
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/260801-EGR-18202%28Rev49%29%20MU-2_Technical_Publications_List_%2808-01-2026%29.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 990851
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SB_107_57-005.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1073900
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SB_245.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1073500
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SR_080B.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 435592
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SR_049_76-002.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 329942
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SR_048_55-002.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 103842
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SR_079.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 103667
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SR_047_32-005.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 913105
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SR_078.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 909338
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SR_046_32-004.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1125599
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SR_077.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1025212
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_214A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 227567
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_161_00-039A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 227600
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_213.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 258094
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_212.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 257317
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_211.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 693150
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_160_32-020.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 693179
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_210.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 438778
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_159_00-038.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 438792
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_209.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 191358
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_158_32-019.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 191372
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_208.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 114133
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_157_00-037.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 114145
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_207.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 107845
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_156_32-018.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 107848
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_206.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 158932
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_155_21-004.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 158949
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_205.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 59196
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_154_00-036.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 59213
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_204.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 118833
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_153_00-035.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 118861
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_203.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 251796
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_152_00-034.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 251778
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_202.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 110486
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_151_00-033.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 110500
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_201.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 302974
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_150_32-017.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 302975
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_200.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 291862
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_149_00-032.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 291861
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_199.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 745472
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_148_00-031.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 745489
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_198A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 949459
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_147_34-003A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 949514
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_197.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 135110
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_146_00-030.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 135113
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_196.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 219365
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_145_00-029.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 219369
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_195.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 227722
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_144_00-028.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 227756
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_194.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 13108
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_143_00-027.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 13162
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_193.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 78113
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_142_00-026.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 78113
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_192.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 45100
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_141_30-017.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 45102
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_191.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 31582
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_140_00-025.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 31601
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_190.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 76208
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_189.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 198688
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_139_32-016.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 198708
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_188.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 107837
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SN_138_32-015.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 107835
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_129.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 812370
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_102_34-005.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 812372
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_128.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 483002
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_101_00-006.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 482998
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_127.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 432458
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_100_25-007.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 432492
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_126.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1216370
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_099_71-020.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1216383
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_125.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 441758
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_098_00-005.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 441794
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_124.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3156424
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_097_25-006.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3156447
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_123.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2098547
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_096_25-005.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2098566
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_122.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 822145
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_095_34-004.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 822145
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_121.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 408297
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_094_71-019.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 408294
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_120.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1153139
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_093_71-018.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1153173
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_119.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 522438
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_092_72-042.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 522472
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_118.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 392834
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_091_71-017.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 392856
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_117.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 415190
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_090_34-003.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 415155
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_116.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 386010
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_089_27-002.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 386009
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_115A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1540176
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_088_25-004.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1266127
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_114.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 422002
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_087_71-016.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 422031
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_113A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1576167
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_086_25-003A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1576168
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_112.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 826046
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_085_76-002.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 826055
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_111.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1138149
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_084_00-004.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1138163
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_110.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1052439
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_083_71-015.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1052452
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_109.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 406596
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_082_00-003.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 406612
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_108.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1047860
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_081_71-014.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1047877
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_107.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 633582
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_080_27-001.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 633616
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_106.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 404220
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_079_57-001.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 404254
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_105.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 654190
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_078_30-005.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 654204
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_104.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 10496550
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_077_56-001.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 10496564
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_103.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3342041
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_076_71-013.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3342037
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_102.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 19097
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_075_71-012.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 19112
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_101.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 121442
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_074_71-011.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 121442
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_100.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 111803
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/amer/products/pdf/SL_073_00-002.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 111815
+  },
+  {
+   "url": "https://www.mhi.com/products/environment/mitsubishi_bubbling_fluidized_bed_incineration/pdf/bfb_catalog.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 400146
+  },
+  {
+   "url": "https://www.mhi.com/products/environment/mitsubishi_circulation_fluidized_bed_incineration/pdf/cfb_catalog.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 317392
+  },
+  {
+   "url": "https://www.mhi.com/products/environment/sludge_smart-dryer/pdf/Mitsubishi_Smart_Dryer.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 756302
+  },
+  {
+   "url": "https://www.mhi.com/jp/company/location/nagasakiw/gymnasium/pdf/fitness_2022.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 109796
+  },
+  {
+   "url": "https://www.mhi.com/jp/company/location/nagasakiw/gymnasium/pdf/fitness_2021.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 352382
+  },
+  {
+   "url": "https://www.mhi.com/jp/company/location/nagasakiw/gymnasium/pdf/badminton_2020.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 322540
+  },
+  {
+   "url": "https://www.mhi.com/jp/company/location/nagasakiw/gymnasium/pdf/yoga_2006.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 285946
+  },
+  {
+   "url": "https://www.mhi.com/jp/company/location/nagasakiw/gymnasium/pdf/200604.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 287470
+  },
+  {
+   "url": "https://www.mhi.com/jp/company/location/nagasakiw/gymnasium/pdf/191102.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 290449
+  },
+  {
+   "url": "https://www.mhi.com/jp/company/location/nagasakiw/gymnasium/pdf/191101.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 393844
+  },
+  {
+   "url": "https://www.mhi.com/jp/company/location/nagasakiw/gymnasium/pdf/facilityfee.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 55434
+  },
+  {
+   "url": "https://www.mhi.com/jp/company/location/nagasakiw/access/pdf/nagasaki2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 423543
+  },
+  {
+   "url": "https://www.mhi.com/jp/company/location/nagasakiw/access/pdf/shuttle.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 72550
+  },
+  {
+   "url": "https://www.mhi.com/jp/company/location/nagasakiw/access/pdf/parking.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 597215
+  },
+  {
+   "url": "https://www.mhi.com/jp/company/location/nagasakiw/gymnasium/pdf/facilityfee02.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 166459
+  },
+  {
+   "url": "https://www.mhi.com/jp/company/location/nagasakiw/gymnasium/pdf/Internet%20reservation.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 542418
+  },
+  {
+   "url": "https://www.mhi.com/jp/company/location/nagasakiw/gymnasium/pdf/manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 791048
+  },
+  {
+   "url": "https://www.mhi.com/company/location/nagasakiw/gymnasium/pdf/application_s_2024.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 445758
+  },
+  {
+   "url": "https://www.mhi.com/company/location/nagasakiw/gymnasium/pdf/application_2024.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 405876
+  },
+  {
+   "url": "https://www.mhi.com/company/location/nagasakiw/gymnasium/pdf/application_g_2024.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 321730
+  },
+  {
+   "url": "https://www.mhi.com/jp/company/location/nagasakiw/gymnasium/pdf/training.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 351708
+  },
+  {
+   "url": "https://www.mhi.com/company/location/nagasakiw/gymnasium/pdf/fitness.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 146749
+  },
+  {
+   "url": "https://www.mhi.com/jp/media/428916/download",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 160407
+  }
+ ],
+ "probes": 2,
+ "samples": [
+  {
+   "url": "https://www.mhi.com/company/regions/emea/pdf/FY2025-Modern-Slavery-and-Human-Trafficking-Statement.pdf",
+   "kind": "to-may",
+   "from": "https://www.mhi.com/company/regions/emea",
+   "size": 2649433,
+   "pages": 4,
+   "producer": "ABBYY FineReader Engine 12",
+   "creator": "Streamline NX",
+   "fonts": 3,
+   "chars": 10550,
+   "perPage": 2638,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "weight",
+    "phases"
+   ],
+   "layout": {
+    "keys": [
+     "ip",
+     "gov"
+    ],
+    "producer": "ABBYY FineReader Engine",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/emea/pdf/FY2024-Modern-Slavery-and-Human-Trafficking-Statement.pdf",
+   "kind": "to-may",
+   "from": "https://www.mhi.com/company/regions/emea",
+   "size": 1137632,
+   "pages": 4,
+   "producer": "ABBYY FineReader Engine 12",
+   "creator": "Streamline NX",
+   "fonts": 2,
+   "chars": 9863,
+   "perPage": 2466,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "weight",
+    "phases"
+   ],
+   "layout": {
+    "keys": [
+     "ip",
+     "gov"
+    ],
+    "producer": "ABBYY FineReader Engine",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.mhi.com/company/regions/apac/pdf/MHI-APAC-Brochure.pdf",
+   "kind": "catalogue",
+   "from": "https://www.mhi.com/company/regions/apac",
+   "size": 3945488,
+   "pages": 20,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 19.5 (Macintosh)",
+   "fonts": 69,
+   "chars": 17257,
+   "perPage": 863,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power",
+    "noise",
+    "battery",
+    "genset_type"
+   ],
+   "layout": {
+    "keys": [
+     "eff",
+     "cooling",
+     "emission"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 87,
+  "404": 1,
+  "err": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 2,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 7,
+ "done": true
+}

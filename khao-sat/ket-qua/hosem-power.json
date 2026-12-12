@@ -1,0 +1,777 @@
+{
+ "id": "hosem-power",
+ "at": "2026-12-12T11:09:16.408Z",
+ "sites": [
+  "https://www.industrialgeneratorset.com/"
+ ],
+ "models": 164,
+ "have": {
+  "model": 164,
+  "power": 164,
+  "frequency": 78,
+  "dimensions": 155,
+  "weight": 142,
+  "voltage": 5,
+  "phases": 2,
+  "current": 1,
+  "fuel_100": 2,
+  "tank": 1,
+  "noise": 2
+ },
+ "perSite": [
+  {
+   "site": "https://www.industrialgeneratorset.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 870,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 821,
+ "productPagesMatched": 107,
+ "ourModelsOnWeb": 164,
+ "tablePages": 353,
+ "pdf": [
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/FR92340%204B3.9-G1%20datasheet_00%20En.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 79688
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/FR92539%204B3.9-G2%20datasheet_00%20En.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 79687
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%2028kVA%20Cummins%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 450055
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/FR92341%204BT3.9-G1%20datasheet_00%20En.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 79834
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/FR92540%204BT3.9-G2%20datasheet_00%20En.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 79833
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Datasheet%20of%204BTA3.9-G2%20Diesel%20Engine%20(2).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 79367
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Datasheet%20of%204BTA3.9-G2%20Diesel%20Engine.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 82041
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/FR94625%204BTA3.9-G11%20datasheet_01%20EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 318395
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/FR91589%20FR92489%206BT5.9-G1%20datasheet%20En.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 80270
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20100kVA%20Cummins%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 580529
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/FR92632%20FR93146%20FR92650%206BT5.9-G2%20datasheet%20En.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 80415
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20100kVA%20Cummins%20Diesel%20Generator%20Set%20Hosem%20Alternator,%20Smartgen,%2050Hz.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 666232
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/FR92830%20FR92831%20FR92832%206BT5.9-G2%20datasheet_En.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 82788
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/FR92306%20FR92943%206BTA5.9-G2%20datasheet_01%20En.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 82696
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20125kVA%20Cummins%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 571995
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/FR9266-03%206BTAA5.9-G2%20datasheet_01%20En.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 81921
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20150kVA%20Cummins%20Diesel%20Generator%20Set%20ComAp%20AMF9.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 538083
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/FR94438%206BTAA5.9-G12%20datasheet_01_EN.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 424340
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/FR93038%206CTA8.3-G1%20datasheet%20En.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 80860
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%206CTA8.3-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 83191
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20A-C200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 204002
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%206CTAA8.3-G2%20Diesel%20Engine.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 82028
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20200kVA%20(Prime%20Power)%20Cummins%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 572445
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%206LTAA8.9-G2%20Diesel%20Engine.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 82790
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20250kVA%20Cummins%20Generator%20Set%2020220324.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 555003
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/FR94652%206LTAA8.9-G3%20datasheet_01.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 246258
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20A-C300.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 226596
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20A-C344.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 226582
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20300kW%20Cummins%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 558017
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20413kVA%20Cummins%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453016
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20A-C440.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 237875
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20800kVA%20Cummins%20Diesel%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 458235
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%201000kVA%20Cummins%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 465388
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%201000kVA%20(Prime)%20Cummins%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 458802
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%201000kW%20%20Cummins%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 458832
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20A-C1650.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 174897
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%202000kVA%20Perkins%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 516115
+  },
+  {
+   "url": "https://www.industrialgeneratorset.com/photo/industrialgeneratorset/document/102669/Specification%20of%20A-P14.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 264959
+  },
+  {
+   "url": "https://www.industrialgeneratorset.com/photo/industrialgeneratorset/document/136645/Specification%20of%20A-P165.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 880138
+  },
+  {
+   "url": "https://www.industrialgeneratorset.com/photo/industrialgeneratorset/document/114026/Specification%20for%20A-C150H%20Cummins%20+%20Hosem.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 316101
+  },
+  {
+   "url": "https://www.industrialgeneratorset.com/photo/industrialgeneratorset/document/136644/Specification%20of%20A-P220.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 287698
+  },
+  {
+   "url": "https://www.industrialgeneratorset.com/photo/industrialgeneratorset/document/114028/Specification%20of%20A-C1650.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 176295
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/KTA50-GS8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 86593
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20A-C28H.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 530621
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%2050kVA%20Cummins%20Generator%20Set%203%20Phase.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1013963
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%2060kVA%20Cummins%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1013965
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%2075kVA%20Cummins%20Generator%20Set%203%20Phase.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1014003
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20100kVA%20Cummins%20Generator%20Set%203%20Phase.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1014008
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20125kVA%20Cummmins%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1786915
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20150kVA%20Cummins%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 647447
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20165kVA%20Cummins%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 580309
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20A-C188H.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 226011
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20220kVA%20Cummins%20Diesel%20Generator%20Set%20Hosem%20Smartgen.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 666026
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20250kVA%20Diesel%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 613210
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20250kVA(Prime)%20Cummins%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 546767
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20300kVA%20Cummins%20Diesel%20Generator%20Set%20Hosem%20Alternator,%20Smartgen,%2060hz.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 546103
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20A-C344H.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 197382
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20A-C330H.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 206930
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20A-C375H.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 190301
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20A-C440H.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 196870
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20500kVA%20Cummins%20Geneator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 345084
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20A-C500H.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 198104
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20625kVA%20Cummins%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 508615
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20660kVA%20Cummins%20Generator%20Set%20Leroy%20Somer.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 862018
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%20750kVA%20Cummins%20Diesel%20Generator%20Set%20Hosem%20Alternator,%20Smartgen%2060Hz.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 508650
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%201000kVA%20Cummins%20Generator%20Set%20Silent%20Type.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 421317
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specifiction%20of%201500kVA%20Cummins%20Diesel%20Generator%20Set%20(Silent-Type).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 175064
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/FR92340%204B3.9-G1%20datasheet_00%20En.pdf",
+   "kind": "to-may",
+   "from": "https://www.industrialgeneratorset.com/sale-42710405-20kva-2500kva-industrial-diesel-generator-heavy-duty.html",
+   "size": 79688,
+   "pages": 4,
+   "producer": "Acrobat Distiller 7.0.5 (Windows)",
+   "creator": "PScript5.dll Version 5.2.2",
+   "fonts": 4,
+   "chars": 5308,
+   "perPage": 1327,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power",
+    "fuel_100",
+    "ambient",
+    "weight",
+    "dimensions",
+    "battery"
+   ],
+   "layout": {
+    "keys": [
+     "compr",
+     "asp",
+     "bore",
+     "disp",
+     "cyl",
+     "gov",
+     "fuelsys",
+     "speed",
+     "engPower",
+     "weight",
+     "dims",
+     "insul"
+    ],
+    "producer": "Acrobat Distiller  (Windows)",
+    "sig": "fde1bf3b"
+   }
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/FR92539%204B3.9-G2%20datasheet_00%20En.pdf",
+   "kind": "to-may",
+   "from": "https://www.industrialgeneratorset.com/sale-42710405-20kva-2500kva-industrial-diesel-generator-heavy-duty.html",
+   "size": 79687,
+   "pages": 4,
+   "producer": "Acrobat Distiller 7.0.5 (Windows)",
+   "creator": "PScript5.dll Version 5.2.2",
+   "fonts": 4,
+   "chars": 5301,
+   "perPage": 1325,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power",
+    "fuel_100",
+    "ambient",
+    "weight",
+    "dimensions",
+    "battery"
+   ],
+   "layout": {
+    "keys": [
+     "compr",
+     "asp",
+     "bore",
+     "disp",
+     "cyl",
+     "gov",
+     "fuelsys",
+     "speed",
+     "engPower",
+     "weight",
+     "dims",
+     "insul"
+    ],
+    "producer": "Acrobat Distiller  (Windows)",
+    "sig": "fde1bf3b"
+   }
+  },
+  {
+   "url": "https://www.hosempower.com/uploadfile/downloads/Specification%20of%2028kVA%20Cummins%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "https://www.industrialgeneratorset.com/sale-42710405-20kva-2500kva-industrial-diesel-generator-heavy-duty.html",
+   "size": 450055,
+   "pages": 8,
+   "producer": "Microsoft: Print To PDF",
+   "creator": "",
+   "fonts": 3,
+   "chars": 10496,
+   "perPage": 1312,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 1,
+   "fields": [
+    "frequency",
+    "voltage",
+    "power",
+    "genset_type",
+    "brand",
+    "dimensions",
+    "weight",
+    "tank",
+    "noise",
+    "overload",
+    "standards",
+    "iso8528_class",
+    "fuel",
+    "fuel_100",
+    "made_in",
+    "battery",
+    "ambient",
+    "phases",
+    "breaker",
+    "current",
+    "power_factor"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "controller",
+     "dims",
+     "weight",
+     "tank",
+     "noise",
+     "bore",
+     "compr",
+     "cyl",
+     "cooling",
+     "oil",
+     "asp"
+    ],
+    "producer": "Microsoft: Print To PDF",
+    "sig": "653149f4"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.industrialgeneratorset.com/quality-13062334-cummins-generator-set-nta855-kta19",
+   "name": "Cummins Generator Set NTA855 KTA19",
+   "rows": 111,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "genset_type",
+    "phases",
+    "voltage",
+    "brand",
+    "made_in",
+    "standards",
+    "dimensions",
+    "weight",
+    "ambient"
+   ]
+  },
+  {
+   "url": "https://www.industrialgeneratorset.com/quality-13148594-open-type-6-cylinder-1800rpm-cummins-generator-set",
+   "name": "Open Type 6 Cylinder 1800RPM Cummins Generator Set",
+   "rows": 111,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "frequency",
+    "phases",
+    "voltage",
+    "brand",
+    "made_in",
+    "standards",
+    "breaker",
+    "battery",
+    "current",
+    "dimensions",
+    "weight",
+    "ambient",
+    "noise",
+    "tank",
+    "fuel_75",
+    "fuel_50"
+   ]
+  },
+  {
+   "url": "https://www.industrialgeneratorset.com/quality-13057546-stamford-alternator-500kva-perkins-diesel-power-generator",
+   "name": "Stamford Alternator 500kVA Perkins Diesel Power Generator",
+   "rows": 74,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "genset_type",
+    "phases",
+    "voltage",
+    "brand",
+    "made_in",
+    "standards",
+    "dimensions",
+    "weight",
+    "ambient",
+    "battery",
+    "noise",
+    "tank",
+    "fuel_75",
+    "fuel_50",
+    "fuel_100"
+   ]
+  }
+ ],
+ "status": {
+  "200": 870,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 1,
+ "webNewCodes": 287,
+ "webNewExamples": [
+  "PRIMEAT50HZ40AMBIENT",
+  "ASH11",
+  "ASH17",
+  "ASH171",
+  "ASH22",
+  "ASH221",
+  "ASH28",
+  "ASH281",
+  "ASH34",
+  "ASH341",
+  "ASH40",
+  "ASH44"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 821,
+  "frequency": 821,
+  "genset_type": 821,
+  "phases": 821,
+  "voltage": 821,
+  "brand": 786,
+  "made_in": 659,
+  "standards": 681,
+  "dimensions": 588,
+  "weight": 595,
+  "ambient": 421,
+  "breaker": 357,
+  "battery": 497,
+  "current": 427,
+  "noise": 543,
+  "tank": 483,
+  "fuel_75": 94,
+  "fuel_50": 95,
+  "fuel_100": 443,
+  "fuel": 156,
+  "overload": 72,
+  "power_factor": 166,
+  "iso8528_class": 49,
+  "freq_regulation": 12,
+  "load_step": 13
+ },
+ "stopped": false,
+ "minutes": 23,
+ "done": true
+}

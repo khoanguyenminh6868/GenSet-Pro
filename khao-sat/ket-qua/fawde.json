@@ -1,0 +1,83 @@
+{
+ "id": "fawde",
+ "at": "2026-12-12T12:32:22.084Z",
+ "sites": [
+  "https://www.fawde.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.fawde.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 38,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 10,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 10,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.fawde.com/6dm3-platform-products/common-rail-china-vi-series.html",
+   "name": "Common Rail China VI Series",
+   "rows": 7,
+   "matched": false,
+   "fields": [
+    "brand",
+    "power",
+    "fuel_100"
+   ]
+  },
+  {
+   "url": "https://www.fawde.com/6dm3/common-rail-china-v-series.html",
+   "name": "Common Rail China V Series",
+   "rows": 6,
+   "matched": false,
+   "fields": [
+    "brand",
+    "power",
+    "fuel_100",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://www.fawde.com/6dm3-platform-products/common-rail-china-v-series.html",
+   "name": "Common Rail China V Series",
+   "rows": 6,
+   "matched": false,
+   "fields": [
+    "brand",
+    "power",
+    "fuel_100"
+   ]
+  }
+ ],
+ "status": {
+  "200": 38,
+  "404": 752
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "brand": 10,
+  "power": 10,
+  "fuel_100": 10,
+  "genset_type": 1
+ },
+ "stopped": false,
+ "minutes": 21,
+ "done": true
+}

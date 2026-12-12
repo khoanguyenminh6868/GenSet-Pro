@@ -1,0 +1,128 @@
+{
+ "id": "huipu-power",
+ "at": "2026-12-12T11:32:46.030Z",
+ "sites": [
+  "https://www.huipupower.com/"
+ ],
+ "models": 140,
+ "have": {
+  "model": 140,
+  "fuel_100": 139,
+  "dimensions": 140,
+  "weight": 140,
+  "fuel": 2,
+  "power": 3
+ },
+ "perSite": [
+  {
+   "site": "https://www.huipupower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 11,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 9,
+ "productPagesMatched": 6,
+ "ourModelsOnWeb": 140,
+ "tablePages": 9,
+ "pdf": [],
+ "probes": 2,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.huipupower.com/products/perkins-generator.html",
+   "name": "PERKINS Generator",
+   "rows": 34,
+   "matched": true,
+   "fields": [
+    "power",
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "breaker"
+   ]
+  },
+  {
+   "url": "https://www.huipupower.com/products/huipu-generator.html",
+   "name": "HUIPU Generator",
+   "rows": 31,
+   "matched": true,
+   "fields": [
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "power",
+    "breaker"
+   ]
+  },
+  {
+   "url": "https://www.huipupower.com/products/cummins-generator.html",
+   "name": "CUMMINS Generator",
+   "rows": 29,
+   "matched": true,
+   "fields": [
+    "power",
+    "brand",
+    "frequency",
+    "voltage",
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "breaker"
+   ]
+  }
+ ],
+ "status": {
+  "200": 12,
+  "404": 13
+ },
+ "refusals": [
+  {
+   "url": "https://www.huipupower.com/products/power-supply-vehicle-diesel-generator-set.html",
+   "why": "CAPTCHA"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 82,
+ "webNewExamples": [
+  "HPM242",
+  "HPM275",
+  "HPM330",
+  "HPM360",
+  "HPM400",
+  "HPM440",
+  "HPM525",
+  "HPM576",
+  "HPM700",
+  "HPM800",
+  "HPM880",
+  "HPM1000"
+ ],
+ "maybeLinks": 2,
+ "productFieldPages": {
+  "power": 9,
+  "fuel_100": 9,
+  "dimensions": 9,
+  "weight": 9,
+  "breaker": 9,
+  "brand": 3,
+  "frequency": 2,
+  "voltage": 2,
+  "ambient": 2,
+  "noise": 1,
+  "genset_type": 1,
+  "standards": 1,
+  "tank": 1,
+  "battery": 1,
+  "overload": 1,
+  "phases": 1
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

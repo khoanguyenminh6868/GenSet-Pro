@@ -1,0 +1,117 @@
+{
+ "id": "energy-gruppi",
+ "at": "2026-12-12T12:09:40.957Z",
+ "sites": [
+  "https://www.energy-gruppi.it/"
+ ],
+ "models": 14,
+ "have": {
+  "model": 14,
+  "power": 14,
+  "fuel": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.energy-gruppi.it/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 9,
+   "fetched": 7,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.energy-gruppi.it/_files/ugd/88e141_b6547ffa527f4f0981db8f2587b43eb1.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 265065
+  },
+  {
+   "url": "https://www.energy-gruppi.it/_files/ugd/88e141_cccef4b2487a47ecb38ced60bf4a7c36.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 675272
+  },
+  {
+   "url": "https://www.energy-gruppi.it/_files/ugd/3089a8_e96c5ad2e38848ed80b8c61b46a5f201.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 811330
+  }
+ ],
+ "probes": 1,
+ "samples": [
+  {
+   "url": "https://www.energy-gruppi.it/_files/ugd/88e141_cccef4b2487a47ecb38ced60bf4a7c36.pdf",
+   "kind": "khac",
+   "from": "https://www.energy-gruppi.it/whistleblowing-generatori-di-corrente-gruppi-elettrogeni-italiani-vicenza",
+   "size": 675272,
+   "pages": 3,
+   "producer": "Microsoft: Print To PDF",
+   "creator": "",
+   "fonts": 7,
+   "chars": 5384,
+   "perPage": 1795,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Microsoft: Print To PDF",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.energy-gruppi.it/_files/ugd/3089a8_e96c5ad2e38848ed80b8c61b46a5f201.pdf",
+   "kind": "khac",
+   "from": "https://www.energy-gruppi.it/whistleblowing-generatori-di-corrente-gruppi-elettrogeni-italiani-vicenza",
+   "size": 811330,
+   "pages": 14,
+   "producer": "Microsoft: Print To PDF",
+   "creator": "",
+   "fonts": 10,
+   "chars": 32249,
+   "perPage": 2304,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "ambient",
+    "dimensions",
+    "power"
+   ],
+   "layout": {
+    "keys": [],
+    "producer": "Microsoft: Print To PDF",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 7
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 1,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

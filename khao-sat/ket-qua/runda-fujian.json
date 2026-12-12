@@ -1,0 +1,82 @@
+{
+ "id": "runda-fujian",
+ "at": "2026-12-12T11:33:26.094Z",
+ "sites": [
+  "https://www.rundagenset.com/"
+ ],
+ "models": 103,
+ "have": {
+  "model": 103,
+  "power": 103
+ },
+ "perSite": [
+  {
+   "site": "https://www.rundagenset.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 81,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 9,
+ "productPagesMatched": 9,
+ "ourModelsOnWeb": 4,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 4,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.rundagenset.com/M-C1375-pd44193541.html",
+   "name": "M-C1375",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.rundagenset.com/M-C440-pd43093541.html",
+   "name": "M-C440",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.rundagenset.com/M-C110-pd45093541.html",
+   "name": "M-C110",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 81
+ },
+ "refusals": [],
+ "robotsSkipped": 8,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 4,
+ "productFieldPages": {
+  "genset_type": 2,
+  "frequency": 6,
+  "power": 9,
+  "made_in": 3
+ },
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

@@ -1,0 +1,258 @@
+{
+ "id": "tide-power",
+ "at": "2026-12-12T12:11:16.644Z",
+ "sites": [
+  "https://www.tidepower.uk/"
+ ],
+ "models": 11,
+ "have": {
+  "model": 11,
+  "power": 11,
+  "frequency": 2,
+  "fuel": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.tidepower.uk/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 310,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 52,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 1,
+ "pdf": [
+  {
+   "url": "https://www.tidepower.uk/wp-content/uploads/2026/04/Full-Range-Tide-Power-Product-Brochure-v2603.pdf.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 12287203
+  },
+  {
+   "url": "https://www.tidepower.uk/wp-content/uploads/2026/04/50Hz-Diesel-Genset-Selector-Sheets-v2603.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2665655
+  },
+  {
+   "url": "https://www.tidepower.uk/wp-content/uploads/2026/04/60Hz-Diesel-Genset-Selector-Sheets-v2603.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2672315
+  },
+  {
+   "url": "https://www.tidepower.uk/wp-content/uploads/2026/04/Selector-Sheets-Gas-Gensets-V2507.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1224889
+  },
+  {
+   "url": "https://www.tidepower.uk/wp-content/uploads/2026/04/Lighting-Tower-Selector-Sheets-v2603.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1381039
+  },
+  {
+   "url": "https://www.tidepower.uk/wp-content/uploads/2026/04/Dewatering-Pump-Selector-Sheet-V2603.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 6786216
+  },
+  {
+   "url": "https://www.tidepower.uk/wp-content/uploads/2026/04/Selector-Sheets-General-Machinery-V2507.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2764808
+  },
+  {
+   "url": "https://www.tidepower.uk/wp-content/uploads/2026/04/Selector-Sheets-Spare-Parts.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 7645497
+  },
+  {
+   "url": "https://www.tidepower.uk/wp-content/uploads/2026/04/New-Solar-DG-ESS-System-Brochure-v2603.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 15095510
+  }
+ ],
+ "probes": 5,
+ "samples": [
+  {
+   "url": "https://www.tidepower.uk/wp-content/uploads/2026/04/50Hz-Diesel-Genset-Selector-Sheets-v2603.pdf",
+   "kind": "to-may",
+   "from": "https://www.tidepower.uk/download/",
+   "size": 2665655,
+   "pages": 10,
+   "producer": "Adobe PDF library 15.00",
+   "creator": "Adobe Illustrator 24.3 (Windows)",
+   "fonts": 4,
+   "chars": 39769,
+   "perPage": 3977,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 8,
+   "kvaValues": 7,
+   "fields": [
+    "frequency",
+    "power",
+    "weight",
+    "dimensions",
+    "noise",
+    "genset_type"
+   ],
+   "layout": {
+    "keys": [
+     "dims",
+     "weight"
+    ],
+    "producer": "Adobe PDF library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.tidepower.uk/wp-content/uploads/2026/04/60Hz-Diesel-Genset-Selector-Sheets-v2603.pdf",
+   "kind": "to-may",
+   "from": "https://www.tidepower.uk/download/",
+   "size": 2672315,
+   "pages": 10,
+   "producer": "Adobe PDF library 15.00",
+   "creator": "Adobe Illustrator 24.3 (Windows)",
+   "fonts": 4,
+   "chars": 31272,
+   "perPage": 3127,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 8,
+   "fields": [
+    "frequency",
+    "power",
+    "weight",
+    "dimensions",
+    "noise",
+    "genset_type"
+   ],
+   "layout": {
+    "keys": [
+     "dims",
+     "weight"
+    ],
+    "producer": "Adobe PDF library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.tidepower.uk/wp-content/uploads/2026/04/Full-Range-Tide-Power-Product-Brochure-v2603.pdf.pdf",
+   "kind": "catalogue",
+   "from": "https://www.tidepower.uk/download/",
+   "size": 12287203,
+   "pages": 23,
+   "producer": "",
+   "creator": "",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.tidepower.uk/200kw-natural-gas-generator-for-industry-buyers-guide/",
+   "name": "200kW Natural Gas Generator for Industry: Buyer&#8217;s Guide",
+   "rows": 6,
+   "matched": false,
+   "fields": [
+    "battery",
+    "power",
+    "voltage",
+    "frequency",
+    "phases",
+    "fuel_100",
+    "ambient",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://www.tidepower.uk/",
+   "name": "Tide Power: Industrial Generators &amp; Hybrid Power Solutions Since 2006",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "battery"
+   ]
+  },
+  {
+   "url": "https://www.tidepower.uk/",
+   "name": "Tide Power: Industrial Generators &amp; Hybrid Power Solutions Since 2006",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "battery"
+   ]
+  }
+ ],
+ "status": {
+  "200": 310,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 10,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 5,
+ "productFieldPages": {
+  "battery": 35,
+  "power": 37,
+  "voltage": 17,
+  "frequency": 31,
+  "phases": 6,
+  "fuel_100": 10,
+  "ambient": 12,
+  "genset_type": 28,
+  "load_step": 3,
+  "overload": 4,
+  "noise": 21,
+  "standards": 19,
+  "current": 9,
+  "brand": 12,
+  "dimensions": 10,
+  "fuel": 5,
+  "made_in": 1,
+  "fuel_75": 3,
+  "fuel_50": 3,
+  "breaker": 3,
+  "power_factor": 5,
+  "weight": 2,
+  "tank": 3
+ },
+ "stopped": false,
+ "minutes": 8,
+ "done": true
+}

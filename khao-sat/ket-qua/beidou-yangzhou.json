@@ -1,0 +1,137 @@
+{
+ "id": "beidou-yangzhou",
+ "at": "2026-12-12T11:50:22.066Z",
+ "sites": [
+  "https://www.bdgenerator.com/"
+ ],
+ "models": 16,
+ "have": {
+  "model": 16,
+  "power_factor": 1,
+  "current": 1,
+  "power": 15,
+  "weight": 15
+ },
+ "perSite": [
+  {
+   "site": "https://www.bdgenerator.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 466,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 231,
+ "productPagesMatched": 6,
+ "ourModelsOnWeb": 16,
+ "tablePages": 25,
+ "pdf": [],
+ "probes": 150,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.bdgenerator.com/225kva-180kw-shangchai-diesel-generator-set-product/",
+   "name": "225KVA 180KW Shangchai Diesel Generator Set",
+   "rows": 17,
+   "matched": true,
+   "fields": [
+    "power",
+    "brand",
+    "genset_type",
+    "dimensions",
+    "weight",
+    "frequency",
+    "voltage",
+    "phases",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://www.bdgenerator.com/50kva-40kw-perkins-generator-2-product/",
+   "name": "50KVA 40KW Perkins Generator",
+   "rows": 11,
+   "matched": true,
+   "fields": [
+    "power",
+    "brand",
+    "genset_type",
+    "current",
+    "phases",
+    "power_factor",
+    "frequency",
+    "voltage",
+    "freq_regulation",
+    "tank",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.bdgenerator.com/1000kva-800kw-silent-diesel-generator-set-product/",
+   "name": "1000KVA 800KW Silent Diesel Generator Set",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "brand",
+    "dimensions",
+    "weight",
+    "voltage",
+    "frequency",
+    "power_factor",
+    "noise",
+    "phases"
+   ]
+  }
+ ],
+ "status": {
+  "200": 466,
+  "404": 262
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 232,
+ "webNewExamples": [
+  "EG450GSE5011000",
+  "EG500GSC5011000",
+  "EG500GSE5011000",
+  "EG500GSG5011000",
+  "EG560GSC5011000",
+  "EG560GSD5011000",
+  "EG560GSES5011000",
+  "EG560GSE5011000",
+  "EG560GSF5011000",
+  "EG630GSC5011000",
+  "EG630GSD5011000",
+  "EG630GSE5011000"
+ ],
+ "maybeLinks": 198,
+ "productFieldPages": {
+  "power": 231,
+  "brand": 231,
+  "genset_type": 231,
+  "dimensions": 77,
+  "weight": 81,
+  "frequency": 131,
+  "voltage": 133,
+  "phases": 86,
+  "made_in": 68,
+  "current": 25,
+  "power_factor": 78,
+  "freq_regulation": 2,
+  "tank": 14,
+  "noise": 95,
+  "fuel_100": 77,
+  "battery": 19,
+  "standards": 4,
+  "ambient": 9,
+  "overload": 2
+ },
+ "stopped": false,
+ "minutes": 19,
+ "done": true
+}

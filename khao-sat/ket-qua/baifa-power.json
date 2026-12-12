@@ -1,0 +1,5050 @@
+{
+ "id": "baifa-power",
+ "at": "2026-12-12T09:33:43.887Z",
+ "sites": [
+  "https://www.baifapower.cn/"
+ ],
+ "models": 320,
+ "have": {
+  "model": 320,
+  "power": 279,
+  "frequency": 70,
+  "fuel_75": 37,
+  "fuel": 49
+ },
+ "perSite": [
+  {
+   "site": "https://www.baifapower.cn/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 3366,
+   "left": 2685,
+   "why": "một địa chỉ có hơn 300 bộ lọc / phân trang",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 7,
+ "productPagesMatched": 6,
+ "ourModelsOnWeb": 320,
+ "tablePages": 6,
+ "pdf": [
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/cpsc/Baifapowerbrochure0605.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 12117790
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI4E-06.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 264009
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI4C-14.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 253053
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI4D-14.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 255415
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI4F-13.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 217500
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI4C-311.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 269707
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI4D-311.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 270099
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI4E-311.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 274105
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI4F-311.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 277424
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI5C-14.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 269869
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI5D-14.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 271281
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI5E-14.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 255660
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI5F-14.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 227254
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI5C-311.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 266744
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI5D-311.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 252738
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI5E-311.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 253398
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI5F-311.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 258682
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI6G-13.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 296398
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI6H-13.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 299540
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI6J-13.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 287375
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI6K-13.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 289944
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI6G-311.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 261906
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI6H-311.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 246118
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI6J-311.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 276036
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HCI6K-311.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 273359
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/PI7A-13.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 134350
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/PI7B-13.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 134870
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/cpsc/PI7134C.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 134575
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/PI7D-13.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 134844
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/PI7F-13.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 152095
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/cpsc/P734H.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1433523
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/PI7B-312.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 163882
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/PI7C-312.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 158954
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/PI7D-312.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 162793
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/PI7E-312.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 160388
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/PI7G-312.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 192014
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804R-61.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 418407
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804S-61.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 414815
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804T-61.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 443687
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804W-61.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 414760
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804X-61.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 400693
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804R-71.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 433639
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804S-71.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 418930
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804T-71.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 447567
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804W-71.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 414702
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804X-71.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 418764
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804R-81.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 420600
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804S-81.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 437987
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804T-81.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 393918
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804W-81.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 394278
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804X-81.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 421847
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804R-83.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 399415
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804S-83.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 376583
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804T-83.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 401246
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804W-83.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 400745
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804X-83.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 380667
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804R-91.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 413101
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804S-91.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 449560
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804T-91.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 425052
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804W-91.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 426888
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/HVSI804X-91.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 432817
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055R765.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 792746
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/cpsc/S0L1S1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 820698
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055R767.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 823571
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055R768.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 821954
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456854.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1332772
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456855.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1493684
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456856.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1465635
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456857.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1471397
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055R761.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1143045
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055R762.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1161550
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055R763.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1160368
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055R764.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1164007
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055C577.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 789134
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055C580.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 744701
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055C575.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 798209
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055C579.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 705125
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055C581.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 809765
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456858.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1465928
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456859.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1554212
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456860.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1557077
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456861.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1555152
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055B791.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1077799
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055B793.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1174922
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055B795.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1253166
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA055B797.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2119385
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055R780.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 816983
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055R781.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 814467
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055R782.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 826026
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055R783.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1078857
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456862.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1560808
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456863.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1558500
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456864.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1537223
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456865.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1538193
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456866.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1645364
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055R771.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1245790
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055R772.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1240584
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055R769.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1320367
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055R776.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1436451
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055R777.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1700256
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055R778.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 810386
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A055R779.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 819720
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A056E876.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1182898
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A056E878.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1157616
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A056E879.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1192505
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A056E880.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1226099
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A056E881.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1560425
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A057E417.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1106108
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A057E420.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1192107
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A057E424.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1321128
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A057E448.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1545223
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A057E449.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1259225
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A057E451.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1264003
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A057E452.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1037353
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A061X227.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1549445
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A061X228.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1540290
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A061X229.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1532089
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A061X230.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1529705
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A061X231.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1541004
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A061X232.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1549787
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A061X233.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1207372
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A061X234.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1207894
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A061X235.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1095105
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A061X236.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1210896
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A062E520.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1444817
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A062E521.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1429120
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A062E522.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1402282
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A062E523.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1412809
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA061J535.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 767416
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA061J536.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 750718
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA061J538.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 768699
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA061J539.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 764597
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA061J540.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 704390
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A059B535-311.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1337309
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A059B536-311.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1330104
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A059B538-311.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1321563
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A059B539-312.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1322757
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/A059B540-312.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1343269
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/cpsc/S7H1DC4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 873845
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456835.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 870537
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456836.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 826764
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456837.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 868493
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456651.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1228342
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456652.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1220367
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456653.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1221708
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456654.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1229523
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456655.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1222687
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456656.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1220519
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456657.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1218029
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA062L868.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1378291
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA062L869.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1222727
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA062L870.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1221432
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA062L871.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1224852
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA062L872.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1413831
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA062L873.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1420617
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA062L874.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1224289
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456630.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 799672
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456631.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 796333
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456632.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 800113
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456635.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 796188
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456636.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 799259
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10457414.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 780311
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456637.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 967973
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456638.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 963042
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456639.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 915608
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456642.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 974581
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10457415.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 886939
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10457416.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 747910
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA062J031.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 686726
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA062J032.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 797623
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA062J033.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 785586
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA062J035.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 768751
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA062J037.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 790449
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA062J038.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 771374
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/cpsc/S9H1DH4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 765363
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10457417.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 780752
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA062J040.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 794860
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA062J041.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 800085
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA062J042.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 797485
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA062J043.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 811015
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA062J044.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 807929
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA062J045.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 824675
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESA062J046.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 799310
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESUCI224C-05.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 383350
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESUCI224D-05.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 422875
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESUCI224E-05.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 734557
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESUCI224F-05.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 717785
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESUCI224G-05.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 716077
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESUCI224C-06.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 391604
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESUCI224D-06.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 413466
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESUCI224E-06.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 876872
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESUCI224F-06.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 872548
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESUCI224G-06.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 924087
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/cpsc/UCI224C.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 658716
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/cpsc/UCI224D.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 339115
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/cpsc/UCI224E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 337694
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/cpsc/UCI224F.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 337144
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESUCI224G-14.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/UCI224C-311.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 322331
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/UCI224D-311.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 322472
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/UCI224E-311.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 322118
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/UCI224F-311.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 321132
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/UCI224G-311.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 321377
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESUCI274D-05.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 318729
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESUCI274E-05.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 719526
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESUCI274F-05.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 719825
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESUCI274G-05.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 720332
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESUCI274H-05.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 327274
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESUCI274C-06.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 350794
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESUCI274E-06.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 929680
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESUCI274F-06.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 873235
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESUCI274G-06.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 860515
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ESUCI274H-06.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 862144
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/ES10456664.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 613097
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/UCDI274J-14.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 605914
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/UCI274C-14.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 657954
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/UCI274D-14.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 334325
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/UCI274E-14.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 334724
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/UCI274F-14.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 334003
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/UCI274G-14.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 337954
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/UCI274H-14.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 263020
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/UCDI274J-311.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 625518
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/UCDI274K-311.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 635469
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/UCI274C-311.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 321186
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/UCI274D-311.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 323062
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/UCI274E-311.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 324720
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/UCI274F-311.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 323188
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/UCI274G-311.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 333124
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FDJ/UCI274H-311.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 321863
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4B3.9-G1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4B3.9-G2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4B3.9-G11.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4B3.9-G12.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4BTA3.9-G13.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4BTA3.9-G11.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4BTA3.9-G2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4BTA3.9-G2-01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6BT5.9-G1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6BT5.9-G2min.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6BT5.9-G2max.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6BTAA5.9-G2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6BTAA5.9-G12.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6BTAA5.9-G15.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6CTA8.3-G1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6CTA8.3-G2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6CTAA8.3-G2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6CTAA8.9-G2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6CTAA8.9-G3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6LTAA9.5-G1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6LTAA9.5-G.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSZ13-G2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSZ13-G3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSZ13-G5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSZ13-G6.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSZ13-G7.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSZ13-G10.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSZ13-G11.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NTA855.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NTA855-G1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NTA855-G2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NTA855-G3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NTA855-G4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NTA855-GA1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NTA855-GA2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NTA855-G1B.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSM11-G1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSM11-G2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSM11-G3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSM11-G4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSM11-G5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSM11-G6.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSNT-G1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSNT-G2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSNT-G3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSNT-G4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSNT-G4X.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSNT-G6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSNT-G7.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA19-G2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA19-G3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA19-G4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA19-G3A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA19-G8.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA19-G8A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA19-G8E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA19-G9A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK19.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK19-G3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK19-G4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK19-G5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK19-G6.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK19-G8.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK19-G11.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK19-G11X.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK19-G12.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK19-G13.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK19-G14.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK19-G15.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK19-G16.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK19-G17.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK19-G18.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK19-G19.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK19-G20.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK19-G21.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA38-G1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA38-G1B.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA38-G2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA38-G2A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA38-G2B.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA38-G2E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA38-G4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA38-G4B.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA38-G5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA38-G5E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA38-G7E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA38-G9.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA38-G9A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA38-G9E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA38-G14.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA38-G16.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA50-G3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA50-G3E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA50-G7E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA50-G8.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA50-G8E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA50-GS8.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA50-G9.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA50-G12.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA50-G12A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA50-G15A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA50-G15X.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/KTA50-G16A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK38-G1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK38-G2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK38-G4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK38-G5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK38-G5A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK38-G6.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK38-G7.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK38-G8.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK38-G9.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK38-G10.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK38-G11.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK38-G12.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK38-G13.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK38-G14.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK38-G15.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK38-G19.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/QSK38-G29.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/TAD840GE-B.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/TAD841GE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/TAD842GE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/TAD843GE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/TAD1341GE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/TAD1342GE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/TAD1343GE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/TAD1344GE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/TAD1345GE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/TAD1341GE-B.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/TAD1344GE-B.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/TAD1346GE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/TAD1640GE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/TAD1640GE-B.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/TAD1641GE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/TAD1642GE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/TWD1643GE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/TWD1644GE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/TWD1645GE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4M10G2D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4M10G4D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4M10G6D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4M10G66-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4M10G105-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4M10G125-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4M10G70-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4M10G88-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4M10G110-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4M10G83-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M11G150-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M11G165-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M11G110-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M11G135-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M11G160-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M11G176-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M21G2D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M21G6D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M21G8D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M21G400-5_.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M21G440-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M21G500-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M21G330-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M21G390-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M21G400-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M21G550-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M21G460-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M33G6D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M33G8D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M33G660-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M33G715-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M33G750-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M33G825-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M33G575-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M33G600-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M33G633-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/6M33G660-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NJN-6M33G6D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NJN-6M33G8D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/PQN-6M33G6D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/PQN-6M33G8D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/8M33G2D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/8M33G4D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/8M33G6D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/8M33G1100-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/8M33G700-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/8M33G800-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/8M33G900-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/8M33G900-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/8M33G1000-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12M33G6D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12M33G8D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12M33G6D10-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12M33G14D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12M33G1250-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12M33G1400-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12M33G1500-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12M33G1650-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12M33G1000-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12M33G1100-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12M33G1200-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12M33G1300-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NJN12M33G6D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NJN12M33G8D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NJN12M33G10D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NJN12M33G14D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/PQN12M33G10D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/PQN12M33G8D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/PQN12M33G6D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/PQN12M33G14D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12M55G2D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12M55G4D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12M55G6D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12M55G2250-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12M55G2750-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12M55G2250-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12M55G2500-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12M55G3000-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NJN12M55G2D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NJN12M55G4D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NJN12M55G6D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/PQN12M55G2D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/PQN12M55G4D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/PQN12M55G6D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M33G0D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M33G4D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M33G6D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M33G8D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M33G1700-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M33G1900-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M33G2000-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M33G1400-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M33G1500-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M33G1650-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M33G1750-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M33G2250-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NJN16M33G4D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NJN16M33G6D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NJN16M33G8D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NJN16M33G0D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/PQN16M33G0D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/PQN16M33G8D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/PQN16M33G6D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/PQN16M33G4D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M55G0D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M55G2D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M55G4D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M55G6D3-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M55G3300-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M55G3750-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M55G3300-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M55G4000-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M55G3000-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M55G3000-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M55G2800-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16M55G2640-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NJN16M55G2D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NJN16M55G4D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NJN16M55G6D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NJN16M55G0D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/PQN16M55G2D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/PQN16M55G4D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/PQN16M55G6D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/PQN16M55G0D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20M33G2D3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20M33G4D3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20M33G2250-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20M33G2500-5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20M33G2000-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20M33G2200-6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NJN20M33G2D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/NJN20M33G4D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/PQN20M33G2D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/PQN20M33G4D3-5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12V2000G25.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12V2000G26F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12V2000G45.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12V2000G65.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12V2000G85.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12V4000G14F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12V4000G14S.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12V4000G23.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12V4000G24F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12V4000G24S.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12V4000G43.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12V4000G63.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12V4000G74F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12V4000G83.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12V4000G84F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/12V4000G84S.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16V2000G25.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16V2000G45.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16V2000G65.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16V2000G85.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16V4000G14F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16V4000G14S.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16V4000G23.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16V4000G24F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16V4000G24S.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16V4000G43.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16V4000G63.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16V4000G74F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16V4000G74S.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16V4000G83.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16V4000G83L.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16V4000G84F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16V4000G84S.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/16V4000G94S.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/18V2000G26F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/18V2000G65.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/18V2000G76F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/18V2000G86.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20V4000G14F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20V4000G14S.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20V4000G23.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20V4000G23F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20V4000G24F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20V4000G24S.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20V4000G34F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20V4000G44F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20V4000G44S.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20V4000G63.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20V4000G63F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20V4000G63L.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20V4000G63LF.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20V4000G64F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20V4000G64S.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20V4000G74F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20V4000G74S.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20V4000G83.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20V4000G83L.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20V4000G84F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20V4000G94F.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/20V4000G94S.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/403A-11G-19.5kW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/403A-15G-113.5kW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/403A-15G-215.1kW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/403A-15G-218.1kW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/403C-11G-9.3kW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/403C-11G-11.4kW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/403C-11G-17.9kW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/403C-11G-13.3kW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/403D-07-6.0kW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/403D-07-7.4kW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/403D-11-19.7kW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/403D-11G-9.5kW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/403D-11G-19.7kW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/403D-11G-11.8kW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/403D-15G-13.5kW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/403D-15G-16.3kW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/403F-11-9.8kW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/403F-15-14kW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/404A-22G1-20.6kW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/404D-22G-20.6kW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/404D-22G-24.3kW.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/404D-22TA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/404D-22TAG.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1103A-33G.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1103A-33TG1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1103A-33TG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1103C-33TG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1103C-33TG3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1103D-33G2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1103D-33G3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1106A-70TAG2-1500rpm.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1106A-70TAG2-1800rpm.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1106A-70TAG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1106A-70TAG3-1500rpm.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1106A-70TAG3-1800rpm.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1106A-70TAG3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1106A-70TAG4-1500rpm.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1106A-70TAG1-1800rpm.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1106A-70TAG1-1500rpm.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1106C-E66TAG2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1106C-E66TAG3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1106C-E66TAG4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1106D-E66TAG2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1106D-E66TAG3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/11106D-E66TAG4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1106D-E70TAG2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1106D-E70TAG3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1106D-E70TAG4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1106D-E70TAG5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1506A-E88TAG1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1506A-E88TAG2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1506A-E88TAG3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1506A-E88TAG8.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1506C-E88TAG2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1506C-E88TAG3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1506D-E88TAG3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/1506D-E88TAG5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/2206A-E13TAG2-3TDS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/2206A-E13TAG5-6TDS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/2206C-E13TAG2-3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/2206D-E13TAG2,3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/2206D-E13TAG3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/2506A-E15TAG1-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/2506A-E15TAG3-4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/2506C-E15TAG1-TAG2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/2506C-E15TAG1-TAG4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/2506D-E15TAG1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/2506D-E15TAG2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/2806A-E18TAG1A-2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/2806A-E18TAG3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/2806A-E18TAG5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/2806C-E18TAG1A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/2806C-E18TAG3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/2806D-E18TAG1A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4006-23TAG2A-3A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4006-23TAG2A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4006-23TAG4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4006-23TRS1-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4006-23TRS2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4006D-23TAG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4008%20TAG.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4008-30TAG1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4008-30TAG1-Half.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4008-30TAG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4008-30TAG2-Half.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4008-30TAG3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4008-30TAG3-Half.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4008-30TRS1-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4008TAG1A-TAG2A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4008-TAG1A-2A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4008-TAG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4008-TWG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4012-46TAG1A-2A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4012-46TAG2A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4012-46TAG3A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4012-46TWG2A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4012-46TWG2A3A-1500.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4012-46TWG2A3A-1800.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4012-46TWG4A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4012TESI-HC-(TSL4216E-1A).pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4012TESI-HC-(TSL4216E-1B).pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4012-46TWG2A-3A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4012-46TAG1A-2A-60Hz.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4012-46TAG3A-60Hz.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4012-46TWG4A-60Hz.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/012-46TWG4A-50Hz.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4012-46TAG0A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4012TWG%20-TWG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4012TEG&TEG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4012TAG1-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/-4012TAG1A-TAG2A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4016%20TWG.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4016-61TRG1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4016TAG1A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4016-61TRG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4016-61TRG3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4016-61TRS1-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/FADONGJI/4016-E61TRS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 5,
+ "samples": [
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/cpsc/PI7134C.pdf",
+   "kind": "to-may",
+   "from": "https://www.baifapower.cn/pages_89",
+   "size": 134575,
+   "pages": 7,
+   "producer": "Gnostice PDFtoolkit V2.02",
+   "creator": "PScript5.dll Version 5.2.2",
+   "fonts": 4,
+   "chars": 7132,
+   "perPage": 1019,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 1,
+   "fields": [
+    "standards",
+    "frequency",
+    "voltage",
+    "phases",
+    "breaker",
+    "ambient",
+    "power_factor",
+    "power",
+    "weight",
+    "dimensions"
+   ],
+   "layout": {
+    "keys": [
+     "standards",
+     "avr",
+     "start",
+     "speed",
+     "vreg",
+     "voltage",
+     "ip",
+     "pf",
+     "pitch",
+     "poles",
+     "scirc",
+     "insul"
+    ],
+    "producer": "Gnostice PDFtoolkit V",
+    "sig": "1fd75678"
+   }
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/cpsc/P734H.pdf",
+   "kind": "to-may",
+   "from": "https://www.baifapower.cn/pages_89",
+   "size": 1433523,
+   "pages": 9,
+   "producer": "Microsoft® Excel® 2013",
+   "creator": "Microsoft® Excel® 2013",
+   "fonts": 8,
+   "chars": 6880,
+   "perPage": 764,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 3,
+   "fields": [
+    "standards",
+    "voltage",
+    "current",
+    "frequency",
+    "power",
+    "phases",
+    "weight",
+    "dimensions",
+    "power_factor",
+    "ambient"
+   ],
+   "layout": {
+    "keys": [
+     "standards",
+     "avr",
+     "excit",
+     "vreg",
+     "insul",
+     "pitch",
+     "poles",
+     "voltage",
+     "phase",
+     "bearing",
+     "weight",
+     "dims"
+    ],
+    "producer": "Microsoft® Excel®",
+    "sig": "2aad0436"
+   }
+  },
+  {
+   "url": "https://www.baifapower.cn/static/upload/download/cpsc/Baifapowerbrochure0605.pdf",
+   "kind": "catalogue",
+   "from": "https://www.baifapower.cn/list_35",
+   "size": 12117790,
+   "pages": 24,
+   "producer": "Adobe Photoshop for Windows -- Image Conversion Plug-in",
+   "creator": "PDF Presentation Adobe Photoshop CC",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe Photoshop for Windows -- Image Con",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.baifapower.cn/Generatorwithemissioncontrol",
+   "name": "",
+   "rows": 374,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "power",
+    "brand",
+    "fuel_100",
+    "fuel_75"
+   ]
+  },
+  {
+   "url": "https://www.baifapower.cn/STAGE-III-3",
+   "name": "",
+   "rows": 300,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "power",
+    "brand"
+   ]
+  },
+  {
+   "url": "https://www.baifapower.cn/50Hz-STAGE-V5",
+   "name": "",
+   "rows": 45,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "power",
+    "fuel_100",
+    "fuel_75",
+    "brand"
+   ]
+  }
+ ],
+ "status": {
+  "200": 3367,
+  "404": 77,
+  "503": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 2,
+ "webNewExamples": [
+  "BFD26T3",
+  "BFD40T3"
+ ],
+ "maybeLinks": 5,
+ "productFieldPages": {
+  "genset_type": 7,
+  "frequency": 6,
+  "power": 6,
+  "brand": 7,
+  "fuel_100": 2,
+  "fuel_75": 2,
+  "dimensions": 1
+ },
+ "stopped": false,
+ "minutes": 94,
+ "done": true
+}

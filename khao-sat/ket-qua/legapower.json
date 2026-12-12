@@ -1,0 +1,1614 @@
+{
+ "id": "legapower",
+ "at": "2026-12-12T09:27:46.208Z",
+ "sites": [
+  "https://www.legapower.com"
+ ],
+ "models": 406,
+ "have": {
+  "model": 406,
+  "power": 406,
+  "frequency": 398,
+  "fuel_100": 84
+ },
+ "perSite": [
+  {
+   "site": "https://www.legapower.com",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 235,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 16,
+ "productPagesMatched": 13,
+ "ourModelsOnWeb": 406,
+ "tablePages": 13,
+ "pdf": [
+  {
+   "url": "https://omo-oss-file110.thefastfile.com/portal-saas/new2022041517193203325/cms/file/lg44sc%204zt3.2-g11%20specification-50hz.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 403"
+  },
+  {
+   "url": "https://www.legapower.com/viewfilebizce/1853997404250628096/lg44sc%204zt3.2-g11%20specification-50hz.pdf?cmsTs=1730864066887",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 27458
+  },
+  {
+   "url": "https://omo-oss-file110.thefastfile.com/portal-saas/new2022041517193203325/cms/file/5f14b469-21fc-4461-a31b-564118532252.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 403"
+  },
+  {
+   "url": "https://omo-oss-file110.thefastfile.com/portal-saas/new2022041517193203325/cms/file/c8b387af-a9ec-4c6c-af0d-d2a12a2eeb47.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 403"
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/759db30a-d876-49c7-984b-46ae1f6c6a11.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/c8b387af-a9ec-4c6c-af0d-d2a12a2eeb47.pdf?cmsTs=1673230377811",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/2385b018-5478-4a0f-a007-ff32f1444220.pdf?cmsTs=1673230439619",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/e757ba79-0654-404b-b06d-0b79abc31119.pdf?cmsTs=1673230453833",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/9b56ccf1-63ee-41d6-a93e-3c2c33102260.pdf?cmsTs=1673230465833",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/d13b3a1c-d9ec-4360-ad8d-ec4115cd565e.pdf?cmsTs=1673230748429",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/698f98da-da82-47c8-aaae-59b1d478f572.pdf?cmsTs=1673230644647",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/4837cfdb-d6f5-47f4-b34c-cb9d2e13a116.pdf?cmsTs=1673230802541",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/d13b3a1c-d9ec-4360-ad8d-ec4115cd565e.pdf?cmsTs=1673230818941",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/63e524d3-4e11-4139-829c-afa488d6e79c.pdf?cmsTs=1673230839910",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/1594ff36-fd67-4140-8c81-a544bfb63aa9.pdf?cmsTs=1673230855757",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/2e4b2ca8-1878-477d-ac61-dc65809cade0.pdf?cmsTs=1673230916957",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/ab4322a2-aa6e-4ddc-831e-a9525fc072a3.pdf?cmsTs=1673230949436",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/88f1cc7c-cb57-46b2-beae-69066ec67cbd.pdf?cmsTs=1673230981133",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/0b4af7e4-45f7-4547-b3b5-2754838b133d.pdf?cmsTs=1673231001940",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/e1bcf40b-5995-414e-8bf5-45a9720f5a24.pdf?cmsTs=1673231024278",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/a7717b72-62ae-4195-9ea3-2aded5a2236e.pdf?cmsTs=1673231044205",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/77ecdb0a-34f1-4d6a-a767-a9de878eb226.pdf?cmsTs=1673231064613",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/6aee2df2-7deb-4542-ae15-d395e9f8ba0f.pdf?cmsTs=1673231087245",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/40c62258-7aa6-4ec7-8845-96225aa54601.pdf?cmsTs=1673231111516",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/ef8bbe06-a46a-4f33-9167-9f46205b52df.pdf?cmsTs=1673231132403",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/5f8d822e-583d-49e9-9bb0-82c556cd3388.pdf?cmsTs=1673231154156",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/96447f56-6a39-4f09-a9e2-6cbbf0a32d6f.pdf?cmsTs=1673231175579",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/7501fef6-8c37-4257-8a9f-6d1c96525e7b.pdf?cmsTs=1673231197458",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/d245c556-1d64-4177-ade6-d940ab6c0ab4.pdf?cmsTs=1673231219372",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/04bad7e3-03a1-44f3-a367-bf9b2b4fd0f4.pdf?cmsTs=1673231235971",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/d1d89e00-5040-4779-9467-d188cdd35fc8.pdf?cmsTs=1673231254274",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/1bd8db4f-5494-4e13-a537-69c9b4d706d6.pdf?cmsTs=1673231276523",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/f213de38-dc9c-4a39-aa70-bc12a1a68672.pdf?cmsTs=1673231292451",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/70008ff0-5bf9-487c-9c99-243980ff9d67.pdf?cmsTs=1673231309842",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/b2400a30-ab23-47dc-8985-83274d2298f9.pdf?cmsTs=1673231325529",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/7ba3f1fd-1103-44ce-80b4-c50e819dc2a2.pdf?cmsTs=1673231345419",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/8e52d1e8-af6f-461a-ba42-d860f7d5c548.pdf?cmsTs=1673231364954",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/c7c78b9e-aa01-424b-b31e-9f8c41dc90c6.pdf?cmsTs=1673231386562",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/3094f2d6-51a8-4d32-8940-a20faddaebff.pdf?cmsTs=1673231955646",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/03ca2574-68ef-4a70-9d17-78b472a3e7b8.pdf?cmsTs=1673231972725",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/0d96db87-8c19-4cbb-96fc-5e8e2b66982c.pdf?cmsTs=1673231990501",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/175f9fc8-93ab-4fd3-b739-23e2c9a69973.pdf?cmsTs=1673232009246",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/679d06b8-cf4d-44cf-b86d-6806df35656d.pdf?cmsTs=1673232029685",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/ca85f1ac-d77e-4df2-8c21-0c5cc88f0826.pdf?cmsTs=1673232049500",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/c53ff6a5-ffe3-4adc-9be1-231ee04cd8af.pdf?cmsTs=1673232063660",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/e53985e2-db48-489c-b496-4837343df387.pdf?cmsTs=1673232078981",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/d11c9886-f110-4e55-a27c-9b4553cc5f10.pdf?cmsTs=1673232102092",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/dc4374c5-91bc-4f65-9f1a-399132f7e631.pdf?cmsTs=1673232115308",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/4139e45b-7589-4b06-8661-0b3f4bc58d33.pdf?cmsTs=1673232132813",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/1ce7f609-f1bd-4e4b-bf77-4c6f4c72f65f.pdf?cmsTs=1673232149493",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/b2451926-f8c4-489e-9706-c805983848d0.pdf?cmsTs=1673232165332",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/820e7c36-b639-404b-ac5f-1a6f1e72a874.pdf?cmsTs=1673232189914",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/181a1f25-3d72-43e9-8cfc-0234b7820db4.pdf?cmsTs=1673232356763",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/12c947c3-4ccd-4072-96ed-367e9d2184fe.pdf?cmsTs=1673232380370",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/2c04748a-0549-4cc4-9fa6-c2d2249359e5.pdf?cmsTs=1673232404481",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/8514a4e0-abaf-412c-86f0-9508435bf920.pdf?cmsTs=1673232431258",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/bb448203-eb29-4fda-9eef-83ae8d2aa62f.pdf?cmsTs=1673232452418",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/c6307d14-635c-44c1-bdc8-9514883daf93.pdf?cmsTs=1673232468482",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/537e4a8f-ffb7-49e1-ba1a-0ee75a4ee3e0.pdf?cmsTs=1673232484491",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/8cbfed30-db99-4d3f-b6ce-782c4f7dfc4f.pdf?cmsTs=1673232525329",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/d52c653b-35b8-4288-ab5c-ecf38a0aa114.pdf?cmsTs=1673232548466",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/b7d720ce-186a-48e6-940d-8a8643dc9ce7.pdf?cmsTs=1673232562650",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/cb573565-beac-4793-839f-6ad515df532f.pdf?cmsTs=1673232577865",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/092f54a4-397d-4d83-bed8-80031d8494c4.pdf?cmsTs=1673232597452",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/d5daf757-480d-41bb-ad81-30ecf079c96b.pdf?cmsTs=1673232616169",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/b7cf41c8-4542-4f3b-8f5e-847c5fd22808.pdf?cmsTs=1673232631305",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/6c3b8d5c-1763-45bb-b1a1-b45c4216d2c2.pdf?cmsTs=1673232646953",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/569d1d8c-9a76-4391-a68f-58a840a8c8d0.pdf?cmsTs=1673232665090",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/2ba149e6-68d5-4ce9-a255-0a8355b512f9.pdf?cmsTs=1673232685137",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/0510ea7a-ac06-4033-bfca-cb10a6c9d7f6.pdf?cmsTs=1673232702265",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/e3ef7f41-438e-46f3-b4d9-49bdab5af2d8.pdf?cmsTs=1673232717512",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/1337c839-77f4-42da-96fe-1325a5c6fc07.pdf?cmsTs=1673232736897",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/0930446d-af4e-4df5-93dc-6e6bb8ef5017.pdf?cmsTs=1673232751577",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/37ad3a6d-26dd-4faa-8097-5f996c26bfce.pdf?cmsTs=1673233042975",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/d0a38baf-185a-45be-a836-2303ae16166e.pdf?cmsTs=1673233059510",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/8b9702df-47a5-4204-8ef5-f13378989300.pdf?cmsTs=1673233120302",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/2640ec43-11b1-4d75-81b0-1cbbc33d3c3d.pdf?cmsTs=1673233137526",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/39ec9381-da24-4fa1-a5d0-1207472d1c72.pdf?cmsTs=1673233153061",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/2f922fe6-4133-483d-afe4-dc556ce6f966.pdf?cmsTs=1673233172655",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/e7169e33-10f3-457b-b84d-1c731ab6c89d.pdf?cmsTs=1673233193206",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/ce9d0e21-895c-4e5b-ab38-c687f645c8fb.pdf?cmsTs=1673233219573",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/8daa122a-f6ce-4f81-9869-309cef9e9000.pdf?cmsTs=1673233238309",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/5b99c9d0-5e85-4436-b55f-f94b350e44e5.pdf?cmsTs=1673233255141",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/a57ab104-1a1e-447e-96ba-0385092e629d.pdf?cmsTs=1673233272508",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/e04771bc-d0d9-41d0-9739-c4312ad53cbc.pdf?cmsTs=1673233291678",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/1847d981-facf-4d14-a1f4-5617662e3aec.pdf?cmsTs=1673233410427",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/cdd262d4-1bc1-419b-84fe-a77a25eddd02.pdf?cmsTs=1673233433372",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/cb810d1b-be07-48b6-bf55-95dbc987dcb1.pdf?cmsTs=1673233453011",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/1204a517-d117-4da8-873e-4950bdd16298.pdf?cmsTs=1673233469610",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/8bda31d4-6675-4e7c-a547-4aa8514972da.pdf?cmsTs=1673233486412",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/b28ad22f-de4c-46af-92f0-bb4f06dac256.pdf?cmsTs=1673233504139",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/64d7a2af-41e1-41c9-bfd7-9c8350e1371a.pdf?cmsTs=1673233525754",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/983aba22-b2b5-4d2e-bb48-6b18f5b833cf.pdf?cmsTs=1673233543980",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/3635153f-f82e-4a9e-a214-21aac1d87c4e.pdf?cmsTs=1673233565051",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/cef7a65e-f5fe-408c-a0e3-c3003209f430.pdf?cmsTs=1673233584850",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/93be7fa1-f82a-43fb-bba2-3366caec59fa.pdf?cmsTs=1673233629899",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/4706ec3c-eedd-4bd5-a8f4-d102cef04605.pdf?cmsTs=1673233646122",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/bccd59e8-3a4b-43d3-b41b-8904f2a70cda.pdf?cmsTs=1673233663161",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/7372f2f0-9fe3-4c1f-b849-60e3572f89f6.pdf?cmsTs=1673233679915",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/a2927fe0-258d-4623-ab4c-0b8af9a12410.pdf?cmsTs=1673233706426",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file110.thefastfile.com/portal-saas/new2022041517193203325/cms/file/20kva%20Datasheet_LA184G16.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file110.thefastfile.com/portal-saas/new2022041517193203325/cms/file/16kva%20Datasheet_LA164G128.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file110.thefastfile.com/portal-saas/new2022041517193203325/cms/file/32kva%20Datasheet_LA184G25.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/9a7b9a2d-e084-4730-8258-ee2363c55c6c.pdf?cmsTs=1673233809217",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/1851cdf2-747a-42ab-b9e0-127515149512.pdf?cmsTs=1673233888040",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/7d0ba67e-8880-49ff-8653-6780bc13de52.pdf?cmsTs=1673233911031",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/6ee3e395-fdfa-4641-9459-92ab4f27d522.pdf?cmsTs=1673253910274",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/e65815ea-6d4d-41a4-b61a-41e38cfc8914.pdf?cmsTs=1673253927899",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/2edbbd78-d8ae-47e3-927c-8ba5fddb0357.pdf?cmsTs=1673253954547",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/56ddd999-9d4c-41c8-97cb-abdbb2a89f17.pdf?cmsTs=1673253971163",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/ff117d57-7f67-428b-a141-84dc32b493c6.pdf?cmsTs=1673253988338",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/032388cb-2991-4555-ba90-b915146628ad.pdf?cmsTs=1673254007834",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/8a0544e6-bf9f-4843-90d1-b7765fe9a99c.pdf?cmsTs=1673254026361",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/4afacef1-2882-478d-9b1f-ee4f59299acc.pdf?cmsTs=1673254058458",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/51db5a8f-844f-49a3-a719-f42df63271ef.pdf?cmsTs=1673254082865",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/301dfc29-9c22-463e-9aa1-e8661aa1afff.pdf?cmsTs=1673254172674",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/da6eb908-bfe4-4738-9860-d4e263436089.pdf?cmsTs=1673254196801",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/2e21f9b4-4929-4bca-a00a-3b3756be7503.pdf?cmsTs=1673254214537",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/0b5f886d-0355-4dcb-939f-8ba76656b76b.pdf?cmsTs=1673255668375",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/2c8a29b9-2900-4e59-b8e9-e2a6248c83cc.pdf?cmsTs=1673255706285",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/7147b96a-3410-420c-af15-4e9f046220b7.pdf?cmsTs=1673255759733",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/67cbdd29-5354-41a2-826e-f5501dd3d76d.pdf?cmsTs=1673255775309",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/0355dfaa-8e14-4e30-96fb-4fa435a7c124.pdf?cmsTs=1673255794318",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/0fdcf4c9-4a01-4987-9909-48692e0085bf.pdf?cmsTs=1673255812893",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/451f266d-8f50-4af0-b5dc-540e483b38a8.pdf?cmsTs=1673255830524",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/cf7556be-135f-4cc9-b739-9fa872d025b6.pdf?cmsTs=1673255849918",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/a6c86c64-858d-49dc-b613-e09772d2af07.pdf?cmsTs=1673255865509",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/a4ba7043-aaad-42c2-9c41-73ea4c008f16.pdf?cmsTs=1673255882980",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/2e2157f7-c335-4026-b7fe-e21128c03ced.pdf?cmsTs=1673255898860",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/c8f91348-be24-4631-8134-b3caf901ad6a.pdf?cmsTs=1673255921181",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/0514cd65-aedb-48e1-a0b2-45f88f1c785a.pdf?cmsTs=1673255937260",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/6032b211-a84f-4f31-af4c-96bc6db2d4e5.pdf?cmsTs=1673255954972",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/56eb34db-bfb8-4a1b-9163-a90bfaeb47e3.pdf?cmsTs=1673255976093",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/3df4fc35-67ac-401b-8957-37103faf7c07.pdf?cmsTs=1673255992437",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/8c2fdb62-4bcd-4f6c-9ca3-b192c64f7af9.pdf?cmsTs=1673256009204",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/558bd94d-6b97-438b-9b89-327afa0d4b2d.pdf?cmsTs=1673256030667",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/99a2b280-ccfe-4e0f-8fca-a17c424e5772.pdf?cmsTs=1673256046925",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/b8dcb972-11da-45b7-8135-2b7060e52693.pdf?cmsTs=1673256065468",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/44d444a1-890f-4214-85c3-b4df3687162f.pdf?cmsTs=1673256345923",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/e18ff117-90cf-4c46-b26e-336b79e8db51.pdf?cmsTs=1673256361922",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/242da768-2ec8-4225-878d-cf302c31e352.pdf?cmsTs=1673256378185",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/a2b6c8a1-c087-4391-83f2-fa6021cd82a5.pdf?cmsTs=1673256460226",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/f59cecd4-07e4-4289-9e75-980067c42163.pdf?cmsTs=1673256478321",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/f469f8dc-ccc8-42f8-ac52-2a9ceffe00ae.pdf?cmsTs=1673256499480",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/9f5f087c-33f0-4c5d-8268-ca9dc662bb4a.pdf?cmsTs=1673256519177",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/5f76b0b5-4f6d-4a04-aae6-5f54c0485bd8.pdf?cmsTs=1673256536800",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/b6c26e18-e325-4b95-9751-86a6767b5dc7.pdf?cmsTs=1673256599945",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/673cf53b-21b3-4d92-a244-f761d610e879.pdf?cmsTs=1673256615880",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/81bcf64a-4df3-41a1-9ab4-f8118d70c168.pdf?cmsTs=1673256631815",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/c46fc5ae-5380-4028-a1b9-4896ded20d8f.pdf?cmsTs=1673256649703",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/bd362ec5-d872-4eef-8ce9-9412966d21f7.pdf?cmsTs=1689295221213",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/2bc10dff-21b2-42df-a040-36dc23d1767f.pdf?cmsTs=1673256686223",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/cfb257ad-0528-435e-b853-8fbd81581417.pdf?cmsTs=1673256701806",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/90df0bbb-1012-4151-8264-1b88f1833685.pdf?cmsTs=1673256717462",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/aa5d5999-19ac-4786-ada5-69ef85f19347.pdf?cmsTs=1673256733055",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/3f292e17-ddcb-488f-947b-00296a2eeff3.pdf?cmsTs=1673256751350",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/af167b7c-a88a-4442-8179-27e9ff5aeefe.pdf?cmsTs=1673256765942",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/421757d4-f3b3-4717-8651-a78cc76ed31c.pdf?cmsTs=1673256780704",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/66832705-15f7-4dc3-8ebb-1c2422d8eedf.pdf?cmsTs=1673256797023",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/f77e315f-7681-49ed-8d18-23c44ca08004.pdf?cmsTs=1673256812262",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/8b3831bf-70dc-4f93-92f2-daa2584b56f6.pdf?cmsTs=1673256828726",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/d80dfd62-8df0-4ef3-b9b4-3456ee2f7eaa.pdf?cmsTs=1673256847247",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/3e2a51df-4890-402b-a4a0-6d17f45edc61.pdf?cmsTs=1673256864542",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/8790a64d-5543-493e-b4e7-0bedbd326d49.pdf?cmsTs=1673256886446",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/f1dbdb46-35ee-4c34-915e-8062eff041c7.pdf?cmsTs=1673256906751",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/c424ed38-4012-4112-863c-e83ba6e5da46.pdf?cmsTs=1673256922446",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/4214c06a-9af8-47cd-987e-11fb23000b73.pdf?cmsTs=1673256939462",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/91dc5ee7-b9ab-4b98-b010-1f6456276d9a.pdf?cmsTs=1673256955365",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/8dc31372-c27e-462d-b6a0-f3724aa476d7.pdf?cmsTs=1673256972398",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/3492ccf4-3090-4049-af69-79ae3ff56dfd.pdf?cmsTs=1673256987229",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/4fc5b39c-1034-4b8e-aee3-ea777e2df4c9.pdf?cmsTs=1673257007924",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/d87e88ff-4bc5-4f29-acde-821eb2a02a89.pdf?cmsTs=1673257024941",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/5a65a211-0f30-4c8f-9bf7-fed4bb7faf49.pdf?cmsTs=1673257046325",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/7a85b5bb-6bd3-4bd9-bbda-94177661ffe0.pdf?cmsTs=1673257062316",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.legapower.com/ueditor/php/upload/file/20211019/1634635124111602.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/e6f79deb-9519-49ef-b5a3-b72c2a03eea2.pdf?cmsTs=1673257142651",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/83dc77a9-477d-4cc3-932e-aa466eaafa55.pdf?cmsTs=1673257359707",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/00e6737e-af04-4ed8-ad5e-45d0c8d82129.pdf?cmsTs=1673257377562",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/4061a777-a6a2-4c60-ba2b-720f1a94d671.pdf?cmsTs=1673257397258",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/431cb5aa-80e0-4ec7-9b83-4af29d4115dd.pdf?cmsTs=1673257415347",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.legapower.com/products_detail/LG11P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/51c1cd25-5a8e-4fcb-aca2-ce34b4e2c56c.pdf?cmsTs=1673320259843",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/1dba36d5-c126-4240-a3c7-f7455c21f844.pdf?cmsTs=1673320276962",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/319dd25d-9084-4e2c-a79a-c35f8975e3b8.pdf?cmsTs=1673320292914",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/33b5ea37-b792-413e-988b-f7d0a2d2e9db.pdf?cmsTs=1673320309249",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/0f738f73-2447-41da-b88e-33c047318db5.pdf?cmsTs=1673320325274",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/f88fe65d-2f28-4279-bb36-648db4e3add6.pdf?cmsTs=1673320340385",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/9332290f-ece4-4e7f-816e-7626a32e1972.pdf?cmsTs=1673320356681",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/951ddba2-c92f-4197-9edd-e0818e52c646.pdf?cmsTs=1673320374584",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/6ee4cfab-1b81-4cf9-a5e3-e2dcd0ab5760.pdf?cmsTs=1673320389873",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/05a904e3-255b-4998-a66c-536018a82bff.pdf?cmsTs=1673320404865",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/cb4ab650-31f2-4758-9edc-bebeb7f27b91.pdf?cmsTs=1673320420257",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/e26964f6-f3d8-49b3-866b-c142cc1a5995.pdf?cmsTs=1673320436256",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/a7b0099f-498b-47b7-9f4b-d0c9ab0acd63.pdf?cmsTs=1673320450657",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/7d024761-7db7-44d3-820c-181c6b577eff.pdf?cmsTs=1673320466265",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/b52f0613-3756-44ef-ab43-b3fabd1c7ff2.pdf?cmsTs=1673320482753",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/64e3fef9-9912-4b7d-b5f2-52ee8627e6e9.pdf?cmsTs=1673320497832",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/fb01b5bc-8f07-4fea-8ed1-3b28a0dd463c.pdf?cmsTs=1673320515129",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/1789dd28-c48f-4315-b4bf-67e34570a181.pdf?cmsTs=1673320537800",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/658eded9-44d4-4259-aebc-4d2570d46463.pdf?cmsTs=1673320560608",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/b9de008f-2ea6-4369-a4f1-43666f9dd9d0.pdf?cmsTs=1673320577785",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/17a0c044-b257-40f7-b397-b92082a07add.pdf?cmsTs=1673320596367",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/a4ceb7f1-7fd1-45db-857c-64869e78924a.pdf?cmsTs=1673320615215",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/93ec7645-13ca-4a87-a212-99c1b1d376a1.pdf?cmsTs=1673320635688",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/1b40165b-13dc-430d-8dcf-692d8e9dd90e.pdf?cmsTs=1673320652744",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/08ddb1d2-3b06-4370-a8fd-b5ef0c2e7441.pdf?cmsTs=1673320669503",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/fcd77d3f-2c59-49a1-8e53-7c120d6935b9.pdf?cmsTs=1673320687630",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/f0a8c3bd-e68a-4eab-836f-c52536184b95.pdf?cmsTs=1673320708487",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/0b288ff4-3542-41e9-a905-21ceab2d151f.pdf?cmsTs=1673320727559",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/c79dec73-89c2-464c-8088-bff98e12aa96.pdf?cmsTs=1673320746230",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/d634bf3f-dee9-463a-a80e-4547dbd95eb7.pdf?cmsTs=1673320763902",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/4f63df4c-7644-429d-81a1-a9487847fdce.pdf?cmsTs=1673320782534",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/0262d1e8-d80e-475a-8c53-76be32801531.pdf?cmsTs=1673320802126",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/89fef346-e568-4d0e-843e-3375a29e7e3b.pdf?cmsTs=1673322945536",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://omo-oss-file.thefastfile.com/portal-saas/new2022041517193203325/cms/file/38041195-10df-453a-855c-1f1a1d02b660.pdf?cmsTs=1673322963271",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.legapower.com/products_detail/23.html",
+   "name": "Open type genset",
+   "rows": 122,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "voltage",
+    "power",
+    "fuel_100"
+   ]
+  },
+  {
+   "url": "https://www.legapower.com/products_detail/11.html",
+   "name": "Cummins Series",
+   "rows": 122,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "voltage",
+    "power",
+    "fuel_100"
+   ]
+  },
+  {
+   "url": "https://www.legapower.com/products_detail/13.html",
+   "name": "Perkins Series",
+   "rows": 105,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "voltage",
+    "power",
+    "fuel_100"
+   ]
+  }
+ ],
+ "status": {
+  "200": 235,
+  "403": 3
+ },
+ "refusals": [
+  {
+   "url": "https://omo-oss-file110.thefastfile.com/portal-saas/new2022041517193203325/cms/file/lg44sc%204zt3.2-g11%20specification-50hz.pdf",
+   "why": "HTTP 403 (PDF)"
+  },
+  {
+   "url": "https://omo-oss-file110.thefastfile.com/portal-saas/new2022041517193203325/cms/file/5f14b469-21fc-4461-a31b-564118532252.pdf",
+   "why": "HTTP 403 (PDF)"
+  },
+  {
+   "url": "https://omo-oss-file110.thefastfile.com/portal-saas/new2022041517193203325/cms/file/c8b387af-a9ec-4c6c-af0d-d2a12a2eeb47.pdf",
+   "why": "HTTP 403 (PDF)"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 1,
+  "frequency": 13,
+  "voltage": 13,
+  "power": 16,
+  "fuel_100": 13
+ },
+ "stopped": true,
+ "minutes": 6,
+ "done": true
+}

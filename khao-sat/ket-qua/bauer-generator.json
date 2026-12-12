@@ -1,0 +1,69 @@
+{
+ "id": "bauer-generator",
+ "at": "2026-12-12T12:19:45.328Z",
+ "sites": [
+  "https://bauer-generator.de/"
+ ],
+ "models": 7,
+ "have": {
+  "model": 7,
+  "power": 7
+ },
+ "perSite": [
+  {
+   "site": "https://bauer-generator.de/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 4,
+   "left": 17,
+   "why": "site dừng sớm",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 1,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://b2zdnw4g.myraidbox.de/wp-content/uploads/2023/04/Bedienungsanleitung-Bauer-Dieselaggregate-und-Betriebsmittel-FAQ.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "https://b2zdnw4g.myraidbox.de/wp-content/uploads/2023/04/ce-zertifikat.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  }
+ ],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "200": 4,
+  "404": 1,
+  "429": 1
+ },
+ "refusals": [
+  {
+   "url": "https://bauer-generator.de/notstromgeneratoren",
+   "why": "HTTP 429"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

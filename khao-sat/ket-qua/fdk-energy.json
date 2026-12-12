@@ -1,0 +1,3062 @@
+{
+ "id": "fdk-energy",
+ "at": "2026-12-12T09:10:55.965Z",
+ "sites": [
+  "https://fdkenergy.com/"
+ ],
+ "models": 713,
+ "have": {
+  "model": 713,
+  "power": 713,
+  "frequency": 653,
+  "voltage": 198,
+  "phases": 198,
+  "dimensions": 198,
+  "weight": 198
+ },
+ "perSite": [
+  {
+   "site": "https://fdkenergy.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 64,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 39,
+ "productPagesMatched": 15,
+ "ourModelsOnWeb": 516,
+ "tablePages": 22,
+ "pdf": [
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG250-H1-QSL9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 458208
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG275-H1-QSL9-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 458048
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG330-H1-QSL9-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 458353
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG500E-H1-QSX15-G6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453725
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG550-H1-KTA19-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 457757
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG550E-H1-QSX15-G8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453744
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG688-H1-VTA28-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453052
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG825-H1-VTA28-G6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453320
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG825E-H1-QSK23-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 333794
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG880E-H1-QSK23-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 332835
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG1000E-H1-QST30-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 452647
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG1100-H1-KTA38-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 452341
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG1100E-H1-QST30-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 452949
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG1250-H1-KTA38-G9.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 452939
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG1250E-H1-QSK38-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 451656
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG1375-H1-KTA50-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 452830
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG1375E-H1-QSK38-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 451562
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG1500-H1-KTA50-G8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 452627
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG1650-H1-KTA50-GS8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 452851
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG1700E-H1-QSK50-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 451567
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG1825E-H1-QSK50-G7.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 452029
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG2063EV1-H1-QSK60-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 335632
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG2063EV2-H1-QSK60-G7.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 335856
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG2200E-H1-QSK60-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 373966
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG2500EV1-H1-QSK60-G8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 373166
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG2500EV2-H1-QSK60-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 373181
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG2750EV1-H1-QSK60-G23.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 373517
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG2750EV2-H1-QSK78-G18.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 373498
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG3000E-H1-QSK78-G9.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453351
+  },
+  {
+   "url": "https://www.fudiankang.com/cdn/shop/files/CC250-H1_NT855GA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 455755
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC275-H1-NT855GA-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 455643
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC315-H1-NTA855-G1A-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 455566
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC350-H1-NTA855-G1B-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 456126
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC388V1-H1-NTA855-G2A-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 396963
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC388V2-H1-NTA855-G4-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 397903
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC415V1-H1-NTAA855-G7-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 397253
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC415V2-H1-QSNT-G3-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 397699
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC415V3-H1-KTA19-G2-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 370898
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC450-H1-QSNT-G3-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 397455
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC500-H1-KTA19-G3-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 455823
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC550V1-H1-KTA19-G3A-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 397502
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC550V2-H1-KTA19-G4-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 397697
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC630V1-H1-KTA19-G8-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 370895
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC630V2-H1-KTAA19-G6-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 371157
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC688V1-H1-KTA19-G8A-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 370630
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC688V2-H1-KTAA19-G6A-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 370910
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC725-H1-QSK19-G4-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 372619
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC800-H1-KT38-GA-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 452465
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC825-H1-KTA38-G2-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 452504
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC900-H1-KTA38-G2B-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 452550
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC1000-H1-KTA38-G2A-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 451837
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC1100-H1-KTA38-G5-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 450341
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC1250-H1-KTA38-G9-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 451043
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC1375-H1-KTA50-G3-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 450902
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC1375E-H1-QSK38-G5-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 451188
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC1500-H1-KTA50-G8-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 450749
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CC1650-H1-KTA50-GS8-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 451029
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CD28-H1-4B3.9G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 422106
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CD40-H1-4BT3.9G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 433666
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CD50-H1-4BTA3.9G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436861
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CD65-H1-4BTA3.9G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436853
+  },
+  {
+   "url": "https://www.fudiankang.com/cdn/shop/files/FDK-CD69V1H1_Cummins_4BTA3.9-G2_QC5867E.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 455373
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CD85-H1-6BT5.9G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436639
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CD110-H1-6BT5.9G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436116
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CD125-H1-6BTA5.9G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436535
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CD150-H1-6BTAA5.9G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436437
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CD165-H1-6CTA8.3G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436259
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CD200-H1-6CTA8.3G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436141
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CD220-H1-6CTAA8.3G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436054
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CD250-H1-6LTAA8.9G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436430
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CD275-H1-6LTAA8.9G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436365
+  },
+  {
+   "url": "https://www.fudiankang.com/cdn/shop/files/FDK-CD275EV3H1_QSL8.9-G4.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 457334
+  },
+  {
+   "url": "https://www.fudiankang.com/cdn/shop/files/CD313H1_6LTAA9.5-G3.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 443970
+  },
+  {
+   "url": "https://www.fudiankang.com/cdn/shop/files/CD344-H1_6LTAA9.5-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 451665
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CD415-H1-6ZTAA13-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436373
+  },
+  {
+   "url": "https://www.fudiankang.com/cdn/shop/files/CD450EH1_QSZ13-G7.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 447224
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CD500E-H1-QSZ13-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436943
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CD550E-H1-QSZ13-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436878
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P10-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 388891
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P14-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 388935
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P16-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 388993
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P23-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 389284
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P33-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 388753
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P50-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 389235
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P65-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 389387
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P73-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 376264
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P88-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 388618
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P110-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 363620
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P150-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 368208
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P165-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 366171
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P198-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 366406
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P220-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 365730
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P250E-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 366446
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P275E-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 374613
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P300E-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 366195
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P331E-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 373318
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P344E-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 366878
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P388E-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 366635
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P450E-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 307634
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P500E-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 366674
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P550E-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 366820
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P660E-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 366972
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P688E-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 366643
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P725E-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 366754
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P825-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 367112
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P900-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 366889
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P1000-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 366144
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P1100-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 366376
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P1250-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 366675
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P1375-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 366764
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P1500-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 367009
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P1650-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 367215
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P1875-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 367073
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P2063-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 366706
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P2200-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 366532
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/P2500-H1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 367145
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/M688-H1-S6R2-PTA-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 571630
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/M750-H1-S6R2-PTA-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 571796
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/M825-H1-S6R2-PTAA-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 571944
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/M1375-H1-S12R-PTA-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 571470
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/M1500-H1-S12R-PTA2-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 571201
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/M1650-H1-S12R-PTAA2-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 571335
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/M1925-H1-S16R-PTA-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 532145
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/M2000-H1-S16R-PTA2-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 571417
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/M2200-H1-S16R-PTAA2-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 629891
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2025/07/M2500-H1-S16R2-PTAW-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 359567
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y23V1-H1-YC4V35-D20.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354620
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y23V2-H1-YCDV254FHZ-25.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355012
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y28-H1-YCDV254FHZ-35.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354781
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y33V1-H1-YC4V45Z-D20.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354682
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y33V2-H1-YCDV254FHZ-40.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355041
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y41V1-H1-YC4V55Z-D20.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354571
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y41V2-H1-YCDV254FHZ-50.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354955
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y56V1-H1-YC4D80-D34.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354453
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y56V2-H1-YCD4V33H6-75.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354902
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y69V1-H1-YC4D90-D34.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354418
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y69V2-H1-YC4D90Z-D25.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354973
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y83V1-H1-YC4A100Z-D25.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354804
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y83V2-H1-YC4D105-D34.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354798
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y113V1-H1-YC4A140L-D25.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354248
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y113V2-H1-YC4D140-D31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354489
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y125-H1-YC4D155-D31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354283
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y138-H1-YC4A180L-D2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354364
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y150-H1-YC4A190-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354221
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y165V1-H1-YC6A205-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354192
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y165V2-H1-YC6B205L-D20.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354758
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y200V1-H1-YC6A245-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 353948
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y200V2-H1-YC6A245L-D21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 353971
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y220V1-H1-YC6A275-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 353681
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y220V2-H1-YCD6Q33H6-260.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354362
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y275V1-H1-YC6MK350-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354327
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y275V2-H1-YC6MK350L-D20.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 353920
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y344V1-H1-YC6MK420-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354489
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y344V2-H1-YC6MK420L-D20.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354760
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y375-H1-YC6MK450-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354053
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y413V1-H1-YC6K500-D31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354205
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y413V2-H1-YC6MJ500-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354377
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y413V3-H1-YC6MJ500L-D21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354131
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y450V1-H1-YC6K520-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354381
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y450V2-H1-YC6MJ540-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354833
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y500V1-H1-YC6K600-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354584
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y500V2-H1-YC6MJ600-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354577
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y550V1-H1-YC6K660-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354411
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y550V2-H1-YC6T660-D31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354662
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y625-H1-YC6TD780-D31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354281
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y688V1-H1-YC6TC840-D31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354493
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y688V2-H1-YC6TD840-D31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354759
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y756V1-H1-YC6TC900-D31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354359
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y756V2-H1-YC6TD900-D31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354623
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y825-H1-YC6TD1000-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354313
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y888V1-H1-YC6TD1100-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 353945
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y888V2-H1-YC6TH1070-D31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354214
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y1000-H1-YC6TH1220-D31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 353674
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y1100V1-H1-YC6TH1320-D31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 353871
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y1100V2-H1-YC12VTD1350-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354283
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y1250V1-H1-YC6C1520-D31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354447
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y1250V2-H1-YC12VTD1500-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 356921
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y1375V1-H1-YC6C1660-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 356768
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y1375V2-H1-YC6C1660-D31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 357018
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y1375V3-H1-YC12VTD1680-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 356916
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y1500-H1-YC12VTD1830-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 356473
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y1650V1-H1-YC12VC2070-D31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 356950
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y1650V2-H1-YC12VTD2000-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 357208
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y1875V1-H1-YC12VC2270-D31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 356899
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y1875V2-H1-YC16VTD2270-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 357179
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y2063V1-H1-YC12VC2510-D31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 357266
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y2063V2-H1-YC16VTD2510-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 357284
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y2200V1-H1-YC12VC2700-D31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 356641
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y2200V2-H1-YC16VTD2700-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 356650
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y2500V1-H1-YC12VC3000-D30.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 356914
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y2500V2-H1-YC16VC3000-D31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 356501
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y2750-H1-YC16VC3300-D31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 356902
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y3000-H1-YC16VC3600-D31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 356369
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/Y3250-H1-YC16VC4000-D31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 357326
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2025/04/SC69V1-H1-4HTAA4.3-G32.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC69V2-H1-SC4H95D2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355433
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC94V1-H1-4HTAA4.3-G33.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355183
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC94V2-H1-SC4H115D2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355439
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC110V1-H1-4HTAA4.3-G34.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354894
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC110V2-H1-SC4H140D2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355116
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC138V1-H1-4HTAA4.3-G36.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355325
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC138V2-H1-SC4H180D2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355552
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC165V1-H1-6HTAA6.5-G32.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354966
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC165V2-H1-SC7H205D2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355214
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC206V1-H1-6HTAA6.5-G33.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355172
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC206V2-H1-SC7H250D2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355148
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC220V1-H1-6HTAA6.5-G34.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355177
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC220V2-H1-SC8D280D2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354862
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC250V1-H1-6DTAA8.9-G32.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355380
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC250V2-H1-SC9D310D2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355338
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC275V1-H1-6DTAA8.9-G33.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355092
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC275V2-H1-SC9D340D2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355342
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC344V1-H1-6ETAA11.8-G32.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355016
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC344V2-H1-SC13G420D2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355525
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC385V1-H1-6ETAA11.8-G33.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355338
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC385V2-H1-SC12E460D2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355820
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC413V1-H1-6ETAA11.8-G31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355010
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC413V2-H1-SC15G500D2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355239
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC450V1-H1-6ETAA12.8-G32.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354770
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC450V2-H1-SC13E550D2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355395
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC500V1-H1-6ETAA12.8-G31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354967
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC500V2-H1-SC25G610D2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355179
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC563V1-H1-6ETAA12.8-G310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355584
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC563V2-H1-6KTAA25-G311.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355822
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC563V3-H1-12GTAA27-G34.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355553
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC563V4-H1-SC25G690D2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355764
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC625V1-H1-6KTAA25-G310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355259
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC625V2-H1-12GTAA27-G33.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355255
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC625V3-H1-SC27G755D2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355527
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC688V1-H1-6KTAA25-G39.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355029
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC688V2-H1-12GTAA27-G32.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355278
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC688V3-H1-SC27G830D2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355322
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC750V1-H1-6KTAA25-G38.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355085
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC750V2-H1-12GTAA27-G31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355331
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC750V3-H1-SC27G900D2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355367
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC825V1-H1-6KTAA25-G32.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355277
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC825V2-H1-6KTAA25-G37.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355280
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC825V3-H1-SC25K990D2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355553
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC900-H1-6KTAA25-G31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 365123
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC1000V1-H1-6KTAA25-G320.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 365048
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC1000V2-H1-6WTAA35-G32.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 365308
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC1100V1-H1-6KTAA25-G321.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 365052
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC1100V2-H1-6WTAA35-G31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 365321
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC1250-H1-6WTAA35-G310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 365411
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC1375-H1-6WTAA35-G311.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 365386
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC1500-H1-12KTA58-G36.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 365120
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC1688-H1-12KTA58-G35.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 365201
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC1875-H1-12KTA58-G34.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 365607
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC2063-H1-12KTA58-G33.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 365712
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC2200-H1-12KTA58-G32.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 365107
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC2500-H1-12KTA58-G31.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 364949
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W25-H1-WP2.3D25E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 430280
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W33-H1-WP2.3D33E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 429911
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W41-H1-WP2.3D40E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 430043
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W50-H1-WP2.3D48E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 350160
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W69-H1-WP4.1D66E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 430372
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W88-H1-WP4.1D80E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 430125
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W110-H1-WP4.1D100E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 430003
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W138-H1-WP6D132E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 430238
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W165-H1-WP6D152E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 430191
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W220-H1-WP10D200E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 430097
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W250-H1-WP10D238E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 430397
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W275-H1-WP10D264E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 430647
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W344-H1-WP10D320E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 430132
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W413-H1-WP12D353E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 430119
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W438-H1-WP13D385E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 430529
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W500-H1-WP13D440E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 430368
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W550-H1-WP13D490E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 430413
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W688-H1-6M33D633E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 430148
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W750-H1-6M33D670E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 430265
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W825-H1-6M33D725E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 430431
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W888-H1-8M33D800E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436926
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W1000-H1-8M33D890E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436846
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W1100-H1-8M33D975E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436827
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W1250-H1-12M33D1108E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 437339
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W1375V1-H1-12M33D1210E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 357336
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W1375V2-H1-12M33D1240E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 357870
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W1500V1-H1-12M33D1320E200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 357087
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W1500V2-H1-12M33D1320E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 357568
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W1650-H1-12M33D1500E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 437515
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W1825-H1-16M33D1580E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 437764
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W1900-H1-16M33D1680E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 437212
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W2063-H1-16M33D1800E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 437755
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/W2200-H1-16M33D1980E310.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 433355
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/SC69V1-H1-4HTAA4.3-G32.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 355184
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/08/M750-H1-S6R2-PTA-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 404615
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/08/M825-H1-S6R2-PTAA-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 424131
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/08/M1375-H1-S12R-PTA-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 413941
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/08/M1500-H1-S12R-PTA2-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 424943
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/08/M1650-H1-S12R-PTAA2-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 432391
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/08/M1875-H1-S16R-PTA-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 429614
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/08/M2000-H1-S16R-PTA2-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 428761
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/08/M2250-H1-S16R-PTAA2-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435502
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/08/M2500-H1-S16R2-PTAW-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1423893
+  },
+  {
+   "url": "https://fdkenergy.comwp-content/uploads/2021/07/YC-Series-Yuchai.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC250-H1-NT855GA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1787442
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC275-H1-NT855GA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1759217
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC275-H1-MTA11-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 364628
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC275-H1-MTA11-G2A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1352306
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC275-H1-NTA855-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1824306
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC315-H1-NTA855-G1A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC350-H1-NTA855-G1B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC350-H1-MTAA11-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC350-H1-NTA855-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC375-H1-NTA855-G2A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC388-H1-NTA855-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC415-H1-NTAA855-G7.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC440-H1-QSNT-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC415-HA-KTA19-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC450-H1-NTAA855-G7A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC500-H1-KTA19-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC550-H1-KTA19-G3A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC550-H1-KTA19-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC600-H1-KTAA19-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC650-H1-KTAA19-G6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC650-H1-KTA19-G8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC688-H1-KTAA19-G6A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC688-H1-KT38-G.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC715-H1-QSK19-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC800-H1-KT38-GA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC825-H1-KTA38-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC880-H1-KTA38-G2B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC1000-H1-KTA38-G2A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC1100-H1-KTA38-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC1250-H1-KTA38-G9.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC1375-H1-QSK38-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC1375-H1-KTA50-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC1500-H1-KTA50-G8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC1650-H1-KTA50-G8-only-standby.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC1650-H1-KTA50-GS8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC275-H2-NT855-GA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC345-H2-NTA855-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC375-H2-NTA855-G1B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC440-H2-NTA855-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC500-H2-KTA19-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC550-H2-KTA19-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC625-H2-KTA19-G3A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC625-H2-KTA19-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC688-H2-KTAA19-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC750-H2-KTAA19-G6A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC750-H2-QSK19-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC815-H2-QSK19-G8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC850-H2-KT38-G.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC960-H2-KTA38-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC1000-H2-KTA38-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC1030-H2-KTA38-G2B.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC1100-H2-KTA38-G2A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC1250-H2-KTA38-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC1375-H2-KTA38-G9.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC1440-H2-QSK38-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC1500-H2-QSK38-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC1575-H2-KTA50-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC1730-H2-KTA50-G9.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CC1875-H2-KTA50-G9.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG250-H1-QSL9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG275-H1-QSL9-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG330-H1-QSL9-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG500-H1-QSX15-G6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG550-H1-QSX15-G8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG550-H1-KTA19-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG700-H1-VTA28-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG810-H1-QSK23-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG825-H1-VTA28-G6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG880-H1-QSK23-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG1000-H1-QST30-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG1100-H1-QST30-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG1100-H1-KTA38G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG1250-H1-QSK38-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG1250-H1-KTA38-G9.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG1375-H1-QSK38-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG1375-H1-KTA50-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG1540-H1-QSK50-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG1500-H1-KTA50-G8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG1650-H1-KTA50-GS8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG1700-H1-QSK50-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG1825-H1-QSK50-G7.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG2000-H1-QSK60-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG2250-H1-QSK60-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG2500-H1-QSK60-G8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG2500-H1-QSK60-G21.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG2750-H1-QSK60-G23.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG2750-H1-QSK78-G18.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG3000-H1-QSK78-G9.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG500-H2-QSX15-G6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG550-H2-QSX15-G8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG625-H2-KTA19-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG950-H2-QSK23-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG1000-H2-QSK23-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG1125-H2-QST30-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG1250-H2-QST30-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG1450-H2-QSK38-G5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG1560-H2-KTA50-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG1750-H2-QSK50-G3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG1875-H2-QSK50-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2021/07/CG2500-H2-QSK60-G6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 2,
+ "samples": [
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG250-H1-QSL9-G2.pdf",
+   "kind": "to-may",
+   "from": "https://fdkenergy.com/diesel-generator-set-9-3250kva/",
+   "size": 458208,
+   "pages": 3,
+   "producer": "Microsoft® Office Word 2007",
+   "creator": "Microsoft® Office Word 2007",
+   "fonts": 8,
+   "chars": 5404,
+   "perPage": 1801,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 3,
+   "fields": [
+    "frequency",
+    "fuel_50",
+    "battery",
+    "standards",
+    "power",
+    "voltage",
+    "phases",
+    "overload",
+    "fuel_100",
+    "power_factor",
+    "breaker",
+    "genset_type",
+    "noise",
+    "tank",
+    "dimensions",
+    "weight",
+    "brand"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "phase",
+     "bore",
+     "disp",
+     "cyl",
+     "compr",
+     "engPower",
+     "engType",
+     "asp",
+     "speed",
+     "start",
+     "oil"
+    ],
+    "producer": "Microsoft® Office Word",
+    "sig": "aca00bdb"
+   }
+  },
+  {
+   "url": "https://fdkenergy.com/wp-content/uploads/2026/03/CG275-H1-QSL9-G3.pdf",
+   "kind": "to-may",
+   "from": "https://fdkenergy.com/diesel-generator-set-9-3250kva/",
+   "size": 458048,
+   "pages": 3,
+   "producer": "Microsoft® Office Word 2007",
+   "creator": "Microsoft® Office Word 2007",
+   "fonts": 8,
+   "chars": 5404,
+   "perPage": 1801,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 2,
+   "fields": [
+    "frequency",
+    "fuel_50",
+    "battery",
+    "standards",
+    "power",
+    "voltage",
+    "phases",
+    "overload",
+    "fuel_100",
+    "power_factor",
+    "breaker",
+    "genset_type",
+    "noise",
+    "tank",
+    "dimensions",
+    "weight",
+    "brand"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "phase",
+     "bore",
+     "disp",
+     "cyl",
+     "compr",
+     "engPower",
+     "engType",
+     "asp",
+     "speed",
+     "start",
+     "oil"
+    ],
+    "producer": "Microsoft® Office Word",
+    "sig": "aca00bdb"
+   }
+  },
+  {
+   "url": "https://www.fudiankang.com/cdn/shop/files/FDK-CD69V1H1_Cummins_4BTA3.9-G2_QC5867E.pdf",
+   "kind": "khac",
+   "from": "https://fdkenergy.com/diesel-generator-set-9-3250kva/",
+   "size": 455373,
+   "pages": 3,
+   "producer": "Microsoft® Word 2021",
+   "creator": "Microsoft® Word 2021",
+   "fonts": 11,
+   "chars": 5465,
+   "perPage": 1822,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 3,
+   "fields": [
+    "frequency",
+    "fuel_50",
+    "battery",
+    "standards",
+    "power",
+    "voltage",
+    "phases",
+    "overload",
+    "fuel_100",
+    "power_factor",
+    "breaker",
+    "genset_type",
+    "noise",
+    "tank",
+    "dimensions",
+    "weight",
+    "brand"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "phase",
+     "cyl",
+     "asp",
+     "disp",
+     "compr",
+     "coolant",
+     "engPower",
+     "gov",
+     "start",
+     "speed",
+     "oil"
+    ],
+    "producer": "Microsoft® Word",
+    "sig": "da7d43f1"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://fdkenergy.com/diesel-generator-set-9-3250kva/",
+   "name": "Features:",
+   "rows": 412,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "made_in",
+    "voltage",
+    "genset_type",
+    "fuel_50",
+    "brand",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://fdkenergy.com/diesel-generator-set-50hz/",
+   "name": "Features:",
+   "rows": 263,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "power",
+    "made_in",
+    "voltage",
+    "genset_type",
+    "fuel_50",
+    "brand",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://fdkenergy.com/diesel-generator-set-60hz/",
+   "name": "Features:",
+   "rows": 110,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "power",
+    "made_in",
+    "voltage",
+    "genset_type",
+    "fuel_50",
+    "brand",
+    "standards"
+   ]
+  }
+ ],
+ "status": {
+  "200": 64,
+  "404": 6
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 746,
+ "webNewExamples": [
+  "CG750V2H2CONTACT",
+  "CG825H2CONTACT",
+  "CG930H2CONTACT",
+  "CG1000V1H2CONTACT",
+  "CG1000V2H2CONTACT",
+  "CG1100V1H2CONTACT",
+  "CG1100V2H2CONTACT",
+  "CG1250V1H2CONTACT",
+  "CG1250V2H2CONTACT",
+  "CG1250V3H2CONTACT",
+  "CG1375H2CONTACT",
+  "CG1500V1H2CONTACT"
+ ],
+ "maybeLinks": 2,
+ "productFieldPages": {
+  "power": 39,
+  "frequency": 39,
+  "made_in": 39,
+  "voltage": 39,
+  "genset_type": 39,
+  "fuel_50": 11,
+  "brand": 10,
+  "standards": 13,
+  "tank": 3,
+  "breaker": 1,
+  "fuel_100": 4,
+  "overload": 4,
+  "weight": 3,
+  "dimensions": 4,
+  "phases": 2,
+  "battery": 2,
+  "power_factor": 1,
+  "ambient": 3,
+  "noise": 4,
+  "freq_regulation": 1
+ },
+ "stopped": false,
+ "minutes": 9,
+ "done": true
+}

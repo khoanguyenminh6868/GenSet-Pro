@@ -1,0 +1,973 @@
+{
+ "id": "krauter",
+ "at": "2026-12-12T12:20:38.383Z",
+ "sites": [
+  "https://www.krauter.de/"
+ ],
+ "models": 1,
+ "have": {
+  "model": 1,
+  "power": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.krauter.de/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 24,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 3,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2025/Prospekte-JK/Prospekt-Elektromotoren-Normmotoren-Austausch.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 847249
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2025/Prospekte-JK/Prospekt-Reparatur-AC-DC-Motoren.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 770638
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2025/Prospekte-JK/Prospekt-Reparatur-Pumpen2-Austausch.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 476277
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2025/Prospekte-JK/Prospekt-Reparatur-Servomotoren-2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 794624
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2025/Prospekte-JK/Prospekt-Reparatur-Servomotoren.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 486484
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2025/Prospekte-JK/Prospekt-Reparaturwerk-Spindel-Reparatur.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 597835
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2025/Prospekte-JK/Prospekt-Reparaturwerk.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 770635
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2025/Prospekte-JK/Prospekt-Reparaturwerk-Pick-up-Service.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 108994
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2025/Prospekte-JK/Prospekt-Reparaturwerk-Thermografie.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 167871
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2025/Prospekte-JK/Prospekt-Reparatur-Elektrowerkzeuge.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 712061
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-Stromerzeuger/Prospekt-Stromerzeuger-Container-Lieferprogramm.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 408969
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/Finaler-Pocket-Flyer.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1052865
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/Pocketflyer-GB-web.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1152834
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Prospekt-Krauter-Kompetenz-zweiseiter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 527159
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-Stromerzeuger/Krauter-Stromerzeuger.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1041575
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/Krauter-Reparaturwerk.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 859233
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/Krauter-Antriebstechnik.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 912509
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/Krauter-Stromerzeuger.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1050580
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-Stromerzeuger/Powerpack-MES15-33-Mobile-Energy-System-web-3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2499322
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/Pumpen-DIN-lang-web.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1457920
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/Leporello-Broschuere-Homepage.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1633157
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2025/Prospekte-JK/Prospekt-Elektromotoren-Hotel.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2551066
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/Austauschmotoren.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 342963
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/Prospekt-Reparaturwerk2-ausfuehrlich2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2286734
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/Katalog-Elektromotoren.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6499675
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2019/E-City-Chopper_Motor.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1556106
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/BHKW-Systeme.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 388977
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Prospekt-Elektromotoren-Lieferuebersicht-Variante-neu.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 493521
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/Leitlinien-Umwelt-Energie-Arbeitsschutz.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 370543
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/Zehn-Gruende.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 412791
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/Drei-Werte.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 359199
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/Produktuebersicht-Lowara.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1845873
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2020/e-city-chopper-faltflyer-dinlang-v5_web.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1003536
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/Prospekt-Reparaturwerk1-Krauter-v2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 767347
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/Lagerstroeme-v2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 36687
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/Verwendung-von-Heizoel-in-Aggregaten-v2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 115511
+  },
+  {
+   "url": "https://www.krauter.de/assets/Certificate-of-Compliance_E253167.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 85845
+  },
+  {
+   "url": "https://www.krauter.de/assets/Confirmation-Letter-PRGY2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 64735
+  },
+  {
+   "url": "https://www.krauter.de/assets/Confirmation-Letter-PRGY8.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 64741
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2021/Efb_NL_Reichenbach.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 411610
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Dekra-Zertifikat/Zertifikat-ISO-9001_2015_2025-franz.PDF",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 490211
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/IN_Certificate_Werner-Krauter-GmbH.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 187181
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2018/IHK-Zertifikat-Krauter-Ausbildung.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 38905
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Dekra-Zertifikat/Zertifikat-ISO-9001_2015_2025.PDF",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 436816
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Dekra-Zertifikat/Zertifikat-ISO-9001_2015_2025_-engl.PDF",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 437784
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/5602710_Zertifikat_2024.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 315812
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2017/Krauter-Antrieb-2017-Endfassung-13-03-2017.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1844021
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/Antrieb-Fruehlingsfest-web.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2627310
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/Kundenmagazin-Antrieb-3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1098015
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/Krauter-Antrieb-2016-Endfassung.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1969801
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2019/Layout-Antrieb-2019-web.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1413512
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-ATG/Katalog_ATG_DS-Motoren_IE1_IE2_IE3_IE4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1691317
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-ATG/Katalog_ATG_DS-Motoren_IE5_web.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1187035
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-ATG/Katalog_ATG_Synchrongenerator.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1285943
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-ATG/Katalog_ATG_KST_modular.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 17297003
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-ATG/Katalog_ATG_KRV_Schneckengetriebe_Katalog.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 19431936
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-ATG/Katalog_ATG_Gleichstrommotor.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3084447
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-ATG/Endkundenpreisliste_ATG_IE1_IE2_IE3_IE4_Drehstrommotor.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1846245
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-ATG/Endkundenpreisliste_ATG_Gleichstrommotor.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 375440
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-ATG/Endkundenpreisliste_ATG_IE2_Wechselstrommotor.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 124127
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-ATG/Endkundenpreisliste_ATG_KFMR63_Flachmotor.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 190639
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-ATG/Endkundenpreisliste_ATG_KPE_Flachmotor.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 223035
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-ATG/Endkundenpreisliste_ATG_Schneckengetriebe_KRV.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2503037
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-ATG/Endkundenpreisliste_ATG_Stirnradgetriebe_KST.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1089876
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-ATG/Endkundenpreisliste_ATG_Synchrongenerator.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 126673
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-ATG/Endkundenpreisliste_ATG_Fremdluefter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 211839
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2025/Endkundenpreislisten-ATG-2025/Endkundenpreisliste_ATG_Kuehlmitteltauchpumpen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 418650
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-ATG/Endkundenpreisliste_ATG_Motorspannschienen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 297324
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-ATG/Endkundenpreisliste_ATG_Taper_Keilriemenscheiben.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1786158
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-Parker/AC10_IP66_Parker_Catalogue.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2363656
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-Parker/AC15_Parker_DE.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 508102
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-Parker/AC20_Parker_Catalog_NA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1067509
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-Parker/ETH_Parker_katalog.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2831034
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-Parker/NX1_Parker_Curtis_3150_datasheet_en.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 296956
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-Parker/NX2_Parker_Curtis_3250R_datasheet_en.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 502777
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-Parker/F-Serie_GMI_GVI_Parker_Mobile_Motor_Controllers_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 560746
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-Parker/GVM_NX8M_Motor_Parker.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3228130
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-Parker/HLR_Parker_catalogue.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1451155
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-Parker/ATEX_Servomotor_Parker_catalog.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1088839
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-Parker/PSD1_Parker_Servo_Drive_-_Catalog.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 769470
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-Parker/QDC006_Parker_OnePager_DE.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 132020
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-Parker/1450_DC_DC_Wandler_Parker_Curtis.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 418252
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-Innomotics/PM_Motor_mit_aufgebautem_Umrichter_Innomotics.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1944021
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-Innomotics/PM-Motors_Innomotics-Brochure-DE.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1501266
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-Innomotics/Getriebemotor_Innomotics_SG_G115D_web.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 10841389
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2025/Bauleistungen-13b.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 23288
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2022/Ausschreibungsunterlagen-Stand-05-2022-Version1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 8180192
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/Checkliste-Reparaturservice.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 76367
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/Richtlinie-zur-Nachhaltigkeit-fuer-Lieferanten.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 56012
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2018/IHK-Zertifikat-Krauter-Zugehoerigkeit.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 235713
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2018/IHK-Zertifikat-Krauter-50Jahre.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 262209
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/Freistellungsbescheinigung-W.-Krauter-GmbH-bis-31.12.2027.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 65836
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/SIMOGEAR-Getriebemotor.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1076212
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2017/VDMA/VDMA-Reparatur-08-16.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 121170
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2018/Krauter-AGBs-09-2015-v2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 111821
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2017/VDMA/VDMA-Lieferung-Maschinen-08-16.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 117864
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2017/VDMA/VDMA-Montage-08-16.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 110289
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2019/Krauter-AEGs-09-2015.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 102243
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/KRAUTER-rgb-basislogo-alternativ.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 255398
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/KRAUTER-cmyk-basislogo-alternativ.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 236179
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/KRAUTER-cmyk-basislogo-alternativ-reflex.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 238870
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/KRAUTER-rgb-basisogo2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 255385
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/KRAUTER-cmyk-basislogo.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 236161
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/KRAUTER-rgb-basisogo-reflex2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 258573
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/KRAUTER-cmyk-basislogo-reflex2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 238909
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/module/downloads/KRAUTER-rgb-basislogo-alternativ-reflex.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 258476
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2018/Image-132x198-A5-neues-Design.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 815214
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/Hinweise-Datenverarbeitung.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 45910
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/Prospekt-Stromerzeuger-Container-Sonderbau.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 296182
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/Prospekt-Stromerzeuger-Mietstromerzeuger.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 571568
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/Prospekt-Stromerzeuger-Power-Pack-Green-Line-9-bis-2250-kVA-fuer-Internet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1109294
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/Prospekt-Stromerzeuger-Rental-Range-22-bis-550-kVA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 845547
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/Prospekt-Stromerzeuger-Schaltschrankbau.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 631044
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/Prospekt-Stromerzeuger-Preisliste-Power-Pack-3-bis-17-kVA2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 17139789
+  }
+ ],
+ "probes": 8,
+ "samples": [
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/Prospekt-Stromerzeuger-Preisliste-Power-Pack-3-bis-17-kVA2.pdf",
+   "kind": "to-may",
+   "from": "https://www.krauter.de/powerpack-mini",
+   "size": 17139789,
+   "pages": 8,
+   "producer": "Adobe PDF Library 10.0.1",
+   "creator": "Adobe InDesign CS6 (Windows)",
+   "fonts": 7,
+   "chars": 7776,
+   "perPage": 972,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 8,
+   "fields": [
+    "power",
+    "genset_type",
+    "voltage",
+    "noise",
+    "frequency"
+   ],
+   "layout": {
+    "keys": [
+     "start"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-Stromerzeuger/Powerpack-MES15-33-Mobile-Energy-System-web-3.pdf",
+   "kind": "to-may",
+   "from": "https://www.krauter.de/downloads",
+   "size": 2499322,
+   "pages": 12,
+   "producer": "PDFlib+PDI 10.0.0p1-i (Win32)",
+   "creator": "Serif Affinity Publisher 2 2.6.5",
+   "fonts": 31,
+   "chars": 10498,
+   "perPage": 875,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 3,
+   "fields": [
+    "phases",
+    "voltage",
+    "frequency",
+    "power",
+    "noise",
+    "standards"
+   ],
+   "layout": {
+    "keys": [
+     "start",
+     "phase",
+     "noise"
+    ],
+    "producer": "PDFlib+PDI p-i (Win)",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.krauter.de/assets/Uploads/Uploads/2026/SPS-Messe-Parker/AC10_IP66_Parker_Catalogue.pdf",
+   "kind": "catalogue",
+   "from": "https://www.krauter.de/downloads",
+   "size": 2363656,
+   "pages": 26,
+   "producer": "GPL Ghostscript 10.02.1",
+   "creator": "Adobe InDesign CC 2015 (Windows)",
+   "fonts": 19,
+   "chars": 35467,
+   "perPage": 1364,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "voltage",
+    "frequency",
+    "standards",
+    "phases"
+   ],
+   "layout": {
+    "keys": [
+     "start",
+     "ip",
+     "emission"
+    ],
+    "producer": "GPL Ghostscript",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.krauter.de/powerpack-mini",
+   "name": "PowerPack MINI &shy; 3 bis 17 kVA",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://www.krauter.de/powerpack-midi-20-bis-250-kva",
+   "name": "PowerPack MIDI 20 bis 250 kVA",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://www.krauter.de/powerpack-rental-range-22-bis-550-kva",
+   "name": "PowerPack Rental Range 22 bis 550 kVA",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 24
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 8,
+ "productFieldPages": {
+  "power": 3,
+  "made_in": 1,
+  "genset_type": 1
+ },
+ "stopped": false,
+ "minutes": 4,
+ "done": true
+}

@@ -1,0 +1,45 @@
+{
+ "id": "powerlink-shanghai",
+ "at": "2026-12-12T12:20:29.152Z",
+ "sites": [
+  "https://www.powerlinkworld.com/"
+ ],
+ "models": 5,
+ "have": {
+  "model": 5,
+  "power": 5
+ },
+ "perSite": [
+  {
+   "site": "https://www.powerlinkworld.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 3,
+   "sitemapsInRobots": 1,
+   "fetched": 1,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 1,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "200": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 1,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

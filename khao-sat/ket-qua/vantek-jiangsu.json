@@ -1,0 +1,124 @@
+{
+ "id": "vantek-jiangsu",
+ "at": "2026-12-12T11:07:20.312Z",
+ "sites": [
+  "http://www.vantekpower.cn/"
+ ],
+ "models": 263,
+ "have": {
+  "model": 263,
+  "power": 261,
+  "fuel_100": 51,
+  "dimensions": 235,
+  "weight": 235,
+  "fuel": 9
+ },
+ "perSite": [
+  {
+   "site": "http://www.vantekpower.cn/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 29,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 12,
+ "productPagesMatched": 10,
+ "ourModelsOnWeb": 263,
+ "tablePages": 12,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.vantekpower.cn/lyjz/17.html",
+   "name": "康明斯发电机组",
+   "rows": 64,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "dimensions",
+    "weight",
+    "voltage",
+    "frequency",
+    "power_factor",
+    "brand"
+   ]
+  },
+  {
+   "url": "http://www.vantekpower.cn/lyjz/32.html",
+   "name": "玉柴发电机组",
+   "rows": 44,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "weight",
+    "noise",
+    "power",
+    "dimensions",
+    "voltage",
+    "frequency",
+    "power_factor",
+    "brand"
+   ]
+  },
+  {
+   "url": "http://www.vantekpower.cn/lyjz/34.html",
+   "name": "帕金斯发电机组",
+   "rows": 43,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "weight",
+    "power",
+    "dimensions",
+    "voltage",
+    "frequency",
+    "power_factor",
+    "brand"
+   ]
+  }
+ ],
+ "status": {
+  "200": 29
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 33,
+ "webNewExamples": [
+  "TPD591P5",
+  "YH30MT",
+  "YH50MT",
+  "YH70MT",
+  "YH100MT",
+  "TPDZ8020",
+  "TPDZ10015",
+  "TPDZ10020",
+  "TPDZ12020",
+  "TPDZ18014",
+  "TPDZ15020",
+  "TPDZ18020"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 12,
+  "power": 10,
+  "dimensions": 10,
+  "weight": 10,
+  "voltage": 11,
+  "frequency": 10,
+  "power_factor": 9,
+  "brand": 9,
+  "noise": 2,
+  "fuel_100": 2,
+  "tank": 1
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

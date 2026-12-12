@@ -1,0 +1,116 @@
+{
+ "id": "minsun-motor",
+ "at": "2026-12-12T11:08:05.131Z",
+ "sites": [
+  "https://www.minsun-motor.com/"
+ ],
+ "models": 225,
+ "have": {
+  "model": 225,
+  "power": 225,
+  "frequency": 32
+ },
+ "perSite": [
+  {
+   "site": "https://www.minsun-motor.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 45,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 30,
+ "productPagesMatched": 27,
+ "ourModelsOnWeb": 225,
+ "tablePages": 18,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.minsun-motor.com/Cummins-Diesel-Generator-Set-50Hz-With-Brushless-Alternator-pd734138978.html",
+   "name": "Cummins Diesel Generator Set 50Hz With Brushless Alternator",
+   "rows": 57,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "standards",
+    "power",
+    "tank",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://www.minsun-motor.com/YUCHAI-pd716428978.html",
+   "name": "YUCHAI",
+   "rows": 57,
+   "matched": true,
+   "fields": [
+    "standards",
+    "frequency",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.minsun-motor.com/100KVA-6BT5-9-G1-cummins-diesel-generator-set-color-can-be-customized-pd502656758.html",
+   "name": "100KVA 6BT5.9-G1 cummins diesel generator set color can be customized",
+   "rows": 57,
+   "matched": true,
+   "fields": [
+    "power",
+    "standards",
+    "brand",
+    "frequency"
+   ]
+  }
+ ],
+ "status": {
+  "200": 45
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 53,
+ "webNewExamples": [
+  "ST75",
+  "ST10",
+  "ST12",
+  "ST15",
+  "ST20",
+  "ST24",
+  "STC3",
+  "STC5",
+  "STC75",
+  "STC10",
+  "STC12",
+  "STC15"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "frequency": 27,
+  "standards": 30,
+  "power": 30,
+  "tank": 1,
+  "genset_type": 21,
+  "brand": 9,
+  "voltage": 14,
+  "overload": 1,
+  "phases": 13,
+  "made_in": 3,
+  "noise": 1,
+  "fuel_100": 12,
+  "fuel_75": 11,
+  "fuel_50": 11,
+  "power_factor": 12,
+  "ambient": 11,
+  "dimensions": 2,
+  "current": 1,
+  "weight": 1
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

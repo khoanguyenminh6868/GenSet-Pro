@@ -1,0 +1,411 @@
+{
+ "id": "calsion-hefei",
+ "at": "2026-12-12T12:27:23.174Z",
+ "sites": [
+  "https://www.calsionpower.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.calsionpower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 65,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 27
+  }
+ ],
+ "productPages": 6,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 4,
+ "pdf": [
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202603/C600MS%2050%20specification.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 462057
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202603/C660MS%2050%20specification.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 462083
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202603/C750MS%2050%20specification.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 461925
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202603/C800MS%2050%20specification.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 462089
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202603/C900MS%2050%20specification.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 462049
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202603/C1000MS%2050%20specification.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 480489
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202603/C1250MS%2050%20specification.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 480436
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202603/C1500MS%2050%20specification.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 480653
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202603/C1600MS%2050%20specification.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 480805
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202602/C21CS%2050%20specification.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 523669
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202602/C25CS%2050%20specification.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 523831
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202602/C28CS%20%2050%20specification.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 523909
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202602/C28CS%2050%20specification.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 523988
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202602/C31CS%2050%20specification.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 523624
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202603/C38CS%2050%20specification-QSB3.9-G33.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 410191
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202603/C38CS%2050%20specification-B3.9CS4-GT3.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 410035
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202603/C40CS%2050%20specification-4BT3.9-G1.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 409806
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202603/C40CS%2050%20specification-4BT3.9-G2.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 409815
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202604/C20YC%2050%20specification-YC4V35-D20.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 488793
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202603/C20YC%2050%20specification-YCDV254FHZ-25.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 488962
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202603/C20YC%2050%20specification-YCDA2530-D40.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 488874
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202603/C25YC%2050%20specification-YCDV254FHZ-35.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 489018
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202603/C25YC%2050%20specification-YCDA2540-D40.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 488925
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202603/C30YC%2050%20specification-YCDV254FHZ-40.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 489004
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202603/C30YC%2050%20specification-YCDA2545-D40.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 488906
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202603/C30YC%2050%20specification-YC4V45Z-D20.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 488884
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202602/Spare%20Parts%20Claim%20Form.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 122811
+  }
+ ],
+ "probes": 1,
+ "samples": [
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202603/C600MS%2050%20specification.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "size": 462057,
+   "pages": 3,
+   "producer": "",
+   "creator": "WPS 演示",
+   "fonts": 4,
+   "chars": 8048,
+   "perPage": 2683,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 1,
+   "fields": [
+    "power",
+    "voltage",
+    "frequency",
+    "phases",
+    "power_factor",
+    "made_in",
+    "genset_type",
+    "dimensions",
+    "weight",
+    "brand",
+    "fuel_100",
+    "standards",
+    "breaker",
+    "ambient",
+    "battery",
+    "noise",
+    "overload",
+    "fuel_75"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "dims",
+     "weight",
+     "controller",
+     "fuel",
+     "standards",
+     "emission",
+     "excit",
+     "vreg",
+     "bore",
+     "insul",
+     "cyl"
+    ],
+    "producer": "WPS 演示",
+    "sig": "ef090764"
+   }
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202603/C660MS%2050%20specification.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "size": 462083,
+   "pages": 3,
+   "producer": "",
+   "creator": "WPS 演示",
+   "fonts": 4,
+   "chars": 8051,
+   "perPage": 2684,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 1,
+   "fields": [
+    "power",
+    "voltage",
+    "frequency",
+    "phases",
+    "power_factor",
+    "made_in",
+    "genset_type",
+    "dimensions",
+    "weight",
+    "brand",
+    "fuel_100",
+    "standards",
+    "breaker",
+    "ambient",
+    "battery",
+    "noise",
+    "overload",
+    "fuel_75"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "dims",
+     "weight",
+     "controller",
+     "fuel",
+     "standards",
+     "emission",
+     "excit",
+     "vreg",
+     "bore",
+     "insul",
+     "cyl"
+    ],
+    "producer": "WPS 演示",
+    "sig": "ef090764"
+   }
+  },
+  {
+   "url": "https://www.calsionpower.com/uploads/files/202602/Spare%20Parts%20Claim%20Form.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "size": 122811,
+   "pages": 1,
+   "producer": "",
+   "creator": "WPS 文字",
+   "fonts": 6,
+   "chars": 326,
+   "perPage": 326,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "WPS 文字",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.calsionpower.com/search/2.html?id=2&page=2",
+   "name": "康尔信",
+   "rows": 10,
+   "matched": false,
+   "fields": [
+    "brand",
+    "genset_type",
+    "fuel",
+    "power",
+    "frequency"
+   ]
+  },
+  {
+   "url": "https://www.calsionpower.com/search/2.html",
+   "name": "康尔信",
+   "rows": 9,
+   "matched": false,
+   "fields": [
+    "brand",
+    "genset_type",
+    "fuel",
+    "power",
+    "frequency"
+   ]
+  },
+  {
+   "url": "https://www.calsionpower.com/search/2.html?keyword=",
+   "name": "康尔信",
+   "rows": 9,
+   "matched": false,
+   "fields": [
+    "brand",
+    "genset_type",
+    "fuel",
+    "power",
+    "frequency"
+   ]
+  }
+ ],
+ "status": {
+  "200": 65,
+  "404": 10
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "brand": 6,
+  "genset_type": 6,
+  "fuel": 5,
+  "power": 5,
+  "frequency": 5,
+  "noise": 1
+ },
+ "stopped": false,
+ "minutes": 3,
+ "done": true
+}

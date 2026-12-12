@@ -1,0 +1,426 @@
+{
+ "id": "agco-power",
+ "at": "2026-12-12T12:24:36.226Z",
+ "sites": [
+  "https://www.agcopower.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.agcopower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 71,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 6,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 5,
+ "pdf": [
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/08/AGCO_Power_CORE50_A4_Vertical_EN_202509_Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 3849772
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/07/AGCO_Power_Gears_and_Shafts_A4_Vertical_EN_202510_Web.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 201775
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/06/AGCO-Power_Engine_98HD_ENG.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 260416
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/07/AGCO_Power-LOCC-%E2%80%93-G1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 298852
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/07/AGCO_Power-LOCC-%E2%80%93-G2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 297475
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/07/AGCO_Power-LOCC-%E2%80%93-G3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 297629
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/07/AGCO-Power-LOCC-Endorsement-fees_v2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 263694
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/08/AGCO_Power_CORE80_A4_Vertical_EN_202509_Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 4987833
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/08/AGCO_Engine_84HD_ENG.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 358207
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/08/AGCO_Power_CORE75_A4_Vertical_EN_202509_Web.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1516943
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/08/AGCO_Engine_74HD_ENG.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 235697
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/08/AGCO-Power-Marine-Diesel_Datasheet_74LFEN-MG_Auxiliary_4-page_web.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 3833958
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/06/8462-E-AG-series-general-brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1695841
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/06/8463-EAG60-110.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 316664
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/06/8464-EAG150-250.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 343915
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/08/AGCO-Power-Marine-Diesel_Datasheet_74LFEN-M_Propulsion_4-page_web.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 3987875
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/07/33-DSPL-B89993.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 75956
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/07/49-DSJPL-B89994.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 210799
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/07/74-DSJPL-B89995.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 269924
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/07/84-DSJPL-ACX4250900.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4666103
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/07/1343-DSJPK-ACX3240370.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1525450
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/08/AGCO_Engine_66HD_ENG.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 236462
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/06/AGCO-Power_Engine_49HD_ENG.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 325255
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/06/AGCO_Power_LI_CO2_Pun_1080x1350_202602.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3350156
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/06/AGCO_Power_44HD_A4_EN_202503_web.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 3274056
+  },
+  {
+   "url": "https://pruefberichte.dlg.org/filestorage/PowerMix_Datasheet_Fendt_728.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 742209
+  },
+  {
+   "url": "https://pruefberichte.dlg.org/filestorage/Datenblatt_Fendt-620-Vario_en.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1013283
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/08/AGCO_Power_33HD_A4_EN_web.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 3347638
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/06/AGCO_Power_44MD_A4_vertical_EN_web.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1817141
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/08/AGCO_Power_33MD_A4_vertical_EN_web.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1934383
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/06/AGCO-Power_Marine-Stage-V-engines_EN.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 4330953
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/08/AGCO_Engine_49HD_ENG.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 325255
+  },
+  {
+   "url": "https://edge.prnewswire.com/c/link/?t=0&l=en&o=4701722-1&h=2036433080&u=https%3A%2F%2Fwww.fendt.com%2Fphp%2Fcreate_pdf%2Fpdf2%2F28535_web_en_2026-01-27_09-49-22.pdf&a=Independent+testing",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 2669233
+  }
+ ],
+ "probes": 1,
+ "samples": [
+  {
+   "url": "https://pruefberichte.dlg.org/filestorage/PowerMix_Datasheet_Fendt_728.pdf",
+   "kind": "to-may",
+   "from": "https://www.agcopower.com/press-releases/agco-powers-core80-engine-named-diesel-engine-of-the-year-2026/",
+   "size": 742209,
+   "pages": 6,
+   "producer": "Microsoft® Excel® 2019",
+   "creator": "Microsoft® Excel® 2019",
+   "fonts": 4,
+   "chars": 7954,
+   "perPage": 1326,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power",
+    "fuel_100",
+    "dimensions",
+    "fuel",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "eff",
+     "fuel",
+     "speed",
+     "start",
+     "emission",
+     "engPower",
+     "cyl",
+     "bore",
+     "disp",
+     "gov",
+     "dims",
+     "weight"
+    ],
+    "producer": "Microsoft® Excel®",
+    "sig": "304a3487"
+   }
+  },
+  {
+   "url": "https://pruefberichte.dlg.org/filestorage/Datenblatt_Fendt-620-Vario_en.pdf",
+   "kind": "to-may",
+   "from": "https://www.agcopower.com/press-releases/agco-powers-core80-engine-named-diesel-engine-of-the-year-2026/",
+   "size": 1013283,
+   "pages": 7,
+   "producer": "Microsoft® Excel® 2019",
+   "creator": "Microsoft® Excel® 2019",
+   "fonts": 4,
+   "chars": 8353,
+   "perPage": 1193,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power",
+    "fuel_100",
+    "fuel",
+    "weight",
+    "genset_type",
+    "dimensions"
+   ],
+   "layout": {
+    "keys": [
+     "eff",
+     "fuel",
+     "speed",
+     "weight",
+     "dims",
+     "gov",
+     "emission",
+     "cyl",
+     "bore",
+     "disp"
+    ],
+    "producer": "Microsoft® Excel®",
+    "sig": "c7a07d8b"
+   }
+  },
+  {
+   "url": "https://www.agcopower.com/wp-content/uploads/2026/08/AGCO_Power_CORE50_A4_Vertical_EN_202509_Web.pdf",
+   "kind": "catalogue",
+   "from": "https://www.agcopower.com/product/core50/",
+   "size": 3849772,
+   "pages": 4,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 20.0 (Macintosh)",
+   "fonts": 7,
+   "chars": 3235,
+   "perPage": 809,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "fuel_100",
+    "dimensions"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "emission",
+     "fuel",
+     "eff",
+     "cyl",
+     "bore",
+     "disp",
+     "dims"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "f527e25d"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.agcopower.com/browse-engines/",
+   "name": "Browse engines",
+   "rows": 5,
+   "matched": false,
+   "fields": [
+    "battery",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.agcopower.com/product/core50/",
+   "name": "CORE50",
+   "rows": 5,
+   "matched": false,
+   "fields": [
+    "battery"
+   ]
+  },
+  {
+   "url": "https://www.agcopower.com/browse-engines/",
+   "name": "Browse engines",
+   "rows": 5,
+   "matched": false,
+   "fields": [
+    "battery",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 71,
+  "404": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "battery": 6,
+  "power": 2,
+  "noise": 2,
+  "fuel_100": 1
+ },
+ "stopped": false,
+ "minutes": 3,
+ "done": true
+}

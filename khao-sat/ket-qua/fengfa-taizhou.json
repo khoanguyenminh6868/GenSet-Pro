@@ -1,0 +1,116 @@
+{
+ "id": "fengfa-taizhou",
+ "at": "2026-12-12T11:49:06.751Z",
+ "sites": [
+  "https://www.ffdlpower.com/"
+ ],
+ "models": 24,
+ "have": {
+  "model": 24,
+  "power": 24,
+  "fuel_100": 24,
+  "dimensions": 23,
+  "weight": 23
+ },
+ "perSite": [
+  {
+   "site": "https://www.ffdlpower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 50,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 11,
+ "productPagesMatched": 2,
+ "ourModelsOnWeb": 24,
+ "tablePages": 10,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.ffdlpower.com/cummins-marine-series897",
+   "name": "Cummins Marine Series",
+   "rows": 29,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "power",
+    "frequency",
+    "voltage"
+   ]
+  },
+  {
+   "url": "https://www.ffdlpower.com/weichai-marine-genset546",
+   "name": "Weichai Marine Genset",
+   "rows": 14,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "power",
+    "frequency",
+    "voltage"
+   ]
+  },
+  {
+   "url": "https://www.ffdlpower.com/sdec-diesel-generator-set831",
+   "name": "SDEC diesel generator set",
+   "rows": 99,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "power",
+    "weight",
+    "ambient"
+   ]
+  }
+ ],
+ "status": {
+  "200": 50
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 347,
+ "webNewExamples": [
+  "FFDL10GFY",
+  "FFDL22GF",
+  "FFDL28GFY",
+  "FFDL33GFY",
+  "FFDL43GFY",
+  "FFDL33GF",
+  "FFDL50GF",
+  "FFDL83GFY",
+  "FFDL88GFY",
+  "FFDL125GFY",
+  "FFDL138GFY",
+  "FFDL206GFY"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 11,
+  "fuel_100": 3,
+  "dimensions": 2,
+  "weight": 10,
+  "power": 10,
+  "frequency": 4,
+  "voltage": 2,
+  "ambient": 1,
+  "noise": 1,
+  "brand": 1
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

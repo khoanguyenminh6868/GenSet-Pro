@@ -1,0 +1,142 @@
+{
+ "id": "honto-power",
+ "at": "2026-12-12T11:43:47.001Z",
+ "sites": [
+  "https://honto-power.com/"
+ ],
+ "models": 37,
+ "have": {
+  "model": 37,
+  "power": 37,
+  "fuel_100": 37,
+  "dimensions": 37,
+  "weight": 37
+ },
+ "perSite": [
+  {
+   "site": "https://honto-power.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 135,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 22,
+ "productPagesMatched": 6,
+ "ourModelsOnWeb": 37,
+ "tablePages": 20,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://honto-power.com/en/portfolio-item/perkins-series-8-2250kva-generator-sets/",
+   "name": "Perkins Series Diesel Generator Set 8-2250kVA for Industrial & Prime Power",
+   "rows": 44,
+   "matched": true,
+   "fields": [
+    "power",
+    "fuel_100",
+    "battery",
+    "breaker",
+    "genset_type",
+    "current",
+    "dimensions",
+    "weight",
+    "voltage",
+    "noise",
+    "frequency",
+    "phases",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://honto-power.com/en/portfolio-item/cummins-series-generator-sets/",
+   "name": "Cummins Series Diesel Generator Set for Industrial Power Solutions",
+   "rows": 40,
+   "matched": true,
+   "fields": [
+    "power",
+    "battery",
+    "breaker",
+    "genset_type",
+    "current",
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "voltage",
+    "noise",
+    "frequency",
+    "phases",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://honto-power.com/en/portfolio-item/weichai-series-diesel-generator-set-for-industrial-power-solutions/",
+   "name": "Weichai Series Diesel Generator Set for Industrial Power Solutions",
+   "rows": 36,
+   "matched": true,
+   "fields": [
+    "power",
+    "battery",
+    "breaker",
+    "genset_type",
+    "current",
+    "dimensions",
+    "weight",
+    "voltage",
+    "noise",
+    "frequency",
+    "phases",
+    "standards"
+   ]
+  }
+ ],
+ "status": {
+  "200": 135,
+  "404": 10,
+  "502": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 73,
+ "webNewExamples": [
+  "BC15GF",
+  "BC20GF",
+  "BC30GF",
+  "BC40GF",
+  "BC75GF",
+  "BC100GF",
+  "BC150GF",
+  "BC90GF",
+  "BC250GF",
+  "BC34GF",
+  "BC48GF",
+  "BC58GF"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 22,
+  "fuel_100": 3,
+  "battery": 6,
+  "breaker": 6,
+  "genset_type": 6,
+  "current": 5,
+  "dimensions": 19,
+  "weight": 5,
+  "voltage": 19,
+  "noise": 8,
+  "frequency": 19,
+  "phases": 7,
+  "standards": 6,
+  "fuel_50": 1,
+  "overload": 2
+ },
+ "stopped": false,
+ "minutes": 5,
+ "done": true
+}

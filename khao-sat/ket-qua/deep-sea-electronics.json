@@ -1,0 +1,152 @@
+{
+ "id": "deep-sea-electronics",
+ "at": "2026-12-12T12:30:01.581Z",
+ "sites": [
+  "https://www.deepseaelectronics.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.deepseaelectronics.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 58,
+   "left": 732,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 6,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.deepseaelectronics.com/public/uploads/linkedfiles/DSE_Purchasing_Terms_Final_V6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.deepseaelectronics.com/public/files/Modern_Slavery_Statement_January_2026.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.deepseaelectronics.com/public/files/DSE_Code_of_Conduct.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.deepseaelectronics.com/public/uploads/linkedfiles/ISO9001-Sep-26.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.deepseaelectronics.com/public/uploads/linkedfiles/ISO14001-Sep-26.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.deepseaelectronics.com/public/uploads/linkedfiles/ISO45001-Sep-26.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.deepseaelectronics.com/genset/manual-auto-start-control-modules/dseg7400",
+   "name": "DSEG7400 | Manual & Auto Start Control Modules | DSEGenset | Deep Sea Electronics",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "battery",
+    "power",
+    "dimensions",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.deepseaelectronics.com/genset/manual-auto-start-control-modules/dseg7300",
+   "name": "DSEG7300 | Manual & Auto Start Control Modules | DSEGenset | Deep Sea Electronics",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "battery",
+    "power",
+    "dimensions",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.deepseaelectronics.com/genset/advanced-paralleling-gen-set-controllers/dseg8600",
+   "name": "DSEG8600 | Advanced Paralleling Gen-Set Controllers | DSEGenset | Deep Sea Electronics",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "battery",
+    "phases",
+    "breaker",
+    "power",
+    "frequency",
+    "ambient",
+    "dimensions"
+   ]
+  }
+ ],
+ "status": {
+  "200": 90,
+  "403": 3
+ },
+ "refusals": [
+  {
+   "url": "https://www.deepseaelectronics.com/genset/plc-editor-software/advanced-plc-editor/downloads/software-manual/1180",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.deepseaelectronics.com/control/vehicle-off-highway-machinery-control-systems-m-series/dsem812-keyed/downloads/operators-manual",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.deepseaelectronics.com/genset/load-sharing-synchronising-control-modules/dseg8500/downloads/ul-certificate",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 555,
+ "productFieldPages": {
+  "voltage": 6,
+  "battery": 6,
+  "power": 6,
+  "dimensions": 6,
+  "noise": 4,
+  "phases": 2,
+  "breaker": 1,
+  "frequency": 2,
+  "ambient": 1
+ },
+ "stopped": true,
+ "minutes": 2,
+ "done": true
+}
