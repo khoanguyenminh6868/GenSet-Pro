@@ -9,10 +9,14 @@ trang chi tiết comappower (79 trang "COM-C110…") là tờ dọc mà bộ đ�
 **PR.**
 | PR | NCC | Đổi | Độ phủ | Trạng thái |
 |---|---|---|---|---|
-| #1561 (nháp) | walter-yangzhou, ettes-power | 1.508 bản ghi: chỉ freq null → 50/60; 0 mất / 0 thêm / 0 đảo vai | frequency walter 0 → 846/854, ettes 0 → 560/577 | top 30 đang đo |
+| #1561 (nháp) 0cf466fd | walter-yangzhou, ettes-power | 1.508 bản ghi: chỉ freq null → 50/60; 0 mất / 0 thêm / 0 đảo vai | frequency walter 0 → 846/854, ettes 0 → 560/577 | CI xanh; top 30: 63 / 1.126 lượt đổi, mọi dòng có lý do |
+| #1568 (nháp) 794534ad | minsun-motor, rise-power, acepow-fuan | 634 bản ghi chỉ freq (588 null → 50/60, 46 minsun n109 50 → null) | frequency minsun 49 → 302/340, rise 0 → 11/439, acepow 199 → 200/399 | CI: `web` đỏ do test requests.spec:46 lỗi sẵn của main (PR khác cũng đỏ); top 30: 58 lượt đổi, mọi dòng có lý do |
 
-**Đo #1561:** spec-diff 1.508 đổi (walter 857, ettes 651), chuẩn hoá 0 đổi; verify 0 lỗi; quality --check đạt; tab-to-may-so 0 lệch;
-test suppliers 2.923 đạt / 0 hỏng; soát chéo 106 dòng có ô Hz/V hoặc kW/rpm: 0 trái chú thích. Danh sách đủ: `web-dot-5.tsv`.
+**Đo cả hai:** spec-diff chuẩn hoá 0 đổi; verify 0 lỗi; quality --check đạt; tab-to-may-so 0 lệch; test suppliers 2.923 / 2.919 đạt, 0 hỏng;
+soát chéo dòng có ô Hz/V hoặc kW/rpm: 0 trái chú thích. Top 30 RA chỉ là dòng nay biết 60 Hz + 3 dòng kéo theo luật chọn theo hãng (điểm
+không đổi). Danh sách đủ: `web-dot-5.tsv` (bản ghi), `web-dot-5-top30.tsv` (top 30). Bàn giao: `web-dot-5-ban-giao.md`.
+Câu 3 cho Khoa: minsun n109 tên trang "50Hz SDEC…" mà bảng thứ hai có đề mục + chú thích "60Hz": chú thích của bảng thắng tên trang
+(→ 60, 46 bản ghi)? — Đề xuất: có (chú thích gắn đúng bảng, tên trang là cả trang).
 
 **Ca bỏ, liệt kê (trang tự mâu thuẫn):** ettes n158 (chú thích 60Hz ↔ câu dưới bảng 50Hz/400V), ettes n171 bảng EC-30B6 (chú thích 50Hz
 ↔ câu dưới "60Hz, 1800rpm"); 16 dòng ghi nguyên văn ở cả bảng 50 Hz và 60 Hz cùng trang (walter n102 / n106 / n107, ettes n143 / n186):

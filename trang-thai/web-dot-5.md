@@ -1,8 +1,9 @@
-# web-dot-5 (phiên con, đợt 5 khảo sát datasheet) — cập nhật 2026-12-12T23:15Z
-- Xong PR 1: #1561 (nháp) walter-yangzhou + ettes-power, đầu nhánh `web-dot-5/walter-ettes-hz` = 0cf466fd. Chỉ sửa bộ đọc (TABLE_CAPTIONS), không cào.
-  1.508 bản ghi freq null → 50/60, 0 mất / thêm / đảo vai; frequency walter 0 → 846/854, ettes 0 → 560/577. verify / quality / tab-to-may-so / test đạt.
-- Đang: đo top 30 (do-gop gốc ↔ nhánh, ~3 giờ); CI của #1561.
-- Cào xong (không bị chặn): comappower, victory-generator, jet-power, agestar trên nhánh `thu-cao/dot5-<id>` — bản cào chưa ra ô mới với bộ đọc hiện tại.
-- Tiếp: comappower (bộ đọc tờ dọc trang chi tiết + ghép bản cào giữ số n theo URL).
-- Báo cáo: `nghiem-thu/web-dot-5.md` + `.tsv`. Câu chờ Khoa: khối thông số chung của trang / câu dưới bảng; điện áp ở tiêu đề cột (jet, agestar).
-- Bị chặn: không.
+# web-dot-5 (phiên con, đợt 5 khảo sát datasheet) — cập nhật 2026-12-13T00:05Z — DỪNG, cần phiên mới (bộ nhớ ≥ 45 %)
+- Xong #1561 (nháp) walter-yangzhou + ettes-power, nhánh `web-dot-5/walter-ettes-hz` = 0cf466fd. CI xanh. Top 30 đo xong (63 lượt đổi, có lý do).
+- Xong #1568 (nháp) minsun-motor + rise-power + acepow-fuan, nhánh `web-dot-5/hz-awt-minsun-acepow-rise` = 794534ad. Top 30 đo xong (58 lượt).
+  CI `web` đỏ: requests.spec.mjs:46 (Xuất xứ trên điện thoại) — lỗi sẵn của main, PR pdf-dot-1/voltgent cũng đỏ; nhánh fix/xuat-xu-vua-dong đang sửa.
+- Hai PR cùng nối cuối `TABLE_CAPTIONS`: PR gộp sau phải rebase.
+- Đã cào chưa dùng: nhánh `thu-cao/dot5-{comappower,victory-generator,jet-power,agestar}` (không bị chặn).
+- Còn lại: comappower (bộ đọc tờ dọc trang chi tiết + ghép bản cào giữ n), victory, jet, agestar, camda / shunfeng (chú thích), 20 NCC khác — xem `nghiem-thu/web-dot-5-ban-giao.md`.
+- Báo cáo `nghiem-thu/web-dot-5.md` + `.tsv` + `-top30.tsv`. Câu chờ Khoa: 3 câu ở đầu báo cáo (khối chung / câu dưới bảng, điện áp ở tiêu đề cột, chú thích thắng tên trang).
+- Bị chặn: không. send_message bị chặn theo brief: chỉ báo qua tệp.
