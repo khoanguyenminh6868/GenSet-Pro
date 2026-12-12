@@ -8,8 +8,21 @@ gộp, camda mất Hz) và **3 NCC lượt mới không có dữ liệu dùng đ
 - Ngoại lệ tường minh: 0 mất chỗ bám (so ghi chú "ngoại lệ theo dòng" cũ ↔ mới). `MODEL_MAKES_LIST`: 17 mục trỏ lại (dòng còn NGUYÊN VĂN:
   yongcai n102 lệch 4 dòng; 4105ZLD elitech n126 → n10614 trang máy của chính model). 0 mục đổi chữ.
 - AOKE-H55 / ZCDL-H55 (WP4D66E200 ghi 6.23 L, 4 × 105 × 130 = 4,50 L): đã vào danh mục, `dropspec` riêng dung tích + test (#1503, #1504).
+- PR nháp, CI xanh, không merge (SHA ở `trang-thai/cao-lai-15-ncc-2.md`): #1511 base · #1500 koten · #1504 zhengchi / elitech / ettes /
+  eastern-lion · #1503 acepow / bobig / aoke · #1506 powerzoo / yongcai / genlitec / jiuan. Top 30 do-gop (1.001 lượt, cùng bidhist với main):
+  đổi tập 8 / 334 / 733 / 709 (#1500 / #1504 / #1503 / #1506), lượt đổi không có dòng NCC của PR 0 / 22 / 4 / 53.
 - Danh sách đầy đủ: `cao-lai-15-ncc-lech.tsv` (10.475 dòng; 9.494 là dòng / trang lọc bỏ của bản mới, cột `loai` bắt đầu "lọc:").
 
+**Câu cần Khoa quyết (kèm đề xuất):**
+1. 8 chỗ "web đổi" đang giữ bản cũ vì đụng luật "model biến mất thì giữ": elitech D722 → D1105, powerzoo Y10P5 / Y13P5, koten n106
+   KW50D5. Đề xuất: **nhận bản mới** (web nay ghi khác; bản cũ là số cũ của chính trang đó).
+2. koten 19 trang + camda: chữ trang không đổi mà bộ đọc ra khác (mất Hz). Đề xuất: **giữ bản cũ**, mở việc sửa bộ đọc (bảng gộp tổ máy +
+   động cơ của koten; dòng phân đoạn Hz của camda), xong thì lấy bản mới.
+3. powerpack / pingchang (lượt mới không có dữ liệu dùng được) và 31 trang "đọc được, không ra bảng": đề xuất **giữ bản cũ**, việc riêng soát
+   (powerpack: chạy bộ đọc bảng dọc trên chữ trang /products/…; pingchang: thử lượt Chromium).
+4. acepow n112 APN-25: bản cũ ghi động cơ JE493ZDB-04 lấy từ khối "Related products" (máy khác). Đề xuất: **bỏ bản cũ**.
+
+## Bảng lệch gom nhóm
 | Nhóm lệch | NCC | Số | Trong PR | Đề xuất |
 |---|---|--:|---|---|
 | Số đổi trên web | ettes n105 (CHP Cummins khí): mã động cơ 4BTA3.9-G → 4BT3.9-G, KTA19-G → K19N-G1/G2, KTA38-G → K38N-G5…; engPower 350 → 343, 570 → 560; 6 tổ máy bỏ (EC-180/280/450N5, N6) | 18 ô + 6 | bản mới | nhận |
@@ -26,14 +39,6 @@ gộp, camda mất Hz) và **3 NCC lượt mới không có dữ liệu dùng đ
 | Bản ghi trùng | yongcai n134 = n132 (YCM8YD) | 2 | bản mới | nhận |
 | Lọc bản mới | bỏ dòng sau đề mục Related / Other products (elitech 8.994, yongcai 109, acepow 88), ô "HÃNG 50HZ" bobig 248, trang /zh/ eastern-lion 51, elitech /solutions/ 2, yongcai xe nâng 1, acepow máy khí 1 | 9.494 | bỏ | như phiên trước |
 
-**Câu cần Khoa quyết (kèm đề xuất):**
-1. 8 chỗ "web đổi" đang giữ bản cũ vì đụng luật "model biến mất thì giữ": elitech D722 → D1105, powerzoo Y10P5 / Y13P5, koten n106
-   KW50D5. Đề xuất: **nhận bản mới** (web nay ghi khác; bản cũ là số cũ của chính trang đó).
-2. koten 19 trang + camda: chữ trang không đổi mà bộ đọc ra khác (mất Hz). Đề xuất: **giữ bản cũ**, mở việc sửa bộ đọc (bảng gộp tổ máy +
-   động cơ của koten; dòng phân đoạn Hz của camda), xong thì lấy bản mới.
-3. powerpack / pingchang (lượt mới không có dữ liệu dùng được) và 31 trang "đọc được, không ra bảng": đề xuất **giữ bản cũ**, việc riêng soát
-   (powerpack: chạy bộ đọc bảng dọc trên chữ trang /products/…; pingchang: thử lượt Chromium).
-4. acepow n112 APN-25: bản cũ ghi động cơ JE493ZDB-04 lấy từ khối "Related products" (máy khác). Đề xuất: **bỏ bản cũ**.
 
 ## Chi tiết
 
@@ -66,3 +71,11 @@ gộp, camda mất Hz) và **3 NCC lượt mới không có dữ liệu dùng đ
 | yongcai-elecmama | #1506 | 212 → 844 | 133 → 287 | 2 bản ghi trùng gộp |
 | genlitec | #1506 | 142 → 877 | 84 → 326 | 0 |
 | jiuan-power | #1506 | 57 → 71 | 41 → 45 | 0 |
+
+### Kiểm từng PR (sau khi gộp origin/main daf090a0)
+- verify 0 lỗi, `node --test suppliers/*.test.mjs` 0 fail, `spec-diff --gate` đạt (đảo vai 0 → 0), `tab-to-may-so` 0 lệch, CI xanh.
+- `quality --check` xấu đi chỉ do ô nguồn (bồn ghi giờ chạy, ô không ghi đơn vị): #1500 (PR dữ liệu, CI chỉ cảnh báo) không ghi baseline;
+  #1503 / #1504 / #1506 sửa `catalog.js` nên CI chặn → `--write-baseline` (commit riêng). Merge lần lượt thì PR sau gộp main rồi sinh lại baseline.
+- `spec-value-check` (chỉ báo) sai 59 ở main → #1500 59, #1504 132, #1503 133, #1506 67: gần hết là `engine.displacement` "hình học" ở
+  dòng nguồn tự mâu thuẫn của trang MỚI (dung tích ≠ xi lanh × đường kính × hành trình), không ghi số thay.
+- Top 30: đo trên code eea06049 (trước #1501, PR đó không đổi `cn/` nhưng có sửa `config-bot.mjs`): số top 30 ứng với code trước #1501.
