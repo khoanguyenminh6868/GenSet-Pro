@@ -1,0 +1,45 @@
+phan	loai	khoa	truoc	sau
+1539 (9906ab30→37e6f79d)	đổi kw	engines|TWD1683GE	[528,1250]	[528,616]
+1539 (9906ab30→37e6f79d)	đổi kw	engines|TWD1672GE	[504,1000]	[504,555]
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM1375	{"model":"HGM1375","kw":[1000,1100],"kva":[1250,1375],"sup":["honny-dongguan"],"uses":3,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM1875	{"model":"HGM1875","kw":[1350,1500],"kva":[1688,1875],"sup":["honny-dongguan"],"uses":2,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM1000E	{"model":"HGM1000E","kw":[720,800],"kva":[900,1000],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM1100E	{"model":"HGM1100E","kw":[800,880],"kva":[1000,1100],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM1250E	{"model":"HGM1250E","kw":[900,1000],"kva":[1125,1250],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM1500E	{"model":"HGM1500E","kw":[1100,1200],"kva":[1375,1500],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM1500EA	{"model":"HGM1500EA","kw":[1100,1200],"kva":[1375,1500],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM1500EB	{"model":"HGM1500EB","kw":[1100,1200],"kva":[1375,1500],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM1650E	{"model":"HGM1650E","kw":[1200,1320],"kva":[1500,1650],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM1650EA	{"model":"HGM1650EA","kw":[1200,1320],"kva":[1500,1650],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM1650EB	{"model":"HGM1650EB","kw":[1200,1320],"kva":[1500,1650],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM2063E	{"model":"HGM2063E","kw":[1500,1650],"kva":[1875,2063],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM2063EA	{"model":"HGM2063EA","kw":[1500,1650],"kva":[1875,2063],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM2200E	{"model":"HGM2200E","kw":[1600,1760],"kva":[2000,2200],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM2200EA	{"model":"HGM2200EA","kw":[1600,1760],"kva":[2000,2200],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM2250E	{"model":"HGM2250E","kw":[1640,1800],"kva":[2050,2250],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM2250EA	{"model":"HGM2250EA","kw":[1640,1800],"kva":[2050,2250],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM2500E	{"model":"HGM2500E","kw":[1800,2000],"kva":[2250,2500],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM2500EA	{"model":"HGM2500EA","kw":[1800,2000],"kva":[2250,2500],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM2500EB	{"model":"HGM2500EB","kw":[1800,2000],"kva":[2250,2500],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM2500EC	{"model":"HGM2500EC","kw":[1800,2000],"kva":[2250,2500],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM2750E	{"model":"HGM2750E","kw":[2000,2200],"kva":[2500,2750],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM2750EA	{"model":"HGM2750EA","kw":[2000,2200],"kva":[2500,2750],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM3000E	{"model":"HGM3000E","kw":[2200,2400],"kva":[2750,3000],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM3000EA	{"model":"HGM3000EA","kw":[2200,2400],"kva":[2750,3000],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM3300E	{"model":"HGM3300E","kw":[2400,2640],"kva":[3000,3300],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM3300EA	{"model":"HGM3300EA","kw":[2400,2640],"kva":[3000,3300],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM3300EB	{"model":"HGM3300EB","kw":[2400,2640],"kva":[3000,3300],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM3438E	{"model":"HGM3438E","kw":[2500,2750],"kva":[3125,3438],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM3438EA	{"model":"HGM3438EA","kw":[2500,2750],"kva":[3125,3438],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM3575	{"model":"HGM3575","kw":[2600,2860],"kva":[3250,3575],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM3575E	{"model":"HGM3575E","kw":[2600,2860],"kva":[3250,3575],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM3750E	{"model":"HGM3750E","kw":[2700,3000],"kva":[3375,3750],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM3750EA	{"model":"HGM3750EA","kw":[2700,3000],"kva":[3375,3750],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM4125E	{"model":"HGM4125E","kw":[3000,3300],"kva":[3750,4125],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+1539 (9906ab30→37e6f79d)	mất	controllers|HGM4125EA	{"model":"HGM4125EA","kw":[3000,3300],"kva":[3750,4125],"sup":["honny-dongguan"],"uses":1,"makes":["SmartGen"]}	
+kingway (a4559cb9→e2ee3832)	đổi kw	alternators|KINGWAYKAI2500	[500,2000]	[2000,2200]
+kingway (a4559cb9→e2ee3832)	đổi kva	alternators|KINGWAYKAI2500	[628,2500]	[2500,2750]
+kingway (a4559cb9→e2ee3832)	đổi kw	alternators|KINGWAYKAI6250	[500,500]	[500,550]
+kingway (a4559cb9→e2ee3832)	đổi kva	alternators|KINGWAYKAI6250	[625,628]	[625,688]
+kingway spec-diff	bản ghi	 genset: YC6C935N-D30 → KGD625BS; power: P 625/500 S 628/500 → P 625/500 S 688/550
+kingway spec-diff	bản ghi	 genset: YC6C935N-D30 → KGD2500BS; power: P 2500/2000 S 628/500 → P 2500/2000 S 2750/2200
