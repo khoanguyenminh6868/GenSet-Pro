@@ -10,6 +10,8 @@
     if (!cfg.url) throw new Error("Chưa cấu hình Supabase.");
     sb = supabase.createClient(cfg.url, cfg.anonKey);
     let { data: { session } } = await sb.auth.getSession();
+    if (sso.back(!!session)) return new Promise(() => {}); // loading again at the link the visitor opened
+    if (!session && await sso.silent()) return new Promise(() => {}); // on the way to Google and back
     // Signed out or not a member: this device keeps no copy of the documents.
     if (!session) { local.wipe(); await gate("login"); return new Promise(() => {}); }
     const { data: rows, error: memberErr } = await sb.from("members").select("email,role").eq("email", session.user.email.toLowerCase());
@@ -29,11 +31,57 @@
     navigator.storage?.persisted?.().then((p) => p || navigator.storage.persist()).catch(() => {});
     window.genbidRole = member.role;
     window.genbidEmail = member.email;
+    sso.remember(member.email);
     if (member.role === "superadmin") logButton();
   })();
 
+  // ---------- one sign-in with admin.247power.store ----------
+  // Both sites sign in with Google. Without a session, ask Google silently (prompt=none) before showing the button: a browser
+  // already signed in at the other site gets in without a click. The shared cookie "tq_google" holds only an e-mail, a hint
+  // for Google when the browser has several accounts. It grants nothing: Google confirms the person, `members` decides.
+  const sso = (() => {
+    const DOMAIN = "247power.store", AT = "gbSsoAt", HASH = "gbSsoHash", OFF = "gbSsoOff";
+    const redirectTo = () => location.origin + location.pathname;
+    return {
+      // True when the browser is leaving for Google. Not again within a minute (no redirect loop), nor after a sign-out here.
+      async silent() {
+        try {
+          if (sessionStorage.getItem(OFF) || Date.now() - Number(sessionStorage.getItem(AT) || 0) < 60000) return false;
+          sessionStorage.setItem(AT, String(Date.now()));
+          sessionStorage.setItem(HASH, location.hash || "#");
+          const hint = /(?:^|; )tq_google=([^;]+)/.exec(document.cookie || "")?.[1];
+          const queryParams = { prompt: "none", ...(hint && { login_hint: decodeURIComponent(hint) }) };
+          const { error } = await sb.auth.signInWithOAuth({ provider: "google", options: { redirectTo: redirectTo(), queryParams } });
+          return !error;
+        } catch { return false; }
+      },
+      // Back from Google: remove its answer (?error=…#error=…) from the address and put the opened link (#goi/…) back.
+      // True when the page loads again, because index.html may already have read the address.
+      back(signedIn) {
+        try {
+          const hash = sessionStorage.getItem(HASH);
+          if (!hash?.startsWith("#")) return false;
+          sessionStorage.removeItem(HASH);
+          const link = hash.length > 1 ? hash : "";
+          history.replaceState(history.state, "", location.pathname + link);
+          if (!signedIn || !link) return false;
+          location.reload();
+          return true;
+        } catch { return false; }
+      },
+      remember(email) {
+        const h = location.hostname || "";
+        if (h !== DOMAIN && !h.endsWith("." + DOMAIN)) return;
+        document.cookie = `tq_google=${encodeURIComponent(email)}; Domain=${DOMAIN}; Path=/; Max-Age=15552000; Secure; SameSite=Lax`;
+      },
+      off() { try { sessionStorage.setItem(OFF, "1"); } catch {} },
+    };
+  })();
+
   // ---------- sign-in screen ----------
-  function gate(kind, email) {
+  async function gate(kind, email) {
+    // This file runs from <head>: the session check can finish before the page has a <body> to put the screen in.
+    if (!document.body) await new Promise((r) => document.addEventListener("DOMContentLoaded", r, { once: true }));
     const el = document.createElement("div");
     el.id = "authGate";
     el.innerHTML = `<style>#authGate{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:var(--bg,#0e1116);padding:16px}
@@ -48,7 +96,7 @@
     if (email) el.querySelector("b").textContent = email;
     document.body.appendChild(el);
     el.querySelector("#gIn")?.addEventListener("click", () => { sb.auth.signInWithOAuth({ provider: "google", options: { redirectTo: location.origin + location.pathname } }); });
-    el.querySelector("#gOut")?.addEventListener("click", async () => { await sb.auth.signOut(); location.reload(); });
+    el.querySelector("#gOut")?.addEventListener("click", async () => { sso.off(); await sb.auth.signOut(); location.reload(); });
     el.querySelector("#gRetry")?.addEventListener("click", () => location.reload());
   }
   // Sign-out icon next to the theme button in the page banner (bottom-left pill if the banner is missing).
@@ -59,7 +107,7 @@
     b.title = "Đăng xuất " + user.email;
     b.setAttribute("aria-label", "Đăng xuất");
     b.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"/><path d="M10 17l-5-5 5-5"/><path d="M5 12h11"/></svg>';
-    b.onclick = async () => { local.wipe(); await sb.auth.signOut(); location.reload(); };
+    b.onclick = async () => { sso.off(); local.wipe(); await sb.auth.signOut(); location.reload(); };
     const theme = document.getElementById("themeBtn");
     if (theme) theme.after(b);
     else {

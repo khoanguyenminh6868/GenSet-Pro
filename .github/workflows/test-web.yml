@@ -31,7 +31,7 @@ jobs:
           cache: npm
           cache-dependency-path: web/test/package-lock.json
       # Kiểm tĩnh index.html (hàm trùng tên, navSnap/navRestore): không cần trình duyệt.
-      - run: node --test static.test.mjs shim-specstd.test.mjs investor.test.mjs
+      - run: node --test static.test.mjs shim-specstd.test.mjs shim-sso.test.mjs investor.test.mjs
       # Hai test của suppliers/ đọc index.html (bộ suppliers đầy đủ: test-suppliers.yml, không chạy vì index.html).
       - run: node --test ../../suppliers/cfg-kind-web.test.mjs
       - run: node --test --test-name-pattern="tệp script / worker web/index.html" ../../suppliers/spec-readers.test.mjs
