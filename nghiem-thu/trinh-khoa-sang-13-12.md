@@ -27,6 +27,12 @@ Khoa 12/12 ~23:15: đi ngủ, điều phối làm tiếp việc còn lại / ch�
    - Đợt 1: 14 NCC lớn, mỗi model một tờ PDF, 68 nghìn ô, khoảng 5,5 giờ tải (pauway, voltgent, kaihua đang làm). Đợt 2: 8 NCC dạng catalogue, 23 nghìn ô. Đợt 3: 17 NCC phải OCR, 31 nghìn ô, 37 giờ máy. Đợt 4: 30 NCC nhỏ, 5 nghìn ô. Đợt 5: 31 NCC chỉ có trang web, 83 nghìn ô. Đợt 6: 62 NCC nhỏ chỉ có web, 19 nghìn ô.
    a. Đề xuất: làm nốt 11 NCC của đợt 1, song song đợt 2 và đợt 5; đợt 3 (OCR) sau đợt 1.
    b. 19 NCC web chặn (403 / CAPTCHA: perkins, fg-wilson, cummins-inc, yanmar, deutz…). Đề xuất: bỏ qua, không lách.
+8. Đọc PDF đợt 1 (pauway 460 tờ, voltgent 535, kaihua 153):
+   a. Tờ PDF của model chưa có trên web (pauway 2, voltgent 1, kaihua 36): có nạp không? Đề xuất: nạp, vì là tờ chính hãng.
+   b. Tờ ghi động cơ khác với web của chính hãng đó (pauway 21, voltgent 29, kaihua 70): nay không nạp. Đề xuất: nạp thành cấu hình riêng (model + động cơ), giống cách tách tổ máy theo động cơ anh đã duyệt.
+   c. pauway ghi "基本功率" (công suất cơ bản) ở dòng PWSC: có coi là công suất liên tục (prime) không? Đề xuất: không, để trống, vì tờ không ghi prime.
+   d. Tờ có ghi thêm thương hiệu, nơi sản xuất, loại máy, bước tải, cấp ISO 8528 mà bộ đọc chưa lấy: có thêm không? Đề xuất: có, vì HSMT hay hỏi.
+9. IB2600194231: "động cơ, đầu phát và bộ điều khiển được sản xuất và bảo hành bởi một hãng duy nhất": có phải đòi đồng bộ cả ba không? Đề xuất: có. (Gần câu IB2400446772 anh chốt là không.)
 (Các câu khác Khoa đã trả lời 13/12 ~00:25, ghi ở sổ.)
 
 ## Cần Khoa tự làm
@@ -63,3 +69,6 @@ Khoa 12/12 ~23:15: đi ngủ, điều phối làm tiếp việc còn lại / ch�
 - #1543 đã merge: 31 gói đọc đúng công suất tổ máy trong HSMT (trước lấy nhầm đầu phát hoặc để trống).
 - #1500, #1504 đã merge: dữ liệu cào mới koten, zhengchi, elitech, ettes, eastern-lion. #1547: trình cào gặp 404 thì thử thêm một cách viết địa chỉ.
 - Keypower: 6 / khoảng 19 lượt, 261 tờ nhận, 0 ô công suất sai.
+- #1503 đã merge: dữ liệu cào mới acepow, bobig, aoke; 6 dòng động cơ CA6 của acepow bỏ trống số của bảng máy khác.
+- #1549 đã merge: mở lại tab Tổ máy nhanh hơn khoảng 1–1,5 giây.
+- Chạy bù Chủ đầu tư: gói có chữ yêu cầu kỹ thuật 1.181 → 1.405, còn thiếu 62 (51 gói HSMT không có tệp yêu cầu kỹ thuật); không gói nào mất dữ liệu.
