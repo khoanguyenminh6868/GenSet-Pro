@@ -22,7 +22,7 @@
     ["current", "Dòng điện định mức", "A"], ["freq_regulation", "Ổn định tần số", "%"], ["voltage_adjust_range", "Dải chỉnh điện áp", "%"], ["fuel", "Nhiên liệu"],
     ["fuel_100", "Tiêu hao nhiên liệu 100% tải", "L/h"], ["fuel_75", "Tiêu hao nhiên liệu 75% tải", "L/h"], ["fuel_50", "Tiêu hao nhiên liệu 50% tải", "L/h"],
     ["tank", "Bồn nhiên liệu", "L"], ["speed", "Tốc độ quay", "rpm"], ["runtime", "Thời gian chạy với bồn", "h"], ["dimensions", "Kích thước D × R × C", "mm"],
-    ["weight", "Khối lượng", "kg"], ["noise", "Độ ồn", "dB(A)"], ["genset_type", "Loại máy (trần / vỏ cách âm, cố định / di động)"], ["overload", "Khả năng quá tải"],
+    ["weight", "Khối lượng", "kg"], ["noise", "Độ ồn", "dB(A)"], ["genset_type", "Loại máy (máy trần / máy có vỏ giảm thanh, cố định / di động)"], ["overload", "Khả năng quá tải"],
     ["load_step", "Nhận tải một bước", "%"], ["iso8528_class", "Cấp vận hành ISO 8528-5"], ["ambient", "Nhiệt độ môi trường, độ cao"], ["breaker", "Áp-tô-mát đầu ra"],
     ["battery", "Ắc quy"], ["standards", "Tiêu chuẩn, chứng nhận"],
   ].map(([id, vi, unit]) => ({ id, vi, ...(unit ? { unit } : {}) }));
@@ -254,10 +254,59 @@
     const none = empty.length ? `<details class="tmempty"><summary class="small muted">Trường chưa có giá trị (${empty.length}): để trống</summary><div class="small muted">${esc(empty.join(", "))}</div></details>` : "";
     return secs + none;
   }
+
+  // ---------- ba-viec-man-hinh (Khoa duyệt 12/12/2026): hàm mới đặt riêng, gắn vào api ở cuối tệp ----------
+  // (1) Tờ riêng của một dòng tổ máy: dòng nguồn không có `line` (bảng thông số MỘT model, catalog.js đọc cả tờ: u.row = null) là
+  // tờ s.specTables[u.table] của NCC (đúng n). Trả null khi tờ không còn / khác n (không đoán tờ khác). Danh mục trên máy đã có
+  // specTables của NCC (state.supplier), nên mở chi tiết không tải thêm byte nào.
+  function sheetOf(s, u) {
+    if (!s || !u || u.line || u.table == null) return null;
+    const t = (s.specTables || [])[u.table];
+    return t && t.n === u.n ? t : null;
+  }
+  // Các dòng của tờ (header rồi rows), chép nguyên văn: ô đầu là nhãn, các ô sau nối " | " là giá trị; dòng một ô chiếm cả hàng.
+  // cells = cách tách ô của trang (supCells của index.html: bỏ ô rỗng đầu / cuối của dòng "|"). Dòng không có chữ nào thì bỏ.
+  function sheetLines(t, cells) {
+    return [...(t.header || []).map((l) => [l, true]), ...(t.rows || []).map((l) => [l, false])]
+      .map(([l, head]) => ({ cells: cells(l).map((c) => String(c ?? "").trim()), head }))
+      .filter((x) => x.cells.some(Boolean))
+      .map((x) => (x.cells.length > 1 ? { label: x.cells[0], value: x.cells.slice(1).join(" | "), head: x.head } : { label: "", value: x.cells[0], head: x.head }));
+  }
+  // HTML của tờ: `limit` dòng đầu hiện sẵn, phần còn lại trong <details> "Mở hết" (tờ dài tới 85 dòng; trung vị 19).
+  const SHEET_LIMIT = 12;
+  function sheetHtml(t, env = {}) {
+    const xs = sheetLines(t, env.cells || ((l) => String(l).split("|"))), lim = env.limit ?? SHEET_LIMIT;
+    const kv = (list) => `<dl class="tmsheetkv">${list.map((x) => (x.label ? `<dt${x.head ? ' class="tmsheethead"' : ""}>${esc(x.label)}</dt><dd>${esc(x.value)}</dd>` : `<dd class="tmsheetfull${x.head ? " tmsheethead" : ""}">${esc(x.value)}</dd>`)).join("")}</dl>`;
+    const head = `<div class="small"><span class="muted">Bảng thông số một model:</span> <b>${esc(t.title || "")}</b> <span class="muted">· ${xs.length} dòng, chép nguyên văn</span></div>`;
+    if (xs.length <= lim + 2) return `<div class="tmsheet" data-tmsheet="${xs.length}">${head}${kv(xs)}</div>`;
+    return `<div class="tmsheet" data-tmsheet="${xs.length}">${head}${kv(xs.slice(0, lim))}<details class="tmsheetmore"><summary class="small">Mở hết ${xs.length} dòng (còn ${xs.length - lim} dòng)</summary>${kv(xs.slice(lim))}</details></div>`;
+  }
+  // (2) Dòng Tổ máy của một tổ máy tham chiếu (Gợi ý cấu hình): q = { sid, model, engine?, line? }; keyOf = gensetKeyOf (khoá tổ
+  // máy), engKeyOf = keyOf (khoá động cơ). Trả id để mở (catView.open) hoặc null (không tìm được: trang giữ cách cũ, mở hồ sơ NCC).
+  // Khoá model trước; tên khác khoá thì dòng nguồn trùng nguyên văn. Một model nhiều dòng (một dòng = NCC + model + động cơ, khi
+  // nhánh tách theo động cơ đã vào) thì chọn theo động cơ (r.eng / r.engines), rồi theo dòng nguồn; còn nhiều thì trả khoá model
+  // `<NCC>|<model>` (`mid`: trang hiện các cấu hình của model), chưa có mid thì dòng đầu.
+  function findRow(rows, q, keyOf, engKeyOf) {
+    if (!q || !q.sid || !q.model) return null;
+    const mid = `${q.sid}|${keyOf(q.model)}`, has = (r, line) => r.uses.some((u) => u.line === line);
+    let hit = rows.filter((r) => r.sid === q.sid && (r.mid || r.id) === mid);
+    if (!hit.length && q.line) hit = rows.filter((r) => r.sid === q.sid && has(r, q.line));
+    if (hit.length <= 1) return hit[0]?.id ?? null;
+    if (q.engine && engKeyOf) {
+      const k = engKeyOf(q.engine), e = hit.filter((r) => (r.eng != null ? String(r.eng).split("+").includes(k) : r.engines.some((m) => engKeyOf(m.model) === k)));
+      if (e.length === 1) return e[0].id;
+      if (e.length) hit = e;
+    }
+    if (q.line) { const l = hit.filter((r) => has(r, q.line)); if (l.length === 1) return l[0].id; }
+    return hit.every((r) => r.mid === hit[0].mid) && hit[0].mid ? hit[0].mid : hit[0].id;
+  }
+  const extra = { SHEET_LIMIT, sheetOf, sheetLines, sheetHtml, findRow };
+
   // Số giá trị bản chuẩn mà chi tiết vẽ (mỗi mục một dòng): suppliers/tab-to-may-so.mjs so với số mục của doc trên mọi model.
   const shownCount = (std) => FIELDS.reduce((a, f) => a + itemsOf(f.id, std?.fields?.[f.id]).length, 0);
 
   const api = { FIELDS, SECTIONS, RATING, ENCLOSURE, ENC_NONE, MISSING, joinKey, indexOf, facetsOf, matches, sortRows, powerLines, listHtml, condText, valueText, itemsOf, detailHtml, shownCount, esc, num };
   root.GenbidToMay = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
+  Object.assign(api, extra); // ba-viec-man-hinh: dòng riêng, không sửa dòng `api` (nhánh khác cũng sửa dòng đó)
 })(typeof window !== "undefined" ? window : globalThis);

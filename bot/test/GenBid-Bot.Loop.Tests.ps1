@@ -85,6 +85,13 @@ Describe 'GenBid-Bot.ps1: vòng quét' {
         }
     }
 
+    Context 'không còn lượt bù theo tháng (điều phối 12/12/2026: việc đó làm trong Sync hằng ngày)' {
+        It 'ngày làm việc, đã Sync, không yêu cầu chờ: không khởi động lượt nào (không "reqfill")' {
+            $r = New-BotRoot; Write-BotJson "$r/.genbid-bot-schedule.json" @{ last = '2026-11-16 10:10' }
+            Assert-Eq @((Run-Loop $r (At '10:45' '2026-11-16')).Jobs).Count 0
+        }
+    }
+
     Context 'chủ đầu tư mới sau Sync (Khoa 12/12/2026)' {
         # 16/11/2026 thứ Hai; xét đầy đủ (sau Sync trong ngày, khoá hai máy, có mã mới không) do genbid-sync.js investors làm.
         It 'ngày làm việc, mốc Sync đã chạy, không yêu cầu chờ: một lượt browser "investors:new" mang mốc Sync của web' {

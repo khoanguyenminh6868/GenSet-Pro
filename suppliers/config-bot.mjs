@@ -143,7 +143,8 @@ const NORM_VI = { confirm: "cần xác nhận (nguồn không nói là của đ�
 // The normalized figure of one spec, compared only when it has everything `want` asks: { r, ok, why[] }.
 // want: { unit: "L/h" | ["dB(A)", "dB"]..., load, distance, enclosure ("enclosed" when the HSMT asks the canopied set) }.
 export function normFig(s, ctx, want = {}) {
-  const r = SN.normalize({ key: s.key, label: s.label, value: s.value, ...(s.unitCell ? { unitCell: s.unitCell } : {}), ...(s.unitMissing ? { unitMissing: s.unitMissing } : {}), ...(s.unconfirmed ? { unconfirmed: s.unconfirmed } : {}) }, ctx || NORM_CTX.get(s) || { title: "", header: [], rows: s.line ? [s.line] : [] });
+  // `build`: the build catalog.js read for a value of `encSpecs` (vo-giam-thanh PR 3); a spec of `specs` has none (unchanged).
+  const r = SN.normalize({ key: s.key, label: s.label, value: s.value, ...(s.unitCell ? { unitCell: s.unitCell } : {}), ...(s.unitMissing ? { unitMissing: s.unitMissing } : {}), ...(s.unconfirmed ? { unconfirmed: s.unconfirmed } : {}), ...(s.build ? { build: s.build } : {}) }, ctx || NORM_CTX.get(s) || { title: "", header: [], rows: s.line ? [s.line] : [] });
   if (!r) return { r: null, ok: false, why: ["value"] };
   // A fuel figure whose heading names no load is the 100% figure, as the catalog files it (Khoa 14/11/2026: giữ quy ước cũ).
   const at100 = want.load === 100 && r.cond?.load == null;
@@ -7819,6 +7820,31 @@ const PRP_HEAD = /prime|\bPRP\b|主用|常用/i;
 const ceilOf = (t) => /≤|<=|<|t[ốo]i\s*đa|kh[ôo]ng\s*(l[ớo]n|v[ưượ]t|qu[áa])|max/i.test(t);
 const floorOf = (t) => /≥|>=|>|t[ốo]i\s*thi[ểe]u|kh[ôo]ng\s*(nh[ỏo]|th[ấa]p)|min|đ[ếe]n\s*\d/i.test(t);
 const mmOf = (t) => { const n = numbersIn(String(t).replace(/(\d)\.(\d{3})\b/g, "$1$2")); return n.length >= 3 ? n.slice(0, 3).map((v) => (v < 20 ? v * 1000 : v)) : null; };
+// Máy trần / máy có vỏ giảm thanh (vo-giam-thanh PR 3, Khoa duyệt 12/12/2026): the build the HSMT asks, from the requirement itself
+// and the HSMT's "Vỏ cách âm" (canopy) / "Loại tổ máy" (genset_type) requirements. The canopy: "vỏ" + cách âm / giảm âm / giảm thanh /
+// chống ồn, canopy, soundproof, silent type ("giảm âm" alone is also the exhaust silencer: not read). Open: máy trần, loại / kiểu trần,
+// khung trần, open type / frame / skid. A text that says it is not asked or optional ("không yêu cầu", "tùy chọn") is not read. Both
+// builds, or none: null (the rule keeps what it did before).
+// Whole words only (soát #1520: "máy trang bị" was read as "máy tran"): `\b` of JS does not know Vietnamese letters with marks, so the
+// boundary is "no letter / digit" before and after (`u` flag, \p{L} \p{N}).
+const ASK_ENCLOSED = /(?<![\p{L}\p{N}])(?:v[ỏo]\s*(?:m[áa]y\s*)?(?:c[áa]ch\s*[âa]m|gi[ảa]m\s*[âa]m|gi[ảa]m\s*thanh|ch[ốo]ng\s*[ồo]n)|canopy|sound\s*-?\s*proof|sound\s*attenuated|silent\s*type|super\s*silent)(?![\p{L}\p{N}])/iu;
+const ASK_OPEN = /(?<![\p{L}\p{N}])(?:m[áa]y\s*tr[ầa]n|(?:lo[ạa]i|ki[ểe]u)\s*tr[ầa]n|khung\s*tr[ầa]n|open\s*(?:type|frame|skid))(?![\p{L}\p{N}])/iu;
+const ASK_NOT = /kh[ôo]ng\s*(?:y[êe]u\s*c[ầa]u|c[ầa]n|c[óo]|bao\s*g[ồo]m|k[èe]m|b[ắa]t\s*bu[ộo]c)|t[ùu]y\s*ch[ọo]n|\boption/i;
+export const BUILD_VI = { open: "máy trần", enclosed: "máy có vỏ giảm thanh" };
+export function buildAsked(reqs, r) {
+  const texts = [r, ...(reqs || []).filter((q) => q !== r && (q.code === "canopy" || q.code === "genset_type"))].map((q) => `${q?.requirement || ""} ${q?.quote || ""}`).filter((t) => !ASK_NOT.test(t));
+  const got = new Set();
+  for (const t of texts) { if (ASK_ENCLOSED.test(t)) got.add("enclosed"); if (ASK_OPEN.test(t)) got.add("open"); }
+  return got.size === 1 ? [...got][0] : null;
+}
+// The figures of one key on a genset row with their build: `specs` (a value catalog.js tagged with its build in `encSpecs`, `same`,
+// takes it) and the values `encSpecs` adds (the other build, a cell the first reading did not keep), each normalized with its build.
+export function rowBuilds(row, key, unit) {
+  const enc = row?.encSpecs || [], ctx = useNormCtx(row);
+  const tagged = (s) => enc.find((x) => x.same && x.key === s.key && x.label === s.label && x.value === s.value)?.build;
+  const list = [...(row?.specs || []).filter((s) => s.key === key).map((s) => (tagged(s) ? { ...s, build: tagged(s) } : s)), ...enc.filter((x) => !x.same && x.key === key).map(({ same, ...x }) => x)];
+  return list.map((s) => { const n = normFig(s, ctx, { unit }); return { s, n, build: n.r?.cond?.enclosure || null }; });
+}
 export function khoaRules(c, reqs, row, { origin } = {}) {
   // A confirm keeps what the check already offered and quoted (điều phối 2026-11-11: "3550 kg" of the agent was wiped).
   const set = (r, x, status, extra) => putCheck(c, x, { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", offered: x?.offered || "", ...(x?.sourceQuote ? { sourceQuote: x.sourceQuote } : {}), part: r.part || "genset", level: r.level === "option" ? "option" : "core", status, byCode: true, ...extra });
@@ -7870,6 +7896,42 @@ export function khoaRules(c, reqs, row, { origin } = {}) {
     const has = specs.length > 0 || (code === "ambient" && /ambient|nhi[ệe]t\s*đ[ộo]\s*m[ôo]i|°C|℃|环境/i.test(all));
     const fixed = (code === "dimensions" || code === "weight") && !ceilOf(t) && !floorOf(t) && /\d/.test(req);
     const fixNote = fixed ? ` HSMT ghi ${code === "weight" ? "khối lượng" : "kích thước"} là số cố định (không có ≤ / ≥), có thể chép từ một model cụ thể.` : "";
+    // Máy trần / máy có vỏ giảm thanh (vo-giam-thanh PR 3, Khoa duyệt 12/12/2026): the HSMT asks one build and gives a ceiling → only
+    // the figure of THAT build counts. The row writes it (once, or the same figure more than once): compared. The row writes only the
+    // other build's figure(s): "xác nhận khi đặt hàng", the source has not written this build's, the other build's figure is not used.
+    // Figures with no build, or two different figures of the build: as before (below). No build asked: as before.
+    const asked = key ? buildAsked(reqs, r) : null, want = asked && !fixed && ceilOf(t) && !/±/.test(t) ? asked : null;
+    if (want) {
+      const unit = code === "weight" ? "kg" : code === "dimensions" ? "mm" : ["dB(A)", "dB"];
+      const B = rowBuilds(row, key, unit), mine = B.filter((x) => x.build === want), other = B.filter((x) => x.build && x.build !== want);
+      const field = code === "weight" ? "khối lượng" : code === "dimensions" ? "kích thước" : "độ ồn";
+      if (!mine.length && other.length && !B.some((x) => !x.build)) {
+        set(r, o.x, "confirm", { confirm: "order", rule: "vo-may", why: `nguồn chưa ghi ${field} của ${BUILD_VI[want]}`,
+          note: `Code ghi: HSMT đòi ${BUILD_VI[want]}; nguồn chưa ghi ${field} của ${BUILD_VI[want]} (dòng tổ máy chỉ ghi ${other.map((x) => `${x.s.value} của ${BUILD_VI[x.build]}`).join("; ")}), không dùng số của ${BUILD_VI[other[0].build]} để so; NCC xác nhận khi đặt hàng.` });
+        continue;
+      }
+      if (mine.length && new Set(mine.map((x) => x.s.value)).size === 1) {
+        const s = mine[0].s, ctx = useNormCtx(row), lab = `${BUILD_VI[want]}, ${s.label}`;
+        let ok = null, off = `${s.value} (${lab})`, n = null;
+        if (code === "weight") {
+          const lim = oneFig(req, /(\d[\d.,]*)\s*kg\b/gi);
+          n = normFig(s, ctx, { unit: "kg", enclosure: want });
+          if (lim != null && n.ok && n.r.num != null) { ok = n.r.num <= lim; off = `${figVi(n.r.num)} kg (${lab})`; }
+        } else if (code === "dimensions") {
+          const lim = mmOf(req);
+          n = normFig(s, ctx, { unit: "mm", enclosure: want });
+          const d = n.ok && n.r.dims, v = d ? (d.asWritten || [d.L, d.W, d.H]) : null;
+          if (lim && v && v.every((x) => x != null)) { ok = v.every((x, i) => x <= lim[i]) ? true : v.some((x, i) => x > lim[i]) ? false : null; off = `${s.value} mm (${lab})`; }
+        } else if (code === "noise") {
+          const lim = oneFig(req, /(\d{2,3}(?:[.,]\d)?)\s*dB/gi), dist = Number((req.match(/(\d{1,2})\s*m\b/) || [])[1]) || null;
+          n = normFig(s, ctx, { unit: ["dB(A)", "dB"], distance: dist, measure: "LpA", enclosure: want });
+          if (lim != null && dist && n.ok && n.r.num != null) { ok = n.r.num <= lim; off = `${figVi(n.r.num)} dB(A) (${lab})`; }
+        }
+        if (ok == null) set(r, o.x, "unclear", { offered: off, sourceQuote: row.line, rule: "chuan-hoa", note: `Code chưa so: số ${field} của ${BUILD_VI[want]} trên dòng tổ máy ${n && !n.ok ? normWhyVi(n.why) : "không ra một số đủ đơn vị / điều kiện để so với mức HSMT"} (lớp chuẩn hoá).` });
+        else set(r, o.x, ok ? "met" : "not_met", { offered: off, sourceQuote: row.line, rule: "vo-may", note: `Code so số ${field} của ${BUILD_VI[want]} (HSMT đòi ${BUILD_VI[want]}) của dòng tổ máy với mức HSMT.` });
+        continue;
+      }
+    }
     // The check already offers a figure (found in another source of the configuration): under a limit it stays "unclear".
     const agentFig = /\d/.test(String(o.x?.offered || ""));
     if (!fixed && !has && agentFig) continue;
@@ -7880,7 +7942,8 @@ export function khoaRules(c, reqs, row, { origin } = {}) {
     // The row gives a figure: compare when it is one build (no open / canopy pair) and the HSMT gives a ceiling.
     if (specs.length !== 1 || /open|soundproof|silent|canopy|开架|静音|防音/i.test(head) || !ceilOf(t) || /±/.test(t)) continue;
     // The HSMT asks the canopied set ("có vỏ giảm âm") and the row does not say which build its figure is: unchanged.
-    if (code !== "noise" && /v[ỏo]\s*(gi[ảa]m|c[áa]ch)\s*[âa]m|canopy|silent|soundproof|c[áa]ch\s*[âa]m/i.test(t) && !/silent|canopy|soundproof|enclos|静音|防音/i.test(`${all} ${specs[0].label}`)) continue;
+    // The build may be asked in the HSMT's canopy / genset type requirement, not in this one (`asked`, vo-giam-thanh PR 3).
+    if (code !== "noise" && (asked || /v[ỏo]\s*(gi[ảa]m|c[áa]ch)\s*[âa]m|canopy|silent|soundproof|c[áa]ch\s*[âa]m/i.test(t)) && !/silent|canopy|soundproof|enclos|静音|防音/i.test(`${all} ${specs[0].label}`)) continue;
     const s = specs[0];
     let ok = null, off = "";
     if (code === "weight") {
@@ -7897,7 +7960,7 @@ export function khoaRules(c, reqs, row, { origin } = {}) {
     // them, the size open or canopied as the source says (the canopied one when the HSMT asks it), the noise at the HSMT's
     // distance. Not comparable where the old reading compared → "Chưa rõ" with why.
     if (specNormOn("other")) {
-      const old = ok, canopy = /v[ỏo]\s*(gi[ảa]m|c[áa]ch)\s*[âa]m|canopy|silent|soundproof|c[áa]ch\s*[âa]m/i.test(t) ? "enclosed" : null;
+      const old = ok, canopy = /v[ỏo]\s*(gi[ảa]m|c[áa]ch)\s*[âa]m|canopy|silent|soundproof|c[áa]ch\s*[âa]m/i.test(t) ? "enclosed" : asked;
       let n = null;
       ok = null;
       if (code === "weight") {
