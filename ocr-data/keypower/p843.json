@@ -1,0 +1,1653 @@
+{
+ "id": "p843",
+ "url": "https://www.keypower.com/kpx-d275p-60hz-220kw-275kva-deutz-engine-bf6m1015c-la-g1b-diesel-generator_p843.html",
+ "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-D275P%EF%BC%88BF6M1015C-LA%20G1B%EF%BC%89.pdf",
+ "pdfBytes": 4079297,
+ "pdfSha256": "6634e98e57dee8e726c4f952de0a2f8d520a0097c34a941303838bb4b8679f29",
+ "readAt": "2026-12-12T16:15:58.472Z",
+ "web": {
+  "model": "KPX-D275P",
+  "prime": "220/275",
+  "standby": "250/312.5",
+  "hz": "60",
+  "fuel": "56.98",
+  "engine": "BF6M1015C-LA G1B",
+  "ip": "IP23",
+  "title": "KPX-D275P 60Hz 220kW 275kVA Deutz Engine BF6M1015C-LA G1B  Diesel Generator Manufacturer,KPX-D275P 60Hz 220kW 275kVA Deutz Engine BF6M1015C-LA G1B  Diesel Generator supplier"
+ },
+ "sheet": {
+  "fields": {
+   "model": [
+    "KPX-D275P"
+   ],
+   "power": [
+    "220/275",
+    "250/312.5"
+   ],
+   "rpm": [
+    "1800"
+   ],
+   "volt": [
+    "220-480"
+   ],
+   "hz": [
+    "60"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    "56.98"
+   ],
+   "startKw": [
+    "9"
+   ],
+   "battAh": [
+    "100"
+   ],
+   "battN": [
+    "2"
+   ],
+   "auxV": [
+    "24V"
+   ],
+   "type": [
+    "OPEN TYPE",
+    "SILENT TYPE"
+   ],
+   "length": [
+    "2650",
+    "3300"
+   ],
+   "width": [
+    "1150",
+    "1200"
+   ],
+   "height": [
+    null,
+    "1800"
+   ],
+   "weight": [
+    null,
+    null
+   ],
+   "tank": [
+    null,
+    null
+   ],
+   "engineMake": [
+    "DEUTZ®"
+   ],
+   "engine": [
+    "BFEM1015C-LA G1B"
+   ],
+   "cyl": [
+    "6"
+   ],
+   "layout": [
+    "V-form 90° angle"
+   ],
+   "cycle": [
+    "Four stroke"
+   ],
+   "asp": [
+    "Turbocharged"
+   ],
+   "bore": [
+    "132*145 mm"
+   ],
+   "disp": [
+    null
+   ],
+   "compr": [
+    "16.5:1"
+   ],
+   "engPrime": [
+    "244 /1800 (kW /rpm)"
+   ],
+   "engStandby": [
+    null
+   ],
+   "gov": [
+    "M/E"
+   ],
+   "coolOpen": [
+    "40°C tropical radiator"
+   ],
+   "coolSilent": [
+    "50°C tropical radiator"
+   ],
+   "oil": [
+    "38L"
+   ],
+   "coolant": [
+    "17 L"
+   ],
+   "speedStab": [
+    null
+   ],
+   "start": [
+    "Electrical"
+   ],
+   "exhTemp": [
+    "410°C"
+   ],
+   "exhFlow": [
+    null
+   ],
+   "backP": [
+    "50 mbar"
+   ],
+   "intake": [
+    "1540 m3/h"
+   ],
+   "coolAir": [
+    null
+   ],
+   "fuelEsp": [
+    null
+   ],
+   "fuel100": [
+    "56.98 L/H"
+   ],
+   "fuel75": [
+    null
+   ],
+   "fuel50": [
+    null
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "altPf": [
+    "0.8"
+   ],
+   "vadj": [
+    "≥5%"
+   ],
+   "vreg": [
+    "≤±1.0%"
+   ],
+   "insul": [
+    "H"
+   ],
+   "ip": [
+    null
+   ]
+  },
+  "bad": {
+   "chargeA": "không thấy nhãn (Generator specifications)",
+   "combustion": "không thấy nhãn (Compression ratio)",
+   "ratedOut": "không thấy nhãn (Prime power/Speed)",
+   "contRating": "không thấy nhãn (Cylinder arrangement)",
+   "fuelSys": "không thấy nhãn (Cycle)",
+   "coolantPlain": "không thấy nhãn (Cooling air flow)",
+   "waterFlow": "không thấy nhãn (Start type)",
+   "ambLimit": "không thấy nhãn (Cooling air flow)",
+   "coolantRatio": "không thấy nhãn (Cooling air flow)",
+   "fanKw": "không thấy nhãn (Start type)",
+   "coolSysAir": "không thấy nhãn (Cooling air flow)",
+   "coolDesign": "không thấy nhãn (Cooling air flow)",
+   "height": "không đủ phiếu: \"1780\" \"1760\"",
+   "weight": "không đủ phiếu: \"TBD\" \"T8D\"",
+   "weight#2": "không đủ phiếu: \"TBD\" \"T8D\"",
+   "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
+   "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
+   "disp": "không đủ phiếu: \"11.806 L\" \"11.906 L\"",
+   "engStandby": "không đủ phiếu: \"271/1800 (KW /rpm)\" \"271/1800 (kW /rpm)\" \"271/1800 (kW/rpm)\" \"271/1800 (KW/rpm)\" \"2711/1800 (kW /rpm)\"",
+   "speedStab": "phần sau ký hiệu có 6 nét chữ, chữ đọc: \"<x5%\" \"<#5%\" \"<+5%\"",
+   "exhFlow": "không đủ phiếu: \"1850 kg/h\"",
+   "coolAir": "tờ ghi TBD",
+   "fuelEsp": "tờ ghi TBD",
+   "fuel75": "tờ ghi TBD",
+   "fuel50": "tờ ghi TBD",
+   "ip": "không đủ phiếu: \"P23\""
+  },
+  "raw": {
+   "model": [
+    [
+     "KPX-D275P",
+     "KPX-D275P",
+     "KPX-D275P",
+     "KPX-D275P",
+     "KPX-D275P",
+     "KPX-D275P"
+    ]
+   ],
+   "power": [
+    [
+     "220/275",
+     "220/275",
+     "220/275",
+     "220/275",
+     "220/275",
+     "220/275"
+    ],
+    [
+     "250/312.5",
+     "250/312.5",
+     "250/312.5",
+     "250/312.5",
+     "250/312.5",
+     "250/312.5"
+    ]
+   ],
+   "rpm": [
+    [
+     "1800",
+     "1800",
+     "1800",
+     "1800",
+     "1800",
+     "1800"
+    ]
+   ],
+   "volt": [
+    [
+     "220-480",
+     "220-480",
+     "220-480",
+     "220-480",
+     "220-480",
+     "220-480"
+    ]
+   ],
+   "hz": [
+    [
+     "B60",
+     "60",
+     "60",
+     "60",
+     "60",
+     "60"
+    ]
+   ],
+   "phase": [
+    [
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH"
+    ]
+   ],
+   "pf": [
+    [
+     "0.8",
+     "0.8",
+     "0.8",
+     "0.8",
+     "0.8",
+     "0.8"
+    ]
+   ],
+   "fuel": [
+    [
+     "56.98",
+     "56.98",
+     "56.98",
+     "56.98",
+     "56.98",
+     "56.98"
+    ]
+   ],
+   "startKw": [
+    [
+     "9",
+     "9",
+     "g",
+     "9",
+     "9",
+     "9"
+    ]
+   ],
+   "battAh": [
+    [
+     "100",
+     "100",
+     "100",
+     "100",
+     "100",
+     "100"
+    ]
+   ],
+   "battN": [
+    [
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2"
+    ]
+   ],
+   "auxV": [
+    [
+     "24Vv",
+     "24V",
+     "24v",
+     "24V",
+     "24v",
+     "24Vv"
+    ]
+   ],
+   "type": [
+    [
+     "OPEN TYPE",
+     "OPEN TYPE",
+     "OPEN TYPE",
+     "OPEN TYPE",
+     "OPEN TYPE",
+     "OPEN TYPE"
+    ],
+    [
+     "SILENT TYPE",
+     "SILENT TYPE",
+     "SILENT TYPE",
+     "SILENT TYPE",
+     "SILENT TYPE",
+     "SILENT TYPE"
+    ]
+   ],
+   "length": [
+    [
+     "2650",
+     "2650",
+     "2650",
+     "2650",
+     "2650",
+     "2650"
+    ],
+    [
+     "3300",
+     "3300",
+     "3300",
+     "3300",
+     "3300",
+     "3300"
+    ]
+   ],
+   "width": [
+    [
+     "1150",
+     "1150",
+     "1150",
+     "1150",
+     "1150",
+     "1150"
+    ],
+    [
+     "1200",
+     "1200",
+     "1200",
+     "1200",
+     "1200",
+     "1200"
+    ]
+   ],
+   "height": [
+    [
+     "1780",
+     "1780",
+     "1760",
+     "1760",
+     "1760",
+     "1760"
+    ],
+    [
+     "1800",
+     "1800",
+     "1800",
+     "1800",
+     "1800",
+     "1800"
+    ]
+   ],
+   "weight": [
+    [
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "T8D",
+     "TBD"
+    ],
+    [
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "T8D",
+     "TBD"
+    ]
+   ],
+   "tank": [
+    [
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "T8D",
+     "TBD"
+    ],
+    [
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "T8D",
+     "TBD"
+    ]
+   ],
+   "engineMake": [
+    [
+     "DEUTZ®",
+     "DEUTZ®",
+     "DEUTZ®",
+     "DEUTZ®",
+     "DEUTZ®",
+     "DEUTZ®"
+    ]
+   ],
+   "engine": [
+    [
+     "BFEM1015C-LA G1B",
+     "BFEM1015C-LA G1B",
+     "BF6M1015CLA G1B",
+     "BFEM1015C-LA G1B",
+     "BFEM1015C-LA G1B",
+     "BFEM1015C-LA G1B"
+    ]
+   ],
+   "cyl": [
+    [
+     "5]",
+     "B",
+     "6",
+     "6",
+     "6",
+     "6"
+    ]
+   ],
+   "layout": [
+    [
+     "V-form 80° angle",
+     "V-form 90° angle",
+     "V-form 90° angle",
+     "V-form 90° angle",
+     "V-form 90° angle",
+     "V-form 90° angle"
+    ]
+   ],
+   "cycle": [
+    [
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke"
+    ]
+   ],
+   "asp": [
+    [
+     "Turbocharged",
+     "Turbocharged",
+     "Turbocharged",
+     "Turbocharged",
+     "Turbocharged",
+     "Turbocharged"
+    ]
+   ],
+   "bore": [
+    [
+     "132*145 mm",
+     "132*145 mm",
+     "132*145 mm",
+     "132*145 mm",
+     "132*145 mm",
+     "132*145 mm"
+    ]
+   ],
+   "disp": [
+    [
+     "11.806 L",
+     "11.906 L",
+     "11.806 L",
+     "11.906 L",
+     "11.906 L",
+     "11.906 L"
+    ]
+   ],
+   "compr": [
+    [
+     "16.5:1",
+     "18.51",
+     "16.5:",
+     "16.5:1",
+     "16.5:1",
+     "16.5.1"
+    ]
+   ],
+   "engPrime": [
+    [
+     "244 /1800 (KW /rpm)",
+     "244,/1800 (kW /rpm)",
+     "244,/1800 (kW /rpm]",
+     "244 /1800 (kW /rpm)",
+     "244/1800 (kW/rpm)",
+     "244 /1800 (kW /rpm)"
+    ]
+   ],
+   "engStandby": [
+    [
+     "271/1800 (KW /rpm)",
+     "271/1800 (kW /rpm)",
+     "271/1800 (kW/rpm)",
+     "271/1800 (kW /rpm)",
+     "271/1800 (KW/rpm)",
+     "2711/1800 (kW /rpm)"
+    ]
+   ],
+   "gov": [
+    [
+     "M/E",
+     "M/E",
+     "M/E",
+     "M/E",
+     "M/E",
+     "M/E"
+    ]
+   ],
+   "coolOpen": [
+    [
+     "40°C tropical radiator",
+     "40°C tropical radiator",
+     "40°C tropical radiator",
+     "40°C tropical radiator",
+     "40°C tropical radiator",
+     "40°C tropical radiator"
+    ]
+   ],
+   "coolSilent": [
+    [
+     "50°C tropical radiator",
+     "50°C tropical radiator",
+     "50°C tropical radiator",
+     "50°C tropical radiator",
+     "50°C tropical radiator",
+     "50°C tropical radiator"
+    ]
+   ],
+   "oil": [
+    [
+     "38L",
+     "38 L",
+     "38L",
+     "38L",
+     "38L",
+     "38L"
+    ]
+   ],
+   "coolant": [
+    [
+     "17 L",
+     "17L",
+     "17L",
+     "17 L",
+     "17L",
+     "17 L"
+    ]
+   ],
+   "speedStab": [
+    [
+     "<x5%",
+     "<#5%",
+     "<+5%",
+     "<+5%",
+     "<x5%",
+     "<+5%"
+    ]
+   ],
+   "start": [
+    [
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical"
+    ]
+   ],
+   "exhTemp": [
+    [
+     "410°C",
+     "410°C",
+     "410°C",
+     "410°C",
+     "410°C",
+     "410°C"
+    ]
+   ],
+   "exhFlow": [
+    [
+     "1850 kg/h",
+     "1850 kg/h",
+     "1850 kg/h",
+     "1850 kg/h",
+     "1850 kg/h",
+     "1850 kg/h"
+    ]
+   ],
+   "backP": [
+    [
+     "50 mbar",
+     "50 mbar",
+     "90 mbar",
+     "50 mbar",
+     "50 mbar",
+     "50 mbar"
+    ]
+   ],
+   "intake": [
+    [
+     "1540 m3/h",
+     "1540 m3/h",
+     "1540 m3/h",
+     "1540 m3/h",
+     "1540 m3/h",
+     "1540 m3/h"
+    ]
+   ],
+   "coolAir": [
+    [
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD"
+    ]
+   ],
+   "fuelEsp": [
+    [
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD"
+    ]
+   ],
+   "fuel100": [
+    [
+     "56.98 L/H",
+     "56.98 L/H",
+     "56.98 L/H",
+     "56.98 L/H",
+     "56.98 L/H",
+     "56.98 L/H"
+    ]
+   ],
+   "fuel75": [
+    [
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD"
+    ]
+   ],
+   "fuel50": [
+    [
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD",
+     "TBD"
+    ]
+   ],
+   "excit": [
+    [
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited"
+    ]
+   ],
+   "altPf": [
+    [
+     "0.8",
+     "0.8",
+     "08",
+     "0.8",
+     "0.8",
+     "0.8"
+    ]
+   ],
+   "vadj": [
+    [
+     "25%",
+     "25%",
+     "25%",
+     "25%",
+     "25%",
+     "25%"
+    ]
+   ],
+   "vreg": [
+    [
+     "<x1.0%",
+     "<£1.0%",
+     "<+1.0%",
+     "<+1.0%",
+     "<z1.0%",
+     "<+1.0%"
+    ]
+   ],
+   "insul": [
+    [
+     "H",
+     "H",
+     "H",
+     "H",
+     "H",
+     "H"
+    ]
+   ],
+   "ip": [
+    [
+     "P23",
+     "P23",
+     "P23",
+     "P23",
+     "P23",
+     "P23"
+    ]
+   ]
+  },
+  "boxes": {
+   "model": [
+    [
+     1,
+     1967,
+     392,
+     2370,
+     540
+    ]
+   ],
+   "power": [
+    [
+     1,
+     1967,
+     679,
+     2168,
+     796
+    ],
+    [
+     1,
+     2173,
+     679,
+     2372,
+     796
+    ]
+   ],
+   "rpm": [
+    [
+     1,
+     1967,
+     803,
+     2372,
+     926
+    ]
+   ],
+   "volt": [
+    [
+     1,
+     1967,
+     933,
+     2372,
+     1050
+    ]
+   ],
+   "hz": [
+    [
+     1,
+     1967,
+     1060,
+     2372,
+     1178
+    ]
+   ],
+   "phase": [
+    [
+     1,
+     1967,
+     1187,
+     2372,
+     1304
+    ]
+   ],
+   "pf": [
+    [
+     1,
+     1967,
+     1311,
+     2372,
+     1431
+    ]
+   ],
+   "fuel": [
+    [
+     1,
+     1967,
+     1438,
+     2372,
+     1558
+    ]
+   ],
+   "startKw": [
+    [
+     1,
+     1967,
+     1565,
+     2372,
+     1686
+    ]
+   ],
+   "battAh": [
+    [
+     1,
+     1967,
+     1693,
+     2372,
+     1810
+    ]
+   ],
+   "battN": [
+    [
+     1,
+     1967,
+     1817,
+     2372,
+     1940
+    ]
+   ],
+   "auxV": [
+    [
+     1,
+     1967,
+     1947,
+     2372,
+     2063
+    ]
+   ],
+   "type": [
+    [
+     1,
+     1777,
+     2388,
+     2056,
+     2538
+    ],
+    [
+     1,
+     2075,
+     2388,
+     2373,
+     2538
+    ]
+   ],
+   "length": [
+    [
+     1,
+     1827,
+     2545,
+     2036,
+     2651
+    ],
+    [
+     1,
+     2082,
+     2545,
+     2373,
+     2651
+    ]
+   ],
+   "width": [
+    [
+     1,
+     1827,
+     2658,
+     2036,
+     2766
+    ],
+    [
+     1,
+     2082,
+     2658,
+     2373,
+     2766
+    ]
+   ],
+   "height": [
+    [
+     1,
+     1827,
+     2773,
+     2036,
+     2880
+    ],
+    [
+     1,
+     2082,
+     2773,
+     2373,
+     2880
+    ]
+   ],
+   "weight": [
+    [
+     1,
+     1827,
+     2887,
+     2036,
+     2994
+    ],
+    [
+     1,
+     2082,
+     2887,
+     2373,
+     2994
+    ]
+   ],
+   "tank": [
+    [
+     1,
+     1827,
+     3001,
+     2036,
+     3108
+    ],
+    [
+     1,
+     2082,
+     3001,
+     2373,
+     3108
+    ]
+   ],
+   "engineMake": [
+    [
+     2,
+     696,
+     491,
+     1186,
+     574
+    ]
+   ],
+   "engine": [
+    [
+     2,
+     696,
+     581,
+     1185,
+     658
+    ]
+   ],
+   "cyl": [
+    [
+     2,
+     696,
+     667,
+     1185,
+     742
+    ]
+   ],
+   "layout": [
+    [
+     2,
+     696,
+     751,
+     1185,
+     825
+    ]
+   ],
+   "cycle": [
+    [
+     2,
+     696,
+     834,
+     1185,
+     908
+    ]
+   ],
+   "asp": [
+    [
+     2,
+     696,
+     915,
+     1185,
+     994
+    ]
+   ],
+   "bore": [
+    [
+     2,
+     696,
+     1003,
+     1185,
+     1078
+    ]
+   ],
+   "disp": [
+    [
+     2,
+     696,
+     1087,
+     1185,
+     1165
+    ]
+   ],
+   "compr": [
+    [
+     2,
+     696,
+     1172,
+     1185,
+     1247
+    ]
+   ],
+   "engPrime": [
+    [
+     2,
+     696,
+     1254,
+     1185,
+     1332
+    ]
+   ],
+   "engStandby": [
+    [
+     2,
+     696,
+     1339,
+     1185,
+     1413
+    ]
+   ],
+   "gov": [
+    [
+     2,
+     696,
+     1422,
+     1185,
+     1500
+    ]
+   ],
+   "coolOpen": [
+    [
+     2,
+     696,
+     1507,
+     1185,
+     1583
+    ]
+   ],
+   "coolSilent": [
+    [
+     2,
+     696,
+     1592,
+     1185,
+     1666
+    ]
+   ],
+   "oil": [
+    [
+     2,
+     1881,
+     581,
+     2376,
+     658
+    ]
+   ],
+   "coolant": [
+    [
+     2,
+     1881,
+     667,
+     2376,
+     742
+    ]
+   ],
+   "speedStab": [
+    [
+     2,
+     1881,
+     751,
+     2376,
+     825
+    ]
+   ],
+   "start": [
+    [
+     2,
+     1881,
+     834,
+     2376,
+     908
+    ]
+   ],
+   "exhTemp": [
+    [
+     2,
+     1881,
+     915,
+     2376,
+     994
+    ]
+   ],
+   "exhFlow": [
+    [
+     2,
+     1881,
+     1003,
+     2376,
+     1078
+    ]
+   ],
+   "backP": [
+    [
+     2,
+     1881,
+     1087,
+     2376,
+     1165
+    ]
+   ],
+   "intake": [
+    [
+     2,
+     1881,
+     1172,
+     2376,
+     1247
+    ]
+   ],
+   "coolAir": [
+    [
+     2,
+     1881,
+     1254,
+     2376,
+     1332
+    ]
+   ],
+   "fuelEsp": [
+    [
+     2,
+     1881,
+     1339,
+     2376,
+     1413
+    ]
+   ],
+   "fuel100": [
+    [
+     2,
+     1881,
+     1422,
+     2376,
+     1500
+    ]
+   ],
+   "fuel75": [
+    [
+     2,
+     1881,
+     1507,
+     2376,
+     1583
+    ]
+   ],
+   "fuel50": [
+    [
+     2,
+     1881,
+     1592,
+     2376,
+     1666
+    ]
+   ],
+   "excit": [
+    [
+     2,
+     696,
+     2494,
+     1185,
+     2573
+    ]
+   ],
+   "altPf": [
+    [
+     2,
+     696,
+     2580,
+     1185,
+     2655
+    ]
+   ],
+   "vadj": [
+    [
+     2,
+     696,
+     2664,
+     1185,
+     2738
+    ]
+   ],
+   "vreg": [
+    [
+     2,
+     1884,
+     2494,
+     2376,
+     2573
+    ]
+   ],
+   "insul": [
+    [
+     2,
+     1884,
+     2580,
+     2376,
+     2655
+    ]
+   ],
+   "ip": [
+    [
+     2,
+     1884,
+     2664,
+     2376,
+     2738
+    ]
+   ]
+  },
+  "facts": {
+   "en12100": {
+    "text": "EN 12100: 2010",
+    "hits": 6
+   },
+   "en8528_13": {
+    "text": "EN ISO 8528-13: 2016",
+    "hits": 6
+   },
+   "en60204": {
+    "text": "EN 60204-1: 2018",
+    "hits": 6
+   },
+   "en61000": {
+    "text": "EN 61000-6-2: 2019",
+    "hits": 6
+   },
+   "md": {
+    "text": "2006/42/CE Machinery safety",
+    "hits": 6
+   },
+   "lvd": {
+    "text": "2014/35/EU Low voltage",
+    "hits": 6
+   },
+   "emc": {
+    "text": "2014/30/EU Electromagnetic compatibility",
+    "hits": 6
+   },
+   "ce": {
+    "text": "Keypower generators are CE certified",
+    "hits": 6
+   },
+   "powerIso": {
+    "text": "Power according to ISO 8528 and ISO 3046",
+    "hits": 4
+   },
+   "overloadPrp": {
+    "text": "Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514",
+    "hits": 5
+   },
+   "refCond": {
+    "text": "Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity",
+    "hits": 6
+   }
+  },
+  "grid": {
+   "0": {
+    "bands": 1,
+    "lines": [
+     0.7918
+    ],
+    "left": 0.522,
+    "right": 0.9557,
+    "labels": [
+     "GENERATOR MODEL"
+    ]
+   },
+   "1": {
+    "bands": 12,
+    "lines": [
+     0.5625,
+     0.7197,
+     0.7918
+    ],
+    "left": 0.5349,
+    "right": 0.9565,
+    "labels": [
+     "Generator specifications",
+     "Power",
+     "Rated speed",
+     "Available voltages",
+     "Frequency",
+     "Phase",
+     "Power factor",
+     "Fuel cons 100%",
+     "Starting power",
+     "Recommended battery",
+     "Number of batteries",
+     "Auxiliary voltage"
+    ]
+   },
+   "2": {
+    "bands": 1,
+    "lines": [],
+    "left": 0.5228,
+    "right": 0.9569,
+    "labels": [
+     "DIMENSION"
+    ]
+   },
+   "3": {
+    "bands": 5,
+    "lines": [],
+    "left": 0.5482,
+    "right": 0.9569,
+    "labels": [
+     "Length (L)",
+     "Width (W)",
+     "Height (H)",
+     "Dry weight",
+     "Fuel tank"
+    ]
+   },
+   "4": {
+    "bands": 1,
+    "lines": [
+     0.2795
+    ],
+    "left": 0.0435,
+    "right": 0.4784,
+    "labels": [
+     "ENGINE"
+    ]
+   },
+   "5": {
+    "bands": 13,
+    "lines": [
+     0.2795
+    ],
+    "left": 0.0435,
+    "right": 0.478,
+    "labels": [
+     "Engine model",
+     "Number of cylinders",
+     "Cylinder arrangement",
+     "Cycle",
+     "Aspiration",
+     "Bore x Stroke",
+     "Displacement",
+     "Compression ratio",
+     "Prime power/Speed",
+     "Standby power /Speed",
+     "Speed governor",
+     "Cooling system (open type)",
+     "Cooling system (silent type)"
+    ]
+   },
+   "6": {
+    "bands": 13,
+    "lines": [
+     0.7572
+    ],
+    "left": 0.5236,
+    "right": 0.9581,
+    "labels": [
+     "Total lubrication system capacity",
+     "Coolant capacity (with radiator)",
+     "Speed stability (%)",
+     "Start type",
+     "Maximum exhaust temperature",
+     "Exhaust gas flow",
+     "Maximum allowed back pressure",
+     "Intake air flow",
+     "Cooling air flow",
+     "Consumption @ 100% load ESP",
+     "Consumption @ 100% load PRP",
+     "Consumption @ 75% load PRP",
+     "Consumption @ 50% load PRP"
+    ]
+   },
+   "7": {
+    "bands": 3,
+    "lines": [
+     0.2795
+    ],
+    "left": 0.0435,
+    "right": 0.478,
+    "labels": [
+     "Exciter type",
+     "Power factor",
+     "Voltage adjust range"
+    ]
+   },
+   "8": {
+    "bands": 3,
+    "lines": [
+     0.7584
+    ],
+    "left": 0.5236,
+    "right": 0.9581,
+    "labels": [
+     "Voltage regulation NL-FL",
+     "Insulation grade",
+     "Protection grade"
+    ]
+   }
+  }
+ },
+ "judge": {
+  "ok": false,
+  "off": [
+   {
+    "key": "engine",
+    "sheet": "BFEM1015C-LA G1B",
+    "web": "BF6M1015C-LA G1B",
+    "why": "khác trang web"
+   }
+  ],
+  "keep": {
+   "model": [
+    "KPX-D275P"
+   ],
+   "power": [
+    "220/275",
+    "250/312.5"
+   ],
+   "rpm": [
+    "1800"
+   ],
+   "volt": [
+    "220-480"
+   ],
+   "hz": [
+    "60"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    "56.98"
+   ],
+   "startKw": [
+    "9"
+   ],
+   "battAh": [
+    "100"
+   ],
+   "battN": [
+    "2"
+   ],
+   "auxV": [
+    "24V"
+   ],
+   "type": [
+    "OPEN TYPE",
+    "SILENT TYPE"
+   ],
+   "length": [
+    "2650",
+    "3300"
+   ],
+   "width": [
+    "1150",
+    "1200"
+   ],
+   "engineMake": [
+    "DEUTZ"
+   ],
+   "layout": [
+    "V-form 90° angle"
+   ],
+   "cycle": [
+    "Four stroke"
+   ],
+   "asp": [
+    "Turbocharged"
+   ],
+   "compr": [
+    "16.5:1"
+   ],
+   "engPrime": [
+    "244 /1800 (kW /rpm)"
+   ],
+   "gov": [
+    "M/E"
+   ],
+   "coolOpen": [
+    "40°C tropical radiator"
+   ],
+   "coolSilent": [
+    "50°C tropical radiator"
+   ],
+   "oil": [
+    "38L"
+   ],
+   "coolant": [
+    "17 L"
+   ],
+   "start": [
+    "Electrical"
+   ],
+   "exhTemp": [
+    "410°C"
+   ],
+   "backP": [
+    "50 mbar"
+   ],
+   "intake": [
+    "1540 m3/h"
+   ],
+   "fuel100": [
+    "56.98 L/H"
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "altPf": [
+    "0.8"
+   ],
+   "vadj": [
+    "≥5%"
+   ],
+   "vreg": [
+    "≤±1.0%"
+   ],
+   "insul": [
+    "H"
+   ]
+  },
+  "drop": {
+   "chargeA": "không thấy nhãn (Generator specifications)",
+   "combustion": "không thấy nhãn (Compression ratio)",
+   "ratedOut": "không thấy nhãn (Prime power/Speed)",
+   "contRating": "không thấy nhãn (Cylinder arrangement)",
+   "fuelSys": "không thấy nhãn (Cycle)",
+   "coolantPlain": "không thấy nhãn (Cooling air flow)",
+   "waterFlow": "không thấy nhãn (Start type)",
+   "ambLimit": "không thấy nhãn (Cooling air flow)",
+   "coolantRatio": "không thấy nhãn (Cooling air flow)",
+   "fanKw": "không thấy nhãn (Start type)",
+   "coolSysAir": "không thấy nhãn (Cooling air flow)",
+   "coolDesign": "không thấy nhãn (Cooling air flow)",
+   "height": "chỉ đọc được một cột: 1780 | 1800",
+   "weight": "không đủ phiếu: \"TBD\" \"T8D\"",
+   "weight#2": "không đủ phiếu: \"TBD\" \"T8D\"",
+   "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
+   "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
+   "disp": "không đủ phiếu: \"11.806 L\" \"11.906 L\"",
+   "engStandby": "không đủ phiếu: \"271/1800 (KW /rpm)\" \"271/1800 (kW /rpm)\" \"271/1800 (kW/rpm)\" \"271/1800 (KW/rpm)\" \"2711/1800 (kW /rpm)\"",
+   "speedStab": "phần sau ký hiệu có 6 nét chữ, chữ đọc: \"<x5%\" \"<#5%\" \"<+5%\"",
+   "exhFlow": "không đủ phiếu: \"1850 kg/h\"",
+   "coolAir": "tờ ghi TBD",
+   "fuelEsp": "tờ ghi TBD",
+   "fuel75": "tờ ghi TBD",
+   "fuel50": "tờ ghi TBD",
+   "ip": "không đủ phiếu: \"P23\"",
+   "engine": "khác trang web (\"BFEM1015C-LA G1B\" ↔ \"BF6M1015C-LA G1B\"), cần nhìn ảnh",
+   "bore": "thiếu một trong ba số nên không kiểm được",
+   "cyl": "thiếu một trong ba số nên không kiểm được"
+  },
+  "eye": [],
+  "facts": {
+   "en12100": "EN 12100: 2010",
+   "en8528_13": "EN ISO 8528-13: 2016",
+   "en60204": "EN 60204-1: 2018",
+   "en61000": "EN 61000-6-2: 2019",
+   "md": "2006/42/CE Machinery safety",
+   "lvd": "2014/35/EU Low voltage",
+   "emc": "2014/30/EU Electromagnetic compatibility",
+   "ce": "Keypower generators are CE certified",
+   "powerIso": "Power according to ISO 8528 and ISO 3046",
+   "overloadPrp": "Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514",
+   "refCond": "Ambient reference conditions 1000 mbar, 25°C, 30% relative humidity"
+  },
+  "fromWeb": {
+   "ip": {
+    "value": "IP23",
+    "src": "web: Protection grade"
+   }
+  },
+  "pending": {}
+ }
+}
