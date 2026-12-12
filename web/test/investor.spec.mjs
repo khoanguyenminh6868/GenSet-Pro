@@ -182,4 +182,28 @@ test.describe("cuộn", () => {
     const [h4, head] = await page.evaluate(() => [document.querySelector("#invHist h4").getBoundingClientRect().top, document.querySelector("#invBody .dethead").getBoundingClientRect().bottom]);
     expect(h4).toBeGreaterThanOrEqual(head - 1);
   });
+
+  // Kiểm trên máy thật 12/12/2026: "Xem thêm nhà thầu" rồi mở một gói, quay về thì phần mở rộng gập lại nên vị trí cuộn lệch.
+  test.describe("quay về", () => {
+    const LONG = { IB2597300001: H("IB2597300001", { investorName: "Chủ đầu tư nhiều nhà thầu BỊA", investorCode: "",
+      lots: [L(1000000000, Array.from({ length: 40 }, (_, i) => B(`Nhà thầu BỊA số ${i}`, `99920000${String(i).padStart(2, "0")}`, 900000000 + i, i === 0)))] }) };
+    for (let i = 2; i < 25; i++) LONG[`IB25973000${String(i).padStart(2, "0")}`] = H(`IB25973000${String(i).padStart(2, "0")}`, { investorName: "Chủ đầu tư nhiều nhà thầu BỊA", investorCode: "", lots: [L(1000000000, [B("Nhà thầu BỊA số 0", "9992000000", 900000000, true)])] });
+    test.use({ patch: { colls: { bidhist: LONG } } });
+    for (const how of ["Back", "nút Đóng"]) test(`${how}: về đúng vị trí, phần xem thêm còn mở`, async ({ page }) => {
+      await openApp(page, "#cdt/" + encodeURIComponent("Chủ đầu tư nhiều nhà thầu BỊA"));
+      await page.locator("#invMoreBd").click();
+      await expect(page.locator("#invMoreBd")).toHaveCount(0);
+      const row = page.locator("#invHist [data-invtender]").nth(10);
+      await row.evaluate((e) => e.scrollIntoView({ block: "center" }));
+      const at = () => page.locator("#invBody .mscroll").evaluate((e) => e.scrollTop);
+      const before = await at();
+      await row.click();
+      await expect(page.locator("#dtitle")).toBeVisible();
+      if (how === "Back") await page.goBack(); else await page.locator("#dclose").click();
+      await expect(page.locator("#invName")).toBeVisible();
+      await expect.poll(at).toBeGreaterThan(before - 5);
+      expect(await at()).toBeLessThan(before + 5);
+      await expect(page.locator("#invMoreBd")).toHaveCount(0);
+    });
+  });
 });
