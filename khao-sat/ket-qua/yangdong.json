@@ -1,0 +1,99 @@
+{
+ "id": "yangdong",
+ "at": "2026-12-12T15:00:57.107Z",
+ "sites": [
+  "http://m.yangdong.net/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "http://m.yangdong.net/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 2,
+   "fetched": 125,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 62,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 41,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://m.yangdong.net/other-engines/yto-diesel-engine/yto-tractor-diesel-engine.html",
+   "name": "Yto Tractor Diesel Engine",
+   "rows": 17,
+   "matched": false,
+   "fields": []
+  },
+  {
+   "url": "http://m.yangdong.net/other-engines/4-cylinder-diesel-engine/4-cylinder-vehicle-diesel-engine.html",
+   "name": "4 Cylinder Vehicle Diesel Engine",
+   "rows": 11,
+   "matched": false,
+   "fields": [
+    "power",
+    "fuel_100",
+    "weight"
+   ]
+  },
+  {
+   "url": "http://m.yangdong.net/other-engines/4-cylinder-diesel-engine/4-cylinder-truck-diesel-engine.html",
+   "name": "4 Cylinder Truck Diesel Engine",
+   "rows": 11,
+   "matched": false,
+   "fields": [
+    "power",
+    "fuel_100",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 125,
+  "404": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 17,
+ "webNewExamples": [
+  "YT4B4U",
+  "LR4M5U",
+  "LR4V5U",
+  "LR4A3LU",
+  "LR4B3ZU",
+  "LR4M3LU",
+  "LR4M5LU",
+  "LR6M5U",
+  "LR6A3LU",
+  "LR6M3LU",
+  "LR4M5R",
+  "LR4V5R"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 59,
+  "fuel_100": 60,
+  "weight": 51,
+  "frequency": 27,
+  "noise": 40,
+  "dimensions": 38,
+  "fuel_75": 2,
+  "brand": 1,
+  "standards": 20,
+  "made_in": 2,
+  "tank": 1,
+  "battery": 1
+ },
+ "stopped": false,
+ "minutes": 3,
+ "done": true
+}

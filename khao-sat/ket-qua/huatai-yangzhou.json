@@ -1,0 +1,99 @@
+{
+ "id": "huatai-yangzhou",
+ "at": "2026-12-12T14:42:12.065Z",
+ "sites": [
+  "http://www.yzhuatai.cn/"
+ ],
+ "models": 63,
+ "have": {
+  "model": 63,
+  "power": 63,
+  "current": 14,
+  "fuel_100": 14,
+  "weight": 63,
+  "dimensions": 31,
+  "fuel": 2
+ },
+ "perSite": [
+  {
+   "site": "http://www.yzhuatai.cn/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 301,
+   "left": 132,
+   "why": "một địa chỉ có hơn 300 bộ lọc / phân trang",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 261,
+ "productPagesMatched": 203,
+ "ourModelsOnWeb": 60,
+ "tablePages": 219,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.yzhuatai.cn/index.php?s=index/show/index&id=18",
+   "name": "帕金斯系列柴油发电机组",
+   "rows": 34,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "dimensions",
+    "weight",
+    "power"
+   ]
+  },
+  {
+   "url": "http://www.yzhuatai.cn/index.php?s=index/show/index&id=18&cw=%E5%B8%95%E9%87%91%E6%96%AF%E7%B3%BB%E5%88%97%E6%9F%B4%E6%B2%B9%E5%8F%91%E7%94%B5%E6%9C%BA%E7%BB%84%E5%8E%82%E5%AE%B6",
+   "name": "帕金斯系列柴油发电机组厂家",
+   "rows": 34,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "dimensions",
+    "weight",
+    "power"
+   ]
+  },
+  {
+   "url": "http://www.yzhuatai.cn/index.php?s=index/show/index&id=18&cw=%E5%B8%95%E9%87%91%E6%96%AF%E7%B3%BB%E5%88%97%E6%9F%B4%E6%B2%B9%E5%8F%91%E7%94%B5%E6%9C%BA%E7%BB%84%E6%8A%A5%E4%BB%B7",
+   "name": "帕金斯系列柴油发电机组报价",
+   "rows": 34,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "dimensions",
+    "weight",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 301
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 261,
+  "dimensions": 56,
+  "weight": 219,
+  "power": 65,
+  "ambient": 50,
+  "fuel_100": 97,
+  "noise": 144,
+  "current": 20,
+  "tank": 16,
+  "brand": 26,
+  "standards": 16
+ },
+ "stopped": false,
+ "minutes": 8,
+ "done": true
+}

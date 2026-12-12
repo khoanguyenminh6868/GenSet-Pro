@@ -1,0 +1,614 @@
+{
+ "id": "hipower",
+ "at": "2026-12-12T14:50:43.058Z",
+ "sites": [
+  "https://www.hipowersystems.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.hipowersystems.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 87,
+   "left": 370,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 25,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 19,
+ "pdf": [
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hipower-newsletter-q2-spring-2026-x-email-1782941454.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hipower-october-2026-service-class-registration-1772144444.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/press-release-ul-certicification-3rd-edition-1775854261.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hipower-seismic-brochure-1644339142.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/brochure-hdi-60-2000-rev-07-2025-x-email-1753475938.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.hipowersystems.com/electric-generators/generator-set-643kva-lpg-open-skid-standby-hni/generator-sets-for-stationary-standby-applications/standby-spark-ignited/7-28-20025/generator-set-data-sheet-hni-800-lpg-open-skid-standby-hg06-english.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/ehr-brochure-60-130-rev-08-2026-x-email-1786553706.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/t4f-book-rev-07-2025-x-email-1753471349.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hrvw-twin-pack-brochure-rev-07-2025-x-email-1753461304.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/brochure-hrng-700-1250-rev-07-2026-x-email-1784931561.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/brochure-safeguard-ng-rev09-2022-x-email-1663095621.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hdi-brochure-natural-gas-standby-optimized-1633384594.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/brochure-hni-30-1000-rev-02-26-x-email-1773353878.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hsy-hsf-brochure-rev-05-2025-x-email-1749673182.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hda-brochure-x-email-1777665881.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/brochure-safeguard-v2022-x-email-1661464126.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/agriculture-brochure-v2022-x-email-1661463472.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.hipowersystems.com/electric-generators/generator-set-25kva-diesel-mobile-t4f-rental-hriw/generators-and-battery-energy-storage-for-mobile-applications/hmd-mobile-diesel/6-27-20427/generator-set-data-sheet-hriw-25-t4f-mobile-t4f-rental-25-45t4f-english.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/job-ad-inside-sales-representative-1780348186.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/job-ad-receptionist-1792682269.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/job-ad-sg-operator-rev-6-9-2025-1791300134.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/job-ad-paint-line-lead-rev-03-30-2026-1791220876.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/job-ad-paint-line-loader-rev-3-30-2026-1791219549.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/service-technician-rev-12-1-2025-1787349210.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/job-ad-welder-1780929797.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/job-ad-assembler-ga1-1780929430.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/2023-himoinsa-medicare-part-d-notice-english-1697657500.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/2023-himoinsa-medicare-part-d-notice-spanish-1697657639.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/2026-medicare-handbook-1780930720.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/2026-manual-de-medicare-1780930634.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hipower-application-of-employment-rev-6-2025-1760036441.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.hipowersystems.com/electric-generators/generator-set-25kva-lpg-rental-hrsg/generators-and-battery-energy-storage-for-mobile-applications/mobile-spark-ignited/6-31-15387/generator-set-data-sheet-hrsg-25-m6u-lpg-rental-sg2r-english.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.hipowersystems.com/electric-generators/generator-set-25kva-diesel-rental-hriw/generators-and-battery-energy-storage-for-mobile-applications/hmd-mobile-diesel/6-27-20426/generator-set-data-sheet-hriw-25-t4f-rental-25-45t4f-english.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.hipowersystems.com/electric-generators/generator-set-38kva-natural-gas-stationary-standby-hni/generator-sets-for-stationary-standby-applications/standby-spark-ignited/7-28-29017/generator-set-data-sheet-hni-30-stationary-standby-hg01lv1-english.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hipower-generating-sets-standard-warranty-for-mobile-generators-rev-00-12-2024-1734383732.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hipower-generating-sets-standard-warranty-for-safeguard-standby-rev-00-12-2024-1734384058.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hipower-generating-sets-standard-warranty-for-safeguard-gas-rev-00-12-24-1734383463.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hipower-generating-sets-standard-warranty-for-new-hdi-standby-rev-00-12-2024-1734383646.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hipower-standard-warranty-for-new-hs-standby-rev-00-12-2024-1734383362.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hipower-generating-sets-standard-warranty-for-ehr-rev00-dec-2024-1734383311.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hipower-generating-sets-standard-warranty-for-agriculture-rev00-12-2024-1734383549.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hipower-generator-sets-limited-warranty-for-parts-rev-00-12-24-1734386072.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hipower-application-for-warranty-consideration-rev-02-07-25-1753472373.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hipower-start-up-checklist-rev01-08-25-1755642438.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.hipowersystems.com/landing/warranty-statement/77/.jpg,.jpeg,.png,.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.hipowersystems.com/electric-generators/generator-set-38kva-natural-gas-open-skid-standby-hni/generator-sets-for-stationary-standby-applications/standby-spark-ignited/7-28-29011/generator-set-data-sheet-hni-30-open-skid-standby-hg01op-english.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hdi-60-2000-brochure-x-email-1696434438.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/2021-hipower-hurricane-preparedness-1623945533.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hsy-usa-brochure-optimized-1634230061.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hdi-60-2000-brochure-x-email-1715890777.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.hipowersystems.com/landing/warranty-claim-request/145/.jpg,.jpeg,.png,.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.hipowersystems.com/electric-generators/generator-set-56kva-diesel-stationary-standby-hsf/generator-sets-for-stationary-standby-applications/hsd-standby-diesel/7-29-24178/generator-set-data-sheet-hsf-65-m6-stationary-standby-hs40-english.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.hipowersystems.com/electric-generators/generator-set-643kva-lpg-stationary-standby-hni/generator-sets-for-stationary-standby-applications/standby-spark-ignited/7-28-20026/generator-set-data-sheet-hni-800-lpg-stationary-standby-hg06-english.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/ds-ehr-hybrid-20-40-25d-rev-07-2025-1754947496.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hipower-ehr-20-40_60hz_rev12-25.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hipower-ehr-30-60_60hz_rev_12-25.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/ds-ehr-hybrid-20-40-45d-rev-07-2025-1754947685.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hipower-ehr-40-60_60hz_rev_12-25.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://red.himoinsa.com/uploads/pdf/hipower-ehr-60-130-60hz-rev-06-26-1784736768.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.hipowersystems.com/electric-generators/generator-set-45kva-diesel-mobile-t4f-rental-hriw/generators-and-battery-energy-storage-for-mobile-applications/hmd-mobile-diesel/6-27-23349/generator-set-data-sheet-hriw-45-t4f-mobile-t4f-rental-25-45t4f-english.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.hipowersystems.com/electric-generators/generator-set-45kva-diesel-rental-hriw/generators-and-battery-energy-storage-for-mobile-applications/hmd-mobile-diesel/6-27-23348/generator-set-data-sheet-hriw-45-t4f-rental-25-45t4f-english.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.hipowersystems.com/electric-generators/generator-set-187kva-natural-gas-stationary-standby-hni/generator-sets-for-stationary-standby-applications/standby-spark-ignited/7-28-25713/generator-set-data-sheet-hni-150-stationary-standby-hg02lv1-english.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.hipowersystems.com/electric-generators/generator-set-187kva-natural-gas-open-skid-standby-hni/generator-sets-for-stationary-standby-applications/standby-spark-ignited/7-28-25716/generator-set-data-sheet-hni-150-open-skid-standby-hg02op-english.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.hipowersystems.com/electric-generators/generator-set-25kva-natural-gas-rental-hrsg/generators-and-battery-energy-storage-for-mobile-applications/mobile-spark-ignited/6-31-15435/generator-set-data-sheet-hrsg-25-m6u-rental-sg2r-english.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.hipowersystems.com/electric-generators/generator-set-38kva-lpg-stationary-standby-hni/generator-sets-for-stationary-standby-applications/standby-spark-ignited/7-28-29070/generator-set-data-sheet-hni-30-lpg-stationary-standby-hg01lv1-english.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.hipowersystems.com/electric-generators/generator-set-38kva-lpg-open-skid-standby-hni/generator-sets-for-stationary-standby-applications/standby-spark-ignited/7-28-29069/generator-set-data-sheet-hni-30-lpg-open-skid-standby-hg01op-english.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.hipowersystems.com/electric-generators/generator-set-38kva-natural-gas-stationary-standby-hni/generator-sets-for-stationary-standby-applications/standby-spark-ignited/7-28-29008/generator-set-data-sheet-hni-30-stationary-standby-hg01lv2-english.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.hipowersystems.com/electric-generators/generator-set-56kva-diesel-stationary-standby-hsf/generator-sets-for-stationary-standby-applications/hsd-standby-diesel/7-29-24178/eng.html",
+   "name": "45 kW Diesel Standby Generator HSF-65 M6 Silent | HIPOWER",
+   "rows": 18,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "phases",
+    "voltage",
+    "dimensions",
+    "weight",
+    "frequency",
+    "fuel_100",
+    "fuel_50",
+    "tank",
+    "standards",
+    "noise",
+    "battery"
+   ]
+  },
+  {
+   "url": "https://www.hipowersystems.com/electric-generators/generator-set-56kva-diesel-stationary-standby-hsf/generator-sets-for-stationary-standby-applications/hsd-standby-diesel/7-29-24178/eng.html",
+   "name": "45 kW Diesel Standby Generator HSF-65 M6 Silent | HIPOWER",
+   "rows": 18,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "phases",
+    "voltage",
+    "dimensions",
+    "weight",
+    "frequency",
+    "fuel_100",
+    "fuel_50",
+    "tank",
+    "standards",
+    "noise",
+    "battery"
+   ]
+  },
+  {
+   "url": "https://www.hipowersystems.com/electric-generators/generator-set-643kva-lpg-open-skid-standby-hni/generator-sets-for-stationary-standby-applications/standby-spark-ignited/7-28-20025/eng.html",
+   "name": "514 kW Propane Standby Generator HNI-800 Open Skid | HIPOWER",
+   "rows": 15,
+   "matched": false,
+   "fields": [
+    "power",
+    "phases",
+    "voltage",
+    "dimensions",
+    "weight",
+    "frequency",
+    "standards",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "battery"
+   ]
+  }
+ ],
+ "status": {
+  "200": 87,
+  "403": 3,
+  "404": 50,
+  "500": 4
+ },
+ "refusals": [
+  {
+   "url": "https://www.hipowersystems.com/ranges-generators-diesel-60hz/mobile-diesel-generator-rental-20-1100-kw-hipower/HRJW/27-MTgtMTQtMi0xLTEtOQ==/eng.html",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.hipowersystems.com/ranges-generators-spark-ignited-60hz/commercial-natural-gas-and-propane-standby-generators-hipower/HNI/28-MTUtMjctMy0xLTMtOQ==/eng.html",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.hipowersystems.com/ranges-generators-spark-ignited-60hz/mobile-natural-gas-and-propane-generator-rental-hipower/HRNG/31-MTktMTYtMy0xLTItOQ==/eng.html",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 4,
+ "webNewExamples": [
+  "FUELCONSUMPTION75PRP",
+  "FUELCONSUMPTION50PRP",
+  "FUELCONSUMPTION25PRP",
+  "FUELCONSUMPTION80PRP"
+ ],
+ "maybeLinks": 6,
+ "productFieldPages": {
+  "power": 25,
+  "genset_type": 18,
+  "phases": 23,
+  "voltage": 23,
+  "dimensions": 20,
+  "weight": 20,
+  "frequency": 25,
+  "fuel_100": 9,
+  "fuel_50": 9,
+  "tank": 9,
+  "standards": 6,
+  "noise": 13,
+  "battery": 25,
+  "fuel_75": 7,
+  "overload": 7,
+  "breaker": 7,
+  "current": 5,
+  "made_in": 5
+ },
+ "stopped": true,
+ "minutes": 6,
+ "done": true
+}

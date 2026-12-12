@@ -1,0 +1,56 @@
+{
+ "id": "stephill",
+ "at": "2026-12-12T14:49:53.508Z",
+ "sites": [
+  "https://www.stephill-generators.co.uk/"
+ ],
+ "models": 9,
+ "have": {
+  "model": 9,
+  "power": 9,
+  "frequency": 2
+ },
+ "perSite": [
+  {
+   "site": "https://www.stephill-generators.co.uk/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 0,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0,
+   "home": "HTTP 403"
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "403": 2
+ },
+ "refusals": [
+  {
+   "url": "https://www.stephill-generators.co.uk/",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.stephill-generators.co.uk",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}
