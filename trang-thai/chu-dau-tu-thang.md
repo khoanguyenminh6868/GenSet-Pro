@@ -6,3 +6,4 @@
 - Còn cần quyết: N1 có đọc thêm trang của lookup-orgInfo không (hiện chỉ thử lại, ít yêu cầu nhất); Q1 chủ đầu tư cá nhân (soat-1501); Q3 SANDBOX_WAKE.
 - Báo cáo: nghiem-thu/chu-dau-tu-thang.md (mục "Tiếp quản sau soát"). Thứ tự merge: #1497 trước, #1501 sau (rebase / gộp main, còn 2 chỗ xung đột chữ: `root.GenbidInvestor = {…}` ở investor.js và `sig:` của `INV()` ở index.html, xem soat-1501).
 - Bị chặn: send_message về điều phối bị chặn, báo qua tệp này.
+- VIỆC A XONG (13:2x UTC): #1501 đầu `33fce6d80975a1af0ec8fbfb49c5f40844280c7d`, CI xanh 6/6, đã gộp main (#1514, #1498, sạch). search-extract.js lưu investorCode (bỏ vn; KHÔNG vào sig, test: sig khớp PowerShell, gói cũ không thành "sửa đổi"); bỏ chữ "tháng" còn sót. Giữ: lượt sau Sync chỉ mã chưa có, ≤ 20 phút, không làm mới, không lưu cá nhân. Gói đang mở đã có trong feed (sig không đổi) chỉ nhận investorCode khi gói đổi / gói mới. Đang làm VIỆC B (#1497).
