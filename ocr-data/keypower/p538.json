@@ -1,0 +1,897 @@
+{
+ "id": "p538",
+ "url": "https://www.keypower.com/kpx-c1375s-60hz-1100kw-1375kva-cummins-engine-kta38-g9-diesel-generator_p538.html",
+ "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-C1375S-KTA38-G9.pdf",
+ "pdfBytes": 1894196,
+ "pdfSha256": "19e40267ef87b3f5b810dd72726196b3d2373df488b860ae84e78c432fbb607f",
+ "readAt": "2026-12-12T21:13:00.080Z",
+ "web": {
+  "model": "KPX-C1375S",
+  "prime": "N.A",
+  "standby": "1100/1375",
+  "hz": "60",
+  "fuel": "243",
+  "engine": "KTA38-G9",
+  "ip": "IP23",
+  "title": "KPX-C1375S 60Hz 1100kW 1375kVA cummins engine KTA38-G9 diesel generator Manufacturer,KPX-C1375S 60Hz 1100kW 1375kVA cummins engine KTA38-G9 diesel generator supplier"
+ },
+ "sheet": {
+  "fields": {
+   "type": [
+    null,
+    null
+   ],
+   "length": [
+    null,
+    null
+   ],
+   "width": [
+    null,
+    null
+   ],
+   "height": [
+    null,
+    null
+   ],
+   "weight": [
+    null,
+    null
+   ],
+   "tank": [
+    null,
+    null
+   ],
+   "engine": [
+    null
+   ],
+   "cyl": [
+    null
+   ],
+   "layout": [
+    null
+   ],
+   "cycle": [
+    null
+   ],
+   "asp": [
+    null
+   ],
+   "bore": [
+    null
+   ],
+   "disp": [
+    null
+   ],
+   "compr": [
+    null
+   ],
+   "engPrime": [
+    null
+   ],
+   "engStandby": [
+    null
+   ],
+   "gov": [
+    null
+   ],
+   "oil": [
+    null
+   ],
+   "coolant": [
+    null
+   ],
+   "speedStab": [
+    null
+   ],
+   "exhFlow": [
+    null
+   ],
+   "fuelEsp": [
+    null
+   ],
+   "fuel100": [
+    null
+   ],
+   "vreg": [
+    null
+   ],
+   "insul": [
+    null
+   ],
+   "model": [
+    "KPX-C1375S"
+   ],
+   "power": [
+    "N.A",
+    "1100/1375"
+   ],
+   "rpm": [
+    "1800"
+   ],
+   "volt": [
+    "400"
+   ],
+   "hz": [
+    "60"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    "243"
+   ],
+   "startKw": [
+    null
+   ],
+   "battAh": [
+    "120"
+   ],
+   "battN": [
+    "4"
+   ],
+   "auxV": [
+    null
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "altPf": [
+    "0.8"
+   ]
+  },
+  "bad": {
+   "chargeA": "không thấy nhãn (Generator specifications!)",
+   "type": "mực chạm mép phải của ô (ô bị cắt)",
+   "type#2": "mực chạm mép trái của ô (ô bị cắt)",
+   "length": "mực chạm mép phải của ô (ô bị cắt)",
+   "length#2": "mực chạm mép trái của ô (ô bị cắt)",
+   "width": "mực chạm mép phải của ô (ô bị cắt)",
+   "width#2": "mực chạm mép trái của ô (ô bị cắt)",
+   "height": "mực chạm mép phải của ô (ô bị cắt)",
+   "height#2": "mực chạm mép trái của ô (ô bị cắt)",
+   "weight": "mực chạm mép phải của ô (ô bị cắt)",
+   "weight#2": "mực chạm mép trái của ô (ô bị cắt)",
+   "tank": "mực chạm mép phải của ô (ô bị cắt)",
+   "tank#2": "mực chạm mép trái của ô (ô bị cắt)",
+   "engineMake": "không thấy nhãn (khối không có hàng)",
+   "engine": "không thấy vạch chia cột",
+   "cyl": "không thấy vạch chia cột",
+   "layout": "không thấy vạch chia cột",
+   "cycle": "không thấy vạch chia cột",
+   "asp": "không thấy vạch chia cột",
+   "combustion": "không thấy nhãn (ompression ratio)",
+   "bore": "không thấy vạch chia cột",
+   "disp": "không thấy vạch chia cột",
+   "compr": "không thấy vạch chia cột",
+   "engPrime": "không thấy vạch chia cột",
+   "engStandby": "không thấy vạch chia cột",
+   "ratedOut": "không thấy nhãn (rime power/Speed)",
+   "contRating": "không thấy nhãn (tandby power/Speed)",
+   "gov": "không thấy vạch chia cột",
+   "fuelSys": "không thấy nhãn (ycle)",
+   "coolOpen": "không thấy nhãn (ngine model)",
+   "coolSilent": "không thấy nhãn (isplacement)",
+   "oil": "không thấy vạch chia cột",
+   "coolant": "không thấy vạch chia cột",
+   "coolantPlain": "không thấy nhãn ('olant ratio)",
+   "speedStab": "không thấy vạch chia cột",
+   "start": "không thấy nhãn (art type)",
+   "exhTemp": "không thấy nhãn (haust gas temperature)",
+   "exhFlow": "không thấy vạch chia cột",
+   "backP": "không thấy nhãn (haust gas temperature)",
+   "intake": "không thấy nhãn (ake air flow)",
+   "coolAir": "không thấy nhãn (ake air flow)",
+   "waterFlow": "không thấy nhãn (ake air flow)",
+   "ambLimit": "không thấy nhãn (eed stability (%))",
+   "coolantRatio": "không thấy nhãn ('olant ratio)",
+   "fanKw": "không thấy nhãn (art type)",
+   "coolSysAir": "không thấy nhãn (gine water flow)",
+   "coolDesign": "không thấy nhãn ('olant ratio)",
+   "fuelEsp": "không thấy vạch chia cột",
+   "fuel100": "không thấy vạch chia cột",
+   "fuel75": "không thấy nhãn (nsumption @ 100% load PRP)",
+   "fuel50": "không thấy nhãn (nsumption @ 100% load PRP)",
+   "vadj": "không thấy nhãn (xciter type)",
+   "vreg": "không thấy vạch chia cột",
+   "insul": "không thấy vạch chia cột",
+   "ip": "không thấy nhãn (iulation grade)",
+   "startKw": "không đủ phiếu: \"24v\" \"24V\"",
+   "auxV": "không đủ phiếu: \"35\""
+  },
+  "raw": {
+   "model": [
+    [
+     "KPX-C1375S",
+     "KPX-C1375S",
+     "KPX-C13758",
+     "KPX-C1375S",
+     "KPX-C1375S",
+     "KPX-C1375S"
+    ]
+   ],
+   "power": [
+    [
+     "N.A",
+     "N.A",
+     "N.A",
+     "N.A",
+     "N.A",
+     "N.A"
+    ],
+    [
+     "1100/1375",
+     "1100/1375",
+     "1100/1375",
+     "1100/1375",
+     "1100/1375",
+     "1100/1375"
+    ]
+   ],
+   "rpm": [
+    [
+     "1800",
+     "1800",
+     "1800",
+     "1800",
+     "1800",
+     "1800"
+    ]
+   ],
+   "volt": [
+    [
+     "400",
+     "400",
+     "400",
+     "400",
+     "400",
+     "400"
+    ]
+   ],
+   "hz": [
+    [
+     "60",
+     "60",
+     "60",
+     "60",
+     "60",
+     "60"
+    ]
+   ],
+   "phase": [
+    [
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH"
+    ]
+   ],
+   "pf": [
+    [
+     "0.8",
+     "0.8",
+     "0.8",
+     "0.8",
+     "(0X:]",
+     "0.8"
+    ]
+   ],
+   "fuel": [
+    [
+     "243",
+     "243",
+     "243",
+     "243",
+     "243",
+     "243"
+    ]
+   ],
+   "startKw": [
+    [
+     "24v",
+     "24V",
+     "24v",
+     "24v",
+     "24v",
+     "24v"
+    ]
+   ],
+   "battAh": [
+    [
+     "120",
+     "120",
+     "120",
+     "120",
+     "120",
+     "120"
+    ]
+   ],
+   "battN": [
+    [
+     "4",
+     "4",
+     "4",
+     "4",
+     "4",
+     "4"
+    ]
+   ],
+   "auxV": [
+    [
+     "35",
+     "35",
+     "35",
+     "35",
+     "35",
+     "35"
+    ]
+   ],
+   "excit": [
+    [
+     "Brushless, self-excited",
+     "Brushless, selfexcited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited"
+    ]
+   ],
+   "altPf": [
+    [
+     "0.8",
+     "0.8",
+     "0.8",
+     "0.8",
+     "(0X:]",
+     "0.8"
+    ]
+   ]
+  },
+  "boxes": {
+   "model": [
+    [
+     1,
+     1951,
+     403,
+     2391,
+     597
+    ]
+   ],
+   "power": [
+    [
+     1,
+     1951,
+     739,
+     2147,
+     858
+    ],
+    [
+     1,
+     2154,
+     739,
+     2391,
+     858
+    ]
+   ],
+   "rpm": [
+    [
+     1,
+     1951,
+     869,
+     2391,
+     989
+    ]
+   ],
+   "volt": [
+    [
+     1,
+     1951,
+     1000,
+     2391,
+     1120
+    ]
+   ],
+   "hz": [
+    [
+     1,
+     1951,
+     1131,
+     2391,
+     1251
+    ]
+   ],
+   "phase": [
+    [
+     1,
+     1951,
+     1262,
+     2391,
+     1382
+    ]
+   ],
+   "pf": [
+    [
+     1,
+     1951,
+     1393,
+     2391,
+     1513
+    ]
+   ],
+   "fuel": [
+    [
+     1,
+     1951,
+     1524,
+     2391,
+     1643
+    ]
+   ],
+   "startKw": [
+    [
+     1,
+     1951,
+     1654,
+     2391,
+     1774
+    ]
+   ],
+   "battAh": [
+    [
+     1,
+     1951,
+     1785,
+     2391,
+     1905
+    ]
+   ],
+   "battN": [
+    [
+     1,
+     1951,
+     1916,
+     2391,
+     2036
+    ]
+   ],
+   "auxV": [
+    [
+     1,
+     1951,
+     2047,
+     2391,
+     2167
+    ]
+   ],
+   "type": [
+    [
+     1,
+     1776,
+     2438,
+     2055,
+     2611
+    ],
+    [
+     1,
+     2074,
+     2438,
+     2396,
+     2611
+    ]
+   ],
+   "length": [
+    [
+     1,
+     1826,
+     2618,
+     2036,
+     2701
+    ],
+    [
+     1,
+     2081,
+     2618,
+     2395,
+     2701
+    ]
+   ],
+   "width": [
+    [
+     1,
+     1826,
+     2708,
+     2036,
+     2792
+    ],
+    [
+     1,
+     2081,
+     2708,
+     2395,
+     2792
+    ]
+   ],
+   "height": [
+    [
+     1,
+     1826,
+     2799,
+     2036,
+     2881
+    ],
+    [
+     1,
+     2081,
+     2799,
+     2395,
+     2881
+    ]
+   ],
+   "weight": [
+    [
+     1,
+     1826,
+     2888,
+     2036,
+     2972
+    ],
+    [
+     1,
+     2081,
+     2888,
+     2395,
+     2972
+    ]
+   ],
+   "tank": [
+    [
+     1,
+     1826,
+     2979,
+     2036,
+     3062
+    ],
+    [
+     1,
+     2081,
+     2979,
+     2395,
+     3062
+    ]
+   ],
+   "excit": [
+    [
+     2,
+     748,
+     2649,
+     1209,
+     2723
+    ]
+   ],
+   "altPf": [
+    [
+     2,
+     748,
+     2734,
+     1209,
+     2809
+    ]
+   ]
+  },
+  "facts": {
+   "en12100": {
+    "text": "EN 12100: 2010",
+    "hits": 5
+   },
+   "en8528_13": {
+    "text": "EN ISO 8528-13: 2016",
+    "hits": 3
+   },
+   "en60204": {
+    "text": "EN 60204-1: 2018",
+    "hits": 6
+   },
+   "en61000": {
+    "text": "EN 61000-6-2: 2019",
+    "hits": 6
+   },
+   "md": {
+    "text": "2006/42/CE Machinery safety",
+    "hits": 6
+   },
+   "lvd": {
+    "text": "2014/35/EU Low voltage",
+    "hits": 6
+   },
+   "emc": {
+    "text": "2014/30/EU Electromagnetic compatibility",
+    "hits": 6
+   },
+   "ce": {
+    "text": "Keypower generators are CE certified",
+    "hits": 6
+   },
+   "powerIso": {
+    "text": "Power according to ISO 8528 and ISO 3046",
+    "hits": 4
+   },
+   "overloadPrp": {
+    "text": "Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514",
+    "hits": 5
+   },
+   "refCond": {
+    "text": null,
+    "hits": 0
+   }
+  },
+  "grid": {
+   "0": {
+    "bands": 1,
+    "lines": [
+     0.7853,
+     0.9655
+    ],
+    "left": 0.5161,
+    "right": 0.9665,
+    "labels": [
+     "GENERATOR MODEL"
+    ]
+   },
+   "1": {
+    "bands": 12,
+    "lines": [
+     0.5671,
+     0.7135,
+     0.7853
+    ],
+    "left": 0.5351,
+    "right": 0.9645,
+    "labels": [
+     "Generator specifications!",
+     "Power",
+     "Rated speed",
+     "Available voltages",
+     "Frequency",
+     "Phase",
+     "Power factor",
+     "Fuel cons 100%",
+     "Starting power",
+     "Recommended battery",
+     "Number of batteries",
+     "Auxiliary voltage"
+    ]
+   },
+   "2": {
+    "bands": 1,
+    "lines": [],
+    "left": 0.5161,
+    "right": 0.9665,
+    "labels": [
+     "DIMENSION"
+    ]
+   },
+   "3": {
+    "bands": 5,
+    "lines": [],
+    "left": 0.548,
+    "right": 0.9661,
+    "labels": [
+     "Length (L]",
+     "Width (W)",
+     "Height (H)",
+     "Dry Weight",
+     "Fuel tank"
+    ]
+   },
+   "4": {
+    "bands": 1,
+    "lines": [
+     0.3002
+    ],
+    "left": 0.0391,
+    "right": 0.4879,
+    "labels": []
+   },
+   "5": {
+    "bands": 12,
+    "lines": [
+     0.3002
+    ],
+    "left": 0.0391,
+    "right": 0.4879,
+    "labels": [
+     "ngine model",
+     "lumber of cylinders",
+     "ylinder arrangement",
+     "ycle",
+     "spiration",
+     "ore x Stroke",
+     "isplacement",
+     "ompression ratio",
+     "rime power/Speed",
+     "tandby power/Speed",
+     "peed governor"
+    ]
+   },
+   "6": {
+    "bands": 12,
+    "lines": [
+     0.7853
+    ],
+    "left": 0.5101,
+    "right": 0.9645,
+    "labels": [
+     "tal lubrication system capacity",
+     "olant capacity (with radiator)",
+     "eed stability (%)",
+     "art type",
+     "'olant ratio",
+     "ake air flow",
+     "haust gas flow",
+     "haust gas temperature",
+     "gine water flow",
+     "nsumption @ 100% load ESP",
+     "nsumption @ 100% load PRP"
+    ]
+   },
+   "7": {
+    "bands": 3,
+    "lines": [
+     0.3002
+    ],
+    "left": 0.0391,
+    "right": 0.4879,
+    "labels": [
+     "xciter type",
+     "ower factor"
+    ]
+   },
+   "8": {
+    "bands": 3,
+    "lines": [
+     0.7853
+    ],
+    "left": 0.5101,
+    "right": 0.9645,
+    "labels": [
+     "ltage regulation NL-FL",
+     "iulation grade"
+    ]
+   }
+  }
+ },
+ "judge": {
+  "ok": false,
+  "off": [
+   {
+    "key": "engine",
+    "sheet": null,
+    "web": "KTA38-G9",
+    "why": "không thấy vạch chia cột"
+   }
+  ],
+  "keep": {
+   "model": [
+    "KPX-C1375S"
+   ],
+   "power": [
+    null,
+    "1100/1375"
+   ],
+   "rpm": [
+    "1800"
+   ],
+   "volt": [
+    "400"
+   ],
+   "hz": [
+    "60"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    "243"
+   ],
+   "battAh": [
+    "120"
+   ],
+   "battN": [
+    "4"
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "altPf": [
+    "0.8"
+   ]
+  },
+  "drop": {
+   "chargeA": "không thấy nhãn (Generator specifications!)",
+   "type": "mực chạm mép phải của ô (ô bị cắt)",
+   "type#2": "mực chạm mép trái của ô (ô bị cắt)",
+   "length": "mực chạm mép phải của ô (ô bị cắt)",
+   "length#2": "mực chạm mép trái của ô (ô bị cắt)",
+   "width": "mực chạm mép phải của ô (ô bị cắt)",
+   "width#2": "mực chạm mép trái của ô (ô bị cắt)",
+   "height": "mực chạm mép phải của ô (ô bị cắt)",
+   "height#2": "mực chạm mép trái của ô (ô bị cắt)",
+   "weight": "mực chạm mép phải của ô (ô bị cắt)",
+   "weight#2": "mực chạm mép trái của ô (ô bị cắt)",
+   "tank": "mực chạm mép phải của ô (ô bị cắt)",
+   "tank#2": "mực chạm mép trái của ô (ô bị cắt)",
+   "engineMake": "không thấy nhãn (khối không có hàng)",
+   "engine": "không thấy vạch chia cột",
+   "cyl": "không thấy vạch chia cột",
+   "layout": "không thấy vạch chia cột",
+   "cycle": "không thấy vạch chia cột",
+   "asp": "không thấy vạch chia cột",
+   "combustion": "không thấy nhãn (ompression ratio)",
+   "bore": "không thấy vạch chia cột",
+   "disp": "không thấy vạch chia cột",
+   "compr": "không thấy vạch chia cột",
+   "engPrime": "không thấy vạch chia cột",
+   "engStandby": "không thấy vạch chia cột",
+   "ratedOut": "không thấy nhãn (rime power/Speed)",
+   "contRating": "không thấy nhãn (tandby power/Speed)",
+   "gov": "không thấy vạch chia cột",
+   "fuelSys": "không thấy nhãn (ycle)",
+   "coolOpen": "không thấy nhãn (ngine model)",
+   "coolSilent": "không thấy nhãn (isplacement)",
+   "oil": "không thấy vạch chia cột",
+   "coolant": "không thấy vạch chia cột",
+   "coolantPlain": "không thấy nhãn ('olant ratio)",
+   "speedStab": "không thấy vạch chia cột",
+   "start": "không thấy nhãn (art type)",
+   "exhTemp": "không thấy nhãn (haust gas temperature)",
+   "exhFlow": "không thấy vạch chia cột",
+   "backP": "không thấy nhãn (haust gas temperature)",
+   "intake": "không thấy nhãn (ake air flow)",
+   "coolAir": "không thấy nhãn (ake air flow)",
+   "waterFlow": "không thấy nhãn (ake air flow)",
+   "ambLimit": "không thấy nhãn (eed stability (%))",
+   "coolantRatio": "không thấy nhãn ('olant ratio)",
+   "fanKw": "không thấy nhãn (art type)",
+   "coolSysAir": "không thấy nhãn (gine water flow)",
+   "coolDesign": "không thấy nhãn ('olant ratio)",
+   "fuelEsp": "không thấy vạch chia cột",
+   "fuel100": "không thấy vạch chia cột",
+   "fuel75": "không thấy nhãn (nsumption @ 100% load PRP)",
+   "fuel50": "không thấy nhãn (nsumption @ 100% load PRP)",
+   "vadj": "không thấy nhãn (xciter type)",
+   "vreg": "không thấy vạch chia cột",
+   "insul": "không thấy vạch chia cột",
+   "ip": "không thấy nhãn (iulation grade)",
+   "startKw": "không đủ phiếu: \"24v\" \"24V\"",
+   "auxV": "không đủ phiếu: \"35\"",
+   "power": "tờ ghi \"N.A\": để trống như N/A"
+  },
+  "eye": [],
+  "facts": {
+   "en12100": "EN 12100: 2010",
+   "en8528_13": "EN ISO 8528-13: 2016",
+   "en60204": "EN 60204-1: 2018",
+   "en61000": "EN 61000-6-2: 2019",
+   "md": "2006/42/CE Machinery safety",
+   "lvd": "2014/35/EU Low voltage",
+   "emc": "2014/30/EU Electromagnetic compatibility",
+   "ce": "Keypower generators are CE certified",
+   "powerIso": "Power according to ISO 8528 and ISO 3046",
+   "overloadPrp": "Prime Power (PRP): Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514"
+  },
+  "fromWeb": {
+   "ip": {
+    "value": "IP23",
+    "src": "web: Protection grade"
+   }
+  },
+  "pending": {}
+ }
+}

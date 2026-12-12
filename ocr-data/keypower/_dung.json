@@ -1,0 +1,9 @@
+{
+ "run": "49025885745-1",
+ "stop": [
+  "trường startKw đọc 28 / 43 ô có in (65 %), kỳ vọng 39.3 (91 %), thiếu 11.3 > ngưỡng 10.8 = max(min(25 % ô có in, 50 % kỳ vọng), 3σ) (25 % = 10.8, 50 % kỳ vọng = 19.6, 3σ = 5.4)"
+ ],
+ "review": 472,
+ "broken": [],
+ "note": "Chạm điều kiện dừng: chỉ xoá khi điều phối / Khoa cho chạy tiếp."
+}
