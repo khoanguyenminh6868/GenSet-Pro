@@ -21,7 +21,7 @@
   - N4: 6 / 14 gói sửa, 8 để lại có lý do (bảng D).
   - Soát #1536 N2: `check` / keepFound / Tìm NCC đọc nhóm theo cỡ như `prep` (`meta.json sizing`).
   - Đo `brandSyncOf` trên 2.964 chữ: 13 đổi kết luận + 1 chỉ đổi câu trích, cả 14 đúng. Top 30: 3 lượt đổi, hạng 1 giữ, điểm 0 khác.
-- **Test:** #1525 2.884 (2.882 qua, 2 bỏ qua, 0 lỗi), `verify.mjs` 0 lỗi. #1553 2.883 (2.881 qua, 2 bỏ qua, 0 lỗi); CI web / server xanh, suppliers đang chạy lúc ghi.
+- **Test:** #1525 2.884 (2.882 qua, 2 bỏ qua, 0 lỗi), `verify.mjs` 0 lỗi. #1553 2.883 (2.881 qua, 2 bỏ qua, 0 lỗi); CI suppliers / web / server xanh.
 
 **Câu cần Khoa quyết** (mới; câu cũ đang chờ giữ nguyên)
 1. **PDF hai cột** (IB2400375383, IB2400448320, IB2400367420, IB2400564384, IB2200021336, IB2400496799 BĐK): câu đòi rõ nhưng chữ bị cột chen.
