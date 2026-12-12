@@ -16,7 +16,7 @@
   4.428 dòng), "giữ 14 trang cũ chưa đọc lại, CÒN 149 link chưa đọc (chạm chốt 5000 trang)". Commit 61bd8f6a trên nhánh thử
   `crawl/thu-trinh-cao-1478` (không PR), verify ở nhánh đó 440 bản ghi 0 lỗi. Lần 1 và lần 2 cùng image ubuntu-26.04, khác máy.
 - Test (nhánh đã gộp main): suppliers 2.689 (2.687 pass, 2 skip, 0 fail); bot 229 (228 + 1 skip); web static + shim 33 pass;
-  `verify.mjs` 0 lỗi. CI trên ed99765f: xem `trang-thai/trinh-cao.md`.
+  `verify.mjs` 0 lỗi. CI trên ed99765f XANH: suppliers, web, server, spec-diff.
 - Lệch quy tắc phiên: một lần sửa `config-bot.mjs` / `volvo-penta.mjs` bằng script python (heredoc) thay vì Edit; nội dung đã soát
   lại trong diff (2 dòng + 1 import), các sửa sau đều bằng Edit.
 
