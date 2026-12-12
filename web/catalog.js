@@ -411,7 +411,19 @@
   // genlitec) là hai giá trị, không phải "ghi hai lần". Không ghi mức / cùng mức thì như mọi khoá (dòng đầu thắng / bỏ khi khác số).
   const NEW_RATED = new Set(["exhTemp", "exhFlow", "backPress", "intakeAir"]);
   const ratingWord = (label) => { const p = /\b(?:prime|prp|cop|continuous)\b|主用|常用/i.test(label), s = /\b(?:standby|stand-by|esp|ltp)\b|备用/i.test(label); return p && !s ? "prime" : s && !p ? "standby" : ""; };
-  const dupKey = (k, label) => (NEW_RATED.has(k) ? `${k}|${ratingWord(String(label || ""))}` : k);
+  // Bản trần / bản vỏ (tran-vo-du-hai-ban, Khoa duyệt 12/12/2026): một dòng ghi cả cột bản trần (Open Type) lẫn bản vỏ (Silent /
+  // Canopy…) của CÙNG một trường. Lượt đọc thường giữ một ô (ô bên trái / dòng đầu thắng, hoặc bỏ cả hai khi khác số) và KHÔNG đổi;
+  // fromSupplier đọc lại bảng như vậy ở chế độ `encRead`, nơi khoá trùng = khoá + bản của tiêu đề (`encId`), rồi đưa ô bị bỏ vào
+  // `encSpecs` của bản ghi (`encMerge`). Chỉ bản chuẩn (spec-standard) đọc `encSpecs`; danh mục / Gợi ý cấu hình / bảng chấm đọc
+  // `specs` như cũ. Bản lấy từ CHỮ tiêu đề (`buildOf`, bản sao OPEN / SILENT của `enclosureIn` ở spec-norm.js, test so hai bên);
+  // tiêu đề không nêu bản (hay nêu cả hai) thì không có bản, không đoán.
+  const ENC_KEYS = new Set(["weight", "dims", "tank", "noise"]);
+  const B_OPEN = /\bopen\b|open[\s-]*(type|frame|skid|set)|开架|敞开|开放式/i;
+  const B_SILENT = /silent|soun?d?[\s-]*proof|sound[\s-]*attenuated|canopy|enclosure|enclosed|weather[\s-]*proof|container|静音|箱式|集装箱|防雨/i;
+  const buildOf = (label) => { const s = String(label ?? "").normalize("NFKC").replace(/\s+/g, " ").trim(), o = B_OPEN.test(s), c = B_SILENT.test(s); return o && !c ? "open" : c && !o ? "enclosed" : null; };
+  let encRead = false;
+  const encId = (k, label, b) => (encRead && ENC_KEYS.has(k) ? `${k}|${b || buildOf(label) || ""}` : k);
+  const dupKey = (k, label) => (NEW_RATED.has(k) ? `${k}|${ratingWord(String(label || ""))}` : encId(k, label));
   const SPEC = Object.fromEntries(SPECS.map(([key, scope, vi, , , ok]) => [key, { scope, vi, ok }]));
   // A label the key's pattern takes that names another property of the same thing (L1-B4, 24/11/2026): "Coolant Ratio | 50%
   // ethylene glycol" (aosif n1062 / 1078 / 1088) is the mix of the coolant, not its volume; "Type of lub-oil | KCN 7805 (sulfur
@@ -1857,6 +1869,51 @@
       return false;
     });
   }
+  // The build (open / enclosed) of each title of header line `h` for the second reading `encRead` (tran-vo-du-hai-ban), and the key
+  // of a title that only names a build next to a size / weight title: { b: [build | null], k: [key | null] }, by index of `h`.
+  // - A title's own words (buildOf): "Open Type Weight(kg)", "KG (silent)", "开架款重量".
+  // - "Dimension mm Open Type | Soundproof Type" (kaihua n119, penlucky): a title that is ONLY build words, right of a size / weight
+  //   title of the OTHER build, is that key (`k`).
+  // - One line "Open Type Size | Weight (KG) | Silent Type Size | Weight (KG)": a weight title takes the build of its block (below).
+  // - Two-tier header: the size / weight titles of `h` that name no build ("Dimension | Weight | Dimension | Weight", "L*W*H(mm) |
+  //   weight(kg) | …") get the builds of ANOTHER header line whose cells naming a build stand next to each other ("Open Type | Silent
+  //   Type", "Genset canopy data | Genset open data"), in their order, only when those titles of `h` are next to each other and part
+  //   into exactly as many blocks of the same keys as that line has build cells (block i ↔ build cell i). Two lines giving different
+  //   builds, a title whose own build differs, or any other shape: no build (left "missing enclosure" by spec-norm).
+  const BUILD_ONLY = /^(open|silent|sound\s*-?\s*proof|soundproof|canopy|super\s*silent)(\s*(type|version|set|genset))?$/i;
+  function lineBuilds(lines, h) {
+    const b = h.map(buildOf), k = h.map(() => null), tidy = (x) => String(x ?? "").normalize("NFKC").replace(/\s+/g, " ").trim();
+    h.forEach((x, j) => {
+      const kl = j ? specKey(h[j - 1]) : null;
+      if (j && !specKey(x) && BUILD_ONLY.test(tidy(x)) && ENC_KEYS.has(kl) && b[j] && b[j - 1] && b[j - 1] !== b[j]) k[j] = kl;
+    });
+    const keyAt = (j) => { const x = specKey(h[j]) || k[j]; return ENC_KEYS.has(x) ? x : null; };
+    const F = h.map((x, j) => (keyAt(j) ? j : -1)).filter((j) => j >= 0);
+    if (F.length < 2 || F.every((j) => b[j]) || F.some((j, n) => n && j !== F[n - 1] + 1)) return { b, k };
+    // One line: "Open Type Size (mm) | Weight (KG) | Silent Type Size (mm) | Weight (KG)" (weiman, jinlongteng, keliang): blocks of
+    // the same keys, each block naming exactly one build in its own titles, all blocks different → every title of a block has it.
+    for (let kk = 1; kk <= F.length / 2; kk++) {
+      if (F.length % kk) continue;
+      const first = F.slice(0, kk).map(keyAt), m = F.length / kk;
+      if (new Set(first).size !== kk || F.some((j, n) => keyAt(j) !== first[n % kk])) continue;
+      const own = [...Array(m)].map((_, i) => [...new Set(F.slice(i * kk, i * kk + kk).map((j) => b[j]).filter(Boolean))]);
+      if (own.some((x) => x.length !== 1) || new Set(own.map((x) => x[0])).size !== m) continue;
+      F.forEach((j, n) => (b[j] = own[Math.floor(n / kk)][0]));
+      return { b, k };
+    }
+    const picks = [];
+    for (const E of lines) {
+      const eb = E.map(buildOf), ec = eb.map((x, i) => (x ? i : -1)).filter((i) => i >= 0), m = ec.length;
+      if (m < 2 || ec.some((i, n) => n && i !== ec[n - 1] + 1) || new Set(ec.map((i) => eb[i])).size < 2 || ec.some((i) => specKey(E[i])) || F.length % m) continue;
+      const kk = F.length / m, first = F.slice(0, kk).map(keyAt);
+      if (new Set(first).size !== kk || F.some((j, n) => keyAt(j) !== first[n % kk])) continue;
+      const got = F.map((j, n) => eb[ec[Math.floor(n / kk)]]);
+      if (F.some((j, n) => b[j] && b[j] !== got[n])) continue;
+      picks.push(got);
+    }
+    if (picks.length && picks.every((p) => p.join() === picks[0].join())) F.forEach((j, n) => (b[j] = picks[0][n]));
+    return { b, k };
+  }
   const rowSpecs = (t, cells, at = {}) => notOutput(rowSpecs0(t, cells, at), at, cells);
   function rowSpecs0(t, cells, at = {}) {
     const hs = (t.header || []).map(cellsOf);
@@ -1864,9 +1921,9 @@
     // The figures of titles laid over cells from `shift`; null when one value has the wrong shape (the row does not
     // line up with these titles, so none of it is used).
     const lined = (titles, units, shift, kW) => {
-      const out = [];
+      const out = [], lb = encRead ? lineBuilds(hs, titles) : null;
       for (let i = 0; i < titles.length; i++) {
-        const ttl = titles[i], label = units[i] ? `${ttl} (${units[i]})` : ttl, key = specKey(ttl), val = specVal(cells[i + shift]);
+        const ttl = titles[i], label = units[i] ? `${ttl} (${units[i]})` : ttl, key = specKey(ttl) || lb?.k[i], val = specVal(cells[i + shift]);
         // The engine's (alternator's) title over another cell: a title spans two cells, the row does not line up.
         if ((at.ei >= 0 && engTitle(ttl) && i + shift !== at.ei) || (at.ai >= 0 && altTitle(ttl) && i + shift !== at.ai)) return null;
         if (!key || !val) continue;
@@ -1879,7 +1936,8 @@
         // Two engine power columns, one standby and one not ("额定功率/转速 | 备用功率/转速", dcec; nenjo "Engine prime
         // power | Engine standby power"): both, each with its title. Other keys: the first column.
         const sb = (l) => /standby|stand-by|\besp\b|备用/i.test(l);
-        if (!out.some((x) => x.key === key && !(key === "engPower" && sb(x.label) !== sb(label)))) out.push({ key, label, value: val });
+        const b = lb?.b[i] || null;
+        if (!out.some((x) => x.key === key && encId(x.key, x.label, x.build) === encId(key, label, b) && !(key === "engPower" && sb(x.label) !== sb(label)))) out.push({ key, label, value: val, ...(b ? { build: b } : {}) });
       }
       return out;
     };
@@ -2010,7 +2068,7 @@
     const engT = engTitle, altT = altTitle;
     const got = new Map(), bad = new Set(), reads = [], pastReads = [];
     for (const h of hs) {
-      const starts = [], named = h.some((x) => engT(x) || altT(x));
+      const starts = [], named = h.some((x) => engT(x) || altT(x)), lb = encRead ? lineBuilds(hs, h) : null;
       h.forEach((x, j) => {
         // "Engine | Modle" (sr-genset): the title is over the brand cell and the model has the next title; the model's cell
         // is at the next title, so the title and the cell do not line up: no walk from here (thà thiếu còn hơn đọc sai;
@@ -2038,7 +2096,7 @@
           // A line that names neither ("| Model | Cylinder No. | ... | Brushless") may lay a title that is no figure over them.
           if ((c === ei && !engT(x)) || (c === ai && !altT(x))) { if (named || specKey(x) || POWER_TITLE.test(x) ||/^\s*l\s*[x×*]\s*l?\s*w\s*[x×*]\s*h/i.test(x)) break; }
           if (c === ei || c === ai) { anchored = true; continue; }
-          const key = specKey(x), val = key && specVal(cells[c]);
+          const key = specKey(x) || lb?.k[j], val = key && specVal(cells[c]);
           // Bore and stroke in two columns ("| 缸径 | 行程", "| BORE (mm) | STROKE (mm)"; boreStroke): one figure, kept at the bore's
           // cell, met from either side. The walk steps over the partner cell (the next one on its way) and goes on (duong-kinh-hanh-
           // trinh-2, Khoa 01/12/2026 "sửa đọc cho đầy đủ"): the columns past the pair are read as any other column.
@@ -2067,10 +2125,12 @@
           if (!key && d === 1 && c0 === 0 && cells.length > h.length && POWER_TITLE.test(x) && !/电流|current|amp|\(A\)/i.test(x)) { if (!onePair(cells[c], cells[c + 1])) { miss = true; if (!power && ++lost >= 2 && cut == null) cut = mine.length; } else { if (!skips++) keep = mine.length; c++; } }
           if (!val) continue;
           if (!specFits(key, val) || !likely(key, val, kW)) { if (softKey(key, x)) continue; wordStop = !/\d/.test(String(cells[c] ?? "")); break; }
-          // Two columns of one kind (open and silent size, weight): the one further left.
-          const same = mine.findIndex((m) => m.key === key);
-          if (same >= 0) { if (c < mine[same].c && (past || !mine[same].past)) mine[same] = { key, label: x, value: val, c, ...(past ? { past } : {}) }; }
-          else mine.push({ key, label: x, value: val, c, ...(past ? { past } : {}) });
+          // Two columns of one kind (open and silent size, weight): the one further left. In the second reading (encRead) a size /
+          // weight of each build is a key of its own (`kid`, real key in `rkey`): every check below (two walks, one cell) is per build.
+          const b = lb?.b[j] || null, kid = encId(key, x, b), more = kid !== key ? { rkey: key, ...(b ? { build: b } : {}) } : {};
+          const same = mine.findIndex((m) => m.key === kid);
+          if (same >= 0) { if (c < mine[same].c && (past || !mine[same].past)) mine[same] = { key: kid, label: x, value: val, c, ...(past ? { past } : {}), ...more }; }
+          else mine.push({ key: kid, label: x, value: val, c, ...(past ? { past } : {}), ...more });
         }
         // Every power title of the line must cover such a pair: a row where one was not read (yingtai-jiangsu
         // "64 | 75 | 88 | 88", "330 | 375 | 380 | 475") is still a cell off after it, so nothing past the first pair
@@ -2105,13 +2165,16 @@
       const rs = reads.filter((r) => r.key === k), anchored = rs.filter((r) => !r.edge), cs = new Set(anchored.map((r) => r.c));
       if (anchored.length >= 2 && cs.size === 1) { got.set(k, anchored[0]); bad.delete(k); }
     }
+    // Second reading (encRead): a size / weight read with no build at the cell another walk read with its build (a header line that
+    // names no build over the same column) is that read, not a second title over the cell.
+    if (encRead) for (const [k, m] of [...got]) if (k.endsWith("|") && [...got.values()].some((o) => o !== m && o.c === m.c && o.key.startsWith(k) && !bad.has(o.key))) got.delete(k);
     const at = new Map();
     for (const m of [...got.values()].filter((m) => !bad.has(m.key))) { const k = at.get(m.c); if (k && k !== m.key) { bad.add(k); bad.add(m.key); } else at.set(m.c, m.key); }
     // Reads past a bore × stroke pair: a key no other walk read (nor dropped), one cell for all such reads, a cell no read above uses.
     const pastAt = new Map();
     for (const m of pastReads) { if (got.has(m.key) || bad.has(m.key)) continue; const p = pastAt.get(m.key); if (!p) pastAt.set(m.key, m); else if (p.c !== m.c) p.off = true; }
     for (const [k, m] of pastAt) if (!m.off && !at.has(m.c) && ![...pastAt.values()].some((o) => o !== m && o.c === m.c)) got.set(k, m);
-    return [...got.values()].filter((m) => !bad.has(m.key)).map(({ key, label, value, joinedCells, comboCyl }) => ({ key, label, value, ...(joinedCells ? { joinedCells } : {}), ...(comboCyl ? { comboCyl } : {}) }));
+    return [...got.values()].filter((m) => !bad.has(m.key)).map(({ key, rkey, build, label, value, joinedCells, comboCyl }) => ({ key: rkey || key, label, value, ...(build ? { build } : {}), ...(joinedCells ? { joinedCells } : {}), ...(comboCyl ? { comboCyl } : {}) }));
   }
 
   function addMake(list, name, via) { if (name && !list.some((m) => m.name === name)) list.push({ name, via }); }
@@ -2121,7 +2184,71 @@
   // notes (optional array): what this reading left out on purpose, { supplierId, n, table, title, row, reason, detail }
   // (chat-luong-3, Khoa 18/11/2026: a layout the code does not understand is left out AND listed, "thà thiếu còn hơn
   // sai"). unread() below adds the tables that gave no record at all.
+  // A supplier with a table naming both builds (header or rows: B_OPEN and B_SILENT) is read a second time with `encRead` (tran-vo-
+  // du-hai-ban): the records and their `specs` are those of the first reading, byte for byte; `encSpecs` holds what the second reading
+  // adds for weight / size / tank / noise (encExtra). No notes from the second reading (they would be written twice).
+  // The whole supplier is read again, not only those tables: a table may get its header lines at reading time (HEADER_LINES, jet-power
+  // n111: "Open type | Soundproof type" is not in the saved header), and rows of other tables merge into it (mergeRepeats).
   function fromSupplier(s, notes) {
+    const out = readSupplier(s, notes), added = HEADER_LINES.filter((h) => h.supplierId === s.id).flatMap((h) => h.add || []);
+    if (!(s.specTables || []).some((t) => { const x = [...added, ...(t.header || []), ...(t.rows || [])].join("\n"); return B_OPEN.test(x) && B_SILENT.test(x); })) return out;
+    let two;
+    encRead = true;
+    try { two = readSupplier(s); } finally { encRead = false; }
+    return encMerge(out, two);
+  }
+  // Records of the two readings paired by where they come from (table, row, kind, model, set, column, line); a record of the first
+  // reading with no partner is kept as it is.
+  function encMerge(out, two) {
+    const idOf = (o) => JSON.stringify([o.n, o.table, o.row, o.kind, o.model, o.genset, o.column ?? null, o.line ?? null]);
+    const pool = new Map();
+    for (const o of two) { const k = idOf(o); if (!pool.has(k)) pool.set(k, []); pool.get(k).push(o); }
+    return out.map((o) => {
+      const q = pool.get(idOf(o))?.shift(), enc = q ? encExtra(o.specs || [], q.specs || []) : [];
+      const span = enc.some((x) => x.key === "dims") ? [] : encSpan(o);
+      return enc.length || span.length ? { ...o, encSpecs: [...enc, ...span] } : o;
+    });
+  }
+  // A size title over a line of build cells ("| … | Dimension | Download" over "| Prime Power | Standby Power | OPEN | SILENT",
+  // excel-power; bobig "Size" over "Open type (MM) | sounproof type (MM)"): the header does not say which cells the title covers,
+  // so the row says it: the size the first reading kept (its only size, a title naming no build, the only size title of the header)
+  // is the first of exactly m cells in a row that are each a size (specFits; the cells before and after are not), m = the number of
+  // build cells, next to each other, on one other header line naming no key. Then the i-th cell has the i-th build.
+  function encSpan(o) {
+    const D = (o.specs || []).filter((x) => x.key === "dims");
+    if (D.length !== 1 || buildOf(D[0].label) || !o.line) return [];
+    const hs = (o.header || []).map(cellsOf), titles = hs.flat().filter((x) => specKey(x) === "dims");
+    if (titles.length !== 1 || titles[0] !== D[0].label) return [];
+    const lines = hs.map((E) => { const eb = E.map(buildOf), ec = eb.map((x, i) => (x ? i : -1)).filter((i) => i >= 0); return ec.length >= 2 && ec.every((i, n) => !n || i === ec[n - 1] + 1) && new Set(ec.map((i) => eb[i])).size === ec.length && !ec.some((i) => specKey(E[i])) ? ec.map((i) => eb[i]) : null; }).filter(Boolean);
+    if (lines.length !== 1) return [];
+    const bs = lines[0], m = bs.length, cells = cellsOf(o.line), fits = (c) => { const v = c == null ? null : specVal(c); return !!v && specFits("dims", v); };
+    const at = cells.map((c, i) => (specVal(c) === D[0].value ? i : -1)).filter((i) => i >= 0);
+    if (at.length !== 1) return [];
+    const i0 = at[0];
+    if (fits(cells[i0 - 1]) || fits(cells[i0 + m]) || [...Array(m)].some((_, i) => !fits(cells[i0 + i]))) return [];
+    return bs.map((b, i) => (i ? { key: "dims", label: D[0].label, value: specVal(cells[i0 + i]), build: b } : { ...D[0], build: b, same: true }));
+  }
+  // Per key of ENC_KEYS: the second reading must keep every value of the first (same label, same cell text) and give each value a
+  // build of its own, all different (one open, one enclosed); else nothing for that key. Then: each value the first reading did not
+  // keep → `{ ...spec, build }`; a value it kept whose title names no build but the header lines do (two-tier, lineBuilds) →
+  // `{ ...spec, build, same: true }` (the same value, its build). A key with one value whose title names its build itself: nothing.
+  function encExtra(old, two) {
+    const out = [], eq = (a, b) => a.key === b.key && a.label === b.label && a.value === b.value;
+    for (const k of ENC_KEYS) {
+      const O = old.filter((x) => x.key === k), E = two.filter((x) => x.key === k);
+      if (E.length < 2 && !E.some((x) => x.build && !buildOf(x.label))) continue;
+      if (!O.every((x) => E.some((y) => eq(x, y)))) continue;
+      const bs = E.map((x) => x.build || buildOf(x.label));
+      if (bs.some((b) => !b) || new Set(bs).size !== bs.length) continue;
+      E.forEach((x, i) => {
+        const o = O.find((y) => eq(x, y));
+        if (!o) out.push({ ...x, build: bs[i] });
+        else if (!buildOf(o.label)) out.push({ ...x, build: bs[i], same: true });
+      });
+    }
+    return out;
+  }
+  function readSupplier(s, notes) {
     const out = [];
     if (s.role === "controller_maker") return out;
     const note = notes ? (t, ti, row, reason, detail) => notes.push({ supplierId: s.id, n: t.n, table: ti, title: String(t.title || ""), row, reason, detail: detail == null ? null : String(detail).slice(0, 200) }) : () => {};
