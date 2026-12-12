@@ -483,3 +483,5 @@ Phiên đang chạy khác:
 - 12/12/2026: #1491 sửa nhãn gió / khí nạp, MERGED 38e9d171 (nghiem-thu/soat-1491.md).
 - 12/12/2026: #1493 dữ liệu Keypower 970 trang máy, MERGED 980c1e91 (nghiem-thu/soat-1493.md).
 - 12/12/2026: #1514 nút Thông số chỉ còn icon cạnh nút Sync, tab Tổ máy đứng đầu, MERGED.
+- 12/12/2026: #1498 bản chuẩn giữ đủ bản trần và bản vỏ, MERGED b841e381 (nghiem-thu/soat-1498.md).
+- 12/12/2026: màn đăng nhập trống khi chưa có body, sửa ở #1509 (phiên khác của Khoa), MERGED 6a64c12e.
