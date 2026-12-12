@@ -33,7 +33,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 
 Chờ Khoa / chờ ngày:
 - Câu đang chờ Khoa (12/12 tối): (a) bỏ trống công suất sai do trang NCC: Elitech dòng EPS…SDA-3 (~40–45 model), Keypower KP-B600P / KPX-F63P / KPX-H344P / KPX-W3750P, Depco DPK-DB-44 / DPK-DM-275 (giữ model); (b) phiên quét khối lượng / kích thước / tiêu hao / tần số mọi NCC (chỉ đọc); (c) chạy bù quét trang 12–40 lịch sử thầu bằng `--full` (bị bộ kiểm quyền chặn, Khoa phải cho phép); (d) Gợi ý đọc luật cấm OEM / đồng bộ bộ phận: IB2400367420, IB2400229394 đang xếp Welland hạng 1 trái HSMT (nghiem-thu/soat-1510-1512.md); (e) việc riêng: hipower đọc scfm, teksan bảng dọc (nghiem-thu/kachai-gio-ket.md).
-- Quét công suất 33.651 model / 440 NCC (12/12): ngoài Welland không NCC nào sai cả loạt do bộ đọc; ca chưa chắc: hosem A-P226H, pauway PWY60-60, kaihua HC-65GF-60, huayuan HY20MC, kingway YC6C935N-D30.
+- Quét công suất 33.651 model / 440 NCC (12/12): Welland sai do bộ đọc (đã sửa); ĐÍNH CHÍNH 20:45: còn lỗi khoá tổ máy bỏ dấu chấm, gộp nhầm hai máy thành một (nghiem-thu/to-may-gop-nham-dau-cham.md), chờ Khoa cho sửa (f); ca chưa chắc: hosem A-P226H, pauway PWY60-60, kaihua HC-65GF-60, huayuan HY20MC, kingway YC6C935N-D30.
 - Gợi ý lại IB2600603983, IB2600601829, IB2600620458: Khoa 09/12 "khoan, hết hạn mức", chờ Khoa báo. Lệnh: `node "C:\Projects\GenSet Pro\genbid-work\goi-y-lai\cfgreq.mjs" post IB2600603983 IB2600601829 IB2600620458`.
 - Sau 14/12 16:11: agy lô 5 (còn 2.130 dòng, 330 xong): `Invoke-AgyRetry.ps1 -Dir "C:\Projects\GenSet Pro\genbid-work\agy\datasheet-lo5" -MaxRuns 1000 -Validate -RunMinutes 30`. 12/12 thử: câu ngắn trả lời nhưng chạy thật 429 ngay.
 - Khoa tự áp SQL R024 (mô tả #1443) nếu chưa.
