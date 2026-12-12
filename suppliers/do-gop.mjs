@@ -147,9 +147,10 @@ for (let gi = 0; gi < hist.length; gi++) {
     if (done.has(id)) { out[`${key}#${ri}`] = done.get(id); skipped++; return; }
     let val;
     try {
-      const hints0 = B.hintsOf(text, "", rn.sizing), auto = B.originOfHsmt(text), origin = auto?.origin || "all", sync = BP.brandSyncOf(text);
-      const partsOnly = B.partsOnlyOf(origin, text), brand = auto?.basis === "brand" && !partsOnly;
-      const { cat, facts } = catFor(origin, sync, partsOnly, brand, B.gensetOriginOf ? B.gensetOriginOf(origin, text) : origin);
+      // The group of this run's size, as prep (originOfHsmt `sizing`); a code without the parameter ignores it.
+      const hints0 = B.hintsOf(text, "", rn.sizing), auto = B.originOfHsmt(text, rn.sizing), origin = auto?.origin || "all", sync = BP.brandSyncOf(text);
+      const partsOnly = B.partsOnlyOf(origin, text, rn.sizing), brand = auto?.basis === "brand" && !partsOnly;
+      const { cat, facts } = catFor(origin, sync, partsOnly, brand, B.gensetOriginOf ? B.gensetOriginOf(origin, text, rn.sizing) : origin);
       const R = B.candidates(cat, rn.cap, hints0, { suppliers: sups, origin, cn, sync, facts, ...(blocked ? { blocked } : {}), ...(stdMap ? { std: stdMap } : {}) });
       val = {
         top: R.top.map(rowKey), topScore: R.top.map((r) => r.score), all: R.all.map((r) => [rowKey(r), r.score]),
