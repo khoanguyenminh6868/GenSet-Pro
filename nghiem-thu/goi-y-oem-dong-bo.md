@@ -17,7 +17,7 @@ xếp sau mọi dòng khác, KHÔNG loại (danh sách không rỗng, ghi rõ tr
 - Ca thật: IB2400367420 welland ×3 → lister-petter LP625 (cần xác nhận); IB2400229394 welland → lister-petter LP1258 (welland hạng 3, trái câu);
   IB2300188511 fdk-energy → ade-power QSK78 + Stamford + PowerCommand (3 bộ phận họ Cummins, NCC phân phối: cần xác nhận); IB2600395994
   energy-gruppi (Perkins + ECO43) → fg-wilson 4006-23TAG3A.
-- Test: `node --test suppliers/*.test.mjs` 2.765 đạt / 0 lỗi (27308b72), sau gộp main 2.793 đạt / 0 lỗi (f3fdfdb5); `verify.mjs` 0 lỗi; test mới đỏ trên main. CI: xem trang-thai.
+- Test: `node --test suppliers/*.test.mjs` 2.765 đạt / 0 lỗi (27308b72), sau gộp main 2.793 đạt / 0 lỗi (f3fdfdb5); `verify.mjs` 0 lỗi; test mới đỏ trên main. CI suppliers XANH trên f3fdfdb5.
 
 **Câu cần Khoa quyết**
 1. `brandSyncOf` đọc SAI 13 / DƯ 5 / NGHI 9 trong 113 gói đổi (bảng A của `.tsv`): câu vỏ cách âm, câu một bộ phận ghép dòng kề, "một trong bốn
