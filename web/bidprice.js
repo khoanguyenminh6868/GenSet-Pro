@@ -59,7 +59,10 @@
   const SET_HEAD = /^[\s\-–+*•.]*(?:(?:\d{1,2}|[ivx]{1,4})\s*[.)/]\s*)?(?:(?:cung\s*cấp|mua(?:\s*sắm)?|trang\s*bị|đầu\s*tư)(?:\s*(?:và|,|&|\+|:|lắp|đặt|mới))*\s*)?(?:\d{1,3}\s+)?(?:hệ\s*thống\s+)?(?:(?:tổ\s*hợp|tổ|bộ|cụm)\s+)?(?:máy\s*(?:nổ\s*)?phát|mp[đd]|diesel\s*generator|generator|genset)/iu;
   const NO_RE = /máy\s*nổ\s*phát\s*điện/iu;
   const SET_PART = /^(?:(?!bao\s*gồm)[^:]){0,80}:\s*(?:cung\s*cấp\s+)?(?:(?:hệ\s*thống\s+)?tiêu\s*âm|tủ|cáp|dây|cu\/|thang|máng|ống|bồn|van|phin|lọc|dầu|dung\s*dịch|bo\s*mạch|bộ\s*nạp|vòng\s*bi|ắc\s*quy|giá\s*đỡ|vật\s*tư|phụ\s*kiện)/iu;
-  const SET_UNIT = /^(?:|bộ|máy|tổ(?:\s*(?:máy|hợp))?(?:\s*\(bộ\))?|th|chiếc|cái|hệ(?:\s*thống)?|ht|set|unit)$/iu;
+  // One set word, or several joined by "/" ("Cái/ tổ hợp"), each may say "(bộ)" / "(trọn bộ)" / "(trọn gói)" ("máy (trọn gói)");
+  // "trọn bộ" alone is a set (soát #1421 N1). "gói" alone is not (a package of services).
+  const SET_WORD = String.raw`(?:trọn\s*bộ|bộ|máy|tổ(?:\s*(?:máy|hợp))?|th|chiếc|cái|hệ(?:\s*thống)?|ht|set|unit)(?:\s*\(\s*(?:bộ|trọn\s*(?:bộ|gói))\s*\))?`;
+  const SET_UNIT = new RegExp(String.raw`^(?:|${SET_WORD}(?:\s*\/\s*${SET_WORD})*)$`, "iu");
   const inSets = (g) => SET_UNIT.test(String(g.unit || "").normalize("NFC").trim());
   const isSetItself = (g) => {
     const n = String(g.name || "").normalize("NFC");

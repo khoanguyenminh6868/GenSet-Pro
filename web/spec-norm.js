@@ -294,6 +294,8 @@
     // Không có luật này thì chữ "in3" của nhãn thắng: "9.3" bị đổi như 9,3 in³. Ô "9.3 (567.5)" lấy số đầu, không quy đổi.
     if (/(?<![a-z])(?:l|lit(?:re|er)s?)\s*\(\s*(?:cu\.?\s*in\.?|in\s*3)\s*\)/i.test(L) && !/in3|cu\.?\s*in|cc|cm3|ml/i.test(V)) {
       const two = V.trim().match(/^(\d{1,3}(?:\.\d+)?)\s*(?:\(\s*\d{2,5}(?:\.\d+)?\s*\))?$/);
+      // Số trơ ≥ 100 không ngoặc (soát #1389 K3): có thể là số inch khối ghi một mình ("567.5"), không biết đơn vị nào → missing unit.
+      if (two && !V.includes("(") && Number(two[1]) >= 100) { r.unit = null; r.num = Number(two[1]); return miss(r, "unit"); }
       if (two) { r.unit = "L"; r.num = Number(two[1]); return r; }
     }
     // "cm³" / "in³" thành "cm3" / "in3" sau NFKC: số mũ 3 không phải số thứ hai của ô (S8-1; 0 ô như vậy trong cn/ 22/11/2026).
