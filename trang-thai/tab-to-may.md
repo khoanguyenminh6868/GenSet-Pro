@@ -6,4 +6,4 @@
 - C: bản chuẩn 9.870 doc y gốc ngoài trường mới; genset.voltage_adjust_range 0 → 2 model. Gợi ý cấu hình không đổi (catalog.js không đụng).
 - Báo cáo: nghiem-thu/tab-to-may.md (+ .tsv, ảnh nghiem-thu/tab-to-may/*.png).
 - Chờ Khoa: 5 câu đầu báo cáo (vị trí tab, shanhua 电压整定范围, bảng dải chỉnh không đọc, kiểm `via` sau deploy, luật spec-value cho trường mới).
-- Khi #1484 merge: gộp main vào `claude/tab-to-may` cho diff chỉ còn phần này. Không việc bị chặn.
+- 2026-12-12 10:10Z: #1484 đã merge (5b6b4578); đã gộp main vào nhánh (gỡ xung đột spec-fields.json / suppliers/CLAUDE.md, giữ cả hai phần), đầu nhánh mới 9267997b, diff chỉ còn phần tab-to-may. Không việc bị chặn.
