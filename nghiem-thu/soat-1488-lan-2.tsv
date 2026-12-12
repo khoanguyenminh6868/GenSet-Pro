@@ -1,0 +1,72 @@
+### A. So toàn bộ 792 chủ đầu tư x 13 số (PR 9ab7ae73 ↔ tính riêng)
+so	so_o	lech
+n	792	0
+open	792	0
+sum	792	0
+nPriced	792	0
+last	792	0
+lotsB	792	0
+avgNb	792	0
+people	792	0
+ownJoined	792	0
+ownWon	792	0
+outs	792	0
+nRatio	792	89
+medRatio	792	15
+(ratio lệch do luật loại phần khác nhau: PR danh sách trắng dòng hàng; người soát danh sách đen từ khoá)
+
+### B. 30 phần ngẫu nhiên có đ/kVA
+gói	phần	giá trúng	PR đ/kVA	kVA	máy	dòng hàng
+IB2300065310	0	6555000000	3277500	2000	1	1x Máy phát điện công suất 2000kVA – 0,4kV
+IB2300188511	0	17204400000	6881760	2500	1	1x Máy phát điện Diesel 2500kVA-6,6kV (gồm téc d
+IB2400265303	0	4553280000	15755294	8.5	34	34x Máy phát điện diesel 8.5KVA – 1 pha (bao gồm  ; 34x Bộ chuyển đổi nguồn tự động ATS- 65A ; 34x Dịch vụ liên quan (chi phí bốc xếp, vận chuyể
+IB2200101576	0	2441450000	4882900	500	1	1x Máy phát điện 500kVA
+IB2300274793	0	4169880000	2194674	550	5	2x Máy phát điện 250KVA ; 1x Máy phát điện 400KVA ; 2x Máy phát điện 500KVA
+IB2400061965	0	15217631088	4449600	30	114	114x Tổ máy phát điện dầu 30kVA giao tại kho khu v
+IB2300127113	0	1188000000	3394286	385	1	1x Máy phát điện 350kVA ; 1x Tủ ATS (Công suất làm việc 400kVA)
+IB2300275509	0	1860417100	7441668	250	1	1x Máy phát điện 250kVA
+IB2300087393	0	1782000000	4455000	400	1	1x Máy phát điện 400 KVA
+IB2300163844	0	682074000	7256106	33	9	1x Máy phát điện công suất 30KVA ; 8x Máy phát điện công suất 8KVA
+IB2600225281	0	3357720000	13990500	12	20	20x Máy phát điện 12KVA-1 pha, máy có vỏ cách âm ; 20x Bộ chuyển đổi nguồn ATS có công suất ≥ 100A
+IB2400255232	1	8818907058	4026898	30	73	73x Máy phát điện dầu 30kVA
+IB2400356423	0	187400000	11712500	16	1	1x Máy phát điện chạy dầu 16KVA
+IB2300249535	0	134500000	5380000	5	5	5x Máy phát điện 5KVA (chạy xăng)
+IB2400257900	0	758899800	4216110	180	1	1x Tổ máy phát điện 180KVA bao gồm tủ ATS
+IB2300284871	0	349920000	4998857	35	2	2x Máy phát điện chạy Diesel-3pha, công suất liê
+IB2400144224	0	8359902000	13144500	12	53	53x Máy phát điện 12KVA/1 pha ; 53x Bộ chuyển đổi nguồn ATS 100A/1 pha
+IB2500198459	0	3372116000	12773167	16.499999999999996	22	22x Máy phát điện 12 KVA bao gồm vận chuyển, lắp  ; 22x ATS 1 pha
+IB2400493077	0	497690000	6221125	88	1	1x Máy phát điện 3 pha công suất 80kVA, chạy dầu
+IB2400237184	0	1190000000	2598253	405	2	1x Máy phát điện 405KVA ; 1x Máy phát điện 53KVA
+IB2500159012	0	1386000000	2772000	500	1	1x Tổ máy phát điện 500KVA (Bao gồm: Động cơ, đầ
+IB2600064878	0	155908022400	7441200	12	1746	1746x Máy phát điện dầu 12kVA
+IB2500498271	0	1422900000	9486000	15	10	10x Máy phát điện 15 KVA, 3pha, chạy dầu Diesel
+IB2400482562	0	550962000	11019240	23	2	2x Máy phát điện 25KVA, 3 pha, chạy dầu
+IB2300015080	0	13960000000	5584000	2500	1	1x Hệ thống máy phát điện động cơ diesel ; 1x Tủ điện DB - GEN CS 4000A ; 1x Toàn bộ vật tư, phụ kiện thi công lắp đặt hệ 
+IB2500536474	0	5302800000	10605600	12.5	40	40x Máy phát điện 12.5KVA-1pha ; 40x Tủ ATS 1P-100A ; 40x Vận chuyển, lắp đặt, cung cấp các vật tư lắp 
+IB2300013484	0	6779969293	4519980	1675	1	1x Cung cấp máy phát điện công suất cơ bản (Prim ; 1x Cung cấp tủ đầu cực ; 10.95x Lắp đặt máy phát điện công suất liên tục 1500 ; 1x Lắp đặt tủ đầu cực
+IB2400497572	0	1148364000	13671000	13.2	7	7x Máy phát điện 12 KVA ; 7x Bộ chuyển đổi nguồn ATS có công suất ≥ 85A
+IB2400275648	2	834840000	6957000	60	2	2x Máy phát điện 60 KVA, chạy dầu 3 pha (Kèm the
+IB2500464050	0	2050000000	2733333	750	1	1x Máy phát điện
+### C. Phần bị bỏ vì hàng khác nhưng có thể là phụ kiện (22 theo luật riêng, ~15 sau khi bỏ chữ khớp nhầm)
+  IB2200006257 | 0 | UPS có công suất ≥ 10KVA/9 KW 1 pha điện áp 2 ; UPS có công suất ≥ 10KVA/9 KW 1 pha điện áp 2 ; UPS có công suất ≥10KVA/9 KW 1 pha điện áp 22
+  IB2600483082 | 0 | ' - Vật tư, thiết bị kèm theo gồm: + Vỏ chống
+  IB2200093803 | 0 | Phao báo mức dầu
+  IB2400437203 | 0 | Khí Hydro Độ tinh khiết: ≥99,999 %; Hàm lượng
+  IB2300083611 | 0 | Bộ sạc ắc qui tự động
+  IB2400324041 | 0 | Bộ nạp bù
+  IB2300089882 | 0 | Máy biến áp dầu 22/0.4kV ±2x2.5% 160kVA
+  IB2300162912 | 0 | Máy biến áp ngâm dầu 15000 kVA ; Máy biến áp ngâm dầu 3 pha 75 kVA
+  IB2600448676 | 0 | - Công suất dài hạn: 240 kW / 300 kVA - Công  ; Nón/ co che mưa ống khói, inox 304
+  IB2500597081 | 0 | Nón/ co che mưa ống khói, inox 304
+  IB2300190927 | 0 | Bọc cách nhiệt ống khói bằng rock wool tỷ trọ ; Bọc cách nhiệt co ống khói D140, bằng rock wo ; Nón che mưa ống khói, inox 304 ; Nước giải nhiệt chuyên dùng DCA (bình 1,89L) ; Bọc cách nhiệt ống khói bằng rock wool tỷ trọ ; Bọc cách nhiệt co ống khói D140, bằng rock wo ; Nón che mưa ống khói, inox 304 ; Nước giải nhiệt chuyên dùng DCA (bình 1,89L)
+  IB2300308988 | 0 | Xây dựng bệ đỡ bê tông, mái che tôn. KT: W340
+  IB2400184125 | 0 | Nước giải nhiệt loại ELC (200 lít/phuy)
+  IB2300343943 | 0 | Mái tôn, bệ đỡ
+  IB2400352866 | 0 | Đường ống nhiên liệu: - Đường ống cấp dầu: Đư
+  IB2300366912 | 0 | Ông thoát khói, gia công +bulon
+  IB2400079896 | 0 | Cost + bọc + dây te + và phụ kiện lắp đặt
+  IB2400475109 | 0 | Máy biến áp dầu 3 pha, 1250KVA, 22/0.4KV, 50H
+  IB2500337345 | 0 | Cút chuyển hướng ống thoát khói - thép đen D1
+  IB2500503506 | 0 | Chụp thoát gió từ két nước ra khoang thoát gi ; Chụp thoát gió từ két nước ra khoang thoát gi
+  IB2400583134 | 0 | Thí nghiệm mẫu dầu
+  IB2500380933 | 0 | Thang máy tải giường bệnh - Nhân viên, thân n
