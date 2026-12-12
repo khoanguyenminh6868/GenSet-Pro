@@ -1,0 +1,55 @@
+{
+ "id": "yanmar",
+ "at": "2026-12-12T14:52:51.809Z",
+ "sites": [
+  "https://www.yanmar.com/"
+ ],
+ "models": 1,
+ "have": {
+  "model": 1,
+  "power": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.yanmar.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 3,
+   "sitemapsInRobots": 1,
+   "fetched": 0,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0,
+   "home": "HTTP 403"
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "403": 2
+ },
+ "refusals": [
+  {
+   "url": "https://www.yanmar.com/",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.yanmar.com",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

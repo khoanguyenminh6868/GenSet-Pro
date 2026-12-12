@@ -1,0 +1,283 @@
+{
+ "id": "maverick-generators",
+ "at": "2026-12-12T14:50:18.708Z",
+ "sites": [
+  "https://maverickgenerators.co.za/"
+ ],
+ "models": 7,
+ "have": {
+  "model": 7,
+  "power": 7,
+  "frequency": 7
+ },
+ "perSite": [
+  {
+   "site": "https://maverickgenerators.co.za/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 65,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 40,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 1,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://maverickgenerators.co.za/wp-content/uploads/2025/03/Maverick-Generators-Standard-Terms-and-Conditions.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 424499
+  },
+  {
+   "url": "https://maverickgenerators.co.za/wp-content/uploads/2022/12/FAW-33S-50Hz-3-Phase-Silent.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 572536
+  },
+  {
+   "url": "https://maverickgenerators.co.za/wp-content/uploads/2022/12/AGF-44S-50Hz-3-Phase-Silent-MTN-Spec.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 572749
+  },
+  {
+   "url": "https://maverickgenerators.co.za/wp-content/uploads/2022/12/FAW-55S-50Hz-3-Phase-Silent.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 572705
+  },
+  {
+   "url": "https://maverickgenerators.co.za/wp-content/uploads/2022/12/FAW-66S-50Hz-3-Phase-Silent.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 572814
+  },
+  {
+   "url": "https://maverickgenerators.co.za/wp-content/uploads/2022/12/FAW-82S-50Hz-3-Phase-Silent.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 572711
+  },
+  {
+   "url": "https://maverickgenerators.co.za/wp-content/uploads/2022/12/FAW-110S-50Hz-3-Phase-Silent.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 572623
+  },
+  {
+   "url": "https://maverickgenerators.co.za/wp-content/uploads/2022/12/FAW-165S-50Hz-3-Phase-Silent.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 408764
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://maverickgenerators.co.za/wp-content/uploads/2022/12/FAW-33S-50Hz-3-Phase-Silent.pdf",
+   "kind": "to-may",
+   "from": "https://maverickgenerators.co.za/maverick-econo-range/",
+   "size": 572536,
+   "pages": 3,
+   "producer": "GPL Ghostscript 8.15",
+   "creator": "PScript5.dll Version 5.2.2",
+   "fonts": 5,
+   "chars": 3358,
+   "perPage": 1119,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 0,
+   "fields": [
+    "battery",
+    "genset_type",
+    "standards",
+    "tank",
+    "frequency",
+    "power",
+    "phases",
+    "power_factor",
+    "voltage",
+    "current",
+    "brand",
+    "noise",
+    "fuel_100",
+    "fuel",
+    "ambient",
+    "dimensions",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "tank",
+     "ip",
+     "voltage",
+     "excit",
+     "noise",
+     "phase",
+     "pf",
+     "speed",
+     "fuel",
+     "cyl",
+     "engType",
+     "asp"
+    ],
+    "producer": "GPL Ghostscript",
+    "sig": "f7da76a4"
+   }
+  },
+  {
+   "url": "https://maverickgenerators.co.za/wp-content/uploads/2022/12/AGF-44S-50Hz-3-Phase-Silent-MTN-Spec.pdf",
+   "kind": "to-may",
+   "from": "https://maverickgenerators.co.za/maverick-econo-range/",
+   "size": 572749,
+   "pages": 3,
+   "producer": "GPL Ghostscript 8.15",
+   "creator": "PScript5.dll Version 5.2.2",
+   "fonts": 5,
+   "chars": 3359,
+   "perPage": 1120,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 0,
+   "fields": [
+    "battery",
+    "genset_type",
+    "standards",
+    "tank",
+    "frequency",
+    "power",
+    "phases",
+    "power_factor",
+    "voltage",
+    "current",
+    "brand",
+    "noise",
+    "fuel_100",
+    "fuel",
+    "ambient",
+    "dimensions",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "tank",
+     "ip",
+     "voltage",
+     "excit",
+     "noise",
+     "phase",
+     "pf",
+     "speed",
+     "fuel",
+     "cyl",
+     "engType",
+     "asp"
+    ],
+    "producer": "GPL Ghostscript",
+    "sig": "f7da76a4"
+   }
+  },
+  {
+   "url": "https://maverickgenerators.co.za/wp-content/uploads/2025/03/Maverick-Generators-Standard-Terms-and-Conditions.pdf",
+   "kind": "khac",
+   "from": "https://maverickgenerators.co.za/",
+   "size": 424499,
+   "pages": 34,
+   "producer": "Microsoft® Word for Microsoft 365",
+   "creator": "Microsoft® Word for Microsoft 365",
+   "fonts": 9,
+   "chars": 67455,
+   "perPage": 1984,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 3,
+   "fields": [
+    "made_in",
+    "dimensions",
+    "weight",
+    "power",
+    "fuel",
+    "battery",
+    "genset_type",
+    "overload",
+    "breaker",
+    "fuel_50",
+    "phases"
+   ],
+   "layout": {
+    "keys": [
+     "weight",
+     "oil",
+     "dims"
+    ],
+    "producer": "Microsoft® Word for Microsoft",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://maverickgenerators.co.za/portfolio-item/3-x-400kva-volvo-penta/",
+   "name": "3 x 400kVA Volvo Penta",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://maverickgenerators.co.za/portfolio-item/1000kva-cummins-built-for-china-mall-johannesburg/",
+   "name": "1000kVA Cummins built for China Mall, Johannesburg",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://maverickgenerators.co.za/portfolio-item/2-x-200kva-and-2-x-20kva-for-geofizyka-torun-s-a/",
+   "name": "2 x 200kVA and 2 x 20kVA for Geofizyka Torun S.A.",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type"
+   ]
+  }
+ ],
+ "status": {
+  "200": 66
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 40,
+  "genset_type": 40,
+  "voltage": 3
+ },
+ "stopped": false,
+ "minutes": 3,
+ "done": true
+}

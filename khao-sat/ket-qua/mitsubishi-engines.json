@@ -1,0 +1,179 @@
+{
+ "id": "mitsubishi-engines",
+ "at": "2026-12-12T15:02:53.122Z",
+ "sites": [
+  "https://engine-genset.mhi.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://engine-genset.mhi.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 23,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://cdn.prod.website-files.com/6626567f7df9ee8e5aafbf21/6895b0383430e864d9e078a4_ISO%209001%202015%20Certificate%202025-2028.PDF",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 169147
+  },
+  {
+   "url": "https://cdn.prod.website-files.com/6626567f7df9ee8e5aafbf21/6997002921c5626e80d28137_ISO%2014001%20certificaat%202026-2029.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 154602
+  },
+  {
+   "url": "https://cdn.prod.website-files.com/6626567f7df9ee8e5aafbf21/67f75d10d9c8bfeb9ea95571_7450-MTEE%20ISO%2045001%20certificate%202025-2028.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 1100858
+  },
+  {
+   "url": "https://cdn.prod.website-files.com/6626567f7df9ee8e5aafbf21/67f6c3b7f734278e9614843d_Mitsubishi%20-%20Power%20Generation%20Engines.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2466788
+  },
+  {
+   "url": "https://f.hubspotusercontent10.net/hubfs/5570069/00.%20Website/11.%20Terms/1.%20MTEE%20General%20Terms%20and%20Condition%20of%20Sale%20and%20Warranty%20Manual/MTEE%20General%20Terms%20&%20Conditions%20of%20Sale%20V3.4%20(MTEE%20GTC%20V3.4%2020220128).pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 97261
+  },
+  {
+   "url": "https://cdn.prod.website-files.com/6626567f7df9ee8e5aafbf21/6ac3fd968621263841ada0e8_8001-MEE-MTEEEDSE2026-0124_MTEE%20WARRANTY%20AGREEMENT-INDUSTRIAL%20ENGINE%20%26%20GENERATOR%20SET.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 334264
+  },
+  {
+   "url": "https://cdn.prod.website-files.com/6626567f7df9ee8e5aafbf21/6ac3fd96415727b99f43f6e5_8002-MEE-MTEEEDSE2026-0125_MTEE%20WARRANTY%20AGREEMENT-MARINE%20ENGINE%20%26%20GENERATOR%20SET.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 387049
+  }
+ ],
+ "probes": 1,
+ "samples": [
+  {
+   "url": "https://cdn.prod.website-files.com/6626567f7df9ee8e5aafbf21/67f6c3b7f734278e9614843d_Mitsubishi%20-%20Power%20Generation%20Engines.pdf",
+   "kind": "khac",
+   "from": "https://engine-genset.mhi.com/industrial",
+   "size": 2466788,
+   "pages": 8,
+   "producer": "Adobe PDF Library 15.0",
+   "creator": "Adobe InDesign 15.1 (Windows)",
+   "fonts": 7,
+   "chars": 7042,
+   "perPage": 880,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power",
+    "frequency",
+    "power_factor"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "emission",
+     "engPower"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://f.hubspotusercontent10.net/hubfs/5570069/00.%20Website/11.%20Terms/1.%20MTEE%20General%20Terms%20and%20Condition%20of%20Sale%20and%20Warranty%20Manual/MTEE%20General%20Terms%20&%20Conditions%20of%20Sale%20V3.4%20(MTEE%20GTC%20V3.4%2020220128).pdf",
+   "kind": "khac",
+   "from": "https://engine-genset.mhi.com/terms-conditions",
+   "size": 97261,
+   "pages": 4,
+   "producer": "Adobe PDF Library 16.0.3",
+   "creator": "Adobe InDesign 17.0 (Windows)",
+   "fonts": 5,
+   "chars": 33565,
+   "perPage": 8391,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "made_in"
+   ],
+   "layout": {
+    "keys": [
+     "gov",
+     "ip"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://cdn.prod.website-files.com/6626567f7df9ee8e5aafbf21/6ac3fd968621263841ada0e8_8001-MEE-MTEEEDSE2026-0124_MTEE%20WARRANTY%20AGREEMENT-INDUSTRIAL%20ENGINE%20%26%20GENERATOR%20SET.pdf",
+   "kind": "khac",
+   "from": "https://engine-genset.mhi.com/terms-conditions",
+   "size": 334264,
+   "pages": 13,
+   "producer": "GPL Ghostscript 10.02.0",
+   "creator": "PDF24 Creator",
+   "fonts": 4,
+   "chars": 17950,
+   "perPage": 1381,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "fuel_100"
+   ],
+   "layout": {
+    "keys": [
+     "start",
+     "fuel",
+     "oil",
+     "coolant"
+    ],
+    "producer": "GPL Ghostscript",
+    "sig": "21a619ce"
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 23
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 1,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

@@ -1,0 +1,989 @@
+{
+ "id": "shanhua",
+ "at": "2026-12-12T14:42:06.269Z",
+ "sites": [
+  "https://shanhuachina.cn/"
+ ],
+ "models": 20,
+ "have": {
+  "model": 20,
+  "power": 10,
+  "frequency": 19,
+  "voltage": 16,
+  "phases": 20,
+  "power_factor": 20,
+  "freq_regulation": 20,
+  "fuel_75": 16,
+  "dimensions": 20,
+  "weight": 20,
+  "fuel_100": 10,
+  "fuel_50": 8
+ },
+ "perSite": [
+  {
+   "site": "https://shanhuachina.cn/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 238,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 91,
+ "productPagesMatched": 1,
+ "ourModelsOnWeb": 3,
+ "tablePages": 78,
+ "pdf": [
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/24KW-Weichai-Generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 499417
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/24KW-Yuchai-Generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 487638
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/30KW-Perkins-Generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 418754
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/30KW-Weichai-Generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 499426
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/30KW-Yuchai-Generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 477263
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/40KW-Cummins-Generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 557943
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/40KW-Perkins-Generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 478029
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/50KW-60HZ-Cummins-Generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 507409
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/50KW-Cummins-Generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 506532
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/50KW-Weichai-Generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 445470
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/50KW-Yuchai-Generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 532060
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/60KW-Perkins-Generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 419030
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/80KW-Cummins-Generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 505011
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/80KW-Perkins-Generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 485348
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/100KW-Cummins-Generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 519657
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/100KW-Weichai-Generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 438991
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/100KW-Yuchai-Generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 483154
+  },
+  {
+   "url": "https://www.csdieselgenerators.com/Images/Generators/3273/Caterpillar-Operation-Maintenance-Manual-C9-C13-C15-C18-generator-sets.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://gtipowergeneration.com/wp-content/uploads/products/pdf/P50-1106A-70TG1-ElectropaK-PN3075.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 329153
+  },
+  {
+   "url": "https://www.mtu-solutions.com/content/dam/mtu/download/applications/power-generation/PG_UseCase_HVO_Datacenter.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3147253
+  },
+  {
+   "url": "http://gtipowergeneration.com/wp-content/uploads/products/pdf/P50-1106A-70TG1-ElectropaK-PN3075.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 329153
+  },
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/671f96cd3334310d056ecb56/Dumarey_-_NRMM_to_Net_Zero_using_Flywheel_and_Battery_Storage_with_H2_ICE__Lot_2_.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3835264
+  },
+  {
+   "url": "https://mart.cummins.com/imagelibrary/data/assetfiles/0081642.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 846214
+  },
+  {
+   "url": "https://www.tctc.edu/media/2731/addendum-no-1-tctc-new-data-center.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 938903
+  },
+  {
+   "url": "https://digital.library.unt.edu/ark:/67531/metadc737339/m2/1/high_res_d/806992.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 17839582
+  },
+  {
+   "url": "https://facilities.gatech.edu/system/files/forms_files/yellowbook_2020_08_26.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 19336786
+  },
+  {
+   "url": "https://egsa.org/Portals/0/Documents/Standards/STD100T.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 51902
+  },
+  {
+   "url": "https://techcomm.kohler.com/techcomm/pdf/Remote_Cooling_Design_Factors_Generators_WP.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 837202
+  },
+  {
+   "url": "https://ecommons.cornell.edu/bitstream/handle/1813/71968/Kwortnik16_Preparing_for_Disaster.pdf?sequence=1",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 77235
+  },
+  {
+   "url": "https://eta-publications.lbl.gov/sites/default/files/onsite-and-electric-power-backup.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1632278
+  },
+  {
+   "url": "https://www.generac.com/globalassets/pdfs/industrial/whitepapers/201904207_wet-stacking-whitepaper.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 463254
+  },
+  {
+   "url": "https://service.multiquip.com/pdfs/Diesel_Engine_Wet_Stacking_Prevention.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 455091
+  },
+  {
+   "url": "https://www.generac.com/globalassets/pdfs/industrial/whitepapers/0204200-total-cost-of-ownership-diesel-vs-natural-gas-generators.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 256367
+  },
+  {
+   "url": "https://www.cummins.com/sites/default/files/2019-04/FAQ_NFPA%20110%20Time%20to%20Readiness.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 66992
+  },
+  {
+   "url": "https://powersuite.cummins.com/sites/powersuite/files/2024-04/t030.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 6309573
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-025_B-Non-Linear-Loads.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 887495
+  },
+  {
+   "url": "https://www.cummins.com/sites/default/files/2026-04/2024-jul-data-center-design-challenges.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2287688
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/120KW-Cummins-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 504884
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/120KW-Perkins-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 465093
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/200KW-Cummins-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436128
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/200KW-Weichai-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436622
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/200KW-Yuchai-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 501171
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/240KW-60HZ-Cummins-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 552963
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/240KW-60HZ-Weichai-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 439880
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/240KW-60HZ-Yuchai-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 515735
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/250KW-Cummins-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 521765
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/300KW-60HZ-Cummins-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 553677
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/300KW-Weichai-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 443756
+  },
+  {
+   "url": "https://www.cummins.com/sites/default/files/2021-04/AtE-NFPA110_EXT_3.25.21.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 5967066
+  },
+  {
+   "url": "https://www.cummins.com/sites/default/files/2026-04/2024-mar-considerations-for-generator-set-selection.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1749401
+  },
+  {
+   "url": "https://facilities.brown.edu/sites/default/files/standards/26_32_13.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 53742
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/AGNs/AGN-173_B-Residual-Voltage-and-Residual-Magnetism.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 453932
+  },
+  {
+   "url": "https://www.genpowerusa.com/content/files/MANUAL-BASLER-AVR-AVC63-4D.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1099121
+  },
+  {
+   "url": "https://kezunovic.engr.tamu.edu/wp-content/uploads/sites/282/2023/04/CIGRE_SC34.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 132998
+  },
+  {
+   "url": "https://mart.cummins.com/imagelibrary/data/assetfiles/0057313.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 17253961
+  },
+  {
+   "url": "https://resources.kohler.com/power/kohler/industrial/pdf/tp6990.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 6497865
+  },
+  {
+   "url": "https://geosci.uchicago.edu/~moyer/GEOS24705/2016/Assignments/PS12.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 455229
+  },
+  {
+   "url": "https://www.nrc.gov/docs/ML1122/ML11229A130.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 15573608
+  },
+  {
+   "url": "https://resources.kohler.com/power/kohler/industrial/pdf/003_Coolant_Sellsheet_Combined_Singl_NoCrops.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2209426
+  },
+  {
+   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/2019-03/WP_PIT_S_EN_GS_01_0.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 440115
+  },
+  {
+   "url": "https://mart.cummins.com/imagelibrary/data/assetfiles/0056601.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 424771
+  },
+  {
+   "url": "https://www.biobor.com/wp-content/uploads/2021/04/Perkins-OMM-2506D-E15TA-Industrial-Engine.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 3181378
+  },
+  {
+   "url": "https://www.cummins.com/sites/default/files/2019-05/C225N6B_A042J407.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 672657
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/400KW-Yuchai-generator_20250702112221.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 550052
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/500KW-Perkins-generator_20250702112853.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 629043
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/400KW-Weichai-generator_20250702111539.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 441856
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/500KW-Weichai-generator_20250702113232.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 474922
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/500KW-Yuchai-generator_20250702114048.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 545222
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/400KW-Cummins-generator_20250702110953.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 536959
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/400KW-60HZ-Cummins-generator_20250702114514.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 449629
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/320KW-60HZ-Cummins-generator_20250702114754.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 564915
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/320KW-Cummins-generator_20250702105240.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 564802
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/500KW-60HZ-Cummins-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 403382
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/500KW-Perkins-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 628420
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/500KW-Weichai-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 474315
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/500KW-Yuchai-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 544609
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/600KW-Perkins-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 573970
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/630KW-Weichai-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 473334
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/800KW-Perkins-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 592893
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/1000KW-Cummins-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 449428
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/1000KW-Weichai-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 398789
+  },
+  {
+   "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2024/08/01304_A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 188809
+  },
+  {
+   "url": "https://mart.cummins.com/imagelibrary/data/assetfiles/0058629.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1064950
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/1200KW-Cummins-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 449601
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/1200KW-Weichai-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 399336
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/1500KW-Weichai-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 401869
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/1600KW-Yuchai-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 483229
+  },
+  {
+   "url": "https://www.intrans.iastate.edu/wp-content/uploads/sites/7/2018/08/Morgan-Turbine-foundations.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2577211
+  },
+  {
+   "url": "https://dspace.mit.edu/bitstream/handle/1721.1/80055/43443126-MIT.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4532224
+  },
+  {
+   "url": "https://irispower.com/wp-content/uploads/2019/07/Generator-rewind-specifications-how-much-detail-is-too-much-Cotner-IRMC-2019.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1310426
+  },
+  {
+   "url": "https://wss.woodward.com/manuals/PGC/easYgen-1000_series/easYgen-1400/01_Technical_Manuals/previous/B37799A_TM_easYgen-1400_F.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "robots"
+  },
+  {
+   "url": "https://techcomm.kohler.com/techcomm/pdf/ISO%208528-5%20and%20Generator%20Transient%20Performance_WP.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 584345
+  },
+  {
+   "url": "https://docs.nrel.gov/docs/fy19osti/72509.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "https://sailorsview.wordpress.com/wp-content/uploads/2014/11/speed-droop-and-power-generation.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 103496
+  },
+  {
+   "url": "https://cache.industry.siemens.com/dl/files/422/109743422/att_961594/v1/7UT613x_Manual_A2_V046004_en.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 14840599
+  },
+  {
+   "url": "https://www.ffca.org/assets/docs/PIO/preventing_electrocutions_from_generators_plugged_into_household_circuits.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 12947
+  },
+  {
+   "url": "https://dergipark.org.tr/en/download/article-file/2912091",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 2919587
+  }
+ ],
+ "probes": 7,
+ "samples": [
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/24KW-Weichai-Generator.pdf",
+   "kind": "to-may",
+   "from": "https://shanhuachina.cn/power-range/10-100-kw/",
+   "size": 499417,
+   "pages": 2,
+   "producer": "",
+   "creator": "WPS 文字",
+   "fonts": 8,
+   "chars": 3049,
+   "perPage": 1525,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 0,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "voltage",
+    "power",
+    "dimensions",
+    "weight",
+    "freq_regulation",
+    "phases",
+    "ambient",
+    "power_factor",
+    "battery"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "weight",
+     "dims",
+     "vreg",
+     "freg",
+     "cyl",
+     "asp",
+     "bore",
+     "compr",
+     "disp",
+     "speed",
+     "oil"
+    ],
+    "producer": "WPS 文字",
+    "sig": "354409f6"
+   }
+  },
+  {
+   "url": "https://shanhuachina.cn/wp-content/uploads/2025/07/24KW-Yuchai-Generator.pdf",
+   "kind": "to-may",
+   "from": "https://shanhuachina.cn/power-range/10-100-kw/",
+   "size": 487638,
+   "pages": 2,
+   "producer": "",
+   "creator": "WPS 文字",
+   "fonts": 8,
+   "chars": 3129,
+   "perPage": 1565,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 0,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "voltage",
+    "power",
+    "dimensions",
+    "weight",
+    "freq_regulation",
+    "fuel_100",
+    "phases",
+    "ambient",
+    "power_factor",
+    "battery"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "weight",
+     "dims",
+     "vreg",
+     "freg",
+     "cyl",
+     "asp",
+     "bore",
+     "compr",
+     "disp",
+     "speed",
+     "start"
+    ],
+    "producer": "WPS 文字",
+    "sig": "d2ad2d12"
+   }
+  },
+  {
+   "url": "https://www.cummins.com/sites/default/files/2026-04/2024-mar-considerations-for-generator-set-selection.pdf",
+   "kind": "catalogue",
+   "from": "https://shanhuachina.cn/standby-power-system/",
+   "size": 1749401,
+   "pages": 38,
+   "producer": "Microsoft® PowerPoint® for Microsoft 365",
+   "creator": "Microsoft® PowerPoint® for Microsoft 365",
+   "fonts": 10,
+   "chars": 14191,
+   "perPage": 373,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power",
+    "standards",
+    "fuel",
+    "genset_type",
+    "ambient",
+    "dimensions",
+    "voltage",
+    "power_factor",
+    "frequency",
+    "load_step"
+   ],
+   "layout": {
+    "keys": [
+     "start",
+     "emission",
+     "ambient",
+     "dims",
+     "cooling",
+     "voltage",
+     "pf",
+     "speed"
+    ],
+    "producer": "Microsoft® PowerPoint® for Microsoft",
+    "sig": "61e866b9"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://shanhuachina.cn/1-mw-generator/",
+   "name": "1 MW Generator: Dimensions, Weight and Fuel Consumption",
+   "rows": 5,
+   "matched": true,
+   "fields": [
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "phases",
+    "power",
+    "frequency",
+    "genset_type",
+    "power_factor",
+    "voltage",
+    "fuel_75",
+    "fuel_50",
+    "brand",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://shanhuachina.cn/power-range/101-300-kw/",
+   "name": "Versatile 101 – 300 KW Generators Supplier in China",
+   "rows": 30,
+   "matched": false,
+   "fields": [
+    "phases",
+    "power",
+    "frequency",
+    "genset_type",
+    "voltage",
+    "overload",
+    "fuel_100",
+    "fuel",
+    "tank",
+    "noise",
+    "weight",
+    "dimensions",
+    "standards",
+    "battery",
+    "brand",
+    "breaker",
+    "load_step",
+    "iso8528_class",
+    "power_factor"
+   ]
+  },
+  {
+   "url": "https://shanhuachina.cn/power-range/101-300-kw/",
+   "name": "Versatile 101 – 300 KW Generators Supplier in China",
+   "rows": 28,
+   "matched": false,
+   "fields": [
+    "phases",
+    "power",
+    "frequency",
+    "genset_type",
+    "voltage",
+    "overload",
+    "fuel_100",
+    "fuel",
+    "tank",
+    "noise",
+    "weight",
+    "dimensions",
+    "standards",
+    "battery",
+    "brand",
+    "ambient",
+    "power_factor"
+   ]
+  }
+ ],
+ "status": {
+  "200": 238,
+  "410": 3
+ },
+ "refusals": [],
+ "robotsSkipped": 1,
+ "webNewCodes": 39,
+ "webNewExamples": [
+  "WP23",
+  "WP10",
+  "WP12",
+  "WP13",
+  "BAUDOUIN6M33",
+  "BAUDOUIN12M33",
+  "BAUDOUIN16M33",
+  "NTA855",
+  "KTA19",
+  "KTA38",
+  "KTA50",
+  "QSK60"
+ ],
+ "maybeLinks": 7,
+ "productFieldPages": {
+  "fuel_100": 87,
+  "dimensions": 62,
+  "weight": 30,
+  "phases": 91,
+  "power": 91,
+  "frequency": 91,
+  "genset_type": 91,
+  "power_factor": 91,
+  "voltage": 70,
+  "fuel_75": 34,
+  "fuel_50": 27,
+  "brand": 43,
+  "noise": 47,
+  "overload": 40,
+  "fuel": 25,
+  "tank": 38,
+  "standards": 35,
+  "battery": 34,
+  "breaker": 15,
+  "load_step": 21,
+  "iso8528_class": 4,
+  "ambient": 37,
+  "made_in": 6,
+  "current": 19,
+  "freq_regulation": 6
+ },
+ "stopped": false,
+ "minutes": 8,
+ "done": true
+}

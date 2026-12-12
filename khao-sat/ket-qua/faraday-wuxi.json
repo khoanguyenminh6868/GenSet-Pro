@@ -1,0 +1,122 @@
+{
+ "id": "faraday-wuxi",
+ "at": "2026-12-12T14:52:58.621Z",
+ "sites": [
+  "http://www.faradaygenerator.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "http://www.faradaygenerator.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 13,
+   "left": 44,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 4,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 4,
+ "pdf": [
+  {
+   "url": "http://2404175043.p.make.dcloud.portal1.portal.thefastmake.com/viewfilebizce/1867377715646631936/FD5M-4-311-TD-EN_Rev_A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.faradaygenerator.com/product/11.html",
+   "name": "法拉第电机",
+   "rows": 56,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "current",
+    "frequency",
+    "power"
+   ]
+  },
+  {
+   "url": "http://www.faradaygenerator.com/product/17.html",
+   "name": "法拉第电机",
+   "rows": 39,
+   "matched": false,
+   "fields": [
+    "standards",
+    "voltage",
+    "current",
+    "frequency",
+    "power"
+   ]
+  },
+  {
+   "url": "http://www.faradaygenerator.com/product/9.html",
+   "name": "法拉第电机",
+   "rows": 39,
+   "matched": false,
+   "fields": [
+    "standards",
+    "voltage",
+    "current",
+    "frequency",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 13,
+  "403": 3
+ },
+ "refusals": [
+  {
+   "url": "http://www.faradaygenerator.com/product/8",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "http://www.faradaygenerator.com/product/16",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "http://www.faradaygenerator.com/product/15",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 36,
+ "webNewExamples": [
+  "FD2A4",
+  "FD2B4",
+  "FD2C4",
+  "FD2CL4",
+  "FD2DS4",
+  "FD2D4",
+  "FD3A4",
+  "FD3B4",
+  "FD3C4",
+  "FD3DS4",
+  "FD3D4",
+  "FD3ES4"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "voltage": 4,
+  "current": 4,
+  "frequency": 4,
+  "power": 4,
+  "standards": 3
+ },
+ "stopped": true,
+ "minutes": 0,
+ "done": true
+}

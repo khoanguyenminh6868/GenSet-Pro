@@ -1,0 +1,844 @@
+{
+ "id": "itc-power",
+ "at": "2026-12-12T14:53:24.828Z",
+ "sites": [
+  "https://www.itcpowergenerator.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.itcpowergenerator.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 280,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 75,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 30,
+ "pdf": [
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD20KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1238784
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD33KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1238973
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD48KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1238790
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD50KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1226433
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD65KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1226446
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD85KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1234634
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD100KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1234639
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD110KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1234714
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD125KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1235086
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD145KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1235030
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD180KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1207921
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD200KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1207885
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD210KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1207890
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD230KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1208116
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD250KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1200009
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD280KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1200022
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD310KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1199969
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD350KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1199969
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD380KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1193153
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD410KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1199907
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD480KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1200193
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD500KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1199804
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD530KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1200130
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD550KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1199870
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD570KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1200103
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD590KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1200062
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD600KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1199923
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD750KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1209176
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD830KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1209249
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD28KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1243110
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD38KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1243208
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD53KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1243220
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD66KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1313819
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD75KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1234249
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD90KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1234269
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD110KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1234375
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD125KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1234715
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD140KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1234663
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD150KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1234618
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD185KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1252223
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD220KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1252137
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD230KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1252329
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD245KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1252139
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD275KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1252243
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD305KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1252311
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD345KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1252286
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD385KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1252310
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD500KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1252059
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD530KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1252465
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD550KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1321788
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD620KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1252518
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD760KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1235973
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9460HZ%E2%80%94DD825KSE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1236083
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2026/07/DG16000LE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1068581
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2026/07/Open-Type-Diesel-Generator-Catalog.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 3025271
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2026/07/ITCPower-External-fuel-tank.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 286445
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2021/05/DG850010000N.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1945168
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2020/05/Manual-Portable-Diesel-Generators.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 3115380
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2021/05/DG60008500.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1883336
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2023/10/DG6000SE8500SE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1940216
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2023/10/DG8600SE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1925781
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2020/06/ATS-Standard.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 146114
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2023/03/DG20KS%EF%BC%88EU-%E2%85%A4%EF%BC%89.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1852347
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2026/07/3000rpm-Silent-Diesel-Generator-Pro-Series.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 3201852
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2023/03/DG28KS.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1834185
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2023/03/DG14KS%EF%BC%88EU-%E2%85%A4%EF%BC%89.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1820097
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2023/04/GG3100GG4100LE.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 2101006
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/03/GG7000LE.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1521159
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/03/GG10000LE.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1496853
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2020/06/ITCPOWER-Engine20200605.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 6005130
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2023/10/DG12000XSE.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1894512
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2026/07/DG20000SE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 973724
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2026/07/DS20000SE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 963307
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2026/07/Silent-Diesel-Generator-Catalog.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 4950714
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2026/07/DG20000LE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1071916
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2026/07/DG16000SE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 979062
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2026/07/DS16000SE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 970133
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2020/06/Paralleling-gen-set-control-system-InteliGen-200.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 182878
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2026/07/DG14000LE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1069887
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2026/04/DS8700SE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 946349
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2026/04/DS10000SE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 953573
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2026/04/DS9000-10000SEiSEi-T.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 913436
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2026/09/DP9000SEI-DP10000SEI.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 712932
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2026/09/DS14000SEI-25000SEI.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1937910
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2026/09/DP14000SEI-DP25000SEI.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 769844
+  }
+ ],
+ "probes": 5,
+ "samples": [
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD20KSE.pdf",
+   "kind": "to-may",
+   "from": "https://www.itcpowergenerator.com/product/deutz-series/",
+   "size": 1238784,
+   "pages": 2,
+   "producer": "Adobe PDF library 15.00",
+   "creator": "Adobe Illustrator 24.0 (Windows)",
+   "fonts": 6,
+   "chars": 2350,
+   "perPage": 1175,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 1,
+   "fields": [
+    "power",
+    "frequency",
+    "phases",
+    "power_factor",
+    "voltage",
+    "current",
+    "battery",
+    "tank",
+    "fuel_100",
+    "noise",
+    "dimensions",
+    "genset_type",
+    "weight",
+    "fuel"
+   ],
+   "layout": {
+    "keys": [
+     "ip",
+     "start",
+     "pf",
+     "voltage",
+     "controller",
+     "speed",
+     "coolant",
+     "tank",
+     "fuel",
+     "runtime",
+     "noise",
+     "dims"
+    ],
+    "producer": "Adobe PDF library",
+    "sig": "256b7716"
+   }
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2024/01/ITCPower%E2%80%9450HZ%E2%80%94DD33KSE.pdf",
+   "kind": "to-may",
+   "from": "https://www.itcpowergenerator.com/product/deutz-series/",
+   "size": 1238973,
+   "pages": 2,
+   "producer": "Adobe PDF library 15.00",
+   "creator": "Adobe Illustrator 24.0 (Windows)",
+   "fonts": 6,
+   "chars": 2351,
+   "perPage": 1176,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 1,
+   "fields": [
+    "power",
+    "frequency",
+    "phases",
+    "power_factor",
+    "voltage",
+    "current",
+    "battery",
+    "tank",
+    "fuel_100",
+    "noise",
+    "dimensions",
+    "genset_type",
+    "weight",
+    "fuel"
+   ],
+   "layout": {
+    "keys": [
+     "ip",
+     "start",
+     "pf",
+     "voltage",
+     "controller",
+     "speed",
+     "coolant",
+     "tank",
+     "fuel",
+     "runtime",
+     "noise",
+     "dims"
+    ],
+    "producer": "Adobe PDF library",
+    "sig": "256b7716"
+   }
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/wp-content/uploads/2026/07/Open-Type-Diesel-Generator-Catalog.pdf",
+   "kind": "catalogue",
+   "from": "https://www.itcpowergenerator.com/product/11kw-diesel-generator/",
+   "size": 3025271,
+   "pages": 8,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 19.5 (Windows)",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.itcpowergenerator.com/product/deutz-series/",
+   "name": "ITCPOWER® | 100kva Diesel Generator | Industrial | Silent",
+   "rows": 53,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "tank",
+    "phases",
+    "noise",
+    "frequency",
+    "voltage",
+    "current"
+   ]
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/product/deutz-series/",
+   "name": "ITCPOWER® | 100kva Diesel Generator | Industrial | Silent",
+   "rows": 53,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "tank",
+    "phases",
+    "noise",
+    "frequency",
+    "voltage",
+    "current"
+   ]
+  },
+  {
+   "url": "https://www.itcpowergenerator.com/product/diesel-light-tower/",
+   "name": "Diesel Light Tower - ITCPOWER® | 800W/1200W/4000W Light",
+   "rows": 31,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "tank",
+    "voltage",
+    "weight",
+    "dimensions",
+    "phases",
+    "current",
+    "fuel_75",
+    "noise"
+   ]
+  }
+ ],
+ "status": {
+  "200": 280,
+  "404": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 52,
+ "webNewExamples": [
+  "SOUNDLEVEL7M",
+  "RUNNINGTIME75LOAD",
+  "DD20KSE",
+  "DD33KSE",
+  "DD48KSE",
+  "DD50KSE",
+  "DD65KSE",
+  "DD85KSE",
+  "DD100KSE",
+  "DD110KSE",
+  "DD125KSE",
+  "DD145KSE"
+ ],
+ "maybeLinks": 5,
+ "productFieldPages": {
+  "power": 47,
+  "genset_type": 75,
+  "tank": 75,
+  "phases": 44,
+  "noise": 57,
+  "frequency": 41,
+  "voltage": 36,
+  "current": 18,
+  "weight": 40,
+  "dimensions": 33,
+  "fuel_75": 33,
+  "battery": 27,
+  "power_factor": 12,
+  "overload": 20,
+  "fuel_100": 22,
+  "fuel": 10,
+  "breaker": 3,
+  "standards": 2
+ },
+ "stopped": false,
+ "minutes": 9,
+ "done": true
+}
