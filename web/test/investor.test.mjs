@@ -88,8 +88,9 @@ test("chi tiết: giá trúng / giá gói chỉ khi đủ MIN_N phần; dưới 
   assert.equal(D.ratio.min, 0.8);
   assert.equal(D.ratio.max, 0.98);
   assert.deepEqual(D.ratio.ids.slice().sort(), ["K1|0", "K2|0", "K3|0"]);
-  // đ/kVA: 100 kVA × 1 máy (tên gói).
-  assert.equal(D.perKva.median, 9);
+  // đ/kVA: hàng trúng không ghi số máy → không tính (không mặc định 1 máy).
+  assert.equal(D.perKva.n, 0);
+  assert.ok(D.lots.every((l) => l.kvaWhy === "hàng trúng không ghi số máy"));
   const c = INV.detail(idx.find("Cảng C"));
   assert.equal(c.ratio.n, 2);
   assert.equal(c.ratio.median, undefined);
@@ -130,6 +131,66 @@ test("gói bị huỷ, gói chưa có kết quả và phần không có nhà th�
   assert.equal(D.ratio.n, 0);
   assert.equal(D.decided.n, 0);
   assert.equal(D.bidders[0].wins, 0);
+});
+
+// Soát #1488 B1: đ/kVA và giá trúng / giá gói chỉ tính phần Hàng hoá thật sự mua máy phát.
+const set = (name, qty, unitPrice, o = {}) => ({ name, qty, unit: "Máy", unitPrice, code: "", desc: "", ...o });
+test("B1: đ/kVA đọc số máy và kVA từ dòng hàng trúng; tên '7±0,5KVA' là 7 kVA", () => {
+  const D0 = {
+    a: doc("a", { lots: [lot(1000, [bidder("X", "111", 900, true)], { goods: [set("Máy phát điện diesel 100 kVA", 2, 400), set("Tủ ATS 200A", 2, 50, { unit: "Tủ" })] })] }),
+    b: doc("b", { bidName: "Mua sắm máy nổ phát điện chạy xăng, công suất 7±0,5KVA", lots: [lot(1000, [bidder("X", "111", 700, true)], { goods: [set("Máy nổ phát điện chạy xăng", 1, 700)] })] }),
+  };
+  const ls = INV.detail(INV.build([], D0, {}).find("Bệnh viện A")).lots;
+  const a = ls.find((l) => l.key === "a"), b = ls.find((l) => l.key === "b");
+  assert.equal(a.perKva, 900 / (100 * 2));
+  assert.equal(a.priceWhy, "");
+  assert.equal(b.kva, 7);
+  assert.equal(b.perKva, 100);
+});
+
+test("B1 ca âm: xây lắp, hỗn hợp, phần có hàng khác máy phát, kVA chỉ ở bản tóm tắt HSMT → không vào thống kê giá", () => {
+  const D0 = {
+    xl: doc("xl", { field: "XL", bidName: "Xây dựng Nhà ở công vụ; Nhà để máy phát điện 75 kVA", lots: [lot(1000, [bidder("X", "111", 900, true)], { goods: [set("Máy phát điện 75 kVA", 1, 100)] })] }),
+    hh: doc("hh", { field: "HON_HOP", lots: [lot(1000, [bidder("X", "111", 900, true)])] }),
+    mix: doc("mix", { bidName: "Thiết bị điều hòa không khí, máy phát điện", lots: [lot(1000, [bidder("X", "111", 900, true)], { goods: [
+      set("Máy điều hoà không khí Package giấu trần nối ống gió", 12, 60, { unit: "Bộ" }), set("Máy phát điện chạy dầu diesel 7 kVA", 1, 50)] })] }),
+    pipe: doc("pipe", { bidName: "Mua sắm ống thép đen đúc các loại, Máy phát điện 3 pha", lots: [lot(1000, [bidder("X", "111", 950, true)], { goods: [
+      set("Ống thép đen đúc D114", 1500, 0.3, { unit: "Ống" }), set("Máy phát điện 3 pha loại 15kW", 5, 30)] })] }),
+    cfg: doc("cfg", { bidName: "Mua sắm máy phát điện", config: { kvas: [{ v: 58, u: "kVA" }] }, lots: [lot(1000, [bidder("X", "111", 900, true)], { goods: [set("Máy phát điện 1 pha", 5, 180)] })] }),
+    acc: doc("acc", { lots: [lot(1000, [bidder("X", "111", 900, true)], { goods: [set("Máy phát điện 100 kVA", 1, 800), set("Vỏ cách âm", 1, 50, { unit: "Bộ" }), set("Bình ắc quy 12V", 2, 5, { unit: "Bình" })] })] }),
+  };
+  const D = INV.detail(INV.build([], D0, {}).find("Bệnh viện A"));
+  const l = (k) => D.lots.find((x) => x.key === k);
+  assert.match(l("xl").priceWhy, /Xây lắp/);
+  assert.match(l("hh").priceWhy, /Hỗn hợp/);
+  assert.match(l("mix").priceWhy, /hàng khác máy phát \(Máy điều hoà/);
+  assert.match(l("pipe").priceWhy, /Ống thép/);
+  for (const k of ["xl", "hh", "mix", "pipe"]) { assert.equal(l(k).ratio, null, k); assert.equal(l(k).perKva, null, k); }
+  assert.equal(l("cfg").perKva, null); // 58 kVA chỉ ở bản tóm tắt HSMT, dòng hàng không ghi kVA
+  assert.equal(l("cfg").kvaWhy, "không đọc được công suất");
+  assert.equal(l("acc").priceWhy, ""); // vỏ cách âm, ắc quy là phụ kiện của tổ máy
+  assert.equal(l("acc").perKva, 9);
+  assert.deepEqual(D.ratio.ids.sort(), ["acc|0", "cfg|0"]);
+  assert.equal(D.ratio.median, undefined); // 2 phần < MIN_N
+  assert.equal(D.perKva.n, 1);
+});
+
+test("gói đã xoá không hiện; 'Toàn quốc' không phải tỉnh; #cdt/100% không ném lỗi", () => {
+  const D0 = { a: doc("a", { location: "Toàn quốc", lots: [] }), b: doc("b", { lots: [] }) };
+  const g = INV.build([], D0, { deleted: { b: { at: "x" } } }).find("Bệnh viện A");
+  assert.deepEqual(g.tenders.map((r) => r.key), ["a"]);
+  assert.deepEqual(g.provs, []);
+  assert.equal(INV.provName("Toàn quốc"), "");
+  assert.equal(INV.decodeHash("100%"), "100%");
+  assert.equal(INV.decodeHash("B%E1%BB%87nh"), "Bệnh");
+});
+
+test("lý do về giá / thứ hạng nhận nhiều cách viết; trượt kỹ thuật thắng chữ xếp hạng", () => {
+  for (const s of ["Không đánh giá", "Không phải giá chào thấp nhất", "Giá dự thầu không phải thấp nhất", "Nhà thầu có giá chào thầu cao hơn nhà thầu trúng thầu (Đánh giá theo quy trình 02)",
+    "XH 3", "Không xét", "Giá chào không cạnh tranh", "Nhà thầu vượt qua bước đánh giá về kỹ thuật nhưng giá chào thầu không phải là thấp nhất (xếp hạng 2)"]) assert.equal(INV.reasonKind(s), "rank", s);
+  assert.equal(INV.reasonKind("Không xếp hạng (do không đáp ứng yêu cầu kỹ thuật nêu trong e-HSMT)"), "tech");
+  assert.equal(INV.reasonKind("E-HSDT của nhà thầu được đánh giá không đáp ứng yêu cầu của E-HSMT về kỹ thuật nên không được đánh giá tiếp"), "tech");
+  assert.equal(INV.reasonKind("Không đáp ứng về năng lực và kinh nghiệm"), "cap");
 });
 
 test("tỉnh hiện theo phần có tiền tố Tỉnh / Thành phố / TP.; lý do xếp nhóm theo chữ nguồn", () => {

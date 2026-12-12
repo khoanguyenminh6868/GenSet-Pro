@@ -19,17 +19,21 @@
   const fold = (v) => String(v ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase();
   const invKeyOf = (v) => (BP().invKeyOf ? BP().invKeyOf(v) : fold(v).replace(/[^a-z0-9]+/g, " ").trim());
   const mstOf = (c) => { const s = String(c || "").trim(); return /^\d{10}(-\d{3})?$/.test(s) ? s : ""; };
+  // "#cdt/100%" gõ tay: decodeURIComponent ném URIError (soát #1488 mục 6) → dùng chữ như gõ.
+  const decodeHash = (s) => { try { return decodeURIComponent(s); } catch { return s; } };
   const timeOf = (v) => { const t = v ? Date.parse(v) : NaN; return Number.isFinite(t) ? t : null; };
   // Năm theo giờ Việt Nam.
   const yearOf = (iso) => { const t = timeOf(iso); return t == null ? "" : String(new Date(t + 7 * 36e5).getUTCFullYear()); };
   const PROV_PREFIX = /^(tỉnh|thành\s*phố|tp\.?)\s+/i;
   // Tỉnh để hiện: cùng cách chọn phần như provinceOf của bidprice.js ("Xã A, Huyện B, Tỉnh C" → C), giữ dấu.
+  // "Toàn quốc" / "Cả nước" không phải một tỉnh (soát #1488 mục 4): không tỉnh, không vào ô lọc.
+  const NOT_PROV = /^(toàn\s*quốc|cả\s*nước|nhiều\s*tỉnh)$/iu;
   function provName(loc) {
     const parts = String(loc || "").split(/\s*[,;]\s*/).map((x) => x.trim()).filter(Boolean);
-    const p = parts.find((x) => PROV_PREFIX.test(x)) || parts[parts.length - 1] || "";
-    return p.replace(PROV_PREFIX, "").trim();
+    const p = (parts.find((x) => PROV_PREFIX.test(x)) || parts[parts.length - 1] || "").replace(PROV_PREFIX, "").trim();
+    return NOT_PROV.test(p) ? "" : p;
   }
-  const provKeyOf = (loc) => (BP().provinceOf ? BP().provinceOf(loc) : invKeyOf(provName(loc)));
+  const provKeyOf = (loc) => (!provName(loc) ? "" : BP().provinceOf ? BP().provinceOf(loc) : invKeyOf(provName(loc)));
   const median = (xs) => { const a = [...xs].sort((x, y) => x - y), n = a.length; return n ? (n % 2 ? a[(n - 1) / 2] : (a[n / 2 - 1] + a[n / 2]) / 2) : null; };
   const countBy = (items, keyOf) => {
     const m = new Map();
@@ -40,13 +44,25 @@
   // ---------- Một gói, một phần (lô) ----------
   // Lý do nhà thầu không trúng / bị loại theo chữ nguồn ghi (thứ tự quyết định: câu "không đánh giá do xếp thứ 3" là xếp hạng).
   const REASONS = [
-    ["rank", "Không xét tiếp vì xếp hạng sau", /xếp\s*(hạng|thứ)|không\s*(được\s*)?(xem\s*xét|đánh\s*giá)\s*(tiếp|do|vì)|giá\s*(dự\s*thầu\s*)?(sau\s*giảm\s*giá\s*)?cao\s*hơn/i],
+    // Soát #1488 (mục 1): "Không đánh giá", "Không phải giá chào thấp nhất", "Giá chào cao hơn nhà thầu trúng", "đánh giá theo
+    // quy trình 02", "XH 3" là lý do về giá / thứ hạng, trước đây rơi vào "khác".
+    ["rank", "Không xét tiếp vì giá / xếp hạng", new RegExp([
+      String.raw`xếp\s*(hạng|thứ)|(?<![\p{L}])XH\s*\d`,
+      String.raw`^\s*không\s*(được\s*)?(xem\s*xét\s*)?(tiến\s*hành\s*|thực\s*hiện\s*)?(đánh\s*giá|xét)(?!\s*(đạt|đáp))`,
+      String.raw`không\s*(được\s*)?(xem\s*xét|đánh\s*giá)\s*(tiếp|do|vì)`,
+      String.raw`(không|chưa)\s*(phải|đạt|xếp)?\s*(là\s*)?(nhà\s*thầu\s*có\s*)?(giá|gía)\s*(dự\s*thầu\s*|chào\s*(thầu\s*)?)?thấp\s*nhất`,
+      String.raw`(giá|gía)[^.;]{0,60}(không\s*(phải|xếp|đạt)[^.;]{0,20}thấp\s*nhất|cao\s*hơn|(chưa|không|kém)\s*cạnh\s*tranh|vượt\s*giá)`,
+      String.raw`(cạnh\s*tranh|yêu\s*cầu)\s*về\s*giá|quy\s*trình\s*0?2`,
+    ].join("|"), "iu")],
     ["tech", "Không đạt kỹ thuật", /kỹ\s*thuật|E-?HSĐXKT|\bYCKT\b|chương\s*V\b/i],
     ["cap", "Không đạt năng lực, kinh nghiệm", /năng\s*lực|kinh\s*nghiệm|hợp\s*đồng\s*tương\s*tự|doanh\s*thu|tài\s*chính/i],
     ["valid", "Hồ sơ không hợp lệ", /hợp\s*lệ|bảo\s*đảm|bảo\s*lãnh|tư\s*cách/i],
     ["other", "Lý do khác", /[^\s]/],
   ];
-  const reasonKind = (s) => (REASONS.find(([, , re]) => re.test(String(s || ""))) || REASONS[REASONS.length - 1])[0];
+  // Câu nói thẳng là trượt kỹ thuật thì là kỹ thuật dù có chữ xếp hạng / không đánh giá tiếp ("Không xếp hạng (do không đáp ứng
+  // yêu cầu kỹ thuật …)", "… không đáp ứng … về kỹ thuật nên không được đánh giá tiếp").
+  const TECH_FAIL = /không\s*(đáp\s*ứng|đạt)[^.;]{0,60}kỹ\s*thuật/iu;
+  const reasonKind = (s) => (TECH_FAIL.test(String(s || "")) ? "tech" : (REASONS.find(([, , re]) => re.test(String(s || ""))) || REASONS[REASONS.length - 1])[0]);
   // Yêu cầu kỹ thuật hay gặp: đọc ở bản tóm tắt Chương V do bot đọc (bidhist config.text) và cột "xuất xứ yêu cầu" của
   // dòng hàng (goods.reqOrigin). Chỉ là chữ có mặt, không suy ra.
   const REQS = [
@@ -56,8 +72,33 @@
     ["vn", "Nêu Việt Nam (xuất xứ)", /xuất\s*xứ[^.;\n]{0,40}việt\s*nam|việt\s*nam[^.;\n]{0,20}xuất\s*xứ/iu],
   ];
 
+  // Giá trúng / giá gói và đ/kVA (soát #1488 B1, điều phối 12/12/2026): chỉ phần lĩnh vực Hàng hoá (bidhist `field` = HH) thật
+  // sự mua máy phát. Bỏ xây lắp / hỗn hợp / phi tư vấn (tên gói có chữ "máy phát điện" nhưng giá trúng là cả công trình: 62,5 tỷ
+  // cho "Nhà để máy phát điện…"), phần sửa chữa / di dời (bidKind), và phần mà hàng trúng có dòng không phải tổ máy hay phụ kiện
+  // của nó (máy điều hoà, xe thang, máy chính tàu…; dòng không tên mà có giá cũng là chưa rõ). đ/kVA thêm: số máy phải đọc được từ
+  // dòng hàng trúng (`setsOf`), không mặc định 1 máy (phần "máy phát 12 kVA giao tại kho" trúng 76,8 tỷ không có dòng hàng), kVA
+  // đọc từ dòng tổ máy rồi tên phần, bỏ dung sai sau "±" trước khi đọc ("7±0,5KVA" là 7 kVA, như noTolerance của Cột Công Suất).
+  // Luật riêng màn này: không đổi kvaOf / setsOf dùng chung nên Gợi ý giá không đổi. Không cắt số bằng trần nào.
+  // Dòng của tổ máy: có chữ máy phát / tổ máy / ATS ở bất kỳ đâu. Phụ kiện: dòng MỞ ĐẦU bằng chữ phụ kiện (sau "Cung cấp / Lắp
+  // đặt…"); xét cả dòng thì "Máy điều hoà … nối ống gió", "Ống thép đen đúc D114" lọt (thử 12/12/2026).
+  const SET_CTX = /m[áa]y\s*ph[áa]t|t[ổo]\s*m[áa]y|genset|generator|m[áa]y\s*n[ổo]|\bATS\b|chuy[ểe]n\s*(đ[ổo]i\s*)?ngu[ồo]n/iu;
+  const LEAD = /^(?:\s|[-–:,.;*•]|cung\s*c[ấa]p|l[ắa]p\s*đ[ặa]t|mua\s*s[ắa]m|trang\s*b[ịi]|v[àa]\b|h[ệe]\s*th[ốo]ng)+/iu;
+  // `\b` của JS không coi "ỏ", "ủ" là chữ ("vỏ cách âm" từng không khớp `v[ỏo]\b`): ranh giới chữ viết bằng (?![\p{L}\p{N}]).
+  // Không có: máy biến áp, UPS, thang máy, xe, máy điều hoà, ống thép / ống cấp nước (hàng khác, đắt).
+  const ACCESSORY = /^(?:(?:t[ủu]|c[áa]p|v[ỏo]|b[ểe]|t[ée]c|b[ệe]|co|cb|mcb|mccb|acb|accu|quạt|xăng|diesel|disel|louver)(?![\p{L}\p{N}])|d[âa]y|c[áa]ch\s*[âa]m|ch[ốo]ng\s*[ồo]n|b[ồo]n|th[ùu]ng\s*(d[ầa]u|nhi[êe]n)|d[ầa]u|nhi[êe]n\s*li[ệe]u|dung\s*d[ịi]ch|[ốo]ng\s*(kh[óo]i|x[ảa]|tho[áa]t|b[ôo]|ti[êe]u|nh[ựu]a|hdpe|g[âa]n|xo[ắa]n|lu[ồo]n)|kh[óo]i|h[ộo]p\s*(tho[áa]t|c[ầa]u\s*dao)|c[ửu]a\s*(tho[áa]t|l[ấa]y)\s*gi[óo]|k[ée]t\s*n[ưu][ớo]c|(b[ộo]\s*)?sinh\s*h[àa]n|b[ảa]ng\s*đi[ềe]u\s*khi[ểe]n|b[ộo]\s*đi[ềe]u\s*t[ốo]c|đ[èe]n\s*b[áa]o|đ[ầa]u\s*(c[ốo]t|cos|c[ựu]c)|đ[ấa]u\s*n[ốo]i|d[ịi]ch\s*v[ụu]|c[ôo]ng\s*(v[ậa]n|l[ắa]p|nh[âa]n)|th[áa]o\s*(g[ỡo]|d[ỡo])|g[óo]i\s*v[ậa]t|c[áa]c\s*(ph[ụu]|d[ịi]ch|v[ậa]t)|b[ìi]nh\s*([ắa]c|acc)|b[ộo]\s*l[ọo]c|nghi[ệe]m\s*thu|gom\s*nhi[ệe]t|p[ôo](?![\p{L}\p{N}])|h[ộo]p|l[òo]\s*xo|gi[ảa]m\s*ch[ấa]n|c[ầa]u\s*ch[ìi]|k[ẹe]p|c[ọo]c\s*(th[ée]p|ti[ếe]p)|kh[íi]\s*th[ảa]i|thu\s*gi[óo]|container\s*c[áa]ch|ki[ểe]m\s*đ[ịi]nh|th[ôo]ng\s*gi[óo]|gi[ảa]m\s*(thanh|[âa]m)|ti[êe]u\s*[âa]m|[ắa]c\s*quy|acquy|battery|s[ạa]c|b[ơo]m\s*(d[ầa]u|nhi[êe]n)|v[ậa]n\s*chuy[ểe]n|nh[âa]n\s*c[ôo]ng|th[ửu]\s*(t[ảa]i|nghi[ệe]m)|t[ảa]i\s*gi[ảa]|đ[àa]o\s*t[ạa]o|chuy[ểe]n\s*giao|b[ảa]o\s*(h[àa]nh|d[ưu][ỡo]ng|tr[ìi])|m[óo]ng|b[ệe]\b|gi[áa]\s*đ[ỡo]|khung|ph[ụu]\s*ki[ệe]n|v[ậa]t\s*t[ưu]|chi\s*ph[íi]|aptomat|mccb|acb|c[ầa]u\s*dao|thanh\s*c[áa]i|ti[ếe]p\s*đ[ịi]a|ch[ốo]ng\s*s[ée]t|đ[ồo]ng\s*h[ồo]|b[ộo]\s*đi[ềe]u\s*khi[ểe]n|h[òo]a\s*đ[ồo]ng\s*b[ộo]|m[áa]ng|thang\s*c[áa]p|l[ọo]c|nh[ớo]t|n[ưu][ớo]c\s*l[àa]m\s*m[áa]t|ph[ầa]n\s*m[ềe]m|t[àa]i\s*li[ệe]u)/iu;
+  const FIELD_VI = { HH: "Hàng hoá", XL: "Xây lắp", PTV: "Phi tư vấn", TV: "Tư vấn", HON_HOP: "Hỗn hợp" };
+  const noTol = (s) => String(s || "").replace(/\s*(?:±|\+\/-|\+-)\s*\d+(?:[.,]\d+)?\s*%?/g, "");
+  const kvaIn = (s) => (BP().kvaOf && s ? BP().kvaOf(noTol(s)) : null);
+  // Dòng hàng trúng không phải tổ máy hay phụ kiện của nó: phần hỗn hợp, không tính giá.
+  const otherGoods = (goods) => goods.filter((g) => {
+    const t = [g.name, g.code].filter(Boolean).join(" ").trim();
+    if (!t) return Number(g.unitPrice) > 0 || Number(g.qty) > 0;
+    const s = t.normalize("NFC");
+    return !(BP().wonSetRow ? BP().wonSetRow(g) : false) && !SET_CTX.test(s) && !ACCESSORY.test(s.replace(LEAD, ""));
+  });
   function lotRowsOf(key, d, ownTax) {
     const B = BP(), lots = d?.lots || [], multi = lots.length > 1, genset = B.isGensetName ? B.isGensetName(d.bidName) : true;
+    const hh = String(d?.field || "") === "HH";
     return lots.map((lot, i) => {
       const bs = lot.bidders || [], name = (multi && lot.lotName) || d.bidName || "";
       const price = Number(lot.price ?? (multi ? null : d.estimatedPrice)) || null;
@@ -65,12 +106,26 @@
       const supply = !B.bidKind || B.bidKind(name) === "supply";
       const raw = price > 0 && wp > 0 ? wp / price : null;
       const goods = B.lotGoods ? B.lotGoods(lot) : lot.goods || [];
-      const kva = (B.kvaOf && (B.kvaOf(lot.lotName) || (multi ? null : B.kvaOf(d.bidName)))) || (B.cfgKva ? B.cfgKva(d, multi) : null) || null;
-      let perKva = null, units = null;
-      if (wp && genset && supply && B.setsOf && B.unitsOf) {
+      const kva = kvaIn(lot.lotName) || (multi ? null : kvaIn(d.bidName)) || (B.cfgKva ? B.cfgKva(d, multi) : null) || null;
+      const others = otherGoods(lot.goods || []);
+      // Vì sao phần có giá trúng mà không vào thống kê giá (hiện ở bảng Lịch sử gói).
+      const priceWhy = !wp ? "" : !hh ? `lĩnh vực ${FIELD_VI[d?.field] || d?.field || "không ghi"}, không phải hàng hoá` : !genset || !supply ? "không phải mua sắm máy phát (sửa chữa, di dời…)"
+        : others.length ? `hàng trúng có hàng khác máy phát (${String(others[0].name || "dòng không tên").slice(0, 40)}${others.length > 1 ? ` và ${others.length - 1} dòng khác` : ""})` : "";
+      let perKva = null, units = null, kvaWhy = "";
+      if (wp && !priceWhy && B.setsOf) {
         const sets = B.setsOf(goods, wp);
-        units = B.unitsOf(name, goods, wp);
-        perKva = sets.unsized ? null : sets.kva ? wp / sets.kva : kva ? wp / (kva * (units || 1)) : null;
+        units = sets.units || null;
+        const setRows = goods.filter((g) => (B.wonSetRow ? B.wonSetRow(g) : true) && Number(g.qty) > 0);
+        const ks = setRows.map((g) => kvaIn([g.name, g.code, g.desc].join(" "))).filter(Boolean);
+        // Dòng tổ máy không ghi kVA: chỉ kVA trong TÊN phần / gói; không lấy cỡ lớn nhất của bản tóm tắt HSMT (cfgKva): IB2300177056
+        // là 5 máy 1 pha 40,9 triệu / máy mà HSMT tóm tắt ghi 58 kVA (0,7 triệu/kVA vô lý).
+        const nameKva = kvaIn(lot.lotName) || (multi ? null : kvaIn(d.bidName));
+        const K = ks.length ? (Math.max(...ks) <= Math.min(...ks) * 1.15 ? ks[0] : null) : nameKva;
+        if (!units) kvaWhy = "hàng trúng không ghi số máy";
+        else if (sets.unsized) kvaWhy = "các máy khác cỡ, không đọc đủ công suất";
+        else if (sets.kva) perKva = wp / sets.kva;
+        else if (K) perKva = wp / (K * units);
+        else kvaWhy = ks.length ? "các dòng tổ máy ghi công suất khác nhau" : "không đọc được công suất";
       }
       const tax = (b) => (B.taxKey ? B.taxKey(b) : String(b.taxCode || "").replace(/\D/g, "") || String(b.name || "").trim().toUpperCase());
       const own = ownTax ? bs.filter((b) => String(b.taxCode || "").replace(/\D/g, "") === ownTax) : [];
@@ -84,7 +139,7 @@
       }) : [];
       return {
         id: `${key}|${i}`, key, i, lotNo: lot.lotNo || "", lotName: multi ? lot.lotName || "" : "", multi, name, price, wp, nb: bs.length, supply, genset,
-        ratioRaw: raw, ratio: raw && raw >= RATIO_LO && raw <= RATIO_HI && genset && supply ? raw : null, kva, units, perKva,
+        ratioRaw: raw, ratio: raw && raw >= RATIO_LO && raw <= RATIO_HI && !priceWhy ? raw : null, kva, units, perKva, priceWhy, kvaWhy, field: d?.field || "",
         winner: w ? { name: w.name || "", id: tax(w), venture: w.venture || "" } : null,
         bidders: bs.map((b) => ({ name: b.name || "", id: tax(b), price: Number(B.bdPrice ? B.bdPrice(b) : b.bidPrice) || null, won: !!b.won, reason: String(b.reason || "").trim() })),
         reqOrigins: (lot.goods || []).map((g) => String(g.reqOrigin || "").trim()).filter(Boolean),
@@ -115,10 +170,11 @@
   // tenders: gói của trang (allTenders, không có dự án); docs: histDocs() (bidhist máy phát + bidders/<key> của gói theo dõi).
   // Gói chỉ có trong docs cũng được tính, khi là gói máy phát (isGensetName, như màn Nhà thầu); gói của danh sách trang đã là
   // gói máy phát (bot lọc khi lấy, Khoa thêm tay) nên không lọc lại, để bấm tên chủ đầu tư ở gói nào cũng ra trang.
-  function build(tenders, docs, { ownTax = "", now = Date.now() } = {}) {
-    const B = BP(), isG = B.isGensetName || (() => true), byKey = new Map();
-    for (const t of tenders || []) { const k = t._key || t.notifyNo; if (k) byKey.set(k, t); }
-    for (const [k, d] of Object.entries(docs || {})) if (!byKey.has(k) && isG(d.bidName)) byKey.set(k, { _key: k, notifyNo: d.notifyNo || k, bidName: d.bidName });
+  // deleted: gói người dùng đã xoá (state.deleted) không hiện, như danh sách gói (soát #1488 mục 2).
+  function build(tenders, docs, { ownTax = "", now = Date.now(), deleted = null } = {}) {
+    const B = BP(), isG = B.isGensetName || (() => true), byKey = new Map(), gone = (k) => !!deleted?.[k];
+    for (const t of tenders || []) { const k = t._key || t.notifyNo; if (k && !gone(k)) byKey.set(k, t); }
+    for (const [k, d] of Object.entries(docs || {})) if (!byKey.has(k) && !gone(k) && isG(d.bidName)) byKey.set(k, { _key: k, notifyNo: d.notifyNo || k, bidName: d.bidName });
     const rows = [...byKey.entries()].map(([k, t]) => tenderOf({ ...t, _key: k }, docs?.[k], ownTax)).filter((r) => r.inv || r.code);
     // Hợp nhất: cùng khoá tên, hoặc cùng MST.
     const parent = new Map(), find = (x) => { while (parent.get(x) !== x) { parent.set(x, parent.get(parent.get(x))); x = parent.get(x); } return x; };
@@ -257,7 +313,7 @@
     const SORT = { n: ["Số gói máy phát", (g) => g.n], open: ["Gói đang mở", (g) => g.open.length], sum: ["Tổng giá gói", (g) => g.sum], last: ["Gói gần nhất", (g) => g.last], nb: ["Nhà thầu / phần", (g) => g.avgNb ?? -1], name: ["Tên A–Z", null] };
     function index() {
       const sig = env.sig();
-      if (!memo.idx || sig.length !== memo.sig.length || sig.some((x, i) => x !== memo.sig[i])) memo = { sig, idx: build(env.tenders(), env.docs(), { ownTax: env.OUR_TAX, now: Date.now() }) };
+      if (!memo.idx || sig.length !== memo.sig.length || sig.some((x, i) => x !== memo.sig[i])) memo = { sig, idx: build(env.tenders(), env.docs(), { ownTax: env.OUR_TAX, now: Date.now(), deleted: env.deleted?.() }) };
       return memo.idx;
     }
     const vnd = (n) => (n ? env.fmtVnd(n) : "—");
@@ -270,7 +326,7 @@
     const setUrl = () => { try { if (view.id) history.replaceState(history.state, "", "#cdt/" + encodeURIComponent(view.id)); else env.setScreenUrl("inv"); } catch {} };
     function open(name = null, scroll) {
       view = { ...view, id: name || null, focus: null, limit: 200 };
-      env.modal(env.mBanner("inv", "Chủ đầu tư", "Bên mua máy phát điện trên muasamcong: gói đã mời, giá trúng, nhà thầu", "", "#chu-dau-tu") + '<div id="invBody"><div class="mscroll"><div class="note">Đang tải lịch sử thầu...</div></div></div>',
+      env.modal(env.mBanner("inv", "Chủ đầu tư", "Gói đã mời và giá trúng", "", "#chu-dau-tu") + '<div id="invBody"><div class="mscroll"><div class="note">Đang tải lịch sử thầu...</div></div></div>',
         () => env.load().then(() => { render(); if (scroll) env.mScroll().scrollTop = scroll; }), "wide pane");
       setUrl();
     }
@@ -377,7 +433,7 @@
     function priceHtml(D) {
       return sec("Giá trúng so với giá gói", h`<div>${raw(statLine(D.ratio, pct, "phần mua sắm máy phát có giá gói và giá trúng"))}</div>
         <div style="margin-top:6px">Giá trúng theo kVA: ${raw(statLine(D.perKva, (v) => env.fmtVnd(Math.round(v)) + "/kVA", "phần đọc được công suất và số máy"))}</div>
-        <div class="muted small" style="margin-top:6px">Chỉ tính phần mua sắm máy phát (không sửa chữa, bảo dưỡng, di dời), giá trúng 30–102% giá gói như Gợi ý giá; giá theo kVA chia cho công suất × số máy đọc được từ tên phần / hàng trúng (cách của Gợi ý giá). Phần khác vẫn có ở bảng Lịch sử gói.</div>`);
+        <div class="muted small" style="margin-top:6px">Chỉ tính phần lĩnh vực Hàng hoá mua máy phát: bỏ xây lắp, hỗn hợp, sửa chữa, di dời và phần có hàng trúng khác máy phát (điều hoà, xe, máy tàu…); giá trúng trong 30–102% giá gói. Giá theo kVA chỉ tính phần mà hàng trúng ghi số máy, chia cho công suất × số máy. Phần không tính vẫn có ở bảng Lịch sử gói, kèm lý do.</div>`);
     }
     function competeHtml(D) {
       const c = D.competition;
@@ -429,7 +485,7 @@
       return sec("Công ty mình", h`Đã dự ${raw(fl(`${o.joined.n} phần`, "phần công ty đã dự", o.joined.ids))} · trúng ${raw(fl(String(o.won.n), "phần công ty trúng", o.won.ids))} · không trúng ${raw(fl(String(o.lost.n), "phần công ty không trúng", o.lost.ids))}${raw(o.pending.n ? h` · chưa có kết quả ${raw(fl(String(o.pending.n), "phần chưa có kết quả", o.pending.ids))}` : "")}`);
     }
     function formHtml(D) {
-      const FIELD = { HH: "Hàng hoá", XL: "Xây lắp", PTV: "Phi tư vấn", TV: "Tư vấn", HON_HOP: "Hỗn hợp" };
+      const FIELD = FIELD_VI;
       if (!D.forms.length && !D.fields.length) return "";
       return sec("Hình thức lựa chọn, lĩnh vực", h`<div>${raw(D.forms.map((x) => h`${env.BID_FORM[x.key] || x.key} ${raw(fl(`(${x.n})`, env.BID_FORM[x.key] || x.key, x.ids))}`).join(" · "))}</div>
         <div class="muted small" style="margin-top:4px">${raw(D.fields.map((x) => h`${FIELD[x.key] || x.key} ${raw(fl(`(${x.n})`, FIELD[x.key] || x.key, x.ids))}`).join(" · "))}</div>`);
@@ -455,7 +511,8 @@
           <td data-l="Ngày">${day(r.close || r.opened || r.pub)}</td>
           <td><div><a href="#" data-invtender="${r.key}"><b>${r.bidName || r.key}</b></a></div>${raw(l?.lotName ? h`<div class="small">${l.lotName}</div>` : "")}
             <div class="muted small"><a href="${env.keyLink(r.key, r.url)}" target="_blank" rel="noopener" title="Mở trên muasamcong">${r.notifyNo} ↗</a>${[l?.kva ? `${l.kva.toLocaleString("vi-VN")} kVA${l.units > 1 ? ` × ${l.units} máy` : ""}` : "", env.BID_FORM[r.form] || r.form].filter(Boolean).map((x) => " · " + x).join("")} ${raw(status(r, l))}</div>
-            ${raw(l && setText(l).length ? h`<div class="muted small">Hàng trúng: ${setText(l).join(" | ")}</div>` : "")}</td>
+            ${raw(l && setText(l).length ? h`<div class="muted small">Hàng trúng: ${setText(l).join(" | ")}</div>` : "")}
+            ${raw(l?.priceWhy ? h`<div class="muted small invwhy">Không tính vào thống kê giá: ${l.priceWhy}.</div>` : l?.wp && !l.perKva && l.kvaWhy ? h`<div class="muted small invwhy">Không tính giá theo kVA: ${l.kvaWhy}.</div>` : "")}</td>
           <td class="num" data-l="Giá gói">${vnd(l ? l.price : r.price)}</td>
           <td class="num" data-l="Giá trúng">${raw(l?.wp ? h`<b>${env.fmtVnd(l.wp)}</b>${raw(l.ratioRaw ? h`<div class="muted small">${pct(l.ratioRaw)} giá gói</div>` : "")}${raw(l.perKva ? h`<div class="muted small">${env.fmtVnd(Math.round(l.perKva))}/kVA</div>` : "")}` : "—")}</td>
           <td data-l="Nhà thầu">${raw(l?.nb ? h`<div class="small">${l.nb} nhà thầu</div>${raw(l.winner ? h`<div class="small">Trúng: ${raw(env.bdLink(l.winner.id, l.winner.name))}</div>` : "")}${raw(l.own ? h`<div><span class="chip ${l.own.won ? "ok" : l.final ? "bad" : "mut"}">Công ty mình ${l.own.won ? "trúng" : l.final ? "không trúng" : "đã dự"}</span></div>` : "")}` : "—")}</td></tr>`).join(""))}</tbody></table></div>`;
@@ -484,7 +541,7 @@
 .invbt{height:8px;border-radius:4px;background:var(--panel2);overflow:hidden}.invbt i{display:block;height:100%;background:var(--violet)}
 .invfocus{display:flex;gap:8px;align-items:center;flex-wrap:wrap}tr[data-invgo]{cursor:pointer}
 #invBody td.num[data-l]::before,#invBody td.num .muted{font-family:var(--f-body)}
-@media (max-width:640px){.invbar{grid-template-columns:84px minmax(30px,1fr) auto}.invkpi .kv{font-size:18px}}`;
+@media (max-width:640px){.invbar{grid-template-columns:84px minmax(30px,1fr) auto}.invkpi{padding:10px 10px;min-width:0}.invkpi .kv{font-size:15px;white-space:nowrap}}`;
       document.head.appendChild(st);
     }
     return {
@@ -493,7 +550,7 @@
       restore(name, scroll) { if ($("#invBody")) { view = { ...view, id: name || null, focus: null }; render(); setUrl(); } else open(name, scroll); },
       current: () => ($("#invBody") ? view.id : null),
       fromUrl() {
-        const hs = location.hash, name = hs.startsWith("#cdt/") ? decodeURIComponent(hs.slice(5)) : hs === "#chu-dau-tu" ? null : undefined;
+        const hs = location.hash, name = hs.startsWith("#cdt/") ? decodeHash(hs.slice(5)) : hs === "#chu-dau-tu" ? null : undefined;
         if (name === undefined) return;
         if ($("#invBody")) { if (view.id !== name) { view = { ...view, id: name, focus: null }; render(); } return; }
         open(name);
@@ -511,5 +568,5 @@
     };
   }
 
-  root.GenbidInvestor = { build, detail, dupes, tenderOf, lotRowsOf, provName, mstOf, reasonKind, tokensOf, screen, MIN_N, SOON_DAYS, REASONS, REQS };
+  root.GenbidInvestor = { build, detail, dupes, tenderOf, lotRowsOf, provName, mstOf, reasonKind, decodeHash, otherGoods, tokensOf, screen, MIN_N, SOON_DAYS, REASONS, REQS };
 })(typeof window !== "undefined" ? window : globalThis);

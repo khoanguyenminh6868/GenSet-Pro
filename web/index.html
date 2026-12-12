@@ -1682,12 +1682,12 @@ function openList(k) {
 // Chủ đầu tư (Khoa 12/12/2026: màn riêng ngang hàng Nhà thầu, mã ở web/investor.js). Bấm tên chủ đầu tư ở chi tiết gói, link
 // cũ /#cdt/<tên> và danh sách "inv:<tên>" cũ đều mở màn này (trước đây là một danh sách trong ngăn kéo).
 const invHref = (name) => "#cdt/" + encodeURIComponent(name);
-const invOfUrl = () => (location.hash.startsWith("#cdt/") ? decodeURIComponent(location.hash.slice(5)) : null);
+const invOfUrl = () => (location.hash.startsWith("#cdt/") ? window.GenbidInvestor.decodeHash(location.hash.slice(5)) : null);
 let invScr = null;
 // Tạo lúc dùng lần đầu: các hàm vẽ (mBanner, filtToggle…) khai báo sau đoạn này trong tệp.
 const INV = () => (invScr ||= window.GenbidInvestor.screen({
   h, raw, fmtVnd, fmtDate, modal, mBanner, mScroll, filtToggle, bindFilt, filtNote, timeLeft, keyLink, BID_FORM, OUR_TAX, setScreenUrl,
-  load: () => loadHist(), ready: () => !!state.bidhist, docs: () => histDocs(), rawDocs: () => state.bidhist,
+  load: () => loadHist(), ready: () => !!state.bidhist, docs: () => histDocs(), rawDocs: () => state.bidhist, deleted: () => state.deleted,
   tenders: () => allTenders().filter((t) => !isProject(t)).map((t) => ({ ...t, open: !isClosed(t), cancelled: isCancelled(t) })),
   sig: () => [state.bidhist, state.bidders, state.feed, state.seen, state.tracked, state.manual, state.deleted],
   bdLink: (id, name) => bdNameLink({ taxCode: id, name }),

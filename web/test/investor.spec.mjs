@@ -21,6 +21,9 @@ const A = {
   IB2597100004: H("IB2597100004", { investorName: "Cảng hàng không BỊA", investorCode: "z000999001", location: "Thành phố Hà Nội", estimatedPrice: 3500000000, bidName: "Mua sắm máy phát điện dự phòng (gói BỊA)",
     lots: [L(1000000000, [B("Nhà thầu BỊA Hai", "9991000002", 700000000, true)], { lotNo: "P1", lotName: "Phần 1: Máy phát điện 100 kVA" }),
       L(2000000000, [B("Nhà thầu BỊA Ba", "9991000003", 1900000000, true), B("Nhà thầu BỊA Một", "9991000001", 1950000000)], { lotNo: "P2", lotName: "Phần 2: Máy phát điện 200 kVA" })] }),
+  // Soát #1488 B1: phần xây lắp có chữ "máy phát điện" không vào thống kê giá, bảng ghi lý do.
+  IB2597100005: H("IB2597100005", { investorName: "Ban xây lắp BỊA", investorCode: "", field: "XL", bidName: "Xây dựng nhà làm việc; Nhà để máy phát điện 75 kVA (gói BỊA)", estimatedPrice: 60000000000,
+    lots: [L(60000000000, [B("Nhà thầu BỊA Bốn", "9991000004", 55000000000, true)])] }),
 };
 test.use({ patch: { colls: { bidhist: A } } });
 const ALL_A = ["IB2597100002", "IB2597100001", "IB2597100003"]; // mới đăng trước
@@ -49,8 +52,9 @@ for (const device of ["máy tính", "điện thoại"]) {
       await page.locator("#invProv").selectOption("");
       await page.locator("#invQ").fill("bia");
       await page.locator("#invSort").selectOption("sum");
-      await expect(page.locator("#invList tr[data-invgo]")).toHaveCount(2);
-      await expect(page.locator("#invList tr[data-invgo]").first()).toHaveAttribute("data-invgo", "Cảng hàng không BỊA"); // 3,5 tỷ > 3 × 1 tỷ
+      await expect(page.locator("#invList tr[data-invgo]")).toHaveCount(3);
+      await expect(page.locator("#invList tr[data-invgo]").nth(0)).toHaveAttribute("data-invgo", "Ban xây lắp BỊA"); // 60 tỷ
+      await expect(page.locator("#invList tr[data-invgo]").nth(1)).toHaveAttribute("data-invgo", "Cảng hàng không BỊA"); // 3,5 tỷ > 3 × 1 tỷ
       await page.locator("#invSort").selectOption("n");
       await expect(page.locator("#invList tr[data-invgo]").first()).toHaveAttribute("data-invgo", INV_A); // 3 gói > 1 gói
       await tap(page.locator(`#invList tr[data-invgo="${INV_A}"] .hlname`));
@@ -130,6 +134,16 @@ for (const device of ["máy tính", "điện thoại"]) {
     });
   });
 }
+
+test("phần xây lắp không vào giá trúng / đ/kVA, bảng ghi lý do; #cdt/100% gõ tay không lỗi", async ({ page }) => {
+  await openApp(page, "#cdt/" + encodeURIComponent("Ban xây lắp BỊA"));
+  await invAt(page, "Ban xây lắp BỊA");
+  await expect(page.locator("#invBody section", { hasText: "Giá trúng so với giá gói" })).toContainText("Chưa có phần mua sắm máy phát");
+  await expect(page.locator("#invHist .invwhy")).toHaveText("Không tính vào thống kê giá: lĩnh vực Xây lắp, không phải hàng hoá.");
+  await page.goto("/#cdt/100%");
+  await page.reload();
+  await expect(page.locator("#invBody")).toContainText('Không có gói máy phát nào của chủ đầu tư "100%"'); // lỗi console (URIError) thì fixtures báo đỏ
+});
 
 for (const theme of ["dark", "light"]) {
   test(`giao diện ${theme === "dark" ? "tối" : "sáng"}: chữ tên chủ đầu tư và số đọc được trên nền`, async ({ page }) => {
