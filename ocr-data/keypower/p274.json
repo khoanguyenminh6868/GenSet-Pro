@@ -1492,10 +1492,6 @@
    "model": [
     "KP-M1125P"
    ],
-   "power": [
-    "8900/1125",
-    null
-   ],
    "rpm": [
     "1500"
    ],
@@ -1572,6 +1568,12 @@
    "coolSilent": [
     "50°C tropical radiator"
    ],
+   "oil": [
+    "130 L"
+   ],
+   "coolant": [
+    "120 L"
+   ],
    "speedStab": [
     "≤5%"
    ],
@@ -1580,6 +1582,9 @@
    ],
    "exhTemp": [
     "555°C"
+   ],
+   "intake": [
+    "1.15 m3/s"
    ],
    "fuelEsp": [
     "267.4 L/H"
@@ -1632,10 +1637,8 @@
    "coolAir": "ô có 7 nét chữ, chữ đọc \"40 m3/h\" cần 6",
    "vadj": "không đủ phiếu: \"25%\" \"=>5%\"",
    "ip": "không đủ phiếu: \"P23\"",
-   "layout": "tờ in \"Vertical in-line\" trái với mã động cơ \"18V 2000 G65\" là máy chữ V: để trống",
-   "intake": "\"1.15 m3/s\" ngoài khoảng hợp lý 319–1260 m3/min ở 8900 kW (soát #1483 C2): để trống, không sửa số",
-   "oil": "\"130 L\" ngoài khoảng hợp lý 229–1580 L ở 8900 kW (soát #1483 C2): để trống, không sửa số",
-   "coolant": "\"120 L\" ngoài khoảng hợp lý 258–3930 L ở 8900 kW (soát #1483 C2): để trống, không sửa số"
+   "power": "kW / kVA lệch hệ số 0,8 quá 2 %: \"8900/1125\" (0,8 × 1125 = 900 kW): để trống, không lấy số web / cột kia, soát ảnh",
+   "layout": "tờ in \"Vertical in-line\" trái với mã động cơ \"18V 2000 G65\" là máy chữ V: để trống"
   },
   "eye": [
    "prime"

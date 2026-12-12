@@ -1490,7 +1490,7 @@
     "KP-P250P"
    ],
    "power": [
-    "220/250",
+    null,
     "220/275"
    ],
    "rpm": [
@@ -1625,6 +1625,7 @@
    "ip": "không đủ phiếu: \"P23\"",
    "bore": "thiếu một trong ba số nên không kiểm được",
    "cyl": "thiếu một trong ba số nên không kiểm được",
+   "power": "kW / kVA lệch hệ số 0,8 quá 2 %: \"220/250\" (0,8 × 250 = 200 kW): để trống, không lấy số web / cột kia, soát ảnh",
    "backP": "\"35 kPa\" ngoài khoảng hợp lý 1.29–14.8 kPa ở 220 kW (soát #1483 C2): để trống, không sửa số",
    "tank": "cột 1: \"100\" ngoài khoảng hợp lý 139–759 L ở 220 kW (soát #1483 C2): để trống, không sửa số; cột 2: \"50\" ngoài khoảng hợp lý 166–957 L ở 220 kW (soát #1483 C2): để trống, không sửa số",
    "weight": "cột 1: \"400\" ngoài khoảng hợp lý 409–8480 kg ở 220 kW (soát #1483 C2): để trống, không sửa số; cột 2: \"610\" ngoài khoảng hợp lý 1410–13400 kg ở 220 kW (soát #1483 C2): để trống, không sửa số"

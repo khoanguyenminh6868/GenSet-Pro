@@ -1488,10 +1488,6 @@
    "model": [
     "KPX-S100P"
    ],
-   "power": [
-    "105/100",
-    "116/110"
-   ],
    "rpm": [
     "1800"
    ],
@@ -1636,7 +1632,9 @@
    "ip": "không đủ phiếu: \"P23\"",
    "bore": "thiếu một trong ba số nên không kiểm được",
    "cyl": "thiếu một trong ba số nên không kiểm được",
-   "weight": "chỉ đọc được một cột: 1230 | 1830"
+   "weight": "chỉ đọc được một cột: 1230 | 1830",
+   "power": "kW / kVA lệch hệ số 0,8 quá 2 %: \"105/100\" (0,8 × 100 = 80 kW): để trống, không lấy số web / cột kia, soát ảnh",
+   "power#2": "kW / kVA lệch hệ số 0,8 quá 2 %: \"116/110\" (0,8 × 110 = 88 kW): để trống, không lấy số web / cột kia, soát ảnh"
   },
   "eye": [
    "prime",
