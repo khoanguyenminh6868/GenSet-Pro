@@ -4732,6 +4732,54 @@ function gsRowsHtml(r) {
       <td data-l="Công suất" class="small">${raw(Object.entries(u.power || {}).map(([k, p]) => h`<div>${CAT_RATING[k] || k}: <b>${catPow(p)}</b></div>`).join("") || "—")}</td>
       <td data-l="Nguồn" class="small">${raw(src(u))}</td></tr>`; }).join(""))}</tbody></table></div>`;
 }
+// Thông số chuẩn của động cơ / đầu phát / BĐK lắp kèm (to-may-tach-dong-co PR 2, Khoa 12/12/2026): MỘT doc mỗi bộ phận
+// (window.genbidSpecStdPart → api/specstd.js ?part=&key=), tải CHỈ khi mở chi tiết, nhớ trong trang. Doc bộ phận gộp mọi NCC nên dấu
+// phiên bản kiểm riêng các NCC của doc (gsPartCheck); lệch thì câu lý do, không hiện số.
+const gsPartStd = new Map(); // "<part>:<khoá>" → Promise | { st: "ok" | "none" | "error", doc, why, status }
+function gsPartStdOf(part, key, openId) {
+  if (!window.genbidSpecStdPart || !specStdOn()) return { st: "off" };
+  const id = `${part}:${key}`, m = gsPartStd.get(id);
+  if (m && !(m instanceof Promise)) return m;
+  if (m) return { st: "loading" };
+  gsPartStd.set(id, (async () => {
+    try { const doc = await window.genbidSpecStdPart(part, key); gsPartStd.set(id, { st: doc ? "ok" : "none", doc }); }
+    catch (e) { gsPartStd.set(id, { st: "error", why: e && e.timeout ? "timeout" : "load", status: Number.isInteger(e?.status) ? e.status : null }); }
+    if ($("#catBody") && catView.kind === "genset" && catView.open === openId) { const sc = $("#catBody .mscroll"), top = sc ? sc.scrollTop : 0; renderCatalog(); const sc2 = $("#catBody .mscroll"); if (sc2) sc2.scrollTop = top; }
+  })());
+  return { st: "loading" };
+}
+function gsPartCheck(x, doc) {
+  if (x.moved) return { why: SPEC_STD_WHY.writing };
+  const sups = (doc.suppliers || []).map((id) => state.supplier?.[id]).filter(Boolean).map((s) => ({ id: s.id, u: docStamp.get(s) }));
+  const c = window.GenbidSpecStd.stampCheck(x.meta, { suppliers: sups, readers: x.readers });
+  return c.ok ? { ok: true } : { why: c.reason === "suppliers" ? "Có nhà cung cấp của model này vừa sửa trên web, bản chuẩn chưa tính tới." : SPEC_STD_WHY[c.reason] || c.reason };
+}
+// Các bộ phận của cấu hình: động cơ / đầu phát của dòng (khoá danh mục), BĐK ghi ở doc tổ máy (khoá danh mục nếu có).
+function gsPartsOf(r, std) {
+  const out = [];
+  for (const m of r.engines) if (!out.some((p) => p.part === "engine" && p.key === m.key)) out.push({ part: "engine", key: m.key, model: m.model, make: m.make });
+  for (const m of r.alternators) if (!out.some((p) => p.part === "alternator" && p.key === m.key)) out.push({ part: "alternator", key: m.key, model: m.model, make: m.make });
+  for (const it of std?.fields?.controller_model || []) {
+    const key = gsPartKey("controller", it.value);
+    if (key && !out.some((p) => p.part === "controller" && p.key === key)) out.push({ part: "controller", key, model: String(it.value), make: gsMakeOf("controller", key) });
+  }
+  return out;
+}
+function gsPartsHtml(r, x) {
+  if (!(x.st === "ok" || x.st === "none")) return "";
+  const TM = window.GenbidToMay, parts = gsPartsOf(r, x.doc);
+  const noEng = r.noEngine ? h`<h4>Thông số động cơ</h4><div class="note">Các dòng bảng của cấu hình này không có mã động cơ đọc được: không có thông số động cơ để hiện.</div>` : "";
+  return noEng + parts.map((p) => {
+    const y = gsPartStdOf(p.part, p.key, r.id);
+    const head = h`<h4 class="tmparthead">${TM.partTitle(p.part, p.model, p.make)}</h4><div class="muted small">${TM.PART_NOTE(p.part)} <a href="#" data-catopen="${p.part}" data-catkey="${p.key}">Xem trang ${TM.PART_VI[p.part]}</a></div>`;
+    if (y.st === "loading") return head + h`<div class="loading small">${raw(progress("Đang tải thông số chuẩn..."))}</div>`;
+    if (y.st === "off") return head + h`<div class="note">Bản chuẩn đang tắt trên máy này.</div>`;
+    if (y.st === "none") return head + h`<div class="note">Bản chuẩn chưa có model ${TM.PART_VI[p.part]} này.</div>`;
+    if (y.st === "error") return head + h`<div class="note">${y.why === "timeout" ? `Tải bản chuẩn quá ${Math.round((Number(window.GENBID_SPECSTD_TIMEOUT_MS) || 30000) / 1000)} giây chưa xong.` : `Không tải được bản chuẩn từ máy chủ${y.status ? ` (máy chủ trả ${y.status})` : ""}.`} Tải lại trang để thử lại.</div>`;
+    const c = gsPartCheck(x, y.doc);
+    return head + (c.ok ? TM.partHtml(p.part, y.doc, { country: (k) => SUP_COUNTRY[k] || k }) : h`<div class="note">${c.why} Thông số chuẩn của ${TM.PART_VI[p.part]} chưa hiện được; tải lại trang để kiểm lại.</div>`);
+  }).join("");
+}
 function gsDetailHtml(r) {
   const TM = window.GenbidToMay, x = gsStdOf(r), from = catFrom && state.supplier?.[catFrom];
   const c = x.st === "ok" ? gsStdCheck(x, r) : null;
@@ -4740,9 +4788,9 @@ function gsDetailHtml(r) {
   const cfgs = sib.length > 1 ? h`<div class="small tmcfgs">Model này có ${sib.length} cấu hình theo động cơ (mỗi cấu hình chỉ lấy số từ các dòng bảng ghi đúng động cơ đó): ${raw(sib.map((x) => (x.id === r.id ? h`<b>${gsEngText(x)}</b>` : h`<a href="#" data-gscfg="${x.id}">${gsEngText(x)}</a>`)).join(" · "))}</div>` : "";
   const head = h`<div class="dethead"><div class="row">${raw(from ? h`<button class="btn sm" id="catToSup">← ${supName(from)}</button>` : "")}<button class="btn sm" id="catBack">← Danh sách</button><span class="spacer"></span><span class="muted small">${r.rows} dòng bảng</span></div>
     <div><h3 class="hlname" style="margin:4px 0">${r.model}${raw(r.split ? h` <span class="tmeng muted" style="font-weight:normal">· động cơ ${gsEngText(r)}</span>` : "")}</h3><div class="muted small">Tổ máy · <a href="#" data-supopen="${r.sid}">${gsSupName(r.sid)}</a></div>${raw(cfgs)}</div></div>`;
-  const body = c?.ok ? TM.detailHtml(r, x.doc, { sid: r.sid, supName: gsSupName, country: (k) => SUP_COUNTRY[k] || k, srcUrl: catSrcUrl, link: gsPartKey, makeOf: gsMakeOf })
+  const body = c?.ok ? TM.detailHtml(r, x.doc, { sid: r.sid, supName: gsSupName, country: (k) => SUP_COUNTRY[k] || k, srcUrl: catSrcUrl, link: gsPartKey, makeOf: gsMakeOf, noEngine: r.noEngine })
     : (c ? h`<div class="note">${c.why} ${GS_TAIL}</div>` : gsStdNoteHtml(x)) + TM.listHtml([r], { showSup: false, open: "none" });
-  return head + body + gsRowsHtml(r);
+  return head + body + gsPartsHtml(r, x) + gsRowsHtml(r);
 }
 // Một model nhiều cấu hình mở bằng khoá cũ (không động cơ): bảng các cấu hình, bấm một dòng mở chi tiết của cấu hình đó (#catList
 // để dùng chung sự kiện data-catitem với danh sách).
@@ -4801,7 +4849,7 @@ function renderGsList() {
   if ($("#catCount")) $("#catCount").textContent = count;
   const on = { gsQ: !!gsView.q.trim(), gsSup: !!gsView.sup, gsMake: !!gsView.make, gsFreq: !!gsView.freq, gsPower: Number(gsView.power) > 0 };
   const n = Object.values(on).filter(Boolean).length;
-  filtNote("catFilt", n, count);
+  filtNote("catFilt", n, TM.countText(list, true));
   for (const id in on) (id === "gsPower" ? $("#gsPower")?.parentElement : $("#" + id))?.classList.toggle("on", on[id]);
   if ($("#gsClear")) $("#gsClear").hidden = !n && !gsView.rating;
   const shown = list.slice(0, catView.limit);
