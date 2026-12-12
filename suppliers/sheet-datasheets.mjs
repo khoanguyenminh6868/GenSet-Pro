@@ -78,7 +78,8 @@ function webFit(sets, o) {
   const words = (x) => String(x.model).split(/[\s+]+/).filter(Boolean);
   const same = (x) => C.keyOf(x.model) === C.keyOf(o.engine) || words(x).some((w) => C.keyOf(w) === C.keyOf(o.engine));
   const hit = eng.filter(same);
-  const other = hit.some((x) => words(x).some((w) => C.keyOf(w) !== C.keyOf(o.engine) && /\d/.test(w) && w.length >= 5)) ||
+  // (a code of several words, "TCD12.1 G1", is the whole cell: no other name)
+  const other = hit.some((x) => C.keyOf(x.model) !== C.keyOf(o.engine) && words(x).some((w) => C.keyOf(w) !== C.keyOf(o.engine) && /\d/.test(w) && w.length >= 5)) ||
     eng.some((x) => !same(x) && hit.some((y) => y.n === x.n && y.line === x.line));
   if (hit.length && other) return `web ghi thêm động cơ khác cùng dòng (${[...new Set(eng.map((x) => x.model))].join(", ")}): chưa nạp`;
   if (eng.length && !eng.some(same)) return `động cơ khác web (${[...new Set(eng.map((x) => x.model))].join(", ")})`;
