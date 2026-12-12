@@ -3319,13 +3319,15 @@
   SHEET_FORMATS.push({ supplierId: "pauway-tianjin", format: "pauway", parts: true, title: /^Datasheet: PW[A-Z]*\d\S*$/ });
   SHEET_PICK.pauway = (lines) => {
     const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
-    const A = L[0] === "发电机组" && L[1] === "技术参数表", B = L[0] === "柴油发电机组";
-    if (!A && !B) return null;
+    // Layout A / B by the sheet's own engine heading ("| 发动机规格 | …" / "| 发动机参数 | …"), not by the title lines "发电机组" /
+    // "技术参数表" / "柴油发电机组": those are not kept (a quote must be ≥ 8 characters, verify.mjs), the rows start at the head line.
+    const A = L.some((l) => /^\| 发动机规格 \| /.test(l)), B = L.some((l) => /^\| 发动机参数 \| /.test(l));
+    if (A === B) return null;
     const gi = L.findIndex((l) => /^\| 型号：PW[A-Z]*\d\S* \| \d{3}V丨(50|60)Hz丨\d{4}RPM$/.test(l));
-    if (gi < 0 || gi > 2) return null;
+    if (gi < 0 || L.slice(0, gi).some((l) => l.startsWith("|"))) return null;
     const head = cellsOf(L[gi]), hm = head[1].match(/^(\d{3})V丨(50|60)Hz丨(\d{4})RPM$/);
     o.genset = head[0].replace(/^型号：/, ""); o.freq = +hm[2]; o.setLine = L[gi];
-    keep(0); if (A) keep(1); keep(gi);
+    keep(gi);
     // Every page repeats the head line: all must name the same set.
     if (L.some((l) => /^\| 型号：/.test(l) && cellsOf(l)[0] !== head[0])) return null;
     const end = keep(L.findIndex((l) => /^规格如有变更/.test(l))), H = (re) => { const i = L.findIndex((l, k) => k < end && re.test(l)); return i >= 0 ? i : -1; };

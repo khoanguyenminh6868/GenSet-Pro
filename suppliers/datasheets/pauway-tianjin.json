@@ -6,8 +6,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1000.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM1000 | 400V丨50Hz丨1500RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -63,8 +61,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1125.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM1125 | 400V丨50Hz丨1500RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -120,8 +116,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1125M.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM1125M | 400V丨50Hz丨1500RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -177,8 +171,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1250.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM1250 | 400V丨50Hz丨1500RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -232,8 +224,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1250M.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM1250M | 400V丨50Hz丨1500RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -289,8 +279,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1375.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM1375 | 400V丨50Hz丨1500RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -346,8 +334,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1375M.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM1375M | 400V丨50Hz丨1500RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -403,8 +389,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1500.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM1500 | 400V丨50Hz丨1500RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -460,8 +444,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1800.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM1800 | 400V丨50Hz丨1500RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -521,8 +503,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM2000.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM2000 | 400V丨50Hz丨1500RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -582,8 +562,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM2250.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM2250 | 400V丨50Hz丨1500RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -643,8 +621,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM2500.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM2500 | 400V丨50Hz丨1500RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -704,8 +680,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM2750.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM2750 | 400V丨50Hz丨1500RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -765,8 +739,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM2750M.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM2750M | 400V丨50Hz丨1500RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -826,8 +798,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM3000.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM3000 | 400V丨50Hz丨1500RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -887,8 +857,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM3250.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM3250 | 400V丨50Hz丨1500RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -948,8 +916,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM3500.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM3500 | 400V丨50Hz丨1500RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -1009,8 +975,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM3750.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM3750 | 400V丨50Hz丨1500RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -1070,8 +1034,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1125-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM1125-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -1132,8 +1094,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1250-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM1250-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -1194,8 +1154,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1875-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM1875-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -1256,8 +1214,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM2200-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM2200-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -1318,8 +1274,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM2500-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM2500-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -1380,8 +1334,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM2750-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM2750-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -1442,8 +1394,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM3125-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM3125-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -1504,8 +1454,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM3500-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM3500-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -1566,8 +1514,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM3750-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWM3750-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | MTU",
    "| 发电机 | 利莱森玛",
@@ -1628,8 +1574,6 @@
   "from": "http://pauway.cn/wp-content/themes/PAUWAY/pdf/PWS750.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWS750 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 三菱",
    "| 发电机 | 利莱森玛",
@@ -1687,8 +1631,6 @@
   "from": "http://pauway.cn/wp-content/themes/PAUWAY/pdf/PWS825.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWS825 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 三菱",
    "| 发电机 | 利莱森玛",
@@ -1746,8 +1688,6 @@
   "from": "http://pauway.cn/wp-content/themes/PAUWAY/pdf/PWS1375.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWS1375 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 三菱",
    "| 发电机 | 利莱森玛",
@@ -1805,8 +1745,6 @@
   "from": "http://pauway.cn/wp-content/themes/PAUWAY/pdf/PWS1500.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWS1500 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 三菱",
    "| 发电机 | 利莱森玛",
@@ -1864,8 +1802,6 @@
   "from": "http://pauway.cn/wp-content/themes/PAUWAY/pdf/PWS1650.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWS1650 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 三菱",
    "| 发电机 | 利莱森玛",
@@ -1923,8 +1859,6 @@
   "from": "http://pauway.cn/wp-content/themes/PAUWAY/pdf/PWS1875.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWS1875 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 三菱",
    "| 发电机 | 利莱森玛",
@@ -1982,8 +1916,6 @@
   "from": "http://pauway.cn/wp-content/themes/PAUWAY/pdf/PWS2000.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWS2000 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 三菱",
    "| 发电机 | 利莱森玛",
@@ -2041,8 +1973,6 @@
   "from": "http://pauway.cn/wp-content/themes/PAUWAY/pdf/PWS2250.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWS2250 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 三菱",
    "| 发电机 | 利莱森玛",
@@ -2100,8 +2030,6 @@
   "from": "http://pauway.cn/wp-content/themes/PAUWAY/pdf/PWS2500.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWS2500 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 三菱",
    "| 发电机 | 利莱森玛",
@@ -2159,8 +2087,6 @@
   "from": "http://pauway.cn/wp-content/themes/PAUWAY/pdf/PWS2500A2.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWS2500A2 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 三菱",
    "| 发电机 | 利莱森玛",
@@ -2218,8 +2144,6 @@
   "from": "http://pauway.cn/wp-content/themes/PAUWAY/pdf/PWS2750.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWS2750 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 三菱",
    "| 发电机 | 利莱森玛",
@@ -2277,8 +2201,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWS720-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWS720-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 三菱重工",
    "| 发电机 | 利莱森玛",
@@ -2337,8 +2259,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWS940-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWS940-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 三菱重工",
    "| 发电机 | 利莱森玛",
@@ -2397,8 +2317,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWS1050-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWS1050-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 三菱重工",
    "| 发电机 | 利莱森玛",
@@ -2457,8 +2375,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWS1250-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWS1250-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 三菱重工",
    "| 发电机 | 利莱森玛",
@@ -2517,8 +2433,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWS1435-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWS1435-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 三菱重工",
    "| 发电机 | 利莱森玛",
@@ -2577,8 +2491,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWS1625-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWS1625-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 三菱重工",
    "| 发电机 | 利莱森玛",
@@ -2637,8 +2549,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWS1800-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWS1800-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 三菱重工",
    "| 发电机 | 利莱森玛",
@@ -2697,8 +2607,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWS1950-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWS1950-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 三菱重工",
    "| 发电机 | 利莱森玛",
@@ -2757,8 +2665,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWS2200-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWS2200-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 三菱重工",
    "| 发电机 | 利莱森玛",
@@ -2817,8 +2723,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWS2375-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWS2375-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 三菱重工",
    "| 发电机 | 利莱森玛",
@@ -2877,8 +2781,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC24.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC24 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -2939,8 +2841,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC30.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC30 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -3001,8 +2901,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC30D.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC30D | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -3063,8 +2961,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC34.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC34 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -3125,8 +3021,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC40.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC40 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -3187,8 +3081,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC40D.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC40D | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -3249,8 +3141,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC65.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC65 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -3311,8 +3201,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC90.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC90 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -3373,8 +3261,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC103.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC103 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -3435,8 +3321,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC103D.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC103D | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -3497,8 +3381,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC105.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC105 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -3559,8 +3441,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC110.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC110 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -3621,8 +3501,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC115.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC115 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -3683,8 +3561,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC125.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC125 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -3745,8 +3621,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC142.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC142 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -3807,8 +3681,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC170.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC170 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -3869,8 +3741,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC200.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC200 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -3931,8 +3801,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC200D.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC200D | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -3993,8 +3861,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC220.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC220 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -4055,8 +3921,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC250.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC250 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -4112,8 +3976,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC275.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC275 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -4174,8 +4036,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC275D.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC275D | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -4236,8 +4096,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC275N.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC275N | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -4298,8 +4156,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC300.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC300 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -4360,8 +4216,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC300D.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC300D | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -4419,8 +4273,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC310.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC310 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -4481,8 +4333,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC340.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC340 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -4543,8 +4393,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC350M.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC350M | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -4605,8 +4453,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC350N1.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC350N1 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -4667,8 +4513,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC350N2.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC350N2 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -4729,8 +4573,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC350.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC350 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -4791,8 +4633,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC350D.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC350D | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -4853,8 +4693,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC375Q.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC375Q | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -4915,8 +4753,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC375.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC375 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -4977,8 +4813,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC375N.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC375N | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -5039,8 +4873,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC388.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC388 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -5101,8 +4933,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC388N.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC388N | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -5163,8 +4993,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC400.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC400 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -5225,8 +5053,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC412Q.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC412Q | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -5287,8 +5113,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC412.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC412 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -5349,8 +5173,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC412N.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC412N | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -5411,8 +5233,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC425.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC425 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -5473,8 +5293,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC440.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC440 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -5535,8 +5353,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC450.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC450 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -5597,8 +5413,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC450N.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC450N | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -5659,8 +5473,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC468.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC468 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -5721,8 +5533,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC475.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC475 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -5783,8 +5593,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC475D.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC475D | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -5845,8 +5653,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC500DQ.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC500DQ | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -5907,8 +5713,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC500.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC500 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -5969,8 +5773,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC500D.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC500D | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -6031,8 +5833,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC550D.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC550D | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -6093,8 +5893,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC550.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC550 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -6155,8 +5953,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC550K.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC550K | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -6217,8 +6013,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC560.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC560 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -6279,8 +6073,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC688A.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC688A | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -6335,8 +6127,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC688.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC688 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -6397,8 +6187,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC688K.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC688K | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -6459,8 +6247,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC688Q.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC688Q | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -6520,8 +6306,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC713.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC713 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -6582,8 +6366,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC780.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC780 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -6644,8 +6426,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC780K.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC780K | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -6706,8 +6486,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC825.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC825 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -6767,8 +6545,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC880.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC880 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -6828,8 +6604,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1000.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC1000 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -6890,8 +6664,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1100.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC1100 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -6952,8 +6724,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1250.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC1250 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -7010,8 +6780,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1375Q.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC1375Q | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -7072,8 +6840,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1375.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC1375 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -7134,8 +6900,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1375K.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC1375K | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -7196,8 +6960,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1600K.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC1600K | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -7258,8 +7020,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1650A.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC1650A | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -7320,8 +7080,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1650.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC1650 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -7382,8 +7140,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1875.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC1875 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -7444,8 +7200,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC28-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC28-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -7506,8 +7260,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC33-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC33-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -7568,8 +7320,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC38-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC38-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -7630,8 +7380,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC50-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC50-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -7692,8 +7440,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC70-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC70-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -7754,8 +7500,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC85-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC85-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -7816,8 +7560,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC100-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC100-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -7878,8 +7620,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC120-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC120-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -7940,8 +7680,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC145-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC145-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -8002,8 +7740,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC155-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC155-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -8064,8 +7800,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC175-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC175-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -8126,8 +7860,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC210-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC210-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -8188,8 +7920,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC250-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC250-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -8250,8 +7980,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC275D-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC275D-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -8307,8 +8035,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC275-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC275-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -8365,8 +8091,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC285-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC285-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -8427,8 +8151,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC310-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC310-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -8489,8 +8211,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC315-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC315-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -8550,8 +8270,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC345-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC345-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -8612,8 +8330,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC350-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC350-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -8674,8 +8390,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC375Q-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC375Q-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -8736,8 +8450,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC375-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC375-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -8798,8 +8510,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC375N-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC375N-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -8860,8 +8570,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC375M-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC375M-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -8922,8 +8630,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC388-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC388-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -8984,8 +8690,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC400-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC400-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -9046,8 +8750,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC400Q-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC400Q-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -9108,8 +8810,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC412-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC412-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -9170,8 +8870,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC412Q-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC412Q-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -9232,8 +8930,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC425-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC425-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -9285,8 +8981,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC440Q-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC440Q-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -9347,8 +9041,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC440-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC440-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -9409,8 +9101,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC450-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC450-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -9471,8 +9161,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC468-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC468-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -9533,8 +9221,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC475-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC475-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -9595,8 +9281,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC475D-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC475D-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -9657,8 +9341,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC500-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC500-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -9719,8 +9401,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC525Q-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC525Q-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -9781,8 +9461,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC525-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC525-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -9843,8 +9521,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC560M-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC560M-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -9905,8 +9581,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC560-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC560-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -9967,8 +9641,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC600-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC600-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -10029,8 +9701,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC625-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC625-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -10090,8 +9760,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC625K-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC625K-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -10152,8 +9820,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC688-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC688-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -10214,8 +9880,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC713-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC713-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -10274,8 +9938,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC713Q-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC713Q-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -10336,8 +9998,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC750Q-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC750Q-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -10398,8 +10058,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC750-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC750-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -10454,8 +10112,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC800-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC800-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -10516,8 +10172,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC850-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC850-60 | 440V丨60Hz丨1500RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -10578,8 +10232,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC963-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC963-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -10640,8 +10292,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC963K-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC963K-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -10702,8 +10352,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1000-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC1000-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -10763,8 +10411,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1050-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC1050-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -10824,8 +10470,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1100-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC1100-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -10886,8 +10530,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1250-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC1250-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -10948,8 +10590,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1300-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC1300-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -11010,8 +10650,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1375-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC1375-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -11066,8 +10704,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1450-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC1450-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -11128,8 +10764,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1475-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC1475-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -11190,8 +10824,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1500-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC1500-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -11252,8 +10884,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1560-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC1560-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -11314,8 +10944,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1800-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC1800-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -11376,8 +11004,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC1875-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC1875-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -11438,8 +11064,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC2000-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC2000-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -11500,8 +11124,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC2200-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC2200-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -11562,8 +11184,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC2500-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWC2500-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 康明斯",
    "| 发电机 | 利莱森玛",
@@ -11619,8 +11239,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP10.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP10 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -11681,8 +11299,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP14.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP14 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -11742,8 +11358,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP17.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP17 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -11804,8 +11418,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP22.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP22 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -11865,8 +11477,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP30.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP30 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -11926,8 +11536,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP33.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP33 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -11987,8 +11595,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP50.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP50 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -12049,8 +11655,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP66A.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP66A | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -12109,8 +11713,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP66.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP66 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -12171,8 +11773,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP72.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP72 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -12231,8 +11831,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP88.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP88 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -12293,8 +11891,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP110.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP110 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -12355,8 +11951,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP110A.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP110A | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -12415,8 +12009,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP132.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP132 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -12474,8 +12066,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP149.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP149 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -12534,8 +12124,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP157.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP157 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -12596,8 +12184,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP165.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP165 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -12658,8 +12244,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP172.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP172 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -12718,8 +12302,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP198.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP198 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -12779,8 +12361,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP198A.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP198A | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -12840,8 +12420,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP220.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP220 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -12901,8 +12479,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP220A.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP220A | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -12958,8 +12534,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP220AA.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP220AA | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -13015,8 +12589,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP253.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP253 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -13074,8 +12646,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP253AA.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP253AA | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -13131,8 +12701,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP275.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP275 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -13189,8 +12757,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP275A.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP275A | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -13246,8 +12812,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP289.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP289 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -13305,8 +12869,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP338.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP338 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -13364,8 +12926,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP342.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP342 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -13421,8 +12981,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP385A.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP385A | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -13479,8 +13037,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP385AA.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP385AA | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -13537,8 +13093,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP385.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP385 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -13599,8 +13153,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP440.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP440 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -13661,8 +13213,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP440A.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP440A | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -13721,8 +13271,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP451.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP451 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -13778,8 +13326,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP501.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP501 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -13840,8 +13386,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP550.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP550 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -13901,8 +13445,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP550A.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP550A | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -13961,8 +13503,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP611.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP611 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -14020,8 +13560,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP650.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP650 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -14077,8 +13615,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP660.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP660 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -14137,8 +13673,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP715.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP715 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -14197,8 +13731,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP825.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP825 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -14258,8 +13790,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP900.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP900 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -14319,8 +13849,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1000.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP1000 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -14380,8 +13908,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1125.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP1125 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -14441,8 +13967,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1250.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP1250 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -14502,8 +14026,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1375.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP1375 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -14563,8 +14085,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1650.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP1650 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -14624,8 +14144,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1875.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP1875 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -14685,8 +14203,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP2020.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP2020 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -14746,8 +14262,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP2000.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP2000 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -14807,8 +14321,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP2200.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP2200 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -14868,8 +14380,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP2250.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP2250 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -14929,8 +14439,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP2500.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP2500 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -14990,8 +14498,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP2500P.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP2500P | 400V丨50Hz丨1500RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -15044,8 +14550,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP825-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP825-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -15106,8 +14610,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1000-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP1000-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -15168,8 +14670,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1100-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP1100-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -15229,8 +14729,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1375-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP1375-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -15291,8 +14789,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1500-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP1500-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -15348,8 +14844,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1650-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP1650-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -15410,8 +14904,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1875-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWP1875-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 珀金斯",
    "| 发电机 | 利莱森玛",
@@ -15469,8 +14961,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY22.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY22 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -15531,8 +15021,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY33.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY33 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -15593,8 +15081,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY40.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY40 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -15654,8 +15140,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY40Y.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY40Y | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -15716,8 +15200,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY55.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY55 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -15773,8 +15255,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY63.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY63 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -15834,8 +15314,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY70Y.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY70 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -15896,8 +15374,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY80.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY80 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -15958,8 +15434,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY80Y.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY80Y | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -16020,8 +15494,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY85.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY85 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -16082,8 +15554,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY100.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY100 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -16144,8 +15614,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY110.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY110 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -16206,8 +15674,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY125.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY125 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -16268,8 +15734,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY140.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY140 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -16330,8 +15794,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY150.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY150 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -16392,8 +15854,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY165Q.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY165Q | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -16451,8 +15911,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY165.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY165 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -16513,8 +15971,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY165Y.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY165Y | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -16575,8 +16031,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY190.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY190 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -16637,8 +16091,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY190A.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY190A | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -16699,8 +16151,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY190Y.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY190Y | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -16761,8 +16211,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY200.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY200 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -16823,8 +16271,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY220.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY220 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -16885,8 +16331,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY220Y.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY220Y | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -16947,8 +16391,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY225.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY225 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -17007,8 +16449,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY275.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY275 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -17069,8 +16509,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY275Y.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY275Y | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -17131,8 +16569,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY350.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY350 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -17193,8 +16629,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY375.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY375 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -17248,8 +16682,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY412.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY412 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -17310,8 +16742,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY412D.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY412D | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -17372,8 +16802,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY412K.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY412K | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -17434,8 +16862,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY425.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY425 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -17495,8 +16921,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY500.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY500 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -17557,8 +16981,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY500Y.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY500Y | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -17619,8 +17041,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY550K.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY550K | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -17681,8 +17101,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY550Y.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY550Y | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -17743,8 +17161,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY625.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY625 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -17805,8 +17221,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY688.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY688 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -17867,8 +17281,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY750Y.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY750Y | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -17922,8 +17334,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY750.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY750 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -17984,8 +17394,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY825Y.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY825Y | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -18046,8 +17454,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY875.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY875 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -18105,8 +17511,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY900.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY900 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -18167,8 +17571,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY888.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY888 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -18229,8 +17631,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1000.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY1000 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -18291,8 +17691,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1000Y.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY1000Y | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -18353,8 +17751,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1100Y.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY1100Y | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -18415,8 +17811,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1125.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY1125 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -18476,8 +17870,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1125Y.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY1125Y | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -18538,8 +17930,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1250.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY1250 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -18600,8 +17990,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1250Y.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY1250Y | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -18662,8 +18050,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1375.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY1375 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -18724,8 +18110,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1375Y.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY1375Y | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -18786,8 +18170,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1500.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY1500 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -18848,8 +18230,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1650Y.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY1650Y | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -18910,8 +18290,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1650.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY1650 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -18972,8 +18350,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1860Y.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY1860Y | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -19034,8 +18410,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY2060Y.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY2060Y | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -19096,8 +18470,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY2250.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY2250 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -19158,8 +18530,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY2250T.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY2250T | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -19220,8 +18590,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY2500.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY2500 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -19282,8 +18650,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY3250.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY3250 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -19344,8 +18710,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY3750.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY3750 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -19405,8 +18769,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY4100.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY4100 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -19466,8 +18828,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY33-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY33-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -19528,8 +18888,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY40-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY40-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -19589,8 +18947,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY75-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY75-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -19651,8 +19007,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY110-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY110-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -19713,8 +19067,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY110D-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY110D-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -19775,8 +19127,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY125-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY125-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -19837,8 +19187,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY125D-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY125D-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -19899,8 +19247,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY140-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY140-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -19961,8 +19307,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY165-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY165-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -20023,8 +19367,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY200M-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY200M-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -20085,8 +19427,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY200D-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY200D-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -20147,8 +19487,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY220-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY220-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -20209,8 +19547,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY240-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY240-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -20271,8 +19607,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY275-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY275-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -20333,8 +19667,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY275D-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY275D-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -20395,8 +19727,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY350-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY350-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -20457,8 +19787,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY350D-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY350D-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -20519,8 +19847,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY412-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY412-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -20580,8 +19906,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY412D-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY412D-60 | 400V丨50Hz丨1500RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -20640,8 +19964,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY550-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY550-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -20702,8 +20024,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY625-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY625-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -20764,8 +20084,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY688-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY688-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -20826,8 +20144,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY750-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY750-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -20888,8 +20204,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY825-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY825-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -20950,8 +20264,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY900-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY900-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -21012,8 +20324,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1000-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY1000-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -21074,8 +20384,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1100-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY1100-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -21136,8 +20444,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1250-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY1250-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -21198,8 +20504,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1875-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY1875-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -21260,8 +20564,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY2060-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY2060-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -21322,8 +20624,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY2500-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY2500-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -21384,8 +20684,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY3300-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY3300-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -21442,8 +20740,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY3750-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY3750-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -21499,8 +20795,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY4100-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY4100-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -21556,8 +20850,6 @@
   "from": "http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY4500-60.pdf",
   "header": [],
   "rows": [
-   "发电机组",
-   "技术参数表",
    "| 型号：PWY4500-60 | 440V丨60Hz丨1800RPM",
    "| 发动机 | 玉柴",
    "| 发电机 | EVOTEC",
@@ -21613,7 +20905,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC11.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC11 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -21670,7 +20961,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC14.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC14 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -21727,7 +21017,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC16.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC16 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -21784,7 +21073,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC17.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC17 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -21841,7 +21129,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC17E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC17E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -21898,7 +21185,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC17F.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC17F | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -21955,7 +21241,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC18.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC18 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -22012,7 +21297,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC23.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC23 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -22069,7 +21353,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC23E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC23E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -22126,7 +21409,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC23F.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC23F | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -22183,7 +21465,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC23G.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC23G | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -22240,7 +21521,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC28X.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC28X | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -22297,7 +21577,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC28G.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC28G | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -22354,7 +21633,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC28F.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC28F | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -22411,7 +21689,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC28.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC28 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -22468,7 +21745,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC28E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC28E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -22525,7 +21801,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC34.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC34 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -22582,7 +21857,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC34E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC34E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -22639,7 +21913,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC34F.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC34F | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -22696,7 +21969,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC41.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC41 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -22753,7 +22025,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC44.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC44 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -22810,7 +22081,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC44E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC44E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -22867,7 +22137,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC44F.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC44F | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -22924,7 +22193,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC55F.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC55F | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -22981,7 +22249,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC55.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC55 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -23038,7 +22305,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC55E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC55E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -23095,7 +22361,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC69F.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC69F | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -23152,7 +22417,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC69.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC69 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -23209,7 +22473,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC69E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC69E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -23266,7 +22529,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC69X.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC69X | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -23323,7 +22585,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC75E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC75E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -23380,7 +22641,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC75.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC75 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -23437,7 +22697,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC88E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC88E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -23494,7 +22753,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC90.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC90 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -23551,7 +22809,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC88.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC88 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -23608,7 +22865,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC88X.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC88X | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -23665,7 +22921,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC113F.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC113F | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -23722,7 +22977,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC113.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC113 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -23779,7 +23033,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC113E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC113E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -23836,7 +23089,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC125E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC125E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -23893,7 +23145,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC125.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC125 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -23950,7 +23201,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC138.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC138 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -24007,7 +23257,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC138E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC138E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -24064,7 +23313,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC150.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC150 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -24121,7 +23369,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC150E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC150E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -24178,7 +23425,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC165E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC165E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -24235,7 +23481,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC165.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC165 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -24292,7 +23537,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC181.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC181 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -24349,7 +23593,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC188E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC188E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -24406,7 +23649,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC188.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC188 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -24463,7 +23705,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC206E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC206E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -24520,7 +23761,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC206.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC206 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -24577,7 +23817,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC225F.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC225F | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -24634,7 +23873,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC225E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC225E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -24691,7 +23929,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC225.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC225 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -24748,7 +23985,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC250E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC250E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -24805,7 +24041,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC250.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC250 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -24862,7 +24097,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC275E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC275E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -24919,7 +24153,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC275.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC275 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -24976,7 +24209,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC313E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC313E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -25033,7 +24265,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC313.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC313 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -25090,7 +24321,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC350E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC350E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -25147,7 +24377,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC350.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC350 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -25204,7 +24433,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC350X.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC350X | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -25261,7 +24489,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC350Z.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC350Z | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -25318,7 +24545,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC375E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC375E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -25375,7 +24601,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC375.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC375 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -25432,7 +24657,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC375X.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC375X | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -25489,7 +24713,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC400.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC400 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -25546,7 +24769,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC400X.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC400X | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -25603,7 +24825,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC413E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC413E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -25660,7 +24881,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC413.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC413 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -25717,7 +24937,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC413X.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC413X | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -25774,7 +24993,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC450E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC450E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -25831,7 +25049,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC450.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC450 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -25888,7 +25105,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC500.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC500 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -25945,7 +25161,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC550X.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC550X | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -26002,7 +25217,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC550.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC550 | 400V丨50Hz丨1500RPM",
    "规格如有变更，恕不另行通知。",
    "标准型",
@@ -26054,7 +25268,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC625X.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC625X | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -26111,7 +25324,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC625.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC625 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -26168,7 +25380,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC688X.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC688X | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -26225,7 +25436,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC688.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC688 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -26282,7 +25492,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC750.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC750 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -26339,7 +25548,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC750X.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC750X | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -26396,7 +25604,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC825E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC825E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -26453,7 +25660,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC825.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC825 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -26506,7 +25712,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC900.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC900 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -26563,7 +25768,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1000.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC1000 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -26620,7 +25824,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1000X.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC1000X | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -26677,7 +25880,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1100.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC1100 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -26734,7 +25936,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1100X.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC1100X | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -26791,7 +25992,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1250.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC1250 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -26848,7 +26048,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1375E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC1375E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -26905,7 +26104,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1375.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC1375 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -26962,7 +26160,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1500X.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC1500X | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -27019,7 +26216,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1500E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC1500E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -27076,7 +26272,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1500.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC1500 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -27129,7 +26324,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1688X.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC1688X | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -27186,7 +26380,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1688E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC1688E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -27243,7 +26436,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1875.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC1875 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -27300,7 +26492,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC2063.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC2063 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -27357,7 +26548,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC2250.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC2250 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -27414,7 +26604,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC2500.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC2500 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -27471,7 +26660,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC2500E.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC2500E | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -27528,7 +26716,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC2750.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC2750 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
@@ -27585,7 +26772,6 @@
   "from": "https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC3000.pdf",
   "header": [],
   "rows": [
-   "柴油发电机组",
    "| 型号：PWSC3000 | 400V丨50Hz丨1500RPM",
    "| 发动机 | SDEC",
    "| 发电机 | PAUWAY",
