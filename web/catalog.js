@@ -2837,13 +2837,17 @@
         const mj = engineTable ? -1 : mesinCol(cells.length);
         let mesinRow = false;
         if (mj > 0 && ai < 0 && isCode(cells[mj]) && ((gi === mj && !isCode(cells[0])) || (gi === 0 && ei === mj))) { gi = 0; ei = mj; mesinRow = true; }
-        const orEng = OR_ENGINE_CELLS.find((x) => x.supplierId === s.id && x.n.includes(+t.n) && headerText.includes(x.header) && x.code.test(String(cells[x.engCell] ?? "").trim()) && ei === x.altCell && ai < 0);
+        const orEng = OR_ENGINE_CELLS.find((x) => x.supplierId === s.id && (!x.n || x.n.includes(+t.n)) && headerText.includes(x.header) && x.code.test(String(cells[x.engCell] ?? "").trim()) && ei === x.altCell && ai < 0);
         if (orEng) { note(t, ti, ri, "một ô ghi hai mã", cells[orEng.engCell]); ai = ei; ei = -1; }
         const bareEng = BARE_ENGINE_CELLS.find((x) => x.supplierId === s.id && x.n.includes(+t.n) && headerText.includes(x.header) && x.code.test(String(cells[x.engCell] ?? "").trim()) && ei === x.altCell && ai < 0);
         if (bareEng) { ai = ei; ei = bareEng.engCell; }
         // ROLE_FIX_ROWS (no-nho-bo-doc, 12/12/2026): listed tables whose row put the alternator's code in the engine's role.
         const roleFix = ROLE_FIX_ROWS.find((x) => x.supplierId === s.id && x.n.includes(+t.n) && headerText.includes(x.header));
-        // (a row that already has its alternator, long-gen "SP344CC | WHI224G | TAL-A44-C": the second alternator column is not read, as on the other rows)
+        // `engineCell` (soát #1542 N1, 12/12/2026): the listed cell IS the engine (Doosan "SP344CC", which isCode leaves as a "<figure>CC"
+        // displacement); the code that had been taken as the engine is the alternator when the row had none (aj-power "SP344CC | MA2114F").
+        // A row that already has its alternator keeps it (long-gen "SP344CC | WHI224G | TAL-A44-C": the TAL column, as on the other rows).
+        const engCellAt = roleFix?.engineCell ? cells.findIndex((c, i) => i !== gi && roleFix.engineCell.test(c.trim())) : -1;
+        if (engCellAt >= 0 && ei !== engCellAt) { note(t, ti, ri, "ô động cơ là mã Doosan mà isCode bỏ (bảng trong ROLE_FIX_ROWS): là động cơ", `${cells[engCellAt]} | ${ei >= 0 ? cells[ei] : ""}`); if (ai < 0 && ei >= 0) ai = ei; ei = engCellAt; }
         if (roleFix?.noEngine && ei >= 0 && cells.some((c) => roleFix.noEngine.test(c.trim()))) { note(t, ti, ri, "ô động cơ không là mã (chữ vỡ / hãng kèm mã): mã kế bên là đầu phát, không dựng bản ghi động cơ", `${cells.find((c) => roleFix.noEngine.test(c.trim()))} | ${cells[ei]}`); if (ai < 0) ai = ei; ei = -1; }
         const isDoosan = (i) => i >= 0 && (DOOSAN_P.test(cells[i].trim()) || DOOSAN_P_ODD.test(cells[i].trim()) || !!roleFix?.doosan?.test(cells[i].trim()));
         // The alternator is then the first alternator-shaped code after the engine (the column the table's "DP…" rows read: TAL-… of long-gen,
@@ -2853,6 +2857,9 @@
           const e2 = ai, a2 = codes.find((i) => i > e2 && i !== gi && ALT_CODE.test(cells[i]));
           const was = ei;
           ei = e2; ai = a2 ?? (was >= 0 ? was : -1);
+          // A Doosan cell of `noEngine` (kachai "P126TI-", cut; soát #1542 N2) stands in the engine column: the alternator is the one the
+          // swap gave (the Stamford column, as on the other rows), the row has no engine record.
+          if (roleFix.noEngine?.test(cells[ei].trim())) { note(t, ti, ri, "ô động cơ bị cắt chữ (bảng trong ROLE_FIX_ROWS): không dựng bản ghi động cơ", cells[ei]); ei = -1; }
         }
         // A table whose header lines were put back (HEADER_LINES): the engine and the alternator are the cells its entry names
         // (under "Engine Model" / "Alternator Model" of the source), and only when the cell is a code: a typo'd output cell
@@ -3578,22 +3585,30 @@
   // Twin-engine sets read as ONE engine record carrying `units` (baifa n101–n106 TWIN, "2*TAD1355GE"; catalog-doc-4, điều phối 24/11/2026).
   // An explicit list: tecnogen and green-power still give no record for "2 x …" cells (their own tests say so).
   const TWIN_ENGINE_SUPPLIERS = ["baifa-power"];
-  const OR_ENGINE_CELLS = [{ supplierId: "xingguang-jiangsu", n: [108], engCell: 2, altCell: 3, code: /^[A-Z\d]+或[A-Z\d]+$/, header: "柴油机型号Motor Type", why: "điều phối 21/11/2026" }];
+  // n: null = any page of the supplier (trinh-cao-vong-link, điều phối 12/12/2026): a crawl numbers the pages again, so the
+  // jsxggx.com page of n108 became n200 when starlightgenset.com was added and STC-12 / STC-15 went back to the engine's role
+  // (role swap). The header then names BOTH cells side by side, word for word, so no other table of the supplier matches.
+  const OR_ENGINE_CELLS = [{ supplierId: "xingguang-jiangsu", n: null, engCell: 2, altCell: 3, code: /^[A-Z\d]+或[A-Z\d]+$/, header: "柴油机型号Motor Type | 发电机型号Gen Type", why: "điều phối 21/11/2026; mọi số trang: điều phối 12/12/2026" }];
   // Rows whose alternator code was read as the engine (no-nho-bo-doc, brief điều phối 12/12/2026 mục 2; soát #1453: engine_model of the set
   // doc held an alternator's model). An explicit list of tables (supplier + n + a header text), not a rule:
-  // - `noEngine`: the row's engine cell is no code (OCR "WP6D l 32E200", "R6 l 05AZLDS1", "NT AA855-G7 A"; "SP344CC" that isCode leaves
-  //   as a "<figure>CC" displacement; a brand written in front "SDEC & 6ETAA12.8-G310"; uleengen "12平方米33cd748e200"), so the alternator
-  //   code next to it was taken: the row gets NO engine record (the cell is not read as an engine either: thà thiếu), the code is the alternator.
+  // - `noEngine`: the row's engine cell is no code (OCR "WP6D l 32E200", "R6 l 05AZLDS1", "NT AA855-G7 A"; a brand written in front
+  //   "SDEC & 6ETAA12.8-G310"; uleengen "12平方米33cd748e200"), so the alternator code next to it was taken: the row gets NO engine record
+  //   (the cell is not read as an engine either: thà thiếu), the code is the alternator.
+  // - `engineCell`: the row's engine cell is a real engine code that isCode leaves as a "<figure>CC" displacement: Doosan "SP344CC" (soát
+  //   #1542 N1: aosif and keypower read it as an engine, SP344CA / CB at 20+ suppliers). That cell is the engine; the code that had been
+  //   taken as the engine becomes the alternator when the row had none.
   // - `doosanSwap`: a Doosan "P086TI" / "P126TI-II" / "P158LE" of the Doosan engine column (shaped like a Stamford P-frame) was taken as the
   //   alternator and the alternator ("WHI274G", "JET274F/128KW", "K274I") as the engine: the two are swapped.
   const ROLE_FIX_ROWS = [
     { supplierId: "agestar", n: [101, 102, 103, 107, 110, 118, 121], header: "400-230V | General specifications", noEngine: /^(WP6D l 32E200|4DX2 l -53D-HMS20W|R6 l 05AZLDS1|NT AA855-G7 A)$/ },
-    { supplierId: "aj-power", n: [102], header: "Engine Model | Alternator Model", noEngine: /^SP344CC$/ },
-    { supplierId: "long-gen", n: [108], header: "Doosan | Longen | TAL", noEngine: /^SP344CC$/, doosanSwap: true },
+    { supplierId: "aj-power", n: [102], header: "Engine Model | Alternator Model", engineCell: /^SP344CC$/ },
+    { supplierId: "long-gen", n: [108], header: "Doosan | Longen | TAL", engineCell: /^SP344CC$/, doosanSwap: true },
     { supplierId: "rcg-power", n: [108, 112], header: "Prime Power | Standby Power | Engine | Alternator", noEngine: /^(SDEC & 6ETAA12\.8-G310|Baudouin & 4M12G4D3\/5)$/ },
     { supplierId: "uleengen", n: [115], header: "柴油发动机 | 交流发电机", noEngine: /^12平方米33cd(748|968)e200$/ },
     { supplierId: "jet-power", n: [126], header: "DOOSAN Diesel Engine", doosanSwap: true },
-    { supplierId: "kachai-hangzhou", n: [2004], header: "KACHAI | Stamford", doosanSwap: true },
+    // kachai n2004 SDK240D "P126TI-" (soát #1542 N2): the cell is cut (SDK220D writes "P126TI"; maybe "P126TI-II", the source does not say):
+    // no engine record for that row.
+    { supplierId: "kachai-hangzhou", n: [2004], header: "KACHAI | Stamford", doosanSwap: true, noEngine: /^P126TI-$/ },
     // The two below were hidden while the three tables above read the same codes as alternators (spec-diff counts a code read in the other
     // role by ≥ 3 suppliers and by none in this one): sr-genset n2010 (Leroy Somer | SRGENSET | Stamford columns), sanq n105 / n110 (the
     // Doosan column 斗山 writes "P126T I" / "P126T I-II" with a space: the cell as written, its key P126TI / P126TIII as every other supplier's).
@@ -4368,16 +4383,32 @@
     // 1104C-44TAG2") ghi tỉ số nén 18.3:1, 6 NCC khác ghi 18,2 / 18,23 và tờ họ 1104C-44TAG của Perkins [perkins-wuxi 2008] ghi 18.2:1.
     // Bỏ riêng ô đó, KHÔNG sửa thành 18.2, không đụng sameCompr / roundCompat / COMPR_SAME.
     { supplierId: "genlitec", n: 1016, model: "1104C-44TAG2", line: "| Compression Ratio | 18.3:1", act: "dropspec", keys: ["compr"], khoa: "Khoa chốt 30/11/2026", why: "[genlitec n1016] tỉ số nén 18.3:1 lệch 6 NCC khác (18,2 / 18,23) và tờ họ 1104C-44TAG của Perkins [perkins-wuxi 2008] ghi 18.2:1: bỏ riêng tỉ số nén" },
+    // genlitec (cào lại 12/12/2026): tên trang ghi một tần số, dòng "Frequency:" + "Speed:" của chính bảng ghi tần số kia; tần số theo
+    // dòng của bảng (điều phối 12/12/2026, soát cao-lai-15-ncc). `from` = tần số bộ đọc lấy từ tên trang.
+    ...[[433, "BF8M1015C-LA G1B", 60, 50], [465, "BF8M1015CP-LA G1B", 50, 60], [481, "BF8M1015CP-LA G2B", 50, 60], [493, "BF8M1015CP-LA G3B", 50, 60], [504, "HC12V132ZL-LAG2B", 50, 60]].map(([n, model, from, freq]) => ({
+      supplierId: "genlitec", n, model, line: `Frequency: ${freq}Hz`, act: "setfreq", from, freq, khoa: "điều phối 12/12/2026 (soát cao-lai-15-ncc)",
+      why: `[genlitec n${n}] tên trang ghi ${from}Hz nhưng bảng ghi "Frequency: ${freq}Hz" và "Speed: ${freq === 50 ? 1500 : 1800} RPM": tần số theo dòng của bảng` })),
     { supplierId: "gfe-power", n: 1023, model: "2206C-E13TAG2 L", line: "| Compression ratio | 16 3:1", act: "dropspec", keys: ["compr"], khoa: "Khoa 24/11/2026", why: "[gfe-power n1023] nguồn ghi tỉ số nén \"16 3:1\" (mất dấu chấm, không biết 16,3 hay 16): bỏ riêng tỉ số nén" },
     { supplierId: "huipu-power", n: 102, model: "PTAA1340G3", line: "| HP-K620 | 560 | 620 | PTAA1340G3 | 12 | 128*14 | 21.9 | 52.14 | 23 | 36 | 3700*1400*2080 | 4110", act: "dropspec", keys: ["bore"], khoa: "Khoa 24/11/2026", why: "[huipu-power n102] nguồn ghi đường kính × hành trình \"128*14\" (gõ sai, ngoài 50–400 mm): bỏ riêng bore" },
     { supplierId: "huipu-power", n: 102, model: "QTA4320G7", line: "| HP-K2200 | 2000 | 2200 | QTA4320G7 | 16 | 170*19 | 70.8 | 503.02 | 40 | 240 | 7000*2620*3390 | 17402", act: "dropspec", keys: ["bore"], khoa: "Khoa 24/11/2026", why: "[huipu-power n102] nguồn ghi đường kính × hành trình \"170*19\" (gõ sai, ngoài 50–400 mm): bỏ riêng bore" },
     { supplierId: "jlmech-wuhan", n: 104, model: "YC6C1320-D31", line: "| JL-880GF | 880 | 1100 | 1584 | YC6C1320-D31 | 6 | 200210 | 39.58 | 180 | 220 | 5200*2150*2600 | 8500", act: "dropspec", keys: ["bore"], khoa: "Khoa 24/11/2026", why: "[jlmech-wuhan n104] nguồn ghi đường kính × hành trình \"200210\" (gõ sai, ngoài 50–400 mm): bỏ riêng bore" },
     { supplierId: "acepow-fuan", n: 149, genset: "APX-50", line: "| PACKING SIZE(mm/Open type) | 1650x700x1100 | 190x800x1170 | 1950x860x1330 | 1950x860x1330", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[acepow-fuan n149] nguồn ghi kích thước \"190x800x1170\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
     { supplierId: "acepow-fuan", n: 149, genset: "APX-85", line: "| Fuel consumption(L/h) | 4 | 11 | 7 | ≤7", act: "dropspec", keys: ["fuel"], khoa: "Khoa 24/11/2026", why: "[acepow-fuan n149] nguồn ghi tiêu hao \"≤7\" L/h không hợp công suất của dòng: bỏ riêng tiêu hao" },
+    // acepow n181 / n231 (cào lại 12/12/2026): cột động cơ 6 xi lanh CA6… chép nguyên số của cột 4DX23-65D (4 xi lanh) đứng đầu bảng:
+    // 3.86 L, 17.0:1, 102*118 (4 × π/4 × 102² × 118 = 3,86 L = đúng máy 4 xi lanh). Khoa 13/12/2026: bỏ trống các số đó từng dòng.
+    // Chỉ bỏ số TRÙNG cột 4DX23-65D; tiêu hao 7 / ≤7 L/h và kích thước "2480x9300x1400" không phải số của cột 4 xi lanh (4DX ghi 11 L/h,
+    // 1950x860x1330) nên giữ, liệt kê trong nghiem-thu/cao-lai-15-ncc-lech.md. n231 APX-125 cùng cột với n181 APX-125 nên có mục riêng.
+    ...[[181, "APX-125", "CA6DF2-17D"], [181, "APX-150", "CA6DF2-19D"], [231, "APX-125", "CA6DF2-17D"], [231, "APX-150", "CA6DF2-19D"], [231, "APX-250", "CA6DL2-30"], [231, "APX-313", "CA6DM2J-39D"]].map(([n, genset, model]) => ({
+      supplierId: "acepow-fuan", n, genset, line: n === 181 ? "| Total displacement(L) | 3.86 | 3.86 | 3.86" : "| Total displacement(L) | 3.86 | 3.86 | 3.86 | 3.86 | 3.86",
+      act: "dropspec", keys: ["disp", "compr", "bore"], khoa: "Khoa 13/12/2026",
+      why: `[acepow-fuan n${n}] ${model} (6 xi lanh) mang dung tích 3.86 L, tỉ số nén 17.0:1, 102*118 của cột 4DX23-65D (4 xi lanh): bỏ riêng ba số đó, giữ dòng, không ghi số thay` })),
+    { supplierId: "acepow-fuan", n: 250, genset: "API-60", line: "| Frequency / Phase | 50Hz/ Three phase", act: "setfreq", from: 60, freq: 50, khoa: "điều phối 12/12/2026 (soát cao-lai-15-ncc)", why: "[acepow-fuan n250] tên trang \"1800RPM 60KVA\" nhưng bảng ghi \"Frequency / Phase | 50Hz\" và \"Engine Speed | 1500Rpm\": tần số theo dòng của bảng" },
     // shunfeng n101 SV500 (vo-giam-thanh, Khoa quyết 12/12/2026): ô khối lượng MÁY TRẦN "41149" (máy có vỏ 6480, SV450 cùng bảng 3555) gần như chắc gõ
     // thừa số: bỏ trống riêng ô đó (`builds`: chỉ giá trị của bản trần; ô máy có vỏ 6480 giữ), không sửa số.
     { supplierId: "shunfeng-changzhou", n: 101, genset: "SV500", line: "| SV500 | TWD1643GE | 500/625 | 550/688 | 400/230 | ≤±1% | ≤5% | 3415×1330×1940 | 41149 | 5000×1600×2455 | 6480", act: "dropspec", keys: ["weight"], builds: ["open"], khoa: "Khoa 12/12/2026", why: "[shunfeng-changzhou n101] nguồn ghi khối lượng máy trần \"41149\" kg (máy có vỏ 6480): bỏ trống riêng ô khối lượng máy trần, giữ số máy có vỏ" },
     { supplierId: "aoke-yangzhou", n: 127, genset: "AOKE-V330", line: "| AOKE-V330 | 300KW | 330KW | 沃尔沃 | TAD1343GE | 6 | 12.78 | 36 | 198 | 3130*115*1850 | 3000 | | 详细参数", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[aoke-yangzhou n127] nguồn ghi kích thước \"3130*115*1850\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
+    // n162 và n203 cùng một dòng (mergeRepeats gộp hai bản ghi: thiếu một ca thì dung tích quay lại).
+    ...[162, 203].map((n) => ({ supplierId: "aoke-yangzhou", n, model: "WP4D66E200", line: "| AOKE-H55 | 50 | 55 | 90 | WP4D66E200 | 4 | 105×130 | 6.23 | 198 | 1900×800×1400 | 1000 | | 详细参数", act: "dropspec", keys: ["disp"], khoa: "Khoa 12/12/2026", why: `[aoke-yangzhou n${n}] nguồn tự mâu thuẫn hình học: 4 xi lanh × 105 × 130 = 4.503 L, ghi 6.23 L (trang n146 ghi WP4D66E200 4.5 L): bỏ riêng dung tích, giữ dòng, không ghi số thay` })),
     { supplierId: "aosif", n: 115, genset: "AD697", line: "| AD697 | 632/506 | 697/558 | DP158CCS | 734 | 8V | 15.1 |", act: "dropspec", keys: ["fuel"], khoa: "Khoa 24/11/2026", why: "[aosif n115] nguồn ghi tiêu hao \"734\" L/h không hợp công suất của dòng: bỏ riêng tiêu hao" },
     { supplierId: "bdadl-shanghai", n: 117, genset: "BDA-C300", line: "| BDA-C300 | 300/375 | 东风康明斯 | 6ZTAA13-G3 | 6 | 13 | 40 | ≤205 | 3000*1150*170 | 3200", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[bdadl-shanghai n117] nguồn ghi kích thước \"3000*1150*170\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
     { supplierId: "bdadl-shanghai", n: 117, genset: "BDA-C310", line: "| BDA-C310 | 310/387.5 | 重庆康明斯 | NTA855-G4 | 6 | 14 | 39 | ≤206 | 3100*1050*185 | 2900", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[bdadl-shanghai n117] nguồn ghi kích thước \"3100*1050*185\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
@@ -4885,8 +4916,135 @@
     {"supplierId": "green-power-generators", "n": 108, "genset": "GP630 A/H", "line": "| GP630 A/H | O | 567 | 627 | DP180LA | E | 10 | 94.2 | 320 | 3400 | 1400 | 2100 | 3970 | | | |", "act": "dropspec", "keys": ["cyl"], "khoa": "Khoa 08/12/2026 (điều phối, đo top 30 #1343)", "why": "[green-power n108 GP630 A/H] mã động cơ theo tờ riêng là DP158CC; xi lanh / dung tích của bảng tổng là của mã khác (DP180LA) và tờ DP158CC đã bị bỏ hai số này: để trống"},
     {"supplierId": "green-power-generators", "n": 108, "genset": "GP700 A/H", "line": "| GP700 A/H | O | 640 | 710 | DP180LB | E | 10 | 103.8 | 320 | 3400 | 1400 | 2100 | 4000 | | | |", "act": "dropspec", "keys": ["cyl"], "khoa": "Khoa 08/12/2026 (điều phối, đo top 30 #1343)", "why": "[green-power n108 GP700 A/H] mã động cơ theo tờ riêng là DP158CD; xi lanh / dung tích của bảng tổng là của mã khác (DP180LB) và tờ DP158CD đã bị bỏ hai số này: để trống"}
   ];
+  // longkai tờ hai cột (soát #1542 N4, điều phối 12/12/2026): since #1542 the engine's "| Prime power | KW | N" no longer gives the set's kW,
+  // so these sheets keep only the set's "Rated prime power | kva". Each sheet's own heading line "| <make> Generator | Prime Power: xKW/yKVA"
+  // gives the set's kW, word for word. An explicit list (n + set + the line), not a rule: only sheets whose line is written exactly so, its kVA
+  // equals the table's prime kVA and its kW the figure in the set's name (LG55SC → 55). Not listed (soát #1542 N4, nghiem-thu/sot-1542):
+  // sheets that contradict themselves (the line's kW ≠ the name: LG50C "52KW/65KVA"…; the line's kVA ≠ the table: LG136WP 170 vs 181.25),
+  // lines in another form ("1000W/1250KVA", "250KW312.5KVA", "Prime Power: | 25KW/31.25KVA"), and the 9 sheets of row-flags `absurd`.
+  // `headkw`: only a record whose prime is that kVA with no kW (the source changed → kept as read); never computed from kVA × 0,8.
+  const LONGKAI_HEAD_KW = [
+    [1001, "LG55SC", "| SDEC Generator | Prime Power: 55KW/68.75KVA", 55, 68.75],
+    [1002, "LG68SC", "| SDEC Generator | Prime Power: 68KW/85KVA", 68, 85],
+    [1003, "LG90SC", "| SDEC Generator | Prime Power: 90KW/113KVA", 90, 113],
+    [1004, "LG100SC", "| SDEC Generator | Prime Power: 100KW/125KVA", 100, 125],
+    [1005, "LG128SC", "| SDEC Generator | Prime Power: 128KW/160KVA", 128, 160],
+    [1006, "LG136SC", "| SDEC Generator | Prime Power: 136KW/170KVA", 136, 170],
+    [1007, "LG150SC", "| SDEC Generator | Prime Power: 150KW/187KVA", 150, 187],
+    [1008, "LG160SC", "| SDEC Generator | Prime Power: 160KW/200KVA", 160, 200],
+    [1009, "LG180SC", "| SDEC Generator | Prime Power: 180KW/225KVA", 180, 225],
+    [1010, "LG200SC", "| SDEC Generator | Prime Power: 200KW/250KVA", 200, 250],
+    [1011, "LG220SC", "| SDEC Generator | Prime Power: 220KW/275KVA", 220, 275],
+    [1014, "LG280SC", "| SDEC Generator | Prime Power: 280KW/350KVA", 280, 350],
+    [1015, "LG300SC", "| SDEC Generator | Prime Power: 300KW/375KVA", 300, 375],
+    [1016, "LG350SC", "| SDEC Generator | Prime Power: 350KW/437.5KVA", 350, 437.5],
+    [1017, "LG400SC", "| SDEC Generator | Prime Power: 400KW/500KVA", 400, 500],
+    [1018, "LG450SC", "| SDEC Generator | Prime Power: 450KW/562KVA", 450, 562],
+    [1019, "LG500SC", "| SDEC Generator | Prime Power: 500KW/625KVA", 500, 625],
+    [1020, "LG540SC", "| SDEC Generator | Prime Power: 540KW/675KVA", 540, 675],
+    [1021, "LG600SC", "| SDEC Generator | Prime Power: 600KW/750KVA", 600, 750],
+    [1022, "LG700SC", "| SDEC Generator | Prime Power: 700KW/875KVA", 700, 875],
+    [1023, "LG45SD", "| SDEC Generator | Prime Power: 45KW/56.25KVA", 45, 56.25],
+    [1024, "LG55SD", "| SDEC Generator | Prime Power: 55KW/68.75KVA", 55, 68.75],
+    [1025, "LG68SD", "| SDEC Generator | Prime Power: 68KW/85KVA", 68, 85],
+    [1026, "LG80SD", "| SDEC Generator | Prime Power: 80KW/100KVA", 80, 100],
+    [1027, "LG90SD", "| SDEC Generator | Prime Power: 90KW/113KVA", 90, 113],
+    [1028, "LG100SD", "| SDEC Generator | Prime Power: 100KW/125KVA", 100, 125],
+    [1029, "LG110C", "| SDEC Generator | Prime Power: 110KW/138KVA", 110, 138],
+    [1030, "LG120SD", "| SDEC Generator | Prime Power: 120KW/150KVA", 120, 150],
+    [1032, "LG160SD", "| SDEC Generator | Prime Power: 160KW/200KVA", 160, 200],
+    [1033, "LG180SD", "| SDEC Generator | Prime Power: 180KW/225KVA", 180, 225],
+    [1034, "LG200C", "| SDEC Generator | Prime Power: 200KW/250KVA", 200, 250],
+    [1035, "LG280SD", "| SDEC Generator | Prime Power: 280KW/350KVA", 280, 350],
+    [1036, "LG300SD", "| SDEC Generator | Prime Power: 300KW/375KVA", 300, 375],
+    [1037, "LG320SD", "| SDEC Generator | Prime Power: 320KW/400KVA", 320, 400],
+    [1038, "LG360SD", "| SDEC Generator | Prime Power: 360KW/450KVA", 360, 450],
+    [1039, "LG400SD", "| SDEC Generator | Prime Power: 400KW/500KVA", 400, 500],
+    [1040, "LG460SD", "| SDEC Generator | Prime Power: 460KW/575KVA", 460, 575],
+    [1041, "LG510SD", "| SDEC Generator | Prime Power: 510KW/637.5KVA", 510, 637.5],
+    [1042, "LG550SD", "| SDEC Generator | Prime Power: 550KW/687.5KVA", 550, 687.5],
+    [1043, "LG600SD", "| SDEC Generator | Prime Power: 600KW/750KVA", 600, 750],
+    [1044, "LG650SD", "| SDEC Generator | Prime Power: 650KW/812.5KVA", 650, 812.5],
+    [1045, "LG728SD", "| SDEC Generator | Prime Power: 728KW/910KVA", 728, 910],
+    [1046, "LG800SD", "| SDEC Generator | Prime Power: 800KW/1000KVA", 800, 1000],
+    [1047, "LG17C", "| Cummins Generator | Prime Power: 17KW/21.25KVA", 17, 21.25],
+    [1048, "LG22C", "| Cummins Generator | Prime Power: 22KW/27.5KVA", 22, 27.5],
+    [1049, "LG22C", "| Cummins Generator | Prime Power: 22KW/27.5KVA", 22, 27.5],
+    [1051, "LG32C", "| Cummins Generator | Prime Power: 32KW/40KVA", 32, 40],
+    [1052, "LG32C", "| Cummins Generator | Prime Power: 32KW/40KVA", 32, 40],
+    [1057, "LG64C", "| Cummins Generator | Prime Power: 64KW/80KVA", 64, 80],
+    [1058, "LG68C", "| Cummins Generator | Prime Power: 68KW/85KVA", 68, 85],
+    [1059, "LG75C", "| Cummins Generator | Prime Power: 75KW/93.75KVA", 75, 93.75],
+    [1062, "LG84C", "| Cummins Generator | Prime Power: 84KW/105KVA", 84, 105],
+    [1065, "LG100C", "| Cummins Generator | Prime Power: 100KW/125KVA", 100, 125],
+    [1066, "LG100C", "| Cummins Generator | Prime Power: 100KW/125KVA", 100, 125],
+    [1068, "LG120C", "| Cummins Generator | Prime Power: 120KW/150KVA", 120, 150],
+    [1069, "LG120C", "| Cummins Generator | Prime Power: 120KW/150KVA", 120, 150],
+    [1070, "LG144C", "| Cummins Generator | Prime Power: 144KW/180KVA", 144, 180],
+    [1071, "LG145C", "| Cummins Generator | Prime Power: 145KW/181.25KVA", 145, 181.25],
+    [1072, "LG145C", "| Cummins Generator | Prime Power: 145KW/181.25KVA", 145, 181.25],
+    [1073, "LG160C", "| Cummins Generator | Prime Power: 160KW/200KVA", 160, 200],
+    [1074, "LG160C", "| Cummins Generator | Prime Power: 160KW/200KVA", 160, 200],
+    [1076, "LG200C", "| Cummins Generator | Prime Power: 200KW/250KVA", 200, 250],
+    [1077, "LG200C", "| Cummins Generator | Prime Power: 200KW/250KVA", 200, 250],
+    [1078, "LG200C", "| Cummins Generator | Prime Power: 200KW/250KVA", 200, 250],
+    [1079, "LG200C", "| Cummins Generator | Prime Power: 200KW/250KVA", 200, 250],
+    [1080, "LG250C", "| Cummins Generator | Prime Power: 250KW/313KVA", 250, 313],
+    [1082, "LG250C", "| Cummins Generator | Prime Power: 250KW/313KVA", 250, 313],
+    [1084, "LG280C", "| Cummins Generator | Prime Power: 280KW/350KVA", 280, 350],
+    [1085, "LG288C", "| Cummins Generator | Prime Power: 288KW/360KVA", 288, 360],
+    [1086, "LG288C", "| Cummins Generator | Prime Power: 288KW/360KVA", 288, 360],
+    [1087, "LG310C", "| Cummins Generator | Prime Power: 310KW/387.5KVA", 310, 387.5],
+    [1088, "LG320C", "| Cummins Generator | Prime Power: 320KW/400KVA", 320, 400],
+    [1089, "LG320C", "| Cummins Generator | Prime Power: 320KW/400KVA", 320, 400],
+    [1091, "LG360C", "| Cummins Generator | Prime Power: 360KW/450KVA", 360, 450],
+    [1093, "LG360C", "| Cummins Generator | Prime Power: 360KW/450KVA", 360, 450],
+    [1095, "LG380C", "| Cummins Generator | Prime Power: 380KW/475KVA", 380, 475],
+    [1096, "LG400C", "| Cummins Generator | Prime Power: 400KW/500KVA", 400, 500],
+    [1097, "LG400C", "| Cummins Generator | Prime Power: 400KW/500KVA", 400, 500],
+    [1098, "LG440C", "| Cummins Generator | Prime Power: 440KW/550KVA", 440, 550],
+    [1099, "LG460C", "| Cummins Generator | Prime Power: 460KW/575KVA", 460, 575],
+    [1100, "LG460C", "| Cummins Generator | Prime Power: 460KW/575KVA", 460, 575],
+    [1102, "LG470C", "| Cummins Generator | Prime Power: 470KW/587.5KVA", 470, 587.5],
+    [1103, "LG500C", "| Cummins Generator | Prime Power: 500KW/625KVA", 500, 625],
+    [1104, "LG520C", "| Cummins Generator | Prime Power: 520KW/650KVA", 520, 650],
+    [1106, "LG570C", "| Cummins Generator | Prime Power: 570KW/713KVA", 570, 713],
+    [1108, "LG600C", "| Cummins Generator | Prime Power: 600KW/750KVA", 600, 750],
+    [1109, "LG600C", "| Cummins Generator | Prime Power: 600KW/750KVA", 600, 750],
+    [1110, "LG640C", "| Cummins Generator | Prime Power: 640KW/800KVA", 640, 800],
+    [1113, "LG800C", "| Cummins Generator | Prime Power: 800KW/1000KVA", 800, 1000],
+    [1114, "LG800C", "| Cummins Generator | Prime Power: 800KW/1000KVA", 800, 1000],
+    [1123, "LG18WP", "| Weichai Generator | Prime Power: 18KW/22.5KVA", 18, 22.5],
+    [1125, "LG30WP", "| Weichai Generator | Prime Power: 30KW/37.5KVA", 30, 37.5],
+    [1127, "LG50WP", "| Weichai Generator | Prime Power: 50KW/62.5KVA", 50, 62.5],
+    [1130, "LG100WP", "| Weichai Generator | Prime Power: 100KW/125KVA", 100, 125],
+    [1131, "LG120WP", "| Weichai Generator | Prime Power: 120KW/150KVA", 120, 150],
+    [1133, "LG160WP", "| Weichai Generator | Prime Power: 160KW/200KVA", 160, 200],
+    [1135, "LG200WP", "| Weichai Generator | Prime Power: 200KW/250KVA", 200, 250],
+    [1136, "LG250WP", "| Weichai Generator | Prime Power: 250KW/313KVA", 250, 313],
+    [1137, "LG250WP", "| Weichai Generator | Prime Power: 250KW/313KVA", 250, 313],
+    [1138, "LG300WP", "| Weichai Generator | Prime Power: 300KW/375KVA", 300, 375],
+    [1139, "LG320WP", "| Weichai Generator | Prime Power: 320KW/400KVA", 320, 400],
+    [1140, "LG350WP", "| Weichai Generator | Prime Power: 350KW/438KVA", 350, 438],
+    [1141, "LG400WP", "| Weichai Generator | Prime Power: 400KW/500KVA", 400, 500],
+    [1142, "LG400WP", "| Weichai Generator | Prime Power: 400KW/500KVA", 400, 500],
+    [1144, "LG520WP", "| Weichai Generator | Prime Power: 520KW/650KVA", 520, 650],
+    [1146, "LG640WP", "| Weichai Generator | Prime Power: 640KW/800KVA", 640, 800],
+    [1148, "LG800WP", "| Weichai Generator | Prime Power: 800KW/1000KVA", 800, 1000],
+    [1154, "LG1300WP", "| Weichai Generator | Prime Power: 1300KW/1625KVA", 1300, 1625],
+    [1155, "LG1400WP", "| Weichai Generator | Prime Power: 1400KW/1750KVA", 1400, 1750],
+    [1156, "LG1500WP", "| Weichai Generator | Prime Power: 1500KW/1875KVA", 1500, 1875],
+    [1157, "LG1600WP", "| Weichai Generator | Prime Power: 1600KW/2000KVA", 1600, 2000],
+    [1159, "LG1800WP", "| Weichai Generator | Prime Power: 1800KW/2250KVA", 1800, 2250],
+    [1160, "LG1800WP", "| Weichai Generator | Prime Power: 1800KW/2250KVA", 1800, 2250],
+    [1161, "LG2000WP", "| Weichai Generator | Prime Power: 2000KW/2500KVA", 2000, 2500],
+    [1162, "LG2200WP", "| Weichai Generator | Prime Power: 2200KW/2750KVA", 2200, 2750],
+    [1163, "LG2400WP", "| Weichai Generator | Prime Power: 2400KW/3000KVA", 2400, 3000],
+    [1164, "LG2600WP", "| Weichai Generator | Prime Power: 2600KW/3250KVA", 2600, 3250]
+  ].map(([n, genset, line, kW, kVA]) => ({ supplierId: "longkai-power", n, genset, line, act: "headkw", level: "prime", kW, kVA, khoa: "điều phối 12/12/2026 (soát #1542 N4)",
+    why: `[longkai-power n${n} ${genset}] dòng tiêu đề tờ "${line}": kW tổ máy ${kW} theo dòng đó (kVA ${kVA} trùng bảng, kW trùng số trong tên)` }));
   function rowExceptions(s, list, note) {
-    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG].filter((x) => x.supplierId === s.id);
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...LONGKAI_HEAD_KW].filter((x) => x.supplierId === s.id);
     if (!ex.length) return list;
     const out = [];
     for (const o of list) {
@@ -4912,6 +5070,9 @@
     {
       if (x.act === "drop") return null;
       if (x.act === "nopower") return { ...o, power: null };
+      // `setfreq` (cao-lai-15-ncc-2, điều phối 12/12/2026): trang tự mâu thuẫn tần số (tên trang ↔ dòng "Frequency" của chính bảng),
+      // tần số theo DÒNG của bảng; chỉ khi bản ghi đọc ra tần số `from` (nguồn đổi → giữ như đọc).
+      if (x.act === "setfreq") return o.freq === x.from ? { ...o, freq: x.freq } : o;
       // `setmodel` (GP_CGM_TONG, Khoa 08/12/2026): the engine code of a summary-table row is the one of the supplier's own datasheet: only an
       // ENGINE record read as `from` (the source changed → kept as read); the row's other figures stay.
       if (x.act === "setmodel") return o.kind === "engine" && keyOf(o.model) === keyOf(x.from) ? { ...o, model: x.to } : o;
@@ -4925,6 +5086,13 @@
         const { [x.unit]: _gone, ...rest } = lv, power = { ...o.power };
         if (Object.keys(rest).length) power[x.level] = rest; else delete power[x.level];
         return { ...o, power: Object.keys(power).length ? power : null };
+      }
+      // `headkw` (LONGKAI_HEAD_KW): the kW of one rating from the sheet's own heading line, only when the record has that rating's kVA as
+      // listed and no kW (the source changed → kept as read).
+      if (x.act === "headkw") {
+        const lv = o.power?.[x.level];
+        if (!lv || lv.kVA !== x.kVA || lv.kW != null) return o;
+        return { ...o, power: { ...o.power, [x.level]: { kVA: lv.kVA, kW: x.kW } } };
       }
       // `builds` (vo-giam-thanh): only the values of those builds (a spec whose title names one); a value of another build stays.
       else if (x.act === "dropspec") return { ...o, specs: (o.specs || []).filter((sp) => !x.keys.includes(sp.key) || (x.builds && !x.builds.includes(buildOf(sp.label)))) };
@@ -5901,14 +6069,14 @@
     ["e","8M21G5D3/5","Baudouin","baudouin",1005,160,"B","| 8M21G5D3/5 |"],
     ["e","VANGUARD 3564","Briggs & Stratton","winco",1003,45,"A",["| ENGINE BRAND | BRIGGS & STRATTON","| VANGUARD 3564"]],
     ["e","C7.1","Caterpillar","deif",1001,818,"A","| Caterpillar with C7.1 AT"],
-    ["e","3M78","Changchai","yongcai-elecmama",102,494,"A","3M78 Changchai"],
-    ["e","4L88","Changchai","yongcai-elecmama",102,490,"A","4L88 Changchai"],
-    ["e","CZ380Q","Changchai","yongcai-elecmama",102,484,"A","CZ380Q Changchai"],
-    ["e","CZ480Q","Changchai","yongcai-elecmama",102,486,"A","CZ480Q Changchai"],
-    ["e","EV80","Changchai","yongcai-elecmama",102,493,"A","EV80 Changchai"],
-    ["e","ZN385Q","Changchai","yongcai-elecmama",102,485,"A","ZN385Q Changchai"],
-    ["e","ZN485Q","Changchai","yongcai-elecmama",102,487,"A","ZN485Q Changchai"],
-    ["e","ZN490B","Changchai","yongcai-elecmama",102,488,"A","ZN490B Changchai"],
+    ["e","3M78","Changchai","yongcai-elecmama",102,490,"A","3M78 Changchai"],
+    ["e","4L88","Changchai","yongcai-elecmama",102,486,"A","4L88 Changchai"],
+    ["e","CZ380Q","Changchai","yongcai-elecmama",102,480,"A","CZ380Q Changchai"],
+    ["e","CZ480Q","Changchai","yongcai-elecmama",102,482,"A","CZ480Q Changchai"],
+    ["e","EV80","Changchai","yongcai-elecmama",102,489,"A","EV80 Changchai"],
+    ["e","ZN385Q","Changchai","yongcai-elecmama",102,481,"A","ZN385Q Changchai"],
+    ["e","ZN485Q","Changchai","yongcai-elecmama",102,483,"A","ZN485Q Changchai"],
+    ["e","ZN490B","Changchai","yongcai-elecmama",102,484,"A","ZN490B Changchai"],
     ["e","CP186FE","Chongqing Camel Power Machinery Co., Ltd","cameo-power",112,130,"B","| CP186FE |"],
     ["e","6BT","Cummins","elitech-power",1,16,"A","Cummins 6BT"],
     ["e","6CT","Cummins","hosem-power",119,105,"A","6CT Cummins"],
@@ -6039,28 +6207,28 @@
     ["e","3N17D","Xinchai","rise-power",114,103,"A","XinChai Series Diesel Engine, 3N17D"],
     ["e","4D35ZD","Xinchai","depco-power",2165,53,"A","Xinchai 4D35ZD"],
     ["e","A495BD","Xinchai","depco-power",2169,53,"A","Xinchai A495BD"],
-    ["e","A495BPG","Xinchai","yongcai-elecmama",102,510,"A","A495BPG Xinchai"],
+    ["e","A495BPG","Xinchai","yongcai-elecmama",102,506,"A","A495BPG Xinchai"],
     ["e","A498BD","Xinchai","depco-power",2167,53,"A","Xinchai A498BD"],
-    ["e","A498BPG","Xinchai","yongcai-elecmama",102,514,"A","A498BPG Xinchai"],
+    ["e","A498BPG","Xinchai","yongcai-elecmama",102,510,"A","A498BPG Xinchai"],
     ["e","A498BZD","Xinchai","depco-power",2572,53,"A","Xinchai A498BZD"],
     ["e","A4K41LD","Xinchai","depco-power",2163,53,"A","Xinchai A4K41LD"],
     ["e","A4K41LD31","Xinchai","depco-power",2162,53,"A","Xinchai A4K41LD31"],
     ["e","A4K41ZD","Xinchai","depco-power",2164,53,"A","Xinchai A4K41ZD"],
     ["e","C490BD","Xinchai","depco-power",2170,53,"A","Xinchai C490BD"],
-    ["e","C490BPG","Xinchai","yongcai-elecmama",102,512,"A","C490BPG Xinchai"],
+    ["e","C490BPG","Xinchai","yongcai-elecmama",102,508,"A","C490BPG Xinchai"],
     ["e","NC485BD","Xinchai","depco-power",2172,53,"A","Xinchai NC485BD"],
-    ["e","NC485BPG","Xinchai","yongcai-elecmama",102,511,"A","NC485BPG Xinchai"],
-    ["e","YD480G","Yangdong","yongcai-elecmama",102,328,"A","YD480G Yangdong"],
+    ["e","NC485BPG","Xinchai","yongcai-elecmama",102,507,"A","NC485BPG Xinchai"],
+    ["e","YD480G","Yangdong","yongcai-elecmama",102,324,"A","YD480G Yangdong"],
     ["e","YC6TD840L-D31","Yuchai","shanhua",1037,44,"A",["| 制造商 Manufacturer | 广西玉柴机器股份有限公司 GUANGXI YUCHAI MACHINERY","| YC6TD840L-D31"]],
     ["e","HY120","Yunnei","yunnei-power",101,114,"B","| HY120 |"],
     ["e","HY200","Yunnei","yunnei-power",101,114,"B","| HY200"],
     ["e","HY60","Yunnei","yunnei-power",101,114,"B","| HY60 |"],
     ["e","HY80","Yunnei","yunnei-power",101,114,"B","| HY80 |"],
-    ["e","YN25GB","Yunnei","yongcai-elecmama",102,472,"A","YN25GB Yunnei"],
-    ["e","YN27GB","Yunnei","yongcai-elecmama",102,473,"A","YN27GB Yunnei"],
+    ["e","YN25GB","Yunnei","yongcai-elecmama",102,468,"A","YN25GB Yunnei"],
+    ["e","YN27GB","Yunnei","yongcai-elecmama",102,469,"A","YN27GB Yunnei"],
     ["e","YN27GBZ","Yunnei","elitech-power",145,120,"A","20kVA Yunnei Diesel Generator | Engine Model YN27GBZ"],
     ["e","YN36GB","Yunnei","acepow-fuan",142,423,"A","Yunnei YN36GB"],
-    ["e","YN38GB","Yunnei","yongcai-elecmama",102,474,"A","YN38GB Yunnei"],
+    ["e","YN38GB","Yunnei","yongcai-elecmama",102,470,"A","YN38GB Yunnei"],
     ["e","YN38GBZ","Yunnei","acepow-fuan",142,423,"A","Yunnei YN36GB YN38GBZ"],
     ["e","YN48GBZ","Yunnei","acepow-fuan",147,78,"A","Yunnei YN48GBZ"],
     ["e","8300D/M","Zichai","zichai",101,91,"A","Zichai 8300d/M"],
