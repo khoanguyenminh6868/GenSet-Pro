@@ -340,7 +340,29 @@ export const basisOfLine = (L, i) => {
   const t = ctx.map((_, k) => ctx.slice(ctx.length - 1 - k).join(" ")).find(has) || "";
   return BASIS_BRAND.test(t) && !BASIS_ORIGIN.test(t) ? "brand" : "origin";
 };
-export function originOfHsmt(text) {
+const GROUP_PART = /động cơ|engine|đầu phát|củ phát|alternator|(bộ|bảng|hệ thống|màn hình) điều khiển|controller|control (panel|module)|tổ máy|máy phát điện|genset|generator set/gi;
+// "engine" / "genset" / "other" (alternator or controller) by the part named nearest before the G7 / G20 of the line; null
+// when the label names none. A label naming the engine anywhere before the group is the engine's ("Động cơ, đầu phát, bộ
+// điều khiển có xuất xứ G7").
+export function partOfGroupLine(l) {
+  const g = String(l || "").search(/\bG\s?-?(7|20)\b/), head = g < 0 ? "" : l.slice(0, g);
+  if (/động cơ|engine/i.test(head)) return "engine";
+  const all = [...head.matchAll(GROUP_PART)];
+  if (!all.length) return null;
+  return /tổ máy|máy phát điện|genset|generator set/i.test(all[all.length - 1][0]) ? "genset" : "other";
+}
+// `sizing` ({ size, sizes }, the run of one size of a tender of several sizes; Khoa 13/12/2026 qua điều phối): the group of THAT
+// size, read from its own lines / section of the HSMT and the lines common to every size (sizeTextOf), when that text names
+// one ("Máy 15 kVA: Động cơ … EU; G7" beside "Máy 11 kVA: Động cơ … EU; G7, G20", IB2500280002: each size its own group, before
+// both were read as the widest). Only a size with a line that NAMES it ("Máy 15 kVA: …", sizeBlocks `tags`) and states a group:
+// the others keep the tender's (a size sizesOf reads from a standby figure, "10 kVA" of IB2500460613's 8.5 kVA machine, has no
+// line of its own, and a block that figure opens is not one genset's).
+export function originOfHsmt(text, sizing = null) {
+  if (sizing?.sizes?.length > 1) {
+    const whole = originOfHsmt(text), part = whole && sizeTextOf(text, sizing.size, sizing.sizes);
+    const mine = part && originOfHsmt(part.named) ? originOfHsmt(part.all) : null;
+    return mine || whole;
+  }
   let bestG = null, bestP = null, whole = false, kinds = new Set();
   const L = String(text ?? "").split("\n").map((x) => x.replace(/\s+/g, " ").trim());
   L.forEach((l, i) => {
@@ -350,6 +372,11 @@ export function originOfHsmt(text) {
     // origin here picks the engine, so it is not one.
     const near = [L[i - 1], l].join(" ");
     if (/b[ảa]ng điều khiển|b[ộo] điều khiển|controller|đầu phát|alternator|vật tư|phụ tùng|linh kiện/i.test(near) && !/động cơ|tổ máy|máy phát điện|engine|genset|hàng hóa|thương hiệu/i.test(near)) return;
+    // Each part its own group (Khoa 12/12/2026: "nếu động cơ và đầu phát yêu cầu khác nhau thì phải tách ra thành 2 yêu cầu"):
+    // a line whose label names the alternator or the controller nearest the group, and no engine, is that part's group, not
+    // the engine's, even with "thương hiệu" in it ("4.2 Thương hiệu bộ điều khiển: EU/G7" beside "2.2 Thương hiệu động
+    // cơ: G7", IB2600309163: the engine was filtered by G7 + EU). madeChecks reads each part's group from its own line.
+    if (partOfGroupLine(l) === "other") return;
     const group = /\bG\s?-?20\b/.test(l) ? "g20" : "g7";
     // EU on the line, or on the cell's other line: the next one when this one ends with a comma / "hoặc" or the next is
     // only that word; the one before when it ends so ("Các nước EU," / "G7").
@@ -383,9 +410,9 @@ export function originOfHsmt(text) {
 }
 // The group of the genset's suppliers: the HSMT's genset line when it asks another group than its engine line (R230);
 // else the origin. Only for the origin read from that HSMT (a group chosen on the web keeps it).
-export function gensetOriginOf(origin, hsmtText) {
+export function gensetOriginOf(origin, hsmtText, sizing = null) {
   if (!GROUP_ORIGIN.has(origin)) return origin;
-  const a = originOfHsmt(hsmtText);
+  const a = originOfHsmt(hsmtText, sizing);
   return a && a.origin === origin && a.gensetOrigin ? a.gensetOrigin : origin;
 }
 // Thương hiệu or nơi sản xuất of EACH part (Khoa, 2026-11-16/17: "nên phân biệt rõ thương hiệu và nơi sản xuất", for the
@@ -554,7 +581,7 @@ export function brandMakers(suppliers, origin) {
     return (s.relatedIds || []).some((id) => { const r = by.get(id); return r && inGroup(r) && famOf(r) === f; });
   }).map((s) => s.id);
 }
-export const partsOnlyOf = (origin, hsmtText) => GROUP_ORIGIN.has(origin) && originOfHsmt(hsmtText)?.scope === "parts";
+export const partsOnlyOf = (origin, hsmtText, sizing = null) => GROUP_ORIGIN.has(origin) && originOfHsmt(hsmtText, sizing)?.scope === "parts";
 const groupName = (origin) => GROUP_NAME[origin] || "Trung Quốc";
 const COUNTRY_VI = { CN: "Trung Quốc", TR: "Thổ Nhĩ Kỳ", IN: "Ấn Độ", KR: "Hàn Quốc", ES: "Tây Ban Nha", SE: "Thụy Điển", AE: "UAE", SG: "Singapore", VN: "Việt Nam" };
 const countryVi = (c) => (c ? COUNTRY_VI[c] || c : "chưa ghi nước");
@@ -2155,6 +2182,28 @@ function phaseForSize(L, tags, sizes, j) {
   if (stated.some((x) => x.scope)) return { phase: null, how: "tied to another size" };
   if (new Set(stated.flatMap((x) => [...x.kinds])).size > 1) return { phase: null, how: "both, not tied" };
   return null;
+}
+// The text of one size for its origin (originOfHsmt `sizing`); null when the size is not one of `sizes`. `named` = the lines
+// that name the size ("Máy 15 kVA: …", sizeBlocks `tags`) and the section under a heading of it (SIZE_HEAD: "A Yêu cầu kỹ thuật của “Máy phát điện Diesel 15KVA/3pha, vỏ cách âm”", to the next
+// heading of another size; the HSMT states a size's origin above its first power figure, so the figure blocks of sizeBlocks miss
+// it); `all` = `named` + the lines of no size. A heading names one size: its one figure is that size's prime (±5 %).
+const SIZE_HEAD = /^\s*(?:[A-Z]|[IVX]{1,4}|\d{1,2}|ph[ầa]n\s+\S+|h[ạa]ng\s+m[ụu]c\s+\S+|m[ụu]c\s+\S+)[.):\s–-]/i;
+export function sizeTextOf(text, size, sizes) {
+  const t = technicalPart(text), { L, tags } = sizeBlocks(t, sizes), j = sizes.findIndex((s) => s === size || (s.cap?.unit === size.cap?.unit && s.cap?.value === size.cap?.value));
+  if (j < 0) return null;
+  const sec = [];
+  for (let i = 0, cur = -1; i < L.length; i++) {
+    const l = L[i];
+    if (l.length <= 200 && SIZE_HEAD.test(l) && /yêu\s*cầu|máy\s*phát|tổ\s*máy|\bmáy\b/i.test(l)) {
+      const figs = [...l.matchAll(/(\d{1,4}(?:[.,]\d+)?)\s*(kVA)\b/gi)].map((m) => Number(m[1].replace(",", ".")));
+      const hit = figs.length === 1 ? sizes.flatMap((s, k) => (s.cap?.unit === "kVA" && Math.abs(figs[0] - s.cap.value) <= 0.05 * s.cap.value ? [k] : [])) : [];
+      if (hit.length === 1) cur = hit[0];
+    }
+    sec.push(cur);
+  }
+  const kind = (i) => (tags[i] === -2 ? "common" : tags[i] >= 0 ? (tags[i] === j ? "own" : "other") : sec[i] >= 0 ? (sec[i] === j ? "own" : "other") : "common");
+  const ks = L.map((_, i) => kind(i));
+  return { all: L.filter((_, i) => ks[i] !== "other").join("\n"), named: L.filter((_, i) => ks[i] === "own").join("\n") };
 }
 // The minimums of the run of `size` among `sizes` (sizesOf) in the HSMT text `t`; `extra` (the requests added on the web)
 // is outside every block. `how` says per key where the figure came from: own, common, none (and why).
@@ -3763,7 +3812,9 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   // origin (Khoa, 2026-11-04). Trung Quốc, G7, G20 or Khác chosen on the web stays.
   const fromHsmt = reqData.from === "sync" || originOfReq(reqData.origin) === "all", asked = fromHsmt ? "all" : originOfReq(reqData.origin);
   // The whole text, the notice's webform chapters too (Codex R240): check reads the origin from the same hsmt.txt.
-  const auto = fromHsmt ? originOfHsmt(text) : null;
+  // A tender of several sizes: the group of this run's size (originOfHsmt `sizing`, Khoa 13/12/2026).
+  const sizing = multi ? { size: multi.size, sizes: multi.sizes } : null;
+  const auto = fromHsmt ? originOfHsmt(text, sizing) : null;
   const sync = BP.brandSyncOf(text);
   // The genset make / model the HSMT names (named-genset.mjs): the analysis' lines checked against the HSMT, else the
   // HSMT's own rows. A tender of several sizes with a model each: the rows of those models are scored, not let past the
@@ -3773,7 +3824,7 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   // `use`: NCC Gợi ý được dùng (bỏ incomplete, usableSuppliers). `all` (cả incomplete) chỉ còn cho suppliers.json: Tìm NCC liệt kê
   // mọi NCC trong hệ thống để không gợi ý lại NCC đã ẩn; check() tự lọc lại.
   const use = usableSuppliers(all);
-  const origin = auto?.origin || asked, full = CAT.build(use), cn = cnSuppliers(use), partsOnly = partsOnlyOf(origin, text), brand = auto?.basis === "brand" && !partsOnly, grp = groupSuppliers(use, gensetOriginOf(origin, text), !!sync, partsOnly, brand);
+  const origin = auto?.origin || asked, full = CAT.build(use), cn = cnSuppliers(use), partsOnly = partsOnlyOf(origin, text, sizing), brand = auto?.basis === "brand" && !partsOnly, grp = groupSuppliers(use, gensetOriginOf(origin, text, sizing), !!sync, partsOnly, brand);
   // Its sellers stay whatever the origin rule keeps (Khoa 2026-11-12: "chỉ NCC đặt tại Trung Quốc" never drops the named genset).
   if (grp && namedG) for (const id of NG.namedSuppliers(use, namedG)) grp.add(id);
   const cat = { ...full, engines: byOrigin(full.engines, origin, cn, grp) };

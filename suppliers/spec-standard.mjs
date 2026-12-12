@@ -917,13 +917,39 @@ export function standardOf(suppliers, opts = {}) {
     }
   }
   // Genset rows: the rows naming a set (engine / alternator records of the same row count once) + gensetsOf.
+  // One set = supplier + model + ENGINE (to-may-tach-dong-co, Khoa 12/12/2026): the engine of a source row is the set of
+  // engine-record keys (catalog keyOf, ways of writing already merged) read from that very row, sorted and joined by "+" ("" =
+  // none). A model with 2+ different engine keys gets one set per key, key `<model>@<engine>`, its rows without an engine
+  // `<model>@-`; a model with one (or no) engine key keeps the key `<model>` and its rows stay together, as before.
+  // COPY of web/to-may.js configsOf (the Tổ máy tab): change both, run suppliers/tab-to-may-so.mjs.
+  const rowIdOf = (u, name) => JSON.stringify([u.supplierId, u.n ?? null, u.table ?? null, u.row ?? null, name]);
+  const rowEng = new Map(), byModel = new Map();
+  for (const e of built.engines) for (const u of e.uses) {
+    if (!u.genset) continue;
+    const id = rowIdOf(u, u.genset);
+    if (!rowEng.has(id)) rowEng.set(id, new Set());
+    rowEng.get(id).add(e.key);
+  }
+  const engOf = (id) => (rowEng.has(id) ? [...rowEng.get(id)].sort().join("+") : "");
+  for (const list of [built.engines, built.alternators, built.gensets]) for (const e of list) for (const u of e.uses) {
+    const name = u.kind === "genset" ? u.model : u.genset;
+    if (!name) continue;
+    const mk = `${u.supplierId}|${CAT.gensetKeyOf(name)}`;
+    if (!byModel.has(mk)) byModel.set(mk, new Set());
+    byModel.get(mk).add(engOf(rowIdOf(u, name)));
+  }
+  const setKeyOf = (u, mkey, name) => {
+    const engs = [...byModel.get(`${u.supplierId}|${mkey}`)].filter(Boolean);
+    return engs.length <= 1 ? mkey : `${mkey}@${engOf(rowIdOf(u, name)) || "-"}`;
+  };
   const sets = new Map();
   const seen = new Map();
   const addSet = (u) => {
     const name = u.kind === "genset" ? u.model : u.genset;
     if (!name) return;
     const id = stable([u.supplierId, u.n, u.table, u.row, name]);
-    const k = `${u.supplierId}|${CAT.gensetKeyOf(name)}`;
+    const mkey = CAT.gensetKeyOf(name), key = setKeyOf(u, mkey, name);
+    const k = `${u.supplierId}|${key}`;
     const role = u.kind !== "genset" && u.model ? (u.kind === "engine" ? "engine_model" : "alternator_model") : null;
     const addRole = (bag) => role && bag.add(role, { value: u.model, unit: null, cond: null, missing: [], raw: u.model }, srcOf(u));
     // The same row read again as the other part: the row is counted once, that part's model is still added.
@@ -932,7 +958,7 @@ export function standardOf(suppliers, opts = {}) {
       return;
     }
     seen.set(id, new Set([role]));
-    if (!sets.has(k)) sets.set(k, { supplierId: u.supplierId, key: CAT.gensetKeyOf(name), model: name, bag: new Bag() });
+    if (!sets.has(k)) sets.set(k, { supplierId: u.supplierId, key, model: name, bag: new Bag() });
     const { bag } = sets.get(k);
     addSpecs(bag, "genset", u, rowsOf(u), audit, { key: k });
     for (const [rating, p] of Object.entries(u.power || {})) {
@@ -953,7 +979,9 @@ export function standardOf(suppliers, opts = {}) {
   const perSupplier = new Map();
   for (const x of [...sets.values()].sort((a, b) => cmp(a.key, b.key))) {
     if (!perSupplier.has(x.supplierId)) perSupplier.set(x.supplierId, {});
-    perSupplier.get(x.supplierId)[x.key] = { model: x.model, fields: x.bag.fields() };
+    const fields = x.bag.fields();
+    if (fields.power) { fields.power = dropHalfPower(fields.power, (it) => it.value); if (!fields.power.length) delete fields.power; }
+    perSupplier.get(x.supplierId)[x.key] = { model: x.model, fields };
   }
   for (const [sid, models] of perSupplier) {
     const doc = { id: `genset:${sid}`, part: "genset", key: sid, supplierId: sid, models };
@@ -961,6 +989,14 @@ export function standardOf(suppliers, opts = {}) {
     docs.push(doc);
   }
   return docs.sort((a, b) => cmp(a.id, b.id));
+}
+
+// A genset rating read with kVA only (kw null) when another item of the same set gives the same rating, kVA and Hz WITH its kW is the
+// same figure read short (no-nho-bo-doc 12/12/2026, soát #1523 N1: teksan "| Standby (ESP) | kVA | 16" whose "| kW | 12.8" line is not
+// in the stored table): left out. BẢN SAO luật `dropHalfPower` của web/to-may.js (tab Tổ máy): sửa cả hai (test no-nho-bo-doc).
+export function dropHalfPower(list, get) {
+  const full = new Set(list.map(get).filter((p) => p && p.kva != null && p.kw != null).map((p) => `${p.rating} ${p.kva} ${p.hz}`));
+  return list.filter((x) => { const p = get(x); return !(p && p.kva != null && p.kw == null && full.has(`${p.rating} ${p.kva} ${p.hz}`)); });
 }
 
 // ---------- Độ phủ ----------

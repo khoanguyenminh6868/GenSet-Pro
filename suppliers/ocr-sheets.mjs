@@ -240,17 +240,35 @@ export async function readSheet(pdf, template, keep = null) {
     return sheet;
   } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 }
+// Cắt lại ảnh hàng (`keepRows`) của một tờ ĐÃ ĐỌC từ PDF tải lại, theo `sheet.boxes` / `sheet.grid` đã lưu, không OCR lại; chỉ
+// trang có ô của `only`, cùng cách dựng ảnh trang như `readSheet` (ocr-power-crops.mjs, giai đoạn 2 12/12/2026).
+export async function cropRows(pdf, template, sheet, keep, only = null) {
+  const T = TEMPLATES[template], dir = fs.mkdtempSync(path.join(os.tmpdir(), "ocr-crop-"));
+  try {
+    const pages = new Set(Object.entries(sheet.boxes ?? {}).filter(([k]) => !only || only.includes(k)).flatMap(([, bs]) => bs.filter(Boolean).map((b) => b[0]))), ims = {};
+    for (const p of pages) {
+      await run("pdftoppm", ["-r", String(DPI), "-gray", "-singlefile", "-f", String(p), "-l", String(p), pdf, path.join(dir, `p${p}`)]);
+      ims[p] = pgm(fs.readFileSync(path.join(dir, `p${p}.pgm`)));
+    }
+    if (pages.size) keepRows(ims, sheet, T, keep, only);
+    return pages.size;
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+}
 // Ảnh để soát mắt (soát #1483 N3): MỖI Ô ĐÃ CẮT một ảnh PNG của CẢ HÀNG chứa nó (nhãn + mọi cột, cao bằng ô ± 12 điểm ảnh),
 // tên `<khoá>-c<cột>-p<trang>-x<x0>-y<y0>.png` (toạ độ góc ảnh trên trang 300 dpi; `sheet.boxes` cho toạ độ ô). Không ảnh nguyên
 // trang, không ảnh khối, không ảnh đoạn chữ. Chốt kiểm (`ocr-sheets-gate.mjs`) xoá ảnh của ô không nằm trong danh sách soát.
-export function keepRows(ims, sheet, T, keep) {
+// Riêng hàng công suất (`HEAD_ROWS`, giai đoạn 2 12/12/2026): ảnh lấy thêm MỘT hàng phía trên (hàng tiêu đề cột PRP / ESP của khối)
+// để soát được thứ tự cột.
+export const HEAD_ROWS = ["power"];
+export function keepRows(ims, sheet, T, keep, only = null) {
   fs.mkdirSync(keep, { recursive: true });
   const blockOf = Object.fromEntries(T.blocks.flatMap((b) => b.rows.map((r) => [r.key, b])));
   for (const [key, bs] of Object.entries(sheet.boxes)) bs.forEach((bx, i) => {
-    if (!bx) return;
+    if (!bx || (only && !only.includes(key))) return;
     const [p, , y0, , y1] = bx, im = ims[p], b = blockOf[key];
     const g = sheet.grid?.[T.blocks.indexOf(b)], X0 = Math.max(0, Math.round(((g?.left ?? b.x[0]) - 0.01) * im.w)), X1 = Math.min(im.w - 1, Math.round(((g?.right ?? Math.max(...b.cols.flat())) + 0.01) * im.w));
-    const Y0 = Math.max(0, y0 - 12), Y1 = Math.min(im.h - 1, y1 + 12), w = X1 - X0 + 1, h = Y1 - Y0 + 1, d = new Uint8Array(w * h);
+    const head = HEAD_ROWS.includes(key) ? Math.round((b.pitch ?? 0) * im.h) : 0;
+    const Y0 = Math.max(0, y0 - 12 - head), Y1 = Math.min(im.h - 1, y1 + 12), w = X1 - X0 + 1, h = Y1 - Y0 + 1, d = new Uint8Array(w * h);
     for (let y = 0; y < h; y++) d.set(im.d.subarray((Y0 + y) * im.w + X0, (Y0 + y) * im.w + X0 + w), y * w);
     fs.writeFileSync(path.join(keep, `${key}-c${i + 1}-p${p}-x${X0}-y${Y0}.png`), pngGray({ w, h, d }));
   });
@@ -371,6 +389,8 @@ export function rangeWhy(v, r, col, kW) {
 }
 // Mã động cơ trong tiêu đề trang máy Keypower ("KP-I25P 50Hz 20kW 25kVA ISUZU Engine JE493DB-02 Diesel Generator …").
 export const titleEngine = (title) => String(title ?? "").match(/Engine\s+(.+?)\s+(?:Diesel|Gas|Generator)\b/i)?.[1] ?? null;
+// Lý do bỏ ô công suất do phép chéo (chốt kiểm dò chữ này để đưa ô vào danh sách soát mắt).
+export const POWER_RATIO_WHY = "kW / kVA lệch hệ số 0,8 quá 2 %", POWER_ORDER_WHY = "công suất PRP lớn hơn ESP";
 const rowsOfTemplate = (template) => Object.fromEntries((TEMPLATES[template]?.blocks ?? []).flatMap((b) => b.rows.map((r) => [r.key, r])));
 export function judge(sheet, web, template = "keypower") {
   // Model in trên tờ phải đúng model của trang (điều phối 12/12/2026: p762 tờ KPX-I20P cho trang KPX-I25P → không nhận tờ).
@@ -455,6 +475,15 @@ export function judge(sheet, web, template = "keypower") {
   // Ô công suất in "NA" (không có công suất ở mức đó; p307, p756): để trống như ô "N/A" (soát #1483 N1). Phép so định danh ở
   // trên vẫn so "NA" của tờ với "NA" của trang.
   (keep.power ?? []).forEach((v, i) => { if (pairOf(v) === "NA") noCol("power", i, `tờ ghi "${v}": để trống như N/A`); });
+  // Giai đoạn 2 lượt 3 (12/12/2026, p274: 6 lượt OCR, thắng "8900/1125" thừa chữ số đầu, ảnh "900/1125"; ô `eye` nên lọt vào
+  // `keep`): ô "kW/kVA" phải có kW ≈ 0,8 × kVA (tờ in cosφ 0,8), cho lệch 2 % hoặc sai số làm tròn của chính hai số in (máy nhỏ
+  // in số nguyên: 9/11, 7/9). Lệch thì bỏ ô — KHÔNG lấy số web hay cột kia thay; chốt kiểm đưa ô vào danh sách soát. Tờ tự ghi
+  // sai (p781 "105/100", p101 "220/250") cũng bị bỏ. PRP không lớn hơn ESP (cả kW lẫn kVA): lệch thì bỏ cả hai cột.
+  // Không dùng số trong tên model (p1144 KPX-YC1875P in 1687.5 kVA: đúng ảnh mà sẽ bị bỏ oan).
+  const half = (s) => 0.5 * 10 ** -((String(s).split(".")[1] ?? "").length);
+  const kwKva = (v) => { const m = String(v ?? "").replace(/\s+/g, "").match(/^(\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/); return m ? { kw: Number(m[1]), kva: Number(m[2]), tol: Math.max(0.02 * 0.8 * Number(m[2]), half(m[1]) + 0.8 * half(m[2])) } : null; };
+  (keep.power ?? []).forEach((v, i) => { const p = kwKva(v); if (p && Math.abs(p.kw - 0.8 * p.kva) > p.tol) noCol("power", i, `${POWER_RATIO_WHY}: "${v}" (0,8 × ${p.kva} = ${+(0.8 * p.kva).toFixed(2)} kW): để trống, không lấy số web / cột kia, soát ảnh`); });
+  { const a = kwKva(keep.power?.[0]), c = kwKva(keep.power?.[1]); if (a && c && (a.kw > c.kw || a.kva > c.kva)) no("power", `${POWER_ORDER_WHY}: "${keep.power[0]}" > "${keep.power[1]}": để trống cả hai cột, soát ảnh`); }
   // Kiểu xếp xi lanh trái với mã động cơ / số xi lanh (soát #1483 N2: p307 tờ in "Vertical in-line" cho 20V4000): thẳng hàng mà
   // mã động cơ của trang có dạng "20V4000" / "12V 4000" hoặc tờ ghi ≥ 10 xi lanh; chữ V mà số xi lanh lẻ → để trống.
   if (keep.layout) {

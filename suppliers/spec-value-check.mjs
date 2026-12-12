@@ -68,10 +68,14 @@ const inRange = (x, [a, b]) => x >= a && x <= b;
 const BROKEN = /\[object Object\]/;
 function checkNumber(rule, it, out) {
   const xs = numsOf(it.value);
-  if (it.unit && rule.units && !rule.units.includes(it.unit)) out("don-vi", `đơn vị ${it.unit}, trường nhận ${rule.units.join(", ")}`);
+  // byUnit (no-nho-bo-doc 12/12/2026): a range of its own for a unit the field takes as written, not converted (scfm of alternator.air_flow).
+  const own = rule.byUnit && it.unit && Object.hasOwn(rule.byUnit, it.unit) ? rule.byUnit[it.unit] : null;
+  const units = rule.units && rule.byUnit ? [...new Set([...rule.units, ...Object.keys(rule.byUnit)])] : rule.units;
+  if (it.unit && units && !units.includes(it.unit)) out("don-vi", `đơn vị ${it.unit}, trường nhận ${units.join(", ")}`);
   if (!xs.length) { out("khong-phai-so", "giá trị không có số"); return; }
   if (rule.set) for (const x of xs) if (!rule.set.includes(x)) out("ngoai-dai", `${x} ngoài {${rule.set.join(", ")}}`);
-  if (rule.range) for (const x of xs) if (!inRange(x, rule.range)) out("ngoai-dai", `${x} ngoài ${rule.range.join("-")}`);
+  const range = own || rule.range;
+  if (range) for (const x of xs) if (!inRange(x, range)) out("ngoai-dai", `${x} ngoài ${range.join("-")}${own ? " " + it.unit : ""}`);
   if (rule.int) for (const x of xs) if (!Number.isInteger(x)) out("khong-nguyen", `${x} không nguyên`);
 }
 function checkFuel(rule, it, kws, nonDiesel, out) {
@@ -217,7 +221,8 @@ export function dupCodes(docs) {
   const groups = new Map(), scoped = new Map();
   const add = (map, g, entry) => { if (!map.has(g)) map.set(g, new Map()); map.get(g).set(entry.key, entry); };
   for (const d of docs) {
-    if (d.part === "genset") { for (const [key, m] of Object.entries(d.models)) add(groups, `genset|${d.supplierId}|${looseCode(m.model)}`, { key, model: m.model, suppliers: [d.supplierId] }); continue; }
+    // Cấu hình theo động cơ của MỘT model (`<khoá>@<động cơ>`, to-may-tach-dong-co) là một khoá model, không phải trùng mã.
+    if (d.part === "genset") { for (const [key, m] of Object.entries(d.models)) add(groups, `genset|${d.supplierId}|${looseCode(m.model)}`, { key: key.replace(/@.*$/, ""), model: m.model, suppliers: [d.supplierId] }); continue; }
     add(String(d.key).includes("|") ? scoped : groups, `${d.part}|${looseCode(d.model)}`, { key: d.key, model: d.model, suppliers: d.suppliers });
   }
   const list = [];

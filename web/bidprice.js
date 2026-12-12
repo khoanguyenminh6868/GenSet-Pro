@@ -196,12 +196,47 @@
   // → { need, parts: ["engine", "alternator", "controller"], quote (one line of the text, word for word) } or null.
   // Not: "hòa đồng bộ", an ATS "đấu nối đồng bộ", "đồng bộ theo tiêu chuẩn của nhà sản xuất" (no maker named), a
   // battery charger or a tank "cùng thương hiệu với máy phát", "đồng bộ, mới 100%".
-  const SYNC_PARTS = [["engine", /động\s*cơ|\bengine/i], ["alternator", /đầu\s*phát|củ\s*phát|\balternator/i], ["controller", /(bộ|bảng|hệ\s*thống|tủ|màn\s*hình)\s*(giám\s*sát\s*)?(điều\s*khiển|đk)|,\s*điều\s*khiển|\bcontroller|control\s*panel/i]];
+  const SYNC_PARTS = [["engine", /động\s*cơ|\bengine/i], ["alternator", /đầu\s*phát|củ\s*phát|\balternator|(?<!(tổ|điều\s*khiển)\s*)máy\s*phát(\s*điện)?(?=\s*(và|,|\/)\s*động\s*cơ)|(?<=động\s*cơ\s*(và|,|\/)\s*)máy\s*phát(\s*điện)?/i], ["controller", /(bộ|bảng|hệ\s*thống|tủ|màn\s*hình|bộ\s*phận\s*giám\s*sát,?)\s*(giám\s*sát\s*)?(điều\s*khiển|đk)|,\s*điều\s*khiển|\bcontroller|control\s*panel/i]];
   const SYNC_N = /đồng\s*bộ\s*(0?[123]|hai|ba)\s*(trong|\/|trên)\s*(0?3|ba)\b/i;
-  const SYNC_SAME = /cùng\s*(một\s*)?(hãng|thương\s*hiệu|nhãn\s*hiệu|nhà\s*sản\s*xuất)|(từ|bởi)\s*(cùng\s*)?(một|01|1)\s*(hãng|nhà\s*sản\s*xuất)|đồng\s*bộ\s*(chính\s*hãng|thương\s*hiệu|(từ|bởi)\s*(chính\s*)?(hãng|nhà\s*sản\s*xuất))/i;
+  // "cùng 01 thương hiệu", "cùng 1 thương hiệu" (IB2400496799, IB2400155713) are "cùng một"; "Động cơ, đầu phát và bộ điều
+  // khiển do hãng sản xuất tổ máy sản xuất đồng bộ" (IB2600395994) names the genset's maker without "cùng"; "cùng 01 (một)
+  // thương hiệu" (IB2400229394), "nhãn hiệu cùng với nhãn hiệu đầu phát" (IB2400514819), "phải do một hãng sản xuất"
+  // (IB2200083057), "do 01 hãng duy nhất thiết kế" (IB2500056085) say the same; so do "do hãng sản xuất máy phát điện
+  // thiết kế và lắp đặt đồng bộ" and "Tổ máy được nhà sản xuất tổ máy thiết kế, lắp ráp đồng bộ … (động cơ, đầu phát, bộ
+  // điều khiển, …)" (Khoa 13/12/2026). "Máy phát điện" right beside "động cơ" ("Máy phát điện và động cơ được sản xuất
+  // đồng bộ cùng một hãng") is the alternator (Khoa 13/12/2026), never inside "tổ máy phát điện" nor "Module điều khiển máy
+  // phát và động cơ diesel" (IB2300080302: the controller of the set).
+  const SYNC_SAME = /cùng\s*((một|01|1)\s*(\(\s*một\s*\)\s*)?)?(với\s*)?(hãng|thương\s*hiệu|nhãn\s*hiệu|nhà\s*sản\s*xuất)|(từ|bởi|do)\s*(cùng\s*)?(một|01|1)\s*(hãng|nhà\s*sản\s*xuất)|đồng\s*bộ\s*(chính\s*hãng|thương\s*hiệu|(từ|bởi)\s*(chính\s*)?(hãng|nhà\s*sản\s*xuất))|(do|bởi|được)\s*(chính\s*)?(hãng|nhà)\s*sản\s*xuất\s*(tổ\s*máy|máy\s*phát(\s*điện)?)\s*(sản\s*xuất|chế\s*tạo|thiết\s*kế)/i;
   // "trong đó 2 trong 3 bộ phận ... cùng một hãng", "2 trong 3 bộ phần chính ... cùng thương hiệu": the count without "đồng bộ" before it.
   const SYNC_COUNT = /(^|[^\d])(0?2|hai)\s*(trong|\/|trên)\s*(0?3|ba)\s*(bộ\s*ph|thành\s*ph|\()/i;
   const SYNC_NOT = /chịu\s*trách\s*nhiệm|h[oò][àa]\s*đồng\s*bộ|\bATS\b|đấu\s*nối|vật\s*liệu|bộ\s*sạc|sạc\s*ắc|bồn|téc|phụ\s*tùng|hiện\s*hữu/i;
+  // The ATS as one more item of the list of parts ("động cơ, đầu phát, bảng điều khiển và tủ ATS cùng một hãng", "…, vỏ
+  // chống ồn, ATS do cùng một nhà sản xuất": IB2200021336, IB2300046166, IB2400043707) does not stop the clause: the parts
+  // before it are still asked. An ATS anywhere else (its own clause, "Bộ ATS … đấu nối đồng bộ") still does.
+  const SYNC_ATS_ITEM = /(,|\bvà)\s*((tủ|bộ)\s*)?ATS\b(?=\s*(,|và|do|cùng|được|đồng|$))/gi;
+  // A choice between configurations ("đáp ứng một trong bốn tổ hợp: cùng thương hiệu với tổ máy; động cơ G7 + …",
+  // IB2500287209) or "cùng một hãng … hoặc là cấu hình được nhà sản xuất tổ máy xác nhận" (IB2600511196): the same make is
+  // one of the ways, not a requirement.
+  const SYNC_CHOICE = /một\s*trong\s*(các|\d+|hai|ba|bốn|năm|sáu)\s*(tổ\s*hợp|yêu\s*cầu|phương\s*án|trường\s*hợp|lựa\s*chọn|cấu\s*hình)/i;
+  const SYNC_OR = /^[^.;,]{0,40}?\bhoặc\s*(là\s*)?(cấu\s*hình|tổ\s*hợp|phương\s*án)/i;
+  // A condition, not a requirement: "Đối với máy phát điện có các thành phần chính (động cơ, đầu phát, bảng điều khiển) do
+  // một hãng sản xuất và lắp ráp đồng bộ: nhà thầu cần cung cấp CO, CQ của nhà sản xuất" (IB2300020482), "CO, CQ: Máy có
+  // động cơ, đầu phát, bảng điều khiển do một hãng sản xuất và lắp ráp đồng bộ: cung cấp CO, CQ" (IB2300349583).
+  // ("Yêu cầu đối với động cơ: … cùng nhãn hiệu với đầu phát" is a requirement: only "đối với máy / tổ máy … có".)
+  const SYNC_IF = /(đối\s*với\s*(máy\s*phát(\s*điện)?|tổ\s*máy)\s*có|trong\s*trường\s*hợp|\bnếu)\s[^.;:]{0,160}$/i;
+  const SYNC_THEN = /^[^.;]{0,80}?:\s*((nhà\s*thầu\s*)?((cần|phải)\s*)?(cung\s*cấp|nộp)\s*)?(bản\s*)?(CO|C\/O)\b/i;
+  // A row of a table written "Nhãn: giá trị" (the HSMT summary of a past lot, a webform chapter): a new row starts a new
+  // clause, so the clause of one row never takes a part named in the row above or below ("Bộ điều khiển: Nhãn hiệu: Cùng
+  // nhãn hiệu với tổ máy" next to "Động cơ: …", IB2300236144; "Vỏ cách âm: thương hiệu: Đồng bộ thương hiệu với tổ máy",
+  // IB2300278731), nor a stop word of the row below ("Kết nối ATS", IB2300035759). A part named row by row ("Động cơ: …
+  // cùng nhãn hiệu tổ máy" + "Đầu phát: … cùng nhãn hiệu tổ máy") is one part a clause; such rows of one genset are merged
+  // after the scan (SYNC_GENSET, SYNC_UNIT), not by joining the lines.
+  const SYNC_ROW = /^\s*([-+•*]\s*)?[^\s:|.;,][^:|.;]{0,79}:\s+\S/;
+  // Rows of one part each ("Động cơ: … cùng thương hiệu với hãng sản xuất tổ máy" + "Đầu phát: … cùng thương hiệu …"):
+  // merged into one requirement (Khoa 12/12/2026) when they ask the part be of the GENSET's maker (SYNC_GENSET after the
+  // trigger) and belong to one genset (SYNC_UNIT: the heading a line starts with).
+  const SYNC_GENSET = /tổ\s*máy|máy\s*phát(\s*điện)?|nhà\s*sản\s*xuất\s*(tổ|máy)/i, SYNC_SCORE = /\d+\s*điểm/i;
+  const SYNC_UNIT = /^\s*(?:[-+•*]\s*)?(?:\d+(?:\.\d+)*\.?\s+)?((?:phần|hạng\s*mục|lô)\s*[\p{L}\p{N}.]+|(?:máy\s*phát\s*điện|máy|tổ\s*máy|tổ|mpđ)(?!\p{L})[^:|]{0,40}?\d[\d.,]*\s*k?va)/iu;
   const NUM = { hai: 2, ba: 3 };
   // Only the parts the clause of "cùng một nhãn hiệu / hãng…" itself lists (Khoa, 2026-11-18: "nếu yêu cầu không ghi
   // đòi động cơ thì không đòi"; IB2600612866 "đồng bộ động cơ thương hiệu G7, đầu phát và vỏ chống ồn đồng bộ cùng một
@@ -219,24 +254,64 @@
     let at = 0;
     // Each piece keeps the comma before it (", điều khiển" is a controller only after a comma) and is judged from the
     // part on: an origin word before the part is another cell ("2 Xuất xứ Tính đồng bộ: Động cơ, …", IB2300194512).
-    for (const p of seg.split(/(?<=[,;])/)) { pieces.push({ p: (at ? seg[at - 1] : "") + p, trig: at < pos + len && at + p.length > pos }); at += p.length; }
-    const hit = (r, { p, trig }) => { const m = p.match(r); return !!m && (trig || !SYNC_OTHER.test(p.slice(m.index))); };
+    // A piece after a ";" that follows the trigger is another clause ("sản xuất đồng bộ từ nhà sản xuất; động cơ diesel và
+    // đầu phát là sản phẩm thương mại tiêu chuẩn", IB2600450087; "Động cơ và đầu phát cùng một nhà sản xuất; bộ điều khiển
+    // tương thích …", IB2400484488): its parts are not asked.
+    let past = false;
+    for (const p of seg.split(/(?<=[,;])/)) {
+      const trig = at < pos + len && at + p.length > pos;
+      pieces.push({ p: (at ? seg[at - 1] : "") + p, trig, after: past });
+      if (at + p.length > pos && p.endsWith(";")) past = true;
+      at += p.length;
+    }
+    const hit = (r, { p, trig, after }) => { if (after) return false; const m = p.match(r); return !!m && (trig || !SYNC_OTHER.test(p.slice(m.index))); };
     return SYNC_PARTS.filter(([, r]) => pieces.some((x) => hit(r, x))).map(([k]) => k);
   }
+  const lastStop = (s, at) => { let k = s.lastIndexOf(". ", at); while (k > 0 && s[k - 1] === ".") k = k > 1 ? s.lastIndexOf(". ", k - 2) : -1; return k; };
+  const nextStop = (s, at) => { let k = s.indexOf(". ", at); while (k > 0 && s[k - 1] === ".") k = s.indexOf(". ", k + 1); return k; };
   function brandSyncOf(text) {
     const lines = String(text || "").normalize("NFC").split(/\n/), flat = (a, b) => lines.slice(Math.max(0, a), b).join(" ").replace(/\s+/g, " ");
+    const row = (k) => k >= 0 && SYNC_ROW.test(lines[k]);
+    // The genset / item each line belongs to: the last heading "Máy 15 kVA", "Tổ máy 650kVA", "Phần A", "Hạng mục 2" that
+    // starts a line (rows of a past lot's summary start with it; a power in a value does not count).
+    const unitOf = [], singles = [];
+    for (let k = 0, u = ""; k < lines.length; k++) { const m = lines[k].match(SYNC_UNIT); if (m) u = m[1].toLowerCase().replace(/\s+/g, " "); unitOf.push(u); }
     for (let i = 0; i < lines.length; i++) {
+      // The lines the clause may run over: the line before and three after (two-column tables of the HSMT), but not past
+      // the start of another row "Nhãn: giá trị" (SYNC_ROW), and not back into the row before when this line starts a row.
+      let end = i + 1;
+      while (end < Math.min(lines.length, i + 4) && !row(end)) end++;
+      const start = row(i) && row(i - 1) ? i : i - 1;
       // A clause may run over the next line (two-column tables of the HSMT): the trigger must start on this one.
-      const here = flat(i, i + 1), two = flat(i, i + 2);
+      const here = flat(i, i + 1), two = flat(i, Math.min(i + 2, end));
+      const win = flat(start, end), base = start < i ? Math.max(0, flat(start, i).length - 1) : 0;
       for (const re of [SYNC_N, SYNC_SAME]) {
-        const m = two.match(re);
-        if (!m || m.index >= here.length) continue;
-        const win = flat(i - 1, i + 4), at = win.indexOf(m[0]);
-        // The sentence the trigger is in: from the bullet / full stop before it to the full stop after it.
-        const from = Math.max(win.lastIndexOf(". ", at), win.lastIndexOf(" - ", at), win.lastIndexOf(": ", at) - 120, at - 220, 0);
-        const stop = win.indexOf(". ", at + m[0].length), seg = win.slice(from, stop < 0 ? at + 260 : Math.min(stop, at + 260));
-        const near = win.slice(Math.max(0, at - 60), at + m[0].length + 60);
+       // Every trigger of the line, not only the first: "nhập khẩu nguyên chiếc đồng bộ cùng thương hiệu; động cơ, đầu
+       // phát, bộ điều khiển do cùng một nhà sản xuất chế tạo" (IB2600192365) asks the parts in its second one.
+       let cursor = base;
+       for (const m of two.matchAll(new RegExp(re.source, "gi"))) {
+        if (m.index >= here.length) break;
+        const at = win.indexOf(m[0], cursor);
+        if (at < 0) break;
+        cursor = at + 1;
+        // The sentence the trigger is in: from the bullet / full stop before it to the full stop after it. In a row that
+        // starts on this line a " - " is part of its label, which names the part the row is about ("Tổ máy 440kVA: Động
+        // cơ - xuất xứ, thương hiệu: …; cùng thương hiệu với đầu phát", IB2500462306), not a bullet.
+        // "…, bộ lọc gió vào động cơ... phải được thiết kế, sản xuất và lắp ráp đồng bộ từ một nhà sản xuất" (IB2400100405):
+        // the dots of an ellipsis are no full stop.
+        const dash = win.lastIndexOf(" - ", at);
+        const from = Math.max(lastStop(win, at), row(i) && dash >= base ? -1 : dash, win.lastIndexOf(": ", at) - 120, at - 220, 0);
+        // Forward, a bullet " - " after the trigger also starts the next item ("… từ một nhà sản xuất" / "-" / "Hoà đồng bộ
+        // với hệ thống máy phát điện hiện hữu", IB2400216847).
+        const ends = [nextStop(win, at + m[0].length), win.indexOf(" - ", at + m[0].length), at + 260].filter((k) => k >= 0);
+        const seg = win.slice(from, Math.min(...ends));
+        // Stop words count in the sentence of the trigger only: "… cùng một nhà sản xuất để đảm bảo tính vận hành đồng bộ."
+        // then "2 Tủ ats chuyển nguồn tự động" (IB2500008885) is the next item, not this one.
+        const near = seg.slice(Math.max(0, at - from - 60), at - from + m[0].length + 60).replace(SYNC_ATS_ITEM, " ");
         if (SYNC_NOT.test(near)) continue;
+        // The choice is said once above the list of ways ("đáp ứng một trong bốn yêu cầu sau:" then one "+ …" line a way).
+        if (SYNC_CHOICE.test(`${flat(i - 3, i)} ${here.slice(0, m.index)}`) || SYNC_OR.test(win.slice(at + m[0].length))) continue;
+        if (SYNC_IF.test(seg.slice(0, at - from)) || SYNC_THEN.test(win.slice(at + m[0].length))) continue;
         let parts = SYNC_PARTS.filter(([, r]) => r.test(seg)).map(([p]) => p), need;
         if (re === SYNC_N) {
           need = Number(NUM[m[1].toLowerCase()] || m[1]);
@@ -245,13 +320,28 @@
           if (need < 2) continue;
         } else {
           parts = syncListParts(seg, at - from, m[0].length);
+          // One part of the genset's own make in this clause: kept, the rows of the other parts may ask the same.
+          // Not a scoring criterion ("● 15 điểm: Hãng sản xuất động cơ cùng hãng với tổ máy", IB2600126365), not "không cùng".
+          if (parts.length === 1 && SYNC_GENSET.test(win.slice(at, at + m[0].length + 120)) && lines[i].trim().length >= 8 && !SYNC_SCORE.test(flat(i - 3, i + 4)) && !/không\s*$/i.test(win.slice(Math.max(0, at - 8), at)))
+            singles.push({ part: parts[0], unit: unitOf[i], quote: lines[i].trim(), text: seg.trim().slice(0, 300) });
           if (parts.length < 2) continue;
           need = SYNC_COUNT.test(seg) ? 2 : parts.length;
         }
         const quote = lines[i].trim();
         if (quote.length < 8) continue;
         return { need: Math.min(need, parts.length), parts, quote, text: seg.trim().slice(0, 400) };
+       }
       }
+    }
+    // No clause names two parts: the rows of one genset that each ask one part of the genset's own make make one
+    // requirement of those parts (Khoa 12/12/2026: "ghép lại cho đúng yêu cầu HSMT"), never rows of two sizes / items.
+    const units = new Map();
+    for (const s of singles) { if (!units.has(s.unit)) units.set(s.unit, []); units.get(s.unit).push(s); }
+    for (const list of units.values()) {
+      const parts = SYNC_PARTS.map(([p]) => p).filter((p) => list.some((s) => s.part === p));
+      if (parts.length < 2) continue;
+      const one = parts.map((p) => list.find((s) => s.part === p));
+      return { need: parts.length, parts, quote: one[0].quote, text: one.map((s) => s.text).join(" ‖ ").slice(0, 400), rows: one.map((s) => s.quote) };
     }
     return null;
   }

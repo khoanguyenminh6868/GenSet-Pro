@@ -1,4 +1,4 @@
-// Bảng "Cấu hình các model" của hồ sơ NCC (R327): dòng không bắt đầu bằng "|" ("Prime power: 300kW / 375kVA" của tờ dọc,
+// Bảng "Bảng gốc từ website" (trước: "Cấu hình các model") của hồ sơ NCC (R327): dòng không bắt đầu bằng "|" ("Prime power: 300kW / 375kVA" của tờ dọc,
 // "a | b" của bảng dán thiếu dấu đầu) phải hiện đủ chữ, không mất ô đầu; dấu "|" cuối dòng không thêm ô trống.
 // Hồ sơ thật superwatt-swt (bảng 0 có dòng không "|") + một bảng bịa cho dòng thiếu "|" đầu.
 import fs from "node:fs";
@@ -19,7 +19,7 @@ async function openTable(page, i) {
   await page.locator("#supBtn").click();
   await expect(page.locator("#supBody tr[data-supopen]")).toHaveCount(Object.keys(SEED.colls.supplier).length + 1);
   await page.locator(`#supBody tr[data-supopen="${SID}"] .hlname`).click();
-  await page.locator("details.supspec > summary").first().click();
+  await page.locator("#supRawTables > summary").click(); // "Bảng gốc từ website" (trước: "Cấu hình các model"), chỉ superadmin
   const d = page.locator(`details[data-spect="${SID}|${i}"]`);
   await d.locator("summary").click();
   await expect(d.locator("table.suptable")).toBeVisible();
