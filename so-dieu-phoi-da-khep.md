@@ -479,3 +479,6 @@ Phiên đang chạy khác:
 - 12/12/2026: #1488 màn Chủ đầu tư, MERGED 13f0c252 (nghiem-thu/soat-1488-lan-2.md).
 - 12/12/2026: #1490 tab Tổ máy, MERGED 3517c1de (nghiem-thu/soat-1490.md).
 - 12/12/2026: #1505 sửa giao diện màn Chủ đầu tư (không cuộn được), MERGED c72bc478.
+- 12/12/2026: #1507 màn Chủ đầu tư quay về đúng vị trí, MERGED 94aef01b, kiểm trên kayenxps.
+- 12/12/2026: #1491 sửa nhãn gió / khí nạp, MERGED 38e9d171 (nghiem-thu/soat-1491.md).
+- 12/12/2026: #1493 dữ liệu Keypower 970 trang máy, MERGED 980c1e91 (nghiem-thu/soat-1493.md).
