@@ -11,7 +11,7 @@
 // Điều kiện DỪNG (ghi `_dung.json`, ocr-sheets-run không đọc tiếp): tờ loại > 10 % lượt; một trường đọc được ít hơn kỳ vọng quá
 // `LIMIT` = max(min(25 % ô có in, 50 % kỳ vọng), 3 độ lệch chuẩn nhị thức) khi lượt có ≥ 15 ô tờ CÓ in giá trị của trường (kỳ vọng
 // = Σ tỉ lệ đọc của nhóm công suất ≤ 50 / 50–300 / > 300 kW ở 48 tờ; ô "không thấy nhãn" tính là ô có in khi trường có hàng trên
-// ≥ 80 % tờ cùng nhóm của mốc; dưới 15 ô chỉ cảnh báo); một nhóm công suất in trường ở ≥ 8 tờ mà thiếu > max(50 % kỳ vọng
+// ≥ 80 % tờ cùng nhóm của mốc; dưới 15 ô chỉ cảnh báo); một nhóm công suất in trường ở ≥ 8 tờ mà thiếu > max(80 % kỳ vọng
 // nhóm, 3σ nhóm) (soát lần 3 #1494 S2); ≥ 3 tờ "không thấy nhãn / lưới"; nhãn lạ trên ≥ 2 tờ; lượt dừng vì 401 /
 // 403 / 429 / CAPTCHA; tệp hỏng (`<mã>.json`, `_gate-*.json`, `_status.json` đọc lỗi / thiếu khoá, soát lần 2 #1494 G1b). Không
 // dừng thì ghi `_cho-soat.json`: lượt kế chỉ chạy khi người soát xoá tệp này; thấy 1 số sai trong mẫu soát thì đổi tên thành `_dung.json`.
@@ -71,11 +71,12 @@ export const LIMIT = ({ n, expect, sd }) => Math.max(Math.min(0.25 * n, 0.5 * ex
 export const LIMIT_TEXT = "max(min(25 % ô có in, 50 % kỳ vọng), 3σ)";
 // Soát lần 3 #1494 S2: ngưỡng cả lượt bỏ lọt MỘT nhóm công suất mất hết ô trong lượt trộn (nhóm 50–300 kW = 23 % lượt 94 tờ mất
 // 100 % ô: thiếu 22 < 25 % × 94). Thêm điều kiện theo từng nhóm: trường có in ở ≥ GROUP_MIN_SHEETS tờ của nhóm mà thiếu
-// > max(GROUP_SHARE × kỳ vọng nhóm, 3σ nhị thức của nhóm) → dừng. Chặn 3σ: không có nó thì 77 % lượt 48 tờ rút có hoàn lại từ
-// chính mốc dừng oan (trường đọc thấp ở nhóm ~10 tờ), có nó 9 %; một nhóm mất 100 % ô trong lượt trộn 94 tờ vẫn dừng ở 146 / 154
-// cặp trường × nhóm (8 cặp không dừng: nhóm chỉ đọc được ở ≤ 6 tờ). `groups` của mỗi trường:
+// > max(GROUP_SHARE × kỳ vọng nhóm, 3σ nhị thức của nhóm) → dừng (GROUP_SHARE 0,8: điều phối chọn 12/12/2026, #1522). Đo trên
+// 2.000 lượt rút có hoàn lại từ 48 tờ mốc, lượt dừng oan thêm chỉ vì luật nhóm (48 / 94 tờ): 50 % không 3σ 77 % / 61 %; 50 % + 3σ
+// 9 % / 7 %; 80 % + 3σ 2,9 % / 1,6 %. Một nhóm mất 100 % ô trong lượt trộn 94 tờ dừng ở 146 / 154 cặp trường × nhóm với mọi ngưỡng
+// có 3σ (8 cặp không dừng: nhóm chỉ đọc được ở ≤ 6 tờ). `groups` của mỗi trường:
 // { nhóm: { sheets, n, got, expect, sd, short, limit, verdict } }.
-export const GROUP_MIN_SHEETS = 8, GROUP_SHARE = 0.5;
+export const GROUP_MIN_SHEETS = 8, GROUP_SHARE = 0.8;
 export const GROUP_LIMIT = ({ expect, sd }) => Math.max(GROUP_SHARE * expect, 3 * sd);
 export function fillCheck(ok, T, base, limit = LIMIT, groupLimit = GROUP_LIMIT) {
   const out = {}, st = ok.map((r) => { const g = groupOf(r); return [g, cellStats(r, T, shareOf(base, g))]; });

@@ -49,8 +49,8 @@
   oan: máy nhỏ đọc dầu 45 %, máy lớn in TBD kích thước), dừng khi thiếu > max(min(25 % ô có in, 50 % kỳ vọng), 3σ) và ≥ 15 ô có
   in. KHÔNG dùng max(25 %, 50 % kỳ vọng, 3σ): max chỉ làm ngưỡng lớn hơn, trường đọc thấp càng khó dừng. Đổi luật `judge` thì
   sinh lại mốc (`--baseline <48 mã>`). Soát lần 3 #1494: ngưỡng cả lượt bỏ lọt MỘT nhóm công suất mất hết ô trong lượt trộn →
-  thêm dừng theo nhóm (in ở ≥ 8 tờ của nhóm, thiếu > max(50 % kỳ vọng nhóm, 3σ nhóm)); ĐỪNG bỏ chặn 3σ: chỉ "> 50 % kỳ vọng
-  nhóm" thì 77 % lượt 48 tờ rút từ chính mốc dừng oan (nhóm ~10 tờ, trường đọc 30 %). Tệp chặn (`_dung` / `_cho-soat`) ghi
+  thêm dừng theo nhóm (in ở ≥ 8 tờ của nhóm, thiếu > max(80 % kỳ vọng nhóm, 3σ nhóm); điều phối chọn 0,8 12/12/2026); ĐỪNG bỏ chặn
+  3σ: chỉ "> 50 % kỳ vọng nhóm" thì 77 % lượt 48 tờ rút từ chính mốc dừng oan (nhóm ~10 tờ, trường đọc 30 %), 80 % + 3σ 2,9 %. Tệp chặn (`_dung` / `_cho-soat`) ghi
   TRƯỚC `_gate-*.json` (bị giết giữa hai lệnh ghi thì vẫn chặn); `_gate-<run>.json` có sẵn thì ghi `-2`, `-3` (Re-run giữ
   run_id; workflow đặt lượt = `run_id-run_attempt`); `.part` xoá trước kiểm tệp chặn và trước `git add`.
 - Tìm Thông Số một NCC: `config-bot.mjs spec --id X` (skill `tim-thong-so-ncc`). NCC không có `website` thì `specPrep` dừng ngay, không chạy agent (`specSkip`, Khoa 13/11); yêu cầu nhận lỗi "chưa có website".

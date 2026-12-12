@@ -8,7 +8,7 @@ import path from "node:path";
 import http from "node:http";
 import { spawn } from "node:child_process";
 import { TEMPLATES } from "./ocr-sheets.mjs";
-import { gateOf, gateDir, baselineOf, ungatedOf, GROUP_MIN_SHEETS } from "./ocr-sheets-gate.mjs";
+import { gateOf, gateDir, baselineOf, ungatedOf, GROUP_MIN_SHEETS, GROUP_SHARE } from "./ocr-sheets-gate.mjs";
 
 const T = TEMPLATES.keypower, RUN = new URL("./ocr-sheets-run.mjs", import.meta.url).pathname;
 const WF = fs.readFileSync(new URL("../.github/workflows/sheets-ocr.yml", import.meta.url), "utf8");
@@ -76,18 +76,19 @@ test("S2: one power group losing most cells in a mixed run stops even when the w
   const g = gateOf(run(10), T, null, base, "1");
   // Cả lượt: 50 ô, kỳ vọng 45, đọc 40, thiếu 5 < ngưỡng 12.5 → điều kiện cả lượt không dừng.
   assert.equal(g.fill.oil.verdict, null);
-  assert.deepEqual(g.fill.oil.groups["50-300"], { sheets: 10, n: 10, got: 0, expect: 9, sd: 0.95, short: 9, limit: 4.5, verdict: "dừng" });
+  assert.deepEqual(g.fill.oil.groups["50-300"], { sheets: 10, n: 10, got: 0, expect: 9, sd: 0.95, short: 9, limit: 7.2, verdict: "dừng" });
   assert.ok(g.stop.some((s) => /^trường oil nhóm 50–300 kW: in ở 10 tờ, đọc 0 \/ 10/.test(s)), g.stop.join("\n"));
   assert.equal(g.fill.oil.groups.le50.verdict, null);
   // Dưới 8 tờ có in trong nhóm: không dừng theo nhóm.
   assert.equal(GROUP_MIN_SHEETS, 8);
   assert.ok(!gateOf(run(7), T, null, base, "1").stop.some((s) => /oil/.test(s)));
-  // Mất ≤ 50 % kỳ vọng nhóm (đọc 5 / 10, thiếu 4 ≤ 4.5): không dừng.
-  assert.ok(!gateOf(run(10, 5), T, null, base, "1").stop.some((s) => /oil/.test(s)));
-  // Đọc 4 / 10 (thiếu 5 > 4.5): dừng.
-  assert.ok(gateOf(run(10, 4), T, null, base, "1").stop.some((s) => /oil nhóm 50–300 kW/.test(s)));
-  // Trường đọc thấp: mốc 30 %, 10 tờ mất hết (thiếu 3 > 50 % kỳ vọng = 1.5 nhưng < 3σ = 4.35) → không dừng (dao động nhị thức;
-  // không có chặn 3σ thì 77 % lượt 48 tờ rút từ chính mốc dừng oan).
+  // Ngưỡng nhóm = max(80 % kỳ vọng = 7.2, 3σ = 2.85) (điều phối chọn 0,8, 12/12/2026). Đọc 2 / 10 (thiếu 7 ≤ 7.2): không dừng.
+  assert.equal(GROUP_SHARE, 0.8);
+  assert.ok(!gateOf(run(10, 2), T, null, base, "1").stop.some((s) => /oil/.test(s)));
+  // Đọc 1 / 10 (thiếu 8 > 7.2): dừng.
+  assert.ok(gateOf(run(10, 1), T, null, base, "1").stop.some((s) => /oil nhóm 50–300 kW/.test(s)));
+  // Trường đọc thấp: mốc 30 %, 10 tờ mất hết (thiếu 3 > 80 % kỳ vọng = 2.4 nhưng < 3σ = 4.35) → không dừng (dao động nhị thức;
+  // không có chặn 3σ thì 77 % lượt 48 tờ rút từ chính mốc dừng oan ở ngưỡng 50 %, 46 % ở ngưỡng 75 %).
   const low = { ...base, groups: { ...base.groups, oil: { le50: [90, 100, 100, 100], "50-300": [30, 100, 100, 100] } } };
   const gl = gateOf(run(10), T, null, low, "1").fill.oil.groups["50-300"];
   assert.equal(gl.limit, 4.3); assert.equal(gl.verdict, null);
