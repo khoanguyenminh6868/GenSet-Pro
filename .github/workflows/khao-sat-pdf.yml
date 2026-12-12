@@ -16,6 +16,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: khao-sat-pdf-${{ github.ref }}
@@ -26,6 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       chunks: ${{ steps.p.outputs.chunks }}
+      left: ${{ steps.p.outputs.left }}
     steps:
       - uses: actions/checkout@v4
       - id: p
@@ -39,7 +41,7 @@ jobs:
             const left = ids.filter((id) => !done(id)), n = Math.max(1, Math.min(Number(process.env.JOBS) || 10, 20, left.length));
             const chunks = Array.from({ length: n }, (_, i) => left.filter((_, j) => j % n === i).join(" ")).filter(Boolean);
             console.log(`${ids.length} NCC, còn ${left.length}, ${chunks.length} máy`);
-            fs.appendFileSync(process.env.GITHUB_OUTPUT, `chunks=${JSON.stringify(chunks)}\n`);
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, `chunks=${JSON.stringify(chunks)}\nleft=${left.length}\n`);
           '
 
   survey:
@@ -75,3 +77,24 @@ jobs:
           git commit -q -m "Khảo sát PDF: ${{ matrix.chunk }} [skip ci]"
           for i in 1 2 3 4 5; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep $((i * 7)); done
           exit 1
+
+  # Còn NCC chưa xong mà lượt này có tiến triển thì tự chạy lượt tiếp (workflow_dispatch); không tiến triển thì dừng.
+  next:
+    needs: [plan, survey]
+    if: always() && needs.plan.outputs.left != '0'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          BEFORE: ${{ needs.plan.outputs.left }}
+        run: |
+          left=$(node --input-type=module -e '
+            import fs from "node:fs";
+            const ids = fs.readFileSync("khao-sat/ids.txt", "utf8").split(/\r?\n/).map((l) => l.trim()).filter((l) => l && !l.startsWith("#"));
+            const done = (id) => { try { return JSON.parse(fs.readFileSync(`khao-sat/ket-qua/${id}.json`, "utf8")).done; } catch { return false; } };
+            console.log(ids.filter((id) => !done(id)).length);')
+          echo "Trước $BEFORE, còn $left"
+          if [ "$left" -gt 0 ] && [ "$left" -lt "$BEFORE" ]; then gh workflow run khao-sat-pdf.yml --ref "$GITHUB_REF_NAME" -f jobs=20; fi

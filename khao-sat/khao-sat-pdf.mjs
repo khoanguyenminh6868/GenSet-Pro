@@ -126,6 +126,7 @@ const MANUAL = /manual|instruction|wiring|drawing|install|maintenance|operation|
 
 function linksAll(html, base) {
   const out = [];
+  html = html.replace(/\\u002F/gi, "/").replace(/\\\//g, "/"); // địa chỉ trong JSON / JS của trang (landtop: "//yunpan…pdf")
   for (const m of html.matchAll(/<a\b([^>]*)>([\s\S]{0,400}?)<\/a>/gi)) {
     const attrs = m[1], text = m[2].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
     for (const h of attrs.matchAll(/(?:href|data-href|data-url|data-src)\s*=\s*(?:"([^"#]+)"|'([^'#]+)'|([^\s>"'#]+))/gi)) {
