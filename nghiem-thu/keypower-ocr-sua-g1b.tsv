@@ -1,0 +1,198 @@
+# Bảng 1: độ nhạy fillCheck — bỏ d % ô ĐÃ ĐỌC ngẫu nhiên của một trường (vẫn có in), d nhỏ nhất làm dừng ở ≥ 10 / 20 lần rút; mốc 48 tờ mới (luật mất nhãn ≥ 80 %). F0 = max(25 %, 3σ) (PR cũ); F1 = max(25 %, 50 % kỳ vọng, 3σ) (người soát đề xuất); F2 = max(min(25 %, 50 % kỳ vọng), 3σ) (CHỌN); F3 = max(50 % kỳ vọng, 3σ). Cột cuối: mất nhãn của trường trên mọi tờ của tập.
+tập	trường	ô có in	đọc	tỉ lệ	F0: dừng khi bỏ	F1: dừng khi bỏ	F2: dừng khi bỏ	F3: dừng khi bỏ	mất nhãn cả trường (F0/F1/F2/F3)
+47 tờ	model	47	43	91%	30%	50%	30%	50%	dừng/dừng/dừng/dừng
+47 tờ	power	91	85	93%	30%	50%	30%	50%	dừng/dừng/dừng/dừng
+47 tờ	rpm	47	47	100%	25%	50%	25%	50%	dừng/dừng/dừng/dừng
+47 tờ	volt	47	47	100%	25%	50%	25%	50%	dừng/dừng/dừng/dừng
+47 tờ	hz	47	47	100%	25%	50%	25%	50%	dừng/dừng/dừng/dừng
+47 tờ	phase	47	47	100%	25%	50%	25%	50%	dừng/dừng/dừng/dừng
+47 tờ	pf	47	47	100%	25%	50%	25%	50%	dừng/dừng/dừng/dừng
+47 tờ	fuel	47	43	91%	30%	50%	30%	50%	dừng/dừng/dừng/dừng
+47 tờ	startKw	47	43	91%	30%	50%	30%	50%	dừng/dừng/dừng/dừng
+47 tờ	battAh	47	42	89%	30%	55%	30%	55%	dừng/dừng/dừng/dừng
+47 tờ	battN	47	47	100%	25%	50%	25%	50%	dừng/dừng/dừng/dừng
+47 tờ	auxV	47	47	100%	25%	50%	25%	50%	dừng/dừng/dừng/dừng
+47 tờ	type	94	94	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+47 tờ	length	93	60	65%	40%	50%	40%	50%	dừng/dừng/dừng/dừng
+47 tờ	width	93	62	67%	40%	55%	40%	55%	dừng/dừng/dừng/dừng
+47 tờ	height	93	61	66%	40%	50%	40%	50%	dừng/dừng/dừng/dừng
+47 tờ	weight	91	55	60%	45%	50%	45%	50%	dừng/dừng/dừng/dừng
+47 tờ	tank	82	50	61%	45%	55%	45%	55%	dừng/dừng/dừng/dừng
+47 tờ	engineMake	47	41	87%	30%	50%	30%	50%	dừng/dừng/dừng/dừng
+47 tờ	engine	47	26	55%	45%	55%	45%	55%	dừng/dừng/dừng/dừng
+47 tờ	cyl	47	36	77%	35%	55%	35%	55%	dừng/dừng/dừng/dừng
+47 tờ	layout	47	43	91%	30%	50%	30%	50%	dừng/dừng/dừng/dừng
+47 tờ	cycle	47	47	100%	25%	50%	25%	50%	dừng/dừng/dừng/dừng
+47 tờ	asp	46	37	80%	35%	50%	35%	50%	dừng/dừng/dừng/dừng
+47 tờ	bore	47	36	77%	35%	55%	35%	55%	dừng/dừng/dừng/dừng
+47 tờ	disp	47	36	77%	35%	55%	35%	55%	dừng/dừng/dừng/dừng
+47 tờ	compr	46	37	80%	35%	50%	35%	50%	dừng/dừng/dừng/dừng
+47 tờ	engPrime	47	26	55%	45%	55%	45%	55%	dừng/dừng/dừng/dừng
+47 tờ	engStandby	45	35	78%	35%	50%	35%	50%	dừng/dừng/dừng/dừng
+47 tờ	gov	47	37	79%	35%	50%	35%	50%	dừng/dừng/dừng/dừng
+47 tờ	coolOpen	47	47	100%	25%	50%	25%	50%	dừng/dừng/dừng/dừng
+47 tờ	coolSilent	47	47	100%	25%	50%	25%	50%	dừng/dừng/dừng/dừng
+47 tờ	oil	45	33	73%	35%	50%	35%	50%	dừng/dừng/dừng/dừng
+47 tờ	coolant	39	24	62%	40%	55%	40%	55%	dừng/dừng/dừng/dừng
+47 tờ	speedStab	47	42	89%	30%	50%	30%	50%	dừng/dừng/dừng/dừng
+47 tờ	start	47	47	100%	25%	50%	25%	50%	dừng/dừng/dừng/dừng
+47 tờ	exhTemp	44	26	59%	45%	50%	45%	50%	dừng/dừng/dừng/dừng
+47 tờ	exhFlow	46	28	61%	45%	55%	45%	55%	dừng/dừng/dừng/dừng
+47 tờ	backP	46	34	74%	35%	55%	35%	55%	dừng/dừng/dừng/dừng
+47 tờ	intake	36	28	78%	35%	50%	35%	50%	dừng/dừng/dừng/dừng
+47 tờ	coolAir	24	7	29%	95%	95%	95%	95%	dừng/dừng/dừng/dừng
+47 tờ	fuelEsp	36	33	92%	30%	50%	30%	50%	dừng/dừng/dừng/dừng
+47 tờ	fuel100	46	35	76%	35%	50%	35%	50%	dừng/dừng/dừng/dừng
+47 tờ	fuel75	38	31	82%	35%	50%	35%	50%	dừng/dừng/dừng/dừng
+47 tờ	fuel50	41	30	73%	35%	50%	35%	50%	dừng/dừng/dừng/dừng
+47 tờ	excit	47	47	100%	25%	50%	25%	50%	dừng/dừng/dừng/dừng
+47 tờ	altPf	47	47	100%	25%	50%	25%	50%	dừng/dừng/dừng/dừng
+47 tờ	vadj	47	41	87%	30%	50%	30%	50%	dừng/dừng/dừng/dừng
+47 tờ	vreg	47	47	100%	25%	50%	25%	50%	dừng/dừng/dừng/dừng
+47 tờ	insul	47	47	100%	25%	50%	25%	50%	dừng/dừng/dừng/dừng
+47 tờ	ip	47	0	0%	không dừng	không dừng	không dừng	không dừng	-/-/-/-
+94 tờ	model	94	86	91%	30%	50%	30%	50%	dừng/dừng/dừng/dừng
+94 tờ	power	182	170	93%	30%	50%	30%	50%	dừng/dừng/dừng/dừng
+94 tờ	rpm	94	94	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+94 tờ	volt	94	94	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+94 tờ	hz	94	94	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+94 tờ	phase	94	94	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+94 tờ	pf	94	94	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+94 tờ	fuel	94	86	91%	30%	55%	30%	55%	dừng/dừng/dừng/dừng
+94 tờ	startKw	94	86	91%	30%	55%	30%	55%	dừng/dừng/dừng/dừng
+94 tờ	battAh	94	84	89%	30%	50%	30%	50%	dừng/dừng/dừng/dừng
+94 tờ	battN	94	94	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+94 tờ	auxV	94	94	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+94 tờ	type	188	188	100%	30%	55%	30%	55%	dừng/dừng/dừng/dừng
+94 tờ	length	186	120	65%	40%	55%	40%	55%	dừng/dừng/dừng/dừng
+94 tờ	width	186	124	67%	40%	55%	40%	55%	dừng/dừng/dừng/dừng
+94 tờ	height	186	122	66%	40%	50%	40%	50%	dừng/dừng/dừng/dừng
+94 tờ	weight	182	110	60%	45%	55%	45%	55%	dừng/dừng/dừng/dừng
+94 tờ	tank	164	100	61%	45%	55%	45%	55%	dừng/dừng/dừng/dừng
+94 tờ	engineMake	94	82	87%	30%	55%	30%	55%	dừng/dừng/dừng/dừng
+94 tờ	engine	94	52	55%	50%	50%	50%	50%	dừng/dừng/dừng/dừng
+94 tờ	cyl	94	72	77%	35%	55%	35%	55%	dừng/dừng/dừng/dừng
+94 tờ	layout	94	86	91%	30%	55%	30%	55%	dừng/dừng/dừng/dừng
+94 tờ	cycle	94	94	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+94 tờ	asp	92	74	80%	35%	55%	35%	55%	dừng/dừng/dừng/dừng
+94 tờ	bore	94	72	77%	35%	55%	35%	55%	dừng/dừng/dừng/dừng
+94 tờ	disp	94	72	77%	35%	55%	35%	55%	dừng/dừng/dừng/dừng
+94 tờ	compr	92	74	80%	35%	55%	35%	55%	dừng/dừng/dừng/dừng
+94 tờ	engPrime	94	52	55%	50%	50%	50%	50%	dừng/dừng/dừng/dừng
+94 tờ	engStandby	90	70	78%	35%	50%	35%	50%	dừng/dừng/dừng/dừng
+94 tờ	gov	94	74	79%	35%	55%	35%	55%	dừng/dừng/dừng/dừng
+94 tờ	coolOpen	94	94	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+94 tờ	coolSilent	94	94	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+94 tờ	oil	90	66	73%	35%	50%	35%	50%	dừng/dừng/dừng/dừng
+94 tờ	coolant	78	48	62%	45%	55%	45%	55%	dừng/dừng/dừng/dừng
+94 tờ	speedStab	94	84	89%	30%	50%	30%	50%	dừng/dừng/dừng/dừng
+94 tờ	start	94	94	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+94 tờ	exhTemp	88	52	59%	45%	50%	45%	50%	dừng/dừng/dừng/dừng
+94 tờ	exhFlow	92	56	61%	45%	50%	45%	50%	dừng/dừng/dừng/dừng
+94 tờ	backP	92	68	74%	35%	55%	35%	55%	dừng/dừng/dừng/dừng
+94 tờ	intake	72	56	78%	35%	55%	35%	55%	dừng/dừng/dừng/dừng
+94 tờ	coolAir	48	14	29%	90%	90%	70%	70%	dừng/dừng/dừng/dừng
+94 tờ	fuelEsp	72	66	92%	30%	55%	30%	55%	dừng/dừng/dừng/dừng
+94 tờ	fuel100	92	70	76%	35%	55%	35%	55%	dừng/dừng/dừng/dừng
+94 tờ	fuel75	76	62	82%	35%	55%	35%	55%	dừng/dừng/dừng/dừng
+94 tờ	fuel50	82	60	73%	35%	50%	35%	50%	dừng/dừng/dừng/dừng
+94 tờ	excit	94	94	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+94 tờ	altPf	94	94	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+94 tờ	vadj	94	82	87%	30%	55%	30%	55%	dừng/dừng/dừng/dừng
+94 tờ	vreg	94	94	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+94 tờ	insul	94	94	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+94 tờ	ip	94	0	0%	không dừng	không dừng	không dừng	không dừng	-/-/-/-
+≤50 kW	model	22	19	86%	30%	50%	30%	50%	dừng/dừng/dừng/dừng
+≤50 kW	power	44	41	93%	30%	50%	30%	50%	dừng/dừng/dừng/dừng
+≤50 kW	rpm	22	22	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+≤50 kW	volt	22	22	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+≤50 kW	hz	22	22	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+≤50 kW	phase	22	22	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+≤50 kW	pf	22	22	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+≤50 kW	fuel	22	21	95%	30%	50%	30%	50%	dừng/dừng/dừng/dừng
+≤50 kW	startKw	22	20	91%	30%	55%	30%	55%	dừng/dừng/dừng/dừng
+≤50 kW	battAh	22	22	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+≤50 kW	battN	22	22	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+≤50 kW	auxV	22	22	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+≤50 kW	type	44	44	100%	30%	55%	30%	55%	dừng/dừng/dừng/dừng
+≤50 kW	length	44	34	77%	35%	50%	35%	50%	dừng/dừng/dừng/dừng
+≤50 kW	width	44	42	95%	30%	55%	30%	55%	dừng/dừng/dừng/dừng
+≤50 kW	height	44	44	100%	30%	55%	30%	55%	dừng/dừng/dừng/dừng
+≤50 kW	weight	44	40	91%	30%	55%	30%	55%	dừng/dừng/dừng/dừng
+≤50 kW	tank	44	42	95%	30%	55%	30%	55%	dừng/dừng/dừng/dừng
+≤50 kW	engineMake	22	22	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+≤50 kW	engine	22	13	59%	50%	50%	50%	50%	dừng/dừng/dừng/dừng
+≤50 kW	cyl	22	17	77%	35%	50%	35%	50%	dừng/dừng/dừng/dừng
+≤50 kW	layout	22	22	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+≤50 kW	cycle	22	22	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+≤50 kW	asp	21	16	76%	35%	50%	35%	50%	dừng/dừng/dừng/dừng
+≤50 kW	bore	22	17	77%	35%	50%	35%	50%	dừng/dừng/dừng/dừng
+≤50 kW	disp	22	17	77%	35%	50%	35%	50%	dừng/dừng/dừng/dừng
+≤50 kW	compr	21	14	67%	50%	55%	50%	55%	dừng/dừng/dừng/dừng
+≤50 kW	engPrime	22	13	59%	50%	50%	50%	50%	dừng/dừng/dừng/dừng
+≤50 kW	engStandby	22	16	73%	45%	55%	45%	55%	dừng/dừng/dừng/dừng
+≤50 kW	gov	22	17	77%	35%	50%	35%	50%	dừng/dừng/dừng/dừng
+≤50 kW	coolOpen	22	22	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+≤50 kW	coolSilent	22	22	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+≤50 kW	oil	20	9	45%	75%	75%	75%	75%	dừng/dừng/dừng/dừng
+≤50 kW	speedStab	22	19	86%	30%	50%	30%	50%	dừng/dừng/dừng/dừng
+≤50 kW	start	22	22	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+≤50 kW	exhTemp	20	12	60%	55%	55%	55%	55%	dừng/dừng/dừng/dừng
+≤50 kW	exhFlow	22	13	59%	50%	50%	50%	50%	dừng/dừng/dừng/dừng
+≤50 kW	backP	22	16	73%	45%	55%	45%	55%	dừng/dừng/dừng/dừng
+≤50 kW	fuelEsp	15	12	80%	40%	50%	40%	50%	dừng/dừng/dừng/dừng
+≤50 kW	fuel100	22	13	59%	50%	50%	50%	50%	dừng/dừng/dừng/dừng
+≤50 kW	fuel75	15	12	80%	40%	50%	40%	50%	dừng/dừng/dừng/dừng
+≤50 kW	fuel50	18	10	56%	65%	65%	65%	65%	dừng/dừng/dừng/dừng
+≤50 kW	excit	22	22	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+≤50 kW	altPf	22	22	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+≤50 kW	vadj	22	22	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+≤50 kW	vreg	22	22	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+≤50 kW	insul	22	22	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+≤50 kW	ip	22	0	0%	không dừng	không dừng	không dừng	không dừng	-/-/-/-
+50–300 kW	power	22	20	91%	30%	55%	30%	55%	dừng/dừng/dừng/dừng
+50–300 kW	type	22	22	100%	25%	55%	25%	55%	dừng/dừng/dừng/dừng
+50–300 kW	length	22	10	45%	75%	75%	75%	75%	dừng/dừng/dừng/dừng
+50–300 kW	width	22	10	45%	75%	75%	75%	75%	dừng/dừng/dừng/dừng
+50–300 kW	height	22	4	18%	không dừng	không dừng	không dừng	không dừng	-/-/-/-
+50–300 kW	weight	22	8	36%	85%	85%	85%	85%	dừng/dừng/dừng/dừng
+50–300 kW	tank	20	6	30%	không dừng	không dừng	không dừng	không dừng	-/-/-/-
+>300 kW	power	25	24	96%	30%	50%	30%	50%	dừng/dừng/dừng/dừng
+>300 kW	type	28	28	100%	30%	55%	30%	55%	dừng/dừng/dừng/dừng
+>300 kW	length	27	16	59%	50%	55%	50%	55%	dừng/dừng/dừng/dừng
+>300 kW	width	27	10	37%	75%	75%	75%	75%	dừng/dừng/dừng/dừng
+>300 kW	height	27	13	48%	60%	60%	60%	60%	dừng/dừng/dừng/dừng
+>300 kW	weight	25	7	28%	95%	95%	95%	95%	dừng/dừng/dừng/dừng
+>300 kW	tank	18	2	11%	không dừng	không dừng	không dừng	không dừng	-/-/-/-
+
+# Bảng 2: lượt bình thường — dừng oan
+loại	công thức	kết quả	trường dừng oan (số lượt)
+d0	F0	47 tờ: -	94 tờ: -
+d0	F1	47 tờ: -	94 tờ: -
+d0	F2	47 tờ: -	94 tờ: -
+d0	F3	47 tờ: -	94 tờ: -
+boot	F0	lượt 48 tờ dừng oan 7/2000 (0.3 %)	length 3, intake 3, fuel75 1
+boot	F1	lượt 48 tờ dừng oan 0/2000 (0.0 %)	
+boot	F2	lượt 48 tờ dừng oan 7/2000 (0.3 %)	length 3, intake 3, fuel75 1
+boot	F3	lượt 48 tờ dừng oan 0/2000 (0.0 %)	
+cheo	F0	lượt dừng oan 372/500 (74.4 %)	coolAir 116, coolant 58, cyl 56, bore 56, disp 56, width 47, exhFlow 46, engPrime 46
+cheo	F1	lượt dừng oan 151/500 (30.2 %)	coolAir 116, engPrime 35, coolant 12, length 12, exhFlow 11
+cheo	F2	lượt dừng oan 372/500 (74.4 %)	coolAir 116, coolant 58, cyl 56, bore 56, disp 56, width 47, exhFlow 46, engPrime 46
+cheo	F3	lượt dừng oan 151/500 (30.2 %)	coolAir 116, engPrime 35, coolant 12, length 12, exhFlow 11
+
+# Bảng 3: mốc gate.groups đổi (cũ [đọc, có in] → mới [đọc, có in, tờ có hàng, tờ]); 150 cặp trường × nhóm còn lại không đổi hai số đầu (164 cặp)
+trường	nhóm	cũ	mới
+startKw	gt300	12/12	12/14/12/14
+asp	le50	16/18	16/21/19/22
+engPrime	le50	13/19	13/22/19/22
+engStandby	le50	16/19	16/22/19/22
+gov	le50	17/21	17/22/21/22
+gov	gt300	13/13	13/14/13/14
+coolant	le50	4/11	4/14/19/22
+coolant	gt300	11/13	11/14/13/14
+exhTemp	gt300	8/13	8/14/13/14
+exhFlow	gt300	7/13	7/14/13/14
+backP	gt300	8/12	8/13/13/14
+intake	gt300	7/12	7/13/13/14
+coolAir	le50	2/6	2/10/18/22
+coolAir	gt300	2/5	2/7/12/14
