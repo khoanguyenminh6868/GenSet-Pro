@@ -1345,15 +1345,24 @@ function officeWebOf(s) {
 }
 // Chủ đầu tư là CÁ NHÂN (Khoa duyệt 12/12/2026 qua điều phối): không lưu tên, địa chỉ, số định danh. Nhận biết bằng trường trang trả về,
 // không đoán theo tên hay theo mã: `idTypes` (loại giấy tờ; đơn vị có MST là "TAX_CODE", loại khác = giấy tờ cá nhân) hoặc loại hình
-// (`businessType` đã dịch qua danh mục) bắt đầu bằng "Cá nhân". Thiếu cả hai → KHÔNG coi là cá nhân (không bỏ nhầm đơn vị). Mã "z…"
-// của đơn vị không phải dấu hiệu cá nhân. (Giá trị `idTypes` của cá nhân chưa đo trên trang thật: mọi giá trị khác TAX_CODE tính là cá nhân.)
+// (`businessType` đã dịch qua danh mục) bắt đầu bằng "Cá nhân", hoặc mã loại hình là hộ kinh doanh / cá nhân. Mã "z…" của đơn vị không
+// phải dấu hiệu cá nhân. ĐO THẬT 12/12/2026 (GitHub Actions, 14 dòng, chỉ số đếm): dòng của DANH SÁCH `lookup-orgInfo` KHÔNG có `idTypes`
+// (chỉ trang chi tiết có) mà có `businessType` (mã: LLC1, NON_BUSINESS_UNIT, HO_KD…); một dòng thiếu cả hai. Giá trị `idTypes` của cá
+// nhân vẫn chưa gặp: mọi giá trị khác TAX_CODE tính là cá nhân. Thiếu CẢ idTypes lẫn loại hình ở trang chi tiết: chưa rõ → investorKindUnknown.
+const INVESTOR_PERSONAL_TYPE_RE = /^(HO_?KD|HKD|CA_?NHAN|INDIVIDUAL|PERSON(AL)?)$/i;
 function investorIsIndividual({ detail, row, types = [] } = {}) {
   const o = detail || {}, r = row || {};
   const idType = String(o.idTypes ?? r.idTypes ?? "").trim().toUpperCase();
   if (idType && idType !== "NULL" && idType !== "TAX_CODE") return true;
   const code = String(o.businessType ?? r.businessType ?? "").trim();
   const name = String((Array.isArray(types) ? types : []).find((x) => x && code && String(x.code) === code)?.name || "").trim();
-  return /^cá nhân/iu.test(name);
+  return /^cá nhân/iu.test(name) || INVESTOR_PERSONAL_TYPE_RE.test(code);
+}
+// Không biết là đơn vị hay cá nhân: thiếu CẢ idTypes lẫn loại hình → không lưu (coi như chưa rõ, ghi dấu băm).
+function investorKindUnknown({ detail, row } = {}) {
+  const v = (x) => { const t = String(x ?? "").trim(); return t && t.toLowerCase() !== "null"; };
+  const o = detail || {}, r = row || {};
+  return !(v(o.idTypes) || v(r.idTypes) || v(o.businessType) || v(r.businessType));
 }
 // Một doc investor/<mã> từ dữ liệu trang đã tải. null khi chi tiết không phải của đúng mã (tìm "contains" trả cả chi nhánh).
 // at: giờ lấy (ISO); url: trang chi tiết đã mở (link nguồn). Trường nguồn không có → "".
@@ -1425,7 +1434,7 @@ function investorStep({ code, mark, now, prev = null, result = null, error = nul
     const why = investorFailWhy(error.message, code);
     return { kind: "error", doc: null, skip: null, tried: { [mark]: { at, why, ...(prev?.more ? { more: prev.more } : {}) } }, streak: true, log: `dấu ${mark.slice(0, 4)}: lỗi ${why}` };
   }
-  if (result?.individual) return { kind: "personal", doc: null, tried: null, skip: { [mark]: { at, why: "cá nhân" } }, streak: false, log: `dấu ${mark.slice(0, 4)}: cá nhân, không lưu` };
+  if (result?.individual) { const why = result.unknown ? "chưa rõ loại hình" : "cá nhân"; return { kind: "personal", doc: null, tried: null, skip: { [mark]: { at, why } }, streak: false, log: `dấu ${mark.slice(0, 4)}: ${why}, không lưu` }; }
   // Không thấy trên trang: không biết có phải cá nhân không → KHÔNG ghi doc theo mã, chỉ dấu (màn hiện như "chưa lấy được").
   if (!result || result.notFound) return { kind: "missing", doc: null, tried: null, skip: { [mark]: { at, why: "không có trên trang" } }, streak: false, log: `dấu ${mark.slice(0, 4)}: không có trên trang` };
   return { kind: "doc", doc: { coll: "investor", id: code, data: result }, tried: null, skip: null, streak: false, log: "" };
@@ -1473,7 +1482,7 @@ function investorDue({ now = Date.now(), offsetH = 7, slots = ["10:10", "14:10",
 }
 
 module.exports = {
-  INVESTOR_RETRY_DAYS, INVESTOR_MORE_MAX, investorMarkKey, investorMarkOf, isInvestorMark, investorMarksOnly, investorFailWhy, investorStep, INVESTOR_STOP_HOURS, investorLookupComplete, investorIsIndividual, INVESTOR_LIST_URL, investorId, officePhoneOf, officeWebOf, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
+  INVESTOR_RETRY_DAYS, INVESTOR_MORE_MAX, investorMarkKey, investorMarkOf, isInvestorMark, investorMarksOnly, investorFailWhy, investorStep, INVESTOR_STOP_HOURS, investorLookupComplete, investorIsIndividual, investorKindUnknown, INVESTOR_LIST_URL, investorId, officePhoneOf, officeWebOf, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
   hsmtTextId, newTextSet, hsmtTextIds,
   ANALYSIS_FIELDS, unwrapAnalysis, analysisEmpty, missedAuto,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk,

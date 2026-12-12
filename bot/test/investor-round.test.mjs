@@ -257,3 +257,23 @@ test("investorTargets với dấu: tried / skipped khoá theo dấu; khoá theo 
   assert.deepEqual(P.investorTargets(CODES, {}, { now, skipped: { [MARK(b)]: { at: recent, why: "cá nhân" } }, hashOf: MARK }), [a, c]);
   assert.deepEqual(P.investorTargets(CODES, {}, { now, tried: { [a]: { at: recent } }, hashOf: MARK }), CODES, "khoá theo mã không còn tác dụng");
 });
+
+// Đo thật 12/12/2026 (Actions, chỉ số đếm): dòng danh sách có `businessType` (LLC1, NON_BUSINESS_UNIT, HO_KD…) mà KHÔNG có `idTypes`;
+// trang là Spring Page (pageSize 10, totalPages, totalElements, last). Mã loại hình là mã danh mục, không phải dữ liệu đơn vị.
+test("loại hình thật của dòng danh sách: hộ kinh doanh coi như cá nhân; đơn vị (LLC1, NON_BUSINESS_UNIT) không; thiếu cả hai → chưa rõ, không lưu", () => {
+  const is = (o) => P.investorIsIndividual(o);
+  assert.equal(is({ row: { businessType: "HO_KD" } }), true);
+  assert.equal(is({ row: { businessType: "LLC1" } }), false);
+  assert.equal(is({ row: { businessType: "NON_BUSINESS_UNIT" } }), false);
+  assert.equal(is({ detail: { idTypes: "TAX_CODE", businessType: "NON_BUSINESS_UNIT" } }), false);
+  assert.equal(P.investorKindUnknown({ row: {}, detail: {} }), true);
+  assert.equal(P.investorKindUnknown({ row: { businessType: null }, detail: { idTypes: "" } }), true);
+  assert.equal(P.investorKindUnknown({ row: { businessType: "LLC1" } }), false);
+  assert.equal(P.investorKindUnknown({ detail: { idTypes: "TAX_CODE" } }), false);
+  const code = CODES[0], mark = MARK(code);
+  const st = P.investorStep({ code, mark, now: "2026-12-12T10:00:00.000Z", result: { individual: true, unknown: true } });
+  assert.equal(st.doc, null); assert.equal(st.skip[mark].why, "chưa rõ loại hình"); assert.ok(!leaks(code, st.skip, st.log));
+  // Dạng trang đã đo: một dòng đủ trang; 10 dòng của 159 trang là chưa hết.
+  assert.equal(P.investorLookupComplete({ content: [{}], totalPages: 1, totalElements: 1, pageSize: 10, currentPage: 1, first: true, last: true }), true);
+  assert.equal(P.investorLookupComplete({ content: Array(10).fill({}), totalPages: 159, totalElements: 1585, pageSize: 10, currentPage: 1, first: true, last: false }), false);
+});

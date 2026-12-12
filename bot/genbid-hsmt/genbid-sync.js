@@ -61,7 +61,7 @@ const {
   checkResult, comparedNothing, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
   ARCHIVE_LIMITS, archiveOrder, unreadList, ocrFailNote, unrarList, tarList, archiveRefusal, unrarFail, tarFail, isNulFile, pdfNeedsOcr, batchRows,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk, translationParts, syncTodo, hsmtTextId, newTextSet,
-  INVESTOR_LIST_URL, INVESTOR_STOP_HOURS, investorMarkKey, investorMarkOf, investorMarksOnly, investorStep, investorLookupComplete, investorIsIndividual, investorId, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
+  INVESTOR_LIST_URL, INVESTOR_STOP_HOURS, investorMarkKey, investorMarkOf, investorMarksOnly, investorStep, investorLookupComplete, investorIsIndividual, investorKindUnknown, investorId, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
 } = require("./sync-pure.js");
 
 // ---------- web (Vercel) ----------
@@ -2518,9 +2518,11 @@ async function investorOne(page, seen, code) {
   await page.waitForTimeout(1500);
   if (await challenged(page)) throw new SiteStop("muasamcong yêu cầu xác minh");
   const pick = (re) => seen.filter((s) => re.test(s.url)).flatMap((s) => (Array.isArray(s.body) ? s.body : []));
-  if (investorIsIndividual({ detail: info, row, types: pick(/get-business-type-list/) })) return { individual: true }; // không ghi gì về cá nhân
+  const types = pick(/get-business-type-list/);
+  if (investorIsIndividual({ detail: info, row, types })) return { individual: true }; // không ghi gì về cá nhân
+  if (investorKindUnknown({ detail: info, row })) return { individual: true, unknown: true }; // chưa rõ đơn vị hay cá nhân: không lưu
   const d = investorDoc({ code, detail: info, row, url: page.url(), at: now(),
-    areas: pick(/get-area-by-code/), agencies: pick(/categories-by-cat-type/), types: pick(/get-business-type-list/) });
+    areas: pick(/get-area-by-code/), agencies: pick(/categories-by-cat-type/), types });
   if (!d) throw new Error("trang chi tiết không phải của mã này");
   return d;
 }
