@@ -26,14 +26,24 @@ test.describe("có làm rõ", () => {
       if (process.env.LAMRO_SHOT) { await box.scrollIntoViewIfNeeded(); await page.screenshot({ path: `${process.env.LAMRO_SHOT}/lamro-${vp.width}.png` }); }
     });
   }
-  for (const width of [1280, 375]) test(`lưới: nhãn dưới hình thức đấu thầu, chỉ ở gói có làm rõ (${width}px)`, async ({ page }) => {
+  for (const width of [1280, 375, 360]) test(`lưới: nhãn dưới hình thức đấu thầu (điện thoại: cạnh nút copy), chỉ ở gói có làm rõ (${width}px)`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
     await openApp(page);
-    const cell = page.locator(`#grid tr[data-key="${RICH}"] td.c-name`);
-    await expect(cell.locator(".lrline")).toBeVisible();
-    await expect(cell.locator(".lrline")).toHaveText("Làm rõ E-HSMT (2)");
+    const row = page.locator(`#grid tr[data-key="${RICH}"]`), cell = row.locator("td.c-name"), line = cell.locator(".lrline"), side = row.locator("td.c-no .mlr");
+    const [on, off] = width > 640 ? [line, side] : [side, line];
+    await expect(on).toBeVisible();
+    await expect(on).toHaveText("Có y/c làm rõ HSMT" + (width > 640 ? " (2)" : ""));
+    await expect(off).toBeHidden();
     await expect(page.locator("#grid .lrline")).toHaveCount(1);
-    expect(await cell.evaluate((e) => !!(e.querySelector(".fline").compareDocumentPosition(e.querySelector(".lrline")) & 4))).toBe(true);
+    if (width > 640) expect(await cell.evaluate((e) => !!(e.querySelector(".fline").compareDocumentPosition(e.querySelector(".lrline")) & 4))).toBe(true);
+    else { // cùng hàng với nút copy, bên phải; chỉ xuống dòng khi không đủ chỗ (CI không có IBM Plex, phông thay thế rộng hơn)
+      const c = await row.locator("td.c-no .cc-m").boundingBox(), l = await side.boundingBox(), td = await row.locator("td.c-no").boundingBox();
+      if (c.x + c.width + 4 + l.width <= td.x + td.width - 1) {
+        expect(Math.abs(c.y + c.height / 2 - l.y - l.height / 2)).toBeLessThan(6);
+        expect(l.x).toBeGreaterThanOrEqual(c.x + c.width);
+      }
+      expect(l.x + l.width).toBeLessThanOrEqual(width);
+    }
     if (process.env.LAMRO_SHOT) { await cell.scrollIntoViewIfNeeded(); await page.screenshot({ path: `${process.env.LAMRO_SHOT}/luoi-${width}.png` }); }
   });
   test("bỏ tệp: hỏi lại, Huỷ không đổi gì; bỏ thì chỉ tệp đó mất, giữ nguyên danh sách tệp HSMT và updatedAt", async ({ page }) => {
