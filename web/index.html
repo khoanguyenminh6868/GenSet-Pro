@@ -3671,7 +3671,7 @@ async function toggleExcl(id) {
 // lại). Nút chỉ đổi rowok, không đổi dữ liệu NCC (Khoa giữ nguyên theo nguồn).
 // MỘT chỗ kiểm quyền bấm. Khoa 18/11/2026: chỉ Superadmin.
 const rowOkCan = () => isSuperadmin() && !state.readOnly && !!state.db;
-const ROWFLAG_REASON = { absurd: "số vô lý so với công suất của dòng", cylMaj: "số xi lanh lệch số đông nhà cung cấp khác" };
+const ROWFLAG_REASON = { absurd: "số vô lý so với công suất của dòng", cylMaj: "số xi lanh lệch số đông nhà cung cấp khác", doubt: "công suất cần xác nhận" };
 // Thông số đọc theo dòng nên một số vô lý gắn cờ cả động cơ lẫn đầu phát của dòng: mỗi DÒNG bảng (NCC | băm chữ dòng,
 // phần đầu và cuối của key) là một mục, quyết định áp cho cả dòng, như blockedRows của suppliers/row-flags-lib.mjs.
 const rowLineOf = (k) => { const p = String(k).split("|"); return `${p[0]}|${p[p.length - 1]}`; };

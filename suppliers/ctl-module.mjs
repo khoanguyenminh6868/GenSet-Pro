@@ -181,7 +181,12 @@ export function withLacks(sheets = []) {
     const overIp = hasNot.includes("Ethernet") && /\bTCP\b|\/TCP|\bSNMP\b/i.test(f.line) && !/\bRTU\b|RS-?485/i.test(f.line) ? ["Modbus", "BMS", "SNMP", "Internet"] : [];
     const base = [...hasNot, ...overIp, ...(here.get(`${i}|${model}`) || [])];
     // No RS485 → what the line says goes over RS485 (Modbus RTU, BMS) is not there either (soát #1445 N2).
-    const overRs = base.includes("RS485") && /RS-?485/i.test(f.line) ? ["Modbus", "BMS"] : [];
+    // A sentence the PDF broke over two lines counts as one (no-nho-bo-doc 12/12/2026, soát #1457 lần 2 câu 2; smartgen 1002 HGM6110U /
+    // 6120U: "- With RS485 communication port, can achieve “three remote” functions via" then "MODBUS protocol;"): the line before ends
+    // with no stop and names RS485, so this line is over RS485 too.
+    const prev = Number.isInteger(f.row) && f.row > 0 ? NFKC(t.rows?.[f.row - 1] ?? "").trim() : "";
+    const wrapped = !!prev && /\bmodbus\b/i.test(f.line) && /RS-?485/i.test(prev) && !/[.;:!?。；：]$/.test(prev) && !String(f.line).trim().startsWith("|");
+    const overRs = base.includes("RS485") && (/RS-?485/i.test(f.line) || wrapped) ? ["Modbus", "BMS"] : [];
     // Neither RS485 (Modbus RTU) nor Ethernet (Modbus TCP / SNMP): a line about Modbus / SNMP has no port to go over (E1: GC315 Link).
     const overNone = base.includes("RS485") && base.includes("Ethernet") && /\b(?:modbus|snmp)\b/i.test(f.line) ? ["Modbus", "BMS", "SNMP"] : [];
     const lacks = shared ? SUBS.map((s) => s.k) : [...new Set([...base, ...overRs, ...overNone])];
