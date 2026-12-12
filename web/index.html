@@ -433,6 +433,12 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
 .filtrows select{flex:1 0 auto;max-width:100%;padding:6px 2px 6px 6px;font-size:13px}.filtrows input[type=number]{flex:1 0 110px;width:0!important;font-size:13px;align-self:stretch}.filtrows :is(input[type=number],#supUnit,#catUnit){order:2}.filtrows :is(#supModel,#supWonF){order:1}.filtrows .spacer,.filtrows label,.filtrows :is(#supCount,#catCount){display:none}}
 /* Desktop: Hãng narrower so the Model dropdown shares the first filter row; phone: "Có model" sits right after Yêu thích (order above) (Khoa, 2026-11-18). */
 @media (min-width:641px){#supMake{width:130px}}
+/* Bộ lọc tab Tổ máy (Khoa 12/12/2026): lưới 4 cột, điện thoại 2 cột; fitSel đặt width theo chữ trên điện thoại nên phải !important. */
+.gsfilt{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:8px;align-items:center}.gsfilt>*{min-width:0}.gsfilt>input,.gsfilt>select{width:100%!important;height:36px;text-overflow:ellipsis}.gsfilt>.on{border-color:var(--violet)}
+.gspow{display:flex;align-items:center;height:36px;border:1px solid var(--line);border-radius:8px;background:var(--panel2);overflow:hidden}.gspow:focus-within{border-color:var(--violet)}.gspow label{display:block!important;flex:none;padding:0 2px 0 10px;color:var(--muted);white-space:nowrap}
+.gspow input[type=number],.gspow select{border:0;border-radius:0;background:transparent;height:100%}.gspow input[type=number]{flex:1 1 44px!important;width:44px!important;padding:0 6px;appearance:textfield;-moz-appearance:textfield}.gspow input::-webkit-inner-spin-button,.gspow input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}.gspow :is(input,select){order:0!important}.gspow :is(input,select):focus-visible{outline:0;box-shadow:none}.gspow:has(:focus-visible){outline:2px solid var(--violet);outline-offset:1px}.gspow select{flex:0 0 auto!important;width:auto!important;border-left:1px solid var(--line)}.gspow option{background:var(--panel2)}
+.gsinfo{grid-column:span 2;display:flex;align-items:center;gap:10px;padding-left:2px;min-height:30px}
+@media (max-width:640px){.filtrows>.gsfilt{flex:1 1 100%;grid-template-columns:repeat(2,minmax(0,1fr))}.gsfilt>#gsQ,.gsfilt>.gspow{grid-column:1/-1}.gsfilt>input,.gsfilt>select,.gspow{height:40px}.gsfilt>select{padding:6px 8px}.gsfilt>.gspow{order:1}.gsinfo{grid-column:1/-1;order:2}.filttg+.filtrows .gsinfo:has(#gsClear[hidden]){display:none}}
 .supcard{padding:12px;display:flex;flex-direction:column;gap:6px;margin:8px 0}.suprow select,.suprow input{min-width:0}
 .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px}
 .tablewrap table{font-size:13px}
@@ -1324,6 +1330,8 @@ async function initDb() {
   // Past generator tenders (bidhist, a few MB) sit in the tabs too: the list waits for them, so its count does not jump
   // from the open tenders to every past one after a reload (Khoa, 2026-11-02).
   loadHist();
+  // Màn Chủ đầu tư mở thẳng bằng link (/#cdt/…) trước khi có db: tải thông tin đơn vị bây giờ.
+  if (invScr) loadInvestorInfo();
   // Mở thẳng bằng link (/#dong-co, /#nha-cung-cap…): openScreenFromUrl() đã chạy khi chưa có state.db nên needSup() thoát sớm;
   // nạp nhà cung cấp ở đây, màn hình đang mở tự vẽ lại khi dữ liệu về (supChanged).
   if (!$("#ov").hidden) needSup(); // modal() đã xoá hash khỏi URL, nên hỏi màn hình đang mở thay vì screenOfUrl()
@@ -1690,7 +1698,9 @@ const INV = () => (invScr ||= window.GenbidInvestor.screen({
   h, raw, fmtVnd, fmtDate, modal, mBanner, mScroll, filtToggle, bindFilt, filtNote, timeLeft, keyLink, BID_FORM, OUR_TAX, setScreenUrl,
   load: () => loadHist(), ready: () => !!state.bidhist, docs: () => histDocs(), rawDocs: () => state.bidhist, deleted: () => state.deleted,
   tenders: () => allTenders().filter((t) => !isProject(t)).map((t) => ({ ...t, open: !isClosed(t), cancelled: isCancelled(t) })),
-  sig: () => [state.bidhist, state.bidders, state.feed, state.seen, state.tracked, state.manual, state.deleted],
+  sig: () => [state.bidhist, state.bidders, state.feed, state.seen, state.tracked, state.manual, state.deleted, state.investorInfo],
+  // Thông tin đơn vị chủ đầu tư (investor/<mã>, bot lấy từ trang công khai muasamcong một lần, sau đó chỉ chủ đầu tư mới; Khoa 12/12/2026): tải khi mở màn.
+  info: () => state.investorInfo, loadInfo: () => loadInvestorInfo(),
   bdLink: (id, name) => bdNameLink({ taxCode: id, name }),
   // Một gói từ màn Chủ đầu tư: đóng màn, mở gói; đóng gói thì về lại đúng chủ đầu tư (closeDrawer, back.inv).
   openTender: (key, back) => {
@@ -1698,6 +1708,19 @@ const INV = () => (invScr ||= window.GenbidInvestor.screen({
     $("#ov").hidden = true; $("#mdl").innerHTML = ""; if (screenOfUrl()) setScreenUrl(); openDrawer(key, "", back);
   },
 }));
+// investor/<mã> (~800 doc nhỏ): chỉ tải khi màn Chủ đầu tư mở lần đầu, không tải lúc mở trang. Lỗi / chưa có db: {} (màn ghi
+// "chưa lấy"), không treo "đang tải".
+let invInfoLoad = null;
+function loadInvestorInfo() {
+  if (!state.db) return Promise.resolve();
+  return (invInfoLoad ||= new Promise((res) => {
+    state.db.collection("investor").onSnapshot((snap) => {
+      const next = {};
+      snap.docs.forEach((d) => { next[d.id] = d.data(); });
+      state.investorInfo = next; res(); renderSoon();
+    }, () => { state.investorInfo ||= {}; res(); renderSoon(); });
+  }));
+}
 function openInvestor(name) { INV().open(name || null); }
 function openInvestorFromUrl() { if (invOfUrl()) INV().fromUrl(); }
 window.addEventListener("hashchange", () => navHashOk() && openInvestorFromUrl());
@@ -4691,22 +4714,23 @@ function renderGensets(body) {
   const f = gsView, opt = (v, l, cur) => h`<option value="${v}" ${String(v) === String(cur) ? "selected" : ""}>${l}</option>`;
   const fc = window.GenbidToMay.facetsOf(all);
   const sups = fc.suppliers.map(([id, n]) => [id, gsSupName(id), n]).sort((a, b) => a[1].localeCompare(b[1], "vi"));
-  body.innerHTML = h`${raw(catTabsHtml(catalog()))}${raw(filtToggle("catFilt"))}<div class="row suprow">
-      <input type="search" id="gsQ" placeholder="Tìm model tổ máy, động cơ, đầu phát..." value="${f.q}" style="flex:1;min-width:180px;max-width:340px">
-      <select id="gsSup">${raw(opt("", "Nhà cung cấp", f.sup) + sups.map(([id, nm, n]) => opt(id, `${nm} (${n})`, f.sup)).join(""))}</select>
-      <select id="gsMake" title="Hãng động cơ lắp kèm">${raw(opt("", "Hãng động cơ", f.make) + fc.makes.map(([m, n]) => opt(m, m === "—" ? `Không ghi hãng động cơ (${n})` : `${m} (${n})`, f.make)).join(""))}</select>
-      <select id="gsFreq">${raw(opt("", "Tần số", f.freq) + opt("50", "50 Hz", f.freq) + opt("60", "60 Hz", f.freq))}</select>
-    </div>
-    <div class="row suprow">
-      <label class="muted small" for="gsPower">Tổ máy cần</label>
-      <input type="number" id="gsPower" min="0" step="any" value="${f.power}" style="width:110px" placeholder="${matchMedia("(max-width:640px)").matches ? "Tổ máy cần" : "vd. 500"}">
-      <select id="gsUnit">${raw(["kVA", "kW"].map((u) => opt(u, u, f.unit)).join(""))}</select>
-      <select id="gsRating" title="Mức công suất">${raw(opt("", "Mọi mức", f.rating) + opt("prime", CAT_RATING.prime, f.rating) + opt("standby", CAT_RATING.standby, f.rating))}</select>
-      <select id="gsSort">${raw([["power", "Công suất tăng dần"], ["model", "Model A–Z"], ["sup", "Nhà cung cấp A–Z"]].map(([k, l]) => opt(k, l, f.sort)).join(""))}</select>
-      <span class="spacer"></span><span class="muted small" id="catCount"></span>
+  // Bộ lọc xếp theo lưới (CSS .gsfilt, Khoa 12/12/2026): ô tìm và cụm công suất cùng cột, các ô chọn bằng nhau; ô đang lọc có viền (.on).
+  body.innerHTML = h`${raw(catTabsHtml(catalog()))}${raw(filtToggle("catFilt"))}<div class="gsfilt">
+      <input type="search" id="gsQ" placeholder="Tìm model tổ máy, động cơ, đầu phát..." aria-label="Tìm tổ máy" value="${f.q}">
+      <select id="gsSup" aria-label="Nhà cung cấp">${raw(opt("", "Nhà cung cấp", f.sup) + sups.map(([id, nm, n]) => opt(id, `${nm} (${n})`, f.sup)).join(""))}</select>
+      <select id="gsMake" aria-label="Hãng động cơ" title="Hãng động cơ lắp kèm">${raw(opt("", "Hãng động cơ", f.make) + fc.makes.map(([m, n]) => opt(m, m === "—" ? `Không ghi hãng động cơ (${n})` : `${m} (${n})`, f.make)).join(""))}</select>
+      <select id="gsFreq" aria-label="Tần số">${raw(opt("", "Tần số", f.freq) + opt("50", "50 Hz", f.freq) + opt("60", "60 Hz", f.freq))}</select>
+      <div class="gspow" role="group" aria-label="Công suất cần" title="Lấy tổ máy có công suất từ số cần đến cao hơn 35%">
+        <label for="gsPower">Công suất</label>
+        <input type="number" id="gsPower" min="0" step="any" value="${f.power}" placeholder="vd. 500">
+        <select id="gsUnit" aria-label="Đơn vị công suất">${raw(["kVA", "kW"].map((u) => opt(u, u, f.unit)).join(""))}</select>
+        <select id="gsRating" aria-label="Mức công suất">${raw(opt("", "Mọi mức", f.rating) + opt("prime", "Liên tục", f.rating) + opt("standby", "Dự phòng", f.rating))}</select>
+      </div>
+      <div class="gsinfo"><span class="muted small" id="catCount"></span><button type="button" class="btn sm" id="gsClear" hidden>Xoá lọc</button></div>
+      <select id="gsSort" aria-label="Sắp xếp">${raw([["power", "Công suất tăng dần"], ["model", "Model A–Z"], ["sup", "Nhà cung cấp A–Z"]].map(([k, l]) => opt(k, l, f.sort)).join(""))}</select>
     </div></div>
     <div class="mscroll"><div id="catList"></div>
-    <div class="muted small" style="margin-top:10px">Danh sách tổ máy của mọi nhà cung cấp, rút từ bảng thông số của họ. Bấm một model để xem đủ thông số chuẩn (mỗi giá trị kèm nguồn). Công suất ghi theo mức nguồn ghi (liên tục / dự phòng / không ghi loại), không quy đổi kW ↔ kVA; lọc "Tổ máy cần" lấy tổ máy có mức từ số cần đến cao hơn 35%, cùng đơn vị.</div></div>`;
+    <div class="muted small" style="margin-top:10px">Danh sách tổ máy của mọi nhà cung cấp, rút từ bảng thông số của họ. Bấm một model để xem đủ thông số chuẩn (mỗi giá trị kèm nguồn). Công suất ghi theo mức nguồn ghi (liên tục / dự phòng / không ghi loại), không quy đổi kW ↔ kVA; lọc "Công suất" lấy tổ máy có mức từ số cần đến cao hơn 35%, cùng đơn vị.</div></div>`;
   renderGsList();
   bindFilt("catFilt");
   const set = (k, v) => { gsView = { ...gsView, [k]: v }; catView = { ...catView, limit: 60 }; renderGsList(); };
@@ -4714,12 +4738,17 @@ function renderGensets(body) {
   $("#gsQ").oninput = (e) => set("q", e.target.value);
   for (const [id, k] of [["gsSup", "sup"], ["gsMake", "make"], ["gsFreq", "freq"], ["gsUnit", "unit"], ["gsRating", "rating"], ["gsSort", "sort"]]) $("#" + id).onchange = (e) => set(k, e.target.value);
   $("#gsPower").oninput = (e) => set("power", e.target.value);
+  $("#gsClear").onclick = () => { gsView = { ...gsView, q: "", sup: "", make: "", freq: "", power: "", rating: "" }; catView = { ...catView, limit: 60 }; renderGensets(body); };
 }
 function renderGsList() {
   const TM = window.GenbidToMay;
   const list = TM.sortRows(gsIndex().filter((r) => TM.matches(r, gsView)), gsView.sort, gsSupName);
   if ($("#catCount")) $("#catCount").textContent = `${list.length} model`;
-  filtNote("catFilt", [gsView.q.trim(), gsView.sup, gsView.make, gsView.freq, Number(gsView.power) > 0].filter(Boolean).length, `${list.length} model`);
+  const on = { gsQ: !!gsView.q.trim(), gsSup: !!gsView.sup, gsMake: !!gsView.make, gsFreq: !!gsView.freq, gsPower: Number(gsView.power) > 0 };
+  const n = Object.values(on).filter(Boolean).length;
+  filtNote("catFilt", n, `${list.length} model`);
+  for (const id in on) (id === "gsPower" ? $("#gsPower")?.parentElement : $("#" + id))?.classList.toggle("on", on[id]);
+  if ($("#gsClear")) $("#gsClear").hidden = !n && !gsView.rating;
   const shown = list.slice(0, catView.limit);
   $("#catList").innerHTML = list.length ? TM.listHtml(shown, { supName: gsSupName, open: "tab" }) + (list.length > shown.length ? h`<button class="btn" id="catMore">Xem thêm (${list.length - shown.length} model)</button>` : "")
     : h`<div class="note">Không có tổ máy nào khớp bộ lọc.${raw(Number(gsView.power) > 0 ? " Lọc công suất: tổ máy có công suất từ mức cần đến cao hơn 35%, cùng đơn vị (không quy đổi kW ↔ kVA)." : "")}</div>`;

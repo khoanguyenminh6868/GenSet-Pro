@@ -52,5 +52,7 @@ CSDL ở `suppliers/cn/<id>.json` (cả nước ngoài, `country` ghi nước th
 - Hãng có hàng trúng chưa có nguồn: KUMA, Euenon, Benzen, Dianyou, Foryou, Lingge/CKV, Leega, Orson, Wetech, Kokuro, Makawa, Lance Power, Sinocox.
 - Model trúng chưa có datasheet: Stamford S4L1M-D41 / S3L1D / UCM274E1 / HCKI634Z, Mecc Alte ECO / ECP, DSE4522, Cummins QSB6.7-G22 / QSB7-DM / BT4.5-DM, Baudouin 6M12G6D2/5, Deere 6068HFS55, Hyundai AD126TIF / AD136TF, Kohler KH01221TO4N. PowerStart PC0602 = Cummins PS0602.
 - Kachai datasheet đòi mật khẩu; Keypower 59 tờ scan chưa OCR; 35 đại lý Cummins chưa tìm website; Volvo TAD1641/1642GE, TAD1350/1353GE, TWD1653GE chưa đọc được PDF. Còn thiếu dữ liệu: đầu phát TQ, tiêu hao / quá tải tổ máy TQ, kWm theo tốc độ (Perkins, Cummins -G2), LSA đời ngừng, InteliLite NT AMF20/25, MRS10.
+- Khoa 12/12/2026: cào lại NCC thì KHÔNG giữ trang cũ (lấy bản mới thay hẳn), chỗ nào lệch so bản cũ phải LIỆT KÊ cho Khoa. AOKE-H55 / ZCDL-H55 đưa vào danh mục, để trống dung tích. HSMT đòi vỏ thì Gợi ý so bằng số của máy có vỏ. Chữ trên màn: "Máy trần" / "Máy có vỏ giảm thanh" (không "bản vỏ").
+- Công suất sai cả loạt ở một NCC lộ ra khi xem tab Tổ máy (Welland đọc số pha 1 / 3 thành kVA): sau khi sửa bộ đọc, quét mọi NCC tìm số bất thường (dự phòng < liên tục, kVA quá nhỏ so tên máy), đừng chỉ so cũ ↔ mới.
 
 Liên quan [[config-suggest]], [[quy-tac-luong]].

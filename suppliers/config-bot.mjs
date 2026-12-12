@@ -138,7 +138,8 @@ const NORM_GAP = new Set(["unit", "number", "ambiguous", "kind", "value", "confi
 // dims / weight: open or canopied counts only when the HSMT asks one build (want.enclosure, normFig; Khoa 14/11/2026: "so").
 const NORM_NEED = { fuel: ["load"], fuel75: ["load"], fuel50: ["load"], noise: ["distance"], bore: ["bore", "stroke"] };
 const NORM_VI = { confirm: "cần xác nhận (nguồn không nói là của động cơ hay tổ máy)", unit: "không ghi đơn vị", number: "số viết không rõ phẩy nghìn / thập phân", ambiguous: "ghi nhiều giá trị không rõ cái nào", kind: "ô thuộc loại khác", value: "không có số",
-  load: "không ghi mức tải", distance: "không ghi khoảng cách đo", enclosure: "không ghi máy trần hay có vỏ", stroke: "không ghi hành trình", bore: "không ghi đường kính" };
+  load: "không ghi mức tải", distance: "không ghi khoảng cách đo", enclosure: "không ghi máy trần hay máy có vỏ giảm thanh",
+  "bản open": "là số của máy trần", "bản enclosed": "là số của máy có vỏ giảm thanh", stroke: "không ghi hành trình", bore: "không ghi đường kính" };
 // The normalized figure of one spec, compared only when it has everything `want` asks: { r, ok, why[] }.
 // want: { unit: "L/h" | ["dB(A)", "dB"]..., load, distance, enclosure ("enclosed" when the HSMT asks the canopied set) }.
 export function normFig(s, ctx, want = {}) {
@@ -263,7 +264,7 @@ export function geoRows(uses, rowsMap) {
 // số dòng tự khớp ghi (đo 24/11/2026: bỏ hẳn làm 4 mã mất giá trị thắng, WP6D180E201 6.75, YC6C1070L-D20 39.58...).
 // Bản DUY NHẤT ở web/spec-std.js (K1/K2, Khoa 01/12/2026).
 export function geoKeep(all, key, geo, ownOf = () => null) { return STD.geoKeep(all, key, geo, ownOf); }
-const normWhyVi = (why) => [...new Set(why.map((w) => NORM_VI[w] || w))].join(", ");
+export const normWhyVi = (why) => [...new Set(why.map((w) => NORM_VI[w] || w))].join(", ");
 export const ORIGIN = { cn: "Trung Quốc", g7: "G7 (Mỹ, Anh, Đức, Pháp, Ý, Nhật, Canada)", g20: "G20 (các nước thành viên trừ Trung Quốc)", other: "Khác (không phải Trung Quốc)", all: "Tất cả",
   // Only read from the HSMT ("G7, EU"), never chosen on the web (Khoa, 2026-11-10).
   g7eu: "G7 hoặc EU (Mỹ, Anh, Đức, Pháp, Ý, Nhật, Canada và các nước Liên minh Châu Âu)", g20eu: "G20 (trừ Trung Quốc) hoặc EU" };
