@@ -153,6 +153,7 @@
       "rows": [
         "Controller for genset working in parallel",
         "in island mode and/or with the mains",
+        "GC600",
         "Datasheet_EN_REV_1.8",
         "DESCRIPTION",
         "The highly capable GC600 processor-based genset controller, is extremely well featured for parallel applications, it",
@@ -10310,6 +10311,7 @@
         "| • | DHCP, DNS, NTP and SNMP support are available",
         "| • | Threshold as load shedding",
         "| • | Internal active and reactive power regulation",
+        "GC400",
         "| GC400 COMMUNICATIONS | TECHNICAL DATA",
         "| GC400/GC400 Mains | • Supply voltage 7-32V DC",
         "| • | USB port",

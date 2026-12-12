@@ -27,6 +27,13 @@ test("spec-norm: nhãn 'litres (in3)' không đổi số lít như inch khối",
   }
 });
 
+test("spec-norm: số trơ ≥ 100 dưới 'litres (in3)' không là lít (soát #1389 K3)", () => {
+  const n = SN.normalize({ key: "disp", label: "Displacement, litres (in3)", value: "567.5" });
+  assert.notEqual(n.unit, "L");
+  assert.ok(n.missing.includes("unit"));
+  assert.equal(SN.normalize({ key: "disp", label: "Displacement, litres (in3)", value: "45.84" }).unit, "L");
+});
+
 test("tờ hãng: dung tích vào fact động cơ", () => {
   const sups = ["perkins", "john-deere-power"].map(load);
   const facts = modelFacts(CAT.build(sups), sups);

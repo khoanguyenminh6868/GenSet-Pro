@@ -60,6 +60,33 @@ const token = () => fs.readFileSync(TOKEN_FILE, "utf8").trim();
 const numbersIn = (s) => (norm(s).replace(/(\d),(\d{3})/g, "$1$2").match(/\d+(?:\.\d+)?/g) || []).map(Number);
 // Also reads "0,8" as 0.8 (Vietnamese decimal comma).
 const numbersLoose = (s) => [...numbersIn(s), ...numbersIn(String(s ?? "").replace(/(\d),(\d{1,2})(?!\d)/g, "$1.$2"))];
+// A threshold of a requirement ("≥ 600 cc", "≤ 15,2 L") that its HSMT quote does not state (Codex R229, Khoa 10/12/2026):
+// the agent wrote "≥ 600 cc" and quoted "Dung tích xi lanh ≥ 11 lít", and an offered 633 cc was "met" because only the
+// quote's presence in the HSMT was checked. Each figure after a comparison sign must be a figure of a quote (decimal
+// comma, "1.500" thousands), and when both write a unit right after it, a unit of the same kind. The reason, or "".
+const UNIT_KIND = [[/^(cc|cm3|cm³|ml)$/, "cc"], [/^(l|lít|lit|liter|litre|lít\/?)$/, "l"], [/^kva$/, "kva"], [/^(kw|kwe)$/, "kw"], [/^kwm$/, "kwm"],
+  [/^(hp|ps|bhp)$/, "hp"], [/^(v|vac|vdc)$/, "v"], [/^(a)$/, "a"], [/^(hz)$/, "hz"], [/^(mm)$/, "mm"], [/^(db|dba|db\(a\))$/, "db"], [/^(kg|tấn)$/, "kg"], [/^%$/, "%"]];
+const unitKind = (u) => (UNIT_KIND.find(([re]) => re.test(u)) || [, u ? `?${u}` : ""])[1];
+const figUnits = (s) => {
+  const t = norm(s).replace(/(\d)\.(\d{3})(?!\d)/g, "$1$2").replace(/(\d),(\d{3})(?!\d)/g, "$1$2").replace(/(\d),(\d{1,2})(?!\d)/g, "$1.$2");
+  return [...t.matchAll(/(\d+(?:\.\d+)?)\s*([a-zà-ỹ%³]+(?:\([a-z]\))?)?/g)].map((m) => ({ v: Number(m[1]), u: unitKind(m[2] || "") }));
+};
+// The agent may write in one requirement figures the HSMT states on another line ("Liên tục ≥ 600 kWm; tối đa ≥ 660
+// kWm" quoting only the first): `hsmtFigs` (figUnits of the whole HSMT) is the fallback, so only a figure the HSMT never
+// states with that unit is a reason (measured on 572 saved requirements, 09/12/2026).
+export function reqQuoteOff(requirement, quotes, hsmtFigs = []) {
+  const t = norm(requirement).replace(/(\d)\.(\d{3})(?!\d)/g, "$1$2").replace(/(\d),(\d{3})(?!\d)/g, "$1$2").replace(/(\d),(\d{1,2})(?!\d)/g, "$1.$2");
+  const have = (quotes || []).filter(Boolean).flatMap(figUnits);
+  if (!have.length) return "";
+  const fits = (list, v, u) => list.some((h) => h.v === v && (!u || u.startsWith("?") || !h.u || h.u.startsWith("?") || h.u === u));
+  for (const m of t.matchAll(/(?:≥|≤|>=|<=|>|<)\s*(\d+(?:\.\d+)?)\s*([a-zà-ỹ%³]+(?:\([a-z]\))?)?/g)) {
+    const v = Number(m[1]), u = unitKind(m[2] || "");
+    if (fits(have, v, u) || fits(hsmtFigs, v, u)) continue;
+    return have.some((h) => h.v === v) ? `ngưỡng "${m[0].trim()}" khác đơn vị câu trích HSMT` : `ngưỡng "${m[0].trim()}" không có trong câu trích HSMT`;
+  }
+  return "";
+}
+export const hsmtFigsOf = (text) => figUnits(text);
 await import(pathToFileURL(path.join(ROOT, "..", "web", "conversions.js")).href);
 const CONV = globalThis.GenbidConversions;
 await import(pathToFileURL(path.join(ROOT, "..", "web", "catalog.js")).href);
@@ -891,6 +918,8 @@ const ctlNames = (line) => {
 const ctlKeys = (line) => [...new Set(ctlNames(line).map((x) => x.key))];
 // "HGM6100N SERIES" names the series of a SmartGen manual, i.e. every model of the sheet, not a model of its own.
 const isSeries = (k) => /^HGM\d{2}00/.test(k);
+// Each fact carries `row`, the index in t.rows of the line it gives (R276): a line repeated under another model's heading is
+// the same text at another row, so the text alone does not say which copy (and which section) the fact is of.
 export function controllerSheetFacts(s, t) {
   const all = new Set([t.title, ...t.rows].flatMap(ctlKeys)), out = [], nameOf = new Map();
   for (const x of [t.title, ...t.rows].flatMap(ctlNames)) if (!nameOf.has(x.key)) nameOf.set(x.key, x.model);
@@ -971,7 +1000,7 @@ export function controllerSheetFacts(s, t) {
       if (f) {
         if (!f.length) continue;
         // Of those models only: the line neither opens a section nor goes back to all.
-        for (const k of f) out.push({ model: k, f: { key: "ctl", label: "", value: line, supplierId: s.id, n: t.n, line, text: line, sheetModel: nameOf.get(k) || k } });
+        for (const k of f) out.push({ model: k, f: { key: "ctl", label: "", value: line, supplierId: s.id, n: t.n, line, row: i, text: line, sheetModel: nameOf.get(k) || k } });
         prev = f; last = bare; lastOut = null;
         continue;
       }
@@ -1054,7 +1083,7 @@ export function controllerSheetFacts(s, t) {
       for (let j = out.length - 1; j >= lastOut.from; j--) if (out[j].f.line === lastOut.line && names.includes(out[j].model)) out.splice(j, 1);
     }
     const from = out.length;
-    for (const k of own) out.push({ model: k, f: { key: "ctl", label: "", value: line, supplierId: s.id, n: t.n, line, text: line, sheetModel: nameOf.get(k) || k } });
+    for (const k of own) out.push({ model: k, f: { key: "ctl", label: "", value: line, supplierId: s.id, n: t.n, line, row: i, text: line, sheetModel: nameOf.get(k) || k } });
     prev = own; last = bare; lastOut = { from, line };
     if (keyRow) {
       const cells = line.split("|").map((x) => x.trim()).filter(Boolean);
@@ -1386,7 +1415,16 @@ export function gensetSheetOf(s, n, model) {
   if (!s || !k || n == null || !tierA((s.sources || []).find((x) => Number(x.n) === Number(n)))) return null;
   const tables = (s.specTables || []).filter((t) => Number(t.n) === Number(n) && !(t.header || []).length && (t.rows || []).length && titleCodes(t).length === 1 && titleCodes(t)[0] === k);
   if (!tables.length) return null;
-  const quotes = (s.sources || []).filter((x) => tierA(x) && (x.quote || []).some((q) => NG.namesModel(q, model))).flatMap((x) => (x.quote || []).map((q) => ({ n: Number(x.n), line: String(q) })));
+  // A page of several models (Codex R232, Khoa 10/12/2026: a page comparing two gensets gave the other's figures): on a
+  // page whose quotes name another genset of this supplier (a model one of its one-model sheets is titled by: ade-power
+  // "AP50D5-1P", the single-phase set, named AP50D5 to namesModel), only the quotes that name this model exactly. A page of
+  // this model alone keeps every quote (its brand line names no model).
+  const others = new Set((s.specTables || []).filter((t) => !(t.header || []).length).flatMap(titleCodes).filter((c) => c !== k));
+  const codesOf = (q) => String(q).split(/[\s:–—|,/()]+/).filter((w) => CAT.isCode(w)).map((w) => CAT.keyOf(w));
+  const quotes = (s.sources || []).filter((x) => tierA(x) && (x.quote || []).some((q) => NG.namesModel(q, model))).flatMap((x) => {
+    const qs = (x.quote || []).map(String), many = qs.some((q) => codesOf(q).some((c) => others.has(c)));
+    return qs.filter((q) => !many || codesOf(q).includes(k) || (NG.namesModel(q, model) && !codesOf(q).some((c) => others.has(c)))).map((q) => ({ n: Number(x.n), line: q }));
+  });
   return { supplierId: s.id, n: Number(n), model, tables, quotes };
 }
 // The sheet of a configuration: from the source of its genset row (else its engine's), its genset model.
@@ -2636,7 +2674,18 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
         if (r) { const fs = all.filter(([, x]) => x != null && x !== BLOCK); srcOf[key] = r.mj ? { n: fs.length, win: r.mj.win, votes: r.mj.votes, ...(r.mj.group ? { group: r.mj.group, exact: r.x } : {}) } : { n: fs.length, sources: new Set(fs.map(([f]) => `${f.supplierId ?? ""}#${f.n ?? ""}`)).size, ofRow: fs.filter(([f]) => (u.specs || []).includes(f)).length }; }
         return r ? r.x : null; };
       // No displacement given: bore × stroke × cylinders (web/conversions.js displacement), when the sources give them.
-      const given = [...rf, ...(u.specs || [])], bs = given.find((f) => f.key === "bore"), z = given.find((f) => f.key === "cyl");
+      // Bore and cylinders of ONE line (Codex R236, Khoa 10/12/2026): taken apart, sources that disagree gave a displacement of
+      // one source's bore and another's cylinders, by their order. The row's own line first, then each fact line; else one
+      // source (supplier + n: a datasheet writes "Bore" and "Cylinders" on two lines); else no displacement is worked out.
+      const given = [...rf, ...(u.specs || [])], own = (f) => (u.specs || []).includes(f);
+      const factLine = (f) => (own(f) ? `${u.supplierId}#${u.n}#${u.line}` : `${f.supplierId}#${f.n}#${f.line}`), srcKey = (f) => (own(f) ? `${u.supplierId}#${u.n}` : `${f.supplierId}#${f.n}`);
+      const bores = [...given.filter((f) => f.key === "bore" && own(f)), ...given.filter((f) => f.key === "bore" && !own(f))], cyls = given.filter((f) => f.key === "cyl");
+      const pairBy = (by) => { for (const x of bores) { const y = cyls.find((c) => by(c) === by(x)); if (y) return [x, y]; } return null; };
+      // Sources that AGREE on one bore × stroke and one cylinder count still give it, from two lines (soát #1460, điều phối
+      // 10/12/2026: 1004G 3,99 L, its bore on one line and cylinders on another, left out of "≥ 4,2 L" before); only sources
+      // that disagree give none.
+      const one = (list) => list.length && new Set(list.map((f) => numbersIn(f.value).join("x"))).size === 1;
+      const [bs, z] = pairBy(factLine) || pairBy(srcKey) || (one(bores) && one(cyls) ? [bores[0], cyls[0]] : [null, null]);
       const nbs = ND && bs && hints.minDisp && !given.some((f) => f.key === "disp") ? nfig(bs, { unit: "mm" }) : null, nz = ND && z && nbs ? nfig(z, {}) : null;
       const [b, st] = ND ? [nbs?.bore?.bore, nbs?.bore?.stroke] : bs ? numbersIn(bs.value) : [], n = ND ? nz?.count ?? null : z ? numbersIn(z.value)[0] : null;
       const calcL = !given.some((f) => f.key === "disp") && b > 50 && st > 50 && n ? Math.round(Math.PI / 4 * b * b * st * n / 1e4) / 100 : null;
@@ -4080,6 +4129,9 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     delete x.hint; delete x.wordsMissing;
   };
   const inHsmt = (q) => !!q && H.includes(norm(q));
+  let hsmtFigs = null;
+  // Codex R229: the threshold the check was judged against must be the HSMT's (reqQuoteOff).
+  const thresholdOff = (x, rq) => reqQuoteOff(x.requirement || rq?.requirement, [x.hsmtQuote, rq?.quote, ...(rq?.quotes || [])], hsmtFigs ||= hsmtFigsOf(hsmtText));
   // Figures of a model from any supplier's row or datasheet (modelFacts); a check may quote one with factSrc.
   const built = CAT.build(suppliers), facts = modelFacts(built, suppliers), altKva = altKvaOf(suppliers, built), RT = sourceRatings(suppliers, sourcesDir), engSheets = engineSheetsOf(built, suppliers);
   // A genset row as web/catalog.js reads it (its power per rating), by the src that names it.
@@ -4680,6 +4732,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       // from the agent's own answer on entry (checkDir, mergeChecked), so an agent cannot use it to skip this.
       if (x.byCode) continue;
       if (x.hsmtQuote && !inHsmt(x.hsmtQuote)) reasons.push("câu trích HSMT");
+      else if (x.status === "met" || x.status === "not_met") { const off = thresholdOff(x, rq); if (off) reasons.push(off); }
       // factSrc: a figure of this configuration's engine or alternator read from another row or datasheet that names
       // the same model. Only those figures (not the genset ones of that row) may be quoted from it.
       let fact = null;

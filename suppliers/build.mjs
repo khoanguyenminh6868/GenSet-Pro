@@ -46,6 +46,9 @@ for (const r of specs) {
   };
   // What the other tools added to the record stays: every key the draft form does not write (specTables, controllers,
   // manufacturing, contacts, vietnam, otherWebsites, brandLicensed…) and their sources (101+).
+  // `contacts` keeps its key but NOT its proof (soát #1417 N1): contacts.mjs adds quotes to sources n < 101 and adds sources
+  // n < 101, both rewritten by the draft here → verify fails. After build of a record with contacts, run
+  // `node suppliers/contacts.mjs <id>` again.
   const out = path.join(ROOT, "cn", `${r.id}.json`);
   if (fs.existsSync(out)) {
     const old = JSON.parse(fs.readFileSync(out, "utf8"));

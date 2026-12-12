@@ -44,7 +44,7 @@ test("bảng ngang: số đúng cột, đúng mức và tốc độ; van, COP, D
   assert.ok(!xs.some((x) => x.value === "460/1500" || x.value === "550" || x.value === "600"));
 });
 
-test("ô gộp hàng: căn cột từ phải, hàng thiếu ô không đọc", () => {
+test("ô gộp hàng: nhãn ghép không khớp trọn nên không đọc, hàng thiếu ô không đọc", () => {
   const t = { ...T1009, rows: ["| Generator | Displacement (L) | 1 | 2 | 3", "| Displacement (L) | 16.35 | 19.6", "| Cylinder quantity - bore/stroke (mm) | 6-145×165 | 6-152×180 | 6-145×165"] };
   const xs = C.makerAcrossFacts(yuchai([t]), t);
   // "Generator Displacement (L)" là nhãn ghép, không khớp trọn; hàng 2 ô cho 3 model: không biết ô nào của model nào.

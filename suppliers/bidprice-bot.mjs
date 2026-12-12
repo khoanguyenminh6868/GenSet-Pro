@@ -63,14 +63,21 @@ export const RATING_V = 1;
 export const hsmtHashOf = (text) => (text ? sha(norm(String(text))) : null);
 export const ratingSig = ({ first, group, K, rating, sync, cfgText, size, hsmtText, hsmtHash }) => sha({ v: RATING_V, engine: mk(first?.engine), alternator: mk(first?.alternator), controller: mk(first?.controller), group: group || null,
   K: K ? Math.round(K) : null, rating: rating || null, sync: sync ? sync.need : null, req: sha(norm(String(cfgText || ""))), hsmt: hsmtHash ?? hsmtHashOf(hsmtText), size: size ? `${size.label}|${size.qty || 1}` : null });
+// R217 (Khoa 10/12/2026): khoá lưu TRƯỚC #1431 (chưa có trường bộ điều khiển / HSMT) coi như khớp khi khoá cũ tính lại bằng
+// đúng công thức cũ (không BĐK, không HSMT) ra cùng số: không xếp lại giá mọi gói, chỉ gói mới / gói đổi phần khác mới tính lại.
+// Lượt đó ghi khoá mới (có BĐK), nên từ lượt sau gói đổi BĐK được xếp lại. Đừng đổi công thức dưới đây (bản cũ, RATING_V = 1).
+export const legacyRatingSig = ({ first, group, K, rating, sync, cfgText, size }) => sha({ v: 1, engine: mk(first?.engine), alternator: mk(first?.alternator), group: group || null,
+  K: K ? Math.round(K) : null, rating: rating || null, sync: sync ? sync.need : null, req: sha(norm(String(cfgText || ""))), size: size ? `${size.label}|${size.qty || 1}` : null });
 export const lotKey = (s) => `${s.key}|${s.lotNo || ""}`;
 export const lotHash = (s) => sha(BP.sampleText(s));
 export const rerateOn = (req) => process.env.GENBID_BIDPRICE_RERATE === "1" || req?.rerate === true || req?.basis?.rerate === true;
 // Ứng viên nào dùng lại mức cũ (kept: lotKey → mức đã lưu), ứng viên nào agent phải xếp (fresh).
-export function stickyPlan(list, prevRatings, sig, force = false) {
-  const items = !force && prevRatings?.sig === sig ? prevRatings.items || {} : {}, kept = {}, fresh = [];
+// `legacy`: khoá cũ của cùng đầu vào (legacyRatingSig), cho mức lưu trước #1431.
+export function stickyPlan(list, prevRatings, sig, force = false, legacy = null) {
+  const same = !!prevRatings && (prevRatings.sig === sig || (!!legacy && prevRatings.sig === legacy));
+  const items = !force && same ? prevRatings.items || {} : {}, kept = {}, fresh = [];
   for (const s of list) { const x = items[lotKey(s)]; if (x && x.h === lotHash(s)) kept[lotKey(s)] = x; else fresh.push(s); }
-  return { kept, fresh, reused: prevRatings?.sig === sig && !force, why: force ? "buộc xếp lại" : !prevRatings ? "chưa có mức cũ" : prevRatings.sig !== sig ? "cấu hình hạng 1 hoặc yêu cầu gói đổi" : "" };
+  return { kept, fresh, reused: same && !force, why: force ? "buộc xếp lại" : !prevRatings ? "chưa có mức cũ" : !same ? "cấu hình hạng 1 hoặc yêu cầu gói đổi" : "" };
 }
 
 export async function prep(req, dir, hist, size = null, prev = null) {
@@ -101,7 +108,7 @@ export async function prep(req, dir, hist, size = null, prev = null) {
   // Đọc HSMT lỗi thoáng qua (hsmt null) khi gói đã có Phân tích: giữ phần HSMT của khoá cũ (ratings.hsmtH) để không xếp lại thừa.
   const hsmtH = a?.technicalSpecs?.length ? (hsmt ? hsmtHashOf(technicalPart(hsmt.text)) : prev?.ratings?.hsmtH ?? null) : null;
   const sig = ratingSig({ first, group, K, rating: t.rating, sync: t.sync, cfgText, size, hsmtHash: hsmtH });
-  const plan = stickyPlan(list, prev?.ratings, sig, rerateOn(req));
+  const plan = stickyPlan(list, prev?.ratings, sig, rerateOn(req), legacyRatingSig({ first, group, K, rating: t.rating, sync: t.sync, cfgText, size }));
   // Giá theo cấu hình (2026-11-10): cấu hình hạng 1 dùng giá của agent như cũ; cấu hình gần nhất có động cơ khác nhóm xuất
   // xứ được ba mức riêng từ gói cũ cùng nhóm, chọn bằng code (groupPrices), không vay gói nhóm khác.
   const byConfig = await configPrices((size ? size.cfg : cfg?.result)?.configs || [], first, group, t, docs, K && K * (size?.qty || 1), P, K);

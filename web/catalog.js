@@ -4435,8 +4435,11 @@
     for (const o of list) {
       if (!o.line || o.fromLine) { out.push(o); continue; }
       // A row in both a 50 Hz and a 60 Hz table (wintpower WT-SC138) stays twice: one record per frequency.
-      const k = `${o.kind}\n${keyOf(o.model)}\n${String(o.line).trim()}`, f = first.get(k);
-      if (!f || (f.freq && o.freq && f.freq !== o.freq)) { if (!f) first.set(k, o); out.push(o); continue; }
+      // Every record kept stays in the list of its row: a third record of the 60 Hz table must merge into the
+      // 60 Hz record, not stay alone because the first record of the row is 50 Hz (R303: 33 repeats of nenjo-generator).
+      const k = `${o.kind}\n${keyOf(o.model)}\n${String(o.line).trim()}`, kept = first.get(k) || [];
+      const f = kept.find((x) => !(x.freq && o.freq && x.freq !== o.freq));
+      if (!f) { kept.push(o); first.set(k, kept); out.push(o); continue; }
       for (const m of o.makes || []) if (!f.makes.some((x) => x.name === m.name && x.via === m.via)) f.makes.push(m);
       // A new array: the engine and alternator records of one row share theirs.
       const add = (o.specs || []).filter((sp) => !f.specs.some((x) => x.key === sp.key && x.value === sp.value));
@@ -6838,7 +6841,8 @@
   //     trong ngoặc ("YCC105TA3000-G31 (YC16VC3000-D31)"), hoặc tên thứ hai nằm ở dòng tiêu đề kế ("| (YC4A140-D30) | …", đúng một ô mỗi
   //     cột): hãng tự ghi hai tên cho CÙNG một cột, nên số của cột thuộc cả hai tên. Ngoặc có hai mã ("YC6B160Z-D20/ YC6B145Z-D20") thì
   //     tên trong ngoặc bỏ (không biết số của mã nào). Hàng có ô gộp (rowspan: "| Generator | PRP(kWe) | 80 | …" hơn hàng dưới một ô)
-  //     căn cột TỪ PHẢI: n ô cuối là n cột model, phần trước là nhãn; hàng ít hơn n + 1 ô không đọc.
+  //     không ra fact: n ô cuối là n cột model, phần trước ghép thành nhãn ("Generator PRP(kWe)") nên không khớp trọn danh sách
+  //     trắng (soát #1385 N2: căn trái hay phải ra cùng kết quả); hàng ít hơn n + 1 ô không đọc.
   // (B) DÒNG MÁY (Weichai "| Engine Model | Displacement (L) | … | Prime Power/Speed (kWm/rpm) | …", "| 机型 | 排量(L) | …"): mỗi hàng một
   //     động cơ, ô đầu là model, đọc theo tiêu đề cột khi hàng đúng số ô của tiêu đề.
   // Chỉ đọc nhãn trong danh sách trắng bên dưới (nhãn khớp TRỌN), không qua specKey: specKey xếp "Number of valves per cylinder" vào

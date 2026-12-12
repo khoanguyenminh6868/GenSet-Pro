@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { check, stickyPlan, ratingSig, hsmtHashOf, lotKey, rerateOn } from "./bidprice-bot.mjs";
+import { check, stickyPlan, ratingSig, legacyRatingSig, hsmtHashOf, lotKey, rerateOn } from "./bidprice-bot.mjs";
 
 const BP = globalThis.GenbidBidprice;
 const lot = (price, wp, n) => ({ lotNo: "", lotName: "", price, goods: [{ name: "Máy phát điện 100kVA", maker: "Weichai", origin: "Trung Quốc" }],
@@ -97,6 +97,31 @@ test("bp-sticky: khoá so sánh đổi hoặc buộc tay → xếp lại toàn b
   assert.equal(rerateOn({ rerate: true }), true);
   assert.equal(rerateOn({ basis: { rerate: true } }), true);
   assert.equal(rerateOn({ basis: {} }), false);
+});
+
+// R217 (Khoa 10/12/2026): mức lưu trước #1431 mang khoá cũ (không BĐK, không HSMT) coi như khớp: không xếp lại giá mọi gói.
+test("bp-sticky: khoá cũ chưa có trường BĐK coi như khớp; gói mới / đổi BĐK vẫn xếp lại (R217)", () => {
+  const r1 = run(null, () => agent("close"));
+  const base = { first: { engine: { make: "Weichai", model: "WP4" } }, group: "cn", K: 100, rating: null, sync: null, cfgText: t.cfgText, size: null };
+  // Công thức cũ chốt cứng: số băm do bidprice-bot.mjs TRƯỚC #1431 (871c1939^) tính trên đúng đầu vào này.
+  assert.equal(legacyRatingSig(base), "f6520255f452ecc1");
+  const old = { ...r1.out.ratings, sig: legacyRatingSig(base) };
+  const ctl = { ...base, first: { ...base.first, controller: { make: "Deep Sea", model: "DSE7320" } }, hsmtText: "Bộ điều khiển RS485" };
+  // Khoá mới có BĐK + HSMT khác khoá cũ, nhưng mức cũ vẫn dùng lại.
+  assert.notEqual(ratingSig(ctl), old.sig);
+  const p = stickyPlan(list, old, ratingSig(ctl), false, legacyRatingSig(ctl));
+  assert.equal(p.fresh.length, 0);
+  assert.equal(p.reused, true);
+  // Phần khác của khoá cũ đổi (động cơ hạng 1): vẫn xếp lại.
+  const eng = { ...ctl, first: { ...ctl.first, engine: { make: "Cummins", model: "6BT" } } };
+  assert.equal(stickyPlan(list, old, ratingSig(eng), false, legacyRatingSig(eng)).fresh.length, 8);
+  // Mức đã lưu bằng khoá mới (có BĐK): đổi BĐK thì xếp lại, khoá cũ không cứu được.
+  const saved = { ...r1.out.ratings, sig: ratingSig(ctl) };
+  const ctl2 = { ...ctl, first: { ...ctl.first, controller: { make: "Deep Sea", model: "DSE7420" } } };
+  assert.equal(stickyPlan(list, saved, ratingSig(ctl2), false, legacyRatingSig(ctl2)).fresh.length, 8);
+  assert.equal(stickyPlan(list, saved, ratingSig(ctl), false, legacyRatingSig(ctl)).fresh.length, 0);
+  // Buộc tay vẫn thắng.
+  assert.equal(stickyPlan(list, old, ratingSig(ctl), true, legacyRatingSig(ctl)).fresh.length, 8);
 });
 
 test("bp-sticky: gói câu trích không khớp không được lưu (lượt sau hỏi lại)", () => {
