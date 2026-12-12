@@ -94,6 +94,19 @@ test("doc chủ đầu tư ca âm: trống, sai mã (chi nhánh khớp contains)
   assert.doesNotMatch(JSON.stringify(r), /NGƯỜI GIẢ B/);
 });
 
+test("mã chủ đầu tư: chỉ gói máy phát của bidhist (theo đối tượng gói), gói mới trước, gói không mã bỏ", () => {
+  const bidhist = [
+    { bidName: "Mua sắm máy phát điện 100 kVA", investorCode: "0100000001", publicDate: "2025-01-01T00:00:00Z" },
+    { bidName: "Mua sắm điều hoà", investorCode: "0100000002", publicDate: "2026-01-01T00:00:00Z" },
+    { bidName: "Cung cấp tổ máy phát điện dự phòng", investorCode: "z000000003", publicDate: "2026-06-01T00:00:00Z" },
+    { bidName: "Mua sắm máy phát điện", investorCode: "", publicDate: "2026-07-01T00:00:00Z" },
+    null,
+  ];
+  const tenders = [{ bidName: "Mua máy phát điện", investorCode: "0100000004", publicDate: "2026-12-01T00:00:00Z" }, { bidName: "x", publicDate: "2026-12-02T00:00:00Z" }];
+  assert.deepEqual(P.investorCodesOf(bidhist, tenders), ["0100000004", "z000000003", "0100000001"]);
+  assert.deepEqual(P.investorCodesOf([], []), []);
+});
+
 test("lỗi giữ bản cũ: lỗi mạng không có bản mới; trang không còn thấy mã thì không đè bản có dữ liệu", () => {
   const old = { code: "0100000001", fullName: "Đơn vị giả", fetchedAt: "2026-01-01T00:00:00Z" };
   assert.equal(P.investorKeep(old, null), null); // lỗi mạng / timeout: không ghi

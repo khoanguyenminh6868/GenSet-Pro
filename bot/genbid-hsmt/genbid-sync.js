@@ -61,7 +61,7 @@ const {
   checkResult, comparedNothing, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
   ARCHIVE_LIMITS, archiveOrder, unreadList, ocrFailNote, unrarList, tarList, archiveRefusal, unrarFail, tarFail, isNulFile, pdfNeedsOcr, batchRows,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk, translationParts, syncTodo, hsmtTextId, newTextSet,
-  INVESTOR_LIST_URL, investorId, investorDoc, investorTargets, investorKeep, investorDue,
+  INVESTOR_LIST_URL, investorId, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
 } = require("./sync-pure.js");
 
 // ---------- web (Vercel) ----------
@@ -2484,10 +2484,7 @@ const INVESTOR_GAP_MS = 5000;
 class SiteStop extends Error {}
 async function investorCodes() {
   // Mã chủ đầu tư của mọi gói máy phát đã biết (bidhist + danh sách gói đang theo dõi), gói mới trước.
-  const list = [];
-  for (const d of await allDocs("bidhist")) { const x = d.data || {}; if (isGenset(x.bidName)) list.push([x.investorCode, x.publicDate || x.bidCloseDate || ""]); }
-  for (const t of ((await doc("feed", "current"))?.tenders || [])) list.push([t.investorCode, t.publicDate || ""]);
-  return list.filter(([c]) => c).sort((a, b) => String(b[1]).localeCompare(String(a[1]))).map(([c]) => c);
+  return investorCodesOf((await allDocs("bidhist")).map((d) => d.data), (await doc("feed", "current"))?.tenders || []);
 }
 async function investorOne(page, seen, code) {
   // seen: các phản hồi JSON trang đã tải từ lúc mở trang danh sách (listener trong runInvestors).

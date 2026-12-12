@@ -1377,6 +1377,14 @@ function investorTargets(codes, have, { now = Date.now(), refreshDays = 0, tried
   }
   return out;
 }
+// Mã chủ đầu tư của mọi gói máy phát (bidhist: isGenset nhận cả ĐỐI TƯỢNG gói) + gói của danh sách trang (feed; gói tìm được
+// lúc Sync hiện không mang investorCode), gói mới trước. Gói không ghi mã: không lấy được (tìm theo tên trả nhiều đơn vị).
+function investorCodesOf(bidhist, tenders) {
+  const list = [];
+  for (const x of bidhist || []) if (x && isGenset(x)) list.push([x.investorCode, x.publicDate || x.bidCloseDate || ""]);
+  for (const t of tenders || []) if (t) list.push([t.investorCode, t.publicDate || ""]);
+  return list.filter(([c]) => c).sort((a, b) => String(b[1]).localeCompare(String(a[1]))).map(([c]) => c);
+}
 // Bản mới thay bản cũ? Không: lượt làm mới mà trang không còn thấy mã (notFound) thì GIỮ bản cũ có dữ liệu (lỗi giữ bản cũ).
 const investorKeep = (old, fresh) => (!fresh || (fresh.notFound && old && !old.notFound) ? null : fresh);
 // Lịch (Khoa duyệt 12/12/2026): mỗi tháng một lượt, từ ngày làm việc đầu tháng (thứ Hai–Sáu theo giờ VN), SAU lượt Sync theo lịch
@@ -1404,7 +1412,7 @@ function investorDue({ now = Date.now(), offsetH = 7, slots = ["10:10", "14:10",
 }
 
 module.exports = {
-  INVESTOR_LIST_URL, investorId, officePhoneOf, officeWebOf, investorDoc, investorTargets, investorKeep, investorDue,
+  INVESTOR_LIST_URL, investorId, officePhoneOf, officeWebOf, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
   hsmtTextId, newTextSet, hsmtTextIds,
   ANALYSIS_FIELDS, unwrapAnalysis, analysisEmpty, missedAuto,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk,
