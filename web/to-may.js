@@ -284,22 +284,99 @@
       const make = kind && env.makeOf ? env.makeOf(kind, key) : "";
       return `<div class="tmval">${x.head ? `${esc(x.head)}: ` : ""}${val}${make ? ` <span class="muted small">(${esc(make)})</span>` : ""}${x.notes.length ? ` <span class="muted small">(${esc(x.notes.join("; "))})</span>` : ""}${srcHtml(x.src)}</div>`;
     };
-    const empty = [];
+    // Trường không có giá trị: tên trường + "Nguồn không ghi" ngay trong khối (PR 2 to-may-tach-dong-co: thấy được ngay, không gập).
+    let empty = 0;
     const secs = SECTIONS.map(([title, ids]) => {
       const dl = ids.map((fid) => {
         const xs = itemsOf(fid, fields[fid], env);
-        if (!xs.length) { empty.push(FIELD[fid].vi); return ""; }
+        // Cấu hình gom dòng không có mã động cơ (env.noEngine): ô động cơ ghi đúng lý do, không "nguồn không ghi".
+        if (!xs.length) { empty++; return emptyRow(fid, FIELD[fid].vi, "data-tmf", fid === "engine_model" && env.noEngine ? NO_ENGINE_TEXT : NO_VALUE); }
         return `<dt data-tmf="${fid}">${esc(FIELD[fid].vi)}</dt><dd data-tmf="${fid}">${xs.map((x) => line(fid, x)).join("")}</dd>`;
       }).join("");
-      return dl ? `<h4>${esc(title)}</h4><dl class="kv tmkv">${dl}</dl>` : "";
+      return `<h4>${esc(title)}</h4><dl class="kv tmkv">${dl}</dl>`;
     }).join("");
-    const none = empty.length ? `<details class="tmempty"><summary class="small muted">Trường chưa có giá trị (${empty.length}): để trống</summary><div class="small muted">${esc(empty.join(", "))}</div></details>` : "";
-    return secs + none;
+    return `<div class="small muted tmcount">${FIELDS.length - empty} / ${FIELDS.length} trường có giá trị; trường còn lại ghi "${NO_VALUE}".</div>` + secs;
   }
+  // Trường không có giá trị trong bản chuẩn: chữ cố định, không đoán lý do (nguồn không ghi hoặc bộ đọc chưa đọc được).
+  const NO_VALUE = "Nguồn không ghi";
+  const emptyRow = (fid, vi, attr = "data-tmf", text = NO_VALUE) => `<dt ${attr}="${fid}" class="tmnone">${esc(vi)}</dt><dd ${attr}="${fid}" class="tmnone"><span class="muted" title="Bản chuẩn không có giá trị cho trường này: nguồn không ghi, hoặc bộ đọc chưa đọc được">${esc(text)}</span></dd>`;
+
+  // ---------- Thông số chuẩn của động cơ / đầu phát / BĐK lắp kèm (PR 2 to-may-tach-dong-co, Khoa 12/12/2026) ----------
+  // Doc `engine:<khoá>` / `alternator:<khoá>` / `controller:<khoá>` của bản chuẩn (api/specstd.js ?part=&key=): số của MODEL bộ phận,
+  // gộp từ mọi NCC và tờ hãng, KHÔNG phải số NCC ghi cho tổ máy này; khối có tiêu đề riêng, không trộn với khối tổ máy.
+  // Bộ trường: BẢN SAO id / nhãn / đơn vị của suppliers/spec-fields.json `parts.<part>` (test so).
+  const PART_FIELDS = {
+    engine: [["brand", "Hãng động cơ"], ["model", "Model động cơ"], ["brand_country", "Thương hiệu ở đâu (nước, nhóm)"], ["made_in", "Nơi sản xuất (ghi ở dòng nguồn)"], ["power_kwm", "Công suất cơ"], ["power_hp", "Công suất (HP / PS)"], ["genset_power", "Công suất điện của tổ máy mà nguồn ghi cho động cơ"], ["cylinders", "Số xi lanh"], ["cyl_layout", "Bố trí xi lanh"], ["bore_stroke", "Đường kính × hành trình", "mm"], ["displacement", "Dung tích xi lanh", "L"], ["compression", "Tỷ số nén"], ["engine_type", "Kiểu động cơ (4 kỳ, diesel)"], ["aspiration", "Nạp khí"], ["charge_cooling", "Làm mát khí nạp"], ["governor", "Điều tốc"], ["fuel_system", "Hệ thống phun nhiên liệu"], ["cooling", "Làm mát động cơ"], ["starting", "Khởi động"], ["electrical_vdc", "Điện áp hệ thống điện", "VDC"], ["coolant_capacity", "Dung tích nước làm mát", "L"], ["oil_capacity", "Dung tích dầu bôi trơn", "L"], ["speed", "Tốc độ quay", "rpm"], ["emission", "Tiêu chuẩn khí thải"], ["exhaust_temp", "Nhiệt độ khí xả", "°C"], ["exhaust_flow", "Lưu lượng khí xả", "m³/min"], ["exhaust_back_pressure", "Áp suất ngược khí xả cho phép", "kPa"], ["intake_air_flow", "Lưu lượng khí nạp (khí cháy)", "m³/min"], ["cooling_air_flow", "Lưu lượng gió làm mát (két nước / quạt két)", "m³/min"], ["starter_power", "Công suất đề", "kW"], ["charging_current", "Dòng sạc ắc quy", "A"], ["ambient", "Nhiệt độ môi trường làm việc (điều kiện chuẩn nguồn ghi cho động cơ)"]],
+    alternator: [["brand", "Hãng đầu phát"], ["model", "Model đầu phát"], ["brand_country", "Thương hiệu ở đâu (nước, nhóm)"], ["made_in", "Nơi sản xuất"], ["ratings", "Thông số điện theo từng điện áp"], ["insulation", "Cấp cách điện"], ["winding_pitch", "Bước quấn dây"], ["wires", "Số đầu dây"], ["phases", "Số pha"], ["ip", "Cấp bảo vệ"], ["altitude", "Độ cao làm việc", "m"], ["ambient", "Nhiệt độ môi trường làm việc"], ["overspeed", "Tốc độ vượt", "rpm"], ["overload", "Khả năng quá tải của đầu phát"], ["air_flow", "Lưu lượng gió làm mát", "m3/s"], ["short_circuit", "Dòng ngắn mạch duy trì"], ["excitation", "Hệ kích từ"], ["brushless", "Không chổi than"], ["avr", "Loại AVR"], ["voltage_regulation", "Ổn định điện áp", "%"], ["voltage_adjust_range", "Dải chỉnh điện áp", "%"], ["thd_no_load", "THD không tải", "%"], ["thd_linear_load", "THD tải tuyến tính", "%"], ["tif", "TIF"], ["thf", "THF", "%"], ["poles", "Số cực"], ["bearing", "Ổ đỡ"], ["type", "Kiểu (không chổi than, tự kích)"], ["cooling", "Làm mát"], ["standards", "Tiêu chuẩn"]],
+    controller: [["brand", "Hãng bộ điều khiển"], ["model", "Model"], ["order_code", "Mã đặt hàng"], ["brand_country", "Thương hiệu ở đâu (nước, nhóm)"], ["made_in", "Nơi sản xuất"], ["kind", "Loại"], ["auto_start_stop", "Tự khởi động / dừng theo lưới"], ["mains_failure", "Phát hiện mất lưới (AMF)"], ["remote_start", "Khởi động từ xa"], ["scheduler", "Hẹn giờ chạy"], ["prot_earth_fault", "Bảo vệ chạm đất"], ["prot_reverse_power", "Bảo vệ công suất ngược"], ["prot_overcurrent", "Bảo vệ quá dòng"], ["prot_mains_decoupling", "Bảo vệ mất lưới khi hoà"], ["emergency_stop", "Dừng khẩn"], ["ecu_support", "Hỗ trợ động cơ điện tử (ECU, J1939)"], ["protections", "Danh mục bảo vệ chi tiết"], ["alarms", "Danh mục cảnh báo"], ["display", "Kiểu màn hình"], ["measure_voltage", "Dải đo điện áp", "V"], ["measure_frequency", "Dải đo tần số", "Hz"], ["measure_current", "Dải đo dòng điện", "A"], ["accuracy", "Độ chính xác đo"], ["usb", "USB"], ["rs232", "RS232"], ["rs485", "RS485"], ["ethernet", "Ethernet"], ["can", "CAN"], ["modbus_rtu", "Modbus RTU"], ["modbus_tcp", "Modbus TCP"], ["snmp", "SNMP"], ["remote_monitoring", "Giám sát từ xa"], ["cellular_sms", "4G / GSM / SMS"], ["event_log", "Nhật ký sự kiện (số sự kiện)"], ["data_logging", "Ghi dữ liệu"], ["plc", "PLC lập trình"], ["synchronising", "Hoà đồng bộ"], ["load_sharing", "Chia tải"], ["load_demand", "Chạy theo nhu cầu tải"], ["dead_bus", "Đóng thanh cái chết"], ["max_sets", "Số tổ máy hoà tối đa"], ["governor_avr_control", "Điều khiển governor / AVR"], ["languages", "Ngôn ngữ hiển thị"], ["dc_supply", "Nguồn DC", "V"], ["front_ip", "Cấp bảo vệ mặt trước"], ["operating_temp", "Nhiệt độ làm việc", "°C"], ["dimensions", "Kích thước", "mm"], ["io", "Số ngõ vào / ra"], ["ul", "Chứng nhận UL"]],
+  };
+  for (const p of Object.keys(PART_FIELDS)) PART_FIELDS[p] = PART_FIELDS[p].map(([id, vi, unit]) => ({ id, vi, ...(unit ? { unit } : {}) }));
+  const PART_VI = { engine: "động cơ", alternator: "đầu phát", controller: "bộ điều khiển" };
+  // Nhãn của giá trị enum (spec-fields.json `values`; self_excited có `labels` "Tự kích"); mã không có ở đây hiện nguyên văn.
+  const ENUM_VI = {
+    cyl_layout: { inline: "Thẳng hàng", V: "Chữ V" }, aspiration: { natural: "Hút khí tự nhiên", turbo: "Tăng áp", turbo_aftercooled: "Tăng áp, làm mát khí nạp" },
+    governor: { electronic: "Điện tử", mechanical: "Cơ khí", ecu: "ECU" }, excitation: { self_excited: "Tự kích", shunt: "Shunt", arep: "AREP", pmg: "PMG", aux_winding: "Cuộn phụ" },
+    kind: { manual_start: "Khởi động tay", auto_start: "Tự khởi động", amf: "Tự khởi động khi mất lưới (AMF)", sync: "Hoà đồng bộ", ats: "Chuyển nguồn (ATS)", bus_tie: "Liên lạc thanh cái", remote_display: "Màn hình từ xa" },
+  };
+  const IO_VI = { digital_in: "Vào số", digital_out: "Ra số", analogue_in: "Vào tương tự", analogue_out: "Ra tương tự" }; // = IO_KINDS của spec-std.js
+  const DUTY_VI = { continuous: "liên tục (continuous)", standby: "dự phòng (standby)", prime: "liên tục (prime)" };
+  const range2 = (v) => (Array.isArray(v) ? v.map(num).join(" / ") : v && typeof v === "object" && v.min != null && v.max != null ? `${num(v.min)}–${num(v.max)}` : num(v));
+  // Điều kiện / ghi chú thiếu chỉ có ở doc bộ phận (thêm vào CONDS / MISSING của khối tổ máy khi hiện).
+  const PART_COND = { hp: (v) => `nguồn ghi kèm ${num(v)} HP`, ratings: (v) => `các mức ${(Array.isArray(v) ? v : [v]).map((x) => RATING[x] || x).join(" / ")}`, exempt: (v) => (v ? "nguồn ghi miễn áp dụng" : ""), application: (v) => String(v) };
+  const PART_MISSING = { speed: "nguồn không ghi tốc độ", scale: "nguồn không ghi thang tiêu chuẩn", stroke: "nguồn không ghi hành trình", excitation: "nguồn không ghi hệ kích từ" };
+  // Một mục của doc bộ phận → { head, text, notes } (không đơn vị mặc định của trường: chỉ đơn vị của mục).
+  function partItem(part, fid, it, env = {}) {
+    const v = it.value, unit = it.unit ? ` ${it.unit}` : "", cond = { ...(it.cond || {}) };
+    let head = "", text, notes = [];
+    if (fid === "power_kwm" && v && typeof v === "object") {
+      const fig = v.kwm ?? v.figure;
+      head = v.rating ? RATING[v.rating] || v.rating : ""; delete cond.rating;
+      text = `${range2(fig)}${unit}`;
+      if (v.rpm != null && cond.rpm == null) notes.push(`${num(v.rpm)} v/p`);
+      if (v.figure != null && v.kwm == null) notes.push("nguồn không ghi kW hay HP");
+    } else if (fid === "power_hp" && v && typeof v === "object") {
+      head = v.rating ? RATING[v.rating] || v.rating : ""; delete cond.rating;
+      text = `${range2(v.hp)} HP`;
+      if (v.rpm != null && cond.rpm == null) notes.push(`${num(v.rpm)} v/p`);
+    } else if (fid === "ratings" && v && typeof v === "object") {
+      head = [v.voltage != null ? `${num(v.voltage)} V` : "", v.hz != null ? `${num(v.hz)} Hz` : "", v.phases != null ? `${num(v.phases)} pha` : ""].filter(Boolean).join(" · ");
+      text = [v.kva != null ? `${num(v.kva)} kVA` : "", v.kw != null ? `${num(v.kw)} kW` : ""].filter(Boolean).join(" / ") || "—";
+      notes = [v.duty ? DUTY_VI[v.duty] || v.duty : "", v.connection || "", v.insulation_rise ? `tăng nhiệt ${v.insulation_rise}` : "", v.efficiency_pct != null ? `hiệu suất ${num(v.efficiency_pct)}%` : "",
+        v.rpm != null ? `${num(v.rpm)} v/p` : "", v.winding ? `dây quấn ${v.winding}` : "", v.ambient_c != null ? `môi trường ${num(v.ambient_c)} °C` : ""].filter(Boolean);
+    } else if (fid === "emission" && Array.isArray(v)) {
+      text = v.map((x) => (x && typeof x === "object" ? [x.scale, x.level].filter((y) => y != null && y !== "").join(" ") : String(x))).join(", ");
+    } else if (fid === "io" && v && typeof v === "object") {
+      head = IO_VI[v.kind] || String(v.kind || ""); text = num(v.count);
+    } else if (fid === "made_in") {
+      text = v === "?" ? "Không rõ" : env.country ? env.country(v) : String(v);
+    } else if (ENUM_VI[fid] && typeof v === "string") {
+      text = ENUM_VI[fid][v] || v;
+    } else text = `${opText(cond)}${valueText(fid, v, env)}${unit}`;
+    const own = Object.keys(PART_COND).filter((k) => cond[k] != null).map((k) => PART_COND[k](cond[k])).filter(Boolean);
+    for (const k of Object.keys(PART_COND)) delete cond[k];
+    notes = [...notes, ...own, ...condText(cond), ...(it.missing || []).map((m) => MISSING[m] || PART_MISSING[m] || `thiếu: ${m}`),
+      ...(typeof it.suppliers === "number" && it.suppliers > 0 ? [`${it.suppliers} NCC ghi`] : []), ...(it.origin === "one-source" ? ["giá trị một nguồn internet, cần xác nhận"] : [])];
+    return { head, text, notes };
+  }
+  // Khối thông số chuẩn của MỘT bộ phận: mọi trường của bộ trường, trường trống ghi NO_VALUE. doc null = bản chuẩn không có model này.
+  function partHtml(part, doc, env = {}) {
+    const fields = doc?.fields || {};
+    const rows = PART_FIELDS[part].map((f) => {
+      const xs = (fields[f.id] || []).map((it) => partItem(part, f.id, it, env));
+      if (!xs.length) return emptyRow(f.id, f.vi, "data-tmp");
+      return `<dt data-tmp="${f.id}">${esc(f.vi)}</dt><dd data-tmp="${f.id}">${xs.map((x) => `<div class="tmval">${x.head ? `${esc(x.head)}: ` : ""}<b>${esc(x.text)}</b>${x.notes.length ? ` <span class="muted small">(${esc(x.notes.join("; "))})</span>` : ""}</div>`).join("")}</dd>`;
+    }).join("");
+    const n = PART_FIELDS[part].filter((f) => (fields[f.id] || []).length).length;
+    return `<div class="small muted tmcount">${n} / ${PART_FIELDS[part].length} trường có giá trị; trường còn lại ghi "${NO_VALUE}".</div><dl class="kv tmkv tmpart" data-tmpart="${part}">${rows}</dl>`;
+  }
+  // Tiêu đề khối: nói rõ đây là số của model bộ phận (mọi NCC + tờ hãng), không phải số NCC ghi cho tổ máy.
+  const partTitle = (part, model, make) => `Thông số ${PART_VI[part]} ${make ? `${make} ` : ""}${model}`;
+  const PART_NOTE = (part) => `Số của model ${PART_VI[part]} trong bản chuẩn, gộp từ mọi nhà cung cấp và tờ của hãng; không phải số nhà cung cấp ghi cho tổ máy này.`;
+  const partShownCount = (part, doc) => PART_FIELDS[part].reduce((a, f) => a + (doc?.fields?.[f.id] || []).length, 0);
   // Số giá trị bản chuẩn mà chi tiết vẽ (mỗi mục một dòng): suppliers/tab-to-may-so.mjs so với số mục của doc trên mọi model.
   const shownCount = (std) => FIELDS.reduce((a, f) => a + itemsOf(f.id, std?.fields?.[f.id]).length, 0);
 
-  const api = { FIELDS, SECTIONS, RATING, ENCLOSURE, ENC_NONE, MISSING, NO_ENGINE, NO_ENGINE_TEXT, joinKey, configsOf, indexOf, facetsOf, countsOf, countText, matches, sortRows, powerLines, listHtml, condText, valueText, itemsOf, detailHtml, shownCount, esc, num };
+  const api = { FIELDS, SECTIONS, RATING, ENCLOSURE, ENC_NONE, MISSING, NO_ENGINE, NO_ENGINE_TEXT, NO_VALUE, PART_FIELDS, PART_VI, partItem, partHtml, partTitle, PART_NOTE, partShownCount, joinKey, configsOf, indexOf, facetsOf, countsOf, countText, matches, sortRows, powerLines, listHtml, condText, valueText, itemsOf, detailHtml, shownCount, esc, num };
   root.GenbidToMay = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
 })(typeof window !== "undefined" ? window : globalThis);

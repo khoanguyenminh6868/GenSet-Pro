@@ -38,7 +38,8 @@ async function allShown(page, sid, key) {
   let n = 0;
   for (const f of TM.FIELDS) {
     const xs = TM.itemsOf(f.id, m.fields[f.id], { supName: (x) => x, country: (x) => x });
-    if (!xs.length) { await expect(page.locator(`dd[data-tmf="${f.id}"]`)).toHaveCount(0); continue; }
+    // Trường trống: tên trường + "Nguồn không ghi" thấy ngay (to-may-tach-dong-co PR 2).
+    if (!xs.length) { await expect(page.locator(`dd[data-tmf="${f.id}"]`)).toHaveText("Nguồn không ghi"); await expect(page.locator(`dd[data-tmf="${f.id}"]`)).toBeVisible(); continue; }
     const dd = page.locator(`dd[data-tmf="${f.id}"]`);
     await expect(dd.locator(".tmval")).toHaveCount(xs.length);
     const text = await dd.innerText();
@@ -76,7 +77,8 @@ test("tab Tổ máy: danh sách mọi NCC, lọc, chi tiết đủ thông số c
   expect(encText).not.toMatch(/Bản trần|Bản vỏ/);
   await expect(page.locator('dd[data-tmf="power"]')).toContainText("Liên tục (prime):");
   expect(await page.locator("#catBody .tmkv .tmsrc").count()).toBeGreaterThan(0);
-  await expect(page.locator("#catBody details.tmempty summary")).toContainText("Trường chưa có giá trị");
+  await expect(page.locator("#catBody .tmcount").first()).toContainText("trường có giá trị");
+  await expect(page.locator("#catBody details.tmempty")).toHaveCount(0);
   expect(await page.evaluate(() => window.__gb.specstdGenset)).toEqual([{ sid: "awt-aiweite", key: "AWTP379" }]);
   await shot(page, "tab-to-may-chi-tiet-may-tinh.png");
   // Không câu trích nguồn trên màn chi tiết (SHOW_SRC): chỉ số nguồn [n].
@@ -136,7 +138,7 @@ test.describe("bản chuẩn không dùng được", () => {
     await page.goto("/#to-may");
     await listReady(page);
     await openRow(page, "awt-aiweite", "AWTP379", false);
-    await expect(page.locator("#catBody .note")).toContainText("Nhà cung cấp này vừa sửa trên web, bản chuẩn chưa tính tới.");
+    await expect(page.locator("#catBody .note").first()).toContainText("Nhà cung cấp này vừa sửa trên web, bản chuẩn chưa tính tới.");
     await expect(page.locator("#catBody .tmkv")).toHaveCount(0);
     await expect(page.locator("#catBody .tmtable")).toContainText("AWT-P379");
   });
@@ -146,7 +148,7 @@ test.describe("bản chuẩn không dùng được", () => {
     await page.goto("/#to-may");
     await listReady(page);
     await openRow(page, "awt-aiweite", "AWTP379", false);
-    await expect(page.locator("#catBody .note")).toContainText("Không tải được bản chuẩn từ máy chủ (máy chủ trả 502)");
+    await expect(page.locator("#catBody .note").first()).toContainText("Không tải được bản chuẩn từ máy chủ (máy chủ trả 502)");
   });
 });
 

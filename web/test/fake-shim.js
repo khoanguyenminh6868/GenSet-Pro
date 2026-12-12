@@ -147,6 +147,15 @@
     const m = g[sid]?.[key];
     return m ? clone({ id: `genset:${sid}`, hash: "h", key, model: m.model ?? null, fields: m.fields || {}, via: "model" }) : null;
   };
+  // Một doc động cơ / đầu phát / BĐK (chi tiết tổ máy, api/specstd.js ?part=<part>&key=): patch.specstdPart = { "<part>:<khoá>": doc }
+  // (không có → null như API); "fail" = lỗi HTTP (patch.specstdFailStatus). Không đặt: null. Mọi lần gọi vào gb.specstdPart.
+  window.genbidSpecStdPart = async (part, key) => {
+    (gb.specstdPart ||= []).push({ part, key });
+    const g = patch.specstdPart;
+    if (g === "fail") { const status = patch.specstdFailStatus || 500; throw { message: `specstd ${part}: HTTP ${status}`, status }; }
+    const d = g?.[`${part}:${key}`];
+    return d ? clone(d) : null;
+  };
   // Dấu phiên bản (api/specstd.js ?meta=1 | head): patch.specstdMeta = object (hoặc null = chưa có dấu, "fail" = API lỗi).
   // Không đặt: dấu "done" khớp mọi NCC đang có trong DB giả và mã đọc mặc định (một tệp, cùng băm ở hai phía).
   // patch.readers = { tệp: hash } cho genbidReaderHashes ("fail" = lỗi, null = không đưa được mã đọc → trang coi là lệch);

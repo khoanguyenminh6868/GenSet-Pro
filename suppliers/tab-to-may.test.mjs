@@ -77,5 +77,9 @@ test("chữ trên màn: mức công suất, bản trần / vỏ, thiếu đơn v
   const bad = TM.detailHtml({ sid: "a" }, { fields: { weight: [{ value: 3300, unit: "kg", src: { n: 7 } }] } }, { srcUrl: () => "javascript:alert(1)" });
   assert.match(bad, /Nguồn \[7\]/);
   assert.doesNotMatch(bad, /javascript:|href="[^#]/);
-  assert.match(html, /Trường chưa có giá trị \(34\): để trống/);
+  // Trường trống (to-may-tach-dong-co PR 2): tên trường + "Nguồn không ghi" ngay trong khối, không gập.
+  assert.match(html, /1 \/ 35 trường có giá trị/);
+  assert.equal((html.match(/>Nguồn không ghi</g) || []).length, 34);
+  assert.match(html, /<dt data-tmf="noise" class="tmnone">Độ ồn<\/dt><dd data-tmf="noise" class="tmnone">/);
+  assert.doesNotMatch(html, /<details/);
 });
