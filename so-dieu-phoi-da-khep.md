@@ -490,3 +490,4 @@ Phiên đang chạy khác:
 - 12/12/2026: SQL R024 (#1443, ghi docs theo vai trò) Khoa đã áp lên Supabase.
 - 12/12/2026: #1513 Kachai SPI/U24M vỏ 1000 kg, himoinsa-china gió két, MERGED 4cfcee64 (nghiem-thu/kachai-gio-ket.md).
 - 12/12/2026: #1494 OCR Keypower chốt kiểm C1 / C2 / G1b, MERGED fae41787 (nghiem-thu/soat-1494-lan-3.md).
+- 12/12/2026: #1501 thông tin đơn vị chủ đầu tư (muasamcong), MERGED daf090a0 (nghiem-thu/soat-1501-1497-lan-3.md).
