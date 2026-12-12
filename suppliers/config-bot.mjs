@@ -7015,6 +7015,7 @@ export function syncCheck(sync, fam, makers = [], models = {}) {
 // hãng đó không: không tính NCC là xưởng lắp ráp ("cần xác nhận"). → { off, why[] }: off = không đạt câu nào đó; dòng
 // `off` xếp sau mọi dòng khác (như máy 60 Hz), KHÔNG bị loại, nên danh sách không rỗng khi không dòng nào đạt.
 export function syncRowVerdict(sync, oem, { e, a = null, s = null, ctl = [], altAsk = false } = {}) {
+  if (!sync?.parts?.length) sync = null;
   if (!sync && !oem) return { off: false, why: [] };
   const brands = [...new Set((ctl || []).map((c) => c.brand).filter(Boolean))];
   const fam = {
