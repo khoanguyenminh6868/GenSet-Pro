@@ -120,13 +120,14 @@ test("ca âm: keliang n116 WT-C1400 chỉ một kích thước (ô kia \"40HQ\")
   assert.deepEqual(builds(p, "dims"), ["open=4550*2100*2320"]);
 });
 
-test("ca âm: ô ghép kích thước / khối lượng (xinhengxin \"2300x850x1300/1300\") và tiêu đề phủ hai ô (shunfeng) không đọc, không tách", () => {
+test("ô ghép kích thước / khối lượng (xinhengxin \"2300x850x1300/1300\") và tiêu đề phủ hai ô (shunfeng): lượt đọc thường + lượt hai KHÔNG đọc; chỉ danh sách tường minh ENC_LAYOUTS đọc (vo-giam-thanh PR 2, Khoa 12/12/2026; suppliers/vo-giam-thanh-bo-cuc.test.mjs)", () => {
   const x = recs("xinhengxin-fujian").filter((o) => String(o.line || "").startsWith("| XHX-C100 | 100/125 |"));
   assert.ok(x.length);
-  for (const o of x) { assert.equal(o.encSpecs, undefined); assert.deepEqual(builds(o, "weight"), []); }
+  // specs giữ rỗng; mọi giá trị thêm có nhãn của danh sách (cột "Open type /weight" / "Soundproof type /weight" + đơn vị "mm /kg").
+  for (const o of x) { assert.deepEqual(o.specs.filter((y) => y.key === "weight" || y.key === "dims"), []); assert.ok((o.encSpecs || []).every((y) => /type \/weight \(mm ?\/ ?kg\)/.test(y.label))); }
   const s = recs("shunfeng-changzhou").filter((o) => String(o.line || "").startsWith("| SC-100 | 6BTA5.9-G |"));
   assert.ok(s.length);
-  for (const o of s) { assert.deepEqual(builds(o, "weight"), []); assert.deepEqual(builds(o, "dims"), []); }
+  for (const o of s) { assert.deepEqual(o.specs.filter((y) => y.key === "weight" || y.key === "dims"), []); assert.ok((o.encSpecs || []).every((y) => /机组尺寸/.test(y.label))); }
 });
 
 test("ca âm: tiêu đề nêu bản ở bảng không có hai cột cùng trường → không gắn bản (mamo \"OPEN | SOUNDPROOF | TRAILER\" là ô đánh dấu)", () => {
