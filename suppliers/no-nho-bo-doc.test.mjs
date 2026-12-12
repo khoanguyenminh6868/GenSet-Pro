@@ -5,6 +5,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { checkValue } from "./spec-value-check.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 for (const f of ["catalog.js", "conversions.js", "spec-norm.js", "to-may.js"]) await import(pathToFileURL(path.join(ROOT, "..", "web", f)).href);
@@ -54,4 +55,13 @@ test("2. mã đầu phát không còn ở vai động cơ (ROLE_FIX_ROWS): ô đ
   assert.deepEqual(sr, ["alternator:TAL-A44-K", "engine:P086TI-1"]);
   // Bảng không trong danh sách: giữ y như cũ (agestar n104 đọc đúng vai từ trước).
   assert.ok(roles("agestar", 104, "GC-150(S)").includes("engine:6BTAA5.9-G2"));
+});
+
+test("4. alternator.air_flow: scfm có dải riêng theo đơn vị, không quy đổi", () => {
+  assert.deepEqual(checkValue("alternator", "air_flow", { value: 2839, unit: "scfm" }), []);
+  assert.deepEqual(checkValue("alternator", "air_flow", { value: 267, unit: "scfm" }), []);
+  assert.deepEqual(checkValue("alternator", "air_flow", { value: 5, unit: "scfm" }).map((x) => x.rule), ["ngoai-dai"]);
+  assert.deepEqual(checkValue("alternator", "air_flow", { value: 0.5, unit: "m3/s" }), []);
+  assert.deepEqual(checkValue("alternator", "air_flow", { value: 2839, unit: "m3/s" }).map((x) => x.rule), ["ngoai-dai"], "dải m3/s giữ nguyên");
+  assert.deepEqual(checkValue("alternator", "air_flow", { value: 2, unit: "L/s" }).map((x) => x.rule), ["don-vi"]);
 });
