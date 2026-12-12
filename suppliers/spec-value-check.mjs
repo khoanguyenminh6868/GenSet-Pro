@@ -68,10 +68,14 @@ const inRange = (x, [a, b]) => x >= a && x <= b;
 const BROKEN = /\[object Object\]/;
 function checkNumber(rule, it, out) {
   const xs = numsOf(it.value);
-  if (it.unit && rule.units && !rule.units.includes(it.unit)) out("don-vi", `đơn vị ${it.unit}, trường nhận ${rule.units.join(", ")}`);
+  // byUnit (no-nho-bo-doc 12/12/2026): a range of its own for a unit the field takes as written, not converted (scfm of alternator.air_flow).
+  const own = rule.byUnit && it.unit && Object.hasOwn(rule.byUnit, it.unit) ? rule.byUnit[it.unit] : null;
+  const units = rule.units && rule.byUnit ? [...new Set([...rule.units, ...Object.keys(rule.byUnit)])] : rule.units;
+  if (it.unit && units && !units.includes(it.unit)) out("don-vi", `đơn vị ${it.unit}, trường nhận ${units.join(", ")}`);
   if (!xs.length) { out("khong-phai-so", "giá trị không có số"); return; }
   if (rule.set) for (const x of xs) if (!rule.set.includes(x)) out("ngoai-dai", `${x} ngoài {${rule.set.join(", ")}}`);
-  if (rule.range) for (const x of xs) if (!inRange(x, rule.range)) out("ngoai-dai", `${x} ngoài ${rule.range.join("-")}`);
+  const range = own || rule.range;
+  if (range) for (const x of xs) if (!inRange(x, range)) out("ngoai-dai", `${x} ngoài ${range.join("-")}${own ? " " + it.unit : ""}`);
   if (rule.int) for (const x of xs) if (!Number.isInteger(x)) out("khong-nguyen", `${x} không nguyên`);
 }
 function checkFuel(rule, it, kws, nonDiesel, out) {

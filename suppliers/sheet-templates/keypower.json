@@ -47,7 +47,7 @@
   "tank": { "base": "L", "units": { "": 1 }, "cols": [{ "n": 24, "kw": [5.5, 360], "v": [50, 780], "b": 0.51, "lo": 8.85, "hi": 48.5 }, { "n": 26, "kw": [5.5, 360], "v": [50, 780], "b": 0.59, "lo": 6.88, "hi": 39.7 }] },
   "weight": { "base": "kg", "units": { "": 1 }, "cols": [{ "n": 27, "kw": [5.5, 1825], "v": [130, 14000], "b": 0.57, "lo": 18.9, "hi": 392 }, { "n": 28, "kw": [5.5, 1825], "v": [450, 23900], "b": 0.57, "lo": 65.3, "hi": 618 }] }
  },
- "gateNote": "Mốc của chốt kiểm giai đoạn 2 (ocr-sheets-gate.mjs), sinh 12/12/2026 bằng `ocr-sheets-gate.mjs --baseline <48 mã>` trên kết quả --rejudge của 48 tờ với luật sau soát #1494: sheets = tờ của mốc (không chốt lại); groups = [ô đọc được, ô tờ CÓ in giá trị] theo trường × nhóm công suất PRP (le50 ≤ 50 kW, 50-300, gt300 > 300 kW) trên 47 tờ được nhận (ô không in: hàng không có trên tờ, hoặc tờ ghi TBD / TBA / N/A / NA); core = khoá có nhãn trên mọi tờ; knownLabels = nhãn lạ đã gặp (hàng tờ có mà khung không đọc); makes / shapes = hãng / mẫu tờ đã có.",
+ "gateNote": "Mốc của chốt kiểm giai đoạn 2 (ocr-sheets-gate.mjs), sinh 12/12/2026 bằng `ocr-sheets-gate.mjs --baseline <48 mã>` trên kết quả --rejudge của 48 tờ với luật sau soát #1494: sheets = tờ của mốc (không chốt lại); groups = [ô đọc được, ô tờ CÓ in giá trị] theo trường × nhóm công suất PRP (le50 ≤ 50 kW, 50-300, gt300 > 300 kW) trên 47 tờ được nhận (ô không in: hàng không có trên tờ, hoặc tờ ghi TBD / TBA / N/A / NA); core = khoá có nhãn trên mọi tờ; knownLabels = nhãn lạ đã gặp (hàng tờ có mà khung không đọc); makes / shapes = hãng / mẫu tờ đã có. knownLabels thêm tay `coolantcapacityengine`, `exhaustgastemperature` (điều phối 12/12/2026, lượt 4 giai đoạn 2: hàng thật của mẫu tờ mới p547 / p68, khung CHƯA đọc nên bỏ qua, không sinh số; thêm hai hàng vào khung là việc sau).",
  "gate": {
   "sheets": ["p451","p629","p43","p549","p196","p829","p861","p824","p492","p1000","p310","p762","p257","p707","p390","p803","p307","p756","p330","p106","p556","p171","p974","p349","p789","p133","p587","p206","p696","p268","p721","p1074","p1144","p8","p81","p149","p249","p259","p333","p385","p392","p482","p554","p582","p703","p802","p996","p1092"],
   "groups": {
@@ -115,7 +115,7 @@
    "ip": {"50-300":[0,11,11,11],"gt300":[0,14,14,14],"le50":[0,22,22,22]}
   },
   "core": ["model","power","rpm","volt","hz","phase","pf","fuel","battAh","battN","auxV","type","length","width","height","weight","tank","engineMake","engine","cyl","layout","cycle","bore","disp","compr","coolOpen","coolSilent","oil","speedStab","start","fuelEsp","fuel100","fuel75","fuel50","excit","altPf","vadj","vreg","insul","ip"],
-  "knownLabels": ["enginewaterflow","generatorspecifications","governortype"],
+  "knownLabels": ["coolantcapacityengine","enginewaterflow","exhaustgastemperature","generatorspecifications","governortype"],
   "makes": ["BAUDOUIN","CUMMINS","DEUTZ","FAWDE","HYUNDAI","ISUZU","KOHLER","KUBOTA","MITSUBISHI","MTU","PERKINS","SCANIA","SDEC","VOLVO","WEICHAI","YANMAR","YUCHAI"],
   "shapes": [
    "altPf,ambLimit,asp,auxV,battAh,battN,bore,chargeA,compr,coolDesign,coolOpen,coolSilent,coolSysAir,coolantPlain,coolantRatio,cycle,cyl,disp,engPrime,engStandby,engine,engineMake,excit,fanKw,fuel,fuel100,fuel50,fuel75,fuelEsp,fuelSys,height,hz,insul,ip,layout,length,model,oil,pf,phase,power,rpm,speedStab,start,tank,type,vadj,volt,vreg,weight,width",

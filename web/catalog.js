@@ -1090,7 +1090,7 @@
     const twoCol = lines0.some((l) => /^(engine|alternator|controller)\s*[-–]\s*[a-z]/i.test(cellsOf(l)[0] || ""));
     // GFE datasheets head the sheet with "| Engine | Alternator", then "| Cummins | Stamford | GFE2200CSC" (makes and
     // the genset model) and "| QSK50-G17 | S7L1D-G41" (models): stack counts the lines read after that heading.
-    let stack = 0, engBlock = false;
+    let stack = 0, engBlock = false, engLead = false;
     // The cells of the last line of fuel units ("| Rating | gr/kWh | L/hr"): the unit of each column of the fuel lines below.
     let fuelUnits = null, pendBS = null;
     // Models running across line up at the right: a row with a second label cell ("| Engine | Engine Model | LPG210 |
@@ -1264,7 +1264,7 @@
       // longkai): the heading starts the part, the rest is read as a line. Without it the engine's "Model" below was
       // read under "Alternator" (rà soát 18/11/2026: 136 engines read as alternators).
       const lead = c.length >= 3 && c[0].match(/^(engine|alternator)\s*[-–]\s*[a-z][a-z ]*$/i);
-      if (lead) { part = lead[1].toLowerCase(); splitHead = false; c = c.slice(1); }
+      if (lead) { part = lead[1].toLowerCase(); splitHead = false; c = c.slice(1); if (part === "engine") engLead = true; }
       // "| 发动机 | 参" / "| 发动机 | 参 数 DIESEL ENGINE SPECIFICATION" (shanhua n1024 / n1028; L1-B8, 24/11/2026): the heading
       // "发动机参数" split by the PDF into two cells, the second starting with "参" (of 参数, parameters). Read as the heading it is.
       const split = c.length === 2 && /^参/.test(c[1]) && /^(发动机|柴油机|发电机|电球)$/.test(c[0]);
@@ -1404,7 +1404,7 @@
         const cylValves = sk === "cyl" && /cylinders?\s*\/\s*valves/i.test(label);
         // Phases under "Alternator": the alternator's (`altPhase`) AND, as before this key, the set's `phase` (partKey).
         for (const k of sk === "altPhase" ? ["phase", "altPhase"] : [sk])
-          svAt.forEach(([j, v]) => { const val = specVal(v); if (val && (specFits(k, val) || (cylValves && /^\d{1,2}\s*\/\s*\d{1,3}$/.test(val)))) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === k && dupKey(k, x.label) === dupKey(k, label) && (!MULTI.has(k) || x.value === val))) col.specs.push({ key: k, label, value: val, ...(k === "elecv" && c.slice(1).some((x) => /^v\s*dc$/i.test(x)) ? { unitCell: "VDC" } : {}), ...(nUnit.length === 1 ? { unitCell: nUnit[0] } : {}) }); } });
+          svAt.forEach(([j, v]) => { const val = specVal(v); if (val && (specFits(k, val) || (cylValves && /^\d{1,2}\s*\/\s*\d{1,3}$/.test(val)))) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === k && dupKey(k, x.label) === dupKey(k, label) && (!MULTI.has(k) || x.value === val) && !x.engPrime)) col.specs.push({ key: k, label, value: val, ...(k === "elecv" && c.slice(1).some((x) => /^v\s*dc$/i.test(x)) ? { unitCell: "VDC" } : {}), ...(nUnit.length === 1 ? { unitCell: nUnit[0] } : {}) }); } });
         // "| 缸数-缸径x行程(mm) | 4-95×115 | 4-105×127" (comboSpecs): each column's cell that did not fit the bore.
         if (sk === "bore") svAt.forEach(([j, v]) => { const val = specVal(v), cb = val && !specFits("bore", val) && comboSpecs(label, v); if (cb) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === "bore")) col.specs.push(cb); } });
         // A bore line (boreStroke): its figures wait for a stroke line right under it. Only when each column tookthis line's figure.
@@ -1427,19 +1427,35 @@
       else if (ALT_LBL.test(L) && !/power|output|efficien|insulat|protect|voltage|regulat|excit|bearing|winding|pitch|temp|speed|frequency|cool/i.test(L)) valsAt.forEach(([j, v]) => /\d/.test(v) && put(j, "alternator", v)); // a model has a digit: "| Alternator | Control system" is two headings
       // "Starting power: 1,4 kW" is the starter motor's, a heater's or a charger's power is its own: not the genset's.
       else if (OUT_LINE(L)) {
-        const kind = PRIME_RATE.test(L) ? "prime" : STANDBY.test(L) ? "standby" : "rated";
+        const kind = PRIME_RATE.test(L) ? "prime" : STANDBY.test(L) ? "standby" : "rated", kind0 = kind;
         // "Maximum Power (kw) | 24.5 | 24.2" inside the engine's block ("| Diesel Engine | Model | 404D-22 | 404D-24G3" opens it, gtl-power n105) is the ENGINE's power:
         // the label has no "engine" in it and the part heading is the first cell of a line, not a heading line of its own (so `part` stays empty).
         // "Max power(with fan) | Kw | 575" (longkai-power n1101 / 1145 / 1149 / 1159, two interleaved columns of alternator and engine) is the engine's
         // gross power with its fan (575 against a set's 572 kW standby): kept as the engine's power spec, never as the set's.
         if (kind === "standby" && /max(imum)?\s*power\s*\(\s*with\s*fan/i.test(L) && !STANDBY_NAMED.test(L)) { note("công suất tối đa (with fan) là của động cơ, không là công suất tổ máy", l); continue; }
         if (kind === "standby" && MAX_POWER.test(L) && !STANDBY_NAMED.test(L) && engBlock) { note("công suất tối đa ghi dưới dòng động cơ, không là công suất tổ máy", l); continue; }
+        // no-nho-bo-doc (12/12/2026): on a flattened two-column sheet (longkai "| Engine-SDEC | Power factor | 0.8" opens the engine's
+        // column) the set writes its ratings "| Rated prime power | kva | 113" and the engine "| Prime power | KW | 96": a line of exactly
+        // that label with a "KW" unit cell after an "Engine-…" heading is the ENGINE's prime power, never the set's (the merge rule let
+        // 184 kW through for a 225 kVA / 180 kW set, and 200 kW for a 200 kVA one). Read as the engine's power spec, the unit cell kept.
+        // Same for "| Rated net power(with fan) | Kw | 358" of these sheets (the engine's column, n1089 QSNT-G3: read as the set's `rated`
+        // 358 kW beside its 400 kVA prime, it then made the engine's 320 kW look absurd to row-flags).
+        const netFan = /^rated\s*net\s*power\s*\(\s*with\s*fan\s*\)$/.test(bare);
+        if (twoCol && engLead && ((kind === "prime" && /^prime\s*power$/.test(bare)) || (kind === "rated" && netFan)) && /^kw$/i.test(unitCell || "")) {
+          valsAt.forEach(([j, v]) => { if (/^\d+(\.\d+)?$/.test(String(v).trim())) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === "engPower" && x.label === label)) col.specs.push({ key: "engPower", label, value: String(v).trim(), unitCell, engPrime: true }); } });
+          // (`engPrime`: the sheet's own "Max power(with fan) | Kw | 1007" below is a second engine power, kept beside it, as before)
+          note(netFan ? "công suất \"Rated net power(with fan) | Kw\" của tờ hai cột (sau tiêu đề Engine-) là của động cơ, không là công suất tổ máy" : "công suất \"Prime power | KW\" dưới tiêu đề Engine- của tờ hai cột là của động cơ, không là công suất tổ máy", l); continue;
+        }
         if (kind === "rated" && listedOut.has(L.trim())) { note("dòng công suất không ghi mức lặp lại với số khác (danh sách máy khác)", l); continue; }
         // An output in kW only, one figure, under the engine's heading recognised from a heading split in two cells ("常用功率 Base
         // Output Power (kW) | 240" under "| 发动机 | 参", shanhua; L1-B8) is the engine's, not the set's. Only after such a heading:
         // two-column PDFs set "Engine" before lines of the set ("| Stand by Power | 22KVA/18KW", aosif), so a plain heading is no sign.
         if (part === "engine" && splitHead && /\bkw\b/i.test(L) && !/kva/i.test(L + " " + vals.join(" ")) && vals.length === 1 && /^\d+(\.\d+)?$/.test(vals[0])) { note("công suất kW ghi dưới mục động cơ, không là công suất tổ máy", l); continue; }
-        valsAt.forEach(([j, v]) => {
+        valsAt.forEach(([j, v0]) => {
+          // "182 kW (Standby)" (koten bảng gộp cào lại, cột 60 Hz dưới "| Rated power | 182 kW | 182 kW (Standby)"; soát #1524 điểm 2):
+          // the cell names its own rating in brackets after a figure + unit; that rating is the cell's (no-nho-bo-doc 12/12/2026).
+          const own = String(v0).match(/^(\d+(?:[.,]\d+)?\s*(?:kva|kw))\s*\(\s*(standby|prime)\s*\)$/i);
+          const v = own ? own[1] : v0, kind = own ? own[2].toLowerCase() : kind0;
           const both = String(v).match(/(\d+(?:[.,]\d+)?)\s*(kva|kw)\s*[/／]\s*(\d+(?:[.,]\d+)?)\s*(kva|kw)/i);
           if (both) {
             const a = fnum(both[1]), b = fnum(both[3]); if (!(a > 0) || !(b > 0)) return;
@@ -2727,6 +2743,19 @@
         if (orEng) { note(t, ti, ri, "một ô ghi hai mã", cells[orEng.engCell]); ai = ei; ei = -1; }
         const bareEng = BARE_ENGINE_CELLS.find((x) => x.supplierId === s.id && x.n.includes(+t.n) && headerText.includes(x.header) && x.code.test(String(cells[x.engCell] ?? "").trim()) && ei === x.altCell && ai < 0);
         if (bareEng) { ai = ei; ei = bareEng.engCell; }
+        // ROLE_FIX_ROWS (no-nho-bo-doc, 12/12/2026): listed tables whose row put the alternator's code in the engine's role.
+        const roleFix = ROLE_FIX_ROWS.find((x) => x.supplierId === s.id && x.n.includes(+t.n) && headerText.includes(x.header));
+        // (a row that already has its alternator, long-gen "SP344CC | WHI224G | TAL-A44-C": the second alternator column is not read, as on the other rows)
+        if (roleFix?.noEngine && ei >= 0 && cells.some((c) => roleFix.noEngine.test(c.trim()))) { note(t, ti, ri, "ô động cơ không là mã (chữ vỡ / hãng kèm mã): mã kế bên là đầu phát, không dựng bản ghi động cơ", `${cells.find((c) => roleFix.noEngine.test(c.trim()))} | ${cells[ei]}`); if (ai < 0) ai = ei; ei = -1; }
+        const isDoosan = (i) => i >= 0 && (DOOSAN_P.test(cells[i].trim()) || DOOSAN_P_ODD.test(cells[i].trim()) || !!roleFix?.doosan?.test(cells[i].trim()));
+        // The alternator is then the first alternator-shaped code after the engine (the column the table's "DP…" rows read: TAL-… of long-gen,
+        // Stamford of kachai / sr-genset), else the code that had been taken as the engine (jet-power "JET274F/128KW").
+        if (roleFix?.doosanSwap && isDoosan(ai) && (ei < 0 || !isDoosan(ei))) {
+          note(t, ti, ri, "mã Doosan ở cột động cơ (bảng trong ROLE_FIX_ROWS): là động cơ, mã kia là đầu phát", `${cells[ai]} | ${ei >= 0 ? cells[ei] : ""}`);
+          const e2 = ai, a2 = codes.find((i) => i > e2 && i !== gi && ALT_CODE.test(cells[i]));
+          const was = ei;
+          ei = e2; ai = a2 ?? (was >= 0 ? was : -1);
+        }
         // A table whose header lines were put back (HEADER_LINES): the engine and the alternator are the cells its entry names
         // (under "Engine Model" / "Alternator Model" of the source), and only when the cell is a code: a typo'd output cell
         // ("| KDGC220SL | 275 | 220SL | 250 |", camda n137) is never taken as the engine.
@@ -3711,6 +3740,30 @@
   // An explicit list: tecnogen and green-power still give no record for "2 x …" cells (their own tests say so).
   const TWIN_ENGINE_SUPPLIERS = ["baifa-power"];
   const OR_ENGINE_CELLS = [{ supplierId: "xingguang-jiangsu", n: [108], engCell: 2, altCell: 3, code: /^[A-Z\d]+或[A-Z\d]+$/, header: "柴油机型号Motor Type", why: "điều phối 21/11/2026" }];
+  // Rows whose alternator code was read as the engine (no-nho-bo-doc, brief điều phối 12/12/2026 mục 2; soát #1453: engine_model of the set
+  // doc held an alternator's model). An explicit list of tables (supplier + n + a header text), not a rule:
+  // - `noEngine`: the row's engine cell is no code (OCR "WP6D l 32E200", "R6 l 05AZLDS1", "NT AA855-G7 A"; "SP344CC" that isCode leaves
+  //   as a "<figure>CC" displacement; a brand written in front "SDEC & 6ETAA12.8-G310"; uleengen "12平方米33cd748e200"), so the alternator
+  //   code next to it was taken: the row gets NO engine record (the cell is not read as an engine either: thà thiếu), the code is the alternator.
+  // - `doosanSwap`: a Doosan "P086TI" / "P126TI-II" / "P158LE" of the Doosan engine column (shaped like a Stamford P-frame) was taken as the
+  //   alternator and the alternator ("WHI274G", "JET274F/128KW", "K274I") as the engine: the two are swapped.
+  const ROLE_FIX_ROWS = [
+    { supplierId: "agestar", n: [101, 102, 103, 107, 110, 118, 121], header: "400-230V | General specifications", noEngine: /^(WP6D l 32E200|4DX2 l -53D-HMS20W|R6 l 05AZLDS1|NT AA855-G7 A)$/ },
+    { supplierId: "aj-power", n: [102], header: "Engine Model | Alternator Model", noEngine: /^SP344CC$/ },
+    { supplierId: "long-gen", n: [108], header: "Doosan | Longen | TAL", noEngine: /^SP344CC$/, doosanSwap: true },
+    { supplierId: "rcg-power", n: [108, 112], header: "Prime Power | Standby Power | Engine | Alternator", noEngine: /^(SDEC & 6ETAA12\.8-G310|Baudouin & 4M12G4D3\/5)$/ },
+    { supplierId: "uleengen", n: [115], header: "柴油发动机 | 交流发电机", noEngine: /^12平方米33cd(748|968)e200$/ },
+    { supplierId: "jet-power", n: [126], header: "DOOSAN Diesel Engine", doosanSwap: true },
+    { supplierId: "kachai-hangzhou", n: [2004], header: "KACHAI | Stamford", doosanSwap: true },
+    // The two below were hidden while the three tables above read the same codes as alternators (spec-diff counts a code read in the other
+    // role by ≥ 3 suppliers and by none in this one): sr-genset n2010 (Leroy Somer | SRGENSET | Stamford columns), sanq n105 / n110 (the
+    // Doosan column 斗山 writes "P126T I" / "P126T I-II" with a space: the cell as written, its key P126TI / P126TIII as every other supplier's).
+    { supplierId: "sr-genset", n: [2010], header: "Leroy Somer | SRGENSET | Stamford", doosanSwap: true },
+    { supplierId: "sanq-power", n: [105], header: "发动机型号 | 电机型号", doosanSwap: true, doosan: /^P126T I(?:-II)?$/ },
+    { supplierId: "sanq-power", n: [110], header: "Engine Model | Alternator Model", doosanSwap: true, doosan: /^P126T I(?:-II)?$/ },
+    // rise-power n120 RDL140 "P086TⅠ-1" (Roman numeral Ⅰ, the other rows of the table write "P086TI-1"): read as written.
+    { supplierId: "rise-power", n: [120], header: "Engine Model | Alternator Model | Dimension | Weight", doosanSwap: true, doosan: /^P086TⅠ-1$/ },
+  ];
   // "YD4KD(YD485D)" of comappower n113 / yanan-power n111 (S6-5, điều phối 21/11/2026; 4 rows, tables with no alternator column): the
   // pages do not say what the bracket means. Same rule as TWO_CODE_CELLS above (kept apart from its declaration on purpose).
   TWO_CODE_CELLS.push(

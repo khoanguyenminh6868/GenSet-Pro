@@ -74,8 +74,10 @@ async function crawlSite(rec, site) {
   const bare = (u) => u.replace(/\/$/, ""), saved = new Set(own.filter(isCrawled).map((s) => bare(s.url)));
   let fetched = 0;
   while (queue.length && fetched < MAX && pages.filter((p) => !saved.has(bare(p.url))).length < 6) {
-    const u = queue.shift().replace(/\/$/, "");
-    if (seen.has(u)) continue; seen.add(u);
+    // Asked as written, "/" at the end kept (trinh-cao-dia-chi: "/300z1000" is a 404 where "/300z1000/" is the page);
+    // `seen` compares without it.
+    const u = queue.shift();
+    if (seen.has(bare(u))) continue; seen.add(bare(u));
     let page; try { page = await get(u); fetched++; } catch { continue; }
     const text = htmlToText(page.html);
     const hits = text.split("\n").flatMap((l) => CAT.controllersIn(l)).filter((c) => c.model);
