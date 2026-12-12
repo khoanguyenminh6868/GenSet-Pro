@@ -79,7 +79,9 @@
   })();
 
   // ---------- sign-in screen ----------
-  function gate(kind, email) {
+  async function gate(kind, email) {
+    // This file runs from <head>: the session check can finish before the page has a <body> to put the screen in.
+    if (!document.body) await new Promise((r) => document.addEventListener("DOMContentLoaded", r, { once: true }));
     const el = document.createElement("div");
     el.id = "authGate";
     el.innerHTML = `<style>#authGate{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:var(--bg,#0e1116);padding:16px}
