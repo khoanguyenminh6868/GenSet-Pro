@@ -1,70 +1,98 @@
-# Màn Chủ đầu tư — nghiệm thu (12/12/2026)
+# Màn Chủ đầu tư — nghiệm thu (12/12/2026, cập nhật sau soát #1488)
 
-**Kết luận:** đã làm màn Chủ đầu tư riêng, ngang hàng màn Nhà thầu. PR nháp **#1488**, nhánh `claude/man-chu-dau-tu`, commit đầu nhánh `333434f`, chưa merge.
-- Mã màn ở `web/investor.js`. `index.html` chỉ sửa phần nối vào, không đụng Danh mục / Nhà cung cấp.
-- Số liệu đối chiếu độc lập trên lịch sử thầu thật: **10 chủ đầu tư, 110 / 110 ô khớp** (`man-chu-dau-tu.tsv`).
-- Test hàm thuần 9 / 9 qua; Playwright màn mới 10 / 10 qua (máy tính + điện thoại, tối + sáng); test cũ của ngăn kéo đã đổi theo màn mới và qua.
-- Toàn bộ Playwright trên máy cloud: 283 qua, 5 đỏ. 5 ca đỏ là tải tệp / PDF và đỏ y hệt trên `origin/main` ở cùng máy (lỗi môi trường); CI của PR là kết luận cuối.
-- Bản xem trước Vercel: **không có**. Lượt `genset-pro-4lihxstrc-…vercel.app` bị huỷ (Ignored Build Step; chỉ `main` được deploy, `web/CLAUDE.md`).
+**Kết luận:** màn Chủ đầu tư riêng, ngang hàng màn Nhà thầu. PR nháp **#1488**, nhánh `claude/man-chu-dau-tu`, SHA cuối **`9ab7ae73`** (đã gộp origin/main), chưa merge.
+- **Soát #1488 (KHÔNG ĐẠT vì B1) đã sửa:**
+  - B1: giá trúng / giá gói và đ/kVA chỉ tính phần lĩnh vực Hàng hoá thật sự mua máy phát.
+  - Các mục không chặn 1, 2, 4, 5, 6, 7 đã sửa; mục 3 giữ như thiết kế (xem dưới).
+- **Gợi ý giá không đổi:** luật B1 nằm riêng trong `web/investor.js`. `web/bidprice.js` chỉ khác main ở chỗ xuất thêm `lockSigns`, không sửa `kvaOf` / `setsOf`.
+- **đ/kVA sau sửa** (bidhist thật, 1.573 gói):
+  - 465 phần; trung vị chung **7,2 triệu/kVA**; 5–95 %: 2,1–16,5 triệu; thấp nhất 1,16 triệu, cao nhất 73,4 triệu.
+  - Chỉ 2 phần cao hơn 5 lần trung vị, cả hai là giá thật của nguồn (giải thích ở dưới).
+  - Không chủ đầu tư nào có cao nhất / thấp nhất chênh quá 10 lần. Bảng từng phần ở `man-chu-dau-tu.tsv`.
+- **8 chủ đầu tư bản soát nêu** nay đều hợp lý:
+  - Viettel: 35 phần, trung vị 5,9 triệu, 2,7–12,5 triệu (trước: cao nhất 6,4 tỷ/kVA).
+  - Bộ Tư lệnh 86, Cục Xăng dầu/TCHC/BQP: 0 phần (toàn xây lắp / ống thép + máy phát).
+  - Cục Cảnh sát quản lý tạm giữ: 1 phần, dưới ngưỡng nên không hiện trung vị.
+  - Tiền Giang 3,7–14,2 triệu; Long An 5,0–13,9 triệu; VNPT Cần Thơ 4,6–14,0 triệu.
+- **Đối chiếu độc lập** 10 chủ đầu tư: 110 / 110 ô khớp (trung vị giá trúng / giá gói tính lại theo luật mới).
+- **Test:**
+  - hàm thuần 13 / 13 (thêm ca âm B1: xây lắp, hỗn hợp, máy điều hoà, ống thép, kVA chỉ ở tóm tắt HSMT; ca dương phụ kiện);
+  - Playwright màn mới 11 / 11; các spec Back / mobile / smoke 87 / 87;
+  - đủ bộ trên máy cloud 283 qua, 5 đỏ là tải tệp / PDF, cũng đỏ trên main cùng máy (CI xanh lần trước).
+  - CI của SHA mới: xem `trang-thai/man-chu-dau-tu.md`.
+- **Bản xem trước Vercel:** không có (Ignored Build Step, chỉ `main` được deploy).
+- **Câu của Khoa** (điều phối chuyển 12/12/2026):
+  - không gộp mã z…, ngưỡng 3 phần, ô tìm gập trên điện thoại: giữ như đang làm;
+  - gói đã xoá: không hiện;
+  - địa chỉ chủ đầu tư: Khoa đã duyệt nhưng là việc RIÊNG sau khi PR này merge, chưa làm ở đây;
+  - còn chờ: có đọc Phân tích của gói đang mở cho mục yêu cầu kỹ thuật không (đề xuất: làm sau nếu cần, dùng bản rút gọn đã tải).
 
-**Có gì trên màn**
-- Nút "Chủ đầu tư" trên thanh. `/#chu-dau-tu` mở danh sách; `/#cdt/<tên>` mở một chủ đầu tư (link cũ của ngăn kéo vẫn chạy).
-- Bấm tên chủ đầu tư ở chi tiết gói thì sang màn này. Back và tải lại trang về đúng màn.
-- Danh sách: tìm không dấu (tên, MST), lọc tỉnh, sắp xếp (số gói, đang mở, tổng giá gói, gói gần nhất, nhà thầu / phần, tên).
-- Chi tiết: mọi số bấm được, bảng "Lịch sử gói" lọc ra đúng các gói / phần nguồn của số đó.
+## B1: luật mới cho giá (chỉ ở màn này)
+- Phần vào thống kê giá trúng / giá gói khi đủ cả bốn điều kiện:
+  - lĩnh vực của gói là Hàng hoá (bidhist `field` = HH);
+  - tên là gói máy phát và phần là mua sắm (`bidKind` supply);
+  - giá trúng trong 30–102 % giá gói;
+  - hàng trúng không có dòng nào khác tổ máy / phụ kiện của nó (`otherGoods`).
+- Dòng được coi là tổ máy / phụ kiện khi:
+  - có chữ máy phát / tổ máy / ATS / chuyển nguồn ở bất kỳ đâu;
+  - hoặc MỞ ĐẦU (sau "Cung cấp / Lắp đặt / Hệ thống") bằng chữ phụ kiện: tủ, cáp, vỏ cách âm, bồn / thùng dầu, ống khói / xả, ắc quy, giảm thanh, lắp đặt, vận chuyển, thử tải, đào tạo…
+  - Dòng không tên mà có giá là chưa rõ, nên cả phần không tính.
+  - Xét cả dòng thì "Máy điều hoà … nối ống gió" và "Ống thép đen đúc" lọt, nên chỉ xét chữ mở đầu.
+  - `\b` của JS không coi "ỏ", "ủ" là chữ ("vỏ cách âm" từng bị coi là hàng khác), nên ranh giới chữ viết bằng `(?![\p{L}\p{N}])`.
+- đ/kVA thêm:
+  - số máy phải đọc từ dòng hàng trúng (`setsOf`), không mặc định 1 máy. Phần "máy phát 12 kVA giao tại kho" trúng 76,8 tỷ không có dòng hàng nên trước ra 6,4 tỷ/kVA;
+  - kVA lấy từ dòng tổ máy rồi tên phần / gói, KHÔNG lấy cỡ lớn nhất của bản tóm tắt HSMT (IB2300177056: 5 máy 1 pha 40,9 triệu / máy, tóm tắt ghi 58 kVA nên trước ra 0,7 triệu/kVA);
+  - bỏ dung sai sau "±" trước khi đọc ("7±0,5KVA" là 7 kVA).
+- Không cắt số bằng trần nào. Ngưỡng ≥ 3 phần giữ nguyên.
+- Bảng Lịch sử gói ghi lý do cho phần có giá trúng mà không tính. Số phần theo lý do:
+  - không phải mua sắm (sửa chữa, di dời…) 126;
+  - xây lắp 196; phi tư vấn 264; tư vấn 8; hỗn hợp 18;
+  - có hàng khác máy phát 197;
+  - đ/kVA riêng: hàng trúng không ghi số máy 118.
+- Chữ giải thích trên màn đã sửa theo; bỏ câu "như Gợi ý giá".
 
-**Số liệu dữ liệu thật** (bidhist 12/12/2026, 1.573 gói máy phát): 773 chủ đầu tư.
-- Số gói: 486 chỉ có 1 gói, 134 có 2 gói, 153 từ 3 gói.
-- Đủ 3 phần để hiện trung vị: giá trúng / giá gói 82 chủ đầu tư; đ/kVA 64; mức cạnh tranh 159.
+### Ngoại lai còn lại (so trung vị chung 7,2 triệu/kVA)
+- Trên 5 lần (2 phần):
+  - IB2300363458 "Mua sắm tổ máy phát điện tàu", 73,4 triệu/kVA: 8 máy phát TÀU (4 × 40 kW, 4 × 13,5 kW), giá trúng 19,6 tỷ. Giá thật của máy phát tàu theo dòng hàng.
+  - IB2500509398 Công ty Kỹ thuật Quản lý bay, 43,2 triệu/kVA: 2 máy 1 pha OPK25 (liên tục 22 / dự phòng 25 kVA), 776,5 triệu / máy theo dòng hàng.
+- Dưới 1/5 (3 phần), đều là số nguồn ghi:
+  - IB2200049404: một máy ≥ 400 kVA "đã qua sử dụng", 465 triệu;
+  - IB2300285436: máy 200 kVA, 249 triệu;
+  - IB2500394492: "hệ thống … tổng công suất 1600 kVA" 2,246 tỷ; mã V825G5 gợi ý cỡ khác nhưng không suy ra.
 
-**Câu cần Khoa quyết** (kèm đề xuất):
-1. Mã "z…" của muasamcong: 9 mã dùng chung cho nhiều chi nhánh khác nhau (Vietcombank Bình Tây / Sài Gòn Chợ Lớn). Hiện KHÔNG gộp, chỉ hiện gợi ý "có thể cùng chủ đầu tư" (18 nhóm). **Đề xuất: giữ như vậy.**
-2. Địa chỉ chủ đầu tư: nguồn không có. 366 / 773 nhóm chỉ có mã z…, không có MST. **Đề xuất:** bot đọc trang thông tin đơn vị trên muasamcong, lưu vào collection mới `investor/<mã>`. Đây là bảng mới nên chưa làm, cần Khoa duyệt.
-3. Ngưỡng tối thiểu để hiện trung vị / tỉ lệ đang là 3 phần, cùng ngưỡng với "Đối thủ" của Giá gợi ý. **Đề xuất: giữ 3.**
-4. Yêu cầu kỹ thuật hiện chỉ đọc từ gói đã đóng (chữ Chương V do bot tóm tắt + cột xuất xứ yêu cầu), chưa đọc Phân tích của gói đang mở. **Đề xuất:** thêm sau nếu Khoa cần; dùng bản Phân tích rút gọn đã tải, không tải thêm.
-5. Trên điện thoại, ô tìm gập sau nút "Tìm kiếm / lọc" như màn Nhà thầu. **Đề xuất: giữ**, hoặc mở sẵn như màn Nhà cung cấp nếu Khoa muốn.
+## Sửa không chặn
+1. Lý do: nhóm "Không xét tiếp vì giá / xếp hạng" nhận thêm nhiều cách viết.
+   - Các cách viết: "Không đánh giá", "Không xét", "không phải giá (chào) thấp nhất", "giá … cao hơn / chưa / không / kém cạnh tranh / vượt giá", "quy trình 02", "XH n".
+   - Câu nói thẳng trượt kỹ thuật ("Không xếp hạng (do không đáp ứng yêu cầu kỹ thuật…)") vẫn là kỹ thuật.
+   - Nhóm "khác": 794 → 357 lượt. Phần còn lại phần lớn là "Không đáp ứng yêu cầu của E-HSMT", "Theo BCĐG đính kèm" (không nói lý do).
+2. Gói người dùng đã xoá (`state.deleted`) không hiện. Ví dụ Viettel IB2600513216 trước đó vẫn được đếm.
+3. (Giữ như thiết kế) số "(3)" ở Hàng trúng là số dòng tổ máy, "114 lượt" ở Lý do là số lượt; bấm ra các phần chứa chúng. Chữ trên màn đã ghi "số dòng tổ máy" / "lượt".
+4. "Toàn quốc" / "Cả nước" không phải tỉnh: không vào ô lọc, không hiện ở Tỉnh / thành.
+5. Phụ đề banner: "Gói đã mời và giá trúng" (23 ký tự).
+6. `#cdt/100%` gõ tay: không còn `URIError` (`decodeHash`, cả `invOfUrl` của index.html); màn báo "không có gói máy phát nào của chủ đầu tư "100%"".
+7. Ô KPI trên điện thoại: chữ 15 px, không ngắt dòng, vừa ô (ảnh `chi-tiet-dien-thoai-light.png`).
 
-## Chi tiết một chủ đầu tư (từng mục, nguồn)
-| Mục | Nguồn | Ghi chú |
-|---|---|---|
-| Các cách viết tên, mã, tỉnh, bên mời thầu | bidhist `investorName`, `investorCode`, `location`, `procuringEntityName`; gói của trang | MST = mã 10 / 10-3 số; mã z… ghi riêng "mã đơn vị muasamcong". Tỉnh = phần "Tỉnh / Thành phố / TP." của địa điểm |
-| Địa chỉ | — | Ghi rõ "dữ liệu đã lấy không có địa chỉ" |
-| 5 ô đầu | gói của trang + bidhist | Gói máy phát, đang mở (sắp đóng ≤ 7 ngày), tổng giá gói (ghi số gói có giá), gói gần nhất (ngày đăng), nhà thầu / phần |
-| Gói đang mở | danh sách gói của trang (`allTenders`, chưa đóng, không huỷ) | Ngày đóng, thời gian còn lại, giá gói, hình thức. Không cảnh báo thủ tục |
-| Giá trúng so giá gói, đ/kVA | phần mua sắm máy phát (`bidKind` supply), giá trúng 30–102 % giá gói | Đúng luật `compRows` / Gợi ý giá; đ/kVA = giá trúng ÷ (kVA × số máy, `setsOf` / `unitsOf`). Dưới 3 phần: chỉ liệt kê từng giá trị kèm câu "chỉ có N phần" |
-| Mức cạnh tranh | số nhà thầu mỗi phần đã mở thầu | Nhóm 1 / 2–3 / 4–5 / ≥6 (`NB_LABELS`); % chỉ hiện khi ≥ 3 phần |
-| Nhà thầu đã dự | bidders theo MST (`taxKey`) | Trúng / lượt dự, link sang màn Nhà thầu. Dấu hiệu theo đúng luật `lockSigns` của Cạnh tranh dự báo (nay `bidprice.js` xuất thêm hàm này), ghi "thống kê mô tả, không phải kết luận" kèm tỉ lệ đo trên toàn lịch sử (`lockStats`) |
-| Hàng trúng | dòng tổ máy của hàng trúng (`wonSetRow`) | Hãng / nhãn hiệu, động cơ / đầu phát / BĐK đọc từ ô cấu hình (`partsIn`, như màn Nhà thầu), xuất xứ; dòng không ghi thì "nguồn không ghi" |
-| Yêu cầu kỹ thuật hay gặp | bidhist `config.text` (Chương V do bot tóm tắt) + `goods.reqOrigin` | G7, châu Âu / EU, nêu Trung Quốc, nêu xuất xứ Việt Nam, đồng bộ thương hiệu (`brandSyncOf`), hãng nêu tên (`profileOf`, kể cả "hoặc tương đương"); mẫu số = số gói có chữ |
-| Lý do không trúng / bị loại | `bidders[].reason` | Xếp nhóm theo chữ (xếp hạng / kỹ thuật / năng lực / hợp lệ / khác), chữ nguồn trong mục gập |
-| Công ty mình | MST 4101623015 | Đã dự / trúng / không trúng / chưa có kết quả |
-| Hình thức, lĩnh vực; theo năm | `bidForm`, `field`, năm đăng | Số gói + tổng giá gói mỗi năm |
-| Lịch sử gói | mỗi phần một dòng | kVA, giá gói, giá trúng (% , đ/kVA), số nhà thầu, nhà thầu trúng, hàng trúng; link gói (mở chi tiết) và link muasamcong |
+## Có gì trên màn (không đổi so với bản đầu)
+- **Danh sách:** tìm không dấu (tên, MST), lọc tỉnh, sắp xếp. Mỗi dòng có số gói, đang mở, tổng giá gói, gói gần nhất, nhà thầu / phần.
+- **Chi tiết:**
+  - tên / MST / mã đơn vị muasamcong / tỉnh / bên mời thầu; địa chỉ ghi "không có";
+  - gói đang mở / sắp đóng;
+  - giá trúng so giá gói, đ/kVA;
+  - mức cạnh tranh; nhà thầu đã dự (dấu hiệu theo `lockSigns`, ghi rõ là thống kê mô tả);
+  - hàng trúng theo hãng; yêu cầu kỹ thuật hay gặp; lý do; công ty mình;
+  - hình thức / lĩnh vực; theo năm; lịch sử gói.
+- Mỗi số bấm được, lọc bảng Lịch sử gói ra đúng gói / phần nguồn.
+- **Gộp tên:** chỉ theo khoá tên (`invKeyOf`) hoặc cùng MST. Mã z… chỉ là gợi ý nghi trùng.
 
-## Chỗ chưa có dữ liệu, đề xuất lấy ở đâu
-- **Địa chỉ, MST cho 366 nhóm chỉ có mã z…**: trang thông tin đơn vị của muasamcong. Cần collection mới; chưa làm (câu 2).
-- **Tỉnh**: 31 / 773 nhóm có địa điểm trống ở nguồn.
-- **Chữ yêu cầu kỹ thuật**: 651 / 773 nhóm có ít nhất một gói có chữ; gói đóng trước khi bot đọc HSMT thì không có.
-- **Hàng trúng**: nhiều phần không có dòng tổ máy, hoặc dòng không ghi động cơ / đầu phát. `bidprice.js` đo 10/11/2026: 5 % dòng ghi model động cơ, 15 % ghi hãng động cơ.
-- **Dự toán so giá gói**: bidhist có `estimate` nhưng hầu hết trống, chưa đưa lên màn.
-
-## Gộp tên (không suy ra)
-- Gộp CHỈ theo khoá tên đã có (`invKeyOf`: bỏ dấu, hoa thường, dấu câu) hoặc cùng MST. Đo được 23 nhóm có nhiều cách viết.
-- Ví dụ gộp: Viễn thông Kiên Giang ~ Viễn thông An Giang (cùng MST 5616000959); Petrolimex Hải Phòng ~ Công ty Xăng dầu khu vực III (cùng MST).
-- Gợi ý nghi trùng chỉ hai loại:
-  - cùng mã z…;
-  - tên chỉ khác chữ viết tắt (CP / TNHH / MTV…) hoặc chữ "tỉnh / thành phố / số".
-- Đã thử và BỎ luật "một tên là tên kia thêm vài chữ": nó ra cả MobiFone miền Bắc ↔ miền Trung, Kho bạc Nhà nước ↔ Kho bạc Nhà nước Hà Giang.
+## Chỗ chưa có dữ liệu
+- **Địa chỉ, MST cho 366 / 773 nhóm chỉ có mã z…:** trang thông tin đơn vị trên muasamcong. Việc riêng sau khi PR này merge (Khoa đã duyệt); cần collection mới.
+- **Tỉnh:** trống ở nguồn với 31 nhóm.
+- **Chữ yêu cầu kỹ thuật:** chỉ 651 / 773 nhóm có.
+- **Hàng trúng:** nhiều phần không có dòng tổ máy; 118 phần có giá trúng không ghi số máy nên không có đ/kVA.
 
 ## Kiểm
-- Đối chiếu độc lập (script ở phiên, không commit): tự gom theo tên + MST và tự tính từ bidhist thô, rồi so với `GenbidInvestor.build / detail`.
-  - Chọn 10 chủ đầu tư: 3 nhiều gói (Viettel 37, Điện lực Gò Vấp 27, Vietsovpetro 25), 2 một gói, 2 tên dài, 2 nhiều phần, 1 gộp theo MST (Nội Bài).
-  - 11 số mỗi chủ đầu tư: số gói, tổng giá gói, số gói có giá, gói gần nhất, số phần đã mở thầu, nhà thầu / phần, số phần có tỉ lệ, trung vị giá trúng / giá gói, số phần nhà thầu đứng đầu trúng, số phần công ty mình dự, số cách viết tên.
-  - Kết quả 110 / 110 khớp, chi tiết ở `man-chu-dau-tu.tsv`. Lần chạy đầu lệch 1 ô: tên có khoảng trắng đầu dòng; màn hình cắt khoảng trắng nên coi là một tên, đúng ý.
-- Test: `web/test/investor.test.mjs` (9), `web/test/investor.spec.mjs` (10), cập nhật back-link / back-forward / mobile / smoke / static. Không lỗi console (fixtures kiểm mọi ca).
-- Hiệu năng trên dữ liệu thật (node): dựng chỉ mục 773 nhóm ~0,2 s; chi tiết nhóm lớn nhất ~70 ms.
-
-## Ảnh (dữ liệu BỊA, không ghi chú nội bộ / giá dự định)
-`man-chu-dau-tu-anh/`:
-- `danh-sach-may-tinh-dark.png`, `chi-tiet-may-tinh-dark-day-du.png` (cả trang), `chi-tiet-may-tinh-light.png`;
-- `danh-sach-dien-thoai-dark.png`, `chi-tiet-dien-thoai-light.png`, `chi-tiet-dien-thoai-dark-day-du.png`.
+- **Đối chiếu độc lập** (script ở phiên, không commit): 10 chủ đầu tư × 11 số, 110 / 110 khớp.
+  - 10 chủ đầu tư: Viettel, Điện lực Gò Vấp, Vietsovpetro, 2 một gói, 2 tên dài, 2 nhiều phần, Nội Bài gộp theo MST.
+  - Luật "hàng khác" lấy từ `otherGoods`; phần đó được soát bằng danh sách lý do trong `.tsv`.
+  - Bản soát của điều phối đã so toàn bộ 792 nhóm × 13 số; các số đó không đổi trừ phần giá (B1).
+- **Ảnh** (dữ liệu BỊA, không ghi chú nội bộ / giá dự định) ở `man-chu-dau-tu-anh/`: danh sách và chi tiết, máy tính và điện thoại, tối và sáng.
