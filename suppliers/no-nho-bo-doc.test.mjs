@@ -33,3 +33,25 @@ test("1. longkai tờ hai cột: 'Prime power | KW' dưới Engine- là công su
   assert.deepEqual(sn.map((x) => x.num), [904, 1007]);
   assert.deepEqual([sn[0].unit, sn[0].cond.rating], ["kW", "prime"], "đơn vị kW từ ô 'KW', mức prime từ nhãn");
 });
+
+test("2. mã đầu phát không còn ở vai động cơ (ROLE_FIX_ROWS): ô động cơ vỡ / mã Doosan bị đảo vai", () => {
+  const roles = (id, n, genset) => recs(id, n).filter((o) => o.genset === genset).map((o) => `${o.kind}:${o.model}`).sort();
+  // "| GW138(S) | … | WP6D l 32E200 | 27.2 | Electrical | ASG274D | …": ô động cơ OCR vỡ → không bản ghi động cơ, ASG274D là đầu phát.
+  assert.ok(!roles("agestar", 103, "GW138(S)").includes("engine:ASG274D"));
+  assert.ok(roles("agestar", 103, "GW138(S)").includes("alternator:ASG274D"));
+  assert.ok(roles("aj-power", 102, "AJ88").includes("alternator:MA2114F"));
+  assert.ok(!roles("aj-power", 102, "AJ88").includes("engine:MA2114F"));
+  assert.ok(roles("rcg-power", 108, "R-SC500D5-S").filter((r) => r.includes("WR544C")).every((r) => r.startsWith("alternator:")));
+  assert.ok(!roles("uleengen", 115, "CCFJ600W").includes("engine:MX-H-630-4"));
+  // Bảng Doosan: P086TI… là động cơ; đầu phát là mã đầu phát đầu tiên sau nó (cột các dòng "DP…" của cùng bảng đọc), không có thì mã đã bị lấy làm động cơ.
+  assert.deepEqual(roles("long-gen", 108, "LGDO-193"), ["alternator:TAL-A44-K", "engine:P086TI-1"]);
+  assert.deepEqual(roles("jet-power", 126, "DS-175"), ["alternator:JET274F/128KW", "engine:P086TI-I"]);
+  assert.deepEqual(roles("kachai-hangzhou", 2004, "SDK160D"), ["alternator:UCI274H", "engine:P086TI"]);
+  assert.deepEqual(roles("sanq-power", 105, "SQD275"), ["alternator:UCDI274K", "engine:P126T I"]);
+  assert.deepEqual(roles("sanq-power", 110, "SQD275"), ["alternator:UCDI274K", "engine:P126T I"]);
+  assert.equal(C.keyOf("P126T I"), C.keyOf("P126TI"), "ô 'P126T I' cùng khoá với P126TI của NCC khác");
+  const sr = recs("sr-genset", 2010).filter((o) => /^\| 185 \| 148 \|/.test(o.line || "")).map((o) => `${o.kind}:${o.model}`).sort();
+  assert.deepEqual(sr, ["alternator:TAL-A44-K", "engine:P086TI-1"]);
+  // Bảng không trong danh sách: giữ y như cũ (agestar n104 đọc đúng vai từ trước).
+  assert.ok(roles("agestar", 104, "GC-150(S)").includes("engine:6BTAA5.9-G2"));
+});
