@@ -5,4 +5,4 @@
 - do-gop top 30: 152 / 995 lượt đổi (79 đổi tập, 23 đổi hạng 1), MỌI lượt do −3 điểm ở cấu hình dùng 5 đầu phát mất fact airflow (S0L1L1, S0L1P1, PI044H, S0L2F1, S1L2J1).
 - Báo cáo: nghiem-thu/sua-3-nhan-thong-so.md + .tsv (265 ô đổi, 52 ô giữ + lý do, 71 doc bản chuẩn, 152 lượt do-gop).
 - Chờ Khoa: (1) đọc "Alternator fan air flow" vào alternator.air_flow (đề xuất có, đo lại); (2) westinpower "L/min" nghi sai đơn vị (đề xuất để "chưa đọc được"); (3) soát 23 lượt đổi hạng 1.
-- 10:05Z: #1484 đã merge (5b6b4578) → đã gộp origin/main vào nhánh, đầu nhánh nay 6b49a74a (4 tệp xung đột: bản main = gốc 09e6c781, giữ bản nhánh; diff so main chỉ 5 tệp của PR). Test 2 tệp liên quan + verify đạt; chờ CI. Không việc bị chặn.
+- 10:05Z: #1484 đã merge (5b6b4578) → đã gộp origin/main vào nhánh, đầu nhánh nay 6b49a74a (4 tệp xung đột: bản main = gốc 09e6c781, giữ bản nhánh; diff so main chỉ 5 tệp của PR). Test 2 tệp liên quan + verify đạt; CI 6b49a74a XANH (suppliers, spec-diff, web, server); spec-diff CI main ↔ PR: 265 đổi / 3 NCC / 0 mất. Câu 1, 2 chờ Khoa (điều phối: chưa làm). Không việc bị chặn.
