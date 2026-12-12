@@ -28,3 +28,4 @@ Khoa 12/12 ~23:15: đi ngủ, điều phối làm tiếp việc còn lại / ch�
 - #1524 (bộ đọc koten, camda) đã merge.
 - #1531 đã merge: chi tiết Tổ máy hiện bảng gốc của máy là tờ riêng; Gợi ý bấm tổ máy mở thẳng chi tiết; "Bảng gốc từ website" chỉ superadmin thấy.
 - #1528 đã merge: tổ máy tách theo động cơ, 33.712 model thành 43.423 dòng.
+- #1533 (chặn ô công suất đọc sai ở tờ Keypower) và #1532 (trình cào hết đi vòng link, không lấy chữ của web khác) đã merge.
