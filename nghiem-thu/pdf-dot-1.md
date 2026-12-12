@@ -2,9 +2,9 @@
 
 **Tóm tắt (30 dòng đầu cố định)**
 - Việc: đọc tờ PDF một tổ máy (có lớp chữ, không OCR) của 3 NCC vào bảng `cn/`, đủ phần tổ máy / động cơ / đầu phát / BĐK.
-- 3 PR nháp từ `origin/main`, đã gộp main (pauway / kaihua: baf08c94, voltgent: ee8285e3 — GitHub báo không xung đột với baf08c94), KHÔNG merge:
+- 3 PR nháp từ `origin/main`, đã gộp main (pauway / kaihua: baf08c94, voltgent: baf08c94), KHÔNG merge:
   - #1544 pauway — `pdf-dot-1/pauway` 1bbe2508b9e5fcaea6b2160e9ce6069bd3ad8805 — CI xanh.
-  - #1546 voltgent — `pdf-dot-1/voltgent` 7b3c04146b9a93af3c58d17224600373e47f3d46.
+  - #1546 voltgent — `pdf-dot-1/voltgent` 99d682957fc0e72d289509b35d8b2f14762a29c7.
   - #1552 kaihua — `pdf-dot-1/kaihua` 9c68ed508e3b239cb4c44d48817476d6acb5fe38.
 - Nhánh thử tải / tách chữ: `pdf-dot-1/tai` f2984f1652ea5de9ac93561c9d73da9bc901d006 (Actions, max-parallel 3, 2 s / tệp, robots.txt; không 401/403/429).
 - Tờ có chữ / nạp: pauway 500/508 → 460 · voltgent 2.407/2.407 → 535 (EN; 1.797 bản dịch) · kaihua 277/277 → 153.
