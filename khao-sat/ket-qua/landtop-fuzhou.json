@@ -1,0 +1,44 @@
+{
+ "id": "landtop-fuzhou",
+ "at": "2026-12-12T07:33:00.254Z",
+ "sites": [
+  "https://www.landtop.cn/"
+ ],
+ "models": 495,
+ "have": {
+  "model": 495,
+  "power": 495
+ },
+ "perSite": [
+  {
+   "site": "https://www.landtop.cn/",
+   "robots": -1,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 0,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0,
+   "home": "The operation was aborted due to timeout"
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "timeout": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}
