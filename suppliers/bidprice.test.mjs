@@ -226,6 +226,19 @@ test("brandSyncOf sua-brandsyncof: rows of one part each, of one genset, make on
   // a row of one part beside a clause naming two: the clause wins (as before)
   assert.deepEqual(syncOf(["Đầu phát: Thương hiệu: cùng nhãn hiệu tổ máy", "Tổ máy: Tính đồng bộ: Động cơ và đầu phát cùng một nhà sản xuất"]), [2, ["engine", "alternator"]]);
 });
+// Khoa 13/12/2026 (qua điều phối): "3 gói kia là đồng bộ, IB2400446772 không phải". Sentence kinds, not package codes.
+test("brandSyncOf sua-brandsyncof: 'máy phát điện và động cơ', 'do hãng sản xuất máy phát điện thiết kế', 'được nhà sản xuất tổ máy thiết kế'", () => {
+  // thật: IB2400120387 — "máy phát điện" beside "động cơ" is the alternator
+  assert.deepEqual(syncOf(["Máy phát điện 3P-60KVA: Động cơ và máy phát - đồng bộ hãng: Máy phát điện và động cơ được sản xuất đồng bộ cùng một hãng sản xuất/thương hiệu"]), [2, ["engine", "alternator"]]);
+  // … but not the controller "of the generator" (IB2300080302) nor "tổ máy phát điện"
+  assert.deepEqual(syncOf(["Tổ máy 1000 kVA: Nhà sản xuất bộ điều khiển và động cơ: Module điều khiển máy phát và động cơ diesel cùng một nhà sản xuất"]), [2, ["engine", "controller"]]);
+  assert.equal(syncOf(["Tổ máy phát điện và động cơ cùng một hãng sản xuất"]), null);
+  // thật: IB2400030643, IB2600573539
+  assert.deepEqual(syncOf(["Máy phát điện 250kVA: Yêu cầu chung về động cơ và đầu phát điện: Máy phát có động cơ, đầu phát điện do hãng sản xuất máy phát điện thiết kế và lắp đặt đồng bộ."]), [2, ["engine", "alternator"]]);
+  assert.deepEqual(syncOf(["- Tổ máy được nhà sản xuất tổ máy thiết kế, lắp ráp đồng bộ và xuất xưởng nguyên chiếc (động cơ, đầu phát, bộ điều khiển, khung bệ – bồn dầu, vỏ chống ồn);"]), [3, ["engine", "alternator", "controller"]]);
+  // thật: IB2400446772 — "thiết kế và bảo hành bởi 1 nhà sản xuất", a list with "phụ tùng": no requirement (Khoa)
+  assert.equal(syncOf(["phát điện bao gồm: Động cơ, đầu phát,", "bảng điều khiển, phụ tùng,.. Tổ máy phát", "1      Kiểu máy", "điện được thiết kế và bảo hành bởi 1 nhà", "sản xuất. Đầy đủ giấy tờ chứng nhận của"]), null);
+});
 test("brandSyncOf: clauses that ask the engine stay as they were (measure of 1.545 HSMT: 85 alike)", () => {
   const cases = [
     // thật: IB2200018828 — verbs between the parts and "cùng"

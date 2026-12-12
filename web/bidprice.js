@@ -196,13 +196,17 @@
   // → { need, parts: ["engine", "alternator", "controller"], quote (one line of the text, word for word) } or null.
   // Not: "hòa đồng bộ", an ATS "đấu nối đồng bộ", "đồng bộ theo tiêu chuẩn của nhà sản xuất" (no maker named), a
   // battery charger or a tank "cùng thương hiệu với máy phát", "đồng bộ, mới 100%".
-  const SYNC_PARTS = [["engine", /động\s*cơ|\bengine/i], ["alternator", /đầu\s*phát|củ\s*phát|\balternator/i], ["controller", /(bộ|bảng|hệ\s*thống|tủ|màn\s*hình|bộ\s*phận\s*giám\s*sát,?)\s*(giám\s*sát\s*)?(điều\s*khiển|đk)|,\s*điều\s*khiển|\bcontroller|control\s*panel/i]];
+  const SYNC_PARTS = [["engine", /động\s*cơ|\bengine/i], ["alternator", /đầu\s*phát|củ\s*phát|\balternator|(?<!(tổ|điều\s*khiển)\s*)máy\s*phát(\s*điện)?(?=\s*(và|,|\/)\s*động\s*cơ)|(?<=động\s*cơ\s*(và|,|\/)\s*)máy\s*phát(\s*điện)?/i], ["controller", /(bộ|bảng|hệ\s*thống|tủ|màn\s*hình|bộ\s*phận\s*giám\s*sát,?)\s*(giám\s*sát\s*)?(điều\s*khiển|đk)|,\s*điều\s*khiển|\bcontroller|control\s*panel/i]];
   const SYNC_N = /đồng\s*bộ\s*(0?[123]|hai|ba)\s*(trong|\/|trên)\s*(0?3|ba)\b/i;
   // "cùng 01 thương hiệu", "cùng 1 thương hiệu" (IB2400496799, IB2400155713) are "cùng một"; "Động cơ, đầu phát và bộ điều
   // khiển do hãng sản xuất tổ máy sản xuất đồng bộ" (IB2600395994) names the genset's maker without "cùng"; "cùng 01 (một)
   // thương hiệu" (IB2400229394), "nhãn hiệu cùng với nhãn hiệu đầu phát" (IB2400514819), "phải do một hãng sản xuất"
-  // (IB2200083057), "do 01 hãng duy nhất thiết kế" (IB2500056085) say the same.
-  const SYNC_SAME = /cùng\s*((một|01|1)\s*(\(\s*một\s*\)\s*)?)?(với\s*)?(hãng|thương\s*hiệu|nhãn\s*hiệu|nhà\s*sản\s*xuất)|(từ|bởi|do)\s*(cùng\s*)?(một|01|1)\s*(hãng|nhà\s*sản\s*xuất)|đồng\s*bộ\s*(chính\s*hãng|thương\s*hiệu|(từ|bởi)\s*(chính\s*)?(hãng|nhà\s*sản\s*xuất))|(do|bởi|được)\s*(chính\s*)?(hãng|nhà)\s*sản\s*xuất\s*(tổ\s*máy|máy\s*phát(\s*điện)?)\s*(sản\s*xuất|chế\s*tạo)/i;
+  // (IB2200083057), "do 01 hãng duy nhất thiết kế" (IB2500056085) say the same; so do "do hãng sản xuất máy phát điện
+  // thiết kế và lắp đặt đồng bộ" and "Tổ máy được nhà sản xuất tổ máy thiết kế, lắp ráp đồng bộ … (động cơ, đầu phát, bộ
+  // điều khiển, …)" (Khoa 13/12/2026). "Máy phát điện" right beside "động cơ" ("Máy phát điện và động cơ được sản xuất
+  // đồng bộ cùng một hãng") is the alternator (Khoa 13/12/2026), never inside "tổ máy phát điện" nor "Module điều khiển máy
+  // phát và động cơ diesel" (IB2300080302: the controller of the set).
+  const SYNC_SAME = /cùng\s*((một|01|1)\s*(\(\s*một\s*\)\s*)?)?(với\s*)?(hãng|thương\s*hiệu|nhãn\s*hiệu|nhà\s*sản\s*xuất)|(từ|bởi|do)\s*(cùng\s*)?(một|01|1)\s*(hãng|nhà\s*sản\s*xuất)|đồng\s*bộ\s*(chính\s*hãng|thương\s*hiệu|(từ|bởi)\s*(chính\s*)?(hãng|nhà\s*sản\s*xuất))|(do|bởi|được)\s*(chính\s*)?(hãng|nhà)\s*sản\s*xuất\s*(tổ\s*máy|máy\s*phát(\s*điện)?)\s*(sản\s*xuất|chế\s*tạo|thiết\s*kế)/i;
   // "trong đó 2 trong 3 bộ phận ... cùng một hãng", "2 trong 3 bộ phần chính ... cùng thương hiệu": the count without "đồng bộ" before it.
   const SYNC_COUNT = /(^|[^\d])(0?2|hai)\s*(trong|\/|trên)\s*(0?3|ba)\s*(bộ\s*ph|thành\s*ph|\()/i;
   const SYNC_NOT = /chịu\s*trách\s*nhiệm|h[oò][àa]\s*đồng\s*bộ|\bATS\b|đấu\s*nối|vật\s*liệu|bộ\s*sạc|sạc\s*ắc|bồn|téc|phụ\s*tùng|hiện\s*hữu/i;
