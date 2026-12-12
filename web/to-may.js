@@ -171,11 +171,65 @@
     return true;
   }
   const low = (r, u) => { const v = r.power.map((p) => p[u]).filter((x) => x != null); return v.length ? Math.min(...v) : Infinity; };
+  // Công suất nhỏ nhất (low) và tên NCC tính MỘT lần mỗi dòng, không mỗi lần so (tang-toc-to-may 12/12/2026: 43.423 dòng, sắp theo
+  // công suất ~1,7 s → ~0,4 s với CPU chậm 4 lần). Phép so, thứ tự so và sort ổn định như cũ nên kết quả giống từng dòng (so với
+  // cách cũ trên mọi bộ lọc × kiểu sắp: dieu-phoi nghiem-thu/tang-toc-to-may.md).
   function sortRows(rows, sort, supName = (x) => x) {
     const s = rows.slice();
     if (sort === "model") return s.sort((a, b) => a.model.localeCompare(b.model, "vi") || (a.id < b.id ? -1 : 1));
-    if (sort === "sup") return s.sort((a, b) => String(supName(a.sid)).localeCompare(String(supName(b.sid)), "vi") || a.model.localeCompare(b.model, "vi"));
-    return s.sort((a, b) => low(a, "kva") - low(b, "kva") || low(a, "kw") - low(b, "kw") || a.model.localeCompare(b.model, "vi") || (a.id < b.id ? -1 : 1));
+    if (sort === "sup") {
+      const names = new Map();
+      for (const r of rows) if (!names.has(r.sid)) names.set(r.sid, String(supName(r.sid)));
+      return s.sort((a, b) => names.get(a.sid).localeCompare(names.get(b.sid), "vi") || a.model.localeCompare(b.model, "vi"));
+    }
+    const keyed = rows.map((r) => ({ r, kva: low(r, "kva"), kw: low(r, "kw") }));
+    keyed.sort((x, y) => x.kva - y.kva || x.kw - y.kw || x.r.model.localeCompare(y.r.model, "vi") || (x.r.id < y.r.id ? -1 : 1));
+    return keyed.map((x) => x.r);
+  }
+  // Danh sách đang hiện của tab Tổ máy (tang-toc-to-may, điều phối 12/12/2026): = sortRows(rows.filter((r) => matches(r, f)), sort,
+  // supName), từng dòng, nhưng không lọc / sắp lại 43.423 dòng mỗi phím gõ. lister(rows) nhớ (1) danh sách đã sắp theo từng kiểu
+  // (lọc giữ thứ tự, sort ổn định → lọc trên bản đã sắp = sắp bản đã lọc), kiểu "sup" kèm tên các NCC lúc sắp (tên đổi thì sắp lại);
+  // (2) chữ thường của model / động cơ / đầu phát mỗi dòng (ô tìm của matches); (3) kết quả lần trước: chữ tìm mới chứa chữ cũ và
+  // mọi thứ khác như cũ thì chỉ lọc lại kết quả cũ. Các điều kiện khác vẫn do matches xét (q để trống). rows không được sửa sau đó.
+  function lister(rows) {
+    const sorted = new Map(), hay = new Map();
+    let last = null, sids = null;
+    // Chữ thường của các ô tìm nối bằng NUL: includes(q) trên chuỗi nối = some(ô.includes(q)) khi q không có NUL (q có NUL thì xét
+    // từng ô như matches).
+    const cellsOf = (r) => [r.model, ...r.engines.map((x) => x.model), ...r.alternators.map((x) => x.model)].map((x) => String(x).toLowerCase());
+    const hit = (r, q) => {
+      if (q.includes("\u0000")) return cellsOf(r).some((x) => x.includes(q));
+      let h = hay.get(r);
+      if (h === undefined) hay.set(r, (h = cellsOf(r).join("\u0000")));
+      return h.includes(q);
+    };
+    const sortedOf = (sort, supName) => {
+      const names = sort === "sup" ? (sids ||= [...new Set(rows.map((r) => r.sid))]).map((s) => String(supName(s))).join("\n") : "";
+      const k = sort === "model" || sort === "sup" ? sort : "power";
+      const c = sorted.get(k);
+      if (c && c.names === names) return c.list;
+      const list = sortRows(rows, sort, supName);
+      sorted.set(k, { names, list });
+      return list;
+    };
+    const list = (f, sort, supName = (x) => x) => {
+      const base = sortedOf(sort, supName);
+      const q = String(f.q || "").trim().toLowerCase();
+      const rest = { ...f, q: "" }, restKey = JSON.stringify([rest.sup, rest.make, rest.freq, rest.power, rest.unit, rest.rating]);
+      const from = last && last.base === base && last.restKey === restKey && q.includes(last.q) ? last.out : base;
+      // Không bộ lọc nào khác (matches(r, rest) luôn đúng): không gọi.
+      const none = !rest.sup && !rest.make && !rest.freq && !(Number(String(rest.power ?? "").replace(",", ".")) > 0);
+      const out = from.filter((r) => (!q || hit(r, q)) && (none || matches(r, rest)));
+      last = { base, restKey, q, out };
+      return out;
+    };
+    // Tính trước chữ tìm của dòng from … from + n - 1 (index.html gọi từng mẻ nhỏ sau khi danh sách hiện, để phím gõ đầu tiên không
+    // phải tính cho cả 43.423 dòng); trả số dòng còn lại. Không đổi kết quả: hit() tính dòng còn thiếu khi cần.
+    list.warm = (from, n) => {
+      for (let i = from; i < Math.min(rows.length, from + n); i++) if (!hay.has(rows[i])) hay.set(rows[i], cellsOf(rows[i]).join("\u0000"));
+      return Math.max(0, rows.length - from - n);
+    };
+    return list;
   }
   // Công suất của một dòng danh sách: mỗi mức một dòng "Liên tục (prime): 180 kVA / 145 kW" (nhiều số: khoảng nhỏ–lớn mỗi đơn vị).
   const range = (vs, u) => { const v = vs.filter((x) => x != null); if (!v.length) return ""; const a = Math.min(...v), b = Math.max(...v); return a === b ? `${num(a)} ${u}` : `${num(a)}–${num(b)} ${u}`; };
@@ -435,4 +489,5 @@
   root.GenbidToMay = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   Object.assign(api, extra); // ba-viec-man-hinh: dòng riêng, không sửa dòng `api` (nhánh khác cũng sửa dòng đó)
+  Object.assign(api, { lister }); // tang-toc-to-may: dòng riêng như trên
 })(typeof window !== "undefined" ? window : globalThis);
