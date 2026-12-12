@@ -1,0 +1,21 @@
+ca	mô tả	gate	runner kế	_ tệp sau	kết luận
+A	bình thường p9001+p9002	thoát 0, _cho-soat	thoát 0 "DỪNG: có _cho-soat"	_cho-soat _gate	DỪNG
+C	p9002 cắt cụt 5.000 byte	thoát 3, _dung nêu tệp	thoát 3; xoá _dung vẫn thoát 3	_dung _gate	DỪNG
+D	_gate-old.json hỏng	thoát 3, _dung	thoát 3; xoá _dung vẫn thoát 3	_dung	DỪNG
+E	p9001 có sheet không judge	thoát 3, _dung	thoát 3	_dung _gate	DỪNG
+K	gate không chạy	-	thoát 3 "2 tờ chưa qua chốt kiểm"	-	DỪNG
+R1	p9002 rỗng 0 byte	thoát 3	thoát 3	_dung	DỪNG
+R2	_gate-x.json rỗng	thoát 3	thoát 3	_dung	DỪNG
+R3	_gate-x.json = []	thoát 3	thoát 3	_dung	DỪNG
+R4	_gate-x.json ids null	-	thoát 3	-	DỪNG
+R5	_status.json rỗng	thoát 3	thoát 3	_dung	DỪNG
+R6	p9002 = null	thoát 3	thoát 3	_dung	DỪNG
+R7	id khác tên tệp	thoát 3	thoát 3	_dung	DỪNG
+R8	judge.keep null	thoát 3	thoát 3	_dung	DỪNG
+R9	sheet = {}	thoát 0, _cho-soat	thoát 0	_cho-soat	chốt được (không phải tệp hỏng)
+R12	hai lượt nối nhau L1 → xoá cho-soat → p9003	L2 chốt riêng p9003	thoát 3 trước gate L2	_gate-L1 _gate-L2	DỪNG
+R13b	re-run cùng run_id	_gate ghi đè mất p9001/p9002	thoát 3	-	DỪNG nhưng soát trùng (S3)
+R14	chốt rồi xoá _dung chưa sửa tệp	thoát 3	thoát 3	_dung	DỪNG
+R15	p9005.json rỗng + .part	thoát 3	thoát 3	_dung	DỪNG
+R16	_cho-soat.json rỗng	-	thoát 0 DỪNG	-	DỪNG
+K2	gate bị giết giữa _gate và _cho-soat (mô phỏng xoá _cho-soat)	-	thoát 0, đọc tiếp	_gate	LỌT (S1, không chặn)
