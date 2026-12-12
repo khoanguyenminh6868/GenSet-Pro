@@ -551,6 +551,21 @@
   // Ô gộp đọc cho MỘT model (gan-theo-vi-tri-cot-2, Khoa 02/12/2026 K1): luật chung KHÔNG gán ô gộp (một giá trị dưới nhiều model) cho model
   // nào; danh sách TƯỜNG MINH này (NCC + n + dòng nguồn NGUYÊN VĂN + model) gán giá trị của đúng dòng đó cho đúng cột model đó, như main
   // trước luật vị trí cột (số đúng, khớp tên dòng). Nguồn đổi chữ dòng → hết hiệu lực, dòng lại không đọc. Model khác của dòng không nhận gì.
+  // Lines at the top of a one-genset label sheet that are the page's summary of its ENGINE, not of the set (kingway-biogas,
+  // điều phối 12/12/2026): kingway n118 / n119 open with "Model: YC6C935N-D30" / "Rated /Standby Power(KW): 500/628" /
+  // "Cylinder Number: 6" (the SDEC gas engine, repeated in the engine block lower down), then the set's own block "| Model |
+  // KGD625BS", "| Prime Power: | 625KVA/500KW", "| Standby Power | 688KVA/550KW"… Read with them, the first "Model" (the engine
+  // code) became the genset's name and "500/628" its standby (a kVA / kW pair by ratio). An explicit list of supplier + n + the
+  // lines word for word (the page changed → read as before), not a rule; the lines stay in the saved table. The pages of the
+  // same layout whose summary is the set's own (n102 "Model: KGY250L", n117 "Model: KGD250B") are not on it. Test
+  // suppliers/kingway-biogas.test.mjs.
+  const LEAD_SKIP = [
+    { supplierId: "kingway-power", n: [118, 119], lines: ["Model: YC6C935N-D30", "Rated /Standby Power(KW): 500/628", "Cylinder Number: 6"], why: "điều phối 12/12/2026 (kingway-biogas)" },
+  ];
+  const leadSkip = (s, t0, rows) => {
+    const x = LEAD_SKIP.find((y) => y.supplierId === s.id && y.n.includes(+t0.n) && y.lines.every((l, i) => String((t0.rows || [])[i] ?? "").trim() === l));
+    return x && rows.length >= x.lines.length && x.lines.every((l, i) => String(rows[i] ?? "").trim() === l) ? rows.slice(x.lines.length) : rows;
+  };
   const MERGED_CELL_TO = [
     ...[["| 缸径×行程（mm） | 90×98.2", "đường kính × hành trình"], ["| 排量（L） | 2.499", "dung tích"]].map(([line, what]) => ({ supplierId: "yunnei-power", n: 104, line, model: "YN25PLUS",
       why: `[yunnei-power n104] ${what} ghi một ô dưới ba model YN25PLUS / YN25PLUS160 / YN25PLUS170: chỉ YN25PLUS (cột đầu, tên dòng YN25PLUS) nhận` })),
@@ -2523,7 +2538,7 @@
         // the next engine line or the end): the same engine named again (acepow n123 "Engine Model: | AP292F" then "Engine Model | AP292F") and the tail of
         // "Engine Model: X" lines of related products after a page's own table (acepow) has none.
         const multiEng = !engSplit && famKinds.size >= 2 && eStarts.some((i, k) => k > 0 && (eStarts[k + 1] ?? t.rows.length) - i - 1 >= 3 && !eStarts.slice(0, k).some((j) => engLine(t.rows[j]) === engLine(t.rows[i])));
-        const blocks = cfBlock ? [cfBlock] : sec ? [sec] : starts.length >= 2 ? starts.map((i, k) => t.rows.slice(i, starts[k + 1] ?? t.rows.length)) : engSplit ? eStarts.map((i, k) => t.rows.slice(i, Math.min(eStarts[k + 1] ?? t.rows.length, i + 4))) : [[...(t.header || []), ...t.rows]];
+        const blocks = cfBlock ? [cfBlock] : sec ? [sec] : starts.length >= 2 ? starts.map((i, k) => t.rows.slice(i, starts[k + 1] ?? t.rows.length)) : engSplit ? eStarts.map((i, k) => t.rows.slice(i, Math.min(eStarts[k + 1] ?? t.rows.length, i + 4))) : [[...(t.header || []), ...leadSkip(s, t0, t.rows)]];
         const merged = MERGED_CELL_TO.filter((x) => x.supplierId === s.id && x.n === t.n);
         const spans = COLUMN_SPAN.filter((x) => x.supplierId === s.id && x.n === t.n);
         const headKeys = HEADING_KEYS.filter((x) => x.supplierId === s.id && t.n >= x.from && t.n <= x.to);
