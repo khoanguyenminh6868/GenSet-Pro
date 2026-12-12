@@ -1,7 +1,8 @@
-- 2026-12-12 ~11:45 UTC — XONG cả hai việc, hai PR NHÁP, chưa merge, CI xanh.
-- PR A #1497 `claude/cdt-yeu-cau-mo` đầu 9f72dd0f (base main): yêu cầu kỹ thuật lấy thêm Phân tích lite của gói đang mở; CI web/server xanh.
-- PR B #1501 `claude/cdt-thong-tin-thang` đầu 5eb0ef01: bot `investors` + lịch GenBid-Bot.ps1 + màn địa chỉ / ngày lấy / link nguồn; CI 7/7 xanh (bot, bot-ps, bot-ps-win, api, web, server).
-- Đọc trang thật trên Actions (nhánh thử `claude/thu-cdt-muasamcong`, chỉ đọc): 5 mã OK, 15,6 s/đơn vị; 765 mã → lượt đầu ≈ 3,3 h; ≈ 0,6 MB Supabase.
-- Báo cáo: `nghiem-thu/chu-dau-tu-thang.md` + ảnh `nghiem-thu/chu-dau-tu-thang/`.
-- Chờ Khoa: (1) làm mới bản > 30 ngày (brief) ↔ bộ nhớ #1496 "chỉ CĐT mới": đã làm theo #1496, biến `GENBID_INVESTOR_REFRESH_DAYS` mặc định tắt; (2) bù Phân tích hằng tháng cho mục yêu cầu: chưa làm; (3) feed không có investorCode; (4) xác nhận link nguồn ngoài SHOW_SRC.
-- Bị chặn: `send_message` về điều phối bị từ chối (phiên điều phối chạy trên máy, phiên này không được nối). Nhánh thử `claude/thu-cdt-muasamcong` chưa xoá (để điều phối xem; xoá khi không cần).
+- 2026-12-12 ~12:40 UTC — XONG lần 2 (theo đính chính điều phối 11:00 / 11:07 UTC). Hai PR NHÁP, chưa merge, CI 7/7 xanh cả hai, sạch với main.
+- PR A #1497 `claude/cdt-yeu-cau-mo` đầu ab908dba: yêu cầu kỹ thuật luôn cập nhật (Phân tích cả gói đã đóng, ngày dữ liệu mới nhất, số gói thiếu chữ), lượt bù tháng `reqfill` (không AI), luật phụ kiện (+6 / −26 phần).
+- PR B #1501 `claude/cdt-thong-tin-thang` đầu db15c407: thông tin đơn vị muasamcong, lấy một lần (765 mã) + chủ đầu tư mới sau Sync, không lịch tháng.
+- #1497 và #1501 xung đột NHAU (GenBid-Bot.ps1, ingest.js, requests.js, investor.js): PR merge sau phải gộp main.
+- Nguồn không tự mới: bidhist đọc lần cuối 26/11, 285 gói máy phát không có chữ yêu cầu, 292 chưa có Phân tích.
+- Báo cáo: `nghiem-thu/chu-dau-tu-thang.md` + `.tsv` + ảnh `nghiem-thu/chu-dau-tu-thang/`.
+- Chờ Khoa: (1) bật phần Claude (`specs`) cho gói mới: ~2–3 USD/tháng ước, chưa đo; (2) feed thiếu investorCode; (3) xác nhận link nguồn ngoài SHOW_SRC.
+- Bị chặn: `send_message` về điều phối bị từ chối. Nhánh thử `claude/thu-cdt-muasamcong` chưa xoá.
