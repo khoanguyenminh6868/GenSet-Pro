@@ -45,10 +45,6 @@ param(
     [string[]]$ScheduleTimes = @('10:10', '14:10', '18:10'),
     # Mốc lịch theo giờ Việt Nam (UTC+7, không đổi giờ mùa hè), kể cả khi máy chạy giờ khác (sandbox Vercel chạy UTC).
     [double]$ScheduleUtcOffset = 7,
-    # Bù nguồn "Yêu cầu kỹ thuật hay gặp" mỗi tháng (điều phối 12/12/2026): lượt "reqfill" ở làn trình duyệt khi không có Sync /
-    # Lấy tệp chờ (genbid-sync.js reqfill tự xét lịch tháng, khoá hai máy, 20 phút mỗi lượt, lượt sau làm tiếp; không dùng AI).
-    # Ngày nào được thử: ReqFillDays (@() = tắt).
-    [string[]]$ReqFillDays = @('Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'),
     # Gợi ý cấu hình (tab "Cấu hình gợi ý", Khoa 2026-10-28): bản sao repo GenSet-Pro (nhánh main) trên máy này.
     [string]$RepoDir = (Join-Path $Root 'GenSet-Pro'),
     [switch]$Once,
@@ -90,10 +86,6 @@ $ScheduleFile = Join-Path $Root '.genbid-bot-schedule.json'
 # Sync theo lịch lỗi hoặc chết giữa chừng: chạy lại mốc đó, tối đa 3 lượt, cách nhau 15 phút (Khoa 24/11/2026).
 $ScheduleMaxTries = 3
 $ScheduleRetryMinutes = 15
-# Lượt bù hằng tháng: { month, doneAt, nextAt } do genbid-sync.js reqfill ghi (máy này); thử lại tối đa 10 phút một lần.
-$ReqFillFile = Join-Path $Root '.genbid-reqfill.json'
-$ReqFillEveryMinutes = 10
-$script:ReqFillNext = [datetime]::MinValue
 $LogDir = Join-Path $Root 'genbid-bot-logs'
 New-Item -ItemType Directory -Force $LogDir | Out-Null
 $Utf8 = New-Object Text.UTF8Encoding $false
@@ -173,19 +165,6 @@ function Get-Pending([switch]$Running, [switch]$BeatOnly) {
 function Get-ScheduleNow {
     $n = Get-Date
     $n.AddHours($ScheduleUtcOffset - [TimeZoneInfo]::Local.GetUtcOffset($n).TotalHours)
-}
-
-# Có nên khởi động lượt bù hằng tháng không (chỉ phần rẻ; lịch đầy đủ ở monthlyDue của sync-pure.js): ngày trong ReqFillDays,
-# chưa thử trong 10 phút, tệp .genbid-reqfill.json không ghi tháng này đã xong hay giờ thử lại chưa tới. $vn: giờ VN; $now: giờ máy.
-function Test-ReqFillRound([datetime]$vn, [datetime]$now) {
-    if ($ReqFillDays -notcontains $vn.DayOfWeek.ToString()) { return $false }
-    if ($now -lt $script:ReqFillNext) { return $false }
-    $s = Read-Json $ReqFillFile $null
-    if ($s) {
-        if ($s.month -eq $vn.ToString('yyyy-MM') -and $s.doneAt) { return $false }
-        if ($s.nextAt) { try { if ($now.ToUniversalTime() -lt ([datetime]$s.nextAt).ToUniversalTime()) { return $false } } catch {} }
-    }
-    return $true
 }
 
 # Các yêu cầu đang chờ, theo chữ ký -> tài liệu sẽ gửi lại web nếu lượt worker không trả lời được.
@@ -670,7 +649,6 @@ function Invoke-Job {
             'browser' {
                 $files = @($sigs -like 'files:*')
                 $reason = if ($files.Count) { Invoke-Script 'files' @('--only', (($files | ForEach-Object { Key-Of $_ }) -join ',')) $sigs }
-                    elseif (@($sigs -like 'reqfill:*').Count) { Invoke-Script 'reqfill' @('--host', (Get-RunHost), '--last-sync', "`"$($j.lastSync)`"") $sigs }
                     elseif ($j.slot) { Invoke-Script 'sync' @('--force', '--scheduled', "`"$($j.slot)`"") $sigs }
                     else { Invoke-Script 'sync' @() $sigs }
             }
@@ -913,12 +891,6 @@ try {
                                 Start-Lane 'browser' @("schedule:$slotKey") @{ slot = $slotKey }
                                 $syncStarted = $true
                             }
-                        }
-                        # Bù nguồn "Yêu cầu kỹ thuật hay gặp" hằng tháng: chỉ khi vòng này không Sync; genbid-sync.js reqfill tự xét
-                        # lịch / khoá và ghi .genbid-reqfill.json (tháng đã xong, giờ thử lại) để vòng này khỏi khởi động node vô ích.
-                        if (-not $syncStarted -and (Test-ReqFillRound $vn $now)) {
-                            $script:ReqFillNext = $now.AddMinutes($ReqFillEveryMinutes)
-                            Start-Lane 'browser' @("reqfill:$($vn.ToString('yyyy-MM'))") @{ lastSync = [string]$script:WebLastSlot }
                         }
                     }
                 }

@@ -285,3 +285,23 @@ test("tỉnh hiện theo phần có tiền tố Tỉnh / Thành phố / TP.; lý
   assert.equal(INV.reasonKind("E-HSDT không hợp lệ"), "valid");
   assert.equal(INV.reasonKind("Không đáp ứng yêu cầu của E-HSMT"), "other");
 });
+
+test("yêu cầu kỹ thuật: reqtext (Chương V Sync đã đọc cho gói MỚI) là nguồn chữ của gói đang mở; không trùng khi bidhist đã có chữ; không phải AI", () => {
+  const t = (k, o = {}) => ({ _key: k, notifyNo: k, bidName: "Mua sắm máy phát điện 200 kVA", investorName: "Bệnh viện A", open: true, ...o });
+  const RQ = { n1: { notifyNo: "n1", text: "Động cơ xuất xứ G7. Đầu phát Châu Âu", src: "Chương V trong thông báo mời thầu", at: "2026-12-05T01:00:00Z" },
+    n2: { notifyNo: "n2", text: "Xuất xứ G7", src: "Chương V trong thông báo mời thầu", at: "2026-12-06T01:00:00Z" } };
+  const docs = { n2: doc("n2", { config: { text: "Xuất xứ G7 (bidhist)", src: "HSMT webform" }, lots: [] }) };
+  const tenders = [t("n1"), t("n2"), t("n3")];
+  const g = INV.build(tenders, docs, { analyses: () => null, reqtexts: RQ }).find("Bệnh viện A");
+  const D = INV.detail(g), n = Object.fromEntries(D.reqs.map((r) => [r.id, r]));
+  assert.equal(D.withText.n, 2); // n1 (reqtext), n2 (bidhist; reqtext của n2 không tính lần hai)
+  assert.equal(n.g7.n, 2); assert.equal(n.eu.n, 1);
+  assert.deepEqual(D.reqSrc.openNoAna.ids, ["n3"]); // n1 có chữ từ reqtext nên không còn là "chưa có Phân tích"
+  assert.equal(D.reqSrc.latest, "2026-12-05T01:00:00Z"); // ngày dữ liệu mới nhất: giờ Sync đọc Chương V của n1
+  const row = g.tenders.find((r) => r.key === "n1");
+  assert.equal(row.cfgSrc, "Chương V trong thông báo mời thầu");
+  assert.equal(g.tenders.find((r) => r.key === "n2").cfgSrc, "HSMT webform"); // bidhist ưu tiên
+  // Không có reqtext: như trước.
+  const g0 = INV.build(tenders, docs, { analyses: () => null }).find("Bệnh viện A");
+  assert.equal(INV.detail(g0).withText.n, 1);
+});

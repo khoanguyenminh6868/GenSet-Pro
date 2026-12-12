@@ -1319,44 +1319,47 @@ const newTextSet = (now = Date.now()) => "t" + Number(now).toString(36);
 // The ids of the chunks a manifest points to (to delete an older set once the new manifest is saved).
 const hsmtTextIds = (key, hsmt) => Array.from({ length: (hsmt && hsmt.textChunks) || 0 }, (_, i) => hsmtTextId(key, hsmt, i));
 
-// ---------- Bù nguồn của mục "Yêu cầu kỹ thuật hay gặp" mỗi tháng (điều phối 12/12/2026; genbid-sync.js reqfill) ----------
-// Nguồn của mục (màn Chủ đầu tư): bidhist config.text (Chương V bot đọc, history-config), cột xuất xứ yêu cầu của hàng trúng
-// (history) và Phân tích. bidhist KHÔNG tự mới: chỉ lệnh `history` (chạy tay) ghi, Sync theo lịch không đọc lịch sử; history-config
-// chỉ đọc gói chưa rõ công suất. Lượt tháng (không dùng AI): đọc gói mới có kết quả vào bidhist, rồi đọc Chương V cho gói máy phát
-// còn THIẾU chữ yêu cầu (không đọc lại gói đã có). Phân tích bằng Claude cho gói chưa có Phân tích: chỉ đếm (aiPending), chưa bật.
+// ---------- Nguồn chữ của mục "Yêu cầu kỹ thuật hay gặp" (màn Chủ đầu tư), làm trong Sync hằng ngày (Khoa 12/12/2026 qua điều phối) ----------
+// Nguồn của mục: bidhist config.text (Chương V bot đọc), cột xuất xứ yêu cầu của hàng trúng, Phân tích, và reqtext/<TBMT> (Chương V
+// mà Sync đã đọc trong thông báo mời thầu của gói MỚI, không mở thêm trang). KHÔNG lịch tháng, KHÔNG AI. Gói cũ thiếu chữ: tối đa
+// REQ_BACKFILL_MAX gói sau mỗi Sync; hết thì tự dừng; tệp không đọc được 2 lần thì ghi dấu `config.unreadable`, không thử mãi.
 const hasReqOrigin = (d) => (d?.lots || []).some((l) => (l?.goods || []).some((g) => String(g?.reqOrigin || "").trim()));
-// Gói thiếu chữ yêu cầu: không config.text, không cột xuất xứ yêu cầu, không Phân tích (anaIds: id của analysis/<TBMT>).
-const reqTextMissing = (d, anaIds) => !String(d?.config?.text || "").trim() && !hasReqOrigin(d) && !anaIds?.has?.(d?.notifyNo);
-// Gói lượt tháng đọc Chương V: gói máy phát có trang kết quả (url), thiếu chữ, chưa đọc HSMT lần nào (cache của history-config).
-function reqFillTargets(bidhist, anaIds, cache = {}) {
-  return (bidhist || []).filter((d) => d && d.url && d.notifyNo && isGenset(d) && !cache[d.notifyNo] && reqTextMissing(d, anaIds));
+// Gói thiếu chữ yêu cầu: không config.text, không cột xuất xứ yêu cầu, không Phân tích (anaIds: id của analysis/<TBMT>), không reqtext.
+const reqTextMissing = (d, anaIds, reqIds) => !String(d?.config?.text || "").trim() && !hasReqOrigin(d) && !anaIds?.has?.(d?.notifyNo) && !reqIds?.has?.(d?.notifyNo);
+const REQ_BACKFILL_MAX = 10, REQ_UNREADABLE_TRIES = 2;
+// Gói cũ cần đọc Chương V: gói máy phát có trang kết quả (url), thiếu chữ, chưa đọc HSMT lần nào (cache của history-config), chưa bị
+// đánh dấu không đọc được; mới nhất trước; tối đa max.
+function reqFillTargets(bidhist, anaIds, cache = {}, { reqIds = null, max = REQ_BACKFILL_MAX } = {}) {
+  return (bidhist || []).filter((d) => d && d.url && d.notifyNo && isGenset(d) && !cache[d.notifyNo] && !d.config?.unreadable && reqTextMissing(d, anaIds, reqIds))
+    .sort((a, b) => String(b.notifyNo).localeCompare(String(a.notifyNo))).slice(0, max);
 }
-// Gói máy phát chưa có Phân tích (phần cần Claude nếu Khoa bật).
-const reqAiPending = (bidhist, anaIds) => (bidhist || []).filter((d) => d && isGenset(d) && !anaIds?.has?.(d.notifyNo)).length;
-// Lịch "mỗi tháng một lượt" (dùng chung cho lượt tháng của bot): ngày làm việc (thứ Hai–Sáu giờ VN) từ ngày làm việc đầu tháng,
-// sau Sync của ngày, không bắt đầu khi mốc Sync kế < gapMin phút, tháng đã xong thì thôi, sang tháng mới tự gồm phần còn thiếu;
-// round = <coll>/current { month, host, leaseUntil, doneAt }: máy khác giữ khoá còn hạn thì chờ. Trả { due, why, month }.
-function monthlyDue({ now = Date.now(), offsetH = 7, slots = ["10:10", "14:10", "18:10"], round = null, host = "", lastSync = "", gapMin = 30 } = {}) {
-  const vn = new Date(now + offsetH * 3600e3), y = vn.getUTCFullYear(), m = vn.getUTCMonth(), d = vn.getUTCDate(), dow = vn.getUTCDay();
-  const p2 = (n) => String(n).padStart(2, "0"), month = `${y}-${p2(m + 1)}`, today = `${month}-${p2(d)}`;
-  const no = (why) => ({ due: false, why, month });
-  if (dow === 0 || dow === 6) return no("cuối tuần");
-  let first = 1;
-  while ([0, 6].includes(new Date(Date.UTC(y, m, first)).getUTCDay())) first++;
-  if (d < first) return no("chưa tới ngày làm việc đầu tháng");
-  if (round && round.month === month && round.doneAt) return no(`tháng ${month} đã xong`);
-  const mins = vn.getUTCHours() * 60 + vn.getUTCMinutes(), at = (s) => { const [h, mm] = String(s).split(":").map(Number); return h * 60 + mm; };
-  const sorted = [...slots].sort((a, b) => at(a) - at(b));
-  if (!sorted.length || mins < at(sorted[0])) return no("chờ Sync đầu ngày");
-  if (String(lastSync || "") < `${today} ${sorted[0]}`) return no("Sync hôm nay chưa chạy xong");
-  const next = sorted.find((s) => at(s) > mins);
-  if (next && at(next) - mins < gapMin) return no(`sắp tới Sync ${next}`);
-  if (round && round.host && round.host !== host && Date.parse(round.leaseUntil) > now) return no(`máy ${round.host} đang làm`);
-  return { due: true, why: "", month };
+// Chữ yêu cầu từ thông báo mời thầu mà Sync đã đọc (notice/<TBMT>.chapters, các chương webform): chỉ Chương V (yêu cầu về kỹ thuật),
+// tóm tắt như history-config (config.text). null khi gói không có chương V đọc được. Không mở thêm trang, không AI.
+function noticeReqText(notice) {
+  const ch = (notice?.chapters || []).find((c) => /^Chương\s+V(?![IVX])/iu.test(String(c?.name || "").trim()) && String(c?.text || "").length > 200);
+  if (!ch) return null;
+  const cfg = histConfigOf(ch.text, "Chương V trong thông báo mời thầu");
+  return cfg.text ? { text: cfg.text, src: cfg.src, at: cfg.at } : null;
+}
+// Gói của feed (Sync) thành các trường đầu của bidhist như histTender (chỉ trường feed có).
+function histFromFeed(t) {
+  return { notifyNo: t.notifyNo, bidName: t.bidName || "", investorName: t.investorName || "", investorCode: String(t.investorCode || "").replace(/^vn/i, ""),
+    procuringEntityName: t.procuringEntityName || "", location: t.location || "", bidForm: t.bidForm || "", field: t.field || "", isInternet: !!t.isInternet,
+    publicDate: t.publicDate || null, bidCloseDate: t.bidCloseDate || null, estimatedPrice: t.estimatedPrice ?? null };
+}
+const histBidders = (d) => (d?.lots || []).reduce((n, l) => n + (l?.bidders || []).length, 0);
+// Ghi bidhist/<TBMT> từ trang kết quả Sync vừa mở: KHÔNG ghi đè bản đầy đủ hơn bằng bản thiếu (bản đã có kết quả cuối thay bản
+// chưa có; ít nhà thầu hơn thì không thay); giữ config và các trường bản cũ có mà bản mới không có. Trả doc cần ghi, hoặc null.
+function histKeepFuller(old, fresh) {
+  if (!fresh || !Array.isArray(fresh.lots) || !fresh.lots.length) return null;
+  if (!old) return fresh;
+  if (old.final && !fresh.final) return null;
+  if (!!old.final === !!fresh.final && histBidders(fresh) < histBidders(old)) return null;
+  return { ...old, ...fresh, ...(old.config && !fresh.config ? { config: old.config } : {}) };
 }
 
 module.exports = {
-  hasReqOrigin, reqTextMissing, reqFillTargets, reqAiPending, monthlyDue,
+  hasReqOrigin, reqTextMissing, reqFillTargets, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, noticeReqText, histFromFeed, histKeepFuller,
   hsmtTextId, newTextSet, hsmtTextIds,
   ANALYSIS_FIELDS, unwrapAnalysis, analysisEmpty, missedAuto,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk,

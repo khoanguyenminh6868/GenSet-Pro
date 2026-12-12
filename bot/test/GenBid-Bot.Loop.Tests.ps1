@@ -42,9 +42,7 @@ Describe 'GenBid-Bot.ps1: vòng quét' {
         function global:Run-Loop([string]$Root, [datetime]$Now, [hashtable]$Extra = @{}) {
             $global:Urls = @(); $global:Spawned = @(); $global:Posted = @{}
             $p = @{ Root = $Root; Endpoint = 'http://fake/api/requests?kind=all'; RepoDir = "$Root/repo"; Once = $true; GatherSeconds = 0; PollSeconds = 1
-                ScheduleDays = @('Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'); ScheduleUtcOffset = [TimeZoneInfo]::Local.GetUtcOffset($Now).TotalHours
-                # Lượt bù hằng tháng tắt ở các ca khác (Context 'bù yêu cầu kỹ thuật hằng tháng' bật lại).
-                ReqFillDays = @() }
+                ScheduleDays = @('Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'); ScheduleUtcOffset = [TimeZoneInfo]::Local.GetUtcOffset($Now).TotalHours }
             foreach ($k in @($Extra.Keys)) { if ($null -eq $Extra[$k]) { $p.Remove($k) } else { $p[$k] = $Extra[$k] } }
             Use-Env @{ USERPROFILE = $Root } { Use-FakeNow $Now { & $global:BotCopy @p 6>&1 | Out-Null } }
             Get-LoopState $Root
@@ -85,48 +83,10 @@ Describe 'GenBid-Bot.ps1: vòng quét' {
         }
     }
 
-    Context 'bù yêu cầu kỹ thuật hằng tháng (điều phối 12/12/2026)' {
-        # 16/11/2026 thứ Hai; lịch đầy đủ (ngày làm việc đầu tháng, sau Sync, khoá hai máy) do genbid-sync.js reqfill xét.
-        It 'ngày làm việc, mốc Sync đã chạy, không yêu cầu chờ: một lượt browser "reqfill:<tháng>" mang mốc Sync của web' {
-            $global:Pend.schedule = @{ last = '2026-11-16 10:10' }
+    Context 'không còn lượt bù theo tháng (điều phối 12/12/2026: việc đó làm trong Sync hằng ngày)' {
+        It 'ngày làm việc, đã Sync, không yêu cầu chờ: không khởi động lượt nào (không "reqfill")' {
             $r = New-BotRoot; Write-BotJson "$r/.genbid-bot-schedule.json" @{ last = '2026-11-16 10:10' }
-            $s = Run-Loop $r (At '10:45' '2026-11-16') @{ ReqFillDays = $null }
-            Assert-Eq @($s.Jobs).Count 1
-            Assert-Eq $s.Jobs[0].lane 'browser'
-            Assert-Eq @($s.Jobs[0].sigs) @('reqfill:2026-11')
-            Assert-Eq $s.Jobs[0].lastSync '2026-11-16 10:10'
-        }
-        It 'cuối tuần (mặc định): không; tới mốc Sync: chỉ Sync, không chen' {
-            $r = New-BotRoot; Write-BotJson "$r/.genbid-bot-schedule.json" @{ last = '2026-11-14 10:10' }
-            Assert-Eq @((Run-Loop $r (At '10:45') @{ ReqFillDays = $null }).Jobs).Count 0
-            $s = Run-Loop (New-BotRoot) (At '10:15' '2026-11-16') @{ ReqFillDays = $null }
-            Assert-Eq @($s.Jobs).Count 1
-            Assert-Eq @($s.Jobs[0].sigs) @('schedule:2026-11-16 10:10')
-        }
-        It 'có Lấy tệp chờ: Lấy tệp, không chen lượt bù' {
-            $global:Pend.files = @(Req 'K1')
-            $r = New-BotRoot; Write-BotJson "$r/.genbid-bot-schedule.json" @{ last = '2026-11-16 10:10' }
-            $s = Run-Loop $r (At '10:45' '2026-11-16') @{ ReqFillDays = $null }
-            Assert-Eq @($s.Jobs).Count 1
-            Assert-Eq @($s.Jobs[0].sigs) @('files:K1|2026-11-14T01:00:00.000Z')
-        }
-        It 'tháng đã xong (tệp .genbid-reqfill.json): không; giờ thử lại chưa tới: không; đã qua: có; tháng sau: có' {
-            $r = New-BotRoot; Write-BotJson "$r/.genbid-bot-schedule.json" @{ last = '2026-11-16 10:10' }
-            Write-BotJson "$r/.genbid-reqfill.json" @{ month = '2026-11'; doneAt = '2026-11-02T05:00:00Z'; nextAt = '' }
-            Assert-Eq @((Run-Loop $r (At '10:45' '2026-11-16') @{ ReqFillDays = $null }).Jobs).Count 0
-            Write-BotJson "$r/.genbid-reqfill.json" @{ month = '2026-11'; doneAt = ''; nextAt = (At '11:30' '2026-11-16').ToUniversalTime().ToString('o') }
-            Assert-Eq @((Run-Loop $r (At '10:45' '2026-11-16') @{ ReqFillDays = $null }).Jobs).Count 0
-            Assert-Eq @((Run-Loop $r (At '11:45' '2026-11-16') @{ ReqFillDays = $null }).Jobs).Count 1
-            Remove-Item "$r/.genbid-bot-jobs/*" -Force
-            Write-BotJson "$r/.genbid-reqfill.json" @{ month = '2026-11'; doneAt = '2026-11-02T05:00:00Z'; nextAt = '' }
-            Write-BotJson "$r/.genbid-bot-schedule.json" @{ last = '2026-12-01 10:10' }
-            Assert-Eq @((Run-Loop $r (At '10:45' '2026-12-01') @{ ReqFillDays = $null }).Jobs[0].sigs) @('reqfill:2026-12')
-        }
-        It 'lượt bù đang chạy (làn browser bận): không khởi động thêm' {
-            $r = New-BotRoot; Write-BotJson "$r/.genbid-bot-schedule.json" @{ last = '2026-11-16 10:10' }
-            Write-Job $r 'browser' @('reqfill:2026-11') $true | Out-Null
-            $s = Run-Loop $r (At '10:45' '2026-11-16') @{ ReqFillDays = $null }
-            Assert-Eq @($s.Jobs).Count 1
+            Assert-Eq @((Run-Loop $r (At '10:45' '2026-11-16')).Jobs).Count 0
         }
     }
 

@@ -176,13 +176,14 @@
   // ana: Phân tích (lite) của gói; analysesReady false: trang chưa tải xong Phân tích. Điều phối 12/12/2026: gói Phân tích lúc còn
   // mở thì sau khi đóng vẫn dùng Phân tích đó (cả bản `specs` bot đọc Chương V của gói cũ); gói đã đóng không có Phân tích thì
   // không ghi "chưa có Phân tích" (nguồn của gói đã đóng là Chương V / xuất xứ yêu cầu của lịch sử thầu).
-  function tenderOf(t, d, ownTax, ana = null, analysesReady = true, analysesFailed = false) {
+  // rq: reqtext/<TBMT> (Chương V trong thông báo mời thầu mà Sync đã đọc, gói MỚI; bản gọn cỡ config.text): dùng khi bidhist chưa có chữ.
+  function tenderOf(t, d, ownTax, ana = null, analysesReady = true, analysesFailed = false, rq = null) {
     const key = t?._key || t?.notifyNo || d?.notifyNo;
     const live = !!t?.open && !(!!t?.cancelled || d?.status === "DHTBMT");
     const anaText = anaTextOf(ana);
     const loc = t?.location || d?.location || "";
     const lots = d ? lotRowsOf(key, d, ownTax) : [];
-    const cfg = String(d?.config?.text || "");
+    const cfg = String(d?.config?.text || "") || String(rq?.text || "");
     return {
       key, notifyNo: t?.notifyNo || d?.notifyNo || key, bidName: t?.bidName || d?.bidName || "", inv: String(t?.investorName || d?.investorName || "").trim(),
       code: String(d?.investorCode || t?.investorCode || "").trim(), loc, prov: provName(loc), provKey: provKeyOf(loc),
@@ -190,11 +191,11 @@
       pub: t?.publicDate || d?.publicDate || "", close: t?.bidCloseDate || d?.bidCloseDate || "", opened: d?.openedAt || "",
       price: Number(t?.estimatedPrice ?? d?.estimatedPrice) || null, form: t?.bidForm || d?.bidForm || "", field: t?.field || d?.field || "",
       open: !!t?.open, cancelled: !!t?.cancelled || d?.status === "DHTBMT", hist: !!d, final: !!d?.final, url: d?.url || t?.sourceUrl || "",
-      cfg, cfgSrc: String(d?.config?.src || ""), lots,
+      cfg, cfgSrc: String(d?.config?.text ? d.config.src : rq?.text ? rq.src : d?.config?.src || ""), lots,
       // anaState: "done" có chữ Phân tích; gói đang mở: "none" chưa có / chưa xong / lỗi, "loading" trang chưa tải Phân tích, "failed" tải Phân tích bị lỗi (không phải chưa có); gói đã đóng
       // không có Phân tích: "". anaAt: giờ Phân tích; histAt: giờ bot đọc lịch sử thầu của gói (ngày dữ liệu mới nhất của mục).
       live, ana: anaText, anaState: anaText ? "done" : !live ? "" : analysesFailed ? "failed" : analysesReady ? "none" : "loading",
-      anaAt: anaText ? String(ana?.analyzedAt || "") : "", histAt: String(d?.config?.at || d?.at || ""),
+      anaAt: anaText ? String(ana?.analyzedAt || "") : "", histAt: String(d?.config?.at || d?.at || (!d?.config?.text && rq?.text ? rq.at : "") || ""),
     };
   }
 
@@ -204,12 +205,12 @@
   // gói máy phát (bot lọc khi lấy, Khoa thêm tay) nên không lọc lại, để bấm tên chủ đầu tư ở gói nào cũng ra trang.
   // deleted: gói người dùng đã xoá (state.deleted) không hiện, như danh sách gói (soát #1488 mục 2).
   // analyses: (key) => Phân tích của gói (bản lite đã tải; null khi không có), null khi trang chưa tải xong Phân tích, hoặc chuỗi "error" khi tải Phân tích bị lỗi.
-  function build(tenders, docs, { ownTax = "", now = Date.now(), deleted = null, analyses = undefined } = {}) {
+  function build(tenders, docs, { ownTax = "", now = Date.now(), deleted = null, analyses = undefined, reqtexts = null } = {}) {
     const B = BP(), isG = B.isGensetName || (() => true), byKey = new Map(), gone = (k) => !!deleted?.[k];
     for (const t of tenders || []) { const k = t._key || t.notifyNo; if (k && !gone(k)) byKey.set(k, t); }
     for (const [k, d] of Object.entries(docs || {})) if (!byKey.has(k) && !gone(k) && isG(d.bidName)) byKey.set(k, { _key: k, notifyNo: d.notifyNo || k, bidName: d.bidName });
     const anaOf = typeof analyses === "function" ? analyses : () => null;
-    const rows = [...byKey.entries()].map(([k, t]) => tenderOf({ ...t, _key: k }, docs?.[k], ownTax, anaOf(k), analyses !== null, analyses === "error")).filter((r) => r.inv || r.code);
+    const rows = [...byKey.entries()].map(([k, t]) => tenderOf({ ...t, _key: k }, docs?.[k], ownTax, anaOf(k), analyses !== null, analyses === "error", reqtexts?.[k])).filter((r) => r.inv || r.code);
     // Hợp nhất: cùng khoá tên, hoặc cùng MST.
     const parent = new Map(), find = (x) => { while (parent.get(x) !== x) { parent.set(x, parent.get(parent.get(x))); x = parent.get(x); } return x; };
     const node = (x) => { if (!parent.has(x)) parent.set(x, x); return x; }, join = (a, b) => { a = find(node(a)); b = find(node(b)); if (a !== b) parent.set(b, a); };
@@ -362,7 +363,7 @@
     const SORT = { n: ["Số gói máy phát", (g) => g.n], open: ["Gói đang mở", (g) => g.open.length], sum: ["Tổng giá gói", (g) => g.sum], last: ["Gói gần nhất", (g) => g.last], nb: ["Nhà thầu / phần", (g) => g.avgNb ?? -1], name: ["Tên A–Z", null] };
     function index() {
       const sig = env.sig();
-      if (!memo.idx || sig.length !== memo.sig.length || sig.some((x, i) => x !== memo.sig[i])) memo = { sig, idx: build(env.tenders(), env.docs(), { ownTax: env.OUR_TAX, now: Date.now(), deleted: env.deleted?.(), analyses: env.analyses ? env.analyses() : undefined }) };
+      if (!memo.idx || sig.length !== memo.sig.length || sig.some((x, i) => x !== memo.sig[i])) memo = { sig, idx: build(env.tenders(), env.docs(), { ownTax: env.OUR_TAX, now: Date.now(), deleted: env.deleted?.(), analyses: env.analyses ? env.analyses() : undefined, reqtexts: env.reqtexts ? env.reqtexts() : null }) };
       return memo.idx;
     }
     const vnd = (n) => (n ? env.fmtVnd(n) : "—");

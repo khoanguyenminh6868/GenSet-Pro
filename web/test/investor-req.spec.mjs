@@ -89,5 +89,22 @@ for (const device of ["máy tính", "điện thoại"]) {
         await expect(sec).toContainText("1 gói đang mở (1 từ Phân tích)");
       });
     });
+
+    // Điều phối 12/12/2026: Chương V mà Sync đã đọc cho gói MỚI (reqtext/<TBMT>) là nguồn chữ của gói đang mở, không AI, không tải thêm trang.
+    test.describe("reqtext của gói mới", () => {
+      test.use({ patch: { colls: { analysis: ANALYSIS, bidhist: BIDHIST, reqtext: { IB2699000103: { notifyNo: "IB2699000103", text: "Động cơ: xuất xứ G7 (BỊA)", src: "Chương V trong thông báo mời thầu", at: "2026-12-10T01:00:00.000Z" } } } } });
+      test("gói đang mở chưa có Phân tích nhưng có reqtext: tính vào chữ yêu cầu, không còn ghi chưa có Phân tích; reqtext về sau cũng tự cập nhật", async ({ page }) => {
+        await openApp(page, "#cdt/" + encodeURIComponent(INV));
+        await invAt(page, INV);
+        const sec = reqSec(page);
+        await expect(sec).toContainText("Trên 3 gói có chữ yêu cầu"); // 102 (Phân tích), 103 (reqtext), 104 (Chương V đã đóng)
+        await expect(sec.locator("li", { hasText: "G7" })).toContainText("3 gói");
+        await expect(sec.locator(".invnoana")).toContainText("2 gói đang mở chưa có Phân tích"); // 106, 107
+        await expect(sec.locator(".invfresh")).toContainText("Dữ liệu mới nhất của mục này: 10/12/2026");
+        await page.evaluate(() => window.__gb.push("reqtext", "IB2699000106", { notifyNo: "IB2699000106", text: "Đầu phát: Châu Âu (BỊA)", src: "Chương V trong thông báo mời thầu", at: "2026-12-11T01:00:00.000Z" }));
+        await expect(sec.locator(".invnoana")).toContainText("1 gói đang mở chưa có Phân tích");
+        await expect(sec.locator("li", { hasText: "Châu Âu" })).toContainText("2 gói");
+      });
+    });
   });
 }

@@ -1330,6 +1330,7 @@ async function initDb() {
   // Past generator tenders (bidhist, a few MB) sit in the tabs too: the list waits for them, so its count does not jump
   // from the open tenders to every past one after a reload (Khoa, 2026-11-02).
   loadHist();
+  if (invScr) loadReqText(); // màn Chủ đầu tư đã mở trước khi có db (mở thẳng bằng link): chữ yêu cầu của gói mới (reqtext) nạp ở đây
   // Mở thẳng bằng link (/#dong-co, /#nha-cung-cap…): openScreenFromUrl() đã chạy khi chưa có state.db nên needSup() thoát sớm;
   // nạp nhà cung cấp ở đây, màn hình đang mở tự vẽ lại khi dữ liệu về (supChanged).
   if (!$("#ov").hidden) needSup(); // modal() đã xoá hash khỏi URL, nên hỏi màn hình đang mở thay vì screenOfUrl()
@@ -1694,13 +1695,13 @@ let invScr = null, invHistAtOf = null, invHistAt = "";
 // Tạo lúc dùng lần đầu: các hàm vẽ (mBanner, filtToggle…) khai báo sau đoạn này trong tệp.
 const INV = () => (invScr ||= window.GenbidInvestor.screen({
   h, raw, fmtVnd, fmtDate, modal, mBanner, mScroll, filtToggle, bindFilt, filtNote, timeLeft, keyLink, BID_FORM, OUR_TAX, setScreenUrl,
-  load: () => loadHist(), ready: () => !!state.bidhist, docs: () => histDocs(), rawDocs: () => state.bidhist, deleted: () => state.deleted,
+  load: () => Promise.all([loadHist(), loadReqText()]).then(() => {}), ready: () => !!state.bidhist, reqtexts: () => state.reqtext, docs: () => histDocs(), rawDocs: () => state.bidhist, deleted: () => state.deleted,
   // Phân tích (bản lite trang đã tải) của gói đang mở cho mục Yêu cầu kỹ thuật; Phân tích rỗng / lỗi coi như chưa có (Khoa 12/12/2026).
   analyses: () => (state.loaded.analysis ? state.loadedErr.analysis ? "error" : (k) => { const a = analysisOf(k); return a && !analysisEmptyWhy(a) ? a : null; } : null),
   // Lần cuối bot đọc lịch sử thầu (bidhist `at` mới nhất): mục Yêu cầu kỹ thuật ghi để biết nguồn đã cũ chưa.
   histAt: () => { const b = state.bidhist; if (b !== invHistAtOf) { invHistAtOf = b; invHistAt = Object.values(b || {}).reduce((a, d) => (d?.at > a ? d.at : a), ""); } return invHistAt; },
   tenders: () => allTenders().filter((t) => !isProject(t)).map((t) => ({ ...t, open: !isClosed(t), cancelled: isCancelled(t) })),
-  sig: () => [state.bidhist, state.bidders, state.feed, state.seen, state.tracked, state.manual, state.deleted, state.analysis, state.loaded.analysis, state.loadedErr.analysis],
+  sig: () => [state.bidhist, state.bidders, state.feed, state.seen, state.tracked, state.manual, state.deleted, state.analysis, state.loaded.analysis, state.loadedErr.analysis, state.reqtext],
   bdLink: (id, name) => bdNameLink({ taxCode: id, name }),
   // Một gói từ màn Chủ đầu tư: đóng màn, mở gói; đóng gói thì về lại đúng chủ đầu tư (closeDrawer, back.inv).
   openTender: (key, back) => {
@@ -5553,6 +5554,19 @@ function loadHist() {
       if ($("#bdBody")) renderBidders();
       invScr?.refresh();
     }, () => { state.bidhist ||= {}; state.loaded.hist = true; res(); renderAll(); });
+  }));
+}
+// reqtext/<TBMT>: chữ yêu cầu kỹ thuật (Chương V) của gói MỚI do Sync lấy từ thông báo mời thầu, gọn (≤ ~6 KB / gói, thường vài trăm byte).
+// Chỉ màn Chủ đầu tư cần: tải MỘT lần khi mở màn lần đầu (như bidhist), không tải lúc mở trang; lỗi thì thôi (không có chữ này).
+let reqLoad = null;
+function loadReqText() {
+  if (!state.db) return Promise.resolve();
+  return (reqLoad ||= new Promise((res) => {
+    state.db.collection("reqtext").onSnapshot((snap) => {
+      const next = {};
+      snap.docs.forEach((d) => { next[d.id] = d.data(); });
+      state.reqtext = next; res(); renderSoon(); invScr?.refresh();
+    }, () => { res(); });
   }));
 }
 // Power in a name, genset names, supply vs repair, the power the bot read from a past HSMT: web/bidprice.js, shared with the bot.

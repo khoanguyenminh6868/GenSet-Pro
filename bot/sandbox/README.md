@@ -67,17 +67,18 @@ Tìm thông số NCC (cần biến `FIRECRAWL_KEY` trên Vercel: Settings → En
   máy bật lại sau đó không chạy bù mốc đó.
 - Sandbox thức vì yêu cầu web trong ngày thường mà mốc gần nhất chưa ai Sync thì cũng chạy bù mốc đó, như máy Windows.
 
-## Bù nguồn "Yêu cầu kỹ thuật hay gặp" hằng tháng (điều phối 12/12/2026)
-- Nguồn của mục (màn Chủ đầu tư): bidhist `config.text` (Chương V, `history-config`), cột xuất xứ yêu cầu của hàng trúng (`history`),
-  Phân tích (cả gói đã đóng). bidhist KHÔNG tự mới: chỉ `history` (chạy tay) ghi, Sync theo lịch không đọc lịch sử; `history-config`
-  chỉ đọc gói chưa rõ công suất. Đo 12/12/2026: 1.573 gói máy phát, 285 gói không có chữ nào (229 chưa tới lượt history-config, 50
-  đã có công suất nên không đọc Chương V, 6 tệp không đọc được); bidhist đọc lần cuối 26/11/2026.
-- `genbid-sync.js reqfill` (không dùng AI): một lần mỗi tháng `history` đọc gói mới có kết quả, rồi `history-config` đọc Chương V của
-  gói máy phát còn thiếu chữ (chưa đọc HSMT lần nào; không đọc lại gói đã có). `GenBid-Bot.ps1` giao lượt `reqfill:<tháng>` ở làn
-  trình duyệt khi không có Sync / Lấy tệp chờ (`ReqFillDays`, mặc định thứ Hai–Sáu); lệnh tự xét `monthlyDue` (ngày làm việc đầu
-  tháng, sau Sync, không sát mốc Sync kế 30 phút), khoá hai máy `reqfillround/current`, mỗi lượt ≤ 20 phút, lượt sau làm tiếp.
-  Xác minh / CAPTCHA: dừng, `stopWhy`, máy đó thôi 12 giờ. Sandbox chạy cùng vòng nên Vercel Cron cũng phủ khi mọi máy tắt.
-- Gói chưa có Phân tích (cần Claude, lệnh `specs`): chỉ đếm (`aiPending` ở `reqfillround/current`), CHƯA bật.
+## Nguồn chữ của mục "Yêu cầu kỹ thuật hay gặp": làm trong Sync hằng ngày (điều phối 12/12/2026, Khoa chốt)
+- KHÔNG còn lịch tháng (đã gỡ `reqfill`, `monthlyDue`, `ReqFillDays`, `reqfillround`), không dùng AI, không tự bù Phân tích.
+- Nguồn của mục (màn Chủ đầu tư): bidhist `config.text` (Chương V), cột xuất xứ yêu cầu của hàng trúng, Phân tích (cả gói đã đóng) và
+  `reqtext/<TBMT>` (gói MỚI).
+- Gói mới: Sync đã đọc thông báo mời thầu (`notice/<TBMT>`); nếu có Chương V webform, `noticeReqText` tóm tắt như `config.text` vào
+  `reqtext/<TBMT>` (chỉ gói máy phát; không mở thêm trang). Đo (dữ liệu giả): chương 12 / 30 / 60 KB → doc ≈ 366 byte; trần
+  `CONFIG_TEXT_MAX` 6.000 ký tự (≈ 12 KB UTF-8) / gói. Trang chỉ tải `reqtext` MỘT lần khi mở màn Chủ đầu tư lần đầu (như bidhist).
+- Gói vừa có kết quả: lượt `bidders` của Sync mở trang kết quả / biên bản thì ghi luôn `bidhist/<TBMT>` cùng dạng `historyRound`
+  (`histFromFeed` + `history-extract.js`), CHỈ gói máy phát Sync đang theo dõi, không quét lịch sử; `histKeepFuller` không ghi đè bản
+  đầy đủ hơn bằng bản thiếu (đã có kết quả cuối / nhiều nhà thầu hơn) và giữ `config`.
+- Gói cũ thiếu chữ: sau mỗi Sync đọc Chương V tối đa 10 gói (`REQ_BACKFILL_MAX`, mới nhất trước); hết thì tự dừng; tệp HSMT không tải được
+  2 lần (`.genbid-reqfail.json`) thì ghi dấu `config.unreadable` vào bidhist + cache, không thử mãi. Xác minh / CAPTCHA: dừng phần đó.
 
 ## Sổ tiền API chung
 Mỗi máy (máy Windows, sandbox) vẫn ghi sổ riêng `.anthropic-api-spend.jsonl`. Nhịp tim gửi phần riêng (`own`, tên máy, lần sửa
