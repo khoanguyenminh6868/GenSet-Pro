@@ -70,10 +70,10 @@ test("câu 1 (âm): bảng KHÔNG có dòng 'Alternator fan air flow' giữ airf
   // Nhãn không trơn: khoá theo nhãn như cũ.
   assert.equal(CAT.specKey("Cooling Air Flow 60 Hz"), "airflow");
   assert.equal(CAT.specKey("Cooling Air Flow"), "airflow");
-  // hipower: bảng có dòng gió đầu phát nhưng ô "28,393 scfm" / "2,839 scfm" luật hiện có coi là mã (isCode) → không đọc dòng nào (trước và sau như nhau).
+  // hipower: bảng có dòng gió đầu phát; từ gio-scfm-teksan (Khoa duyệt 12/12/2026) ô scfm đọc được → coolAir + airflow theo cùng luật này.
   assert.ok(sup("hipower").specTables.find((t) => t.n === 102).rows.includes("Alternator fan air flow: 2,839 scfm"));
   const h = specsOf(sup("hipower"), 102);
-  assert.ok(!h.some((x) => x.key === "coolAir" || x.key === "airflow"));
+  assert.ok(h.some((x) => x.key === "coolAir" && x.value === "28,393 scfm") && h.some((x) => x.key === "airflow" && x.value === "2,839 scfm"));
 });
 
 test("câu 2: westinpower 'Engine air flow' dưới đề mục 'Air intake' → intakeAir; mọi n của ngoại lệ có đề mục đó ngay trên trong tệp nguồn", () => {
