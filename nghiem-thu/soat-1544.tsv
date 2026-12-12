@@ -1,0 +1,67 @@
+nhóm	mức	n	tờ	nội dung	ghi chú
+lệch ô	B/A B	1261	Datasheet: PWY70	tên tệp ↔ model: nạp PWY70Y ↔ tờ PWY70	tên PDF khác model trong tờ
+lệch ô	B/A A	1338	Datasheet: PWY412D-60	freq: nạp null ↔ tờ 50	
+lệch ô	B/A B	1338	Datasheet: PWY412D-60	tên tệp -60 ↔ tần số: nạp 50 Hz ↔ tờ 60	
+lệch ô	B/A A	1432	Datasheet: PWSC550	đầu động cơ/đầu phát: nạp | 发动机 | 6ETAA12.8- ¦ | 发电机 | PA318E ¦ G310 ↔ tờ 2 ô	
+liệt kê	thông tin	1073	Datasheet: PWC300D	PRP đầu ≠ định mức: 216kW / 210kW	
+liệt kê	thông tin	1073	Datasheet: PWC300D	mức công suất không nạp (tờ có): prime 210kW/270kVA	
+liệt kê	thông tin	1168	Datasheet: PWC713-60	ESP đầu ≠ định mức: 560kW / 570kW	
+liệt kê	thông tin	1168	Datasheet: PWC713-60	mức công suất không nạp (tờ có): standby 570kW/713kVA	
+liệt kê	thông tin	1173	Datasheet: PWC850-60	tần số / vòng: | 型号：PWC850-60 | 440V丨60Hz丨1500RPM	
+liệt kê	thông tin	1339	Datasheet: PWY550-60	mức công suất không nạp (tờ có): prime 400kW/450kVA	
+liệt kê	thông tin	1339	Datasheet: PWY550-60	mức công suất không nạp (tờ có): standby 440kW/500kVA	
+liệt kê	thông tin	1432	Datasheet: PWSC550	mức công suất không nạp (tờ có): standby 440kW/550kVA	
+web ghi 'L' sau mã	thông tin	1192	Datasheet: PWP14	web: 403D-15G L; tờ: 403D-15G	không phải động cơ khác
+web ghi 'L' sau mã	thông tin	1194	Datasheet: PWP22	web: 404D-22G L; tờ: 404D-22G	không phải động cơ khác
+web ghi 'L' sau mã	thông tin	1219	Datasheet: PWP338	web: 1706A-E93TAG1 L; tờ: 1706A-E93TAG1	không phải động cơ khác
+web ghi 'L' sau mã	thông tin	1223	Datasheet: PWP385	web: 2206C-E13TAG2 L; tờ: 2206C-E13TAG2	không phải động cơ khác
+web ghi 'L' sau mã	thông tin	1224	Datasheet: PWP440	web: 2206C-E13TAG3 L; tờ: 2206C-E13TAG3	không phải động cơ khác
+web ghi 'L' sau mã	thông tin	1225	Datasheet: PWP440A	web: 2206D-E13TAG3 L; tờ: 2206D-E13TAG3	không phải động cơ khác
+web ghi 'L' sau mã	thông tin	1227	Datasheet: PWP501	web: 2506C-E15TAG1 L; tờ: 2506C-E15TAG1	không phải động cơ khác
+web ghi 'L' sau mã	thông tin	1228	Datasheet: PWP550	web: 2506C-E15TAG2 L; tờ: 2506C-E15TAG2	không phải động cơ khác
+web ghi 'L' sau mã	thông tin	1229	Datasheet: PWP550A	web: 2506D-E15TAG2 L; tờ: 2506D-E15TAG2	không phải động cơ khác
+web ghi 'L' sau mã	thông tin	1231	Datasheet: PWP650	web: 2806C-E18TAG1A L; tờ: 2806C-E18TAG1A	không phải động cơ khác
+web ghi 'L' sau mã	thông tin	1233	Datasheet: PWP715	web: 2806A-E18TAG2 L; tờ: 2806A-E18TAG2	không phải động cơ khác
+tờ có chữ, không nạp	thông tin		PEC控制器	| Function Contrast for PAUWAY AUTO MAINS | (UTILITY) FAILURE CONTROL MODULES ¦ | Modules | PEC4.52 | PEC4.62 | PEC6.02 	
+tờ có chữ, không nạp	thông tin		PWC2060	发电机组 ¦ 技术参数表 ¦ | 型号：PWC2060 | 400V丨50Hz丨1500RPM ¦ | 发动机 | 康明斯 ¦ | 发电机 | 利莱森玛 ¦ | KTA50-G16A | LSA 52.3 S6	
+tờ có chữ, không nạp	thông tin		PWC412M	发电机组 ¦ 技术参数表 ¦ | 型号：PWC412M | 400V丨50Hz丨1500RPM ¦ | 发动机 | 康明斯 ¦ | 发电机 | 利莱森玛 ¦ | M15-G5 | TAL A473 A	
+tờ có chữ, không nạp	thông tin		PWC500M	发电机组 ¦ 技术参数表 ¦ | 型号：PWC500M-60 | 440V丨60Hz丨1800RPM ¦ | 发动机 | 康明斯 ¦ | 发电机 | 利莱森玛 ¦ | M15-G6 | TAL A473 A	
+tờ có chữ, không nạp	thông tin		PWGM1250-技术参数-2026V1.0	燃气 ¦ 发电机组 ¦ | 1 | 技术参数表 ¦ PWGM 系列 ¦ POWER BY CUMMINS ¦ MWe	
+tờ có chữ, không nạp	thông tin		PWP777	发电机组 ¦ 技术参数表 ¦ | 型号：PWP777 | 400V丨50Hz丨1500RPM ¦ | 发动机 | 珀金斯 ¦ | 发电机 | 利莱森玛 ¦ | 2806A-E18TTAG4 | TAL A49 B	
+tờ có chữ, không nạp	thông tin		PWP847	发电机组 ¦ 技术参数表 ¦ | 型号：PWP847 | 400V丨50Hz丨1500RPM ¦ | 发动机 | 珀金斯 ¦ | 发电机 | 利莱森玛 ¦ | 2806A-E18TTAG5 | TAL A49 B	
+tờ có chữ, không nạp	thông tin		PWP88A	发电机组 ¦ 技术参数表 ¦ | 型号：PWP88A | 400V丨50Hz丨1500RPM ¦ | 发动机 | 珀金斯 ¦ | 发电机 | 利莱森玛 ¦ | 1104D-E44TAG1 | TAL A44 C	
+tờ có chữ, không nạp	thông tin		PWP900-60	发电机组 ¦ 技术参数表 ¦ | Model：PWP900-60 | 440V丨60Hz丨1800RPM ¦ | 发动机 | 珀金斯 ¦ | 发电机 | 利莱森玛 ¦ | 4006-23TAG3A | TAL A49 B	
+tờ có chữ, không nạp	thông tin		PWY1100D-60	发电机组 ¦ 技术参数表 ¦ | 型号：PWY1100D-60 | 440V丨60Hz丨1800RPM ¦ | 发动机 | 玉柴 ¦ | 发电机 | EVOTEC ¦ | YC12VTD1350-D33 | TCU428B	
+tờ có chữ, không nạp	thông tin		PWY110Y	发电机组 ¦ 技术参数表 ¦ | 型号：PWY110Y | 400V丨50Hz丨1500RPM ¦ | 发动机 | 玉柴 ¦ | 发电机 | EVOTEC ¦ | YC4A140-D31 | TCU228H	
+tờ có chữ, không nạp	thông tin		PWY125Y	发电机组 ¦ 技术参数表 ¦ | 型号：PWY125 | 400V丨50Hz丨1500RPM ¦ | 发动机 | 玉柴 ¦ | 发电机 | EVOTEC ¦ | YC4A165-D30 | TCU228J	
+tờ có chữ, không nạp	thông tin		PWY1650-60	发电机组 ¦ 技术参数表 ¦ | 型号：PWY1650-60 | 440V丨60Hz丨1800RPM ¦ | 发动机 | 玉柴 ¦ | 发电机 | EVOTEC ¦ | YC12VTD2070-D32 | TCU428F	
+tờ có chữ, không nạp	thông tin		PWY165A-60	发电机组 ¦ 技术参数表 ¦ | 型号：PWY165A-60 | 440V丨60Hz丨1800RPM ¦ | 发动机 | 玉柴 ¦ | 发电机 | EVOTEC ¦ | YC4A205-D32 | TCU228L	
+tờ có chữ, không nạp	thông tin		PWY1860	发电机组 ¦ 技术参数表 ¦ | 型号：PWY1860 | 400V丨50Hz丨1500RPM ¦ | 发动机 | 玉柴 | YC16VTD2270-D30 ¦ | 发电机 | EVOTEC ¦ TCU468C	
+tờ có chữ, không nạp	thông tin		PWY200-60	发电机组 ¦ 技术参数表 ¦ | 型号：PWY200-60 | 440V丨60Hz丨1800RPM ¦ | 发动机 | 玉柴 ¦ | 发电机 | EVOTEC ¦ | YC6A245L-D20 | TCU288AS	
+tờ có chữ, không nạp	thông tin		PWY2060	发电机组 ¦ 技术参数表 ¦ | 型号：PWY2060 | 400V丨50Hz丨1500RPM ¦ | 发动机 | 玉柴 ¦ | 发电机 | EVOTEC ¦ | YC16VTD2510-D30 | TCU468C	
+tờ có chữ, không nạp	thông tin		PWY2250-60	发电机组 ¦ 技术参数表 ¦ | 型号：PWY2250-60 | 440V丨60Hz丨1800RPM ¦ | 发动机 | 玉柴 ¦ | 发电机 | EVOTEC ¦ | YC16VTD2700-D32 | TCU468C	
+tờ có chữ, không nạp	thông tin		PWY2500TF-60	发电机组 ¦ 技术参数表 ¦ | 型号：PWY2500TF-6 | 440V丨60Hz丨1800RPM ¦ | 发动机 | 玉柴 ¦ | 发电机 | EVOTEC ¦ | YC16VTF3000-D32 | TCU468E	
+tờ có chữ, không nạp	thông tin		PWY2500Y	发电机组 ¦ 技术参数表 ¦ | 型号：PWY2500Y | 400V丨50Hz丨1500RPM ¦ | 发动机 | 玉柴 ¦ | 发电机 | EVOTEC ¦ | YC12VC3000-D30 | TCU468F	
+tờ có chữ, không nạp	thông tin		PWY2750-60	发电机组 ¦ 技术参数表 ¦ | 型号：PWY2750-60 | 440V丨60Hz丨1800RPM ¦ | 发动机 | 玉柴 ¦ | 发电机 | EVOTEC ¦ | YC20VTD3300-D32 | TCU468G	
+tờ có chữ, không nạp	thông tin		PWY2750	发电机组 ¦ 技术参数表 ¦ | 型号：PWY2750 | 400V丨50Hz丨1500RPM ¦ | 发动机 | 玉柴 ¦ | 发电机 | EVOTEC ¦ | YC16VC3300-D31 | TCU468G	
+tờ có chữ, không nạp	thông tin		PWY2750TF-60	发电机组 ¦ 技术参数表 ¦ | 型号：PWY2750TF-6 | 440V丨60Hz丨1800RPM ¦ | 发动机 | 玉柴 ¦ | 发电机 | EVOTEC ¦ | YC16VTF3300-D32 | TCU468G	
+tờ có chữ, không nạp	thông tin		PWY3000-60	发电机组 ¦ 技术参数表 ¦ | 型号：PWY3000-60 | 440V丨60Hz丨1800RPM ¦ | 发动机 | 玉柴 ¦ | 发电机 | EVOTEC ¦ | YC16VTF3750-D32 | TCU468G	
+tờ có chữ, không nạp	thông tin		PWY3000	发电机组 ¦ 技术参数表 ¦ | 型号：PWY2750 | 400V丨50Hz丨1500RPM ¦ | 发动机 | 玉柴 ¦ | 发电机 | EVOTEC ¦ | YC16VC3600-D31 | TCU528B	
+tờ có chữ, không nạp	thông tin		PWY3500	发电机组 ¦ 技术参数表 ¦ | 型号：PWY3500 | 400V丨50Hz丨1500RPM ¦ | 发动机 | 玉柴 ¦ | 发电机 | EVOTEC ¦ | YC16VC4500-D30 | TCU568B	
+tờ có chữ, không nạp	thông tin		PWY350M	发电机组 ¦ 技术参数表 ¦ | 型号：PWY350M | 400V丨50Hz丨1500RPM ¦ | 发动机 | 玉柴 ¦ | 发电机 | EVOTEC ¦ | YC6MK420-D30 | TCU288J	
+tờ có chữ, không nạp	thông tin		PWY350Y	发电机组 ¦ 技术参数表 ¦ | 型号：PWY350Y | 400V丨50Hz丨1500RPM ¦ | 发动机 | 玉柴 ¦ | 发电机 | EVOTEC ¦ | YC6MK450-D30 | TCU288J	
+tờ có chữ, không nạp	thông tin		PWY550	发电机组 ¦ 技术参数表 ¦ | 型号：PWY550 | 400V丨50Hz丨1500RPM ¦ | 发动机 | 玉柴 ¦ | 发电机 | EVOTEC ¦ | YC6K660-D31 | TCU318E	
+tờ có chữ, không nạp	thông tin		PWY60-60	发电机组 ¦ 技术参数表 ¦ | 型号：PWY60-60 | 440V丨60Hz丨1800RPM ¦ | 发动机 | 玉柴 ¦ | 发电机 | EVOTEC ¦ | YC4D80Z-D20 | TCU228C	
+tờ có chữ, không nạp	thông tin		PWY688Y	发电机组 ¦ 技术参数表 ¦ | 型号：PWY688Y | 400V丨50Hz丨1500RPM ¦ | 发动机 | 玉柴 YC6TC840- ¦ | 发电机 | EVOTEC ¦ | D31 | TCU368D	
+tờ có chữ, không nạp	thông tin		PWY70	发电机组 ¦ 技术参数表 ¦ | 型号：PWY70 | 400V丨50Hz丨1500RPM ¦ | 发动机 | 玉柴 ¦ | 发电机 | EVOTEC ¦ | YC4D90-D34 | TCU228C	
+tờ có chữ, không nạp	thông tin		PWY825	发电机组 ¦ 技术参数表 ¦ | 型号：PWY825 | 400V丨50Hz丨1500RPM ¦ | 发动机 | 玉柴 ¦ | 发电机 | EVOTEC ¦ | YC6C1020D31 | TCU368G	
+tờ có chữ, không nạp	thông tin		TCG-2020_	www.mwm.net ¦ TCG 2020 ¦ Top marks for ¦ ecology and economy. ¦ For natural gas and biogas with an output from 1,000 to 	
+tờ có chữ, không nạp	thông tin		TCG-2032B_	www.mwm.net ¦ TCG 2032 ¦ Efficiency on a new level. ¦ For natural gas and biogas with an output from 3,300 to 4,500 kWel	
+tờ có chữ, không nạp	thông tin		TCG-3016	| MWM DIGITALPOWER | www.mwm.net ¦ | TCG | 3016 Robust. Efficient. Digital. ¦ | 150 years of experience | The future of 	
+tờ có chữ, không nạp	thông tin		TCG-3020	| MWM | DIGITALPOWER ¦ www.mwm.net ¦ Discover ¦ the latest ¦ variants ¦ | The all-round | talent.	
+tờ có chữ, không nạp	thông tin		TCG-4170	TCG 4170 V20 ¦ THE SMART ¦ CHOICE ¦ | More Efficiency. | TCG 4170 V20 ¦ | Lower Costs. | Made to Perform ¦ O utstanding	
+tờ có chữ, không nạp	thông tin		博威能源产品选型手册V3.0	产品目录 ¦ 发电机组 ¦ 光伏储能一体化系统 ¦ 混合能源 ¦ | 系统解决方案 | 柴油 ¦ 燃气	
+tờ có chữ, không nạp	thông tin		博威能源样本profile-2026V1.0	混合能源 ¦ 系统解决方案 ¦ INTEGRATE HYBRID ENERGY ¦ SYSTEM SOLUTIONS ¦ 北京博威能源科技股份有限公司 ¦ 北京市朝阳区东四环中路39号华业国际	
+kW/kVA ≠ 0,8	thông tin	1074	Datasheet: PWC310	prime 220kW/262kVA = 0.840	số của tờ, nạp nguyên văn
+kW/kVA ≠ 0,8	thông tin	1192	Datasheet: PWP14	standby 10kW/12kVA = 0.833	số của tờ, nạp nguyên văn
+kW/kVA ≠ 0,8	thông tin	1193	Datasheet: PWP17	standby 13kW/17kVA = 0.765	số của tờ, nạp nguyên văn

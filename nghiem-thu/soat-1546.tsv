@@ -1,0 +1,568 @@
+nhóm	mức	n	tờ	nội dung	ghi chú
+lệch ô	kW/kVA lệch 0,8 (số của tờ)	1053	Datasheet: VSC13-5-S4	power.standby kW/kVA: nạp 11/13 ↔ 0,8	tỉ số lệch
+lệch ô	kW/kVA lệch 0,8 (số của tờ)	1057	Datasheet: VSC35-5-S4	power.prime kW/kVA: nạp 25/30 ↔ 0,8	tỉ số lệch
+lệch ô	kW/kVA lệch 0,8 (số của tờ)	1161	Datasheet: VC1513-6	power.standby kW/kVA: nạp 1260/1513 ↔ 0,8	tỉ số lệch
+lệch ô	kW/kVA lệch 0,8 (số của tờ)	1163	Datasheet: VP15-5	power.prime kW/kVA: nạp 10/13 ↔ 0,8	tỉ số lệch
+lệch ô	kW/kVA lệch 0,8 (số của tờ)	1208	Datasheet: VP180-6	power.standby kW/kVA: nạp 150/180 ↔ 0,8	tỉ số lệch
+lệch ô	kW/kVA lệch 0,8 (số của tờ)	1343	Datasheet: VB20-5	power.prime kW/kVA: nạp 15/18 ↔ 0,8	tỉ số lệch
+lệch ô	kW/kVA lệch 0,8 (số của tờ)	1506	Datasheet: VYM13-5	power.standby kW/kVA: nạp 11/13 ↔ 0,8	tỉ số lệch
+lệch ô	kW/kVA lệch 0,8 (số của tờ)	1506	Datasheet: VYM13-5	power.prime kW/kVA: nạp 10/12 ↔ 0,8	tỉ số lệch
+lệch ô	kW/kVA lệch 0,8 (số của tờ)	1507	Datasheet: VYM18-5	power.standby kW/kVA: nạp 15/18 ↔ 0,8	tỉ số lệch
+liệt kê	thông tin	1081	Datasheet: VSC900-5-S3	mức công suất tờ có mà không nạp: prime 600kW/825kVA	
+liệt kê	thông tin	1285	Datasheet: VFP110-5	mức công suất tờ có mà không nạp: standby 105kW/110kVA	
+bảng [EN] cũ → mới	đối chiếu	1001	Datasheet: [EN]	genset: null → "VC28-5-S3"	null→VC28-5-S3
+bảng [EN] cũ → mới	đối chiếu	1001	Datasheet: [EN]	power: {"prime":{"kW":20,"kVA":25},"standby":{"kW":22,"kVA":28}} → {"standby":{"kVA":28,"kW":22},"prime":{"kVA":25,"kW":20}}	null→VC28-5-S3
+bảng [EN] cũ → mới	đối chiếu	1001	Datasheet: [EN]	spec ĐỔI intakeAir: Intake air flow=3.22 → Intake air flow=3.22 m³/min	
+bảng [EN] cũ → mới	đối chiếu	1001	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1001	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1001	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1002	Datasheet: [EN]	genset: null → "VC40-5-S3"	null→VC40-5-S3
+bảng [EN] cũ → mới	đối chiếu	1002	Datasheet: [EN]	power: {"prime":{"kW":30,"kVA":37},"standby":{"kVA":40}} → {"standby":{"kVA":40,"kW":33},"prime":{"kVA":37,"kW":30}}	null→VC40-5-S3
+bảng [EN] cũ → mới	đối chiếu	1002	Datasheet: [EN]	spec ĐỔI intakeAir: Intake air flow=4.07 → Intake air flow=4.07 m³/min	
+bảng [EN] cũ → mới	đối chiếu	1002	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1002	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1002	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1003	Datasheet: [EN]	MẤT bản ghi: QSB3.9-G33 → 	
+bảng [EN] cũ → mới	đối chiếu	1004	Datasheet: [EN]	genset: null → "VC88-5-S3"	null→VC88-5-S3
+bảng [EN] cũ → mới	đối chiếu	1004	Datasheet: [EN]	power: {"prime":{"kW":64,"kVA":80},"standby":{"kW":70,"kVA":88}} → {"standby":{"kVA":88,"kW":70},"prime":{"kVA":80,"kW":64}}	null→VC88-5-S3
+bảng [EN] cũ → mới	đối chiếu	1004	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1004	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1004	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1005	Datasheet: [EN]	genset: null → "VC110-5-S3"	null→VC110-5-S3
+bảng [EN] cũ → mới	đối chiếu	1005	Datasheet: [EN]	power: {"prime":{"kW":80,"kVA":100},"standby":{"kW":88,"kVA":110}} → {"standby":{"kVA":110,"kW":88},"prime":{"kVA":100,"kW":80}}	null→VC110-5-S3
+bảng [EN] cũ → mới	đối chiếu	1005	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1005	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1005	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1006	Datasheet: [EN]	genset: null → "VC125-5-S3"	null→VC125-5-S3
+bảng [EN] cũ → mới	đối chiếu	1006	Datasheet: [EN]	power: {"prime":{"kW":90,"kVA":113},"standby":{"kW":100,"kVA":125}} → {"standby":{"kVA":125,"kW":100},"prime":{"kVA":113,"kW":90}}	null→VC125-5-S3
+bảng [EN] cũ → mới	đối chiếu	1006	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1006	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1006	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1007	Datasheet: [EN]	genset: null → "VC138-5-S3"	null→VC138-5-S3
+bảng [EN] cũ → mới	đối chiếu	1007	Datasheet: [EN]	power: {"prime":{"kW":100,"kVA":125},"standby":{"kW":110,"kVA":138}} → {"standby":{"kVA":138,"kW":110},"prime":{"kVA":125,"kW":100}}	null→VC138-5-S3
+bảng [EN] cũ → mới	đối chiếu	1007	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1007	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1007	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1008	Datasheet: [EN]	genset: null → "VC165-5-S3"	null→VC165-5-S3
+bảng [EN] cũ → mới	đối chiếu	1008	Datasheet: [EN]	power: {"prime":{"kW":120,"kVA":150},"standby":{"kW":132,"kVA":165}} → {"standby":{"kVA":165,"kW":132},"prime":{"kVA":150,"kW":120}}	null→VC165-5-S3
+bảng [EN] cũ → mới	đối chiếu	1008	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1008	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1008	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1009	Datasheet: [EN]	genset: null → "VC200-5-S3"	null→VC200-5-S3
+bảng [EN] cũ → mới	đối chiếu	1009	Datasheet: [EN]	power: {"prime":{"kW":150,"kVA":188},"standby":{"kVA":200}} → {"standby":{"kVA":200,"kW":165},"prime":{"kVA":188,"kW":150}}	null→VC200-5-S3
+bảng [EN] cũ → mới	đối chiếu	1009	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1009	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1009	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1010	Datasheet: [EN]	genset: null → "VC250-5-S3"	null→VC250-5-S3
+bảng [EN] cũ → mới	đối chiếu	1010	Datasheet: [EN]	power: {"prime":{"kW":180,"kVA":225},"standby":{"kW":200,"kVA":250}} → {"standby":{"kVA":250,"kW":200},"prime":{"kVA":225,"kW":180}}	null→VC250-5-S3
+bảng [EN] cũ → mới	đối chiếu	1010	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1010	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1010	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1011	Datasheet: [EN]	genset: null → "VC275-5-S3"	null→VC275-5-S3
+bảng [EN] cũ → mới	đối chiếu	1011	Datasheet: [EN]	power: {"prime":{"kW":200,"kVA":250},"standby":{"kW":220,"kVA":275}} → {"standby":{"kVA":275,"kW":220},"prime":{"kVA":250,"kW":200}}	null→VC275-5-S3
+bảng [EN] cũ → mới	đối chiếu	1011	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1011	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1011	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1012	Datasheet: [EN]	genset: null → "VC313-5-S3"	null→VC313-5-S3
+bảng [EN] cũ → mới	đối chiếu	1012	Datasheet: [EN]	power: {"prime":{"kW":230,"kVA":288},"standby":{"kW":250,"kVA":313}} → {"standby":{"kVA":313,"kW":250},"prime":{"kVA":288,"kW":230}}	null→VC313-5-S3
+bảng [EN] cũ → mới	đối chiếu	1012	Datasheet: [EN]	spec ĐỔI intakeAir: Intake air flow=234.5 → Intake air flow=234.5 L/s	
+bảng [EN] cũ → mới	đối chiếu	1012	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1012	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1012	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1013	Datasheet: [EN]	genset: null → "VC340-5-S3"	null→VC340-5-S3
+bảng [EN] cũ → mới	đối chiếu	1013	Datasheet: [EN]	power: {"prime":{"kW":250,"kVA":313},"standby":{"kW":275,"kVA":340}} → {"standby":{"kVA":340,"kW":275},"prime":{"kVA":313,"kW":250}}	null→VC340-5-S3
+bảng [EN] cũ → mới	đối chiếu	1013	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1013	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1013	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1014	Datasheet: [EN]	MẤT bản ghi: QSM11-G3 → 	
+bảng [EN] cũ → mới	đối chiếu	1015	Datasheet: [EN]	genset: null → "VC388-5-S3"	null→VC388-5-S3
+bảng [EN] cũ → mới	đối chiếu	1015	Datasheet: [EN]	power: {"prime":{"kW":280,"kVA":350},"standby":{"kW":310,"kVA":388}} → {"standby":{"kVA":388,"kW":310},"prime":{"kVA":350,"kW":280}}	null→VC388-5-S3
+bảng [EN] cũ → mới	đối chiếu	1015	Datasheet: [EN]	spec ĐỔI intakeAir: Intake air flow=340 → Intake air flow=340 L/s	
+bảng [EN] cũ → mới	đối chiếu	1015	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1015	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1015	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1016	Datasheet: [EN]	genset: null → "VC413-5-S3"	null→VC413-5-S3
+bảng [EN] cũ → mới	đối chiếu	1016	Datasheet: [EN]	power: {"prime":{"kW":300,"kVA":375},"standby":{"kW":330,"kVA":413}} → {"standby":{"kVA":413,"kW":330},"prime":{"kVA":375,"kW":300}}	null→VC413-5-S3
+bảng [EN] cũ → mới	đối chiếu	1016	Datasheet: [EN]	spec ĐỔI intakeAir: Intake air flow=183 → Intake air flow=183 L/s	
+bảng [EN] cũ → mới	đối chiếu	1016	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1016	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1016	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1017	Datasheet: [EN]	genset: null → "VC440-5-S3"	null→VC440-5-S3
+bảng [EN] cũ → mới	đối chiếu	1017	Datasheet: [EN]	power: {"prime":{"kW":320,"kVA":400},"standby":{"kW":352,"kVA":440}} → {"standby":{"kVA":440,"kW":352},"prime":{"kVA":400,"kW":320}}	null→VC440-5-S3
+bảng [EN] cũ → mới	đối chiếu	1017	Datasheet: [EN]	spec ĐỔI intakeAir: Intake air flow=474 → Intake air flow=474 L/s	
+bảng [EN] cũ → mới	đối chiếu	1017	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1017	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1017	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1018	Datasheet: [EN]	genset: null → "VC625-5-S3"	null→VC625-5-S3
+bảng [EN] cũ → mới	đối chiếu	1018	Datasheet: [EN]	power: {"prime":{"kW":450,"kVA":560},"standby":{"kW":500,"kVA":625}} → {"standby":{"kVA":625,"kW":500},"prime":{"kVA":560,"kW":450}}	null→VC625-5-S3
+bảng [EN] cũ → mới	đối chiếu	1018	Datasheet: [EN]	spec ĐỔI intakeAir: Intake air flow=2447.0 → Intake air flow=2447.0 L/s	
+bảng [EN] cũ → mới	đối chiếu	1018	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1018	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1018	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1019	Datasheet: [EN]	genset: null → "VC660-5-S3"	null→VC660-5-S3
+bảng [EN] cũ → mới	đối chiếu	1019	Datasheet: [EN]	model: "KTA19-G8 A" → "KTA19-G8A"	null→VC660-5-S3
+bảng [EN] cũ → mới	đối chiếu	1019	Datasheet: [EN]	power: {"prime":{"kW":480,"kVA":600},"standby":{"kW":528,"kVA":660}} → {"standby":{"kVA":660,"kW":528},"prime":{"kVA":600,"kW":480}}	null→VC660-5-S3
+bảng [EN] cũ → mới	đối chiếu	1019	Datasheet: [EN]	spec ĐỔI intakeAir: Intake air flow=635.0 → Intake air flow=635.0 L/s	
+bảng [EN] cũ → mới	đối chiếu	1019	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1019	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1019	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1020	Datasheet: [EN]	genset: null → "VC688-5-S3"	null→VC688-5-S3
+bảng [EN] cũ → mới	đối chiếu	1020	Datasheet: [EN]	model: "KTA19-G8 A" → "KTA19-G8A"	null→VC688-5-S3
+bảng [EN] cũ → mới	đối chiếu	1020	Datasheet: [EN]	power: {"prime":{"kW":500,"kVA":625},"standby":{"kW":550,"kVA":688}} → {"standby":{"kVA":688,"kW":550},"prime":{"kVA":625,"kW":500}}	null→VC688-5-S3
+bảng [EN] cũ → mới	đối chiếu	1020	Datasheet: [EN]	spec ĐỔI intakeAir: Intake air flow=635.0 → Intake air flow=635.0 L/s	
+bảng [EN] cũ → mới	đối chiếu	1020	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1020	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1020	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1021	Datasheet: [EN]	genset: null → "VC750-5-S3"	null→VC750-5-S3
+bảng [EN] cũ → mới	đối chiếu	1021	Datasheet: [EN]	model: "KTA19-G9 A" → "KTA19-G9A"	null→VC750-5-S3
+bảng [EN] cũ → mới	đối chiếu	1021	Datasheet: [EN]	power: {"prime":{"kW":550,"kVA":688},"standby":{"kW":600,"kVA":750}} → {"standby":{"kVA":750,"kW":600},"prime":{"kVA":688,"kW":550}}	null→VC750-5-S3
+bảng [EN] cũ → mới	đối chiếu	1021	Datasheet: [EN]	spec ĐỔI intakeAir: Intake air flow=708.0 → Intake air flow=708.0 L/s	
+bảng [EN] cũ → mới	đối chiếu	1021	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1021	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1021	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1022	Datasheet: [EN]	genset: null → "VC825-5-S3"	null→VC825-5-S3
+bảng [EN] cũ → mới	đối chiếu	1022	Datasheet: [EN]	power: {"prime":{"kW":600,"kVA":750},"standby":{"kW":660,"kVA":825}} → {"standby":{"kVA":825,"kW":660},"prime":{"kVA":750,"kW":600}}	null→VC825-5-S3
+bảng [EN] cũ → mới	đối chiếu	1022	Datasheet: [EN]	spec ĐỔI intakeAir: Intake air flow=770 → Intake air flow=770 L/s	
+bảng [EN] cũ → mới	đối chiếu	1022	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1022	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1022	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1023	Datasheet: [EN]	genset: null → "VC880-5-S3"	null→VC880-5-S3
+bảng [EN] cũ → mới	đối chiếu	1023	Datasheet: [EN]	power: {"prime":{"kW":640,"kVA":800},"standby":{"kW":704,"kVA":880}} → {"standby":{"kVA":880,"kW":704},"prime":{"kVA":800,"kW":640}}	null→VC880-5-S3
+bảng [EN] cũ → mới	đối chiếu	1023	Datasheet: [EN]	spec ĐỔI intakeAir: Intake air flow=777 → Intake air flow=777 L/s	
+bảng [EN] cũ → mới	đối chiếu	1023	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1023	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1023	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1024	Datasheet: [EN]	genset: null → "VC1000-5-S3"	null→VC1000-5-S3
+bảng [EN] cũ → mới	đối chiếu	1024	Datasheet: [EN]	power: {"prime":{"kW":750,"kVA":938},"standby":{"kW":800,"kVA":1000}} → {"standby":{"kVA":1000,"kW":800},"prime":{"kVA":938,"kW":750}}	null→VC1000-5-S3
+bảng [EN] cũ → mới	đối chiếu	1024	Datasheet: [EN]	spec ĐỔI intakeAir: Intake air flow=1169.9 → Intake air flow=1169.9 L/s	
+bảng [EN] cũ → mới	đối chiếu	1024	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1024	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1024	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1025	Datasheet: [EN]	genset: null → "VC1170-5-S3"	null→VC1170-5-S3
+bảng [EN] cũ → mới	đối chiếu	1025	Datasheet: [EN]	power: {"prime":{"kW":850,"kVA":1063},"standby":{"kW":935,"kVA":1170}} → {"standby":{"kVA":1170,"kW":935},"prime":{"kVA":1063,"kW":850}}	null→VC1170-5-S3
+bảng [EN] cũ → mới	đối chiếu	1025	Datasheet: [EN]	spec ĐỔI intakeAir: Intake air flow=1237.5 → Intake air flow=1237.5 L/s	
+bảng [EN] cũ → mới	đối chiếu	1025	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1025	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1025	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1026	Datasheet: [EN]	genset: null → "VC1250-5-S3"	null→VC1250-5-S3
+bảng [EN] cũ → mới	đối chiếu	1026	Datasheet: [EN]	power: {"prime":{"kW":900,"kVA":1125},"standby":{"kW":1000,"kVA":1250}} → {"standby":{"kVA":1250,"kW":1000},"prime":{"kVA":1125,"kW":900}}	null→VC1250-5-S3
+bảng [EN] cũ → mới	đối chiếu	1026	Datasheet: [EN]	spec ĐỔI intakeAir: Intake air flow=1298.4 → Intake air flow=1298.4 L/s	
+bảng [EN] cũ → mới	đối chiếu	1026	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1026	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1026	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1027	Datasheet: [EN]	genset: null → "VC1375-5-S3"	null→VC1375-5-S3
+bảng [EN] cũ → mới	đối chiếu	1027	Datasheet: [EN]	model: "KTA38-G9 A" → "KTA38-G9A"	null→VC1375-5-S3
+bảng [EN] cũ → mới	đối chiếu	1027	Datasheet: [EN]	power: {"prime":{"kW":1000,"kVA":1250},"standby":{"kW":1100,"kVA":1375}} → {"standby":{"kVA":1375,"kW":1100},"prime":{"kVA":1250,"kW":1000}}	null→VC1375-5-S3
+bảng [EN] cũ → mới	đối chiếu	1027	Datasheet: [EN]	spec ĐỔI intakeAir: Intake air flow=1331.0 → Intake air flow=1331.0 L/s	
+bảng [EN] cũ → mới	đối chiếu	1027	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1027	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1027	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1028	Datasheet: [EN]	genset: null → "VC1500-5-S3"	null→VC1500-5-S3
+bảng [EN] cũ → mới	đối chiếu	1028	Datasheet: [EN]	power: {"prime":{"kW":1080,"kVA":1350},"standby":{"kW":1200,"kVA":1500}} → {"standby":{"kVA":1500,"kW":1200},"prime":{"kVA":1350,"kW":1080}}	null→VC1500-5-S3
+bảng [EN] cũ → mới	đối chiếu	1028	Datasheet: [EN]	spec ĐỔI intakeAir: Intake air flow=1691.0 → Intake air flow=1691.0 L/s	
+bảng [EN] cũ → mới	đối chiếu	1028	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1028	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1028	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1029	Datasheet: [EN]	genset: null → "VC1675-5-S3"	null→VC1675-5-S3
+bảng [EN] cũ → mới	đối chiếu	1029	Datasheet: [EN]	power: {"prime":{"kW":1200,"kVA":1500},"standby":{"kW":1320,"kVA":1675}} → {"standby":{"kVA":1675,"kW":1320},"prime":{"kVA":1500,"kW":1200}}	null→VC1675-5-S3
+bảng [EN] cũ → mới	đối chiếu	1029	Datasheet: [EN]	spec ĐỔI intakeAir: Intake air flow=1597.0 → Intake air flow=1597.0 L/s	
+bảng [EN] cũ → mới	đối chiếu	1029	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1029	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1029	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1030	Datasheet: [EN]	genset: null → "VC1760-5-S3"	null→VC1760-5-S3
+bảng [EN] cũ → mới	đối chiếu	1030	Datasheet: [EN]	power: {"prime":{"kW":1280,"kVA":1600},"standby":{"kW":1408,"kVA":1760}} → {"standby":{"kVA":1760,"kW":1408},"prime":{"kVA":1600,"kW":1280}}	null→VC1760-5-S3
+bảng [EN] cũ → mới	đối chiếu	1030	Datasheet: [EN]	spec ĐỔI intakeAir: Intake air flow=1597.0 → Intake air flow=1597.0 L/s	
+bảng [EN] cũ → mới	đối chiếu	1030	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1030	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1030	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1031	Datasheet: [EN]	genset: null → "VC1800-5-S3"	null→VC1800-5-S3
+bảng [EN] cũ → mới	đối chiếu	1031	Datasheet: [EN]	power: {"prime":{"kW":1310,"kVA":1638},"standby":{"kW":1440,"kVA":1800}} → {"standby":{"kVA":1800,"kW":1440},"prime":{"kVA":1638,"kW":1310}}	null→VC1800-5-S3
+bảng [EN] cũ → mới	đối chiếu	1031	Datasheet: [EN]	spec ĐỔI intakeAir: Intake air flow=1760.0 → Intake air flow=1760.0 L/s	
+bảng [EN] cũ → mới	đối chiếu	1031	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1031	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1031	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1032	Datasheet: [EN]	genset: null → "VC2000-5-S3"	null→VC2000-5-S3
+bảng [EN] cũ → mới	đối chiếu	1032	Datasheet: [EN]	power: {"prime":{"kW":1480,"kVA":1850},"standby":{"kW":1600,"kVA":2000}} → {"standby":{"kVA":2000,"kW":1600},"prime":{"kVA":1850,"kW":1480}}	null→VC2000-5-S3
+bảng [EN] cũ → mới	đối chiếu	1032	Datasheet: [EN]	spec ĐỔI intakeAir: Intake air flow=2069.0 → Intake air flow=2069.0 L/s	
+bảng [EN] cũ → mới	đối chiếu	1032	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1032	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1032	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1033	Datasheet: [EN]	genset: null → "VB20-5-S3"	null→VB20-5-S3
+bảng [EN] cũ → mới	đối chiếu	1033	Datasheet: [EN]	power: {"prime":{"kW":14,"kVA":18},"standby":{"kW":16,"kVA":20}} → {"standby":{"kVA":20,"kW":16},"prime":{"kVA":18,"kW":14}}	null→VB20-5-S3
+bảng [EN] cũ → mới	đối chiếu	1033	Datasheet: [EN]	spec MẤT cooling: Cooling system=Liquid (water + → ∅	
+bảng [EN] cũ → mới	đối chiếu	1033	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1033	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1033	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1034	Datasheet: [EN]	genset: null → "VB23-5-S3"	null→VB23-5-S3
+bảng [EN] cũ → mới	đối chiếu	1034	Datasheet: [EN]	power: {"prime":{"kW":16,"kVA":20},"standby":{"kW":18,"kVA":23}} → {"standby":{"kVA":23,"kW":18},"prime":{"kVA":20,"kW":16}}	null→VB23-5-S3
+bảng [EN] cũ → mới	đối chiếu	1034	Datasheet: [EN]	spec MẤT cooling: Cooling system=Liquid (water + → ∅	
+bảng [EN] cũ → mới	đối chiếu	1034	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1034	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1034	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1035	Datasheet: [EN]	genset: null → "VB38-5-S3"	null→VB38-5-S3
+bảng [EN] cũ → mới	đối chiếu	1035	Datasheet: [EN]	power: {"prime":{"kW":24,"kVA":30},"standby":{"kW":30,"kVA":38}} → {"standby":{"kVA":38,"kW":30},"prime":{"kVA":30,"kW":24}}	null→VB38-5-S3
+bảng [EN] cũ → mới	đối chiếu	1035	Datasheet: [EN]	spec MẤT cooling: Cooling system=Liquid (water + → ∅	
+bảng [EN] cũ → mới	đối chiếu	1035	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1035	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1035	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1036	Datasheet: [EN]	genset: null → "VB45-5-S3"	null→VB45-5-S3
+bảng [EN] cũ → mới	đối chiếu	1036	Datasheet: [EN]	power: {"prime":{"kW":30,"kVA":38},"standby":{"kW":36,"kVA":45}} → {"standby":{"kVA":45,"kW":36},"prime":{"kVA":38,"kW":30}}	null→VB45-5-S3
+bảng [EN] cũ → mới	đối chiếu	1036	Datasheet: [EN]	spec MẤT cooling: Cooling system=Liquid (water + → ∅	
+bảng [EN] cũ → mới	đối chiếu	1036	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1036	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1036	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1037	Datasheet: [EN]	genset: null → "VB69-5-S3"	null→VB69-5-S3
+bảng [EN] cũ → mới	đối chiếu	1037	Datasheet: [EN]	power: {"prime":{"kW":50,"kVA":63},"standby":{"kW":55,"kVA":69}} → {"standby":{"kVA":69,"kW":55},"prime":{"kVA":63,"kW":50}}	null→VB69-5-S3
+bảng [EN] cũ → mới	đối chiếu	1037	Datasheet: [EN]	spec MẤT cooling: Cooling system=Liquid (water + → ∅	
+bảng [EN] cũ → mới	đối chiếu	1037	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1037	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1037	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1038	Datasheet: [EN]	genset: null → "VB88-5-S3"	null→VB88-5-S3
+bảng [EN] cũ → mới	đối chiếu	1038	Datasheet: [EN]	power: {"prime":{"kW":64,"kVA":80},"standby":{"kW":70,"kVA":88}} → {"standby":{"kVA":88,"kW":70},"prime":{"kVA":80,"kW":64}}	null→VB88-5-S3
+bảng [EN] cũ → mới	đối chiếu	1038	Datasheet: [EN]	spec MẤT cooling: Cooling system=Liquid (water + → ∅	
+bảng [EN] cũ → mới	đối chiếu	1038	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1038	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1038	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1039	Datasheet: [EN]	genset: null → "VB110-5-S3"	null→VB110-5-S3
+bảng [EN] cũ → mới	đối chiếu	1039	Datasheet: [EN]	power: {"prime":{"kW":80,"kVA":100},"standby":{"kW":88,"kVA":110}} → {"standby":{"kVA":110,"kW":88},"prime":{"kVA":100,"kW":80}}	null→VB110-5-S3
+bảng [EN] cũ → mới	đối chiếu	1039	Datasheet: [EN]	spec MẤT cooling: Cooling system=Liquid (water + → ∅	
+bảng [EN] cũ → mới	đối chiếu	1039	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1039	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1039	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1040	Datasheet: [EN]	genset: null → "VB125-5-S3"	null→VB125-5-S3
+bảng [EN] cũ → mới	đối chiếu	1040	Datasheet: [EN]	power: {"prime":{"kW":90,"kVA":113},"standby":{"kW":100,"kVA":125}} → {"standby":{"kVA":125,"kW":100},"prime":{"kVA":113,"kW":90}}	null→VB125-5-S3
+bảng [EN] cũ → mới	đối chiếu	1040	Datasheet: [EN]	spec MẤT cooling: Cooling system=Liquid (water + → ∅	
+bảng [EN] cũ → mới	đối chiếu	1040	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1040	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1040	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1041	Datasheet: [EN]	genset: null → "VB150-5-S3"	null→VB150-5-S3
+bảng [EN] cũ → mới	đối chiếu	1041	Datasheet: [EN]	power: {"prime":{"kW":100,"kVA":125},"standby":{"kW":120,"kVA":150}} → {"standby":{"kVA":150,"kW":120},"prime":{"kVA":125,"kW":100}}	null→VB150-5-S3
+bảng [EN] cũ → mới	đối chiếu	1041	Datasheet: [EN]	spec MẤT cooling: Cooling system=Liquid (water + → ∅	
+bảng [EN] cũ → mới	đối chiếu	1041	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1041	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1041	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1042	Datasheet: [EN]	genset: null → "VB165-5-S3"	null→VB165-5-S3
+bảng [EN] cũ → mới	đối chiếu	1042	Datasheet: [EN]	power: {"prime":{"kW":120,"kVA":150},"standby":{"kW":132,"kVA":165}} → {"standby":{"kVA":165,"kW":132},"prime":{"kVA":150,"kW":120}}	null→VB165-5-S3
+bảng [EN] cũ → mới	đối chiếu	1042	Datasheet: [EN]	spec MẤT cooling: Cooling system=Liquid (water + → ∅	
+bảng [EN] cũ → mới	đối chiếu	1042	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1042	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1042	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1043	Datasheet: [EN]	genset: null → "VB200-5-S3"	null→VB200-5-S3
+bảng [EN] cũ → mới	đối chiếu	1043	Datasheet: [EN]	power: {"prime":{"kW":150,"kVA":188},"standby":{"kW":160,"kVA":200}} → {"standby":{"kVA":200,"kW":160},"prime":{"kVA":188,"kW":150}}	null→VB200-5-S3
+bảng [EN] cũ → mới	đối chiếu	1043	Datasheet: [EN]	spec MẤT cooling: Cooling system=Liquid (water + → ∅	
+bảng [EN] cũ → mới	đối chiếu	1043	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1043	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1043	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1044	Datasheet: [EN]	genset: null → "VB250-5-S3"	null→VB250-5-S3
+bảng [EN] cũ → mới	đối chiếu	1044	Datasheet: [EN]	power: {"prime":{"kW":180,"kVA":225},"standby":{"kW":200,"kVA":250}} → {"standby":{"kVA":250,"kW":200},"prime":{"kVA":225,"kW":180}}	null→VB250-5-S3
+bảng [EN] cũ → mới	đối chiếu	1044	Datasheet: [EN]	spec MẤT cooling: Cooling system=Liquid (water + → ∅	
+bảng [EN] cũ → mới	đối chiếu	1044	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1044	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1044	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1045	Datasheet: [EN]	genset: null → "VB275-5-S3"	null→VB275-5-S3
+bảng [EN] cũ → mới	đối chiếu	1045	Datasheet: [EN]	power: {"prime":{"kW":200,"kVA":250},"standby":{"kW":220,"kVA":275}} → {"standby":{"kVA":275,"kW":220},"prime":{"kVA":250,"kW":200}}	null→VB275-5-S3
+bảng [EN] cũ → mới	đối chiếu	1045	Datasheet: [EN]	spec MẤT cooling: Cooling system=Liquid (water + → ∅	
+bảng [EN] cũ → mới	đối chiếu	1045	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1045	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1045	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1046	Datasheet: [EN]	genset: null → "VB350-5-S3"	null→VB350-5-S3
+bảng [EN] cũ → mới	đối chiếu	1046	Datasheet: [EN]	power: {"prime":{"kW":250,"kVA":313},"standby":{"kW":280,"kVA":350}} → {"standby":{"kVA":350,"kW":280},"prime":{"kVA":313,"kW":250}}	null→VB350-5-S3
+bảng [EN] cũ → mới	đối chiếu	1046	Datasheet: [EN]	spec MẤT cooling: Cooling system=Liquid (water + → ∅	
+bảng [EN] cũ → mới	đối chiếu	1046	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1046	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1046	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1047	Datasheet: [EN]	genset: null → "VB400-5-S3"	null→VB400-5-S3
+bảng [EN] cũ → mới	đối chiếu	1047	Datasheet: [EN]	power: {"prime":{"kW":300,"kVA":375},"standby":{"kW":320,"kVA":400}} → {"standby":{"kVA":400,"kW":320},"prime":{"kVA":375,"kW":300}}	null→VB400-5-S3
+bảng [EN] cũ → mới	đối chiếu	1047	Datasheet: [EN]	spec MẤT cooling: Cooling system=Liquid (water + → ∅	
+bảng [EN] cũ → mới	đối chiếu	1047	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1047	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1047	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1048	Datasheet: [EN]	genset: null → "VB500-5-S3"	null→VB500-5-S3
+bảng [EN] cũ → mới	đối chiếu	1048	Datasheet: [EN]	power: {"prime":{"kW":350,"kVA":438},"standby":{"kW":400,"kVA":500}} → {"standby":{"kVA":500,"kW":400},"prime":{"kVA":438,"kW":350}}	null→VB500-5-S3
+bảng [EN] cũ → mới	đối chiếu	1048	Datasheet: [EN]	spec MẤT cooling: Cooling system=Liquid (water + → ∅	
+bảng [EN] cũ → mới	đối chiếu	1048	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1048	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1048	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1049	Datasheet: [EN]	genset: null → "VB550-5-S3"	null→VB550-5-S3
+bảng [EN] cũ → mới	đối chiếu	1049	Datasheet: [EN]	power: {"prime":{"kW":400,"kVA":500},"standby":{"kW":440,"kVA":550}} → {"standby":{"kVA":550,"kW":440},"prime":{"kVA":500,"kW":400}}	null→VB550-5-S3
+bảng [EN] cũ → mới	đối chiếu	1049	Datasheet: [EN]	spec MẤT cooling: Cooling system=Liquid (water + → ∅	
+bảng [EN] cũ → mới	đối chiếu	1049	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1049	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1049	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+bảng [EN] cũ → mới	đối chiếu	1050	Datasheet: [EN]	genset: null → "VB725-5-S3"	null→VB725-5-S3
+bảng [EN] cũ → mới	đối chiếu	1050	Datasheet: [EN]	power: {"prime":{"kW":520,"kVA":650},"standby":{"kW":580,"kVA":725}} → {"standby":{"kVA":725,"kW":580},"prime":{"kVA":650,"kW":520}}	null→VB725-5-S3
+bảng [EN] cũ → mới	đối chiếu	1050	Datasheet: [EN]	spec MẤT cooling: Cooling system=Liquid (water + → ∅	
+bảng [EN] cũ → mới	đối chiếu	1050	Datasheet: [EN]	spec MẤT insul: Insulation=H class → ∅	
+bảng [EN] cũ → mới	đối chiếu	1050	Datasheet: [EN]	spec MẤT excit: Excitation system=Self-excited, brushless → ∅	
+bảng [EN] cũ → mới	đối chiếu	1050	Datasheet: [EN]	spec MẤT avr: Voltage regulator=AVR (Electronic) → ∅	
+tờ EN không nạp	thông tin		VP10-5	tệp 6aa8d0ebbf5dc; động cơ tờ: | 403D-11G/| 403D-11G; web: 403A-11G@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VP750-6	tệp 6aa8d2c065b7f; động cơ tờ: | 2806A-E18TAG3/| 2806A-; web: 2806C-E18TAG3@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VDE220-5	tệp 6aa8d3ff2d07f; động cơ tờ: | BF6M1013EC G3/| BF6M1013EC; web: BF6M1013FC G3@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VFP28-5	tệp 6aa8d590042f0; động cơ tờ: | R24MANS01.23A0/| R24MANS01.2; web: R24MANS01.23A01@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VFP33-5	tệp 6aa8d592bb9a9; động cơ tờ: | R24MSNS01.31A0/| R24MSNS01.3; web: R24MSNS01.31A01@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VFP40-5	tệp 6aa8d59588e06; động cơ tờ: | R24MSNS01.40A0/| R24MSNS01.4; web: R24MSNS01.40A01@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VFP55-5	tệp 6aa8d5986fa7a; động cơ tờ: | R38MSNS01.55A0/| R38MSNS01.5; web: R38MSNS01.55A01@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VFP68-5	tệp 6aa8d59d7d476; động cơ tờ: | R38MSNS01.66A0/| R38MSNS01.6; web: R38MSNS01.66A01@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VFP388-5	tệp 6aa8d5b430335; động cơ tờ: | CURSOR13TE2A./| CURSOR13TE; web: CURSOR13TE2A.S551@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VFP440-5	tệp 6aa8d5b701e21; động cơ tờ: | CURSOR13TE3A./| CURSOR13TE; web: CURSOR13TE3A.S551@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VFP28-6	tệp 6aa8d5c2468f3; động cơ tờ: | R24MANS01.23A0/| R24MANS01.2; web: R24MANS01.23A02@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VFP36-6	tệp 6aa8d5c5084cb; động cơ tờ: | R24MSNS01.31A0/| R24MSNS01.3; web: R24MSNS01.31A02@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VFP42-6	tệp 6aa8d5c7cc2c9; động cơ tờ: | R24MSNS01.40A0/| R24MSNS01.4; web: R24MSNS01.40A02@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VFP55-6	tệp 6aa8d5ca9149a; động cơ tờ: | R38MSNS01.61A0/| R38MSNS01.6; web: R38MSNS01.61A01@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VFP66-6	tệp 6aa8d5cd73bf9; động cơ tờ: | R38MSNS01.70A0/| R38MSNS01.7; web: R38MSNS01.70A01@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VFP75-6	tệp 6aa8d5d04db21; động cơ tờ: | NEF45SM1A.S550/| NEF45SM1A.S; web: NEF45SM1A.S500@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VFP420-6	tệp 6aa8d5e8376d3; động cơ tờ: | CURSOR13TE2A./| CURSOR13TE; web: CURSOR13TE2A.S551@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VFP470-6	tệp 6aa8d5eb002bb; động cơ tờ: | CURSOR13TE3A./| CURSOR13TE; web: CURSOR13TE3A.S551@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VFP688-6	tệp 6aa8d5f3573e2; động cơ tờ: | CR16TE6W.S550/| CR16TE1W.S5; web: CR16TE1W.S550@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VSC88-6	tệp 6aa8d7e8b702a; động cơ tờ: | 4ZTAA4.1-G31/| 4ZTAA4.1-G31; web: 4ZTAA4.1-G21@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VS330-5	tệp 6aa8ebdf5682c; động cơ tờ: | DC13 507A 300/| DC13 | 507A 300; web: DC09 072A 02-13@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VS400-5	tệp 6aa8ebee6a6b0; động cơ tờ: | DC13 507A 350/| DC13 | 507A 350; web: DC13 072A 02-11@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VS450-5	tệp 6aa8ec1149489; động cơ tờ: | DC13 507A 400/| DC13 | 507A 400; web: DC13 072A 02-12@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VS500-5	tệp 6aa8ec2bad073; động cơ tờ: | DC13 507A 450/| DC13 | 507A 450; web: DC13 072A 02-13@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VS550-5	tệp 6aa8ec42eda8a; động cơ tờ: | DC13 507A 500/| DC13 | 507A 500; web: DC13 072A 02-14@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VS600-5	tệp 6aa8ec5527f82; động cơ tờ: | DC13 507A 550/| DC13 | 507A 550; web: 	model chưa có trên web
+tờ EN không nạp	thông tin		VS660-5	tệp 6aa8ec6ca68cc; động cơ tờ: | DC13 507A 600/| DC13 | 507A 600; web: DC16 093A 02-53@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VS550-6	tệp 6aa8ed5546f2b; động cơ tờ: | DC13 507A 500/| DC13 507A 500; web: DC13 093A 02-72@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VS660-6	tệp 6aa8ed94c82c3; động cơ tờ: | DC13 507A 600/| DC13 507A 600; web: DC13 093A 02-75@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VC68-5-S3	tệp 6aa8fb38088f3; động cơ tờ: | QSB3.9-G33/| QSB3.9-G33; web: QSB3.9-G35@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VC375-5-S3	tệp 6aa8fbb4e1fb3; động cơ tờ: | QSL8.9-G30/| QSM11-G3; web: QSM11-G3@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VB1100-5-S3	tệp 6aa8fd5454f30; động cơ tờ: | 8M33G4D3/5/| 8M33G6D3/5; web: 8M33G6D3/5@null	động cơ khác web / dạng tờ
+tờ EN không nạp	thông tin		VSC500-5-S3	tệp 6aa8fee4d8fd3; động cơ tờ: | 6ETAA11.8-G32/| 6ETAA11.8-; web: 6ETAA12.8-G31@null	động cơ khác web / dạng tờ
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1059	Datasheet: VSC45-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1060	Datasheet: VSC55-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1061	Datasheet: VSC68-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1062	Datasheet: VSC75-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1063	Datasheet: VSC90-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1064	Datasheet: VSC110-5-S3	asp = "Turbocharged and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1065	Datasheet: VSC138-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1066	Datasheet: VSC150-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1067	Datasheet: VSC165-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1068	Datasheet: VSC206-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1069	Datasheet: VSC220-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1070	Datasheet: VSC275-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1071	Datasheet: VSC313-5-S3	asp = "Turbocharged and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1072	Datasheet: VSC350-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1073	Datasheet: VSC375-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1074	Datasheet: VSC413-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1075	Datasheet: VSC450-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1076	Datasheet: VSC550-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1077	Datasheet: VSC625-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1078	Datasheet: VSC688-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1079	Datasheet: VSC750-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1080	Datasheet: VSC825-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1081	Datasheet: VSC900-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1082	Datasheet: VSC1000-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1083	Datasheet: VSC1125-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1084	Datasheet: VSC1250-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1085	Datasheet: VSC1375-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1086	Datasheet: VSC1500-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1087	Datasheet: VSC1688-5-S3	asp = "Turbocharged and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1088	Datasheet: VSC1875-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1089	Datasheet: VSC2000-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1090	Datasheet: VSC2250-5-S3	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1091	Datasheet: VSC2500-5-S3	asp = "Turbocharged and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1092	Datasheet: VC33-5	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1110	Datasheet: VC440-5	asp = "Turbocharged and Air"	→ dòng sau: to Air charge cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1114	Datasheet: VC688-5	asp = "Turbocharged and Air"	→ dòng sau: to air Aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1116	Datasheet: VC880-5	asp = "Turbocharged and"	→ dòng sau: Charge Air Aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1118	Datasheet: VC1100-5	asp = "Turbocharged and Air"	→ dòng sau: to Air Aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1122	Datasheet: VC1675-5A	asp = "Turbocharged and Low"	→ dòng sau: Temperature
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1123	Datasheet: VC1760-5	asp = "Turbocharged and Low"	→ dòng sau: Temp Aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1124	Datasheet: VC1875-5	asp = "Turbocharged and Low"	→ dòng sau: Temp Aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1125	Datasheet: VC2000-5	asp = "Turbocharged and Low"	→ dòng sau: Temp Aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1126	Datasheet: VC35-6	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1130	Datasheet: VC100-6	asp = "Turbochanger&"	→ dòng sau: Aftercooler
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1152	Datasheet: VC688-6	asp = "Turbocharged and Air"	→ dòng sau: to Air Aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1153	Datasheet: VC750-6	asp = "Turbocharged and Air"	→ dòng sau: to Air Aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1162	Datasheet: VC1875-6	asp = "Turbocharged and Low"	→ dòng sau: Temperature
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1163	Datasheet: VP15-5	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1164	Datasheet: VP16.5-5	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1165	Datasheet: VP22-5	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1166	Datasheet: VP33-5	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1171	Datasheet: VP110-5	asp = "Turbocharged and Air"	→ dòng sau: to Air charge cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1173	Datasheet: VP165-5	asp = "Turbocharged and"	→ dòng sau: Air charge cooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1174	Datasheet: VP200-5	asp = "Turbocharged and"	→ dòng sau: Air charge cooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1175	Datasheet: VP220-5	asp = "Turbocharged and Air"	→ dòng sau: to Air after cooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1176	Datasheet: VP275-5	asp = "Turbocharged and Air"	→ dòng sau: to Air after cooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1177	Datasheet: VP330-5	asp = "Turbocharged"	→ dòng sau: aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1178	Datasheet: VP400-5	asp = "Turbocharged and Air"	→ dòng sau: to Air after cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1179	Datasheet: VP450-5	asp = "Turbocharged and Air"	→ dòng sau: to Air after cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1180	Datasheet: VP500-5	asp = "Turbocharged and Air"	→ dòng sau: to Air after cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1181	Datasheet: VP550-5	asp = "Turbocharged and Air"	→ dòng sau: to Air after cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1182	Datasheet: VP660-5	asp = "Turbocharged and Air"	→ dòng sau: to Air after cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1183	Datasheet: VP700-5	asp = "Turbocharged and Air"	→ dòng sau: to Air charge cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1184	Datasheet: VP770-5	asp = "Turbocharged and Air"	→ dòng sau: to Air charge cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1189	Datasheet: VP1250-5	asp = "Turbocharged"	→ dòng sau: aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1197	Datasheet: VP12-6	asp = "Naturally"	→ dòng sau: Aspriated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1198	Datasheet: VP17-6	asp = "Naturally"	→ dòng sau: Aspriated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1199	Datasheet: VP20-6	asp = "Naturally"	→ dòng sau: Aspriated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1200	Datasheet: VP27-6	asp = "Naturally"	→ dòng sau: Aspriated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1206	Datasheet: VP125-6	asp = "Turbocharged and Air"	→ dòng sau: to Air charge cooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1208	Datasheet: VP180-6	asp = "Turbocharged and"	→ dòng sau: Air charge cooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1209	Datasheet: VP220-6	asp = "Turbocharged and"	→ dòng sau: Air charge cooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1210	Datasheet: VP250-6	asp = "Turbocharged and Air"	→ dòng sau: to Air after cooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1211	Datasheet: VP375-6	asp = "Turbocharged,"	→ dòng sau: Aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1212	Datasheet: VP438-6A	asp = "Turbocharged and Air"	→ dòng sau: to Air charge cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1213	Datasheet: VP438-6	asp = "Turbocharged and Air"	→ dòng sau: to Air charge cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1214	Datasheet: VP500-6	asp = "Turbocharged and Air"	→ dòng sau: to Air charge cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1215	Datasheet: VP563-6	asp = "Turbocharged and Air"	→ dòng sau: to Air charge cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1216	Datasheet: VP625-6A	asp = "Turbocharged and Air"	→ dòng sau: to Air charge cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1217	Datasheet: VP625-6	asp = "Turbocharged and Air"	→ dòng sau: to Air charge cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1218	Datasheet: VP688-6	asp = "Turbocharged and Air"	→ dòng sau: to Air charge cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1221	Datasheet: VP1100-6	asp = "Turbocharged air to"	→ dòng sau: air charge cooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1224	Datasheet: VMS1400-5	asp = "Turbocharged and"	→ dòng sau: aftercooler
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1225	Datasheet: VMS1540-5	asp = "Turbocharged and"	→ dòng sau: aftercooler
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1226	Datasheet: VMS1650-5	asp = "Turbocharged and"	→ dòng sau: air to air cooler
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1227	Datasheet: VMS1915-5	asp = "Turbocharged and"	→ dòng sau: air to air cooler
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1228	Datasheet: VMS2100-5	asp = "Turbocharged and"	→ dòng sau: air to air cooler
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1229	Datasheet: VMS2200-5	asp = "Turbocharged and"	→ dòng sau: air to air cooler
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1230	Datasheet: VMS2500-5	asp = "Turbo-Charged,"	→ dòng sau: Aircooler
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1231	Datasheet: VMS2750-5	asp = "Turbocharged"	→ dòng sau: with after-cooler
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1232	Datasheet: VM1250-5	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1233	Datasheet: VM1375-5	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1234	Datasheet: VM1500-5	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1235	Datasheet: VM1800-5C	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1236	Datasheet: VM1800-5D	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1237	Datasheet: VM2000-5C	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1238	Datasheet: VM2000-5D	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1239	Datasheet: VM2200-5C	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1240	Datasheet: VM2200-5D	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1241	Datasheet: VM2500-5C	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1242	Datasheet: VM2500-5D	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1243	Datasheet: VM2750-5C	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1244	Datasheet: VM2750-5D	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1245	Datasheet: VM3000-5C	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1246	Datasheet: VM3000-5D	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1247	Datasheet: VM3250-5C	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1248	Datasheet: VM3250-5D	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1249	Datasheet: VM3575-5D	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1250	Datasheet: VM988-6	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1251	Datasheet: VM1125-6	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1252	Datasheet: VM1250-6	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1253	Datasheet: VM1500-6	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1254	Datasheet: VM1925-6C	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1255	Datasheet: VM1925-6D	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1256	Datasheet: VM2250-6C	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1257	Datasheet: VM2250-6D	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1258	Datasheet: VM2600-6C	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1259	Datasheet: VM2600-6D	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1260	Datasheet: VM2938-6C	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1261	Datasheet: VM2938-6D	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1262	Datasheet: VM3163-6C	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1263	Datasheet: VM3163-6D	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1264	Datasheet: VM3500-6C	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1265	Datasheet: VM3500-6D	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1266	Datasheet: VM3863-6C	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1267	Datasheet: VM3863-6D	asp = "Turbocharger and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1285	Datasheet: VFP110-5	asp = "Turbocharged &"	→ dòng sau: aftercooled air/air
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1286	Datasheet: VFP132-5	asp = "Turbocharged &"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1287	Datasheet: VFP165-5	asp = "Turbocharged &"	→ dòng sau: aftercooled air/air
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1288	Datasheet: VFP188-5	asp = "Turbocharged"	→ dòng sau: aftercooled air/air
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1289	Datasheet: VFP220-5	asp = "Turbocharged"	→ dòng sau: aftercooled air/air
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1290	Datasheet: VFP275-5	asp = "Turbo"	→ dòng sau: Dry
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1291	Datasheet: VFP330-5	asp = "Turbo"	→ dòng sau: Dry
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1292	Datasheet: VFP500-5	asp = "Turbo"	→ dòng sau: Dry
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1293	Datasheet: VFP550-5	asp = "Turbo"	→ dòng sau: Dry
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1296	Datasheet: VFP123-6	asp = "Turbocharged"	→ dòng sau: aftercooled air/air
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1297	Datasheet: VFP138-6	asp = "Turbocharged"	→ dòng sau: aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1298	Datasheet: VFP188-6	asp = "Turbocharged"	→ dòng sau: aftercooled air/air
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1299	Datasheet: VFP225-6	asp = "Turbocharged"	→ dòng sau: aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1300	Datasheet: VFP325-6	asp = "Turbocharged"	→ dòng sau: aftercooler air/air
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1301	Datasheet: VFP388-6	asp = "Turbocharged"	→ dòng sau: aftercooler air/air
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1302	Datasheet: VFP538-6	asp = "Turbocharged"	→ dòng sau: aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1303	Datasheet: VFP563-6	asp = "Turbocharged"	→ dòng sau: aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1304	Datasheet: VDE22-5	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1305	Datasheet: VDE27-5	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1310	Datasheet: VDE88-5	asp = "Turbocharged and"	→ dòng sau: Air to Air
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1311	Datasheet: VDE100-5	asp = "Turbocharged and"	→ dòng sau: Air to Air
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1312	Datasheet: VDE110-5	asp = "Turbocharged and Air"	→ dòng sau: to Air charge cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1313	Datasheet: VDE125-5	asp = "Turbocharged and Air"	→ dòng sau: to Air charge cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1314	Datasheet: VDE150-5	asp = "Turbocharged and Air"	→ dòng sau: to Air charge cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1315	Datasheet: VDE165-5	asp = "Turbocharged and"	→ dòng sau: Air to Air
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1316	Datasheet: VDE200-5	asp = "Turbocharged and Air"	→ dòng sau: to Air charge cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1317	Datasheet: VDE275-5	asp = "Turbocharged and Air"	→ dòng sau: to Air charge cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1318	Datasheet: VDE330-5	asp = "Turbocharged and"	→ dòng sau: charge air cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1319	Datasheet: VDE350-5	asp = "Turbocharged and"	→ dòng sau: Charge air cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1320	Datasheet: VDE400-5	asp = "Turbocharged and Air"	→ dòng sau: to Air charge cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1321	Datasheet: VDE500-5	asp = "Turbocharged and"	→ dòng sau: Charge air cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1322	Datasheet: VDE550-5	asp = "Turbocharged and"	→ dòng sau: Charge air cooling
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1323	Datasheet: VDE28-6	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1324	Datasheet: VDE32-6	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1325	Datasheet: VDE38-6	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1326	Datasheet: VDE53-6	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1327	Datasheet: VDE65-6	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1426	Datasheet: VSC16.5-5	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1427	Datasheet: VSC16.5-5E	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1428	Datasheet: VSC22-5	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1429	Datasheet: VSC22-5E	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1430	Datasheet: VSC27.5-5	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1431	Datasheet: VSC27.5-5E	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1432	Datasheet: VSC33-5	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1433	Datasheet: VSC33-5E	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1438	Datasheet: VSC75-5	asp = "Turbocharged and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1439	Datasheet: VSC83-5	asp = "Turbocharged and"	→ dòng sau: intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1441	Datasheet: VSC110-5	asp = "Turbocharged"	→ dòng sau: with Intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1443	Datasheet: VSC138-5	asp = "Turbocharged"	→ dòng sau: with aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1444	Datasheet: VSC150-5	asp = "Turbocharged"	→ dòng sau: with aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1445	Datasheet: VSC165-5	asp = "Turbocharged"	→ dòng sau: with aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1446	Datasheet: VSC206-5	asp = "Turbocharged"	→ dòng sau: with aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1447	Datasheet: VSC220-5	asp = "Turbocharged"	→ dòng sau: with aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1448	Datasheet: VSC250-5	asp = "Turbocharged"	→ dòng sau: with aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1449	Datasheet: VSC275-5	asp = "Turbocharged"	→ dòng sau: with aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1450	Datasheet: VSC313-5	asp = "Turbocharged with"	→ dòng sau: air to air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1451	Datasheet: VSC350-5	asp = "Turbocharged with"	→ dòng sau: air to air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1452	Datasheet: VSC375-5	asp = "Turbocharged with"	→ dòng sau: air to air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1453	Datasheet: VSC413-5	asp = "Turbocharged with"	→ dòng sau: air to air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1454	Datasheet: VSC450-5	asp = "Turbocharged with"	→ dòng sau: air to air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1455	Datasheet: VSC500-5	asp = "Turbocharged with"	→ dòng sau: air to air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1456	Datasheet: VSC550-5	asp = "Turbocharged with"	→ dòng sau: air to air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1457	Datasheet: VSC625-5	asp = "Turbocharged with"	→ dòng sau: air to air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1458	Datasheet: VSC688-5	asp = "Turbocharged with"	→ dòng sau: air to air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1459	Datasheet: VSC750-5	asp = "Turbocharged with"	→ dòng sau: air to air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1460	Datasheet: VSC825-5	asp = "Turbocharged with"	→ dòng sau: air to air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1461	Datasheet: VSC900-5	asp = "Turbocharged with"	→ dòng sau: air to air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1462	Datasheet: VSC1000-5	asp = "Turbocharged with"	→ dòng sau: air to air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1463	Datasheet: VSC1125-5	asp = "Turbocharged with"	→ dòng sau: air to air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1464	Datasheet: VSC1250-5	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1465	Datasheet: VSC1375-5	asp = "Turbocharged with"	→ dòng sau: air to air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1466	Datasheet: VSC1500-5	asp = "Turbocharged with"	→ dòng sau: air to air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1467	Datasheet: VSC1688-5	asp = "Turbocharged with"	→ dòng sau: air to air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1468	Datasheet: VSC1875-5	asp = "Turbocharged with"	→ dòng sau: air to air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1469	Datasheet: VSC2000-5	asp = "Turbocharged with"	→ dòng sau: air to air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1470	Datasheet: VSC2250-5	asp = "Turbocharged with"	→ dòng sau: air to air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1471	Datasheet: VSC2500-5	asp = "Turbocharged with"	→ dòng sau: air to air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1472	Datasheet: VSC22-6	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1473	Datasheet: VSC22-6E	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1474	Datasheet: VSC28-6	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1475	Datasheet: VSC28-6E	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1476	Datasheet: VSC33-6	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1477	Datasheet: VSC33-6E	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1478	Datasheet: VSC41-6	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1479	Datasheet: VSC41-6E	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1484	Datasheet: VSC85-6	asp = "Turbocharged"	→ dòng sau: with intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1486	Datasheet: VSC125-6	asp = "Turbocharged"	→ dòng sau: with aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1487	Datasheet: VSC138-6	asp = "Turbocharged"	→ dòng sau: with aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1488	Datasheet: VSC165-6	asp = "Turbocharged"	→ dòng sau: with aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1489	Datasheet: VSC176-6	asp = "Turbocharged"	→ dòng sau: with aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1490	Datasheet: VSC220-6	asp = "Turbocharged"	→ dòng sau: with aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1491	Datasheet: VSC250-6	asp = "Turbocharged"	→ dòng sau: with aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1492	Datasheet: VSC275-6	asp = "Turbocharged"	→ dòng sau: with aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1493	Datasheet: VSC303-6	asp = "Turbocharged"	→ dòng sau: with aftercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1494	Datasheet: VSC385-6	asp = "Turbocharged and"	→ dòng sau: air-to-air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1495	Datasheet: VSC413-6	asp = "Turbocharged and"	→ dòng sau: air-to-air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1496	Datasheet: VSC440-6	asp = "Turbocharged with"	→ dòng sau: air-to-air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1497	Datasheet: VSC500-6	asp = "Turbocharged with"	→ dòng sau: air-to-air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1498	Datasheet: VSC550-6	asp = "Turbocharged with"	→ dòng sau: air-to-air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1499	Datasheet: VSC625-6	asp = "Turbocharged with"	→ dòng sau: air-to-air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1500	Datasheet: VSC688-6	asp = "Turbocharged with"	→ dòng sau: air-to-air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1501	Datasheet: VSC770-6	asp = "Turbocharged with"	→ dòng sau: air-to-air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1502	Datasheet: VSC825-6	asp = "Turbocharged with"	→ dòng sau: air-to-air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1503	Datasheet: VSC900-6	asp = "Turbocharged with"	→ dòng sau: air-to-air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1504	Datasheet: VSC1000-6	asp = "Turbocharged with"	→ dòng sau: air-to-air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1505	Datasheet: VSC1100-6	asp = "Turbocharged with"	→ dòng sau: air-to-air intercooled
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1517	Datasheet: VF16.5-5	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1518	Datasheet: VF16.5-5E	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1519	Datasheet: VF22-5	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1520	Datasheet: VF22-5E	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1524	Datasheet: VF44-5	asp = "Naturally"	→ dòng sau: Aspirated
+nạp khí là mảnh ô bị cắt, chưa nối	thấp	1526	Datasheet: VF66-5	asp = "Turbocharged and"	→ dòng sau: intercooled
