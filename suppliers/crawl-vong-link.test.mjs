@@ -115,7 +115,7 @@ test("trang giữa chừng sang host khác: lỗi, trang cũ đó giữ bảng (
   const getPage = async (u) => (/gone/.test(u) ? { url: "https://parked.example/", html: "<a href='https://parked.example/a-50kw-generator.html'>a</a>" } : { url: u, html: `<a href="/a-50kw-generator.html">a</a>` });
   const r = await readSite({ site: S, starts: [S], extra: [`${S}/gone-100kw-generator.html`], onPage: (p) => pages.push(p.url), getPage, readSitemap: async () => [], retry: [] });
   assert.deepEqual(pages, [S, `${S}/a-50kw-generator.html`]);
-  assert.deepEqual(r.failed, [`${S}/gone-100kw-generator.html`, "https://parked.example"]);
+  assert.deepEqual(r.failed, [`${S}/gone-100kw-generator.html`, "https://parked.example/"]);
   assert.equal(r.ended, "");
 });
 
