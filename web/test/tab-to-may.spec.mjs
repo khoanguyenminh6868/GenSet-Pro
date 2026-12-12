@@ -64,15 +64,16 @@ test("tab Tổ máy: danh sách mọi NCC, lọc, chi tiết đủ thông số c
   await expect(page.locator("#catCount")).toHaveText(`${want} model`);
   await page.locator("#gsPower").fill("");
   await page.locator("#gsRating").selectOption("");
-  // Chi tiết awt-aiweite AWTP379: bản trần / bản vỏ, mỗi mục có nguồn, chỉ tải đúng một model.
+  // Chi tiết awt-aiweite AWTP379: máy trần / máy có vỏ giảm thanh, mỗi mục có nguồn, chỉ tải đúng một model.
   await openRow(page, "awt-aiweite", "AWTP379");
   await expect(page.locator("#catBody h3")).toHaveText("AWT-P379");
   const n = await allShown(page, "awt-aiweite", "AWTP379");
   expect(n).toBeGreaterThan(5);
   // Model này: nguồn ghi bản trần ở khối lượng, bản vỏ ở kích thước và khối lượng.
   const encText = (await page.locator('dd[data-tmf="dimensions"], dd[data-tmf="weight"]').allInnerTexts()).join("\n");
-  expect(encText).toContain("Bản trần:");
-  expect(encText).toContain("Bản vỏ (cách âm):");
+  expect(encText).toContain("Máy trần:");
+  expect(encText).toContain("Máy có vỏ giảm thanh:");
+  expect(encText).not.toMatch(/Bản trần|Bản vỏ/);
   await expect(page.locator('dd[data-tmf="power"]')).toContainText("Liên tục (prime):");
   expect(await page.locator("#catBody .tmkv .tmsrc").count()).toBeGreaterThan(0);
   await expect(page.locator("#catBody details.tmempty summary")).toContainText("Trường chưa có giá trị");
