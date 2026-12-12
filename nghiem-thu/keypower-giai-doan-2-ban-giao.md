@@ -19,7 +19,7 @@ Phiên trước làm từ lượt 4 tới lượt 9 (bàn giao lần 1 đã xong
 4. Lỗi ConnectTimeout www.keypower.com (đã gặp 3 lần): chờ 30 phút, `gh api -X POST repos/khoanguyenminh6868/genset-pro/actions/runs/<id>/rerun-failed-jobs`, tối đa 3 lần.
 5. Sau mỗi lượt: thêm dòng `.tsv`, cập nhật `trang-thai/keypower-giai-doan-2.md` (≤ 10 dòng), báo cáo `.md` nếu có quyết định mới.
 
-**PR:** #1541 MERGE (`63546756`). #1554 NHÁP, đầu `fd1a05c9`, CI xanh, điều phối đang soát độc lập — đã gộp vào nhánh chạy; khi merge thì gộp main vào nhánh chạy (`[skip ci]`), kiểm `git diff origin/main -- . ':!ocr-data'` rỗng.
+**PR:** #1541 MERGE (`63546756`), #1554 MERGE (`7eb7917c`, 22:48Z); main đã gộp vào nhánh chạy (`0ca0d3d3`, `[skip ci]`), mã nhánh chạy = main. PR sau: gộp main vào nhánh chạy `[skip ci]`, kiểm `git diff origin/main -- . ':!ocr-data'` rỗng.
 
 **Nợ (cuối đợt, một lần):** thêm vào khung tờ các hàng nước động cơ (`coolantcapacityengine`), nhiệt độ khí xả (`exhaustgastemperature`), tốc độ piston
 (`pistonspeed`), và cách lưu công suất đề nhiều máy đề ("2x10", "6/5.5"); đổi khung → đo lại cả tờ + sinh lại mốc.
