@@ -45,7 +45,7 @@ Chờ Khoa / chờ ngày:
 - powerpack: 31 trang thừa của lượt cào mới là máy ổn áp, không phải tổ máy → không lấy (điều phối quyết), giữ pg1000-b. Khoa QUYẾT 12/12 ~23:10: BỎ HẲN ettes EC-150N5 và elitech EPS125IZA-3S (web đã gỡ trang); 12 model ettes còn lại lấy trang mới. Làm trong PR dữ liệu 4 NCC (đã nhắn `session_011tAj4R2J3Jp4uvezRXJMTq`), sau khi 5 PR cào lại + #1524 merge.
 - Khảo sát PDF: 244 / 367 NCC, ước xong ~07:30 VN 13/12, báo cáo ~08:30.
 - Tách động cơ #1528 + thông số bộ phận #1530 XONG (33.712 model → 43.423 dòng); tác giả đang gộp main + đổi chữ trường trống "Chưa có số" → `to-may-tach-dong-co.md`, xong thì soát cả hai, đo top 30.
-- #1519 MERGED 192732f5 (23:25). #1520 đã đổi base sang main (c0456707, 3 tệp), chờ CI rồi merge.
+- #1519 MERGED 192732f5, #1520 MERGED (Gợi ý so đúng máy trần / máy có vỏ).
 - #1497 soát lần 4 ĐẠT (15b5979b) nhưng tệp 15 ký tự đè được chữ web 5.941 ký tự: trả tác giả `session_011tAj4NFTimbqFb7PytyBYD` sửa 4 điểm, xong xem phần đổi rồi merge. Soát 5 PR cào lại ở `session_011tAj4QyDzbTSPfuGSgsCJX` → `soat-cao-lai-15-ncc.md`.
 - Khoa yêu cầu 12/12 tối: model tổ máy có 2 động cơ khác nhau thì tách 2 dòng, ghi rõ động cơ; màn Tổ máy hiện đủ thông số chuẩn. Giao `session_011tAj4NvL4gHGzJ1JT6kvea` (chồng trên #1521, 2 PR) → `to-may-tach-dong-co.md`; có PR thì soát độc lập.
 - Khoa DUYỆT 12/12 ~22:25 ba việc màn hình, làm TRƯỚC việc tách động cơ (23:06 chuyển sang phiên mới `session_011tAj4R5NpfC3Ys1EUyQgjn` → `ba-viec-man-hinh.md`, vì phiên kia chưa nhận tin): (1) chi tiết Tổ máy hiện bảng gốc của máy là tờ riêng (2.485 model); (2) Gợi ý bấm tổ máy tham chiếu mở thẳng chi tiết Tổ máy; (3) "Cấu hình các model" → "Bảng gốc từ website", cuối trang, chỉ superadmin thấy.

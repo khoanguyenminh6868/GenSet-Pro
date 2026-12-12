@@ -23,3 +23,4 @@ Khoa 12/12 ~23:15: đi ngủ, điều phối làm tiếp việc còn lại / ch�
 ## Đã làm trong đêm
 
 - #1519 (đọc thêm số máy trần / máy có vỏ) merge 23:25, 192732f5.
+- #1520 (Gợi ý so đúng máy trần / máy có vỏ HSMT đòi) đã merge; top 30 giống hệt trước.
