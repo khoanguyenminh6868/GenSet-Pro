@@ -405,6 +405,14 @@
     //   Nhãn chỉ có chữ Anh "Voltage regulation …" giữ `vreg` như cũ.
   ];
   SPECS.push(...NEW_SPECS);
+  // Genset fields only a `parts` sheet reader writes (PDF câu 8 PR 2, Khoa 13/12/2026: "đọc thêm … loại máy …, cấp ISO 8528 khi tờ
+  // ghi nguyên văn"): the label pattern matches NOTHING, so no table of any supplier gives these keys by its labels; a sheet reader
+  // (SHEET_PICK) pushes them from the lines it knows. gsType (genset.genset_type): the build words the sheet writes ("OPEN + SILENT",
+  // "open type", "Soundproof Type", "Open", "Silent", "开式"), not an option list ("◇ 拖车式", "Trailer type" under options).
+  // iso8528 (genset.iso8528_class): "根据ISO 8528-5，发电机组符合G3" → "G3". Brand, place of making, load step: no sheet of PDF đợt 1
+  // writes them as the set's (company names, e-mails, "突加" = transient dip at load ON, not a load step %): no key.
+  const NEVER = /(?!)/;
+  SPECS.push(["gsType", "genset", "Loại máy", NEVER, null, /^[^\d|]{2,40}$/], ["iso8528", "genset", "Cấp ISO 8528-5", NEVER, null, /^G[1-4]$/]);
   const NEW_KEYS = new Set(NEW_SPECS.map(([k]) => k));
   // Ô CHỈ ghi đơn vị của khoá mới ở bảng nhãn ("| Exhaust Gas Flow: Prime | m³/min (cfm) | 193 (6816)", "| Cooling Fan Air Flow | m3/min | 130",
   // "| Maximum Allowable Back Pressure: | kPa (in Hg) | 6 (1.8)"): không là giá trị, giữ ở `unitCell` cho spec-norm (chỉ khoá mới; UNIT_CELL cũ giữ nguyên).
@@ -3587,6 +3595,10 @@
       const wm = flat.match(/^Weight: (\d+(?:\.\d+)?) ?kg$/);
       if (wm) { keep(i); put({ key: "weight", label: "Weight", value: `${wm[1]} kg` }); }
     }
+    // PDF câu 8 PR 2: the genset type of each build the sheet gives a size / weight for, as its heading writes it ("Standard
+    // Configuration (open type)" → "open type", "Soundproof Type"); the container build and the option list ("Trailer type") are not.
+    if (o.specs.some((sp) => sp.build === "open")) o.specs.push({ key: "gsType", label: "Standard Configuration", value: "open type" });
+    if ((o.encSpecs || []).some((sp) => sp.build === "enclosed")) o.specs.push({ key: "gsType", label: "DIMENSIONS & WEIGHT", value: "Soundproof Type" });
     o.rows = rows();
     return o;
   };
@@ -3630,6 +3642,8 @@
       keep(hi); keep(i);
       put({ key: "dims", label: "L*W*H(mm)", value: c[k + 1], unitCell: "mm" });
       put({ key: "weight", label: "Weight(kg)", value: c[k + 2], unitCell: "kg" });
+      // PDF câu 8 PR 2: the build cell of a size row is the genset type as written ("Open", "Silent").
+      if (!o.specs.some((sp) => sp.key === "gsType" && sp.value === c[k])) o.specs.push({ key: "gsType", label: "L*W*H(mm)", value: c[k] });
     }
     const S = [[/^\| Other datas \| /, "genset"], [/^GENERAL ENGINE DATA$/, "engine"], [/^ALTERNATOR$/, "alternator"], [/^CONTROL SYSTEM$/, null]];
     const D = [
@@ -3780,6 +3794,13 @@
       }
     }
     if (oi >= 0) { keep(oi); keep(i); }
+    // PDF câu 8 PR 2: the open build's heading "标准配置（开式）" with a size or weight under it → genset type "开式" (the heading "标准型"
+    // names no build; 静音型 / 静音箱 "N/A" and the option list "◇ 静音型 ◇ 拖车式" are not the set's type).
+    if (oi >= 0 && L[oi] === "标准配置（开式）" && o.specs.some((sp) => sp.build === "open")) o.specs.push({ key: "gsType", label: "标准配置", value: "开式" });
+    // ISO 8528-5 class, once on every sheet: "| - | 根据ISO 8528-5，发电机组符合G3" (or "| - 根据ISO 8528-5，发电机组符合G2 | -").
+    const isoAt = L.map((l, k) => [k, (l.match(/根据ISO 8528-5，发电机组符合(G[1-4])(?=\s*(?:\||$))/) || [])[1]]).filter(([, g]) => g);
+    if (isoAt.length && new Set(isoAt.map(([, g]) => g)).size === 1) { for (const [k] of isoAt) keep(k); o.specs.push({ key: "iso8528", label: "根据ISO 8528-5，发电机组符合", value: isoAt[0][1] }); }
+    else if (isoAt.length) o.notes.push(["ISO 8528-5 ghi hai cấp khác nhau", "iso8528", isoAt.map(([, g]) => g).join(" / ")]);
     o.rows = rows();
     return o;
   };
@@ -3804,6 +3825,9 @@
     // the record's line: the first foot, unique per set ("DIESEL GENERATOR SET / …" is every sheet's: mergeRepeats would fold them)
     o.genset = foot[0]; o.setLine = L.find((l) => /^\| www\.voltgent\.com \| /.test(l));
     keep(hi);
+    // PDF câu 8 PR 2: the builds of the sheet's title as written ("DIESEL GENERATOR SET / OPEN + SILENT" → "OPEN + SILENT").
+    const tm = L[hi].match(/^DIESEL GENERATOR SET \/ ((?:OPEN|SILENT)(?: \+ (?:OPEN|SILENT))?)$/);
+    if (tm) o.specs.push({ key: "gsType", label: "DIESEL GENERATOR SET", value: tm[1] });
     L.forEach((l, i) => { if (/^\| www\.voltgent\.com \| /.test(l)) keep(i); });
     const S = [[/^\| GENERAL \| CHARACTERISTICS$/, "genset"], [/^ENGINE DATA$/, "engine"], [/^\| ALTERNATOR \| DATA$/, "alternator"], [/^\| CONTROL \| MODULE$/, null]];
     const D = [
