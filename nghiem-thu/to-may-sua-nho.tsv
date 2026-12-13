@@ -1,0 +1,973 @@
+phần	NCC	n	bản ghi / model	khoá	thay đổi	chữ nguồn	chuẩn hoá cũ	chuẩn hoá mới / ghi chú
+spec-diff	genlitec	1010	4Z2.3-G21	cyl	thêm	4	∅	4 missing layout
+spec-diff	genlitec	1010	4Z2.3-G21	disp	thêm	2.3	∅	2.3 L
+spec-diff	genlitec	1012	4Z2.3-G11	cyl	thêm	4	∅	4 missing layout
+spec-diff	genlitec	1012	4Z2.3-G11	disp	thêm	2.3	∅	2.3 L
+spec-diff	gfe-power	1010	12M55G2750/5	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1010	12M55G2750/5	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1010	S7L1D-J41	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1010	S7L1D-J41	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1010	S7L1D-J41	poles	thêm	4	∅	4
+spec-diff	gfe-power	1010	S7L1D-J41	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1023	2206C-E13TAG2L	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1023	2206C-E13TAG2L	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1023	TAL-A46-H	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1023	TAL-A46-H	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1023	TAL-A46-H	poles	thêm	4	∅	4
+spec-diff	gfe-power	1023	TAL-A46-H	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1043	403D-11G	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1043	403D-11G	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1043	TAL-A40-C	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1043	TAL-A40-C	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1043	TAL-A40-C	poles	thêm	4	∅	4
+spec-diff	gfe-power	1043	TAL-A40-C	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1044	1104A-44TG2	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1044	1104A-44TG2	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1044	UCI224G	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1044	UCI224G	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1044	UCI224G	poles	thêm	4	∅	4
+spec-diff	gfe-power	1044	UCI224G	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1045	1206A-E70TTAG3	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1045	1206A-E70TTAG3	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1045	TAL-A46-D	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1045	TAL-A46-D	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1045	TAL-A46-D	poles	thêm	4	∅	4
+spec-diff	gfe-power	1045	TAL-A46-D	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1046	1206A-E70TTAG3	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1046	1206A-E70TTAG3	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1046	S4L1S-C4	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1046	S4L1S-C4	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1046	S4L1S-C4	poles	thêm	4	∅	4
+spec-diff	gfe-power	1046	S4L1S-C4	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1047	403A-15G2	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1047	403A-15G2	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1047	S0L1-P1	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1047	S0L1-P1	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1047	S0L1-P1	poles	thêm	4	∅	4
+spec-diff	gfe-power	1047	S0L1-P1	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1048	1506A-E88TAG5	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1048	1506A-E88TAG5	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1048	S4L1D-D4	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1048	S4L1D-D4	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1048	S4L1D-D4	poles	thêm	4	∅	4
+spec-diff	gfe-power	1048	S4L1D-D4	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1049	1506A-E88TAG5	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1049	1506A-E88TAG5	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1049	TAL046F	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1049	TAL046F	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1049	TAL046F	poles	thêm	4	∅	4
+spec-diff	gfe-power	1049	TAL046F	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1050	404A-22G1	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1050	404A-22G1	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1050	TAL-A40-C	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1050	TAL-A40-C	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1050	TAL-A40-C	poles	thêm	4	∅	4
+spec-diff	gfe-power	1050	TAL-A40-C	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1051	2206C-E13TAG2	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1051	2206C-E13TAG2	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1051	S4L1D-E4	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1051	S4L1D-E4	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1051	S4L1D-E4	poles	thêm	4	∅	4
+spec-diff	gfe-power	1051	S4L1D-E4	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1052	2206A-E13TAG2	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1052	2206A-E13TAG2	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1052	TAL046H	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1052	TAL046H	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1052	TAL046H	poles	thêm	4	∅	4
+spec-diff	gfe-power	1052	TAL046H	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1053	404A-22G1	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1053	404A-22G1	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1053	S0L2-G1	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1053	S0L2-G1	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1053	S0L2-G1	poles	thêm	4	∅	4
+spec-diff	gfe-power	1053	S0L2-G1	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1054	404A-22G	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1054	404A-22G	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1054	TAL040F	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1054	TAL040F	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1054	TAL040F	poles	thêm	4	∅	4
+spec-diff	gfe-power	1054	TAL040F	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1055	2506C-E15TAG1L	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1055	2506C-E15TAG1L	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1055	TAL-A47-B	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1055	TAL-A47-B	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1055	TAL-A47-B	poles	thêm	4	∅	4
+spec-diff	gfe-power	1055	TAL-A47-B	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1056	2206C-E13TAG3	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1056	2206C-E13TAG3	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1056	S4L1S-F4	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1056	S4L1S-F4	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1056	S4L1S-F4	poles	thêm	4	∅	4
+spec-diff	gfe-power	1056	S4L1S-F4	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1057	2206A-E13TAG3	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1057	2206A-E13TAG3	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1057	TAL-047A	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1057	TAL-047A	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1057	TAL-047A	poles	thêm	4	∅	4
+spec-diff	gfe-power	1057	TAL-047A	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1058	2506C-E15TAG2	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1058	2506C-E15TAG2	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1058	S5L1D-C4	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1058	S5L1D-C4	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1058	S5L1D-C4	poles	thêm	4	∅	4
+spec-diff	gfe-power	1058	S5L1D-C4	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1059	1103A-33G	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1059	1103A-33G	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1059	S0L2-P1	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1059	S0L2-P1	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1059	S0L2-P1	poles	thêm	4	∅	4
+spec-diff	gfe-power	1059	S0L2-P1	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1060	2806C-E18TAG1A	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1060	2806C-E18TAG1A	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1060	TAL-A47-E	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1060	TAL-A47-E	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1060	TAL-A47-E	poles	thêm	4	∅	4
+spec-diff	gfe-power	1060	TAL-A47-E	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1061	2806C-E18TAG1A	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1061	2806C-E18TAG1A	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1061	S5L1D-E4	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1061	S5L1D-E4	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1061	S5L1D-E4	poles	thêm	4	∅	4
+spec-diff	gfe-power	1061	S5L1D-E4	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1062	2806A-E18TAG1A	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1062	2806A-E18TAG1A	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1062	TAL047E	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1062	TAL047E	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1062	TAL047E	poles	thêm	4	∅	4
+spec-diff	gfe-power	1062	TAL047E	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1063	1103A-33TG1	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1063	1103A-33TG1	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1063	TAL-A42-F	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1063	TAL-A42-F	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1063	TAL-A42-F	poles	thêm	4	∅	4
+spec-diff	gfe-power	1063	TAL-A42-F	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1064	1103A-33G	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1064	1103A-33G	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1064	S1L2-R1	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1064	S1L2-R1	poles	thêm	4	∅	4
+spec-diff	gfe-power	1064	S1L2-R1	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1065	1103A-33TG2	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1065	1103A-33TG2	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1065	TAL-A42-F	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1065	TAL-A42-F	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1065	TAL-A42-F	poles	thêm	4	∅	4
+spec-diff	gfe-power	1065	TAL-A42-F	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1066	1103A-33TG2	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1066	1103A-33TG2	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1066	S1L2-Y1	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1066	S1L2-Y1	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1066	S1L2-Y1	poles	thêm	4	∅	4
+spec-diff	gfe-power	1066	S1L2-Y1	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1067	1104C-44TAG2	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1067	1104C-44TAG2	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1067	UCI274C	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1067	UCI274C	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1067	UCI274C	poles	thêm	4	∅	4
+spec-diff	gfe-power	1067	UCI274C	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1068	1106A70TAG2	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1068	1106A70TAG2	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1069	1106A-70TG1	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1069	1106A-70TG1	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1069	TAL044-H	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1069	TAL044-H	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1069	TAL044-H	poles	thêm	4	∅	4
+spec-diff	gfe-power	1069	TAL044-H	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1070	1106A-70TAG2	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1070	1106A-70TAG2	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1070	TAL-A44-J	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1070	TAL-A44-J	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1070	TAL-A44-J	poles	thêm	4	∅	4
+spec-diff	gfe-power	1070	TAL-A44-J	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1071	1106A-70TAG2	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1071	1106A-70TAG2	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1072	1106A-70TAG4	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1072	1106A-70TAG4	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1072	UCI274H	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1072	UCI274H	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1072	UCI274H	poles	thêm	4	∅	4
+spec-diff	gfe-power	1072	UCI274H	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1002	16M55G3000/5	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1002	16M55G3000/5	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1002	P80LVSI804S	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1002	P80LVSI804S	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1002	P80LVSI804S	poles	thêm	4	∅	4
+spec-diff	gfe-power	1002	P80LVSI804S	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1005	QSK50-G17	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1005	QSK50-G17	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1005	S7L1D-G41	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1005	S7L1D-G41	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1005	S7L1D-G41	poles	thêm	4	∅	4
+spec-diff	gfe-power	1005	S7L1D-G41	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1006	KTA50-G16A	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1006	KTA50-G16A	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1006	S7L1D-F41	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1006	S7L1D-F41	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1006	S7L1D-F41	poles	thêm	4	∅	4
+spec-diff	gfe-power	1006	S7L1D-F41	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1073	QSK19-G6	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1073	QSK19-G6	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1073	S5L1D-E4	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1073	S5L1D-E4	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1073	S5L1D-E4	poles	thêm	4	∅	4
+spec-diff	gfe-power	1073	S5L1D-E4	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1074	4BTA3.9G2	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1074	4BTA3.9G2	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1074	S1L2-Y1	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1074	S1L2-Y1	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1074	S1L2-Y1	poles	thêm	4	∅	4
+spec-diff	gfe-power	1074	S1L2-Y1	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1075	4B3.9-G11	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1075	4B3.9-G11	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1075	S0L2-G1	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1075	S0L2-G1	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1075	S0L2-G1	poles	thêm	4	∅	4
+spec-diff	gfe-power	1075	S0L2-G1	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1076	4BT3.9-G1	phase	thêm	1-Phase	∅	1
+spec-diff	gfe-power	1076	UCI224D	phase	thêm	1-Phase	∅	1
+spec-diff	gfe-power	1076	UCI224D	altPhase	thêm	1-Phase	∅	1
+spec-diff	gfe-power	1076	UCI224D	poles	thêm	4	∅	4
+spec-diff	gfe-power	1077	6BT5.9-G1	phase	thêm	1-Phase	∅	1
+spec-diff	gfe-power	1077	6BT5.9-G1	pf	thêm	Cos Φ = 1	∅	1
+spec-diff	gfe-power	1078	4B3.9-G12	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1078	4B3.9-G12	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1078	S0L2-P1	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1078	S0L2-P1	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1078	S0L2-P1	poles	thêm	4	∅	4
+spec-diff	gfe-power	1078	S0L2-P1	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1079	4BTA3.9G2	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1079	4BTA3.9G2	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1079	S1L2-R1	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1079	S1L2-R1	poles	thêm	4	∅	4
+spec-diff	gfe-power	1079	S1L2-R1	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1080	4BTA3.9-G11	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1080	4BTA3.9-G11	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1080	S1L2-Y1	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1080	S1L2-Y1	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1080	S1L2-Y1	poles	thêm	4	∅	4
+spec-diff	gfe-power	1080	S1L2-Y1	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1081	4BTA3.9-G11	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1081	4BTA3.9-G11	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1081	UCI224G	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1081	UCI224G	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1081	UCI224G	poles	thêm	4	∅	4
+spec-diff	gfe-power	1081	UCI224G	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1082	6BT5.9-G1	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1082	6BT5.9-G1	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1082	UCI274C	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1082	UCI274C	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1082	UCI274C	poles	thêm	4	∅	4
+spec-diff	gfe-power	1082	UCI274C	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1083	6BTA5.9-G2	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1083	6BTA5.9-G2	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1083	UCI274D	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1083	UCI274D	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1083	UCI274D	poles	thêm	4	∅	4
+spec-diff	gfe-power	1083	UCI274D	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1084	6LTAA8.9-G3	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1084	6LTAA8.9-G3	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1085	6ZTAA13-G3	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1085	6ZTAA13-G3	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1085	S4L1D-F4	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1085	S4L1D-F4	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1085	S4L1D-F4	poles	thêm	4	∅	4
+spec-diff	gfe-power	1085	S4L1D-F4	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1086	QSZ13-G10	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1086	QSZ13-G10	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1086	S5L1D-C4	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1086	S5L1D-C4	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1086	S5L1D-C4	poles	thêm	4	∅	4
+spec-diff	gfe-power	1086	S5L1D-C4	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1087	QSK19-G4	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1087	QSK19-G4	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1087	S5L1D-F4	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1087	S5L1D-F4	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1087	S5L1D-F4	poles	thêm	4	∅	4
+spec-diff	gfe-power	1087	S5L1D-F4	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1088	KTA38-GA	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1088	KTA38-GA	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1088	S5L1D-G4	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1088	S5L1D-G4	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1088	S5L1D-G4	poles	thêm	4	∅	4
+spec-diff	gfe-power	1088	S5L1D-G4	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1089	KTA38-G2	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1089	KTA38-G2	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1089	S5L1D-H4	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1089	S5L1D-H4	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1089	S5L1D-H4	poles	thêm	4	∅	4
+spec-diff	gfe-power	1089	S5L1D-H4	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1090	KTA38-G2B	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1090	KTA38-G2B	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1090	S6L1D-C4	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1090	S6L1D-C4	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1090	S6L1D-C4	poles	thêm	4	∅	4
+spec-diff	gfe-power	1090	S6L1D-C4	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1091	KTA38-G5	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1091	KTA38-G5	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1091	S6L1D-E4	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1091	S6L1D-E4	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1091	S6L1D-E4	poles	thêm	4	∅	4
+spec-diff	gfe-power	1091	S6L1D-E4	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1092	KTA50-G3	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1092	KTA50-G3	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1092	S6L1D-G4	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1092	S6L1D-G4	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1092	S6L1D-G4	poles	thêm	4	∅	4
+spec-diff	gfe-power	1092	S6L1D-G4	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1093	KTA50-GS8	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1093	KTA50-GS8	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	gfe-power	1093	S7L1D-C41	phase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1093	S7L1D-C41	altPhase	thêm	3-Phase	∅	3
+spec-diff	gfe-power	1093	S7L1D-C41	poles	thêm	4	∅	4
+spec-diff	gfe-power	1093	S7L1D-C41	pf	thêm	Cos Φ = 0.8	∅	0.8
+spec-diff	longkai-power	1074	QSL8.9-G2	bore	bỏ	114*135	114×135 mm	∅
+spec-diff	longkai-power	1082	NTA855-G2	bore	bỏ	125*147	125×147 mm	∅
+genlitec-bang-cu	genlitec	1001	alternator S274G120 GPC150S5	compr,cyl,disp	mất ở #1648	elecv,cyl,asp,cooling,gov,bore,compr,speed,disp,avr		đúng: số động cơ chuyển sang bản ghi động cơ (bộ đọc cũ gán chéo vai); bản ghi động cơ cùng tờ có số
+genlitec-bang-cu	genlitec	1002	alternator S184G20 GPC25S5	compr,cyl,disp	mất ở #1648	elecv,cyl,asp,cooling,gov,bore,compr,speed,disp,avr		đúng: số động cơ chuyển sang bản ghi động cơ (bộ đọc cũ gán chéo vai); bản ghi động cơ cùng tờ có số
+genlitec-bang-cu	genlitec	1002	engine 4B3.9-G2 GPC25S5	compr	mất ở #1648	elecv,compr,insul,excit,avr		giữ bỏ: drop Khoa 13/12/2026 (tờ 17.5:1 ↔ 18 / 17.3 / 16.5 của ≥ 10 NCC); chữ tờ "| Compression ratio | 17.5:1"
+genlitec-bang-cu	genlitec	1003	alternator S184G22 GPC28S5	compr,cyl,disp	mất ở #1648	elecv,cyl,asp,cooling,gov,bore,compr,speed,disp,avr		đúng: số động cơ chuyển sang bản ghi động cơ (bộ đọc cũ gán chéo vai); bản ghi động cơ cùng tờ có số
+genlitec-bang-cu	genlitec	1003	engine 4B3.9-G2 GPC28S5	compr	mất ở #1648	elecv,compr,insul,excit,avr		giữ bỏ: drop Khoa 13/12/2026 (tờ 17.5:1 ↔ 18 / 17.3 / 16.5 của ≥ 10 NCC); chữ tờ "| Compression ratio | 17.5:1"
+genlitec-bang-cu	genlitec	1004	alternator S164G8.8 GPP9S5	compr,cyl,disp	mất ở #1648	elecv,cyl,asp,cooling,gov,bore,compr,speed,disp,avr		đúng: số động cơ chuyển sang bản ghi động cơ (bộ đọc cũ gán chéo vai); bản ghi động cơ cùng tờ có số
+genlitec-bang-cu	genlitec	1005	alternator S164G10.8 GPP13S5-II	compr,cyl,disp	mất ở #1648	elecv,cyl,asp,cooling,gov,bore,compr,speed,disp,avr		đúng: số động cơ chuyển sang bản ghi động cơ (bộ đọc cũ gán chéo vai); bản ghi động cơ cùng tờ có số
+genlitec-bang-cu	genlitec	1006	alternator S164G10.8 GPP15S6	compr,cyl,disp	mất ở #1648	elecv,cyl,asp,cooling,gov,bore,compr,speed,disp,avr		đúng: số động cơ chuyển sang bản ghi động cơ (bộ đọc cũ gán chéo vai); bản ghi động cơ cùng tờ có số
+genlitec-bang-cu	genlitec	1007	alternator S164G8.8 GPP11S6	compr,cyl,disp	mất ở #1648	elecv,cyl,asp,cooling,gov,bore,compr,speed,disp,avr		đúng: số động cơ chuyển sang bản ghi động cơ (bộ đọc cũ gán chéo vai); bản ghi động cơ cùng tờ có số
+genlitec-bang-cu	genlitec	1008	alternator S164G10.8 GPP13S5-I	compr,cyl,disp	mất ở #1648	elecv,cyl,asp,cooling,gov,bore,compr,speed,disp,avr		đúng: số động cơ chuyển sang bản ghi động cơ (bộ đọc cũ gán chéo vai); bản ghi động cơ cùng tờ có số
+genlitec-bang-cu	genlitec	1010	alternator S164G12.8 GSC15S5-II	compr,cyl,disp	mất ở #1648	elecv,cyl,asp,cooling,gov,bore,compr,speed,disp,avr		đúng: số động cơ chuyển sang bản ghi động cơ (bộ đọc cũ gán chéo vai); bản ghi động cơ cùng tờ có số
+genlitec-bang-cu	genlitec	1010	engine 4Z2.3-G21 GSC15S5-II	cyl,disp	mất ở #1648	elecv,cyl,disp,insul,excit,avr		SỬA: luật hình học sheetGates (4 × 85 × 110 = 2.50 L ≠ 2.3) bỏ cả 3 ô; nay SHEET_BORE_ONLY chỉ bỏ "| Bore x Stroke (mm) | 85 x110", giữ "| Cylinder number | 4", "| Displacement (L) | 2.3" (7 NCC 85×100, 4, 2.3)
+genlitec-bang-cu	genlitec	1011	alternator S184G16 GSC20S5-I	compr,cyl,disp	mất ở #1648	elecv,cyl,asp,cooling,gov,bore,compr,speed,disp,avr		đúng: số động cơ chuyển sang bản ghi động cơ (bộ đọc cũ gán chéo vai); bản ghi động cơ cùng tờ có số
+genlitec-bang-cu	genlitec	1012	alternator S164G12.8 GSC15S5-I	compr,cyl,disp	mất ở #1648	elecv,cyl,asp,cooling,gov,compr,speed,disp,avr		đúng: số động cơ chuyển sang bản ghi động cơ (bộ đọc cũ gán chéo vai); bản ghi động cơ cùng tờ có số
+genlitec-bang-cu	genlitec	1012	engine 4Z2.3-G11 GSC15S5-I	cyl,disp	mất ở #1648	elecv,cyl,disp,insul,excit,avr		SỬA: luật hình học sheetGates (4 × 85 × 110 = 2.50 L ≠ 2.3) bỏ cả 3 ô; nay SHEET_BORE_ONLY chỉ bỏ "| Bore x Stroke (mm) | 85 x110", giữ "| Cylinder number | 4", "| Displacement (L) | 2.3" (7 NCC 85×100, 4, 2.3)
+genlitec-bang-cu	genlitec	1001–1012	mọi tờ	nhãn		mỗi nhãn D (Cylinder number, Displacement (L), Compression ratio, …) có đúng 1 dòng trong chữ tờ		cổng "nhãn chỉ một lần" không bỏ ô nào ở 11 tờ này
+fdk-9-to	fdk-energy	1034		rows datasheets/	+ "| Engine Manufacturer | Cummins"	chữ sources/ = pdf-dot-1/tai-1a (từng ký tự)		cn/ đã có từ trước: danh mục không đổi (spec-diff fdk 0)
+fdk-9-to	fdk-energy	1042		rows datasheets/	+ "| Engine Manufacturer | Cummins"	chữ sources/ = pdf-dot-1/tai-1a (từng ký tự)		cn/ đã có từ trước: danh mục không đổi (spec-diff fdk 0)
+fdk-9-to	fdk-energy	1043		rows datasheets/	+ "| Engine Manufacturer | Cummins" + "| Output Frequency/ Rated speed | 50Hz/1500rpm"	chữ sources/ = pdf-dot-1/tai-1a (từng ký tự)		cn/ đã có từ trước: danh mục không đổi (spec-diff fdk 0)
+fdk-9-to	fdk-energy	1044		rows datasheets/	+ "| Engine Manufacturer | Cummins"	chữ sources/ = pdf-dot-1/tai-1a (từng ký tự)		cn/ đã có từ trước: danh mục không đổi (spec-diff fdk 0)
+fdk-9-to	fdk-energy	1048		rows datasheets/	+ "| Engine Manufacturer | Cummins"	chữ sources/ = pdf-dot-1/tai-1a (từng ký tự)		cn/ đã có từ trước: danh mục không đổi (spec-diff fdk 0)
+fdk-9-to	fdk-energy	1324		rows datasheets/	+ "| Engine Manufacturer | Cummins"	chữ sources/ = pdf-dot-1/tai-1a (từng ký tự)		cn/ đã có từ trước: danh mục không đổi (spec-diff fdk 0)
+fdk-9-to	fdk-energy	1327		rows datasheets/	+ "| Engine Manufacturer | Cummins"	chữ sources/ = pdf-dot-1/tai-1a (từng ký tự)		cn/ đã có từ trước: danh mục không đổi (spec-diff fdk 0)
+fdk-9-to	fdk-energy	1328		rows datasheets/	+ "| Engine Manufacturer | Cummins"	chữ sources/ = pdf-dot-1/tai-1a (từng ký tự)		cn/ đã có từ trước: danh mục không đổi (spec-diff fdk 0)
+fdk-9-to	fdk-energy	1332		rows datasheets/	+ "| Engine Manufacturer | Cummins"	chữ sources/ = pdf-dot-1/tai-1a (từng ký tự)		cn/ đã có từ trước: danh mục không đổi (spec-diff fdk 0)
+top30	IB2200005800#0	ĐỔI ĐIỂM	rcg-power|DP126CA|S4L1DE4	542	545	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2200005800#0	ĐỔI ĐIỂM	rcg-power|DP126LB|S4L1DE4	535	538	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2200005800#0	ĐỔI HẠNG	rcg-power|DP126LB|TALA46H	6	7	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200005800#0	ĐỔI HẠNG	sr-genset|DP126LB|TALA46G	7	8	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200029720#0	RA	wintpower|4BTA39G2|WT224D	287	287	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2200029720#0	RA	bobig-power|4ZT35G21|BW224D	275	275	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2200029720#0	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2200029720#0	VÀO	wintpower|4TNV98TGGE|PI144K	284	284	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2200029720#0	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	17	18	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200029720#0	ĐỔI ĐIỂM	uleengen|WP23D48E200|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2200029720#0	ĐỔI HẠNG	fdk-energy|YC4D80D34|NIANFENGNF224D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200029720#0	ĐỔI HẠNG	fdk-energy|YCD4V33H675|NIANFENGNF224D	22	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200029720#0	ĐỔI HẠNG	longkai-power|4M06G55/5|LSA423M8	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200029720#0	ĐỔI HẠNG	gb-power|1103A33TG1|STAFMORDUCI224D	25	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200029720#0	ĐỔI HẠNG	sanq-power|1103A33TG1|PI144K	26	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200029720#0	ĐỔI HẠNG	plus-power|4DX2265D|224D	27	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200029720#0	ĐỔI HẠNG	bobig-power|Y4105ZLD|BW224D	28	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200029720#0	ĐỔI HẠNG	bobig-power|4TNV106GGE|BW224D	29	30	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200040782#0	RA	stone-power|4BTA39G2|PI144K	1284	1284	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2200040782#0	RA	uleengen|Y4102ZLD|224D	275	275	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2200040782#0	VÀO	uleengen|4BTA39G2|S1L2R1	1284	1287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2200040782#0	VÀO	jet-power|4DX2365D|JET224D/40KW	269	269	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2200040782#0	ĐỔI ĐIỂM	fdk-energy|4BTA39G2|S1L2R1	1284	1287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2200040782#0	ĐỔI HẠNG	wintpower|4BTA39G2|WT224D	3	4	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200040782#0	ĐỔI HẠNG	sanq-power|4BTA39G2|UCI224D	4	5	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200040782#0	ĐỔI HẠNG	yongcai-elecmama|4BTA39G2|UCI224D	5	6	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200040782#0	ĐỔI HẠNG	koten-power|4BTA39G2|UCI224D	6	7	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200040782#0	ĐỔI ĐIỂM	uleengen|WP23D48E200|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2200040782#0	ĐỔI HẠNG	fdk-energy|YC4D80D34|NIANFENGNF224D	14	15	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200040782#0	ĐỔI HẠNG	fdk-energy|YCD4V33H675|NIANFENGNF224D	15	16	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200040782#0	ĐỔI HẠNG	sanq-power|NEF45AM2S500|UCI224D	27	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200040782#0	ĐỔI HẠNG	acepow-fuan|WP23D48E200|UC224D	28	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200040782#0	ĐỔI HẠNG	acepow-fuan|BFM3C|UC224D	29	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200040782#0	ĐỔI HẠNG	huaquan-power|YC4D60D21|UC224C	30	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	RA	hosem-power|BF4M2012|UCI224E	267	267	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2200043601#0	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2200043601#0	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	5	6	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI HẠNG	uleengen|BFM3C|TALA42G	6	7	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI HẠNG	wintpower|4DX2265D|UCI224D	7	8	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI ĐIỂM	uleengen|WP23D48E200|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2200043601#0	ĐỔI HẠNG	fdk-energy|YC4D80D34|NIANFENGNF224D	8	10	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI HẠNG	wintpower|4TNV98TGGE|PI144K	9	11	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI HẠNG	fdk-energy|YCD4V33H675|NIANFENGNF224D	10	12	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI HẠNG	longkai-power|4M06G55/5|LSA423M8	12	13	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI HẠNG	plus-power|4DX2265D|224D	13	14	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI HẠNG	bobig-power|Y4105ZLD|BW224D	14	15	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI HẠNG	bobig-power|4ZT35G21|BW224D	15	16	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI HẠNG	bobig-power|Y4102ZLD|BW224D	16	17	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI HẠNG	bobig-power|WP23D48E200|BW224D	17	18	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI HẠNG	uleengen|Y4102ZLD|224D	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI HẠNG	uleengen|YC4D90ZD21|224D	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI HẠNG	sanq-power|NEF45AM2S500|UCI224D	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI HẠNG	acepow-fuan|BFM3C|UC224D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI HẠNG	huaquan-power|YC4D60D21|UC224C	22	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI HẠNG	jet-power|4DX2365D|JET224D/40KW	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI HẠNG	yongcai-elecmama|4DX2365D|ELECMAMA224D	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI HẠNG	jet-power|Y4105ZLD|JET224D/40KW	25	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI HẠNG	jet-power|WP41D66E200|JET224D	26	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI HẠNG	acepow-fuan|LR4B5D|UC224D	27	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI HẠNG	jet-power|4ZT35G21|JET224D	28	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2200043601#0	ĐỔI HẠNG	longkai-power|4HT43G21|LK224E	29	30	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300025731#0	ĐỔI ĐIỂM	rcg-power|TAD1355GE|S4L1DF4	544	547	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300025731#0	ĐỔI ĐIỂM	rcg-power|TAD1344GEB|S4L1DF4	544	547	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300025731#0	ĐỔI HẠNG	rcg-power|TAD1344GEB|TALA473A	10	12	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300025731#0	ĐỔI ĐIỂM	sr-genset|TAD1344GEB|S4L1DF4	544	547	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300025731#0	ĐỔI ĐIỂM	sr-genset|TAD1343GE|S4L1DE4	543	546	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300025731#0	ĐỔI ĐIỂM	sr-genset|TAD1344GE|S4L1DE4	532	535	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300025731#0	ĐỔI ĐIỂM	long-gen|TAD1343GEB|S4L1DF4	494	497	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300025731#0	ĐỔI ĐIỂM	long-gen|TAD1353GE|S4L1DF4	483	486	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300027083#0	RA	wintpower|4BTA39G2|WT224D	487	487	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2300027083#0	RA	acepow-fuan|LR4B5D|UC224D	469	469	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2300027083#0	VÀO	fdk-energy|4BTA39G2|S1L2R1	484	487	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300027083#0	VÀO	wintpower|4TNV98TGGE|PI144K	484	484	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2300027083#0	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	9	10	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300027083#0	ĐỔI ĐIỂM	uleengen|WP23D48E200|S1L2R1	484	487	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300027083#0	ĐỔI HẠNG	fdk-energy|YC4D80D34|NIANFENGNF224D	13	14	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300027083#0	ĐỔI HẠNG	fdk-energy|YCD4V33H675|NIANFENGNF224D	14	16	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300027083#0	ĐỔI HẠNG	aosif|DP024CAV|	16	17	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300027083#0	ĐỔI HẠNG	aosif|DP034CAP|	17	18	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300027083#0	ĐỔI HẠNG	bobig-power|Y4105ZLD|BW224D	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300027083#0	ĐỔI HẠNG	bobig-power|4TNV106GGE|BW224D	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300027083#0	ĐỔI HẠNG	bobig-power|4ZT35G21|BW224D	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300027083#0	ĐỔI HẠNG	bobig-power|Y4102ZLD|BW224D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300027083#0	ĐỔI HẠNG	uleengen|4DX2265D|224D	22	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300027083#0	ĐỔI HẠNG	uleengen|Y4102ZLD|224D	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300027083#0	ĐỔI HẠNG	acepow-fuan|WP23D48E200|UC224D	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300027083#0	ĐỔI HẠNG	acepow-fuan|BFM3C|UC224D	25	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300027083#0	ĐỔI HẠNG	huaquan-power|YC4D60D21|UC224C	26	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300027083#0	ĐỔI HẠNG	jet-power|4DX2365D|JET224D/40KW	27	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300027083#0	ĐỔI HẠNG	fdk-energy|YC4D80D34|NIANFENGNFS224D	28	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300027083#0	ĐỔI HẠNG	jet-power|Y4105ZLD|JET224D/40KW	29	30	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300031541#0	ĐỔI ĐIỂM	sr-genset|2506CE15TAG1L|S4L1DF4	536	539	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300056149#0	RA	longkai-power|6M26D484E200|LK544C	281	281	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2300056149#0	VÀO	wintpower|KTAA19G6A|TALA47E	279	282	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300087393#0	ĐỔI ĐIỂM	sr-genset|NTA855G3|S4L1DE4	244	247	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300087393#0	ĐỔI HẠNG	penlucky|NTA855G1B|S4L1DE41	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300087393#0	ĐỔI HẠNG	penlucky|WP13D385E200|TALA473A	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300087393#0	ĐỔI HẠNG	penlucky|WP13D385E201|TALA46H	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300092659#0	ĐỔI ĐIỂM	sr-genset|TAD1650GE|S4L1DF4	241	244	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300092659#0	ĐỔI ĐIỂM	sr-genset|2506CE15TAG1L|S4L1DF4	236	239	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300092659#0	ĐỔI HẠNG	acepow-fuan|6M33D506E310|HC534D	22	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300092659#0	ĐỔI HẠNG	uleengen|KTA19DM|MPH4004	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300092659#0	ĐỔI HẠNG	yongcai-elecmama|KTA19DM|HCM534E	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	RA	jet-power|4ZT35G21|JET224D	269	269	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2300117998#0	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300117998#0	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	5	6	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI HẠNG	uleengen|BFM3C|TALA42G	6	7	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI HẠNG	wintpower|4DX2265D|UCI224D	7	8	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI ĐIỂM	uleengen|WP23D48E200|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300117998#0	ĐỔI HẠNG	fdk-energy|YC4D80D34|NIANFENGNF224D	8	10	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI HẠNG	wintpower|4TNV98TGGE|PI144K	9	11	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI HẠNG	fdk-energy|YCD4V33H675|NIANFENGNF224D	10	12	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI HẠNG	longkai-power|4M06G55/5|LSA423M8	12	13	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI HẠNG	gb-power|1103A33TG1|STAFMORDUCI224D	13	14	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI HẠNG	sanq-power|1103A33TG1|PI144K	14	15	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI HẠNG	plus-power|4DX2265D|224D	15	16	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI HẠNG	bobig-power|Y4105ZLD|BW224D	16	17	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI HẠNG	bobig-power|4ZT35G21|BW224D	17	18	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI HẠNG	bobig-power|Y4102ZLD|BW224D	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI HẠNG	bobig-power|WP23D48E200|BW224D	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI HẠNG	uleengen|Y4102ZLD|224D	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI HẠNG	uleengen|YC4D90ZD21|224D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI HẠNG	sanq-power|NEF45AM2S500|UCI224D	22	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI HẠNG	acepow-fuan|BFM3C|UC224D	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI HẠNG	huaquan-power|YC4D60D21|UC224C	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI HẠNG	jet-power|4DX2365D|JET224D/40KW	25	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI HẠNG	yongcai-elecmama|4DX2365D|ELECMAMA224D	26	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI HẠNG	jet-power|Y4105ZLD|JET224D/40KW	27	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI HẠNG	jet-power|WP41D66E200|JET224D	28	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300117998#0	ĐỔI HẠNG	acepow-fuan|LR4B5D|UC224D	29	30	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300127113#0	RA	rcg-power|P158LE|TALA473A	233	233	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2300127113#0	VÀO	rcg-power|P158LE|S4L1DF4	230	233	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300134577#0	RA	jet-power|4ZT35G21|JET224D	269	269	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2300134577#0	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300134577#0	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	5	6	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI HẠNG	uleengen|BFM3C|TALA42G	6	7	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI HẠNG	wintpower|4DX2265D|UCI224D	7	8	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI ĐIỂM	uleengen|WP23D48E200|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300134577#0	ĐỔI HẠNG	fdk-energy|YC4D80D34|NIANFENGNF224D	8	10	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI HẠNG	wintpower|4TNV98TGGE|PI144K	9	11	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI HẠNG	fdk-energy|YCD4V33H675|NIANFENGNF224D	10	12	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI HẠNG	longkai-power|4M06G55/5|LSA423M8	12	13	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI HẠNG	gb-power|1103A33TG1|STAFMORDUCI224D	13	14	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI HẠNG	sanq-power|1103A33TG1|PI144K	14	15	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI HẠNG	plus-power|4DX2265D|224D	15	16	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI HẠNG	bobig-power|Y4105ZLD|BW224D	16	17	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI HẠNG	bobig-power|4ZT35G21|BW224D	17	18	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI HẠNG	bobig-power|Y4102ZLD|BW224D	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI HẠNG	bobig-power|WP23D48E200|BW224D	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI HẠNG	uleengen|Y4102ZLD|224D	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI HẠNG	uleengen|YC4D90ZD21|224D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI HẠNG	sanq-power|NEF45AM2S500|UCI224D	22	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI HẠNG	acepow-fuan|BFM3C|UC224D	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI HẠNG	huaquan-power|YC4D60D21|UC224C	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI HẠNG	jet-power|4DX2365D|JET224D/40KW	25	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI HẠNG	yongcai-elecmama|4DX2365D|ELECMAMA224D	26	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI HẠNG	jet-power|Y4105ZLD|JET224D/40KW	27	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI HẠNG	jet-power|WP41D66E200|JET224D	28	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300134577#0	ĐỔI HẠNG	acepow-fuan|LR4B5D|UC224D	29	30	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300159650#0	ĐỔI ĐIỂM	rcg-power|DP126CA|S4L1DE4	526	529	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300194791#0	RA	longkai-power|6M26D484E200|LK544C	281	281	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2300194791#0	VÀO	wintpower|KTAA19G6A|TALA47E	279	282	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300252125#0	ĐỔI ĐIỂM	sr-genset|2206DE13TAG3L|S4L1DF4	380	383	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300252125#0	ĐỔI HẠNG	penlucky|WP13D405E201|TALA46H	13	14	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300252125#0	ĐỔI HẠNG	longkai-power|P158FE|	14	15	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300252701#0	RA	longkai-power|6M26D484E200|LK544C	281	281	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2300252701#0	VÀO	wintpower|KTAA19G6A|TALA47E	279	282	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300288169#0	ĐỔI ĐIỂM	sr-genset|2206CE13TAG2L|S4L1DE4	236	239	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300288169#0	ĐỔI ĐIỂM	sr-genset|2206AE13TAG6|S4L1DE4	235	238	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300305484#0	ĐỔI ĐIỂM	sr-genset|NTA855G3|S4L1DE4	244	247	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300305484#0	ĐỔI HẠNG	penlucky|NTA855G1B|S4L1DE41	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300305484#0	ĐỔI HẠNG	penlucky|WP13D385E200|TALA473A	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300305484#0	ĐỔI HẠNG	penlucky|WP13D385E201|TALA46H	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300305484#0	ĐỔI HẠNG	byc-power|YCMJ12TAA500G20|444F	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300305484#0	ĐỔI ĐIỂM	sr-genset|2206CE13TAG2L|S4L1DE4	236	239	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300305484#0	ĐỔI HẠNG	rcg-power|KTA19G2|TALA46H	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300327096#0	RA	wintpower|4BTA39G2|WT224D	287	287	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2300327096#0	RA	sanq-power|NEF45AM2S500|UCI224D	271	271	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2300327096#0	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300327096#0	VÀO	wintpower|4TNV98TGGE|PI144K	284	284	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2300327096#0	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	12	13	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300327096#0	ĐỔI HẠNG	shanhua|YC4D60D25|HLF30	13	14	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300327096#0	ĐỔI ĐIỂM	uleengen|WP23D48E200|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300327096#0	ĐỔI HẠNG	fdk-energy|YC4D80D34|NIANFENGNF224D	17	18	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300327096#0	ĐỔI HẠNG	fdk-energy|YCD4V33H675|NIANFENGNF224D	18	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300327096#0	ĐỔI HẠNG	longkai-power|4M06G55/5|LSA423M8	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300327096#0	ĐỔI HẠNG	huachai-deutz|F4L912TD|UCI224D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300327096#0	ĐỔI HẠNG	sanq-power|1103A33TG1|PI144K	22	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300327096#0	ĐỔI HẠNG	gb-power|1103A33TG1|STAFMORDUCI224D	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300327096#0	ĐỔI HẠNG	bobig-power|Y4105ZLD|BW224D	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300327096#0	ĐỔI HẠNG	bobig-power|4TNV106GGE|BW224D	25	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300327096#0	ĐỔI HẠNG	bobig-power|4ZT35G21|BW224D	26	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300327096#0	ĐỔI HẠNG	bobig-power|Y4102ZLD|BW224D	27	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300327096#0	ĐỔI HẠNG	uleengen|4DX2265D|224D	28	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300327096#0	ĐỔI HẠNG	uleengen|Y4102ZLD|224D	29	30	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	RA	sanq-power|S38G6|UCI224D	255	255	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2300360864#0	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300360864#0	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	5	6	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI HẠNG	uleengen|BFM3C|TALA42G	6	7	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI HẠNG	wintpower|4DX2265D|UCI224D	7	8	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI ĐIỂM	uleengen|WP23D48E200|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300360864#0	ĐỔI HẠNG	fdk-energy|YC4D80D34|NIANFENGNF224D	8	10	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI HẠNG	wintpower|4TNV98TGGE|PI144K	9	11	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI HẠNG	fdk-energy|YCD4V33H675|NIANFENGNF224D	10	12	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI HẠNG	longkai-power|4M06G55/5|LSA423M8	12	13	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI HẠNG	plus-power|4DX2265D|224D	13	14	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI HẠNG	bobig-power|Y4105ZLD|BW224D	14	15	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI HẠNG	bobig-power|4ZT35G21|BW224D	15	16	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI HẠNG	bobig-power|Y4102ZLD|BW224D	16	17	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI HẠNG	bobig-power|WP23D48E200|BW224D	17	18	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI HẠNG	uleengen|Y4102ZLD|224D	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI HẠNG	uleengen|YC4D90ZD21|224D	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI HẠNG	sanq-power|NEF45AM2S500|UCI224D	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI HẠNG	acepow-fuan|BFM3C|UC224D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI HẠNG	huaquan-power|YC4D60D21|UC224C	22	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI HẠNG	jet-power|4DX2365D|JET224D/40KW	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI HẠNG	yongcai-elecmama|4DX2365D|ELECMAMA224D	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI HẠNG	jet-power|Y4105ZLD|JET224D/40KW	25	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI HẠNG	jet-power|WP41D66E200|JET224D	26	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI HẠNG	acepow-fuan|LR4B5D|UC224D	27	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI HẠNG	jet-power|4ZT35G21|JET224D	28	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300360864#0	ĐỔI HẠNG	hosem-power|BF4M2012|UCI224E	29	30	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	RA	acepow-fuan|LR4B5D|UC224D	269	269	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2300363458#1	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300363458#1	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	5	6	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI HẠNG	shanhua|YC4D60D25|HLF30	6	7	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI HẠNG	uleengen|BFM3C|TALA42G	7	8	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI HẠNG	wintpower|4DX2265D|UCI224D	8	9	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI ĐIỂM	uleengen|WP23D48E200|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2300363458#1	ĐỔI HẠNG	fdk-energy|YC4D80D34|NIANFENGNF224D	9	11	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI HẠNG	wintpower|4TNV98TGGE|PI144K	10	12	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI HẠNG	fdk-energy|YCD4V33H675|NIANFENGNF224D	11	13	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI HẠNG	longkai-power|4M06G55/5|LSA423M8	13	14	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI HẠNG	huachai-deutz|F4L912TD|UCI224D	14	15	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI HẠNG	sanq-power|1103A33TG1|PI144K	15	16	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI HẠNG	gb-power|1103A33TG1|STAFMORDUCI224D	16	17	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI HẠNG	bobig-power|Y4105ZLD|BW224D	17	18	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI HẠNG	bobig-power|4ZT35G21|BW224D	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI HẠNG	bobig-power|Y4102ZLD|BW224D	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI HẠNG	bobig-power|WP23D48E200|BW224D	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI HẠNG	uleengen|4DX2265D|224D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI HẠNG	uleengen|Y4102ZLD|224D	22	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI HẠNG	sanq-power|NEF45AM2S500|UCI224D	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI HẠNG	acepow-fuan|BFM3C|UC224D	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI HẠNG	huaquan-power|YC4D60D21|UC224C	25	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI HẠNG	jet-power|4DX2365D|JET224D/40KW	26	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI HẠNG	yongcai-elecmama|4DX2365D|ELECMAMA224D	27	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI HẠNG	jet-power|Y4105ZLD|JET224D/40KW	28	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2300363458#1	ĐỔI HẠNG	jet-power|WP41D66E200|JET224D	29	30	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400011202#0	RA	sanq-power|4BTA39G2|UCI224D	867	867	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2400011202#0	RA	huaquan-power|YC4D60D21|UC224C	549	549	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2400011202#0	VÀO	fdk-energy|4BTA39G2|S1L2R1	864	867	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400011202#0	VÀO	sanq-power|NEF45AM2S500|UCI224D	551	551	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2400011202#0	ĐỔI ĐIỂM	uleengen|WP23D48E200|S1L2R1	564	567	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400011202#0	ĐỔI HẠNG	wintpower|4TNV98TGGE|PI144K	25	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	RA	jet-power|4ZT35G21|JET224D	269	269	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2400030247#0	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400030247#0	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	5	6	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI HẠNG	uleengen|BFM3C|TALA42G	6	7	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI HẠNG	wintpower|4DX2265D|UCI224D	7	8	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI ĐIỂM	uleengen|WP23D48E200|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400030247#0	ĐỔI HẠNG	fdk-energy|YC4D80D34|NIANFENGNF224D	8	10	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI HẠNG	wintpower|4TNV98TGGE|PI144K	9	11	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI HẠNG	fdk-energy|YCD4V33H675|NIANFENGNF224D	10	12	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI HẠNG	longkai-power|4M06G55/5|LSA423M8	12	13	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI HẠNG	gb-power|1103A33TG1|STAFMORDUCI224D	13	14	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI HẠNG	sanq-power|1103A33TG1|PI144K	14	15	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI HẠNG	plus-power|4DX2265D|224D	15	16	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI HẠNG	bobig-power|Y4105ZLD|BW224D	16	17	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI HẠNG	bobig-power|4ZT35G21|BW224D	17	18	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI HẠNG	bobig-power|Y4102ZLD|BW224D	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI HẠNG	bobig-power|WP23D48E200|BW224D	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI HẠNG	uleengen|Y4102ZLD|224D	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI HẠNG	uleengen|YC4D90ZD21|224D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI HẠNG	sanq-power|NEF45AM2S500|UCI224D	22	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI HẠNG	acepow-fuan|BFM3C|UC224D	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI HẠNG	huaquan-power|YC4D60D21|UC224C	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI HẠNG	jet-power|4DX2365D|JET224D/40KW	25	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI HẠNG	yongcai-elecmama|4DX2365D|ELECMAMA224D	26	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI HẠNG	jet-power|Y4105ZLD|JET224D/40KW	27	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI HẠNG	jet-power|WP41D66E200|JET224D	28	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400030247#0	ĐỔI HẠNG	acepow-fuan|LR4B5D|UC224D	29	30	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	RA	jet-power|4ZT35G21|JET224D	269	269	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2400032584#0	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400032584#0	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	5	6	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI HẠNG	uleengen|BFM3C|TALA42G	6	7	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI HẠNG	wintpower|4DX2265D|UCI224D	7	8	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI ĐIỂM	uleengen|WP23D48E200|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400032584#0	ĐỔI HẠNG	fdk-energy|YC4D80D34|NIANFENGNF224D	8	10	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI HẠNG	wintpower|4TNV98TGGE|PI144K	9	11	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI HẠNG	fdk-energy|YCD4V33H675|NIANFENGNF224D	10	12	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI HẠNG	longkai-power|4M06G55/5|LSA423M8	12	13	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI HẠNG	gb-power|1103A33TG1|STAFMORDUCI224D	13	14	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI HẠNG	sanq-power|1103A33TG1|PI144K	14	15	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI HẠNG	plus-power|4DX2265D|224D	15	16	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI HẠNG	bobig-power|Y4105ZLD|BW224D	16	17	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI HẠNG	bobig-power|4ZT35G21|BW224D	17	18	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI HẠNG	bobig-power|Y4102ZLD|BW224D	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI HẠNG	bobig-power|WP23D48E200|BW224D	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI HẠNG	uleengen|Y4102ZLD|224D	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI HẠNG	uleengen|YC4D90ZD21|224D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI HẠNG	sanq-power|NEF45AM2S500|UCI224D	22	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI HẠNG	acepow-fuan|BFM3C|UC224D	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI HẠNG	huaquan-power|YC4D60D21|UC224C	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI HẠNG	jet-power|4DX2365D|JET224D/40KW	25	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI HẠNG	yongcai-elecmama|4DX2365D|ELECMAMA224D	26	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI HẠNG	jet-power|Y4105ZLD|JET224D/40KW	27	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI HẠNG	jet-power|WP41D66E200|JET224D	28	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400032584#0	ĐỔI HẠNG	acepow-fuan|LR4B5D|UC224D	29	30	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	RA	jet-power|4ZT35G21|JET224D	269	269	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2400062394#0	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400062394#0	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	5	6	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI HẠNG	uleengen|BFM3C|TALA42G	6	7	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI HẠNG	wintpower|4DX2265D|UCI224D	7	8	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI ĐIỂM	uleengen|WP23D48E200|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400062394#0	ĐỔI HẠNG	fdk-energy|YC4D80D34|NIANFENGNF224D	8	10	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI HẠNG	wintpower|4TNV98TGGE|PI144K	9	11	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI HẠNG	fdk-energy|YCD4V33H675|NIANFENGNF224D	10	12	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI HẠNG	longkai-power|4M06G55/5|LSA423M8	12	13	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI HẠNG	gb-power|1103A33TG1|STAFMORDUCI224D	13	14	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI HẠNG	sanq-power|1103A33TG1|PI144K	14	15	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI HẠNG	plus-power|4DX2265D|224D	15	16	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI HẠNG	bobig-power|Y4105ZLD|BW224D	16	17	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI HẠNG	bobig-power|4ZT35G21|BW224D	17	18	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI HẠNG	bobig-power|Y4102ZLD|BW224D	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI HẠNG	bobig-power|WP23D48E200|BW224D	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI HẠNG	uleengen|Y4102ZLD|224D	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI HẠNG	uleengen|YC4D90ZD21|224D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI HẠNG	sanq-power|NEF45AM2S500|UCI224D	22	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI HẠNG	acepow-fuan|BFM3C|UC224D	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI HẠNG	huaquan-power|YC4D60D21|UC224C	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI HẠNG	jet-power|4DX2365D|JET224D/40KW	25	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI HẠNG	yongcai-elecmama|4DX2365D|ELECMAMA224D	26	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI HẠNG	jet-power|Y4105ZLD|JET224D/40KW	27	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI HẠNG	jet-power|WP41D66E200|JET224D	28	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400062394#0	ĐỔI HẠNG	acepow-fuan|LR4B5D|UC224D	29	30	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400185291#0	ĐỔI ĐIỂM	sr-genset|NTA855G3|S4L1DE4	244	247	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400185291#0	ĐỔI HẠNG	penlucky|NTA855G1B|S4L1DE41	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400185291#0	ĐỔI HẠNG	penlucky|WP13D385E200|TALA473A	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400185291#0	ĐỔI HẠNG	penlucky|WP13D385E201|TALA46H	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400185291#0	ĐỔI HẠNG	byc-power|YCMJ12TAA500G20|444F	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400185291#0	ĐỔI ĐIỂM	sr-genset|2206CE13TAG2L|S4L1DE4	236	239	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400185291#0	ĐỔI HẠNG	rcg-power|KTA19G2|TALA46H	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400233711#0	RA	sanq-power|4BTA39G2|UCI224D	567	567	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2400233711#0	VÀO	fdk-energy|4BTA39G2|S1L2R1	564	567	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400233711#0	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400233711#0	ĐỔI ĐIỂM	uleengen|WP23D48E200|S1L2R1	564	567	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400234459#0	RA	jet-power|4ZT35G21|JET224D	269	269	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2400234459#0	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400234459#0	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	5	6	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI HẠNG	uleengen|BFM3C|TALA42G	6	7	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI HẠNG	wintpower|4DX2265D|UCI224D	7	8	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI ĐIỂM	uleengen|WP23D48E200|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400234459#0	ĐỔI HẠNG	fdk-energy|YC4D80D34|NIANFENGNF224D	8	10	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI HẠNG	wintpower|4TNV98TGGE|PI144K	9	11	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI HẠNG	fdk-energy|YCD4V33H675|NIANFENGNF224D	10	12	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI HẠNG	longkai-power|4M06G55/5|LSA423M8	12	13	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI HẠNG	gb-power|1103A33TG1|STAFMORDUCI224D	13	14	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI HẠNG	sanq-power|1103A33TG1|PI144K	14	15	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI HẠNG	plus-power|4DX2265D|224D	15	16	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI HẠNG	bobig-power|Y4105ZLD|BW224D	16	17	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI HẠNG	bobig-power|4ZT35G21|BW224D	17	18	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI HẠNG	bobig-power|Y4102ZLD|BW224D	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI HẠNG	bobig-power|WP23D48E200|BW224D	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI HẠNG	uleengen|Y4102ZLD|224D	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI HẠNG	uleengen|YC4D90ZD21|224D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI HẠNG	sanq-power|NEF45AM2S500|UCI224D	22	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI HẠNG	acepow-fuan|BFM3C|UC224D	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI HẠNG	huaquan-power|YC4D60D21|UC224C	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI HẠNG	jet-power|4DX2365D|JET224D/40KW	25	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI HẠNG	yongcai-elecmama|4DX2365D|ELECMAMA224D	26	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI HẠNG	jet-power|Y4105ZLD|JET224D/40KW	27	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI HẠNG	jet-power|WP41D66E200|JET224D	28	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400234459#0	ĐỔI HẠNG	acepow-fuan|LR4B5D|UC224D	29	30	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400258097#0	RA	mpmc-powertech|QSZ13G7|LYG314EV02	547	547	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2400258097#0	VÀO	sr-genset|NTA855G3|S4L1DE4	544	547	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400258097#0	ĐỔI HẠNG	penlucky|NTA855G1B|S4L1DE41	29	30	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	RA	jet-power|4ZT35G21|JET224D	269	269	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2400265203#0	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400265203#0	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	5	6	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI HẠNG	uleengen|BFM3C|TALA42G	6	7	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI HẠNG	wintpower|4DX2265D|UCI224D	7	8	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI ĐIỂM	uleengen|WP23D48E200|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400265203#0	ĐỔI HẠNG	fdk-energy|YC4D80D34|NIANFENGNF224D	8	10	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI HẠNG	wintpower|4TNV98TGGE|PI144K	9	11	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI HẠNG	fdk-energy|YCD4V33H675|NIANFENGNF224D	10	12	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI HẠNG	longkai-power|4M06G55/5|LSA423M8	12	13	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI HẠNG	gb-power|1103A33TG1|STAFMORDUCI224D	13	14	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI HẠNG	sanq-power|1103A33TG1|PI144K	14	15	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI HẠNG	plus-power|4DX2265D|224D	15	16	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI HẠNG	bobig-power|Y4105ZLD|BW224D	16	17	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI HẠNG	bobig-power|4ZT35G21|BW224D	17	18	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI HẠNG	bobig-power|Y4102ZLD|BW224D	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI HẠNG	bobig-power|WP23D48E200|BW224D	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI HẠNG	uleengen|Y4102ZLD|224D	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI HẠNG	uleengen|YC4D90ZD21|224D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI HẠNG	sanq-power|NEF45AM2S500|UCI224D	22	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI HẠNG	acepow-fuan|BFM3C|UC224D	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI HẠNG	huaquan-power|YC4D60D21|UC224C	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI HẠNG	jet-power|4DX2365D|JET224D/40KW	25	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI HẠNG	yongcai-elecmama|4DX2365D|ELECMAMA224D	26	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI HẠNG	jet-power|Y4105ZLD|JET224D/40KW	27	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI HẠNG	jet-power|WP41D66E200|JET224D	28	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400265203#0	ĐỔI HẠNG	acepow-fuan|LR4B5D|UC224D	29	30	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400299108#0	RA	wintpower|4BTA39G2|WT224D	287	287	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2400299108#0	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400337082#0	RA	sanq-power|4BTA39G2|UCI224D	567	567	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2400337082#0	VÀO	fdk-energy|4BTA39G2|S1L2R1	564	567	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400337082#0	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400337082#0	ĐỔI ĐIỂM	uleengen|WP23D48E200|S1L2R1	564	567	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400362865#0	ĐỔI ĐIỂM	gfe-power|1106A70TG1|TAL044H	284	287	dòng có bản ghi đổi (gfe / genlitec / longkai)
+top30	IB2400367398#0	ĐỔI ĐIỂM	gfe-power|1206AE70TTAG3|S4L1SC4	484	487	dòng có bản ghi đổi (gfe / genlitec / longkai)
+top30	IB2400494037#1	ĐỔI ĐIỂM	gfe-power|4BTA39G2|S1L2R1	284	287	dòng có bản ghi đổi (gfe / genlitec / longkai)
+top30	IB2400587900#0	RA	uleengen|K4102ZD|224D	235	235	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2400587900#0	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400587900#0	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	5	6	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	wintpower|4DX2265D|UCI224D	6	7	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	fdk-energy|YC4D80D34|NIANFENGNF224D	7	8	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	plus-power|4DX2265D|224D	8	9	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	bobig-power|4DX2365D|BW224D	9	10	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	bobig-power|N4105ZDS|BW224D	10	11	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	jet-power|4DX2365D|JET224D/40KW	11	12	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	jet-power|WP41D66E200|JET224D	12	13	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	acepow-fuan|LR4B5D|UC224D	13	14	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	wintpower|4DX2378D|UCI224E	14	15	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	hosem-power|BF4M2012|UCI224E	15	16	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	plus-power|R4105ZD|224D	16	17	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	bobig-power|R4105ZD|BW224D	17	18	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	plus-power|4DX2378D|224E	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	uleengen|BF4M2012|224E	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	bobig-power|4DX2265DHMS20W|BW224D	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	sanq-power|4TNV106TGGE|UCI224E	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	jet-power|DM02VP|TALA42H	22	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	yongcai-elecmama|4DX2265DHMS20W|ELECMAMA224D	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	uleengen|JE493ZLDC02|184J	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	acepow-fuan|4DX2378DHMS20W|UC224E	25	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	jet-power|JE493ZLDC02|JET224D/40KW	26	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	uleengen|4BTA39GM47|MPH404	27	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	yongcai-elecmama|4BTA39GM47|UCM224E	28	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400587900#0	ĐỔI HẠNG	penlucky|YC4D80D34|TALA42F	29	30	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400606080#0	RA	wintpower|4BTA39G2|WT224D	287	287	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2400606080#0	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2500031588#1	RA	jet-power|4ZT35G21|JET224D	269	269	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2500031588#1	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2500031588#1	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	5	6	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI HẠNG	uleengen|BFM3C|TALA42G	6	7	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI HẠNG	wintpower|4DX2265D|UCI224D	7	8	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI ĐIỂM	uleengen|WP23D48E200|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2500031588#1	ĐỔI HẠNG	fdk-energy|YC4D80D34|NIANFENGNF224D	8	10	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI HẠNG	wintpower|4TNV98TGGE|PI144K	9	11	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI HẠNG	fdk-energy|YCD4V33H675|NIANFENGNF224D	10	12	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI HẠNG	longkai-power|4M06G55/5|LSA423M8	12	13	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI HẠNG	gb-power|1103A33TG1|STAFMORDUCI224D	13	14	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI HẠNG	sanq-power|1103A33TG1|PI144K	14	15	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI HẠNG	plus-power|4DX2265D|224D	15	16	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI HẠNG	bobig-power|Y4105ZLD|BW224D	16	17	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI HẠNG	bobig-power|4ZT35G21|BW224D	17	18	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI HẠNG	bobig-power|Y4102ZLD|BW224D	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI HẠNG	bobig-power|WP23D48E200|BW224D	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI HẠNG	uleengen|Y4102ZLD|224D	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI HẠNG	uleengen|YC4D90ZD21|224D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI HẠNG	sanq-power|NEF45AM2S500|UCI224D	22	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI HẠNG	acepow-fuan|BFM3C|UC224D	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI HẠNG	huaquan-power|YC4D60D21|UC224C	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI HẠNG	jet-power|4DX2365D|JET224D/40KW	25	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI HẠNG	yongcai-elecmama|4DX2365D|ELECMAMA224D	26	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI HẠNG	jet-power|Y4105ZLD|JET224D/40KW	27	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI HẠNG	jet-power|WP41D66E200|JET224D	28	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500031588#1	ĐỔI HẠNG	acepow-fuan|LR4B5D|UC224D	29	30	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500039578#0	RA	gfe-power|2806CE18TAG1A|S5L1DE4	278	278	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2500039578#0	RA	elcos|2806AE18TAG1A|	220	220	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2500039578#0	VÀO	gfe-power|2806AE18TAG1A|TAL047E	275	278	dòng có bản ghi đổi (gfe / genlitec / longkai)
+top30	IB2500039578#0	VÀO	welland-power|8M21G660/5|HCI544E1	158	158	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2500039578#0	ĐỔI ĐIỂM	gfe-power|2806CE18TAG1A|TALA47E	277	280	dòng có bản ghi đổi (gfe / genlitec / longkai)
+top30	IB2500039578#0	ĐỔI HẠNG	genmac|6M33G715/5|	23	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500039578#0	ĐỔI HẠNG	elcos|6M33G715/5|	24	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500039578#0	ĐỔI HẠNG	elcos|2806AE18TAG2|	25	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500039578#0	ĐỔI HẠNG	allam-power|2806AE18TAG2|	26	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500039578#0	ĐỔI HẠNG	interpower-international|6M33G715/5|	27	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500039578#0	ĐỔI HẠNG	elcos|8M21G660/5|	28	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500039578#0	ĐỔI HẠNG	powerco-systems|2806AE18TAG1|	29	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500039578#0	ĐỔI HẠNG	genmac|CURSOR16TE1W|	30	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	RA	jet-power|4ZT35G21|JET224D	269	269	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2500062950#1	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2500062950#1	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	5	6	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI HẠNG	uleengen|BFM3C|TALA42G	6	7	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI HẠNG	wintpower|4DX2265D|UCI224D	7	8	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI ĐIỂM	uleengen|WP23D48E200|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2500062950#1	ĐỔI HẠNG	fdk-energy|YC4D80D34|NIANFENGNF224D	8	10	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI HẠNG	wintpower|4TNV98TGGE|PI144K	9	11	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI HẠNG	fdk-energy|YCD4V33H675|NIANFENGNF224D	10	12	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI HẠNG	longkai-power|4M06G55/5|LSA423M8	12	13	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI HẠNG	gb-power|1103A33TG1|STAFMORDUCI224D	13	14	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI HẠNG	sanq-power|1103A33TG1|PI144K	14	15	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI HẠNG	plus-power|4DX2265D|224D	15	16	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI HẠNG	bobig-power|Y4105ZLD|BW224D	16	17	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI HẠNG	bobig-power|4ZT35G21|BW224D	17	18	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI HẠNG	bobig-power|Y4102ZLD|BW224D	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI HẠNG	bobig-power|WP23D48E200|BW224D	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI HẠNG	uleengen|Y4102ZLD|224D	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI HẠNG	uleengen|YC4D90ZD21|224D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI HẠNG	sanq-power|NEF45AM2S500|UCI224D	22	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI HẠNG	acepow-fuan|BFM3C|UC224D	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI HẠNG	huaquan-power|YC4D60D21|UC224C	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI HẠNG	jet-power|4DX2365D|JET224D/40KW	25	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI HẠNG	yongcai-elecmama|4DX2365D|ELECMAMA224D	26	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI HẠNG	jet-power|Y4105ZLD|JET224D/40KW	27	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI HẠNG	jet-power|WP41D66E200|JET224D	28	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500062950#1	ĐỔI HẠNG	acepow-fuan|LR4B5D|UC224D	29	30	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500173287#0	ĐỔI ĐIỂM	sr-genset|TAD1342GEB|S4L1DE4	744	747	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2500173287#0	ĐỔI ĐIỂM	sr-genset|TAD1343GEB|S4L1DF4	736	739	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2500173287#0	ĐỔI ĐIỂM	sr-genset|TAD1342GE|S4L1DE4	730	733	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2500173287#0	ĐỔI ĐIỂM	sr-genset|TAD1344GEB|S4L1DF4	727	730	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2500173287#0	ĐỔI HẠNG	kaihua-genset|TAD1342GE|	11	12	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500173287#0	ĐỔI HẠNG	victory-generator|TAD1352GE|	12	13	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500173287#0	ĐỔI HẠNG	comappower|TAD1342GEB|	13	14	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500173287#1	ĐỔI ĐIỂM	sr-genset|TAD1650GE|S4L1DF4	741	744	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2500198727#0	RA	jet-power|4ZT35G21|JET224D	269	269	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2500198727#0	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2500198727#0	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	5	6	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI HẠNG	uleengen|BFM3C|TALA42G	6	7	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI HẠNG	wintpower|4DX2265D|UCI224D	7	8	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI ĐIỂM	uleengen|WP23D48E200|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2500198727#0	ĐỔI HẠNG	fdk-energy|YC4D80D34|NIANFENGNF224D	8	10	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI HẠNG	wintpower|4TNV98TGGE|PI144K	9	11	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI HẠNG	fdk-energy|YCD4V33H675|NIANFENGNF224D	10	12	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI HẠNG	longkai-power|4M06G55/5|LSA423M8	12	13	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI HẠNG	gb-power|1103A33TG1|STAFMORDUCI224D	13	14	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI HẠNG	sanq-power|1103A33TG1|PI144K	14	15	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI HẠNG	plus-power|4DX2265D|224D	15	16	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI HẠNG	bobig-power|Y4105ZLD|BW224D	16	17	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI HẠNG	bobig-power|4ZT35G21|BW224D	17	18	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI HẠNG	bobig-power|Y4102ZLD|BW224D	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI HẠNG	bobig-power|WP23D48E200|BW224D	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI HẠNG	uleengen|Y4102ZLD|224D	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI HẠNG	uleengen|YC4D90ZD21|224D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI HẠNG	sanq-power|NEF45AM2S500|UCI224D	22	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI HẠNG	acepow-fuan|BFM3C|UC224D	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI HẠNG	huaquan-power|YC4D60D21|UC224C	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI HẠNG	jet-power|4DX2365D|JET224D/40KW	25	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI HẠNG	yongcai-elecmama|4DX2365D|ELECMAMA224D	26	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI HẠNG	jet-power|Y4105ZLD|JET224D/40KW	27	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI HẠNG	jet-power|WP41D66E200|JET224D	28	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500198727#0	ĐỔI HẠNG	acepow-fuan|LR4B5D|UC224D	29	30	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500257276#0	RA	rcg-power|P158LE|TALA473A	247	247	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2500257276#0	RA	long-gen|CURSOR13TE3AS551|S4L1DE41	197	197	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2500257276#0	VÀO	rcg-power|P158LE|S4L1DF4	244	247	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2500257276#0	VÀO	sr-genset|CURSOR13TE2F|S4L1DF4	195	198	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2500257276#0	ĐỔI ĐIỂM	sr-genset|2206CE13TAG2L|S4L1DE4	236	239	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2500422009#0	ĐỔI ĐIỂM	gfe-power|4BTA39G2|S1L2R1	284	287	dòng có bản ghi đổi (gfe / genlitec / longkai)
+top30	IB2500472655#0	ĐỔI ĐIỂM	gfe-power|4BTA39G2|S1L2R1	284	287	dòng có bản ghi đổi (gfe / genlitec / longkai)
+top30	IB2500474803#0	ĐỔI ĐIỂM	sr-genset|TAD1650GE|S4L1DF4	241	244	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2500474803#0	ĐỔI ĐIỂM	sr-genset|2506CE15TAG1L|S4L1DF4	236	239	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2500474803#0	ĐỔI HẠNG	acepow-fuan|6M33D506E310|HC534D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500503506#0	RA	sr-genset|6ZTAA13G3|S4L1DD4	325	325	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2500503506#0	RA	long-gen|CURSOR13TE3AS551|S4L1DE41	272	272	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2500503506#0	VÀO	sr-genset|6ZTAA13G3|S4L1DF4	322	325	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2500503506#0	VÀO	sr-genset|CURSOR13TE2F|S4L1DF4	269	272	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2500503506#0	ĐỔI ĐIỂM	sr-genset|2206CE13TAG2L|S4L1DE4	311	314	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2500503506#0	ĐỔI ĐIỂM	long-gen|6ZTAA13G3|S4L1DE4	272	275	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2500573995#0	ĐỔI ĐIỂM	gfe-power|4BTA39G2|S1L2R1	284	287	dòng có bản ghi đổi (gfe / genlitec / longkai)
+top30	IB2600308125#0	ĐỔI ĐIỂM	gfe-power|6ZTAA13G3|S4L1DF4	273	276	dòng có bản ghi đổi (gfe / genlitec / longkai)
+top30	IB2600341462#1	RA	jet-power|4ZT35G21|JET224D	269	269	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2600341462#1	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2600341462#1	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	5	6	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI HẠNG	uleengen|BFM3C|TALA42G	6	7	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI HẠNG	wintpower|4DX2265D|UCI224D	7	8	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI ĐIỂM	uleengen|WP23D48E200|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2600341462#1	ĐỔI HẠNG	fdk-energy|YC4D80D34|NIANFENGNF224D	8	10	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI HẠNG	wintpower|4TNV98TGGE|PI144K	9	11	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI HẠNG	fdk-energy|YCD4V33H675|NIANFENGNF224D	10	12	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI HẠNG	longkai-power|4M06G55/5|LSA423M8	12	13	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI HẠNG	gb-power|1103A33TG1|STAFMORDUCI224D	13	14	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI HẠNG	sanq-power|1103A33TG1|PI144K	14	15	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI HẠNG	plus-power|4DX2265D|224D	15	16	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI HẠNG	bobig-power|Y4105ZLD|BW224D	16	17	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI HẠNG	bobig-power|4ZT35G21|BW224D	17	18	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI HẠNG	bobig-power|Y4102ZLD|BW224D	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI HẠNG	bobig-power|WP23D48E200|BW224D	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI HẠNG	uleengen|Y4102ZLD|224D	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI HẠNG	uleengen|YC4D90ZD21|224D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI HẠNG	sanq-power|NEF45AM2S500|UCI224D	22	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI HẠNG	acepow-fuan|BFM3C|UC224D	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI HẠNG	huaquan-power|YC4D60D21|UC224C	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI HẠNG	jet-power|4DX2365D|JET224D/40KW	25	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI HẠNG	yongcai-elecmama|4DX2365D|ELECMAMA224D	26	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI HẠNG	jet-power|Y4105ZLD|JET224D/40KW	27	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI HẠNG	jet-power|WP41D66E200|JET224D	28	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600341462#1	ĐỔI HẠNG	acepow-fuan|LR4B5D|UC224D	29	30	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600478079#0	ĐỔI ĐIỂM	sr-genset|NTA855G3|S4L1DE4	244	247	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2600478079#0	ĐỔI HẠNG	penlucky|NTA855G1B|S4L1DE41	16	17	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600478079#0	ĐỔI HẠNG	penlucky|WP13D385E200|TALA473A	17	18	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600478079#0	ĐỔI HẠNG	penlucky|WP13D385E201|TALA46H	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600478079#0	ĐỔI HẠNG	wintpower|WD269TAD38|LSA472S5	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600478079#0	ĐỔI HẠNG	byc-power|YCMJ12TAA500G20|444F	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600478079#0	ĐỔI ĐIỂM	sr-genset|2206CE13TAG2L|S4L1DE4	236	239	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2600478079#0	ĐỔI HẠNG	wintpower|WD269TD38|LSA472S5	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600478079#0	ĐỔI HẠNG	sanq-power|BF8M1015CLAG1|HCI544C	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	RA	jet-power|4ZT35G21|JET224D	269	269	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2600490227#1	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2600490227#1	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	5	6	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI HẠNG	uleengen|BFM3C|TALA42G	6	7	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI HẠNG	wintpower|4DX2265D|UCI224D	7	8	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI ĐIỂM	uleengen|WP23D48E200|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2600490227#1	ĐỔI HẠNG	fdk-energy|YC4D80D34|NIANFENGNF224D	8	10	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI HẠNG	wintpower|4TNV98TGGE|PI144K	9	11	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI HẠNG	fdk-energy|YCD4V33H675|NIANFENGNF224D	10	12	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI HẠNG	longkai-power|4M06G55/5|LSA423M8	12	13	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI HẠNG	gb-power|1103A33TG1|STAFMORDUCI224D	13	14	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI HẠNG	sanq-power|1103A33TG1|PI144K	14	15	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI HẠNG	plus-power|4DX2265D|224D	15	16	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI HẠNG	bobig-power|Y4105ZLD|BW224D	16	17	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI HẠNG	bobig-power|4ZT35G21|BW224D	17	18	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI HẠNG	bobig-power|Y4102ZLD|BW224D	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI HẠNG	bobig-power|WP23D48E200|BW224D	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI HẠNG	uleengen|Y4102ZLD|224D	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI HẠNG	uleengen|YC4D90ZD21|224D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI HẠNG	sanq-power|NEF45AM2S500|UCI224D	22	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI HẠNG	acepow-fuan|BFM3C|UC224D	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI HẠNG	huaquan-power|YC4D60D21|UC224C	24	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI HẠNG	jet-power|4DX2365D|JET224D/40KW	25	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI HẠNG	yongcai-elecmama|4DX2365D|ELECMAMA224D	26	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI HẠNG	jet-power|Y4105ZLD|JET224D/40KW	27	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI HẠNG	jet-power|WP41D66E200|JET224D	28	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2600490227#1	ĐỔI HẠNG	acepow-fuan|LR4B5D|UC224D	29	30	đổi hạng: lượt có dòng đổi vì bản ghi đổi
