@@ -209,6 +209,15 @@ const bareUrl = (u) => String(u || "").replace(/#0kva$/, "").replace(/\/$/, "");
 // is the page (88 × 404 in run 49005018849; 136 models of xingguang-jiangsu were never reached). urlKey still treats
 // both spellings as one page. Only the "#0kva" mark of linksOf is taken off.
 export const askUrl = (u) => String(u || "").replace(/#0kva$/, "");
+// The same address with the last "/" of its path written the other way ("/x" ↔ "/x/"); null for the home page.
+export const otherSlash = (u) => {
+  try {
+    const x = new URL(askUrl(u));
+    if (x.pathname === "/" || !x.pathname) return null;
+    x.pathname = x.pathname.endsWith("/") ? x.pathname.slice(0, -1) : x.pathname + "/";
+    return x.href;
+  } catch { return null; }
+};
 // One page however a site writes its address: http / https, with or without "www." / "m.", with or without the last "/"
 // (crawl-so-tran.test.mjs: a site linking both "www.x.com/p" and "x.com/p" had every page read twice). Only to tell
 // addresses apart; the address fetched and saved is the one first seen.
@@ -294,6 +303,18 @@ export async function readSite({ site, starts, max = Infinity, extra = [], onPag
         if (process.env.DEBUG) console.log("  x", u, f.label, e.message);
         if (answered || f.kind !== "conn" || i >= retry.length || !time()) break;
         await sleep(retry[i]);
+      }
+    }
+    // A 404 / 410 is asked once more with the other spelling of the last "/" (soát #1540 N1): a site that serves only
+    // "/x" (or only "/x/") while its links write the other one. The page is gone only when both are.
+    const alt = f && f.kind === "http" && [404, 410].includes(f.status) ? otherSlash(u) : null;
+    if (alt && time()) {
+      if (delay) await sleep(delay);
+      try { page = await getPage(alt); f = null; } catch (e) {
+        const g = failOf(e);
+        if (process.env.DEBUG) console.log("  x", alt, g.label, e.message);
+        // Gone only when both are; any other failure of the second spelling is a failure (the old tables stay).
+        if (!(g.kind === "http" && [404, 410].includes(g.status))) f = g;
       }
     }
     if (f) {
