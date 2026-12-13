@@ -17,13 +17,12 @@ test("gói chào hàng rút gọn: nhận Chương III, YCKT, TCKT, HSYC, yêu c
     [["6. HSYC - Phu tung may phat dien.rar", "9. QD phe duyet HSYC.pdf"], ["6. HSYC - Phu tung may phat dien.rar"]],
     [["Chương III YCKT.pdf", "Chương IV Dự thảo HĐ.pdf", "1736 QĐ phe duyêt bản YCBG mua may no.pdf"], ["Chương III YCKT.pdf"]],
     [["Chương 3.pdf", "Phụ Lục.pdf", "Chương 4 Dự thảo.pdf", "TT phe duyet YCBG goi bảo trì máy phát.pdf"], ["Chương 3.pdf", "Phụ Lục.pdf"]],
-    [["YCKT MNo .pdf", "Ban CHCT rút gọn May no Duyet .pdf", "Dư thao HĐ.pdf", "QD 298 phe duyet YCBG may no.pdf"], ["YCKT MNo .pdf"]],
+    [["YCKT MNo .pdf", "Ban CHCT rút gọn May no Duyet .pdf", "Dư thao HĐ.pdf", "QD 298 phe duyet YCBG may no.pdf"], ["YCKT MNo .pdf", "Ban CHCT rút gọn May no Duyet .pdf"]],
     [["yêu cầu ký thuật.docx", "PHỤ LỤC HĐ.docx", "Chương IV Dự thảo HĐ.docx", "CamScanner 05-15-2023 09.54.pdf"], ["yêu cầu ký thuật.docx"]],
     [["Tiêu chuẩn đánh giá.docx", "Tiêu chuẩn đánh giá kỹ thuật.docx", "mẫu HĐ.docx"], ["Tiêu chuẩn đánh giá kỹ thuật.docx"]],
-    [["3. TCKT UPS.pdf", "5. KT UPS.pdf", "Mẫu 14_Hợp đồng.doc", "4.QD-phe-duyet-HSMT UPS.pdf"], ["3. TCKT UPS.pdf", "5. KT UPS.pdf"]],
     [["ho so yeu cau.pdf", "QD409 BT may phat dien khi nen.pdf"], ["ho so yeu cau.pdf"]],
     [["Mục 3.doc", "Phần 2 YCKT.doc", "Mẫu số 17.doc", "IB2400559944_QuyetDinhPheDuyetHSMT_09_12_2024.pdf"], ["Phần 2 YCKT.doc"]],
-    [["2025126142555723_Chuong III_09MPĐ Site cấp 2_21032025_edit.docx", "C5 + Banve_goi 9 may.rar"], ["C5 + Banve_goi 9 may.rar", "2025126142555723_Chuong III_09MPĐ Site cấp 2_21032025_edit.docx"]],
+    [["2025126142555723_Chuong III_09MPĐ Site cấp 2_21032025_edit.docx", "C5 + Banve_goi 9 may.rar"], ["2025126142555723_Chuong III_09MPĐ Site cấp 2_21032025_edit.docx"]],
     [["HSYC - may phat dien-R.docx", "Ban ve may phat dien Nhà H2.pdf", "QĐPD HSYC.pdf"], ["HSYC - may phat dien-R.docx"]],
     [["YCCG_gói DV bảo trì T17 và kho B1 năm 2025_phát hành.pdf", "QĐ 69_phê duyệt YCCG_gói DV bảo trì T17 và kho B1 2025.pdf"], ["YCCG_gói DV bảo trì T17 và kho B1 năm 2025_phát hành.pdf"]],
   ];
@@ -56,14 +55,41 @@ test("có Chương V / HSMT / yêu cầu kỹ thuật thì như cũ: tệp tên 
   }
 });
 
-test("bộ E-HSMT đủ chương: Chương III là tiêu chuẩn đánh giá, đọc Phần 2 (IB2400014966: máy hàn 23 kW)", () => {
-  assert.deepEqual(pick(["Chương III.pdf", "Phần 2.pdf", "Chương VII.pdf", "Chương VIII.pdf", "20240119 QD 179 phe duyet HSMT XD TBA, be may phat.pdf", "20230831 Ban ve thiet keo theo 1580.pdf"]), ["Phần 2.pdf"]);
+test("bộ E-HSMT đủ chương: Chương III là tiêu chuẩn đánh giá, không đọc (IB2400014966: máy hàn 23 kW)", () => {
+  assert.deepEqual(pick(["Chương III.pdf", "Phần 2.pdf", "Chương VII.pdf", "Chương VIII.pdf", "20240119 QD 179 phe duyet HSMT XD TBA, be may phat.pdf"]), []);
   assert.deepEqual(pick(["Chương III.pdf", "Chương VII.pdf"]), []);
+});
+
+// Soát #1594 (nghiem-thu/soat-1594): tên nhận quá rộng, và tệp thật bị bỏ vì có tệp bậc khác.
+test("tên KHÔNG nhận: phòng TCKT, Phần 2 / KT / C05 trơn, yêu cầu chung, thi công, thiết kế, YCKT của hàng khác", () => {
+  for (const n of ["TCKT.pdf", "Phòng TCKT gửi.pdf", "TCKT - Tài chính kế toán.pdf", "Báo cáo tài chính TCKT 2024.pdf", "Công văn phòng TCKT.pdf", "Tờ trình TCKT.pdf", "Bản vẽ kỹ thuật thi công.pdf", "Bản vẽ.pdf", "Phụ lục bản vẽ.pdf",
+    "Thiết kế kỹ thuật.pdf", "Chỉ dẫn kỹ thuật.pdf", "Phần 2.pdf", "Phần II.pdf", "Phần 2 - Quy trình thanh toán.pdf", "Phần 2 Tổ chức thi công.pdf", "Phần 2 Bảng giá.xlsx", "KT.pdf", "C05.pdf", "Cấu hình.pdf",
+    "Yêu cầu nhà thầu có kinh nghiệm.pdf", "Yêu cầu về tài chính.pdf", "Yêu cầu bảo hành.pdf", "Yêu cầu chung.pdf", "Yêu cầu sửa đổi.pdf", "Yêu cầu về năng lực nhà thầu.pdf", "Văn bản yêu cầu làm rõ.pdf", "Văn bản yêu cầu nộp bổ sung.pdf",
+    "YCKT máy hàn.pdf", "YCKT máy cắt thép.pdf", "YCKT hàng hóa 2 - máy biến áp.pdf", "YCKT lô 3 điều hòa.pdf", "3. TCKT UPS.pdf", "HSYC thang máy.pdf", "Chương III. Biểu mẫu.pdf", "Báo cáo kinh tế kỹ thuật.pdf"])
+    for (const v of [n, n.normalize("NFD")]) assert.deepEqual(pick([v]), [], v);
+});
+
+test("tên vẫn nhận: YCKT, Yêu cầu KT, TSKT, Tiêu chuẩn kỹ thuật, Chuong-V, tên có máy phát (tên thật)", () => {
+  for (const n of ["YCKT máy phát điện 500kVA.docx", "Yeu cau KT.docx", "YC KT.pdf", "TSKT.pdf", "Tiêu chuẩn kỹ thuật MPĐ.pdf", "C5.YCKT-14MPD-FN.docx", "Chương 3_Yêu cầu KT.pdf", "15. QCKT MF DU PHONG GIU DIEN.pdf", "20230215_ 10_ Chỉ dẫn kỹ thuật máy phát điện.pdf",
+    "4-Chuong-V-Tieu-Chuan-KT-Ra-Soat-G43-F.docx", "Chương V sửa đổi.pdf", "HSMT-DANH MUC-YCKT-TCDG-2348 (1).pdf", "CHUONG III VA BAN VE KEM THEO.rar", "BYCBG - TCKT 2022.pdf", "Hồ sơ mời thầu thuê máy phát.pdf", "HSYC sửa chữa máy phát, máy bơm.pdf"])
+    for (const v of [n, n.normalize("NFD")]) assert.deepEqual(pick([v]), [v], v);
+});
+
+test("kịch bản A–F, K của soát #1594: HSYC, Chương III thật không bị bỏ vì tệp khác; gói nhiều hàng chỉ lấy tệp máy phát", () => {
+  assert.deepEqual(pick(["QĐ 12.pdf", "HSYC máy phát.pdf", "Phòng TCKT gửi.pdf"]), ["HSYC máy phát.pdf"]); // A
+  assert.deepEqual(pick(["Chương III.pdf", "Phần 2 - Quy trình thanh toán.pdf", "QĐ 5.pdf"]), ["Chương III.pdf"]); // B
+  assert.deepEqual(pick(["Chương III.pdf", "Chương IV.pdf", "Chương VI - Biểu mẫu.pdf"]), ["Chương III.pdf"]); // C
+  assert.deepEqual(pick(["Chương III.pdf", "Phần 3 Biểu mẫu.pdf"]), ["Chương III.pdf"]); // D
+  assert.deepEqual(pick(["YCKT máy hàn.pdf", "YCKT máy cắt.pdf", "YCKT điều hòa.pdf", "YCKT máy phát điện.pdf"]), ["YCKT máy phát điện.pdf"]); // E
+  assert.deepEqual(pick(["YCKT điều hòa.pdf"]), []); // F
+  assert.deepEqual(pick(["Chương V sửa đổi.pdf", "Chương III.pdf"]), ["Chương V sửa đổi.pdf"]); // K
+  assert.deepEqual(pick(["HSYC.pdf", "YCKT.pdf", "Chương III.pdf"]), ["YCKT.pdf", "HSYC.pdf", "Chương III.pdf"]);
+  assert.deepEqual(pick(["YCKT.pdf", "YCKT máy phát.pdf"]), ["YCKT máy phát.pdf", "YCKT.pdf"]); // tên có máy phát trước
 });
 
 test("đã có chữ Chương V webform (không thấy công suất): chỉ nhận tên nói yêu cầu kỹ thuật", () => {
   assert.deepEqual(pick(["Chương III.pdf", "HSYC.pdf", "Phụ lục.pdf", "Tiêu chuẩn đánh giá kỹ thuật.docx"], { hasReq: true }), []);
-  assert.deepEqual(pick(["Chương III.pdf", "TCKT.pdf"], { hasReq: true }), ["TCKT.pdf"]);
+  assert.deepEqual(pick(["Chương III.pdf", "TSKT.pdf"], { hasReq: true }), ["TSKT.pdf"]);
   const src = fs.readFileSync(new URL("../genbid-hsmt/genbid-sync.js", import.meta.url), "utf8");
   assert.match(src, /histCfgPick\(f\.files, \{ hasReq: !!\(kc\?\.text \|\| wc\?\.text\) \}\)/);
 });
@@ -74,12 +100,59 @@ test("tối đa 3 tệp; danh sách rỗng / thiếu không lỗi", () => {
   assert.deepEqual(P.histCfgPick(undefined), []);
 });
 
-test("trong gói nén: YCKT, Chương III, HSYC trước quyết định, bản vẽ; không bỏ tệp khi gói ≤ 6 tệp", () => {
-  const z = ["a/Bản vẽ 1.pdf", "a/QĐ phê duyệt HSYC.pdf", "a/HSYC.docx", "a/Hợp đồng.docx", "a/YCKT_MPĐ.docx"];
-  const r = P.histArchivePick(z, { focus: true });
-  assert.deepEqual(r.slice(0, 2), ["a/YCKT_MPĐ.docx", "a/HSYC.docx"]);
-  assert.deepEqual([...r].sort(), [...z].sort());
-  const many = [...Array(8)].map((_, i) => `a/Bản vẽ ${i}.pdf`).concat("a/Chương III.docx");
-  assert.equal(P.histArchivePick(many)[0], "a/Chương III.docx");
-  assert.equal(P.histArchivePick(["a/YCKT.docx", "a/Chương V.docx".normalize("NFD")], { focus: true }).length, 1); // Chương V thật (NFD) vẫn thắng
+// N2: tệp nén của gói có Chương V (wide không bật), hay bên trong có Chương V dù tên NFD: đúng thứ tự và bộ tệp như luật cũ.
+const path0 = (x) => x.split("/").pop();
+const oldArchive = (files, focus) => { const t = (x) => (P.CFG_FILE_RE.test(path0(x)) ? 1 : 0); return focus && files.some(t) ? files.filter(t).slice(0, 6) : [...files].sort((a, b) => t(b) - t(a)).slice(0, 6); };
+test("trong gói nén: có Chương V thì y như cũ (kể cả tên NFD, hơn 6 tệp); tệp nén tên mở rộng thì YCKT, Chương III trước bản vẽ", () => {
+  const extra = ["a/Bản vẽ 1.pdf", "a/Bản vẽ 2.pdf", "a/QĐ 1.pdf", "a/YCKT_MPĐ.docx", "a/Chương III.docx", "a/HSYC.docx", "a/Hợp đồng.docx", "a/Dự toán.xlsx", "a/Phụ lục.pdf"];
+  for (const ch5 of ["a/Chương V.docx", "a/Chương V.docx".normalize("NFD"), "a/E-HSMT.pdf", "a/Yêu cầu kỹ thuật.pdf".normalize("NFD")]) for (const focus of [false, true]) for (const wide of [false, true])
+    for (const list of [[...extra, ch5], [ch5, ...extra], [...extra.slice(0, 3), ch5]]) assert.deepEqual(P.histArchivePick(list, { focus, wide }), oldArchive(list, focus), `${ch5} ${focus} ${wide}`);
+  assert.deepEqual(P.histArchivePick(extra), oldArchive(extra, false)); // không có Chương V, tệp nén không phải tên mở rộng: y như cũ
+  assert.deepEqual(P.histArchivePick(extra, { wide: true }).slice(0, 3), ["a/YCKT_MPĐ.docx", "a/Chương III.docx", "a/HSYC.docx"]);
+  assert.deepEqual(P.histArchivePick(extra, { focus: true, wide: true }).slice(0, 3), ["a/YCKT_MPĐ.docx", "a/Chương III.docx", "a/HSYC.docx"]);
+  const src = fs.readFileSync(new URL("../genbid-hsmt/genbid-sync.js", import.meta.url), "utf8");
+  assert.match(src, /const wide = histPickIsWide\(pick\), configOf = wide \? histWideConfigOf : histConfigOf;/);
+  assert.equal(P.histPickIsWide(F("Chương V.pdf")), false);
+  assert.equal(P.histPickIsWide(F("YCKT.pdf")), true);
+  assert.equal(P.histPickIsWide([]), false);
+});
+
+// Chốt nội dung (soát #1594 N1). Chữ dưới đây tự viết theo kiểu của các gói đã đo, không chép HSMT.
+const kv = (t) => P.histWideConfigOf(t.join("\n"), "x").kvas.map((p) => p.v + p.u);
+test("công suất chỉ lấy của máy phát điện: máy hàn, máy cắt, máy biến áp, UPS, bơm không thành kvas", () => {
+  assert.deepEqual(kv(["Máy hàn 23 kW", "Máy cắt thép 5 kW", "Máy biến áp 250 kVA", "Công suất máy phát điện 500 kVA"]), ["500kVA"]);
+  assert.deepEqual(kv(["Máy phát điện diesel", "Công suất liên tục: ≥ 500 kVA", "Bảo hành 24 tháng", "Máy bơm chữa cháy", "Công suất 90 kW", "UPS", "Công suất 20 kVA"]), ["500kVA"]);
+  assert.deepEqual(kv(["Thay máy biến áp 3 pha công suất 25kVA đến 2000kVA", "Đấu nối vào trạm biến áp 400KVA hiện hữu", "Tổ máy phát điện model: GIA500, liên tục 450KVA/360KW, dự phòng 500KVA/400KW"]), ["450kVA", "360kW", "500kVA", "400kW"]);
+  assert.deepEqual(kv(["Gói thầu: Tổ máy phát điện diesel 2500 kVA, máy biến áp 630 kVA 22/0,4 kV"]), ["2500kVA"]);
+  assert.deepEqual(kv(["Gói thầu: trạm biến áp 750kVA và lắp đặt máy phát điện 250kVA"]), ["250kVA"]);
+});
+test("máy cũ, máy thi công của nhà thầu, hợp đồng tương tự, mô tơ khởi động: không phải công suất cần mua", () => {
+  assert.deepEqual(kv(["Nâng công suất máy phát dự phòng từ 3P-143KVA lên 3P-550KVA"]), ["550kVA"]);
+  assert.deepEqual(kv(["Tháo gỡ thu hồi: Máy phát điện 3P-143KVA hiện hữu", "Lắp đặt máy phát điện 500KVA"]), ["500kVA"]);
+  assert.deepEqual(kv(["Thi công bệ máy phát điện", "Yêu cầu về thiết bị thi công chủ yếu dự kiến huy động", "Máy hàn ≥ 23 kW", "Máy phát điện ≥ 5 kVA 01 cái", "Máy đầm ≥ 1,5 kW"]), []);
+  assert.deepEqual(kv(["Hợp đồng tương tự: đã cung cấp máy phát điện ≥ 175 kVA", "Máy phát điện 250 kVA"]), ["250kVA"]);
+  assert.deepEqual(kv(["Máy phát điện 12 kVA", "Công suất mô tơ khởi động", "≥ 3,0 kW", "Công suất liên tục ≥ 12 kVA"]), ["12kVA"]);
+});
+test("bảng thông số dài: hết 12 dòng không nhắc máy phát thì ngưng, dòng 'Công suất liên tục' mở lại, trừ khi đã sang thiết bị khác", () => {
+  const pad = Array.from({ length: 20 }, (_, i) => `Mục ${i + 1}: đạt`);
+  assert.deepEqual(kv(["Tổ máy phát điện", ...pad, "Công suất liên tục", "≥ 100 kVA/80kW"]), ["100kVA", "80kW"]);
+  assert.deepEqual(kv(["Tổ máy phát điện 100 kVA", ...pad, "Điện trở 500 kW"]), ["100kVA"]);
+  assert.deepEqual(kv(["Tổ máy phát điện 100 kVA", "Máy nén khí", ...pad, "Công suất liên tục ≥ 55 kW"]), ["100kVA"]);
+});
+test("không có phần máy phát: không chữ, không công suất, nguồn ghi lý do; có phần máy phát thì chỉ giữ chữ phần đó", () => {
+  const none = P.histWideConfigOf(["Container 20 feet dùng cho máy phát điện", "Số lượng: 01", "Xuất xứ: nhà thầu nêu"].join("\n"), "tệp HSMT: HSMCG.pdf");
+  assert.deepEqual([none.kvas, none.text], [[], ""]);
+  assert.match(none.src, /không có phần yêu cầu máy phát điện/);
+  assert.equal(P.histWideConfigOf("", "tệp HSMT: a.pdf (bản scan, không đọc được chữ)").src, "tệp HSMT: a.pdf (bản scan, không đọc được chữ)");
+  const part = P.histWideConfigOf(["Bàn lãnh đạo, xuất xứ Việt Nam", "Điều hòa công suất 5 kW", "Máy phát điện 30 kVA, xuất xứ G7", "Động cơ diesel, hãng sản xuất nêu rõ", "Máy in laser, model mới"].join("\n"), "x");
+  assert.deepEqual(part.kvas, [{ v: 30, u: "kVA" }]);
+  assert.match(part.text, /G7/); assert.match(part.text, /Động cơ diesel/);
+  assert.doesNotMatch(part.text, /Bàn lãnh đạo|Điều hòa|Máy in/);
+  // Không nêu công suất nhưng đủ loại thông số máy phát: giữ chữ.
+  const spec = P.histWideConfigOf(["Máy phát điện theo thiết kế", "Động cơ diesel 4 kỳ", "Đầu phát không chổi than, AVR", "Tần số 50 Hz", "Điện áp 220/380 V"].join("\n"), "x");
+  assert.deepEqual(spec.kvas, []); assert.ok(spec.text.length > 50);
+});
+test("chữ OCR mất dấu, NFD, 'máy nổ phát điện', MPĐ vẫn nhận; máy phát thanh / phát sóng thì không", () => {
+  for (const l of ["May phat dien 45 kVA", "Máy phát điện 45 kVA".normalize("NFD"), "Máy nổ phát điện 45 kVA", "MPĐ 45 kVA", "Genset 45 kVA", "MÁY PHÁT 45KVA"]) assert.deepEqual(kv([l]), ["45kVA"], l);
+  assert.deepEqual(kv(["Máy phát thanh 5 kW", "Máy phát sóng 10 kW"]), []);
 });
