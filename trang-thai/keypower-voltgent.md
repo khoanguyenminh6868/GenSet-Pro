@@ -1,0 +1,6 @@
+- 2026-12-13 11:35Z — PHẦN 1 XONG: PR nháp #1636 `gop/keypower-voltgent`, SHA cuối **01deedd3** (CI xanh: suppliers, web, server, spec-diff; mergeable clean; đã gộp main 5d05c032 gồm #1627 #1635 #1631). Không merge.
+- Nội dung: main + #1618 + #1621 (2 NCC y hệt bản đã soát, so từng bản ghi) + (a) KP_SPEC_SKIP 10 ô + (b) hình học xi lanh xét unitCell (n1558 + thêm landtop-fuzhou n1037) + (c) CUT_JOIN n1130 / n1230.
+- Top 30 (a)–(c) ↔ gộp trơn: 1.126 / 1.129 lượt y hệt, 3 lượt đổi tập top; all −68 dòng (DP222CA / YC6B210LD20 / YC4D60D25 trở lại bị loại như trước #1621), +18 (4F24TIG11), 0 đổi điểm.
+- Báo cáo: nghiem-thu/keypower-voltgent.md (+ .tsv).
+- Câu chờ Khoa: (1) giữ (b) cho landtop n1037 — đề xuất giữ; (2) KP_SPEC_SKIP chờ kết quả soát ảnh.
+- Tiếp: PHẦN 2 (soát mắt ảnh, PR riêng) bắt đầu.
