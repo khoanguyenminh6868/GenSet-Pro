@@ -1,0 +1,255 @@
+mục	id	nhóm (soát #1621)	ô	người đọc 1	người đọc 2	ghi chú người đọc 2	giá trị trang web	kết quả	tờ nạp? (n)
+ô	p10	dau	engine	4BT3.9-G1	4BT3.9-G1		4BT3.9-G1	nhận, = web	nạp n1390
+ô	p102	lan	engine	1506A-E88TAG3	1506A-E88TAG3		1506A-E88TAG3	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "1506AEBBTAG3" chỉ khác web "1506A-E88TAG3" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi
+ô	p103	dau	engine	1706A-E93TAG1	1706A-E93TAG1		1706A-E93TAG1	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (chỉ khớp web khi bỏ dấu câu ("1706AE93TAG1" ↔ "1706A-E93TAG1"): để trống, web bù; tờ đọc
+ô	p1044	lan	engine	YCD4V33H6-75	YCD4V33H6-75		YCD4V33H6-75	nhận, = web	nạp n1482
+ô	p105	dau	engine	2206C-E13TAG2	2206C-E13TAG2		2206C-E13TAG2	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (chỉ khớp web khi bỏ dấu câu ("2206CE13TAG2" ↔ "2206C-E13TAG2"): để trống, web bù; tờ đọc
+ô	p1059	lan	engine	YC6A205-D30	YC6A205-D30		YC6A205-D30	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "YCBA205-D30" chỉ khác web "YC6A205-D30" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi nh
+ô	p1062	lan	engine	YC6A230-D30	YC6A230-D30		YC6A230-D30	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "YCBA230-D30" chỉ khác web "YC6A230-D30" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi nh
+ô	p1063	lan	engine	YC6A245-D30	YC6A245-D30		YC6A245-D30	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "YCBA245-D30" chỉ khác web "YC6A245-D30" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi nh
+ô	p1064	lan	engine	YC6A245L-D21	YC6A245L-D21		YC6A245L-D21	nhận, = web	nạp n1485
+ô	p1065	lan	engine	YC6A275-D30	YC6A275-D30		YC6A275-D30	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "YCBA275-D30" chỉ khác web "YC6A275-D30" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi nh
+ô	p1068	lan	engine	YC6MK350L-D20	YC6MK350L-D20		YC6MK350L-D20	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "YCBMK350L-D20" chỉ khác web "YC6MK350L-D20" ở chữ dễ lẫn (6 / 8 / B, G / GB): co
+ô	p107	dau	engine	2506C-E15TAG1	2506C-E15TAG1		2506C-E15TAG1	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (chỉ khớp web khi bỏ dấu câu ("2506CE15TAG1" ↔ "2506C-E15TAG1"): để trống, web bù; tờ đọc
+ô	p1070	lan	engine	YC6MK420L-D20	YC6MK420L-D20		YC6MK420L-D20	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "YCBMK420L-D20" chỉ khác web "YC6MK420L-D20" ở chữ dễ lẫn (6 / 8 / B, G / GB): co
+ô	p1072	lan	engine	YC6K500-D30	YC6K500-D30		YC6K500-D30	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "YCBK500-D30" chỉ khác web "YC6K500-D30" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi nh
+ô	p1073	lan	engine	YC6K500-D31	YC6K500-D31		YC6K500-D31	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "YCBK500-D31" chỉ khác web "YC6K500-D31" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi nh
+ô	p1075	lan	engine	YC6MJ500L-D21	YC6MJ500L-D21		YC6MJ500L-D21	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "YCBMJ500L-D21" chỉ khác web "YC6MJ500L-D21" ở chữ dễ lẫn (6 / 8 / B, G / GB): co
+ô	p1080	lan	engine	YC6MJ600-D30	YC6MJ600-D30		YC6MJ600-D30	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "YC6MJB00-D30" chỉ khác web "YC6MJ600-D30" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi 
+ô	p1084	lan	engine	YC6T660L-D20	YC6T660L-D20		YC6T660L-D20	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "YCBT660L-D20" chỉ khác web "YC6T660L-D20" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi 
+ô	p1087	model	engine	YC6TD900-D31	YC6TD900-D31		YC6TD900-D31	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (không đủ phiếu: "YCBTDI00-D31" "YCB6TDI00D31" "YCETDS00D31" "YCBTDS00-D31" "YCETD900-D31
+ô	p1093	lan	engine	YC6C1660-D30	YC6C1660-D30		YC6C1660-D30	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "YCBC1660-D30" chỉ khác web "YC6C1660-D30" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi 
+ô	p11	dau	engine	4BT3.9-G2	4BT3.9-G2		4BT3.9-G2	nhận, = web	nạp n1391
+ô	p110	lan	engine	2806A-E18TAG2	2806A-E18TAG2		2806A-E18TAG2	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "280BAE18TAG2" chỉ khác web "2806A-E18TAG2" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi
+ô	p1109	trang	engine	YC4V45Z-D21	YC4V45Z-D21		YC4V45Z-D21	nhận, = web	nạp n1486
+ô	p1121	lan	engine	YC6A245-D32	YC6A245-D32		YC6A245-D32	nhận, = web	nạp n1487
+ô	p1122	lan	engine	YC6A245L-D21	YC6A245L-D21		YC6A245L-D21	nhận, = web	nạp n1488
+ô	p1123	lan	engine	YC6A285-D32	YC6A285-D32		YC6A285-D32	nhận, = web	nạp n1489
+ô	p1124	lan	engine	YC6A305-D32	YC6A305-D32		YC6A305-D32	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "YCBA305-D32" chỉ khác web "YC6A305-D32" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi nh
+ô	p1126	lan	engine	YC6MK360L-D20	YC6MK360L-D20		YC6MK360L-D20	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "YCBMK360L-D20" chỉ khác web "YC6MK360L-D20" ở chữ dễ lẫn (6 / 8 / B, G / GB): co
+ô	p1129	lan	engine	YC6MJ515L-D22	YC6MJ515L-D22		YC6MJ515L-D22	nhận, = web	nạp n1490
+ô	p1134	model	engine	YC6TD940-D32	YC6TD940-D32		YC6TD940-D32	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (không đủ phiếu: "YCBTD940-D32" "YC6TDY40-D32" "YCBTD940-032" "YCBTDY40-D32" "YC6TD940-D3
+ô	p150	trang	engine	DC09 072A 02-12	DC09 072A 02-12	ký tự sau DC và đầu nhóm "072A", "02": 0/O cùng nét (đọc là 0)	DC09 072A 02-12	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("DCOS 072A 02-12" ↔ "DC09 072A 02-12"), cần nhìn ảnh; tờ đọc "DCOS 072A 
+ô	p151	trang	engine	DC09 072A 02-13	DC09 072A 02-13	ký tự sau DC và đầu nhóm "072A", "02": 0/O cùng nét (đọc là 0)	DC09 072A 02-13	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("DCOS 072A 02-13" ↔ "DC09 072A 02-13"), cần nhìn ảnh; tờ đọc "DCOS 072A 
+ô	p152	trang	engine	DC09 072A 02-14	DC09 072A 02-14	ký tự sau DC và đầu nhóm "072A", "02": 0/O cùng nét (đọc là 0)	DC09 072A 02-14	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("DCOS 072A 02-14" ↔ "DC09 072A 02-14"), cần nhìn ảnh; tờ đọc "DCOS 072A 
+ô	p17	lan	engine	6BTA5.9-G2	6BTA5.9-G2		6BTA5.9-G2	nhận, = web	nạp n1392
+ô	p188	trang	engine	BF6M1015-LA GA	BF6M1015-LA GA		BF6M1015-LA GA	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("BFEM1015-LA GA" ↔ "BF6M1015-LA GA"), cần nhìn ảnh; tờ đọc "BFEM1015-LA 
+ô	p189	trang	engine	BF6M1015C-LA G1A	BF6M1015C-LA G1A		BF6M1015C-LA G1A	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("BFEM1015C-LA G1A" ↔ "BF6M1015C-LA G1A"), cần nhìn ảnh; tờ đọc "BFEM1015
+ô	p19	lan	engine	6BTAA5.9-G12	6BTAA5.9-G12		6BTAA5.9-G12	nhận, = web	nạp n1393
+ô	p190	trang	engine	BF6M1015C-LA G2A	BF6M1015C-LA G2A		BF6M1015C-LA G2A	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("BFEM1015C-LA G2A" ↔ "BF6M1015C-LA G2A"), cần nhìn ảnh; tờ đọc "BFEM1015
+ô	p191	trang	engine	BF6M1015C-LA G3A	BF6M1015C-LA G3A		BF6M1015C-LA G3A	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("BFEM1015C-LA G3A" ↔ "BF6M1015C-LA G3A"), cần nhìn ảnh; tờ đọc "BFEM1015
+ô	p192	trang	engine	BF6M1015C-LA G4	BF6M1015C-LA G4		BF6M1015C-LA G4	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("BFEM1015C-LA G4" ↔ "BF6M1015C-LA G4"), cần nhìn ảnh; tờ đọc "BFEM1015C-
+ô	p193	trang	engine	BF6M1015CP-LA G	BF6M1015CP-LA G		BF6M1015CP-LA G	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("BFEM1015CP-LA G" ↔ "BF6M1015CP-LA G"), cần nhìn ảnh; tờ đọc "BFEM1015CP
+ô	p21	lan	engine	6CTA8.3-G2	6CTA8.3-G2		6CTA8.3-G2	nhận, = web	nạp n1394
+ô	p25	trang	engine	6LTAA9.5-G3	6LTAA9.5-G3		6LTAA9.5-G3	nhận, = web	nạp n1395
+ô	p26	trang	engine	6LTAA9.5-G1	6LTAA9.5-G1		6LTAA9.5-G1	nhận, = web	nạp n1396
+ô	p261	lan	engine	3TNV82A-GGE	3TNV82A-GGE		3TNV82A-GGE	nhận, = web	nạp n1404
+ô	p28	lan	engine	6ZTAA13-G2	6ZTAA13-G2		6ZTAA13-G2	nhận, = web	nạp n1397
+ô	p280	trang	engine	20V 4000 G63	20V 4000 G63		120V 4000 G63	0/O cùng nét: chờ quyết (≠ web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("20V 4000 G63" ↔ "120V 4000 G63"), cần nhìn ảnh; tờ đọc "20V 4000 G63", 
+ô	p285	trang	engine	10V 1600 G80F	10V 1600 G80F		10V 1600 G80F	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("10V 1600 GBOF" ↔ "10V 1600 G80F"), cần nhìn ảnh; tờ đọc "10V 1600 GBOF"
+ô	p287	trang	engine	12V 1600 G80F	12V 1600 G80F		12V 1600 G80F	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("12V 1600 GBOF" ↔ "12V 1600 G80F"), cần nhìn ảnh; tờ đọc "12V 1600 GBOF"
+ô	p298	hoa	engine	20V4000G24F	20V4000G24F		20V4000G24F	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (không đủ phiếu: "20V4000G24F" "20v4000G24F"; tờ đọc "", trang "20V4000G24F")
+ô	p300	hoa	engine	20V4000G44F	20V4000G44F		20V4000G44F	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (không đủ phiếu: "20V4000G44F" "20v4000G44F"; tờ đọc "", trang "20V4000G44F")
+ô	p305	hoa	engine	20V4000G64F	20V4000G64F		20V4000G64F	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (không đủ phiếu: "20V4000G64F" "20v4000G64F"; tờ đọc "", trang "20V4000G64F")
+ô	p327	dau	engine	S12R-PTAA2-C	S12R-PTAA2-C		S12R-PTAA2-C	nhận, = web	nạp n1405
+ô	p331	dau	engine	S16R-PTAA2-C	S16R-PTAA2-C		S16R-PTAA2-C	nhận, = web	nạp n1406
+ô	p335	trang	engine	4Z2.7-G11	4Z2.7-G11		4Z2.7-G11	nhận, = web	nạp n1407
+ô	p336	trang	engine	4Z2.7-G21	4Z2.7-G21		4Z2.7-G21	nhận, = web	nạp n1408
+ô	p337	model	engine	4Z3.0-G11	4Z3.0-G11		4Z3.0-G11	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (không đủ phiếu: "473.0611" "473.0G11" "4Z3.0G11"; tờ đọc "", trang "4Z3.0-G11")
+ô	p339	model	engine	4Z3.0-G11	4Z3.0-G11		4Z3.0-G11	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (không đủ phiếu: "473.0611" "473.0G11" "4Z3.0G11"; tờ đọc "", trang "4Z3.0-G11")
+ô	p341	trang	engine	4Z3.2-G11	4Z3.2-G11		4Z3.2-G11	nhận, = web	nạp n1409
+ô	p342	trang	engine	4Z3.2-G21	4Z3.2-G21		4Z3.2-G21	nhận, = web	nạp n1410
+ô	p343	trang	engine	4ZT3.2-G11	4ZT3.2-G11		4ZT3.2-G11	nhận, = web	nạp n1411
+ô	p344	trang	engine	4ZT3.2-G21	4ZT3.2-G21		4ZT3.2-G21	nhận, = web	nạp n1412
+ô	p345	trang	engine	4ZT3.5-G21	4ZT3.5-G21		4ZT3.5-G21	nhận, = web	nạp n1413
+ô	p356	lan	engine	6HTAA6.5-G21	6HTAA6.5-G21		6HTAA6.5-G21	nhận, = web	nạp n1416
+ô	p357	lan	engine	6HTAA6.5-G22	6HTAA6.5-G22		6HTAA6.5-G22	nhận, = web	nạp n1417
+ô	p358	model	engine	6HTAA6.5-G23	6HTAA6.5-G23		6HTAA6.5-G23	nhận, = web	nạp n1418
+ô	p360	model	engine	6DTAA8.9-G24	6DTAA8.9-G24		6DTAA8.9-G24	nhận, = web	nạp n1419
+ô	p363	lan	engine	6ETAA11.8-G21	6ETAA11.8-G21		6ETAA11.8-G21	nhận, = web	nạp n1420
+ô	p365	lan	engine	6ETAA11.8-G21	6ETAA11.8-G21		6ETAA11.8-G21	nhận, = web	nạp n1421
+ô	p366	lan	engine	6ETAA11.8-G21	6ETAA11.8-G21		6ETAA11.8-G21	nhận, = web	nạp n1422
+ô	p368	lan	engine	6ETAA11.8-G31	6ETAA11.8-G31		6ETAA11.8-G31	nhận, = web	nạp n1423
+ô	p369	lan	engine	6ETAA12.8-G32	6ETAA12.8-G32		6ETAA12.8-G32	nhận, = web	nạp n1424
+ô	p370	lan	engine	6ETAA12.8-G31	6ETAA12.8-G31		6ETAA12.8-G31	nhận, = web	nạp n1425
+ô	p375	lan	engine	KHONG_RO	6KTAA25-G310	ký tự cuối: 0/O cùng nét (đọc là 0)	6KTAA25-G310	không nhận: hai người đọc khác / không rõ	không nạp: tờ không có mã động cơ đã nhận (mã đọc "BKTAA25-G310" chỉ khác web "6KTAA25-G310" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi 
+ô	p377	lan	engine	6KTAA25-G39	6KTAA25-G39		6KTAA25-G39	nhận, = web	nạp n1426
+ô	p379	lan	engine	6KTAA25-G39	6KTAA25-G39		6KTAA25-G39	nhận, = web	nạp n1427
+ô	p380	lan	engine	6KTAA25-G38	6KTAA25-G38		6KTAA25-G38	nhận, = web	nạp n1428
+ô	p381	lan	engine	6KTAA25-G32	6KTAA25-G32		6KTAA25-G32	nhận, = web	nạp n1429
+ô	p382	lan	engine	6KTAA25-G31	6KTAA25-G31		6KTAA25-G31	nhận, = web	nạp n1430
+ô	p383	lan	engine	6WTAA35-G32	6WTAA35-G32		6WTAA35-G32	nhận, = web	nạp n1431
+ô	p384	model	engine	6WTAA35-G31	6WTAA35-G31		6WTAA35-G31	nhận, = web	không nạp: tờ không đọc được model (không đủ phiếu: "KP-S1000P" "KP-51000P"; nhận tờ vì công suất + Hz + mã động cơ "BWTAA35-G31" +
+ô	p39	lan	engine	NTAA855-G7	NTAA855-G7		NTAA855-G7	nhận, = web	nạp n1398
+ô	p395	trang	engine	4DX21-45D	4DX21-45D		4DW92-39D-HMS20W	nhận, ≠ web	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("4DX21-45D" ↔ "4DW92-39D-HMS20W"), cần nhìn ảnh; tờ đọc "4DX21-45D", tra
+ô	p401	lan	engine	CA6DF2D - 14D	CA6DF2D - 14D	có dấu cách hai bên dấu gạch	CA6DF2D-14D	nhận, ≠ web	không nạp: tờ không có mã động cơ đã nhận (mã đọc "CABDF2D - 14D" chỉ khác web "CA6DF2D-14D" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi 
+ô	p402	lan	engine	CA6DF2-17D	CA6DF2-17D		CA6DF2-17D	nhận, = web	nạp n1432
+ô	p404	lan	engine	CA6DL1-24D	CA6DL1-24D		CA6DL1-24D	nhận, = web	nạp n1433
+ô	p405	lan	engine	CA6DL2-27D	CA6DL2-27D		CA6DL2-27D	nhận, = web	nạp n1434
+ô	p406	lan	engine	CA6DL2-30D	CA6DL2-30D		CA6DL2-30D	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "CABDL2-30D" chỉ khác web "CA6DL2-30D" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như 
+ô	p407	lan	engine	CA6DM2J-39D	CA6DM2J-39D		CA6DM2J-39D	nhận, = web	nạp n1435
+ô	p409	lan	engine	CA6DM3J-48D	CA6DM3J-48D		CA6DM3J-48D	nhận, = web	nạp n1436
+ô	p410	trang	engine	CA6DM3J-46DG33	CA6DM3J-46DG33		CA6DM3-46DG33	nhận, ≠ web	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("CABDM3J-46DG33" ↔ "CA6DM3-46DG33"), cần nhìn ảnh; tờ đọc "CABDM3J-46DG3
+ô	p411	lan	engine	CA6DX3-77DG31	CA6DX3-77DG31		CA6DX3-77DG31	nhận, = web	nạp n1437
+ô	p436	lan	engine	4M06G20/5	4M06G20/5	ký tự sau M: 0/O cùng nét (đọc là 0)	4M06G20/5	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "4M0BG20/5" chỉ khác web "4M06G20/5" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như ch
+ô	p437	lan	engine	4M06G25/5	4M06G25/5	ký tự sau M: 0/O cùng nét (đọc là 0)	4M06G25/5	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "4M0BG25/5" chỉ khác web "4M06G25/5" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như ch
+ô	p446	lan	engine	6M11G165/5	6M11G165/5		6M11G165/5	nhận, = web	nạp n1438
+ô	p449	lan	engine	6M16G275/5	6M16G275/5		6M16G275/5	nhận, = web	nạp n1439
+ô	p456	lan	engine	6M33G715/5	6M33G715/5		6M33G715/5	nhận, = web	nạp n1440
+ô	p457	lan	engine	6M33G750/5	6M33G750/5		6M33G750/5	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "BM33G750/5" chỉ khác web "6M33G750/5" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như 
+ô	p458	lan	engine	6M33G825/5	6M33G825/5		6M33G825/5	nhận, = web	nạp n1441
+ô	p489	trang	engine	P158LC	P158LC		DP158LC	nhận, ≠ web	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("P158LC" ↔ "DP158LC"), cần nhìn ảnh; tờ đọc "P158LC", trang "DP158LC")
+ô	p49	trang	engine	KTAA19-G6A	KTAA19-G6A		KTAA19-G6A	nhận, = web	nạp n1399
+ô	p496	trang	engine	DP222CB	DP222CB		DP222CBS	nhận, ≠ web	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("DP222CB" ↔ "DP222CBS"), cần nhìn ảnh; tờ đọc "DP222CB", trang "DP222CBS
+ô	p501	dau	engine	4B3.9-G2	4B3.9-G2		4B3.9-G2	nhận, = web	nạp n1443
+ô	p504	dau	engine	4BTA3.9-G11	4BTA3.9-G11		4BTA3.9-G11	nhận, = web	nạp n1444
+ô	p512	lan	engine	6LTAA8.9-G2	6LTAA8.9-G2		6LTAA8.9-G2	nhận, = web	nạp n1445
+ô	p514	trang	engine	6LTAA9.5-G3	6LTAA9.5-G3		6LTAA9.5-G3	nhận, = web	nạp n1446
+ô	p516	trang	engine	6ZTAA13-G3	6ZTAA13-G3		6ZTAA13-G3	nhận, = web	nạp n1447
+ô	p519	dau	engine	QSZ13-G3	QSZ13-G3		QSZ13-G3	nhận, = web	nạp n1448
+ô	p520	dau	engine	QSZ13-G11	QSZ13-G11		QSZ13-G11	nhận, = web	nạp n1449
+ô	p526	dau	engine	KTA19-G2	KTA19-G2		KTA19-G2	nhận, = web	nạp n1450
+ô	p527	dau	engine	KTA19-G3	KTA19-G3		KTA19-G3	nhận, = web	nạp n1451
+ô	p544	dau	engine	QST30-G3	QST30-G3		QST30-G3	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (chỉ khớp web khi bỏ dấu câu ("QST30G3" ↔ "QST30-G3"): để trống, web bù; tờ đọc "QST30G3"
+ô	p545	dau	engine	QST30-G4	QST30-G4		QST30-G4	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (chỉ khớp web khi bỏ dấu câu ("QST30G4" ↔ "QST30-G4"): để trống, web bù; tờ đọc "QST30G4"
+ô	p551	trang	engine	QSK78-G7	QSK78-G7		QSK78-G11	nhận, ≠ web	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("QSK78-G7" ↔ "QSK78-G11"), cần nhìn ảnh; tờ đọc "QSK78-G7", trang "QSK78
+ô	p568	trang	engine	1206A-E70TAG1	1206A-E70TAG1		1206A-E70TTAG1	0/O cùng nét: chờ quyết (≠ web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("1206AE70TAG1" ↔ "1206A-E70TTAG1"), cần nhìn ảnh; tờ đọc "1206AE70TAG1",
+ô	p572	dau	engine	2206C-E13TAG2	2206C-E13TAG2		2206C-E13TAG2	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (chỉ khớp web khi bỏ dấu câu ("2206CE13TAG2" ↔ "2206C-E13TAG2"): để trống, web bù; tờ đọc
+ô	p573	dau	engine	2506C-E15TAG1	2506C-E15TAG1		2506C-E15TAG1	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (chỉ khớp web khi bỏ dấu câu ("2506CE15TAG1" ↔ "2506C-E15TAG1"): để trống, web bù; tờ đọc
+ô	p574	dau	engine	2506C-E15TAG3	2506C-E15TAG3		2506C-E15TAG3	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (chỉ khớp web khi bỏ dấu câu ("2506CE15TAG3" ↔ "2506C-E15TAG3"): để trống, web bù; tờ đọc
+ô	p575	dau	engine	2806C-E18TAG1A	2806C-E18TAG1A		2806C-E18TAG1A	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (chỉ khớp web khi bỏ dấu câu ("2806CE18TAG1A" ↔ "2806C-E18TAG1A"): để trống, web bù; tờ đ
+ô	p599	trang	engine	DC09 072A 02-11	DC09 072A 02-11	ký tự sau DC và đầu nhóm "072A", "02": 0/O cùng nét (đọc là 0)	DC09 072A 02-11	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("DCOS 072A 02-11" ↔ "DC09 072A 02-11"), cần nhìn ảnh; tờ đọc "DCOS 072A 
+ô	p60	trang	engine	KTA50-G3	KTA50-G3		KTA50-G3	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("KTAS0-G3" ↔ "KTA50-G3"), cần nhìn ảnh; tờ đọc "KTAS0-G3", trang "KTA50-
+ô	p600	trang	engine	DC09 072A 02-12	DC09 072A 02-12	ký tự sau DC và đầu nhóm "072A", "02": 0/O cùng nét (đọc là 0)	DC09 072A 02-12	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("DCOS 072A 02-12" ↔ "DC09 072A 02-12"), cần nhìn ảnh; tờ đọc "DCOS 072A 
+ô	p601	trang	engine	DC09 072A 02-13	DC09 072A 02-13	ký tự sau DC và đầu nhóm "072A", "02": 0/O cùng nét (đọc là 0)	DC09 072A 02-13	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("DCOS 072A 02-13" ↔ "DC09 072A 02-13"), cần nhìn ảnh; tờ đọc "DCOS 072A 
+ô	p611	trang	engine	DC09 071A 02-01	DC09 071A 02-01	ký tự sau DC và đầu nhóm "071A", "02", "01": 0/O cùng nét (đọc là 0)	DC09 071A 02-01	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("DCOS 071A 02-01" ↔ "DC09 071A 02-01"), cần nhìn ảnh; tờ đọc "DCOS 071A 
+ô	p612	trang	engine	DC09 071A 02-02	DC09 071A 02-02	ký tự sau DC và đầu nhóm: 0/O cùng nét (đọc là 0)	DC09 071A 02-02	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("DCOS 071A 02-02" ↔ "DC09 071A 02-02"), cần nhìn ảnh; tờ đọc "DCOS 071A 
+ô	p613	trang	engine	DC09 071A 02-03	DC09 071A 02-03	ký tự sau DC và đầu nhóm: 0/O cùng nét (đọc là 0)	DC09 071A 02-03	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("DCOS 071A 02-03" ↔ "DC09 071A 02-03"), cần nhìn ảnh; tờ đọc "DCOS 071A 
+ô	p618	lan	engine	4M06G20/6	4M06G20/6	ký tự sau M: 0/O cùng nét (đọc là 0)	4M06G20/6	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "4M0BG20/6" chỉ khác web "4M06G20/6" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như ch
+ô	p619	lan	engine	4M06G25/6	4M06G25/6	ký tự sau M: 0/O cùng nét (đọc là 0)	4M06G25/6	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "4M0BG25/6" chỉ khác web "4M06G25/6" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như ch
+ô	p621	lan	engine	4M06G41/6	4M06G41/6	ký tự sau M: 0/O cùng nét (đọc là 0)	4M06G41/6	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "4M0BG41/6" chỉ khác web "4M06G41/6" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như ch
+ô	p623	trang	engine	4M06G55/6	4M06G55/6	ký tự sau M: 0/O cùng nét (đọc là 0)	4M06G55/6	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("4MOBG55/6" ↔ "4M06G55/6"), cần nhìn ảnh; tờ đọc "4MOBG55/6", trang "4M0
+ô	p627	lan	engine	6M11G135/6	6M11G135/6		6M11G135/6	nhận, = web	nạp n1452
+ô	p638	lan	engine	6M33G575/6	6M33G575/6		6M33G575/6	nhận, = web	nạp n1453
+ô	p639	lan	engine	6M33G575/6	6M33G575/6		6M33G575/6	nhận, = web	nạp n1454
+ô	p640	lan	engine	6M33G633/6	6M33G633/6		6M33G633/6	nhận, = web	nạp n1455
+ô	p641	lan	engine	6M33G660/6	6M33G660/6		6M33G660/6	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "BM33G660/6" chỉ khác web "6M33G660/6" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như 
+ô	p643	trang	engine	12M26G900/6	12M26G900/6		12M26G900/6	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("12M26GS00/6" ↔ "12M26G900/6"), cần nhìn ảnh; tờ đọc "12M26GS00/6", tran
+ô	p714	lan	engine	3TNV82A-GGE	3TNV82A-GGE		3TNV82A-GGE	nhận, = web	nạp n1457
+ô	p72	lan	engine	QSK60-G3	QSK60-G3		QSK60-G3	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "QSKB0-G3" chỉ khác web "QSK60-G3" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa
+ô	p731	trang	engine	3TNV80F-NGGE	3TNV80F-NGGE	ký tự trước F: 0/O cùng nét (đọc là 0)	3TNV80F-NGGE	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("3TNVBOF-NGGE" ↔ "3TNV80F-NGGE"), cần nhìn ảnh; tờ đọc "3TNVBOF-NGGE", t
+ô	p75	lan	engine	QSK60-G8	QSK60-G8		QSK60-G8	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "QSKB0-G8" chỉ khác web "QSK60-G8" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa
+ô	p750	hoa	engine	16V4000G14S	16V4000G14S		16V4000G14S	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (không đủ phiếu: "16v4000G14S" "16V4000G14S"; tờ đọc "", trang "16V4000G14S")
+ô	p76	lan	engine	QSK60-G21	QSK60-G21		QSK60-G21	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "QSKB0-G21" chỉ khác web "QSK60-G21" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như ch
+ô	p763	model	engine	JE493DBE-01	JE493DBE-01	ký tự sau gạch: 0/O cùng nét (đọc là 0)	JE493DBE-01	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không đọc được model (không đủ phiếu: "KPX-130P" "KPX-I30P"; nhận tờ vì công suất + Hz + tiêu hao 100 % 7.7 L/h khớp 
+ô	p773	trang	engine	4Z2.3-G12	4Z2.3-G12		4Z2.3-G12	nhận, = web	nạp n1458
+ô	p774	trang	engine	4Z2.7-G12	4Z2.7-G12		4Z2.7-G12	nhận, = web	nạp n1459
+ô	p776	trang	engine	4Z3.2-G12	4Z3.2-G12		4Z3.2-G12	nhận, = web	nạp n1460
+ô	p784	lan	engine	6HTAA6.5-G21	6HTAA6.5-G21		6HTAA6.5-G21	nhận, = web	nạp n1461
+ô	p785	lan	engine	6HTAA6.5-G22	6HTAA6.5-G22		6HTAA6.5-G22	nhận, = web	nạp n1462
+ô	p786	model	engine	6HTAA6.5-G23	6HTAA6.5-G23		6HTAA6.5-G23	nhận, = web	nạp n1463
+ô	p788	model	engine	6DTAA8.9-G21	6DTAA8.9-G21		6DTAA8.9-G21	nhận, = web	nạp n1464
+ô	p791	lan	engine	6ETAA11.8-G21	6ETAA11.8-G21		6ETAA11.8-G21	nhận, = web	nạp n1465
+ô	p792	lan	engine	6ETAA11.8-G21	6ETAA11.8-G21		6ETAA11.8-G21	nhận, = web	nạp n1466
+ô	p793	lan	engine	6ETAA11.8-G31	6ETAA11.8-G31		6ETAA11.8-G31	nhận, = web	nạp n1467
+ô	p794	lan	engine	6ETAA12.8-G32	6ETAA12.8-G32		6ETAA12.8-G32	nhận, = web	nạp n1468
+ô	p795	lan	engine	6ETAA12.8-G32	6ETAA12.8-G32		6ETAA12.8-G32	nhận, = web	nạp n1469
+ô	p796	lan	engine	6KTAA25-G35.1	6KTAA25-G35.1		6KTAA25-G35.1	nhận, = web	nạp n1470
+ô	p797	lan	engine	6KTAA25-G34.1	6KTAA25-G34.1		6KTAA25-G34.1	nhận, = web	nạp n1471
+ô	p798	lan	engine	6KTAA25-G33.1	6KTAA25-G33.1		6KTAA25-G33.1	nhận, = web	nạp n1472
+ô	p799	lan	engine	6KTAA25-G321	6KTAA25-G321		6KTAA25-G32.1	nhận, ≠ web	không nạp: tờ không có mã động cơ đã nhận (mã đọc "BKTAA25-G321" chỉ khác web "6KTAA25-G32.1" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi
+ô	p800	lan	engine	6KTAA25-G31.1	6KTAA25-G31.1		6KTAA25-G31.1	nhận, = web	nạp n1473
+ô	p806	trang	engine	KDI 2504TCR	KHONG_RO	đọc được "KDI 2504TCR"; chữ thứ 3 là thanh đứng trơn, không phân biệt I hoa / l thường	KDI1903TCR	không nhận: hai người đọc khác / không rõ	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("KDI 2504TCR" ↔ "KDI1903TCR"), cần nhìn ảnh; tờ đọc "KDI 2504TCR", trang
+ô	p820	lan	engine	CA6DF2D-16D	CA6DF2D-16D		CA6DF2D-16D	nhận, = web	nạp n1474
+ô	p821	lan	engine	CA6DF2-18D	CA6DF2-18D		CA6DF2-18D	nhận, = web	nạp n1475
+ô	p822	lan	engine	CA6DF2-21D	CA6DF2-21D		CA6DF2-21D	nhận, = web	nạp n1476
+ô	p823	lan	engine	CA6DF2-21D	CA6DF2-21D		CA6DF2-21D	nhận, = web	nạp n1477
+ô	p825	lan	engine	CA6DL2-32D	CA6DL2-32D		CA6DL2-32D	nhận, = web	nạp n1478
+ô	p826	lan	engine	CA6DM2J-42D	CA6DM2J-42D		CA6DM2J-42D	nhận, = web	nạp n1479
+ô	p827	lan	engine	CA6DM2J-42D	CA6DM2J-42D		CA6DM2J-42D	nhận, = web	nạp n1480
+ô	p828	lan	engine	CA6DM3J-49D	CA6DM3J-49D		CA6DM3J-49D	nhận, = web	nạp n1481
+ô	p843	trang	engine	BF6M1015C-LA G1B	BF6M1015C-LA G1B		BF6M1015C-LA G1B	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("BFEM1015C-LA G1B" ↔ "BF6M1015C-LA G1B"), cần nhìn ảnh; tờ đọc "BFEM1015
+ô	p844	trang	engine	BF6M1015C-LA G2B	BF6M1015C-LA G2B		BF6M1015C-LA G2B	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("BFEM1015C-LA G2B" ↔ "BF6M1015C-LA G2B"), cần nhìn ảnh; tờ đọc "BFEM1015
+ô	p971	trang	engine	DC09 071A 02-04	DC09 071A 02-04	ký tự sau DC và đầu nhóm: 0/O cùng nét (đọc là 0)	DC09 071A 02-04	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("DCOS 071A 02-04" ↔ "DC09 071A 02-04"), cần nhìn ảnh; tờ đọc "DCOS 071A 
+ô	p972	trang	engine	DC09 072A 02-14	DC09 072A 02-14	ký tự sau DC và đầu nhóm: 0/O cùng nét (đọc là 0)	DC09 072A 02-14	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("DCOS 072A 02-14" ↔ "DC09 072A 02-14"), cần nhìn ảnh; tờ đọc "DCOS 072A 
+ô	p99	lan	engine	1506A-E88TAG2	1506A-E88TAG2		1506A-E88TAG2	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không có mã động cơ đã nhận (mã đọc "1506AEBBTAG2" chỉ khác web "1506A-E88TAG2" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi
+ô	p997	trang	engine	P086TI	KHONG_RO	đọc được "P086TI"; ký tự sau P: 0/O cùng nét; ký tự cuối thanh đứng trơn, không phân biệt I hoa / l thường	P086TI	không nhận: hai người đọc khác / không rõ	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("POBETI" ↔ "P086TI"), cần nhìn ảnh; tờ đọc "POBETI", trang "P086TI")
+ô	p998	trang	engine	P086TI	KHONG_RO	đọc được "P086TI"; ký tự sau P: 0/O cùng nét; ký tự cuối thanh đứng trơn, không phân biệt I hoa / l thường	P086TI	không nhận: hai người đọc khác / không rõ	không nạp: tờ không có mã động cơ đã nhận (khác trang web ("POBETI" ↔ "P086TI"), cần nhìn ảnh; tờ đọc "POBETI", trang "P086TI")
+ô	p1007	model	model	KHONG_RO	KPX-H625P	ảnh hơi mờ nhưng đọc được	KPX-H625P	không nhận: hai người đọc khác / không rõ	không nạp: tờ không đọc được model (không đủ phiếu: "KPX-HE25P" "KPX-H625P"; nhận tờ vì công suất + Hz + mã động cơ "DP180LA" + tiê
+ô	p1046	model	model	KP-YC63P	KP-YC63P		KP-YC63P	nhận, = web	nạp n1483
+ô	p1047	model	model	KP-YC63P	KP-YC63P		KP-YC63P	nhận, = web	nạp n1484
+ô	p1087	model	model	KP-YC688P	KP-YC688P		KP-YC688P	nhận, = web	không nạp: tờ không có mã động cơ đã nhận (không đủ phiếu: "YCBTDI00-D31" "YCB6TDI00D31" "YCETDS00D31" "YCBTDS00-D31" "YCETD900-D31
+ô	p1134	model	model	KPX-YC688P	KPX-YC688P		KPX-YC688P	nhận, = web	không nạp: tờ không có mã động cơ đã nhận (không đủ phiếu: "YCBTD940-D32" "YC6TDY40-D32" "YCBTD940-032" "YCBTDY40-D32" "YC6TD940-D3
+ô	p122	model	model	KP-V85P	KP-V85P		KP-V85P	nhận, = web	nạp n1401
+ô	p128	hoa	model	KP-V250P	KP-V250P		KP-V250P	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không đọc được model (không đủ phiếu: "KP-V250P" "KP-v250P"; nhận tờ vì công suất + Hz + mã động cơ "TAD734GE" + tiêu
+ô	p158	model	model	KP-SN600P	KP-SN600P		KP-SN600P	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không đọc được model (không đủ phiếu: "KP-SNGOOP" "KP-SN600P" "KP-SNG0OP" "KP-SN60OP"; nhận tờ vì công suất + Hz + mã
+ô	p159	model	model	KP-SN625P	KP-SN625P		KP-SN625P	nhận, = web	nạp n1402
+ô	p260	model	model	KP-Y9P	KP-Y9P		KP-Y9P	nhận, = web	nạp n1403
+ô	p284	model	model	KP-M500S	KP-M500S	ảnh hơi mờ hơn các ô khác; ký tự cuối đọc là S (đỉnh tròn, khác số 5 đỉnh phẳng)	KP-M500S	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không đọc được model (không đủ phiếu: "KP-M500S" "KP-MS00S"; nhận tờ vì công suất + Hz + mã động cơ "10V 1600 G70F" k
+ô	p309	model	model	KHONG_RO	KP-I20P	chữ I có chân (không phải 1 / l)	KP-I20P	không nhận: hai người đọc khác / không rõ	không nạp: tờ không đọc được model (chữ I / 1 dễ lẫn: tờ đọc "KP-120P", trang "KP-I20P"; nhận tờ vì công suất + Hz + mã động cơ "JE
+ô	p311	model	model	KHONG_RO	KP-I30P	chữ I có chân	KP-I30P	không nhận: hai người đọc khác / không rõ	không nạp: tờ không đọc được model (chữ I / 1 dễ lẫn: tờ đọc "KP-130P", trang "KP-I30P"; nhận tờ vì công suất + Hz + mã động cơ "JE
+ô	p312	model	model	KHONG_RO	KP-I40P	chữ I có chân	KP-I40P	không nhận: hai người đọc khác / không rõ	không nạp: tờ không đọc được model (chữ I / 1 dễ lẫn: tờ đọc "KP-140P", trang "KP-I40P"; nhận tờ vì công suất + Hz + mã động cơ "JE
+ô	p337	model	model	KP-S25P	KP-S25P		KP-S25P	nhận, = web	không nạp: tờ không có mã động cơ đã nhận (không đủ phiếu: "473.0611" "473.0G11" "4Z3.0G11"; tờ đọc "", trang "4Z3.0-G11")
+ô	p339	model	model	KP-S28P	KP-S28P		KP-S28P	nhận, = web	không nạp: tờ không có mã động cơ đã nhận (không đủ phiếu: "473.0611" "473.0G11" "4Z3.0G11"; tờ đọc "", trang "4Z3.0-G11")
+ô	p354	model	model	KP-S112P	KP-S112P		KP-S112P	nhận, = web	nạp n1414
+ô	p355	model	model	KP-S125P	KP-S125P		KP-S125P	nhận, = web	nạp n1415
+ô	p358	model	model	KP-S175P	KP-S175P		KP-S175P	nhận, = web	nạp n1418
+ô	p360	model	model	KP-S225P	KP-S225P		KP-S225P	nhận, = web	nạp n1419
+ô	p384	model	model	KP-S1000P	KP-S1000P		KP-S1000P	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không đọc được model (không đủ phiếu: "KP-S1000P" "KP-51000P"; nhận tờ vì công suất + Hz + mã động cơ "BWTAA35-G31" +
+ô	p460	model	model	KP-B900P	KP-B900P		KP-B900P	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không đọc được model (không đủ phiếu: "KP-B90OOP" "KP-B900P" "KP-BS0OOP" "KP-BS0OP"; nhận tờ vì công suất + Hz + mã đ
+ô	p493	model	model	KP-H688P	KP-H688P		KP-H688P	nhận, = web	nạp n1442
+ô	p563	model	model	KPX-P90P	KPX-P90P		KPX-P90P	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không đọc được model (không đủ phiếu: "KPX-PS0P" "KPX-P90P" "KPX-PO0P" "KPX-POOP" "KPX-PSOP"; nhận tờ vì công suất + 
+ô	p624	model	model	KPX-B90P	KPX-B90P		KPX-B90P	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không đọc được model (không đủ phiếu: "KPX-B9OP" "KPX-BSOP" "KPX-B90P" "KPX-BOOP"; nhận tờ vì công suất + Hz + mã độn
+ô	p665	model	model	KPX-W84P	KPX-W84P		KPX-W84P	nhận, = web	nạp n1456
+ô	p763	model	model	KHONG_RO	KPX-I30P	chữ I có chân	KPX-I30P	không nhận: hai người đọc khác / không rõ	không nạp: tờ không đọc được model (không đủ phiếu: "KPX-130P" "KPX-I30P"; nhận tờ vì công suất + Hz + tiêu hao 100 % 7.7 L/h khớp 
+ô	p786	model	model	KPX-S188P	KPX-S188P		KPX-S188P	nhận, = web	nạp n1463
+ô	p788	model	model	KPX-S214P	KPX-S214P		KPX-S214P	nhận, = web	nạp n1464
+ô	p807	model	model	KPX-KL60P	KPX-KL60P		KPX-KL60P	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không đọc được model (không đủ phiếu: "KPX-KL60OP" "KPX-KL6OP" "KPX-KLEOP" "KPX-KLE6OP"; nhận tờ vì công suất + Hz + 
+ô	p864	model	model	KP-B80P	KP-B80P		KP-B80P	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không đọc được model (không đủ phiếu: "KP-BSOP" "KP-BS8OP" "KP-B8OP"; nhận tờ vì công suất + Hz + mã động cơ "4M10G88
+ô	p90	model	model	KP-P45P	KP-P45P		KP-P45P	nhận, = web	nạp n1400
+ô	p906	model	model	KP-SN600P	KP-SN600P		KP-SN600P	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không đọc được model (không đủ phiếu: "KP-SNGOOP" "KP-SN600P" "KP-SNG0OP" "KP-SN60OP"; nhận tờ vì công suất + Hz + mã
+ô	p907	model	model	KP-SN600P	KP-SN600P		KP-SN600P	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không đọc được model (không đủ phiếu: "KP-SNGOOP" "KP-SN600P" "KP-SNG0OP" "KP-SN60OP"; nhận tờ vì công suất + Hz + mã
+ô	p91	model	model	KP-P60P	KP-P60P		KP-P60P	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không đọc được model (không đủ phiếu: "KP-P6OP" "KP-PEOP" "KP-P60P" "KP-PG6OP"; nhận tờ vì công suất + Hz + mã động c
+ô	p986	model	model	KPX-SN600P	KPX-SN600P		KPX-SN600P	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không đọc được model (không đủ phiếu: "KPX-SNG60OP" "KPX-SN600OP" "KPX-SN60O0P" "KPX-SNGOOP"; nhận tờ vì công suất + 
+ô	p987	model	model	KPX-SN600P	KPX-SN600P		KPX-SN600P	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không đọc được model (không đủ phiếu: "KPX-SNG60OP" "KPX-SN600OP" "KPX-SN60O0P" "KPX-SNGOOP"; nhận tờ vì công suất + 
+ô	p988	model	model	KPX-SN600P	KPX-SN600P		KPX-SN600P	0/O cùng nét: chờ quyết (= web)	không nạp: tờ không đọc được model (không đủ phiếu: "KPX-SNG60OP" "KPX-SN600OP" "KPX-SN60O0P" "KPX-SNGOOP"; nhận tờ vì công suất + 
+ô tờ bị bỏ (a)	p1011	skip	bore	128*142	128*142	phía trên ô có dòng chữ khác bị cắt (không thuộc ô giá trị)		tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p1043	skip	bore	102*118mm	102*118mm			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p1120	skip	bore	108*125mm	108*125mm			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p237	skip	bore	150×185 mm	150×185 mm	dấu nhân × (cao 12px, thấp hơn chữ m 14px) — khác chữ x thường ở ô 6		tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p241	skip	bore	150×185 mm	150×185 mm	dấu nhân × (như ô 3)		tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p347	skip	bore	105× 115mm	105× 115mm	dấu nhân × (thấp hơn m); cách sau ×, không cách trước		tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p535	skip	bore	159 x 159 mm	159 × 159 mm	dấu nhân × (thấp hơn m), có dấu cách hai bên		tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p651	skip	bore	150 x 185 mm	150 x 185 mm	chữ x thường (cao bằng chữ m), có dấu cách hai bên		tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p1011	skip	compr	14.6:1	14.6:1			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p1043	skip	compr	17.5:1	17.5:1			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p1120	skip	compr	17.5:1	17.5:1			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p237	skip	compr	15:1	15:1			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p241	skip	compr	15:1	15:1			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p347	skip	compr	18:01	18:01			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p535	skip	compr	14.5:1	14.5:1			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p651	skip	compr	15 : 1	15 : 1	có dấu cách hai bên dấu hai chấm		tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p1011	skip	cyl	12	12			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p1043	skip	cyl	4	4			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p1120	skip	cyl	6	6			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p237	skip	cyl	16	16			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p241	skip	cyl	20	20			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p347	skip	cyl	4	4			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p535	skip	cyl	12	12			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p651	skip	cyl	16	16			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p1011	skip	disp	21.927 L	21.927 L			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p1043	skip	disp	3.86L	3.86L	không có dấu cách trước L (khe 4px so với ~13px ở các ô khác)		tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p1120	skip	disp	6.87 L	6.87 L			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p237	skip	disp	52.3 L	52.3 L			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p241	skip	disp	65.4 L	65.4 L			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p347	skip	disp	4.1 L	4.1 L			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p535	skip	disp	38 L	38 L			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p651	skip	disp	52.3 L	52.3 L			tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p1011	skip	power	PRP 690/862.5 | ESP 760/950	760/950	ô cột c2 = cột ESP (đơn vị kW/kVA); cả ô PRP=690/862.5, ESP=760/950		tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p1043	skip	power	PRP 32/40 | ESP 35.2/44	35.2/44	ô cột c2 = cột ESP (đơn vị kW/kVA); cả ô PRP=32/40, ESP=35.2/44		tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p1120	skip	power	PRP 120/150 | ESP 132/165	132/165	ô cột c2 = cột ESP (đơn vị kW/kVA); cả ô PRP=120/150, ESP=132/165		tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p237	skip	power	PRP 1240/1550 | ESP 1400/1750	1400/1750	ô cột c2 = cột ESP (đơn vị kW/kVA); cả ô PRP=1240/1550, ESP=1400/1750		tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p241	skip	power	PRP 1600/2000 | ESP 1800/2250	1800/2250	ô cột c2 = cột ESP (đơn vị kW/kVA); cả ô PRP=1600/2000, ESP=1800/2250		tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p347	skip	power	PRP 50.4/63 | ESP 56/70	56/70	ô cột c2 = cột ESP (đơn vị kW/kVA); cả ô PRP=50.4/63, ESP=56/70		tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p535	skip	power	PRP 750/938 | ESP 750/938	750/938	ô cột c2 = cột ESP (đơn vị kW/kVA); cả ô PRP=750/938, ESP=750/938		tờ in đúng như OCR	
+ô tờ bị bỏ (a)	p651	skip	power	PRP 1760/ 2200 | ESP 2000/ 2500	2000/2500	ô cột c2 = cột ESP (đơn vị kW/kVA); cả ô PRP=1760/2200, ESP=2000/2500; giá trị in xuống dòng sau dấu		tờ in đúng như OCR	

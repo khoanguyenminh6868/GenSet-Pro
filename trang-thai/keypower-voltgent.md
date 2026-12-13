@@ -1,6 +1,6 @@
-- 2026-12-13 11:35Z — PHẦN 1 XONG: PR nháp #1636 `gop/keypower-voltgent`, SHA cuối **2faa94a3** (Khoa gộp main 0d72ecc5 gồm #1634 #1640 lúc 11:41Z; bản ghi y hệt 01deedd3; CI xanh: suppliers, web, server, spec-diff). Không merge.
-- Nội dung: main + #1618 + #1621 (2 NCC y hệt bản đã soát, so từng bản ghi) + (a) KP_SPEC_SKIP 10 ô + (b) hình học xi lanh xét unitCell (n1558 + thêm landtop-fuzhou n1037) + (c) CUT_JOIN n1130 / n1230.
-- Top 30 (a)–(c) ↔ gộp trơn: 1.126 / 1.129 lượt y hệt, 3 lượt đổi tập top; all −68 dòng (DP222CA / YC6B210LD20 / YC4D60D25 trở lại bị loại như trước #1621), +18 (4F24TIG11), 0 đổi điểm.
-- Báo cáo: nghiem-thu/keypower-voltgent.md (+ .tsv).
-- Câu chờ Khoa: (1) giữ (b) cho landtop n1037 — đề xuất giữ; (2) KP_SPEC_SKIP chờ kết quả soát ảnh.
-- PHẦN 2 đang làm: soát mắt ảnh xong (2 người đọc), PR riêng sắp mở.
+- 2026-12-13 12:35Z — CẢ HAI PHẦN XONG.
+- Phần 1: #1636 (`gop/keypower-voltgent`, SHA cuối 2faa94a3, CI xanh) — Khoa đã MERGE 12:06Z (main e091b79f). Báo cáo nghiem-thu/keypower-voltgent.md.
+- Phần 2: PR nháp **#1644** `data/keypower-soat-mat` (gộp main d30303d0): soát mắt ảnh 204 tờ + 8 tờ KP_SPEC_SKIP, không gọi OCR; hai người đọc trùng 236 / 246 ô; +101 tờ nạp (n1390–1490), 0 bản ghi cũ đổi. CI: xem PR. Top 30 chưa đo (chờ điều phối).
+- Báo cáo phần 2: nghiem-thu/keypower-soat-mat.md (+ .tsv).
+- Câu chờ Khoa: (1) nhận ô 0/O (kiểu chữ in cùng nét) khi hai người trùng + = trang → thêm 85 tờ (đề xuất có); (2) giữ KP_SPEC_SKIP (ảnh xác nhận tờ in vậy); (3) landtop n1037 (b) đề xuất giữ; (4) 7 tờ in động cơ khác trang → câu 8, việc riêng.
+- Chờ xoá tay: nhánh tmp/keypower-crops-power-49104356111-1, -49104357655-1.
