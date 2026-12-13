@@ -5,7 +5,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { sheetLines, decide, webRow } from "./ocr-sheet-load.mjs";
+import { sheetLines, decide, webRow, applyEye } from "./ocr-sheet-load.mjs";
 const here = path.dirname(fileURLToPath(import.meta.url));
 const C = globalThis.GenbidCatalog;
 
@@ -73,4 +73,26 @@ test("dữ liệu: mỗi tờ OCR một bảng, mọi dòng bảng có trong t�
   const recs = C.fromSupplier(s).filter((r) => C.isSheetNo(r.n));
   assert.equal(recs.length, sheets.length);
   assert.ok(recs.every((r) => r.kind === "engine" && r.sheetParts && r.freq));
+});
+
+test("soát mắt (ocr-eye-keypower.json): chỉ điền ô cổng để trống, chỉ model / engine; ô đã nhận không đổi", () => {
+  const s = sheet({ model: ["KP-C25P"], hz: ["50"] }, { drop: { engine: "không đủ phiếu" } });
+  assert.deepEqual(applyEye(s, [{ id: "p1", field: "engine", value: "4B3.9-G1" }, { id: "p1", field: "model", value: "KP-C99P" }]), ["engine"]);
+  assert.equal(s.judge.keep.model[0], "KP-C25P");
+  assert.equal(decide(s, web).ok, true);
+  assert.deepEqual(applyEye(s, undefined), []);
+});
+
+test("dữ liệu soát mắt: mỗi ô có hai người đọc trùng từng ký tự, không có 0 / O; tờ nạp nhờ ô soát mắt ghi rõ trong tệp nguồn, số n sau 1389", () => {
+  const eye = JSON.parse(fs.readFileSync(path.join(here, "ocr-eye-keypower.json"), "utf8"));
+  assert.ok(eye.cells.length > 0);
+  for (const e of eye.cells) {
+    assert.equal(e.reader1, e.value); assert.equal(e.reader2, e.value);
+    assert.ok(!/[0O]/.test(e.value), `${e.id}: ${e.value}`);
+    assert.match(e.crop, new RegExp(`^${e.field}-c1-p\\d+-x\\d+-y\\d+\\.png$`));
+  }
+  const s = JSON.parse(fs.readFileSync(path.join(here, "cn", "keypower.json"), "utf8"));
+  const eyed = s.sources.filter((x) => C.isSheetNo(x.n) && /SOÁT MẮT/.test(fs.readFileSync(path.join(here, x.file), "utf8")));
+  assert.equal(eyed.length, 101);
+  assert.ok(eyed.every((x) => x.n >= 1390 && x.n <= 1490));
 });
