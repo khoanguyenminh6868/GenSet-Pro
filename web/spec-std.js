@@ -304,12 +304,21 @@
   // (comprReqOf của suppliers/config-bot.mjs). Số nguồn bằng ngưỡng đến độ làm tròn (roundCompat) là ĐÚNG ngưỡng: đạt với ≥ / ≤ /
   // khoảng, chưa rõ với > / < (số làm tròn có thể che phần lẻ). true = thoả, false = không thoả, null = không so được.
   const comprSame = (a, b) => a === b || roundCompat(a, b);
+  // Số nguồn ít chữ số thập phân hơn ngưỡng mà ngưỡng nằm trong khoảng làm tròn của số đó (doc-nen-xuat-xu, soát #1627 câu 3,
+  // 13/12/2026): "17" là một số trong [16,5; 17,5), có thể là 17,4 nên ≥ 17,3 / > 16,3 với "16" / ≤ 18,5 với "19" là CHƯA RÕ, không
+  // phải không đạt. `side` "lo": ngưỡng dưới (≥ / >, đầu dưới khoảng) thoả được khi t < x + h; "hi": ngưỡng trên khi x − h ≤ t (< : x − h < t).
+  // Chỉ đổi phán "không thoả"; phần coi là đạt (comprSame, luật làm tròn 20/11) giữ nguyên. Số trơ (exact) giữ luật 20/11 (17 ↔ 17,3 khác).
+  const comprMaybe = (x, t, side, strict) => {
+    if (decsOf(x) >= decsOf(t)) return false;
+    const h = 0.5 / 10 ** decsOf(x), e = 1e-9;
+    return side === "lo" ? x < t && t < x + h - e : x > t && (strict ? x - h < t - e : x - h <= t + e);
+  };
   function comprFit(x, req) {
     if (x == null || !req) return null;
     if (req.kind === "exact") return comprSame(x, req.x);
-    if (req.kind === "min") return comprSame(x, req.lo) ? (req.strict ? null : true) : x > req.lo;
-    if (req.kind === "max") return comprSame(x, req.hi) ? (req.strict ? null : true) : x < req.hi;
-    if (req.kind === "band") return comprSame(x, req.lo) || comprSame(x, req.hi) || (x > req.lo && x < req.hi);
+    if (req.kind === "min") return comprSame(x, req.lo) ? (req.strict ? null : true) : x > req.lo ? true : comprMaybe(x, req.lo, "lo") ? null : false;
+    if (req.kind === "max") return comprSame(x, req.hi) ? (req.strict ? null : true) : x < req.hi ? true : comprMaybe(x, req.hi, "hi", req.strict) ? null : false;
+    if (req.kind === "band") return comprSame(x, req.lo) || comprSame(x, req.hi) || (x > req.lo && x < req.hi) ? true : comprMaybe(x, req.lo, "lo") || comprMaybe(x, req.hi, "hi") ? null : false;
     return null;
   }
   // Mọi số nguồn của động cơ (`xs`, null = nguồn ghi mà không đọc được số): "not_met" khi MỌI số ngoài yêu cầu, "met" khi mọi số
