@@ -1,0 +1,62 @@
+1. Main technical specification of natural gas gensets
+
+Model of generating sets 200GF             Rated power factor                           0.8
+                                                                                        ≥70%
+Model of engine     T12                    CH4 Requirement                              ≤15ppm
+                                                                                        ≥7kpa
+Rated power KVA     250                    H2S Requirement                              0.29～0.35Nm3/kw.h
+                                                                                        3 phases 4 lines
+Rated speed r/min. 1500                    Gas pressure                                 Electronic control
+                                                                                        2500
+Rated voltage V     400/230                Gas consumption
+                                                                                        2800×1200×1700
+Rated frequency Hz  50                     Supply method
+
+Excitation method   brushless              Speed modulate method
+
+Starting method     24V DC starter Net weight kg
+
+Cooling method      Closed cooling         Overall dimension             L×B×
+                                           H(mm)
+
+2. Main electrical performance data                                                     ±2.5%
+
+                                         Stable regulating rate
+
+Voltage             Instantaneous regulating rate                                       ≤±20%
+                    Recovery time                                                       ≤2s
+
+                    Fluctuation                                                         ≤1%
+
+                    Stable regulating rate                                              0～5%
+
+Frequency           Instantaneous regulating rate                                       ≤±10%
+                    Recovery time                                                       7s
+
+                    Fluctuation                                                         ≤1%
+
+3. Main technical data of engine
+
+Type                Four stroke, water cooled, turbocharged and spark plug ignition
+
+Rated power/speed   220KW/1500rpm                                Bore                   126mm
+
+Model of control system ECONTROL                                 Stroke                 155mm
+
+Net weight          950kg                                        Total displacement     12L
+
+Specific           heat                                          Compression ratio      12:1
+consumption                 ≤11000KJ/KW.h
+Specific
+consumption        oil                                           Direction of rotation  Counter-Clockwise
+                          ≤1.6g/KW.h                             (facing to end)
+H2O
+                    no liquid state water                        Lubricating method     Pressure and splash
+                    vapour in natural gas                                               lubrication
+
+4. Supply scope
+
+Natural gas engine/ alternator/ common base/ fan and radiator/ control panel/ automatic
+synchronous model/ exhaust pipe and exhaust silencer/ spare parts/ special tools/ battery
+charger/ battery/ export wooden case/ document/ Commodity inspection.
+
