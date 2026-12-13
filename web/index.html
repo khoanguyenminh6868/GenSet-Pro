@@ -4880,7 +4880,7 @@ function gsWarmRow(r) {
   gsSync();
   // Kho đủ: đọc chung một lượt mọi doc chi tiết cần (doc tổ máy của model + bộ phận + mọi khoá có thể là doc BĐK).
   if (gsCache.at) {
-    const ctl = r.controllers.flatMap((c) => (c.models || []).flatMap((m) => window.GenbidSpecStd.ctlDocCandidates(m.key, gsCtlKeys()).map((k) => `controller:${k}`)));
+    const ctl = r.controllers.flatMap((c) => (c.models || []).flatMap((m) => window.GenbidToMay.ctlCands(m, gsCtlKeys()).map((k) => `controller:${k}`)));
     const ids = [...new Set([`genset:${r.sid}|${r.key}`, ...gsPartsOf(r).map((p) => `${p.part}:${p.key}`), ...ctl])].filter((id) => !gsMem.has(id));
     if (ids.length) {
       const all = gsStore.getMany(ids).then((x) => x, () => undefined);
@@ -4890,7 +4890,7 @@ function gsWarmRow(r) {
   gsStdOf(r);
   for (const p of gsPartsOf(r)) gsPartStdOf(p.part, p.key, r.id);
   const keys = gsCtlKeys();
-  for (const c of r.controllers) for (const m of c.models || []) for (const k of window.GenbidSpecStd.ctlDocCandidates(m.key, keys)) gsPartStdOf("controller", k, r.id);
+  for (const c of r.controllers) for (const m of c.models || []) for (const k of window.GenbidToMay.ctlCands(m, keys)) gsPartStdOf("controller", k, r.id); // cùng khoá với gsCtlModelHtml
 }
 // Bản chuẩn của model dùng được không: dấu khớp NCC của model + mã đọc, không đang đăng. { ok } | { why: câu }.
 function gsStdCheck(x, r) {
