@@ -79,6 +79,9 @@ NAMING["wintpower"] = (file) => ({ group: file, variant: "", byText: true, fits:
 NAMING["fdk-energy"] = (file) => { const b = byFile(file); return { ...b, fits: (g) => b.fits(String(g).replace(/^FDK-/, "")) }; };
 NAMING["westinpower"] = byFile; // PDF đợt 1a (tiếp): "TP2500T.pdf", "TP1100(127 220V)/TP1100LS.pdf" name the set
 NAMING["pauway-tianjin"] = byFile;
+// PDF đợt 1a (đọc lại longkai-power): "LG55SC-aidlo….pdf", "LG1000C+2-aidlr….pdf", "LG120CQSB无参数资料.xls2-….pdf",
+// "LG100WP-60HZ-….pdf" begin with the set the sheet prints.
+NAMING["longkai-power"] = byFile;
 // PDF đợt 2: long-gen "CATALOGUE-GENSET-LGFS-187.pdf" names the set (byFile); mecca "MC110YT+Generator+Set+Technical+Data-….pdf" too.
 // uleengen names a power and an engine make ("100KVA-Cummins-diesel-generator-specification.pdf"), never the set: the sheet's own
 // text names it (the reader's "| GENERATOR | UC100GFS"). `fits` gets the set and the engine only: it checks the file name's shape;
@@ -101,10 +104,30 @@ NAMING["powerzoo"] = (file) => {
     return !/\d/.test(rest) || rest === az(engine || "");
   } };
 };
+// PDF đợt 4: mpmc-powertech "MCL1000S1OSSCKTA38G5LY404EDSE4520.pdf", "MC1150(S)-2(QSK38-G5) specification.pdf": the name's
+// letters and digits begin with the set's ("MCL1000(S)-1" → MCL1000S1).
+NAMING["mpmc-powertech"] = byFile;
+// gfe-power "500kVA_GFE550CSC_Tech_Data_Sheet.pdf", "18kVA_GFE20BSC-1.pdf": one "_" word of the name is the set the sheet prints.
+NAMING["gfe-power"] = (file) => ({ group: file, variant: "", byText: true,
+  fits: (g) => { const n = file.replace(/\.pdf$/i, "").toUpperCase(), G = String(g).toUpperCase(); return n.split("_").some((w) => w === G) || n.startsWith(G + "-GFE-") || n.startsWith(G + "_"); } });
 // winco (`multi`: one sheet, several sets; điều phối 13/12/2026 "nạp cả model chưa có trên web"): the file name "SP-258_DR100F4.pdf" must name
 // one of the sets the sheet prints, by their letters and figures ("DR100"); a name of a size only ("SP-203_30PTOC4.pdf") likewise.
 // Not checked against the sheet's whole name: SP-260_DR600F4.pdf prints DR600V4 (the Volvo set), the printed name is kept.
 NAMING["winco"] = (file) => ({ group: file, variant: "", byText: true, fits: (g) => g.split(", ").some((x) => compact(file).includes(compact(x.match(/^(?:\d+[A-Z]+|[A-Z]+\d+)/)[0]))) });
+// PDF đợt 4b: biao-xiamen names its sheets by upload time or a number ("20260122144157_94417.pdf", "12.pdf"), never the set: the
+// sheet's own text names it.
+NAMING["biao-xiamen"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^\d+(_\d+)?\.pdf$/i.test(file) });
+// genlitec names a power, a make and an engine ("50hz-120kw-cummins-6btaa5-9-g2-diesel-generator-30-file-1.pdf"), never the set;
+// the engine of the name is not always the sheet's (that sheet prints 6BTAA5.9-G12 on both pages): the sheet's text decides.
+NAMING["genlitec"] = (file) => ({ group: file, variant: "", byText: true, fits: () => true });
+// younes-bros names a make, an engine and a power ("ListerPetter-LP443G3-83KVA.pdf"), or nothing of the set
+// ("Specification Sheet…"): the sheet's own head line "YBLP 83 – LP443G3" decides.
+NAMING["younes-bros"] = (file) => ({ group: file, variant: "", byText: true, fits: () => true });
+// PDF đợt 4b: genesal-energy "GEN110FC_50Hz_NEF45-TM2A_ECP-34-2S4A.pdf", "GEN14-5KC_60Hz_…" (the canopied name): its letters and
+// figures are the set the sheet prints first ("GEN110F", "GEN14,5K") + "C".
+NAMING["genesal-energy"] = (file) => ({ group: file, variant: "", byText: true, fits: (g) => compact(file.split("_")[0]) === compact(g) + "C" });
+// plus-power names its sheets by a hash ("006490eb9eebd12999cbc56fa7dbcb75.pdf"): the sheet's text decides.
+NAMING["plus-power"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^[0-9a-f]{32}\.pdf$/i.test(file) });
 const ORDER = ["ST", "LE", "LI", "MC", ""];
 // The web rows of the supplier (cn/<id>.json, its tables other than the sheets read now): for each set, the engines and the
 // frequencies they are written with. A sheet is kept only for a set the web names with the SAME engine (keyOf) and, when the
@@ -203,7 +226,8 @@ export function sameTextPick(fit, oldN = new Map(), supplierId = "") {
 export async function sheetText(url, cacheDir) {
   const file = decodeURIComponent(new URL(url).pathname.split("/").pop());
   // PDF đợt 1a: the download branch names a text "<file>__<first 8 hex of sha1(URL)>.txt" (two links of one file name are two
-  // sheets: fdk-energy 2021 ↔ 2026 uploads, westinpower one name per voltage); that name first, then "<file>.txt".
+  // sheets: fdk-energy 2021 ↔ 2026 uploads, westinpower one name per voltage, longkai one file on two CDN hosts); that name
+  // first, then "<file>.txt".
   const base = cacheDir && path.join(cacheDir, file.replace(/\.pdf$/i, ""));
   const byUrl = base && `${base}__${createHash("sha1").update(url).digest("hex").slice(0, 8)}.txt`;
   if (byUrl && fs.existsSync(byUrl)) return { url, text: fs.readFileSync(byUrl, "utf8") };
@@ -265,13 +289,18 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   // byText: read every sheet first, then keep a sheet only when it is the ONE sheet of its set + engine that fits the web
   // (kaihua names many engine options with one set name, "HC-150GF" with 1106A-70TG1 and TAD732GE: one sheet each).
   if (fmt.parts) {
-    // (cn/ tables carry no url: an old sheet table replaced now is known by its n, PDF đợt 1a fdk-energy "Datasheet: Download")
+    // (cn/ tables carry no url: an old sheet table replaced now is known by its n, PDF đợt 1a fdk-energy / longkai "Datasheet: Download")
     const sets = webSets(id, (t) => !keepOld(t) || reading.has(t.url) || oldSheets.has(t.n));
     const cand = new Map();
-    log.notOnWeb = []; log.webDiff = []; log.ambiguous = []; log.reread = [];
+    log.notOnWeb = []; log.webDiff = []; log.ambiguous = []; log.reread = []; log.sameFile = [];
+    // Two links of the SAME file (longkai: one PDF on two CDN hosts, n1062 / n1064 LG84C) are one sheet: the first link read keeps it,
+    // the other is not a second candidate of the set (two candidates of one set + engine would keep neither).
+    const textOf = new Map();
     for (const [, ls] of groups) for (const l of ls) {
       let d; try { d = await sheetText(l.url, opt("--text-cache")); } catch (e) { log.failed.push(`${l.url}\t${e.message}`); continue; }
       log.read++;
+      if (textOf.has(d.text)) { log.sameFile.push(`${l.url}\t${textOf.get(d.text)}`); continue; }
+      textOf.set(d.text, l.url);
       const o = C.sheetPick(id, d.text.split("\n"));
       if (!o || !o.genset || !o.engine || o.rows.length < 3) { log.noSheet.push(l.url); continue; }
       if (!l.fits(o.genset, o.engine, o)) { log.wrongName.push(`${l.url}\t${o.genset}`); continue; }
