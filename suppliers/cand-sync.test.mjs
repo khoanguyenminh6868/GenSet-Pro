@@ -14,7 +14,9 @@ const engines = ["NTA855-G2A", "NTAA855-G7", "KTA19-G3", "6ZTAA13-G3", "QSZ13-G3
 // last). A title with no make ("Gensets 50Hz") leaves the makes unknown ("cần xác nhận", not ranked last): the tests of
 // the places held and of `keep` use it, as their rows stood before that rule.
 const assemblers = (title = "Cummins gensets 50Hz") => Array.from({ length: 12 }, (_, i) => ({ id: `f${i}`, country: "CN", confidence: "high", role: "genset_oem", controllers: [{ brand: "Deep Sea", model: "DSE7320", text: "DSE7320", line: "DSE7320", src: [3001] }],
-  specTables: [table(101, title, engines.map((e, j) => `| F-${i}-${j} | 420 | 336 | ${e} | HCI444F |`))] }));
+  // ten-bdk-dung-may (Khoa 13/12/2026): bộ điều khiển chỉ cộng điểm khi dòng / trang của máy ghi nó (mục hồ sơ [3001] là câu chung),
+  // nên dòng ghi luôn DSE7320 để giữ ý của test (xưởng lắp ráp lấp đủ 30 dòng).
+  specTables: [table(101, title, engines.map((e, j) => `| F-${i}-${j} | 420 | 336 | ${e} | HCI444F | DSE7320 |`))] }));
 const D440 = "400/230  50  352 440 635                                       320       400";
 const rehlko = () => ({ id: "rehlko", country: "US", confidence: "medium", role: "genset_oem", names: { en: "Rehlko", brands: ["Rehlko", "Kohler"] }, status: "verified",
   controllers: [{ brand: "Kohler", model: "APM403", text: "APM403", line: "Controller APM403", src: [2003] }],

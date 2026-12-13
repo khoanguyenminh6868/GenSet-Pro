@@ -48,6 +48,7 @@ import * as CR from "./ctl-req.mjs";
 import { readOneSource, oneSourcePick, COND_COLS as ONE_COND_COLS } from "./one-source-rules.mjs";
 import * as SE from "./std-engine.mjs";
 import * as SC from "./std-ctl.mjs";
+import * as CO from "./ctl-offer.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const SCRIPT = fileURLToPath(import.meta.url);
@@ -1502,10 +1503,32 @@ export function sheetFacts(sh) {
 // same words (HGM6120), whose datasheet then counts (2026-11-03 regression run: such controllers checked 0 functions).
 // The controller models a text names, as catalog.js reads them (CM.ctlKinds).
 export const ctlModelsIn = (t) => CAT.controllersIn(String(t || "")).filter((x) => x.model).map((x) => x.model);
+// ten-bdk-dung-may (Khoa 13/12/2026 quyết 1): a controller named by its datasheet (check ctlNameApply: "DSE7320 MKII") keeps the
+// name the supplier wrote in `asked.model` ("DSE7320"); every rule reads that one, so the facts keep their `version` ("cần hỏi
+// đời") and a saved result ranks as before. ctlNameRestore puts it back on `model` when check runs again.
+export function ctlNameRestore(c) {
+  const p = c?.controller;
+  if (!p) return;
+  if (p.asked?.model) p.model = p.asked.model;
+  delete p.asked; delete p.docNote;
+}
 export function ctlModelOf(p) {
-  const m = String(p?.model || ""), found = (t) => CAT.controllersIn(t).filter((x) => x.model && CAT.keyOf(x.model).endsWith(CAT.keyOf(m).replace(/^\D+/, "")));
+  const m = String(p?.asked?.model || p?.model || ""), found = (t) => CAT.controllersIn(t).filter((x) => x.model && CAT.keyOf(x.model).endsWith(CAT.keyOf(m).replace(/^\D+/, "")));
   const own = found(m), withMake = own.length ? own : found(`${p?.make || ""} ${m}`);
   return withMake.length === 1 ? withMake[0].model : m;
+}
+// ten-bdk-dung-may (Khoa 13/12/2026): which controller of a supplier's record is offered for a given row / page (ctl-offer.mjs).
+// One index per supplier list (the full catalog: a byOrigin view would make a page of several machines look like one).
+const OFFER_IDX = new WeakMap();
+export function ctlOffersOf(suppliers, { built = null, sourcesDir = null } = {}) {
+  const key = suppliers || [];
+  let x = OFFER_IDX.get(key);
+  if (!x || (sourcesDir && x.dir !== sourcesDir)) {
+    const dir = sourcesDir || path.join(ROOT, "sources");
+    x = { dir, idx: CO.ctlOfferIndex({ built: built || CAT.build(key), sup: new Map(key.map((s) => [s.id, s])), sourcesDir: dir }) };
+    OFFER_IDX.set(key, x);
+  }
+  return x.idx;
 }
 export function factsFor(facts, part, model) {
   const key = CAT.keyOf(model), own = facts.get(`${part}:${key}`) || [];
@@ -2637,6 +2660,8 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
   // truyền). null = đường cũ. Cờ bật: SỐ + `ids` + cờ K2 từ doc, luật loại y như đường cũ (web/spec-std.js; K1, Khoa 01/12/2026).
   suppliers = usableSuppliers(suppliers);
   const hints = plausible(hints0, cap), sup = new Map(suppliers.map((s) => [s.id, s])), alts = new Map((cat.alternators || []).map((a) => [a.key, a])), rowsMap = normRowsOf(suppliers);
+  let offerIdx0 = null;
+  const offerIdx = () => (offerIdx0 ||= ctlOffersOf(suppliers));
   const band = bandOf(cap), ruleA = candRuleOn("A"), ruleB = candRuleOn("B");
   const inRange = (x) => x != null && x >= cap.value * band.low && x <= cap.value * band.high + 1e-9;
   // First gate: any rating of the row in the band. A size the HSMT writes as standby stops here. A size with no rating written
@@ -2678,7 +2703,12 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const setPhase = rowPhaseOf(u)?.phase ?? hints.phase ?? null;
       const a = u.other ? altOf(alts, u.other) : null, af = a ? (facts.get(`alternator:${a.key}`) || []).filter((f) => phaseFits(f, setPhase)) : [];
       const s = sup.get(u.supplierId), rowCtrl = CAT.controllersIn(u.line || (u.lines?.rows || []).join(" "));
-      const offers = [...rowCtrl, ...(s?.controllers || [])];
+      // ten-bdk-dung-may (Khoa 13/12/2026): a controller of the supplier's record counts as offered for THIS row only when the row,
+      // its table / page for the whole range, or the one-machine page of this row names it (ctl-offer.mjs); a sentence about another
+      // machine or a general one gives no points and no "chào" (the reason says "có dùng …, chưa rõ cho máy này").
+      const ctlCls = s?.controllers?.length ? offerIdx().forRow({ ...u, engineKey: e.key }) : [];
+      const offers = [...rowCtrl, ...ctlCls.filter((x) => CO.isOffer(x.kind)).map((x) => x.entry)], ctlUsed = ctlCls.filter((x) => !CO.isOffer(x.kind)).map((x) => x.entry);
+      const ctlAll = [...rowCtrl, ...(s?.controllers || [])];
       const ctrlNamed = offers.some((c) => hints.ctrlModels.includes(CAT.keyOf(c.model || "")) || hints.ctrlMakes.includes(c.brand));
       const why = [];
       let score = 0;
@@ -2729,13 +2759,14 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
           if (judge("controller", best) < 0) score -= 300;
         }
       }
-      // A controller named: on the row, or in the supplier's record (then every row of that supplier). The reason says
-      // which (Khoa 19/11/2026 "ok": the 50 points showed no reason; points unchanged).
+      // A controller named on the row, or by the supplier for this machine (ten-bdk-dung-may: its one-machine page, the whole
+      // range); a sentence of the record about another machine or a general one no longer counts. The reason says which
+      // (Khoa 19/11/2026 "ok": the 50 points showed no reason; points unchanged).
+      const names = (l) => [...new Set(l.map((c) => [c.brand, c.model].filter(Boolean).join(" ")).filter(Boolean))].slice(0, 3).join(", ");
       if (offers.length) {
         score += 50;
-        const names = (l) => [...new Set(l.map((c) => [c.brand, c.model].filter(Boolean).join(" ")).filter(Boolean))].slice(0, 3).join(", ");
-        why.push((rowCtrl.length ? `dòng ghi bộ điều khiển ${names(rowCtrl)}` : `NCC có hồ sơ bộ điều khiển ${names(s?.controllers || [])}`).trim());
-      }
+        why.push((rowCtrl.length ? `dòng ghi bộ điều khiển ${names(rowCtrl)}` : `trang của máy này ghi bộ điều khiển ${names(offers)}`).trim());
+      } else if (ctlUsed.length) why.push(`NCC có dùng ${names(ctlUsed)}, chưa rõ cho máy này`);
       // A controller with its maker's datasheet: its functions can be checked against the HSMT.
       if (offers.some((c) => c.model && factsFor(facts, "controller", c.model).length)) { score += 40; why.push("bộ điều khiển có datasheet hãng"); }
       // Luật A: động cơ có datasheet của chính hãng động cơ (engineMakerSheets), 40 điểm. MẶC ĐỊNH TẮT (candRuleOn).
@@ -2945,7 +2976,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const cnPlant = !placed && !madeOut && (origin === "g7" || origin === "g7eu") ? chinaPlantInRow(e, u) : null;
       if (cnPlant) { score -= 600; ruled.push("made"); why.push(`NCC ghi động cơ sản xuất tại Trung Quốc («${cnPlant.cell}»), HSMT đòi ${GROUP_NAME[origin]}`); }
       if (ruled.length && !isNamed) { dropped.push({ e, u, ruled, why, src: srcOf, ...(NORM ? { normSkip } : {}) }); continue; }
-      rows.push({ e, u, a, score, why, offers, rowCtrl, named: isNamed, maker, ruled, fuelOver, fuelNoLoad, ...(silent60 ? { silent60 } : {}), ...(syncOff ? { syncOff } : {}), ...(hzV?.ask ? { freqAsk: hzV.kind } : {}), ...(altAsk ? { altAsk } : {}), ...(Object.keys(made).length ? { made } : {}), ...(NORM ? { normSkip } : {}) });
+      rows.push({ e, u, a, score, why, offers, rowCtrl, ctlAll, ctlUsed, named: isNamed, maker, ruled, fuelOver, fuelNoLoad, ...(silent60 ? { silent60 } : {}), ...(syncOff ? { syncOff } : {}), ...(hzV?.ask ? { freqAsk: hzV.kind } : {}), ...(altAsk ? { altAsk } : {}), ...(Object.keys(made).length ? { made } : {}), ...(NORM ? { normSkip } : {}) });
     }
   }
   // The prime output (standby ÷ 1.1 when only that is given), in steps of 5% above the HSMT's size; a row below the
@@ -3378,8 +3409,12 @@ export function catalogMd(cat, cap, hints, opts = {}) {
       }
     }
     if (r.rowCtrl.length) out.push(`  bộ điều khiển trong dòng: ${r.rowCtrl.map((c) => c.model || c.brand).join(", ")}`);
-    const sc = [...new Set((s?.controllers || []).map((c) => c.model || `${c.brand} (không ghi model)`))];
-    if (sc.length) out.push(`  bộ điều khiển nhà cung cấp chào (mục Bộ điều khiển): ${sc.join(", ")}`);
+    // ten-bdk-dung-may (Khoa 13/12/2026): only what the row / this machine's page / the range names is "chào"; the rest of the
+    // record is "có dùng, chưa rõ cho máy này" (a controller without a model, as before, under the record).
+    const nm = (l) => [...new Set(l.map((c) => c.model || `${c.brand} (không ghi model)`))];
+    const forThis = nm((r.offers || []).filter((c) => !r.rowCtrl.includes(c))), used = nm([...(r.ctlUsed || []), ...(s?.controllers || []).filter((c) => !c.model)]);
+    if (forThis.length) out.push(`  bộ điều khiển NCC chào cho máy này (trang của máy / cả dãy ghi): ${forThis.join(", ")}`);
+    if (used.length) out.push(`  bộ điều khiển NCC có dùng, chưa rõ cho máy này (câu chung / câu về máy khác; KHÔNG ghi là NCC chào): ${used.join(", ")}`);
     if (r.why.length) out.push(`  lý do xếp: ${r.why.join("; ")}`);
     out.push("");
   });
@@ -3428,7 +3463,8 @@ export function catalogMd(cat, cap, hints, opts = {}) {
   for (const r of top) {
     const make = (c) => (hints.ctrlMakes.includes(c.brand) ? 5 : 0);
     for (const c of r.rowCtrl) if (c.model) bump(c.model, 20 + make(c));
-    for (const c of r.offers) if (c.model) bump(c.model, 1 + make(c));
+    // Datasheets shown (not a "chào"): every controller of the record, as before ten-bdk-dung-may.
+    for (const c of r.ctlAll || r.offers) if (c.model) bump(c.model, 1 + make(c));
   }
   for (const [m] of ctlCount) if (hints.ctrlModels.includes(CAT.keyOf(m))) bump(m, 1000);
   const hasSheet = (m) => factsFor(facts, "controller", m).length > 0, ctls = [];
@@ -3443,7 +3479,7 @@ export function catalogMd(cat, cap, hints, opts = {}) {
     if (sheets.size >= MAX_CTL && !mine.every((k) => sheets.has(k))) return;
     ctls.push(m); mine.forEach((k) => sheets.add(k));
   };
-  for (const r of top.slice(0, 8)) for (const c of [...r.rowCtrl, ...r.offers].sort((a, b) => ctlCount.get(b.model) - ctlCount.get(a.model))) take(c.model);
+  for (const r of top.slice(0, 8)) for (const c of [...r.rowCtrl, ...(r.ctlAll || r.offers)].sort((a, b) => ctlCount.get(b.model) - ctlCount.get(a.model))) take(c.model);
   for (const [m] of [...ctlCount].sort((a, b) => b[1] - a[1])) take(m);
   // Every line goes to controllers.md (a datasheet runs to 250 lines, a SmartGen manual to 700): the agent searches it
   // with grep; catalog.md shows the first 15 lines of each.
@@ -4217,6 +4253,9 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
   // Cấu hình ghép của lượt (composed.json, checkDir): bộ phận và NCC đặt lại theo code; agent không tự tạo cấu hình ghép.
   // Không truyền (keepFound, restoreWeb chạy lại kết quả đã lưu): giữ nguyên.
   if (composed !== undefined) restoreComposed(result, composed, problems);
+  // ten-bdk-dung-may: the name the supplier writes is back on `model` for every rule below (ctlNameApply names it by the datasheet
+  // again at the end), so a saved result checks the same as a fresh one.
+  for (const c of result.configs || []) ctlNameRestore(c);
   const sup = new Map(suppliers.map((s) => [s.id, s]));
   // Một lá check BĐK (phần của nhóm hoặc check đơn) chấm theo doc bản chuẩn của BĐK cấu hình (khoá đúng model, không lấy đời khác).
   // Kết quả của code thay câu trả lời agent (giữ ở codeWas, commRestore trả lại ở lần check sau); null = giữ nguyên.
@@ -4249,6 +4288,8 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
   const thresholdOff = (x, rq) => reqQuoteOff(x.requirement || rq?.requirement, [x.hsmtQuote, rq?.quote, ...(rq?.quotes || [])], hsmtFigs ||= hsmtFigsOf(hsmtText));
   // Figures of a model from any supplier's row or datasheet (modelFacts); a check may quote one with factSrc.
   const built = CAT.build(suppliers), facts = modelFacts(built, suppliers), altKva = altKvaOf(suppliers, built), RT = sourceRatings(suppliers, sourcesDir), engSheets = engineSheetsOf(built, suppliers);
+  let offerIdx0 = null;
+  const offerIdx = () => (offerIdx0 ||= ctlOffersOf(suppliers, { built, sourcesDir }));
   // A genset row as web/catalog.js reads it (its power per rating), by the src that names it.
   const rows = new Map();
   // A row catalog.js merged from several tables (`also`) answers to each of their sources.
@@ -4327,6 +4368,42 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
   // The kind of controller the HSMT asks for (before ctlCands: its steps are CM.ctlRank, which needs it).
   const ctlNeed = ctlKindNeed(hsmtText);
   const ctlRankOf = (model) => CM.ctlRank(model, CM.kindOf(ctlKinds, model), ctlNeed);
+  // ten-bdk-dung-may (Khoa 13/12/2026): the main controller's own source when it is a line of a supplier's record (src.kind
+  // "controller"): for this machine (that supplier's row of the configuration, its one-machine page, its range) or not. A supplier
+  // with no row in the configuration cannot offer it for this machine. null: another kind of source.
+  const ctlSrcOffer = (c) => {
+    const src = c.controller?.src;
+    if (src?.kind !== "controller") return null;
+    const entry = (sup.get(src.supplierId)?.controllers || []).find((x) => norm(x.line) === norm(src.line) && (src.n == null || (x.src || []).includes(Number(src.n))));
+    const rows = (c.suppliers || []).filter((x) => x.supplierId === src.supplierId && x.n != null);
+    if (!entry?.model || !rows.length) return { offer: false, kind: "general", supplierId: src.supplierId, model: entry?.model || c.controller.model };
+    const ks = rows.map((s) => offerIdx().classify({ supplierId: s.supplierId, n: s.n, line: s.line, engineKey: CAT.keyOf(c.engine?.model || ""), genset: c.genset?.model || "" }, entry).kind);
+    const kind = ks.find(CO.isOffer) || (ks.includes("other") ? "other" : "general");
+    return { offer: CO.isOffer(kind), kind, supplierId: src.supplierId, model: entry.model };
+  };
+  // ten-bdk-dung-may (Khoa 13/12/2026 quyết 1, every configuration: the agent's, composed, ctlTwin): the main name is the model
+  // its maker's datasheet proves. The model written ("DSE7320", "Deepsea 7320") with a datasheet of its own keeps it (DSE4520,
+  // the older sheet), named as the catalog names it; without one, the ONE datasheet of its generation (GENERATION, as factsFor:
+  // "DSE7320 MKII") becomes the name and `asked` keeps what was written, "NCC X ghi DSE7320, cần hỏi đời". Several generations
+  // with a datasheet, or none: the name stays, `docNote` says so. Never another model of the line.
+  const ctlDocName = (k) => (facts.get(`controller:${k}`) || []).find((f) => f.sheetModel)?.sheetModel || (built.controllers || []).find((x) => x.key === k)?.model || k;
+  const ctlNameApply = (c) => {
+    const p = c.controller;
+    if (!p?.model) return;
+    const written = ctlModelOf(p), key = CAT.keyOf(written);
+    const by = p.src?.kind === "controller" && p.src.supplierId ? [p.src.supplierId]
+      : [...new Set([...(c.suppliers || []).filter((s) => s.ctlAs || s.hasController).map((s) => s.supplierId), ...(p.offeredMain?.by || []), ...(p.usedBy?.by || [])])].slice(0, 3);
+    let doc = null, gen = false;
+    if ((facts.get(`controller:${key}`) || []).length) doc = ctlDocName(key);
+    else {
+      const docs = [...new Set([...facts.keys()].filter((k) => k.startsWith("controller:") && k !== `controller:${key}` && facts.get(k).length && GENERATION.some((g) => g(key, k.slice(11)))).map((k) => k.slice(11)))].sort();
+      if (docs.length === 1) { doc = ctlDocName(docs[0]); gen = true; }
+      else p.docNote = docs.length ? `Có datasheet của nhiều đời (${docs.map(ctlDocName).join(", ")}): cần hỏi NCC đời của ${p.model}.` : `Chưa có datasheet hãng của ${p.model}: giữ tên NCC ghi, chưa có tài liệu chứng minh.`;
+    }
+    if (!doc || norm(doc).replace(/\s/g, "") === norm(p.model).replace(/\s/g, "")) return;
+    p.asked = { model: p.model, by, ...(gen ? { gen: true } : {}), note: gen ? CO.genNote(by, p.model) : `NCC ${by.join(", ") || "của cấu hình"} ghi ${p.model}` };
+    p.model = doc;
+  };
   // The other controllers of c's make, each scored with its best modules: [{ model, make, kind, step, met, ..., offeredAs +
   // offeredBy | notOffered }], and the main controller's own pair.
   const ctlCands = (c, names) => {
@@ -4345,14 +4422,22 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       if (seen.has(`sheet:${CAT.keyOf(model)}`)) return;
       seen.add(`sheet:${CAT.keyOf(model)}`);
       const bp = CM.bestPair(names, list, compatOf(x.model, list), modFacts);
-      out.push({ model, ...(how.notOffered ? { notOffered: true, label: CM.CTL_ALT_LABEL } : { offeredAs: x.model, ...(how.by ? { offeredBy: how.by } : {}) }), make: x.brand,
+      // ten-bdk-dung-may: a supplier's sentence not for this machine (how.used) is no offer: "có dùng, chưa rõ cho máy này".
+      out.push({ model, ...(how.used ? { notOffered: true, usedBy: how.used, label: CO.generalNote(how.used, x.model) } : how.notOffered ? { notOffered: true, label: CM.CTL_ALT_LABEL } : { offeredAs: x.model, ...(how.by ? { offeredBy: how.by } : {}) }), make: x.brand,
         kind: CM.kindOf(ctlKinds, model), step: ctlRankOf(model), ...bp, parts: undefined });
     };
     const same = (y) => y.model && (!brand || norm(y.brand) === norm(brand));
-    for (const x of CAT.controllersIn(c.controller.src?.line || "").filter(same)) tryAlt(x, { by: c.controller.src?.supplierId });
-    for (const s of c.suppliers || []) for (const o of sup.get(s.supplierId)?.controllers || []) {
-      for (const x of CAT.controllersIn(o.line || "").filter((y) => same(y) && CAT.keyOf(y.model) === CAT.keyOf(o.model || ""))) tryAlt(x, { by: s.supplierId });
+    // ten-bdk-dung-may: an offer for this machine first, a supplier's sentence not for it after (one model once, the first wins).
+    const own = ctlSrcOffer(c), srcBy = c.controller.src?.supplierId, tier = [];
+    for (const x of CAT.controllersIn(c.controller.src?.line || "").filter(same)) tier.push([x, !own || own.offer ? { by: srcBy } : { used: srcBy }]);
+    for (const s of c.suppliers || []) {
+      const cls = s.n == null ? [] : offerIdx().forRow({ supplierId: s.supplierId, n: s.n, line: s.line, engineKey: CAT.keyOf(c.engine?.model || ""), genset: c.genset?.model || "" });
+      for (const o of sup.get(s.supplierId)?.controllers || []) {
+        const k = cls.find((y) => y.entry === o)?.kind, how = CO.isOffer(k) ? { by: s.supplierId } : { used: s.supplierId };
+        for (const x of CAT.controllersIn(o.line || "").filter((y) => same(y) && CAT.keyOf(y.model) === CAT.keyOf(o.model || ""))) tier.push([x, how]);
+      }
     }
+    for (const [x, how] of [...tier.filter(([, h]) => !h.used), ...tier.filter(([, h]) => h.used)]) tryAlt(x, how);
     if (brand) for (const k of [...facts.keys()].filter((y) => y.startsWith("controller:")).sort()) {
       if (!facts.get(k).some((f) => sup.get(f.supplierId)?.role === "controller_maker")) continue;
       const sm = facts.get(k).find((f) => f.sheetModel)?.sheetModel || k.slice(11);
@@ -4425,14 +4510,24 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
   };
   const isMakerCtl = (c) => !!c.controller?.model && c.controller.src?.kind === "maker" && sup.get(c.controller.src.supplierId)?.role === "controller_maker" && !!c.engine?.model;
   // The suppliers with a row of this engine whose record offers the main controller itself, its generation (MKII) aside.
-  const offersMain = (c, rowBy) => {
-    const mk = CM.ctlKey(ctlModelOf(c.controller));
-    return [...rowBy.keys()].sort().flatMap((id) => { const x = (sup.get(id).controllers || []).find((y) => y.model && CM.ctlKey(y.model) === mk); return x ? [{ id, model: x.model }] : []; });
+  // ten-bdk-dung-may: only for that row (its line, one-machine page, range); `used: true` = the record names it in a sentence not
+  // for this machine (left out unless asked).
+  const offersMain = (c, rowBy, { used = false } = {}) => {
+    const mk = CM.ctlKey(ctlModelOf(c.controller)), ek = CAT.keyOf(c.engine?.model || "");
+    return [...rowBy.keys()].sort().flatMap((id) => {
+      const cls = offerIdx().forRow({ ...rowBy.get(id), engineKey: ek }).filter((y) => CM.ctlKey(y.entry.model) === mk);
+      const x = cls.find((y) => CO.isOffer(y.kind)) || (used ? cls[0] : null);
+      return x ? [{ id, model: x.entry.model, ...(CO.isOffer(x.kind) ? {} : { used: true }) }] : [];
+    });
   };
   // A main controller "from the maker's datasheet" that such a supplier does offer is not "NCC chưa chào" (IB2600603983 11:44Z:
   // interpower-international lists DSE7320, the main one is DSE7320 MKII): name it, and ask when the record gives no generation.
   const markOfferedMain = (c) => {
-    const list = isMakerCtl(c) ? offersMain(c, engineRows(c)) : [];
+    const all = isMakerCtl(c) ? offersMain(c, engineRows(c), { used: true }) : [], list = all.filter((x) => !x.used);
+    // ten-bdk-dung-may: a supplier naming it only in a sentence not for this machine: "NCC X có dùng …, chưa rõ cho máy này, cần hỏi".
+    // Set in place (a key already there keeps its place: a saved result checks to the same bytes).
+    if (!list.length && all.length && c.controller) { const by = all.slice(0, 3).map((x) => x.id); c.controller.usedBy = { by, model: all[0].model, label: CO.generalNote(by.join(", "), all[0].model) }; }
+    else if (c.controller) delete c.controller.usedBy;
     if (!list.length) { if (c.controller) delete c.controller.offeredMain; return; }
     const main = ctlModelOf(c.controller), gen = String(main).match(/MK\s?I{1,3}\b/i)?.[0], noGen = !!gen && list.every((x) => !/MK\s?I{1,3}\b/i.test(x.model));
     const by = list.slice(0, 3).map((x) => x.id);
@@ -4448,18 +4543,20 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     const ids = [...new Set([...own, ...[...rowBy.keys()].sort()])].filter((id) => !hasMain.has(id)), names = commNames(result.requirements || []);
     if (!ids.length) return null;
     const step = (a) => (a.step == null ? Infinity : a.step);
-    const cands = ctlCands({ ...c, suppliers: ids.map((supplierId) => ({ supplierId })) }, names);
+    // Each supplier with its row of this engine (ten-bdk-dung-may: an offer is judged against that row).
+    const cands = ctlCands({ ...c, suppliers: ids.map((supplierId) => ({ supplierId, n: rowBy.get(supplierId).n, line: rowBy.get(supplierId).line })) }, names);
     // A supplier offering several controllers counts with one: the kind the HSMT asks, most communication parts, then the HIGHER
     // step (điều phối 21/11/2026: a line "DSE4520 DSE6120 DSE7320 DSE8610" is not an offer of its lowest one).
     const offered = cands.out.filter((a) => !a.notOffered && a.offeredBy && (!ctlNeed || a.kind === ctlNeed));
-    const lists = (id, a) => (sup.get(id).controllers || []).some((x) => x.model && CAT.keyOf(x.model) === CAT.keyOf(a.offeredAs));
+    const ek = CAT.keyOf(c.engine?.model || ""), offeredHere = (id, key) => offerIdx().forRow({ ...rowBy.get(id), engineKey: ek }).find((y) => CO.isOffer(y.kind) && CAT.keyOf(y.entry.model) === key)?.entry;
+    const lists = (id, a) => !!offeredHere(id, CAT.keyOf(a.offeredAs));
     const high = (a) => (a.step == null ? -Infinity : a.step);
     const bestOf = (id) => offered.filter((a) => lists(id, a)).sort((a, b) => b.met - a.met || high(b) - high(a))[0];
     const pick = offered
       .filter((a) => ids.some((id) => bestOf(id) === a) && (!names.length || a.met * 2 >= names.length))
       .sort((a, b) => b.met - a.met || step(a) - step(b))[0];
     if (!pick) return null;
-    const key = CAT.keyOf(pick.offeredAs), hasIt = (id) => (sup.get(id).controllers || []).find((x) => x.model && CAT.keyOf(x.model) === key);
+    const key = CAT.keyOf(pick.offeredAs), hasIt = (id) => offeredHere(id, key);
     const by = ids.filter(hasIt).slice(0, 3), o = hasIt(pick.offeredBy);
     const onRow = norm(o.line).replace(/\s/g, "").includes(norm(c.engine.model).replace(/\s/g, ""));
     const gsBy = c.genset?.model ? c.genset.src?.supplierId : null;
@@ -4796,6 +4893,10 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     if (c.controller) {
       if (c.controller.src?.kind === "maker" && sup.get(c.controller.src.supplierId)?.role === "controller_maker") { c.controller.fromMaker = true; c.controller.label = c.controller.offeredMain?.label || CM.CTL_ALT_LABEL; }
       else { delete c.controller.fromMaker; if (c.controller.label === CM.CTL_ALT_LABEL) delete c.controller.label; }
+      // ten-bdk-dung-may: a controller taken from a supplier's sentence not for this machine is no "NCC chào" (rfqOf asks it).
+      const so = ctlSrcOffer(c);
+      if (so && !so.offer) c.controller.used = { by: so.supplierId, kind: so.kind, label: CO.generalNote(so.supplierId, so.model) };
+      else delete c.controller.used;
     }
     for (const part of ["engine", "alternator", "genset", "controller"]) {
       const p = c[part];
@@ -5014,8 +5115,20 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       if (!t) { s.unverified = true; problems.push(`#${c.rank}: dòng bảng của ${s.supplierId} không có trong CSDL`); continue; }
       if (c.engine?.model && !row.includes(squash(c.engine.model)) && !fromLineOf({ kind: "catalog", supplierId: s.supplierId, n: s.n, line: s.line }, c.engine.model)) { s.unverified = true; problems.push(`#${c.rank}: dòng của ${s.supplierId} không ghi động cơ ${c.engine.model}`); }
       s.hasAlternator = !!c.alternator?.model && row.includes(squash(c.alternator.model));
-      const ck = c.controller?.model && CAT.keyOf(c.controller.model);
-      s.hasController = !!ck && (row.includes(squash(c.controller.model)) || (sup.get(s.supplierId).controllers || []).some((x) => x.model && CAT.keyOf(x.model) === ck));
+      // ten-bdk-dung-may (Khoa 13/12/2026): the supplier offers the controller only when its row (table, title), the page of this
+      // one machine or a sentence for the whole range of the page names it (ctl-offer.mjs); a model written without the
+      // generation counts (CM.ctlKey: "DSE7320" for DSE7320 MKII, asked by ctlNameApply). Its record's sentence about another
+      // machine or a general one: `ctlUse` "other" / "general" ("NCC có dùng …, chưa rõ cho máy này, cần hỏi").
+      delete s.ctlUse; delete s.ctlAs;
+      const ck = c.controller?.model && CM.ctlKey(ctlModelOf(c.controller));
+      if (ck) {
+        const cls = offerIdx().forRow({ supplierId: s.supplierId, n: s.n, line: s.line, engineKey: CAT.keyOf(c.engine?.model || ""), genset: c.genset?.model || "" }).filter((x) => CM.ctlKey(x.entry.model) === ck);
+        const hit = cls.find((x) => CO.isOffer(x.kind));
+        s.hasController = row.includes(squash(c.controller.model)) || !!hit;
+        if (!s.hasController && cls.length) s.ctlUse = cls.some((x) => x.kind === "other") ? "other" : "general";
+        const as = hit?.entry.model || cls[0]?.entry.model;
+        if (as && CAT.keyOf(as) !== CAT.keyOf(c.controller.model)) s.ctlAs = as;
+      } else s.hasController = false;
     }
     c.checks = (c.checks || []).filter((x) => !isSyncItem(x.item));
     const row = rowOf(c.genset?.src || c.engine?.src), altAttrs = ratingsFor(RT.attr, c.alternator?.model).filter((a) => phaseFits(a, setPhaseOf(c)));
@@ -5103,6 +5216,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
   // which rebuilds the code's questions).
   NG.markNamed(result, namedHere, { ...namedCtx, problems });
   for (const c of result.configs) orderChecks(c, result.requirements || []);
+  for (const c of result.configs) ctlNameApply(c);
   syncMarkNote(result);
   if (!result.configs.length && !result.message) result.message = "Không có động cơ và đầu phát nào trong hệ thống hay trên internet đáp ứng đủ yêu cầu của HSMT.";
   return { result, problems, hints };
@@ -5577,8 +5691,13 @@ export function rfqOf(c, reqs = []) {
   const ctl = c.controller;
   if (ctl?.model) {
     const ctlName = `${ctl.model}${ctl.make ? ` (${ctl.make})` : ""}`;
-    if (ctl.fromMaker) add({ part: "controller", item: `Bộ điều khiển ${ctl.model}`, requirement: "", kind: "model", status: "unclear", code: "ctl_model", why: ctl.offeredMain?.label || CM.CTL_ALT_LABEL,
-      ask: `Xác nhận NCC cấp được bộ điều khiển ${ctlName}; nêu nước sản xuất, gửi CO` }, null);
+    // ten-bdk-dung-may (Khoa 13/12/2026): a controller the supplier names only in a sentence not for this machine (`used`,
+    // `usedBy`) is asked like one it does not offer; the name the supplier writes without the generation (`asked`) is asked too.
+    const usedNote = ctl.used?.label || ctl.usedBy?.label;
+    if (ctl.fromMaker || ctl.used) add({ part: "controller", item: `Bộ điều khiển ${ctl.model}`, requirement: "", kind: "model", status: "unclear", code: "ctl_model", why: ctl.offeredMain?.label || usedNote || CM.CTL_ALT_LABEL,
+      ask: `Xác nhận NCC cấp được bộ điều khiển ${ctlName}${usedNote ? " và lắp cho tổ máy này" : ""}; nêu nước sản xuất, gửi CO` }, null);
+    if (ctl.asked?.gen) add({ part: "controller", item: `Đời bộ điều khiển ${ctl.model}`, requirement: "", kind: "model", status: "unclear", code: "ctl_model", why: ctl.asked.note,
+      ask: `Xác nhận bộ điều khiển NCC chào là ${ctl.model} (NCC ghi ${ctl.asked.model}); gửi datasheet đúng đời` }, null);
     for (const m of (ctl.modules || []).filter((x) => !x.offeredBy)) {
       const order = m.order ? `, mã đặt hàng ${m.order}` : "";
       add({ part: "controller", item: `Mô-đun ${m.model}${order}`, requirement: m.why?.length ? `cho ${m.why.join(", ")}` : "", kind: "model", status: "unclear", code: "ctl_model", why: m.label || CM.MODULE_LABEL,
@@ -6305,10 +6424,13 @@ export function composedCount(top, fit, max = MAX_CONFIGS) {
 const squashAlt = (s) => String(s || "").normalize("NFKC").toLowerCase().replace(/[^a-z0-9]/g, "");
 // The controller makes (lowercase) in the order composeConfigs tries them (soát #1362 N2): most suppliers with a row of the engine
 // (`ids`) offering a controller of the make, then most suppliers of the run, then the name. Makes no supplier offers are not listed.
-export function ctlMakeOrder(ids, sup, suppliers) {
-  const makesOf = (s) => new Set((s?.controllers || []).map((y) => String(y.brand || CAT.controllersIn(y.model || "")[0]?.brand || "").trim().toLowerCase()).filter(Boolean));
+// `forEngine(id)` (ten-bdk-dung-may): the controllers supplier id offers for this engine's rows (ctl-offer.mjs); the first count
+// takes only those. The second count (the makes the run's suppliers use at all) is no offer of a machine and stays as it was.
+export function ctlMakeOrder(ids, sup, suppliers, forEngine = null) {
+  const brandOf = (y) => String(y.brand || CAT.controllersIn(y.model || "")[0]?.brand || "").trim().toLowerCase();
+  const makesOf = (s) => new Set((s?.controllers || []).map(brandOf).filter(Boolean));
   const near = new Map(), all = new Map();
-  for (const id of ids) for (const m of makesOf(sup.get(id))) near.set(m, (near.get(m) || 0) + 1);
+  for (const id of ids) for (const m of forEngine ? new Set(forEngine(id).map(brandOf).filter(Boolean)) : makesOf(sup.get(id))) near.set(m, (near.get(m) || 0) + 1);
   for (const s of suppliers) for (const m of makesOf(s)) all.set(m, (all.get(m) || 0) + 1);
   return [...all.keys()].sort((a, b) => (near.get(b) || 0) - (near.get(a) || 0) || all.get(b) - all.get(a) || cmpStr(a, b));
 }
@@ -6422,6 +6544,7 @@ say "đầu phát ghép, NCC chưa ghi trên dòng chào". None meets → leave 
 `;
 export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, need = null, makerList = [], ctlRows = null, ctlNeed = null, sync = null, facts = new Map(), suppliers = [], sourcesDir, max = MAX_CONFIGS, engineUses = null } = {}) {
   const sup = new Map(suppliers.map((s) => [s.id, s])), fit = (m) => altFit(RT, need, m, sourcesDir);
+  const offerIdx = ctlOffersOf(suppliers, { sourcesDir });
   const { whole, count } = composedCount(top, fit, max);
   const ok = rows.filter((r) => !r.ruled?.length && r.score >= 0 && r.e?.key && r.u?.line);
   const byEngine = new Map();
@@ -6498,7 +6621,10 @@ export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, n
     // Controller. Soát #1362 N2 (PR 2): the steps of two makes are no common scale (CM.ctlStep: InteliLite 2, DSE4520 45), so the
     // make first — the one most suppliers with a row of this engine offer a controller of, then the one most suppliers of the run
     // offer — and the lowest step within it.
-    const byMake = ctlMakeOrder(ids, sup, suppliers), mkRank = (m) => { const i = byMake.indexOf(String(m || "").toLowerCase()); return i < 0 ? byMake.length : i; };
+    // ten-bdk-dung-may (Khoa 13/12/2026): a supplier offers a controller for this engine only on one of its rows of it (the row,
+    // that machine's own page, a sentence for the whole range; ctl-offer.mjs). `offersOn(id)`: [{ entry, row }] of those.
+    const offersOn = (id) => rs.filter((r) => r.u.supplierId === id).flatMap((r) => offerIdx.forRow({ ...r.u, engineKey: key }).filter((x) => CO.isOffer(x.kind)).map((x) => ({ entry: x.entry, row: r })));
+    const byMake = ctlMakeOrder(ids, sup, suppliers, (id) => offersOn(id).map((x) => x.entry)), mkRank = (m) => { const i = byMake.indexOf(String(m || "").toLowerCase()); return i < 0 ? byMake.length : i; };
     // Soát #1372 S1: cùng hãng, cùng bậc (DSE7310 MKII ↔ DSE7320 MKII, bậc 73) thì loại AMF trước hòa đồng bộ trước loại chưa đọc
     // được trước "chỉ tự khởi động", rồi bộ catalog.md đánh "thấp nhất đủ" (`pick`), rồi tên.
     const KIND_ORDER = { amf: 0, sync: 1, start: 3 }, kindRank = (r) => KIND_ORDER[r.kind] ?? 2;
@@ -6513,53 +6639,54 @@ export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, n
     const engOff = [...ctlOff], pool = syncAll ? full.filter((r) => { const f = famOf(r); if (f && f !== engFam) { engOff.push(`${r.model}: hãng ${f}, HSMT đòi đồng bộ cả ${sync.parts.length} bộ phận với hãng tổ máy (động cơ ${engFam})`); return false; } return true; }) : full;
     const ordered = [...pool].sort((a, b) => famRank(a) - famRank(b) || mkRank(a.make) - mkRank(b.make) || cmpStr(String(a.make || "").toLowerCase(), String(b.make || "").toLowerCase()) || step(a) - step(b) || kindRank(a) - kindRank(b) || isPick(a) - isPick(b) || cmpStr(a.model, b.model));
     let controller = null, ctlBy = null, ctlWhy = "", ctlGap = "", genGap = "";
-    // PR 3 (bỏ bản sao "BĐK NCC chào") + PR 3b (soát #1381 N2, đặc tả 3(b)3): (1) bộ NCC có dòng của động cơ này chào; (2) bộ NCC KHÁC của
-    // lượt chào chỉ khi không cao bậc hơn bộ thấp nhất đủ theo tờ hãng cùng hãng (luật gốc "thấp nhất đủ"), kèm `askBy` + gap "cần hỏi";
-    // (3) còn lại tờ hãng, `composedWhy` ghi NCC khác chào bộ nào.
+    // PR 3 (bỏ bản sao "BĐK NCC chào"): (1) bộ NCC có dòng của động cơ này chào CHO MÁY NÀY; (2) còn lại tờ hãng, `composedWhy` ghi NCC
+    // nào có dùng bộ đó trong câu không cho máy này (tầng "NCC khác của lượt chào" + `askBy` của PR 3b bỏ: ten-bdk-dung-may, Khoa 13/12/2026).
     // Đời model (bdk-ghep-dieu-kien-hsmt): a supplier's model is matched to the row by its full key (generation included, CAT.keyOf)
     // first. The same model without / with another generation (CM.ctlKey) is taken only when it has no row of its own (no datasheet
     // of that generation): the functions are proven on the row's sheet, not on the model the supplier wrote, so `gen` asks the
     // supplier (IB2600603983: "DSE7320" offered, proven on DSE7320 MKII + DSE890 MKII). A model with a row of its own is judged by
     // its own sheet (#1466 loads the older DSE4510/20 sheet: "DSE4520" names USB only, never "đủ" for RS485 / 4G / Internet).
-    const offerOf = (s, c, exact) => (s?.controllers || []).find((y) => y.model && (exact ? CAT.keyOf(y.model) === CAT.keyOf(c.model) : CM.ctlKey(y.model) === CM.ctlKey(c.model) && !ctlRowKeys.has(CAT.keyOf(y.model))));
+    // ten-bdk-dung-may (Khoa 13/12/2026 quyết 2): an offer is a supplier's row of THIS engine (offersOn). A supplier of the run with
+    // no row of this engine cannot offer it for this machine (the old tier "NCC khác của lượt chào" + askBy is gone), and a
+    // supplier's general sentence or one about another machine is no offer: composedWhy says "NCC X có dùng Y, chưa rõ cho máy này".
+    // The name the supplier writes stays on `model` here (check names it by the datasheet, ctlNameApply, and asks the generation).
+    const matchOf = (y, c, exact) => !!y.model && (exact ? CAT.keyOf(y.model) === CAT.keyOf(c.model) : CM.ctlKey(y.model) === CM.ctlKey(c.model) && !ctlRowKeys.has(CAT.keyOf(y.model)));
     const offeredIn = (pool) => {
-      for (const c of ordered) for (const exact of [true, false]) {
-        const id = pool.find((x) => offerOf(sup.get(x), c, exact));
-        if (id) return { c, id, o: offerOf(sup.get(id), c, exact), gen: !exact };
+      for (const c of ordered) for (const exact of [true, false]) for (const id of pool) {
+        const hit = offersOn(id).find((x) => matchOf(x.entry, c, exact));
+        if (hit) return { c, id, o: hit.entry, row: hit.row, gen: !exact };
       }
       return null;
     };
-    const take = ({ c, id, o, gen }) => {
+    let ctlRow = null;
+    const take = ({ c, id, o, row, gen }) => {
       controller = { model: o.model, make: c.make, src: { kind: "controller", supplierId: id, ...(o.src?.length ? { n: o.src[0] } : {}), line: o.line } };
-      ctlBy = id; ctlWhy = `NCC ${id} chào${ids.includes(id) ? "" : ` (không có dòng động cơ ${e.model})`}${gen ? ` ${o.model}, không ghi đời; ${c.model}` : ""}; thấp nhất đủ ${c.total} chức năng truyền thông HSMT nêu${gen ? ` (chứng minh trên tờ ${c.model}, cần hỏi đời)` : ""}`;
-      if (gen) genGap = `Bộ điều khiển: NCC ${id} ghi ${o.model}, không ghi đời; chức năng truyền thông chứng minh trên tờ ${c.model}: cần hỏi NCC đời bộ điều khiển (${c.model}).`;
+      ctlBy = id; ctlRow = row; ctlWhy = `NCC ${id} chào cho máy này${gen ? ` ${o.model}, không ghi đời; ${c.model}` : ""}; thấp nhất đủ ${c.total} chức năng truyền thông HSMT nêu${gen ? ` (chứng minh trên tờ ${c.model}, cần hỏi đời)` : ""}`;
+      if (gen) genGap = `Bộ điều khiển: ${CO.genNote(id, o.model)} (chức năng truyền thông chứng minh trên tờ ${c.model}).`;
     };
-    let other = null, sheetLow = null;
     const own = offeredIn(ids);
     if (own) take(own);
-    else {
-      other = offeredIn(runIds.filter((x) => !ids.includes(x)));
-      sheetLow = other && ordered.find((c) => c.make === other.c.make && makerCtl(c.model));
-      if (other && (!sheetLow || step(other.c) <= step(sheetLow))) {
-        take(other);
-        controller.askBy = { supplierId: other.id, model: other.o.model };
-        ctlGap = `Bộ điều khiển ${other.o.model} do NCC ${other.id} chào (NCC này không có dòng động cơ ${e.model}); NCC của cấu hình chưa chào: cần hỏi NCC cấp và lắp được bộ này cho tổ máy không.`;
-        other = null;
+    // The run's suppliers naming a controller of the list in a sentence not for this machine (with a row of this engine first).
+    const usedOf = () => {
+      for (const c of ordered) for (const id of [...ids, ...runIds.filter((x) => !ids.includes(x))]) {
+        const o = (sup.get(id)?.controllers || []).find((y) => matchOf(y, c, true) || matchOf(y, c, false));
+        if (o) return { id, model: o.model };
       }
-    }
-    // Soát #1382 R3: bộ tờ hãng được chọn có thể KHÁC hãng bộ NCC khác chào (601829-80 InteliLite ↔ DSE); "bậc cao hơn" so với bộ thấp
-    // nhất tờ hãng CÙNG hãng (`sheetLow`), nên ghi tên bộ đó khi nó không phải bộ được chọn.
+      return null;
+    };
+    const used = controller ? null : usedOf();
     if (!controller) for (const c of ordered) {
       const f = makerCtl(c.model);
       if (!f) continue;
       controller = { model: c.model, make: c.make, src: { kind: "maker", supplierId: f.supplierId, n: f.n } };
-      ctlWhy = `theo datasheet hãng ${c.make}, NCC chưa chào; thấp nhất đủ ${c.total} chức năng truyền thông HSMT nêu${other ? `; NCC ${other.id} (không có dòng động cơ ${e.model}) chào ${other.o.model}, bậc cao hơn${sheetLow && CM.ctlKey(sheetLow.model) !== CM.ctlKey(c.model) ? ` ${sheetLow.model} (thấp nhất đủ theo tờ hãng ${sheetLow.make})` : ""}` : ""}`;
+      ctlWhy = `theo datasheet hãng ${c.make}, NCC chưa chào cho máy này; thấp nhất đủ ${c.total} chức năng truyền thông HSMT nêu${used ? `; ${CO.generalNote(used.id, used.model)}` : ""}`;
+      if (used) ctlGap = `Bộ điều khiển: ${CO.generalNote(used.id, used.model)} (NCC có lắp cho tổ máy này không).`;
       break;
     }
     // Suppliers: the one offering the alternator / controller first, then the rows' order; up to 3.
     // Only suppliers with a row of this engine (check reads each one's row); the alternator's supplier is named in its `why` otherwise.
     const order = [...new Set([ids.includes(altBy) ? altBy : null, ids.includes(ctlBy) ? ctlBy : null, ...ids].filter(Boolean))].slice(0, 3);
-    const supList = order.map((id) => { const r = rs.find((x) => x.u.supplierId === id); return { supplierId: id, n: r.u.n, line: r.u.line, why: `Có dòng động cơ ${e.model}${id === altBy ? `, chào đầu phát ${alternator.model}` : ""}${id === ctlBy ? `, chào bộ điều khiển ${controller.model}` : ""}` }; });
+    const supList = order.map((id) => { const r = id === ctlBy && ctlRow ? ctlRow : rs.find((x) => x.u.supplierId === id); return { supplierId: id, n: r.u.n, line: r.u.line, why: `Có dòng động cơ ${e.model}${id === altBy ? `, chào đầu phát ${alternator.model}` : ""}${id === ctlBy ? `, chào bộ điều khiển ${controller.model}` : ""}` }; });
     const r0 = rs[0];
     out.push({ composedId: `G${out.length + 1}`, composed: true,
       engine: { model: e.model, ...(e.make ? { make: e.make } : {}), src: { kind: "catalog", supplierId: r0.u.supplierId, n: r0.u.n, line: r0.u.line } },
@@ -8321,7 +8448,8 @@ function rankConfigsOf(result) {
 // Soát #1372 S6 (PR 4): cấu hình có bộ phận tìm trên internet (`isWebCfg`, src.kind "internet") không là "NCC chào trọn bộ" (web: chip
 // "Tìm trên internet"). Bản sao của luật này ở web: `cfgKind` của web/index.html (test suppliers/cfg-kind-web.test.mjs so hai bản).
 // PR 3d: đầu phát ghép (`altFill`) chưa là NCC chào trên dòng chào → không tính trọn bộ (web `cfgKind` chưa có vế này).
-export const wholeSupplier = (c) => !c.composed && !isWebCfg(c) && ["engine", "alternator", "controller"].every((p) => !!c[p]?.model && !c[p].fromMaker && c[p].src?.kind !== "maker" && !c[p].altFill);
+// ten-bdk-dung-may (Khoa 13/12/2026): a controller taken from a supplier's sentence not for this machine (`used`) is no offer.
+export const wholeSupplier = (c) => !c.composed && !isWebCfg(c) && ["engine", "alternator", "controller"].every((p) => !!c[p]?.model && !c[p].fromMaker && c[p].src?.kind !== "maker" && !c[p].altFill && !c[p].used);
 // Giữ 8 cấu hình (cờ GENBID_COMPOSED; trước đây check cắt 8 trước rankConfigs). `list`: các cấu hình qua trần, theo thứ tự xếp;
 // `over`: các cấu hình vượt trần hãng. Cấu hình giữ từ Tìm NCC (keptFind / keptWeb) ngoài 8 như trước.
 // Trần MỀM (điều phối 08/12/2026, câu 6): cấu hình vượt trần vẫn giữ nếu cấu hình thay chỗ nó (cấu hình cuối trong 8) có thêm
