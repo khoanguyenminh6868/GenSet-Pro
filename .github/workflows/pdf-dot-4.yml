@@ -25,9 +25,11 @@ jobs:
     timeout-minutes: 345
     strategy:
       fail-fast: false
-      max-parallel: 4
+      # Nhánh pdf-dot-4/tai-shanhua (Khoa duyệt 13/12/2026): CHỈ shanhua, một máy, chỉ link host shanhuachina.cn (links/shanhua.tsv
+      # đã lọc), sau 16:00 UTC; 401 / 403 / 429 hoặc một lần không phải PDF (CAPTCHA) thì dừng ngay, không thử lại.
+      max-parallel: 1
       matrix:
-        id: [gfe-power, mpmc-powertech, genlitec, plus-power, caterpillar, nanni-industries, denyo, fengmao-weifang, younes-bros, powerco-systems, shanhua, biao-xiamen, pramac, genesal-energy, hyundai-power-products, endress-stromerzeuger, rehlko, deman-power, innio-jenbacher, repower-gas, maverick-generators, cat-tianjin, yongcai-elecmama, huachai-deutz, jichai-huanneng, sanyu-kogyo, aj-power, lance-power, shengfeng-fuan, kingway-power]
+        id: [shanhua]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -41,7 +43,7 @@ jobs:
       - name: Tải + tách chữ
         run: |
           export PATH="/c/Program Files/Git/mingw64/bin:$PATH"
-          node pdf-dot-4/tai.mjs ${{ matrix.id }} --delay 2000 --min 320 --xpdf pdftotext || true
+          node pdf-dot-4/tai.mjs ${{ matrix.id }} --delay 2000 --min 320 --xpdf pdftotext --refuse 1 || true
       - name: Ghi chữ về nhánh
         if: always()
         run: |

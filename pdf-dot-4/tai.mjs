@@ -14,6 +14,8 @@ import { pdfText } from "../suppliers/crawl-datasheets.mjs";
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36";
 const args = process.argv.slice(2), id = args[0], opt = (k, d) => (args.includes(k) ? args[args.indexOf(k) + 1] : d);
 const DELAY = +opt("--delay", 2000), MIN = +opt("--min", 320), XPDF = opt("--xpdf", "pdftotext-xpdf");
+// --refuse N: stop after N answers in a row that are not a PDF (shanhua 13/12/2026: 1 = stop at the first, a CAPTCHA / login page)
+const REFUSE = +opt("--refuse", 3);
 const out = path.join("pdf-dot-4", "text", id);
 fs.mkdirSync(out, { recursive: true });
 const links = fs.readFileSync(`pdf-dot-4/links/${id}.tsv`, "utf8").split(/\r?\n/).filter(Boolean).map((l) => l.split("\t")[0]);
@@ -76,7 +78,7 @@ for (const u of links) {
   if (!buf) { log([u, String(r.status), "", "", "", "", file]); continue; }
   if (buf.subarray(0, 5).toString("latin1") !== "%PDF-") {
     log([u, "khong-pdf", buf.length, "", "", "", file]);
-    if (++refused >= 3) { console.log("3 lần liền không phải PDF (trang đăng nhập / CAPTCHA?): DỪNG"); fs.writeFileSync(path.join(out, "_dung.txt"), "khong-pdf\n"); break; }
+    if (++refused >= REFUSE) { console.log(`${REFUSE} lần liền không phải PDF (trang đăng nhập / CAPTCHA?): DỪNG`); fs.writeFileSync(path.join(out, "_dung.txt"), "khong-pdf\n"); break; }
     continue;
   }
   refused = 0;
