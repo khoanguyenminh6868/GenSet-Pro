@@ -3499,6 +3499,8 @@
       const bf = /^GMV\.BF /.test(title);
       const specs = [...spec("emission", "STAGE", c[ci + 1] === "Stage 0" ? null : c[ci + 1]), ...spec("dims", L.dims, c[ci + 3], "cm"), ...spec("weight", L.weight, c[ci + 4]),
         ...spec("tank", L.tank, /^\d+$/.test(c[ci + 5] || "") ? c[ci + 5] : null, "lt"), ...(bf ? [] : spec("noise", L.noise, /^\d{2}$/.test(c[ci + 7] || "") ? c[ci + 7] : null))];
+      // The build: the SS pages name the range "SuperSilent … Super soundproofed Canopy", TLC "Super Silent galvanized canopy".
+      if (!bf) for (const sp of specs) if (ENC_KEYS.has(sp.key)) sp.build = "enclosed";
       out.push(engine(ri, line, c[0], c[ci - 2], code, level(s50, p50), 50, specs));
       const p2 = level(s60, p60);
       if (p2) out.push(engine(ri, line, c[0], c[ci - 2], code, p2, 60, []));
