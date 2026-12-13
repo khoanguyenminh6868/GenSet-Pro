@@ -77,6 +77,8 @@ test("không có tên hãng trong dãy chữ: bóc như cũ ('SGC 420' của wes
 test("bảng thật: sunkings n116 và westinpower n1117 cho đúng bản ghi như trước", () => {
   const a = C.fromSupplier(only(cn("sunkings"), 116)).filter(V);
   assert.deepEqual(a.map((o) => [o.model, o.genset]), [["NTA855-G2A", "SHX-350"]]);
-  const b = C.fromSupplier(only(cn("westinpower"), 1117)).filter(V);
+  // (bảng tờ cũ: cn/ nay giữ bảng tờ đọc lại, PDF đợt 1a 13/12/2026)
+  const OLD_W = JSON.parse(fs.readFileSync(path.join(ROOT, "fixtures", "westinpower-to-cu.json"), "utf8")).specTables;
+  const b = C.fromSupplier({ ...cn("westinpower"), specTables: OLD_W.filter((t) => t.n === 1117) }).filter(V);
   assert.deepEqual(b.map((o) => [o.model, o.genset]), [["1106A-70TAG4", "TP220T"]]);
 });
