@@ -90,7 +90,8 @@ test("D: tỉ số nén 1104C-44TAG2 bỏ ô 18.3:1 của genlitec n1016; comprO
   const facts = modelFacts(cat, list);
   const tag2 = (facts.get("engine:1104C44TAG2") || []).filter((f) => f.key === "compr"), tag1 = (facts.get("engine:1104C44TAG1") || []).filter((f) => f.key === "compr");
   assert.ok(tag2.length >= 3 && tag1.length >= 1);
-  assert.ok(!tag2.some((f) => f.supplierId === "genlitec"), "còn số của genlitec");
+  // (PDF đợt 4b: hai tờ genlitec GPP113S6 / GPP100S5 ghi 18.2:1 / 18.23:1, như 6 NCC khác: chỉ số 18.3 của n1016 phải mất)
+  assert.ok(!tag2.some((f) => f.supplierId === "genlitec" && !/^18\.23?:1$/.test(String(f.value))), "còn số 18.3 của genlitec");
   assert.ok(!tag2.some((f) => /18\.3/.test(String(f.value))));
   for (const [k, ff] of [["TAG2", tag2], ["TAG1", tag1]]) {
     assert.equal(comprOff(ff, 18.2), null, `${k} 18.2`);
