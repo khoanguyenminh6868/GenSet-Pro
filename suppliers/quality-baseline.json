@@ -45,27 +45,27 @@
    }
   },
   "dims": {
-   "n": 27709,
+   "n": 27963,
    "valuePct": 100,
    "missingPct": {
-    "order": 55.5,
-    "enclosure": 81.1,
-    "unit": 28.2,
+    "order": 55.8,
+    "enclosure": 81.2,
+    "unit": 28.4,
     "ambiguous": 0.2
    }
   },
   "weight": {
-   "n": 24334,
+   "n": 24569,
    "valuePct": 100,
    "missingPct": {
-    "basis": 85.8,
-    "enclosure": 83.9,
-    "unit": 5.5,
+    "basis": 85.9,
+    "enclosure": 84.1,
+    "unit": 5.4,
     "ambiguous": 0.2
    }
   },
   "disp": {
-   "n": 15639,
+   "n": 15640,
    "valuePct": 99.2,
    "missingPct": {
     "number": 0.8,
@@ -73,10 +73,10 @@
    }
   },
   "bore": {
-   "n": 11847,
+   "n": 11986,
    "valuePct": 100,
    "missingPct": {
-    "unit": 21.6,
+    "unit": 22.2,
     "ambiguous": 0,
     "stroke": 1.2
    }
@@ -95,21 +95,21 @@
    "missingPct": {}
   },
   "speed": {
-   "n": 5642,
+   "n": 5644,
    "valuePct": 100,
    "missingPct": {
     "unit": 11.5
    }
   },
   "voltage": {
-   "n": 7477,
+   "n": 7479,
    "valuePct": 100,
    "missingPct": {
     "unit": 10.3
    }
   },
   "phase": {
-   "n": 6972,
+   "n": 6973,
    "valuePct": 100,
    "missingPct": {}
   },
@@ -121,20 +121,20 @@
    }
   },
   "tank": {
-   "n": 3315,
-   "valuePct": 71.8,
+   "n": 3316,
+   "valuePct": 71.7,
    "missingPct": {
     "enclosure": 57.3,
     "ambiguous": 0.1,
     "unit": 13.3,
-    "value": 28.2
+    "value": 28.3
    }
   },
   "engPower": {
-   "n": 9804,
+   "n": 9866,
    "valuePct": 99.9,
    "missingPct": {
-    "speed": 65.8,
+    "speed": 65.4,
     "unit": 2.6,
     "ambiguous": 1.4
    }
@@ -235,11 +235,11 @@
   }
  },
  "power": {
-  "n": 57944,
+  "n": 58231,
   "missingPct": {
-   "rating": 13.7,
-   "freq": 63.1,
-   "value": 9.6
+   "rating": 13.8,
+   "freq": 60.6,
+   "value": 9.5
   }
  },
  "conflicts": {
@@ -254,9 +254,9 @@
    "loose": 162
   },
   "bore": {
-   "before": 247,
-   "strict": 54,
-   "loose": 77
+   "before": 248,
+   "strict": 55,
+   "loose": 78
   },
   "compr": {
    "before": 143,
