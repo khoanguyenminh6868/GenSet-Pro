@@ -5,7 +5,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { test, expect, SEED } from "./fixtures.mjs";
+import { test, expect, SEED, openFilter } from "./fixtures.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.join(HERE, "..", "..");
 const IDS = ["awt-aiweite", "biao-xiamen", "superwatt-swt"];
@@ -34,6 +34,7 @@ async function sameAs(page, f, sort) {
 const open = async (page) => {
   await page.goto("/#to-may");
   await expect(page.locator("#catList tr[data-catitem]").first()).toBeVisible({ timeout: 60000 });
+  await openFilter(page);
 };
 // Số lần #catList được vẽ lại (mỗi lần gán innerHTML = một bản ghi childList).
 const countDraws = (page) => page.evaluate(() => { window.__draws = 0; new MutationObserver((ms) => { window.__draws += ms.filter((m) => m.type === "childList").length ? 1 : 0; }).observe(document.querySelector("#catList"), { childList: true }); });
