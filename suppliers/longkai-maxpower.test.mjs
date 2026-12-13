@@ -20,19 +20,25 @@ test("longkai-power: nguồn có đúng dòng 'Max power(with fan)' với số �
   }
 });
 
-test("longkai-power: 'Max power(with fan)' không thành standby tổ máy; thành engPower; prime / rated giữ", () => {
+test("longkai-power: 'Max power(with fan)' không thành standby tổ máy; thành engPower; prime / standby theo dòng đầu tờ", () => {
   const rs = C.fromSupplier(load("longkai-power"));
-  for (const [n, g, v] of CASES) {
+  for (const [n, g, v, sb] of CASES) {
     const mine = rs.filter((r) => r.n === n);
     assert.equal(mine.length, 2, String(n));
     for (const r of mine) {
       assert.equal(r.genset, g);
-      assert.equal(r.power.standby, undefined, `${n} ${r.kind}`);
-      assert.ok(r.power.prime && r.power.rated, `${n} prime / rated còn`);
-      // no-nho-bo-doc (12/12/2026): the engine's "Prime power | KW" of the same sheet is a second engPower beside it.
-      assert.deepEqual(r.specs.filter((s) => s.key === "engPower" && s.label === "Max power(with fan)").map((s) => s.value), [v], `${n} ${r.kind}`);
-      assert.ok(r.specs.filter((s) => s.key === "engPower").every((s) => s.label === "Max power(with fan)" || s.label === "Prime power"), `${n} ${r.kind}`);
+      // PDF đợt 1a đọc lại (Khoa 13/12/2026): standby là dòng "| LG460C | Standby Power: 572KW/715KVA" của đầu tờ (trước: bảng cũ không có
+      // standby, "Rated standard power" là rated); kW standby không bao giờ là số "Max power(with fan)" (n1149 "990W/1237.5KVA": W không K, không kW).
+      assert.ok(r.power.prime && r.power.standby, `${n} prime / standby`);
+      assert.equal(r.power.rated, undefined, `${n} ${r.kind}`);
+      assert.ok(r.power.standby.kW == null || r.power.standby.kW === sb, `${n} ${r.kind}`);
+      assert.notEqual(r.power.standby.kW, +v, `${n} ${r.kind}`);
     }
+    // engPower là thông số ĐỘNG CƠ (bộ đọc theo phần: chỉ bản ghi động cơ mang); nhãn "Max power(with fan)" giữ cạnh "Prime power" của động cơ.
+    const e = mine.find((r) => r.kind === "engine"), a = mine.find((r) => r.kind === "alternator");
+    assert.deepEqual(e.specs.filter((s) => s.key === "engPower" && s.label === "Max power(with fan)").map((s) => s.value), [v], String(n));
+    assert.ok(e.specs.filter((s) => s.key === "engPower").every((s) => s.label === "Max power(with fan)" || s.label === "Prime power"), String(n));
+    assert.equal(a.specs.filter((s) => s.key === "engPower").length, 0, String(n));
   }
 });
 
@@ -42,7 +48,10 @@ test("không NCC nào khác có chữ 'with fan' làm đổi công suất tổ m
     const s = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
     for (const r of C.fromSupplier(s)) {
       const w = (r.specs || []).find((x) => x.key === "engPower" && /with\s*fan/i.test(x.label));
-      if (w) assert.ok(!r.power?.standby || r.power.standby.kW !== +w.value, `${f} n${r.n}`);
+      // (longkai n1015 LG300SC: "| LG300SC | Standby Power: 330KW/412.5KVA" ở đầu tờ và "Rated net power(with fan) | Kw | 330" của động cơ
+      // cùng số: standby đọc từ dòng đầu tờ, dòng đó phải có trong bảng đã lưu)
+      const head = (r.lines?.rows || []).some((l) => String(l).includes(`Standby Power: ${r.power?.standby?.kW}KW/${r.power?.standby?.kVA}KVA`));
+      if (w) assert.ok(!r.power?.standby || r.power.standby.kW !== +w.value || head, `${f} n${r.n}`);
     }
   }
 });
