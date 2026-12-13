@@ -820,6 +820,16 @@
         "| 500MH | 3~ 50 Hz. 400V"
       ],
       "file": "sources/cgm-italia/1068.md"
+    },
+    {
+      "n": 5001,
+      "url": "https://www.cgmitalia.it/docs/2026-catalogo-industrial_1771315004.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| e80F | 80 | 64 | 88 | 70,4 | N45TE1P | E | 3A | 15,1 | 120 | B100 | 1.135 | 2100x1000x1800 | C100 | 1.390 | 2300x1085x1670 | 69 | QM100 | QA100"
+      ],
+      "file": "sources/cgm-italia/5001.md"
     }
   ],
   "confidence": "medium",
@@ -2946,6 +2956,37 @@
         "mm",
         "| Cilindrata – Displacement – Déplacement | 18560",
         "cc"
+      ]
+    },
+    {
+      "n": 5001,
+      "title": "Catalog 2026-catalogo-industrial — DATI TECNICI / TECHNICAL DATA (1500 RPM)",
+      "header": [
+        "| Model | Prime power kVA | Prime power kW | Stand-by power kVA | Stand-by power kW | Engine | M/E Engine governor | EU Emission standard | Consumption 3/4 load lt/hr | lt | Open base frame Model | Open base frame kg | Open base frame LxLWxH [mm] | Soundproof canopy Model | Soundproof canopy kg | Soundproof canopy LxLWxH [mm] | dB(A) at 7 mt | Manual panel Model | AMF panel Model"
+      ],
+      "rows": [
+        "| e80F | 80 | 64 | 88 | 70,4 | N45TE1P | E | 3A | 15,1 | 120 | B100 | 1.135 | 2100x1000x1800 | C100 | 1.390 | 2300x1085x1670 | 69 | QM100 | QA100",
+        "| e100F | 100 | 80 | 110 | 88 | N45TE2P | E | 3A | 18,8 | 120 | B100 | 1.155 | 2100x1000x1800 | C100 | 1.410 | 2300x1085x1670 | 69 | QM100 | QA100",
+        "| v10P | 10 | 8 | 11 | 8,8 | 403J-11G | M | 5 | 2 | 55 | B20 | 360 | 1400x700x1400 | C20 | 440 | 1580x735x1105 | 68 | QM45 | QA60",
+        "| v20P | 20 | 16 | 22 | 17,6 | 404J-22G | M | 5 | 4 | 55 | B20 | 495 | 1400x700x1400 | C20 | 590 | 1580x735x1105 | 68 | QM45 | QA60",
+        "| 30B | 30 | 24 | 33 | 26,4 | 4M6G6D0/S | E | 0 | 7,1 | 100 | B50 | 610 | 1650x850x1600 | C30 | 785 | 1800x885x1335 | 69 | QM45 | QA60",
+        "| 900B | 900 | 720 | 990 | 792 | 8M33G1000/5 | E | 0 | 143,7 | 400 | B800 | 7.170 | 4100x2010x2400 | C800 | 8.840 | 5450x2200x2650 | 70 | QM1000 | QA1000",
+        "| 1000B | 1000 | 800 | 1100 | 880 | 8M33G1100/5 | E | 0 | 154 | 400 | B800 | 7.220 | 4100x2010x2400 | C800 | 8.890 | 5450x2200x2650 | 70 | QM1000 | QA1000",
+        "| v280HY | 280 | 224 | 310 | 248 | DP086CDV | E | 5 | 42,8 | 250 | B300 | 2.461 | 2800x1310x1800 | C300 | 3.162 | 3700x1435x2250 | 69 | QM500 | QA500",
+        "| 1140CU | 1140 | 912 | 1254 | 1003,2 | KTA38-G9 | E | 0 | 196 | 400 | B1700 | 9.670 | 5000x2100x2600 | C1400 | 11.300 | 6680x2200x3300 | 70 | QM3000 | QA3000",
+        "| 2000CU | 2000 | 1600 | 2200 | 1760 | KTA50-G25 | E | 0 | 291 | 0 | B3000 | 20.500 | 7100x2650x3200 | SH40 | 26.000 | 12192x2438x2591 | 70 | QM3000 | QA3000",
+        "| 2500CU | 2500 | 2000 | 2750 | 2200 | QKS60G23 | E | 0 | 380 | 0 | B3000 | 20.500 | 7100x2650x3200 | SH40 | 26.500 | 12192x2438x2591 | 70 | QM3000 | QA3000",
+        "| 3000CU | 3000 | 2400 | 3300 | 2640 | QSK78-G36 | E | 0 | 450 | 0 | B3000 | 21.500 | 7100x2650x3200 | SH40 | 27.500 | 12192x2438x2591 | 70 | QM3000 | QA3000"
+      ]
+    },
+    {
+      "n": 5001,
+      "title": "Catalog 2026-catalogo-industrial — DATI TECNICI / TECHNICAL DATA (1500 RPM), chỉ dòng model",
+      "header": [
+        "| Model | Prime power kVA | Prime power kW | Stand-by power kVA | Stand-by power kW | Engine"
+      ],
+      "rows": [
+        "| v225B | 225 | 180 | 250 | 200 | 6M13G6D5/S"
       ]
     }
   ]
