@@ -2417,7 +2417,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P7.5-1S"
+        "Product Specifications for P7.5-1S",
+        "| 50 Hz Prime | 6.8 kVA / 6.8 kW",
+        "| 50 Hz Standby | 7.5 kVA / 7.5 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 403A-11G1"
       ],
       "file": "sources/fg-wilson/101.md"
     },
@@ -2427,7 +2431,13 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P7.5-4S"
+        "Product Specifications for P7.5-4S",
+        "| 50 Hz Prime | 6.8 kVA / 6.8 kW",
+        "| 50 Hz Standby | 7.5 kVA / 7.5 kW",
+        "| 60 Hz Prime | 8 kVA / 8 kW",
+        "| 60 Hz Standby | 8.8 kVA / 8.8 kW",
+        "| Frequency | 50 / 60 Hz",
+        "| Engine Model | Perkins® 403D-11G"
       ],
       "file": "sources/fg-wilson/102.md"
     },
@@ -2437,7 +2447,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P9.5-1"
+        "Product Specifications for P9.5-1",
+        "| 50 Hz Prime | 8.5 kVA / 6.8 kW",
+        "| 50 Hz Standby | 9.5 kVA / 7.6 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 403A-11G1"
       ],
       "file": "sources/fg-wilson/103.md"
     },
@@ -2447,7 +2461,13 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P9.5-4"
+        "Product Specifications for P9.5-4",
+        "| 50 Hz Prime | 8.5 kVA / 6.8 kW",
+        "| 50 Hz Standby | 9.5 kVA / 7.6 kW",
+        "| 60 Hz Prime | 10 kVA / 8 kW",
+        "| 60 Hz Standby | 11 kVA 8.8 kW",
+        "| Frequency | 50 / 60 Hz",
+        "| Engine Model | Perkins® 403D-11G"
       ],
       "file": "sources/fg-wilson/104.md"
     },
@@ -2457,7 +2477,13 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P11-6S"
+        "Product Specifications for P11-6S",
+        "| 50 Hz Prime | 10 kVA / 10 kW",
+        "| 50 Hz Standby | 11 kVA / 11 kW",
+        "| 60 Hz Prime | 12 kVA / 12 kW",
+        "| 60 Hz Standby | 13 kVA / 13 kW",
+        "| Frequency | 50 / 60 Hz",
+        "| Engine Model | Perkins® 403D-15G"
       ],
       "file": "sources/fg-wilson/105.md"
     },
@@ -2467,7 +2493,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P12-1S"
+        "Product Specifications for P12-1S",
+        "| 50 Hz Prime | 11 kVA / 11 kW",
+        "| 50 Hz Standby | 12 kVA / 12 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 403A-15G2"
       ],
       "file": "sources/fg-wilson/106.md"
     },
@@ -2477,7 +2507,13 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P13.5-6"
+        "Product Specifications for P13.5-6",
+        "| 50 Hz Prime | 12.5 kVA / 10 kW",
+        "| 50 Hz Standby | 13.5 kVA / 10.8 kW",
+        "| 60 Hz Prime | 15 kVA / 12 kW",
+        "| 60 Hz Standby | 16.5 kVA / 13.2 kW",
+        "| Frequency | 50 / 60 Hz",
+        "| Engine Model | Perkins® 403D-15G"
       ],
       "file": "sources/fg-wilson/107.md"
     },
@@ -2487,7 +2523,13 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P14-6S"
+        "Product Specifications for P14-6S",
+        "| 50 Hz Prime | 13 kVA / 13 kW",
+        "| 50 Hz Standby | 14 kVA / 14 kW",
+        "| 60 Hz Prime | 15.5 kVA / 15.5 kW",
+        "| 60 Hz Standby | 17 kVA / 17 kW",
+        "| Frequency | 50 / 60 Hz",
+        "| Engine Model | Perkins® 404D-22G1"
       ],
       "file": "sources/fg-wilson/108.md"
     },
@@ -2497,7 +2539,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P16-1"
+        "Product Specifications for P16-1",
+        "| 50 Hz Prime | 14.5 kVA / 11.6 kW",
+        "| 50 Hz Standby | 16 kVA / 12.8 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 403A-15G2"
       ],
       "file": "sources/fg-wilson/109.md"
     },
@@ -2507,7 +2553,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P16.5-1S"
+        "Product Specifications for P16.5-1S",
+        "| 50 Hz Prime | 15 kVA / 15 kW",
+        "| 50 Hz Standby | 16.5 kVA / 16.5 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 404A-22G1"
       ],
       "file": "sources/fg-wilson/110.md"
     },
@@ -2517,7 +2567,13 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P18-6"
+        "Product Specifications for P18-6",
+        "| 50 Hz Prime | 16.5 kVA / 13.2 kW",
+        "| 50 Hz Standby | 18 kVA / 14.4 kW",
+        "| 60 Hz Prime | 20 kVA / 16 kW",
+        "| 60 Hz Standby | 22 kVA / 17.6 kW",
+        "| Frequency | 50 / 60 Hz",
+        "| Engine Model | Perkins® 404D-22G1"
       ],
       "file": "sources/fg-wilson/111.md"
     },
@@ -2527,7 +2583,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P22-1"
+        "Product Specifications for P22-1",
+        "| 50 Hz Prime | 20 kVA / 16 kW",
+        "| 50 Hz Standby | 22 kVA / 17.6 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 404A-22G1"
       ],
       "file": "sources/fg-wilson/112.md"
     },
@@ -2537,7 +2597,13 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P22-6"
+        "Product Specifications for P22-6",
+        "| 50 Hz Prime | 20 kVA / 16 kW",
+        "| 50 Hz Standby | 22 kVA / 17.6 kW",
+        "| 60 Hz Prime | 22.5 kVA / 18 kW",
+        "| 60 Hz Standby | 25 kVA / 20 kW",
+        "| Frequency | 50 / 60 Hz",
+        "| Engine Model | Perkins® 404D-22G"
       ],
       "file": "sources/fg-wilson/113.md"
     },
@@ -2557,7 +2623,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P26-6S"
+        "Product Specifications for P26-6S",
+        "| 50 Hz Prime | 24 kVA / 24 kW",
+        "| 50 Hz Standby | 26 kVA / 26 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins®1103D-33G3"
       ],
       "file": "sources/fg-wilson/115.md"
     },
@@ -2567,7 +2637,13 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P26-3SU"
+        "Product Specifications for P26-3SU",
+        "| 50 Hz Prime | 24 kVA / 24 kW",
+        "| 50 Hz Standby | 26 kVA / 26 kW",
+        "| 60 Hz Prime | 27 kVA / 27 kW",
+        "| 60 Hz Standby | 30 kVA / 30 kW",
+        "| Frequency | 50 / 60 Hz",
+        "| Engine Model | Perkins® 1103A-33G1"
       ],
       "file": "sources/fg-wilson/116.md"
     },
@@ -2577,7 +2653,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P33-3"
+        "Product Specifications for P33-3",
+        "| 50 Hz Prime | 30 kVA / 24 kW",
+        "| 50 Hz Standby | 33 kVA / 26.4 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 1103A-33G1"
       ],
       "file": "sources/fg-wilson/117.md"
     },
@@ -2587,7 +2667,13 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P33-3U"
+        "Product Specifications for P33-3U",
+        "| 50 Hz Prime | 30 kVA / 24 kW",
+        "| 50 Hz Standby | 33 kVA / 26.4 kW",
+        "| 60 Hz Prime | 33.8 kVA / 27 kW",
+        "| 60 Hz Standby | 37.5 kVA / 30 kW",
+        "| Frequency | 50 / 60 Hz",
+        "| Engine Model | Perkins® 1103A-33G1"
       ],
       "file": "sources/fg-wilson/118.md"
     },
@@ -2597,7 +2683,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P33-6"
+        "Product Specifications for P33-6",
+        "| 50 Hz Prime | 30 kVA / 24 kW",
+        "| 50 Hz Standby | 33 kVA / 26.4 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 1103D-33G3"
       ],
       "file": "sources/fg-wilson/119.md"
     },
@@ -2607,7 +2697,13 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P40-3S"
+        "Product Specifications for P40-3S",
+        "| 50 Hz Prime | 36 kVA / 36 kW",
+        "| 50 Hz Standby | 40 kVA / 40 kW",
+        "| 60 Hz Prime | 40 kVA / 40 kW",
+        "| 60 Hz Standby | 45 kVA / 45 kW",
+        "| Frequency | 50 / 60 Hz",
+        "| Engine Model | Perkins® 1103A-33TG1"
       ],
       "file": "sources/fg-wilson/120.md"
     },
@@ -2617,7 +2713,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P40-4S"
+        "Product Specifications for P40-4S",
+        "| 50 Hz Prime | 36 kVA / 36 kW",
+        "| 50 Hz Standby | 40 kVA / 40 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 1103C-33TG2/3"
       ],
       "file": "sources/fg-wilson/121.md"
     },
@@ -2627,7 +2727,13 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P50-3"
+        "Product Specifications for P50-3",
+        "| 50 Hz Prime | 45 kVA / 36 kW",
+        "| 50 Hz Standby | 50 kVA / 40 kW",
+        "| 60 Hz Prime | 50 kVA / 40 kW",
+        "| 60 Hz Standby | 56.3 kVA / 45 kW",
+        "| Frequency | 50 / 60 Hz",
+        "| Engine Model | Perkins® 1103A-33TG1"
       ],
       "file": "sources/fg-wilson/122.md"
     },
@@ -2637,7 +2743,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P50-4"
+        "Product Specifications for P50-4",
+        "| 50 Hz Prime | 45 kVA / 36 kW",
+        "| 50 Hz Standby | 50 kVA / 40 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 1103C-33TG2/3"
       ],
       "file": "sources/fg-wilson/123.md"
     },
@@ -2647,7 +2757,13 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P50-5S"
+        "Product Specifications for P50-5S",
+        "| 50 Hz Prime | 45 kVA / 45 kW",
+        "| 50 Hz Standby | 50 kVA / 50 kW",
+        "| 60 Hz Prime | 55 kVA / 55 kW",
+        "| 60 Hz Standby | 60 kVA / 60 kW",
+        "| Frequency | 50 / 60 Hz",
+        "| Engine Model | Perkins® 1103A-33TG2"
       ],
       "file": "sources/fg-wilson/124.md"
     },
@@ -2657,7 +2773,13 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P55-3"
+        "Product Specifications for P55-3",
+        "| 50 Hz Prime | 50 kVA / 40 kW",
+        "| 50 Hz Standby | 55 kVA / 44 kW",
+        "| 60 Hz Prime | 62.5 kVA / 50 kW",
+        "| 60 Hz Standby | 62.5 kVA / 50 kW",
+        "| Frequency | 50 / 60 Hz",
+        "| Engine Model | Perkins® 1103A-33TG2"
       ],
       "file": "sources/fg-wilson/125.md"
     },
@@ -2667,7 +2789,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P55-4"
+        "Product Specifications for P55-4",
+        "| 50 Hz Prime | 50 kVA / 40 kW",
+        "| 50 Hz Standby | 55 kVA / 44 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 1104C-44TG2/3"
       ],
       "file": "sources/fg-wilson/126.md"
     },
@@ -2677,7 +2803,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P55-6S"
+        "Product Specifications for P55-6S",
+        "| 50 Hz Prime | 50 kVA / 50 kW",
+        "| 50 Hz Standby | 55 kVA / 55 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 1104D-44TG2/3"
       ],
       "file": "sources/fg-wilson/127.md"
     },
@@ -2687,7 +2817,13 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P65-5"
+        "Product Specifications for P65-5",
+        "| 50 Hz Prime | 60 kVA / 48 kW",
+        "| 50 Hz Standby | 65 kVA 52 kW",
+        "| 60 Hz Prime | 68.8 kVA 55 kW",
+        "| 60 Hz Standby | 75 kVA / 60 kW",
+        "| Frequency | 50 / 60 Hz",
+        "| Engine Model | Perkins® 1103A-33TG2"
       ],
       "file": "sources/fg-wilson/128.md"
     },
@@ -2697,7 +2833,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P65-6"
+        "Product Specifications for P65-6",
+        "| 50 Hz Prime | 60 kVA / 48 kW",
+        "| 50 Hz Standby | 65 kVA / 52 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 1104D-44TG2/3"
       ],
       "file": "sources/fg-wilson/129.md"
     },
@@ -2707,7 +2847,13 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P88-3"
+        "Product Specifications for P88-3",
+        "| 50 Hz Prime | 80 kVA / 64 kW",
+        "| 50 Hz Standby | 88 kVA / 70.4 kW",
+        "| 60 Hz Prime | 90 kVA / 72 kW",
+        "| 60 Hz Standby | 100 kVA / 80 kW",
+        "| Frequency | 50 / 60 Hz",
+        "| Engine Model | Perkins® 1104A-44TG2"
       ],
       "file": "sources/fg-wilson/130.md"
     },
@@ -2717,7 +2863,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P88-6"
+        "Product Specifications for P88-6",
+        "| 50 Hz Prime | 80 kVA / 64 kW",
+        "| 50 Hz Standby | 88 kVA / 70.4 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins®1104D-E44TAG1"
       ],
       "file": "sources/fg-wilson/131.md"
     },
@@ -2727,7 +2877,12 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P90-3S"
+        "Product Specifications for P90-3S",
+        "| 50 Hz Prime | 82 kVA / 82 kW",
+        "| 60 Hz Prime | 90 kVA / 90 kW",
+        "| 60 Hz Standby | 99.5 kVA / 99.5 kW",
+        "| Frequency | 50 / 60 Hz",
+        "| Engine Model | Perkins® 1104C-44TAG2"
       ],
       "file": "sources/fg-wilson/132.md"
     },
@@ -2737,7 +2892,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P90-6S"
+        "Product Specifications for P90-6S",
+        "| 50 Hz Prime | 82 kVA / 82 kW",
+        "| 50 Hz Standby | 90 kVA / 90 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 1104D-E44TAG2"
       ],
       "file": "sources/fg-wilson/133.md"
     },
@@ -2747,7 +2906,13 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P110-3"
+        "Product Specifications for P110-3",
+        "| 50 Hz Prime | 100 kVA / 80 kW",
+        "| 50 Hz Standby | 110 kVA / 88 kW",
+        "| 60 Hz Prime | 113 kVA / 90.4 kW",
+        "| 60 Hz Standby | 125 kVA / 100 kW",
+        "| Frequency | 50 / 60 Hz",
+        "| Engine Model | Perkins® 1104C-44TAG2"
       ],
       "file": "sources/fg-wilson/134.md"
     },
@@ -2757,7 +2922,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P110-6"
+        "Product Specifications for P110-6",
+        "| 50 Hz Prime | 100 kVA / 80 kW",
+        "| 50 Hz Standby | 110 kVA / 88 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins®1104D-E44TAG2"
       ],
       "file": "sources/fg-wilson/135.md"
     },
@@ -2767,7 +2936,13 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P150-5"
+        "Product Specifications for P150-5",
+        "| 50 Hz Prime | 135 kVA / 108 kW",
+        "| 50 Hz Standby | 150 kVA / 120 kW",
+        "| 60 Hz Prime | 150 kVA / 120 kW",
+        "| 60 Hz Standby | 165 kVA / 132 kW",
+        "| Frequency | 50 / 60 Hz",
+        "| Engine Model | Perkins® 1106A-70TG1"
       ],
       "file": "sources/fg-wilson/136.md"
     },
@@ -2777,7 +2952,13 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P165-5"
+        "Product Specifications for P165-5",
+        "| 50 Hz Prime | 150 kVA / 120 kW",
+        "| 50 Hz Standby | 165 kVA / 132 kW",
+        "| 60 Hz Prime | 168.8 kVA / 135 kW",
+        "| 60 Hz Standby | 187.5 kVA / 150 kW",
+        "| Frequency | 50 / 60 Hz",
+        "| Engine Model | Perkins® 1106A-70TAG2"
       ],
       "file": "sources/fg-wilson/137.md"
     },
@@ -2787,7 +2968,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P175-2"
+        "Product Specifications for P175-2",
+        "| 50 Hz Prime | 160 kVA / 128 kW",
+        "| 50 Hz Standby | 175 kVA / 140 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 1106D-E70TAG3"
       ],
       "file": "sources/fg-wilson/138.md"
     },
@@ -2797,7 +2982,13 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P200-3"
+        "Product Specifications for P200-3",
+        "| 50 Hz Prime | 180 kVA / 144 kW",
+        "| 50 Hz Standby | 200 kVA / 160 kW",
+        "| 60 Hz Prime | 200 kVA / 160 kW",
+        "| 60 Hz Standby | 218.8 kVA / 175 kW",
+        "| Frequency | 50 / 60 Hz",
+        "| Engine Model | Perkins® 1106A-70TAG3"
       ],
       "file": "sources/fg-wilson/139.md"
     },
@@ -2807,7 +2998,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P200-6"
+        "Product Specifications for P200-6",
+        "| 50 Hz Prime | 180 kVA / 144 kW",
+        "| 50 Hz Standby | 200 kVA / 160 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 1106D-E70TAG4"
       ],
       "file": "sources/fg-wilson/140.md"
     },
@@ -2817,7 +3012,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P220-3"
+        "Product Specifications for P220-3",
+        "| 50 Hz Prime | 200 kVA / 160 kW",
+        "| 50 Hz Standby | 220 kVA / 176 kW",
+        "| Frequency | 50 / 60 Hz",
+        "| Engine Model | Perkins® 1106A-70TAG4"
       ],
       "file": "sources/fg-wilson/141.md"
     },
@@ -2827,7 +3026,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P249-5"
+        "Product Specifications for P249-5",
+        "| 60 Hz Prime | 225 kVA / 180 kW",
+        "| 60 Hz Standby | 250 kVA / 200 kW",
+        "| Frequency | 60 Hz",
+        "| Engine Model | Perkins® 1506A-E88TAG2"
       ],
       "file": "sources/fg-wilson/142.md"
     },
@@ -2837,7 +3040,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P250-5"
+        "Product Specifications for P250-5",
+        "| 50 Hz Prime | 230 kVA / 184 kW",
+        "| 50 Hz Standby | 250 kVA / 200 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 1506A-E88TAG2"
       ],
       "file": "sources/fg-wilson/143.md"
     },
@@ -2847,7 +3054,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P275-2"
+        "Product Specifications for P275-2",
+        "| 50 Hz Prime | 250 kVA / 200 kW",
+        "| 50 Hz Standby | 275 kVA / 220 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 1506D-E88TAG4"
       ],
       "file": "sources/fg-wilson/144.md"
     },
@@ -2857,7 +3068,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P275-5"
+        "Product Specifications for P275-5",
+        "| 50 Hz Prime | 250 kVA / 200 kW",
+        "| 50 Hz Standby | 275 kVA / 220 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 1506A-E88TAG3"
       ],
       "file": "sources/fg-wilson/145.md"
     },
@@ -2867,7 +3082,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P300-4"
+        "Product Specifications for P300-4",
+        "| 50 Hz Prime | 275 kVA / 220 kW",
+        "| 50 Hz Standby | 300 kVA / 240 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 1506D-E88TAG4"
       ],
       "file": "sources/fg-wilson/146.md"
     },
@@ -2877,7 +3096,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P300-5"
+        "Product Specifications for P300-5",
+        "| 50 Hz Prime | 275 kVA / 220 kW",
+        "| 50 Hz Standby | 300 kVA / 240 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 1506A-E88TAG4"
       ],
       "file": "sources/fg-wilson/147.md"
     },
@@ -2887,7 +3110,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P313-5"
+        "Product Specifications for P313-5",
+        "| 60 Hz Prime | 281 kVA / 225 kW",
+        "| 60 Hz Standby | 313 kVA / 250 kW",
+        "| Frequency | 60 Hz",
+        "| Engine Model | Perkins® 1506A-E88TAG3"
       ],
       "file": "sources/fg-wilson/148.md"
     },
@@ -2897,7 +3124,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P344-5"
+        "Product Specifications for P344-5",
+        "| 60 Hz Prime | 313 kVA / 250 kW",
+        "| 60 Hz Standby | 344 kVA / 275 kW",
+        "| Frequency | 60 Hz",
+        "| Engine Model | Perkins® 1506A-E88TAG4"
       ],
       "file": "sources/fg-wilson/149.md"
     },
@@ -2907,7 +3138,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P375-4"
+        "Product Specifications for P375-4",
+        "| 60 Hz Prime | 338 kVA / 270 kW",
+        "| 60 Hz Standby | 375 kVA / 300 kW",
+        "| Frequency | 60 Hz",
+        "| Engine Model | Perkins® 1506D-E88TAG4"
       ],
       "file": "sources/fg-wilson/150.md"
     },
@@ -2917,7 +3152,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P895-1"
+        "Product Specifications for P895-1",
+        "| 60 Hz Prime | 813 kVA / 650 kW",
+        "| 60 Hz Standby | 895 kVA / 716 kW",
+        "| Frequency | 60 Hz",
+        "| Engine Model | Perkins® 2806A-E18TTAG6"
       ],
       "file": "sources/fg-wilson/151.md"
     },
@@ -2927,7 +3166,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P938-1"
+        "Product Specifications for P938-1",
+        "| 60 Hz Prime | 850 kVA / 680 kW",
+        "| 60 Hz Standby | 938 kVA / 750 kW",
+        "| Frequency | 60 Hz",
+        "| Engine Model | Perkins® 2806A-E18TTAG7"
       ],
       "file": "sources/fg-wilson/152.md"
     },
@@ -2937,7 +3180,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P375-5"
+        "Product Specifications for P375-5",
+        "| 60 Hz Prime | 338 kVA / 270 kW",
+        "| 60 Hz Standby | 375 kVA / 300 kW",
+        "| Frequency | 60 Hz",
+        "| Engine Model | Perkins® 1506A-E88TAG5"
       ],
       "file": "sources/fg-wilson/153.md"
     },
@@ -2947,7 +3194,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P400-3"
+        "Product Specifications for P400-3",
+        "| 50 Hz Prime | 350 kVA / 280 kW",
+        "| 50 Hz Standby | 400 kVA / 320 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 2206A-E13TAG2"
       ],
       "file": "sources/fg-wilson/154.md"
     },
@@ -2957,7 +3208,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P438-3"
+        "Product Specifications for P438-3",
+        "| 60 Hz Prime | 400 kVA / 320 kW",
+        "| 60 Hz Standby | 438 kVA / 350 kW",
+        "| Frequency | 60 Hz",
+        "| Engine Model | Perkins® 2206A-E13TAG5"
       ],
       "file": "sources/fg-wilson/155.md"
     },
@@ -2967,7 +3222,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P450-3"
+        "Product Specifications for P450-3",
+        "| 50 Hz Prime | 400 kVA / 320 kW",
+        "| 50 Hz Standby | 450 kVA / 360 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 2206A-E13TAG3"
       ],
       "file": "sources/fg-wilson/156.md"
     },
@@ -2977,7 +3236,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P500-3"
+        "Product Specifications for P500-3",
+        "| 50 Hz Prime | 455 kVA / 364 kW",
+        "| 50 Hz Standby | 500 kVA / 400 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 2506A-E15TAG1"
       ],
       "file": "sources/fg-wilson/157.md"
     },
@@ -2987,7 +3250,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P501-3"
+        "Product Specifications for P501-3",
+        "| 60 Hz Prime | 438 kVA / 350 kW",
+        "| 60 Hz Standby | 500 kVA / 400 kW",
+        "| Frequency | 60 Hz",
+        "| Engine Model | Perkins® 2206A-E13TAG6"
       ],
       "file": "sources/fg-wilson/158.md"
     },
@@ -2997,7 +3264,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P550-2"
+        "Product Specifications for P550-2",
+        "| 50 Hz Prime | 500 kVA / 400 kW",
+        "| 50 Hz Standby | 550 kVA / 440 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 2506D-E15TAG2"
       ],
       "file": "sources/fg-wilson/159.md"
     },
@@ -3007,7 +3278,10 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P563-3"
+        "Product Specifications for P563-3",
+        "| 60 Hz Standby | 563 kVA / 450 kW",
+        "| Frequency | 60 Hz",
+        "| Engine Model | Perkins® 2506A-E15TAG3"
       ],
       "file": "sources/fg-wilson/160.md"
     },
@@ -3017,7 +3291,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P605-3"
+        "Product Specifications for P605-3",
+        "| 50 Hz Prime | 550 kVA / 440 kW",
+        "| 50 Hz Standby | 605 kVA / 484 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 2806A-E18TAG1"
       ],
       "file": "sources/fg-wilson/161.md"
     },
@@ -3027,7 +3305,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P625-3"
+        "Product Specifications for P625-3",
+        "| 60 Hz Prime | 569 kVA / 455 kW",
+        "| 60 Hz Standby | 625 kVA / 500 kW",
+        "| Frequency | 60 Hz",
+        "| Engine Model | Perkins® 2506A-E15TAG4"
       ],
       "file": "sources/fg-wilson/162.md"
     },
@@ -3037,7 +3319,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P660-3"
+        "Product Specifications for P660-3",
+        "| 50 Hz Prime | 600 kVA / 480 kW",
+        "| 50 Hz Standby | 660 kVA / 528 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 2806A-E18TAG1A"
       ],
       "file": "sources/fg-wilson/163.md"
     },
@@ -3047,7 +3333,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P688-3"
+        "Product Specifications for P688-3",
+        "| 60 Hz Prime | 625 kVA / 500 kW",
+        "| 60 Hz Standby | 688 kVA / 550 kW",
+        "| Frequency | 60 Hz",
+        "| Engine Model | Perkins® 2806A-E18TAG1A"
       ],
       "file": "sources/fg-wilson/164.md"
     },
@@ -3057,7 +3347,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P715-3"
+        "Product Specifications for P715-3",
+        "| 50 Hz Prime | 650 kVA / 520 kW",
+        "| 50 Hz Standby | 715 kVA / 572 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 2806A-E18TAG2"
       ],
       "file": "sources/fg-wilson/165.md"
     },
@@ -3067,7 +3361,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P750-3"
+        "Product Specifications for P750-3",
+        "| 60 Hz Prime | 682 kVA / 545 kW",
+        "| 60 Hz Standby | 750 kVA / 600 kW",
+        "| Frequency | 60 Hz",
+        "| Engine Model | Perkins® 2806A-E18TAG3"
       ],
       "file": "sources/fg-wilson/166.md"
     },
@@ -3077,7 +3375,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P813-1"
+        "Product Specifications for P813-1",
+        "| 60 Hz Prime | 750 kVA / 600 kW",
+        "| 60 Hz Standby | 813 kVA / 650 kW",
+        "| Frequency | 60 Hz",
+        "| Engine Model | Perkins® 2806A-E18TTAG6A"
       ],
       "file": "sources/fg-wilson/167.md"
     },
@@ -3087,7 +3389,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P850-1"
+        "Product Specifications for P850-1",
+        "| 50 Hz Prime | 770 kVA / 616 kW",
+        "| 50 Hz Standby | 850 kVA / 680 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 2806A-E18TTAG5"
       ],
       "file": "sources/fg-wilson/168.md"
     },
@@ -3097,7 +3403,10 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P2500-1P"
+        "Product Specifications for P2500-1P",
+        "| 50 Hz Prime | 2500 kVA / 2000 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 4016-61TRG3X"
       ],
       "file": "sources/fg-wilson/169.md"
     },
@@ -3107,7 +3416,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P2000-3M / P2000-3"
+        "Product Specifications for P2000-3M / P2000-3",
+        "| 50 Hz Prime | 1850 kVA / 1480 kW",
+        "| 50 Hz Standby | 2000 kVA / 1600 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 4016-61TRG1"
       ],
       "file": "sources/fg-wilson/170.md"
     },
@@ -3117,7 +3430,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P2250-3M / P2250-3"
+        "Product Specifications for P2250-3M / P2250-3",
+        "| 50 Hz Prime | 2000 kVA / 1600 kW",
+        "| 50 Hz Standby | 2250 kVA / 1800 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 4016-61TRG2"
       ],
       "file": "sources/fg-wilson/171.md"
     },
@@ -3127,7 +3444,10 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P1000-1M / P1000-1"
+        "Product Specifications for P1000-1M / P1000-1",
+        "| 50 Hz Standby | 1000 kVA / 800 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 4008TAG1A"
       ],
       "file": "sources/fg-wilson/172.md"
     },
@@ -3137,7 +3457,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P1100-1M / P1100-1"
+        "Product Specifications for P1100-1M / P1100-1",
+        "| 50 Hz Prime | 1000 kVA / 800 kW",
+        "| 50 Hz Standby | 1100 kVA / 880 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 4008TAG2A"
       ],
       "file": "sources/fg-wilson/173.md"
     },
@@ -3147,7 +3471,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P1250-1M / P1250-1"
+        "Product Specifications for P1250-1M / P1250-1",
+        "| 50 Hz Prime | 1125 kVA / 900 kW",
+        "| 50 Hz Standby | 1250 kVA / 1000 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 4008-30TAG3"
       ],
       "file": "sources/fg-wilson/174.md"
     },
@@ -3157,7 +3485,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P1375-1M / P1375-1"
+        "Product Specifications for P1375-1M / P1375-1",
+        "| 50 Hz Prime | 1250 kVA / 1000 kW",
+        "| 50 Hz Standby | 1375 kVA / 1100 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 4012-46TWG2A"
       ],
       "file": "sources/fg-wilson/175.md"
     },
@@ -3167,7 +3499,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P1500-1M / P1500-1"
+        "Product Specifications for P1500-1M / P1500-1",
+        "| 50 Hz Prime | 1350 kVA / 1080 kW",
+        "| 50 Hz Standby | 1500 kVA / 1200 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 4012-46TWG3A"
       ],
       "file": "sources/fg-wilson/176.md"
     },
@@ -3177,7 +3513,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P1650-1M / P1650-1"
+        "Product Specifications for P1650-1M / P1650-1",
+        "| 50 Hz Prime | 1500 kVA / 1200 kW",
+        "| 50 Hz Standby | 1650 kVA / 1320 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 4012-46TAG2A"
       ],
       "file": "sources/fg-wilson/177.md"
     },
@@ -3187,7 +3527,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P1875-1M / P1875-1"
+        "Product Specifications for P1875-1M / P1875-1",
+        "| 50 Hz Prime | 1700 kVA / 1360 kW",
+        "| 50 Hz Standby | 1875 kVA / 1500 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 4012-46TAG3A"
       ],
       "file": "sources/fg-wilson/178.md"
     },
@@ -3197,7 +3541,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for P2500-3M / P2500-3"
+        "Product Specifications for P2500-3M / P2500-3",
+        "| 50 Hz Prime | 2250 kVA / 1800 kW",
+        "| 50 Hz Standby | 2500 kVA / 2000 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 4016-61TRG3"
       ],
       "file": "sources/fg-wilson/179.md"
     },
@@ -3207,7 +3555,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for PE2500-2 (High Voltage)"
+        "Product Specifications for PE2500-2 (High Voltage)",
+        "| 50 Hz Prime | 2250 kVA / 1800 kW",
+        "| 50 Hz Standby | 2500 kVA / 2000 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 5016AC-E61TRG3"
       ],
       "file": "sources/fg-wilson/180.md"
     },
@@ -3217,7 +3569,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for PE2500-2"
+        "Product Specifications for PE2500-2",
+        "| 50 Hz Prime | 2250 kVA / 1800 kW",
+        "| 50 Hz Standby | 2500 kVA / 2000 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 5016AC-E61TRG3"
       ],
       "file": "sources/fg-wilson/181.md"
     },
@@ -3227,7 +3583,11 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "Product Specifications for PE2500-1"
+        "Product Specifications for PE2500-1",
+        "| 50 Hz Prime | 2250 kVA / 1800 kW",
+        "| 50 Hz Standby | 2500 kVA / 2000 kW",
+        "| Frequency | 50 Hz",
+        "| Engine Model | Perkins® 5016A-E61TRG3"
       ],
       "file": "sources/fg-wilson/182.md"
     }
