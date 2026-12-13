@@ -3607,7 +3607,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P7.5-4S"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1002.md"
     },
@@ -3637,7 +3637,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P11-6S"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1005.md"
     },
@@ -3667,7 +3667,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P14-6S"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1008.md"
     },
@@ -3737,7 +3737,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P26-3SU"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1015.md"
     },
@@ -3747,7 +3747,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P33-3"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1016.md"
     },
@@ -3757,7 +3757,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P33-3U"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1017.md"
     },
@@ -3827,7 +3827,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P55-4"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1024.md"
     },
@@ -3837,7 +3837,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P55-6S"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1025.md"
     },
@@ -3857,7 +3857,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P65-6"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1027.md"
     },
@@ -3867,7 +3867,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P88-3"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1028.md"
     },
@@ -3877,7 +3877,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P88-6"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1029.md"
     },
@@ -3887,7 +3887,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P90-3S"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1030.md"
     },
@@ -3897,7 +3897,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P90-6S"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1031.md"
     },
@@ -3907,7 +3907,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P110-3"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1032.md"
     },
@@ -3917,7 +3917,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P110-6"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1033.md"
     },
@@ -3987,7 +3987,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P249-5"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1040.md"
     },
@@ -3997,7 +3997,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P250-5"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1041.md"
     },
@@ -4007,7 +4007,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P275-2"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1042.md"
     },
@@ -4017,7 +4017,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P275-5"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1043.md"
     },
@@ -4027,7 +4027,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P300-4"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1044.md"
     },
@@ -4037,7 +4037,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P300-5"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1045.md"
     },
@@ -4047,7 +4047,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P313-5"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1046.md"
     },
@@ -4057,7 +4057,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P344-5"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1047.md"
     },
@@ -4067,7 +4067,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P375-4"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1048.md"
     },
@@ -4077,7 +4077,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P895-1"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1049.md"
     },
@@ -4087,7 +4087,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P938-1"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1050.md"
     },
@@ -4097,7 +4097,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P375-5"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1051.md"
     },
@@ -4107,7 +4107,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P438-3"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1052.md"
     },
@@ -4117,7 +4117,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P450-3"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1053.md"
     },
@@ -4127,7 +4127,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P501-3"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1054.md"
     },
@@ -4137,7 +4137,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P550-2"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1055.md"
     },
@@ -4147,7 +4147,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P563-3"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1056.md"
     },
@@ -4157,7 +4157,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P605-3"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1057.md"
     },
@@ -4167,7 +4167,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P625-3"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1058.md"
     },
@@ -4177,7 +4177,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P660-3"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1059.md"
     },
@@ -4187,7 +4187,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P688-3"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1060.md"
     },
@@ -4197,7 +4197,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P715-3"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1061.md"
     },
@@ -4207,7 +4207,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P750-3"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1062.md"
     },
@@ -4217,7 +4217,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P813-1"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1063.md"
     },
@@ -4227,7 +4227,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "P850-1"
+        "| Voltage, Frequency | Prime"
       ],
       "file": "sources/fg-wilson/1064.md"
     },
