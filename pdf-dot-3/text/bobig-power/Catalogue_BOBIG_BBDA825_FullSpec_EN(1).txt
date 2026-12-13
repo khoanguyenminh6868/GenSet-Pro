@@ -1,0 +1,268 @@
+FUJIAN BOBIG ELECTRIC MACHINERY CO., LTD | BBDA825
+RELIABLE POWER. ENGINEERED FOR CRITICAL DUTY.
+| INDUSTRIAL DIESEL GENERATOR | SET
+BOBIG BBDA825 | Powered by Baudouin 6M33G825/5
+| PRP | ESP
+| FREQUENCY | PHASE
+POWER FACTOR
+| 750 kVA | 825 kVA | 50 Hz | 3 | 0.8
+| 600 kW | 660 kW | 4-wire
+lagging
+| Illustrative BOBIG silent | enclosure;
+| final | configuration shall follow the approved
+drawing.
+| Available voltage | Engine
+| 380/220V · 400/230V | · | 415/240V | Baudouin 6M33G825/5
+| Alternator | Controller
+| BOBIG BW-354FS | Deep Sea DSE7320 MKII
+| FUJIAN BOBIG ELECTRIC MACHINERY CO., LTD | www.bobigpower.com | 1
+| 01 | GENERATOR SET RATING & PACKAGE
+Complete imported generator set - prime and standby duty
+| PRP | ESP
+| RATED CURRENT | VOLTAGE
+SPEED
+| 750 kVA | 825 kVA | ≥1043 A | 380-415 V | 1500 rpm
+| 600 kW | 660 kW | 415V · PF 0.8 | 3P-4W | 50 Hz
+| GENERATOR | SET PERFORMANCE
+| Generator set construction | Prime power
+| BOBIG BBDA825, complete imported generator set | 750 kVA / 600 kW
+manufactured and assembled by Fujian Bobig Electric
+Machinery Co., Ltd.
+| Standby power | Power factor
+| 825 kVA / 660 kW | 0.8 lagging
+| Frequency / phase | Rated current
+| 50 Hz / 3 phase - 4 wire | ≥1043 A at 415 V, PF 0.8
+| Overload capability | Performance class
+| 110% PRP for 1 hour in every 12 hours | ISO 8528-5 G3 or equivalent
+| First-step load acceptance | Fuel consumption
+| ≥ 60% of PRP, OEM-configured and factory verified | 159.5 L/h at 100% PRP and 174.8 L/h at 100% ESP;
+manufacturer tolerance ±5%.
+| Integrated fuel tank | Supply condition
+| Usable capacity ≥ 1,400 L; ≥ 8 h operation at 100% load | Brand-new, production year 2026 onward, unused
+COMPLETE PACKAGE
+| ✓ | Silent generator set with factory-standard canopy
+| ✓ | 24 VDC dry battery set, battery cables and automatic charger
+| ✓ | Automatic jacket-water heater ≥2 kW
+| ✓ | Fuel-water separator for electronic common-rail injection
+| ✓ | Hospital-grade silencer and stainless flexible bellow
+| ✓ | First fill of lubricating oil and coolant before delivery
+| FUJIAN BOBIG ELECTRIC MACHINERY CO., LTD | www.bobigpower.com | 2
+| 02 | ENGINE CORE SPECIFICATION
+Baudouin 6M33G825/5 electronic common-rail diesel engine
+| BASIC | ENGINE DATA
+| Brand / model | Engine type
+| Baudouin 6M33G825/5 | Diesel, 4-stroke
+| Cylinders / valves | Bore × stroke
+| 6 in-line / 24 | 150 × 185 mm
+| Displacement | Compression ratio
+| 19.6 L | 15 : 1
+| Cooling system | Aspiration
+| Liquid, water + 50% antifreeze | Turbocharged and aftercooled
+| Aftercooler | Injection system
+| Air-to-air | Direct injection, high-pressure common rail
+| Governor | Speed stability
+| ECU electronic governor | ECU governor steady-state speed stability ≤ ±0.5% at constant
+load. This is the engine frequency-response reference under
+ISO 8528-5 Class G3.
+| POWER, COOLING | AND
+EXHAUST
+| Gross engine output | Net engine output
+| PRP 675 kWm / ESP 725 kWm at 1500 rpm | PRP 651 kWm / ESP 701 kWm at 1500 rpm
+| Radiator ambient capability | Cooling airflow
+| Up to 50°C at 100% ESP in open condition, subject | to
+| the | 840 m³/min with standard radiator
+Baudouin application note
+| Exhaust temperature after turbo | Maximum exhaust back pressure
+| 550°C max. | 75 mbar
+| Minimum exhaust pipe diameter | Fuel consumption
+| 200 mm | 100% PRP: 159.5 L/h; 100% ESP: | 174.8
+| L/h; | tolerance | ±5%
+| FUJIAN BOBIG ELECTRIC MACHINERY CO., LTD | www.bobigpower.com | 3
+| 03 | ENGINE AUXILIARIES & LOAD RESPONSE
+Starting readiness, maintenance systems and transient performance
+| 01 ELECTRONIC FUEL SYSTEM | 02 JACKET-WATER HEATER
+| High-pressure common-rail injection with ECU control. Fuel-water | Automatic coolant heater, rated ≥2 kW, continuously maintaining
+| separator is included to protect the electronic injectors. | engine readiness for immediate start and ≥60% first-step load.
+| 03 STARTING SYSTEM | 04 MAINTENANCE EQUIPMENT
+| 24 VDC starter system with two maintenance-free 12 V dry | Manual lubricating-oil drain pump, service drain hose, replaceable
+| batteries, sized for at least three consecutive starts, and | oil/fuel filters and accessible service points.
+automatic battery charger.
+| 05 ECU DIAGNOSTICS | 06 LOAD RESPONSE
+| Electronic engine ECU supports self-diagnostics, fault-code | Engine governor steady-state speed stability is ≤ ±0.5% under
+| reading and event/fault history through CAN SAE J1939 and | the ISO 8528-5 Class G3 reference. Complete generator-set
+| DSE7320 MKII. | G3 performance and first-step load acceptance ≥60% PRP
+are package-level characteristics to be guaranteed and factory
+verified by BOBIG.
+| 07 AIR FILTRATION | 08 FLUID SUPPLY
+| Heavy-duty dry-type air cleaner with service indicator, suitable for | Engine is supplied with initial lubricating oil and coolant charge
+| industrial and tropical duty. | before delivery and commissioning.
+ELECTRICAL SYSTEM
+| System voltage | Starter motor
+| 24 VDC, negative | ground | 8.5 kW
+| Charging alternator | Cold start readiness
+| 55 A | Coolant heater fitted
+| for | immediate-load
+| standby | duty
+| FUJIAN BOBIG ELECTRIC MACHINERY CO., LTD | www.bobigpower.com | 4
+| 04 | ALTERNATOR SYSTEM
+BOBIG BW-354FS with digital AVR
+ELECTRICAL RATING
+BOBIG BW-354FS
+| Official technical specification according to the BOBIG BW-354FS catalogue attached to the | tender
+dossier
+| Brand / model | Rated power
+| BOBIG / BW-354FS | 750 kVA / 600 kW at 50 Hz
+| Generator-set standby rating | Voltage / phase
+| 825 kVA / 660 kW - package-level rating subject to signed | 220/380 V or 230/400 V / 3 phase
+| - | 4 wire
+BOBIG declaration and factory test
+| Power factor | Speed / poles
+| 0.8 | 1500 rpm / 4 poles
+| Construction | Insulation / protection
+| Synchronous, self-excited, brushless, single bearing | Class H / IP23
+| Voltage regulator | Voltage regulation system
+| Digital AVR | Electronic
+| Voltage fluctuation | Total harmonic distortion
+| ±1% | ≤5% at all non-linear load
+levels
+POWER QUALITY
+| A WAVEFORM QUALITY | B GENERATOR SET HARMONIC GUARANTEE
+| THD ≤5% at all non-linear load levels in the BOBIG BW- | The BOBIG BBDA825 is configured with BW-354FS alternator
+| 354FS alternator specification. | and guarantees THD ≤5% at all non-linear load levels.
+| C VOLTAGE RECOVERY | D APPLICABLE STANDARDS
+| Digital AVR and electronic voltage regulation maintain ±1% | Generator set and alternator are designed, manufactured and
+| voltage stability during load changes. | tested to ISO 8528, GB/T 2820 and applicable IEC 60034
+requirements.
+| FUJIAN BOBIG ELECTRIC MACHINERY CO., LTD | www.bobigpower.com | 5
+| 05 | CONTROL & PROTECTION
+Deep Sea DSE7320 MKII AMF control module
+| CORE | FUNCTIONS
+| 01 AMF OPERATION | 02 SECURE CONFIGURATION
+| Automatic mains monitoring, engine start/stop and load transfer | Enhanced 4-line back-lit LCD, multi-level PIN-protected front-
+| command for standby operation. | panel editor and PC configuration.
+| 03 EVENT AND DATA LOGGING | 04 COMMUNICATIONS
+| Event/fault history, performance monitoring and data logging of up | USB, RS232 and RS485 with Modbus RTU, DSENet expansion
+| to 10 parameters. | and CAN ECU/ECM support.
+MEASUREMENTS AND PROTECTION
+| ✓ | Generator voltage, current and frequency on three phases
+| ✓ | Mains voltage and frequency
+| ✓ | kW, kVA, power factor and energy information
+| ✓ | Oil pressure, coolant temperature and engine speed
+| ✓ | Battery voltage, charger status and running hours
+| ✓ | Over-speed and under/over-frequency shutdown
+| ✓ | Low oil pressure and high coolant temperature shutdown
+| ✓ | Overload, under/over-voltage and sensor-fault protection
+| ✓ | Fail-to-start, emergency-stop and charge-fail alarm
+| ✓ | ECU diagnostic fault codes through CAN/J1939
+CONTROLLER SPECIFICATIONS
+| Model | Supply
+| DSE7320 MKII | 8-35 VDC
+| Voltage sensing | Current sensing
+| 15-415 V phase-neutral; | 25-720
+| V | phase-phase | 1 A / 5 A CT inputs
+| Operating temperature | Front protection
+| -30°C to +70°C | IP65 with supplied gasket
+| FUJIAN BOBIG ELECTRIC MACHINERY CO., LTD | www.bobigpower.com | 6
+| 06 | SILENT CANOPY & BASE FRAME
+BOBIG factory-standard acoustic enclosure for tropical operation
+ACOUSTIC ENCLOSURE
+| 01 FACTORY-STANDARD DESIGN | 02 TROPICAL COOLING
+| The silent enclosure is designed and manufactured as an integral | Air inlet, outlet and radiator discharge are sized for continuous
+| part of the imported generator set, with matched airflow and | operation at 100% rated load in ambient temperature ≥50°C.
+service access.
+| 03 CONSTRUCTION | 04 ACOUSTIC LINING
+| Steel sheet thickness ≥2.0 mm, high-strength frame, UV-resistant | High-density fire-resistant mineral wool (Rockwool), IS 8183 or
+| powder coating and anti-corrosion surface treatment. | equivalent, protected by perforated lining.
+| 05 SERVICE ACCESS | 06 SAFETY AND HANDLING
+| Lockable side doors aligned with oil and fuel filters; reinforced | External emergency-stop button and
+| integrated | lifting
+| points | on
+| viewing window for the control panel. | the enclosure/base frame.
+| BASE FRAME AND VIBRATION | CONTROL
+| Base frame | Fuel tank
+| High-strength welded steel, integral fuel tank | Usable capacity ≥1,400 L; base-frame mounted
+| Anti-vibration mounts | Vibration isolation
+| Industrial AVM between engine/alternator and base frame | ≥95%
+| Noise measurement | Weather protection
+| ISO 8528-10 or ISO 3744, under manufacturer test conditions | Rain-resistant louvres, drainage and sealed cable
+entries
+| FUJIAN BOBIG ELECTRIC MACHINERY CO., LTD | www.bobigpower.com | 7
+| 07 | EXHAUST, FUEL & INSTALLATION ACCESSORIES
+Complete package accessories for safe installation and operation
+EXHAUST AND SILENCING SYSTEM
+| 01 HOSPITAL-GRADE SILENCER | 02 FLEXIBLE BELLOW
+| High-attenuation silencer with minimum sound reduction of 25-35 | Stainless-steel exhaust bellow between engine and fixed exhaust
+| dB(A). | piping to absorb vibration and thermal movement.
+| 03 EXHAUST PIPING | 04 EXTERNAL TERMINATION
+| Black steel or stainless steel pipe, mineral-wool insulation and | Automatic rain cap and spring-isolated pipe supports where the
+| external aluminium cladding. | outlet is routed outdoors.
+STANDARD ACCESSORIES
+| ✓ Dry-type starting batteries and interconnection cables | ✓ Automatic battery charger
+| ✓ Automatic jacket-water heater ≥2 kW | ✓ Primary fuel filter with water separator
+| ✓ Manual lubricating-oil drain pump and service hose | ✓ Initial oil and coolant charge
+| ✓ Grounding terminals for enclosure, base frame and alternator | ✓ Operation manual, wiring diagram, factory
+| test | certificate
+and
+| neutral | packing list
+INSTALLATION INTERFACE
+| Generator output | Earthing
+| 3P4W, 380-415 V, 50 Hz, rated current ≥1043 | A
+Enclosure and alternator neutral connected to common project
+earth; target ≤4 Ω
+| Exhaust connection | ATS interface
+| Minimum engine outlet diameter 200 mm; final | routing
+| per | site
+Dry-contact start/stop and status signals compatible with
+external ATS controller
+| FUJIAN BOBIG ELECTRIC MACHINERY CO., LTD | www.bobigpower.com | 8
+| 08 | STANDARDS & FACTORY TESTING
+International compliance and project-specific performance verification
+APPLICABLE STANDARDS
+| ISO 8528-1 / ISO 3046 | ISO 8528-5 G3
+| Rating definitions, engine and generator set performance | Transient frequency and voltage performance
+| ISO 8528-10 / ISO 3744 | IEC 60034 / ISO 8528-3
+| Acoustic test method | Alternator design and performance
+| ISO 9001 / ISO 14001 / CE | IEC 60529
+| BOBIG quality, environmental management and product | Controller/front-panel ingress protection
+certification
+| FACTORY ACCEPTANCE AND | ROUTINE TESTS
+| ✓ | Visual inspection, nameplate and package completeness
+✓ Insulation resistance and electrical continuity
+| ✓ | No-load voltage/frequency stability and phase sequence | ✓ Load test at 25%, 50%, 75%, 100% PRP and overload where
+| ✓ | First-step load acceptance ≥60% PRP and transient recovery
+applicable
+| ✓ | Automatic start/stop and AMF signal simulation
+✓ Protection tests: low oil pressure, high coolant temperature,
+| ✓ | overspeed, overload and emergency stop
+| THD verification ≤5% for complete generator set configuration | ✓ Fuel-consumption verification at rated load
+✓ Noise measurement in accordance with ISO 8528-10 or ISO
+3744
+DOCUMENTATION SUPPLIED
+| Technical catalogue | Certificates
+| English original and Vietnamese translation | CO/CQ, factory test report and relevant ISO certificates
+| Operation documents | Warranty
+| Operator manual, maintenance schedule and | wiring
+| diagrams | Minimum 24 months or 2,000 running hours, whichever occurs
+first
+| FUJIAN BOBIG ELECTRIC MACHINERY CO., LTD | www.bobigpower.com | 9
+| 09 | SCOPE, REFERENCES & BOBIG DECLARATION
+Component traceability and BBDA825 package-level technical guarantee
+PRINCIPAL COMPONENTS
+| Component | Model
+| Generator set | BOBIG BBDA825
+| Engine | Baudouin 6M33G825/5
+| Alternator | BOBIG BW-354FS
+| Controller | Deep Sea DSE7320 MKII
+| BOBIG MANUFACTURER'S | TECHNICAL
+COMPLIANCE DECLARATION
+Fujian Bobig Electric Machinery Co., Ltd. declares that the complete diesel generator set model BBDA825, powered by Baudouin
+6M33G825/5 engine, equipped with BOBIG BW-354FS alternator and Deep Sea DSE7320 MKII controller, is designed, assembled
+and factory-tested by BOBIG. The Baudouin engine datasheet dated 22/03/2023 states gross PRP/ESP output of 675/725 kWm, net
+PRP/ESP output of 651/701 kWm, fuel consumption of 159.5 L/h at 100% PRP and 174.8 L/h at 100% ESP with ±5% tolerance. The
+BOBIG BW-354FS alternator catalogue states 750kVA/600kW rated output, Digital AVR, Class H, IP23, ±1% voltage fluctuation and
+THD ≤5% at all non-linear load levels. BOBIG configures and guarantees the complete BBDA825 package at 750kVA/600kW Prime
+and 825kVA/660kW Standby together with all package-level characteristics stated herein. Package-level items, particularly 825kVA
+standby operation with BW-354FS, ISO 8528-5 G3, first-step load acceptance ≥60% PRP, silent-canopy operation at ≥50°C and THD
+verification, shall be supported by this signed and stamped BOBIG declaration and the Factory Test Report for the actual BBDA825
+generator set.
+| FUJIAN BOBIG ELECTRIC MACHINERY CO., LTD | www.bobigpower.com | 10
