@@ -6,3 +6,4 @@
 - Cả 4: kiểm chữ bằng mã riêng 0 thiếu; spec-diff 0 đổi; verify 0 lỗi; top 30 mọi dòng đổi có nguyên nhân; tờ chờ luật "model chưa có trên web / khác động cơ" liệt kê ở `.tsv`.
 - Chưa làm: powerzoo (801 tờ chữ có sẵn) và đợt 2 (8 NCC). Script tạm của phiên ở /tmp (mất khi container đóng): run.sh / ins.mjs (chèn cn giữ n theo URL) / check.mjs / topcmp.mjs — phiên mới viết lại theo mô tả mục 5 báo cáo.
 - Câu chờ Khoa: 4 câu cuối báo cáo (tên "（S）" sanq, luật kg/kVA, tờ tải hai lần, "EPS" của agg).
+- 2026-12-13T04:00Z: CI xanh toàn bộ + gộp sạch (base main) cả 4: #1571 3d3aff48 · #1572 c1e1ff2e · #1577 fb411d63 · #1578 497343e7. Chờ điều phối / Khoa; không merge.
