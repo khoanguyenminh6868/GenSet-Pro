@@ -210,7 +210,8 @@
   // phát và động cơ diesel" (IB2300080302: the controller of the set).
   // "Động cơ và đầu phát: Đồng bộ một thương hiệu" (IB2300343943), "Đầu phát và động cơ: Đồng bộ nhà sản xuất" (IB2300083611),
   // "Cùng được sản xuất bởi nhà sản xuất tổ máy phát điện" (IB2200063776, one row a part) say the same (soát #1529 N4).
-  const SYNC_SAME = /cùng\s*((một|01|1)\s*(\(\s*một\s*\)\s*)?)?(với\s*)?(hãng|thương\s*hiệu|nhãn\s*hiệu|nhà\s*sản\s*xuất)|cùng\s*được\s*(sản\s*xuất|chế\s*tạo)\s*bởi\s*(chính\s*)?(hãng|nhà\s*sản\s*xuất)|(từ|bởi|do)\s*(cùng\s*)?(một|01|1)\s*(hãng|nhà\s*sản\s*xuất)|đồng\s*bộ\s*(chính\s*hãng|((một|01|1)\s*)?thương\s*hiệu|nhà\s*sản\s*xuất|(từ|bởi)\s*(chính\s*)?(hãng|nhà\s*sản\s*xuất))|(do|bởi|được)\s*(chính\s*)?(hãng|nhà)\s*sản\s*xuất\s*(tổ\s*máy|máy\s*phát(\s*điện)?)\s*(sản\s*xuất|chế\s*tạo|thiết\s*kế)/i;
+  // So does "Đồng bộ với thương hiệu đầu phát điện" in the engine's row (IB2400564384, a PDF of two columns; Khoa 13/12/2026).
+  const SYNC_SAME = /cùng\s*((một|01|1)\s*(\(\s*một\s*\)\s*)?)?(với\s*)?(hãng|thương\s*hiệu|nhãn\s*hiệu|nhà\s*sản\s*xuất)|cùng\s*được\s*(sản\s*xuất|chế\s*tạo)\s*bởi\s*(chính\s*)?(hãng|nhà\s*sản\s*xuất)|(từ|bởi|do)\s*(cùng\s*)?(một|01|1)\s*(hãng|nhà\s*sản\s*xuất)|đồng\s*bộ\s*(chính\s*hãng|((một|01|1)\s*)?thương\s*hiệu|với\s*(thương|nhãn)\s*hiệu|nhà\s*sản\s*xuất|(từ|bởi)\s*(chính\s*)?(hãng|nhà\s*sản\s*xuất))|(do|bởi|được)\s*(chính\s*)?(hãng|nhà)\s*sản\s*xuất\s*(tổ\s*máy|máy\s*phát(\s*điện)?)\s*(sản\s*xuất|chế\s*tạo|thiết\s*kế)/i;
   // "trong đó 2 trong 3 bộ phận ... cùng một hãng", "2 trong 3 bộ phần chính ... cùng thương hiệu": the count without "đồng bộ" before it.
   const SYNC_COUNT = /(^|[^\d])(0?2|hai)\s*(trong|\/|trên)\s*(0?3|ba)\s*(bộ\s*ph|thành\s*ph|\()/i;
   const SYNC_NOT = /chịu\s*trách\s*nhiệm|h[oò][àa]\s*đồng\s*bộ|\bATS\b|đấu\s*nối|vật\s*liệu|bộ\s*sạc|sạc\s*ắc|bồn|téc|phụ\s*tùng|hiện\s*hữu/i;
@@ -218,7 +219,8 @@
   // chống ồn, ATS do cùng một nhà sản xuất": IB2200021336, IB2300046166, IB2400043707) does not stop the clause: the parts
   // before it are still asked. An ATS anywhere else (its own clause, "Bộ ATS … đấu nối đồng bộ") still does.
   // So is "…, khung vỏ máy, bộ chuyển nguồn tự động (ATS) được sản xuất đồng bộ cùng nhà sản xuất máy phát điện" (IB2500372309).
-  const SYNC_ATS_ITEM = /(,|\bvà)\s*((tủ|bộ)\s*)?(chuyển\s*(đổi\s*)?nguồn(\s*tự\s*động)?\s*)?\(?ATS\b\)?(?=\s*(,|và|do|cùng|được|đồng|$))/gi;
+  // "… bảng điều khiển và tủ tự động chuyển nguồn ATS yêu cầu cùng một hãng" (IB2200021336, the value of a two-column cell) too.
+  const SYNC_ATS_ITEM = /(,|\bvà)\s*((tủ|bộ)\s*)?(tự\s*động\s*)?(chuyển\s*(đổi\s*)?nguồn(\s*tự\s*động)?\s*)?\(?ATS\b\)?(?=\s*(,|và|do|cùng|được|đồng|yêu\s*cầu|$))/gi;
   // A choice between configurations ("đáp ứng một trong bốn tổ hợp: cùng thương hiệu với tổ máy; động cơ G7 + …",
   // IB2500287209) or "cùng một hãng … hoặc là cấu hình được nhà sản xuất tổ máy xác nhận" (IB2600511196): the same make is
   // one of the ways, not a requirement.
@@ -315,10 +317,86 @@
   const SET_MAKER_ASK = new RegExp(String.raw`(?:cùng|đồng\s*bộ|\blà)[^.;]{0,50}?(?:thương\s*hiệu|nhãn\s*hiệu|hãng|nhà\s*(?:sản\s*xuất|chế\s*tạo))[^.;]{0,40}?${SET_W}`, "i");
   const SET_SITE = new RegExp(String.raw`website\s*(?:của\s*)?(?:hãng|nhà)\s*(?:sản\s*xuất)?\s*(?:${SET_W}|${GEN_W})`, "gi");
   const SET_MAKER_NOT = /nhà\s*thầu\s*(?:phải\s*)?(?:là|được)\b|đại\s*lý|ủy\s*quyền|uỷ\s*quyền|\bMAF\b|không\s*(?:cần\s*|bắt\s*buộc\s*)?cùng|vỏ\s*(?:chống|cách|giảm)|cách\s*âm|\btủ\b/i;
+  // Two-column tables of a PDF HSMT (pdftotext -layout, Khoa 13/12/2026: "ghép cột theo vị trí chữ"): the value of a row wraps over
+  // lines in the right column, and the row's label, set in the middle of it, comes out between them ("Tổ máy phát điện phải là loại
+  // đồng bộ với động cơ dầu" / "diesel, đầu phát điện và bộ điều khiển tích hợp được thiết" / "-   Tính đồng bộ thương hiệu   kế, sản
+  // xuất và lắp ráp bởi một nhà sản xuất duy nhất", IB2400367420), so no line holds the sentence. By the position of the letters: the
+  // right column is where the lines that hold only it start (indented 12 or more, ±2); a cell is its lines from one that starts a
+  // sentence (upper case, a digit or a bullet, after a line that ends one) to the next; the text left of the column on the lines of a
+  // cell is the row's label. A cell with label text on a line after its first (the label chen into the value) is written as ONE line:
+  // label, then the value; every other line stays as it is (a text with no indentation, a past lot's summary, is the same text).
+  function unColumn(lines) {
+    const ind = (l) => l.search(/\S/), starts = (s) => /^[\p{Lu}\d+\-•*–(“"]/u.test(s), ends = (s) => /[.:;!?]\s*$/.test(s);
+    // src: for a line written from a cell, the lines of the text it was made of (the quote stays a line of the text, word for word).
+    const out = lines.slice(), src = [];
+    // Each line against the column x: { left, right } (right from x on, left before it) or null when the line is not of the table.
+    // A third column after the value (the "Đạt / Không đạt" of an evaluation table, four spaces or more on) is not the value.
+    const value = (s) => s.split(/\s{4,}/)[0].trim();
+    const split = (l, x) => { const r = split0(l, x); return r && { left: r.left, right: value(r.right) }; };
+    const split0 = (l, x) => {
+      const t = l.replace(/\s+$/, ""), i = ind(t);
+      if (i < 0) return null;
+      // A line of the value alone; a centred cell sets its lines a few places off the column ("Động cơ Diesel," / "đầu phát điện,
+      // bộ điều khiển đồng", IB2600325773).
+      if (Math.abs(i - x) <= 2 || (i >= 12 && Math.abs(i - x) <= 8)) return { left: "", right: t.trim() };
+      if (i > x + 2) return null;
+      // a gap of two spaces or more, the next text at the column
+      for (const m of t.matchAll(/\s{2,}(?=\S)/g)) { const at = m.index + m[0].length; if (Math.abs(at - x) <= 2) return { left: t.slice(0, m.index).trim(), right: t.slice(at).trim() }; }
+      // Label text only, maybe with the third column far on ("1    Xuất xứ/Nhãn hiệu      …      Đạt", IB2400481610).
+      const far = [...t.matchAll(/\s{4,}(?=\S)/g)].find((m) => m.index + m[0].length > x + 8), near = far ? t.slice(0, far.index) : t;
+      return near.length <= x + 1 ? { left: near.trim(), right: "" } : null;
+    };
+    for (let i = 0; i < lines.length; ) {
+      const x = ind(lines[i]);
+      if (x < 12 || /\s{2,}\S/.test(value(lines[i].trim()))) { i++; continue; }
+      // The block of lines of this column, from the first right-only line back over a line that has a label on it.
+      let a = i; while (a > 0 && a > i - 3 && split(lines[a - 1], x) && split(lines[a - 1], x).left && lines[a - 1].trim()) a--;
+      let b = i; while (b + 1 < lines.length && lines[b + 1].trim() && split(lines[b + 1], x)) b++;
+      const rows = []; for (let k = a; k <= b; k++) rows.push({ k, ...split(lines[k], x) });
+      // Where the label cuts a sentence of the value: a row with label text whose value (on it, else on the next row) goes on in
+      // lower case after a value line that did not end the sentence. The span: back to the line that starts the sentence and on
+      // to the line that ends it, at most 4 lines each way (a table of short values with no full stop is no sentence).
+      const spans = [];
+      rows.forEach((r, p) => {
+        if (!r.left || p === 0) return;
+        const prev = [rows[p - 1], rows[p - 2]].find((q) => q?.right), next = r.right ? r : [rows[p + 1], rows[p + 2]].find((q) => q?.right);
+        if (!prev || !next || ends(prev.right) || !/^\p{Ll}/u.test(next.right)) return;
+        let s = rows.indexOf(prev), e = rows.indexOf(next);
+        // A line goes on from the one before when that one did not end the sentence and it is no new item (a bullet, a number):
+        // "… tủ tự động chuyển nguồn" / "ATS yêu cầu cùng một hãng sản xuất" (IB2200021336).
+        const item = (q) => /^([-+•*–]|\d+[.)]?\s)/.test(q || "");
+        // Never into another row: back not over a line with a label of its own, on not to a line whose label starts a row ("1
+        // Thương hiệu / Hãng sản xuất/Xuất xứ     EU/G7", IB2400489270: rows of short values with no full stop).
+        for (let n = 0; n < 4 && s > 0 && rows[s].right && rows[s - 1].right && !rows[s - 1].left && !ends(rows[s - 1].right) && !item(rows[s].right); n++) s--;
+        for (let n = 0; n < 4 && e + 1 < rows.length && !ends(rows[e].right || "") && rows[e + 1].right && !item(rows[e + 1].right) && !(rows[e + 1].left && !/^\p{Ll}/u.test(rows[e + 1].right)); n++) e++;
+        const last = spans.at(-1);
+        if (last && s <= last.e) last.e = Math.max(last.e, e); else spans.push({ s, e });
+      });
+      for (const { s, e } of spans) {
+        const part = rows.slice(s, e + 1), label = part.map((r) => r.left).filter(Boolean).join(" ");
+        // On the span's first line; its other lines keep their value with no label, so the line before the span (a section heading)
+        // and the line after it (a centred cell's next line, off the column: "một thương hiệu sản xuất" after "… khung đế do cùng",
+        // IB2600465194) stay next to the words they go on from.
+        out[part[0].k] = `${label} ${part.map((r) => r.right).filter(Boolean).join(" ")}`.replace(/\s+/g, " ").trim();
+        src[part[0].k] = part.map((r) => r.k);
+        for (const r of part.slice(1)) out[r.k] = r.right;
+      }
+      i = b + 1;
+    }
+    return { lines: out, src };
+  }
   const lastStop = (s, at) => { let k = s.lastIndexOf(". ", at); while (k > 0 && s[k - 1] === ".") k = k > 1 ? s.lastIndexOf(". ", k - 2) : -1; return k; };
   const nextStop = (s, at) => { let k = s.indexOf(". ", at); while (k > 0 && s[k - 1] === ".") k = s.indexOf(". ", k + 1); return k; };
   function brandSyncOf(text) {
-    const lines = String(text || "").normalize("NFC").split(/\n/), flat = (a, b) => lines.slice(Math.max(0, a), b).join(" ").replace(/\s+/g, " ");
+    const raw = String(text || "").normalize("NFC").split(/\n/), { lines, src } = unColumn(raw);
+    // The quote of line i: the line itself, or for a cell written as one line the line of the text the trigger stands on (else its
+    // longest line).
+    const quoteOf = (i, w = "") => {
+      if (!src[i]) return lines[i].trim();
+      const own = src[i].map((k) => raw[k].trim()), key = w.split(/\s+/)[0] || "";
+      return own.find((l) => key && l.includes(w)) || own.find((l) => key && l.includes(key)) || own.reduce((p, q) => (q.length > p.length ? q : p), "");
+    };
+    const flat = (a, b) => lines.slice(Math.max(0, a), b).join(" ").replace(/\s+/g, " ");
     const row = (k) => k >= 0 && SYNC_ROW.test(lines[k]);
     // The genset / item each line belongs to: the last heading "Máy 15 kVA", "Tổ máy 650kVA", "Phần A", "Hạng mục 2" that
     // starts a line (rows of a past lot's summary start with it; a power in a value does not count).
@@ -399,11 +477,11 @@
           // One part of the genset's own make in this clause: kept, the rows of the other parts may ask the same.
           // Not a scoring criterion ("● 15 điểm: Hãng sản xuất động cơ cùng hãng với tổ máy", IB2600126365), not "không cùng".
           if (parts.length === 1 && SYNC_GENSET.test(win.slice(at, at + m[0].length + 120)) && lines[i].trim().length >= 8 && !SYNC_SCORE.test(flat(i - 3, i + 4)) && !/không\s*$/i.test(win.slice(Math.max(0, at - 8), at)))
-            singles.push({ part: parts[0], unit: unitOf[i], quote: lines[i].trim(), text: seg.trim().slice(0, 300) });
+            singles.push({ part: parts[0], unit: unitOf[i], quote: quoteOf(i, m[0]), text: seg.trim().slice(0, 300) });
           if (parts.length < 2) continue;
           need = SYNC_COUNT.test(seg) ? 2 : parts.length;
         }
-        const quote = lines[i].trim();
+        const quote = quoteOf(i, m[0]);
         if (quote.length < 8) continue;
         let of = re === SYNC_N ? "genset" : syncOfWhom(seg, at - from, m[0].length);
         // The strictest over every line of the text (soát #1591, Khoa 13/12/2026 "không yêu cầu về hãng tổ máy thì xưởng TQ vẫn
@@ -1216,5 +1294,5 @@
     return { list: list.slice(0, limit), total: list.length, basis: { investor: !!inv, province: prov || "", kva: K, tol: RIVAL_TOL, min: RIVAL_MIN } };
   }
 
-  root.GenbidBidprice = { CALIB, calibLevels, wQuantile, engineWords, engineGroup, groupPrices, costHints, COST_HINTS, monthsIn, readTerms, financeCost, feasibility, rivalsOf, STALE_DAYS, quoteStale, conflict, wonSets, wonEvidence, nbForecast, winCurve, profitTable, compRows, lockStats, lockSigns, provinceOf, invKeyOf, nbBucket, NB_LABELS, quoteCost, quoteLedger, CURRENCIES, supWon, wonTokens, wonSetRow, SYNC_TAG, VN_WORD, vnMadeSet, brandSyncOf, kvaOf, kvaRated, powerMatch, unitsOf, setsOf,placeOf, keyText, capPick, isGensetName, isGensetRow, bidKind, movesOldSet, cfgKva, cfgPower, taxKey, bdPrice, afterDiscount, lotGoods, LINE_OVER, profileOf, goodsGroup, compareCfg, candidates, sampleText, cfgLine, suggest, GROUP, LEVELS, MAX, POWER_TOL, SYNC_POWER_TOL, WIDE_TOL, STANDBY_FACTOR };
+  root.GenbidBidprice = { CALIB, calibLevels, wQuantile, engineWords, engineGroup, groupPrices, costHints, COST_HINTS, monthsIn, readTerms, financeCost, feasibility, rivalsOf, STALE_DAYS, quoteStale, conflict, wonSets, wonEvidence, nbForecast, winCurve, profitTable, compRows, lockStats, lockSigns, provinceOf, invKeyOf, nbBucket, NB_LABELS, quoteCost, quoteLedger, CURRENCIES, supWon, wonTokens, wonSetRow, SYNC_TAG, VN_WORD, vnMadeSet, brandSyncOf, unColumn, kvaOf, kvaRated, powerMatch, unitsOf, setsOf,placeOf, keyText, capPick, isGensetName, isGensetRow, bidKind, movesOldSet, cfgKva, cfgPower, taxKey, bdPrice, afterDiscount, lotGoods, LINE_OVER, profileOf, goodsGroup, compareCfg, candidates, sampleText, cfgLine, suggest, GROUP, LEVELS, MAX, POWER_TOL, SYNC_POWER_TOL, WIDE_TOL, STANDBY_FACTOR };
 })(typeof window !== "undefined" ? window : globalThis);
