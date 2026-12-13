@@ -6,7 +6,7 @@ shunfeng: không nạp gì (lý do dưới). Không gặp 401 / 403 / 429 / CAPT
 | PR | NCC | SHA cuối | Số chính | Trạng thái |
 |---|---|---|---|---|
 | #1613 | comappower | 802f6d98 | +78 bản ghi (78 tờ dọc), 0 đổi / 0 mất; top 30: 60 lượt đổi tập, 175 dòng vào / ra có lý do | XONG, chờ soát |
-| #1617 | jet-power | ba3e2686 | +voltage cho 930 bản ghi / 24 bảng (400 / 440 / 480 V), 0 mất / 0 thêm; top 30: 0 lượt đổi | XONG, chờ soát |
+| #1617 | jet-power | 02c7851d | +voltage cho 930 bản ghi / 24 bảng (400 / 440 / 480 V), 0 mất / 0 thêm; top 30: 0 lượt đổi | XONG, chờ soát |
 
 - Việc 3 victory-generator: ghép bản cào (giữ n theo URL) → 0 bản ghi cũ đổi / mất; chỉ thêm 21 bản ghi ở 3 trang mới: tháp đèn
   (light tower, 14 động cơ, 13 không tên tổ máy, không công suất, chỉ "Speed 1500") và 2 trang máy xăng mini 0,65–1,2 kVA (7 bản
