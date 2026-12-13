@@ -1,0 +1,119 @@
+// node --test suppliers/mot-to-may-mot-dong.test.mjs — bước ứng viên (`candidates`), điều phối 13/12/2026 (fg-wilson-sua câu 1, 2;
+// soát #1620 mục 3): (1) dòng bảng web không ghi đầu phát + tờ PDF cùng tổ máy là MỘT chỗ; (2) dung tích tính từ đường kính ×
+// hành trình × số xi lanh so với ngưỡng HSMT theo số chữ số thập phân của ngưỡng (roundCompat), không dung sai %.
+import test from "node:test";
+import assert from "node:assert/strict";
+import { candidates, hintsOf, cnSuppliers, oneSetRows, powerAgree, catalogMd } from "./config-bot.mjs";
+
+process.env.GENBID_STD_ENGINE = "0";
+const C = globalThis.GenbidCatalog;
+const free = (text = "") => ({ ...hintsOf(`Chương V. Yêu cầu kỹ thuật\n${text}`), engineMakes: [], altMakes: [], ctrlMakes: [], ctrlModels: [] });
+const WEB = "| Model | Prime kVA | Prime kW | Engine |", SHEET = "| Model | Prime kVA | Prime kW | Engine | Alternator |";
+// Một NCC: bảng web n101 (không cột đầu phát) + "tờ PDF" n1006 (đánh dấu sheetParts như partsRecords của catalog.js).
+const sup = (tables) => ({ id: "ncc-a", country: "GB", confidence: "high", specTables: tables });
+const web = (rows, title = "Diesel gensets 50Hz", n = 101) => ({ n, title, header: [WEB], rows });
+const sheet = (rows, title = "P12-1S datasheet 50Hz", n = 1006) => ({ n, title, header: [SHEET], rows });
+function run(tables, { sheets = [1006], hints = free(), cap = { value: 12, unit: "kVA" } } = {}) {
+  const list = [sup(tables)], cat = C.build(list);
+  for (const e of cat.engines) for (const u of e.uses) if (sheets.includes(u.n)) u.sheetParts = true;
+  return { ...candidates(cat, cap, hints, { suppliers: list }), cat, list, cap, hints };
+}
+const tops = (r) => r.top.map((x) => `${x.u.n}:${x.a?.model || x.u.other || "-"}`).sort();
+
+test("web không ghi đầu phát + tờ PDF cùng tổ máy / động cơ / tần số / công suất: một chỗ, giữ dòng điểm cao, điểm không đổi", () => {
+  const T = [web(["| P12-1S | 12 | 9.6 | 403A-11G1 |"]), sheet(["| P12-1S | 12 | 9.6 | 403A-11G1 | FGL10031 |"])];
+  const r = run(T), base = run(T, { sheets: [] });
+  // Không đánh dấu tờ (đường cũ): hai chỗ.
+  assert.deepEqual(tops(base), ["1006:FGL10031", "101:-"]);
+  assert.deepEqual(tops(r), ["1006:FGL10031"]);
+  const kept = r.top[0], old = base.top.find((x) => x.u.n === 1006);
+  assert.equal(kept.score, old.score);
+  assert.equal(kept.sameSet.length, 1);
+  assert.equal(kept.sameSet[0].u.n, 101);
+  assert.equal(kept.sameSet[0].a, null); // dòng giữ đã có đầu phát
+  assert.ok(kept.why.some((w) => /cùng tổ máy P12-1S với dòng bảng n 101/.test(w)));
+  // `all` vẫn đủ hai dòng.
+  assert.equal(r.all.length, 2);
+});
+
+test("dòng giữ là dòng không ghi đầu phát (điểm cao hơn): nhận đầu phát của tờ, kèm nguồn đúng dòng tờ; điểm không đổi", () => {
+  const T = [web(["| P12-1S | 12 | 9.6 | 403A-11G1 |"]), sheet(["| P12-1S | 12 | 9.6 | 403A-11G1 | FGL10031 |"])];
+  const r = run(T, { sheets: [] }), web0 = r.all.find((x) => x.u.n === 101), sh0 = r.all.find((x) => x.u.n === 1006);
+  sh0.u = { ...sh0.u, sheetParts: true };
+  // Dòng web đứng trước (vd. HSMT nêu đích danh tổ máy theo chữ của bảng web).
+  const rows = [{ ...web0, score: sh0.score + 1, why: [] }, { ...sh0, why: [] }];
+  const gone = oneSetRows(rows);
+  assert.deepEqual([...gone].map((x) => x.u.n), [1006]);
+  assert.equal(rows[0].score, sh0.score + 1);
+  assert.equal(rows[0].sameSet[0].a.model, "FGL10031");
+  assert.equal(rows[0].sameSet[0].u.n, 1006);
+  assert.equal(rows[0].sameSet[0].u.line, "| P12-1S | 12 | 9.6 | 403A-11G1 | FGL10031 |");
+  assert.ok(rows[0].why.some((w) => /với dòng tờ PDF n 1006 của NCC: tính một chỗ; bổ sung từ dòng đó: đầu phát FGL10031/.test(w)));
+});
+
+test("catalogMd: dòng giữ in dòng cùng tổ máy đã gộp kèm supplierId / n / chữ dòng", () => {
+  const list = [sup([web(["| P12-1S | 12 | 9.6 | 403A-11G1 |"]), sheet(["| P12-1S | 12 | 9.6 | 403A-11G1 | FGL10031 |"])])], cat = C.build(list);
+  for (const e of cat.engines) for (const u of e.uses) if (u.n === 1006) u.sheetParts = true;
+  const { md } = catalogMd(cat, { value: 12, unit: "kVA" }, free(), { suppliers: list });
+  assert.match(md, /cùng tổ máy, dòng bảng khác của NCC \(một chỗ\): supplierId: ncc-a, n: 101/);
+  assert.match(md, /\| P12-1S \| 12 \| 9\.6 \| 403A-11G1 \|$/m);
+  assert.equal((md.match(/^### \d+\./gm) || []).length, 1);
+});
+
+test("KHÔNG gộp: hai bên ghi hai đầu phát khác nhau (hai cấu hình thật)", () => {
+  const W2 = "| Model | Prime kVA | Prime kW | Engine | Alternator |";
+  const r = run([{ n: 101, title: "Diesel gensets 50Hz", header: [W2], rows: ["| P12-1S | 12 | 9.6 | 403A-11G1 | S0L1-P1 |"] }, sheet(["| P12-1S | 12 | 9.6 | 403A-11G1 | FGL10031 |"])]);
+  assert.deepEqual(tops(r), ["1006:FGL10031", "101:S0L1-P1"]);
+  assert.ok(r.top.every((x) => !x.sameSet));
+});
+
+test("KHÔNG gộp: công suất khác nhau", () => {
+  const r = run([web(["| P12-1S | 12 | 9.6 | 403A-11G1 |"]), sheet(["| P12-1S | 13 | 10.4 | 403A-11G1 | FGL10031 |"])]);
+  assert.deepEqual(tops(r), ["1006:FGL10031", "101:-"]);
+});
+
+test("KHÔNG gộp: tần số khác nhau", () => {
+  const r = run([web(["| P12-1S | 12 | 9.6 | 403A-11G1 |"], "Diesel gensets 60Hz"), sheet(["| P12-1S | 12 | 9.6 | 403A-11G1 | FGL10031 |"])]);
+  assert.deepEqual(r.all.map((x) => x.u.freq).sort(), [50, 60]);
+  assert.deepEqual(tops(r), ["1006:FGL10031", "101:-"]);
+});
+
+test("KHÔNG gộp: khác tên tổ máy, hoặc hai dòng cùng là bảng web (không có tờ PDF)", () => {
+  assert.deepEqual(tops(run([web(["| P12-1S | 12 | 9.6 | 403A-11G1 |"]), sheet(["| P12-2S | 12 | 9.6 | 403A-11G1 | FGL10031 |"])])), ["1006:FGL10031", "101:-"]);
+  assert.deepEqual(tops(run([web(["| P12-1S | 12 | 9.6 | 403A-11G1 |"]), sheet(["| P12-1S | 12 | 9.6 | 403A-11G1 | FGL10031 |"])], { sheets: [] })), ["1006:FGL10031", "101:-"]);
+});
+
+test("powerAgree: mức / đơn vị cả hai cùng ghi phải bằng nhau tới làm tròn số nguyên; mức một bên ghi không mâu thuẫn", () => {
+  assert.ok(powerAgree({ prime: { kVA: 12, kW: 9.6 } }, { prime: { kVA: 12, kW: 10 } }));
+  assert.ok(powerAgree({ prime: { kVA: 12 } }, { standby: { kVA: 13.2 } }));
+  assert.ok(!powerAgree({ prime: { kVA: 12 } }, { prime: { kVA: 13 } }));
+  assert.ok(!powerAgree({ standby: { kW: 880 } }, { standby: { kW: 900 } }));
+});
+
+// ---- (2) calcL ----
+const geo = (eng, cyl, bs, kva = 700) => {
+  const list = [{ id: "g-a", country: "CN", confidence: "high", specTables: [{ n: 101, title: "Gensets 50Hz", header: ["| Model | Prime kVA | Prime kW | Engine | Alternator | Cylinders | Bore*Stroke (mm) |"], rows: [`| G-1 | ${kva} | ${kva * 0.8} | ${eng} | NFS5-F | ${cyl} | ${bs} |`] }] }];
+  return (min) => {
+    const { top, dropped } = candidates(C.build(list), { value: kva, unit: "kVA" }, free(`Dung tích xi lanh ≥ ${min} lít`), { suppliers: list, origin: "cn", cn: cnSuppliers(list) });
+    return [...top, ...dropped].find((x) => x.u.supplierId === "g-a");
+  };
+};
+
+test("calcL: 16 × 160 × 190 = 61,1227 L đạt ≥ 61,123 L (ba chữ số thập phân của ngưỡng); dưới ngưỡng ở số chữ số đó thì loại", () => {
+  const at = geo("5016-E61TRG3", 16, "160*190");
+  for (const min of ["61.123", "61.12", "61.1", "61"]) assert.ok(!(at(min).ruled || []).includes("disp"), min);
+  for (const min of ["61.124", "61.13", "61.2", "62"]) {
+    const x = at(min);
+    assert.deepEqual(x.ruled, ["disp"], min);
+    assert.match(x.why.join(" "), new RegExp(`dung tích 61\\.12 L < ${min.replace(".", "\\.")} L`), min);
+  }
+});
+
+test("calcL KHÔNG nới thành dung sai %: làm tròn ra đúng ngưỡng mà lệch > 1 % (như roundCompat) vẫn loại", () => {
+  // 4 × 95 × 127 = 3,6 L: làm tròn số nguyên ra 4 nhưng lệch 10 % → dưới ≥ 4 L.
+  assert.deepEqual(geo("N495ZD", 4, "95*127", 30)("4").ruled, ["disp"]);
+  // 4 × 100 × 126,4 = 3,971 L: làm tròn số nguyên ra 4, lệch 0,7 % → đạt ≥ 4 L; ≥ 4.0 cũng vậy; ≥ 3.98 (hai chữ số: 3,97) loại.
+  const at = geo("N4100ZD", 4, "100*126.4", 30);
+  assert.ok(!(at("4").ruled || []).includes("disp"));
+  assert.deepEqual(at("3.98").ruled, ["disp"]);
+});
