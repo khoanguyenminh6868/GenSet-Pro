@@ -1,0 +1,151 @@
+luot	loai	ncc	phanLoai	hangTruoc	hangSau	diemTruoc	diemSau	khoa
+IB2200029929#0	VAO	elitech-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	70(all)	30	225	225	elitech-power|3ZT11G42||MODEL:EPS125SDA3S|125KVA|3PHASE|50HZ|POWER(KVA)|125|ENGINEMODEL|3ZT11G42|PHASE|3PHASE|FREQUENCY(
+IB2200029929#0	RA	minsun-motor	RA: NCC dính PR, điểm giữ, bị đẩy xuống	30	517(all)	225	225	minsun-motor|4DW8128D|SYA164B||GFF125|125|10|4DW8128D|SYA164B
+IB2200030282#0	VAO	acepow-fuan	VAO: NCC dính PR, điểm giữ, lấp chỗ (luật chọn)	60(all)	29	199	199	acepow-fuan|CA6DF217DYFD10W|UC274DS||APF100|100|125|110|1375|UC274DS|100|110|CA6DF217DYFD10W
+IB2200030282#0	VAO	victory-generator	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	65(all)	30	195	195	victory-generator|R6105ZLD|||V100T|50|90|1125|100|125|R6105ZLD|<=231|<=163|2350*800*1270|1350|2800*1150*1610|1500
+IB2200030282#0	RA	rise-power	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	6	mất	254		rise-power|TD226B6D|LSA442VS45||RDL9460|944/118|104/130|TD226B6D|LSA442VS45|2200×800×1500|2900×1080×1650|1250|1850
+IB2200030282#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	28	mất	204		minsun-motor|CA6DF2D16D|SYA274C||GFF120|120|96|CA6DF2D16D|SYA274C
+IB2200039869#0	VAO	victory-generator	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	40(all)	21	200	200	victory-generator|YD380D|||V10YD|60|9|11|10|125|YD380D|3|NATURAL|DIRECTINJECTION|1532|85*90|≤5|≤262|1900*730*1130
+IB2200039869#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	17	mất	211		minsun-motor|YD380D|SYA164A||GFY10|10|8|YD380D|SYA164A
+IB2200043097#0	VAO	rise-power	VAO: NCC dính PR, điểm giữ, lấp chỗ (luật chọn)	108(all)	30	191	191	rise-power|CATC22|LC1114H||DE18E3|165|132|18|144|CATC22|LC1114H|4|22|<48|106|65|1500*620*1115|441
+IB2200043097#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	17	mất	225		minsun-motor|4DW8128D|SYA164B||GFF125|125|10|4DW8128D|SYA164B
+IB2200060818#0	VAO	gordon-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	119(all)	30	179	179	gordon-power|R6105AZD|||GDW125|90|1125|100|125|R6105AZD|1800|110|2987|6105×135|701|199×100×135|270×102×152
+IB2200060818#0	RA	rise-power	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	9	mất	245		rise-power|TD226B6D|LSA442VS45||RDL9460|944/118|104/130|TD226B6D|LSA442VS45|2200×800×1500|2900×1080×1650|1250|1850
+IB2200100465#0	VAO	agestar	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	79(all)	30	107	107	agestar|YC6B115ZD20|ASG274F||GYC96(S)|96|77|87|70|YC6B115ZD20|336|MECHANICAL|ASG274F|3250*1130*1600|2050
+IB2200100465#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	2	mất	229		minsun-motor|YC4D100ZD20|SYA224E||GFY75|75|60|YC4D100ZD20|SYA224E
+IB2200106999#0	VAO	uleengen	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	74(all)	30	242	242	uleengen|WP6CD132E200|MPH904||CCFJ90W|90|113|WP6CD132E200|120|6|105*130|675|1500|IMOII|MPH904|2250*1035*1400|1450
+IB2200106999#0	RA	rise-power	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	29	mất	254		rise-power|TD226B6D|LSA442VS45||RDL9460|944/118|104/130|TD226B6D|LSA442VS45|2200×800×1500|2900×1080×1650|1250|1850
+IB2300010931#0	VAO	sanq-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	88(all)	30	243	243	sanq-power|S38G4|PI144J||SQIC44|35/44|32/40|S38G4|USA|PI144J|85|1105|1499|2115×1044×1516|2350×1133×1516
+IB2300010931#0	RA	rise-power	RA: NCC dính PR, điểm giữ, bị đẩy xuống	24	932(all)	261	261	rise-power|D226B3D|LSA432S1||RDL3260|32/40|352/44|D226B3D|LSA432S1|1650×760×1350|2500×1000×1500|720|1450
+IB2300044204#1	VAO	rcg-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	114(all)	30	244	244	rcg-power|4M08G10D3/5|S1L2K1||RWB38D5S(STAGE3)|38KVA/30KW|41KVA/33KW|4M08G10D3/5|S1L2K1|PDF
+IB2300044204#1	RA	rise-power	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	27	mất	253		rise-power|D226B3D|LSA432S1||RDL3260|32/40|352/44|D226B3D|LSA432S1|1650×760×1350|2500×1000×1500|720|1450
+IB2300048778#0	VAO	yongcai-elecmama	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	13(all)	7	239	239	yongcai-elecmama|YD480D|ELECMAMA164C||YCM10YD50|14|11|13|10|YANGDONG|YD480D|14|ELECMAMA164C|108KW
+IB2300048778#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	14	mất	204		minsun-motor|4DW8128D|SYA164B||GFF125|125|10|4DW8128D|SYA164B
+IB2300067312#0	VAO	hosem-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	54(all)	28	221	221	hosem-power|3TNV88GGE|||AAY14M|13|10|50HZ/400V|3TNV88GGE|1020|570|900
+IB2300067312#0	VAO	elitech-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	58(all)	29	205	205	elitech-power|3TNV82A||MODEL:EPS12YMA3S|12KVA|1PHASE,3PHASE|50HZ,60HZ|POWER(KVA)|12|ENGINEMODEL|3TNV82A|PHASE|1PHASE,3PH
+IB2300067312#0	VAO	longkai-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	59(all)	30	204	204	longkai-power|403D15G|||LG12P|17|13|15|12|403D15G|OP1500*750*1050|AT1808*850*1130|
+IB2300067312#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	23	mất	225		minsun-motor|4DW8128D|SYA164B||GFF125|125|10|4DW8128D|SYA164B
+IB2300067312#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	24	mất	225		minsun-motor|YD385D|SYA164B||GFY125|125|10|YD385D|SYA164B
+IB2300067312#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	25	mất	225		minsun-motor|403D15G|SYA164B||GFP10|10|125|403D15G|SYA164B
+IB2300087393#0	VAO	jet-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	99(all)	30	208	208	jet-power|K25G829D|JET544C||GF500|500|400|450|360|K25G829D|12V|ELECTRIC|266|135×155|JET544C
+IB2300087393#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	28	mất	216		minsun-motor|6ETAA128G3101|SYA354C||GFS450|450|360|6ETAA128G3101|SYA354C
+IB2300098387#0	VAO	penlucky	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	75(all)	30	239	239	penlucky|QSB59G2|UCI274G1||PLC110Q|110|100|QSB59G2|UCI274G1|2300*830*1700|2810*1140*1830|VIEW
+IB2300098387#0	RA	rise-power	RA: NCC dính PR, điểm giữ, bị đẩy xuống	30	677(all)	243	243	rise-power|TD226B6D|LSA442VS45||RDL9460|944/118|104/130|TD226B6D|LSA442VS45|2200×800×1500|2900×1080×1650|1250|1850
+IB2300120176#1	VAO	sanq-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	88(all)	30	243	243	sanq-power|S38G4|PI144J||SQIC44|35/44|32/40|S38G4|USA|PI144J|85|1105|1499|2115×1044×1516|2350×1133×1516
+IB2300120176#1	RA	rise-power	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	24	mất	261		rise-power|D226B3D|LSA432S1||RDL3260|32/40|352/44|D226B3D|LSA432S1|1650×760×1350|2500×1000×1500|720|1450
+IB2300130792#0	VAO	penlucky	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	110(all)	30	239	239	penlucky|QSB59G2|UCI274G1||PLC110Q|110|100|QSB59G2|UCI274G1|2300*830*1700|2810*1140*1830|VIEW
+IB2300130792#0	RA	rise-power	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	30	mất	243		rise-power|TD226B6D|LSA442VS45||RDL9460|944/118|104/130|TD226B6D|LSA442VS45|2200×800×1500|2900×1080×1650|1250|1850
+IB2300131187#0	VAO	elitech-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	70(all)	30	225	225	elitech-power|3ZT11G42||MODEL:EPS125SDA3S|125KVA|3PHASE|50HZ|POWER(KVA)|125|ENGINEMODEL|3ZT11G42|PHASE|3PHASE|FREQUENCY(
+IB2300131187#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	30	mất	225		minsun-motor|4DW8128D|SYA164B||GFF125|125|10|4DW8128D|SYA164B
+IB2300147640#0	VAO	uleengen	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	156(all)	30	224	224	uleengen|WP10CD238E200|MPH1804||CCFJ180W|180|225|WP10CD238E200|216|6|126*130|9726|1500|IMOII|MPH1804|2542*1082*1572|2260
+IB2300147640#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	30	mất	229		minsun-motor|YC6A245LD20|SYA274G||GFY200|200|160|YC6A245LD20|SYA274G
+IB2300163186#3	VAO	wintpower	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	105(all)	29	189	189	wintpower|612642DE|||WTR220|220/176|200/160|≤215|612642DE|6|136|130|973|MECHINICAL|3500*1300*1900|1850
+IB2300163186#3	VAO	mecca-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	106(all)	30	189	189	mecca-power|YC6MK265ZD20|||MC220YC|220|176|200|160|YC6MK265ZD20|CN|404|6L/TC|103|E|2950*1020*1700|2060
+IB2300163186#3	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	18	mất	229		minsun-motor|WP10D200E201|SYA274G||GFW200|200|160|WP10D200E201|SYA274G
+IB2300163186#3	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	22	mất	216		minsun-motor|YC6MK360LD20|SYA274H||GFY225|225|180|YC6MK360LD20|SYA274H
+IB2300164047#0	VAO	sanq-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	88(all)	30	243	243	sanq-power|S38G4|PI144J||SQIC44|35/44|32/40|S38G4|USA|PI144J|85|1105|1499|2115×1044×1516|2350×1133×1516
+IB2300164047#0	RA	rise-power	RA: NCC dính PR, điểm giữ, bị đẩy xuống	24	932(all)	261	261	rise-power|D226B3D|LSA432S1||RDL3260|32/40|352/44|D226B3D|LSA432S1|1650×760×1350|2500×1000×1500|720|1450
+IB2300212821#0	VAO	victory-generator	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	69(all)	26	219	219	victory-generator|YD380D|||V10YD|60|9|11|10|125|YD380D|3|NATURAL|DIRECTINJECTION|1532|85*90|≤5|≤262|1900*730*1130
+IB2300212821#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	24	mất	229		minsun-motor|YD380D|SYA164A||GFY10|10|8|YD380D|SYA164A
+IB2300213223#0	VAO	yongcai-elecmama	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	12(all)	7	244	244	yongcai-elecmama|YD480D|ELECMAMA184E|POWEROUTPUT:10KW/125KVAPOWERFACTOR:1LAGGING|GENSETMODEL|YCM10YDMS501|FREQUENCY|50HZ
+IB2300213223#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	14	mất	204		minsun-motor|4DW8128D|SYA164B||GFF125|125|10|4DW8128D|SYA164B
+IB2300243166#0	VAO	mecca-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	35(all)	15	656	656	mecca-power|JE493ZDB03|||MC41IS|30|38|33|41|JE493ZDB03|
+IB2300243166#0	VAO	mecca-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	40(all)	18	637	637	mecca-power|JE493ZLDB01|||MC50IS|36|45|40|50|JE493ZLDB01|
+IB2300243166#0	VAO	uleengen	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	57(all)	30	486	486	uleengen|WP23D40E200|S1L2J1||UW38GF|30|38|WP23D40E200|36|4L|89×92|23|71|S1L2J1|1650X700X1300|700
+IB2300243166#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	9	mất	697		minsun-motor|JE493ZDB03|SYA184G||GFI375|375|30|JE493ZDB03|SYA184G
+IB2300243166#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	12	mất	677		minsun-motor|JE493ZLDB01|SYA224C||GFI45|45|36|JE493ZLDB01|SYA224C
+IB2300243166#0	RA	mecca-power	RA: NCC khác, điểm giữ, bị đẩy xuống hạng >30	19	39(all)	621	621	mecca-power|JE493ZLDBE01|||MC50IS|36|45|40|50|JE493ZLDBE01|
+IB2300254910#0	VAO	pauway-tianjin	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	85(all)	30	173	173	pauway-tianjin|4Z29G43|PA164D||型号:PWSC17E|400V丨50HZ丨1500RPM
+IB2300254910#0	RA	minsun-motor	RA: NCC dính PR, điểm giữ, bị đẩy xuống	11	269(all)	229	229	minsun-motor|4DW8128D|SYA164B||GFF125|125|10|4DW8128D|SYA164B
+IB2300255495#0	VAO	xingguang-jiangsu	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	46(all)	30	108	108	xingguang-jiangsu|V2203E2BGCHN1|||XG16S|154|154|14|14|V2203E2BGCHN1|PDF
+IB2300255495#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	3	mất	210		minsun-motor|4DW8128D|SYA164B||GFF125|125|10|4DW8128D|SYA164B
+IB2300265021#0	VAO	sanq-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	88(all)	30	243	243	sanq-power|S38G4|PI144J||SQIC44|35/44|32/40|S38G4|USA|PI144J|85|1105|1499|2115×1044×1516|2350×1133×1516
+IB2300265021#0	RA	rise-power	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	24	mất	261		rise-power|D226B3D|LSA432S1||RDL3260|32/40|352/44|D226B3D|LSA432S1|1650×760×1350|2500×1000×1500|720|1450
+IB2300290906#0	VAO	minsun-motor	VAO: NCC dính PR, điểm giữ, lấp chỗ (luật chọn)	48(all)	17	226	226	minsun-motor|YC4A100ZD20|SYA224G||GFY75|75|60|YC4A100ZD20|SYA224G
+IB2300290906#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	12	mất	229		minsun-motor|YD4EZLD|SYA224E||GFY725|725|58|YD4EZLD|SYA224E
+IB2300293341#0	VAO	elitech-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	183(all)	30	465	465	elitech-power|1106TA70TAG3|||EPS180PA3|PERKINS|180KVA|200KVA|1106TA70TAG3|50HZ|3PHASE|DOWNLOADPDF|EPS180PA3PERKINS180KVA
+IB2300293341#0	RA	minsun-motor	RA: NCC dính PR, điểm giữ, bị đẩy xuống	19	1763(all)	529	529	minsun-motor|1106A70TAG2|SYA274F||GFP144|144|180|1106A70TAG2|SYA274F
+IB2300293753#1	VAO	kaihua-genset	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	91(all)	30	215	215	kaihua-genset|WP23D41E201|||KH30GF|42|38|WP23D41E201|1760*650*1200|750
+IB2300293753#1	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	21	mất	225		minsun-motor|WP23D47E201|SYA184G||GFW375|375|30|WP23D47E201|SYA184G
+IB2300340905#0	VAO	longkai-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	106(all)	30	216	216	longkai-power|WP41D115E201|||LG90WP|125|100|113|90|WP41D115E201|OP2250*880*1250|AT2938*1080*1690|
+IB2300340905#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	25	mất	229		minsun-motor|WP41D95E201|SYA224G||GFW100|100|80|WP41D95E201|SYA224G
+IB2300343208#0	VAO	penlucky	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	259(all)	30	381	381	penlucky|YC12VC2700|LSA523S6||PLY2250|2250|2045|YC12VC2700|LSA523S6|6600*2680*2980||VIEW
+IB2300343208#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	28	mất	418		minsun-motor|YC16VTD2700D32|SYA454F||GFY2062|2062|1650|YC16VTD2700D32|SYA454F
+IB2400111737#0	VAO	victory-generator	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	149(all)	30	204	204	victory-generator|4DW8128D|||V14XC|60|12|15|14|175|4DW8128D|4|NATURAL|DIRECTINJECTION|1809|80*90|≤5|≤249|1700*900*1130
+IB2400111737#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	24	mất	225		minsun-motor|4DW8128D|SYA164B||GFF125|125|10|4DW8128D|SYA164B
+IB2400111929#0	VAO	hosem-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	54(all)	28	221	221	hosem-power|3TNV88GGE|||AAY14M|13|10|50HZ/400V|3TNV88GGE|1020|570|900
+IB2400111929#0	VAO	elitech-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	58(all)	29	205	205	elitech-power|3TNV82A||MODEL:EPS12YMA3S|12KVA|1PHASE,3PHASE|50HZ,60HZ|POWER(KVA)|12|ENGINEMODEL|3TNV82A|PHASE|1PHASE,3PH
+IB2400111929#0	VAO	longkai-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	59(all)	30	204	204	longkai-power|403D15G|||LG12P|17|13|15|12|403D15G|OP1500*750*1050|AT1808*850*1130|
+IB2400111929#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	23	mất	225		minsun-motor|4DW8128D|SYA164B||GFF125|125|10|4DW8128D|SYA164B
+IB2400111929#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	24	mất	225		minsun-motor|YD385D|SYA164B||GFY125|125|10|YD385D|SYA164B
+IB2400111929#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	25	mất	225		minsun-motor|403D15G|SYA164B||GFP10|10|125|403D15G|SYA164B
+IB2400133175#0	VAO	hosem-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	54(all)	28	221	221	hosem-power|3TNV88GGE|||AAY14M|13|10|50HZ/400V|3TNV88GGE|1020|570|900
+IB2400133175#0	VAO	elitech-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	58(all)	29	205	205	elitech-power|3TNV82A||MODEL:EPS12YMA3S|12KVA|1PHASE,3PHASE|50HZ,60HZ|POWER(KVA)|12|ENGINEMODEL|3TNV82A|PHASE|1PHASE,3PH
+IB2400133175#0	VAO	longkai-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	59(all)	30	204	204	longkai-power|403D15G|||LG12P|17|13|15|12|403D15G|OP1500*750*1050|AT1808*850*1130|
+IB2400133175#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	23	mất	225		minsun-motor|4DW8128D|SYA164B||GFF125|125|10|4DW8128D|SYA164B
+IB2400133175#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	24	mất	225		minsun-motor|YD385D|SYA164B||GFY125|125|10|YD385D|SYA164B
+IB2400133175#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	25	mất	225		minsun-motor|403D15G|SYA164B||GFP10|10|125|403D15G|SYA164B
+IB2400180911#0	VAO	rise-power	VAO: NCC dính PR, điểm giữ, lấp chỗ (luật chọn)	114(all)	30	197	197	rise-power|3N17D|SLW12||RXL10|10/13|11/14|3N17D|SLW12|1400×550×900|585
+IB2400180911#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	20	mất	225		minsun-motor|4DW8128D|SYA164B||GFF125|125|10|4DW8128D|SYA164B
+IB2400291063#0	VAO	rise-power	VAO: NCC dính PR, điểm giữ, lấp chỗ (luật chọn)	91(all)	30	191	191	rise-power|CATC22|LC1114H||DE18E3|165|132|18|144|CATC22|LC1114H|4|22|<48|106|65|1500*620*1115|441
+IB2400291063#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	21	mất	225		minsun-motor|4DW8128D|SYA164B||GFF125|125|10|4DW8128D|SYA164B
+IB2400311120#0	VAO	sanq-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	84(all)	29	196	196	sanq-power|3TNV84TGGE|PI044G||SQY165|132/165|12/15|3TNV84TGGE|PI044G|367|496|956|1500X650X1225|2200X1033X1304
+IB2400311120#0	VAO	jet-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	85(all)	30	196	196	jet-power|D1803|JET164D||K17D5|165|132|150|120|D1803|T2|233|3|EGV|1826|87×1024|JET164D|1400*750*1050|560|1800*850*1100|7
+IB2400311120#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	20	mất	225		minsun-motor|4DW8128D|SYA164B||GFF125|125|10|4DW8128D|SYA164B
+IB2400311120#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	21	mất	225		minsun-motor|YD385D|SYA164B||GFY125|125|10|YD385D|SYA164B
+IB2400325367#0	VAO	eastern-lion-fuan	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	165(all)	30	205	205	eastern-lion-fuan|1104DE44TAG1|EL224G||GFSP89|64|80|71|89|1104DE44TAG1|58989|EL224G|68|SMARTGEN6120|DETAIL
+IB2400325367#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	24	mất	229		minsun-motor|1104A44TG1|SYA224F||GFP64|64|80|1104A44TG1|SYA224F
+IB2400355321#0	VAO	elitech-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	69(all)	30	225	225	elitech-power|3ZT11G42||MODEL:EPS125SDA3S|125KVA|3PHASE|50HZ|POWER(KVA)|125|ENGINEMODEL|3ZT11G42|PHASE|3PHASE|FREQUENCY(
+IB2400355321#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	30	mất	225		minsun-motor|4DW8128D|SYA164B||GFF125|125|10|4DW8128D|SYA164B
+IB2400366979#0	VAO	sanq-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	88(all)	30	243	243	sanq-power|S38G4|PI144J||SQIC44|35/44|32/40|S38G4|USA|PI144J|85|1105|1499|2115×1044×1516|2350×1133×1516
+IB2400366979#0	RA	rise-power	RA: NCC dính PR, điểm giữ, bị đẩy xuống	24	932(all)	261	261	rise-power|D226B3D|LSA432S1||RDL3260|32/40|352/44|D226B3D|LSA432S1|1650×760×1350|2500×1000×1500|720|1450
+IB2400379144#0	VAO	sanq-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	88(all)	30	243	243	sanq-power|S38G4|PI144J||SQIC44|35/44|32/40|S38G4|USA|PI144J|85|1105|1499|2115×1044×1516|2350×1133×1516
+IB2400379144#0	RA	rise-power	RA: NCC dính PR, điểm giữ, bị đẩy xuống	24	924(all)	261	261	rise-power|D226B3D|LSA432S1||RDL3260|32/40|352/44|D226B3D|LSA432S1|1650×760×1350|2500×1000×1500|720|1450
+IB2400431781#0	VAO	penlucky	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	80(all)	30	447	447	penlucky|YC4D60D21|TALA42E||PLY45|45|40|YC4D60D21|TALA42E|1800*750*1200|2400*1000*1500|VIEW
+IB2400431781#0	RA	rise-power	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	25	mất	461		rise-power|D226B3D|LSA432S1||RDL3260|32/40|352/44|D226B3D|LSA432S1|1650×760×1350|2500×1000×1500|720|1450
+IB2400433961#1	VAO	penlucky	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	82(all)	30	165	165	penlucky|YC12VC2070|LSA502M8||PLY1690|16785|1500|YC12VC2070|LSA502M8|6600*2680*2980||VIEW
+IB2400433961#1	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	15	mất	221		minsun-motor|YC12VTD2070D32|SYA404J||GFY1500|1500|1200|YC12VTD2070D32|SYA404J
+IB2400453359#0	VAO	hosem-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	54(all)	28	221	221	hosem-power|3TNV88GGE|||AAY14M|13|10|50HZ/400V|3TNV88GGE|1020|570|900
+IB2400453359#0	VAO	elitech-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	58(all)	29	205	205	elitech-power|3TNV82A||MODEL:EPS12YMA3S|12KVA|1PHASE,3PHASE|50HZ,60HZ|POWER(KVA)|12|ENGINEMODEL|3TNV82A|PHASE|1PHASE,3PH
+IB2400453359#0	VAO	longkai-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	59(all)	30	204	204	longkai-power|403D15G|||LG12P|17|13|15|12|403D15G|OP1500*750*1050|AT1808*850*1130|
+IB2400453359#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	23	mất	225		minsun-motor|4DW8128D|SYA164B||GFF125|125|10|4DW8128D|SYA164B
+IB2400453359#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	24	mất	225		minsun-motor|YD385D|SYA164B||GFY125|125|10|YD385D|SYA164B
+IB2400453359#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	25	mất	225		minsun-motor|403D15G|SYA164B||GFP10|10|125|403D15G|SYA164B
+IB2400560982#0	VAO	sr-genset	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	127(all)	22	223	223	sr-genset|1104DE44TAG1|UCI224G||88|70|80|64|1104DE44TAG1EU|PERKINS|UCI224G|TALA44C|/
+IB2400560982#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	22	mất	229		minsun-motor|1104A44TG1|SYA224F||GFP64|64|80|1104A44TG1|SYA224F
+IB2500084609#0	VAO	uleengen	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	43(all)	29	205	205	uleengen|YD480G|164D||UY15GFS|12|15|YD480G|14|4|80*90|1809|28|164D|1950X900X1300|720
+IB2500084609#0	VAO	acepow-fuan	VAO: NCC dính PR, điểm giữ, lấp chỗ (luật chọn)	46(all)	30	202	202	acepow-fuan|YND485G|BC164D||GENSETMODEL|APY10|APY15|APY20|APY25|APY30|RATEDPOWER(KW/KVA)|8/10|12/15|15/20|20/25|24/30|MA
+IB2500084609#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	26	mất	229		minsun-motor|YD480D|SYA164C||GFY15|15|12|YD480D|SYA164C
+IB2500084609#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	28	mất	229		minsun-motor|403D15G|SYA164C||GFP12|12|15|403D15G|SYA164C
+IB2500280916#0	VAO	elitech-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	70(all)	30	225	225	elitech-power|3ZT11G42||MODEL:EPS125SDA3S|125KVA|3PHASE|50HZ|POWER(KVA)|125|ENGINEMODEL|3ZT11G42|PHASE|3PHASE|FREQUENCY(
+IB2500280916#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	30	mất	225		minsun-motor|4DW8128D|SYA164B||GFF125|125|10|4DW8128D|SYA164B
+IB2500281552#0	VAO	longkai-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	169(all)	29	197	197	longkai-power|12M33D1420E201|||LG1200WP|1788|1430|1625|1300|12M33D1420E201|OP4700*2200*2400|40HQ|
+IB2500281552#0	VAO	wintpower	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	178(all)	30	189	189	wintpower|401246TWG4A|||WTP1650|1650/1320|1500/1200|316|401246TWG4A|12V|458|24|1396|ELEC|5000*2230*2410|9462
+IB2500281552#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	23	mất	221		minsun-motor|YC12VTD2070D32|SYA404J||GFY1500|1500|1200|YC12VTD2070D32|SYA404J
+IB2500281552#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	29	mất	205		minsun-motor|12M33D1420E201|SYA404J||GFW1500|1500|1200|12M33D1420E201|SYA404J
+IB2500291421#0	VAO	voltgent	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	26(all)	14	227	227	voltgent|6KTAA25G311|||VSC6256|625|500|5625|450|SDEC|6KTAA25G311|[EN][RU][ES][PT]
+IB2500291421#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	14	mất	229		minsun-motor|6KTAA25G311|SYA354ES||GFS550|550|440|6KTAA25G311|SYA354ES
+IB2500336823#0	VAO	rise-power	VAO: NCC dính PR, điểm giữ, lấp chỗ (luật chọn)	91(all)	30	191	191	rise-power|CATC22|LC1114H||DE18E3|165|132|18|144|CATC22|LC1114H|4|22|<48|106|65|1500*620*1115|441
+IB2500336823#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	21	mất	225		minsun-motor|4DW8128D|SYA164B||GFF125|125|10|4DW8128D|SYA164B
+IB2500337925#0	VAO	pauway-tianjin	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	80(all)	30	173	173	pauway-tianjin|4Z29G43|PA164D||型号:PWSC17E|400V丨50HZ丨1500RPM
+IB2500337925#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	13	mất	229		minsun-motor|4DW8128D|SYA164B||GFF125|125|10|4DW8128D|SYA164B
+IB2500403212#0	VAO	hosem-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	54(all)	28	221	221	hosem-power|3TNV88GGE|||AAY14M|13|10|50HZ/400V|3TNV88GGE|1020|570|900
+IB2500403212#0	VAO	elitech-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	58(all)	29	205	205	elitech-power|3TNV82A||MODEL:EPS12YMA3S|12KVA|1PHASE,3PHASE|50HZ,60HZ|POWER(KVA)|12|ENGINEMODEL|3TNV82A|PHASE|1PHASE,3PH
+IB2500403212#0	VAO	longkai-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	59(all)	30	204	204	longkai-power|403D15G|||LG12P|17|13|15|12|403D15G|OP1500*750*1050|AT1808*850*1130|
+IB2500403212#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	23	mất	225		minsun-motor|4DW8128D|SYA164B||GFF125|125|10|4DW8128D|SYA164B
+IB2500403212#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	24	mất	225		minsun-motor|YD385D|SYA164B||GFY125|125|10|YD385D|SYA164B
+IB2500403212#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	25	mất	225		minsun-motor|403D15G|SYA164B||GFP10|10|125|403D15G|SYA164B
+IB2500410768#2	VAO	wintpower	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	105(all)	29	189	189	wintpower|612642DE|||WTR220|220/176|200/160|≤215|612642DE|6|136|130|973|MECHINICAL|3500*1300*1900|1850
+IB2500410768#2	VAO	mecca-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	106(all)	30	189	189	mecca-power|YC6MK265ZD20|||MC220YC|220|176|200|160|YC6MK265ZD20|CN|404|6L/TC|103|E|2950*1020*1700|2060
+IB2500410768#2	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	18	mất	229		minsun-motor|WP10D200E201|SYA274G||GFW200|200|160|WP10D200E201|SYA274G
+IB2500410768#2	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	22	mất	216		minsun-motor|YC6MK360LD20|SYA274H||GFY225|225|180|YC6MK360LD20|SYA274H
+IB2500432527#0	VAO	eastern-lion-fuan	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	280(all)	30	200	200	eastern-lion-fuan|WD360TAD110|EL404F||GF/GFSWX904|904|1130|1004|1255|WD360TAD110/1500|1100|EL404F|904|SMARTGEN6120|DETAI
+IB2500432527#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	28	mất	216		minsun-motor|YC12VTD1500D32|SYA404F||GFY1125|1125|900|YC12VTD1500D32|SYA404F
+IB2500553750#0	VAO	bobig-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	101(all)	29	192	192	bobig-power|6D10D235A|BW274J||BLB248|180|225|198|248|6D10D235A|235|BW274J|2900*950*1760|3800*1300*1700
+IB2500553750#0	VAO	wintpower	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	102(all)	30	192	192	wintpower|WD129TAD19|LSA462L6||WTW250E|250|200KW|225|180KW|WD129TAD19|LSA462L6|UCD274J|WT274L180N
+IB2500553750#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	20	mất	229		minsun-motor|WP10D200E201|SYA274G||GFW200|200|160|WP10D200E201|SYA274G
+IB2500553750#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	24	mất	216		minsun-motor|YC6MK360LD20|SYA274H||GFY225|225|180|YC6MK360LD20|SYA274H
+IB2600511196#0	VAO	eastern-lion-fuan	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	328(all)	30	200	200	eastern-lion-fuan|WD360TAD110|EL404F||GF/GFSWX904|904|1130|1004|1255|WD360TAD110/1500|1100|EL404F|904|SMARTGEN6120|DETAI
+IB2600511196#0	RA	minsun-motor	RA: NCC dính PR, mất khỏi danh sách ứng viên (bị loại)	28	mất	216		minsun-motor|YC12VTD1500D32|SYA404F||GFY1125|1125|900|YC12VTD1500D32|SYA404F
+IB2600604619#0	VAO	rcg-power	VAO: NCC khác, điểm giữ, lấp chỗ (luật chọn theo hãng / chỗ trống)	75(all)	30	472	472	rcg-power|4D24TG0/A|WR184H||RYC38D5S|38KVA/30KW|41KVA/33KW|4D24TG0/A|WR184H|PDF
+IB2600604619#0	RA	minsun-motor	RA: NCC dính PR, điểm giữ, bị đẩy xuống	17	1402(all)	513	513	minsun-motor|YC4D65D20|SYA184G||GFY375|375|30|YC4D65D20|SYA184G
