@@ -11,6 +11,7 @@ for (const r of rows) {
   const base = decodeURIComponent(new URL(r[0]).pathname.split("/").pop()).replace(/\.pdf$/i, "");
   if (seen.has(base)) { dup.push(`${r[0]}\t${seen.get(base)}`); continue; }
   seen.set(base, r[0]);
+  if (!fs.existsSync(path.join(dir, id, r[6] + ".txt"))) { dup.push(`${r[0]}\tKHÔNG CÓ CHỮ ${r[6]}`); continue; }
   fs.copyFileSync(path.join(dir, id, r[6] + ".txt"), path.join(out, base + ".txt"));
   urls.push(r[0]);
 }

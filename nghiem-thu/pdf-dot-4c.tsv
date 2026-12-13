@@ -1,0 +1,112 @@
+loai	ncc	n	to_may	dong_co	chi_tiet
+khi-nap-moi	repower-gas	1002	300GF-T	JC15D/T	https://img.waimaoniu.net/1159/300kw%2050Hz%20Technical%20Specification.pdf
+khi-nap-moi	repower-gas	1003	1900GF-TK1	L20V190ZLT-2	https://img.waimaoniu.net/1159/1900kw%20Natural%20Gas%20Genset(20V).pdf
+khi-nap-moi	repower-gas	1004	1200GF-T	H16V190ZLT2-2	https://img.waimaoniu.net/1159/Main%20specification%20of%201.2MW%20gas%20genset.pdf
+khi-nap-moi	repower-gas	1005	3500GF-T	16V26/32T	https://img.waimaoniu.net/1159/Main%20specification%20of%203.5MW%20gas%20genset.pdf
+khi-nap-moi	jichai-huanneng	1001	200GF	T12	https://m.jichaipower.com/Content/upload/pdf/201910914/1.pdf?rnd=366
+khi-nap-moi	jichai-huanneng	1002	1000GF9-Z	H16V190ZLZ-2	https://m.jichaipower.com/Content/upload/pdf/201910914/Technical-data.pdf?rnd=504
+khi-nap-moi	jichai-huanneng	1003	1200GF-T	H16V190ZLT-2	https://m.jichaipower.com/Content/upload/pdf/202010914/natural-gas-generator.pdf?rnd=563
+khi-khong-nap	repower-gas				10 tubes H2 Skid Container-200Bar.pdf: bồn chứa hydro, không phải tờ tổ máy
+khi-khong-nap	repower-gas				10 tubes H2 Skid Container-250Bar.pdf: bồn chứa hydro, không phải tờ tổ máy
+khi-khong-nap	repower-gas				Gas Genset Introduction and Checking List(1).pdf / (2).pdf: hai link một chữ (cùng sha256); giới thiệu + danh mục kiểm, không phải tờ tổ máy
+khi-khong-nap	repower-gas				Gas generator introduction.pdf: brochure nhiều model (300GF30-T; 400GF-T, 500GF-T, 600GF-T chung một ô), không phải tờ một tổ máy
+khi-khong-nap	repower-gas				500Kw 60hz Gas Genset Specification.pdf: đã là n1001 (bảng đọc chung, 500GF-T7), giữ nguyên
+khi-khong-nap	jichai-huanneng				1.pdf?rnd=244: chữ giống hệt 1.pdf?rnd=366 (n1001): nạp một
+khi-khong-nap	jichai-huanneng				TECHNICAL-DATA.pdf?rnd=224: chữ giống hệt Technical-data.pdf?rnd=504 (n1002, cùng sha256): nạp một
+khi-mot-nguon	jichai-huanneng	1001	200GF	T12	disp = 12
+khi-mot-nguon	jichai-huanneng	1001	200GF	T12	compr = 12
+khi-mot-nguon	jichai-huanneng	1002	1000GF9-Z	H16V190ZLZ-2	cyl = 16
+khi-mot-nguon	jichai-huanneng	1002	1000GF9-Z	H16V190ZLZ-2	disp = 97.53
+khi-mot-nguon	jichai-huanneng	1002	1000GF9-Z	H16V190ZLZ-2	compr = 11
+khi-mot-nguon	repower-gas	1002	300GF-T	JC15D/T	cyl = 6
+khi-mot-nguon	repower-gas	1002	300GF-T	JC15D/T	disp = 15.2
+khi-mot-nguon	repower-gas	1004	1200GF-T	H16V190ZLT2-2	cyl = 16
+khi-mot-nguon	repower-gas	1004	1200GF-T	H16V190ZLT2-2	disp = 97.53
+khi-mot-nguon	repower-gas	1004	1200GF-T	H16V190ZLT2-2	compr = 10
+khi-mot-nguon	repower-gas	1005	3500GF-T	16V26/32T	cyl = 16
+catalog-khong-nap	kingway-power				60HZ-Open-Diesel-Generator: 6 dòng đủ 11 ô (KGZS16–85) đã có trên web n126 (cùng model + mã động cơ); 10 dòng từ KGZS100 PDF dồn ô công suất ("| KGZS100 110 | 88 | 100 80 |"): bỏ. 0 dòng mới
+catalog-khong-nap	aj-power				THE RANGE brochure: bảng chỉ công suất (3/1 pha × 50/60 Hz đan nhau), không mã động cơ / đầu phát; 50/54 model đã có trên web kèm động cơ; 4 model chỉ ở brochure AJ300 / AJ385 (dòng gãy) / AJ450 / AJ660 (kW 750 > kVA 600): không nạp
+catalog-khong-nap	rehlko				KD Series brochure / sellsheet / spec guide: bảng gộp ô ("Rehlko | 4 Cylinder | 4.5L" chung cho 3 model, không mã động cơ), không dòng nào đủ ô; 11 PDF còn lại là bài viết / FAQ: không nạp
+catalog-khong-nap	deman-power				30kW-200kW / 200kW-600kW / 600kW-3000kW đã có 456 bảng "Tìm NCC" n2001+ cùng URL (chỉ công suất + động cơ); 7 PDF theo hãng (536 dòng) trùng phần lớn: câu hỏi Khoa (như maverick / powerco)
+shanhua-da-co	shanhua	1001–1050			47 / 50 tờ shanhuachina.cn (wp-content/uploads/2025/07) đã nạp từ 03/11/2026
+shanhua-trung-chu	shanhua		500KW-Perkins		500KW-Perkins-generator.pdf: chữ giống hệt bản _20250702… đã nạp
+shanhua-trung-chu	shanhua		500KW-Weichai		500KW-Weichai-generator.pdf: chữ giống hệt bản _20250702… đã nạp
+shanhua-trung-chu	shanhua		500KW-Yuchai		500KW-Yuchai-generator.pdf: chữ giống hệt bản _20250702… đã nạp
+gfe-nap-mot	gfe-power	1074	GFE60CSC	4BTA3.9G2	nạp GFE60CSC_1b7ea2de-6dc7-4ce5-98f1-f331bb3cd57f.pdf?v=1744730484; bỏ (cùng mọi số): GFE60CSC_new.pdf?v=1773151087 GFE60CSC_unbranded_datasheet.pdf?v=1773149554
+gfe-nap-mot	gfe-power	1075	GFE22CSC	4B3.9-G11	nạp GFE22CSC_datasheet.pdf?v=1760435050; bỏ (cùng mọi số): GFE22CSC_new.pdf?v=1773151192 GFE22CSC_unbranded_datasheet.pdf?v=1773149660
+gfe-nap-mot	gfe-power	1076	GFE35CSC-1	4BT3.9-G1	nạp GFE35CSC-1_new.pdf?v=1773151102; bỏ (cùng mọi số): GFE35CSC-1_unbranded_datasheet.pdf?v=1773149621 GFE35CSC-1_2dde46a8-8de4-4596-b1f4-57162cb3ff03.pdf?v=1733241655
+gfe-nap-mot	gfe-power	1077	GFE65CSC-1	6BT5.9-G1	nạp GFE65CSC-1.pdf?v=1778855038; bỏ (cùng mọi số): GFE65CSC-1_unbranded.pdf?v=1779092729
+gfe-nap-mot	gfe-power	1078	GFE33CSC	4B3.9-G12	nạp GFE33CSC_new.pdf?v=1773151142; bỏ (cùng mọi số): GFE33CSC_unbranded_datasheet.pdf?v=1773149629 GFE33CSC_data_sheet.pdf?v=1760435102
+gfe-nap-mot	gfe-power	1079	GFE55CSC	4BTA3.9G2	nạp GFE55CSC_new.pdf?v=1773151206; bỏ (cùng mọi số): GFE55CSC_unbranded_datasheet.pdf?v=1773149510 GFE55CSC_6d0469a0-f72a-45ac-8a1b-0ba8212cfc82.pdf?v=1744730463
+gfe-nap-mot	gfe-power	1080	GFE66CSC	4BTA3.9-G11	nạp GFE66CSC_new.pdf?v=1773151119; bỏ (cùng mọi số): GFE66CSC_unbranded_datasheet.pdf?v=1773149673 GFE66CSC_358e2a3d-3f75-4f43-94a2-d1002d2ac2ac.pdf?v=1733241655
+gfe-nap-mot	gfe-power	1081	GFE88CSC	4BTA3.9-G11	nạp GFE88CSC_new.pdf?v=1773151135; bỏ (cùng mọi số): GFE88CSC_unbranded_datasheet.pdf?v=1773149460 GFE88CSC_43a62f5d-575a-4b91-8ce3-ad5ed362cb5f.pdf?v=1733241655
+gfe-nap-mot	gfe-power	1082	GFE110CSC	6BT5.9-G1	nạp GFE110CSC_new.pdf?v=1773151162; bỏ (cùng mọi số): GFE110CSC_unbranded_datasheet.pdf?v=1773149654 GFE110CSC_a041324c-0444-4343-b0bb-b9d5e6c08132.pdf?v=1733241655
+gfe-nap-mot	gfe-power	1083	GFE132CSC	6BTA5.9-G2	nạp GFE132CSC_new.pdf?v=1773151212; bỏ (cùng mọi số): GFE132CSC_unbranded_datasheet.pdf?v=1773149611 GFE132CSC_6694862d-0150-4cbe-8511-d7459ff11f90.pdf?v=1733241655
+gfe-nap-mot	gfe-power	1084	GFE275CSC	6LTAA8.9-G3	nạp GFE275CSC_new.pdf?v=1773151302; bỏ (cùng mọi số): GFE275CSC_unbranded_datasheet.pdf?v=1773149562 GFE275CSC.pdf?v=1753865666
+gfe-nap-mot	gfe-power	1085	GFE425CSC	6ZTAA13-G3	nạp GFE425CSC_new.pdf?v=1773151198; bỏ (cùng mọi số): GFE425CSC_unbranded_datasheet.pdf?v=1773149646 GFE425CSC_1e84f8ab-f95d-4d47-a694-351e0d01cd76.pdf?v=1733241655
+gfe-nap-mot	gfe-power	1086	GFE550CSC	QSZ13-G10	nạp GFE550CSC_new.pdf?v=1773158535; bỏ (cùng mọi số): GFE550CSC_unbranded_datasheet.pdf?v=1773149539 500kVA_GFE550CSC_Tech_Data_Sheet.pdf?v=1770381422
+gfe-nap-mot	gfe-power	1073	GFE650CSC	QSK19-G6	nạp GFE650CSC_new.pdf?v=1773151080; bỏ (cùng mọi số): GFE650CSC_unbranded_datasheet.pdf?v=1773149547
+gfe-nap-mot	gfe-power	1087	GFE715CSC	QSK19-G4	nạp GFE715CSC_new.pdf?v=1773158568; bỏ (cùng mọi số): GFE715CSC_unbranded_datasheet.pdf?v=1773149579 GFE715CSC_48a29b3a-40e6-4453-84b8-2cdfb3cfe05a.pdf?v=1709140925
+gfe-nap-mot	gfe-power	1088	GFE770CSC	KTA38-GA	nạp GFE770CSC_new.pdf?v=1773158554; bỏ (cùng mọi số): GFE770CSC_unbranded_datasheet.pdf?v=1773149472
+gfe-nap-mot	gfe-power	1089	GFE825CSC	KTA38-G2	nạp GFE825CSC_new.pdf?v=1773158587; bỏ (cùng mọi số): GFE825CSC_unbranded_datasheet.pdf?v=1773149494 GFE825CSC.pdf?v=1773146363
+gfe-nap-mot	gfe-power	1090	GFE880CSC	KTA38-G2B	nạp GFE880CSC_new.pdf?v=1773158611; bỏ (cùng mọi số): GFE880CSC_unbranded_datasheet.pdf?v=1773149501
+gfe-nap-mot	gfe-power	1091	GFE1100CSC	KTA38-G5	nạp GFE1100CSC_new.pdf?v=1773151232; bỏ (cùng mọi số): GFE1100CSC_unbranded_datasheet.pdf?v=1773149451 GFE1100CSC.pdf?v=1773146435
+gfe-nap-mot	gfe-power	1092	GFE1375CSC	KTA50-G3	nạp GFE1375CSC_new.pdf?v=1773151274; bỏ (cùng mọi số): GFE1375CSC_unbranded_datasheet.pdf?v=1773149481
+gfe-nap-mot	gfe-power	1093	GFE1650CSC	KTA50-GS8	nạp GFE1650CSC_new.pdf?v=1773151282; bỏ (cùng mọi số): GFE1650CSC_unbranded_datasheet.pdf?v=1773149428 GFE1650CSC.pdf?v=1773146435
+gfe-nap-mot	gfe-power	1006	GFE2000CSC	KTA50-G16A	nạp GFE2000CSC_new1.pdf?v=1773158493; bỏ (cùng mọi số): GFE2000CSC_unbranded_datasheet.pdf?v=1773149489
+gfe-nap-mot	gfe-power	1005	GFE2200CSC	QSK50-G17	nạp GFE2200CSC_new1.pdf?v=1773158486; bỏ (cùng mọi số): GFE2200CSC_unbranded_datasheet.pdf?v=1773149442
+gfe-nap-mot	gfe-power	1002	GFE3000BSC	16M55G3000/5	nạp GFE3000BSC.pdf?v=1773247693; bỏ (cùng mọi số): GFE3000BSC_unbranded_datasheet.pdf?v=1773247804
+gfe-khac-so	gfe-power		GFE20BSC-1	4M06G25/5	specs: oil | 18kVA_GFE20BSC-1.pdf?v=1770906801 GFE20BSC-1_unbranded_datasheet.pdf?v=1772725272
+gfe-khac-so	gfe-power		GFE220CSC	6CTAA8.3-G2	specs: altitude, excit, oil | GFE220CSC_Updated_Fuel_Lines.pdf?v=1757321456 GFE220CSC_new.pdf?v=1773151288 GFE220CSC_unbranded_datasheet.pdf?v=1773149570
+gfe-khac-so	gfe-power		GFE88PLC	1104A-44TG2	alt; specs: oil, tank, altitude, excit, insul, ip, vreg | GFE88PLC_9c574b92-ddae-4807-ba04-b9b44201010c.pdf?v=1691504728 GFE88PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-Somer.pdf?v=1623250260vvv
+gfe-khac-so	gfe-power		GFE88BSC	4M10G88/5	specs: oil | 80kVA_GFE88BSC.pdf?v=1770906892 GFE88BSC_unbranded_datasheet.pdf?v=1772725208
+gfe-khac-so	gfe-power		GFE18CSC-1	4B3.9-G11	alt | GFE18CSC-1_new.pdf?v=1773151072 GFE18CSC-1_unbranded_datasheet.pdf?v=1773149638 GFE18CSC-1_Tech_Data_Sheet.pdf?v=1764580706
+gfe-khac-so	gfe-power		GFE22CSC-1	4B3.9-G1	specs: tank | GFE22CSC-1_new.pdf?v=1773151294 GFE22CSC-1_unbranded_datasheet.pdf?v=1773149667 GFE22CSC-1_e0440939-4cc0-413e-8d35-61a1ffb9a3fc.pdf?v=1733246127 GFE22CSC-1_7c1756d4-f71d-4b85-960c-b1521f14d7f0.pdf?v=1726046558
+gfe-khac-so	gfe-power		GFE165CSC	6BTAA5.9-G12	specs: fuel50, fuel75, fuel, tank | GFE165CSC_new.pdf?v=1773151096 GFE165CSC_unbranded_datasheet.pdf?v=1773149596 GFE165CSC_0ee36f38-0185-42a7-8a4e-e495a633194e.pdf?v=1726049104
+gfe-khac-so	gfe-power		GFE350CSC	6LTAA9.5-G1	specs: tank | GFE350CSC_new.pdf?v=1773151261 GFE350CSC_unbranded_datasheet.pdf?v=1773149531 GFE350CSC_30e0250b-cefa-4771-81c2-430120fb4c68.pdf?v=1733241655 GFE350CSC_ef39e0ff-83a0-4c27-a50d-f6bb7e80fda4.pdf?v=1726046559
+gfe-khac-so	gfe-power		GFE29BSC-1	4M06G35/5	specs: oil | 26kVA_GFE29BSC-1.pdf?v=1770907024 GFE29BSC-1.pdf?v=1745934653
+gfe-khac-so	gfe-power		GFE35BSC-1	4M06G44/5	specs: tank, oil | 32kVA_GFE35BSC-1.pdf?v=1770906913 GFE35BSC-1_unbranded_datasheet.pdf?v=1772725251 GFE35BSC-1.pdf?v=1745934653
+gfe-khac-so	gfe-power		GFE25BSC	4M06G25/5	specs: oil | 23kVA_GFE25BSC.pdf?v=1770906821 GFE25BSC_unbranded_datasheet.pdf?v=1772725182
+gfe-khac-so	gfe-power		GFE35BSC	4M06G35/5	specs: oil | 33kVA_GFE35BSC.pdf?v=1770907009 GFE35BSC_unbranded_datasheet.pdf?v=1772725215
+gfe-khac-so	gfe-power		GFE44BSC	4M06G44/5	specs: oil | 40kVA_GFE44BSC.pdf?v=1770906741 GFE44BSC_unbranded_datasheet.pdf?v=1772725266
+gfe-khac-so	gfe-power		GFE55BSC	4M06G55/5	specs: oil | 50kVA_GFE55BSC.pdf?v=1770906761 GFE55BSC_unbranded_datasheet.pdf?v=1772725223
+gfe-khac-so	gfe-power		GFE66BSC	4M10G70/5	specs: oil | 60kVA_GFE66BSC.pdf?v=1770906838 GFE66BSC_unbranded_datasheet.pdf?v=1772725157
+gfe-khac-so	gfe-power		GFE110BSC	4M10G110/5	specs: oil | 100kVA_GFE110BSC.pdf?v=1770906721 GFE110BSC_unbranded_datasheet.pdf?v=1772725175
+gfe-khac-so	gfe-power		GFE150BSC	6M11G150/5	specs: oil | 135kVA_GFE150BSC.pdf?v=1770906646 GFE150BSC_unbranded_datasheet.pdf?v=1772725369
+gfe-khac-so	gfe-power		GFE165BSC	6BTAA5.9-G12	specs: oil | 150kVA_GFE165BSC.pdf?v=1770906774 GFE165BSC_unbranded_datasheet.pdf?v=1772725352
+gfe-khac-so	gfe-power		GFE220BSC	6M16G220/5	specs: oil | 200kVA_GFE220BSC.pdf?v=1770906694 GFE220BSC_unbranded_datasheet.pdf?v=1772791661
+gfe-khac-so	gfe-power		GFE250BSC	6M16G250/5	specs: oil | 230kVA_GFE250BSC.pdf?v=1770906675 GFE250BSC_unbranded_datasheet.pdf?v=1772725337 Baudouin_230kVA_GFE250BSC_tech_data_sheet.pdf?v=1765357619
+gfe-khac-so	gfe-power		GFE275BSC	6M16G275/5	specs: tank, oil | 250kVA_GFE275BSC.pdf?v=1770906538 GFE275BSC_unbranded_datasheet.pdf?v=1772725344 GFE275BSC_TECHDATA.pdf?v=1745934723
+gfe-khac-so	gfe-power		GFE300BSC	6M16G300/5	specs: oil | 275kVA_GFE300BSC.pdf?v=1770909053 GFE300BSC_unbranded_datasheet.pdf?v=1772725330
+gfe-khac-so	gfe-power		GFE350BSC	6M16G350/5	specs: oil | 320kVA_GFE350BSC.pdf?v=1770906859 GFE350BSC_unbranded_datasheet.pdf?v=1772725320 GFE350BSC_TECHDATA.pdf?v=1745934872
+gfe-khac-so	gfe-power		GFE440BSC	6M21G440/5	specs: oil | 400kVA_GFE440BSC.pdf?v=1770906876 GFE440BSC_unbranded_datasheet.pdf?v=1772725291
+gfe-khac-so	gfe-power		GFE500BSC	6M21G500/5	specs: oil | 450kVA_GFE500BSC.pdf?v=1770906620 GFE500BSC_unbranded_datasheet.pdf?v=1772725281
+gfe-khac-so	gfe-power		GFE550BSC	6M21G550/5	specs: oil | 500kVA_GFE550BSC.pdf?v=1770906587 GFE550BSC_unbranded_datasheet.pdf?v=1772725311
+gfe-khac-so	gfe-power		GFE660BSC	6M33G660/5	specs: oil | 600kVA_GFE660BSC.pdf?v=1770906952 GFE660BSC_unbranded_datasheet.pdf?v=1772725166 GFE660BSC.pdf?v=1745934653
+gfe-khac-so	gfe-power		GFE715BSC	6M33G715/5	specs: oil | 650kVA_GFE715BSC.pdf?v=1770906991 GFE715BSC_unbranded_datasheet.pdf?v=1772725190
+gfe-khac-so	gfe-power		GFE825BSC	6M33G825/5	specs: oil | 750kVA_GFE825BSC.pdf?v=1770906498 GFE825BSC_unbranded_datasheet.pdf?v=1772725495
+gfe-khac-so	gfe-power		GFE880BSC	8M33G900/5	specs: oil | 800kVA_GFE880BSC.pdf?v=1770906934 GFE880BSC_unbranded_datasheet.pdf?v=1772725436
+gfe-khac-so	gfe-power		GFE990BSC	8M33G1000/5	specs: oil | 900kVA_GFE990BSC.pdf?v=1770906572 GFE990BSC_unbranded_datasheet.pdf?v=1772725396
+gfe-khac-so	gfe-power		GFE1100BSC	8M33G1100/5	specs: oil | GFE1100BSC.pdf?v=1770627525 GFE1100BSC_unbranded_datasheet.pdf?v=1772725419
+gfe-khac-so	gfe-power		GFE1250BSC	12M33G1250/5	specs: oil | GFE1250BSC.pdf?v=1770627523 GFE1250BSC_unbranded_datasheet.pdf?v=1772725488
+gfe-khac-so	gfe-power		GFE1375BSC	12M33G1400/5	specs: oil | GFE1375BSC.pdf?v=1770627523 GFE1375BSC_unbranded_datasheet.pdf?v=1772725514
+gfe-khac-so	gfe-power		GFE1500BSC	12M33G1500/5	specs: oil | GFE1500BSC.pdf?v=1770627524 GFE1500BSC_unbranded_datasheet.pdf?v=1772725474
+gfe-khac-so	gfe-power		GFE1650BSC	12M33G1650/5	specs: oil | GFE1650BSC.pdf?v=1770627524 GFE1650BSC_unbranded_datasheet.pdf?v=1772725528
+gfe-khac-so	gfe-power		GFE1900BSC	12M33G1900/5	specs: oil | GFE1900BSC.pdf?v=1770627524 GFE1900BSC_unbranded_datasheet.pdf?v=1772725427
+gfe-khac-so	gfe-power		GFE2062BSC	12M33G2000/5	specs: oil | GFE2062BSC.pdf?v=1770631130 GFE2062BSC_unbranded_datasheet.pdf?v=1772725452
+gfe-khac-so	gfe-power		GFE2200BSC	16M33G2250/5	specs: oil | GFE2200BSC.pdf?v=1770627524 GFE2200BSC_unbranded_datasheet.pdf?v=1772725521
+gfe-khac-so	gfe-power		GFE2500BSC	16M33G2500/5	specs: oil | GFE2500BSC.pdf?v=1770627524 GFE2500BSC_unbranded_datasheet.pdf?v=1772725480
+gfe-khac-so	gfe-power		GFE550CSC	QSZ13-G3	specs: oil | GFE550CSC_63410925-9f2f-41cd-9b69-0ae24dcee761.pdf?v=1726046558 GFE550CSC_7d7ff11d-6d85-4ba4-b6d8-7177298796ff.pdf?v=1709140339 GFE550CSC.pdf?v=1700234075
+gfe-khac-so	gfe-power		GFE33PLC	1103A-33G	power; alt; specs: tank, oil | GFE33PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-Somer.pdf?v=1623250260 GFE33PLC_4b270711-094a-4e36-aec9-f73388ee5a94.pdf?v=1691504728
+gfe-khac-so	gfe-power		GFE110PLC	1104C-44TAG2	power; alt; specs: asp, disp, fuel50, tank | GFE110PLC_abecd123-449a-4dff-8851-13556fe0e192.pdf?v=1691504727 GFE110PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-Somer.pdf?v=1687251197
+mav-o-cu-mat	maverick-generators	2004→1004	AGF-66S	engine	power.prime.kVA cũ 60 → mới ; chữ tờ: "| • Complete protection functions and safety labels | AGF-69/S | 60 | 48 | 66 | 53" dưới "| Silent type (Soundproof) | AGF-66S | 400 | 90"
+mav-drop	maverick-generators	1005	AGF-82S	4110/125Z09D	compr 17.0: 1 ↔ 17.5 (depco-power): bỏ ô (drop)
+mav-mot-nguon	maverick-generators	1001	AGF-33S	4DX21-45D	compr = 17
+mav-mot-nguon	maverick-generators	1006	AGF-110S	6DF2D-14D	cyl = 6
+mav-mot-nguon	maverick-generators	1006	AGF-110S	6DF2D-14D	disp = 6.55
+mav-mot-nguon	maverick-generators	1006	AGF-110S	6DF2D-14D	compr = 17
+mav-mot-nguon	maverick-generators	1006	AGF-110S	6DF2D-14D	bore = 110x115
+mav-mot-nguon	maverick-generators	1007	AGF-165S	6DF2-19D	cyl = 6
+mav-mot-nguon	maverick-generators	1007	AGF-165S	6DF2-19D	disp = 7.13
+mav-mot-nguon	maverick-generators	1007	AGF-165S	6DF2-19D	compr = 17
+mav-mot-nguon	maverick-generators	1007	AGF-165S	6DF2-19D	bore = 110x125
