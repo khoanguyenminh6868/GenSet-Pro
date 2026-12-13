@@ -1,0 +1,12 @@
+import fs from "node:fs";
+const SC = "/tmp/claude-0/s/571872746876/scratchpad";
+const T = `${SC}/wt-txt/pdf-dot-1b/text/long-gen`;
+const tab = fs.readFileSync(`${T}/Product-catalogue.txt`, "utf8");
+const base = JSON.parse(fs.readFileSync(`${SC}/wt-base/suppliers/cn/long-gen.json`, "utf8"));
+const nk = (s) => s.toUpperCase().replace(/[^A-Z0-9]/g, "");
+const MODEL = /\bLG[A-Z]{1,3}-?\d+[A-Z]?\b/g;
+const web = new Set(); for (const t of base.specTables) if (t.n < 1000) for (const r of t.rows) for (const m of r.match(MODEL) || []) web.add(nk(m));
+const pdf = new Map(); tab.split("\n").forEach((l, i) => { for (const m of l.match(MODEL) || []) { const k = nk(m); if (!pdf.has(k)) pdf.set(k, []); pdf.get(k).push(i + 1); } });
+const miss = [...pdf.keys()].filter((k) => !web.has(k));
+console.log("model PDF:", pdf.size, "web:", web.size, "PDF mà web không có:", miss.length, miss.join(" "));
+for (const k of miss) console.log(k, pdf.get(k).map((n) => tab.split("\n")[n - 1].slice(0, 200)).join(" ;; "));

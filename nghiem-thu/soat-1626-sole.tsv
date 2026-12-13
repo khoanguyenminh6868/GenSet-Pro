@@ -1,0 +1,79 @@
+ncc	tổ máy	loại	mã	khoá	giá trị	nguồn duy nhất vì
+long-gen	LGXL-17	engine	LG490BD	cyl	4	mã mới (không NCC khác)
+long-gen	LGXL-17	engine	LG490BD	bore	90 x 103	mã mới (không NCC khác)
+long-gen	LGXL-17	engine	LG490BD	disp	2.7	mã mới (không NCC khác)
+long-gen	LGXL-17	engine	LG490BD	compr	19:1	mã mới (không NCC khác)
+long-gen	LGXL-17	engine	LG490BD	coolant	11.0	mã mới (không NCC khác)
+long-gen	LGXL-17	engine	LG490BD	oil	6.5	mã mới (không NCC khác)
+long-gen	LGXL-17	engine	LG490BD	fuel	4.2	mã mới (không NCC khác)
+long-gen	LGXL-17	engine	LG490BD	fuel75	3.18	mã mới (không NCC khác)
+long-gen	LGXL-17	engine	LG490BD	fuel50	2.2	mã mới (không NCC khác)
+long-gen	LGXL-17	engine	LG490BD	speed	1500 RPM	mã mới (không NCC khác)
+long-gen	LGXL-17	engine	LG490BD	pf	1	mã mới (không NCC khác)
+long-gen	LGXL-17	engine	LG490BD	dims	1350*670*860	mã mới (không NCC khác)
+long-gen	LGXL-17	engine	LG490BD	weight	540	mã mới (không NCC khác)
+long-gen	LGXL-17	engine	LG490BD	controller	HGM6120NC	mã mới (không NCC khác)
+long-gen	LGXL-17	alternator	WHI164D	fuel	4.2	mã có 1 bản ghi khác nhưng không có fuel
+long-gen	LGXL-17	alternator	WHI164D	fuel75	3.18	mã có 1 bản ghi khác nhưng không có fuel75
+long-gen	LGXL-17	alternator	WHI164D	fuel50	2.2	mã có 1 bản ghi khác nhưng không có fuel50
+long-gen	LGXL-17	alternator	WHI164D	pf	1	mã có 1 bản ghi khác nhưng không có pf
+long-gen	LGXL-17	alternator	WHI164D	ip	IP23	mã có 1 bản ghi khác nhưng không có ip
+long-gen	LGXL-17	alternator	WHI164D	controller	HGM6120NC	mã có 1 bản ghi khác nhưng không có controller
+long-gen	LGFS-187	engine	NEF67TM4.S500	weight	1492	mã có 7 bản ghi khác nhưng không có weight
+mecca-power	MC110YT	engine	LR4M3L-D	pf	0.8	mã có 32 bản ghi khác nhưng không có pf
+mecca-power	MC110YT	engine	LR4M3L-D	oil	14	mã có 32 bản ghi khác nhưng không có oil
+mecca-power	MC110YT	alternator	MC80	voltage	400/230V	mã mới (không NCC khác)
+mecca-power	MC110YT	alternator	MC80	pf	0.8	mã mới (không NCC khác)
+mecca-power	MC110YT	alternator	MC80	altPhase	3	mã mới (không NCC khác)
+mecca-power	MC110YT	alternator	MC80	insul	H	mã mới (không NCC khác)
+mecca-power	MC110YT	alternator	MC80	altitude	≤ 1000 m	mã mới (không NCC khác)
+mecca-power	MC110YT	alternator	MC80	poles	4	mã mới (không NCC khác)
+mecca-power	MC110YT	alternator	MC80	bearing	Single	mã mới (không NCC khác)
+penlucky	PLR20	engine	R485	dims	1550*723*1058	mã mới (không NCC khác)
+penlucky	PLR20	alternator	SWT184ES	dims	1550*723*1058	mã mới (không NCC khác)
+penlucky	PLR25	engine	R490	dims	1550*723*1058	mã mới (không NCC khác)
+penlucky	PLR25	alternator	SWT184E	dims	1550*723*1058	mã mới (không NCC khác)
+penlucky	PLR33	engine	R490ZD	dims	1770*723*1058	mã mới (không NCC khác)
+penlucky	PLR33	alternator	SWT184E	dims	1770*723*1058	mã mới (không NCC khác)
+penlucky	PLR40	engine	R4100D	dims	1770*757*1058	mã mới (không NCC khác)
+penlucky	PLR40	alternator	SWT184H	dims	1770*757*1058	mã mới (không NCC khác)
+penlucky	PLR50	engine	R4100ZD	dims	1770*757*1058	mã mới (không NCC khác)
+penlucky	PLR50	alternator	SWT224C	dims	1770*757*1058	mã mới (không NCC khác)
+penlucky	PLR75	alternator	SWT224F	dims	1930*860*1218	mã mới (không NCC khác)
+penlucky	PLR110	alternator	SWT274C	dims	1930*860*1218	mã mới (không NCC khác)
+penlucky	PLR125	alternator	SWT274D	dims	2475*860*1451	mã mới (không NCC khác)
+penlucky	PLR150	alternator	SWT274E	dims	2475*860*1451	mã mới (không NCC khác)
+penlucky	PLR175	engine	R6015IZLD	dims	2475*860*1451	mã mới (không NCC khác)
+penlucky	PLR175	alternator	SWT274F	dims	2475*860*1451	mã mới (không NCC khác)
+penlucky	PLR220	alternator	SWT274H	dims	2980*1170*1780	mã mới (không NCC khác)
+penlucky	PLR306	alternator	SWT434D	dims	2980*1170*1780	mã mới (không NCC khác)
+penlucky	PLR330	alternator	SWT434D	dims	2980*1170*1780	mã mới (không NCC khác)
+penlucky	PLR400	alternator	SWT434E	dims	2980*1170*1780	mã mới (không NCC khác)
+uleengen	UC100GFS	alternator	274C	fuel	18.7L/hr	mã có 27 bản ghi khác nhưng không có fuel
+uleengen	UY30GFS	engine	Y4100D	pf	0.8	mã có 70 bản ghi khác nhưng không có pf
+uleengen	UY30GFS	engine	Y4100D	freg	1.5%	mã có 70 bản ghi khác nhưng không có freg
+uleengen	UY30GFS	alternator	184G	altPhase	three	mã có 17 bản ghi khác nhưng không có altPhase
+uleengen	UY30GFS	alternator	184G	pf	0.8	mã có 17 bản ghi khác nhưng không có pf
+uleengen	UY30GFS	alternator	184G	ip	IP23	mã có 17 bản ghi khác nhưng không có ip
+uleengen	UY30GFS	alternator	184G	excit	Brush	mã có 17 bản ghi khác nhưng không có excit
+uleengen	UY30GFS	alternator	184G	vreg	1%	mã có 17 bản ghi khác nhưng không có vreg
+uleengen	UY30GFS	alternator	184G	freg	1.5%	mã có 17 bản ghi khác nhưng không có freg
+uleengen	UI25GF/S	engine	JE493DB-03	asp	Naturally	mã có 20 bản ghi khác nhưng không có asp
+uleengen	UI25GF/S	engine	JE493DB-03	compr	18.2:1	mã có 20 bản ghi khác nhưng không có compr
+uleengen	UI25GF/S	engine	JE493DB-03	speed	1800rpm	mã có 20 bản ghi khác nhưng không có speed
+uleengen	UI25GF/S	engine	JE493DB-03	oil	5.6L	mã có 20 bản ghi khác nhưng không có oil
+uleengen	UI25GF/S	engine	JE493DB-03	pf	0.8	mã có 20 bản ghi khác nhưng không có pf
+uleengen	UI25GF/S	engine	JE493DB-03	freg	1.5%	mã có 20 bản ghi khác nhưng không có freg
+uleengen	UD50GFS	engine	BFM3C	asp	Turbocharged inter-cooled	mã có 32 bản ghi khác nhưng không có asp
+uleengen	UD50GFS	engine	BFM3C	oil	7.5L	mã có 32 bản ghi khác nhưng không có oil
+uleengen	UD50GFS	engine	BFM3C	pf	0.8	mã có 32 bản ghi khác nhưng không có pf
+uleengen	UD50GFS	alternator	TAL-A42-G	altPhase	three	mã có 7 bản ghi khác nhưng không có altPhase
+uleengen	UD50GFS	alternator	TAL-A42-G	pf	0.8	mã có 7 bản ghi khác nhưng không có pf
+uleengen	UD50GFS	alternator	TAL-A42-G	ip	IP23	mã có 7 bản ghi khác nhưng không có ip
+uleengen	UD50GFS	alternator	TAL-A42-G	excit	Brush less, self-exciting	mã có 7 bản ghi khác nhưng không có excit
+uleengen	UY200GFS	alternator	274K	altPhase	three	mã có 20 bản ghi khác nhưng không có altPhase
+uleengen	UY200GFS	alternator	274K	pf	0.8	mã có 20 bản ghi khác nhưng không có pf
+uleengen	UY200GFS	alternator	274K	ip	IP22	mã có 20 bản ghi khác nhưng không có ip
+uleengen	UY200GFS	alternator	274K	excit	Brush less, self-exciting	mã có 20 bản ghi khác nhưng không có excit
+uleengen	UY200GFS	alternator	274K	vreg	1%	mã có 20 bản ghi khác nhưng không có vreg
+uleengen	UY200GFS	alternator	274K	freg	1.5%	mã có 20 bản ghi khác nhưng không có freg
