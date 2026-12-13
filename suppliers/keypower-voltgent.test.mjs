@@ -54,7 +54,8 @@ test("KP_SPEC_SKIP n1179: tờ in standby = prime 750/938 → bỏ mức standby
   assert.deepEqual(C.sheetPick("keypower", t.rows).power, { prime: { kW: 750, kVA: 938 }, standby: { kW: 750, kVA: 938 } });
   assert.deepEqual(r.power, { prime: { kW: 750, kVA: 938 } });
   assert.equal(kpNotes.filter((q) => /KP_SPEC_SKIP/.test(q.reason)).length, 10);
-  const sheets = kpRecs.filter((o) => o.n >= 1001 && o.n <= 1999);
+  // 389 tờ của #1621 (n1001–1389; tờ soát mắt nạp sau lấy số từ n1390).
+  const sheets = kpRecs.filter((o) => o.n >= 1001 && o.n <= 1389);
   assert.equal(sheets.length, 389);
   // 332 tờ đủ hai mức ở bản gộp trơn (#1621), trừ n1179.
   assert.equal(sheets.filter((o) => o.power && o.power.prime && o.power.standby).length, 331);
