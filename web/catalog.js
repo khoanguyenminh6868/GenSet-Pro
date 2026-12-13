@@ -4173,6 +4173,10 @@
     },
     1138: { bore: { line: "| Bore x Stroke | 105x 115mm", why: "nguồn mâu thuẫn: 4ZTAA4.1-G21 tờ keypower 105×115, genlitec / jet-power / landtop-fuzhou / pauway-tianjin / voltgent / yunding-jiangsu 105×118" } },
     1179: { "power.standby": { line: "| Power | kW/kVA | 750/938 | 750/938", why: "tờ in standby = prime 750/938, trang máy 830/1038: chờ soát ảnh" } },
+    // Điều phối 13/12/2026 theo soát #1644 mục 6 (99 dòng Gợi ý mở loại cờ compr), chờ Khoa chốt.
+    1405: { compr: { line: "| Compression ratio | 14:1", why: "nguồn mâu thuẫn: S12R-PTAA2-C tờ keypower 14:1, aosif #1135 / fdk-energy #1120 / jet-power #127 / pauway-tianjin #1032 / voltgent #1226 / westinpower #1024 / #1025 / #1026 13.5:1" } },
+    1476: { compr: { line: "| Compression ratio | 17.5:1", why: "nguồn mâu thuẫn: CA6DF2-21D tờ keypower 17.5:1, depco-power #2300 17.0:1" } },
+    1477: { compr: { line: "| Compression ratio | 17.5:1", why: "nguồn mâu thuẫn: CA6DF2-21D tờ keypower 17.5:1, depco-power #2300 17.0:1" } },
   };
   // The line of a row: "| label | unit | v…" (unit rows) or "| label | v…", exactly `cols` values.
   const kpOcrLine = (r, vals) => `| ${[r[1], ...(r[2] ? [r[2]] : []), ...vals].join(" | ")}`;
