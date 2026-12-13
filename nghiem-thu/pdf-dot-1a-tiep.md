@@ -1,0 +1,34 @@
+# PDF đợt 1a tiếp — fdk-energy, wintpower (+ bàn giao westinpower, longkai-power) (13/12/2026)
+
+**Tóm tắt (30 dòng đầu cố định)**
+- Việc: đọc tờ PDF một tổ máy của fdk-energy → wintpower → westinpower → longkai-power (chữ đã tách ở `pdf-dot-1/tai-1a`). Xong 2 / 4, BÀN GIAO 2 (bộ nhớ phiên gần 45 %).
+- **fdk-energy: PR nháp #1619** `pdf-dot-1a/fdk-tiep` 20105dc7f5cbffc88a7d164d05a638d55eba5c39, XONG, chờ soát. 393 tờ → nạp 310 (170 thay bảng tờ cũ "Datasheet: Download", giữ n theo URL; 140 mới n1200–1339), 83 không nạp.
+  - Kiểm chữ bằng mã riêng: 14.896 / 14.896 dòng rows nguyên văn trong `sources/`; 12.578 / 12.578 giá trị bản ghi nằm ngay sau đúng ô nhãn → 0 sai.
+  - spec-diff ↔ main: khác 0 · chỉ cũ 340 / chỉ mới 618 = 170 bảng cũ đọc lại (khoá dòng đổi). So hợp bản ghi từng tờ (mọi n): mất chỉ do ô PDF cắt (asp "Naturally" ×6, "Turbocharged &" ×1) và kiểm chéo của chính tờ (bore + cyl 3 tờ: hình học ≠ dung tích; engPower 2 tờ < kW tổ máy). Công suất: bỏ "rated" = "Friction Energy Output" (bảng cũ đọc nhầm) ở 148 bản ghi. Đầu phát "NIANFENG NF184D" → "NF184D" (75, hãng sang makes). Đảo vai 0 · chuẩn hoá 0.
+  - Bản chuẩn: 369 doc đổi (đều có fdk), 38 thêm, 0 mất; giá trị NCC khác mất 0. tab-to-may-so 0 lệch. verify 0 lỗi. quality: ghi mốc (compr 87 → 96 model mâu thuẫn, số nguyên văn tờ fdk khác NCC khác). Test: suppliers 3.030 đạt / 0 lỗi / 2 bỏ qua; spec-norm 251 đạt.
+  - Top 30 (cùng bidhist 990 gói / 1.129 lượt, gốc = main 28b59550): 678 lượt đổi; MỌI dòng đổi có nguyên nhân (0 chưa giải thích) — xem phần 2.
+- **wintpower: PR nháp #1620** `pdf-dot-1a/wintpower` 54e60791d18424db8c01c7c17e31b4103e02f4dd, XONG, chờ soát. 273 tờ → nạp 71 (n1016–1086: cùng web 47, model mới 14, cấu hình riêng 10), 202 không nạp (mẫu khác / tờ hãng / BĐK / sách).
+  - Kiểm chữ: 1.557 / 1.557 dòng, 1.596 / 1.596 giá trị → 0 sai. spec-diff: khác 0, mất 0, thêm 123; đảo vai 0. Bản chuẩn 84 đổi / 11 thêm / 0 mất, NCC khác mất 0. tab 0 lệch. verify 0. quality --check qua. Test: suppliers 3.029 đạt / 0 lỗi / 2 bỏ qua; spec-norm 251 đạt. Top 30: 555 / 1.129 lượt đổi, 0 chưa giải thích (vào dòng wintpower 664, động cơ có tờ 332, lấp chỗ 101; ra dòng wintpower 166, có tờ 280, bị đẩy ra 653).
+- **westinpower: CHƯA XONG** — nhánh dở `pdf-dot-1a/westinpower` 95b60525 (chỉ bộ đọc `westinpowerT`, KHÔNG có dữ liệu, KHÔNG PR). Đọc được 144 / 167 tờ; chưa nạp vì (phần 3): bảng tờ cũ cùng dạng tiêu đề bị đọc lại, giá trị cũ mất.
+- **longkai-power: CHƯA LÀM** (phần 3).
+- Hạ tầng chung sửa (cùng một đoạn, giống hệt nhau ở cả 3 nhánh, git gộp được): `sheet-datasheets.mjs` — `webSets` bỏ bảng tờ cũ bị thay theo `n` (bảng `cn/` không có `url`: trước đó 199 bảng tờ cũ fdk bị tính là "web"); `sheetText` tìm `<tên>__<sha1 URL 8 hex>.txt` trước `<tên>.txt` (`--text-cache` trỏ thẳng thư mục chữ, khỏi dựng cache).
+- Bảng: `nghiem-thu/pdf-dot-1a-tiep.tsv` (ncc, loai, url, to_may, chi_tiet): tờ không nạp kèm lý do (fdk 83, wintpower 202) + mọi dòng top 30 đổi (trừ "chỉ đổi chỗ").
+- **Câu cần Khoa quyết:**
+  1. fdk: tờ in "FDK-CG250/H1", web ghi "CG250-H1 CONTACT" (bỏ "FDK-", "/" ↔ "-"). Đang là HAI model (giữ như bảng tờ cũ, không đoán). Hệ quả top 30: dòng tờ "FDK-Y113V2/H1" (đủ số hơn) đẩy dòng web "Y113V2-H1" của cùng NCC ra (trần 4 dòng / NCC) ở nhiều lượt. Đề xuất: Khoa cho ghép tên tờ ↔ tên web khi bỏ tiền tố "FDK-" và "/"↔"-" ra cùng chữ + số VÀ cùng động cơ (một ngoại lệ tường minh cho fdk), làm PR riêng.
+  2. fdk: 23 cặp tờ 2021 ↔ 2026 cùng model + động cơ (số khác nhau) → không nạp cả hai (luật "hai tờ"). Đề xuất: nạp bản 2026 (mới hơn) nếu Khoa đồng ý luật "cùng tên tệp, khác năm tải lên → lấy bản mới".
+  3. wintpower: "Continuous output (KW/KVA)" không đọc (Khoa 20/11/2026: continuous không là prime). Giữ.
+
+## 1. Cách làm (dùng lại)
+- `node suppliers/sheet-datasheets.mjs <id> --urls <url 200> --text-cache <nhánh tải>/pdf-dot-1/text/<id> --accessed 2026-12-12 --log l1.json` (lượt 1, mọi URL) → lượt 2 `--urls` = URL nhận ở lượt 1 (bẫy keepOld: URL đưa vào thì bảng cũ bị thay) → chèn bảng `datasheets/<id>.json` (tiêu đề của format) vào `cn/<id>.json` tại chỗ theo n (bảng + nguồn tier A, câu trích = dòng đầu), n mới nối cuối.
+- Đo: spec-diff `git:origin/main .`; so hợp bản ghi từng n (cũ ↔ mới, mọi khoá); `spec-standard --out` hai bên, so doc (NCC khác: cặp NCC + giá trị trong `fields[*].ids`); tab-to-may-so `--std`; kiểm chữ: mỗi giá trị là ô ngay sau ô nhãn (hoặc sau ô đơn vị) trong `sources/<id>/<n>.md`; top 30 `do-gop.mjs` cùng bidhist (lưu ngoài repo).
+- BẪY: `node --test suppliers/*.test.mjs` chạy > 30 phút khi máy bận → `run_in_background` với `timeout` 7.200.000.
+- BẪY: script tạm của phiên này ở scratchpad (mất khi container dọn); cách làm ở trên đủ để viết lại.
+
+## 2. fdk-energy (#1619)
+- Bộ đọc `fdkFDK`: đầu tờ "DATA SHEET" / "DIESEL GENERATOR 200KW" (có tờ viết dính "GENERATOR720KW") / "MODEL#FDK-…" / "50HZ/1500RPM"; đọc tới "Sales Promises" (sau đó là trang hãng động cơ). Mâu thuẫn trong tờ → không đọc: MODEL# ≠ Genset Model (24 tờ), hai mã "| Engine Model |" (5), hai mã đầu phát (7 tờ: không đọc đầu phát), đầu tờ "650HZ/1800RPM" (1).
+- Không nạp 83: 24 hai tên tổ máy · 5 hai mã động cơ · 1 khác mẫu · 7 tên in ≠ tên tệp (vd CG1250-H1-KTA38-G9.pdf in FDK-CG1000/H1) · 46 = 23 cặp 2021 ↔ 2026 cùng model + động cơ.
+- Top 30 (678 / 1.129 lượt đổi), phân loại mọi dòng: vào — dòng fdk 1.493, cùng NCC + máy + đầu phát đổi dòng nguồn 241 (cặp), động cơ / đầu phát / cả hai có tờ mới 112 / 173 / 408, lấp chỗ 130; ra — dòng fdk 1.459, động cơ / đầu phát / cả hai có tờ 347 / 85 / 172, bị đẩy ra 253; đổi chỗ — có tờ 2.786, chỉ đổi chỗ 1.817; chưa giải thích 0. Phần lớn: dòng tờ fdk (tên "FDK-…", đủ thông số) thay dòng web fdk cùng máy (câu 1).
+
+## 3. Bàn giao
+- **westinpower** (nhánh `pdf-dot-1a/westinpower` 95b60525, chỉ mã): bộ đọc `westinpowerT` đọc 144 / 167 tờ (23 khác mẫu: 9 "Excellent Power Solution" không có dòng đầu, 14 tờ gas / BĐK "Guangdong Westinpower Co., Ltd"). Chạy thử: nhận 119, 25 = hai tờ cùng model + động cơ (TP1100(127 220V) ↔ (220 380V) …). CHƯA nạp vì: (a) 148 bảng tờ cũ tiêu đề "Datasheet: TP…" CÙNG dạng tiêu đề của format → mọi bảng cũ (kể cả 30 tờ không nhận lại) bị đọc bằng bộ đọc mới; script còn xoá `sources/<n>.md` của chúng (`oldSheets`) → phải khôi phục md + giữ bảng cũ trong `datasheets/` hoặc chọn tiêu đề format khác (vd "Datasheet: TP2500T (westinpower)") — cần quyết; (b) giá trị cũ mất: intakeAir "Engine air flow" (113), fuel75 / fuel50 "344L" + dòng "| / | h" (105), asp "Aspiration and Cooling" (61), elecv "Starter Voltage | V | 24" (50), excit / ip ở 34 tờ (trang đầu phát khác tiêu đề), speed "1500" → "1500 RPM" (114). Thêm nhãn / ghép dòng đơn vị rồi đo lại tới 0 mất.
+- **longkai-power** (211 tờ, chưa làm): như bàn giao `pdf-dot-1a.md` phần 3 (162 bảng tờ cũ có bản ghi → bẫy keepOld + bẫy (a) ở trên nếu tiêu đề trùng dạng).
