@@ -152,8 +152,70 @@ async function partOf(req, res, q) {
   return res.json(rows.length ? partDocOf(rows[0], q.part, q.key) : null);
 }
 
+// Đồng bộ bản chuẩn bộ phận về máy (to-may-hien-ngay, điều phối 13/12/2026; sửa soát #1633): trang giữ doc động cơ / đầu phát / BĐK ở
+// IndexedDB, mỗi lần chỉ tải doc ĐỔI từ lần trước (mọi lần ghi spec_std đặt updated_at = lúc ghi: spec-standard.mjs publish, spec-stamp.mjs;
+// chỉ doc khác hash mới được ghi). Doc TỔ MÁY không đồng bộ nền (79 % byte, soát #1633 lỗi 3): trang tải từng model khi mở.
+// GET ?sync=part[&since=<updated_at>&after=<id>] → { rows: [{ id, hash, at, doc | null }], more, cursor: { since, after } }.
+// Con trỏ KEYSET (updated_at, id) — soát #1633 lỗi 1: con trỏ "since + số dòng đã nhận" bỏ sót doc vừa đổi khi nó rời nhóm updated_at
+// cuối (nhóm co lại mà số đếm không đổi). Keyset luôn đúng: doc đổi có updated_at mới, lớn hơn con trỏ. id đặt trong ngoặc kép của
+// PostgREST (khoá có dấu phẩy / ngoặc: "engine:19,000MAX"), \ và " thoát bằng \. Doc "gone" trả `doc: null` (trang xoá). Doc cắt như
+// ?part=&key= (partDocOf). Mỗi lượt tối đa SYNC_ROWS dòng và ~SYNC_MAX byte sau khi cắt, luôn ít nhất một dòng.
+export const SYNC_ROWS = { part: 300 }, SYNC_MAX = 1000000;
+const STAMP_RE = /^\d{4}-\d{2}-\d{2}[T ][0-9:.]+(?:Z|[+-]\d{2}(?::?\d{2})?)?$/;
+export const pgQuote = (v) => `"${String(v).replace(/\\/g, "\\\\").replace(/"/g, '\\"')}"`;
+export function syncQueryOf(q) {
+  const kind = String(q.sync ?? "");
+  if (kind !== "part") return { error: "sync" };
+  const since = q.since == null || q.since === "" ? null : String(q.since);
+  if (since && !STAMP_RE.test(since)) return { error: "since" };
+  const after = q.after == null || q.after === "" ? null : String(q.after);
+  if (after && (!since || after.length > 300 || /[\u0000-\u001f]/.test(after))) return { error: "after" };
+  const select = "id,part,hash,updated_at,model:data->model,make:data->make,suppliers:data->suppliers,fields:data->fields";
+  const where = !since ? "" : after ? `&or=${encodeURIComponent(`(updated_at.gt.${pgQuote(since)},and(updated_at.eq.${pgQuote(since)},id.gt.${pgQuote(after)}))`)}` : `&updated_at=gt.${encodeURIComponent(since)}`;
+  return { kind, since, after, qs: `select=${select}&part=in.(engine,alternator,controller)${where}&order=updated_at.asc,id.asc`, range: `0-${SYNC_ROWS[kind] - 1}` };
+}
+// Một dòng spec_std (như PostgREST trả theo select của syncQueryOf) → mục của ?sync.
+export function syncRowOf(x) {
+  const key = String(x.id).slice(String(x.id).indexOf(":") + 1), at = x.updated_at ?? null;
+  if (x.hash === "gone") return { id: x.id, hash: "gone", at, doc: null };
+  return { id: x.id, hash: x.hash, at, doc: partDocOf(x, x.part, key) };
+}
+// Cắt lượt theo byte và đặt con trỏ: rows = mục đã cắt theo thứ tự; full = PostgREST trả đủ SYNC_ROWS dòng.
+// cursor = (updated_at, id) của dòng cuối đã trả: lượt sau / lần đồng bộ sau hỏi tiếp NGAY SAU dòng đó.
+export function syncPageOf(rows, q, full, max = SYNC_MAX) {
+  const out = [];
+  let bytes = 0;
+  for (const r of rows) {
+    const n = JSON.stringify(r).length;
+    if (out.length && bytes + n > max) break;
+    out.push(r);
+    bytes += n;
+  }
+  if (!out.length) return { rows: out, more: false, cursor: q.since ? { since: q.since, after: q.after } : null };
+  const last = out[out.length - 1];
+  return { rows: out, more: out.length < rows.length || full, cursor: { since: last.at, after: last.id } };
+}
+async function syncOf(req, res, q) {
+  let r;
+  try {
+    r = await fetch(`${SB_URL}/rest/v1/spec_std?${q.qs}`, { headers: { apikey: process.env.SUPABASE_ANON_KEY, Authorization: req.headers.authorization, Range: q.range } });
+  } catch (e) { return res.status(502).json({ error: `read ${e.message}` }); }
+  // 401 / 403 giữ mã (trang xoá kho khi không còn quyền; soát #1633 lỗi 6), lỗi khác 502.
+  if (!r.ok) return res.status(r.status === 401 || r.status === 403 ? r.status : 502).json({ error: `read ${r.status}` });
+  const rows = await r.json().catch(() => null);
+  if (!Array.isArray(rows)) return res.status(502).json({ error: "read body" });
+  res.setHeader("Cache-Control", "no-store");
+  return res.json(syncPageOf(rows.map((x) => syncRowOf(x)), q, rows.length >= SYNC_ROWS[q.kind]));
+}
+
 export default async function handler(req, res) {
   if (req.method !== "GET") return res.status(405).end();
+  if (req.query?.sync != null) {
+    const q = syncQueryOf(req.query);
+    if (q.error) return res.status(400).json({ error: q.error });
+    if (!/^Bearer\s+\S/i.test(req.headers.authorization || "")) return res.status(401).json({ error: "token" });
+    return syncOf(req, res, q);
+  }
   if (ONE_PARTS.has(req.query?.part) && req.query.key != null && req.query.fields == null) {
     const q = partQueryOf(req.query);
     if (q.error) return res.status(400).json({ error: q.error });
