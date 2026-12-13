@@ -1,7 +1,7 @@
 # PDF đợt 4c — làm nốt PDF đợt 4 (13/12/2026)
 
 **Tóm tắt (30 dòng đầu cố định)**
-- Kết luận: 3 PR nháp, CI xanh. **#1655** `pdf-dot-4c/khi` SHA **ecb0ee12** (main): repower-gas 4 tờ + jichai-huanneng 3 tờ (máy khí). **#1657** `pdf-dot-4c/gfe` SHA **b31fc2fe** (base `pdf-dot-4/pr1` #1646): gfe-power nhiều bản tờ — 24 nhóm nạp một, 43 nhóm khác số không nạp. **#1658** `pdf-dot-4c/maverick` SHA **632abff7** (main): maverick 7 tờ thay bảng Tìm NCC n2001–2007 (Khoa duyệt 13/12).
+- Kết luận: 3 PR nháp, CI xanh. **#1655** `pdf-dot-4c/khi` SHA **ecb0ee12** (main): repower-gas 4 tờ + jichai-huanneng 3 tờ (máy khí). **#1657** `pdf-dot-4c/gfe` SHA **0aaa1e6f** (gộp #1646 688c66d4; top 30 đo trên 965e3242, dữ liệu gfe giống hệt) (base `pdf-dot-4/pr1` #1646): gfe-power nhiều bản tờ — 24 nhóm nạp một, 43 nhóm khác số không nạp. **#1658** `pdf-dot-4c/maverick` SHA **632abff7** (main): maverick 7 tờ thay bảng Tìm NCC n2001–2007 (Khoa duyệt 13/12).
 - Mục 2 catalog: kingway 0 dòng mới (6 dòng đủ ô đã có trên web), aj 0 (brochure chỉ công suất, không mã động cơ), rehlko 0 (bảng gộp ô, không mã) → không PR. deman: chờ Khoa (như maverick / powerco). Mục 3 shanhua: 47/50 tờ đã nạp từ 03/11 (n1001–1050), 3 link mới chữ giống hệt → không PR.
 - powerco: CHƯA làm (tờ series 2–4 model theo cột: cần bộ đọc nhiều model, làm mới) → `pdf-dot-4c-ban-giao.md`.
 - Kiểm mỗi PR: so chữ từng ô 0 thiếu (khí 26 + 82 giá trị, gfe 2.008, maverick 166) · nhãn / ô gfe 629 mục 0 sai · spec-diff: khí 0 đổi 7 thêm; gfe theo nội dung mất 0 thêm 40 đổi 6 (3 URL đọc lại); maverick 0 đổi, 7 mất (n2001+) / 14 thêm (n1001+) · verify 0 lỗi · quality --check qua · tab-to-may-so 0 lệch · test mới đạt (CI suppliers xanh cả ba).
