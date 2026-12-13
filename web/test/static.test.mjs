@@ -81,7 +81,7 @@ test("mọi màn trong navSnap có trong navRestore", () => {
 
 test("mọi trường navSnap ghi lại đều được navRestore dùng (trừ url, navSync dùng)", () => {
   const fields = snapFields();
-  for (const f of ["open", "dtab", "list", "back", "scr", "sup", "bd", "inv", "cat", "catOpen", "catFrom", "dscroll", "mscroll", "url"]) assert.ok(fields.includes(f), `navSnap thiếu ${f}: ${fields}`);
+  for (const f of ["open", "dtab", "list", "back", "scr", "sup", "bd", "inv", "cat", "catOpen", "dscroll", "mscroll", "url"]) assert.ok(fields.includes(f), `navSnap thiếu ${f}: ${fields}`);
   for (const f of fields.filter((f) => f !== "url")) assert.match(RESTORE, new RegExp(`\\bs\\.${f}\\b`), `navRestore không dùng s.${f}`);
   // navKey (khi nào là một bước mới) chỉ dùng trường navSnap có.
   const key = APP.match(/const navKey = \(s\) => JSON\.stringify\(\[([^\]]+)\]\)/)?.[1] || "";

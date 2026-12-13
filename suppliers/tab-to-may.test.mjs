@@ -82,9 +82,10 @@ test("chữ trên màn: mức công suất, bản trần / vỏ, thiếu đơn v
   const bad = TM.detailHtml({ sid: "a" }, { fields: { weight: [{ value: 3300, unit: "kg", src: { n: 7 } }] } }, { srcUrl: () => "javascript:alert(1)" });
   assert.match(bad, /Nguồn \[7\]/);
   assert.doesNotMatch(bad, /javascript:|href="[^#]/);
-  // Trường trống (to-may-tach-dong-co PR 2): tên trường + "Chưa có số" ngay trong khối, không gập.
+  // Trường trống (Khoa 13/12/2026): tên trường + "Chưa có số" gom vào MỘT mục gập ở cuối; mục không có trường nào thì không vẽ.
   assert.match(html, /1 \/ 35 trường có giá trị/);
   assert.equal((html.match(/>Chưa có số</g) || []).length, 34);
   assert.match(html, /<dt data-tmf="noise" class="tmnone">Độ ồn<\/dt><dd data-tmf="noise" class="tmnone">/);
-  assert.doesNotMatch(html, /<details/);
+  assert.match(html, /<\/dl><details class="tmempty"><summary>Chưa có số: 34 trường<\/summary>/);
+  assert.equal((html.match(/<h4>/g) || []).length, 1);
 });
