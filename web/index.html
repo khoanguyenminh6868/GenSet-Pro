@@ -178,7 +178,7 @@ a.invlink{color:var(--brand);font-weight:600;text-decoration:underline;text-deco
 .seg .c:not([class*="st-"]){color:var(--brand)}
 .seg button[aria-selected="true"] .c:not([class*="st-"]){color:var(--brand)}
 .seg.cattabs{margin-bottom:10px;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;width:max-content}.seg.cattabs button{justify-content:center}
-@media (max-width:640px){.seg.cattabs{width:auto;grid-auto-columns:minmax(0,1fr)}.seg.cattabs button{flex-direction:column;gap:2px;padding:6px 4px}}
+@media (max-width:640px){.seg.cattabs{width:auto;grid-auto-columns:minmax(max-content,1fr)}.seg.cattabs button{flex-direction:column;gap:2px;padding:6px 4px}}
 /* Catalog search: wider, the Hãng / Thông số lists capped (their options are long). */
 @media (min-width:641px){#catMake,#catSpec{max-width:170px}#catBrand,#catMade{max-width:130px}}
 
@@ -295,16 +295,25 @@ html.gb-busy,html.gb-busy *{cursor:progress}
 .xclose:hover{filter:brightness(.88)}
 /* Đóng like the one on the supplier / catalog screens: yellow edge on hover (Khoa, 2026-11-04). */
 #dclose{flex:none}
+/* Nút "← trang trước" (navBackDraw): hàng riêng trên cùng của khung gói / ngay dưới tên màn, không cuộn theo nội dung. */
+.navback{max-width:100%;min-width:0}.navback span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dhead #dback{flex:0 0 100%;min-width:0;display:flex}.dhead #dback[hidden]{display:none}#mback{display:flex;min-width:0;flex:none}
+/* Điện thoại: vùng chạm nút đóng / quay về 40 px; lề âm để đầu màn không cao thêm. */
+@media (max-width:640px){.xclose{width:40px;height:40px;margin:-9px -9px -9px 0}.xclose svg{width:26px;height:26px}.navback,.dethead>.row>.btn{min-height:40px}}
 .dtabs{padding:0 16px;align-items:center;border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto}
 .dtabs button{border:0;background:none;padding:5px 12px;color:var(--muted);font-weight:500;border-top:2px solid transparent;border-bottom:2px solid transparent;white-space:nowrap}
 .dtabs button[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--violet)}
 .dtabs button:disabled{opacity:.45;cursor:not-allowed}
+/* Còn tab khuất bên nào thì mép bên đó mờ dần (dtabsFade). */
+.dtabs{--fl:0px;--fr:0px}.dtabs.more-l{--fl:32px}.dtabs.more-r{--fr:32px}
+.dtabs.more-l,.dtabs.more-r{-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--fl),#000 calc(100% - var(--fr)),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--fl),#000 calc(100% - var(--fr)),transparent)}
 .dbody{overflow:auto;padding:14px 16px 28px;display:flex;flex-direction:column;gap:14px;flex:1;min-height:0}
 .kv{display:grid;grid-template-columns:minmax(120px,34%) minmax(0,1fr);gap:6px 12px;font-size:13.5px;margin:0}
 .kv.kvo{grid-template-columns:110px minmax(0,1fr)}
 .kv.kvw{grid-template-columns:fit-content(260px) minmax(0,1fr);column-gap:20px}
 /* Chi tiết động cơ / đầu phát / bộ điều khiển (Khoa 13/12/2026): mọi lưới nhãn / giá trị cùng một cột nhãn hẹp; bảng dòng nguồn của mọi nhà cung cấp cùng độ rộng cột. */
 .kv.kvd{grid-template-columns:minmax(110px,210px) minmax(0,1fr)}
+@media (max-width:640px){.kv.kvd{grid-template-columns:minmax(0,38%) minmax(0,1fr)}}
 @media (min-width:641px){.supspec .suptable.catrows{table-layout:fixed;min-width:640px}.catrows col.c-gs{width:15%}.catrows col.c-pw{width:23%}.catrows col.c-sp{width:24%}}
 .supspec .suptable.catrows td{white-space:normal;overflow-wrap:anywhere}
 /* Phone: Thông số kỹ thuật and Điều khoản hợp đồng of the analysis tab stack into one column (Khoa, 2026-11-10). */
@@ -588,6 +597,7 @@ details.sec>div{margin-top:10px}
 <div id="scrim" hidden></div>
 <aside id="drawer" aria-hidden="true" aria-label="Chi tiết gói thầu">
   <div class="dhead">
+    <div id="dback" hidden></div>
     <div class="t"><div class="row" id="dmeta"></div><h2 id="dtitle"></h2></div>
     <button class="btn sm xclose" id="dclose" type="button" aria-label="Đóng" title="Đóng"><svg viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="xcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b35"/><stop offset="1" stop-color="#f03e3e"/></linearGradient><clipPath id="xcc"><circle cx="256" cy="256" r="256"/></clipPath></defs><circle cx="256" cy="256" r="256" fill="url(#xcg)"/><path clip-path="url(#xcc)" fill="#000" opacity=".22" d="M380 140L520 280V520H280L140 380L256 256Z"/><path d="M158 158L354 354M354 158L158 354" stroke="#fff" stroke-width="66" stroke-linecap="round"/></svg></button>
   </div>
@@ -1766,6 +1776,8 @@ function openDrawer(key, tab, back) {
   $("#drawer").classList.add("open"); $("#drawer").setAttribute("aria-hidden", "false"); $("#scrim").hidden = false;
   renderDrawer(); renderGrid();
 }
+// Nút X, Escape, bấm ra ngoài: đóng hẳn khung gói. Về trang trước là việc của nút "← …" (navBackDraw) và Back (Khoa 13/12/2026).
+function shutDrawer() { drawerBack = []; closeDrawer(); }
 function closeDrawer() {
   const r = drawerBack.pop(), rest = drawerBack;
   if (r?.key && findTender(r.key)) { openDrawer(r.key, r.tab); drawerBack = rest; $("#dbody").scrollTop = r.scroll || 0; return; }
@@ -1777,6 +1789,24 @@ function closeDrawer() {
   if (r && "inv" in r) INV().open(r.inv, r.scroll);
   if (r?.sup) { openSuppliers(r.sup); mScroll().scrollTop = r.scroll || 0; }
 }
+// Thanh tab của gói trên điện thoại chỉ đủ chỗ cho vài tab: đưa tab đang mở vào giữa khi mở gói / đổi tab (không phải mỗi lần
+// vẽ lại, để không giật khi đang vuốt) và làm mờ mép còn tab khuất.
+let dtabsAt = "";
+function dtabsFade() {
+  const el = $("#dtabs"), left = el.scrollLeft, rest = el.scrollWidth - el.clientWidth - left;
+  el.classList.toggle("more-l", left > 2); el.classList.toggle("more-r", rest > 2);
+}
+function dtabsShow(key) {
+  const at = key + "|" + state.dtab, el = $("#dtabs"), b = el.querySelector(`[data-dt="${state.dtab}"]`);
+  if (at !== dtabsAt && b) {
+    dtabsAt = at;
+    const r = b.getBoundingClientRect(), box = el.getBoundingClientRect();
+    el.scrollLeft += r.left + r.width / 2 - (box.left + box.width / 2);
+  }
+  dtabsFade();
+}
+$("#dtabs").addEventListener("scroll", dtabsFade, { passive: true });
+addEventListener("resize", dtabsFade);
 let drawerSig = "";
 const fullFailed = new Set(); // gói đã báo "chưa tải được bản phân tích đầy đủ" (R098)
 function renderDrawer(force = true) {
@@ -1805,6 +1835,7 @@ function renderDrawer(force = true) {
   });
   if (state.dtab === "compare" && !canCompare) state.dtab = "info";
   if (state.dtab === "supplier") state.dtab = "info"; // tab Nhà cung cấp đang ẩn
+  dtabsShow(key);
   // Re-render the body only when what it shows has changed, so typing is not interrupted.
   const sig = JSON.stringify([key, state.dtab, stg, projUp[key], state.quote[key]?.updatedAt, state.quote[QUOTE_ALL]?.updatedAt, quoteUp[key],  state.analysis[key], state.compare[key]?.at, state.bidders[key]?.at, state.bcdg[key]?.at, state.lamro[key]?.at, state.hsmt[key]?.lamroOff, state.tracked[key]?.bidPrice, state.hsdt[key]?.at, state.hsmt[key]?.updatedAt, state.hsmtreq?.[key], state.analysisreq?.[key], state.translationreq?.[key], state.comparereq?.[key], state.hsdtreq?.[key], state.tlkt[key]?.at, state.tlkt[key]?.resultEnAt, state.tlktreq?.[key], state.suppliermatch[key]?.at, state.supplierreq?.[key], state.configmatch[key]?.at, state.configmatch[key]?.editedAt, state.configreq?.[key], state.findmatch[key]?.at, state.findreq?.[key], state.bidprice[key]?.at, state.bidpricereq?.[key], Object.keys(state.supplier || {}).length, Object.keys(state.supexcl || {}).filter(supExcl).join(), Date.now() < areqNoteUntil, state.tracked[key]?.note, profitScen[key], profitRow[key], !!state.loaded.hist, Object.keys(state.bidhist || {}).length]);
   if (!force && sig === drawerSig) return;
@@ -4556,15 +4587,12 @@ function catCtlCell(e) {
   return { label: "Dòng nguồn", html: h`<span class="muted">${line.slice(0, 140)}${line.length > 140 ? "…" : ""}</span>` };
 }
 const catMakeHtml = (e) => (e.make ? h`${e.make}<div class="muted small">theo ${catVia(e)}</div>` : '<span class="muted">Nguồn không ghi hãng</span>');
-// The supplier whose page an engine / alternator / controller was opened from: its detail gets a button back there (Khoa, 2026-11-02).
-let catFrom = null;
 // The model a suggested config's link asked for when the catalog lacks it (cfgCtlHtml): a note on the list, once.
 let catMissing = null;
-function openCatalog(kind, key, from = null, q = null, name = null) {
+function openCatalog(kind, key, q = null, name = null) {
   needSup();
   catMissing = key && name ? { key, name } : null;
   filtOpen = true; // Thông số cấu hình: filter rows open by default on phone (Khoa, 2026-11-05)
-  catFrom = from;
   catView = { ...catView, kind, open: key || null, limit: 60, ...(kind !== catView.kind ? { make: "", brand: "", made: "", q: "" } : {}), ...(q ? { q, make: "", brand: "", made: "", spec: "", power: "" } : {}) };
   modal(mBanner("cat", "Thông số cấu hình", "Rút từ bảng thông số của các nhà cung cấp", "catTitle", "#" + SCREEN_HASH[kind]) + '<div id="catBody"></div>', () => renderCatalog(), "wide pane");
 }
@@ -4798,12 +4826,12 @@ function gsPartsHtml(r, x) {
   }).join("");
 }
 function gsDetailHtml(r) {
-  const TM = window.GenbidToMay, x = gsStdOf(r), from = catFrom && state.supplier?.[catFrom];
+  const TM = window.GenbidToMay, x = gsStdOf(r);
   const c = x.st === "ok" ? gsStdCheck(x, r) : null;
   // Model nhiều động cơ: tiêu đề ghi động cơ của cấu hình đang mở + link sang các cấu hình còn lại của cùng model (data-gscfg).
   const sib = r.split ? (gsMemo.byMid.get(r.mid) || []) : [];
   const cfgs = sib.length > 1 ? h`<div class="small tmcfgs">Model này có ${sib.length} cấu hình theo động cơ (mỗi cấu hình chỉ lấy số từ các dòng bảng ghi đúng động cơ đó): ${raw(sib.map((x) => (x.id === r.id ? h`<b>${gsEngText(x)}</b>` : h`<a href="#" data-gscfg="${x.id}">${gsEngText(x)}</a>`)).join(" · "))}</div>` : "";
-  const head = h`<div class="dethead"><div class="row">${raw(from ? h`<button class="btn sm" id="catToSup">← ${supName(from)}</button>` : "")}<button class="btn sm" id="catBack">← Danh sách</button><span class="spacer"></span><span class="muted small">${r.rows} dòng bảng</span></div>
+  const head = h`<div class="dethead"><div class="row"><button class="btn sm" id="catBack">← Danh sách</button><span class="spacer"></span><span class="muted small">${r.rows} dòng bảng</span></div>
     <div><h3 class="hlname" style="margin:4px 0">${r.model}${raw(r.split ? h` <span class="tmeng muted" style="font-weight:normal">· động cơ ${gsEngText(r)}</span>` : "")}</h3><div class="muted small">Tổ máy · <a href="#" data-supopen="${r.sid}">${gsSupName(r.sid)}</a></div>${raw(cfgs)}</div></div>`;
   const body = c?.ok ? TM.detailHtml(r, x.doc, { sid: r.sid, supName: gsSupName, country: (k) => SUP_COUNTRY[k] || k, srcUrl: catSrcUrl, link: gsPartKey, makeOf: gsMakeOf, noEngine: r.noEngine })
     : (c ? h`<div class="note">${c.why} ${GS_TAIL}</div>` : gsStdNoteHtml(x)) + TM.listHtml([r], { showSup: false, open: "none" });
@@ -4812,9 +4840,9 @@ function gsDetailHtml(r) {
 // Một model nhiều cấu hình mở bằng khoá cũ (không động cơ): bảng các cấu hình, bấm một dòng mở chi tiết của cấu hình đó (#catList
 // để dùng chung sự kiện data-catitem với danh sách).
 function gsModelHtml(ms) {
-  const r = ms[0], from = catFrom && state.supplier?.[catFrom];
+  const r = ms[0];
   const rows = ms.reduce((a, x) => a + x.rows, 0);
-  return h`<div class="dethead"><div class="row">${raw(from ? h`<button class="btn sm" id="catToSup">← ${supName(from)}</button>` : "")}<button class="btn sm" id="catBack">← Danh sách</button><span class="spacer"></span><span class="muted small">${rows} dòng bảng</span></div>
+  return h`<div class="dethead"><div class="row"><button class="btn sm" id="catBack">← Danh sách</button><span class="spacer"></span><span class="muted small">${rows} dòng bảng</span></div>
     <div><h3 class="hlname" style="margin:4px 0">${r.model}</h3><div class="muted small">Tổ máy · <a href="#" data-supopen="${r.sid}">${gsSupName(r.sid)}</a></div></div></div>
     <div class="note">Model này có ${ms.length} cấu hình theo động cơ, mỗi cấu hình một dòng: công suất, đầu phát, thông số của dòng chỉ lấy từ các dòng bảng ghi đúng động cơ đó. Bấm một dòng để xem thông số.</div>
     <div id="catList">${raw(window.GenbidToMay.listHtml(ms, { showSup: false, open: "tab" }))}</div>`;
@@ -4949,7 +4977,6 @@ function catDetailHtml(e) {
   for (const u of e.uses) (bySup[u.supplierId] = bySup[u.supplierId] || []).push(u);
   const others = Object.entries(e.uses.reduce((m, u) => (u.other ? ((m[u.other] = (m[u.other] || 0) + 1), m) : m), {})).sort((a, b) => b[1] - a[1]).slice(0, 12);
   const src = (u) => { const url = catSrcUrl(u.supplierId, u.n); return url ? h`<a href="${safeUrl(url)}" target="_blank" rel="noopener" title="${url}">Nguồn [${u.n}]</a>` : h`Nguồn [${u.n}]`; };
-  const from = catFrom && state.supplier?.[catFrom];
   // Ô "Thông số trong dòng" (Khoa 13/12/2026): bộ phận đi kèm (đầu phát / động cơ, rồi bộ điều khiển nếu dòng ghi) đứng trước các thông số.
   const rowSpecs = (u) => {
     const SPEC = window.GenbidCatalog?.SPEC || {}, line = (l, v) => h`<div>${l}: <b>${v}</b></div>`;
@@ -4957,7 +4984,7 @@ function catDetailHtml(e) {
     return [...(u.other ? [line(e.kind === "engine" ? "Đầu phát" : "Động cơ", u.other)] : []), ...sp.filter(isCtl).map((x) => line("Bộ điều khiển", x.value)),
       ...sp.filter((x) => !isCtl(x)).map((x) => line(x.label, x.value))].join("") || "—";
   };
-  return h`<div class="dethead"><div class="row">${raw(from ? h`<button class="btn sm" id="catToSup">← ${supName(from)}</button>` : "")}<button class="btn sm" id="catBack">← Danh sách</button><span class="spacer"></span><span class="muted small">${e.suppliers.length} nhà cung cấp · ${e.uses.length} dòng bảng</span></div>
+  return h`<div class="dethead"><div class="row"><button class="btn sm" id="catBack">← Danh sách</button><span class="spacer"></span><span class="muted small">${e.suppliers.length} nhà cung cấp · ${e.uses.length} dòng bảng</span></div>
     <div><h3 class="hlname" style="margin:4px 0">${e.model}</h3>${raw(e.names.length > 1 ? h`<div class="muted small">Cách ghi khác: ${e.names.filter((x) => x !== e.model).join(", ")}</div>` : "")}</div></div>
     <dl class="kv kvd">
       <dt>Loại</dt><dd>${K.one.replace(/^./, (c) => c.toUpperCase())}</dd>
@@ -6100,12 +6127,12 @@ function modal(html, onMount, cls = "") {
 // (an entry pushed without a tap is skipped by Chrome's Back), holding what was open and where it was scrolled. A step
 // closed with the page's own buttons (X, ← Danh sách, Escape) takes its entry away. The first entry stays behind the home
 // screen, so Back never leaves the page (behind it was the Google sign-in, whose replay is a 400).
-const NAV_HOME = { open: null, dtab: "info", list: null, back: [], scr: null, sup: null, bd: null, inv: null, cat: null, catOpen: null, catFrom: null, dscroll: 0, mscroll: 0 };
+const NAV_HOME = { open: null, dtab: "info", list: null, back: [], scr: null, sup: null, bd: null, inv: null, cat: null, catOpen: null, dscroll: 0, mscroll: 0 };
 function navSnap() {
   const scr = $("#ov").hidden ? null : $("#supBody") ? "sup" : $("#bdBody") ? "bd" : $("#invBody") ? "inv" : $("#catBody") ? "cat" : "dlg";
   return { open: state.open, dtab: state.dtab, list: state.list, back: drawerBack.slice(), scr,
     sup: scr === "sup" ? supOpenId : null, bd: scr === "bd" ? bdOpenId : null, inv: scr === "inv" ? INV().current() : null,
-    cat: scr === "cat" ? catView.kind : null, catOpen: scr === "cat" ? catView.open : null, catFrom: scr === "cat" ? catFrom : null,
+    cat: scr === "cat" ? catView.kind : null, catOpen: scr === "cat" ? catView.open : null,
     dscroll: $("#dbody").scrollTop, mscroll: scr ? mScroll().scrollTop : 0, url: location.href };
 }
 // The drawer's own back chain is part of the step: a tender opened from a screen over the same tender (Nhà thầu → its
@@ -6117,7 +6144,7 @@ const navKey = (s) => JSON.stringify([s.open, s.list, s.scr, s.sup, s.bd, s.inv,
 // it), so Back still never leaves the page.
 let navStack = [NAV_HOME], navAt = 0, navSkip = 0, navPre = null, navPopAt = 0, navDirect = false, navFixUrl = null;
 function navTap() {
-  navPre = { dscroll: $("#dbody").scrollTop, mscroll: $("#ov").hidden ? 0 : mScroll().scrollTop };
+  navPre = { label: navLabel(), dscroll: $("#dbody").scrollTop, mscroll: $("#ov").hidden ? 0 : mScroll().scrollTop };
   if (navStack.length > 1) return;
   const home = location.pathname + location.search, href = location.href, s = navSnap();
   navDirect = navKey(s) !== navKey(NAV_HOME);
@@ -6126,10 +6153,50 @@ function navTap() {
     navStack = [NAV_HOME, navDirect ? s : { ...NAV_HOME, url: home }]; navAt = 1;
   } catch {}
 }
-function navSync() {
+// ---------- Nút "← trang trước" ----------
+// Mọi màn mở từ một màn khác có nút "← <tên màn trước>" (Khoa 13/12/2026), lấy từ chính các bước Back nên về đúng chỗ đang
+// cuộn. "← Danh sách" là chuyện trong một màn; X chỉ đóng.
+const navDetail = (s) => ({ sup: s.sup, bd: s.bd, inv: s.inv, cat: s.catOpen })[s.scr] || null;
+const NAV_NAME = { sup: "Nhà cung cấp", bd: "Nhà thầu", inv: "Chủ đầu tư", cat: "Thông số cấu hình" };
+// Tên của màn đang hiện, đọc ngay trước khi rời nó (navTap).
+function navLabel() {
+  const s = navSnap(), h3 = $("#mdl .dethead h3");
+  if (s.scr) return (navDetail(s) && (s.scr === "sup" ? supName(state.supplier?.[s.sup]) : s.scr === "cat" ? h3?.firstChild?.textContent : h3?.textContent)?.trim()) || NAV_NAME[s.scr] || "";
+  if (s.open) { const t = findTender(s.open); return "Gói " + ((t && isProject(t) ? projectNo(t) : t?.notifyNo) || s.open); }
+  return s.list ? $("#dtitle").textContent : "";
+}
+// Bước mà màn đang hiện được mở từ đó (vị trí trong navStack), 0 = mở từ trang chủ hoặc bằng link. Bỏ qua hộp thoại, danh sách
+// và các chi tiết đã xem trong cùng một màn; chi tiết mở thẳng từ chi tiết khác (tổ máy → động cơ của nó) thì về chi tiết đó.
+function navOrigin(c = navSnap()) {
+  if (c.scr === "dlg" || !(c.scr || c.open || c.list)) return 0;
+  for (let i = navAt - 1; i > 0; i--) {
+    const s = navStack[i], same = s.open === c.open && s.list === c.list && (s.back || []).length === c.back.length;
+    if (s.scr === "dlg" || (same && !c.scr)) continue;
+    if (same && s.scr === c.scr && !(i === navAt - 1 && navDetail(s) && navDetail(c) && (c.scr !== "cat" || s.cat !== c.cat))) continue;
+    return s.scr || s.open || s.list ? i : 0;
+  }
+  return 0;
+}
+// Khung gói và màn đè lên nó mỗi lớp một nút, tính riêng (lớp dưới không giữ tên của bước đã rời).
+function navBackDraw() {
+  const c = navSnap(), btn = (i) => { const name = navStack[i]?.label || "Quay lại"; return i ? h`<button type="button" class="btn sm navback" data-navback title="Quay lại ${name}"><span>← ${name}</span></button>` : ""; };
+  const put = (el, html) => { if (el.innerHTML !== html) el.innerHTML = html; };
+  const d = $("#dback"), under = btn(navOrigin({ ...c, scr: null }));
+  d.hidden = !under; put(d, under);
+  const head = $("#mdl > .mbanner");
+  if (!c.scr || c.scr === "dlg" || !head) return;
+  let m = $("#mback");
+  const html = btn(navOrigin(c));
+  if (!html) { m?.remove(); return; }
+  if (!m) { m = document.createElement("div"); m.id = "mback"; head.after(m); }
+  put(m, html);
+}
+document.addEventListener("click", (e) => { if (!e.target.closest("[data-navback]")) return; const i = navOrigin(); if (i) history.go(i - navAt); });
+function navSync() { navStep(); navBackDraw(); }
+function navStep() {
   if (navStack.length < 2) return;
   const s = navSnap(), k = navKey(s);
-  if (k === navKey(navStack[navAt])) { navStack[navAt] = s; return; }
+  if (k === navKey(navStack[navAt])) { navStack[navAt] = { ...s, label: navStack[navAt].label }; return; }
   // The step opened by the link closed with the page's own button (X, Escape): the home screen takes its entry.
   if (navAt === 1 && navDirect && k === navKey(NAV_HOME)) { navDirect = false; navStack[1] = s; try { history.replaceState({ gb: 1 }, "", s.url); } catch {} return; }
   if (navAt > 1 && k === navKey(navStack[navAt - 1])) { navAt--; navStack[navAt] = s; navSkip++; history.back(); return; }
@@ -6149,9 +6216,10 @@ function navRestore(s) {
   if (s.scr === "sup") { if ($("#supBody")) { supOpenId = s.sup; renderSuppliers(); } else openSuppliers(s.sup); }
   else if (s.scr === "bd") { if ($("#bdBody")) { bdOpenId = s.bd; renderBidders(); } else openBidders(s.bd, s.mscroll); }
   else if (s.scr === "inv") INV().restore(s.inv, s.mscroll);
-  else if (s.scr === "cat") { if ($("#catBody") && catView.kind === s.cat) { catView.open = s.catOpen; catFrom = s.catFrom; renderCatalog(); } else openCatalog(s.cat, s.catOpen, s.catFrom); }
+  else if (s.scr === "cat") { if ($("#catBody") && catView.kind === s.cat) { catView.open = s.catOpen; renderCatalog(); } else openCatalog(s.cat, s.catOpen); }
   if (s.scr && s.scr !== "dlg") mScroll().scrollTop = s.mscroll || 0;
-  navStack[navAt] = { ...navSnap(), dscroll: s.dscroll, mscroll: s.mscroll };
+  navStack[navAt] = { ...navSnap(), dscroll: s.dscroll, mscroll: s.mscroll, label: s.label };
+  navBackDraw();
 }
 addEventListener("popstate", (e) => {
   const i = e.state?.gb;
@@ -6278,11 +6346,11 @@ document.addEventListener("click", async (e) => {
   const gsf = e.target.closest("[data-gsfind]"); // Gợi ý cấu hình: tổ máy tham chiếu → chi tiết Tổ máy (cfgGensetOpen)
   if (gsf) { e.preventDefault(); cfgGensetOpen(gsf); return; }
   const supo = e.target.closest("[data-supopen]");
-  if (supo) { supFocus = supo.dataset.supline != null ? { id: supo.dataset.supopen, line: supo.dataset.supline, model: supo.dataset.supmodel || "" } : null;
+  // <a href="#">: để trình duyệt đi theo "#" là thêm một mục lịch sử thừa, Back đầu tiên đứng yên (13/12/2026).
+  if (supo) { if (e.target.closest('a[href="#"]')) e.preventDefault(); supFocus = supo.dataset.supline != null ? { id: supo.dataset.supopen, line: supo.dataset.supline, model: supo.dataset.supmodel || "" } : null;
     if ($("#supBody")) { if (!supOpenId) listScroll.sup = mScroll().scrollTop; supOpenId = supo.dataset.supopen || null; renderSuppliers(); } else openSuppliers(supo.dataset.supopen); return; }
   const cko = e.target.closest("[data-catopen]");
-  if (cko) { e.preventDefault(); const from = cko.closest("#supBody") ? supOpenId : null; if (from) listScroll.supDetail = mScroll().scrollTop; openCatalog(cko.dataset.catopen, cko.dataset.catkey, from, cko.dataset.catq || null, cko.dataset.catname || null); return; }
-  if (e.target.closest("#catToSup")) { const id = catFrom; catFrom = null; openSuppliers(id); mScroll().scrollTop = listScroll.supDetail || 0; return; }
+  if (cko) { e.preventDefault(); openCatalog(cko.dataset.catopen, cko.dataset.catkey, cko.dataset.catq || null, cko.dataset.catname || null); return; }
   const gsc = e.target.closest("[data-gscfg]"); // chi tiết tổ máy: sang cấu hình động cơ khác của cùng model
   if (gsc) { e.preventDefault(); catView.open = gsc.dataset.gscfg; renderCatalog(); mScroll().scrollTop = 0; return; }
   const cki = e.target.closest("#catList [data-catitem]");
@@ -6417,7 +6485,7 @@ document.addEventListener("drop", (e) => { const d = quoteDrop(e); if (!d) retur
 $("#toTop").addEventListener("click", () => scrollTo({ top: 0, behavior: "smooth" }));
 $("#toBottom").addEventListener("click", () => scrollTo({ top: document.documentElement.scrollHeight, behavior: "smooth" }));
 $("#clearFilters").addEventListener("click", () => { state.filters = {}; $("#q").value = ""; state.limit = pageSize(); renderGrid(); });
-$("#dclose").addEventListener("click", closeDrawer);
+$("#dclose").addEventListener("click", shutDrawer);
 // The format toolbar keeps the selection (mousedown does not take focus) and acts on the document right after it.
 document.addEventListener("mousedown", (e) => { if (e.target.closest?.(".edbar button")) e.preventDefault(); });
 document.addEventListener("click", (e) => {
@@ -6434,11 +6502,11 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "Escape" && !$("#fpop").hidden) { closeFilter(); return; }
   if (e.key === "Enter" && e.target.id === "fval") { closeFilter(); return; }
   if (e.key === "Escape" && !$("#ov").hidden) { $("#ov").hidden = true; return; }
-  if (e.key === "Escape" && (state.open || state.list)) closeDrawer();
+  if (e.key === "Escape" && (state.open || state.list)) shutDrawer();
 });
 // With a mouse a click on the dimmed page beside the tender details closes them, like Escape (Khoa, 2026-11-04); a phone
 // shows the details full width, so there is nothing beside them to tap.
-$("#scrim").addEventListener("click", () => { if ((state.open || state.list) && matchMedia("(hover: hover) and (pointer: fine)").matches) closeDrawer(); });
+$("#scrim").addEventListener("click", () => { if ((state.open || state.list) && matchMedia("(hover: hover) and (pointer: fine)").matches) shutDrawer(); });
 addEventListener("resize", closeFilter);
 
 // ---------- Sync ----------
