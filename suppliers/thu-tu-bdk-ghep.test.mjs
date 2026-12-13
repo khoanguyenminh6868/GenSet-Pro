@@ -106,11 +106,18 @@ const checks = (core, other) => [...Array.from({ length: core }, (_, i) => ({ it
 const cfgOf = ([make, model, core, other], i, extra = {}) => ({ rank: i + 1, engine: { make, model }, alternator: { model: "LSA 49.3 M8" }, controller: { model: "DSE7320 MKII" }, suppliers: [{ supplierId: `s${i}` }], checks: checks(core, other), ...extra });
 const baudouin = (ctl, core) => cfgOf(["Baudouin", "6M31G825/5", core, 7], 8, { composed: true, composedId: "G3", controller: { model: ctl, src: { kind: "maker" } } });
 
-test("IB2600603983: với DSE7320 MKII (~13 chưa rõ) bản Baudouin đứng hạng 1 sau rankConfigs", () => {
+// Đây là điểm ƯỚC của điều phối (chỉ "chưa rõ"); thứ hạng thật do agent chấm: phiên soát #1584 chạy lại ra hạng 3 vì kích thước tổ
+// máy rộng 2130 > 2000 mm "không đạt". Test chỉ khoá luật xếp (rankConfigs theo scoreOf), không khoá hạng thật của gói.
+test("IB2600603983 (điểm ước): với DSE7320 MKII (~13 chưa rõ, 0 không đạt) bản Baudouin đứng hạng 1; thêm một 'không đạt' thì xếp sau mọi cấu hình 0 'không đạt'", () => {
   const result = { requirements: [], configs: [...SCORES.map((s, i) => cfgOf(s, i)), baudouin("DSE7320 MKII", 13)] };
   CB.rankConfigs(result);
   assert.equal(result.configs[0].engine.model, "6M31G825/5");
   assert.equal(result.configs.length, 8);
+  const b = baudouin("DSE7320 MKII", 13);
+  b.checks.push({ item: "Kích thước tổ máy", part: "genset", level: "core", status: "not_met" });
+  const r2 = { requirements: [], configs: [...SCORES.slice(0, 2).map((s, i) => cfgOf(s, i)), b] };
+  CB.rankConfigs(r2);
+  assert.equal(r2.configs[2].engine.model, "6M31G825/5");
 });
 
 test("noteDropped: cấu hình ra ngoài 8 theo điểm ghi số không đạt / chưa rõ của nó và của cấu hình thứ 8 (không còn câu mặc định gộp)", () => {
