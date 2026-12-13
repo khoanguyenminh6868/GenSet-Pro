@@ -126,6 +126,12 @@ NAMING["gfe-power"] = (file) => ({ group: file, variant: "", byText: true,
 // one of the sets the sheet prints, by their letters and figures ("DR100"); a name of a size only ("SP-203_30PTOC4.pdf") likewise.
 // Not checked against the sheet's whole name: SP-260_DR600F4.pdf prints DR600V4 (the Volvo set), the printed name is kept.
 NAMING["winco"] = (file) => ({ group: file, variant: "", byText: true, fits: (g) => g.split(", ").some((x) => compact(file).includes(compact(x.match(/^(?:\d+[A-Z]+|[A-Z]+\d+)/)[0]))) });
+// PDF đợt 4d: powerco "Data-Sheet-PCS65P-PCS100P.pdf", "Data-Sheet-PCS135-PCS200P.pdf", "Data-Sheet-PCS225P-PCS250P-1206.pdf": the
+// figures of the first and the last set the sheet prints (its power table, in order).
+NAMING["powerco-systems"] = (file) => ({ group: file, variant: "", byText: true, fits: (g) => {
+  const m = file.match(/^Data-Sheet-PCS(\d+)P?-PCS(\d+)P(?:-\d+)?\.pdf$/), s = g.split(", ").map((x) => x.match(/^PCS(\d+)P$/)?.[1]);
+  return !!m && s.length >= 2 && s[0] === m[1] && s[s.length - 1] === m[2];
+} });
 // PDF đợt 4b: biao-xiamen names its sheets by upload time or a number ("20260122144157_94417.pdf", "12.pdf"), never the set: the
 // sheet's own text names it.
 NAMING["biao-xiamen"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^\d+(_\d+)?\.pdf$/i.test(file) });
@@ -358,6 +364,14 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     log.sameText = []; log.sameRead = []; log.readDiff = [];
     for (let [, cs] of cand) {
       let fit = cs.filter((c) => c.take);
+      // fdk-energy (fdk-ghep-ten, Khoa duyệt 13/12/2026; nghiem-thu/pdf-dot-1a-tiep.md câu 2 nhánh dieu-phoi): two sheets of one set +
+      // engine uploaded in 2021 and again in 2026 ("…/uploads/2021/07/CG250-H1-QSL9-G2.pdf" ↔ "…/uploads/2026/03/CG250-H1-QSL9-G2.pdf",
+      // the 2026 name maybe with WordPress's "-1") → the 2026 sheet. Another host (fudiankang.com) or two of one year: as before.
+      if (id === "fdk-energy" && fit.length === 2) {
+        const up = (u) => String(u).match(/^https:\/\/fdkenergy\.com\/wp-content\/uploads\/(2021|2026)\/\d\d\/(.+?)(?:-1)?\.pdf$/);
+        const [a, b] = fit.map((c) => up(c.l.url));
+        if (a && b && a[2] === b[2] && new Set([a[1], b[1]]).size === 2) fit = fit.filter((c) => up(c.l.url)[1] === "2026");
+      }
       // Two or more sheets of one set + engine whose text is IDENTICAL, character for character (one sheet on two CDN hosts, a
       // re-upload: powerzoo, sanq, superwatt; Khoa duyệt 13/12/2026, nghiem-thu/pdf-dot-1b-tiep.md câu 2, pdf-dot-1b.md câu 3):
       // the same sheet, one is taken (the one whose URL already has an n, else the first link). A text that differs in any
