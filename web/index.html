@@ -5306,9 +5306,13 @@ const cfgNamedChip = (c) => (c.named === "model" ? `<span class="chip ok" title=
 const CFG_POWER_ITEM = /c[ôo]ng su[ấa]t|power/i, CFG_POWER_NOT = /qu[áa] t[ảa]i|overload|h[ệe] s[ốo]|[đd][ộo]ng c[ơơ]|[đd][ầa]u ph[áa]t|engine|alternator/i;
 const cfgPowerUnclear = (c) => (c.checks || []).some((x) => x.part !== "engine" && x.part !== "alternator" && CFG_POWER_ITEM.test(x.item || "") && !CFG_POWER_NOT.test(x.item || "") && cfgGridSt(x) === "unclear");
 const cfgPowerChip = (c) => (cfgPowerUnclear(c) ? '<span class="chip warn cfgpowwarn" title="Nguồn chỉ ghi một con số công suất, chưa rõ là Prime (liên tục) hay Standby (dự phòng)">Công suất chưa rõ</span>' : "");
+// Cấu hình bot đã bỏ vì không đạt yêu cầu bắt buộc (bo-khong-dat, Khoa 13/12/2026; `dropNotMet` của suppliers/config-bot.mjs ghi
+// `r.dropped` + ghi chú "Đã bỏ N cấu hình không đạt …"): một dòng gập được, cả khi còn 0 cấu hình; ghi chú đó không in lại ở "Lưu ý".
+const CFG_DROP_NOTE = /^Đã bỏ \d+ cấu hình không đạt/;
+const cfgDroppedHtml = (r) => (r.dropped?.length ? h`<details class="note warn small cfgdropped" style="margin:6px 0"><summary><b>Đã bỏ ${r.dropped.length} cấu hình không đạt yêu cầu bắt buộc</b></summary><ul class="suplist">${raw(r.dropped.map((d) => h`<li class="small"><b>${d.name}</b>: ${(d.fails || []).map((f) => `${f.item}: chào ${f.offered || "không ghi"} ↔ HSMT ${f.hsmt || "không ghi"}`).join("; ")}</li>`).join(""))}</ul></details>` : "");
 function cfgResultHtml(r, { key = "", size = "", busy = "" } = {}) {
   if (!r.configs?.length) return cfgNamedHtml(r) + h`<div class="note warn"><b>Không tìm thấy cấu hình phù hợp.</b> ${r.message || "Không có động cơ và đầu phát nào trong hệ thống hay trên internet đáp ứng đủ yêu cầu của HSMT."}</div>`
-    + cfgReqHtml(r) + cfgAddedHtml(r) + cfgNotesHtml(r);
+    + cfgDroppedHtml(r) + cfgReqHtml(r) + cfgAddedHtml(r) + cfgNotesHtml(r);
   // Khoa 13/12/2026: không in tóm tắt (r.summary) và hai ghi chú "Danh sách …" / "Không có model NCC nào đạt …" (dữ liệu vẫn giữ;
   // cfgNotesList cũng bỏ hai ghi chú đó). `run` chỉ còn để vẽ chip loại.
   const run = cfgComposedRun(r);
@@ -5339,7 +5343,7 @@ function cfgResultHtml(r, { key = "", size = "", busy = "" } = {}) {
       ${raw(key && !cfgSups(c).length && c.engine?.model ? h`<div class="row" style="margin-top:6px"><span class="small muted">Chưa có nhà cung cấp nào trong hệ thống cho cấu hình này.</span><span class="spacer"></span><button class="btn green sm" data-cfgfind="${key}" data-size="${size}" data-rank="${c.rank || i + 1}" ${busy ? "disabled" : ""} title="Tìm trên internet nhà cung cấp chào tổ máy dùng đúng động cơ${c.alternator?.model ? ", đầu phát" : ""}${c.controller?.model ? ", bộ điều khiển" : ""} của cấu hình này">Tìm nhà cung cấp</button></div>` : "")}
       ${raw(c.gaps?.length && !c.rfq?.length ? h`<div class="small"><b>Cần làm rõ với nhà cung cấp:</b></div><ul class="suplist">${raw(c.gaps.map((g) => h`<li class="small">${g}</li>`).join(""))}</ul>` : "")}
       ${raw(cfgComboHtml(c))}${raw(cfgRfqHtml(c, key, size, rk))}</details>`;
-  }).join("") + "</div>" + cfgAddedHtml(r) + cfgNotesHtml(r);
+  }).join("") + "</div>" + cfgDroppedHtml(r) + cfgAddedHtml(r) + cfgNotesHtml(r);
 }
 // Chỉ tiêu từng làm công ty bị loại (config-bot.mjs lossWarnOf, Khoa 2026-11-12, cfg-bcdg): chỉ đọc c.lossWarn đã lưu
 // (kết quả cũ không có trường thì không hiện), không tự tính lại; không câu trích nên không cần SHOW_SRC.
@@ -5426,7 +5430,7 @@ const cfgAddedHtml = (r) => (r.catalogAdded?.length ? h`<div class="note"><b>B�
   ? h`<li class="small">${a.supplierId || ""}: chưa bổ sung — ${a.error}</li>`
   : h`<li class="small"><b>${raw(supLink(a.supplierId, a.name))}</b> (${a.isNew ? "nhà cung cấp mới" : "thêm dữ liệu"}, ${a.tables} bảng thông số) <button class="btn sm" data-supopen="${a.supplierId}">Hồ sơ</button>${raw(a.pr ? h` · <a href="${safeUrl(a.pr)}" target="_blank" rel="noopener">PR vào repo</a>` : "")}${raw(a.prError ? h`<div class="muted small">${a.prError}</div>` : "")}</li>`).join(""))}</ul></div>` : "");
 // PR 4: hai ghi chú danh sách của lượt cờ bật đã hiện ở đầu danh sách (cfgResultHtml); kết quả cũ không có chúng nên y như trước.
-const cfgNotesList = (r) => (r.notes || []).filter((n) => !(r.configs?.length && cfgComposedRun(r) && (CFG_WHOLE_NOTE.test(n) || CFG_NO_WHOLE_NOTE.test(n))));
+const cfgNotesList = (r) => (r.notes || []).filter((n) => !(r.configs?.length && cfgComposedRun(r) && (CFG_WHOLE_NOTE.test(n) || CFG_NO_WHOLE_NOTE.test(n))) && !(r.dropped?.length && CFG_DROP_NOTE.test(n)));
 const cfgNotesHtml = (r) => (cfgNotesList(r).length ? h`<div class="note warn"><b>Lưu ý về độ tin cậy</b><ul class="suplist">${raw(cfgNotesList(r).map((n) => h`<li class="small">${n}</li>`).join(""))}</ul></div>` : "");
 
 // ---------- Đối chiếu TLKT (a supplier's technical proposal against the tender's technical requirements) ----------
