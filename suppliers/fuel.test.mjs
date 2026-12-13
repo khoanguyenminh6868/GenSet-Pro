@@ -56,7 +56,8 @@ test("không ghi: menu / khẩu hiệu / đơn vị / chữ mơ hồ / mâu thu�
     // simpson-power n124 ("SIMPSON-GasGenerators") và jianghao-genset n104 ("Gas Generator" + "FuelCon. (L)"): dấu hiệu của
     // trang vẫn không đủ; từ 20/11/2026 có nhiên liệu qua FUEL_PAGES (ca "nhiên liệu theo bảng" cuối tệp).
     ["victory-generator", 129], ["victory-generator", 133],       // "Diesel Twin-cylinder"; chữ xăng ở dòng khác
-    ["kingway-power", 117],                                       // bể chứa khí sinh học
+    // kingway-power n117: tên trang "Biogas Storage Tank" vẫn không là dấu hiệu; từ 13/12/2026 (Khoa, quyet-13-12-ncc) có khí qua
+    // FUEL_PAGES vì bảng "Engine Specifications" của chính trang ghi "| Fuel | Biogas" (test quyet-13-12-ncc.test.mjs).
     // man-engines n104 ("diesel and gas engines" trộn): từ 21/11/2026 chỉ dòng E3262 có nhiên liệu qua FUEL_PAGES (ca cuối tệp).
     ["penlucky", 102],                                            // URL diesel; chỉ mã động cơ K38N
   ]) {
