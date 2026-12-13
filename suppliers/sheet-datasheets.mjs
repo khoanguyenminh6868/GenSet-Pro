@@ -51,6 +51,8 @@ const byFile = (file) => ({ group: file, variant: "", byText: true, fits: (g) =>
 NAMING["voltgent"] = byFile;
 NAMING["pauway-tianjin"] = byFile;
 NAMING["kaihua-genset"] = byFile;
+// fg-wilson (pdf-edge, 13/12/2026): the files are Caterpillar asset numbers ("CM20160905-12528-29970"), they name no set.
+NAMING["fg-wilson"] = (file) => (/^CM\d{8}-[0-9a-z]+-[0-9a-z]+$/.test(file) ? { group: file, variant: "", byText: true, fits: () => true } : null);
 const ORDER = ["ST", "LE", "LI", "MC", ""];
 // The web rows of the supplier (cn/<id>.json, its tables other than the sheets read now): for each set, the engines and the
 // frequencies they are written with. A sheet is kept only for a set the web names with the SAME engine (keyOf) and, when the
@@ -60,9 +62,12 @@ function webSets(id, skip) {
   const sets = new Map();
   for (const o of C.fromSupplier({ ...s, specTables: (s.specTables || []).filter((t) => !skip(t)) })) {
     if (!o.genset) continue;
-    const k = C.gensetKeyOf(o.genset);
-    if (!sets.has(k)) sets.set(k, []);
-    sets.get(k).push({ kind: o.kind, model: o.model, freq: o.freq ?? null, n: o.n, line: o.line });
+    // "P2000-3M / P2000-3" (fg-wilson's page of one set under two names): the sheet prints one of them.
+    const names = id === "fg-wilson" ? [...new Set([o.genset, ...o.genset.split(" / ")])] : [o.genset];
+    for (const k of names.map((x) => C.gensetKeyOf(x))) {
+      if (!sets.has(k)) sets.set(k, []);
+      sets.get(k).push({ kind: o.kind, model: o.model, freq: o.freq ?? null, n: o.n, line: o.line });
+    }
   }
   return sets;
 }
@@ -159,7 +164,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
       if (!o || !o.genset || !o.engine || o.rows.length < 3) { log.noSheet.push(l.url); continue; }
       if (!l.fits(o.genset, o.engine, o)) { log.wrongName.push(`${l.url}\t${o.genset}`); continue; }
       // catalog.js reads the sheet again from the kept rows only (sheetRecords): that reading must give the same figures.
-      const sum = (x) => JSON.stringify(x && [x.genset, x.freq, x.power, x.brand, x.engine, x.alt, x.ctl && x.ctl.value, x.specs, x.encSpecs || []]);
+      const sum = (x) => JSON.stringify(x && [x.genset, x.freq, x.power, x.brand, x.engine, x.alt, x.ctl && x.ctl.value, x.specs, x.encSpecs || [], ...(x.also ? [x.also] : [])]);
       if (sum(C.sheetPick(id, o.rows)) !== sum(o)) { (log.reread = log.reread || []).push(`${l.url}\t${o.genset}`); continue; }
       const k = C.gensetKeyOf(o.genset) + "|" + C.keyOf(o.engine);
       if (!cand.has(k)) cand.set(k, []);
