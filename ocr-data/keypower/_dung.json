@@ -1,9 +1,0 @@
-{
- "run": "49036350839-2",
- "stop": [
-  "nhãn lạ \"maxexhausttemperature\" trên 2 tờ: p79 p80"
- ],
- "review": 588,
- "broken": [],
- "note": "Chạm điều kiện dừng: chỉ xoá khi điều phối / Khoa cho chạy tiếp."
-}
