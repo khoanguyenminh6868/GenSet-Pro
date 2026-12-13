@@ -87,6 +87,8 @@ NAMING["longkai-power"] = byFile;
 // text names it (the reader's "| GENERATOR | UC100GFS"). `fits` gets the set and the engine only: it checks the file name's shape;
 // that the file's power and engine make are the sheet's is checked on every stored sheet by pdf-dot-2.test.mjs.
 NAMING["long-gen"] = (file) => byFile(file.replace(/^CATALOGUE-GENSET-/i, ""));
+// PDF đợt 4c: maverick "FAW-33S-50Hz-3-Phase-Silent.pdf" / "AGF-44S-50Hz-…" prints "AGF-33S": the figure + "S" after the first "-".
+NAMING["maverick-generators"] = (file) => ({ group: file, variant: "", byText: true, fits: (g) => { const m = file.match(/^(?:FAW|AGF)-(\d+S)-50Hz-/); return !!m && g === `AGF-${m[1]}`; } });
 NAMING["mecca-power"] = byFile;
 // PDF đợt 4c (gas sets): repower-gas names the set's power ("300kw 50Hz Technical Specification.pdf", "Main specification of 1.2MW gas
 // genset.pdf", "1900kw Natural Gas Genset(20V).pdf"): the sheet's set must begin with that kW ("300GF-T", "1200GF-T"). jichai-huanneng
@@ -351,6 +353,14 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     log.sameText = []; log.sameRead = []; log.readDiff = [];
     for (let [, cs] of cand) {
       let fit = cs.filter((c) => c.take);
+      // fdk-energy (fdk-ghep-ten, Khoa duyệt 13/12/2026; nghiem-thu/pdf-dot-1a-tiep.md câu 2 nhánh dieu-phoi): two sheets of one set +
+      // engine uploaded in 2021 and again in 2026 ("…/uploads/2021/07/CG250-H1-QSL9-G2.pdf" ↔ "…/uploads/2026/03/CG250-H1-QSL9-G2.pdf",
+      // the 2026 name maybe with WordPress's "-1") → the 2026 sheet. Another host (fudiankang.com) or two of one year: as before.
+      if (id === "fdk-energy" && fit.length === 2) {
+        const up = (u) => String(u).match(/^https:\/\/fdkenergy\.com\/wp-content\/uploads\/(2021|2026)\/\d\d\/(.+?)(?:-1)?\.pdf$/);
+        const [a, b] = fit.map((c) => up(c.l.url));
+        if (a && b && a[2] === b[2] && new Set([a[1], b[1]]).size === 2) fit = fit.filter((c) => up(c.l.url)[1] === "2026");
+      }
       // Two or more sheets of one set + engine whose text is IDENTICAL, character for character (one sheet on two CDN hosts, a
       // re-upload: powerzoo, sanq, superwatt; Khoa duyệt 13/12/2026, nghiem-thu/pdf-dot-1b-tiep.md câu 2, pdf-dot-1b.md câu 3):
       // the same sheet, one is taken (the one whose URL already has an n, else the first link). A text that differs in any
