@@ -203,16 +203,22 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
      conversion; a wrong input or result turns `met` into `unclear`.
    Controller (Khoa, 2026-11-01): give the configuration a `controller` when a source names one: the controller its
    genset row names (`src.kind: "catalog"`, that row), else one the supplier offers in the "Bộ điều khiển" section
-   (`src.kind: "controller"`, its `supplierId`, `n`, `line` exactly as there). Prefer the make or model the HSMT asks
+   (`src.kind: "controller"`, its `supplierId`, `n`, `line` exactly as there). A supplier offers a controller FOR THIS
+   MACHINE only when its row, the one-machine page of that row, or a sentence for the whole range of that page names it
+   (Khoa 2026-12-13; catalog.md: "bộ điều khiển trong dòng", "bộ điều khiển NCC chào cho máy này"). One listed under "bộ
+   điều khiển NCC có dùng, chưa rõ cho máy này" (a general sentence of the supplier, or one about another machine) is NOT
+   an offer: you may still take it, but never write in `summary` / `why` / `gaps` that the supplier offers it for this
+   machine; write "NCC <id> có dùng <model>, chưa rõ cho máy này, cần hỏi" (the code labels it the same). Prefer the make or model the HSMT asks
    for, and a supplier that offers it; a controller with "Thông số bộ điều khiển" (its maker's datasheet) before one
    without. Check the HSMT's controller requirements with `part: "controller"` and a `sourceQuote` from that line, or
    from a line of "Thông số bộ điều khiển" of that controller: then copy `factSrc` { `supplierId`, `n`, `line` (the
    whole line, word for word) } into the check. A function (AMF, paralleling, RS485, event log...) no line states is
    `unclear`, never assumed from the model name. When the heading says the datasheet is of another generation (the
    supplier writes DSE7320, the datasheet is DSE7320 MKII), the check may be `met` and the code adds that the
-   generation is to be confirmed. A controller the source writes without its series ("Smartgen 6120", "SmartGen 6110
-   automatic control module") is the model catalog.md shows after "bộ điều khiển trong dòng" / "bộ điều khiển nhà cung
-   cấp chào" (HGM6120, HGM6110): keep `model` as the source writes it, and its datasheet in controllers.md counts.
+   generation is to be confirmed; the code then shows the datasheet's model as the controller's name with the supplier's
+   words under it ("NCC X ghi DSE7320, cần hỏi đời"). A controller the source writes without its series ("Smartgen 6120", "SmartGen 6110
+   automatic control module") is the model catalog.md shows after "bộ điều khiển trong dòng" / "bộ điều khiển NCC chào cho
+   máy này" (HGM6120, HGM6110): keep `model` as the source writes it, and its datasheet in controllers.md counts.
    Controller communication (`ctl_comm`) and communication modules (Khoa 2026-11-20; the code applies the same rules
    after you, ctl-module.mjs): a part that names a function (4G, 5G, GSM / SMS, Internet, Ethernet, RS485, RS232, USB,
    BMS, Modbus, SNMP, CAN) is `met` only when the quoted line has that function's words. A module's line in the
@@ -259,7 +265,8 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
    supplier of the configuration offers the controller you choose, write it as `controller: { make, model, src: { kind:
    "maker", supplierId: <the controller maker's id>, n: <its datasheet's n> } }` (the "supplierId, n" of its title in
    controllers.md; the code labels it "Bộ điều khiển chọn theo tài liệu hãng, NCC chưa chào" and asks the supplier for its
-   origin, CO), and name the controller the supplier offers in `gaps` ("NCC <id> chào <model>"); the code lists it under
+   origin, CO), and name the controller the supplier offers in `gaps` ("NCC <id> chào <model>" only when it offers it for this
+   machine as said above, else "NCC <id> có dùng <model>, chưa rõ cho máy này, cần hỏi"); the code lists it under
    "Phương án khác". Never write such a controller in `suppliers[].hasController`.
    Two versions of one engine (Khoa 2026-11-21, every make): when your main controller comes from the maker's datasheet and
    a supplier with a row of the same engine offers another controller of that make (of the kind the HSMT asks, meeting at
