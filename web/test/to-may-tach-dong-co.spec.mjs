@@ -4,7 +4,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { test, expect, SEED, openApp } from "./fixtures.mjs";
+import { test, expect, SEED, openApp, openFilter } from "./fixtures.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.join(HERE, "..", "..");
 const IDS = ["longkai-power", "kaichen-jiangsu"];
@@ -136,6 +136,7 @@ test.describe("điện thoại 390", () => {
     await page.goto("/#to-may");
     await listReady(page);
     const wide = () => page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+    await openFilter(page);
     await page.locator("#gsSup").selectOption("longkai-power");
     await page.locator("#gsQ").fill("LG22C");
     await expect(page.locator(`#catList tr[data-catitem="${G1}"]`)).toBeVisible();
@@ -174,7 +175,7 @@ test("chi tiết LG22C @ 4B3.9-G1: khối 'Thông số động cơ Cummins 4B3.9
   for (const f of TM.PART_FIELDS.engine) {
     const dd = eng.locator(`dd[data-tmp="${f.id}"]`);
     const xs = doc.fields[f.id] || [];
-    if (!xs.length) { await expect(dd).toHaveText("Chưa có số"); continue; }
+    if (!xs.length) { await expect(page.locator(`dl[data-tmpart="engine"] + details.tmempty dd[data-tmp="${f.id}"]`)).toHaveText("Chưa có số"); continue; }
     await expect(dd.locator(".tmval")).toHaveCount(xs.length);
     const text = await dd.innerText();
     // Nước (brand_country / made_in) hiện bằng tên nước của trang; còn lại so đúng chữ.
