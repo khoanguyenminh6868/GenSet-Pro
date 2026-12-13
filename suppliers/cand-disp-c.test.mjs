@@ -127,7 +127,9 @@ test("+50 điểm bộ điều khiển có lý do (điểm không đổi): dòng
   const none = { id: "none", country: "CN", confidence: "high", specTables: [{ n: 101, title: "Gensets", header: [H], rows: ["| n-1 | 650 | 520 | QSK19-G4 | X | |"] }] };
   const r = runOn([rec, row, none], 650, "50 Hz");
   const of = (id) => r.all.find((x) => x.u.supplierId === id);
-  assert.ok(of("rec").why.includes("NCC có hồ sơ bộ điều khiển SmartGen HGM6120"), of("rec").why.join("; "));
+  // ten-bdk-dung-may (Khoa 13/12/2026): mục hồ sơ không ghi trên dòng / trang của máy này GHI là "có dùng, chưa rõ cho máy này"
+  // (trước: "NCC có hồ sơ bộ điều khiển …"); điểm y main (+50, điều phối 13/12/2026 đầu cuối #1584).
+  assert.ok(of("rec").why.includes("NCC có dùng SmartGen HGM6120, chưa rõ cho máy này"), of("rec").why.join("; "));
   assert.ok(of("row").why.some((w) => /^dòng ghi bộ điều khiển Deep Sea/.test(w)), of("row").why.join("; "));
   assert.ok(!of("none").why.some((w) => /bộ điều khiển/.test(w)));
   assert.equal(of("rec").score - of("none").score, 50, "chỉ +50 như trước");
