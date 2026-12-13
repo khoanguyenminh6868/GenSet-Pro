@@ -2415,7 +2415,7 @@
     for (const o of two) { const k = idOf(o); if (!pool.has(k)) pool.set(k, []); pool.get(k).push(o); }
     // A record of a SHEET_FORMATS `parts` sheet (PDF đợt 1) carries the builds its reader read (`encSpecs`, `build`): not read again
     // (encSpan / encExtra would put the open size twice and drop the silent one).
-    const partsSheet = (o) => isSheetNo(+o.n) && SHEET_FORMATS.some((f) => f.parts && f.supplierId === o.supplierId && f.title.test(String(o.title || "").trim()));
+    const partsSheet = (o) => isSheetNo(+o.n) && SHEET_FORMATS.some((f) => (f.parts || f.multi) && f.supplierId === o.supplierId && f.title.test(String(o.title || "").trim()));
     return out.map((o) => {
       if (partsSheet(o)) return o;
       const q = pool.get(idOf(o))?.shift(), enc = q ? encExtra(o.specs || [], q.specs || []) : [];
@@ -2982,6 +2982,7 @@
     // Fuel of each record (may-khi-2): from its table's signs and its own row; kept on the record, so it reaches `uses` of build().
     const fuelSg = new Map();
     for (const o of out) {
+      if (o.sheetSet) continue; // a `multi` sheet (winco): its own reader says the fuel, or nothing
       if (!fuelSg.has(o.table)) { const t0 = s.specTables[o.table]; fuelSg.set(o.table, fuelSigns(t0, ((s.sources || []).find((x) => x.n === t0.n) || {}).url || "")); }
       const sg = fuelSg.get(o.table);
       let f = fuelFrom(sg, o.line || `| ${o.genset || ""}`);
@@ -4003,6 +4004,226 @@
     o.rows = rows();
     return o;
   };
+  // winco (Winco, US): the maker's own spec sheets SP-nnn (70 PDFs, đọc 13/12/2026; test suppliers/winco-sheets.test.mjs). ONE sheet
+  // gives SEVERAL records (`multi`: wincoRecords, not partsRecords): one per set name the sheet prints and per rating line, because a
+  // sheet writes each voltage / phase its own watts ("| 120/240 1-PH | 1.0 | 90,000 | 90 | 375 | …", "| 277/480 3-PH | 0.8 | 103,500 | …"):
+  // each record keeps its line, voltage, phase, power factor, and only the figures of that line.
+  //  - Levels: the order of the group line ("| PRIME | STANDBY" on the small DR sheets, "| STANDBY | PRIME" on the others). "CONTINUOUS"
+  //    (PTO) and "RUNNING WATTS" (portables) are no prime: `rated`, as everywhere in the catalog; a table with no level (PSS21 "| LP | NG"):
+  //    `rated`. "STARTING WATTS" is read nowhere (the row stays in the table). Watts ÷ 1000 = kW; kVA only when the sheet prints it and it
+  //    fits the line's own power factor (DR20 "20,000 | 2", RP130 "110,000 | 110,000", PSS65 "81,000" under KVA: no kVA, or no level).
+  //  - Gas sets write LP and NG side by side: the catalog has no field for which gas a power is at, so a power is read only when both
+  //    are the same figure (PSS21, PSS40); else none is (the line stays). The fuel use of gas sets is not read for the same reason.
+  //  - Set names: printed at the top, or in the table's MODEL column (PTO). A name ending in Winco's voltage code (-03 = 120/240 1-PH,
+  //    -04 = 120/208 3-PH, -17 = 120/240 3-PH, -18 = 277/480, -21 = 346/600, as the PTO sheets' own MODEL column pairs them) takes only
+  //    that line. WINCO_PAGE_SETS: names the maker's product pages give to lines of a sheet that prints only its -03 name.
+  //  - "Derate 15% for 50Hz" (GRP215 / 310 / 460) is a derating, no 50 Hz rating: the frequency is the "FREQUENCY | 60 HZ" line only.
+  //  - An engine cell that is only a displacement ("4.3L", "11.1L", "5.7L INDUSTRIAL") or the family "61" / "VANGUARD 61" is no model: no engine record; PTO sets have
+  //    no engine at all. Those lines give an alternator record when the sheet prints that model, else a genset one (gensetsOf).
+  //  - Sizes are written in inches (137" x 51" x 80"), which no genset field takes yet: left in the rows.
+  const WINCO_NAME = /^(?:DR|DE|RP|GRP|PSS|W|WL|EC|DP)\d+[A-Z0-9]*(?:-(?:XX|\d\d))?(?:\/[A-Z0-9])?$/;
+  const WINCO_CODE = { "03": ["120/240 1"], "04": ["120/208 3"], 17: ["120/240 3", "132/230 3"], 18: ["277/480 3"], 21: ["346/600 3"] };
+  const WINCO_PAGE_SETS = { "EC22000VE-03/B": ["EC22000VE-04/B", "EC22000VE-17/B", "EC22000VE-18/B"] };
+  const WINCO_RATING = /^(?:(?:SWITCHABLE|DEDICATED) )?(?:(\d*[A-Z]*\d*PTO\S*-\d+) )?(\d{3}\/\d{3})V? ([13])-?PH(?: \d+-LEAD)?(\(1\))?(?: ([01]\.\d))? (\d{1,3},\d{3}(?: .*)?)$/;
+  SHEET_FORMATS.push({ supplierId: "winco", format: "winco", multi: true, title: /^Datasheet: [A-Z0-9]*\d[A-Z0-9/-]*(, [A-Z0-9]*\d[A-Z0-9/-]*)*$/ });
+  SHEET_PICK.winco = (lines) => {
+    // Kept: the table lines and the capital lines (names, headings); not the sentences, nor the accessories naming other controllers.
+    const L = lines.map((l) => String(l).trim()).filter((l) => l && (l.startsWith("|") || !/[a-z]/.test(l) || /^(?:Derate \d+% for 50Hz|L\/Hr)$/.test(l)) && !/\bDSE ?(?:2510|2548|890|8610)\b/.test(l));
+    const C = L.map((l) => (l.startsWith("|") ? cellsOf(l) : [l])), T = C.map((c) => c.join(" ")), notes = [], specs = [], altSpecs = [];
+    const o = { rows: L, specs, altSpecs, notes, encSpecs: [], ratings: [] };
+    // The value after a label: label = 1–3 cells joined, value = the longest run of the next 1–4 cells of the wanted shape (the PDF
+    // splits cells: "| BORE/STROKE | 107.2 | mm x 101 mm"). Two different values of one label: none, noted.
+    const val = (label, shape, from = 0, to = L.length) => {
+      const hits = [];
+      for (let i = from; i < to; i++) for (let j = 0; j < C[i].length; j++) for (let s = 1; s <= 3; s++) {
+        if (!label.test(C[i].slice(j, j + s).join(" "))) continue;
+        for (let e = Math.min(C[i].length, j + s + 4); e > j + s; e--) { const v = C[i].slice(j + s, e).join(" "); if (shape.test(v)) { hits.push({ label: C[i].slice(j, j + s).join(" "), value: v, i }); break; } }
+        s = 4;
+      }
+      if (new Set(hits.map((h) => h.value)).size > 1) { notes.push(["một nhãn hai giá trị: bỏ cả hai", hits[0].label, hits.map((h) => h.value).join(" / ")]); return null; }
+      return hits[0] || null;
+    };
+    const take = (key, label, shape, more = {}, list = specs) => { const h = val(label, shape); if (h) list.push({ key, label: h.label, value: h.value, ...more }); };
+    // Rating lines, with the figures the PDF pushed to the next line ("| N/A | 23,500 | 98", "| - | 69").
+    const rate = [];
+    L.forEach((l, i) => {
+      const m = l.startsWith("|") && T[i].match(WINCO_RATING);
+      if (!m) return;
+      let t = m[6];
+      if (C[i + 1] && C[i + 1].every((x) => /^(?:N\/A|-|[\d.,]+)$/.test(x))) t += ` ${T[i + 1]}`;
+      rate.push({ i, model: m[1] || null, volt: m[2], ph: +m[3], other: !!m[4], pf: m[5] || null, f: t.split(/ +/) });
+    });
+    const first = rate.length ? rate[0].i : L.length, top = T.slice(0, first);
+    const names = [];
+    for (let i = 0; i < Math.min(L.length, 8); i++) { const s = T[i].replace(/ [\d,]+(?: RUNNING)? WATTS$/, ""); if (WINCO_NAME.test(s) && !names.includes(s)) names.push(s); }
+    const printed = [...names];
+    for (const n of printed) names.push(...(WINCO_PAGE_SETS[n] || []));
+    const byRow = rate.some((r) => r.model);
+    if (byRow) { names.length = 0; names.push(...rate.map((r) => r.model)); }
+    if (!names.length) return null;
+    o.genset = names.join(", ");
+    const level = top.map((t) => t.match(/^(PRIME|STANDBY) (PRIME|STANDBY)$/)).find(Boolean), gas = top.includes("LP NG"), num = (x) => (/^\d[\d,]*(?:\.\d+)?$/.test(x || "") ? +x.replace(/,/g, "") : null);
+    const head = top.join(" "), soleLevel = top.includes("STANDBY") ? "standby" : "rated";
+    o.gas = gas;
+    const fr = val(/^FREQUENCY ?(?:\(1\))?$/, /^(?:50|60) ?HZ$/i);
+    o.freq = fr ? parseInt(fr.value, 10) : null;
+    // One level: watts, KVA, the line's power factor.
+    const lvl = (name, w, kva, pf, line) => {
+      const kW = num(w) == null ? null : num(w) / 1000, S = num(kva);
+      if (kW == null) return null;
+      if (S == null) return { kW };
+      const fits = (s) => !!pf && Math.abs(kW / s / pf - 1) <= 0.04;
+      if (fits(S)) return { kW, kVA: S };
+      // KVA column written in VA ("110,000 | 137,000"): the watts stand, the kVA is left out; any other misfit: which is wrong is not known.
+      notes.push(["kVA trái hệ số công suất của dòng", name, `${w} W / ${kva} kVA: ${line}`]);
+      return fits(S / 1000) || S / 1000 === kW ? { kW } : null;
+    };
+    for (const r of rate) {
+      const line = L[r.i], key = `${r.volt} ${r.ph}`, pf = r.pf ? +r.pf : null, power = {}, sp = [], f = r.f;
+      const own = byRow ? [r.model] : names.filter((n) => { const c = n.match(/-(\d\d)(?:\/|$)/); return !c || (WINCO_CODE[c[1]] || []).includes(key); });
+      if (r.other || !own.length) { notes.push(["dòng điện áp không có tên tổ máy riêng in trên tờ", "power", line]); continue; }
+      const amp = (label, a, p) => {
+        const A = num(a), V = +r.volt.split("/")[1], I = p && (p.kVA ?? (pf ? p.kW / pf : null));
+        if (A == null || !I) return;
+        // 4 %, or under 1 A (the small sets' whole amperes are cut off: DR12 16.9 A written "16").
+        const want = (I * 1000) / (r.ph === 3 ? Math.sqrt(3) * V : V);
+        if (Math.abs(A / want - 1) > 0.04 && Math.abs(A - want) >= 1) { notes.push(["dòng điện trái kVA và điện áp của dòng", label, `${a} A: ${line}`]); return; }
+        sp.push({ key: "current", label, value: a, unitCell: "A" });
+      };
+      const put = (name, tag, at) => { const p = lvl(name, f[at], f[at + 1], pf, line); if (p) power[name] = p; return () => amp(`${tag} AMPS`, f[at + 2], p); };
+      if (gas) {
+        const two = level ? [[level[1], 0], [level[2], 6]] : [[null, 0]];
+        for (const [tag, at] of two) {
+          if (f[at] == null || f[at] !== f[at + 3]) { notes.push(["LP khác NG: danh mục chưa có trường loại khí, không đọc công suất", tag || soleLevel, line]); continue; }
+          put(tag ? tag.toLowerCase() : soleLevel, tag || "", at)();
+        }
+        for (const s of sp) s.label = s.label.trim();
+      } else if (level) { const a = put(level[1].toLowerCase(), level[1], 0), b = put(level[2].toLowerCase(), level[2], 3); a(); b(); } else if (/STANDBY.*CONTINUOUS/.test(head)) {
+        // "STANDBY WATTS | AMPS | CONTINUOUS WATTS" (W10 / W15) or three figures a level (the MODEL tables).
+        power.standby = lvl("standby", f[0]); power.rated = lvl("rated", f[/STANDBY WATTS/.test(head) ? 2 : 3]);
+      } else if (/CONTINUOUS/.test(head)) power.rated = lvl("rated", f[3]);
+      else if (/RUNNING/.test(head)) power.rated = lvl("rated", f[2]);
+      for (const k of Object.keys(power)) if (!power[k]) delete power[k];
+      if (power.prime && power.standby && power.prime.kW > power.standby.kW) { notes.push(["prime lớn hơn standby: để trống cả hai", "power", line]); delete power.prime; delete power.standby; }
+      const brk = !gas && level ? f[f.length - 1] : "";
+      if (/^\d[\d,]*A$/.test(brk)) sp.push({ key: "breaker", label: "CIRCUIT BREAKER", value: brk });
+      else { const b = T.slice(T.findIndex((t) => /^MAIN CIRCUIT BREAKER/.test(t)) + 1).map((t) => t.match(/^(\d{3}\/\d{3})V? ([13])-PH (\d+A(?:, ?\d+V)?)(?= |$)/)).find((m) => m && `${m[1]} ${m[2]}` === key); if (b) sp.push({ key: "breaker", label: `MAIN CIRCUIT BREAKER ${b[1]} ${b[2]}-PH`, value: b[3] }); }
+      sp.unshift({ key: "voltage", label: /VOLTS/.test(head) ? "VOLTS" : "VOLTAGE", value: r.volt, ...(/VOLTS/.test(head) ? { unitCell: "V" } : {}) }, { key: "phase", label: "VOLTS", value: `${r.ph}-PH` }, ...(r.pf ? [{ key: "pf", label: "POWER FACTOR", value: r.pf }] : []));
+      for (const g of own) o.ratings.push({ genset: g, volt: r.volt, ph: r.ph, line, power, specs: sp });
+    }
+    // The three old portable sheets write no voltage line: "| RUNNING WATTS | 2,500".
+    if (!rate.length) { const h = val(/^RUNNING WATTS$/, /^\d,\d{3}$/); for (const g of names) o.ratings.push({ genset: g, volt: null, ph: null, line: h ? L[h.i] : L[0], power: h ? { rated: { kW: num(h.value) / 1000 } } : {}, specs: [] }); }
+    // Engine.
+    const mk = val(/^ENGINE BRAND$/, /^[A-Z& ]+$/), md = val(/^ENGINE MODEL$/, /^[A-Za-z0-9][\w./-]*(?: [A-Z0-9][A-Z0-9./-]*){0,2}$/);
+    if (mk) o.brand = mk.value;
+    if (md) {
+      const more = md.value === "VANGUARD" ? C.slice(md.i, md.i + 4).map((c) => c[0]).find((x) => /^\d{6}-\d{4}-[A-Z]\d$/.test(x)) : null;
+      const code = more ? `${md.value} ${more}` : md.value;
+      if (/^\d+(?:\.\d+)? ?L?(?: INDUSTRIAL)?$/.test(code) || /^VANGUARD(?: 61)?$/.test(code)) notes.push(["ô động cơ không phải mã (chỉ dung tích / họ máy)", "engine", code]);
+      else o.engine = code;
+    }
+    take("cyl", /^ENGINE CYLINDERS$/, /^\d{1,2}$/);
+    take("bore", /^BORE\/STROKE$/, /^[\d.]+ ?mm ?x ?[\d.]+ ?mm$/i);
+    take("compr", /^COMPRESSION RATIO$/, /^[\d.]+:1$/);
+    take("speed", /^ENGINE SPEED$/, /^\d{4} RPM$/);
+    take("asp", /^ASPIRATION(?:\/COOLING)?$/, /^(?:TURBOCHARGED|NATURAL|TURBO CAC)$/);
+    take("gov", /^GOVERNOR$/, /^(?:ELECTRONIC|MECHANICAL)$/);
+    take("start", /^ENGINE STARTER$/, /^(?:(?:12|24)V ?(?:DC)?(?: ELECTRIC)?|(?:RECOIL ?\/)?ELECTRIC(?: ?\/RECOIL)?)$/);
+    take("engPower", /^ENGINE HP$/, /^\d+(?:\.\d+)?$/, { unitCell: "HP" });
+    take("coolant", /^COOLANT(?: CAPACITY| W\/ RADIATOR)?$/, /^[\d.]+ (?:GAL|QT|L)$/);
+    take("oil", /^OIL CAPACITY$/, /^[\d.]+ (?:GAL|QT)$/);
+    take("emission", /^EPA APPROVED$|^EMISSIONS$/, /^(?:EPA )?(?:TIER )?(?:II|III|IV)(?: FINAL| INTERIM)?(?: \(STANDBY\))?$/);
+    take("intakeAir", /^INTAKE AIR CONSUMPTION$/, /^\d[\d,.]* CFM$/);
+    take("coolAir", /^RADIATOR COOLING (?:AIR|FLOW)$/, /^\d[\d,]* CFM$/);
+    take("exhFlow", /^EXHAUST FLOW(?: AT TURBINE)?$/, /^\d[\d,.]* (?:CFM|KG\/HR)$/);
+    const disp = val(/^DISPLACEMENT(?:\/TYPE)?$/, /^[\d.]+ ?(?:L|CC)(?: ?\/ ?OHV)?$/);
+    if (disp) specs.push({ key: "disp", label: disp.label, value: disp.value.replace(/ ?\/ ?OHV$/, "") }); // "160CC/ OHV": OHV is the valve type (winco n1001–n1003)
+    // An air flow under 5 CFM ("0.36 CFM", "0.41 CFM", "0.656 CFM" for 34–210 kW engines) is another unit's figure: left out.
+    // Bore × stroke × cylinders against the displacement (V-TWIN = 2, SINGLE = 1, only to check): off by over 5 %, none of the three.
+    const drop = (keys, why) => { for (const k of keys) { const i = specs.findIndex((s) => s.key === k); if (i >= 0) notes.push(["tờ: số trái luật kiểm chéo", k, `${specs.splice(i, 1)[0].value}: ${why}`]); } };
+    const fig = (k) => { const s = specs.find((x) => x.key === k); return s ? parseFloat(s.value.replace(/,/g, "")) : null; };
+    for (const k of ["intakeAir", "exhFlow"]) if (fig(k) != null && fig(k) < 5) drop([k], "dưới 5 CFM, nghi sai đơn vị ở nguồn");
+    const n = fig("cyl") || (val(/^ENGINE CYLINDERS$/, /^V-TWIN$/) ? 2 : val(/^ENGINE CYLINDERS$/, /^SINGLE$/) ? 1 : null), bs = (specs.find((x) => x.key === "bore") || { value: "" }).value.match(/([\d.]+) ?mm ?x ?([\d.]+)/i), d = disp && fig("disp") / (/CC/.test(disp.value) ? 1000 : 1);
+    if (n && bs && d) { const v = (n * Math.PI * bs[1] ** 2 * bs[2]) / 4e6; if (Math.abs(v / d - 1) > 0.05) drop(["cyl", "bore", "disp"], `${n} × π/4 × ${bs[1]}² × ${bs[2]} = ${v.toFixed(2)} L ≠ ${d} L`); }
+    // Fuel use (not of gas sets) at 100 / 75 / 50 %: "| 100% | 7.71" under "FUEL CONSUMPTION | GAL/HR", "| 100% | 1.00 GAL/HR", DR600B4 "| 100% | 44.9 | 170" under
+    // "Gal/Hr | L/Hr". Every load the sheet writes must burn more than the next lower one (RP50 "100% 3.60 / 80% 3.65": none).
+    if (!gas) {
+      const hi = T.findIndex((t) => /FUEL CONSUMPTION/.test(t)), both = T.some((t, i) => /^Load Gal\/Hr(?: L\/Hr)?$/.test(t) && (/L\/Hr$/.test(t) || T[i + 1] === "L/Hr")), perHr = T.some((t) => /FUEL CONSUMPTION GAL\/HR/.test(t)), got = [];
+      for (let i = Math.max(hi, 0); hi >= 0 && i < L.length; i++) for (let j = 0; j + 1 < C[i].length; j++) {
+        const p = C[i][j].match(/^(100|80|75|50|25)%$/), v = C[i][both ? j + 2 : j + 1], m = p && String(v ?? "").match(/^(\d*\.?\d+)( GAL\/HR)?$/);
+        if (m && (m[2] || perHr || both) && !got.some((g) => g.p === +p[1])) got.push({ p: +p[1], v: m[1], u: both ? "L/Hr" : "GAL/HR" });
+      }
+      got.sort((a, b) => b.p - a.p);
+      if (got.some((g, i) => i && !(+g.v < +got[i - 1].v))) notes.push(["tờ: số trái luật kiểm chéo", "fuel", got.map((g) => `${g.p}% ${g.v}`).join(" / ")]);
+      else for (const g of got) { const key = { 100: "fuel", 75: "fuel75", 50: "fuel50" }[g.p]; if (key) specs.push({ key, label: `FUEL CONSUMPTION ${g.p}%`, value: g.v, unitCell: g.u }); }
+    }
+    // Genset: noise (7 m, full load), weight by build, the fuel tank the set carries (not an optional one) and its run time, the controller.
+    const nz = val(/^DBA @ 7 METERS(?: FULL LOAD)?$/, /^\d{2}(?:\.\d)?$/);
+    if (nz) specs.push({ key: "noise", label: nz.label, value: nz.value });
+    else {
+      const i = T.findIndex((t) => /^DBA @ 7 METERS/.test(t) || / DBA @ 7 METERS/.test(t)), sub = i < 0 ? [] : T.slice(i + 1, i + 8).map((t) => t.match(/^FULL LOAD(?: \((OPEN UNIT|HOUSED LEVEL 2)\))? (\d{2}(?:\.\d)?)(?= |$)/)).filter(Boolean);
+      for (const m of sub) (m[1] === "HOUSED LEVEL 2" ? o.encSpecs : specs).push({ key: "noise", label: `DBA @ 7 METERS FULL LOAD${m[1] ? ` (${m[1]})` : ""}`, value: m[2], ...(m[1] ? { build: m[1] === "OPEN UNIT" ? "open" : "enclosed" } : {}) });
+    }
+    o.weights = [];
+    const wi = T.findIndex((t) => /(?:^|\s)(?:SHIP )?WEIGHT(?: \(Without Tank\))?(?: H)?$|SHIP WEIGHT/.test(t));
+    if (wi >= 0) {
+      const own = T[wi].match(/(?:SHIP WEIGHT(?: \(Without Tank\))?) ([\d,]+ LBS)/i);
+      // "| SHIP WEIGHT | 5,050 | LBS" over a bare "HOUSED": the figure is on the heading's line.
+      if (own) o.weights.push({ tag: T.slice(wi + 1, wi + 4).includes("HOUSED") ? "HOUSED" : "", label: T[wi].slice(0, T[wi].indexOf(own[1])).trim(), value: own[1] });
+      else for (const t of T.slice(wi + 1, wi + 8)) { const m = t.match(/^(.+?) ([\d,]+ LBS)(?: |$)/); if (m) o.weights.push({ tag: m[1], label: `SHIP WEIGHT ${m[1]}`, value: m[2] }); }
+    }
+    const cut = T.findIndex((t) => /^OPTIONAL ACCESSORIES$/.test(t)), tank = val(/^FUEL TANK$/, /^\d+ ?GAL(?: ?-? ?\d+% CONTAINMENT)?$/, 0, cut < 0 ? L.length : cut);
+    if (tank) { specs.push({ key: "tank", label: tank.label, value: tank.value }); take("runtime", /^FULL LOAD RUN TIME(?:\(\d\))?$/, /^[\d.]+ (?:HOURS|HRS)$/); }
+    const ctl = T.map((t) => t.match(/^((?:DSE ?\d{4}(?: MKII)?|BASLER DGC 2020HD)) CONTROLLER$/)).find(Boolean);
+    if (ctl) specs.push({ key: "controller", label: "CONTROLLER", value: ctl[1] });
+    const mcb = !o.ratings.some((r) => r.specs.some((s) => s.key === "breaker")) && val(/^MAIN CIRCUIT BREAKER$/, /^(?:\(2\) )?\d+ ?A(?:MP)?(?:, ?\d+ ?V)?(?: \([A-Z /]+\))?$/);
+    if (mcb) specs.push({ key: "breaker", label: mcb.label, value: mcb.value });
+    // Alternator: the model after the label, or by phase / voltage on the lines under it; "VARIES": none. EC25000VE prints two ends side by
+    // side, the LINZ one only for its "(1)" line (note 1 of the sheet): the MECC ALTE pair is the first.
+    const ab = val(/^GENERATOR END BRAND$/, /^[A-Z ]+$/), ai = T.findIndex((t) => /^GENERATOR END MODEL/.test(t)), CODE = /^(?=.*\d)[A-Z0-9]+(?:[-/ ][A-Z0-9]+)*$/;
+    o.altBrand = ab ? ab.value : "";
+    o.alts = [];
+    if (ai >= 0) {
+      const c = C[ai][C[ai].indexOf("GENERATOR END MODEL") + 1];
+      if (c && CODE.test(c) && c !== "VARIES") o.alts.push({ model: c });
+      else if (c !== "VARIES") for (const t of T.slice(ai + 1, ai + 5)) { const m = t.match(/^(SINGLE PHASE|1-PH|THREE PHASE|3-PH(?:ASE)?|600V) ([A-Z0-9-]*\d[A-Z0-9-]*)(?: |$)/); if (m) o.alts.push({ model: m[2], ph: /^(?:SINGLE|1)/.test(m[1]) ? 1 : 3, v600: m[1] === "600V" }); }
+      const two = T.filter((t) => /^GENERATOR END MODEL/.test(t)).length > 1;
+      if (two) { const b = T.find((t) => /^GENERATOR END BRAND/.test(t)); o.altBrand = b.replace(/^GENERATOR END BRAND /, ""); }
+    }
+    const A = (key, label, shape, cut1) => { const h = val(label, shape); if (h) altSpecs.push({ key, label: h.label, value: cut1 ? h.value.match(cut1)[0] : h.value }); };
+    A("vreg", /^VOLTAGE REGULATION$/, /^(?:AVR|CAPACITOR) \+\/- ?[\d.]+%$/);
+    A("avr", /^AVR TYPE$/, /^(?:DSE )?[A-Z]+\d+(?: PMG)?$/);
+    A("insul", /^INSULATION$/, /^CLASS H$/);
+    A("ip", /^INGRESS PROTECTION$/, /^IP\d\d$/);
+    A("bearing", /^BEARINGS$/, /^SINGLE(?: \(MAINTENANCE FREE\))?$/, /^SINGLE/);
+    A("pitch", /^(?:ROTOR|STATOR)$/, /^2\/3 PITCH$/, /^2\/3/);
+    A("thd", /^TOTAL HARMONIC DISTORTION$/, /^< \d+%$/);
+    o.diesel = T.some((t, i) => /^TYPE ASTM D975 NO-2D DIESEL(?: |$)/.test(/^TYPE ASTM D975 NO-2D$/.test(t) ? `${t} ${T[i + 1] || ""}` : t)); // the small DR sheets: "DIESEL" on the next line
+    return o;
+  };
+  // The records of one Winco sheet. `gensetOnly`: the lines with neither an engine model nor an alternator model, as gensetsOf records.
+  function wincoRecords(s, t, ti, o, note, gensetOnly) {
+    const out = [], makes = [], am = [], eb = brandIn(o.brand || "", ENGINE_BRANDS), ab = brandIn(o.altBrand || "", ALT_BRANDS), gsOf = (list, part) => list.filter((x) => x.key === "controller" || SPEC[x.key].scope === "genset" || SPEC[x.key].scope === part);
+    if (eb.length === 1) addMake(makes, eb[0], "dòng hãng của tờ");
+    if (ab.length === 1) addMake(am, ab[0], "dòng hãng của tờ");
+    const rowOf = (v) => { const i = (t.rows || []).findIndex((r) => String(v).endsWith(r) && r.startsWith("| ")); return i < 0 ? null : i; };
+    if (!gensetOnly) for (const [reason, key, value] of o.notes) note(rowOf(value), `tờ trong danh sách SHEET_FORMATS: ${reason}`, `${key}: ${value}`);
+    for (const r of o.ratings) {
+      const alts = o.alts.filter((a) => !a.ph || a.ph === r.ph), alt = alts.find((a) => a.v600 && r.volt === "346/600") || alts.find((a) => !a.v600);
+      if (gensetOnly !== !(o.engine || alt)) continue;
+      const W = o.weights.filter((w) => { const g = r.genset.replace(/-\d+$/, ""); return w.tag === "" || /^(?:HOUSED|OPEN|OPEN SKID)$/.test(w.tag) || w.tag === (r.ph === 1 ? "SINGLE PHASE" : "THREE PHASE") || w.tag.split(/ ?& ?/).some((x) => x === r.genset || x === g || (/^-\d+$/.test(x) && r.genset === w.tag.split(" ")[0].replace(/-\d+$/, "") + x)); });
+      const bw = (w) => (w.tag === "HOUSED" ? "enclosed" : /^OPEN/.test(w.tag) ? "open" : null), ws = W.map((w) => ({ key: "weight", label: w.label, value: w.value, ...(bw(w) ? { build: bw(w) } : {}) }));
+      const open = ws.find((w) => w.build !== "enclosed") || ws[0], encSpecs = [...o.encSpecs, ...ws.filter((w) => w !== open)];
+      const gen = [...r.specs, ...o.specs, ...(open ? [open] : [])];
+      const base = { supplierId: s.id, n: t.n, table: ti, title: String(t.title || "").trim(), row: (t.rows || []).indexOf(r.line), line: r.line, header: t.header || [], genset: r.genset, sheetSet: r.genset, power: Object.keys(r.power).length ? r.power : null, freq: o.freq,
+        ...(o.gas ? { fuel: "gas", fuelFrom: "B", fuelWhy: "tờ ghi cột LP | NG" } : o.diesel ? { fuel: "diesel", fuelFrom: "A", fuelWhy: 'tờ ghi "TYPE | ASTM D975 NO-2D DIESEL" dưới mục FUEL' } : {}),
+        lines: { header: t.header || [], rows: t.rows || [] }, ...(encSpecs.length ? { encSpecs } : {}) };
+      if (gensetOnly) { const { genset, sheetSet, lines, ...b } = base; out.push({ ...b, kind: "genset", model: genset, makes: [], specs: gsOf(gen, "genset") }); continue; }
+      if (o.engine) out.push({ ...base, kind: "engine", model: o.engine, makes: makes.map((m) => ({ ...m })), other: alt ? alt.model : null, specs: gsOf(gen, "engine") });
+      if (alt) out.push({ ...base, kind: "alternator", model: alt.model, makes: am.map((m) => ({ ...m })), other: o.engine || null, specs: gsOf([...gen, ...o.altSpecs], "alternator") });
+    }
+    return out;
+  }
   // Source numbers of the crawl (suppliers/CLAUDE.md "Số nguồn"): product pages 101–999 then 10001–19999, datasheets
   // 1001–1999 then 20001–29999. The same ranges as isPageNo / isSheetNo of suppliers/crawl-specs.mjs (this file runs in
   // the browser too, so it has its own copy; crawl-so-tran.test.mjs checks both agree on every number).
@@ -4018,6 +4239,7 @@
     const o = SHEET_PICK[x.format](t.rows || []), title = String(t.title || "").trim();
     if (!o || !o.genset) { note(null, "tờ trong danh sách SHEET_FORMATS: không thấy dòng model tổ máy", title); return []; }
     if (title !== `Datasheet: ${o.genset}`) { note(null, "tờ trong danh sách SHEET_FORMATS: tiêu đề khác model tổ máy của tờ", `${title} / ${o.genset}`); return []; }
+    if (x.multi) return wincoRecords(s, t, ti, o, note, false);
     // A code written with spaces ("KSD 1403 NA", "DC09 072A 0211", "BF4M 2011") is taken as written, as ENGINE_CELL_TABLES does
     // for the same supplier's summary tables (isCode is not widened): letters, digits, ". - /" and at most three spaces, a digit.
     // Not a model: a displacement ("2.4 L", "6.7LNA", "10 LT" of the PSI gas sets) or two engines ("2X TWD1683GE": a twin set,
@@ -5858,7 +6080,8 @@
       // A row in both a 50 Hz and a 60 Hz table (wintpower WT-SC138) stays twice: one record per frequency.
       // Every record kept stays in the list of its row: a third record of the 60 Hz table must merge into the
       // 60 Hz record, not stay alone because the first record of the row is 50 Hz (R303: 33 repeats of nenjo-generator).
-      const k = `${o.kind}\n${keyOf(o.model)}\n${String(o.line).trim()}`, kept = first.get(k) || [];
+      // A `multi` sheet (winco) writes the line without the set's name: two sets with the same engine and the same figures are two.
+      const k = `${o.kind}\n${keyOf(o.model)}\n${String(o.line).trim()}${o.sheetSet ? `\n${o.sheetSet}` : ""}`, kept = first.get(k) || [];
       const f = kept.find((x) => !(x.freq && o.freq && x.freq !== o.freq));
       if (!f) { kept.push(o); first.set(k, kept); out.push(o); continue; }
       for (const m of o.makes || []) if (!f.makes.some((x) => x.name === m.name && x.via === m.via)) f.makes.push(m);
@@ -7801,7 +8024,8 @@
   function gensetsOf(s, notes) {
     const out = [];
     const lays = GENSET_TABLES.filter((x) => x.supplierId === s?.id), sheets = GENSET_SHEETS.filter((x) => x.supplierId === s?.id);
-    if ((!lays.length && !sheets.length) || s.role === "controller_maker") return out;
+    const multi = SHEET_FORMATS.some((x) => x.multi && x.supplierId === s?.id);
+    if ((!lays.length && !sheets.length && !multi) || s.role === "controller_maker") return out;
     const note = notes ? (t, ti, row, reason, detail) => notes.push({ supplierId: s.id, n: t.n, table: ti, title: String(t.title || ""), row, reason, detail: detail == null ? null : String(detail).slice(0, 200) }) : () => {};
     const ownBrand = brandIn([s.names?.en, ...(s.names?.brands || [])].join(" "), ENGINE_BRANDS);
     const tables = s.specTables || [];
@@ -7873,6 +8097,11 @@
       });
     });
     if (sheets.length) out.push(...gensetSheets(s, sheets, note));
+    // The sets of a `multi` sheet (winco) with neither an engine nor an alternator model.
+    if (multi) tables.forEach((t, ti) => {
+      const x = sheetFormatOf(s, t), o = x?.multi ? SHEET_PICK[x.format](t.rows || []) : null;
+      if (o && String(t.title || "").trim() === `Datasheet: ${o.genset}`) out.push(...wincoRecords(s, t, ti, o, note, true));
+    });
     // ROW_EXCEPTIONS apply to these set rows too (gia-tri-sai 24/11/2026: googol "Weight (kg)" `unsurespec`); they match by the
     // set model (`genset` of the entry) and the line word for word, like the rows of fromSupplier.
     return rowExceptions(s, out, note);
