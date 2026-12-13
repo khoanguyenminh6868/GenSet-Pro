@@ -298,6 +298,8 @@ html.gb-busy,html.gb-busy *{cursor:progress}
 /* Nút "← trang trước" (navBackDraw): hàng riêng trên cùng của khung gói / ngay dưới tên màn, không cuộn theo nội dung. */
 .navback{max-width:100%;min-width:0}.navback span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .dhead #dback{flex:0 0 100%;min-width:0;display:flex}.dhead #dback[hidden]{display:none}#mback{display:flex;min-width:0;flex:none}
+/* Trang chi tiết: cùng dòng với "← Danh sách" (Khoa 13/12/2026); tên dài thì cắt bằng "…", không đẩy nút kia xuống dòng. */
+.dethead>.row>#mback{max-width:calc(100% - 112px)}.dethead>.row>.btn{flex:none}
 /* Điện thoại: vùng chạm nút đóng / quay về 40 px; lề âm để đầu màn không cao thêm. */
 @media (max-width:640px){.xclose{width:40px;height:40px;margin:-9px -9px -9px 0}.xclose svg{width:26px;height:26px}.navback,.dethead>.row>.btn{min-height:40px}}
 .dtabs{padding:0 16px;align-items:center;border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto}
@@ -428,9 +430,10 @@ html:has(#ov:not([hidden])),html:has(#scrim:not([hidden])){overflow:hidden}
 .aliasedit input{flex:1 1 200px;min-width:0;font:600 14px/1.3 var(--f-body);color:var(--green);background:var(--panel);border:1px solid var(--green);border-radius:8px;padding:6px 10px;outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--green) 18%,transparent)}
 .aliasedit .aliasok{border-color:var(--green);color:var(--green)}.aliashint{flex-basis:100%}
 @keyframes aliasin{from{opacity:0;transform:translateY(-2px)}to{opacity:1;transform:none}}
-/* Supplier page: name, Độ tin cậy, Xóa and Tìm Thông Số on one line on desktop; stacked on a phone (Khoa, 2026-11-10). */
+/* Supplier page: name, Độ tin cậy, Tìm Thông Số and Xóa on one line on desktop; stacked on a phone (Khoa, 2026-11-10). Xóa đứng cuối, sát mép phải, xa nút Tìm Thông Số (Khoa 13/12/2026). */
+.supnamerow>.row{flex:1 1 auto}#supDel{margin-left:auto;color:var(--rose);border-color:var(--rose)}
 .supnamerow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
-@media (max-width:640px){.supnamerow{flex-direction:column;align-items:flex-start}}
+@media (max-width:640px){.supnamerow{flex-direction:column;align-items:flex-start}.supnamerow>.row{align-self:stretch}}
 .qgrp{margin:8px 0 12px}table.qgtbl{table-layout:fixed}.qgrph{margin:0 0 4px}
 /* Supplier list columns: Năm thành lập and Độ tin cậy narrow, Vai trò and Động cơ wider (Khoa, 2026-11-01). */
 table.supmain{table-layout:fixed}table.supmain th{white-space:normal}table.supmain th:nth-child(1){width:28%}table.supmain th:nth-child(2){width:14%}table.supmain th:nth-child(3){width:9%}table.supmain th:nth-child(4){width:7%}table.supmain th:nth-child(5){width:19%}table.supmain th:nth-child(6){width:14%}table.supmain th:nth-child(7){width:9%}table.supmain td{overflow-wrap:anywhere}table.supmain .chip{white-space:normal}
@@ -457,7 +460,7 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
 @media (max-width:640px){.filtrows>.gsfilt{flex:1 1 100%;grid-template-columns:repeat(2,minmax(0,1fr))}.gsfilt>#gsQ,.gsfilt>.gspow{grid-column:1/-1}.gsfilt>input,.gsfilt>select,.gspow{height:40px}.gsfilt>select{padding:6px 8px}.gsfilt>.gspow{order:1}.gsinfo{grid-column:1/-1;order:2}.filttg+.filtrows .gsinfo:has(#gsClear[hidden]){display:none}}
 /* Tờ riêng của một tổ máy trong chi tiết Tổ máy (ba-viec-man-hinh, Khoa 12/12/2026): nhãn | giá trị nguyên văn, tờ dài gập phần sau. */
 .tmsheetkv{display:grid;grid-template-columns:minmax(90px,38%) minmax(0,1fr);gap:2px 10px;margin:4px 0}.tmsheetkv dt{color:var(--dim);overflow-wrap:anywhere}.tmsheetkv dd{margin:0;overflow-wrap:anywhere}.tmsheetkv .tmsheetfull{grid-column:1/-1}.tmsheetkv .tmsheethead{font-weight:600}
-.tmsheetmore>summary{cursor:pointer;color:var(--violet);min-height:28px;display:flex;align-items:center}
+:is(.tmsheetmore,.tmempty)>summary{cursor:pointer;color:var(--violet);min-height:28px;display:flex;align-items:center}
 .supcard{padding:12px;display:flex;flex-direction:column;gap:6px;margin:8px 0}.suprow select,.suprow input{min-width:0}
 .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px}
 .tablewrap table{font-size:13px}
@@ -3822,7 +3825,7 @@ const filtNote = (id, n, total) => { if ($(`#${id}N`)) $(`#${id}N`).textContent 
 function openSuppliers(id) {
   needSup();
   supOpenId = id || null;
-  filtOpen = true; // the search and filter rows show when the screen opens, on a phone too (Khoa, 2026-11-10)
+  filtOpen = false; // điện thoại: ô tìm và bộ lọc gập sẵn như màn Nhà thầu (Khoa 13/12/2026, thay ý 10/11); máy tính luôn hiện
   modal(mBanner("sup", "Nhà cung cấp", "Mỗi thông tin đều có nguồn kèm theo", "", "#" + SCREEN_HASH.sup) + '<div id="supBody"></div>', () => renderSuppliers(), "wide pane");
   setScreenUrl("sup");
 }
@@ -3938,7 +3941,7 @@ function supDetailHtml(s) {
   const conf = SUP_CONF[s.confidence] || ["", "mut"];
   const list = (arr, fn) => (arr?.length ? `<ul class="suplist">${arr.map(fn).join("")}</ul>` : '<div class="muted small">Chưa có dữ liệu.</div>');
   return h`<div class="dethead"><div class="row"><button class="btn sm" id="supBack">← Danh sách</button></div>
-    <div><div class="supnamerow"><h3 class="hlname" style="margin:4px 0">${raw(favStar(s))}${supName(s)}${raw(state.readOnly || !state.db ? "" : h`<button type="button" class="aliaspen" id="supAlias" data-id="${s.id}" title="${supAlias(s) ? "Sửa tên gọi" : "Đặt tên gọi"} (hiện thay cho tên ở mọi màn hình)" aria-label="${supAlias(s) ? "Sửa tên gọi" : "Đặt tên gọi"}">${raw(PEN_SVG)}</button>`)}</h3><div class="row"><span class="chip ${conf[1]}">${conf[0]}</span>${raw(s.status === "partial" ? '<span class="chip mut">Thiếu dữ liệu</span>' : "")}${raw(state.readOnly || !state.db ? "" : h`<button class="btn sm" id="supExcl" data-id="${s.id}" title="${supExcl(s.id) ? "Cho nhà cung cấp này xuất hiện lại trong các kết quả gợi ý" : "Nhà cung cấp này sẽ không xuất hiện trong các kết quả gợi ý"}">${supExcl(s.id) ? "Bỏ loại trừ" : "Loại trừ"}</button>${raw(supExcl(s.id) ? '<span class="chip bad">Đã loại trừ</span>' : "")}<button class="btn sm" id="supDel" data-id="${s.id}" style="color:var(--rose);border-color:var(--rose)">Xóa</button>`)}${raw(supSpecBtn(s))}</div></div>${raw(supAlias(s) ? h`<div class="muted">Tên gốc: ${supRealName(s)}</div>` : "")}${raw(s.names?.zh ? h`<div class="muted">${s.names.zh}</div>` : "")}<div style="height:14px"></div>${raw(supSpecHtmlBlock(s))}</div></div>
+    <div><div class="supnamerow"><h3 class="hlname" style="margin:4px 0">${raw(favStar(s))}${supName(s)}${raw(state.readOnly || !state.db ? "" : h`<button type="button" class="aliaspen" id="supAlias" data-id="${s.id}" title="${supAlias(s) ? "Sửa tên gọi" : "Đặt tên gọi"} (hiện thay cho tên ở mọi màn hình)" aria-label="${supAlias(s) ? "Sửa tên gọi" : "Đặt tên gọi"}">${raw(PEN_SVG)}</button>`)}</h3><div class="row"><span class="chip ${conf[1]}">${conf[0]}</span>${raw(s.status === "partial" ? '<span class="chip mut">Thiếu dữ liệu</span>' : "")}${raw(state.readOnly || !state.db ? "" : h`<button class="btn sm" id="supExcl" data-id="${s.id}" title="${supExcl(s.id) ? "Cho nhà cung cấp này xuất hiện lại trong các kết quả gợi ý" : "Nhà cung cấp này sẽ không xuất hiện trong các kết quả gợi ý"}">${supExcl(s.id) ? "Bỏ loại trừ" : "Loại trừ"}</button>${raw(supExcl(s.id) ? '<span class="chip bad">Đã loại trừ</span>' : "")}`)}${raw(supSpecBtn(s))}${raw(state.readOnly || !state.db ? "" : h`<button class="btn sm" id="supDel" data-id="${s.id}">Xóa</button>`)}</div></div>${raw(supAlias(s) ? h`<div class="muted">Tên gốc: ${supRealName(s)}</div>` : "")}${raw(s.names?.zh ? h`<div class="muted">${s.names.zh}</div>` : "")}<div style="height:14px"></div>${raw(supSpecHtmlBlock(s))}</div></div>
     <dl class="kv kvw">
       <dt>Vai trò</dt><dd>${SUP_ROLE[s.role] || s.role}</dd>
       <dt>Thương hiệu</dt><dd>${(s.names?.brands || []).join(", ") || "—"}</dd>
@@ -4592,7 +4595,7 @@ let catMissing = null;
 function openCatalog(kind, key, q = null, name = null) {
   needSup();
   catMissing = key && name ? { key, name } : null;
-  filtOpen = true; // Thông số cấu hình: filter rows open by default on phone (Khoa, 2026-11-05)
+  filtOpen = false; // điện thoại: gập sẵn (Khoa 13/12/2026, thay ý 05/11)
   catView = { ...catView, kind, open: key || null, limit: 60, ...(kind !== catView.kind ? { make: "", brand: "", made: "", q: "" } : {}), ...(q ? { q, make: "", brand: "", made: "", spec: "", power: "" } : {}) };
   modal(mBanner("cat", "Thông số cấu hình", "Rút từ bảng thông số của các nhà cung cấp", "catTitle", "#" + SCREEN_HASH[kind]) + '<div id="catBody"></div>', () => renderCatalog(), "wide pane");
 }
@@ -5023,7 +5026,7 @@ const cfgComposedRun = (r) => (r?.notes || []).some((n) => CFG_WHOLE_NOTE.test(n
 // suppliers/cfg-kind-web.test.mjs so hai bản). Thứ tự như `wholeNotes`: ghép (code ghép / bộ phận tài liệu hãng) → internet (S6) → thiếu.
 const CFG_PARTS3 = ["engine", "alternator", "controller"];
 function cfgKind(c) {
-  if (c.composed || CFG_PARTS3.some((p) => c[p]?.fromMaker || c[p]?.src?.kind === "maker" || c[p]?.altFill)) return "composed";
+  if (c.composed || CFG_PARTS3.some((p) => c[p]?.fromMaker || c[p]?.src?.kind === "maker" || c[p]?.altFill || c[p]?.used)) return "composed";
   if (["engine", "alternator", "genset", "controller"].some((p) => c[p]?.src?.kind === "internet")) return "internet";
   return CFG_PARTS3.every((p) => !!c[p]?.model) ? "whole" : "lack";
 }
@@ -5054,10 +5057,19 @@ function cfgAltFillHtml(f) {
   const sheet = sh.kva != null ? `${f.kind === "maker" ? "" : `; tờ hãng ${nm(sh.supplierId)} [${sh.n}]: `}${cfgKva(sh.kva)} kVA${sh.label ? ` ở cột ${sh.label}` : ""}${sh.derated != null ? `, ${cfgKva(sh.derated)} kVA sau suy giảm${sh.derate != null ? ` (hệ số ${sh.derate})` : ""}` : ""}` : "";
   return h`<span class="chip warn cfgaltfill" title="${ALT_FILL_LABEL}">${ALT_FILL_LABEL}</span><span class="small muted cfgaltsrc"> ${src}${sheet}</span>`;
 }
+// Dòng phụ dưới tên bộ điều khiển (ten-bdk-dung-may, Khoa 13/12/2026): tên chính là model có datasheet chứng minh (config-bot
+// ctlNameApply), chữ NCC ghi ở `asked` ("NCC X ghi DSE7320, cần hỏi đời"); bộ NCC chỉ ghi trong câu không cho máy này (`used` /
+// `usedBy`: "NCC X có dùng …, chưa rõ cho máy này, cần hỏi"); `docNote`: nhiều đời / chưa có tài liệu. Kết quả cũ không có các
+// trường này: không vẽ gì thêm.
+function cfgCtlSubHtml(p) {
+  const notes = [p.asked?.note, p.used?.label, p.usedBy?.label, p.docNote].filter(Boolean);
+  return notes.length ? h`<div class="muted small cfgctlsub" style="overflow-wrap:anywhere">${notes.join(" · ")}</div>` : "";
+}
 // Nhãn bộ phận (PR 3 / 3b, chỉ có ở lượt cờ bật): BĐK do NCC khác của lượt chào (`askBy`), đầu phát NCC chào mà tờ hãng chứng minh dưới
 // mức kVA (`sheetBelow`, check rule "dau-phat-to-hang").
 function cfgPartFlagsHtml(p, kind) {
   if (kind === "controller" && p.askBy?.supplierId) return h`<span class="chip warn cfgask" title="Bộ này do NCC khác của lượt chào (NCC đó không có dòng động cơ của cấu hình); NCC của cấu hình chưa chào: cần hỏi NCC cấp và lắp được không">NCC ${supName(state.supplier?.[p.askBy.supplierId]) || p.askBy.supplierId} chào, cần hỏi</span>`;
+  if (kind === "controller" && p.used?.by) return h`<span class="chip warn cfgused" title="${p.used.label || ""}">NCC có dùng, chưa rõ cho máy này</span>`;
   if (kind === "alternator" && p.altFill) return cfgAltFillHtml(p.altFill);
   if (kind === "alternator" && p.sheetBelow && !p.fromMaker) return h`<span class="chip bad cfgsheet" title="${p.sheetBelow.why || ""}">Không đạt theo tờ hãng</span>`;
   return "";
@@ -5080,7 +5092,7 @@ function cfgCtlMoreHtml(p) {
   const mods = (p.modules || []).map((m) => h`<div class="small cfgblk cfgmod"><b>Mô-đun:</b> ${raw(supLink((Array.isArray(m.compat) ? m.compat[0] : m.compat)?.supplierId, m.model))}${raw(m.make ? h` <span class="muted">(${m.make})</span>` : "")}${raw(m.order ? h` · mã đặt hàng <b>${m.order}</b>` : "")} ${raw(cfgOfferHtml(m.offeredBy, m.label))}${raw(m.offeredBy ? "" : cfgMakerLinkHtml(Array.isArray(m.compat) ? m.compat[0] : m.compat))}
     <div class="muted small">${m.label || ""}${m.why?.length ? `${m.label ? "; " : ""}cho: ${m.why.join(", ")}` : ""}${m.why?.includes("Ethernet") ? `. Ethernet nằm trên mô-đun ${m.model}, không phải trên bộ điều khiển.` : ""}</div></div>`).join("");
   const alts = p.alternatives || [];
-  const alt = alts.length ? h`<div class="small cfgblk cfgalt"><b>Phương án khác đạt tương đương:</b><ul class="suplist">${raw(alts.map((a) => h`<li class="small"><b>${[a.model, ...(a.modules || []).map((m) => `${m.model}${m.order ? ` (${m.order})` : ""}`)].join(" + ")}</b>${raw(a.make ? h` <span class="muted">(${a.make})</span>` : "")} ${raw(a.kind ? h`<span class="chip mut">${CTL_KIND_VI[a.kind] || a.kind}</span>` : "")} · truyền thông đạt ${a.met}/${a.total}${a.unclear?.length ? `, chưa rõ: ${a.unclear.join(", ")}` : ""} · ${raw(cfgOfferHtml(a.notOffered ? null : a.offeredBy, a.label))}</li>`).join(""))}</ul></div>`
+  const alt = alts.length ? h`<div class="small cfgblk cfgalt"><b>Phương án khác đạt tương đương:</b><ul class="suplist">${raw(alts.map((a) => h`<li class="small"><b>${[a.model, ...(a.modules || []).map((m) => `${m.model}${m.order ? ` (${m.order})` : ""}`)].join(" + ")}</b>${raw(a.make ? h` <span class="muted">(${a.make})</span>` : "")} ${raw(a.kind ? h`<span class="chip mut">${CTL_KIND_VI[a.kind] || a.kind}</span>` : "")} · truyền thông đạt ${a.met}/${a.total}${a.unclear?.length ? `, chưa rõ: ${a.unclear.join(", ")}` : ""} · ${raw(a.usedBy ? h`<span class="chip warn" title="${a.label || ""}">NCC ${raw(supLink(a.usedBy, supName(state.supplier?.[a.usedBy])))} có dùng, chưa rõ cho máy này</span>` : cfgOfferHtml(a.notOffered ? null : a.offeredBy, a.label))}</li>`).join(""))}</ul></div>`
     : p.altLine ? h`<div class="small cfgblk cfgalt">${p.altLine}</div>` : "";
   // PR 4: `lowCtl` (PR 3, cờ GENBID_COMPOSED) = "BĐK thấp hơn đủ" ghi chú trên thẻ, có nhãn riêng; offerNote không có lowCtl hiện như cũ.
   const low = p.lowCtl?.model ? h`<span class="chip cfm cfglow" title="Bộ điều khiển thấp hơn đủ mọi chức năng truyền thông HSMT nêu; ghi chú, không phải cấu hình">BĐK thấp hơn đủ: ${p.lowCtl.model}</span> ${raw(p.lowCtl.by?.length ? h`<span class="muted">NCC ${raw(p.lowCtl.by.map((id) => supLink(id, supName(state.supplier?.[id]) || id)).join(", "))} chào</span>` : '<span class="chip mut">NCC chưa chào</span>')} ` : "";
@@ -5184,7 +5196,7 @@ function cfgSuppliersHtml(c) {
   const shown = cfgSups(c), hid = c.suppliers.length - shown.length;
   return h`<div class="small" style="margin-top:6px"><b>Nhà cung cấp đề xuất:</b></div>${raw(supExclNote(hid))}<ol class="suplist">${raw(shown.map((x) => {
     const s = state.supplier?.[x.supplierId], conf = SUP_CONF[s?.confidence] || ["", "mut"], vn = s?.vietnam?.distributors || [];
-    return h`<li class="small"><b>${raw(supLink(x.supplierId, supName(s)))}</b> <span class="muted">${SUP_ROLE[s?.role] || ""}</span> ${raw(conf[0] ? h`<span class="chip ${conf[1]}">${conf[0]}</span>` : "")}${raw(x.fromFind ? '<span class="chip mut">mới từ Tìm NCC</span>' : "")}${raw(x.unverified ? '<span class="chip warn" title="Code không tìm thấy dòng bảng này trong dữ liệu của nhà cung cấp">⚠ chưa khớp nguồn</span>' : "")}${raw(!x.unverified && !x.hasAlternator && c.alternator?.model ? h`<span class="chip mut">dòng bảng không ghi đầu phát ${c.alternator.model}</span>` : "")}${raw(c.controller?.model ? (x.hasController ? h`<span class="chip ok">có bộ điều khiển ${c.controller.model}</span>` : h`<span class="chip mut">trang không ghi bộ điều khiển ${c.controller.model}</span>`) : "")}
+    return h`<li class="small"><b>${raw(supLink(x.supplierId, supName(s)))}</b> <span class="muted">${SUP_ROLE[s?.role] || ""}</span> ${raw(conf[0] ? h`<span class="chip ${conf[1]}">${conf[0]}</span>` : "")}${raw(x.fromFind ? '<span class="chip mut">mới từ Tìm NCC</span>' : "")}${raw(x.unverified ? '<span class="chip warn" title="Code không tìm thấy dòng bảng này trong dữ liệu của nhà cung cấp">⚠ chưa khớp nguồn</span>' : "")}${raw(!x.unverified && !x.hasAlternator && c.alternator?.model ? h`<span class="chip mut">dòng bảng không ghi đầu phát ${c.alternator.model}</span>` : "")}${raw(c.controller?.model ? (x.hasController ? h`<span class="chip ok">có bộ điều khiển ${c.controller.model}${x.ctlAs ? ` (NCC ghi ${x.ctlAs})` : ""}</span>` : x.ctlUse ? h`<span class="chip warn" title="Hồ sơ NCC ghi bộ này trong câu ${x.ctlUse === "other" ? "về máy khác" : "chung"}, không trên dòng / trang của máy này (Khoa 13/12/2026)">có dùng ${x.ctlAs || c.controller.model}, chưa rõ cho máy này</span>` : h`<span class="chip mut">trang không ghi bộ điều khiển ${c.controller.model}</span>`) : "")}
       <button class="btn sm" data-supopen="${x.supplierId}">Hồ sơ</button>${raw(s?.website ? h` <a href="${safeUrl(s.website)}" target="_blank" rel="noopener">website</a>` : "")}
       ${raw(vn.length ? h`<div class="muted small">Đại lý tại Việt Nam: ${vn.map((d) => d.name).join("; ")}</div>` : "")}${raw(x.why ? h`<div class="muted small">${x.why}</div>` : "")}${raw(SHOW_SRC && x.line ? h`<div class="muted small" style="overflow-wrap:anywhere"><code>${x.line}</code></div>` : "")}</li>`;
   }).join(""))}</ol>`;
@@ -5259,7 +5271,7 @@ function cfgResultHtml(r, { key = "", size = "", busy = "" } = {}) {
     // An engine and alternator read from the genset's own row show that row once, under the genset.
     const sameRow = (p) => c.genset?.src?.line && p.src?.line === c.genset.src.line;
     // Tên model mở bảng thông số (Khoa, 2026-11-10: thay các nút Xem động cơ / đầu phát / bộ điều khiển).
-    const part = (label, p, kind, link) => (p ? h`<div class="cfgblk"><b>${label}:</b> ${raw(kind === "controller" ? cfgCtlHtml(p.model) : link ? h`<a href="#" data-catopen="${kind}" data-catkey="${window.GenbidCatalog?.keyOf(p.model) || ""}" data-catname="${p.src?.kind === "maker" ? p.model : ""}" title="Xem thông số">${p.model}</a>` : h`${p.model}`)}${raw(p.make ? h` <span class="muted">(${p.make})</span>` : "")} <span class="chip mut">${CFG_SRC[p.src?.kind] || ""}</span>${raw(p.fromMaker ? h`<span class="chip mut" title="${p.label || `${label} chọn theo tài liệu hãng, NCC chưa chào`}">${p.offeredMain ? "NCC có chào, cần hỏi" : "NCC chưa chào"}</span>` : "")}${raw(p.fromMaker ? cfgMakerLinkHtml(p.src) : "")}${raw(p.unverified ? '<span class="chip warn">⚠ chưa khớp nguồn</span>' : "")}${raw(cfgPartFlagsHtml(p, kind))}${raw(sameRow(p) ? "" : cfgSrcHtml(p.src))}</div>${raw(kind === "controller" ? cfgCtlMoreHtml(p) : "")}` : "");
+    const part = (label, p, kind, link) => (p ? h`<div class="cfgblk"><b>${label}:</b> ${raw(kind === "controller" ? cfgCtlHtml(p.model) : link ? h`<a href="#" data-catopen="${kind}" data-catkey="${window.GenbidCatalog?.keyOf(p.model) || ""}" data-catname="${p.src?.kind === "maker" ? p.model : ""}" title="Xem thông số">${p.model}</a>` : h`${p.model}`)}${raw(p.make ? h` <span class="muted">(${p.make})</span>` : "")} <span class="chip mut">${CFG_SRC[p.src?.kind] || ""}</span>${raw(p.fromMaker ? h`<span class="chip mut" title="${p.label || `${label} chọn theo tài liệu hãng, NCC chưa chào`}">${p.offeredMain ? "NCC có chào, cần hỏi" : p.usedBy ? "NCC có dùng, chưa rõ cho máy này" : "NCC chưa chào"}</span>` : "")}${raw(p.fromMaker ? cfgMakerLinkHtml(p.src) : "")}${raw(p.unverified ? '<span class="chip warn">⚠ chưa khớp nguồn</span>' : "")}${raw(cfgPartFlagsHtml(p, kind))}${raw(sameRow(p) ? "" : cfgSrcHtml(p.src))}${raw(kind === "controller" ? cfgCtlSubHtml(p) : "")}</div>${raw(kind === "controller" ? cfgCtlMoreHtml(p) : "")}` : "");
     // Mỗi cấu hình thu gọn / mở rộng được (Khoa, 2026-11-10): #1 mở sẵn, các cấu hình sau thu gọn, tiêu đề vẫn đọc được
     // hạng, kết quả, động cơ + đầu phát + bộ điều khiển và nhà cung cấp đầu (+ số còn lại).
     const rk = c.rank || i + 1, cid = `cfgcard|${key}|${size}|${rk}`, first = i === 0;
@@ -6180,19 +6192,22 @@ function navOrigin(c = navSnap()) {
 // Khung gói và màn đè lên nó mỗi lớp một nút, tính riêng (lớp dưới không giữ tên của bước đã rời).
 function navBackDraw() {
   const c = navSnap(), btn = (i) => { const name = navStack[i]?.label || "Quay lại"; return i ? h`<button type="button" class="btn sm navback" data-navback title="Quay lại ${name}"><span>← ${name}</span></button>` : ""; };
-  const put = (el, html) => { if (el.innerHTML !== html) el.innerHTML = html; };
+  const put = (el, html) => { if (el.navHtml !== html) { el.navHtml = html; el.innerHTML = html; } };
   const d = $("#dback"), under = btn(navOrigin({ ...c, scr: null }));
   d.hidden = !under; put(d, under);
   const head = $("#mdl > .mbanner");
   if (!c.scr || c.scr === "dlg" || !head) return;
   let m = $("#mback");
-  const html = btn(navOrigin(c));
-  if (!html) { m?.remove(); return; }
-  if (!m) { m = document.createElement("div"); m.id = "mback"; head.after(m); }
+  const html = btn(navOrigin(c)), row = $("#mdl .dethead > .row"); // trang chi tiết: đầu dòng của "← Danh sách"; danh sách: ngay dưới tên màn
+  if (m && (!html || m.parentElement !== (row || $("#mdl")))) { m.remove(); m = null; }
+  if (!html) return;
+  if (!m) { m = document.createElement("div"); m.id = "mback"; if (row) row.prepend(m); else head.after(m); }
   put(m, html);
 }
 document.addEventListener("click", (e) => { if (!e.target.closest("[data-navback]")) return; const i = navOrigin(); if (i) history.go(i - navAt); });
 function navSync() { navStep(); navBackDraw(); }
+// Trang chi tiết tự vẽ lại khi dữ liệu về (không qua lượt bấm) là mất nút trong dòng đó: đặt lại ngay, trước khi trình duyệt vẽ.
+new MutationObserver(navBackDraw).observe($("#mdl"), { childList: true, subtree: true });
 function navStep() {
   if (navStack.length < 2) return;
   const s = navSnap(), k = navKey(s);

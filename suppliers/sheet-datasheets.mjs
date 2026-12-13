@@ -48,7 +48,26 @@ const NAMING = {
 // names none (voltgent's "6aa8fb1be0be3.pdf", kaihua's "20250830094639252.pdf") leaves the check to the sheet's own text.
 const compact = (x) => String(x).toUpperCase().replace(/\.PDF$/, "").replace(/[^A-Z0-9]/g, "");
 const byFile = (file) => ({ group: file, variant: "", byText: true, fits: (g) => /^\d+\.pdf$|^[0-9a-f]{12,}\.pdf$/i.test(file) || compact(file).startsWith(compact(g)) });
+// aurora-generators (pdf-edge, 13/12/2026): "agi28p-e_specifications.pdf" prints "AGi28P".
+NAMING["aurora-generators"] = byFile;
 NAMING["kaihua-genset"] = byFile;
+// agg-power (PDF đợt 1b): "DG SPEC CU110D5-6BT5.9-G2.pdf", "DG SPEC CU1250G5-NG-K50N-G10_104452.pdf": the name after "SPEC "
+// starts with the set the sheet prints, then "-" (or ends).
+NAMING["agg-power"] = (file) => ({ group: file, variant: "", byText: true,
+  fits: (g) => { const n = file.replace(/\.pdf$/i, "").replace(/^[A-Z]{2} SPEC\s+/i, ""); return n.toUpperCase() === g.toUpperCase() || n.toUpperCase().startsWith(g.toUpperCase() + "-"); } });
+// superwatt-swt (PDF đợt 1b): "0a8aa03cf53d-SV770-EN-TWD1645GE.pdf", "…-332kW-60HZ-diesel-generator-SCM415X-6ZTAA13-G3-…":
+// one word of the name (between "-") is the set the sheet prints; a name with no such word ("…-SC250-…" for a sheet
+// printing "SC250X") is not that sheet's.
+NAMING["superwatt-swt"] = (file) => ({ group: file, variant: "", byText: true,
+  fits: (g) => file.replace(/\.pdf$/i, "").split(/[-_]+/).some((w) => w.toUpperCase() === g.toUpperCase()) });
+// hosem-power (PDF đợt 1b): "Specification of A-C200.pdf" names the set; "Specification of 1000kVA Cummins Generator Set.pdf"
+// names none (the sheet's text decides).
+NAMING["hosem-power"] = (file) => ({ group: file, variant: "", byText: true,
+  fits: (g) => { const m = file.match(/\bA-[A-Z]+\d+[A-Z]?(?![A-Z0-9])/i); return m ? C.keyOf(m[0]) === C.keyOf(g) : true; } });
+// sanq-power (PDF đợt 1b): "SQP10（S）  403A-11G1.pdf", "SQC125-6（S） 6BT5.9-G2.pdf": the name before "（S）" is the set (the
+// sheet prints "Model ：SQP10（S）", read as SQP10); a file name without "（S）" must start with the set ("SQP16.pdf").
+NAMING["sanq-power"] = (file) => ({ group: file, variant: "", byText: true,
+  fits: (g) => { const m = file.match(/^(.+?)\s*[（(]S[）)]/); return m ? C.keyOf(m[1]) === C.keyOf(g) : compact(file).startsWith(compact(g)); } });
 // PDF đợt 1a: landtop names most sheets with 10 random letters ("3ZTm3PBjcf.pdf"), some with the set ("LTP10P.pdf").
 NAMING["landtop-fuzhou"] = (file) => { const b = byFile(file); return { ...b, fits: (g) => b.fits(g) || (/^[A-Za-z0-9]{10}\.pdf$/.test(file) && !/^LTP/i.test(file)) }; };
 NAMING["voltgent"] = byFile;
