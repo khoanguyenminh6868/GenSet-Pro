@@ -1229,6 +1229,8 @@ export function makerConstCells(rows = []) {
 // ẩn trên web bằng cách đăng lại incomplete vẫn lọt fact (đường cũ, và bản chuẩn qua `inRun`). Lọc ở mọi hàm nhận danh sách NCC cho
 // dữ liệu Gợi ý; giữ nguyên danh tính bản ghi (dấu `rememberStamp` của cổng bản chuẩn). NCC verified / partial / không ghi: y như cũ.
 // Không có NCC incomplete → trả lại chính mảng (normRowsOf nhớ theo danh tính mảng; soát #1330: tạo mảng mới chậm ≈ 3 %).
+// Vai NCC mà dòng không là ứng viên tổ máy của `candidates` (vai-other-bruno, Khoa 13/12/2026): `other` = bán sản phẩm khác (tháp đèn).
+export const NOT_GENSET_ROLES = new Set(["other"]);
 export const usableSuppliers = (list) => { const l = list || []; return l.some((s) => s?.status === "incomplete") ? l.filter((s) => s?.status !== "incomplete") : l; };
 // Tờ đầu phát theo số pha (Khoa duyệt N2 soát #1361, 08/12/2026; s1l2-r1 09/12/2026; test `to-dau-phat-so-pha.test.mjs`): một mã
 // đầu phát (S1L2-R1) có bản một pha (Wdg 05 / 705, stamford-avk-china n1085 "Single Phase Efficiency Curves") và bản ba pha. Số pha
@@ -2803,6 +2805,9 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // power reads (Hyundai's DHY110KSE table gives the engine's 100 kW only, no kVA) and goes first.
       const gNamed = !!hints.named?.models?.length && !!(u.line || u.lines) && hints.named.models.some((m) => NG.namesModel([u.title, u.genset, u.line, ...(u.lines?.rows || [])].filter(Boolean).join("\n"), m));
       if (!(gNamed && hints.named.strict) && ((!u.line && !u.lines) || !near(u) || (hints.freq && u.freq && u.freq !== hints.freq) || (viaCn && !cn.has(u.supplierId)))) continue;
+      // NCC vai `other` (bán sản phẩm khác, không phải tổ máy: bruno-generators tháp đèn; Khoa 13/12/2026): dòng của nó không là ứng
+      // viên tổ máy, kể cả khi HSMT nêu model (động cơ của tháp đèn không phải cấu hình máy phát). Số của dòng vẫn ở `facts` như cũ.
+      if (NOT_GENSET_ROLES.has(sup.get(u.supplierId)?.role)) continue;
       // Dòng nghi sai (Chất lượng 1, Khoa 18/11/2026; row-flags-lib.mjs blockedRows): số vô lý chưa được "cho dùng", hoặc
       // "bỏ hẳn" trên màn Nhà cung cấp → cả dòng ra khỏi ứng viên, kể cả model HSMT nêu (dữ liệu dòng sai, không phải
       // động cơ sai). Thông số của dòng vẫn ở `facts` như trước (số đông, chấm đạt), chỉ dòng không được chọn làm cấu hình.

@@ -64,7 +64,7 @@ test("(4) taylor TM25 / TM50 / TM80: powerDoubt, dải kW động cơ chỉ còn
 test("(5) mwm / hiearns-changzhou là engine_maker; mwm không ra bản ghi từ chú thích / nhãn của tờ", () => {
   assert.equal(sup("mwm").role, "engine_maker");
   assert.equal(sup("hiearns-changzhou").role, "engine_maker");
-  assert.equal(sup("bruno-generators").role, "genset_oem"); // chưa có vai "tháp đèn": chờ quyết (quyet-13-12-ncc.md)
+  assert.equal(sup("bruno-generators").role, "other"); // tháp đèn: vai `other` (Khoa 13/12/2026, vai-other.test.mjs)
   for (const id of ["mwm", "hiearns-changzhou"]) {
     const d = JSON.parse(fs.readFileSync(path.join(ROOT, "drafts", `${id}.json`), "utf8"));
     assert.equal(d.role, "engine_maker", `drafts/${id}.json`);

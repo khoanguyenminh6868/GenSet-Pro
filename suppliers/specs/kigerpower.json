@@ -1,1 +1,534 @@
-[]
+[
+ {
+  "n": 101,
+  "url": "https://kin-power.com/products/5kw-silent-diesel-generator/",
+  "title": "KG5000DBE - Specifications",
+  "header": [
+   "| Generator | Frequency (Hz) | 50"
+  ],
+  "rows": [
+   "| Structure Style | Bread Type",
+   "| Max. Power (kVA) | 5.5",
+   "| Rated Power (kVA) | 5",
+   "| DC Output | 12V/8.3A",
+   "| Rated Voltage (V) | 220",
+   "| Power Factor (cos φ) | 1",
+   "| Phase | Single-Phase",
+   "| Excitation System | Transistorized self-excitation Constant(AVR)",
+   "| Engine | Model | KG186FA",
+   "| Type | single cylinder,4-stroke, air-cooled,direct-injection",
+   "| Displacement (cc) | 418",
+   "| Rated Output (ps/rpm) | 10/3600",
+   "| Fuel Tank Capacity (L) | 15",
+   "| Lube Oil Capacity (L) | 1.65",
+   "| Package | Dimensions (L×W×H, mm) | 910*550*780",
+   "| Net Weight (kg) | 152",
+   "| Model | KG5000DBE"
+  ]
+ },
+ {
+  "n": 102,
+  "url": "https://kin-power.com/products/5kw-diesel-silent-generator/",
+  "title": "KG5000DCE - Specifications",
+  "header": [
+   "| Generator | Frequency (Hz) | 50"
+  ],
+  "rows": [
+   "| Structure Style | Cable-stayed",
+   "| Max. Power (kVA) | 5.5",
+   "| Rated Power (kVA) | 5",
+   "| DC Output | 12V/8.3A",
+   "| Rated Voltage (V) | 220",
+   "| Power Factor (cos φ) | 1",
+   "| Phase | Single-Phase",
+   "| Excitation System | Transistorized self-excitation Constant(AVR)",
+   "| Engine | Model | KG186FA",
+   "| Type | single cylinder,4-stroke, air-cooled,direct-injection",
+   "| Displacement (cc) | 418",
+   "| Rated Output (ps/rpm) | 10/3600",
+   "| Fuel Tank Capacity (L) | 15",
+   "| Lube Oil Capacity (L) | 1.65",
+   "| Package | Dimensions (L×W×H, mm) | 950*560*780",
+   "| Net Weight (kg) | 152",
+   "| Model | KG5000DCE"
+  ]
+ },
+ {
+  "n": 103,
+  "url": "https://kin-power.com/products/6kw-silent-diesel-generator/",
+  "title": "KG6000DBE - Specifications",
+  "header": [
+   "| Generator | Frequency (Hz) | 50"
+  ],
+  "rows": [
+   "| Structure Style | Bread Type",
+   "| Max. Power (kVA) | 6.5",
+   "| Rated Power (kVA) | 6",
+   "| DC Output | 12V/8.3A",
+   "| Rated Voltage (V) | 220",
+   "| Power Factor (cos φ) | 1",
+   "| Phase | Single-Phase",
+   "| Excitation System | Transistorized self-excitation Constant(AVR)",
+   "| Engine | Model | KG192F",
+   "| Type | single cylinder,4-stroke, air-cooled,direct-injection",
+   "| Displacement (cc) | 498",
+   "| Rated Output (ps/rpm) | 12/3600",
+   "| Fuel Tank Capacity (L) | 15",
+   "| Lube Oil Capacity (L) | 1.65",
+   "| Package | Dimensions (L×W×H, mm) | 910*550*780",
+   "| Net Weight (kg) | 162",
+   "| Model | KG6000DBE"
+  ]
+ },
+ {
+  "n": 104,
+  "url": "https://kin-power.com/products/8kw-water-cooling-silent-generator/",
+  "title": "KG8000DWE - Specifications",
+  "header": [
+   "| Generator | Frequency (Hz) | 50"
+  ],
+  "rows": [
+   "| Max. Power (kVA) | 9",
+   "| Rated Power (kVA) | 8",
+   "| DC Output | 12V/8.3A",
+   "| Rated Voltage (V) | 220",
+   "| Power Factor (cos φ) | 1",
+   "| Phase | Single-Phase",
+   "| Excitation System | Transistorized self-excitation Constant(AVR)",
+   "| Engine | Model | KG1100F",
+   "| Type | single cylinder,4-stroke, water-cooled,direct-injection",
+   "| Displacement (cc) | 660",
+   "| Rated Output (ps/rpm) | 15/3600",
+   "| Fuel Tank Capacity (L) | 25",
+   "| Lube Oil Capacity (L) | 1.65",
+   "| Water Capacity (L) | 3.5",
+   "| Package | Dimensions (L×W×H, mm) | 1240*700*900",
+   "| Net Weight (kg) | 237",
+   "| Model | KG8000DWE"
+  ]
+ },
+ {
+  "n": 105,
+  "url": "https://kin-power.com/products/9kw-water-cooling-silent-generator/",
+  "title": "KG9000DWE - Specifications",
+  "header": [
+   "| Generator | Frequency (Hz) | 50"
+  ],
+  "rows": [
+   "| Max. Power (kVA) | 10",
+   "| Rated Power (kVA) | 9",
+   "| DC Output | 12V/8.3A",
+   "| Rated Voltage (V) | 220",
+   "| Power Factor (cos φ) | 1",
+   "| Phase | Single-Phase",
+   "| Excitation System | Transistorized self-excitation Constant(AVR)",
+   "| Engine | Model | KG1100F",
+   "| Type | single cylinder,4-stroke, water-cooled,direct-injection",
+   "| Displacement (cc) | 660",
+   "| Rated Output (ps/rpm) | 18/3600",
+   "| Fuel Tank Capacity (L) | 25",
+   "| Lube Oil Capacity (L) | 2.0",
+   "| Water Capacity (L) | 3.5",
+   "| Package | Dimensions (L×W×H, mm) | 1240*700*900",
+   "| Net Weight (kg) | 238",
+   "| Model | KG9000DWE"
+  ]
+ },
+ {
+  "n": 106,
+  "url": "https://kin-power.com/products/5kw-super-silent-diesel-generator-set/",
+  "title": "KG5000SE3 - Specifications",
+  "header": [
+   "| Generator | Frequency (Hz) | 50"
+  ],
+  "rows": [
+   "| Max. Power (kVA) | 5.5",
+   "| Rated Power (kVA) | 5",
+   "| DC Output | 12V/8.3A",
+   "| Rated Voltage (V) | 220",
+   "| Power Factor (cos φ) | 1",
+   "| Phase | Single-Phase",
+   "| Excitation System | Transistorized self-excitation Constant(AVR)",
+   "| Engine | Model | KG186FA",
+   "| Type | single cylinder,4-stroke, air-cooled,direct-injection",
+   "| Displacement (cc) | 418",
+   "| Rated Output (ps/rpm) | 9/3600",
+   "| Fuel Tank Capacity (L) | 15",
+   "| Lube Oil Capacity (L) | 1.65",
+   "| Package | Dimensions (L×W×H, mm) | 940*570*730",
+   "| Net Weight (kg) | 150",
+   "| Model | KG5000SE3"
+  ]
+ },
+ {
+  "n": 107,
+  "url": "https://kin-power.com/products/kg5000de-5kw-home-use-silent-diesel-generator-set/",
+  "title": "KG5000DE - Specifications",
+  "header": [
+   "| Generator | Frequency (Hz) | 50"
+  ],
+  "rows": [
+   "| Max. Power (kVA) | 5.5",
+   "| Rated Power (kVA) | 5",
+   "| DC Output | 12V/8.3A",
+   "| Rated Voltage (V) | 220",
+   "| Power Factor (cos φ) | 1",
+   "| Phase | Single-Phase",
+   "| Excitation System | Transistorized self-excitation Constant(AVR)",
+   "| Engine | Model | KG186FA",
+   "| Type | single-cylinder,4-stroke, air-cooled,direct-injection",
+   "| Displacement (cc) | 418",
+   "| Rated Output (ps/rpm) | 9/3600",
+   "| Fuel Tank Capacity (L) | 15",
+   "| Lube Oil Capacity (L) | 1.65",
+   "| Package | Dimensions (L×W×H, mm) | 950*560*730",
+   "| Net Weight (kg) | 150",
+   "| Model | KG5000DE"
+  ]
+ },
+ {
+  "n": 108,
+  "url": "https://kin-power.com/products/kg5000le-5kw-portable-diesel-generator/",
+  "title": "KG5000LE - Specifications",
+  "header": [
+   "| Generator | Frequency (Hz) | 50"
+  ],
+  "rows": [
+   "| Max. Power (kVA) | 5.5",
+   "| Rated Power (kVA) | 5",
+   "| DC Output | 12V/8.3A",
+   "| Rated Voltage (V) | 220",
+   "| Power Factor (cos φ) | 1",
+   "| Phase | Single-Phase",
+   "| Excitation System | Transistorized self-excitation Constant(AVR)",
+   "| Engine | Model | KG186F",
+   "| Type | single cylinder, 4-stroke, air-cooled, direct-injection",
+   "| Displacement (cc) | 418",
+   "| Rated Output (ps/rpm) | 9/3600",
+   "| Fuel Tank Capacity (L) | 12.5",
+   "| Lube Oil Capacity (L) | 1.65",
+   "| Net Weight (kg) | 106",
+   "| Model | KG5000LE"
+  ]
+ },
+ {
+  "n": 109,
+  "url": "https://kin-power.com/products/kg8000de-8kw-silent-diesel-generator-set/",
+  "title": "KG8000DE - Specifications",
+  "header": [
+   "| Generator | Frequency (Hz) | 50"
+  ],
+  "rows": [
+   "| Max. Power (kVA) | 8.5",
+   "| Rated Power (kVA) | 8",
+   "| DC Output | 12V/8.3A",
+   "| Rated Voltage (V) | 220",
+   "| Power Factor (cos φ) | 1",
+   "| Phase | Single-Phase",
+   "| Excitation System | Transistorized self-excitation Constant(AVR)",
+   "| Engine | Model | KG1100F",
+   "| Type | single-cylinder,4-stroke, air-cooled,direct-injection",
+   "| Displacement (cc) | 660",
+   "| Rated Output (ps/rpm) | 15/3600",
+   "| Fuel Tank Capacity (L) | 15",
+   "| Lube Oil Capacity (L) | 1.65",
+   "| Package | Dimensions (L×W×H, mm) | 1130*640*860",
+   "| Net Weight (kg) | 200",
+   "| Model | KG8000DE"
+  ]
+ },
+ {
+  "n": 110,
+  "url": "https://kin-power.com/products/kg9500sie-9-5kw-diesel-inverter-generator/",
+  "title": "KG9500SiE - Specifications",
+  "header": [
+   "| Diesel Inverter Generator — high-power SiE series | Max. Power | 9.5kW"
+  ],
+  "rows": [
+   "| Rated Power | 9.0kW",
+   "| Engine Model | KG1105F",
+   "| Max. Power Output (HP) | 17HP",
+   "| Displacement | 762cc",
+   "| Gross Weight | 138kg",
+   "| Oil Capacity | 3.8L",
+   "| Dimensions (L×W×H) | 950X700X890mm",
+   "| Rated Speed | 3600rpm",
+   "| Frequency | 50Hz / 60Hz",
+   "| Voltage | 110V / 220V / 230V / 380V / 400V",
+   "| DC Output | 12V / 8.3A",
+   "| Power Factor (cos φ) | 1",
+   "| Noise Level (at 7m) | 86dB",
+   "| Starting System | Electric Start",
+   "| Fuel Tank | 24L",
+   "| Model | KG9500SiE"
+  ]
+ },
+ {
+  "n": 111,
+  "url": "https://kin-power.com/products/kg8800lie-9-4kw-diesel-inverter-generator/",
+  "title": "KG8800LiE - Specifications",
+  "header": [
+   "| Diesel Inverter Generator — L series | Max. Power | 9.4kW"
+  ],
+  "rows": [
+   "| Rated Power | 8.8kW",
+   "| Engine Model | KG195F",
+   "| Max. Power Output (HP) | 13HP",
+   "| Displacement | 531cc",
+   "| Gross Weight | 115kg",
+   "| Oil Capacity | 1.65L",
+   "| Dimensions (L×W×H) | 820X600X790mm",
+   "| Rated Speed | 3600rpm",
+   "| Frequency | 50Hz / 60Hz",
+   "| Voltage | 110V / 220V / 230V / 380V / 400V",
+   "| DC Output | 12V / 8.3A",
+   "| Power Factor (cos φ) | 1 / 0.8",
+   "| Noise Level (at 7m) | 85dB",
+   "| Starting System | Electric Start",
+   "| Type | Single cylinder vertical, 4-stroke, air-cooled",
+   "| Fuel Tank | 12.5L",
+   "| Model | KG8800LiE"
+  ]
+ },
+ {
+  "n": 112,
+  "url": "https://kin-power.com/products/kg8500sie-8-5kw-diesel-inverter-generator/",
+  "title": "KG8500SiE - Specifications",
+  "header": [
+   "| Diesel Inverter Generator — high-power SiE series | Max. Power | 8.5kW"
+  ],
+  "rows": [
+   "| Rated Power | 8.0kW",
+   "| Engine Model | KG1100F",
+   "| Max. Power Output (HP) | 15HP",
+   "| Displacement | 660cc",
+   "| Gross Weight | 137kg",
+   "| Oil Capacity | 2.0L",
+   "| Rated Speed | 3600rpm",
+   "| Frequency | 50Hz / 60Hz",
+   "| Voltage | 110V / 220V / 230V / 380V / 400V",
+   "| DC Output | 12V / 8.3A",
+   "| Power Factor (cos φ) | 1",
+   "| Noise Level (at 7m) | 86dB",
+   "| Starting System | Electric Start",
+   "| Fuel Tank | 24L",
+   "| Model | KG8500SiE"
+  ]
+ },
+ {
+  "n": 113,
+  "url": "https://kin-power.com/products/kg7500sie-7-5kw-diesel-inverter-generator/",
+  "title": "KG7500SiE - Specifications",
+  "header": [
+   "| Diesel Inverter Generator — SiE series | Max. Power | 7.5kW"
+  ],
+  "rows": [
+   "| Rated Power | 7.0kW",
+   "| Engine Model | KG195F",
+   "| Max. Power Output (HP) | 13HP",
+   "| Displacement | 531cc",
+   "| Gross Weight | 115kg",
+   "| Dimensions (L×W×H) | 800X570X720mm",
+   "| Rated Speed | 3600rpm",
+   "| Frequency | 50Hz / 60Hz",
+   "| Voltage | 110V / 220V / 230V / 380V / 400V",
+   "| DC Output | 12V / 8.3A",
+   "| Power Factor (cos φ) | 1 / 0.8",
+   "| Noise Level (at 7m) | 85dB",
+   "| Starting System | Electric Start",
+   "| Type | Single cylinder vertical, 4-stroke, air-cooled",
+   "| Fuel Tank | 12.5L",
+   "| Oil Capacity | 2L",
+   "| Model | KG7500SiE"
+  ]
+ },
+ {
+  "n": 114,
+  "url": "https://kin-power.com/products/kg6500lie-7-5kw-diesel-inverter-generator/",
+  "title": "KG6500LiE - Specifications",
+  "header": [
+   "| Diesel Inverter Generator — L series | Max. Power | 7.5kW"
+  ],
+  "rows": [
+   "| Rated Power | 6.8kW",
+   "| Engine Model | KG188F",
+   "| Max. Power Output (HP) | 10HP",
+   "| Displacement | 438cc",
+   "| Gross Weight | 110kg",
+   "| Oil Capacity | 1.65L",
+   "| Dimensions (L×W×H) | 820X600X790mm",
+   "| Rated Speed | 3600rpm",
+   "| Frequency | 50Hz / 60Hz",
+   "| Voltage | 110V / 220V / 230V / 380V / 400V",
+   "| DC Output | 12V / 8.3A",
+   "| Power Factor (cos φ) | 1 / 0.8",
+   "| Noise Level (at 7m) | 85dB",
+   "| Starting System | Electric Start",
+   "| Type | Single cylinder vertical, 4-stroke, air-cooled",
+   "| Fuel Tank | 12.5L",
+   "| Model | KG6500LiE"
+  ]
+ },
+ {
+  "n": 115,
+  "url": "https://kin-power.com/products/kg7000laie-diesel-inverter-generator/",
+  "title": "KG7000LAiE - Specifications",
+  "header": [
+   "| Diesel Inverter Generator — LA series | Engine Model | KG195F"
+  ],
+  "rows": [
+   "| Max. Power Output (HP) | 13HP",
+   "| Displacement | 531cc",
+   "| Oil Capacity | 1.65L",
+   "| Gross Weight | 80kg",
+   "| Max. Power | 7.5kW",
+   "| Rated Power | 7.0kW",
+   "| Dimensions (L×W×H) | 700X535X630mm",
+   "| Rated Speed | 3600rpm",
+   "| Frequency | 50Hz / 60Hz",
+   "| Voltage | 110V / 220V / 230V / 380V / 400V",
+   "| DC Output | 12V / 8.3A",
+   "| Power Factor (cos φ) | 1 / 0.8",
+   "| Noise Level (at 7m) | 82dB",
+   "| Starting System | Electric Start",
+   "| Type | Single cylinder vertical, 4-stroke, air-cooled",
+   "| Fuel Tank | 12.5L",
+   "| Model | KG7000LAiE"
+  ]
+ },
+ {
+  "n": 116,
+  "url": "https://kin-power.com/products/kg6500sie-6kw-diesel-inverter-generator/",
+  "title": "KG6500SiE - Specifications",
+  "header": [
+   "| Diesel Inverter Generator — SiE series | Max. Power | 6.0kW"
+  ],
+  "rows": [
+   "| Rated Power | 5.5kW",
+   "| Engine Model | KG188F",
+   "| Max. Power Output (HP) | 10HP",
+   "| Displacement | 438cc",
+   "| Gross Weight | 110kg",
+   "| Dimensions (L×W×H) | 800X570X720mm",
+   "| Rated Speed | 3600rpm",
+   "| Frequency | 50Hz / 60Hz",
+   "| Voltage | 110V / 220V / 230V / 380V / 400V",
+   "| DC Output | 12V / 8.3A",
+   "| Power Factor (cos φ) | 1 / 0.8",
+   "| Noise Level (at 7m) | 85dB",
+   "| Starting System | Electric Start",
+   "| Type | Single cylinder vertical, 4-stroke, air-cooled",
+   "| Fuel Tank | 12.5L",
+   "| Oil Capacity | 2L",
+   "| Model | KG6500SiE"
+  ]
+ },
+ {
+  "n": 117,
+  "url": "https://kin-power.com/products/kg6000laie-6kw-diesel-inverter-generator/",
+  "title": "KG6000LAiE - Specifications",
+  "header": [
+   "| Diesel Inverter Generator — LA series | Engine Model | KG188F"
+  ],
+  "rows": [
+   "| Max. Power Output (HP) | 10HP",
+   "| Displacement | 438cc",
+   "| Oil Capacity | 1.65L",
+   "| Gross Weight | 75kg",
+   "| Max. Power | 6.0kW",
+   "| Rated Power | 5.5kW",
+   "| Dimensions (L×W×H) | 700X535X630mm",
+   "| Rated Speed | 3600rpm",
+   "| Frequency | 50Hz / 60Hz",
+   "| Voltage | 110V / 220V / 230V / 380V / 400V",
+   "| DC Output | 12V / 8.3A",
+   "| Power Factor (cos φ) | 1 / 0.8",
+   "| Noise Level (at 7m) | 82dB",
+   "| Starting System | Electric Start",
+   "| Type | Single cylinder vertical, 4-stroke, air-cooled",
+   "| Fuel Tank | 12.5L",
+   "| Model | KG6000LAiE"
+  ]
+ },
+ {
+  "n": 118,
+  "url": "https://kin-power.com/products/kg3800lie-4-3kw-diesel-inverter-generator/",
+  "title": "KG3800LiE - Specifications",
+  "header": [
+   "| Diesel Inverter Generator — L series | Max. Power | 4.3kW"
+  ],
+  "rows": [
+   "| Rated Power | 3.8kW",
+   "| Engine Model | KG178F",
+   "| Max. Power Output (HP) | 6HP",
+   "| Displacement | 296cc",
+   "| Gross Weight | 100kg",
+   "| Oil Capacity | 1.1L",
+   "| Dimensions (L×W×H) | 800X570X720mm",
+   "| Rated Speed | 3600rpm",
+   "| Frequency | 50Hz / 60Hz",
+   "| Voltage | 110V / 220V / 230V / 380V / 400V",
+   "| DC Output | 12V / 8.3A",
+   "| Power Factor (cos φ) | 1 / 0.8",
+   "| Noise Level (at 7m) | 85dB",
+   "| Starting System | Electric Start",
+   "| Type | Single cylinder vertical, 4-stroke, air-cooled",
+   "| Fuel Tank | 12.5L",
+   "| Model | KG3800LiE"
+  ]
+ },
+ {
+  "n": 119,
+  "url": "https://kin-power.com/products/kg3600sie-3-5kw-diesel-inverter-generator/",
+  "title": "KG3600SiE - Specifications",
+  "header": [
+   "| Diesel Inverter Generator — SiE series | Max. Power | 3.5kW"
+  ],
+  "rows": [
+   "| Rated Power | 3.0kW",
+   "| Engine Model | KG178F",
+   "| Max. Power Output (HP) | 6HP",
+   "| Displacement | 296cc",
+   "| Gross Weight | 100kg",
+   "| Dimensions (L×W×H) | 800X570X720mm",
+   "| Rated Speed | 3600rpm",
+   "| Frequency | 50Hz / 60Hz",
+   "| Voltage | 110V / 220V / 230V / 380V / 400V",
+   "| DC Output | 12V / 8.3A",
+   "| Power Factor (cos φ) | 1 / 0.8",
+   "| Noise Level (at 7m) | 85dB",
+   "| Starting System | Electric Start",
+   "| Type | Single cylinder vertical, 4-stroke, air-cooled",
+   "| Fuel Tank | 12.5L",
+   "| Oil Capacity | 2L",
+   "| Model | KG3600SiE"
+  ]
+ },
+ {
+  "n": 120,
+  "url": "https://kin-power.com/products/kg3600laie-3-5kw-diesel-inverter-generator/",
+  "title": "KG3600LAiE - Specifications",
+  "header": [
+   "| Diesel Inverter Generator — LA series | Engine Model | KG178F"
+  ],
+  "rows": [
+   "| Max. Power Output (HP) | 6HP",
+   "| Displacement | 296cc",
+   "| Oil Capacity | 1.1L",
+   "| Gross Weight | 60kg",
+   "| Max. Power | 3.5kW",
+   "| Rated Power | 3.0kW",
+   "| Dimensions (L×W×H) | 640X535X585mm",
+   "| Rated Speed | 3600rpm",
+   "| Frequency | 50Hz / 60Hz",
+   "| Voltage | 110V / 220V / 230V / 380V / 400V",
+   "| DC Output | 12V / 8.3A",
+   "| Power Factor (cos φ) | 1 / 0.8",
+   "| Noise Level (at 7m) | 82dB",
+   "| Starting System | Electric Start",
+   "| Type | Single cylinder vertical, 4-stroke, air-cooled",
+   "| Fuel Tank | 12.5L",
+   "| Model | KG3600LAiE"
+  ]
+ }
+]
