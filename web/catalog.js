@@ -4112,7 +4112,7 @@
     if (am) { keep(am.i); if (ab) keep(ab.i); o.alt = { model: am.v, brand: ab ? ab.v : "", specs: [] }; }
     if (cp) { keep(cp.i); o.ctl = { label: "Control Panel", value: cp.v }; }
     if (cb) { keep(cb.i); by[main].push({ key: "breaker", label: "Circuit Breaker Type", value: cb.v }); }
-    single("tank", "Fuel Tank Capacity", "litres (US gal)", "litres");
+    single("tank", "Fuel Tank Capacity", "litres (US gal)", "L");
     const ti = L.findIndex((l) => /^\| Engine Technical \| Data$|^Engine Technical Data$/.test(l)), pi = L.findIndex((l, i) => i > ti && /^(\| )?Engine Performance\b/.test(l));
     const word = (label) => { const i = L.findIndex((l, k) => k > ti && k < pi && new RegExp(`^\\| ${esc(label)} \\| [^|]+$`).test(l)); return i < 0 ? null : { i, v: cellsOf(L[i])[1] }; };
     if (ti >= 0 && pi > ti) {
