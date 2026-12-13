@@ -1,7 +1,6 @@
-# hoan-tat-3-pr (cập nhật 2026-12-13T20:45Z) — ĐANG LÀM (đo lại top 30 trên main cc555bce)
-- main tiến thêm 5 commit (#1645, #1628, #1653, #1654, #1651) trong lúc làm: cả ba PR gộp main lần 2 (xung đột suppliers/CLAUDE.md, gộp theo từ, giữ cả hai).
-- #1644 `data/keypower-soat-mat` đầu **c51e5867** (KP_SPEC_SKIP n1405 / n1476 / n1477 nén + test). Trên main 48e34e72: top 30 0 lượt đổi, MỞ LOẠI 0, LOẠI MỚI 0 (trước sửa 99 dòng mở loại). verify / quality / tab đạt, test 3.217/3.219, CI xanh ở 9b893edb. Đang đo lại trên cc555bce.
-- #1647 `data/keypower-o-0` đầu **dbfffbf5** = gộp #1644 c51e5867 (xung đột 1 dòng CLAUDE.md, giữ cả hai). Phần chênh với f49c3287: chỉ phần của #1644 + main.
-- #1620 `pdf-dot-1a/wintpower` đầu **c69d1d40** (gộp main + WT_GEOM_DROP 8 ô + test). spec-diff main ↔ nhánh: chỉ wintpower +123.
-- #1604 `pdf-edge/fg-wilson` đầu **608b25f8** (gộp main ×2; sửa: kích thước thập phân chỉ cho fg-wilson, vì westinpower n1001 của #1628 đổi). Đang đo top 30.
-- Báo cáo: nghiem-thu/hoan-tat-3-pr.md (sắp có).
+# hoan-tat-3-pr (cập nhật 2026-12-13T20:50Z) — ĐANG LÀM #1604 (đo top 30 trên main 36491f64)
+- #1644: điều phối đã merge (36491f64). SHA tôi để lại: c51e5867 (KP_SPEC_SKIP n1405 / n1476 / n1477 nén + test); đo top 30 trên main cc555bce: 0 lượt top đổi, MỞ LOẠI 0, LOẠI MỚI 0.
+- #1647: SHA cuối tôi đẩy **2c5b2252** (gộp #1644 bb34a609, không xung đột); PR nay 296741a6 do điều phối. Không đẩy thêm.
+- #1620: SHA cuối tôi đẩy **94862185** (= c69d1d40 WT_GEOM_DROP + gộp main dc5985ce không xung đột; verify / quality / tab 0, spec-diff chỉ wintpower +123, test wintpower 7/7). Đẩy TRƯỚC khi nhận tin dừng của điều phối. Không đẩy thêm.
+- #1604 `pdf-edge/fg-wilson` đầu **a28265d1** (gộp main 36491f64 sạch; sheet-datasheets giữ cả hai khối ở lần gộp trước). verify / quality / tab 0, spec-diff main ↔ nhánh chỉ fg-wilson (+178 / −8 đổi số bảng). Đang đo top 30.
+- BỊ CHẶN: send_message về phiên điều phối bị từ chối (elevated_session_untrusted_device); không lách, báo qua tệp này.
