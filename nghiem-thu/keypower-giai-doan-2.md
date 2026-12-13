@@ -1,4 +1,24 @@
-# Keypower OCR giai đoạn 2 — câu 5 XONG (13/12/2026 04:58Z), lượt 14 đang chạy
+# Keypower OCR giai đoạn 2 — XONG LƯỢT, CHỜ ĐIỀU PHỐI (13/12/2026 06:55Z)
+
+**Kết luận:** 19 lượt xong, hàng đợi hết (968 trang; còn 4 trang link PDF trả 404: p1130 p461 p1076 p373, không đọc được).
+**861 tờ đọc, 808 nhận.** Lượt 10–19: 440 đọc / 416 nhận, soát mắt 4439 ô (861 ô công suất) → **0 ô sai** (lượt 1–9 trước đó cũng 0 sai
+sau #1533). Dữ liệu ở `ocr-data/keypower/` nhánh `ocr/keypower-run` (đầu `1ad67869`); KHÔNG mở PR dữ liệu (theo brief, chờ điều phối).
+- PR: #1590 MERGE (nhãn `maxexhausttemperature`), #1603 MERGE (thử lại lỗi mạng), **#1610 chờ review** (`1a5d22aa`: numVote
+  engPrime / engStandby + `--revote` + ô NA/1500 + nhãn `coolingsystemdesign`, `enginewaterflowtoengine`; CI xanh, đã gộp main).
+- Câu chờ quyết:
+  6. Mẫu tờ Cummins (p64 p546 p543 p552 p69 …) không in hàng tỉ số nén mà `compr` là khoá core → lượt có ≥ 3 tờ mẫu này dừng. Đề
+     xuất: bỏ `compr` khỏi `gate.core` hoặc thêm mẫu vào `gate.shapes`.
+  7. (MỚI) Bỏ phiếu ô model cũng phân biệt hoa / thường: p127 lượt 19 "KP-V200P" / "KP-v200P" → mất tờ. Đề xuất đo như câu 5 trước khi sửa.
+  8. (MỚI) `coolAir` tờ in số KHÔNG đơn vị ("20", "17": p162 p994 p863 p151) không nhận (đúng luật, không đoán đơn vị); mất nhãn hàng vẫn
+     tính là ô có in → lượt 17 dừng sát ngưỡng. Đề xuất: giữ luật; nếu muốn, xem đơn vị ở nhãn hàng / tiêu đề trước khi đổi.
+  9. p99: tờ in PRP 236 > ESP 213 (kW/rpm động cơ) → bỏ cả hai (luật có sẵn); giữ hay không do điều phối quyết.
+- NỢ khung (cuối đợt, một lần, đổi khung → đo lại cả tờ + sinh lại mốc): nước động cơ, nhiệt độ khí xả (hai cách viết), tốc độ piston,
+  công suất đề nhiều máy đề, `Cooling system design` ở khối khác.
+- Việc 3: 101 trang sitemap không ghi Hz = 0 tổ máy; p1146 p1147 máy phát gas (không trong hàng đợi diesel).
+- Chờ xoá tay: nhánh `tmp/keypower-crops-*` (mọi lượt, gồm `-power-49068004559-1`), `ocr/keypower-powercrops` (proxy cấm xoá ref).
+- Chi tiết từng lượt: `keypower-giai-doan-2.tsv`.
+
+# (trước) câu 5 XONG (13/12/2026 04:58Z), lượt 14 đang chạy
 
 **Câu 5 (điều phối duyệt a + b, 04:40Z):** PR nháp **#1610** (`08a92d22`, từ main): `engPrime` / `engStandby` bỏ phiếu theo phần số
 (`numVote`, lưu "N/rpm (kW/rpm)"), `--revote`, ô "NA/1500" / "-/1500" không có số, `groups` 2 trường sinh lại từ 48 tờ mốc; 2998 test.
