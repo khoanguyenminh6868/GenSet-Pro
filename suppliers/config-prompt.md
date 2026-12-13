@@ -132,7 +132,9 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
    with `"from": "user"`, `quote` empty, and treat it exactly like one of the HSMT: a check in every configuration
    (`hsmtQuote` empty), counted in the ranking of step 2, searched for in step 4. When it names a make or model
    (engine, alternator, controller), a configuration that does not offer it has that check `not_met` and is not a
-   suggestion. When it contradicts the HSMT, follow it and say so in `notes`.
+   suggestion; this holds for an alternator model too (Khoa 2026-12-13: only an alternator model the HSMT names is
+   `unclear` for another model, one typed in "Yêu cầu khác" is `not_met`, and when both name one, "Yêu cầu khác" decides).
+   When it contradicts the HSMT, follow it and say so in `notes`.
 2. From catalog.md, find configurations (one engine + one alternator + a controller) that meet them, starting from
    "Ứng viên". A configuration with ANY `not_met` on a requirement that is not `option` is NOT a suggestion (Khoa
    2026-12-13: "cấu hình nào không đạt thì không được đưa vào danh sách gợi ý nữa"): after its own checks the code drops
@@ -323,7 +325,8 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
    not write `not_met` on the make / model check of an equivalent only for being another make (leave it `unclear`).
    An alternator model the HSMT names (code `alt_model`, e.g. "Model: TAL-A44-J"; Khoa 2026-12-13): a configuration with
    another alternator model is `unclear` on that check, with the note that the supplier must show it is equivalent, even
-   when the HSMT writes no "hoặc tương đương" (the code turns a `not_met` there into `unclear`). The alternator's figures
+   when the HSMT writes no "hoặc tương đương" (the code turns a `not_met` there into `unclear`). Not a model typed in "Yêu
+   cầu khác" (`from: "user"`): another model is `not_met` there, also when the HSMT names one too. The alternator's figures
    (power, insulation...) and a make / origin the HSMT asks of the alternator are checked as before.
    A supplier whose record says `brandLicensed: true` only CARRIES the brand (a company licensed to sell it, not the maker;
    Khoa 2026-11-13, e.g. GRV Power Products for Hyundai): its configuration is still the named make / model and ranks
