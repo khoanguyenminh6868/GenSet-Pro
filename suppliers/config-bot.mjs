@@ -1863,7 +1863,10 @@ export function hintsOf(text, extra = "", sizing = null) {
   const trait = ET.filterOf(t), oemBan = oemBanOf(oemText);
   const engineMakes = names(CAT.ENGINE_BRANDS);
   for (const m of [trait.engineMake, ...trait.unused.filter((u) => u.equivalent && u.at === "engine").map((u) => u.makeName)]) if (m && !engineMakes.includes(m)) engineMakes.push(m);
-  return { engineMakes, trait, altMakes: names(CAT.ALT_BRANDS), ctrlMakes: ctrl, ctrlModels: CAT.controllersIn(t).filter((c) => c.model).map((c) => CAT.keyOf(c.model)),
+  // Tỉ số nén ≥ / ≤ / khoảng cho bước chọn ứng viên (phương án đo, chờ điều phối quyết): yêu cầu code đọc của lượt (comprReqOfRun);
+  // số trơ giữ luật cũ (compr / comprExact).
+  const cq = comprReqOfRun(text, sizing).req;
+  return { ...(cq && cq.kind !== "exact" ? { comprReq: cq } : {}), engineMakes, trait, altMakes: names(CAT.ALT_BRANDS), ctrlMakes: ctrl, ctrlModels: CAT.controllersIn(t).filter((c) => c.model).map((c) => CAT.keyOf(c.model)),
     freq: freqOfHsmt(t), ...(freqSilentOf(t) ? { freqSilent: true } : {}), ...(oemBan ? { oemBan } : {}), phase: phaseOf(t), cylLayout: cylLayoutOf(t), fuel: fuelOfHsmt(technicalPart(text)).fuel, madeRule: partOriginOfHsmt(text), ...squashTokens(t), ...engineMins(t), ...comprOf(t), ...(sized ? { multiSize: true, ...sized.mins } : {}), ...(sized?.note ? { sizeNote: sized.note } : {}) };
 }
 // The engine minimums the HSMT states ("Dung tích xy lanh ≥ 11,05 L", "Tối thiểu 06 xi lanh"), one value each: a tender
@@ -3114,6 +3117,14 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
         const off = sdC ? null : comprOff([...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])], hints.compr);
         if (offStd) { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${offStd.join(" / ")} (bản chuẩn), HSMT ghi ${hints.compr}:1`); }
         if (off) { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${[...new Set(off.map((f) => String(f.value).trim()))].join(" / ")}, HSMT ghi ${hints.compr}:1`); }
+      }
+      // Tỉ số nén ≥ / > / ≤ / < / khoảng (phương án đo 13/12/2026, chờ điều phối quyết): cùng mức trừ 600 khi MỌI số nguồn ghi
+      // (bản chuẩn khi có, không thì fact của động cơ) ngoài yêu cầu (STD.comprVerdictOf "not_met", cùng hàm của bước chấm); số
+      // không đọc được, có số thoả, không nguồn → giữ.
+      if (hints.comprReq) {
+        const sdQ = sx?.compr && !COMPR_SAME.has(e.key) ? stdAll("compr").all.map(([, x]) => x) : null;
+        const xs = sdQ || [...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])].filter((f) => f.key === "compr").map((f) => comprFig(f.value));
+        if (STD.comprVerdictOf(xs, hints.comprReq) === "not_met") { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${[...new Set(xs)].join(" / ")}${sdQ ? " (bản chuẩn)" : ""}, HSMT yêu cầu ${comprReqText(hints.comprReq)}`); }
       }
       // NCC tự ghi nước sản xuất ngay trước mã động cơ ("India 4006-23TAG2A", kaihua n122; Khoa 21/11/2026): nước ngoài nhóm
       // HSMT đòi thì loại. Không ghi thì không suy ra. Đọc từ ô của CHÍNH dòng, không từ khoá: khoá có thể gộp về mã gốc.

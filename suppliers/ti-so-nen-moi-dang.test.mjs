@@ -2,7 +2,7 @@
 // là không đạt"). Luật: comprReqOf / comprReqOfRun / comprChecks (config-bot.mjs) + comprFit / comprVerdictOf (web/spec-std.js).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { comprLines, comprReqOf, comprReqOfRun, comprReqText, comprChecks, makerSheetChecks, sizesOf } from "./config-bot.mjs";
+import { comprLines, comprReqOf, comprReqOfRun, comprReqText, comprChecks, makerSheetChecks, sizesOf, hintsOf } from "./config-bot.mjs";
 const STD = globalThis.GenbidSpecStd; // config-bot.mjs nạp web/spec-std.js
 
 const reqOf = (t) => comprReqOf(comprLines(t));
@@ -107,6 +107,13 @@ test("comprChecks: giữ check tờ hãng / luật khác / biến thể; lũy đ
   // Tờ hãng chấm yêu cầu code tự thêm như yêu cầu của agent.
   const ms = makerSheetChecks(cfg([AI("unclear")]), [{ ...reqs[0], byCode: true, comprAuto: true }], { engine: [F("16:1", "maker", true, 1001), F("17.5:1", "ncc")] }).checks[0];
   assert.deepEqual([ms.status, ms.rule], ["not_met", "to-hang"]);
+});
+
+test("hintsOf: comprReq chỉ cho ≥ / ≤ / khoảng (phương án bước chọn ứng viên); số trơ giữ compr / comprExact", () => {
+  assert.deepEqual([hintsOf("Tỷ số nén: ≥ 17:1").comprReq?.kind, hintsOf("Tỷ số nén: ≥ 17:1").comprReq?.lo], ["min", 17]);
+  assert.equal(hintsOf("Tỉ số nén | 14 : 01").comprReq, undefined);
+  assert.equal(hintsOf("Tỉ số nén | 14 : 01").comprExact, true);
+  assert.equal(hintsOf("Không nói gì").comprReq, undefined);
 });
 
 test("comprReqOfRun: gói nhiều cỡ chỉ lấy dòng gắn được với đúng cỡ", () => {
