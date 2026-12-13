@@ -63,7 +63,7 @@ const {
   ARCHIVE_LIMITS, archiveOrder, unreadList, ocrFailNote, unrarList, tarList, archiveRefusal, unrarFail, tarFail, isNulFile, pdfNeedsOcr, batchRows,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk, translationParts, syncTodo, hsmtTextId, newTextSet,
   reqFillTargets, histPickConfig, histFileSrc, histConfigKeep, killTreeOf, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, REQ_ROUND_MS, REQ_SCAN_FIND, reqStopWhy, reqSlowMark, reqRunStoppable, reqReadEach, histArchivePick, yieldPending, investorRoundClean, noticeReqText, histFromFeed, histKeepFuller, histRoundDoc, histReadFromDocs, reqFailTally,
-  INVESTOR_LIST_URL, INVESTOR_STOP_HOURS, investorMarkKey, investorMarkOf, investorMarksOnly, investorStep, investorLookupComplete, investorIsIndividual, investorKindUnknown, investorId, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
+  INVESTOR_LIST_URL, INVESTOR_STOP_HOURS, investorMarkKey, investorMarkOf, investorMarksOnly, investorStep, investorLookupComplete, investorIsIndividual, investorKindUnknown, investorKindsLoaded, investorId, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
 } = require("./sync-pure.js");
 
 // ---------- web (Vercel) ----------
@@ -218,6 +218,9 @@ async function search(page, text, openOnly) {
   await box.fill(text);
   if ((await page.locator("#is_not_publish_tbmt").isChecked()) !== openOnly) await page.locator('label[for="is_not_publish_tbmt"]', { hasText: "chưa đóng thầu" }).click();
   const resp = page.waitForResponse((r) => r.url().includes("/smart/search"), { timeout: 60000 });
+  // Thao tác ngay sau ném lỗi thì không ai còn `await` lệnh chờ này: nó hết giờ sau đó là "unhandled rejection", sập cả tiến trình và để lại
+  // trình duyệt mồ côi (13/12/2026). Nhánh .catch chỉ chặn việc đó; `await resp` vẫn ném lỗi như cũ. Mọi lệnh chờ tạo trước thao tác đều phải có.
+  resp.catch(() => {});
   await page.locator("button", { hasText: "Tìm kiếm" }).last().click();
   try { await resp; } catch {
     if (await challenged(page)) throw new Captcha("muasamcong yêu cầu xác minh");
@@ -244,6 +247,7 @@ async function searchTerm(page, known, term) {
   let info = await pageInfo(page);
   if (info && info.total > 10) {
     const resp = page.waitForResponse((r) => r.url().includes("/smart/search"));
+    resp.catch(() => {}); // như search()
     await page.locator("select").filter({ has: page.locator('option[value="50"]') }).first().selectOption("50");
     await resp; await page.waitForTimeout(1200);
     info = await pageInfo(page);
@@ -255,6 +259,7 @@ async function searchTerm(page, known, term) {
     all.count += r.count; all.present.push(...r.present); all.changed.push(...r.changed);
     if (!info || info.last || n >= info.pages) break;
     const resp = page.waitForResponse((x) => x.url().includes("/smart/search"));
+    resp.catch(() => {}); // như search()
     await page.locator(".el-pagination .btn-next").first().click();
     await resp; await page.waitForTimeout(1200);
     info = await pageInfo(page);
@@ -310,6 +315,7 @@ async function readNotice(ctx, page, t, chapters = /^Chương\s+(II|III|V|VII)\b
     try {
       // The viewer this page opens (not any new tab: specs reads two tenders at once in two tabs).
       const pop = page.waitForEvent("popup", { timeout: 15000 });
+      pop.catch(() => {}); // như search()
       await page.locator("#file-tender-invitation span.mr-3").nth(r.i).click();
       viewer = await pop;
       let text = "", last = -1;
@@ -757,6 +763,7 @@ async function histList(page, state, maxPages) {
     await search(page, "máy phát điện", false);
     if (last && last.totalElements > 10) {
       const resp = page.waitForResponse((r) => r.url().includes("/smart/search"));
+      resp.catch(() => {}); // như search()
       await page.locator("select").filter({ has: page.locator('option[value="50"]') }).first().selectOption("50");
       await resp; await page.waitForTimeout(1200);
     }
@@ -772,6 +779,7 @@ async function histList(page, state, maxPages) {
         break;
       }
       const resp = page.waitForResponse((x) => x.url().includes("/smart/search"), { timeout: 60000 });
+      resp.catch(() => {}); // như search()
       await page.locator(".el-pagination .btn-next").first().click();
       try { await resp; } catch { if (await challenged(page)) throw new Captcha("muasamcong yêu cầu xác minh"); throw new Error("muasamcong không trả trang kết quả tiếp theo"); }
       await page.waitForTimeout(1200 + Math.random() * 800);
@@ -2668,6 +2676,7 @@ async function investorOne(page, seen, code) {
   if (await challenged(page)) throw new SiteStop("muasamcong yêu cầu xác minh");
   const box = page.locator('input[placeholder="Nhập từ khóa tìm kiếm"]:visible').first();
   const list = page.waitForResponse((r) => /tenderer\/um\/lookup-orgInfo/.test(r.url()) && String(r.request().postData() || "").includes(code), { timeout: 45000 });
+  list.catch(() => {}); // như search()
   await box.fill(code);
   await box.press("Enter");
   const found = (await (await list).json())?.ebidOrgInfos, rows = Array.isArray(found?.content) ? found.content : [];
@@ -2678,6 +2687,7 @@ async function investorOne(page, seen, code) {
   await page.waitForTimeout(1200);
   // Thẻ kết quả: dòng mã "vn<mã>" (h4) + tên đơn vị (h2, bấm được) → trang chi tiết "detail-cdt".
   const detail = page.waitForResponse((r) => /tenderer\/um\/org\/get-detail-info/.test(r.url()), { timeout: 45000 });
+  detail.catch(() => {}); // như search()
   const card = page.locator("h4", { hasText: new RegExp(`^\\s*vn${code.replace(/[^A-Za-z0-9-]/g, "")}\\s*$`, "i") }).first();
   const title = card.locator("xpath=following::h2[1]");
   await ((await title.count()) ? title : page.locator("h2:visible").filter({ hasText: row.orgFullname || code }).first()).click({ timeout: 30000 });
@@ -2688,7 +2698,11 @@ async function investorOne(page, seen, code) {
   const pick = (re) => seen.filter((s) => re.test(s.url)).flatMap((s) => (Array.isArray(s.body) ? s.body : []));
   const types = pick(/get-business-type-list/);
   if (investorIsIndividual({ detail: info, row, types })) return { individual: true }; // không ghi gì về cá nhân
-  if (investorKindUnknown({ detail: info, row })) return { individual: true, unknown: true }; // chưa rõ đơn vị hay cá nhân: không lưu
+  if (investorKindUnknown({ detail: info, row, types })) {
+    // Chưa rõ đơn vị hay cá nhân: không lưu. Danh mục loại hình không tải được mà trang có ghi loại hình: lỗi tạm, thử lại sau, không bỏ hẳn mã.
+    if (!investorKindsLoaded(types) && (info?.businessType || row?.businessType)) throw new Error("không tải được danh mục loại hình");
+    return { individual: true, unknown: true };
+  }
   const d = investorDoc({ code, detail: info, row, url: page.url(), at: now(),
     areas: pick(/get-area-by-code/), agencies: pick(/categories-by-cat-type/), types });
   if (!d) throw new Error("trang chi tiết không phải của mã này");
@@ -2761,6 +2775,8 @@ async function runInvestors() {
           if (streak >= 3) { lines.push("3 mã lỗi liên tiếp, dừng lượt"); break; }
         }
         if (!dry && rows.length >= 20) await post(rows.splice(0));
+        // Dấu ghi dần mỗi 10 mã: lượt chết giữa chừng thì lượt sau không tra lại mã đã biết. Giữ nguyên khoá; lỗi ghi thì lần sau / cuối lượt ghi lại.
+        if (!dry && !sample && i % 10 === 9) await post([{ coll: "investorround", id: "current", data: { ...round, host, tried, skipped } }], { retry: 1 }).catch((e) => log(`  Chưa ghi được dấu giữa lượt: ${e.message.split("\n")[0]}`));
         await page.waitForTimeout(INVESTOR_GAP_MS);
       }
     } finally { await ctx.close().catch(() => {}); }
