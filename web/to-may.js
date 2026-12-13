@@ -83,11 +83,14 @@
   // items: [[bản ghi, use, fromGensets, tên tổ máy, id dòng, khoá model]] của mọi use có tên tổ máy (tính id / khoá MỘT lần).
   // → cfgOf(item) = { key (khoá cấu hình trong NCC), eng (khoá động cơ, "" = không có), split (model có > 1 cấu hình), n (số cấu hình) }
   // (Một lượt tra Map mỗi use: tab dựng danh sách trên luồng trang, máy chậm.)
+  // Tờ PDF của dòng web ghi hai mã động cơ (PDF câu 8 (d), catalog.js sheetConfigs): use mang `cfgRow` = dòng web đó → lấy động cơ
+  // của dòng web, tờ vào đúng cấu hình của dòng (không thành cấu hình riêng). BẢN SAO ở spec-standard.mjs.
+  const cfgRowId = (it) => (it[1].cfgRow ? rowIdOf({ supplierId: it[1].supplierId, ...it[1].cfgRow }, it[1].cfgRow.name) : it[4]);
   function configsOf(items) {
     const rowEng = new Map(), byModel = new Map();
     for (const it of items) if (it[1].kind === "engine") { const s = rowEng.get(it[4]); if (!s) rowEng.set(it[4], [it[0].key]); else if (!s.includes(it[0].key)) s.push(it[0].key); }
     for (const it of items) {
-      const s = rowEng.get(it[4]), mk = `${it[1].supplierId}|${it[5]}`;
+      const s = rowEng.get(cfgRowId(it)), mk = `${it[1].supplierId}|${it[5]}`;
       const eng = !s ? "" : s.length === 1 ? s[0] : s.slice().sort().join("+");
       let m = byModel.get(mk);
       if (!m) byModel.set(mk, (m = { engs: new Set(), none: false }));
