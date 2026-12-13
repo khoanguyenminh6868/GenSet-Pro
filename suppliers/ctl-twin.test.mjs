@@ -7,7 +7,12 @@ import fs from "node:fs";
 import * as CB from "./config-bot.mjs";
 
 const rec = (id) => JSON.parse(fs.readFileSync(new URL(`./cn/${id}.json`, import.meta.url), "utf8"));
-const suppliers = ["agg-fuzhou", "voltgent", "deep-sea-electronics"].map(rec);
+// ten-bdk-dung-may (Khoa 13/12/2026): NCC chỉ "chào" bộ điều khiển ghi trên dòng / trang của ĐÚNG máy. voltgent thật ghi DSE7420
+// ở dòng Perkins P900-1 [101] (máy khác) nên không còn là bên chào cho 6M31G825/5 (test cuối tệp). Các test bản sao dưới dùng bản
+// thử: dòng VB825-5 của chính động cơ này ghi thêm DSE7420.
+const VB = "| VB825-5 | 825 | 660 | 750 | 600 | Baudouin | 6M31G825/5 | [EN] [RU] [ES] [PT]";
+const voltHere = () => { const v = structuredClone(rec("voltgent")); for (const t of v.specTables) t.rows = t.rows.map((l) => (l === VB ? `${VB} | DSE7420` : l)); return v; };
+const suppliers = [rec("agg-fuzhou"), voltHere(), rec("deep-sea-electronics")];
 const LINE = "| B825E5 | 825/660 | 750/600 | 6M31G825/5";
 const hsmtText = "Bộ điều khiển máy phát có chức năng tự động khởi động khi mất điện lưới (AMF). Truyền thông: RS485, Ethernet.";
 const base = () => ({
@@ -85,7 +90,10 @@ test("chiều ngược: NCC của cấu hình chào bộ thấp nhất, dòng gh
   const x = CB.check(b, { hsmtText, suppliers: list, readWeb: () => null, sized: false });
   CB.rankConfigs(x.result);
   const t = x.result.configs.find((c) => c.ctlTwin);
-  assert.equal(t.controller.model, "DSE7320");
+  // ten-bdk-dung-may (Khoa 13/12/2026 quyết 1): bản sao cũng mang tên có tài liệu chứng minh, chữ NCC ghi ở `asked` (trước: "DSE7320").
+  assert.equal(t.controller.model, "DSE7320 MKII");
+  assert.equal(t.controller.asked.model, "DSE7320");
+  assert.equal(t.controller.asked.gen, true);
   assert.equal(t.controller.fromMaker, undefined);
   assert.equal(t.controller.unverified, undefined);
   assert.deepEqual(x.problems.filter((p) => /model DSE7320/.test(p)), []);
@@ -169,4 +177,15 @@ test("cặp hai bản là một chỗ của trần mỗi hãng", () => {
   const b = base();
   b.configs[0].engine.make = "Volvo Penta"; // trần 1 cấu hình mỗi hãng
   assert.equal(run(b).configs.length, 2);
+});
+
+// ten-bdk-dung-may (Khoa 13/12/2026 quyết 2): voltgent thật ghi DSE7420 ở dòng P900-1 (Perkins 4006-23TAG3A), không ở dòng
+// VB825-5 của 6M31G825/5 → câu về máy khác: không sinh bản "NCC chào", không ghi voltgent là bên chào.
+test("ten-bdk-dung-may: bộ NCC ghi ở dòng máy khác không sinh bản NCC chào", () => {
+  const real = ["agg-fuzhou", "voltgent", "deep-sea-electronics"].map(rec);
+  const o = CB.check(base(), { hsmtText, suppliers: real, readWeb: () => null, sized: false });
+  CB.rankConfigs(o.result);
+  assert.equal(o.result.configs.filter((c) => c.ctlTwin).length, 0);
+  assert.equal(o.result.configs[0].controller.offeredMain, undefined);
+  assert.equal(o.result.configs[0].controller.offerNote, undefined);
 });

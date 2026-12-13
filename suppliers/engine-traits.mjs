@@ -123,7 +123,13 @@ export function filterOf(text, traits = load().traits) {
   const eng = hits.filter((h) => h.group === "engine" && h.at === "engine" && !h.equivalent && !h.negated);
   const makes = [...new Set(eng.map((h) => h.makeName))];
   const ctl = [];
-  for (const h of hits.filter((x) => x.group === "controller" && !x.negated)) if (!ctl.some((c) => c.term === h.term)) ctl.push({ term: h.term, makeName: h.makeName, line: h.line });
+  // `equivalent` (bo-khong-dat, Khoa 13/12/2026: "hoặc tương đương" thì hãng khác không phải không đạt): một dòng nào của term có
+  // "tương đương" là đủ (hai dòng nói khác nhau thì không kết luận "không đạt").
+  for (const h of hits.filter((x) => x.group === "controller" && !x.negated)) {
+    const had = ctl.find((c) => c.term === h.term);
+    if (!had) ctl.push({ term: h.term, makeName: h.makeName, line: h.line, ...(h.equivalent ? { equivalent: true } : {}) });
+    else if (h.equivalent) had.equivalent = true;
+  }
   return {
     engineMake: makes.length === 1 ? makes[0] : null,
     engineTerms: eng.filter((h) => makes.length === 1).map((h) => ({ term: h.term, line: h.line })),

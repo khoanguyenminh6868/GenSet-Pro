@@ -27,7 +27,7 @@
    "rank": 1,
    "engine": "Cummins QSZ13-G3",
    "alternator": "Stamford HCI544C",
-   "controller": "Deep Sea DSE6120",
+   "controller": "Deep Sea DSE6120 MKIII",
    "named": "equivalent",
    "suppliers": [
     "uleengen:103",
@@ -50,7 +50,7 @@
    "rank": 2,
    "engine": "QSZ13-G3",
    "alternator": "BW-354D",
-   "controller": "Deep Sea DSE6120",
+   "controller": "Deep Sea DSE6120 MKIII",
    "named": "equivalent",
    "suppliers": [
     "bobig-power:111",

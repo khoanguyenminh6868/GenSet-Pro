@@ -112,9 +112,13 @@ test("the code ranks engine and controller before the alternator, and counts mis
       { rank: 4, checks: [ck("E", "engine", "met"), ck("A", "alternator", "met"), ck("K", "controller", "unclear"), ck("T", "genset", "not_met", "option")], suppliers: [{ supplierId: "w" }] },
     ],
   };
+  // bo-khong-dat: cấu hình không BĐK giờ bị bỏ (NO_CONTROLLER) → cho mọi cấu hình một BĐK để chỉ đo thứ tự.
+  for (const c of r.configs) c.controller = { model: "DSE7320" };
   rankConfigs(r);
-  assert.deepEqual(r.configs.map((c) => c.suppliers[0].supplierId), ["w", "z", "y", "x"]);
-  assert.deepEqual(r.configs.map((c) => c.rank), [1, 2, 3, 4]);
+  // bo-khong-dat (Khoa 13/12/2026): x (not_met động cơ) và y (not_met đầu phát) bị bỏ; not_met chỉ ở option (w) giữ.
+  assert.deepEqual(r.configs.map((c) => c.suppliers[0].supplierId), ["w", "z"]);
+  assert.deepEqual(r.configs.map((c) => c.rank), [1, 2]);
+  assert.equal(r.dropped.length, 2);
   assert.deepEqual(scoreOf({ checks: [], suppliers: [] }, r.requirements), [0, 0, 1, 2, 1, 0, 1]);
 });
 
@@ -128,8 +132,11 @@ test("the engine and the controller weigh more than the alternator and the gense
     { rank: 3, checks: all({ E: "unclear" }), suppliers: [{ supplierId: "engine-unclear" }] },
     { rank: 4, checks: all({ G: "unclear", A: "unclear" }), suppliers: [{ supplierId: "genset-alt-unclear" }] },
   ] };
+  for (const c of r.configs) c.controller = { model: "DSE7320" };
   rankConfigs(r);
-  assert.deepEqual(r.configs.map((c) => c.suppliers[0].supplierId), ["genset-alt-unclear", "engine-unclear", "genset-alt-bad", "ctl-bad"]);
+  // Hai cấu hình có not_met bị bỏ (bo-khong-dat); thứ tự chưa rõ: động cơ / BĐK nặng hơn đầu phát / tổ máy.
+  assert.deepEqual(r.configs.map((c) => c.suppliers[0].supplierId), ["genset-alt-unclear", "engine-unclear"]);
+  assert.equal(r.dropped.length, 2);
 });
 
 test("suppliers offering both the engine and the controller come first, then the genset row's own, then the alternator", () => {
@@ -215,7 +222,7 @@ test("configurations meeting the HSMT alike: the one with an engine of a Chinese
     { rank: 3, engine: { model: "YC6MK350L-D20", make: "Yuchai" }, checks: [{ ...met[0], status: "not_met" }], suppliers: [{ supplierId: "yuchai" }] },
   ] };
   rankConfigs(r);
-  assert.deepEqual(r.configs.map((c) => c.suppliers[0].supplierId), ["weichai", "cummins", "yuchai"]);
+  assert.deepEqual(r.configs.map((c) => c.suppliers[0].supplierId), ["weichai", "cummins"]);
 });
 
 test("candidate rows: two makes of one maker both count as the make the HSMT names; sources that disagree give no make (Khoa 16/11)", () => {
@@ -407,8 +414,16 @@ test("a main controller from its maker's datasheet (src.kind maker): no source p
   const { problems, result } = run(r), c = result.configs[0];
   assert.deepEqual(problems, []);
   assert.equal(c.controller.fromMaker, true);
-  // NCC "b" of this engine lists DSE7320, the same controller without its generation (IB2600603983 11:44Z).
-  assert.equal(c.controller.label, "Theo tài liệu hãng; NCC b chào DSE7320 (hồ sơ không ghi đời MKII, cần hỏi)");
+  // NCC "b" of this engine lists DSE7320, the same controller without its generation (IB2600603983 11:44Z). ten-bdk-dung-may
+  // (Khoa 13/12/2026; before: "Theo tài liệu hãng; NCC b chào DSE7320 …"): b's line is on its controller page [3001], not on
+  // the row / page of this machine → no offer, "NCC b có dùng DSE7320, chưa rõ cho máy này, cần hỏi".
+  assert.equal(c.controller.label, "Bộ điều khiển chọn theo tài liệu hãng, NCC chưa chào");
+  assert.equal(c.controller.offeredMain, undefined);
+  assert.equal(c.controller.usedBy.label, "NCC b có dùng DSE7320, chưa rõ cho máy này, cần hỏi");
+  // The table of b's row says it for the whole range ("Controller DSE7320" in its header): b offers it for this machine.
+  const sups3 = [...sups, dse].map((s) => (s.id === "b" ? { ...s, specTables: [{ ...s.specTables[0], header: ["| Model | Prime kVA | Prime kW | Engine | Alternator | Controller DSE7320 |"] }] } : s));
+  const r3 = check(JSON.parse(JSON.stringify(r)), { hsmtText: hsmt, suppliers: sups3, readWeb: () => null, origin: "all" }).result.configs[0];
+  assert.equal(r3.controller.label, "Theo tài liệu hãng; NCC b chào DSE7320 (hồ sơ không ghi đời MKII, cần hỏi)");
   assert.equal(c.checks.find((x) => /AMF/.test(x.item)).status, "met", JSON.stringify(c.checks.map((x) => [x.item, x.status])));
   const o = c.checks.find((x) => x.item === "Xuất xứ bộ điều khiển");
   assert.equal(o.status, "confirm");
@@ -442,24 +457,27 @@ test("SmartGen: a series written HGM6110N/6120N...,'models: text' lines and wrap
 });
 
 // Khoa, 2026-11-02: a configuration with no controller is "not met" on the controller.
-test("a configuration without a controller is not met on the controller, and ranks below one that has one", () => {
+test("a configuration without a controller is not met on the controller, and (bo-khong-dat 13/12/2026) is dropped", () => {
   const ck = (item, part, status) => ({ item, part, status, level: "core" });
   const reqs = [{ item: "E", part: "engine", level: "core" }, { item: "K", part: "controller", level: "core" }, { item: "G", part: "genset", level: "core" }];
-  const r = { requirements: reqs, configs: [
-    { rank: 1, engine: { model: "X" }, checks: [ck("E", "engine", "met"), ck("K", "controller", "unclear"), ck("G", "genset", "met")], suppliers: [{ supplierId: "none" }] },
-    { rank: 2, engine: { model: "Y" }, controller: { model: "DSE7320" }, checks: [ck("E", "engine", "met"), ck("K", "controller", "met"), ck("G", "genset", "not_met")], suppliers: [{ supplierId: "with" }] },
+  const none = { rank: 1, engine: { model: "X" }, checks: [ck("E", "engine", "met"), ck("K", "controller", "unclear"), ck("G", "genset", "met")], suppliers: [{ supplierId: "none" }] };
+  const r = { requirements: reqs, configs: [none,
+    { rank: 2, engine: { model: "Y" }, controller: { model: "DSE7320" }, checks: [ck("E", "engine", "met"), ck("K", "controller", "met"), ck("G", "genset", "unclear")], suppliers: [{ supplierId: "with" }] },
   ] };
   rankConfigs(r);
-  assert.deepEqual(r.configs.map((c) => c.suppliers[0].supplierId), ["with", "none"]);
-  const x = r.configs[1].checks.find((c) => c.item === NO_CONTROLLER);
+  assert.deepEqual(r.configs.map((c) => c.suppliers[0].supplierId), ["with"]);
+  const x = none.checks.find((c) => c.item === NO_CONTROLLER);
   assert.deepEqual([x.status, x.part, x.byCode], ["not_met", "controller", true]);
+  assert.equal(r.dropped[0].fails[0].item, NO_CONTROLLER);
   assert.ok(!r.configs[0].checks.some((c) => c.item === NO_CONTROLLER));
   // Ranking again adds it once; a controller added later takes it away; no controller requirement, no check.
-  rankConfigs(r);
-  assert.equal(r.configs[1].checks.filter((c) => c.item === NO_CONTROLLER).length, 1);
-  r.configs[1].controller = { model: "HGM6120N" };
-  rankConfigs(r);
-  assert.ok(!r.configs.some((c) => c.checks.some((x) => x.item === NO_CONTROLLER)));
+  rankConfigs({ requirements: reqs, configs: [none] });
+  assert.equal(none.checks.filter((c) => c.item === NO_CONTROLLER).length, 1);
+  none.controller = { model: "HGM6120N" };
+  const r1 = { requirements: reqs, configs: [none] };
+  rankConfigs(r1);
+  assert.equal(r1.configs.length, 1);
+  assert.ok(!none.checks.some((x) => x.item === NO_CONTROLLER));
   const r2 = { requirements: [reqs[0]], configs: [{ rank: 1, checks: [], suppliers: [] }] };
   rankConfigs(r2);
   assert.deepEqual(r2.configs[0].checks, []);
@@ -970,7 +988,7 @@ test("won goods break a tie between configurations the checks rank alike, and ne
   attachWon(r, docs, { kva: 500, investorName: "CĐT", self: "X" });
   assert.deepEqual(r.configs.map((c) => c.won?.score || 0), [0, 5, 5]);
   rankConfigs(r);
-  assert.deepEqual(r.configs.map((c) => c.suppliers[0].supplierId), ["won", "no-won", "won-bad"]);
+  assert.deepEqual(r.configs.map((c) => c.suppliers[0].supplierId), ["won", "no-won"]);
   // The tender's own result is not evidence for itself; counts left by an earlier run go.
   attachWon(r, docs, { kva: 500, self: "A" });
   assert.ok(r.configs.every((c) => !c.won));

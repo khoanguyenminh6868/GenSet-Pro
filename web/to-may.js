@@ -106,10 +106,57 @@
   // Bộ điều khiển của tổ máy (cot-bo-dieu-khien, Khoa 13/12/2026): ô "controller" của dòng nguồn, đúng nguồn của trường controller_model
   // trong bản chuẩn (chi tiết). text = chữ nguồn (hiện ở cột); tags = tên để lọc: "<hãng> <model>" theo controllersIn của catalog.js,
   // mã chưa biết hãng giữ chữ nguồn ("RUIFEN6120"), ô ghi nhiều bộ điều khiển có nhiều tên.
+  // Đuôi đời / hậu tố viết CÁCH hoặc trong ngoặc ngay sau chữ model controllersIn nhận ("Deepsea 6120 MKII", "HGM 6120 U",
+  // "DSE7320 (MK2)", "HGM6110 CAN"; soát #1631 lỗi 2): controllersIn (dùng chung với ô lọc, không đổi) bỏ phần đó, nên chi tiết từng lấy
+  // doc của đời KHÁC và nói "không ghi đời". Ở đây đọc đuôi đó để chi tiết chỉ nhận doc của đúng model + đuôi (ctlPick). Trong ngoặc chỉ
+  // nhận dạng MK ("(AMF + ATS)" là chức năng); viết cách là 1–3 chữ HOA trọn từ ("Control System" không phải đuôi).
+  const SUFFIX_RE = [/^\s*\(\s*(MK\s?(?:III|II|I|[1-3]))\s*\)/i, /^\s+(MK\s?(?:III|II|I|[1-3]))(?![A-Za-z0-9])/i, /^\s+([A-Z]{1,3})(?![A-Za-z0-9.])/];
+  const suffixAfter = (text, at) => { const rest = text.slice(at); for (const re of SUFFIX_RE) { const m = rest.match(re); if (m) return m[1].replace(/\s+/g, "").toUpperCase(); } return null; };
+  // Phần của ô ghi nhiều bộ ("DSE7320 / EMCP4.4") mà controllersIn không nhận ra gì nhưng có dạng mã (chữ + số): vẫn là MỘT bộ của ô
+  // (soát #1631 lỗi 1: "một trong hai", không giấu bộ thứ hai). Tách theo "/", "+", "," ngoài ngoặc; phần trong ngoặc bỏ.
+  const segsOf = (text) => String(text).replace(/\([^()]*\)/g, " ").split(/[\/+,]|\s(?:or|hoặc)\s/i).map((x) => x.trim()).filter(Boolean);
   function ctlOf(text) {
-    const found = root.GenbidCatalog?.controllersIn ? root.GenbidCatalog.controllersIn(`controller ${text}`) : [];
+    const C = root.GenbidCatalog;
+    const found = C?.controllersIn ? C.controllersIn(`controller ${text}`) : [];
     const tags = found.length === 1 && !found[0].model ? [] : found.map((c) => (c.model ? `${c.brand} ${c.model}` : c.brand));
-    return { text, tags: tags.length ? [...new Set(tags)] : [text] };
+    // models: các model controllersIn nhận ra trong ô (chi tiết tìm doc bản chuẩn theo khoá danh mục `key`; `suffix` = đuôi viết cách,
+    // `key` khi đó là khoá model + đuôi, `base` là khoá không đuôi); brands: hãng ghi mà không có model (Mebay 6120); unknown: phần
+    // ô không nhận ra mà có dạng mã ("EMCP4.4"). Ô hai bộ ("HGM6110/DSE7320") có hai mục: một trong hai, theo nguồn.
+    const keyOf = C?.keyOf || ((s) => String(s));
+    const src = `controller ${text}`, models = [], brands = [], used = new Set();
+    for (const c of found) {
+      if (!c.model) { if (!brands.includes(c.brand)) brands.push(c.brand); continue; }
+      // controllersIn trả theo thứ tự hãng, nên tìm chữ model từ đầu ô (cùng chữ xuất hiện hai lần thì lấy lần sau lần đã dùng).
+      let at = c.text ? src.indexOf(c.text) : -1;
+      while (at >= 0 && used.has(at)) at = src.indexOf(c.text, at + 1);
+      if (at >= 0) used.add(at);
+      const suffix = at >= 0 ? suffixAfter(src, at + c.text.length) : null;
+      const base = keyOf(c.model), key = suffix ? keyOf(`${c.model}${suffix}`) : base;
+      if (!models.some((m) => m.key === key)) models.push({ brand: c.brand, model: c.model, key, ...(suffix ? { suffix, base } : {}), at: at < 0 ? 1e9 : at });
+    }
+    // Thứ tự như ô nguồn ghi ("HGM6110/DSE7320": HGM6110 trước), không theo thứ tự hãng của CONTROLLERS.
+    models.sort((a, b) => a.at - b.at);
+    for (const m of models) delete m.at;
+    const unknown = found.length ? segsOf(text).filter((x) => /[A-Za-z]/.test(x) && /\d/.test(x) && !(C?.controllersIn ? C.controllersIn(`controller ${x}`) : []).length) : [];
+    return { text, tags: tags.length ? [...new Set(tags)] : [text], models, brands, unknown };
+  }
+  // Doc bản chuẩn cho một model của ô (to-may-bdk; trang tải `cands` rồi gọi lại với `has` = doc có số):
+  //   có đuôi nguồn ghi → CHỈ doc đúng model + đuôi (cách viết MK2 = MKII), không lấy đời / biến thể khác;
+  //   không đuôi → GenbidSpecStd.ctlDocsOf (đúng khoá có số, rồi các đời GENERATION có số).
+  // → { keys, gen, kind: "đời" (MKII / MKIII) | "biến thể" (HGM6120 → HGM6120N, AMF25 → InteliLite 4 AMF25), cands, noData: khoá
+  // đời / biến thể khác có trong hệ thống mà chưa có số }.
+  function ctlCands(m, keys) {
+    const S = root.GenbidSpecStd;
+    if (!S || !m?.key) return [];
+    if (m.suffix) { const ks = new Set(keys); return [...new Set([m.key, S.ctlAlias(m.key)])].filter((k) => ks.has(k)); }
+    return S.ctlDocCandidates(m.key, keys);
+  }
+  function ctlPick(m, keys, has) {
+    const S = root.GenbidSpecStd, cands = ctlCands(m, keys);
+    if (m.suffix) { const k = cands.find((x) => has(x)); return { keys: k ? [k] : [], gen: false, kind: null, cands, noData: [] }; }
+    const res = S.ctlDocsOf(m.key, cands, has);
+    const kind = res.gen ? (res.keys.every((k) => /MK(II|III)$/.test(k)) ? "đời" : "biến thể") : null;
+    return { ...res, kind, cands, noData: res.gen ? cands.filter((k) => k !== m.key && !res.keys.includes(k) && !has(k)) : [] };
   }
   // Hãng đầu phát của một dòng để lọc: NO_PART = dòng không có đầu phát, NO_MAKE = có mã đầu phát mà chưa rõ hãng.
   const NO_PART = "—", NO_MAKE = "?";
@@ -367,23 +414,28 @@
       const make = kind && env.makeOf ? env.makeOf(kind, key) : "";
       return `<div class="tmval">${x.head ? `${esc(x.head)}: ` : ""}${val}${make ? ` <span class="muted small">(${esc(make)})</span>` : ""}${x.notes.length ? ` <span class="muted small">(${esc(x.notes.join("; "))})</span>` : ""}${srcHtml(x.src)}</div>`;
     };
-    // Trường không có giá trị: tên trường + NO_VALUE ngay trong khối (PR 2 to-may-tach-dong-co: thấy được ngay, không gập).
-    let empty = 0;
+    // Trường không có giá trị gom vào mục gập ở cuối khối (Khoa 13/12/2026, thay "không gập" của PR 2 to-may-tach-dong-co); mục
+    // mà mọi trường đều trống thì không vẽ. Riêng ô động cơ của cấu hình không mã giữ tại chỗ vì nó nói lý do.
+    const none = [];
+    let noEng = 0;
     const secs = SECTIONS.map(([title, ids]) => {
       const dl = ids.map((fid) => {
         const xs = itemsOf(fid, fields[fid], env);
         // Cấu hình gom dòng không có mã động cơ (env.noEngine): ô động cơ ghi đúng lý do, không "nguồn không ghi".
-        if (!xs.length) { empty++; return emptyRow(fid, FIELD[fid].vi, "data-tmf", fid === "engine_model" && env.noEngine ? NO_ENGINE_TEXT : NO_VALUE); }
+        if (!xs.length && fid === "engine_model" && env.noEngine) { noEng = 1; return emptyRow(fid, FIELD[fid].vi, "data-tmf", NO_ENGINE_TEXT); }
+        if (!xs.length) { none.push(emptyRow(fid, FIELD[fid].vi)); return ""; }
         return `<dt data-tmf="${fid}">${esc(FIELD[fid].vi)}</dt><dd data-tmf="${fid}">${xs.map((x) => line(fid, x)).join("")}</dd>`;
       }).join("");
-      return `<h4>${esc(title)}</h4><dl class="kv tmkv">${dl}</dl>`;
+      return dl ? `<h4>${esc(title)}</h4><dl class="kv tmkv">${dl}</dl>` : "";
     }).join("");
-    return `<div class="small muted tmcount">${FIELDS.length - empty} / ${FIELDS.length} trường có giá trị; trường còn lại ghi "${NO_VALUE}".</div>` + secs;
+    return `<div class="small muted tmcount">${FIELDS.length - none.length - noEng} / ${FIELDS.length} trường có giá trị.</div>` + secs + emptyFold(none);
   }
   // Trường không có giá trị trong bản chuẩn: chữ cố định, không đoán lý do (nguồn không ghi hoặc bộ đọc chưa đọc được).
   // "Chưa có số" (điều phối 12/12/2026, câu 4 của báo cáo): trống có thể do bộ đọc chưa đọc được, không chỉ do nguồn không ghi.
   const NO_VALUE = "Chưa có số";
   const emptyRow = (fid, vi, attr = "data-tmf", text = NO_VALUE) => `<dt ${attr}="${fid}" class="tmnone">${esc(vi)}</dt><dd ${attr}="${fid}" class="tmnone"><span class="muted" title="Bản chuẩn không có giá trị cho trường này: nguồn không ghi, hoặc bộ đọc chưa đọc được">${esc(text)}</span></dd>`;
+
+  const emptyFold = (rows) => (rows.length ? `<details class="tmempty"><summary>${NO_VALUE}: ${rows.length} trường</summary><dl class="kv tmkv">${rows.join("")}</dl></details>` : "");
 
   // ---------- Thông số chuẩn của động cơ / đầu phát / BĐK lắp kèm (PR 2 to-may-tach-dong-co, Khoa 12/12/2026) ----------
   // Doc `engine:<khoá>` / `alternator:<khoá>` / `controller:<khoá>` của bản chuẩn (api/specstd.js ?part=&key=): số của MODEL bộ phận,
@@ -442,16 +494,16 @@
       ...(typeof it.suppliers === "number" && it.suppliers > 0 ? [`${it.suppliers} NCC ghi`] : []), ...(it.origin === "one-source" ? ["giá trị một nguồn internet, cần xác nhận"] : [])];
     return { head, text, notes };
   }
-  // Khối thông số chuẩn của MỘT bộ phận: mọi trường của bộ trường, trường trống ghi NO_VALUE. doc null = bản chuẩn không có model này.
+  // Khối thông số chuẩn của MỘT bộ phận: mọi trường của bộ trường, trường trống nằm trong mục gập ở cuối. doc null = bản chuẩn không có model này.
   function partHtml(part, doc, env = {}) {
-    const fields = doc?.fields || {};
+    const fields = doc?.fields || {}, none = [];
     const rows = PART_FIELDS[part].map((f) => {
       const xs = (fields[f.id] || []).map((it) => partItem(part, f.id, it, env));
-      if (!xs.length) return emptyRow(f.id, f.vi, "data-tmp");
+      if (!xs.length) { none.push(emptyRow(f.id, f.vi, "data-tmp")); return ""; }
       return `<dt data-tmp="${f.id}">${esc(f.vi)}</dt><dd data-tmp="${f.id}">${xs.map((x) => `<div class="tmval">${x.head ? `${esc(x.head)}: ` : ""}<b>${esc(x.text)}</b>${x.notes.length ? ` <span class="muted small">(${esc(x.notes.join("; "))})</span>` : ""}</div>`).join("")}</dd>`;
     }).join("");
     const n = PART_FIELDS[part].filter((f) => (fields[f.id] || []).length).length;
-    return `<div class="small muted tmcount">${n} / ${PART_FIELDS[part].length} trường có giá trị; trường còn lại ghi "${NO_VALUE}".</div><dl class="kv tmkv tmpart" data-tmpart="${part}">${rows}</dl>`;
+    return `<div class="small muted tmcount">${n} / ${PART_FIELDS[part].length} trường có giá trị.</div>${rows ? `<dl class="kv tmkv tmpart" data-tmpart="${part}">${rows}</dl>` : ""}${emptyFold(none)}`;
   }
   // Tiêu đề khối: nói rõ đây là số của model bộ phận (mọi NCC + tờ hãng), không phải số NCC ghi cho tổ máy.
   const partTitle = (part, model, make) => `Thông số ${PART_VI[part]} ${make ? `${make} ` : ""}${model}`;
@@ -518,4 +570,5 @@
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   Object.assign(api, extra); // ba-viec-man-hinh: dòng riêng, không sửa dòng `api` (nhánh khác cũng sửa dòng đó)
   Object.assign(api, { lister }); // tang-toc-to-may: dòng riêng như trên
+  Object.assign(api, { ctlOf, ctlCands, ctlPick }); // to-may-bdk: dòng riêng như trên
 })(typeof window !== "undefined" ? window : globalThis);
