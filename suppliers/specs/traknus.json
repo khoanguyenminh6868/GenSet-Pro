@@ -1,1 +1,462 @@
-[]
+[
+ {
+  "n": 101,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-s-series/pl10ss-pl20ss/prime-power-10-20-kva",
+  "title": "GENSET PL10SS - PL20SS",
+  "header": [
+   "| CATEGORIES | GENSET MODEL | PERKINS ENGINE SERIES | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| CATEGORIES | GENSET MODEL | PERKINS ENGINE SERIES | ALTERNATOR MODEL | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| CATEGORIES | GENSET MODEL | PERKINS ENGINE SERIES | ALTERNATOR MODEL | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| SMALL | PL10P-SS | 403A-11G | TAL-A40-C | * | * | 9 | 7.2 | 10 | 8",
+   "| SMALL | PL15P-SS | 403D-15G | TAL-A40-D | * | * | 13.1 | 10.4 | 14.5 | 11.6",
+   "| SMALL | PL20P-SS | 404A-22G | TAL-A40-F | * | * | 20.3 | 16.2 | 22.1 | 17.7"
+  ]
+ },
+ {
+  "n": 102,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-s-series/pl30ss-pl60ss/prime-power-30-60-kva",
+  "title": "GENSET PL30SS - PL60SS",
+  "header": [
+   "| CATEGORIES | GENSET MODEL | PERKINS ENGINE SERIES | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | DAILY TANK (LITRES)",
+   "| CATEGORIES | GENSET MODEL | PERKINS ENGINE SERIES | ALTERNATOR MODEL | Base Load | Base Load | Prime | Prime | Standby | Standby | DAILY TANK (LITRES)",
+   "| CATEGORIES | GENSET MODEL | PERKINS ENGINE SERIES | ALTERNATOR MODEL | kVA | kw | kVA | kw | kVA | kw | DAILY TANK (LITRES)"
+  ],
+  "rows": [
+   "| SMALL | PL30P-SS | 1103A-33G | TAL-A42-E | * | * | 30 | 24 | 33 | 26.4 | 100",
+   "| SMALL | PL45P-SS | 1103A-33TG1 | TAL-A42-G | * | * | 45 | 36 | 49.6 | 39.7 | 100",
+   "| SMALL | PL60P-SS | 1103A-33TG2 | TAL-A42-H | * | * | 60 | 48 | 66 | 52.8 | 100"
+  ]
+ },
+ {
+  "n": 103,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-s-series/pl65ss-pl100ss/prime-power-65-100-kva",
+  "title": "GENSET PL65SS - PL100SS",
+  "header": [
+   "| CATEGORIES | GENSET MODEL | PERKINS ENGINE SERIES | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| CATEGORIES | GENSET MODEL | PERKINS ENGINE SERIES | ALTERNATOR MODEL | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| CATEGORIES | GENSET MODEL | PERKINS ENGINE SERIES | ALTERNATOR MODEL | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| SMALL | PL65P-SS | 1104A-44TG1 | TAL-A44-C | * | * | 65 | 52 | 71.5 | 57.2",
+   "| SMALL | PL80P-SS | 1104A-44TG2 | TAL-A44-C | * | * | 80 | 64 | 88 | 70.4",
+   "| SMALL | PL100P-SS | 1104C-44TAG2 | TAL-A44-D | * | * | 101.4 | 81.4 | 111.9 | 89.6"
+  ]
+ },
+ {
+  "n": 104,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-s-series/pl135ss-pl200ss/prime-power-135-200-kva",
+  "title": "GENSET PL135SS - PL200SS",
+  "header": [
+   "| CATEGORIES | GENSET MODEL | PERKINS ENGINE SERIES | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| CATEGORIES | GENSET MODEL | PERKINS ENGINE SERIES | ALTERNATOR MODEL | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| CATEGORIES | GENSET MODEL | PERKINS ENGINE SERIES | ALTERNATOR MODEL | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| SMALL | PL135P-SS | 1106A-70TG1 | TAL-A44-H | * | * | 135 | 108 | 150 | 120",
+   "| SMALL | PL150P-SS | 1106A-70TAG2 | TAL-A44-K | * | * | 150 | 120 | 165 | 132",
+   "| SMALL | PL180P-SS | 1106A-70TAG3 | TAL-A44-L | * | * | 180 | 144 | 200 | 160",
+   "| SMALL | PL200P-SS | 1106A-70TAG4 | TAL-A46-C | * | * | 200 | 160 | 220 | 176"
+  ]
+ },
+ {
+  "n": 105,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-s-series/pl250ss-pl350ss/prime-power-250-350-kva",
+  "title": "GENSET PL250SS - PL350SS",
+  "header": [
+   "| CATEGORIES | GENSET MODEL | PERKINS ENGINE SERIES | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| CATEGORIES | GENSET MODEL | PERKINS ENGINE SERIES | ALTERNATOR MODEL | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| CATEGORIES | GENSET MODEL | PERKINS ENGINE SERIES | ALTERNATOR MODEL | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| MEDIUM | PL250P-SS | 1206A-E70TTAG3 | TAL-A46-E | * | * | 250 | 200 | 275 | 220",
+   "| MEDIUM | PL300P-SS | 1706A-E93TAG1 | TAL-A46-G | * | * | 307 | 246 | 339 | 220",
+   "| MEDIUM | PL350P-SS | 1706A-E93TAG2 | TAL-A46-H | * | * | 348 | 278 | 384 | 307"
+  ]
+ },
+ {
+  "n": 106,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-s-series/pl350ss-pl650ss/prime-power-350-650-kva",
+  "title": "GENSET PL350SS - PL650SS",
+  "header": [
+   "| CATEGORIES | GENSET MODEL | PERKINS ENGINE SERIES | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| CATEGORIES | GENSET MODEL | PERKINS ENGINE SERIES | ALTERNATOR MODEL | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| CATEGORIES | GENSET MODEL | PERKINS ENGINE SERIES | ALTERNATOR MODEL | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| MEDIUM | PL350P-SS | 2206C-E13TAG2 | TAL-A46-H | * | * | 348 | 278 | 384 | 307",
+   "| MEDIUM | PL400P-SS | 2206C-E13TAG3 | TAL-A47-B | * | * | 400 | 320 | 450 | 360",
+   "| MEDIUM | PL500P-SS | 2506A-E15TAG2 | TAL-A47-D | * | * | 500 | 400 | 550 | 440",
+   "| MEDIUM | PL600P-SS | 2806A-E18TAG1A | TAL-A47-F | * | * | 600 | 480 | 660 | 528",
+   "| MEDIUM | PL650P-SS | 2806A-E18TAG2 | TAL-A49-B | * | * | 650 | 520 | 700 | 560"
+  ]
+ },
+ {
+  "n": 107,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-s-series/pl750ss-pl800ss/prime-power-750-800-kva",
+  "title": "GENSET PL750SS - PL800SS",
+  "header": [
+   "| CATEGORIES | GENSET MODEL | PERKINS ENGINE SERIES | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| CATEGORIES | GENSET MODEL | PERKINS ENGINE SERIES | ALTERNATOR MODEL | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| CATEGORIES | GENSET MODEL | PERKINS ENGINE SERIES | ALTERNATOR MODEL | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| BIG | PL750P-SS | 4006-23TAG2A | TAL-A49-C | 600 | 480 | 750 | 600 | 825 | 660",
+   "| BIG | PL770P-SS | 2806A-E18TTAG5 | TAL-A49-C | 620 | 496 | 771 | 617 | 852 | 682",
+   "| BIG | PL800P-SS | 4006-23TAG3A | TAL-A49-C | 640 | 512 | 800 | 640 | 900 | 720"
+  ]
+ },
+ {
+  "n": 108,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl10-open-and-silent-type/genset-10-kva",
+  "title": "GENSET PERKINS 10KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL10P PL10S/B | 403D-11G | DSE4520 | PI044E | * | * | 9 | 7,2 | 10 | 8"
+  ]
+ },
+ {
+  "n": 109,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl15-open-and-silent-type/genset-15-kva",
+  "title": "GENSET PERKINS 15KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL15P PL15S/B | 403D-15G | DSE4520 | PI044G | * | * | 13,1 | 10,4 | 14,5 | 11,6"
+  ]
+ },
+ {
+  "n": 110,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl20-open-and-silent-type/genset-20-kva",
+  "title": "GENSET PERKINS 20KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL20P | 404A-22G | DSE4520 | PI144D | * | * | 20,3 | 16,2 | 22,1 | 17,7"
+  ]
+ },
+ {
+  "n": 111,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl30-open-and-silent-type/genset-30-kva",
+  "title": "GENSET PERKINS 30KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL30P PL30S/B | 1103A-33G | DSE6020 | PI144G | * | * | 30 | 24 | 33 | 26,4"
+  ]
+ },
+ {
+  "n": 112,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl45-open-and-silent-type/genset-45-kva",
+  "title": "GENSET PERKINS 45KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL45P | 1103A-33TG1 | DSE6020 | UCI224D | * | * | 45 | 36 | 49,6 | 39,7"
+  ]
+ },
+ {
+  "n": 113,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl60-open-and-silent-type/genset-60-kva",
+  "title": "GENSET PERKINS 60KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL60P PL60S/B | 1103A-33TG2 | DSE6020 | UCI224E | * | * | 60 | 48 | 66 | 52,8"
+  ]
+ },
+ {
+  "n": 114,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl65-open-and-silent-type/genset-65-kva",
+  "title": "GENSET PERKINS 65KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL65P PL65S/B | 1104A-44TG1 | DSE6020 | UCI224F | * | * | 65 | 52 | 71,5 | 57,2"
+  ]
+ },
+ {
+  "n": 115,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl80-open-and-silent-type/genset-80-kva",
+  "title": "GENSET PERKINS 80KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL80P PL80S/B | 1104A-44TG2 | DSE6020 | UCI224G | * | * | 80 | 64 | 88 | 70,4"
+  ]
+ },
+ {
+  "n": 116,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl100-open-and-silent-type/genset-100-kva",
+  "title": "GENSET PERKINS 100KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL100P PL100S/B | 1104C-44TAG2 | DSE6020 | UCI274C | * | * | 101,4 | 81,4 | 111,9 | 89,6"
+  ]
+ },
+ {
+  "n": 117,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl135-open-and-silent-type/genset-135-kva",
+  "title": "GENSET PERKINS 135KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL135P PL135S/B | 1106A-70TG1 | DSE6020 | UCI274E | * | * | 135 | 108 | 150 | 120"
+  ]
+ },
+ {
+  "n": 118,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl150-open-and-silent-type/genset-150-kva",
+  "title": "GENSET PERKINS 150KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL150P PL150S/B | 1106A-70TAG2 | DSE6020 | UCI274F | * | * | 150 | 120 | 165 | 132"
+  ]
+ },
+ {
+  "n": 119,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl200-open-and-silent-type/genset-200-kva",
+  "title": "GENSET PERKINS 200KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL200P PL200S/B | 1106A-70TAG4 | DSE7320 | UCI274H | * | * | 200 | 160 | 220 | 176"
+  ]
+ },
+ {
+  "n": 120,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl250-open-and-silent-type/genset-250-kva",
+  "title": "GENSET PERKINS 250KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL250P PL250S/B | 1206A-E70TTAG3 | DSE7320 | HCI434C | * | * | 250 | 200 | 275 | 220"
+  ]
+ },
+ {
+  "n": 121,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl300-open-and-silent-type/genset-300-kva",
+  "title": "GENSET PERKINS 300KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL300P PL300S/B | 1706A-E93TAG1 | DSE7320 | HCI434D | * | * | 307 | 246 | 339 | 220"
+  ]
+ },
+ {
+  "n": 122,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl350-open-and-silent-type/genset-350-kva",
+  "title": "GENSET PERKINS 350KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL350P PL350S/B | 1706A-E93TAG2 | DSE7320 | HCI434E | * | * | 348 | 278 | 384 | 307",
+   "| PL350P PL350S/B | 2206C-E13TAG2 | DSE7320 | HCI434E | * | * | 350 | 280 | 400 | 320"
+  ]
+ },
+ {
+  "n": 123,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl400-open-and-silent-type/genset-400-kva",
+  "title": "GENSET PERKINS 400KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL400P PL400S/B | 2206C-E13TAG3 | DSE7320 | HCI434F | * | * | 400 | 320 | 450 | 360"
+  ]
+ },
+ {
+  "n": 124,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl500-open-and-silent-type/genset-500-kva",
+  "title": "GENSET PERKINS 500KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL500P PL500S/B | 2506A-E15TAG2 | DSE7320 | HCI534D | * | * | 500 | 400 | 550 | 440"
+  ]
+ },
+ {
+  "n": 125,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl650-open-and-silent-type/genset-650-kva",
+  "title": "GENSET PERKINS 650KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL650P PL650S/B | 2806A-E18TAG2 | DSE7320 | HCI534F | * | * | 650 | 520 | 700 | 560"
+  ]
+ },
+ {
+  "n": 126,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl800-open-and-silent-type/genset-800-kva",
+  "title": "GENSET PERKINS 800KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL800P PL800S/B | 4006-23TAG3A | DSE7320 | HCI634G | 640 | 512 | 800 | 640 | 900 | 720"
+  ]
+ },
+ {
+  "n": 127,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl1000-open-and-silent-type/genset-1000-kva",
+  "title": "GENSET PERKINS 1000KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL1000P PL1000S/B | 4008TAG2 | DSE7320 | HCI634J | 800 | 640 | 1010 | 808 | 1125 | 900"
+  ]
+ },
+ {
+  "n": 128,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl1125-open-and-silent-type/genset-1125-kva",
+  "title": "GENSET PERKINS 1125KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL1125P PL1125S/B | 4008-30TAG3 | DSE7320 | PI734A | 950 | 760 | 1125 | 900 | 1250 | 1000"
+  ]
+ },
+ {
+  "n": 129,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl1250-open-and-silent-type/genset-1250-kva",
+  "title": "GENSET PERKINS 1250KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL1250P PL1250S/B | 4012-46TWG2A | DSE7320 | PI734B | 989 | 791 | 1250 | 1000 | 1385 | 1108"
+  ]
+ },
+ {
+  "n": 130,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl1500-open-and-silent-type/genset-1500-kva",
+  "title": "GENSET PERKINS 1500KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL1500P PL1500S/B | 4012-46TAG2A | DSE7320 | PI734C | 1194 | 955 | 1505 | 1204 | 1656 | 1325"
+  ]
+ },
+ {
+  "n": 131,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl1700-open-and-silent-type/genset-1700-kva",
+  "title": "GENSET PERKINS 1700KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL1700P PL1700S/B | 4012-46TAG3A | DSE7320 | PI734E | 1425 | 1140 | 1710 | 1368 | 1880 | 1504"
+  ]
+ },
+ {
+  "n": 132,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl2000-open-and-silent-type/genset-2000-kva",
+  "title": "GENSET PERKINS 2000KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL2000P PL2000S/B | 4016-61TRG2 | DSE7320 | PI734F | 1600 | 1280 | 2000 | 1600 | 2250 | 1800"
+  ]
+ },
+ {
+  "n": 133,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl2250-open-and-silent-type/genset-2250-kva",
+  "title": "GENSET PERKINS 2250KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL2250P PL2250S/B | 4016-61TRG3 | DSE7320 | PI734H | 1800 | 1440 | 2250 | 1818 | 2500 | 2000"
+  ]
+ },
+ {
+  "n": 134,
+  "url": "https://www.traknus.co.id/en/product/power-generation-and-air-solution/traknus-genset/pl2500-open-and-silent-type/genset-2500-kva",
+  "title": "GENSET PERKINS 2500KVA (OPEN AND SILENT TYPE)",
+  "header": [
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | ALTERNATOR MODEL | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF | 1500 REV/MIN, 50Hz, 380/220V, 3PH, 0.8 PF",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | Base Load | Base Load | Prime | Prime | Standby | Standby",
+   "| GENSET MODEL | PERKINS ENGINE SERIES | ENGINE PANEL | STAMFORD | kVA | kw | kVA | kw | kVA | kw"
+  ],
+  "rows": [
+   "| PL2500P PL2500S/B | 4016-61TRG3X | DSE7320 | P80-LVS1804S | 1800 | 1440 | 2250 | 1818 | 2500 | 2000"
+  ]
+ }
+]

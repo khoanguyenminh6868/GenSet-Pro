@@ -53,9 +53,10 @@ test("ô \"Diesel Engine\" bị cắt ở 11 ký tự: động cơ là dòng \"E
   assert.ok(!sheets.some((t) => t.title === "Datasheet: VB1100-5-S3")); // 8M33G6D3/5 ↔ 8M33G4D3/5: tờ tự mâu thuẫn
 });
 
-test("không còn bảng tờ cũ \"Datasheet: [EN]\"; tờ của model không có trên web (VS600-5) không nạp", () => {
+// PDF câu 8 (a), Khoa 13/12/2026: tờ của model chưa có trên web nay nạp (pdf-cau-8.test.mjs).
+test("không còn bảng tờ cũ \"Datasheet: [EN]\"; tờ của model không có trên web (VS600-5) nạp (PDF câu 8 a)", () => {
   assert.ok(!S.specTables.some((t) => /^Datasheet: \[EN\]/.test(t.title)));
-  assert.ok(!sheets.some((t) => t.title === "Datasheet: VS600-5"));
+  assert.ok(sheets.some((t) => t.title === "Datasheet: VS600-5"));
 });
 
 test("không có bản ghi đầu phát từ tờ voltgent (tờ không ghi model đầu phát)", () => {
