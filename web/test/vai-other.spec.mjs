@@ -4,7 +4,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { test, expect, SEED, openApp } from "./fixtures.mjs";
+import { test, expect, SEED, openApp, openFilter } from "./fixtures.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const SID = "bruno-generators";
@@ -20,6 +20,7 @@ for (const width of [1280, 360]) {
     const rows = page.locator("#supBody tr[data-supopen]");
     await expect(rows).toHaveCount(Object.keys(SEED.colls.supplier).length + 1);
     await expect(page.locator("#supRole option[value=other]")).toHaveText("Khác");
+    await openFilter(page);
     await page.locator("#supRole").selectOption("other");
     await expect(rows).toHaveCount(1);
     await expect(rows.first()).toHaveAttribute("data-supopen", SID);
