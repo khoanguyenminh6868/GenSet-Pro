@@ -1,0 +1,165 @@
+Specification Sheet
+
+QSG12-G4
+
+Fuel Optimized
+
+Description                                             Controls - Fitted with the Cummins CM2880 ECM
+                                                        that utilizes the latest in microprocessor technology.
+The QSG12 engine is designed with fewer parts and       Includes the Cummins proprietary Power Generation
+less weight to provide higher reliability and more      Interface (PGI); the widely accepted SAE J1939
+convenient maintenance. Featuring the Cummins           industry standard CAN based communication network
+High Pressure Common Rail (HPCR) fuel system, the       provides advanced engine protection, ensuring faster
+QSG12 has evolved from the proven and successful        connectivity along with a superior fault-finding
+base platform of an automotive engine, which is         capability.
+widely accepted for its high levels of in-service
+reliability and performance.                            Fuel Filtration System – Fleetguard two-stage fuel
+                                                        filtration system using NanoNetTM nanomedia can
+The QSG12 engine also has excellent derating            effectively block impurities as small as 5 microns and
+performance for temperature and altitude; when          includes water in fuel (WIF) sensor. This provides
+coupled with 50°C ambient capable cooling system, it    reliable protection for engine fuel system components
+makes these engines the best performers in the          against fuel contaminated with dust, dirt or water.
+harshest conditions.
+                                                        Lube Filtration System – Fleetguard Lube Filter
+Features                                                using patented StrataPoreTM filter paper delivers best
+                                                        in class performance while providing high efficiency
+Cummins High Pressure Common Rail (HPCR)                filtration for extended protection to the engine and
+Fuel System – Most capable common-rail fuel             components.
+system utilized on a heavy-duty engine, enabling
+faster and smoother power delivery with lower fuel      Reduced Operating Costs – 500 hours for standard
+consumption.                                            oil and filter changes.
+
+Coolpac Integrated Design - Products are supplied       Service and Support - G-Drive products are backed
+complete with cooling package and normal-duty air       by an uncompromising level of technical support and
+cleaner kit for a complete power package. A heavy-      after sales service, delivered through a world class
+duty air cleaner is offered as an option.               service network.
+
+Full Authority Electronic Engine - Advanced engine
+monitoring, diagnostics, protection and control,
+coupled with the HPCR fuel system, capable of
+delivering extreme fuel injection pressures with
+multiple injection events, improved fuel efficiency,
+lower noise and enhanced engine performance.
+
+                            This engine has been
+                            designed in facilities
+                            certified to ISO9001 and
+                            manufactured in facilities
+                           certified to ISO9001 or
+                           ISO9002.
+
+This equipment has been designed and tested
+to meet EU product safety regulations.
+Material compliance declaration is available
+upon request
+
+                                                        cummins.com
+
+©2022 Cummins Inc. | QSG12-G4 (02/22)
+1500 rpm (50 Hz Ratings)
+
+Gross engine output                    Net engine output                       Typical generator set output
+
+Standby Prime     Base                 Standby Prime    Base    Standby (ESP)       Prime (PRP)                 Base (COP)
+
+     kWm/BHP                               kWm/BHP              kWe     kVA         kWe               kVA       kWe            kVA
+
+409/549 371/498 334/448                390/523 356/477 319/428  364     455         333               416       298            372
+
+1800 rpm (60 Hz Ratings)
+
+Gross engine output                    Net engine output                       Typical generator set output
+
+Standby Prime     Base                 Standby Prime    Base    Standby (ESP)       Prime (PRP)                 Base (COP)
+
+     kWm/BHP                               kWm/BHP              kWe     kVA         kWe               kVA       kWe            kVA
+
+466/625 424/569 382/512                445/597 408/547 366/491  418     523         383               479       344            429
+
+General Engine Data                                       FR21318
+                                                          4 cycle, in-line, turbocharged, air-cooled
+Fuel Rating                                               132 mm (5.20 in.)
+Type                                                      144 mm (5.67 in.)
+Bore mm                                                   11.8 litre (720 in.3)
+Stroke mm                                                 Cast iron, 6 cylinder
+Displacement litre                                        110 amps
+Cylinder block                                            24-volt
+Battery charging alternator                               Cummins HPCR
+Starting voltage                                          Spin-on fuel filters with water separator
+Fuel system                                               Spin-on full flow filter
+Fuel filter                                               34.1
+Lube oil filter type(s)                                   SAE 1
+Lube oil capacity (l)
+Flywheel dimensions
+
+ Coolpac Performance Data                                 Air-air charge cooled
+                                                          50% ethylene glycol; 50% water
+  Cooling system design                                   48.0
+  Coolant ratio                                           55
+  Coolant capacity (l)                                    24.3
+  Limiting ambient temp.** (°C)                           8.4
+  Fan power (kWm)                                         Normal duty dry replaceable element with restriction indicator
+  Cooling system air flow (m3/s)**
+  Air cleaner type                                              Fuel Consumption 1800 (60 Hz)
+
+** @ 13 mm H20
+
+Fuel Consumption 1500 (50 Hz)
+
+%            kWm     BHP               L/hr US Gal./hr               %       kWm         BHP               L/hr US Gal./hr
+
+Standby Power        549                                        Standby Power            625
+
+100          409     498               92  24.2                 100            466       569               107       28.3
+                     374                                                                 427
+Prime Power          249                                        Prime Power              285
+                     125                                                                 142
+100          371                       82  21.5                 100            424                         96        25.2
+                     448                                                                 512
+75           279                       60  15.9                 75             318                         69        18.3
+
+50           186                       41  10.8                 50             212                         47        12.5
+
+25           93                        22  5.7                  25             106                         26             6.8
+
+Continuous Power                                                Continuous Power
+
+100          334                       73  19.2                 100            382                         84        22.2
+
+                                                                                                                cummins.com
+
+©2022 Cummins Inc. | QSG12-G4 (02/22)
+*Drawing for illustration purposes only.
+
+Weights and Dimensions
+
+Length  Width                             Height  Weight (dry)
+                                          mm      kg
+mm      mm
+                                          1705    1110
+2293    1083
+
+Ratings Definitions          Limited-Time Running         Prime Power (PRP):           Base Load (Continuous)
+                             Power (LTP):                                              Power (COP):
+Emergency Standby                                         Applicable for supplying
+Power (ESP):                 Applicable for supplying     power to varying electrical  Applicable for supplying
+                             power to a constant          load for unlimited hours.    power continuously to a
+Applicable for supplying     electrical load for limited  Prime Power (PRP) is in      constant electrical load for
+power to varying electrical  hours. Limited-Time          accordance with ISO 8528.    unlimited hours. Continuous
+load for the duration of     Running Power (LTP) is in    Ten percent overload         Power (COP) in accordance
+power interruption of a      accordance with ISO 8528.    capability is available in   with ISO 8528, ISO 3046,
+reliable utility source.                                  accordance with ISO 3046,    AS 2789, DIN6271 and
+Emergency Standby Power                                   AS 2789, DIN 6271 and        BS 5514.
+(ESP) is in accordance with                               BS 5514.
+ISO 8528. Fuel Stop power
+in accordance with
+ISO 3046, AS 2789,
+DIN 6271 and BS 5514.
+
+For more information contact your local Cummins distributor
+or visit power.cummins.com
+
+©2022 Cummins Inc. All rights reserved. Cummins is a registered trademark of Cummins Inc. PowerCommand, AmpSentry, InPower and “Our energy working for you.” are trademarks of
+Cummins Inc. Other company, product, or service names may be trademarks or service marks of others. Specifications are subject to change without notice.
+QSG12-G4 PD00000465 (02/22)
+

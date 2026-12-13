@@ -1,0 +1,154 @@
+Specification Sheet
+QSG12-G3
+Fuel Optimized
+Description
+| The QSG12 engine is designed with fewer parts and | Controls - Fitted with the Cummins CM2880 ECM
+| less weight to provide higher reliability and more | that utilizes the latest in microprocessor technology.
+| convenient maintenance. Featuring the Cummins | Includes the Cummins proprietary Power Generation
+| High Pressure Common Rail (HPCR) fuel system, the | Interface (PGI); the widely accepted SAE J1939
+| QSG12 has evolved from the proven and successful | industry standard CAN based communication network
+| base platform of an automotive engine, which is | provides advanced engine protection, ensuring faster
+| widely accepted for its high levels of in-service | connectivity along with a superior fault-finding
+| reliability and performance. | capability.
+| The QSG12 engine also has excellent derating | Fuel Filtration System – Fleetguard two-stage fuel
+| performance for temperature and altitude; when | filtration system using NanoNetTM nanomedia can
+| coupled with 50°C ambient capable cooling system, | it | effectively block impurities as small as 5 microns and
+| makes these engines the best performers in the | includes water in fuel (WIF) sensor. This provides
+| harshest conditions. | reliable protection for engine fuel system components
+| Features | against fuel contaminated with dust, dirt or water.
+Lube Filtration System – Fleetguard Lube Filter
+| Cummins High Pressure Common Rail (HPCR) | using patented StrataPoreTM filter paper delivers best
+| Fuel System – Most capable common-rail fuel | in class performance while providing high efficiency
+| system utilized on a heavy-duty engine, enabling | filtration for extended protection to the engine and
+| faster and smoother power delivery with lower fuel | components.
+| consumption. | Reduced Operating Costs – 500 hours for standard
+| Coolpac Integrated Design - Products are supplied | oil and filter changes.
+| complete with cooling package and normal-duty air | Service and Support - G-Drive products are backed
+| cleaner kit for a complete power package. A heavy- | by an uncompromising level of technical support and
+| duty air cleaner is offered as an option. | after sales service, delivered through a world class
+| Full Authority Electronic Engine - Advanced engine | service network.
+monitoring, diagnostics, protection and control,
+coupled with the HPCR fuel system, capable of
+delivering extreme fuel injection pressures with
+multiple injection events, improved fuel efficiency,
+lower noise and enhanced engine performance.
+This engine has been
+designed in facilities
+certified to ISO9001 and
+manufactured in facilities
+certified to ISO9001 or
+ISO9002.
+This equipment has been designed and tested
+to meet EU product safety regulations.
+Material compliance declaration is available
+upon request
+cummins.com
+©2022 Cummins Inc. | QSG12-G3 (02/22)
+1500 rpm (50 Hz Ratings)
+| Gross engine output | Net
+| engine output | Typical generator set output
+| Standby | Prime
+| Base | Standby
+| Prime | Base
+| Standby | (ESP)
+| Prime (PRP) | Base
+(COP)
+| kWm/BHP | kWm/BHP
+| kWe | kVA
+| kWe | kVA
+| kWe | kVA
+| 369/495 | 332/445 | 299/401 | 350/469 | 317/425 | 284/381 | 327 | 409 | 296 | 370 | 265 | 332
+1800 rpm (60 Hz Ratings)
+| Gross engine output | Net
+| engine output | Typical generator set output
+| Standby | Prime
+| Base | Standby
+| Prime | Base
+| Standby | (ESP)
+| Prime (PRP) | Base
+(COP)
+| kWm/BHP | kWm/BHP
+| kWe | kVA
+| kWe | kVA
+| kWe | kVA
+| 414/555 | 378/507 | 340/456 | 393/527 | 362/485 | 324/434 | 370 | 462 | 340 | 425 | 304 | 380
+General Engine Data
+| Fuel Rating | FR21317
+| Type | 4 cycle, in-line, turbocharged, air-cooled
+| Bore mm | 132 mm (5.20 in.)
+| Stroke mm | 144 mm (5.67 in.)
+| Displacement litre | 11.8 litre (720 in.3)
+| Cylinder block | Cast iron, 6 cylinder
+| Battery charging alternator | 110 amps
+| Starting voltage | 24-volt
+| Fuel system | Cummins HPCR
+| Fuel filter | Spin-on fuel filters with water separator
+| Lube oil filter type(s) | Spin-on full flow filter
+| Lube oil capacity (l) | 34.1
+| Flywheel dimensions | SAE 1
+| Coolpac Performance | Data
+| Cooling system design | Air-air charge cooled
+| Coolant ratio | 50% ethylene glycol; 50% water
+| Coolant capacity (l) | 48.0
+| Limiting ambient temp.** (°C) | 55
+| Fan power (kWm) | 24.3
+| Cooling system air flow (m3/s)** | 8.4
+| Air cleaner type | Normal duty dry replaceable element
+| with | restriction
+indicator
+** @ 13 mm H20
+| Fuel Consumption | 1500 (50
+| Hz) | Fuel Consumption | 1800 (60 Hz)
+| % | kWm
+| BHP | L/hr
+| US | %
+| kWm | BHP
+| L/hr | US
+| Gal./hr | Gal./hr
+| Standby Power | Standby Power
+| 100 | 369 | 495 | 82 | 21.5 | 100 | 414 | 555 | 93 | 24.6
+| Prime Power | Prime Power
+| 100 | 332 | 445 | 72 | 19 | 100 | 378 | 507 | 85 | 22.3
+| 75 | 249 | 334 | 54 | 14.2 | 75 | 284 | 380 | 62 | 16.4
+| 50 | 166 | 223 | 37 | 19.7 | 50 | 189 | 254 | 43 | 11.3
+| 25 | 83 | 111 | 20 | 5.2 | 25 | 95 | 127 | 24 | 6.2
+| Continuous Power | Continuous Power
+| 100 | 299 | 401 | 64 | 17 | 100 | 340 | 456 | 75 | 19.8
+cummins.com
+©2022 Cummins Inc. | QSG12-G3 (02/22)
+*Drawing for illustration purposes only.
+| Weights | and
+Dimensions
+| Length | Width
+| Height | Weight (dry)
+| mm | mm | mm
+kg
+| 2293 | 1083 | 1705 | 1110
+Ratings Definitions
+| Emergency Standby | Limited-Time Running
+| Prime Power (PRP): | Base Load (Continuous)
+| Power (ESP): | Power (LTP):
+Power (COP):
+| Applicable for supplying | Applicable for supplying | Applicable for supplying | Applicable for supplying
+| power to varying electrical | power to a constant
+| power to varying electrical | power continuously to a
+| load for the duration of | electrical load for limited
+| load for unlimited hours. | constant electrical load for
+| power interruption of a | hours. Limited-Time
+| Prime Power (PRP) is in | unlimited hours. Continuous
+| reliable utility source. | Running Power (LTP) is in | accordance with ISO 8528.
+Power (COP) in accordance
+| Emergency Standby Power | accordance with ISO 8528.
+| Ten percent overload | with ISO 8528, ISO 3046,
+| (ESP) is in accordance with | capability is available in | AS 2789, DIN6271 and
+| ISO 8528. Fuel Stop power | accordance with ISO 3046, | BS 5514.
+| in accordance with | AS 2789, DIN 6271 and
+| ISO 3046, AS 2789, | BS 5514.
+DIN 6271 and BS 5514.
+For more information contact your local Cummins distributor
+or visit power.cummins.com
+| ©2022 Cummins Inc. All rights reserved. Cummins is a registered trademark of Cummins Inc. PowerCommand, AmpSentry, InPower and “Our energy working | for
+| you.” | are
+| trademarks | of
+Cummins Inc. Other company, product, or service names may be trademarks or service marks of others. Specifications are subject to change without notice.
+QSG12-G3 PD00000464 (02/22)

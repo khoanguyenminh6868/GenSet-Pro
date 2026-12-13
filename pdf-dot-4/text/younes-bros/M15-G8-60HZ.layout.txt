@@ -1,0 +1,166 @@
+Specification Sheet
+
+M15-G8
+
+Description                                              Features
+
+Evolved from the proven and successful base engine       Coolpac Integrated Design - Products are supplied
+platform of an automotive engine, the M15 engine         complete with cooling package and air cleaner kit for a
+utilizes the Cummins High Pressure Injection (XPI)       complete power package. A Heavy-duty air cleaner is
+fuel system and is widely accepted for its high levels   offered as an option.
+of in-service reliability and performance.
+                                                         Full Authority Electronic Dual Speed Engine -
+The M15 engine was developed using Cummins               Advanced engine monitoring, diagnostics, protection
+unique in-house capability, adapting core                and control, coupled with the XPI fuel system, capable
+technologies in electronics, fuel systems, turbo         of delivering extreme fuel injection pressures with
+charging, filtration. The M15 engine has low derating    multiple injection events, results in reduced emissions,
+thresholds for temperature and altitude, which           improved fuel efficiency, lower noise and enhanced
+coupled with 55°C ambient capable cooling system,        engine performance.
+makes these engines top performers in the harshest
+conditions.                                              Fuel Filtration System – Three-stage fuel filtration
+                                                         system provides high levels of protection against fuel
+Robust, clean, resilient, and capable of matching the    becoming contaminated with dust, dirt, or water.
+duty cycle and operating conditions of many
+applications, the M15 engine is suitable for both open   Controls - Fitted with a Power Generation Interface
+and enclosed installations as well as stationary or      (PGI) to improve emissions, the widely accepted SAE
+mobile applications.                                     J1939 industry standard CAN based communication
+                                                         network provides advanced engine protection,
+                             This engine has been        ensuring faster connectivity along with a superior
+                             built to comply with CE     fault-finding capability.
+                             certification.
+                                                         Crankcase Breather – Cummins patented variable
+                             This engine has been built  impactor breather design and coalescing filter
+                             to comply with UKCA         removes emissions as required by regulations, with
+                             certification.              the added benefit of eliminating oil drips and mist
+                                                         while keeping the surroundings clean.
+
+                                                         Reduced Operating Costs – Extended service
+                                                         intervals for the oil and filter changes.
+
+                                                         Service and Support – G-Drive products are backed
+                                                         by an uncompromising level of technical support and
+                                                         after sales support, delivered through a world class
+                                                         service network.
+
+                                                         cummins.com
+
+©2023 Cummins Inc. | M15-G8 (10/23)
+1500 rpm (50 Hz Ratings)
+
+Gross engine output                  Net engine output                            Typical generator set output
+
+Standby Prime          Base          Standby Prime           Base  Standby (ESP)       Prime (PRP)              Base (COP)
+
+     kWm/BHP                              kWm/BHP                  kWe       kVA  kWe       kVA                 kWe  kVA
+
+504/676 458/614        N/A           479/642 435/583         N/A   450       563       409  512                 N/A  N/A
+
+1800 rpm (60 Hz Ratings)
+
+Gross engine output                  Net engine output                            Typical generator set output
+
+Standby Prime          Base          Standby Prime           Base  Standby (ESP)       Prime (PRP)              Base (COP)
+
+     kWm/BHP                              kWm/BHP                  kWe       kVA  kWe       kVA                 kWe  kVA
+
+504/676 458/614        N/A           479/642 435/583         N/A   450       563       409  512                 N/A  N/A
+
+General Engine Data                                          FR21636
+                                                             4 cycle, in-line, turbocharged, Charge Air cooled
+Fuel Rating                                                  135 mm
+Type                                                         169 mm
+Bore mm                                                      14.5 litre
+Stroke mm                                                    6 cylinders
+Displacement litre                                           90 amps
+Cylinder block                                               24-volt
+Battery charging alternator                                  Cummins XPI
+Starting voltage                                             Spin-on fuel filters with water separator
+Fuel system                                                  Spin-on full flow filter
+Fuel filter                                                  52
+Lube oil filter type(s)                                      SAE1
+Lube oil capacity (l)
+Flywheel dimensions
+
+Coolpac Performance Data                                     Air-air charge cooled
+                                                             50% ethylene glycol; 50% water
+Cooling system design                                        83.1
+Coolant ratio                                                55
+Coolant capacity (l)                                         10.8@ 50Hz
+Limiting ambient temp (°C) **                                18.8@ 60Hz
+Fan power (kWm)                                              7.7 @ 50Hz
+                                                             8.7 @ 60Hz
+Cooling system air flow (m3/s) **                            Normal duty and Heavy duty, dry replaceable element with restriction
+                                                             indicator
+Air cleaner type
+
+** @ 0.5’’ WG
+
+Fuel Consumption 1500 (50 Hz)                                      Fuel Consumption 1800 (60 Hz)
+
+%              kWm     BHP           L/hr US                            %         kWm       BHP                 L/hr US
+                                                    Gal./hr                                                                    Gal./hr
+                       676                                                                  676
+Standby Power                                                      Standby Power
+                       614                                                                  614
+100               504  461           111  29.2                          100       504       461                 114  30
+                       307                                                                  307
+Prime Power            154                                         Prime Power              154
+
+100               458  N/A           99   26.2                          100       458       N/A                 103  27.1
+
+75                344                73   19.3                          75        344                           77   20.2
+
+50                229                49   12.8                          50        229                           52   13.8
+
+25                115                26   6.9                           25        115                           29   7.7
+
+Continuous Power                                                   Continuous Power
+
+100               N/A                N/A  N/A                           100       N/A                           N/A  N/A
+
+                                                                                                                cummins.com
+
+©2023 Cummins Inc. | M15-G8 (10/23)
+*Drawing for illustration purposes only.
+
+Weights and Dimensions
+
+Length  Width                             Height  Weight (dry, with
+                                                  normal duty AC)
+mm      mm                                mm      kg
+
+2392    1370                              1702    1390
+
+Ratings Definitions
+
+Emergency Standby           Limited-Time Running         Prime Power (PRP):        Base Load
+Power (ESP):                Power (LTP):                                           (Continuous)
+                                                         Applicable for supplying  Power
+Applicable for supplying    Applicable for supplying     power to varying          (COP):
+power to varying            power to a constant          electrical load for
+electrical load for the     electrical load for limited  unlimited hours. Prime    Applicable for
+duration of power           hours. Limited-Time          Power (PRP) is in         supplying
+interruption of a reliable  Running Power (LTP) is       accordance with ISO       power
+utility source.             in accordance with ISO       8528. Ten percent         continuously
+Emergency Standby           8528.                        overload capability is    to a constant
+Power (ESP) is in                                        available in accordance   electrical load
+accordance with ISO                                      with ISO 3046, AS         for unlimited
+8528. Fuel Stop power                                    2789, DIN 6271 and        hours.
+in accordance with                                       BS 5514.                  Continuous
+ISO 3046, AS 2789,                                                                 Power (COP)
+DIN 6271 and BS 5514.                                                              in
+                                                                                   accordance
+                                                                                   with ISO
+                                                                                   8528, ISO
+                                                                                   3046, AS
+                                                                                   2789,
+                                                                                   DIN6271 and
+                                                                                   BS 5514.
+
+For more information contact your local Cummins distributor
+or visit power.cummins.com
+
+©2023 Cummins Inc. All rights reserved. Cummins is a registered trademark of Cummins Inc. PowerCommand, AmpSentry, InPower and “Our energy working for you.” are trademarks of
+Cummins Inc. Other company, product, or service names may be trademarks or service marks of others. Specifications are subject to change without notice.
+M15-G8 (10/23)
+

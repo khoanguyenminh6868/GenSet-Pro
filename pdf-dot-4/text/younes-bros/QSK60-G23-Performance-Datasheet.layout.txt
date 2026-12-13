@@ -1,0 +1,286 @@
+                        Engine Performance Data                                       G-Drive                                                                                   Date
+
+                                    Cummins Inc.                                QSK60-G23                                                                                       7-Apr-25
+
+                              Columbus, Indiana 47202-3005                              FR60532                                                               Configuration           CPL             Revision
+                                  http://www.cummins.com                     Displacement
+                                                                             Aspiration                                                                       D593008GX03             4816                  3
+                             14.5:1                                          Emission Compliance
+Compression Ratio            Cummins MCRS                                                                                                                60.2 L (3672 in³)
+Fuel System                  None
+Aftertreatment                                                                                                                                           Turbocharged and Low Temperature Aftercooled
+
+                                                                                                                                                         EPA Tier 2 (NSPS)
+
+    Engine Speed                                           Standby Power                                                                       Prime Power
+           rpm
+          1500                                      kWm                   bhp                                         kWm                                     bhp
+
+                                                    2388                  3202                                        2157                                    2893
+
+Engine Fuel Consumption @ 1500 rpm
+
+    Output Power                                    Fuel Consumption                                          DEF
+                                                                                                              gal/hr
+%   kWm            bhp kg/kWm-hr lb/bhp-hr                 L/hr       US gal/hr                                       Fuel Consumption (L/hr)  600
+                                                                                                                                               500
+Standby Power                                                                                                                                  400
+                                                                                                                                               300
+100 2388 3202           0.196                       0.323  551.4      145.7      #VALUE!                                                       200
+                                                                      115.1                                                                    100
+75  1791 2402           0.207                       0.340  435.7      83.1       #VALUE!
+                                                                      43.2       #VALUE!                                                          0
+50  1194 1601           0.224                       0.368  314.7      21.1       #VALUE!                                                             0
+                                                                                 #VALUE!
+25  597            801  0.233                       0.382  163.4      131.2                                                                    160
+                                                                      106.8      #VALUE!                                                       140
+10  239            320  0.284                       0.467  79.8       75.3                                                                     120
+                                                                      39.3                                                                     100
+Prime Power                                                                                                                                              500  1000        1500        2000      2500           3000
+                                                                                                                                                 80
+100 2157 2893           0.196                       0.322  496.5                                                                                 60           Gross Engine Output (kWm)
+                                                                                                                                                 40
+75  1618 2170           0.212                       0.349  404.2                                                                                 20
+
+50  1079 1447           0.225                       0.369  284.9                                                                                  0
+                                                    0.385  148.6                                                                                      0
+25  539            723  0.234
+
+                                                                                                                      Fuel Consumption (US
+                                                                                                                         gal/hr)
+
+                                                                                                                                                         500  1000  1500        2000  2500            3000     3500
+
+                                                                                                                                                              Gross Engine Output (bhp)
+
+                                                                                                                                                         Data Subject to Change Without Notice
+
+These guidelines have been formulated to ensure proper application of generator drive engines in A.C.                Reference CEB00150 for determining Electrical Output.
+generator set installations. STANDBY POWER RATING: Applicable for supplying emergency power for the
+
+duration of the utility power outage. No overload capability is available for this rating. Under no condition is an  Data shown above represent gross engine performance and capabilities as per ISO 3046-1, obtained
+engine allowed to operate in parallel with the public utility at the Standby Power rating. This rating should be     and corrected in accordance with ISO 15550, conditions of 100 kPa (29.53 in Hg) barometric pressure
+applied where reliable utility power is available. A Standby rated engine should be sized for a Max of an 80%        [110 m (361 ft) altitude], 25 °C (77 °F) air inlet temperature, and relative humidity of 30% with fuel
+average load factor and 500 hours of operation per year. This includes less than 25 hours per year at the            corresponding to grade No. 2-D per ASTM D975.
+Standby Power rating. Standby ratings should never be applied except in true emergency power outages.
+
+Negotiated power outages contracted with a utility company are not considered an emergency. PRIME POWER
+
+RATING: Applicable for supplying electric power in lieu of commercially purchased power. Prime Power is
+
+available for an unlimited number of hours per year in a variable load application. Variable load should not         The fuel consumption data is based on No. 2 diesel fuel weight at 0.850 kg/L. Power output curves
+
+exceed a 70% average of the Prime Power rating during any operating period of 250 hours. A 10% overload are based on the engine operating with fuel system, water pump and lubricating oil pump; not included
+
+capability is available for a period of 1 hour within a 12-hour period of operation. Total operating time at the 10% are battery charging alternator, fan, optional equipment and driven components.
+
+overload power shall not exceed 25 hours per year.
+
+                                                                                                                     Data Status : Production
+
+                                                                                                                     Tolerance : +/- 5%
+
+                                                                                                                     Chief Engineer: Tom Mcgibbon
+
+                                                      © 2025, Cummins Inc., All Rights Reserved
+                                                          Cummins Confidential and Proprietary
+
+                                                    Controlled copy is located on gce.cummins.com
+                                                                          FR60532 (Continued) Page 2
+
+                        1500 rpm Power Derate Tables
+
+Standby                       Standby Power Altitude Capability (kWm)
+Prime
+         Ambient Operating Temp. (°F) 77.0 86.0 95.0 104.0 108.5 113.0    117.5  122.0  126.5  131.0
+
+         Ambient Operating Temp. (°C) 25.0 30.0 35.0 40.0 42.5 45.0       47.5   50.0   52.5   55.0
+
+         Altitude (ft)  Altitude (m)                                      2388   2388   2388   2314
+                                                                          2388   2388   2361   2287
+           0              0           2388  2388  2388  2388  2388  2388  2388   2388   2334   2260
+         656            200           2388  2388  2388  2388  2388  2388  2388   2377   2307   2233
+         1312           400           2388  2388  2388  2388  2388  2388  2385   2326   2268   2207
+         1969           600           2388  2388  2388  2388  2388  2388  2334   2276   2217   2159
+         2625           800           2388  2388  2388  2388  2388  2388  2283   2225   2167   2108
+         3281           1000          2388  2388  2388  2388  2388  2388  2232   2174   2116   2058
+         3937           1200          2388  2388  2388  2377  2364  2341  2181   2123   2065   2007
+         4593           1400          2388  2388  2363  2338  2325  2290  2130   2072   2014   1956
+         5249           1600          2376  2350  2325  2299  2286  2239  2079   2021   1963   1905
+         5906           1800          2337  2311  2286  2260  2246  2188  2028   1970   1912   1854
+         6562           2000          2298  2272  2247  2221  2195  2137  1977   1919   1861   1803
+         7218           2200          2259  2233  2208  2182  2144  2086  2583   1762    N/A    N/A
+         7874           2400          2220  2194  2169  2143  2093  2035
+                                                                           787    537    N/A    N/A
+         Max Altitude Before Derate (ft) 5049 4617 4184 3752 3536 3313
+
+         Max Altitude Before Derate (m) 1539 1407 1275 1144 1078 1010
+
+                              Prime Power Altitude Capability (kWm)
+
+         Ambient Operating Temp. (°F) 77.0 86.0 95.0 104.0 108.5 113.0    117.5  122.0  126.5  131.0
+
+         Ambient Operating Temp. (°C) 25.0 30.0 35.0 40.0 42.5 45.0       47.5   50.0   52.5   55.0
+
+         Altitude (ft)  Altitude (m)                                      2157   2157   2157   2091
+                                                                          2157   2157   2133   2067
+           0              0           2157  2157  2157  2157  2157  2157  2157   2157   2109   2042
+         656            200           2157  2157  2157  2157  2157  2157  2157   2148   2084   2018
+         1312           400           2157  2157  2157  2157  2157  2157  2154   2102   2050   1994
+         1969           600           2157  2157  2157  2157  2157  2157  2108   2056   2003   1951
+         2625           800           2157  2157  2157  2157  2157  2157  2062   2010   1957   1905
+         3281           1000          2157  2157  2157  2157  2157  2157  2016   1964   1911   1859
+         3937           1200          2157  2157  2157  2147  2136  2115  1970   1918   1865   1813
+         4593           1400          2157  2157  2135  2112  2101  2069  1924   1872   1819   1767
+         5249           1600          2147  2123  2100  2077  2065  2023  1878   1826   1773   1721
+         5906           1800          2111  2088  2065  2042  2029  1977  1832   1780   1727   1675
+         6562           2000          2076  2053  2030  2007  1983  1931  1786   1734   1681   1629
+         7218           2200          2041  2018  1995  1971  1937  1885  2282   1540    797     54
+         7874           2400          2006  1983  1959  1936  1891  1839
+                                                                           696    469    243     17
+         Max Altitude Before Derate (ft) 5002 4593 4184 3775 3571 3025
+
+         Max Altitude Before Derate (m) 1524 1400 1275 1151 1088 922
+
+Altitude derate data is based on a 2.2°C air temperature rise over ambient at the compressor inlet and 45°C LAT cooling system capability. Please contact Application
+Engineering if the air temperature rise over ambient exceeds this value.
+Please contact Application Engineering for operation above table temperature or altitude values.
+SAE AS210 Table A15 was referenced for standard day barometric pressure versus altitude.
+                                                                                                              FR60532 (Continued) Page 3
+
+General Engine Data                                                                                           3170634
+
+   Installation Drawing Number                                                                         Four Cycle ; Vee ; 16
+   Type
+   Aspiration                                                          Turbocharged and Low Temperature Aftercooled
+   Bore x Stroke
+   Displacement                                                        in x in (mm x mm)         6.25 x 7.48           (159 x 190)
+   Compression Ratio                                                                    in3 (L)       3672                 (60.2)
+   Dry Weight (Approximate)
+   Wet Weight (Approximate)                                                                                   14.5:1
+   Aftertreatment Weight (Approximate)
+   Moment of Inertia of Rotating Components                            lbm (kg)                  17460                 (7920)
+
+         with FW6080 Flywheel, SAE 00                                  lbm (kg)                  18893                 (8570)
+   Center of Gravity from Rear Face of Block
+   Center of Gravity Above Crankshaft Centerline                       lbm (kg)                  N/A                          (N/A)
+
+Engine Mounting                                                        lbm • ft² (kg • m²)       187                     (7.9)
+                                                                                                                       (1000.8)
+   Max Bending Moment at Rear Face of Block                            in (mm)                   39.4                  (218.4)
+
+Exhaust System                                                         in (mm)                   8.6
+
+   Max Allowable Static Bending Moment @ Exhaust Outlet Flange         lb • ft (N • m)           7634                  (10350)
+   Max Back Pressure at Standby Power (Exhaust Outlet)
+                                                                       lb • ft (N • m)           7                             (9)
+Air Induction System                                                                                                          (6.8)
+                                                                       in Hg (kPa)               2
+   Max Air Temperature Rise Over Ambient At Compressor Inlet                                                                   (4)
+   Max Intake Air Restriction                                          °F (°C)                   7.0
+                                                                                                                              (1.5)
+         With Normal Duty Air Cleaner and Clean Filter Element         in H2O (kPa)              6                            (N/A)
+         With Heavy Duty Air Cleaner and Clean Filter Element                                                                 (6.2)
+         With Dirty Filter Element                                     in H2O (kPa)              N/A
+
+Cooling System                                                         in H2O (kPa)              25
+
+   Jacket Water/ High Temperature Circuit Requirements                 psi (kPa)                 10                          (70)
+   Max Coolant Friction Head External to Engine (1500 rpm)
+   Engine Water Flow at Stated Friction Head External to Engine:       US gpm (L/m)                   442                  (1673)
+                                                                       US gpm (L/m)                   420                  (1590)
+            4 psi Friction Head (1500 rpm)                                                             42                   (159)
+            Maximum Friction Head (1500 rpm)                                US gal (L)                 11                  (75.8)
+   Coolant Capacity - Engine High Temperature Circuit                        psi (kPa)                 60                  (18.3)
+   Minimum Pressure Cap Rating at Sea Level                                       ft (m)         230 / 219             (110 / 104)
+   Max Static Head of Coolant Above Crankshaft Centerline                       °F (°C)          180 - 202              (82 - 94)
+   Max Coolant (Top Tank) Temperature for Standby/Prime Power                   °F (°C)
+   Thermostat (Modulating) Range                                                                                           (34.5)
+   Low Temperature Circuit (LTC) Requirements                          psi (kPa)                 5
+   Max Coolant Friction Head External to Engine (1500 rpm)                                                                  (526)
+   Aftercooler Water Flow at Stated Friction Head External to Engine:  US gpm (L/m)              139                        (503)
+            2.5 psi Friction Head (1500 rpm)                                                                                 (49)
+            Maximum Friction Head (1500 rpm)                           US gpm (L/m)              133
+   Max Coolant Temp into LTC @ 77°F (25°C) Ambient                                                                      (71 / 70)
+   Max Coolant Temperature into LTC @                                  °F (°C)                   120                    (46 - 54)
+         Limiting Ambient Conditions for Standby/Prime Power
+   Thermostat (Modulating) Range                                           °F (°C)               160 / 158                 (34.1)
+   Coolant Capacity - Engine Low Temperature Circuit                       °F (°C)               115 - 130
+                                                                       US gal (L)
+                                                                                                       9
+                                                                                                                FR60532 (Continued) Page 4
+
+Lubrication System                                                                    psi (kPa)       20             (138)
+                                                                                      psi (kPa)   60 - 70       (414 - 483)
+   Oil Pressure at Minimum Idle Speed
+   Oil Pressure at Governed Speed                                                       °F (°C)      250             (121)
+   Max Oil Temperature                                                              US gal (L)    92 - 100      (348 - 379)
+   Oil Capacity with OP OP 6108: Low - High                                         US gal (L)
+   Total System Capacity (with Spin-On Filters)                                                      105             (397)
+                                                                                   in Hg (kPa)
+Fuel System                                                                                       5             (16.9)
+                                                                                  in Hg (kPa)
+   Max Allowable Fuel Supply Restriction at Stage 1 Filter Inlet                        °F (°C)   10            (33.8)
+
+   Max Allowable Head on Injector Return Line                                   US gph (L/hr)     160           (71)
+         (Consisting of Friction Head and Static Head)                          US gph (L/hr)
+                                                                                                  263           (996)
+   Max Fuel Inlet Temperature                                                              volts
+   Max Supply Fuel Flow                                                                           116           (439)
+   Max Return Fuel Flow                                                                    CCA
+                                                                                            ohm   24
+Electrical System                                                                         amps
+                                                                                                  1800
+   System Voltage                                                                                 0.002
+    Minimum Recommended Battery Capacity                                                           N/A
+
+         Cold Soak @ 0 °F (-18 °C)                                              rpm               150
+    Max Starting Circuit Resistance
+                                                                                °F (°C)           10            (-12)
+    Max Current Draw of the System
+                                                                                rpm               700
+Cold Start Capability
+                                                                                rpm               900
+   Unaided Cold Start
+         Minimum Cranking Speed
+         Minimum Ambient Temp for Unaided Cold Start
+
+Performance Data
+
+   Minimum Low Idle Speed
+   Maximum Low Idle Speed
+
+Governed Engine Speed                                        rpm  STANDBY                           PRIME
+Gross Engine Power Output                          bhp (kWm)
+Brake Mean Effective Pressure                                          50 Hz                           50 Hz
+Friction Power                                         psi (kPa)       1500                            1500
+Intake Air Flow                                      hp (kWm)     3202 (2388)                     2893 (2157)
+Exhaust Gas Temp                                 ft3/min (L/sec)   462 (3186)                      417 (2876)
+Exhaust Gas Flow                                                    196 (146)                       196 (146)
+Air:Fuel Ratio                                           °F (°C)  5783 (2730)                     5363 (2532)
+Radiated Heat to Ambient                         ft3/min (L/sec)    896 (480)                       865 (463)
+Heat to JW Radiator                                               14307 (6753)                    13053 (6161)
+Heat to Exhaust                                BTU/min (kW)            24:1                           24.7:1
+* Heat to Fuel                                 BTU/min (kW)       12601 (222)                     11350 (200)
+Heat to Aftercooler Radiator                   BTU/min (kW)       37952 (668)                     35523 (625)
+Charge Air Flow                                BTU/min (kW)       96284 (1694)                    84944 (1494)
+Turbo Comp Outlet Pressure                     BTU/min (kW)         475 (8.4)                        475 (8.4)
+Turbo Comp Outlet Temp                         lb/min (kg/min)    35431 (624)                     30574 (538)
+                                                                    414 (188)                       383 (174)
+* This is the maximum heat rejection to fuel.          psi (kPa)    49.6 (342)                       45 (311)
+                                                         °F (°C)    479 (249)                       451 (233)
+
+1. The test figures quoted are from a single gen-set test and do not constitute a guarantee of performance for any particular engine. The data is subject to instrumentation, measurement, and engine to engine
+variability.
+2. Test reference procedures ISO 3744 and ANSI S12.54 as applicable.
+3. All data are "A" weighted and are rounded to the nearest dB.
+4. Engine with "typical Radiator and fan", Sound Power (dB).
+5. Engine Exhaust at 1 Meter from open stack, Sound Pressure (dB).
+                                                                      FR60532 (Continued) Page 5
+
+Change Log
+
+Date                  Author             Change Description
+                      QV641- Riya Patel  Releasing latest revision 3
+            4/7/2025
+

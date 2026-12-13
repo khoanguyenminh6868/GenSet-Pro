@@ -1,0 +1,1407 @@
+Technical ref.  YCAT222774
+
+Project name    38.7MW GAS ENGINE POWER  Date             12th November 2026
+
+                PLANT
+
+- Ref: YCAT222774
+- Project: 38.7MW GAS ENGINE POWER PLANT
+- Scope: 9 X CG260-16 GENSETS + Enclosures + Auxillaries
+
+                                                          Page 1 of 37
+Technical ref.  YCAT222774                          12th November 2026
+Project name    38.7MW GAS ENGINE POWER PLANT Date
+
+                             Index
+
+1 Scope of Supply...................................................................................................................................... 3
+2 Installed Projects .................................................................................................................................... 5
+3 Modular Power plant inside enclosure ................................................................................................... 6
+4 TECHNICAL OFFER FOR CG260-16.................................................................................................. 8
+
+   4.1 Power Plant Overview...................................................................................................................... 8
+      4.1.1 CG260 – Highest Availability and Reliability.......................................................................11
+      4.1.2 CG260 – Lowest Maintenance Cost ......................................................................................11
+
+   4.2 CATERPILLAR GAS GENERATOR: CG260-16.........................................................................12
+      4.2.1 Preliminary Process flow diagram .........................................................................................13
+      4.2.2 Engine Specifications ............................................................................................................14
+      4.2.3 Air Inlet System.....................................................................................................................14
+      4.2.4 Exhaust System......................................................................................................................14
+      4.2.5 Fuel System ...........................................................................................................................14
+      4.2.6 Ignition System......................................................................................................................15
+      4.2.7 Lubrication System................................................................................................................15
+      4.2.8 Mounting System...................................................................................................................15
+      4.2.9 Starting System......................................................................................................................15
+      4.2.10 General ..................................................................................................................................15
+      4.2.11 Cooling System......................................................................................................................16
+      4.2.12 Literature ...............................................................................................................................16
+      4.2.13 Genset Acceptance Test:........................................................................................................16
+      4.2.14 Generator Technical Data ......................................................................................................17
+      4.2.15 Engine control TEM EVO system .........................................................................................18
+      4.2.16 Auxiliaries Switchgear (HAS) ...............................................................................................19
+      4.2.17 Neutral Grounding Panel .......................................................................................................20
+
+   4.3 Drop over weatherproof enclosure for CG260-16...........................................................................21
+      4.3.1 Painting..................................................................................................................................21
+      4.3.2 Air Inlet .................................................................................................................................21
+      4.3.3 Cable access...........................................................................................................................21
+      4.3.4 Fluid tie in..............................................................................................................................21
+      4.3.5 Piping:....................................................................................................................................21
+      4.3.6 Internal lighting .....................................................................................................................22
+      4.3.7 Access doors ..........................................................................................................................22
+      4.3.8 Cable access...........................................................................................................................22
+      4.3.9 Emergency stop push buttons ................................................................................................22
+      4.3.10 Exhaust gas system ................................................................................................................22
+      4.3.11 Fire detection: ........................................................................................................................22
+
+   4.4 Electrical system .............................................................................................................................23
+      4.4.1 One Master Control Panel (ZAS) ..........................................................................................23
+      Picture may differ from the actual views...............................................................................................24
+      4.4.2 Medium Voltage Step-down 11/0.4kV Auxiliary Transformer .............................................25
+      4.4.3 Black start disel GENSET to feed GENSET auxillaried during start up ...............................25
+      4.4.4 One Low Voltage Distribution Panel to feed GENSET Auxiliaries ......................................26
+
+   4.5 One Medium Voltage Switchgears rated 11kV:..............................................................................27
+5 GENERAL NOTES...............................................................................................................................29
+6 ANNEX I: Scope Matrix .......................................................................................................................31
+
+                                                    Page 2 of 37
+Technical ref.  YCAT222774
+
+Project name    38.7MW GAS ENGINE POWER PLANT  Date  12th November 2026
+
+                1                   Scope of Supply
+
+1.1 Power Plant Scope of supplies:
+
+• NINE (9) New Caterpillar Natural Gas Operation Gen-set CG260-16 - 4300ekW @ 1PF at
+    ISO Conditions 10,500 V - 50 HZ -1000 RPM – Continuous Power – Open Package with
+    the below attachments:
+             o Base engine and MV alternator.
+             o TEM engine Control System (Engine Control Panel).
+             o Lube oil Heat Exchanger.
+             o Air Starting Motor.
+             o Zero-pressure gas Controlled system.
+
+• Balance of plant includes the following:
+             o 9 X Remote Cooling radiators sets.
+             o 9 X Exhaust Gas Silencer
+             o 9 X HT and LT Circuits Pumps
+             o 9 X HT and LT Circuits Expansion Vessels
+             o 9 X HT and LT Circuits Three-way valves
+             o 9 X Air Bottle 2000L
+             o 4 X Electric air compressor 30bar
+             o 9 X Pre-pressure Gas Train Max. 2-6bar.
+             o 4 X Neutral ground resistor (NGR) one for each genset bus section
+             o 9 X Auxiliary & Synchronization Panel (HAS)
+
+• Fourteen (9) Drop over weather proof enclosure including the following:
+             o Enclosure walls and roof
+             o Cables inside enclosure
+             o Ventilation fans
+             o Enclosure floor is the concrete base.
+             o Inlet and outlet louvers
+             o All piping inside enclosure for the following:
+                      - Cooling piping
+                      - Air starting piping
+                      - Lubrication piping
+                      - Exhaust piping with insulation
+
+                                                                                  Page 3 of 37
+Technical ref.  YCAT222774
+
+Project name    38.7MW GAS ENGINE POWER PLANT   Date  12th November 2026
+
+• Electrical system includes the following:
+             o 1 X Main Low voltage power distribution panel feeding HAS panels including the
+                  followiing:
+                           o 4 X Incomers from step down transformers
+                           o 1 X Incomers from Black start diesel generator
+                           o 4 X Bus couplers
+                           o 4 X Bus sections
+                           o 17 X outgoings to feed GENSETS auxillary panel and treatment skid
+                           o Containerzied control room for low voltage panel.
+
+             o 4 X Step down tranformer feeding genset low voltage auxillary panels
+                           o Transfrormers
+                           o Containerized air ventilated room.
+
+             o 1 X Black start diesel generator for feeding genset auxillaries and treatment skid
+
+             o 2 X ISO40 containers for storage area.
+
+             o 2 X ISO 40 containers for maintenance area.
+
+• Medium voltage switch gear 11 KV including the following:
+             o 9 X Incomers each rated 630A
+             o 4 X Outgoings each rated 1250A to feed 11/132 KV Transformers
+             o 4 X Bus couplers rated 1250A
+             o 4 X Load break switches 630A to feed low voltage transformer
+             o 4 X Bus sections each rated 1250A.
+             o 4 X ISO 40 Containarized control room air conditioned.
+
+1.2 Services
+
+• Sea-Worthy Packing.
+• Project Management of our scope of supplies.
+• Commissioning of our scope of supplies.
+• Standard Documentation
+
+                                                                              Page 4 of 37
+Technical ref.  YCAT222774
+Project name
+                38.7MW GAS ENGINE POWER PLANT  Date  12th November 2026
+
+                2           Installed Projects
+
+                                                     Page 5 of 37
+Technical ref.     YCAT222774
+
+Project name       38.7MW GAS ENGINE POWER PLANT  Date  12th November 2026
+
+                3  Modular Power plant inside enclosure
+
+                                                        Page 6 of 37
+Technical ref.  YCAT222774
+
+Project name    38.7MW GAS ENGINE POWER PLANT  Date  12th November 2026
+
+                                                     Page 7 of 37
+Technical ref.     YCAT222774
+
+Project name       38.7MW GAS ENGINE POWER PLANT  Date       12th November 2026
+
+                4         TECHNICAL OFFER FOR CG260-16
+
+ 4.1 Power Plant Overview
+
+Design Conditions
+
+     • Engine Room Maximum Inlet air temperature: 35°C.
+     • Air Rel. Humidity: Max. 50%.
+     • Altitude: 100 mASL.
+     • NOx emission: 500 mg/Nm³ @ 5% O2
+
+Combustion Gas
+
+     • Type: Natural Gas.
+     • Methane Number: 70 MN
+     • LHV: 11,1kWh/Nm3
+     • Denisty: 0.85kg/Nm3
+
+Gen-set Configuration
+
+     • Genset Model: CG260-16 4300ekW 1PF@ ISO Condition
+     • Configuration:9 X CG260-16 Continious operation
+     • Voltage: 10.5kV with +/- 10% range.
+     • Speed / Frequency: 1000 rpm / 50 Hz
+     • Operation Mode: Island Parallel operation.
+
+Total power at different site conditions and ISO conditions will be as follow:
+
+                Altitude       Ambient  Power per unit    Qunatity Total power plant power
+
+100 meter                      45 C     4,300 kWe         9  38.7 MW
+
+                                                             Page 8 of 37
+Technical ref.  YCAT222774
+Project name
+                38.7MW GAS ENGINE POWER PLANT  Date  12th November 2026
+
+Power plant layout sample:
+
+Medium voltage Single line diagram:
+Low voltage Single line diagram
+
+                                                     Page 9 of 37
+Technical ref.  YCAT222774
+
+Project name    38.7MW GAS ENGINE POWER PLANT  Date  12th November 2026
+
+Transient Response
+
+Z Load acceptance A Load rejection PN [%] Actual power in percent, in relation to rated power
+LS [%] Maximum permissible load acceptance and load rejection in percent, in relation to rated
+power.
+*Final Gen-set Rating will be advised after getting Customer 100% gas composition and site operating conditions. For more details,
+please check Gen-set performance date in each case. Please check Technical Bulletin 0199-99-3017 for the approved combustion
+gas qualities for the operation of CAT CG engines.
+**Values may be changed if gas analysis or site conditions changed.
+
+                                                     Page 10 of 37
+Technical ref.  YCAT222774                                12th November 2026
+Project name    38.7MW GAS ENGINE POWER PLANT Date
+
+High Availability
+
+Long maintenance intervals and general overhaul only after 80,000 Oh allow
+an operation of 10 years without general overhaul
+
+High Reliability
+
+Anti-knock-control and cylinder balancing protect the engine from
+overload and ensure a reliable operation
+
+Lowest Lube Oil Consumption
+
+Improved components reduce lube oil consumption and save up to
+4000 l compared to other engines.
+
+High Profitability
+
+Miller valve timing and optimized compression ratios ensure high
+efficiency and low fuels costs – more profit for your plant.
+
+Varieties of Gases and Gas Qualities
+
+Highly efficient operation with every type of gas due to adapted
+pistons, gas-mixer and latest control systems
+
+High Performance under Every Condition
+
+State-of-the-art turbocharger A140 with Waste gate ensures full
+performance even under high temperatures and higher altitudes
+
+4.1.1 CG260 – Highest Availability and Reliability        Gas Quality
+
+4.1.2 CG260 – Lowest Maintenance Cost                     High
+
+                                Maintenance plan      Oh  4,000
+
+                               First service*         Oh  4,000
+                           Spark plug change
+                    Cylinder heads overhaul (latest)  Oh  40,000
+                             general overhaul
+                                                      Oh  80,000
+
+                                                          Page 11 of 37
+Technical ref.  YCAT222774
+Project name
+                38.7MW GAS ENGINE POWER PLANT  Date  12th November 2026
+
+                4.2 CATERPILLAR GAS GENERATOR: CG260-16
+
+                            Picture may differ from actual gen-set
+                                                                                               Page 12 of 37
+Technical ref.  YCAT222774
+
+Project name    38.7MW GAS ENGINE POWER PLANT  Date  12th November 2026
+
+4.2.1 Preliminary Process flow diagram
+
+Notes:
+The P&I diagram is simply showing the hydraulic embedding of the aggregate.
+All heat data is based on assumed standard conditions. Deviations from the standard conditions can result
+in a change of values within the heat balance, and must be taken into consideration in the layout of the
+cooling circuit/equipment (intercooler; JW cooling; ...).
+
+                                                                                                              Page 13 of 37
+Technical ref.   YCAT222774
+
+Project name     38.7MW GAS ENGINE POWER PLANT                          Date              12th November 2026
+
+4.2.2 Engine Specifications
+
+Make:                                                           Caterpillar.
+Type of Engine:                                                 Four-Stroke, Natural Gas Fired Fuel
+Application:                                                    Power Generation, Continuous Power*
+
+Aspiration:                                                     Turbocharged Aftercooled
+Arrangement - No. of Cylinders:                                 V-16
+
+Bore:                                                           260 mm
+
+Stroke:                                                         320 mm
+
+Displacement:                                                   272 L
+
+Compression Ratio:                                              12:1
+
+Gen-set Rated Power:                                            4300ekW @ unity PF at ISO Conditions
+
+Rated Speed:                                                    1000 RPM
+
+Mode of Operation:                                              Island parallel Mode
+
+Setting Up System:                                              Powerhouse
+
+* Output available without varying load for an unlimited time.
+
+** Please check the attached GAS ENGINE SITE SPECIFIC TECHNICAL DATA.
+
+4.2.3    Air Inlet System
+
+    •    Microfiber dry air filter with a visual service indicator, in cassette design, Lateral air supply
+         with console, supplied as loose parts.
+    •    Special hoses with accessories for connection between gas-air mixer and air filter.
+
+4.2.4    Exhaust System
+
+    •    Exhaust turbocharger.
+    •    Exhaust Silencer – Industrial grade 15dB(A) (shipped loose).
+    •    Exhaust backpressure sensor.
+    •    Stainless steel expansion joints with counter flange (shipped loose).
+
+4.2.5    Fuel System
+
+    •    Multi-gas mixer for dosage of the gas-air mixture for each cylinder bank.
+    •    Throttle organ (rotary valve) with electric actuator for the speed and power control.
+    •    Electronic control and monitoring of the air-gas mixture at the mixer-actuator with the TEM
+         system.
+    •    Flexible connection of the gas line to the gas-air mixer.
+    •    Zero-Pressure Gas Control Train, designed for an inlet pressure of 150 mbar with a
+         permissible accuracy of AC 10 with a pressure fluctuation frequency < 10/ h.
+    •    Pre-pressure Gas Train with Max. Inlet of 2-6bar.
+
+                                                                                          Page 9 of 37
+Technical ref.  YCAT222774                          12th November 2026
+Project name    38.7MW GAS ENGINE POWER PLANT Date
+
+4.2.6  Ignition System
+
+    •  Non-wearing, high-voltage ignition system controlled by microprocessors with low-voltage
+       distribution, one ignition coil per cylinder.
+    •  Anti-knock control with knock sensor monitoring (one sensor per two cylinders).
+
+4.2.7  Lubrication System
+
+    •  Gear type lube oil pump.
+    •  Lube oil heat exchanger, Installed.
+    •  Oil filter in the mainstream.
+    •  Immersion probe for oil level monitoring (min. /max.)
+    •  Electrical pre-lubrication pump used also for engine emptying for oil change by switching a
+       three-way valve.
+    •  Two solenoid valves with connection parts for lube oil inlet.
+    •  Flexible hoses for lube oil inlet and outlet connections.
+    •  One Oil separator for ventilation of the crankcase with integrated filtering of the oil,
+       Shipped loose.
+    •  One vacuum regulator for mounting on the oil separator, Shipped loose.
+    •  Integrated oil temperature sensor.
+    •  Integrated oil pressure sensor.
+
+4.2.8  Mounting System
+
+    •  Non-flexing, torsion-resistant steel construction for supporting the engine and generator.
+    •  One set of maintenance-free steel spring elements with height adjustment for easy
+       alignment of the gen-set on the on-site foundation, Shipped loose.
+
+4.2.9  Starting System
+
+    •  Compressed air starting motor with inlet pressure 20 – 30 bar, attached air bottle and air
+       compressor.
+
+4.2.10 General
+
+    • Paint according to industrial standards - Caterpillar Yellow.
+    • One Can Repair Paint - Cat-yellow EATY008.
+    • Torsion-elastic, axial plug-in flange coupling for connection of engine and generator.
+
+                                                    Page 15 of 37
+Technical ref.  YCAT222774                                              12th November 2026
+Project name    38.7MW GAS ENGINE POWER PLANT Date
+
+4.2.11 Cooling System
+
+    • Two-stage mixture cooler for re-cooling (low temperature level in a separate cooling
+         circuit).
+
+    • HT & LT Cooling Circuit Pumps electrically operated (Shipped loose).
+    • HT & LT Cooling Circuit Expansion Vessels (Shipped loose).
+    • Lube Oil Heat Exchanger (Shipped loose).
+    • Mixture cooling circuit three-way valves with electric actuator - 24V DC (Shipped loose).
+    • Engine cooling circuit three-way valves with electric actuator - 24V DC (Shipped loose).
+    • Remote horizontal cooling radiator – maximum Ambient Temperature 47˚C (Shipped
+
+         loose).
+    • Electric Preheating.
+    • Engine HT Circuit Sensors and Accessories:
+
+             o Temperature Sensor.
+             o Differential Pressure Switch.
+    • Mixture aftercooler LT Circuit Sensors and Accessories:
+             o Temperature Sensor.
+             o Water low level switch
+             o Differential Pressure Switch.
+
+4.2.12 Literature
+
+    • Language on the labelling of the gen-set: English (US)
+
+4.2.13 Genset Acceptance Test:
+
+    • After quality tests and setting up on the test bench, the following test runs are carried out:
+
+     Measuring Point                   Duration in minutes              Number of measurements
+100 % ISO - power at rated  up to operation value within the tolerance               1
+
+            speed                              range                                 1
+     50 % ISO - power                     in steady state
+
+• The following measured values are provided:
+    Power, speed, lubricating oil pressure, gas consumption at methane number 80, efficiency,
+    intake air temperature, exhaust gas temperature after turbine, receiver pressure, O2 dry,
+    exhaust gas emission NOx (Reference: 5% O2 in dry exhaust gas), frequency, voltage,
+    power factor.
+
+                                                                        Page 16 of 37
+Technical ref.  YCAT222774
+
+Project name    38.7MW GAS ENGINE POWER PLANT  Date  12th November 2026
+
+   4.2.14 Generator Technical Data         TDPS, Marelli, or Equivalent (depending on supply chain)
+                                           4300ekw @ Unity Power Factor at ISO Conditions
+Brand*                                     10,500 V (Nominal voltage setting ±10 % UN).
+Rating (Continous) at ISO Conditions       50 Hz
+Voltage                                    1000 RPM
+Frequency                                  Class "F"
+Speed                                      Self-Excited
+Insulation                                 IP23 acc. to IEC 60034-5.
+Excitation                                 IC01 acc. to IEC 60034-6
+Protection degree                          5/6
+VentilationType
+Winding Pitch                              Digital Voltage Regulator.
+Voltage Regulator:                         Included (2 Sets of 3 PT100) (One Per Phase + One
+Generator Winding Temperature Monitoring:  Spare Set)
+                                           240 V ±5%, 4 x 150 W
+Anti-Condensation space heaters:
+
+*CES reserves the right to change the alternator supplier and type during offer period. The genset data may thereby
+change slightly. The power output will not change. CES will confirm the alternator type, brand and alternator data sheet
+with the order confirmation.
+
+                                                     Page 17 of 37
+Technical ref.  YCAT222774                          12th November 2026
+Project name    38.7MW GAS ENGINE POWER PLANT Date
+
+4.2.15 Engine control TEM EVO system
+
+The Total Electronic Management (TEM) system involves controlling and monitoring all functions
+of a gas engine, as well as the engine auxiliary drives in one unit. Its monitoring functions protect
+the engine against impermissible boundary conditions and guarantee a long service life.
+
+The TEM EVO system comprises three components:
+    • I/O Controller (installed in Auxiliary Switchgear).
+    • Operating computer (15" TFT monitor and the graphic user interface, installed in Auxiliary
+         Switchgear).
+    • Gen-set switch cabinet ("AGS").
+
+Functions:
+    • Automatic program flow for starting and stopping the gas engine gen-set
+    • Exhaust emissions Control at low NOx values
+    • Integrated digital engine speed and power control.
+    • Monitoring of all sensors in the gen-set.
+    • Monitoring of the engine cooling water.
+    • Control and monitoring of the lube oil circuit.
+    • Test mode for verification of connected actuators, sensors and auxiliary gen-set.
+    • Electronic line recorder for measured values for control and diagnostic purposes.
+    • Electronic operating log to record warning, fault and operating messages.
+    • Electronic operating hour meter with breakdown into five load ranges.
+    • Option to connect an operating computer.
+    • Engine cooling water control: the cooling water circulation control actuates a three-way
+         valve to ensure an optimum cooling water temperature. At partial load, the cooling water
+         inlet temperature is increased.
+    • Mixture cooling circuit controls the mixture cooling water outlet temperature by actuating a
+         control valve in the mixture cooling water circuit; monitors the receiver temperature
+    • Serial coupling for data exchange
+    • Anti-knock control.
+    • Monitoring of the generator bearing temperatures.
+    • Recording and Monitoring of bearing temperature (main engine bearing temperature in the
+         TEM EVO to protect the engine. If the threshold value is exceeded, depending on the
+         magnitude of the exceedance, a warning is triggered first and then a fault.
+    • Activation of the exhaust gas waste gate, measurement of the position of the control
+         device and operation of the actuator
+    • Table cooler control for mixture cooling and engine cooling circuit.
+
+                                                    Page 18 of 37
+Technical ref.  YCAT222774
+
+Project name    38.7MW GAS ENGINE POWER PLANT  Date               12th November 2026
+
+4.2.16 Auxiliaries Switchgear (HAS)
+
+Gen-set auxiliary panel with synchronization facility and to supply power to Gen-set’s auxiliaries.
+
+Auxiliaries Control
+    • Pre-lubrication pump.
+    • Intercooling Circuit Water Pump.
+    • Engine Cooling Circuit Water Pump.
+    • Electric Pre-heater
+    • Control and Starter Battery charger.
+    • Control valve Mixture cooling circuit.
+    • Control valve Engine cooling circuit.
+    • Radiator fan motors.
+    • Alternator anti condensation heater
+    • TEM AGS Panel
+
+Synch Module:
+    • Its function is to perform Synchronization and load sharing between Gen-sets used for
+         automatically start and stop the engine, indicating the operational status and fault
+         conditions by means of an LCD display.
+
+Protection Relays:
+    • Overcurrent (50/51)
+    • Over/Under voltage (27/59)
+    • Over/Under frequency (81 O/U)
+    • Reverse Power (kW) (32)
+    • Overcurrent (50/51)
+
+Measurements:
+    • Generator voltage (L1-L2, L2-L3, L3-L1, L1-N, L2-N, L3-N).
+    • Generator current (L1, L2, L3).
+    • Generator frequency.
+    • Generator power (VA, W, var).
+    • Battery control voltage.
+    • Breaker status.
+
+                                                                  Page 19 of 37
+Technical ref.  YCAT222774
+
+Project name    38.7MW GAS ENGINE POWER PLANT  Date                   12th November 2026
+
+Genset Control Overview:
+
+4.2.17 Neutral Grounding Panel
+
+    • Switchboard: free standing, metal enclosed
+    • Cable entry: from bottom
+    • Door hanging side: Standard right
+    • Limiting earth fault current
+    • 11 KV Line to Line
+    • Operating Voltage, 6.35 Kilovolts Line to Neutral.
+    • IP23 Enclosure placed inside IP55 control room air conditioned
+
+                                                                      Page 20 of 37
+Technical ref.  YCAT222774
+
+Project name    38.7MW GAS ENGINE POWER PLANT  Date                            12th November 2026
+
+       4.3 Drop over weatherproof enclosure for CG260-16
+
+• The container is durable, weather-resistant steel, treated for corrosion resistance.
+• Enclosure will be fixed on concrete base.
+• Enclosure will be shipped loose panel sheets.
+• Enclosure floor will be the concrete base.
+• Sound level 85 dBA @ 7 meters +/- 3dBA
+• Enclosure final dimensions will be accurately mentioned during detailed engineering phase.
+
+4.3.1 Painting
+
+    • The complete container will be finish painted, interior and exterior
+
+4.3.2  Air Inlet
+
+    •  Intake and combustion air shall enter through louver. These will be installed in the back of
+       the container and sized for the requirements of the installed genset.
+    •  Ventilation fans suitable for GENSET ventilation.
+    •  Air inlet and outlet are fixed louvers.
+    •  Filters on enclosure air inlet to make enclosure degree of protection IP44
+
+4.3.3 Cable access
+
+    • A load cable access area will be provided for easier load cable access.
+
+4.3.4 Fluid tie in
+
+    • Fuel in and lubricant oil drain, routed outside the container with adequate valve size.
+
+4.3.5  Piping:
+
+    •  All piping inside enclosure are installed.
+    •  Cooling piping between enclosure and roof mounted radiator is included.
+
+                                                                                Page 21 of 37
+Technical ref.  YCAT222774                          12th November 2026
+Project name    38.7MW GAS ENGINE POWER PLANT Date
+
+4.3.6  Internal lighting
+
+    •  Lamps will be provided in the generator set compartment.
+    •  These will be fluorescent type 2x40 Watt, high quality type, warm white colour, and
+       installed in lighting fixture, safety guard, rapid start removable ballast and starter,
+    •  improving power factor capacitor, and prismatic covers.
+       One lighting switch and one socket will be installed at each entrance door
+
+4.3.7  Access doors
+
+    •  Gasketed access doors are provided for the generator set compartment.
+    •  All doors are equipped with steel hinges and latches with provisions for locking.
+
+4.3.8  Cable access
+
+    •  A load cable access area will be provided in the side of the enclosure for easier load cable
+       access.
+    •  A side gland plate will be provided in the enclosure to connect customer cables to the
+       generator.
+    •  A cover plate will be screw secured over the opening.
+
+4.3.9  Emergency stop push buttons
+
+    •  Two (2) emergency stop push buttons will be installed outside the enclosure.
+    •  One at each side of the enclosure located near to the personal door, wired to shutdown
+       circuit of the generator control system.
+
+4.3.10 Exhaust gas system
+
+    • One (1) exhaust gas silencer, shipped loose, will be provided. Interconnecting carbon steel
+         piping from the engine exhaust outlet to the roof is readily prepared for easy connect with
+         the exhaust silencer.
+
+    • Exhaust piping and muffler support system.
+
+4.3.11 Fire detection:
+
+    • Enclosure includes 2 X gas detectors and 2 X heat detectors.
+    • Firefighting panel will give an alarm in case of excess heat or any gas leakage.
+    • 2 X Manual CO2 cylinders 9 KG will be placed inside enclosure.
+
+                                                    Page 22 of 37
+Technical ref.  YCAT222774                          12th November 2026
+Project name    38.7MW GAS ENGINE POWER PLANT Date
+
+                            4.4 Electrical system
+
+4.4.1 One Master Control Panel (ZAS)
+
+4.4.1.1 Control Panel Design / Basic Scope of Supply
+
+    • Single frame cabinet, steel sheet design with front doors, bag for documents inside.
+    • Protection type IP 42, rubber sealed door, painted acc. to RAL 7035, cable entry possible
+
+         from top or bottom, with support rail for incoming cables.
+    • Capable to operate in ambient temperatures +5°C to +40°C; nameplates are white with
+
+         black letters.
+    • To be installed in customer control room.
+
+4.4.1.2 Dimensions
+
+    • Height: 2000mm + 100mm base.
+    • Depth: 600mm.
+    • Width: at least 800mm
+
+4.4.1.3 Common Control Panel Components:
+
+    • S7-1200 PLC set with required all modules.
+    • 10'' Touch Screen HMI
+    • Relays/Contactors
+
+4.4.1.4 The following PCS process pictures will be provided:
+
+    • 1 x Total plant view.
+    • 9 x Gen-set overview.
+
+4.4.1.5 Master Functions:
+
+    • Data coupling from TEM to Simatic S7 PLC.
+    • Data coupling from generator multi-functional device to Simatic S7 PLC.
+    • Display of operating and fault messages (TEM and generator data) of all gas gen-sets on
+
+         the operating panel.
+    • Visualization of the operation and fault messages (TEM and generator data) of all gas gen-
+
+         sets on the touch panel.
+    • Test run.
+
+                                                              Page 23 of 37
+Technical ref.  YCAT222774                          12th November 2026
+Project name    38.7MW GAS ENGINE POWER PLANT Date
+
+4.4.1.6 Visualisation of the operation and fault messages (EMCP and
+         generator data) of all gas Gen-sets in touch panel
+
+         • Size: 10 Inch
+         • The following system pictures (English) are visualized:
+
+             o Electrical single line diagram of the entire system with gen-sets and alternator and
+                  mains transformer (if any) symbols
+
+             o Central display of all operation and failure messages from the TEM modules (gas
+                  engine) and the multifunctional relays (alternator) via interface
+
+             o Configuration of all the other necessary settings / controls, etc. (language and user
+                  management)
+
+4.4.1.7 Sample of Common Control Panel monitored parameters
+
+                Picture may differ from the actual views
+
+                                                                                             Page 24 of 37
+Technical ref.  YCAT222774                                               12th November 2026
+Project name    38.7MW GAS ENGINE POWER PLANT Date
+
+4.4.2 Medium Voltage Step-down 11/0.4kV Auxiliary Transformer
+
+                Designed to supply the Gas units’ Auxiliary panels only
+
+Manufacturing Standards                             IEC60076
+
+Product Type                                        Oil type
+
+Rated Voltages HV / LV (kV)                         11 / 0.4 kV
+
+Frequency (HZ)                                      50
+
+Cooling                                             ONAN
+
+Tapping Range & No of Taps                          ±2 x 2.50%
+
+(HV, Off-Load Tap Changer)
+
+Max. Ambient Temperature °C                         40
+
+Vector Group                                        Dyn11
+
+Oil Temperature Rise (C)                            50
+
+Winding Temperature Rise (C)                        55
+
+4.4.3 Black start disel GENSET to feed GENSET auxillaried during start up
+
+                                                                         Page 25 of 37
+Technical ref.  YCAT222774
+
+Project name    38.7MW GAS ENGINE POWER PLANT  Date  12th November 2026
+
+4.4.4 One Low Voltage Distribution Panel to feed GENSET Auxiliaries
+
+4.4.4.1 Incomers:
+
+    • 5 X incomers MCCB (1 from diesel black start genset + 4 from Auxillary transformers)
+
+4.4.4.2 Outgoings:
+
+    • 16 X 400A MCCB, MANUAL FIXED to feed gensets auxillaries panels + 2 spares
+    • 1 X 2500A MCCB MANUAL FIXED to feed Treatment
+
+4.4.4.3 Bus bar
+
+    • MAIN COPPER BUSBAR
+    • EARTH COPPER BUSBAR
+    • Bus couplers
+
+4.4.4.4 Cable entry
+
+    • CABLE ENTRY – BOTTOM
+
+4.4.4.5 Terminals
+
+    • The terminals have a minimum rating of at least 1,5 at operating intensity.
+    • Terminals for the secondary C.T.´s are rate at least 2,5 at operating intensity
+
+4.4.4.6 Enclosure
+
+    • Standard, freestanding, sheet steel.
+    • Painting: RAL 7035
+    • Cable entry: from bottom
+    • Operating Voltage
+    • Nominal voltage: 400 VAC, 50 Hz
+    • Form: 1
+
+                                                                                                              Page 26 of 37
+Technical ref.  YCAT222774                          12th November 2026
+Project name    38.7MW GAS ENGINE POWER PLANT Date
+
+                4.5 One Medium Voltage Switchgears rated 11kV:
+
+11kV Metal Enclosed or Cladded type Switchgear compartment MVSG with the below general
+features:
+
+         • Rated Voltage: 12KV
+         • Protection Degree: IP3X.
+         • Placed inside IP55 air conditioned container.
+         • RAL 7035 or Equivalent
+         • Installation: Indoor.
+         • Cable Entry: Bottom.
+         • Copper bus bar.
+         • Short circuit withstand 25KA/1s for Incoming & outgoing cells.
+         • 9 Incoming Panels 630 A (For Gas units)
+         • 4 X Outgoing Panel 630 A to feed Step up transformers
+
+             11/132KV
+         • 4 X Outgoing LBS Panel 200 A (For Auxiliary Transformer).
+         • 4 X bus couplers each 1250A
+         • 4 X bus sections
+         • Metering Cells.
+         • One DC System for the MVSG only.
+         • Containerized control room
+
+Fourteen Incomers Each Consisting of:
+
+                 1 C.B. cubicle – 11 KV – 630A Vacuum circuit breaker (or equivalent)
+                    Includes: -
+
+                ▪ 1 BREAKER CLOSING COIL
+                ▪ 1 OPENING RELEASE FIRST SHUNT TRIPCOIL
+                ▪ 1 Earthing Switch
+                ▪ 3 CT
+                ▪ 3 PT
+                ▪ 1 Microprocessor based Relay
+
+Four Outgoing Each Consisting of:
+
+                 1 C.B. cubicle – 11 KV – 1250A Vacuum circuit breaker (or equivalent) Includes: -
+                ▪ 1 BREAKER CLOSING COIL
+                ▪ 1 OPENING RELEASE FIRST SHUNT TRIPCOIL
+                ▪ 1 Earthing Switch
+                ▪ 3 CT
+                ▪ 1 Microprocessor based Relay
+
+                                                    Page 27 of 37
+Technical ref.  YCAT222774
+
+Project name    38.7MW GAS ENGINE POWER PLANT  Date  12th November 2026
+
+Four Outgoing Each Consisting of:
+
+              1 LBS cubicle – 11 KV – 200A Load Break Switch Includes: -
+              ▪ 1 Earthing Switch
+
+Metering Cells Each Consisting of:
+              ▪ 3 PT 11000/V3 110/V3 110/V3
+              ▪ 1 analogue voltmeter
+              ▪ 1 voltmeter selector switch
+
+Containerized control room:
+              ▪ 4 X ISO 40 enclosures side by side
+              ▪ Internal Lighting
+              ▪ Air conditioned
+              ▪ Common control panel will be placed inside
+              ▪ MV switchgear will be placed inside
+              ▪ Main low voltage power distribution panel will be placed inside.
+
+                                                                                  Page 28 of 37
+Technical ref.  YCAT222774
+
+Project name    38.7MW GAS ENGINE POWER PLANT  Date  12th November 2026
+
+                5           GENERAL NOTES
+
+• Our offer doesn’t include any Electrical, Mechanical materials and installation such as
+    (Power & control cables, piping.... etc.) / civil works or any related materials.
+
+• Supplying DC and AC source required for service are out of our scope.
+
+• Please note that standard Caterpillar product has been quoted and their design
+    specifications will apply. Any items, which are not listed in the standard specification, are
+    not included.
+
+• Definition of Continuous power: Output available without varying load for an unlimited
+    time. Average power output is 70 – 100% of the continuous power rating. Typical peak
+    demand is 100% of continuous rated ekW for 100% of operating hours. Continuous power
+    is in accordance with ISO8528. Fuel stop power in accordance with ISO3046
+
+• Standards: Caterpillar products in this Quote Meets or Exceeds International
+    Specifications: AS1359, CSA, IEC60034-1, ISO3046, ISO8528, NEMA MG 1-22, NEMA
+    MG 1-33, UL508A, 72/23/EEC, 98/37/EC, 2004/108/EC
+
+• Our offer is limited to what is mentioned, please note that any items not mentioned
+    explicitly in our offer is not included in our scope.
+
+• Generator transient response: Please note that generator set transient response is
+    solely dependent on customer load characteristics and cannot be guaranteed on a general
+    basis. Please submit your loads for calculation of transient response for the genset system
+
+• Exhaust Emissions are as per manufacture factory standards of emissions and this quote
+    does not include any emissions treatment.
+
+• Our offer does not include potential or current transformers. Potential transformers
+    are not included as they are assumed to be a part of the customer Switchgear. No
+    Measuring or Protection Current transformers are provided with our offer. No Differential
+    current transformers are provided with our offer.
+
+• Offer does not include load bank for testing.
+
+• The Noise level is as per Factory standards and attenuated to 85 dBA @ 7 meters with
+    sound enclosure
+
+• This Quote doesn’t include below unless otherwise stated clearly in the offer:
+
+      • Electromechanical & installation works.
+
+      • Power plant complete earthing system.
+
+      • Power plant lightning protection system.
+
+      • Power plant lighting system.
+
+      • Spare parts.
+
+      • Fluids first fill of Gen-sets.
+
+                                                     Page 29 of 37
+Technical ref.  YCAT222774
+
+Project name    38.7MW GAS ENGINE POWER PLANT  Date  12th November 2026
+
+• CG260 Gen-sets can NOT be Black started and added diesel genset for black starting/
+• First fill Oil and coolant are not included in this offer.
+• Our offer is limited to what is mentioned, please note that any items not mentioned
+
+    explicitly in our offer is not included in our scope
+• This Quote does not include Synchronization with Grid
+• Site conditions considered:
+
+         1. Maximum Ambient: 47C
+         2. Altitude: 800m
+         3. Relative humidity: 60%
+• Genset painting is according to CATERPILLAR standards.
+• Genset packing and preservation is according to CATERPILLAR recommendations and
+    standards.
+• Customer shall advise available area at site to check gensets applicability to fit in place.
+• Hydrogen sulfide (H2S) in gas shall not exceed 10 PPM.
+• This Quote does not include Natural Gas Flow meters for Gen-set.
+• Quote is based on safe area installation; no hazard location requirements is considered in
+    the offer
+• Please send dite load details, nature and sequence to check genset applicability to handle
+    it.
+• GENSET Loading shall follow below loading steps
+
+                                                     Page 30 of 37
+                    Technical ref.  YCAT222774                                12th November 2026
+                    Project name    38.7MW GAS ENGINE POWER PLANT Date
+
+Project 9 X CG260-16                6            ANNEX I: Scope Matrix
+
+                                    GCU 38.7MW power plant @ OMV power plant
+
+                                                 Scope Of Supply
+
+ITEM                                DESCRIPTION        QTY Caterpillar Contractor            Comments
+
+   A    Mechanical supplies                            9                √          On common steel base
+                                                                                   plate with generator
+  A.1   Engine Set Package
+                                                       9                √
+A.1.1   Caterpillar CG260-16 - 4300eKW Engine
+                                                       9                √
+A.1.2   Base frame without integrated oil tank
+A.1.3   Elastic genset mounting                        9                √
+A.1.4   Elastic coupling
+A.1.5   Fasteners                                      9                √
+A.1.6   Crankcase ventilation
+A.1.7   Coolant preheat V                              9                √
+A.1.8   Coolant expansion joints water / oil
+A.1.9   Pre Lubrication Genset - 400 / 690 / 460 V     9                √
+A.1.10  Additional parts for lubrication system 230 V
+A.1.11  Air filter, frontal air supply, with console   9                √
+        Primer and Topcoat for Genset - Cat-yellow
+A.1.12  EATY008                                        9                √
+        Repair Paint - Cat-yellow EATY008
+A.1.13  Compressed air control train                   9                √
+A.1.14
+        ENGINE GENSET ACCESSORIES                      9                √
+  A.2
+A.2.1   Engine configuration                           9                √
+A.2.2   Basic parts
+A.2.3   Exhaust gas system                             9                √
+A.2.4   Exhaust expansion joint
+A.2.5   Exhaust turbo charger                          9                √
+A.2.6   Cooling system
+A.2.7   Torsional vibration damper                     9                √
+A.2.8   Fly wheel
+A.2.9   Starter equipment                              9                √
+A.2.10  Engine Mounting
+A.2.11  Speed and load regulation                      9                √
+A.2.12  Ignition device
+                                                       9                √
+
+                                                       9                √
+
+                                                       9                √
+
+                                                       9                √
+
+                                                       9                √
+
+                                                       9                √
+
+                                                       9                √
+
+                                                       9                √
+
+                                                       9                √
+
+                                                                              Page 31 of 37
+Technical ref.            YCAT222774                     Date      12th November 2026
+Project name              38.7MW GAS ENGINE POWER PLANT
+                                                                √           Included inside enclosure
+A.2.13 Gas mixer                                    9           √
+                                                                √           Included inside enclosure
+A.2.14 TEM Engine monitoring and control            9
+                                                                √           Included inside enclosure
+A.2.15 Primer and Topcoat Engine - Primer           9                       Included inside enclosure
+                                                                √           GENSET mounted
+A.3 Air intake system                                                       Included inside enclosure
+                                                                √            4 compressors to
+A.3.1 Air filter, frontal air supply, with console  9           √           serve 9 gensets
+                                                                √
+set of installation material (Piping, Valves,
+                                                                √
+A.3.2 Elbows, Flex. Joints, Supports, ,             9
+                                                                √
+Works…etc.) for Air duct                                        √
+                                                                √
+A.4 Exhaust system                                              √
+                                                                √
+A.4.1 Exhaust Gas Silencer                          9
+                                                                √
+A.4.2 Counter Flange                                9           √
+                                                                √
+A.4.3 Sensor                                        9           √
+
+set(s) of installation material (Piping,                        √
+
+A.4.4 Valves, Elbows, Supports, Works…etc.) for     9
+
+exhaust gas system(s)
+
+A.5 Fuel System
+
+A.5.1 Inlet Fuel Pressure Regulator                 9
+
+A.5.2 Zero-pressure Gas train 80mbar                9
+
+A.5.3 Pre-pressure gas train 6bar                   9
+
+A.5.4 Gas Fuel Line                                 9
+
+set of installation material (Piping, Valves,
+
+A.5.5 Elbows, Flex. Joints, Supports, ,             9
+
+Works…etc.) for Gas fuel system
+
+A.6 Air starting system
+
+A.6.1 Starter equipment                             9
+
+A.6.2 Air bottle                                    9
+
+A.6.3 Air starting motor                            9
+
+Air piping set of installation material (Piping,
+
+A.6.4 Valves, Elbows, Flex. Joints, Supports, ,     9
+
+Works…etc.) for Gas fuel system
+
+A.6.5 Air compressor                                4
+
+                                                                   Page 32 of 37
+       Technical ref.      YCAT222774                             12th November 2026
+       Project name        38.7MW GAS ENGINE POWER PLANT Date
+                                                                           Included inside enclosure
+ A.7   Cooling system After cooling                   9        √           Included inside enclosure
+A.7.1  Cooling Water Pump
+A.7.2  Three-Way-Valve                                9        √
+A.7.3  Sensors
+A.7.4  Shut Off Valve                                 9        √
+A.7.5  Expansion Vessel
+                                                      9        √
+
+                                                      9        √
+
+A.7.6 Cooling radiators                               9        √
+
+       set of installation material (Piping, Valves,
+
+A.7.7 Elbows, Flex. Joints, Supports, Works…etc.) 9            √
+
+       for Cooling system
+
+A.8 ENGINE COOLING SYSTEM
+
+A.8.1 Lube Oil Heat Exchanger                         9        √
+
+A.8.2 Cooling water pump                              9        √
+
+A.8.3 Three-way valve                                 9        √
+
+A.8.4 Sensors and Accessories                         9        √
+
+A.8.5 Throttle Valve                                  9        √
+
+A.8.6 Shut-off valve                                  9        √
+
+A.8.7 Expansion vessel                                9        √
+
+A.8.8 Cooling radiators                               9        √
+
+       set of installation material (Piping, Valves,
+
+A.8.9  Elbows, Flex. Joints, Supports, ,              9        √
+       Works…etc.) for Cooling system
+
+                                                                  Page 33 of 37
+       Technical ref.            YCAT222774                              12th November 2026
+       Project name              38.7MW GAS ENGINE POWER PLANT Date
+                                                                        √
+A.10 Enclosure for CG260-16
+                                                                                   On common steel base
+A.10.1 Enclosure for CG260-16                           9            √            plate with engine
+                                                                                  Installed on alternator
+A.10.2 Roof for enclosure                               9            √  √
+
+A.10.3 Walls for enclosure                              9            √
+
+A.10.4 Enclosure floor (concrete)                       9
+
+A.10.5 Ventilation fans inside enclosure                9            √
+
+A.10.6 Inlet louvers                                    9            √
+
+A.10.7 Outlet louvers                                   9            √
+
+A.10.8 All internal piping (GAS, cooling, Vent, etc..)  9            √
+
+A.10.9 All internal cabling                             9            √
+
+       Fire detection system ( 2 X heat detectors +                  √
+
+A.10.10 2 X Some detector + 2 X alarm bell + 1X fire    9
+
+       alarm panel)
+
+A.10.11 2 X 9KG CO2 cylinders                           9            √
+
+A.10.12 All air starting piping                         9            √
+
+A.10.13 Insulation for exhaust piping.                  9            √
+
+A.10.14 Separate compartment for control panel          9            √
+
+A.10.15 Separate compartment for air starting           9            √
+
+B Electrical Items
+
+ B.1   Alternator                                       9            √
+B.1.1  11 KV - 4300EKW
+
+B.1.2 set of generator protection relays and CT's       9            √
+
+B.1.3  Power cables between genset and MV               9
+       switchgear
+ B.2   Neutral ground resistor                          1            √
+B.2.1
+       NGR panel
+
+B.2.2 set of generator protection CT's                  9            √
+
+B.2.3 Power cable between genset terminal box and NGR 9 √
+
+B.3 Control panel
+
+B.3.1 TEM Control panel                                 9            √
+
+B.3.2 Control harness between genset and control panel 9 √
+
+                                                                        Page 34 of 37
+       Technical ref.    YCAT222774                                                 12th November 2026
+       Project name      38.7MW GAS ENGINE POWER PLANT Date
+                                                                                   √ As per layout drawings
+B.4 Genset Auxiliaries panel (HAS panel)                                                      attached
+
+B.4.1 Synchronization                                                      9    √  √ As per layout drawings
+                                                                                              attached
+B.4.2 GENSET Auxiliary power distribution                                  9    √
+                                                                                   √ As per layout drawings
+B.4.3 Genset protection                                                    9    √             attached
+
+B.4.4 Control cables between genset and control panel 9 √                          √ As per layout drawings
+                                                                                              attached
+B.4.5 Auxiliaries power cables between genset and control panel 9 √
+                                                                                   √
+B.5 Low voltage system
+
+       Low voltage power distribution panel to feed
+
+       each genset auxiliary panel with incomers
+
+       and 9 outgoings as follows:
+
+B.5.1 - Incomers 1 from Low voltage black start                            1    √
+
+       diesel genset 4 from step down
+
+       transformer
+
+       - Outgoings: 16 to feed 9 genets HAS
+
+       pAaunxeililasr+ies2 psopwareersc+ab1lefosrbteretwatemeennlot wskid
+
+B.5.2 voltage common panel and each genset                                 Set
+
+       panel
+
+B.5.3  Step down transformer to feed genset                                4    √
+       auxiliaries
+
+B.5.4 Auxiliaries power cables between step down set
+           transformer and low voltage common panel
+
+       Medium voltage power cables between
+
+B.5.5 medium voltage switchgear and step-down                              set
+
+       transformer
+
+B.5.6 Low voltage diesel genset for black start                            1    √
+
+       Low voltage Auxiliaries power cables
+
+B.5.7 between black start genset and low voltage                           1
+
+       common panel
+
+B.6 Common control panel
+
+B.6.1  Common control panel to be placed at                                1    √
+       customer control room
+
+B.6.2 Control cables between each genset control Set
+           panel and common control panel
+
+                                                                                   Page 35 of 37
+       Technical ref.        YCAT222774                              12th November 2026
+       Project name          38.7MW GAS ENGINE POWER PLANT Date
+                                                                    √
+B.7 Medium Voltage System 11KV                                      √
+
+B.7.1 Incomer breaker                              9             √  √
+                                                                    √
+B.7.2  Bus couplers                                4             √  √
+B.7.3  Load break switched for step down                            √
+B.7.4  transformers                                4             √  √
+       Out going breaker
+                                                   4             √            Commissioning included
+
+B.7.5  Bus sections                                2             √        Page 36 of 37
+B.7.6
+       MV power cables between Genset and          set
+       Switch Gear
+
+B.7.7 MV power cables between Switch Gear and set
+           customer loads
+
+B.8 Electrical items inside enclosure
+
+B.8.1 Indoor lighting                                 as √
+                                                   required
+
+B.8.2 Emergency Indoor lighting                       as √
+                                                   required
+
+B.8.3 Power receptacles                               as √
+                                                   required
+
+B.8.4 Cable trays                                     as √
+                                                   required
+
+B.8.5 Cable glands                                    as √
+                                                   required
+
+B.8.6 Control cables inside enclosure                 as √
+                                                   required
+
+B.8.7 Auxiliary power cables inside enclosure         as √
+                                                   required
+
+B.8.8 Low voltage enclosure auxiliaries MCC           as √
+                                                   required
+
+B.9.14 Inlet Feed Compressor                       1
+
+B.9.15 Pressurized tanks for LPG residuals as per Set
+            requirements from skid manfacturer
+
+C Installations
+
+C.1 Mechanical installation
+
+C.1.1 Enclosure walls, roof and support structure  9
+
+C.1.2 All required installation materials          9
+
+C.1.3 All shipped loose piping inside enclosure    9
+
+C.1.4 Ground plates                                9
+
+C.1.5 Installation drawings                        1
+
+C.1.6 Supervision on installation at site for 90 days 9          √
+       Technical ref.        YCAT222774                              12th November 2026
+       Project name          38.7MW GAS ENGINE POWER PLANT Date
+                                                                    √
+C.2 Electrical installation                                         √
+                                                                    √
+C.2.1 All control cables inside enclosure         9                 √
+                                                                    √
+C.2.2 All power auxiliaries’ cables inside enclosure 9
+                                                                              Commissioning included
+C.2.3 Cable trays                                 9
+                                                                    √
+C.2.4 Electrical installation material            9                 √
+                                                                    √
+C.2.5 Installation drawings                       1                 √
+                                                                    √
+C.2.6 Supervision on installation at site for 90 days 9          √  √
+
+C.3 Civil work                                                      √
+                                                                    √
+C.3.1 Base plate required dimensions                 as √
+                                                  required
+
+C.3.2 Civil consultancy                              as
+                                                  required
+
+C.3.3 Back filling                                   as
+                                                  required
+
+C.3.4 Soil investigation                             as
+                                                  required
+
+C.3.5 Civil work activities                       9
+
+C.3.6 Shed for treatment skid                     1
+
+C.3.7 Base plate design requirements                 as
+                                                  required
+
+  D    Services                                      as √
+ D.1   Transportation                             required
+D.1.1  FCA charges port of Shipping
+                                                     as
+D.1.1  Customs, Clearance, taxes, duties          required
+
+D.1.1  Shipping from Port to Site                    as
+ D.2   Engineering & Documentation                required
+
+D.2.1 Operating instructions                      1              √
+
+D.2.2 Maintenance instructions                    1              √
+
+D.3 Commissioning
+
+D.3.1 Commissioning                               1              √
+
+D.3.2 Accommodation and transportation at site    1                 √
+
+D.4 Training at site
+
+D.1.1 Training on operation during commissioning  1              √
+
+D.5 Consumables
+
+D.5.1 Lubrication oil                             9                 √  separate offer
+
+D.5.2 Coolant                                     9                 √  separate offer
+
+D.6 Parts
+
+D.6.1 Commissioning spares                        9                 √  separate offer
+
+D.6.2 Operating spares                            9                 √  separate offer
+
+                                                                       Page 37 of 37
+
