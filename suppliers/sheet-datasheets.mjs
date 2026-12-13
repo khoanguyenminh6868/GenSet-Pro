@@ -48,6 +48,8 @@ const NAMING = {
 // names none (voltgent's "6aa8fb1be0be3.pdf", kaihua's "20250830094639252.pdf") leaves the check to the sheet's own text.
 const compact = (x) => String(x).toUpperCase().replace(/\.PDF$/, "").replace(/[^A-Z0-9]/g, "");
 const byFile = (file) => ({ group: file, variant: "", byText: true, fits: (g) => /^\d+\.pdf$|^[0-9a-f]{12,}\.pdf$/i.test(file) || compact(file).startsWith(compact(g)) });
+// aurora-generators (pdf-edge, 13/12/2026): "agi28p-e_specifications.pdf" prints "AGi28P".
+NAMING["aurora-generators"] = byFile;
 NAMING["kaihua-genset"] = byFile;
 // PDF đợt 1a: landtop names most sheets with 10 random letters ("3ZTm3PBjcf.pdf"), some with the set ("LTP10P.pdf").
 NAMING["landtop-fuzhou"] = (file) => { const b = byFile(file); return { ...b, fits: (g) => b.fits(g) || (/^[A-Za-z0-9]{10}\.pdf$/.test(file) && !/^LTP/i.test(file)) }; };
@@ -67,6 +69,33 @@ function webSets(id, skip) {
     sets.get(k).push({ kind: o.kind, model: o.model, freq: o.freq ?? null, n: o.n, line: o.line });
   }
   return sets;
+}
+// PDF câu 8 (Khoa 13/12/2026): a sheet that does not fit the web as one of its rows is still taken when it is
+//   (a) a set the web does not name → its own model;
+//   (b) a set the web names with ANOTHER engine → its own configuration (catalog key model + engine, the Tổ máy tab and the standard
+//       split a model of 2+ engine keys: the sheet's figures and the web row's never meet);
+//   (d) a set the web writes in a row naming its engine AND another code ("WP10D320E200 6M16G350/5") → the configuration of that row
+//       (catalog.js sheetConfigs links the sheet row to it).
+// Not taken: a sheet code that is only the web code CUT (a proper start or end of it, keyOf: voltgent "CURSOR13TE2A." of
+// "CURSOR13TE2A.S551", pauway "D31" of "YC6TC840-D31"): the same engine written short, neither its own configuration nor the web's
+// (that would be guessing the rest of the code); a sheet of another frequency than the web row of the same engine.
+// sheetTake(sets, o, text) → { take: true, kind: "web" | "moi" | "cau-hinh-rieng" | "hai-dong-co", why } | { take: false, why }.
+export function sheetTake(sets, o, text) {
+  const why = webFit(sets, o);
+  if (!why) return { take: true, kind: "web", why: null };
+  if (why === "model chưa có trên web") return { take: true, kind: "moi", why };
+  if (why.startsWith("web ghi thêm động cơ khác cùng dòng")) return { take: true, kind: "hai-dong-co", why };
+  if (why.startsWith("động cơ khác web")) {
+    const k = C.keyOf(o.engine), webs = [...new Set(sets.get(C.gensetKeyOf(o.genset)).filter((x) => x.kind === "engine").map((x) => x.model))];
+    // Cut = a proper start / end of the web code that the sheet's own text writes in full elsewhere ("FPT R24MANS01.23A01" heading
+    // over the cut cell "R24MANS01.23A0"; "| 发动机规格 | YC6TC840-D31" under the cut head "D31"). A start the sheet never writes
+    // longer is another engine (kaihua KH-250GF "NTA855-G1" ≠ web "NTA855-G1A").
+    const words = new Set(String(text || "").split(/[\s|，,；;:：()（）]+/).filter(Boolean).map((w) => C.keyOf(w)));
+    const cut = webs.filter((m) => { const w = C.keyOf(m); return w.length > k.length && (w.startsWith(k) || w.endsWith(k)) && words.has(w); });
+    if (cut.length) return { take: false, why: `mã tờ chỉ là phần của mã web (${cut.join(", ")}): cùng mã viết cắt, không nạp` };
+    return { take: true, kind: "cau-hinh-rieng", why };
+  }
+  return { take: false, why };
 }
 function webFit(sets, o) {
   const w = sets.get(C.gensetKeyOf(o.genset));
@@ -174,21 +203,30 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
       if (sum(C.sheetPick(id, o.rows)) !== sum(o)) { (log.reread = log.reread || []).push(`${l.url}\t${o.genset}`); continue; }
       const k = C.gensetKeyOf(o.genset) + "|" + C.keyOf(o.engine);
       if (!cand.has(k)) cand.set(k, []);
-      cand.get(k).push({ l, d, o, why: webFit(sets, o) });
+      cand.get(k).push({ l, d, o, ...sheetTake(sets, o, d.text) });
     }
+    // A sheet kept before keeps its n (sources, CUT_JOIN_LINES and the standard's ids name it); a sheet taken now for the first
+    // time gets the next n after every n used (PDF câu 8: the sheets of (a) / (b) / (d) come after the 1,148 of PDF đợt 1).
+    const oldN = new Map(old.filter((t) => !keepOld(t) && t.url).map((t) => [t.url, t.n]));
+    const used = new Set([...keptN, ...oldN.values()]);
+    let next = Math.max(n - 1, ...[...used].filter((x) => x >= FIRST && x <= LAST)) + 1;
+    log.taken = { web: [], moi: [], "cau-hinh-rieng": [], "hai-dong-co": [] };
     for (const [, cs] of cand) {
-      const fit = cs.filter((c) => !c.why);
+      const fit = cs.filter((c) => c.take);
       if (fit.length !== 1) {
-        for (const c of cs) (c.why === "model chưa có trên web" ? log.notOnWeb : c.why ? log.webDiff : log.ambiguous).push(`${c.l.url}\t${c.o.genset}\t${c.o.engine}\t${c.why || `${fit.length} tờ cùng model + động cơ khớp web`}`);
+        for (const c of cs) (c.why === "model chưa có trên web" ? log.notOnWeb : !c.take ? log.webDiff : log.ambiguous).push(`${c.l.url}\t${c.o.genset}\t${c.o.engine}\t${!c.take ? c.why : `${fit.length} tờ cùng model + động cơ nhận được${c.why ? ` (${c.why})` : ""}`}`);
         continue;
       }
       for (const c of cs) if (c !== fit[0]) log.sameSet.push(`${c.l.url}\t${c.o.genset}\t${c.why}`);
-      const { l, d, o } = fit[0];
-      if (n > LAST) throw new Error(`vượt dải ${FIRST}–${LAST}: dừng, không ghi gì`);
-      saved.push({ n, body: `URL: ${d.url}\nAccessed: ${opt("--accessed") || new Date().toISOString().slice(0, 10)}\nFrom: ${l.from}\n\n${d.text}\n` });
-      found.push({ n, url: d.url, title: `Datasheet: ${o.genset}`, from: l.from, header: [], rows: o.rows });
-      n++;
+      const { l, d, o, kind, why } = fit[0];
+      const at = oldN.get(d.url) ?? next++;
+      if (at > LAST) throw new Error(`vượt dải ${FIRST}–${LAST}: dừng, không ghi gì`);
+      log.taken[kind].push(`${at}\t${d.url}\t${o.genset}\t${o.engine}\t${why || ""}`);
+      saved.push({ n: at, body: `URL: ${d.url}\nAccessed: ${opt("--accessed") || new Date().toISOString().slice(0, 10)}\nFrom: ${l.from}\n\n${d.text}\n` });
+      found.push({ n: at, url: d.url, title: `Datasheet: ${o.genset}`, from: l.from, header: [], rows: o.rows });
     }
+    found.sort((a, b) => a.n - b.n);
+    saved.sort((a, b) => a.n - b.n);
     groups.clear();
   }
   for (const [g, ls] of groups) {
