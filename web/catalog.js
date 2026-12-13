@@ -2559,7 +2559,7 @@
       const headerText = (t.header || []).join(" ");
       const title = String(t.title || "");
       const titleHead = title.split(/\s[|–-]\s|\|/)[0];
-      const tFreq = freqIn(headerText + " " + title + " " + captionOf(s, t0));
+      const tFreq = captionWins(s, t0) ? freqIn(captionOf(s, t0)) : freqIn(headerText + " " + title + " " + captionOf(s, t0));
       const hEng = brandIn(headerText, ENGINE_BRANDS), hAlt = brandIn(headerText, ALT_BRANDS);
       const tEng = brandIn(titleHead, ENGINE_BRANDS), tAlt = brandIn(titleHead, ALT_BRANDS);
       const base = { supplierId: s.id, n: t.n, table: ti, title };
@@ -3073,6 +3073,8 @@
     // "50/60Hz" (hai tần số); minsun n105 bảng GF-C25 "(60Hz)" và n109 bảng GF-S15 "(50Hz)", acepow n101 bảng APYD-20 / YND485D "60HZ …" và
     // n233 "60HZ …" (dòng ngay dưới bảng ghi tần số kia: không rõ dòng nào của bảng nào, để trống); rise n121 (dòng đầu trùng bảng khác của
     // trang). awt-aiweite có chú thích như vậy nhưng tiêu đề / tên trang đã cho tần số, thêm vào không đổi bản ghi nào: không đưa vào.
+    // Soát #1568: bỏ minsun n111 bảng GF-P30 thứ hai (nằm dưới "| … QUOTATION (0Hz)", nguồn in sai; trước đây nhận nhầm "(50Hz)" của bảng
+    // trên) và hai dòng acepow (n101 YSD490D, n188 APYD-7) không đổi bản ghi nào. minsun n109: xem CAPTION_WINS.
     ["minsun-motor", 101, "| GF-P80 | 80 | 64 | 1104A-44TG2 | SY-A 224G", "| PERKINS DIESEL GENERATOR SET QUOTATION (50Hz)"],
     ["minsun-motor", 101, "| GF-P80 | 80 | 100 | 1104A-44TG2 | SY-A 224G", "| PERKINS DIESEL GENERATOR SET QUOTATION (60Hz)"],
     ["minsun-motor", 105, "| GF-C20 | 20 | 16 | 4B3.9-G11 | SY-A 184ES", "| CUMMINS DIESEL GENERATOR SET QUOTATION (50Hz)"],
@@ -3080,7 +3082,6 @@
     ["minsun-motor", 108, "| GF-W20 | 20 | 16 | WP2.3D30E201 | SY-A 184ES", "| WEICHAI DIESEL GENERATOR SET QUOTATION (60Hz)"],
     ["minsun-motor", 109, "| GF-S20 | 20 | 16 | 4Z2.3-G12 | SY-A 184ES", "| SDEC SHANGCHAI DIESEL GENERATOR SET QUOTATION (60Hz)"],
     ["minsun-motor", 111, "| GF-P20 | 20 | 16 | 404A-22G1 | SY-A 184E", "| PERKINS DIESEL GENERATOR SET QUOTATION (50Hz)"],
-    ["minsun-motor", 111, "| GF-P30 | 30 | 24 | 1103A-33G | SY-A 184F", "| PERKINS DIESEL GENERATOR SET QUOTATION (50Hz)"],
     ["minsun-motor", 112, "| GF-P9 | 9 | 7 | 403D-11G | SY-A 164B", "| PERKINS DIESEL GENERATOR SET QUOTATION (50Hz)"],
     ["minsun-motor", 112, "| GF-P10 | 10 | 12.5 | 403D-15G | SY-A 164B", "| PERKINS DIESEL GENERATOR SET QUOTATION (60Hz)"],
     ["minsun-motor", 113, "| GF-I15 | 15 | 12 | JE493DB-04 | SY-A 164D", "| ISUZU DIESEL GENERATOR SET QUOTATION (50Hz)"],
@@ -3093,9 +3094,7 @@
     ["minsun-motor", 118, "| GF-Y10 | 10 | 8 | YD385D | SY-A 164B", "| YANGDONG DIESEL GENERATOR SET QUOTATION (50Hz)"],
     ["minsun-motor", 118, "| GF-Y10 | 10 | 8 | YD380D | SY-A 164A", "| YANGDONG DIESEL GENERATOR SET QUOTATION (60Hz)"],
     ["acepow-fuan", 101, "| APYD-20 | 16 | 17.6 | 20 | 22 | BC184E | 18", "| 50HZ YANGDONG DIESEL GENERATOR 20KVA"],
-    ["acepow-fuan", 101, "| YSD490D | 21KW/1500rpm | 16KW | Mechanical | Vertical, Water cooling, four stroke | Direct injector | 4", "| 50HZ YANGDONG DIESEL GENERATOR 20KVA"],
     ["acepow-fuan", 113, "| APYD-12 | 12 | 13.2 | 15.0 | 16.5 | BC164D | 12.8", "| 50HZ YANGDONG DIESEL GENERATOR 15KVA SPECIFICATION"],
-    ["acepow-fuan", 188, "| APYD-7 | 7 | 8.8 | BC164B | YD380D | 10KW/1500rpm | Mechanical | 3 | 1.357 | ≤260", "| 50HZ YANGDONG DIESEL GENERATOR SPECIFICATION"],
     ["rise-power", 110, "| RDL28 | 28/35 | 30.8/38.5 | D226B-3D | LSA43.2S1 | 1650×760×1350 | 2500×1000×1500 | 720 | 1450", "| Deutz Series Generator Set 50Hz 230V/400V"],
     ["rise-power", 110, "| RDL32-60 | 32/40 | 35.2/44 | D226B-3D | LSA43.2S1 | 1650×760×1350 | 2500×1000×1500 | 720 | 1450", "| Deutz Series Generator Set 60Hz 220V/440V"],
     // web-dot-5 PR 1 (điều phối 13/12/2026, Khoa duyệt đợt 5): walter-yangzhou "| 50HZ" / "| 60 HZ" và ettes-power "| … (50Hz, 1500rpm)"
@@ -3190,6 +3189,12 @@
   // caption gives that row no frequency (it stays as the header / title say, here none) instead of two records at 50 and 60 Hz.
   // Only the suppliers listed (CAPTION_BOTH_IDS): mecca-power n151 writes "Dual Frequency Engine" over both tables, its rows stay as before.
   const CAPTION_BOTH_IDS = ["walter-yangzhou", "ettes-power"];
+  // Caption over page title (Khoa duyệt 13/12/2026 "theo bảng", soát #1568): minsun-motor n109 is named "50Hz SDEC Shangchai Diesel
+  // Generator…" but its second table sits under the heading "60Hz SDEC Diesel Generator Specifications" and the caption "| SDEC SHANGCHAI
+  // DIESEL GENERATOR SET QUOTATION (60Hz)": that table is 60 Hz. An explicit list [supplier, n, the saved FIRST row word for word]; elsewhere
+  // a caption that disagrees with the title / header still leaves the table without a frequency.
+  const CAPTION_WINS = [["minsun-motor", 109, "| GF-S20 | 20 | 16 | 4Z2.3-G12 | SY-A 184ES"]];
+  const captionWins = (s, t) => { const r0 = String(t.rows?.[0] ?? "").trim(); return CAPTION_WINS.some((e) => e[0] === s.id && e[1] === +t.n && e[2] === r0) && !!captionOf(s, t); };
   const captionBoth = (s, t, line) => {
     if (!CAPTION_BOTH_IDS.includes(s.id)) return false;
     const hz = (c) => (/\b50\s*hz\b/i.test(c) ? 50 : /\b60\s*hz\b/i.test(c) ? 60 : null);
