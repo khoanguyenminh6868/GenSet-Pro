@@ -97,6 +97,46 @@
         "Engine model: 12V190ZDT1-1"
       ],
       "file": "sources/repower-gas/1001.md"
+    },
+    {
+      "n": 1002,
+      "url": "https://img.waimaoniu.net/1159/300kw%2050Hz%20Technical%20Specification.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| 300kw | Gas"
+      ],
+      "file": "sources/repower-gas/1002.md"
+    },
+    {
+      "n": 1003,
+      "url": "https://img.waimaoniu.net/1159/1900kw%20Natural%20Gas%20Genset(20V).pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| 1900KW Natural GAS GEN-SET | 1900kW/1000rpm"
+      ],
+      "file": "sources/repower-gas/1003.md"
+    },
+    {
+      "n": 1004,
+      "url": "https://img.waimaoniu.net/1159/Main%20specification%20of%201.2MW%20gas%20genset.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| 1200 | Kw, 50 Hz Gas Genset Technical"
+      ],
+      "file": "sources/repower-gas/1004.md"
+    },
+    {
+      "n": 1005,
+      "url": "https://img.waimaoniu.net/1159/Main%20specification%20of%203.5MW%20gas%20genset.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| 3500 | Kw, 60 Hz Gas Genset Technical"
+      ],
+      "file": "sources/repower-gas/1005.md"
     }
   ],
   "confidence": "medium",
@@ -181,6 +221,104 @@
         "| Cooling | Fan cooling",
         "| Stable voltage regulating rate | Single running: ±1%",
         "| Instantaneous voltage regulating rate | -15%~+20% UN"
+      ]
+    },
+    {
+      "n": 1002,
+      "title": "Datasheet: 300GF-T",
+      "header": [],
+      "rows": [
+        "| 300kw | Gas",
+        "| Repower | Energy",
+        "Genset",
+        "| Model of genset | 300GF-T",
+        "| Model of engine | JC15D/T",
+        "| Rated power | 300kw/375kVA",
+        "| Rated voltage | 415V AC Three phrases",
+        "| Rated frequency | 50 Hz",
+        "| Rated power factor | 0.8（lagging）",
+        "| Governor | Electrical controller",
+        "| Starting method | 24V DC motor",
+        "| Cooling method | Water cooling",
+        "| Overall dimension | 3701×1345×1701 mm",
+        "| Net weight | 3900 Kg",
+        "Gas engine",
+        "| Model of engine | JC15D/T",
+        "| Rated power | 350 Kw",
+        "| No. of cylinder and | layout | 6-cylinder,L type",
+        "| Total displacement | 15.2 L",
+        "Alternator"
+      ]
+    },
+    {
+      "n": 1003,
+      "title": "Datasheet: 1900GF-TK1",
+      "header": [],
+      "rows": [
+        "| 1900KW Natural GAS GEN-SET | 1900kW/1000rpm",
+        "Displacement--------------------------------------144.6L",
+        "1900GF-TK1 natural gas generating set are powered by model L20V190ZLT-2 gas engine produced",
+        "| Model | 1900GF-TK1",
+        "| Rated Power | kW | 1900",
+        "| Rated Frequency | Hz | 50",
+        "| Rated Voltage | V | 400",
+        "| Rated PF | 0.8",
+        "| Weight | kg | 22000",
+        "| Dimension | mm | 7410×2335×2740"
+      ]
+    },
+    {
+      "n": 1004,
+      "title": "Datasheet: 1200GF-T",
+      "header": [],
+      "rows": [
+        "| 1200 | Kw, 50 Hz Gas Genset Technical",
+        "| Repower | Energy",
+        "1.2 Genset technical parameters",
+        "| Model of genset | 1200GF-T",
+        "| Model of engine | H16V190ZLT2-2",
+        "| Rated power | 1200/1500 (kw/kva)",
+        "| Rated frequency | 50 Hz",
+        "| Rated power factor | 0.8（lagging）",
+        "| Governor | EGS-02 electrical controller (WOODWARD)",
+        "| Starting method | 24V DC motor",
+        "| Cooling method | Water cooling",
+        "| Overall dimension | 7452×2180×2540 mm",
+        "| Net weight | 19000 kg",
+        "2.2 Technical parameters of gas engine",
+        "| Model of engine | H16V190ZLT2-2",
+        "| Rated power | 1300 kw",
+        "| No. of cylinder and layout | 16-cylinder, 60°V type",
+        "| Compression ratio | 10:1",
+        "| Total displacement | 97.53 L",
+        "Section3. Alternator"
+      ]
+    },
+    {
+      "n": 1005,
+      "title": "Datasheet: 3500GF-T",
+      "header": [],
+      "rows": [
+        "| 3500 | Kw, 60 Hz Gas Genset Technical",
+        "| Repower | Energy",
+        "| 1.2 Genset technical | parameters",
+        "| Model of genset | 3500GF-T",
+        "| Model of engine | 16V26/32T",
+        "| Rated power | 3500/4375 (kw/kva)",
+        "| Rated frequency | 60 (hz)",
+        "| Rated power factor | 0.8 lagging",
+        "| Governor | HEINZMANN(GERMANY)",
+        "| Starting method | Pneumatic starting motor",
+        "| Cooling method | Water cooling system with upstanding radiator",
+        "| Overall dimension | 9400×2900×3700 (mm)",
+        "| Net weight | 70000 (kg)",
+        "2.2 Technical parameters of gas engine",
+        "| Model of engine | 16V26/32T",
+        "| Rated Power | 3780 (kw)",
+        "| No. and layout of cylinders | 16-cylinder, V-type",
+        "| Total displacement | 272 (L)",
+        "| Manufacturer | CNPC Jichai Power Company Limited",
+        "Section3. Alternator"
       ]
     }
   ]
