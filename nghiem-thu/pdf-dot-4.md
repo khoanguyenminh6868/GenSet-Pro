@@ -6,12 +6,15 @@
 - rehlko-controls: 0 model, cùng site rehlko → chỉ tải rehlko (một lần).
 - Bước 2 XONG: bảng xếp loại ở mục 1 (dưới). Tóm lại: 11 NCC có tờ MỘT tổ máy đọc được (genlitec, mpmc-powertech, gfe-power, biao-xiamen, shanhua, younes-bros, maverick, powerco, genesal, plus-power, repower-gas / jichai: máy khí); 4 NCC chỉ có bảng nhiều model (deman, aj, kingway, rehlko: cần bộ đọc catalog từ chữ của #1626, chưa vào main); 13 NCC chỉ tài liệu chung / sản phẩm khác; ảnh để đợt 3: gfe 77, denyo 16, biao 8, caterpillar 2.
 - fengmao-weifang (NCC ô ước nhiều nhất, 864): KHÔNG nạp — 117 tờ là trang bán hàng in ra PDF, "Model Number" ghi dải công suất ("100KW", "30-1000KW"), tiêu đề và số không khớp nhau.
-- Bước 3: ĐANG LÀM (thứ tự theo ô ước: mpmc → gfe → biao → genlitec → shanhua → …).
-- PR: chưa có.
+- Bước 3: PR 1 XONG — **PR nháp #1646** `pdf-dot-4/pr1`, SHA **61fe113d** (base main 0d72ecc5): mpmc-powertech 373 tờ (546 bản ghi, toàn model mới) + gfe-power 32 tờ (30 mới, 2 bảng cũ cùng URL đọc lại). Bộ đọc `mpmcM` (2 mẫu) + `gfeG`.
+- Kiểm PR 1: mã riêng 12.904 giá trị có nguyên văn trong chữ đúng tờ → 0 thiếu; nhãn / ô / công suất / tần số / mã 10.780 mục → 0 sai thật. spec-diff 0 đổi, 630 thêm; theo nội dung 0 mất (26 "mất" là ghép theo vị trí bảng), đảo vai 0, chuẩn hoá 0. verify 0 lỗi · quality qua · tab-to-may-so 0 lệch · test 3.151 đạt / 0 lỗi / 2 bỏ qua. Top 30: đang đo.
+- Ô mâu thuẫn nguồn bỏ bằng `drop` tường minh: mpmc 11 (nén D1146T, 12V4000 G23, QSK38-G1 / G8, QSNT-G6 / G4X, QSK19-G12, 2206D-E13TAG3; nòng 404J-22G; YC6K600-D30 dung tích + nòng), gfe 3 ô (2206A-E13TAG2 dung tích; 1106A70TAG2 dung tích + nòng; 2 ô nòng 8M33G… còn lại thuộc bảng tờ CŨ, không đổi). Số một nguồn: mpmc 213, gfe 7 (`.tsv`, loại `mot-nguon`).
+- Còn lại (bàn giao nếu hết bộ nhớ): biao-xiamen, genlitec, shanhua, younes-bros, maverick, powerco, genesal, plus-power, repower / jichai (khí).
 
 **Câu cần Khoa quyết (kèm đề xuất)**
 1. shanhua 429: chạy lại phần còn lại (71 tờ) sau vài giờ, bỏ link ngoài site (cornell.edu)? Đề xuất: có, lượt sau chỉ link host shanhuachina.cn.
-2. 4 NCC chỉ có bảng nhiều model (deman 11 tờ, aj 1, kingway 1, rehlko 2): đọc bằng `catalog-text.mjs` sau khi #1626 vào main? Đề xuất: có, PR riêng sau.
+2. gfe-power 67 model có 2–3 bản tờ khác chữ ("_new", "_unbranded_datasheet", "Updated_Fuel_Lines"): đang không nạp (luật "đúng một tờ"). Đề xuất: nạp MỘT bản khi mọi số đọc ra (công suất, động cơ, đầu phát, thông số) giống hệt nhau; khác số thì không.
+3. 4 NCC chỉ có bảng nhiều model (deman 11 tờ, aj 1, kingway 1, rehlko 2): đọc bằng `catalog-text.mjs` sau khi #1626 vào main? Đề xuất: có, PR riêng sau.
 
 ## 1. Xếp loại 30 NCC (bước 2, trước khi viết bộ đọc)
 | NCC | tờ chữ / link | loại | ghi chú |
