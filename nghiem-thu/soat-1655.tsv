@@ -1,0 +1,23 @@
+o-bang	#HEADER	ncc	n	to_may	dong_co	cong_suat	tan_so	nhien_lieu	can_cu_nhien_lieu	thong_so
+o-bang	repower-gas	1002	300GF-T	JC15D/T	rated 375kVA/300kW	50	gas/B	bảng ghi "Gas engine"	pf=0.8（lagging）; voltage=415V AC Three phrases; gov=Electrical controller; start=24V DC motor; cooling=Water cooling; dims=3701×1345×1701 mm; weight=3900 Kg; engPower=350 Kw; disp=15.2 L; cyl=6-cylinder,L type
+o-bang	repower-gas	1003	1900GF-TK1	L20V190ZLT-2	rated ·kVA/1900kW	50	gas/B	bảng ghi "Natural GAS"	voltage=400; pf=0.8; weight=22000; dims=7410×2335×2740; disp=144.6L
+o-bang	repower-gas	1004	1200GF-T	H16V190ZLT2-2	rated 1500kVA/1200kW	50	gas/B	bảng ghi "Gas Genset"	pf=0.8（lagging）; gov=EGS-02 electrical controller (WOODWARD); start=24V DC motor; cooling=Water cooling; dims=7452×2180×2540 mm; weight=19000 kg; engPower=1300 kw; compr=10:1; disp=97.53 L; cyl=16-cylinder, 60°V type
+o-bang	repower-gas	1005	3500GF-T	16V26/32T	rated 4375kVA/3500kW	60	gas/B	bảng ghi "Gas Genset"	pf=0.8 lagging; cooling=Water cooling system with upstanding radiator; dims=9400×2900×3700 (mm); weight=70000 (kg); engPower=3780 (kw); cyl=16-cylinder, V-type
+o-bang	jichai-huanneng	1001	200GF	T12	rated 250kVA/·kW	50	gas/B	bảng ghi "natural gas"	voltage=400/230; pf=0.8; weight=2500; start=24V DC starter; disp=12L; compr=12:1
+o-bang	jichai-huanneng	1002	1000GF9-Z	H16V190ZLZ-2	rated ·kVA/1000kW	50	gas/B	bảng ghi "BIOGAS"	pf=0.8(Lag); compr=11:1; cyl=16; disp=97.53; weight=8700 kg
+o-bang	jichai-huanneng	1003	1200GF-T	H16V190ZLT-2	rated 1500kVA/1200kW	50	gas/B	bảng ghi "GAS GENERATOR"	pf=0.8 Lagging; dims=6583x2180x2540mm; weight=24000; cyl=16-cylinders, V-type, 60 included angle; engPower=1320kW (1650KVA)
+top30-doi	#HEADER	luot	loai	ly_do	diem	dong	ghi_chu
+nen-dung-tich-xi-lanh	#HEADER	engine	key	sup	n	gia_tri_moi	cu(base)	nguon_khac(NCC:giá trị)	so_nguon_khac	khac_het
+nen-dung-tich-xi-lanh	T12	disp	jichai-huanneng	1001	12L	(bản ghi mới)		0	
+nen-dung-tich-xi-lanh	T12	compr	jichai-huanneng	1001	12:1	(bản ghi mới)		0	
+nen-dung-tich-xi-lanh	H16V190ZLZ2	compr	jichai-huanneng	1002	11:1	(bản ghi mới)		0	
+nen-dung-tich-xi-lanh	H16V190ZLZ2	cyl	jichai-huanneng	1002	16	(bản ghi mới)		0	
+nen-dung-tich-xi-lanh	H16V190ZLZ2	disp	jichai-huanneng	1002	97.53	(bản ghi mới)		0	
+nen-dung-tich-xi-lanh	H16V190ZLT2	cyl	jichai-huanneng	1003	16-cylinders, V-type, 60 included angle	(bản ghi mới)	jichai:16 cylinders V type	1	
+nen-dung-tich-xi-lanh	JC15DT	disp	repower-gas	1002	15.2 L	(bản ghi mới)		0	
+nen-dung-tich-xi-lanh	JC15DT	cyl	repower-gas	1002	6-cylinder,L type	(bản ghi mới)		0	
+nen-dung-tich-xi-lanh	L20V190ZLT2	disp	repower-gas	1003	144.6L	(bản ghi mới)		0	
+nen-dung-tich-xi-lanh	H16V190ZLT22	compr	repower-gas	1004	10:1	(bản ghi mới)		0	
+nen-dung-tich-xi-lanh	H16V190ZLT22	disp	repower-gas	1004	97.53 L	(bản ghi mới)		0	
+nen-dung-tich-xi-lanh	H16V190ZLT22	cyl	repower-gas	1004	16-cylinder, 60°V type	(bản ghi mới)		0	
+nen-dung-tich-xi-lanh	16V2632T	cyl	repower-gas	1005	16-cylinder, V-type	(bản ghi mới)		0	
