@@ -184,7 +184,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   // replaced too, whatever its title.
   const reading = new Set(links.map((l) => l.url));
   const fmts = (C.SHEET_FORMATS || []).filter((x) => x.supplierId === id);
-  const keepOld = (t) => !fmts.some((f) => f.title.test(String(t.title || "").trim())) && !(fmt.parts && reading.has(t.url));
+  // (`owns`, PDF đợt 1a westinpower: an earlier table of the same title made by another reader stays unless its URL is read now.)
+  const keepOld = (t) => !fmts.some((f) => f.title.test(String(t.title || "").trim()) && (!f.owns || f.owns(t))) && !(fmt.parts && reading.has(t.url));
   const kept = old.filter(keepOld);
   const oldSheets = new Set(old.filter((t) => !keepOld(t)).map((t) => t.n));
   const keptN = new Set(kept.map((t) => t.n));
