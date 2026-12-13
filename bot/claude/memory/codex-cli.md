@@ -8,7 +8,9 @@ metadata:
   modified: 2026-12-07T12:52:18.258Z
 ---
 
-Rút từ đợt Codex review toàn bộ mã nguồn 27/11–01/12/2026 (Khoa yêu cầu: model `gpt-6.2-astra`, effort medium, hết token thì tự chạy tiếp, xuất ra tệp, phiên Claude không làm gì thêm cho tới khi Khoa hỏi).
+Rút từ đợt Codex review toàn bộ mã nguồn 27/11–01/12/2026 (Khoa yêu cầu: model Astra, effort medium, hết token thì tự chạy tiếp, xuất ra tệp, phiên Claude không làm gì thêm cho tới khi Khoa hỏi).
+
+**Model mặc định: `gpt-6.3-astra`** (Khoa 13/12/2026 "codex nay đã có model astra 6.3, cập nhật sang model này"); cần codex-cli ≥ 0.177.4 (0.172.0 báo "not supported when using Codex with a ChatGPT account"). Model mới không gọi được → `npm install -g @openai/codex@latest` trước khi kết luận là chưa có. Model Codex không ghi `-Effort` thì chạy mức low.
 
 **Script:** `C:\Projects\GenSet Pro\genbid-work\codex\Invoke-CodexRetry.ps1` (ngoài git, chỉ máy này). Tham số: `-PromptFile` (bắt buộc), `-WorkDir`, `-Model`, `-Effort`, `-SessionId` (chạy tiếp phiên cũ), `-ProgressFile` (còn dòng `[ ]` thì resume tiếp, 3 lượt không tiến triển thì dừng mã 2), `-MaxWaits` (mặc định 10, việc dài đặt 100). Hết giới hạn 5 giờ / tuần → chờ tới giờ reset rồi `codex exec resume`; mất mạng → thử lại mỗi 5 phút, tối đa 100 lần liền; lỗi khác → dừng.
 
