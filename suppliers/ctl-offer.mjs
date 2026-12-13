@@ -43,7 +43,12 @@ export function ctlOfferIndex({ built, sup, sourcesDir }) {
   const machinesOf = (id, n) => pages.get(`${id}|${Number(n)}`) || new Set();
   // One machine on the page: one engine, at most one genset name (catalog.js may read the same set twice, with and without its
   // genset name: ade-power [2004] "C550D5").
-  const oneMachine = (ms) => { const e = new Set(), g = new Set(); for (const m of ms) { const [ek, gk] = m.split("|"); e.add(ek); if (gk) g.add(gk); } return ms.size > 0 && e.size === 1 && g.size <= 1 ? { ek: [...e][0], gk: [...g][0] || "" } : null; };
+  const oneMachine0 = (ms) => { const e = new Set(), g = new Set(); for (const m of ms) { const [ek, gk] = m.split("|"); e.add(ek); if (gk) g.add(gk); } return ms.size > 0 && e.size === 1 && g.size <= 1 ? { ek: [...e][0], gk: [...g][0] || "" } : null; };
+  // … and the page itself does not name many engines: a catalog of many sets of which catalog.js read one (cummins-china-investment
+  // [2001]: 68 engine codes, one row read) is no one-machine page. A one-model page with a menu of related products names 1–5.
+  const ENGINE_KEYS = new Set((built?.engines || []).map((e) => e.key).filter((k) => k.length >= 5 && /\d/.test(k) && /[A-Z]/.test(k)));
+  const MANY_ENGINES = 8;
+  const oneMachine = (ms, id, n) => { const one = oneMachine0(ms); return one && (id == null || pageEngines(id, n) < MANY_ENGINES) ? one : null; };
   // The lines of a page that name a controller, each with the keys it names (read once per page: catalog.js controllersIn is
   // slow and candidates asks the same page for every row of it).
   const ctlLinesOf = (id, n) => {
@@ -55,6 +60,12 @@ export function ctlOfferIndex({ built, sup, sourcesDir }) {
     }
     return texts.get(k);
   };
+  const engCount = new Map();
+  const pageEngines = (id, n) => {
+    const k = `${id}|${Number(n)}`;
+    if (!engCount.has(k)) engCount.set(k, new Set(ctlLinesOf(id, n).flatMap((x) => words(x.line).map(keyOf)).filter((w) => ENGINE_KEYS.has(w))).size);
+    return engCount.get(k);
+  };
   // Does a line name the entry? As catalog.js reads it, or the words the supplier wrote (controllers.mjs keeps them in `text`:
   // "PowerCommand 2.2" catalog.js does not read alone), at least 5 letters / digits.
   const says = (entry, key) => {
@@ -65,16 +76,23 @@ export function ctlOfferIndex({ built, sup, sourcesDir }) {
   const namesOther = (id, line, mine) => {
     const m = codes.get(id);
     if (!m) return false;
-    return words(line).some((w) => { const k = keyOf(w); return k.length >= 4 && m.has(k) && !mine.has(k) && !mine.has(m.get(k)); });
+    // A genset code other than the row's is another machine even on the same engine (50 Hz / 60 Hz sets of one engine).
+    const ownSet = [...mine].some((k) => m.has(k) && m.get(k) !== k);
+    return words(line).some((w) => { const k = keyOf(w); return k.length >= 4 && m.has(k) && !mine.has(k) && (!mine.has(m.get(k)) || (ownSet && m.get(k) !== k)); });
   };
+  // An engine code of the catalog (any supplier's) on the line that is not the row's: the line is about another set.
+  const foreignCode = (id, line, mine) => words(line).some((w) => { const k = keyOf(w); return ENGINE_KEYS.has(k) && !mine.has(k); });
+  const namesOwn = (id, line, own) => words(line).some((w) => { const k = keyOf(w); return k.length >= 4 && own.has(k); });
   // row: { supplierId, n, line, lines?, title?, header?, genset?, engineKey? } (a catalog use, or a configuration's supplier
   // row with the table found). entry: one of the supplier's `controllers` ({ model, text, line, src }).
   const classify = (row, entry) => {
     const key = keyOf(entry?.model), id = row?.supplierId, s = sup.get(id);
     if (!key || !s) return { kind: "general" };
     const say = says(entry, key);
+    // On the row itself a short name counts too ("PC 1.2" in "C150D5B … UCI274E PC 1.2 •"): letters and a digit, 3+ characters.
+    const short = squash(entry.text || entry.model), sayRow = (l) => say(l) || (short.length >= 3 && /\d/.test(short) && /[a-z]/.test(short) && new RegExp(`(^|[^a-z0-9])${short.split("").map((c) => c.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("[\\s.-]*")}(?![a-z0-9])`, "i").test(String(l)));
     const rowText = [row.line, ...(row.lines?.rows || [])].filter(Boolean);
-    if (rowText.some((l) => say(l))) return { kind: "row", n: Number(row.n), line: rowText.find((l) => say(l)) };
+    if (rowText.some(sayRow)) return { kind: "row", n: Number(row.n), line: rowText.find(sayRow) };
     const n = Number(row.n), tables = (s.specTables || []).filter((t) => Number(t.n) === n && (!row.line || (t.rows || []).includes(row.line) || (t.header || []).includes(row.line)));
     const head = tables.flatMap((t) => [t.title, ...(t.header || [])]).find((l) => say(l));
     if (head) return { kind: "range", n, line: head };
@@ -83,8 +101,18 @@ export function ctlOfferIndex({ built, sup, sourcesDir }) {
     // The page's own lines: its saved source, and the rows of its saved tables (a one-model sheet).
     const pageRows = Number.isFinite(n) ? (s.specTables || []).filter((t) => Number(t.n) === n).flatMap((t) => t.rows || []) : [];
     const hits = Number.isFinite(n) ? [...ctlLinesOf(id, n).filter((x) => say(x.line, x.keys, x.sq)).map((x) => x.line), ...pageRows.filter((l) => say(l))] : [];
+    // The entry was read from this very page (controllers.mjs), a page of this one machine: its line is the page's (cat-tianjin
+    // [2001] DE65E0 "GCCP 控制面板", a name catalog.js does not read).
+    const onePage = oneMachine(mach, id, n);
+    if (!hits.length && onePage && (entry.src || []).map(Number).includes(n)) return { kind: "page", n, line: entry.line };
     if (hits.length) {
-      if (oneMachine(mach)) return { kind: "page", n, line: hits[0] };
+      // A one-machine page: its line names no other machine code (a line of the page that reads as another set is that set's).
+      const clean = hits.find((l) => !namesOther(id, l, own.size ? own : mine) && !foreignCode(id, l, own.size ? own : mine, key));
+      if (onePage && clean) return { kind: "page", n, line: clean };
+      // A line of the page naming this row's genset / engine code and no other machine is the row of this machine in the source
+      // text (cummins-china-investment [2001]: "C275D5B 275 220 … 6LTAA9.5-G3 … PC 1.2", the PDF row catalog.js stored otherwise).
+      const mineLine = own.size && hits.find((l) => namesOwn(id, l, own) && !namesOther(id, l, own));
+      if (mineLine) return { kind: "row", n, line: mineLine };
       const range = hits.find((l) => RANGE_WORDS.test(l) && !namesOther(id, l, own.size ? own : mine));
       if (range) return { kind: "range", n, line: range };
       const other = hits.find((l) => namesOther(id, l, own.size ? own : mine));
@@ -92,11 +120,11 @@ export function ctlOfferIndex({ built, sup, sourcesDir }) {
     }
     // Elsewhere: the entry's own pages. A one-machine page of another machine (or a line naming another machine) is "máy khác".
     for (const m of (entry.src || []).map(Number)) {
-      const one = m !== n ? oneMachine(machinesOf(id, m)) : null;
+      const one = m !== n ? oneMachine(machinesOf(id, m), id, m) : null;
       if (one) {
         // The same machine only when both name the same genset (an engine is in many gensets: ade-power [2004] C550D5 is not the
         // QSZ13-G10 set of [2152]); the row's genset from the row, else from its own one-machine page.
-        const rowG = keyOf(row.genset || "") || oneMachine(mach)?.gk || "";
+        const rowG = keyOf(row.genset || "") || onePage?.gk || "";
         const same = !!one.gk && rowG === one.gk && (!row.engineKey || row.engineKey === one.ek);
         if (same) return { kind: "page", n: m, line: entry.line };
         return { kind: "other", n: m, line: entry.line };
