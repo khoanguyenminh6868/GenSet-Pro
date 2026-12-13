@@ -1,6 +1,7 @@
-# hoan-tat-3-pr (cập nhật 2026-12-13T20:50Z) — ĐANG LÀM #1604 (đo top 30 trên main 36491f64)
-- #1644: điều phối đã merge (36491f64). SHA tôi để lại: c51e5867 (KP_SPEC_SKIP n1405 / n1476 / n1477 nén + test); đo top 30 trên main cc555bce: 0 lượt top đổi, MỞ LOẠI 0, LOẠI MỚI 0.
-- #1647: SHA cuối tôi đẩy **2c5b2252** (gộp #1644 bb34a609, không xung đột); PR nay 296741a6 do điều phối. Không đẩy thêm.
-- #1620: SHA cuối tôi đẩy **94862185** (= c69d1d40 WT_GEOM_DROP + gộp main dc5985ce không xung đột; verify / quality / tab 0, spec-diff chỉ wintpower +123, test wintpower 7/7). Đẩy TRƯỚC khi nhận tin dừng của điều phối. Không đẩy thêm.
-- #1604 `pdf-edge/fg-wilson` đầu **a28265d1** (gộp main 36491f64 sạch; sheet-datasheets giữ cả hai khối ở lần gộp trước). verify / quality / tab 0, spec-diff main ↔ nhánh chỉ fg-wilson (+178 / −8 đổi số bảng). Đang đo top 30.
-- BỊ CHẶN: send_message về phiên điều phối bị từ chối (elevated_session_untrusted_device); không lách, báo qua tệp này.
+# hoan-tat-3-pr (cập nhật 2026-12-13T22:05Z) — XONG
+- #1644 merge 36491f64 (SHA cuối tôi đẩy c51e5867; GitHub gộp main → bb34a609). Top 30: 0 lượt đổi, MỞ LOẠI 0 (trước 99), LOẠI MỚI 0.
+- #1647 merge (SHA cuối tôi đẩy 2c5b2252; điều phối 296741a6). #1620 merge de4c8e0d (SHA cuối tôi đẩy 94862185; điều phối a238cc72) — hai lần đẩy này TRƯỚC khi đọc tin "không đẩy thêm".
+- **#1604 nháp `pdf-edge/fg-wilson` SHA cuối a28265d1** (gộp main 36491f64; sạch với de4c8e0d), CI xanh 5/5. Sửa thêm: `dims` thập phân chỉ cho fg-wilson (westinpower n1001 của #1628 đổi). Top 30 main ↔ nhánh: 210 lượt đổi top, mọi dòng đổi giải thích được (0 chưa giải thích).
+- Báo cáo: nghiem-thu/hoan-tat-3-pr.md + .tsv.
+- Câu chờ Khoa: (a) bỏ ô nén fg-wilson n1030 / n1032 (18.3 ↔ 18.23) + n1065 (13.0 ↔ 12.8): 186 dòng mở loại; (b) 5016 13.8:1 một nguồn loại 4 dòng IB2300233670 — đề xuất giữ; (c) tên web "X / Y" ↔ tờ "X" chưa một chỗ (6 cặp / 4 lượt); (d) 8 tờ wintpower chỉ lệch n103.
+- Bị chặn: send_message về điều phối bị từ chối (elevated_session_untrusted_device).

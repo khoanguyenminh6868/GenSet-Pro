@@ -1,0 +1,1066 @@
+PR	lượt	loại	NCC	khoá động cơ	khoá đầu phát	điểm gốc	điểm nhánh	luật loại (mã)	giải thích
+1604	IB2200015404#0	top vào	voltgent	404D22G1		171	219		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200015404#0	top ra	rise-power	CATC22	LC1114M	196	196		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2200016199#0	top vào	fg-wilson	403A11G1	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2200016199#0	top vào	fg-wilson	403D11G	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2200016199#0	top vào	fg-wilson	403D15G	FGL10030	∅	181		ứng viên mới; A dòng fg-wilson
+1604	IB2200016199#0	top vào	fg-wilson	403A15G2	FGL10031	∅	156		ứng viên mới; A dòng fg-wilson
+1604	IB2200016199#0	top ra	fg-wilson	403A11G1		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2200016199#0	top ra	fg-wilson	403D11G		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2200016199#0	top ra	fg-wilson	403D15G		121	121		bị đẩy; A dòng fg-wilson
+1604	IB2200016199#0	top ra	fg-wilson	403A15G2		110	110		bị đẩy; A dòng fg-wilson
+1604	IB2200016199#1	top đổi điểm	fg-wilson	404D22G1		83	131		hạng 30 → 27; A dòng fg-wilson
+1604	IB2200023019#0	top vào	voltgent	1506AE88TAG2	LL5114H	266	272		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200023019#0	top ra	acepow-fuan	YM6H4LD	UC274H	269	269		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2200023806#0	top vào	voltgent	1506AE88TAG2	LL5114H	266	272		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200023806#0	top ra	acepow-fuan	YM6H4LD	UC274H	269	269		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2200026268#1	top vào	fg-wilson	1103D33G3	FGL20030	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2200026268#1	top vào	fg-wilson	1103A33G1	FGL20030	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2200026268#1	top vào	fg-wilson	1103A33TG1	FGL20080M	∅	177		ứng viên mới; A dòng fg-wilson
+1604	IB2200026268#1	top ra	voltgent	3M18TG1/5		146	146		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2200026268#1	top ra	fg-wilson	1103A33G1		123	139		điểm đổi; A dòng fg-wilson
+1604	IB2200026268#1	top ra	fg-wilson	1103D33G3		83	139		điểm đổi; A dòng fg-wilson
+1604	IB2200038691#0	LOẠI MỚI	voltgent	2806AE18TAG1		171		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200038691#0	ứng viên mất	genlitec	2806AE18TAG1	FG33A450	121			B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200038691#0	ứng viên mất	genlitec	2806AE18TAG1	FG33A450	121			B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200043097#0	top vào	voltgent	404D22G1		143	191		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200043097#0	top ra	penlucky	WP23D25E201	TALA40C	190	190		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2200046063#0	top vào	fg-wilson	403A15G2	FGL10031	∅	180		ứng viên mới; A dòng fg-wilson
+1604	IB2200046063#0	top vào	fg-wilson	403D15G	FGL10020	∅	179		ứng viên mới; A dòng fg-wilson
+1604	IB2200046063#0	top vào	fg-wilson	404D22G1		67	115		đã là ứng viên, điểm đổi; A dòng fg-wilson
+1604	IB2200046063#0	top vào	fg-wilson	403A15G2		101	101		đã là ứng viên, chọn lại; A dòng fg-wilson
+1604	IB2200046063#0	top ra	fg-wilson	403A15G2		134	134		bị đẩy; A dòng fg-wilson
+1604	IB2200046063#0	top ra	fg-wilson	403D15G		120	120		bị đẩy; A dòng fg-wilson
+1604	IB2200046063#0	top ra	elitech-power	2105D		91	91		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2200046063#0	top ra	elitech-power	YN27GB1		86	86		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2200046063#1	top vào	fg-wilson	403A15G2	FGL10040	∅	190		ứng viên mới; A dòng fg-wilson
+1604	IB2200046063#1	top vào	fg-wilson	404D22G1	FGL10040	∅	175		ứng viên mới; A dòng fg-wilson
+1604	IB2200046063#1	top ra	fg-wilson	403A15G2		132	132		bị đẩy; A dòng fg-wilson
+1604	IB2200046063#1	top ra	kubota-japan	D1005		80	80		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2200052056#0	top vào	fg-wilson	403A11G1	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2200052056#0	top vào	fg-wilson	403D11G	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2200052056#0	top ra	fg-wilson	403A11G1		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2200052056#0	top ra	fg-wilson	403D11G		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2200053768#0	LOẠI MỚI	fg-wilson	404D22G1		87		compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2200053768#0	LOẠI MỚI	fg-wilson	404D22G1		59		compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2200053768#0	LOẠI MỚI	voltgent	404D22G1		149		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200053768#0	top vào	kangwo-guangdong	S1100M		31	31		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2200053768#0	top ra	fg-wilson	404D22G1		87	loại		nhánh bị loại: compr; A dòng fg-wilson
+1604	IB2200059725#1	top vào	voltgent	401661TRG3	LL9324P	549	567		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200059725#1	top ra	uleengen	401661TRG3	S7L1DH41	567	567		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200063776#0	top vào	kangwo-guangdong	QTAA4320G3		39	39		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2200063776#0	top ra	fg-wilson	5016AE61TRG3		83	139		điểm đổi; A dòng fg-wilson
+1604	IB2200063776#0	top đổi điểm	fg-wilson	5016ACE61TRG3		83	139		hạng 29 → 11; A dòng fg-wilson
+1604	IB2200065274#0	LOẠI MỚI	agg-fuzhou	2806AE18TTAG6		81		disp,cyl	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200067367#0	top vào	voltgent	1506AE88TAG2	LL5114H	266	272		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200067367#0	top ra	acepow-fuan	BF6M1013FCG3	UC274H	269	269		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2200068912#0	top đổi điểm	sanq-power	1506AE88TAG4	HCI444D	279	287		hạng 7 → 2; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200069142#1	top vào	voltgent	2806AE18TTAG4	LL7224J	257	275		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200069142#1	top ra	camda-generator	KTA38G2	LVI634B	268	268		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2200079244#0	top đổi điểm	sanq-power	1506AE88TAG4	HCI444D	279	287		hạng 7 → 2; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200083057#0	LOẠI MỚI	voltgent	2806AE18TAG1		171		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200083057#0	LOẠI MỚI	powerco-systems	2806AE18TAG1		161		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200083057#0	LOẠI MỚI	fg-wilson	2806AE18TAG1		81		compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2200083057#0	ứng viên mất	genlitec	2806AE18TAG1	FG33A450	121			B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200083057#0	ứng viên mất	genlitec	2806AE18TAG1	FG33A450	121			B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200097596#0	top đổi điểm	voltgent	1506AE88TAG3	LL5114H	561	567		hạng 15 → 15; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200101576#0	LOẠI MỚI	fg-wilson	2806AE18TAG1		81		compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2200101576#0	LOẠI MỚI	voltgent	2806AE18TAG1		171		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200101576#0	LOẠI MỚI	powerco-systems	2806AE18TAG1		161		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200101576#0	LOẠI MỚI	genlitec	2806AE18TAG1		81		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200101576#0	LOẠI MỚI	excel-power-ningde	2806AE18TAG1		71		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200101576#0	ứng viên mất	genlitec	2806AE18TAG1	FG33A450	121			B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200101576#0	ứng viên mất	genlitec	2806AE18TAG1	FG33A450	121			B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2200101576#0	top vào	scania-engines	DC13506A		75	75		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2200101576#0	top ra	fg-wilson	2806AE18TAG1		81	loại		nhánh bị loại: compr; A dòng fg-wilson
+1604	IB2300015591#0	top vào	voltgent	2806AE18TTAG4	LL7224J	556	574		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300015591#0	top ra	acepow-fuan	400623TAG2A	LVI634B	568	568		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300027073#2	top vào	fg-wilson	403D11G	FGL10030	∅	184		ứng viên mới; A dòng fg-wilson
+1604	IB2300027073#2	top vào	fg-wilson	403A11G1	FGL10030	∅	184		ứng viên mới; A dòng fg-wilson
+1604	IB2300027073#2	top ra	fg-wilson	403A11G1		126	126		bị đẩy; A dòng fg-wilson
+1604	IB2300027073#2	top ra	fg-wilson	403D11G		126	126		bị đẩy; A dòng fg-wilson
+1604	IB2300027073#3	top vào	fg-wilson	403A15G2	FGL10031	∅	175		ứng viên mới; A dòng fg-wilson
+1604	IB2300027073#3	top vào	fg-wilson	404D22G1	FGL10040	∅	167		ứng viên mới; A dòng fg-wilson
+1604	IB2300027073#3	top ra	welland-power	403A15G2	TAL042A	161	161		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300027073#3	top ra	lister-petter	TR2		121	121		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300031444#0	LOẠI MỚI	voltgent	2806AE18TAG1		171		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300031444#0	ứng viên mất	genlitec	2806AE18TAG1	FG33A450	121			B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300031444#0	ứng viên mất	genlitec	2806AE18TAG1	FG33A450	121			B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300035759#0	top vào	fg-wilson	403A11G1	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2300035759#0	top vào	fg-wilson	403D11G	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2300035759#0	top ra	fg-wilson	403A11G1		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2300035759#0	top ra	fg-wilson	403D11G		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2300046166#0	top vào	fg-wilson	1106A70TAG2	FGL30100	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2300046166#0	top ra	fg-wilson	1106A70TAG2		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2300046166#1	top vào	fg-wilson	2206AE13TAG3	FG29A320	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2300046166#1	top ra	fg-wilson	2206AE13TAG3		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2300046166#3	top vào	fg-wilson	2806AE18TAG1	FG33A450	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2300046166#3	top vào	fg-wilson	2806AE18TAG1A	FG33A500	∅	188		ứng viên mới; A dòng fg-wilson
+1604	IB2300046166#3	top ra	fg-wilson	2806AE18TAG1A		130	130		bị đẩy; A dòng fg-wilson
+1604	IB2300046166#3	top ra	fg-wilson	2806AE18TAG1		91	139		điểm đổi; A dòng fg-wilson
+1604	IB2300046353#0	top vào	voltgent	404D22G1		171	219		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300046353#0	top ra	minsun-motor	YD485D	SYA164D	213	213		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300067107#0	top vào	voltgent	2806AE18TTAG4	LL7224J	260	278		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300067107#0	top ra	yongcai-elecmama	KTA38G2	LVI634B	272	272		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300067330#0	top vào	fg-wilson	403A15G2	FGL10031	∅	180		ứng viên mới; A dòng fg-wilson
+1604	IB2300067330#0	top vào	fg-wilson	403D15G	FGL10020	∅	179		ứng viên mới; A dòng fg-wilson
+1604	IB2300067330#0	top vào	fg-wilson	404D22G1		67	115		đã là ứng viên, điểm đổi; A dòng fg-wilson
+1604	IB2300067330#0	top vào	fg-wilson	403A15G2		101	101		đã là ứng viên, chọn lại; A dòng fg-wilson
+1604	IB2300067330#0	top ra	fg-wilson	403A15G2		134	134		bị đẩy; A dòng fg-wilson
+1604	IB2300067330#0	top ra	fg-wilson	403D15G		120	120		bị đẩy; A dòng fg-wilson
+1604	IB2300067330#0	top ra	elitech-power	2105D		91	91		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300067330#0	top ra	elitech-power	YN27GB1		86	86		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300080302#0	top vào	fg-wilson	4008TAG2A	FGM10060	∅	196		ứng viên mới; A dòng fg-wilson
+1604	IB2300080302#0	top vào	fg-wilson	400830TAG3	FGM10090	∅	184		ứng viên mới; A dòng fg-wilson
+1604	IB2300080302#0	top ra	fg-wilson	4008TAG2A		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2300080302#0	top ra	tecnogen	400830TAG3		126	126		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300083611#0	top đổi điểm	fg-wilson	1104D44TG2/3		83	139		hạng 30 → 30; A dòng fg-wilson
+1604	IB2300083662#0	top vào	voltgent	1506AE88TAG2	LL5114H	266	272		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300083662#0	top ra	acepow-fuan	YM6H4LD	UC274H	269	269		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300089882#0	LOẠI MỚI	fg-wilson	1104D44TG2/3		83		compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2300089882#0	LOẠI MỚI	fg-wilson	1104C44TG2/3		83		compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2300089882#0	LOẠI MỚI	fg-wilson	1104D44TG2/3		63		compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2300089882#0	top vào	comappower	YD4EZLD		209	209		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2300089882#0	top vào	yongcai-elecmama	WP4CD66E200		205	205		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2300089882#0	top vào	sr-genset	4BMZ	SAL224C1	105	105		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2300089882#0	top vào	elitech-power	4105ZD		105	105		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2300089882#0	top ra	yongcai-elecmama	4BTA39GM47	UCM224E	237	237		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300089882#0	top ra	comappower	4TNV106GGE		229	229		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300089882#0	top ra	fg-wilson	1104D44TG2/3		83	loại		nhánh bị loại: compr; A dòng fg-wilson
+1604	IB2300089882#0	top ra	fg-wilson	1104C44TG2/3		83	loại		nhánh bị loại: compr; A dòng fg-wilson
+1604	IB2300092659#0	LOẠI MỚI	voltgent	2806AE18TAG1		171		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300092659#0	ứng viên mất	genlitec	2806AE18TAG1	FG33A450	121			B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300092659#0	ứng viên mất	genlitec	2806AE18TAG1	FG33A450	121			B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300100562#1	top vào	voltgent	1506AE88TAG3	LL5114H	264	270		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300100562#1	top ra	bobig-power	YCD6Q33H6260	BW274J	269	269		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300100562#1	top đổi điểm	voltgent	1506AE88TAG2	LL5114H	273	279		hạng 19 → 11; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300119452#0	MỞ LOẠI	kaihua-genset	401661TRG3X			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300119452#0	MỞ LOẠI	mecca-power	401661TRG3X			189	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300119452#0	MỞ LOẠI	awt-aiweite	401661TRG3X			189	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300119452#0	MỞ LOẠI	green-power-generators	401661TRG3X			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300119452#0	MỞ LOẠI	lees-power	401661TRG3X			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300119452#0	MỞ LOẠI	agg-fuzhou	401661TRG3X			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300119452#0	MỞ LOẠI	cgm-italia	401661TRG3X			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300119452#0	MỞ LOẠI	cgm-italia	401661TRG3X			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300119452#0	MỞ LOẠI	pauway-tianjin	401661TRG3X			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300119452#0	top vào	uleengen	401661TRG3X	S7L1DJ41	∅	287		ứng viên mới; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300119452#0	top ra	fdk-energy	S16R2PTAW2E	S7L1DJ41	255	255		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300133361#0	top vào	fg-wilson	403A11G1	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2300133361#0	top vào	fg-wilson	403D11G	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2300133361#0	top ra	fg-wilson	403A11G1		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2300133361#0	top ra	fg-wilson	403D11G		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2300135189#0	LOẠI MỚI	fg-wilson	1103D33G3		83		cyl	nhánh bị loại; A dòng fg-wilson
+1604	IB2300135189#0	LOẠI MỚI	tecnogen	1103D33G3		83		cyl	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300135189#0	LOẠI MỚI	hgi-generators	1103D33G3		83		cyl	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300135189#0	LOẠI MỚI	fg-wilson	1103C33TG2/3		63		cyl	nhánh bị loại; A dòng fg-wilson
+1604	IB2300135189#0	top vào	bobig-power	K4100ZD	BW184H	172	172		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2300135189#0	top ra	fg-wilson	1103D33G3		83	loại		nhánh bị loại: cyl; A dòng fg-wilson
+1604	IB2300139360#0	top vào	fg-wilson	404D22G	FGL10060	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2300139360#0	top vào	fg-wilson	404A22G1	FGL10060	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2300139360#0	top vào	fg-wilson	1103D33G3	FGL20050M	∅	177		ứng viên mới; A dòng fg-wilson
+1604	IB2300139360#0	top vào	fg-wilson	1103A33G1	FGL20050	∅	177		ứng viên mới; A dòng fg-wilson
+1604	IB2300139360#0	top ra	acepow-fuan	YN36GB	BC184G	165	165		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300139360#0	top ra	plus-power	4BW21E	184ES	159	159		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300139360#0	top ra	fg-wilson	404A22G1		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2300139360#0	top ra	fg-wilson	404D22G		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2300147640#0	top đổi điểm	voltgent	1506AE88TAG2	LL5114H	266	272		hạng 15 → 14; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300158312#0	top vào	fg-wilson	1106DE70TAG3	FGL30110	∅	190		ứng viên mới; A dòng fg-wilson
+1604	IB2300158312#0	top vào	fg-wilson	1106DE70TAG4	FGL30120	∅	177		ứng viên mới; A dòng fg-wilson
+1604	IB2300158312#0	top ra	fg-wilson	1106DE70TAG3		132	132		bị đẩy; A dòng fg-wilson
+1604	IB2300158312#0	top ra	fg-wilson	1106A70TAG3		119	119		bị đẩy; A dòng fg-wilson
+1604	IB2300162912#0	top vào	voltgent	2806AE18TTAG5	LL7224L	266	284		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300162912#0	top ra	jet-power	6KTAA25G320	JET634B	269	269		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300165131#0	MỞ LOẠI	comappower	1104C44TAG2			429	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	comappower	1104C44TAG2			429	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	camda-generator	1104C44TAG2			429	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	camda-generator	1104C44TAG2			429	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	victory-generator	1104C44TAG2			429	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	jiuan-power	1104C44TAG2			429	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	jiuan-power	1104C44TAG2			429	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	wintpower	1104C44TAG2			429	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	kaihua-genset	1104C44TAG2			429	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	hosem-power	1104C44TAG2			429	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	elitech-power	1104C44TAG2			429	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	elitech-power	1104C44TAG2			429	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	gordon-power	1104C44TAG2			429	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	voltgent	1104C44TAG2			429	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	voltgent	1104C44TAG2			429	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	voltgent	1104C44TAG2			429	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	elitech-power	1104C44TAG2			429	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	elitech-power	1104C44TAG2			419	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	comappower	1104C44TAG2			416	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	gordon-power	1104C44TAG2			416	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	voltgent	1104C44TAG2			416	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	generatordieselchina	1104C44TAG2			414	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	victory-generator	1104C44TAG2			414	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	elitech-power	1104C44TAG2			414	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	elitech-power	1104C44TAG2			409	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	sr-genset	1104C44TAG2			389	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	awt-aiweite	1104C44TAG2			389	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	world-power-fuzhou	1104C44TAG2			389	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	mingbang-mbkl	1104C44TAG2			389	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	mecca-power	1104C44TAG2			389	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	mecca-power	1104C44TAG2			389	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	yunding-jiangsu	1104C44TAG2			389	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	mecca-power	1104C44TAG2			376	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	deman-power	1104C44TAG2			376	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	powerzoo	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	powerzoo	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	longkai-power	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	kaichen-jiangsu	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	westinpower	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	rise-power	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	haitai-weifang	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	rise-power	1104C44TAG2			217	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	westinpower	1104C44TAG2			215	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	westinpower	1104C44TAG2			215	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	longkai-power	1104C44TAG2			214	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	xingguang-jiangsu	1104C44TAG2			189	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	jianghao-genset	1104C44TAG2			189	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	xingguang-jiangsu	1104C44TAG2			177	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	xingguang-jiangsu	1104C44TAG2			177	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	xingguang-jiangsu	1104C44TAG2			175	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	gtl-power	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	vantek-jiangsu	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	walter-yangzhou	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	walter-yangzhou	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	pauway-tianjin	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	yanan-power	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	xinhengxin-fujian	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	gb-power	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	gb-power	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	keypower	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	keypower	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	honto-power	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	waeta-fujian	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	agg-fuzhou	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	lees-power	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	lees-power	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	app-power-anpu	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	excel-power-ningde	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	legapower	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	mamo-power	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	weiman-fujian	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	genlitec	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	genlitec	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	genlitec	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	liangzi-yangzhou	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	pengpai-yangzhou	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	pengpai-yangzhou	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	fukangsi-yangzhou	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	bdadl-shanghai	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	simpson-power	1104C44TAG2			136	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	lees-power	1104C44TAG2			127	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	yanan-power	1104C44TAG2			126	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	agg-fuzhou	1104C44TAG2			126	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	genlitec	1104C44TAG2			126	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	waeta-fujian	1104C44TAG2			125	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	previa-ningde	1104C44TAG2			124	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	MỞ LOẠI	previa-ningde	1104C44TAG2			109	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	top vào	sr-genset	1104C44TAG2	TALA44D	∅	527		ứng viên mới; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	top vào	tecgen-fujian	1104C44TAG2	UCI274C	∅	487		ứng viên mới; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	top vào	koten-power	1104C44TAG2	274C	∅	487		ứng viên mới; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300165131#0	top ra	uleengen	BF6L913	274C	463	463		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300165131#0	top ra	uleengen	R6105ZD	274C	463	463		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300165131#0	top ra	acepow-fuan	WP4D100E200	UC274C	461	461		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300165519#0	top vào	fg-wilson	404D22G	FGL10060	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2300165519#0	top vào	fg-wilson	404A22G1	FGL10060	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2300165519#0	top vào	fg-wilson	1103D33G3	FGL20050M	∅	177		ứng viên mới; A dòng fg-wilson
+1604	IB2300165519#0	top vào	fg-wilson	1103A33G1	FGL20050	∅	177		ứng viên mới; A dòng fg-wilson
+1604	IB2300165519#0	top ra	acepow-fuan	YN36GB	BC184G	165	165		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300165519#0	top ra	plus-power	4BW21E	184ES	159	159		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300165519#0	top ra	fg-wilson	404A22G1		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2300165519#0	top ra	fg-wilson	404D22G		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2300194512#0	top vào	bobig-power	4008TAG1A	BWP7C	249	249		đã là ứng viên, chọn lại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300194512#0	top ra	fg-wilson	2806AE18TTAG5		136	136		bị đẩy; A dòng fg-wilson
+1604	IB2300215868#0	LOẠI MỚI	fg-wilson	1506DE88TAG4		83		compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2300215868#0	LOẠI MỚI	fg-wilson	1506DE88TAG4		73		compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2300215868#0	top vào	elitech-power	YC6L420LCD20		165	165		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2300215868#0	top ra	fg-wilson	1506DE88TAG4		83	loại		nhánh bị loại: compr; A dòng fg-wilson
+1604	IB2300217672#0	LOẠI MỚI	voltgent	2806AE18TAG1		171		cyl,compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300217672#0	LOẠI MỚI	genlitec	2806AE18TAG1		81		cyl,compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300217672#0	LOẠI MỚI	excel-power-ningde	2806AE18TAG1		71		cyl,compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300217672#0	ứng viên mất	genlitec	2806AE18TAG1	FG33A450	121			B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300217672#0	ứng viên mất	genlitec	2806AE18TAG1	FG33A450	121			B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300217672#0	top vào	comappower	10V1600G10S		161	161		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2300217672#0	top ra	voltgent	2806AE18TAG1		171	loại		nhánh bị loại: cyl,compr; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300233670#0	LOẠI MỚI	kaihua-genset	5016AE61TRG3		160		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300233670#0	LOẠI MỚI	mecca-power	5016ACE61TRG3		120		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300233670#0	LOẠI MỚI	mecca-power	5016AE61TRG3		120		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300233670#0	LOẠI MỚI	agg-fuzhou	5016ACE61TRG3		70		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300236743#1	LOẠI MỚI	koten-power	404D22G1		170		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300236743#1	LOẠI MỚI	world-power-fuzhou	404D22G1		130		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300236743#1	top vào	kaihua-genset	403D22G		154	154		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2300236743#1	top ra	koten-power	404D22G1		170	loại		nhánh bị loại: compr; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300239791#0	top đổi điểm	fg-wilson	1104D44TG2/3		83	139		hạng 24 → 14; A dòng fg-wilson
+1604	IB2300239791#0	top đổi điểm	fg-wilson	1104C44TG2/3		83	139		hạng 25 → 15; A dòng fg-wilson
+1604	IB2300248981#0	LOẠI MỚI	fg-wilson	5016AE61TRG3		63		compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2300248981#0	LOẠI MỚI	fg-wilson	5016ACE61TRG3		63		compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2300248981#0	LOẠI MỚI	fg-wilson	5016ACE61TRG3		63		compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2300248981#0	LOẠI MỚI	kaihua-genset	5016AE61TRG3		153		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300248981#0	LOẠI MỚI	mecca-power	5016ACE61TRG3		113		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300248981#0	LOẠI MỚI	mecca-power	5016AE61TRG3		113		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300248981#0	LOẠI MỚI	agg-fuzhou	5016ACE61TRG3		63		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300248981#0	top vào	aosif	QSK50G16B		114	114		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2300248981#0	top vào	weichai-heavy-machinery	WPGC2750B3	8WH25LD24501	110	110		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2300248981#0	top ra	fg-wilson	5016AE61TRG3		63	loại		nhánh bị loại: compr; A dòng fg-wilson
+1604	IB2300248981#0	top ra	fg-wilson	5016ACE61TRG3		63	loại		nhánh bị loại: compr; A dòng fg-wilson
+1604	IB2300249535#0	top vào	fg-wilson	403D11G	FGL10030	∅	161		ứng viên mới; A dòng fg-wilson
+1604	IB2300249535#0	top vào	fg-wilson	403A11G1	FGL10030	∅	161		ứng viên mới; A dòng fg-wilson
+1604	IB2300249535#0	top ra	fg-wilson	403A11G1		103	103		bị đẩy; A dòng fg-wilson
+1604	IB2300249535#0	top ra	fg-wilson	403D11G		103	103		bị đẩy; A dòng fg-wilson
+1604	IB2300268389#0	top đổi điểm	voltgent	2806AE18TTAG5	LL7224L	266	284		hạng 26 → 16; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300269124#0	LOẠI MỚI	agg-fuzhou	2806AE18TTAG6		81		disp,cyl,compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300278513#0	top vào	voltgent	2806AE18TTAG4	LL7224J	260	278		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300278513#0	top ra	kaihua-genset	6M33G8D3/5	S5L1DH41	272	272		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300280677#1	top vào	voltgent	401661TRG3	LL9324P	549	567		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300280677#1	top ra	uleengen	401661TRG3	S7L1DH41	567	567		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300285436#0	top vào	voltgent	1506AE88TAG2	LL5114H	266	272		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300285436#0	top ra	acepow-fuan	YM6H4LD	UC274H	269	269		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300293753#2	top vào	voltgent	1506AE88TAG2	LL5114H	266	272		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300293753#2	top ra	acepow-fuan	YM6H4LD	UC274H	269	269		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300296794#0	top đổi điểm	koten-power	404D22G1		681	729		hạng 15 → 11; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300296794#0	top đổi điểm	world-power-fuzhou	404D22G1		641	689		hạng 19 → 14; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300302196#0	top vào	voltgent	2806AE18TTAG4	LL7224J	556	574		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300302196#0	top ra	acepow-fuan	400623TAG2A	LVI634B	568	568		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300315082#0	LOẠI MỚI	agg-fuzhou	2806AE18TTAG6		75		disp,cyl,compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300319854#0	top vào	fg-wilson	1104A44TG2	FGL30020	∅	190		ứng viên mới; A dòng fg-wilson
+1604	IB2300319854#0	top vào	fg-wilson	1104DE44TAG1	FGL30020	∅	190		ứng viên mới; A dòng fg-wilson
+1604	IB2300319854#0	top vào	fg-wilson	1104DE44TAG2	FGL30100M	∅	188		ứng viên mới; A dòng fg-wilson
+1604	IB2300319854#0	top vào	fg-wilson	1104C44TAG2	FGL30100M	∅	188		ứng viên mới; A dòng fg-wilson
+1604	IB2300319854#0	top ra	bdadl-shanghai	4HTAA43G32		139	139		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300319854#0	top ra	fg-wilson	1104DE44TAG1		132	132		bị đẩy; A dòng fg-wilson
+1604	IB2300319854#0	top ra	fg-wilson	1104A44TG2		132	132		bị đẩy; A dòng fg-wilson
+1604	IB2300319854#0	top ra	bdadl-shanghai	YC4A100ZD20		132	132		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300329118#0	top vào	voltgent	1506AE88TAG2	LL5114H	266	272		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300329118#0	top ra	acepow-fuan	YM6H4LD	UC274H	269	269		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300335255#0	top đổi điểm	voltgent	1506AE88TAG2	LL5114H	266	272		hạng 21 → 15; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	comappower	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	camda-generator	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	camda-generator	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	jiuan-power	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	jiuan-power	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	longkai-power	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	kaichen-jiangsu	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	westinpower	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	rise-power	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	wintpower	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	kaihua-genset	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	hosem-power	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	elitech-power	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	elitech-power	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	voltgent	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	voltgent	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	haitai-weifang	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	elitech-power	1104C44TAG2			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	elitech-power	1104C44TAG2			219	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	rise-power	1104C44TAG2			217	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	comappower	1104C44TAG2			216	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	voltgent	1104C44TAG2			216	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	westinpower	1104C44TAG2			215	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	westinpower	1104C44TAG2			215	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	generatordieselchina	1104C44TAG2			214	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	longkai-power	1104C44TAG2			214	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	elitech-power	1104C44TAG2			214	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	elitech-power	1104C44TAG2			209	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	sr-genset	1104C44TAG2			189	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	awt-aiweite	1104C44TAG2			189	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	world-power-fuzhou	1104C44TAG2			189	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	mingbang-mbkl	1104C44TAG2			189	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	mecca-power	1104C44TAG2			189	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	mecca-power	1104C44TAG2			189	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	xingguang-jiangsu	1104C44TAG2			189	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	yunding-jiangsu	1104C44TAG2			189	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	jianghao-genset	1104C44TAG2			189	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	xingguang-jiangsu	1104C44TAG2			177	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	xingguang-jiangsu	1104C44TAG2			177	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	mecca-power	1104C44TAG2			176	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	deman-power	1104C44TAG2			176	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	xingguang-jiangsu	1104C44TAG2			175	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	gtl-power	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	vantek-jiangsu	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	walter-yangzhou	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	walter-yangzhou	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	pauway-tianjin	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	yanan-power	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	xinhengxin-fujian	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	gb-power	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	gb-power	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	honto-power	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	waeta-fujian	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	agg-fuzhou	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	lees-power	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	lees-power	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	app-power-anpu	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	excel-power-ningde	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	legapower	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	mamo-power	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	weiman-fujian	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	genlitec	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	liangzi-yangzhou	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	pengpai-yangzhou	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	pengpai-yangzhou	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	fukangsi-yangzhou	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	bdadl-shanghai	1104C44TAG2			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	lees-power	1104C44TAG2			127	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	yanan-power	1104C44TAG2			126	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	agg-fuzhou	1104C44TAG2			126	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	waeta-fujian	1104C44TAG2			125	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	previa-ningde	1104C44TAG2			124	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	MỞ LOẠI	previa-ningde	1104C44TAG2			109	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	top vào	westinpower	1104C44TAG2	UCI274C	∅	287		ứng viên mới; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	top vào	tecgen-fujian	1104C44TAG2	UCI274C	∅	287		ứng viên mới; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	top vào	sanq-power	1104C44TAG2	UCI274C	∅	287		ứng viên mới; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300340905#0	top ra	victory-generator	WP4D100E200		221	221		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300340905#0	top ra	voltgent	4M10G125/5		216	216		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300340905#0	top ra	longkai-power	WP41D115E201		216	216		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300343943#0	LOẠI MỚI	fg-wilson	1103D33G3		83		cyl	nhánh bị loại; A dòng fg-wilson
+1604	IB2300343943#0	LOẠI MỚI	fg-wilson	1103D33G3		58		cyl	nhánh bị loại; A dòng fg-wilson
+1604	IB2300343943#0	LOẠI MỚI	tecnogen	1103D33G3		58		cyl	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300343943#0	LOẠI MỚI	hgi-generators	1103D33G3		58		cyl	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300343943#0	top vào	fdk-energy	4B39G12	S1L2J1	262	262		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2300343943#0	top vào	wintpower	4B39G2		225	225		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2300343943#0	top ra	fdk-energy	4B39G2	S0L2M1	283	283		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300343943#0	top ra	fg-wilson	1103D33G3		83	loại		nhánh bị loại: cyl; A dòng fg-wilson
+1604	IB2300346506#0	top vào	voltgent	1506AE88TAG4	FG26A230	251	259		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300346506#0	top ra	bobig-power	BF6M1015CLAG2A	BW314D	254	254		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2300346506#0	top đổi điểm	sanq-power	1506AE88TAG4	HCI444D	269	277		hạng 11 → 7; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2300369012#0	top vào	fg-wilson	4008TAG2A	FGM10060	∅	196		ứng viên mới; A dòng fg-wilson
+1604	IB2300369012#0	top vào	fg-wilson	400830TAG3	FGM10090	∅	184		ứng viên mới; A dòng fg-wilson
+1604	IB2300369012#0	top ra	fg-wilson	4008TAG2A		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2300369012#0	top ra	tecnogen	400830TAG3		126	126		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400027592#0	top đổi điểm	voltgent	2806AE18TTAG5	LL7224L	266	284		hạng 4 → 3; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400030643#0	top vào	comappower	YC6MK360D30		229	229		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2400030643#0	top vào	yongcai-elecmama	CA6DL230	ELECMAMA274K	229	229		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2400030643#0	top vào	lei-shing-hong	1506AE88TAG4		118	126		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400030643#0	top vào	younes-bros	6LTAA95G3		116	116		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2400030643#0	top vào	lister-petter	LP689G3		107	107		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2400030643#0	top ra	yongcai-elecmama	6LTAA89G3	HCI444D	277	277		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400030643#0	top ra	comappower	6LTAA89G2		229	229		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400030643#0	top ra	fg-wilson	1506AE88TAG3		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2400030643#0	top ra	fg-wilson	1506AE88TAG4		121	129		điểm đổi; A dòng fg-wilson
+1604	IB2400030643#0	top ra	fg-wilson	1506DE88TAG4		83	139		điểm đổi; A dòng fg-wilson
+1604	IB2400032948#1	top vào	voltgent	1506AE88TAG2	LL5114H	266	272		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400032948#1	top ra	acepow-fuan	YM6H4LD	UC274H	269	269		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400037458#0	top vào	voltgent	2806AE18TTAG5	LL7224L	266	284		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400037458#0	top ra	jet-power	6KTAA25G320	JET634B	269	269		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400043707#1	top vào	fg-wilson	1106A70TAG2	FGL30100	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400043707#1	top ra	fg-wilson	1106A70TAG2		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2400044943#0	top vào	fg-wilson	403A11G1	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400044943#0	top vào	fg-wilson	403D11G	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400044943#0	top ra	fg-wilson	403A11G1		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2400044943#0	top ra	fg-wilson	403D11G		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2400063033#0	top vào	fg-wilson	403A11G1	FGL10020	∅	191		ứng viên mới; A dòng fg-wilson
+1604	IB2400063033#0	top vào	fg-wilson	403D11G	FGL10020	∅	191		ứng viên mới; A dòng fg-wilson
+1604	IB2400063033#0	top ra	fg-wilson	403A11G1		133	133		bị đẩy; A dòng fg-wilson
+1604	IB2400063033#0	top ra	fg-wilson	403D11G		133	133		bị đẩy; A dòng fg-wilson
+1604	IB2400099464#0	top vào	fg-wilson	403D11G	FGL10030	∅	192		ứng viên mới; A dòng fg-wilson
+1604	IB2400099464#0	top vào	fg-wilson	403A11G1	FGL10030	∅	192		ứng viên mới; A dòng fg-wilson
+1604	IB2400099464#0	top vào	fg-wilson	403A11G1	FGL10020	∅	166		ứng viên mới; A dòng fg-wilson
+1604	IB2400099464#0	top vào	fg-wilson	403D11G	FGL10020	∅	166		ứng viên mới; A dòng fg-wilson
+1604	IB2400099464#0	top ra	fg-wilson	403A11G1		134	134		bị đẩy; A dòng fg-wilson
+1604	IB2400099464#0	top ra	fg-wilson	403D11G		134	134		bị đẩy; A dòng fg-wilson
+1604	IB2400099464#0	top ra	haitai-weifang	D905	PI044D	240	240		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400099464#0	top ra	wintpower	D905	PI044D	240	240		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400100405#0	MỞ LOẠI	kaihua-genset	401661TRG3X			229	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400100405#0	MỞ LOẠI	mecca-power	401661TRG3X			189	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400100405#0	MỞ LOẠI	awt-aiweite	401661TRG3X			189	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400100405#0	MỞ LOẠI	green-power-generators	401661TRG3X			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400100405#0	MỞ LOẠI	lees-power	401661TRG3X			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400100405#0	MỞ LOẠI	agg-fuzhou	401661TRG3X			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400100405#0	MỞ LOẠI	cgm-italia	401661TRG3X			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400100405#0	MỞ LOẠI	cgm-italia	401661TRG3X			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400100405#0	MỞ LOẠI	pauway-tianjin	401661TRG3X			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400103308#0	top vào	fg-wilson	403A11G1	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400103308#0	top vào	fg-wilson	403D11G	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400103308#0	top ra	fg-wilson	403A11G1		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2400103308#0	top ra	fg-wilson	403D11G		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2400111794#0	top vào	fg-wilson	403A11G1	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400111794#0	top vào	fg-wilson	403D11G	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400111794#0	top vào	fg-wilson	403D15G	FGL10030	∅	181		ứng viên mới; A dòng fg-wilson
+1604	IB2400111794#0	top vào	fg-wilson	403A15G2	FGL10031	∅	156		ứng viên mới; A dòng fg-wilson
+1604	IB2400111794#0	top ra	fg-wilson	403A11G1		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2400111794#0	top ra	fg-wilson	403D11G		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2400111794#0	top ra	fg-wilson	403D15G		121	121		bị đẩy; A dòng fg-wilson
+1604	IB2400111794#0	top ra	fg-wilson	403A15G2		110	110		bị đẩy; A dòng fg-wilson
+1604	IB2400120387#0	top vào	fg-wilson	1104D44TG2/3	FGL20080	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400120387#0	top ra	fg-wilson	1104D44TG2/3		83	139		điểm đổi; A dòng fg-wilson
+1604	IB2400122312#0	top vào	fg-wilson	1506DE88TAG4		73	129		đã là ứng viên, điểm đổi; A dòng fg-wilson
+1604	IB2400122312#0	top vào	fg-wilson	1506AE88TAG4		121	129		đã là ứng viên, điểm đổi; A dòng fg-wilson
+1604	IB2400122312#0	top ra	fg-wilson	1506AE88TAG3		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2400122312#0	top ra	fg-wilson	1506DE88TAG4		83	139		điểm đổi; A dòng fg-wilson
+1604	IB2400127023#0	top vào	fg-wilson	403D11G	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400127023#0	top vào	fg-wilson	403D15G	FGL10030	∅	181		ứng viên mới; A dòng fg-wilson
+1604	IB2400127023#0	top vào	fg-wilson	403A15G2	FGL10031	∅	156		ứng viên mới; A dòng fg-wilson
+1604	IB2400127023#0	top ra	aj-power	403D11G	MA1114B	173	173		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400127023#0	top ra	fg-wilson	403D15G		121	121		bị đẩy; A dòng fg-wilson
+1604	IB2400127023#0	top ra	fg-wilson	403A15G2		110	110		bị đẩy; A dòng fg-wilson
+1604	IB2400141856#0	top đổi điểm	voltgent	1506AE88TAG2	LL5114H	856	862		hạng 1 → 1; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400141856#0	top đổi điểm	voltgent	1506AE88TAG3	LL5114H	847	853		hạng 2 → 2; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400146806#0	LOẠI MỚI	fg-wilson	1103C33TG2/3		70		cyl	nhánh bị loại; A dòng fg-wilson
+1604	IB2400146806#0	top ra	fg-wilson	1103C33TG2/3		70	loại		nhánh bị loại: cyl; A dòng fg-wilson
+1604	IB2400152304#0	LOẠI MỚI	koten-power	404D22G1		374		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400152304#0	LOẠI MỚI	world-power-fuzhou	404D22G1		334		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400153322#0	top vào	fg-wilson	403A11G1	FGL10020	∅	191		ứng viên mới; A dòng fg-wilson
+1604	IB2400153322#0	top vào	fg-wilson	403D11G	FGL10020	∅	191		ứng viên mới; A dòng fg-wilson
+1604	IB2400153322#0	top ra	fg-wilson	403A11G1		133	133		bị đẩy; A dòng fg-wilson
+1604	IB2400153322#0	top ra	fg-wilson	403D11G		133	133		bị đẩy; A dòng fg-wilson
+1604	IB2400155713#0	top vào	fg-wilson	403A15G2	FGL10040	∅	192		ứng viên mới; A dòng fg-wilson
+1604	IB2400155713#0	top vào	fg-wilson	403A15G2	FGL10031	∅	185		ứng viên mới; A dòng fg-wilson
+1604	IB2400155713#0	top vào	fg-wilson	404D22G1	FGL10040	∅	179		ứng viên mới; A dòng fg-wilson
+1604	IB2400155713#0	top ra	fg-wilson	403A15G2		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2400155713#0	top ra	green-power-generators	403A15G2		130	130		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400164837#0	LOẠI MỚI	fg-wilson	1103D33G3		79		cyl,compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2400164837#0	LOẠI MỚI	fg-wilson	1103D33G3		53		cyl,compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2400164837#0	LOẠI MỚI	tecnogen	1103D33G3		53		cyl,compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400164837#0	LOẠI MỚI	hgi-generators	1103D33G3		53		cyl,compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400164837#0	top vào	elitech-power	YN33GB2		75	75		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2400164837#0	top ra	fg-wilson	1103D33G3		79	loại		nhánh bị loại: cyl,compr; A dòng fg-wilson
+1604	IB2400186078#0	top vào	fg-wilson	403D11G	FGL10030	∅	184		ứng viên mới; A dòng fg-wilson
+1604	IB2400186078#0	top vào	fg-wilson	403A11G1	FGL10030	∅	184		ứng viên mới; A dòng fg-wilson
+1604	IB2400186078#0	top ra	fg-wilson	403A11G1		126	126		bị đẩy; A dòng fg-wilson
+1604	IB2400186078#0	top ra	fg-wilson	403D11G		126	126		bị đẩy; A dòng fg-wilson
+1604	IB2400186078#1	top vào	fg-wilson	403D15G	FGL10020	∅	194		ứng viên mới; A dòng fg-wilson
+1604	IB2400186078#1	top vào	fg-wilson	404D22G1	FGL10040	∅	189		ứng viên mới; A dòng fg-wilson
+1604	IB2400186078#1	top vào	fg-wilson	403A15G2	FGL10040	∅	176		ứng viên mới; A dòng fg-wilson
+1604	IB2400186078#1	top vào	fg-wilson	404A22G1	FGL10060	∅	172		ứng viên mới; A dòng fg-wilson
+1604	IB2400186078#1	top ra	fg-wilson	403D15G		135	135		bị đẩy; A dòng fg-wilson
+1604	IB2400186078#1	top ra	fg-wilson	403A15G2		118	118		bị đẩy; A dòng fg-wilson
+1604	IB2400186078#1	top ra	fg-wilson	404A22G1		114	114		bị đẩy; A dòng fg-wilson
+1604	IB2400186078#1	top ra	fg-wilson	404D22G1		83	131		điểm đổi; A dòng fg-wilson
+1604	IB2400191578#0	top vào	fg-wilson	1104D44TG2/3		83	139		đã là ứng viên, điểm đổi; A dòng fg-wilson
+1604	IB2400191578#0	top vào	fg-wilson	1104C44TG2/3		83	139		đã là ứng viên, điểm đổi; A dòng fg-wilson
+1604	IB2400191578#0	top ra	green-power-generators	4M10G2D0/S		87	87		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400191578#0	top ra	lister-petter	SA441G1		87	87		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400202566#0	LOẠI MỚI	agg-fuzhou	2806AE18TTAG6		68		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400224420#0	top đổi điểm	voltgent	404D22G1		443	491		hạng 20 → 12; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400229394#0	top vào	fg-wilson	401246TAG3A	FGM20030	∅	191		ứng viên mới; A dòng fg-wilson
+1604	IB2400229394#0	top vào	fg-wilson	401661TRG1	FGM20070	∅	181		ứng viên mới; A dòng fg-wilson
+1604	IB2400229394#0	top ra	welland-power	401246TAG3A	S7L1DE41	191	191		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400229394#0	top ra	aj-power	401661TRG1	MA7014D	166	166		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400249622#0	top vào	fg-wilson	1106DE70TAG3	FGL30110	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400249622#0	top vào	fg-wilson	1106DE70TAG4	FGL30120	∅	184		ứng viên mới; A dòng fg-wilson
+1604	IB2400249622#0	top vào	fg-wilson	1106A70TAG3	FGL30120	∅	184		ứng viên mới; A dòng fg-wilson
+1604	IB2400249622#0	top ra	fg-wilson	1106DE70TAG3		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2400249622#0	top ra	fg-wilson	1106A70TAG3		126	126		bị đẩy; A dòng fg-wilson
+1604	IB2400249622#0	top ra	fg-wilson	1106DE70TAG4		126	126		bị đẩy; A dòng fg-wilson
+1604	IB2400249622#1	top vào	fg-wilson	1106A70TAG4	FGL30120	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400249622#1	top vào	eastern-lion-fuan	KP9D310D2	EL274J	116	116		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2400249622#1	top ra	fg-wilson	1106A70TAG4		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2400249622#1	top ra	fg-wilson	1506AE88TAG2		124	124		bị đẩy; A dòng fg-wilson
+1604	IB2400257256#0	top vào	fg-wilson	404D22G1	FGL10040	∅	189		ứng viên mới; A dòng fg-wilson
+1604	IB2400257256#0	top ra	fg-wilson	404D22G1		83	131		điểm đổi; A dòng fg-wilson
+1604	IB2400275648#0	LOẠI MỚI	fg-wilson	1103D33G3		83		cyl	nhánh bị loại; A dòng fg-wilson
+1604	IB2400275648#0	LOẠI MỚI	tecnogen	1103D33G3		83		cyl	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400275648#0	LOẠI MỚI	hgi-generators	1103D33G3		83		cyl	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400275648#0	LOẠI MỚI	fg-wilson	1103C33TG2/3		63		cyl,compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2400275648#0	top vào	green-power-generators	4TNV98T		123	123		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2400275648#0	top vào	green-power-generators	4TNV98CT		51	51		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2400275648#0	top vào	cgm-italia	4TNV98TZGECS		46	46		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2400275648#0	top vào	cgm-italia	4TNV98TGECS		42	42		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2400275648#0	top ra	fg-wilson	1103D33G3		83	loại		nhánh bị loại: cyl; A dòng fg-wilson
+1604	IB2400275648#0	top ra	tecnogen	1103D33G3		83	loại		nhánh bị loại: cyl; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400275648#0	top ra	hgi-generators	1103D33G3		83	loại		nhánh bị loại: cyl; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400275648#0	top ra	fg-wilson	1103C33TG2/3		63	loại		nhánh bị loại: cyl,compr; A dòng fg-wilson
+1604	IB2400275648#1	LOẠI MỚI	fg-wilson	1104D44TG2/3		83		disp	nhánh bị loại; A dòng fg-wilson
+1604	IB2400275648#1	top ra	fg-wilson	1104D44TG2/3		83	loại		nhánh bị loại: disp; A dòng fg-wilson
+1604	IB2400291063#0	top vào	voltgent	404D22G1		143	191		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400291063#0	top ra	minsun-motor	403A15G	SYA164C	161	161		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400299108#0	top vào	fg-wilson	1104D44TG2/3	FGL30030M	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400299108#0	top ra	fg-wilson	1103A33TG2		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2400299108#1	top vào	fg-wilson	1104D44TG2/3	FGL20080	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400299108#1	top ra	fg-wilson	1104D44TG2/3		83	139		điểm đổi; A dòng fg-wilson
+1604	IB2400325367#0	MỞ LOẠI	elitech-power	1104C44TAG2			216	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400325367#0	MỞ LOẠI	rise-power	1104C44TAG2			215	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400325367#0	MỞ LOẠI	hosem-power	1104C44TAG2			215	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400325367#0	MỞ LOẠI	camda-generator	1104C44TAG2			214	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400325367#0	MỞ LOẠI	camda-generator	1104C44TAG2			214	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400325367#0	top vào	elitech-power	1104C44TAG2		loại	216		gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400325367#0	top vào	rise-power	1104C44TAG2		loại	215		gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400325367#0	top ra	acepow-fuan	6BG1Z1	UC274C	212	212		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400325367#0	top ra	jet-power	R4110AZLD	JET224G	211	211		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400339967#0	LOẠI MỚI	fg-wilson	404D22G1		61		compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2400339967#0	top vào	elcos	25LD425		135	135		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2400339967#0	top ra	fg-wilson	404D22G1		61	loại		nhánh bị loại: compr; A dòng fg-wilson
+1604	IB2400355977#0	top vào	fg-wilson	403A11G1	FGL10020	∅	176		ứng viên mới; A dòng fg-wilson
+1604	IB2400355977#0	top vào	fg-wilson	403D11G	FGL10020	∅	176		ứng viên mới; A dòng fg-wilson
+1604	IB2400355977#0	top ra	fg-wilson	403A11G1		118	118		bị đẩy; A dòng fg-wilson
+1604	IB2400355977#0	top ra	fg-wilson	403D11G		118	118		bị đẩy; A dòng fg-wilson
+1604	IB2400365165#0	top vào	fg-wilson	403D11G	FGL10020	∅	179		ứng viên mới; A dòng fg-wilson
+1604	IB2400365165#0	top vào	fg-wilson	403D15G	FGL10030	∅	159		ứng viên mới; A dòng fg-wilson
+1604	IB2400365165#0	top ra	fg-wilson	403D11G		121	121		bị đẩy; A dòng fg-wilson
+1604	IB2400365165#0	top ra	fg-wilson	403D15G		100	100		bị đẩy; A dòng fg-wilson
+1604	IB2400365165#1	LOẠI MỚI	fg-wilson	404D22G1		87		compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2400365165#1	LOẠI MỚI	fg-wilson	404D22G1		59		compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2400365165#1	top ra	fg-wilson	404D22G1		87	loại		nhánh bị loại: compr; A dòng fg-wilson
+1604	IB2400365763#0	top vào	koten-power	404D22G1		481	529		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400365763#0	top ra	comappower	V2003TE2BG		523	523		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400367398#0	top vào	fg-wilson	1506AE88TAG3	LL5114H	∅	277		ứng viên mới; A dòng fg-wilson
+1604	IB2400367398#0	top vào	fg-wilson	1506DE88TAG4	LL5114H	∅	277		ứng viên mới; A dòng fg-wilson
+1604	IB2400367398#0	top vào	fg-wilson	1506DE88TAG4	LL5114J	∅	267		ứng viên mới; A dòng fg-wilson
+1604	IB2400367398#0	top vào	fg-wilson	1506AE88TAG4	LL5114J	∅	267		ứng viên mới; A dòng fg-wilson
+1604	IB2400367398#0	top ra	welland-power	1506AE88TAG3	UCDI274K1	197	197		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400367398#0	top ra	aj-power	DP086CE	MA4114E	159	159		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400367398#0	top ra	conductorjasa	NT855GA		139	139		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400367398#0	top ra	agg-power	6LTAA89G2		139	139		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400367398#0	top đổi điểm	cps-generators	1506AE88TAG4		411	419		hạng 15 → 13; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400377756#0	LOẠI MỚI	agg-fuzhou	2806AE18TTAG6		81		cyl,compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400426562#0	top vào	fg-wilson	403D11G	FGL10030	∅	192		ứng viên mới; A dòng fg-wilson
+1604	IB2400426562#0	top vào	fg-wilson	403A11G1	FGL10030	∅	192		ứng viên mới; A dòng fg-wilson
+1604	IB2400426562#0	top vào	fg-wilson	403A11G1	FGL10020	∅	166		ứng viên mới; A dòng fg-wilson
+1604	IB2400426562#0	top vào	fg-wilson	403D11G	FGL10020	∅	166		ứng viên mới; A dòng fg-wilson
+1604	IB2400426562#0	top ra	fg-wilson	403A11G1		134	134		bị đẩy; A dòng fg-wilson
+1604	IB2400426562#0	top ra	fg-wilson	403D11G		134	134		bị đẩy; A dòng fg-wilson
+1604	IB2400426562#0	top ra	haitai-weifang	D905	PI044D	240	240		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400426562#0	top ra	wintpower	D905	PI044D	240	240		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400440257#0	LOẠI MỚI	fg-wilson	1103D33G3		79		cyl,compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2400440257#0	LOẠI MỚI	fg-wilson	1103D33G3		53		cyl,compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2400440257#0	LOẠI MỚI	tecnogen	1103D33G3		53		cyl,compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400440257#0	LOẠI MỚI	hgi-generators	1103D33G3		53		cyl,compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400440257#0	top vào	elitech-power	YN33GB2		75	75		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2400440257#0	top ra	fg-wilson	1103D33G3		79	loại		nhánh bị loại: cyl,compr; A dòng fg-wilson
+1604	IB2400448320#0	top vào	fg-wilson	1106A70TAG2	FGL30100	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400448320#0	top ra	fg-wilson	1106A70TAG2		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2400448320#1	top đổi điểm	fg-wilson	1506AE88TAG4		127	135		hạng 12 → 9; A dòng fg-wilson
+1604	IB2400448320#1	top đổi điểm	fg-wilson	1506DE88TAG4		70	126		hạng 25 → 13; A dòng fg-wilson
+1604	IB2400453053#0	LOẠI MỚI	powerco-systems	2806AE18TAG1		161		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400453053#0	LOẠI MỚI	fg-wilson	2806AE18TAG1		81		compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2400453053#0	top vào	welland-power	KTA19G4	S5L1DD41	194	194		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2400453053#0	top vào	cgm-italia	6M21G6D5/S		75	75		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2400453053#0	top ra	powerco-systems	2806AE18TAG1		161	loại		nhánh bị loại: compr; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400453053#0	top ra	fg-wilson	2806AE18TAG1		81	loại		nhánh bị loại: compr; A dòng fg-wilson
+1604	IB2400457172#0	top vào	fg-wilson	403A11G1	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400457172#0	top vào	fg-wilson	403D11G	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400457172#0	top vào	fg-wilson	403D15G	FGL10030	∅	181		ứng viên mới; A dòng fg-wilson
+1604	IB2400457172#0	top ra	fg-wilson	403A11G1		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2400457172#0	top ra	fg-wilson	403D11G		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2400457172#0	top ra	fg-wilson	403D15G		121	121		bị đẩy; A dòng fg-wilson
+1604	IB2400470041#0	top vào	voltgent	401661TRG3	LL9324P	269	287		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400470041#0	top ra	voltgent	401661TRG3X	LL9324R	258	258		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400473260#0	top vào	fg-wilson	404D22G1	FGL10040	∅	189		ứng viên mới; A dòng fg-wilson
+1604	IB2400473260#0	top ra	fg-wilson	404D22G1		83	131		điểm đổi; A dòng fg-wilson
+1604	IB2400482562#0	LOẠI MỚI	fg-wilson	1103D33G3		79		cyl	nhánh bị loại; A dòng fg-wilson
+1604	IB2400482562#0	LOẠI MỚI	fg-wilson	1103D33G3		53		cyl	nhánh bị loại; A dòng fg-wilson
+1604	IB2400482562#0	LOẠI MỚI	tecnogen	1103D33G3		53		cyl	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400482562#0	LOẠI MỚI	hgi-generators	1103D33G3		53		cyl	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400482562#0	top vào	tecnogen	S4SSD		61	61		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2400482562#0	top vào	lister-petter	LP322EVG1S543		40	40		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2400482562#0	top ra	fg-wilson	1103D33G3		79	loại		nhánh bị loại: cyl; A dòng fg-wilson
+1604	IB2400482562#0	top ra	tecnogen	1103D33G3		53	loại		nhánh bị loại: cyl; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400487645#0	top vào	fg-wilson	403A11G1	FGL10020	∅	191		ứng viên mới; A dòng fg-wilson
+1604	IB2400487645#0	top vào	fg-wilson	403D11G	FGL10020	∅	191		ứng viên mới; A dòng fg-wilson
+1604	IB2400487645#0	top ra	fg-wilson	403A11G1		133	133		bị đẩy; A dòng fg-wilson
+1604	IB2400487645#0	top ra	fg-wilson	403D11G		133	133		bị đẩy; A dòng fg-wilson
+1604	IB2400489270#0	LOẠI MỚI	fg-wilson	1103D33G3		79		cyl,compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2400489270#0	LOẠI MỚI	fg-wilson	1103D33G3		53		cyl,compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2400489270#0	LOẠI MỚI	tecnogen	1103D33G3		53		cyl,compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400489270#0	LOẠI MỚI	hgi-generators	1103D33G3		53		cyl,compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400489270#0	top vào	sr-genset	4DW1	SAL184D2	85	85		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2400489270#0	top ra	fg-wilson	1103D33G3		79	loại		nhánh bị loại: cyl,compr; A dòng fg-wilson
+1604	IB2400494037#0	top vào	fg-wilson	404D22G	FGL10060	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400494037#0	top vào	fg-wilson	1103D33G3	FGL20050M	∅	177		ứng viên mới; A dòng fg-wilson
+1604	IB2400494037#0	top vào	fg-wilson	1103A33G1	FGL20050	∅	177		ứng viên mới; A dòng fg-wilson
+1604	IB2400494037#0	top ra	stephill	4TNV88B		160	160		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400494037#0	top ra	tecnogen	404D22G		139	139		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400494037#0	top ra	fg-wilson	404D22G		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2400494037#1	top vào	fg-wilson	1104D44TG2/3	FGL30030M	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400494037#1	top vào	fg-wilson	1104C44TG2/3	FGL20070	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400494037#1	top vào	fg-wilson	1104D44TG2/3	FGL20080	∅	177		ứng viên mới; A dòng fg-wilson
+1604	IB2400494037#1	top ra	cgm-italia	R38MSNS0166A02		103	103		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400494037#1	top ra	green-power-generators	R38MSNS0166A02		103	103		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400494037#1	top ra	tecnogen	NEF45AM2		91	91		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400495696#2	top vào	voltgent	1506AE88TAG2	LL5114H	266	272		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400495696#2	top ra	bobig-power	6DTAA89G21	BW274H	269	269		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400496799#0	top vào	fg-wilson	1106A70TAG4	FGL30120	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400496799#0	top vào	fg-wilson	1506AE88TAG2	LL5114H	∅	182		ứng viên mới; A dòng fg-wilson
+1604	IB2400496799#0	top ra	fg-wilson	1106A70TAG4		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2400496799#0	top ra	fg-wilson	1506AE88TAG2		124	124		bị đẩy; A dòng fg-wilson
+1604	IB2400496799#1	top vào	fg-wilson	1506AE88TAG3	LL5114H	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400496799#1	top vào	fg-wilson	1506DE88TAG4	LL5114H	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400496799#1	top vào	fg-wilson	1506AE88TAG4	LL5114J	∅	187		ứng viên mới; A dòng fg-wilson
+1604	IB2400496799#1	top ra	fg-wilson	1506AE88TAG3		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2400496799#1	top ra	fg-wilson	1506AE88TAG4		121	129		điểm đổi; A dòng fg-wilson
+1604	IB2400496799#1	top ra	fg-wilson	1506DE88TAG4		83	139		điểm đổi; A dòng fg-wilson
+1604	IB2400496799#1	top đổi điểm	cps-generators	1506AE88TAG4		211	219		hạng 24 → 19; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400513782#0	top đổi điểm	voltgent	404D22G1		149	197		hạng 21 → 15; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400514819#0	top vào	fg-wilson	404D22G1	FGL10040	∅	189		ứng viên mới; A dòng fg-wilson
+1604	IB2400514819#0	top vào	fg-wilson	404A22G1	FGL10060	∅	172		ứng viên mới; A dòng fg-wilson
+1604	IB2400514819#0	top ra	fg-wilson	404A22G1		114	114		bị đẩy; A dòng fg-wilson
+1604	IB2400514819#0	top ra	fg-wilson	404D22G1		83	131		điểm đổi; A dòng fg-wilson
+1604	IB2400529458#0	LOẠI MỚI	fg-wilson	1103C33TG2/3		70		disp,cyl	nhánh bị loại; A dòng fg-wilson
+1604	IB2400529458#0	top ra	fg-wilson	1103C33TG2/3		70	loại		nhánh bị loại: disp,cyl; A dòng fg-wilson
+1604	IB2400541628#0	top vào	voltgent	2806AE18TTAG5	LL7224L	266	284		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400541628#0	top ra	jet-power	6KTAA25G320	JET634B	269	269		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2400542354#0	top vào	fg-wilson	404D22G1	FGL10040	∅	193		ứng viên mới; A dòng fg-wilson
+1604	IB2400542354#0	top ra	fg-wilson	404D22G1		87	135		điểm đổi; A dòng fg-wilson
+1604	IB2400546306#0	top vào	fg-wilson	1106A70TG1	FGL30080	∅	189		ứng viên mới; A dòng fg-wilson
+1604	IB2400546306#0	top ra	fg-wilson	1106A70TG1		131	131		bị đẩy; A dòng fg-wilson
+1604	IB2400561834#0	top vào	fg-wilson	404D22G	FGL10060	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400561834#0	top ra	tecnogen	404D22G		139	139		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400577020#0	top vào	fg-wilson	403D15G	FGL10030	∅	165		ứng viên mới; A dòng fg-wilson
+1604	IB2400577020#0	top vào	fg-wilson	403D15G	FGL10020	∅	165		ứng viên mới; A dòng fg-wilson
+1604	IB2400577020#0	top vào	fg-wilson	403D11G	FGL10030	∅	190		ứng viên mới; A dòng fg-wilson
+1604	IB2400577020#0	top vào	fg-wilson	403D11G	FGL10020	∅	190		ứng viên mới; A dòng fg-wilson
+1604	IB2400592848#1	top vào	fg-wilson	403D15G	FGL10030	∅	181		ứng viên mới; A dòng fg-wilson
+1604	IB2400592848#1	top vào	fg-wilson	403A15G2	FGL10031	∅	156		ứng viên mới; A dòng fg-wilson
+1604	IB2400592848#1	top ra	fg-wilson	403D15G		121	121		bị đẩy; A dòng fg-wilson
+1604	IB2400592848#1	top ra	fg-wilson	403A15G2		110	110		bị đẩy; A dòng fg-wilson
+1604	IB2400602840#1	LOẠI MỚI	agg-fuzhou	2806AE18TTAG6		81		cyl	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2400606080#0	top vào	fg-wilson	1103A33TG2	FGL20070	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2400606080#0	top ra	fg-wilson	1103A33TG2		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2500001551#0	LOẠI MỚI	fg-wilson	1103D33G3		63		cyl	nhánh bị loại; A dòng fg-wilson
+1604	IB2500001551#0	LOẠI MỚI	fg-wilson	1103D33G3		63		cyl	nhánh bị loại; A dòng fg-wilson
+1604	IB2500001551#0	top ra	fg-wilson	1103D33G3		63	loại		nhánh bị loại: cyl; A dòng fg-wilson
+1604	IB2500007745#3	top vào	voltgent	1506AE88TAG2	LL5114H	266	272		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500007745#3	top ra	acepow-fuan	BF6M1013FCG3	UC274H	269	269		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500008885#0	top vào	fg-wilson	2806AE18TAG2	FG33A560	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500008885#0	top ra	fg-wilson	2806AE18TAG2		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2500017038#0	top vào	fg-wilson	1506AE88TAG2	LL5114H	∅	182		ứng viên mới; A dòng fg-wilson
+1604	IB2500017038#0	top ra	fg-wilson	1506AE88TAG2		124	124		bị đẩy; A dòng fg-wilson
+1604	IB2500039578#0	top vào	fg-wilson	2806AE18TAG1	FG33A450	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500039578#0	top vào	fg-wilson	2806AE18TAG1A	FG33A500	∅	188		ứng viên mới; A dòng fg-wilson
+1604	IB2500039578#0	top vào	fg-wilson	2806AE18TAG2	FG33A560	∅	179		ứng viên mới; A dòng fg-wilson
+1604	IB2500039578#0	top ra	fg-wilson	2806AE18TAG1A		130	130		bị đẩy; A dòng fg-wilson
+1604	IB2500039578#0	top ra	fg-wilson	2806AE18TAG2		121	121		bị đẩy; A dòng fg-wilson
+1604	IB2500039578#0	top ra	fg-wilson	2806AE18TAG1		91	139		điểm đổi; A dòng fg-wilson
+1604	IB2500039578#0	top đổi điểm	powerco-systems	2806AE18TAG1		172	220		hạng 27 → 21; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500068145#0	top vào	fg-wilson	401661TRG1	FGM20070	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500068145#0	top vào	fg-wilson	401661TRG2	FGM20070	∅	189		ứng viên mới; A dòng fg-wilson
+1604	IB2500068145#0	top vào	welland-power	QSK60G3HPI	S7L1DF41	133	133		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2500068145#0	top ra	welland-power	401661TRG2	LSA523S6	189	189		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500068145#0	top ra	tecnogen	401661TRG1		138	138		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500068145#0	top ra	cgm-italia	4016TAG2A		131	131		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500076938#0	top vào	fg-wilson	403A11G1	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500076938#0	top vào	fg-wilson	403D11G	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500076938#0	top ra	fg-wilson	403A11G1		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2500076938#0	top ra	fg-wilson	403D11G		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2500089757#2	top vào	voltgent	1506AE88TAG2	LL5114H	266	272		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500089757#2	top ra	acepow-fuan	YM6H4LD	UC274H	269	269		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500092506#0	MỞ LOẠI	green-power-generators	401661TRG3X			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500092506#0	MỞ LOẠI	cgm-italia	401661TRG3X			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500092506#0	MỞ LOẠI	cgm-italia	401661TRG3X			139	compr	gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500092506#0	top vào	green-power-generators	401661TRG3X		loại	139		gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500092506#0	top vào	cgm-italia	401661TRG3X		loại	139		gốc bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500118275#0	top vào	fg-wilson	403D15G	FGL10020	∅	194		ứng viên mới; A dòng fg-wilson
+1604	IB2500118275#0	top vào	fg-wilson	404D22G1	FGL10040	∅	189		ứng viên mới; A dòng fg-wilson
+1604	IB2500118275#0	top vào	fg-wilson	404A22G1	FGL10060	∅	172		ứng viên mới; A dòng fg-wilson
+1604	IB2500118275#0	top ra	fg-wilson	403D15G		135	135		bị đẩy; A dòng fg-wilson
+1604	IB2500118275#0	top ra	fg-wilson	404A22G1		114	114		bị đẩy; A dòng fg-wilson
+1604	IB2500118275#0	top ra	fg-wilson	404D22G1		83	131		điểm đổi; A dòng fg-wilson
+1604	IB2500118283#0	top vào	fg-wilson	403D15G	FGL10020	∅	194		ứng viên mới; A dòng fg-wilson
+1604	IB2500118283#0	top vào	fg-wilson	404D22G1	FGL10040	∅	189		ứng viên mới; A dòng fg-wilson
+1604	IB2500118283#0	top vào	fg-wilson	404A22G1	FGL10060	∅	172		ứng viên mới; A dòng fg-wilson
+1604	IB2500118283#0	top ra	fg-wilson	403D15G		135	135		bị đẩy; A dòng fg-wilson
+1604	IB2500118283#0	top ra	fg-wilson	404A22G1		114	114		bị đẩy; A dòng fg-wilson
+1604	IB2500118283#0	top ra	fg-wilson	404D22G1		83	131		điểm đổi; A dòng fg-wilson
+1604	IB2500118294#0	top vào	fg-wilson	403D15G	FGL10020	∅	194		ứng viên mới; A dòng fg-wilson
+1604	IB2500118294#0	top vào	fg-wilson	404D22G1	FGL10040	∅	189		ứng viên mới; A dòng fg-wilson
+1604	IB2500118294#0	top vào	fg-wilson	404A22G1	FGL10060	∅	172		ứng viên mới; A dòng fg-wilson
+1604	IB2500118294#0	top ra	fg-wilson	403D15G		135	135		bị đẩy; A dòng fg-wilson
+1604	IB2500118294#0	top ra	fg-wilson	404A22G1		114	114		bị đẩy; A dòng fg-wilson
+1604	IB2500118294#0	top ra	fg-wilson	404D22G1		83	131		điểm đổi; A dòng fg-wilson
+1604	IB2500140418#0	top vào	fg-wilson	404D22G1	FGL10040	∅	193		ứng viên mới; A dòng fg-wilson
+1604	IB2500140418#0	top vào	fg-wilson	403A15G2	FGL10040	∅	181		ứng viên mới; A dòng fg-wilson
+1604	IB2500140418#0	top ra	fg-wilson	403A15G2		123	123		bị đẩy; A dòng fg-wilson
+1604	IB2500140418#0	top ra	fg-wilson	404D22G1		87	135		điểm đổi; A dòng fg-wilson
+1604	IB2500159012#0	LOẠI MỚI	powerco-systems	2806AE18TAG1		161		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500159012#0	LOẠI MỚI	fg-wilson	2806AE18TAG1		81		compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2500159012#0	top vào	fg-wilson	2506DE15TAG2	FG29A400	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500159012#0	top ra	fg-wilson	2506DE15TAG2		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2500172970#3	top vào	voltgent	2806AE18TTAG4	LL7224J	257	275		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500172970#3	top ra	camda-generator	KTA38G2	LVI634B	268	268		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500189675#0	top đổi điểm	kaihua-genset	5016AE61TRG3		173	229		hạng 28 → 26; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500189675#0	top đổi điểm	mecca-power	5016ACE61TRG3		133	189		hạng 30 → 27; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500198459#0	top vào	fg-wilson	404D22G1	FGL10040	∅	189		ứng viên mới; A dòng fg-wilson
+1604	IB2500198459#0	top vào	fg-wilson	403D15G	FGL10020	∅	172		ứng viên mới; A dòng fg-wilson
+1604	IB2500198459#0	top vào	fg-wilson	404A22G1	FGL10060	∅	172		ứng viên mới; A dòng fg-wilson
+1604	IB2500198459#0	top vào	hgi-generators	V1505		131	131		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2500198459#0	top ra	fg-wilson	404A22G1		114	114		bị đẩy; A dòng fg-wilson
+1604	IB2500198459#0	top ra	fg-wilson	404D22G		114	114		bị đẩy; A dòng fg-wilson
+1604	IB2500198459#0	top ra	fg-wilson	404D22G1		83	131		điểm đổi; A dòng fg-wilson
+1604	IB2500198459#0	top ra	tecnogen	403D15G		131	131		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500198948#0	top vào	fg-wilson	1506AE88TAG5		119	119		đã là ứng viên, chọn lại; A dòng fg-wilson
+1604	IB2500198948#0	top ra	fg-wilson	1506AE88TAG3		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2500235727#0	top vào	voltgent	1506AE88TAG3	LL5114H	267	273		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500235727#0	top ra	huali-shandong	YC6MK350LD20	HLF200	273	273		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500235727#0	top đổi điểm	voltgent	1506AE88TAG2	LL5114H	276	282		hạng 18 → 14; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500249901#1	LOẠI MỚI	fg-wilson	5016AE61TRG3		70		compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2500249901#1	LOẠI MỚI	fg-wilson	5016ACE61TRG3		70		compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2500249901#1	LOẠI MỚI	fg-wilson	5016ACE61TRG3		70		compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2500249901#1	top ra	fg-wilson	5016AE61TRG3		70	loại		nhánh bị loại: compr; A dòng fg-wilson
+1604	IB2500249901#1	top ra	fg-wilson	5016ACE61TRG3		70	loại		nhánh bị loại: compr; A dòng fg-wilson
+1604	IB2500249932#0	LOẠI MỚI	voltgent	2806AE18TAG1		171		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500249932#0	LOẠI MỚI	genlitec	2806AE18TAG1		81		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500249932#0	LOẠI MỚI	excel-power-ningde	2806AE18TAG1		71		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500249932#0	ứng viên mất	genlitec	2806AE18TAG1	FG33A450	121			B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500249932#0	ứng viên mất	genlitec	2806AE18TAG1	FG33A450	121			B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500261097#0	LOẠI MỚI	voltgent	2806AE18TAG1		171		cyl	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500261097#0	LOẠI MỚI	genlitec	2806AE18TAG1		81		cyl	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500261097#0	LOẠI MỚI	excel-power-ningde	2806AE18TAG1		71		cyl	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500261097#0	ứng viên mất	genlitec	2806AE18TAG1	FG33A450	121			B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500261097#0	ứng viên mất	genlitec	2806AE18TAG1	FG33A450	121			B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500280002#0	top vào	fg-wilson	403D15G	FGL10030	∅	190		ứng viên mới; A dòng fg-wilson
+1604	IB2500280002#0	top vào	fg-wilson	403A15G2	FGL10031	∅	185		ứng viên mới; A dòng fg-wilson
+1604	IB2500280002#0	top vào	fg-wilson	403D15G	FGL10020	∅	184		ứng viên mới; A dòng fg-wilson
+1604	IB2500280002#0	top vào	fg-wilson	404D22G1	FGL10040	∅	179		ứng viên mới; A dòng fg-wilson
+1604	IB2500280002#0	top vào	genmac	3TNV88BGMF		147	147		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2500280002#0	top ra	fg-wilson	403A15G2		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2500280002#0	top ra	fg-wilson	403D15G		125	125		bị đẩy; A dòng fg-wilson
+1604	IB2500280002#0	top ra	fg-wilson	404A22G1		103	103		bị đẩy; A dòng fg-wilson
+1604	IB2500280002#0	top ra	fg-wilson	404D22G		103	103		bị đẩy; A dòng fg-wilson
+1604	IB2500280002#0	top ra	traknus	403D15G	PI044G	265	265		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500280002#1	top vào	fg-wilson	403D15G	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500280002#1	top vào	fg-wilson	404A22G1	FGL10060	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500280002#1	top vào	fg-wilson	404D22G1	FGL10040	∅	187		ứng viên mới; A dòng fg-wilson
+1604	IB2500280002#1	top vào	fg-wilson	404D22G	FGL10060	∅	164		ứng viên mới; A dòng fg-wilson
+1604	IB2500280002#1	top ra	fg-wilson	404A22G1		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2500280002#1	top ra	fg-wilson	404D22G		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2500280002#1	top ra	fg-wilson	404D22G1		81	129		điểm đổi; A dòng fg-wilson
+1604	IB2500280002#1	top ra	stephill	V2203		194	194		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500314001#0	top vào	fg-wilson	403A11G1	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500314001#0	top vào	fg-wilson	403D11G	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500314001#0	top vào	fg-wilson	403D15G	FGL10030	∅	181		ứng viên mới; A dòng fg-wilson
+1604	IB2500314001#0	top vào	fg-wilson	403A15G2	FGL10031	∅	156		ứng viên mới; A dòng fg-wilson
+1604	IB2500314001#0	top ra	fg-wilson	403A11G1		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2500314001#0	top ra	fg-wilson	403D11G		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2500314001#0	top ra	fg-wilson	403D15G		121	121		bị đẩy; A dòng fg-wilson
+1604	IB2500314001#0	top ra	fg-wilson	403A15G2		110	110		bị đẩy; A dòng fg-wilson
+1604	IB2500323621#0	top vào	fg-wilson	403D15G	FGL10020	∅	194		ứng viên mới; A dòng fg-wilson
+1604	IB2500323621#0	top vào	fg-wilson	404D22G1	FGL10040	∅	189		ứng viên mới; A dòng fg-wilson
+1604	IB2500323621#0	top vào	fg-wilson	404A22G1	FGL10060	∅	172		ứng viên mới; A dòng fg-wilson
+1604	IB2500323621#0	top ra	fg-wilson	403D15G		135	135		bị đẩy; A dòng fg-wilson
+1604	IB2500323621#0	top ra	fg-wilson	404A22G1		114	114		bị đẩy; A dòng fg-wilson
+1604	IB2500323621#0	top ra	fg-wilson	404D22G1		83	131		điểm đổi; A dòng fg-wilson
+1604	IB2500327119#2	top vào	fg-wilson	1106A70TG1	FGL30080	∅	189		ứng viên mới; A dòng fg-wilson
+1604	IB2500327119#2	top ra	fg-wilson	1106A70TG1		131	131		bị đẩy; A dòng fg-wilson
+1604	IB2500336823#0	top vào	voltgent	404D22G1		143	191		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500336823#0	top ra	minsun-motor	403A15G	SYA164C	161	161		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500337925#0	top đổi điểm	voltgent	404D22G1		149	197		hạng 29 → 11; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500376934#0	top vào	fg-wilson	403D11G	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500376934#0	top vào	fg-wilson	403D15G	FGL10030	∅	181		ứng viên mới; A dòng fg-wilson
+1604	IB2500376934#0	top vào	fg-wilson	403A15G2	FGL10031	∅	156		ứng viên mới; A dòng fg-wilson
+1604	IB2500376934#0	top ra	fg-wilson	403D11G		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2500376934#0	top ra	fg-wilson	403D15G		121	121		bị đẩy; A dòng fg-wilson
+1604	IB2500376934#0	top ra	fg-wilson	403A15G2		110	110		bị đẩy; A dòng fg-wilson
+1604	IB2500386455#0	top đổi điểm	fg-wilson	1104D44TG2/3		83	139		hạng 21 → 13; A dòng fg-wilson
+1604	IB2500386455#0	top đổi điểm	fg-wilson	1104C44TG2/3		83	139		hạng 22 → 14; A dòng fg-wilson
+1604	IB2500390999#0	top vào	fg-wilson	404D22G1	FGL10040	∅	193		ứng viên mới; A dòng fg-wilson
+1604	IB2500390999#0	top vào	fg-wilson	403A15G2	FGL10040	∅	181		ứng viên mới; A dòng fg-wilson
+1604	IB2500390999#0	top vào	fg-wilson	403D15G	FGL10020	∅	177		ứng viên mới; A dòng fg-wilson
+1604	IB2500390999#0	top vào	genesal-energy	KDW1603		121	121		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2500390999#0	top ra	fg-wilson	403A15G2		123	123		bị đẩy; A dòng fg-wilson
+1604	IB2500390999#0	top ra	fg-wilson	404A22G1		119	119		bị đẩy; A dòng fg-wilson
+1604	IB2500390999#0	top ra	fg-wilson	404D22G1		87	135		điểm đổi; A dòng fg-wilson
+1604	IB2500390999#0	top ra	tecnogen	403D15G		135	135		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500394492#0	LOẠI MỚI	agg-fuzhou	2806AE18TTAG6		75		cyl	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500400828#0	top vào	fg-wilson	4008TAG2A	FGM10060	∅	196		ứng viên mới; A dòng fg-wilson
+1604	IB2500400828#0	top vào	fg-wilson	400830TAG3	FGM10090	∅	184		ứng viên mới; A dòng fg-wilson
+1604	IB2500400828#0	top vào	green-power-generators	12M33G1250/5		126	126		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2500400828#0	top ra	welland-power	4008TAG2A	S6L1DE41	195	195		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500400828#0	top ra	green-power-generators	400830TAG3		126	126		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500400828#0	top ra	cgm-italia	12M33G1250/5		124	124		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500410852#0	top vào	voltgent	1506AE88TAG3	LL5114H	281	287		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500410852#0	top ra	uleengen	SC9D340D2	274K	284	284		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500415487#0	top vào	fg-wilson	404D22G1	FGL10040	∅	193		ứng viên mới; A dòng fg-wilson
+1604	IB2500415487#0	top vào	fg-wilson	404A22G1	FGL10060	∅	177		ứng viên mới; A dòng fg-wilson
+1604	IB2500415487#0	top ra	fg-wilson	404A22G1		119	119		bị đẩy; A dòng fg-wilson
+1604	IB2500415487#0	top ra	fg-wilson	404D22G1		87	135		điểm đổi; A dòng fg-wilson
+1604	IB2500415487#1	top vào	fg-wilson	404A22G1	FGL10060	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500415487#1	top ra	aj-power	404A22G1	MA1114F	178	178		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500419471#0	top vào	fg-wilson	403D15G	FGL10020	∅	194		ứng viên mới; A dòng fg-wilson
+1604	IB2500419471#0	top vào	fg-wilson	404D22G1	FGL10040	∅	189		ứng viên mới; A dòng fg-wilson
+1604	IB2500419471#0	top ra	fg-wilson	403D15G		135	135		bị đẩy; A dòng fg-wilson
+1604	IB2500419471#0	top ra	hgi-generators	D1703		98	98		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500422009#0	top vào	fg-wilson	1104D44TG2/3	FGL30030M	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500422009#0	top vào	fg-wilson	1104C44TG2/3	FGL20070	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500422009#0	top vào	fg-wilson	1104D44TG2/3	FGL20080	∅	177		ứng viên mới; A dòng fg-wilson
+1604	IB2500422009#0	top ra	green-power-generators	R38MSNS0155A02		123	123		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500422009#0	top ra	powerpack	4TNV106GGEA		123	123		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500422009#0	top ra	powerpack	4M10G10D0/S		123	123		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500460613#1	top vào	fg-wilson	403A15G2	FGL10031	∅	175		ứng viên mới; A dòng fg-wilson
+1604	IB2500460613#1	top vào	fg-wilson	404D22G1	FGL10040	∅	167		ứng viên mới; A dòng fg-wilson
+1604	IB2500460613#1	top ra	welland-power	403A15G2	TAL042A	161	161		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500460613#1	top ra	lister-petter	TR2		121	121		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500464050#0	LOẠI MỚI	agg-fuzhou	2806AE18TTAG6		75		disp	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500472394#0	top vào	fg-wilson	1103D33G3	FGL20030	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500472394#0	top vào	fg-wilson	1103A33G1	FGL20030	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500472394#0	top vào	tecnogen	3029TFU70		91	91		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2500472394#0	top ra	fg-wilson	1103A33G1		123	139		điểm đổi; A dòng fg-wilson
+1604	IB2500472394#0	top ra	tecnogen	1103C33G3		99	99		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500472394#0	top ra	lister-petter	LP322EVG1S848		50	50		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500472655#0	top vào	fg-wilson	1104D44TG2/3	FGL30030M	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500472655#0	top vào	fg-wilson	1104C44TG2/3	FGL20070	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500472655#0	top vào	fg-wilson	1103A33TG2	FGL20070	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500472655#0	top ra	fg-wilson	1103A33TG2		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2500472655#0	top ra	fg-wilson	1104D44TG2/3		83	139		điểm đổi; A dòng fg-wilson
+1604	IB2500472655#0	top ra	fg-wilson	1104C44TG2/3		83	139		điểm đổi; A dòng fg-wilson
+1604	IB2500474803#0	LOẠI MỚI	voltgent	2806AE18TAG1		171		compr	nhánh bị loại; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500474803#0	ứng viên mất	genlitec	2806AE18TAG1	FG33A450	121			B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500474803#0	ứng viên mất	genlitec	2806AE18TAG1	FG33A450	121			B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500480924#0	top vào	fg-wilson	403D11G	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500480924#0	top vào	fg-wilson	403D15G	FGL10030	∅	181		ứng viên mới; A dòng fg-wilson
+1604	IB2500480924#0	top vào	fg-wilson	403A15G2	FGL10031	∅	156		ứng viên mới; A dòng fg-wilson
+1604	IB2500480924#0	top ra	fg-wilson	403D11G		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2500480924#0	top ra	fg-wilson	403D15G		121	121		bị đẩy; A dòng fg-wilson
+1604	IB2500480924#0	top ra	fg-wilson	403A15G2		110	110		bị đẩy; A dòng fg-wilson
+1604	IB2500483608#0	top vào	fg-wilson	404D22G1	FGL10040	∅	193		ứng viên mới; A dòng fg-wilson
+1604	IB2500483608#0	top ra	fg-wilson	404D22G1		87	135		điểm đổi; A dòng fg-wilson
+1604	IB2500498271#0	top vào	fg-wilson	403D15G	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500498271#0	top vào	fg-wilson	404A22G1	FGL10060	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500498271#0	top vào	fg-wilson	404D22G1	FGL10040	∅	187		ứng viên mới; A dòng fg-wilson
+1604	IB2500498271#0	top vào	fg-wilson	404D22G	FGL10060	∅	164		ứng viên mới; A dòng fg-wilson
+1604	IB2500498271#0	top vào	genmac	KDI1903M		162	162		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2500498271#0	top ra	genmac	404A22G1		196	196		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500498271#0	top ra	fg-wilson	404D22G		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2500498271#0	top ra	denyo	BV4LE2		138	138		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500498271#0	top ra	kubota-japan	V2203		131	131		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500498271#0	top ra	stephill	4TNV88B		125	125		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500498331#0	top vào	fg-wilson	403D15G	FGL10020	∅	194		ứng viên mới; A dòng fg-wilson
+1604	IB2500498331#0	top vào	fg-wilson	404D22G1	FGL10040	∅	189		ứng viên mới; A dòng fg-wilson
+1604	IB2500498331#0	top vào	fg-wilson	404A22G1	FGL10060	∅	172		ứng viên mới; A dòng fg-wilson
+1604	IB2500498331#0	top ra	fg-wilson	403D15G		135	135		bị đẩy; A dòng fg-wilson
+1604	IB2500498331#0	top ra	fg-wilson	404A22G1		114	114		bị đẩy; A dòng fg-wilson
+1604	IB2500498331#0	top ra	fg-wilson	404D22G1		83	131		điểm đổi; A dòng fg-wilson
+1604	IB2500500319#0	top vào	fg-wilson	403D11G	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500500319#0	top vào	fg-wilson	403D15G	FGL10030	∅	181		ứng viên mới; A dòng fg-wilson
+1604	IB2500500319#0	top vào	fg-wilson	403A15G2	FGL10031	∅	156		ứng viên mới; A dòng fg-wilson
+1604	IB2500500319#0	top ra	aj-power	403D11G	MA1114B	173	173		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500500319#0	top ra	fg-wilson	403D15G		121	121		bị đẩy; A dòng fg-wilson
+1604	IB2500500319#0	top ra	fg-wilson	403A15G2		110	110		bị đẩy; A dòng fg-wilson
+1604	IB2500500319#1	top vào	fg-wilson	403D15G	FGL10020	∅	194		ứng viên mới; A dòng fg-wilson
+1604	IB2500500319#1	top vào	fg-wilson	404D22G1	FGL10040	∅	189		ứng viên mới; A dòng fg-wilson
+1604	IB2500500319#1	top vào	fg-wilson	404A22G1	FGL10060	∅	172		ứng viên mới; A dòng fg-wilson
+1604	IB2500500319#1	top ra	fg-wilson	403D15G		135	135		bị đẩy; A dòng fg-wilson
+1604	IB2500500319#1	top ra	fg-wilson	404A22G1		114	114		bị đẩy; A dòng fg-wilson
+1604	IB2500500319#1	top ra	hgi-generators	D1703		98	98		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500512614#0	top vào	fg-wilson	1103D33G3	FGL20050M	∅	188		ứng viên mới; A dòng fg-wilson
+1604	IB2500512614#0	top vào	fg-wilson	1103A33G1	FGL20050	∅	188		ứng viên mới; A dòng fg-wilson
+1604	IB2500512614#0	top vào	fg-wilson	1103D33G3	FGL20030	∅	161		ứng viên mới; A dòng fg-wilson
+1604	IB2500512614#0	top ra	genesal-energy	KDI2504M		135	135		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500512614#0	top ra	fg-wilson	1103A33G1		114	130		điểm đổi; A dòng fg-wilson
+1604	IB2500512614#0	top ra	fg-wilson	1103D33G3		74	130		điểm đổi; A dòng fg-wilson
+1604	IB2500512614#1	LOẠI MỚI	fg-wilson	1103C33TG2/3		70		cyl	nhánh bị loại; A dòng fg-wilson
+1604	IB2500512614#1	top ra	fg-wilson	1103C33TG2/3		70	loại		nhánh bị loại: cyl; A dòng fg-wilson
+1604	IB2500531255#1	top vào	fg-wilson	1104DE44TAG1	FGL30020	∅	183		ứng viên mới; A dòng fg-wilson
+1604	IB2500531255#1	top ra	fg-wilson	1104DE44TAG1		125	125		bị đẩy; A dòng fg-wilson
+1604	IB2500536474#0	top vào	fg-wilson	404D22G1	FGL10040	∅	193		ứng viên mới; A dòng fg-wilson
+1604	IB2500536474#0	top ra	fg-wilson	404D22G1		87	135		điểm đổi; A dòng fg-wilson
+1604	IB2500570880#0	top đổi điểm	fg-wilson	1506AE88TAG4		121	129		hạng 5 → 6; A dòng fg-wilson
+1604	IB2500570880#0	top đổi điểm	fg-wilson	1506DE88TAG4		83	139		hạng 9 → 4; A dòng fg-wilson
+1604	IB2500570880#0	top đổi điểm	cps-generators	1506AE88TAG4		211	219		hạng 24 → 24; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500571943#0	top vào	fg-wilson	404D22G1	FGL10040	∅	189		ứng viên mới; A dòng fg-wilson
+1604	IB2500571943#0	top vào	fg-wilson	403D15G	FGL10020	∅	172		ứng viên mới; A dòng fg-wilson
+1604	IB2500571943#0	top vào	hgi-generators	V1505		131	131		đã là ứng viên, chọn lại; C chọn lại (lượt có dòng A/B đổi)
+1604	IB2500571943#0	top ra	fg-wilson	404D22G		114	114		bị đẩy; A dòng fg-wilson
+1604	IB2500571943#0	top ra	fg-wilson	404D22G1		83	131		điểm đổi; A dòng fg-wilson
+1604	IB2500571943#0	top ra	tecnogen	403D15G		131	131		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500573995#0	top vào	fg-wilson	1104D44TG2/3	FGL30030M	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500573995#0	top vào	fg-wilson	1104C44TG2/3	FGL20070	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2500573995#0	top vào	fg-wilson	1104D44TG2/3	FGL20080	∅	177		ứng viên mới; A dòng fg-wilson
+1604	IB2500573995#0	top ra	cgm-italia	R38MSNS0155A02		123	123		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500573995#0	top ra	green-power-generators	R38MSNS0155A02		123	123		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500573995#0	top ra	powerpack	4TNV106GGEA		123	123		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500598824#0	top vào	fg-wilson	403D15G	FGL10020	∅	494		ứng viên mới; A dòng fg-wilson
+1604	IB2500598824#0	top vào	fg-wilson	404D22G1	FGL10040	∅	489		ứng viên mới; A dòng fg-wilson
+1604	IB2500598824#0	top vào	fg-wilson	404A22G1	FGL10060	∅	472		ứng viên mới; A dòng fg-wilson
+1604	IB2500598824#0	top ra	fg-wilson	403D15G		435	435		bị đẩy; A dòng fg-wilson
+1604	IB2500598824#0	top ra	fg-wilson	404A22G1		414	414		bị đẩy; A dòng fg-wilson
+1604	IB2500598824#0	top ra	fg-wilson	404D22G1		383	431		điểm đổi; A dòng fg-wilson
+1604	IB2500598824#1	top vào	fg-wilson	404D22G1	FGL10040	∅	487		ứng viên mới; A dòng fg-wilson
+1604	IB2500598824#1	top vào	fg-wilson	404D22G	FGL10060	∅	464		ứng viên mới; A dòng fg-wilson
+1604	IB2500598824#1	top ra	fg-wilson	404D22G		439	439		bị đẩy; A dòng fg-wilson
+1604	IB2500598824#1	top ra	fg-wilson	404D22G1		381	429		điểm đổi; A dòng fg-wilson
+1604	IB2500598824#2	top vào	fg-wilson	1103D33G3	FGL20030	∅	497		ứng viên mới; A dòng fg-wilson
+1604	IB2500598824#2	top vào	fg-wilson	1103A33G1	FGL20030	∅	497		ứng viên mới; A dòng fg-wilson
+1604	IB2500598824#2	top vào	fg-wilson	1103A33TG1	FGL20080M	∅	477		ứng viên mới; A dòng fg-wilson
+1604	IB2500598824#2	top vào	tecnogen	1103D33G3		383	439		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500598824#2	top vào	hgi-generators	1103D33G3		383	439		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2500598824#2	top vào	fg-wilson	1103C33TG2/3		363	419		đã là ứng viên, điểm đổi; A dòng fg-wilson
+1604	IB2500598824#2	top ra	fg-wilson	1103A33G1		423	439		điểm đổi; A dòng fg-wilson
+1604	IB2500598824#2	top ra	fg-wilson	1103A33TG1		419	419		bị đẩy; A dòng fg-wilson
+1604	IB2500598824#2	top ra	green-power-generators	4TNV98C		391	391		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500598824#2	top ra	tecnogen	S4SZ361SD		391	391		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500598824#2	top ra	tecnogen	S4SSD		391	391		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2500598824#2	top ra	fg-wilson	1103D33G3		383	439		điểm đổi; A dòng fg-wilson
+1604	IB2600020985#0	top đổi điểm	fg-wilson	1104D44TG2/3		83	139		hạng 23 → 15; A dòng fg-wilson
+1604	IB2600020985#0	top đổi điểm	fg-wilson	1104C44TG2/3		83	139		hạng 24 → 16; A dòng fg-wilson
+1604	IB2600027651#0	top vào	fg-wilson	404D22G1	FGL10040	∅	497		ứng viên mới; A dòng fg-wilson
+1604	IB2600027651#0	top vào	fg-wilson	404D22G	FGL10060	∅	497		ứng viên mới; A dòng fg-wilson
+1604	IB2600027651#0	top vào	fg-wilson	1103D33G3	FGL20050M	∅	477		ứng viên mới; A dòng fg-wilson
+1604	IB2600027651#0	top vào	fg-wilson	1103A33G1	FGL20050	∅	477		ứng viên mới; A dòng fg-wilson
+1604	IB2600027651#0	top ra	fg-wilson	404D22G		439	439		bị đẩy; A dòng fg-wilson
+1604	IB2600027651#0	top ra	fg-wilson	1103A33G1		403	419		điểm đổi; A dòng fg-wilson
+1604	IB2600027651#0	top ra	tecnogen	S4Q2Z361SD		391	391		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2600027651#0	top ra	tecnogen	S4Q2SD		391	391		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2600027651#1	top vào	fg-wilson	1104D44TG2/3	FGL20080	∅	497		ứng viên mới; A dòng fg-wilson
+1604	IB2600027651#1	top ra	fg-wilson	1104D44TG2/3		383	439		điểm đổi; A dòng fg-wilson
+1604	IB2600075436#0	top vào	fg-wilson	1104C44TAG2	FGL30040	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2600075436#0	top vào	fg-wilson	1104DE44TAG2	FGL30040	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2600075436#0	top ra	fg-wilson	1104DE44TAG2		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2600075436#0	top ra	fg-wilson	1104C44TAG2		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2600075436#1	top vào	fg-wilson	1506AE88TAG2	LL5114H	∅	182		ứng viên mới; A dòng fg-wilson
+1604	IB2600075436#1	top ra	fg-wilson	1506AE88TAG2		124	124		bị đẩy; A dòng fg-wilson
+1604	IB2600083151#1	top vào	voltgent	401661TRG3	LL9324P	269	287		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2600083151#1	top ra	voltgent	401661TRG3X	LL9324R	258	258		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2600092758#0	top đổi điểm	fg-wilson	1104D44TG2/3		83	139		hạng 23 → 15; A dòng fg-wilson
+1604	IB2600092758#0	top đổi điểm	fg-wilson	1104C44TG2/3		83	139		hạng 24 → 16; A dòng fg-wilson
+1604	IB2600112737#0	top vào	fg-wilson	1104C44TAG2	FGL30040	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2600112737#0	top vào	fg-wilson	1104DE44TAG2	FGL30040	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2600112737#0	top ra	fg-wilson	1104DE44TAG2		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2600112737#0	top ra	fg-wilson	1104C44TAG2		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2600112737#1	top vào	fg-wilson	1506AE88TAG2	LL5114H	∅	182		ứng viên mới; A dòng fg-wilson
+1604	IB2600112737#1	top ra	fg-wilson	1506AE88TAG2		124	124		bị đẩy; A dòng fg-wilson
+1604	IB2600164177#0	top vào	fg-wilson	1106A70TG1	FGL30080	∅	189		ứng viên mới; A dòng fg-wilson
+1604	IB2600164177#0	top vào	fg-wilson	1106A70TAG2	FGL30100	∅	177		ứng viên mới; A dòng fg-wilson
+1604	IB2600164177#0	top ra	fg-wilson	1106A70TG1		131	131		bị đẩy; A dòng fg-wilson
+1604	IB2600164177#0	top ra	fg-wilson	1106A70TAG2		119	119		bị đẩy; A dòng fg-wilson
+1604	IB2600164177#1	top vào	fg-wilson	1106DE70TAG3	FGL30110	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2600164177#1	top vào	fg-wilson	1106DE70TAG4	FGL30120	∅	184		ứng viên mới; A dòng fg-wilson
+1604	IB2600164177#1	top vào	fg-wilson	1106A70TAG3	FGL30120	∅	184		ứng viên mới; A dòng fg-wilson
+1604	IB2600164177#1	top ra	fg-wilson	1106DE70TAG3		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2600164177#1	top ra	fg-wilson	1106A70TAG3		126	126		bị đẩy; A dòng fg-wilson
+1604	IB2600164177#1	top ra	fg-wilson	1106DE70TAG4		126	126		bị đẩy; A dòng fg-wilson
+1604	IB2600194231#0	top vào	fg-wilson	1106A70TG1	FGL30080	∅	184		ứng viên mới; A dòng fg-wilson
+1604	IB2600194231#0	top ra	fg-wilson	1106A70TG1		126	126		bị đẩy; A dòng fg-wilson
+1604	IB2600219527#1	top đổi điểm	voltgent	1506AE88TAG2	LL5114H	279	285		hạng 18 → 11; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2600252436#0	top vào	fg-wilson	2506DE15TAG2	FG29A400	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2600252436#0	top ra	fg-wilson	2506DE15TAG2		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2600253287#0	top vào	fg-wilson	1106A70TAG2	FGL30100	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2600253287#0	top ra	fg-wilson	1106A70TAG2		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2600260970#0	top vào	fg-wilson	404D22G1	FGL10040	∅	193		ứng viên mới; A dòng fg-wilson
+1604	IB2600260970#0	top ra	fg-wilson	404D22G1		87	135		điểm đổi; A dòng fg-wilson
+1604	IB2600280799#0	top vào	fg-wilson	403D11G	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2600280799#0	top vào	fg-wilson	403D15G	FGL10030	∅	181		ứng viên mới; A dòng fg-wilson
+1604	IB2600280799#0	top vào	fg-wilson	403A15G2	FGL10031	∅	156		ứng viên mới; A dòng fg-wilson
+1604	IB2600280799#0	top ra	aj-power	403D11G	MA1114B	173	173		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2600280799#0	top ra	fg-wilson	403D15G		121	121		bị đẩy; A dòng fg-wilson
+1604	IB2600280799#0	top ra	fg-wilson	403A15G2		110	110		bị đẩy; A dòng fg-wilson
+1604	IB2600307179#0	top vào	fg-wilson	403D11G	FGL10020	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2600307179#0	top vào	fg-wilson	403D15G	FGL10030	∅	181		ứng viên mới; A dòng fg-wilson
+1604	IB2600307179#0	top vào	fg-wilson	403A15G2	FGL10031	∅	156		ứng viên mới; A dòng fg-wilson
+1604	IB2600307179#0	top ra	fg-wilson	403D11G		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2600307179#0	top ra	fg-wilson	403D15G		121	121		bị đẩy; A dòng fg-wilson
+1604	IB2600307179#0	top ra	fg-wilson	403A15G2		110	110		bị đẩy; A dòng fg-wilson
+1604	IB2600307179#1	top vào	fg-wilson	403A15G2	FGL10031	∅	175		ứng viên mới; A dòng fg-wilson
+1604	IB2600307179#1	top vào	fg-wilson	403D15G	FGL10020	∅	173		ứng viên mới; A dòng fg-wilson
+1604	IB2600307179#1	top vào	fg-wilson	404D22G1	FGL10040	∅	167		ứng viên mới; A dòng fg-wilson
+1604	IB2600307179#1	top ra	fg-wilson	403D15G		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2600307179#1	top ra	fg-wilson	403A15G2		129	129		bị đẩy; A dòng fg-wilson
+1604	IB2600307179#1	top ra	kubota-japan	V2203		106	106		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2600327799#0	top vào	fg-wilson	1104C44TAG2	FGL30040	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2600327799#0	top vào	fg-wilson	1104DE44TAG2	FGL30040	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2600327799#0	top ra	fg-wilson	1104DE44TAG2		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2600327799#0	top ra	fg-wilson	1104C44TAG2		139	139		bị đẩy; A dòng fg-wilson
+1604	IB2600327799#1	top vào	fg-wilson	1506AE88TAG2	LL5114H	∅	182		ứng viên mới; A dòng fg-wilson
+1604	IB2600327799#1	top ra	fg-wilson	1506AE88TAG2		124	124		bị đẩy; A dòng fg-wilson
+1604	IB2600343070#0	top đổi điểm	sanq-power	1506AE88TAG4	HCI444D	277	285		hạng 9 → 3; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2600347583#0	top vào	voltgent	2806AE18TTAG5	LL7224L	266	284		đã là ứng viên, điểm đổi; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2600347583#0	top ra	jet-power	6KTAA25G320	JET634B	269	269		bị đẩy; C bị đẩy (lượt có dòng A/B đổi)
+1604	IB2600395994#0	top vào	fg-wilson	4008TAG1A	FGM10030	∅	183		ứng viên mới; A dòng fg-wilson
+1604	IB2600395994#0	top ra	aj-power	4008TAG1A	MA6014B	165	165		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2600477305#0	top đổi điểm	fg-wilson	404D22G1		87	135		hạng 23 → 17; A dòng fg-wilson
+1604	IB2600477305#1	top vào	fg-wilson	404A22G1	FGL10060	∅	197		ứng viên mới; A dòng fg-wilson
+1604	IB2600477305#1	top ra	aj-power	404A22G1	MA1114F	178	178		bị đẩy; B mã động cơ / đầu phát có trong tờ fg-wilson
+1604	IB2600507094#0	LOẠI MỚI	fg-wilson	404D22G1		87		compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2600507094#0	LOẠI MỚI	fg-wilson	404D22G1		59		compr	nhánh bị loại; A dòng fg-wilson
+1604	IB2600507094#0	top ra	fg-wilson	404D22G1		87	loại		nhánh bị loại: compr; A dòng fg-wilson
