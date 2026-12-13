@@ -15,3 +15,5 @@
 - 13/12: #1595 đầu nhánh mới 1afaa57d8c038ac4f342f2b52b5118dcbbcb5c2c (siết thêm loại hình theo danh mục, "Hộ kinh doanh…" không lưu; test 311 đạt). Sau khi merge #1594 + #1595 và cập nhật genbid-hsmt: đọc lại IB2400014966; sửa config IB2600610867; bỏ config IB2400519152, IB2400367999, IB2400272005 và đánh dấu không đọc lại; gỡ dấu bỏ qua 1 đơn vị; chạy tiếp 517 mã. Sao lưu trước, so doc sau.
 - 13/12 09:36: #1595 đầu nhánh mới 79f7052379ecf5b7eab135a5d94cc9c062a731ef: T1, T2 đã sửa (kèm T3, T4); danh mục loại hình không tải được mà mã lạ thì báo lỗi để thử lại, không ghi dấu bỏ hẳn. Test 311 đạt.
 - #1594: đang sửa theo soat-1594 (chốt nội dung, siết tên, tệp nén), chưa đẩy; chờ tải chữ thật của 19 gói (chỉ đọc) để đo lần cuối.
+- 13/12 ~10:50: #1594 đầu nhánh mới cb3413fb6e79e510cdf706becc455f59c126cf5a: chốt nội dung, siết tên, tệp nén có Chương V giữ như cũ; 1.330 gói có Chương V 0 đổi; test 327 đạt. Chờ soát lại. IB2400014966: "Phần 2.pdf" không có yêu cầu máy phát → sau merge thì bỏ config sai.
+- Chủ đầu tư: đang chạy tiếp 442 mã với ngưỡng mới (cá nhân 5 %, chưa rõ 10 %, tính gộp); 311 doc đã ghi, 15 mã chưa rõ ghi ở bu-cdt\chua-ro.txt trên máy.

@@ -13,19 +13,37 @@ So từng gói sau mỗi lần ghi: 0 gói mất dữ liệu. 243 gói thêm ch�
 
 **Một gói đang sai trên web, do luật tạm:** IB2400014966 có chữ và công suất lấy từ Chương III tiêu chuẩn đánh giá (máy hàn 23 kW, máy cắt thép 5 kW…). Cần đọc lại từ "Phần 2.pdf" sau khi lượt chủ đầu tư xong. Vì vậy con số đúng hiện là 1.423 có chữ, 44 thiếu.
 
-## Luật tên tệp: PR #1594
+## Luật tên tệp: PR #1594 (bản sửa theo soat-1594)
 
-- https://github.com/khoanguyenminh6868/GenSet-Pro/pull/1594, commit `99857e2c3989e1e3b6c5a20aa6681c0874c0dbfb`, nhánh `fix/hist-ten-tep`, worktree `wt-ten-tep`.
-- Có tệp Chương V thì chọn y như cũ. Không có thì nhận YCKT, TCKT, Phần 2, Chương III, HSYC, yêu cầu báo giá; tối đa 3 tệp.
-- Chặt hơn luật tạm:
-  - bộ E-HSMT đủ chương thì bỏ Chương III;
-  - bỏ "QĐPD HSYC" và ảnh scan không có tên;
-  - gói đã có Chương V webform thì chỉ nhận tệp tên nói yêu cầu kỹ thuật.
-- Đo khô 51 gói từng không chọn được tệp: 24 gói nay có tệp, 27 gói vẫn không.
-- So với 19 gói đã có chữ nhờ luật tạm: 18 gói vẫn chọn tệp đã cho chữ. Gói đổi: IB2400014966 (Chương III → Phần 2). IB2600610867 bỏ thêm tệp quyết định.
-- 145 gói khác có lưu tên tệp nguồn: 0 gói đổi.
-- Chưa đo được: gói lấy chữ từ webform không lưu tên tệp đính kèm. Chưa đọc lại nội dung hai gói nêu trên.
-- `bot/test`: 317 đạt, 0 lỗi, 1 bỏ qua.
+- https://github.com/khoanguyenminh6868/GenSet-Pro/pull/1594, commit `cb3413fb6e79e510cdf706becc455f59c126cf5a`, nhánh `fix/hist-ten-tep`.
+- Bảng tên tệp trước / sau của mọi gói ở `genbid-work\bu-cdt\so-ten.tsv` trên máy KhoaMiniPC (không đưa lên git).
+
+**Tên tệp, 1.600 danh sách tên thật** (1.549 gói trong bộ `hsmt` trên web + 51 gói liệt kê trên trang):
+
+| | Số gói |
+|---|---|
+| Có tệp Chương V: chọn y như cũ | 1.330 |
+| Có tệp Chương V mà đổi | **0** |
+| Trước không chọn được, nay có tệp | 175 |
+| Trước không, nay vẫn không | 95 |
+
+**Chốt nội dung, 155 gói tên mở rộng đã có chữ trên web** (chữ thật): 103 gói có công suất giữ nguyên hoặc chỉ bớt số không phải của máy phát; 11 gói ra trống công suất; 41 gói vốn không có công suất.
+
+- Số thật bị bỏ sót, để trống, không đoán (5 gói): IB2200058001 "Công suất: 151Kw" (động cơ); IB2600457659 "Công suất: 15,5 KW" và "32,1 KW" (động cơ lai); IB2500302333 "144/155kw" (scan hỏng); IB2400548089 "mức công suất 2000kW" và IB2400550289 "mức công suất 1.200kW" (công thức tính nhiên liệu).
+- Số nhận nhầm còn sót: IB2300270603 4 kW (tủ rack); IB2300245556 và IB2300245748 0,5 kW (mô tơ 14 V) và 6,4 kW (mức tải thử).
+
+**19 gói từng đọc bằng luật tạm, chữ gốc tải lại** (17 gói đọc xong; IB2200097633 và IB2400367999 là scan, còn OCR):
+
+- 10 gói giữ nguyên mọi công suất.
+- IB2600610867: còn 500 / 550 / 450 kVA, 360 / 400 / 441 kW; bỏ máy biến áp, máy cũ 143 kVA, máy khoan.
+- IB2200026268: chỉ bỏ 3 kW mô tơ khởi động.
+- Ra trống: IB2400014966 (Chương III chỉ có máy hàn, máy cắt; "Phần 2.pdf" cũng không có yêu cầu máy phát), IB2400519152 (container), IB2300093176 (linh kiện, 77 ký tự).
+- IB2400272005: chỉ giữ 344 ký tự của phần bảo dưỡng máy phát, bỏ UPS. Tên "TCKT UPS", "KT UPS" nay không còn được chọn.
+- IB2500062950: ra trống, vì yêu cầu nằm trong "C5 + Banve_goi 9 may.rar" mà tên "C5" trơn không được nhận.
+
+**Cái giá của việc bỏ "C5", "Phần 2", "TCKT" trơn:** trong 95 gói không chọn được tệp, khoảng 30 gói có tệp mang đúng các tên này (11 gói "Phần 2", 13 gói "C5…", 7 gói "TCKT"). Các gói đó đã có chữ từ đường khác; gói mới kiểu này sẽ để trống.
+
+`node --test bot/test/*.test.mjs`: 327 đạt, 0 lỗi, 1 bỏ qua. Test mới dùng tên trong `soat-1594.tsv`, kịch bản A–F, K và chữ tự viết theo kiểu các gói đã đo (không chép HSMT).
 
 ## 43 gói còn thiếu chữ
 
@@ -51,6 +69,6 @@ Nhờ bản vá giải nén (#1556): IB2500075505, IB2600343070 từ trống th�
 - **Đúng máy phát, gói bảo trì / phụ tùng (4):** IB2200097633, IB2300023321, IB2200032463 (kèm nhiều câu mẫu HSYC), IB2300093176 (chỉ 77 ký tự).
 - **Công suất đúng, chữ lẫn hàng khác (3):** IB2200052150 (đèn, UPS), IB2600604619 (bàn ghế, tủ), IB2600584005 (câu mẫu HSYC, có ví dụ máy điều hòa).
 - **Công suất lẫn số sai (1):** IB2600610867. Đúng: 450/500 kVA, 360/400 kW (441 kW chưa rõ, không thấy trong phần chữ đã xem). Lẫn: 25, 50, 2000 kVA (định mức thay máy biến áp), 400 kVA (trạm biến áp), 143 kVA (máy cũ tháo ra), 550 kVA (chỗ khác trong HSYC), 1,5 kW.
-- **Không có yêu cầu máy phát dùng được (3):** IB2400519152 (container), IB2400367999 (câu mẫu HSYC và dầu nhớt), IB2400272005 (chủ yếu UPS, vài dòng bảo dưỡng máy phát).
+- **Không có yêu cầu máy phát dùng được (3):** IB2400519152 (container), IB2400367999 (câu mẫu HSYC và dầu nhớt), IB2400272005 (chủ yếu UPS; đọc lại chữ gốc thấy có mục bảo dưỡng máy phát thật, 344 ký tự).
 
 Các ca lẫn này do chữ trong HSYC, không phải do chọn sai tệp, nên #1594 không sửa được.
