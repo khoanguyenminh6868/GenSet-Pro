@@ -3,7 +3,7 @@
 // hành trình × số xi lanh so với ngưỡng HSMT theo số chữ số thập phân của ngưỡng (roundCompat), không dung sai %.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { candidates, hintsOf, cnSuppliers, oneSetRows, powerAgree, catalogMd } from "./config-bot.mjs";
+import { candidates, hintsOf, cnSuppliers, oneSetRows, powerAgree, catalogMd, WEB_60_NAME } from "./config-bot.mjs";
 
 process.env.GENBID_STD_ENGINE = "0";
 const C = globalThis.GenbidCatalog;
@@ -98,17 +98,49 @@ test("khác nhóm xếp (máy 60 Hz / trái câu đồng bộ xếp sau): gộp 
   assert.deepEqual([...oneSetRows(rows2)].map((x) => x.u.n), [1006]);
 });
 
+test("khác nhóm xếp: chỉ gộp khi bảng web ghi Hz hoặc tên tổ máy web có hậu tố 60 / -6 (kaihua KH-24GF không gộp)", () => {
+  const T = [web(["| P12-1S | 12 | 9.6 | 403A-11G1 |"]), sheet(["| P12-1S | 12 | 9.6 | 403A-11G1 | FGL10031 |"])];
+  const r = run(T, { sheets: [] }), w = r.all.find((x) => x.u.n === 101), s = r.all.find((x) => x.u.n === 1006);
+  // Dòng tờ là máy 60 Hz xếp sau (HSMT không nêu tần số); cả hai dòng cùng tên tổ máy `g`.
+  const late = (x) => (x.u.n === 1006 ? 1 : 0), is60 = (x) => x.u.n === 1006;
+  const rowsOf = (g, freq) => [{ ...w, u: { ...w.u, genset: g, freq }, why: [] }, { ...s, u: { ...s.u, genset: g, freq: 60, sheetParts: true }, why: [] }];
+  // Bảng web không ghi Hz, tên không hậu tố 60: không gộp vào tờ 60 Hz.
+  assert.equal(oneSetRows(rowsOf("KH-24GF", null), late, is60).size, 0);
+  // Tên có hậu tố 60 / -6, hoặc bảng web ghi Hz: gộp.
+  for (const g of ["PWY900-60", "HC34GF60", "P13.5-6"]) assert.equal(oneSetRows(rowsOf(g, null), late, is60).size, 1, g);
+  assert.equal(oneSetRows(rowsOf("KH-24GF", 60), late, is60).size, 1);
+  // Khác nhóm xếp chỉ vì câu đồng bộ thương hiệu (không phải 60 Hz: pauway PWP165, fg-wilson P250-5): gộp, không cần Hz / hậu tố.
+  assert.equal(oneSetRows(rowsOf("PWP165", null).map((x) => ({ ...x, u: { ...x.u, freq: null } })), late, () => false).size, 1);
+  // Cùng nhóm xếp: điều kiện này không áp.
+  assert.equal(oneSetRows(rowsOf("KH-24GF", null)).size, 1);
+  // Số cỡ kết thúc bằng 60 không phải hậu tố 60 Hz: không gộp.
+  for (const g of ["PWP60", "HC-60", "P160", "GF-360", "KP-6"]) assert.equal(oneSetRows(rowsOf(g, null), late, is60).size, 0, g);
+});
+
+test("WEB_60_NAME: hậu tố 60 / -6 phải đứng sau số cỡ", () => {
+  for (const g of ["PWY900-60", "HC34GF60", "P13.5-6", "PWY4500-60", "P13.5 60", "PWC275D-60", "PWY110D-60", "PWY2500TF-60", "HC-10GF-60"]) assert.ok(WEB_60_NAME.test(g), g);
+  for (const g of ["PWP60", "HC-60", "P160", "GF-360", "KP-6", "GF360", "HC-160"]) assert.ok(!WEB_60_NAME.test(g), g);
+});
+
 test("KHÔNG gộp: khác tên tổ máy, hoặc hai dòng cùng là bảng web (không có tờ PDF)", () => {
   assert.deepEqual(tops(run([web(["| P12-1S | 12 | 9.6 | 403A-11G1 |"]), sheet(["| P12-2S | 12 | 9.6 | 403A-11G1 | FGL10031 |"])])), ["1006:FGL10031", "101:-"]);
   assert.deepEqual(tops(run([web(["| P12-1S | 12 | 9.6 | 403A-11G1 |"]), sheet(["| P12-1S | 12 | 9.6 | 403A-11G1 | FGL10031 |"])], { sheets: [] })), ["1006:FGL10031", "101:-"]);
 });
 
-test("powerAgree: mức / đơn vị cả hai cùng ghi lệch ≤ 1 và ≤ 1 %; mức một bên ghi không mâu thuẫn", () => {
+test("powerAgree: lệch ≤ 0,5, hoặc ≤ 1 và ≤ 1 %; mức một bên ghi không mâu thuẫn", () => {
   assert.ok(powerAgree({ prime: { kVA: 12, kW: 9.6 } }, { prime: { kVA: 12, kW: 9.6 } }));
+  // pauway: tờ làm tròn số nguyên, bảng web ghi số lẻ (soát #1637 câu 1).
+  assert.ok(powerAgree({ prime: { kW: 7 } }, { prime: { kW: 7.2 } })); // PWP10
+  assert.ok(powerAgree({ prime: { kW: 13 } }, { prime: { kW: 13.2 } })); // PWP17
+  assert.ok(powerAgree({ prime: { kW: 26 } }, { prime: { kW: 26.4 } })); // PWP33
+  assert.ok(powerAgree({ prime: { kW: 24, kVA: 22 } }, { prime: { kW: 24.09, kVA: 21.9 } })); // PWP30
+  assert.ok(powerAgree({ prime: { kW: 18 } }, { prime: { kW: 17.6 } })); // PWY22
+  assert.ok(powerAgree({ prime: { kVA: 38 } }, { prime: { kVA: 37.5 } })); // PWY40
+  assert.ok(powerAgree({ prime: { kW: 9.6 } }, { prime: { kW: 10 } }));
+  assert.ok(!powerAgree({ prime: { kW: 9.4 } }, { prime: { kW: 10 } }));
   assert.ok(powerAgree({ standby: { kVA: 4538, kW: 3630 } }, { standby: { kVA: 4537, kW: 3630 } })); // pauway: 3630 / 0,8 = 4537,5
   assert.ok(powerAgree({ prime: { kVA: 12 } }, { standby: { kVA: 13.2 } }));
   assert.ok(!powerAgree({ prime: { kVA: 12 } }, { prime: { kVA: 13 } }));
-  assert.ok(!powerAgree({ prime: { kW: 9.6 } }, { prime: { kW: 10 } }));
   assert.ok(!powerAgree({ prime: { kVA: 15 } }, { prime: { kVA: 12.5 } })); // fg-wilson P13.56 tờ ↔ web
   assert.ok(!powerAgree({ standby: { kW: 880 } }, { standby: { kW: 900 } }));
 });

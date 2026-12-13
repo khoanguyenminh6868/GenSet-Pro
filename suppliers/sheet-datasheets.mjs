@@ -72,15 +72,32 @@ NAMING["sanq-power"] = (file) => ({ group: file, variant: "", byText: true,
 // PDF đợt 1a: landtop names most sheets with 10 random letters ("3ZTm3PBjcf.pdf"), some with the set ("LTP10P.pdf").
 NAMING["landtop-fuzhou"] = (file) => { const b = byFile(file); return { ...b, fits: (g) => b.fits(g) || (/^[A-Za-z0-9]{10}\.pdf$/.test(file) && !/^LTP/i.test(file)) }; };
 NAMING["voltgent"] = byFile;
+// PDF đợt 1a (tiếp): wintpower names a sheet by engine + kVA ("4B3.9-G1-4B3.9-G2-30KVA-CUMMINS-GENSET-DATASHEET1.pdf" prints
+// WT-C25), never by the set: the set is the one the sheet prints (its own head line and set row must agree, wintpowerWT).
+NAMING["wintpower"] = (file) => ({ group: file, variant: "", byText: true, fits: () => true });
 // PDF đợt 1a (tiếp): fdk-energy names a sheet by the set without the "FDK-" the sheet prints ("CG250-H1-QSL9-G2.pdf" → "FDK-CG250/H1").
 NAMING["fdk-energy"] = (file) => { const b = byFile(file); return { ...b, fits: (g) => b.fits(String(g).replace(/^FDK-/, "")) }; };
+NAMING["westinpower"] = byFile; // PDF đợt 1a (tiếp): "TP2500T.pdf", "TP1100(127 220V)/TP1100LS.pdf" name the set
 NAMING["pauway-tianjin"] = byFile;
+// PDF đợt 1a (đọc lại longkai-power): "LG55SC-aidlo….pdf", "LG1000C+2-aidlr….pdf", "LG120CQSB无参数资料.xls2-….pdf",
+// "LG100WP-60HZ-….pdf" begin with the set the sheet prints.
+NAMING["longkai-power"] = byFile;
 // PDF đợt 2: long-gen "CATALOGUE-GENSET-LGFS-187.pdf" names the set (byFile); mecca "MC110YT+Generator+Set+Technical+Data-….pdf" too.
 // uleengen names a power and an engine make ("100KVA-Cummins-diesel-generator-specification.pdf"), never the set: the sheet's own
 // text names it (the reader's "| GENERATOR | UC100GFS"). `fits` gets the set and the engine only: it checks the file name's shape;
 // that the file's power and engine make are the sheet's is checked on every stored sheet by pdf-dot-2.test.mjs.
 NAMING["long-gen"] = (file) => byFile(file.replace(/^CATALOGUE-GENSET-/i, ""));
+// PDF đợt 4c: maverick "FAW-33S-50Hz-3-Phase-Silent.pdf" / "AGF-44S-50Hz-…" prints "AGF-33S": the figure + "S" after the first "-".
+NAMING["maverick-generators"] = (file) => ({ group: file, variant: "", byText: true, fits: (g) => { const m = file.match(/^(?:FAW|AGF)-(\d+S)-50Hz-/); return !!m && g === `AGF-${m[1]}`; } });
 NAMING["mecca-power"] = byFile;
+// PDF đợt 4c (gas sets): repower-gas names the set's power ("300kw 50Hz Technical Specification.pdf", "Main specification of 1.2MW gas
+// genset.pdf", "1900kw Natural Gas Genset(20V).pdf"): the sheet's set must begin with that kW ("300GF-T", "1200GF-T"). jichai-huanneng
+// "1.pdf", "Technical-data.pdf", "natural-gas-generator.pdf" name no set: the sheet's own text names it.
+NAMING["repower-gas"] = (file) => ({ group: file, variant: "", byText: true, fits: (g) => {
+  const m = file.match(/(?:^|\s)(\d+(?:\.\d+)?)(kw|mw)\b/i), kw = m && Math.round(+m[1] * (/mw/i.test(m[2]) ? 1000 : 1));
+  return !!kw && new RegExp(`^${kw}GF`).test(g);
+} });
+NAMING["jichai-huanneng"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^(\d+|[A-Za-z-]+)\.pdf$/.test(file) });
 NAMING["uleengen"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^\d+(\.\d+)?(KVA|KW)-[A-Za-z]+-diesel-generator-(specification|silent|standby)\.pdf$/i.test(file) });
 // powerzoo (PDF đợt 1b tiếp): "B100P5+(4M10G110+5)-aidljBpiKirloSRklrkrioikn.pdf", "C40P5-4BT3.9-G1-aidpo….pdf",
 // "YC150P5（YC6B205L-D20）50Hz-aidll….pdf": the name begins with the set the sheet prints (byFile), and the engine the name
@@ -97,11 +114,54 @@ NAMING["powerzoo"] = (file) => {
     return !/\d/.test(rest) || rest === az(engine || "");
   } };
 };
+// PDF đợt 4: mpmc-powertech "MCL1000S1OSSCKTA38G5LY404EDSE4520.pdf", "MC1150(S)-2(QSK38-G5) specification.pdf": the name's
+// letters and digits begin with the set's ("MCL1000(S)-1" → MCL1000S1).
+NAMING["mpmc-powertech"] = byFile;
+// gfe-power "500kVA_GFE550CSC_Tech_Data_Sheet.pdf", "18kVA_GFE20BSC-1.pdf": one "_" word of the name is the set the sheet prints.
+NAMING["gfe-power"] = (file) => ({ group: file, variant: "", byText: true,
+  fits: (g) => { const n = file.replace(/\.pdf$/i, "").toUpperCase(), G = String(g).toUpperCase(); return n.split("_").some((w) => w === G) || n.startsWith(G + "-GFE-") || n.startsWith(G + "_"); } });
 // winco (`multi`: one sheet, several sets; điều phối 13/12/2026 "nạp cả model chưa có trên web"): the file name "SP-258_DR100F4.pdf" must name
 // one of the sets the sheet prints, by their letters and figures ("DR100"); a name of a size only ("SP-203_30PTOC4.pdf") likewise.
 // Not checked against the sheet's whole name: SP-260_DR600F4.pdf prints DR600V4 (the Volvo set), the printed name is kept.
 NAMING["winco"] = (file) => ({ group: file, variant: "", byText: true, fits: (g) => g.split(", ").some((x) => compact(file).includes(compact(x.match(/^(?:\d+[A-Z]+|[A-Z]+\d+)/)[0]))) });
+// PDF đợt 4b: biao-xiamen names its sheets by upload time or a number ("20260122144157_94417.pdf", "12.pdf"), never the set: the
+// sheet's own text names it.
+NAMING["biao-xiamen"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^\d+(_\d+)?\.pdf$/i.test(file) });
+// genlitec names a power, a make and an engine ("50hz-120kw-cummins-6btaa5-9-g2-diesel-generator-30-file-1.pdf"), never the set;
+// the engine of the name is not always the sheet's (that sheet prints 6BTAA5.9-G12 on both pages): the sheet's text decides.
+NAMING["genlitec"] = (file) => ({ group: file, variant: "", byText: true, fits: () => true });
+// younes-bros names a make, an engine and a power ("ListerPetter-LP443G3-83KVA.pdf"), or nothing of the set
+// ("Specification Sheet…"): the sheet's own head line "YBLP 83 – LP443G3" decides.
+NAMING["younes-bros"] = (file) => ({ group: file, variant: "", byText: true, fits: () => true });
+// PDF đợt 4b: genesal-energy "GEN110FC_50Hz_NEF45-TM2A_ECP-34-2S4A.pdf", "GEN14-5KC_60Hz_…" (the canopied name): its letters and
+// figures are the set the sheet prints first ("GEN110F", "GEN14,5K") + "C".
+NAMING["genesal-energy"] = (file) => ({ group: file, variant: "", byText: true, fits: (g) => compact(file.split("_")[0]) === compact(g) + "C" });
+// plus-power names its sheets by a hash ("006490eb9eebd12999cbc56fa7dbcb75.pdf"): the sheet's text decides.
+NAMING["plus-power"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^[0-9a-f]{32}\.pdf$/i.test(file) });
 const ORDER = ["ST", "LE", "LI", "MC", ""];
+// PDF đợt 4c (Khoa duyệt 13/12/2026): suppliers whose several sheets of one set + engine ("_new", "_unbranded_datasheet",
+// "Updated_Fuel_Lines" of gfe-power) are read as one when the reading is the same (see the `parts` loop). The comparison is of every
+// figure (power, frequency, engine make + code, alternator, controller, each spec's key, build, value and unit), not of labels.
+const SAME_READ = new Set(["gfe-power"]);
+const spOf = (s) => `${s.key}|${s.build || ""}|${s.value}|${s.unitCell || ""}`;
+const readParts = (o) => ({
+  power: JSON.stringify(o.power ?? null), freq: String(o.freq ?? ""), brand: String(o.brand ?? ""), engine: String(o.engine),
+  alt: o.alt ? `${o.alt.model}|${o.alt.brand || ""}|${(o.alt.specs || []).map(spOf).sort().join(";")}` : "", ctl: o.ctl ? String(o.ctl.value) : "",
+  specs: (o.specs || []).map(spOf).sort().join(";"), encSpecs: (o.encSpecs || []).map(spOf).sort().join(";"),
+});
+export const readSum = (o) => JSON.stringify(readParts(o));
+// The fields that differ between readings, with the spec keys that differ ("specs: fuel75, weight").
+export function readDiff(os) {
+  const ps = os.map(readParts), out = [];
+  for (const f of Object.keys(ps[0])) {
+    if (new Set(ps.map((p) => p[f])).size === 1) continue;
+    if (f !== "specs" && f !== "encSpecs") { out.push(f); continue; }
+    const all = new Set(ps.flatMap((p) => p[f].split(";").filter(Boolean)));
+    const keys = [...new Set([...all].filter((x) => !ps.every((p) => p[f].split(";").includes(x))).map((x) => x.split("|")[0]))];
+    out.push(`${f}: ${keys.join(", ")}`);
+  }
+  return out.join("; ");
+}
 // The web rows of the supplier (cn/<id>.json, its tables other than the sheets read now): for each set, the engines and the
 // frequencies they are written with. A sheet is kept only for a set the web names with the SAME engine (keyOf) and, when the
 // web row writes a frequency, the same frequency (điều phối 12/12/2026: "tờ chỉ gắn vào model khi đúng CÙNG model và cùng bản").
@@ -176,10 +236,31 @@ function webFit(sets, o) {
   return null;
 }
 
+// The sheets `fit` (each { l, d: { url, text }, o }) of ONE set + engine: when there are two or more and their text is the same
+// character for character, { keep, dups } (keep = the one whose URL already has an n in `oldN`, else the first); else null.
+// SAME_TEXT_IGNORE: explicit pairs only (supplier + set + engine), the exact lines a copy adds that are not figures; the texts
+// are compared without those lines, and the copy WITHOUT them is kept. Not a rule: any other difference still keeps both out.
+export const SAME_TEXT_IGNORE = [
+  // powerzoo P1250P5 (4012-46TWG2A): two sheets on the micyjz CDN, one with a contact footer under three pages; every figure the
+  // same (Khoa chốt 13/12/2026 qua điều phối: nạp một bản).
+  { supplierId: "powerzoo", genset: "P1250P5", engine: "4012-46TWG2A", lines: ["| www.powerzoos.com | E-mail: info@powerzoos.com", "Tel: +86 13358296663"],
+    why: "hai tờ chỉ khác dòng liên hệ ở chân trang (Khoa chốt 13/12/2026)" },
+];
+export function sameTextPick(fit, oldN = new Map(), supplierId = "") {
+  if (fit.length < 2) return null;
+  const x = SAME_TEXT_IGNORE.find((e) => e.supplierId === supplierId && fit.every((c) => c.o.genset === e.genset && c.o.engine === e.engine));
+  const bare = (t) => (x ? t.split("\n").filter((l) => !x.lines.includes(l.trim())).join("\n") : t);
+  if (!fit.every((c) => bare(c.d.text) === bare(fit[0].d.text))) return null;
+  const plain = x && fit.filter((c) => bare(c.d.text) === c.d.text);
+  const keep = (plain && plain.length === 1 && plain[0]) || fit.find((c) => oldN.has(c.d.url)) || fit[0];
+  return { keep, dups: fit.filter((c) => c !== keep), ...(x ? { ignore: x } : {}) };
+}
+
 export async function sheetText(url, cacheDir) {
   const file = decodeURIComponent(new URL(url).pathname.split("/").pop());
   // PDF đợt 1a: the download branch names a text "<file>__<first 8 hex of sha1(URL)>.txt" (two links of one file name are two
-  // sheets: fdk-energy 2021 ↔ 2026 uploads, westinpower one name per voltage); that name first, then "<file>.txt".
+  // sheets: fdk-energy 2021 ↔ 2026 uploads, westinpower one name per voltage, longkai one file on two CDN hosts); that name
+  // first, then "<file>.txt".
   const base = cacheDir && path.join(cacheDir, file.replace(/\.pdf$/i, ""));
   const byUrl = base && `${base}__${createHash("sha1").update(url).digest("hex").slice(0, 8)}.txt`;
   if (byUrl && fs.existsSync(byUrl)) return { url, text: fs.readFileSync(byUrl, "utf8") };
@@ -230,7 +311,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   // replaced too, whatever its title.
   const reading = new Set(links.map((l) => l.url));
   const fmts = (C.SHEET_FORMATS || []).filter((x) => x.supplierId === id);
-  const keepOld = (t) => !fmts.some((f) => f.title.test(String(t.title || "").trim())) && !(fmt.parts && reading.has(t.url));
+  // (`owns`, PDF đợt 1a westinpower: an earlier table of the same title made by another reader stays unless its URL is read now.)
+  const keepOld = (t) => !fmts.some((f) => f.title.test(String(t.title || "").trim()) && (!f.owns || f.owns(t))) && !(fmt.parts && reading.has(t.url));
   const kept = old.filter(keepOld);
   const oldSheets = new Set(old.filter((t) => !keepOld(t)).map((t) => t.n));
   const keptN = new Set(kept.map((t) => t.n));
@@ -240,13 +322,18 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   // byText: read every sheet first, then keep a sheet only when it is the ONE sheet of its set + engine that fits the web
   // (kaihua names many engine options with one set name, "HC-150GF" with 1106A-70TG1 and TAD732GE: one sheet each).
   if (fmt.parts) {
-    // (cn/ tables carry no url: an old sheet table replaced now is known by its n, PDF đợt 1a fdk-energy "Datasheet: Download")
+    // (cn/ tables carry no url: an old sheet table replaced now is known by its n, PDF đợt 1a fdk-energy / longkai "Datasheet: Download")
     const sets = webSets(id, (t) => !keepOld(t) || reading.has(t.url) || oldSheets.has(t.n));
     const cand = new Map();
-    log.notOnWeb = []; log.webDiff = []; log.ambiguous = []; log.reread = [];
+    log.notOnWeb = []; log.webDiff = []; log.ambiguous = []; log.reread = []; log.sameFile = [];
+    // Two links of the SAME file (longkai: one PDF on two CDN hosts, n1062 / n1064 LG84C) are one sheet: the first link read keeps it,
+    // the other is not a second candidate of the set (two candidates of one set + engine would keep neither).
+    const textOf = new Map();
     for (const [, ls] of groups) for (const l of ls) {
       let d; try { d = await sheetText(l.url, opt("--text-cache")); } catch (e) { log.failed.push(`${l.url}\t${e.message}`); continue; }
       log.read++;
+      if (textOf.has(d.text)) { log.sameFile.push(`${l.url}\t${textOf.get(d.text)}`); continue; }
+      textOf.set(d.text, l.url);
       const o = C.sheetPick(id, d.text.split("\n"));
       if (!o || !o.genset || !o.engine || o.rows.length < 3) { log.noSheet.push(l.url); continue; }
       if (!l.fits(o.genset, o.engine, o)) { log.wrongName.push(`${l.url}\t${o.genset}`); continue; }
@@ -263,7 +350,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     const used = new Set([...keptN, ...oldN.values()]);
     let next = Math.max(n - 1, ...[...used].filter((x) => x >= FIRST && x <= LAST)) + 1;
     log.taken = { web: [], moi: [], "cau-hinh-rieng": [], "hai-dong-co": [] };
-    for (const [, cs] of cand) {
+    log.sameText = []; log.sameRead = []; log.readDiff = [];
+    for (let [, cs] of cand) {
       let fit = cs.filter((c) => c.take);
       // fdk-energy (fdk-ghep-ten, Khoa duyệt 13/12/2026; nghiem-thu/pdf-dot-1a-tiep.md câu 2 nhánh dieu-phoi): two sheets of one set +
       // engine uploaded in 2021 and again in 2026 ("…/uploads/2021/07/CG250-H1-QSL9-G2.pdf" ↔ "…/uploads/2026/03/CG250-H1-QSL9-G2.pdf",
@@ -272,6 +360,28 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
         const up = (u) => String(u).match(/^https:\/\/fdkenergy\.com\/wp-content\/uploads\/(2021|2026)\/\d\d\/(.+?)(?:-1)?\.pdf$/);
         const [a, b] = fit.map((c) => up(c.l.url));
         if (a && b && a[2] === b[2] && new Set([a[1], b[1]]).size === 2) fit = fit.filter((c) => up(c.l.url)[1] === "2026");
+      }
+      // Two or more sheets of one set + engine whose text is IDENTICAL, character for character (one sheet on two CDN hosts, a
+      // re-upload: powerzoo, sanq, superwatt; Khoa duyệt 13/12/2026, nghiem-thu/pdf-dot-1b-tiep.md câu 2, pdf-dot-1b.md câu 3):
+      // the same sheet, one is taken (the one whose URL already has an n, else the first link). A text that differs in any
+      // character stays out as before ("đúng một tờ"), unless SAME_READ below.
+      const same = sameTextPick(fit, oldN, id);
+      if (same) {
+        for (const c of same.dups) log.sameText.push(`${c.l.url}\t${c.o.genset}\t${c.o.engine}\tchữ giống hệt ${same.keep.l.url}${same.ignore ? ` (SAME_TEXT_IGNORE: ${same.ignore.why})` : ""}`);
+        fit = [same.keep];
+      }
+      // SAME_READ (gfe-power, Khoa duyệt 13/12/2026): several sheets of one set + engine taken → ONE is kept (the first link) only
+      // when every figure the reader gives is the same on all of them; any figure that differs, or a cell one has and another
+      // has not, keeps none (listed with the fields that differ).
+      if (fit.length > 1 && SAME_READ.has(id)) {
+        const sums = fit.map((c) => readSum(c.o));
+        if (new Set(sums).size === 1 && new Set(fit.map((c) => c.kind)).size === 1) {
+          // The link that already has a stored table (an older crawl of the same URL) is the one read, so that table is replaced, not doubled.
+          const pick = fit.find((c) => old.some((t) => t.url === c.l.url)) || fit[0];
+          for (const c of fit) if (c !== pick) log.sameRead.push(`${c.l.url}\t${c.o.genset}\t${c.o.engine}\tcùng mọi số với ${pick.l.url}`);
+          fit = [pick];
+          cs = [pick, ...cs.filter((c) => !c.take)];
+        } else log.readDiff.push(`${fit[0].o.genset}\t${fit[0].o.engine}\t${fit.map((c) => c.l.url).join(" ")}\t${readDiff(fit.map((c) => c.o))}`);
       }
       if (fit.length !== 1) {
         for (const c of cs) (c.why === "model chưa có trên web" ? log.notOnWeb : !c.take ? log.webDiff : log.ambiguous).push(`${c.l.url}\t${c.o.genset}\t${c.o.engine}\t${!c.take ? c.why : `${fit.length} tờ cùng model + động cơ nhận được${c.why ? ` (${c.why})` : ""}`}`);
