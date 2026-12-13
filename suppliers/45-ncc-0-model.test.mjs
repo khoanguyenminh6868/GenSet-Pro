@@ -114,7 +114,8 @@ test("soat-1539 L4: mã HGM… của honny (tên tổ máy) không vào danh m�
 test("soat-1539 L3: taylor TM704 / TM1000 / TM1250 giữ chữ nguồn, mang powerDoubt, không kéo dải kW của động cơ", () => {
   const s = sup("taylor-power"), rs = CAT.fromSupplier(s, []);
   const doubt = rs.filter((o) => o.powerDoubt).map((o) => `${o.genset} ${o.model} ${o.power.rated.kW}`).sort();
-  assert.deepEqual(doubt, ["TM1000 TWD1672GE 1000", "TM1250 TWD1683GE 1250", "TM704 TWD1683GE 704"]);
+  // TM25 / TM50 / TM80: Khoa 13/12/2026 (quyet-13-12-ncc.test.mjs).
+  assert.deepEqual(doubt, ["TM1000 TWD1672GE 1000", "TM1250 TWD1683GE 1250", "TM25 4LE2T 25", "TM50 KDI2504TCR 50", "TM704 TWD1683GE 704", "TM80 KDI3404TCR 80"]);
   for (const o of rs.filter((x) => x.powerDoubt)) assert.ok(o.line.includes(`| ${o.genset} | ${o.power.rated.kW} |`), o.line);
   const e = CAT.build([s]).engines.find((x) => x.key === "TWD1683GE");
   assert.ok(e.uses.some((u) => u.genset === "TM1250"), "dòng vẫn ở danh mục");

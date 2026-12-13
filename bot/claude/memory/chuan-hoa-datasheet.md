@@ -55,7 +55,7 @@ Khoa 24/11/2026 giao: chuẩn hoá thông số dòng máy của các NCC và c�
 - Giá trị một nguồn (Khoa 24/11): tệp `suppliers/one-source.json`; Gợi ý cấu hình CHỈ HIỂN THỊ có nhãn, không cộng điểm, không loại; kiểm đáp ứng luôn "cần xác nhận"; tờ hãng ghi cùng trường thì CI chặn tới khi xoá bản ghi một nguồn; hai nguồn đơn mâu thuẫn thì không hiện.
 - Không gộp mã theo suy luận (vd Stamford đuôi "1" / "41": không có bằng chứng hãng thì không gộp, đừng đề xuất lại). Mã trùng CHÍNH XÁC với mã đã có hãng thì nhập vào mục có hãng.
 - Đầu phát thiếu datasheet: tìm Stamford, Leroy-Somer, hãng Trung Quốc trước; tìm tờ phải chạy trên máy (cloud proxy 403).
-- Deep Sea: Operator Manual tải bằng tài khoản Khoa, giữ ngoài git ở `genbid-work\dse-datasheets\`, KHÔNG xoá; ~95 sản phẩm ngừng bán không đưa vào hồ sơ trừ model từng có trong HSMT / hàng trúng (24/11). Gặp trang đăng nhập thì dừng nhờ Khoa bấm Log In; em không tự đăng nhập kể cả mật khẩu trình duyệt điền sẵn (đã nói Khoa).
+- Deep Sea: Operator Manual tải bằng tài khoản Khoa, giữ ngoài git ở `genbid-work\dse-datasheets\`, KHÔNG xoá; PHẦN TRÍCH manual DSE (danh mục bảo vệ, chức năng; không PDF, không cả manual) được đưa vào repo công khai, và lấy manual cho MỌI mã DSE còn thiếu (Khoa 13/12/2026); ~95 sản phẩm ngừng bán không đưa vào hồ sơ trừ model từng có trong HSMT / hàng trúng (24/11). Gặp trang đăng nhập thì dừng nhờ Khoa bấm Log In; em không tự đăng nhập kể cả mật khẩu trình duyệt điền sẵn (đã nói Khoa).
 - Việc sau khi chốt trường (24/11): cào lại BĐK các hãng ngoài Deep Sea cho đủ bộ trường; cào lại đầu phát chưa đủ điện theo từng điện áp; `sources/<id>/<n>.md` giữ nguyên chữ nên tờ đã lưu thì đọc lại từ sources.
 
 ## Kiểm trùng / sai (bước 5)
