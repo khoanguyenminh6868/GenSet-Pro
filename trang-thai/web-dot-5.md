@@ -1,7 +1,7 @@
 # web-dot-5 (phiên con, đợt 5 khảo sát datasheet) — cập nhật 2026-12-13T00:05Z — DỪNG, cần phiên mới (bộ nhớ ≥ 45 %)
 - Xong #1561 (nháp) walter-yangzhou + ettes-power, nhánh `web-dot-5/walter-ettes-hz` = 0cf466fd. CI xanh. Top 30 đo xong (63 lượt đổi, có lý do).
-- Xong #1568 (nháp) minsun-motor + rise-power + acepow-fuan, nhánh `web-dot-5/hz-awt-minsun-acepow-rise` = 794534ad. Top 30 đo xong (58 lượt).
-  CI `web` đỏ: requests.spec.mjs:46 (Xuất xứ trên điện thoại) — lỗi sẵn của main, PR pdf-dot-1/voltgent cũng đỏ; nhánh fix/xuat-xu-vua-dong đang sửa.
+- Xong #1568 (nháp) minsun-motor + rise-power + acepow-fuan, nhánh `web-dot-5/hz-awt-minsun-acepow-rise` = 9cc3a5c0 (gộp main có #1576). Top 30 đo xong (58 lượt, trên 794534ad).
+  CI `web` đỏ trên 794534ad (requests.spec.mjs:46, lỗi của main, sửa ở #1576): đã gộp main, chờ CI lại.
 - Hai PR cùng nối cuối `TABLE_CAPTIONS`: PR gộp sau phải rebase.
 - Đã cào chưa dùng: nhánh `thu-cao/dot5-{comappower,victory-generator,jet-power,agestar}` (không bị chặn).
 - Còn lại: comappower (bộ đọc tờ dọc trang chi tiết + ghép bản cào giữ n), victory, jet, agestar, camda / shunfeng (chú thích), 20 NCC khác — xem `nghiem-thu/web-dot-5-ban-giao.md`.
