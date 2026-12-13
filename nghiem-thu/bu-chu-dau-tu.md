@@ -1,6 +1,6 @@
 # Chạy bù màn Chủ đầu tư (12–13/12/2026, máy KhoaMiniPC)
 
-**Trạng thái:** lịch sử thầu và chữ yêu cầu xong. Thông tin chủ đầu tư ĐÃ DỪNG giữa chừng (một đơn vị bị tính nhầm là cá nhân). Luật tên tệp: PR nháp #1594, chờ soát.
+**Trạng thái (13/12 12:35):** lịch sử thầu, chữ yêu cầu và thông tin chủ đầu tư ĐÃ XONG. #1556, #1594, #1595, #1607 đã merge. Còn: cập nhật genbid-hsmt (điều phối), dọn 5 gói sai trên web, soát #1608.
 
 | | Trước | Sau |
 |---|---|---|
@@ -65,12 +65,13 @@ So từng gói sau mỗi lần ghi: 0 gói mất dữ liệu. 243 gói thêm ch�
 
 Nhờ bản vá giải nén (#1556): IB2500075505, IB2600343070 từ trống thành có chữ; IB2300263053, IB2400142415 có thêm chữ.
 
-## Thông tin chủ đầu tư: ĐÃ DỪNG sáng 13/12, theo điều kiện dừng của task
+## Thông tin chủ đầu tư: XONG 13/12 12:31
 
-- Đã ghi 239 / 768 doc trên web. So với bản sao trước: mất 0, đổi 0. 0 lỗi trang, không bị chặn.
-- 12 mã không lưu: 11 mã chưa rõ loại hình (idTypes và businessType đều null), **1 đơn vị bị tính nhầm là cá nhân**.
-- Giá trị gây nhầm: idTypes = ",TAX_CODE" (thừa dấu phẩy), businessType = NON_BUSINESS_UNIT. `investorIsIndividual` so đúng bằng "TAX_CODE" nên coi là giấy tờ cá nhân. Chưa gặp cá nhân thật nào.
-- Cần sửa: tách idTypes theo dấu phẩy, bỏ phần rỗng; mọi phần đều là TAX_CODE thì là đơn vị; có phần khác thì vẫn không lưu. Sau khi sửa, gỡ dấu "bỏ qua" của mã này rồi chạy tiếp phần còn lại (khoảng 2,5 giờ).
+- 768 mã: lưu 699 đơn vị, không lưu 69 mã "chưa rõ" (trang để trống cả giấy tờ lẫn loại hình). 0 cá nhân xác định được, 0 mã không có trên trang, còn 0.
+- 699 doc đều có tên; 435 có điện thoại, 250 có website. 69 doc có giấy tờ TAX_CODE nhưng trang không ghi loại hình (lưu theo quyết định của điều phối).
+- So với bản sao lúc có 508 doc: mất 0, đổi 0. Không bị chặn lần nào.
+- Danh sách mã chưa rõ: genbid-work\bu-cdt\chua-ro.txt trên KhoaMiniPC, chỉ có mã, không đưa lên git.
+- Hai lỗi gặp giữa chừng: idTypes ",TAX_CODE" bị tính là cá nhân (#1595); lệnh chờ hết giờ làm sập lượt 8 (#1607).
 
 ## Kiểm nội dung 18 gói đọc bằng luật tạm (không kể IB2400014966)
 
