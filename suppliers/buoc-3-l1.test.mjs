@@ -34,7 +34,17 @@ test("columnSheets: '| Engine Specification | Engine Brand | YTO' (một giá tr
 });
 
 test("koten n102: bảng động cơ liền sau cùng nguồn ('| Engine Model | …') ghép theo cột khi tốc độ khớp tần số", () => {
-  const all = recs("koten-power", 102), r = all.filter(col);
+  // PR dữ liệu 4 NCC (12/12/2026) đưa n102 sang bản cào gộp một bảng (đọc bằng COLUMN_FIRST, bo-doc-4-ncc.test); luật này kiểm trên ba bảng
+  // tách của lượt cào cũ, chép NGUYÊN VĂN từ cn/ của main 06185787 (mọi dòng còn trong sources/koten-power/102.md).
+  const s = cn("koten-power"), title = s.specTables.find((t) => t.n === 102).title;
+  const old = [
+    { header: [], rows: ["| Model | KW38D5 | KW45D6", "| Frequency | 50Hz | 60Hz", "| Phase | 3Ph | 3Ph", "| Voltage | 230/400V | 127/220V", "| Prime Power | 30kW/38kVA | 36kW/45kVA", "| Standby Power | 33kW/41kVA | 37kW/46kVA", "| Fuel Tank Capacity | 8hrs | 8hrs"] },
+    { header: ["| Engine Model | WP2.3D40E200 | WP2.3D47E201"], rows: ["| Engine speed | 1500rpm | 1800rpm", "| Rated power | 39 kW | 43 kW"] },
+    { header: [], rows: ["| 100% Prime power | 9.3 | 11.1", "| 75% Prime power | 6.7 | 8.2", "| 50% Prime power | 4.6 | 5.7"] },
+  ].map((t) => ({ n: 102, title, ...t }));
+  const src = fs.readFileSync(path.join(ROOT, "sources", "koten-power", "102.md"), "utf8").split("\n").map((l) => l.trim());
+  for (const t of old) for (const l of [...t.header, ...t.rows]) assert.ok(src.includes(l), l);
+  const all = C.fromSupplier({ ...s, specTables: old }).filter((o) => o.n === 102), r = all.filter(col);
   assert.deepEqual(r.map((o) => [o.genset, o.model, o.freq]), [["KW38D5", "WP2.3D40E200", 50], ["KW45D6", "WP2.3D47E201", 60]]);
   // "| Prime Power | 30kW/38kVA | 36kW/45kVA", "| Standby Power | 33kW/41kVA | 37kW/46kVA"
   assert.deepEqual(r[1].power, { prime: { kW: 36, kVA: 45 }, standby: { kW: 37, kVA: 46 } });

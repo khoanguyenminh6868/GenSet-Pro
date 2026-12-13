@@ -213,9 +213,14 @@ const colsOf = (row, block) => row.cols ?? block.cols;
 // "DC13 071A 02-02": dấu cách là của tờ, mã còn phải trùng web từng ký tự).
 export const gapped = (x) => /\d\s+\d/.test(x);
 // Phiếu của các lượt đọc một ô: Map khoá → [chữ đọc]. `sym`: chỉ phần sau ký hiệu; `upper`: không phân biệt hoa thường.
+// `numVote` (engPrime / engStandby, điều phối 13/12/2026 câu 5): bỏ phiếu theo PHẦN SỐ "kW/rpm" — bỏ khoảng trắng, phần đơn vị
+// "(kW/rpm)" không phân biệt hoa thường (OCR đọc lúc "kW" lúc "KW": 282 ô không đủ phiếu lượt 1–13, 144 ô chỉ vì hoa thường);
+// lưu chuẩn "N/rpm (kW/rpm)". Phần số vẫn phải khớp từng chữ số; ngưỡng phiếu (`winnerOf`) giữ nguyên.
+export const ENG_UNIT = /^(\d+(?:\.\d+)?)\/(\d{4})\(kw\/rpm\)$/i;
+export const numVoteKey = (x) => { const m = String(x).replace(/\s+/g, "").match(ENG_UNIT); return m ? `${m[1]}/${m[2]} (kW/rpm)` : null; };
 export function votesOf(all, row) {
   const s = (x) => x.replace(/\s+/g, ""), tail = (x) => row.sym ? x.replace(/^[^\d]*/, "") : row.upper ? x.toUpperCase() : x;
-  const key = (x) => (!row.spaced && gapped(x) ? x.replace(/\s+/g, " ") : s(x)), votes = new Map();
+  const key = (x) => (row.numVote && numVoteKey(x)) || (!row.spaced && gapped(x) ? x.replace(/\s+/g, " ") : s(x)), votes = new Map();
   for (const x of all.map((x) => tail(x ?? "")).filter((x) => row.form.test(s(x)) || row.form.test(x))) votes.set(key(x), [...(votes.get(key(x)) || []), x]);
   return votes;
 }
@@ -224,7 +229,23 @@ export function votesOf(all, row) {
 export function winnerOf(votes, row) {
   const [top, second] = [...votes.values()].sort((a, b) => b.length - a.length);
   const ok = top && ((top.length >= 3 && !(second?.length >= 2)) || (top.length === 2 && votes.size === 1)) && (row.spaced || !gapped(top[0]));
-  return ok ? top[0] : null;
+  return ok ? (row.numVote && numVoteKey(top[0])) || top[0] : null;
+}
+// --revote: bỏ phiếu lại từ `sheet.raw` cho các hàng `numVote`, CHỈ ô đang trống vì "không đủ phiếu" (ô đang có số giữ nguyên chữ).
+// Không có ảnh (PDF đã xoá) nên không chạy lại phép đếm nét `glyphMismatch`: ô mới nhận phải soát mắt. Trả về các ô đã thêm.
+export function revoteSheet(sheet, template) {
+  const T = TEMPLATES[template], added = [];
+  for (const b of T.blocks) for (const row of b.rows) {
+    if (!row.numVote) continue;
+    (sheet.raw?.[row.key] ?? []).forEach((all, i) => {
+      const k = `${row.key}${i ? "#2" : ""}`;
+      if (!all || sheet.fields?.[row.key]?.[i] != null || !/^không đủ phiếu/.test(sheet.bad?.[k] ?? "")) return;
+      const top = winnerOf(votesOf(all, row), row);
+      if (top == null) return;
+      (sheet.fields[row.key] ||= [])[i] = top; delete sheet.bad[k]; added.push({ key: row.key, col: i + 1, value: top });
+    });
+  }
+  return added;
 }
 // Đọc một tờ: { fields: { khoá: [chữ ô | null, …] }, bad: { khoá: lý do }, raw: { khoá: [các lượt đọc] }, grid: { khối: lưới } }.
 export async function readSheet(pdf, template, keep = null) {
@@ -427,7 +448,8 @@ export function judge(sheet, web, template = "keypower") {
   for (const k of Object.keys(keep)) { const row = rows[k]; if (!row || row.sym || row.spaced) continue; keep[k]?.forEach((x, i) => {
     const all = sheet.raw?.[k]?.[i]; if (x == null || !all?.some((a) => gapped(a ?? ""))) return;
     const w = winnerOf(votesOf(all, row), row);
-    if (w == null) noCol(k, i, `có lượt đọc mang dấu cách giữa hai chữ số (${[...new Set(all)].map((a) => `"${a}"`).join(" ")}): không nhận (soát #1483 C2)`); else keep[k][i] = w;
+    // `numVote`: cùng phần số thì giữ nguyên chữ đã nhận (câu 5: ô đang có số không đổi).
+    if (w == null) noCol(k, i, `có lượt đọc mang dấu cách giữa hai chữ số (${[...new Set(all)].map((a) => `"${a}"`).join(" ")}): không nhận (soát #1483 C2)`); else keep[k][i] = row.numVote && numVoteKey(x) === w ? x : w;
   }); }
   if (engConf) no("engine", `mã đọc "${one("engine")}" chỉ khác web "${web.engine}" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được`);
   // Model / mã động cơ khớp web chỉ khi bỏ dấu câu (soát mắt 12/12: p106 tờ "2206C-E13TAG3" đọc "2206CE13TAG3", mất gạch nối):
