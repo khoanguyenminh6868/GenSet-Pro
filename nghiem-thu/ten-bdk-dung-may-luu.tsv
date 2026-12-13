@@ -1,0 +1,74 @@
+goi	co	hang	dong_co	bdk_truoc	bdk_sau	dong_phu	ncc_truoc	ncc_sau	khac
+IB2600574589		1	6ETAA12.8-G21				jet-power:- mecca-power:- minsun-motor:-	jet-power:- mecca-power:- minsun-motor:-	
+IB2600574589		2	YC6T600L-D22				wintpower:- eastern-lion-fuan:- dingbo:-	wintpower:- eastern-lion-fuan:- dingbo:-	
+IB2600574589		3	YC6K520-D30				eastern-lion-fuan:- fdk-energy:- westinpower:-	eastern-lion-fuan:- fdk-energy:- westinpower:-	
+IB2600574589		4	YC6T550L-D21				wintpower:- mecca-power:- dingbo:-	wintpower:- mecca-power:- dingbo:-	
+IB2600574589		5	WP13D385E200				jet-power:- fdk-energy:- victory-generator:-	jet-power:- fdk-energy:- victory-generator:-	
+IB2600581294		1	SC25G690D2				jet-power:- kente-power:- longkai-power:-	jet-power:- kente-power:- longkai-power:-	
+IB2600581294		2	WP13D490E310				jet-power:- longkai-power:- fdk-energy:-	jet-power:- longkai-power:- fdk-energy:-	
+IB2600581294		3	6ETAA12.8-G310				jet-power:- voltgent:- long-gen:-	jet-power:- voltgent:- long-gen:-	
+IB2600581294		4	WP13D490E310				bobig-power:- longkai-power:-	bobig-power:- longkai-power:-	
+IB2600581294		5	YCT16660-G31				byc-power:-	byc-power:-	
+IB2600581294		6	YC6T660L-D20				eastern-lion-fuan:- mamo-power:- longkai-power:-	eastern-lion-fuan:- mamo-power:- longkai-power:-	
+IB2600581294		7	YC6T660-D31				eastern-lion-fuan:- awt-aiweite:- longkai-power:-	eastern-lion-fuan:- awt-aiweite:- longkai-power:-	
+IB2600581294		8	YC6T660L-D20				mamo-power:- dingbo:-	mamo-power:- dingbo:-	
+IB2600581977		1	TAD1351GE	HGM6120N	HGM6120N	NCC jet-power có dùng HGM6120N, chưa rõ cho máy này, cần hỏi	jet-power:có rise-power:- dingbo:-	jet-power:general rise-power:- dingbo:-	NCC / hasController đổi
+IB2600581977		2	P126TI	HGM6120N	HGM6120N	NCC jet-power có dùng HGM6120N, chưa rõ cho máy này, cần hỏi	jet-power:có	jet-power:general	NCC / hasController đổi
+IB2600581977		3	WP12D317E200	HGM6120U	HGM6120U	NCC bobig-power có dùng HGM6120U, chưa rõ cho máy này, cần hỏi	bobig-power:có jet-power:- longkai-power:-	bobig-power:general jet-power:- longkai-power:-	NCC / hasController đổi
+IB2600581977		4	BF6M1015C-LA G1	DSE8610	DSE8610	NCC sanq-power có dùng DSE8610, chưa rõ cho máy này, cần hỏi	sanq-power:có	sanq-power:general	NCC / hasController đổi
+IB2600581977		5	TAD1352GE	HGM6120N	HGM6120N	NCC jet-power có dùng HGM6120N, chưa rõ cho máy này, cần hỏi	jet-power:có victory-generator:- liangzi-yangzhou:-	jet-power:general victory-generator:- liangzi-yangzhou:-	NCC / hasController đổi
+IB2600586587		1	YC6A245L-D21	HGM6120CAN	HGM6120CAN	NCC fdk-energy có dùng HGM6120CAN, chưa rõ cho máy này, cần hỏi	fdk-energy:có wintpower:- mecca-power:-	fdk-energy:other wintpower:- mecca-power:-	NCC / hasController đổi
+IB2600586587		2	YC6A245-D30	HGM6120CAN	HGM6120CAN	NCC fdk-energy có dùng HGM6120CAN, chưa rõ cho máy này, cần hỏi	fdk-energy:có yanan-power:- mecca-power:-	fdk-energy:other yanan-power:- mecca-power:-	NCC / hasController đổi
+IB2600586587		3	6CTA8.3-G2	HGM6120CAN	HGM6120CAN	NCC fdk-energy có dùng HGM6120CAN, chưa rõ cho máy này, cần hỏi	fdk-energy:có rise-power:- dingbo:-	fdk-energy:other rise-power:- dingbo:-	NCC / hasController đổi
+IB2600586587		4	WP6D167E200	HGM6120N	HGM6120N	NCC jet-power có dùng HGM6120N, chưa rõ cho máy này, cần hỏi	jet-power:có koten-power:có landtop-fuzhou:-	jet-power:general koten-power:general landtop-fuzhou:-	NCC / hasController đổi
+IB2600586587		5	1106A-70TAG3	HGM6120N	HGM6120N	NCC tecgen-fujian có dùng HGM6120N, chưa rõ cho máy này, cần hỏi	tecgen-fujian:có jet-power:có fdk-energy:-	tecgen-fujian:other jet-power:general fdk-energy:-	NCC / hasController đổi
+IB2600586587		6	TAD752GE	HGM6120N	HGM6120N	NCC jet-power có dùng HGM6120N, chưa rõ cho máy này, cần hỏi	jet-power:có rise-power:- comappower:-	jet-power:general rise-power:- comappower:-	NCC / hasController đổi
+IB2600592658		1	QSZ13-G3				depco-power:-	depco-power:-	
+IB2600595853		1	QSZ13-G3				depco-power:-	depco-power:-	
+IB2600601812		1	HY4A140Z-D25	AMF9	InteliLite 4 AMF9	NCC hyundai-power-products ghi AMF9, cần hỏi đời	hyundai-power-products:có	hyundai-power-products:có	đổi tên BĐK
+IB2600601812		2	YC4D140-D31	HGM6120CAN	HGM6120CAN	NCC fdk-energy có dùng HGM6120CAN, chưa rõ cho máy này, cần hỏi	fdk-energy:có westinpower:- comappower:-	fdk-energy:other westinpower:- comappower:-	NCC / hasController đổi
+IB2600601812		3	4HTAA4.3-G34	HGM6120CAN	HGM6120CAN	NCC fdk-energy có dùng HGM6120CAN, chưa rõ cho máy này, cần hỏi	fdk-energy:có westinpower:- voltgent:-	fdk-energy:other westinpower:- voltgent:-	NCC / hasController đổi
+IB2600601812		4	1104C-44TAG2	AMF25	InteliLite 4 AMF25	NCC tecgen-fujian ghi AMF25, cần hỏi đời · NCC tecgen-fujian có dùng AMF25, chưa rõ cho máy này, cần hỏi	tecgen-fujian:có jet-power:- fdk-energy:-	tecgen-fujian:other jet-power:- fdk-energy:-	đổi tên BĐK; NCC / hasController đổi
+IB2600601812		5	TAD551GE	DSE7320	DSE7320 MKII	NCC jet-power ghi DSE7320, cần hỏi đời · NCC jet-power có dùng DSE7320, chưa rõ cho máy này, cần hỏi	jet-power:có rise-power:có comappower:-	jet-power:general rise-power:general comappower:-	đổi tên BĐK; NCC / hasController đổi
+IB2600601812		6	6BT5.9-G2	DSE7320	DSE7320 MKII	NCC uleengen ghi DSE7320, cần hỏi đời · NCC uleengen có dùng DSE7320, chưa rõ cho máy này, cần hỏi	uleengen:có koten-power:-	uleengen:general koten-power:-	đổi tên BĐK; NCC / hasController đổi
+IB2600601829		1	6BTA5.9G5	DSE4520 MKII	DSE4520 MKII		green-power-generators:-	green-power-generators:-	
+IB2600601829		2	1104D-E44TAG1	DSE4520 MKII	DSE4520 MKII		tecnogen:-	tecnogen:-	
+IB2600601829		3	4M10G4D0/S	DSE4520 MKII	DSE4520 MKII		cgm-italia:-	cgm-italia:-	
+IB2600602880		1	6BTAA5.9-G12	DSE6120	DSE6120 MKIII	NCC longkai-power ghi DSE6120, cần hỏi đời · NCC longkai-power có dùng DSE6120, chưa rõ cho máy này, cần hỏi	longkai-power:có aosif:có voltgent:có	longkai-power:other aosif:other voltgent:other	đổi tên BĐK; NCC / hasController đổi
+IB2600603983		1	2806A-E18TTAG5	DSE7320	DSE7320 MKII	NCC generatordieselchina ghi DSE7320, cần hỏi đời · NCC generatordieselchina có dùng DSE7320, chưa rõ cho máy này, cần hỏi	generatordieselchina:có yunding-jiangsu:- awt-aiweite:-	generatordieselchina:other yunding-jiangsu:- awt-aiweite:-	đổi tên BĐK; NCC / hasController đổi
+IB2600603983		2	V20 TE2	DSE7320 MKII	DSE7320 MKII		legapower:-	legapower:-	
+IB2600603983		3	S6R2-PTAA-C	DSE7320	DSE7320 MKII	NCC fudiankang-hunan ghi DSE7320, cần hỏi đời	fudiankang-hunan:có sr-genset:- rcg-power:-	fudiankang-hunan:có sr-genset:- rcg-power:-	đổi tên BĐK
+IB2600603983		4	DC16 072A 02-16	DSE7320 MKII	DSE7320 MKII		huadong-yangzhou:-	huadong-yangzhou:-	
+IB2600603983		5	TWD1645GE-B	DSE7320 MKII	DSE7320 MKII		walter-yangzhou:-	walter-yangzhou:-	
+IB2600603983		6	DC16 072A 02-13	Deepsea 7320	DSE7320 MKII	NCC kaihua-genset ghi Deepsea 7320, cần hỏi đời · NCC kaihua-genset có dùng DSE7320, chưa rõ cho máy này, cần hỏi	kaihua-genset:-	kaihua-genset:general(DSE7320)	đổi tên BĐK
+IB2600603983		7	12V2000G63	DSE7320	DSE7320 MKII	NCC rise-power ghi DSE7320, cần hỏi đời · NCC rise-power có dùng DSE7320, chưa rõ cho máy này, cần hỏi	rise-power:có	rise-power:general	đổi tên BĐK; NCC / hasController đổi
+IB2600603983		8	QSK19-G33	DSE7320 MKII	DSE7320 MKII		rcg-power:- mecca-power:-	rcg-power:- mecca-power:-	
+IB2600609805		1	6BTAA5.9-G12	DSE6120MK3	DSE6120 MKIII	NCC longkai-power ghi DSE6120MK3 · NCC longkai-power có dùng DSE6120, chưa rõ cho máy này, cần hỏi	longkai-power:-	longkai-power:other(DSE6120)	đổi tên BĐK
+IB2600609805		2	6BTAA5.9-G12	DSE6120	DSE6120 MKIII	NCC acepow-fuan ghi DSE6120, cần hỏi đời · NCC acepow-fuan có dùng DSE6120, chưa rõ cho máy này, cần hỏi	acepow-fuan:có	acepow-fuan:general	đổi tên BĐK; NCC / hasController đổi
+IB2600609805		3	6BTAA5.9-G12	DSE6120	DSE6120 MKIII	NCC bobig-power ghi DSE6120, cần hỏi đời · NCC bobig-power có dùng DSE6120, chưa rõ cho máy này, cần hỏi	bobig-power:có	bobig-power:general	đổi tên BĐK; NCC / hasController đổi
+IB2600612866		1	D1105	AMF25	InteliLite 4 AMF25	NCC wintpower ghi AMF25, cần hỏi đời · NCC wintpower có dùng AMF25, chưa rõ cho máy này, cần hỏi	wintpower:có agestar:-	wintpower:general agestar:-	đổi tên BĐK; NCC / hasController đổi
+IB2600613475		1	4TNV88-GGE	DSE7320	DSE7320 MKII	NCC acepow-fuan ghi DSE7320, cần hỏi đời · NCC acepow-fuan có dùng DSE7320, chưa rõ cho máy này, cần hỏi	acepow-fuan:có hosem-power:có excel-power-ningde:-	acepow-fuan:general hosem-power:other excel-power-ningde:-	đổi tên BĐK; NCC / hasController đổi
+IB2600613475		2	403A-15G2	Deepsea 7320	DSE7320 MKII	NCC kaihua-genset ghi Deepsea 7320, cần hỏi đời · NCC kaihua-genset có dùng DSE7320, chưa rõ cho máy này, cần hỏi	kaihua-genset:- fdk-energy:- jet-power:-	kaihua-genset:general(DSE7320) fdk-energy:other(DSE7320) jet-power:general(DSE7320)	đổi tên BĐK
+IB2600613475		3	4DW81-23D	DSE7320	DSE7320 MKII	NCC acepow-fuan ghi DSE7320, cần hỏi đời · NCC acepow-fuan có dùng DSE7320, chưa rõ cho máy này, cần hỏi	acepow-fuan:có uleengen:có rcg-power:-	acepow-fuan:general uleengen:general rcg-power:-	đổi tên BĐK; NCC / hasController đổi
+IB2600613475		4	YND485D	HGM6120N	HGM6120N	NCC tecgen-fujian có dùng HGM6120N, chưa rõ cho máy này, cần hỏi	tecgen-fujian:có acepow-fuan:có comappower:-	tecgen-fujian:other acepow-fuan:general comappower:-	NCC / hasController đổi
+IB2600613475		5	4Z2.3-G21	HGM6120N	HGM6120N		genlitec:- landtop-fuzhou:- kaihua-genset:-	genlitec:- landtop-fuzhou:- kaihua-genset:-	
+IB2600617747		1	QTA20V-EG2950D	HGM9510	HGM9510		googol:-	googol:-	
+IB2600617747		2	QTA16V-EG2660D	HGM9510	HGM9510		googol:- honny-dongguan:-	googol:- honny-dongguan:-	
+IB2600617747		3	20V4000G24F	DSE8610	DSE8610	NCC westinpower có dùng DSE8610, chưa rõ cho máy này, cần hỏi	westinpower:có comappower:- mecca-power:-	westinpower:general comappower:- mecca-power:-	NCC / hasController đổi
+IB2600617747		4	16M55D2900E310	DSE8610 MKII	DSE8610 MKII	NCC jinjia-power có dùng DSE8610, chưa rõ cho máy này, cần hỏi	longkai-power:- mecca-power:- walter-yangzhou:-	longkai-power:- mecca-power:- walter-yangzhou:-	offeredMain đổi
+IB2600617747		5	QSK78-G9	DSE8610 MKII	DSE8610 MKII	NCC fdk-energy có dùng DSE8610, chưa rõ cho máy này, cần hỏi	mecca-power:- agg-fuzhou:- xingguang-jiangsu:-	mecca-power:- agg-fuzhou:- xingguang-jiangsu:-	offeredMain đổi
+IB2600617747		6	YC16VC3600-D31	HGM9510	HGM9510	NCC fdk-energy có dùng HGM9510, chưa rõ cho máy này, cần hỏi	fdk-energy:có comappower:- superwatt-swt:-	fdk-energy:general comappower:- superwatt-swt:-	NCC / hasController đổi
+IB2600620458		1	4M06G8D0/S	DSE7320	DSE7320 MKII	NCC genmac ghi DSE7320, cần hỏi đời · NCC genmac có dùng DSE7320, chưa rõ cho máy này, cần hỏi	genmac:có cgm-italia:-	genmac:general cgm-italia:-	đổi tên BĐK; NCC / hasController đổi
+IB2600620458		2	4M06G6D0/S	DSE7320 MKII	DSE7320 MKII		cgm-italia:- coelmo:-	cgm-italia:- coelmo:-	
+IB2600620458		3	KDI2504TM	DSE7320 MKII	DSE7320 MKII		tecnogen:-	tecnogen:-	
+IB2600620458		4	KDI 1903TCR	DSE7320 MKII	DSE7320 MKII		cgm-italia:-	cgm-italia:-	
+IB2600620458		5	1103A-33G	DSE7320	DSE7320 MKII	NCC genmac ghi DSE7320, cần hỏi đời · NCC genmac có dùng DSE7320, chưa rõ cho máy này, cần hỏi	genmac:có powerco-systems:có allam-power:-	genmac:general powerco-systems:other allam-power:other(DSE7320MKII)	đổi tên BĐK; NCC / hasController đổi
+IB2600620458		6	V3300	DSE7320 MKII	DSE7320 MKII		kubota-japan:-	kubota-japan:-	
+IB2600626251		1	4ZT3.2-G21	DSE7320	DSE7320 MKII	NCC jet-power ghi DSE7320, cần hỏi đời · NCC jet-power có dùng DSE7320, chưa rõ cho máy này, cần hỏi	jet-power:có kaihua-genset:có voltgent:-	jet-power:general kaihua-genset:general voltgent:-	đổi tên BĐK; NCC / hasController đổi
+IB2600626251		2	RDC4-N1	DSE7320 MKII	DSE7320 MKII		rcg-power:-	rcg-power:-	
+IB2600626251		3	4BT3.9-G2	DSE7320	DSE7320 MKII	NCC stone-power ghi DSE7320, cần hỏi đời · NCC stone-power có dùng DSE7320, chưa rõ cho máy này, cần hỏi	stone-power:có acepow-fuan:có rcg-power:-	stone-power:general acepow-fuan:general rcg-power:-	đổi tên BĐK; NCC / hasController đổi
+IB2600626251		4	BFM3T	DSE7320	DSE7320 MKII	NCC acepow-fuan ghi DSE7320, cần hỏi đời · NCC acepow-fuan có dùng DSE7320, chưa rõ cho máy này, cần hỏi	acepow-fuan:có longkai-power:- mecca-power:-	acepow-fuan:general longkai-power:- mecca-power:-	đổi tên BĐK; NCC / hasController đổi
+IB2600626251		5	JE493ZLDB-02	DSE7320	DSE7320 MKII	NCC uleengen ghi DSE7320, cần hỏi đời · NCC uleengen có dùng DSE7320, chưa rõ cho máy này, cần hỏi	uleengen:có koten-power:- powerzoo:-	uleengen:general koten-power:- powerzoo:-	đổi tên BĐK; NCC / hasController đổi
+IB2600626251		6	4DX21-53D	DSE7320 MKII	DSE7320 MKII	NCC wintpower có dùng DSE7320, chưa rõ cho máy này, cần hỏi	wintpower:- voltgent:- koten-power:-	wintpower:general(DSE7320) voltgent:- koten-power:-	offeredMain đổi
+IB2600626251		7	Y4102ZD	DSE7320 MKII	DSE7320 MKII	NCC acepow-fuan, bobig-power, elitech-power có dùng DSE7320, chưa rõ cho máy này, cần hỏi	tecgen-fujian:- longkai-power:- wintpower:-	tecgen-fujian:other(DSE7320) longkai-power:- wintpower:general(DSE7320)	offeredMain đổi
+IB2600626251		8	YC4D60-D21	DSE7320 MKII	DSE7320 MKII	NCC bobig-power, elitech-power, sanq-power có dùng DSE7320, chưa rõ cho máy này, cần hỏi	penlucky:- eastern-lion-fuan:- mecca-power:-	penlucky:- eastern-lion-fuan:- mecca-power:-	offeredMain đổi
