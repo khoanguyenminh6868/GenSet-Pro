@@ -1,0 +1,6 @@
+- 2026-12-13 13:55Z — XONG: PR nháp #1647 `data/keypower-o-0`, SHA cuối **f49c3287**, CI xanh (suppliers, server); base `data/keypower-soat-mat` (#1644 254b4c97) — merge #1644 trước.
+- Luật 0/O (chỉ Keypower, Khoa 13/12): +86 ô, +85 tờ (n1491–1575); 0 bản ghi cũ đổi; verify / quality / tab-to-may-so / spec-diff / test đạt.
+- Ô nén / dung tích / xi lanh mâu thuẫn mọi nguồn: 0 → không bỏ ô. Top 30: 14 lượt đổi tập; 0 dòng MỞ loại; 42 dòng NCC khác bị loại mới (số một nguồn: DC13093A0275, DC09071A02xx, 10V1600G70F, DC16078A0241), 2 dòng rời top 30.
+- Báo cáo: nghiem-thu/keypower-o-0.md (+ .tsv, -top30.tsv).
+- Câu chờ: chấp nhận 42 dòng bị loại vì số một nguồn (đề xuất chấp nhận).
+- Context phiên đã cao: việc tiếp (nếu có) nên mở phiên mới.
