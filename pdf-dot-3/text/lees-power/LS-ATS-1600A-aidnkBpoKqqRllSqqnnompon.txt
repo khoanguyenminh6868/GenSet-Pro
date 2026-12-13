@@ -1,0 +1,93 @@
+MODEL: LS-ATS-1600A
+Parameters
+| Rated Thermal Current | 1600A
+| Rated Isolation Voltage | AC 1000V
+| Rated Impulse Withstand Voltage | 12KV
+| Rated Operating Voltage | ≤690V
+| Rated Operating Current | 1600A
+| Rated Ability to Connect | 10Ie
+| Breaking Capacity of Rated Limit Short-circuit | 8Ie
+| Rated Limit Short-circuit Current | 120KA
+| Short-time With Stand Current | 55KA
+| Conversion Time | 1.2S
+| Control Input Voltage | AC220V
+| Start | 440W
+Rated Control Voltage
+| Normal | 98W
+Dimension
+| Model | Length
+| Width | Height
+Weight(kg)
+| (mm) | (mm) | (mm)
+| LEA1600 | 800 | 630 | 1550 | 114
+| Comprehensive Power Solutions | www.leespower.com
+Benefits
+Enhanced safety
+Double-throw contacts with inherent mechanical interlocking to prevent connection of generator and utility sources.
+Meet the requirements for primary and secondary power distribution
+Excellent electrical performance can meet the technical requirements of primary and secondary power distribution systems.
+Compared with circuit breaker type ATS, it has a higher anti-shock capability, preventing the main switch from tripping due to
+a single load short circuit.
+Small sized, and light.(20A~100A)
+The precise mechanical design has achieved an ultra-thin volume. The volume of the assembled electrical box is only 25%
+the size of a floor tile (60x60).
+| Main Configuration | ATS Main Performance
+| • | ATS switch
+| • | Padlock and on-off position indication, reliably realize the isolation
+| • | ATS communication connector
+of power supply and load.
+| • | Control signal terminals
+| • | Four operating functions:
+| • | Grounding copper bar
+① Emergency manual operation
+| • | Electrical mounting plate(aluminum
+| zinc | coated
+| plate） | ② Electric remote control operation
+| • | Standard electric cabinet
+③ Emergency disconnect operation under automatic control state
+④ Automatic control operation
+| Working Conditions | •
+Three working states (I-O-II):
+| • | Ambient temperature: -25℃～+45℃
+① Common closing and standby opening
+| • | Altitude: Below 2000m
+② Common opening, standby closing
+| • | Humidity: Less than 50%
+③ Common and standby power sources are both disconnected
+Main Features
+1. Intelligent controller uses IC as the control core.
+2. Adopte built-in sampling line.
+3. Strong anti-interference ability.
+4. Full functions, with overvoltage, undervoltage and open phase switching.
+| 5. Double breakpoint horizontal pull mechanism is adopted, which is safe and reliable | in switching on
+and off.
+6. The actuating load disconnecting switch is equipped with mechanical interlock.
+7. Normal and standby power sources work reliabley with non inerference.
+| 8. Adopt the zero-position technology, which can be set to zero compulsivly in case of | emergency.
+9. Protection class: IP4X, outdoor application.
+| Comprehensive Power Solutions | www.leespower.com
+Standard Features
+Ø load transfer switch 4 pole
+Ø 3phase and neutral mains detector with hysteresis
+Ø display and operation functions(Optional)
+Design Standard
+| Ø | IEC60947-1/GB/T 14048-2000 Low-voltage switchgear and controlgear— General rules
+| Ø | IEC60947-3/GB 14048.3 Low voltage switchgear and controlgear switches, disconnectors,
+switchdisconnectors
+and fuse-combination units
+| Ø | IEC60947-6-1/GB 14048.11 Automatic transfer switchgear equipment
+| Ø Note: Standard ATS no controller, for | non-standard
+configurations, please consult the LEES team separately.
+| WUXI LEES POWER COMPANY LIMITED | LEES POWER (UK) LTD
+| NO.312 Highway, Luoshe Town, Wuxi, China, 214000 | 23A Buckingham Avenue, Slough
+| Trading | Estate,
+| Slough, | Berkshire, | SL1 | 4QA,
+UK
+| Tel: 86-510-85166446 | Tel: +447429488138
+| Web:www.leespower.com | Web:www.leespower.uk
+| Email: lees@leespower.com | Email: Alan@leespower.com
+Follow us
+| https://www.facebook.com/leesgenerator | https://www.linkedin.com/company/wuxi-lees-power-company-limited/
+| https://www.instagram.com/lees_power/ | https://www.tiktok.com/@generatorsets
+| https://twitter.com/leesgenerator | https://www.youtube.com/@leespower38
+| Comprehensive Power Solutions | www.leespower.com

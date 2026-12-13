@@ -1,0 +1,224 @@
+                                                                                                      MODEL            LSY22S-6
+                                                                                                        Standby
+                                                                                                                  kVA  22
+                                                                                                          Prime
+                                                                                                      Frequency   kW   22
+
+                                                                                                        Voltage   kVA  20
+                                                                                                     Rated speed
+                                                                                             Power                kW   20
+                                                                                             Pf.1.0
+                                                                                                                  Hz   60
+
+                                                                                                                  V 208/120; 220/127; 416/240; 440/254; 480/277
+
+                                                                                                                  rpm  1800
+
+               Temperature (Celsius) Derate Curves                                           Standard Features
+                               Unit：kVA                                                      ØLEES Power provides one-source responsibility for the generating
+                                                                                             system and accessories.
+23                                                                                           ØThe generator set and its components are prototype-tested, factory-
+                                                                                             built, and production-tested.
+22  22         21.78  21.56                                                                  ØThe 60Hz generator set offers a AUS 2012 listing and CE 2015
+               30℃    35℃                                                                    listing.
+21                           21.12  20.9  20.68                                       20.46  ØThe generator set complies with ISO 8528-5, Class G3
+                             40℃    45℃   55℃                                         60℃    requirements for transient performance.
+20                                                                                           ØThe generator set accepts rated load in one step.
+                                                                                             ØThe 60Hz generator set engine is certified by the Environmental
+19                                                                                           Protection Agency (EU or MEP) to conform to EU2、EU3 nonroad
+          25℃                                                                                emissions regulations.(≤560KW)
+                                                                                             ØA one-year limited warranty covers all systems and components.
+22  22             Altitude (meters) Derate Curves                                           Two-, five-, and ten-year extended warranties are also available.
+                                Unit：kVA
+20                                                                                           Generator Features
+               21.56                                                                         ØThe brushless, rotating-field generator has broadrange
+18                             20.46                                                         reconnectability.
+                                               19.58                                         ØThe pilot-excited, permanent-magnet generator (PMG) provides
+                                                               18.7                          superior short-circuit capability
+                                                                               17.82         ØControllers are available for all applications. See controller features
+                                                                                             inside.
+16                                                                                    16.06  ØThe low coolant level shutdown prevents overheating (standard on
+                                                                                      3000m  radiator models only)
+14             500m   1000m 1500m 2000m 2500m                                                ØIntegral vibration isolation eliminates the need for under-unit
+           0m                                                                                vibration spring isolators
+                                                                                             ØAn electronic, isochronous governor delivers precise frequency
+LEES generator sets meet the standards of ISO9001, CE，                                       regulation.
+BS5000, ISO 8528, ISO 3046, IEC 60034, NEMA MG-1.22.                                         ØElectronic engine controls and a generator microprocessor
+                                                                                             controller combine to deliver one of the most advanced control
+Standard reference Conditions:                                                               systems in today’s generator market.
+Standard reference condition 25℃ (77℉ ) air inlet temp, 100m (328ft)
+A.S.L 30% relative humidity. Fuel consumption data with diesel fuel
+with specific gravity of 0.85 and conforming to BS 2869: 1998, Class
+A2.
+
+RATINGS: All single-phase units are rated at 1.0 power factor. Standby ratings: Standby ratings apply to installations served by a reliable utility source. The standby
+rating is applicable to varying loads for the duration of a power outage. There is no overload capability for this rating. Ratings are in accordance with ISO-3046/1, BS 5514,
+AS 2789, and DIN 6271. Prime power ratings:Prime power ratings apply to installations where utility power is unavailable or unreliable. At varying load, the number of
+generator set operating hours is unlimited. A 10% overload capacity is available for one hour in twelve. Ratings are in accordance with ISO-8528/1, overload power in
+accordance with ISO-3046/1, BS 5514, AS 2789, and DIN 6271.For limited running time and base load ratings, consult LEES. Obtain the technical information bulletin
+(TIS-101) on ratings guidelines for the complete ratings definitions. LEES reserves the right to change the design or specifications without notice and without any obligation
+or liability whatsoever.
+LEES engine Model: YND490D
+
+Main features:
+• Four-cylinder, water-cooled, in-line diesel engine
+• Efficient fuel system for max power output and durability
+• Large-capacity air cleaner
+• Cost effective, fuel efficient and reliable performance
+• Functional engine with compact structure
+• Excellent after-sales service and sufficient spare parts supplying
+• Easy installation and ready access for routine maintenance
+
+Engine Specifications                                                      LEES
+
+Engine Brand                                                               YND490D
+Engine Model
+Cylinder No.& Configuration                                                4 cylinder Diesel L type
+Working Mode
+Bore x Stroke                                                              Naturally Aspirated
+Displacement
+Compression Ratio                                                     mm   90x100
+Rated Power
+Rated Speed                                                           L    2.54
+Lubrication System
+Lube Oil                                                                   18
+
+Lube Oil Capacity                                                     kW   25
+Battery Capacity
+Fuel Type                                                                  1800
+
+Fuel Consumption 25% load                                                  Splash Lubrication
+Fuel Consumption 50% load
+Fuel Consumption 75% load                                                  Conforms above CD class or
+Fuel Consumption 100% load
+                                                                           SAE10W-30,15W-40
+
+                                                                      L    8
+
+                                                                           6-QW-45(380)*1
+
+                                                                           Diesel:0#(Summer),-
+
+                                                                           10#(Winter),-35#(Cold)
+
+                                                                      L/H  2.47
+
+                                                                      L/H  3.69
+
+                                                                      L/H  4.89
+
+                                                                      L/H  6.35
+Alternator                        3-Pole, Rotating-Field        Ø NEMA MG1, IEEE, and ANSI standards compliance
+                                  Brushless, Permanent-Magnet,         for temperature rise and motor starting.
+Type                              Pilot Exciter
+Exciter type                     Solid-State, Volts/Hz          Ø Sustained short-circuit current of up to 300% of the
+                                 NEMA MG1, Class H                     rated current for up to 10 seconds.
+Voltage regulator                Synthetic, Nonhygroscopic
+Insulation                       130℃, 150℃ Standby             Ø Sustained short-circuit current enabling downstream
+Material                         1, Sealed                             circuit breakers to trip without collapsing the
+Temperature rise                 Flexible Disc                         generator field.
+Bearing: quantity, type          Full
+Coupling                         125% 60 Hz, 150% 50 Hz         Ø Self-ventilated and dripproof construction.
+Amortisseur windings                                            Ø Superior voltage waveform from two-thirds pitch
+Rotor balancing                  Single-Phase Sensing, ±1%
+Voltage regulation, no-load to                                         windings and skewed stator.
+full-load(with < 0.5% drift due  100% of Rating                 Ø Digital solid-state.volts-per-hertz voltage regulator
+to temp. variation               100% of Rated Standby
+One-step load acceptance                                               with±1% no-load to full-load regulation.
+Unbalanced load capability                                      Ø Brushless alternator with brushless pilot exciter for
+
+                                                                       excellent load response.
+
+Controller                             Key Features
+                                       Ø Using microprocessor as a core, graphics LCD with big screen and
+          Protection
+          Ø High engine temperature        backlight, key touch for operation
+          Ø Low oil pressure           Ø Have a RS485 port, can be used for communicate to PC
+          Ø Over speed                 Ø All parameters can be set from the front panel, or be set by PC used SG72
+          Ø Under speed                Ø Security password-protected programming levels
+          Ø Loss of speed signal       Ø All parameters use digital modulation, with higher reliability and stability
+          Ø Generator over frequency   Ø Built-in speed/frequency detecting units can accurately judge the states
+          Ø Generator under frequency
+          Ø Generator over voltage         such as crank success and over speed
+          Ø Generator under voltage    Ø Power supply range is wide, accommodating to different starting battery
+          Ø Generator over current
+          Ø Fail to start                  voltage environment
+          Ø Auxiliary inputs           Ø Built-in watch dog can never be dead halt, ensuring smooth program
+
+                                           execution
+                                       Ø Modular configuration design, inserted type connection terminals, flush
+
+                                           type installation, compact structure, easy installation
+
+                                       Precision measure and display of  Ø Generator power factor
+                                       Ø Mains voltage                   Ø Generator starts count
+                                       Ø Mains frequency                 Ø Generator hour count
+                                       Ø Mains current                   Ø Cumulate electric energy
+                                       Ø Generator voltage
+                                       Ø Generator current                   (kWh)
+                                       Ø Generator frequency             Ø Generator temperature
+                                       Ø Generator active power (kW)     Ø Generator pressure
+                                       Ø Generator inactive power (kW)   Ø Generator fuel level
+                                       Ø Generator apparent power (kVA)  Ø Start battery voltage
+                                     Generating Sets Standard and Optional Features
+
+Engine                                            Overview Dimension & Weight
+Ø 4-stroke, water-cooled diesel engine
+Ø Standard air filter
+Ø Standard fuel filter
+Ø Standard oil filter
+Ø Oil temperature sensor
+Ø Low coolant level sensor
+Ø Radiator with blowing fan
+Ø Industrial silence
+Ø Fuel water separator
+Ø Water jacket heater (optional)
+
+Alternator
+Ø Class H insulation
+Ø IP23 Protection
+Ø Automatic Voltage Regulator (AVR)
+Ø PMG excitation (optional)
+Ø Single bearing alternator
+Ø Class F or class B temperature rise (optional)
+Ø Digital Voltage Regulator (optional)
+Ø Double bearing (optional)
+Ø Condensed heater (optional)
+Ø IP41 Protection (optional)
+
+Electrical system
+Ø Maintenance-free and anti-explosion battery
+Ø Standard breaker
+Ø ABB breaker (optional)
+Ø ATS (optional)
+Ø Battery charger (optional)
+Ø GMS monitoring (optional)
+
+Packing
+Ø Engine manual
+Ø Alternator manual
+Ø Gensets operation and maintenance manual
+Ø Tool kit
+
+Baseframe
+Ø Forklift pockets
+Ø Pulling slots
+Ø Earth wire protection
+Ø Built-in anti vibration mountings
+Ø Fuel outlet value
+Ø Standard fuel tank
+Ø Enlarged fuel tank (optional)
+Ø Separated fuel tank (optional)
+
+Canopy                                            Contact your distributor / dealer for more information
+Ø Weatherproof & sound-attenated canopy
+Ø Sound-absorbing material                        WUXI LEES POWER COMPANY LIMITED
+Ø Lifting lug
+Ø Emergency stop button                           NO.312 Highway, Luoshe Town, Wuxi, China, 214000
+Ø Inside silencer                                 Tel: 86-510-85166446
+                                                  Facebook: www.facebook.com/leesgenerator
+                                                  Web:www.leespower.com
+                                                  Email: lees@leespower.com
+
+                                                                                               2020 by Wuxi Lees Power Co., Ltd. All right reserved
+

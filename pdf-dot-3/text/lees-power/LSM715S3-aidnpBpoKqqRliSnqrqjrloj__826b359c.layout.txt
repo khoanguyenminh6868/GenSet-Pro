@@ -1,0 +1,197 @@
+                MODEL                         LSM715S3                Standard Features
+                 Standby kVA                       715                ØLEES Power provides one-source responsibility for the generating
+                                     kW            572                system and accessories.
+                                                   650                ØThe generator set and its components are prototype-tested, factory-
+Power           Prime kVA                          520                built, and production-tested.
+                              kW                   50                 ØThe 50Hz generator set offers a AUS 2012 listing and CE 2015
+Pf.0.8 Frequency Hz                                                   listing.
+                                                230/400               ØThe generator set complies with ISO 8528-5, Class G3
+                Voltage       V                                       requirements for transient performance.
+                                                  1500                ØThe generator set accepts rated load in one step.
+                Rated speed rpm                                       ØThe 50Hz generator set engine is certified by the Environmental
+                                                                      Protection Agency (EU or MEP) to conform to EU2、EU3 nonroad
+                Temperature (Celsius) Derate Curves                   emissions regulations.(≤560KW)
+                                Unit：kVA                              ØA one-year limited warranty covers all systems and components.
+                                                                      Two-, five-, and ten-year extended warranties are also available.
+750             715      715  715        708  701    694
+700 715         30℃      35℃  40℃        45℃  50℃    55℃              Generator Features
+                                                                      ØThe brushless, rotating-field generator has broadrange
+650                                                                   reconnectability.
+          25℃                                                         ØThe pilot-excited, permanent-magnet generator (PMG) provides
+                                                                      superior short-circuit capability
+                Altitude (meters) Derate Curves                       ØControllers are available for all applications. See controller features
+                             Unit：kVA                                 inside.
+                                                                      ØThe low coolant level shutdown prevents overheating (standard on
+800             715      715  715        715  715    715              radiator models only)
+           715                                                        ØIntegral vibration isolation eliminates the need for under-unit
+                500m 1000m 1500m 2000m 2500m 3000m                    vibration spring isolators
+600                                                                   ØAn electronic, isochronous governor delivers precise frequency
+                                                                      regulation.
+400                                                                   ØElectronic engine controls and a generator microprocessor
+           0m                                                         controller combine to deliver one of the most advanced control
+                                                                      systems in today’s generator market.
+LEES generator sets meet the standards of ISO9001, CE，
+BS5000, ISO 8528, ISO 3046, IEC 60034, NEMA MG-1.22.
+
+Standard reference Conditions:
+Standard reference condition 25℃ (77℉ ) air inlet temp, 100m (328ft)
+A.S.L 30% relative humidity. Fuel consumption data with diesel fuel
+with specific gravity of 0.85 and conforming to BS 2869: 1998, Class
+A2.
+
+RATINGS: All three-phase units are rated at 0.8 power factor. Standby ratings: Standby ratings apply to installations served by a reliable utility source. The standby
+rating is applicable to varying loads for the duration of a power outage. There is no overload capability for this rating. Ratings are in accordance with ISO-3046/1, BS 5514,
+AS 2789, and DIN 6271. Prime power ratings:Prime power ratings apply to installations where utility power is unavailable or unreliable. At varying load, the number of
+generator set operating hours is unlimited. A 10% overload capacity is available for one hour in twelve. Ratings are in accordance with ISO-8528/1, overload power in
+accordance with ISO-3046/1, BS 5514, AS 2789, and DIN 6271.For limited running time and base load ratings, consult LEES. Obtain the technical information bulletin
+(TIS-101) on ratings guidelines for the complete ratings definitions. LEES reserves the right to change the design or specifications without notice and without any obligation
+or liability whatsoever.
+MTU engine Model: 12V1600G20F      MTU
+
+Engine Brand                       12V1600G20F
+Engine Model
+Cylinder No.& Configuration        12 cylinder Diesel.VEE type
+Working Mode
+                                   Turbocharged and Aftercooled
+Bore x Stroke
+Displacement                       (Jacket water to cooler)
+Compression Ratio
+Rated Power                    mm 130*150
+Rated Speed
+Lubrication System             L   23.88
+Lube Oil
+Lube Oil Capacity                  17.5：1
+Battery Capacity
+Fuel Type                      kW  580
+Fuel Consumption 25% load
+Fuel Consumption 50% load          1500
+Fuel Consumption 75% load
+Fuel Consumption 100% load         Splash Lubrication
+
+                                   CH15W-40
+
+                               L   77
+
+                                   6-QW-120(850)*2
+
+                                   0#
+
+                               L/H 44.38
+
+                               L/H 79.18
+
+                               L/H 113.80
+
+                               L/H 149.53
+Alternator                        4-Pole, Rotating-Field        Ø NEMA MG1, IEEE, and ANSI standards compliance
+                                  Brushless, Permanent-Magnet,         for temperature rise and motor starting.
+Type                              Pilot Exciter
+Exciter type                     Solid-State, Volts/Hz          Ø Sustained short-circuit current of up to 300% of the
+                                 NEMA MG1, Class H                     rated current for up to 10 seconds.
+Voltage regulator                Synthetic, Nonhygroscopic
+Insulation                       130℃, 150℃ Standby             Ø Sustained short-circuit current enabling downstream
+Material                         1, Sealed                             circuit breakers to trip without collapsing the
+Temperature rise                 Flexible Disc                         generator field.
+Bearing: quantity, type          Full
+Coupling                         125% 60 Hz, 150% 50 Hz         Ø Self-ventilated and dripproof construction.
+Amortisseur windings                                            Ø Superior voltage waveform from two-thirds pitch
+Rotor balancing                  3-Phase Sensing, ±0.25%
+Voltage regulation, no-load to                                         windings and skewed stator.
+full-load(with < 0.5% drift due  100% of Rating                 Ø Digital solid-state.volts-per-hertz voltage regulator
+to temp. variation               100% of Rated Standby
+One-step load acceptance                                               with±0.25% no-load to full-load regulation.
+Unbalanced load capability                                      Ø Brushless alternator with brushless pilot exciter for
+
+                                                                       excellent load response.
+
+Controller                                                            Audiovisual annunciation with NFPA 110 Level 1 capability.
+                                                                      Programmable microprocessor logic and digital display
+Key Features                                                          features. Safeguard circuit protection standard.
+Ø 4-line back-lit LCD text display                                    12- or 24-volt engine electrical system capability.
+Ø Five key menu navigation                                            Remote start, remote annunciation, and remote
+Ø Front panel editing with PIN protection                             communication options. Refer to M6-46 for additional
+Ø LED and LCD alarm indication                                        controller features and accessories
+Ø Customisable status screens
+Ø Power save mode                                               Ø Manual speed control
+Ø Support for up to three remote display units                  Ø Manual fuel pump control
+Ø 9 configurable inputs                                         Ø Engine exerciser
+Ø 8 configurable outputs                                        Ø “protections disabled” feature
+Ø Flexible sender inputs                                        Ø kW overload protection
+Ø Configurable timers and alarms                                Ø Power monitoring
+Ø 3 configurable maintenance alarms                             Ø Load switching (load shedding and dummy load
+Ø Multiple date and time scheduler
+Ø Configurable event log (250)                                      outputs)
+Ø Control logic facilities                                      Ø Automatic load transfer
+Ø Easy access diagnostic page                                   Ø Unbalanced load protection
+Ø CAN and Magnetic Pick-up / Alt. Sensing                       Ø Independent Earth Fault trip
+Ø Fuel usage monitor and low fuel alarms                        Ø USB connectivity
+Ø Charger alternator failure alarm                              Ø Backed up real time clock
+                                                                Ø Configurable display languages
+                                                                Ø User selectable RS232 and RS485 communications
+                                                                Ø SMS Messaging (additional external modem required)
+                                                                Ø Additional display screens to help with modem
+
+                                                                    diagnostics
+                                                                Ø Integral PLC editor
+                                     Generating Sets Standard and Optional Features
+
+Engine                                            Overview Dimension & Weight
+Ø 4-stroke, water-cooled diesel engine
+Ø Standard air filter
+Ø Standard fuel filter
+Ø Standard oil filter
+Ø Oil temperature sensor
+Ø Low coolant level sensor
+Ø Radiator with blowing fan
+Ø Industrial silence
+Ø Fuel water separator (optional)
+Ø Water jacket heater (optional)
+
+Alternator
+Ø Class H insulation
+Ø IP23 Protection
+Ø Automatic Voltage Regulator (AVR)
+Ø PMG excitation
+Ø Single bearing alternator
+Ø Class F or class B temperature rise (optional)
+Ø Digital Voltage Regulator (optional)
+Ø Double bearing (optional)
+Ø Condensed heater (optional)
+Ø IP41 Protection (optional)
+
+Electrical system
+Ø Maintenance-free and anti-explosion battery
+Ø Standard breaker
+Ø ABB breaker (optional)
+Ø ATS (optional)
+Ø Battery charger (optional)
+Ø GMS monitoring (optional)
+
+Packing
+Ø Engine manual
+Ø Alternator manual
+Ø Gensets operation and maintenance manual
+Ø Tool kit
+
+Baseframe
+Ø Forklift pockets
+Ø Pulling slots
+Ø Earth wire protection
+Ø Built-in anti vibration mountings
+Ø Fuel outlet value
+Ø Standard fuel tank
+Ø Enlarged fuel tank (optional)
+Ø Separated fuel tank (optional)
+
+Canopy                                            Contact your distributor / dealer for more information
+Ø Weatherproof & sound-attenated canopy
+Ø Sound-absorbing material                        WUXI LEES POWER COMPANY LIMITED
+Ø Lifting lug
+Ø Emergency stop button                           NO.312 Highway, Luoshe Town, Wuxi, China, 214000
+Ø Inside silencer                                 Tel: 86-510-85166446
+                                                  Facebook: www.facebook.com/leesgenerator
+                                                  Web:www.leespower.com
+                                                  Email: lees@leespower.com
+
+                                                                                               2020 by Wuxi Lees Power Co., Ltd. All right reserved
+

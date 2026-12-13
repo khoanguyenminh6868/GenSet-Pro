@@ -1,0 +1,170 @@
+LSK12S
+Powered by KUBOTA
+Diesel generator set
+50HZ
+Water-cooled
+Single Phase
+Super Silent 58 dBA/7m
+| Model | LSK12S
+| Standby Power | kVA | 12.1
+| kW | 12.1
+| Prime Power | kVA | 11.0
+| kW | 11.0
+| Frequency | Hz | 50
+| Rated Voltage | V | 230
+LEES Kubota generators have a wide power range from 6~40kVA. The generators are widely used in
+industrial, commercial, backup, primary power source and outdoors project work and so on.
+Kubota (Japan) enjoys a strong reputation in the global market for its excellent compact, lightweight, high-output
+engines. Kubota is the first company in the world to obtain certification for general-purpose engines under the
+California Air Resources Board (CARB) emissions regulations, Kubota's engines are renowned for their
+world-class environmental performance. Kubota is also acknowledged for its engineering capabilities in adapting
+engines to different applications.
+Kubota Engine  Model: D1703-E2BG-CHN-1
+KUBOTA Engine: D1703-E2BG-CHN-1
+| Engine type | 4 stroke, in line, water-cooeld diesel engine
+| Number of cylinder | 3
+| BorexStroke | 87x92.4 mm
+| Combustion type | E-TVCS
+| Displacement | 1.647 L
+| Horse power | 15.1/1500 kW/rpm
+| Direction of rotation | Anticlockwise (face to flywheel)
+| Injection pump | Bosch type
+| Compression ratio | 23.0
+| Governor type | All speed mechanical governor
+| Fuel oil | Diesel
+| Starting system | Electric starter
+| Lube oil capacity | 7.6 L
+| Lube oil type | Above API CF class
+| Intake resistance | <1.96 kPa
+| Back pressure | <7.07 kPa
+| Combustion air requirement | 1.29 m3/min
+| Exhaust gas volume | 3.48 m3/min
+MECC ALTE Alternator  Model: ECP28S4A
+Main features:
+ 12 wire reconnectable stator/terminal arrangement
+ Easy access for installation and maintenance
+ 2/3 pitch winding as standard, to avoid excessive neutral currents
+ Class H insulation with severe environmental protection as standard
+ Built to conform with all leading industrial and marine standards
+ 460 AVR as standard with 1.5% regulation and 2 phase sensing
+ IP23 as standard
+| MECC | ALTE
+| Alternator: | ECP28S4A
+| Pole No. | 4
+| Connecting type | Single Phase two Wire
+| Protection grade | IP23
+| Exciter type | Brushless, self-exciting
+| Insulation class, Temperature | rise
+H/H
+Deepsea control module  Model: 6020
+| The DSE6020 is an Auto Mains (Utility) Failure Control Module suitable | for
+| a | wide
+| variety | of
+| single, | diesel
+| or | gas,
+gen-set applications.
+Monitoring an extensive number of engine parameters, the modules will display warnings,
+shutdown and engine status information on the back-lit LCD screen, illuminated LEDs, remote
+PC and via SMS test alerts (with external modem).
+The DSE6020 will also monitor the mains (utility) supply. The modules include USB, RS232
+and RS485 ports as well as dedicated DSENet terminals for system expansion.
+Key Features:
+|  | 4-line back-lit LCD text display
+|  | Engine exerciser
+|  | Five key menu navigation
+|  | “Protectons disabled” feature
+|  | Front panel editing with PIN protection
+|  | kW overload protection
+|  | LED and LCD alarm indication
+|  | Power monitoring
+|  | Customisable status screens
+|  | Load switching (load shedding and dummy load outputs)
+|  | Power save mode
+|  | Automatic load transfer
+|  | Support for up to three remote display units
+|  | Unbalanced load protection
+|  | 9 configurable inputs
+|  | Independent Earth Fault trip
+|  | 8 configurable outputs
+|  | USB connectivity
+|  | Flexible sender inputs
+|  | Backed up real time clock
+|  | Configurable timers and alarms
+|  | Fully configurable via DSE Confugurable Suite PC
+|  | 3 configurable maintenance alarms
+sofeware
+|  | Multiple date and time scheduler
+|  | Configurable display languages
+|  | Configurable event log (250)
+|  | Remote SCADA monitioring via DSE Configuration Suite
+|  | Control logic facilities
+PC sofeware
+|  | Easy access diagnostic page
+|  | User selectable RS232 and RS485 communications
+|  | CAN and Magnetic Pick-up / Alt. Sensing
+|  | SMS Messaging (addtiional external modem required)
+|  | Fuel usage monitor and low fuel alarms
+|  | Additional
+| display | screens
+| to | help
+| with | modem
+|  | Charger alternator failure alarm
+diagnostics
+|  | Manual speed control
+|  | DSENet expansion compatible
+|  | Manual fuel pump control
+|  | Integral PLC editor
+| Overview dimension | & Sound levels
+LSK12S
+LSK12S
+| Configuration | L= Length (mm)
+| W= Width (mm) | H= Higth (mm)
+Weight(kg)
+| Enclosed set | 1680 | 800 | 1050 | 630
+| Generating Sets Standard and | Optional
+Features
+Engine:
+|  4-stroke, water-cooled diesel engine | Packing:
+|  Standard air filter |  Engine manual
+|  Standard fuel filter |  Alternator manual
+|  Standard oil filter |  Gensets operation
+| and | maintenance
+manual
+|  Oil temperature sensor |  Tool kit
+ Low coolant level sensor
+|  24V electrical system | Baseframe:
+|  Radiator with blowing fan |  Forklift pockets
+|  Industrial silence |  Pulling slots
+|  Fuel water separator (optional) |  Earth wire protection
+|  Water jacket heater (optional) |  Built-in anti vibration mountings
+ Fuel outlet value
+| Alternator: |  Standard 8 hours fuel tank
+|  Class H insulation |  Separated fuel tank (optional)
+ IP23 Protection
+|  Automatic Voltage Regulator | (AVR)
+Canopy:
+|  Single bearing alternator |  Weatherproof & sound-attenated
+canopy
+|  PMG excitation (optional) |  Sound-absorbing material
+ Lifting lug
+| Electrical system: |  Emergency stop button
+|  6020 control module |  Inside silencer
+|  Maintenance-free and anti-explosion | battery
+ Trailer (optional)
+ Standard breaker
+ 7320 control module (optional)
+ ATS (optional)
+ Battery charger (optional)
+ GMS monitoring (optioanl)
+| Contact your distributor / dealer for more | information
+WUXI LEES POWER COMPANY LIMITED
+NO.312 Highway, Luoshe Town, Wuxi, China, 214000
+Tel: 86-510-85168446
+MP: 86-13771487360
+Web:www.leespower.com
+Email: sales@leespower.com
+| 2019 | by
+| Wuxi | Lees
+| Power | Co.,
+| Ltd. | All
+| right | reserved
