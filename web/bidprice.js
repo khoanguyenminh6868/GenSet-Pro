@@ -309,6 +309,12 @@
     if (has(String.raw`(?:hãng|nhà)\s*(?:sản\s*xuất|chế\s*tạo)\s*(?:của\s*)?${GEN_W}|(?:cùng|đồng\s*bộ)[^,;.]{0,40}?(?:với|của|theo)\s+[^,;.]{0,30}?${GEN_W}|(?:với|của)\s*(?:hãng|nhà\s*sản\s*xuất)\s*(?:$|[,;.)])`) || new RegExp(String.raw`${GEN_W}(?:\s*được)?(?:\s*đồng\s*bộ)?\s*$`, "i").test(before)) return "unclear";
     return "parts";
   }
+  // A part of the set's maker's make, said on its own row: "cùng thương hiệu với hãng sản xuất tổ máy", "là hãng sản xuất tổ máy",
+  // "Cùng nhà sản xuất tổ máy", "đồng bộ theo hãng sản xuất tổ máy", "cùng nhãn hiệu với động cơ, đầu phát và tổ máy", "Nhà sản xuất
+  // chính hãng, cùng thương hiệu tổ máy".
+  const SET_MAKER_ASK = new RegExp(String.raw`(?:cùng|đồng\s*bộ|\blà)[^.;]{0,50}?(?:thương\s*hiệu|nhãn\s*hiệu|hãng|nhà\s*(?:sản\s*xuất|chế\s*tạo))[^.;]{0,40}?${SET_W}`, "i");
+  const SET_SITE = new RegExp(String.raw`website\s*(?:của\s*)?(?:hãng|nhà)\s*(?:sản\s*xuất)?\s*(?:${SET_W}|${GEN_W})`, "gi");
+  const SET_MAKER_NOT = /nhà\s*thầu\s*(?:phải\s*)?(?:là|được)\b|đại\s*lý|ủy\s*quyền|uỷ\s*quyền|\bMAF\b|không\s*(?:cần\s*|bắt\s*buộc\s*)?cùng|vỏ\s*(?:chống|cách|giảm)|cách\s*âm|\btủ\b/i;
   const lastStop = (s, at) => { let k = s.lastIndexOf(". ", at); while (k > 0 && s[k - 1] === ".") k = k > 1 ? s.lastIndexOf(". ", k - 2) : -1; return k; };
   const nextStop = (s, at) => { let k = s.indexOf(". ", at); while (k > 0 && s[k - 1] === ".") k = s.indexOf(". ", k + 1); return k; };
   function brandSyncOf(text) {
@@ -322,6 +328,25 @@
     // however many: every bullet line right after the line that states the choice.
     const ofChoice = lines.map(() => false);
     for (let k = 0; k < lines.length; k++) if (SYNC_CHOICE.test(lines[k]) && /:\s*$/.test(lines[k])) for (let j = k + 1; j < lines.length && /^\s*([-+•*–]|[a-zđ]\))\s*\S/i.test(lines[j]); j++) ofChoice[j] = true;
+    // A line asking a part of the set's maker's make, of the genset (unit) of line `at` or of no unit: the line (verbatim) or null.
+    // A part named on it or on the row label above; not a bidder's qualification ("Nhà thầu là hãng sản xuất tổ máy hoặc đại lý"),
+    // the website the brand is shown on, a scoring criterion, a way of a choice, "không cùng", an ATS / canopy row.
+    const setMakerRow = (at) => {
+      for (let k = 0; k < lines.length; k++) {
+        if (ofChoice[k] || !SET_MAKER_ASK.test(lines[k].replace(SET_SITE, " "))) continue;
+        if (unitOf[k] && unitOf[at] && unitOf[k] !== unitOf[at]) continue;
+        // (the part on the row label, or in an HSMT table the nearest short heading above: "Đầu phát" over "3 Nhãn hiệu | Nhãn
+        // hiệu cùng với nhãn hiệu tổ máy | Đạt", IB2400514819)
+        // ("Yêu cầu kỹ thuật động cơ" over "Hãng sản xuất: Cùng nhà sản xuất tổ máy", IB2400249622)
+        let ctx = `${row(k) ? "" : lines[k - 1] || ""} ${lines[k]}`;
+        for (let j = k - 1; !SYNC_PARTS.some(([, r]) => r.test(ctx)) && j >= Math.max(0, k - 20); j--) if (lines[j].trim().length <= 50 && SYNC_PARTS.some(([, r]) => r.test(lines[j]))) ctx += ` ${lines[j]}`;
+        if (!SYNC_PARTS.some(([, r]) => r.test(ctx)) || SET_MAKER_NOT.test(lines[k]) || SYNC_NOT.test(lines[k]) || SYNC_SCORE.test(flat(k - 2, k + 2)) || SYNC_CHOICE.test(flat(k - 3, k + 1))) continue;
+        // A row of a table glued into one long line: the words around the ask, verbatim.
+        const l = lines[k].trim(), m = SET_MAKER_ASK.exec(l);
+        return l.length <= 300 || !m ? l : l.slice(Math.max(0, m.index - 120), m.index + m[0].length + 120).trim();
+      }
+      return null;
+    };
     for (let i = 0; i < lines.length; i++) {
       // The lines the clause may run over: the line before and three after (two-column tables of the HSMT), but not past
       // the start of another row "Nhãn: giá trị" (SYNC_ROW), and not back into the row before when this line starts a row.
@@ -380,7 +405,13 @@
         }
         const quote = lines[i].trim();
         if (quote.length < 8) continue;
-        return { need: Math.min(need, parts.length), parts, quote, text: seg.trim().slice(0, 400), of: re === SYNC_N ? "genset" : syncOfWhom(seg, at - from, m[0].length) };
+        let of = re === SYNC_N ? "genset" : syncOfWhom(seg, at - from, m[0].length);
+        // The strictest over every line of the text (soát #1591, Khoa 13/12/2026 "không yêu cầu về hãng tổ máy thì xưởng TQ vẫn
+        // ok": asked on ANY line, it applies): another row of the same genset naming the set's maker ("Động cơ: cùng thương hiệu
+        // với hãng sản xuất tổ máy", "Hãng sản xuất động cơ là hãng sản xuất tổ máy phát điện") makes it "genset".
+        const setRow = of === "genset" ? null : setMakerRow(i);
+        if (setRow) of = "genset";
+        return { need: Math.min(need, parts.length), parts, quote, text: seg.trim().slice(0, 400), of, ...(setRow ? { setRow, ...(setRow !== quote ? { rows: [quote, setRow] } : {}) } : {}) };
        }
       }
     }

@@ -30,6 +30,43 @@ test("whose make the clause asks: the parts among themselves, the genset's maker
   assert.equal(ofOf("Tổ máy: Đồng bộ nhãn hiệu: Động cơ, đầu phát và vỏ chống ồn cùng một nhãn hiệu, thông tin có trên website nhà sản xuất tổ máy."), "unclear");
 });
 
+test("the strictest over every line: another row naming the set's maker makes it the genset's (soát #1591)", () => {
+  // (the clause ends with its full stop: the lines below are other rows, not its sentence)
+  const P = "Tổ máy: Tính đồng bộ: Động cơ và đầu phát cùng một hãng sản xuất.";
+  const of = (...l) => BP.brandSyncOf([P, ...l].join("\n"));
+  // the 19 packages of soát #1591 B: the row of a part asks the genset's make
+  for (const l of [
+    "Động cơ: Thương hiệu: Cùng thương hiệu với hãng sản xuất tổ máy", // IB2200021336, IB2200049662, IB2400440257, IB2400489270
+    "Máy 200 kVA: Động cơ - hãng: Cùng nhà sản xuất tổ máy", // IB2400249622
+    "Động cơ: Thương hiệu: Hãng sản xuất động cơ là hãng sản xuất tổ máy phát điện", // IB2500448140
+    "Động cơ: Thương hiệu: Hãng sản xuất động cơ cùng một hãng với hãng sản xuất tổ máy phát điện", // IB2500177769
+    "Động cơ - hãng, xuất xứ: Cùng hãng sản xuất và cùng xuất xứ với tổ máy; model do nhà thầu đề xuất.", // IB2600164177
+    "Động cơ: Nhà sản xuất: Nhà sản xuất chính hãng, cùng thương hiệu tổ máy", // IB2600313010
+    "Động cơ: Hãng sản xuất đồng bộ theo nhà sản xuất tổ máy phát điện.", // IB2400448320
+    "Bộ điều khiển kỹ thuật số (đồng bộ hãng): Bộ điều khiển đồng bộ theo hãng sản xuất tổ máy phát điện.", // IB2300147913
+    "Bộ điều khiển - Nhãn hiệu, lắp đặt: Cùng nhãn hiệu với động cơ, đầu phát và tổ máy", // IB2500394492
+    "Đầu phát: Hãng sản xuất, xuất xứ: Nhà thầu cung cấp thông tin hãng và xuất xứ; nhãn hiệu cùng với nhãn hiệu tổ máy", // IB2400514819 …
+    "Động cơ: Nhà sản xuất và Serial: Động cơ do cùng nhà sản xuất với tổ máy phát điện", // IB2600194231
+  ]) {
+    const s = of(l);
+    assert.equal(s.of, "genset", l);
+    assert.deepEqual(s.rows, [P, l]);
+  }
+  // an HSMT table: the part on the heading above ("Đầu phát" / "3 Nhãn hiệu | … | Đạt")
+  assert.equal(of("Đầu phát", "2 Xuất xứ Nhà thầu cung cấp thông tin", "3 Nhãn hiệu Nhãn hiệu cùng với nhãn hiệu tổ máy Đạt Không đạt").of, "genset");
+  // the 51 packages of soát #1591 A stay the parts': lines that name the set but ask no part of its make
+  assert.equal(of(
+    "Nhà thầu là hãng sản xuất tổ máy hoặc đại lý ủy quyền",
+    "Catalogue tổ máy, động cơ, đầu phát cùng các tiêu chuẩn kỹ thuật của máy",
+    "Vỏ chống ồn: cùng hãng sản xuất tổ máy",
+    "Đầu phát: thông tin hãng có trên website hãng sản xuất tổ máy",
+    "Động cơ: không cần cùng hãng với tổ máy",
+    "● 15 điểm: Hãng sản xuất động cơ cùng hãng với tổ máy",
+  ).of, "parts");
+  // another genset of the tender: its own rows
+  assert.equal(BP.brandSyncOf(["Máy 10 kVA: Tính đồng bộ: Động cơ và đầu phát cùng một hãng sản xuất", "Máy 500 kVA: Động cơ - hãng: Cùng nhà sản xuất tổ máy"].join("\n")).of, "parts");
+});
+
 const CN = { country: "CN", role: "genset_oem", names: { en: "Xx Power Equipment Co" } };
 const cummins = { e: { make: "Cummins", model: "6BTA5.9-G2" }, a: { make: "Stamford", model: "UCI274E" }, s: CN, ctl: [] };
 const mixed = { e: { make: "Cummins", model: "6BTA5.9-G2" }, a: { make: "Leroy Somer", model: "TAL044" }, s: CN, ctl: [] };
