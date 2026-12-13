@@ -5922,7 +5922,41 @@
   // newer layout. Engine page figures by their labels (bore × stroke cell, displacement / oil with the unit cell "L", fuel
   // "| Fuel | Consumption | 100% load" + "| L/H | 21.7"). Not read: the alternator and controller (no model printed), the voltage list,
   // the derate curves, the size table (one row per build, columns not tied to a build in the text).
-  SHEET_FORMATS.push({ supplierId: "lees-power", format: "leesLS", parts: true, title: /^Datasheet: LS[A-Z]*\d+[A-Z0-9]*(-[0-9A-Z]+)?$/ });
+  // Cells contradicting EVERY other supplier for the same engine (compression ratio, displacement, bore × stroke; luật brief đợt 3,
+  // Khoa duyệt 13/12/2026): only that cell is left out, no figure mended; the sheet line stays in rows. A rounding of the others'
+  // figure within 1 % (LSIM1375S3 "40" ↔ 40.2, LSC850S3-6 "38" ↔ 37.8) is not a contradiction; a figure no other supplier writes
+  // is kept (nghiem-thu/pdf-dot-3a.tsv, loại "mot-nguon").
+  const LEES_DROP = [
+    { genset: "LSIM1375S3", engine: "18V2000G26F", keys: ["bore"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1477] tờ bore 136*156 ↔ 135x156: frs-shenyang / pauway-tianjin / voltgent; 165x190: kangwo-guangdong: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSM715S3", engine: "12V1600G20F", keys: ["bore","disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1525] tờ bore 130*150 ↔ 122x130: aoke-yangzhou / zhengchi-power; 122x150: frs-shenyang / jianghao-genset; disp 23.88 ↔ 21.0: aoke-yangzhou / frs-shenyang / green-power-generators / haifeng-taizhou / jinjia-power / taihai-taizhou / zhengchi-power: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSC250S3-E", engine: "QSL8.9-G3", keys: ["bore"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1551] tờ bore 114*144.6 ↔ 114x144.5: hanyang-weifang / senci-jiangsu / senci / yunding-jiangsu: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSC275S3-E", engine: "QSL8.9-G4", keys: ["bore"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1552] tờ bore 114*144.7 ↔ 114x144.5: hanyang-weifang / senci-jiangsu / senci / yunding-jiangsu: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSSC750S3", engine: "6KTAA25-G33", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1297] tờ compr 14.5:1 ↔ 16: depco-power: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSYC1000S3", engine: "YC6TH1220-D31", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1301] tờ compr 1.71:1 ↔ 14: fdk-energy / pauway-tianjin / powerzoo: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSYC1125S3", engine: "YC6TH1320-D31", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1302] tờ compr 1.71:1 ↔ 14: fdk-energy / pauway-tianjin / powerzoo: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSYC1500S3", engine: "YC12VTD1830-D31", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1305] tờ compr 1.71:1 ↔ 14: pauway-tianjin: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSYC1625S3", engine: "YC12VTD2000-D30", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1306] tờ compr 1.71:1 ↔ 14: fdk-energy / keypower / mpmc-powertech / pauway-tianjin / powerzoo: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSP1250S3", engine: "4008-30TAG3", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1334] tờ compr 13.6:1 ↔ 13: agg-power / fdk-energy / kaihua-genset / mpmc-powertech / pauway-tianjin / powerpack / powerzoo / sanq-power; 13.1: depco-power / voltgent / weiman-fujian: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSC275S3-6", engine: "6CTAA8.3-G9", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1347] tờ compr 17.3:1 ↔ 16.7: aosif / longkai-power / pauway-tianjin / voltgent; 18: jinlongteng-fujian: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSP88S3-E", engine: "1104D-44TG2", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1467] tờ compr 17.25:1 ↔ 19.3: mpmc-powertech / pauway-tianjin: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSIC3000S3", engine: "QSK78-G9", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1471] tờ compr 13.3:1 ↔ 15.5: aosif / fdk-energy / keypower / powerzoo / yingtai-jiangsu: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSP550S3-E", engine: "2506D-E15TAG2", keys: ["compr","disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1513] tờ compr 16:1 ↔ 17: mpmc-powertech / pauway-tianjin; disp 15 ↔ 15.2: hanyang-weifang / kangwo-guangdong / mpmc-powertech / pauway-tianjin / tecnogen: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSP110S3-E", engine: "1104D-E44TAG2", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1553] tờ compr 18.23:1 ↔ 16.7: pauway-tianjin: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSP170S3-E", engine: "1106D-E70TAG3", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1555] tờ compr 18.2:1 ↔ 16.8: pauway-tianjin: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSP200S3-E", engine: "1106D-E70TAG4", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1556] tờ compr 16:1 ↔ 16.8: mpmc-powertech / pauway-tianjin: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSDS250S3-6", engine: "P086TI", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1572] tờ compr 17.3:1 ↔ 16.4: aosif / depco-power / mpmc-powertech / powerzoo: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSV375S3-6E", engine: "TAD843GE", keys: ["compr","disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1611] tờ compr 18.1:1 ↔ 17.5: kaihua-genset; disp 12.78L ↔ 7.7: kaihua-genset / tecnogen / tellhow-power: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSC850S3-6", engine: "KTA38-G", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1614] tờ compr 14.5:1 ↔ 15.5: depco-power; 9.5: huayuan-weifang: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSIC2500S3-6", engine: "QSK60-G7", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1623] tờ compr 16.2:1 ↔ 14.5: fdk-energy / powerzoo: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSSC350S3", engine: "6ETAA10.4-G22", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1458] tờ disp 10.4L ↔ 8.8: depco-power: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSSC350S3-6", engine: "6ETAA10.4-G21", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1461] tờ disp 10.8L ↔ 8.8: depco-power: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSM1020S3-6", engine: "12V2000G85", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1490] tờ disp 23.8 ↔ 23.9: jianghao-genset / kaihua-genset / voltgent: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSIM650S3", engine: "12V1600G10F", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1530] tờ disp 17.5 ↔ 21.0: aoke-yangzhou / frs-shenyang / green-power-generators / haifeng-taizhou / jinjia-power / taihai-taizhou / zhengchi-power: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSM900S3-6", engine: "12V2000G45", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1537] tờ disp 23.8 ↔ 23.9: jianghao-genset / mpmc-powertech: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSY18S", engine: "YND490D", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1593] tờ disp 2.54 ↔ 2.4: bobig-power / waeta-fujian / wintpower: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSY23S3", engine: "YND490D", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1600] tờ disp 2.54 ↔ 2.4: bobig-power / waeta-fujian / wintpower: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+  ];
+  SHEET_FORMATS.push({ supplierId: "lees-power", format: "leesLS", parts: true, title: /^Datasheet: LS[A-Z]*\d+[A-Z0-9]*(-[0-9A-Z]+)?$/, drop: LEES_DROP });
   SHEET_PICK.leesLS = (lines) => {
     const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
     const c = (i) => (L[i] && L[i].startsWith("|") ? cellsOf(L[i]) : []);
