@@ -7,3 +7,4 @@
 - PR 3 (voltgent Industrial Range + ô nạp khí cắt): CHƯA LÀM → phiên mới, bàn giao `nghiem-thu/pdf-cau-8-ban-giao.md`.
 - Câu chờ Khoa: đuôi MTU "…F" / "…S" (8 tờ kaihua) để cấu hình riêng; tên in cắt "PWY2500TF-6"; 4 tờ hai bản cùng model + động cơ không nạp.
 - Bị chặn: không.
+- 2026-12-13 05:20 UTC (theo tin điều phối 04:51): ĐÃ gộp main mới (#1581 landtop) — #1565 đầu 603a7d51, #1582 đầu 2c6e1b68; verify 0, test suppliers + web 3.324 / 0 lỗi, tab-to-may-so 0 lệch. PHẦN RIÊNG Y HỆT BẢN SOÁT: so diff (main ↔ nhánh) với diff đã soát (3fa6e855 ↔ 755ce67e) theo từng tệp: 167 / 167 tệp giống, khác chỉ 2 dòng NAMING đổi chỗ trong sheet-datasheets.mjs (cùng nội dung) và quality-baseline.json (sinh lại sau gộp). Dữ liệu / luật không đổi; hệ quả duy nhất trên NCC khác: landtop 11 bản ghi đầu phát không còn gộp giữa hai tờ (luật sheetParts đã soát). Không đẩy thêm, không merge.
