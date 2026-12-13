@@ -1,14 +1,14 @@
 # PDF câu 8 — hạ tầng chung tờ PDF một tổ máy (Khoa quyết 13/12/2026)
 
 **Tóm tắt (30 dòng đầu cố định)**
-- PR 1 XONG (nháp, không merge): #1565 `pdf-cau-8/chung` 0109f584 — đặt trên #1552, đã gộp #1544 + #1546 (xung đột gỡ như soat-1552 K3). Ba PR kia vào main thì gộp main.
+- PR 1 (nháp, không merge): #1565 `pdf-cau-8/chung` đầu 28bfb829 (sửa soát N1 ở 92c289c1; đã gộp main gồm #1544, #1546, #1583). #1582 đầu a9dc995b.
 - Hạ tầng chung (mọi NCC PDF sau dùng): `sheetTake` (sheet-datasheets.mjs), `sheetConfigs` + `cfgRow` (catalog.js), `configsOf` có cfgRow (to-may.js + spec-standard.mjs), `sheetParts` chặn `mergeRepeats` gộp hai tờ.
 - (a) model chưa có trên web: nạp pauway 2 / voltgent 1 / kaihua 34 (2 tờ HC-500GF2 KTA19-G3 hai bản cùng model + động cơ: không nạp).
 - (b) động cơ khác web → cấu hình riêng `<model>@<động cơ>`: pauway 19 / voltgent 15 / kaihua 68. Loại trước: mã tờ là mã web VIẾT CẮT mà chính tờ ghi đủ ở chỗ khác — pauway 2 ("D31", "D30"), voltgent 14 (R24/R38 "…A0", "CURSOR13TE2A."); kaihua 2 tờ HC-550GF2 KTA19-G4 hai bản: không nạp. Brief 21/29/70 = 19+2 / 15+14 / 68+2 ✓.
 - (c) pauway "基本功率" để trống, không là prime: test trên 106 tờ 柴油发电机组 (không prime, không giữ dòng, không nhãn).
 - (d) kaihua 14 dòng web hai mã: 14 tờ vào đúng cấu hình của dòng web (n119), model không tách.
 - Lỗi trộn tìm ra khi đo và đã sửa: `mergeRepeats` gộp đầu phát của hai tờ cùng tên tổ máy hai động cơ (KH-250GF / KH-220GF: chung dòng đầu "Model: …kVA KH-…" + chung đầu phát) → số của hai cấu hình lẫn (vd tank 614, fuel 76.74 của tờ QSM11-G1 vào tờ NTA855-G1). Sau sửa: bản ghi tờ không gộp tờ khác.
-- Hệ quả ngoài brief: pauway 11 model web ghi "403D-15G L" (khoá 403D15GL ≠ tờ 403D15G) ở #1544 tách đôi thành 2 cấu hình giả → nay 1 cấu hình (tờ vào cấu hình của dòng web).
+- SỬA theo soát #1565 N1 (13/12/2026): bản đầu gộp 11 model pauway "403D-15G" (tờ) với "403D-15G L" (web) thành một cấu hình — sai luật "không gộp mã gần giống". Nay `cfgRow` chỉ khi dòng web có MÃ khác (có số, ≥ 5 ký tự); 11 model giữ hai cấu hình y như main (bản chuẩn so từng model = main), test khoá. Đo lại (đầu aaa5d57f ↔ sửa): spec-diff 0 khác, tab-to-may-so 0 lệch, test 3.288 / 0 lỗi, top 30 0 / 1.126 lượt đổi. Rà mọi cặp mã tờ là đầu / đuôi mã web (hoặc ngược lại) ở 3 NCC: 29 cặp (`.tsv` phần "cap-dau-duoi") — 11 pauway "… L" (nay cấu hình riêng), 9 kaihua (d) đuôi của ô hai mã Weichai + Baudouin (gắn cấu hình dòng web, đúng 8d), 8 MTU đuôi F / S + KH-250GF NTA855-G1 (cấu hình riêng), voltgent VYM22-6 4TNV88-GGE (web có dòng cùng mã đúng, không trộn).
 - So chữ tờ (153 tờ mới, không lấy mẫu): 9.069 / 9.069 dòng rows nguyên văn trong `sources/<id>/<n>.md`; 8.427 / 8.427 giá trị bản ghi có trong chữ đúng tờ (167 giá trị số + đơn vị ô / dòng kế). 0 thiếu.
 - spec-diff (cây gộp ba PR ↔ nhánh): 0 khác, 0 mất, 290 bản ghi thêm / 153 bảng; đảo vai 0 → 0; chuẩn hoá 0 đổi. Bản ghi tờ đợt 1: 0 đổi.
 - Bản chuẩn: doc NCC khác 0 đổi. Tổ máy: 69 / 69 model bị tách có cấu hình con không chứa tờ = đúng model cũ; 139 cấu hình chỉ chứa một tờ mới (0 nguồn khác); 14 cấu hình (d) = n119 + tờ. Bộ phận: 14 động cơ + 5 đầu phát mới, 114 doc đổi, giá trị cũ mất 0 (trừ 4 `made_in` "?" → GB / CN theo hãng tờ ghi).

@@ -3612,3 +3612,32 @@ top30	IB2600552343#0	ra: động cơ có tờ mới		275 → 275			stone-power|K
 top30	IB2600552343#0	ra: đầu phát có tờ mới		274 → 274			kaihua-genset|6M21G500/5|S4L1DG41||HCBD500|500|450|6M21G500/5|S4L1DG41||4630*1660*2250|DOWNLOAD	
 top30	IB2600552343#0	vào: dòng của tờ mới		 → 287			kaihua-genset|QSNTG3|S4L1DF41||MODEL:HC320GF|400V|1500RPM|50HZ	
 top30	IB2600552343#0	vào: vào lại (điểm giữ nguyên, dòng khác ra)		274 → 274			jet-power|2506CE15TAG1|HCI544C||P500|500|400|450|360|2506CE15TAG1|6L|137X171MM|152|99|HCI544C|3500*1550*1900|3465|4600*1600*2200|5045	
+cap-dau-duoi	pauway-tianjin	tờ là ĐẦU mã web | tờ không in mã web | cấu hình riêng	n1192	PWP14	403D-15G	PWP14@403D15G	web: 403D-15G L	
+cap-dau-duoi	pauway-tianjin	tờ là ĐẦU mã web | tờ không in mã web | cấu hình riêng	n1194	PWP22	404D-22G	PWP22@404D22G	web: 404D-22G L	
+cap-dau-duoi	pauway-tianjin	tờ là ĐẦU mã web | tờ không in mã web | cấu hình riêng	n1219	PWP338	1706A-E93TAG1	PWP338@1706AE93TAG1	web: 1706A-E93TAG1 L	
+cap-dau-duoi	pauway-tianjin	tờ là ĐẦU mã web | tờ không in mã web | cấu hình riêng	n1223	PWP385	2206C-E13TAG2	PWP385@2206CE13TAG2	web: 2206C-E13TAG2 L	
+cap-dau-duoi	pauway-tianjin	tờ là ĐẦU mã web | tờ không in mã web | cấu hình riêng	n1224	PWP440	2206C-E13TAG3	PWP440@2206CE13TAG3	web: 2206C-E13TAG3 L	
+cap-dau-duoi	pauway-tianjin	tờ là ĐẦU mã web | tờ không in mã web | cấu hình riêng	n1225	PWP440A	2206D-E13TAG3	PWP440A@2206DE13TAG3	web: 2206D-E13TAG3 L	
+cap-dau-duoi	pauway-tianjin	tờ là ĐẦU mã web | tờ không in mã web | cấu hình riêng	n1227	PWP501	2506C-E15TAG1	PWP501@2506CE15TAG1	web: 2506C-E15TAG1 L	
+cap-dau-duoi	pauway-tianjin	tờ là ĐẦU mã web | tờ không in mã web | cấu hình riêng	n1228	PWP550	2506C-E15TAG2	PWP550@2506CE15TAG2	web: 2506C-E15TAG2 L	
+cap-dau-duoi	pauway-tianjin	tờ là ĐẦU mã web | tờ không in mã web | cấu hình riêng	n1229	PWP550A	2506D-E15TAG2	PWP550A@2506DE15TAG2	web: 2506D-E15TAG2 L	
+cap-dau-duoi	pauway-tianjin	tờ là ĐẦU mã web | tờ không in mã web | cấu hình riêng	n1231	PWP650	2806C-E18TAG1A	PWP650@2806CE18TAG1A	web: 2806C-E18TAG1A L	
+cap-dau-duoi	pauway-tianjin	tờ là ĐẦU mã web | tờ không in mã web | cấu hình riêng	n1233	PWP715	2806A-E18TAG2	PWP715@2806AE18TAG2	web: 2806A-E18TAG2 L	
+cap-dau-duoi	voltgent	tờ là ĐẦU mã web | tờ không in mã web | CẤU HÌNH CÓ NGUỒN KHÁC	n1513	VYM22-6	4TNV88-GGE	VYM226@4TNV88GGE	web: 4TNV88-GGECC	
+cap-dau-duoi	kaihua-genset	tờ là ĐẦU mã web | tờ không in mã web | cấu hình riêng	n1170	KH-250GF	NTA855-G1	KH250GF@NTA855G1	web: NTA855-G1A	
+cap-dau-duoi	kaihua-genset	tờ là ĐUÔI mã web | tờ không in mã web | CẤU HÌNH CÓ NGUỒN KHÁC	n1174	HC-BD350	6M16G350/5	HCBD350	web: WP10D320E200 6M16G350/5	
+cap-dau-duoi	kaihua-genset	tờ là ĐUÔI mã web | tờ không in mã web | CẤU HÌNH CÓ NGUỒN KHÁC	n1188	HC-BD200-60	6M11G160/6	HCBD20060	web: WP6D180E201 6M11G160/6	
+cap-dau-duoi	kaihua-genset	tờ là ĐUÔI mã web | tờ không in mã web | CẤU HÌNH CÓ NGUỒN KHÁC	n1189	HC-BD250-60	6M16G200/6	HCBD25060	web: WP10D238E201 6M16G200/6	
+cap-dau-duoi	kaihua-genset	tờ là ĐUÔI mã web | tờ không in mã web | CẤU HÌNH CÓ NGUỒN KHÁC	n1190	HC-BD275-60	6M16G220/6	HCBD27560	web: WP10D264E201 6M16G220/6	
+cap-dau-duoi	kaihua-genset	tờ là ĐUÔI mã web | tờ không in mã web | CẤU HÌNH CÓ NGUỒN KHÁC	n1191	HC-BD315-60	6M16G250/6	HCBD31560	web: WP10D288E201 6M16G250/6	
+cap-dau-duoi	kaihua-genset	tờ là ĐUÔI mã web | tờ không in mã web | CẤU HÌNH CÓ NGUỒN KHÁC	n1192	HC-BD385-60	6M16G308/6	HCBD38560	web: WP13D360E201 6M16G308/6	
+cap-dau-duoi	kaihua-genset	tờ là ĐUÔI mã web | tờ không in mã web | CẤU HÌNH CÓ NGUỒN KHÁC	n1193	HC-BD415-60	6M21G330/6	HCBD41560	web: WP13D385E201 6M21G330/6	
+cap-dau-duoi	kaihua-genset	tờ là ĐUÔI mã web | tờ không in mã web | CẤU HÌNH CÓ NGUỒN KHÁC	n1194	HC-BD550-60	6M21G460/6	HCBD55060	web: WP13D510E311 6M21G460/6	
+cap-dau-duoi	kaihua-genset	web là ĐẦU mã tờ | tờ không in mã web | cấu hình riêng	n1262	HC-1640GF	16V4000G23F	HC1640GF@16V4000G23F	web: 16V4000G23	
+cap-dau-duoi	kaihua-genset	web là ĐẦU mã tờ | tờ không in mã web | cấu hình riêng	n1263	HC-1880GF	16V4000G63F	HC1880GF@16V4000G63F	web: 16V4000G63	
+cap-dau-duoi	kaihua-genset	web là ĐẦU mã tờ | tờ không in mã web | cấu hình riêng	n1264	HC-1700GF2-G43	12V4000G43S	HC1700GF2G43@12V4000G43S	web: 12V4000G43	
+cap-dau-duoi	kaihua-genset	web là ĐẦU mã tờ | tờ không in mã web | cấu hình riêng	n1265	HC-1800GF2-G43	12V4000G43S	HC1800GF2G43@12V4000G43S	web: 12V4000G43	
+cap-dau-duoi	kaihua-genset	web là ĐẦU mã tờ | tờ không in mã web | cấu hình riêng	n1266	HC-2000GF2-G83	12V4000G83S	HC2000GF2G83@12V4000G83S	web: 12V4000G83	
+cap-dau-duoi	kaihua-genset	web là ĐẦU mã tờ | tờ không in mã web | cấu hình riêng	n1267	HC-2250GF2-G43	16V4000G43S	HC2250GF2G43@16V4000G43S	web: 16V4000G43	
+cap-dau-duoi	kaihua-genset	web là ĐẦU mã tờ | tờ không in mã web | cấu hình riêng	n1268	HC-2750GF2-G43	20V4000G43S	HC2750GF2G43@20V4000G43S	web: 20V4000G43	
+cap-dau-duoi	kaihua-genset	web là ĐẦU mã tờ | tờ không in mã web | cấu hình riêng	n1269	HC-3000GF2-G83	20V4000G83S	HC3000GF2G83@20V4000G83S	web: 20V4000G83	
