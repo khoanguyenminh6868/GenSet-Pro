@@ -16,6 +16,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { pdfText, datasheetLinks } from "./crawl-datasheets.mjs";
 
@@ -72,6 +73,9 @@ NAMING["sanq-power"] = (file) => ({ group: file, variant: "", byText: true,
 NAMING["landtop-fuzhou"] = (file) => { const b = byFile(file); return { ...b, fits: (g) => b.fits(g) || (/^[A-Za-z0-9]{10}\.pdf$/.test(file) && !/^LTP/i.test(file)) }; };
 NAMING["voltgent"] = byFile;
 NAMING["pauway-tianjin"] = byFile;
+// PDF đợt 1a (đọc lại longkai-power): "LG55SC-aidlo….pdf", "LG1000C+2-aidlr….pdf", "LG120CQSB无参数资料.xls2-….pdf",
+// "LG100WP-60HZ-….pdf" begin with the set the sheet prints.
+NAMING["longkai-power"] = byFile;
 // powerzoo (PDF đợt 1b tiếp): "B100P5+(4M10G110+5)-aidljBpiKirloSRklrkrioikn.pdf", "C40P5-4BT3.9-G1-aidpo….pdf",
 // "YC150P5（YC6B205L-D20）50Hz-aidll….pdf": the name begins with the set the sheet prints (byFile), and the engine the name
 // writes after it must be the one the sheet prints (as agg's sheets of another set's template: "Y9P5（3TNV76-GGE）" printing
@@ -168,7 +172,13 @@ function webFit(sets, o) {
 
 export async function sheetText(url, cacheDir) {
   const file = decodeURIComponent(new URL(url).pathname.split("/").pop());
-  const cached = cacheDir && path.join(cacheDir, file.replace(/\.pdf$/i, "") + ".txt");
+  // PDF đợt 1a: the download branch names a text "<file>__<first 8 hex of sha1(URL)>.txt" (two links of one file name are two
+  // sheets: fdk-energy 2021 ↔ 2026 uploads, westinpower one name per voltage, longkai one file on two CDN hosts); that name
+  // first, then "<file>.txt".
+  const base = cacheDir && path.join(cacheDir, file.replace(/\.pdf$/i, ""));
+  const byUrl = base && `${base}__${createHash("sha1").update(url).digest("hex").slice(0, 8)}.txt`;
+  if (byUrl && fs.existsSync(byUrl)) return { url, text: fs.readFileSync(byUrl, "utf8") };
+  const cached = base && base + ".txt";
   if (cached && fs.existsSync(cached)) return { url, text: fs.readFileSync(cached, "utf8") };
   const r = await fetch(url, { headers: { "User-Agent": UA }, redirect: "follow", signal: AbortSignal.timeout(60000) });
   if (!r.ok) throw new Error("HTTP " + r.status);
@@ -225,12 +235,18 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   // byText: read every sheet first, then keep a sheet only when it is the ONE sheet of its set + engine that fits the web
   // (kaihua names many engine options with one set name, "HC-150GF" with 1106A-70TG1 and TAD732GE: one sheet each).
   if (fmt.parts) {
-    const sets = webSets(id, (t) => !keepOld(t) || reading.has(t.url));
+    // (cn/ tables carry no url: an old sheet table replaced now is known by its n, PDF đợt 1a fdk-energy / longkai "Datasheet: Download")
+    const sets = webSets(id, (t) => !keepOld(t) || reading.has(t.url) || oldSheets.has(t.n));
     const cand = new Map();
-    log.notOnWeb = []; log.webDiff = []; log.ambiguous = []; log.reread = [];
+    log.notOnWeb = []; log.webDiff = []; log.ambiguous = []; log.reread = []; log.sameFile = [];
+    // Two links of the SAME file (longkai: one PDF on two CDN hosts, n1062 / n1064 LG84C) are one sheet: the first link read keeps it,
+    // the other is not a second candidate of the set (two candidates of one set + engine would keep neither).
+    const textOf = new Map();
     for (const [, ls] of groups) for (const l of ls) {
       let d; try { d = await sheetText(l.url, opt("--text-cache")); } catch (e) { log.failed.push(`${l.url}\t${e.message}`); continue; }
       log.read++;
+      if (textOf.has(d.text)) { log.sameFile.push(`${l.url}\t${textOf.get(d.text)}`); continue; }
+      textOf.set(d.text, l.url);
       const o = C.sheetPick(id, d.text.split("\n"));
       if (!o || !o.genset || !o.engine || o.rows.length < 3) { log.noSheet.push(l.url); continue; }
       if (!l.fits(o.genset, o.engine, o)) { log.wrongName.push(`${l.url}\t${o.genset}`); continue; }
