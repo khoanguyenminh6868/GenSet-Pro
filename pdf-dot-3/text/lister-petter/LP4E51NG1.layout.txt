@@ -1,0 +1,127 @@
+Natural Gas Engines
+
+LP4E51NG1 Natural Gas
+Engine
+
+PRIME  90kW @1500 RPM
+
+PRIME  90kW @1800 RPM
+
+ENGINE BASIC DATA                           Remark: Photos are for reference only, please
+      Type                                  refer to the actual product
+      Bore / Stroke (mm)
+      Piston displacement (L)                     4-stroke-cycle, in-line, 4 cylinders
+      Compression Ratio                                           110 / 135
+      Aspiration                                                      5.1
+      Rated speed (rpm)                                             10.5 : 1
+      Direction of rotation (flywheel end)
+      Flywheel housing                                 Turbocharged intercooled
+      Flywheel diameter                                          1500/1800
+      Number of flywheel teeth                                       CCW
+      Ignition system                                                SAE3
+      Ignition order                                                 11.5”
+      Governor type                                                   130
+
+WEIGHTS AND DIMENSIONS                                         Digital ignition
+      Net weight (kg)                                              1-3-4-2
+      Length X Width X Height (mm)                                    ECU
+
+                                                                      500
+                                                             1300×800×1150
+
+                                                                             1
+                                                                                                              2
+
+ENGINE PERFORMANCE DATA                                          100     75                            50
+         Load (%)                                               240.0   181.0                         121.6
+         Input gas energy (kW)                                          67.5
+         Engine power (kW)                                       90                                    45
+         Brake mean effective pressure (bar)                     13      9.8                           6.5
+         Gas consumption (m³/h)                                 26.2    19.7                          13.3
+         Air to fuel ratio                                      12 : 1  12 : 1                        11 : 1
+         Heat rejection to jacket water (kW)                    38.4    30.0                          20.7
+         Heat rejection to aftercooler (kW)                     18.0    13.6                           9.1
+         Heat rejection to exhaust (kW)                         78.0    57.7                          37.7
+         Heat rejection to atmosphere (kW)                      15.6    12.1                           9.1
+
+EFFICIENCY                                                      37.5    37.3                          37
+         Mechanical efficiency (%)
+         Thermal efficiency (%)                                 48.5    48.5                          48
+         Total efficiency (%)
+                                                                86      85.8                          85
+ENGINE EMISSIONS DATA
+         NOx @(5% oxygen content, 100% load)                            <500 mg/Nm³
+         CO @(5% oxygen content, 100% load)                             <650 mg/Nm³
+
+GASEOUS FUEL SYSTEM                                                               Natural gas
+         Gaseous fuel type                                              Pipeline quality natural gas
+         Acceptable gas fuel
+         Combustion system type                                                    Standard
+         Minimum fuel supply pressure (kPa)                                           ≥20
+         Maximum fuel supply pressure (kPa)                                           <80
+         Maximum fuel pressure variation                                             +/-3%
+         Maximum fuel temperature (℃)                                                 ≤40
+         Minimum Gas methane number (MN)                                               80
+         Minimum low heat value (LHV, MJ/m³)                                           33
+
+INTAKE AND EXHAUST SYSTEM                                               392
+         Combustion air inlet flow rate (m³/h)                           6.5
+         Maximum allowable intake air restriction (kPa)                 129
+         Intake manifold pressure (kPa)                                 941
+         Exhaust gas flow rate (m³/h)                                   680
+         Exhaust stack temperature (°C)                                 10±1
+         Exhaust system backpressure (maximum allowable) (kPa)
+LUBRICATION SYSTEM                                                                                                        3
+      Oil pressure @ low idle (kPa)
+      Oil pressure @ rated speed (kPa)                                                   100~250
+      Maximum allowable oil temperature (℃)                                              250~450
+      Lube oil consumption (g/kW·h)
+      Total system capacity (including filter) (L)                                           120
+                                                                                            ≤0.6
+COOLING SYSTEM
+      Engine coolant capacity (L)                                                            14
+      Radiator coolant capacity (L)
+      Total coolant capacity (L)                                                              6
+                                                                                             13
+ENGINE NOISE DATA - @ 100% LOAD                                                              19
+      Noise level @ 1 m
+                                                                                        ≤96 dB (A)
+
+*Note: Due to the difference in gas composition, the above data is for reference only.
+
+Technical parameters:    Based on ISO-3046          1000 mbar or 100 m above sea level
+Applicable standards:    Air pressure:              25°C or 298 K
+Standard conditions:     Air temperature:           30%
+                         Relative humidity:
+Engine output derating:
+                         for plants installed at > 500 m above sea level and/or intake temperature >
+Gas quality:
+                         30°C, the reduction of engine power is determined for each project.
+
+                         according to TA
+
+                         Gas flow                   mbar
+                         pressure:
+
+Ratings Definitions
+Standby
+Output available with varying load for the duration of the interruption of the normal source power. Average power
+output is 70% of the standby rated kWe. Typical operation is 200 hours per year, with maximum expected usage of 500
+hours per year.
+Prime
+Output available with varying load for an unlimited time. Average power output is 70% of the prime rated kWe. Typical
+peak demand is 100% of prime rated kWe with 10% overload capability for emergency use for a maximum of 1 hour in 12.
+Overload operation cannot exceed 25 hours per year.
+Continuous
+Output available with non-varying load for an unlimited time. Average power output is 70-100% of the continuous rated
+kWe. Typical peak demand is 100% of continuous rated kWe for 100% of the operating hours.
+
+Head Office                                         Distributor Address
+Lister Petter Engine Company Limited
+
+Rutland House, Minerva Business Park,                                                   enquiry@listerpetter.com
+Lynch Wood, Peterborough, PE2 6PZ.                                                        www.listerpetter.com
+
+                                                    Lister Petter Engine Company have made efforts to ensure that the information in this data sheet is accurate but reserve the right to
+                                                    amend specifications and information without notice and without obligation or liability.
+

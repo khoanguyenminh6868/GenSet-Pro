@@ -1,0 +1,280 @@
+| LPW engines TDS | 2
+| VARIABLE SPEED | |
+| POWER | OUTPUTS
+| TO | ISO3046
+RATING DEFINITIONS
+| Model | Speed,
+| Power | Gross
+| Net | TO ISO 3046
+| r/min | kWm
+| bhp | kWm
+bhp
+| Continuous | 6.8 | 9.1 | 6.65 | 8.91
+ISO Standard Conditions
+| 1500 | Fuel stop | 7.5 | 10.0 | 7.35 | 9.85 | Barometric pressure 100 kPa
+Relative humidity 30%
+| 1800 | Continuous | 8.5 | 11.4 | 8.27 | 11.09
+Ambient air temperature at the inlet
+| Fuel stop | 9.4 | 12.6 | 9.17 | 12.29 | manifold 25°C
+| LPW2 | 2000
+| Continuous | 9.6 | 12.9 | 9.30 | 12.47
+Fixed Speed: Continuous Power (ICN)
+| Fuel stop | 10.6 | 14.2 | 10.30 | 13.81
+The power in kW which the engine is
+| Continuous | 11.8 | 15.8 | 11.20 | 15.01
+capable of delivering continuously at
+| 2500 | Fuel stop | 13.0 | 17.4 | 12.40 | 16.62
+the stated crankshaft speed, under ISO
+3046 standard conditions, measured at
+| Continuous | 13.4 | 18.0 | 12.20 | 16.36
+the flywheel without power-absorbing
+| 3000 | Fuel stop | 14.7 | 19.7 | 13.50 | 18.10
+accessories, provided that the engine
+is overhauled and maintained in good
+| Model | Speed,
+| Power | Gross
+| Net | operating condition and that fuel to BS EN
+| r/min | kWm
+| bhp | kWm
+| bhp | 590 Class A1 or A2, and lubricating oils to
+| Continuous | 10.3 | 13.8 | 10.15 | 13.61
+the correct performance specification and
+| 1500 | viscosity classification as recommended by
+| Fuel stop | 11.8 | 15.8 | 11.65 | 15.62
+Lister Petter Limited are used.
+| 1800 | Continuous | 12.8 | 17.2 | 12.57 | 16.85
+Fixed Speed (Fuel Stop):
+| Fuel stop | 14.1 | 18.9 | 13.87 | 18.59
+Overload Power (ICXN)
+| LPW3 | 2000
+| Continuous | 14.5 | 19.4 | 14.20 | 19.04
+The maximum power in kW which the engine
+| Fuel stop | 15.9 | 21.3 | 15.60 | 20.91
+is capable of delivering intermittently at the
+| Continuous | 17.7 | 23.7 | 17.10 | 22.93
+stated crankshaft speed for a period not
+| 2500 | exceeding one hour in any period of twelve
+| Fuel stop | 19.5 | 26.1 | 18.90 | 25.34
+hours of continuous running, immediately
+| Continuous | 20.1 | 27.0 | 18.90 | 25.34
+after working at the continuous power,
+| 3000 | under ISO 3046 standard conditions and
+| Fuel stop | 22.1 | 29.6 | 20.90 | 28.02
+with the provisions specified for continuous
+| Speed, | Gross
+| Net | power in item (1) above, but with the fuel
+| Model | r/min
+| Power | kWm
+| bhp | kWm
+| bhp | limited so that the fuel stop power cannot
+be exceeded.
+| 1500 | Continuous | 13.6 | 18.2 | 13.45 | 18.03
+| Fuel stop | 15.0 | 20.1 | 14.85 | 19.91
+Variable Speed (Fuel Stop):
+Continuous Power (IFN)
+| 1800 | Continuous | 17.0 | 22.7 | 16.77 | 22.48
+The maximum power in kW which the
+| Fuel stop | 18.7 | 25.1 | 18.47 | 24.76
+engine is capable of delivering continuously
+| Continuous | 19.3 | 25.9 | 19.00 | 25.47
+at the stated crankshaft speed, under ISO
+| LPW4 | 2000 | 3046 standard conditions, and with the
+| Fuel stop | 21.2 | 28.4 | 20.90 | 28.02 | provisions specifi ed in item (1) above, but
+| Continuous | 23.6 | 31.6 | 23.00 | 30.84
+with the fuel limited so that the fuel stop
+| 2500 | Fuel stop | 26.0 | 34.8 | 25.40 | 34.06
+power cannot be exceeded.
+| Continuous | 26.8 | 35.9 | 25.60 | 34.33
+Variable Speed (Fuel Stop):
+| 3000 | Fuel stop | 29.5 | 39.5 | 28.30 | 37.95
+Overload Power (IOFN)
+| Speed, | Gross
+| Net | The maximum power in kW which the engine
+| Model | r/min
+| Power | is capable of delivering intermittently at the
+| kWm | bhp
+| kWm | bhp
+stated crankshaft speed for a period not
+| Continuous | 18.9 | 25.3 | 18.75 | 25.14
+exceeding one hour in any period of twelve
+| 1500 | Fuel stop | 20.9 | 28.1 | 20.75 | 27.82
+hours of continuous running, immediately
+after working at the continuous power,
+| Continuous | 24.2 | 32.4 | 23.97 | 32.14 | under ISO 3046 standard conditions and
+| 1800 | Fuel stop | 26.9 | 36.0 | 26.67 | 35.76
+with the provisions specified for continuous
+power in item (3) above, but with the fuel
+| LPWT4 | 2000
+| Continuous | 26.3 | 35.2 | 26.00 | 34.86
+limited so that the fuel stop power cannot
+| Fuel stop | 29.2 | 39.1 | 28.90 | 38.75
+be exceeded.
+| 2500 | Continuous | 31.0 | 41.5 | 30.40 | 40.76
+Derating
+| Fuel stop | 34.4 | 46.4 | 33.80 | 45.32
+For non-standard site conditions, reference
+| Continuous | 33.7 | 45.2 | 32.50 | 43.58
+should be made to relevant BS, ISO & DIN
+| 3000 | Fuel stop | 37.5 | 50.3 | 36.30 | 48.68
+standards.
+| LPW engines TDS | 3
+| FIXED SPEED | POWER OUTPUTS TO | ISO3046
+Notes:
+| Speed, | Gross
+| Net | 1. Power ratings measured at the flywheel and fuel
+| Model | r/min
+| Power | consumptions apply to a fully run-in, non derated
+| kWm | bhp
+| kWm | bhp
+engine without a radiator and fan fitted, and
+| Continuous | 7.5 | 10.1 | 7.16 | 9.60
+without power absorbing accessories or transmission
+| 1500 | Fuel stop | 8.2 | 11.0 | 7.86 | 10.54
+equipment.
+| Continuous | 9.3 | 12.5 | 8.68 | 11.64 | 2. The overload capability applies to a fully run-in
+| 1800 | engine. This is normally attained after a running period
+| LPW2 | Fuel stop | 10.2 | 13.7 | 9.58 | 12.84 | of about 50 hours.
+| Continuous | 13.4 | 18.0 | 12.20 | 16.36 | 3. Excluding radiator.
+| 3000 | Fuel stop | 14.7 | 19.7 | 13.50 | 18.10
+| 3600 | Continuous | 12.7 | 17.0 | 10.60 | 14.20
+| Fuel stop | 14.0 | 18.8 | 11.90 | 15.95
+| Model | Speed,
+| Power | Gross
+Net
+| r/min | kWm
+| bhp | kWm
+bhp
+| 1500 | Continuous | 11.3 | 15.2 | 10.96 | 14.69
+| Fuel stop | 12.4 | 16.6 | 12.06 | 16.17
+| 1800 | Continuous | 13.9 | 18.6 | 13.58 | 18.21
+| LPW3 | Fuel stop | 15.3 | 20.5 | 14.68 | 19.68
+| 3000 | Continuous | 20.1 | 26.9 | 18.90 | 25.34
+| Fuel stop | 22.1 | 29.6 | 20.90 | 28.02
+| 3600 | Continuous | 19.1 | 25.6 | 17.00 | 22.80
+| Fuel stop | 21.0 | 28.1 | 18.90 | 25.34
+| Model | Speed,
+| Power | Gross
+Net
+| r/min | kWm
+| bhp | kWm
+bhp
+| 1500 | Continuous | 15.0 | 20.1 | 14.66 | 19.66
+| Fuel stop | 16.5 | 22.1 | 16.16 | 21.67
+| 1800 | Continuous | 18.6 | 24.9 | 17.98 | 24.11
+| LPW4 | Fuel stop | 20.3 | 27.2 | 19.68 | 26.39
+| 3000 | Continuous | 26.8 | 35.9 | 25.60 | 34.33
+| Fuel stop | 29.5 | 39.5 | 28.30 | 37.95
+| 3600 | Continuous | 25.4 | 34.1 | 23.35 | 31.31
+| Fuel stop | 28.0 | 37.5 | 25.90 | 34.73
+| Model | Speed,
+| Power | Gross
+Net
+| r/min | kWm
+| bhp | kWm
+bhp
+| 1500 | Continuous | 18.9 | 25.3 | 18.56 | 24.89
+| Fuel stop | 20.9 | 28.1 | 20.56 | 27.57
+| 1800 | Continuous | 24.2 | 32.4 | 23.58 | 31.60
+| LPWT4 | Fuel stop | 26.9 | 36.0 | 26.28 | 35.20
+| 3000 | Continuous | 33.7 | 45.2 | 32.50 | 44.00
+| Fuel stop | 37.5 | 50.3 | 36.30 | 48.60
+| 3600 | Continuous
+| N/A | N/A | N/A | N/A
+| Fuel stop | N/A | N/A | N/A | N/A
+Note:
+Engines operating at 3600rpm are offered for standby
+duty only. For further information and approval please
+contact Applications Department.
+| LPW engines TDS | 4
+| VARIABLE SPEED | | TORQUE
+| Model | Power | 1500 | 1800 | 2000 | 2500 | 3000
+| LPW2 | Nm | 47.7 | 49.4 | 50.6 | 49.7 | 46.8
+| lbf ft | 35.2 | 36.4 | 37.3 | 36.7 | 34.5
+| LPW3 | Nm | 71.9 | 74.9 | 75.9 | 74.5 | 70.4
+| Intermittent | lbf ft | 53.0 | 55.2 | 56.0 | 54.9 | 51.9
+| Fuel Stop | Nm | 95.5 | 99.2 | 101.9 | 99.3 | 93.9
+| LPW4 | lbf ft | 70.4 | 73.2 | 75.1 | 73.2 | 69.3
+| LPWT4 | Nm | 142.0 | 151.2 | 148.0 | 140.2 | 128.0
+| lbf ft | 104.7 | 111.5 | 109.1 | 103.4 | 94.4
+| TECHNICAL | DATA
+| Model | LPW2 | LPW3 | LPW4 | LPWT4
+| Type of fuel injection | Direct | Direct | Direct | Direct
+| Number of cylinders | 2 | 3 | 4 | 4
+| Aspiration | Natural | Natural | Natural
+Turbo-
+charged
+| Direction of rotation (flywheel end) | Anti | Anti | Anti | Anti
+| clockwise | clockwise | clockwise | clockwise
+| Nominal cylinder bore | mm | 86.0 | 86.0 | 86.0 | 86.0
+| in | 3.39 | 3.39 | 3.39 | 3.39
+| Stroke | mm | 80.0 | 80.0 | 80.0 | 80.0
+| in | 3.15 | 3.15 | 3.15 | 3.15
+| Total cylinder capacity | litre | 0.930 | 1.395 | 1.860 | 1.860
+| in 3 | 56.75 | 85.13 | 113.5 | 113.5
+| Compression ratio | 18.5:1 | 18.5:1 | 18.5:1 | 16.2:1
+| Firing order (number 1 cylinder | 1 - 2 | 1 - 2 - 3 | 1 - 3 - 4 - 2 | 1 - 3 - 4 - 2
+is at the gear end)
+| Minimum idling speed | Dependent
+on build
+| Minimum full load speed | r/min | 1500 | 1500 | 1500 | 1500
+| Number of flywheel ring gear teeth | 96 | 96 | 96 | 96
+| Gear end power take-off | kw | 12 | 12 | 12 | 12
+| (subject to Lister Petter | bhp | 16 | 16 | 16 | 16
+Power Systems approval)
+| - maximum inline | kw | 8.0 | 8.0 | 8.0 | 8.0
+| - maximum side load | bhp | 10.7 | 10.7 | 10.7 | 10.7
+using a drive belt
+| Maximum continuous | kgf | 180 | 180 | 180 | 180
+| crankshaft end thrust | lbf | 400 | 400 | 400 | 400
+| Maximum permissible | mbar | 25 | 25 | 25 | 25
+| intake restriction at full | in H2O | 10 | 10 | 10 | 10
+rated speed and load
+| Maximum permissible | mbar | 75 | 75 | 75 | 50
+| exhaust back pressure | in H2O | 30 | 30 | 30 | 20
+| Lubricating oil pressure at | bar | 2.0 | 2.0 | 2.0 | 2.0
+| 3000r/min and with the | lbf/in2 | 29 | 29 | 29 | 29
+oil at 110°C (230°F)
+| Lubricating oil pressure | bar | 1.0 | 1.0 | 1.0 | 1.0
+| at idle | lbf/in2 | 14.5 | 14.5 | 14.5 | 14.5
+| LPW engines TDS | 5
+| ENGINE EXHAUST SYSTEM | DETAIL
+| Parameter | Engine Model
+| LPW2 | LPW3 | LPW4 | LPWT4
+| Maximum allowed back pressure (kPa) | 7.5
+| Bosch smoke level at rated output | 5.5
+| Exhaust gas temperature, continuous (°C) | 520 | 520 | 520 | 480
+| Exhaust gas temperature, overload (°C) | 550 | 550 | 550 | 520
+| Exhaust pipe diameter - | 48
+recommended O/D
+ENGINE NOISE LEVELS
+| Parameter | Engine Model
+| LPW2 | LPW3 | LPW4 | LPWT4
+| Sound pressure level at 1m | ≤ 92.9 | ≤ 92.3 | ≤ 95.2 | ≤ 88.0
+ENGINE LUBRICATING OIL SYSTEM DETAIL
+| Parameter | Engine Model
+| LPW2 | LPW3 | LPW4 | LPWT4
+| Lubrication method | Pressure
+| Sump capacity (L) | 3.0 | 3.8 | 5.5
+| Total capacity (L) | 3.5 | 4.8 | 6.5
+| Oil filter type | Full flow paper element
+| Oil consumption (g/kW h) | ≤ 0.25
+| Lubrication oil temperature (°C) | 110 (max. 125)
+| Lubrication oil pressure at running | 100-450
+conditions (kPa)
+| Oil pump type | Gear type
+| Oil cooler type (where fitted) | Oil to water
+| Maximum operation angle (degrees) | Front/rear - 30; Fuel pump up/down - 30
+ENGINE COOLANT DETAIL
+| Parameter | Engine Model
+| LPW2 | LPW3 | LPW4 | LPWT4
+| Cooling method | Liquid cooled circulation
+by belt driven water pump
+| Cooling package operating | 88
+temperatures (°C)
+| Total system coolant capacity (L) | 5.6 | 7.0 | 7.5
+| Thermostat type | Wax capsule
+| Thermostat opens at... (°C) | 86
+| Thermostat fully open at…(°C) | 99
+| Minimum temperature to engine (°C) | 74
+| Maximum static pressure head at pump | 4
+(metres at 1500rpm)

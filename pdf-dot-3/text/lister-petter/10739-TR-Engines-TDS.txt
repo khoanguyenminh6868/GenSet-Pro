@@ -1,0 +1,131 @@
+| TR engines TDS | 2
+| POWER OUTPUTS TO ISO3046 | RATING DEFINITIONS
+| Engine Power | TO ISO 3046
+| Speed, | Power | TR1 | TR2
+| r/min | Gross
+| Net | Gross
+| Net | ISO Standard Conditions
+| kWm | bhp
+| kWm | bhp
+| kWm | bhp
+| kWm | bhp | Barometric pressure 100 kPa
+Relative humidity 30%
+| 1500 | Continuous | 5.5 | 7.4 | 5.5 | 7.4 | 11.0 | 14.8 | 11.0 | 14.8
+Ambient air temperature at the inlet
+| Fuel stop | 6.1 | 8.2 | 6.1 | 8.2 | 12.1 | 16.2 | 12.1 | 16.2 | manifold 25°C
+| 1800 | Continuous | 6.7 | 9.0 | 6.7 | 9.0 | 13.1 | 17.6 | 13.1 | 17.6
+Fixed Speed: Continuous Power (ICN)
+| Fuel stop | 7.4 | 9.9 | 7.4 | 9.9 | 14.4 | 19.3 | 14.4 | 19.3
+The power in kW which the engine is
+| Continuous | 7.3 | 9.8 | 7.3 | 9.8 | 14.5 | 19.4 | 14.5 | 19.4
+capable of delivering continuously at
+| 2000 | Fuel stop | 8.0 | 10.7 | 8.0 | 10.7 | 16.0 | 21.5 | 16.0 | 21.5
+the stated crankshaft speed, under ISO
+3046 standard conditions, measured at
+| Continuous | 8.6 | 11.5 | 8.6 | 11.5 | 17.3 | 23.2 | 17.3 | 23.2
+the flywheel without power-absorbing
+| 2500 | Fuel stop | 9.5 | 12.7 | 9.5 | 12.7 | 19.0 | 25.5 | 19.0 | 25.5
+accessories, provided that the engine
+is overhauled and maintained in good
+| TR3 | operating condition and that fuel to BS EN
+| Speed, | Power
+| Gross | Net | 590 Class A1 or A2, and lubricating oils to
+| r/min | the correct performance specification and
+| kWm | bhp
+| kWm | bhp
+viscosity classification as recommended by
+| 1500 | Continuous | 16.8 | 22.5 | 16.8 | 22.5
+Lister Petter Limited are used.
+| Fuel stop | 18.5 | 24.8 | 18.5 | 24.8
+Fixed Speed (Fuel Stop):
+| 1800 | Continuous | 20.2 | 27.1 | 20.2 | 27.1
+Overload Power (ICXN)
+| Fuel stop | 22.2 | 29.8 | 22.2 | 29.8
+The maximum power in kW which the engine
+| Continuous | 22.2 | 29.8 | 22.2 | 29.8
+is capable of delivering intermittently at the
+| 2000 | Fuel stop | 24.4 | 32.7 | 24.4 | 32.7
+stated crankshaft speed for a period not
+exceeding one hour in any period of twelve
+| Continuous | 25.9 | 34.7 | 25.9 | 34.7
+hours of continuous running, immediately
+| 2500 | Fuel stop | 28.5 | 38.2 | 28.5 | 38.2
+after working at the continuous power,
+under ISO 3046 standard conditions and
+with the provisions specified for continuous
+| VARIABLE | SPEED
+| | | TORQUE | power in item (1) above, but with the fuel
+limited so that the fuel stop power cannot
+| Variable | Speed
+| r/min | 1500 | 1800 | 2000 | 2500
+be exceeded.
+| TR1 | Nm | 38.8 | 39.2 | 38.2 | 36.3
+Variable Speed (Fuel Stop):
+| lbf ft | 28.6 | 28.9 | 28.2 | 26.8
+Continuous Power (IFN)
+| Nm | 77.0 | 76.4 | 76.4 | 72.6
+The maximum power in kW which the
+| TR2 | Fuel Stop
+| lbf ft | 56.8 | 56.3 | 56.3 | 53.5
+engine is capable of delivering continuously
+at the stated crankshaft speed, under ISO
+| TR3 | Nm | 117.8 | 117.8 | 116.5 | 108.9 | 3046 standard conditions, and with the
+| lbf ft | 86.9 | 86.9 | 85.9 | 80.3 | provisions specifi ed in item (1) above, but
+with the fuel limited so that the fuel stop
+power cannot be exceeded.
+Variable Speed (Fuel Stop):
+Overload Power (IOFN)
+The maximum power in kW which the engine
+is capable of delivering intermittently at the
+stated crankshaft speed for a period not
+exceeding one hour in any period of twelve
+hours of continuous running, immediately
+after working at the continuous power,
+under ISO 3046 standard conditions and
+with the provisions specified for continuous
+power in item (3) above, but with the fuel
+limited so that the fuel stop power cannot
+be exceeded.
+| * For fixed speed engines the powers at these speeds are the same. | Derating
+| Notes: | For non-standard site conditions, reference
+| 1. Power ratings (measured at the fl ywheel) and fuel consumptions, apply to a fully run-in, non-derated engine without | should be made to relevant BS, ISO & DIN
+| power absorbing accessories or transmission equipment. | standards.
+2. The overload capability applies to a fully run-in engine. This is normally attained after a running period of about 50 hours.
+| TR engines TDS | 3
+| TECHNICAL | DATA
+| TR1 | TR2 | TR3
+| Type of fuel injection | Direct | Direct | Direct
+| Number of cylinders | 1 | 2 | 3
+| Aspiration | Natural | Natural | Natural
+| Direction of rotation looking on flywheel end | Anti | Anti | Anti
+| clockwise | clockwise | clockwise
+| Nominal cylinder bore | mm | 98.42 | 98.42 | 98.42
+| in | 3.875 | 3.875 | 3.875
+| Stroke | mm | 101.6 | 101.6 | 101.6
+| in | 4.0 | 4.0 | 4.0
+| Total cylinder capacity | litre | 0.773 | 1.55 | 2.32
+| in 3 | 47.17 | 94.35 | 141.52
+| Compression ratio | 15.5:1 | 15.5:1 | 15.5:1
+| Minimum idling speed | r/min | 850 | 850 | 850
+| Number of flywheel ring | gear
+| teeth | 110 | 110 | 110
+| Crankshaft end thrust | kgf | 132 | 132 | 132
+| (maximum continuous) | lbf | 290 | 290 | 290
+| Crankcase vacuum (minimum) | mbar | 2.0 | 2.5 | 3.0
+| in H2O | 0.8 | 1.0 | 1.2
+| Crankcase vacuum (average) | mbar | 3.5 | 4.6 | 7.5
+| in H2O | 1.4 | 1.8 | 2.9
+| Lubricating oil pressure (mean) | bar | 2.0 | 2.0 | 2.0
+| with the oil at 110°C (230°F) | lbf ft2 | 29 | 29 | 29
+| Lubricating oil pressure at idle | bar | 1.0 | 1.0 | 1.0
+| lbf ft2 | 14.5 | 14.5 | 14.5
+| APPROXIMATE FUEL | CONSUMPTION | | 100% LOAD
+| Speed, | TR1 | TR2 | TR3
+| r/min | g/kWh
+| l/h | g/kWh
+| l/h | g/kWh
+l/h
+| 1500 | 229 | 1.5 | 237 | 3.1 | 230 | 4.6
+| 1800 | 238 | 1.9 | 237 | 3.7 | 229 | 5.5
+| 2000 | 242 | 2.1 | 238 | 4.1 | 231 | 6.1
+| 2500 | 244 | 2.5 | 238 | 4.9 | 237 | 7.3

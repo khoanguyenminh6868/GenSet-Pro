@@ -1,0 +1,106 @@
+| LP | Industrial engine
+| selector - Price List | Issued on 5th Feb. 2025
+Optional
+Speed
+| Engine | No. of
+| Selling FOB | Power Pack
+| Series | Model
+| Power(kW) | cylinders
+| Aspriration | Emission
+| Aftertreatment | Price (USD)
+| Air Filter | Radiator
+Silencer Additional
+| (rpm) | Additional
+| Additional Cost | Cost (USD)
+| Cost (USD) | (USD)
+| LP311EVi1_s025 | 18.50 | 3000 | 3
+| NA | EU
+| stage | V
+| / | $3,913 | $209 | $330 | $407
+| LP311EVi2_s225 | 18.50 | 2200 | 3
+| T | EU
+| stage | V
+| DOC | $4,623 | $209 | $330 | $407
+| LP322EVi1_s460 | 44.80 | 2400 | 3
+| T | EU
+| stage | V
+| EGR+DOC+DPF | $9,378 | $209 | $381 | $407
+| LP322EVi2_s475 | 55.80 | 2400 | 3
+| TA | EU
+| stage | V
+| EGR+DOC+DPF | $9,440 | $209 | $657 | $407
+| LP430EVi1_s275 | 55.80 | 2200 | 4
+| T | EU
+| stage | V
+| EGR+DOC+DPF | $10,788 | $209 | $479 | $407
+Optional
+Speed
+| Engine | No. of
+| Selling FOB | Power Pack
+| Model | Power(kW)
+| cylinders | Aspriration
+| Emission | Aftertreatment
+| Price (USD) | Air Filter
+Radiator
+| (rpm) | Additional
+| Additional Cost | Silencer Additional
+| Industrial | Cost (USD)
+| (USD) | Cost (USD)
+| SA423i1 | 29.1 | 2600 | 4
+| NA | Stage
+| II | / | $2,310
+| Standard | $308 | $407
+| SA427i1 | 39.7 | 2650 | 4
+| NA | Stage
+| II | / | $2,476
+| Standard | $315 | $407
+| SA432i1 | 45.0 | 2600 | 4
+| NA | Stage
+| II | / | $3,006
+| Standard | $321 | $407
+| SA432i2 | 53.3 | 2600 | 4
+| T | Stage
+| II | / | $3,802
+| Standard | $334 | $407
+| SA432i3 | 65.0 | 2600 | 4
+| T | Stage
+| II | / | $3,935
+| Standard | $334 | $407
+| SA435i1 | 73.5 | 2600 | 4
+| T | Stage
+| II | / | $4,174
+| Standard | $376 | $407
+| SA315i2 | 23.0 | 3000 | 3
+| NA | Stage
+| II | / | $2,347
+| Standard | $329 | $407
+| SA427i2 | 42.0 | 3000 | 4
+| NA | Stage
+| II | / | $2,642
+| Standard | $315 | $407
+| SA432i4 | 54.0 | 3000 | 4
+| NA | Stage
+| II | / | $3,172
+| Standard | $321 | $407
+| SA432i5 | 64.0 | 3000 | 4
+| T | Stage
+| II | / | $4,134
+| Standard | $374 | $407
+| * | Power Pack: including
+| radiator, air filter. Silencer. | Abbreviations
+| *The engine is available with 12V and 24V system options. | For engine asprirations
+| For | aftertreatment
+| Notes: | NA
+| Naturally asprirated | DOC
+Diesel oxidation catalyst
+| T | Turbocharged
+| DPF | Diesel particulate filter
+| TA | Turbocharged and aftercooled
+| SCR | Selective catalytic reduction
+| *The FOB | price stated is in line with the charges for FCL for one whole container, it will have
+| to | go
+| through LCL if it does not require one container. | The
+| FOB charges | will
+| be | RMB980 per shipment plus RMB200 per
+| cubic | feet
+| （with no | discount) and it will cost at least one cubic feet even though it is less than that.

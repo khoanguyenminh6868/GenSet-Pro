@@ -1,0 +1,113 @@
+| Natural Gas | Engines
+LP4B27NG1 Natural Gas
+Engine
+| PRIME | 28kW @1500 RPM
+| PRIME | 28kW @1800 RPM
+Remark: Photos are for reference only, please
+refer to the actual product
+ENGINE BASIC DATA
+| Type | 4-stroke-cycle, in-line, 4
+cylinders
+| Bore / Stroke (mm) | 90 / 105
+| Piston displacement (L) | 2.7
+| Compression Ratio | 10.5 : 1
+| Aspiration | Natural
+| Rated speed (rpm) | 1500/1800
+| Direction of rotation (flywheel end) | CCW
+| Flywheel housing | SAE4
+| Flywheel diameter | 7.5”
+| Number of flywheel teeth | 115
+| Ignition system | Digital ignition
+| Ignition order | 1-3-4-2
+| Governor type | ECU
+WEIGHTS AND DIMENSIONS
+| Net weight (kg) | 280
+| Length X Width X Height (mm) | 1115×695×880
+1
+2
+ENGINE PERFORMANCE DATA
+| Load (%) | 100 | 75 | 50
+| Input gas energy (kW) | 74.7 | 56.3 | 37.8
+| Engine power (kW) | 28 | 21 | 14
+| Brake mean effective pressure (bar) | 13 | 9.8 | 6.5
+| Gas consumption (m³/h) | 8.1 | 6.1 | 4.1
+| Air to fuel ratio | 12 : 1 | 12 : 1 | 11 : 1
+| Heat rejection to jacket water (kW) | 11.9 | 9.3 | 6.4
+| Heat rejection to aftercooler (kW) | 5.6 | 4.2 | 2.8
+| Heat rejection to exhaust (kW) | 24.3 | 18.0 | 11.7
+| Heat rejection to atmosphere (kW) | 4.9 | 3.8 | 2.8
+EFFICIENCY
+| Mechanical efficiency (%) | 37.5 | 37.3 | 37
+| Thermal efficiency (%) | 48.5 | 48.5 | 48
+| Total efficiency (%) | 86 | 85.8 | 85
+ENGINE EMISSIONS DATA
+| NOx @(5% oxygen content, 100% load) | <500 mg/Nm³
+| CO @(5% oxygen content, 100% load) | <650 mg/Nm³
+GASEOUS FUEL SYSTEM
+| Gaseous fuel type | Natural gas
+| Acceptable gas fuel | Pipeline quality natural
+gas
+| Combustion system type | Standard
+| Minimum fuel supply pressure (kPa) | ≥20
+| Maximum fuel supply pressure (kPa) | <80
+| Maximum fuel pressure variation | +/-3%
+| Maximum fuel temperature (℃) | ≤40
+| Minimum Gas methane number (MN) | 80
+| Minimum low heat value (LHV, MJ/m³) | 33
+INTAKE AND EXHAUST SYSTEM
+| Combustion air inlet flow rate (m³/h) | 122
+| Maximum allowable intake air restriction | (kPa) | 6.5
+| Intake manifold pressure (kPa) | 129
+| Exhaust gas flow rate (m³/h) | 293
+| Exhaust stack temperature (°C) | 680
+| Exhaust system backpressure (maximum | allowable)
+| (kPa) | 10±1
+3
+LUBRICATION SYSTEM
+| Oil pressure @ low idle (kPa) | 100~250
+| Oil pressure @ rated speed (kPa) | 250~450
+| Maximum allowable oil temperature (℃) | 120
+| Lube oil consumption (g/kW·h) | ≤0.6
+| Total system capacity (including filter) (L) | 8
+COOLING SYSTEM
+| Engine coolant capacity (L) | 4.5
+| Radiator coolant capacity (L) | 7.5
+| Total coolant capacity (L) | 12
+ENGINE NOISE DATA - @ 100% LOAD
+| Noise level @ 1 m | ≤96 dB (A)
+| *Note: Due to the difference in gas composition, | the
+| above | data
+| is | for
+| reference | only.
+Technical parameters:
+| Applicable standards: | Based on ISO-3046
+| Standard conditions: | Air pressure: | 1000 mbar or | 100 m above sea level
+| Air temperature: | 25°C or 298 K
+| Relative humidity: | 30%
+Engine output derating:
+| for plants installed at > 500 m above | sea level and/or intake
+| temperature | >
+| 30°C, the reduction of engine power | is determined for each
+project.
+| Gas quality: | according to TA
+| Gas flow | mbar
+pressure:
+Ratings Definitions
+Standby
+Output available with varying load for the duration of the interruption of the normal source power. Average power
+output is 70% of the standby rated kWe. Typical operation is 200 hours per year, with maximum expected usage of 500
+hours per year.
+Prime
+Output available with varying load for an unlimited time. Average power output is 70% of the prime rated kWe. Typical
+peak demand is 100% of prime rated kWe with 10% overload capability for emergency use for a maximum of 1 hour in 12.
+Overload operation cannot exceed 25 hours per year.
+Continuous
+Output available with non-varying load for an unlimited time. Average power output is 70-100% of the continuous rated
+kWe. Typical peak demand is 100% of continuous rated kWe for 100% of the operating hours.
+| Head Office | Distributor Address
+Lister Petter Engine Company Limited
+Rutland House, Minerva Business Park,
+| Lynch Wood, Peterborough, PE26PZ. | enquiry@listerpetter.com
+www.listerpetter.com
+Lister Petter Engine Company have made efforts to ensure that the information in this data sheet is accurate but reserve the right to
+amend specifications and information without notice and without obligation or liability.

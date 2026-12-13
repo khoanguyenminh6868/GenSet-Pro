@@ -1,0 +1,201 @@
+TR Series
+Air-cooled Engines
+TR661G2
+fixed speeds
+1500/1800 rpm
+| 114 | – | 143 kWm | | 155 – 194 bhp
+DESIGN FEATURES AND EQUIPMENT
+▪ Air cooling system
+▪ 12V /24V Starter Motor
+▪ 12V /24V charged generator
+| ▪ Diesel engine electrical shutdown device (Generator application | only)
+▪ Automatic belt tensioner
+▪ V-belt broken warning device
+▪ Belt guard (Generator application only)
+▪ 4 Engine elastic supports
+▪ SAE Flywheel and housing
+▪ Oil filter
+▪ Fuel filter
+▪ Air cleaner
+▪ Oil temperature sensor and alarm switch
+▪ Oil pressure sensor and alarm switch
+▪Electronic governing system
+OVER VIEW
+| The engine is designed for Power Generating Application and is | OPTIONAL ITEMS
+| suitable for use in any stage II emission territory. It is durable, | ▪ Absorption type exhaust silencer suitable for remote mounting
+| reliable and easyformaintenance. | ▪ Spark arrestor type exhaust silencer
+▪ Exhaust manifold-cum-silencer (Non-turbocharger engine only)
+▪ Diesel engine supports suitable for rigidly mountings
+▪ Pre-heating system aim for starting from -5 to -40℃
+▪ 12V/ 24V Diesel engine electrical adjusting speed control device
+▪ Mechanical shutdown lever
+▪ All kinds of meter for diesel engine
+Note:
+| For further information | and
+| approval | please
+| contact | Application
+Note: The final interpretation is reserved by Lister Petter Engine
+| Department | Company.
+1
+| Air cooled engines | 2
+| POWER OUTPUTS | STAGE II EMISSIONS RATINGS | RATING DEFINITIONS
+TO
+| Model | Speed,
+| Power | Engine Net
+| Standard Generator Output* | ISO 3046
+| RPM | kW
+| bhp | Power
+| kVA | kWe
+ISO StandardConditions
+| TR661G2 | 1500
+| Prime | 114 | 155
+| PRP | 125 | 100 | Barometric pressure 100kPa
+| Standby | 125 | 170
+| ESP | 138 | 110 | Relative humidity 30%
+Ambient air temperature at the
+| TR661G2 | 1800
+| Prime | 130 | 177
+| PRP | 147 | 118 | intake manifold 25°C
+| Standby | 143 | 194
+| ESP | 162 | 130
+Power Standards
+| *The suggested continuous power is 80% prime power. | The engine performance corresponds to
+ISO 3046,BS 5514 and DIN 6271.The
+| DATA SHEET | technical data applies toanengine without
+cooling fan and operating on a fuel with
+calorific value of 42.7 MJ/kg (18360 BTU/
+| General Engine Data | lb) and a density of 0.84kg/liter(7.01lb/US
+gal, 8.42lb/lmpgal).
+| Model | TR661G2
+Rating definition has basis in ISO 3046 &
+| 4-stroke in-line, air cooled | 8258-1, the tolerance of engine power is
+| Type | Turbo charging air cooler | ±3%
+| Combustion System | direct injection
+Standby power rating is the supply of
+| Cylinder type | replaceable cylinder liner
+max emergency power under running
+variable load for the duration of none
+| Cylinder No. | 6
+availability of the Mains, NO OVERLOAD
+| Bore/ Stroke | 102×125mm
+capacity is adopted at this rating,
+furthermore, this published standby rating
+| Displacement | 6.128L | can be operated 500 hour/ year.
+| Compression Ratio | 19：1
+Prime Power rating is available for
+| Firing Order | 1-5-3-6-2-4
+unlimited hours per year with variable load,
+| Injection Timing | 18°BTDC
+of which are average engine load factor is
+80% of the published prime power rating,
+| BMEP Pressure | 2.5～3.0MPa | incorporation of a 10% overload for 1 hour
+| Direction of Rotation | Anticlockwise from flywheel
+| housing | side | in every 12 hours of operation is permitted.
+| Flywheel Housing | SAE3
+Base load is available for continuous
+| Flywheel | SAE 10-11.5
+published baseload power.
+| Valve system | Derating
+| Type | Overhead valve type
+For non-standard site conditions, reference
+| Number of valve | Intake 1, exhaust 1 per cylinder
+should be made to relevant BS, ISO & DIN
+standards.
+Intake 0.15mm
+| Valve lashes at cold | Notes:
+| Exhaust 0.15mm | 1.Power ratings are measured at the flywheel
+| Valve timing | end.
+2.. Power ratings and fuel consumption
+| Open | Close
+figures apply to a fully run-in, non derated
+| Intake valve | 52°.BTDC | 73 °.ABDC
+engine without a radiator and fan fitted, and
+without power absorbing accessories or
+| Exhaust valve | 77°.BBDC | 52° .ATDC
+transmission equipment.
+* The power output of the generator data is
+calculated using a typical efficiency of the AC
+generator. The kVA and kWe values are
+converted as per standard power factor 0.8.
+Generator data is for reference only.
+| Air cooled engines | 3
+Fuel System
+| Injection pump | Inline ”A” type
+| Governor | Electronic governing
+| Fuel lift pump | Mechanical
+| Nozzle | Multipoint
+| Injection pressure | 250kg/cm2
+| Fuel filter | Paper filter type
+| Fuel | Diesel
+Lubrication system
+| Lubrication type | Pressure supply
+| Oil pump | Gear driven
+| Oil filter | Paper filter type
+| Oil pan | Max. 11L min. 7.4L
+Fan side 18°
+Flywheel side 20°
+Inclination
+Motor side 37°
+Oil pump side 40°
+| Lube oil grade | According to operating
+manual
+Cooling system
+| Cooling type | Air cooled
+| Fan | Air suction, aluminum
+Electrical system
+| Alternator | 14V×65A
+| Voltage regulation | Built-in IC regulator
+| Starter motor | 12V×3.8kW
+| Intake and exhaust | system
+| Cooling air flow | 4410m3/h
+| Combustion air flow | 600m3/h
+| Max. intake pressure | 55（102Pa）
+| Max. exhaust pressure | 90（102Pa）
+| Exhaust temperature | 570℃
+| Air cooled engines | 4
+| APPROXIMATE | FUEL
+CONSUMPTION
+| TR661G2 | 1500rpm | 1800rpm
+| LOAD | g/kWh
+| l/h | g/kWh
+l/h
+| 50% | 241 | 16.45 | 245 | 19.07
+| 75% | 228 | 23.35 | 229 | 26.74
+| 100% | 225 | 30.72 | 226 | 35.19
+| 110% | 229 | 34.39 | 230 | 39.39
+| *Diesel fuel density | 0.835
+| g/ | cm³
+POWER DERATING
+| * Estimating the effect of altitude | & temperature for the engine output relative to ISO reference condition at sea level.
+| * Inquiry should always be made | to the technical department of the respective manufacturer if the attitude is higher
+| than | the
+diagram.
+| Air cooled engines | 5
+| ENGINE | NOISE
+LEVELS
+| Parameter | Engine Model
+TR661G2
+| Sound pressure level at1m | ≤100 dB(A)
+APPROXIMATE DIMENSIONS AND WEIGHT
+| Engine Size(mm) | A
+| B | C
+| D | E
+F
+| SAE 8-10 | SAE | 10-11.5
+| TR661G2 | 1003 | 711 | 920 | 363 | 278 | 105 | 88
+| Engine Dry Weight | 535kg
+| TYPICAL PACKING | CASE
+DIMENSIONS
+| Engine | packing case dimensions
+Container quantities
+| L*W*H(mm) | 20FT | 40FT | 40HQ
+| TBA | TBA | TBA | TBA
+| Head Office | Distributor Address
+Lister Petter Engine Company Limited
+Rutland House, Minerva Business Park,
+| Lynch Wood, Peterborough, PE26PZ. | enquiry@listerpetter.com
+www.listerpetter.com
+| P027-10739 | |
+| Nov. | 2023
+| Lister Petter Engine Company have made efforts to ensure that the information in this data sheet is accurate but reserve the right | to
+amend specifications and information without notice and without obligation or liability.

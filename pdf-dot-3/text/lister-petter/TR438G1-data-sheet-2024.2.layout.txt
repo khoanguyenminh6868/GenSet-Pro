@@ -1,0 +1,226 @@
+TR Series
+Air-cooled Engines
+
+                                                                        TR438G1
+
+                                                                                          fixed speeds
+                                                                                       1500/1800 rpm
+
+                                                                     41 – 52 kWm | 56 – 71 bhp
+
+OVER VIEW                                                            DESIGN FEATURES AND EQUIPMENT
+
+The engine is designed for Power Generating Application and is       ▪ Air cooling system
+suitable for use in any stage II emission territory. It is durable,  ▪ 12V /24V Starter Motor
+reliable and easy for maintenance.                                   ▪ 12V /24V charged generator
+                                                                     ▪ Diesel engine electrical shutdown device (Generator application only)
+Note:                                                                ▪ Automatic belt tensioner
+For further information and approval please contact Application      ▪ V-belt broken warning device
+Department                                                           ▪ Belt guard (Generator application only)
+                                                                     ▪ 4 Engine elastic supports
+                                                                     ▪ SAE Flywheel and housing
+                                                                     ▪ Oil filter
+                                                                     ▪ Fuel filter
+                                                                     ▪ Air cleaner
+                                                                     ▪ Oil temperature sensor and alarm switch
+                                                                     ▪ Oil pressure sensor and alarm switch
+                                                                     ▪ Electronic governing system
+
+                                                                     OPTIONAL ITEMS
+
+                                                                     ▪ Absorption type exhaust silencer suitable for remote mounting
+                                                                     ▪ Spark arrestor type exhaust silencer
+                                                                     ▪ Exhaust manifold-cum-silencer (Non-turbocharger engine only)
+                                                                     ▪ Diesel engine supports suitable for rigidly mountings
+                                                                     ▪ Pre-heating system aim for starting from -5 to -40℃
+                                                                     ▪ 12V/ 24V Diesel engine electrical adjusting speed control device
+                                                                     ▪ Mechanical shutdown lever
+                                                                     ▪ All kinds of meter for diesel engine
+
+                                                                     Note: The final interpretation is reserved by Lister Petter Engine
+                                                                     Company.
+
+                                                                     1
+Air cooled engines
+
+POWER OUTPUTS | STAGE II EMISSIONS RATINGS                                                                             2
+
+Model  Speed,          Power    Engine Net           Standard Generator Output*  RATING DEFINITIONS TO
+        RPM                     kW bhp                                           ISO 3046
+                                                         Power kVA          kWe
+                                                                                 ISO Standard Conditions
+TR438G1 1500           Prime    41        56             PRP     45         36   Barometric pressure 100kPa
+                                                                                 Relative humidity 30%
+                       Standby  45        61             ESP     50         40   Ambient air temperature at the
+                                                                                 intake manifold 25°C
+TR438G1 1800 Prime 48 65 PRP 52 42
+                       Standby                                                   Power Standards
+                                52        71             ESP     58         46   The engine performance corresponds to
+                                                                                 ISO 3046, BS 5514 and DIN 6271.The
+*The suggested continuous power is 80% prime power.                              technical data applies to an engine without
+                                                                                 cooling fan and operating on a fuel with
+                                DATA SHEET                                       calorific value of 42.7 MJ/kg (18360 BTU/
+                                                                                 lb) and a density of 0.84 kg/liter (7.01 lb/US
+General Engine Data     TR438G1                                                  gal, 8.42 lb/lmp gal).
+ Model                  4-stroke in-line, air cooled
+                        Turbo charging                                           Rating definition has basis in ISO 3046 &
+Type                    direct injection                                         8258-1, the tolerance of engine power is
+                        replaceable cylinder liner                               ±3%
+Combustion System       4
+Cylinder type           100×120mm                                                Standby power rating is the supply of
+Cylinder No.            3.77L                                                    max emergency power under running
+Bore/ Stroke            17：1                                                     variable load for the duration of none
+Displacement            1-3-4-2                                                  availability of the Mains, NO OVERLOAD
+Compression Ratio       26°BTDC                                                  capacity is adopted at this rating,
+Firing Order            2.5～3.0MPa                                               furthermore, this published standby rating
+Injection Timing       Anticlockwise from flywheel housing side                  can be operated 500 hour/ year.
+BMEP Pressure          SAE3
+Direction of Rotation  SAE 10-11.5                                               Prime Power rating is available for
+Flywheel Housing                                                                 unlimited hours per year with variable load,
+Flywheel               Overhead valve type                                       of which are average engine load factor is
+Valve system           Intake 1, exhaust 1 per cylinder                          80% of the published prime power rating,
+Type                   Intake 0.15mm                                             incorporation of a 10% overload for 1 hour
+Number of valve        Exhaust 0.15mm                                            in every 12 hours of operation is permitted.
+
+Valve lashes at cold              Open                             Close         Base load is available for continuous
+                                32°.BTDC                         60 °.ABDC       published baseload power.
+Valve timing                    70°.BBDC                         32° .ATDC
+                                                                                 Derating
+Intake valve
+Exhaust valve                                                                    For non-standard site conditions, reference
+                                                                                 should be made to relevant BS, ISO & DIN
+                                                                                 standards.
+
+                                                                                   Notes:
+                                                                                 1.Power ratings are measured at the flywheel
+                                                                                 end.
+                                                                                 2.. Power ratings and fuel consumption
+                                                                                 figures apply to a fully run-in, non derated
+                                                                                 engine without a radiator and fan fitted, and
+                                                                                 without power absorbing accessories or
+                                                                                 transmission equipment.
+
+                                                                                 * The power output of the generator data is
+                                                                                 calculated using a typical efficiency of the AC
+                                                                                 generator. The kVA and kWe values are
+                                                                                 converted as per standard power factor 0.8.
+                                                                                 Generator data is for reference only.
+Air cooled engines                                        3
+
+Fuel System                Inline ”A” type
+Injection pump             Electronic governing
+Governor                   Mechanical
+Fuel lift pump             Multipoint
+Nozzle                     175kg/cm2
+Injection pressure         Paper filter type
+Fuel filter                Diesel
+Fuel
+Lubrication system         Pressure supply
+Lubrication type           Gear driven
+Oil pump                   Paper filter type
+Oil filter                 Max. 8L min. 6L
+Oil pan                    Fan side 22°
+                           Flywheel side 22°
+Inclination                Motor side 38°
+                           Oil pump side 38°
+Lube oil grade             According to operating manual
+Cooling system
+Cooling type               Air cooled
+Fan                        Air suction, aluminum
+Electrical system
+Alternator                 14V×65A
+Voltage regulation         Built-in IC regulator
+Starter motor              12V×3.8kW
+Intake and exhaust system
+Cooling air flow           1810m3/h
+Combustion air flow        216.6m3/h
+Max. intake pressure       50（102Pa）
+Max. exhaust pressure      75（102Pa）
+Exhaust temperature        500℃
+Air cooled engines                                        3
+
+Fuel System                Inline ”A” type
+Injection pump             Electronic governing
+Governor                   Mechanical
+Fuel lift pump             Multipoint
+Nozzle                     175kg/cm2
+Injection pressure         Paper filter type
+Fuel filter                Diesel
+Fuel
+Lubrication system         Pressure supply
+Lubrication type           Gear driven
+Oil pump                   Paper filter type
+Oil filter                 Max. 8L min. 6L
+Oil pan                    Fan side 22°
+                           Flywheel side 22°
+Inclination                Motor side 38°
+                           Oil pump side 38°
+Lube oil grade             According to operating manual
+Cooling system
+Cooling type               Air cooled
+Fan                        Air suction, aluminum
+Electrical system
+Alternator                 14V×65A
+Voltage regulation         Built-in IC regulator
+Starter motor              12V×3.8kW
+Intake and exhaust system
+Cooling air flow           1810m3/h
+Combustion air flow        216.6m3/h
+Max. intake pressure       50（102Pa）
+Max. exhaust pressure      75（102Pa）
+Exhaust temperature        500℃
+Air cooled engines                                                                                                             4
+
+                                   APPROXIMATE FUEL CONSUMPTION
+
+         TR438G1                          1500rpm                1800rpm
+           LOAD
+            50%                    g/kWh           l/h    g/kWh            l/h
+            75%                                                           6.96
+           100%                    238             5.84   242             9.49
+           110%                                                           12.47
+                                   218             8.03   220             13.85
+*Diesel fuel density 0.835 g/ cm³
+                                   220             10.80  217
+
+                                   222             11.99  219
+
+                                          POWER DERATING
+
+* Estimating the effect of altitude & temperature for the engine output relative to ISO reference condition at sea level.
+* Inquiry should always be made to the technical department of the respective manufacturer if the attitude is higher than the
+diagram.
+Air cooled engines                                                                                                                                                           5
+
+Parameter                              ENGINE NOISE LEVELS
+Sound pressure level at1m
+                                                                                 Engine Model
+                                                                                    TR438G1
+                                                                                    ≤100 dB(A)
+
+                           APPROXIMATE DIMENSIONS AND WEIGHT
+
+ Engine Size(mm)           A          B    C    D                      E                        SAE 8-10  F
+     TR438G1                                                                                       105      SAE 10-11.5
+                           725        700  800  330                    287
+Engine Dry Weight                                                                                                    88
+
+                                                                310kg
+
+                                     TYPICAL PACKING CASE DIMENSIONS                            Container quantities
+                                                                                                         40FT
+                           Engine packing case dimensions                                                 TBA
+
+                           L*W*H(mm)                                   20FT                                           40HQ
+                                                                                                                       TBA
+                           TBA                                         TBA
+
+Head Office                                Distributor Address
+Lister Petter Engine Company Limited
+
+Rutland House, Minerva Business Park,                                                           enquiry@listerpetter.com
+Lynch Wood, Peterborough, PE2 6PZ.                                                                www.listerpetter.com
+
+P027-10739 | Nov. 2023                Lister Petter Engine Company have made efforts to ensure that the information in this data sheet is accurate but reserve the right to
+                                      amend specifications and information without notice and without obligation or liability.
+

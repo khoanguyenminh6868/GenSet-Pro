@@ -1,0 +1,228 @@
+| TR Water Pump Engines TDS | 2
+| TR3P2500VSC-EB I 25.9 kWm IFN | TR3P1800VSC-WC | 20.2 kWm IFN
+| Including engine starting handle | Including engine start panel and gauges
+| TR3P1500VSC-WC I 16.8 kWm IFN | TR3P2200VSC-WC | 23.7 kWm IFN
+| Including engine start panel and gauges | Including engine start panel and gauges
+| TR2P2500VSC-WI I 17.3 kWm IFN | TR3P2500VSC-WC | 25.9 kWm IFN
+| Including running hour recorder | Including engine start panel
+| TR Water Pump Engines TDS | 3
+| POWER OUTPUTS TO | ISO3046
+| CONTINUOUS | NET POWER (IFN)
+RATING DEFINITIONS
+| Model | r/min | 1000 | 1200 | 1500 | 1800 | 2000 | 2200 | 2500 | TO ISO 3046
+| TR1 | kW | 4.1 | 4.7 | 5.5 | 6.7 | 7.3 | 7.9 | 8.6
+ISO Standard Conditions
+| bhp | 5.5 | 6.3 | 7.4 | 9.0 | 9.8 | 10.5 | 11.5 | Barometric pressure 100 kPa
+| TR2 | kW | 6.4 | 8.7 | 11.0 | 13.1 | 14.5 | 15.7 | 17.3 | Relative humidity 30%
+| bhp | 8.6 | 11.6 | 14.7 | 17.6 | 19.4 | 21.0 | 23.2
+Ambient air temperature at the inlet
+manifold 25°C
+| TR3 | kW | 10.0 | 13.1 | 16.8 | 20.2 | 22.2 | 23.7 | 25.9
+| bhp | 13.4 | 17.6 | 22.5 | 27.1 | 29.8 | 31.8 | 34.7
+Fixed Speed: Continuous Power (ICN)
+The power in kW which the engine is
+capable of delivering continuously at
+| TORQUE | TO ISO3046 CONTINUOUS NET
+| POWER | (IFN)
+the stated crankshaft speed, under ISO
+3046 standard conditions, measured at
+| Model | r/min | 1000 | 1200 | 1500 | 1800 | 2000 | 2200 | 2500
+the flywheel without power-absorbing
+| Nm | 39.2 | 37.4 | 35.0 | 35.5 | 34.9 | 34.1 | 32.8
+accessories, provided that the engine
+| TR1 | lbf ft | 28.9 | 27.6 | 25.8 | 26.2 | 25.7 | 25.1 | 24.2
+is overhauled and maintained in good
+operating condition and that fuel to BS EN
+| Nm | 61.1 | 69.0 | 70.0 | 69.5 | 69.2 | 68.1 | 66.1 | 590 Class A1 or A2, and lubricating oils to
+| TR2 | lbf ft | 45.1 | 50.9 | 51.6 | 51.3 | 51.1 | 50.3 | 48.7
+the correct performance specification and
+viscosity classification as recommended by
+| TR3 | Nm | 95.5 | 104.2 | 106.9 | 107.2 | 106.0 | 102.9 | 98.9
+Lister Petter Limited are used.
+| lbf ft | 70.4 | 76.9 | 78.9 | 79.0 | 78.2 | 75.9 | 73.0
+Fixed Speed (Fuel Stop):
+Overload Power (ICXN)
+| TECHNICAL | DATA
+The maximum power in kW which the engine
+is capable of delivering intermittently at the
+| TR1 | TR2 | TR3
+stated crankshaft speed for a period not
+| Type of fuel injection | Direct | Direct | Direct
+exceeding one hour in any period of twelve
+hours of continuous running, immediately
+| Number of cylinders | 1 | 2 | 3
+after working at the continuous power,
+| Aspiration | Natural | Natural | Natural | under ISO 3046 standard conditions and
+| Anti | Anti | Anti
+with the provisions specified for continuous
+| Direction of rotation looking on flywheel end | clockwise | clockwise | clockwise | power in item (1) above, but with the fuel
+limited so that the fuel stop power cannot
+| mm | 98.42 | 98.42 | 98.42
+be exceeded.
+| Nominal cylinder bore | in | 3.875 | 3.875 | 3.875
+Variable Speed (Fuel Stop):
+| Stroke | mm | 101.6 | 101.6 | 101.6
+Continuous Power (IFN)
+| in | 4.0 | 4.0 | 4.0
+The maximum power in kW which the
+| litre | 0.773 | 1.55 | 2.32
+engine is capable of delivering continuously
+| Total cylinder capacity | at the stated crankshaft speed, under ISO
+| in 3 | 47.17 | 94.35 | 141.52 | 3046 standard conditions, and with the
+| Compression ratio | 15.5:1 | 15.5:1 | 15.5:1 | provisions specifi ed in item (1) above, but
+with the fuel limited so that the fuel stop
+| Minimum idling speed | r/min | 850 | 850 | 850
+power cannot be exceeded.
+| Number of flywheel ring | gear
+| teeth | 110 | 110 | 110
+Variable Speed (Fuel Stop):
+| Crankshaft end thrust | kgf | 132 | 132 | 132
+Overload Power (IOFN)
+| (maximum continuous) | lbf | 290 | 290 | 290
+The maximum power in kW which the engine
+| mbar | 2.0 | 2.5 | 3.0
+is capable of delivering intermittently at the
+| Crankcase vacuum (minimum) | stated crankshaft speed for a period not
+| in H2O | 0.8 | 1.0 | 1.2
+exceeding one hour in any period of twelve
+| mbar | 3.5 | 4.6 | 7.5
+hours of continuous running, immediately
+| Crankcase vacuum (average) | after working at the continuous power,
+| in H2O | 1.4 | 1.8 | 2.9 | under ISO 3046 standard conditions and
+| Lubricating oil pressure (mean) | bar | 2.0 | 2.0 | 2.0
+with the provisions specified for continuous
+| with the oil at 110°C (230°F) | power in item (3) above, but with the fuel
+| lbf ft2 | 29 | 29 | 29
+limited so that the fuel stop power cannot
+| bar | 1.0 | 1.0 | 1.0
+be exceeded.
+| Lubricating oil pressure at idle | lbf ft2 | 14.5 | 14.5 | 14.5
+| * | For fixed speed engines the powers at these speeds are the same.
+Note: Minimum full load speed 1500 r/min.
+| TR Water Pump Engines TDS | 4
+| ENGINE EXHAUST | SYSTEM
+| DETAIL | Power Standards
+| Engine Model | The engine performance corresponds
+| Parameter | to ISO 3046, BS 5514 and DIN 6271. The
+| TR1 | TR2 | TR3
+technical data applies to an engine without
+| Maximum allowed back pressure (kPa) | 10.3
+cooling fan and operating on a fuel with
+calorific value of 42.7 MJ/kg (18360 BTU/
+| Maximum Bosch smoke level at rated output | 5.5 | lb) and a density of 0.84 kg/litre (7.01 lb/US
+gal, 8.42 lb/lmp gal).
+| Exhaust gas temperature, continuous (°C) | 520 | 520 | 520
+| Exhaust gas temperature, overload (°C) | 550 | 550 | 550
+| Exhaust pipe diameter - | 48
+recommended O/D
+ENGINE NOISE LEVELS
+Engine Model
+Parameter
+| TR1 | TR2 | TR3
+| Sound pressure level at 1m | ≤ 94 dB(A) | ≤ 93 dB(A) | ≤ 93 dB(A)
+| ENGINE LUBRICATING | OIL SYSTEM DETAIL
+Engine Model
+Parameter
+| TR1 | TR2 | TR3
+| Lubrication method | Pressure
+| Sump capacity (L) | 2.7 | 4.0 | 5.5
+Derating
+| Total capacity (L) | 3.2 | 4.5 | 6.0
+For non-standard site conditions,
+| Oil filter type | Full flow paper element
+reference should be made to relevant BS,
+ISO & DIN standards.
+| Oil consumption (g/kW h) | ≤ 0.25
+| Lubrication oil temperature (°C) | 120 (max. 135)
+Notes:
+| Lubrication oil pressure at running | 100-450 | 1. Power ratings measured at the flywheel and fuel
+| conditions (kPa) | consumptions apply to a fully run-in, non derated
+| Oil pump type | Plunger type
+engine without a radiator and fan fitted, and
+| Front/Rear/ Fuel Pump Up 15 / Manifold | without power absorbing accessories or transmission
+| Maximum operation angle (degrees) | Down - 10
+equipment.
+2. The overload (intermittent) capability applies to a
+fully run-in engine. This is normally attained after a
+| ENGINE | COOLING
+| DETAIL | running period of about 50 hours.
+3. Excluding radiator.
+Engine Model
+Parameter
+| TR1 | TR2 | TR3
+| Cooling method | Air
+| Cooling fan | Flywheel
+| Cooling package operating | 40
+temperatures (°C)
+| Maximum Cooling Airflow (litres/sec) | 160 | 220 | 330
+| Maximum Cowling Pressure (mmWG) | 97 | 120
+| Ducting Sectional Area cm2 | 140 | 330 | 530
+Note:
+The duct trunking must be the same cross sectional area throughout its length
+For trunking lengths greater than 1.5m (5ft) then the above figures are multiplied by the following factors:
+* 1.5m - 3.0m (5-10ft) x1.4
+* 3.0m - 7.5m (10-25ft) x2.25
+* 7.5m - 15.0m (25-50ft) x3.5
+| TR Water Pump Engines TDS | 5
+| VARIABLE SPEED | I
+| APPROXIMATE FUEL | CONSUMPTION
+| I | 100%
+LOAD
+| Model | r/min | 1000 | 1200 | 1500 | 1800 | 2000 | 2200 | 2500
+| TR1 | g/kWhr | 253 | 243 | 239 | 240 | 242 | 243 | 245
+| l/h | 1.2 | 1.4 | 1.6 | 1.9 | 2.1 | 2.3 | 2.5
+| TR2 | g/kWhr | 249 | 240 | 236 | 237 | 238 | 239 | 241
+| l/h | 1.9 | 2.5 | 3.1 | 3.7 | 4.1 | 4.5 | 5.0
+| TR3 | g/kWhr | 246 | 238 | 230 | 229 | 231 | 234 | 237
+| l/h | 2.9 | 3.7 | 4.6 | 5.5 | 6.1 | 6.6 | 7.3
+Optional Accessories
+As part of your engine package from Lister Petter, we can offer you a full range of optional accessories to enhance your engine.
+Please consult Lister Petter for full details.
+| (CA) SAE 4 - SAE 5 Adapter | (CL) SAE J620 7.5”Drive Member | (FA) 8.25L Fuel Tank
+(FE) Fuel Lift Pump
+| (CB) SAE 4 Spacer Ring | (CM) SAE J620 6.5”Drive Member | (FB) 13L Fuel Tank
+*Use with SAE Adapter (CA, CB)
+| (WG) Keyswitch Start Panel | (WI) Start Panel with 12V hr Recorder | (EK) 12V Starter Motor | (JE) 12V Fuel Control Solenoid
+| (EL) 24V Starter Motor | (JQ) 24V Fuel Control Solnoid
+| (NA) Engine mounted exhaust silencer | (JA) Engine temperature switch | (EA) Short Starting Handle (TR1)
+Service Kits
+| (NJ) Exhaust outlet bend * | (JD) Oil pressure switch * | (EB) Long Starting Handle (TR2/3) | 500, 1000, 2000, 4000 & 6000 hrs
+| * Included in NA exhaust kit | * Included oil distribution block -
+Not shown
+| TR | Water Pump Engines TDS | 6
+APPROXIMATE DIMENSIONS AND WEIGHT
+| TR1 | TR2 | TR3
+| kg | 153 | 185 | 230
+Dry weight
+| lb | 337 | 408 | 507
+| Length (A) | mm | 476 | 623 | 749
+| without fuel tank | in | 18.7 | 24.5 | 29.5
+| mm | 624 | 624 | 646
+Width (B)
+| in | 24.6 | 24.6 | 25.4
+| mm | 692 | 692 | 692
+Height (C)
+| in | 27.2 | 27.2 | 27.2
+| mm | 493 | 702 | 829
+Total length (D)
+| in | 19.4 | 27.6 | 32.6
+| TYPICAL PACKING CASE | DIMENSIONS
+| Packing case dimensions | Container
+quantities
+| Engine | Length
+| Width | Height
+| Gross weight (kg) | 20ft | 40ft
+| (mm) | (mm) | (mm)
+| TR1 | 770 | 180 | 60 | 120
+| TR2 | 550 | 850 | 235
+| TR3 | 880 | 285 | 52 | 104
+Note: Optional accessories require the use of wider packing cases.
+TR1, TR2 and TR3 engines with starting panels and ducting.
+| All | 800 | 670 | 850
+| See above | 30 | 66
+Lister Petter Engine Company Limited
+Rutland House, Minerva Business Park,
+Lynch Wood, Peterborough, PE26PZ.
+| T:+44(0 )1778 394091 | enquiry@listerpetter.com
+www.listerpetter.com
+JULY 2022

@@ -1,0 +1,247 @@
+Venus Max Series
+Engines
+LP613EG3
+| LP613EG3 | fixed speeds
+1500 r/min
+| Engine | 450 - 495 kWm | | 603.5– 663.8 bhp
+BASIC ENGINE CHARACTERISTICS
+▪Electronic control injection
+▪6 cylinders
+▪liquid cooled
+▪Turbocharged aspirated
+DESIGN FEATURES AND EQUIPMENT
+| ▪ | electric starting
+| ▪ | anti clockwise rotation, looking on the
+| flywheel | e
+| n | d
+| ▪ | SAE Flywheelconnection
+| ▪ | SAE compliant flywheelhousing
+| ▪ | radiator and fanguard
+| ▪ | cast-iron structuralcrankcase
+| ▪ | self-vent fuel injectionsystem
+| ▪ | HPCR fuel injectionequipment
+| ▪ | ECU governing
+| ▪ | flywheel and gearring
+| ▪ | cyclonic heavy duty airfiltration
+| OVER VIEW | ▪
+oil pressure protectionswitch
+| ▪ | coolant temperature protectionswitch
+| The engine is specifically designed as a Power generating engine | ▪
+spin-on full flow lubricating oilfilter
+| suitable for use in Stage III emissions territories. It is durable, | ▪
+fuel filter
+| reliable and easy to maintain. It is designed | for continuous
+| ▪ | intake and exhaustmanifolds
+| operation in ambient temperatures up to 52°C (125°F) and a | ▪
+operators’handbook
+| cold start capability down to -25°C(-13°F). | OPTIONAL ITEMS
+| G Build | A range of options are available that allows you to select a specification
+that matches your requirements; please consult your Lister Petter Engine
+| Note: | distributor.
+For further information and approval please contact Applications
+Department
+* Optional items standard on most builds.
+1
+| LP613EG3 1500 rpm engine | 2
+| POWER OUTPUTS|Stage III | EMISSIONS RATINGS
+RATING DEFINITIONS TO
+| Speed, | Gross2
+| Net | Standard Generator | ISO 3046
+| Model | r/min
+| Power | Output*
+ISO StandardConditions
+| kW | bhp
+| kW | bhp
+| Power | kVA
+| kWe | Barometric pressure 100kPa
+| 1500 | Prime | 450 | 603.5 | 435 | 583.3
+| PRP | 500 | 400 | Relative humidity30%
+| LP613EG3 | Ambient air temperature at theinlet
+| Standby | 495 | 663.8 | 480 | 643.7
+| ESP | 544 | 435 | manifold 25°C
+Power Standards
+| TECHNICAL DATA | The engine performance corresponds to
+ISO 3046,BS 5514and DIN 6271.The
+| Engine fixed speed 1500r/min | LP613EG3
+technicaldataappliestoanengine without
+| Type of fuelinjection | Direct
+cooling fan and operating on a fuel with
+calorific value of 42.7 MJ/kg (18360 BTU/
+| Number ofcylinders | 6 | lb) and a density of 0.84kg/liter(7.01lb/US
+| Aspiration | Turbochargedand air-to-air intercooled | gal, 8.42lb/lmpgal).
+| Direction ofrotation | Anti clockwise | Rating definition has basis in ISO 3046 &
+| (flywheel end) | 8258-1, the tolerance of engine power is
+| mm | 130 | ±3%
+| Nominal cylinderbore | Standby power rating is the supply of
+| in | 5
+| mm | 161
+max emergency power under running
+| Stroke | variable load for the duration of none
+| in | 6.3
+availability of the Mains, NO OVERLOAD
+| litre | 12.8
+capacity is adopted at this rating,
+| Total cylinder capacity | furthermore, this published standby rating
+| in3 | 781 | can be operated 500 hour/ year.
+| Compression ratio | 17:1
+| Firing order (number 1cylinder | is at
+Prime Power rating is available for
+| the gearend) | 1-5-3-6-2-4
+unlimited hours per year with variable load,
+of which are average engine load factor is
+| Alternator | 28V×70A | 80% of the published prime power rating,
+| Starter motor | 24V×9kW | incorporation of a 10% overload for 1 hour
+| Fuel injectionpump | in every 12 hours of operation is permitted.
+HPCR fuel injection
+| Speed governor | ECU
+Base load is available for continuous
+| Speed regulationclass | published baseload power.
+ISO 8528G3
+| Fly wheel housing | SAE 1
+Derating
+| Fly wheel | SAEJ620
+For non-standard site conditions, reference
+| Size14” | should be made to relevant BS, ISO & DIN
+standards.
+| EXHAUST AND INTAKE SYSTEM | | 1500 RPM FIXED
+SPEED
+| ENGINES | Notes:
+| Engine Model | 1.Power ratings are measured at the flywheel
+| Parameter | end.
+| LP613EG3 | 2.. Power ratings and fuel consumption
+figures apply to a fully run-in, non derated
+| EXHAUST | engine without a radiator and fan fitted, and
+| Maximum allowable back-pressure(kPa) | ≤ 10
+without power absorbing accessories or
+transmission equipment.
+| Exhaust gas flow,(m3/min) | 93
+* The power output of the generator data is
+| Emissions level | Stage III
+calculated using a typical efficiency of the AC
+| Exhaust gas temperature, continuous(°C) | 550
+generator. The kVA and kWe values are
+converted as per standard power factor 0.8.
+| Exhaust gas temperature, overload(°C) | 600
+Generator data is for reference only.
+| Exhaust pipe diameter -recommended | 120mm
+INTAKE
+| Maximum allowable inlet restriction(kPa) | ≤6
+| Combustion airflow(m3/min) | 39
+| LP613EG3 1500 rpm engine | 3
+| ENGINE | COOLANT | SYSTEM | 1500 RPM, FIXED
+SPEED
+| Parameter | Engine Model
+LP613EG3
+| Cooling method | Liquid cooled (belt driven water
+pump)
+RADIATOR
+| Material | Aluminium
+| Radiator face area(m2) | 125
+| Pressure cap setting(kPa) | 70
+FAN
+| Diameter (mm) | 1000
+| Number ofblades | 8
+| Material | Plastic
+| Type | Blower type
+COOLANT
+| Cooling packagemaximum | ≤104
+operating temperature(°C)
+| Total system withradiator | 86
+capacity (L)
+| Total system withoutradiator | 28
+capacity (L)
+| Thermostat type | Wax Capsule
+| Thermostat opens at...(°C) | 82
+| Thermostat fully open at...(°C) | ≤ 95
+| Minimum temperatureto | -25
+engine (°C)
+| Maximum static pressurehead | 18
+at pump (meters at 1500rpm)
+| Cooling fan flow rate(m³/s) | 11.8
+Recommended coolant:
+| 50% ethylene glycol with a corrosion inhibitor (BS 6580 : 1992 or ASTM D3306-89 or AS2108) and 50% de-ionised | water
+| ENGINE | LUBRICATION SYSTEM
+| Parameter | Engine Model
+LP613EG3
+| Lubricating method | Pressure feed andsplash
+| Sump capacity including | filter(L) | 40
+| Service Interval (hr) | 250
+| Oil filtertype | Spin-on full flow oilfilter
+| Oil Specification | API CH-4
+ACEA E5
+| Oil consumption %SFC | ≤ 0.1%
+| Oil consumption, 100%(l/hr) | 0.06
+| Lubricating oil temperature(°C) | 90-105
+| Maximum oil temperature(°C) | 108
+| Maximum operation angleof | 25°
+engine (degrees)
+| LP613EG3 1500 | rpm
+| engi | n
+| e | 4
+| APPROXIMATE | FUEL CONSUMPTION
+Engine model
+| Speed, | LP613EG3
+| r/min | Load
+| g/kWh | l/h
+| 110% | 210 | 122
+| 100% | 206 | 109
+1500
+| 75% | 204 | 81
+| 50% | 208 | 55
+| 25% | 220 | 29
+| *Diesel | fuel density | 0.835
+g/cm³
+ALTITUDE AND TEMP CORRECTION
+Derate Curves （Prime Power)
+45
+40
+35
+| Derate(% of Rated Power) | 30
+25
+| 20 | 50℃
+| 15 | 40℃
+10
+30℃
+25℃
+5
+0
+| 0 | 500 | 1000 | 1500 | 2000 | 2500 | 3000
+Altitude(meters)
+| 25℃ | 30℃ | 40℃ | 50℃
+| * | Estimating the
+| effect of altitude | &
+temperature for the engine output relative to ISO reference condition at sea level.
+| * | Inquiry should
+| always be made | to | Lister Petter technical department if the altitude is above 3000m.
+| LP613EG3 1500 | rpm
+| engine | 5
+| ENGINE | NOISE
+LEVELS
+| Parameter | Engine Model
+LP613EG3
+| Sound pressure level | at1m | ≤95dB(A)
+APPROXIMATE DIMENSIONS AND WEIGHT
+| Engine model | LP613EG3
+| Dry weight | kg | 1354
+| lb | 2979
+| Length (A) | mm | 2248
+| in | 87.7
+| Width (B) | mm | 1155
+| in | 45.0
+| Height (C) | mm | 1482
+| in | 57.8
+| TYPICAL PACKING | CASE
+DIMENSIONS
+| Engine | &Radiator packing case dimensions
+Container quantities
+( Engine with Radiator)
+| L*W*H(mm) | 20FT | 40FT | 40HQ
+| 2215*1156*1636 | 5 sets | 10 sets | 10 sets
+| Head Office | Distributor Address
+Lister Petter Engine Company Limited
+Rutland House, Minerva Business Park,
+| Lynch Wood, Peterborough, PE2 6PZ. | enquiry@listerpetter.com
+www.listerpetter.com
+| P027-10735 | SEP. | 2023
+| Lister Petter Engine Company have made efforts to ensure that the informationin this data sheet is accurate but reserve the right | to
+amend specifications and information without notice and without obligation or liability.

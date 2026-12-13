@@ -1,0 +1,321 @@
+TR Industrial Engines TDS                                                                      2
+
+TR2I2500VSC-WG I 17.3 kWm IFN          TR2I2500VS-CUSTOM I 19.0 kWm IOFN
+Including keyswitch panel              Including SAE4 J620 7.5” engine connection and (WA)
+                                       electric start panel
+
+TR2I2500VSC-FB I 17.3 kWm IFN          TR2I2500VSC-CUSTOM I 17.3 kWm IFN
+Including 13.5 litre fuel tank option  Including (BE) over centre clutch, (WA) electric start
+                                       panel and (FB) fuel tank
+
+TR3I2500VS-NA I 28.5 kWm IFON          TR3I2500VS-AE I 28.5 kWm IFON
+Including exhaust silencer             Including heavy duty air cleaner
+TR Industrial Engines TDS                                                                                                                                                         3
+
+VARIABLE SPEED POWER - ISO3046 CONTINUOUS RATING (IFN)                                                                            RATING DEFINITIONS
+                                                                                                                                  TO ISO 3046
+Model r/min 1000 1200 1500 * 1800 * 2000 2200 2500
+                                                                                                                                  ISO Standard Conditions
+     kW   4.1              4.7  5.5                                 6.7  7.3  7.9  8.6                                            Barometric pressure 100 kPa
+                                                                                                                                  Relative humidity 30%
+TR1                                                                                                                               Ambient air temperature at the inlet
+                                                                                                                                  manifold 25°C
+     bhp  5.5              6.3  7.4                                 9.0  9.8  10.6 11.5
+                                                                                                                                  Variable Speed (Fuel Stop):
+     kW   6.4              8.7  11.0 13.1 14.5 15.7 17.3                                                                          Continuous Power (IFN)
+                                                                                                                                  The maximum power in kW which the
+TR2                                                                                                                               engine is capable of delivering continuously
+                                                                                                                                  at the stated crankshaft speed, under ISO
+     bhp  8.6              11.7 14.8 17.6 19.4 21.1 23.2                                                                          3046 standard conditions, and with the
+                                                                                                                                  provisions specified in item (1) above, but
+     kW   10.0 13.1 16.8 20.2 22.2 23.7 25.9                                                                                      with the fuel limited so that the fuel stop
+                                                                                                                                  power cannot be exceeded.
+TR3                                                                                                                               Variable Speed (Fuel Stop):
+                                                                                                                                  Overload Power (IOFN)
+     bhp 13.4 17.6 22.5 27.1 29.8 31.8 34.7                                                                                       The maximum power in kW which the engine
+                                                                                                                                  is capable of delivering intermittently at the
+VARIABLE SPEED POWER - ISO3046 FUEL STOP RATING (IOFN)                                                                            stated crankshaft speed for a period not
+                                                                                                                                  exceeding one hour in any period of twelve
+Model r/min 1000 1200 1500 * 1800 * 2000 2200 2500                                                                                hours of continuous running, immediately
+                                                                                                                                  after working at the continuous power,
+     kW   4.5              5.2  6.1                                 7.4  8.0  8.7  9.5                                            under ISO 3046 standard conditions and
+                                                                                                                                  with the provisions specified for continuous
+TR1                                                                                                                               power in item (3) above, but with the fuel
+                                                                                                                                  limited so that the fuel stop power cannot
+     bhp  6.0              6.9  8.1                                 9.9  10.8 11.7 12.7                                           be exceeded.
+
+     kW   7.0              9.6  12.1 14.4 16.0 17.3 19.0
+
+TR2
+
+     bhp  9.4              12.8 16.2 19.3 21.4 23.2 25.5
+
+     kW   11.0 14.4 18.5 22.2 24.4 26.1 28.5
+
+TR3
+
+     bhp 14.8 19.3 24.8 29.8 32.7 35.0 38.2
+
+* For fixed speed engines the powers at these speeds are the same.
+
+  VARIABLE SPEED TORQUE - ISO3046 CONTINUOUS RATING (IFN)
+
+Model r/min 1000 1200 1500 1800 2000 2200 2500
+
+                Nm 39.2 37.4 35.0 35.5 34.9 34.3 32.8
+ TR1
+
+               lbf ft 28.9 27.6 25.8 26.2 25.7 25.3 24.2
+
+                Nm 61.1 69.2 70.0 69.5 69.2 68.1 66.1
+ TR2
+
+               lbf ft 45.1 51.1 51.6 51.3 51.1 50.3 48.7
+
+                Nm 95.5 104.2 106.9 107.2 106.0 102.9 98.9
+ TR3
+
+               lbf ft 70.4 76.9 78.9 79.0 78.2 75.9 73.0
+
+      VARIABLE SPEED TORQUE - ISO3046 FUEL STOP RATING (IOFN)
+
+    Model r/min 1000 1200 1500 1800 2000 2200 2500
+
+                    Nm 43.1 41.1 38.5 39.1 38.3 37.7 36.1
+      TR1
+
+                    lbf ft 31.8 30.3 28.4 28.8 28.3 27.8 26.7
+
+                    Nm 67.2 76.2 77.0 76.4 76.2 75.0 72.7
+      TR2
+
+                    lbf ft 49.6 56.2 56.8 56.4 56.2 55.3 53.6
+
+                    Nm 105.0 114.7 117.6 117.9 116.6 113.2 108.8
+      TR3
+
+                    lbf ft 77.5 84.6 86.8 86.9 86.0 83.5 80.3
+
+Note: Minimum full load continuous speed is 1500 r/min.
+
+Notes:
+1. Power ratings (measured at the fl ywheel) and fuel consumptions, apply to a fully run-in, non-derated engine without
+power absorbing accessories or transmission equipment.
+2. The overload capability applies to a fully run-in engine. This is normally attained after a running period of about 50 hours.
+TR Industrial Engines TDS                                                                                                  4
+
+                   FIXED SPEED POWER OUTPUTS - ISO3046                               Fixed Speed: Continuous Power (ICN)
+                                                                                     The power in kW which the engine is
+                                                      Engine Power (ISO3046)         capable of delivering continuously at
+                                                                                     the stated crankshaft speed, under ISO
+Engine      Speed,               Power             Gross                  Net        3046 standard conditions, measured at
+Model       r/min                                                                    the flywheel without power-absorbing
+                                                                                     accessories, provided that the engine
+  TR1                                        kWm          bhp   kWm            bhp   is overhauled and maintained in good
+                                                                                     operating condition and that fuel to BS EN
+Engine      1500               Continuous    5.5          7.4        5.5       7.4   590 Class A1 or A2, and lubricating oils to
+Model                           Fuel Stop                                            the correct performance specification and
+                                             6.1          8.2        6.1       8.2   viscosity classification as recommended by
+  TR2                                                                                Lister Petter Limited are used.
+            1800               Continuous    6.7          9.0        6.7       9.0   Fixed Speed (Fuel Stop):
+Engine                          Fuel Stop                                            Overload Power (ICXN)
+Model                                        7.4          9.9        7.4       9.9   The maximum power in kW which the engine
+                                                                                     is capable of delivering intermittently at the
+  TR3                                                 Engine Power (ISO3046)         stated crankshaft speed for a period not
+                                                                                     exceeding one hour in any period of twelve
+            Speed,               Power             Gross                  Net        hours of continuous running, immediately
+            r/min                                                                    after working at the continuous power,
+                                                                                     under ISO 3046 standard conditions and
+                                             kWm          bhp   kWm            bhp   with the provisions specified for continuous
+                                                                                     power in item (1) above, but with the fuel
+            1500               Continuous    11.0         14.7  11.0           14.7  limited so that the fuel stop power cannot
+                                Fuel Stop                                            be exceeded.
+                                             12.1         16.2  12.1           16.2
+                                                                                     Derating
+            1800               Continuous    13.1         17.6  13.1           17.6  For non-standard site conditions, reference
+                                Fuel Stop                                            should be made to relevant BS, ISO & DIN
+                                             14.4         19.3  14.4           19.3  standards.
+                                                                                     Power Standards
+                                                      Engine Power (ISO3046)         The engine performance corresponds
+                                                                                     to ISO 3046, BS 5514 and DIN 6271. The
+            Speed,               Power             Gross                  Net        technical data applies to an engine without
+            r/min                                                                    cooling fan and operating on a fuel with
+                                                                                     calorific value of 42.7 MJ/kg (18360 BTU/
+                                             kWm          bhp   kWm            bhp   lb) and a density of 0.84 kg/litre (7.01 lb/US
+                                                                                     gal, 8.42 lb/lmp gal).
+            1500               Continuous    16.8         22.5  16.8           22.5
+                                Fuel Stop
+                                             18.5         24.8  18.5           24.8
+
+            1800               Continuous    20.2         27.1  20.2           27.1
+                                Fuel Stop
+                                             22.2         29.8  22.2           29.8
+
+                                 TECHNICAL DATA
+
+Model                                        TR1             TR2             TR3
+                                                            Direct          Direct
+Type of fuel injection                       Direct
+                                                               2               3
+Number of cylinders                          1             Natural         Natural
+
+Aspiration                                   Natural         Anti            Anti
+                                                          clockwise       clockwise
+Direction of rotation                           Anti
+looking on flywheel end                      clockwise      98.42           98.42
+                                                            3.875           3.875
+Nominal cylinder bore               mm       98.42          101.6           101.6
+
+                                    in       3.875            4.0             4.0
+                                                             1.55            2.32
+Stroke                              mm       101.6          94.35          141.52
+                                                            15.5:1          15.5:1
+                                    in       4.0             850             850
+                                                             110             110
+Total cylinder capacity             litre    0.773           132             132
+                                                             290             290
+                                    in 3     47.17            2.5             3.0
+                                                              1.0             1.2
+Compression ratio                            15.5:1           4.6             7.5
+                                                              1.8             2.9
+Minimum idling speed                r/min    850              2.0             2.0
+                                                              29              29
+Number of flywheel ring gear teeth           110
+
+Crankshaft end thrust               kgf      132
+(maximum continuous)
+                                    lbf      290
+
+Crankcase vacuum (minimum)          mbar     2.0
+
+                                    in H2O   0.8
+
+Crankcase vacuum (average)          mbar     3.5
+
+                                    in H2O   1.4
+
+Lubricating oil pressure (mean)     bar      2.0
+
+with the oil at 110°C (230°F)       lbf/in2  29
+TR Industrial Engines TDS                                                                                                                                   5
+
+                                               ENGINE EXHAUST SYSTEM DETAIL
+
+                         Parameter                                                                            Engine Model
+
+Maximum allowed back pressure (kPa)                   TR1                                                     TR2                                   TR3
+Bosch smoke level at rated output                                                                                                                  10.3
+Exhaust gas temperature, continuous (°C)              10.3                                                    10.3                                  5.5
+Exhaust gas temperature, overload (°C)                                                                                                              520
+Exhaust pipe diameter - recommended O/D               5.5                                                     5.5                                   550
+                                                                                                                                                    48
+                                                      520                                                     520
+                                                                                                                                                    TR3
+                                                      550                                                     550                               ≤ 93 dB(A)
+
+                                                      48                                                      48                                    TR3
+                                                                                                                                                    5.5
+                         Parameter                    ENGINE NOISE LEVELS                                     Engine Model                          6.0
+Sound pressure level at 1m                                                                                          TR2
+                                                                 TR1                                                                                TR3
+                                                             ≤ 94 dB(A)                                         ≤ 93 dB(A)
+                                                                                                                                                    160
+                                      ENGINE LUBRICATING OIL SYSTEM DETAIL                                                                          200
+                                                                                                                                                    30
+                    Parameter                                                                                 Engine Model                          43
+                                                                                                                                                    530
+                                                      TR1                                                     TR2                                   82
+
+Lubrication method                                                                                            Pressure
+
+Sump capacity (L)                                                                                             4.0
+
+Total capacity (L)                                                                                            4.5
+
+Oil filter type                                                                                               Full flow paper element
+
+Oil consumption (g/kW h)                                                                                      ≤ 0.25
+
+Lubrication oil temperature (°C)                                                                              120 (max. 135)
+
+Lubrication oil pressure at running conditions (kPa)                                                          100-450
+
+Oil pump type                                                                                                 Plunger type
+
+Maximum operation angle (degrees)                                                                             Front / Rear / Fuel Pump Up 15 /
+                                                                                                                     Manifold Down - 10
+
+                                               ENGINE COOLING SYSTEM DETAIL
+
+                         Parameter                                                                            Engine Model
+Cooling method
+Cooling fan                                           TR1                                                     TR2
+Cooling package operating
+temperatures                                                                                                  Air
+Maximum cooling airflow (litres/sec)
+                                                                                                              Flywheel
+Maximum cowling pressure (mmWG)
+                                          °C                                                                  40
+Ducting sectional area
+                                      1500 r/min      70                                                      110
+
+                                      1800 r/min      90                                                      130
+
+                                      1500 r/min      25                                                      30
+
+                                      1800 r/min      37                                                      43
+
+                                      cm2             190                                                     330
+
+                                          in2         30                                                      51
+
+Note:
+The duct trunking must be the same cross sectional area throughout its length
+For trunking lengths greater than 1.5m (5ft) then the above figures are multiplied by the following factors:
+
+  * 1.5m - 3.0m (5-10ft) x1.4
+  * 3.0m - 7.5m (10-25ft) x2.25
+  * 7.5m - 15.0m (25-50ft) x3.5
+TR Industrial Engines TDS                                                                                                                     6
+
+                            VARIABLE SPEED I CONTINUOUS POWER FUEL CONSUMPTION (IFN)
+
+Model  r/min                  1000  1200                           1500  1800                           2000  2200                2500
+
+       g/kWhr                 253   243                            239   240                            242   243                 245
+
+TR1
+
+       l/h                    1.2   1.4                            1.6   1.9                            2.1   2.3                 2.5
+
+       g/kWhr                 249   240                            236   237                            238   239                 241
+
+TR2
+
+       l/h                    1.9   2.5                            3.1   3.7                            4.1   4.5                 5.0
+
+       g/kWhr                 246   238                            230   229                            231   234                 237
+
+TR3
+
+       l/h                    2.9   3.7                            4.6   5.5                            6.1   6.6                 7.3
+
+Optional Accessories
+
+As part of your engine package from Lister Petter, we can offer you a full range of optional accessories to enhance your engine.
+Please consult Lister Petter for full details.
+
+(CA) SAE 4 - SAE 5 Adapter    (CL) SAE J620 7.5” Drive Member           (FA) 8.25L Fuel Tank                  (HP) Gear end hydraulic power
+(CB) SAE 4 Spacer Ring        (CM) SAE J620 6.5” Drive Member           (FB) 13L Fuel Tank                          take-off
+
+                              * Use with SAE Adapter (CA, CB)
+
+(WG) Keyswitch Start Panel    (WI) Start Panel with 12V hr Recorder (EK) 12V Starter Motor                    (JE) 12V Fuel Control Solenoid
+                                                                                (EL) 24V Starter Motor        (JQ) 24V Fuel Control Solnoid
+
+(NA) Engine mounted exhaust   (JA) Engine temperature switch            (EA) Short Starting Handle (TR1) Service Kits
+silencer                      (JD) Oil pressure switch *                (EB) Long Starting Handle (TR2/3) 500, 1000, 2000, 4000 & 6000 hrs
+(NJ) Exhaust outlet bend *
+                              * Included oil distribution block -
+* Included in NA exhaust kit   Not shown
+

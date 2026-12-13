@@ -1,0 +1,128 @@
+Natural Gas Engines
+
+LP4B27NG1 Natural Gas
+Engine
+
+PRIME  28kW @1500 RPM
+
+PRIME  28kW @1800 RPM
+
+ENGINE BASIC DATA                           Remark: Photos are for reference only, please
+      Type                                  refer to the actual product
+      Bore / Stroke (mm)
+      Piston displacement (L)                      4-stroke-cycle, in-line, 4 cylinders
+      Compression Ratio                                             90 / 105
+      Aspiration                                                       2.7
+      Rated speed (rpm)                                             10.5 : 1
+      Direction of rotation (flywheel end)                          Natural
+      Flywheel housing
+      Flywheel diameter                                           1500/1800
+      Number of flywheel teeth                                        CCW
+      Ignition system                                                 SAE4
+      Ignition order                                                   7.5”
+      Governor type                                                    115
+
+WEIGHTS AND DIMENSIONS                                          Digital ignition
+      Net weight (kg)                                               1-3-4-2
+      Length X Width X Height (mm)                                    ECU
+
+                                                                       280
+                                                               1115×695×880
+
+                                                                             1
+                                                                                                              2
+
+ENGINE PERFORMANCE DATA                                          100     75                            50
+         Load (%)                                               74.7    56.3                          37.8
+         Input gas energy (kW)                                   28      21                            14
+         Engine power (kW)                                       13      9.8                           6.5
+         Brake mean effective pressure (bar)                     8.1     6.1                           4.1
+         Gas consumption (m³/h)                                 12 : 1  12 : 1                        11 : 1
+         Air to fuel ratio                                      11.9     9.3                           6.4
+         Heat rejection to jacket water (kW)                     5.6     4.2                           2.8
+         Heat rejection to aftercooler (kW)                     24.3    18.0                          11.7
+         Heat rejection to exhaust (kW)                          4.9     3.8                           2.8
+         Heat rejection to atmosphere (kW)
+                                                                37.5    37.3                          37
+EFFICIENCY
+         Mechanical efficiency (%)                              48.5    48.5                          48
+         Thermal efficiency (%)
+         Total efficiency (%)                                   86      85.8                          85
+
+ENGINE EMISSIONS DATA                                                   <500 mg/Nm³
+         NOx @(5% oxygen content, 100% load)                            <650 mg/Nm³
+         CO @(5% oxygen content, 100% load)
+                                                                                  Natural gas
+GASEOUS FUEL SYSTEM                                                     Pipeline quality natural gas
+         Gaseous fuel type
+         Acceptable gas fuel                                                       Standard
+         Combustion system type                                                       ≥20
+         Minimum fuel supply pressure (kPa)                                           <80
+         Maximum fuel supply pressure (kPa)                                          +/-3%
+         Maximum fuel pressure variation                                              ≤40
+         Maximum fuel temperature (℃)                                                  80
+         Minimum Gas methane number (MN)                                               33
+         Minimum low heat value (LHV, MJ/m³)
+                                                                        122
+INTAKE AND EXHAUST SYSTEM                                                6.5
+         Combustion air inlet flow rate (m³/h)                          129
+         Maximum allowable intake air restriction (kPa)                 293
+         Intake manifold pressure (kPa)                                 680
+         Exhaust gas flow rate (m³/h)                                   10±1
+         Exhaust stack temperature (°C)
+         Exhaust system backpressure (maximum allowable) (kPa)
+                                                                                                                                                                                           3
+
+LUBRICATION SYSTEM                                                                       100~250
+      Oil pressure @ low idle (kPa)                                                      250~450
+      Oil pressure @ rated speed (kPa)
+      Maximum allowable oil temperature (℃)                                                  120
+      Lube oil consumption (g/kW·h)                                                         ≤0.6
+      Total system capacity (including filter) (L)
+                                                                                              8
+COOLING SYSTEM
+      Engine coolant capacity (L)                                                            4.5
+      Radiator coolant capacity (L)                                                          7.5
+      Total coolant capacity (L)                                                             12
+
+ENGINE NOISE DATA - @ 100% LOAD                                                         ≤96 dB (A)
+      Noise level @ 1 m
+
+*Note: Due to the difference in gas composition, the above data is for reference only.
+
+Technical parameters:    Based on ISO-3046          1000 mbar or 100 m above sea level
+Applicable standards:    Air pressure:              25°C or 298 K
+Standard conditions:     Air temperature:           30%
+                         Relative humidity:
+Engine output derating:
+                         for plants installed at > 500 m above sea level and/or intake temperature >
+Gas quality:
+                         30°C, the reduction of engine power is determined for each project.
+
+                         according to TA
+
+                         Gas flow                   mbar
+                         pressure:
+
+Ratings Definitions
+Standby
+Output available with varying load for the duration of the interruption of the normal source power. Average power
+output is 70% of the standby rated kWe. Typical operation is 200 hours per year, with maximum expected usage of 500
+hours per year.
+Prime
+Output available with varying load for an unlimited time. Average power output is 70% of the prime rated kWe. Typical
+peak demand is 100% of prime rated kWe with 10% overload capability for emergency use for a maximum of 1 hour in 12.
+Overload operation cannot exceed 25 hours per year.
+Continuous
+Output available with non-varying load for an unlimited time. Average power output is 70-100% of the continuous rated
+kWe. Typical peak demand is 100% of continuous rated kWe for 100% of the operating hours.
+
+Head Office                                         Distributor Address
+Lister Petter Engine Company Limited
+
+Rutland House, Minerva Business Park,                                                   enquiry@listerpetter.com
+Lynch Wood, Peterborough, PE2 6PZ.                                                        www.listerpetter.com
+
+                                                    Lister Petter Engine Company have made efforts to ensure that the information in this data sheet is accurate but reserve the right to
+                                                    amend specifications and information without notice and without obligation or liability.
+

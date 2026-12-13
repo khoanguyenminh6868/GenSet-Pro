@@ -1,0 +1,140 @@
+TR engines TDS                                                                                                                                                                    2
+
+                    POWER OUTPUTS TO ISO3046                                                                                      RATING DEFINITIONS
+
+                                   Engine Power                                                                                   TO ISO 3046
+
+Speed,     Power            TR1                       TR2                                                                         ISO Standard Conditions
+r/min
+        Continuous  Gross          Net         Gross       Net                                                                    Barometric pressure 100 kPa
+ 1500    Fuel stop                                                                                                                Relative humidity 30%
+ 1800               kWm bhp kWm bhp kWm bhp kWm bhp                                                                               Ambient air temperature at the inlet
+ 2000   Continuous                                                                                                                manifold 25°C
+ 2500    Fuel stop  5.5 7.4 5.5 7.4 11.0 14.8 11.0 14.8
+Speed,                                                                                                                            Fixed Speed: Continuous Power (ICN)
+r/min   Continuous  6.1 8.2 6.1 8.2 12.1 16.2 12.1 16.2
+ 1500    Fuel stop                                                                                                                The power in kW which the engine is
+ 1800               6.7 9.0 6.7 9.0 13.1 17.6 13.1 17.6                                                                           capable of delivering continuously at
+ 2000   Continuous                                                                                                                the stated crankshaft speed, under ISO
+ 2500    Fuel stop  7.4 9.9 7.4 9.9 14.4 19.3 14.4 19.3                                                                           3046 standard conditions, measured at
+                                                                                                                                  the flywheel without power-absorbing
+           Power    7.3 9.8 7.3 9.8 14.5 19.4 14.5 19.4                                                                           accessories, provided that the engine
+                                                                                                                                  is overhauled and maintained in good
+        Continuous  8.0 10.7 8.0 10.7 16.0 21.5 16.0 21.5                                                                         operating condition and that fuel to BS EN
+         Fuel stop                                                                                                                590 Class A1 or A2, and lubricating oils to
+                    8.6 11.5 8.6 11.5 17.3 23.2 17.3 23.2                                                                         the correct performance specification and
+        Continuous                                                                                                                viscosity classification as recommended by
+         Fuel stop  9.5 12.7 9.5 12.7 19.0 25.5 19.0 25.5                                                                         Lister Petter Limited are used.
+
+        Continuous          TR3                                                                                                   Fixed Speed (Fuel Stop):
+         Fuel stop                                                                                                                Overload Power (ICXN)
+                    Gross          Net
+        Continuous                                                                                                                The maximum power in kW which the engine
+         Fuel stop  kWm bhp kWm bhp                                                                                               is capable of delivering intermittently at the
+                                                                                                                                  stated crankshaft speed for a period not
+                    16.8 22.5 16.8 22.5                                                                                           exceeding one hour in any period of twelve
+                                                                                                                                  hours of continuous running, immediately
+                    18.5 24.8 18.5 24.8                                                                                           after working at the continuous power,
+                                                                                                                                  under ISO 3046 standard conditions and
+                    20.2 27.1 20.2 27.1                                                                                           with the provisions specified for continuous
+                                                                                                                                  power in item (1) above, but with the fuel
+                    22.2 29.8 22.2 29.8                                                                                           limited so that the fuel stop power cannot
+                                                                                                                                  be exceeded.
+                    22.2 29.8 22.2 29.8
+                                                                                                                                  Variable Speed (Fuel Stop):
+                    24.4 32.7 24.4 32.7                                                                                           Continuous Power (IFN)
+
+                    25.9 34.7 25.9 34.7                                                                                           The maximum power in kW which the
+                                                                                                                                  engine is capable of delivering continuously
+                    28.5 38.2 28.5 38.2                                                                                           at the stated crankshaft speed, under ISO
+                                                                                                                                  3046 standard conditions, and with the
+                    VARIABLE SPEED | TORQUE                                                                                       provisions specifi ed in item (1) above, but
+                                                                                                                                  with the fuel limited so that the fuel stop
+ Variable Speed     r/min   1500        1800     2000      2500                                                                   power cannot be exceeded.
+TR1                                              38.2      36.3
+                    Nm      38.8         39.2    28.2      26.8                                                                   Variable Speed (Fuel Stop):
+                                                 76.4      72.6                                                                   Overload Power (IOFN)
+                    lbf ft  28.6         28.9    56.3      53.5
+                                                 116.5     108.9                                                                  The maximum power in kW which the engine
+TR2     Fuel Stop   Nm      77.0         76.4    85.9      80.3                                                                   is capable of delivering intermittently at the
+                                                                                                                                  stated crankshaft speed for a period not
+                    lbf ft  56.8         56.3                                                                                     exceeding one hour in any period of twelve
+                                                                                                                                  hours of continuous running, immediately
+TR3                 Nm      117.8       117.8                                                                                     after working at the continuous power,
+                                                                                                                                  under ISO 3046 standard conditions and
+                    lbf ft  86.9         86.9                                                                                     with the provisions specified for continuous
+                                                                                                                                  power in item (3) above, but with the fuel
+* For fixed speed engines the powers at these speeds are the same.                                                                limited so that the fuel stop power cannot
+                                                                                                                                  be exceeded.
+Notes:
+1. Power ratings (measured at the fl ywheel) and fuel consumptions, apply to a fully run-in, non-derated engine without           Derating
+power absorbing accessories or transmission equipment.
+2. The overload capability applies to a fully run-in engine. This is normally attained after a running period of about 50 hours.  For non-standard site conditions, reference
+                                                                                                                                  should be made to relevant BS, ISO & DIN
+                                                                                                                                  standards.
+TR engines TDS                                                                      3
+
+                                    TECHNICAL DATA
+
+                                                  TR1            TR2        TR3
+                                                                Direct     Direct
+Type of fuel injection                            Direct
+                                                                   2          3
+Number of cylinders                               1            Natural    Natural
+
+Aspiration                                        Natural        Anti       Anti
+                                                              clockwise  clockwise
+Direction of rotation looking on flywheel end        Anti
+                                                  clockwise     98.42      98.42
+                                                                3.875      3.875
+Nominal cylinder bore               mm            98.42         101.6      101.6
+
+                                    in            3.875           4.0        4.0
+                                                                 1.55       2.32
+Stroke                              mm            101.6         94.35     141.52
+                                                                15.5:1     15.5:1
+                                    in            4.0            850        850
+                                                                 110        110
+Total cylinder capacity             litre         0.773          132        132
+                                                                 290        290
+                                    in 3          47.17           2.5        3.0
+                                                                  1.0        1.2
+Compression ratio                                 15.5:1          4.6        7.5
+                                                                  1.8        2.9
+Minimum idling speed                r/min         850             2.0        2.0
+                                                                  29         29
+Number of flywheel ring gear teeth                110             1.0        1.0
+                                                                 14.5       14.5
+Crankshaft end thrust               kgf           132
+(maximum continuous)
+                                    lbf           290
+
+Crankcase vacuum (minimum)          mbar          2.0
+
+                                    in H2O        0.8
+
+Crankcase vacuum (average)          mbar          3.5
+
+                                    in H2O        1.4
+
+Lubricating oil pressure (mean)     bar           2.0
+
+with the oil at 110°C (230°F)       lbf ft2       29
+
+                                    bar           1.0
+Lubricating oil pressure at idle lbf ft2 14.5
+
+            APPROXIMATE FUEL CONSUMPTION | 100% LOAD
+
+Speed,                   TR1                      TR2                    TR3
+r/min
+            g/kWh              l/h         g/kWh         l/h  g/kWh           l/h
+ 1500
+ 1800       229                1.5           237         3.1  230             4.6
+ 2000
+ 2500       238                1.9           237         3.7  229             5.5
+
+            242                2.1           238         4.1  231             6.1
+
+            244                2.5           238       4.9    237             7.3
+

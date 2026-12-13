@@ -1,0 +1,546 @@
+Energy Storage
+System
+APPLICATIONS
+| Company Background | 01
+Professional Power Solution Provider
+| Client End | 03
+Solar Energy Storage
+Energy Storage Power Station
+| Generation-Side End | 07
+Generation-Side Energy Storage
+Integrated PV Energy Storage Station
+| Transmission & Distribution | 09
+Power Station ESS Solutions
+Grid Station Area ESS Solutions
+| Microgrid | 11
+Solar Energy BESS Charging Station
+| CBEOSNS TENTS | BESS | 14
+1 Hour Impact Load Regulation
+24 Hours Profile Construction Side
+| 01 | 02
+| 03 | 04
+| CLIENT END | •
+Solar Energy Storage
+| Cloud | Dispatching
+AC cable
+| platform | EMS
+| platform | DC cable
+COMN cable
+| Grid | Transformer
+| BESS | BESS
+Load
+| PV | PV
+| Applications: | Recommended products:
+| • Electricity for remote areas | Option 1: BESS series (All-in-one
+solutions)
+• Residential
+• Commercial and industrial electricity
+• Electricity for public places
+| • | Energy Storage Power Station
+AC cable
+| Cloud | EMS
+| Dispatching | DC cable
+| • Overview | platform | platform
+COMN cable
+The Lister Petter string energy storage system can provide customers with peak-to-valley arbitrage mode and
+backup power guarantees, as well as dynamic capacity expansion. This system can be applied to household energy
+storage, large industrial and commercial settings, 5G base stations, micro-grids, virtual power plants, and other
+livelihood areas. It helps customers reduce electricity costs, provides emergency protection, and promotes green
+| energy for the benefit of all. | Grid
+Transformer
+| BESS | BESS
+Load
+| Applications: | Recommended
+products:
+| • Peak shaving | Option 1: BESS
+| series (All-in-one | solutions)
+• Load balancing
+• Backup power
+| Self-consumption | Time-of-use optimisation
+Reduce electricity costs
+| 05 | 06
+| GENERATION-SIDE END | •
+| Generation-Side | Energy
+Storage
+| Cloud | Dispatching
+AC cable
+| platform | EMS
+| platform | DC cable
+COMN cable
+Grid
+| BESS | BESS
+| Transformer | Transformer | Transformer | Transformer | Transformer
+| BESS | BESS
+| Thermal | Wind
+Photovoltaic
+| Power Plants | Power Plants | Power Plants
+| Applications: | Recommended products:
+| • Load shifting | • Black
+| start | capability
+• BESS series (All-in-one solutions)
+• Renewable energy integration
+• Capacity Stability
+• Frequency regulation
+• Integrated PV Energy Storage Station
+| Cloud | Dispatching
+AC cable
+| platform | EMS
+| platform | DC cable
+| • Overview | COMN cable
+Energy storage plants play an important role on the generation side by providing a buffer between electricity
+generation and consumption. They allow excess energy to be stored when demand is low and released when demand
+| intermittent renewable energy sources such as wind and solar. By storing excess energy generated during periods of | Grid
+high production, energy storage power plants ensure a consistent supply of electricity when these sources are not producing.
+| Transformer | BESS
+| PV | Transformer
+| BESS | PV
+| BESS | PV
+| BESS | PV
+| Applications: | Recommended
+products:
+| • Renewable energy integration | • BESS + MPPT
+| Load shifting | Renewable
+| Capacity stability | • Capacity Stability
+| energy integration | • Frequency regulation
+| 07 | 08
+| TRANSMISSION & DISTRIBUTION END | •
+Power Station ESS Solutions
+| Cloud | Dispatching
+AC cable
+| platform | EMS
+| platform | DC cable
+COMN cable
+Grid
+| Transformer | Transformer
+| BESS | Transformer
+| BESS | Transformer
+BESS
+| BESS | BESS | BESS
+Thermal
+Power Plants
+| Applications: | Recommended products:
+| • Peak shaving | • BESS series (All-in-one solutions)
+• Frequency regulation
+• Black start capability
+• Ancillary services
+| • | Grid
+| Station | Area
+| ESS | Solutions
+| Cloud | Dispatching
+AC cable
+| platform | EMS
+| platform | DC cable
+COMN cable
+• Overview
+A grid-scale energy storage plant plays a crucial role in improving the reliability and stability of the electricity grid.
+These power plants store excess energy during periods of low demand and release it during periods of high demand,
+| helping to balance supply and demand on the grid. This capability reduces the need for expensive and less efficient | Grid
+Transformer
+peaking power plants, which are typically used only during periods of high demand.
+| Transformer | BESS
+| C&I | C&I
+| Distributed | PV
+Charging
+stations
+| Applications: | Recommended products:
+| • Peak shaving | • Ancillary
+| services | • BESS + stransformer
+• Renewable energy integration
+• Frequency regulation
+• Black start capability
+| Peak shaving | Black start capability
+Ancillary services
+| 09 | 10
+| MICROGRID ESS | SOLAR ENERGY BESS CHARGING STATION
+| • | Microgrid ESS
+| • | Solar
+| Energy | BESS
+| Charging | Station
+| Cloud | EMS
+| Dispatching | AC cable | AC cable
+| platform | platform
+| DC cable | Cloud
+| Dispatching | DC cable
+| COMN cable | platform
+| EMS | platform
+COMN cable
+| Grid | Transformer
+| Thermal | BESS
+| Grid | Transformer
+DC BUS
+power plants
+| PV | BESS
+Charging stations
+| PV | Applications:
+Recommended products:
+| Applications: | Recommended products:
+| • Providing backup power | Option 1:BESS + MPPT
+| • Remote communities | Option 1:BESS + MPPT
+| • Integrating renewable energy | Option 2:BESS series (All-in-one solutions)
+| • Hospitals and emergency | services
+• Reducing peak demand
+| Option 2:BESS series (All-in-one | solutions)
+| • Improving energy sustainability | • Creating
+microgrids
+• Data centers
+• Industrial parks
+| 11 | 12
+| Demonstrations | BESS
+| Hybrid Commercial and Industrial | ESS
+Energy Storage Power Station
+Providing backup power
+•
+400kW / 800kWh
+| • | All-in-one design with a high degree
+| of | integration.
+•
+sizes.
+•
+| Energy Storage Power Station | •
+| MPPT Solar controller available as | an
+option
+| Peak shaving | Load balancing
+Backup Power
+•
+| 1.20MW / 2.4mWh | • Patented air duct design, intelligent air cooling,
+Energy Storage Power Station
+Reducing peak demand
+| • | Applications
+200kW / 400kWh
+| Self-Consumption | Demand
+| Charge | Back Up
+Generation-Side Energy Storage
+| Load shifting | Capacity Stability
+Frequency regulation
+| DG+BESS | Micro-grid
+| Smooth | output
+Shaving
+150kW / 300kWh
+| 13 | 14
+| • 1 Hour Impact Load Regulation | •
+Applications
+| Construction | Mine
+Engine Power
+Impact Load
+| 0h | 10m | 20m | 30m | 40m | 50m | 60m
+| Leasing | Port
+| Feul | Provide
+| Battery Provide | Solar Provide
+| • 24 Hours | Profile
+| Construction | Side
+| Oil field | Hospital
+| Power(kW) | Advantages
+Energy Management
+Optimized system performance
+50-100% impact load regulation ability improvement
+(Determined by BESS size)
+| Quiet Technology | Cost Savings
+Load
+| The perfect choice for noise-sensitive applications and | Optimize fuel consumption and reduce the running time
+| 0h | 3h | 6h | 9h | 12h | 15h | 18h | 21h | 24h
+| worksites, especially for overnight operation allowing | of engine. 30-50% fuel will be saved cause Engine will
+| increased productivity. | always running at high efficiency.
+Provide
+| Feul | Provide
+| Battery Provide | Solar Provide
+| 15 | 16
+| BESS SPECIFICATION | BESS SPECIFICATION
+| All in One Series | All in One Series
+| Distributed Air Cooled BESS | System
+| Distributed Air Cooled BESS | System
+| Model | LP50BESS | LP100BESS | LP200BESS
+| Model | LP250BESS | LP350BESS | LP400BESS
+| AC Output | AC Output
+| AC Voltage Range | 230-400VAC +/-2% | 230-400VAC +/-2% | 230-400VAC +/-2%
+| AC Voltage Range | 230-400VAC +/-2% | 230-400VAC +/-2% | 230-400VAC +/-2%
+| Frequency Range | 50Hz +/-0.5% | 50Hz +/-0.5% | 50Hz +/-0.5%
+| Frequency Range | 50Hz +/-0.5% | 50Hz +/-0.5% | 50Hz +/-0.5%
+| Stored Battery Power | 50.4kWh | 107kWh | 215kWh
+| Stored Battery Power | 261kWh | 366kWh | 430kWh
+| Invertor Rated Power | 35kW | 50kW | 100kW
+| Invertor Rated Power | 125kW | 125kW | 200kW
+| Continuous Power @25ºC | 35kW | 50kW | 100kW | Continuous Power @25ºC | 125kW | 125kW | 200kW
+| Maximum Feed Through Current | 3*63A | 3*90A | 3*180A
+| Maximum Feed Through Current | 3*225A | 3*225A | 3*360A
+| AC Output | -
+| Invertor | AC Output
+| - | Invertor
+| AC Voltage Range | 190-300VDC | 600-850VDC | 630-900VDC
+| AC Voltage Range | 600-1000VDC | 1000-1500VDC | 【630-900VDC】*2
+| Input Frequency | 50Hz/60Hz±2.5Hz | 50Hz/60Hz±2.5Hz | 50Hz/60Hz±2.5Hz
+| Input Frequency | 50Hz/60Hz±2.5Hz | 50Hz/60Hz±2.5Hz | 【50Hz/60Hz±2.5Hz】*2
+| Maximum Feed Through | Current | 3*63A | 3*90A | 3*180A
+| Maximum Feed Through | Current | 3*225A | 3*225A | 【3*180A】*2
+| Weight | 35kg | 40kg | 50kg
+| Weight | 50kg | 115kg | 【50kg】*2
+| Dimension(mm) | 480(W)*173(H)*550(D) | 480(W)*176(H)*620(D) | 480(W)*176(H)*620(D)
+| Dimension(mm) | 520(W)*186(H)*680(L) | 750(W)*275(H)*820(D) | 960(W)*176(H)*620(D)
+| Connections | Connections
+| Input | 1*32A(3 phases) | 1*63A(3 phases) | 1*125A(3 phases)
+| Input | 1*250A Plastic shell breaker | 1*315A Plastic shell breaker | 1*375A(3 phases)
+| Output | 2*32A(3 phases) | 2*63A(3 phases) | 1*63A(3 phases)
+| Output | 1*63A(3 phases) | 2*63A(3 phases) | 2*63A(3 phases)
+| 1*63A(3 phases) | 1*125A(3 phases) | 2*125A(3 phases) | 2*125A(3 phases) | 2*125A(3 phases) | 【2*125A(3 phases)】*2
+| Battery | Battery
+| Charging & Discharging Cycle | Efficiency | 0.5 | 0.5 | 0.5
+| Charging & Discharging Cycle | Efficiency | 0.5 | 0.5 | 0.5
+| Cellular specification | 314Ah 51.2V | 280Ah 51.2V | 280Ah 51.2V
+| Cellular specification | 314Ah 51.2V | 314Ah 51.2V | 314Ah 51.2V
+| Usable Capacity | 16kWh | 14.3kWh | 14.3kWh
+| Usable Capacity | 16kWh | 16kWh | 16kWh
+| Norminal Output | 8kW | 7.15kW | 7.15kW
+| Norminal Output | 8kW | 8kW | 8kW
+| Norminal Voltage | 51.2VDC | 51.2VDC | 51.2VDC
+| Norminal Voltage | 51.2VDC | 51.2VDC | 51.2VDC
+| Efficiency | 95% | 95% | 95%
+| Efficiency | 95% | 95% | 95%
+| Battery Managment System | Yes | Yes | Yes
+| Battery Managment System | Yes | Yes | Yes
+| Active Balancing System | Yes | Yes | Yes
+| Active Balancing System | Yes | Yes | Yes
+| Voltage Range | 48.8-57.6V | 48.8-57.6V | 48.8-57.6V
+| Voltage Range | 48.8-57.6V | 48.8-57.6V | 48.8-57.6V
+| Communication Interfaces | RS485/CAN | RS485/CAN | RS485/CAN
+| Communication Interfaces | RS485/CAN | RS485/CAN | RS485/CAN
+| Life Span Cycle | 5000（+25℃，0.5C） | 5000（+25℃，0.5C） | 5000（+25℃，0.5C）
+| Life Span Cycle | 5000（+25℃，0.5C） | 5000（+25℃，0.5C） | 5000（+25℃，0.5C）
+| Weight | 103±1.5kg | 103±1.5kg | 103±1.5kg
+| Weight | 103±1.5kg | 103±1.5kg | 103±1.5kg
+| Dimension(mm) | 753.1(L)*476.0(W)*230.0(H) | 753.1(L)*476.0(W)*230.0(H) | 753.1(L)*476.0(W)*230.0(H)
+| Dimension(mm) | 753.1(L)*476.0(W)*230.0(H) | 753.1(L)*476.0(W)*230.0(H) | 753.1(L)*476.0(W)*230.0(H)
+| General Data | General Data
+| Dimension(mm) | 1350(W)*1500(H)*1100(D) | 1810(W)*1800(H)*1100+300(D) | 1810(W)*2250(H)*1100+300(D)
+| Dimension(mm) | 1100*1400*2400 | 10-Feet Containers | 10-Feet Containers
+| Weight | 1116kg | 1987kg | 2870kg
+| Weight | 2.6T | 4T | 8.5T
+| Compatible | Diesel
+| Generator | Compatible
+| Diesel | Generator
+| Rated Power | ≤25 kW | ≤50 kW | ≤100 kW
+| Rated Power | ≤125 kW | ≤175 kW | ≤200 kW
+| Rated Voltage | 400 / 480V | 400 / 480V | 400 / 480V
+| Rated Voltage | 400 / 480V | 400 / 480V | 400 / 480V
+| Rated Frequency | 50 / 60 Hz | 50 / 60 Hz | 50 / 60 Hz
+| Rated Frequency | 50 / 60 Hz | 50 / 60 Hz | 50 / 60 Hz
+| 17 | 18
+| BESS SPECIFICATION | BESS SPECIFICATION
+| All in One Series | All in One Series
+| Distributed Air Cooled BESS System | Distributed Air Cooled BESS System
+| Model | LP500BESS
+| Model | LP600BESS
+| Stored Battery Power | 522kWh
+| Stored Battery Power | 627kWh
+| Battery | Battery
+| Cell Type | LFP(LiFePO4)
+| Cell Type | LFP(LiFePO4)
+| Pack Capacity | 52.25kWh
+| Pack Capacity | 52.25kWh
+| Pack Rated Voltage | 166.4VDC
+| Pack Rated Voltage | 166.4VDC
+| Cyclic Life | 8000(0.5C@90%DOD)
+| Cyclic Life | 8000(0.5C@90%DOD)
+| Battery Voltage of Rack | 832VDC
+| Battery Voltage of Rack | 832VDC
+| Connection of Rack | 5S4P
+| Connection of Rack | 5S4P
+| PCS | PCS
+| Max. Current (AC) | 728A
+| Max. Current (AC) | 728A
+| Max. Output Power | 600kW
+| Max. Output Power | 600kW
+| Rated Output Power | 500kW
+| Rated Output Power | 500kW
+| AC Input Voltage Range | 380-415Vac
+| AC Input Voltage Range | 380-415Vac
+| Rated Frequency Range | 50/60Hz(±2.5Hz)
+| Rated Frequency Range | 50/60Hz(±2.5Hz)
+| PF | 1 lagging-1 leading
+| PF | 1 lagging-1 leading
+| AC Connection | 3W+N+PE
+| AC Connection | 3W+N+PE
+| Max. Efficiency | 99%
+| Max. Efficiency | 99%
+| Transformer | NA
+| Transformer | NA
+| Communication | CAN/RS485
+| Communication | CAN/RS485
+| Grid-tied Certificates | EN50549,NRS 097, C10/11,VDE4105, | G99
+| Grid-tied Certificates | EN50549,NRS 097, C10/11,VDE4105, | G99
+| Safety & EMC Certificates | IEC61000, IEC62477
+| Safety & EMC Certificates | IEC61000, IEC62477
+| EMS | EMS
+| Display and Monitor | Local screen
+| Display and Monitor | Local screen
+| Function | Energy management and coordinated control of energy
+| storage | system
+| Function | Energy management and coordinated control of energy
+| storage | system
+| General Data | General Data
+| Dimension(mm) | 10-Feet Containers
+| Dimension(mm) | 10-Feet Containers
+| Weight | 9T
+| Weight | 10T
+| Compatible Diesel Generator | Compatible Diesel Generator
+| Rated Power | ≤250 kW
+| Rated Power | ≤300 kW
+| Rated Voltage | 400 / 480V
+| Rated Voltage | 400 / 480V
+| Rated Frequency | 50 / 60 Hz
+| Rated Frequency | 50 / 60 Hz
+| 19 | 20
+| BESS SPECIFICATION | BESS SPECIFICATION
+| All in One Series | All in One Series
+| Distributed | Air
+| Cooled | BESS
+| System | Distributed
+| Air | Cooled
+| BESS | System
+| Model | LP1000BESS
+| Model | LP1500BESS
+| Stored Battery Power | 1044kWh
+| Stored Battery Power | 1520kWh
+| Battery | Battery
+| Rated Output Power@25℃ | 500kW | Rated Output Power@25℃ | 500kW
+| Rated Output Voltage | 400V@50Hz,3ph
+| Rated Output Voltage | 400V@50Hz,3ph
+| Battery Storage Capacity | 1003.5kWh
+| Battery Storage Capacity | 1505.28kWh
+| Operating Temperature Range | -20~50℃(> 45℃ derating)
+| Operating Temperature Range | -20~50℃(> 45℃ derating)
+| Max altitude | 3000m(> 2000m derating)
+| Max altitude | 3000m(> 2000m derating)
+| Cell Type | LFP(LiFePO4)
+| Cell Type | LFP(LiFePO4)
+| Pack Model | MF51280
+| Pack Model | MF51280
+| Pack Capacity | 14.336kWh
+| Pack Capacity | 14.336kWh
+| Pack Rated Voltage | 51.2VDC
+| Pack Rated Voltage | 51.2VDC
+| Cyclic Life | 6000(0.5C@90%DOD)
+| Cyclic Life | 6000(0.5C@90%DOD)
+| Charger/Discharge Current | 140A(0.5C)
+| Charger/Discharge Current | 140A(0.5C)
+| Battery Voltage of Rack | 716.8VDC
+| Battery Voltage of Rack | 768VDC
+| Connection of Pack | 14S5P
+| Connection of Pack | 15S7P
+| PCS | PCS
+| Battery Voltage Range | 600-900VDC
+| Battery Voltage Range | 600-900VDC
+| Max. Current (AC) | 794A
+| Max. Current (AC) | 794A
+| Max. Output Power | 550kW
+| Max. Output Power | 550kW
+| Rated Output Power | 500kW
+| Rated Output Power | 500kW
+| Rated Voltage | 400Vac
+| Rated Voltage | 400Vac
+| Rated Frequency Range | 50/60Hz(±2.5Hz)
+| Rated Frequency Range | 50/60Hz(±2.5Hz)
+| PF | 1 lagging-1 leading
+| PF | 1 lagging-1 leading
+| AC Connection | 3W+N+PE
+| AC Connection | 3W+N+PE
+| Max. Efficiency | 98.2%
+| Max. Efficiency | 98.2%
+| Transformer | Optional
+| Transformer | Optional
+| Communication | CAN/RS485/Ethernet/WIFI
+| Communication | CAN/RS485/Ethernet/WIFI
+| Certificates | CE | LVD IEC 62477, CE EMC IEC | 61000
+| Certificates | CE | LVD IEC 62477, CE EMC IEC | 61000
+| General Data | General Data
+| Dimension(mm) | 20’GP
+| Dimension(mm) | 20’GP
+| Weight | 18T
+| Weight | 25.3T
+| Compatible Diesel Generator | Compatible Diesel Generator
+| Rated Power | ≤500 kW
+| Rated Power | ≤725 kW
+| Rated Voltage | 400 / 480V
+| Rated Voltage | 400 / 480V
+| Rated Frequency | 50 / 60 Hz
+| Rated Frequency | 50 / 60 Hz
+| 21 | 22
+| BESS SPECIFICATION | BESS
+SPECIFICATION
+| All in One Series | All in One Series
+| Distributed | Air Cooled BESS System
+| Model | LP5000BESS
+| Distributed | Air
+| Cooled | BESS
+| System | Stored Battery Power | 5015kWh
+| Model | LP2000BESS
+Battery
+| Stored Battery Power | 2280kWh
+| Battery Stack | 12*1P416S
+| Rated Voltage | 1331.2VDC
+| Battery | DC Voltage Range | 1164.8VDC~1497.6VDC
+| Rated Output Power@25℃ | 1000kW
+| Charge/Discharge Rate | 0.5P
+| Rated Output Voltage | 400V@50Hz,3ph
+| Protection Class | IP54
+| Battery Storage Capacity | 2007.04kWh
+| Loading Capacity | | 20’GP | 1 units
+| Operating Temperature Range | -20~50℃(> 45℃ derating)
+| Discharge Temperature Range | -20~50°C(> 40℃ derating)
+| Max altitude | 3000m(> 2000m derating)
+| Humidity | 0~95%(No Condensation)
+| Cell Type | LFP(LiFePO4)
+| Max Altitude | ≤2000m
+| Pack Model | MF51280
+| Dimension(mm) | 2438mm*6058mm*2896mm(ISO 20’HQ)
+| Pack Capacity | 14.336kWh
+| Cell Type | LFP(LiFePO4)
+| Pack Rated Voltage | 51.2VDC
+| Cell Capacity | 314Ah
+| Cyclic Life | 6000(0.5C@90%DOD)
+| Pack Capacity | 104.5 kWh
+| Charger/Discharge Current | 140A(0.5C)
+| Pack Rated Voltage | 332.8 VDC
+| Battery Voltage of Rack | 716.8VDC
+| Cyclic Life | 8000 Times(0.5C@80%DOD)
+| Connection of Pack | 14S10P
+| Battery Voltage of Rack | 1331.2 VDC
+| Rack Capacity | 417.99 kWh
+| PCS | Connection of Pack | 416S1P
+| Battery Voltage Range | 600-900VDC
+Cooling System
+| Max. Current (AC) | 794A
+| Max. Output Power | 1100kW
+| Battery Cabin | Liquid Cooling
+| Rated Output Power | 1000kW
+| Liquid-cooled unit | 60kW
+| Rated Voltage | 400Vac
+| Quantity | 1
+| Rated Frequency Range | 50/60Hz(±2.5Hz)
+Protection Device
+| PF | 1 lagging-1 leading
+| AC Connection | 3W+N+PE
+| Fire Suppressant | Aerosol (CE)，water inlet valve reserved
+| Max. Efficiency | 98.2%
+| DC Side | Disconnect Switch &Fuse
+| Transformer | Optional
+| Sensor | Smoke,temperature,Gas detector
+| Communication | CAN/RS485/Ethernet/WIFI
+High-Voltage Box
+| Certificates | CE | LVD IEC 62477, CE EMC IEC | 61000
+| High-Voltage Box | 250A/1500V
+| Quantity | 12
+General Data
+| Dimension(mm) | 20’GP
+General Data
+| Weight | 30T
+| Dimension(mm) | 40’GP
+| Weight | 44T
+| Certificates | CE LVD IEC 62477, CE EMC IEC 61000
+Compatible Diesel Generator
+| Rated Power | ≤1000 kW
+| Rated Voltage | 400 / 480V
+Compatible Diesel Generator
+| Rated Frequency | 50 / 60 Hz
+| Rated Power | ≤2500kW
+| Rated Voltage | 400 / 480V
+| Rated Frequency | 50 / 60 Hz
+| 23 | 24

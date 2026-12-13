@@ -1,0 +1,12 @@
+| Energy Storage System - Price List | Issued on 5th Feb. 2025
+| Model | Electricity Capacity(kWh)
+| Rated Power(kW) | Selling
+| FOB Price | (USD)
+| LP50BESS | 50kWh | 25kW | $49,950
+| LP100BESS | 100kWh | 50kW | $70,681
+| LP200BESS | 200kWh | 100kW | $88,680
+| LP250BESS | 250kWh | 125kW | $102,652
+| LP300BESS | 300kWh | 150kW | $135,290
+| LP400BESS | 400kWh | 200kW | $177,163
+| *The FOB price stated is in line with the charges for FCL for one whole container, it will have to go through LCL if it does | not require one container.
+| The FOB charges will be RMB980 per shipment plus RMB200 per cubic feet （with no discount) and it will cost at least | one cubic feet even though it is less than that.
