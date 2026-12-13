@@ -1,0 +1,7 @@
+# duyet-b-1312 (việc dữ liệu NCC Khoa duyệt 13/12/2026)
+- 13/12/2026 13:05 UTC: ĐANG LÀM. Đo top 30 đang chạy (tuần tự, do-gop, bidhist 13/12 11:37Z, 990 gói / 1.129 lượt).
+- PR 1 #1641 `data/nhien-lieu-khi-xang` đầu `a52b2903` (phần PR `471a0e87` + gộp main): CI xanh. Winco Honda GX / iGX / Vanguard xăng (15 tờ, `WINCO_GASOLINE`, mức K); liyu / stemac / sevenpower n106 / haut n102 khí, grupel GR6500 / GR12000 xăng (`FUEL_PAGES` phần genset). spec-diff 0 đổi, `fuel` đổi 91 bản ghi. Gốc top 30: chỉ 1 dòng đích là ứng viên (winco GX160, 1 lượt).
+- PR 2 #1645 `data/hai-to-mot-ban` đầu `8b0176d7` (phần (a) `0a5f7b4f`): 13 tờ chữ giống hệt nạp một (powerzoo 6, superwatt 5, agg 1, landtop 1); spec-diff 0 đổi 0 mất 14 thêm; test 3.165 / 3.167 đạt (0 hỏng). (b) fdk chờ #1619 (còn mở).
+- #1628 `pdf-dot-1a/westinpower-2` đầu `51036cfe`: `184c04f2` = sửa regex hình học "152mm×180 mm" + `SHEET_BORE_ONLY` n1022 (quét mọi NCC `parts`: chỉ westinpower đổi, 119 / 120 đạt, 1 ô bore bỏ) + gộp main `d30303d0`; `51036cfe` = T → L → Z: bỏ 85 bảng (71 mới, 14 cũ), 156 bản ghi mất đều của bảng bỏ, 0 thêm / đổi; easYgen-1800 (`controllers[]`, chỉ nguồn n1032 TMC2000Z) bỏ theo tờ.
+- Báo cáo: `nghiem-thu/duyet-b-1312.md` (+ .tsv) — viết khi đo top 30 xong.
+- Câu chờ Khoa: P1250P5 powerzoo (hai tờ chỉ khác chân trang liên hệ) có nạp một không; T → L → Z ở 4 nhóm chỉ có bản T là bảng tờ cũ (TP550, TP1100S, TP385S, TX1500S) bỏ tờ mới L / Z — giữ luật hay ưu tiên tờ mới.
