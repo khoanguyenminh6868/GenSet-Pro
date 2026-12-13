@@ -77,6 +77,7 @@ NAMING["voltgent"] = byFile;
 NAMING["wintpower"] = (file) => ({ group: file, variant: "", byText: true, fits: () => true });
 // PDF đợt 1a (tiếp): fdk-energy names a sheet by the set without the "FDK-" the sheet prints ("CG250-H1-QSL9-G2.pdf" → "FDK-CG250/H1").
 NAMING["fdk-energy"] = (file) => { const b = byFile(file); return { ...b, fits: (g) => b.fits(String(g).replace(/^FDK-/, "")) }; };
+NAMING["westinpower"] = byFile; // PDF đợt 1a (tiếp): "TP2500T.pdf", "TP1100(127 220V)/TP1100LS.pdf" name the set
 NAMING["pauway-tianjin"] = byFile;
 // PDF đợt 2: long-gen "CATALOGUE-GENSET-LGFS-187.pdf" names the set (byFile); mecca "MC110YT+Generator+Set+Technical+Data-….pdf" too.
 // uleengen names a power and an engine make ("100KVA-Cummins-diesel-generator-specification.pdf"), never the set: the sheet's own
@@ -179,6 +180,26 @@ function webFit(sets, o) {
   return null;
 }
 
+// The sheets `fit` (each { l, d: { url, text }, o }) of ONE set + engine: when there are two or more and their text is the same
+// character for character, { keep, dups } (keep = the one whose URL already has an n in `oldN`, else the first); else null.
+// SAME_TEXT_IGNORE: explicit pairs only (supplier + set + engine), the exact lines a copy adds that are not figures; the texts
+// are compared without those lines, and the copy WITHOUT them is kept. Not a rule: any other difference still keeps both out.
+export const SAME_TEXT_IGNORE = [
+  // powerzoo P1250P5 (4012-46TWG2A): two sheets on the micyjz CDN, one with a contact footer under three pages; every figure the
+  // same (Khoa chốt 13/12/2026 qua điều phối: nạp một bản).
+  { supplierId: "powerzoo", genset: "P1250P5", engine: "4012-46TWG2A", lines: ["| www.powerzoos.com | E-mail: info@powerzoos.com", "Tel: +86 13358296663"],
+    why: "hai tờ chỉ khác dòng liên hệ ở chân trang (Khoa chốt 13/12/2026)" },
+];
+export function sameTextPick(fit, oldN = new Map(), supplierId = "") {
+  if (fit.length < 2) return null;
+  const x = SAME_TEXT_IGNORE.find((e) => e.supplierId === supplierId && fit.every((c) => c.o.genset === e.genset && c.o.engine === e.engine));
+  const bare = (t) => (x ? t.split("\n").filter((l) => !x.lines.includes(l.trim())).join("\n") : t);
+  if (!fit.every((c) => bare(c.d.text) === bare(fit[0].d.text))) return null;
+  const plain = x && fit.filter((c) => bare(c.d.text) === c.d.text);
+  const keep = (plain && plain.length === 1 && plain[0]) || fit.find((c) => oldN.has(c.d.url)) || fit[0];
+  return { keep, dups: fit.filter((c) => c !== keep), ...(x ? { ignore: x } : {}) };
+}
+
 export async function sheetText(url, cacheDir) {
   const file = decodeURIComponent(new URL(url).pathname.split("/").pop());
   // PDF đợt 1a: the download branch names a text "<file>__<first 8 hex of sha1(URL)>.txt" (two links of one file name are two
@@ -233,7 +254,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   // replaced too, whatever its title.
   const reading = new Set(links.map((l) => l.url));
   const fmts = (C.SHEET_FORMATS || []).filter((x) => x.supplierId === id);
-  const keepOld = (t) => !fmts.some((f) => f.title.test(String(t.title || "").trim())) && !(fmt.parts && reading.has(t.url));
+  // (`owns`, PDF đợt 1a westinpower: an earlier table of the same title made by another reader stays unless its URL is read now.)
+  const keepOld = (t) => !fmts.some((f) => f.title.test(String(t.title || "").trim()) && (!f.owns || f.owns(t))) && !(fmt.parts && reading.has(t.url));
   const kept = old.filter(keepOld);
   const oldSheets = new Set(old.filter((t) => !keepOld(t)).map((t) => t.n));
   const keptN = new Set(kept.map((t) => t.n));
@@ -266,8 +288,18 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     const used = new Set([...keptN, ...oldN.values()]);
     let next = Math.max(n - 1, ...[...used].filter((x) => x >= FIRST && x <= LAST)) + 1;
     log.taken = { web: [], moi: [], "cau-hinh-rieng": [], "hai-dong-co": [] };
+    log.sameText = [];
     for (const [, cs] of cand) {
-      const fit = cs.filter((c) => c.take);
+      let fit = cs.filter((c) => c.take);
+      // Two or more sheets of one set + engine whose text is IDENTICAL, character for character (one sheet on two CDN hosts, a
+      // re-upload: powerzoo, sanq, superwatt; Khoa duyệt 13/12/2026, nghiem-thu/pdf-dot-1b-tiep.md câu 2, pdf-dot-1b.md câu 3):
+      // the same sheet, one is taken (the one whose URL already has an n, else the first link). A text that differs in any
+      // character stays out as before ("đúng một tờ").
+      const same = sameTextPick(fit, oldN, id);
+      if (same) {
+        for (const c of same.dups) log.sameText.push(`${c.l.url}\t${c.o.genset}\t${c.o.engine}\tchữ giống hệt ${same.keep.l.url}${same.ignore ? ` (SAME_TEXT_IGNORE: ${same.ignore.why})` : ""}`);
+        fit = [same.keep];
+      }
       if (fit.length !== 1) {
         for (const c of cs) (c.why === "model chưa có trên web" ? log.notOnWeb : !c.take ? log.webDiff : log.ambiguous).push(`${c.l.url}\t${c.o.genset}\t${c.o.engine}\t${!c.take ? c.why : `${fit.length} tờ cùng model + động cơ nhận được${c.why ? ` (${c.why})` : ""}`}`);
         continue;
