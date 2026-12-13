@@ -20,7 +20,8 @@ const enc = (o, key) => ((o.encSpecs || []).find((x) => x.key === key) || {});
 const nOf = (genset) => sheets.find((t) => t.title === `Datasheet: ${genset}`).n;
 
 test("mọi tờ đã lưu đọc lại từ chính dòng đã giữ ra đúng tên tổ máy của tiêu đề", () => {
-  assert.equal(sheets.length, 310, `${sheets.length} tờ`);
+  // 310 tờ của #1619 + 22 tờ 2026 của cặp 2021 ↔ 2026 (fdk-ghep-ten, Khoa duyệt 13/12/2026)
+  assert.equal(sheets.length, 332, `${sheets.length} tờ`);
   for (const t of sheets) {
     const o = C.sheetPick("fdk-energy", t.rows);
     assert.ok(o, t.title);

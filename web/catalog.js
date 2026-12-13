@@ -3020,10 +3020,47 @@
       let f = fuelFrom(sg, o.line || `| ${o.genset || ""}`);
       if (f && f.from === "A" && fuelASkip(s.id, s.specTables[o.table])) f = null; // engine code clashing with a gas set elsewhere: empty
       f = f || fuelPage(s.id, o, s.specTables[o.table]?.header?.[0]) || (!gasSign(sg) && fuelEngine(o));
+      // winco n1003 "Spec Sheet" (VANGUARD 3564, read by ENGINE_LINES, not by the winco reader): WINCO_GASOLINE as for the other sheets.
+      if (!f && s.id === "winco" && o.kind === "engine" && wincoGasoline(s.specTables[o.table])) f = { fuel: "gasoline", from: "K", why: WINCO_GASOLINE_WHY };
       if (f) { o.fuel = f.fuel; o.fuelFrom = f.from; o.fuelWhy = f.why; }
     }
     if (notes) silentRows(s, out, notes, note);
-    return sheetConfigs(s, powerDoubts(s, titleGensets(s, meccaFreq(s, altMakeAsk(mergeRepeats(splitEngineCells(s, namedPower(s, tableDrops(s, rowExceptions(s, comboCyls(s, headingDoubts(s, headerVolts(s, columnSpecs(s, out, note), note)), note), note), note), note), note)))))), note);
+    const done = powerDoubts(s, titleGensets(s, meccaFreq(s, altMakeAsk(mergeRepeats(splitEngineCells(s, namedPower(s, tableDrops(s, rowExceptions(s, comboCyls(s, headingDoubts(s, headerVolts(s, columnSpecs(s, out, note), note)), note), note), note), note), note))))));
+    return sheetConfigs(s, fdkSetNames(s, done, note), note);
+  }
+  // fdk-energy: the sheet's set and the web row's set are ONE set (fdk-ghep-ten, Khoa duyệt 13/12/2026; nghiem-thu/pdf-dot-1a-tiep.md
+  // câu 1 nhánh dieu-phoi): the sheet prints "FDK-CG250/H1", the web table "CG250-H1 CONTACT" (catalog-a reads "CG250-H1"). A sheet
+  // record (a `parts` table, fdkFDK) takes the web row's set name when, with the "FDK-" before the sheet's name left out and every
+  // "/" read as "-" on both sides, the letters and digits are the same word for word AND the web row of that name has the sheet's
+  // engine (keyOf). Another engine, no web name, or two web names that fit: the sheet keeps its own name (noted). The sheet's name
+  // as printed stays in `sheetGenset`. A rule of this supplier only (an explicit exception), not of any other sheet.
+  const FDK_SET = (g) => String(g).replace(/^FDK-/, "").replace(/\//g, "-");
+  function fdkSetNames(s, list, note) {
+    if (s.id !== "fdk-energy") return list;
+    const parts = new Set();
+    (s.specTables || []).forEach((t, ti) => { const f = sheetFormatOf(s, t); if (f && f.parts) parts.add(ti); });
+    if (!parts.size) return list;
+    const web = new Map();
+    for (const o of list) {
+      // (web rows only: an old "Datasheet: Download" table, n1026, names its set "FDK-CG700/H1" too)
+      if (o.kind !== "engine" || !o.genset || parts.has(o.table) || /^Datasheet:/.test(String(s.specTables[o.table]?.title || ""))) continue;
+      const k = FDK_SET(o.genset);
+      if (!web.has(k)) web.set(k, new Map());
+      const m = web.get(k);
+      if (!m.has(o.genset)) m.set(o.genset, new Set());
+      m.get(o.genset).add(keyOf(o.model));
+    }
+    const name = new Map();
+    for (const o of list) {
+      if (o.kind !== "engine" || !parts.has(o.table) || !o.genset || name.has(o.table)) continue;
+      const t = s.specTables[o.table], w = web.get(FDK_SET(o.genset));
+      if (!w) continue;
+      const fit = [...w].filter(([, ks]) => ks.has(keyOf(o.model))).map(([g]) => g);
+      if (fit.length === 1) { name.set(o.table, fit[0]); note(t, o.table, o.row ?? null, "tờ fdk: cùng tổ máy với dòng web (bỏ FDK-, / là -, cùng động cơ), lấy tên web", `${o.genset} → ${fit[0]} (${o.model})`); }
+      else if (fit.length > 1) note(t, o.table, o.row ?? null, "tờ fdk: hai tên web cùng chữ, không ghép", `${o.genset}: ${fit.join(" / ")}`);
+      else note(t, o.table, o.row ?? null, "tờ fdk: tên web cùng chữ nhưng khác động cơ, không ghép", `${o.genset} ${o.model} / web ${[...w].map(([g, ks]) => `${g} ${[...ks].join("+")}`).join("; ")}`);
+    }
+    return name.size ? list.map((o) => (name.has(o.table) ? { ...o, genset: name.get(o.table), sheetGenset: o.genset } : o)) : list;
   }
   // PDF câu 8 (d), Khoa 13/12/2026: the sheet (a `parts` format of SHEET_FORMATS) of a set the web writes in ONE row with the sheet's
   // engine AND another code ("| HC-BD350 | 350 | 320 | WP10D320E200 6M16G350/5 |", "4M10G83/6 WP4.1D95E201", "6M33G8D3/5
@@ -4483,6 +4520,9 @@
       1063: [H, M("GX160")], 1064: [H, M("GX390RT2X VCT2")], 1067: [H, M("GX630")], 1068: [H, M("GX630")], 1069: [H, M("GX630")], 1070: [H, M("iGX800")],
       1065: [B, M("VANGUARD 3864")], 1071: [B, M("VANGUARD 61G2")], 1072: [B, M("VANGUARD 6134")], 1073: [B, M("VANGUARD 6134")], 1077: [B, M("VANGUARD 61")],
       1078: [B, M("VANGUARD 6134")], 1079: [B, M("VANGUARD 61G2")], 1074: [V, M("61")], 1075: [V, M("61")],
+      // n1003 "Spec Sheet" (only an ENGINE_LINES engine record; soát #1641 câu a, Khoa duyệt 13/12/2026 "Vanguard = xăng"). Honda GC160
+      // (n1001 / n1002) is no GX / iGX: left without fuel.
+      1003: [B, M("VANGUARD 3564")],
     };
   })();
   const WINCO_GASOLINE_WHY = "QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng";
