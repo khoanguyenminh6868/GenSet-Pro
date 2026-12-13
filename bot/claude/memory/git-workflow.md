@@ -24,3 +24,4 @@ Commit dữ liệu suppliers: `-c user.name=khoanguyenminh6868 -c user.email=...
 - Nhiều PR cùng sửa một tệp hạ tầng (`web/catalog.js`, `sheet-datasheets.mjs`): giao tác giả gộp thành MỘT PR, đừng xếp hàng merge lần lượt.
   **Why:** 13/12/2026 bốn PR PDF đợt 1b phải gộp main bốn lần vì mỗi PR vào main lại làm các PR kia xung đột.
 - Checkout chính chỉ fetch `main`: `refs/remotes/origin/*` khác đã cũ. Muốn biết nhánh thật (dọn nhánh, so SHA) dùng `git ls-remote --heads origin`.
+- `git worktree remove` báo "Permission denied" = một lệnh nền còn đứng trong thư mục đó: `cd` ra checkout chính TRƯỚC khi chạy lệnh nền; kẹt rồi thì chờ lệnh nền xong mới xoá (13/12/2026).

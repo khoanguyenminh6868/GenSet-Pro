@@ -71,21 +71,27 @@ test("HSMT đòi AMF: bộ datasheet hãng không ghi loại không được ch�
 });
 
 test("đời model: NCC ghi 'DSE7320' (không đời), tờ chứng minh là DSE7320 MKII → chọn kèm câu hỏi đời; model có hàng riêng theo tờ riêng", () => {
+  // ten-bdk-dung-may (Khoa 13/12/2026): NCC chỉ "chào" khi dòng của máy ghi bộ đó → dòng RDC4-N1 của a ghi bộ (trước: mọi mục hồ sơ).
+  const onRow = (ctl, sup, ctlText) => composeConfigs({ rows: [{ ...row("RDC4-N1", "X", "a", 1), u: { supplierId: "a", n: 1, line: `| RDC4-N1 | 1 | ${ctlText} |` } }], need: NEED, makerList: MAKER, ctlRows: ctl, suppliers: sup, facts }).configs[0];
   const sup = [{ id: "a", controllers: [{ model: "DSE7320", line: "Deep Sea DSE7320", src: [5] }] }, ...SUP.slice(1)];
-  const c = pick(ctlRows({ "Deep Sea": [ctlRow("DSE7320 MKII", 73)] }), null, sup);
-  assert.equal(c.controller.model, "DSE7320");
+  const c = onRow(ctlRows({ "Deep Sea": [ctlRow("DSE7320 MKII", 73)] }), sup, "Deep Sea DSE7320");
+  assert.equal(c.controller.model, "DSE7320", "prep giữ chữ NCC ghi; check đặt tên theo tờ (ctlNameApply)");
   assert.equal(c.controller.src.supplierId, "a");
   assert.match(c.composedWhy.controller, /chứng minh trên tờ DSE7320 MKII, cần hỏi đời/);
-  assert.ok(c.gaps.some((g) => /NCC a ghi DSE7320, không ghi đời.*DSE7320 MKII/.test(g)));
+  assert.ok(c.gaps.some((g) => /NCC a ghi DSE7320, cần hỏi đời.*DSE7320 MKII/.test(g)));
+  // Cùng mục hồ sơ nhưng dòng của máy không ghi (câu chung): tờ hãng, ghi "có dùng".
+  const gen = pick(ctlRows({ "Deep Sea": [ctlRow("DSE7320 MKII", 73)] }), null, sup);
+  assert.equal(gen.controller.src.kind, "maker");
+  assert.match(gen.composedWhy.controller, /NCC a có dùng DSE7320, chưa rõ cho máy này, cần hỏi/);
   // Ghi đúng đời: không hỏi.
   const sup2 = [{ id: "a", controllers: [{ model: "DSE7320 MKII", line: "Deep Sea DSE7320 MKII", src: [5] }] }, ...SUP.slice(1)];
-  const c2 = pick(ctlRows({ "Deep Sea": [ctlRow("DSE7320 MKII", 73)] }), null, sup2);
+  const c2 = onRow(ctlRows({ "Deep Sea": [ctlRow("DSE7320 MKII", 73)] }), sup2, "Deep Sea DSE7320 MKII");
   assert.equal(c2.controller.model, "DSE7320 MKII");
-  assert.ok(!c2.gaps.some((g) => /không ghi đời/.test(g)));
+  assert.ok(!c2.gaps.some((g) => /cần hỏi đời/.test(g)));
   // DSE4520 có tờ riêng (#1466 nạp tờ cũ, chỉ USB → không đủ): NCC ghi "DSE4520" không được tính là DSE4520 MKII đủ.
   const sup3 = [{ id: "a", controllers: [{ model: "DSE4520", line: "Deep Sea DSE4520", src: [5] }] }, ...SUP.slice(1)];
   facts.set("controller:DSE4520MKII", [{ supplierId: "dse", n: 1050, line: "x" }]);
-  const c3 = pick(ctlRows({ "Deep Sea": [ctlRow("DSE4520 MKII", 45), ctlRow("DSE4520", 45, "amf", 0)] }), null, sup3);
+  const c3 = onRow(ctlRows({ "Deep Sea": [ctlRow("DSE4520 MKII", 45), ctlRow("DSE4520", 45, "amf", 0)] }), sup3, "Deep Sea DSE4520");
   assert.equal(c3.controller.model, "DSE4520 MKII");
   assert.equal(c3.controller.src.kind, "maker", "theo tờ hãng, không phải bộ NCC chào");
 });

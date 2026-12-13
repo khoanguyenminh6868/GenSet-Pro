@@ -8,7 +8,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { test, expect, SEED, RICH, openApp } from "./fixtures.mjs";
+import { test, expect, SEED, RICH, openApp, openFilter } from "./fixtures.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.join(HERE, "..", "..");
 // repower-gas: tờ 35 dòng (tờ dài); kaichen-jiangsu (có trong dữ liệu mẫu): KCP-300GF có cả dòng bảng lẫn tờ 6 dòng (một phần).
@@ -27,6 +27,7 @@ const supCells = (line) => { const s = String(line).trim(), c = s.split("|").map
 const listReady = (page) => expect(page.locator("#catList tr[data-catitem]").first()).toBeVisible({ timeout: 60000 });
 const openRow = async (page, id) => {
   const r = ROWS.find((x) => x.id === id);
+  await openFilter(page);
   await page.locator("#gsSup").selectOption(r.sid);
   await page.locator("#gsQ").fill(r.model);
   await page.locator(`#catList tr[data-catitem="${id}"] .hlname`).click();

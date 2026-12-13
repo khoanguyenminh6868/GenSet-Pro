@@ -19,7 +19,7 @@
    "rank": 1,
    "engine": "Volvo Penta TWD1744GE",
    "alternator": "Mecc Alte ECO40 VL4C",
-   "controller": "Deep Sea DSE7320",
+   "controller": "Deep Sea DSE7320 MKII",
    "named": null,
    "suppliers": [
     "jet-power:122",
@@ -47,7 +47,7 @@
    "rank": 2,
    "engine": "Mitsubishi S6R2-PTAA",
    "alternator": "Stamford Stamford S5L1D-H41",
-   "controller": "Deep Sea DSE7320",
+   "controller": "Deep Sea DSE7320 MKII",
    "named": null,
    "suppliers": [
     "fdk-energy:103",
@@ -75,7 +75,7 @@
    "rank": 3,
    "engine": "Baudouin 6M33G825/5",
    "alternator": "Leroy-Somer LSA49.3 M65",
-   "controller": "Deep Sea DSE6120",
+   "controller": "Deep Sea DSE6120 MKIII",
    "named": null,
    "suppliers": [
     "longkai-power:108",
@@ -128,7 +128,7 @@
    "rank": 5,
    "engine": "Cummins QSK23-G2",
    "alternator": "Stamford S5L1D-H41",
-   "controller": "Deep Sea DSE7320",
+   "controller": "Deep Sea DSE7320 MKII",
    "named": null,
    "suppliers": [
     "fdk-energy:1028",
@@ -151,7 +151,7 @@
    "rank": 6,
    "engine": "Perkins 4006-23TAG2A",
    "alternator": "Stamford S5L1D-H41",
-   "controller": "Deep Sea DSE8610",
+   "controller": "Deep Sea DSE8610 MKII",
    "named": null,
    "suppliers": [
     "uleengen:103",
@@ -174,7 +174,7 @@
    "rank": 7,
    "engine": "Perkins 4006-23TAG2A",
    "alternator": "Stamford S5L1D-H41",
-   "controller": "Deep Sea DSE7320",
+   "controller": "Deep Sea DSE7320 MKII",
    "named": null,
    "suppliers": [
     "uleengen:103",
