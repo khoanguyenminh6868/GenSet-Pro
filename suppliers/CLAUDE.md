@@ -70,6 +70,10 @@
   Phép đếm tỉ lệ đọc (`cellStats`) coi ô tỉ số nén tờ tự in lỗi ("17:01", `judge` bỏ) là KHÔNG có số, như TBD: lượt 6 giai đoạn 2
   dừng oan khi 10 / 16 ô trống là tờ in lỗi; đổi `cellStats` thì sinh lại `groups` của mốc (7 / 48 tờ mốc in lỗi). Nhãn tờ có mà
   khung chưa đọc (hàng thật của mẫu tờ mới) vào `gate.knownLabels` bằng tay kèm ghi chú `gateNote`, không sinh số.
+  Bỏ phiếu so chữ PHÂN BIỆT hoa thường: OCR đọc đơn vị lúc "kW" lúc "KW" làm ô cùng số rớt "không đủ phiếu" (lượt 13: 282 ô
+  engPrime / engStandby). Hai hàng đó có `numVote` (phiếu theo phần số, lưu "N/rpm (kW/rpm)", câu 5 13/12/2026); bật cho hàng khác
+  phải đo trước. Phiếu nằm trong `readSheet`: kết quả đã đọc dùng `ocr-sheets-run.mjs --revote` (chỉ điền ô trống, không chạy lại
+  phép đếm nét chữ vì PDF đã xoá → soát mắt mọi ô mới).
 - Tìm Thông Số một NCC: `config-bot.mjs spec --id X` (skill `tim-thong-so-ncc`). NCC không có `website` thì `specPrep` dừng ngay, không chạy agent (`specSkip`, Khoa 13/11); yêu cầu nhận lỗi "chưa có website".
 - NCC còn cần tìm thông số: `spec-todo.mjs` (chưa có dòng bảng, trừ `spec-none.json`). Đã thử tìm website + cào + Tìm Thông Số mà không ra bảng → `spec-todo.mjs --mark <id> --why "…"` để lần sau không tìm lại (gaps.mjs cũng không gửi specreq cho chúng); có nguồn mới thì `--unmark`.
 
