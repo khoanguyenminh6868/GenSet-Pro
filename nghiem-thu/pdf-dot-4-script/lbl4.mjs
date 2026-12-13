@@ -23,6 +23,25 @@ const BY = {
     const ei = L.indexOf("Engine"), ai = L.indexOf("Alternator");
     return { p, freq: h ? +h[1] : null, genset: L[0], engines: ei >= 0 ? [L[ei + 1].split(" ").slice(1).join(" ")] : [], alts: ai >= 0 ? [L[ai + 1].split(" ").pop()] : [] };
   },
+  "biao-xiamen": (L) => {
+    const kk = (lab) => (L.map((l) => l.match(new RegExp(`^\\| ${lab} \\| (\\d+)KW / (\\d+)KVA$`))).find(Boolean));
+    const pr = kk("Prime Power"), sb = kk("Standby Power"), fq = L.map((l) => l.match(/^\| Frequency \| (50|60)Hz\//)).find(Boolean);
+    const ms = L.filter((l) => /^\| (Genset )?Model：? \| /.test(l)).map((l) => cells(l)[1]);
+    return { p: pr && sb ? [+pr[2], +pr[1], +sb[2], +sb[1]] : null, freq: fq ? +fq[1] : null, genset: ms[0], engines: [ms[1]], alts: [ms[2]] };
+  },
+  "younes-bros": (L) => {
+    const h = L[0].match(/\| (YB[A-Z]* ?\d+[A-Z]*) – (\S+)$/), pi = L.indexOf("| PRIME RATING | STANDBY RATING");
+    const v = pi >= 0 ? L.slice(pi, pi + 6).map((l) => l.match(/^\| ([\d.]+) \| ([\d.]+) \| ([\d.]+) \| ([\d.]+)$/)).find(Boolean) : null;
+    const ti = L.findIndex((l) => /\| TYPE$/.test(l)), fq = L.map((l) => l.match(/^RATING - (50|60)HZ/)).find(Boolean);
+    return { p: v ? [+v[2], +v[1], +v[4], +v[3]] : null, freq: fq ? +fq[1] : null, genset: h && h[1], engines: [h && h[2], (L[ti + 1] || "").replace("| : | ", "")], alts: [] };
+  },
+  genlitec: (L) => {
+    const kva = L.map((l) => l.match(/^\| Power \(KVA\) \| ([\d.]+) \| ([\d.]+)$/)).find(Boolean), kw = L.map((l) => l.match(/^\| Power \(KW\) \| ([\d.]+) \| ([\d.]+)$/)).find(Boolean);
+    const fq = L.map((l) => l.match(/^\| Frequency \| (50|60)Hz$/)).find(Boolean);
+    const p2 = L.map((l) => l.match(/^\| MODEL: (.+) \| MODEL: (.+)$/)).find(Boolean);
+    return { p: kva && kw ? [+kva[1], +kw[1], +kva[2], +kw[2]] : null, freq: fq ? +fq[1] : null, genset: L[0].split(/ ?\| ?/)[0],
+      engines: [(L.find((l) => l.startsWith("| Engine model |")) || "").split(" | ")[1], p2 && p2[1].split(" ").pop()], alts: [(L.find((l) => l.startsWith("| Alternator model |")) || "").split(" | ")[1], p2 && p2[2].split(" ").pop()] };
+  },
   // power [prime kVA, kW, standby kVA, kW], frequency, engine codes written on the sheet, genset
   "mpmc-powertech": (L) => {
     const r = L.map((l) => l.match(/\| Rated \| \d{3}V\/\d{3}V \| ([\d.]+) \| ([\d.]+) \| ([\d.]+) \| ([\d.]+)$/)).filter(Boolean);
@@ -40,7 +59,7 @@ for (const o of C.fromSupplier(S).filter((o) => C.isSheetNo(+o.n) && !same.has(+
   for (const sp of [...(o.specs || []), ...(o.encSpecs || [])]) {
     if (sp.key === "controller") continue;
     n++;
-    const ok = (id === "gfe-power" && sp.label === "@100% load") ? L.some((l) => /^\| \d{3}(\/\d{3})? \|/.test(l) && cells(l).length === 7 && cells(l)[6] === sp.value) : L.some((l, i) => {
+    const ok = id === "genesal-energy" ? L.some((l) => (cells(l)[0] === sp.label || cells(l)[0].split(" / ").includes(sp.label)) && cells(l)[1] === sp.value) : id === "younes-bros" ? L.some((l, i) => cells(l).length === 2 && cells(l)[1] === sp.label && (L[i + 1] || "") === `| : | ${sp.value}`) : (sp.key === "weight" && L.some((l) => cells(l).includes(`${sp.label}: ${sp.value}${sp.unitCell}`) || (cells(l)[0] === sp.label && cells(l)[sp.build === "enclosed" ? 2 : 1] === sp.value + sp.unitCell))) ? true : (id === "gfe-power" && sp.label === "@100% load") ?L.some((l) => /^\| \d{3}(\/\d{3})? \|/.test(l) && cells(l).length === 7 && cells(l)[6] === sp.value) : L.some((l, i) => {
       const c = cells(l), j = c.indexOf(sp.label);
       if (j < 0) return false;
       if (sp.build === "enclosed") return c[j + 2] === sp.value;

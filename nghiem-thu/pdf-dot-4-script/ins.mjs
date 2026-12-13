@@ -35,7 +35,7 @@ cn.sources = cn.sources.filter((s) => !replaced.has(s.n));
 const acc = (b) => (b.match(/^Accessed: (.+)$/m) || [])[1];
 for (const t of newDs.sort((a, b) => a.n - b.n)) {
   cn.specTables.push({ n: t.n, title: t.title, header: t.header, rows: t.rows });
-  cn.sources.push({ n: t.n, url: t.url, accessedAt: acc(bodies.get([...map].find(([, v]) => v === t.n)[0])), tier: "A", quote: [t.rows[0]], file: `sources/${id}/${t.n}.md` });
+  cn.sources.push({ n: t.n, url: t.url, accessedAt: acc(bodies.get([...map].find(([, v]) => v === t.n)[0])), tier: "A", quote: [t.rows.find((r) => r.length >= 8) || t.rows[0]], file: `sources/${id}/${t.n}.md` });
 }
 fs.writeFileSync(P("cn", `${id}.json`), JSON.stringify(cn, null, 2) + "\n");
 console.log(`${id}: ${newDs.length} tờ mới, ${replaced.size} bảng cũ thay, giữ n cũ ${[...map].filter(([, v]) => oldDs.some((o) => o.n === v)).length}`);
