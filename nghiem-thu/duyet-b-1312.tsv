@@ -117,3 +117,961 @@ IB2500600028#0	VÀO	superwatt-swt|QSK60G13|		529	dòng PR
 IB2500600028#0	VÀO	superwatt-swt|QSK60G21|		516	dòng PR
 IB2500600028#0	ĐỔI ĐIỂM	kaihua-genset|QSK60G13|	492	516	chung khoá động cơ / đầu phát với tờ PR
 # IB2400427929#3 powerzoo|4TNV98CTGGE (Y49P6 web): drops nhánh = ["disp"] "dung tích 3.319 L < 4.2 L HSMT yêu cầu (bản chuẩn)"
+
+# phần 1628-regex-top30: e172c44d ↔ 6ab44b1d — 0 lượt đổi (top 30 lẫn all)
+
+# phần 1628-tlz-top30: 6ab44b1d ↔ 6ab44b1d+T/L/Z (mọi dòng vào / ra / đổi điểm, lý do)
+lượt	loại	dòng	điểm gốc	điểm nhánh	lý do
+IB2200003043#0	RA	westinpower|12M26G1000/5|TALA49D	274		dòng PR
+IB2200003043#0	RA	westinpower|16V2000G25|SMF400E	273		dòng PR
+IB2200003043#0	VÀO	westinpower|12M26G1000/5|S6L1DD41	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2200003043#0	VÀO	westinpower|16V2000G25|S6L1DD41	273	273	chung khoá động cơ / đầu phát với tờ PR
+IB2200003383#0	RA	westinpower|12M26G1000/5|TALA49D	274		dòng PR
+IB2200003383#0	RA	westinpower|16V2000G25|SMF400E	273		dòng PR
+IB2200003383#0	VÀO	westinpower|12M26G1000/5|S6L1DD41	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2200003383#0	VÀO	westinpower|16V2000G25|S6L1DD41	273	273	chung khoá động cơ / đầu phát với tờ PR
+IB2200004566#0	RA	westinpower|4M06G44/5|TALA42F	273		dòng PR
+IB2200004566#0	VÀO	westinpower|4M06G44/5|S1L2K1	273	273	chung khoá động cơ / đầu phát với tờ PR
+IB2200004916#0	RA	westinpower|4M06G44/5|TALA42F	273		dòng PR
+IB2200004916#0	VÀO	westinpower|4M06G44/5|S1L2K1	273	273	chung khoá động cơ / đầu phát với tờ PR
+IB2200014769#0	RA	westinpower|4M10G110/5|TALA44D	287		dòng PR
+IB2200014769#0	VÀO	longkai-power|4M10G110/5|LSA443S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2200015404#0	RA	westinpower|404A22G1|TALA40F	251		dòng PR
+IB2200015404#0	VÀO	sanq-power|404D22G|PI144D	236	236	chung khoá động cơ / đầu phát với tờ PR
+IB2200022891#0	RA	westinpower|4M10G110/5|TALA44D	287		dòng PR
+IB2200022891#0	VÀO	longkai-power|4M10G110/5|LSA443S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2200031943#0	RA	westinpower|12M26G1000/5|TALA49D	274		dòng PR
+IB2200031943#0	RA	westinpower|16V2000G25|SMF400E	273		dòng PR
+IB2200031943#0	VÀO	westinpower|12M26G1000/5|S6L1DD41	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2200031943#0	VÀO	westinpower|16V2000G25|S6L1DD41	273	273	chung khoá động cơ / đầu phát với tờ PR
+IB2200035894#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2200035894#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2200035894#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2200035894#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2200038691#0	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2200038691#0	VÀO	westinpower|6M21G550/5|S5L1DD41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2200044785#0	RA	westinpower|4M06G44/5|TALA42F	273		dòng PR
+IB2200044785#0	VÀO	westinpower|4M06G44/5|S1L2K1	273	273	chung khoá động cơ / đầu phát với tờ PR
+IB2200059725#0	RA	westinpower|401246TWG2A|LSA502M6	587		dòng PR
+IB2200059725#0	RA	westinpower|401246TAG2A|LSA502L8	567		dòng PR
+IB2200059725#0	VÀO	jet-power|401246TWG2A|S6L1DH4	587	587	chung khoá động cơ / đầu phát với tờ PR
+IB2200059725#0	VÀO	westinpower|401246TAG2A|S7L1DC41	567	567	dòng PR
+IB2200059725#1	RA	westinpower|4016TAG2A|SMF450G	580		dòng PR
+IB2200059725#1	RA	fdk-energy|QSK60G3|S7L1DF41	579	579	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2200059725#1	RA	westinpower|401661TRG3|LSA523L9	567		dòng PR
+IB2200059725#1	VÀO	fdk-energy|4016TAG2A|S7L1DG41	580	580	chung khoá động cơ / đầu phát với tờ PR
+IB2200059725#1	VÀO	uleengen|401661TRG3|S7L1DH41	567	567	chung khoá động cơ / đầu phát với tờ PR
+IB2200059725#1	VÀO	aosif|QSK60G3|	521	521	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2200065274#0	RA	westinpower|12M26G1000/5|TALA49D	274		dòng PR
+IB2200065274#0	RA	westinpower|16V2000G25|SMF400E	273		dòng PR
+IB2200065274#0	VÀO	westinpower|12M26G1000/5|S6L1DD41	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2200065274#0	VÀO	westinpower|16V2000G25|S6L1DD41	273	273	chung khoá động cơ / đầu phát với tờ PR
+IB2200065469#0	RA	westinpower|4M10G110/5|TALA44D	287		dòng PR
+IB2200065469#0	VÀO	longkai-power|4M10G110/5|LSA443S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2200068759#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2200068759#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2200068759#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2200068759#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2200072535#0	RA	westinpower|20V4000G14F|LSA523L12	287		dòng PR
+IB2200072535#0	RA	westinpower|20V4000G24F|LSA523UL16	277		dòng PR
+IB2200072535#0	RA	westinpower|20V4000G34F|LSA532M9	267		dòng PR
+IB2200072535#0	VÀO	westinpower|20V4000G24F|LVSI804S	275	275	chung khoá động cơ / đầu phát với tờ PR
+IB2200072535#0	VÀO	westinpower|20V4000G34F|LVSI804T	267	267	chung khoá động cơ / đầu phát với tờ PR
+IB2200072535#0	VÀO	voltgent|12M55G2750/5|	229	229	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2200073279#0	RA	westinpower|16V2000G65|SMF400F	287		dòng PR
+IB2200073279#0	RA	westinpower|12M26G1100/5|TALA49E	287		dòng PR
+IB2200073279#0	VÀO	westinpower|16V2000G65|S6L1DE41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2200073279#0	VÀO	westinpower|12M26G1100/5|S6L1DE41	285	285	chung khoá động cơ / đầu phát với tờ PR
+IB2200082109#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2200082109#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2200084263#0	RA	westinpower|6M16G275/5|TALA46D	787		dòng PR
+IB2200084263#0	RA	westinpower|1206AE70TTAG3|TALA46D	487		dòng PR
+IB2200084263#0	VÀO	westinpower|6M16G275/5|UCDI274K	787	787	chung khoá động cơ / đầu phát với tờ PR
+IB2200084263#0	VÀO	fdk-energy|6LTAA89G3|UCDI274K	487	487	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2200091251#0	RA	westinpower|20V4000G14F|LSA523L12	287		dòng PR
+IB2200091251#0	RA	westinpower|20V4000G24F|LSA523UL16	277		dòng PR
+IB2200091251#0	RA	westinpower|20V4000G34F|LSA532M9	267		dòng PR
+IB2200091251#0	VÀO	westinpower|20V4000G24F|LVSI804S	275	275	chung khoá động cơ / đầu phát với tờ PR
+IB2200091251#0	VÀO	westinpower|20V4000G34F|LVSI804T	267	267	chung khoá động cơ / đầu phát với tờ PR
+IB2200091251#0	VÀO	voltgent|12M55G2750/5|	229	229	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2200094981#0	RA	westinpower|2806CE18TAG1A|TALA47E	280		dòng PR
+IB2200094981#0	VÀO	westinpower|2806CE18TAG1A|S5L1DE41	280	280	chung khoá động cơ / đầu phát với tờ PR
+IB2200097596#0	RA	westinpower|6M16G275/5|TALA46D	867		dòng PR
+IB2200097596#0	RA	rcg-power|6M12G8D3/5|WR274K	729	729	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2200097596#0	RA	westinpower|1206AE70TTAG3|TALA46D	567		dòng PR
+IB2200097596#0	VÀO	rcg-power|6M16G275/5|TALA46D	827	827	chung khoá động cơ / đầu phát với tờ PR
+IB2200097596#0	VÀO	voltgent|6M12G8D3/5|	729	729	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2200097596#0	VÀO	westinpower|1206AE70TTAG3|UCDI274K	487	487	chung khoá động cơ / đầu phát với tờ PR
+IB2200105676#0	RA	westinpower|S16RPTAA2C|LSA523S6	587		dòng PR
+IB2200105676#0	RA	westinpower|S16RPTAA2C|SMF450G	587		dòng PR
+IB2200105676#0	RA	westinpower|S16R2PTAWC|LSA523L9	573		dòng PR
+IB2200105676#0	VÀO	westinpower|S16RPTAA2C|S7L1DG41	587	587	chung khoá động cơ / đầu phát với tờ PR
+IB2200105676#0	VÀO	sanq-power|S16RPTAA2C|PI734F	587	587	chung khoá động cơ / đầu phát với tờ PR
+IB2200105676#0	VÀO	sr-genset|S16R2PTAWC|S7L1DH41	534	534	chung khoá động cơ / đầu phát với tờ PR
+IB2200107622#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2200107622#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2200107622#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2200107622#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300002060#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2300002060#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300002060#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300002060#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300002060#1	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2300002060#1	VÀO	westinpower|6M21G550/5|S5L1DD41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300003199#1	RA	westinpower|4M10G110/5|TALA44D	287		dòng PR
+IB2300003199#1	VÀO	longkai-power|4M10G110/5|LSA443S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300010931#0	RA	westinpower|4M06G44/5|TALA42F	287		dòng PR
+IB2300010931#0	VÀO	westinpower|4M06G44/5|S1L2K1	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300014304#0	RA	westinpower|401246TWG2A|LSA502M6	287		dòng PR
+IB2300014304#0	RA	westinpower|12V4000G14RF|LSA502L7	279		dòng PR
+IB2300014304#0	VÀO	jet-power|401246TWG2A|S6L1DH4	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300014304#0	VÀO	westinpower|12V4000G14RF|S6L1DH41	278	278	chung khoá động cơ / đầu phát với tờ PR
+IB2300015080#0	RA	westinpower|20V4000G14F|LSA523L12	287		dòng PR
+IB2300015080#0	RA	westinpower|20V4000G24F|LSA523UL16	277		dòng PR
+IB2300015080#0	RA	westinpower|20V4000G34F|LSA532M9	267		dòng PR
+IB2300015080#0	VÀO	westinpower|20V4000G24F|LVSI804S	275	275	chung khoá động cơ / đầu phát với tờ PR
+IB2300015080#0	VÀO	westinpower|20V4000G34F|LVSI804T	267	267	chung khoá động cơ / đầu phát với tờ PR
+IB2300015080#0	VÀO	voltgent|12M55G2750/5|	229	229	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300015591#1	RA	westinpower|401246TWG2A|LSA502M6	587		dòng PR
+IB2300015591#1	RA	westinpower|401246TAG2A|LSA502L8	567		dòng PR
+IB2300015591#1	VÀO	jet-power|401246TWG2A|S6L1DH4	587	587	chung khoá động cơ / đầu phát với tờ PR
+IB2300015591#1	VÀO	westinpower|401246TAG2A|S7L1DC41	567	567	dòng PR
+IB2300030889#0	RA	westinpower|1104C44TAG2|SMF270B	287		dòng PR
+IB2300030889#0	VÀO	comappower|1104C44TAG2|	229	229	chung khoá động cơ / đầu phát với tờ PR
+IB2300031444#0	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2300031444#0	VÀO	westinpower|6M21G550/5|S5L1DD41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300031541#0	RA	westinpower|2506CE15TAG2|TALA47C	1667		dòng PR
+IB2300031541#0	RA	westinpower|2806CE18TAG1A|TALA47E	649		dòng PR
+IB2300031541#0	RA	westinpower|2806CE18TAG1A|SMF355D	569		dòng PR
+IB2300031541#0	RA	victory-generator|2506CE15TAG1|	529	529	chung khoá động cơ / đầu phát với tờ PR
+IB2300031541#0	VÀO	uleengen|2506CE15TAG2|S5L1DC41	1587	1587	chung khoá động cơ / đầu phát với tờ PR
+IB2300031541#0	VÀO	kaihua-genset|2806CE18TAG1A|S5L1DE41	567	567	chung khoá động cơ / đầu phát với tờ PR
+IB2300031541#0	VÀO	kaihua-genset|2806CE18TAG1A|HCI544E1	567	567	chung khoá động cơ / đầu phát với tờ PR
+IB2300031541#0	VÀO	westinpower|2506CE15TAG1|	529	529	chung khoá động cơ / đầu phát với tờ PR
+IB2300032459#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2300032459#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300032459#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300032459#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300044204#1	RA	westinpower|4M06G44/5|TALA42F	279		dòng PR
+IB2300044204#1	VÀO	westinpower|4M06G44/5|S1L2K1	279	279	chung khoá động cơ / đầu phát với tờ PR
+IB2300046166#0	RA	westinpower|1106A70TAG2|SMF270ES	287		dòng PR
+IB2300046166#0	VÀO	koten-power|1106A70TAG2|274F	269	269	chung khoá động cơ / đầu phát với tờ PR
+IB2300046166#1	RA	westinpower|2506CE15TAG1|SMF355B	273		dòng PR
+IB2300046166#1	VÀO	comappower|TAD1354GE|	229	229	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300046166#2	RA	westinpower|2506CE15TAG2|SMF355C	276		dòng PR
+IB2300046166#2	VÀO	bobig-power|2506CE15TAG2|BWC5E	258	258	chung khoá động cơ / đầu phát với tờ PR
+IB2300046166#3	RA	westinpower|2806CE18TAG1A|SMF355D	280		dòng PR
+IB2300046166#3	RA	westinpower|2806AE18TAG2|SMF355E	269		dòng PR
+IB2300046166#3	VÀO	koten-power|2806AE18TAG2|544F	251	251	chung khoá động cơ / đầu phát với tờ PR
+IB2300046166#3	VÀO	wintpower|WD269TAD56|LSA491S4A	239	239	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300046353#0	RA	westinpower|404A22G1|TALA40F	251		dòng PR
+IB2300046353#0	VÀO	fdk-energy|YC4V35D20|NIANFENGNF184D	236	236	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300051402#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2300051402#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300051402#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300051402#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300056149#0	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2300056149#0	VÀO	westinpower|6M21G550/5|S5L1DD41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300065310#0	RA	westinpower|4016TAG2A|SMF450G	287		dòng PR
+IB2300065310#0	RA	westinpower|S16RPTAA2C|LSA523S6	287		dòng PR
+IB2300065310#0	RA	westinpower|20M33G2500/5|LSA523L9	274		dòng PR
+IB2300065310#0	RA	uleengen|401661TRG3|S7L1DH41	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2300065310#0	VÀO	westinpower|S16RPTAA2C|S7L1DG41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300065310#0	VÀO	westinpower|401661TRG3|S7L1DJ41	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2300065310#0	VÀO	westinpower|20M33G2500/5|S7L1DJ42	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2300065310#0	VÀO	kaihua-genset|20M33G4D3/5|S7L1DH41	273	273	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300073034#0	RA	westinpower|20V4000G14F|LSA523L12	287		dòng PR
+IB2300073034#0	RA	westinpower|20V4000G24F|LSA523UL16	277		dòng PR
+IB2300073034#0	VÀO	jet-power|12M55D2450E310|JET734H	269	269	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300073034#0	VÀO	longkai-power|12M55D2700E310|LK734HM	268	268	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300077135#0	RA	westinpower|S16RPTAC|SMF450F	280		dòng PR
+IB2300077135#0	RA	westinpower|S16RPTA2C|SMF450F	270		dòng PR
+IB2300077135#0	VÀO	comappower|S16RPTAC|	226	226	chung khoá động cơ / đầu phát với tờ PR
+IB2300077135#0	VÀO	powerzoo|16M33D1580E310|	219	219	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300078874#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2300078874#0	RA	longkai-power|SC9D340D2|LK274K	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300078874#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300078874#0	VÀO	jet-power|6DTAA89G23|JET274K	269	269	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300088957#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2300088957#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300088957#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300088957#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300092659#0	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2300092659#0	RA	wintpower|KTA19G4|TALA47C	287	269	chung khoá động cơ / đầu phát với tờ PR
+IB2300092659#0	VÀO	sanq-power|KTA19G4|HCI544D	287	287	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300092659#0	VÀO	jet-power|TAD1642GEB|ECO402L4C	227	227	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300096122#0	RA	westinpower|12M26G1000/5|TALA49D	281		dòng PR
+IB2300096122#0	RA	westinpower|12M26G1100/5|TALA49E	269		dòng PR
+IB2300096122#0	RA	bobig-power|KTA38G2|BW404D	259	259	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300096122#0	VÀO	sanq-power|KTA38G2A|HCI634H	277	277	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300096122#0	VÀO	westinpower|12M26G1100/5|S6L1DE41	267	267	chung khoá động cơ / đầu phát với tờ PR
+IB2300096122#0	VÀO	acepow-fuan|12M33D968E310|LV634E	227	227	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300100562#1	RA	westinpower|6M16G275/5|TALA46D	270		dòng PR
+IB2300100562#1	VÀO	westinpower|6M16G275/5|UCDI274K	270	270	chung khoá động cơ / đầu phát với tờ PR
+IB2300100562#2	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2300100562#2	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300100562#2	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300100562#2	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300100562#3	RA	westinpower|1706AE93TAG2|SMF315E	273		dòng PR
+IB2300100562#3	VÀO	westinpower|1706AE93TAG2|S4L1DE41	273	273	chung khoá động cơ / đầu phát với tờ PR
+IB2300102941#0	RA	westinpower|404A22G1|TALA40F	251		dòng PR
+IB2300102941#0	VÀO	fdk-energy|YC4V35D20|NIANFENGNF184D	236	236	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300119789#0	RA	westinpower|1103A33G|TALA42C	267		dòng PR
+IB2300119789#0	VÀO	westinpower|1103A33G|S0L2P1	252	252	chung khoá động cơ / đầu phát với tờ PR
+IB2300120176#1	RA	westinpower|4M06G44/5|TALA42F	287		dòng PR
+IB2300120176#1	VÀO	westinpower|4M06G44/5|S1L2K1	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300134577#1	RA	westinpower|4M10G110/5|TALA44D	287		dòng PR
+IB2300134577#1	VÀO	longkai-power|4M10G110/5|LSA443S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300136320#0	RA	westinpower|404A22G1|TALA40F	251		dòng PR
+IB2300136320#0	RA	bobig-power|4Z27G21|BW184ES	236	236	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300136320#0	VÀO	bobig-power|404A22G1|BW184E	236	236	chung khoá động cơ / đầu phát với tờ PR
+IB2300136320#0	VÀO	kaihua-genset|404D22G|S0L2G1	236	236	chung khoá động cơ / đầu phát với tờ PR
+IB2300162912#0	RA	westinpower|400623TAG3A|SMF400D	280		dòng PR
+IB2300162912#0	VÀO	westinpower|400623TAG3A|S6L1DC41	280	280	chung khoá động cơ / đầu phát với tờ PR
+IB2300162912#1	RA	westinpower|S16R2PTAWC|LSA523L9	287		dòng PR
+IB2300162912#1	RA	westinpower|20V4000G14F|LSA523L12	277		dòng PR
+IB2300162912#1	VÀO	westinpower|S16R2PTAWC|	229	229	chung khoá động cơ / đầu phát với tờ PR
+IB2300162912#1	VÀO	lees-power|YC12VC3000D30|	139	139	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300163186#2	RA	westinpower|4M10G110/5|TALA44D	287		dòng PR
+IB2300163186#2	VÀO	longkai-power|4M10G110/5|LSA443S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300164047#0	RA	westinpower|4M06G44/5|TALA42F	287		dòng PR
+IB2300164047#0	VÀO	westinpower|4M06G44/5|S1L2K1	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300165112#0	RA	westinpower|1104C44TAG2|SMF270B	287		dòng PR
+IB2300165112#0	VÀO	comappower|1104C44TAG2|	229	229	chung khoá động cơ / đầu phát với tờ PR
+IB2300177056#0	RA	westinpower|1103A33G|TALA42C	267		dòng PR
+IB2300177056#0	VÀO	westinpower|1103A33G|S0L2P1	252	252	chung khoá động cơ / đầu phát với tờ PR
+IB2300190927#0	RA	westinpower|4M10G110/5|TALA44D	287		dòng PR
+IB2300190927#0	VÀO	longkai-power|4M10G110/5|LSA443S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300192935#0	RA	westinpower|S12RPTAA2C|LSA502L8	567		dòng PR
+IB2300192935#0	RA	westinpower|12V4000G14RF|LSA502L7	279		dòng PR
+IB2300192935#0	RA	westinpower|12V4000G14RF|SMF450C	278		dòng PR
+IB2300192935#0	VÀO	acepow-fuan|S12RPTAA2C|PI734D	561	561	chung khoá động cơ / đầu phát với tờ PR
+IB2300192935#0	VÀO	westinpower|12V4000G14RF|S6L1DH41	278	278	chung khoá động cơ / đầu phát với tờ PR
+IB2300192935#0	VÀO	uleengen|12V4000G23RF|	229	229	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300192935#1	RA	westinpower|S16RPTAC|SMF450F	573		dòng PR
+IB2300192935#1	RA	jet-power|401246TAG2A|PI734C	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300192935#1	VÀO	sanq-power|S16RPTAC|PI734D	571	571	chung khoá động cơ / đầu phát với tờ PR
+IB2300192935#1	VÀO	westinpower|401246TAG2A|S7L1DC41	287	287	dòng PR
+IB2300194791#0	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2300194791#0	VÀO	westinpower|6M21G550/5|S5L1DD41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300217161#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2300217161#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300217161#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300217161#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300230878#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2300230878#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300230878#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300230878#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300233670#0	RA	westinpower|4016TAG2A|SMF450G	287		dòng PR
+IB2300233670#0	RA	westinpower|S16RPTAA2C|LSA523S6	287		dòng PR
+IB2300233670#0	VÀO	westinpower|S16RPTAA2C|S7L1DG41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300233670#0	VÀO	westinpower|S16R2PTAWC|S7L1DJ41	273	273	chung khoá động cơ / đầu phát với tờ PR
+IB2300233853#1	RA	westinpower|2806CE18TAG1A|TALA47E	281		dòng PR
+IB2300233853#1	VÀO	westinpower|2806CE18TAG1A|S5L1DE41	281	281	chung khoá động cơ / đầu phát với tờ PR
+IB2300236743#1	RA	westinpower|404A22G1|TALA40F	273		dòng PR
+IB2300236743#1	RA	jet-power|V2003T|JET184D	250	250	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300236743#1	VÀO	jet-power|404A22G1|PI144D	258	258	chung khoá động cơ / đầu phát với tờ PR
+IB2300236743#1	VÀO	wintpower|V2003T|PI144E	245	245	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300238745#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2300238745#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300238745#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300238745#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300243166#0	RA	westinpower|4M06G44/5|TALA42F	560		dòng PR
+IB2300243166#0	RA	westinpower|1103A33TG1|TALA42F	547		dòng PR
+IB2300243166#0	VÀO	stone-power|4BT39G2|PI144J	486	486	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300243166#0	VÀO	fdk-energy|4BT39G2|S1L2K1	486	486	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300244588#0	RA	westinpower|4M10G110/5|TALA44D	287		dòng PR
+IB2300244588#0	VÀO	longkai-power|4M10G110/5|LSA443S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300252701#0	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2300252701#0	VÀO	westinpower|6M21G550/5|S5L1DD41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300255930#0	RA	westinpower|12M26G1000/5|TALA49D	274		dòng PR
+IB2300255930#0	RA	westinpower|16V2000G25|SMF400E	273		dòng PR
+IB2300255930#0	VÀO	westinpower|12M26G1000/5|S6L1DD41	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2300255930#0	VÀO	westinpower|16V2000G25|S6L1DD41	273	273	chung khoá động cơ / đầu phát với tờ PR
+IB2300260615#0	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2300260615#0	VÀO	westinpower|6M21G550/5|S5L1DD41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300260615#1	RA	westinpower|4016TAG2A|SMF450G	287		dòng PR
+IB2300260615#1	RA	westinpower|S16RPTAA2C|LSA523S6	287		dòng PR
+IB2300260615#1	RA	westinpower|20M33G2500/5|LSA523L9	274		dòng PR
+IB2300260615#1	RA	uleengen|401661TRG3|S7L1DH41	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2300260615#1	VÀO	westinpower|S16RPTAA2C|S7L1DG41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300260615#1	VÀO	westinpower|401661TRG3|S7L1DJ41	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2300260615#1	VÀO	westinpower|20M33G2500/5|S7L1DJ42	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2300260615#1	VÀO	kaihua-genset|20M33G4D3/5|S7L1DH41	273	273	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300263053#0	RA	westinpower|2806CE18TAG1A|TALA47E	280		dòng PR
+IB2300263053#0	VÀO	westinpower|2806CE18TAG1A|S5L1DE41	280	280	chung khoá động cơ / đầu phát với tờ PR
+IB2300263757#0	RA	westinpower|404A22G1|TALA40F	284		dòng PR
+IB2300263757#0	RA	jet-power|V2003T|JET184D	261	261	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300263757#0	RA	bobig-power|Y490D|BW184E	254	254	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300263757#0	VÀO	bobig-power|404A22G1|BW184E	269	269	chung khoá động cơ / đầu phát với tờ PR
+IB2300263757#0	VÀO	haitai-weifang|V2003T|PI144E	256	256	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300263757#0	VÀO	jet-power|4Z27G21|JET184E	256	256	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300265021#0	RA	westinpower|4M06G44/5|TALA42F	287		dòng PR
+IB2300265021#0	VÀO	westinpower|4M06G44/5|S1L2K1	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300268629#0	RA	westinpower|4M10G110/5|TALA44D	287		dòng PR
+IB2300268629#0	VÀO	longkai-power|4M10G110/5|LSA443S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300269124#0	RA	westinpower|12M26G1000/5|TALA49D	274		dòng PR
+IB2300269124#0	RA	westinpower|16V2000G25|SMF400E	273		dòng PR
+IB2300269124#0	VÀO	westinpower|12M26G1000/5|S6L1DD41	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2300269124#0	VÀO	westinpower|16V2000G25|S6L1DD41	273	273	chung khoá động cơ / đầu phát với tờ PR
+IB2300273061#0	RA	westinpower|4M10G110/5|TALA44D	287		dòng PR
+IB2300273061#0	VÀO	longkai-power|4M10G110/5|LSA443S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300273061#2	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2300273061#2	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300273061#2	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300273061#2	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300274793#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2300274793#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300274793#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300274793#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300274793#2	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2300274793#2	VÀO	westinpower|6M21G550/5|S5L1DD41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300275509#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2300275509#0	RA	longkai-power|MTA11G2|LK274K	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300275509#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300275509#0	VÀO	jet-power|DP086CB|TALA46C	274	274	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300280138#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2300280138#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300280138#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300280138#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300280537#0	RA	westinpower|16V2000G65|SMF400F	287		dòng PR
+IB2300280537#0	RA	westinpower|12M26G1100/5|TALA49E	287		dòng PR
+IB2300280537#0	VÀO	westinpower|16V2000G65|S6L1DE41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300280537#0	VÀO	westinpower|12M26G1100/5|S6L1DE41	285	285	chung khoá động cơ / đầu phát với tờ PR
+IB2300280677#0	RA	westinpower|401246TWG2A|LSA502M6	587		dòng PR
+IB2300280677#0	RA	westinpower|401246TAG2A|LSA502L8	567		dòng PR
+IB2300280677#0	VÀO	jet-power|401246TWG2A|S6L1DH4	587	587	chung khoá động cơ / đầu phát với tờ PR
+IB2300280677#0	VÀO	westinpower|401246TAG2A|S7L1DC41	567	567	dòng PR
+IB2300280677#1	RA	westinpower|4016TAG2A|SMF450G	580		dòng PR
+IB2300280677#1	RA	fdk-energy|QSK60G3|S7L1DF41	579	579	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300280677#1	RA	westinpower|401661TRG3|LSA523L9	567		dòng PR
+IB2300280677#1	VÀO	fdk-energy|4016TAG2A|S7L1DG41	580	580	chung khoá động cơ / đầu phát với tờ PR
+IB2300280677#1	VÀO	uleengen|401661TRG3|S7L1DH41	567	567	chung khoá động cơ / đầu phát với tờ PR
+IB2300280677#1	VÀO	aosif|QSK60G3|	521	521	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300284871#0	RA	westinpower|4M06G44/5|TALA42F	273		dòng PR
+IB2300284871#0	VÀO	westinpower|4M06G44/5|S1L2K1	273	273	chung khoá động cơ / đầu phát với tờ PR
+IB2300285618#0	RA	westinpower|1706AE93TAG2|SMF315E	282		dòng PR
+IB2300285618#0	VÀO	yongcai-elecmama|CA6DM2J41D|ELECMAMA444E	267	267	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300288051#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2300288051#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300288051#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300288051#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300293753#1	RA	westinpower|4M06G44/5|TALA42F	276		dòng PR
+IB2300293753#1	VÀO	rcg-power|4M06G44/5|S1L2K1	236	236	chung khoá động cơ / đầu phát với tờ PR
+IB2300302196#1	RA	westinpower|401246TWG2A|LSA502M6	587		dòng PR
+IB2300302196#1	RA	westinpower|401246TAG2A|LSA502L8	567		dòng PR
+IB2300302196#1	VÀO	jet-power|401246TWG2A|S6L1DH4	587	587	chung khoá động cơ / đầu phát với tờ PR
+IB2300302196#1	VÀO	westinpower|401246TAG2A|S7L1DC41	567	567	dòng PR
+IB2300307198#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2300307198#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300307198#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300307198#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300311829#1	RA	westinpower|16V2000G65|SMF400F	287		dòng PR
+IB2300311829#1	RA	westinpower|12M26G1100/5|TALA49E	287		dòng PR
+IB2300311829#1	VÀO	westinpower|16V2000G65|S6L1DE41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300311829#1	VÀO	westinpower|12M26G1100/5|S6L1DE41	285	285	chung khoá động cơ / đầu phát với tờ PR
+IB2300319233#0	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2300319233#0	VÀO	westinpower|6M21G550/5|S5L1DD41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300321444#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2300321444#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300321444#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300321444#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300322971#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2300322971#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300322971#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300322971#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300331197#0	RA	westinpower|401246TWG2A|LSA502M6	287		dòng PR
+IB2300331197#0	RA	westinpower|12V4000G14RF|LSA502L7	279		dòng PR
+IB2300331197#0	VÀO	jet-power|401246TWG2A|S6L1DH4	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300331197#0	VÀO	westinpower|12V4000G14RF|S6L1DH41	278	278	chung khoá động cơ / đầu phát với tờ PR
+IB2300343208#0	RA	westinpower|4016TAG2A|SMF450G	487		dòng PR
+IB2300343208#0	RA	westinpower|S16RPTAA2C|LSA523S6	487		dòng PR
+IB2300343208#0	RA	westinpower|20M33G2500/5|LSA523L9	474		dòng PR
+IB2300343208#0	VÀO	westinpower|S16RPTAA2C|S7L1DG41	487	487	chung khoá động cơ / đầu phát với tờ PR
+IB2300343208#0	VÀO	westinpower|20M33G2500/5|S7L1DJ42	474	474	chung khoá động cơ / đầu phát với tờ PR
+IB2300343208#0	VÀO	acepow-fuan|12M55D2210E310|PI734H	456	456	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2300364360#2	RA	westinpower|1706AE93TAG2|SMF315E	278		dòng PR
+IB2300364360#2	VÀO	westinpower|1706AE93TAG2|S4L1DE41	278	278	chung khoá động cơ / đầu phát với tờ PR
+IB2300364360#3	RA	westinpower|16V2000G65|SMF400F	287		dòng PR
+IB2300364360#3	RA	westinpower|12M26G1100/5|TALA49E	287		dòng PR
+IB2300364360#3	VÀO	westinpower|16V2000G65|S6L1DE41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2300364360#3	VÀO	westinpower|12M26G1100/5|S6L1DE41	285	285	chung khoá động cơ / đầu phát với tờ PR
+IB2300389043#1	RA	westinpower|4M10G110/5|TALA44D	287		dòng PR
+IB2300389043#1	VÀO	longkai-power|4M10G110/5|LSA443S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400024056#0	RA	westinpower|1103A33G|TALA42C	272		dòng PR
+IB2400024056#0	VÀO	westinpower|1103A33G|S0L2P1	257	257	chung khoá động cơ / đầu phát với tờ PR
+IB2400027592#0	RA	westinpower|400623TAG3A|SMF400D	280		dòng PR
+IB2400027592#0	VÀO	westinpower|400623TAG3A|S6L1DC41	280	280	chung khoá động cơ / đầu phát với tờ PR
+IB2400031211#0	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2400031211#0	VÀO	westinpower|6M21G550/5|S5L1DD41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400037458#0	RA	westinpower|400623TAG3A|SMF400D	280		dòng PR
+IB2400037458#0	VÀO	westinpower|400623TAG3A|S6L1DC41	280	280	chung khoá động cơ / đầu phát với tờ PR
+IB2400043707#1	RA	westinpower|1106A70TAG2|SMF270ES	287		dòng PR
+IB2400043707#1	VÀO	koten-power|1106A70TAG2|274F	269	269	chung khoá động cơ / đầu phát với tờ PR
+IB2400052694#1	RA	westinpower|4M06G44/5|TALA42F	273		dòng PR
+IB2400052694#1	VÀO	westinpower|4M06G44/5|S1L2K1	273	273	chung khoá động cơ / đầu phát với tờ PR
+IB2400062394#1	RA	westinpower|4M10G110/5|TALA44D	287		dòng PR
+IB2400062394#1	VÀO	longkai-power|4M10G110/5|LSA443S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400067035#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2400067035#0	RA	longkai-power|6LTAA89G3|LK274K	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400067035#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400067035#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400073761#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2400073761#0	RA	longkai-power|MTA11G2|LK274K	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400073761#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400073761#0	VÀO	jet-power|DP086CB|TALA46C	274	274	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400077583#0	RA	westinpower|20V4000G14F|LSA523L12	287		dòng PR
+IB2400077583#0	RA	westinpower|20V4000G24F|LSA523UL16	277		dòng PR
+IB2400077583#0	RA	westinpower|20V4000G34F|LSA532M9	267		dòng PR
+IB2400077583#0	VÀO	westinpower|20V4000G24F|LVSI804S	275	275	chung khoá động cơ / đầu phát với tờ PR
+IB2400077583#0	VÀO	westinpower|20V4000G34F|LVSI804T	267	267	chung khoá động cơ / đầu phát với tờ PR
+IB2400077583#0	VÀO	voltgent|12M55G2750/5|	229	229	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400078017#0	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2400078017#0	VÀO	westinpower|6M21G550/5|S5L1DD41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400101681#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2400101681#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400101681#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400101681#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400116787#1	RA	westinpower|4M06G44/5|TALA42F	287		dòng PR
+IB2400116787#1	VÀO	tecgen-fujian|Y4102ZD|TG184S32	269	269	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400122841#0	RA	westinpower|401246TWG2A|LSA502M6	287		dòng PR
+IB2400122841#0	VÀO	kaihua-genset|401246TWG2A|S6L1DG4	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400125043#0	RA	westinpower|4M10G110/5|TALA44D	287		dòng PR
+IB2400125043#0	VÀO	longkai-power|4M10G110/5|LSA443S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400131610#0	RA	westinpower|1706AE93TAG2|SMF315E	278		dòng PR
+IB2400131610#0	VÀO	westinpower|1706AE93TAG2|S4L1DE41	278	278	chung khoá động cơ / đầu phát với tờ PR
+IB2400139788#0	RA	westinpower|12M26G1000/5|TALA49D	274		dòng PR
+IB2400139788#0	RA	westinpower|16V2000G25|SMF400E	273		dòng PR
+IB2400139788#0	VÀO	westinpower|12M26G1000/5|S6L1DD41	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2400139788#0	VÀO	westinpower|16V2000G25|S6L1DD41	273	273	chung khoá động cơ / đầu phát với tờ PR
+IB2400141856#0	RA	westinpower|1206AE70TTAG3|TALA46D	853		dòng PR
+IB2400141856#0	VÀO	westinpower|1206AE70TTAG3|UCDI274K	773	773	chung khoá động cơ / đầu phát với tờ PR
+IB2400162597#0	RA	westinpower|4M06G44/5|TALA42F	273		dòng PR
+IB2400162597#0	VÀO	westinpower|4M06G44/5|S1L2K1	273	273	chung khoá động cơ / đầu phát với tờ PR
+IB2400167992#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2400167992#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400167992#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400167992#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400183459#0	RA	westinpower|2806CE18TAG1A|TALA47E	281		dòng PR
+IB2400183459#0	VÀO	westinpower|2806CE18TAG1A|S5L1DE41	281	281	chung khoá động cơ / đầu phát với tờ PR
+IB2400184214#3	RA	westinpower|16V2000G65|SMF400F	287		dòng PR
+IB2400184214#3	RA	westinpower|12M26G1100/5|TALA49E	287		dòng PR
+IB2400184214#3	VÀO	westinpower|16V2000G65|S6L1DE41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400184214#3	VÀO	westinpower|12M26G1100/5|S6L1DE41	285	285	chung khoá động cơ / đầu phát với tờ PR
+IB2400202566#0	RA	westinpower|400623TAG3A|SMF400D	274		dòng PR
+IB2400202566#0	VÀO	westinpower|400623TAG3A|S6L1DC41	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2400218348#1	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2400218348#1	RA	longkai-power|SC9D340D2|LK274K	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400218348#1	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400218348#1	VÀO	bobig-power|BF6M1015CLAG1A|BW274K	269	269	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400232891#0	RA	westinpower|4M10G110/5|TALA44D	287		dòng PR
+IB2400232891#0	VÀO	longkai-power|4M10G110/5|LSA443S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400254417#0	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2400254417#0	VÀO	westinpower|6M21G550/5|S5L1DD41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400257900#0	RA	westinpower|1106A70TAG4|SMF270G	276		dòng PR
+IB2400257900#0	VÀO	rise-power|P086TI1|LSA462M3	260	260	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400265203#1	RA	westinpower|4M10G110/5|TALA44D	287		dòng PR
+IB2400265203#1	VÀO	longkai-power|4M10G110/5|LSA443S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400267274#0	RA	westinpower|4M06G44/5|TALA42F	287		dòng PR
+IB2400267274#0	VÀO	westinpower|4M06G44/5|S1L2K1	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400299108#0	RA	westinpower|1103A33TG2|SMF225E	267		dòng PR
+IB2400299108#0	VÀO	dingbo|1103A33TG2|MP484	249	249	chung khoá động cơ / đầu phát với tờ PR
+IB2400313681#1	RA	westinpower|1103A33TG1|TALA42F	280		dòng PR
+IB2400313681#1	VÀO	westinpower|1103A33TG1|S1L2N1	280	280	chung khoá động cơ / đầu phát với tờ PR
+IB2400342554#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2400342554#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400342554#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400342554#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400344105#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2400344105#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400344105#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400344105#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400355810#0	RA	westinpower|16V2000G65|SMF400F	287		dòng PR
+IB2400355810#0	RA	westinpower|12M26G1100/5|TALA49E	287		dòng PR
+IB2400355810#0	VÀO	westinpower|16V2000G65|S6L1DE41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400355810#0	VÀO	westinpower|12M26G1100/5|S6L1DE41	285	285	chung khoá động cơ / đầu phát với tờ PR
+IB2400366979#0	RA	westinpower|4M06G44/5|TALA42F	287		dòng PR
+IB2400366979#0	VÀO	westinpower|4M06G44/5|S1L2K1	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400367041#0	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2400367041#0	VÀO	westinpower|6M21G550/5|S5L1DD41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400377756#0	RA	westinpower|16V2000G25|SMF400E	273		dòng PR
+IB2400377756#0	VÀO	ettes-power|16V2000G25|	215	215	chung khoá động cơ / đầu phát với tờ PR
+IB2400379144#0	RA	westinpower|4M06G44/5|TALA42F	287		dòng PR
+IB2400379144#0	VÀO	westinpower|4M06G44/5|S1L2K1	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400393855#0	RA	westinpower|16V2000G65|SMF400F	287		dòng PR
+IB2400393855#0	RA	westinpower|4008TAG2|SMF400D	287		dòng PR
+IB2400393855#0	RA	jet-power|400830TAG3|S6L1DG4	274	274	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400393855#0	VÀO	jet-power|4008TAG2|S6L1DE4	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400393855#0	VÀO	westinpower|16V2000G65|S6L1DE41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400393855#0	VÀO	westinpower|12M26G1100/5|S6L1DE41	285	285	chung khoá động cơ / đầu phát với tờ PR
+IB2400424576#0	RA	westinpower|4M06G44/5|TALA42F	269		dòng PR
+IB2400424576#0	VÀO	westinpower|4M06G44/5|S1L2K1	269	269	chung khoá động cơ / đầu phát với tờ PR
+IB2400428063#0	RA	westinpower|404A22G1|TALA40F	251		dòng PR
+IB2400428063#0	VÀO	yongcai-elecmama|4DW9129D|ELECMAMA184E	236	236	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400429887#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2400429887#0	RA	voltgent|6M12G8D3/5|	229	229	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400429887#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400429887#0	VÀO	sanq-power|1506AE88TAG2|UCI274H	287	287	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400438227#1	RA	westinpower|4M10G110/5|TALA44D	283		dòng PR
+IB2400438227#1	VÀO	longkai-power|4M10G110/5|LSA443S5	283	283	chung khoá động cơ / đầu phát với tờ PR
+IB2400466201#0	RA	westinpower|1103A33TG1|TALA42F	285		dòng PR
+IB2400466201#0	VÀO	westinpower|1103A33TG1|S1L2N1	285	285	chung khoá động cơ / đầu phát với tờ PR
+IB2400470041#0	RA	westinpower|20M33G2500/5|LSA523L9	287		dòng PR
+IB2400470041#0	RA	westinpower|401661TRG3|LSA523L9	287		dòng PR
+IB2400470041#0	RA	westinpower|S16R2PTAWC|LSA523L9	286		dòng PR
+IB2400470041#0	VÀO	westinpower|20M33G2500/5|S7L1DJ42	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400470041#0	VÀO	westinpower|S16R2PTAWC|S7L1DJ41	286	286	chung khoá động cơ / đầu phát với tờ PR
+IB2400470041#0	VÀO	westinpower|20V4000G14F|S7L1DJ41	276	276	chung khoá động cơ / đầu phát với tờ PR
+IB2400481114#0	RA	westinpower|1206AE70TTAG3|TALA46D	287		dòng PR
+IB2400481114#0	RA	westinpower|1206AE70TTAG3|SMF270J	287		dòng PR
+IB2400481114#0	VÀO	uleengen|1206AE70TTAG3|UCD274K	278	278	chung khoá động cơ / đầu phát với tờ PR
+IB2400481114#0	VÀO	sanq-power|CURSOR87TE3S550|UCDI274K	223	223	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400487460#1	RA	westinpower|4M06G44/5|TALA42F	287		dòng PR
+IB2400487460#1	VÀO	westinpower|4M06G44/5|S1L2K1	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400489361#0	RA	westinpower|1706AE93TAG2|SMF315E	282		dòng PR
+IB2400489361#0	RA	westinpower|1706AE93TAG2|TALA46H	282		dòng PR
+IB2400489361#0	VÀO	yongcai-elecmama|CA6DM2J41D|ELECMAMA444E	267	267	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400489361#0	VÀO	rise-power|P126TIII|LSA462VL12	264	264	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400497000#0	RA	westinpower|404A22G1|TALA40F	251		dòng PR
+IB2400497000#0	VÀO	yongcai-elecmama|4DW9129D|ELECMAMA184E	236	236	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400497000#1	RA	westinpower|404A22G1|TALA40F	284		dòng PR
+IB2400497000#1	RA	jet-power|V2003T|JET184D	261	261	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400497000#1	RA	bobig-power|Y490D|BW184E	254	254	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400497000#1	VÀO	bobig-power|404A22G1|BW184E	269	269	chung khoá động cơ / đầu phát với tờ PR
+IB2400497000#1	VÀO	haitai-weifang|V2003T|PI144E	256	256	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400497000#1	VÀO	jet-power|4Z27G21|JET184E	256	256	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400536400#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2400536400#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400536400#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400536400#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400541628#0	RA	westinpower|400623TAG3A|SMF400D	280		dòng PR
+IB2400541628#0	VÀO	westinpower|400623TAG3A|S6L1DC41	280	280	chung khoá động cơ / đầu phát với tờ PR
+IB2400546306#0	RA	westinpower|1106A70TAG2|SMF270ES	267		dòng PR
+IB2400546306#0	VÀO	elitech-power|1106A70TAG2|	217	217	chung khoá động cơ / đầu phát với tờ PR
+IB2400560854#0	RA	westinpower|4M10G110/5|TALA44D	287		dòng PR
+IB2400560854#0	VÀO	longkai-power|4M10G110/5|LSA443S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400560998#0	RA	westinpower|1706AE93TAG2|SMF315E	278		dòng PR
+IB2400560998#0	VÀO	westinpower|1706AE93TAG2|S4L1DE41	278	278	chung khoá động cơ / đầu phát với tờ PR
+IB2400573714#0	RA	westinpower|1706AE93TAG2|SMF315E	280		dòng PR
+IB2400573714#0	VÀO	westinpower|1706AE93TAG2|S4L1DE41	280	280	chung khoá động cơ / đầu phát với tờ PR
+IB2400589278#2	RA	westinpower|6M21G550/5|TALA473C	276		dòng PR
+IB2400589278#2	VÀO	westinpower|6M21G550/5|S5L1DD41	276	276	chung khoá động cơ / đầu phát với tờ PR
+IB2400602840#1	RA	westinpower|12M26G1000/5|TALA49D	274		dòng PR
+IB2400602840#1	RA	westinpower|16V2000G25|SMF400E	273		dòng PR
+IB2400602840#1	VÀO	westinpower|12M26G1000/5|S6L1DD41	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2400602840#1	VÀO	westinpower|16V2000G25|S6L1DD41	273	273	chung khoá động cơ / đầu phát với tờ PR
+IB2400606080#0	RA	westinpower|1103A33TG2|SMF225E	267		dòng PR
+IB2400606080#0	VÀO	dingbo|1103A33TG2|MP484	249	249	chung khoá động cơ / đầu phát với tờ PR
+IB2400614433#1	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2400614433#1	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2400614433#1	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2400614433#1	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500021409#0	RA	westinpower|4M10G110/5|TALA44D	287		dòng PR
+IB2500021409#0	VÀO	longkai-power|4M10G110/5|LSA443S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2500042107#0	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2500042107#0	VÀO	westinpower|6M21G550/5|S5L1DD41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2500062950#2	RA	westinpower|4M10G110/5|TALA44D	287		dòng PR
+IB2500062950#2	VÀO	longkai-power|4M10G110/5|LSA443S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2500065864#0	RA	westinpower|401246TAG2A|LSA502L8	287		dòng PR
+IB2500065864#0	VÀO	westinpower|401246TAG2A|S7L1DC41	287	287	dòng PR
+IB2500075505#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2500075505#0	RA	longkai-power|6LTAA89G3|LK274K	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500075505#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2500075505#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500075505#1	RA	westinpower|16V2000G65|SMF400F	280		dòng PR
+IB2500075505#1	RA	westinpower|12M26G1100/5|TALA49E	280		dòng PR
+IB2500075505#1	VÀO	westinpower|16V2000G65|S6L1DE41	280	280	chung khoá động cơ / đầu phát với tờ PR
+IB2500075505#1	VÀO	westinpower|12M26G1100/5|S6L1DE41	278	278	chung khoá động cơ / đầu phát với tờ PR
+IB2500140108#3	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2500140108#3	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500140108#3	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2500140108#3	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500143055#0	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2500143055#0	VÀO	westinpower|6M21G550/5|S5L1DD41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2500172970#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2500172970#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500172970#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2500172970#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500172970#2	RA	westinpower|2806CE18TAG1A|TALA47E	281		dòng PR
+IB2500172970#2	VÀO	westinpower|2806CE18TAG1A|S5L1DE41	281	281	chung khoá động cơ / đầu phát với tờ PR
+IB2500189675#0	RA	westinpower|20M33G2500/5|LSA523L9	287		dòng PR
+IB2500189675#0	RA	westinpower|S16R2PTAWC|LSA523L9	286		dòng PR
+IB2500189675#0	VÀO	westinpower|20M33G2500/5|S7L1DJ42	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2500189675#0	VÀO	westinpower|S16R2PTAWC|S7L1DJ41	286	286	chung khoá động cơ / đầu phát với tờ PR
+IB2500198948#0	RA	westinpower|1206AE70TTAG3|SMF270J	287		dòng PR
+IB2500198948#0	VÀO	koten-power|1506AE88TAG3|274K	266	266	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500219677#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2500219677#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500219677#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2500219677#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500222084#0	RA	westinpower|4M06G44/5|TALA42F	287		dòng PR
+IB2500222084#0	VÀO	rcg-power|4M06G44/5|S1L2K1	247	247	chung khoá động cơ / đầu phát với tờ PR
+IB2500235727#0	RA	westinpower|6M16G275/5|TALA46D	273		dòng PR
+IB2500235727#0	VÀO	westinpower|6M16G275/5|UCDI274K	273	273	chung khoá động cơ / đầu phát với tờ PR
+IB2500249932#0	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2500249932#0	VÀO	westinpower|6M21G550/5|S5L1DD41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2500281552#0	RA	westinpower|401246TAG2A|LSA502L8	287		dòng PR
+IB2500281552#0	VÀO	westinpower|401246TAG2A|S7L1DC41	287	287	dòng PR
+IB2500303497#0	RA	westinpower|20V4000G14F|LSA523L12	287		dòng PR
+IB2500303497#0	RA	westinpower|20V4000G24F|LSA523UL16	277		dòng PR
+IB2500303497#0	RA	westinpower|20V4000G34F|LSA532M9	267		dòng PR
+IB2500303497#0	VÀO	westinpower|20V4000G24F|LVSI804S	275	275	chung khoá động cơ / đầu phát với tờ PR
+IB2500303497#0	VÀO	westinpower|20V4000G34F|LVSI804T	267	267	chung khoá động cơ / đầu phát với tờ PR
+IB2500303497#0	VÀO	voltgent|12M55G2750/5|	229	229	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500327119#2	RA	westinpower|1106A70TAG2|SMF270ES	267		dòng PR
+IB2500327119#2	VÀO	wintpower|YC6B205LD20|WT274F	264	264	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500327119#3	RA	westinpower|1706AE93TAG2|SMF315E	278		dòng PR
+IB2500327119#3	VÀO	dingbo|BF6M1015CG3A|TFW23004	252	252	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500331496#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2500331496#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500331496#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2500331496#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500337345#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2500337345#0	RA	longkai-power|6CTAA83G9|LK274J	281	281	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500337345#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2500337345#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500344346#0	RA	westinpower|401246TWG2A|LSA502M6	287		dòng PR
+IB2500344346#0	RA	westinpower|12V4000G14RF|LSA502L7	279		dòng PR
+IB2500344346#0	VÀO	jet-power|401246TWG2A|S6L1DH4	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2500344346#0	VÀO	westinpower|12V4000G14RF|S6L1DH41	278	278	chung khoá động cơ / đầu phát với tờ PR
+IB2500344830#0	RA	westinpower|401246TAG2A|LSA502L8	287		dòng PR
+IB2500344830#0	VÀO	westinpower|401246TAG2A|S7L1DC41	287	287	dòng PR
+IB2500351271#0	RA	westinpower|400623TAG3A|SMF400D	287		dòng PR
+IB2500351271#0	RA	westinpower|12M26G1000/5|TALA49D	274		dòng PR
+IB2500351271#0	RA	westinpower|16V2000G25|SMF400E	273		dòng PR
+IB2500351271#0	RA	kaihua-genset|8M33G1000/5|S6L1DD41	273	273	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500351271#0	VÀO	kaihua-genset|8M33G900/5|S6L1DC41	287	287	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500351271#0	VÀO	westinpower|12M26G1000/5|S6L1DD41	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2500351271#0	VÀO	westinpower|16V2000G25|S6L1DD41	273	273	chung khoá động cơ / đầu phát với tờ PR
+IB2500351271#0	VÀO	sanq-power|QST30G3|HCI634H	262	262	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500363751#3	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2500363751#3	VÀO	westinpower|6M21G550/5|S5L1DD41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2500371475#0	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2500371475#0	VÀO	westinpower|6M21G550/5|S5L1DD41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2500386628#0	RA	westinpower|2806CE18TAG1A|TALA47E	285		dòng PR
+IB2500386628#0	RA	westinpower|2806CE18TAG1A|SMF355D	285		dòng PR
+IB2500386628#0	RA	kaihua-genset|6M33G6D3/5|S5L1DF41	275	275	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500386628#0	RA	kaihua-genset|6M33G715/5|S5L1DF41	275	275	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500386628#0	VÀO	kaihua-genset|2806CE18TAG1A|S5L1DE41	284	284	chung khoá động cơ / đầu phát với tờ PR
+IB2500386628#0	VÀO	kaihua-genset|2806CE18TAG1A|HCI544E1	284	284	chung khoá động cơ / đầu phát với tờ PR
+IB2500386628#0	VÀO	jet-power|S6R2PTAC|HCI544F/570KVA	257	257	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500386628#0	VÀO	longkai-power|6M33G715/5|LSA493S4	257	257	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500393358#2	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2500393358#2	VÀO	westinpower|6M21G550/5|S5L1DD41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2500410852#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2500410852#0	RA	westinpower|1206AE70TTAG3|TALA46D	287		dòng PR
+IB2500410852#0	VÀO	westinpower|6M16G275/5|UCDI274K	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2500410852#0	VÀO	uleengen|1206AE70TTAG3|UCD274K	278	278	chung khoá động cơ / đầu phát với tờ PR
+IB2500432527#0	RA	westinpower|12M26G1100/5|TALA49E	287		dòng PR
+IB2500432527#0	VÀO	westinpower|12M26G1100/5|S6L1DE41	285	285	chung khoá động cơ / đầu phát với tờ PR
+IB2500438703#0	RA	westinpower|6M16G275/5|TALA46D	287		dòng PR
+IB2500438703#0	RA	voltgent|6M12G8D3/5|	229	229	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500438703#0	VÀO	longkai-power|6M16G275/5|LSA463S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2500438703#0	VÀO	stone-power|NTA855G1A|HCI444D	272	272	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500464050#0	RA	westinpower|12M26G1000/5|TALA49D	267		dòng PR
+IB2500464050#0	VÀO	westinpower|12M26G1000/5|S6L1DD41	267	267	chung khoá động cơ / đầu phát với tờ PR
+IB2500533266#1	RA	westinpower|6M16G275/5|TALA46D	367		dòng PR
+IB2500533266#1	RA	voltgent|6M12G8D3/5|	229	229	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500533266#1	VÀO	longkai-power|6M16G275/5|LSA463S5	367	367	chung khoá động cơ / đầu phát với tờ PR
+IB2500533266#1	VÀO	sanq-power|1506AE88TAG2|UCI274H	367	367	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2600027562#0	RA	westinpower|4016TAG2A|SMF450G	287		dòng PR
+IB2600027562#0	RA	westinpower|S16RPTAA2C|LSA523S6	287		dòng PR
+IB2600027562#0	RA	westinpower|20M33G2500/5|LSA523L9	274		dòng PR
+IB2600027562#0	RA	uleengen|401661TRG3|S7L1DH41	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2600027562#0	VÀO	westinpower|S16RPTAA2C|S7L1DG41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2600027562#0	VÀO	westinpower|401661TRG3|S7L1DJ41	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2600027562#0	VÀO	westinpower|20M33G2500/5|S7L1DJ42	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2600027562#0	VÀO	kaihua-genset|20M33G4D3/5|S7L1DH41	273	273	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2600041157#0	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2600041157#0	VÀO	westinpower|6M21G550/5|S5L1DD41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2600046158#1	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2600046158#1	VÀO	westinpower|6M21G550/5|S5L1DD41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2600083151#0	RA	westinpower|4016TAG2A|SMF450G	287		dòng PR
+IB2600083151#0	RA	westinpower|S16RPTAA2C|LSA523S6	287		dòng PR
+IB2600083151#0	RA	westinpower|20M33G2500/5|LSA523L9	274		dòng PR
+IB2600083151#0	RA	uleengen|401661TRG3|S7L1DH41	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2600083151#0	VÀO	westinpower|S16RPTAA2C|S7L1DG41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2600083151#0	VÀO	westinpower|401661TRG3|S7L1DJ41	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2600083151#0	VÀO	westinpower|20M33G2500/5|S7L1DJ42	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2600083151#0	VÀO	kaihua-genset|20M33G4D3/5|S7L1DH41	273	273	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2600083151#1	RA	westinpower|20M33G2500/5|LSA523L9	287		dòng PR
+IB2600083151#1	RA	westinpower|401661TRG3|LSA523L9	287		dòng PR
+IB2600083151#1	RA	westinpower|S16R2PTAWC|LSA523L9	286		dòng PR
+IB2600083151#1	VÀO	westinpower|20M33G2500/5|S7L1DJ42	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2600083151#1	VÀO	westinpower|S16R2PTAWC|S7L1DJ41	286	286	chung khoá động cơ / đầu phát với tờ PR
+IB2600083151#1	VÀO	westinpower|20V4000G14F|S7L1DJ41	276	276	chung khoá động cơ / đầu phát với tờ PR
+IB2600089010#0	RA	westinpower|4M10G110/5|TALA44D	287		dòng PR
+IB2600089010#0	VÀO	longkai-power|4M10G110/5|LSA443S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2600173566#0	RA	westinpower|6M21G550/5|TALA473C	287		dòng PR
+IB2600173566#0	VÀO	westinpower|6M21G550/5|S5L1DD41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2600192365#0	RA	westinpower|401246TAG2A|SMF450D	287		dòng PR
+IB2600192365#0	RA	westinpower|S12RPTAA2C|SMF450D	287		dòng PR
+IB2600192365#0	RA	westinpower|S16RPTAC|SMF450F	273		dòng PR
+IB2600192365#0	RA	kaihua-genset|YC12VTD2000D30|	229	229	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2600192365#0	VÀO	dingbo|401246TAG2A|MX12404	269	269	chung khoá động cơ / đầu phát với tờ PR
+IB2600192365#0	VÀO	westinpower|12V4000G63F|SMF450F	267	267	chung khoá động cơ / đầu phát với tờ PR
+IB2600192365#0	VÀO	westinpower|YC12VTD2000D30|	229	229	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2600192365#0	VÀO	comappower|S12RPTAA2C|	229	229	chung khoá động cơ / đầu phát với tờ PR
+IB2600219527#0	RA	westinpower|4M10G110/5|TALA44D	280		dòng PR
+IB2600219527#0	VÀO	longkai-power|4M10G110/5|LSA443S5	280	280	chung khoá động cơ / đầu phát với tờ PR
+IB2600219527#1	RA	westinpower|6M16G275/5|TALA46D	276		dòng PR
+IB2600219527#1	RA	longkai-power|WP10D264E200|LK274K	270	270	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2600219527#1	VÀO	longkai-power|6M16G275/5|LSA463S5	276	276	chung khoá động cơ / đầu phát với tờ PR
+IB2600219527#1	VÀO	voltgent|1506AE88TAG3|LL5114H	270	270	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2600229874#0	RA	westinpower|401246TWG2A|LSA502M6	487		dòng PR
+IB2600229874#0	RA	westinpower|12V4000G14RF|LSA502L7	479		dòng PR
+IB2600229874#0	VÀO	jet-power|401246TWG2A|S6L1DH4	487	487	chung khoá động cơ / đầu phát với tờ PR
+IB2600229874#0	VÀO	westinpower|12V4000G14RF|S6L1DH41	478	478	chung khoá động cơ / đầu phát với tờ PR
+IB2600253287#0	RA	westinpower|1106A70TAG2|SMF270ES	287		dòng PR
+IB2600253287#0	VÀO	koten-power|1106A70TAG2|274F	269	269	chung khoá động cơ / đầu phát với tờ PR
+IB2600300483#1	RA	westinpower|4M06G44/5|TALA42F	280		dòng PR
+IB2600300483#1	VÀO	westinpower|4M06G44/5|S1L2K1	280	280	chung khoá động cơ / đầu phát với tờ PR
+IB2600327742#0	RA	westinpower|18V2000G26F|LSA502M6	487		dòng PR
+IB2600327742#0	RA	westinpower|401246TWG2A|LSA502M6	487		dòng PR
+IB2600327742#0	VÀO	westinpower|401246TWG2A|S6L1DG41	487	487	dòng PR
+IB2600327742#0	VÀO	sanq-power|QSK38G5|PI734A	484	484	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2600341462#2	RA	westinpower|4M10G110/5|TALA44D	287		dòng PR
+IB2600341462#2	VÀO	longkai-power|4M10G110/5|LSA443S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2600347583#0	RA	westinpower|400623TAG3A|SMF400D	280		dòng PR
+IB2600347583#0	VÀO	westinpower|400623TAG3A|S6L1DC41	280	280	chung khoá động cơ / đầu phát với tờ PR
+IB2600350175#0	RA	westinpower|12M26G1000/5|TALA49D	278		dòng PR
+IB2600350175#0	RA	westinpower|16V2000G25|SMF400E	277		dòng PR
+IB2600350175#0	VÀO	westinpower|16V2000G25|S6L1DD41	277	277	chung khoá động cơ / đầu phát với tờ PR
+IB2600350175#0	VÀO	jet-power|12M26D902E200|JET634D	260	260	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2600443105#1	RA	westinpower|4016TAG2A|SMF450G	287		dòng PR
+IB2600443105#1	RA	westinpower|S16RPTAA2C|LSA523S6	287		dòng PR
+IB2600443105#1	RA	westinpower|20M33G2500/5|LSA523L9	274		dòng PR
+IB2600443105#1	RA	uleengen|401661TRG3|S7L1DH41	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2600443105#1	VÀO	westinpower|S16RPTAA2C|S7L1DG41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2600443105#1	VÀO	westinpower|401661TRG3|S7L1DJ41	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2600443105#1	VÀO	westinpower|20M33G2500/5|S7L1DJ42	274	274	chung khoá động cơ / đầu phát với tờ PR
+IB2600443105#1	VÀO	kaihua-genset|20M33G4D3/5|S7L1DH41	273	273	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2600457659#0	RA	westinpower|404A22G1|TALA40F	265		dòng PR
+IB2600457659#0	RA	bobig-power|4Z27G21|BW184ES	250	250	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2600457659#0	VÀO	bobig-power|404A22G1|BW184E	250	250	chung khoá động cơ / đầu phát với tờ PR
+IB2600457659#0	VÀO	genlitec|4Z23G21|S164G128	248	248	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2600457659#1	RA	westinpower|4M06G44/5|TALA42F	268		dòng PR
+IB2600457659#1	VÀO	longkai-power|4M06G44/5|LSA423S5	262	262	chung khoá động cơ / đầu phát với tờ PR
+IB2600490227#2	RA	westinpower|4M10G110/5|TALA44D	287		dòng PR
+IB2600490227#2	VÀO	longkai-power|4M10G110/5|LSA443S5	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2600511196#0	RA	westinpower|16V2000G65|SMF400F	287		dòng PR
+IB2600511196#0	RA	westinpower|16V2000G65|TALA49E	287		dòng PR
+IB2600511196#0	RA	westinpower|12M26G1100/5|TALA49E	287		dòng PR
+IB2600511196#0	VÀO	westinpower|16V2000G65|S6L1DE41	287	287	chung khoá động cơ / đầu phát với tờ PR
+IB2600511196#0	VÀO	westinpower|12M26G1100/5|S6L1DE41	285	285	chung khoá động cơ / đầu phát với tờ PR
+IB2600511196#0	VÀO	longkai-power|QSK38G1|LK634E	265	265	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2600513216#0	RA	westinpower|20V4000G24F|LSA523UL16	287		dòng PR
+IB2600513216#0	RA	westinpower|20V4000G34F|LSA532M9	278		dòng PR
+IB2600513216#0	VÀO	westinpower|20V4000G34F|LVSI804T	278	278	chung khoá động cơ / đầu phát với tờ PR
+IB2600513216#0	VÀO	elitech-power|YC16VC3300D31|	229	229	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+
+# phần 1628-tlz-bang-bo: nhóm (tên gốc + S + động cơ) → bản giữ, n giữ, n bỏ
+nhóm	bản giữ	n giữ	n bỏ (bản)
+TP2500|401661TRG3	T	1001	1002 TP2500L
+TX2750|20V4000G14F	T	1003	1004 TX2750L
+TX3000|20V4000G24F	T	1005	1006 TX3000L
+TX3300|20V4000G34F	T	1007	1008 TX3300L
+TB2500|20M33G2500/5	T	1009	1010 TB2500L
+TX2500·S|16V4000G14S	T	1011	1012 TX2500LS
+TP1375|401246TWG2A	T	1014	1013 TP1375L; 1015 TP1375Z
+TP1650|401246TAG2A	T	1017	1016 TP1650L; 1018 TP1650Z
+TP2250|4016TAG2A	T	1019	1020 TP2250L; 1021 TP2250Z
+TMC1650|S12RPTAA2C	T	1024	1025 TMC1650L; 1026 TMC1650Z
+TMC1900|S16RPTAC	T	1027	1028 TMC1900L; 1029 TMC1900Z
+TMC2000|S16RPTA2C	T	1030	1031 TMC2000L; 1032 TMC2000Z
+TMC2250|S16RPTAA2C	T	1033	1034 TMC2250L; 1035 TMC2250Z
+TMC2500|S16R2PTAWC	T	1036	1037 TMC2500L
+TX1375|18V2000G26F	T	1039	1038 TX1375L; 1040 TX1375Z
+TX1500|12V4000G14RF	T	1041	1042 TX1500L; 1043 TX1500Z
+TX2000|12V4000G24F	T	1044	1045 TX2000L
+TX2250|16V4000G14F	T	1047	1048 TX2250L; 1049 TX2250Z
+TB1650|12M33G1650/5	T	1050	1051 TB1650L
+TP1375·S|401246TWG2A	T	1052(cũ) 1055(cũ)	1053(cũ) TP1375LS; 1056(cũ) TP1375LS
+TP1650·S|401246TAG2A	T	1057	1054(cũ) TP1650LS; 1058(cũ) TP1650LS
+TX1500·S|18V2000G85	T	1059(cũ) 1061(cũ)	1062 TX1500LS
+TP880|400623TAG3A	T	1063	1064 TP880L; 1065 TP880Z
+TP1100|4008TAG2A	T	1066	1067 TP1100L; 1068 TP1100Z
+TX1000|16V2000G25	T	1069	1070 TX1000L; 1071 TX1000Z
+TX1100|16V2000G65	T	1072	1073 TX1100L; 1074 TX1100Z
+TB1000|12M26G1000/5	T	1075	1076 TB1000L
+TB1120|12M26G1100/5	T	1077	1078 TB1120L
+TP1100·S|4008TAG2	T	1080(cũ) 1083(cũ)	1081(cũ) TP1100LS; 1082 TP1100ZS; 1084(cũ) TP1100LS
+TP500|2506CE15TAG1	T	1085	1086 TP500L; 1087 TP500Z
+TP550|2506CE15TAG2	T	1088(cũ)	1089 TP550L; 1090 TP550Z
+TP660|2806CE18TAG1A	T	1092	1091 TP660L; 1093 TP660Z
+TP700|2806AE18TAG2	T	1095	1094(cũ) TP700L; 1096 TP700Z
+TB550|6M21G550/5	T	1098	1099 TB550L
+TP275|1206AE70TTAG3	T	1100	1101 TP275L; 1102 TP275Z
+TP385|1706AE93TAG2	T	1103	1104 TP385L; 1105 TP385Z
+TB275|6M16G275/5	T	1107	1108 TB275L
+TP385·S|1506AE88TAG5	T	1109(cũ) 1112(cũ)	1110(cũ) TP385LS; 1111 TP385ZS; 1113(cũ) TP385LS
+TP165|1106A70TAG2	T	1114	1115 TP165L; 1116 TP165Z
+TP220|1106A70TAG4	T	1117	1119 TP220L; 1121 TP220Z
+TP220·S|1106A70TAG3	T	1118(cũ) 1125(cũ) 1128(cũ)	1120(cũ) TP220LS; 1122(cũ) TP220ZS; 1126(cũ) TP220LS
+TB110|4M10G110/5	T	1123	1124 TB110L
+TP22|404A22G1	T	1132	1134 TP22L; 1136 TP22Z
+TP22|404D22G	T	1133(cũ)	1135(cũ) TP22L-404D-22G; 1137(cũ) TP22Z-404D-22G
+TP33|1103A33G	T	1138	1139 TP33L; 1140 TP33Z
+TP50|1103A33TG1	T	1141	1142 TP50L; 1143 TP50Z
+TP66|1103A33TG2	T	1144	1145 TP66L; 1146 TP66Z
+TP110|1104C44TAG2	T	1147	1148 TP110L; 1149 TP110Z
+TB44|4M06G44/5	T	1150	1151 TB44L
+
+# phần 1628-tlz-ban-ghi: bản ghi westinpower theo nội dung 184c04f2 ↔ 51036cfe (chỉ cũ = mất)
+bên	n	loại	model	tổ máy
+CHỈ CŨ	1002	engine	4016-61TRG3	TP2500L
+CHỈ CŨ	1002	alternator	LSA52.3 L9	TP2500L
+CHỈ CŨ	1004	engine	20V4000G14F	TX2750L
+CHỈ CŨ	1004	alternator	LSA52.3 L12	TX2750L
+CHỈ CŨ	1006	engine	20V4000G24F	TX3000L
+CHỈ CŨ	1006	alternator	LSA 52.3UL16	TX3000L
+CHỈ CŨ	1008	engine	20V4000G34F	TX3300L
+CHỈ CŨ	1008	alternator	LSA 53.2 M9	TX3300L
+CHỈ CŨ	1010	engine	20M33G2500/5	TB2500L
+CHỈ CŨ	1010	alternator	LSA52.3 L9	TB2500L
+CHỈ CŨ	1012	engine	16V4000G14S	TX2500LS
+CHỈ CŨ	1012	alternator	LSA52.3 L9	TX2500LS
+CHỈ CŨ	1013	engine	4012-46TWG2A	TP1375L
+CHỈ CŨ	1013	alternator	LSA50.2 M6	TP1375L
+CHỈ CŨ	1015	engine	4012-46TWG2A	TP1375Z
+CHỈ CŨ	1015	alternator	SMF450B	TP1375Z
+CHỈ CŨ	1016	engine	4012-46TAG2A	TP1650L
+CHỈ CŨ	1016	alternator	LSA50.2 L8	TP1650L
+CHỈ CŨ	1018	engine	4012-46TAG2A	TP1650Z
+CHỈ CŨ	1018	alternator	SMF450D	TP1650Z
+CHỈ CŨ	1020	engine	4016TAG2A	TP2250L
+CHỈ CŨ	1020	alternator	LSA52.3 S6	TP2250L
+CHỈ CŨ	1021	engine	4016TAG2A	TP2250Z
+CHỈ CŨ	1021	alternator	SMF450G	TP2250Z
+CHỈ CŨ	1025	engine	S12R-PTAA2-C	TMC1650L
+CHỈ CŨ	1025	alternator	LSA50.2 L8	TMC1650L
+CHỈ CŨ	1026	engine	S12R-PTAA2-C	TMC1650Z
+CHỈ CŨ	1026	alternator	SMF450D	TMC1650Z
+CHỈ CŨ	1028	engine	S16R-PTA-C	TMC1900L
+CHỈ CŨ	1028	alternator	LSA52.3 S5	TMC1900L
+CHỈ CŨ	1029	engine	S16R-PTA-C	TMC1900Z
+CHỈ CŨ	1029	alternator	SMF450F	TMC1900Z
+CHỈ CŨ	1031	engine	S16R-PTA2-C	TMC2000L
+CHỈ CŨ	1031	alternator	LSA52.3 S5	TMC2000L
+CHỈ CŨ	1032	engine	S16R-PTA2-C	TMC2000Z
+CHỈ CŨ	1032	alternator	SMF450F	TMC2000Z
+CHỈ CŨ	1034	engine	S16R-PTAA2-C	TMC2250L
+CHỈ CŨ	1034	alternator	LSA52.3 S6	TMC2250L
+CHỈ CŨ	1035	engine	S16R-PTAA2-C	TMC2250Z
+CHỈ CŨ	1035	alternator	SMF450G	TMC2250Z
+CHỈ CŨ	1037	engine	S16R2-PTAW-C	TMC2500L
+CHỈ CŨ	1037	alternator	LSA 52.3 L9	TMC2500L
+CHỈ CŨ	1038	engine	18V2000G26F	TX1375L
+CHỈ CŨ	1038	alternator	LSA50.2 M6	TX1375L
+CHỈ CŨ	1040	engine	18V2000G26F	TX1375Z
+CHỈ CŨ	1040	alternator	SMF450B	TX1375Z
+CHỈ CŨ	1042	engine	12V4000G14RF	TX1500L
+CHỈ CŨ	1042	alternator	LSA50.2 L7	TX1500L
+CHỈ CŨ	1043	engine	12V4000G14RF	TX1500Z
+CHỈ CŨ	1043	alternator	SMF450C	TX1500Z
+CHỈ CŨ	1045	engine	12V4000G24F	TX2000L
+CHỈ CŨ	1045	alternator	LSA52.3 S5	TX2000L
+CHỈ CŨ	1048	engine	16V4000G14F	TX2250L
+CHỈ CŨ	1048	alternator	LSA52.3 S7	TX2250L
+CHỈ CŨ	1049	engine	16V4000G14F	TX2250Z
+CHỈ CŨ	1049	alternator	SMF450G	TX2250Z
+CHỈ CŨ	1051	engine	12M33G1650/5	TB1650L
+CHỈ CŨ	1051	alternator	LSA50.2 L8	TB1650L
+CHỈ CŨ	1053	engine	4012-46TWG2A	TP1375LS
+CHỈ CŨ	1054	engine	4012-46TAG2A	TP1650LS
+CHỈ CŨ	1056	engine	4012-46TWG2A	TP1375LS
+CHỈ CŨ	1058	engine	4012-46TAG2A	TP1650LS
+CHỈ CŨ	1062	engine	18V2000G85	TX1500LS
+CHỈ CŨ	1062	alternator	LSA50.2 L7	TX1500LS
+CHỈ CŨ	1064	engine	4006-23TAG3A	TP880L
+CHỈ CŨ	1064	alternator	TAL-A49-C	TP880L
+CHỈ CŨ	1065	engine	4006-23TAG3A	TP880Z
+CHỈ CŨ	1065	alternator	SMF400D	TP880Z
+CHỈ CŨ	1067	engine	4008TAG2A	TP1100L
+CHỈ CŨ	1067	alternator	TAL-A49-E	TP1100L
+CHỈ CŨ	1068	engine	4008TAG2A	TP1100Z
+CHỈ CŨ	1068	alternator	SMF400F	TP1100Z
+CHỈ CŨ	1070	engine	16V2000G25	TX1000L
+CHỈ CŨ	1070	alternator	TAL-A49-D	TX1000L
+CHỈ CŨ	1071	engine	16V2000G25	TX1000Z
+CHỈ CŨ	1071	alternator	SMF400E	TX1000Z
+CHỈ CŨ	1073	engine	16V2000G65	TX1100L
+CHỈ CŨ	1073	alternator	TAL-A49-E	TX1100L
+CHỈ CŨ	1074	engine	16V2000G65	TX1100Z
+CHỈ CŨ	1074	alternator	SMF400F	TX1100Z
+CHỈ CŨ	1076	engine	12M26G1000/5	TB1000L
+CHỈ CŨ	1076	alternator	TAL-A49-D	TB1000L
+CHỈ CŨ	1078	engine	12M26G1100/5	TB1120L
+CHỈ CŨ	1078	alternator	TAL-A49-E	TB1120L
+CHỈ CŨ	1081	engine	4008TAG2	TP1100LS
+CHỈ CŨ	1082	engine	4008TAG2	TP1100ZS
+CHỈ CŨ	1082	alternator	SMF400D	TP1100ZS
+CHỈ CŨ	1084	engine	4008TAG2	TP1100LS
+CHỈ CŨ	1086	engine	2506C-E15TAG1	TP500L
+CHỈ CŨ	1086	alternator	TAL-A47-B	TP500L
+CHỈ CŨ	1087	engine	2506C-E15TAG1	TP500Z
+CHỈ CŨ	1087	alternator	SMF355B	TP500Z
+CHỈ CŨ	1089	engine	2506C-E15TAG2	TP550L
+CHỈ CŨ	1089	alternator	TAL-A47-C	TP550L
+CHỈ CŨ	1090	engine	2506C-E15TAG2	TP550Z
+CHỈ CŨ	1090	alternator	SMF355C	TP550Z
+CHỈ CŨ	1091	engine	2806C-E18TAG1A	TP660L
+CHỈ CŨ	1091	alternator	TAL-A47-E	TP660L
+CHỈ CŨ	1093	engine	2806C-E18TAG1A	TP660Z
+CHỈ CŨ	1093	alternator	SMF355D	TP660Z
+CHỈ CŨ	1094	engine	2806A-E18TAG2	TP700L
+CHỈ CŨ	1096	engine	2806A-E18TAG2	TP700Z
+CHỈ CŨ	1096	alternator	SMF355E	TP700Z
+CHỈ CŨ	1099	engine	6M21G550/5	TB550L
+CHỈ CŨ	1099	alternator	TAL-A473-C	TB550L
+CHỈ CŨ	1101	engine	1206A-E70TTAG3	TP275L
+CHỈ CŨ	1101	alternator	TAL-A46-D	TP275L
+CHỈ CŨ	1102	engine	1206A-E70TTAG3	TP275Z
+CHỈ CŨ	1102	alternator	SMF270J	TP275Z
+CHỈ CŨ	1104	engine	1706A-E93TAG2	TP385L
+CHỈ CŨ	1104	alternator	TAL-A46-H	TP385L
+CHỈ CŨ	1105	engine	1706A-E93TAG2	TP385Z
+CHỈ CŨ	1105	alternator	SMF315E	TP385Z
+CHỈ CŨ	1108	engine	6M16G275/5	TB275L
+CHỈ CŨ	1108	alternator	TAL-A46-D	TB275L
+CHỈ CŨ	1110	engine	1506A-E88TAG5	TP385LS
+CHỈ CŨ	1111	engine	1506A-E88TAG5	TP385ZS
+CHỈ CŨ	1111	alternator	SMF315C	TP385ZS
+CHỈ CŨ	1113	engine	1506A-E88TAG5	TP385LS
+CHỈ CŨ	1115	engine	1106A-70TAG2	TP165L
+CHỈ CŨ	1115	alternator	TAL-A44-J	TP165L
+CHỈ CŨ	1116	engine	1106A-70TAG2	TP165Z
+CHỈ CŨ	1116	alternator	SMF270ES	TP165Z
+CHỈ CŨ	1119	engine	1106A-70TAG4	TP220L
+CHỈ CŨ	1119	alternator	TAL-A44-M	TP220L
+CHỈ CŨ	1120	engine	1106A-70TAG3	TP220LS
+CHỈ CŨ	1121	engine	1106A-70TAG4	TP220Z
+CHỈ CŨ	1121	alternator	SMF270G	TP220Z
+CHỈ CŨ	1122	engine	1106A-70TAG3	TP220ZS
+CHỈ CŨ	1124	engine	4M10G110/5	TB110L
+CHỈ CŨ	1124	alternator	TAL-A44-D	TB110L
+CHỈ CŨ	1126	engine	1106A-70TAG3	TP220LS
+CHỈ CŨ	1134	engine	404A-22G1	TP22L
+CHỈ CŨ	1134	alternator	TAL-A40-F	TP22L
+CHỈ CŨ	1135	engine	404D-22G	TP22L-1
+CHỈ CŨ	1136	engine	404A-22G1	TP22Z
+CHỈ CŨ	1136	alternator	SMF180C	TP22Z
+CHỈ CŨ	1137	engine	404D-22G	TP22Z-1
+CHỈ CŨ	1139	engine	1103A-33G	TP33L
+CHỈ CŨ	1139	alternator	TAL-A42-C	TP33L
+CHỈ CŨ	1140	engine	1103A-33G	TP33Z
+CHỈ CŨ	1140	alternator	SMF180E	TP33Z
+CHỈ CŨ	1142	engine	1103A-33TG1	TP50L
+CHỈ CŨ	1142	alternator	TAL-A42-F	TP50L
+CHỈ CŨ	1143	engine	1103A-33TG1	TP50Z
+CHỈ CŨ	1143	alternator	SMF225C	TP50Z
+CHỈ CŨ	1145	engine	1103A-33TG2	TP66L
+CHỈ CŨ	1145	alternator	TAL-A42-H	TP66L
+CHỈ CŨ	1146	engine	1103A-33TG2	TP66Z
+CHỈ CŨ	1146	alternator	SMF225E	TP66Z
+CHỈ CŨ	1148	engine	1104C-44TAG2	TP110L
+CHỈ CŨ	1148	alternator	TAL-A44-D	TP110L
+CHỈ CŨ	1149	engine	1104C-44TAG2	TP110Z
+CHỈ CŨ	1149	alternator	SMF270B	TP110Z
+CHỈ CŨ	1151	engine	4M06G44/5	TB44L
+CHỈ CŨ	1151	alternator	TAL-A42-F	TB44L

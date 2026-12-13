@@ -20,7 +20,9 @@ PR 2 #1645 `data/hai-to-mot-ban` đầu `2a3691a1` (phần (a) `0a5f7b4f` + P125
   - `51036cfe`: T → L → Z: 49 nhóm, bỏ 85 bảng (71 tờ mới, 14 bảng cũ); theo nội dung 486 bản ghi giữ y, 156 mất (đều của bảng bỏ),
     0 thêm / đổi. easYgen-1800 (`controllers[]`, chỉ nguồn n1032 TMC2000Z) bỏ theo tờ. 4 nhóm TP550 / TP1100S / TP385S / TX1500S
     giữ bản T là bảng tờ cũ (Khoa chốt giữ luật). `8291ce96`: test dropspec-2 (tờ n1064 TP880L đã bỏ; ngoại lệ tốc độ giữ trong danh sách).
-  - Top 30: đang đo (`e172c44d` ↔ `6ab44b1d` cho regex; `6ab44b1d` ↔ cây tạm `6ab44b1d` + T / L / Z cho phần T / L / Z).
+  - Top 30: regex + bore n1022 (`e172c44d` ↔ `6ab44b1d`): **0 / 1.129 lượt đổi** (top 30 lẫn `all`). T / L / Z (`6ab44b1d` ↔ cây
+    tạm `6ab44b1d` + diff `184c04f2..51036cfe`, dữ liệu y `51036cfe`): **227 lượt đổi, 0 dòng chưa giải thích** — RA 308 dòng westinpower
+    bản L / Z (+ 8 NCC khác chung khoá), VÀO 267 dòng NCC khác chung động cơ / đầu phát + 9 dòng westinpower, 150 đẩy / chọn lại cùng điểm.
 CÂU CẦN KHOA QUYẾT: không còn (P1250P5 và 4 nhóm T → L → Z đã chốt 13/12/2026).
 Bị chặn: `send_message` về phiên điều phối bị từ chối (phiên cloud không nhắn được vào phiên trên máy Khoa); báo qua tệp trạng thái.
 
