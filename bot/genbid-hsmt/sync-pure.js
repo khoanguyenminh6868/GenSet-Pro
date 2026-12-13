@@ -1518,17 +1518,29 @@ function officeWebOf(s) {
 const INVESTOR_PERSONAL_TYPE_RE = /^(HO_?KD|HKD|CA_?NHAN|INDIVIDUAL|PERSON(AL)?)$/i;
 function investorIsIndividual({ detail, row, types = [] } = {}) {
   const o = detail || {}, r = row || {};
-  const idType = String(o.idTypes ?? r.idTypes ?? "").trim().toUpperCase();
-  if (idType && idType !== "NULL" && idType !== "TAX_CODE") return true;
-  const code = String(o.businessType ?? r.businessType ?? "").trim();
-  const name = String((Array.isArray(types) ? types : []).find((x) => x && code && String(x.code) === code)?.name || "").trim();
-  return /^cá nhân/iu.test(name) || INVESTOR_PERSONAL_TYPE_RE.test(code);
+  // Trang có khi ghi danh sách, thừa dấu phẩy (",TAX_CODE", đơn vị sự nghiệp, đo 13/12/2026): là đơn vị chỉ khi còn ít nhất một phần và
+  // MỌI phần là TAX_CODE. Có loại giấy tờ khác, hay chỉ toàn dấu phẩy, thì không lưu. Xét cả trang chi tiết lẫn dòng danh sách.
+  for (const t of [o.idTypes, r.idTypes].filter(investorHas)) {
+    const parts = String(t).toUpperCase().split(",").map((s) => s.trim()).filter(Boolean);
+    if (!parts.length || parts.some((s) => s !== "TAX_CODE")) return true;
+  }
+  return investorKindCodes(o, r).some((c) => INVESTOR_PERSONAL_TYPE_RE.test(c) || INVESTOR_PERSONAL_NAME_RE.test(investorKindName(c, types)));
 }
-// Không biết là đơn vị hay cá nhân: thiếu CẢ idTypes lẫn loại hình → không lưu (coi như chưa rõ, ghi dấu băm).
-function investorKindUnknown({ detail, row } = {}) {
-  const v = (x) => { const t = String(x ?? "").trim(); return t && t.toLowerCase() !== "null"; };
-  const o = detail || {}, r = row || {};
-  return !(v(o.idTypes) || v(r.idTypes) || v(o.businessType) || v(r.businessType));
+const INVESTOR_PERSONAL_NAME_RE = /^hộ(\s|$)|cá\s*nhân/iu;
+// Loại hình ĐƠN VỊ đã gặp thật (241 mã, 13/12/2026): chỉ dùng khi danh mục loại hình của trang không tải được.
+const INVESTOR_ORG_KINDS = new Set(["BR", "ECONOMY_ORG", "LEGAL_TYPE_OTHER", "LLC1", "LLC2", "NON_BUSINESS_UNIT", "RO", "SC"]);
+const investorHas = (x) => { const t = String(x ?? "").trim(); return !!t && t.toLowerCase() !== "null"; };
+// Mã loại hình trang trả (trang chi tiết, dòng danh sách) và tên của mã trong danh mục loại hình của trang ("" khi không có).
+const investorKindCodes = (o, r) => [o.businessType, r.businessType].filter(investorHas).map((x) => String(x).trim());
+const investorKindName = (code, types) => String((Array.isArray(types) ? types : []).find((x) => x && String(x.code) === code)?.name || "").normalize("NFC").trim();
+const investorKindsLoaded = (types) => Array.isArray(types) && types.some((x) => x && x.code && x.name);
+// Không biết là đơn vị hay cá nhân → không lưu (coi như chưa rõ, ghi dấu băm), kể cả khi có TAX_CODE (hộ kinh doanh cũng có MST):
+// thiếu CẢ idTypes lẫn loại hình, hoặc có mã loại hình không rõ là gì (không có tên trong danh mục; danh mục không tải được thì không thuộc
+// INVESTOR_ORG_KINDS). idTypes trống mà trang ghi rõ loại hình đơn vị ("Chi nhánh") thì vẫn lưu (điều phối 13/12/2026).
+function investorKindUnknown({ detail, row, types = [] } = {}) {
+  const o = detail || {}, r = row || {}, codes = investorKindCodes(o, r), loaded = investorKindsLoaded(types);
+  if (!codes.length) return !(investorHas(o.idTypes) || investorHas(r.idTypes));
+  return codes.some((c) => (loaded ? !investorKindName(c, types) : !INVESTOR_ORG_KINDS.has(c)));
 }
 // Một doc investor/<mã> từ dữ liệu trang đã tải. null khi chi tiết không phải của đúng mã (tìm "contains" trả cả chi nhánh).
 // at: giờ lấy (ISO); url: trang chi tiết đã mở (link nguồn). Trường nguồn không có → "".
@@ -1651,7 +1663,7 @@ function investorDue({ now = Date.now(), offsetH = 7, slots = ["10:10", "14:10",
 
 module.exports = {
   hasReqOrigin, reqTextMissing, reqFillTargets, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, REQ_ROUND_MS, REQ_ROUND_MIN, REQ_SLOW_MAX, REQ_SLOW_MIN_MS, REQ_SCAN_FIND, REQ_POLL_MS, REQ_YIELD_EVERY_MS, reqStopWhy, reqSlowMark, reqRunStoppable, reqReadEach, histArchivePick, yieldPending, investorRoundClean, noticeReqText, histFromFeed, histKeepFuller, histRoundDoc, histReadFromDocs, reqFailTally,
-  INVESTOR_RETRY_DAYS, INVESTOR_MORE_MAX, investorMarkKey, investorMarkOf, isInvestorMark, investorMarksOnly, investorFailWhy, investorStep, INVESTOR_STOP_HOURS, investorLookupComplete, investorIsIndividual, investorKindUnknown, INVESTOR_LIST_URL, investorId, officePhoneOf, officeWebOf, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
+  INVESTOR_RETRY_DAYS, INVESTOR_MORE_MAX, investorMarkKey, investorMarkOf, isInvestorMark, investorMarksOnly, investorFailWhy, investorStep, INVESTOR_STOP_HOURS, investorLookupComplete, investorIsIndividual, investorKindUnknown, investorKindsLoaded, INVESTOR_LIST_URL, investorId, officePhoneOf, officeWebOf, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
   hsmtTextId, newTextSet, hsmtTextIds,
   ANALYSIS_FIELDS, unwrapAnalysis, analysisEmpty, missedAuto,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk,

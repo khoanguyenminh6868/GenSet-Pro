@@ -29,7 +29,9 @@ test("mỗi dòng HEADER_LINES có nguyên văn trong tệp nguồn (ô xuống 
     const lines = src.split("\n").map((l) => l.trim());
     for (const a of x.add) assert.ok(lines.includes(a), `${x.supplierId} n${x.n}: ${a}`);
     const s = load(x.supplierId);
-    assert.equal(s.specTables.filter((t) => t.n === x.n && t.header?.[0] === x.header && C.cellsOf(t.rows[0])[0] === x.first).length, 1, `${x.supplierId} n${x.n} ${x.first}`);
+    // Bảng cào lại giữ dòng cuối của `add` làm header[0] và `header` ở header[1] (hlKept, #1524): vẫn là bảng của mục.
+    const kept = (t) => t.header?.[0] === x.add[x.add.length - 1] && t.header?.[1] === x.header;
+    assert.equal(s.specTables.filter((t) => t.n === x.n && (t.header?.[0] === x.header || kept(t)) && C.cellsOf(t.rows[0])[0] === x.first).length, 1, `${x.supplierId} n${x.n} ${x.first}`);
   }
 });
 
