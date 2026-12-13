@@ -2734,20 +2734,27 @@ const choiceKey = (r) => `${r.u.supplierId}\n${r.e.key}\n${r.a?.key || squashOf(
 // của dòng) ghi ở `sameSet` kèm nguồn của ĐÚNG dòng đó. Hai bên ghi hai đầu phát khác nhau là hai cấu hình thật: giữ cả hai. Hai
 // dòng cùng bảng web hay cùng là tờ PDF: không xét ở đây.
 const altPartOf = (r) => r.a?.key || squashOf(r.u.other || "");
-// Công suất không mâu thuẫn: mỗi mức (prime / standby) và đơn vị (kVA / kW) CẢ HAI dòng cùng ghi thì lệch ≤ 1 (làm tròn số nguyên:
-// pauway PWY4500-60 standby 4537 ↔ 4538 kVA, cùng 3630 kW ÷ 0,8 = 4537,5) VÀ ≤ 1 % (như roundCompat: 12 ↔ 13 kVA, 9,6 ↔ 10 kW, fg-wilson
-// P13.56 prime 15 ↔ 12,5 kVA là mâu thuẫn). Mức chỉ một bên ghi không tính là mâu thuẫn.
+// Công suất không mâu thuẫn: mỗi mức (prime / standby) và đơn vị (kVA / kW) CẢ HAI dòng cùng ghi thì lệch ≤ 0,5 (làm tròn số nguyên:
+// pauway PWP10 7 ↔ 7,2 kW, PWY40 38 ↔ 37,5 kVA) HOẶC lệch ≤ 1 VÀ ≤ 1 % (pauway PWY4500-60 standby 4537 ↔ 4538 kVA, cùng 3630 kW ÷ 0,8
+// = 4537,5); 12 ↔ 13 kVA, fg-wilson P13.56 prime 15 ↔ 12,5 kVA là mâu thuẫn (mot-to-may-sua-nho, soát #1637 câu 1). Mức chỉ một bên
+// ghi không tính là mâu thuẫn.
 export const powerAgree = (p, q) => {
   for (const lvl of Object.keys(p || {})) for (const unit of ["kVA", "kW"]) {
     const x = p[lvl]?.[unit], y = q?.[lvl]?.[unit], d = x != null && y != null ? Math.abs(x - y) : 0;
-    if (d > 1 + 1e-9 || d > Math.max(Math.abs(x), Math.abs(y)) * 0.01 + 1e-9) return false;
+    if (d > 0.5 + 1e-9 && (d > 1 + 1e-9 || d > Math.max(Math.abs(x), Math.abs(y)) * 0.01 + 1e-9)) return false;
   }
   return true;
 };
 // rows: đã xếp theo rowOrder. → Set các dòng rời danh sách chọn; dòng giữ nhận `sameSet` (mảng { u, a, other, power, specs }).
 // tierOf(r): nhóm xếp của dòng (`tier` của candidates: 0 trước, số lớn xếp sau); mặc định: mọi dòng cùng nhóm.
 const freqAgree = (x, y) => x == null || y == null || x === y;
-export function oneSetRows(rows, tierOf = () => 0) {
+// Tên tổ máy của bảng web có hậu tố 60 Hz ĐỨNG SAU số cỡ (soát #1653, điều phối 13/12/2026): "<số><chữ>[- / cách]60",
+// "<số><- / cách>60" hoặc "<số>-6" (PWY900-60, HC34GF60, PWC275D-60, PWY110D-60, P13.5-6). Số cỡ kết thúc bằng 60 KHÔNG phải 60 Hz:
+// PWP60, HC-60, P160, GF-360, KP-6 không khớp. Mẫu điều phối đề xuất /\d(?:(?:[A-Za-z]+|[-/ ])60|-6)$/ bỏ sót "<số><chữ>-60" (quét
+// danh mục: 33 tên pauway PWC275D-60 … PWY412D-60): thêm "[-/ ]?" sau chữ.
+export const WEB_60_NAME = /\d(?:[A-Za-z]+[-/ ]?60|[-/ ]60|-6)$/i;
+// is60(r): dòng là máy 60 Hz xếp sau khi HSMT không nêu tần số (`silent60` của candidates).
+export function oneSetRows(rows, tierOf = () => 0, is60 = (r) => !!r.silent60) {
   const groups = new Map(), gone = new Set(), idx = new Map(rows.map((r, i) => [r, i]));
   for (const r of rows) {
     if (!r.u.genset) continue;
@@ -2766,6 +2773,12 @@ export function oneSetRows(rows, tierOf = () => 0) {
       if (!p) continue;
       const [keep, drop] = w.score > p.score || (w.score === p.score && idx.get(w) < idx.get(p)) ? [w, p] : [p, w];
       if (tierOf(keep) < tierOf(drop)) continue;
+      // Khác nhau ở máy 60 Hz khi HSMT không nêu (`is60`, mot-to-may-sua-nho, soát #1637 câu 2, điều phối 13/12/2026): chỉ gộp khi dòng
+      // bảng web tự cho biết nó là máy nào — tên tổ máy có hậu tố 60 / -6 (pauway PWY900-60) hoặc bảng web ghi Hz. kaihua KH-24GF /
+      // KH-32GF / KH-200GF: bảng web dùng một tên cho cả 50 và 60 Hz, không ghi Hz → không gộp vào tờ 60 Hz. Khác nhau ở câu đồng bộ
+      // thương hiệu (tờ ghi đầu phát trái câu, bảng web không ghi: pauway PWP165, fg-wilson P250-5) KHÔNG cần điều kiện này: cùng máy.
+      const webRow = w.u.sheetParts ? p : w;
+      if (is60(keep) !== is60(drop) && webRow.u.freq == null && !WEB_60_NAME.test(String(webRow.u.genset).trim())) continue;
       gone.add(drop);
       if (keep === w) keptBare.add(choiceKey(w));
       const kp = keep.u.power || {}, power = {};
