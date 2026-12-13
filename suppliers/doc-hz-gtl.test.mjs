@@ -23,7 +23,9 @@ test("mỗi dòng TABLE_CAPTIONS có nguyên văn trong tệp nguồn, đứng l
     const hits = src.map((l, i) => (l === first ? i : -1)).filter((i) => i >= 0);
     assert.ok(hits.length >= 1, `${id} n${n}: dòng đầu của bảng không có trong nguồn`);
     // At least one place in the source where the first row is under this caption with only table lines between.
-    const ok = hits.some((i) => { let j = i - 1; while (j >= 0 && src[j].startsWith("|") && src[j] !== line) j--; return j >= 0 && src[j] === line; });
+    // The walk stops at any other line that writes "Hz" (soát #1568: minsun n111 "| … QUOTATION (0Hz)" heads the second GF-P30 table; the
+    // walk used to go past it to the "(50Hz)" caption of the table above).
+    const ok = hits.some((i) => { let j = i - 1; while (j >= 0 && src[j].startsWith("|") && src[j] !== line && !/hz/i.test(src[j])) j--; return j >= 0 && src[j] === line; });
     assert.ok(ok, `${id} n${n}: ${line}`);
     assert.ok(HZ.test(line), line);
     const s = load(id);
