@@ -33,9 +33,9 @@ test("Longkai LG22C: hai động cơ Cummins 4B3.9-G1 / 4B3.9-G2 thành hai dòn
     // Công suất của cấu hình = hợp công suất các dòng nguồn của nó (không lấy của động cơ kia).
     assert.deepEqual(pw(r.power), pw(r.uses.flatMap((u) => Object.entries(u.power || {}).map(([rating, p]) => ({ rating, kva: p.kVA ?? null, kw: p.kW ?? null })))));
   }
-  // Bảng danh sách ghi rõ "một trong 2 cấu hình theo động cơ", cột Động cơ chỉ còn động cơ của dòng.
+  // Bảng danh sách không còn nhãn "một trong N cấu hình theo động cơ" (Khoa 13/12/2026), cột Động cơ chỉ còn động cơ của dòng.
   const html = TM.listHtml(ms, { showSup: false, open: "tab" });
-  assert.equal((html.match(/một trong 2 cấu hình theo động cơ/g) || []).length, 2);
+  assert.doesNotMatch(html, /cấu hình theo động cơ/);
   assert.match(html, /<td data-l="Động cơ" class="small"><div>[^<]*<b>4B3\.9-G1<\/b><\/div><\/td>/);
   assert.match(html, /<td data-l="Động cơ" class="small"><div>[^<]*<b>4B3\.9-G2<\/b><\/div><\/td>/);
 });
@@ -87,7 +87,7 @@ test("bản chuẩn cùng khoá với danh sách; số đếm model ≠ số c�
   const c = TM.countsOf(ROWS);
   assert.ok(c.configs > c.models);
   assert.equal(c.models, new Set(ROWS.map((r) => r.mid)).size);
-  assert.match(TM.countText(ROWS), new RegExp(`^${c.models} model · ${c.configs} cấu hình theo động cơ$`));
+  assert.equal(TM.countText(ROWS), `${c.models} model`);
   assert.equal(TM.countText(model("wintpower|WTC530")), "1 model");
   // Ô chọn NCC đếm model, không đếm cấu hình.
   assert.equal(new Map(TM.facetsOf(ROWS).suppliers).get("longkai-power"), new Set(ROWS.filter((r) => r.sid === "longkai-power").map((r) => r.mid)).size);
