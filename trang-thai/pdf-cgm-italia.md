@@ -1,6 +1,5 @@
-- 2026-12-13T10:45Z: XONG catalog cgm-italia 2026-catalogo-industrial. PR nháp #1632 (`pdf-cgm-italia`), SHA cuối 5aaed79ec66a756f17a2ff0cd7478b52b0e9083f, CI xanh, không merge.
-- Số đo: 297 model đọc, nạp 13 (7 model mới, 5 động cơ khác web, 1 web trống động cơ); kiểm riêng 102 giá trị 0 sai; spec-diff 0 đổi / 0 mất / 13 thêm; verify 0 lỗi; quality --check qua; tab-to-may-so 0 lệch; test 3.081 đạt.
-- Top 30: 1.129 lượt, 41 đổi, 50 vào / 37 ra, 0 chưa giải thích.
-- Báo cáo: nghiem-thu/pdf-cgm-italia.md (+ .tsv).
-- Câu chờ Khoa (4, có đề xuất): e80F / e100F mã đầu mã web (đề xuất không nạp); 30B "4M6G6D0/S" in thiếu 0 (đề xuất không nạp); "QKS60G23" giữ như in?; 900B / 1000B giữ cấu hình riêng.
-- Tiếp: việc thêm của điều phối trên #1626 (trạng thái ở trang-thai/pdf-dot-2.md). Bị chặn: không.
+- 2026-12-13T12:40Z: XONG cả phần sửa theo Khoa. PR nháp #1632 (`pdf-cgm-italia`), SHA cuối **02a18f06a53d29f294bd290be4f4c9cb3fbf8ea2** (đã gộp main e091b79f), CI xanh, gộp được, không merge.
+- Sửa mã theo Khoa 13/12 ("Ngoại lệ sửa cho đúng"): `CGM_CATALOG_SUA` e80F → N45TE1P.S550, e100F → NEF45TE2P.S550, 30B → 4M06G6D0/S (căn cứ: cùng công suất + 16–17 ô trùng web, 0 khác). QKS60G23 giữ như in, ghi nghi in sai (17 NCC ghi QSK60-G23 cùng công suất). 900B / 1000B giữ.
+- Số đo: nạp 13 bản ghi n5001; spec-diff main ↔ PR 0 đổi / 0 mất / 13 thêm; phần sửa 3 đổi; top 30 toàn PR 41 lượt đổi (0 chưa giải thích), phần sửa 1 lượt / 1 dòng ra; test 3.167 đạt; verify 0 lỗi; quality qua; tab-to-may-so 0 lệch.
+- Báo cáo: nghiem-thu/pdf-cgm-italia.md (+ .tsv). Câu chờ Khoa: không còn.
+- Việc thêm #1626: xong, xem trang-thai/pdf-dot-2.md (SHA c7839e79). Bị chặn: không.
