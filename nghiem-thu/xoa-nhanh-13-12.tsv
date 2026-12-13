@@ -349,3 +349,11 @@ tmp/keypower-crops-49070474602-1	fba1047334ea6c30ba871b62bc8f8301f04c9f0a	ảnh 
 tmp/keypower-crops-power-49011034901-1	0f72511d91540a02502fb00d701f4a1791b7bb10	ảnh cắt OCR đã soát mắt
 tmp/keypower-crops-power-49013064041-1	2f5a2883d66e558e2276e3665832374aa33ae4a8	ảnh cắt OCR đã soát mắt
 tmp/keypower-crops-power-49068004559-1	6bd1915ed9402c587649f49d57eab297ac795a8d	ảnh cắt OCR đã soát mắt
+data/manual-bdk	f5c98b04ed0491225dcd067a3b5a0a4a26a9af79	PR #1598 đã merge
+data/manual-bdk-2	bd2506a4d18a3341c5ab9c23b0830734a36c9670	PR #1599 đã merge
+data/manual-bdk-3	ffd52a2befec0a065c4ac8dc149a1826cf541379	PR #1602 đã merge
+claude/dong-bo-khong-to-may	36b9f21d6677870f05bb12753432faa484314aec	PR #1591 đã merge
+pdf-cau-8/chung	b6cb651f3a34c21dcd23a7e69ad6c1317ad95dd8	PR #1565 đã merge
+pdf-cau-8/pr2	3e088f2a43b48bb46966693dfe61398bc8647b82	PR #1582 đã merge
+ocr/keypower-engkw-vote	4a93af0216abb4ce522f7df5f02b6412195ce77c	PR #1610 đã merge
+ocr/keypower-get-retry	ec479abcde3161cc1130746c873c962fb1bfc5e9	PR #1603 đã merge
