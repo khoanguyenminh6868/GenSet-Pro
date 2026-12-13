@@ -147,6 +147,31 @@ test("chữ thường gặp trong bảng máy phát không bị coi là thiết 
   assert.deepEqual(kv(["VTTB và Máy", "3   Máy   10   2", "phát điện công", "suất 40kVA"]), ["40kVA"]);
   assert.deepEqual(kv(["Máy phát điện 100 kVA", "Công suất phần tản nhiệt két nước 55 kW"]), ["100kVA"]);
 });
+// Soát #1594 lần 2, R1: web lấy số ĐẦU của kvas làm công suất gói, nên số của thiết bị phụ không được lọt, càng không được đứng trước.
+test("thiết bị phụ (tủ rack, quạt, đèn, camera, bơm nhiên liệu, mô tơ) không thành công suất, kể cả khi đứng trước công suất chính", () => {
+  const KHAC = ["Tủ rack 4 kW", "iii. Comms Room: 2 racks per room, 4kW per rack.", "Quạt 1,5 kW", "Hệ thống chiếu sáng 2 kW", "Camera 0,2 kW", "Bơm nhiên liệu 0,75 kW", "Quạt thông gió phòng máy 3 kW", "Tủ điện 15 kW", "Máy tính 0,5 kW", "Pa lăng 3 kW",
+    "17 ≥ 14V - 0.5kW", "Thiết bị văn phòng 6 kW", "Đo mức tiêu hao nhiên liệu ở tải 6.4kW", "Công suất mô tơ ≥ 3,0kW", "Điện trở sấy 2 kW"];
+  for (const l of KHAC) {
+    assert.deepEqual(kv(["Máy phát điện 500 kVA", l]), ["500kVA"], l);
+    assert.deepEqual(kv(["Máy phát điện diesel", l, "Công suất liên tục 500 kVA"]), ["500kVA"], l);
+    assert.deepEqual(kv(["Máy phát điện diesel", l, "Công suất liên tục", "≥ 500 kVA/400 kW"]), ["500kVA", "400kW"], l);
+  }
+  assert.deepEqual(kv(["Máy phát điện", "Quạt", "Công suất 1,5 kW", "Công suất dự phòng 110 kVA"]), ["110kVA"]);
+  // Số không nhãn đứng trước nhãn công suất: số có nhãn lên đầu.
+  assert.equal(kv(["Máy phát điện diesel", "Thiết bị kèm theo 10 kVA", "Công suất liên tục 500 kVA"])[0], "500kVA");
+});
+test("bảng thật: ô chỉ có số ngay sau nhãn, công suất động cơ theo vòng/phút, số và đơn vị ngắt dòng, một dòng nhiều mục", () => {
+  assert.deepEqual(kv(["Máy phát điện 10 kVA", "(PRP) đầu ra Net", "10 ≥ 17 kW Đạt Không đạt"]), ["10kVA", "17kW"]);
+  assert.deepEqual(kv(["Máy phát điện 8 kVA", "Loại động cơ", "≥ 11KW ở 1500 vòng/ phút"]), ["8kVA", "11kW"]);
+  assert.deepEqual(kv(["Máy phát điện 30 kVA", "Công suất động cơ không quạt", "29,5/32,2KW"]), ["30kVA", "32.2kW"]);
+  assert.deepEqual(kv(["Máy phát điện", "Làm mát: két nước kết hợp quạt gió", "Công suất > 403 kW tại 1.500 rpm"]), ["403kW"]);
+  assert.deepEqual(kv(["Cung cấp máy phát điện 500", "KVA cho trung tâm"]), ["500kVA"]);
+  assert.deepEqual(kv(["Máy phát điện: công suất liên tục 100kVA, quạt 2 kW, công suất dự phòng 110kVA, mô tơ đề 3 kW"]), ["100kVA", "110kVA"]);
+});
+test("tên khác của máy phát: tổ / bộ / thiết bị phát điện, generating set, máy nổ; điện mặt trời thì không", () => {
+  for (const l of ["Tổ phát điện 100 kVA", "Bộ phát điện 100 kVA", "Thiết bị phát điện 100 kVA", "Diesel generating set 100 kVA", "Máy nổ 100 kVA"]) assert.deepEqual(kv([l]), ["100kVA"], l);
+  assert.deepEqual(kv(["Thiết bị phát điện mặt trời 100 kW"]), []);
+});
 test("không có phần máy phát: không chữ, không công suất, nguồn ghi lý do; có phần máy phát thì chỉ giữ chữ phần đó", () => {
   const none = P.histWideConfigOf(["Container 20 feet dùng cho máy phát điện", "Số lượng: 01", "Xuất xứ: nhà thầu nêu"].join("\n"), "tệp HSMT: HSMCG.pdf");
   assert.deepEqual([none.kvas, none.text], [[], ""]);
