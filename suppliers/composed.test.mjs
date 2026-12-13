@@ -224,17 +224,23 @@ test("PR 2 câu 1(a): cùng điểm thì NCC trọn bộ trước cấu hình gh
   const list = [cfg("ALPHA", "M1", { composed: true, composedId: "G1" }), cfg("BRAVO", "M2", { alternator: { model: "ALT-B", fromMaker: true, src: { kind: "maker" } } }), cfg("CHARLIE", "M3")];
   assert.deepEqual(rank(list, true).configs.map((c) => c.engine.model), ["CHARLIE", "ALPHA", "BRAVO"]);
   assert.deepEqual(rank(list, false).configs.map((c) => c.engine.model), ["ALPHA", "BRAVO", "CHARLIE"]);
-  // Điểm hơn vẫn thắng: cấu hình ghép 0 không đạt trước NCC trọn bộ 1 không đạt.
-  assert.deepEqual(rank([cfg("CHARLIE", "M3", { bad: 1 }), list[0]], true).configs.map((c) => c.engine.model), ["ALPHA", "CHARLIE"]);
+  // bo-khong-dat (Khoa 13/12/2026): NCC trọn bộ có không đạt bị bỏ, cấu hình ghép đạt còn lại.
+  const kept = rank([cfg("CHARLIE", "M3", { bad: 1 }), list[0]], true);
+  assert.deepEqual(kept.configs.map((c) => c.engine.model), ["ALPHA"]);
+  assert.deepEqual(kept.dropped.map((d) => d.name), ["M3 CHARLIE"]);
 });
 
 test("PR 2: rankConfigs giữ 8 khi cờ bật (cấu hình giữ từ Tìm NCC ngoài 8); cờ tắt không cắt", () => {
-  const list = NAMES.slice(0, 10).map((m, i) => cfg(m, `M${i}`, { bad: i >= 8 ? 1 : 0 }));
-  list.push(cfg("KILO", "MK", { keptFind: true, bad: 2 }));
+  // bo-khong-dat (Khoa 13/12/2026): mọi cấu hình đạt (cấu hình không đạt bị bỏ trước, kể cả cấu hình giữ từ Tìm NCC: ca dưới).
+  const list = NAMES.slice(0, 10).map((m, i) => cfg(m, `M${i}`));
+  list.push(cfg("KILO", "MK", { keptFind: true }));
   const on = rank(list, true).configs;
   assert.equal(on.length, 9);
   assert.deepEqual(on.map((c) => c.engine.model), [...NAMES.slice(0, 8), "KILO"]);
   assert.equal(rank(list, false).configs.length, 11);
+  const bad = rank([...list.slice(0, 10), cfg("KILO", "MK", { keptFind: true, bad: 2 })], true);
+  assert.deepEqual(bad.configs.map((c) => c.engine.model), NAMES.slice(0, 8));
+  assert.deepEqual(bad.dropped.map((d) => d.name), ["MK KILO"]);
 });
 
 test("PR 2 trần mềm: cấu hình vượt trần hãng giữ khi cấu hình thay chỗ có thêm không đạt, hoặc không có cấu hình thay; chạy lại y nguyên", () => {
@@ -256,9 +262,11 @@ test("PR 2 trần mềm: cấu hình vượt trần hãng giữ khi cấu hình 
 });
 
 test("PR 2: ghi chú số NCC trọn bộ / ghép, và câu 'Không có model NCC nào đạt…' khi đúng; chạy lại không nhân đôi", () => {
+  // bo-khong-dat (Khoa 13/12/2026): ALPHA (không đạt) bị bỏ, danh sách còn cấu hình ghép.
   const r = rank([cfg("ALPHA", "M1", { bad: 1 }), cfg("BRAVO", "M2", { composed: true, composedId: "G1" })], true);
-  assert.ok(r.notes.includes("Danh sách 2 cấu hình: 1 NCC chào trọn bộ, 1 cấu hình ghép (code ghép, hoặc có bộ phận theo tài liệu hãng)."), r.notes.join(" | "));
-  assert.ok(r.notes.some((n) => /^Không có model NCC nào đạt mọi yêu cầu bắt buộc: mọi cấu hình NCC chào trọn bộ đều có điểm không đạt; xem cấu hình ghép\.$/.test(n)));
+  assert.ok(r.notes.includes("Danh sách 1 cấu hình: 0 NCC chào trọn bộ, 1 cấu hình ghép (code ghép, hoặc có bộ phận theo tài liệu hãng)."), r.notes.join(" | "));
+  assert.ok(r.notes.some((n) => /^Không có model NCC nào đạt mọi yêu cầu bắt buộc: không có cấu hình NCC chào trọn bộ nào; xem cấu hình ghép\.$/.test(n)));
+  assert.ok(r.notes.some((n) => /^Đã bỏ 1 cấu hình không đạt yêu cầu bắt buộc: M1 ALPHA/.test(n)));
   const again = withFlag(true, () => rankConfigs(structuredClone(r)));
   assert.deepEqual(again.notes, r.notes);
   assert.ok(!rank([cfg("ALPHA", "M1")], true).notes.some((n) => /^Không có model NCC/.test(n)));
@@ -356,7 +364,8 @@ test("soát #1391 N1: câu 'Không có model NCC nào đạt…' chỉ nói 'xem
   assert.equal(noNote([
     { rank: 1, engine: p("E1"), alternator: p("A1"), controller: p("C1"), suppliers: [{ supplierId: "a" }], checks: bad },
     { rank: 2, engine: { ...p("E2"), make: "Y" }, alternator: p("A2"), suppliers: [{ supplierId: "b" }], checks: bad }]),
-  "Không có model NCC nào đạt mọi yêu cầu bắt buộc: mọi cấu hình NCC chào trọn bộ đều có điểm không đạt.");
+  // bo-khong-dat (Khoa 13/12/2026): cấu hình NCC trọn bộ không đạt bị bỏ nên vế "đều có điểm không đạt" không còn xảy ra.
+  "Không có model NCC nào đạt mọi yêu cầu bắt buộc: không có cấu hình NCC chào trọn bộ nào.");
 });
 
 test("PR 3: 'BĐK thấp nhất đủ' thành ghi chú trên thẻ (offerNote + lowCtl), không là cấu hình; chạy lại y nguyên; không có thì xoá", () => {
