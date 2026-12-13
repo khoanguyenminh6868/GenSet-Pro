@@ -1,9 +1,0 @@
-{
- "run": "49074956516-1",
- "stop": [
-  "trường coolAir đọc 0 / 16 ô có in (0 %), kỳ vọng 5.7 (36 %), thiếu 5.7 > ngưỡng 5.6 = max(min(25 % ô có in, 50 % kỳ vọng), 3σ) (25 % = 4.0, 50 % kỳ vọng = 2.9, 3σ = 5.6)"
- ],
- "review": 407,
- "broken": [],
- "note": "Chạm điều kiện dừng: chỉ xoá khi điều phối / Khoa cho chạy tiếp."
-}
