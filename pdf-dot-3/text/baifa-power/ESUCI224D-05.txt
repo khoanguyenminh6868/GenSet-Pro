@@ -1,0 +1,213 @@
+UCI224D - Winding 05
+Technical Data Sheet
+UCI224D
+SPECIFICATIONS & OPTIONS
+| STANDARDS | TERMINALS & TERMINAL BOX
+Stamford industrial generators meet the requirements of
+| BS EN 60034 and the relevant section of other | Dedicated Single Phase windings have 4 ends brought out
+| international standards such as BS5000, VDE 0530, | to the terminals, which are mounted on a cover at the non-
+| NEMA MG1-32, IEC34, CSA C22.2-100, AS1359. | drive end of the generator. A sheet steel terminal box
+| Other standards and certifications can be considered on | contains the AVR and provides ample space for the
+| request. | customers' wiring and gland arrangements.
+It has
+removable panels for easy access.
+VOLTAGE REGULATORS
+SHAFT & KEYS
+SX460 AVR - OBSOLETE
+| With this self excited control system the main stator | All generator rotors are dynamically balanced to better
+| supplies power via the Automatic Voltage Regulator (AVR) | than BS6861:Part 1 Grade 2.5 for minimum vibration in
+| to the exciter stator. The high efficiency semiconductors of | operation. Two bearing generators are balanced with a half
+| the AVR ensure positive build-up from initial low levels of | key.
+| residual voltage. | INSULATION/IMPREGNATION
+The exciter rotor output is fed to the main rotor through a
+| three phase full wave bridge rectifier. | This rectifier is
+The insulation system is class 'H'.
+| protected by a surge suppressor against surges caused, | All wound components are impregnated with materials and
+| for example, by short circuit. | processes designed specifically to provide the high build
+| AS440 AVR - STANDARD | required for static windings and the high mechanical
+| With this self-excited system the main stator provides | strength required for rotating components.
+| power via the AVR to the exciter stator. | The high
+QUALITY ASSURANCE
+efficiency semi-conductors of the AVR ensure positive
+| build-up from initial low levels of residual voltage. | Generators are manufactured using production procedures
+| The exciter rotor output is fed to the main rotor through a | having a quality assurance level to
+| three-phase full-wave bridge rectifier. | The rectifier is | BS EN ISO 9001.
+protected by a surge suppressor against surges caused,
+| for example, by short circuit or out-of-phase paralleling. | The stated voltage regulation may not be maintained in the
+| The AS440 will support a range of electronic accessories, | presence of certain radio transmitted signals. Any change
+| including a 'droop' Current Transformer (CT) to permit | in performance will fall within the limits of Criteria 'B' of EN
+| parallel operation with other ac generators. | 61000-6-2:2001. At no time will the steady-state voltage
+| MX341 AVR | regulation exceed 2%.
+| This sophisticated AVR is incorporated into the Stamford | DE RATES
+Permanent Magnet Generator (PMG) control system.
+| The PMG provides power via the AVR to the main exciter, | All values tabulated on page 7 are subject to the following
+| giving a source of constant excitation power independent | reductions
+of generator output. The main exciter output is then fed to
+| the main rotor, through a full wave bridge, protected by a | 5% when air inlet filters are fitted.
+| surge suppressor. The AVR has in-built protection against | 3% for every 500 metres by which the operating altitude
+| sustained over-excitation, caused by internal or external | exceeds 1000 metres above mean sea level.
+| faults. This de-excites the machine after a minimum of 5 | 3% for every 5°C by which the operational ambient
+| seconds. | temperature exceeds 40°C.
+| An engine relief load acceptance feature can enable full | Note: Requirement for operating in an ambient exceeding
+| load to be applied to the generator in a single step. | 60°C must be referred to the factory.
+MX321 AVR
+The most sophisticated of all our AVRs combines all the
+features of the MX341 with, additionally over voltage
+| protection | built-in
+| and | short
+| circuit | current
+level
+adjustments as an optional facility.
+| WINDINGS & ELECTRICAL PERFORMANCE | NB Continuous development of our products entitles us to
+| All generator stators are wound to 2/3 pitch. | This
+change specification details without notice, therefore they
+| eliminates triplen (3rd, 9th, 15th …) harmonics on the | must not be regarded as binding.
+| voltage waveform and is found to be the optimum design | Front cover drawing typical of product range.
+for trouble-free supply of non-linear loads. The 2/3 pitch
+design avoids excessive neutral currents sometimes seen
+with higher winding pitches, when in parallel with the
+| mains. | A fully connected damper winding reduces
+oscillations during paralleling. This winding, with the 2/3
+pitch and carefully selected pole and tooth designs,
+ensures very low waveform distortion.
+2
+UCI224D
+WINDING 05
+| CONTROL SYSTEM | SEPARATELY EXCITED BY P.M.G.
+| A.V.R. | MX341 | MX321
+| VOLTAGE REGULATION | ± 1% | ± 0.5 % | With 4% ENGINE GOVERNING
+| SUSTAINED SHORT CIRCUIT | REFER TO SHORT CIRCUIT DECREMENT CURVES (page 6)
+| CONTROL SYSTEM | SELF EXCITED
+| A.V.R. | SX460 | AS440
+| VOLTAGE REGULATION | ± 1.0 % | ± 1.0 % | With 4%
+ENGINE GOVERNING
+| SUSTAINED SHORT CIRCUIT | SERIES 4 CONTROL
+| DOES NOT | SUSTAIN
+A SHORT CIRCUIT CURRENT
+| INSULATION SYSTEM | CLASS H
+| PROTECTION | IP23
+| RATED POWER FACTOR | 0.8
+| STATOR WINDING | SINGLE LAYER CONCENTRIC
+| WINDING PITCH | TWO THIRDS
+| WINDING LEADS | 4
+| MAIN STATOR RESISTANCE | 0.066 Ohms AT 22°C SERIES CONNECTED
+| MAIN ROTOR RESISTANCE | 0.64 Ohms at 22°C
+| EXCITER STATOR RESISTANCE | 21 Ohms at 22°C
+| EXCITER ROTOR RESISTANCE | 0.071 Ohms PER PHASE AT 22°C
+| R.F.I. SUPPRESSION | BS
+| EN | 61000-6-2 & BS EN 61000-6-4,VDE 0875G, VDE 0875N. refer to factory for
+others
+| WAVEFORM DISTORTION | NO LOAD < 1.5% NON-DISTORTING LINEAR LOAD < 5.0%
+| MAXIMUM OVERSPEED | 2250 Rev/Min
+| BEARING DRIVE END | BALL. 6312-2RS (ISO)
+| BEARING NON-DRIVE END | BALL. 6309-2RS (ISO)
+| 1 BEARING | 2 BEARING
+| WEIGHT COMP. GENERATOR | 285 kg | 290 kg
+| WEIGHT WOUND STATOR | 86 kg | 86 kg
+| WEIGHT WOUND ROTOR | 86.28 kg | 77.9 kg
+| WR² INERTIA | 0.4216 kgm2 | 0.4198 kgm2
+| SHIPPING WEIGHTS in a crate | 307 kg | 311 kg
+| PACKING CRATE SIZE | 97 x 57 x 96(cm) | 97 x 57 x 96(cm)
+| TELEPHONE INTERFERENCE | THF<2% | TIF<50
+| COOLING AIR | 0.216 m³/sec 458 cfm
+| VOLTAGE SERIES | 220 | 230 | 240
+| VOLTAGE PARALLEL | 110 | 115 | 120
+| kVA BASE RATING FOR | 35 | 35 | 35
+REACTANCE VALUES
+| Xd DIR. AXIS SYNCHRONOUS | 2.41 | 2.21 | 2.03
+| X'd DIR. AXIS TRANSIENT | 0.19 | 0.17 | 0.16
+| X''d DIR. AXIS SUBTRANSIENT | 0.12 | 0.11 | 0.10
+| Xq QUAD. AXIS REACTANCE | 1.11 | 1.01 | 0.93
+| X''q QUAD. AXIS SUBTRANSIENT | 0.15 | 0.14 | 0.13
+| XL LEAKAGE REACTANCE | 0.07 | 0.07 | 0.06
+| X2 NEGATIVE SEQUENCE | 0.14 | 0.13 | 0.11
+| X0 ZERO SEQUENCE | 0.09 | 0.09 | 0.07
+| REACTANCES ARE | SATURATED
+| VALUES | ARE
+| PER | UNIT AT
+| RATING | AND
+| VOLTAGE | INDICATED
+| T'd TRANSIENT TIME CONST. | 0.027s
+| T''d SUB-TRANSTIME CONST. | 0.006s
+| T'do O.C. FIELD TIME CONST. | 0.7s
+| Ta ARMATURE TIME CONST. | 0.0055s
+| SHORT CIRCUIT RATIO | 1/Xd
+3
+UCI224D
+Winding 05
+| SINGLE | PHASE EFFICIENCY
+CURVES
+4
+UCI224D
+Winding 05
+| SX | Locked
+| Rotor Motor Starting | Curves
+| 30 | 220V | 230V | 240V
+25
+| PER CENT TRANSIENT VOLTAGE DIP . | 20
+15
+10
+5
+0
+| 0 | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80
+LOCKED ROTOR kVA
+MX
+| 30 | 220V | 230V | 240V
+25
+| PER CENT TRANSIENT VOLTAGE DIP . | 20
+15
+10
+5
+0
+| 0 | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 | 100
+| LOCKED ROTOR | kVA
+5
+UCI224D
+Winding 05
+| Short | Circuit
+| Decrement Curve. No-load Excitation | at
+Rated Speed
+Based on series connection.
+10000
+SYMMETRICAL
+ASYMMETRICAL
+| CURRENT (Amps) | 1000
+100
+| 0.001 | 0.01 | 0.1 | 1 | 10
+TIME (secs)
+| Sustained | Short Circuit = 640 Amps
+Note
+| The following multiplication factors should be used | to adjust the
+| values from curve between time 0.001 seconds and | the minimum
+current point in respect of nominal operating voltage :
+| Voltage | Factor
+| 220V | X 1.00
+| 230V | X 1.05
+| 240V | X 1.09
+| The sustained current value is constant | irrespective
+of voltage level
+6
+UCI224D
+Winding 05
+| 50Hz | RATINGS
+| Class - Temp Rise | Cont.
+| F | - 105/40°C
+| Cont. | H | - 125/40°C
+| Cont. | F | - 105/40°C
+| Cont. | H | - 125/40°C
+| 0.8pf | 0.8pf | 1.0pf | 1.0pf
+| Series (V) | 220 | 230 | 240 | 220 | 230 | 240 | 220 | 230 | 240 | 220 | 230 | 240
+| Parallel (V) | 110 | 115 | 120 | 110 | 115 | 120 | 110 | 115 | 120 | 110 | 115 | 120
+| kVA | 31.5 | 31.5 | 31.5 | 35.0 | 35.0 | 35.0 | 31.5 | 31.5 | 31.5 | 35.0 | 35.0 | 35.0
+| kW | 25.2 | 25.2 | 25.2 | 28.0 | 28.0 | 28.0 | 31.5 | 31.5 | 31.5 | 35.0 | 35.0 | 35.0
+| Efficiency (%) | 81.0 | 81.4 | 81.6 | 80.5 | 80.9 | 81.3 | 85.1 | 85.5 | 85.7 | 84.7 | 85.1 | 85.4
+| kW Input | 31.1 | 31.0 | 30.9 | 34.8 | 34.6 | 34.4 | 37.0 | 36.8 | 36.8 | 41.3 | 41.1 | 41.0
+Dimensional and Torsional Drawing
+| For dimensional and torsional information please refer to the alternator General Arrangement | and rotor
+drawings available on our website (http://stamford-avk.com/)
+7
+www.stamford-avk.com
+Copyright 2022, Cummins Generator Technologies Ltd, All Rights Reserved
+| Stamford and AvK are registered trade marks of Cummins Generator Technologies | Ltd
+Cummins and the Cummins logo are registered trade marks of Cummins Inc.
+UCI224D-05-TD-EN-SG-B

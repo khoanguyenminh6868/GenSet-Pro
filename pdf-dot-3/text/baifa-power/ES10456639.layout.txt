@@ -1,0 +1,306 @@
+                    S9H1D-D4 Wdg.63 - Technical Data Sheet
+
+Standards
+STAMFORD industrial alternators meet the requirements of the relevant parts of the IEC 60034 and the relevant
+sections of other international standards such as BS5000-3, ISO 8528-3, VDE 0530, NEMA MG1-32, CSA C22.2-100
+and AS 60034. Other standards and certifications can be considered on request.
+
+Quality Assurance
+
+Alternators are manufactured using production procedures having a quality assurance level to BS EN ISO 9001.
+
+        Excitation and Voltage Regulators
+
+        Excitation System
+
+        AVR Type           DM110 DECS100        DECS150
+                                                 ± 0.25%
+        Voltage Regulation ± 0.25% ± 0.25%                   with 4% Engine Governing
+                                                   PMG
+        AVR Power          PMG             PMG
+
+        No Load Excitation Voltage (V)          11.4 - 10.7
+        No Load Excitation Current (A)            1.03 - 1
+        Full Load Excitation Voltage (V)            39.2
+        Full Load Excitation Current (A)            3.57
+        Exciter Time Constant (seconds)             0.34
+
+Page 1                     S9H1D-D4_Wdg.63_ES10456639_Rev.B_09.06.2020
+                                S9H1D-D4 Wdg.63
+
+Electrical Data
+
+Insulation System                                                    H
+Stator Winding                                             Double Layer Lap
+Winding Pitch
+Winding Leads                                                       5/6
+Winding Number                                                        6
+Number of Poles                                                      63
+IP Rating                                                             4
+                                                                   IP23
+
+RFI Suppression                 BS EN 61000-6-2 & BS EN 61000-6-4,VDE 0875G, VDE 0875N.
+                                                          Refer to factory for others
+Waveform Distortion
+Short Circuit Ratio             NO LOAD < 1.5% NON-DISTORTING BALANCED LINEAR LOAD < 5.0%
+Steady State X/R Ratio
+                                                             1/Xd
+Telephone Interference
+Cooling Air Flow                                             31.02
+Voltage Series Star (V)
+Voltage Parallel Star (V)       50 Hz                                        60 Hz
+Voltage Delta (V)
+kVA Base Rating (Class H) for   THF<2%                                       TIF<50
+Reactance Values (kVA)
+                                2.78 m³/sec                                  3.33 m³/sec
+
+                                5500                                         6600
+
+                                -                                            -
+
+                                -                                            -
+
+                                2875                                         3530
+
+Saturated Values in Per Unit at Base Ratings and Voltages
+
+Xd Dir. Axis Synchronous        2.450                                        2.507
+X'd Dir. Axis Transient         0.196                                        0.201
+X''d Dir. Axis Subtransient     0.149                                        0.153
+Xq Quad. Axis Reactance         1.230                                        1.259
+X''q Quad. Axis Subtransient    0.236                                        0.241
+XL Stator Leakage Reactance     0.114                                        0.117
+X2 Negative Sequence Reactance  0.198                                        0.203
+                                                                             0.093
+X0 Zero Sequence Reactance      0.091
+                                                                             3.008
+Unsaturated Values in Per Unit at Base Ratings and Voltages                  0.231
+                                                                             0.179
+Xd Dir. Axis Synchronous        2.940                                        1.296
+                                                                             0.290
+X'd Dir. Axis Transient         0.225                                        0.132
+X''d Dir. Axis Subtransient     0.175                                        0.252
+Xq Quad. Axis Reactance         1.267                                        0.243
+X''q Quad. Axis Subtransient    0.283                                        0.109
+XL Stator Leakage Reactance     0.129
+Xlr Rotor Leakage Reactance     0.246
+X2 Negative Sequence Reactance  0.238
+
+X0 Zero Sequence Reactance      0.106
+
+Page 2                          S9H1D-D4_Wdg.63_ES10456639_Rev.B_09.06.2020
+                                      S9H1D-D4 Wdg.63
+
+Time Constants (Seconds)                                   0.228
+                                                           0.019
+T’d Transient Time Const.                                  2.608
+T’’d Sub-Transient Time Const.                             0.081
+T’do O.C. Field Time Const.                                0.0220
+Ta Armature Time Const.
+T’’q Sub-Transient Time Const.                             0.0905
+                                                            0.56
+Resistances in Ohms (Ω) at 220C                              9.8
+                                                           0.014
+Stator Winding Resistance (Ra),
+per phase for series connected                               3.8
+Rotor Winding Resistance (Rf)                              0.1131
+Exciter Stator Winding Resistance                          0.1303
+Exciter Rotor Winding Resistance per                       0.1131
+phase
+PMG Phase Resistance (Rpmg) per       5500V                                          6600V
+phase
+Positive Sequence Resistance (R1)      0.168                                          0.176
+Negative Sequence Resistance (R2)      0.742                                          0.754
+Zero Sequence Resistance (R0)
+
+Saturation Factors
+
+SG1.0
+SG1.2
+
+Mechanical Data
+
+Shaft and Keys                        All alternator rotors are dynamically balanced to better than ISO 21940-11 Grade 2.5 for
+                                       minimum vibration in operation. Two bearing generators are balanced with a half key.
+
+                                      1 Bearing                                      2 Bearing
+
+SAE Adaptor                           0, 00                                          0, 00, None
+Moment of Inertia
+Weight Wound Stator                   85.8 kgm²                                      82.6 kgm²
+Weight Wound Rotor
+Weight Complete Alternator            1953kg                                         1953kg
+Shipping weight in a Crate
+Packing Crate Size                    2010kg                                         1911kg
+Maximum Over Speed
+Bearing Drive End                     5550kg                                         5500kg
+Bearing Non-Drive End
+                                      5900kg                                         5850kg
+
+                                      260 x 200 x 220(cm)                            260 x 200 x 220(cm)
+
+                                                           2250 RPM for two minutes
+
+                                      -                                              6232
+
+                                      6324                                           6324
+
+Page 3                      S9H1D-D4_Wdg.63_ES10456639_Rev.B_09.06.2020
+                     S9H1D-D4 Wdg.63
+        THREE PHASE EFFICIENCY CURVES
+
+                           50Hz
+
+                           60Hz
+
+Page 4  S9H1D-D4_Wdg.63_ES10456639_Rev.B_09.06.2020
+                                                S9H1D-D4 Wdg.63
+
+                    Locked Rotor Motor Starting Curves - Separately Excited
+
+        50Hz
+
+        60Hz
+
+        Transient Voltage Dip Scaling Factor  Transient Voltage Rise Scaling Factor
+
+              Lagging PF  Scaling Factor      Lagging PF                  Scaling Factor
+
+              <= 0.4      1.00                <= 0.4                      1.25
+
+              0.5         0.95                0.5                         1.20
+
+              0.6         0.90                0.6                         1.15
+
+              0.7         0.86                0.7                         1.10
+
+              0.8         0.83                > 0.7                       1.00
+
+              0.9         0.75
+
+              0.95        0.70
+
+              1           0.65
+
+        Note: To determine % Transient Voltage Dip or Voltage Rise at various PF, multiply
+
+        the % Voltage Dip from the curve directly by the Scaling Factor.
+
+Page 5                    S9H1D-D4_Wdg.63_ES10456639_Rev.B_09.06.2020
+                                               S9H1D-D4 Wdg.63
+
+                    Three-phase Short Circuit Decrement Curve - Separately Excited
+
+         50Hz
+
+         60Hz                         Sustained Short Circuit = 905 Amps
+
+                                      Sustained Short Circuit = 926 Amps
+
+Note 1                                                   Note 2
+The following multiplication factors should be           The following multiplication factor should be used to convert the
+used to adjust the values from curve between             values calculated in accordance with NOTE 1 to those
+time 0.001 seconds and the minimum current               applicable to the various types of short circuit :
+point in respect of nominal operating voltage :
+
+                                                                                    3-phase 2-phase L-L 1-phase L-N
+
+        50Hz                 60Hz                        Instantaneous              x 1.00           x 0.87       x 1.30
+
+Voltage       Factor  Voltage      Factor                Minimum                    x 1.00           x 1.80       x 3.20
+
+5500V         X 1.00  6600V        X 1.00                Sustained                  x 1.00           x 1.50       x 2.50
+
+-             -       -            -                     Max. sustained duration 10 sec.             5 sec.       2 sec.
+
+-             -       -            -                     Note 3         All other times are unchanged
+
+-             -       -            -                     Curves are drawn for Star connections under no-load
+
+The sustained current value is constant irrespective of  excitation at rated speeds. For other connection (where
+voltage level
+                                                         applicable) the following multipliers should be applied to
+
+                                                         current values as shown :
+
+                                                         Parallel Star = Curve current value X 2
+
+                                                         Series Delta = Curve current value X 1.732
+
+Page 6                         S9H1D-D4_Wdg.63_ES10456639_Rev.B_09.06.2020
+                                S9H1D-D4 Wdg.63
+                    Typical Alternator Operating Charts
+
+        5500V/50Hz
+
+        6600V/60Hz
+
+Page 7              S9H1D-D4_Wdg.63_ES10456639_Rev.B_09.06.2020
+                                             S9H1D-D4 Wdg.63
+                                  RATINGS AT 0.8 POWER FACTOR
+
+        Class - Temp Rise   Standby - 163/27°C  Standby - 150/40°C  Cont. H - 125/40°C  Cont. F - 105/40°C
+                                     5500                5500                5500                5500
+50                Star (V)            N/A                 N/A                 N/A                 N/A
+        Parallel Star (V)             N/A                 N/A                 N/A                 N/A
+Hz                                   3163                3076                2875                2645
+                 Delta (V)           2530                2461                2300                2116
+                       kVA            96.2                96.2               96.4                96.5
+                                     2631                2557                2387                2193
+        kW
+                                                                                                 6600
+        Efficiency (%)                                                                            N/A
+                                                                                                  N/A
+        kW Input                                                                                 3248
+                                                                                                 2598
+60                Star (V)  6600                6600                6600                         96.7
+        Parallel Star (V)   N/A                 N/A                 N/A                          2686
+Hz                          N/A                 N/A                 N/A
+                 Delta (V)  3883                3777                3530
+                       kVA  3106                3022                2824
+                        kW  96.5                96.6                96.6
+                            3219                3129                2922
+          Efficiency (%)
+                 kW Input
+
+De-rates
+All values tabulated above are subject to the following reductions:
+
+    - 5% when air inlet filters are fitted
+    - 3% for every 500 meters by which the operating altitude exceeds 1000 meters above mean sea level
+    - 3% for every 5°C by which the operational ambient temperature exceeds 40°C @ Class H temperature rise
+
+      (please refer to applications for ambient temperature de-rates at other temperature rise classes)
+    - For any other operating conditions impacting the cooling circuit please refer to applications
+Note: Requirement for operating in an ambient exceeding 60°C and altitude exceeding 4000 meters (for <690V) or
+1500 meters (for >690V) must be referred to applications.
+
+Dimensional and Torsional Drawing
+For dimensional and torsional information please refer to the alternator General Arrangement and rotor drawings
+available on our website (http://stamford-avk.com/)
+
+Note: Continuous development of our products means that the information contained in our data sheets can
+change without notice, and specifications should always be confirmed with Cummins Generator
+Technologies prior to purchase.
+
+Page 8                            S9H1D-D4_Wdg.63_ES10456639_Rev.B_09.06.2020
+Follow us @stamfordavk
+
+Cummins Generator Technologies
+
+View our videos at youtube.com/stamfordavk
+
+stamford-avk.com
+For Applications Support:
+applications@cummins.com
+For Customer Service:
+emea.service@cummins.com
+For General Enquiries:
+Stamford-avk@cummins.com
+
+Copyright 2020. Cummins Generator Technologies Ltd. All rights reserved.
+Cummins and the Cummins logo are registered trade marks of Cummins Inc.
+STAMFORD is a registered trade mark of Cummins Generator Technologies Ltd.
+
+Page 9  S9H1D-D4_Wdg.63_ES10456639_Rev.B_09.06.2020
+

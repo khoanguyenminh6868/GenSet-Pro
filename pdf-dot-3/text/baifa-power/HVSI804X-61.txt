@@ -1,0 +1,230 @@
+| HV 804 X | WDG 61 - Technical Data Sheet
+FRAME HV 804 X
+SPECIFICATIONS & OPTIONS
+| STANDARDS | WINDINGS & ELECTRICAL PERFORMANCE
+| Cummins Generator Technologies industrial generators | All generator stators are wound to 2/3 pitch. This eliminates
+| meet the requirements of BS EN 60034 and the relevant | triplen (3rd, 9th, 15th …) harmonics on the voltage
+| sections of other national and international standards such | waveform and is found to be the optimum design for trouble-
+| as BS5000, VDE 0530, NEMA MG1-32, IEC60034, CSA | free supply of non-linear loads. The 2/3 pitch design avoids
+| C22.2-100, AS1359. | excessive neutral currents sometimes seen with higher
+| Other standards and certifications can be considered on | winding pitches. A fully connected damper winding reduces
+| request. | oscillations during paralleling. This winding, with the 2/3
+pitch and carefully selected pole and tooth designs, ensures
+| DESCRIPTION | very low levels of voltage waveform distortion.
+| The STAMFORD PI range of synchronous ac generators | TERMINALS & TERMINAL BOX
+are brushless with a rotating field. They are separately
+| excited by the STAMFORD Permanent Magnet Generator | Standard generators feature a main stator with 6 ends
+| (PMG). This is a shaft mounted, high frequency, pilot | brought out to the terminals, which are mounted on the
+| exciter which provides a constant supply of clean power via | frame at the non-drive end of the generator. A sheet steel
+| the Automatic Voltage Regulator (AVR) to the main exciter. | terminal box contains the AVR and provides ample space for
+| The main exciter output is fed to the main rotor, through a | the customers' wiring and gland arrangements. It has
+| full wave bridge rectifier, protected by surge suppression. | removable panels for easy access.
+| VOLTAGE REGULATORS | SHAFT & KEYS
+| The P80 range generators complete with a PMG are | All generator rotors are dynamically balanced to better than
+| available with one AVR. Underspeed protection (UFRO) is | BS6861:Part 1 Grade 2.5 for minimum vibration in operation.
+| also provided by the AVR. The UFRO will reduce the | Two bearing generators are balanced with a half key.
+generator output voltage proportional to the speed of the
+| generator below a pre-settable level. | INSULATION/IMPREGNATION
+| The STAMFORD | AvK Digital Excitation Control System | The insulation system is class 'F'.
+| (DM110) is an electronic, solid-state, microprocessor | All wound components are impregnated with materials and
+| based control device. The DM110 regulates the output | processes designed specifically to provide the high build
+| voltage of a the ac generator by controlling the current into | required for static windings and the high mechanical
+| the generator exciter field. Input power to the DM110 is | strength required for rotating components.
+provided by a multi-pole, high-frequency, permanent
+| magnet generator (PMG). | QUALITY ASSURANCE
+| The DM110 is supplied in an encapsulated package | Generators are manufactured using production procedures
+| designed for behind-the-panel mounting. Front panel | having a quality assurance level to
+| indicators (LEDs) annunciate DM110 status and system | BS EN ISO 9001.
+conditions. DM110 connections are made through
+| quarterinch, quick-connect terminals on the rear panel. A | 9-
+NOTE ON REGULATION
+| pin DB-9 type connector on the rear panel provides | The stated voltage regulation may not be maintained in the
+| communication between the DM110 and an IBM | presence of certain radio transmitted signals. Any change in
+| compatible PC. | performance will fall within the limits of Criteria 'B' of EN
+61000-6-2:2001. At no time will the steady-state voltage
+| Technical details on the DM110 are available on the | regulation exceed 2%.
+Stamford-AvK website using the following URL:
+| https://www.stamford-avk.com/downloads/avr-manuals | NB Continuous development of our products entitles us to change
+specification details without notice, therefore they must not be
+regarded as binding.
+Front cover drawing is typical of the product range.
+2
+FRAME HV 804 X
+WINDING 61
+| RATINGS | REFER TO SALES AND SERVICE BRIEFING
+| MAXIMUM ALTITUDE | 1000 METRES ABOVE SEA LEVEL
+| MAXIMUM AMBIENT TEMPERATURE | 40º C
+| CONTROL SYSTEM SERIES 3 | SEPARATELY EXCITED BY P.M.G.
+| A.V.R. | FULL WAVE RECTIFIED
+| VOLTAGE REGULATION | ± 0.25%
+| SUSTAINED SHORT CIRCUIT | REFER TO SHORT CIRCUIT DECREMENT
+| CURVES | OF
+| THIS | SECTION
+| INSULATION SYSTEM | CLASS F
+| PROTECTION | IP23 STANDARD
+| RATED POWER FACTOR | 0.8
+| STATOR WINDING | DOUBLE LAYER LAP
+| WINDING PITCH | 2/3
+| WINDING LEADS | 6
+| R.F.I. SUPPRESSION | BS | EN 50081/2-1/2 VDE 0875G VDE 0875N For other standards apply
+| to | the factory
+| WAVEFORM DISTORTION | NO LOAD < 1.5% NON-DISTORTING BALANCED LINEAR LOAD
+| < | 3.0%
+| MAXIMUM OVERSPEED | 2250 Rev/Min
+| BEARING DRIVE END | ISO 6236 C3
+| BEARING NON DRIVE END | ISO 6324 C3
+| EFFICIENCY | REFER TO EFFICIENCY CURVES OF THIS SECTION
+| FREQUENCY | 50Hz
+| TELEPHONE INTERFERENCE | THF< 2%
+| COOLING AIR | 3.75 m3/sec
+| VOLTAGE STAR (Y) | 6300 | 6600 | 6900
+| kVA BASE RATING FOR | 3699 | 3875 | 3875
+REACTANCE VALUES
+| Xd DIRECT AXIS SYNCHRONOUS | 2.51 | 2.40 | 2.20
+| X'd DIRECT AXIS TRANSIENT | 0.190 | 0.181 | 0.166
+| X''d DIRECT AXIS SUB-TRANSIENT | 0.139 | 0.132 | 0.121
+| Xq QUADRATURE AXIS REACTANCE | 1.76 | 1.680 | 1.54
+| X''q QUAD. AXIS SUB-TRANSIENT | 0.265 | 0.253 | 0.231
+| XL LEAKAGE REACTANCE | 0.093 | 0.089 | 0.081
+| X2 NEGATIVE PHASE SEQUENCE | 0.202 | 0.193 | 0.177
+| X0ZERO PHASE SEQUENCE | 0.035 | 0.033 | 0.030
+| REACTANCES ARE SATURATED | VALUES
+| ARE | PER
+| UNIT | AT
+| RATING | AND
+| VOLTAGE | INDICATED
+| T'd TRANSIENT TIME CONSTANT | 0.226
+| T''d SUB-TRANSIENT TIME CONSTANT | 0.016
+| T'do O.C. FIELD TIME CONSTANT | 5.10
+| Ta ARMATURE TIME CONSTANT | 0.09
+| SHORT CIRCUIT RATIO | 1/Xd
+| STATOR WINDING RESISTANCE (L-N) | 0.0717
+| ROTOR WINDING RESISTANCE | 1.630
+| EXCITER STATOR FIELD RESISTANCE | 17.00
+| EXCITER ROTOR RESISTANCE (L-L) | 0.092
+| PMG STATOR RESISTANCE (L-L) | 2.700
+| RESISTANCE | VALUES ARE
+| IN | OHMS
+| AT | 20º
+C
+| NO LOAD EXCITATION VOLTAGE | 15.0
+| FULL LOAD EXCITAION VOLTAGE | 67.0
+| Continuous development of our products entitles | us to change specification details without notice,
+therefore they must not be regarded as binding.
+3
+| FRAME | HV | 804
+| X | WDG | 61 | 50
+Hz
+| THREE PHASE EFFICIENCY | CURVES
+| 6300 | V
+98.0
+| 97.5 | 1.0
+| 97.0 | 0.9
+0.8
+96.5
+| % | 96.0
+P.F.
+95.5
+| 95.0 | 3699.0
+kVA
+94.5
+| 0.2 | 0.3 | 0.4 | 0.5 | 0.6 | 0.7 | 0.8 | 0.9 | 1.0 | 1.1
+| 3699 | kVA
+| 6600 | V
+98.0
+| 97.5 | 1.0
+| 97.0 | 0.9
+0.8
+96.5
+| % | 96.0
+P.F.
+95.5
+95.0
+94.5
+| 0.2 | 0.3 | 0.4 | 0.5 | 0.6 | 0.7 | 0.8 | 0.9 | 1.0 | 1.1
+| 3875 | kVA
+| 6900 | V
+98.0
+| 97.5 | 1.0
+0.9
+97.0
+0.8
+96.5
+| % | 96.0
+P.F.
+95.5
+95.0
+94.5
+| 0.2 | 0.3 | 0.4 | 0.5 | 0.6 | 0.7 | 0.8 | 0.9 | 1.0 | 1.1
+| 3875 | kVA
+4
+| FRAME HV 804 X WDG 61 | 50Hz
+FULL WAVE RECTIFIED AVR
+| LOCKED ROTOR MOTOR STARTING | CURVE
+| 3X0.0 | 6300V | 6600V | 6900V
+| PER CENT TRANSIENT VOLTAGE DIP | 25.0
+20.0
+15.0
+10.0
+5.0
+0.0
+| 0 | 1000 | 2000 | 3000 | 4000 | 5000 | 6000 | 7000 | 8000
+| LOCKED ROTOR | kVA
+| FRAME HV 804 X WDG 61 | 50Hz
+| Three Phase Short Circuit Decrement | Curve
+No- Load Excitation at Rated Speed
+Based on series star (wye) connection
+| x | 10000 | NOTE 1
+THE FOLLOWING MULTIPLICATION FACTORS SHOULD BE USED TO ADJUST THE VALUES
+| SYMMETRIC | FROM CURVES BETWEEN THE 0.001 SECONDS AND THE MINIMUM CURRENT POINT IN
+RESPECT OF NOMINAL OPERATING VOLTAGE
+| ASYMMETRICAL | VOLTAGE
+FACTOR
+| 6300V | X 1.00
+| 6600V | X 1.05
+| CURRENT (Amps) | THE SUSTAINED CURRENT VALUE IS CONSTANT IRRESPECTIVE OF VOLTAGE LEVEL
+| 1000 | NOTE 2
+THE FOLLOWING MULTIPLICATION FACTORS SHOULD BE USED TO CONVERT THE
+VALUES CALCULATED IN ACCORDANCE WITH NOTE 1 TO THOSE APPLICABLE
+TO THE VARIOUS TYPES OF SHORT CIRCUIT
+| 3 PHASE | 2 PHASE L-L | 1
+PHASE L-N
+| INSTANTANEOUS | X 1.0 | X 0.87 | X 1.30
+| MINIMUM | X 1.0 | X 1.80 | X 3.20
+| SUSTAINED | X 1.0 | X 1.50 | X 2.50
+| MAX SUSTAINED DURATION | 10 SEC | 5 SEC | 2 SEC
+ALL OTHER TIMES ARE UNCHANGED
+100
+| 0.001 | 0.01 | 0.1 | 1 | 10
+TIME (secs)
+| SUSTAINED SHORT CIRCUIT = | 1186 Amps
+5
+FRAME HV 804 X
+| WINDING 61 | 0.8 Power Factor
+RATINGS
+| Class - Temp Rise | Cont. | F - 105/40°C
+| Cont. | H - 125/40°C
+| Class F | Standby
+| - | 125/40°C
+| Class F | Standby
+| - | 138/27°C
+| 50Hz | Star (V) | 6300 | 6600 | 6900 | 6300 | 6600 | 6900 | 6300 | 6600 | 6900 | 6300 | 6600 | 6900
+| kVA | 3699 | 3875 | 3875
+| N/A | N/A | N/A | 3952 | 4140 | 4140 | 4105 | 4300 | 4300
+| kW | 2959 | 3100 | 3100
+| N/A | N/A | N/A | 3162 | 3312 | 3312 | 3284 | 3440 | 3440
+| Efficiency (%) | 96.7 | 96.8 | 96.8
+| N/A | N/A | N/A | 96.7 | 96.7 | 96.8 | 96.6 | 96.7 | 96.8
+| kW Input | 3059 | 3203 | 3201
+| N/A | N/A | N/A | 3271 | 3424 | 3423 | 3398 | 3558 | 3555
+| 60Hz | Star (V)
+| N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A
+| kVA | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A
+| kW | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A
+| Efficiency (%) | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A
+| kW Input | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A
+| TYPICAL DIMENSIONS | - Further
+| arrangements | available
+| - | please
+| refer | to factory
+| © 2020 | TD_HV804X.61.GB_07.04_20_GB

@@ -1,0 +1,259 @@
+HCI634G - Winding 13
+Technical Data Sheet
+APPROVED DOCUMENT
+          HCI634G
+
+SPECIFICATIONS & OPTIONS
+
+STANDARDS                                                APPROVED DOCUMENT  SHAFT & KEYS
+
+Stamford industrial generators meet the requirements                        All generator rotors are dynamically balanced to better
+of BS EN 60034 and the relevant section of other                            than BS6861:Part 1 Grade 2.5 for minimum vibration in
+international standards such as BS5000, VDE 0530,                           operation. Two bearing generators are balanced with a
+NEMA MG1-32, IEC34, CSA C22.2-100, AS1359.                                  half key.
+Other standards and certifications can be considered
+on request.                                                                 INSULATION/IMPREGNATION
+
+VOLTAGE REGULATORS                                                          The insulation system is class 'H'.
+                                                                            All wound components are impregnated with materials
+MX321 AVR - STANDARD                                                        and processes designed specifically to provide the high
+                                                                            build required for static windings and the high
+This sophisticated Automatic Voltage Regulator (AVR)                        mechanical strength required for rotating components.
+is incorporated into the Stamford Permanent Magnet
+Generator (PMG) system and is fitted as standard to                         QUALITY ASSURANCE
+generators of this type.
+The PMG provides power via the AVR to the main                              Generators are manufactured using production
+exciter, giving a source of constant excitation power                       procedures having a quality assurance level to
+independent of generator output. The main exciter                           BS EN ISO 9001.
+output is then fed to the main rotor, through a full wave
+bridge, protected by a surge suppressor. The AVR has                        The stated voltage regulation may not be maintained in
+in-built protection against sustained over-excitation,                      the presence of certain radio transmitted signals.
+caused by internal or external faults. This de-excites                      Any change in performance will fall within the limits of
+the machine after a minimum of 5 seconds.                                   Criteria 'B' of EN 61000-6-2:2001.
+Over voltage protection is built-in and short circuit                       At no time will the steady-state voltage regulation
+current level adjustments is an optional facility.                          exceed 2%.
+
+WINDINGS & ELECTRICAL PERFORMANCE                                           DE RATES
+
+All generator stators are wound to 2/3 pitch. This                          All values tabulated on page 6 are subject to the
+eliminates triplen (3rd, 9th, 15th …) harmonics on the                      following reductions
+voltage waveform and is found to be the optimum
+design for trouble-free supply of non-linear loads. The                     5% when air inlet filters are fitted.
+2/3 pitch design avoids excessive neutral currents                          10% when IP44 filters are fitted.
+sometimes seen with higher winding pitches, when in                         3% for every 500 metres by which the operating
+parallel with the mains. A fully connected damper                           altitude exceeds 1000 metres above mean sea level.
+winding reduces oscillations during paralleling. This                       3% for every 5 C by which the operational ambient
+winding, with the 2/3 pitch and carefully selected pole                     temperature exceeds 40 C.
+and tooth designs, ensures very low waveform
+distortion.                                                                  Note: Requirement for operating in an ambient
+                                                                            exceeding 60 C must be referred to the factory.
+TERMINALS & TERMINAL BOX
+                                                                            NB Continuous development of our products entitles
+Standard generators feature a main stator with 6 ends                       us to change specification details without notice,
+brought out to the terminals, which are mounted on the                      therefore they must not be regarded as binding.
+frame at the non-drive end of the generator. A sheet
+steel terminal box contains the AVR and provides                            Front cover drawing typical of product range.
+ample space for the customers' wiring and gland
+arrangements. It has removable panels for easy
+access.
+
+                                                           2
+CONTROL SYSTEM                             HCI634G
+A.V.R.
+VOLTAGE REGULATION                             WINDING 13
+SUSTAINED SHORT CIRCUIT
+                         SEPARATELY EXCITED BY P.M.G.
+                           MX321
+                           ± 0.5 % With 4% ENGINE GOVERNING
+
+                         REFER TO SHORT CIRCUIT DECREMENT CURVES (page 5)
+
+INSULATION SYSTEM                                                         CLASS H
+PROTECTION
+RATED POWER FACTOR                                                        IP23
+STATOR WINDING
+WINDING PITCH                                                             0.8
+WINDING LEADS
+MAIN STATOR RESISTANCE                                                    DOUBLE LAYER LAP
+MAIN ROTOR RESISTANCE
+EXCITER STATOR RESISTANCE                                                 TWO THIRDS
+EXCITER ROTOR RESISTANCE
+R.F.I. SUPPRESSION                                                        6
+WAVEFORM DISTORTION
+MAXIMUM OVERSPEED                          0.002 Ohms PER PHASE AT 22°C STAR CONNECTED
+BEARING DRIVE END
+BEARING NON-DRIVE END                                                     1.75 Ohms at 22°C
+
+WEIGHT COMP. GENERATOR                                 APPROVED DOCUMENT  17 Ohms at 22°C
+WEIGHT WOUND STATOR
+WEIGHT WOUND ROTOR                                                        0.079 Ohms PER PHASE AT 22°C
+WR² INERTIA
+SHIPPING WEIGHTS in a crate          BS EN 61000-6-2 & BS EN 61000-6-4,VDE 0875G, VDE 0875N. refer to factory for others
+PACKING CRATE SIZE
+TELEPHONE INTERFERENCE               NO LOAD < 1.5% NON-DISTORTING BALANCED LINEAR LOAD < 5.0%
+COOLING AIR
+VOLTAGE STAR                                                              2250 Rev/Min
+VOLTAGE DELTA
+kVA BASE RATING FOR                                                       BALL. 6224 (ISO)
+REACTANCE VALUES
+Xd DIR. AXIS SYNCHRONOUS                                                  BALL. 6317 (ISO)
+X'd DIR. AXIS TRANSIENT
+X''d DIR. AXIS SUBTRANSIENT                1 BEARING                                                    2 BEARING
+Xq QUAD. AXIS REACTANCE
+X''q QUAD. AXIS SUBTRANSIENT               1965 kg                                                      1989 kg
+XL LEAKAGE REACTANCE
+X2 NEGATIVE SEQUENCE                       934 kg                                                       934 kg
+X0 ZERO SEQUENCE
+                                               814 kg                                                       766 kg
+           REACTANCES ARE SATURATED        18.3482 kgm2                                                 17.8009 kgm2
+T'd TRANSIENT TIME CONST.
+T''d SUB-TRANSTIME CONST.                     2023 kg                                                       2029 kg
+T'do O.C. FIELD TIME CONST.
+Ta ARMATURE TIME CONST.              183 x 92 x 140(cm)                                                 183 x 92 x 140(cm)
+SHORT CIRCUIT RATIO
+                                           THF<2%                                                       TIF<50
+
+                                                                          1.961 m³/sec 4156 cfm
+
+                                     380                                  400                                         416
+
+                                     220                                  230                                         240
+
+                                     875                                  875                                         875
+
+                                     2.40                                 2.16                                        2.00
+
+                                     0.19                                 0.17                                        0.16
+
+                                     0.14                                 0.13                                        0.12
+
+                                     1.43                                 1.29                                        1.19
+
+                                     0.17                                 0.15                                        0.14
+
+                                     0.08                                 0.07                                        0.07
+
+                                     0.17                                 0.15                                        0.14
+
+                                     0.02                                 0.02                                        0.02
+
+                                           VALUES ARE PER UNIT AT RATING AND VOLTAGE INDICATED
+                                                                           0.185s
+                                                                           0.025s
+                                                                            2.35s
+                                                                            0.04s
+                                                                            1/Xd
+
+                                                       3
+               HCI634G          APPROVED DOCUMENT
+
+                  Winding 13
+THREE PHASE EFFICIENCY CURVES
+
+                               4
+                                                                       HCI634G
+
+                                                                              Winding 13
+                                                             Locked Rotor Motor Starting Curve
+
+                                                                                                                                                                                         380V 400V 416V
+                                30
+
+                                25
+
+.
+
+                                20
+
+PER CENT TRANSIENT VOLTAGE DIP  15
+
+                                10
+
+                                5                                            APPROVED DOCUMENT
+
+                                0          500           1000          1500                     2000     2500                                                                                            3000
+                                   0
+                                                               LOCKED ROTOR kVA
+
+Three-phase Short Circuit Decrement Curve. No-load Excitation at Rated Speed
+                                 Based on star (wye) connection.
+
+ 100000
+
+                                                                                                         SYMMETRICAL
+                                                                                                         ASYMMETRICAL
+
+CURRENT (Amps)                  10000
+
+                                1000
+
+                                    0.001          0.01                         0.1                   1                                                                                                  10
+                                                                             TIME (secs)
+
+                                       Sustained Short Circuit = 4,600 Amps
+
+Note 1                                                         Note 2
+The following multiplication factors should                    The following multiplication factor should be used to convert the values
+be used to adjust the values from curve                        calculated in accordance with NOTE 1 to those applicable to the various
+between time 0.001 seconds and the                             types of short circuit :
+minimum current point in respect of nominal
+operating voltage :
+
+                                                                                                         3-phase 2-phase L-L                                                                             1-phase L-N
+                                                                                                                                                                                                             x 1.30
+                                Voltage    Factor              Instantaneous                             x 1.00                x 0.87                                                                        x 3.20
+                                  380      X 1.00                                                                                                                                                            x 2.50
+                                  400      X 1.05              Minimum                                   x 1.00                x 1.80                                                                        2 sec.
+                                  416      X 1.09
+                                                               Sustained                                 x 1.00                x 1.50
+
+                                                               Max. sustained duration                   10 sec.               5 sec.
+
+                                                                                                All other times are unchanged
+
+The sustained current value is constant                                      5
+irrespective of voltage level
+                                     HCI634G
+
+                          Winding 13 / 0.8 Power Factor
+
+                                        RATINGS
+
+ Class - Temp Rise        Cont. F - 105/40°C  Cont. H - 125/40°C       Standby - 150/40°C  Standby - 163/27°C
+                          380 400 416         380 400 416              380 400 416         380 400 416
+60Hz Star (V)             220 230 240         220 230 240              220 230 240         220 230 240
+
+               Delta (V)
+
+            kVA 813 813 813 875 875 875 913 913 913 950 950 950
+             kW 650 650 650 700 700 700 730 730 730 760 760 760
+Efficiency (%) 94.8 94.9 95.0 94.7 94.8 94.9 94.6 94.7 94.8 94.5 94.7 94.8
+      kW Input 686 685 684 739 738 738 772 771 770 804 803 802
+
+                                              DIMENSIONSAPPROVED DOCUMENT
+
+                                                                  SAE  14    18            21  24
+                                                                  AN
+                                                                       25.4  15.87         0   0
+
+                                              6
+APPROVED DOCUMENT
+
+                                Head Office Address:
+
+                      Barnack Road, Stamford
+                       Lincolnshire, PE9 2NB
+
+                            United Kingdom
+                     Tel: +44 (0) 1780 484000
+                     Fax: +44 (0) 1780 484100
+
+          www.cumminsgeneratortechnologies.com
+
+       Copyright 2010, Cummins Generator Technologies Ltd, All Rights Reserved
+Stamford and AvK are registered trade marks of Cummins Generator Technologies Ltd
+
+      Cummins and the Cummins logo are registered trade marks of Cummins Inc.
+
+                                                                                                                  HCI6G-13-TD-EN-SG-A
+

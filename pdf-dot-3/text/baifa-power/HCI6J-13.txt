@@ -1,0 +1,200 @@
+HCI634J - Winding 13
+APPROVED DOCUMENTTechnical Data Sheet
+HCI634J
+SPECIFICATIONS & OPTIONS
+| STANDARDS | SHAFT & KEYS
+| Stamford industrial generators meet the requirements | All generator rotors are dynamically balanced to better
+| of BS EN 60034 and the relevant section of other | than BS6861:Part 1 Grade 2.5 for minimum vibration in
+| international standards such as BS5000, VDE 0530, | operation. Two bearing generators are balanced with a
+| NEMA MG1-32, IEC34, CSA C22.2-100, AS1359. | half key.
+Other standards and certifications can be considered
+on request.
+INSULATION/IMPREGNATION
+| VOLTAGE REGULATORS | The insulation system is class 'H'.
+All wound components are impregnated with materials
+| MX321 AVR - STANDARD | and processes designed specifically to provide the high
+build required for static windings and the high
+| This sophisticated Automatic Voltage Regulator (AVR) | mechanical strength required for rotating components.
+is incorporated into the Stamford Permanent Magnet
+Generator (PMG) system and is fitted as standard to
+| generators of this type. | QUALITY ASSURANCE
+| The PMG provides power via the AVR to the main | APPROVED DOCUMENT
+| exciter, giving a source of constant excitation power | Generators
+| are | manufactured
+| using | production
+| independent of generator output. | The main exciter
+procedures having a quality assurance level to
+| output is then fed to the main rotor, through a full wave | BS EN ISO 9001.
+bridge, protected by a surge suppressor. The AVR has
+| in-built protection against sustained over-excitation, | The stated voltage regulation may not be maintained in
+| caused by internal or external faults. This de-excites | the presence of certain radio transmitted signals.
+| the machine after a minimum of 5 seconds. | Any change in performance will fall within the limits of
+| Over voltage protection is built-in and short circuit | Criteria 'B' of EN 61000-6-2:2001.
+| current level adjustments is an optional facility. | At no time will the steady-state voltage regulation
+exceed 2%.
+WINDINGS & ELECTRICAL PERFORMANCE
+DE RATES
+| All generator stators are wound to 2/3 pitch. | This
+| eliminates triplen (3rd, 9th, 15th …) harmonics on the | All values tabulated on page 6 are subject to the
+| voltage waveform and is found to be the optimum | following reductions
+design for trouble-free supply of non-linear loads. The
+| 2/3 pitch design avoids excessive neutral currents | 5% when air inlet filters are fitted.
+| sometimes seen with higher winding pitches, when in | 10% when IP44 filters are fitted.
+| parallel with the mains. | A fully connected damper | 3% for every 500 metres by which the operating
+| winding reduces oscillations during paralleling. | This | altitude exceeds 1000 metres above mean sea level.
+| winding, with the 2/3 pitch and carefully selected pole | 3% for every 5 C by which the operational ambient
+| and tooth designs, ensures very low waveform | temperature exceeds 40 C.
+| distortion. | Note: Requirement for operating in an ambient
+exceeding 60 C must be referred to the factory.
+TERMINALS & TERMINAL BOX
+Standard generators feature a main stator with 6 ends
+brought out to the terminals, which are mounted on the
+frame at the non-drive end of the generator. A sheet
+| steel terminal box contains the AVR and provides | NB Continuous development of our products
+entitles
+| ample space for the customers' wiring and gland | us to change specification details without
+notice,
+| arrangements. | It has removable panels for easy
+therefore they must not be regarded as binding.
+access.
+Front cover drawing typical of product range.
+2
+HCI634J
+WINDING 13
+| CONTROL SYSTEM | SEPARATELY EXCITED BY P.M.G.
+| A.V.R. | MX321
+| VOLTAGE REGULATION | ± 0.5 % | With 4% ENGINE GOVERNING
+| SUSTAINED SHORT CIRCUIT | REFER TO SHORT CIRCUIT DECREMENT
+| CURVES | (page | 5)
+| INSULATION SYSTEM | CLASS H
+| PROTECTION | IP23
+| RATED POWER FACTOR | 0.8
+| STATOR WINDING | DOUBLE LAYER LAP
+| WINDING PITCH | TWO THIRDS
+| WINDING LEADS | 6
+| MAIN STATOR RESISTANCE | 0.0015 Ohms PER PHASE AT 22°C STAR CONNECTED
+| MAIN ROTOR RESISTANCE | 2.09 Ohms at 22°C
+| EXCITER STATOR RESISTANCE | APPROVED DOCUMENT | 17 Ohms at 22°C
+| EXCITER ROTOR RESISTANCE | 0.079 Ohms PER PHASE AT 22°C
+| R.F.I. SUPPRESSION | BS | EN 61000-6-2 & BS EN 61000-6-4,VDE 0875G, VDE 0875N. refer to factory for others
+| WAVEFORM DISTORTION | NO LOAD < 1.5% NON-DISTORTING BALANCED LINEAR LOAD < 5.0%
+| MAXIMUM OVERSPEED | 2250 Rev/Min
+| BEARING DRIVE END | BALL. 6224 (ISO)
+| BEARING NON-DRIVE END | BALL. 6317 (ISO)
+| 1 BEARING | 2 BEARING
+| WEIGHT COMP. GENERATOR | 2279 kg | 2300 kg
+| WEIGHT WOUND STATOR | 1120 kg | 1120 kg
+| WEIGHT WOUND ROTOR | 962 kg | 916 kg
+| WR² INERTIA | 22.9287 kgm2 | 22.3814 kgm2
+| SHIPPING WEIGHTS in a crate | 2328 kg | 2329 kg
+| PACKING CRATE SIZE | 183 x 92 x 140(cm) | 183 x 92 x 140(cm)
+| TELEPHONE INTERFERENCE | THF<2% | TIF<50
+| COOLING AIR | 1.961 m³/sec 4156 cfm
+| VOLTAGE STAR | 380 | 400 | 416
+| VOLTAGE DELTA | 220 | 230 | 240
+| kVA BASE RATING FOR | 1250 | 1250 | 1250
+REACTANCE VALUES
+| Xd DIR. AXIS SYNCHRONOUS | 3.17 | 2.86 | 2.64
+| X'd DIR. AXIS TRANSIENT | 0.26 | 0.23 | 0.21
+| X''d DIR. AXIS SUBTRANSIENT | 0.17 | 0.15 | 0.14
+| Xq QUAD. AXIS REACTANCE | 1.86 | 1.68 | 1.55
+| X''q QUAD. AXIS SUBTRANSIENT | 0.22 | 0.20 | 0.19
+| XL LEAKAGE REACTANCE | 0.10 | 0.09 | 0.08
+| X2 NEGATIVE SEQUENCE | 0.22 | 0.20 | 0.19
+| X0 ZERO SEQUENCE | 0.03 | 0.03 | 0.03
+| REACTANCES ARE SATURATED | VALUES
+| ARE | PER
+| UNIT AT RATING | AND
+| VOLTAGE | INDICATED
+| T'd TRANSIENT TIME CONST. | 0.185s
+| T''d SUB-TRANSTIME CONST. | 0.025s
+| T'do O.C. FIELD TIME CONST. | 3.03s
+| Ta ARMATURE TIME CONST. | 0.046s
+| SHORT CIRCUIT RATIO | 1/Xd
+3
+HCI634J
+Winding 13
+| THREE | PHASE EFFICIENCY
+CURVES
+APPROVED DOCUMENT
+4
+HCI634J
+Winding 13
+| Locked | Rotor Motor Starting
+Curve
+| 30 | 380V | 400V | 416V
+25
+.
+20
+| PER CENT TRANSIENT VOLTAGE DIP | 15
+10
+| 5 | APPROVED DOCUMENT
+0
+| 0 | 500 | 1000 | 1500 | 2000 | 2500 | 3000 | 3500 | 4000
+LOCKED ROTOR kVA
+| Three-phase Short | Circuit Decrement Curve. No-load Excitation
+| at Rated | Speed
+Based on star (wye) connection.
+100000
+SYMMETRICAL
+ASYMMETRICAL
+| CURRENT (Amps) | 10000
+1000
+| 0.001 | 0.01 | 0.1 | 1 | 10
+TIME (secs)
+| Sustained Short Circuit = 5,900 | Am
+ps
+| Note 1 | Note 2
+| The following multiplication factors should | The following multiplication
+| factor should | be
+| used | to convert
+| the | values
+| be used to adjust the values from curve | calculated in accordance wi | th NOTE 1 to
+| tho | se ap
+| plicable to | the
+various
+| between time 0.001 seconds and the | types of short circuit :
+minimum current point in respect of nominal
+operating voltage :
+| 3-phase | 2-phase L-L | 1-phase L-N
+| Voltage | Factor
+| Instantaneous | x 1.00 | x 0.87 | x 1.30
+| 380 | X 1.00
+| Minimum | x 1.00 | x 1.80 | x 3.20
+| 400 | X 1.05
+| Sustained | x 1.00 | x 1.50 | x 2.50
+| 416 | X 1.09
+| Max. sustained | duration | 10 sec. | 5 sec. | 2 sec.
+| All | other
+| times | are unchanged
+| The | sustained
+| current | value
+| is | constant
+| irrespective of voltage level | 5
+HCI634J
+| Winding 13 / 0.8 Power | Factor
+RATINGS
+| Class - Temp Rise | Cont. | F - 105/40°C
+| Cont. | H - 125/40°C | Standby - 150/40°C | Standby - 163/27°C
+| 60Hz | Star (V) | 380 | 400 | 416 | 380 | 400 | 416 | 380 | 400 | 416 | 380 | 400 | 416
+| Delta (V) | 220 | 230 | 240 | 220 | 230 | 240 | 220 | 230 | 240 | 220 | 230 | 240
+| kVA | 1150 | 1150 | 1150 | 1250 | 1250 | 1250 | 1300 | 1300 | 1300 | 1350 | 1350 | 1350
+| kW | 920 | 920 | 920 | 1000 | 1000 | 1000 | 1040 | 1040 | 1040 | 1080 | 1080 | 1080
+| Efficiency (%) | 95.3 | 95.5 | 95.6 | 95.1 | 95.3 | 95.4 | 95.0 | 95.2 | 95.3 | 94.9 | 95.1 | 95.2
+| kW Input | 965 | 964 | 963 | 1051 | 1049 | 1048 | 1095 | 1092 | 1091 | 1138 | 1136 | 1134
+DIMENSIONSAPPROVED DOCUMENT
+| SAE | 14 | 18 | 21 | 24
+| AN | 25.4 | 15.87 | 0 | 0
+6
+APPROVED DOCUMENT
+Head Office Address:
+Barnack Road, Stamford
+Lincolnshire, PE9 2NB
+United Kingdom
+Tel: +44 (0) 1780 484000
+Fax: +44 (0) 1780 484100
+www.cumminsgeneratortechnologies.com
+Copyright 2010, Cummins Generator Technologies Ltd, All Rights Reserved
+| Stamford and AvK are registered trade marks of Cummins Generator Technologies | Ltd
+Cummins and the Cummins logo are registered trade marks of Cummins Inc.
+HCI6J-13-TD-EN-SG-A

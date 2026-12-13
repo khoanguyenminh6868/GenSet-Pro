@@ -1,0 +1,424 @@
+                 S4L1S-C4 Wdg.311 - Technical Data Sheet
+
+Standards
+STAMFORD industrial alternators meet the requirements of the relevant parts of the IEC 60034 and the relevant
+sections of other international standards such as BS5000-3, ISO 8528-3, VDE 0530, NEMA MG1-32, CSA C22.2-
+100 and AS 60034. Other standards and certifications can be considered on request.
+
+Quality Assurance
+Alternators are manufactured using production procedures having a quality assurance level to BS EN ISO 9001.
+
+        Excitation and Voltage Regulators
+
+        Excitation System
+
+        AVR Type           AS440  MX341      MX321      MX322
+                                             ± 0.5%     ± 0.5%
+        Voltage Regulation ± 1%   ± 1%       PMG        PMG     with 4% Engine Governing
+
+        AVR Power          Self-Excited PMG
+
+        No Load Excitation Voltage (V)       12 - 9
+        No Load Excitation Current (A)       0.7 - 0.5
+        Full Load Excitation Voltage (V)     43-40
+        Full Load Excitation Current (A)     2.4-2.2
+        Exciter Time Constant (seconds)      0.105
+
+Page 1                                    S4L1S-C4_A057E448 Rev.C_20.08.2020
+                                     S4L1S-C4 Wdg.311
+
+Electrical Data                                        Class H
+                                                 Double Layer Lap
+Insulation System
+Stator Winding                                       Two Thirds
+Winding Pitch                                              12
+Winding Leads                                             311
+Winding Number                                              4
+Number of Poles                                          IP23
+IP Rating
+RFI Suppression                      BS EN 61000-6-2 & BS EN 61000-6-4,VDE 0875G, VDE 0875N.
+                                                               Refer to factory for others
+Waveform Distortion
+Short Circuit Ratio                  NO LOAD < 1.5% NON-DISTORTING BALANCED LINEAR LOAD < 5.0%
+Steady State X/R Ratio
+                                                           1/Xd
+Telephone Interference
+Cooling Air                                                11.86
+Voltage Star
+Voltage Parallel Star                50 Hz                               60 Hz
+Voltage Series Delta
+kVA Base Rating (Class H) for        THF<2%                              TIF<50
+Reactance Values
+                                     0.8 m³/sec                    0.99 m³/sec
+
+                               380   400    415  440         416   440           460            480
+
+                               190   200    208  220         208   220           230            240
+
+                               220   230    240  254         240   254           266            277
+
+                               250   250    250  250         288   300           315            315
+
+Saturated Values in Per Unit at Base Ratings and Voltages
+
+Xd Dir. Axis Synchronous       3.15  2.84  2.64  2.35        3.77  3.51  3.38                   3.10
+
+X'd Dir. Axis Transient        0.20  0.18  0.17  0.15        0.24  0.23  0.22                   0.20
+
+X''d Dir. Axis Subtransient    0.14  0.13  0.12  0.11        0.16  0.15  0.14                   0.13
+
+Xq Quad. Axis Reactance        2.70  2.44  2.27  2.02        3.25  3.03  2.91                   2.67
+
+X''q Quad. Axis Subtransient   0.40  0.36  0.33  0.30        0.44  0.41  0.39                   0.36
+
+XL Stator Leakage Reactance    0.10  0.09  0.08  0.07        0.10  0.09  0.09                   0.08
+
+X2 Negative Sequence Reactance 0.28 0.25 0.23 0.21 0.30 0.28 0.27 0.25
+
+X0 Zero Sequence Reactance     0.10  0.09  0.08  0.07        0.10  0.09  0.09                   0.08
+
+Unsaturated Values in Per Unit at Base Ratings and Voltages
+
+Xd Dir. Axis Synchronous       3.78  3.41  3.17  2.82        4.53  4.22  4.05                   3.72
+
+X'd Dir. Axis Transient        0.23  0.21  0.19  0.17        0.28  0.26  0.25                   0.23
+
+X''d Dir. Axis Subtransient    0.17  0.15  0.14  0.13        0.19  0.17  0.17                   0.15
+
+Xq Quad. Axis Reactance        2.78  2.51  2.33  2.08        3.35  3.12  2.99                   2.75
+
+X''q Quad. Axis Subtransient   0.48  0.43  0.40  0.36        0.53  0.49  0.47                   0.43
+
+XL Stator Leakage Reactance    0.11  0.10  0.09  0.08        0.11  0.10  0.10                   0.09
+
+Xlr Rotor Leakage Reactance    0.13  0.12  0.11  0.10        0.15  0.14  0.14                   0.13
+
+X2 Negative Sequence Reactance 0.33  0.30  0.28  0.25        0.37  0.34  0.33                   0.30
+
+X0 Zero Sequence Reactance     0.12  0.11  0.10  0.09        0.11  0.11  0.10                   0.09
+
+Page 2                               S4L1S-C4_A057E448 Rev.C_20.08.2020
+                                       S4L1S-C4 Wdg.311
+
+ Time Constants (Seconds)                                      0.08
+                                                              0.019
+ T’d TRANSIENT TIME CONST.
+ T’’d SUB-TRANSTIME CONST.                                      1.7
+ T’do O.C. FIELD TIME CONST.                                  0.018
+ Ta ARMATURE TIME CONST.                                     0.0304
+ T’’q SUB-TRANSTIME CONST.
+                                                             0.0166
+ Resistances in Ohms (Ω) at 220C                               0.92
+                                                                18
+ Stator Winding Resistance (Ra), per                          0.068
+phase for series connected
+                                                                1.9
+ Rotor Winding Resistance (Rf)                              0.02075
+ Exciter Stator Winding Resistance                          0.023904
+ Exciter Rotor Winding Resistance per                       0.02075
+ phase
+ PMG Phase Resistance (Rpmg) per       400V                                           480V
+ phase
+ Positive Sequence Resistance (R1)
+ Negative Sequence Resistance (R2)
+ Zero Sequence Resistance (R0)
+
+ Saturation Factors
+
+SG1.0                                  0.29                                           0.29
+
+SG1.2                                  1.13                                           1.13
+
+Mechanical Data
+
+Shaft and Keys                         All alternator rotors are dynamically balanced to better than BS6861: Part 1 Grade 2.5 for
+                                         minimum vibration in operation. Two bearing generators are balanced with a half key.
+
+                                       1 Bearing                                      2 Bearings
+
+SAE Adaptor                            SAE 0, 0.5, 1, 2, 3                            SAE 0, 0.5, 1, 2
+Moment of Inertia                         3.5531 kgm2                                  3.3543 kgm2
+Weight Wound Stator
+Weight Wound Rotor                     370 kg                                         370 kg
+Weight Complete Alternator
+Shipping weight in a Crate             324 kg                                         301 kg
+Packing Crate Size
+Maximum Over Speed                     850 kg                                         885 kg
+Bearing Drive End
+Bearing Non-Drive End                  920 kg                                         945 kg
+
+                                       155 x 87 x 107 (cm)                 155 x 87 x 107 (cm)
+
+                                                            2250 RPM for two minutes
+
+                                       N/A                                            Ball 6317
+
+                                       Ball 6314                                      Ball 6314
+
+Page 3                                 S4L1S-C4_A057E448 Rev.C_20.08.2020
+                             S4L1S-C4 Wdg.311
+
+                             THREE PHASE EFFICIENCY CURVES
+
+                       50Hz                                 60Hz
+
+insert curves of 50Hz        insert curves of 60Hz
+
+Page 4                       S4L1S-C4_A057E448 Rev.C_20.08.2020
+                                                                 S4L1S-C4 Wdg.311
+
+                                               Locked Rotor Motor Starting Curves - Separately Excited
+
+                                    50Hz
+
+ins3e5rt curve                                                                                                 380V 400V 415V       440V
+
+                                30
+
+PER CENT TRANSIENT VOLTAGE DIP  25
+
+                                20
+
+                                15
+
+                                10
+
+                                5
+
+                                0         100          200  300  400          500  600                    700   800         900     1000
+                                    0
+
+                                                                            LOCKED ROTOR kVA
+
+     60Hz                                                                          380V                   416V       440V       460V 480V
+
+ins3e5rt curve
+
+                                30
+
+PER CENT TRANSIENT VOLTAGE DIP  25
+
+                                20
+
+                                15
+
+                                10
+
+                                5
+
+                                0         100          200  300  400          500  600                    700   800            900  1000
+                                     0
+
+                                                                       LOCKED ROTOR kVA
+
+                                        Transient Voltage Dip Scaling Factor  Transient Voltage Rise Scaling Factor
+
+                                          Lagging PF        Scaling Factor         Lagging PF                   Scaling Factor
+
+                                               <= 0.4            1.00              <= 0.4                       1.25
+
+                                               0.5               0.95              0.5                          1.20
+
+                                               0.6               0.90              0.6                          1.15
+
+                                               0.7               0.86              0.7                          1.10
+
+                                               0.8               0.83              > 0.7                        1.00
+
+                                               0.9               0.75
+
+                                               0.95              0.70
+
+                                               1                 0.65
+
+                                        Note: To determine % Transient Voltage Dip or Voltage Rise at various PF, multiply
+
+                                        the % Voltage Dip from the curve directly by the Scaling Factor.
+
+Page 5                                                           S4L1S-C4_A057E448 Rev.C_20.08.2020
+                                                                    S4L1S-C4 Wdg.311
+
+                                                Locked Rotor Motor Starting Curves - Self Excited
+
+     50Hz                                                                                 380V            400V 415V              440V
+
+in3se5rt curve
+
+                                30
+
+PER CENT TRANSIENT VOLTAGE DIP  25
+
+                                20
+
+                                15
+
+                                10
+
+                                5
+
+                                0       100          200       300        400        500         600            700         800        900
+                                    0
+
+                                                                          LOCKED ROTOR kVA
+
+     60Hz                                                                      380V       416V            440V       460V   480V
+
+ins3e5rt curve
+
+        30
+
+PER CENT TRANSIENT VOLTAGE DIP  25
+
+                                20
+
+                                15
+
+                                10
+
+                                5
+
+                                0       100          200  300       400        500        600             700        800    900        1000
+                                     0
+
+                                                                          LOCKED ROTOR kVA
+
+                                        Transient Voltage Dip Scaling Factor   Transient Voltage Rise Scaling Factor
+
+                                        Lagging PF        Scaling Factor             Lagging PF                 Scaling Factor
+
+                                             <= 0.4                 1.00             <= 0.4                          1.25
+
+                                             0.5                    0.95                  0.5                        1.20
+
+                                             0.6                    0.90                  0.6                        1.15
+
+                                             0.7                    0.86                  0.7                        1.10
+
+                                             0.8                    0.83                  > 0.7                      1.00
+
+                                             0.9                    0.75
+
+                                             0.95                   0.70
+
+                                             1                      0.65
+
+                                        Note: To determine % Transient Voltage Dip or Voltage Rise at various PF, multiply
+
+                                        the % Voltage Dip from the curve directly by the Scaling Factor.
+
+Page 6                                                              S4L1S-C4_A057E448 Rev.C_20.08.2020
+                                        S4L1S-C4 Wdg.311
+                          Three-phase Short Circuit Decrement Curve
+
+       50Hz
+
+insert curve
+
+                          Sustained Short Circuit = 1100 Amps
+
+       60Hz
+
+insert curve
+
+                          Sustained Short Circuit = 1200 Amps
+
+Note 1                                                           Note 2
+The following multiplication factors should be used to           The following multiplication factor should be used to convert
+adjust the values from curve between time 0.001                  the values calculated in accordance with NOTE 1 to those
+seconds and the minimum current point in respect of              applicable to the various types of short circuit :
+nominal operating voltage :
+
+50Hz             60Hz                                                           3-phase 2-phase L-L 1-phase L-N
+
+Voltage  Factor  Voltage  Factor                                 Instantaneous  x 1.00               x 0.87    x 1.30
+                                                                 Minimum        x 1.00               x 1.80    x 3.20
+380V     X 1.00  416V     X 1.00
+
+400V     X 1.05  440V     X 1.06                                 Sustained      x 1.00               x 1.50    x 2.50
+
+415V     X 1.09  460V     X 1.10                                 Max. sustained duration 10 sec. 5 sec.        2 sec.
+
+440V     X 1.16  480V     X 1.15                                                All other times are unchanged
+
+The sustained current value is constant irrespective of voltage  Note 3
+                                                                 Curves are drawn for Star connected machines under no-load
+level                                                            excitation at rated speeds. For other connection the following
+                                                                 multipliers should be applied to current values as shown :
+If MX322 or digital AVR is used, the sustained short circuit     Parallel Star = Curve current value X 2
+current value is to be multiplied by a factor of 1.1.            Series Delta = Curve current value X 1.732
+
+Page 7                                                           S4L1S-C4_A057E448 Rev.C_20.08.2020
+                               S4L1S-C4 Wdg.311
+                   Typical Alternator Operating Charts
+
+        400V/50Hz
+
+        480V/60Hz
+
+Page 8             S4L1S-C4_A057E448 Rev.C_20.08.2020
+                                          S4L1S-C4 Wdg.311
+                                RATINGS AT 0.8 POWER FACTOR
+
+50      Class - Temp Rise           Standby - 163/27°C     Standby - 150/40°C       Cont. H - 125/40°C      Cont. F - 105/40°C
+             Series Star (V)    380 400 415 440         380 400 415 440        380 400 415 440          380 400 415 440
+Hz                              190 200 208 220         190 200 208 220        190 200 208 220          190 200 208 220
+           Parallel Star (V)    220 230 240 254         220 230 240 254        220 230 240 254          220 230 240 254
+           Series Delta (V)     275 275 275 275         270 270 270 270        250 250 250 250          230 230 230 230
+                                220 220 220 220         216 216 216 216        200 200 200 200          184 184 184 184
+                           kVA  91.3 90.7 90.9 92.1     91.4 91.8 92.0 92.2    91.0 92.2 92.3 92.5      91.5 92.5 92.7 92.8
+                                241 243 242 239         236 235 235 234        220 217 217 216          201 199 199 198
+        kW
+
+        Efficiency (%)
+
+        kW Input
+
+60       Series Star (V) 416 440 460 480 416 440 460 480 416 440 460 480 416 440 460 480
+        Parallel Star (V) 208 220 230 240 208 220 230 240 208 220 230 240 208 220 230 240
+Hz      Series Delta (V) 240 254 266 277 240 254 266 277 240 254 266 277 240 254 266 277
+
+                       kVA 310 330 345 345 300 320 335 335 288 300 315 315 260 275 290 290
+
+                        kW 248 264 276 276 240 256 268 268 230 240 252 252 208 220 232 232
+          Efficiency (%) 90.8 90.8 90.8 91.1 91.0 91.9 91.5 91.8 92.2 91.3 91.3 91.6 91.6 91.7 91.7 91.9
+
+                 kW Input 273 291 304 303 264 279 293 292 250 263 276 275 227 240 253 252
+
+De-Rates
+All values tabulated above are subject to the following reductions:
+
+     - 5% when air inlet filters are fitted
+     - 3% for every 500 meters by which the operating altitude exceeds 1000 meters above mean sea level
+     - 3% for every 5°C by which the operational ambient temperature exceeds 40°C
+     - For any other operating conditions impacting the cooling circuit please refer to applications
+
+Note: Requirement for operating in an ambient exceeding 60°C and altitude exceeding 4000 meters must be
+referred to applications.
+
+Dimensional and Torsional Drawing
+For dimensional and torsional information please refer to the alternator General Arrangement and rotor drawings
+available on our website (http://stamford-avk.com/)
+
+Note: Continuous development of our products means that the information contained in our data sheets can
+change without notice, and specifications should always be confirmed with Cummins Generator Technologies prior
+to purchase.
+
+Page 9                                                  S4L1S-C4_A057E448 Rev.C_20.08.2020
+Follow us @stamfordavk
+
+Cummins Generator Technologies
+
+View our videos at youtube.com/stamfordavk
+
+stamford-avk.com
+For Applications Support:
+applications@cummins.com
+For Customer Service:
+emea.service@cummins.com
+For General Enquiries:
+stamford-avk@cummins.com
+
+Copyright 2020. Cummins Generator Technologies Ltd. All rights reserved.
+Cummins and the Cummins logo are registered trade marks of Cummins Inc.
+STAMFORD is a registered trade mark of Cummins Generator Technologies Ltd.
+
