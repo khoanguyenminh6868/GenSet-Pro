@@ -407,8 +407,16 @@ test("a main controller from its maker's datasheet (src.kind maker): no source p
   const { problems, result } = run(r), c = result.configs[0];
   assert.deepEqual(problems, []);
   assert.equal(c.controller.fromMaker, true);
-  // NCC "b" of this engine lists DSE7320, the same controller without its generation (IB2600603983 11:44Z).
-  assert.equal(c.controller.label, "Theo tài liệu hãng; NCC b chào DSE7320 (hồ sơ không ghi đời MKII, cần hỏi)");
+  // NCC "b" of this engine lists DSE7320, the same controller without its generation (IB2600603983 11:44Z). ten-bdk-dung-may
+  // (Khoa 13/12/2026; before: "Theo tài liệu hãng; NCC b chào DSE7320 …"): b's line is on its controller page [3001], not on
+  // the row / page of this machine → no offer, "NCC b có dùng DSE7320, chưa rõ cho máy này, cần hỏi".
+  assert.equal(c.controller.label, "Bộ điều khiển chọn theo tài liệu hãng, NCC chưa chào");
+  assert.equal(c.controller.offeredMain, undefined);
+  assert.equal(c.controller.usedBy.label, "NCC b có dùng DSE7320, chưa rõ cho máy này, cần hỏi");
+  // The table of b's row says it for the whole range ("Controller DSE7320" in its header): b offers it for this machine.
+  const sups3 = [...sups, dse].map((s) => (s.id === "b" ? { ...s, specTables: [{ ...s.specTables[0], header: ["| Model | Prime kVA | Prime kW | Engine | Alternator | Controller DSE7320 |"] }] } : s));
+  const r3 = check(JSON.parse(JSON.stringify(r)), { hsmtText: hsmt, suppliers: sups3, readWeb: () => null, origin: "all" }).result.configs[0];
+  assert.equal(r3.controller.label, "Theo tài liệu hãng; NCC b chào DSE7320 (hồ sơ không ghi đời MKII, cần hỏi)");
   assert.equal(c.checks.find((x) => /AMF/.test(x.item)).status, "met", JSON.stringify(c.checks.map((x) => [x.item, x.status])));
   const o = c.checks.find((x) => x.item === "Xuất xứ bộ điều khiển");
   assert.equal(o.status, "confirm");

@@ -1,7 +1,7 @@
 // Màn "Thông số" của BỘ ĐIỀU KHIỂN theo bản chuẩn (man-thong-so-bdk, Khoa chốt 02/12/2026; web/spec-std.js `ctlOf`, `GROUPS.ctl`).
 // Bộ điều khiển không có số cũ (e.specs rỗng): mục là TÍNH NĂNG MỚI. Model không có trường nào thì không có mục; trường nguồn
 // không ghi thì không có dòng, bool thiếu KHÔNG hiện "Không".
-import { test, expect } from "./fixtures.mjs";
+import { test, expect, openFilter } from "./fixtures.mjs";
 
 const it = (value, suppliers = 1, extra = {}) => ({ value, suppliers, origin: "ctl-sheet", ...extra });
 // 28 trường ba nhóm đầu + 13 trường nhóm "Bảo vệ, hiển thị" (Khoa 03/12/2026), đúng thứ tự CTL_FIELDS.
@@ -93,6 +93,7 @@ for (const [name, vp] of [["desktop 1280", { width: 1280, height: 900 }], ["mobi
       await page.goto("/#bo-dieu-khien");
       await ready(page);
       await expect(page.locator("#catSpec option", { hasText: "Có thông số bộ điều khiển (2)" })).toHaveCount(1);
+      await openFilter(page);
       await page.locator("#catSpec").selectOption("ctlSpecs");
       await expect(page.locator("#catBody [data-catitem]")).toHaveCount(2);
       expect((await page.locator("#catBody [data-catitem]").evaluateAll((es) => es.map((e) => e.dataset.catitem))).sort()).toEqual(["DSE7320", "DSE7420"]);
