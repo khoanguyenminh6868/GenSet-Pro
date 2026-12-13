@@ -4710,30 +4710,140 @@ const gsEngText = (r) => (r.engines.length ? r.engines.map((m) => `${m.make ? `$
 const gsSupName = (sid) => supName(state.supplier?.[sid]) || sid;
 const gsStd = new Map(); // id → Promise (đang tải) | { st: "ok" | "none" | "error", … }
 let gsStamp = null;
+// Dấu phiên bản + băm mã đọc: MỘT lần mỗi trang (lỗi thì lần sau hỏi lại).
+const gsStampOf = () => (gsStamp ||= Promise.all([window.genbidSpecStdMeta ? window.genbidSpecStdMeta(false) : null, window.genbidReaderHashes ? window.genbidReaderHashes(window.GenbidSpecStd.WEB_READERS) : null]));
+// Vẽ lại chi tiết đang mở (giữ chỗ cuộn) khi một phần của nó tải xong.
+// Doc bộ phận dùng chung giữa các tổ máy: vẽ lại bất kỳ chi tiết nào đang mở (id chỉ để đọc mã).
+const gsRedraw = (id) => { if ($("#catBody") && catView.kind === "genset" && catView.open && id) { const sc = $("#catBody .mscroll"), top = sc ? sc.scrollTop : 0; renderCatalog(); const sc2 = $("#catBody .mscroll"); if (sc2) sc2.scrollTop = top; } };
+
+// ---------- Bản chuẩn của tab Tổ máy giữ trên máy (to-may-hien-ngay, điều phối 13/12/2026) ----------
+// Khoa: "mỗi lần vào từng tổ máy thì phải tải lại data mất vài giây". IndexedDB "genbid-specstd" (xoá cùng các kho khác khi
+// đăng xuất / không còn quyền: shim.js local.wipe): store "doc" = id spec_std → { hash, doc } (doc tổ máy của một NCC: mọi model,
+// cắt như ?part=genset&key=; doc động cơ / đầu phát / BĐK như ?part=&key=), store "meta" "sync" = { at, cur }: `at` = dấu
+// phiên bản (meta.at) mà kho đã có ĐỦ doc của nó, `cur` = con trỏ ?sync của từng loại (lần sau chỉ tải doc đổi sau con trỏ).
+// Kho chỉ dùng khi `at` = dấu đang đọc (gsCache.at): doc trong kho đúng là doc của dấu đó nên mọi phép kiểm giữ nguyên (gsStdCheck /
+// gsPartCheck: NCC vừa sửa trên web, khác mã đọc, đang đăng). Chưa đủ (lần đầu, đang đồng bộ, đồng bộ lỗi, dấu mới) → tải từng
+// model như trước (song song).
+const gsStore = (() => {
+  let open = null;
+  const db = () => (open ||= new Promise((res) => {
+    try {
+      const r = indexedDB.open("genbid-specstd", 1);
+      r.onupgradeneeded = () => { r.result.createObjectStore("doc"); r.result.createObjectStore("meta"); };
+      r.onsuccess = () => { const d = r.result; d.onversionchange = () => { d.close(); open = null; gsCache = { at: null }; }; res(d); };
+      r.onerror = r.onblocked = () => res(null);
+    } catch { res(null); }
+  }));
+  // → kết quả (null khi không có), undefined khi kho hỏng / không mở được.
+  const tx = (store, mode, f) => db().then((d) => (d ? new Promise((res) => {
+    try {
+      const t = d.transaction(store, mode), q = f(t.objectStore(store));
+      let out = null;
+      if (q) q.onsuccess = () => { out = q.result ?? null; };
+      t.oncomplete = () => res(out);
+      t.onerror = t.onabort = () => res(undefined);
+    } catch { res(undefined); }
+  }) : undefined));
+  return {
+    get: (id) => tx("doc", "readonly", (s) => s.get(id)),
+    put: (rows) => tx("doc", "readwrite", (s) => { for (const r of rows) if (r.doc && r.hash !== "gone") s.put({ hash: r.hash, doc: r.doc }, r.id); else s.delete(r.id); }),
+    state: () => tx("meta", "readonly", (s) => s.get("sync")),
+    setState: (v) => tx("meta", "readwrite", (s) => s.put(v, "sync")),
+    drop: () => { gsCache = { at: null }; open = null; try { indexedDB.deleteDatabase("genbid-specstd"); } catch {} },
+  };
+})();
+let gsCache = { at: null }, gsSyncRun = null;
+// Đồng bộ nền khi vào tab (một lượt mỗi trang): không chặn danh sách. Kho chỉ được coi là đủ khi dấu "done" trước khi đồng bộ và
+// đọc lại phần đầu sau khi xong vẫn là đúng dấu đó (không có lượt đăng nào chen giữa); không thì lần sau đi tiếp từ con trỏ.
+// localStorage "genbid:specsync" = "0": tắt đồng bộ trên máy này (egress Supabase), tab Tổ máy tải từng model như trước.
+const gsSyncOn = () => { try { return localStorage.getItem("genbid:specsync") !== "0"; } catch { return true; } };
+function gsSync() {
+  if (gsSyncRun || !window.genbidSpecStdSync || !window.GenbidSpecStd || !specStdOn() || !gsSyncOn() || typeof indexedDB === "undefined") return gsSyncRun;
+  gsSyncRun = (async () => {
+    let meta, readers;
+    try { [meta, readers] = await gsStampOf(); } catch { gsStamp = null; return; }
+    if (!meta || meta.state !== "done" || !meta.at) return;
+    const st = await gsStore.state();
+    if (st === undefined) return;
+    if (st?.at === meta.at) { gsCache = { at: meta.at, meta, readers }; return; }
+    const cur = { ...(st?.cur || {}) };
+    try {
+      if ((await gsStore.setState({ at: null, cur })) === undefined) return;
+      await Promise.all(["genset", "part"].map(async (kind) => {
+        for (;;) {
+          const p = await window.genbidSpecStdSync(kind, cur[kind] || null);
+          if (!p || !Array.isArray(p.rows)) throw { message: "sync body" };
+          if (p.rows.length && (await gsStore.put(p.rows)) === undefined) throw { message: "idb" };
+          cur[kind] = p.cursor || cur[kind] || null;
+          if ((await gsStore.setState({ at: null, cur })) === undefined) throw { message: "idb" };
+          if (!p.more || !p.rows.length) break;
+        }
+      }));
+      const head = await window.genbidSpecStdMeta(true);
+      const ok = !!head && head.at === meta.at && head.state === "done";
+      await gsStore.setState({ at: ok ? meta.at : null, cur });
+      if (ok) gsCache = { at: meta.at, meta, readers };
+    } catch (e) {
+      // Không còn quyền: bỏ hẳn kho (không để dữ liệu thành viên trên máy).
+      if (e?.status === 401 || e?.status === 403) gsStore.drop();
+    }
+  })();
+  return gsSyncRun;
+}
+// Đọc một doc của kho khi kho đủ cho dấu đang dùng: → Promise<{ hash, doc } | null> | null (không dùng kho).
+const gsMem = new Map();
+function gsCached(id) {
+  if (!gsCache.at) return null;
+  if (!gsMem.has(id)) gsMem.set(id, gsStore.get(id).then((x) => (x === undefined ? undefined : x), () => undefined));
+  return gsMem.get(id);
+}
 function gsStdOf(r) {
   const S = window.GenbidSpecStd;
   if (!S || !window.genbidSpecStdGenset || !specStdOn()) return { st: "off" };
   const m = gsStd.get(r.id);
   if (m && !(m instanceof Promise)) return m;
-  if (m) return { st: "loading" };
-  gsStd.set(r.id, (async () => {
+  if (m) return { st: "loading", quiet: m.quiet };
+  const hit = gsCached(`genset:${r.sid}`);
+  const run = (async () => {
+    // Kho trên máy đủ cho dấu đang dùng: 0 yêu cầu mạng (dấu đã đọc lúc vào tab).
+    if (hit) {
+      const x = await hit;
+      if (x !== undefined) {
+        const md = x?.doc?.models?.[r.key];
+        const doc = md ? { id: `genset:${r.sid}`, hash: x.hash, key: r.key, model: md.model ?? null, fields: md.fields || {}, via: "cache" } : null;
+        gsStd.set(r.id, { st: doc ? "ok" : "none", doc, meta: gsCache.meta, readers: gsCache.readers, moved: false });
+        return gsRedraw(r.id);
+      }
+    }
+    // Dấu và doc tải SONG SONG (trước đây nối tiếp), rồi đọc lại phần đầu của dấu (lượt đăng chen giữa → "đang đăng").
     let step = "stamp";
+    const stampP = gsStampOf().then((v) => v, (e) => { throw { e, step: "stamp" }; });
+    const docP = window.genbidSpecStdGenset(r.sid, r.key).then((v) => v, (e) => { throw { e, step: "load" }; });
     try {
-      gsStamp ||= Promise.all([window.genbidSpecStdMeta ? window.genbidSpecStdMeta(false) : null, window.genbidReaderHashes ? window.genbidReaderHashes(S.WEB_READERS) : null]);
-      const [meta, readers] = await gsStamp;
-      step = "load";
-      const doc = await window.genbidSpecStdGenset(r.sid, r.key);
-      step = "stamp";
+      const [[meta, readers], doc] = await Promise.all([stampP, docP]);
       const head = meta ? await window.genbidSpecStdMeta(true) : null;
       const moved = !!meta && Object.prototype.toString.call(meta) === "[object Object]" && (!head || head.at !== meta.at || head.state !== meta.state);
       gsStd.set(r.id, { st: doc ? "ok" : "none", doc, meta, readers, moved });
-    } catch (e) {
+    } catch (x) {
+      const e = x && x.step ? x.e : x;
+      step = x && x.step ? x.step : "stamp";
       if (step === "stamp") gsStamp = null;
       gsStd.set(r.id, { st: "error", why: e && e.timeout ? "timeout" : step, status: Number.isInteger(e?.status) ? e.status : null });
     }
-    if ($("#catBody") && catView.kind === "genset" && catView.open === r.id) { const sc = $("#catBody .mscroll"), top = sc ? sc.scrollTop : 0; renderCatalog(); const sc2 = $("#catBody .mscroll"); if (sc2) sc2.scrollTop = top; }
-  })());
-  return { st: "loading" };
+    gsRedraw(r.id);
+  })();
+  run.quiet = !!hit;
+  gsStd.set(r.id, run);
+  return { st: "loading", quiet: !!hit };
+}
+// Tải trước khi rê chuột / chạm vào dòng, và khi mở chi tiết: doc tổ máy + mọi doc bộ phận cùng lúc (không chờ doc tổ máy).
+function gsWarmRow(r) {
+  if (!r) return;
+  gsSync();
+  gsStdOf(r);
+  for (const p of gsPartsOf(r)) gsPartStdOf(p.part, p.key, r.id);
+  const keys = gsCtlKeys();
+  for (const c of r.controllers) for (const m of c.models || []) for (const k of window.GenbidSpecStd.ctlDocCandidates(m.key, keys)) gsPartStdOf("controller", k, r.id);
 }
 // Bản chuẩn của model dùng được không: dấu khớp NCC của model + mã đọc, không đang đăng. { ok } | { why: câu }.
 function gsStdCheck(x, r) {
@@ -4745,7 +4855,8 @@ function gsStdCheck(x, r) {
 const GS_TAIL = "Thông số chuẩn của model chưa hiện được; bảng trên là số đọc từ bảng của nhà cung cấp. Tải lại trang để kiểm lại.";
 function gsStdNoteHtml(x) {
   const t = Math.round((Number(window.GENBID_SPECSTD_TIMEOUT_MS) || 30000) / 1000);
-  if (x.st === "loading") return h`<div class="loading small">${raw(progress("Đang tải thông số chuẩn của model..."))}</div>`;
+  // quiet: đang đọc kho trên máy (vài chục ms), không vẽ vòng chờ.
+  if (x.st === "loading") return x.quiet ? "" : h`<div class="loading small">${raw(progress("Đang tải thông số chuẩn của model..."))}</div>`;
   if (x.st === "off") return h`<div class="note">Bản chuẩn đang tắt trên máy này. ${GS_TAIL}</div>`;
   if (x.st === "none") return h`<div class="note">Bản chuẩn chưa có model này (danh sách dựng từ dữ liệu nhà cung cấp mới hơn lần đăng bản chuẩn). ${GS_TAIL}</div>`;
   if (x.st === "error") return x.why === "timeout" ? h`<div class="note">Tải bản chuẩn quá ${t} giây chưa xong. ${GS_TAIL}</div>`
@@ -4788,13 +4899,21 @@ function gsPartStdOf(part, key, openId) {
   if (!window.genbidSpecStdPart || !specStdOn()) return { st: "off" };
   const id = `${part}:${key}`, m = gsPartStd.get(id);
   if (m && !(m instanceof Promise)) return m;
-  if (m) return { st: "loading" };
-  gsPartStd.set(id, (async () => {
-    try { const doc = await window.genbidSpecStdPart(part, key); gsPartStd.set(id, { st: doc ? "ok" : "none", doc }); }
-    catch (e) { gsPartStd.set(id, { st: "error", why: e && e.timeout ? "timeout" : "load", status: Number.isInteger(e?.status) ? e.status : null }); }
-    if ($("#catBody") && catView.kind === "genset" && catView.open === openId) { const sc = $("#catBody .mscroll"), top = sc ? sc.scrollTop : 0; renderCatalog(); const sc2 = $("#catBody .mscroll"); if (sc2) sc2.scrollTop = top; }
-  })());
-  return { st: "loading" };
+  if (m) return { st: "loading", quiet: m.quiet };
+  const hit = gsCached(id);
+  const run = (async () => {
+    // Kho trên máy đủ cho dấu đang dùng: doc của kho (không có = bản chuẩn không có doc này), 0 yêu cầu mạng.
+    const x = hit ? await hit : undefined;
+    if (x !== undefined) gsPartStd.set(id, { st: x?.doc ? "ok" : "none", doc: x?.doc || null });
+    else {
+      try { const doc = await window.genbidSpecStdPart(part, key); gsPartStd.set(id, { st: doc ? "ok" : "none", doc }); }
+      catch (e) { gsPartStd.set(id, { st: "error", why: e && e.timeout ? "timeout" : "load", status: Number.isInteger(e?.status) ? e.status : null }); }
+    }
+    gsRedraw(openId);
+  })();
+  run.quiet = !!hit;
+  gsPartStd.set(id, run);
+  return { st: "loading", quiet: !!hit };
 }
 function gsPartCheck(x, doc) {
   if (x.moved) return { why: SPEC_STD_WHY.writing };
@@ -4822,7 +4941,7 @@ function gsCtlModelHtml(r, x, c, m) {
   const name = `${m.brand} ${m.model}`;
   if (!cands.length) return h`<div class="note">${name} (nguồn ghi "${c.text}"): chưa có datasheet trong hệ thống.</div>`;
   const ys = new Map(cands.map((k) => [k, gsPartStdOf("controller", k, r.id)]));
-  if ([...ys.values()].some((y) => y.st === "loading")) return h`<div class="loading small">${raw(progress(`Đang tải thông số chuẩn của ${name}...`))}</div>`;
+  if ([...ys.values()].some((y) => y.st === "loading")) return [...ys.values()].every((y) => y.st !== "loading" || y.quiet) ? "" : h`<div class="loading small">${raw(progress(`Đang tải thông số chuẩn của ${name}...`))}</div>`;
   if ([...ys.values()].some((y) => y.st === "off")) return h`<div class="note">Bản chuẩn đang tắt trên máy này.</div>`;
   const err = [...ys.values()].find((y) => y.st === "error");
   if (err) return h`<div class="note">${err.why === "timeout" ? `Tải bản chuẩn quá ${Math.round((Number(window.GENBID_SPECSTD_TIMEOUT_MS) || 30000) / 1000)} giây chưa xong.` : `Không tải được bản chuẩn từ máy chủ${err.status ? ` (máy chủ trả ${err.status})` : ""}.`} Tải lại trang để thử lại.</div>`;
@@ -4860,7 +4979,7 @@ function gsPartsHtml(r, x) {
   return noEng + parts.map((p) => {
     const y = gsPartStdOf(p.part, p.key, r.id);
     const head = h`<h4 class="tmparthead">${TM.partTitle(p.part, p.model, p.make)}</h4><div class="muted small">${TM.PART_NOTE(p.part)} <a href="#" data-catopen="${p.part}" data-catkey="${p.key}">Xem trang ${TM.PART_VI[p.part]}</a></div>`;
-    if (y.st === "loading") return head + h`<div class="loading small">${raw(progress("Đang tải thông số chuẩn..."))}</div>`;
+    if (y.st === "loading") return head + (y.quiet ? "" : h`<div class="loading small">${raw(progress("Đang tải thông số chuẩn..."))}</div>`);
     if (y.st === "off") return head + h`<div class="note">Bản chuẩn đang tắt trên máy này.</div>`;
     if (y.st === "none") return head + h`<div class="note">Bản chuẩn chưa có model ${TM.PART_VI[p.part]} này.</div>`;
     if (y.st === "error") return head + h`<div class="note">${y.why === "timeout" ? `Tải bản chuẩn quá ${Math.round((Number(window.GENBID_SPECSTD_TIMEOUT_MS) || 30000) / 1000)} giây chưa xong.` : `Không tải được bản chuẩn từ máy chủ${y.status ? ` (máy chủ trả ${y.status})` : ""}.`} Tải lại trang để thử lại.</div>`;
@@ -4869,6 +4988,7 @@ function gsPartsHtml(r, x) {
   }).join("") + gsCtlHtml(r, x);
 }
 function gsDetailHtml(r) {
+  gsWarmRow(r); // doc tổ máy + bộ phận cùng lúc
   const TM = window.GenbidToMay, x = gsStdOf(r);
   const c = x.st === "ok" ? gsStdCheck(x, r) : null;
   // Model nhiều động cơ: tiêu đề ghi động cơ của cấu hình đang mở + link sang các cấu hình còn lại của cùng model (data-gscfg).
@@ -4924,6 +5044,11 @@ function renderGensets(body) {
     <div class="muted small" style="margin-top:10px">Danh sách tổ máy của mọi nhà cung cấp, rút từ bảng thông số của họ. Bấm một model để xem đủ thông số chuẩn (mỗi giá trị kèm nguồn). Công suất ghi theo mức nguồn ghi (liên tục / dự phòng / không ghi loại), không quy đổi kW ↔ kVA; lọc "Công suất" lấy tổ máy có mức từ số cần đến cao hơn 35%, cùng đơn vị.</div></div>`;
   renderGsList();
   gsWarm();
+  gsSync(); // bản chuẩn về máy, nền (không chặn danh sách)
+  // Tải trước khi rê chuột / chạm vào một dòng (to-may-hien-ngay): bấm vào là có sẵn.
+  const warm = (e) => { const tr = e.target.closest?.("tr[data-catitem]"); if (tr && catView.kind === "genset" && !catView.open) gsWarmRow(gsMemo.byId.get(tr.dataset.catitem)); };
+  $("#catList").addEventListener("pointerover", warm);
+  $("#catList").addEventListener("touchstart", warm, { passive: true });
   bindFilt("catFilt");
   // Ô gõ (tìm, công suất): bộ lọc đổi ngay, danh sách vẽ lại sau GS_TYPE_WAIT không gõ thêm (gsListSoon); ô chọn vẽ ngay.
   // Viền ô đang lọc và nút "Xoá lọc" theo ngay chữ đang gõ (soát #1545 T2); số "N model" theo danh sách, đổi khi danh sách vẽ lại.

@@ -393,8 +393,9 @@
       put: (rows) => rows.length && tx("readwrite", (s) => rows.forEach((r) => s.put({ ...r, coll: at(r.coll) }))),
       del: (coll, ids) => ids.length && tx("readwrite", (s) => ids.forEach((id) => s.delete([at(coll), id]))),
       dropWhole: (coll) => tx("readwrite", (s) => s.delete(IDBKeyRange.bound([coll, ""], [coll, "￿"]))),
-      // "genbid-catalog": the catalog index.html builds from the supplier documents (catStore).
-      wipe: () => { for (const n of ["genbid-docs", "genbid-catalog"]) try { indexedDB.deleteDatabase(n); } catch {} },
+      // "genbid-catalog": the catalog index.html builds from the supplier documents (catStore); "genbid-specstd": the spec
+      // standard docs of the tab Tổ máy (gsStore, to-may-hien-ngay). Member-only data: gone when sign-in fails or on sign-out.
+      wipe: () => { for (const n of ["genbid-docs", "genbid-catalog", "genbid-specstd"]) try { indexedDB.deleteDatabase(n); } catch {} },
     };
   })();
   // Collections the page reads as light copies (api/lite.js): most of an analysis is its technical specs, needed only
@@ -678,6 +679,18 @@
     return specStdTimed(`specstd ${part} ${key}`, async (signal) => {
       const r = await fetch(`/api/specstd?part=${encodeURIComponent(part)}&key=${encodeURIComponent(key)}`, { headers: { Authorization: `Bearer ${session?.access_token || ""}` }, signal });
       if (!r.ok) throw { message: `specstd ${part}: HTTP ${r.status}`, status: r.status };
+      return r.json();
+    });
+  };
+  // One page of the spec standard docs changed since `cursor` (api/specstd.js ?sync=genset|part; to-may-hien-ngay): { rows, more,
+  // cursor }. The page keeps them in IndexedDB "genbid-specstd" (wiped with the other stores when sign-in fails / sign-out).
+  window.genbidSpecStdSync = async (kind, cursor) => {
+    await ready;
+    const { data: { session } } = await sb.auth.getSession();
+    const q = `sync=${encodeURIComponent(kind)}${cursor?.since ? `&since=${encodeURIComponent(cursor.since)}&skip=${Number(cursor.skip) || 0}` : ""}`;
+    return specStdTimed(`specstd sync ${kind}`, async (signal) => {
+      const r = await fetch(`/api/specstd?${q}`, { headers: { Authorization: `Bearer ${session?.access_token || ""}` }, signal });
+      if (!r.ok) throw { message: `specstd sync ${kind}: HTTP ${r.status}`, status: r.status };
       return r.json();
     });
   };
