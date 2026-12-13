@@ -11,7 +11,7 @@
 - Bản ghi theo nội dung (`fromSupplier` mọi NCC, bỏ chỉ số bảng) main `a95f879f` ↔ nhánh: fg-wilson +170, 0 mất, 0 đổi; NCC khác 0. spec-diff: 75.975 → 76.145, 0 đổi, 8 "mất" = n2001+ đổi số thứ tự bảng (theo nội dung 0 mất), đảo vai 0 → 0, chuẩn hoá 0 đổi.
 - verify 0 lỗi; `quality --check` không xấu đi; tab-to-may-so 0 lệch mọi mục; test suppliers 3.067 / 3.069 (2 bỏ qua, 0 hỏng); web node 322 / 322 (Playwright để CI).
 - Một tổ máy hai dòng trong top 30 (cùng NCC + khoá động cơ + tên tổ máy + tần số, ≥ 1 dòng là tờ PDF): main 13 cặp (kaihua 12, pauway 1: có sẵn từ #1565), #1604 đầu cũ `a970406d` 45 cặp / 42 lượt (fg-wilson 32). Nhánh mới: xem mục "Top 30" (đo sau).
-- Top 30 nhánh ↔ main: ĐANG ĐO lúc ghi báo cáo, số ở tệp trạng thái / mục cuối khi xong.
+- Top 30 đủ 990 gói main `a95f879f` ↔ nhánh `c7ca62ef`: 234 / 1.129 lượt đổi; vào 386 (fg-wilson 277, voltgent 49), rời 378 (fg-wilson 188), đổi điểm 75 (fg-wilson 43, voltgent 18); rời hẳn ứng viên 149 (fg-wilson 25, genlitec 12, voltgent 9, agg-fuzhou 8, sanq 8…). Lý do soát mẫu: tỉ số nén bản chuẩn lệch HSMT (1506A-E88TAG4 16.1 ↔ 16.5:1; 2806A-E18TAG1), "3 xi lanh < 4" (1103D-33G3), dung tích calcL 61.12 (5016): đều số tờ fg-wilson thêm vào phiếu; CHƯA in lý do từng dòng của 149 (bàn giao). Một tổ máy hai dòng: nhánh 39 cặp / 36 lượt (fg-wilson 26, kaihua 12, pauway 1). Danh sách: TSV `top30-main-1604:*`, `1604-moi`.
 
 **Câu cần quyết (đề xuất kèm)**
 1. `calcL` loại 5016-E61TRG3 (61.1227 L hình học < 61.123 L HSMT). (a) ĐỀ XUẤT: `calcL` chỉ loại khi thấp hơn ngưỡng quá dung sai hình học (vd > 0,5 %); luật chung, phải đo top 30. (b) giữ luật, chấp nhận 4 dòng rời (số tính từ nguồn đúng). (c) không đọc số xi lanh tờ fg-wilson: giấu dữ liệu đúng, không đề xuất.
@@ -31,3 +31,9 @@
 
 ### VIỆC 2
 - Đo bằng mã riêng: `fromSupplier(elcos)` bảng n1004 "GE.ECHO Gasoline - Benzina 3 - 13 kVA": GX 160 / GX 270 / GX 390 ×2 / GX 630 đều `fuel: gasoline`, `fuelFrom: B`, `fuelWhy: bảng ghi "Gasoline"`; iECHO "Honda | 270 / 390" không ra bản ghi (bộ đọc #1605: ô không phải mã). Chữ nguồn: tiêu đề + dòng "Gasoline - Benzina … Snatch / Electric start up".
+
+## Bàn giao (phiên dừng ở 45 % context)
+- Nhánh / PR: `pdf-edge/fg-wilson` (#1604 nháp), đầu `c7ca62ef`; không merge. VIỆC 2 không có nhánh.
+- Việc dở: (1) chờ điều phối quyết câu 1 (`calcL`) và câu 2 (tổ máy hai dòng); (2) in lý do TỪNG dòng của 149 dòng rời ứng viên (mới soát mẫu 3 khoá); (3) Playwright web để CI.
+- Cách đo (script ở phiên, không commit): bidhist tải qua `/api/requests` (NODE_USE_ENV_PROXY=1) rồi `node suppliers/do-gop.mjs <cây> suppliers/cn <out> --bidhist <tệp>` cho main và nhánh; ghép top theo `rowKey`; "tổ máy hai dòng" = cùng NCC + khoá động cơ + `gensetKeyOf` + tần số, ≥ 1 dòng `sheetParts` (khoá dòng của `rowKey` chứa "|": tách lấy phần sau ô thứ 3).
+- Bẫy mới: (a) tờ PDF thêm số xi lanh + đường kính × hành trình cùng dòng làm luật `calcL` của `candidates` tự tính dung tích (làm tròn 0,01 L) và loại theo ngưỡng HSMT ghi tới 0,001 L; (b) `choiceKey` có khoá đầu phát nên dòng web không ghi đầu phát và tờ PDF cùng tổ máy luôn là hai chỗ.
