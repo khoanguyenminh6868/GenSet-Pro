@@ -54,7 +54,7 @@ Mới: `suppliers/ten-bdk-dung-may.test.mjs` (9: phân loại 4 NCC thật, cand
   `cand-sync.test.mjs` (dòng xưởng lắp ráp ghi DSE7320), `config-accuracy.test.mjs` (offeredMain → usedBy; + ca header bảng ghi bộ),
   `ctl-req.test.mjs` (lọc theo `asked.model`), `cfg-kind-web.test.mjs` (+ ca `used`), `spec-readers.test.mjs` (xếp loại ctl-offer.mjs),
   `fixtures/runs/*.expected.json` (6 lượt hồi quy: chỉ tên BĐK đổi, vd "Deepsea 6120" → DSE6120 MKIII, HGM6110 → HGM6110N).
-CI: suppliers xanh, server xanh. web: lượt cuối 1 test `mobile.spec.mjs:21` (danh sách gói, không đụng PR) đỏ, máy cloud 10/10 xanh, lượt trước cùng mã xanh → ngẫu nhiên.
+CI đầu nhánh 1dbba20b: suppliers, web, server xanh (một lượt trước web đỏ ngẫu nhiên `mobile.spec.mjs:21`, chạy lại xanh).
 Trên main còn `requests.spec.mjs:46` (bộ chọn Xuất xứ một dòng, #1576) đỏ ở CI #1576 trước khi merge; PR này không sửa.
 
 ## 3. Đọc tay (86 cặp)
