@@ -1806,6 +1806,11 @@
     // engine maker's own datasheet. `header: ""`: the saved tables have no header line (điều phối 21/11/2026, nhien-lieu-tieu-de-1.md).
     { supplierId: "mwm", ns: [1007, 1008], from: "D", fuel: "gas", header: "", why: 'datasheet hãng MWM "TCG 3016 V16" ghi "Natural gas applications 50 Hz" và "a minimum methane number of MN 80 for natural gas" (n1008: "天然气应用 50 Hz"; From: mwm.net/en/gas-engines-gensets/gas-engine-tcg-3016/, tệp nguồn lưu 1007.md / 1008.md)' },
     { supplierId: "zc-power", ns: [109], part: "genset", fuel: "gasoline", why: 'tên trang "Gasoline Generators | Factory-Direct Prices | ZC Power"' },
+    // kingway-power n117 KGD250B (quyet-13-12-ncc, Khoa duyệt 13/12/2026 câu 5; replaces the 20–22/11 decision "để trống"): the page's own
+    // "| Engine Specifications" block of the set (SC9D340D2) writes "| Fuel | Biogas" (sources/kingway-power/117.md line 83); the saved
+    // table does not carry that line, the URL is under ".../gas-generagtor-set/biogas-generator-set/". Level B: the page's own table.
+    // `header: ""`: the saved table has no header line.
+    { supplierId: "kingway-power", ns: [117], from: "B", fuel: "gas", header: "", why: 'bảng "Engine Specifications" của chính trang ghi "| Fuel | Biogas" (tệp nguồn lưu 117.md dòng 83; URL mục biogas-generator-set)' },
   ];
   // Tables whose own label says diesel (level A) but whose engine code is written by ANOTHER supplier for a gas set
   // (nghiem-thu/nhien-lieu.md mục 3; Khoa 01/12/2026: để TRỐNG, no majority, no supplier preferred): yingtai-jiangsu n114
@@ -2335,6 +2340,13 @@
   const CTL_GENSET_TABLES = [
     { supplierId: "honny-dongguan", n: [101, 102, 103], header: "| 机组 型号 | 备用 容量 (kVA) | 常用 容量 (kVA) | 备用 功率 (kW) | 常用 功率 (kW) | 燃油 消耗 (L) | 额定 电流 (A) | 发动机 型号 | 备用 功率 (kW) | 常用 功率 (kW) | 缸数 | 缸径 | 行程 | 排量 (A) | 压缩比 | 发电机 型号 | 机组尺寸(mm) | 重量" },
   ];
+  // Suppliers whose role changed while their saved tables were read under the old one (quyet-13-12-ncc, Khoa duyệt 13/12/2026: mwm
+  // genset_oem → engine_maker, its products are gas engines / modules): the layout rules of an engine maker's table ("no genset label →
+  // the first code cell of every row is an engine", "an alternator title → not read") would read the footnote marks / labels of mwm's
+  // multilingual datasheets as 104 engines ("P5)", "R+5)", "60 Hz", "Elektrische Leistung7)"…). The table layout stays read as before;
+  // every other use of the role (own brand as maker, config-bot) follows the new role. An explicit list, not a rule.
+  const LAYOUT_ROLE = { mwm: "genset_oem" };
+  const layoutRole = (s) => LAYOUT_ROLE[s?.id] || s?.role;
   // A row whose genset power is far above every figure other suppliers give for the same engine (soat-1539 L3, điều phối
   // 12/12/2026): the record keeps the source's words and figures (tab Tổ máy shows them), but is flagged `powerDoubt` ("cần xác
   // nhận"): row-flags gives it the reason `doubt` (level "drop": out of Gợi ý cấu hình until Khoa allows the row, shown under
@@ -2344,10 +2356,19 @@
     const tw = (genset, kw, engine, others) => ({ supplierId: "taylor-power", n: 102, genset,
       line: `| ${genset} kW: ${kw} Engine: Volvo, ${engine}, Turbocharged Inline 6 Cylinder Download Spec | ${genset} | ${kw} | Volvo, ${engine}, Turbocharged Inline 6 Cylinder | Download`,
       khoa: "điều phối 12/12/2026 (soat-1539 L3)", why: `[taylor-power n102] tổ máy ${genset} ghi ${kw} kW trên Volvo ${engine}; NCC khác ghi ${engine} ${others}: cần xác nhận (nguồn không ghi tần số, không ghi số động cơ)` });
+    // TM25 / TM50 / TM80 (quyet-13-12-ncc, Khoa duyệt 13/12/2026 câu 6): the set's kW is above every figure other suppliers give for the
+    // same engine (maybe the 60 Hz rating; the page writes no frequency): "cần xác nhận" like TM704 / TM1000 / TM1250, until a taylor
+    // spec sheet with the frequency is read.
+    const tk = (genset, kw, make, engine, kind, others) => ({ supplierId: "taylor-power", n: 102, genset,
+      line: `| ${genset} kW: ${kw} Engine: ${make}, ${engine}, ${kind} Download Spec | ${genset} | ${kw} | ${make}, ${engine}, ${kind} | Download`,
+      khoa: "Khoa 13/12/2026 (quyet-13-12-ncc)", why: `[taylor-power n102] tổ máy ${genset} ghi ${kw} kW trên ${make} ${engine}; NCC khác ghi ${engine} ${others}: cần xác nhận (nguồn không ghi tần số, có thể là mức 60 Hz)` });
     return [
       tw("TM704", 704, "TWD1683GE", "528–616 kW"),
       tw("TM1000", 1000, "TWD1672GE", "504–555 kW"),
       tw("TM1250", 1250, "TWD1683GE", "528–616 kW"),
+      tk("TM25", 25, "Isuzu", "4LE2T", "Turbocharged V-8, 4-Cycle", "20–22 kW"),
+      tk("TM50", 50, "Kohler", "KDI2504TCR", "Turbocharged Inline 4 Cylinder", "32–40 kW"),
+      tk("TM80", 80, "Kohler", "KDI3404TCR", "Turbocharged Inline 4 Cylinder", "47,2–52,8 kW"),
     ];
   })();
   function powerDoubts(s, list) {
@@ -2588,7 +2609,7 @@
       // dong-nghi-sai (Khoa 01/12/2026, Q9 luật G; shengdong-dongying n101 "1FC6系列、JFG系列三相交流同步发电机"): an engine maker's table whose
       // title names an alternator (发电机 / alternator) and says nothing of an engine / set (柴油机 / 发动机 / engine / 机组 / genset)
       // is the maker's alternator list: its first cell is an alternator, not an engine, so no record is read from it.
-      if (s.role === "engine_maker" && /发电机|alternator/i.test(titleHead) && !/柴油机|发动机|engine|机组|genset|generator\s*set/i.test(`${titleHead} ${headerText}`)) {
+      if (layoutRole(s) === "engine_maker" && /发电机|alternator/i.test(titleHead) && !/柴油机|发动机|engine|机组|genset|generator\s*set/i.test(`${titleHead} ${headerText}`)) {
         note(t, ti, null, "bảng đầu phát của hãng động cơ: không đọc như động cơ", titleHead); return;
       }
       const makesFor = (kind, rowText, brandCell, model = "") => {
@@ -2663,7 +2684,7 @@
         const spans = COLUMN_SPAN.filter((x) => x.supplierId === s.id && x.n === t.n);
         const headKeys = HEADING_KEYS.filter((x) => x.supplierId === s.id && t.n >= x.from && t.n <= x.to);
         const altFanRow = t.rows.some((l) => ALT_FAN_AIR.test(String(l || "").replace(/^\|\s*/, "").split(/[:：|]/)[0].trim())) || PLAIN_COOL_AIR_TABLES.some((x) => x.supplierId === s.id && x.n.includes(t.n));
-        for (const block of blocks) for (const c of fromLabelTable(block, { note: (reason, detail) => note(t, ti, null, reason, detail), merged, spans, headKeys, altFanRow, bareModel: starts.length >= 2 && blocks.length > 1, engineModel: !sec && s.role === "engine_maker" && !block.some((l) => /^(engine|alternator|发动机|柴油机|发电机)\s*(model|type|ref\.?|型号)|^power\s*model|动力型号|^(diesel\s*)?engine$|^(发动机|柴油机)$|^(generator|alternator)$|power factor|excitation|voltage regulat|发电机/i.test(cellsOf(l)[0] || "")) })) {
+        for (const block of blocks) for (const c of fromLabelTable(block, { note: (reason, detail) => note(t, ti, null, reason, detail), merged, spans, headKeys, altFanRow, bareModel: starts.length >= 2 && blocks.length > 1, engineModel: !sec && layoutRole(s) === "engine_maker" && !block.some((l) => /^(engine|alternator|发动机|柴油机|发电机)\s*(model|type|ref\.?|型号)|^power\s*model|动力型号|^(diesel\s*)?engine$|^(发动机|柴油机)$|^(generator|alternator)$|power factor|excitation|voltage regulat|发电机/i.test(cellsOf(l)[0] || "")) })) {
           const power = c.prime || c.standby || c.rated ? { ...(c.prime ? { prime: c.prime } : {}), ...(c.standby ? { standby: c.standby } : {}), ...(c.rated ? { rated: c.rated } : {}) } : null;
           const rowText = [c.genset, c.engine, c.alternator].filter(Boolean).join(" ");
           // The alternator's "Model" of a section sheet repeating the genset's ("型号 | 30GF" under 发电机参数, chenxing): no alternator.
@@ -2701,12 +2722,12 @@
         }
         return;
       }
-      const hasEngineCol = ENGINE_LBL.test(headerText) || hEng.length > 0 || (s.role === "engine_maker" && !GENSET_LBL.test(headerText + " " + title));
+      const hasEngineCol = ENGINE_LBL.test(headerText) || hEng.length > 0 || (layoutRole(s) === "engine_maker" && !GENSET_LBL.test(headerText + " " + title));
       const hasAltCol = ALT_LBL.test(headerText) || hAlt.length > 0;
       const ownAlt = hasAltCol && /alternator\s*model/i.test(headerText) ? OWN_ALT.find((x) => x.supplierId === s.id && x.n.includes(+t.n))?.code || null : null;
       const own = (c) => !!ownAlt && ownAlt.test(String(c).trim());
       // An engine maker's own engine table: the first cell of each row is the engine.
-      const engineTable = s.role === "engine_maker" && !GENSET_LBL.test(headerText) && !/genset|generator set|机组/i.test(cellsOf(t.header?.[0] || "")[0] || "");
+      const engineTable = layoutRole(s) === "engine_maker" && !GENSET_LBL.test(headerText) && !/genset|generator set|机组/i.test(cellsOf(t.header?.[0] || "")[0] || "");
       const altFirst = (t.header || []).map(cellsOf).some((h) => {
         const a = h.map((x, i) => (altTitle(x) && !GENSET_LBL.test(x) ? i : -1)).filter((i) => i >= 0), e = h.map((x, i) => (engTitle(x) ? i : -1)).filter((i) => i >= 0);
         return a.length === 1 && e.length === 1 && a[0] < e[0] && a[0] > h.findIndex((x) => x);
@@ -4358,13 +4379,17 @@
   // (yihua-fujian n106, 2 rows "Rated Output 80KW", voltage series equal to Stamford's UCI274C-311 sheet): one code with its 80 kW level,
   // written two ways (Khoa 24/11/2026, trung-ma-28.md nhóm 4). Joined with each other only, NOT to the bare "UCI274C" (150+ uses by 37
   // suppliers; the maker's sheet gives no kW). The other "(nnKW)" cells of jinlongteng (UCI224E(48KW), UCI274D(96KW), ...) are not touched.
+  // KH420-14 (pingchang-yangzhou n140, quyet-13-12-ncc, Khoa duyệt 13/12/2026 câu 2): the pages n139 ("KH420-1-4") and n140 ("KH420-14")
+  // write the same alternator word for word otherwise (备用功率 420 kW, 230/400 V, the same set PC-Y400), and the supplier's summary
+  // tables n101 / n102 write "KH420-1-4" on both rows: one alternator KH420-1-4. No other supplier writes "KH420-14" (cn/ 13/12/2026).
   const ALT_CELL_LIST = ["ECP 28-M/4C=ECP28 M4C", "UCI274C(80KW)=UCI274C-80KW",
-    "ECO40-2L/4 C=ECO40 2L4C", "ECO40-2S/4 C=ECO40 2S4C", "ECO40-3S/4 C=ECO40 3S4C", "ECO40-VL/4 C=ECO40 VL4C", "ECP 28-2S/4C=ECP28.2S4C", "ECP32-2S/4C=ECP32 2S4 C"];
+    "ECO40-2L/4 C=ECO40 2L4C", "ECO40-2S/4 C=ECO40 2S4C", "ECO40-3S/4 C=ECO40 3S4C", "ECO40-VL/4 C=ECO40 VL4C", "ECP 28-2S/4C=ECP28.2S4C", "ECP32-2S/4C=ECP32 2S4 C",
+    "KH420-14=KH420-1-4"];
   // Cells of ALT_CELL_LIST whose code also replaces an engine record's `other` (splitEngineCells): the six B1 groups only.
   const ALT_OTHER_CELLS = ["ECO40-2L/4 C", "ECO40-2S/4 C", "ECO40-3S/4 C", "ECO40-VL/4 C", "ECP 28-2S/4C", "ECP32-2S/4C"];
   // The same for ONE supplier's tables only ("supplierId:n:cell"): jinlongteng-fujian n101's 4 rows "UCI274C(80KW)" (JDC105, JDC110,
   // JDC103, JDC94) find the alternator UCI274C-80KW (Khoa 30/11/2026 22:20Z "ok", dung-tich-cot-nham). Not a rule: no other cell.
-  const ALT_OTHER_SUP_CELLS = ["jinlongteng-fujian:101:UCI274C(80KW)"];
+  const ALT_OTHER_SUP_CELLS = ["jinlongteng-fujian:101:UCI274C(80KW)", "pingchang-yangzhou:140:KH420-14"];
   // The genset code of a row written two ways inside one supplier (gop-trung-ma, Khoa 24/11/2026, trung-ma-28.md nhóm 21): kaihua-genset
   // n111 r40 "KH*2000GF" (the only "*" of that table, between KH-1800GF and KH-2200GF; 2750/2500 kVA/kW as in the 5 tables that write "KH-2000GF").
   // "supplierId:cell=code"; the field `genset` of the row's records only. KH-2000GF2 (n109) is another code and stays apart.
@@ -4859,6 +4884,10 @@
       "| KH-364GF | 360 | 288 | 455 | 364 | OC16 071A 02-83 | 5200*2100*2390 | 5300",
       "| KH-316GF | 349 | 279 | 395 | 316 | OC16 071A 02-91 | 5200*2100*2390 | 5300"].map((line) => (
       { supplierId: "kaihua-genset", n: 114, genset: line.split("|")[1].trim(), line, act: "nopower", khoa: "Khoa 19/11/2026", why: "nguồn ghi Standby nhỏ hơn Prime (hai mức tự mâu thuẫn): để trống công suất, không ghép theo độ lớn" })),
+    // kaihua n122 HC-65GF-60 (quyet-13-12-ncc, Khoa duyệt 13/12/2026, trinh-khoa-sang-13-12 câu 1): the row repeats HC-34GF-60's figures
+    // word for word (38 / 35 kVA, 1103A-33G, S1L2-J1, same dimensions) between the 57 and 82 kVA rows: the page's power is very likely
+    // copied. Power left empty, the source's words kept (engine / alternator / dimensions stay as read). Not a guess at the real figure.
+    { supplierId: "kaihua-genset", n: 122, genset: "HC-65GF-60", line: "| HC-65GF-60 | 38 | 35 | 1103A-33G | S1L2-J1 | 1760*760*1380 | 2290*1060*1680 | Download", act: "nopower", khoa: "Khoa 13/12/2026", why: "[kaihua n122] dòng HC-65GF-60 chép y số của HC-34GF-60 (38 / 35 kVA, 1103A-33G), nằm giữa máy 57 và 82 kVA: công suất web rất có thể sai, để trống" },
     // huatai-yangzhou n111 700/800/850GF ("140/165", the engine's bore / stroke under the output title, catalog-b nopower
     // 19/11/2026): the whole table now takes the set's power from its name (NAMED_POWER, Khoa 20/11/2026).
     // mpmc MS530-2: "Standby Power: 553kVA/530kW" under "Prime Power: 602kVA" and the label table's "663kVA / 530kW".
