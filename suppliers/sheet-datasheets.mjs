@@ -111,6 +111,15 @@ NAMING["gfe-power"] = (file) => ({ group: file, variant: "", byText: true,
 // one of the sets the sheet prints, by their letters and figures ("DR100"); a name of a size only ("SP-203_30PTOC4.pdf") likewise.
 // Not checked against the sheet's whole name: SP-260_DR600F4.pdf prints DR600V4 (the Volvo set), the printed name is kept.
 NAMING["winco"] = (file) => ({ group: file, variant: "", byText: true, fits: (g) => g.split(", ").some((x) => compact(file).includes(compact(x.match(/^(?:\d+[A-Z]+|[A-Z]+\d+)/)[0]))) });
+// PDF đợt 4b: biao-xiamen names its sheets by upload time or a number ("20260122144157_94417.pdf", "12.pdf"), never the set: the
+// sheet's own text names it.
+NAMING["biao-xiamen"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^\d+(_\d+)?\.pdf$/i.test(file) });
+// genlitec names a power, a make and an engine ("50hz-120kw-cummins-6btaa5-9-g2-diesel-generator-30-file-1.pdf"), never the set;
+// the engine of the name is not always the sheet's (that sheet prints 6BTAA5.9-G12 on both pages): the sheet's text decides.
+NAMING["genlitec"] = (file) => ({ group: file, variant: "", byText: true, fits: () => true });
+// younes-bros names a make, an engine and a power ("ListerPetter-LP443G3-83KVA.pdf"), or nothing of the set
+// ("Specification Sheet…"): the sheet's own head line "YBLP 83 – LP443G3" decides.
+NAMING["younes-bros"] = (file) => ({ group: file, variant: "", byText: true, fits: () => true });
 const ORDER = ["ST", "LE", "LI", "MC", ""];
 // PDF đợt 4c (Khoa duyệt 13/12/2026): suppliers whose several sheets of one set + engine ("_new", "_unbranded_datasheet",
 // "Updated_Fuel_Lines" of gfe-power) are read as one when the reading is the same (see the `parts` loop). The comparison is of every
