@@ -9,6 +9,10 @@
 // catalog. `stamps` (updated_at of each supplier, as catSig) and `code` (the scripts' part of the page's key) come from
 // the page; without them (an older page) nothing of this is read or saved.
 importScripts("/catalog.js");
+// Chỉ mục tab Tổ máy (GenbidToMay.indexOf; tang-toc-to-may Q1, điều phối 12/12/2026): dựng ở đây ngay sau danh mục, gửi và lưu CÙNG
+// danh mục (cat.gsRows, một structured clone nên `uses` của dòng vẫn là chính object của danh mục) kèm băm to-may.js đã dựng nó
+// (cat.gsCode). Trang chỉ dùng khi băm = to-may.js của chính trang, không thì dựng lại như cũ. Không nạp được thì danh mục như trước.
+try { importScripts("/to-may.js"); } catch {}
 
 // SHA-256 of the two scripts this worker runs, as in the keys of index.html catStore; null when it cannot be told.
 const sha = (url) => fetch(url, { cache: "force-cache" })
@@ -16,6 +20,7 @@ const sha = (url) => fetch(url, { cache: "force-cache" })
   .then((b) => crypto.subtle.digest("SHA-256", b))
   .then((d) => [...new Uint8Array(d)].map((x) => x.toString(16).padStart(2, "0")).join(""));
 const code = Promise.all([sha("/catalog.js"), sha(self.location.href)]).then((h) => h.join(" "), () => null);
+const tmCode = self.GenbidToMay?.indexOf ? sha("/to-may.js").catch(() => null) : Promise.resolve(null);
 // The hash before a build starts (to read the kept readings): not waited for longer than this.
 const CODE_WAIT = 5000;
 // Built where used (inside the try of its caller): a worker without IDBKeyRange still builds, as before.
@@ -86,6 +91,7 @@ const run = async ({ suppliers, stamps, code: theirs }) => {
   // Only when the page's key names the code this worker runs: a reading kept by other code is not used, none is saved.
   const keyed = mine && mine === theirs ? suppliers.map((s, i) => (s?.id && stamps[i] ? mine + "\n" + s.id + " " + stamps[i] : null)) : null;
   const saved = keyed ? await kept() : new Map();
+  const tm = await Promise.race([tmCode, new Promise((r) => setTimeout(() => r(null), CODE_WAIT))]);
   const make = (useSaved) => {
     const C = self.GenbidCatalog;
     fresh = new Map();
@@ -100,6 +106,7 @@ const run = async ({ suppliers, stamps, code: theirs }) => {
       const b = C.brandOf(e);
       e.origin = { brand: b.length ? b : ["?"], made: C.madeOf(e) };
     }
+    if (tm) { cat.gsRows = self.GenbidToMay.indexOf(cat, C.gensetKeyOf); cat.gsCode = tm; }
     if (keyed) suppliers.forEach((s, i) => {
       if (!keyed[i] || ids.has(s.id)) return;
       const r = C.readsOf(s);

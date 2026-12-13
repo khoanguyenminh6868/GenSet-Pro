@@ -86,6 +86,9 @@ test("toàn bộ cn/: mỗi mã của V_SECOND_ENGINE là khoá động cơ củ
       continue;
     }
     const sup = eng.get(C.keyOf(code)) || new Set();
+    // Ca tường minh (cào lại 15 NCC, Khoa 12/12/2026 "nhận bản mới cả khi model cũ biến mất"): elitech n162 EPS8KBA-3S nay ghi D1105,
+    // NCC khác duy nhất có D722 không còn; mục kubota-japan (trang Kubota Nhật) giữ, điều phối 12/12/2026 duyệt bỏ qua riêng mã này.
+    if (x.supplierId === "kubota-japan" && code === "D722" && [...sup].every((y) => y === x.supplierId)) continue;
     assert.ok([...sup].some((y) => y !== x.supplierId), `${x.supplierId} ${code}: không NCC nào khác có khoá động cơ này`);
   }
   let n = 0;
