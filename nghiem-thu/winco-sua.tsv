@@ -1,0 +1,2116 @@
+phần	lượt	loại	NCC|động cơ|đầu phát	điểm_trước	điểm_sau	tờ winco của khoá	nhóm
+gộp-trước-sửa↔sau	IB2200069185#0	all: thêm	sr-genset|NEF67TE2PV|UCI274G		731	1021,1042	compr+winco-khác
+gộp-trước-sửa↔sau	IB2200069185#0	top: vào (dòng mới)	sr-genset|NEF67TE2PV|UCI274G		731	1021,1042	compr+winco-khác
+gộp-trước-sửa↔sau	IB2200069185#0	top: rời (chọn lại, cùng điểm)	jet-power|1106A70TAG3|UCI274G	467		1042	winco-khác
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	kaihua-genset|TAD1641GE|	229		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	kaihua-genset|TAD1641GE|	229		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	powerzoo|TAD1641GE|	229		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	cps-generators|TAD1641GE|	229		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	kaichen-jiangsu|TAD1641GE|	216		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	kaihua-genset|TAD1642GE|	216		1028	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	kaihua-genset|TAD1642GE|	216		1028	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	mingbang-mbkl|TAD1641GE|	189		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	world-power-fuzhou|TAD1641GE|	189		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	xingguang-jiangsu|TAD1642GE|	179		1028	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	jianghao-genset|TAD1641GE|	179		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	xingguang-jiangsu|TAD1641GE|	174		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	world-power-fuzhou|TAD1642GE|	171		1028	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	mingbang-mbkl|TAD1642GE|	169		1028	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	jianghao-genset|TAD1642GE|	169		1028	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	haifeng-taizhou|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	taihai-taizhou|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	app-power-anpu|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	huadong-yangzhou|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	keypower|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	liangzi-yangzhou|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	fukangsi-yangzhou|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	bdadl-shanghai|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	pengpai-yangzhou|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	pengpai-yangzhou|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	vantek-jiangsu|TAD1641GE|	138		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	haifeng-taizhou|TAD1642GE|	126		1028	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	app-power-anpu|TAD1642GE|	126		1028	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	walter-yangzhou|TAD1641GE|	126		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	taihai-taizhou|TAD1642GE|	126		1028	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	bdadl-shanghai|TAD1642GE|	126		1028	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	pengpai-yangzhou|TAD1642GE|	126		1028	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	liangzi-yangzhou|TAD1642GE|	126		1028	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	vantek-jiangsu|TAD1641GE|	125		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	vantek-jiangsu|TAD1642GE|	120		1028	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	fukangsi-yangzhou|TAD1642GE|	119		1028	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	pengpai-yangzhou|TAD1642GE|	119		1028	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	kaihua-genset|TAD1641GE|S5L1DC4	287		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	dingbo|TAD1641GE|LSA472M7	284		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	sr-genset|TAD1641GE|S5L1DC4	232		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	meao-jiangsu|TAD1641GE|HCI544D	194		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	all: bớt	meao-jiangsu|TAD1642GE|HCI544E	162		1028	compr
+gộp-trước-sửa↔sau	IB2200083057#0	top: vào (chọn lại, cùng điểm)	comappower|TAD1650GE|		226	1026	winco-khác
+gộp-trước-sửa↔sau	IB2200083057#0	top: vào (chọn lại, cùng điểm)	uleengen|YC6TD600LC20|MPH4004		221		không-winco
+gộp-trước-sửa↔sau	IB2200083057#0	top: rời (bị loại)	kaihua-genset|TAD1641GE|	229		1027	compr
+gộp-trước-sửa↔sau	IB2200083057#0	top: rời (bị loại)	powerzoo|TAD1641GE|	229		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	kaihua-genset|TAD1641GE|S5L1DC4	287		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	dingbo|TAD1641GE|LSA472M7	284		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	sr-genset|TAD1641GE|S5L1DC4	232		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	kaihua-genset|TAD1641GE|	229		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	kaihua-genset|TAD1641GE|	229		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	powerzoo|TAD1641GE|	229		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	kaichen-jiangsu|TAD1641GE|	216		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	kaihua-genset|TAD1642GE|	216		1028	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	kaihua-genset|TAD1642GE|	216		1028	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	meao-jiangsu|TAD1641GE|HCI544D	194		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	mingbang-mbkl|TAD1641GE|	189		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	world-power-fuzhou|TAD1641GE|	189		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	xingguang-jiangsu|TAD1642GE|	179		1028	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	jianghao-genset|TAD1641GE|	179		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	xingguang-jiangsu|TAD1641GE|	174		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	world-power-fuzhou|TAD1642GE|	171		1028	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	mingbang-mbkl|TAD1642GE|	169		1028	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	jianghao-genset|TAD1642GE|	169		1028	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	meao-jiangsu|TAD1642GE|HCI544E	162		1028	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	haifeng-taizhou|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	taihai-taizhou|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	app-power-anpu|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	huadong-yangzhou|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	keypower|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	liangzi-yangzhou|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	fukangsi-yangzhou|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	bdadl-shanghai|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	pengpai-yangzhou|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	pengpai-yangzhou|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	vantek-jiangsu|TAD1641GE|	138		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	haifeng-taizhou|TAD1642GE|	126		1028	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	app-power-anpu|TAD1642GE|	126		1028	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	walter-yangzhou|TAD1641GE|	126		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	taihai-taizhou|TAD1642GE|	126		1028	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	bdadl-shanghai|TAD1642GE|	126		1028	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	pengpai-yangzhou|TAD1642GE|	126		1028	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	liangzi-yangzhou|TAD1642GE|	126		1028	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	vantek-jiangsu|TAD1641GE|	125		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	vantek-jiangsu|TAD1642GE|	120		1028	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	fukangsi-yangzhou|TAD1642GE|	119		1028	compr
+gộp-trước-sửa↔sau	IB2300092659#0	all: bớt	pengpai-yangzhou|TAD1642GE|	119		1028	compr
+gộp-trước-sửa↔sau	IB2300092659#0	top: vào (chọn lại, cùng điểm)	voltgent|6ETAA128G3101|		229		không-winco
+gộp-trước-sửa↔sau	IB2300092659#0	top: vào (chọn lại, cùng điểm)	victory-generator|TAD1650GE|		229	1026	winco-khác
+gộp-trước-sửa↔sau	IB2300092659#0	top: rời (bị loại)	kaihua-genset|TAD1641GE|S5L1DC4	287		1027	compr
+gộp-trước-sửa↔sau	IB2300092659#0	top: rời (bị loại)	dingbo|TAD1641GE|LSA472M7	284		1027	compr
+gộp-trước-sửa↔sau	IB2400041536#0	all: bớt	xingguang-jiangsu|TAD1641GE|	173		1027	compr
+gộp-trước-sửa↔sau	IB2400041536#0	top: vào (chọn lại, cùng điểm)	jet-power|TAD1650GE|ECO402S4C		259	1026	winco-khác
+gộp-trước-sửa↔sau	IB2400041536#0	top: rời (chọn lại, cùng điểm)	elitech-power|YC6T600LD20|	189			không-winco
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	dingbo|TAD1641GE|LSA472M7	284		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	sr-genset|TAD1641GE|S5L1DC4	232		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	kaihua-genset|TAD1641GE|	229		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	kaihua-genset|TAD1641GE|	229		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	powerzoo|TAD1641GE|	229		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	kaichen-jiangsu|TAD1641GE|	216		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	kaihua-genset|TAD1642GE|	216		1028	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	kaihua-genset|TAD1642GE|	216		1028	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	meao-jiangsu|TAD1641GE|HCI544D	194		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	mingbang-mbkl|TAD1641GE|	189		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	world-power-fuzhou|TAD1641GE|	189		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	xingguang-jiangsu|TAD1642GE|	179		1028	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	jianghao-genset|TAD1641GE|	179		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	xingguang-jiangsu|TAD1641GE|	174		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	world-power-fuzhou|TAD1642GE|	171		1028	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	mingbang-mbkl|TAD1642GE|	169		1028	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	jianghao-genset|TAD1642GE|	169		1028	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	meao-jiangsu|TAD1642GE|HCI544E	162		1028	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	haifeng-taizhou|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	taihai-taizhou|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	app-power-anpu|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	huadong-yangzhou|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	liangzi-yangzhou|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	fukangsi-yangzhou|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	bdadl-shanghai|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	pengpai-yangzhou|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	pengpai-yangzhou|TAD1641GE|	139		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	vantek-jiangsu|TAD1641GE|	138		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	haifeng-taizhou|TAD1642GE|	126		1028	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	app-power-anpu|TAD1642GE|	126		1028	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	walter-yangzhou|TAD1641GE|	126		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	taihai-taizhou|TAD1642GE|	126		1028	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	bdadl-shanghai|TAD1642GE|	126		1028	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	pengpai-yangzhou|TAD1642GE|	126		1028	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	liangzi-yangzhou|TAD1642GE|	126		1028	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	vantek-jiangsu|TAD1641GE|	125		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	vantek-jiangsu|TAD1642GE|	120		1028	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	fukangsi-yangzhou|TAD1642GE|	119		1028	compr
+gộp-trước-sửa↔sau	IB2500474803#0	all: bớt	pengpai-yangzhou|TAD1642GE|	119		1028	compr
+gộp-trước-sửa↔sau	IB2500474803#0	top: vào (chọn lại, cùng điểm)	rcg-power|TAD1641GEB|S5L1DC4		223		không-winco
+gộp-trước-sửa↔sau	IB2500474803#0	top: vào (chọn lại, cùng điểm)	jet-power|K25G829D|JET544D		221		không-winco
+gộp-trước-sửa↔sau	IB2500474803#0	top: rời (bị loại)	dingbo|TAD1641GE|LSA472M7	284		1027	compr
+gộp-trước-sửa↔sau	IB2500474803#0	top: rời (bị loại)	sr-genset|TAD1641GE|S5L1DC4	232		1027	compr
+gộp-trước-sửa↔sau	IB2600478079#0	all: bớt	xingguang-jiangsu|TAD1641GE|	170		1027	compr
+main↔sau	IB2200004914#0	all: bớt	cgm-italia|NEF67TE2PV|	69		1021	compr
+main↔sau	IB2200004914#0	all: bớt	sr-genset|NEF67TE2PV|UCI274G	174		1021,1042	compr+winco-khác
+main↔sau	IB2200005800#0	all: điểm +18	kachai-hangzhou|6ETAA118G21|S4L1DD	170	188	1061	winco-khác
+main↔sau	IB2200016199#1	all: điểm +15	welland-power|403A15G2|S1L2J1	168	183	1031,1047	winco-khác
+main↔sau	IB2200022333#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	471	474	1025,1059	winco-khác
+main↔sau	IB2200022333#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	471	474	1025,1059	winco-khác
+main↔sau	IB2200022333#0	all: điểm +3	rcg-power|6ZTAA13G2|S4L1DG4	435	438	1025,1059	winco-khác
+main↔sau	IB2200022333#0	all: điểm +3	rcg-power|QSZ13G2|S4L1DG4	435	438	1025,1059	winco-khác
+main↔sau	IB2200022333#0	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	435	438	1025,1059	winco-khác
+main↔sau	IB2200022333#0	all: điểm +3	rcg-power|DP158LC|S4L1DG4	431	434	1025,1059	winco-khác
+main↔sau	IB2200022333#0	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	429	432	1025,1059	winco-khác
+main↔sau	IB2200022333#0	all: điểm +8	rise-power|TAD1353GE|	407	415	1025	winco-khác
+main↔sau	IB2200022333#0	all: điểm +8	victory-generator|TAD1353GE|	407	415	1025	winco-khác
+main↔sau	IB2200022333#0	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	185	188	1025,1059	winco-khác
+main↔sau	IB2200022333#0	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2200022333#0	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	181	184	1025,1026,1059	winco-khác
+main↔sau	IB2200022333#0	all: điểm +3	long-gen|KTA19G3|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2200022333#0	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2200022333#0	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2200022333#0	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2200022333#0	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	157	165	1025	winco-khác
+main↔sau	IB2200026268#1	all: điểm +18	ade-power|4BTAA33G14|UCI224C	173	191	1033	winco-khác
+main↔sau	IB2200026268#1	all: thêm	winco|F34TE1WS550|S1L2K1		287	1032,1033,1034	winco-khác
+main↔sau	IB2200026268#1	all: thêm	winco|F5C|S1L2K		274	1055,1056	winco-khác
+main↔sau	IB2200026268#1	all: thêm	winco|F5C|S1L2K		274	1055,1056	winco-khác
+main↔sau	IB2200026268#1	all: thêm	winco|F34TE1WS550|UCI224C		264	1032,1033,1034	winco-khác
+main↔sau	IB2200026268#1	all: thêm	winco|F34TE1WS550|S1L2K1		262	1032,1033,1034	winco-khác
+main↔sau	IB2200026268#1	all: thêm	winco|F34TE1WS550|S1L2K1		262	1032,1033,1034	winco-khác
+main↔sau	IB2200026268#1	all: thêm	winco|F34TE1WS550|S1L2K1		262	1032,1033,1034	winco-khác
+main↔sau	IB2200026268#1	all: thêm	winco|F34TE1WS550|S1L2K1		262	1032,1033,1034	winco-khác
+main↔sau	IB2200026268#1	all: thêm	winco|F34TE1WS550|UCI224E		252	1032,1033,1034	winco-khác
+main↔sau	IB2200026268#1	all: thêm	winco|N45SM1X|		224	1015,1016	winco-khác
+main↔sau	IB2200026268#1	all: thêm	winco|N45SM1X|		199	1015,1016	winco-khác
+main↔sau	IB2200026268#1	all: thêm	winco|N45SM1X|		199	1015,1016	winco-khác
+main↔sau	IB2200026268#1	all: thêm	winco|N45SM1X|		199	1015,1016	winco-khác
+main↔sau	IB2200026268#1	all: thêm	winco|N45SM1X|		199	1015,1016	winco-khác
+main↔sau	IB2200026268#1	all: thêm	winco|N45SM1X|		194	1015,1016	winco-khác
+main↔sau	IB2200026268#1	top: đổi điểm	ade-power|4BTAA33G14|UCI224C	173	191	1033	winco-khác
+main↔sau	IB2200029720#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	269	275	1034	winco-khác
+main↔sau	IB2200029720#0	all: điểm +6	jet-power|1103A33TG2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200029720#0	all: điểm +6	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200029720#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200029720#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200029720#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200029720#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200029720#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200029720#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200029720#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200029720#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200029720#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2200029720#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2200029720#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2200029720#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2200029720#0	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2200029720#0	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2200029720#0	all: điểm +18	sanq-power|4BTA39G2|UCI224C	259	277	1033	winco-khác
+main↔sau	IB2200029720#0	all: điểm +6	uleengen|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200029720#0	all: điểm +6	uleengen|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200029720#0	all: điểm +6	uleengen|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200029720#0	all: điểm +56	legapower|N45SM1X|	71	127	1015,1016	winco-khác
+main↔sau	IB2200034488#3	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	167	231	1021,1042	compr+winco-khác
+main↔sau	IB2200038691#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2200038751#0	all: điểm +6	jet-power|1103A33TG2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2200038751#0	all: điểm +6	wintpower|4DX2378D|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2200038751#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2200038751#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2200038751#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2200038751#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2200038751#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2200038751#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2200038751#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2200038751#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2200038751#0	all: điểm +6	sanq-power|1103A33TG2|UCI224E	268	274	1034	winco-khác
+main↔sau	IB2200038751#0	all: điểm +6	stone-power|4BTA39G11|UCI224E	264	270	1034	winco-khác
+main↔sau	IB2200038751#0	all: điểm +6	sanq-power|S38G7|UCI224E	249	255	1034	winco-khác
+main↔sau	IB2200038751#0	all: điểm +6	sanq-power|S38G7|UCI224E	249	255	1034	winco-khác
+main↔sau	IB2200038751#0	all: điểm +6	wintpower|1004TG|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2200038751#0	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	191	197	1034	winco-khác
+main↔sau	IB2200038751#0	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	191	197	1034	winco-khác
+main↔sau	IB2200038751#0	all: điểm +6	long-gen|4BTA39G2|UCI224E	174	180	1034	winco-khác
+main↔sau	IB2200038751#0	all: điểm +6	long-gen|4TNV106TGGE|UCI224E	154	160	1034	winco-khác
+main↔sau	IB2200038751#0	top: vào (điểm đổi)	camda-generator|4BTA39G2|UCI224E		287	1034	winco-khác
+main↔sau	IB2200038751#0	top: vào (điểm đổi)	stone-power|4BTA39G2|UCI224E		287	1034	winco-khác
+main↔sau	IB2200038751#0	top: vào (điểm đổi)	stone-power|4BTA39G11|UCI224E		270	1034	winco-khác
+main↔sau	IB2200038751#0	top: vào (chọn lại, cùng điểm)	uleengen|Y4105ZLD|224E		265		không-winco
+main↔sau	IB2200038751#0	top: rời (chọn lại, cùng điểm)	stone-power|4BTA39G2|UCI224D	287		1048,1049	winco-khác
+main↔sau	IB2200038751#0	top: rời (chọn lại, cùng điểm)	kaihua-genset|4BTA39G2|S1L2Y1	287			không-winco
+main↔sau	IB2200038751#0	top: rời (chọn lại, cùng điểm)	uleengen|4BTA39G2|S1L2Y1	287			không-winco
+main↔sau	IB2200038751#0	top: rời (chọn lại, cùng điểm)	jet-power|4110/125Z09D|JET224E/48KW	264			không-winco
+main↔sau	IB2200038751#0	top: đổi điểm	jet-power|1103A33TG2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2200038751#0	top: đổi điểm	wintpower|4DX2378D|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2200038751#0	top: đổi điểm	hosem-power|BF4M2012|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2200039869#0	all: điểm +32	simpson-power|GX630|	76	108	1067,1068,1069	winco-khác
+main↔sau	IB2200040782#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	1269	1275	1034	winco-khác
+main↔sau	IB2200040782#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	1261	1267	1034	winco-khác
+main↔sau	IB2200040782#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	1261	1267	1034	winco-khác
+main↔sau	IB2200040782#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	1261	1267	1034	winco-khác
+main↔sau	IB2200040782#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	1261	1267	1034	winco-khác
+main↔sau	IB2200040782#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	1261	1267	1034	winco-khác
+main↔sau	IB2200040782#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	1261	1267	1034	winco-khác
+main↔sau	IB2200040782#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	1261	1267	1034	winco-khác
+main↔sau	IB2200040782#0	all: điểm +6	jet-power|1103A33TG2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200040782#0	all: điểm +6	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200040782#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200040782#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2200040782#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2200040782#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2200040782#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2200040782#0	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2200040782#0	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2200043601#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	269	275	1034	winco-khác
+main↔sau	IB2200043601#0	all: điểm +6	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200043601#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200043601#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200043601#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200043601#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200043601#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200043601#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200043601#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200043601#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200043601#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2200043601#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2200043601#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2200043601#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2200043601#0	top: đổi điểm	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200043601#0	top: đổi điểm	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2200046063#0	all: điểm +15	welland-power|403A15G1|S1L2J1	169	184	1031,1047	winco-khác
+main↔sau	IB2200046063#1	all: điểm +15	welland-power|403A15G2|S1L2J1	181	196	1031,1047	winco-khác
+main↔sau	IB2200049404#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2200049404#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2200049404#0	all: điểm +3	rcg-power|6ZTAA13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2200049404#0	all: điểm +3	rcg-power|QSZ13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2200049404#0	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2200049404#0	all: điểm +3	rcg-power|DP158LC|S4L1DG4	231	234	1025,1059	winco-khác
+main↔sau	IB2200049404#0	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	229	232	1025,1059	winco-khác
+main↔sau	IB2200049404#0	all: điểm +8	rise-power|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2200049404#0	all: điểm +8	victory-generator|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2200049404#0	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	185	188	1025,1059	winco-khác
+main↔sau	IB2200049404#0	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2200049404#0	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	181	184	1025,1026,1059	winco-khác
+main↔sau	IB2200049404#0	all: điểm +3	long-gen|KTA19G3|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2200049404#0	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2200049404#0	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2200049404#0	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2200049404#0	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	157	165	1025	winco-khác
+main↔sau	IB2200052716#0	all: điểm +32	simpson-power|GX630|	69	101	1067,1068,1069	winco-khác
+main↔sau	IB2200053768#0	all: điểm +15	welland-power|403A15G2|S1L2J1	173	188	1031,1047	winco-khác
+main↔sau	IB2200054989#0	all: điểm +32	simpson-power|GX630|	62	94	1067,1068,1069	winco-khác
+main↔sau	IB2200060447#0	all: điểm +18	kachai-hangzhou|6ETAA118G21|S4L1DD	162	180	1061	winco-khác
+main↔sau	IB2200062073#1	all: điểm +15	fdk-energy|4B39G12|S1L2J1	272	287	1031,1047	winco-khác
+main↔sau	IB2200062073#1	all: điểm +18	fdk-energy|4BT39G2|S1L2K1	242	260	1032	winco-khác
+main↔sau	IB2200062073#1	all: điểm +18	fdk-energy|4BT39G2|S1L2K1	242	260	1032	winco-khác
+main↔sau	IB2200062073#1	all: điểm +18	fdk-energy|4BT39G1|S1L2K1	242	260	1032	winco-khác
+main↔sau	IB2200062073#1	all: điểm +18	fdk-energy|QSB39G33|S1L2K1	242	260	1032	winco-khác
+main↔sau	IB2200062073#1	all: điểm +15	uleengen|4BT39G1|S1L2J1	245	260	1031,1047	winco-khác
+main↔sau	IB2200062073#1	all: điểm +15	uleengen|4BT39G1|S1L2J1	245	260	1031,1047	winco-khác
+main↔sau	IB2200062073#1	all: điểm +15	uleengen|4BT39G1|S1L2J1	245	260	1031,1047	winco-khác
+main↔sau	IB2200062073#1	all: điểm +15	rcg-power|4BT39G1|S1L2J1	215	230	1031,1047	winco-khác
+main↔sau	IB2200062073#1	all: điểm +18	rcg-power|4M08G10D3/5|S1L2K1	202	220	1032	winco-khác
+main↔sau	IB2200062073#1	all: điểm +18	sr-genset|4BT39G1|S1L2K1	196	214	1032	winco-khác
+main↔sau	IB2200062073#1	all: điểm +18	rcg-power|4BT39G1|S1L2K1	196	214	1032	winco-khác
+main↔sau	IB2200062073#1	all: điểm +18	penlucky|4BT39G1|S1L2K1	196	214	1032	winco-khác
+main↔sau	IB2200062073#1	all: điểm +18	sr-genset|R24MSFS0140A01|S1L2K1	178	196	1032	winco-khác
+main↔sau	IB2200062073#1	all: điểm +15	long-gen|4B39G12|S1L2J1	179	194	1031,1047	winco-khác
+main↔sau	IB2200062073#1	all: điểm +15	long-gen|4B39G12|S1L2J1	165	180	1031,1047	winco-khác
+main↔sau	IB2200062073#1	all: điểm +18	long-gen|4BT39G2|S1L2K1	146	164	1032	winco-khác
+main↔sau	IB2200062073#1	all: điểm +18	long-gen|4BT39G1|S1L2K1	146	164	1032	winco-khác
+main↔sau	IB2200062073#1	all: điểm +18	baifa-power|QSB39G33|S1L2K1	146	164	1032	winco-khác
+main↔sau	IB2200062073#1	all: điểm +18	kachai-hangzhou|BFM3T|S1L2K1	138	156	1032	winco-khác
+main↔sau	IB2200062073#1	all: điểm +18	kachai-hangzhou|4JB1TA|S1L2K1	130	148	1032	winco-khác
+main↔sau	IB2200062073#1	all: điểm +15	long-gen|V3300TE2BG2CHN1|S1L2J1	121	136	1031,1047	winco-khác
+main↔sau	IB2200062073#1	all: điểm +15	long-gen|4TNV98GGECC|S1L2J1	101	116	1031,1047	winco-khác
+main↔sau	IB2200062073#1	all: điểm +18	long-gen|4TNV98TGGECC|S1L2K1	82	100	1032	winco-khác
+main↔sau	IB2200062073#1	top: vào (điểm đổi)	fdk-energy|4BT39G2|S1L2K1		260	1032	winco-khác
+main↔sau	IB2200062073#1	top: rời (chọn lại, cùng điểm)	camda-generator|4BT39G2|PI144H	252			không-winco
+main↔sau	IB2200062073#1	top: đổi điểm	fdk-energy|4B39G12|S1L2J1	272	287	1031,1047	winco-khác
+main↔sau	IB2200067764#0	all: bớt	sr-genset|NEF67TE2PV|UCI274G	374		1021,1042	compr+winco-khác
+main↔sau	IB2200067764#0	top: vào (chọn lại, cùng điểm)	elitech-power|1006CP6TAG3|		365		không-winco
+main↔sau	IB2200067764#0	top: rời (bị loại)	sr-genset|NEF67TE2PV|UCI274G	374		1021,1042	compr+winco-khác
+main↔sau	IB2200069142#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2200069142#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2200069142#0	all: điểm +3	rcg-power|6ZTAA13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2200069142#0	all: điểm +3	rcg-power|QSZ13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2200069142#0	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2200069142#0	all: điểm +3	rcg-power|DP158LC|S4L1DG4	231	234	1025,1059	winco-khác
+main↔sau	IB2200069142#0	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	229	232	1025,1059	winco-khác
+main↔sau	IB2200069142#0	all: điểm +8	rise-power|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2200069142#0	all: điểm +8	victory-generator|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2200069142#0	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	185	188	1025,1059	winco-khác
+main↔sau	IB2200069142#0	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2200069142#0	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	181	184	1025,1026,1059	winco-khác
+main↔sau	IB2200069142#0	all: điểm +3	long-gen|KTA19G3|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2200069142#0	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2200069142#0	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2200069142#0	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2200069142#0	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	157	165	1025	winco-khác
+main↔sau	IB2200069142#0	all: điểm +8	awt-aiweite|TAD1353GE|	179	187	1025	winco-khác
+main↔sau	IB2200069142#0	all: điểm +8	baifa-power|TAD1353GE|S4L1DF41	175	183	1025	winco-khác
+main↔sau	IB2200069142#0	all: điểm +8	deman-power|TAD1353GE|	167	175	1025	winco-khác
+main↔sau	IB2200069142#1	all: điểm +24	weichai-power|6M33G8D2/6|	122	146	1030	winco-khác
+main↔sau	IB2200069185#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	667	731	1021,1042	compr+winco-khác
+main↔sau	IB2200069185#0	top: đổi điểm	sr-genset|NEF67TE2PV|UCI274G	667	731	1021,1042	compr+winco-khác
+main↔sau	IB2200074313#0	all: điểm +24	weichai-power|6M33G8D2/6|	121	145	1030	winco-khác
+main↔sau	IB2200074392#0	all: điểm +32	simpson-power|GX630|	62	94	1067,1068,1069	winco-khác
+main↔sau	IB2200075147#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	176	240	1021,1042	compr+winco-khác
+main↔sau	IB2200083057#0	all: điểm +18	ade-power|KTAA19G6|HCI534E	238	256	1027	compr
+main↔sau	IB2200083057#0	top: vào (điểm đổi)	ade-power|KTAA19G6|HCI534E		256	1027	compr
+main↔sau	IB2200083057#0	top: rời (chọn lại, cùng điểm)	acepow-fuan|KTAA19G6|HC534E	254			không-winco
+main↔sau	IB2200094981#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	244	247	1025,1059	winco-khác
+main↔sau	IB2200098082#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2200098082#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2200098082#0	all: điểm +3	rcg-power|6ZTAA13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2200098082#0	all: điểm +3	rcg-power|QSZ13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2200098082#0	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2200098082#0	all: điểm +3	rcg-power|DP158LC|S4L1DG4	231	234	1025,1059	winco-khác
+main↔sau	IB2200098082#0	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	229	232	1025,1059	winco-khác
+main↔sau	IB2200098082#0	all: điểm +8	rise-power|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2200098082#0	all: điểm +8	victory-generator|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2200098082#0	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	185	188	1025,1059	winco-khác
+main↔sau	IB2200098082#0	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2200098082#0	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	181	184	1025,1026,1059	winco-khác
+main↔sau	IB2200098082#0	all: điểm +3	long-gen|KTA19G3|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2200098082#0	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2200098082#0	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2200098082#0	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2200098082#0	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	157	165	1025	winco-khác
+main↔sau	IB2200098082#0	all: điểm +8	awt-aiweite|TAD1353GE|	179	187	1025	winco-khác
+main↔sau	IB2200098082#0	all: điểm +8	baifa-power|TAD1353GE|S4L1DF41	175	183	1025	winco-khác
+main↔sau	IB2200098082#0	all: điểm +8	deman-power|TAD1353GE|	167	175	1025	winco-khác
+main↔sau	IB2200101576#0	all: điểm +18	ade-power|KTAA19G6|HCI534E	238	256	1027	compr
+main↔sau	IB2200101576#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2200101576#0	top: đổi điểm	ade-power|KTAA19G6|HCI534E	238	256	1027	compr
+main↔sau	IB2300002060#1	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2300010852#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2300010852#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2300010852#0	all: điểm +3	rcg-power|6ZTAA13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2300010852#0	all: điểm +3	rcg-power|QSZ13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2300010852#0	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2300010852#0	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	229	232	1025,1059	winco-khác
+main↔sau	IB2300010852#0	all: điểm +8	rise-power|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2300010852#0	all: điểm +8	victory-generator|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2300010852#0	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	185	188	1025,1059	winco-khác
+main↔sau	IB2300010852#0	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2300010852#0	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	181	184	1025,1026,1059	winco-khác
+main↔sau	IB2300010852#0	all: điểm +3	long-gen|KTA19G3|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2300010852#0	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2300010852#0	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2300010852#0	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2300010852#0	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	157	165	1025	winco-khác
+main↔sau	IB2300010852#0	all: điểm +8	awt-aiweite|TAD1353GE|	179	187	1025	winco-khác
+main↔sau	IB2300010852#0	all: điểm +8	baifa-power|TAD1353GE|S4L1DF41	175	183	1025	winco-khác
+main↔sau	IB2300010852#0	all: điểm +8	deman-power|TAD1353GE|	167	175	1025	winco-khác
+main↔sau	IB2300015591#0	all: điểm +24	weichai-power|6M33G8D2/6|	121	145	1030	winco-khác
+main↔sau	IB2300016900#1	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	174	238	1021,1042	compr+winco-khác
+main↔sau	IB2300022380#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	481	487	1034	winco-khác
+main↔sau	IB2300022380#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	481	487	1034	winco-khác
+main↔sau	IB2300022380#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	481	487	1034	winco-khác
+main↔sau	IB2300022380#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	481	487	1034	winco-khác
+main↔sau	IB2300022380#0	all: điểm +6	wintpower|1004TG|UCI224E	445	451	1034	winco-khác
+main↔sau	IB2300022380#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300022380#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300022380#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300022380#0	all: điểm +6	long-gen|4BTA39G2|UCI224E	174	180	1034	winco-khác
+main↔sau	IB2300022380#0	all: điểm +6	long-gen|4TNV106TGGE|UCI224E	154	160	1034	winco-khác
+main↔sau	IB2300022380#0	top: vào (điểm đổi)	camda-generator|4BTA39G2|UCI224E		487	1034	winco-khác
+main↔sau	IB2300022380#0	top: vào (điểm đổi)	stone-power|4BTA39G2|UCI224E		487	1034	winco-khác
+main↔sau	IB2300022380#0	top: rời (chọn lại, cùng điểm)	kaihua-genset|4BTA39G2|S1L2Y1	487			không-winco
+main↔sau	IB2300022380#0	top: rời (chọn lại, cùng điểm)	uleengen|4BTA39G2|S1L2Y1	487			không-winco
+main↔sau	IB2300022380#0	top: đổi điểm	wintpower|1004TG|UCI224E	445	451	1034	winco-khác
+main↔sau	IB2300025731#0	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	532	535	1025,1059	winco-khác
+main↔sau	IB2300025731#0	all: điểm +8	rise-power|TAD1353GE|	510	518	1025	winco-khác
+main↔sau	IB2300025731#0	all: điểm +8	victory-generator|TAD1353GE|	510	518	1025	winco-khác
+main↔sau	IB2300025731#0	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	484	487	1025,1059	winco-khác
+main↔sau	IB2300025731#0	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	484	487	1025,1026,1059	winco-khác
+main↔sau	IB2300025731#0	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	460	468	1025	winco-khác
+main↔sau	IB2300025731#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	274	277	1025,1059	winco-khác
+main↔sau	IB2300025731#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	274	277	1025,1059	winco-khác
+main↔sau	IB2300025731#0	all: điểm +3	rcg-power|6ZTAA13G2|S4L1DG4	237	240	1025,1059	winco-khác
+main↔sau	IB2300025731#0	all: điểm +3	rcg-power|QSZ13G2|S4L1DG4	237	240	1025,1059	winco-khác
+main↔sau	IB2300025731#0	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	237	240	1025,1059	winco-khác
+main↔sau	IB2300025731#0	all: điểm +3	rcg-power|DP158LC|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2300025731#0	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	187	190	1025,1059	winco-khác
+main↔sau	IB2300025731#0	all: điểm +3	long-gen|KTA19G3|S4L1DG4	184	187	1025,1059	winco-khác
+main↔sau	IB2300025731#0	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	184	187	1025,1059	winco-khác
+main↔sau	IB2300025731#0	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	178	181	1025,1059	winco-khác
+main↔sau	IB2300025731#0	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	178	181	1025,1059	winco-khác
+main↔sau	IB2300025731#0	all: điểm +8	awt-aiweite|TAD1353GE|	481	489	1025	winco-khác
+main↔sau	IB2300025731#0	all: điểm +8	baifa-power|TAD1353GE|S4L1DF41	478	486	1025	winco-khác
+main↔sau	IB2300025731#0	all: điểm +8	deman-power|TAD1353GE|	470	478	1025	winco-khác
+main↔sau	IB2300025731#0	top: đổi điểm	sr-genset|TAD1345GEB|S4L1DG4	532	535	1025,1059	winco-khác
+main↔sau	IB2300025731#0	top: đổi điểm	rise-power|TAD1353GE|	510	518	1025	winco-khác
+main↔sau	IB2300025731#0	top: đổi điểm	victory-generator|TAD1353GE|	510	518	1025	winco-khác
+main↔sau	IB2300027073#1	all: thêm	winco|GX160|		167	1063	winco-khác
+main↔sau	IB2300027073#1	top: vào (dòng mới)	winco|GX160|		167	1063	winco-khác
+main↔sau	IB2300027073#3	all: điểm +15	welland-power|403A15G1|S1L2J1	164	179	1031,1047	winco-khác
+main↔sau	IB2300027073#3	top: vào (điểm đổi)	welland-power|403A15G1|S1L2J1		179	1031,1047	winco-khác
+main↔sau	IB2300027073#3	top: rời (chọn lại, cùng điểm)	welland-power|403A15G1|TAL042A	170			không-winco
+main↔sau	IB2300027083#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	469	475	1034	winco-khác
+main↔sau	IB2300027083#0	all: điểm +6	jet-power|1103A33TG2|UCI224E	461	467	1034	winco-khác
+main↔sau	IB2300027083#0	all: điểm +6	wintpower|4DX2378D|UCI224E	461	467	1034	winco-khác
+main↔sau	IB2300027083#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	461	467	1034	winco-khác
+main↔sau	IB2300027083#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	461	467	1034	winco-khác
+main↔sau	IB2300027083#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	461	467	1034	winco-khác
+main↔sau	IB2300027083#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	461	467	1034	winco-khác
+main↔sau	IB2300027083#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	461	467	1034	winco-khác
+main↔sau	IB2300027083#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	444	450	1034	winco-khác
+main↔sau	IB2300027083#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300027083#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300027083#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300027083#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2300027083#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2300027083#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2300027083#0	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2300027083#0	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2300031444#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2300031541#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2300034820#0	all: điểm +18	fdk-energy|4BT39G2|S1L2K1	249	267	1032	winco-khác
+main↔sau	IB2300034820#0	all: điểm +18	fdk-energy|4BT39G2|S1L2K1	249	267	1032	winco-khác
+main↔sau	IB2300034820#0	all: điểm +18	fdk-energy|4BT39G1|S1L2K1	249	267	1032	winco-khác
+main↔sau	IB2300034820#0	all: điểm +18	fdk-energy|QSB39G33|S1L2K1	249	267	1032	winco-khác
+main↔sau	IB2300034820#0	all: điểm +15	uleengen|WP23D40E200|S1L2J1	252	267	1031,1047	winco-khác
+main↔sau	IB2300034820#0	all: điểm +15	uleengen|WP23D40E200|S1L2J1	252	267	1031,1047	winco-khác
+main↔sau	IB2300034820#0	all: điểm +15	uleengen|WP23D40E200|S1L2J1	252	267	1031,1047	winco-khác
+main↔sau	IB2300034820#0	all: điểm +15	uleengen|4BT39G1|S1L2J1	252	267	1031,1047	winco-khác
+main↔sau	IB2300034820#0	all: điểm +15	uleengen|4BT39G1|S1L2J1	252	267	1031,1047	winco-khác
+main↔sau	IB2300034820#0	all: điểm +15	uleengen|4BT39G1|S1L2J1	252	267	1031,1047	winco-khác
+main↔sau	IB2300034820#0	all: điểm +15	rcg-power|4M06G35/5|S1L2J1	228	243	1031,1047	winco-khác
+main↔sau	IB2300034820#0	all: điểm +15	rcg-power|4BT39G1|S1L2J1	220	235	1031,1047	winco-khác
+main↔sau	IB2300034820#0	all: điểm +18	rcg-power|4M08G10D3/5|S1L2K1	209	227	1032	winco-khác
+main↔sau	IB2300034820#0	all: điểm +18	sr-genset|R24MSFS0140A01|S1L2K1	185	203	1032	winco-khác
+main↔sau	IB2300034820#0	all: điểm +15	long-gen|4B39G12|S1L2J1	182	197	1031,1047	winco-khác
+main↔sau	IB2300034820#0	all: điểm +15	long-gen|4B39G12|S1L2J1	170	185	1031,1047	winco-khác
+main↔sau	IB2300034820#0	all: điểm +15	long-gen|V3300TE2BG2CHN1|S1L2J1	126	141	1031,1047	winco-khác
+main↔sau	IB2300034820#0	all: điểm +15	long-gen|4TNV98GGECC|S1L2J1	106	121	1031,1047	winco-khác
+main↔sau	IB2300034820#0	top: vào (điểm đổi)	fdk-energy|4BT39G2|S1L2K1		267	1032	winco-khác
+main↔sau	IB2300034820#0	top: vào (điểm đổi)	fdk-energy|4BT39G1|S1L2K1		267	1032	winco-khác
+main↔sau	IB2300034820#0	top: vào (điểm đổi)	fdk-energy|QSB39G33|S1L2K1		267	1032	winco-khác
+main↔sau	IB2300034820#0	top: rời (chọn lại, cùng điểm)	fdk-energy|YC4V55ZD20|NIANFENGNFS184H	249			không-winco
+main↔sau	IB2300034820#0	top: rời (chọn lại, cùng điểm)	dingbo|1103A33TG1|GM304	249			không-winco
+main↔sau	IB2300034820#0	top: rời (chọn lại, cùng điểm)	huaquan-power|YC4D60D21|UC224C	249			không-winco
+main↔sau	IB2300034820#0	top: đổi điểm	uleengen|WP23D40E200|S1L2J1	252	267	1031,1047	winco-khác
+main↔sau	IB2300034820#0	top: đổi điểm	uleengen|4BT39G1|S1L2J1	252	267	1031,1047	winco-khác
+main↔sau	IB2300036798#0	all: điểm +32	simpson-power|GX630|	62	94	1067,1068,1069	winco-khác
+main↔sau	IB2300046166#0	all: điểm +64	cgm-italia|NEF67TE2PV|	62	126	1021	compr
+main↔sau	IB2300046166#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	167	231	1021,1042	compr+winco-khác
+main↔sau	IB2300046166#1	all: điểm +3	rcg-power|6ZTAA13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2300046166#1	all: điểm +3	rcg-power|QSZ13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2300046166#1	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2300046166#1	all: điểm +8	rise-power|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2300046166#1	all: điểm +8	victory-generator|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2300046166#1	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	185	188	1025,1059	winco-khác
+main↔sau	IB2300046166#1	all: điểm +3	long-gen|KTA19G3|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2300046166#1	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2300046166#1	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2300046166#1	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2300046166#1	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2300046166#1	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2300046166#1	all: điểm +3	rcg-power|DP158LC|S4L1DG4	231	234	1025,1059	winco-khác
+main↔sau	IB2300046166#1	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	229	232	1025,1059	winco-khác
+main↔sau	IB2300046166#1	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2300046166#1	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	181	184	1025,1026,1059	winco-khác
+main↔sau	IB2300046166#1	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	157	165	1025	winco-khác
+main↔sau	IB2300046166#2	all: điểm +8	rise-power|TAD1353GE|	220	228	1025	winco-khác
+main↔sau	IB2300046166#2	all: điểm +8	victory-generator|TAD1353GE|	220	228	1025	winco-khác
+main↔sau	IB2300046166#2	all: điểm +3	long-gen|KTA19G3|S4L1DG4	194	197	1025,1059	winco-khác
+main↔sau	IB2300046166#2	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	194	197	1025,1059	winco-khác
+main↔sau	IB2300046166#2	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	188	191	1025,1059	winco-khác
+main↔sau	IB2300046166#2	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	188	191	1025,1059	winco-khác
+main↔sau	IB2300046166#2	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	284	287	1025,1059	winco-khác
+main↔sau	IB2300046166#2	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	284	287	1025,1059	winco-khác
+main↔sau	IB2300046166#2	all: điểm +3	rcg-power|TAD1345GEB|S4L1DG4	244	247	1025,1059	winco-khác
+main↔sau	IB2300046166#2	all: điểm +3	rcg-power|DP158LC|S4L1DG4	244	247	1025,1059	winco-khác
+main↔sau	IB2300046166#2	all: điểm +3	rcg-power|TAD1650GE|S4L1DG4	244	247	1025,1026,1059	winco-khác
+main↔sau	IB2300046166#2	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	242	245	1025,1059	winco-khác
+main↔sau	IB2300046166#2	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	194	197	1025,1059	winco-khác
+main↔sau	IB2300046166#2	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	194	197	1025,1026,1059	winco-khác
+main↔sau	IB2300046166#2	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	170	178	1025	winco-khác
+main↔sau	IB2300046166#3	all: điểm +18	ade-power|KTAA19G6|HCI534E	248	266	1027	compr
+main↔sau	IB2300046166#3	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	244	247	1025,1059	winco-khác
+main↔sau	IB2300046231#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	167	231	1021,1042	compr+winco-khác
+main↔sau	IB2300054246#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2300054246#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2300054246#0	all: điểm +3	rcg-power|6ZTAA13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2300054246#0	all: điểm +3	rcg-power|QSZ13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2300054246#0	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2300054246#0	all: điểm +3	rcg-power|DP158LC|S4L1DG4	231	234	1025,1059	winco-khác
+main↔sau	IB2300054246#0	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	229	232	1025,1059	winco-khác
+main↔sau	IB2300054246#0	all: điểm +8	rise-power|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2300054246#0	all: điểm +8	victory-generator|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2300054246#0	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	185	188	1025,1059	winco-khác
+main↔sau	IB2300054246#0	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2300054246#0	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	181	184	1025,1026,1059	winco-khác
+main↔sau	IB2300054246#0	all: điểm +3	long-gen|KTA19G3|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2300054246#0	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2300054246#0	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2300054246#0	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2300054246#0	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	157	165	1025	winco-khác
+main↔sau	IB2300054246#0	all: điểm +8	awt-aiweite|TAD1353GE|	179	187	1025	winco-khác
+main↔sau	IB2300054246#0	all: điểm +8	baifa-power|TAD1353GE|S4L1DF41	175	183	1025	winco-khác
+main↔sau	IB2300054246#0	all: điểm +8	deman-power|TAD1353GE|	167	175	1025	winco-khác
+main↔sau	IB2300056149#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2300057123#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	174	238	1021,1042	compr+winco-khác
+main↔sau	IB2300064290#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	174	238	1021,1042	compr+winco-khác
+main↔sau	IB2300067107#0	all: điểm +24	weichai-power|6M33G8D2/6|	125	149	1030	winco-khác
+main↔sau	IB2300067330#0	all: điểm +15	welland-power|403A15G1|S1L2J1	169	184	1031,1047	winco-khác
+main↔sau	IB2300083282#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	167	231	1021,1042	compr+winco-khác
+main↔sau	IB2300083611#0	all: điểm +6	long-gen|4TNV106TGGE|UCI224E	154	160	1034	winco-khác
+main↔sau	IB2300087393#0	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	181	184	1025,1026,1059	winco-khác
+main↔sau	IB2300089882#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300089882#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	269	275	1034	winco-khác
+main↔sau	IB2300089882#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300089882#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300089882#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300089882#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300089882#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300089882#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300089882#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300089882#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2300089882#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2300100562#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	167	231	1021,1042	compr+winco-khác
+main↔sau	IB2300100562#3	all: điểm +18	kachai-hangzhou|6ETAA118G21|S4L1DD	164	182	1061	winco-khác
+main↔sau	IB2300108940#0	all: điểm +32	simpson-power|GX630|	69	101	1067,1068,1069	winco-khác
+main↔sau	IB2300111838#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	167	231	1021,1042	compr+winco-khác
+main↔sau	IB2300117998#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	269	275	1034	winco-khác
+main↔sau	IB2300117998#0	all: điểm +6	jet-power|1103A33TG2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300117998#0	all: điểm +6	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300117998#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300117998#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300117998#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300117998#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300117998#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300117998#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300117998#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300117998#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300117998#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2300117998#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2300117998#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2300117998#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2300117998#0	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2300117998#0	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2300117998#0	top: vào (điểm đổi)	jet-power|1103A33TG2|UCI224E		267	1034	winco-khác
+main↔sau	IB2300117998#0	top: vào (điểm đổi)	wintpower|4DX2378D|UCI224E		267	1034	winco-khác
+main↔sau	IB2300117998#0	top: vào (điểm đổi)	hosem-power|BF4M2012|UCI224E		267	1034	winco-khác
+main↔sau	IB2300117998#0	top: rời (chọn lại, cùng điểm)	fdk-energy|1103A33TG2|S1L2Y1	267			không-winco
+main↔sau	IB2300117998#0	top: rời (chọn lại, cùng điểm)	wintpower|4TNV106GGE|UCI224D	263		1048,1049	winco-khác
+main↔sau	IB2300117998#0	top: rời (chọn lại, cùng điểm)	acepow-fuan|BFM3C|UC224D	261			không-winco
+main↔sau	IB2300119789#0	all: điểm +15	fdk-energy|4B39G12|S1L2J1	252	267	1031,1047	winco-khác
+main↔sau	IB2300119789#0	all: điểm +15	rcg-power|1103A33G|S1L2J1	212	227	1031,1047	winco-khác
+main↔sau	IB2300119789#0	all: điểm +15	rcg-power|4M06G35/5|S1L2J1	200	215	1031,1047	winco-khác
+main↔sau	IB2300119789#0	all: điểm +15	rcg-power|4BT39G1|S1L2J1	192	207	1031,1047	winco-khác
+main↔sau	IB2300119789#0	all: điểm +15	long-gen|4B39G12|S1L2J1	158	173	1031,1047	winco-khác
+main↔sau	IB2300119789#0	all: điểm +15	long-gen|4B39G12|S1L2J1	142	157	1031,1047	winco-khác
+main↔sau	IB2300119789#0	all: điểm +15	long-gen|V3300TE2BG2CHN1|S1L2J1	98	113	1031,1047	winco-khác
+main↔sau	IB2300119789#0	all: điểm +15	long-gen|4TNV98GGECC|S1L2J1	78	93	1031,1047	winco-khác
+main↔sau	IB2300119789#0	all: điểm +18	kaihua-genset|4B39G2|S0L2P	249	267	1054	winco-khác
+main↔sau	IB2300119789#0	all: điểm +15	kaihua-genset|1103A33G|S1L2J1	232	247	1031,1047	winco-khác
+main↔sau	IB2300119789#0	all: điểm +15	kaihua-genset|1103A33G|S1L2J1	232	247	1031,1047	winco-khác
+main↔sau	IB2300119789#0	all: điểm +15	uleengen|1103A33G|S1L2J1	232	247	1031,1047	winco-khác
+main↔sau	IB2300119789#0	all: điểm +15	uleengen|1103A33G|S1L2J1	232	247	1031,1047	winco-khác
+main↔sau	IB2300119789#0	all: điểm +15	uleengen|1103A33G|S1L2J1	232	247	1031,1047	winco-khác
+main↔sau	IB2300119789#0	all: điểm +15	uleengen|1103A33G|S1L2J1	232	247	1031,1047	winco-khác
+main↔sau	IB2300134577#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	269	275	1034	winco-khác
+main↔sau	IB2300134577#0	all: điểm +6	jet-power|1103A33TG2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300134577#0	all: điểm +6	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300134577#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300134577#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300134577#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300134577#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300134577#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300134577#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300134577#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300134577#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2300134577#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2300134577#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2300134577#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2300134577#0	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2300134577#0	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2300134577#0	top: vào (điểm đổi)	jet-power|1103A33TG2|UCI224E		267	1034	winco-khác
+main↔sau	IB2300134577#0	top: vào (điểm đổi)	wintpower|4DX2378D|UCI224E		267	1034	winco-khác
+main↔sau	IB2300134577#0	top: vào (điểm đổi)	hosem-power|BF4M2012|UCI224E		267	1034	winco-khác
+main↔sau	IB2300134577#0	top: rời (chọn lại, cùng điểm)	fdk-energy|1103A33TG2|S1L2Y1	267			không-winco
+main↔sau	IB2300134577#0	top: rời (chọn lại, cùng điểm)	wintpower|4TNV106GGE|UCI224D	263		1048,1049	winco-khác
+main↔sau	IB2300134577#0	top: rời (chọn lại, cùng điểm)	acepow-fuan|BFM3C|UC224D	261			không-winco
+main↔sau	IB2300134577#2	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	167	231	1021,1042	compr+winco-khác
+main↔sau	IB2300135189#0	all: điểm +18	ade-power|4BTAA33G14|UCI224C	173	191	1033	winco-khác
+main↔sau	IB2300139360#0	all: điểm +32	airman|4LE2T|	172	204	1054	winco-khác
+main↔sau	IB2300144900#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	167	231	1021,1042	compr+winco-khác
+main↔sau	IB2300153051#1	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	163	227	1021,1042	compr+winco-khác
+main↔sau	IB2300158312#0	all: điểm +64	cgm-italia|NEF67TE2PV|	62	126	1021	compr
+main↔sau	IB2300158312#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	167	231	1021,1042	compr+winco-khác
+main↔sau	IB2300165519#0	all: điểm +32	airman|4LE2T|	172	204	1054	winco-khác
+main↔sau	IB2300177056#0	all: điểm +15	fdk-energy|4B39G12|S1L2J1	252	267	1031,1047	winco-khác
+main↔sau	IB2300177056#0	all: điểm +15	rcg-power|1103A33G|S1L2J1	212	227	1031,1047	winco-khác
+main↔sau	IB2300177056#0	all: điểm +15	rcg-power|4M06G35/5|S1L2J1	200	215	1031,1047	winco-khác
+main↔sau	IB2300177056#0	all: điểm +15	rcg-power|4BT39G1|S1L2J1	192	207	1031,1047	winco-khác
+main↔sau	IB2300177056#0	all: điểm +15	long-gen|4B39G12|S1L2J1	158	173	1031,1047	winco-khác
+main↔sau	IB2300177056#0	all: điểm +15	long-gen|4B39G12|S1L2J1	142	157	1031,1047	winco-khác
+main↔sau	IB2300177056#0	all: điểm +15	long-gen|V3300TE2BG2CHN1|S1L2J1	98	113	1031,1047	winco-khác
+main↔sau	IB2300177056#0	all: điểm +15	long-gen|4TNV98GGECC|S1L2J1	78	93	1031,1047	winco-khác
+main↔sau	IB2300190927#1	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	167	231	1021,1042	compr+winco-khác
+main↔sau	IB2300193337#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	667	731	1021,1042	compr+winco-khác
+main↔sau	IB2300193337#0	top: đổi điểm	sr-genset|NEF67TE2PV|UCI274G	667	731	1021,1042	compr+winco-khác
+main↔sau	IB2300194791#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2300220577#0	all: điểm +18	kachai-hangzhou|6ETAA118G21|S4L1DD	162	180	1061	winco-khác
+main↔sau	IB2300230061#0	all: bớt	cgm-italia|NEF67TE2PV|	62		1021	compr
+main↔sau	IB2300230061#0	top: rời (bị loại)	cgm-italia|NEF67TE2PV|	62		1021	compr
+main↔sau	IB2300234954#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	174	238	1021,1042	compr+winco-khác
+main↔sau	IB2300236144#0	all: điểm +6	jet-power|1103A33TG2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300236144#0	all: điểm +6	wintpower|4DX2378D|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300236144#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300236144#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300236144#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300236144#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300236144#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300236144#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300236144#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300236144#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300236144#0	all: điểm +6	sanq-power|1103A33TG2|UCI224E	268	274	1034	winco-khác
+main↔sau	IB2300236144#0	all: điểm +6	stone-power|4BTA39G11|UCI224E	264	270	1034	winco-khác
+main↔sau	IB2300236144#0	all: điểm +6	sanq-power|S38G7|UCI224E	249	255	1034	winco-khác
+main↔sau	IB2300236144#0	all: điểm +6	sanq-power|S38G7|UCI224E	249	255	1034	winco-khác
+main↔sau	IB2300236144#0	all: điểm +6	wintpower|1004TG|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2300236144#0	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	191	197	1034	winco-khác
+main↔sau	IB2300236144#0	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	191	197	1034	winco-khác
+main↔sau	IB2300236144#0	all: điểm +6	long-gen|4BTA39G2|UCI224E	174	180	1034	winco-khác
+main↔sau	IB2300236144#0	all: điểm +6	long-gen|4TNV106TGGE|UCI224E	154	160	1034	winco-khác
+main↔sau	IB2300236144#0	top: vào (điểm đổi)	camda-generator|4BTA39G2|UCI224E		287	1034	winco-khác
+main↔sau	IB2300236144#0	top: vào (điểm đổi)	stone-power|4BTA39G2|UCI224E		287	1034	winco-khác
+main↔sau	IB2300236144#0	top: vào (chọn lại, cùng điểm)	kaihua-genset|1104A44TG1|UCI224F1		279		không-winco
+main↔sau	IB2300236144#0	top: vào (điểm đổi)	stone-power|4BTA39G11|UCI224E		270	1034	winco-khác
+main↔sau	IB2300236144#0	top: vào (chọn lại, cùng điểm)	uleengen|Y4105ZLD|224E		265		không-winco
+main↔sau	IB2300236144#0	top: rời (chọn lại, cùng điểm)	kaihua-genset|4BTA39G2|S1L2Y1	287			không-winco
+main↔sau	IB2300236144#0	top: rời (chọn lại, cùng điểm)	uleengen|4BTA39G2|S1L2Y1	287			không-winco
+main↔sau	IB2300236144#0	top: rời (chọn lại, cùng điểm)	jet-power|1104A44TG1|UCI224F	279			không-winco
+main↔sau	IB2300236144#0	top: rời (chọn lại, cùng điểm)	bobig-power|YD4EZLD|BW224E	264			không-winco
+main↔sau	IB2300236144#0	top: rời (chọn lại, cùng điểm)	acepow-fuan|YD4EZLD|UC224E	264			không-winco
+main↔sau	IB2300236144#0	top: đổi điểm	jet-power|1103A33TG2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300236144#0	top: đổi điểm	wintpower|4DX2378D|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300236144#0	top: đổi điểm	hosem-power|BF4M2012|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300237033#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2300237033#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2300237033#0	all: điểm +3	rcg-power|6ZTAA13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2300237033#0	all: điểm +3	rcg-power|QSZ13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2300237033#0	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2300237033#0	all: điểm +3	rcg-power|DP158LC|S4L1DG4	231	234	1025,1059	winco-khác
+main↔sau	IB2300237033#0	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	229	232	1025,1059	winco-khác
+main↔sau	IB2300237033#0	all: điểm +8	rise-power|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2300237033#0	all: điểm +8	victory-generator|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2300237033#0	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	185	188	1025,1059	winco-khác
+main↔sau	IB2300237033#0	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2300237033#0	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	181	184	1025,1026,1059	winco-khác
+main↔sau	IB2300237033#0	all: điểm +3	long-gen|KTA19G3|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2300237033#0	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2300237033#0	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2300237033#0	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2300237033#0	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	157	165	1025	winco-khác
+main↔sau	IB2300239791#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2300239791#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2300243355#1	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	284	287	1025,1059	winco-khác
+main↔sau	IB2300243355#1	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	284	287	1025,1059	winco-khác
+main↔sau	IB2300243355#1	all: điểm +3	rcg-power|TAD1345GEB|S4L1DG4	244	247	1025,1059	winco-khác
+main↔sau	IB2300243355#1	all: điểm +3	rcg-power|DP158LC|S4L1DG4	244	247	1025,1059	winco-khác
+main↔sau	IB2300243355#1	all: điểm +3	rcg-power|TAD1650GE|S4L1DG4	244	247	1025,1026,1059	winco-khác
+main↔sau	IB2300243355#1	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	242	245	1025,1059	winco-khác
+main↔sau	IB2300243355#1	all: điểm +8	rise-power|TAD1353GE|	220	228	1025	winco-khác
+main↔sau	IB2300243355#1	all: điểm +8	victory-generator|TAD1353GE|	220	228	1025	winco-khác
+main↔sau	IB2300243355#1	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	194	197	1025,1059	winco-khác
+main↔sau	IB2300243355#1	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	194	197	1025,1026,1059	winco-khác
+main↔sau	IB2300243355#1	all: điểm +3	long-gen|KTA19G3|S4L1DG4	194	197	1025,1059	winco-khác
+main↔sau	IB2300243355#1	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	194	197	1025,1059	winco-khác
+main↔sau	IB2300243355#1	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	188	191	1025,1059	winco-khác
+main↔sau	IB2300243355#1	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	188	191	1025,1059	winco-khác
+main↔sau	IB2300243355#1	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	170	178	1025	winco-khác
+main↔sau	IB2300247709#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	1481	1487	1034	winco-khác
+main↔sau	IB2300247709#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	1481	1487	1034	winco-khác
+main↔sau	IB2300247709#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	1481	1487	1034	winco-khác
+main↔sau	IB2300247709#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	1481	1487	1034	winco-khác
+main↔sau	IB2300247709#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	1481	1487	1034	winco-khác
+main↔sau	IB2300247709#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	1481	1487	1034	winco-khác
+main↔sau	IB2300247709#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	1481	1487	1034	winco-khác
+main↔sau	IB2300247709#0	all: điểm +6	long-gen|4BTA39G2|UCI224E	1174	1180	1034	winco-khác
+main↔sau	IB2300247709#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	881	887	1034	winco-khác
+main↔sau	IB2300247709#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	481	487	1034	winco-khác
+main↔sau	IB2300247709#0	all: điểm +6	stone-power|4BTA39G11|UCI224E	464	470	1034	winco-khác
+main↔sau	IB2300247709#0	all: điểm +6	wintpower|1004TG|UCI224E	444	450	1034	winco-khác
+main↔sau	IB2300247709#0	all: điểm +6	long-gen|4TNV106TGGE|UCI224E	154	160	1034	winco-khác
+main↔sau	IB2300247709#0	top: vào (điểm đổi)	yongcai-elecmama|4BTA39G2|UCI224E		1487	1034	winco-khác
+main↔sau	IB2300247709#0	top: vào (điểm đổi)	koten-power|4BTA39G2|UCI224E		1487	1034	winco-khác
+main↔sau	IB2300247709#0	top: vào (chọn lại, cùng điểm)	fdk-energy|YC4D90D34|NIANFENGNF224F		479		không-winco
+main↔sau	IB2300247709#0	top: rời (chọn lại, cùng điểm)	fdk-energy|4BTA39G2|S1L2Y1	1482			không-winco
+main↔sau	IB2300247709#0	top: rời (chọn lại, cùng điểm)	yongcai-elecmama|4BTA39G2|UCI224F	1482			không-winco
+main↔sau	IB2300247709#0	top: rời (chọn lại, cùng điểm)	bobig-power|R4105ZD|BW224E	448			không-winco
+main↔sau	IB2300247709#0	top: đổi điểm	camda-generator|4BTA39G2|UCI224E	1481	1487	1034	winco-khác
+main↔sau	IB2300247709#0	top: đổi điểm	stone-power|4BTA39G2|UCI224E	1481	1487	1034	winco-khác
+main↔sau	IB2300247709#0	top: đổi điểm	sanq-power|4BTA39G2|UCI224E	1481	1487	1034	winco-khác
+main↔sau	IB2300247709#0	top: đổi điểm	hosem-power|BF4M2012|UCI224E	481	487	1034	winco-khác
+main↔sau	IB2300247709#0	top: đổi điểm	stone-power|4BTA39G11|UCI224E	464	470	1034	winco-khác
+main↔sau	IB2300247709#0	top: đổi điểm	wintpower|1004TG|UCI224E	444	450	1034	winco-khác
+main↔sau	IB2300252701#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2300253227#1	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	167	231	1021,1042	compr+winco-khác
+main↔sau	IB2300260615#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2300261152#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300261152#0	all: điểm +6	uleengen|4BTA39G11|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300261152#0	all: điểm +6	uleengen|4BTA39G11|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300261152#0	all: điểm +6	uleengen|4BTA39G11|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300261152#0	all: điểm +6	uleengen|1104A44TG1|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300261152#0	all: điểm +6	uleengen|1104A44TG1|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300261152#0	all: điểm +6	uleengen|1104A44TG1|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300261152#0	all: điểm +6	uleengen|1104A44TG1|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2300262532#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	174	238	1021,1042	compr+winco-khác
+main↔sau	IB2300263053#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	244	247	1025,1059	winco-khác
+main↔sau	IB2300273061#1	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	174	238	1021,1042	compr+winco-khác
+main↔sau	IB2300274793#1	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2300274793#1	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2300274793#1	all: điểm +3	rcg-power|6ZTAA13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2300274793#1	all: điểm +3	rcg-power|QSZ13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2300274793#1	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2300274793#1	all: điểm +3	rcg-power|DP158LC|S4L1DG4	231	234	1025,1059	winco-khác
+main↔sau	IB2300274793#1	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	229	232	1025,1059	winco-khác
+main↔sau	IB2300274793#1	all: điểm +8	rise-power|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2300274793#1	all: điểm +8	victory-generator|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2300274793#1	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	185	188	1025,1059	winco-khác
+main↔sau	IB2300274793#1	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2300274793#1	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	181	184	1025,1026,1059	winco-khác
+main↔sau	IB2300274793#1	all: điểm +3	long-gen|KTA19G3|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2300274793#1	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2300274793#1	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2300274793#1	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2300274793#1	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	157	165	1025	winco-khác
+main↔sau	IB2300274793#2	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2300293049#0	all: điểm +32	simpson-power|GX630|	76	108	1067,1068,1069	winco-khác
+main↔sau	IB2300302196#0	all: điểm +24	weichai-power|6M33G8D2/6|	121	145	1030	winco-khác
+main↔sau	IB2300305484#0	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	181	184	1025,1026,1059	winco-khác
+main↔sau	IB2300305914#0	all: điểm +32	simpson-power|GX630|	57	89	1067,1068,1069	winco-khác
+main↔sau	IB2300319233#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2300327096#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	268	274	1034	winco-khác
+main↔sau	IB2300327096#0	all: điểm +6	jet-power|1103A33TG2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300327096#0	all: điểm +6	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300327096#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300327096#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300327096#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300327096#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300327096#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300327096#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300327096#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300327096#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2300327096#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	243	249	1034	winco-khác
+main↔sau	IB2300327096#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2300327096#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2300327096#0	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2300327096#0	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2300335322#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2300335322#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2300335322#0	all: điểm +3	rcg-power|6ZTAA13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2300335322#0	all: điểm +3	rcg-power|QSZ13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2300335322#0	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2300335322#0	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	229	232	1025,1059	winco-khác
+main↔sau	IB2300335322#0	all: điểm +8	rise-power|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2300335322#0	all: điểm +8	victory-generator|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2300335322#0	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	185	188	1025,1059	winco-khác
+main↔sau	IB2300335322#0	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2300335322#0	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	181	184	1025,1026,1059	winco-khác
+main↔sau	IB2300335322#0	all: điểm +3	long-gen|KTA19G3|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2300335322#0	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2300335322#0	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2300335322#0	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2300335322#0	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	157	165	1025	winco-khác
+main↔sau	IB2300340274#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	167	231	1021,1042	compr+winco-khác
+main↔sau	IB2300343943#0	all: điểm +32	airman|4LE2T|	193	225	1054	winco-khác
+main↔sau	IB2300349086#0	all: điểm +32	simpson-power|GX630|	62	94	1067,1068,1069	winco-khác
+main↔sau	IB2300356962#0	all: điểm +32	simpson-power|GX630|	82	114	1067,1068,1069	winco-khác
+main↔sau	IB2300356962#0	all: điểm +32	simpson-power|GX630|	57	89	1067,1068,1069	winco-khác
+main↔sau	IB2300359120#0	all: bớt	sr-genset|NEF67TE2PV|UCI274G	178		1021,1042	compr+winco-khác
+main↔sau	IB2300360864#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	269	275	1034	winco-khác
+main↔sau	IB2300360864#0	all: điểm +6	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300360864#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300360864#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300360864#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300360864#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300360864#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300360864#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300360864#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300360864#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2300360864#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2300360864#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2300360864#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2300360864#0	top: đổi điểm	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300360864#0	top: đổi điểm	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300363458#1	all: điểm +6	koten-power|4BTA39G2|UCI224E	268	274	1034	winco-khác
+main↔sau	IB2300363458#1	all: điểm +6	jet-power|1103A33TG2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300363458#1	all: điểm +6	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300363458#1	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300363458#1	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300363458#1	all: điểm +6	stone-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300363458#1	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300363458#1	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300363458#1	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300363458#1	all: điểm +6	koten-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2300363458#1	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2300363458#1	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	243	249	1034	winco-khác
+main↔sau	IB2300363458#1	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2300363458#1	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2300363458#1	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2300363458#1	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2300363458#1	top: vào (điểm đổi)	jet-power|1103A33TG2|UCI224E		267	1034	winco-khác
+main↔sau	IB2300363458#1	top: vào (điểm đổi)	wintpower|4DX2378D|UCI224E		267	1034	winco-khác
+main↔sau	IB2300363458#1	top: rời (chọn lại, cùng điểm)	fdk-energy|1103A33TG2|S1L2Y1	267			không-winco
+main↔sau	IB2300363458#1	top: rời (chọn lại, cùng điểm)	sanq-power|1103A33TG1|PI144K	264			không-winco
+main↔sau	IB2300364915#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2300364915#0	top: đổi điểm	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2300390432#0	all: điểm +6	stone-power|4BTA39G11|UCI224E	569	575	1034	winco-khác
+main↔sau	IB2300390432#0	all: điểm +6	long-gen|4BTA39G2|UCI224E	479	485	1034	winco-khác
+main↔sau	IB2300390432#0	all: điểm +6	sanq-power|1103A33TG2|UCI224E	273	279	1034	winco-khác
+main↔sau	IB2300390432#0	all: điểm +6	long-gen|4TNV106TGGE|UCI224E	159	165	1034	winco-khác
+main↔sau	IB2300390432#0	top: vào (điểm đổi)	stone-power|4BTA39G11|UCI224E		575	1034	winco-khác
+main↔sau	IB2300390432#0	top: rời (chọn lại, cùng điểm)	koten-power|4BTA39G11|UCI224F	571			không-winco
+main↔sau	IB2400011202#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	849	855	1034	winco-khác
+main↔sau	IB2400011202#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	841	847	1034	winco-khác
+main↔sau	IB2400011202#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	841	847	1034	winco-khác
+main↔sau	IB2400011202#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	841	847	1034	winco-khác
+main↔sau	IB2400011202#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	841	847	1034	winco-khác
+main↔sau	IB2400011202#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	841	847	1034	winco-khác
+main↔sau	IB2400011202#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	841	847	1034	winco-khác
+main↔sau	IB2400011202#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	841	847	1034	winco-khác
+main↔sau	IB2400011202#0	all: điểm +6	sanq-power|S38G7|UCI224E	809	815	1034	winco-khác
+main↔sau	IB2400011202#0	all: điểm +6	sanq-power|S38G7|UCI224E	809	815	1034	winco-khác
+main↔sau	IB2400011202#0	all: điểm +6	wintpower|4DX2378D|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400011202#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400011202#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	525	531	1034	winco-khác
+main↔sau	IB2400011202#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	524	530	1034	winco-khác
+main↔sau	IB2400011202#0	top: vào (điểm đổi)	hosem-power|BF4M2012|UCI224E		547	1034	winco-khác
+main↔sau	IB2400011202#0	top: rời (chọn lại, cùng điểm)	wintpower|4TNV106GGE|UCI224D	543		1048,1049	winco-khác
+main↔sau	IB2400011202#0	top: đổi điểm	sanq-power|S38G7|UCI224E	809	815	1034	winco-khác
+main↔sau	IB2400011202#0	top: đổi điểm	wintpower|4DX2378D|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400024056#0	all: điểm +15	fdk-energy|4B39G12|S1L2J1	257	272	1031,1047	winco-khác
+main↔sau	IB2400024056#0	all: điểm +15	rcg-power|1103A33G|S1L2J1	217	232	1031,1047	winco-khác
+main↔sau	IB2400024056#0	all: điểm +15	rcg-power|4M06G35/5|S1L2J1	205	220	1031,1047	winco-khác
+main↔sau	IB2400024056#0	all: điểm +15	rcg-power|4BT39G1|S1L2J1	197	212	1031,1047	winco-khác
+main↔sau	IB2400024056#0	all: điểm +15	long-gen|4B39G12|S1L2J1	163	178	1031,1047	winco-khác
+main↔sau	IB2400024056#0	all: điểm +15	long-gen|4B39G12|S1L2J1	147	162	1031,1047	winco-khác
+main↔sau	IB2400024056#0	all: điểm +15	long-gen|V3300TE2BG2CHN1|S1L2J1	103	118	1031,1047	winco-khác
+main↔sau	IB2400024056#0	all: điểm +15	long-gen|4TNV98GGECC|S1L2J1	83	98	1031,1047	winco-khác
+main↔sau	IB2400024056#0	all: điểm +18	kaihua-genset|4B39G2|S0L2P	254	272	1054	winco-khác
+main↔sau	IB2400024056#0	all: điểm +15	kaihua-genset|1103A33G|S1L2J1	237	252	1031,1047	winco-khác
+main↔sau	IB2400024056#0	all: điểm +15	kaihua-genset|1103A33G|S1L2J1	237	252	1031,1047	winco-khác
+main↔sau	IB2400024056#0	all: điểm +15	uleengen|1103A33G|S1L2J1	237	252	1031,1047	winco-khác
+main↔sau	IB2400024056#0	all: điểm +15	uleengen|1103A33G|S1L2J1	237	252	1031,1047	winco-khác
+main↔sau	IB2400024056#0	all: điểm +15	uleengen|1103A33G|S1L2J1	237	252	1031,1047	winco-khác
+main↔sau	IB2400024056#0	all: điểm +15	uleengen|1103A33G|S1L2J1	237	252	1031,1047	winco-khác
+main↔sau	IB2400024056#0	top: đổi điểm	fdk-energy|4B39G12|S1L2J1	257	272	1031,1047	winco-khác
+main↔sau	IB2400030247#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	269	275	1034	winco-khác
+main↔sau	IB2400030247#0	all: điểm +6	jet-power|1103A33TG2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400030247#0	all: điểm +6	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400030247#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400030247#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400030247#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400030247#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400030247#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400030247#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400030247#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400030247#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400030247#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2400030247#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2400030247#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2400030247#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2400030247#0	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2400030247#0	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2400030247#0	all: điểm +18	sanq-power|4BTA39G2|UCI224C	259	277	1033	winco-khác
+main↔sau	IB2400030247#0	all: điểm +6	uleengen|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400030247#0	all: điểm +6	uleengen|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400030247#0	all: điểm +6	uleengen|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400030247#0	all: điểm +56	legapower|N45SM1X|	71	127	1015,1016	winco-khác
+main↔sau	IB2400030247#0	top: vào (điểm đổi)	jet-power|1103A33TG2|UCI224E		267	1034	winco-khác
+main↔sau	IB2400030247#0	top: vào (điểm đổi)	wintpower|4DX2378D|UCI224E		267	1034	winco-khác
+main↔sau	IB2400030247#0	top: vào (điểm đổi)	hosem-power|BF4M2012|UCI224E		267	1034	winco-khác
+main↔sau	IB2400030247#0	top: rời (chọn lại, cùng điểm)	fdk-energy|1103A33TG2|S1L2Y1	267			không-winco
+main↔sau	IB2400030247#0	top: rời (chọn lại, cùng điểm)	wintpower|4TNV106GGE|UCI224D	263		1048,1049	winco-khác
+main↔sau	IB2400030247#0	top: rời (chọn lại, cùng điểm)	acepow-fuan|BFM3C|UC224D	261			không-winco
+main↔sau	IB2400030247#1	all: điểm +6	jet-power|1103A33TG2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400030247#1	all: điểm +6	wintpower|4DX2378D|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400030247#1	all: điểm +6	camda-generator|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400030247#1	all: điểm +6	camda-generator|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400030247#1	all: điểm +6	stone-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400030247#1	all: điểm +6	sanq-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400030247#1	all: điểm +6	sanq-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400030247#1	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400030247#1	all: điểm +6	koten-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400030247#1	all: điểm +6	hosem-power|BF4M2012|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400030247#1	all: điểm +6	sanq-power|1103A33TG2|UCI224E	268	274	1034	winco-khác
+main↔sau	IB2400030247#1	all: điểm +6	stone-power|4BTA39G11|UCI224E	264	270	1034	winco-khác
+main↔sau	IB2400030247#1	all: điểm +6	sanq-power|S38G7|UCI224E	249	255	1034	winco-khác
+main↔sau	IB2400030247#1	all: điểm +6	sanq-power|S38G7|UCI224E	249	255	1034	winco-khác
+main↔sau	IB2400030247#1	all: điểm +6	wintpower|1004TG|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2400030247#1	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	191	197	1034	winco-khác
+main↔sau	IB2400030247#1	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	191	197	1034	winco-khác
+main↔sau	IB2400030247#1	all: điểm +6	long-gen|4BTA39G2|UCI224E	174	180	1034	winco-khác
+main↔sau	IB2400030247#1	all: điểm +6	long-gen|4TNV106TGGE|UCI224E	154	160	1034	winco-khác
+main↔sau	IB2400030247#1	all: điểm +6	uleengen|BF4M2012|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400030247#1	all: điểm +6	uleengen|BF4M2012|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400030247#1	all: điểm +6	uleengen|BF4M2012|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400030247#1	all: điểm +56	legapower|N45SM2X|	70	126	1017	winco-khác
+main↔sau	IB2400030247#1	top: vào (điểm đổi)	camda-generator|4BTA39G2|UCI224E		287	1034	winco-khác
+main↔sau	IB2400030247#1	top: vào (điểm đổi)	stone-power|4BTA39G2|UCI224E		287	1034	winco-khác
+main↔sau	IB2400030247#1	top: vào (điểm đổi)	stone-power|4BTA39G11|UCI224E		270	1034	winco-khác
+main↔sau	IB2400030247#1	top: vào (chọn lại, cùng điểm)	uleengen|Y4105ZLD|224E		265		không-winco
+main↔sau	IB2400030247#1	top: rời (chọn lại, cùng điểm)	stone-power|4BTA39G2|UCI224D	287		1048,1049	winco-khác
+main↔sau	IB2400030247#1	top: rời (chọn lại, cùng điểm)	kaihua-genset|4BTA39G2|S1L2Y1	287			không-winco
+main↔sau	IB2400030247#1	top: rời (chọn lại, cùng điểm)	uleengen|4BTA39G2|S1L2Y1	287			không-winco
+main↔sau	IB2400030247#1	top: rời (chọn lại, cùng điểm)	sanq-power|4BTA39G11|UCI224F	267			không-winco
+main↔sau	IB2400030247#1	top: đổi điểm	jet-power|1103A33TG2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400030247#1	top: đổi điểm	wintpower|4DX2378D|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400030247#1	top: đổi điểm	hosem-power|BF4M2012|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400031211#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2400032584#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	269	275	1034	winco-khác
+main↔sau	IB2400032584#0	all: điểm +6	jet-power|1103A33TG2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400032584#0	all: điểm +6	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400032584#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400032584#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400032584#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400032584#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400032584#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400032584#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400032584#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400032584#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400032584#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2400032584#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2400032584#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2400032584#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2400032584#0	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2400032584#0	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2400032584#0	top: vào (điểm đổi)	jet-power|1103A33TG2|UCI224E		267	1034	winco-khác
+main↔sau	IB2400032584#0	top: vào (điểm đổi)	wintpower|4DX2378D|UCI224E		267	1034	winco-khác
+main↔sau	IB2400032584#0	top: vào (điểm đổi)	hosem-power|BF4M2012|UCI224E		267	1034	winco-khác
+main↔sau	IB2400032584#0	top: rời (chọn lại, cùng điểm)	fdk-energy|1103A33TG2|S1L2Y1	267			không-winco
+main↔sau	IB2400032584#0	top: rời (chọn lại, cùng điểm)	wintpower|4TNV106GGE|UCI224D	263		1048,1049	winco-khác
+main↔sau	IB2400032584#0	top: rời (chọn lại, cùng điểm)	acepow-fuan|BFM3C|UC224D	261			không-winco
+main↔sau	IB2400041536#0	all: điểm +3	rcg-power|6ZTAA13G2|S4L1DG4	237	240	1025,1059	winco-khác
+main↔sau	IB2400041536#0	all: điểm +3	rcg-power|QSZ13G2|S4L1DG4	237	240	1025,1059	winco-khác
+main↔sau	IB2400041536#0	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	237	240	1025,1059	winco-khác
+main↔sau	IB2400041536#0	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	187	190	1025,1059	winco-khác
+main↔sau	IB2400041536#0	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	184	187	1025,1026,1059	winco-khác
+main↔sau	IB2400041536#0	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	178	181	1025,1059	winco-khác
+main↔sau	IB2400041536#0	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	178	181	1025,1059	winco-khác
+main↔sau	IB2400043707#0	all: điểm +6	stone-power|4BTA39G11|UCI224E	273	279	1034	winco-khác
+main↔sau	IB2400043707#0	all: điểm +6	long-gen|4BTA39G2|UCI224E	183	189	1034	winco-khác
+main↔sau	IB2400043707#0	all: điểm +6	sanq-power|1103A33TG2|UCI224E	276	282	1034	winco-khác
+main↔sau	IB2400043707#0	all: điểm +6	long-gen|4TNV106TGGE|UCI224E	162	168	1034	winco-khác
+main↔sau	IB2400043707#0	top: vào (điểm đổi)	stone-power|4BTA39G11|UCI224E		279	1034	winco-khác
+main↔sau	IB2400043707#0	top: rời (chọn lại, cùng điểm)	koten-power|4BTA39G11|UCI224F	275			không-winco
+main↔sau	IB2400043707#1	all: điểm +64	cgm-italia|NEF67TE2PV|	62	126	1021	compr
+main↔sau	IB2400043707#1	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	167	231	1021,1042	compr+winco-khác
+main↔sau	IB2400062394#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	269	275	1034	winco-khác
+main↔sau	IB2400062394#0	all: điểm +6	jet-power|1103A33TG2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400062394#0	all: điểm +6	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400062394#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400062394#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400062394#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400062394#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400062394#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400062394#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400062394#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400062394#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2400062394#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2400062394#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2400062394#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2400062394#0	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2400062394#0	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2400062394#0	top: vào (điểm đổi)	jet-power|1103A33TG2|UCI224E		267	1034	winco-khác
+main↔sau	IB2400062394#0	top: vào (điểm đổi)	wintpower|4DX2378D|UCI224E		267	1034	winco-khác
+main↔sau	IB2400062394#0	top: vào (điểm đổi)	hosem-power|BF4M2012|UCI224E		267	1034	winco-khác
+main↔sau	IB2400062394#0	top: rời (chọn lại, cùng điểm)	fdk-energy|1103A33TG2|S1L2Y1	267			không-winco
+main↔sau	IB2400062394#0	top: rời (chọn lại, cùng điểm)	wintpower|4TNV106GGE|UCI224D	263		1048,1049	winco-khác
+main↔sau	IB2400062394#0	top: rời (chọn lại, cùng điểm)	acepow-fuan|BFM3C|UC224D	261			không-winco
+main↔sau	IB2400062394#2	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	167	231	1021,1042	compr+winco-khác
+main↔sau	IB2400078017#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2400078017#0	all: điểm +8	lees-power|TAD1353GE|	129	137	1025	winco-khác
+main↔sau	IB2400078716#0	all: điểm +6	jet-power|1103A33TG2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400078716#0	all: điểm +6	wintpower|4DX2378D|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400078716#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400078716#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400078716#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400078716#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400078716#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400078716#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400078716#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400078716#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400078716#0	all: điểm +6	sanq-power|1103A33TG2|UCI224E	268	274	1034	winco-khác
+main↔sau	IB2400078716#0	all: điểm +6	stone-power|4BTA39G11|UCI224E	264	270	1034	winco-khác
+main↔sau	IB2400078716#0	all: điểm +6	sanq-power|S38G7|UCI224E	249	255	1034	winco-khác
+main↔sau	IB2400078716#0	all: điểm +6	sanq-power|S38G7|UCI224E	249	255	1034	winco-khác
+main↔sau	IB2400078716#0	all: điểm +6	wintpower|1004TG|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2400078716#0	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	191	197	1034	winco-khác
+main↔sau	IB2400078716#0	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	191	197	1034	winco-khác
+main↔sau	IB2400078716#0	all: điểm +6	long-gen|4BTA39G2|UCI224E	174	180	1034	winco-khác
+main↔sau	IB2400078716#0	all: điểm +6	long-gen|4TNV106TGGE|UCI224E	154	160	1034	winco-khác
+main↔sau	IB2400078716#0	all: điểm +6	uleengen|BF4M2012|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400078716#0	all: điểm +6	uleengen|BF4M2012|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400078716#0	all: điểm +6	uleengen|BF4M2012|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400078716#0	all: điểm +56	legapower|N45SM2X|	70	126	1017	winco-khác
+main↔sau	IB2400078716#0	top: vào (điểm đổi)	camda-generator|4BTA39G2|UCI224E		287	1034	winco-khác
+main↔sau	IB2400078716#0	top: vào (điểm đổi)	stone-power|4BTA39G2|UCI224E		287	1034	winco-khác
+main↔sau	IB2400078716#0	top: vào (điểm đổi)	stone-power|4BTA39G11|UCI224E		270	1034	winco-khác
+main↔sau	IB2400078716#0	top: vào (chọn lại, cùng điểm)	uleengen|Y4105ZLD|224E		265		không-winco
+main↔sau	IB2400078716#0	top: rời (chọn lại, cùng điểm)	stone-power|4BTA39G2|UCI224D	287		1048,1049	winco-khác
+main↔sau	IB2400078716#0	top: rời (chọn lại, cùng điểm)	kaihua-genset|4BTA39G2|S1L2Y1	287			không-winco
+main↔sau	IB2400078716#0	top: rời (chọn lại, cùng điểm)	uleengen|4BTA39G2|S1L2Y1	287			không-winco
+main↔sau	IB2400078716#0	top: rời (chọn lại, cùng điểm)	sanq-power|4BTA39G11|UCI224F	267			không-winco
+main↔sau	IB2400078716#0	top: đổi điểm	jet-power|1103A33TG2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400078716#0	top: đổi điểm	wintpower|4DX2378D|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400078716#0	top: đổi điểm	hosem-power|BF4M2012|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400104884#0	all: điểm +24	weichai-power|6M33G8D2/6|	121	145	1030	winco-khác
+main↔sau	IB2400113875#0	all: điểm +6	stone-power|4BTA39G11|UCI224E	275	281	1034	winco-khác
+main↔sau	IB2400113875#0	all: điểm +6	long-gen|4BTA39G2|UCI224E	185	191	1034	winco-khác
+main↔sau	IB2400113875#0	all: điểm +6	long-gen|4TNV106TGGE|UCI224E	164	170	1034	winco-khác
+main↔sau	IB2400113875#0	top: vào (điểm đổi)	stone-power|4BTA39G11|UCI224E		281	1034	winco-khác
+main↔sau	IB2400113875#0	top: rời (chọn lại, cùng điểm)	koten-power|4BTA39G11|UCI224F	276			không-winco
+main↔sau	IB2400120387#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	481	487	1034	winco-khác
+main↔sau	IB2400120387#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	481	487	1034	winco-khác
+main↔sau	IB2400120387#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	481	487	1034	winco-khác
+main↔sau	IB2400120387#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	481	487	1034	winco-khác
+main↔sau	IB2400120387#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	481	487	1034	winco-khác
+main↔sau	IB2400120387#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	481	487	1034	winco-khác
+main↔sau	IB2400120387#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	481	487	1034	winco-khác
+main↔sau	IB2400120387#0	all: điểm +6	stone-power|4BTA39G11|UCI224E	464	470	1034	winco-khác
+main↔sau	IB2400120387#0	all: điểm +6	sanq-power|S38G7|UCI224E	449	455	1034	winco-khác
+main↔sau	IB2400120387#0	all: điểm +6	sanq-power|S38G7|UCI224E	449	455	1034	winco-khác
+main↔sau	IB2400120387#0	all: điểm +6	long-gen|4BTA39G2|UCI224E	174	180	1034	winco-khác
+main↔sau	IB2400120387#0	all: điểm +6	wintpower|4DX2378D|UCI224E	481	487	1034	winco-khác
+main↔sau	IB2400120387#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	481	487	1034	winco-khác
+main↔sau	IB2400120387#0	all: điểm +6	wintpower|1004TG|UCI224E	444	450	1034	winco-khác
+main↔sau	IB2400120387#0	all: điểm +6	long-gen|4TNV106TGGE|UCI224E	154	160	1034	winco-khác
+main↔sau	IB2400120387#0	top: vào (điểm đổi)	camda-generator|4BTA39G2|UCI224E		487	1034	winco-khác
+main↔sau	IB2400120387#0	top: vào (điểm đổi)	stone-power|4BTA39G2|UCI224E		487	1034	winco-khác
+main↔sau	IB2400120387#0	top: vào (điểm đổi)	stone-power|4BTA39G11|UCI224E		470	1034	winco-khác
+main↔sau	IB2400120387#0	top: rời (chọn lại, cùng điểm)	kaihua-genset|4BTA39G2|S1L2Y1	487			không-winco
+main↔sau	IB2400120387#0	top: rời (chọn lại, cùng điểm)	uleengen|4BTA39G2|S1L2Y1	487			không-winco
+main↔sau	IB2400120387#0	top: rời (chọn lại, cùng điểm)	sanq-power|4BTA39G11|UCI224F	467			không-winco
+main↔sau	IB2400120387#0	top: đổi điểm	sanq-power|S38G7|UCI224E	449	455	1034	winco-khác
+main↔sau	IB2400134652#0	all: điểm +6	long-gen|4TNV106TGGE|UCI224E	167	173	1034	winco-khác
+main↔sau	IB2400164837#0	all: bớt	airman|4LE2T|	188		1054	winco-khác
+main↔sau	IB2400184214#1	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	174	238	1021,1042	compr+winco-khác
+main↔sau	IB2400185291#0	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	181	184	1025,1026,1059	winco-khác
+main↔sau	IB2400186078#1	all: điểm +15	welland-power|403A15G2|S1L2J1	168	183	1031,1047	winco-khác
+main↔sau	IB2400200509#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	167	231	1021,1042	compr+winco-khác
+main↔sau	IB2400210643#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2400210643#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2400210643#0	all: điểm +3	rcg-power|6ZTAA13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2400210643#0	all: điểm +3	rcg-power|QSZ13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2400210643#0	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2400210643#0	all: điểm +3	rcg-power|DP158LC|S4L1DG4	231	234	1025,1059	winco-khác
+main↔sau	IB2400210643#0	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	229	232	1025,1059	winco-khác
+main↔sau	IB2400210643#0	all: điểm +8	rise-power|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2400210643#0	all: điểm +8	victory-generator|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2400210643#0	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	185	188	1025,1059	winco-khác
+main↔sau	IB2400210643#0	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2400210643#0	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	181	184	1025,1026,1059	winco-khác
+main↔sau	IB2400210643#0	all: điểm +3	long-gen|KTA19G3|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2400210643#0	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2400210643#0	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2400210643#0	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2400210643#0	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	157	165	1025	winco-khác
+main↔sau	IB2400210643#0	all: điểm +8	awt-aiweite|TAD1353GE|	179	187	1025	winco-khác
+main↔sau	IB2400210643#0	all: điểm +8	baifa-power|TAD1353GE|S4L1DF41	175	183	1025	winco-khác
+main↔sau	IB2400210643#0	all: điểm +8	deman-power|TAD1353GE|	167	175	1025	winco-khác
+main↔sau	IB2400233711#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	549	555	1034	winco-khác
+main↔sau	IB2400233711#0	all: điểm +6	jet-power|1103A33TG2|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400233711#0	all: điểm +6	wintpower|4DX2378D|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400233711#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400233711#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400233711#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400233711#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400233711#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400233711#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400233711#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400233711#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400233711#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	525	531	1034	winco-khác
+main↔sau	IB2400233711#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	524	530	1034	winco-khác
+main↔sau	IB2400233711#0	all: điểm +6	sanq-power|S38G7|UCI224E	509	515	1034	winco-khác
+main↔sau	IB2400233711#0	all: điểm +6	sanq-power|S38G7|UCI224E	509	515	1034	winco-khác
+main↔sau	IB2400233711#0	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	251	257	1034	winco-khác
+main↔sau	IB2400233711#0	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	251	257	1034	winco-khác
+main↔sau	IB2400233711#0	top: vào (điểm đổi)	jet-power|1103A33TG2|UCI224E		547	1034	winco-khác
+main↔sau	IB2400233711#0	top: vào (điểm đổi)	wintpower|4DX2378D|UCI224E		547	1034	winco-khác
+main↔sau	IB2400233711#0	top: rời (chọn lại, cùng điểm)	fdk-energy|1103A33TG2|S1L2Y1	547			không-winco
+main↔sau	IB2400233711#0	top: rời (chọn lại, cùng điểm)	sanq-power|4TNV106GGE|UCI224D	543		1048,1049	winco-khác
+main↔sau	IB2400234459#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	269	275	1034	winco-khác
+main↔sau	IB2400234459#0	all: điểm +6	jet-power|1103A33TG2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400234459#0	all: điểm +6	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400234459#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400234459#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400234459#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400234459#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400234459#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400234459#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400234459#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400234459#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400234459#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2400234459#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2400234459#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2400234459#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2400234459#0	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2400234459#0	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2400234459#0	top: vào (điểm đổi)	jet-power|1103A33TG2|UCI224E		267	1034	winco-khác
+main↔sau	IB2400234459#0	top: vào (điểm đổi)	wintpower|4DX2378D|UCI224E		267	1034	winco-khác
+main↔sau	IB2400234459#0	top: vào (điểm đổi)	hosem-power|BF4M2012|UCI224E		267	1034	winco-khác
+main↔sau	IB2400234459#0	top: rời (chọn lại, cùng điểm)	fdk-energy|1103A33TG2|S1L2Y1	267			không-winco
+main↔sau	IB2400234459#0	top: rời (chọn lại, cùng điểm)	wintpower|4TNV106GGE|UCI224D	263		1048,1049	winco-khác
+main↔sau	IB2400234459#0	top: rời (chọn lại, cùng điểm)	acepow-fuan|BFM3C|UC224D	261			không-winco
+main↔sau	IB2400237184#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	475	481	1034	winco-khác
+main↔sau	IB2400237184#0	all: điểm +6	wintpower|4DX2378D|UCI224E	468	474	1034	winco-khác
+main↔sau	IB2400237184#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	468	474	1034	winco-khác
+main↔sau	IB2400237184#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	468	474	1034	winco-khác
+main↔sau	IB2400237184#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	468	474	1034	winco-khác
+main↔sau	IB2400237184#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	468	474	1034	winco-khác
+main↔sau	IB2400237184#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	451	457	1034	winco-khác
+main↔sau	IB2400237184#0	all: điểm +6	wintpower|1004TG|UCI224E	430	436	1034	winco-khác
+main↔sau	IB2400237184#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	268	274	1034	winco-khác
+main↔sau	IB2400237184#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	268	274	1034	winco-khác
+main↔sau	IB2400237184#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	268	274	1034	winco-khác
+main↔sau	IB2400237184#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	268	274	1034	winco-khác
+main↔sau	IB2400237184#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	251	257	1034	winco-khác
+main↔sau	IB2400237184#0	all: điểm +6	sanq-power|S38G7|UCI224E	236	242	1034	winco-khác
+main↔sau	IB2400237184#0	all: điểm +6	sanq-power|S38G7|UCI224E	236	242	1034	winco-khác
+main↔sau	IB2400237184#0	top: vào (điểm đổi)	stone-power|4BTA39G2|UCI224E		474	1034	winco-khác
+main↔sau	IB2400237184#0	top: rời (chọn lại, cùng điểm)	uleengen|4BTA39G2|S1L2Y1	474			không-winco
+main↔sau	IB2400237184#0	top: đổi điểm	koten-power|4BTA39G2|UCI224E	475	481	1034	winco-khác
+main↔sau	IB2400237184#0	top: đổi điểm	wintpower|4DX2378D|UCI224E	468	474	1034	winco-khác
+main↔sau	IB2400237184#0	top: đổi điểm	hosem-power|BF4M2012|UCI224E	468	474	1034	winco-khác
+main↔sau	IB2400237184#0	top: đổi điểm	wintpower|4TNV106TGGE|UCI224E	451	457	1034	winco-khác
+main↔sau	IB2400237184#1	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	473	476	1025,1059	winco-khác
+main↔sau	IB2400237184#1	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	473	476	1025,1059	winco-khác
+main↔sau	IB2400237184#1	all: điểm +3	rcg-power|6ZTAA13G2|S4L1DG4	436	439	1025,1059	winco-khác
+main↔sau	IB2400237184#1	all: điểm +3	rcg-power|QSZ13G2|S4L1DG4	436	439	1025,1059	winco-khác
+main↔sau	IB2400237184#1	all: điểm +3	rcg-power|DP158LC|S4L1DG4	433	436	1025,1059	winco-khác
+main↔sau	IB2400237184#1	all: điểm +8	victory-generator|TAD1353GE|	409	417	1025	winco-khác
+main↔sau	IB2400237184#1	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	236	239	1025,1059	winco-khác
+main↔sau	IB2400237184#1	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	230	233	1025,1059	winco-khác
+main↔sau	IB2400237184#1	all: điểm +8	rise-power|TAD1353GE|	209	217	1025	winco-khác
+main↔sau	IB2400237184#1	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	186	189	1025,1059	winco-khác
+main↔sau	IB2400237184#1	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	183	186	1025,1059	winco-khác
+main↔sau	IB2400237184#1	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	183	186	1025,1026,1059	winco-khác
+main↔sau	IB2400237184#1	all: điểm +3	long-gen|KTA19G3|S4L1DG4	183	186	1025,1059	winco-khác
+main↔sau	IB2400237184#1	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	183	186	1025,1059	winco-khác
+main↔sau	IB2400237184#1	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	177	180	1025,1059	winco-khác
+main↔sau	IB2400237184#1	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	177	180	1025,1059	winco-khác
+main↔sau	IB2400237184#1	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	159	167	1025	winco-khác
+main↔sau	IB2400238472#1	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	167	231	1021,1042	compr+winco-khác
+main↔sau	IB2400249622#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	174	238	1021,1042	compr+winco-khác
+main↔sau	IB2400249622#0	all: điểm +64	cgm-italia|NEF67TE2PV|	69	133	1021	compr
+main↔sau	IB2400254417#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2400258097#0	all: điểm +3	rcg-power|6ZTAA13G2|S4L1DG4	535	538	1025,1059	winco-khác
+main↔sau	IB2400258097#0	all: điểm +3	rcg-power|QSZ13G2|S4L1DG4	535	538	1025,1059	winco-khác
+main↔sau	IB2400258097#0	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	535	538	1025,1059	winco-khác
+main↔sau	IB2400258097#0	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	485	488	1025,1059	winco-khác
+main↔sau	IB2400258097#0	all: điểm +3	long-gen|KTA19G3|S4L1DG4	481	484	1025,1059	winco-khác
+main↔sau	IB2400258097#0	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	481	484	1025,1059	winco-khác
+main↔sau	IB2400258097#0	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	475	478	1025,1059	winco-khác
+main↔sau	IB2400258097#0	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	475	478	1025,1059	winco-khác
+main↔sau	IB2400258097#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2400258097#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2400258097#0	all: điểm +3	rcg-power|DP158LC|S4L1DG4	231	234	1025,1059	winco-khác
+main↔sau	IB2400258097#0	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	229	232	1025,1059	winco-khác
+main↔sau	IB2400258097#0	all: điểm +8	rise-power|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2400258097#0	all: điểm +8	victory-generator|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2400258097#0	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2400258097#0	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	181	184	1025,1026,1059	winco-khác
+main↔sau	IB2400258097#0	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	157	165	1025	winco-khác
+main↔sau	IB2400265203#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	269	275	1034	winco-khác
+main↔sau	IB2400265203#0	all: điểm +6	jet-power|1103A33TG2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400265203#0	all: điểm +6	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400265203#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400265203#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400265203#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400265203#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400265203#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400265203#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400265203#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400265203#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400265203#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2400265203#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2400265203#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2400265203#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2400265203#0	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2400265203#0	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2400265203#0	all: điểm +18	sanq-power|4BTA39G2|UCI224C	259	277	1033	winco-khác
+main↔sau	IB2400265203#0	all: điểm +6	uleengen|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400265203#0	all: điểm +6	uleengen|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400265203#0	all: điểm +6	uleengen|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400265203#0	all: điểm +56	legapower|N45SM1X|	71	127	1015,1016	winco-khác
+main↔sau	IB2400265203#0	top: vào (điểm đổi)	jet-power|1103A33TG2|UCI224E		267	1034	winco-khác
+main↔sau	IB2400265203#0	top: vào (điểm đổi)	wintpower|4DX2378D|UCI224E		267	1034	winco-khác
+main↔sau	IB2400265203#0	top: vào (điểm đổi)	hosem-power|BF4M2012|UCI224E		267	1034	winco-khác
+main↔sau	IB2400265203#0	top: rời (chọn lại, cùng điểm)	fdk-energy|1103A33TG2|S1L2Y1	267			không-winco
+main↔sau	IB2400265203#0	top: rời (chọn lại, cùng điểm)	wintpower|4TNV106GGE|UCI224D	263		1048,1049	winco-khác
+main↔sau	IB2400265203#0	top: rời (chọn lại, cùng điểm)	acepow-fuan|BFM3C|UC224D	261			không-winco
+main↔sau	IB2400270154#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	167	231	1021,1042	compr+winco-khác
+main↔sau	IB2400299108#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	269	275	1034	winco-khác
+main↔sau	IB2400299108#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400299108#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400299108#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400299108#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400299108#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400299108#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400299108#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400299108#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2400299108#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2400299108#0	all: điểm +6	jet-power|1103A33TG2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400299108#0	all: điểm +6	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400299108#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400299108#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2400299108#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2400299108#0	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2400299108#0	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2400299108#0	top: vào (điểm đổi)	sanq-power|S38G7|UCI224E		235	1034	winco-khác
+main↔sau	IB2400299108#0	top: rời (chọn lại, cùng điểm)	comappower|4M06G55/5|	229			không-winco
+main↔sau	IB2400299108#1	all: điểm +6	camda-generator|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400299108#1	all: điểm +6	camda-generator|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400299108#1	all: điểm +6	stone-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400299108#1	all: điểm +6	sanq-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400299108#1	all: điểm +6	sanq-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400299108#1	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400299108#1	all: điểm +6	koten-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400299108#1	all: điểm +6	stone-power|4BTA39G11|UCI224E	264	270	1034	winco-khác
+main↔sau	IB2400299108#1	all: điểm +6	sanq-power|S38G7|UCI224E	249	255	1034	winco-khác
+main↔sau	IB2400299108#1	all: điểm +6	sanq-power|S38G7|UCI224E	249	255	1034	winco-khác
+main↔sau	IB2400299108#1	all: điểm +6	long-gen|4BTA39G2|UCI224E	174	180	1034	winco-khác
+main↔sau	IB2400299108#1	all: điểm +6	wintpower|4DX2378D|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400299108#1	all: điểm +6	hosem-power|BF4M2012|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400299108#1	all: điểm +6	wintpower|1004TG|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2400299108#1	all: điểm +6	long-gen|4TNV106TGGE|UCI224E	154	160	1034	winco-khác
+main↔sau	IB2400299108#1	top: vào (điểm đổi)	camda-generator|4BTA39G2|UCI224E		287	1034	winco-khác
+main↔sau	IB2400299108#1	top: vào (điểm đổi)	stone-power|4BTA39G2|UCI224E		287	1034	winco-khác
+main↔sau	IB2400299108#1	top: vào (điểm đổi)	stone-power|4BTA39G11|UCI224E		270	1034	winco-khác
+main↔sau	IB2400299108#1	top: rời (chọn lại, cùng điểm)	kaihua-genset|4BTA39G2|S1L2Y1	287			không-winco
+main↔sau	IB2400299108#1	top: rời (chọn lại, cùng điểm)	uleengen|4BTA39G2|S1L2Y1	287			không-winco
+main↔sau	IB2400299108#1	top: rời (chọn lại, cùng điểm)	sanq-power|4BTA39G11|UCI224F	267			không-winco
+main↔sau	IB2400299108#1	top: đổi điểm	sanq-power|S38G7|UCI224E	249	255	1034	winco-khác
+main↔sau	IB2400303471#0	all: bớt	sr-genset|NEF67TE2PV|UCI274G	167		1021,1042	compr+winco-khác
+main↔sau	IB2400311120#1	all: điểm +18	fdk-energy|4BT39G2|S1L2K1	242	260	1032	winco-khác
+main↔sau	IB2400311120#1	all: điểm +18	fdk-energy|4BT39G2|S1L2K1	242	260	1032	winco-khác
+main↔sau	IB2400311120#1	all: điểm +18	fdk-energy|4BT39G1|S1L2K1	242	260	1032	winco-khác
+main↔sau	IB2400311120#1	all: điểm +18	fdk-energy|QSB39G33|S1L2K1	242	260	1032	winco-khác
+main↔sau	IB2400311120#1	all: điểm +15	uleengen|4BT39G1|S1L2J1	245	260	1031,1047	winco-khác
+main↔sau	IB2400311120#1	all: điểm +15	uleengen|4BT39G1|S1L2J1	245	260	1031,1047	winco-khác
+main↔sau	IB2400311120#1	all: điểm +15	uleengen|4BT39G1|S1L2J1	245	260	1031,1047	winco-khác
+main↔sau	IB2400311120#1	all: điểm +18	sr-genset|4BT39G1|S1L2K1	196	214	1032	winco-khác
+main↔sau	IB2400311120#1	all: điểm +18	rcg-power|4BT39G1|S1L2K1	196	214	1032	winco-khác
+main↔sau	IB2400311120#1	all: điểm +18	penlucky|4BT39G1|S1L2K1	196	214	1032	winco-khác
+main↔sau	IB2400311120#1	all: điểm +18	long-gen|4BT39G2|S1L2K1	146	164	1032	winco-khác
+main↔sau	IB2400311120#1	all: điểm +18	long-gen|4BT39G1|S1L2K1	146	164	1032	winco-khác
+main↔sau	IB2400311120#1	all: điểm +18	baifa-power|QSB39G33|S1L2K1	146	164	1032	winco-khác
+main↔sau	IB2400311120#1	all: điểm +18	baifa-power|F34TEVP0200|S1L2K1	108	126	1032	winco-khác
+main↔sau	IB2400311120#1	all: điểm +18	baifa-power|404JE22TAG|S1L2K1	98	116	1032	winco-khác
+main↔sau	IB2400311120#1	all: điểm +18	long-gen|4TNV98TGGECC|S1L2K1	82	100	1032	winco-khác
+main↔sau	IB2400311120#1	top: vào (điểm đổi)	fdk-energy|4BT39G2|S1L2K1		260	1032	winco-khác
+main↔sau	IB2400311120#1	top: vào (điểm đổi)	fdk-energy|4BT39G1|S1L2K1		260	1032	winco-khác
+main↔sau	IB2400311120#1	top: rời (chọn lại, cùng điểm)	yongcai-elecmama|4BT39G2|PI144J	242			không-winco
+main↔sau	IB2400311120#1	top: rời (chọn lại, cùng điểm)	yongcai-elecmama|4BT39G1|PI144J	242			không-winco
+main↔sau	IB2400311120#1	top: đổi điểm	fdk-energy|QSB39G33|S1L2K1	242	260	1032	winco-khác
+main↔sau	IB2400337082#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	549	555	1034	winco-khác
+main↔sau	IB2400337082#0	all: điểm +6	jet-power|1103A33TG2|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400337082#0	all: điểm +6	wintpower|4DX2378D|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400337082#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400337082#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400337082#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400337082#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400337082#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400337082#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400337082#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400337082#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	541	547	1034	winco-khác
+main↔sau	IB2400337082#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	525	531	1034	winco-khác
+main↔sau	IB2400337082#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	524	530	1034	winco-khác
+main↔sau	IB2400337082#0	all: điểm +6	sanq-power|S38G7|UCI224E	509	515	1034	winco-khác
+main↔sau	IB2400337082#0	all: điểm +6	sanq-power|S38G7|UCI224E	509	515	1034	winco-khác
+main↔sau	IB2400337082#0	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	251	257	1034	winco-khác
+main↔sau	IB2400337082#0	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	251	257	1034	winco-khác
+main↔sau	IB2400337082#0	top: vào (điểm đổi)	jet-power|1103A33TG2|UCI224E		547	1034	winco-khác
+main↔sau	IB2400337082#0	top: vào (điểm đổi)	wintpower|4DX2378D|UCI224E		547	1034	winco-khác
+main↔sau	IB2400337082#0	top: rời (chọn lại, cùng điểm)	fdk-energy|1103A33TG2|S1L2Y1	547			không-winco
+main↔sau	IB2400337082#0	top: rời (chọn lại, cùng điểm)	sanq-power|4TNV106GGE|UCI224D	543		1048,1049	winco-khác
+main↔sau	IB2400352866#0	all: điểm +18	ade-power|KTAA19G6|HCI534E	537	555	1027	compr
+main↔sau	IB2400352866#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	534	537	1025,1059	winco-khác
+main↔sau	IB2400352866#0	top: đổi điểm	ade-power|KTAA19G6|HCI534E	537	555	1027	compr
+main↔sau	IB2400362458#0	all: điểm +6	jet-power|1103A33TG2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400362458#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400362458#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400362458#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400362458#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400362458#0	all: điểm +6	sanq-power|1103A33TG2|UCI224E	268	274	1034	winco-khác
+main↔sau	IB2400362458#0	all: điểm +6	stone-power|4BTA39G11|UCI224E	264	270	1034	winco-khác
+main↔sau	IB2400362458#0	all: điểm +6	sanq-power|S38G7|UCI224E	249	255	1034	winco-khác
+main↔sau	IB2400362458#0	all: điểm +6	sanq-power|S38G7|UCI224E	249	255	1034	winco-khác
+main↔sau	IB2400362458#0	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	191	197	1034	winco-khác
+main↔sau	IB2400362458#0	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	191	197	1034	winco-khác
+main↔sau	IB2400362458#0	all: điểm +6	long-gen|4BTA39G2|UCI224E	174	180	1034	winco-khác
+main↔sau	IB2400362458#0	all: điểm +6	long-gen|4TNV106TGGE|UCI224E	154	160	1034	winco-khác
+main↔sau	IB2400362458#0	top: vào (điểm đổi)	camda-generator|4BTA39G2|UCI224E		287	1034	winco-khác
+main↔sau	IB2400362458#0	top: vào (điểm đổi)	stone-power|4BTA39G2|UCI224E		287	1034	winco-khác
+main↔sau	IB2400362458#0	top: vào (chọn lại, cùng điểm)	powerzoo|4M10G70/5|		229		không-winco
+main↔sau	IB2400362458#0	top: vào (chọn lại, cùng điểm)	awt-aiweite|1104D44TG2|		189		không-winco
+main↔sau	IB2400362458#0	top: rời (chọn lại, cùng điểm)	uleengen|4BTA39G2|S1L2Y1	287			không-winco
+main↔sau	IB2400362458#0	top: rời (chọn lại, cùng điểm)	kaihua-genset|4M10G70/5|S1L2Y1	283			không-winco
+main↔sau	IB2400362458#0	top: rời (chọn lại, cùng điểm)	rcg-power|4M10G2D3/5|S1L2Y1	242			không-winco
+main↔sau	IB2400362458#0	top: rời (chọn lại, cùng điểm)	uleengen|6BT59GM83|MPH504	233			không-winco
+main↔sau	IB2400362458#0	top: đổi điểm	jet-power|1103A33TG2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400362458#0	top: đổi điểm	stone-power|4BTA39G11|UCI224E	264	270	1034	winco-khác
+main↔sau	IB2400362458#0	top: đổi điểm	sanq-power|S38G7|UCI224E	249	255	1034	winco-khác
+main↔sau	IB2400365165#1	all: điểm +15	welland-power|403A15G2|S1L2J1	173	188	1031,1047	winco-khác
+main↔sau	IB2400365165#1	top: đổi điểm	welland-power|403A15G2|S1L2J1	173	188	1031,1047	winco-khác
+main↔sau	IB2400367041#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2400377239#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2400377239#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2400377239#0	all: điểm +3	rcg-power|6ZTAA13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2400377239#0	all: điểm +3	rcg-power|QSZ13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2400377239#0	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2400377239#0	all: điểm +3	rcg-power|DP158LC|S4L1DG4	231	234	1025,1059	winco-khác
+main↔sau	IB2400377239#0	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	229	232	1025,1059	winco-khác
+main↔sau	IB2400377239#0	all: điểm +8	rise-power|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2400377239#0	all: điểm +8	victory-generator|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2400377239#0	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	185	188	1025,1059	winco-khác
+main↔sau	IB2400377239#0	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2400377239#0	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	181	184	1025,1026,1059	winco-khác
+main↔sau	IB2400377239#0	all: điểm +3	long-gen|KTA19G3|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2400377239#0	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2400377239#0	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2400377239#0	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2400377239#0	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	157	165	1025	winco-khác
+main↔sau	IB2400377239#0	all: điểm +8	awt-aiweite|TAD1353GE|	179	187	1025	winco-khác
+main↔sau	IB2400377239#0	all: điểm +8	baifa-power|TAD1353GE|S4L1DF41	175	183	1025	winco-khác
+main↔sau	IB2400377239#0	all: điểm +8	deman-power|TAD1353GE|	167	175	1025	winco-khác
+main↔sau	IB2400377239#1	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	284	287	1025,1059	winco-khác
+main↔sau	IB2400377239#1	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	284	287	1025,1059	winco-khác
+main↔sau	IB2400377239#1	all: điểm +3	rcg-power|TAD1345GEB|S4L1DG4	244	247	1025,1059	winco-khác
+main↔sau	IB2400377239#1	all: điểm +3	rcg-power|DP158LC|S4L1DG4	244	247	1025,1059	winco-khác
+main↔sau	IB2400377239#1	all: điểm +3	rcg-power|TAD1650GE|S4L1DG4	244	247	1025,1026,1059	winco-khác
+main↔sau	IB2400377239#1	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	242	245	1025,1059	winco-khác
+main↔sau	IB2400377239#1	all: điểm +8	rise-power|TAD1353GE|	220	228	1025	winco-khác
+main↔sau	IB2400377239#1	all: điểm +8	victory-generator|TAD1353GE|	220	228	1025	winco-khác
+main↔sau	IB2400377239#1	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	194	197	1025,1059	winco-khác
+main↔sau	IB2400377239#1	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	194	197	1025,1026,1059	winco-khác
+main↔sau	IB2400377239#1	all: điểm +3	long-gen|KTA19G3|S4L1DG4	194	197	1025,1059	winco-khác
+main↔sau	IB2400377239#1	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	194	197	1025,1059	winco-khác
+main↔sau	IB2400377239#1	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	188	191	1025,1059	winco-khác
+main↔sau	IB2400377239#1	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	188	191	1025,1059	winco-khác
+main↔sau	IB2400377239#1	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	170	178	1025	winco-khác
+main↔sau	IB2400377239#1	all: điểm +8	baifa-power|TAD1353GE|S4L1DF41	188	196	1025	winco-khác
+main↔sau	IB2400377239#1	all: điểm +8	deman-power|TAD1353GE|	180	188	1025	winco-khác
+main↔sau	IB2400429380#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2400429380#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2400429380#0	all: điểm +3	rcg-power|6ZTAA13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2400429380#0	all: điểm +3	rcg-power|QSZ13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2400429380#0	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2400429380#0	all: điểm +3	rcg-power|DP158LC|S4L1DG4	231	234	1025,1059	winco-khác
+main↔sau	IB2400429380#0	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	229	232	1025,1059	winco-khác
+main↔sau	IB2400429380#0	all: điểm +8	rise-power|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2400429380#0	all: điểm +8	victory-generator|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2400429380#0	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	185	188	1025,1059	winco-khác
+main↔sau	IB2400429380#0	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2400429380#0	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	181	184	1025,1026,1059	winco-khác
+main↔sau	IB2400429380#0	all: điểm +3	long-gen|KTA19G3|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2400429380#0	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2400429380#0	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2400429380#0	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2400429380#0	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	157	165	1025	winco-khác
+main↔sau	IB2400440257#0	all: bớt	airman|4LE2T|	188		1054	winco-khác
+main↔sau	IB2400448320#0	all: thêm	winco|N67|UCDI274K		279	1058,1060	winco-khác
+main↔sau	IB2400448320#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	167	231	1021,1042	compr+winco-khác
+main↔sau	IB2400448320#0	all: thêm	winco|NEF67TE2PV|		229	1021	compr
+main↔sau	IB2400448320#0	all: điểm +64	cgm-italia|NEF67TE2PV|	62	126	1021	compr
+main↔sau	IB2400448320#1	all: thêm	winco|C87TE1PV|		217	1022,1023	winco-khác
+main↔sau	IB2400448320#1	all: thêm	winco|C87TE1PV|		217	1022,1023	winco-khác
+main↔sau	IB2400448320#1	all: thêm	winco|C87TE1PV|		217	1022,1023	winco-khác
+main↔sau	IB2400448320#1	all: thêm	winco|C87TE1PV|		217	1022,1023	winco-khác
+main↔sau	IB2400453053#0	all: điểm +18	ade-power|KTAA19G6|HCI534E	238	256	1027	compr
+main↔sau	IB2400453053#0	top: đổi điểm	ade-power|KTAA19G6|HCI534E	238	256	1027	compr
+main↔sau	IB2400459339#0	all: điểm +6	long-gen|4TNV106TGGE|UCI224E	159	165	1034	winco-khác
+main↔sau	IB2400473260#0	all: điểm +15	welland-power|403A15G2|S1L2J1	168	183	1031,1047	winco-khác
+main↔sau	IB2400473260#0	top: đổi điểm	welland-power|403A15G2|S1L2J1	168	183	1031,1047	winco-khác
+main↔sau	IB2400482562#0	all: điểm +32	airman|4LE2T|	188	220	1054	winco-khác
+main↔sau	IB2400482562#0	top: đổi điểm	airman|4LE2T|	188	220	1054	winco-khác
+main↔sau	IB2400489270#0	all: bớt	airman|4LE2T|	188		1054	winco-khác
+main↔sau	IB2400494037#0	all: điểm +15	ade-power|X33G1|S1L2J1	198	213	1031,1047	winco-khác
+main↔sau	IB2400494037#0	all: điểm +32	airman|4LE2T|	172	204	1054	winco-khác
+main↔sau	IB2400494037#0	top: đổi điểm	airman|4LE2T|	172	204	1054	winco-khác
+main↔sau	IB2400495407#0	all: điểm +6	jet-power|1103A33TG2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400495407#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400495407#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400495407#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400495407#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400495407#0	all: điểm +6	sanq-power|1103A33TG2|UCI224E	268	274	1034	winco-khác
+main↔sau	IB2400495407#0	all: điểm +6	stone-power|4BTA39G11|UCI224E	264	270	1034	winco-khác
+main↔sau	IB2400495407#0	all: điểm +6	sanq-power|S38G7|UCI224E	249	255	1034	winco-khác
+main↔sau	IB2400495407#0	all: điểm +6	sanq-power|S38G7|UCI224E	249	255	1034	winco-khác
+main↔sau	IB2400495407#0	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	191	197	1034	winco-khác
+main↔sau	IB2400495407#0	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	191	197	1034	winco-khác
+main↔sau	IB2400495407#0	all: điểm +6	long-gen|4BTA39G2|UCI224E	174	180	1034	winco-khác
+main↔sau	IB2400495407#0	all: điểm +6	long-gen|4TNV106TGGE|UCI224E	154	160	1034	winco-khác
+main↔sau	IB2400495407#0	top: vào (điểm đổi)	camda-generator|4BTA39G2|UCI224E		287	1034	winco-khác
+main↔sau	IB2400495407#0	top: vào (điểm đổi)	stone-power|4BTA39G2|UCI224E		287	1034	winco-khác
+main↔sau	IB2400495407#0	top: vào (chọn lại, cùng điểm)	powerzoo|4M10G70/5|		229		không-winco
+main↔sau	IB2400495407#0	top: vào (chọn lại, cùng điểm)	awt-aiweite|1104D44TG2|		189		không-winco
+main↔sau	IB2400495407#0	top: rời (chọn lại, cùng điểm)	uleengen|4BTA39G2|S1L2Y1	287			không-winco
+main↔sau	IB2400495407#0	top: rời (chọn lại, cùng điểm)	kaihua-genset|4M10G70/5|S1L2Y1	283			không-winco
+main↔sau	IB2400495407#0	top: rời (chọn lại, cùng điểm)	rcg-power|4M10G2D3/5|S1L2Y1	242			không-winco
+main↔sau	IB2400495407#0	top: rời (chọn lại, cùng điểm)	uleengen|6BT59GM83|MPH504	233			không-winco
+main↔sau	IB2400495407#0	top: đổi điểm	jet-power|1103A33TG2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400495407#0	top: đổi điểm	stone-power|4BTA39G11|UCI224E	264	270	1034	winco-khác
+main↔sau	IB2400495407#0	top: đổi điểm	sanq-power|S38G7|UCI224E	249	255	1034	winco-khác
+main↔sau	IB2400514819#0	all: điểm +15	welland-power|403A15G2|S1L2J1	168	183	1031,1047	winco-khác
+main↔sau	IB2400514819#0	top: đổi điểm	welland-power|403A15G2|S1L2J1	168	183	1031,1047	winco-khác
+main↔sau	IB2400515309#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	167	231	1021,1042	compr+winco-khác
+main↔sau	IB2400542354#0	all: điểm +15	welland-power|403A15G2|S1L2J1	173	188	1031,1047	winco-khác
+main↔sau	IB2400542354#0	top: đổi điểm	welland-power|403A15G2|S1L2J1	173	188	1031,1047	winco-khác
+main↔sau	IB2400557793#0	all: điểm +6	sanq-power|1103A33TG2|UCI224E	276	282	1034	winco-khác
+main↔sau	IB2400557793#0	all: điểm +6	stone-power|4BTA39G11|UCI224E	273	279	1034	winco-khác
+main↔sau	IB2400557793#0	all: điểm +6	long-gen|4BTA39G2|UCI224E	183	189	1034	winco-khác
+main↔sau	IB2400557793#0	all: điểm +6	long-gen|4TNV106TGGE|UCI224E	162	168	1034	winco-khác
+main↔sau	IB2400557793#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	266	272	1034	winco-khác
+main↔sau	IB2400557793#0	all: điểm +6	uleengen|4BTA39G11|UCI224E	266	272	1034	winco-khác
+main↔sau	IB2400557793#0	all: điểm +6	uleengen|4BTA39G11|UCI224E	266	272	1034	winco-khác
+main↔sau	IB2400557793#0	all: điểm +6	uleengen|4BTA39G11|UCI224E	266	272	1034	winco-khác
+main↔sau	IB2400557793#0	all: điểm +6	uleengen|1104A44TG1|UCI224E	266	272	1034	winco-khác
+main↔sau	IB2400557793#0	all: điểm +6	uleengen|1104A44TG1|UCI224E	266	272	1034	winco-khác
+main↔sau	IB2400557793#0	all: điểm +6	uleengen|1104A44TG1|UCI224E	266	272	1034	winco-khác
+main↔sau	IB2400557793#0	all: điểm +6	uleengen|1104A44TG1|UCI224E	266	272	1034	winco-khác
+main↔sau	IB2400557793#0	all: điểm +56	legapower|N45SM2X|	78	134	1017	winco-khác
+main↔sau	IB2400557793#0	top: vào (điểm đổi)	stone-power|4BTA39G11|UCI224E		279	1034	winco-khác
+main↔sau	IB2400557793#0	top: rời (chọn lại, cùng điểm)	stone-power|4BTA39G11|UCI224G	275			không-winco
+main↔sau	IB2400557793#0	top: đổi điểm	sanq-power|1103A33TG2|UCI224E	276	282	1034	winco-khác
+main↔sau	IB2400558775#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	367	431	1021,1042	compr+winco-khác
+main↔sau	IB2400560998#0	all: điểm +18	kachai-hangzhou|6ETAA118G21|S4L1DD	170	188	1061	winco-khác
+main↔sau	IB2400561834#0	all: điểm +32	airman|4LE2T|	172	204	1054	winco-khác
+main↔sau	IB2400561834#0	top: đổi điểm	airman|4LE2T|	172	204	1054	winco-khác
+main↔sau	IB2400562787#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	279	285	1034	winco-khác
+main↔sau	IB2400562787#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	272	278	1034	winco-khác
+main↔sau	IB2400562787#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	272	278	1034	winco-khác
+main↔sau	IB2400562787#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	272	278	1034	winco-khác
+main↔sau	IB2400562787#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	272	278	1034	winco-khác
+main↔sau	IB2400562787#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	272	278	1034	winco-khác
+main↔sau	IB2400562787#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	272	278	1034	winco-khác
+main↔sau	IB2400562787#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	272	278	1034	winco-khác
+main↔sau	IB2400562787#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	272	278	1034	winco-khác
+main↔sau	IB2400562787#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	255	261	1034	winco-khác
+main↔sau	IB2400562787#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	255	261	1034	winco-khác
+main↔sau	IB2400562787#0	all: điểm +6	wintpower|1004TG|UCI224E	234	240	1034	winco-khác
+main↔sau	IB2400562787#0	top: đổi điểm	hosem-power|BF4M2012|UCI224E	272	278	1034	winco-khác
+main↔sau	IB2400562787#0	top: đổi điểm	wintpower|4TNV106TGGE|UCI224E	255	261	1034	winco-khác
+main↔sau	IB2400562787#0	top: đổi điểm	sanq-power|4TNV106TGGE|UCI224E	255	261	1034	winco-khác
+main↔sau	IB2400562787#0	top: đổi điểm	wintpower|1004TG|UCI224E	234	240	1034	winco-khác
+main↔sau	IB2400563426#1	all: điểm +6	stone-power|4BTA39G11|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2400563426#1	all: điểm +6	long-gen|4BTA39G2|UCI224E	191	197	1034	winco-khác
+main↔sau	IB2400563426#1	top: vào (điểm đổi)	stone-power|4BTA39G11|UCI224E		287	1034	winco-khác
+main↔sau	IB2400563426#1	top: rời (chọn lại, cùng điểm)	koten-power|4BTA39G11|UCI224F	283			không-winco
+main↔sau	IB2400564384#0	all: điểm +18	ade-power|KTAA19G6|HCI534E	238	256	1027	compr
+main↔sau	IB2400564384#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2400573523#0	all: điểm +3	rcg-power|DP158LC|S4L1DG4	231	234	1025,1059	winco-khác
+main↔sau	IB2400577020#1	all: thêm	winco|N67|UCDI274K		286	1058,1060	winco-khác
+main↔sau	IB2400577020#1	all: thêm	winco|N67|UCDI274K		286	1058,1060	winco-khác
+main↔sau	IB2400577020#1	all: thêm	winco|C87TE1PV|		228	1022,1023	winco-khác
+main↔sau	IB2400584038#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	278	284	1034	winco-khác
+main↔sau	IB2400584038#0	all: điểm +6	uleengen|4BTA39G11|UCI224E	278	284	1034	winco-khác
+main↔sau	IB2400584038#0	all: điểm +6	uleengen|4BTA39G11|UCI224E	278	284	1034	winco-khác
+main↔sau	IB2400584038#0	all: điểm +6	uleengen|4BTA39G11|UCI224E	278	284	1034	winco-khác
+main↔sau	IB2400584038#0	all: điểm +6	uleengen|1104A44TG1|UCI224E	278	284	1034	winco-khác
+main↔sau	IB2400584038#0	all: điểm +6	uleengen|1104A44TG1|UCI224E	278	284	1034	winco-khác
+main↔sau	IB2400584038#0	all: điểm +6	uleengen|1104A44TG1|UCI224E	278	284	1034	winco-khác
+main↔sau	IB2400584038#0	all: điểm +6	uleengen|1104A44TG1|UCI224E	278	284	1034	winco-khác
+main↔sau	IB2400587900#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	269	275	1034	winco-khác
+main↔sau	IB2400587900#0	all: điểm +6	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400587900#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400587900#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400587900#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400587900#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400587900#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400587900#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400587900#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400587900#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400587900#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2400587900#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2400587900#0	top: đổi điểm	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400587900#0	top: đổi điểm	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400587900#0	top: đổi điểm	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2400587900#0	top: đổi điểm	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2400589278#1	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2400589278#1	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2400589278#1	all: điểm +3	rcg-power|6ZTAA13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2400589278#1	all: điểm +3	rcg-power|QSZ13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2400589278#1	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2400589278#1	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	229	232	1025,1059	winco-khác
+main↔sau	IB2400589278#1	all: điểm +8	rise-power|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2400589278#1	all: điểm +8	victory-generator|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2400589278#1	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	185	188	1025,1059	winco-khác
+main↔sau	IB2400589278#1	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2400589278#1	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	181	184	1025,1026,1059	winco-khác
+main↔sau	IB2400589278#1	all: điểm +3	long-gen|KTA19G3|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2400589278#1	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2400589278#1	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2400589278#1	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2400589278#1	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	157	165	1025	winco-khác
+main↔sau	IB2400589278#2	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	284	287	1025,1059	winco-khác
+main↔sau	IB2400589278#2	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	284	287	1025,1059	winco-khác
+main↔sau	IB2400589278#2	all: điểm +3	rcg-power|TAD1345GEB|S4L1DG4	244	247	1025,1059	winco-khác
+main↔sau	IB2400589278#2	all: điểm +3	rcg-power|TAD1650GE|S4L1DG4	244	247	1025,1026,1059	winco-khác
+main↔sau	IB2400589278#2	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	242	245	1025,1059	winco-khác
+main↔sau	IB2400589278#2	all: điểm +8	rise-power|TAD1353GE|	220	228	1025	winco-khác
+main↔sau	IB2400589278#2	all: điểm +8	victory-generator|TAD1353GE|	220	228	1025	winco-khác
+main↔sau	IB2400589278#2	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	194	197	1025,1059	winco-khác
+main↔sau	IB2400589278#2	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	194	197	1025,1026,1059	winco-khác
+main↔sau	IB2400589278#2	all: điểm +3	long-gen|KTA19G3|S4L1DG4	194	197	1025,1059	winco-khác
+main↔sau	IB2400589278#2	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	194	197	1025,1059	winco-khác
+main↔sau	IB2400589278#2	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	188	191	1025,1059	winco-khác
+main↔sau	IB2400589278#2	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	188	191	1025,1059	winco-khác
+main↔sau	IB2400589278#2	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	170	178	1025	winco-khác
+main↔sau	IB2400592848#1	all: điểm +32	simpson-power|GX630|	76	108	1067,1068,1069	winco-khác
+main↔sau	IB2400595350#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2400595350#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2400595350#0	top: đổi điểm	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2400595350#0	top: đổi điểm	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2400602840#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	174	238	1021,1042	compr+winco-khác
+main↔sau	IB2400606080#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	269	275	1034	winco-khác
+main↔sau	IB2400606080#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400606080#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400606080#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400606080#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400606080#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400606080#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400606080#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400606080#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2400606080#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2400606080#0	all: điểm +6	jet-power|1103A33TG2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400606080#0	all: điểm +6	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400606080#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2400606080#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2400606080#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2400606080#0	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2400606080#0	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2400606080#0	top: vào (điểm đổi)	sanq-power|S38G7|UCI224E		235	1034	winco-khác
+main↔sau	IB2400606080#0	top: rời (chọn lại, cùng điểm)	comappower|4M06G55/5|	229			không-winco
+main↔sau	IB2400614433#0	all: điểm +32	simpson-power|GX630|	69	101	1067,1068,1069	winco-khác
+main↔sau	IB2500001551#0	all: điểm +32	airman|4LE2T|	197	229	1054	winco-khác
+main↔sau	IB2500001551#0	top: đổi điểm	airman|4LE2T|	197	229	1054	winco-khác
+main↔sau	IB2500015269#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	167	231	1021,1042	compr+winco-khác
+main↔sau	IB2500031588#1	all: điểm +6	koten-power|4BTA39G2|UCI224E	269	275	1034	winco-khác
+main↔sau	IB2500031588#1	all: điểm +6	jet-power|1103A33TG2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500031588#1	all: điểm +6	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500031588#1	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500031588#1	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500031588#1	all: điểm +6	stone-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500031588#1	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500031588#1	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500031588#1	all: điểm +6	koten-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500031588#1	all: điểm +6	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500031588#1	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2500031588#1	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2500031588#1	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2500031588#1	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2500031588#1	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2500031588#1	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2500031588#1	top: vào (điểm đổi)	jet-power|1103A33TG2|UCI224E		267	1034	winco-khác
+main↔sau	IB2500031588#1	top: vào (điểm đổi)	wintpower|4DX2378D|UCI224E		267	1034	winco-khác
+main↔sau	IB2500031588#1	top: vào (điểm đổi)	hosem-power|BF4M2012|UCI224E		267	1034	winco-khác
+main↔sau	IB2500031588#1	top: rời (chọn lại, cùng điểm)	fdk-energy|1103A33TG2|S1L2Y1	267			không-winco
+main↔sau	IB2500031588#1	top: rời (chọn lại, cùng điểm)	wintpower|4TNV106GGE|UCI224D	263		1048,1049	winco-khác
+main↔sau	IB2500031588#1	top: rời (chọn lại, cùng điểm)	acepow-fuan|BFM3C|UC224D	261			không-winco
+main↔sau	IB2500042107#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2500056085#0	all: điểm +18	ade-power|KTAA19G6|HCI534E	238	256	1027	compr
+main↔sau	IB2500056085#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2500062950#1	all: điểm +6	koten-power|4BTA39G2|UCI224E	269	275	1034	winco-khác
+main↔sau	IB2500062950#1	all: điểm +6	jet-power|1103A33TG2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500062950#1	all: điểm +6	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500062950#1	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500062950#1	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500062950#1	all: điểm +6	stone-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500062950#1	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500062950#1	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500062950#1	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500062950#1	all: điểm +6	koten-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500062950#1	all: điểm +6	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500062950#1	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2500062950#1	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2500062950#1	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2500062950#1	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2500062950#1	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2500062950#1	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2500062950#1	all: điểm +18	sanq-power|4BTA39G2|UCI224C	259	277	1033	winco-khác
+main↔sau	IB2500062950#1	all: điểm +6	uleengen|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500062950#1	all: điểm +6	uleengen|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500062950#1	all: điểm +6	uleengen|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500062950#1	all: điểm +56	legapower|N45SM1X|	71	127	1015,1016	winco-khác
+main↔sau	IB2500062950#1	top: vào (điểm đổi)	jet-power|1103A33TG2|UCI224E		267	1034	winco-khác
+main↔sau	IB2500062950#1	top: vào (điểm đổi)	wintpower|4DX2378D|UCI224E		267	1034	winco-khác
+main↔sau	IB2500062950#1	top: vào (điểm đổi)	hosem-power|BF4M2012|UCI224E		267	1034	winco-khác
+main↔sau	IB2500062950#1	top: rời (chọn lại, cùng điểm)	fdk-energy|1103A33TG2|S1L2Y1	267			không-winco
+main↔sau	IB2500062950#1	top: rời (chọn lại, cùng điểm)	wintpower|4TNV106GGE|UCI224D	263		1048,1049	winco-khác
+main↔sau	IB2500062950#1	top: rời (chọn lại, cùng điểm)	acepow-fuan|BFM3C|UC224D	261			không-winco
+main↔sau	IB2500118275#0	all: điểm +15	welland-power|403A15G2|S1L2J1	168	183	1031,1047	winco-khác
+main↔sau	IB2500118275#0	top: vào (điểm đổi)	welland-power|403A15G2|S1L2J1		183	1031,1047	winco-khác
+main↔sau	IB2500118275#0	top: rời (chọn lại, cùng điểm)	welland-power|403A15G2|S0L2G1	176			không-winco
+main↔sau	IB2500118283#0	all: điểm +15	welland-power|403A15G2|S1L2J1	168	183	1031,1047	winco-khác
+main↔sau	IB2500118283#0	top: đổi điểm	welland-power|403A15G2|S1L2J1	168	183	1031,1047	winco-khác
+main↔sau	IB2500118294#0	all: điểm +15	welland-power|403A15G2|S1L2J1	168	183	1031,1047	winco-khác
+main↔sau	IB2500118294#0	top: vào (điểm đổi)	welland-power|403A15G2|S1L2J1		183	1031,1047	winco-khác
+main↔sau	IB2500118294#0	top: rời (chọn lại, cùng điểm)	welland-power|403A15G2|S0L2G1	176			không-winco
+main↔sau	IB2500124299#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	168	232	1021,1042	compr+winco-khác
+main↔sau	IB2500124299#0	top: vào (điểm đổi)	sr-genset|NEF67TE2PV|UCI274G		232	1021,1042	compr+winco-khác
+main↔sau	IB2500124299#0	top: rời (chọn lại, cùng điểm)	minsun-motor|6BTAA59G2|SYA274E	223			không-winco
+main↔sau	IB2500140418#0	all: điểm +15	welland-power|403A15G2|S1L2J1	173	188	1031,1047	winco-khác
+main↔sau	IB2500143055#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2500167533#0	all: thêm	winco|N67|UCDI274K		286	1058,1060	winco-khác
+main↔sau	IB2500167533#0	all: thêm	winco|N67|UCDI274K		286	1058,1060	winco-khác
+main↔sau	IB2500167533#0	all: thêm	winco|C87TE1PV|		228	1022,1023	winco-khác
+main↔sau	IB2500172970#1	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	284	287	1025,1059	winco-khác
+main↔sau	IB2500172970#1	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	284	287	1025,1059	winco-khác
+main↔sau	IB2500172970#1	all: điểm +3	rcg-power|TAD1345GEB|S4L1DG4	244	247	1025,1059	winco-khác
+main↔sau	IB2500172970#1	all: điểm +3	rcg-power|DP158LC|S4L1DG4	244	247	1025,1059	winco-khác
+main↔sau	IB2500172970#1	all: điểm +3	rcg-power|TAD1650GE|S4L1DG4	244	247	1025,1026,1059	winco-khác
+main↔sau	IB2500172970#1	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	242	245	1025,1059	winco-khác
+main↔sau	IB2500172970#1	all: điểm +8	rise-power|TAD1353GE|	220	228	1025	winco-khác
+main↔sau	IB2500172970#1	all: điểm +8	victory-generator|TAD1353GE|	220	228	1025	winco-khác
+main↔sau	IB2500172970#1	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	194	197	1025,1059	winco-khác
+main↔sau	IB2500172970#1	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	194	197	1025,1026,1059	winco-khác
+main↔sau	IB2500172970#1	all: điểm +3	long-gen|KTA19G3|S4L1DG4	194	197	1025,1059	winco-khác
+main↔sau	IB2500172970#1	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	194	197	1025,1059	winco-khác
+main↔sau	IB2500172970#1	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	188	191	1025,1059	winco-khác
+main↔sau	IB2500172970#1	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	188	191	1025,1059	winco-khác
+main↔sau	IB2500172970#1	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	170	178	1025	winco-khác
+main↔sau	IB2500172970#1	all: điểm +8	baifa-power|TAD1353GE|S4L1DF41	188	196	1025	winco-khác
+main↔sau	IB2500172970#1	all: điểm +8	deman-power|TAD1353GE|	180	188	1025	winco-khác
+main↔sau	IB2500172970#3	all: điểm +24	weichai-power|6M33G8D2/6|	122	146	1030	winco-khác
+main↔sau	IB2500173287#0	all: điểm +8	awt-aiweite|TAD1353GE|	664	672	1025	winco-khác
+main↔sau	IB2500173287#0	all: điểm +18	kachai-hangzhou|6ETAA118G21|S4L1DD	179	197	1061	winco-khác
+main↔sau	IB2500173287#0	all: điểm +56	legapower|C13TE3X|	70	126	1024	winco-khác
+main↔sau	IB2500173287#1	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	434	437	1025,1059	winco-khác
+main↔sau	IB2500198459#0	all: điểm +15	welland-power|403A15G2|S1L2J1	168	183	1031,1047	winco-khác
+main↔sau	IB2500198459#0	top: đổi điểm	welland-power|403A15G2|S1L2J1	168	183	1031,1047	winco-khác
+main↔sau	IB2500198727#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	269	275	1034	winco-khác
+main↔sau	IB2500198727#0	all: điểm +6	jet-power|1103A33TG2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500198727#0	all: điểm +6	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500198727#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500198727#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500198727#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500198727#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500198727#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500198727#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500198727#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500198727#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500198727#0	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2500198727#0	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2500198727#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2500198727#0	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2500198727#0	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2500198727#0	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2500198727#0	all: điểm +18	sanq-power|4BTA39G2|UCI224C	259	277	1033	winco-khác
+main↔sau	IB2500198727#0	all: điểm +6	uleengen|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500198727#0	all: điểm +6	uleengen|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500198727#0	all: điểm +6	uleengen|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2500198727#0	all: điểm +56	legapower|N45SM1X|	71	127	1015,1016	winco-khác
+main↔sau	IB2500198727#0	top: vào (điểm đổi)	jet-power|1103A33TG2|UCI224E		267	1034	winco-khác
+main↔sau	IB2500198727#0	top: vào (điểm đổi)	wintpower|4DX2378D|UCI224E		267	1034	winco-khác
+main↔sau	IB2500198727#0	top: vào (điểm đổi)	hosem-power|BF4M2012|UCI224E		267	1034	winco-khác
+main↔sau	IB2500198727#0	top: rời (chọn lại, cùng điểm)	fdk-energy|1103A33TG2|S1L2Y1	267			không-winco
+main↔sau	IB2500198727#0	top: rời (chọn lại, cùng điểm)	wintpower|4TNV106GGE|UCI224D	263		1048,1049	winco-khác
+main↔sau	IB2500198727#0	top: rời (chọn lại, cùng điểm)	acepow-fuan|BFM3C|UC224D	261			không-winco
+main↔sau	IB2500198948#0	all: thêm	winco|C87TE1PV|		217	1022,1023	winco-khác
+main↔sau	IB2500198948#0	all: thêm	winco|C87TE1PV|		217	1022,1023	winco-khác
+main↔sau	IB2500198948#0	all: thêm	winco|C87TE1PV|		217	1022,1023	winco-khác
+main↔sau	IB2500198948#0	all: thêm	winco|C87TE1PV|		217	1022,1023	winco-khác
+main↔sau	IB2500249932#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2500257276#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2500257276#0	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2500257276#0	all: điểm +3	rcg-power|DP158LC|S4L1DG4	231	234	1025,1059	winco-khác
+main↔sau	IB2500257276#0	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	185	188	1025,1059	winco-khác
+main↔sau	IB2500257276#0	all: điểm +3	long-gen|KTA19G3|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2500257276#0	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2500257276#0	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2500257276#0	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2500280002#0	all: thêm	winco|3CE1|		227	1013	winco-khác
+main↔sau	IB2500280002#0	all: thêm	winco|3CE1|		201	1013	winco-khác
+main↔sau	IB2500280002#0	all: thêm	winco|3CE1|		201	1013	winco-khác
+main↔sau	IB2500280002#0	all: thêm	winco|3CE1|		201	1013	winco-khác
+main↔sau	IB2500280002#0	all: thêm	winco|3CE1|		201	1013	winco-khác
+main↔sau	IB2500280002#0	top: vào (dòng mới)	winco|3CE1|		227	1013	winco-khác
+main↔sau	IB2500280002#0	top: rời (chọn lại, cùng điểm)	hgi-generators|V1505|	122			không-winco
+main↔sau	IB2500280002#1	all: thêm	winco|4LE2TAGV05|S1L2J1		255	1031,1047	winco-khác
+main↔sau	IB2500280002#1	all: thêm	winco|4LE2T|S0L2P		254	1054	winco-khác
+main↔sau	IB2500280002#1	all: thêm	winco|4LE2NYGV01E|		209	1014	DR20I4
+main↔sau	IB2500280002#1	top: vào (dòng mới)	winco|4LE2TAGV05|S1L2J1		255	1031,1047	winco-khác
+main↔sau	IB2500280002#1	top: vào (dòng mới)	winco|4LE2T|S0L2P		254	1054	winco-khác
+main↔sau	IB2500280002#1	top: vào (dòng mới)	winco|4LE2NYGV01E|		209	1014	DR20I4
+main↔sau	IB2500280002#1	top: rời (chọn lại, cùng điểm)	denyo|BV4LE2|	138			không-winco
+main↔sau	IB2500280002#1	top: rời (chọn lại, cùng điểm)	stephill|4TNV88B|	125			không-winco
+main↔sau	IB2500280002#1	top: rời (chọn lại, cùng điểm)	hgi-generators|D1703|	124			không-winco
+main↔sau	IB2500302333#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	174	238	1021,1042	compr+winco-khác
+main↔sau	IB2500314001#0	all: thêm	winco|3CE1|		197	1013	winco-khác
+main↔sau	IB2500314001#0	top: vào (dòng mới)	winco|3CE1|		197	1013	winco-khác
+main↔sau	IB2500323621#0	all: điểm +15	welland-power|403A15G2|S1L2J1	168	183	1031,1047	winco-khác
+main↔sau	IB2500323621#0	top: đổi điểm	welland-power|403A15G2|S1L2J1	168	183	1031,1047	winco-khác
+main↔sau	IB2500342833#0	all: điểm +6	long-gen|4TNV106TGGE|UCI224E	154	160	1034	winco-khác
+main↔sau	IB2500363403#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	367	431	1021,1042	compr+winco-khác
+main↔sau	IB2500363751#3	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2500364714#0	all: điểm +18	ade-power|KTAA19G6|HCI534E	238	256	1027	compr
+main↔sau	IB2500364714#0	top: đổi điểm	ade-power|KTAA19G6|HCI534E	238	256	1027	compr
+main↔sau	IB2500371475#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2500386288#1	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	180	244	1021,1042	compr+winco-khác
+main↔sau	IB2500390999#0	all: thêm	winco|3CE1|		217	1013	winco-khác
+main↔sau	IB2500390999#0	all: thêm	winco|3CE1|		217	1013	winco-khác
+main↔sau	IB2500390999#0	all: thêm	winco|3CE1|		217	1013	winco-khác
+main↔sau	IB2500390999#0	all: thêm	winco|3CE1|		217	1013	winco-khác
+main↔sau	IB2500390999#0	all: điểm +15	welland-power|403A15G2|S1L2J1	173	188	1031,1047	winco-khác
+main↔sau	IB2500390999#0	top: vào (dòng mới)	winco|3CE1|		217	1013	winco-khác
+main↔sau	IB2500390999#0	top: vào (điểm đổi)	welland-power|403A15G2|S1L2J1		188	1031,1047	winco-khác
+main↔sau	IB2500390999#0	top: rời (chọn lại, cùng điểm)	welland-power|403A15G2|TAL042A	186			không-winco
+main↔sau	IB2500390999#0	top: rời (chọn lại, cùng điểm)	green-power-generators|KSD1403TC|	79			không-winco
+main↔sau	IB2500393358#2	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2500415487#0	all: điểm +15	welland-power|403A15G2|S1L2J1	173	188	1031,1047	winco-khác
+main↔sau	IB2500415487#0	top: đổi điểm	welland-power|403A15G2|S1L2J1	173	188	1031,1047	winco-khác
+main↔sau	IB2500415487#1	all: điểm +15	welland-power|4M06G2D0/S|S1L2J1	167	182	1031,1047	winco-khác
+main↔sau	IB2500415487#1	all: điểm +15	welland-power|404A22G|S1L2J1	161	176	1031,1047	winco-khác
+main↔sau	IB2500415487#1	all: điểm +15	welland-power|404J22G|S1L2J1	145	160	1031,1047	winco-khác
+main↔sau	IB2500415487#1	top: vào (điểm đổi)	welland-power|404A22G|S1L2J1		176	1031,1047	winco-khác
+main↔sau	IB2500415487#1	top: vào (điểm đổi)	welland-power|404J22G|S1L2J1		160	1031,1047	winco-khác
+main↔sau	IB2500415487#1	top: rời (chọn lại, cùng điểm)	welland-power|404A22G|TAL042D	167			không-winco
+main↔sau	IB2500415487#1	top: rời (chọn lại, cùng điểm)	welland-power|404J22G|TAL042D	151			không-winco
+main↔sau	IB2500415487#1	top: đổi điểm	welland-power|4M06G2D0/S|S1L2J1	167	182	1031,1047	winco-khác
+main↔sau	IB2500419471#0	all: thêm	winco|3CE1|		212	1013	winco-khác
+main↔sau	IB2500419471#0	all: thêm	winco|3CE1|		212	1013	winco-khác
+main↔sau	IB2500419471#0	all: thêm	winco|3CE1|		212	1013	winco-khác
+main↔sau	IB2500419471#0	all: thêm	winco|3CE1|		212	1013	winco-khác
+main↔sau	IB2500419471#0	all: điểm +15	welland-power|403A15G2|S1L2J1	168	183	1031,1047	winco-khác
+main↔sau	IB2500419471#0	top: vào (dòng mới)	winco|3CE1|		212	1013	winco-khác
+main↔sau	IB2500419471#0	top: rời (chọn lại, cùng điểm)	lister-petter|LP311EVG1S818|	75			không-winco
+main↔sau	IB2500419471#0	top: đổi điểm	welland-power|403A15G2|S1L2J1	168	183	1031,1047	winco-khác
+main↔sau	IB2500448140#0	all: điểm +3	rcg-power|6ZTAA13G2|S4L1DG4	537	540	1025,1059	winco-khác
+main↔sau	IB2500448140#0	all: điểm +3	rcg-power|QSZ13G2|S4L1DG4	537	540	1025,1059	winco-khác
+main↔sau	IB2500448140#0	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	537	540	1025,1059	winco-khác
+main↔sau	IB2500448140#0	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	487	490	1025,1059	winco-khác
+main↔sau	IB2500448140#0	all: điểm +3	long-gen|KTA19G3|S4L1DG4	484	487	1025,1059	winco-khác
+main↔sau	IB2500448140#0	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	484	487	1025,1059	winco-khác
+main↔sau	IB2500448140#0	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	478	481	1025,1059	winco-khác
+main↔sau	IB2500448140#0	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	478	481	1025,1059	winco-khác
+main↔sau	IB2500448140#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	274	277	1025,1059	winco-khác
+main↔sau	IB2500448140#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	274	277	1025,1059	winco-khác
+main↔sau	IB2500448140#0	all: điểm +3	rcg-power|DP158LC|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2500448140#0	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	232	235	1025,1059	winco-khác
+main↔sau	IB2500448140#0	all: điểm +8	rise-power|TAD1353GE|	210	218	1025	winco-khác
+main↔sau	IB2500448140#0	all: điểm +8	victory-generator|TAD1353GE|	210	218	1025	winco-khác
+main↔sau	IB2500448140#0	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	184	187	1025,1059	winco-khác
+main↔sau	IB2500448140#0	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	184	187	1025,1026,1059	winco-khác
+main↔sau	IB2500448140#0	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	160	168	1025	winco-khác
+main↔sau	IB2500460613#1	all: điểm +15	welland-power|403A15G1|S1L2J1	164	179	1031,1047	winco-khác
+main↔sau	IB2500460613#1	top: vào (điểm đổi)	welland-power|403A15G1|S1L2J1		179	1031,1047	winco-khác
+main↔sau	IB2500460613#1	top: rời (chọn lại, cùng điểm)	welland-power|403A15G1|TAL042A	170			không-winco
+main↔sau	IB2500474803#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2500483608#0	all: điểm +15	welland-power|403A15G2|S1L2J1	173	188	1031,1047	winco-khác
+main↔sau	IB2500483608#0	top: đổi điểm	welland-power|403A15G2|S1L2J1	173	188	1031,1047	winco-khác
+main↔sau	IB2500498271#0	all: thêm	winco|4LE2TAGV05|S1L2J1		255	1031,1047	winco-khác
+main↔sau	IB2500498271#0	all: thêm	winco|4LE2T|S0L2P		254	1054	winco-khác
+main↔sau	IB2500498271#0	all: thêm	winco|4LE2NYGV01E|		209	1014	DR20I4
+main↔sau	IB2500498271#0	top: vào (dòng mới)	winco|4LE2TAGV05|S1L2J1		255	1031,1047	winco-khác
+main↔sau	IB2500498271#0	top: vào (dòng mới)	winco|4LE2T|S0L2P		254	1054	winco-khác
+main↔sau	IB2500498271#0	top: vào (dòng mới)	winco|4LE2NYGV01E|		209	1014	DR20I4
+main↔sau	IB2500498271#0	top: rời (chọn lại, cùng điểm)	aj-power|404J22G|	90			không-winco
+main↔sau	IB2500498271#0	top: rời (chọn lại, cùng điểm)	green-power-generators|404J22G|	90			không-winco
+main↔sau	IB2500498271#0	top: rời (chọn lại, cùng điểm)	kubota-japan|V1305|	84			không-winco
+main↔sau	IB2500498331#0	all: điểm +15	welland-power|403A15G2|S1L2J1	168	183	1031,1047	winco-khác
+main↔sau	IB2500498331#0	top: đổi điểm	welland-power|403A15G2|S1L2J1	168	183	1031,1047	winco-khác
+main↔sau	IB2500500319#0	all: thêm	winco|3CE1|		197	1013	winco-khác
+main↔sau	IB2500500319#0	top: vào (dòng mới)	winco|3CE1|		197	1013	winco-khác
+main↔sau	IB2500500319#1	all: thêm	winco|3CE1|		212	1013	winco-khác
+main↔sau	IB2500500319#1	all: thêm	winco|3CE1|		212	1013	winco-khác
+main↔sau	IB2500500319#1	all: thêm	winco|3CE1|		212	1013	winco-khác
+main↔sau	IB2500500319#1	all: thêm	winco|3CE1|		212	1013	winco-khác
+main↔sau	IB2500500319#1	all: điểm +15	welland-power|403A15G2|S1L2J1	168	183	1031,1047	winco-khác
+main↔sau	IB2500500319#1	top: vào (dòng mới)	winco|3CE1|		212	1013	winco-khác
+main↔sau	IB2500500319#1	top: rời (chọn lại, cùng điểm)	lister-petter|LP311EVG1S818|	75			không-winco
+main↔sau	IB2500500319#1	top: đổi điểm	welland-power|403A15G2|S1L2J1	168	183	1031,1047	winco-khác
+main↔sau	IB2500503506#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	346	349	1025,1059	winco-khác
+main↔sau	IB2500503506#0	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	309	312	1025,1059	winco-khác
+main↔sau	IB2500503506#0	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	259	262	1025,1059	winco-khác
+main↔sau	IB2500503506#0	all: điểm +3	long-gen|KTA19G3|S4L1DG4	256	259	1025,1059	winco-khác
+main↔sau	IB2500503506#0	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	256	259	1025,1059	winco-khác
+main↔sau	IB2500512614#0	all: điểm +32	airman|4LE2T|	183	215	1054	winco-khác
+main↔sau	IB2500512614#0	top: đổi điểm	airman|4LE2T|	183	215	1054	winco-khác
+main↔sau	IB2500536474#0	all: điểm +15	welland-power|403A15G2|S1L2J1	173	188	1031,1047	winco-khác
+main↔sau	IB2500536474#0	top: đổi điểm	welland-power|403A15G2|S1L2J1	173	188	1031,1047	winco-khác
+main↔sau	IB2500571943#0	all: điểm +15	welland-power|403A15G2|S1L2J1	168	183	1031,1047	winco-khác
+main↔sau	IB2500571943#0	top: đổi điểm	welland-power|403A15G2|S1L2J1	168	183	1031,1047	winco-khác
+main↔sau	IB2500573995#0	all: thêm	winco|F34TE1WS550|UCI224C		287	1032,1033,1034	winco-khác
+main↔sau	IB2500573995#0	all: thêm	winco|F34TE1WS550|UCI224C		287	1032,1033,1034	winco-khác
+main↔sau	IB2500573995#0	all: thêm	winco|F34TE1WS550|UCI224C		287	1032,1033,1034	winco-khác
+main↔sau	IB2500573995#0	all: thêm	winco|F34TE1WS550|UCI224C		287	1032,1033,1034	winco-khác
+main↔sau	IB2500573995#0	all: thêm	winco|F34TE1WS550|UCI224E		279	1032,1033,1034	winco-khác
+main↔sau	IB2500573995#0	all: thêm	winco|F34TE1WS550|UCI224E		279	1032,1033,1034	winco-khác
+main↔sau	IB2500573995#0	all: thêm	winco|F34TE1WS550|UCI224E		279	1032,1033,1034	winco-khác
+main↔sau	IB2500573995#0	all: thêm	winco|F34TE1WS550|UCI224E		279	1032,1033,1034	winco-khác
+main↔sau	IB2500573995#0	all: thêm	winco|F5C|UCI224F1L		279	1040,1055,1056	winco-khác
+main↔sau	IB2500573995#0	all: thêm	winco|F5C|UCI224F1L		279	1040,1055,1056	winco-khác
+main↔sau	IB2500573995#0	all: thêm	winco|N45SM1X|		229	1015,1016	winco-khác
+main↔sau	IB2500573995#0	all: thêm	winco|N45SM1X|		229	1015,1016	winco-khác
+main↔sau	IB2500573995#0	all: thêm	winco|N45SM1X|		229	1015,1016	winco-khác
+main↔sau	IB2500573995#0	all: thêm	winco|N45SM1X|		229	1015,1016	winco-khác
+main↔sau	IB2500573995#0	all: thêm	winco|N45SM2X|		217	1017	winco-khác
+main↔sau	IB2500598824#0	all: điểm +15	welland-power|403A15G2|S1L2J1	468	483	1031,1047	winco-khác
+main↔sau	IB2500598824#0	top: đổi điểm	welland-power|403A15G2|S1L2J1	468	483	1031,1047	winco-khác
+main↔sau	IB2500598824#1	all: điểm +15	welland-power|404A22G|S1L2J1	461	476	1031,1047	winco-khác
+main↔sau	IB2500598824#1	all: điểm +15	welland-power|404J22G|S1L2J1	445	460	1031,1047	winco-khác
+main↔sau	IB2500598824#1	all: điểm +15	welland-power|4M06G2D0/S|S1L2J1	167	182	1031,1047	winco-khác
+main↔sau	IB2500598824#1	top: đổi điểm	welland-power|404A22G|S1L2J1	461	476	1031,1047	winco-khác
+main↔sau	IB2600006758#0	all: điểm +6	jet-power|1103A33TG2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600006758#0	all: điểm +6	wintpower|4DX2378D|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600006758#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600006758#0	all: điểm +6	camda-generator|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600006758#0	all: điểm +6	stone-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600006758#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600006758#0	all: điểm +6	sanq-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600006758#0	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600006758#0	all: điểm +6	koten-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600006758#0	all: điểm +6	hosem-power|BF4M2012|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600006758#0	all: điểm +6	sanq-power|1103A33TG2|UCI224E	268	274	1034	winco-khác
+main↔sau	IB2600006758#0	all: điểm +6	stone-power|4BTA39G11|UCI224E	264	270	1034	winco-khác
+main↔sau	IB2600006758#0	all: điểm +6	sanq-power|S38G7|UCI224E	249	255	1034	winco-khác
+main↔sau	IB2600006758#0	all: điểm +6	sanq-power|S38G7|UCI224E	249	255	1034	winco-khác
+main↔sau	IB2600006758#0	all: điểm +6	wintpower|1004TG|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2600006758#0	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	191	197	1034	winco-khác
+main↔sau	IB2600006758#0	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	191	197	1034	winco-khác
+main↔sau	IB2600006758#0	all: điểm +6	long-gen|4BTA39G2|UCI224E	174	180	1034	winco-khác
+main↔sau	IB2600006758#0	all: điểm +6	long-gen|4TNV106TGGE|UCI224E	154	160	1034	winco-khác
+main↔sau	IB2600006758#0	top: vào (điểm đổi)	camda-generator|4BTA39G2|UCI224E		287	1034	winco-khác
+main↔sau	IB2600006758#0	top: vào (điểm đổi)	stone-power|4BTA39G2|UCI224E		287	1034	winco-khác
+main↔sau	IB2600006758#0	top: vào (điểm đổi)	stone-power|4BTA39G11|UCI224E		270	1034	winco-khác
+main↔sau	IB2600006758#0	top: vào (chọn lại, cùng điểm)	uleengen|Y4105ZLD|224E		265		không-winco
+main↔sau	IB2600006758#0	top: rời (chọn lại, cùng điểm)	stone-power|4BTA39G2|UCI224D	287		1048,1049	winco-khác
+main↔sau	IB2600006758#0	top: rời (chọn lại, cùng điểm)	kaihua-genset|4BTA39G2|S1L2Y1	287			không-winco
+main↔sau	IB2600006758#0	top: rời (chọn lại, cùng điểm)	uleengen|4BTA39G2|S1L2Y1	287			không-winco
+main↔sau	IB2600006758#0	top: rời (chọn lại, cùng điểm)	sanq-power|4BTA39G11|UCI224F	267			không-winco
+main↔sau	IB2600006758#0	top: đổi điểm	jet-power|1103A33TG2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600006758#0	top: đổi điểm	wintpower|4DX2378D|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600006758#0	top: đổi điểm	hosem-power|BF4M2012|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600027651#0	all: thêm	winco|4LE2T|S0L2P		487	1054	winco-khác
+main↔sau	IB2600027651#0	all: thêm	winco|4LE2TAGV05|S1L2J1		458	1031,1047	winco-khác
+main↔sau	IB2600027651#0	all: thêm	winco|4LE2TAGV05|S1L2J1		458	1031,1047	winco-khác
+main↔sau	IB2600027651#0	all: thêm	winco|4LE2TAGV05|S1L2J1		458	1031,1047	winco-khác
+main↔sau	IB2600027651#0	all: thêm	winco|4LE2TAGV05|S1L2J1		458	1031,1047	winco-khác
+main↔sau	IB2600027651#0	all: thêm	winco|4LE2T|S0L2P		456	1054	winco-khác
+main↔sau	IB2600027651#0	all: thêm	winco|4LE2T|S0L2P		456	1054	winco-khác
+main↔sau	IB2600027651#0	all: thêm	winco|4LE2T|S0L2P		456	1054	winco-khác
+main↔sau	IB2600027651#0	all: thêm	winco|4LE2T|S0L2P		456	1054	winco-khác
+main↔sau	IB2600027651#0	all: thêm	winco|F5C|S1L2K		452	1055,1056	winco-khác
+main↔sau	IB2600027651#0	all: thêm	winco|4LE2NYGV01E|		416	1014	DR20I4
+main↔sau	IB2600027651#0	all: thêm	winco|4LE2NYGV01E|		416	1014	DR20I4
+main↔sau	IB2600027651#0	all: thêm	winco|4LE2NYGV01E|		416	1014	DR20I4
+main↔sau	IB2600027651#0	all: thêm	winco|4LE2NYGV01E|		416	1014	DR20I4
+main↔sau	IB2600027651#0	all: điểm +32	airman|4LE2T|	372	404	1054	winco-khác
+main↔sau	IB2600027651#0	top: vào (dòng mới)	winco|4LE2T|S0L2P		487	1054	winco-khác
+main↔sau	IB2600027651#0	top: vào (dòng mới)	winco|4LE2TAGV05|S1L2J1		458	1031,1047	winco-khác
+main↔sau	IB2600027651#0	top: vào (dòng mới)	winco|F5C|S1L2K		452	1055,1056	winco-khác
+main↔sau	IB2600027651#0	top: vào (dòng mới)	winco|4LE2NYGV01E|		416	1014	DR20I4
+main↔sau	IB2600027651#0	top: rời (chọn lại, cùng điểm)	denyo|BV4LE2|	165			không-winco
+main↔sau	IB2600027651#0	top: rời (chọn lại, cùng điểm)	welland-power|4M06G4D0/S|S1L2N1	138			không-winco
+main↔sau	IB2600027651#0	top: rời (chọn lại, cùng điểm)	genesal-energy|KDI1903|	125			không-winco
+main↔sau	IB2600027651#0	top: rời (chọn lại, cùng điểm)	green-power-generators|X25G2|	115			không-winco
+main↔sau	IB2600027651#0	top: đổi điểm	airman|4LE2T|	372	404	1054	winco-khác
+main↔sau	IB2600027651#1	all: thêm	winco|N45SM2X|		414	1017	winco-khác
+main↔sau	IB2600027651#1	all: thêm	winco|N45SM2X|		414	1017	winco-khác
+main↔sau	IB2600027651#1	all: thêm	winco|N45SM2X|		414	1017	winco-khác
+main↔sau	IB2600027651#1	all: thêm	winco|N45SM2X|		414	1017	winco-khác
+main↔sau	IB2600027651#1	top: vào (dòng mới)	winco|N45SM2X|		414	1017	winco-khác
+main↔sau	IB2600027651#1	top: rời (chọn lại, cùng điểm)	coelmo|NEF45SM3|	91			không-winco
+main↔sau	IB2600041157#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2600046158#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	167	231	1021,1042	compr+winco-khác
+main↔sau	IB2600046158#1	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2600098464#1	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	282	285	1025,1059	winco-khác
+main↔sau	IB2600098464#1	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	282	285	1025,1059	winco-khác
+main↔sau	IB2600098464#1	all: điểm +3	rcg-power|6ZTAA13G2|S4L1DG4	244	247	1025,1059	winco-khác
+main↔sau	IB2600098464#1	all: điểm +3	rcg-power|QSZ13G2|S4L1DG4	244	247	1025,1059	winco-khác
+main↔sau	IB2600098464#1	all: điểm +3	rcg-power|TAD1345GEB|S4L1DG4	242	245	1025,1059	winco-khác
+main↔sau	IB2600098464#1	all: điểm +3	rcg-power|DP158LC|S4L1DG4	242	245	1025,1059	winco-khác
+main↔sau	IB2600098464#1	all: điểm +3	rcg-power|TAD1650GE|S4L1DG4	242	245	1025,1026,1059	winco-khác
+main↔sau	IB2600098464#1	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	239	242	1025,1059	winco-khác
+main↔sau	IB2600098464#1	all: điểm +8	rise-power|TAD1353GE|	218	226	1025	winco-khác
+main↔sau	IB2600098464#1	all: điểm +8	victory-generator|TAD1353GE|	218	226	1025	winco-khác
+main↔sau	IB2600098464#1	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	194	197	1025,1059	winco-khác
+main↔sau	IB2600098464#1	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	192	195	1025,1059	winco-khác
+main↔sau	IB2600098464#1	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	192	195	1025,1026,1059	winco-khác
+main↔sau	IB2600098464#1	all: điểm +3	long-gen|KTA19G3|S4L1DG4	192	195	1025,1059	winco-khác
+main↔sau	IB2600098464#1	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	192	195	1025,1059	winco-khác
+main↔sau	IB2600098464#1	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	186	189	1025,1059	winco-khác
+main↔sau	IB2600098464#1	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	186	189	1025,1059	winco-khác
+main↔sau	IB2600098464#1	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	168	176	1025	winco-khác
+main↔sau	IB2600164177#1	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	174	238	1021,1042	compr+winco-khác
+main↔sau	IB2600164177#1	all: điểm +64	cgm-italia|NEF67TE2PV|	69	133	1021	compr
+main↔sau	IB2600173566#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2600245437#1	all: điểm +6	jet-power|1103A33TG2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600245437#1	all: điểm +6	wintpower|4DX2378D|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600245437#1	all: điểm +6	camda-generator|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600245437#1	all: điểm +6	camda-generator|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600245437#1	all: điểm +6	stone-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600245437#1	all: điểm +6	sanq-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600245437#1	all: điểm +6	sanq-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600245437#1	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600245437#1	all: điểm +6	koten-power|4BTA39G2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600245437#1	all: điểm +6	hosem-power|BF4M2012|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600245437#1	all: điểm +6	sanq-power|1103A33TG2|UCI224E	268	274	1034	winco-khác
+main↔sau	IB2600245437#1	all: điểm +6	stone-power|4BTA39G11|UCI224E	264	270	1034	winco-khác
+main↔sau	IB2600245437#1	all: điểm +6	sanq-power|S38G7|UCI224E	249	255	1034	winco-khác
+main↔sau	IB2600245437#1	all: điểm +6	sanq-power|S38G7|UCI224E	249	255	1034	winco-khác
+main↔sau	IB2600245437#1	all: điểm +6	wintpower|1004TG|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2600245437#1	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	191	197	1034	winco-khác
+main↔sau	IB2600245437#1	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	191	197	1034	winco-khác
+main↔sau	IB2600245437#1	all: điểm +6	long-gen|4BTA39G2|UCI224E	174	180	1034	winco-khác
+main↔sau	IB2600245437#1	all: điểm +6	long-gen|4TNV106TGGE|UCI224E	154	160	1034	winco-khác
+main↔sau	IB2600245437#1	all: điểm +6	uleengen|BF4M2012|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600245437#1	all: điểm +6	uleengen|BF4M2012|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600245437#1	all: điểm +6	uleengen|BF4M2012|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600245437#1	all: điểm +56	legapower|N45SM2X|	70	126	1017	winco-khác
+main↔sau	IB2600245437#1	top: vào (điểm đổi)	camda-generator|4BTA39G2|UCI224E		287	1034	winco-khác
+main↔sau	IB2600245437#1	top: vào (điểm đổi)	stone-power|4BTA39G2|UCI224E		287	1034	winco-khác
+main↔sau	IB2600245437#1	top: vào (điểm đổi)	stone-power|4BTA39G11|UCI224E		270	1034	winco-khác
+main↔sau	IB2600245437#1	top: vào (chọn lại, cùng điểm)	uleengen|Y4105ZLD|224E		265		không-winco
+main↔sau	IB2600245437#1	top: rời (chọn lại, cùng điểm)	stone-power|4BTA39G2|UCI224D	287		1048,1049	winco-khác
+main↔sau	IB2600245437#1	top: rời (chọn lại, cùng điểm)	kaihua-genset|4BTA39G2|S1L2Y1	287			không-winco
+main↔sau	IB2600245437#1	top: rời (chọn lại, cùng điểm)	uleengen|4BTA39G2|S1L2Y1	287			không-winco
+main↔sau	IB2600245437#1	top: rời (chọn lại, cùng điểm)	sanq-power|4BTA39G11|UCI224F	267			không-winco
+main↔sau	IB2600245437#1	top: đổi điểm	jet-power|1103A33TG2|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600245437#1	top: đổi điểm	wintpower|4DX2378D|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600245437#1	top: đổi điểm	hosem-power|BF4M2012|UCI224E	281	287	1034	winco-khác
+main↔sau	IB2600252436#0	all: điểm +18	ade-power|KTAA19G6|HCI534E	238	256	1027	compr
+main↔sau	IB2600252436#0	all: điểm +3	sr-genset|QSZ13G11|S4L1DG4	234	237	1025,1059	winco-khác
+main↔sau	IB2600253287#0	all: điểm +64	cgm-italia|NEF67TE2PV|	62	126	1021	compr
+main↔sau	IB2600253287#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	167	231	1021,1042	compr+winco-khác
+main↔sau	IB2600260970#0	all: điểm +15	welland-power|403A15G2|S1L2J1	173	188	1031,1047	winco-khác
+main↔sau	IB2600260970#0	top: đổi điểm	welland-power|403A15G2|S1L2J1	173	188	1031,1047	winco-khác
+main↔sau	IB2600307179#0	all: thêm	winco|3CE1|		197	1013	winco-khác
+main↔sau	IB2600307179#0	top: vào (dòng mới)	winco|3CE1|		197	1013	winco-khác
+main↔sau	IB2600307179#1	all: điểm +15	welland-power|403A15G1|S1L2J1	164	179	1031,1047	winco-khác
+main↔sau	IB2600307179#1	all: thêm	winco|3CE1|		216	1013	winco-khác
+main↔sau	IB2600307179#1	top: vào (điểm đổi)	welland-power|403A15G1|S1L2J1		179	1031,1047	winco-khác
+main↔sau	IB2600307179#1	top: rời (chọn lại, cùng điểm)	welland-power|403A15G1|S0L2G1	170			không-winco
+main↔sau	IB2600341462#1	all: điểm +6	koten-power|4BTA39G2|UCI224E	269	275	1034	winco-khác
+main↔sau	IB2600341462#1	all: điểm +6	jet-power|1103A33TG2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600341462#1	all: điểm +6	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600341462#1	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600341462#1	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600341462#1	all: điểm +6	stone-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600341462#1	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600341462#1	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600341462#1	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600341462#1	all: điểm +6	koten-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600341462#1	all: điểm +6	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600341462#1	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2600341462#1	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2600341462#1	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2600341462#1	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2600341462#1	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2600341462#1	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2600341462#1	all: điểm +18	sanq-power|4BTA39G2|UCI224C	259	277	1033	winco-khác
+main↔sau	IB2600341462#1	all: điểm +6	uleengen|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600341462#1	all: điểm +6	uleengen|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600341462#1	all: điểm +6	uleengen|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600341462#1	all: điểm +56	legapower|N45SM1X|	71	127	1015,1016	winco-khác
+main↔sau	IB2600341462#1	top: vào (điểm đổi)	jet-power|1103A33TG2|UCI224E		267	1034	winco-khác
+main↔sau	IB2600341462#1	top: vào (điểm đổi)	wintpower|4DX2378D|UCI224E		267	1034	winco-khác
+main↔sau	IB2600341462#1	top: vào (điểm đổi)	hosem-power|BF4M2012|UCI224E		267	1034	winco-khác
+main↔sau	IB2600341462#1	top: rời (chọn lại, cùng điểm)	fdk-energy|1103A33TG2|S1L2Y1	267			không-winco
+main↔sau	IB2600341462#1	top: rời (chọn lại, cùng điểm)	wintpower|4TNV106GGE|UCI224D	263		1048,1049	winco-khác
+main↔sau	IB2600341462#1	top: rời (chọn lại, cùng điểm)	acepow-fuan|BFM3C|UC224D	261			không-winco
+main↔sau	IB2600374560#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	273	276	1025,1059	winco-khác
+main↔sau	IB2600374560#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	273	276	1025,1059	winco-khác
+main↔sau	IB2600374560#0	all: điểm +3	rcg-power|6ZTAA13G2|S4L1DG4	236	239	1025,1059	winco-khác
+main↔sau	IB2600374560#0	all: điểm +3	rcg-power|QSZ13G2|S4L1DG4	236	239	1025,1059	winco-khác
+main↔sau	IB2600374560#0	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	236	239	1025,1059	winco-khác
+main↔sau	IB2600374560#0	all: điểm +3	rcg-power|DP158LC|S4L1DG4	233	236	1025,1059	winco-khác
+main↔sau	IB2600374560#0	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	230	233	1025,1059	winco-khác
+main↔sau	IB2600374560#0	all: điểm +8	rise-power|TAD1353GE|	209	217	1025	winco-khác
+main↔sau	IB2600374560#0	all: điểm +8	victory-generator|TAD1353GE|	209	217	1025	winco-khác
+main↔sau	IB2600374560#0	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	186	189	1025,1059	winco-khác
+main↔sau	IB2600374560#0	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	183	186	1025,1059	winco-khác
+main↔sau	IB2600374560#0	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	183	186	1025,1026,1059	winco-khác
+main↔sau	IB2600374560#0	all: điểm +3	long-gen|KTA19G3|S4L1DG4	183	186	1025,1059	winco-khác
+main↔sau	IB2600374560#0	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	183	186	1025,1059	winco-khác
+main↔sau	IB2600374560#0	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	177	180	1025,1059	winco-khác
+main↔sau	IB2600374560#0	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	177	180	1025,1059	winco-khác
+main↔sau	IB2600374560#0	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	159	167	1025	winco-khác
+main↔sau	IB2600419125#0	all: điểm +32	simpson-power|GX630|	69	101	1067,1068,1069	winco-khác
+main↔sau	IB2600429093#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	367	431	1021,1042	compr+winco-khác
+main↔sau	IB2600477305#0	all: điểm +15	welland-power|403A15G2|S1L2J1	173	188	1031,1047	winco-khác
+main↔sau	IB2600477305#0	top: đổi điểm	welland-power|403A15G2|S1L2J1	173	188	1031,1047	winco-khác
+main↔sau	IB2600477305#1	all: điểm +15	welland-power|4M06G2D0/S|S1L2J1	167	182	1031,1047	winco-khác
+main↔sau	IB2600477305#1	all: điểm +15	welland-power|404A22G|S1L2J1	161	176	1031,1047	winco-khác
+main↔sau	IB2600477305#1	all: điểm +15	welland-power|404J22G|S1L2J1	145	160	1031,1047	winco-khác
+main↔sau	IB2600477305#1	top: vào (điểm đổi)	welland-power|404A22G|S1L2J1		176	1031,1047	winco-khác
+main↔sau	IB2600477305#1	top: vào (điểm đổi)	welland-power|404J22G|S1L2J1		160	1031,1047	winco-khác
+main↔sau	IB2600477305#1	top: rời (chọn lại, cùng điểm)	welland-power|404A22G|TAL042D	167			không-winco
+main↔sau	IB2600477305#1	top: rời (chọn lại, cùng điểm)	welland-power|404J22G|TAL042D	151			không-winco
+main↔sau	IB2600477305#1	top: đổi điểm	welland-power|4M06G2D0/S|S1L2J1	167	182	1031,1047	winco-khác
+main↔sau	IB2600478079#0	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	181	184	1025,1026,1059	winco-khác
+main↔sau	IB2600490077#0	all: điểm +64	sr-genset|NEF67TE2PV|UCI274G	178	242	1021,1042	compr+winco-khác
+main↔sau	IB2600490077#0	all: điểm +64	cgm-italia|NEF67TE2PV|	72	136	1021	compr
+main↔sau	IB2600490227#1	all: điểm +6	koten-power|4BTA39G2|UCI224E	269	275	1034	winco-khác
+main↔sau	IB2600490227#1	all: điểm +6	jet-power|1103A33TG2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600490227#1	all: điểm +6	wintpower|4DX2378D|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600490227#1	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600490227#1	all: điểm +6	camda-generator|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600490227#1	all: điểm +6	stone-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600490227#1	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600490227#1	all: điểm +6	sanq-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600490227#1	all: điểm +6	yongcai-elecmama|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600490227#1	all: điểm +6	koten-power|4BTA39G2|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600490227#1	all: điểm +6	hosem-power|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600490227#1	all: điểm +6	sanq-power|4TNV106TGGE|UCI224E	245	251	1034	winco-khác
+main↔sau	IB2600490227#1	all: điểm +6	wintpower|4TNV106TGGE|UCI224E	244	250	1034	winco-khác
+main↔sau	IB2600490227#1	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2600490227#1	all: điểm +6	sanq-power|S38G7|UCI224E	229	235	1034	winco-khác
+main↔sau	IB2600490227#1	all: điểm +6	meao-jiangsu|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2600490227#1	all: điểm +6	shengfeng-fuan|1103A33TG2|UCI224E	171	177	1034	winco-khác
+main↔sau	IB2600490227#1	all: điểm +18	sanq-power|4BTA39G2|UCI224C	259	277	1033	winco-khác
+main↔sau	IB2600490227#1	all: điểm +6	uleengen|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600490227#1	all: điểm +6	uleengen|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600490227#1	all: điểm +6	uleengen|BF4M2012|UCI224E	261	267	1034	winco-khác
+main↔sau	IB2600490227#1	all: điểm +56	legapower|N45SM1X|	71	127	1015,1016	winco-khác
+main↔sau	IB2600490227#1	top: vào (điểm đổi)	jet-power|1103A33TG2|UCI224E		267	1034	winco-khác
+main↔sau	IB2600490227#1	top: vào (điểm đổi)	wintpower|4DX2378D|UCI224E		267	1034	winco-khác
+main↔sau	IB2600490227#1	top: vào (điểm đổi)	hosem-power|BF4M2012|UCI224E		267	1034	winco-khác
+main↔sau	IB2600490227#1	top: rời (chọn lại, cùng điểm)	fdk-energy|1103A33TG2|S1L2Y1	267			không-winco
+main↔sau	IB2600490227#1	top: rời (chọn lại, cùng điểm)	wintpower|4TNV106GGE|UCI224D	263		1048,1049	winco-khác
+main↔sau	IB2600490227#1	top: rời (chọn lại, cùng điểm)	acepow-fuan|BFM3C|UC224D	261			không-winco
+main↔sau	IB2600507094#0	all: điểm +15	welland-power|403A15G2|S1L2J1	173	188	1031,1047	winco-khác
+main↔sau	IB2600507094#0	top: đổi điểm	welland-power|403A15G2|S1L2J1	173	188	1031,1047	winco-khác
+main↔sau	IB2600552343#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2600552343#0	all: điểm +3	fdk-energy|2506CE15TAG1|S4L1DG4	271	274	1025,1059	winco-khác
+main↔sau	IB2600552343#0	all: điểm +3	rcg-power|6ZTAA13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2600552343#0	all: điểm +3	rcg-power|QSZ13G2|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2600552343#0	all: điểm +3	sr-genset|6ZTAA13G4|S4L1DG4	235	238	1025,1059	winco-khác
+main↔sau	IB2600552343#0	all: điểm +3	rcg-power|DP158LC|S4L1DG4	231	234	1025,1059	winco-khác
+main↔sau	IB2600552343#0	all: điểm +3	sr-genset|TAD1345GEB|S4L1DG4	229	232	1025,1059	winco-khác
+main↔sau	IB2600552343#0	all: điểm +8	rise-power|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2600552343#0	all: điểm +8	victory-generator|TAD1353GE|	207	215	1025	winco-khác
+main↔sau	IB2600552343#0	all: điểm +3	long-gen|6ZTAA13G2|S4L1DG4	185	188	1025,1059	winco-khác
+main↔sau	IB2600552343#0	all: điểm +3	long-gen|TAD1345GEB|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2600552343#0	all: điểm +3	long-gen|TAD1650GE|S4L1DG4	181	184	1025,1026,1059	winco-khác
+main↔sau	IB2600552343#0	all: điểm +3	long-gen|KTA19G3|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2600552343#0	all: điểm +3	long-gen|NTAA855G7A|S4L1DG4	181	184	1025,1059	winco-khác
+main↔sau	IB2600552343#0	all: điểm +3	long-gen|QSZ13G5|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2600552343#0	all: điểm +3	long-gen|QSZ13G3|S4L1DG4	175	178	1025,1059	winco-khác
+main↔sau	IB2600552343#0	all: điểm +8	long-gen|TAD1353GE|S4L1DF4	157	165	1025	winco-khác
+main↔sau	IB2600584005#0	all: điểm +18	kachai-hangzhou|6ETAA118G21|S4L1DD	179	197	1061	winco-khác
+main↔sau	IB2600584005#0	all: điểm +8	awt-aiweite|TAD1353GE|	164	172	1025	winco-khác
+main↔sau	IB2600584005#0	all: điểm +56	legapower|C13TE3X|	70	126	1024	winco-khác
+kiểm-giá-trị	>	1014	DR20I4	engine	current STANDBY AMPS	60	60	KHỚP	cột nhóm
+kiểm-giá-trị	<	1014	DR20I4	engine	power.standby.kW		20	THIẾU	chuẩn 2 mức
+kiểm-giá-trị	>	1014	DR20I4	engine	power.standby.kW	20	20	KHỚP	chuẩn 2 mức
+kiểm-giá-trị	<	1021	DR175F4	engine	compr [COMPRESSION RATIO]	16.5:1		KHỚP	
+kiểm-giá-trị	<	1021	DR175F4	engine	compr [COMPRESSION RATIO]	16.5:1		KHỚP	
+kiểm-giá-trị	<	1021	DR175F4	engine	compr [COMPRESSION RATIO]	16.5:1		KHỚP	
+kiểm-giá-trị	<	1021	DR175F4	engine	compr [COMPRESSION RATIO]	16.5:1		KHỚP	
+kiểm-giá-trị	<	1021	DR175F4	engine	compr [COMPRESSION RATIO]	16.5:1		KHỚP	
+kiểm-giá-trị	<	1027	DR500V4-XX/1	engine	compr [COMPRESSION RATIO]	17.0:1		KHỚP	
+kiểm-giá-trị	<	1027	DR500V4-XX/1	engine	compr [COMPRESSION RATIO]	17.0:1		KHỚP	
+kiểm-giá-trị	<	1027	DR500V4-XX/1	engine	compr [COMPRESSION RATIO]	17.0:1		KHỚP	
+kiểm-giá-trị	<	1027	DR500V4-XX/1	engine	compr [COMPRESSION RATIO]	17.0:1		KHỚP	
+kiểm-giá-trị	<	1027	DR500V4-XX/2	engine	compr [COMPRESSION RATIO]	17.0:1		KHỚP	
+kiểm-giá-trị	<	1027	DR500V4-XX/2	engine	compr [COMPRESSION RATIO]	17.0:1		KHỚP	
+kiểm-giá-trị	<	1027	DR500V4-XX/2	engine	compr [COMPRESSION RATIO]	17.0:1		KHỚP	
+kiểm-giá-trị	<	1027	DR500V4-XX/2	engine	compr [COMPRESSION RATIO]	17.0:1		KHỚP	
+kiểm-giá-trị	<	1028	DR550V4-XX/1	engine	compr [COMPRESSION RATIO]	17.0:1		KHỚP	
+kiểm-giá-trị	<	1028	DR550V4-XX/1	engine	compr [COMPRESSION RATIO]	17.0:1		KHỚP	
+kiểm-giá-trị	<	1028	DR550V4-XX/1	engine	compr [COMPRESSION RATIO]	17.0:1		KHỚP	
+kiểm-giá-trị	<	1028	DR550V4-XX/1	engine	compr [COMPRESSION RATIO]	17.0:1		KHỚP	
+kiểm-giá-trị	<	1028	DR550V4-XX/2	engine	compr [COMPRESSION RATIO]	17.0:1		KHỚP	
+kiểm-giá-trị	<	1028	DR550V4-XX/2	engine	compr [COMPRESSION RATIO]	17.0:1		KHỚP	
+kiểm-giá-trị	<	1028	DR550V4-XX/2	engine	compr [COMPRESSION RATIO]	17.0:1		KHỚP	
+kiểm-giá-trị	<	1028	DR550V4-XX/2	engine	compr [COMPRESSION RATIO]	17.0:1		KHỚP	
+kiểm-giá-trị	>	1066	W6010KE-03/C	engine	fuel	diesel		KHỚP	tờ ghi "Kohler Industrial Diesel Engine"
+kiểm-giá-trị	>	1076	EC6010KE	engine	fuel	diesel		KHỚP	tờ ghi "Kohler Industrial Diesel Engine"
