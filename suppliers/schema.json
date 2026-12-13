@@ -6,7 +6,7 @@
   "properties": {
     "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
     "country": { "type": "string", "pattern": "^[A-Z]{2}$" },
-    "role": { "enum": ["genset_oem", "engine_maker", "alternator_maker", "controller_maker", "distributor"] },
+    "role": { "enum": ["genset_oem", "engine_maker", "alternator_maker", "controller_maker", "distributor", "other"], "description": "other (Khoa 13/12/2026): NCC bán sản phẩm khác, không phải tổ máy / động cơ / đầu phát / BĐK (bruno-generators: tháp đèn); dòng của NCC này không thành ứng viên tổ máy ở Gợi ý cấu hình" },
     "status": { "enum": ["verified", "partial", "incomplete"] },
     "names": { "type": "object", "properties": { "en": { "type": ["string", "null"] }, "zh": { "type": ["string", "null"] }, "brands": { "type": "array", "items": { "type": "string" } } } },
     "website": { "type": ["string", "null"] },

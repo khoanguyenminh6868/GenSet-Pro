@@ -372,6 +372,136 @@
       "src": [
         2012
       ]
+    },
+    {
+      "kind": "genset",
+      "series": "AGi6Y",
+      "fuel": "diesel",
+      "engineMakes": [
+        "Yanmar"
+      ],
+      "engineModels": [
+        "3TNM74F-NGGE"
+      ],
+      "alternatorMakes": [
+        "Mecc Alte"
+      ],
+      "power": {
+        "min": 6,
+        "max": 6,
+        "unit": "kW",
+        "rating": "unspecified",
+        "src": [
+          101
+        ]
+      },
+      "src": [
+        101
+      ]
+    },
+    {
+      "kind": "genset",
+      "series": "AGi28P",
+      "fuel": "diesel",
+      "engineMakes": [
+        "Perkins"
+      ],
+      "engineModels": [
+        "404D-22TG"
+      ],
+      "alternatorMakes": [
+        "Mecc Alte"
+      ],
+      "power": {
+        "min": 28,
+        "max": 28,
+        "unit": "kW",
+        "rating": "unspecified",
+        "src": [
+          102
+        ]
+      },
+      "src": [
+        102
+      ]
+    },
+    {
+      "kind": "genset",
+      "series": "AGi25H-T",
+      "fuel": "diesel",
+      "engineMakes": [
+        "Hatz"
+      ],
+      "engineModels": [
+        "3H50TIC"
+      ],
+      "alternatorMakes": [
+        "Mecc Alte"
+      ],
+      "power": {
+        "min": 25,
+        "max": 25,
+        "unit": "kW",
+        "rating": "unspecified",
+        "src": [
+          103
+        ]
+      },
+      "src": [
+        103
+      ]
+    },
+    {
+      "kind": "genset",
+      "series": "AGi40H-LBB",
+      "fuel": "diesel",
+      "engineMakes": [
+        "Hatz"
+      ],
+      "engineModels": [
+        "4H50TIC"
+      ],
+      "alternatorMakes": [
+        "Mecc Alte"
+      ],
+      "power": {
+        "min": 40,
+        "max": 40,
+        "unit": "kW",
+        "rating": "unspecified",
+        "src": [
+          104
+        ]
+      },
+      "src": [
+        104
+      ]
+    },
+    {
+      "kind": "genset",
+      "series": "AGi24Y-BB",
+      "fuel": "diesel",
+      "engineMakes": [
+        "Yanmar"
+      ],
+      "engineModels": [
+        "4TNV84T-BGGES"
+      ],
+      "alternatorMakes": [
+        "Mecc Alte"
+      ],
+      "power": {
+        "min": 24,
+        "max": 24,
+        "unit": "kW",
+        "rating": "unspecified",
+        "src": [
+          105
+        ]
+      },
+      "src": [
+        105
+      ]
     }
   ],
   "certifications": [],
@@ -401,6 +531,36 @@
         "Made in Ontario - Aurora Cottage and Home Generators. 6 kw to 100 kw Powered by clean, quiet"
       ],
       "file": "sources/aurora-generators/2.md"
+    },
+    {
+      "n": 1001,
+      "url": "https://auroragenerators.com/wp-content/uploads/agi6y-e_specifications.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "6 kW Diesel Generator"
+      ],
+      "file": "sources/aurora-generators/1001.md"
+    },
+    {
+      "n": 1002,
+      "url": "https://auroragenerators.com/wp-content/uploads/agi28p-e_specifications.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "28 kW Standby Generator"
+      ],
+      "file": "sources/aurora-generators/1002.md"
+    },
+    {
+      "n": 1003,
+      "url": "https://auroragenerators.com/wp-content/uploads/agi25h-t_specifications.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| 25 kW | Model - AGi25H-T | 25 kW | Model - AGi25H-T"
+      ],
+      "file": "sources/aurora-generators/1003.md"
     },
     {
       "n": 2001,
@@ -547,40 +707,151 @@
       "official": true
     },
     {
-      "n": 1001,
-      "url": "https://auroragenerators.com/wp-content/uploads/agi6y-e_specifications.pdf",
+      "n": 101,
+      "url": "https://auroragenerators.com/product/6-kw-yanmar-diesel-generator/",
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "6 kW Diesel Generator"
+        "| Model | AGi6Y",
+        "| Output Power | 6 kW",
+        "| Yanmar Engine | 3TNM74F-NGGE",
+        "| Mecc Alte Alternator | NPE32 2S4 C"
       ],
-      "file": "sources/aurora-generators/1001.md"
+      "file": "sources/aurora-generators/101.md"
     },
     {
-      "n": 1002,
-      "url": "https://auroragenerators.com/wp-content/uploads/agi28p-e_specifications.pdf",
+      "n": 102,
+      "url": "https://auroragenerators.com/product/28-kw-perkins-diesel-generator/",
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "28 kW Standby Generator"
+        "| Model | AGi28P",
+        "| Output Power | 28 kW",
+        "| Perkins Engine | 404D-22TG",
+        "| Mecc Alte Alternator | NPE32 VL4 C"
       ],
-      "file": "sources/aurora-generators/1002.md"
+      "file": "sources/aurora-generators/102.md"
     },
     {
-      "n": 1003,
-      "url": "https://auroragenerators.com/wp-content/uploads/agi25h-t_specifications.pdf",
+      "n": 103,
+      "url": "https://auroragenerators.com/product/25-kw-industrial-commercial-diesel-generator/",
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "| 25 kW | Model - AGi25H-T | 25 kW | Model - AGi25H-T"
+        "| Model | AGi25H-T",
+        "| Output Power | 25 kW",
+        "| Hatz Engine | 3H50TIC",
+        "| Mecc Alte Alternator | ECP32 2S4 C"
       ],
-      "file": "sources/aurora-generators/1003.md"
+      "file": "sources/aurora-generators/103.md"
+    },
+    {
+      "n": 104,
+      "url": "https://auroragenerators.com/product/40-kw-vehicle-mounted-diesel-generator/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Model | AGi40H-LBB",
+        "| Output Power | 40 kW",
+        "| Hatz Engine | 4H50TIC",
+        "| Mecc Alte Alternator | ECP32 2S4 C"
+      ],
+      "file": "sources/aurora-generators/104.md"
+    },
+    {
+      "n": 105,
+      "url": "https://auroragenerators.com/product/24-kw-yanmar-bare-bones-diesel-generator/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Model | AGi24Y-BB",
+        "| Output Power | 24 kW",
+        "| Yanmar Engine | 4TNV84T-BGGES",
+        "| Mecc Alte Alternator | NPE32 VL4 C"
+      ],
+      "file": "sources/aurora-generators/105.md"
     }
   ],
   "confidence": "medium",
   "checkedAt": "2026-11-13",
   "checkedBy": "discover-bot (Claude)",
   "specTables": [
+    {
+      "n": 101,
+      "title": "AGi6Y (6 kW Yanmar Diesel Generator)",
+      "header": [],
+      "rows": [
+        "| Model | AGi6Y",
+        "| Output Power | 6 kW",
+        "| Output Voltage | 120/240 Volts",
+        "| Output Current | 50/25 Amps",
+        "| Yanmar Engine | 3TNM74F-NGGE",
+        "| Mecc Alte Alternator | NPE32 2S4 C",
+        "| DynaGen Controller | TG350"
+      ]
+    },
+    {
+      "n": 102,
+      "title": "AGi28P (28 kW Perkins Diesel Generator)",
+      "header": [],
+      "rows": [
+        "| Model | AGi28P",
+        "| Generator Type | Emergency Standby",
+        "| Output Power | 28 kW",
+        "| Output Voltage | 120/240 Volts",
+        "| Output Current | 200 Amp / 100 Amp",
+        "| Perkins Engine | 404D-22TG",
+        "| Mecc Alte Alternator | NPE32 VL4 C",
+        "| DynaGen Controller | TG350"
+      ]
+    },
+    {
+      "n": 103,
+      "title": "AGi25H-T (25 kW Industral Commercial Diesel Generator)",
+      "header": [],
+      "rows": [
+        "| Model | AGi25H-T",
+        "| Generator Type | Emergency Standby, Off-Grid, Prime Power",
+        "| Output Power | 25 kW",
+        "| Output Voltage | 120/240 Volts",
+        "| Output Current | 200 Amp / 100 Amp",
+        "| Hatz Engine | 3H50TIC",
+        "| Emissions | US EPA Tier 4 standard",
+        "| DynaGen Controller | DynaGen TG410",
+        "| Mecc Alte Alternator | ECP32 2S4 C"
+      ]
+    },
+    {
+      "n": 104,
+      "title": "AGi40H-LBB (40 kW Vehicle Mounted Diesel Generator)",
+      "header": [],
+      "rows": [
+        "| Model | AGi40H-LBB",
+        "| Generator Type | Emergency Standby, Off-Grid, Prime Power, Vehicle Mounted Generator",
+        "| Output Power | 40 kW",
+        "| Output Voltage | 120/240 Volts",
+        "| Output Current | 166 / 333 Amps",
+        "| Hatz Engine | 4H50TIC",
+        "| Emissions | US EPA Tier 4 standard",
+        "| Mecc Alte Alternator | ECP32 2S4 C",
+        "| DynaGen Controller | TG350"
+      ]
+    },
+    {
+      "n": 105,
+      "title": "AGi24Y-BB (24 kW Yanmar Bare Bones Diesel Generator)",
+      "header": [],
+      "rows": [
+        "| Model | AGi24Y-BB",
+        "| Generator Type | Emergency Standby",
+        "| Output Power | 24 kW",
+        "| Output Voltage | 120/240 Volts",
+        "| Output Current | 200 Amp / 100 Amp",
+        "| Yanmar Engine | 4TNV84T-BGGES",
+        "| Mecc Alte Alternator | NPE32 VL4 C",
+        "| DynaGen Controller | TG350"
+      ]
+    },
     {
       "n": 1001,
       "title": "Datasheet: AGi6Y",
