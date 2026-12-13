@@ -120,14 +120,18 @@ test("(d) kaihua 14 dòng web ghi hai mã động cơ: tờ vào đúng cấu h�
   assert.ok(!C.fromSupplier(S.voltgent, []).some((o) => o.cfgRow));
 });
 
-test("pauway: ô web \"403D-15G L\" (thêm chữ L, khoá 403D15GL) — tờ 403D-15G vào cấu hình của dòng web, không tách đôi", () => {
-  const recs = C.fromSupplier(S["pauway-tianjin"], []).filter((o) => o.cfgRow);
-  assert.deepEqual([...new Set(recs.map((o) => o.genset))].sort(), ["PWP14", "PWP22", "PWP338", "PWP385", "PWP440", "PWP440A", "PWP501", "PWP550", "PWP550A", "PWP650", "PWP715"]);
-  const rs = rowsOfSheet("pauway-tianjin", sheetN("pauway-tianjin", "PWP14"));
-  assert.equal(rs.length, 1);
-  assert.equal(rs[0].key, "PWP14");
-  assert.equal(rs[0].split, false);
-  assert.ok(rs[0].uses.some((u) => u.n === 104));
+// soát #1565 N1 (điều phối 13/12/2026): "403D-15G" (tờ) và "403D-15G L" (web) KHÔNG gộp — hai cấu hình, mỗi cấu hình số của nguồn mình.
+test("pauway: ô web \"403D-15G L\" (chữ L không là mã) — tờ 403D-15G là cấu hình riêng, 11 model giữ hai cấu hình như main", () => {
+  assert.ok(!C.fromSupplier(S["pauway-tianjin"], []).some((o) => o.cfgRow));
+  for (const g of ["PWP14", "PWP22", "PWP338", "PWP385", "PWP440", "PWP440A", "PWP501", "PWP550", "PWP550A", "PWP650", "PWP715"]) {
+    const n = sheetN("pauway-tianjin", g), rs = rowsOfSheet("pauway-tianjin", n);
+    assert.equal(rs.length, 1, g);
+    assert.equal(rs[0].split, true, `${g}: tách`);
+    assert.deepEqual([...new Set(rs[0].uses.map((u) => u.n))], [n], `${g}: cấu hình tờ chỉ có tờ`);
+    const web = rows.filter((r) => r.sid === "pauway-tianjin" && r.mkey === C.gensetKeyOf(g) && r !== rs[0]);
+    assert.equal(web.length, 1, g);
+    assert.ok(/L$/.test(web[0].eng) && !web[0].uses.some((u) => u.n === n), `${g}: cấu hình web không có tờ`);
+  }
 });
 
 test("configsOf: use có cfgRow lấy động cơ của dòng web đó", () => {

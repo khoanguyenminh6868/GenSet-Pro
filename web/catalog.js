@@ -2977,9 +2977,10 @@
   // records carry `cfgRow` = { n, table, row, name } of the web row, and the configuration rule (configsOf of web/to-may.js, "Genset
   // rows" of suppliers/spec-standard.mjs) takes that row's engine keys for the sheet's row. Only when every web row of the set naming
   // the sheet's engine names it with the SAME other codes, and no web row names the sheet's engine alone (then the sheet is already
-  // that row's configuration). The same for a web cell writing the sheet's engine with one word more, which no code (pauway
-  // "403D-15G L": key 403D15GL ≠ the sheet's 403D15G; sheet-datasheets already takes the sheet as the web row's engine, the two
-  // configurations of PDF đợt 1 were the same engine: 11 PWP sets). Other sheets, and every other table, are untouched.
+  // that row's configuration). The other name must be a CODE (a digit, ≥ 5 characters, as webFit of sheet-datasheets): a web cell
+  // writing the sheet's engine with a word that is no code (pauway "403D-15G L", key 403D15GL ≠ the sheet's 403D15G) is NOT linked —
+  // the two stay two configurations, each with its own source's figures (điều phối 13/12/2026, soát #1565 N1: "không gộp mã gần
+  // giống"; 11 PWP sets). Other sheets, and every other table, are untouched.
   function sheetConfigs(s, list, note) {
     const parts = new Set();
     (s.specTables || []).forEach((t, ti) => { const f = sheetFormatOf(s, t); if (f && f.parts) parts.add(ti); });
@@ -2997,8 +2998,11 @@
     for (const o of list) {
       if (o.kind !== "engine" || !parts.has(o.table) || link.has(o.table)) continue;
       const k = keyOf(o.model), rs = [...(web.get(gensetKeyOf(o.genset)) || new Map()).values()];
-      const hit = rs.filter((r) => r.keys.has(k) || r.models.some((m) => String(m).split(/[\s+()（）,，]+/).some((w) => w && keyOf(w) === k)));
-      if (!hit.length || hit.some((r) => r.keys.size === 1 && r.keys.has(k))) continue;
+      const words = (m) => String(m).split(/[\s+()（）,，]+/).filter(Boolean);
+      const isOther = (w) => keyOf(w) !== k && /\d/.test(w) && w.length >= 5;
+      // a row reading two engine records (keys.size > 1), or one cell holding the sheet's code as a word next to another CODE
+      const hit = rs.filter((r) => (r.keys.has(k) && r.keys.size > 1) || r.models.some((m) => words(m).some((w) => keyOf(w) === k) && words(m).some(isOther)));
+      if (!hit.length || rs.some((r) => r.keys.size === 1 && r.keys.has(k))) continue;
       const sig = (r) => [...r.keys].sort().join("+");
       if (new Set(hit.map(sig)).size !== 1) { note(s.specTables[o.table], o.table, o.row ?? null, "tờ của dòng web hai động cơ: các dòng web ghi khác nhau, để cấu hình riêng", hit.map(sig).join(" / ")); continue; }
       link.set(o.table, { n: hit[0].n, table: hit[0].table, row: hit[0].row, name: hit[0].name });
