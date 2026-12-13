@@ -78,6 +78,20 @@ test("KHÔNG gộp: tần số khác nhau", () => {
   assert.deepEqual(tops(r), ["1006:FGL10031", "101:-"]);
 });
 
+test("bảng web không ghi tần số, tờ ghi 50 Hz: không mâu thuẫn → một chỗ", () => {
+  const r = run([web(["| P12-1S | 12 | 9.6 | 403A-11G1 |"], "Diesel gensets"), sheet(["| P12-1S | 12 | 9.6 | 403A-11G1 | FGL10031 |"])]);
+  assert.deepEqual(r.all.map((x) => x.u.freq ?? null).sort(), [50, null]);
+  assert.deepEqual(tops(r), ["1006:FGL10031"]);
+});
+
+test("KHÔNG gộp: hai dòng khác nhóm xếp (máy 60 Hz khi HSMT không nêu tần số đứng sau)", () => {
+  const T = [web(["| P12-1S | 12 | 9.6 | 403A-11G1 |"]), sheet(["| P12-1S | 12 | 9.6 | 403A-11G1 | FGL10031 |"])];
+  const r = run(T, { sheets: [] }), w = r.all.find((x) => x.u.n === 101), s = r.all.find((x) => x.u.n === 1006);
+  const rows = [{ ...w, why: [] }, { ...s, u: { ...s.u, sheetParts: true }, why: [] }];
+  assert.equal(oneSetRows(rows, () => false).size, 0);
+  assert.equal(oneSetRows(rows).size, 1);
+});
+
 test("KHÔNG gộp: khác tên tổ máy, hoặc hai dòng cùng là bảng web (không có tờ PDF)", () => {
   assert.deepEqual(tops(run([web(["| P12-1S | 12 | 9.6 | 403A-11G1 |"]), sheet(["| P12-2S | 12 | 9.6 | 403A-11G1 | FGL10031 |"])])), ["1006:FGL10031", "101:-"]);
   assert.deepEqual(tops(run([web(["| P12-1S | 12 | 9.6 | 403A-11G1 |"]), sheet(["| P12-1S | 12 | 9.6 | 403A-11G1 | FGL10031 |"])], { sheets: [] })), ["1006:FGL10031", "101:-"]);

@@ -2669,7 +2669,9 @@ const choiceKey = (r) => `${r.u.supplierId}\n${r.e.key}\n${r.a?.key || squashOf(
 // Một tổ máy một chỗ (mot-to-may-mot-dong, điều phối 13/12/2026; fg-wilson-sua câu 2 (a), soát #1620 mục 3): bảng web của NCC thường
 // không ghi đầu phát, tờ PDF của cùng tổ máy ghi (fg-wilson P12-1S n106 ↔ n1006 FGL10031), nên `choiceKey` khác nhau và một tổ máy
 // chiếm hai chỗ. Dòng bảng web và dòng tờ PDF (`sheetParts`) cùng NCC + cùng khoá động cơ + cùng tên tổ máy (gensetKeyOf) + cùng
-// tần số của dòng, công suất không mâu thuẫn (`powerAgree`), một bên KHÔNG ghi đầu phát → một chỗ: giữ dòng đứng trước theo thứ tự
+// tần số của dòng (một bên KHÔNG ghi tần số thì không mâu thuẫn: bảng web fg-wilson / pauway không ghi, tờ ghi; hai số khác nhau thì
+// không gộp; khác nhóm xếp `late` — máy 60 Hz khi HSMT không nêu — cũng không gộp, để dòng giữ không che máy 60 Hz), công suất không
+// mâu thuẫn (`powerAgree`), một bên KHÔNG ghi đầu phát → một chỗ: giữ dòng đứng trước theo thứ tự
 // xếp (điểm cao hơn; điểm KHÔNG đổi), dòng kia rời danh sách chọn và phần dòng giữ còn thiếu (đầu phát, mức công suất, thông số
 // của dòng) ghi ở `sameSet` kèm nguồn của ĐÚNG dòng đó. Hai bên ghi hai đầu phát khác nhau là hai cấu hình thật: giữ cả hai. Hai
 // dòng cùng bảng web hay cùng là tờ PDF: không xét ở đây.
@@ -2684,11 +2686,13 @@ export const powerAgree = (p, q) => {
   return true;
 };
 // rows: đã xếp theo rowOrder. → Set các dòng rời danh sách chọn; dòng giữ nhận `sameSet` (mảng { u, a, other, power, specs }).
-export function oneSetRows(rows) {
+// sameTier(x, y): hai dòng cùng nhóm xếp (`late` của candidates); mặc định: luôn cùng.
+const freqAgree = (x, y) => x == null || y == null || x === y;
+export function oneSetRows(rows, sameTier = () => true) {
   const groups = new Map(), gone = new Set(), idx = new Map(rows.map((r, i) => [r, i]));
   for (const r of rows) {
     if (!r.u.genset) continue;
-    const k = `${r.u.supplierId}\n${r.e.key}\n${CAT.gensetKeyOf(r.u.genset)}\n${r.u.freq ?? ""}`;
+    const k = `${r.u.supplierId}\n${r.e.key}\n${CAT.gensetKeyOf(r.u.genset)}`;
     if (!groups.has(k)) groups.set(k, []);
     groups.get(k).push(r);
   }
@@ -2699,7 +2703,7 @@ export function oneSetRows(rows) {
     const keptBare = new Set();
     for (const w of list) {
       if (gone.has(w) || altPartOf(w) || keptBare.has(choiceKey(w))) continue;
-      const p = list.find((x) => x !== w && !gone.has(x) && altPartOf(x) && !!x.u.sheetParts !== !!w.u.sheetParts && powerAgree(w.u.power, x.u.power) && powerAgree(x.u.power, w.u.power));
+      const p = list.find((x) => x !== w && !gone.has(x) && altPartOf(x) && !!x.u.sheetParts !== !!w.u.sheetParts && freqAgree(w.u.freq, x.u.freq) && sameTier(w, x) && powerAgree(w.u.power, x.u.power) && powerAgree(x.u.power, w.u.power));
       if (!p) continue;
       const [keep, drop] = idx.get(w) < idx.get(p) ? [w, p] : [p, w];
       gone.add(drop);
@@ -2707,9 +2711,9 @@ export function oneSetRows(rows) {
       const kp = keep.u.power || {}, power = {};
       for (const [lvl, v] of Object.entries(drop.u.power || {})) for (const unit of ["kVA", "kW"]) if (v?.[unit] != null && kp[lvl]?.[unit] == null) (power[lvl] ||= {})[unit] = v[unit];
       const own = new Set((keep.u.specs || []).map((f) => f.key));
-      const fill = { u: drop.u, a: keep.a ? null : drop.a || null, other: altPartOf(keep) ? null : drop.u.other || null, power, specs: (drop.u.specs || []).filter((f) => !own.has(f.key)) };
+      const fill = { u: drop.u, a: keep.a ? null : drop.a || null, other: altPartOf(keep) ? null : drop.u.other || null, freq: keep.u.freq == null ? drop.u.freq ?? null : null, power, specs: (drop.u.specs || []).filter((f) => !own.has(f.key)) };
       (keep.sameSet ||= []).push(fill);
-      const what = [fill.a || fill.other ? `đầu phát ${fill.a?.model || fill.other}` : "", Object.keys(power).length ? "công suất" : "", fill.specs.length ? `thông số ${[...new Set(fill.specs.map((f) => f.key))].join(", ")}` : ""].filter(Boolean);
+      const what = [fill.a || fill.other ? `đầu phát ${fill.a?.model || fill.other}` : "", fill.freq ? `tần số ${fill.freq} Hz` : "", Object.keys(power).length ? "công suất" : "", fill.specs.length ? `thông số ${[...new Set(fill.specs.map((f) => f.key))].join(", ")}` : ""].filter(Boolean);
       keep.why.push(`cùng tổ máy ${keep.u.genset} với dòng ${drop.u.sheetParts ? "tờ PDF" : "bảng"} n ${drop.u.n} của NCC: tính một chỗ${what.length ? `; bổ sung từ dòng đó: ${what.join(", ")}` : ""}`);
     }
   }
@@ -3195,7 +3199,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
   const rowOrder = (x, y) => late(x, y) || y.score - x.score || gap(x) - gap(y) || hashOf(x) - hashOf(y) || cmpStr(choiceKey(x), choiceKey(y)) || cmpStr(String(x.u.other || ""), String(y.u.other || ""));
   rows.sort(rowOrder);
   // Một tổ máy một chỗ (oneSetRows): dòng rời chỉ ra khỏi danh sách chọn; `all` vẫn đủ mọi dòng như trước.
-  const all = rows.slice(), gone = oneSetRows(rows);
+  const all = rows.slice(), gone = oneSetRows(rows, (x, y) => tier(x) === tier(y));
   if (gone.size) for (let i = rows.length - 1; i >= 0; i--) if (gone.has(rows[i])) rows.splice(i, 1);
   // Chọn dòng hai lần khi luật B bật (Khoa 20/11/2026, đo cloud: B đẩy cả dòng hạng 1 cũ khỏi 30 dòng): `choose(false)` là
   // xếp hạng cũ; `choose(true, 5 dòng đầu của nó)` giữ 5 dòng đó ở hạng 1–5 (vẫn tính vào trần mỗi động cơ / NCC / hãng),
@@ -3593,7 +3597,7 @@ export function catalogMd(cat, cap, hints, opts = {}) {
     // Một tổ máy một chỗ (oneSetRows): dòng cùng tổ máy của NCC đã gộp vào dòng này; phần bổ sung trích từ ĐÚNG dòng đó.
     for (const x of r.sameSet || []) {
       const pw = Object.entries(x.power).map(([lvl, v]) => `${lvl} ${[v.kVA != null ? `${v.kVA} kVA` : "", v.kW != null ? `${v.kW} kW` : ""].filter(Boolean).join(" / ")}`);
-      const add = [x.a || x.other ? `đầu phát ${x.a?.model || x.other}` : "", pw.length ? `công suất ${pw.join(", ")}` : "", ...x.specs.filter((f) => !STD_ONLY_KEYS.has(f.key)).map((f) => `${f.label} = ${f.value}`)].filter(Boolean);
+      const add = [x.a || x.other ? `đầu phát ${x.a?.model || x.other}` : "", x.freq ? `tần số ${x.freq} Hz` : "", pw.length ? `công suất ${pw.join(", ")}` : "", ...x.specs.filter((f) => !STD_ONLY_KEYS.has(f.key)).map((f) => `${f.label} = ${f.value}`)].filter(Boolean);
       out.push(`  cùng tổ máy, dòng ${x.u.sheetParts ? "tờ PDF" : "bảng"} khác của NCC (một chỗ): supplierId: ${x.u.supplierId}, n: ${x.u.n}`, rowText(x.u).replace(/^  /, "    "), ...(add.length ? [`    bổ sung từ dòng đó: ${add.join(" ; ")}`] : []));
     }
     const rowSpecs = (u.specs || []).filter((x) => !STD_ONLY_KEYS.has(x.key)); // khoá chỉ của bản chuẩn: không in cho agent
