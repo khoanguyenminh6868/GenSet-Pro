@@ -115,8 +115,15 @@ test("tờ nhiều biến thể: mã điện áp -03 / -04 / -17 / -18 chỉ nh�
   assert.equal(notes.filter((q) => q.n === e[0].n && /không có tên tổ máy riêng/.test(q.reason)).length, 4);
 });
 
-test("tờ tự mâu thuẫn: để trống, không sửa (DR20 kVA \"2\", RP50 prime > standby, RP130 kVA ghi theo VA, DR300F4 dung tích)", () => {
-  assert.deepEqual(of("DR20I4", "120/240", 3)[0].power, { prime: { kW: 18, kVA: 22.5 } });
+test("tờ tự mâu thuẫn: để trống, không sửa (RP50 prime > standby, RP130 kVA ghi theo VA, DR300F4 dung tích); DR20 kVA \"2\": nhận kW, bỏ kVA", () => {
+  // WINCO_KVA_TYPO (điều phối 13/12/2026, soát #1609 mục 5): "20,000 | 2 | 60" — W đọc được, kVA gõ sai; dòng điện 60 A khớp 20 kW / 0.8.
+  const dr = of("DR20I4", "120/240", 3)[0];
+  assert.deepEqual(dr.power, { prime: { kW: 18, kVA: 22.5 }, standby: { kW: 20 } });
+  assert.deepEqual(dr.specs.filter((x) => x.key === "current").map((x) => [x.label, x.value]), [["PRIME AMPS", "54"], ["STANDBY AMPS", "60"]]);
+  assert.ok(notes.some((q) => q.n === dr.n && /WINCO_KVA_TYPO/.test(q.reason)));
+  // Ngoại lệ chỉ đúng một dòng: các dòng khác của DR20I4 giữ kVA, dòng tờ khác lệch kVA vẫn để trống (RP130).
+  assert.deepEqual(of("DR20I4", "120/208", 3)[0].power, { prime: { kW: 18, kVA: 22.5 }, standby: { kW: 20, kVA: 25 } });
+  assert.equal(notes.filter((q) => /WINCO_KVA_TYPO/.test(q.reason)).length, 1);
   assert.deepEqual(of("RP50F4", "277/480", 3)[0].power, { standby: { kW: 47.5, kVA: 59.375 } });
   assert.equal(val(of("RP50F4", "277/480", 3)[0], "fuel"), undefined);
   assert.deepEqual(of("RP130F4", "277/480", 3)[0].power, { standby: { kW: 110 }, prime: { kW: 100 } });
@@ -145,4 +152,40 @@ test("đầu phát dùng cho cả máy diesel lẫn máy khí (UCI224F1L, UCI274
     for (const o of e) assert.equal(o.fuel, "diesel", set);
   }
   assert.ok(recs.some((o) => o.genset === "RP415F4" && o.kind === "alternator" && o.fuel === "diesel"));
+});
+
+test("WINCO_SPEC_SKIP: tỉ số nén n1021 (NEF67TE2PV, một nguồn), n1027 / n1028 (TAD1641GE / 1642GE, nguồn mâu thuẫn) không nạp; dòng tờ và tệp nguồn giữ nguyên", () => {
+  // Điều phối 13/12/2026 theo soát #1609 (câu a / c chờ Khoa chốt): danh sách tường minh, không nới luật chung.
+  for (const [n, engine, line] of [[1021, "NEF67 TE2PV", "| COMPRESSION RATIO | 16.5:1"], [1027, "TAD1641GE", "| COMPRESSION RATIO | 17.0:1"], [1028, "TAD1642GE", "| COMPRESSION RATIO | 17.0:1"]]) {
+    const t = sheets.find((x) => x.n === n), r = recs.filter((o) => o.n === n);
+    assert.ok(t.rows.includes(line), `${n}: dòng tờ vẫn giữ`);
+    assert.ok(source(n).split(/\r?\n/).includes(line), `${n}: tệp nguồn giữ nguyên`);
+    assert.equal(C.sheetPick("winco", t.rows).specs.find((x) => x.key === "compr").value, line.split(" | ")[1], `${n}: bộ đọc vẫn đọc được`);
+    assert.ok(r.some((o) => o.kind === "engine" && o.model === engine), `${n}: ${engine}`);
+    for (const o of r) assert.equal(val(o, "compr"), undefined, `${n} ${o.kind} ${o.model}`);
+    // Các ô khác của tờ vẫn nạp (dung tích, xi lanh, bore).
+    assert.ok(r.some((o) => o.kind === "engine" && val(o, "cyl") && val(o, "bore")), `${n}: ô khác giữ`);
+    assert.equal(notes.filter((q) => q.n === n && /WINCO_SPEC_SKIP/.test(q.reason)).length, 1, `${n}: ghi note`);
+  }
+  // Chỉ ba tờ đó: tờ Winco khác vẫn nạp tỉ số nén (NEF67 TM1X 17.5:1 ở n1019 / n1020).
+  const withCompr = new Set(recs.filter((o) => val(o, "compr")).map((o) => o.n));
+  for (const n of [1021, 1027, 1028]) assert.ok(!withCompr.has(n));
+  assert.ok(withCompr.has(1019) && withCompr.has(1020));
+  assert.equal(notes.filter((q) => /WINCO_SPEC_SKIP/.test(q.reason)).length, 3);
+});
+
+test("nhiên liệu theo chữ tờ: W6010KE / EC6010KE ghi \"Kohler Industrial Diesel Engine\" → diesel; Honda / Vanguard tờ không ghi → để trống", () => {
+  for (const n of [1066, 1076]) {
+    const t = sheets.find((x) => x.n === n), r = recs.filter((o) => o.n === n);
+    assert.ok(t.rows.includes("Kohler Industrial Diesel Engine"), `${n}: dòng tờ được giữ`);
+    assert.ok(r.length >= 1, `${n}`);
+    for (const o of r) { assert.equal(o.model, "KD440"); assert.equal(o.fuel, "diesel"); assert.equal(o.fuelFrom, "A"); assert.equal(o.fuelWhy, 'tờ ghi "Kohler Industrial Diesel Engine"'); }
+  }
+  // Dòng "Isuzu Industrial Engine" (không chữ diesel) không gắn gì; tờ chỉ ghi hãng Honda / Vanguard / Kohler mà không ghi nhiên liệu: để trống
+  // (gắn "xăng" chờ Khoa quyết, soát #1609 câu b).
+  // (máy khí PSS dùng Vanguard ghi cột LP | NG: "gas" theo tờ, không thuộc ca này.)
+  const quiet = recs.filter((x) => x.kind === "engine" && /^(?:i?GX\d|VANGUARD|CRX)/.test(x.model) && x.fuel !== "gas");
+  assert.ok(quiet.length >= 12);
+  for (const o of quiet) assert.equal(o.fuel, undefined, `${o.n} ${o.model}`);
+  assert.ok(![...recs, ...sets].some((o) => o.fuel === "gasoline"));
 });

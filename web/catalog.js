@@ -3982,11 +3982,27 @@
   // Three alternators Winco writes on a diesel sheet whose code is also on gas sets (winco n1040 / n1060, rise-power n122): the fuel is the
   // set's, not the alternator's, so the ALTERNATOR record of these sheets says none (as FUEL_A_SKIP); the engine record of the same set keeps "diesel".
   const WINCO_ALT_NO_FUEL = { 1056: "UCI224F1L", 1057: "UCI274F", 1058: "UCDI274K" };
+  // Figures of a sheet NOT taken, case by case (điều phối 13/12/2026 theo soát #1609, chờ Khoa chốt; test winco-sheets): the sheet's own
+  // line stays in the rows and in sources/winco, only the record goes without the figure. Key: source number → spec key → the line + why.
+  const WINCO_SPEC_SKIP = {
+    // Volvo Penta TAD1641GE / TAD1642GE: the Winco sheets write 17.0:1, three other suppliers 16.5:1 (kaihua-genset, lees-power,
+    // zhengdian-zhengzhou): which is right is not known until the maker's own sheet is read.
+    1027: { compr: { line: "| COMPRESSION RATIO | 17.0:1", why: "nguồn mâu thuẫn: TAD1641GE tờ Winco 17.0:1, kaihua-genset / lees-power / zhengdian-zhengzhou 16.5:1" } },
+    1028: { compr: { line: "| COMPRESSION RATIO | 17.0:1", why: "nguồn mâu thuẫn: TAD1642GE tờ Winco 17.0:1, kaihua-genset / lees-power / zhengdian-zhengzhou 16.5:1" } },
+    // FPT NEF67TE2PV: 16.5:1 written only on this sheet (other NEF67 variants 17.5:1 on depco / powerpack / voltgent / Winco n1019–1020).
+    1021: { compr: { line: "| COMPRESSION RATIO | 16.5:1", why: "một nguồn duy nhất: NEF67TE2PV 16.5:1 chỉ tờ Winco ghi, biến thể NEF67 khác ghi 17.5:1" } },
+  };
+  // A KVA cell the sheet mistyped while the watts of the same level read (DR20I4 "| 120/240 | 3-PH | … | 20,000 | 2 | 60 |": 20 kW at
+  // 0.8 is 25 kVA, as on its other 3-PH lines; the 60 A fits 25 kVA at 240 V): the kW is taken, the kVA left out (điều phối 13/12/2026).
+  const WINCO_KVA_TYPO = [{ genset: "DR20I4", level: "standby", line: "| 120/240 | 3-PH | 0.8 | 18,000 | 22.5 | 54 | 20,000 | 2 | 60 | 70A" }];
+  // The banner line naming the engine's fuel (W6010KE / EC6010KE: "Kohler Industrial Diesel Engine"; the other sheets "Isuzu Industrial
+  // Engine", no fuel): read as the fuel of the set as the sheet writes it.
+  const WINCO_DIESEL_BANNER = /^[A-Z][a-z]+ Industrial Diesel Engine$/;
   const WINCO_RATING = /^(?:(?:SWITCHABLE|DEDICATED) )?(?:(\d*[A-Z]*\d*PTO\S*-\d+) )?(\d{3}\/\d{3})V? ([13])-?PH(?: \d+-LEAD)?(\(1\))?(?: ([01]\.\d))? (\d{1,3},\d{3}(?: .*)?)$/;
   SHEET_FORMATS.push({ supplierId: "winco", format: "winco", multi: true, title: /^Datasheet: [A-Z0-9]*\d[A-Z0-9/-]*(, [A-Z0-9]*\d[A-Z0-9/-]*)*$/ });
   SHEET_PICK.winco = (lines) => {
     // Kept: the table lines and the capital lines (names, headings); not the sentences, nor the accessories naming other controllers.
-    const L = lines.map((l) => String(l).trim()).filter((l) => l && (l.startsWith("|") || !/[a-z]/.test(l) || /^(?:Derate \d+% for 50Hz|L\/Hr)$/.test(l)) && !/\bDSE ?(?:2510|2548|890|8610)\b/.test(l));
+    const L = lines.map((l) => String(l).trim()).filter((l) => l && (l.startsWith("|") || !/[a-z]/.test(l) || /^(?:Derate \d+% for 50Hz|L\/Hr)$/.test(l) || WINCO_DIESEL_BANNER.test(l)) && !/\bDSE ?(?:2510|2548|890|8610)\b/.test(l));
     const C = L.map((l) => (l.startsWith("|") ? cellsOf(l) : [l])), T = C.map((c) => c.join(" ")), notes = [], specs = [], altSpecs = [];
     const o = { rows: L, specs, altSpecs, notes, encSpecs: [], ratings: [] };
     // The value after a label: label = 1–3 cells joined, value = the longest run of the next 1–4 cells of the wanted shape (the PDF
@@ -4032,6 +4048,7 @@
       if (S == null) return { kW };
       const fits = (s) => !!pf && Math.abs(kW / s / pf - 1) <= 0.04;
       if (fits(S)) return { kW, kVA: S };
+      if (WINCO_KVA_TYPO.some((x) => x.level === name && x.line === line && names.includes(x.genset))) { notes.push(["kVA gõ sai (ngoại lệ WINCO_KVA_TYPO): nhận kW, bỏ kVA", name, `${w} W / ${kva} kVA: ${line}`]); return { kW }; }
       // KVA column written in VA ("110,000 | 137,000"): the watts stand, the kVA is left out; any other misfit: which is wrong is not known.
       notes.push(["kVA trái hệ số công suất của dòng", name, `${w} W / ${kva} kVA: ${line}`]);
       return fits(S / 1000) || S / 1000 === kW ? { kW } : null;
@@ -4157,6 +4174,9 @@
     A("pitch", /^(?:ROTOR|STATOR)$/, /^2\/3 PITCH$/, /^2\/3/);
     A("thd", /^TOTAL HARMONIC DISTORTION$/, /^< \d+%$/);
     o.diesel = T.some((t, i) => /^TYPE ASTM D975 NO-2D DIESEL(?: |$)/.test(/^TYPE ASTM D975 NO-2D$/.test(t) ? `${t} ${T[i + 1] || ""}` : t)); // the small DR sheets: "DIESEL" on the next line
+    o.dieselWhy = o.diesel ? 'tờ ghi "TYPE | ASTM D975 NO-2D DIESEL" dưới mục FUEL' : null;
+    const banner = !o.diesel && T.find((t) => WINCO_DIESEL_BANNER.test(t));
+    if (banner) { o.diesel = true; o.dieselWhy = `tờ ghi "${banner}"`; }
     return o;
   };
   // The records of one Winco sheet. `gensetOnly`: the lines with neither an engine model nor an alternator model, as gensetsOf records.
@@ -4166,6 +4186,11 @@
     if (ab.length === 1) addMake(am, ab[0], "dòng hãng của tờ");
     const rowOf = (v) => { const i = (t.rows || []).findIndex((r) => String(v).endsWith(r) && r.startsWith("| ")); return i < 0 ? null : i; };
     if (!gensetOnly) for (const [reason, key, value] of o.notes) note(rowOf(value), `tờ trong danh sách SHEET_FORMATS: ${reason}`, `${key}: ${value}`);
+    // WINCO_SPEC_SKIP: the listed figure is left out only while the sheet still writes that very line (a sheet read again with another
+    // figure is not skipped silently: the test checks the list against the rows).
+    const skip = WINCO_SPEC_SKIP[t.n] || {}, skipped = new Set(Object.keys(skip).filter((k) => (t.rows || []).includes(skip[k].line)));
+    for (const k of skipped) if (!gensetOnly) note(rowOf(skip[k].line), `tờ trong danh sách SHEET_FORMATS: ngoại lệ WINCO_SPEC_SKIP (${skip[k].why})`, `${k}: ${skip[k].line}`);
+    o = skipped.size ? { ...o, specs: o.specs.filter((x) => !skipped.has(x.key)) } : o;
     for (const r of o.ratings) {
       const alts = o.alts.filter((a) => !a.ph || a.ph === r.ph), alt = alts.find((a) => a.v600 && r.volt === "346/600") || alts.find((a) => !a.v600);
       if (gensetOnly !== !(o.engine || alt)) continue;
@@ -4174,7 +4199,7 @@
       const open = ws.find((w) => w.build !== "enclosed") || ws[0], encSpecs = [...o.encSpecs, ...ws.filter((w) => w !== open)];
       const gen = [...r.specs, ...o.specs, ...(open ? [open] : [])];
       const base = { supplierId: s.id, n: t.n, table: ti, title: String(t.title || "").trim(), row: (t.rows || []).indexOf(r.line), line: r.line, header: t.header || [], genset: r.genset, sheetSet: r.genset, power: Object.keys(r.power).length ? r.power : null, freq: o.freq,
-        ...(o.gas ? { fuel: "gas", fuelFrom: "B", fuelWhy: "tờ ghi cột LP | NG" } : o.diesel ? { fuel: "diesel", fuelFrom: "A", fuelWhy: 'tờ ghi "TYPE | ASTM D975 NO-2D DIESEL" dưới mục FUEL' } : {}),
+        ...(o.gas ? { fuel: "gas", fuelFrom: "B", fuelWhy: "tờ ghi cột LP | NG" } : o.diesel ? { fuel: "diesel", fuelFrom: "A", fuelWhy: o.dieselWhy } : {}),
         lines: { header: t.header || [], rows: t.rows || [] }, ...(encSpecs.length ? { encSpecs } : {}) };
       if (gensetOnly) { const { genset, sheetSet, lines, ...b } = base; out.push({ ...b, kind: "genset", model: genset, makes: [], specs: gsOf(gen, "genset") }); continue; }
       if (o.engine) out.push({ ...base, kind: "engine", model: o.engine, makes: makes.map((m) => ({ ...m })), other: alt ? alt.model : null, specs: gsOf(gen, "engine") });
