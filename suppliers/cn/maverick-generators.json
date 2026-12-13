@@ -70,11 +70,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2001
+          1001
         ]
       },
       "src": [
-        2001
+        1001
       ]
     },
     {
@@ -96,11 +96,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2002
+          1002
         ]
       },
       "src": [
-        2002
+        1002
       ]
     },
     {
@@ -122,11 +122,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2003
+          1003
         ]
       },
       "src": [
-        2003
+        1003
       ]
     },
     {
@@ -142,17 +142,8 @@
       "alternatorMakes": [
         "WERNA"
       ],
-      "power": {
-        "min": 60,
-        "max": 60,
-        "unit": "kVA",
-        "rating": "prime",
-        "src": [
-          2004
-        ]
-      },
       "src": [
-        2004
+        1004
       ]
     },
     {
@@ -174,11 +165,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2005
+          1005
         ]
       },
       "src": [
-        2005
+        1005
       ]
     },
     {
@@ -200,11 +191,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2006
+          1006
         ]
       },
       "src": [
-        2006
+        1006
       ]
     },
     {
@@ -226,11 +217,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2007
+          1007
         ]
       },
       "src": [
-        2007
+        1007
       ]
     }
   ],
@@ -252,102 +243,80 @@
       "file": "sources/maverick-generators/1.md"
     },
     {
-      "n": 2001,
+      "n": 1001,
       "url": "https://maverickgenerators.co.za/wp-content/uploads/2022/12/FAW-33S-50Hz-3-Phase-Silent.pdf",
-      "accessedAt": "2026-11-14",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "• Complete protection functions and safety labels       AGF-33/S     30               24      33         26.5",
-        "Engine Make & Model:               4DX21-45D",
-        "Alternator Model:                  WR184G16",
-        "Control System:           Digital Panel HGM420"
+        "| Prime | Standby",
+        "| • Complete protection functions and safety labels | AGF-33/S | 30 | 24 | 33 | 26.5"
       ],
-      "file": "sources/maverick-generators/2001.md",
-      "official": true
+      "file": "sources/maverick-generators/1001.md"
     },
     {
-      "n": 2002,
+      "n": 1002,
       "url": "https://maverickgenerators.co.za/wp-content/uploads/2022/12/AGF-44S-50Hz-3-Phase-Silent-MTN-Spec.pdf",
-      "accessedAt": "2026-11-14",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "• Complete protection functions and safety labels       AGF-44/S     40               32      44    35.2",
-        "Engine Make & Model:               4DX21-53D",
-        "Alternator Model:                  WR184J16",
-        "Control System:           Smartgen HGM420"
+        "| Prime | Standby",
+        "| • Complete protection functions and safety labels | AGF-44/S | 40 | 32 | 44 | 35.2"
       ],
-      "file": "sources/maverick-generators/2002.md",
-      "official": true
+      "file": "sources/maverick-generators/1002.md"
     },
     {
-      "n": 2003,
+      "n": 1003,
       "url": "https://maverickgenerators.co.za/wp-content/uploads/2022/12/FAW-55S-50Hz-3-Phase-Silent.pdf",
-      "accessedAt": "2026-11-14",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "• Complete protection functions and safety labels       AGF-55/S     50               40      55         44",
-        "Engine Make & Model:               4DX23-65D",
-        "Alternator Model:                      WR224D16",
-        "Control System:           Digital Panel HGM420"
+        "| Prime | Standby",
+        "| • Complete protection functions and safety labels | AGF-55/S | 50 | 40 | 55 | 44"
       ],
-      "file": "sources/maverick-generators/2003.md",
-      "official": true
+      "file": "sources/maverick-generators/1003.md"
     },
     {
-      "n": 2004,
+      "n": 1004,
       "url": "https://maverickgenerators.co.za/wp-content/uploads/2022/12/FAW-66S-50Hz-3-Phase-Silent.pdf",
-      "accessedAt": "2026-11-14",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "• Complete protection functions and safety labels       AGF-69/S     60               48      66         53",
-        "Engine Make & Model:               4DX23-78D",
-        "Alternator Model:                  WR224E16",
-        "Control System:           Digital Panel HGM420"
+        "| Silent type (Soundproof) | AGF-66S | 400 | 90"
       ],
-      "file": "sources/maverick-generators/2004.md",
-      "official": true
+      "file": "sources/maverick-generators/1004.md"
     },
     {
-      "n": 2005,
+      "n": 1005,
       "url": "https://maverickgenerators.co.za/wp-content/uploads/2022/12/FAW-82S-50Hz-3-Phase-Silent.pdf",
-      "accessedAt": "2026-11-14",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "• Complete protection functions and safety labels       AGF-82/S     75               60      82.5       66",
-        "Engine Make & Model:               4110/125Z09D",
-        "Alternator Model:                      WR224F16",
-        "Control System:           Digital Panel HGM420"
+        "| Prime | Standby",
+        "| • Complete protection functions and safety labels | AGF-82/S | 75 | 60 | 82.5 | 66"
       ],
-      "file": "sources/maverick-generators/2005.md",
-      "official": true
+      "file": "sources/maverick-generators/1005.md"
     },
     {
-      "n": 2006,
+      "n": 1006,
       "url": "https://maverickgenerators.co.za/wp-content/uploads/2022/12/FAW-110S-50Hz-3-Phase-Silent.pdf",
-      "accessedAt": "2026-11-14",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "• Complete protection functions and safety labels       AGF-110/S    100              80      110        88",
-        "Engine Make & Model:               6DF2D-14D",
-        "Alternator Model:                  WR274C14",
-        "Control System:           Digital Panel HGM420"
+        "| Prime | Standby",
+        "| • Complete protection functions and safety labels | AGF-110/S | 100 | 80 | 110 | 88"
       ],
-      "file": "sources/maverick-generators/2006.md",
-      "official": true
+      "file": "sources/maverick-generators/1006.md"
     },
     {
-      "n": 2007,
+      "n": 1007,
       "url": "https://maverickgenerators.co.za/wp-content/uploads/2022/12/FAW-165S-50Hz-3-Phase-Silent.pdf",
-      "accessedAt": "2026-11-14",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "• Complete protection functions and safety labels       AGF-165/S    150              120     165        132",
-        "Engine Make & Model:               6DF2-19D",
-        "Alternator Model:                  WR274EL14",
-        "Control System:           Digital Panel HGM420"
+        "| Prime | Standby",
+        "| • Complete protection functions and safety labels | AGF-165/S | 150 | 120 | 165 | 132"
       ],
-      "file": "sources/maverick-generators/2007.md",
-      "official": true
+      "file": "sources/maverick-generators/1007.md"
     }
   ],
   "confidence": "medium",
@@ -355,108 +324,190 @@
   "checkedBy": "discover-bot (Claude)",
   "specTables": [
     {
-      "n": 2001,
-      "title": "AGF-33S 50Hz 3-Phase Silent (Maverick Econo Range)",
-      "header": [
-        "• Top lifting and steel base frame with forklift holes  Model        KVA          KW          KVA   KW"
-      ],
+      "n": 1001,
+      "title": "Datasheet: AGF-33S",
+      "header": [],
       "rows": [
-        "• Complete protection functions and safety labels       AGF-33/S     30               24      33         26.5",
-        "Engine Brand                           FAWDE",
-        "Engine Make & Model:               4DX21-45D",
-        "Alternator Model:                  WR184G16",
-        "Alternator manufacturer/Brand   WERNA",
-        "Control System:           Digital Panel HGM420"
+        "| Prime | Standby",
+        "| • Complete protection functions and safety labels | AGF-33/S | 30 | 24 | 33 | 26.5",
+        "| Silent type (Soundproof) | AGF-33S | 400 | 43.2",
+        "| Engine Brand | FAWDE",
+        "| Engine Make & Model: | 4DX21-45D",
+        "| Alternator Model: | WR184G16",
+        "| Control System: | Digital Panel HGM420",
+        "| Frequency & Phase: | 50Hz & 3 Phase",
+        "| Power Factor: | 0.8",
+        "| Rated speed:/r/min | 1500",
+        "| Fuel Consumption: l/hr | Prime | 5.5",
+        "| Model | 4DX21-45D",
+        "| Number of Cylinders | 4",
+        "| Speed governing system | Electronic",
+        "| Starting method | 24V DC",
+        "| Displacement (L) | 3.86",
+        "| Bore×Stroke(mm) | 102 x 118",
+        "| Compression ratio | 17.0: 1",
+        "| Alternator manufacturer/Brand | WERNA",
+        "| Alternator model | WR184G16"
       ]
     },
     {
-      "n": 2002,
-      "title": "AGF-44S 50Hz 3-Phase Silent (Maverick Econo Range)",
-      "header": [
-        "• Top lifting and steel base frame with forklift holes  Model        KVA          KW          KVA   KW"
-      ],
+      "n": 1002,
+      "title": "Datasheet: AGF-44S",
+      "header": [],
       "rows": [
-        "• Complete protection functions and safety labels       AGF-44/S     40               32      44    35.2",
-        "Engine Brand                           FAWDE",
-        "Engine Make & Model:               4DX21-53D",
-        "Alternator Model:                  WR184J16",
-        "Alternator manufacturer/Brand   WERNA",
-        "Control System:           Smartgen HGM420"
+        "| Prime | Standby",
+        "| • Complete protection functions and safety labels | AGF-44/S | 40 | 32 | 44 | 35.2",
+        "| Silent type (Soundproof) | AGF-44S | 400 | 57.6",
+        "| Engine Brand | FAWDE",
+        "| Engine Make & Model: | 4DX21-53D",
+        "| Alternator Model: | WR184J16",
+        "| Control System: | Smartgen HGM420",
+        "| Frequency & Phase: | 50Hz & 3 Phase",
+        "| Power Factor: | 0.8",
+        "| Rated speed:/r/min | 1500",
+        "| Fuel Consumption: l/hr | Prime | 8.33",
+        "| Model | 4DX21-53D",
+        "| Number of Cylinders | 4",
+        "| Speed governing system | Electronic",
+        "| Starting method | 24V DC",
+        "| Displacement (L) | 3.86",
+        "| Bore×Stroke(mm) | 102 x 118",
+        "| Compression ratio | 17.0: 1",
+        "| Alternator manufacturer/Brand | WERNA",
+        "| Alternator model | WR184J16"
       ]
     },
     {
-      "n": 2003,
-      "title": "AGF-55S 50Hz 3-Phase Silent (Maverick Econo Range)",
-      "header": [
-        "• Top lifting and steel base frame with forklift holes  Model        KVA          KW          KVA  KW"
-      ],
+      "n": 1003,
+      "title": "Datasheet: AGF-55S",
+      "header": [],
       "rows": [
-        "• Complete protection functions and safety labels       AGF-55/S     50               40      55         44",
-        "Engine Brand                           FAWDE",
-        "Engine Make & Model:               4DX23-65D",
-        "Alternator Model:                      WR224D16",
-        "Alternator manufacturer/Brand   WERNA",
-        "Control System:           Digital Panel HGM420"
+        "| Prime | Standby",
+        "| • Complete protection functions and safety labels | AGF-55/S | 50 | 40 | 55 | 44",
+        "| Silent type (Soundproof) | AGF-55S | 400 | 72",
+        "| Engine Brand | FAWDE",
+        "| Engine Make & Model: | 4DX23-65D",
+        "| Alternator Model: | WR224D16",
+        "| Control System: | Digital Panel HGM420",
+        "| Frequency & Phase: | 50Hz & 3 Phase",
+        "| Power Factor: | 0.8",
+        "| Rated speed:/r/min | 1500",
+        "| Fuel Consumption: l/hr | Prime | 10.2",
+        "| Model | 4DX23-65D",
+        "| Number of Cylinders | 4",
+        "| Speed governing system | Electronic",
+        "| Starting method | 24V DC",
+        "| Displacement (L) | 3.86",
+        "| Bore×Stroke(mm) | 102 x 118",
+        "| Compression ratio | 17.0: 1",
+        "| Alternator manufacturer/Brand | WERNA",
+        "| Alternator model | WR224D16"
       ]
     },
     {
-      "n": 2004,
-      "title": "AGF-66S 50Hz 3-Phase Silent (Maverick Econo Range)",
-      "header": [
-        "• Top lifting and steel base frame with forklift holes  Model        KVA          KW          KVA  KW"
-      ],
+      "n": 1004,
+      "title": "Datasheet: AGF-66S",
+      "header": [],
       "rows": [
-        "• Complete protection functions and safety labels       AGF-69/S     60               48      66         53",
-        "Engine Brand                           FAWDE",
-        "Engine Make & Model:               4DX23-78D",
-        "Alternator Model:                  WR224E16",
-        "Alternator manufacturer/Brand   WERNA",
-        "Control System:           Digital Panel HGM420"
+        "| Silent type (Soundproof) | AGF-66S | 400 | 90",
+        "| Engine Brand | FAWDE",
+        "| Engine Make & Model: | 4DX23-78D",
+        "| Alternator Model: | WR224E16",
+        "| Control System: | Digital Panel HGM420",
+        "| Frequency & Phase: | 50Hz & 3 Phase",
+        "| Power Factor: | 0.8",
+        "| Rated speed:/r/min | 1500",
+        "| Fuel Consumption: l/hr | Prime | 12.4",
+        "| Model | 4DX23-78D",
+        "| Number of Cylinders | 4",
+        "| Speed governing system | Electronic",
+        "| Starting method | 24V DC",
+        "| Displacement (L) | 3.86",
+        "| Bore×Stroke(mm) | 102 x 118",
+        "| Compression ratio | 17.0: 1",
+        "| Alternator manufacturer/Brand | WERNA",
+        "| Alternator model | WR224E16"
       ]
     },
     {
-      "n": 2005,
-      "title": "AGF-82S 50Hz 3-Phase Silent (Maverick Econo Range)",
-      "header": [
-        "• Top lifting and steel base frame with forklift holes  Model        KVA          KW          KVA   KW"
-      ],
+      "n": 1005,
+      "title": "Datasheet: AGF-82S",
+      "header": [],
       "rows": [
-        "• Complete protection functions and safety labels       AGF-82/S     75               60      82.5       66",
-        "Engine Brand                           FAWDE",
-        "Engine Make & Model:               4110/125Z09D",
-        "Alternator Model:                      WR224F16",
-        "Alternator manufacturer/Brand   WERNA",
-        "Control System:           Digital Panel HGM420"
+        "| Prime | Standby",
+        "| • Complete protection functions and safety labels | AGF-82/S | 75 | 60 | 82.5 | 66",
+        "| Silent type (Soundproof) | AGF-82S | 400 | 108",
+        "| Engine Brand | FAWDE",
+        "| Engine Make & Model: | 4110/125Z09D",
+        "| Alternator Model: | WR224F16",
+        "| Control System: | Digital Panel HGM420",
+        "| Frequency & Phase: | 50Hz & 3 Phase",
+        "| Power Factor: | 0.8",
+        "| Rated speed:/r/min | 1500",
+        "| Fuel Consumption: l/hr | Prime | 15.3",
+        "| Model | 4110/125Z09D",
+        "| Number of Cylinders | 4",
+        "| Speed governing system | Electronic",
+        "| Starting method | 24V DC",
+        "| Displacement (L) | 4.75",
+        "| Bore×Stroke(mm) | 110 x 125",
+        "| Compression ratio | 17.0: 1",
+        "| Alternator manufacturer/Brand | WERNA",
+        "| Alternator model | WR224F16"
       ]
     },
     {
-      "n": 2006,
-      "title": "AGF-110S 50Hz 3-Phase Silent (Maverick Econo Range)",
-      "header": [
-        "• Top lifting and steel base frame with forklift holes  Model        KVA          KW          KVA  KW"
-      ],
+      "n": 1006,
+      "title": "Datasheet: AGF-110S",
+      "header": [],
       "rows": [
-        "• Complete protection functions and safety labels       AGF-110/S    100              80      110        88",
-        "Engine Brand                           FAWDE",
-        "Engine Make & Model:               6DF2D-14D",
-        "Alternator Model:                  WR274C14",
-        "Alternator manufacturer/Brand   WERNA",
-        "Control System:           Digital Panel HGM420"
+        "| Prime | Standby",
+        "| • Complete protection functions and safety labels | AGF-110/S | 100 | 80 | 110 | 88",
+        "| Silent type (Soundproof) | AGF-110S | 400 | 144",
+        "| Engine Brand | FAWDE",
+        "| Engine Make & Model: | 6DF2D-14D",
+        "| Alternator Model: | WR274C14",
+        "| Control System: | Digital Panel HGM420",
+        "| Frequency & Phase: | 50Hz & 3 Phase",
+        "| Power Factor: | 0.8",
+        "| Rated speed:/r/min | 1500",
+        "| Fuel Consumption: l/hr | Prime | 19.1",
+        "| Model | 6DF2D-14D",
+        "| Number of Cylinders | 6",
+        "| Speed governing system | Electronic",
+        "| Starting method | 24V DC",
+        "| Displacement (L) | 6.55",
+        "| Bore×Stroke(mm) | 110 x 115",
+        "| Compression ratio | 17.0: 1",
+        "| Alternator manufacturer/Brand | WERNA",
+        "| Alternator model | WR274C14"
       ]
     },
     {
-      "n": 2007,
-      "title": "AGF-165S 50Hz 3-Phase Silent (Maverick Econo Range)",
-      "header": [
-        "• Top lifting and steel base frame with forklift holes  Model        KVA          KW          KVA  KW"
-      ],
+      "n": 1007,
+      "title": "Datasheet: AGF-165S",
+      "header": [],
       "rows": [
-        "• Complete protection functions and safety labels       AGF-165/S    150              120     165        132",
-        "Engine Brand                           FAWDE",
-        "Engine Make & Model:               6DF2-19D",
-        "Alternator Model:                  WR274EL14",
-        "Alternator manufacturer/Brand   WERNA",
-        "Control System:           Digital Panel HGM420"
+        "| Prime | Standby",
+        "| • Complete protection functions and safety labels | AGF-165/S | 150 | 120 | 165 | 132",
+        "| Silent type (Soundproof) | AGF-165S",
+        "| Engine Brand | FAWDE",
+        "| Engine Make & Model: | 6DF2-19D",
+        "| Alternator Model: | WR274EL14",
+        "| Control System: | Digital Panel HGM420",
+        "| Frequency & Phase: | 50Hz & 3 Phase",
+        "| Power Factor: | 0.8",
+        "| Rated speed:/r/min | 1500",
+        "| Fuel Consumption: l/hr | Prime | 19.1",
+        "| Model | 6DF2-19D",
+        "| Number of Cylinders | 6",
+        "| Speed governing system | Electronic",
+        "| Starting method | 24V DC",
+        "| Displacement (L) | 7.13",
+        "| Bore×Stroke(mm) | 110 x 125",
+        "| Compression ratio | 17.0: 1",
+        "| Alternator manufacturer/Brand | WERNA",
+        "| Alternator model | WR274EL14"
       ]
     }
   ],
@@ -465,63 +516,63 @@
       "brand": "SmartGen",
       "model": "HGM420",
       "text": "HGM420",
-      "line": "Control System:           Digital Panel HGM420",
+      "line": "| Control System: | Digital Panel HGM420",
       "src": [
-        2001
+        1001
       ]
     },
     {
       "brand": "SmartGen",
       "model": "HGM420",
       "text": "HGM420",
-      "line": "Control System:           Smartgen HGM420",
+      "line": "| Control System: | Smartgen HGM420",
       "src": [
-        2002
+        1002
       ]
     },
     {
       "brand": "SmartGen",
       "model": "HGM420",
       "text": "HGM420",
-      "line": "Control System:           Digital Panel HGM420",
+      "line": "| Control System: | Digital Panel HGM420",
       "src": [
-        2003
+        1003
       ]
     },
     {
       "brand": "SmartGen",
       "model": "HGM420",
       "text": "HGM420",
-      "line": "Control System:           Digital Panel HGM420",
+      "line": "| Control System: | Digital Panel HGM420",
       "src": [
-        2004
+        1004
       ]
     },
     {
       "brand": "SmartGen",
       "model": "HGM420",
       "text": "HGM420",
-      "line": "Control System:           Digital Panel HGM420",
+      "line": "| Control System: | Digital Panel HGM420",
       "src": [
-        2005
+        1005
       ]
     },
     {
       "brand": "SmartGen",
       "model": "HGM420",
       "text": "HGM420",
-      "line": "Control System:           Digital Panel HGM420",
+      "line": "| Control System: | Digital Panel HGM420",
       "src": [
-        2006
+        1006
       ]
     },
     {
       "brand": "SmartGen",
       "model": "HGM420",
       "text": "HGM420",
-      "line": "Control System:           Digital Panel HGM420",
+      "line": "| Control System: | Digital Panel HGM420",
       "src": [
-        2007
+        1007
       ]
     }
   ]
