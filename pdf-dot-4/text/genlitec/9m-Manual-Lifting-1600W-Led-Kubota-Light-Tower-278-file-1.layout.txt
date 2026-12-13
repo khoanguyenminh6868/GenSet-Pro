@@ -1,0 +1,199 @@
+GLT1600L-9MK
+
+Powered by
+
+n Generator Specification
+
+Service             50Hz             60Hz                             Performance Data
+Genset PRP(1) (KW)                                                                        Model
+Engine speed        6.7              7.3                                                                      GLT1600L-9MK
+Power factor                                                                         Engine brand                 KUBOTA
+Phase               1500RPM          1800RPM                                        Engine model                 D1105-BG
+Voltage (V)                                                                     Speed control type
+                             1.0                                                  Alternator brand             Mechanical
+                                                                                  Alternator model               GENLITEC
+                             Single                                                 Control system                 S164LT8
+                                                                               Starter motor voltage
+                    110/220; 120/240; 220; 230; 240                             Max. height of mast     SMARTGEN HGM1790N
+                                                                                                                     12V
+GENLITEC Power lighting towers & generator sets are compliant with          Mast lifting/lowing system
+ISO 9001 and CE standard, which include the following directives:              Total power of lamps               9 meters
+l 2006/42/EC Machinery directive                                                                               Mechanical
+l 2014/30/EU Electromagnetic compatibility directive                      Fuel consumption (100% load)       4x400 watts LED
+l EN 12100:2010; EN ISO 8528-13:2016; EN 60204-1:2018; EN 61000-                 Fuel tank capacity
+                                                                                                                    2.5L/H
+      6-2:2019; EN 61000-6-4:2019                                                                                    100L
+
+(1) PRP (Prime Power)                                                 Standard Reference Conditions
+According to ISO 8528-1, prime power is the maximum power             Note: Standard reference condition 25℃ (77°F) air inlet temp. 100m
+available during a variable power sequence, which may be run for      (328ft) A.S.L 30% relative humidity. Fuel consumption date with diesel fuel
+an unlimited number of hours per year, between stated                 with specific gravity of 0.85 and conforming to BS 2869: 1998 Class A2
+maintenance intervals. The permissible average power output
+during at 24 hours period shall not exceed 80% of the prime power.    Dimension & Weight
+10% overload available for governing purposes only.
+                                                                      Dimension           Storage              Working
+(2) ESP (Standby Power)
+According to ISO 8528-1. It is defined as the maximum power           Length (L)          4250mm               2600mm
+available, under the agreed operating conditions, for which the
+generating set is capable of delivering for up to 500 hours of        Width (W)           1450mm               2350mm
+operation per year (of which no more than 300 hours for continuative
+use) with the maintenance intervals and procedures being carried      Height (H)          1700mm               9000mm
+out as prescribed by the manufactures. No overload capability is
+available.                                                            Net Weight                        830kg
+
+Container Loading Capacity                                            Note: This parameter allows for some acceptable deviations.
+
+  8 SETS (disassembled**) / 20GP
+
+ 16 SETS (disassembled**) / 40GP
+
+**dismounted parts: tow bar, wheels, axle, stabilizers, mast pole
+GLT1600L-9MK                                                 n Alternator Specification
+
+Powered by
+
+ n Engine Specification
+
+MODEL: KUBOTA D1105-BG                            3          MODEL: GENLITEC S164LT8                 Single
+Cylinder number                               Natural        Number of phases                           8
+Aspiration system                        Water cooled        Rated power (KW)
+Cooling method                    Spherical type (E-TVCS)    Frequency (Hz)                          50/60
+Combustion system                           78.0 x 78.4      Power factor (Cos Phi)                     1
+Bore x Stroke (mm)                             24.0:1        Temp. rise
+Compression ratio                           1500/1800        Insulation type                          125K
+Rated speed (RPM)                                            Ambient temp.                          H class
+Displacement (L)                               1.123         IP rating
+                                          8.4/1500RPM        Excitation system                        40℃
+Rated power (KW)                         10.1/1800RPM        Bearing                                  IP23
+                                 Bosch type PFR MD pump      Coating                             Self-excited
+Fuel injection pump                       Throttle type      Voltage regulator                 Single bearing
+Injection Nozzle                                             Coupling                    Vacuum impregnation
+Oil capacity (L)                                 5.1                                                 A.V.R
+Charger Alternator capacity                 12V – 30A                                           Flexible disc
+Starter motor capacity                   DC 12V – 1.0A
+
+n Operation Mast Specification                               n Lamps Specification
+
+      Max. height of mast                       9m                 Total power of lamps       4 x 400 watts
+         Elevation system                 Mechanical                     Lamps type                 LED
+                                        Manual winch
+Raising/Lowing mast method                                             Light capacity      4 x 60,000 lumen
+            Mast stages                           3                    Design lifetime        50000 hours
+           Turning angle                358° manually             Working temperature          -40℃ ~ 50℃
+           Mast material         Galvanization Steel tube          Max. Light coverage
+                                                                     Protection grade    5500m2 (Horizontal Angle)
+          Self-lock Winch                  2 x 1500lbs                                              IP65
+
+n Chassis Specification                                      n Controller Panel Specification
+
+              Tow Hitch type     “O” ring or Ball tow hitch      Control module            SMARTGEN HGM1790N
+                 Brake type      Mechanical hand brake       Main & Lamps Breaker                      DELIXI
+
+              Trailer structure            Single axle           Emergency stop                     Equipped
+                   Tyre size                13 inches            Starting method         Electric (Key start/Button))
+                                          5 x Manual              Output Socket
+           Leveling jack type                                                                   2 x Single phase
+
+                                                                                         www.genlitecpower.com
+GLT1600L-9MK                                           Description                LED Floodlights
+                                                    Model number                    JR328-400W
+Powered by                                                                            400W LED
+ LED Lights Detailed Technical Data                    Light power
+                                                 Installation method             “U” type holder
+       Image                                    Working temperature                 -40℃ ~ 50℃
+                                                                                   AC 100-277V
+    Dimension                                        Rated voltage                     50/60Hz
+                                                   Rated frequency                      ≥0.95
+ Lighting Performance                                                               50000 hours
+                                                      Power factor                        IP65
+                                                     Design lifetime                 3C, UL, CE
+                                                   Protection grade                  Aluminum
+
+                                                       Certificates            Aluminum radiator
+                                                 Light cover material    25°, 40°, 60°, 90°, 110°
+
+                                                      Radiate unit                    150Lm/W
+                                                     Lighting angle              60000Lm@5000K
+                                                  Luminous efficacy
+                                                      Luminous flux                 5700±300K
+                                                  Color temperature               RA≥70@5000K
+                                                Color rendering index
+
+Standard Supply Scope
+
+l Industrial exhaust silencer  l  Flexible pipes            l Float Battery charger            l Base frame
+                                  Battery wires             l Manual books                     l Digital control panel
+l Maintenance free battery l      Wiring diagram            l Ball/Ring hitch with safe chain  l Main circuit breaker
+                                  Build-in based fuel tank  l Emergency stop button            l Power output socket x 2
+l Water cooling radiator       l  Top caution light
+
+l A.V.R                        l
+
+l Weatherproof canopy          l
+
+n Optional Supply Scope
+
+            Engine               AC Alternator          Control Panel                 Lamps                 Others
+
+¡ Yanmar 3TNV76           ¡ Stamford            ¡ Smartgen ALC404        ¡ 4x1000W MH lamps    ¡ Security camera
+¡ Perkins 403D-11G        ¡ Mecc Alte           ¡ Smartgen ALC704        ¡ 4x350W LED          ¡ Grounding rod
+¡ Yanmar 3TNV88                                 ¡ Smartgen ALC708        ¡ 4x480W LED          ¡ Water-jacket heater
+¡ Quanchai QC380D                               ¡ ComAp LTC 80                                 ¡ Battery isolator
+                                                ¡ Wi-Fi router (4G SIM)                        ¡ Fire Extinguisher
+                                                ¡ Remote control &                             ¡ Wheel chocks
+                                                                                               ¡ Reflector set
+                                                      monitoring system
+
+                                                                                               www.genlitecpower.com
+GLT1600L-9MK
+
+Powered by
+
+n Control Panel
+
+ Configuration
+ l Emergency stop button
+ l Protection MCB + Lamps & Socket circuit breaker
+ l Digital control module
+ l Power output socket x 2 (Single Phase)
+ l Controller box
+ l Alarm buzzer
+
+Key Features                                                                       Control Module: SMARTGEN HGM1790N
+l Large back-lit icon LCD display
+l Single / Three phase generator monitoring                                        Digital input                      5
+l AC phase voltage display
+l Generator frequency display                                                      Relay output                       5
+l Engine speed RPM display
+l Battery voltage Vdc display                                                      Communication interface            PC
+l Generator running hours display
+l Engine coolant temperature display                                               AMF                                N/A
+l Engine oil pressure display
+l Pre-alarm & shutdown alarm function                                              AC System                1P2W / 2P3W / 3P3W / 3P4W
+l Low oil pressure shutdown alarm
+l Engine high temperature shutdown alarm                                           Phase voltage input      0-300Vac
+l Engine over speed shutdown alarm
+l Generator over/under voltage shutdown alarm                                      Frequency range          3Hz – 70Hz
+l Generator overload shutdown alarm
+l Start/Stop failure shutdown alarm                                                Standby current                    TBA
+l IP65 rating offers increased resistance to water ingress
+                                                                                   Accuray                            1%
+
+                                                                                   Control relay outputs    3A/30Vdc
+
+                                                                                   DC supply                DC 8-35V
+
+                                                                                   Operating temp.          -20 ~ +70℃
+
+n Controller Module Options                                  Smartgen                                           ComAp
+                                                            ALC704/708                                      InteliLite LTC 80
+                       Smartgen
+                          ALC404
+
+GENLITEC POWER TECHNOLOGY CO., LTD.                                                                       Local Distributor / Partner
+GENLITEC (FUZHOU) POWER EQUIPMET CO., LTD.                                                                                        www.genlitecpower.com
+marketing@genlitec.com | www.genlitecpower.com
+
+All information in the document is substantially correct at the time of printing.
+But may be subsequently altered by the company.
+

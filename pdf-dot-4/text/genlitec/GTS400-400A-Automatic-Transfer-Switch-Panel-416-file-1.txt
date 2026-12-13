@@ -1,0 +1,129 @@
+Model: GTS400
+3-Phase ATS Panel
+| n | Standard Features
+n Images (for reference)
+| l | 1 x 4-pole load transfer switch
+| l | 1 x 3-phase and neutral mains
+| detector | with hysteresis
+| l | 2 x lamp indicators
+n Parameters
+| ATS switch model (AISIKAI brand) | SKT1-400A/4P
+| Rated current (In) | 400A
+| Conventional thermal current (Ith) | 400A
+| Rated insulation voltage of copper bar (Ui) | 1000V
+| Rated impulse withstands voltage (Uimp) | 12KV
+| Rated operating voltage of the cooper bar (Ue) | AC440V
+| Use category | AC-33A
+| Rated limiting short-circuits current | 67.2KA
+| Rated limiting short- | Fuses for protection | 120KA
+| circuits current (Iq) | Breaker for protection | 65KA
+| Transferring time (I – II or II – I) | 0.6S
+| Control input voltage | AC220V
+| Start | 325W
+Rated control voltage
+| Normal | 62W
+| n | Benefits
+| n | Dimension
+| l | Enhanced safety
+Double-throw contacts with inherent mechanical
+interlocking to prevent connection of generator and
+utility sources.
+| l | High reliability, over 8000 times use.
+Electrically operated, mechanically held by a simple,
+over-center mechanism. The main components are
+worldwide famous brands.
+| l | High
+| electromagnetic | compatibility,
+| strong | anti-
+interference ability.
+| l | Automatization
+No external connection of control components needed.
+| l | Small sized and light.
+| Model | Length
+| Width | Height
+| n | Options | GTS400 | 630mm | 350mm | 680mm
+| ¢ | Smartgen HAT560N ATS
+controller
+| ¢ | ABB ATS switch
+| ¢ | Schneider ATS switch
+| ¢ | SOCOMEC ATS switch
+| n | Standards
+| l | IEC60947-1/GB/T | 14048-2000 Low voltage switchgear and control gear – General rules.
+| l | IEC60947-3/GB/T | 14048.3 Low voltage switchgear and control gear switches, disconnectors.
+| l | IEC60947-6-1/GB | 14048.11 Automatic transfer switchgear equipment.
+HAT560N
+ATS controller
+(for options)
+| n | Description
+| n | Images (for reference)
+Smartgen HAT560N series dual power ATS controller is an intelligent
+dual power supply module integrated with configurable function,
+| automatic | measurement,
+| LCD | display,
+| and | digital
+communication. It combines digitalization, intelligence, and
+networking together, which realizes automation for measuring
+and control process, reducing artificial operation mistakes. It is the
+ideal product for dual power transfer.
+| n | Features
+| l | System type can be set to: Mains (1#) & Generator (2#),
+Generator (1#) & Mains (2#), Mains (1#) & Mains (2#),
+Generator (1#) & Generator (2#)
+| l | 132x64 LCD with backlight, optional Chinese and English
+display, push-button operation
+| l | Measure and display 2-channel 3 phase voltage and
+frequency.
+| l | Over/under voltage, loss of phase, reverse phase sequence,
+over/under frequency protection function.
+| l | Auto/Manual mode transfer function: in manual mode, it can
+force the switch to close or open.
+| l | All parameters are configurable. Two level password ensures
+authorized staff operation only.
+| l | On-load or Off-load commissioning operation on the genset
+| n | Specifications
+can be set on site.
+| l | ATS Controller has function of automatic Re-closing.
+| • | DC8.0V~35.0V
+| l | Breaker close output can be set to pulse or steady output.
+| Operating Voltage | continuous
+| l | Applicable for ATS of one neutral position, two neutral
+| • | AC (170V~277V)
+| position and non-position. | Power consumption | <3W (Standby mode: <2W)
+| l | Design of 2 isolated neutral line. | 3P4W (ph-N) | AC30V~AC360V
+| l | Real-time clock (RTC).
+| AC | 3P3W (ph-ph) | AC60V~AC620V
+| l | Event log function allows to record 50 items circularly.
+| voltage | 1P2W (ph-N) | AC30V~AC360V
+| l | Scheduled start & stop generator function: running once
+| input | 2P3W (ph-N) | AC30V~AC360V
+| monthly/weekly, | and
+| on-load/off-load | running
+| are | Rated Frequency | 50/60Hz
+| configured. | 16A AC250V Volts free
+| l | It can control two generators to work cyclically, and genset
+| Close Relay Output | output
+| running time and crank rest time can also be set. | Auxiliary Relay Output 1 | 7A AC250V Volts free output
+| l | Optional AC system or DC system. | Auxiliary Relay Output 2 | 7A AC250V Volts free output
+| l | LINK communication port: has "remote control, remote | 16A AC250V Volts free
+| measuring, remote communication" function with Modbus | Auxiliary Relay Output 3
+output
+| communication protocol; genset start, genset stop, ATS | 16A AC250V Volts free
+| close/open can be controlled remotely. | Auxiliary Relay Output 4
+output
+| l | Current controller status can be checked (digital input port,
+| Digital Input | GND connected is active
+| digital output port, over voltage, under voltage, over | LINK interface, MODBUS
+| frequency, under frequency etc. circuit abnormal statuses). | Communication
+Protocol
+| l | Suitable for various wiring connection type (3 phase 4-wire, 3-
+| Case Dimensions | 139mmx120mmx50mm
+| phase 3-wires, single-phase 2-wire, and 2-phase 3-wire). | Panel Cutout | 130mmx111mm
+| l | Modular design, self-extinguishing ABS plastic shell, pluggable
+| Working Temperature | (-25~+70) °C
+| terminal, built-in mounting， compact structure with easy | Working Humidity | (20~93) %RH
+installation.
+| Protection Leve | IP55 Gasket
+Electrical Drawing
+GTS400 - Standard
+Electrical Drawing
+GTS400 with HAT560N ATS controller

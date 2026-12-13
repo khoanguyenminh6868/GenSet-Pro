@@ -1,0 +1,148 @@
+Model: GTS2000
+
+3-Phase ATS Panel
+
+n Standard Features                                                 n Images (for reference)
+
+     l 1 x 4-pole load transfer switch
+     l 1 x 3-phase and neutral mains detector with hysteresis
+     l 2 x lamp indicators
+
+n Parameters
+
+ATS switch model (AISIKAI brand)                SKT1-2000A/4P
+                                                      2000A
+Rated current (In)                                    2000A
+                                                      1000V
+Conventional thermal current (Ith)                     12KV
+                                                    AC440V
+Rated insulation voltage of copper bar (Ui)          AC-33A
+                                                      105KA
+Rated impulse withstands voltage (Uimp)               120KA
+                                                      65KA
+Rated operating voltage of the cooper bar (Ue)         2.4S
+                                                    AC220V
+Use category                                          600W
+                                                      120W
+Rated limiting short-circuits current
+
+Rated limiting short-   Fuses for protection
+circuits current (Iq)  Breaker for protection
+
+Transferring time (I – II or II – I)
+
+Control input voltage
+
+Rated control voltage    Start
+                       Normal
+
+n Benefits                                                          n Dimension
+
+     l Enhanced safety
+
+             Double-throw contacts with inherent mechanical
+             interlocking to prevent connection of generator and
+             utility sources.
+
+     l High reliability, over 8000 times use.
+
+             Electrically operated, mechanically held by a simple,
+             over-center mechanism. The main components are
+             worldwide famous brands.
+
+     l High electromagnetic compatibility, strong anti-
+
+             interference ability.
+      l Automatization
+
+             No external connection of control components needed.
+      l Small sized and light.
+
+n Options                                                            Model       Length            Width   Height
+                                                                    GTS2000      800mm            800mm   2200mm
+      ¢ Smartgen HAT560N ATS controller
+      ¢ ABB ATS switch
+      ¢ Schneider ATS switch
+      ¢ SOCOMEC ATS switch
+
+n Standards
+
+      l IEC60947-1/GB/T 14048-2000 Low voltage switchgear and control gear – General rules.
+      l IEC60947-3/GB/T 14048.3 Low voltage switchgear and control gear switches, disconnectors.
+      l IEC60947-6-1/GB 14048.11 Automatic transfer switchgear equipment.
+HAT560N                                                                         n Images (for reference)
+
+                  ATS controller                                                n Specifications
+
+(for options)                                                                   Operating Voltage               • DC8.0V~35.0V
+                                                                                                                         continuous
+ n Description                                                                  Power consumption
+                                                                                                               • AC (170V~277V)
+        Smartgen HAT560N series dual power ATS controller is an intelligent        AC    3P4W (ph-N)       <3W (Standby mode: <2W)
+        dual power supply module integrated with configurable function,         voltage  3P3W (ph-ph)
+        automatic measurement, LCD display, and digital                                  1P2W (ph-N)              AC30V~AC360V
+        communication. It combines digitalization, intelligence, and             input   2P3W (ph-N)              AC60V~AC620V
+        networking together, which realizes automation for measuring                                              AC30V~AC360V
+        and control process, reducing artificial operation mistakes. It is the  Rated Frequency                   AC30V~AC360V
+        ideal product for dual power transfer.
+                                                                                Close Relay Output                       50/60Hz
+ n Features                                                                                                   16A AC250V Volts free
+                                                                                Auxiliary Relay Output 1
+        l System type can be set to: Mains (1#) & Generator (2#),               Auxiliary Relay Output 2                 output
+              Generator (1#) & Mains (2#), Mains (1#) & Mains (2#),                                       7A AC250V Volts free output
+              Generator (1#) & Generator (2#)                                   Auxiliary Relay Output 3  7A AC250V Volts free output
+
+        l 132x64 LCD with backlight, optional Chinese and English               Auxiliary Relay Output 4      16A AC250V Volts free
+              display, push-button operation                                                                             output
+                                                                                        Digital Input
+        l Measure and display 2-channel 3 phase voltage and                                                   16A AC250V Volts free
+              frequency.                                                             Communication                       output
+
+        l Over/under voltage, loss of phase, reverse phase sequence,                Case Dimensions         GND connected is active
+              over/under frequency protection function.                                Panel Cutout          LINK interface, MODBUS
+
+        l Auto/Manual mode transfer function: in manual mode, it can             Working Temperature                    Protocol
+              force the switch to close or open.                                    Working Humidity          139mmx120mmx50mm
+                                                                                     Protection Leve
+        l All parameters are configurable. Two level password ensures                                              130mmx111mm
+              authorized staff operation only.                                                                       (-25~+70) °C
+                                                                                                                     (20~93) %RH
+        l On-load or Off-load commissioning operation on the genset                                                   IP55 Gasket
+              can be set on site.
+
+        l ATS Controller has function of automatic Re-closing.
+        l Breaker close output can be set to pulse or steady output.
+        l Applicable for ATS of one neutral position, two neutral
+
+              position and non-position.
+        l Design of 2 isolated neutral line.
+        l Real-time clock (RTC).
+        l Event log function allows to record 50 items circularly.
+        l Scheduled start & stop generator function: running once
+
+              monthly/weekly, and on-load/off-load running are
+              configured.
+        l It can control two generators to work cyclically, and genset
+              running time and crank rest time can also be set.
+        l Optional AC system or DC system.
+        l LINK communication port: has "remote control, remote
+              measuring, remote communication" function with Modbus
+              communication protocol; genset start, genset stop, ATS
+              close/open can be controlled remotely.
+        l Current controller status can be checked (digital input port,
+              digital output port, over voltage, under voltage, over
+              frequency, under frequency etc. circuit abnormal statuses).
+        l Suitable for various wiring connection type (3 phase 4-wire, 3-
+              phase 3-wires, single-phase 2-wire, and 2-phase 3-wire).
+
+       l Modular design, self-extinguishing ABS plastic shell, pluggable
+
+              terminal, built-in mounting， compact structure with easy
+              installation.
+Electrical Drawing
+
+GTS2000 - Standard
+Electrical Drawing
+
+GTS2000 with HAT560N ATS controller
+

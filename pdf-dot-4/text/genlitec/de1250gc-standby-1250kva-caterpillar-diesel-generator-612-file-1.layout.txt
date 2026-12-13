@@ -1,0 +1,195 @@
+Cat® C32B
+
+Diesel Generator Sets
+
+Image shown might not reflect actual configuration.                               Engine                     C32B
+                                                                                  Bore – mm (in)           145 (5.7)
+                                                                                  Stroke – mm (in)         162 (6.4)
+                                                                                  Displacement – L (in3)  32.1 (1959)
+                                                                                  Compression Ratio          15.0:1
+                                                                                  Aspiration
+                                                                                  Fuel System                  TA
+                                                                                  Governor Type               EUI
+                                                                                                          ADEM™ A4
+
+                Model                                Standby / Mission Critical        Emissions Performance
+              DE1250 GC                                                           Optimized for Low Fuel Consumption
+                                                                 50 Hz kVA (ekW)
+
+                                                              1250 (1000)
+
+Standard Features                                                                 GCCP Control Panels
+                                                                                  •	User-friendly set-up and button layout for ease of use
+Cat® Diesel Engine                                                                •	Multiple parameters are monitored & displayed simultaneously for
+•	Designed and optimized for low fuel consumption
+•	Industry-leading mechanical and electrical design                                 full visibility
+•	Industry-leading motor starting capabilities                                   •	The module can be configured to suit a wide range of applications
+•	High efficiency
+                                                                                     for user flexibility
+Generator Set Package
+•	Conforms to ISO 8528-5 G3 load acceptance requirements                         Warranty
+•	Reliability is verified through prototype testing, which includes              •	24 months/1000-hour warranty for standby and
+
+   torsional vibration, fuel consumption, oil consumption, transient                 mission critical ratings
+   performance, and endurance testing                                             •	Extended service protection is available to provide extended
+
+Alternators                                                                          coverage options
+•	Superior motor starting capability minimizes the need for oversizing
+                                                                                  Worldwide Product Support
+   the generator                                                                  •	Cat dealers have over 1,800 dealer branch stores operating in
+•	Designed to match the performance and output characteristics of
+                                                                                     200 countries
+   Cat diesel engines                                                             •	Your local Cat dealer provides extensive post-sale support,
+
+Cooling System                                                                       including maintenance and repair agreements
+•	Cooling systems available to operate in ambient temperatures
+                                                                                  Financing
+   50°C @ 0m (To be validated)                                                    •	Caterpillar offers an array of financial products to help you succeed
+• Tested to ensure proper generator set cooling
+                                                                                     through financial service excellence
+                                                                                  •	Options include loans, finance lease, operating lease, working
+
+                                                                                     capital, and revolving line of credit
+                                                                                  •	Contact your local Cat dealer for availability in your region
+
+LEHE20249-03                                                                                                          Page 1 of 4
+C32B Diesel Generator Sets
+Electric Power
+
+Standard and Optional Equipment  Power Termination                                                                        Charging
+                                 Type                                                                                      Battery charger – 10A
+Engine                            Power Terminal Strips
+Air Cleaner                       Circuit breaker                                                                       Telematics
+ Single element                 2000A                                                                                 Connectivity
+ Dual element                   3-pole  4-pole                                                                       Ethernet
+Starting                          Manually operated                                                                      Cellular
+ Standard batteries             Electrically operated
+ Jacket water heater                                                                                                    Extended Service Options
+Engine Attachments               Factory Enclosure                                                                        Terms
+ Manual Sump Pump                Sound attenuated                                                                       3 year
+ Fuel Transfer Pump            Attachments                                                                               4 year
+                                  DC lighting package                                                                    5 year
+    (With fuel tank base only)                                                                                            Coverage
+ 6” Exhaust Flexible Fittings   Fuel Tank                                                                                 Silver
+ 6” Exhaust Flange Kits          1000 L (264 gal)                                                                       Gold
+
+Alternator                          (With enclosure only)                                                                 Certifications
+Output voltage                                                                                                             CE
+ 400V                          Control System                                                                            EAC
+ 415V                          Controller                                                                                UKCA
+Temperature Rise                  GCCP 1.3
+(over 40°C ambient)               GCCP 1.4
+ 150°C                         Attachments
+Winding type                      Ground Fault Indication
+ Random wound
+Excitation
+ Internal excitation (IE)
+ Permanent magnet (PM)
+Attachments
+ Anti-condensation heater
+
+Note: Some options may not be available on all models. Certiﬁcations may not be available with all model conﬁgurations.
+       Consult factory for availability.
+
+LEHE20249-03                                                                                                                                        Page 2 of 4
+C32B Diesel Generator Sets                                                                           Standby     Mission Critical
+Electric Power                                                                                         50 Hz           50 Hz
+
+Package Performance – DE1250 GC                                                                      1000 ekW        1000 ekW
+                                                                                                     1250 kVA        1250 kVA
+ Performance                                                                                         Low Fuel        Low Fuel
+ Frequency                                                                                            EM7474          EM7481
+ Genset power rating with fan
+ Genset power rating with fan @ 0.8 power factor                                               252.3   (66.7)    252.3   (66.7)
+ Fueling strategy
+ Performance number                                                                            185.5   (49.0)    185.5   (49.0)
+ Fuel Consumption
+ 100% load with fan – L/hr (gal/hr)                                                            128.4   (33.9)    128.4   (33.9)
+ 75% load with fan – L/hr (gal/hr)
+ 50% load with fan – L/hr (gal/hr)                                                             75.0    (19.8)    75.0    (19.8)
+ 25% load with fan – L/hr (gal/hr)
+ Cooling System                                                                                0.12    (0.48)    0.12    (0.48)
+ Radiator air flow restriction (system) – kPa (in. water)
+ Radiator air flow – m3/min (CFM)                                                              925     (32666)   925     (32666)
+ Engine coolant capacity – L (gal)
+ Radiator coolant capacity – L (gal)                                                           55      (14.5)    55      (14.5)
+ Total coolant capacity – L (gal)
+ Inlet Air                                                                                     49      (12.5)    49      (12.5)
+ Combustion air inlet flow rate – m3/min (CFM)
+ Exhaust System                                                                                104     (27.5)    104     (27.5)
+ Exhaust stack gas temperature – °C (°F)
+ Exhaust gas flow rate – m3/min (CFM)                                                          74.2    (2619.0)  74.2    (2619.0)
+ Exhaust system backpressure (maximum allowable) – kPa (in. water)
+ Heat Rejection                                                                                464.6   (868.3)   464.6   (868.3)
+ Heat rejection to jacket water – kW (BTU/min)
+ Heat rejection to exhaust (total) – kW (BTU/min)                                              192.9   (6812.8)  192.9   (6812.8)
+ Heat rejection to aftercooler – kW (BTU/min)
+ Heat rejection to atmosphere from engine – kW (BTU/min)                                       6.7     (27.0)    6.7     (27.0)
+ Heat rejection from alternator – kW (BTU/min)
+ Emissions* (Nominal)                                                                          340     (19353)   340     (19353)
+ NOx mg/Nm3 (g/hp-h)
+ CO mg/Nm3 (g/hp-h)                                                                            871     (49555)   871     (49555)
+ HC mg/Nm3 (g/hp-h)
+ PM mg/Nm3 (g/hp-h)                                                                            241     (13691)   241     (13691)
+ Emissions* (Potential Site Variation)
+ NOx mg/Nm3 (g/hp-h)                                                                           139     (7891)    139     (7891)
+ CO mg/Nm3 (g/hp-h)
+ HC mg/Nm3 (g/hp-h)                                                                            52      (2960)    52      (2960)
+ PM mg/Nm3 (g/hp-h)
+*mg/Nm3 levels are corrected to 5% O2. Contact your local Cat dealer for further information.  2928.1  (5.80)    2928.1  (5.80)
+
+LEHE20249-03                                                                                   229.6   (0.46)    229.6   (0.46)
+
+                                                                                               5.7     (0.01)    5.7     (0.01)
+
+                                                                                               11.9    (0.03)    11.9    (0.03)
+
+                                                                                               3543.0  (7.02)    3543.0  (7.02)
+
+                                                                                               429.3   (0.86)    429.3   (0.86)
+
+                                                                                               10.7    (0.02)    10.7    (0.02)
+
+                                                                                               23.2    (0.05)    23.2    (0.05)
+
+                                                                                                                         Page 3 of 4
+C32B Diesel Generator Sets
+Electric Power
+
+Weights and Dimensions
+
+Model                       Dim “A”       Dim “B”                               Dim “C”                                          Wet Weight
+
+                              mm (in)       mm (in)                               mm (in)                                              kg (lb)
+
+DE1250 GC                   4175 (164.3)  1856 (73.1)                           2217.5 (87.3)                                    7079 (15606)
+
+Note: For reference only. Do not use for installation design. Contact your local Cat dealer for precise weights and dimensions.
+
+Ratings and Definitions                                                         Applicable Codes and Standards
+                                                                                AS1359, IEC 60034-1, ISO 3046, ISO 8528, 2014/35/EU, 2006/42/EC,
+Standby                                                                         2014/30/EU, 2008 No. 1597, 2016 No. 1091, 2016 No. 1101 and 2001 No.
+                                                                                1701 amended by 2005 No. 3525
+Output available with varying load for the duration of the interruption of the  Note: Codes may not be available in all model configurations. Please consult
+normal source power. Average power output is 70% of the standby power           your local Cat dealer for availability.
+rating. Typical operation is 200 hours per year, with maximum expected usage
+of 500 hours per year.                                                          Fuel Rates
+                                                                                Fuel rates are based on fuel oil of 35º API [16°C (60ºF)] gravity having an LHV
+Mission Critical                                                                of 42,780 kJ/kg (18,390 Btu/lb) when used at 29ºC (85ºF) and weighing 838.9
+                                                                                g/liter (7.001 lbs/U.S. gal.)
+Output available with varying load for the duration of the interruption of the
+normal source power. Average power output is 85% of the mission critical
+power rating. Typical peak demand up to 100% of rated power for up to 5%
+of the operating time. Typical operation is 200 hours per year, with maximum
+expected usage of 500 hours per year.
+
+LEHE20249-03 (03/26)                                                                                                                       www.cat.com/electricpower
+                                                                                                                                                      ©2026 Caterpillar
+                                                                                                                                                     All rights reserved.
+
+                                                                                                 Materials and specifications are subject to change without notice.
+
+                                                      The International System of Units (SI) is used in this publication. CAT, CATERPILLAR, LET’S DO THE WORK,
+                                            their respective logos, “Caterpillar Corporate Yellow”, the “Power Edge” and Cat “Modern Hex” trade dress as well
+                                          as corporate and product identity used herein, are trademarks of Caterpillar and may not be used without permission.
+

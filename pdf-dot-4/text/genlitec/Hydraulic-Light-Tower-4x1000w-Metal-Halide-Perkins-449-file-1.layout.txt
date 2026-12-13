@@ -1,0 +1,202 @@
+GLT4000-8HP
+
+Powered by
+
+n Generator Specification
+
+Service             50Hz             60Hz                             Performance Data
+Genset PRP(1) (KW)                                                                        Model
+Engine speed        7.2              8.0                                                                       GLT4000-8HP
+Power factor                                                                         Engine brand                 PERKINS
+Phase               1500RPM          1800RPM                                        Engine model                 403D-11G
+Voltage (V)                                                                     Speed control type
+                             1.0                                                  Alternator brand             Mechanical
+                                                                                  Alternator model               GENLITEC
+                             Single                                                 Control system                 S164LT8
+                                                                               Starter motor voltage
+                    110/220; 120/240; 220; 230; 240                             Max. height of mast     SMARTGEN HGM1790N
+                                                                                                                     12V
+GENLITEC Power lighting towers & generator sets are compliant with          Mast lifting/lowing system
+ISO 9001 and CE standard, which include the following directives:              Total power of lamps               8 meters
+l 2006/42/EC Machinery directive                                                                                 Hydraulic
+l 2014/30/EU Electromagnetic compatibility directive                      Fuel consumption (100% load)      4x1000 watts MH
+l EN 12100:2010; EN ISO 8528-13:2016; EN 60204-1:2018; EN 61000-                 Fuel tank capacity
+                                                                                                                    3.0L/H
+      6-2:2019; EN 61000-6-4:2019                                                                                    115L
+
+(1) PRP (Prime Power)                                                 Standard Reference Conditions
+According to ISO 8528-1, prime power is the maximum power             Note: Standard reference condition 25℃ (77°F) air inlet temp. 100m
+available during a variable power sequence, which may be run for      (328ft) A.S.L 30% relative humidity. Fuel consumption date with diesel fuel
+an unlimited number of hours per year, between stated                 with specific gravity of 0.85 and conforming to BS 2869: 1998 Class A2
+maintenance intervals. The permissible average power output
+during at 24 hours period shall not exceed 80% of the prime power.    Dimension & Weight
+10% overload available for governing purposes only.
+                                                                      Dimension           Storage              Working
+(2) ESP (Standby Power)
+According to ISO 8528-1. It is defined as the maximum power           Length (L)          2810mm               2810mm
+available, under the agreed operating conditions, for which the
+generating set is capable of delivering for up to 500 hours of        Width (W)           1440mm               2450mm
+operation per year (of which no more than 300 hours for continuative
+use) with the maintenance intervals and procedures being carried      Height (H)          2890mm               8000mm
+out as prescribed by the manufactures. No overload capability is
+available.                                                            Net Weight                        950kg
+
+Container Loading Capacity                                            Note: This parameter allows for some acceptable deviations.
+
+  4 SETS (disassembled**) / 20GP
+
+ 10 SETS (disassembled**) / 40GP
+
+**dismounted parts: tow bar, wheels, axle, stabilizers
+GLT4000-8HP                                                                   n Alternator Specification
+
+Powered by
+
+ n Engine Specification
+
+MODEL: PERKINS 403D-11G                      3                                MODEL: GENLITEC S164LT8                   Single
+Cylinder number                          Natural                              Number of phases                             8
+Aspiration system                   Water cooled                              Rated power (KW)
+Cooling method                    Indirect injection                          Frequency (Hz)                            50/60
+Combustion system                        77 x 81                              Power factor (Cos Phi)                       1
+Bore x Stroke (mm)                                                            Temp. rise
+Compression ratio                          23:1                               Insulation type                            125K
+Rated speed (RPM)                      1500/1800                              Ambient temp.                            H class
+Displacement (L)                                                              IP rating
+                                          1.131                               Excitation system                          40℃
+Rated power (KW)                     8.6/1500RPM                              Bearing                                    IP23
+                                    10.7/1800RPM                              Coating                               Self-excited
+Fuel injection pump              Mechanical pump                              Voltage regulator                   Single bearing
+Oil capacity (L)                                                              Coupling                      Vacuum impregnation
+Total Coolant capacity (L)                  4.9                                                                         A.V.R
+Starter motor capacity                      5.2                                                                    Flexible disc
+                                         DC 12V
+
+n Operation Mast Specification                                                n Lamps Specification
+
+Max. height of mast              8m                                                 Total power of lamps     4 x 1000 watts
+                                                                                          Lamps type          Metal halide
+Elevation system                 Hydraulic                                                                  4 x 75000 lumen
+                                                                                        Light capacity         10000 hours
+Raising/Lowing mast method       Electric Button                                        Design lifetime
+                                                                                   Working temperature           -30~40℃
+Mast stages                      8                                             Max. Light coverage (20lux)   4000 ~ 5000m2
+                                                                                      Protection grade
+Mast turning angle               358° manually                                                                      IP65
+
+Lights tilting angle             ¡
+
+Mast material                    Galvanization Steel tube
+
+¡ For options (please contact with GENLITEC sales team for more information)
+
+n Chassis Specification                                                       n Controller Panel Specification
+
+              Tow Hitch type     “O” ring or Ball tow hitch                       Control module              SMARTGEN HGM1790N
+                 Brake type      Mechanical hand brake                        Main & Lamps Breaker                        DELIXI
+
+              Trailer structure            Single axle                            Emergency stop                       Equipped
+                   Tire size                14 inches                             Starting method           Electric (Key start/Button))
+                                          5 x Manual                               Output Socket
+           Leveling jack type                                                                                      2 x Single phase
+
+                                                                                                            www.genlitecpower.com
+GLT4000-8HP                                            Description                              Metal halide lamps
+                                                    Model number                                        FG13611
+Powered by                                                                                               1000W
+ LED Lights Detailed Technical Data                   Light power
+                                                       Bulb model                            MH1000/TT76/4200K/E39
+       Image                                         Ballast model                                 MH1000W M47
+                                                 Installation method                               “U” type holder
+    Dimension                                   Working temperature                                   -30℃ ~ 40℃
+                                                     Rated voltage                                   AC 120-277V
+ Lighting Performance                              Rated frequency                                      50/60Hz
+                                                      Power factor                                       ≥0.90
+                                                    Design lifetime                                  10000 hours
+                                                   Protection grade                                        IP65
+                                                       Certificates                                    CE/ROHS
+                                                 Light cover material                                  Aluminum
+                                                     Lighting angle                                        90°
+                                                  Luminous efficacy                                     75Lm/W
+                                                     Luminous flux
+                                                 Color temperature                                75,000Lm@4200K
+                                                                                                      4200±300K
+
+Standard Supply Scope
+
+l Industrial exhaust silencer  l     Flexible pipes            l Float Battery charger            l Base frame
+                                     Battery wires             l Manual books                     l Digital control panel
+l Maintenance free battery l         Wiring diagram            l Ball/Ring hitch with safe chain  l Main circuit breaker
+                                     Build-in based fuel tank  l Emergency stop button            l Power output socket x 2
+l Water cooling radiator       l     Top caution light
+
+l A.V.R                        l
+
+l Weatherproof canopy          l
+
+n Optional Supply Scope
+
+            Engine               AC Alternator          Control Panel                 Lamps                    Others
+
+¡ Yanmar 3TNV76           ¡ Stamford            ¡ Smartgen ALC404        ¡ 4x350W LED             ¡ Security camera
+¡ Perkins 403D-11G        ¡ Mecc Alte           ¡ Smartgen ALC704        ¡ 4x400W LED             ¡ Grounding rod
+¡ Yanmar 3TNV88                                 ¡ Smartgen ALC708        ¡ 4x480W LED             ¡ Water-jacket heater
+¡ Quanchai QC380D                               ¡ ComAp LTC 80                                    ¡ Battery isolator
+                                                ¡ Wi-Fi router (4G SIM)                           ¡ Fire Extinguisher
+                                                ¡ Remote control &                                ¡ Wheel chocks
+                                                                                                  ¡ Reflector set
+                                                      monitoring system                           ¡ Trailer VIN number
+
+                                                                                                  www.genlitecpower.com
+GLT4000-8HP
+
+Powered by
+
+n Control Panel
+
+ Configuration
+ l Emergency stop button
+ l Protection MCB + Lamps & Socket circuit breaker
+ l Digital control module
+ l Power output socket x 2 (Single Phase)
+ l Controller box
+ l Alarm buzzer
+
+Key Features                                                                       Control Module: SMARTGEN HGM1790N
+l Large back-lit icon LCD display
+l Single / Three phase generator monitoring                                        Digital input                      5
+l AC phase voltage display
+l Generator frequency display                                                      Relay output                       5
+l Engine speed RPM display
+l Battery voltage Vdc display                                                      Communication interface            PC
+l Generator running hours display
+l Engine coolant temperature display                                               AMF                                N/A
+l Engine oil pressure display
+l Pre-alarm & shutdown alarm function                                              AC System                1P2W / 2P3W / 3P3W / 3P4W
+l Low oil pressure shutdown alarm
+l Engine high temperature shutdown alarm                                           Phase voltage input      0-300Vac
+l Engine over speed shutdown alarm
+l Generator over/under voltage shutdown alarm                                      Frequency range          3Hz – 70Hz
+l Generator overload shutdown alarm
+l Start/Stop failure shutdown alarm                                                Standby current                    TBA
+l IP65 rating offers increased resistance to water ingress
+                                                                                   Accuray                            1%
+
+                                                                                   Control relay outputs    3A/30Vdc
+
+                                                                                   DC supply                DC 8-35V
+
+                                                                                   Operating temp.          -20 ~ +70℃
+
+n Controller Module Options                                  Smartgen                                           ComAp
+                                                            ALC704/708                                      InteliLite LTC 80
+                       Smartgen
+                          ALC404
+
+GENLITEC POWER TECHNOLOGY CO., LTD.                                                                       Local Distributor / Partner
+GENLITEC (FUZHOU) POWER EQUIPMET CO., LTD.                                                                                        www.genlitecpower.com
+marketing@genlitec.com | www.genlitecpower.com
+
+All information in the document is substantially correct at the time of printing.
+But may be subsequently altered by the company.
+

@@ -1,0 +1,185 @@
+| ◼ Model: GPC1000D5 | | GPC1000S5
+Powered by CUMMINS
+| ◼ Generator | Specification
+| Service | PRP(1) | ESP(2)
+Performance Data
+| Power (KVA) | 1000 | 1100
+| Model | GPC1000D5|S5
+| Power (KW) | 800 | 880
+| Engine brand | CUMMINS
+| Rated speed | 1500RPM
+| Engine model | KTA38-G5
+| Standard voltage | 400/230V
+| Speed control type | Electronic
+| Power factor | 0.8
+| Alternator brand | LEORY SOMER
+| Phase | 3
+| Alternator model | TAL-A49-E
+| Control system | DEEPSEA DSE7320
+| Starter motor voltage | 24V
+| Frequency | 50Hz
+| GENLITEC Power gensets are compliant with ISO 9001 and CE | 100% Prime Load | 209
+| standard, which include the following directives: | Fuel | 75% Prime Load | 161
+| ⚫ | 2006/42/EC Machinery safety.
+Consumption
+| ⚫ | 2006/95/EC Low voltage
+| (L/H) | 50% Prime Load | 113
+| ⚫ | EN 60204-1: 2006+A1: 2009, EN ISO 12100: 2010, EN ISO 13849- | 25% Prime Load | 58
+1:2008, EN 12601: 2010
+| ⚫ | GPC1000D5: OPEN TYPE; GPC1000S5: CONTAINERIZED TYPE
+Standard Reference Conditions
+| (1) PRP (Prime Power) | Note: Standard reference condition 25℃ (77°F) air inlet temp. 100m
+| According to ISO 8528-1, prime power is the maximum power | (328ft) A.S.L 30% relative humidity. Fuel consumption date with diesel fuel
+| available during a variable power sequence, which may be run for | with specific gravity of 0.85 and conforming to BS 2869: 1998 Class A2
+an unlimited number of hours per year, between stated
+maintenance intervals. The permissible average power output
+| during at 24 hours period shall not exceed 80% of the prime power. | Dimension & Weight
+10% overload available for governing purposes only.
+(2) ESP (Standby Power)
+According to ISO 8528-1. It is defined as the maximum power
+available, under the agreed operating conditions, for which the
+generating set is capable of delivering for up to 500 hours of
+operation per year (of which no more than 300 hours for continuative
+| use) with the maintenance intervals and procedures being carried | Silent type
+| out as prescribed by the manufactures. No overload capability is | Dimension
+| Open type | 20GP Container
+available.
+| Length (L) | 4500mm | 6058mm
+| Voltage | ESP
+| PRP | Current
+| Width (W) | 2060mm | 2438mm
+| (V) | KVA
+| KW | KVA
+| KW | Amps
+| Height (H) | 2165mm | 2591mm
+| 415/240 | 1100 | 880 | 1000 | 800 | 1392
+| Net Weight | 7550kg | 13000kg
+| 400/230 | 1100 | 880 | 1000 | 800 | 1444
+| Note: This parameters | allows
+| for some acceptable | deviations.
+| 380/220 | 1100 | 880 | 1000 | 800 | 1520
+www.genlitec.com
+| ◼ Engine Specification | ◼ Alternator Specification
+| MODEL: CUMMINS KTA38-G5 | MODEL: LEROY SOMER TAL-A49-E
+| Cylinder number | V - 12
+| Number of phase | 3
+| Aspiration system | Turbo, Water/Air Cooling
+| Rated power (KW/KVA) | 800/1000
+| Cooling method | Water cooled
+| Frequency (Hz) | 50
+| Governor type | Electronic
+| Power factor (Cos Phi) | 0.8
+| Bore x Stroke (mm) | 159x159
+| Poles | 4
+| Compression ratio | 13.9:1
+| Temp. rise | 125K
+| Rated speed (RPM) | 1500
+| Terminals | 12
+| Displacement (L) | 37.8
+| Insulation type | H class
+| Rated power (KW) | 880
+| Ambient temp. | 40℃
+| Standby power (KW) | 970
+| IP rating | IP23
+| Oil consumption (g/kw.h) | ≤4
+| Excitation system | Self-excited
+| Coolant capacity (L) | 258
+| Bearing | Single bearing
+| Oil pan capacity (L) | 135
+| Coating | Vacuum impregnation
+| Fuel system | CUMMINS PT pump
+| Voltage regulator | A.V.R
+| Starter motor capacity | DC 24V
+| Coupling | Flexible disc
+Standard Supply Scope
+| ⚫ | Industrial exhaust silencer
+| ⚫ | Flexible pipes
+| ⚫ | Float Battery charger
+| ⚫ | Base frame
+| ⚫ | Maintenance free battery
+| ⚫ | Battery wires
+| ⚫ | Manual books
+| ⚫ | Digital control panel
+| ⚫ | Water cooling radiator
+| ⚫ | Wiring diagram
+| ⚫ | Tool kits
+| ⚫ | Main circuit breaker
+| ⚫ | A.V.R
+| ⚫ | Build-in based fuel
+| tank | ⚫
+Emergency stop button
+| ◼ | Optional Supply Scope
+| Engine | Alternator
+| Generator Sets | Control Panel
+|  | Water jacket pre-heater
+|  | Anti-condensation heater
+|  | Extended fuel tank 12h/24h/72h
+|  | Remote control system
+|  | Lubrication oil pre-heater
+|  | PMG
+|  | Soundproof canopy
+|  | Build-in/External ATS
+|  | Battery isolator
+|  | STAMFORD alternator
+|  | Trailer mounted
+|  | Synchronizing System
+|  | GENLITEC alternator
+|  | 20GP containerized canopy
+|  | Power output sockets
+www.genlitec.com
+◼ Control Panel
+Configuration
+| ⚫ | Emergency stop button
+| ⚫ | Protection MCB (Main circuit
+breaker)
+| ⚫ | Float battery charger
+| ⚫ | ATS connection
+| ⚫ | AMF digital control module
+| ⚫ | Fuel level meter
+| ⚫ | Controller power switch
+| ⚫ | Alarm buzzer
+Control Module Model: DEEPSEA DSE7320
+| Features | Display
+LCD
+| ⚫ | Chinese, English, Spanish, Turkish, Russian & French
+| Operation panel | Silicon rubber
+| ⚫ | Three phase generator monitoring
+| Digital input | 5
+| ⚫ | Automatic or manual start/stop of the gensets
+| Relay output | 6
+| ⚫ | Push buttons for simple control & operation
+| Analogue input | 3
+| ⚫ | Generator measurements (50Hz/60Hz)
+| AMF | Yes
+| ⚫ | Precision collect & display parameters about ENGINE
+| AC System | 1P2W / 2P3W / 3P3W / | 3P4W
+| ⚫ | Comprehensive shutdown or warning on fault condition
+| Alternator voltage | 15-360V (ph-N)
+| ⚫ | Three phase generator protections
+| Alternator frequency | 50/60Hz
+| - | Over / under voltage
+| KW/Amp Detecting & Display | Yes
+| - | Over / under frequency
+| Monitor interface | USB
+| - | Current / voltage asymmetry
+| Programmable interface | USB
+| - | Over current / overload
+| DC supply | DC 8-35V
+| ⚫ | Three phase AMF function
+| Operating temp. | -25 ~ +70℃
+| - | Over / under voltage
+| - | Loss of phase detection function
+| ⚫ | Emergency start function
+| ⚫ | IP55 waterproof with rubber-ring gasket
+| ◼ | Controller
+| Module | Options
+| COMAP | DEEPSEA
+SMARTGEN
+| AMF25 | DSE6020 | HGM6120N
+GENLITEC POWER TECHNOLOGY CO., LTD.
+GENLITEC (FUZHOU) POWER EQUIPMET CO., LTD.
+marketing@genlitec.com | www.genlitec.com
+| All information in the document is substantially correct | at
+| the | time
+| of | printing
+But may be subsequently altered by the company.

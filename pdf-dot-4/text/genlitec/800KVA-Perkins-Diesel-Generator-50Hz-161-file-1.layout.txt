@@ -1,0 +1,169 @@
+GPP800S5 | GPP800D5
+
+Powered by
+
+n Generator Specification
+
+Service                     PRP(1)                 ESP(2)               Performance Data
+Power (KVA)                  800                    880
+Power (KW)                   640                    704                             Model             GPP800S5 | GPP800D5
+Rated speed
+Standard voltage                                                        Engine brand                   PERKINS
+Power factor
+Phase                                    1500RPM                        Engine model                   4006-23TAG3A
+                                         220/380V
+                                                                        Speed control type             Electronic
+                                             0.8
+                                              3                         Alternator brand               GENLITEC
+
+                                                                        Alternator model               S404G640
+
+                                                                        Control system                 DEEPSEA DSE6120 MKII
+
+                                                                        Starter motor voltage          24V
+
+                                                                        Frequency                      50Hz
+
+GENLITEC Power gensets are compliant with ISO 9001 and CE standard,                 100% Prime Load    172 L/hrs
+which include the following directives:
+l 2006/42/EC Machinery safety.                                          Fuel Cons.  75% Prime Load     130 L/hrs
+l 2006/95/EC Low voltage                                                            50% Prime Load     90 L/hrs
+l EN 60204-1: 2006+A1: 2009, EN ISO 12100: 2010, EN ISO 13849-
+                                                                                    Fuel tank volume   1000 Liters
+      1:2008, EN 12601: 2010
+l GPP800S5: Silent Type                                                 Standard Reference Conditions
+l GPP800D5: Open Type                                                   Note: Standard reference condition 25℃ (77°F) air inlet temp. 100m
+                                                                        (328ft) A.S.L 30% relative humidity. Fuel consumption date with
+(1) PRP (Prime Power)                                                   diesel fuel with specific gravity of 0.85 and conforming to BS 2869:
+According to ISO 8528-1, prime power is the maximum power available     1998 Class A2
+during a variable power sequence, which may be run for an unlimited
+number of hours per year, between stated maintenance intervals. The     Dimension & Weight
+permissible average power output during at 24 hours period shall not
+exceed 80% of the prime power. 10% overload available for governing
+purposes only.
+
+(2) ESP (Standby Power)                                                 Dimension           Open type  Silent type
+According to ISO 8528-1. It is defined as the maximum power available,
+under the agreed operating conditions, for which the generating set is
+capable of delivering for up to 500 hours of operation per year (of
+which no more than 300 hours for continuative use) with the
+maintenance intervals and procedures being carried out as prescribed
+by the manufactures. No overload capability is available.
+
+                                                                        Length (L)          4300mm     5615mm
+
+Voltage           ESP               PRP            Current              Width (W)           2050mm     2190mm
+   (V)                                              Amps
+         KVA KW             KVA KW                 1215.5               Height (H)          2200mm     2550mm
+220/380                                            1154.7
+230/400  880           704  800          640       1113.0               Net Weight             6420kg  9230kg
+240/415
+         880           704  800          640                            Note: This parameter allows for some acceptable deviations.
+
+         880           704  800          640
+
+GENLITEC POWER has the right to modify any feature without prior notice, Weights and dimensions based on standard products. Illustrations may include optional equipment. Technical data described in this
+document correspond to the available information at the moment of printing. The illustrations and images are indicative and may not coincide in their entirety with the product.
+GPP800S5 | GPP800D5                                             n Alternator Specification
+
+Powered by
+
+ n Engine Specification
+
+MODEL: PERKINS 4006-23TAG3A                                     MODEL: GENLITEC S404G640
+                                                                Number of phase
+Cylinder number                6                                Rated power (KW/KVA)                           3
+                                                                Frequency (Hz)                            640/800
+Aspiration system              Turbo, air to air charge cooled  Power factor (Cos Phi)
+                                                                Poles                                         50
+Cooling method                 Water cooled                     Temp. rise                                    0.8
+                                                                Terminals                                      4
+Governor type                  Electronic                       Insulation type                              125K
+                                                                Ambient temp.                    6 (12-lead for option)
+Bore x Stroke (mm)             160 x 190                        IP rating                                  H class
+                                                                Excitation system                            40℃
+Compression ratio              13.6:1                           Bearing                                      IP23
+                                                                Coating                                 Self-excited
+Rated speed (RPM)              1500                             Voltage regulator                     Single bearing
+                                                                Coupling                        Vacuum impregnation
+Displacement (L)               22.9                                                                         A.V.R
+                                                                                                       Flexible disc
+Rated power (KW)               705
+
+Standby power (KW)             786
+
+Oil consumption (g/kw.h)       /
+
+Coolant capacity (L)           105
+
+Oil capacity (L)               113.4
+
+Combustion system              Direct injection
+
+Starter motor capacity         DC 24V
+
+Standard Supply Scope          l Flexible pipes                 l Float Battery charger         l Base frame
+l Industrial exhaust silencer  l Battery wires                  l Manual books                  l Digital control panel
+l Maintenance free battery     l Wiring diagram                 l Emergency stop button         l Main circuit breaker
+l Water cooling radiator       l Build-in based fuel tank
+l A.V.R
+
+n Optional Supply Scope
+
+                  Engine       Alternator                       Generator Sets                  Control Panel
+
+¡ Water jacket pre-heater      ¡ Anti-condensation heater       ¡ Galvanized steel enclosure    ¡ Remote control system
+¡ Lubrication oil pre-heater   ¡ PMG                            ¡ 20GP Containerized enclosure  ¡ ATS panel
+¡ Battery isolator             ¡ AREP                                                           ¡ Synchronization system
+                               ¡ STAMFORD alternator
+                               ¡ LEROY SOMER alternator
+GPP800S5 | GPP800D5
+
+Powered by
+
+n Control Panel                                                                    Control Module Model: DEEPSEA DSE6120 MKII
+
+ Configuration                                                                     Display                      Large back-lit text display
+ l Emergency stop button
+ l Protection MCB (Main circuit breaker)                                           Generator & Mains (Utility)  15 V to 415 V AC (Ph to N)
+ l Float battery charger
+ l ATS connection                                                                  Voltage Range                26 V to 719 V AC (Ph to Ph)
+ l AMF digital control module
+ l Fuel level meter                                                                Frequency range              3.5 Hz to 75 Hz
+ l Controller power switch
+ l Alarm buzzer                                                                    Analogue inputs A to F       Negative switching
+
+ Features                                                                          AMF function                 Yes
+ l Multiple display languages
+ l Automatic transfer between mains and generator power                            AC System                    1P2W / 2P3W / 3P3W / 3P4W
+ l 3-phase mains and generator voltage monitoring
+ l Generator current monitoring and protection                                     Alternator frequency         50/60Hz
+ l Event log for 10 events and engine-hours counter
+ l 6 digital inputs and 3 analog sender inputs                                     Monitor interface            USB
+ l Six outputs; configuration depends on the engine version
+ l Three phase generator protections                                               Programmable interface       USB
+
+       - Over / under voltage                                                      DC supply                    DC 8-35V
+       - Over / under frequency
+       - Current / voltage asymmetry                                               Operating temp.              -30 ~ +70℃
+       - Over current / overload
+ l Three phase AMF function                                                        Control Module Certified
+       - Over / under voltage
+       - Loss of phase detection function
+ l Emergency start function
+ l IP65 rating with rubber-ring gasket
+
+n Controller Module Options       SMARTGEN                                                                        DEEPSEA
+                                  HGM6120N                                                                      DSE7320 MKII
+                         COMAP
+                           AMF25
+
+                                                                                                         Local Distributor / Partner
+
+GENLITEC POWER TECHNOLOGY CO., LTD.
+GENLITEC (FUZHOU) POWER EQUIPMET CO., LTD.
+marketing@genlitec.com | www.genlitecpower.com
+
+All information in the document is substantially correct at the time of printing.
+But may be subsequently altered by the company.
+

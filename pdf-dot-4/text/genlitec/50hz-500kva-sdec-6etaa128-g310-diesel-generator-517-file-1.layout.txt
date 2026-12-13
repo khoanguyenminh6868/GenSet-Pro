@@ -1,0 +1,160 @@
+GSC500S5-I | GSC500D5-I
+
+Powered by
+
+n Generator Specification
+
+Service                     PRP(1)            ESP(2)                  Performance Data                        GSC500S5-I | GSC500D5-I
+Power (KVA)                  500               550                                      Model
+Power (KW)                   400               440
+Rated speed                                                                  Engine brand                     SDEC
+Standard voltage
+Power factor                        1500RPM                                 Engine model                      6ETAA12.8-G310
+Phase                               400/230V
+                                                                      Speed control type                      Electronic
+                                        0.8
+                                         3                            Alternator brand                        GENLITEC
+
+                                                                      Alternator model                        S354G400
+
+                                                                      Control system                          SMARTGEN HGM6120N
+
+                                                                      Starter motor voltage                   24V
+
+                                                                             Frequency                        50Hz
+
+GENLITEC Power gensets are compliant with ISO 9001 and CE                         100% Prime Load             107.5
+standard, which include the following directives:
+l 2006/42/EC Machinery directive                                      Fuel        75% Prime Load              78.7
+l 2014/30/EU Electromagnetic compatibility directive
+l EN 12100:2010; EN ISO 8528-13:2016; EN 60204-1:2018; EN 61000-      Consumption 50% Prime Load              54.3
+
+      6-2:2019; EN 61000-6-4:2019                                     (L/H)       25% Prime Load              30.7
+l GSC500S5-I (Silent Type)
+l GSC500D5-I (Open Type)                                                                       Fuel Tank (L)  750
+
+(1) PRP (Prime Power)                                                 Standard Reference Conditions
+According to ISO 8528-1, prime power is the maximum power             Note: Standard reference condition 25℃ (77°F) air inlet temp. 100m
+available during a variable power sequence, which may be run for      (328ft) A.S.L 30% relative humidity. Fuel consumption date with diesel fuel
+an unlimited number of hours per year, between stated                 with specific gravity of 0.85 and conforming to BS 2869: 1998 Class A2
+maintenance intervals. The permissible average power output
+during at 24 hours period shall not exceed 80% of the prime power.    Dimension & Weight
+10% overload available for governing purposes only.
+
+(2) ESP (Standby Power)                                               Dimension                Open type      Silent type
+According to ISO 8528-1. It is defined as the maximum power
+available, under the agreed operating conditions, for which the
+generating set can deliver for up to 500 hours of operation per year
+(of which no more than 300 hours for continuative use) with the
+maintenance intervals and procedures being carried out as
+prescribed by the manufactures. No overload capability is available.
+
+                                                                      Length (L)               3300mm         4260mm
+
+Voltage           ESP            PRP          Current                 Width (W)                1260mm         1350mm
+   (V)                                         Amps
+         KVA KW             KVA KW             695.6                  Height (H)               1850mm         2323mm
+415/240                                        721.7
+400/230  500           400  550       440      759.7                  Net Weight               3350kg         4560kg
+380/220
+         500           400  550       440                             Note: This parameter allows for some acceptable deviations.
+
+         500           400  550       440
+
+GENLITEC POWER has the right to modify any feature without prior notice, Weights and dimensions based on standard products. Illustrations may include optional equipment. Technical data described in this
+document correspond to the available information at the moment of printing. The illustrations and images are indicative and may not coincide in their entirety with the product.
+GSC500S5-I | GSC500D5-I
+
+Powered by
+
+n Engine Specification                                     n Alternator Specification
+
+MODEL: SDEC 6ETAA12.8-G310                     6           MODEL: GENLITEC S354G400                   3
+Cylinder number                Turbo, air-air intercooled  Number of phase                       400/500
+Aspiration system                                          Rated power (KW/KVA)
+Cooling method                        Water cooled         Frequency (Hz)                            50
+Governor type                            Electronic        Power factor (Cos Phi)                    0.8
+Bore x Stroke (mm)                        130 x 161        Poles                                      4
+Compression ratio                            16:1          Temp. rise                               125K
+Rated speed (RPM)                            1500          Terminals                   6 (12 leads for option)
+Displacement (L)                             12.8          Insulation type                        H class
+Rated power (KW)                              450          Ambient temp.                            40℃
+Standby power (KW)                            495          IP rating                                IP23
+Combustion system                                          Excitation system                   Self-excited
+Coolant capacity (L)                 Direct injection      Bearing                           Single bearing
+Oil capacity (L)                  23.2（Engine Only）        Coating                     Vacuum impregnation
+Max. water temperature                                     Voltage regulator                       A.V.R
+Starter motor capacity                         36          Coupling                           Flexible disc
+                                            104℃
+                                           DC 24V
+
+Standard Supply Scope          l Flexible pipes            l Float Battery charger     l Base frame
+l Industrial exhaust silencer  l Battery wires             l Manual books              l Digital control panel
+l Maintenance free battery     l Wiring diagram            l Tool kits                 l Main circuit breaker
+l Water cooling radiator       l Build-in based fuel tank  l Emergency stop button
+l A.V.R
+
+n Optional Supply Scope
+
+                  Engine       Alternator                  Generator Sets                         Control Panel
+
+¡ Water jacket pre-heater      ¡ Anti-condensation heater  ¡ Extended fuel tank        ¡ Remote control system
+¡ Lubrication oil pre-heater   ¡ AREP & PMG                ¡ C-Type Soundproof canopy  ¡ ATS panel
+¡ Battery isolator             ¡ STAMFORD alternator       ¡ D-Type Soundproof canopy  ¡ Synchronizing System
+                               ¡ LEROY SOMER alternator
+
+n Warranty Period
+
+SDEC diesel engine: Factory warranty, 2 months or 1000 working hours.
+STAMFORD/LEROY SOMER alternator: Global warranty, 12 months or 1000 working hours.
+GENLITEC alternator: Factory warranty, 12 months or 1000 working hours.
+GSC500S5-I | GSC500D5-I
+
+Powered by
+
+n Control Panel                                                                   Control Module Model: SMARTGEN HGM6120N
+
+ Configuration                                                                    Display                     LCD (132 x 64)
+ l Emergency stop button
+ l Protection MCB (Main circuit breaker)                                          Operation panel             Silicon rubber
+ l Float battery charger
+ l ATS connection                                                                 Digital input                        5
+ l AMF digital control module
+ l Fuel level meter                                                               Relay output                         6
+ l Controller power switch
+ l Alarm buzzer                                                                   Analogue input                       3
+
+ Features                                                                         AMF                                  Yes
+ l Chinese, English, Spanish, Turkish, Russian & French
+ l Three phase generator monitoring                                               AC System                   1P2W / 2P3W / 3P3W / 3P4W
+ l Automatic or manual start/stop of the gensets
+ l Push buttons for simple control & operation                                    Alternator voltage          15-360V (ph-N)
+ l Generator measurements (50Hz/60Hz)
+ l Precision collect & display parameters about ENGINE                            Alternator frequency        50/60Hz
+ l Comprehensive shutdown or warning on fault condition
+ l Three phase generator protections                                              KW/Amp Detecting & Display           Yes
+
+       - Over / under voltage                                                     Monitor interface                    USB
+       - Over / under frequency
+       - Current / voltage asymmetry                                              Programmable interface               USB
+       - Over current / overload
+ l Three phase AMF function                                                       DC supply                   DC 8-35V
+       - Over / under voltage
+       - Loss of phase detection function                                         Operating temp.             -25 ~ +70℃
+ l Emergency start function
+ l IP55 waterproof with rubber-ring gasket
+
+n Controller Module Options                                DEIF                                               DEEPSEA
+                                                         SGC 420                                              DSE7320
+                         COMAP
+                           AMF25
+
+                                                                                                        Local Distributor / Partner
+
+GENLITEC POWER TECHNOLOGY CO., LTD.
+GENLITEC (FUZHOU) POWER EQUIPMET CO., LTD.
+marketing@genlitec.com | www.genlitecpower.com
+
+All information in the document is substantially correct at the time of printing
+But may be subsequently altered by the company.
+

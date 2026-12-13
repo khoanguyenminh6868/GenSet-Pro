@@ -1,0 +1,175 @@
+GPW450S5 | GPW450D5
+
+Powered by
+
+n Generator Specification
+
+Service                     PRP(1)            ESP(2)                  Performance Data
+Power (KVA)                  450               500
+Power (KW)                   360               400                                 Model               GPW450S5 | GPW450D5
+Rated speed                                                                                                      WEICHAI
+Standard voltage                                                            Engine brand
+Power factor                                                                                                  WP13D440E310
+Phase                               1500RPM                                 Engine model                             ECU
+                                    400/230V
+                                                                      Speed control type                         GENLITEC
+                                        0.8                                                                      S314G360
+                                         3                                  Alternator brand           SMARTGEN HGM6120N
+
+                                                                      Alternator model                               24V
+                                                                                                                    50Hz
+                                                                            Control system                           85.5
+                                                                                                                     63.5
+                                                                      Starter motor voltage                          43.2
+
+                                                                            Frequency                                  /
+                                                                                                                     780
+GENLITEC Power gensets are compliant with ISO 9001 and CE             Fuel         100% Prime Load
+standard, which include the following directives:
+n 2006/42/EC Machinery directive                                      Consumption  75% Prime Load
+n 2014/30/EU Electromagnetic compatibility directive                        (L/H)  50% Prime Load
+n EN 12100:2010; EN ISO 8528-13:2016; EN 60204-1:2018; EN 61000-
+                                                                                   25% Prime Load
+      6-2:2019; EN 61000-6-4:2019
+n GPW450S5 (Silent Type)                                                                Fuel Tank (L)
+n GPW450D5 (Open Type)
+                                                                      Standard Reference Conditions
+(1) PRP (Prime Power)                                                 Note: Standard reference condition 25℃ (77°F) air inlet temp. 100m
+According to ISO 8528-1, prime power is the maximum power             (328ft) A.S.L 30% relative humidity. Fuel consumption date with diesel fuel
+available during a variable power sequence, which may be run for      with specific gravity of 0.85 and conforming to BS 2869: 1998 Class A2
+an unlimited number of hours per year, between stated
+maintenance intervals. The permissible average power output           Dimension & Weight
+during at 24 hours period shall not exceed 80% of the prime power.
+10% overload available for governing purposes only.
+
+(2) ESP (Standby Power)                                               Dimension             Open type  Silent type
+According to ISO 8528-1. It is defined as the maximum power
+available, under the agreed operating conditions, for which the
+generating set can deliver for up to 500 hours of operation per year
+(of which no more than 300 hours for continuative use) with the
+maintenance intervals and procedures being carried out as
+prescribed by the manufactures. No overload capability is available.
+
+                                                                      Length (L)              3150mm   4250mm
+
+Voltage           ESP            PRP          Current                 Width (W)               1300mm   1500mm
+   (V)                                         Amps
+         KVA KW             KVA KW                                    Height (H)              1880mm   2230mm
+415/240                                          626
+400/230  500           400  450       360      649.5                  Net Weight              2800kg   3800kg
+380/220                                        683.7
+         500           400  450       360                             Note: This parameter allows for some acceptable deviations.
+
+         500           400  450       360
+
+GENLITEC POWER has the right to modify any feature without prior notice, Weights and dimensions based on standard products. Illustrations may include optional equipment. Technical data described in this
+document correspond to the available information at the moment of printing. The illustrations and images are indicative and may not coincide in their entirety with the product.
+GPW450S5 | GPW450D5                                        n Alternator Specification
+
+Powered by
+
+ n Engine Specification
+
+MODEL: WEICHAI WP13D440E310                                MODEL: GENLITEC S314G360
+                                                           Number of phase
+Cylinder number                6                           Rated power (KW/KVA)                       3
+                                                           Frequency (Hz)                        360/450
+Aspiration system              Turbocharged & aftercooled  Power factor (Cos Phi)
+                                                           Poles                                     50
+Cooling method                 Water cooled                Temp. rise                                0.8
+                                                           Terminals                                  4
+Governor type                  ECU                         Insulation type                          125K
+                                                           Ambient temp.                6 (12-lead for option)
+Bore x Stroke (mm)             127 x 165                   IP rating                              H class
+                                                           Excitation system                        40℃
+Compression ratio              16.0:1                      Bearing                                  IP23
+                                                           Coating                             Self-excited
+Rated speed (RPM)              1500                        Voltage regulator                 Single bearing
+                                                           Coupling                    Vacuum impregnation
+Displacement (L)               12.54                                                               A.V.R
+                                                                                              Flexible disc
+Rated power (KW)               392
+
+Standby power (KW)             440
+
+Injection                      50°C
+
+Coolant capacity (L)           25(engine only)
+
+Oil capacity (L)               30
+
+Fuel system                    Common-rail
+
+Starter motor capacity         DC 24V
+
+Standard Supply Scope          n Flexible pipes            n Float Battery charger   n Base frame
+n Industrial exhaust silencer  n Battery wires             n Manual books            n Digital control panel
+n Maintenance free battery     n Wiring diagram            n Tool kits               n Main circuit breaker
+n Water cooling radiator       n Build-in based fuel tank  n Emergency stop button
+n A.V.R
+
+n Optional Supply Scope
+
+                  Engine       Alternator                  Generator Sets                       Control Panel
+
+¡ Water jacket pre-heater      ¡ Anti-condensation heater  ¡ Galvanized enclosure    ¡ Remote control system
+¡ Lubrication oil pre-heater   ¡ AREP / PMG                                          ¡ ATS panel
+¡ Battery isolator             ¡ STAMFORD alternator                                 ¡ Synchronizing System
+                               ¡ LEROY SOMER alternator
+
+n Warranty Period
+
+WEICHAI diesel engine: 12 months or 1000 working hours.
+STAMFORD/LEROY SOMER alternator: Global warranty, 12 months or 1000 working hours.
+GENLITEC alternator: Factory warranty, 12 months or 1000 working hours.
+DEEPSEA control module: Factory warranty, 12 months or 1000 working hours.
+GPW450S5 | GPW450D5
+
+Powered by
+
+n Control Panel                                                                   Control Module Model: SMARTGEN HGM6120N
+
+ Configuration                                                                    Display                     LCD (132 x 64)
+ n Emergency stop button
+ n Protection MCB (Main circuit breaker)                                          Operation panel             Silicon rubber
+ n Float battery charger
+ n ATS connection                                                                 Digital input                        5
+ n AMF digital control module
+ n Fuel level meter                                                               Relay output                         6
+ n Controller power switch
+ n Alarm buzzer                                                                   Analogue input                       3
+
+ Features                                                                         AMF                                  Yes
+ n Chinese, English, Spanish, Turkish, Russian & French
+ n Three phase generator monitoring                                               AC System                   1P2W / 2P3W / 3P3W / 3P4W
+ n Automatic or manual start/stop of the gensets
+ n Push buttons for simple control & operation                                    Alternator voltage          15-360V (ph-N)
+ n Generator measurements (50Hz/60Hz)
+ n Precision collect & display parameters about ENGINE                            Alternator frequency        50/60Hz
+ n Comprehensive shutdown or warning on fault condition
+ n Three phase generator protections                                              KW/Amp Detecting & Display           Yes
+
+       - Over / under voltage                                                     Monitor interface                    USB
+       - Over / under frequency
+       - Current / voltage asymmetry                                              Programmable interface               USB
+       - Over current / overload
+ n Three phase AMF function                                                       DC supply                   DC 8-35V
+       - Over / under voltage
+       - Loss of phase detection function                                         Operating temp.             -25 ~ +70℃
+ n Emergency start function
+ n IP55 waterproof with rubber-ring gasket
+
+n Controller Module Options                                DEIF                                               DEEPSEA
+                                                         SGC 420                                              DSE7320
+                         COMAP
+                           AMF25
+
+                                                                                                        Local Distributor / Partner
+
+GENLITEC POWER TECHNOLOGY CO., LTD.
+GENLITEC (FUZHOU) POWER EQUIPMET CO., LTD.
+marketing@genlitec.com | www.genlitecpower.com
+
+All information in the document is substantially correct at the time of printing
+But may be subsequently altered by the company.
+

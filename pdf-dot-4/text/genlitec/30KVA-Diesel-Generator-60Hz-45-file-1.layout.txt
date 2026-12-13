@@ -1,0 +1,156 @@
+GPC30S6 | GPC30D6
+
+Powered by
+
+n Generator Specification
+
+Service                      PRP(1)            ESP(2)                 Performance Data
+Power (KVA)                    30                33
+Power (KW)                     24               26.4                               Model               GPC30S6 | GPC30D6
+Rated speed                                                                                                     CUMMINS
+Standard voltage                                                      Engine brand                               4B3.9-G2
+Power factor
+Phase                                1800RPM                          Engine model                            Mechanical
+                                     220/127V                                                                   GENLITEC
+                                                                      Speed control type                         S184G20
+                                         0.8
+                                          3                           Alternator brand                 SMARTGEN HGM6120N
+                                                                                                                    24V
+                                                                      Alternator model                              60Hz
+                                                                                                                     8.6
+                                                                      Control system                                 6.8
+                                                                                                                     5.0
+                                                                      Starter motor voltage                          3.6
+                                                                                                                     50
+                                                                      Frequency
+
+GENLITEC Power gensets are compliant with ISO 9001 and CE                          100% Prime Load
+standard, which include the following directives:
+l 2006/42/EC Machinery directive                                            Fuel   75% Prime Load
+l 2014/30/EU Electromagnetic compatibility directive                  Consumption  50% Prime Load
+l EN 12100:2010; EN ISO 8528-13:2016; EN 60204-1:2018; EN 61000-                   25% Prime Load
+                                                                            (L/H)
+      6-2:2019; EN 61000-6-4:2019
+l GPC30S6 (Silent Type)                                                                 Fuel Tank (L)
+l GPC30D6 (Open Type)
+                                                                      Standard Reference Conditions
+(1) PRP (Prime Power)                                                 Note: Standard reference condition 25℃ (77°F) air inlet temp. 100m
+According to ISO 8528-1, prime power is the maximum power             (328ft) A.S.L 30% relative humidity. Fuel consumption date with diesel fuel
+available during a variable power sequence, which may be run for      with specific gravity of 0.85 and conforming to BS 2869: 1998 Class A2
+an unlimited number of hours per year, between stated
+maintenance intervals. The permissible average power output           Dimension & Weight
+during at 24 hours period shall not exceed 80% of the prime power.
+10% overload available for governing purposes only.
+
+(2) ESP (Standby Power)                                               Dimension           Open type    Silent type
+According to ISO 8528-1. It is defined as the maximum power
+available, under the agreed operating conditions, for which the
+generating set can deliver for up to 500 hours of operation per year
+(of which no more than 300 hours for continuative use) with the
+maintenance intervals and procedures being carried out as
+prescribed by the manufactures. No overload capability is available.
+
+                                                                      Length (L)          1750mm       2320mm
+
+Voltage           ESP            PRP           Current                Width (W)           950mm        1050mm
+   (V)                                          Amps
+         KVA KW              KVA KW              39.3                 Height (H)          1200mm       1300mm
+254/440                                          78.7
+127/220  33            26.4  30       24         83.3                 Net Weight          800kg        1150kg
+120/208
+         33            26.4  30       24                              Note: This parameter allows for some acceptable deviations.
+
+         33            26.4  30       24
+
+GENLITEC POWER has the right to modify any feature without prior notice, Weights and dimensions based on standard products. Illustrations may include optional equipment. Technical data described in this
+document correspond to the available information at the moment of printing. The illustrations and images are indicative and may not coincide in their entirety with the product.
+GPC30S6 | GPC30D6                                          n Alternator Specification
+
+Powered by
+
+ n Engine Specification
+
+MODEL: CUMMINS 4B3.9-G2                     4              MODEL: GENLITEC S184G20                          3
+Cylinder number                Naturally Aspirated         Number of phase                               24/30
+Aspiration system                                          Rated power (KW/KVA)
+Cooling method                    Water cooled             Frequency (Hz)                                  60
+Governor type                        Electronic            Power factor (Cos Phi)                          0.8
+Bore x Stroke (mm)                    102 x 120            Poles                                            4
+Compression ratio                       17.3:1             Temp. rise                                     125K
+Rated speed (RPM)                        1800              Terminals                         6 (12 leads for option)
+Displacement (L)                          3.9              Insulation type                              H class
+Rated power (KW)                           30              Ambient temp.                                  40℃
+Standby power (KW)                         33              IP rating                                      IP23
+Oil consumption (g/kw.h)                   ≤4              Excitation system                         Self-excited
+Fuel system                                                Bearing                                 Single bearing
+Oil capacity (L)                 Direct Injection          Coating                           Vacuum impregnation
+Coolant capacity (L)                     10.9              Voltage regulator                             A.V.R
+Starter motor capacity                                     Coupling                                 Flexible disc
+                                7.2 (Engine only)
+                                       DC 24V
+
+Standard Supply Scope          l Flexible pipes            l Float Battery charger           l Base frame
+l Industrial exhaust silencer  l Battery wires             l Manual books                    l Digital control panel
+l Maintenance free battery     l Wiring diagram            l Tool kits                       l Main circuit breaker
+l Water cooling radiator       l Build-in based fuel tank  l Emergency stop button
+l A.V.R
+
+n Optional Supply Scope
+
+                  Engine       Alternator                  Generator Sets                    Control Panel
+
+¡ Water jacket pre-heater      ¡ Anti-condensation heater  ¡ Extended fuel tank 12h/24h/72h  ¡ Remote control system
+¡ Lubrication oil pre-heater   ¡ PMG/APEP                  ¡ C-Type Soundproof canopy        ¡ Build-in/External ATS
+¡ Battery isolator             ¡ STAMFORD alternator       ¡ D-Type Soundproof canopy        ¡ Power output sockets
+                               ¡ LEROY SOMER alternator    ¡ Trailer mounted
+                                                           ¡ Galvanized sheet canopy
+GPC30S6 | GPC30D6
+
+Powered by
+
+n Control Panel                                                                   Control Module Model: SMARTGEN HGM6120N
+
+ Configuration                                                                    Display                     LCD (132 x 64)
+ l Emergency stop button
+ l Protection MCB (Main circuit breaker)                                          Operation panel             Silicon rubber
+ l Float battery charger
+ l ATS connection                                                                 Digital input                        5
+ l AMF digital control module
+ l Fuel level meter                                                               Relay output                         6
+ l Controller power switch
+ l Alarm buzzer                                                                   Analogue input                       3
+
+ Features                                                                         AMF                                  Yes
+ l Chinese, English, Spanish, Turkish, Russian & French
+ l Three phase generator monitoring                                               AC System                   1P2W / 2P3W / 3P3W / 3P4W
+ l Automatic or manual start/stop of the gensets
+ l Push buttons for simple control & operation                                    Alternator voltage          15-360V (ph-N)
+ l Generator measurements (50Hz/60Hz)
+ l Precision collect & display parameters about ENGINE                            Alternator frequency        50/60Hz
+ l Comprehensive shutdown or warning on fault condition
+ l Three phase generator protections                                              KW/Amp Detecting & Display           Yes
+
+       - Over / under voltage                                                     Monitor interface                    USB
+       - Over / under frequency
+       - Current / voltage asymmetry                                              Programmable interface               USB
+       - Over current / overload
+ l Three phase AMF function                                                       DC supply                   DC 8-35V
+       - Over / under voltage
+       - Loss of phase detection function                                         Operating temp.             -25 ~ +70℃
+ l Emergency start function
+ l IP55 waterproof with rubber-ring gasket
+
+n Controller Module Options                                DEIF                                               DEEPSEA
+                                                         SGC 420                                              DSE7320
+                         COMAP
+                           AMF25
+
+                                                                                                        Local Distributor / Partner
+
+GENLITEC POWER TECHNOLOGY CO., LTD.
+GENLITEC (FUZHOU) POWER EQUIPMET CO., LTD.
+marketing@genlitec.com | www.genlitecpower.com
+
+All information in the document is substantially correct at the time of printing
+But may be subsequently altered by the company.
+
