@@ -2703,13 +2703,14 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const setPhase = rowPhaseOf(u)?.phase ?? hints.phase ?? null;
       const a = u.other ? altOf(alts, u.other) : null, af = a ? (facts.get(`alternator:${a.key}`) || []).filter((f) => phaseFits(f, setPhase)) : [];
       const s = sup.get(u.supplierId), rowCtrl = CAT.controllersIn(u.line || (u.lines?.rows || []).join(" "));
-      // ten-bdk-dung-may (Khoa 13/12/2026): a controller of the supplier's record counts as offered for THIS row only when the row,
-      // its table / page for the whole range, or the one-machine page of this row names it (ctl-offer.mjs); a sentence about another
-      // machine or a general one gives no points and no "chào" (the reason says "có dùng …, chưa rõ cho máy này").
+      // ten-bdk-dung-may (Khoa 13/12/2026): a controller of the supplier's record is WRITTEN as offered for THIS row only when the row,
+      // its table / page for the whole range, or the one-machine page of this row names it (ctl-offer.mjs, `offers`); else "có dùng …,
+      // chưa rõ cho máy này" (`ctlUsed`). The POINTS stay main's (điều phối 13/12/2026, đầu cuối #1584: Khoa approved how it is written,
+      // not a new ranking): every controller of the row and of the record (`ctlAll`) scores as before.
       const ctlCls = s?.controllers?.length ? offerIdx().forRow({ ...u, engineKey: e.key }) : [];
       const offers = [...rowCtrl, ...ctlCls.filter((x) => CO.isOffer(x.kind)).map((x) => x.entry)], ctlUsed = ctlCls.filter((x) => !CO.isOffer(x.kind)).map((x) => x.entry);
       const ctlAll = [...rowCtrl, ...(s?.controllers || [])];
-      const ctrlNamed = offers.some((c) => hints.ctrlModels.includes(CAT.keyOf(c.model || "")) || hints.ctrlMakes.includes(c.brand));
+      const ctrlNamed = ctlAll.some((c) => hints.ctrlModels.includes(CAT.keyOf(c.model || "")) || hints.ctrlMakes.includes(c.brand));
       const why = [];
       let score = 0;
       const isNamed = named(hints, e.model) || gNamed;
@@ -2723,7 +2724,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       if (ctrlNamed) { score += 200; why.push("có bộ điều khiển hãng HSMT nêu"); }
       // The controller the HSMT names by its own word (rule 5, Khoa 18/11/2026: PowerCommand, AmpSentry, EMCP…): the same
       // 200 points; a row without it stays (the configuration is "không đạt" at the controller, Khoa câu 2 (a)).
-      const ctlTerm = (hints.trait?.controllers || []).find((x) => [u.line, ...(u.lines?.rows || []), ...offers.map((c) => `${c.brand || ""} ${c.model || ""} ${c.line || c.text || ""}`)].some((l) => ET.termHit(x.term, l)));
+      const ctlTerm = (hints.trait?.controllers || []).find((x) => [u.line, ...(u.lines?.rows || []), ...ctlAll.map((c) => `${c.brand || ""} ${c.model || ""} ${c.line || c.text || ""}`)].some((l) => ET.termHit(x.term, l)));
       if (ctlTerm) { score += 200; why.push(`có bộ điều khiển ${ctlTerm.term} HSMT nêu`); }
       if (realMake(e)) score += 60;
       // Xuất xứ Trung Quốc (Khoa, 2026-11-03): an engine of a Chinese make before a foreign one a supplier in China
@@ -2753,22 +2754,22 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
         };
         if (MR.engine?.basis === "origin" && !placeUnsure && judge("engine", CAT.madeAt(e, u)) < 0) { score -= 600; madeOut = true; }
         if (MR.alternator?.basis === "origin" && a && judge("alternator", CAT.madeAt(a, u)) < 0) score -= 300;
-        if (MR.controller?.basis === "origin" && offers.length) {
-          const ms = offers.map((c) => CAT.madeIn("controller", [c.brand], [u.line, c.line || c.text], c.model));
+        if (MR.controller?.basis === "origin" && ctlAll.length) {
+          const ms = ctlAll.map((c) => CAT.madeIn("controller", [c.brand], [u.line, c.line || c.text], c.model));
           const best = ms.find((m) => m.at !== "?" && inG(m.at)) || ms.find((m) => m.at === "?") || ms[0];
           if (judge("controller", best) < 0) score -= 300;
         }
       }
-      // A controller named on the row, or by the supplier for this machine (ten-bdk-dung-may: its one-machine page, the whole
-      // range); a sentence of the record about another machine or a general one no longer counts. The reason says which
-      // (Khoa 19/11/2026 "ok": the 50 points showed no reason; points unchanged).
+      // A controller named: on the row, or in the supplier's record (then every row of that supplier; points as main). The reason
+      // says which (Khoa 19/11/2026 "ok": the 50 points showed no reason): the row, this machine's page (ten-bdk-dung-may), or a
+      // sentence not for this machine ("NCC có dùng …, chưa rõ cho máy này").
       const names = (l) => [...new Set(l.map((c) => [c.brand, c.model].filter(Boolean).join(" ")).filter(Boolean))].slice(0, 3).join(", ");
-      if (offers.length) {
+      if (ctlAll.length) {
         score += 50;
-        why.push((rowCtrl.length ? `dòng ghi bộ điều khiển ${names(rowCtrl)}` : `trang của máy này ghi bộ điều khiển ${names(offers)}`).trim());
-      } else if (ctlUsed.length) why.push(`NCC có dùng ${names(ctlUsed)}, chưa rõ cho máy này`);
+        why.push((rowCtrl.length ? `dòng ghi bộ điều khiển ${names(rowCtrl)}` : offers.length ? `trang của máy này ghi bộ điều khiển ${names(offers)}` : `NCC có dùng ${names(ctlUsed.length ? ctlUsed : s?.controllers || [])}, chưa rõ cho máy này`).trim());
+      }
       // A controller with its maker's datasheet: its functions can be checked against the HSMT.
-      if (offers.some((c) => c.model && factsFor(facts, "controller", c.model).length)) { score += 40; why.push("bộ điều khiển có datasheet hãng"); }
+      if (ctlAll.some((c) => c.model && factsFor(facts, "controller", c.model).length)) { score += 40; why.push("bộ điều khiển có datasheet hãng"); }
       // Luật A: động cơ có datasheet của chính hãng động cơ (engineMakerSheets), 40 điểm. MẶC ĐỊNH TẮT (candRuleOn).
       if (ruleA && engineMakerSheets(e, ef, sup).length) { score += 40; why.push("động cơ có datasheet hãng"); }
       score += 8 * Math.min(eKeys.size, 8);

@@ -39,13 +39,15 @@ test("phân loại: máy khác (generatordieselchina [101] MTU), trang riêng (f
   if (u102 && idx.machinesOf("generatordieselchina", 102).size > 1) assert.equal(idx.forRow({ ...u102.u, engineKey: u102.e.key }).find((x) => x.entry.model === "DSE7320")?.kind, "range");
 });
 
-test("candidates: câu về máy khác / câu chung không cộng +50, lý do 'có dùng'; trang riêng của máy cộng như trước", () => {
+test("candidates: điểm y main (mọi mục hồ sơ); chữ lý do 'có dùng, chưa rõ cho máy này' cho câu máy khác / câu chung, 'trang của máy này' cho trang riêng", () => {
   const cap = { value: 750, unit: "kVA" }, hints = CB.hintsOf("Chương V. Yêu cầu kỹ thuật\nTần số 50 Hz\nCông suất liên tục (Prime) 750 kVA");
   const r = CB.candidates(built, cap, hints, { suppliers: sups, max: 200, makeCap: 0 });
   const g = r.all.find((x) => x.u.supplierId === "generatordieselchina" && x.u.line === GDC);
   assert.ok(g, "dòng R-P750D5/S");
   assert.ok(g.why.some((w) => /^NCC có dùng .*Deep Sea DSE7320.*, chưa rõ cho máy này$/.test(w)), g.why.join("; "));
-  assert.ok(!g.why.some((w) => /bộ điều khiển có datasheet hãng|trang của máy này ghi/.test(w)));
+  assert.ok(!g.why.some((w) => /trang của máy này ghi/.test(w)));
+  // Điểm: +40 datasheet vẫn tính trên mọi mục hồ sơ như main (điều phối 13/12/2026: không đổi điểm ứng viên).
+  assert.ok(g.why.includes("bộ điều khiển có datasheet hãng"));
   const f = r.all.find((x) => x.u.supplierId === "fudiankang-hunan" && x.u.n === 2009);
   assert.ok(f && f.why.some((w) => /^trang của máy này ghi bộ điều khiển Deep Sea DSE7320/.test(w)), f?.why.join("; "));
   assert.ok(f.why.includes("bộ điều khiển có datasheet hãng"), "DSE7320 → tờ DSE7320 MKII (đời khác) vẫn có datasheet như trước");
