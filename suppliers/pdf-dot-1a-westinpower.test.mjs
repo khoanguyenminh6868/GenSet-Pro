@@ -69,6 +69,30 @@ test("tên tệp \"TP22T-404D-22G\" mà tờ in \"TP22T-1\": tên lệch, không
   assert.ok(!S.specTables.some((t) => t.title === "Datasheet: TP22T-1"));
 });
 
+test("luật hình học của sheetGates chạy với \"152mm×180 mm\" (soát #1628 mục 1): 119 / 120 tờ đạt; n1022 chỉ bỏ ô bore (SHEET_BORE_ONLY)", () => {
+  const t = mine.find((x) => x.n === 1022);
+  assert.ok(t.rows.includes("| Bore and Stroke | 152mm×180 mm"), "dòng tờ còn y nguyên");
+  const e = at(1022), v = (k) => (e.specs.find((x) => x.key === k) || {}).value;
+  assert.equal(e.model, "YC6C1660-D30");
+  assert.equal(v("bore"), undefined);
+  assert.equal(v("cyl"), "6/ L");
+  assert.equal(v("disp"), "39.58 L");
+  // Các tờ khác: bore + cyl + disp đều còn và khớp nhau trong 5 %.
+  let n = 0;
+  for (const o of recs.filter((x) => x.kind === "engine" && x.n !== 1022 && mine.some((m) => m.n === x.n))) {
+    const g = (k) => (o.specs.find((x) => x.key === k) || {}).value, b = String(g("bore") || "").match(/(\d+(?:\.\d+)?)\s*(?:mm)?\s*[×xX*]\s*(\d+(?:\.\d+)?)/i);
+    if (!b || !g("cyl") || !/l/i.test(String(g("disp") || ""))) continue;
+    const L = parseFloat(g("cyl")) * Math.PI / 4 * b[1] ** 2 * b[2] / 1e6;
+    assert.ok(Math.abs(L / parseFloat(g("disp")) - 1) <= 0.05, `${o.n} ${o.model}`);
+    n++;
+  }
+  assert.ok(n >= 110, `${n} tờ kiểm được`);
+  // Ngoại lệ chỉ áp khi ô bore còn y chữ: đổi chữ thì luật bỏ cả ba ô như thường.
+  const s2 = { ...S, specTables: S.specTables.map((x) => (x.n === 1022 ? { ...x, rows: x.rows.map((r) => (r === "| Bore and Stroke | 152mm×180 mm" ? "| Bore and Stroke | 152 mm×180 mm" : r)) } : x)) };
+  const e2 = C.fromSupplier(s2).find((o) => o.n === 1022 && o.kind === "engine");
+  if (e2) assert.ok(!e2.specs.some((x) => ["bore", "cyl", "disp"].includes(x.key)));
+});
+
 test("bảng tờ cũ cùng dạng tiêu đề (dòng đầu \"| Model | …\") không thuộc mẫu", () => {
   assert.equal(F.owns({ rows: ["| Model | TP220LS", "| Power(ESP) | kVA/kw | 220/176"] }), false);
   assert.equal(F.owns({ rows: ["Excellent Power Solution", "| TP2500T | 50Hz POWERED BY PERKINS SERIES"] }), true);

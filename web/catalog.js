@@ -5153,6 +5153,13 @@
   // 1500 / 3000 rpm at 50 Hz, 1800 / 3600 at 60 Hz (else speed AND frequency are left out); 2–60 kg per kVA; each size 300–16000
   // mm; cylinders × π/4 × bore² × stroke within 5 % of the displacement (else the three are left out); cylinders = the "12V" of
   // the engine code. Returns the frequency to keep.
+  // Sheets whose bore × stroke is the misprint, not the cylinders / displacement (điều phối 13/12/2026 theo soát #1628 mục 1): only
+  // the bore cell is left out. Key: supplier + n + engine + the bore value word for word (a sheet read again lapses).
+  //   westinpower n1022 TY1375Z (YC6C1660-D30): "6/ L", "39.58 L", "152mm×180 mm" → 19.60 L; fdk-energy n1176, frs-shenyang n103,
+  //   fukangsi-yangzhou n2002, pengpai-yangzhou n129 write 200 × 210 for this engine, and 6 × π/4 × 200² × 210 = 39.58 L.
+  const SHEET_BORE_ONLY = [
+    { supplierId: "westinpower", n: 1022, model: "YC6C1660-D30", bore: "152mm×180 mm", why: "4 NCC khác ghi 200×210 cho YC6C1660-D30 (fdk-energy n1176, frs-shenyang n103, fukangsi-yangzhou n2002, pengpai-yangzhou n129), xi lanh + dung tích của tờ khớp số đó" },
+  ];
   function sheetGates(specs, o, power, rec, note) {
     const drop = (sp, why) => { const i = specs.indexOf(sp); if (i >= 0) { specs.splice(i, 1); note(null, "tờ: số trái luật kiểm chéo", `${sp.key} ${sp.value}: ${why}`); } };
     const fig = (sp) => { const m = sp && String(sp.value).replace(",", ".").match(/\d+(?:\.\d+)?/); return m ? +m[0] : null; };
@@ -5189,10 +5196,14 @@
     const cyl = one("cyl")[0], bore = one("bore")[0], disp = one("disp")[0];
     const vm = String(rec.model || "").match(/(?:^|[^\d])(8|10|12|16|18|20)V/i);
     if (cyl && vm && fig(cyl) !== +vm[1]) drop(cyl, `mã động cơ ${rec.model} ghi ${vm[1]} xi lanh`);
-    const bm = bore && String(bore.value).match(/(\d+(?:\.\d+)?)\s*[×xX*]\s*(\d+(?:\.\d+)?)/), c2 = one("cyl")[0];
+    // "115 mm ×149 mm", "152mm×180 mm" (westinpower: a "mm" between the figure and the sign; soát #1628 mục 1: without it the
+    // rule never ran on that supplier).
+    const bm = bore && String(bore.value).match(/(\d+(?:\.\d+)?)\s*(?:mm)?\s*[×xX*]\s*(\d+(?:\.\d+)?)/i), c2 = one("cyl")[0];
     if (c2 && bm && disp && /l/i.test(String(disp.value)) && !/cc|ml/i.test(String(disp.value))) {
-      const L = fig(c2) * Math.PI / 4 * (+bm[1]) ** 2 * (+bm[2]) / 1e6, d = fig(disp);
-      if (Math.abs(L / d - 1) > 0.05) for (const sp of [c2, bore, disp]) drop(sp, `${fig(c2)} × π/4 × ${bm[1]}² × ${bm[2]} = ${L.toFixed(2)} L ≠ ${d} L`);
+      const L = fig(c2) * Math.PI / 4 * (+bm[1]) ** 2 * (+bm[2]) / 1e6, d = fig(disp), why = `${fig(c2)} × π/4 × ${bm[1]}² × ${bm[2]} = ${L.toFixed(2)} L ≠ ${d} L`;
+      const only = Math.abs(L / d - 1) > 0.05 && SHEET_BORE_ONLY.find((x) => x.supplierId === rec.supplierId && x.n === +rec.n && x.model === rec.model && x.bore === String(bore.value));
+      if (only) drop(bore, `${why}; ngoại lệ SHEET_BORE_ONLY: ${only.why}`);
+      else if (Math.abs(L / d - 1) > 0.05) for (const sp of [c2, bore, disp]) drop(sp, why);
     }
     return freq;
   }
