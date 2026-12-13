@@ -91,49 +91,6 @@
   ]
  },
  {
-  "n": 107,
-  "url": "https://elitechpower.com/product/cummins-25kva-diesel-generator/",
-  "title": "25kVA Cummins Diesel Generator | Diesel Generator | Elitech Power",
-  "header": [],
-  "rows": [
-   "Model: EPS25CUA-3S | 25kVA | 3-Phase | 50Hz/60Hz",
-   "| Power (kVA) | 25",
-   "| Engine Model | 4B3.9-G11",
-   "| Phase | 3-Phase",
-   "| Frequency (Hz) | 50Hz/60Hz",
-   "| Fuel Tank Capacity | 8 Hours | Extended Option Available",
-   "Power(kVA): 55",
-   "Phase: 3-Phase",
-   "Power(kVA): 14",
-   "Phase: 1-Phase, 3-Phase",
-   "Power(kVA): 42",
-   "Power(kVA): 30"
-  ]
- },
- {
-  "n": 108,
-  "url": "https://elitechpower.com/product/42kva-deutz/",
-  "title": "40kVA Deutz Diesel Generator | Diesel Generator | Elitech Power",
-  "header": [],
-  "rows": [
-   "Model: EPS40DZA-3S | 42kVA | 3-Phase | 50Hz",
-   "| Power (kVA) | 42",
-   "| Engine Model | BFM3G2",
-   "| Phase | 3-Phase",
-   "| Frequency (Hz) | 50Hz",
-   "| Fuel Tank Capacity | 8 Hours | Extended Option Available",
-   "Power(kVA): 13",
-   "Phase: 1-Phase, 3-Phase",
-   "Power(kVA): 40",
-   "Phase: 3-Phase",
-   "Power(kVA): 22",
-   "Power(kVA): 14",
-   "Power(kVA): 100.0",
-   "Power(kVA): 8",
-   "Power(kVA): 10"
-  ]
- },
- {
   "n": 109,
   "url": "https://elitechpower.com/product/10kva-perkins/",
   "title": "10Kva Perkins Diesel Generator - Diesel Generators & Power Solutions Manufacturer | ELITECH POWER - ISO-Certified Export Supplier",
@@ -575,28 +532,6 @@
    "| Phase | 1-Phase , 3-Phase",
    "| Frequency (Hz) | 50Hz , 60Hz",
    "| Fuel Tank Capacity | 8 Hours | Extended Option Available"
-  ]
- },
- {
-  "n": 163,
-  "url": "https://elitechpower.com/product/125kva-isuzu-diesel-generator/",
-  "title": "125kVA Isuzu Diesel Generator | Diesel Generator | Elitech Power",
-  "header": [],
-  "rows": [
-   "Model: EPS125IZA-3S | 125kVA | 3-Phase | 50Hz, 60Hz",
-   "| Power (kVA) | 125",
-   "| Engine Model | JE493ZLDC-02",
-   "| Phase | 3-Phase",
-   "| Frequency (Hz) | 50Hz , 60Hz",
-   "| Fuel Tank Capacity | 8 Hours | Extended Option Available",
-   "Power(kVA): 44",
-   "Phase: 3-Phase",
-   "Power(kVA): 30",
-   "Power(kVA): 55",
-   "Power(kVA): 8",
-   "Phase: 1-Phase, 3-Phase",
-   "Power(kVA): 100.0",
-   "Power(kVA): 42"
   ]
  },
  {
