@@ -3754,6 +3754,94 @@
     o.rows = rows();
     return o;
   };
+  // keypower OCR sheets (keypower-pr-du-lieu, điều phối 13/12/2026): keypower.com's PDF sheets are images (no text layer), read by
+  // OCR on Actions (suppliers/ocr-sheets*.mjs: six voted passes, the gate, every power cell checked by eye). The table "Datasheet:
+  // <model>" is written by suppliers/ocr-sheet-load.mjs from the cells the gate KEPT (`judge.keep`) of a sheet whose model,
+  // engine and Hz are the web page's: one line "| label | unit | value[ | value of the silent build]" per row of the sheet frame
+  // (label and unit as the frame `sheet-templates/keypower.json` reads them off the sheet; "-" = a cell not kept). KP_OCR_ROWS
+  // is that frame's rows (key, label, unit, catalog key or null, columns); test `ocr-sheet-load.test.mjs` compares it with the
+  // frame. Not read (no catalog key, or the catalog's key means another thing): the sizes (three cells, no "L×W×H" cell to keep as
+  // written), speed stability (điều phối 12/12/2026: not frequency stability), the batteries, auxiliary voltage, cylinder
+  // layout / cycle, cooling system text, Yanmar's rated output / continuous rating, the ESP / 100 % PRP consumption rows of
+  // page 2 (the 100 % figure is page 1's "Fuel cons 100%"), water flow, fan, coolant ratio, the alternator rows (the sheet
+  // writes no alternator model: no alternator record carries them).
+  const KP_OCR_ROWS = [
+    ["power", "Power", "kW/kVA", null, 2], ["rpm", "Rated speed", "r.p.m.", "speed", 1], ["volt", "Available voltages", "V", "voltage", 1],
+    ["hz", "Frequency", "Hz", null, 1], ["phase", "Phase", null, "phase", 1], ["pf", "Power factor", "Cosφ", "pf", 1],
+    ["fuel", "Fuel cons 100%", "L/H", "fuel", 1], ["startKw", "Starting power", "kW", "starterKw", 1],
+    ["battAh", "Recommended battery", "Ah", null, 1], ["battN", "Number of batteries", null, null, 1], ["auxV", "Auxiliary voltage", "VDC", null, 1],
+    ["chargeA", "Battery charging system,negative ground", "A", null, 1], ["type", "DIMENSION", null, null, 2],
+    ["length", "Length (L)", "mm", null, 2], ["width", "Width (W)", "mm", null, 2], ["height", "Height (H)", "mm", null, 2],
+    ["weight", "Dry weight", "kg", "weight", 2], ["tank", "Fuel tank", "L", "tank", 2],
+    ["engineMake", "ENGINE", null, null, 1], ["engine", "Engine model", null, null, 1], ["cyl", "Number of cylinders", null, "cyl", 1],
+    ["layout", "Cylinder arrangement", null, null, 1], ["cycle", "Cycle", null, null, 1], ["asp", "Aspiration", null, "asp", 1],
+    ["combustion", "Combustion system", null, null, 1], ["bore", "Bore x Stroke", null, "bore", 1], ["disp", "Displacement", null, "disp", 1],
+    ["compr", "Compression ratio", null, "compr", 1], ["engPrime", "Prime power/Speed", null, "engPower", 1], ["engStandby", "Standby power/Speed", null, "engPower", 1],
+    ["ratedOut", "Rated output/Speed", null, null, 1], ["contRating", "Continuous rating/Speed", null, null, 1], ["gov", "Speed governor", null, "gov", 1],
+    ["fuelSys", "Fuel system", null, "fuelsys", 1], ["coolOpen", "Cooling system (open type)", null, null, 1], ["coolSilent", "Cooling system (silent type)", null, null, 1],
+    ["oil", "Total lubrication system capacity", null, "oil", 1], ["coolant", "Coolant capacity (with radiator)", null, "coolant", 1],
+    ["coolantPlain", "Coolant capacity", null, "coolant", 1], ["speedStab", "Speed stability (%)", null, null, 1], ["start", "Start type", null, "start", 1],
+    ["exhTemp", "Maximum exhaust temperature", null, "exhTemp", 1], ["exhFlow", "Exhaust gas flow", null, "exhFlow", 1],
+    ["backP", "Maximum allowed back pressure", null, "backPress", 1], ["intake", "Intake air flow", null, "intakeAir", 1],
+    ["coolAir", "Cooling air flow", null, "coolAir", 1], ["waterFlow", "Water flow to engine", null, null, 1], ["ambLimit", "Limiting ambient temp.", null, null, 1],
+    ["coolantRatio", "Coolant ratio", null, null, 1], ["fanKw", "Fan power", null, null, 1], ["coolSysAir", "Cooling system air flow", null, null, 1],
+    ["coolDesign", "Cooling system design", null, null, 1], ["fuelEsp", "Consumption @ 100% load ESP", null, null, 1],
+    ["fuel100", "Consumption @ 100% load PRP", null, null, 1], ["fuel75", "Consumption @ 75% load PRP", null, "fuel75", 1],
+    ["fuel50", "Consumption @ 50% load PRP", null, "fuel50", 1], ["excit", "Exciter type", null, null, 1], ["altPf", "Power factor", null, null, 1],
+    ["vadj", "Voltage adjust range", null, null, 1], ["vreg", "Voltage regulation NL-FL", null, null, 1], ["insul", "Insulation grade", null, null, 1],
+    ["ip", "Protection grade", null, null, 1],
+  ];
+  // The line of a row: "| label | unit | v…" (unit rows) or "| label | v…", exactly `cols` values.
+  const kpOcrLine = (r, vals) => `| ${[r[1], ...(r[2] ? [r[2]] : []), ...vals].join(" | ")}`;
+  SHEET_FORMATS.push({ supplierId: "keypower", format: "keypowerOCR", parts: true, title: /^Datasheet: KP[A-Z]*-\S+$/ });
+  SHEET_PICK.keypowerOCR = (lines) => {
+    const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    const gi = L.findIndex((l) => /^\| GENERATOR MODEL \| KP[A-Z]*-\S+$/.test(l));
+    if (gi < 0) return null;
+    o.genset = cellsOf(L[gi]).pop(); o.setLine = L[gi]; keep(gi);
+    // The values of a row: the one line whose label (and unit) cells are the frame's and that has `cols` values after them.
+    const vals = (r) => {
+      const at = L.map((l, i) => i).filter((i) => { const c = cellsOf(L[i]); return L[i].startsWith("|") && c[0] === r[1] && (r[2] ? c[1] === r[2] : true) && c.length === (r[2] ? 2 : 1) + r[4]; });
+      if (at.length !== 1) { if (at.length) o.notes.push(["một hàng của khung ghi hai lần", r[0], at.map((i) => L[i]).join(" / ")]); return null; }
+      const v = cellsOf(L[at[0]]).slice(r[2] ? 2 : 1).map((x) => (x === "-" ? null : x));
+      return { i: at[0], v };
+    };
+    const R = Object.fromEntries(KP_OCR_ROWS.map((r) => [r[0], r]));
+    const pw = vals(R.power), pair = (x) => { const m = x && x.match(/^(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)$/); return m ? { kW: +m[1], kVA: +m[2] } : null; };
+    if (pw && (pair(pw.v[0]) || pair(pw.v[1]))) {
+      keep(pw.i); o.power = {};
+      if (pair(pw.v[0])) o.power.prime = pair(pw.v[0]);
+      if (pair(pw.v[1])) o.power.standby = pair(pw.v[1]);
+    }
+    const hz = vals(R.hz);
+    if (hz && /^(50|60)$/.test(hz.v[0] || "")) { o.freq = +hz.v[0]; keep(hz.i); }
+    const en = vals(R.engine);
+    if (en && en.v[0]) { o.engine = en.v[0]; o.line = L[en.i]; keep(en.i); }
+    const mk = vals(R.engineMake);
+    if (mk && mk.v[0]) { o.brand = mk.v[0]; keep(mk.i); }
+    // Two-column rows (weight, tank) are the OPEN and SILENT builds only when the DIMENSION row says so, in that order.
+    const ty = vals(R.type), builds = ty && ty.v[0] === "OPEN TYPE" && ty.v[1] === "SILENT TYPE";
+    for (const r of KP_OCR_ROWS) {
+      if (!r[3]) continue;
+      const got = vals(r);
+      if (!got) continue;
+      const unit = r[2] ? { unitCell: r[2] } : {};
+      // Engine power "24/1500 (kW/rpm)": the cell writes its units after the figures; they go to `unitCell` as written
+      // ("(kW /rpm)" too), so spec-norm reads kW + rpm as from a "(kW/rpm)" label. Another shape: not read.
+      if (r[3] === "engPower" && got.v[0] != null) {
+        const m = got.v[0].match(/^(\d+(?:\.\d+)?\s*\/\s*\d{4})\s*(\(\s*kW\s*\/\s*rpm\s*\))$/i);
+        if (m) { keep(got.i); o.specs.push({ key: r[3], label: r[1], value: m[1], unitCell: m[2] }); } else o.notes.push(["công suất động cơ khác dạng N/rpm (kW/rpm)", r[0], got.v[0]]);
+        continue;
+      }
+      if (r[4] === 1) { if (got.v[0] != null) { keep(got.i); o.specs.push({ key: r[3], label: r[1], value: got.v[0], ...unit }); } continue; }
+      if (!builds) { o.notes.push(["hàng hai cột mà hàng DIMENSION không ghi OPEN TYPE | SILENT TYPE", r[0], L[got.i]]); continue; }
+      keep(got.i); if (ty) keep(ty.i);
+      if (got.v[0] != null) o.specs.push({ key: r[3], label: r[1], value: got.v[0], ...unit, build: "open" });
+      if (got.v[1] != null) (o.encSpecs = o.encSpecs || []).push({ key: r[3], label: r[1], value: got.v[1], ...unit, build: "enclosed" });
+    }
+    o.rows = rows();
+    return o;
+  };
   // PDF đợt 1, kaihua-genset (HiChai, kaihuagenset.com + hichaipower.com): the "GENERATOR SET ∣TECHNICAL SHEETS" sheets
   // (248 of 277 PDFs, file names "hc-…pdf"). Page heads "| MODEL: HC-1000GF | 400V | 1500rpm | 50Hz" (the PDF spaces some
   // letters: "H C -1000GF"), "| ESP | 1375 kVA", "| PRP | 1250 kVA", then a ratings table with one row per voltage
@@ -8743,7 +8831,7 @@
 
   // fuelOf(table, url, line?): { fuel, from, why } or null (the rule of the section "Fuel of a table and of its rows").
   const fuelOf = (t, url, line = null) => fuelFrom(fuelSigns(t, url), line);
-  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, adjustCell, lineKey, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, gensetKeyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, COLUMN_FIRST, V_SECOND_ENGINE, sheetPick, SHEET_FORMATS, makerAcrossFacts, isPageNo, isSheetNo };
+  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, adjustCell, lineKey, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, gensetKeyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, COLUMN_FIRST, V_SECOND_ENGINE, sheetPick, SHEET_FORMATS, makerAcrossFacts, isPageNo, isSheetNo, KP_OCR_ROWS, kpOcrLine };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.GenbidCatalog = api;
 })(typeof window !== "undefined" ? window : globalThis);
