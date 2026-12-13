@@ -568,7 +568,7 @@ function addSpecs(bag, part, u0, rows, audit, ctx, geo = undefined) {
       bag.add(f.id, x.r, srcOf(u));
       audit?.({ part, ...ctx, u, sp, n: x.n, fid: f.id, value: x.r.value, rules: x.r.rules, extra: true });
     }
-    if (part === "engine" && f.id === "cylinders" && r.layout) bag.add("cyl_layout", { value: LAYOUT[r.layout] || r.layout, unit: null, cond: null, missing: [], raw: sp.value }, srcOf(u));
+    if (part === "engine" && f.id === "cylinders" && r.layout) bag.add("cyl_layout", { value: LAYOUT[r.layout] || r.layout, unit: null, cond: null, missing: [], raw: sp.value, ...(sp.joinedCells && !sp.fixed ? { rawJoined: true } : {}) }, srcOf(u));
   }
 }
 // Engine power is a table: kWm by rating and speed, HP / PS in its own field; never turned into kVA or kW electric.
