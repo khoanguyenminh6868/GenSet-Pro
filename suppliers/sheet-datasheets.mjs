@@ -103,6 +103,9 @@ NAMING["jichai-huanneng"] = (file) => ({ group: file, variant: "", byText: true,
 NAMING["koten-power"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^(\d+HZ \S+|FAWDE \d+Hz) \d+kVA Diesel Gen(erator )?[Ss]et Specification\.pdf$/i.test(file) });
 // kente-power names its sheets with 8–9 hex ("7998c71c1.pdf"): the set is the one the sheet prints (kentKT).
 NAMING["kente-power"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^[0-9a-f]{8,9}\.pdf$/i.test(file) });
+// teksan's rental sheets are pages ".../pdf/7077/TJ30-RPE/400/" (no file name; the set is a path segment): the set is the one the
+// sheet prints (teksanTJ), and a link naming another set is not its sheet.
+NAMING["teksan"] = (file) => ({ group: file, variant: "", byText: true, fits: () => file === "" });
 NAMING["uleengen"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^\d+(\.\d+)?(KVA|KW)-[A-Za-z]+-diesel-generator-(specification|silent|standby)\.pdf$/i.test(file) });
 // powerzoo (PDF đợt 1b tiếp): "B100P5+(4M10G110+5)-aidljBpiKirloSRklrkrioikn.pdf", "C40P5-4BT3.9-G1-aidpo….pdf",
 // "YC150P5（YC6B205L-D20）50Hz-aidll….pdf": the name begins with the set the sheet prints (byFile), and the engine the name

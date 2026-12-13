@@ -5878,6 +5878,40 @@
     o.rows = rows();
     return o;
   };
+  // PDF đợt 3 phần A, teksan rental sets (Khoa duyệt 13/12/2026; test `pdf-dot-3-a1.test.mjs`, chữ ở nhánh `pdf-dot-3/tai`; Turkish
+  // sheets "https://www.teksan.com/en/pdf/7077/TJ30-RPE/400/"): head "TJ30-RPE (400 VAC)" + "50 Hz Mobil Jeneratör"; power
+  // "| Standby Güç (ESP) | kVA | 33" + "| kW | 26", "| Prime Güç (PRP) | kVA | 30" + "| kW | 24"; engine under "Motor":
+  // "| İmalatçı | PERKINS" + "| Model | 1103A-33G"; "| Silindir Sayısı | 3"; "| Devir / Frekans 50 Hz | rpm | 1500 rpm / 50 Hz" (its Hz
+  // must be the head's); "Kontrol Cihazı Özellikleri: DSE-7310". Not read: figures with a decimal comma ("3,3" lt, "19,25:1", fuel
+  // "7,1"), the size / weight line (W × L × H, mm on the 400 V sheets, inch / lb figures on the 208 V ones, units not on the line).
+  SHEET_FORMATS.push({ supplierId: "teksan", format: "teksanTJ", parts: true, title: /^Datasheet: TJ[A-Z0-9]*\d[A-Z0-9-]*$/ });
+  SHEET_PICK.teksanTJ = (lines) => {
+    const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    const h = (L[0] || "").match(/^(TJ[A-Z0-9]*\d[A-Z0-9-]*) \(\d{3} VAC\)$/), f = (L[1] || "").match(/^(50|60) Hz Mobil Jeneratör$/);
+    if (!h || !f) return null;
+    keep(0); keep(1);
+    o.genset = h[1]; o.setLine = L[0]; o.line = L[0];
+    const one = (re) => { const x = L.map((l, i) => [l.match(re), i]).filter(([m]) => m); return x.length === 1 ? { m: x[0][0], i: x[0][1] } : null; };
+    const lv = {};
+    for (const [lvl, re] of [["standby", /^\| Standby Güç \(ESP\) \| kVA \| (\d+(?:\.\d+)?)$/], ["prime", /^\| Prime Güç \(PRP\) \| kVA \| (\d+(?:\.\d+)?)$/]]) {
+      const a = one(re), b = a && (L[a.i + 1] || "").match(/^\| kW \| (\d+(?:\.\d+)?)$/);
+      if (a && b) { lv[lvl] = { kVA: +a.m[1], kW: +b[1] }; keep(a.i); keep(a.i + 1); }
+    }
+    if (Object.keys(lv).length) o.power = lv;
+    const mi = L.indexOf("Motor"), ai = L.indexOf("Alternatör");
+    const mk = mi >= 0 && (L[mi + 1] || "").match(/^\| İmalatçı \| ([A-Z][A-Z ]*[A-Z])$/), md = mi >= 0 && (L[mi + 2] || "").match(/^\| Model \| (.+)$/);
+    if (mk && md && (ai < 0 || ai > mi + 2)) { keep(mi); keep(mi + 1); keep(mi + 2); o.brand = mk[1]; o.engine = md[1]; }
+    else o.notes.push(["dòng động cơ khác mẫu", "engine", L.slice(mi, mi + 3).join(" / ")]);
+    const sp = one(/^\| Devir \/ Frekans (50|60) Hz \| (?:rpm|Hz) \| ((1500|1800) rpm) \/ (50|60) Hz$/);
+    if (sp && sp.m[1] === f[1] && sp.m[4] === f[1]) { keep(sp.i); o.freq = +f[1]; o.specs.push({ key: "speed", label: "Devir / Frekans", value: sp.m[2] }); }
+    else o.notes.push(["tần số dòng tốc độ khác đầu tờ / thiếu", "freq", sp ? L[sp.i] : ""]);
+    const cy = one(/^\| Silindir Sayısı \| (\d{1,2})$/);
+    if (cy) { keep(cy.i); o.specs.push({ key: "cyl", label: "Silindir Sayısı", value: cy.m[1] }); }
+    const ct = one(/^Kontrol Cihazı Özellikleri: (.+)$/);
+    if (ct) { keep(ct.i); o.ctl = { label: "Kontrol Cihazı Özellikleri", value: ct.m[1], i: ct.i }; }
+    o.rows = rows();
+    return o;
+  };
   // long-gen "CATALOGUE-GENSET-…" (2 sheets): "JIANGSU LONGEN POWER TECHNOLOGY CO., | LTD." then "| Set | LGFS-187 | 50Hz" (or
   // "| Diesel | Generating Set | LGXL-17 | 50Hz"); "| General Features | Prime power | 120kW/150kVA", "| Standby power | …";
   // "| ● Engine | NEF67TM4.S500", "| ● Alternator | UCI274F", "| ● Controller | LGHGM6120NC"; numbered "Engine Specifications" /

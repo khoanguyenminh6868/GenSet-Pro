@@ -11,7 +11,7 @@ const ROOT = path.dirname(fileURLToPath(import.meta.url));
 await import(pathToFileURL(path.join(ROOT, "..", "web", "catalog.js")).href);
 const C = globalThis.GenbidCatalog;
 const cn = (id) => JSON.parse(fs.readFileSync(path.join(ROOT, "cn", `${id}.json`), "utf8"));
-const FMT = { "koten-power": "kotenKD", "kente-power": "kentKT" };
+const FMT = { "koten-power": "kotenKD", "kente-power": "kentKT", teksan: "teksanTJ" };
 const fmt = (id) => C.SHEET_FORMATS.find((f) => f.supplierId === id && f.format === FMT[id]);
 const sheets = (id) => cn(id).specTables.filter((t) => C.isSheetNo(+t.n) && fmt(id).title.test(t.title));
 const body = (id, n) => { const t = fs.readFileSync(path.join(ROOT, "sources", id, `${n}.md`), "utf8").split("\n"); return t.slice(t.indexOf("") + 1); };
@@ -19,7 +19,7 @@ const recs = (id) => C.fromSupplier(cn(id)).filter((o) => sheets(id).some((t) =>
 const byTitle = (id, g) => sheets(id).find((t) => t.title === `Datasheet: ${g}`);
 
 test("mỗi tờ: đọc lại từ rows ra đúng tên in trên tờ, mọi dòng rows là dòng của chữ tờ", () => {
-  const want = { "koten-power": 35, "kente-power": 6 };
+  const want = { "koten-power": 35, "kente-power": 6, teksan: 18 };
   for (const id of Object.keys(FMT)) {
     const ts = sheets(id);
     assert.equal(ts.length, want[id], id);
@@ -62,6 +62,16 @@ test("kente KT-Y: standby (Continuous output không là prime), đầu phát Ken
   const b = C.sheetPick("kente-power", byTitle("kente-power", "KT-Y25").rows);
   assert.equal(b.specs.find((s) => s.key === "current").value, "38");
   for (const o of recs("kente-power")) assert.ok(!o.power || !o.power.prime, `n${o.n}: không có prime`);
+});
+
+test("teksan TJ30-RPE: ESP / PRP, động cơ dưới 'Motor', tần số dòng tốc độ = đầu tờ, số phẩy thập phân không đọc", () => {
+  const o = C.sheetPick("teksan", byTitle("teksan", "TJ30-RPE").rows);
+  assert.deepEqual(o.power, { standby: { kVA: 33, kW: 26 }, prime: { kVA: 30, kW: 24 } });
+  assert.deepEqual([o.brand, o.engine, o.freq], ["PERKINS", "1103A-33G", 50]);
+  assert.deepEqual(o.specs.map((s) => [s.key, s.value]), [["speed", "1500 rpm"], ["cyl", "3"]]);
+  assert.equal(o.ctl.value, "DSE-7310");
+  const u = C.sheetPick("teksan", byTitle("teksan", "TJT4F92HD").rows);
+  assert.equal(u.freq, 60);
 });
 
 test("wintpower mẫu R không đổi khi tách phần đầu tờ (wtRHead)", () => {
