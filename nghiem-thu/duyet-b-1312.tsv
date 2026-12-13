@@ -95,3 +95,25 @@ sevenpower-chengdu	106	genset	SP90N			gas	B	tên trang "50Hz 80KW 100KVA Natural
 haut-power	102	genset	HT-500			gas	T	tên trang "500kW natural gas generators 625kVA biogas generator"
 grupel	103	genset	GR6500			gasoline	T	tên trang "Portable Gasoline Generator GR6500 | Grupel"
 grupel	107	genset	GR12000			gasoline	T	tên trang "Portable Gasoline Generator GR12000 | Grupel"
+
+# phần pr2-top30: so top 30 9a3b3fed ↔ 0a5f7b4f (mọi lượt khác nhau, lý do từng dòng)
+lượt	loại	dòng	điểm gốc	điểm nhánh	lý do
+IB2400427929#3	RA	powerzoo|4TNV98CTGGE|	154		dòng PR
+IB2400427929#3	VÀO	legapower|4TNV106|	106	106	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500068145#0	RA	green-power-generators|QSK60G4|	129	129	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500068145#0	VÀO	tecnogen|QSK60G13|	107	131	chung khoá động cơ / đầu phát với tờ PR
+IB2500189675#0	RA	kaihua-genset|20V4000G23|S7L1DJ4	276	276	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500189675#0	RA	longkai-power|QSK60G6|	229	229	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500189675#0	VÀO	sr-genset|S16R2PTAWC|S7L1DH41	247	247	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500189675#0	VÀO	kaihua-genset|QSK60G13|	205	229	chung khoá động cơ / đầu phát với tờ PR
+IB2500249901#1	ĐỔI ĐIỂM	tecnogen|QSK60G13|	115	139	chung khoá động cơ / đầu phát với tờ PR
+IB2500360458#0	RA	aosif|QSK60G8|	716	716	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500360458#0	RA	rise-power|QSK60G21|	716	716	chung khoá động cơ / đầu phát với tờ PR
+IB2500360458#0	VÀO	superwatt-swt|QSK60G13|		729	dòng PR
+IB2500360458#0	VÀO	kaihua-genset|QSK60G13|	692	716	chung khoá động cơ / đầu phát với tờ PR
+IB2500600028#0	RA	sanq-power|QSK60G13/18|PI734H/LVSI804R	505	505	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500600028#0	RA	longkai-power|QSK78G7|	496	496	cùng điểm, đẩy / chọn lại (lượt có dòng PR / chung khoá vào, ra hoặc đổi điểm)
+IB2500600028#0	VÀO	superwatt-swt|QSK60G13|		529	dòng PR
+IB2500600028#0	VÀO	superwatt-swt|QSK60G21|		516	dòng PR
+IB2500600028#0	ĐỔI ĐIỂM	kaihua-genset|QSK60G13|	492	516	chung khoá động cơ / đầu phát với tờ PR
+# IB2400427929#3 powerzoo|4TNV98CTGGE (Y49P6 web): drops nhánh = ["disp"] "dung tích 3.319 L < 4.2 L HSMT yêu cầu (bản chuẩn)"
