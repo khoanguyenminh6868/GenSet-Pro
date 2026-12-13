@@ -109,7 +109,12 @@
   function ctlOf(text) {
     const found = root.GenbidCatalog?.controllersIn ? root.GenbidCatalog.controllersIn(`controller ${text}`) : [];
     const tags = found.length === 1 && !found[0].model ? [] : found.map((c) => (c.model ? `${c.brand} ${c.model}` : c.brand));
-    return { text, tags: tags.length ? [...new Set(tags)] : [text] };
+    // models: các model controllersIn nhận ra trong ô (chi tiết tìm doc bản chuẩn theo khoá danh mục `key`); brands: hãng ghi mà
+    // không có model (Mebay 6120). Ô hai bộ ("HGM6110/DSE7320") có hai model: một trong hai, theo nguồn.
+    const keyOf = root.GenbidCatalog?.keyOf || ((s) => String(s));
+    const models = [], brands = [];
+    for (const c of found) if (c.model) { if (!models.some((m) => m.key === keyOf(c.model))) models.push({ brand: c.brand, model: c.model, key: keyOf(c.model) }); } else if (!brands.includes(c.brand)) brands.push(c.brand);
+    return { text, tags: tags.length ? [...new Set(tags)] : [text], models, brands };
   }
   // Hãng đầu phát của một dòng để lọc: NO_PART = dòng không có đầu phát, NO_MAKE = có mã đầu phát mà chưa rõ hãng.
   const NO_PART = "—", NO_MAKE = "?";

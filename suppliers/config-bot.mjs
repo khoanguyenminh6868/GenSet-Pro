@@ -1468,21 +1468,8 @@ export function modelFacts(cat, suppliers = [], { stdKeys = false } = {}) {
 // then says the generation is to be confirmed. A controller written with one ("DSE7320 MKII") takes only its own.
 // The same rule for ComAp (Khoa, 2026-11-02): "AMF25" or "InteliLite AMF25" written without its generation takes the
 // datasheet of "InteliLite 4 AMF25" (or "InteliLite NT AMF25"), to be confirmed.
-const comapCore = (k) => k.match(/^(?:INTELILITE)?((?:AMF|MRS)\d+)$/)?.[1];
-const GENERATION = [
-  (key, k) => !/MK(II|III|2|3)$/.test(key) && new RegExp(`^${key}MK(II|III)$`).test(k),
-  // bdk-ten-tat: "AMF5" written by a supplier ("ComAp AMF5") takes the datasheet of InteliNano AMF 5 ([comap 1021]).
-  (key, k) => !!comapCore(key) && k.match(/^INTELI(?:LITE(?:4|NT)|NANO)((?:AMF|MRS)\d+)$/)?.[1] === comapCore(key),
-  // SmartGen "HGM6110" written without its letter (2026-11-03: 13 suppliers write it so): the current "HGM6110N".
-  (key, k) => /^HGM\d{4}$/.test(key) && k === `${key}N`,
-  // "InteliGen" written alone: every InteliGen generation with a datasheet (NT, NTC, 500, 1000...), to be confirmed.
-  (key, k) => key === "INTELIGEN" && /^INTELIGEN(NTC?|\d{1,4})$/.test(k),
-  // bdk-ds-4 (Khoa/điều phối 22/11/2026): suppliers' short names of ComAp's own order codes ("IG-NT GC", "IG-NTC-BB", IG500, IG1000)
-  // take the datasheet of that InteliGen, to be confirmed (IG200 is not mapped: InteliGen 200 and InteliGen4 200 are two products).
-  (key, k) => ({ IGNT: "INTELIGENNT", IGNTCBB: "INTELIGENNTC", IG500: "INTELIGEN500", IG1000: "INTELIGEN1000" })[key] === k,
-  // "InteliLite 4", "InteliMains", "InteliSys" written without a model: every datasheet of that family, to be confirmed.
-  (key, k) => (key === "INTELILITE4" && /^INTELILITE4(AMF|MRS)\d+$/.test(k)) || (key === "INTELIMAINS" && /^INTELIMAINS(NTC?|\d{1,4})$/.test(k)) || (key === "INTELISYS" && /^INTELISYS(NTC?|GAS|\d{1,4})$/.test(k)),
-];
+// Bản DUY NHẤT ở web/spec-std.js (to-may-bdk, 13/12/2026: trang Tổ máy chọn tờ BĐK bằng cùng luật); ở đây chỉ gọi lại.
+const GENERATION = STD.GENERATION;
 // ---------- Datasheet một model của tổ máy, dạng dọc (2026-11-13, IB2600601812) ----------
 // A genset maker's datasheet of one genset, written as label tables, one per block of the sheet ("DHY110KSE",
 // "DHY110KSE Voltage", "DHY110KSE Diesel engine", "DHY110KSE Alternator": label | unit | value). Every line of every

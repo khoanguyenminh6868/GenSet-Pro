@@ -4802,20 +4802,60 @@ function gsPartCheck(x, doc) {
   const c = window.GenbidSpecStd.stampCheck(x.meta, { suppliers: sups, readers: x.readers });
   return c.ok ? { ok: true } : { why: c.reason === "suppliers" ? "Có nhà cung cấp của model này vừa sửa trên web, bản chuẩn chưa tính tới." : SPEC_STD_WHY[c.reason] || c.reason };
 }
-// Các bộ phận của cấu hình: động cơ / đầu phát của dòng (khoá danh mục), BĐK ghi ở doc tổ máy (khoá danh mục nếu có).
-function gsPartsOf(r, std) {
+// Các bộ phận của cấu hình: động cơ / đầu phát của dòng (khoá danh mục). Bộ điều khiển riêng ở gsCtlHtml.
+function gsPartsOf(r) {
   const out = [];
   for (const m of r.engines) if (!out.some((p) => p.part === "engine" && p.key === m.key)) out.push({ part: "engine", key: m.key, model: m.model, make: m.make });
   for (const m of r.alternators) if (!out.some((p) => p.part === "alternator" && p.key === m.key)) out.push({ part: "alternator", key: m.key, model: m.model, make: m.make });
-  for (const it of std?.fields?.controller_model || []) {
-    const key = gsPartKey("controller", it.value);
-    if (key && !out.some((p) => p.part === "controller" && p.key === key)) out.push({ part: "controller", key, model: String(it.value), make: gsMakeOf("controller", key) });
-  }
   return out;
+}
+// Bộ điều khiển của tổ máy (to-may-bdk, điều phối 13/12/2026): ô "controller" của dòng nguồn (r.controllers) → model theo
+// controllersIn (GenbidToMay ctlOf, CÙNG bộ nhận của cột / ô lọc; trước đây so khoá cả chữ ô nên "Deep Sea DSE6120" không ra doc).
+// Doc theo GenbidSpecStd.ctlDocsOf (đúng khoá có số → khoá đó; không thì các đời GENERATION có số, cùng luật tên BĐK của Gợi ý):
+// đời NCC không ghi thì tiêu đề nói rõ datasheet của đời nào + "cần hỏi lại"; nhiều đời thì liệt kê, không tự chọn. Bố cục số =
+// catStdCtlHtml (chi tiết bộ điều khiển). Không nhận ra / không có tờ: ghi chữ nguồn + "chưa có datasheet trong hệ thống".
+let gsCtlKeyMemo = { cat: null, keys: [] };
+const gsCtlKeys = () => { const cat = catalog(); if (gsCtlKeyMemo.cat !== cat) gsCtlKeyMemo = { cat, keys: (cat.controllers || []).map((e) => e.key) }; return gsCtlKeyMemo.keys; };
+const gsFieldCount = (doc) => Object.values(doc?.fields || {}).filter((l) => Array.isArray(l) && l.length).length;
+function gsCtlModelHtml(r, x, c, m) {
+  const S = window.GenbidSpecStd, TM = window.GenbidToMay, cands = S.ctlDocCandidates(m.key, gsCtlKeys());
+  const name = `${m.brand} ${m.model}`;
+  if (!cands.length) return h`<div class="note">${name} (nguồn ghi "${c.text}"): chưa có datasheet trong hệ thống.</div>`;
+  const ys = new Map(cands.map((k) => [k, gsPartStdOf("controller", k, r.id)]));
+  if ([...ys.values()].some((y) => y.st === "loading")) return h`<div class="loading small">${raw(progress(`Đang tải thông số chuẩn của ${name}...`))}</div>`;
+  if ([...ys.values()].some((y) => y.st === "off")) return h`<div class="note">Bản chuẩn đang tắt trên máy này.</div>`;
+  const err = [...ys.values()].find((y) => y.st === "error");
+  if (err) return h`<div class="note">${err.why === "timeout" ? `Tải bản chuẩn quá ${Math.round((Number(window.GENBID_SPECSTD_TIMEOUT_MS) || 30000) / 1000)} giây chưa xong.` : `Không tải được bản chuẩn từ máy chủ${err.status ? ` (máy chủ trả ${err.status})` : ""}.`} Tải lại trang để thử lại.</div>`;
+  // Doc của NCC vừa sửa trên web / khác mã đọc / đang đăng: không hiện số (câu lý do), như động cơ / đầu phát.
+  for (const y of ys.values()) if (y.st === "ok") { const ck = gsPartCheck(x, y.doc); if (!ck.ok) return h`<div class="note">${ck.why} Thông số chuẩn của bộ điều khiển ${name} chưa hiện được; tải lại trang để kiểm lại.</div>`; }
+  const docOf = (k) => (ys.get(k)?.st === "ok" ? ys.get(k).doc : null);
+  const res = S.ctlDocsOf(m.key, cands, (k) => !!(docOf(k) && S.groupOf("ctl", docOf(k).fields)));
+  const link = (k, t) => h`<a href="#" data-catopen="controller" data-catkey="${k}">${t}</a>`;
+  const body = (k) => { const d = docOf(k); return h`<div class="small muted tmcount">${gsFieldCount(d)} trường có giá trị.</div>${raw(catStdCtlHtml({ std: S.groupOf("ctl", d.fields) }))}`; };
+  const nm = (k) => String(docOf(k)?.model || k);
+  if (!res.keys.length) return h`<div class="note">${name} (nguồn ghi "${c.text}"): chưa có datasheet trong hệ thống.${raw(gsCtlKeys().includes(m.key) ? h` ${raw(link(m.key, "Xem trang bộ điều khiển"))}` : "")}</div>`;
+  if (res.keys.length === 1) {
+    const k = res.keys[0];
+    return h`<div class="small"><b>Datasheet của ${m.brand} ${nm(k)}</b> · ${raw(link(k, "Xem trang bộ điều khiển"))}</div>${raw(res.gen ? h`<div class="note">Nhà cung cấp ghi "${c.text}", không ghi đời: số dưới đây là của đời ${nm(k)} (đời có datasheet hãng trong hệ thống), cần hỏi lại NCC đời bộ điều khiển.</div>` : "")}${raw(body(k))}`;
+  }
+  return h`<div class="note">Nhà cung cấp ghi "${c.text}", không ghi đời; hệ thống có datasheet của ${res.keys.length} đời (${res.keys.map(nm).join(", ")}): cần hỏi lại NCC đời nào. Bấm một đời để xem số của đời đó.</div>`
+    + res.keys.map((k) => h`<details class="ctlfold"><summary><span class="chev" aria-hidden="true">▸</span>Datasheet của ${m.brand} ${nm(k)}</summary><div class="ctlfoldb"><div class="small">${raw(link(k, "Xem trang bộ điều khiển"))}</div>${raw(body(k))}</div></details>`).join("");
+}
+function gsCtlHtml(r, x) {
+  const head = h`<h4 class="tmparthead">Thông số bộ điều khiển</h4>`;
+  if (!r.controllers.length) return head + h`<div class="note">Nhà cung cấp không ghi bộ điều khiển cho tổ máy này.</div>`;
+  return head + r.controllers.map((c) => {
+    const ms = c.models || [];
+    if (!ms.length) return h`<div class="note">Nguồn ghi "${c.text}"${c.brands?.length ? ` (hãng ${c.brands.join(", ")}, không ghi model)` : ": chưa nhận ra model bộ điều khiển"}; chưa có datasheet trong hệ thống.</div>`;
+    // Ô ghi nhiều bộ ("HGM6110/DSE7320", "DSE7320 / SmartGen": hãng không model cũng là một bộ).
+    const names = [...ms.map((m) => `${m.brand} ${m.model}`), ...(c.brands || []).map((b) => `${b} (không ghi model)`)];
+    const two = names.length > 1 ? h`<div class="note">Ô nguồn ghi "${c.text}": ${names.length === 2 ? "một trong hai" : `một trong ${names.length}`} bộ điều khiển, theo nguồn (${names.join(" hoặc ")}).</div>` : "";
+    return two + ms.map((m) => h`<div class="tmctl">${raw(names.length > 1 ? h`<div class="ctlsub">${m.brand} ${m.model}</div>` : "")}${raw(gsCtlModelHtml(r, x, c, m))}</div>`).join("");
+  }).join("");
 }
 function gsPartsHtml(r, x) {
   if (!(x.st === "ok" || x.st === "none")) return "";
-  const TM = window.GenbidToMay, parts = gsPartsOf(r, x.doc);
+  const TM = window.GenbidToMay, parts = gsPartsOf(r);
   const noEng = r.noEngine ? h`<h4>Thông số động cơ</h4><div class="note">Các dòng bảng của cấu hình này không có mã động cơ đọc được: không có thông số động cơ để hiện.</div>` : "";
   return noEng + parts.map((p) => {
     const y = gsPartStdOf(p.part, p.key, r.id);
@@ -4826,7 +4866,7 @@ function gsPartsHtml(r, x) {
     if (y.st === "error") return head + h`<div class="note">${y.why === "timeout" ? `Tải bản chuẩn quá ${Math.round((Number(window.GENBID_SPECSTD_TIMEOUT_MS) || 30000) / 1000)} giây chưa xong.` : `Không tải được bản chuẩn từ máy chủ${y.status ? ` (máy chủ trả ${y.status})` : ""}.`} Tải lại trang để thử lại.</div>`;
     const c = gsPartCheck(x, y.doc);
     return head + (c.ok ? TM.partHtml(p.part, y.doc, { country: (k) => SUP_COUNTRY[k] || k }) : h`<div class="note">${c.why} Thông số chuẩn của ${TM.PART_VI[p.part]} chưa hiện được; tải lại trang để kiểm lại.</div>`);
-  }).join("");
+  }).join("") + gsCtlHtml(r, x);
 }
 function gsDetailHtml(r) {
   const TM = window.GenbidToMay, x = gsStdOf(r);
