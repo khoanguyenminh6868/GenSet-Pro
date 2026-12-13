@@ -1,0 +1,125 @@
+loai	ncc	n	kind	genset	model	freqTruoc	freqSau	congSuatTruoc	congSuatSau	dong
+THEM	kigerpower	101	engine	KG5000DBE	KG186FA		50		{"rated":{"kVA":5}}	| Rated Power (kVA) | 5
+THEM	kigerpower	102	engine	KG5000DCE	KG186FA		50		{"rated":{"kVA":5}}	| Rated Power (kVA) | 5
+THEM	kigerpower	103	engine	KG6000DBE	KG192F		50		{"rated":{"kVA":6}}	| Rated Power (kVA) | 6
+THEM	kigerpower	104	engine	KG8000DWE	KG1100F		50		{"rated":{"kVA":8}}	| Rated Power (kVA) | 8
+THEM	kigerpower	105	engine	KG9000DWE	KG1100F		50		{"rated":{"kVA":9}}	| Rated Power (kVA) | 9
+THEM	kigerpower	106	engine	KG5000SE3	KG186FA		50		{"rated":{"kVA":5}}	| Rated Power (kVA) | 5
+THEM	kigerpower	107	engine	KG5000DE	KG186FA		50		{"rated":{"kVA":5}}	| Rated Power (kVA) | 5
+THEM	kigerpower	108	engine	KG5000LE	KG186F		50		{"rated":{"kVA":5}}	| Rated Power (kVA) | 5
+THEM	kigerpower	109	engine	KG8000DE	KG1100F		50		{"rated":{"kVA":8}}	| Rated Power (kVA) | 8
+THEM	kigerpower	110	engine	KG9500SiE	KG1105F				{"rated":{"kW":9}}	| Rated Power | 9.0kW
+THEM	kigerpower	111	engine	KG8800LiE	KG195F				{"rated":{"kW":8.8}}	| Rated Power | 8.8kW
+THEM	kigerpower	112	engine	KG8500SiE	KG1100F				{"rated":{"kW":8}}	| Rated Power | 8.0kW
+THEM	kigerpower	113	engine	KG7500SiE	KG195F				{"rated":{"kW":7}}	| Rated Power | 7.0kW
+THEM	kigerpower	114	engine	KG6500LiE	KG188F				{"rated":{"kW":6.8}}	| Rated Power | 6.8kW
+THEM	kigerpower	115	engine	KG7000LAiE	KG195F				{"rated":{"kW":7}}	| Rated Power | 7.0kW
+THEM	kigerpower	116	engine	KG6500SiE	KG188F				{"rated":{"kW":5.5}}	| Rated Power | 5.5kW
+THEM	kigerpower	117	engine	KG6000LAiE	KG188F				{"rated":{"kW":5.5}}	| Rated Power | 5.5kW
+THEM	kigerpower	118	engine	KG3800LiE	KG178F				{"rated":{"kW":3.8}}	| Rated Power | 3.8kW
+THEM	kigerpower	119	engine	KG3600SiE	KG178F				{"rated":{"kW":3}}	| Rated Power | 3.0kW
+THEM	kigerpower	120	engine	KG3600LAiE	KG178F				{"rated":{"kW":3}}	| Rated Power | 3.0kW
+THEM	traknus	101	engine	PL10P-SS	403A-11G		50		null	| SMALL | PL10P-SS | 403A-11G | TAL-A40-C | * | * | 9 | 7.2 | 10 | 8
+THEM	traknus	101	alternator	PL10P-SS	TAL-A40-C		50		null	| SMALL | PL10P-SS | 403A-11G | TAL-A40-C | * | * | 9 | 7.2 | 10 | 8
+THEM	traknus	101	engine	PL15P-SS	403D-15G		50		null	| SMALL | PL15P-SS | 403D-15G | TAL-A40-D | * | * | 13.1 | 10.4 | 14.5 | 11.6
+THEM	traknus	101	alternator	PL15P-SS	TAL-A40-D		50		null	| SMALL | PL15P-SS | 403D-15G | TAL-A40-D | * | * | 13.1 | 10.4 | 14.5 | 11.6
+THEM	traknus	101	engine	PL20P-SS	404A-22G		50		null	| SMALL | PL20P-SS | 404A-22G | TAL-A40-F | * | * | 20.3 | 16.2 | 22.1 | 17.7
+THEM	traknus	101	alternator	PL20P-SS	TAL-A40-F		50		null	| SMALL | PL20P-SS | 404A-22G | TAL-A40-F | * | * | 20.3 | 16.2 | 22.1 | 17.7
+THEM	traknus	102	engine	PL30P-SS	1103A-33G		50		null	| SMALL | PL30P-SS | 1103A-33G | TAL-A42-E | * | * | 30 | 24 | 33 | 26.4 | 100
+THEM	traknus	102	alternator	PL30P-SS	TAL-A42-E		50		null	| SMALL | PL30P-SS | 1103A-33G | TAL-A42-E | * | * | 30 | 24 | 33 | 26.4 | 100
+THEM	traknus	102	engine	PL45P-SS	1103A-33TG1		50		null	| SMALL | PL45P-SS | 1103A-33TG1 | TAL-A42-G | * | * | 45 | 36 | 49.6 | 39.7 | 1
+THEM	traknus	102	alternator	PL45P-SS	TAL-A42-G		50		null	| SMALL | PL45P-SS | 1103A-33TG1 | TAL-A42-G | * | * | 45 | 36 | 49.6 | 39.7 | 1
+THEM	traknus	102	engine	PL60P-SS	1103A-33TG2		50		null	| SMALL | PL60P-SS | 1103A-33TG2 | TAL-A42-H | * | * | 60 | 48 | 66 | 52.8 | 100
+THEM	traknus	102	alternator	PL60P-SS	TAL-A42-H		50		null	| SMALL | PL60P-SS | 1103A-33TG2 | TAL-A42-H | * | * | 60 | 48 | 66 | 52.8 | 100
+THEM	traknus	103	engine	PL65P-SS	1104A-44TG1		50		null	| SMALL | PL65P-SS | 1104A-44TG1 | TAL-A44-C | * | * | 65 | 52 | 71.5 | 57.2
+THEM	traknus	103	alternator	PL65P-SS	TAL-A44-C		50		null	| SMALL | PL65P-SS | 1104A-44TG1 | TAL-A44-C | * | * | 65 | 52 | 71.5 | 57.2
+THEM	traknus	103	engine	PL80P-SS	1104A-44TG2		50		null	| SMALL | PL80P-SS | 1104A-44TG2 | TAL-A44-C | * | * | 80 | 64 | 88 | 70.4
+THEM	traknus	103	alternator	PL80P-SS	TAL-A44-C		50		null	| SMALL | PL80P-SS | 1104A-44TG2 | TAL-A44-C | * | * | 80 | 64 | 88 | 70.4
+THEM	traknus	103	engine	PL100P-SS	1104C-44TAG2		50		null	| SMALL | PL100P-SS | 1104C-44TAG2 | TAL-A44-D | * | * | 101.4 | 81.4 | 111.9 | 
+THEM	traknus	103	alternator	PL100P-SS	TAL-A44-D		50		null	| SMALL | PL100P-SS | 1104C-44TAG2 | TAL-A44-D | * | * | 101.4 | 81.4 | 111.9 | 
+THEM	traknus	104	engine	PL135P-SS	1106A-70TG1		50		null	| SMALL | PL135P-SS | 1106A-70TG1 | TAL-A44-H | * | * | 135 | 108 | 150 | 120
+THEM	traknus	104	alternator	PL135P-SS	TAL-A44-H		50		null	| SMALL | PL135P-SS | 1106A-70TG1 | TAL-A44-H | * | * | 135 | 108 | 150 | 120
+THEM	traknus	104	engine	PL150P-SS	1106A-70TAG2		50		null	| SMALL | PL150P-SS | 1106A-70TAG2 | TAL-A44-K | * | * | 150 | 120 | 165 | 132
+THEM	traknus	104	alternator	PL150P-SS	TAL-A44-K		50		null	| SMALL | PL150P-SS | 1106A-70TAG2 | TAL-A44-K | * | * | 150 | 120 | 165 | 132
+THEM	traknus	104	engine	PL180P-SS	1106A-70TAG3		50		null	| SMALL | PL180P-SS | 1106A-70TAG3 | TAL-A44-L | * | * | 180 | 144 | 200 | 160
+THEM	traknus	104	alternator	PL180P-SS	TAL-A44-L		50		null	| SMALL | PL180P-SS | 1106A-70TAG3 | TAL-A44-L | * | * | 180 | 144 | 200 | 160
+THEM	traknus	104	engine	PL200P-SS	1106A-70TAG4		50		null	| SMALL | PL200P-SS | 1106A-70TAG4 | TAL-A46-C | * | * | 200 | 160 | 220 | 176
+THEM	traknus	104	alternator	PL200P-SS	TAL-A46-C		50		null	| SMALL | PL200P-SS | 1106A-70TAG4 | TAL-A46-C | * | * | 200 | 160 | 220 | 176
+THEM	traknus	105	engine	PL250P-SS	1206A-E70TTAG3		50		null	| MEDIUM | PL250P-SS | 1206A-E70TTAG3 | TAL-A46-E | * | * | 250 | 200 | 275 | 22
+THEM	traknus	105	alternator	PL250P-SS	TAL-A46-E		50		null	| MEDIUM | PL250P-SS | 1206A-E70TTAG3 | TAL-A46-E | * | * | 250 | 200 | 275 | 22
+THEM	traknus	105	engine	PL300P-SS	1706A-E93TAG1		50		null	| MEDIUM | PL300P-SS | 1706A-E93TAG1 | TAL-A46-G | * | * | 307 | 246 | 339 | 220
+THEM	traknus	105	alternator	PL300P-SS	TAL-A46-G		50		null	| MEDIUM | PL300P-SS | 1706A-E93TAG1 | TAL-A46-G | * | * | 307 | 246 | 339 | 220
+THEM	traknus	105	engine	PL350P-SS	1706A-E93TAG2		50		null	| MEDIUM | PL350P-SS | 1706A-E93TAG2 | TAL-A46-H | * | * | 348 | 278 | 384 | 307
+THEM	traknus	105	alternator	PL350P-SS	TAL-A46-H		50		null	| MEDIUM | PL350P-SS | 1706A-E93TAG2 | TAL-A46-H | * | * | 348 | 278 | 384 | 307
+THEM	traknus	106	engine	PL350P-SS	2206C-E13TAG2		50		null	| MEDIUM | PL350P-SS | 2206C-E13TAG2 | TAL-A46-H | * | * | 348 | 278 | 384 | 307
+THEM	traknus	106	alternator	PL350P-SS	TAL-A46-H		50		null	| MEDIUM | PL350P-SS | 2206C-E13TAG2 | TAL-A46-H | * | * | 348 | 278 | 384 | 307
+THEM	traknus	106	engine	PL400P-SS	2206C-E13TAG3		50		null	| MEDIUM | PL400P-SS | 2206C-E13TAG3 | TAL-A47-B | * | * | 400 | 320 | 450 | 360
+THEM	traknus	106	alternator	PL400P-SS	TAL-A47-B		50		null	| MEDIUM | PL400P-SS | 2206C-E13TAG3 | TAL-A47-B | * | * | 400 | 320 | 450 | 360
+THEM	traknus	106	engine	PL500P-SS	2506A-E15TAG2		50		null	| MEDIUM | PL500P-SS | 2506A-E15TAG2 | TAL-A47-D | * | * | 500 | 400 | 550 | 440
+THEM	traknus	106	alternator	PL500P-SS	TAL-A47-D		50		null	| MEDIUM | PL500P-SS | 2506A-E15TAG2 | TAL-A47-D | * | * | 500 | 400 | 550 | 440
+THEM	traknus	106	engine	PL600P-SS	2806A-E18TAG1A		50		null	| MEDIUM | PL600P-SS | 2806A-E18TAG1A | TAL-A47-F | * | * | 600 | 480 | 660 | 52
+THEM	traknus	106	alternator	PL600P-SS	TAL-A47-F		50		null	| MEDIUM | PL600P-SS | 2806A-E18TAG1A | TAL-A47-F | * | * | 600 | 480 | 660 | 52
+THEM	traknus	106	engine	PL650P-SS	2806A-E18TAG2		50		null	| MEDIUM | PL650P-SS | 2806A-E18TAG2 | TAL-A49-B | * | * | 650 | 520 | 700 | 560
+THEM	traknus	106	alternator	PL650P-SS	TAL-A49-B		50		null	| MEDIUM | PL650P-SS | 2806A-E18TAG2 | TAL-A49-B | * | * | 650 | 520 | 700 | 560
+THEM	traknus	107	engine	PL750P-SS	4006-23TAG2A		50		null	| BIG | PL750P-SS | 4006-23TAG2A | TAL-A49-C | 600 | 480 | 750 | 600 | 825 | 660
+THEM	traknus	107	alternator	PL750P-SS	TAL-A49-C		50		null	| BIG | PL750P-SS | 4006-23TAG2A | TAL-A49-C | 600 | 480 | 750 | 600 | 825 | 660
+THEM	traknus	107	engine	PL770P-SS	2806A-E18TTAG5		50		null	| BIG | PL770P-SS | 2806A-E18TTAG5 | TAL-A49-C | 620 | 496 | 771 | 617 | 852 | 6
+THEM	traknus	107	alternator	PL770P-SS	TAL-A49-C		50		null	| BIG | PL770P-SS | 2806A-E18TTAG5 | TAL-A49-C | 620 | 496 | 771 | 617 | 852 | 6
+THEM	traknus	107	engine	PL800P-SS	4006-23TAG3A		50		null	| BIG | PL800P-SS | 4006-23TAG3A | TAL-A49-C | 640 | 512 | 800 | 640 | 900 | 720
+THEM	traknus	107	alternator	PL800P-SS	TAL-A49-C		50		null	| BIG | PL800P-SS | 4006-23TAG3A | TAL-A49-C | 640 | 512 | 800 | 640 | 900 | 720
+THEM	traknus	108	engine	PL10P PL10S/B	403D-11G		50		null	| PL10P PL10S/B | 403D-11G | DSE4520 | PI044E | * | * | 9 | 7,2 | 10 | 8
+THEM	traknus	108	alternator	PL10P PL10S/B	PI044E		50		null	| PL10P PL10S/B | 403D-11G | DSE4520 | PI044E | * | * | 9 | 7,2 | 10 | 8
+THEM	traknus	109	engine	PL15P PL15S/B	403D-15G		50		null	| PL15P PL15S/B | 403D-15G | DSE4520 | PI044G | * | * | 13,1 | 10,4 | 14,5 | 11,
+THEM	traknus	109	alternator	PL15P PL15S/B	PI044G		50		null	| PL15P PL15S/B | 403D-15G | DSE4520 | PI044G | * | * | 13,1 | 10,4 | 14,5 | 11,
+THEM	traknus	110	engine	PL20P	404A-22G		50		null	| PL20P | 404A-22G | DSE4520 | PI144D | * | * | 20,3 | 16,2 | 22,1 | 17,7
+THEM	traknus	110	alternator	PL20P	PI144D		50		null	| PL20P | 404A-22G | DSE4520 | PI144D | * | * | 20,3 | 16,2 | 22,1 | 17,7
+THEM	traknus	111	engine	PL30P PL30S/B	1103A-33G		50		null	| PL30P PL30S/B | 1103A-33G | DSE6020 | PI144G | * | * | 30 | 24 | 33 | 26,4
+THEM	traknus	111	alternator	PL30P PL30S/B	PI144G		50		null	| PL30P PL30S/B | 1103A-33G | DSE6020 | PI144G | * | * | 30 | 24 | 33 | 26,4
+THEM	traknus	112	engine	PL45P	1103A-33TG1		50		null	| PL45P | 1103A-33TG1 | DSE6020 | UCI224D | * | * | 45 | 36 | 49,6 | 39,7
+THEM	traknus	112	alternator	PL45P	UCI224D		50		null	| PL45P | 1103A-33TG1 | DSE6020 | UCI224D | * | * | 45 | 36 | 49,6 | 39,7
+THEM	traknus	113	engine	PL60P PL60S/B	1103A-33TG2		50		null	| PL60P PL60S/B | 1103A-33TG2 | DSE6020 | UCI224E | * | * | 60 | 48 | 66 | 52,8
+THEM	traknus	113	alternator	PL60P PL60S/B	UCI224E		50		null	| PL60P PL60S/B | 1103A-33TG2 | DSE6020 | UCI224E | * | * | 60 | 48 | 66 | 52,8
+THEM	traknus	114	engine	PL65P PL65S/B	1104A-44TG1		50		null	| PL65P PL65S/B | 1104A-44TG1 | DSE6020 | UCI224F | * | * | 65 | 52 | 71,5 | 57,
+THEM	traknus	114	alternator	PL65P PL65S/B	UCI224F		50		null	| PL65P PL65S/B | 1104A-44TG1 | DSE6020 | UCI224F | * | * | 65 | 52 | 71,5 | 57,
+THEM	traknus	115	engine	PL80P PL80S/B	1104A-44TG2		50		null	| PL80P PL80S/B | 1104A-44TG2 | DSE6020 | UCI224G | * | * | 80 | 64 | 88 | 70,4
+THEM	traknus	115	alternator	PL80P PL80S/B	UCI224G		50		null	| PL80P PL80S/B | 1104A-44TG2 | DSE6020 | UCI224G | * | * | 80 | 64 | 88 | 70,4
+THEM	traknus	116	engine	PL100P PL100S/B	1104C-44TAG2		50		null	| PL100P PL100S/B | 1104C-44TAG2 | DSE6020 | UCI274C | * | * | 101,4 | 81,4 | 11
+THEM	traknus	116	alternator	PL100P PL100S/B	UCI274C		50		null	| PL100P PL100S/B | 1104C-44TAG2 | DSE6020 | UCI274C | * | * | 101,4 | 81,4 | 11
+THEM	traknus	117	engine	PL135P PL135S/B	1106A-70TG1		50		null	| PL135P PL135S/B | 1106A-70TG1 | DSE6020 | UCI274E | * | * | 135 | 108 | 150 | 
+THEM	traknus	117	alternator	PL135P PL135S/B	UCI274E		50		null	| PL135P PL135S/B | 1106A-70TG1 | DSE6020 | UCI274E | * | * | 135 | 108 | 150 | 
+THEM	traknus	118	engine	PL150P PL150S/B	1106A-70TAG2		50		null	| PL150P PL150S/B | 1106A-70TAG2 | DSE6020 | UCI274F | * | * | 150 | 120 | 165 |
+THEM	traknus	118	alternator	PL150P PL150S/B	UCI274F		50		null	| PL150P PL150S/B | 1106A-70TAG2 | DSE6020 | UCI274F | * | * | 150 | 120 | 165 |
+THEM	traknus	119	engine	PL200P PL200S/B	1106A-70TAG4		50		null	| PL200P PL200S/B | 1106A-70TAG4 | DSE7320 | UCI274H | * | * | 200 | 160 | 220 |
+THEM	traknus	119	alternator	PL200P PL200S/B	UCI274H		50		null	| PL200P PL200S/B | 1106A-70TAG4 | DSE7320 | UCI274H | * | * | 200 | 160 | 220 |
+THEM	traknus	120	engine	PL250P PL250S/B	1206A-E70TTAG3		50		null	| PL250P PL250S/B | 1206A-E70TTAG3 | DSE7320 | HCI434C | * | * | 250 | 200 | 275
+THEM	traknus	120	alternator	PL250P PL250S/B	HCI434C		50		null	| PL250P PL250S/B | 1206A-E70TTAG3 | DSE7320 | HCI434C | * | * | 250 | 200 | 275
+THEM	traknus	121	engine	PL300P PL300S/B	1706A-E93TAG1		50		null	| PL300P PL300S/B | 1706A-E93TAG1 | DSE7320 | HCI434D | * | * | 307 | 246 | 339 
+THEM	traknus	121	alternator	PL300P PL300S/B	HCI434D		50		null	| PL300P PL300S/B | 1706A-E93TAG1 | DSE7320 | HCI434D | * | * | 307 | 246 | 339 
+THEM	traknus	122	engine	PL350P PL350S/B	1706A-E93TAG2		50		null	| PL350P PL350S/B | 1706A-E93TAG2 | DSE7320 | HCI434E | * | * | 348 | 278 | 384 
+THEM	traknus	122	alternator	PL350P PL350S/B	HCI434E		50		null	| PL350P PL350S/B | 1706A-E93TAG2 | DSE7320 | HCI434E | * | * | 348 | 278 | 384 
+THEM	traknus	122	engine	PL350P PL350S/B	2206C-E13TAG2		50		null	| PL350P PL350S/B | 2206C-E13TAG2 | DSE7320 | HCI434E | * | * | 350 | 280 | 400 
+THEM	traknus	122	alternator	PL350P PL350S/B	HCI434E		50		null	| PL350P PL350S/B | 2206C-E13TAG2 | DSE7320 | HCI434E | * | * | 350 | 280 | 400 
+THEM	traknus	123	engine	PL400P PL400S/B	2206C-E13TAG3		50		null	| PL400P PL400S/B | 2206C-E13TAG3 | DSE7320 | HCI434F | * | * | 400 | 320 | 450 
+THEM	traknus	123	alternator	PL400P PL400S/B	HCI434F		50		null	| PL400P PL400S/B | 2206C-E13TAG3 | DSE7320 | HCI434F | * | * | 400 | 320 | 450 
+THEM	traknus	124	engine	PL500P PL500S/B	2506A-E15TAG2		50		null	| PL500P PL500S/B | 2506A-E15TAG2 | DSE7320 | HCI534D | * | * | 500 | 400 | 550 
+THEM	traknus	124	alternator	PL500P PL500S/B	HCI534D		50		null	| PL500P PL500S/B | 2506A-E15TAG2 | DSE7320 | HCI534D | * | * | 500 | 400 | 550 
+THEM	traknus	125	engine	PL650P PL650S/B	2806A-E18TAG2		50		null	| PL650P PL650S/B | 2806A-E18TAG2 | DSE7320 | HCI534F | * | * | 650 | 520 | 700 
+THEM	traknus	125	alternator	PL650P PL650S/B	HCI534F		50		null	| PL650P PL650S/B | 2806A-E18TAG2 | DSE7320 | HCI534F | * | * | 650 | 520 | 700 
+THEM	traknus	126	engine	PL800P PL800S/B	4006-23TAG3A		50		null	| PL800P PL800S/B | 4006-23TAG3A | DSE7320 | HCI634G | 640 | 512 | 800 | 640 | 9
+THEM	traknus	126	alternator	PL800P PL800S/B	HCI634G		50		null	| PL800P PL800S/B | 4006-23TAG3A | DSE7320 | HCI634G | 640 | 512 | 800 | 640 | 9
+THEM	traknus	127	engine	PL1000P PL1000S/B	4008TAG2		50		null	| PL1000P PL1000S/B | 4008TAG2 | DSE7320 | HCI634J | 800 | 640 | 1010 | 808 | 11
+THEM	traknus	127	alternator	PL1000P PL1000S/B	HCI634J		50		null	| PL1000P PL1000S/B | 4008TAG2 | DSE7320 | HCI634J | 800 | 640 | 1010 | 808 | 11
+THEM	traknus	128	engine	PL1125P PL1125S/B	4008-30TAG3		50		null	| PL1125P PL1125S/B | 4008-30TAG3 | DSE7320 | PI734A | 950 | 760 | 1125 | 900 | 
+THEM	traknus	128	alternator	PL1125P PL1125S/B	PI734A		50		null	| PL1125P PL1125S/B | 4008-30TAG3 | DSE7320 | PI734A | 950 | 760 | 1125 | 900 | 
+THEM	traknus	129	engine	PL1250P PL1250S/B	4012-46TWG2A		50		null	| PL1250P PL1250S/B | 4012-46TWG2A | DSE7320 | PI734B | 989 | 791 | 1250 | 1000 
+THEM	traknus	129	alternator	PL1250P PL1250S/B	PI734B		50		null	| PL1250P PL1250S/B | 4012-46TWG2A | DSE7320 | PI734B | 989 | 791 | 1250 | 1000 
+THEM	traknus	130	engine	PL1500P PL1500S/B	4012-46TAG2A		50		null	| PL1500P PL1500S/B | 4012-46TAG2A | DSE7320 | PI734C | 1194 | 955 | 1505 | 1204
+THEM	traknus	130	alternator	PL1500P PL1500S/B	PI734C		50		null	| PL1500P PL1500S/B | 4012-46TAG2A | DSE7320 | PI734C | 1194 | 955 | 1505 | 1204
+THEM	traknus	131	engine	PL1700P PL1700S/B	4012-46TAG3A		50		null	| PL1700P PL1700S/B | 4012-46TAG3A | DSE7320 | PI734E | 1425 | 1140 | 1710 | 136
+THEM	traknus	131	alternator	PL1700P PL1700S/B	PI734E		50		null	| PL1700P PL1700S/B | 4012-46TAG3A | DSE7320 | PI734E | 1425 | 1140 | 1710 | 136
+THEM	traknus	132	engine	PL2000P PL2000S/B	4016-61TRG2		50		null	| PL2000P PL2000S/B | 4016-61TRG2 | DSE7320 | PI734F | 1600 | 1280 | 2000 | 1600
+THEM	traknus	132	alternator	PL2000P PL2000S/B	PI734F		50		null	| PL2000P PL2000S/B | 4016-61TRG2 | DSE7320 | PI734F | 1600 | 1280 | 2000 | 1600
+THEM	traknus	133	engine	PL2250P PL2250S/B	4016-61TRG3		50		null	| PL2250P PL2250S/B | 4016-61TRG3 | DSE7320 | PI734H | 1800 | 1440 | 2250 | 1818
+THEM	traknus	133	alternator	PL2250P PL2250S/B	PI734H		50		null	| PL2250P PL2250S/B | 4016-61TRG3 | DSE7320 | PI734H | 1800 | 1440 | 2250 | 1818
+THEM	traknus	134	engine	PL2500P PL2500S/B	4016-61TRG3X		50		null	| PL2500P PL2500S/B | 4016-61TRG3X | DSE7320 | P80-LVS1804S | 1800 | 1440 | 2250
+THEM	traknus	134	alternator	PL2500P PL2500S/B	P80-LVS1804S		50		null	| PL2500P PL2500S/B | 4016-61TRG3X | DSE7320 | P80-LVS1804S | 1800 | 1440 | 2250

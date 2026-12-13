@@ -1,0 +1,47 @@
+luot	loai	ncc	phanLoai	hangTruoc	hangSau	diemTruoc	diemSau	khoa
+IB2200026268#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		5		15	kigerpower|KG178F|||RATEDPOWER|30KW
+IB2200035219#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		9		15	kigerpower|KG192F|||RATEDPOWER(KVA)|6
+IB2200035219#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		14		-18	kigerpower|KG1100F|||RATEDPOWER(KVA)|8
+IB2200062524#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		22		-8	kigerpower|KG1100F|||RATEDPOWER(KVA)|8
+IB2200066148#1	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		25		15	kigerpower|KG186F|||RATEDPOWER(KVA)|5
+IB2200066148#1	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		26		15	kigerpower|KG186FA|||RATEDPOWER(KVA)|5
+IB2200066148#1	RA	cameo-power	RA: NCC khác, điểm giữ, bị đẩy xuống hạng >30	29	54(all)	-12	-12	cameo-power|CP192FE|||VOLTAGE(V)|230/400|230/400|230/400|RATEDFREQUENCY(HZ)|50|50|50|RATEDPOWER(KVA)|5|65|7|MAXIMUMPOWER
+IB2200066148#1	RA	keypower	RA: NCC khác, điểm giữ, bị đẩy xuống hạng >30	30	56(all)	-21	-21	keypower|L3E||FUELCONSL/H(100%):FREQUENCY:50HZMODEL:KPMB7PPRIMEPOWER(KW/KVA):54/68STANDBYPOWER(KW/KVA):6/75FUELCONS100%(
+IB2300106309#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		5		15	kigerpower|KG178F|||RATEDPOWER|30KW
+IB2300154003#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		7		6	kigerpower|KG178F|||RATEDPOWER|38KW
+IB2300189341#2	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		6		4	kigerpower|KG178F|||RATEDPOWER|30KW
+IB2300202439#2	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		6		-21	kigerpower|KG178F|||RATEDPOWER|30KW
+IB2300202439#3	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		5		15	kigerpower|KG178F|||RATEDPOWER|30KW
+IB2300260682#1	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		23		9	kigerpower|KG178F|||RATEDPOWER|38KW
+IB2300320565#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		6		8	kigerpower|KG178F|||RATEDPOWER|30KW
+IB2300320688#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		28		6	kigerpower|KG192F|||RATEDPOWER(KVA)|6
+IB2300320688#0	RA	cameo-power	RA: NCC khác, điểm giữ, bị đẩy xuống hạng >30	30	63(all)	-17	-17	cameo-power|CP195FE|||VOLTAGE(V)|230/400|230/400|230/400|RATEDFREQUENCY(HZ)|50|50|50|RATEDPOWER(KVA)|5|65|7|MAXIMUMPOWER
+IB2300329776#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		22		9	kigerpower|KG1100F|||RATEDPOWER(KVA)|9
+IB2300329776#0	RA	kangwo-guangdong	RA: NCC khác, điểm giữ, bị đẩy xuống hạng >30	30	34(all)	-9	-9	kangwo-guangdong|R2V840|||GKW9GF|9|1125|162|双缸|R2V840|86*70|870*630*700|195
+IB2300371415#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		30		5	kigerpower|KG188F|||RATEDPOWER|55KW
+IB2300371415#0	RA	cameo-power	RA: NCC khác, điểm giữ, bị đẩy xuống hạng >30	30	93(all)	-5	-5	cameo-power|CP192FE|||MODEL|CF5500S|CF6500S|CF7500S|CF8500S|ENGINE|CP188FE|CP192FE|CP195FE|CP1103FE|STARTINGSYSTEM|ELECT
+IB2300386535#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		29		15	kigerpower|KG192F|||RATEDPOWER(KVA)|6
+IB2300386535#0	RA	lees-power	RA: NCC khác, điểm giữ, bị đẩy xuống hạng >30	30	65(all)	-2	-2	lees-power|YD380DJP191|||LSY8S|8|7|8|7|YD380DJP191|PDF
+IB2400099464#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		17		-8	kigerpower|KG1100F|||RATEDPOWER(KVA)|8
+IB2400099464#0	RA	rise-power	RA: NCC khác, điểm giữ, bị đẩy xuống hạng >30	30	66(all)	198	198	rise-power|CATC1.1|LC1114B||DE95E3|85|68|95|76|CATC1.1|LC1114B|3|11|<29|49|52|1400*620*996|301
+IB2400159665#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		16		9	kigerpower|KG1100F|||RATEDPOWER(KVA)|9
+IB2400183966#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		30		-3	kigerpower|KG192F|||RATEDPOWER(KVA)|6
+IB2400183966#0	RA	cameo-power	RA: NCC khác, điểm giữ, bị đẩy xuống hạng >30	30	58(all)	-10	-10	cameo-power|CP192FE|||VOLTAGE(V)|230/400|230/400|230/400|RATEDFREQUENCY(HZ)|50|50|50|RATEDPOWER(KVA)|5|65|7|MAXIMUMPOWER
+IB2400349459#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		6		4	kigerpower|KG178F|||RATEDPOWER|30KW
+IB2400355977#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		16		1	kigerpower|KG1100F|||RATEDPOWER(KVA)|8
+IB2400355977#0	RA	jet-power	RA: NCC khác, điểm giữ, bị đẩy xuống hạng >30	30	72(all)	200	200	jet-power|D1105E2BGCHN1|JET164A/68KW||K9|9|75|85|68|D1105E2BGCHN1/84KW|3|NATURALLYASPIRATED|1123|78X784|JET164A/68KW|120
+IB2400384429#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		14		6	kigerpower|KG192F|||RATEDPOWER(KVA)|6
+IB2400426562#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		17		-8	kigerpower|KG1100F|||RATEDPOWER(KVA)|8
+IB2400426562#0	RA	rise-power	RA: NCC khác, điểm giữ, bị đẩy xuống hạng >30	30	66(all)	198	198	rise-power|CATC1.1|LC1114B||DE95E3|85|68|95|76|CATC1.1|LC1114B|3|11|<29|49|52|1400*620*996|301
+IB2400487645#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		28		15	kigerpower|KG1100F|||RATEDPOWER(KVA)|8
+IB2400487645#0	RA	xinzhengfa	RA: NCC khác, điểm giữ, bị đẩy xuống hạng >30	30	44(all)	6	6	xinzhengfa|S195M|||ZF8GF|8|10|S195M|STC8|1200×650×900|350
+IB2400514548#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		29		15	kigerpower|KG192F|||RATEDPOWER(KVA)|6
+IB2400514548#0	RA	lees-power	RA: NCC khác, điểm giữ, bị đẩy xuống hạng >30	30	93(all)	-2	-2	lees-power|YD380DJP191|||LSY8S|8|7|8|7|YD380DJP191|PDF
+IB2500067556#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		29		15	kigerpower|KG192F|||RATEDPOWER(KVA)|6
+IB2500067556#0	RA	lees-power	RA: NCC khác, điểm giữ, bị đẩy xuống hạng >30	30	93(all)	-2	-2	lees-power|YD380DJP191|||LSY8S|8|7|8|7|YD380DJP191|PDF
+IB2500140108#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		7		6	kigerpower|KG178F|||RATEDPOWER|38KW
+IB2500144659#0	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		27		-8	kigerpower|KG1100F|||RATEDPOWER(KVA)|8
+IB2500144659#0	RA	previa-ningde	RA: NCC khác, điểm giữ, bị đẩy xuống hạng >30	25	32(all)	22	22	previa-ningde|SP103NH|||PR7DS/I|10|8|9|7|SP103NH|OP1500*750*1050|AT1808*850*1130
+IB2500315839#1	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		5		15	kigerpower|KG178F|||RATEDPOWER|30KW
+IB2500315839#2	VAO	kigerpower	VAO: bản ghi/dòng mới (không có trong danh sách gốc)		30		15	kigerpower|KG192F|||RATEDPOWER(KVA)|6
+IB2500315839#2	RA	cameo-power	RA: NCC khác, điểm giữ, bị đẩy xuống hạng >30	30	99(all)	9	9	cameo-power|CP192FE|||VOLTAGE(V)|230/400|230/400|230/400|RATEDFREQUENCY(HZ)|50|50|50|RATEDPOWER(KVA)|5|65|7|MAXIMUMPOWER
