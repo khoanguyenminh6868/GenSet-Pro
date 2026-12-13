@@ -10,7 +10,7 @@ import fs from "node:fs";
 import path from "node:path";
 import os from "node:os";
 import crypto from "node:crypto";
-import { readSheet, judge, webOf, TEMPLATES } from "./ocr-sheets.mjs";
+import { readSheet, judge, webOf, revoteSheet, TEMPLATES } from "./ocr-sheets.mjs";
 import { ungatedOf, writeJsonAtomic } from "./ocr-sheets-gate.mjs";
 
 const arg = (k, d) => { const i = process.argv.indexOf(`--${k}`); return i > 0 ? process.argv[i + 1] : d; };
@@ -41,6 +41,20 @@ if (process.argv.includes("--rejudge")) {
     if (!rec.sheet) continue;
     rec.judge = judge(rec.sheet, rec.web, NCC);
     writeJsonAtomic(path.join(out, f), rec);
+  }
+  process.exit(0);
+}
+// --revote (câu 5, điều phối 13/12/2026): bỏ phiếu lại từ `sheet.raw` các hàng `numVote` của khung (chỉ điền ô đang trống vì "không
+// đủ phiếu", `revoteSheet`), rồi tính lại judge. Không gọi web, không OCR lại. In mỗi ô thêm một dòng TSV: mã, trường, cột, giá trị.
+if (process.argv.includes("--revote")) {
+  for (const f of fs.readdirSync(out).filter((f) => /^p?\w+\.json$/.test(f) && !f.startsWith("_"))) {
+    const rec = JSON.parse(fs.readFileSync(path.join(out, f), "utf8"));
+    if (!rec.sheet) continue;
+    const added = revoteSheet(rec.sheet, NCC);
+    if (!added.length) continue;
+    rec.judge = judge(rec.sheet, rec.web, NCC);
+    writeJsonAtomic(path.join(out, f), rec);
+    for (const a of added) console.log(`${rec.id}\t${a.key}\tc${a.col}\t${a.value}`);
   }
   process.exit(0);
 }
