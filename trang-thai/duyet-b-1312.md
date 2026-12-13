@@ -1,8 +1,8 @@
 # duyet-b-1312 (việc dữ liệu NCC Khoa duyệt 13/12/2026)
-- 13/12/2026 14:00 UTC: ĐANG LÀM. Đo top 30 tuần tự (do-gop, bidhist 13/12 11:37Z, 1.129 lượt): PR 1 xong; PR 2 + #1628 đang chạy.
-- **SHA cuối: #1641 `a52b2903` · #1645 `2a3691a1` · #1628 `8291ce96`** (cả ba CI xanh trừ #1645 đầu mới đang chạy CI; không đẩy thêm vào #1628).
-- PR 1 #1641 `data/nhien-lieu-khi-xang`: Winco Honda / Vanguard xăng (15 tờ), liyu / stemac / sevenpower / haut khí, grupel xăng. Top 30: 1.128 / 1.129 lượt y hệt; 1 lượt mất dòng winco GX160 (nhiên liệu) — đúng mục đích.
-- PR 2 #1645 `data/hai-to-mot-ban`: (a) 13 tờ chữ giống hệt + P1250P5 (Khoa chốt, `SAME_TEXT_IGNORE`, bản không chân trang n1755) = 14 tờ; spec-diff main `28c4501e` ↔ `2a3691a1`: 0 đổi 0 mất 15 thêm. (b) fdk chờ #1619 (còn mở).
-- #1628 `pdf-dot-1a/westinpower-2`: regex hình học + `SHEET_BORE_ONLY` n1022 (`6ab44b1d`); T → L → Z (`51036cfe`, 85 bảng bỏ, 156 bản ghi mất đều của bảng bỏ; 4 nhóm TP550 / TP1100S / TP385S / TX1500S giữ đúng luật, Khoa chốt); test dropspec-2 (`8291ce96`).
-- Báo cáo: `nghiem-thu/duyet-b-1312.md` (+ .tsv): phần PR 1 xong; PR 2 / #1628 bổ sung khi đo xong.
-- Câu chờ Khoa: không còn (P1250P5 và 4 nhóm T → L → Z đã chốt 13/12).
+- 13/12/2026 14:55 UTC: BÀN GIAO (context phiên ≥ 45 %). Phiên này chỉ còn chờ 3 lượt đo top 30 của #1628 / P1250P5 rồi ghi vào `nghiem-thu/duyet-b-1312.md`, không làm việc mới.
+- **SHA cuối: #1641 `a52b2903` · #1645 `2a3691a1` · #1628 `8291ce96`** — cả ba CI xanh, không xung đột (14:15 UTC).
+- VIỆC CHO PHIÊN MỚI (điều phối 14:50): PR nháp `data/fdk-ghep-ten` từ origin/main KHI #1619 đã vào main (14:55 còn mở): (b) fdk ghép "FDK-CG250/H1" ↔ "CG250-H1" (bỏ "FDK-", "/" ↔ "-", cùng chữ + số VÀ cùng động cơ), tờ 2021 ↔ 2026 lấy bản 2026 (23 cặp; `pdf-dot-1a-tiep.md` câu 1, 2); + winco n1003 (Briggs & Stratton VANGUARD 3564) vào `WINCO_GASOLINE` (soat-1641.md câu a); Honda GC160 để trống.
+- Cách làm sẵn (dùng lại): chạy lại chọn tờ = `sheet-datasheets.mjs` trên chữ nhánh `pdf-dot-1/tai-1a` (thư mục chữ dựng theo `_index.tsv` cột 7), rồi CHỈ giữ tờ thuộc phạm vi (lượt chạy lại bằng mã hôm nay nhận thêm hàng chục / trăm tờ do luật đổi sau lần nạp); `git show` datasheets lớn > 1 MB cần `maxBuffer`; ghi `cn/` giữ thụt lề gốc của tệp; so `datasheets/*.json` theo URL trước ↔ sau. Bẫy ở `suppliers/CLAUDE.md` mục powerzoo (1) trên nhánh #1645.
+- Đo top 30: bidhist + script so (`top-cmp.mjs`, `top-explain.mjs` khoá NCC|động cơ|đầu phát; lý do loại = do-gop bản `soat-ly-do-gop.mjs` + `WANT_IDS`) — chép sang `suppliers/_*.mjs` tạm, không commit.
+- Báo cáo: `nghiem-thu/duyet-b-1312.md` (+ .tsv): PR 1 + PR 2 xong; #1628 / P1250P5 top 30 bổ sung khi đo xong.
+- Bị chặn: `send_message` về điều phối bị từ chối (phiên cloud → phiên trên máy Khoa); mọi báo cáo qua tệp này.
