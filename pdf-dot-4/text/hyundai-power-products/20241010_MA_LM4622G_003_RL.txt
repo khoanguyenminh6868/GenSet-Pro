@@ -1,0 +1,667 @@
+BENZIN-RASENMÄHER
+LM4622G
+ORIGINALBETRIEBSANLEITUNG
+Rev. 03
+2
+HINWEIS Die Abbildungen und Illustrationen in dieser Anleitung dienen nur zur Orientierung und
+können vom jeweiligen Modell abweichen. Erstellung von Kopien oder sonstige Vervielfältigung
+dieser Betriebsanleitung ist nur mit ausdrücklicher Zustimmung der HPP AG / HPP Pro GmbH erlaubt.
+Technische Änderungen vorbehalten.
+INHALT
+| • | TECHNISCHE DATEN
+| • | SICHERHEITSHINWEISE
+| • | GERÄTÜBERSICHT
+| • | BETRIEBSSTOFFE AUFFÜLLEN
+| • | PFLEGE UND WARTUNG
+| • | ERSATZTEILE & ZUBEHÖR
+| • | PROBLEMBEHEBUNG
+| • | KONFORMITÄT
+| • | GARANTIE
+| • | ENTSORGUNG
+| A1 | A2 | A3 | A5 | A6 | A7
+| A1 | A2 | A4 | A5 | A6 | A8
+| A9 | A10
+3
+TECHNISCHE DATEN
+| Model | LM4622G
+| Gerätetyp | Benzin-Rasenmäher
+| Motortyp | HYUNDAI HY170V
+| Motorleistung | 2.9 kW / 3.9 PS
+| Drehmoment | 8.2 Nm bei 2800 1/min
+| Hubraum | 170.1 cm3
+| Ölfüllmenge | 0.5 l (Rasenmäher Öl SAE 30)
+| Tankinhalt | 1.0 l (bleifreies Benzin 95-Oktan)
+| Schnittweite | 457 mm
+| Schnitthöhe | 25-75 mm, zentral verstellbar
+| Schnitthöhepositionen | 7
+| Volumen Grasfangkorb | 65 L
+| Raddurchmesser (vorne/hinten) | 178 / 229 mm
+| Schalldruckpegel LpA | 82.4 dB(A), K=3 dB
+| Schallleistungspegel LwA | 94.6 dB(A), K=1.82 dB
+| Garantierter Schallleistungspegel | LwA | 96 dB(A)
+| Vibration, m/s2 | 8.62 m/s2, k=1.5m/s2
+| Grösse (LxBxH), mm | 1410x525x1070
+| Gewicht | 26 kg
+| Weist auf eine Gefahr hin, die, wenn sie nicht | vermieden wird, zu schweren
+Verletzungen oder zum Tod führen kann.
+| Weist auf eine Gefahr hin, die, wenn sie nicht | vermieden wird, zu schweren
+Verletzungen führen kann.
+| Produkt ist mit den einschlägigen Normen der | Europäischen Gemeinschaft
+konform
+4
+SICHERHEITSHINWEISE
+ACHTUNG! Vor Verwendung dieses Gerätes lesen Sie bitte die Gebrauchsanleitung sorgfältig durch
+und machen Sie sich mit sämtlichen Bedienelementen und Funktionen vertraut. Missachten von
+Sicherheitsvorkehrungen und Hinweisen kann zu Unfällen mit schweren Verletzungen, z.B. durch
+Erstickung, Verbrennung und herum-fliegende Gegenstände, führen und/oder Beschädigung des
+Gerätes sowie der Gegenstände und Personen in der unmitelbaren Umgebung verursachen. Für
+solche Fälle übernimmt der Hersteller keine Verantwortung.
+Bewahren Sie diese Gebrauchsanleitung für eine spätere Verwendung sorgfältig auf. Falls Sie das Gerät
+an andere Personen weitergeben, geben Sie diese Gebrauchsanleitung bitte mit.
+Bildsymbole
+| A1: Allgemeiner Gefahrenhinweis. | Vor Verwendung dieses Gerätes
+| lesen Sie bitte | die
+| Gebrauchsanleitung sorgfältig durch | und machen Sie sich mit sämtlichen
+| Bedienelementen | und
+Funktionen vertraut.
+A2: Verletzungsgefahr durch heraus geschleuderte Gegenstände. Achten Sie auf die in der Nähe
+stehenden Personen. Halten Sie genügend Abstand.
+A3: Arbeiten Sie nicht an Flächen mit einer Neigung von mehr als 15°.
+A4: Vor jeglichen Arbeiten am Gerät entfernen Sie unbedingt den Stecker von der Zündkerze.
+A5: Halten Sie sich fern von rotierenden Teilen. Es besteht Verletzungsgefahr durch das scharfe
+Messer. Nicht unterhalb von Gerätegehäuse greifen und auf die Füsse achten.
+A6: Bei Wartungsarbeiten besteht Verletzungsgefahr durch scharfe Geräteteile, insbesondere beim
+Arbeiten am Schnittmesser.
+A7: Stellen Sie den Motor komplett ab, bevor Sie das Gerät verlassen.
+A8: Achten Sie darauf, dass sich beim Mähen keine Personen, insbesondere Kinder, in der Umgebung
+aufhalten.
+A9: Tragen Sie beim Mähen den Hörschutz und die Schutzbrille
+A10: Den Rasenmäher nicht ohne Grasfangkorb oder Auswurfklappe nutzen. Hände und Füsse von
+rotierenden Teilen fernhalten.
+Allgemeine Hinweise
+| • | Das Gerät ist ausschliesslich für den Privatgebrauch und zur Pflege von hauseigenen Gras- und
+Rasenflächen bestimmt, jedoch nicht für Mähen in öffentlichen Anlagen, Parks, Land- und
+Forstwirtschaft. Eine jährliche Nutzung soll 50 Stunden nicht übersteigen. Für gewerblich
+eingesetzte Geräte übernimmt der Hersteller keine Garantie.
+| • | Das Gerät darf nicht von Kindern unter 16 Jahren, Personen mit eigenschränkten physischen,
+sensorischen oder geistigen Fähigkeiten oder Personen, die mit dem Gerät nicht vertraut sind,
+genutzt werden.
+5
+| • | Das Gerät darf nicht von Personen verwendet werden, die müde sind und/oder unter Einfluss von
+Alkohol, Drogen und/oder Medikamenten stehen.
+| • | Es ist nicht gestattet, das Gerät zum Trimmen von Büschen, Hecken und Sträuchern, zum Schneiden
+und Zerkleinern von Randgewächsen oder Mähen von Rasen auf Dachpflanzungen oder in
+Balkonkästen zu verwenden. Weiterhin ist auch nicht gestattet, das Gerät zum Zerkleinern von
+Baum- und Heckenabschnitten, Absaugen von Gehwegen sowie zum Einebnen von
+Bodenunebenheiten zu verwenden.
+Sicherheit bei Arbeitsvorbereitung
+| • | Tragen Sie angemessene, geschlossene Kleidung, lange Hosen, Handschuhe und geschlossene,
+rutschfeste Schuhe. Niemals barfuss oder mit offenen Sandalen arbeiten.
+| • | Schmuck, weite Kleidung oder offene lange Haare können von beweglichen Teilen erfasst werden.
+| • | Tragen Sie immer Schutzbrille und Hörschutz.
+| • | Falls durch die Arbeit Staub erzeugt wird, tragen Sie eine Atemmaske.
+| • | Sorgen Sie bei der Arbeit für einen sicheren Stand und behalten Sie jederzeit das Gleichgewicht.
+| • | Seien Sie stets aufmerksam. Achtloses Handeln kann schnell zu schweren Verletzungen führen.
+| • | Sicherheitselemente und Bedienelemente müssen gut zugänglich bleiben.
+| • | Defekte Schutzvorrichtungen, Abdeckungen oder Geräteteile müssen vor dem Gebrauch durch
+einen Fachmann repariert oder ersetzt werden.
+| • | Überprüfen Sie, ob die beweglichen Teile und Schalter einwandfrei funktionieren. Sämtliche Teile
+müssen richtig montiert sein und alle Bedingungen erfüllen, um den einwandfreien Betrieb des
+Gerätes zu gewährleisten.
+| • | Benutzen Sie das Gerät nicht, wenn sich der Schalter nicht ein- und ausschalten lässt.
+| • | Vor der Verwendung vergewissern Sie sich, dass keine Werkzeuge oder andere Fremdteile sich am
+Gerät befinden.
+| • | Beseitigen Sie Fremdkörper wie Steine, Stöcke, Äste, Knochen und Drähte von der zu bearbeitenden
+Fläche.
+Sicherheit für Benzin angetriebene Geräte
+| • | Das Gerät erzeugt sehr giftige Dämpfe und Abgase, wie z.B. Kohlenmonoxid. Es ist unsichtbar,
+geruchs- und geschmackslos, kann aber sehr schnell zur Vergiftung oder sogar zum Tod führen. Das
+Gerät darf deswegen ausschliesslich im Freien gestartet und verwendet werden.
+| • | Achten Sie darauf, dass keine Abgase durch Luftzug in geschlossene Räume (Wohnung, Keller,
+Garage) durch offene Fenster und Türen eindringen können.
+| • | Benzin und seine Dämpfe sind hoch entzündlich! Beim Hantieren mit Benzin besteht absolutes
+Rauchverbot, es darf kein Feuer, Glut oder elektrischer Funken in der Nähe sein. Benutzen Sie kein
+Mobiltelefon.
+| • | Das Gerät darf nur im abgeschalteten und abgekühlten Zustand und nur im Freien getankt werden.
+Niemals bei laufendem oder heissem Motor den Tank- oder Öldeckel öffnen. Verschüttetes Benzin
+kann sich an heissen Motorteilen entzünden.
+6
+| • | Verwenden Sie zum Tanken nur geeignete Benzinkanister und einen Trichter. Falls Benzin
+verschüttet wird, wischen Sie den Bereich mit einem Tuch ab und lassen Sie die Reste komplett
+verdampfen, bevor Sie das Gerät erneut starten.
+| • | Vermeiden Sie Kontakt vom Benzin und Öl mit der Haut und Augen. Bei zufälligem Kontakt soll die
+Kontaktstelle gründlich mit Wasser abgespült werden. Bei Kontakt mit Augen ist sofort ein Arzt
+aufzusuchen.
+| • | Atmen Sie die Dämpfe nicht ein.
+| • | Tanken Sie das Gerät niemals zu voll. Benzin braucht Platz zum Ausdehnen.
+| • | Einige Motorteile können während des Betriebes sehr heiss werden. Fassen Sie niemals den Motor
+an, wenn das Gerät eingeschaltet ist. Auch nach dem Abstellen bleibt der Motor noch lange Zeit
+heiss.
+| • | Es dürfen keine Schutzvorrichtungen von dem Motor entfernt werden. Es besteht höchste
+Verbrennungsgefahr.
+Sicherheit bei Verwendung
+| • | Arbeiten Sie nur bei Tageslicht oder bei einer ausreichenden künstlichen Beleuchtung.
+| • | Verwenden Sie das Gerät nicht bei Regen oder bei nassem Gras.
+| • | Kippen Sie das Gerät nicht, wenn Sie den Motor starten.
+| • | Bewegen Sie das Gerät ruhig, laufen Sie nicht.
+| • | Achten Sie auf nebenstehende Personen, Kinder und Tiere. Der Bediener ist für die Verletzungen an
+anderen Menschen oder Beschädigungen an deren Eigentum verantwortlich.
+| • | Wenn Sie eine geneigte Fläche bearbeiten müssen, achten Sie darauf, dass Sie festen Tritt haben,
+quer zur Neigung und niemals auf- und abwärts arbeiten. Bearbeiten von Flächen mit einer Neigung
+über 15° ist nicht erlaubt. Es kann zum Herauslaufen vom Öl und Benzin, Beschädigung vom Gerät,
+Brand oder Explosion führen.
+| • | Seien Sie besonders vorsichtig beim Richtungswechsel. Rückwärtsgehen soll vermieden werden.
+| • | Schalten Sie das Gerät ab, wenn Sie über eine nicht bepflanzte Fläche fahren müssen.
+| • | Heben oder kippen Sie das Gerät niemals beim laufenden Motor.
+| • | Das mit dem Gerät verwendete Messer muss scharf, sauber und defektfrei sein. Stumpfes oder
+defektes Messer kann sich negativ auf das Ergebnis Ihrer Arbeit auswirken. Brechende Teile eines
+defekten Messers können geschleudert werden und nebenstehende Personen verletzen oder
+Gegenstände beschädigen.
+| • | Achten Sie darauf, dass Ihre Hände und Füsse mit rotierenden Teilen nicht in Berührung kommen.
+| • | Falls ein harter Gegenstand (z.B. ein Stein) getroffen wird, stellen Sie den Motor ab, ziehen Sie den
+Zündkerzenstecker ab und untersuchen Sie das Gerät auf mögliche Beschädigungen, bevor Sie Ihre
+Arbeit fortsetzen. Tun Sie es auch, falls das Gerät ungewöhnlich stark vibriert. Starke Vibration oder
+ungewöhnliche Geräusche sind Hinweise auf eine mögliche Beschädigung.
+Achtung: Nach dem Ausschalten des Gerätes, rotiert das Messer noch einige Sekunden weiter.
+Vergewissern Sie sich, dass das Messer komplett zum Stillstand gekommen ist, bevor sie am Gerät
+arbeiten. Fassen Sie niemals ein rotierendes Messer an.
+7
+Sicherheit bei Wartung
+| • | Schalten Sie das Gerät aus, warten Sie bis die rotierenden Teile komplett zum Stehen kommen und
+ziehen Sie den Stecker von der Zündkerze, bevor Sie mit Wartungs-, Reparatur- oder
+Reinigungsarbeiten beginnen. Warten Sie, bis das Gerät sich abgekühlt hat.
+| • | Überprüfen Sie regelmässig den Zustand des Gerätes. Ersetzen Sie die beschädigten oder
+abgenutzten Teile nur durch Originalzubehör. Bei Verwendung von nicht Originalzubehör
+übernimmt der Hersteller keine Haftung für die möglichen Verletzungen der Personen oder
+Beschädigungen des Gerätes.
+| • | Beim Arbeiten am Messer muss auf den Schutz von Händen geachtet werden. Tragen Sie die
+angemessenen Handschuhe.
+| • | Vergewissern Sie sich, dass nach der Wartung alle Schutzvorrichtungen, Muttern, Bolzen und
+Schrauben sicher installiert und angezogen sind.
+| • | Vergewissern Sie sich, dass nach der Wartung keine Werkzeuge oder andere Fremdteile sich am
+Gerät befinden.
+| • | Reparaturarbeiten dürfen nur von qualifizierten und autorisierten Personen durchgeführt werden.
+Sicherheit bei Aufbewahrung
+| • | Das Gerät darf nur in gut gelüfteten Räumen aufbewahrt werden.
+| • | Vor Aufbewahrung muss sich das Gerät komplett abkühlen.
+| • | Es muss frei von Schmutz und Gras sein. Getrocknetes Gras kann bei der nächsten Anwendung
+entzünden.
+| • | Das Gerät darf nicht gekippt werden. Es besteht die Gefahr für das Herauslaufen von Öl und Benzin.
+| • | Benzin und Öl dürfen nur in dafür geeigneten geschlossenen Kanister, fern von Zündquellen,
+aufbewahrt werden.
+| • | Zugang zum Gerät und zum Benzin durch Kinder und Unbefugte ist zu verhindern.
+Sicherheit beim Transport
+| • | Das Gerät darf nur im ausgeschalteten und abgekühlten Zustand transportiert werden.
+| • | Das Gerät darf nur mit einem leeren Benzintank transportiert werden.
+| • | Das Gerät soll beim Transport rollsicher befestigt werden.
+| • | Das Gerät darf beim Transport nicht gekippt werden, da das Öl oder die Benzinreste
+rauslaufen
+können.
+Restrisiken durch Vibration und Lärm
+Befolgen Sie die folgenden Anweisungen, um die Auswirkungen auf Ihren Körper durch Vibration und
+Lärm zu reduzieren.
+| • | Verwenden Sie das Gerät nur für Zwecke, für die es vorgesehen ist.
+| • | Das Gerät soll ordnungsgemäss gewartet und gepflegt werden. Defekte Teile sollen sofort repariert
+oder getauscht werden. Auf ausreichende Schmierung ist zu achten.
+| • | Halten Sie das Gerät immer fest mit beiden Händen.
+8
+| • | Planen Sie Ihre Arbeit so, dass zwischen vibrations- und lärmreichen Arbeitsphasen genügend
+Erholungspausen eingebaut werden.
+| • | Tragen Sie den Hörschutz. Dadurch wird die Lärmbelastung reduziert.
+| • | Tragen Sie die Handschuhe. Dadurch wird die Übertragung der Vibration etwas reduziert.
+Bei längerer Vibrationseinwirkung können folgende Symptome auftreten:
+| • | Taubheitsgefühl in den Fingern / Fingerspitzen,
+| • | Kraftverlust in den Händen,
+| • | Fingerspitzen verfärben sich. Zuerst werden Sie weiss und anschliessend rötlich.
+Beim Auftreten von diesen oder ähnlichen Symptomen ist sofort ein Arzt aufzusuchen.
+9
+GERÄTÜBERSICHT
+| 12 | 16
+15
+17
+11
+| 1 | 10 | 14 | 13
+2
+| 3 | 9
+4
+| 5 | 8
+| *Abbildung ähnlich | 6 | 7
+Gerätekomponenten
+| 1. Oberer Griffbügel | 2. Startseilzug
+| 3. Unterer Griffbügel | 4. Fixierung unterer Griffbügel
+| 5. Grasfangkorb | 6. Schnitthöheneinstellung
+| 7. Transportgriff | 8. Primerknopf
+| 9. Motorabdeckung | 10. Fixierung oberer Griffbügel
+| 11. Motor Schalthebel | 12. Radantrieb Kupplungshebel
+| 13. Zündkerze / Zündkerzenstecker | 14. Schalldämpfer Berührungsschutz
+| 15. Ölpeilstab | 16. Tankdeckel
+17. Luftfilterabdeckung
+10
+LIEFERUMFANG
+X1
+*Abbildung ähnlich
+| • | Packen Sie das Gerät und sämtliche Teile seitlich aus dem Karton vorsichtig aus. Das Gewicht des
+Gerätes beträgt mehr als 25 kg. Heben Sie das Gerät nicht alleine! Bei Bedarf holen Sie sich
+entsprechende Hilfe.
+| • | Überprüfen Sie, ob alle Teile vollständig und frei von Beschädigungen sind:
+| 1. | Rasenmäher mit Griffbügeln | 2. Grasfangkorb
+| 3. | Frontplatte | 4. 2x Schrauben
+| 5. | 2x Muttern | 6. 4x Flügelmuttern
+| 7. | 4x Unterlegscheiben | 8. 4x Schrauben
+| 9. | 1x Abstandshalter | 10. 1x Bedienungsanleitung
+| • | Sollten Sie feststellen, dass der Lieferumfang von Ihrem Gerät nicht vollständig oder beschädigt ist,
+wenden Sie sich bitte an Ihren Händler.
+| • | Bewahren Sie die Verpackung nach Möglichkeit bis zum Ablauf der Garantie auf.
+| • | Achtung! Das Verpackungsmaterial enthält Kunststoffbeutel, Folien und Kleinteile, die von
+Kindern verschluckt werden können. Es besteht Erstickungsgefahr.
+| • | Achtung! Seien Sie vorsichtig beim Auspacken und berühren Sie nicht das scharfe Messer auf der
+Unterseite des Gerätes.
+11
+MONTAGE
+| • | Richten Sie den unteren Griffbügel aus und fixieren Sie ihn mit 2 Schrauben, Scheiben und
+| Flügelmuttern. Schrauben Sie den oberen Griffbügel an den unteren Griffbügel an. Achten Sie | bei
+der Montage des Griffbügels darauf, dass keine Kabel und Seilzüge eingeklemmt werden.
+Motor
+Radantrieb
+12
+| • | Verlegen Sie die Seilzüge des Motor-Schalthebels und Radantrieb-Kupplungshebels und befestigen
+Sie sie mit den Kabelklemmen am Griffbügel. Achten Sie darauf, dass die Seilzüge fern von
+beweglichen Komponenten bleiben und genügend Spiel haben. Um die Seilzüge an die jeweiligen
+Schalthebel zu befestigen, nehmen Sie die Schalthebel aus ihren Halterungen raus. Das können Sie
+tun, indem Sie die Schalthebel einzeln leicht zusammendrücken, bis sie aus dem Loch im oberen
+Griffbügel rausspringen. Ziehen Sie das Seil des Motor-Schalthebels von aussen in das
+entsprechende Loch im Schalthebel durch und hacken Sie ihn ein. Bei dem Radantrieb-
+Kupplungshebel muss das Seil von Ihnen in das Loch gesteckt und eingehackt werden.
+Anschliessend drücken Sie die beiden Schalthebel nacheinander wieder leicht zusammen und
+setzen Sie die in die entsprechenden Löcher im oberen Griffbügel wieder ein.
+| • | Schrauben Sie die Frontplatte mit zwei Schrauben und Muttern wie abgebildet an.
+13
+| • | Wenn Sie ohne den Grasfangkorb mähen und den hinteren Auswurf nutzen möchten, befestigen
+Sie den mitgelieferten Abstandshalter in Pos.2. Beim Mähen mit Grasfangkorb sollte der
+Abstandshalter auf Pos.1 verbleiben.
+| • | Lassen Sie vorm Montieren des Grasfangkorbs den Rahmen einrasten.
+| • | Ziehen Sie die Auswurfklappe nach oben und hängen Sie den Grasfangkorb ein. Achten Sie darauf,
+dass kein Mulchkeil installiert ist.
+| • | Wenn Sie die Mulchfunktion verwenden möchten, installieren Sie den Mulchkeil. Grasfangkorb
+muss dabei nicht installiert werden.
+14
+BETRIEBSSTOFFE AUFFÜLLEN
+Messstab
+MAX
+MAX
+MIN
+Öl einfüllen. Schrauben Sie die Öleinfüllschraube auf und füllen Sie ca. 0.5 Liter Öl (SAE-30) ein. Nach
+ca. 1 Minute prüfen Sie den Ölstand. Achten Sie darauf, dass der Rasenmäher dabei waagerecht steht.
+Der Messstab ist an der Öleinfüllschraube befestigt. Stecken Sie den Messstab in die Öleinfüllöffnung
+bis zum Anschlag ein, ohne die Öleinfüllschraube einzuschrauben. Ziehen Sie den Messstab wieder
+heraus und kontrollieren Sie den Stand. Bei korrektem Ölstand steht das Öl zwischen der Markierung
+MAX und MIN. Nach dem Erreichen vom geforderten Füllstand schrauben Sie die Öleinfüllschraube
+wieder fest ein.
+Benzin einfüllen. Öffnen Sie den Deckel vom Kraftstofftank. Füllen Sie langsam, evtl. durch einen
+Trichter, sauberes und frisches, bleifreies Benzin ein. Schliessen Sie den Deckel wieder zu. Beachten
+Sie unbedingt die Sicherheitshinweise aus diesem Handbuch!
+15
+BETRIEB
+WICHTIG! Ihr Gerät wird ohne Öl und Benzin ausgeliefert. Vor Inbetriebnahme müssen Sie Öl und
+Benzin einfüllen. Beim Starten ohne Öl wird der Motor irreparabel beschädigt. Ein solcher Schaden
+ist ausdrücklich von der Garantie ausgeschlossen.
+Das Gerät ist mit einer zentralen 7-stuffigen Schnitthöhenverstellung ausgestattet, die Ihnen erlaubt,
+die Rasenhöhe zwischen 25 und 75 mm einzustellen. Zum Verstellen der Höhe ziehen Sie den Griff der
+Schnitthöhenverstellung etwas zur Seite und verschieben Sie ihn in die gewünschte Position. Die
+Höhenverstellung darf nur bei einem komplett ausgeschalteten Gerät durchgeführt werden!
+75mm
+65mm
+55mm
+45mm
+35mm
+25mm
+| Temperatur | Anzahl der
+Hübe
+| <0℃ | 3~4
+| 0℃~10℃ | 2~3
+| 10℃~20℃ | 1~2
+| >20℃ | 1
+| • | Bei niedrigen Temperaturen, vorm Starten
+| des | Motors
+| betätigen | Sie
+| den | Primerknopf
+| je | nach
+Umgebungstemperatur 1-4 Mal.
+16
+| E3: | Zum
+| Starten | des
+| Gerätes | ziehen
+| Sie | den
+| Motor-Schalthebel | (B11)
+| an | und
+| halten | Sie
+| ihn | angezogen.
+17
+| • | Ziehen Sie den Startseilzug langsam an, bis Sie Widerstand verspüren. Ziehen Sie schnell und kräftig
+am Startseilzug. Nach dem Starten des Motors lassen Sie den Startseilzug nicht los, sondern lassen
+Sie ihn vorsichtig in seine Ausgangsposition zurücklaufen. Falls der Motor beim ersten Mal nicht
+anspringt, wiederholen Sie den Vorgang.
+| • | Ziehen Sie den Radantrieb-Kupplungshebel an, um den Radantrieb zu aktivieren.
+| • | Lassen Sie den Radantrieb-Kupplungshebel los. Das Gerät kommt zum Stehen.
+Zum Ausschalten des Motors lassen Sie den Motor-Schalthebel wieder los. Der Motor schaltet sich
+ab. Wichtig! Nach Loslassen des Motor-Schalthebels bleibt das Messer noch für einige Sekunden in
+Bewegung. Warten Sie unbedingt, bis der Motor und das Messer zum kompletten Stillstand
+gekommen sind, bevor Sie das Gerät transportieren oder irgendwelche Arbeiten am Gerät
+durchführen
+Tipps zum Mähen
+| • | An Ihrem Gerät kann die Rasenhöhe zwischen 25 und 75 mm eingestellt werden. Um eine optimale
+Rasenfläche zu erhalten, empfehlen wir Ihnen die mittlere Schnitthöhe zwischen 30 und 50 mm zu
+verwenden.
+| • | Bei einem zu hohen Gras empfehlen wir Ihnen in Stufen zu mähen. D.h. zuerst mit maximaler
+Schnitthöhe mähen und anschliessend im zweiten oder dritten Gang das Gerät auf die gewünschte
+Schnitthöhe einstellen.
+| • | Bei einer unebenen Rasenfläche empfehlen wir mit der höchsten Einstellung zu mähen.
+| • | Das Mähen vom zu feuchten oder nassen Gras soll vermieden werden. Die Schnittleistung des
+Gerätes sowie die Mähqualität werden dabei sehr negativ beeinflusst.
+| • | Mähen Sie möglichst in geraden Bahnen. Dabei sollen die Bahnen sich um einige Zentimeter
+überlappen.
+18
+PFLEGE UND WARTUNG
+Für eine lange, sichere und zuverlässige Nutzung wird eine regelmässige Pflege und Wartung dringend
+empfohlen. Wir empfehlen Ihnen das Gerät nach jeder Benutzung zu reinigen.
+Achtung: Das Gerät darf nur im ausgeschalteten und abgekühlten Zustand gepflegt und gewartet
+werden. Trennen Sie unbedingt den Stecker der Zündkerze bevor Sie mit der Arbeit beginnen. Beim
+Arbeiten am Messer muss auf den Schutz von Händen geachtet werden. Tragen Sie die angemessenen
+Handschuhe.
+Das Gerät sollte nicht gekippt werden, da das Öl oder Benzin rauslaufen können. Falls es für die
+Reinigung oder Wartung erforderlich sein sollte, muss man beim Kippen darauf achten, dass die
+Zündkerze und der Luftfilter stets nach oben gerichtet sind. Andernfalls kann das Öl oder Benzin den
+Luftfilter und die Zündkerze verschmutzen und den Motor beschädigen. Leeren Sie vorm Kippen den
+Benzintank.
+Es dürfen keine Manipulationen am Vergaser oder Steuerelementen des Motors vorgenommen
+werden. Die Werkseinstellung müssen beibehalten werden.
+Reinigung und Inspektion
+Ziehen Sie den Stecker der Zündkerze ab. Entfernen Sie die Grasreste, den Staub und Schmutz mit einer
+Bürste von der Geräteoberfläche. Alternativ kann auch Druckluft verwendet werden. Tragen Sie dabei
+Hör- und Augenschutz. Achten Sie darauf, dass keine Personen sich in der Umgebung aufhalten.
+Reinigen Sie Ihr Gerät nie mit einem Hochdruckreiniger. Benutzen Sie insbesondere zur Reinigung von
+Plastikteilen keine Chemikalien, Benzin oder Lösungsmittel. Dies kann unter Umständen zur
+Schädigung von diesen Teilen sowie vom Schutzlack führen. Reiben Sie das Gerät mit einem feuchten
+Tuch ab.
+| • | Überprüfen Sie regelmässig, ob alle Schrauben, Muttern und Bolzen richtig angezogen sind.
+| • | Prüfen Sie, ob alle Schutzvorrichtungen und Abdeckungen richtig angebracht und funktionsfähig
+sind. Beschädigte oder abgenutzte Teile müssen durch Originalzubehör ersetzt werden.
+| • | Prüfen Sie regelmässig den Grasfangkorb. Durch den beschädigten Grasfangkorb können
+eingesaugte Gegenstände ausgeworfen werden. Dies kann unter Umständen zu Verletzungen oder
+Beschädigungen führen.
+| • | Zur Reinigung vom Grasfangkorb soll dieser von dem Gerät abgehängt, mit Wasser gewaschen und
+getrocknet werden. Stellen Sie sicher, dass der Grasfangkorb komplett trocken ist, bevor Sie ihn
+wieder benutzen.
+| • | Wir empfehlen Ihnen das Gerät einmal im Jahr bei einem Fachhändler überprüfen und warten zu
+lassen.
+Für die Vorreinigung der Unterseite des Gerätes kann ein eingebauter Wasseranschluss genutzt
+werden. Stellen Sie dazu das Gerät auf einer geraden Fläche ab. Stellen Sie die niedrigste
+Schnitthöhenposition ein. Schliessen Sie ein Wasserschlauch an und lassen sie das Wasser laufen.
+Starten Sie den Motor und lassen Sie ihn für 1-2 Minuten mit hoher Drehzahl laufen. Das rotierende
+Messer wird das Wasser durch das Gehäuse schleudern und es reinigen. Optimales Ergebnis erhalten
+Sie, wenn Sie die Wasserreinigung direkt nach dem Mähen durchführen.
+19
+Überprüfen Sie die Spannung des Seilzuges des Motor-Schalthebels. Falls der Seilzug lose durchhängt,
+können Sie ihn einfach durch Anziehen oder Lösen der Schraube am Motorblock wieder spannen.
+Überprüfen Sie die Spannung des Seilzuges des Radantrieb-Kupplungshebels. Falls der Seilzug lose
+durchhängt, können Sie ihn durch das Drehen der Schraube gegen den Uhrzeigersinn anspannen.
+20
+Messerwartung
+Für die Durchführung der Messerwartung soll das Gerät auf die Seite, mit dem Luftfilter nach oben,
+gekippt werden. Dadurch wird verhindert, dass Öl und Benzinreste herauslaufen. Benzintank soll leer
+sein. Wichtig! Das Messer ist scharf. Schützen Sie Ihre Hände und tragen Sie die angemessenen
+Handschuhe.
+| • | Überprüfen Sie das Messer auf Beschädigungen, Risse und Korrosion. Das beschädigte Messer muss
+durch ein neues ersetzt werden. Verwenden Sie nur Originalzubehör. Empfohlenes
+Originalzubehör entnehmen Sie bitte unserer Webseite.
+| • | Überprüfen Sie, ob das Messer noch scharf genug ist. Ein stumpfes Messer kann von einem
+Fachmann wieder geschärft und gewuchtet werden. Dazu muss es abmontiert werden.
+| • | Falls Sie das Messer abbauen, benutzen Sie unbedingt einen Drehmomentschlüssel (nicht im
+Lieferumfang). Lösen Sie die Schraube und nehmen Sie die Schraube, Scheibe, das Messer und die
+Messerhalterung so wie abgebildet ab. Evtl. müssen Sie dabei mit Hilfe eines Holzblocks das Messer
+am Rotieren hindern. Tauschen oder schärfen Sie das Messer und montieren Sie es in der gleichen
+Reihenfolge wieder.
+21
+Zündkerzenwartung
+| • | Ziehen Sie den Zündkerzenstecker von der Zündkerze ab. Achten Sie darauf, dass Bereich um die
+Zündkerze frei von Schmutz und Staub ist.
+| • | Schrauben Sie die Zündkerze mit einem Zündkerzenschlüssel (nicht im Lieferumfang) ab.
+| • | Kontrollieren Sie die Isolierung und die Dichtung. Reinigen Sie die Elektroden mit einer Stahlbürste.
+Messen Sie den Abstand zwischen den Elektroden. Der Abstand soll zwischen 0.7-0.8 mm
+betragen. Falls die Kerze beschädigt ist, muss Sie durch eine neue ersetzt werden (Typ:
+TORCH F6RTC oder ähnlich). Schrauben Sie geprüfte oder neue Zündkerze wieder ein und setzen
+Sie den Zündkerzenstecker auf.
+0,7 - 0,8 mm
+A
+22
+Luftfilterwartung
+| • | Reinigen Sie den Bereich um den Luftfilter bevor Wartung.
+| • | Öffnen Sie den Deckel (C) von dem Luftfiltergehäuse. Nehmen Sie den Filter (A) heraus.
+| • | Wischen Sie das Luftfiltergehäuse (B) mit einem feuchten Tuch ab. Achten Sie darauf, dass kein
+Schmutz in den Motor gelangt.
+| • | Klopfen Sie den Filter (A) an einer harten Fläche aus. Alternativ kann Druckluft oder Staubsauger
+verwendet werden. Tragen Sie dabei Hör-, Atem- und Augenschutz. Achten Sie darauf, dass keine
+Personen sich in der Umgebung aufhalten.
+| • | Setzen Sie den Luftfilter zurück in das Gehäuse ein und schliessen Sie den Deckel (C) wieder zu.
+A
+C
+B
+Ölwechsel
+| • | Schalten Sie den Motor ein und lassen Sie ihn ca. 3 Minuten laufen, damit das Öl warm wird. Achten
+Sie darauf, dass der Motor nicht zu lange läuft und nicht heiss wird. Es besteht sonst
+Verbrennungsgefahr.
+| • | Schrauben Sie die Öleinfüllschraube auf. Achten Sie darauf, dass Bereich um die Öleinfüllöffnung
+frei vom Schmutz und Staub ist.
+| • | Saugen Sie das warme Öl mit einer Ölspritze (nicht im Lieferumfang) ab und fügen Sie das dem
+geeigneten Altölbehälter zu.
+| • | Füllen Sie ca. 0.5 Liter frisches, sauberes Öl (SAE-30) ein.
+| • | Nach ca. 1 Minute prüfen Sie den Ölstand. Achten Sie darauf, dass der Rasenmäher dabei
+waagerecht steht. Der Messstab ist an der Öleinfüllschraube befestigt. Stecken Sie den Messstab in
+die Öleinfüllöffnung bis zum Anschlag ein, ohne die Öleinfüllschraube einzuschrauben (Bild D8).
+Ziehen Sie den Messstab wieder heraus und kontrollieren Sie den Stand. Bei korrektem Ölstand
+steht das Öl zwischen der Markierung MAX und MIN. Motor nicht überfüllen.
+| • | Nach dem Erreichen vom geforderten Füllstand schrauben Sie die Öleinfüllschraube wieder fest ein.
+| • | Altöl und Ölgebinde müssen gesammelt und bei einer Entsorgungsstelle vor Ort abgegeben werden.
+23
+Wartungsplan
+Vor jedem Gebrauch:
+| - | Ölstand prüfen,
+| - | Bereich um Schalldämpfer und Bedienungselemente reinigen,
+| - | Lufteinlassgitter reinigen,
+| - | Kontrollieren, ob Zündkerze, Schalldämpfer, Deckel und Filter an ihren Plätzen sicher befestigt sind.
+Nach den ersten 5 Stunden:
+| - | Öl wechseln,
+| - | Luftfilter reinigen.
+Alle 25 Betriebsstunden oder nach 3 Monaten:
+| - | Öl wechseln,
+| - | Luftfilter reinigen,
+| - | Kontrollieren, ob alle
+| Kraftstoffleitungen, | Tank,
+| Tankdeckel | und
+| Anschlüsse | frei
+| von | Rissen
+und
+Undichtigkeiten sind.
+Alle 50 Betriebsstunden oder nach 6 Monaten:
+| - | Zündkerze kontrollieren und reinigen,
+| - | Messer kontrollieren, bei Bedarf schärfen oder austauschen.
+Alle 250 Betriebsstunden oder nach 24 Monaten:
+| - | Zündkerze austauschen,
+| - | Messer austauschen,
+| - | Luftfilter austauschen (bei hohem Staubaufkommen evtl. öfter),
+| - | Kraftstoffleitungen kontrollieren und evtl. austauschen,
+| - | Ventilspiel kontrollieren (falls Leistungsprobleme auftreten).
+Zur Durchführung der Wartungsarbeiten müssen geeignete Werkzeuge und Originalzubehör
+eingesetzt werden. Die Wartungsarbeiten sind nur durch erfahrenes Personal durchzuführen.
+24
+Aufbewahrung
+| • | Das Gerät soll sauber und trocken in einem geschlossenen und gut gelüfteten Raum, ausserhalb der
+Reichweite von Kindern, aufbewahrt werden.
+| • | Das Gerät soll sich vorm Verstauen vollständig abgekühlt haben.
+| • | Wird das Gerät über längere Zeit nicht verwendet, z.B. über die Wintermonate, so ist dafür zu
+sorgen, dass der Benzintank geleert wird. Sie können das Benzin so weit wie möglich mit einer
+Benzinpumpe absaugen. Anschliessend können Sie den Motor starten und warten, bis die Reste aus
+dem Tank und aus den Leitungen des Motors verbraucht sind.
+| • | Weiterhin empfehlen wir bei einer längeren Aufbewahrung des Gerätes den Zylinder zusätzlich zu
+schmieren. Entfernen Sie dazu die Zündkerze und geben Sie ca. 1 Esslöffel Öl in den Zylinder. Danach
+ziehen Sie kurz an dem Startseil, um das Öl zu verteilen. Anschliessend drehen Sie die Zündkerze
+wieder ein, setzen Sie aber den Zündkerzenstecker nicht auf.
+| • | Zum Schutz vor Rost können Metallteile des Rasenmähers leicht mit Öl eingeschmiert werden.
+ERSATZTEILE & ZUBEHÖR
+Originale Ersatzteile und passendes Zubehör finden Sie in unserem Onlineshop unter
+http://www.hyundaipower-de.com. Sollten Sie das gewünschte Ersatzteil nicht finden, können Sie uns
+gerne eine Ersatzteilanfrage über unser Anfrageformular stellen. Dieses finden Sie auf unserer
+Homepage unter „Service & Support“.
+25
+KONFORMITÄT
+Wir erklären auf eigene und alleinige Verantwortung, dass die von unserem Werk in Serienfertigung
+hergestellten Geräte:
+LM4622G
+| folgenden harmonisierten EU-Richtlinien | und
+| EU-Normen | hinsichtlich
+| der | Sicherheit
+und
+produktspezifischen Standards entsprechen:
+2006/42/EC, 2014/30/EU,
+2000/14/EC_2005/88/EC, Annex VI
+Angewendete Normen:
+EN ISO 5395-1:2013/A1:2018, EN ISO 5395-2:2013/A2:2017, EN ISO 14982:2009, EN ISO 3744:2010,
+ISO 11094:1991
+Garantierter Schallleistungspegel LwA, 96 dB(A)
+| Maximale gemessene Vibration | 8.62 m/s2
+Benannte Stelle:
+TÜV Süd Industrie Service GmbH, Westendstrasse 199, 80686 München, NO. 0036
+| Unterlagen werden aufbewahrt am Sitz des Herstellers: HPP Pro GmbH, | Gottlieb-Daimler-Straße | 37,
+DE-28816 Stuhr.
+Stuhr, den 04.01.2024
+------------------------
+Dr. E. Ilinich (Managing Director)
+26
+PROBLEMBEHEBUNG
+Wichtig! Wenn Sie am Gerät arbeiten, achten Sie unbedingt darauf, dass das Gerät ausgeschaltet und
+abgekühlt ist. Klemmen Sie den Zündkerzenstecker ab.
+Folgende Probleme können auftreten:
+| • | Falls der Motor nicht startet, prüfen Sie, ob der Motor-Starthebel betätigt wird, genügend Benzin
+im Tank vorhanden, die Zündkerze richtig eingeschraubt und der Zündkerzen-stecker angeschlossen
+ist, sowie ob die Zündkerze nicht defekt oder verschmutzt ist. Bei niedriger Umgebungstemperatur
+betätigen Sie mehrmals den Einspritzknopf (B9/E2).
+| • | Falls der Motor unruhig läuft, prüfen und reinigen Sie den Luftfilter und die Zündkerze und
+kontrollieren Sie den Kraftstoff.
+| • | Falls das Gerät unruhig läuft, prüfen Sie, ob alle Schrauben richtig angezogen sind und ob das
+Messer gewuchtet und unbeschädigt ist.
+| • | Falls das Gras nicht eingesammelt wird, prüfen Sie, ob Sie den Mulchkeil herausgenommen haben.
+| • | Falls der Rasen lückenhaft gemäht wird, prüfen Sie, ob das Messer scharf ist.
+| • | Falls das gemähte Gras nicht komplett eingesammelt wird, prüfen Sie, ob der Grasfangkorb
+überfüllt oder verstopft ist. Evtl. ist das Gras zu feucht. Warten Sie, bis das Gras etwas trockener
+wird.
+GARANTIE
+Bei diesem HYUNDAI Produkt übernimmt der Hersteller, bei einer ausschliesslich privaten, nicht
+gewerblichen oder handwerklichen Nutzung des Produktes, eine 36-monatige Garantie ab dem
+Kaufdatum des Gerätes, wenn das Gerät innerhalb von 8 Wochen nach dem Kauf beim Hersteller
+unter folgender Adresse online registriert wird:
+https://www.hyundaipower-de.com/hyundai-power-product-garantieverlaengerung
+Ohne Registrierung beträgt die Garantie 24 Monate.
+Die Garantie beginnt mit der ersten Rechnungsausstellung. Garantieansprüche sind direkt an den
+Hersteller zu richten. Die Garantie ist in Deutschland, Luxemburg und Österreich gültig.
+Die Garantie erstreckt sich auf die Behebung von Material- und/oder Herstellungsfehlern, sofern diese
+bereits bei der Auslieferung des Produktes vom Verkäufer an den Endkunden vorlagen. Ansprüche aus
+dieser Garantie können ausschliesslich vom Endkunden geltend gemacht werden. Der Endkunde hat
+ausschliesslich Anspruch auf die Nachbesserung des Fehlers durch Reparatur oder Ersatz des
+Produktes. Der Hersteller ist berechtigt, über die Art und Weise der Maßnahme zur Nachbesserung
+des Fehlers eigenständig zu entscheiden. Darüber hinaus kann der Endkunde keine weiteren
+Ansprüche gegenüber dem Hersteller geltend machen. Das gilt insbesondere für Schadens- oder
+Aufwendungsersatzansprüche, Rücktritt vom Kaufvertrag oder Minderung des Kaufpreises. Erbrachte
+Garantieleistungen bewirken keine Verlängerung der Garantiezeit oder eine neue Garantiezeit auf
+ersetzte oder instandgesetzte Teile.
+27
+Verschleißteile sind von der Garantie ausgeschlossen. Dazu gehören schneidende oder zerkleinernde
+| Teile | (z.B.
+| Messer, | Klingen,
+| Sägeblätter, | Schnecken,
+| Schneidfäden, | Bürsten),
+Kraftübertragungselemente (z.B. Riemen, Ketten, Seile, Bowdenzüge), Beleuchtungselemente (z.B.
+Glühbirnen, Lampen), Bereifung, Ketten, Rollen, Führungsschienen, Zündkerzen, Zündkerzenstecker,
+Kohlebürsten, jegliche Filter, Lager- und Wellendichtringe, Brems- und Dämpfungselemente,
+Starterbatterien. GARANTIE FÜR AKKUS BETRÄGT 6 MONATE.
+Garantieansprüche sind ausgeschlossen, wenn das Produkt unsachgemäß oder übermäßig gebraucht
+wurde, die vorgeschriebenen Wartungsinterwale nicht eingehalten wurden, das Produkt nicht
+fachgerecht montiert und/oder gewartet wurde, nicht originale oder gebrauchte Ersatzteile
+verwenden wurden, in das Produkt eingegriffen wurde bzw. am Produkt Änderungen vorgenommen
+wurden, nicht geeignete, qualitativ schlechte oder veraltete Kraft- und Schmierstoffe verwendet
+wurden, die Dosierung der Kraft- und Schmierstoffe falsch erfolgte, das Produkt durch die äußeren
+Umwelt- oder Krafteinwirkungen beschädigt wurde, bei den zu beanstandeten Mängeln es sich um die
+üblichen Gebrauchsspuren wie Kratzer, Dellen, Lackschäden, leichten Rostbildungen handelt, die
+Mängel bereits beim Kauf dem Endkunden bekannt waren.
+Die Rechte des Verbrauchers aus der gesetzlichen Gewährleistung werden durch die Garantie nicht
+berührt bzw. nicht eingeschränkt.
+Unsere Produkte werden unter strengsten Qualitätsanforderungen produziert. Sollte Ihr Gerät jedoch
+unerwarteter Weise ausfallen, bedauern wir das sehr. Garantiefälle können unter folgender Adresse
+gemeldet werden:
+https://www.hyundaipower-de.com/meldung-garantiefall
+Ihre Rechnung gilt als Garantieschein, bitte bewahren Sie diese sorgfältig auf.
+| Originalteile können jederzeit beim | Servicepartner
+| oder im | Web-Shop des Herstellers
+| (www.hyundaipower-de.com) bestellt | werden. Geben
+| Sie dazu | die Bezeichnung und die
+Seriennummer des Gerätes an.
+ENTSORGUNG
+Die Verpackung enthält wiederverwertbaren Stoffe und muss umweltgerecht entsorgt werden. Auch
+Ihr nicht mehr gebrauchsfähiges elektrisches Gerät, samt Akku muss gemäss europäischer Richtlinie
+2002/96/EG getrennt von dem Hausmüll gesammelt und einer umweltgerechten Wiederverwertung
+zugefügt werden. Der Besitzer muss sich um eine umweltgerechte Entsorgung über eine
+entsprechende Entsorgungsstelle kümmern.
+Es ist kein Hausmüll! Informieren Sie sich über die entsprechenden Sammelstellen bei der örtlichen
+Behörde oder Ihrem Händler. Altöl und Ölgebinde müssen bei einer geeigneten Entsorgungsstelle vor
+Ort gesammelt und entsorgt werden.
+Informationen zu Elektro- und Elektronik(alt)geräten
+Die nachfolgenden Hinweise richten sich an private Haushalte, die Elektro- und/ oder Elektronikgeräte
+nutzen. Bitte beachten Sie diese wichtigen Hinweise im Interesse einer umweltgerechten Entsorgung
+von Altgeräten sowie Ihrer eigenen Sicherheit.
+28
+Hinweise zur Entsorgung von Elektro- und Elektronik(alt)geräten und zur Bedeutung des Symbols nach
+Anhang 3 zum ElektroG
+Besitzer von Altgeräten haben diese einer vom unsortierten Siedlungsabfall getrennten
+Erfassung zuzuführen. Elektro- und Elektronikaltgeräte dürfen daher nicht als unsortierter
+Siedlungsabfall beseitigt werden und gehören insbesondere nicht in den Hausmüll.
+Vielmehr sind diese Altgeräte getrennt zu sammeln und etwa über die örtlichen Sammel-
+und Rückgabesysteme zu entsorgen. Besitzer von Altgeräten haben zudem Altbatterien
+und Altakkumulatoren, die nicht vom Altgerät umschlossen sind, vor der Abgabe an einer
+Erfassungsstelle von diesem zu trennen. Letzteres gilt nicht, soweit die Altgeräte nach § 14 Absatz 5
+Satz 2 und 3 ElektroG im Rahmen der Optierung durch die öffentlich-rechtlichen Entsorgungsträger
+zum Zwecke der Vorbereitung zur Wiederverwendung von anderen Altgeräten separiert werden, um
+diese für die Wiederverwendung vorzubereiten. Anhand des Symbols nach Anlage 3 zum ElektroG
+können Besitzer Altgeräte erkennen, die am Ende ihrer Lebensdauer getrennt vom unsortierten
+Siedlungsabfall zu erfassen sind. Das Symbol für die getrennte Erfassung von Elektro- und
+Elektronikgeräten stellt eine durchgestrichene Abfalltonne auf Rädern dar.
+Hinweise zu den Möglichkeiten der Rückgabe von Altgeräten
+Wir sind als Vertreiber von Elektro- und Elektronikgeräten zur Rücknahme von Altgeräten verpflichtet.
+Altgeräte können Sie daher entweder ausreichend frankiert an uns zurücksenden oder sie direkt an
+unserem Versandlager unter der Adresse HPP Pro GmbH (Lager Stuhr), Gottlieb-Daimler-Strasse 37,
+28816 Stuhr unentgeltlich abgeben. Besitzer von Altgeräten können diese im Rahmen der durch
+öffentlich-rechtlichen Entsorgungsträger eingerichteten und zur Verfügung stehenden Möglichkeiten
+der Rückgabe oder Sammlung von Altgeräten abgeben, damit eine ordnungsgemäße Entsorgung der
+Altgeräte sichergestellt ist. Gegebenenfalls ist dort auch eine Abgabe von Elektro- und
+Elektronikgeräten zum Zwecke der Wiederverwendung der Geräte möglich. Nähere Informationen
+hierzu erhalten Sie von der jeweiligen Sammel- bzw. Rücknahmestelle.
+Unter dem folgenden Link besteht die Möglichkeit, sich ein Onlineverzeichnis der Sammel- und
+| Rücknahmestellen | anzuzeigen
+| zu | lassen:
+www.ear-system.de/ear-verzeichnis/sammel-und-
+ruecknahmestellen
+Hinweis zu unserer WEEE-Registrierungs-nummer
+Wir sind bei der Stiftung Elektro-Altgeräte Register, Benno-Strauß-Str. 1, 90763 Fürth als Hersteller von
+Elektro- und/ oder Elektronikgeräten unter der folgenden Registrierungsnummer (WEEE-Reg.-Nr. DE)
+registriert: DE 53620659
+29
+30
+Imported / distributed by
+HPP Pro GmbH
+Gottlieb-Daimler-Strasse 37
+28816 Stuhr
+Germany
+Tel: +49 421 9898690
+info@hyundaipower-de.com
+www.hyundaipower-de.com
+| Licensed | by
+| Hyundai | Corporation
+| Holdings, | Korea

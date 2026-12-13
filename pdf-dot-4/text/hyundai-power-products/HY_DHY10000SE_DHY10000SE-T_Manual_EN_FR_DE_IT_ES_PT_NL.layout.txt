@@ -1,0 +1,262 @@
+             User manual Manuel d’utilisation
+        Benutzerhandbuch Manuale dell’utente
+Manual de usuario Manual do usuário Handleiding
+DHY10000SE
+SINGLE PHASE
+
+DC30 display         Start key            Emergency stop        Breaker
+A chage DC30         Touche de démarrage  Arrêt d'urgence       Briseur
+DC30-Anzeige         Starttaste           Not-Halt              Breaker
+Display a DC30       Tasto Start          Arresto di emergenza  Interruttore
+Pantalla DC30        Tecla de inicio      Parada de emergencia  Interruptor automático
+DC30 display         Tecla Iniciar        Parada de emergencia  Disjuntor
+DC30-scherm          Start-toets          Noodstop              Breaker
+
+AUTO socket          ATS socket           Earth terminal        Overload protector
+Prise AUTO           Prise ATS            Borne de terre        Protecteur de surcharge
+AUTO-Buchse          ATS-Buchse           Erd-Terminal          Überlastungsschutz
+Presa AUTO           Presa ATS            Terminale di terra    Protezione da sovraccarico
+Toma AUTO            Toma ATS             Toma de tierra        Protector de sobrecarga
+Toma da AUTO         Toma da ATS          Toma da terra         Protetor de sobrecarga
+AUTO-aansluiting     ATS-aansluiting      Aardingsterminal      Overbelastingsbeveiliging
+
+230V 16A Socket      230V 32A Socket
+230V 16A Prise       230V 32A Prise
+230V 16A Buchse      230V 32A Buchse
+230V 16A Presa       230V 32A Presa
+230V 16A Toma        230V 32A Toma
+230V 16A Toma        230V 32A Toma
+230V 16A Ansluiting  230V 32A Ansluiting
+DHY10000SE-3
+THREE PHASE
+
+DC30 display         Start key               Emergency stop        Breaker
+A chage DC30         Touche de démarrage     Arrêt d'urgence       Briseur
+DC30-Anzeige         Starttaste              Not-Halt              Breaker
+Display a DC30       Tasto Start             Arresto di emergenza  Interruttore
+Pantalla DC30        Tecla de inicio         Parada de emergencia  Interruptor automático
+DC30 display         Tecla Iniciar           Parada de emergencia  Disjuntor
+DC30-scherm          Start-toets             Noodstop              Breaker
+
+AUTO socket          ATS socket              Earth terminal        Overload protector
+Prise AUTO           Prise ATS               Borne de terre        Protecteur de surcharge
+AUTO-Buchse          ATS-Buchse              Erd-Terminal          Überlastungsschutz
+Presa AUTO           Presa ATS               Terminale di terra    Protezione da sovraccarico
+Toma AUTO            Toma ATS                Toma de tierra        Protector de sobrecarga
+Toma da AUTO         Toma da ATS             Toma da terra         Protetor de sobrecarga
+AUTO-aansluiting     ATS-aansluiting         Aardingsterminal      Overbelastingsbeveiliging
+
+230V 16A Socket      400V 16A Socket
+230V 16A Prise       400V 16A Prise
+230V 16A Buchse      400V 16A Buchse
+230V 16A Presa       400V 16A Presa
+230V 16A Toma        400V 16A Toma
+230V 16A Toma        400V 16A Toma
+230V 16A Ansluiting  400V 16A Ansluiting
+
+                                          9
+DHY10000SE-T
+FULL POWER
+
+DC30 display                   Start key                Emergency stop        Breaker
+A chage DC30                   Touche de démarrage      Arrêt d'urgence       Briseur
+DC30-Anzeige                   Starttaste               Not-Halt              Breaker
+Display a DC30                 Tasto Start              Arresto di emergenza  Interruttore
+Pantalla DC30                  Tecla de inicio          Parada de emergencia  Interruptor automático
+DC30 display                   Tecla Iniciar            Parada de emergencia  Disjuntor
+DC30-scherm                    Start-toets              Noodstop              Breaker
+
+Transfer switch                AUTO socket              ATS socket            Earth terminal
+Commutateur de transfert       Prise AUTO               Prise ATS             Borne de terre
+Transferschalter               AUTO-Buchse              ATS-Buchse            Erd-Terminal
+Interruttore di trasferimento  Presa AUTO               Presa ATS             Terminale di terra
+Interruptor de transferencia   Toma AUTO                Toma ATS              Toma de tierra
+Chave de transferência         Toma da AUTO             Toma da ATS           Toma da terra
+Transfer schakelaar            AUTO-aansluiting         ATS-aansluiting       Aardingsterminal
+
+400V 16A Socket                230V 32A Socket
+400V 16A Prise                 230V 32A Prise
+400V 16A Buchse                230V 32A Buchse
+400V 16A Presa                 230V 32A Presa
+400V 16A Toma                  230V 32A Toma
+400V 16A Toma                  230V 32A Toma
+400V 16A Ansluiting            230V 32A Ansluiting
+
+                                                    10
+11
+12
+1
+
+2      3
+
+   13
+14
+1
+
+            B7
+
+2        3
+
+   >30%
+
+   15
+1
+
+2      3
+
+   16
+1
+
+                                                                                                                                                                                                  AUTO
+                                                                                                                                                                                                   ATS
+
+2               3      4
+
+     AUTO
+     ATS
+
+<5s        >5s
+
+                   17
+18
+1                             2
+
+3               4                EMERGENCY
+
+           2-3          AUTO
+           min           ATS
+
+                19
+1
+
+2  3
+
+      20
+     Oil filter
+     Filtre à huile
+     Ölfilter
+     Filtro olio
+     Filtro de aceite
+     Filtro de óleo
+     Oliefilter
+
+1
+
+2  3                       4
+
+                       21
+1
+
+2      3
+
+   22
+1
+
+2      3
+
+   23
+DHY10000SE    DHY10000SE-3    DHY10000SE-T
+        50             50               50
+
+      8KW            10KVA     7.2 kw/ 10 kva
+    8.5 KW         10.6KVA    7.6 kw/ 10.6 kva
+                  230 / 400
+       230                        230 / 400
+        35            14.4          31/14.4
+  32A & 32A       16A & 16A
+      DC30                        32A & 16A
+        25           DC30            DC30
+        10              25              25
+        72              10              10
+         -              72              72
+       12/6              -               -
+     D680E            12/6            12/6
+     Diesel                         D680E
+       14.4         D680E            Diesel
+    Electric         Diesel           14.4
+       678                          Electric
+        2.4           14.4             678
+       AL8          Electric           2.4
+         8                           AL8-T
+         1             678               8
+ Brush / AVR           2.4           1 / 0.8
+                     AL8-3
+                         8      Brush / AVR
+                       0.8
+                Brush / AVR
+
+        225           225             225
+        240           240             240
+1080x570x750  1080x570x750    1080x570x750
+1120x610x870  1120x610x870    1120x610x870
+
+24
+25
+26
+27
+CE Declaración de Conformidad    ES
+
+EC Certificate of conformity     GB
+
+CE-Konformitätserklärung         DE
+
+CE Déclaration de conformité     F
+
+CE Declaração de conformidade    PT
+
+CE Certificaat van Conformiteit  NL
+
+CE Certificato di conformità     IT
+
+Fabricante • Manufacturer • Hersteller • Fabricant • Fabricante • fabrikant • Produttore
+
+                                 GRV POWER PRODUCTS, S.L.
+
+Por la presente certifica que lo siguiente • Hereby certifies that the following • Bescheinigt hiermit das die nachfolgenden •
+Certifie ici que • Certifica que as seguintes • Verklaart hierbij dat het navolgende • Con la presente certifica che il seguente
+
+Generadore • Generator • Stromerzeuger • Groupe Électrogène • Gerador • Stroomgenerator • Generatore
+
+                                 DHY10000SE, DHY10000SE-3, DHY10000SET
+
+Cumple con las especificaciones de la directiva de la máquina y las modificaciones posteriores • Is in compliance with the
+specifications of the machine directive and subsequent modifications • Steht im Einklang mit den folgenden Richtlinien •
+Est fabriqué en conformité avec les directives suivantes • Está em conformidade com as especificações da diretiva de
+máquina e modificações subseqüentes • in overeenstemming is met de specificaties van de machinerichtlijn en latere
+aanpassingen • È conforme alle specifiche della direttiva sulle macchine e successive modifiche
+
+2006/42/EC (MD) Directiva Seguridad de las Máquina / Machine Directive
+2014/35/EU )LV) Directiva Bajo Voltaje / Low Voltage Directive
+2014/30/EU (EMC) Directiva Compatibilidad Electromagnética / EMC Directive
+2015/863 (amended 2011/65/EU) RoHS Directive
+2000/14/EC (amended 2005/88/EC) Directiva Emisiones Sonoras / Sound Level Directive
+
+               96 Lwa dBA
+
+2016/1628 Directiva Certificación Emisiones Gases / Emission EURO 5 Directive
+
+             Emisiones EURO5 e9*2016/1628*2021/1398EC2/D*1018*01 D680 engine 678cc
+
+Cumple con los siguientes estándares • Conforms with the following standards • In Übereinstimmung mit den
+folgende Standards • Conformément aux normes suivantes Em conformidade com os seguintes padrões • Voldoet
+aan de volgende normen • Conforme ai seguenti standard
+
+                                                                    EN ISO 8528-13:2016
+                                                              EN ISO 60204-1:2006/AC:2010
+
+                                                                     EN ISO 5395-2: 2013
+                                            EN 55012:2007+A1:2009 and EN 61000-6-1:2007 (EMC)
+
+                                               EAN ISO 3744:2010, ISO8528-10:1998 (sound level)
+
+GRV POWER PRODUCTS, S.L.
+Avda. Alguema, 8A
+17771 Sta. Llogaia Alguema, Spain
+
+September 2022
+
+Xavier Soteras
+Managing Director
+
+                                 28
+

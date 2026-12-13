@@ -1,0 +1,1254 @@
+                                                                                                                          1
+
+BENZIN GENERATOR
+
+HY6500LEK / HY8500LEK / HY8500LEK-T
+
+BETRIEBSANLEITUNG
+
+                                                                                                        Rev. 11
+                                                                                                                          2
+
+HINWEIS Die Abbildungen und Illustrationen in dieser Anleitung dienen nur zur Orientierung und können vom jeweiligen
+Modell abweichen. Erstellung von Kopien oder sonstige Vervielfältigung dieser Betriebsanleitung ist nur mit ausdrücklicher
+Zustimmung der HPP Pro GmbH erlaubt. Technische Änderungen vorbehalten.
+
+WICHTIGE HINWEISE
+
+Bestimmungsgemäßer Gebrauch
+
+Das Gerät ist für die mobile Stromerzeugung im Außenbereich vorgesehen. Es dient zur Erzeugung
+elektrischer Energie sowie zum Betrieb von elektrischen Geräten und zur Versorgung von
+Beleuchtungsvorrichtungen und elektrischen Anlagen im Rahmen der technischen Spezifikationen
+dieses Generators. Ein mobiler oder stationärer Einsatz ist zulässig, sofern eine sichere Aufstellung,
+ausreichende Belüftung sowie die Einhaltung der geltenden Sicherheits-, Umwelt- und
+Abgasvorschriften gewährleistet sind. Der Generator darf ausschließlich verwendet werden:
+
+    • zur Versorgung von elektrischen Geräten mit geeigneter Spannung und Frequenz,
+    • innerhalb der zulässigen Leistungsgrenzen (Dauer-/Maximalleistung)
+    • in trockener und gut belüfteter Umgebung,
+    • unter Einhaltung aller Sicherheits-, Umwelt- und Abgasvorschriften,
+    • bei bestimmungsgemäßer Nutzung gemäß dieser Gebrauchsanleitung.
+
+Nicht bestimmungsgemäße Verwendung liegt insbesondere vor bei:
+
+    • Betrieb in geschlossenen oder unzureichend belüfteten Räumen ohne Abgasabführung,
+    • Einsatz in explosionsgefährdeten Bereichen,
+    • Nutzung als Antriebseinheit für Maschinen oder Anlagen ohne Freigabe des Herstellers,
+    • Manipulation, Entfernung oder Umbau von Sicherheits- oder Schutzeinrichtungen,
+
+Eine Verwendung außerhalb des bestimmungsgemäßen Gebrauchs ist unzulässig. Für Schäden,
+Gefahren oder Folgekosten, die durch nicht bestimmungsgemäße Verwendung oder Nichtbeachtung
+dieser Anleitung entstehen, wird keine Haftung übernommen. Garantieansprüche können in diesen
+Fällen entfallen.
+
+Hinweis zur Werksprüfung
+
+Der Generator wird vor der Auslieferung einer Funktions- und Endkontrolle unterzogen. Hierbei wird
+das Gerät mit Kraftstoff und Motoröl befüllt und einem Probelauf unterzogen.
+Aus diesem Grund können sich bei der Anlieferung geringe Mengen von Kraftstoff- oder Ölresten im
+Gerät befinden. Der Betriebsstundenzähler kann einen Wert von bis zu 5 Stunden anzeigen. Dies
+stellt keinen Mangel dar.
+
+Hinweis zur elektrischen Belastung
+
+Die Nennleistung des Generators muss höher sein als die Gesamtleistung aller angeschlossenen
+Verbraucher. Beachten Sie, dass einige elektrische Geräte – insbesondere Motoren oder
+Kompressoren – beim Einschalten einen Anlaufstrom aufnehmen können, der das 3- bis 5-Fache der
+angegebenen Nennleistung beträgt.
+                                                                                                                          3
+
+Hinweis zur Einsatzbereitschaft
+
+Wird das Gerät über einen längeren Zeitraum nicht betrieben, wird empfohlen, den Generator zwei-
+bis dreimal pro Jahr für eine Dauer von etwa 10–20 Minuten in Betrieb zu nehmen.
+Dadurch bleibt das Gerät funktionsfähig und ist im Bedarfsfall sofort einsatzbereit.
+
+Hinweis zur AVR (Automatische Spannungsregelung)
+
+Das Gerät ist mit einer automatischen Spannungsregelung (AVR) ausgestattet. Diese hält Spannungs-
+und Frequenzschwankungen des Generators in einem Bereich von ca. ±3 %. Beim Einschalten
+leistungsstarker Verbraucher können kurzzeitig höhere Abweichungen auftreten.
+Bevor empfindliche elektronische Geräte an den Generator angeschlossen werden, empfehlen wir,
+eine Elektrofachkraft oder den Hersteller der betreffenden Geräte zu konsultieren.
+
+Hinweis zu Kraftstoff und Motoröl
+
+Der Generator ist ausschließlich mit bleifreiem Benzin zu betreiben. Die Verwendung anderer
+Kraftstoffe kann zu irreparablen Motorschäden führen. Solche Schäden sind ausdrücklich von der
+Herstellergarantie ausgeschlossen.
+
+                   Das Gerät wird ohne Motoröl ausgeliefert. Vor der ersten Inbetriebnahme muss das
+vorgeschriebene Motoröl eingefüllt werden.
+
+Hinweis zum elektrischen Anschluss und zu SCHRÄGLASTEN
+
+                   Die Einspeisung des vom Generator erzeugten Stroms in das elektrische Gebäudenetz
+ist nicht zulässig. Es sind stets die geltenden nationalen und lokalen gesetzlichen Vorschriften
+einzuhalten.
+
+                   Bei Drehstromgeneratoren ist eine gleichmäßige Belastung aller Phasen
+sicherzustellen. SCHRÄGLASTEN durch ungleichmäßig verteilte Verbraucher können zu unzulässigen
+Strömen, Spannungsabweichungen sowie zu Schäden am Generator und an angeschlossenen
+elektrischen Betriebsmitteln führen.
+
+SCHRÄGLASTEN sind zu vermeiden. Schäden, die durch unzulässige Schräglasten entstehen, sind von
+der Garantie ausgeschlossen. Im Zweifelsfall ist eine qualifizierte Elektrofachkraft zu konsultieren.
+
+Hinweis zur Batterie
+
+Die Batterie des Generators wird während des Betriebs automatisch geladen. Bei längeren
+Stillstandzeiten kann sich die Batterie entladen. Um die Einsatzbereitschaft des Stromerzeugers
+sicherzustellen, empfehlen wir bei seltener Nutzung folgende Maßnahmen:
+
+• Klemmen Sie den Minuspol der Batterie ab.
+• Bei niedrigen Temperaturen bauen Sie die Batterie aus und lagern Sie diese frostfrei.
+• Laden Sie eine entladene Batterie vor der nächsten Inbetriebnahme mit einem geeigneten
+
+    externen Ladegerät vollständig auf.
+                                                                                4
+
+Sicherheitssymbole
+
+                   Weist auf eine unmittelbar gefährliche Situation hin, die, wenn sie nicht vermieden
+wird, mit hoher Wahrscheinlichkeit zu schweren Verletzungen oder zum Tod führt.
+
+                   Weist auf eine potenziell gefährliche Situation hin, die, wenn sie nicht vermieden wird,
+zu leichten oder mittelschweren Verletzungen oder zu Sachschäden am Gerät führen kann.
+
+HINWEIS: Gibt wichtige Informationen zur Bedienung oder Wartung des Geräts. Die Missachtung kann
+zu Fehlfunktionen oder zu Schäden am Gerät führen, jedoch nicht zu Personenschäden.
+
+   Produkt ist mit den einschlägigen Normen der Europäischen Gemeinschaft konform.
+
+             Lesen Sie die Betriebsanleitung, bevor Sie das Gerät verwenden.
+
+Gefahr vorm Stromschlag. Verwenden Sie das Gerät NIE in feuchter Umgebung, bei Regen
+oder Schnee.
+
+Abgase enthalten Kohlenmonoxid. Einatmen von Kohlenmonoxid ist gefährlich und kann zu
+Ihrem Tod führen.
+
+Das Gerät NIE in geschlossenen Räumen oder bei unzureichender Durchlüftung verwenden.
+            Vorsicht vor heissen Oberflächen. Halten Sie Abstand. Fassen Sie die Teile nicht an.
+
+Das Gerät darf nicht an elektrische Anlagen von Gebäuden angeschlossen werden.
+
+Gerät nur im abgeschalteten und abgekühlten Zustand tanken. Verschüttetes Benzin sofort
+säubern. Keine Feuerquellen in der Nähe des Geräts. Es besteht Gefahr für Brand und
+Explosion.
+
+Symbol für Erdungsanschluss.         Schutzausrüstung tragen.
+
+Gerät nicht in den Hausmüll werfen.  Garantierter Schallleistungspegel.
+                                                                                                                          5
+
+SICHERHEITSHINWEISE
+
+                    Vor der Verwendung dieses Gerätes lesen Sie diese Gebrauchsanleitung sorgfältig
+durch und machen Sie sich mit allen Bedienelementen und Funktionen vertraut. Die Nichtbeachtung
+von Sicherheitsvorkehrungen und Hinweisen kann zu schweren Verletzungen, z. B. durch Erstickung
+oder Verbrennungen, sowie zu Sachschäden am Gerät oder an Gegenständen und Personen in der
+unmittelbaren Umgebung führen. Für Schäden, die durch unsachgemäße Verwendung oder
+Missachtung dieser Anleitung entstehen, wird keine Haftung übernommen.
+Bewahren Sie diese Gebrauchsanleitung sorgfältig auf. Geben Sie sie bei Weitergabe des Gerätes an
+andere Personen mit.
+
+Allgemeine Sicherheitshinweise
+• Das Gerät ist primär für den privaten Einsatz konzipiert. Bei gewerblicher, handwerklicher oder
+
+   industrieller Nutzung ist die Garantie des Herstellers ausgeschlossen.
+• Das Gerät ist für die mobile Stromerzeugung im Außenbereich vorgesehen. Eine Verwendung
+
+   außerhalb des bestimmungsgemäßen Gebrauchs ist unzulässig.
+• Das Gerät darf nicht von Kindern unter 16 Jahren verwendet werden.
+• Personen mit eingeschränkten physischen, sensorischen oder geistigen Fähigkeiten oder
+
+   mangelnder Erfahrung dürfen das Gerät nur unter Aufsicht oder nach entsprechender Einweisung
+   benutzen.
+• Das Gerät darf nicht von Personen bedient werden, die müde sind oder unter dem Einfluss von
+   Alkohol, Drogen oder Medikamenten stehen.
+• Das Gerät erzeugt ein elektromagnetisches Feld, das mit aktiven oder passiven medizinischen
+   Implantaten wechselwirken kann. Personen mit solchen Implantaten sollten vor der Verwendung
+   ihren Arzt oder den Hersteller des Implantats konsultieren.
+                                                                                                                          6
+
+Sicherheit für Kraftstoff (Benzin/Diesel/Gas) angetriebene Geräte
+
+• Das Gerät erzeugt giftige Abgase, insbesondere Kohlenmonoxid. Dieses Gas ist farb-, geruchs- und
+   geschmacklos und kann innerhalb kurzer Zeit zu Bewusstlosigkeit oder Tod führen. Das Gerät darf
+   ausschließlich im Freien betrieben werden.
+
+• Achten Sie darauf, dass Abgase nicht durch Luftzug in geschlossene Räume wie Wohnungen, Keller
+   oder Garagen gelangen können.
+
+• Der Generator muss mindestens einen Meter Abstand zu anderen Geräten und brennbaren
+   Materialien haben.
+
+• Verwenden Sie den Generator NICHT in geschlossenen oder schlecht belüfteten Bereichen,
+   Schächten oder Gruben.
+
+• Verwenden Sie den Generator NICHT in explosionsgefährdeten Bereichen.
+
+                    Kraftstoff und seine Dämpfe sind hochentzündlich. Beim Umgang mit Kraftstoff gilt
+absolutes Rauchverbot. Offenes Feuer, Glut, Funken oder elektrische Zündquellen sind strikt zu
+vermeiden. Mobiltelefone dürfen nicht in unmittelbarer Nähe verwendet werden.
+
+                    Bei Verwendung einer Abgasrohrverlängerung ist sicherzustellen, dass diese
+ausschließlich durch eine qualifizierte Fachkraft fachgerecht, sicher und gasdicht installiert wird.
+Undichte Stellen können zum Austritt von Abgasen führen. Es besteht akute Erstickungs- und
+Lebensgefahr durch Kohlenmonoxid. Der Einsatz eines geeigneten CO-Detektors wird dringend
+empfohlen. Die maximal zulässige Länge der Abgasrohrverlängerung darf nicht überschritten werden.
+Eine zu lange oder unsachgemäß installierte Verlängerung kann zu Abgasrückstau, Überhitzung sowie
+zu schweren Schäden am Motor führen.
+
+• Tanken Sie das Gerät ausschließlich im ausgeschalteten und vollständig abgekühlten Zustand und
+   nur im Freien. Öffnen Sie niemals Tank- oder Öl Deckel bei laufendem oder heißem Motor.
+   Verschüttetes Benzin kann sich an heissen Motorteilen entzünden.
+
+• Verwenden Sie nur geeignete Kraftstoffkanister und einen Trichter. Verschütteter Kraftstoff ist
+   sofort aufzuwischen und vollständig verdampfen zu lassen, bevor das Gerät wieder gestartet wird.
+
+• Vermeiden Sie Haut- und Augenkontakt mit Benzin und Öl. Bei Kontakt mit Haut gründlich mit
+   Wasser abspülen. Bei Augenkontakt sofort einen Arzt aufsuchen.
+
+• Atmen Sie Kraftstoffdämpfe nicht ein.
+• Füllen Sie den Tank nicht bis zum Rand. Kraftstoff benötigt Ausdehnungsraum.
+• Motorteile wie Auspuff oder Motorblock werden während des Betriebs sehr heiß. Berühren Sie das
+
+   Gerät nicht während oder kurz nach dem Betrieb.
+• Entfernen Sie keine Schutzvorrichtungen oder Abdeckungen. Es besteht erhebliche
+
+   Verbrennungsgefahr.
+
+Sicherheit bei Arbeitsvorbereitung
+
+• Arbeiten Sie stets aufmerksam und umsichtig. Achtloses Handeln kann zu schweren Verletzungen
+   führen.
+
+• Bedienelemente und Sicherheitseinrichtungen müssen jederzeit gut zugänglich sein.
+• Defekte Schutzvorrichtungen, Abdeckungen oder Bauteile dürfen nicht verwendet werden und
+
+   müssen vor Inbetriebnahme instandgesetzt oder ersetzt werden.
+                                                                                                                          7
+
+• Überprüfen Sie vor jeder Verwendung, ob alle beweglichen Teile und Schalter ordnungsgemäß
+   funktionieren und alle Bauteile korrekt montiert sind.
+
+• Verwenden Sie das Gerät nicht, wenn sich der Ein-/Ausschalter nicht ordnungsgemäß betätigen
+   lässt.
+
+• Stellen Sie vor dem Start sicher, dass sich keine Werkzeuge oder Fremdkörper am oder im Gerät
+   befinden.
+
+Sicherheit bei Verwendung
+
+• Stellen Sie den Generator auf eine stabile, ebene Fläche, um Umkippen oder Kraftstoffaustritt zu
+   vermeiden.
+
+• Der Generator darf unter keinen Umständen direkt oder indirekt mit der elektrischen
+   Hausinstallation oder einem anderen Generator verbunden werden. Eine Rückeinspeisung in das
+   öffentliche Stromnetz kann lebensgefährlich sein.
+
+• Verwenden Sie ausschließlich für den Außenbereich geeignete Verlängerungskabel (mindestens
+   Schutzart IP44).
+
+• Überschreiten Sie niemals die maximale Nennleistung des Generators. Die Nennleistung des
+   Generators muss höher sein als die Gesamtleistung aller angeschlossenen Verbraucher.
+
+• Beachten Sie, dass einige elektrische Geräte beim Einschalten einen Anlaufstrom aufnehmen
+   können, der das 3- bis 5-Fache der angegebenen Nennleistung beträgt.
+
+• Verwenden Sie das Gerät nicht bei Regen, Schnee oder hoher Feuchtigkeit.
+• Bedienen Sie das Gerät nicht mit nassen Händen.
+• Halten Sie unbeteiligte Personen, Kinder und Tiere vom Arbeitsbereich fern.
+• Heben oder kippen Sie das Gerät niemals bei laufendem Motor.
+• Tragen Sie bei Bedarf Schutzbrille und Gehörschutz.
+• Bei staubintensiven Arbeiten ist eine geeignete Atemschutzmaske zu tragen.
+• Der Generator ist nicht für den Betrieb von lebenserhaltenden medizinischen Geräten geeignet.
+• Einige Teile des Generators werden im Betrieb sehr heiss und bleiben auch nach dem Ausschalten
+
+   des Generators für einige Zeit heiss. Berühren Sie diese Teile nicht. Es besteht Verbrennungsgefahr.
+
+Sicherheit bei Wartung
+
+• Schalten Sie das Gerät aus, trennen Sie den Zündkerzenstecker und lassen Sie den Generator
+   vollständig abkühlen, bevor Sie Wartungs-, Reparatur- oder Reinigungsarbeiten durchführen.
+
+• Kontrollieren Sie den Zustand des Gerätes regelmäßig. Verwenden Sie ausschließlich Original-
+   Ersatzteile.
+
+• Stellen Sie sicher, dass nach Wartungsarbeiten alle Schutzvorrichtungen sowie Schrauben und
+   Muttern korrekt montiert und fest angezogen sind.
+
+• Entfernen Sie nach der Wartung alle Werkzeuge und Fremdkörper vom Gerät.
+• Reparaturen dürfen nur von qualifiziertem und autorisiertem Fachpersonal durchgeführt werden.
+                                                                                                                          8
+
+Sicherheit beim Umgang mit Batterie
+
+• Batterie (soweit vorhanden) darf nur mit einem geeigneten Gerät in einem gut gelüfteten Raum,
+   fern von Zündquellen geladen werden.
+
+• Sollte aus der Batterie Flüssigkeit austreten, so ist der Körperkontakt mit dieser zu vermeiden. Die
+   Flüssigkeit kann Hautreizungen verursachen. Bei zufälligem Kontakt soll die Kontaktstelle gründlich
+   mit Wasser abgespült werden. Bei Kontakt mit Augen ist sofort ein Arzt aufzusuchen.
+
+• Batterie darf nicht geöffnet werden.
+• Bei einem unsachgemässen Gebrauch können aus der Batterie Dämpfe austreten, die die Atemwege
+
+   reizen können. Sorgen Sie in einem solchen Fall für eine ausreichende Belüftung. Bei Beschwerden
+   ist ein Arzt aufzusuchen.
+
+Sicherheit bei Aufbewahrung und Transport
+
+• Lagern Sie das Gerät nur in gut belüfteten Räumen.
+• Lassen Sie das Gerät vor der Einlagerung vollständig abkühlen.
+• Kippen Sie das Gerät nicht. Es besteht die Gefahr des Austritts von Öl oder Kraftstoff.
+• Benzin und Öl dürfen nur in dafür vorgesehenen, dicht verschlossenen Behältern und fern von
+
+   Zündquellen gelagert werden.
+• Der Zugang zum Gerät und zu Kraftstoffen durch Kinder und unbefugte Personen ist zu verhindern.
+• Transportieren Sie das Gerät nur im ausgeschalteten und vollständig abgekühlten Zustand.
+• Der Kraftstofftank muss vor dem Transport vollständig entleert sein.
+• Sichern Sie das Gerät beim Transport gegen Verrutschen und Umkippen.
+• Kippen Sie das Gerät während des Transports nicht, da Öl- oder Kraftstoffreste austreten können.
+                                                                                                           9
+
+TECHNISCHE DATEN
+
+MOTOR  Model                               HY6500LEK                HY8500LEK              HY8500LEK-T
+       Motortyp
+GENERATOR SETBezeichnung                    R420-V        Benzinmotor, 4-takt, OHV           R500-V
+                             MOTORMax. Leistung Power9.6 kW (13 PS) R500-V              12 kW (16.3 PS)
+       Hubraum
+       Bohrung*Hub                           420 cc            12 kW (16.3 PS)                500 cc
+       Verdichtungsverhältnis              90*66㎜                    500 cc                 94*72㎜
+       Ölfüllmenge OIL                      8.5±0.2                94*72㎜
+       Tankinhalt                                                    9±0.2                    9±0.2
+       Verbrauch bei 50% - 100%               1.1 L                   1.2 L                    1.2 L
+       Betriebsdauer bei 50% - 100%           28 L                    28 L                     28 L
+       Benzin                         2.07 - 3.76 L/Std                                2.59 - 4.46 L/Std
+       Zündkerze                        13.5 – 7.4 Std        2.59 - 4.46 L/Std          10.5 – 6.0 Std
+       Startsystem                                              10.5 – 6.0 Std
+                                            6.0 kW                                      7.2 kW (230V) /
+       Nennleistung                                       Bleifreies Benzin 95-Oktan     10 kVA (400V)
+                                            6.5 kW                    F6RTC             7.7 kW (230V) /
+       Max. Leistung                            1                                       10.6 kVA (400V)
+                                                              Handstart / E-Start
+       Leistungsfaktor                       50 Hz                                           1 / 0.8
+       AC Frequenz                           230 V                  8.0 kW                    50 Hz
+       AC Nennspannung                        26 A                                       230 V / 400 V
+       AC Nennstrom                    2 x 230 V (16 A)             8.5 kW              31.3 A / 11.5 A
+                                       1 x 230 V (32 A)                                 1 x 230 V (32 A)
+       AC Ausgang                      1 x 12 V / 8.3 A                 1               1 x 400 V (16 A)
+                                          12 V, 9 Ah                 50 Hz              1 x 12 V / 8.3 A
+       DC Ausgang                    74.04 dB(A), k=2.47             230 V                 12 V, 9 Ah
+       Batterie                      94.08 dB(A), k=2.82             34.8 A           73.79 dB(A), k=2.47
+       Schalldruckpegel LpA               97 dB (A)*           2 x 230 V (16 A)       93.93 dB(A), k=2.84
+       Schallleistungspegel LwA       750x750x650mm            1 x 230 V (32 A)
+       Garantierter                          89 kg             1 x 12 V / 8.3 A             97 dB (*)
+       Schallleistungspegel LwA                                   12 V, 9 Ah           750x750x650mm
+       Grösse (LxBxH)                                       73.79 dB(A), k=2.47
+       Gewicht                                              93.93 dB(A), k=2.84               97 kg
+
+                                                                   97 dB (*)
+
+                                                              750x750x650mm
+                                                                     96 kg
+
+(*) LwA zeigt den garantierten Schalleistungspegel, geprüft nach 2000/14/EG (2005/88/EC).
+
+Die angegebenen Geräuschwerte sind Emissionswerte und stellen nicht unbedingt sichere
+Arbeitswerte dar. Obwohl es einen Zusammenhang zwischen den Emissions- und
+Expositionsgrenzwerten gibt, können diese nicht zuverlässig verwendet werden, um festzustellen, ob
+weitere Vorsichtsmaßnahmen erforderlich sind. Der tatsächliche Grad der Gefährdung des Bedieners
+kann durch die Beschaffenheit des Arbeitsraumes, sowie weiterer Lärmquellen beeinflusst werden.
+Dazu gehören auch die Anzahl der Maschinen und anderer angrenzender Prozesse, sowie die Dauer,
+über die der Bediener dem Lärm ausgesetzt ist. Je nach Land kann die zulässige Belastungsgrenze
+variieren. Die angezeigten Geräuschwerte sollen dem Benutzer des Gerätes jedoch helfen, eine
+bessere Beurteilung der Gefährdung und des Risikos vorzunehmen.
+GERÄTEKOMPONENTEN                                                                     10
+
+                                                Füllstand Anzeige          Bedienpanel
+                                                               Tankdeckel           Rad
+
+Auspuff
+
+         Zündkerze                              Choke Hebel
+
+Startseil                                                                                         Transportgriff
+                            Luftfilter Gehäuse
+                                                                                                  Kraftstoffventil
+
+                                                                                                  Akku
+                                                                                  Ölfüllstutzen
+                                                                           Stützfüsse
+                                                                                                              11
+
+Bedienpanel 230V
+
+            AC Schutzschalter                        AC Anschluss 230V (32A)
+Display
+                                       AC Sicherung                          LED-Schalter
+
+Zündschloss / Motorschalter *
+
+AC Anschlusse 230V (16A) DC Anschluss                DC Sicherung Erdungsanschluss
+
+Bedienpanel 230V / 400V
+
+            AC Schutzschalter 230V                                         AC Anschluss 400V (16A)
+Display
+                                                     Umschalter 230V-400V
+
+Zündschloss /Motorschalter *           DC Anschluss  AC Schutzschalter 400V   Erdungsanschluss
+                AC Anschluss 230V
+                         DC Sicherung
+
+                                                                           LED-Schalter
+
+* Je nach Ausführung kann der Stromerzeuger mit einem Zündschloss oder einem Motorschlater ausgestattet sein
+                                                                          12
+
+BETRIEBSVORBEREITUNG
+
+Lieferumfang
+• Packen Sie das Gerät und sämtliche Teile aus dem Karton vorsichtig aus.
+
+                   Das Gerät ist schwer. Heben Sie das Gerät nicht allein! Holen Sie sich entsprechende
+Hilfe oder verwenden Sie Hilfsgeräte (z.B. Kran).
+
+                    Das Verpackungsmaterial enthält Kunststoffbeutel, Folien und Kleinteile, die von
+Kindern verschluckt werden können. Es besteht Erstickungsgefahr.
+• Überprüfen Sie, ob alle Teile vollständig und frei von Beschädigungen sind. Folgendes gehört zum
+
+   Lieferumfang:
+
+   - Stromerzeuger
+   - Zubehörset (Zündkerzenschlüssel, Betriebsanleitung)
+   - 2 Räder und Stützfüsse mit Befestigungsschrauben, Muttern und Unterlegscheiben
+Sollten Sie feststellen, dass der Lieferumfang von Ihrem Gerät nicht vollständig oder das Gerät
+beschädigt ist, wenden Sie sich bitte an Ihren Händler.
+
+Räder und Stützfüsse montieren                    Stange mit Stützfüssen
+
+• Stellen Sie den Rahmen auf die Hilfsstützen
+   (nicht im Lieferumfang), um die Stützfüsse
+   und Räder zu montieren.
+
+• Montieren Sie mit zwei Schrauben die
+   Stange mit den Stützfüssen an der
+   Unterseite des Generators.
+
+• Montieren Sie die Räder wie abgebildet.
+   Nutzen Sie dabei die mitgelieferten Schauben.
+
+Batteriekabel anschliessen
+
+• Im Auslieferzustand ist die Batterie nicht, oder nur
+   am Pluspol angeschlossen.
+
+• Vor dem ersten Start schliessen Sie zuerst den roten
+   Pluspol an den Plusanschluss der Batterie an.
+
+• Schliessen Sie anschliessend den schwarzen
+   Minuspol am Minusanschluss der Batterie an.
+
+                    Trennen Sie die Batterie niemals vom Generator ab, wenn dieser eingeschaltet ist.
+Dies kann zum Kurzschluss und Beschädigung des Generators führen, wie auch einen Brand oder
+Stromschlag verursachen.
+                          13
+
+Öl einfüllen
+
+• Schrauben Sie den Deckel des Ölfüllstutzens auf und füllen Sie das frische, saubere Öl (SAE10W-30)
+   ein. Die entsprechende Ölfüllmenge entnehmen Sie der Tabelle mit den technischen Daten.
+
+• Nach ca. 1 Minute prüfen Sie den Ölstand. Achten Sie darauf, dass der Generator dabei waagerecht
+   steht. Der Messstab ist an dem Deckel des Ölfüllstutzens befestigt. Stecken Sie den Deckel des
+   Ölfüllstutzens bis zum Anschlag ein. Nehmen Sie den wieder heraus und kontrollieren Sie den Stand.
+   Bei korrektem Ölstand steht das Öl zwischen der Markierung MAX und MIN.
+
+• Nach dem Erreichen vom geforderten Füllstand schrauben Sie den Deckel wieder fest ein.
+
+Deckel mit Messstab  MAX
+
+                                                                                        MIN
+
+HINWEIS
+
+Verwenden Sie KEIN 2-Takt Öl. Das könnte den Generator schädigen oder seine Lebensdauer deutlich
+verkürzen.
+
+Mischen Sie NICHT verschiedene Arten von Motoröl in diesem Motor.
+
+Verwenden Sie ein 4-Takt-Motoröl, das zertifiziert ist, um die API-Normen zu erfüllen oder zu
+übertreffen: SG, SF oder SAE Bewertung. Das verwendete Öl muss frisch und sauber sein. Vermeiden
+Sie, dass Schmutz oder Staub in das Motoröl gelangt.
+
+In Abhängigkeit von der Umgebungstemperatur wird folgende Viskosität empfohlen:
+
+HINWEIS
+
+Der Generator ist mit einer Niedrigöl-Abschalt-Automatik ausgestattet. Bei einem zu niedrigen Ölstand
+wird der Motor automatisch abgeschaltet. In diesem Fall kontrollieren und füllen Sie das Öl nach und
+starten Sie den Generator neu.
+                                                                                                                         14
+
+Kraftstoff einfüllen
+• Öffnen Sie den Deckel vom Kraftstofftank.
+• Füllen Sie langsam, ggf. durch einen Trichter, sauberen und frischen Kraftstoff ein. Tank nicht
+
+   überfüllen.
+• Schliessen Sie den Deckel wieder zu. Tankvolumen von Ihrem Generator können Sie der Tabelle mit
+
+   den technischen Daten entnehmen.
+
+                   Benzin und seine Dämpfe sind hoch entzündlich! Beim Hantieren mit Benzin besteht
+absolutes Rauchverbot, es darf kein Feuer, Glut oder elektrischer Funken in der Nähe sein. Benutzen
+Sie kein Mobiltelefon. Das Gerät darf nur im abgeschalteten und abgekühlten Zustand und nur im
+Freien getankt werden. Hinweise aus dem Kapitel "Sicherheit für Benzin angetriebene Geräte" sind
+zwingend einzuhalten.
+
+Luftfilter-Kontrolle
+Überprüfen Sie den Luftfilter, um sicherzustellen, dass er sauber und in gutem Zustand ist.
+
+    • Öffnen Sie das Luftfiltergehäuse des Generators.
+    • Nehmen Sie den Luftfilter heraus.
+    • Überprüfen Sie den Luftfilter, reinigen und ersetzen Sie ihn bei Bedarf.
+
+                   Starten Sie den Generator nie ohne Filter. Es kann zu irreparablen Schäden am Motor
+kommen. Ein solcher Schaden wird durch Garantie nicht abgedeckt.
+
+Erdungshinweis
+           Der Generator muss geerdet werden, wenn der angeschlossene elektrische Verbraucher eine
+           Erdung erfordert. Die Erdungsklemme des Generators ist mit dem Rahmen sowie mit allen
+           metallischen, nicht spannungsführenden Teilen des Geräts verbunden.
+
+Ob und in welcher Form eine Erdung erforderlich ist, hängt von der Anwendung, den angeschlossenen
+Verbrauchern sowie den nationalen Vorschriften ab.
+Die Ausführung der Erdung darf ausschließlich durch eine qualifizierte Elektrofachkraft erfolgen.
+                                                                                                                         15
+
+Vergaser-Modifikation für den Betrieb in großer Höhe.
+
+In grosser Höhe ist das standardmässig eingestellte Luft-Kraftstoff-Gemisch des Vergasers zu fett.
+Wenn der Generator in grosser Höhe betrieben wird, sinkt seine Leistung und der Kraftstoffverbrauch
+steigt. Weiterhin bewirkt eine falsche Kraftstoffmischung die Verschmutzung der Kerze und führt zu
+Startschwierigkeiten.
+
+Wenn der Generator dauerhaft in grosser Höhe (über 1000 Meter) betrieben wird, sollte die
+Hauptdüse gewechselt werden oder der Vergaser neu eingestellt werden. Wenden Sie sich dazu an
+Ihren Händler. Die Generatorausgangsleistung sollte entsprechend der Höhe und der
+Umgebungstemperatur angepasst werden. Die Korrekturfaktoren können dem Anhang entnommen
+werden.
+
+                   Wenn der Vergaser für den Betrieb in grosser Höhe modifiziert wurde, ist das Luft-
+Kraftstoff-Gemisch für den Einsatz in normaler Höhe zu mager. Der Betrieb in normaler Höhe kann zu
+einer Überhitzung des Motors und zu schweren Motorschäden führen. Bringen Sie den Vergaser zu
+seiner ursprünglichen Einstellung zurück, bevor Sie den Generator verwenden.
+
+BETRIEB
+
+                   Ihr Gerät wird ohne Öl und Kraftstoff ausgeliefert. Vor Inbetriebnahme müssen Sie
+Öl und Kraftstoff einfüllen. Beim Starten ohne Öl wird der Motor irreparabel beschädigt. Ein solcher
+Schaden ist ausdrücklich von der Garantie ausgeschlossen.
+
+                   Der Generator ist zu erden, wenn der angeschlossene Verbraucher geerdet ist.
+
+                   Das Gerät darf nicht an elektrische Anlagen von Gebäuden angeschlossen werden. Die
+Rückführung vom Strom ist sowohl illegal als auch höchst gefährlich.
+
+                   Im Dauerbetrieb darf die Ausgangsnennleistung des Generators nicht überschritten
+werden. Stellen Sie KEINE Parallelschaltung mit elektrischen Netzanlagen oder anderen Generatoren
+her.
+
+                   Schließen Sie KEINE Verlängerungen an das Auspuffrohr an. Bei einem möglichen
+Leck besteht höchste Erstickungsgefahr.
+
+Wenn ein Verlängerungskabel erforderlich ist, achten Sie darauf, dass Sie ein widerstandsfähiges,
+gummiisoliertes, flexibles Kabel verwenden (gemäss IEC245 oder gleichwertigen Normen). Die
+maximal zulässige Länge des Verlängerungskabels hängt vom Kabelquerschnitt ab:
+
+    - Max. 60m für Kabel mit einem Querschnitt von 1.5 mm2
+    - Max. 100m für Kabel mit einem Querschnitt von 2.5 mm2
+
+Andere elektrische Kabeln oder Leitungen dürfen nicht verwendet werden.
+                                                                                                                         16
+
+HINWEIS
+
+Die AC-Steckdosen und DC-Klemmen dürfen gleichzeitig verwendet werden. Zahlreiche Verbraucher
+benötigen zum Start bis zu 5-mal mehr als ihre Nennleistung. Achten Sie darauf, dass bei die
+Gesamtleistung des Generators durch die angeschlossenen Verbraucher nicht überschritten wird.
+
+HINWEIS
+
+Starten Sie den Generator NIE unter Belastung. Bevor Sie den Motor starten, trennen Sie die
+angeschlossenen Verbraucher von der AC-Steckdose und DC-Klemme ab.
+
+Starten des Generators – mit dem Startseil
+
+Zum Starten vom Generator mit dem Startseil gehen Sie wie folgt vor:
+
+• Drehen Sie den Kraftstoffventil in die Position «ON».
+• Schalten Sie den Schutzschalter vor dem Start in die Position «OFF».
+• Wählen Sie mit dem Spannungsschalter die gewünschte Spannung 230V oder 400V (nur bei 3-
+
+   phasen Generator möglich).
+• Bei einem Kaltstart stellen Sie den Choke in Position «OFF/CLOSED». Bei warmem Motor kann Choke
+
+   in der Position «ON/OPEN» bleiben.
+• Bewegen Sie das Zündschloss / den Motorschalter in die Position «ON».
+• Ziehen Sie das Startseil leicht an, bis Sie einen Widerstand spüren. Ziehen Sie dann kräftig an dem
+
+   Seil. Wiederholen Sie den Vorgang, bis Generator startet.
+
+                   Führen Sie das Startseil langsam von Hand zurück. Lassen Sie das Startseil NICHT
+zurückfedern.
+
+                   Das Starten des Generators mit dem Startseil ist sehr kraftaufwendig. Diese
+Startoption sollte bei Generatoren mit E-Start nur im Ausnahmefall verwendet werden.
+
+Starten des Generators – elektrisch
+
+Zum Starten vom Generator elektrisch gehen Sie wie folgt vor:
+
+• Drehen Sie den Kraftstoffventil in die Position «ON».
+• Schalten Sie den Schutzschalter vor dem Start in die Position «OFF».
+• Wählen Sie mit dem Spannungsschalter die gewünschte Spannung 230V oder 400V (nur bei 3-
+
+   phasen Generator möglich).
+• Bei einem Kaltstart stellen Sie den Choke in Position «OFF/CLOSED». Bei warmem Motor kann Choke
+
+   in Position «ON/OPEN» bleiben.
+• Bewegen Sie das Zündschloss / den Motorschalter in die Position «ON».
+                                                                                                                         17
+
+• Drucken Sie das Zündschloss / den Motorschalter in die Position «START» und halten Sie das
+   Zündschloss / den Motorschalter kurz in dieser Position, bis Generator startet. Lassen Sie das
+   Zündschloss / den Motorschalter in die Position «ON» zurückkehren.
+
+                   Wenn der Generator nicht innerhalb von 5 Sekunden startet, unterbrechen Sie den
+Startvorgang und warten Sie mindestens eine halbe Minute, bevor Sie den nächsten Startversuch
+unternehmen. Nach 3-maligem Startversuch lassen Sie den Anlasser für 10 Minuten abkühlen, bevor
+Sie weitere Startversuche unternehmen.
+
+• Nach dem Start lassen Sie den Generator für 2 Minuten warmlaufen.
+• Nach dem Warmlaufen des Motors stellen Sie den Choke langsam in Position «ON/OPEN»
+• Schliessen Sie den Verbraucher an die Dose des Generators an.
+• Aktivieren Sie die Schutzschalter. Der Verbraucher wird nun mit Strom versorgt.
+
+                   Die Nennleistung des Generators muss höher sein als die Gesamtleistung aller
+angeschlossenen Verbraucher. Beachten Sie, dass die Leistungsaufnahme beim Start einiger
+Verbraucher das 3-5 fache der angegebenen Nennleistung betragen kann!
+
+DC Anwendung
+
+Die DC-Klemme darf zum Laden einer 12V-Batterie verwendet werden.
+
+                   Bevor Sie die Ladekabel an eine Batterie anschließen, die in einem Fahrzeug installiert
+ist, sollten Sie zuerst das geerdete Fahrzeugkabel (-) von der Batterie trennen. Das verhindert die
+Funkenbildung oder einen Kurzschluss, wenn das Kabel versehentlich den Fahrzeugrahmen oder die
+Karosserie des Fahrzeugs berührt.
+
+    • Verbinden Sie die DC-Buchse mit den Batterieklemmen mittels des Ladekabels. Unbedingt die
+         Polarität der Batterie und des Generators beachten. Beim Verwechseln der Polarität können
+         die Batterie und der Generator beschädigt werden. Verbinden Sie die rote Klemme immer an
+         den (+) Pol und die schwarze Klemme an den (-) Pol.
+
+                   Um zu vermeiden, dass Funken an den Klemmen der Batterie entstehen, schließen Sie
+zunächst die Ladekabel an die Batteriepole und dann an den Generator an. Wenn Sie die Kabel
+trennen, tun Sie dies zuerst am Generator.
+
+HINWEIS
+
+Starten Sie den Motor des Fahrzeugs nicht, wenn der Generator noch an die Batterie angeschlossen
+ist, da der Generator sonst beschädigt wird.
+                                                                                                                         18
+
+                   Ladezeiten und Sicherheitshinweise des Batterieherstellers sind zu beachten.
+- Der Akku darf nur in einem gut belüfteten Raum, fern von Zündquellen aufgeladen werden.
+- Akkus, die länger als 12 Monate in einem ungeladenen Zustand aufbewahrt wurden, sind
+
+    höchstwahrscheinlich defekt und dürfen nicht mehr verwendet werden.
+- Sollte aus dem Akku die Flüssigkeit (Säure) austreten, so ist der Körperkontakt mit dieser zu
+
+    vermeiden. Die Flüssigkeit kann Hautreizungen verursachen. Bei zufälligem Kontakt soll die
+    Kontaktstelle gründlich mit Wasser abgespült werden. Beim Kontakt mit Augen sofort gründlich
+    mit Wasser spülen und einen Arzt aufsuchen.
+- Durch die ausgetretene Flüssigkeit (Säure) verschmutzte Teile des Gerätes oder Kleider sollen
+    gereinigt oder ausgetauscht werden. Tragen Sie beim Reinigen Schutzhandschuhe und
+    Schutzbrille.
+- Bei einem unsachgemässen Gebrauch oder Beschädigung können aus dem Akku Dämpfe
+    austreten, die die Atemwege reizen können. Sorgen Sie in einem solchen Fall für eine ausreichende
+    Belüftung. Bei Beschwerden ist ein Arzt aufzusuchen.
+- Zugang zur Batterie durch Kinder und Unbefugte ist zu verhindern.
+
+HINWEIS
+Die DC-Klemme und AC-Anschluss dürfen gleichzeitig verwendet werden. Bei Überlastung des
+Generators löst der Überlastschutz aus. Der Druckknopf der DC Sicherung springt dabei heraus. In
+einem solchen Fall reduzieren Sie die Belastung, indem Sie die Anzahl der Verbraucher reduzieren,
+warten Sie einige Minuten lang und drucken Sie den Druckknopf DC Sicherung wieder ein.
+
+                                                             DC Sicherung
+
+Öl-Niedrigstand-Schutz
+Der Öl-Niedrigstand-Schutz wurde entwickelt, um Motorschäden zu verhindern, die durch eine
+unzureichende Ölmenge im Kurbelgehäuse verursacht werden können. Bevor der Ölstand im
+Kurbelgehäuse einen sicheren Grenzwert unterschreitet, schaltet das Öl-Niedrigstand-Warnsystem
+den Motor automatisch ab. Wenn der Öl-Niedrigstand-Schutz den Motor abschaltet, überprüfen Sie
+den Ölstand, füllen Sie Öl nach und starten Sie den Generator wieder.
+                                                                                                                         19
+
+Überlastschutz
+Je nach Modell sind Generatoren mit einem Überlastschutzschalter ausgestattet. Wenn der Generator
+überlastet wird oder das angeschlossene Gerät einen Kurzschluss hat, springt der Schutzschalter
+heraus. Die Stromabgabe an dem Anschluss wird dabei unterbrochen.
+In einem solchen Fall reduzieren Sie die Anzahl der elektrischen Verbraucher, bzw. entfernen Sie die
+defekten Verbraucher. Schalten Sie den Überlastschalter wieder ein. Die Stromversorgung wird
+wiederhergestellt.
+
+                   Beim Start des Generators, Anschliessen oder Abklemmen der Verbraucher sollte der
+Schutzschalter in die Position «OFF» geschaltet werden, um die Versorgung der Steckdosen mit dem
+Strom zu deaktivieren. Missachten dieser Anweisung kann zur Beschädigung von AVR führen.
+
+Display-Anzeige
+Der Generator ist mit einem Display ausgestattet, der die Spannung, die Frequenz und die Betriebszeit
+anzeigt. Verwenden Sie den Umschalter (1), um die gewünschte Funktion anzuzeigen.
+
+Ausschalten des Generators
+• Schalten Sie die Verbraucher aus.
+• Schalten Sie den Schutzschalter in die Position «OFF», um die Stromversorgung zu unterbrechen.
+• Trennen Sie den Verbraucher von der Dose des Generators ab.
+• Lassen Sie den Motor für 2-3 Minuten ohne Last laufen, damit sich der Generator etwas abkühlt.
+• Schalten Sie den Motor aus, indem Sie das Zündschloss / den Motorschalter in Position «OFF»
+
+   drehen.
+• Drehen Sie den Kraftstoffventil wieder zu.
+
+HINWEIS
+In einem Notfall schalten Sie den Generator dadurch aus, dass Sie das Zündschloss / den Motorschalter
+in Position «OFF» stellen.
+                                                                                                             20
+
+PFLEGE UND WARTUNG
+
+Für eine lange, sichere und zuverlässige Nutzung wird eine regelmässige Pflege und Wartung dringend
+empfohlen.
+
+                   Das Gerät darf nur im ausgeschalteten und abgekühlten Zustand gepflegt und
+gewartet werden. Beachten Sie weitere Sicherheitshinweise aus diesem Handbuch.
+
+Es dürfen keine Manipulationen am Gerät und den Steuerelementen des Motors vorgenommen
+werden. Die Werkseinstellungen dürfen nicht verändert werden.
+
+                   Bringen Sie das Zündschloss / den Motorschalter in die Position «OFF», bevor Sie mit
+der Wartung beginnen. Entfernen Sie den Stecker von der Zündkerze.
+
+Reinigung und Inspektion
+
+• Reinigen Sie Ihr Gerät NIE mit einem Hochdruckreiniger oder Pressluft. Benutzen Sie insbesondere
+   zur Reinigung von Plastikteilen keine Chemikalien, Benzin oder Lösungsmittel. Dies kann unter
+   Umständen zur Schädigung von diesen Teilen sowie vom Schutzlack führen.
+
+• Überprüfen Sie regelmässig, ob alle Schrauben, Muttern und Bolzen richtig angezogen sind.
+• Prüfen Sie, ob alle Schutzvorrichtungen und Abdeckungen richtig angebracht und funktionsfähig
+
+   sind. Beschädigte oder abgenutzte Teile müssen durch Originalzubehör ersetzt werden.
+• Wir empfehlen jährliche Überprüfung / Wartung des Gerätes durch einen Fachbetrieb.
+
+Wartungsplan                                Vor jeder  Nach den       Alle           Alle              Alle
+                                            Nutzung    ersten 20  50 Stunden
+                    Betriebszeit                       Stunden
+
+                                                                                     100 Stunden 300 Stunden
+
+                                  prüfen    x
+
+Motoröl                                                x          x
+
+                                  wechseln
+
+                     prüfen / reinigen      x
+
+Luftfilter                                                        x (*)
+
+                                  wechseln
+
+Kraftstofffilter /   prüfen / reinigen                 x                             x
+Filtersieb                ersetzen
+                                                                                                       x
+
+Absetzbecher                      Reinigen                                           x
+
+Zündkerze            prüfen / ersetzen                            x
+
+Kraftstoffventil     prüfen / nachstellen                                                              x
+Funkenfänger                reinigen
+(falls vorhanden)           Reinigen                                                 x
+Kraftstofftank
+                                                                  Alle 2 Jahre (**)
+
+Brennkammer                       Reinigen                        Alle 2 Jahre (**)
+
+Kraftstoffleitungen  Überprüfen                        Alle 2 Jahre (bei Bedarf austauschen) (**)
+
+(*) Bei Einsatz in staubigen Bereichen häufiger warten. (**) Wartung durch Fachpersonal erforderlich.
+                          21
+
+                   Zur Durchführung der Wartungsarbeiten müssen geeignete Werkzeuge und
+Originalzubehör eingesetzt werden. Die Wartungsarbeiten sind nur durch geschultes Personal
+durchzuführen.
+
+Ölwechsel
+
+• Schalten Sie den Generator ein und lassen Sie ihn ca. 2-3 Minuten laufen, damit das Öl warm wird.
+   Achten Sie darauf, dass der Motor nicht zu lange läuft und das Öl nicht zu heiss wird. Es besteht
+   sonst Verbrennungsgefahr.
+
+• Stellen Sie einen geeigneten Auffangbehälter unter die Ölablassschraube.
+• Schrauben Sie die Ölablassschraube und den Deckel des Ölfüllstutzens auf und lassen Sie das Öl
+
+   möglichst komplett in den bereitgestellten Auffangbehälter auslaufen. Der Generator kann dazu
+   leicht geneigt werden.
+
+Deckel mit Messstab  MAX
+
+                                         Ölablassschraube MIN
+
+• Drehen Sie die Ölablassschraube wieder ein.
+• Füllen Sie frisches, sauberes Öl (SAE10W-30) ein. Füllmenge entnehmen Sie der Tabelle mit den
+
+   technischen Daten.
+• Nach ca. 1 Minute prüfen Sie den Ölstand. Achten Sie darauf, dass der Generator dabei waagerecht
+
+   steht. Der Messstab ist an dem Deckel des Ölfüllstutzens befestigt. Stecken Sie den Deckel des
+   Ölfüllstutzens bis zum Anschlag ein. Nehmen Sie den wieder heraus und kontrollieren Sie den Stand.
+   Bei korrektem Ölstand steht das Öl zwischen der Markierung MAX und MIN.
+• Nach dem Erreichen vom geforderten Füllstand schrauben Sie den Deckel wieder fest ein.
+
+HINWEIS
+Altöl und Ölgebinde müssen gesammelt und bei einer Entsorgungsstelle vor Ort abgegeben werden.
+Beachten Sie Hinweise auf der Seite 12 in dieser Anleitung.
+
+Luftfilter Reinigung/Wechsel
+
+Ein verschmutzter Luftfilter behindert die Luftzufuhr in den Brennraum des Motors. Reinigen oder
+ersetzen Sie den Luftfilter regelmässig, insbesondere wenn der Generator in einer staubigen
+Umgebung arbeitet.
+                                                                                                       22
+Luftfilterdeckel
+
+Luftfilter
+
+            Schraube
+
+• Drehen Sie die Schraube des Ölfiterdekels auf und öffnen Sie den Luftfilterdeckel.
+• Nehmen Sie den Luftfilter heraus.
+• Tauschen oder reinigen Sie den Filter.
+• Zur Reinigung kann Wasser oder ein nicht brennbares Lösungsmittel mit hohem Siedepunkt
+
+    verwendet werden. Lassen Sie den Filter im Anschluss komplett trocknen.
+• Tränken Sie den Luftfilter leicht mit Öl und drücken Sie das überschüssige Öl heraus.
+• Setzen Sie den Luftfilter in das Gehäuse ein und schrauben Sie den Luftfilterdeckel wieder ein.
+
+                   Verwenden Sie zur Reinigung kein Benzin oder Lösungsmittel. Diese sind unter
+bestimmten Bedingungen brennbar und explosionsgefährlich.
+
+                   Betreiben Sie den Generator niemals ohne Luftfilter. Verschmutze Luft kann zum
+erhöhten Motorverschleiß führen.
+
+Kraftstofffilter reinigen
+
+Der Kraftstofffilter/Sieb befindet sich in der Einfüllöffnung des Kraftstofftanks. Beim Reinigen
+verwenden Sie kraftstoffresistente Handschuhe. Halten Sie ein saugfähiges Wischtuch bereit. Tragen
+Sie eine Schutzbrille.
+
+• Reinigen Sie die Fläche um den Tankdeckel.
+• Öffnen Sie den Tankdeckel und nehmen Sie den Filter / Sieb heraus.
+• Reinigen Sie den Filter mit Brennspiritus oder Ethanol und trocknen Sie ihn mit einem Tuch.
+• Setzen Sie den Filter in die Tanköffnung und schliessen Sie den Deckel.
+
+Auswechseln der Batterie
+
+                   Beachten Sie die Sicherheitshinweise zum Laden und Aufbewahren von Batterien
+aus diesem Handbuch!
+
+    • Lösen Sie die Batteriehalterung.
+    • Entfernen Sie von der Batterie zuerst das schwarze Kabel vom Minuspol (-) und anschliessend
+
+         das rote Kabel vom Pluspol (+).
+                              23
+
+    • Nehmen Sie die alte Batterie heraus und setzen Sie eine neue ein. Es wird eine Batterie mit
+         12V / 9Ah und maximaler Grösse von 150 x 87 x 105 mm benötigt.
+
+    • Schliessen Sie das rote Kabel an den Pluspol (+) und anschliessend das schwarze Kabel an den
+         Minuspol (-) an.
+
+    • Montieren Sie die Batteriehalterung.
+
+                   Die Batterie wird während des Generatorbetriebs automatisch aufgeladen. Wenn der
+Generator über längere Zeit nicht betrieben wird, muss die Batterie vor der Einlagerung aufgeladen
+werden. Zum Aufladen der Batterie mit einem externen Ladegerät, muss die Batterie aus dem
+Generator ausgebaut werden.
+
+Zündkerzen Wartung
+
+Empfohlene Zündkerze:  F6RTC
+
+Überprüfen Sie den Zündkerzenabstand und reinigen Sie die Kohlenstoffablagerung an der Unterseite
+der Zündkerze.
+
+• Entfernen Sie den Zündkerzenstecker.
+• Reinigen Sie die Kohlenstoffablagerung an der Zündkerze.
+• Schrauben Sie die Zündkerze mit dem Zündkerzenschlüssel heraus.
+• Kontrollieren Sie die Zündkerze. Wechseln Sie die Zündkerze aus, wenn der Isolator gerissen
+
+    oder abgebrochen ist. Reinigen Sie die Elektroden der Zündkerze mit einer Stahlbürste, wenn
+    sie weiterverwendet werden soll.
+
+                                                                           0.6 – 0.7 mm
+
+    • Messen Sie den Abstand zwischen den Elektroden. Der Abstand soll zwischen 0.6-0.7 mm
+         betragen. Stellen Sie den Spalt ein, indem Sie die Elektrode vorsichtig biegen.
+
+    • Schrauben Sie geprüfte oder neue Zündkerze vorsichtig von Hand ein, um Gewinde nicht zu
+         beschädigen. Eine neue Zündkerze sollte mit einem Kerzenschlüssel eine halbe Umdrehung
+         angezogen werden. Eine gebrauchte Zündkerze sollte mit einem Kerzenschlüssel 1/8 bis 1/4
+         Umdrehung angezogen werden.
+
+    • Setzen Sie den Zündkerzenstecker wieder auf.
+
+HINWEIS
+
+Die Zündkerze muss fest angezogen sein. Bei falscher Montage kann der Zylinderkopf beschädigt
+werden. Dieser mögliche Schaden wird nicht durch Garantie abgedeckt.
+
+                   Verwenden Sie niemals eine Zündkerze, die nicht für den erforderlichen
+Wärmebereich zugelassen ist.
+                                                                        24
+
+Wartung des Funkenfängers (falls vorhanden)
+
+Der Funkenschutz befindet sich im Auspuffrohr. Er muss alle 50 Betriebsstunden gereinigt und alle 100
+Betriebsstunden gewartet oder getauscht werden.
+
+    • Entfernen Sie nach dem Abkühlen des Motors den Funkenfänger aus dem Auspuff.
+    • Kohlenstoffablagerungen des Funkenfängers mit einer Drahtbürste entfernen. Wenn der
+
+         Funkenfänger abgenutzt ist, ersetzen Sie ihn.
+    • Bauen Sie den Funkenschutz wieder ein.
+
+Absetzbecher reinigen                                                   Kraftstoffventil
+
+    • Stellen Sie den Kraftstoffventil in Position «CLOSED».
+    • Schrauben Sie den Absetzbecher ab.
+    • Reinigen Sie den Absetzbecher, Sieb und O-Ring in einem nicht
+
+         brennbaren Lösungsmittel mit einem hohen Siedepunkt.
+    • Montieren Sie den Absetzbecher, Sieb und O-Ring wieder.
+
+HINWEIS                                                                 Sieb
+                                                                                          O-Ring
+Nach der Montage überprüfen Sie auf Dichtigkeit den Raum zwischen
+dem Vergaser und der Absetztasse. Öffnen Sie dazu den Kraftstoffventil  Absetzbecher
+und lassen Sie das Benzin in den Vergaser einlaufen. Nach der Prüfung
+schliessen Sie den Kraftstoffventil wieder zu.
+
+TRANSPORT UND LAGERUNG
+
+                   Verhindern Sie, dass aus dem Generator das Benzin herausläuft. Vergewissern Sie sich,
+dass sich der Kraftstoffventil und das Zündschloss / der Motorschalter nach dem Ausschalten des
+Generators, beim Transport und bei der Lagerung des Generators in der Position «CLOSED» / «OFF»
+befinden.
+
+Transport des Generators
+• Schalten Sie den Generator aus und lassen Sie ihn komplett abkühlen.
+• Schliessen Sie das Kraftstoffventil und bringen Sie das Zündschloss / den Motorschalter in die
+
+   Position «OFF», um unbeabsichtigte Anlaufen des Generators zu verhindern.
+• Transportieren Sie den Generator nicht mit einem überfüllten Tank.
+                                                                                                                         25
+
+• Starten Sie den Generator NICHT im Inneren des Transportfahrzeugs. Der Generator darf nur in
+   einem offenen und gut belüfteten Bereich eingesetzt werden.
+
+• Vermeiden Sie direkte Sonneneinstrahlung, wenn der Generator in einem geschlossenen
+   Transportfahrzeug transportiert wird. Hohe Temperaturen im Inneren des Transportfahrzeugs
+   können zum Verdampfen vom Kraftstoff und einer Explosion führen.
+
+• Lassen Sie den Kraftstoff komplett ab, wenn der Generator auf rauen Straßen transportiert wird.
+
+Kurzzeitige Lagerung des Generators
+
+• Der Generator sollte sauber und trocken in einem geschlossenen und gut belüfteten Raum,
+   ausserhalb der Reichweite von Kindern, aufbewahrt werden.
+
+• Schliessen Sie den Kraftstoffhahn und bringen Sie das Zündschloss / den Motorschalter in die
+   Position «OFF», um unbeabsichtigte Anlaufen des Generators zu verhindern.
+
+• Das Gerät sollte sich vor der Einlagerung vollständig abkühlen.
+
+Langzeitige Lagerung des Generators
+
+Wird das Gerät über längere Zeit nicht verwendet, z.B. über die Wintermonate, so ist Folgendes zu
+beachten:
+
+• Öffnen Sie den Kraftstoffhahn und öffnen Sie den Tankdeckel.
+• Schrauben Sie die Ablassschraube am Vergaser auf und lassen Sie das komplette Benzin aus dem
+
+   Kraftstofftank und den Leitungen in einen geeigneten Benzinkanister ablaufen.
+• Schrauben Sie die Ablassschraube am Vergaser wieder zu.
+• Schliessen Sie den Kraftstoffhahn wieder zu.
+
+                   Benzin ist hochexplosiv und brennbar. Von offenen Flammen und allen anderen
+Zündquellen fernhalten.
+
+• Schmieren Sie das Gewinde des Tankdeckels mit etwas Öl und drehen Sie den Tankdeckel zu.
+• Wechseln Sie das Motoröl.
+• Schrauben Sie die Zündkerze mit dem Zündkerzenschlüssel heraus und gießen Sie einen Esslöffel
+
+   sauberes Motoröl in den Zylinder. Drehen Sie den Motor mehrmals, in dem Sie langsam am Startseil
+   ziehen, um das Öl zu verteilen.
+• Setzen Sie die Zündkerze wieder ein. Montieren Sie den Zündkerzenstecker und die Abdeckungen.
+• Ziehen Sie den Startseil langsam an, bis Sie Widerstand spüren. Dabei bewegt sich der Kolben in
+   seine obere Position und verschliesst das Ein- und Auslassventil. In dieser Stellung ist das
+   Motorinnere am besten vor Korrosion geschützt.
+• Laden Sie die Batterie auf.
+• Bauen Sie die Batterie ab und bringen Sie diese zu einem warmen und trockenen Lagerort.
+
+                   Wenn das Gerät nicht regelmässig betrieben wird, sollte es 2- bis 3-mal pro Jahr für
+10-20 Minuten in Betrieb genommen werden. So stellen Sie sicher, dass das Gerät in einem Bedarfsfall
+sofort und sicher einsatzfähig ist.
+                                                                                                                         26
+
+KONFORMITÄT
+
+Wir erklären in alleiniger Verantwortung, dass die von unserem Werk in Serienfertigung hergestellten
+Geräte:
+HY6500LEK (Typ Nr. R6000DB2)
+HY8500LEK (Typ Nr. R8500DB2)
+HY8500LEK-T (Typ Nr. R8500DTB2)
+
+den Bestimmungen der folgenden EU-Richtlinien entsprechen:
+2006/42/EG Maschinenrichtlinie
+2014/35/EU Niederspannungsrichtlinie (LVD)
+2014/30/EU EMV-Richtlinie
+2000/14/EG Richtlinie über Geräuschemissionen im Freien
+einschließlich der Änderungsrichtlinie 2005/88/EG
+
+Angewendete harmonisierte Normen und weitere technische Normen:
+
+ISO 8528-13:2016, EN 60204-1:2018, EN 55012:2007+A1:2009, EN IEC 61000-6-1:2019,
+EN ISO 3744:2010, ISO 8528-10
+Garantierter Schallleistungspegel LwA=97 dB(A)
+
+Die Geräuschbewertung gemäß Richtlinie 2000/14/EG wurde durch ISET S.r.l., Via Donatori di Sangue 9, 46024 Moglia (MN),
+Italien durchgeführt.
+
+Unterlagen werden aufbewahrt am Sitz des Herstellers: HPP Pro GmbH, Gottlieb-Daimler-Strasse 37,
+DE-28816 Stuhr.
+
+------------------------
+
+Dr. E. Ilinich (Managing Director), Stuhr 25.01.2022
+                                                           27
+
+PROBLEMBEHEBUNG
+
+                   Wenn Sie am Gerät arbeiten, achten Sie unbedingt darauf, dass das Gerät
+ausgeschaltet und abgekühlt ist. Bringen Sie das Zündschloss / den Motorschalter in die Position
+«OFF», um unbeabsichtigtes Anlaufen des Generators zu verhindern.
+
+Generator          Mögliche Ursachen                                        Behebung
+startet nicht      Nicht genügend Kraftstoff               Kraftstoff nachfüllen
+                   Kraftstoffventil geschlossen            Kraftstoffventil öffnen
+Generator          Geringer Ölstand                        Öl nachfüllen
+startet schlecht   Batterie leer (nur bei Modellen mit     Batterie aufladen
+oder läuft         Batterie)
+unrund, laut       Luft in den Kraftstoffleitungen         Kraftstoffleitungen entlüften
+                   Zündkerze nicht angeschlossen           Zündkerze anschliessen
+Generator          Zündkerze feucht.                       Zündkerze ausbauen und trocknen.
+liefert kein oder  Luftfilter verschmutzt                  Luftfilter reinigen / austauschen
+zu wenig Strom     Vergaser defekt/verschmutzt             Tauschen/reinigen
+                   Feuchtigkeit im Treibstoff              Treibstoff absaugen, frischen
+                                                           Treibstoff einfüllen
+                   Löse, nicht befestigte Teile,           Teile richtig befestigen, Schrauben
+                   Abdeckungen                             nachziehen
+                   Schutzschalter steht in Position «OFF»  Schutzschalter in Position «ON» stellen
+                   Überlastschalter aktiviert (Nur bei     Verbraucherlast reduzieren,
+                   Modellen mit Überlastschalter)          Überlastschalter deaktivieren
+                   AVR defekt                              Servicepartner kontaktieren
+                                                                                                                         28
+
+GARANTIE
+
+Die HYUNDAI Inverter Stromerzeuger haben eine gesetzlich vorgeschriebene Gewährleistungsfrist von
+2 Jahren. Darüber hinaus übernimmt der Hersteller eine 24-monatige aber maximal auf 500
+Betriebsstunden begrenzte Garantie ab Kaufdatum des Gerätes.
+
+Die Garantie beginnt mit der ersten Rechnungsausstellung. Garantieansprüche sind direkt an den
+Hersteller zu richten. Die Garantie ist in Deutschland, Luxemburg und Österreich gültig.
+
+Die Garantie erstreckt sich auf die Behebung von Material- und/oder Herstellungsfehlern, sofern diese
+bereits bei der Auslieferung des Produktes vom Verkäufer an den Endkunden vorlagen. Ansprüche aus
+dieser Garantie können ausschliesslich vom Endkunden geltend gemacht werden. Der Endkunde hat
+ausschliesslich Anspruch auf die Nachbesserung des Fehlers durch Reparatur oder Ersatz des
+Produktes. Der Hersteller ist berechtigt, über die Art und Weise der Maßnahme zur Nachbesserung
+des Fehlers eigenständig zu entscheiden. Darüber hinaus kann der Endkunde keine weiteren
+Ansprüche gegenüber dem Hersteller geltend machen. Das gilt insbesondere für Schadens- oder
+Aufwendungsersatzansprüche, Rücktritt vom Kaufvertrag oder Minderung des Kaufpreises. Erbrachte
+Garantieleistungen bewirken keine Verlängerung der Garantiezeit oder eine neue Garantiezeit auf
+ersetzte oder instandgesetzte Teile.
+
+Verschleißteile sind von der Garantie ausgeschlossen. Dazu gehören schneidende oder zerkleinernde
+Teile (z.B. Messer, Klingen, Sägeblätter, Schnecken, Schneidfäden, Bürsten),
+Kraftübertragungselemente (z.B. Riemen, Ketten, Seile, Bowdenzüge), Beleuchtungselemente (z.B.
+Glühbirnen, Lampen), Bereifung, Ketten, Rollen, Führungsschienen, Zündkerzen, Zündkerzenstecker,
+Kohlebürsten, jegliche Filter, Lager- und Wellendichtringe, Brems- und Dämpfungselemente,
+Starterbatterien. GARANTIE FÜR AKKUS BETRÄGT 6 MONATE.
+
+Garantieansprüche sind ausgeschlossen, wenn das Produkt unsachgemäß oder übermäßig gebraucht
+wurde, die vorgeschriebenen Wartungsinterwale nicht eingehalten wurden, das Produkt nicht
+fachgerecht montiert und/oder gewartet wurde, nicht originale oder gebrauchte Ersatzteile
+verwenden wurden, in das Produkt eingegriffen wurde bzw. am Produkt Änderungen vorgenommen
+wurden, nicht geeignete, qualitativ schlechte oder veraltete Kraft- und Schmierstoffe verwendet
+wurden, die Dosierung der Kraft- und Schmierstoffe falsch erfolgte, das Produkt durch die äußeren
+Umwelt- oder Krafteinwirkungen beschädigt wurde, bei den zu beanstandeten Mängeln es sich um die
+üblichen Gebrauchsspuren wie Kratzer, Dellen, Lackschäden, leichten Rostbildungen handelt, die
+Mängel bereits beim Kauf dem Endkunden bekannt waren.
+
+Die Rechte des Verbrauchers aus der gesetzlichen Gewährleistung werden durch die Garantie nicht
+berührt bzw. nicht eingeschränkt.
+
+Unsere Produkte werden unter strengsten Qualitätsanforderungen produziert. Sollte Ihr Gerät jedoch
+unerwarteter Weise ausfallen, bedauern wir das sehr. Garantiefälle können unter folgender Adresse
+gemeldet werden:
+
+https://www.hyundaipower-de.com/meldung-garantiefall
+
+Ihre Rechnung gilt als Garantieschein, bitte bewahren Sie diese sorgfältig auf.
+                                                                                                                         29
+
+Originalteile können jederzeit beim Servicepartner oder im Web-Shop des Herstellers
+(www.hyundaipower-de.com) bestellt werden. Geben Sie dazu die Bezeichnung und die
+Seriennummer des Gerätes an.
+
+ENTSORGUNG
+
+Die Verpackung enthält wiederverwertbaren Stoffe und muss umweltgerecht entsorgt werden. Auch
+Ihr nicht mehr gebrauchsfähiges elektrisches Gerät, samt Akku muss gemäss europäischer Richtlinie
+2002/96/EG getrennt von dem Hausmüll gesammelt und einer umweltgerechten Wiederverwertung
+zugefügt werden. Der Besitzer muss sich um eine umweltgerechte Entsorgung über eine
+entsprechende Entsorgungsstelle kümmern.
+
+Es ist kein Hausmüll! Informieren Sie sich über die entsprechenden Sammelstellen bei der örtlichen
+Behörde oder Ihrem Händler. Altöl und Ölgebinde müssen bei einer geeigneten Entsorgungsstelle vor
+Ort gesammelt und entsorgt werden.
+
+Hinweis zur Entsorgung elektronischer Komponenten (falls vorhanden)
+
+Die nachfolgenden Hinweise richten sich an private Haushalte, die Elektro- und/ oder Elektronikgeräte
+nutzen. Bitte beachten Sie diese wichtigen Hinweise im Interesse einer umweltgerechten Entsorgung
+von Altgeräten sowie Ihrer eigenen Sicherheit.
+
+Hinweise zur Entsorgung von Elektro- und Elektronik(alt)geräten und zur Bedeutung des Symbols nach
+Anhang 3 zum ElektroG
+
+               Besitzer von Altgeräten haben diese einer vom unsortierten Siedlungsabfall getrennten
+               Erfassung zuzuführen. Elektro- und Elektronikaltgeräte dürfen daher nicht als unsortierter
+               Siedlungsabfall beseitigt werden und gehören insbesondere nicht in den Hausmüll.
+               Vielmehr sind diese Altgeräte getrennt zu sammeln und etwa über die örtlichen Sammel-
+               und Rückgabesysteme zu entsorgen. Besitzer von Altgeräten haben zudem Altbatterien
+               und Altakkumulatoren, die nicht vom Altgerät umschlossen sind, vor der Abgabe an einer
+Erfassungsstelle von diesem zu trennen. Letzteres gilt nicht, soweit die Altgeräte nach § 14 Absatz 5
+Satz 2 und 3 ElektroG im Rahmen der Optierung durch die öffentlich-rechtlichen Entsorgungsträger
+zum Zwecke der Vorbereitung zur Wiederverwendung von anderen Altgeräten separiert werden, um
+diese für die Wiederverwendung vorzubereiten. Anhand des Symbols nach Anlage 3 zum ElektroG
+können Besitzer Altgeräte erkennen, die am Ende ihrer Lebensdauer getrennt vom unsortierten
+Siedlungsabfall zu erfassen sind. Das Symbol für die getrennte Erfassung von Elektro- und
+Elektronikgeräten stellt eine durchgestrichene Abfalltonne auf Rädern dar.
+
+Hinweise zu den Möglichkeiten der Rückgabe von Altgeräten
+
+Wir sind als Vertreiber von Elektro- und Elektronikgeräten zur Rücknahme von Altgeräten verpflichtet.
+Altgeräte können Sie daher entweder ausreichend frankiert an uns zurücksenden oder sie direkt an
+unserem Versandlager unter der Adresse HPP Pro GmbH, Gottlieb-Daimler-Strasse 37, 28816
+Stuhr unentgeltlich abgeben. Besitzer von Altgeräten können diese im Rahmen der durch öffentlich-
+                                                                                                                         30
+
+rechtlichen Entsorgungsträger eingerichteten und zur Verfügung stehenden Möglichkeiten der
+Rückgabe oder Sammlung von Altgeräten abgeben, damit eine ordnungsgemäße Entsorgung der
+Altgeräte sichergestellt ist. Gegebenenfalls ist dort auch eine Abgabe von Elektro- und
+Elektronikgeräten zum Zwecke der Wiederverwendung der Geräte möglich. Nähere Informationen
+hierzu erhalten Sie von der jeweiligen Sammel- bzw. Rücknahmestelle.
+
+Unter dem folgenden Link besteht die Möglichkeit, sich ein Onlineverzeichnis der Sammel- und
+Rücknahmestellen anzuzeigen zu lassen: www.ear-system.de/ear-verzeichnis/sammel-und-
+ruecknahmestellen
+
+Hinweis zum Datenschutz
+
+Auf zu entsorgenden Altgeräten befinden sich teilweise sensible personenbezogene Daten (etwa auf
+einem PC oder einem Smartphone), die nicht in die Hände Dritter gelangen dürfen. Wir weisen
+ausdrücklich darauf hin, dass Endnutzer von Altgeräten eigenverantwortlich für die Löschung
+personenbezogener Daten auf den zu entsorgenden Altgeräten sorgen müssen.
+
+Hinweis zu unserer WEEE-Registrierungsnummer
+
+Wir sind bei der Stiftung Elektro-Altgeräte Register, Benno-Strauß-Str. 1, 90763 Fürth als Hersteller von
+Elektro- und/ oder Elektronikgeräten unter der folgenden Registrierungsnummer (WEEE-Reg.-Nr. DE)
+registriert: DE 53620659
+
+Hinweis zur Entsorgung von Altbatterien (falls vorhanden)
+
+Unentgeltliche Rücknahme von Altbatterien
+
+Batterien dürfen nicht über den Hausmüll entsorgt werden. Sie sind zur Rückgabe von Altbatterien
+gesetzlich verpflichtet, damit eine fachgerechte Entsorgung gewährleistet werden kann. Sie können
+Altbatterien an einer kommunalen Sammelstelle oder im Handel vor Ort abgeben. Auch wir sind als
+Vertreiber von Batterien zur Rücknahme von Altbatterien verpflichtet, wobei sich unsere
+Rücknahmeverpflichtung auf Altbatterien der Art beschränkt, die wir als Neubatterien in unserem
+Sortiment führen oder geführt haben. Altbatterien vorgenannter Art können Sie daher entweder
+ausreichend frankiert an uns zurücksenden oder sie direkt an unserem Versandlager unter der Adresse
+HPP Pro GmbH (Lager Stuhr), Gottlieb-Daimler-Strasse 37, 28816 Stuhr unentgeltlich abgeben.
+
+Bedeutung der Batteriesymbole
+
+                    Batterien sind mit dem Symbol einer durchgekreuzten Mülltonne gekennzeichnet.
+                    Dieses Symbol weist darauf hin, dass Batterien nicht in den Hausmüll gegeben werden
+                    dürfen. Bei Batterien, die mehr als 0,0005 Masseprozent Quecksilber, mehr als 0,002
+                    Masseprozent Cadmium oder mehr als 0,004 Masseprozent Blei enthalten, befindet
+                    sich unter dem Mülltonnen-Symbol die chemische Bezeichnung des jeweils
+                    eingesetzten Schadstoffes – dabei steht "Cd" für Cadmium, "Pb" steht für Blei, und
+                    "Hg" für Quecksilber.
+                                                                                                                         31
+
+ANHANG (Schaltplan für HY6500LEK)
+                                                                                                                         32
+
+ANHANG (Schaltplan für HY8500LEK)
+                                                                                                                         33
+
+ANHANG (Schaltplan für HY8500LEK-T)
+                                                                                                                         34
+
+NOTIZEN
+35
+                                                                                                                          36
+
+Imported / distributed by
+
+HPP Pro GmbH
+Gottlieb-Daimler-Strasse 37
+28816 Stuhr
+Germany
+Tel: +49 421 9898690
+info@hyundaipower-de.com
+www.hyundaipower-de.com
+
+                                                                      Licensed by Hyundai Corporation Holdings, Korea
+

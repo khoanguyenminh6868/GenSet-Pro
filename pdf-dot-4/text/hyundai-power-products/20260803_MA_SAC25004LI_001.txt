@@ -1,0 +1,597 @@
+AKKU KOMPRESSOR
+SAC25004LI
+BETRIEBSANLEITUNG
+Rev. 01
+2
+HINWEIS Die Abbildungen und Illustrationen in dieser Anleitung dienen nur zur Orientierung und
+können vom jeweiligen Modell abweichen. Erstellung von Kopien oder sonstige Vervielfältigung
+dieser Betriebsanleitung ist nur mit ausdrücklicher Zustimmung der HPP AG / HPP Pro GmbH erlaubt.
+| Technische Änderungen vorbehalten. | Vers. 01
+INHALT
+| • | SICHERHEITSHINWEISE
+| • | TECHNISCHE DATEN
+| • | FUNKTION
+| • | PFLEGE UND WARTUNG
+| • | ERSATZTEILE UND ZUBEHÖR
+| • | KONFORMITÄT
+| • | PROBLEMBEHEBUNG
+| • | GARANTIE
+| • | ENTSORGUNG
+3
+Bildsymbole
+| A1 | A2 | A3 | A4 | A5 | A6
+| A13 | A14 | A15
+| A16 | A17 | A18 | A19
+A1: Allgemeiner Warnhinweis. Lesen Sie vor der Verwendung dieses Gerätes die Gebrauchsanleitung
+sorgfältig durch und machen Sie sich mit allen Bedienelementen, Funktionen und
+Sicherheitseinrichtungen vertraut.
+A2: Warnung vor elektrischer Spannung. Vor Arbeiten am Ladegerät den Netzstecker ziehen. Vor
+Arbeiten am Kompressor das Gerät ausschalten, Druck aus dem System ablassen und den Akku
+entfernen.
+A3: Warnung vor heissen Oberflächen. Teile des Gerätes, Druckleitungen und angeschlossenes
+Zubehör können während und nach dem Betrieb heiss sein.
+A4: Tragen Sie beim Gebrauch Schutzbrille und Gehörschutz. Der Geräuschpegel des Kompressors
+sowie angeschlossener Werkzeuge oder Geräte kann hoch sein.
+A5: Warnung vor automatischem Anlauf. Das Gerät kann sich automatisch einschalten, um den
+eingestellten Druck zu erreichen oder aufrechtzuerhalten. Vor Wartung, Reinigung, Transport oder
+Zubehörwechsel den Akku entfernen.
+A6: Schläuche, Werkzeuge und Zubehör nur im drucklosen Zustand montieren oder demontieren.
+A13: NUR FÜR AKKU: Akku nicht ins Wasser werfen.
+A14: Nur für Akku: Gerät und Akku nicht Hitze oder direkter Sonneneinstrahlung aussetzen. Es besteht
+Brand- und Explosionsgefahr.
+A15: Nur für Akku: Akku nicht ins Feuer werfen.
+4
+A16: Nur für Akku: Akkus enthalten Lithium-Ionen und müssen umweltgerecht sowie getrennt vom
+Hausmüll entsorgt werden.
+A17: Elektrogeräte nicht über den Hausmüll entsorgen.
+A18: Das Ladegerät entspricht der Schutzklasse II.
+A19: Das Ladegerät ist nur für die Verwendung in trockenen Innenräumen geeignet.
+SICHERHEITSHINWEISE
+WARNUNG! Lesen Sie vor der Verwendung des Gerätes die Gebrauchsanleitung vollständig und
+| sorgfältig | durch.
+| Machen | Sie
+| sich | mit
+| allen | Bedienelementen,
+| Funktionen | und
+Sicherheitseinrichtungen vertraut. Verwenden Sie das Gerät nicht, wenn Sie die Anleitung nicht
+vollständig verstanden haben.
+Die Nichtbeachtung der Sicherheits- und Bedienhinweise kann zu schweren Verletzungen durch
+Stromschlag, Brand, Verbrennungen, automatisch anlaufende Geräteteile, Druckluft oder
+herumfliegende Gegenstände führen. Außerdem können das Gerät, angeschlossenes Zubehör und
+Gegenstände in der Umgebung beschädigt werden.
+Bewahren Sie diese Gebrauchsanleitung sorgfältig auf. Geben Sie das Gerät nur zusammen mit dieser
+Gebrauchsanleitung an andere Personen weiter.
+Vor allen Arbeiten am Gerät, insbesondere beim Anschließen oder Lösen von Schläuchen, beim
+Wechseln von Zubehör, bei Reinigung, Wartung, Transport oder Lagerung: Gerät ausschalten, Druck
+aus dem System ablassen, Akku entfernen und Gerät abkühlen lassen. Vor Arbeiten am Ladegerät ist
+zusätzlich der Netzstecker aus der Steckdose zu ziehen.
+Signalwörter
+GEFAHR: weist auf eine unmittelbar drohende Gefahr hin, die schwere Verletzungen oder den Tod
+zur Folge haben kann.
+WARNUNG: weist auf eine mögliche Gefahr hin, die schwere Verletzungen oder den Tod zur Folge
+haben kann.
+VORSICHT: weist auf eine mögliche Gefahr hin, die leichte oder mittelschwere Verletzungen zur
+Folge haben kann.
+HINWEIS: weist auf mögliche Sachschäden hin.
+Bestimmungsgemässe Verwendung
+Dieser Akku-Kompressor ist ausschliesslich zum Verdichten sauberer, trockener, staubfreier und
+unbelasteter Umgebungsluft bestimmt.
+Die Druckluft darf nur für geeignete Druckluftanwendungen verwendet werden, die mit den
+technischen Daten dieses Kompressors vereinbar sind. Dazu gehören je nach Ausstattung und
+| Zubehör zum Beispiel das Aufpumpen von Reifen, Bällen oder aufblasbaren Gegenständen sowie | der
+Betrieb geeigneter Druckluftzubehörteile.
+5
+Beachten Sie bei jeder Anwendung den maximal zulässigen Druck des angeschlossenen Zubehörs,
+Reifens, Balls oder aufblasbaren Gegenstands. Überschreiten Sie niemals den vom jeweiligen
+Hersteller angegebenen Maximaldruck.
+Der Kompressor darf nicht zum Verdichten anderer Gase verwendet werden. Die Verwendung mit
+Sauerstoff, brennbaren Gasen, giftigen Gasen oder anderen Gasgemischen ist strengstens untersagt.
+Die vom Gerät erzeugte Druckluft ist nicht als Atemluft geeignet. Das Gerät darf nicht für
+medizinische Anwendungen, Lebensmittelanwendungen, Atemschutzgeräte oder andere
+Anwendungen verwendet werden, bei denen Atemluft oder besonders gereinigte Druckluft
+erforderlich ist.
+Das Gerät ist ausschliesslich für den Privatgebrauch vorgesehen. Für gewerblich, handwerklich oder
+industriell eingesetzte Geräte übernimmt der Hersteller keine Garantie, sofern diese Verwendung
+nicht ausdrücklich zugelassen ist.
+Verwenden Sie das Gerät nur wie in dieser Anleitung beschrieben. Jede andere Verwendung gilt als
+nicht bestimmungsgemäss und kann zu Verletzungen, Sachschäden oder Beschädigung des Gerätes
+führen.
+Allgemeine Hinweise
+| • | Das Gerät darf nicht von Kindern unter 16 Jahren verwendet werden.
+| • | Das Gerät darf nicht von Personen mit eingeschränkten physischen, sensorischen oder geistigen
+Fähigkeiten oder von Personen, die mit dem Gerät nicht vertraut sind, verwendet werden, es sei
+denn, sie wurden durch eine für ihre Sicherheit verantwortliche Person eingewiesen und
+beaufsichtigt.
+| • | Das Gerät darf nicht von Personen verwendet werden, die unter dem Einfluss von Alkohol, Drogen
+oder Medikamenten stehen.
+| • | Halten Sie Kinder, unbefugte Personen und Tiere vom Arbeitsbereich fern. Der Bediener ist für
+Verletzungen anderer Personen sowie für Schäden an deren Eigentum verantwortlich.
+| • | Das Gerät erzeugt ein elektromagnetisches Feld, das unter Umständen mit aktiven oder passiven
+medizinischen Implantaten wechselwirken kann. Personen mit solchen Implantaten sollten vor der
+Verwendung des Gerätes ihren Arzt oder den Hersteller des Implantats kontaktieren, um die
+Verträglichkeit abzuklären.
+Elektrische Sicherheit (Ladegerät)
+| • | Das Ladegerät darf ausschliesslich zum Laden der vom Hersteller freigegebenen Akkus verwendet
+werden.
+| • | Die Spannung der Stromquelle muss mit der Spannung übereinstimmen, die auf dem Typenschild
+des Ladegerätes angegeben ist.
+| • | Der Anschlussstecker des Ladegerätes muss in die Steckdose passen. Der Stecker darf nicht
+verändert, manipuliert oder mit ungeeigneten Adaptern verwendet werden.
+| • | Der Anschlussstecker, das Kabel und das Ladegerät dürfen nur von qualifiziertem Fachpersonal
+repariert oder ersetzt werden. Verwenden Sie kein beschädigtes Ladegerät.
+| • | Akkus dürfen nicht in feuer- oder explosionsgefährdeter Umgebung geladen werden.
+6
+| • | Laden Sie Akkus nur in trockener, gut belüfteter Umgebung und fern von Hitze, offenem Feuer,
+Funken und brennbaren Stoffen.
+| • | Die Lüftungsschlitze des Ladegerätes und des Akkus dürfen nicht abgedeckt werden. Eine
+unzureichende Belüftung kann zu Überhitzung, Beschädigung, Brand oder Explosion führen.
+| • | Achten Sie darauf, dass das Kabel nicht mit Hitze, Öl, scharfen Kanten oder beweglichen Teilen in
+Berührung kommt.
+| • | Kontrollieren Sie regelmässig die Anschlussleitung des Ladegerätes. Lassen Sie eine beschädigte
+Anschlussleitung nur durch qualifiziertes Fachpersonal reparieren oder ersetzen.
+| • | Der Netzstecker darf niemals mit nassen Händen angefasst oder bei Regen, Feuchtigkeit oder
+Spritzwasser verwendet werden.
+| • | Schützen Sie sich vor elektrischem Schlag. Vermeiden Sie Körperkontakt mit geerdeten Teilen wie
+Rohren, Heizkörpern, Herden oder Kühlschränken.
+| • | Ziehen Sie niemals am Kabel, um den Stecker aus der Steckdose zu ziehen. Fassen Sie immer den
+Stecker an.
+| • | Tragen oder hängen Sie das Ladegerät niemals am Kabel auf.
+| • | Ziehen Sie den Netzstecker des Ladegerätes, wenn es nicht verwendet wird.
+Sicherheit für Akku Geräte
+| • | Der Akku darf nur mit einem vom Hersteller freigegebenen Original-Ladegerät aufgeladen werden.
+Die Verwendung eines ungeeigneten Ladegerätes kann den Akku beschädigen und Brand oder
+Explosion verursachen.
+| • | Es dürfen nur vom Hersteller freigegebene Original-Akkus mit dem Gerät verwendet werden. Akkus
+anderer Hersteller oder ungeeignete Akkus können das Gerät beschädigen und Brand oder
+Explosion verursachen.
+| • | Laden Sie den Akku nur in einem gut belüfteten Raum und fern von Zündquellen auf.
+| • | Schützen Sie den Akku vor scharfen Gegenständen, äusseren Belastungen, Stössen und
+Herunterfallen. Beschädigungen können zu internem Kurzschluss, Brand oder Explosion führen.
+| • | Verwenden Sie keine beschädigten, verformten, ausgelaufenen oder stark erhitzten Akkus.
+| • | Bewahren Sie nicht verwendete Akkus so auf, dass die offenen Kontakte nicht durch
+Metallgegenstände wie Schrauben, Nägel, Schlüssel, Werkzeuge oder andere leitende Gegenstände
+kurzgeschlossen werden können. Ein Kurzschluss kann Brand oder Verbrennungen verursachen.
+| • | Bewahren Sie nicht verwendete Akkus in trockener Umgebung auf. Kontakt mit Wasser oder
+anderen Flüssigkeiten kann einen Kurzschluss, Brand oder eine Explosion verursachen.
+| • | Akkus, die länger als 12 Monate in ungeladenem Zustand aufbewahrt wurden, können defekt sein
+und dürfen vor einer Prüfung nicht weiterverwendet werden.
+| • | Sollte Flüssigkeit aus einem Akku austreten, vermeiden Sie Haut- und Augenkontakt. Die Flüssigkeit
+kann Hautreizungen oder Verätzungen verursachen. Spülen Sie betroffene Hautstellen gründlich mit
+Wasser ab. Bei Augenkontakt sofort gründlich mit Wasser spülen und ärztliche Hilfe aufsuchen.
+| • | Durch ausgetretene Akkuflüssigkeit verunreinigte Geräteteile oder Kleidung müssen gereinigt oder
+ausgetauscht werden. Tragen Sie beim Reinigen Schutzhandschuhe und Schutzbrille.
+| • | Akkus dürfen nicht geöffnet, zerlegt, gequetscht, durchstochen oder verändert werden.
+| • | Die Akkus dürfen nicht bei Hitze, Regen, Schnee oder zu feuchte Umgebung aufbewahrt und
+verwendet werden. Es besteht Kurzschluss und Explosionsgefahr. Beachten Sie die zulässige
+Einsatztemperatur.
+7
+| • | Bei unsachgemässem Gebrauch oder bei Beschädigung können Dämpfe aus dem Akku austreten,
+die die Atemwege reizen können. Sorgen Sie in einem solchen Fall für Frischluft. Suchen Sie bei
+Beschwerden ärztliche Hilfe auf.
+| • | Akkus dürfen nicht bei Hitze, Regen, Schnee, Nässe oder in zu feuchter Umgebung aufbewahrt oder
+verwendet werden. Es besteht Kurzschluss-, Brand- und Explosionsgefahr. Beachten Sie die zulässige
+Einsatz-, Lade- und Lagertemperatur.
+| • | Die Verwendung des Gerätes mit Akku in feuer- oder explosionsgefährdeter Umgebung ist
+strengstens untersagt. Das Gerät kann elektrische Funken erzeugen, die eine Entzündung
+verursachen können.
+| • | Akkus müssen gemäss den örtlichen Bestimmungen sowie gemäss den Richtlinien des
+Transportunternehmens transportiert werden. Die Verpackung muss verhindern, dass Akkus mit
+anderen Akkus, leitenden Materialien oder Flüssigkeiten in Kontakt kommen. Freie Anschlüsse
+müssen isoliert sein. Beschädigte Akkus dürfen nicht transportiert werden.
+Der Akku muss aus dem Gerät gezogen werden, wenn:
+| • | das Gerät nicht verwendet wird,
+| • | das Gerät unbeaufsichtigt bleibt,
+| • | das Gerät transportiert oder gelagert wird,
+| • | Schläuche, Adapter oder Zubehör montiert oder demontiert werden,
+| • | Reparatur- oder Wartungsarbeiten durchgeführt werden,
+| • | das Gerät gereinigt wird,
+| • | Blockierungen oder Verstopfungen beseitigt werden,
+| • | ungewöhnliche Vibrationen oder Geräusche auftreten,
+| • | das Gerät mit Fremdkörpern kollidiert ist oder heruntergefallen ist,
+| • | das Gerät auf Beschädigungen überprüft wird.
+Sicherheit bei Arbeiten mit Druckluft
+| • | Richten Sie Druckluft niemals auf Menschen oder Tiere.
+| • | Verwenden Sie Druckluft niemals zum Reinigen von Kleidung, Haut, Haaren oder Körperteilen.
+Druckluft kann Partikel in Haut oder Augen treiben und schwere Verletzungen verursachen.
+| • | Schläuche, Druckluftwerkzeuge, Adapter und Zubehör dürfen nur im drucklosen Zustand
+angeschlossen oder gelöst werden.
+| • | Halten Sie beim Lösen einer Schlauchkupplung das Kupplungsstück mit der Hand fest, damit der
+Schlauch nicht unkontrolliert zurückschnellt.
+| • | Alle angeschlossenen Druckluftwerkzeuge, Rohrleitungen, Schläuche, Adapter und Armaturen
+müssen mindestens für den maximal zulässigen Betriebsdruck des Kompressors ausgelegt sein
+oder über einen geeigneten Druckminderer angeschlossen werden.
+| • | Überschreiten Sie niemals den maximal zulässigen Druck des angeschlossenen Zubehörs, Reifens,
+Balls oder aufblasbaren Gegenstands. Überdruck kann zum Platzen des Gegenstands und zu
+schweren Verletzungen führen.
+| • | Kontrollieren Sie den Druck während der Anwendung mit einem geeigneten Messgerät. Verlassen
+Sie sich nicht ausschließlich auf Schätzwerte.
+8
+| • | Verdichter, Motorbereich, Druckleitungen und angeschlossenes Zubehör können während des
+Betriebs hohe Temperaturen erreichen. Berührungen können zu Verbrennungen führen. Lassen
+Sie das Gerät und das Zubehör vor dem Berühren oder Warten abkühlen.
+| • | Die Verwendung des Gerätes in feuer- oder explosionsgefährdeter Umgebung ist strengstens
+untersagt.
+| • | Die angesaugte Umgebungsluft muss frei von Beimengungen sein, die im Verdichter zu Brand oder
+Explosion führen können.
+| • | Sprühen Sie keine brennbaren Flüssigkeiten in der Nähe von Funken, Flammen oder anderen
+Zündquellen. Der Spritzbereich muss gut belüftet sein. Der Kompressor muss mindestens 6 Meter
+vom Spritzbereich entfernt stehen.
+| • | Rauchen Sie niemals beim Spritzen oder beim Arbeiten mit brennbaren Stoffen.
+| • | Bei Druckluftschläuchen mit einem Betriebsdruck über 7 bar müssen geeignete
+Sicherheitsmaßnahmen getroffen werden, zum Beispiel die Verwendung eines Sicherheitskabels,
+sofern dies für das verwendete Schlauchsystem erforderlich ist.
+| • | Druckluftleitungen, Schläuche, Kupplungen, Adapter, Zubehör und ein eventuell vorhandener
+Druckbehälter müssen regelmäßig auf Beschädigungen, Undichtigkeiten, Rost und Verschleiß
+überprüft werden. Mangelhafte oder beschädigte Teile dürfen nicht verwendet werden.
+| • | Der Betreiber ist für den ordnungsgemäßen Zustand und eine eventuell notwendige fachgerechte
+Instandsetzung des Kompressors und des Zubehörs verantwortlich.
+Hinweise zur Aufstellung
+| • | Das Gerät darf nicht im Freien, in feuchter Umgebung, bei Regen oder bei Spritzwasser verwendet
+werden. Es besteht die Gefahr eines elektrischen Schlages, insbesondere bei Verwendung des
+Ladegerätes.
+| • | Das Gerät muss immer auf einem ebenen, waagerechten und kippsicheren Untergrund stehen.
+| • | Das Gerät darf während des Betriebs nicht auf die Seite gelegt, gekippt oder angehoben werden.
+| • | Das Wegrollen oder Verrutschen des Gerätes muss verhindert werden.
+| • | Sicherheits- und Bedienelemente müssen jederzeit gut zugänglich bleiben.
+| • | Die Aufstellung sollte möglichst nahe am Verbraucher erfolgen. Lange Luftleitungen sind möglichst
+zu vermeiden, da sie Druckverluste verursachen können.
+| • | Die Ansaugluft muss trocken, schmutz- und staubfrei sein.
+| • | Die zulässige Umgebungstemperatur darf nicht unter- oder überschritten werden. Beachten Sie
+hierzu die technischen Daten.
+Vorbereitung
+| • | Halten Sie Ihren Arbeitsbereich sauber und aufgeräumt. Unordnung kann zu Unfällen führen.
+| • | Sorgen Sie für ausreichende Beleuchtung am Arbeitsplatz.
+| • | Prüfen Sie das Gerät, den Akku, Schläuche, Adapter, Kupplungen und Zubehör vor jeder
+Verwendung auf Beschädigungen, Verschleiß, Undichtigkeiten und festen Sitz.
+| • | Verwenden Sie das Gerät nicht, wenn Teile beschädigt sind, Schutzvorrichtungen fehlen oder
+Bedienelemente nicht einwandfrei funktionieren.
+| • | Tragen Sie geeignete Kleidung. Schmuck, weite Kleidung oder offene lange Haare können von
+beweglichen Teilen erfasst werden. Tragen Sie rutschfeste Schuhe.
+9
+| • | Tragen Sie je nach Art der Tätigkeit Schutzbrille und Gehörschutz. Falls durch die Arbeit Dämpfe,
+Nebel oder Staub entstehen, tragen Sie zusätzlich eine geeignete Atemschutzmaske.
+| • | Sorgen Sie bei der Arbeit für einen sicheren Stand und halten Sie jederzeit das Gleichgewicht.
+| • | Seien Sie aufmerksam und achten Sie darauf, was Sie tun. Unachtsames Handeln kann schnell zu
+schweren Verletzungen führen.
+Verwendung
+| • | Defekte Schutzvorrichtungen, Abdeckungen oder Geräteteile müssen vor dem Gebrauch durch
+qualifiziertes Fachpersonal repariert oder ersetzt werden.
+| • | Überprüfen Sie, ob bewegliche Teile und Schalter einwandfrei funktionieren. Sämtliche Teile
+müssen richtig montiert sein und alle Bedingungen erfüllen, um den einwandfreien Betrieb des
+Gerätes zu gewährleisten.
+| • | Benutzen Sie den Kompressor nicht, wenn sich der Schalter nicht ein- oder ausschalten lässt.
+| • | Benutzen Sie nur geeignetes und vom Hersteller freigegebenes Zubehör. Die Verwendung
+ungeeigneten Zubehörs kann zu Verletzungen und Beschädigungen des Gerätes führen.
+| • | Achten Sie auf umstehende Personen, Kinder und Tiere. Halten Sie diese vom Arbeitsbereich fern.
+| • | Heben, tragen oder kippen Sie das Gerät niemals bei laufendem Motor.
+| • | Achten Sie darauf, dass Hände, Füße und andere Körperteile nicht mit heißen Teilen wie
+Motorbereich, Verdichter, Leitungen oder Zubehör in Berührung kommen.
+| • | Stellen Sie sicher, dass Lüftungsöffnungen und Kühleinrichtungen sauber und frei von Staub,
+Schmutz oder Fremdkörpern gehalten werden.
+| • | Lassen Sie das Gerät während des Betriebs nicht unbeaufsichtigt.
+| • | Beenden Sie die Arbeit sofort, wenn ungewöhnliche Geräusche, Vibrationen, Gerüche,
+Rauchentwicklung, Überhitzung oder Druckverlust auftreten. Schalten Sie das Gerät aus, entfernen
+Sie den Akku und prüfen Sie das Gerät auf Beschädigungen.
+Wartung
+| • | Schalten Sie das Gerät aus und warten Sie, bis alle beweglichen Teile stillstehen.
+| • | Lassen Sie Druck aus dem System ab. Angeschlossene Schläuche, Werkzeuge und Zubehör müssen
+vor Wartungsarbeiten druckfrei sein.
+| • | Entfernen Sie den Akku aus dem Gerät.
+| • | Warten Sie, bis das Gerät und angeschlossene Werkzeuge oder Zubehörteile abgekühlt sind.
+| • | Überprüfen Sie regelmäßig den Zustand des Gerätes, des Akkus, des Ladegerätes, der Schläuche,
+Kupplungen, Adapter und Zubehörteile.
+| • | Ersetzen Sie beschädigte oder abgenutzte Teile nur durch Original-Ersatzteile oder vom Hersteller
+freigegebene Ersatzteile. Bei Verwendung nicht freigegebener Ersatzteile übernimmt der
+Hersteller keine Haftung für Verletzungen oder Sachschäden.
+| • | Vergewissern Sie sich nach der Wartung, dass alle Schutzvorrichtungen, Muttern, Bolzen,
+Schrauben, Abdeckungen und Anschlüsse sicher montiert und festgezogen sind.
+| • | Vergewissern Sie sich nach der Wartung, dass sich keine Werkzeuge, Fremdkörper oder losen Teile
+am oder im Gerät befinden.
+10
+| • | Führen Sie keine Veränderungen am Gerät, Akku
+| oder Ladegerät | durch. Unzulässige
+| Veränderungen können die Sicherheit beeinträchtigen | und zum Verlust
+von Garantie- und
+Haftungsansprüchen führen.
+Sicherheit bei Aufbewahrung
+| • | Der Aufbewahrungsort muss trocken, sauber, frostfrei und gut belüftet sein. Die Lagertemperatur
+muss innerhalb der in den technischen Daten angegebenen Grenzen liegen.
+| • | Bei längerer Aufbewahrung muss der Akku aus dem Gerät entfernt werden.
+| • | Bewahren Sie Gerät, Akku, Ladegerät und Zubehör außerhalb der Reichweite von Kindern und
+unbefugten Personen auf.
+| • | Bewahren Sie Akkus so auf, dass die Kontakte nicht kurzgeschlossen werden können.
+| • | Lagern Sie Gerät und Akku nicht in der Nähe von Hitzequellen, offenem Feuer, direkter
+Sonneneinstrahlung, Feuchtigkeit oder brennbaren Stoffen.
+Restrisiken
+Auch bei bestimmungsgemässer Verwendung und Einhaltung aller Sicherheitsvorschriften bleiben
+Restrisiken bestehen.
+Mögliche Restrisiken sind insbesondere:
+| • | Gehörschäden bei längerer Verwendung ohne geeigneten Gehörschutz,
+| • | Augenverletzungen durch herumfliegende Partikel oder platzende Gegenstände,
+| • | Verbrennungen durch heisse Oberflächen am Gerät oder Zubehör,
+| • | Verletzungen durch zurückschnellende Schläuche oder Kupplungen,
+| • | Verletzungen durch Überdruck oder berstende Gegenstände,
+| • | Brand- oder Explosionsgefahr bei unsachgemässer Verwendung von Akku, Ladegerät oder
+Druckluftanwendungen,
+| • | Reizungen der Atemwege durch austretende Akkudämpfe oder durch beim Arbeiten
+entstehende Stäube, Dämpfe oder Nebel,
+| • | Sachschäden durch unsachgemässe Verwendung, falsches Zubehör oder Überschreiten zulässiger
+Druckwerte.
+Lassen Sie den Kompressor nach dem Abschalten stets abkühlen, bevor Sie ihn reinigen, warten,
+transportieren oder lagern.
+11
+| GERÄTÜBERSICHT | C
+B
+| A | D
+E
+F
+I
+| H | G
+Gerätekomponenten
+| A. Schnellkupplung | F. Druckbehälter
+| B. Ausgangsdruckanzeige | G. Standfuß
+| C. Tragegriff | H. Druck-& Kondenswasser Ablass
+| D. Ein- und Ausschalter | I. Akku Slot (Akku nicht im Lieferumfang)
+E. Tankdruckanzeige
+| • | Packen Sie das Gerät und sämtliche Teile aus dem Karton vorsichtig aus.
+| • | Überprüfen Sie, ob alle Teile vollständig und frei von Beschädigungen sind.
+| • | Sollten Sie feststellen, dass der Lieferumfang Ihres Gerätes nicht vollständig oder
+| beschädigt | ist,
+wenden Sie sich bitte an Ihren Händler
+| • | Bewahren Sie die Verpackung nach Möglichkeit bis zum Ablauf der Garantie auf.
+Das Verpackungsmaterial enthält Kunststoffbeutel, Folien und Kleinteile, die von
+Kindern verschluckt werden können. Es besteht Erstickungsgefahr.
+12
+TECHNISCHE DATEN
+| Model | SAC25004LI
+| Gerätetyp | Akku Silent Kompressor
+| Eingangsleistung | 0.25 kW/ 0.34 PS
+| Akku Nennspannung | 18 V / 20 V MAX
+| Schutzart | IP20
+| Drehzahl | 2260 U/min
+| Betriebsdruck | 6-8 bar
+| Druckbehältervolumen | 4 l
+| Anzahl der Ausgänge | 1 x regelbar
+| Max. Ansaugleistung | 50 l/min
+| Abgabeleistung bei 6 bar | 28 l/min
+| Zul. Betriebstemperatur | +5 C° bis +40 C°
+| A-bewerteter | LWA: 76 dB(A), KWA = 3 dB(A)
+Schallleistungspegel LwA
+| Gewicht | 8,2 kg
+Montage
+| Montieren Sie den mitgelieferten Ansaugfilter wie abgebildet. Falls nicht bereits | im
+Lieferumfang geschehen, schieben Sie das Ansaugrohr in den Ansaugfilter.
+*Abbildung ähnlich
+13
+Betriebsvorbereitung Akku
+| • Der Akku ist bei der Auslieferung | nur
+| teilgeladen. | Vor
+| der | ersten
+| Anwendung | laden
+| Sie | den
+Akku
+vollständig auf.
+| • | Schließen Sie das Ladegerät an das Netz an. Schließen Sie den Akku so wie abgebildet an das
+Ladegerät an. Die rote Leuchte, die kontinuierlich leuchtet, zeigt an, dass der Akku geladen wird.
+Der Akku ist vollständig aufgeladen, wenn die grüne Leuchte wieder leuchtet. Der Ladevorgang
+dauert unter normalen Bedingungen ca. 1 Stunde (bei einem 2.0Ah Akku).
+Der Akku darf nicht geladen werden, wenn die Umgebungstemperatur unterhalb
+von 10°C oder oberhalb von 40°C liegt. Das Laden des Akkus außerhalb von
+diesem Temperaturbereich verkürzt seine Lebensdauer.
+Wenn beim Aufladen die grüne Leuchte anfängt zu blinken, bedeutet das, dass der Akku überhitzt ist.
+Schalten Sie das Ladegerät aus. Lassen Sie den Akku für ca. 1 Stunde abkühlen. Schalten Sie das
+Ladegerät wieder ein. Sollte das Problem weiterhin bestehen, wenden Sie sich an eine autorisierte
+Hyundai Servicestelle oder tauschen Sie den Akku gegen einen neuen Originalakku aus.
+Wenn beim Aufladen die rote Leuchte blinkt, zeigt es an, dass der Akku defekt ist. In diesem Fall
+wenden Sie sich an eine autorisierte Hyundai Servicestelle oder tauschen Sie den Akku gegen einen
+neuen Originalakku aus.
+14
+| Ein vollgeladener Akku | liefert
+| bis zur kompletten | Entladung | kontinuierlich 18V Spannung. Der
+| Ladezustand des Akkus | kann
+| jederzeit durch das | Betätigen
+des Ladeanzeigeknopfes am Akku
+kontrolliert werden.
+Die Li-Ion Akkus dürfen von jedem Ladezustand aus geladen werden. Der Ladevorgang darf auch
+unterbrochen werden. Zwischen den Ladevorgängen soll eine Pause von min. 15 Minuten eingehalten
+werden, damit der Akku sich abkühlen kann.
+15
+Betrieb
+Zum Ein- und Ausschalten wird jeweils am roten Knopf gezogen bzw. gedrückt.
+Der Druckbereich ist werkseitig zwischen 6 und 8 bar eingestellt und darf auf keinem Fall verändert
+werden! Beim Erreichen des Maximaldrucks schaltet sich der Kompressor automatisch ab. Dabei wird
+die überflüssige Luft durch ein kurzes Öffnen des Überdruckventils abgebaut. Wird der Minimaldruck
+unterschritten, schaltet sich der Kompressor automatisch wieder ein.
+16
+Druckreglung
+Der Kompressor ist mit einer Schnellkupplung ausgestattet. Der Druck im Druckbehälter wird an dem
+Druckbehältermanometer angezeigt. Der Betriebsdruck an den Schnellkupplungen kann durch das
+Drehen des Druckreglers eingestellt werden und kann am Betriebsdruckmanometer abgelesen
+werden.
+PFLEGE UND WARTUNG
+Für eine lange, sichere und zuverlässige Nutzung wird regelmässige Pflege und Wartung dringend
+empfohlen. Wir empfehlen Ihnen das Gerät nach jeder Benutzung zu reinigen.
+Achtung: Das Gerät darf nur im ausgeschalteten und abgekühlten Zustand gepflegt und gewartet
+werden. Ziehen Sie unbedingt den Akku ab, bevor Sie mit der Arbeit beginnen. Druckbehälter und
+angeschlossene Geräte müssen druckfrei sein.
+Reinigung und Inspektion
+Zum Druckabbau im Druckbehälter drehen Sie die Kondenswasser Ablassventil auf (G). Achtung: Die
+entweichende Luft erzeugt ein lautes Geräusch. Tragen Sie den Hörschutz.
+Entfernen Sie regelmässig Schmutz, Staub, Ölspuren und Wasser von dem ganzen Gerät und
+insbesondere von den Kühlvorrichtungen am Motor, Kompressor und Leitungen. Das verbessert die
+Kühlfähigkeit und verhindert die Überhitzung des Gerätes.
+Kontrollieren Sie regelmässig alle Befestigungen, Schutzvorrichtungen, Kabel und Schalter.
+Überprüfen Sie das Gerät regelmässig auf mögliche Beschädigungen. Der Druckbehälter darf nur in
+einem ordnungsgemässen Zustand betrieben werden.
+17
+Bei Mängeln, Rostbildung oder Beschädigungen stellen Sie den Betrieb sofort ein und lassen Sie das
+Gerät durch eine Fachkraft reparieren.
+Wartung
+Folgende Wartungsarbeiten müssen regelmässig durchgeführt werden:
+| • | Luftfilterwechsel: Beim Betrieb in einer normal verschmutzten Umgebung muss der Luftfilter
+einmal pro Monat gereinigt und einmal pro Jahr gewechselt werden. In einer stark verschmutzen
+Umgebung muss es entsprechend öfters gemacht werden.
+| • | Kondenswasser: Nach jedem Betrieb muss Kondenswasser abgelassen werden. Das verhindert die
+Korrosion des Druckbehälters. Öffnen Sie dazu die Kondenswasser Ablassventil (G) und lassen Sie
+das Wasser in einen geeigneten Auffangbehälter auslaufen. Schrauben Sie die Ablassschraube
+wieder ein.
+PROBLEMBEHEBUNG
+Achtung: Das Gerät darf nur im ausgeschalteten und abgekühlten Zustand gepflegt und gewartet
+werden. Entfernen Sie unbedingt den Akku, bevor Sie mit der Arbeit beginnen. Druckbehälter und
+angeschlossene Geräte müssen druckfrei sein.
+Folgende Probleme können auftreten:
+| • | Falls der Motor nicht startet, prüfen Sie, ob der Akku geladen ist und der Ein- und Ausschalter in
+Position «I» steht.
+| • | Falls der Kompressor keinen Druck aufbaut, überprüfen Sie, ob die Kondenswasser -Ablassschraube
+komplett eingeschraubt ist (ggf. fest einschrauben), kontrollieren Sie die Dichtheit der
+Schnellkupplung und anderen Dichtungen. Falls undicht, müssen die Dichtungen und
+Schnellkupplung von einer Fachkraft getauscht werden.
+| • | Falls die Werkzeuge, trotz normalem Druckaufbau nicht laufen, überprüfen Sie die Dichtigkeit der
+Schnellkupplung, Schläuche und der Werkzeuge. Stellen Sie den Druck mit dem Druckregler höher
+ein. Die Leistungsfähigkeit des Kompressors muss höher sein als die geforderte Leistung der
+Werkzeuge.
+| • | Falls das Gerät unruhig läuft, prüfen Sie, ob alle Schrauben richtig angezogen sind und ziehen Sie
+diese ggf. nach.
+18
+ERSATZTEILE & ZUBEHÖR
+| • | Originale Ersatzteile und passendes Zubehör finden Sie in unserem Onlineshop unter
+http://www.hyundaipower-de.com. Sollten Sie das gewünschte Ersatzteil nicht finden, können Sie
+uns gerne eine Ersatzteilanfrage über unser Anfrageformular stellen. Dieses finden Sie auf unserer
+Homepage unter „Service & Support“.
+19
+EU-KONFORMITÄTSERKLÄRUNG
+Wir erklären auf eigene und alleinige Verantwortung, dass die von unserem Werk in Serienfertigung
+hergestellten Geräte:
+SAC25004LI (Typ DC-0304)
+| folgenden | harmonisierten
+| EU-Richtlinien | und
+| EU-Normen | hinsichtlich
+| der | Sicherheit,
+| elektromagnetischen Verträglichkeit, Beschränkung | gefährlicher Stoffe sowie produktspezifischen
+Standards entsprechen:
+2006/42/EC
+2014/30/EU
+2011/65/EU einschließlich der Änderung durch die delegierte Richtlinie (EU) 2015/863
+Angewendete Normen:
+EN 1012-1:2010, EN 60204-1:2018, IEC 60204-1:2016
+EN IEC 55014-1:2021, EN IEC 55014-2:2021
+IEC 62321-3-1:2013
+Geräuschemissionswerte nach EN ISO 2151 über EN 1012-1:2010
+A-bewerteter Emissions-Schalldruckpegel am Arbeitsplatz LpA: 63 dB(A), KpA = 3 dB(A)
+A-bewerteter Schallleistungspegel LWA: 76 dB(A), KWA = 3 dB(A)
+Die Richtlinie 2000/14/EC über Geräuschemissionen von zur Verwendung im Freien vorgesehenen
+Geräten und Maschinen wurde nicht angewendet, da das Produkt bestimmungsgemäß nicht zur
+Verwendung im Freien vorgesehen ist.
+Unterlagen werden aufbewahrt am Sitz des Herstellers:
+HPP Pro GmbH, Gottlieb-Daimler-Straße 37, DE-28816 Stuhr.
+------------------------
+Dr. E. Ilinich (Managing Director)
+18.06.2026
+20
+GARANTIE
+Bei diesem HYUNDAI Produkt übernimmt der Hersteller, bei einer ausschliesslich privaten, nicht
+gewerblichen oder handwerklichen Nutzung des Produktes, eine 36-monatige Garantie ab dem
+Kaufdatum des Gerätes, wenn das Gerät innerhalb von 8 Wochen nach dem Kauf beim Hersteller
+unter folgender Adresse online registriert, wird:
+https://www.hyundaipower-de.com/garantieverlaengerung
+Ohne Registrierung beträgt die Garantie 24 Monate.
+Die Garantie beginnt mit der ersten Rechnungsausstellung. Garantieansprüche sind direkt an den
+Hersteller zu richten. Die Garantie ist in Deutschland, Luxemburg und Österreich gültig.
+Die Garantie erstreckt sich auf die Behebung von Material- und/oder Herstellungsfehlern, sofern diese
+bereits bei der Auslieferung des Produktes vom Verkäufer an den Endkunden vorlagen. Ansprüche aus
+dieser Garantiekönnen ausschliesslich vom Endkunden geltend gemacht werden. Der Endkunde hat
+ausschliesslich Anspruch auf die Nachbesserung des Fehlers durch Reparatur oder Ersatz des
+Produktes. Der Hersteller ist berechtigt, über die Art und Weise der Maßnahme zur Nachbesserung
+des Fehlers eigenständig zu entscheiden. Darüber hinaus kann der Endkunde keine weiteren
+Ansprüche gegenüber dem Hersteller geltend machen. Das gilt insbesondere für Schadens- oder
+Aufwendungsersatzansprüche, Rücktritt vom Kaufvertrag oder Minderung des Kaufpreises. Erbrachte
+Garantieleistungen bewirken keine Verlängerung der Garantiezeit oder eine neue Garantiezeit auf
+ersetzte oder instandgesetzte Teile.
+Verschleißteile sind von der Garantie ausgeschlossen. Dazu gehören schneidende oder zerkleinernde
+| Teile | (z.B.
+| Messer, | Klingen,
+| Sägeblätter, | Schnecken,
+| Schneidfäden, | Bürsten),
+Kraftübertragungselemente (z.B. Riemen, Ketten, Seile, Bowdenzüge), Beleuchtungselemente (z.B.
+Glühbirnen, Lampen), Bereifung, Ketten, Rollen, Führungsschienen, Zündkerzen, Zündkerzenstecker,
+Kohlebürsten, jegliche Filter, Lager- und Wellendichtringe, Brems- und Dämpfungselemente,
+Starterbatterien. GARANTIE FÜR AKKUS BETRÄGT 6 MONATE.
+Garantieansprüche sind ausgeschlossen, wenn das Produkt unsachgemäß oder übermäßig gebraucht
+wurde, die vorgeschriebenen Wartungsinterwale nicht eingehalten wurden, das Produkt nicht
+fachgerecht montiert und/oder gewartet wurde, nicht originale oder gebrauchte Ersatzteile
+verwenden wurden, in das Produkt eingegriffen wurde bzw. am Produkt Änderungen vorgenommen
+wurden, nicht geeignete, qualitativ schlechte oder veraltete Kraft- und Schmierstoffe verwendet
+wurden, die Dosierung der Kraft- und Schmierstoffe falsch erfolgte, das Produkt durch die äußeren
+Umwelt- oder Krafteinwirkungen beschädigt wurde, bei den zu beanstandeten Mängeln es sich um die
+üblichen Gebrauchsspuren wie Kratzer, Dellen, Lackschäden, leichten Rostbildungen handelt, die
+Mängel bereits beim Kauf dem Endkunden bekannt waren.
+Die Rechte des Verbrauchers aus der gesetzlichen Gewährleistung werden durch die Garantie nicht
+berührt bzw. nicht eingeschränkt.
+Unsere Produkte werden unter strengsten Qualitätsanforderungen produziert. Sollte Ihr Gerät jedoch
+unerwarteterweise ausfallen, bedauern wir das sehr. Garantiefälle können unter folgender Adresse
+gemeldet werden:
+https://www.hyundaipower-de.com/meldung-garantiefall
+21
+Ihre Rechnung gilt als Garantieschein, bitte bewahren Sie diese sorgfältig auf.
+| Originalteile können jederzeit beim | Servicepartner
+| oder im | Web-Shop des Herstellers
+| (www.hyundaipower-de.com) bestellt | werden. Geben
+| Sie dazu | die Bezeichnung und die
+Seriennummer des Gerätes an.
+ENTSORGUNG
+Die Verpackung enthält wiederverwertbaren Stoffe und muss umweltgerecht entsorgt werden. Auch
+Ihr nicht mehr gebrauchsfähiges elektrisches Gerät, samt Akku muss gemäss europäischer Richtlinie
+2012/19/EU getrennt von dem Hausmüll gesammelt und einer umweltgerechten Wiederverwertung
+zugefügt werden. Der Besitzer muss sich um eine umweltgerechte Entsorgung über eine
+entsprechende Entsorgungsstelle kümmern.
+Es ist kein Hausmüll! Informieren Sie sich über die entsprechenden Sammelstellen bei der örtlichen
+Behörde oder Ihrem Händler. Altöl und Ölgebinde müssen bei einer geeigneten Entsorgungsstelle vor
+Ort gesammelt und entsorgt werden.
+Informationen zu Elektro- und Elektronik(alt)geräten
+Die nachfolgenden Hinweise richten sich an private Haushalte, die Elektro- und/ oder Elektronikgeräte
+nutzen. Bitte beachten Sie diese wichtigen Hinweise im Interesse einer umweltgerechten Entsorgung
+von Altgeräten sowie Ihrer eigenen Sicherheit.
+Hinweise zur Entsorgung von Elektro- und Elektronik(alt)geräten und zur Bedeutung des Symbols nach
+Anlage 3 zum ElektroG
+Besitzer von Altgeräten haben diese einer vom unsortierten Siedlungsabfall getrennten
+Erfassung zuzuführen. Elektro- und Elektronikaltgeräte dürfen daher nicht als unsortierter
+Siedlungsabfall beseitigt werden und gehören insbesondere nicht in den Hausmüll.
+Vielmehr sind diese Altgeräte getrennt zu sammeln und etwa über die örtlichen Sammel-
+und Rückgabesysteme zu entsorgen. Besitzer von Altgeräten haben zudem Altbatterien
+und Altakkumulatoren, die nicht vom Altgerät umschlossen sind, vor der Abgabe an einer
+Erfassungsstelle von diesem zu trennen. Letzteres gilt nicht, soweit die Altgeräte nach § 14 Absatz 5
+Satz 2 und 3 ElektroG im Rahmen der Optierung durch die öffentlich-rechtlichen Entsorgungsträger
+zum Zwecke der Vorbereitung zur Wiederverwendung von anderen Altgeräten separiert werden, um
+diese für die Wiederverwendung vorzubereiten. Anhand des Symbols nach Anlage 3 zum ElektroG
+können Besitzer Altgeräte erkennen, die am Ende ihrer Lebensdauer getrennt vom unsortierten
+Siedlungsabfall zu erfassen sind. Das Symbol für die getrennte Erfassung von Elektro- und
+Elektronikgeräten stellt eine durchgestrichene Abfalltonne auf Rädern dar.
+Hinweise zu den Möglichkeiten der Rückgabe von Altgeräten
+Wir sind als Vertreiber von Elektro- und Elektronikgeräten zur Rücknahme von Altgeräten verpflichtet.
+Altgeräte können Sie daher entweder ausreichend frankiert an uns zurücksenden oder sie direkt an
+unserem Versandlager unter der Adresse HPP Pro GmbH (Lager Stuhr), Gottlieb-Daimler-Strasse 37,
+28816 Stuhr unentgeltlich abgeben. Besitzer von Altgeräten können diese im Rahmen der durch
+öffentlich-rechtlichen Entsorgungsträger eingerichteten und zur Verfügung stehenden Möglichkeiten
+der Rückgabe oder Sammlung von Altgeräten abgeben, damit eine ordnungsgemäße Entsorgung der
+22
+Altgeräte sichergestellt ist. Gegebenenfalls ist dort auch eine Abgabe von Elektro- und
+Elektronikgeräten zum Zwecke der Wiederverwendung der Geräte möglich. Nähere Informationen
+hierzu erhalten Sie von der jeweiligen Sammel- bzw. Rücknahmestelle.
+Unter dem folgenden Link besteht die Möglichkeit, sich ein Onlineverzeichnis der Sammel- und
+| Rücknahmestellen | anzuzeigen
+| zu | lassen:
+www.ear-system.de/ear-verzeichnis/sammel-und-
+ruecknahmestellen
+Hinweis zu unserer WEEE-Registrierungsnummer
+Wir sind bei der Stiftung Elektro-Altgeräte Register, Benno-Strauß-Str. 1, 90763 Fürth als Hersteller von
+Elektro- und/ oder Elektronikgeräten unter der folgenden Registrierungsnummer (WEEE-Reg.-Nr. DE)
+registriert: DE 53620659
+Imported / distributed by
+HPP Pro GmbH
+Gottlieb-Daimler-Strasse 37
+28816 Stuhr
+Germany
+Tel: +49 421 9898690
+info@hyundaipower-de.com
+www.hyundaipower-de.com
+Licensed by Hyundai Corporation Holdings, Korea
