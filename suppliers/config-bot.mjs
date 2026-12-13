@@ -2670,9 +2670,10 @@ const choiceKey = (r) => `${r.u.supplierId}\n${r.e.key}\n${r.a?.key || squashOf(
 // không ghi đầu phát, tờ PDF của cùng tổ máy ghi (fg-wilson P12-1S n106 ↔ n1006 FGL10031), nên `choiceKey` khác nhau và một tổ máy
 // chiếm hai chỗ. Dòng bảng web và dòng tờ PDF (`sheetParts`) cùng NCC + cùng khoá động cơ + cùng tên tổ máy (gensetKeyOf) + cùng
 // tần số của dòng (một bên KHÔNG ghi tần số thì không mâu thuẫn: bảng web fg-wilson / pauway không ghi, tờ ghi; hai số khác nhau thì
-// không gộp; khác nhóm xếp `late` — máy 60 Hz khi HSMT không nêu — cũng không gộp, để dòng giữ không che máy 60 Hz), công suất không
-// mâu thuẫn (`powerAgree`), một bên KHÔNG ghi đầu phát → một chỗ: giữ dòng đứng trước theo thứ tự
-// xếp (điểm cao hơn; điểm KHÔNG đổi), dòng kia rời danh sách chọn và phần dòng giữ còn thiếu (đầu phát, mức công suất, thông số
+// không gộp), công suất không mâu thuẫn (`powerAgree`), một bên KHÔNG ghi đầu phát → một chỗ: giữ dòng ĐIỂM CAO HƠN (bằng điểm:
+// dòng đứng trước theo thứ tự xếp; điểm KHÔNG đổi). Hai dòng khác nhóm xếp `late` (máy 60 Hz khi HSMT không nêu, trái câu đồng bộ
+// thương hiệu: tờ ghi đầu phát LL5114H mà bảng web không ghi) chỉ gộp khi dòng giữ ở nhóm SAU (dòng tờ cho biết máy 60 Hz / trái
+// câu, dòng giữ không che điều đó): fg-wilson P250-5, pauway PWY4500-60. Dòng kia rời danh sách chọn; phần dòng giữ còn thiếu (đầu phát, mức công suất, thông số
 // của dòng) ghi ở `sameSet` kèm nguồn của ĐÚNG dòng đó. Hai bên ghi hai đầu phát khác nhau là hai cấu hình thật: giữ cả hai. Hai
 // dòng cùng bảng web hay cùng là tờ PDF: không xét ở đây.
 const altPartOf = (r) => r.a?.key || squashOf(r.u.other || "");
@@ -2686,9 +2687,9 @@ export const powerAgree = (p, q) => {
   return true;
 };
 // rows: đã xếp theo rowOrder. → Set các dòng rời danh sách chọn; dòng giữ nhận `sameSet` (mảng { u, a, other, power, specs }).
-// sameTier(x, y): hai dòng cùng nhóm xếp (`late` của candidates); mặc định: luôn cùng.
+// tierOf(r): nhóm xếp của dòng (`tier` của candidates: 0 trước, số lớn xếp sau); mặc định: mọi dòng cùng nhóm.
 const freqAgree = (x, y) => x == null || y == null || x === y;
-export function oneSetRows(rows, sameTier = () => true) {
+export function oneSetRows(rows, tierOf = () => 0) {
   const groups = new Map(), gone = new Set(), idx = new Map(rows.map((r, i) => [r, i]));
   for (const r of rows) {
     if (!r.u.genset) continue;
@@ -2703,9 +2704,10 @@ export function oneSetRows(rows, sameTier = () => true) {
     const keptBare = new Set();
     for (const w of list) {
       if (gone.has(w) || altPartOf(w) || keptBare.has(choiceKey(w))) continue;
-      const p = list.find((x) => x !== w && !gone.has(x) && altPartOf(x) && !!x.u.sheetParts !== !!w.u.sheetParts && freqAgree(w.u.freq, x.u.freq) && sameTier(w, x) && powerAgree(w.u.power, x.u.power) && powerAgree(x.u.power, w.u.power));
+      const p = list.find((x) => x !== w && !gone.has(x) && altPartOf(x) && !!x.u.sheetParts !== !!w.u.sheetParts && freqAgree(w.u.freq, x.u.freq) && powerAgree(w.u.power, x.u.power) && powerAgree(x.u.power, w.u.power));
       if (!p) continue;
-      const [keep, drop] = idx.get(w) < idx.get(p) ? [w, p] : [p, w];
+      const [keep, drop] = w.score > p.score || (w.score === p.score && idx.get(w) < idx.get(p)) ? [w, p] : [p, w];
+      if (tierOf(keep) < tierOf(drop)) continue;
       gone.add(drop);
       if (keep === w) keptBare.add(choiceKey(w));
       const kp = keep.u.power || {}, power = {};
@@ -3199,7 +3201,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
   const rowOrder = (x, y) => late(x, y) || y.score - x.score || gap(x) - gap(y) || hashOf(x) - hashOf(y) || cmpStr(choiceKey(x), choiceKey(y)) || cmpStr(String(x.u.other || ""), String(y.u.other || ""));
   rows.sort(rowOrder);
   // Một tổ máy một chỗ (oneSetRows): dòng rời chỉ ra khỏi danh sách chọn; `all` vẫn đủ mọi dòng như trước.
-  const all = rows.slice(), gone = oneSetRows(rows, (x, y) => tier(x) === tier(y));
+  const all = rows.slice(), gone = oneSetRows(rows, tier);
   if (gone.size) for (let i = rows.length - 1; i >= 0; i--) if (gone.has(rows[i])) rows.splice(i, 1);
   // Chọn dòng hai lần khi luật B bật (Khoa 20/11/2026, đo cloud: B đẩy cả dòng hạng 1 cũ khỏi 30 dòng): `choose(false)` là
   // xếp hạng cũ; `choose(true, 5 dòng đầu của nó)` giữ 5 dòng đó ở hạng 1–5 (vẫn tính vào trần mỗi động cơ / NCC / hãng),

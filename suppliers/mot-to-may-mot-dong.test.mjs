@@ -84,12 +84,18 @@ test("bảng web không ghi tần số, tờ ghi 50 Hz: không mâu thuẫn → 
   assert.deepEqual(tops(r), ["1006:FGL10031"]);
 });
 
-test("KHÔNG gộp: hai dòng khác nhóm xếp (máy 60 Hz khi HSMT không nêu tần số đứng sau)", () => {
+test("khác nhóm xếp (máy 60 Hz / trái câu đồng bộ xếp sau): gộp khi dòng giữ (điểm cao hơn) ở nhóm SAU; KHÔNG gộp khi dòng giữ ở nhóm trước", () => {
   const T = [web(["| P12-1S | 12 | 9.6 | 403A-11G1 |"]), sheet(["| P12-1S | 12 | 9.6 | 403A-11G1 | FGL10031 |"])];
   const r = run(T, { sheets: [] }), w = r.all.find((x) => x.u.n === 101), s = r.all.find((x) => x.u.n === 1006);
+  const late = (x) => (x.u.n === 1006 ? 1 : 0);
+  // Tờ điểm cao hơn, ở nhóm sau (như fg-wilson P250-5 trái câu đồng bộ, pauway PWY4500-60): dòng web xếp trước nhưng rời, giữ dòng tờ.
   const rows = [{ ...w, why: [] }, { ...s, u: { ...s.u, sheetParts: true }, why: [] }];
-  assert.equal(oneSetRows(rows, () => false).size, 0);
-  assert.equal(oneSetRows(rows).size, 1);
+  assert.ok(s.score > w.score);
+  assert.deepEqual([...oneSetRows(rows, late)].map((x) => x.u.n), [101]);
+  // Dòng web điểm cao hơn mà ở nhóm trước: giữ nó sẽ che máy 60 Hz / trái câu của tờ → không gộp.
+  const rows2 = [{ ...w, score: s.score + 5, why: [] }, { ...s, u: { ...s.u, sheetParts: true }, why: [] }];
+  assert.equal(oneSetRows(rows2, late).size, 0);
+  assert.deepEqual([...oneSetRows(rows2)].map((x) => x.u.n), [1006]);
 });
 
 test("KHÔNG gộp: khác tên tổ máy, hoặc hai dòng cùng là bảng web (không có tờ PDF)", () => {
