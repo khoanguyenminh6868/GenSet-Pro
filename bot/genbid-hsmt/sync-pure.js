@@ -180,6 +180,140 @@ function histFileSrc(got, texts) {
 const histTbmtUrl = (u) => { const x = new URL(u); for (const [k, v] of Object.entries({ stepCode: "notify-contractor-step-1-tbmt", step: "tbmt", inputResultId: "undefined", bidOpenId: "undefined" })) x.searchParams.set(k, v); return x.toString(); };
 const CFG_FILE_RE = /ch(ư|u)(ơ|o)ng[\s_.]*(v|5)(?![ivx\d])|y(ê|e)u\s*c(ầ|a)u\s*(v(ề|e)\s*)?k(ỹ|y)\s*thu(ậ|a)t|yeucau.*kythuat|ph(ạ|a)m\s*vi\s*cung\s*c(ấ|a)p|e-?hsmt|\bhsmt\b|\brfq\b|th(ô|o)ng\s*s(ố|o)\s*k(ỹ|y)\s*thu(ậ|a)t/i;
 const CFG_SKIP_RE = /(^|[^a-z])q(đ|d)([^a-z]|$)|q(đ|d)pd|duy(ệ|e)t|quy(ế|e)t\s*(đ|d)(ị|i)nh|quyetdinh|\bq(đ|d)\b|ti(ê|e)u\s*chu(ẩ|a)n\s*(đ|d)(á|a)nh\s*gi(á|a)|danhgia|ch(ư|u)(ơ|o)ng[\s_.]*(i{1,3}|vii|iv|vi|[1-46-9])(?![ivx\d])|tc(đ|d)g|\bdkct\b|s(ử|u)a\s*(đ|d)(ổ|o)i/i;
+// Tệp HSMT để đọc chữ yêu cầu của một gói (history-config và phần bù trong Sync), theo tên tệp. files: [{ name }].
+// 1) Tệp nói rõ Chương V / yêu cầu kỹ thuật / HSMT (CFG_FILE_RE): như cũ, tối đa 2, và CHỈ các tệp đó.
+// 2) Không có tệp nào như vậy (chào hàng cạnh tranh rút gọn, yêu cầu báo giá; Khoa duyệt 13/12/2026): nhận thêm "Chương III", "YCKT",
+//    "HSYC", "Yêu cầu báo giá"…, tối đa 3, tên nói về kỹ thuật trước. Chữ của các tệp này phải qua histWideConfigOf (chỉ phần máy phát
+//    điện; soát #1594 N1), vì HSYC / Chương III còn kê máy thi công, máy biến áp, hàng khác.
+// So trên tên không dấu, chữ thường, bỏ đuôi tệp, mọi dấu nối (gạch dưới, chấm, gạch nối) thành khoảng trắng.
+const cfgNamePlain = (name) => plainVi(String(name).replace(/\.[a-z0-9]{1,5}\s*$/i, "")).replace(/[^a-z0-9]+/g, " ").trim();
+const CFG_WIDE_EXT = /\.(pdf|docx?|rtf|xlsx?|txt|zip|rar|7z)\s*$/i;
+// Không bao giờ: quyết định, tờ trình, phê duyệt, hợp đồng, kế hoạch, công văn, tài chính, làm rõ, năng lực, báo cáo, biểu mẫu.
+const CFG_WIDE_NEVER = /^[\d ]*(qd|ttr?|to trinh|cv|cong van)[a-z]{0,4}( |\d|$)|(^| )qdd?( |$)|(^| )qd ?pd|quyet ?dinh|phe ?duye?t|hop ?dong|khlcnt|(^| )khnt( |$)|ke ?hoach|bcktkt|tai chinh|ke toan|cong van|lam ro|thanh toan|bang gia|kinh nghiem|nang luc|bao hanh|(^| )(pd|tt|ttr|hd|dthd|du thao|duthao|mau|bao cao|bien ban|camscanner|dktc|dkc|dkct|dieu kien)( |\d|$)|bieu ?mau|du an duyet/;
+// Tên nói yêu cầu kỹ thuật. "TCKT" trơn (phòng tài chính kế toán), "Phần 2", "KT", "C5", "chỉ dẫn / thiết kế kỹ thuật" không đủ rõ: không nhận.
+const CFG_WIDE_TECH = /(yeu ?cau|(^| )yc) (ve )?(mat )?(k[yi] ?thuat|kt( |$))|(tieu ?chuan|thong ?so|quy cach) (ve )?k[yi] ?thuat|(^| )(yckt|tskt|tckthuat)( |\d|$)/;
+const CFG_WIDE_CH5 = /(^| )chuong ?0?(v|5)( |$)/; // Chương V mà bước 1 không nhận: "Chương V sửa đổi", "Chuong-V-Tieu-Chuan-KT"
+const CFG_WIDE_CH3 = /(^| |\d)ch(uon)?g? ?0?(iii|3)( |$)/;
+const CFG_WIDE_DOC = /(^| )(hsyc|hsmcg|e?hsmt|ycbg|yccg|bycb|bycbg|chct)( |\d|$)|ho ?so ?(yeu ?cau|moi ?(thau|chao))|yeu ?cau (bao|chao) ?gia/;
+const CFG_WIDE_EVAL = /danh ?gia|(^| )tcdg( |$)/;
+const CFG_NAME_GEN = /may (no )?phat|mayphat|(^| )(mpd|mfd?|genset)( |\d|$)/;
+// Tên ghi rõ hàng khác mà không có máy phát ("YCKT máy hàn", "YCKT lô 3 điều hòa", "TCKT UPS"), hay phần thi công / thiết kế.
+const CFG_NAME_OTHER = /may (han|cat|bien ap|bom|nen|lanh|in|photo|giat|say|tinh|khoan|xuc|dao|dam|tron)( |$)|bien ap|dieu hoa|thang may|(^| )ups( |$)|luu dien|pccc|thi cong|thiet ke|noi that/;
+// Bộ E-HSMT đủ chương (có "Phần 2" trơn, Chương V hoặc Chương VII / VIII): Chương III là TIÊU CHUẨN ĐÁNH GIÁ, kê máy thi công của nhà
+// thầu (máy hàn 23 kW, IB2400014966), không phải yêu cầu của gói. "Chương VI - Biểu mẫu", "Phần 3 Biểu mẫu" chưa đủ để nói là bộ đủ.
+const CFG_FULL_HSMT = /^(\d+ )?phan ?(2|ii)$|(^| )chuong ?0?(vii|viii|7|8)( |$)/;
+// 3: tên nói yêu cầu kỹ thuật; 2: Chương III, HSYC, yêu cầu báo giá, tiêu chuẩn đánh giá kỹ thuật; 1: phụ lục, danh mục; 0: không đọc.
+function cfgWideRank(name, { fullHsmt = false } = {}) {
+  const n = cfgNamePlain(name);
+  if (CFG_WIDE_NEVER.test(n) || (CFG_NAME_OTHER.test(n) && !CFG_NAME_GEN.test(n))) return 0;
+  const ask = /(^| )yckt( |$)|(yeu ?cau|(^| )yc) (ve )?(mat )?(k[yi] ?thuat|kt( |$))/.test(n) || CFG_WIDE_CH5.test(n); // nói rõ yêu cầu kỹ thuật, dù kèm "tiêu chuẩn đánh giá"
+  if (CFG_WIDE_EVAL.test(n) && !ask) return /k[yi] ?thuat|(^| )kt( |$)/.test(n) && !fullHsmt ? 2 : 0;
+  if (ask || CFG_WIDE_TECH.test(n) || (CFG_NAME_GEN.test(n) && /k[yi] ?thuat|(^| )(tckt|cdkt|qckt)( |$)|cau ?hinh/.test(n))) return 3;
+  if (CFG_WIDE_CH3.test(n)) return fullHsmt ? 0 : 2;
+  return CFG_WIDE_DOC.test(n) ? 2 : /phu ?luc|danh ?muc/.test(n) && !/ban ve/.test(n) ? 1 : 0;
+}
+const cfgFullHsmt = (names) => names.some((x) => { const n = cfgNamePlain(x); return CFG_FULL_HSMT.test(n) || CFG_WIDE_CH5.test(n); });
+const cfgStrictName = (name) => { const nm = String(name).normalize("NFC"); return CFG_FILE_RE.test(nm) && !CFG_SKIP_RE.test(nm); };
+// hasReq: gói đã có chữ HSMT / Chương V webform (chỉ không thấy công suất): bước 2 chỉ nhận tên nói yêu cầu kỹ thuật (3), không để công suất
+// trong Chương III, HSYC, phụ lục thắng Chương V thật.
+function histCfgPick(files, { hasReq = false } = {}) {
+  const all = files || [], strict = all.filter((x) => cfgStrictName(x.name));
+  if (strict.length) return strict.slice(0, 2);
+  const fullHsmt = cfgFullHsmt(all.map((x) => x.name)), gen = (x) => (CFG_NAME_GEN.test(cfgNamePlain(x.name)) ? 1 : 0);
+  const list = all.map((x) => ({ x, r: CFG_WIDE_EXT.test(x.name) ? cfgWideRank(x.name, { fullHsmt }) : 0 })).filter((y) => y.r >= (hasReq ? 3 : 1)).sort((a, b) => b.r - a.r || gen(b.x) - gen(a.x));
+  // Có tệp nói yêu cầu kỹ thuật rồi thì không đọc tiêu chuẩn đánh giá; HSYC, Chương III vẫn đọc.
+  const tech = list.some((y) => y.r === 3);
+  return list.filter((y) => !(tech && CFG_WIDE_EVAL.test(cfgNamePlain(y.x.name)) && y.r < 3)).slice(0, 3).map((y) => y.x);
+}
+// Tệp chọn ở bước 2 (tên mở rộng)? pick: kết quả histCfgPick.
+const histPickIsWide = (pick) => !!pick?.length && !cfgStrictName(pick[0].name);
+// ---------- Phần máy phát điện trong chữ của tệp bước 2 (soát #1594 N1) ----------
+// Đi từng dòng: dòng nói máy phát mở phần; dòng mở đầu bằng thiết bị khác, hay máy thi công, đóng phần.
+// HIST_GEN_SPAN dòng không nhắc gì tới máy phát thì tạm ngưng; dòng thông số máy phát (HIST_GEN_REOPEN) mở lại, phần đã đóng thì không.
+const HIST_GEN = /may\s*(no\s*)?phat(?!\s*(song|thanh|hinh|nhac|so))|\bmay\s*no\b(?=.{0,40}(phat\s*dien|kva))|\b(to|bo|cum|thiet\s*bi)\s*phat\s*dien\b(?!\s*gio\b|.{0,25}(mat\s*troi|nang\s*luong|suc\s*gio|thuy\s*dien))|\bgenerating\s*sets?\b|\bmpd\b|\bmfd\b|\bto\s*may\b|\bgenset\b|generator/g;
+// Không đóng phần máy phát: cảm biến áp suất, máy đảm bảo, máy cắt của ATS ("loại 3 vị trí", không khí), đèn báo, vỏ container của tổ máy.
+// Điện mặt trời / gió là hàng khác (soát #1594 T1); "ánh nắng mặt trời", "bức xạ mặt trời" ở vỏ che thì không.
+const HIST_OTHER = /(?<!\b(anh|nang|xa|nhiet)\s*)\bmat\s*troi\b|\bkwp\b|\b(suc|dien|nang\s*luong|tua\s*bin|turbine?)\s*gio\b|\bmay\s*(han|cat(?!\s*(loai|mach|khong\s*khi|chan\s*khong|dau\s*cuc|acb|mccb|may\b))|uon|dam(?!\s*bao)|tron|bom|nen|ep|khoan|dao(?!\s*dien)|xuc|ui|lu|cau|mai|tien|phay|bao(?!\s*(gom|ve|hanh|duong|tri|dam))|in|photo|lanh|giat|say|bien\s*ap|cua|nang|chieu|hut|thoi|xay|van\s*thang|thi\s*cong|dieu\s*hoa)\b|(?<!\bcam\s*)\bbien\s*(ap|the)\b(?!\s*(dong|tu))|\btram\s*bien\b|\b(tba|mba|mbt)\b|\bdieu\s*hoa\b(?!\s*(dong|khong khi vao))|\bthang\s*may\b|\bups\b|\b(bo\s*)?luu\s*dien\b|\bload\s*bank\b|\bbong\s*den\b|\bden\s*(duong|cao\s*ap)\b|\bcan\s*(cau|truc)\b|\bo\s*to\b|(?<!\b(vo|trong|dang|kieu|bang)\s*)\bcontainer\b/g;
+const HIST_GEN_PART = /\bdong\s*co\b|\bdau\s*phat\b|\bprime\b|\bstandby\b|\bbo\s*dieu\s*khien\b|\bbang\s*dieu\s*khien\b|\bnhien\s*lieu\b|\bkich\s*tu\b|\b(cach|giam|chong)\s*am\b|\bcong\s*suat\s*(lien\s*tuc|du\s*phong|dinh\s*muc|toi\s*da)|\bvong\s*(tua|quay|\/\s*phut)|\b(prp|esp)\b|^\W*(\d+\W+)?cong\s*suat\b.*\d\s*kva/;
+const HIST_GEN_REOPEN = /\bdau\s*phat\b|\bprime\b|\bstandby\b|\b(prp|esp)\b|\bkich\s*tu\b|\bcong\s*suat\s*(lien\s*tuc|du\s*phong|dinh\s*muc|toi\s*da)|^\W*(\d+\W+)?cong\s*suat\b.*\d\s*kva/;
+// Thiết bị phụ nằm trong / cạnh phần máy phát (soát #1594 R1): không đóng phần, nhưng số đứng sau không phải công suất tổ máy.
+const HIST_AUX = /\bmo\s*to\b|\bmotor\b|\bmortor\b|\btan\s*nhiet\b|\bracks?\b|(?<!\bkhong\s*)\bquat\b|\bchieu\s*sang\b|\bcamera\b|\bthong\s*gio\b|\b(may\s*)?bom\s*(nhien\s*lieu|dau|nuoc|tay|chim)\b|\btu\s*dien\b|\bmay\s*tinh\b|\bpa\s*lang\b|\b(bo|may)\s*sac\b|\bbo\s*say\b|\bdien\s*tro\b|\btieu\s*(hao|thu)\s*nhien\s*lieu\b|\bo\s*tai\b|\bcong\s*suat\s*tieu\s*thu\b/g;
+// Công suất của tải, không phải của máy (soát #1594 T3). Xét trên chữ CÓ dấu: bỏ dấu thì "công suất tại 1500 vòng/phút" trùng "công suất tải".
+const HIST_LOAD = /(?<!\p{L})công\s*[sx]uất\s*(?:(?:của|các|cho)\s*)*(?:phụ\s*)?tải(?!\p{L})(?!\s*(?:liên\s*tục|dự\s*phòng|định\s*mức|tối\s*đa))/giu, HIST_LOAD_ALONE = /(?<!\p{L})phụ\s*tải(?!\p{L})/giu;
+// Nhãn công suất của tổ máy: số trên dòng có nhãn (hay ngay dòng sau nhãn) là công suất chính.
+const HIST_LABEL = /\bcong\s*[sx]uat\b|\bprime\b|\bstandby\b|\b(prp|esp)\b|\bpower\b|\brating\b|\boutput\b|\bdau\s*ra\b|\bpmax\b/, HIST_LABEL_MAIN = /\bcong\s*[sx]uat\s*(ra\s*tai\s*|phat\s*dien\s*|dau\s*ra\s*)?(lien\s*tuc|du\s*phong|dinh\s*muc|toi\s*da)|\bprime\b|\bstandby\b|\b(prp|esp)\b/g;
+const HIST_RPM = /\d{3,4}\s*(vong|v\s*\/\s*p|rpm|r\/min)/; // "≥ 11 kW ở 1500 vòng/phút": công suất động cơ
+const histValueOnly = (p) => !p.replace(/\b(kw|kva|dat|khong|dap|ung|bat|buoc|mrq|rq)\b|[^a-z]/g, ""); // ô bảng chỉ có số + đơn vị
+const HIST_GEN_KINDS = [/\bdong\s*co\b/, /\bdau\s*phat\b/, /\b(bo|bang)\s*dieu\s*khien\b/, /\btan\s*so\b|\b50\s*hz\b/, /\bdien\s*ap\b|\b(220|230)\s*\/\s*(380|400)\b/, /\bvong\s*(tua|quay|\/\s*phut)/, /\bso\s*pha\b|\b3\s*pha\b/, /\bnhien\s*lieu\b/, /\bkich\s*tu\b|\bavr\b/, /\b(cach|giam|chong)\s*am\b/];
+// Máy nhà thầu huy động để thi công (kể cả máy phát của nhà thầu), và năng lực / hợp đồng tương tự: không phải hàng của gói.
+const HIST_CONTRACTOR = /(thiet\s*bi|may\s*moc|xe\s*may|may)\s*(thi\s*cong|huy\s*dong)|huy\s*dong.{0,40}(thiet\s*bi|goi\s*thau)/, HIST_SPEC_HEAD = /(yeu\s*cau|thong\s*so|tieu\s*chuan|dac\s*tinh)[^.]{0,25}ky\s*thuat|pham\s*vi\s*cung\s*cap|danh\s*muc\s*hang\s*hoa/;
+const HIST_EXPERIENCE = /hop\s*dong.{0,80}(tuong\s*tu|da\s*(thuc\s*hien|hoan\s*thanh))|tuong\s*tu.{0,60}hop\s*dong|kinh\s*nghiem/;
+const HIST_OLD = /\bhien\s*huu\b|\bthao\s*(go|do)\b|\bthu\s*hoi\b|\bmay\s*cu\b/, HIST_FROM = /(từ\s*(?:\d\s*P\s*-\s*)?\d+(?:[.,]\d+)?\s*(?:kva|kw|mva))(?=\s*(?:lên|đến|tới|thành))/giu;
+const HIST_GEN_SPAN = 12, HIST_CONTRACTOR_SPAN = 40, HIST_KINDS_MIN = 4;
+// Trả { lines: các dòng của phần máy phát (nguyên văn), power: các dòng đã che số không phải của máy phát, kinds: số loại thông số máy phát }.
+function histGensetPart(text) {
+  const lines = [], first = [], power = [], kinds = new Set(); // first: dòng nói máy phát / có nhãn công suất → đứng đầu kvas (web lấy số đầu)
+  let left = 0, contractor = 0, open = false, prev = "", cut = false, named = false;
+  const at = (re, s) => [...s.matchAll(re)].map((m) => m.index);
+  // Số và đơn vị bị ngắt dòng ("500" | "KVA") thì nối lại; bỏ dấu tổ hợp sót sau NFC để vị trí chữ ở bản không dấu khớp dòng gốc.
+  const src = String(text || "").normalize("NFC").replace(/[\u0300-\u036f]/g, "").replace(/(\d)[^\S\n]*\r?\n\s*(?=(?:kva|kw|mva)\b)/gi, "$1 ");
+  for (const raw of src.split(/\r?\n/)) {
+    const line = raw.replace(/\s+/g, " ").trim();
+    if (!line) continue;
+    const p = plainVi(line.replace(/([Mm][Áá][Yy]\s+)CAT\b/g, "$1---")), gen = at(HIST_GEN, p), other = at(HIST_OTHER, p);
+    if (!gen.length && cut && /^phat\s*dien\b/.test(p)) gen.push(0); // "Máy" | "phát điện công suất 50kVA": tên bị ngắt dòng trong ô bảng
+    cut = /\bmay\b(\s+\d+)*$/.test(p);
+    if (HIST_SPEC_HEAD.test(p)) contractor = 0;
+    if (HIST_CONTRACTOR.test(p)) { contractor = HIST_CONTRACTOR_SPAN; left = 0; open = false; continue; }
+    if (contractor > 0) { contractor--; continue; }
+    if (HIST_EXPERIENCE.test(p)) { if (left > 0) left--; continue; }
+    if (!gen.length) {
+      if (other.length) { if (other[0] <= 25) { left = 0; open = false; } else if (left > 0) left--; continue; }
+      const part = open && HIST_GEN_PART.test(p);
+      if (left <= 0 && !(open && HIST_GEN_REOPEN.test(p))) continue;
+      left = part ? HIST_GEN_SPAN : left - 1; // "động cơ", "nhiên liệu" chỉ kéo dài, không mở lại (động cơ bơm cũng có)
+    } else { left = HIST_GEN_SPAN; open = true; }
+    lines.push(line);
+    for (const [i, re] of HIST_GEN_KINDS.entries()) if (re.test(p)) kinds.add(i);
+    const load = p.length === line.length ? [...at(HIST_LOAD, line), ...(gen.length ? [] : at(HIST_LOAD_ALONE, line))] : [];
+    const aux = [...at(HIST_AUX, p), ...load].sort((a, b) => a - b), main = at(HIST_LABEL_MAIN, p), label = HIST_LABEL.test(p), has = histPower(line).length > 0;
+    // named: dòng tên máy chưa có số, chưa qua dòng động cơ / đầu phát → ô chỉ có số kế tiếp là công suất của máy đó, giữ đúng thứ tự HSMT (T2).
+    const own = named && !aux.length && prev !== "aux" && histValueOnly(p);
+    named = !has && (gen.length > 0 || (named && !HIST_GEN_PART.test(p) && !aux.length));
+    const before = prev; // dòng trước: nhãn công suất hay thiết bị phụ mà chưa có số
+    prev = has ? "" : aux.length && !main.length ? "aux" : label ? "label" : before && p.length < 30 ? before : "";
+    if (!has || (gen.length && HIST_OLD.test(p) && !/\bmoi\b/.test(p))) continue;
+    let s = line.replace(HIST_FROM, (m) => " ".repeat(m.length));
+    if (!gen.length && !main.length) {
+      if ((aux.length && !/kva/.test(p.slice(0, aux[0]))) || (before === "aux" && !/kva/.test(p) && !HIST_RPM.test(p))) continue;
+      // Dòng không nhắc máy phát, không nhãn: chỉ nhận số kVA, hay ô chỉ có số kW ngay sau nhãn ("Công suất động cơ" | "≥ 151 kW"). "Thiết bị X 4 kW" thì không.
+      if (!label && !/[km]va/.test(p) && before !== "label" && !histValueOnly(p) && !HIST_RPM.test(p)) continue;
+      if (!label && !/kva/.test(p) && /\b(12|14|24|28)\s*v\b/.test(p)) continue; // máy phát sạc, mô tơ đề 12 / 24 V
+    }
+    if (other.length || aux.length) {
+      // Dòng có cả máy phát lẫn thiết bị khác / phụ: số thuộc về từ đứng gần nhất TRƯỚC nó; trước từ đầu tiên thì theo từ đầu tiên. Nhãn
+      // "công suất liên tục / dự phòng" lấy lại từ thiết bị phụ, không lấy lại từ thiết bị khác ("máy biến áp công suất định mức 630 kVA").
+      const marks = [...gen.map((i) => [i, "gen"]), ...other.map((i) => [i, "other"]), ...aux.map((i) => [i, "aux"]), ...main.map((i) => [i, "main"])].sort((a, b) => a[0] - b[0]);
+      // [từ đầu đoạn tới từ kế, có phải của máy phát]: đoạn trước từ đầu tiên theo từ đó; trước thiết bị phụ thì chỉ nhận số kVA.
+      const k0 = marks[0][1], cuts = [[0, k0 === "gen" || k0 === "main" || (k0 === "aux" && /kva/.test(p.slice(0, marks[0][0])))]];
+      let cur = "";
+      for (const [i, k] of marks) { cur = k !== "main" ? k : cur === "other" ? "other" : "gen"; cuts.push([i, cur === "gen"]); }
+      s = p.length === line.length ? cuts.map(([i, ok], k) => { const part = s.slice(i, cuts[k + 1]?.[0]); return ok ? part : " ".repeat(part.length); }).join("") : "";
+      const last = marks.filter(([, k]) => k === "gen" || k === "other").at(-1);
+      if (last?.[1] === "other") { left = 0; open = false; }
+    }
+    if (gen.length || main.length || label || before === "label" || own) first.push(s); else
+    power.push(s);
+  }
+  return { lines, power: [...first, ...power], kinds: kinds.size };
+}
+// Config từ tệp bước 2: chỉ phần máy phát điện. Không có công suất của máy phát và cũng không đủ loại thông số máy phát → không có chữ, không
+// công suất (nguồn ghi lý do), để không lên web như yêu cầu thật.
+function histWideConfigOf(text, src) {
+  const g = histGensetPart(text), kvas = histConfigOf(g.power.join("\n"), "").kvas;
+  if (!kvas.length && g.kinds < HIST_KINDS_MIN) return { kvas: [], text: "", src: src + (/bản scan|không đọc được chữ/.test(src) ? "" : " (không có phần yêu cầu máy phát điện)"), at: now() };
+  return { ...histConfigOf(g.lines.join("\n"), src + " (chỉ phần máy phát điện)"), kvas };
+}
 // The tender's technical part. A short text goes whole. Otherwise the chapters titled as technical requirements (an HSYC
 // puts them in Chương IV and the contract in Chương V; OCR drops the accents), else chapter V, else all of it.
 const SPEC_TITLE_RE = /yeu cau (ve )?ky thuat|yeu cau doi voi goi thau|pham vi cung cap|thong so ky thuat|tien luong/;
@@ -1413,12 +1547,18 @@ async function reqReadEach(items, readOne, check = null) {
   }
   return { texts };
 }
+// wide: tệp nén được chọn theo tên mở rộng (histCfgPick bước 2) và bên trong không có tệp Chương V nào (kể cả tên NFD) → YCKT, Chương III, HSYC
+// trước bản vẽ, quyết định. Mọi trường hợp khác y như cũ.
 // Tệp nén: đọc tối đa 6 tệp, tệp yêu cầu kỹ thuật (CFG_FILE_RE) trước. focus (chỉ phần bù Sync): có sẵn tệp Chương V / HSMT / yêu cầu
 // kỹ thuật thì CHỈ đọc các tệp đó, bỏ qua bản vẽ và tệp khác.
-function histArchivePick(files, { focus = false } = {}) {
+function histArchivePick(files, { focus = false, wide = false } = {}) {
   const tech = (x) => (CFG_FILE_RE.test(path.basename(x)) ? 1 : 0);
   const list = [...files];
   if (focus && list.some(tech)) return list.filter(tech).slice(0, 6);
+  if (wide && !list.some((x) => CFG_FILE_RE.test(path.basename(x).normalize("NFC")))) {
+    const fullHsmt = cfgFullHsmt(list.map((x) => path.basename(x))), rank = (x) => cfgWideRank(path.basename(x), { fullHsmt });
+    return list.sort((a, b) => rank(b) - rank(a)).slice(0, 6);
+  }
   return list.sort((a, b) => tech(b) - tech(a)).slice(0, 6);
 }
 // Chữ yêu cầu từ thông báo mời thầu mà Sync đã đọc (notice/<TBMT>.chapters, các chương webform): chỉ Chương V (yêu cầu về kỹ thuật),
@@ -1671,7 +1811,7 @@ module.exports = {
   feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, FIELDS, FIELD_DEFAULT, fieldsOf, searchTermsOf, mergeFound, API_PRICE, usageUsd, spendMeter,
   sig, isDecisionFile, isGpkd, HIST_PREFIX, has, GENSET_RE, PLANT_RE, SET_RE, isGenset, vnTime, histUrl, histTender, histWinningPrice,
   POWER_RE, POWER_PAIR_RE, histNum, histPower, histNeedsConfig, CONFIG_TEXT_MAX, CONFIG_KEY, configText, setsOf,
-  histConfigOf, histPickConfig, histFileSrc, histConfigKeep, killTreeOf, histTbmtUrl, CFG_FILE_RE, CFG_SKIP_RE, SPEC_TITLE_RE, plainVi, chapterV, specsPick, specsFinish,
+  histConfigOf, histPickConfig, histFileSrc, histConfigKeep, killTreeOf, histTbmtUrl, CFG_FILE_RE, CFG_SKIP_RE, cfgWideRank, histCfgPick, histPickIsWide, histGensetPart, histWideConfigOf, SPEC_TITLE_RE, plainVi, chapterV, specsPick, specsFinish,
   SERVICE_RE, BUY_SET_RE, isServiceTender, AUTO_RE, isAutoTender, NOTICE_MAX, GOODS_MAX, WEBFORM_MAX, KEEP, splitSections,
   technicalOfIII, chapterRuns, trimHsmt, compact, lineOf, linesIn, headCut, noticeBody, SPEC_HIT, densestCut,
   SPECS_PART_OVERLAP, SPECS_PARTS_MAX, partsOf, SET_FIELDS, SET_POWER, setLabel, numSet, capFig, capCovers,

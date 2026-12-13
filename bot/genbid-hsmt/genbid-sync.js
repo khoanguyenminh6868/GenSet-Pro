@@ -56,7 +56,7 @@ const writeJson = (f, o) => { fs.mkdirSync(path.dirname(f), { recursive: true })
 // Pure helpers (file choice, sections, Chương V parts and join, quote checks, history rows): sync-pure.js, tested in bot/test.
 const {
   sig, isDecisionFile, has, isGenset, histUrl, histTender, histWinningPrice, histPower, histNeedsConfig, configText, setsOf, histConfigOf, withNormHighlights,
-  histTbmtUrl, CFG_FILE_RE, CFG_SKIP_RE, plainVi, chapterV, specsPick, specsFinish, isServiceTender, isAutoTender, NOTICE_MAX,
+  histTbmtUrl, CFG_FILE_RE, histCfgPick, histPickIsWide, histWideConfigOf, plainVi, chapterV, specsPick, specsFinish, isServiceTender, isAutoTender, NOTICE_MAX,
   GOODS_MAX, WEBFORM_MAX, KEEP, splitSections, technicalOfIII, chapterRuns, trimHsmt, compact, headCut, noticeBody,
   densestCut, SPECS_PART_OVERLAP, SPECS_PARTS_MAX, partsOf, specsMerge, specsEmpty, partHead, askCut, askTrace,
   checkResult, comparedNothing, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
@@ -218,6 +218,9 @@ async function search(page, text, openOnly) {
   await box.fill(text);
   if ((await page.locator("#is_not_publish_tbmt").isChecked()) !== openOnly) await page.locator('label[for="is_not_publish_tbmt"]', { hasText: "chưa đóng thầu" }).click();
   const resp = page.waitForResponse((r) => r.url().includes("/smart/search"), { timeout: 60000 });
+  // Thao tác ngay sau ném lỗi thì không ai còn `await` lệnh chờ này: nó hết giờ sau đó là "unhandled rejection", sập cả tiến trình và để lại
+  // trình duyệt mồ côi (13/12/2026). Nhánh .catch chỉ chặn việc đó; `await resp` vẫn ném lỗi như cũ. Mọi lệnh chờ tạo trước thao tác đều phải có.
+  resp.catch(() => {});
   await page.locator("button", { hasText: "Tìm kiếm" }).last().click();
   try { await resp; } catch {
     if (await challenged(page)) throw new Captcha("muasamcong yêu cầu xác minh");
@@ -244,6 +247,7 @@ async function searchTerm(page, known, term) {
   let info = await pageInfo(page);
   if (info && info.total > 10) {
     const resp = page.waitForResponse((r) => r.url().includes("/smart/search"));
+    resp.catch(() => {}); // như search()
     await page.locator("select").filter({ has: page.locator('option[value="50"]') }).first().selectOption("50");
     await resp; await page.waitForTimeout(1200);
     info = await pageInfo(page);
@@ -255,6 +259,7 @@ async function searchTerm(page, known, term) {
     all.count += r.count; all.present.push(...r.present); all.changed.push(...r.changed);
     if (!info || info.last || n >= info.pages) break;
     const resp = page.waitForResponse((x) => x.url().includes("/smart/search"));
+    resp.catch(() => {}); // như search()
     await page.locator(".el-pagination .btn-next").first().click();
     await resp; await page.waitForTimeout(1200);
     info = await pageInfo(page);
@@ -310,6 +315,7 @@ async function readNotice(ctx, page, t, chapters = /^Chương\s+(II|III|V|VII)\b
     try {
       // The viewer this page opens (not any new tab: specs reads two tenders at once in two tabs).
       const pop = page.waitForEvent("popup", { timeout: 15000 });
+      pop.catch(() => {}); // như search()
       await page.locator("#file-tender-invitation span.mr-3").nth(r.i).click();
       viewer = await pop;
       let text = "", last = -1;
@@ -757,6 +763,7 @@ async function histList(page, state, maxPages) {
     await search(page, "máy phát điện", false);
     if (last && last.totalElements > 10) {
       const resp = page.waitForResponse((r) => r.url().includes("/smart/search"));
+      resp.catch(() => {}); // như search()
       await page.locator("select").filter({ has: page.locator('option[value="50"]') }).first().selectOption("50");
       await resp; await page.waitForTimeout(1200);
     }
@@ -772,6 +779,7 @@ async function histList(page, state, maxPages) {
         break;
       }
       const resp = page.waitForResponse((x) => x.url().includes("/smart/search"), { timeout: 60000 });
+      resp.catch(() => {}); // như search()
       await page.locator(".el-pagination .btn-next").first().click();
       try { await resp; } catch { if (await challenged(page)) throw new Captcha("muasamcong yêu cầu xác minh"); throw new Error("muasamcong không trả trang kết quả tiếp theo"); }
       await page.waitForTimeout(1200 + Math.random() * 800);
@@ -886,14 +894,14 @@ function archiveTooBig(src, name = path.basename(src)) {
   return !!why;
 }
 const plainFiles = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? plainFiles(path.join(d, e.name)) : e.isFile() ? [path.join(d, e.name)] : []));
-function histFileText(f, tmp, depth = 0) {
+function histFileText(f, tmp, depth = 0, wide = false) {
   const ext = path.extname(f).toLowerCase();
   fs.mkdirSync(tmp, { recursive: true });
   const plain = path.join(tmp, "f" + histTmpN++ + ext);
   fs.copyFileSync(f, plain);
   if ([".zip", ".rar", ".7z"].includes(ext) && depth < 2) {
     const files = histUnpack(plain, tmp, path.basename(f));
-    return files ? histArchivePick(files).map((x) => histFileText(x, tmp, depth + 1)).join("\n") : "";
+    return files ? histArchivePick(files, { wide }).map((x) => histFileText(x, tmp, depth + 1, wide)).join("\n") : "";
   }
   return fileText(plain, undefined, path.basename(f)); // dòng lý do nêu tên tệp trong HSMT, không phải tên tạm f<N>
 }
@@ -922,7 +930,7 @@ function histUnpack(plain, tmp, name = path.basename(plain)) {
 // Bản của phần bù Chương V trong Sync (ro: { until, yieldIf, check }): dừng được giữa các tệp và giữa các trang OCR; scan trên
 // REQ_SCAN_FIND trang thì tìm Chương V trước (ocr-pdf.js --find, như lệnh specs); tệp nén có sẵn tệp Chương V / HSMT / yêu cầu kỹ thuật
 // thì bỏ qua bản vẽ. Trả chữ, hoặc { stopped } (không dùng chữ dở).
-async function histFileTextRo(f, tmp, ro, depth = 0) {
+async function histFileTextRo(f, tmp, ro, depth = 0, wide = false) {
   const ext = path.extname(f).toLowerCase();
   fs.mkdirSync(tmp, { recursive: true });
   const plain = path.join(tmp, "f" + histTmpN++ + ext);
@@ -930,7 +938,7 @@ async function histFileTextRo(f, tmp, ro, depth = 0) {
   if ([".zip", ".rar", ".7z"].includes(ext) && depth < 2) {
     const files = histUnpack(plain, tmp, path.basename(f));
     if (!files) return "";
-    const r = await reqReadEach(histArchivePick(files, { focus: true }), (x) => histFileTextRo(x, tmp, ro, depth + 1), ro.check);
+    const r = await reqReadEach(histArchivePick(files, { focus: true, wide }), (x) => histFileTextRo(x, tmp, ro, depth + 1, wide), ro.check);
     return r.stopped ? { stopped: r.stopped } : r.texts.join("\n");
   }
   if ((ext === ".pdf" || IMG_EXT.includes(ext)) && !READ.noOcr) return ocrTextStoppable(plain, REQ_SCAN_FIND, ro, path.basename(f));
@@ -950,7 +958,9 @@ async function histReadConfig(ctx, page, d, ro = null) {
   const fb = (cfg) => histPickConfig([cfg, kc, wc]) || cfg;
   if (ro) { const w = await ro.check(); if (w) return { stopped: w }; } // Sync: hết giờ / có việc chờ thì không mở trang tệp
   const f = await snippet(page, "files-extract.js");
-  const pick = (f.files || []).filter((x) => CFG_FILE_RE.test(x.name.normalize("NFC")) && !CFG_SKIP_RE.test(x.name.normalize("NFC"))).slice(0, 2);
+  const pick = histCfgPick(f.files, { hasReq: !!(kc?.text || wc?.text) });
+  // Tệp chọn theo tên mở rộng (không phải Chương V): chỉ lấy phần máy phát điện trong chữ đọc được.
+  const wide = histPickIsWide(pick), configOf = wide ? histWideConfigOf : histConfigOf;
   if (!pick.length) return fb({ kvas: [], text: "", src: (f.files || []).length ? "HSMT không có tệp yêu cầu kỹ thuật" : "không có tệp HSMT", at: now() });
   if (!agentStarted) { ps("GenBid-HSMT.ps1", ["-StartOnly"], 5); agentStarted = true; }
   const dir = path.join(ROOT, "genbid-work", "histcfg"), list = path.join(dir, `files-${key}.txt`);
@@ -964,12 +974,12 @@ async function histReadConfig(ctx, page, d, ro = null) {
     let texts;
     if (ro) {
       if (got.length) { const w = await ro.check(); if (w) return { stopped: w }; }
-      const r = await reqReadEach(got, (x) => histFileTextRo(path.join(dir, key, x), path.join(dir, key, "_x"), ro), ro.check);
+      const r = await reqReadEach(got, (x) => histFileTextRo(path.join(dir, key, x), path.join(dir, key, "_x"), ro, 0, wide), ro.check);
       if (r.stopped) return { stopped: r.stopped }; // dừng giữa chừng: không dùng chữ dở, không ghi
       texts = r.texts;
-    } else texts = got.map((x) => histFileText(path.join(dir, key, x), path.join(dir, key, "_x")));
+    } else texts = got.map((x) => histFileText(path.join(dir, key, x), path.join(dir, key, "_x"), 0, wide));
     if (!got.length) return histPickConfig([kc, wc]); // tải tệp lỗi: có chữ sẵn thì giữ chữ đó, không thì null (lần sau thử lại)
-    return fb(histConfigOf(texts.join("\n"), histFileSrc(got, texts))); // nguồn = đúng tệp đã cho chữ
+    return fb(configOf(texts.join("\n"), histFileSrc(got, texts))); // nguồn = đúng tệp đã cho chữ
   } finally { if (!opt("keep")) fs.rmSync(path.join(dir, key), { recursive: true, force: true }); fs.rmSync(list, { force: true }); }
 }
 // list: gói cho sẵn (Sync: gói cũ còn thiếu chữ yêu cầu, tối đa REQ_BACKFILL_MAX) thay cho "gói chưa rõ công suất"; until: mốc giờ dừng.
@@ -2666,6 +2676,7 @@ async function investorOne(page, seen, code) {
   if (await challenged(page)) throw new SiteStop("muasamcong yêu cầu xác minh");
   const box = page.locator('input[placeholder="Nhập từ khóa tìm kiếm"]:visible').first();
   const list = page.waitForResponse((r) => /tenderer\/um\/lookup-orgInfo/.test(r.url()) && String(r.request().postData() || "").includes(code), { timeout: 45000 });
+  list.catch(() => {}); // như search()
   await box.fill(code);
   await box.press("Enter");
   const found = (await (await list).json())?.ebidOrgInfos, rows = Array.isArray(found?.content) ? found.content : [];
@@ -2676,6 +2687,7 @@ async function investorOne(page, seen, code) {
   await page.waitForTimeout(1200);
   // Thẻ kết quả: dòng mã "vn<mã>" (h4) + tên đơn vị (h2, bấm được) → trang chi tiết "detail-cdt".
   const detail = page.waitForResponse((r) => /tenderer\/um\/org\/get-detail-info/.test(r.url()), { timeout: 45000 });
+  detail.catch(() => {}); // như search()
   const card = page.locator("h4", { hasText: new RegExp(`^\\s*vn${code.replace(/[^A-Za-z0-9-]/g, "")}\\s*$`, "i") }).first();
   const title = card.locator("xpath=following::h2[1]");
   await ((await title.count()) ? title : page.locator("h2:visible").filter({ hasText: row.orgFullname || code }).first()).click({ timeout: 30000 });
@@ -2763,6 +2775,8 @@ async function runInvestors() {
           if (streak >= 3) { lines.push("3 mã lỗi liên tiếp, dừng lượt"); break; }
         }
         if (!dry && rows.length >= 20) await post(rows.splice(0));
+        // Dấu ghi dần mỗi 10 mã: lượt chết giữa chừng thì lượt sau không tra lại mã đã biết. Giữ nguyên khoá; lỗi ghi thì lần sau / cuối lượt ghi lại.
+        if (!dry && !sample && i % 10 === 9) await post([{ coll: "investorround", id: "current", data: { ...round, host, tried, skipped } }], { retry: 1 }).catch((e) => log(`  Chưa ghi được dấu giữa lượt: ${e.message.split("\n")[0]}`));
         await page.waitForTimeout(INVESTOR_GAP_MS);
       }
     } finally { await ctx.close().catch(() => {}); }
