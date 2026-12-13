@@ -1,0 +1,149 @@
+ma	truong	gia_tri_luu	nhan_judge	anh_toi_doc
+p1038	engPrime	25/1500 (kW/rpm)	co	
+p1044	engPrime	50/1500 (kW/rpm)	co	
+p1044	engStandby	55/1500 (kW/rpm)	co	
+p1045	engPrime	53/1500 (kW/rpm)	co	
+p1045	engStandby	59/1500 (kW/rpm)	co	
+p1046	engPrime	60/1500 (kW/rpm)	co	60/1500
+p1047	engPrime	60/1500 (kW/rpm)	co	60/1500
+p1048	engStandby	77/1500 (kW/rpm)	co	77/1500
+p1050	engPrime	95/1500 (kW/rpm)	co	95/1500
+p1054	engPrime	110/1500 (kW/rpm)	co	110/1500
+p1061	engPrime	140/1500 (kW/rpm)	co	
+p1061	engStandby	154/1500 (kW/rpm)	co	154/1500
+p1062	engStandby	171/1500 (kW/rpm)	co	171/1500
+p1063	engStandby	181/1500 (kW/rpm)	co	
+p1069	engPrime	281/1500 (kW/rpm)	co	281/1500
+p107	engPrime	412/1500 (kW/rpm)	co	412/1500
+p107	engStandby	451/1500 (kW/rpm)	co	
+p1082	engPrime	441/1500 (kW/rpm)	co	441/1500
+p1083	engPrime	441/1500 (kW/rpm)	co	441/1500
+p111	engStandby	721/1500 (kW/rpm)	co	
+p1112	engPrime	55/1800 (kW/rpm)	co	
+p1114	engStandby	97/1800 (kW/rpm)	co	
+p1117	engPrime	107/1800 (kW/rpm)	co	107/1800
+p1118	engStandby	132/1800 (kW/rpm)	co	
+p112	engPrime	705/1500 (kW/rpm)	khong	
+p1121	engStandby	181/1800 (kW/rpm)	co	181/1800
+p1131	engStandby	485/1800 (kW/rpm)	co	
+p1134	engPrime	628/1800 (kW/rpm)	co	628/1800
+p1135	engPrime	680/1800 (kW/rpm)	co	680/1800
+p1138	engStandby	990/1800 (kW/rpm)	co	990/1800
+p1139	engPrime	1000/1800 (kW/rpm)	khong	
+p1140	engPrime	1120/1800 (kW/rpm)	co	
+p1141	engPrime	1240/1800 (kW/rpm)	co	1240/1800
+p115	engPrime	997/1500 (kW/rpm)	co	
+p117	engStandby	1459/1500 (kW/rpm)	co	
+p121	engPrime	1975/1500 (kW/rpm)	co	
+p122	engPrime	75/1500 (kW/rpm)	co	
+p122	engStandby	83/1500 (kW/rpm)	co	
+p123	engPrime	80/1500 (kW/rpm)	co	
+p123	engStandby	100/1500 (kW/rpm)	co	
+p124	engPrime	113/1500 (kW/rpm)	co	113/1500
+p124	engStandby	125/1500 (kW/rpm)	co	
+p125	engPrime	134/1500 (kW/rpm)	co	
+p125	engStandby	148/1500 (kW/rpm)	co	
+p135	engPrime	430/1500 (kW/rpm)	co	
+p135	engStandby	473/1500 (kW/rpm)	co	
+p153	engPrime	326/1500 (kW/rpm)	co	
+p154	engStandby	403/1500 (kW/rpm)	co	
+p156	engStandby	480/1500 (kW/rpm)	co	
+p161	engPrime	621/1500 (kW/rpm)	co	621/1500
+p167	engPrime	289/1500 (kW/rpm)	co	
+p171	engPrime	481/1500 (kW/rpm)	co	
+p173	engPrime	29/1500 (kW/rpm)	co	29/1500
+p176	engStandby	50/1500 (kW/rpm)	co	
+p177	engPrime	54/1500 (kW/rpm)	khong	
+p179	engPrime	85/1500 (kW/rpm)	co	
+p180	engPrime	97/1500 (kW/rpm)	co	97/1500
+p180	engStandby	102/1500 (kW/rpm)	co	102/1500
+p182	engPrime	117/1500 (kW/rpm)	co	
+p182	engStandby	129/1500 (kW/rpm)	co	
+p188	engStandby	231/1500 (kW/rpm)	co	
+p196	engPrime	413/1500 (kW/rpm)	co	
+p196	engStandby	459/1500 (kW/rpm)	co	
+p197	engPrime	448/1500 (kW/rpm)	co	
+p198	engPrime	458/1500 (kW/rpm)	co	
+p199	engPrime	480/1500 (kW/rpm)	co	
+p208	engPrime	60/1500 (kW/rpm)	co	
+p213	engPrime	120/1500 (kW/rpm)	co	
+p214	engStandby	152/1500 (kW/rpm)	co	
+p215	engPrime	150/1500 (kW/rpm)	co	
+p220	engPrime	291/1500 (kW/rpm)	co	
+p228	engPrime	610/1500 (kW/rpm)	khong	
+p229	engStandby	725/1500 (kW/rpm)	co	
+p230	engPrime	720/1500 (kW/rpm)	co	
+p230	engStandby	792/1500 (kW/rpm)	co	792/1500
+p233	engPrime	1007/1500 (kW/rpm)	co	1007/1500
+p234	engPrime	1100/1500 (kW/rpm)	co	1100/1500
+p335	engPrime	22/1500 (kW/rpm)	co	22/1500
+p336	engPrime	22/1500 (kW/rpm)	co	22/1500
+p345	engStandby	54/1500 (kW/rpm)	co	
+p348	engPrime	74/1500 (kW/rpm)	co	
+p348	engStandby	81/1500 (kW/rpm)	co	
+p349	engPrime	51/1500 (kW/rpm)	co	
+p355	engPrime	120/1500 (kW/rpm)	co	
+p355	engStandby	132/1500 (kW/rpm)	co	132/1500
+p356	engStandby	141/1500 (kW/rpm)	co	
+p369	engStandby	400/1500 (kW/rpm)	co	400/1500
+p370	engPrime	401/1500 (kW/rpm)	co	
+p370	engStandby	441/1500 (kW/rpm)	co	
+p381	engPrime	685/1500 (kW/rpm)	co	685/1500
+p381	engStandby	754/1500 (kW/rpm)	co	685/1500
+p382	engPrime	728/1500 (kW/rpm)	co	
+p385	engPrime	16.4/1500 (kW/rpm)	khong	
+p394	engPrime	26/1500 (kW/rpm)	co	
+p399	engPrime	84/1500 (kW/rpm)	co	
+p400	engPrime	84/1500 (kW/rpm)	co	
+p464	engPrime	1200/1500 (kW/rpm)	co	
+p471	engPrime	1850/1500 (kW/rpm)	co	
+p482	engPrime	149/1500 (kW/rpm)	co	149/1500
+p506	engStandby	127/1800 (kW/rpm)	co	
+p527	engStandby	5111/1800 (kW/rpm)	khong	
+p533	engPrime	769/1800 (kW/rpm)	co	769/1800
+p536	engPrime	915/1800 (kW/rpm)	co	
+p548	engPrime	1574/1800 (kW/rpm)	co	
+p576	engPrime	682/1800 (kW/rpm)	co	682/1800
+p577	engStandby	829/1800 (kW/rpm)	co	
+p578	engStandby	985/1800 (kW/rpm)	co	985/1800
+p580	engPrime	1331/1800 (kW/rpm)	co	1331/1800
+p599	engPrime	251/1800 (kW/rpm)	co	
+p626	engPrime	120/1800 (kW/rpm)	co	
+p626	engStandby	132/1800 (kW/rpm)	co	
+p627	engPrime	144/1800 (kW/rpm)	co	144/1800
+p627	engStandby	158/1800 (kW/rpm)	co	
+p628	engStandby	180/1800 (kW/rpm)	co	
+p629	engPrime	182/1800 (kW/rpm)	co	
+p667	engStandby	115/1800 (kW/rpm)	co	
+p670	engPrime	144/1800 (kW/rpm)	co	
+p764	engPrime	34/1800 (kW/rpm)	co	34/1800
+p778	engPrime	62/1800 (kW/rpm)	co	
+p784	engStandby	150/1800 (kW/rpm)	co	150/1800
+p786	engStandby	198/1800 (kW/rpm)	co	
+p794	engStandby	400/1800 (kW/rpm)	co	400/1800
+p795	engStandby	400/1800 (kW/rpm)	co	400/1800
+p799	engStandby	968/1800 (kW/rpm)	co	968/1800
+p8	engPrime	24/1500 (kW/rpm)	co	
+p808	engPrime	20/1500 (kW/rpm)	khong	
+p811	engPrime	31/1800 (kW/rpm)	co	
+p815	engPrime	55/1800 (kW/rpm)	co	55/1800
+p820	engStandby	128/1800 (kW/rpm)	co	
+p821	engStandby	145/1800 (kW/rpm)	co	
+p822	engPrime	154/1800 (kW/rpm)	co	154/1800
+p823	engPrime	154/1800 (kW/rpm)	co	154/1800
+p829	engPrime	25/1800 (kW/rpm)	co	
+p831	engStandby	50/1800 (kW/rpm)	co	
+p832	engPrime	55/1800 (kW/rpm)	co	
+p834	engStandby	88/1800 (kW/rpm)	co	
+p839	engStandby	197/1800 (kW/rpm)	co	197/1800
+p840	engStandby	204/1800 (kW/rpm)	co	204/1800
+p843	engStandby	271/1800 (kW/rpm)	co	
+p845	engPrime	306/1800 (kW/rpm)	co	306/1800
+p853	engStandby	740/1800 (kW/rpm)	co	
+p862	engStandby	438/1500 (kW/rpm)	co	
+p91	engPrime	55/1500 (kW/rpm)	co	
+p984	engPrime	447/1800 (kW/rpm)	co	
+p99	engPrime	236/1500 (kW/rpm)	khong	236/1500
+p992	engStandby	678/1800 (kW/rpm)	co	
+p993	engPrime	620/1800 (kW/rpm)	co	620/1800
+p995	engStandby	702/1800 (kW/rpm)	co	
