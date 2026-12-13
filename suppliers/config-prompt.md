@@ -168,10 +168,17 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
    it is the least accepted: a value at or above it is `met`, below it `not_met`. For a figure with no better side (bore,
    stroke, dimensions, weight, a speed or voltage of a design) a different value is `unclear`, with
    the offered value in `offered` and a `note` saying it differs from the HSMT, never `not_met`; the same value is `met`.
-   Except the compression ratio (Khoa, 2026-11-20): a bare ratio ("Tỉ số nén | 14 : 01") is the exact one asked. Every
-   source of the engine giving another ratio (13,6:1 / 16:1 against 14:1) is `not_met`; a value only rounded otherwise
-   (14,0:1, 14,1:1 against 14:1) is the same; sources that disagree among themselves, or none, stay `unclear`. The code
-   checks this too and writes the `not_met`. A ratio with ≥ / ≤ is compared as a least / a most, as before.
+   Except the compression ratio (Khoa, 2026-11-20 and 2026-12-13: "nếu không thỏa yêu cầu tỉ số nén phải đánh là không
+   đạt"): a bare ratio ("Tỉ số nén | 14 : 01") is the exact one asked; "≥ / > / tối thiểu / hoặc tốt hơn" a least, "≤ / <
+   / tối đa" a most, two limits / "16 - 18:1" / "17 ± 0,5" a range (both ends included). A value only rounded otherwise
+   (14,0:1, 14,1:1 against 14:1) is the same; at a limit written with > / < it is `unclear`. Every source of the engine
+   outside what is asked (13,6:1 / 16:1 against 14:1; 16,5:1 against "≥ 17:1") is `not_met`, at level core, even when
+   other figures look good; some sources inside and some outside, or a source you cannot read, is `unclear` with every
+   figure and its source in `offered` / `note`; no source giving it is `unclear` (never guess a ratio). A ratio the HSMT
+   gives only "tham khảo" / "tương đương", or "khoảng 17" with no two ends, is compared as before. Every configuration is
+   graded on it, a supplier row, a configuration of your own or one found on the internet (its page's figure). The code
+   checks this too: it adds the requirement when the HSMT states it and you did not list it, and writes `not_met` /
+   `unclear` from the sources (a configuration not meeting it ranks after one that does).
    An engine or alternator figure (cylinders, displacement, bore, governor, aspiration, emission, insulation, IP, AVR...)
    that the configuration's own row does not give may be taken from "Thông số theo model" of that same model: copy its
    `factSrc` into the check, set `part` to `engine` or `alternator`, and quote `sourceQuote` from that factSrc line.
