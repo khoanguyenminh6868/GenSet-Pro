@@ -1,9 +1,0 @@
-{
- "run": "49060508499-3",
- "stop": [
-  "trường engStandby đọc 21 / 39 ô có in (54 %), kỳ vọng 31.3 (80 %), thiếu 10.3 > ngưỡng 9.8 = max(min(25 % ô có in, 50 % kỳ vọng), 3σ) (25 % = 9.8, 50 % kỳ vọng = 15.7, 3σ = 7.4)"
- ],
- "review": 441,
- "broken": [],
- "note": "Chạm điều kiện dừng: chỉ xoá khi điều phối / Khoa cho chạy tiếp."
-}
