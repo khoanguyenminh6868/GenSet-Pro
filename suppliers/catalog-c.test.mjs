@@ -17,9 +17,13 @@ const teksan = (n, title, rows) => sup("teksan", [{ n, title, header: TEKSAN_H, 
 
 test("danh sách: 46 bảng của 12 NCC, mỗi mục khoá NCC + n + tiêu đề nguyên văn", () => {
   // 45 khoá (NCC + n + tiêu đề) cho 46 bảng: frs-shenyang n108 có hai bảng cùng tiêu đề, cả hai là tổ máy
-  assert.equal(C.GENSET_TABLES.reduce((a, x) => a + x.n.length, 0), 45);
-  assert.equal(new Set(C.GENSET_TABLES.map((x) => x.supplierId)).size, 12);
-  for (const x of C.GENSET_TABLES) assert.ok(x.header.startsWith("|") && x.cells.length && x.checked, x.supplierId);
+  // ncc-0-model-tiep (13/12/2026) thêm stemac n101 + mtu-rolls-royce n101 (bảng không tiêu đề: header ""), test riêng
+  // suppliers/ncc-0-model-tiep.test.mjs; danh sách việc C là các mục soát 20/11/2026.
+  const c = C.GENSET_TABLES.filter((x) => x.checked === "20/11/2026");
+  assert.deepEqual(C.GENSET_TABLES.filter((x) => x.checked !== "20/11/2026").map((x) => [x.supplierId, x.n, x.checked]), [["stemac", [101], "13/12/2026"], ["mtu-rolls-royce", [101], "13/12/2026"]]);
+  assert.equal(c.reduce((a, x) => a + x.n.length, 0), 45);
+  assert.equal(new Set(c.map((x) => x.supplierId)).size, 12);
+  for (const x of c) assert.ok(x.header.startsWith("|") && x.cells.length && x.checked, x.supplierId);
 });
 
 test("teksan n101 / n104 / n102: cột Hz là tần số, Voltage là điện áp, Phase là số pha; Prime '0' (máy khí) chỉ còn standby; prime > standby để trống", () => {
