@@ -98,6 +98,11 @@ NAMING["repower-gas"] = (file) => ({ group: file, variant: "", byText: true, fit
   return !!kw && new RegExp(`^${kw}GF`).test(g);
 } });
 NAMING["jichai-huanneng"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^(\d+|[A-Za-z-]+)\.pdf$/.test(file) });
+// PDF đợt 3 phần A: koten names a sheet by frequency + engine make + kVA ("50HZ YTO 100KVA Diesel Generator Set Specification.pdf",
+// "FAWDE 60Hz 340kVA Diesel Genset Specification.pdf"), never by the set: the set is the one the sheet prints (kotenKD).
+NAMING["koten-power"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^(\d+HZ \S+|FAWDE \d+Hz) \d+kVA Diesel Gen(erator )?[Ss]et Specification\.pdf$/i.test(file) });
+// kente-power names its sheets with 8–9 hex ("7998c71c1.pdf"): the set is the one the sheet prints (kentKT).
+NAMING["kente-power"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^[0-9a-f]{8,9}\.pdf$/i.test(file) });
 NAMING["uleengen"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^\d+(\.\d+)?(KVA|KW)-[A-Za-z]+-diesel-generator-(specification|silent|standby)\.pdf$/i.test(file) });
 // powerzoo (PDF đợt 1b tiếp): "B100P5+(4M10G110+5)-aidljBpiKirloSRklrkrioikn.pdf", "C40P5-4BT3.9-G1-aidpo….pdf",
 // "YC150P5（YC6B205L-D20）50Hz-aidll….pdf": the name begins with the set the sheet prints (byFile), and the engine the name
