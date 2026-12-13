@@ -308,24 +308,27 @@
   // 13/12/2026): "17" là một số trong [16,5; 17,5), có thể là 17,4 nên ≥ 17,3 / > 16,3 với "16" / ≤ 18,5 với "19" là CHƯA RÕ, không
   // phải không đạt. `side` "lo": ngưỡng dưới (≥ / >, đầu dưới khoảng) thoả được khi t < x + h; "hi": ngưỡng trên khi x − h ≤ t (< : x − h < t).
   // Chỉ đổi phán "không thoả"; phần coi là đạt (comprSame, luật làm tròn 20/11) giữ nguyên. Số trơ (exact) giữ luật 20/11 (17 ↔ 17,3 khác).
-  const comprMaybe = (x, t, side, strict) => {
-    if (decsOf(x) >= decsOf(t)) return false;
-    const h = 0.5 / 10 ** decsOf(x), e = 1e-9;
+  // `d` = số chữ số lẻ NGUỒN VIẾT ("17.0:1" là 1, "17:1" là 0; số JS 17.0 đã là 17 nên người gọi có chữ gốc thì truyền vào); không
+  // truyền thì tính từ số (bản chuẩn gộp "17" và "17.0" làm một mục: nghiêng về chưa rõ).
+  const comprMaybe = (x, t, side, strict, d = decsOf(x)) => {
+    if (d >= decsOf(t)) return false;
+    const h = 0.5 / 10 ** d, e = 1e-9;
     return side === "lo" ? x < t && t < x + h - e : x > t && (strict ? x - h < t - e : x - h <= t + e);
   };
-  function comprFit(x, req) {
+  function comprFit(x, req, d) {
     if (x == null || !req) return null;
     if (req.kind === "exact") return comprSame(x, req.x);
-    if (req.kind === "min") return comprSame(x, req.lo) ? (req.strict ? null : true) : x > req.lo ? true : comprMaybe(x, req.lo, "lo") ? null : false;
-    if (req.kind === "max") return comprSame(x, req.hi) ? (req.strict ? null : true) : x < req.hi ? true : comprMaybe(x, req.hi, "hi", req.strict) ? null : false;
-    if (req.kind === "band") return comprSame(x, req.lo) || comprSame(x, req.hi) || (x > req.lo && x < req.hi) ? true : comprMaybe(x, req.lo, "lo") || comprMaybe(x, req.hi, "hi") ? null : false;
+    if (req.kind === "min") return comprSame(x, req.lo) ? (req.strict ? null : true) : x > req.lo ? true : comprMaybe(x, req.lo, "lo", false, d ?? undefined) ? null : false;
+    if (req.kind === "max") return comprSame(x, req.hi) ? (req.strict ? null : true) : x < req.hi ? true : comprMaybe(x, req.hi, "hi", req.strict, d ?? undefined) ? null : false;
+    if (req.kind === "band") return comprSame(x, req.lo) || comprSame(x, req.hi) || (x > req.lo && x < req.hi) ? true : comprMaybe(x, req.lo, "lo", false, d ?? undefined) || comprMaybe(x, req.hi, "hi", false, d ?? undefined) ? null : false;
     return null;
   }
   // Mọi số nguồn của động cơ (`xs`, null = nguồn ghi mà không đọc được số): "not_met" khi MỌI số ngoài yêu cầu, "met" khi mọi số
-  // thoả, "unclear" khi có số thoả và số không (hoặc số không so được), "none" khi không nguồn nào ghi.
-  function comprVerdictOf(xs, req) {
+  // thoả, "unclear" khi có số thoả và số không (hoặc số không so được), "none" khi không nguồn nào ghi. `ds`: số chữ số lẻ nguồn
+  // viết của từng số (comprFit `d`), không có thì tính từ số.
+  function comprVerdictOf(xs, req, ds = null) {
     if (!xs.length) return "none";
-    const fit = xs.map((x) => comprFit(x, req));
+    const fit = xs.map((x, i) => comprFit(x, req, ds ? ds[i] : undefined));
     return fit.every((f) => f === false) ? "not_met" : fit.every((f) => f === true) ? "met" : "unclear";
   }
   // Lá phiếu từ doc bản chuẩn (đường bản chuẩn của Gợi ý): `items` = mục của một trường (cylinders / displacement /

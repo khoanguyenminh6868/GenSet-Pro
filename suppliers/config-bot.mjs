@@ -3150,8 +3150,10 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // không đọc được, có số thoả, không nguồn → giữ.
       if (hints.comprReq) {
         const sdQ = sx?.compr && !COMPR_SAME.has(e.key) ? stdAll("compr").all.map(([, x]) => x) : null;
-        const xs = sdQ || [...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])].filter((f) => f.key === "compr").map((f) => comprFig(f.value));
-        if (STD.comprVerdictOf(xs, hints.comprReq) === "not_met") { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${[...new Set(xs)].join(" / ")}${sdQ ? " (bản chuẩn)" : ""}, HSMT yêu cầu ${comprReqText(hints.comprReq)}`); }
+        // Fact: số chữ số lẻ như nguồn viết (comprDecs); bản chuẩn gộp "17" / "17.0" làm một mục nên tính từ số (nghiêng về giữ dòng).
+        const fq = sdQ ? null : [...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])].filter((f) => f.key === "compr");
+        const xs = sdQ || fq.map((f) => comprFig(f.value));
+        if (STD.comprVerdictOf(xs, hints.comprReq, fq ? fq.map((f) => comprDecs(f.value)) : null) === "not_met") { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${[...new Set(xs)].join(" / ")}${sdQ ? " (bản chuẩn)" : ""}, HSMT yêu cầu ${comprReqText(hints.comprReq)}`); }
       }
       // NCC tự ghi nước sản xuất ngay trước mã động cơ ("India 4006-23TAG2A", kaihua n122; Khoa 21/11/2026): nước ngoài nhóm
       // HSMT đòi thì loại. Không ghi thì không suy ra. Đọc từ ô của CHÍNH dòng, không từ khoá: khoá có thể gộp về mã gốc.
@@ -8065,6 +8067,13 @@ export function comprFig(v) {
   const n = [...new Set((s.match(/\d+(?:\.\d+)?/g) || []).map(Number))];
   return n.length === 1 && n[0] >= 5 && n[0] <= 30 ? n[0] : null;
 }
+// Số chữ số lẻ nguồn VIẾT cho số comprFig đọc ("17.0:1" → 1, "17 : 1" → 0, "16,85" → 2); null khi comprFig null. Cho STD.comprFit:
+// "17.0" không phải số nguyên nên ≥ 17,3 là không thoả, "17" thì chưa rõ (doc-nen-xuat-xu 13/12/2026).
+export function comprDecs(v) {
+  if (comprFig(v) == null) return null;
+  const s = String(v ?? "").normalize("NFKC").replace(/(\d),(\d)/g, "$1.$2").replace(/(\d)\s*:\s*0?1(?![\d.])/g, "$1 ");
+  return Math.max(...(s.match(/\d+(?:\.\d+)?/g) || []).map((x) => (x.includes(".") ? x.split(".")[1].length : 0)));
+}
 // The same figure, or one only rounded otherwise (14 / 14.0; 14 / 14.1 by roundCompat: the longer one rounds to the other
 // and is within 1%). 13.6, 13.9 or 14.5 against 14 differ.
 export const sameCompr = (a, b) => a === b || roundCompat(a, b);
@@ -8222,7 +8231,8 @@ export function comprChecks(c, reqs, facts = [], { hsmtCompr = null, comprReq = 
       const v = comprFig(x.offered), q = String(x.sourceQuote || "");
       if (v != null && q && comprFig(q.replace(COMPR_LABEL, " ")) === v) list = [{ x: v, value: String(x.offered).trim(), supplierId: "", n: null, line: q, check: true }];
     }
-    const verdict = STD.comprVerdictOf(list.map((g) => g.x), comprReq);
+    // Số chữ số lẻ như nguồn viết ("17.0:1" không phải số nguyên: comprFit chỉ coi số ghi nguyên là có thể vắt ngưỡng thập phân).
+    const verdict = STD.comprVerdictOf(list.map((g) => g.x), comprReq, list.map((g) => comprDecs(g.value)));
     const by = (g) => (g.check ? "câu trích nguồn của check" : `${g.supplierId}${g.sheet ? " (tờ hãng)" : ""}`);
     const each = list.map((g) => `${g.value} (${by(g)})`).join("; "), f = list[0];
     const base = { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", part: "engine", level: r.level === "option" ? "option" : "core", byCode: true, rule: "ti-so-nen", comprReq: want };

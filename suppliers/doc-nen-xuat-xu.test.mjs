@@ -8,7 +8,7 @@
 // (4) reqGroupOf: G7 / G20 + vùng / nước liệt kê cùng vế, "hoặc tương đương"; madeChecks / ctlMakeOk / altFillMakeOk theo đó.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { comprLines, comprReqOf, comprReqText, reqGroupOf, reqGroupHas, madeChecks, ctlMakeOk, altFillMakeOk } from "./config-bot.mjs";
+import { comprLines, comprReqOf, comprReqText, comprDecs, comprChecks, reqGroupOf, reqGroupHas, madeChecks, ctlMakeOk, altFillMakeOk } from "./config-bot.mjs";
 import { codeOf } from "./reqcodes.mjs";
 const STD = globalThis.GenbidSpecStd; // config-bot.mjs nạp web/spec-std.js
 const C = globalThis.GenbidCatalog;
@@ -108,6 +108,22 @@ test("(3) comprFit: số nguồn ít chữ số thập phân hơn ngưỡng, ng�
   assert.equal(fit(17, { kind: "min", lo: 17 }), true);
   assert.equal(fit(17, { kind: "exact", x: 17.3 }), false);
   assert.equal(fit(17.4, { kind: "min", lo: 17.3 }), true);
+  // Chỉ số NGUYÊN như nguồn viết: "17.0:1" có một chữ số lẻ (d = 1) nên ≥ 17,3 là không thoả.
+  assert.deepEqual(["17:1", "17.0:1", "17 : 1", "16,85", "17.0：1", "18:01"].map(comprDecs), [0, 1, 0, 2, 1, 0]);
+  assert.equal(fit(17, { kind: "min", lo: 17.3 }, 1), false);
+  assert.equal(fit(17, { kind: "min", lo: 17.3 }, 0), null);
+  assert.equal(v([17, 17], { kind: "min", lo: 17.3 }, [1, 1]), "not_met");
+  assert.equal(v([17, 17], { kind: "min", lo: 17.3 }, [1, 0]), "unclear");
+});
+
+test("(3b) comprChecks: nguồn \"17:1\" → chưa rõ, nguồn \"17.0:1\" → không đạt với ≥ 17,3", () => {
+  const F = (value, supplierId) => ({ key: "compr", value, supplierId, n: 101, line: `| Compression ratio | ${value}` });
+  const R = [{ code: "compression", item: "Tỷ số nén", requirement: "≥ 17,3:1", quote: "tỷ số nén ≥ 17.3:1", part: "engine", level: "core", byCode: true, comprAuto: true }];
+  const run = (facts) => comprChecks({ rank: 1, engine: { model: "WP10D264E200" }, checks: [] }, R, facts, { comprReq: { kind: "min", lo: 17.3, strict: false } }).checks[0].status;
+  assert.equal(run([F("17:1", "a")]), "unclear");
+  assert.equal(run([F("17.0:1", "a")]), "not_met");
+  assert.equal(run([F("17:1", "a"), F("17.0:1", "b")]), "unclear");
+  assert.equal(run([F("17.5:1", "a")]), "met");
 });
 
 test("(4a) reqGroupOf: vùng / nước liệt kê cùng G7 / G20, \"hoặc tương đương\"", () => {
