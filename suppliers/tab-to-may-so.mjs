@@ -37,7 +37,7 @@ const std = new Map();
 for (const d of docs) for (const [k, m] of Object.entries(d.models)) std.set(`${d.supplierId}|${k}`, m);
 console.log(`bản chuẩn: ${std.size} model tổ máy, ${docs.length} doc`);
 
-const bad = { chiCoDanhMuc: [], chiCoBanChuan: [], ten: [], congSuat: [], tanSo: [], dongCo: [], dauPhat: [], chiTiet: [] };
+const bad = { chiCoDanhMuc: [], chiCoBanChuan: [], ten: [], congSuat: [], tanSo: [], dongCo: [], dauPhat: [], boDieuKhien: [], chiTiet: [] };
 const set = (xs) => JSON.stringify([...new Set(xs)].sort());
 const byId = new Map(rows.map((r) => [r.id, r]));
 for (const id of byId.keys()) if (!std.has(id)) bad.chiCoDanhMuc.push(id);
@@ -58,6 +58,7 @@ for (const [id, m] of std) {
   if (set((m.fields.frequency || []).map((x) => x.value)) !== set(r.freq)) bad.tanSo.push(`${id}\t${set(r.freq)}\t${set((m.fields.frequency || []).map((x) => x.value))}`);
   if (set((m.fields.engine_model || []).map((x) => TM.joinKey(x.value))) !== set(r.engines.map((x) => TM.joinKey(x.model)))) bad.dongCo.push(`${id}\t${set(r.engines.map((x) => x.model))}\t${set((m.fields.engine_model || []).map((x) => x.value))}`);
   if (set((m.fields.alternator_model || []).map((x) => TM.joinKey(x.value))) !== set(r.alternators.map((x) => TM.joinKey(x.model)))) bad.dauPhat.push(`${id}\t${set(r.alternators.map((x) => x.model))}\t${set((m.fields.alternator_model || []).map((x) => x.value))}`);
+  if (set((m.fields.controller_model || []).map((x) => TM.joinKey(x.value))) !== set(r.controllers.map((x) => TM.joinKey(x.text)))) bad.boDieuKhien.push(`${id}\t${set(r.controllers.map((x) => x.text))}\t${set((m.fields.controller_model || []).map((x) => x.value))}`);
 }
 console.log(`chi tiết: ${values} giá trị bản chuẩn, vẽ ${shown}`);
 // Khối thông số bộ phận của chi tiết (PR 2 to-may-tach-dong-co): mọi động cơ / đầu phát của mọi dòng có doc `<part>:<khoá>` (khoá danh
