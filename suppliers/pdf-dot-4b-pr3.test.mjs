@@ -54,8 +54,10 @@ test("plus-power IU22: thứ tự Model (tổ máy, động cơ, đầu phát, B
 });
 
 test("plus-power: dung tích mâu thuẫn mọi nguồn khác bị bỏ bằng drop", () => {
-  const r = C.fromSupplier(cn("plus-power")).find((x) => x.genset === "PR165" && x.kind === "engine" && C.isSheetNo(+x.n));
-  assert.ok(r && !r.specs.some((s) => s.key === "disp"));
+  for (const g of ["PR165", "PR550"]) {
+    const r = C.fromSupplier(cn("plus-power")).find((x) => x.genset === g && x.kind === "engine" && C.isSheetNo(+x.n));
+    assert.ok(r && !r.specs.some((s) => s.key === "disp"), g);
+  }
 });
 
 test("bộ đọc PR 3 không nhận tờ của NCC khác", () => {
