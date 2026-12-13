@@ -6,4 +6,5 @@
 - Top 30: #1569 so main 7 + 2 (L) lượt đổi; #1580 3 lượt; #1591 83 lượt (đều gói câu "chỉ bộ phận"), hạng 1 mới 0 trái câu / 11 đạt / 72 cần xác nhận.
 - Báo cáo: `nghiem-thu/hsmt-cau-4-9.md` + `.tsv`, `nghiem-thu/dong-bo-khong-to-may.md` + `.tsv`.
 - Câu chờ Khoa: hsmt-cau-4-9 câu 1–3; dong-bo-khong-to-may câu 1–3 (câu "lắp ráp bởi một nhà sản xuất", "website nhà sản xuất tổ máy", "thiết bị máy phát … từ một nhà sản xuất").
+- #1591 CI `web` đỏ (chạy lại 1 lần vẫn đỏ): test `requests.spec.mjs:46` bộ chọn Xuất xứ (của #1576, đo sát mép 0,5px); đo tại chỗ #1591 ↔ #1569 khung y hệt, PR không đụng index.html. Đã ghi bình luận trên #1591; đề xuất người giữ #1576 nới test.
 - Bị chặn: không. send_message về điều phối bị chặn theo brief, chỉ báo qua tệp.
