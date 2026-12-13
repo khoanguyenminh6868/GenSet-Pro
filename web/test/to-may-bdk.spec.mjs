@@ -118,28 +118,48 @@ test("bản chuẩn lỗi khi tải doc bộ điều khiển: câu lý do có m�
   await expect(page.locator(".tmctl .ctlsec")).toHaveCount(0);
 });
 
-test("soát #1631: ô hai bộ mà một bộ không nhận ra; đuôi viết cách chỉ lấy doc đúng đuôi; DSE6120 nêu MKII chưa có số", async ({ page }) => {
+// DSE6120 MKII nay có số (manual 057-236, #1638): ca "đuôi / đời chưa có số" giả doc MKII rỗng.
+test.describe("giả DSE6120 MKII chưa có số", () => {
+  test.use({ patch: { colls: { supplier: EXTRA }, specstdGenset: GENSET, specstdPart: { ...PARTS, "controller:DSE6120MKII": { ...PARTS["controller:DSE6120MKII"], fields: {} } } } });
+  test("soát #1631: ô hai bộ mà một bộ không nhận ra; đuôi viết cách chỉ lấy doc đúng đuôi; DSE6120 nêu MKII chưa có số", async ({ page }) => {
+    test.setTimeout(240000);
+    await page.setViewportSize({ width: 1280, height: 900 });
+    // Lỗi 1: "DSE7320 / EMCP4.4".
+    await open(page, rowWith("jiuan-power", "DSE7320 / EMCP4.4"));
+    const body = page.locator("#catBody");
+    await expect(body).toContainText('Ô nguồn ghi "DSE7320 / EMCP4.4": một trong hai bộ điều khiển, theo nguồn (Deep Sea DSE7320 hoặc "EMCP4.4" (chưa nhận ra model)).');
+    await expect(page.locator(".tmctlunk")).toContainText("EMCP4.4: chưa có datasheet trong hệ thống");
+    await expect(page.locator(".tmctl").first().locator(".ctlsec").first()).toBeVisible();
+    // Lỗi 2: đuôi MKII không có số → không số, không lấy MKIII, không nói "không ghi đời".
+    await open(page, rowWith("jiuan-power", "Deepsea 6120 MKII"));
+    await expect(body).toContainText('(Deep Sea DSE6120, đuôi "MKII"): chưa có datasheet trong hệ thống của đúng Deep Sea DSE6120 MKII; không lấy số của đời / biến thể khác.');
+    await expect(page.locator(".tmctl").first()).not.toContainText("không ghi đời");
+    await expect(body.locator(".ctlsec")).toHaveCount(0);
+    // Đuôi U có doc riêng → đúng doc đó.
+    await open(page, rowWith("jiuan-power", "HGM 6120 U"));
+    await expect(body).toContainText("Datasheet của SmartGen HGM6120U");
+    for (const t of ["không ghi đời", "không ghi biến thể"]) await expect(page.locator(".tmctl").first()).not.toContainText(t);
+    await expect(body.locator(".ctlsec").first()).toBeVisible();
+    // Lỗi 3: DSE6120 → MKIII, nói hệ thống còn MKII chưa có số.
+    await open(page, rowWith("jiuan-power", "Deep Sea DSE6120 / SmartGen HGM6120"));
+    await expect(page.locator(".tmctl").first()).toContainText(/Hệ thống còn DSE6120 ?MKII nhưng chưa có số\./);
+  });
+});
+
+test("DSE6120 MKII có số: ô ghi MKII → đúng doc MKII; ô chỉ ghi DSE6120 → cả MKII và MKIII, hỏi lại NCC đời nào", async ({ page }) => {
   test.setTimeout(240000);
   await page.setViewportSize({ width: 1280, height: 900 });
-  // Lỗi 1: "DSE7320 / EMCP4.4".
-  await open(page, rowWith("jiuan-power", "DSE7320 / EMCP4.4"));
-  const body = page.locator("#catBody");
-  await expect(body).toContainText('Ô nguồn ghi "DSE7320 / EMCP4.4": một trong hai bộ điều khiển, theo nguồn (Deep Sea DSE7320 hoặc "EMCP4.4" (chưa nhận ra model)).');
-  await expect(page.locator(".tmctlunk")).toContainText("EMCP4.4: chưa có datasheet trong hệ thống");
-  await expect(page.locator(".tmctl").first().locator(".ctlsec").first()).toBeVisible();
-  // Lỗi 2: đuôi MKII không có số → không số, không lấy MKIII, không nói "không ghi đời".
+  const ctl = page.locator(".tmctl").first();
   await open(page, rowWith("jiuan-power", "Deepsea 6120 MKII"));
-  await expect(body).toContainText('(Deep Sea DSE6120, đuôi "MKII"): chưa có datasheet trong hệ thống của đúng Deep Sea DSE6120 MKII; không lấy số của đời / biến thể khác.');
-  await expect(page.locator(".tmctl").first()).not.toContainText("không ghi đời");
-  await expect(body.locator(".ctlsec")).toHaveCount(0);
-  // Đuôi U có doc riêng → đúng doc đó.
-  await open(page, rowWith("jiuan-power", "HGM 6120 U"));
-  await expect(body).toContainText("Datasheet của SmartGen HGM6120U");
-  for (const t of ["không ghi đời", "không ghi biến thể"]) await expect(page.locator(".tmctl").first()).not.toContainText(t);
-  await expect(body.locator(".ctlsec").first()).toBeVisible();
-  // Lỗi 3: DSE6120 → MKIII, nói hệ thống còn MKII chưa có số.
+  await expect(ctl).toContainText(`Datasheet của Deep Sea ${PARTS["controller:DSE6120MKII"].model}`);
+  await expect(ctl).not.toContainText("không ghi đời");
+  await expect(ctl.locator(".ctlsec")).toHaveCount(sections("DSE6120MKII"));
   await open(page, rowWith("jiuan-power", "Deep Sea DSE6120 / SmartGen HGM6120"));
-  await expect(page.locator(".tmctl").first()).toContainText(/Hệ thống còn DSE6120 ?MKII nhưng chưa có số\./);
+  await expect(ctl).toContainText("hệ thống có datasheet của 2 đời");
+  await expect(ctl).toContainText("cần hỏi lại NCC đời nào");
+  await expect(ctl.locator("summary", { hasText: "Datasheet của" })).toHaveCount(2); // trong mỗi đời còn ô gập của từng mục
+  for (const k of ["DSE6120MKII", "DSE6120MKIII"]) await expect(ctl.locator("details.ctlfold summary", { hasText: new RegExp(`${PARTS[`controller:${k}`].model}$`) })).toHaveCount(1);
+  await expect(ctl).not.toContainText("chưa có số");
 });
 
 test.describe("điện thoại 390", () => {
