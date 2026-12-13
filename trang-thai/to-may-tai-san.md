@@ -4,4 +4,4 @@
 - Ba số PR B (trễ 300 ms / yêu cầu): lần đầu 676 ms · tổ máy chưa từng xem 629 ms · sau F5 đã xem 28 ms; egress lần đầu 73 → 18 MB / máy.
 - Test: api 238 / 238, Playwright 168 / 168 (nhánh B), suppliers liên quan 64 / 64.
 - Báo cáo: `nghiem-thu/to-may-tai-san.md` (mục "Sửa sau soát").
-- Chờ Khoa: trigger `updated_at` của spec_std (SQL ở báo cáo, không tự áp). Bị chặn: không.
+- Chờ Khoa: trigger `updated_at` của spec_std (SQL ở báo cáo, không tự áp). Bị chặn: gửi tin về phiên điều phối bị từ chối (phiên cloud không được nhắn vào phiên trên máy Khoa: elevated_session_untrusted_device) — điều phối đọc tệp này.
