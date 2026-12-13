@@ -33,4 +33,4 @@ Theo `PHIEN-CON.md` (ca lẻ mâu thuẫn nguồn: tường minh từng ca). B�
 Đổi bộ lọc dòng của `SHEET_PICK.winco` thì dựng lại `rows` của cả `cn/winco.json` và `datasheets/winco.json` (= `sheetPick` trên chữ sau dòng `From:`), không thì test "đọc lại từ dòng đã giữ" và `reread` lệch.
 
 ### Không làm / chưa kiểm
-Không truy cập wincogen.com. Không gắn xăng. Playwright đủ bộ không chạy lại ở phiên này (soát đã chạy trên 73d3562f: 7 ca hỏng do môi trường, có sẵn ở gốc); CI của PR chạy test-web.
+Không truy cập wincogen.com. Không gắn xăng. Playwright đủ bộ không chạy lại ở phiên này (soát đã chạy trên 73d3562f: 7 ca hỏng do môi trường, có sẵn ở gốc); CI của PR trên aae96747 xanh: web (gồm Playwright), suppliers, spec-diff, server.
