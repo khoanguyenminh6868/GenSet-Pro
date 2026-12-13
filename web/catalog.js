@@ -5912,6 +5912,76 @@
     o.rows = rows();
     return o;
   };
+  // PDF đợt 3 phần A, lees-power (Khoa duyệt 13/12/2026; test `pdf-dot-3-a1.test.mjs`, chữ ở nhánh `pdf-dot-3/tai`; CDN ldycdn,
+  // "LSC110S3-aidnl….pdf"). Two page-1 layouts: "| MODEL | LSC110S3" (power cells interleaved with the "Standard Features" column:
+  // "| kVA | 110", "| Standby | kW | 88", "| Prime | kVA | 100", "| Power | kW | 80 | Ø…") and "| MODEL: | LSV280S3-6" ("| Standby
+  // | kVA | 278" + "| kW | 222" + "| Prime | kVA | 253" + "| kW | 202"): the four "kVA / kW" cells in page order, standby before prime
+  // (both words printed, standby first), each pair one level. "| Frequency | Hz | 60" / "| Pf.0.8 | Frequency" + "| Hz | 50" and
+  // "| Rated speed | rpm | 1500" must agree. Engine: "| Engine Brand | CUMMINS" + "| Engine Model | 6BT5.9-G1" (the "Cummins engine
+  // Model: 6BT5.9-G1" line, when there, the same code), or the dotted "| Manufacturer……VOLVO | …" + "| Model……TAD841GE | …" of the
+  // newer layout. Engine page figures by their labels (bore × stroke cell, displacement / oil with the unit cell "L", fuel
+  // "| Fuel | Consumption | 100% load" + "| L/H | 21.7"). Not read: the alternator and controller (no model printed), the voltage list,
+  // the derate curves, the size table (one row per build, columns not tied to a build in the text).
+  SHEET_FORMATS.push({ supplierId: "lees-power", format: "leesLS", parts: true, title: /^Datasheet: LS[A-Z]*\d+[A-Z0-9]*(-[0-9A-Z]+)?$/ });
+  SHEET_PICK.leesLS = (lines) => {
+    const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    const c = (i) => (L[i] && L[i].startsWith("|") ? cellsOf(L[i]) : []);
+    const hm = (L[0] || "").match(/^\| MODEL:? \| (LS[A-Z]*\d+[A-Z0-9]*(?:-[0-9A-Z]+)?)$/);
+    if (!hm) return null;
+    keep(0);
+    o.genset = hm[1]; o.setLine = L[0]; o.line = L[0];
+    // the power cells: within the first 50 lines, before the frequency line
+    const fi = L.findIndex((l, i) => i < 50 && (/^\| Frequency \| Hz \| (50|60)( \||$)/.test(l) || (/^\| Hz \| (50|60)$/.test(l) && /\| Frequency$/.test(L[i - 1] || ""))));
+    if (fi < 0) { o.notes.push(["không thấy dòng tần số", "freq", ""]); o.rows = rows(); return o; }
+    const pairs = [], words = [];
+    for (let i = 1; i < fi; i++) {
+      const q = c(i);
+      q.forEach((x, k) => { if ((x === "kVA" || x === "kW") && /^\d+(\.\d+)?$/.test(q[k + 1] || "")) pairs.push({ u: x, v: +q[k + 1], i }); });
+      for (const w of ["Standby", "Prime"]) if (q.includes(w) || q.some((x) => x === `${w} Power`)) words.push({ w, i });
+    }
+    const sbW = words.find((x) => x.w === "Standby"), prW = words.find((x) => x.w === "Prime");
+    // (standby must be above prime: LSIM650S3 prints 650 / 520 for both, which level is wrong is not said → neither)
+    if (pairs.length === 4 && pairs.map((p) => p.u).join() === "kVA,kW,kVA,kW" && sbW && prW && sbW.i < prW.i && pairs[0].v > pairs[2].v) {
+      o.power = { standby: { kVA: pairs[0].v, kW: pairs[1].v }, prime: { kVA: pairs[2].v, kW: pairs[3].v } };
+      new Set([...pairs.map((p) => p.i), sbW.i, prW.i]).forEach(keep);
+    } else o.notes.push(["ô công suất khác mẫu", "power", pairs.map((p) => `${p.u} ${p.v}`).join(", ")]);
+    const hz = +(L[fi].match(/\| (50|60)(?: \||$)/) || [])[1];
+    const rs = L.findIndex((l, i) => i < 60 && /^\| Rated speed \| rpm \| (1500|1800)( \||$)/.test(l));
+    const rpm = rs >= 0 ? +L[rs].match(/(1500|1800)/)[1] : null;
+    if (rpm && (rpm === 1500) === (hz === 50)) { o.freq = hz; keep(fi); if (/^\| Hz/.test(L[fi])) keep(fi - 1); keep(rs); }
+    else o.notes.push(["tần số và tốc độ không khớp / thiếu", "freq", `${hz} / ${rpm}`]);
+    const one = (re) => { const x = L.map((l, i) => [l.match(re), i]).filter(([m]) => m); return x.length === 1 ? { m: x[0][0], i: x[0][1] } : x.length ? "many" : null; };
+    const CODE_ = "([0-9A-Z][0-9A-Z.\\-/]*\\d[0-9A-Z.\\-/]*)";
+    const eb = one(/^\| Engine Brand \| ([A-Za-z][A-Za-z ]*)$/), em = one(new RegExp(`^\\| Engine Model \\| ${CODE_}$`));
+    const db = one(/^\| Manufacturer[.…]+([A-Z][A-Z ]*[A-Z]) \| /), dm = one(new RegExp(`^\\| Model[.…]+${CODE_} \\| `));
+    const head = one(new RegExp(`^[A-Za-z]+ engine Model: ${CODE_}$`));
+    if (em && em !== "many" && eb && eb !== "many" && !db && !dm && (!head || (head !== "many" && head.m[1] === em.m[1]))) {
+      o.brand = eb.m[1]; o.engine = em.m[1]; keep(eb.i); keep(em.i); if (head) keep(head.i);
+    } else if (dm && dm !== "many" && db && db !== "many" && !em) { o.brand = db.m[1]; o.engine = dm.m[1]; keep(db.i); keep(dm.i); }
+    else o.notes.push(["dòng động cơ khác mẫu / hai mã", "engine", [eb, em, db, dm].map((x) => (x && x !== "many" ? L[x.i] : String(x))).join(" / ")]);
+    // two codes in one cell ("QSK60-G6/G7"; Baudouin's "/5" stays one code): no engine, as mpmc's "S6R2-PTA/S6R2-PTA-C"
+    if (o.engine && /\/[A-Z]+\d/.test(o.engine)) { o.notes.push(["một ô ghi hai mã động cơ", "engine", o.engine]); delete o.engine; delete o.brand; }
+    const D = [
+      ["cyl", /^\| (Cylinder No\.& Configuration) \| (\d{1,2} cylinder[^|]*)$/], ["bore", /^\| (Bore x Stroke) \| mm \| (\d+(?:\.\d+)?\*\d+(?:\.\d+)?)$/, "mm"],
+      ["disp", /^\| (Displacement) \| L \| (\d+(?:\.\d+)?)$/, "L"], ["disp", /^(Displacement)[.…]+(\d+(?:\.\d+)?L)$/],
+      ["compr", /^\| (Compression Ratio) \| (\d+(?:\.\d+)?:1)$/], ["compr", /^\| (Compression ratio)[.…]+(\d+(?:\.\d+)?:1) \| /],
+      ["oil", /^\| (Lube Oil Capacity) \| L \| (\d+(?:\.\d+)?)$/, "L"],
+      ["fuel", /^\| (At 100% of power rating)[.…]+(\d+(?:\.\d+)?) \(L\/h\)$/, "L/h", 1],
+    ];
+    for (const [key, re, unit, cell] of D) {
+      if (o.specs.some((sp) => sp.key === key)) continue;
+      const x = L.map((l, i) => [cell ? (c(i)[cell] != null ? `| ${c(i)[cell]}` : "") : l, i]).map(([l, i]) => [l.match(re), i]).filter(([m]) => m);
+      if (x.length === 1) { keep(x[0][1]); o.specs.push({ key, label: x[0][0][1], value: x[0][0][2], ...(unit ? { unitCell: unit } : {}) }); }
+      else if (x.length > 1) o.notes.push(["một nhãn nhiều dòng: không đọc", key, x.map(([m]) => m[2]).join(" / ")]);
+    }
+    for (const [key, pct] of [["fuel", "100"], ["fuel75", "75"], ["fuel50", "50"]]) {
+      if (o.specs.some((sp) => sp.key === key)) continue;
+      const x = L.map((l, i) => i).filter((i) => L[i] === `| Fuel | Consumption | ${pct}% load` && /^\| L\/H \| \d+(\.\d+)?$/.test(L[i + 1] || ""));
+      if (x.length === 1) { keep(x[0]); keep(x[0] + 1); o.specs.push({ key, label: `Fuel Consumption ${pct}% load`, value: c(x[0] + 1)[1], unitCell: "L/H" }); }
+    }
+    o.rows = rows();
+    return o;
+  };
   // long-gen "CATALOGUE-GENSET-…" (2 sheets): "JIANGSU LONGEN POWER TECHNOLOGY CO., | LTD." then "| Set | LGFS-187 | 50Hz" (or
   // "| Diesel | Generating Set | LGXL-17 | 50Hz"); "| General Features | Prime power | 120kW/150kVA", "| Standby power | …";
   // "| ● Engine | NEF67TM4.S500", "| ● Alternator | UCI274F", "| ● Controller | LGHGM6120NC"; numbered "Engine Specifications" /
