@@ -303,6 +303,10 @@ html.gb-busy,html.gb-busy *{cursor:progress}
 .kv{display:grid;grid-template-columns:minmax(120px,34%) minmax(0,1fr);gap:6px 12px;font-size:13.5px;margin:0}
 .kv.kvo{grid-template-columns:110px minmax(0,1fr)}
 .kv.kvw{grid-template-columns:fit-content(260px) minmax(0,1fr);column-gap:20px}
+/* Chi tiết động cơ / đầu phát / bộ điều khiển (Khoa 13/12/2026): mọi lưới nhãn / giá trị cùng một cột nhãn hẹp; bảng dòng nguồn của mọi nhà cung cấp cùng độ rộng cột. */
+.kv.kvd{grid-template-columns:minmax(110px,210px) minmax(0,1fr)}
+@media (min-width:641px){.supspec .suptable.catrows{table-layout:fixed;min-width:640px}.catrows col.c-gs{width:15%}.catrows col.c-pw{width:23%}.catrows col.c-sp{width:24%}}
+.supspec .suptable.catrows td{white-space:normal;overflow-wrap:anywhere}
 /* Phone: Thông số kỹ thuật and Điều khoản hợp đồng of the analysis tab stack into one column (Khoa, 2026-11-10). */
 @media (max-width:640px){.kv.kv1m{grid-template-columns:minmax(0,1fr);row-gap:0}.kv.kv1m dt{color:var(--fg);font-weight:600;padding-top:10px;border-top:1px solid var(--line)}.kv.kv1m dt:first-child{padding-top:0;border-top:0}.kv.kv1m dd{padding:2px 0 10px}
 table.spec1 thead{display:none}table.spec1,table.spec1 tbody,table.spec1 tr,table.spec1 td{display:block;width:auto}table.spec1 tr{padding:10px 12px;border-bottom:1px solid var(--line)}table.spec1 tr:last-child{border-bottom:0}table.spec1 td{border:0;padding:2px 0}table.spec1 td.s-item{font-weight:600}table.spec1 td.s-ref:empty{display:none}table.spec1 td.s-ref:not(:empty)::before{content:"Nguồn: "}}
@@ -4934,7 +4938,7 @@ function catSpecsDetail(e) {
   const grp = (scope, title, note) => {
     const gs = groups.filter((g) => (scope === "genset" ? g.scope === "genset" : g.scope !== "genset"));
     if (!gs.length) return "";
-    return h`<h4>${title}</h4>${raw(note ? h`<div class="muted small">${note}</div>` : "")}<dl class="kv">${raw(gs.map((g) => g.std ? h`<dt class="${g.std.rows || g.std.sections ? "rt" : ""}">${g.vi}${raw(catStdTag())}</dt><dd class="${g.std.rows || g.std.sections ? "rt" : ""}">${raw(catStdGroupHtml(g))}</dd>` : h`<dt>${g.vi}</dt><dd>${raw(g.values.slice(0, 8).map((v) => h`<div><b>${catSpecText(v, g.key)}</b> <span class="muted small">(cột "${v.label}" · ${v.suppliers.length} nhà cung cấp, ${v.rows} dòng)</span></div>`).join("") + (g.values.length > 8 ? h`<div class="muted small">… và ${g.values.length - 8} giá trị khác (xem các dòng bảng bên dưới)</div>` : ""))}</dd>`).join(""))}</dl>`;
+    return h`<h4>${title}</h4>${raw(note ? h`<div class="muted small">${note}</div>` : "")}<dl class="kv kvd">${raw(gs.map((g) => g.std ? h`<dt class="${g.std.rows || g.std.sections ? "rt" : ""}">${g.vi}${raw(catStdTag())}</dt><dd class="${g.std.rows || g.std.sections ? "rt" : ""}">${raw(catStdGroupHtml(g))}</dd>` : h`<dt>${g.vi}</dt><dd>${raw(g.values.slice(0, 8).map((v) => h`<div><b>${catSpecText(v, g.key)}</b> <span class="muted small">(cột "${v.label}" · ${v.suppliers.length} nhà cung cấp, ${v.rows} dòng)</span></div>`).join("") + (g.values.length > 8 ? h`<div class="muted small">… và ${g.values.length - 8} giá trị khác (xem các dòng bảng bên dưới)</div>` : ""))}</dd>`).join(""))}</dl>`;
   };
   return grp("own", `Thông số ${CAT_KIND[e.kind].one}`, "")
     + grp("genset", "Thông số tổ máy dùng model này", "Tiêu hao nhiên liệu, độ ồn, kích thước, khối lượng... là của từng tổ máy, khác nhau theo công suất và kiểu vỏ: đối chiếu từng dòng bên dưới.");
@@ -4946,9 +4950,16 @@ function catDetailHtml(e) {
   const others = Object.entries(e.uses.reduce((m, u) => (u.other ? ((m[u.other] = (m[u.other] || 0) + 1), m) : m), {})).sort((a, b) => b[1] - a[1]).slice(0, 12);
   const src = (u) => { const url = catSrcUrl(u.supplierId, u.n); return url ? h`<a href="${safeUrl(url)}" target="_blank" rel="noopener" title="${url}">Nguồn [${u.n}]</a>` : h`Nguồn [${u.n}]`; };
   const from = catFrom && state.supplier?.[catFrom];
+  // Ô "Thông số trong dòng" (Khoa 13/12/2026): bộ phận đi kèm (đầu phát / động cơ, rồi bộ điều khiển nếu dòng ghi) đứng trước các thông số.
+  const rowSpecs = (u) => {
+    const SPEC = window.GenbidCatalog?.SPEC || {}, line = (l, v) => h`<div>${l}: <b>${v}</b></div>`;
+    const sp = (u.specs || []).filter((x) => SPEC[x.key] && [e.kind, "genset"].includes(SPEC[x.key].scope)), isCtl = (x) => x.key === "controller";
+    return [...(u.other ? [line(e.kind === "engine" ? "Đầu phát" : "Động cơ", u.other)] : []), ...sp.filter(isCtl).map((x) => line("Bộ điều khiển", x.value)),
+      ...sp.filter((x) => !isCtl(x)).map((x) => line(x.label, x.value))].join("") || "—";
+  };
   return h`<div class="dethead"><div class="row">${raw(from ? h`<button class="btn sm" id="catToSup">← ${supName(from)}</button>` : "")}<button class="btn sm" id="catBack">← Danh sách</button><span class="spacer"></span><span class="muted small">${e.suppliers.length} nhà cung cấp · ${e.uses.length} dòng bảng</span></div>
     <div><h3 class="hlname" style="margin:4px 0">${e.model}</h3>${raw(e.names.length > 1 ? h`<div class="muted small">Cách ghi khác: ${e.names.filter((x) => x !== e.model).join(", ")}</div>` : "")}</div></div>
-    <dl class="kv">
+    <dl class="kv kvd">
       <dt>Loại</dt><dd>${K.one.replace(/^./, (c) => c.toUpperCase())}</dd>
       <dt>Hãng</dt><dd>${raw(e.makes.length ? [...new Set(e.makes.map((m) => m.name))].map((nm) => e.makes.filter((m) => m.name === nm).sort((a, b) => (CAT_VIA_RANK[b.via] || 0) - (CAT_VIA_RANK[a.via] || 0))[0]).map((m) => h`${m.name} <span class="muted small">(theo ${m.via}, ${supName(state.supplier?.[m.supplierId]) || m.supplierId} [${m.n}])</span>`).join("<br>") : e.makeConflict ? h`<span class="muted">Chưa rõ hãng: các nguồn ghi khác nhau (${e.makeConflict.map((x) => `${x.name} ${x.suppliers} NCC`).join(", ")})</span>` : '<span class="muted">Nguồn không ghi hãng</span>')}</dd>
       <dt>Tổ máy dùng model này</dt><dd>${[catRange(e.kva, "kVA"), catRange(e.kw, "kW")].filter(Boolean).join(" · ") || "bảng không ghi công suất"}</dd>
@@ -4958,13 +4969,11 @@ function catDetailHtml(e) {
     ${raw(e.kind === "controller" && !catGroups(e).length ? "" : catSpecsDetail(e))}
     <h4>${e.kind === "controller" ? "Các dòng nguồn ghi bộ điều khiển này" : "Các dòng bảng ghi model này"}</h4>
     ${raw(Object.entries(bySup).map(([sid, us]) => h`<details class="supspec" ${Object.keys(bySup).length <= 3 ? "open" : ""}><summary><b>${supName(state.supplier?.[sid]) || sid}</b> · ${us.length} dòng <button class="btn sm" data-supopen="${sid}" style="margin-left:6px">Hồ sơ nhà cung cấp</button></summary>
-      <div class="tablewrap"><table class="suptable supcards"><thead><tr><th>Tổ máy</th><th>Công suất tổ máy</th><th>${K.other}</th><th>Thông số trong dòng</th><th>Dòng nguyên văn</th><th>Nguồn</th></tr></thead><tbody>${raw(us.map((u) => h`<tr>
+      <div class="tablewrap"><table class="suptable supcards catrows"><colgroup><col class="c-gs"><col class="c-pw"><col class="c-sp"><col></colgroup><thead><tr><th>Tổ máy</th><th>Công suất tổ máy</th><th>Thông số trong dòng</th><th>Dòng nguyên văn</th></tr></thead><tbody>${raw(us.map((u) => h`<tr>
         <td data-l="Tổ máy">${u.genset || "—"}</td>
         <td data-l="Công suất" class="small">${raw(Object.entries(u.power || {}).map(([r, p]) => h`<div>${CAT_RATING[r]}: <b>${catPow(p)}</b></div>`).join("") || "—")}</td>
-        <td data-l="${K.other}" class="small">${u.other || "—"}</td>
-        <td data-l="Thông số" class="small">${raw((u.specs || []).filter((x) => window.GenbidCatalog?.SPEC[x.key] && [e.kind, "genset"].includes(window.GenbidCatalog.SPEC[x.key].scope)).map((x) => h`<div>${x.label}: <b>${x.value}</b></div>`).join("") || "—")}</td>
-        <td data-l="Dòng" class="small" style="white-space:normal;overflow-wrap:anywhere">${raw(u.line ? h`<code>${u.line}</code>${raw(u.header?.length ? h`<div class="muted small">Tiêu đề bảng: ${u.header.join(" ")}</div>` : "")}` : h`<span class="muted">Bảng thông số một model (${u.title})</span>`)}</td>
-        <td data-l="Nguồn" class="small">${raw(src(u))}</td></tr>`).join(""))}</tbody></table></div></details>`).join(""))}
+        <td data-l="Thông số" class="small">${raw(rowSpecs(u))}</td>
+        <td data-l="Dòng" class="small" style="white-space:normal;overflow-wrap:anywhere">${raw(u.line ? h`<code>${u.line}</code>${raw(u.header?.length ? h`<div class="muted small">Tiêu đề bảng: ${u.header.join(" ")}</div>` : "")}` : h`<span class="muted">Bảng thông số một model (${u.title})</span>`)}<div class="catsrc">${raw(src(u))}</div></td></tr>`).join(""))}</tbody></table></div></details>`).join(""))}
     <div class="muted small">Cách đọc công suất: trong mỗi dòng, cặp số có tỉ lệ 1,15–1,35 là kVA / kW (hệ số 0,8); hai cặp thì cặp lớn là dự phòng, cặp nhỏ là liên tục. Luôn đối chiếu với dòng nguyên văn và trang nguồn.</div>`;
 }
 
