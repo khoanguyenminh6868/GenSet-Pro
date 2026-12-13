@@ -51,6 +51,7 @@ const byFile = (file) => ({ group: file, variant: "", byText: true, fits: (g) =>
 NAMING["kaihua-genset"] = byFile;
 // PDF đợt 1a: landtop names most sheets with 10 random letters ("3ZTm3PBjcf.pdf"), some with the set ("LTP10P.pdf").
 NAMING["landtop-fuzhou"] = (file) => { const b = byFile(file); return { ...b, fits: (g) => b.fits(g) || (/^[A-Za-z0-9]{10}\.pdf$/.test(file) && !/^LTP/i.test(file)) }; };
+NAMING["voltgent"] = byFile;
 NAMING["pauway-tianjin"] = byFile;
 const ORDER = ["ST", "LE", "LI", "MC", ""];
 // The web rows of the supplier (cn/<id>.json, its tables other than the sheets read now): for each set, the engines and the
