@@ -1525,15 +1525,20 @@ function investorIsIndividual({ detail, row, types = [] } = {}) {
     const parts = idType.split(",").map((s) => s.trim()).filter(Boolean);
     if (!parts.length || parts.some((s) => s !== "TAX_CODE")) return true;
   }
-  const code = String(o.businessType ?? r.businessType ?? "").trim();
-  const name = String((Array.isArray(types) ? types : []).find((x) => x && code && String(x.code) === code)?.name || "").trim();
-  return /^cá nhân/iu.test(name) || INVESTOR_PERSONAL_TYPE_RE.test(code);
+  return investorKindCodes(o, r).some((c) => INVESTOR_PERSONAL_TYPE_RE.test(c) || /^(cá nhân|hộ (kinh doanh|gia đình|cá thể))/iu.test(investorKindName(c, types)));
 }
-// Không biết là đơn vị hay cá nhân: thiếu CẢ idTypes lẫn loại hình → không lưu (coi như chưa rõ, ghi dấu băm).
-function investorKindUnknown({ detail, row } = {}) {
-  const v = (x) => { const t = String(x ?? "").trim(); return t && t.toLowerCase() !== "null"; };
+const investorHas = (x) => { const t = String(x ?? "").trim(); return !!t && t.toLowerCase() !== "null"; };
+// Mã loại hình trang trả (trang chi tiết, dòng danh sách) và tên của mã trong danh mục loại hình của trang ("" khi không có).
+const investorKindCodes = (o, r) => [o.businessType, r.businessType].filter(investorHas).map((x) => String(x).trim());
+const investorKindName = (code, types) => String((Array.isArray(types) ? types : []).find((x) => x && String(x.code) === code)?.name || "").normalize("NFC").trim();
+// Không biết là đơn vị hay cá nhân → không lưu (coi như chưa rõ, ghi dấu băm): thiếu CẢ idTypes lẫn loại hình, hoặc thiếu idTypes mà mã
+// loại hình không có tên trong danh mục của trang (danh mục không tải được thì chỉ xét mã như cũ). idTypes trống mà trang ghi rõ loại hình
+// đơn vị ("Chi nhánh") thì vẫn lưu (điều phối 13/12/2026).
+function investorKindUnknown({ detail, row, types = [] } = {}) {
   const o = detail || {}, r = row || {};
-  return !(v(o.idTypes) || v(r.idTypes) || v(o.businessType) || v(r.businessType));
+  if (investorHas(o.idTypes) || investorHas(r.idTypes)) return false;
+  const codes = investorKindCodes(o, r);
+  return !codes.length || (Array.isArray(types) && types.length > 0 && !codes.some((c) => investorKindName(c, types)));
 }
 // Một doc investor/<mã> từ dữ liệu trang đã tải. null khi chi tiết không phải của đúng mã (tìm "contains" trả cả chi nhánh).
 // at: giờ lấy (ISO); url: trang chi tiết đã mở (link nguồn). Trường nguồn không có → "".

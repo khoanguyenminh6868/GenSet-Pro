@@ -4,6 +4,7 @@
 // trừ tên trường.
 import test from "node:test";
 import assert from "node:assert/strict";
+import fs from "node:fs";
 import { createRequire } from "node:module";
 const P = createRequire(import.meta.url)("../genbid-hsmt/sync-pure.js");
 
@@ -190,6 +191,22 @@ test("idTypes dạng danh sách: là đơn vị chỉ khi còn ít nhất một 
   assert.equal(saved({ idTypes: "" }), false); // trống và không có loại hình: chưa rõ, không lưu
   assert.equal(saved({ idTypes: "", businessType: null }), false);
   assert.equal(saved({ idTypes: ",TAX_CODE", businessType: "HO_KD" }), false); // hộ kinh doanh vẫn không lưu
+});
+
+test("idTypes trống: lưu khi trang ghi rõ loại hình đơn vị; cá nhân / hộ kinh doanh / mã không có trong danh mục thì không", () => {
+  const types = [{ code: "BR", name: "Chi nhánh" }, { code: "HKD_X", name: "Hộ kinh doanh cá thể" }, { code: "CN_X", name: "Cá nhân" }, { code: "NFD_X", name: "Hộ kinh doanh".normalize("NFD") }]; // mã GIẢ
+  const saved = (detail, row, t = types) => !P.investorIsIndividual({ detail, row, types: t }) && !P.investorKindUnknown({ detail, row, types: t });
+  for (const idTypes of [null, "", undefined]) {
+    assert.equal(saved({ idTypes, businessType: "BR" }), true);
+    assert.equal(saved({ idTypes, businessType: "" }, { businessType: "BR" }), true); // loại hình chỉ có ở dòng danh sách
+    for (const b of ["HKD_X", "CN_X", "NFD_X", "HO_KD", "MA_LA", "", " ", null]) assert.equal(saved({ idTypes, businessType: b }), false, String(b));
+  }
+  assert.equal(saved({ idTypes: "TAX_CODE", businessType: "HKD_X" }), false); // hộ kinh doanh có MST
+  assert.equal(saved({ idTypes: "TAX_CODE", businessType: "BR" }, { businessType: "HO_KD" }), false); // hai nguồn lệch: nghi cá nhân thì không lưu
+  assert.equal(saved({ idTypes: "TAX_CODE", businessType: "MA_LA" }), true); // có MST thì không cần tên loại hình
+  assert.equal(saved({ businessType: "LLC1" }, undefined, []), true); // danh mục không tải được: như cũ
+  const src = fs.readFileSync(new URL("../genbid-hsmt/genbid-sync.js", import.meta.url), "utf8");
+  assert.match(src, /investorKindUnknown\(\{ detail: info, row, types \}\)/);
 });
 
 test("mã cá nhân đã xem (chỉ dấu băm, không lưu mã) không bị đọc lại; mã khác vẫn lấy", () => {
