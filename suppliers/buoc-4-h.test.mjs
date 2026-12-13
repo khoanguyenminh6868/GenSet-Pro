@@ -93,8 +93,10 @@ test("altPhase (Khoa 25/11/2026 thêm): phases under 'Alternator Specifications'
   for (const o of recs) {
     const by = (k) => (o.specs || []).filter((s) => s.key === k).map((s) => `${s.label}=${s.value}`);
     assert.deepEqual(by("phase"), ["Phase=Three"], o.model); // "| Phase | Three" of the set's part, unchanged
-    assert.deepEqual(by("altPhase"), ["Number of phase=3"], o.model); // under "Alternator Specifications"
+    // under "Alternator Specifications": the alternator's (PDF đợt 1a tiếp, fdkFDK parts reader: only on the alternator record)
+    assert.deepEqual(by("altPhase"), o.kind === "alternator" ? ["Number of phase=3"] : [], o.model);
   }
+  assert.ok(recs.some((o) => o.kind === "alternator"));
 });
 
 test("altPhase: the first phases line in the set's part is not the alternator's (huali n2006: 'Phase' twice)", () => {
