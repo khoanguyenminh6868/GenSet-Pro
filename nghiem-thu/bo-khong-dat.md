@@ -1,7 +1,7 @@
 # bo-khong-dat — PR C: bỏ cấu hình không đạt khỏi Gợi ý cấu hình (13/12/2026)
 
 **Kết luận:** xong PR nháp #1634 (nhánh `claude/bo-khong-dat`, base `claude/ti-so-nen-goi-y` = #1627 kèm commit phương án
-`0a980e32`; SHA cuối `e7b4cb10`). #1584 chưa vào main → chưa gộp. Cấu hình có not_met ở yêu cầu bắt buộc bị bỏ ở đầu
+`0a980e32`; SHA cuối `f03998ae` sau khi gộp nền #1627 đã có main + #1584). Cấu hình có not_met ở yêu cầu bắt buộc bị bỏ ở đầu
 `rankConfigsOf` (mọi đường: check, Tìm NCC, merge-find, internet, ghép, từng cỡ); ghi `result.dropped` + ghi chú "Đã bỏ N…";
 về 0 thì message nêu yêu cầu làm trượt; lệnh check bảo agent thử ứng viên khác rồi bước 4; web có khối gập "Đã bỏ".
 
