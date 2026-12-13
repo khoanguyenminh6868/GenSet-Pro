@@ -6200,7 +6200,12 @@
       { genset: "GFE1100BSC", engine: "8M33G1100/5", keys: ["bore"], why: "[gfe 8M33G1100/5] tờ 150 x 150 ↔ 150 x 185 (voltgent, weichai-heavy-machinery, weichai-power): mâu thuẫn nguồn, bỏ ô đó" },
       { genset: "GFE385PLC", engine: "2206A-E13TAG2", keys: ["disp"], why: "[gfe 2206A-E13TAG2] tờ 8.8 L ↔ 12.5 L (agestar, cgm, gb-power, genlitec, legapower, mingbang, powerpack, rise, taihai): mâu thuẫn nguồn, bỏ ô đó" },
       { genset: "GFE150PSC", engine: "1106A70TAG2", keys: ["disp", "bore"], why: "[gfe 1106A70TAG2] tờ 5.9 L, 102 x 120 ↔ 7.01 L, 105 x 135 (agg, bdadl, cgm, depco, fdk, frs, fukangsi, genlitec…): mâu thuẫn nguồn, bỏ ô đó" }
-    ].map((d) => ({ ...d, khoa: "Khoa 13/12/2026 (PDF đợt 4)" })) });
+    ].map((d) => ({ ...d, khoa: "Khoa 13/12/2026 (PDF đợt 4)" })).concat(
+      // (to-may-sua-nho) the phase of the alternator page is read now: S1L2-R1 is a SINGLE-phase alternator (soát #1361 N2, the
+      // ROW_EXCEPTIONS entry of gfe n1038: stamford-avk-china n1085, gfe n1040 "Single Phase Efficiency Curves"); the set's phase stays.
+      [["GFE50PSC", "1103A-33G"], ["GFE55CSC", "4BTA3.9G2"]].map(([genset, engine]) => ({ genset, engine, keys: ["altPhase"],
+        khoa: "Khoa 07/12/2026 (luật tờ hãng; điều phối 08/12/2026, soát #1361 N2)",
+        why: `[gfe ${genset} S1L2-R1] tờ hãng S1L2-R1 là đầu phát MỘT pha, trang tổ máy ghi "| Phase / Poles | 3-Phase / 4-Pole": bỏ riêng số pha của đầu phát, không ghi số thay` }))) });
   SHEET_PICK.gfeG = (lines) => {
     const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
     if (!/^GFE\d+[A-Z]+(-\d+)?$/.test(L[0] || "") || !/^\((Canopied|Containerised)\)$/.test(L[1] || "")) return null;
@@ -6847,7 +6852,7 @@
     // Khoa 01/12/2026 dung-tich-285: "dung tích của dòng khớp 4 NCC khác: bỏ riêng đường kính × hành trình"); 4 × π/4 × 85² × 100 =
     // 2.27 L, and jet-power, landtop, pauway, powerzoo, voltgent, waeta, yunding write 85 × 100, 4 cylinders, 2.3 L for 4Z2.3-G11 / -G21.
     { supplierId: "genlitec", n: 1010, model: "4Z2.3-G21", bore: "85 x110", why: "tờ ghi 85 x110; 7 NCC khác ghi 85×100 cho 4Z2.3-G21 / -G11, 4 xi lanh, 2.3 L (Khoa 24/11/2026: bỏ riêng đường kính × hành trình)" },
-    { supplierId: "genlitec", n: 1012, model: "4Z2.3-G11", bore: "85 x110", why: "tờ ghi 85 x110; 7 NCC khác ghi 85×100 cho 4Z2.3-G21 / -G11, 4 xi lanh, 2.3 L (Khoa 01/12/2026 dung-tich-285: bỏ riêng đường kính × hành trình)" },
+    { supplierId: "genlitec", n: 1012, model: "4Z2.3-G11", bore: "85 x110", why: "tờ ghi 85 x110; 7 NCC khác ghi 85×100 cho 4Z2.3-G21 / -G11, 4 xi lanh, 2.3 L (Khoa 01/12/2026, quyết định cũ cùng dòng: bỏ riêng đường kính × hành trình)" },
   ];
   function sheetGates(specs, o, power, rec, note) {
     const drop = (sp, why) => { const i = specs.indexOf(sp); if (i >= 0) { specs.splice(i, 1); note(null, "tờ: số trái luật kiểm chéo", `${sp.key} ${sp.value}: ${why}`); } };

@@ -41,7 +41,9 @@ test("gfe gfeG: pha / số cực / hệ số công suất của trang đầu ph�
     const ph = t.rows.find((l) => l.startsWith("| Phase / Poles | ")).match(/\| ([13]-Phase) \/ (\d)-Pole$/);
     assert.deepEqual(spec(e, "phase"), [ph[1]], `n${t.n}`);
     const alt = recs.filter((r) => r.n === t.n && r.kind === "alternator");
-    for (const a of alt) { assert.deepEqual(spec(a, "altPhase"), [ph[1]]); assert.deepEqual(spec(a, "poles"), [ph[2]]); }
+    // S1L2-R1 (GFE50PSC n1064, GFE55CSC n1079): a single-phase alternator by the maker's sheet (soát #1361 N2): no altPhase
+    for (const a of alt) { assert.deepEqual(spec(a, "altPhase"), a.model === "S1L2-R1" ? [] : [ph[1]], `n${t.n}`); assert.deepEqual(spec(a, "poles"), [ph[2]]); }
+    if ([1064, 1079].includes(t.n)) assert.deepEqual(alt.map((a) => a.model), ["S1L2-R1"]);
     assert.deepEqual(spec(e, "poles"), [], "số cực chỉ ở bản ghi đầu phát");
     // GFE35CSC-1: head "Factor Φ = 1", alternator page "Cos Φ = 0.8": two figures, no pf
     assert.deepEqual(spec(e, "pf"), t.n === 1076 ? [] : t.n === 1077 ? ["Cos Φ = 1"] : ["Cos Φ = 0.8"], `n${t.n}`);
