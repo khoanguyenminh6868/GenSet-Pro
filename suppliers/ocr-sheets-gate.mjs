@@ -47,10 +47,13 @@ const MISPRINT = /\(lỗi in tỉ số nén\)/;
 // Lượt 7 (điều phối 12/12/2026): ô công suất đề tờ in NHIỀU máy đề ("2x10", "2x8.5", "6/5.5", "4.2/5.0": khung NUM không nhận, không
 // lưu số) và ô mà mọi lượt đọc trừ tối đa một là TBD / TBA / N/A ("TBD" ×5 + "8D") cũng là ô không có số đọc được. Không nới ngưỡng.
 const MULTI = { startKw: /^\d+(?:\.\d+)?(?:[x×*]\d+(?:\.\d+)?|\/\d+(?:\.\d+)?)$/i }, NONE = /^(?:TBD|TBA|N\.?\/?A)$/i;
+// Câu 5 (điều phối 13/12/2026, lượt 13): ô công suất động cơ in "NA/1500" (p290) hay "-/1500" (p391): không có số kW, như TBD.
+const NONE_KEY = { engPrime: /^(?:N\.?\/?A\.?|-)\/\d{4}/i, engStandby: /^(?:N\.?\/?A\.?|-)\/\d{4}/i };
 const unreadable = (key, votes) => {
   const v = (votes ?? []).map((x) => String(x ?? "").replace(/\s+/g, "")).filter(Boolean);
   if (v.length < 3) return false;
-  return v.filter((x) => NONE.test(x)).length >= v.length - 1 || (MULTI[key] != null && v.filter((x) => MULTI[key].test(x)).length >= v.length - 1);
+  const most = (r) => v.filter((x) => r.test(x)).length >= v.length - 1;
+  return most(NONE) || (MULTI[key] != null && most(MULTI[key])) || (NONE_KEY[key] != null && most(NONE_KEY[key]));
 };
 export const ROW_SHARE = 0.8;
 export function cellStats(rec, T, share = () => 0) {

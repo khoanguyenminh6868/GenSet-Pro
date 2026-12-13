@@ -943,16 +943,19 @@ export function standardOf(suppliers, opts = {}) {
     rowEng.get(id).add(e.key);
   }
   const engOf = (id) => (rowEng.has(id) ? [...rowEng.get(id)].sort().join("+") : "");
+  // A sheet of a web row naming two engine codes (PDF câu 8 (d), catalog.js sheetConfigs: `cfgRow`) takes that web row's engines.
+  // COPY of cfgRowId of web/to-may.js.
+  const cfgIdOf = (u, name) => (u.cfgRow ? rowIdOf({ supplierId: u.supplierId, ...u.cfgRow }, u.cfgRow.name) : rowIdOf(u, name));
   for (const list of [built.engines, built.alternators, built.gensets]) for (const e of list) for (const u of e.uses) {
     const name = u.kind === "genset" ? u.model : u.genset;
     if (!name) continue;
     const mk = `${u.supplierId}|${CAT.gensetKeyOf(name)}`;
     if (!byModel.has(mk)) byModel.set(mk, new Set());
-    byModel.get(mk).add(engOf(rowIdOf(u, name)));
+    byModel.get(mk).add(engOf(cfgIdOf(u, name)));
   }
   const setKeyOf = (u, mkey, name) => {
     const engs = [...byModel.get(`${u.supplierId}|${mkey}`)].filter(Boolean);
-    return engs.length <= 1 ? mkey : `${mkey}@${engOf(rowIdOf(u, name)) || "-"}`;
+    return engs.length <= 1 ? mkey : `${mkey}@${engOf(cfgIdOf(u, name)) || "-"}`;
   };
   const sets = new Map();
   const seen = new Map();

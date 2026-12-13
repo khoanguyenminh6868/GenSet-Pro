@@ -126,7 +126,8 @@ test("G1b: sheet results and _status.json are written to a temp file then rename
   } finally { fs.writeFileSync = real; fs.rmSync(dir, { recursive: true, force: true }); }
   const src = fs.readFileSync(RUN, "utf8");
   assert.ok(!/writeFileSync\(path\.join\(out, (`\$\{id\}\.json`|"_status\.json"|f)\)/.test(src));
-  assert.equal((src.match(/writeJsonAtomic\(path\.join\(out, /g) ?? []).length, 4);
+  // 4 chỗ ghi của lượt đọc / --rejudge + 1 của --revote (câu 5, 13/12/2026).
+  assert.equal((src.match(/writeJsonAtomic\(path\.join\(out, /g) ?? []).length, 5);
 });
 
 test("N1: a low-read field losing most of its cells stops; a lost label counts as an unread printed cell when ≥ 80 % of the group prints it", () => {

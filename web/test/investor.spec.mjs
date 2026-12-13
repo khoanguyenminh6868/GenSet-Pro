@@ -103,7 +103,7 @@ for (const device of ["máy tính", "điện thoại"]) {
       await expect(p2).not.toContainText("Trung vị");
     });
 
-    test("bấm gói ở lịch sử → mở gói; đóng gói (nút Đóng) về lại đúng chủ đầu tư; Back cũng vậy", async ({ page }) => {
+    test("bấm gói ở lịch sử → mở gói; nút ← về lại đúng chủ đầu tư; Back cũng vậy", async ({ page }) => {
       await openApp(page, "#cdt/" + encodeURIComponent(INV_A));
       await invAt(page, INV_A);
       await tap(page.locator('#invHist [data-invtender="IB2597100001"]').first());
@@ -113,7 +113,7 @@ for (const device of ["máy tính", "điện thoại"]) {
       await invAt(page, INV_A);
       await tap(page.locator('#invHist [data-invtender="IB2597100001"]').first());
       await expect(page.locator("#dtitle")).toHaveText(A.IB2597100001.bidName);
-      await tap(page.locator("#dclose"));
+      await tap(page.locator("#dback [data-navback]"));
       await invAt(page, INV_A);
     });
 
@@ -189,7 +189,7 @@ test.describe("cuộn", () => {
       lots: [L(1000000000, Array.from({ length: 40 }, (_, i) => B(`Nhà thầu BỊA số ${i}`, `99920000${String(i).padStart(2, "0")}`, 900000000 + i, i === 0)))] }) };
     for (let i = 2; i < 25; i++) LONG[`IB25973000${String(i).padStart(2, "0")}`] = H(`IB25973000${String(i).padStart(2, "0")}`, { investorName: "Chủ đầu tư nhiều nhà thầu BỊA", investorCode: "", lots: [L(1000000000, [B("Nhà thầu BỊA số 0", "9992000000", 900000000, true)])] });
     test.use({ patch: { colls: { bidhist: LONG } } });
-    for (const how of ["Back", "nút Đóng"]) test(`${how}: về đúng vị trí, phần xem thêm còn mở`, async ({ page }) => {
+    for (const how of ["Back", "nút ←"]) test(`${how}: về đúng vị trí, phần xem thêm còn mở`, async ({ page }) => {
       await openApp(page, "#cdt/" + encodeURIComponent("Chủ đầu tư nhiều nhà thầu BỊA"));
       await page.locator("#invMoreBd").click();
       await expect(page.locator("#invMoreBd")).toHaveCount(0);
@@ -199,7 +199,7 @@ test.describe("cuộn", () => {
       const before = await at();
       await row.click();
       await expect(page.locator("#dtitle")).toBeVisible();
-      if (how === "Back") await page.goBack(); else await page.locator("#dclose").click();
+      if (how === "Back") await page.goBack(); else await page.locator("#dback [data-navback]").click();
       await expect(page.locator("#invName")).toBeVisible();
       await expect.poll(at).toBeGreaterThan(before - 5);
       expect(await at()).toBeLessThan(before + 5);
