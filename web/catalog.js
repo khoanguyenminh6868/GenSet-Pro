@@ -6969,6 +6969,43 @@
   ];
   // The entry a second model line's code is on (by supplier, and by table when the entry lists `n`), or undefined.
   const vSecondEngine = (sid, code, n) => V_SECOND_ENGINE.find((x) => x.supplierId === sid && (!x.n || x.n.includes(+n)) && x.codes.split(" ").some((c) => keyOf(c) === keyOf(code)));
+  // One-genset sheets whose model and engine lines no rule reads (web-dot-5-tiep, điều phối 13/12/2026; test `comappower-to-doc.test.mjs`).
+  // comappower n114–n192 (lượt cào 12/12/2026): "| Generator Model | COM-C28 (Super Silent Canopy / Open Frame Optional)" names the
+  // GENSET (V_ALT reads "Generator Model" as the alternator's) and its value carries a choice ("/", "Optional"); "| Engine Brand & Model |
+  // Cummins 4B3.9-G12 (Water-cooled, 4-Stroke Diesel)" carries words verticalCode passes over as no code. An explicit list, NOT a rule:
+  // [n, genset, engine], each exactly as the page writes it; a table is taken only when its model line is `model(genset)` word for word
+  // and its engine line matches `engine` with that code (group 1 = the make cell word). Everything else on the sheet is read as before.
+  // COM-C110 (n129, Cummins 6BT5.9-G2) is its own model: not the series rows' "COM110C" (another code, not joined).
+  const V_LISTED_SHEETS = [
+    { supplierId: "comappower", model: (g) => `| Generator Model | ${g} (Super Silent Canopy / Open Frame Optional)`, engine: /^\| Engine Brand & Model \| ([A-Za-z]+) (.+) \(Water-cooled, 4-Stroke Diesel\)$/, sheets: [
+      [114, "COM-P22", "404A-22G1"], [115, "COM-C28", "4B3.9-G12"], [116, "COM-D66", "BF4M2012"], [117, "COM-IS110", "6BG1-Z1"],
+      [118, "COM-YM14", "3TNV88-GGE"], [119, "COM-DS220", "P086TI"], [120, "COM-W110", "R6105AZD"], [121, "COM-FW30", "4DW92-39D-HMS20W"],
+      [122, "COM-WP110", "WP4.1D100E210"], [123, "COM-YC80", "YC6B135Z-D20"], [124, "COM-SD45", "4HT4.3-G21"], [125, "COM-KF110", "4RT55-88D"],
+      [126, "COM-WL220", "WLD206"], [127, "COM-KF33", "N4100DS-30"], [128, "COM-P330", "1506A-E88TAG5"], [129, "COM-C110", "6BT5.9-G2"],
+      [130, "COM-D33", "BFM3 G2"], [131, "COM-YD33", "Y4100D"], [132, "COM-DF550", "SYG258TAD51"], [133, "COM-KF275", "WT108-231DE"],
+      [134, "COM-IS55", "4BD1-Z"], [135, "COM-YM33", "4TNV98-GGE"], [136, "COM-DS330", "P126TI-II"], [137, "COM-W220", "6126-68DE"],
+      [138, "COM-FW62.5", "4DX23-78D-HMS20W"], [140, "COM-WP220", "WP10D200E200"], [141, "COM-YC1000", "YC12VC1680L-D31"],
+      [142, "COM-SD100", "4HTAA4.3-G22"], [143, "COM-KP550", "KPV510"], [144, "COM-KF66", "N4105ZDS"], [145, "COM-P110", "1104C-44TAG2"],
+      [146, "COM-C350", "6LTAA9.5-G1"], [147, "COM-D110", "BF4M2012C G2"], [148, "COM-IS33", "4JB1T"], [149, "COM-YM55", "4TNV106-GGE"],
+      [150, "COM-DS500", "DP158LC"], [151, "COM-W28", "K495D"], [152, "COM-FW125", "CA6DF2-17D-YFD10W"], [153, "COM-WP33", "WP2.3D33E200"],
+      [154, "COM-YC200", "YC6MK350L-D20"], [155, "COM-SD400", "6KTAA25-G36"], [156, "COM-WL550", "WLV510"], [157, "COM-YD17", "YND485D"],
+      [158, "COM-P50", "1103A-33TG1"], [159, "COM-C550", "QSZ13-G3"], [160, "COM-D220", "BF6M1013FCG3"], [161, "COM-DS825", "DP222LC"],
+      [162, "COM-W55", "N4105ZD"], [163, "COM-FW300", "CA6DM21-39D"], [164, "COM-WB880", "12M26D792E200"], [165, "COM-YC32", "YC4D60-D21"],
+      [166, "COM-SD200", "6DTAA8.9-G23"], [167, "COM-YD55", "Y4102ZLD"], [168, "COM-P550", "2506C-E15TAG2"], [169, "COM-C44", "4BT3.9-G2"],
+      [170, "COM-D550", "BF8M1015CP-LAG2"], [171, "COM-W344", "WT12D-308"], [172, "COM-WP440", "WP13D405E200"],
+      [173, "COM-YC400", "YC6T660L-D20"], [174, "COM-LR250", "6D10D235A"], [175, "COM-P220", "1106A-70TAG4"], [176, "COM-C385", "NTA855-G2A"],
+      [177, "COM-LR500", "D2765A1-1"], [178, "COM-P2500", "4016-61TRG3"], [179, "COM-C275", "6LTAA8.9-G2"], [180, "COM-DF275", "SYD88TAD26"],
+      [181, "COM-P1125", "4008TAG2A"], [182, "COM-C165", "6BTAA5.9-G12"], [183, "COM-KP220", "KP8D280D2"], [184, "COM-C1375", "KTA50-G3"],
+      [185, "COM-YT50", "LR4B5-D"], [186, "COM-C66", "4BTA3.9-G2"], [187, "COM-YT125", "LR6A3L-D"], [188, "COM-C1000", "KTA38-G2A"],
+      [189, "COM-YT250", "YM6S4L-D"], [190, "COM-C688", "KTAA19-G6A"], [191, "COM-C220", "6CTAA8.3-G2"], [192, "COM-C1650", "KTA50-GS8"],
+    ] },
+  ];
+  // The V_LISTED_SHEETS entry and sheet of one table, or null: the model line and the engine line both stand in it word for word.
+  const vListedSheet = (sid, t, lines) => {
+    const x = V_LISTED_SHEETS.find((e) => e.supplierId === sid);
+    const e = x && x.sheets.find((z) => z[0] === +t.n && lines.some((l) => String(l).trim() === x.model(z[1])) && lines.some((l) => (String(l).trim().match(x.engine) || [])[2] === z[2]));
+    return e ? { x, genset: e[1], engine: e[2] } : null;
+  };
   function verticalRecords(s, already, note) {
     const out = [], tables = s.specTables || [];
     tables.forEach((t, ti) => {
@@ -7040,7 +7077,9 @@
       const cs = lines.map(verticalCells);
       // One genset down the page: most lines a label and at most two values; not the dotted "Manufacturer……CUMMINS" kind.
       if (cs.filter((c) => c.length <= 3).length < lines.length * 0.6 || lines.filter((l) => /[….]{5,}/.test(l)).length >= 3) return out;
-      if (!cs.slice(0, 8).some((c) => V_MODEL.test(c[0]) && c.slice(1).some((x) => vIsCode(x)))) return out;
+      const listed = !col ? vListedSheet(s.id, t, lines) : null;
+      let listedHz = null;
+      if (!listed && !cs.slice(0, 8).some((c) => V_MODEL.test(c[0]) && c.slice(1).some((x) => vIsCode(x)))) return out;
       const decComma = lines.some((l) => /\d,\d{1,2}(?![\d,])/.test(l));
       const models = new Map(), engines = new Map(), alts = new Map(), levels = { prime: [], standby: [] }, specs = [];
       let part = null, partSeen = false, engBrand = null, multi = null, ratingCols = null, pendBore = null, titleMake = null;
@@ -7049,6 +7088,15 @@
       const title0 = String(t.title || "").trim();
       if (titled && vIsCode(title0) && !/\s/.test(title0)) models.set(keyOf(title0), { code: title0, brand: "" });
       cs.forEach((c, li) => {
+        if (listed) {
+          // V_LISTED_SHEETS: the listed model line is the genset's, the listed engine line the engine's (its make word kept as the cell's brand).
+          const l0 = String(lines[li]).trim(), em = l0.match(listed.x.engine);
+          if (l0 === listed.x.model(listed.genset)) { models.set(keyOf(listed.genset), { code: listed.genset, brand: "" }); return; }
+          if (em && em[2] === listed.engine) { engines.set(keyOf(listed.engine), { code: listed.engine, brand: em[1] }); partSeen = true; return; }
+          // "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, …": ONE frequency with its speed (50 / 1500, 60 / 1800) is the
+          // sheet's frequency; "50Hz / 60Hz (1500 / 1800 RPM)" is both (none). The cell is no one speed figure: no `speed` spec of it.
+          if (/^frequency\s*&\s*speed$/i.test(c[0])) { const m = String(c[1] || "").match(/^(50|60)Hz \((1500|1800) RPM\)(?= —|$)/); if (m && (m[1] === "50") === (m[2] === "1500")) listedHz = +m[1]; return; }
+        }
         if (c.length === 1) { const h = headingOf(c[0]); if (h !== undefined && h !== "keep") { part = h; if (h) partSeen = true; } return; }
         const label = c[0], vals = c.slice(1).filter(Boolean);
         if (!label || !vals.length) return;
@@ -7160,6 +7208,7 @@
       // The frequency the sheet writes: by a label right before the figure (freqIn) or a labelled line of its own (vFreqLines).
       // Both 50 and 60 written: none (noted).
       const fh = freqHits(lines.join(" "), true), fset = vFreqLines(cs);
+      if (listedHz) fset.add(listedHz);
       if (fh.f50) fset.add(50);
       if (fh.f60) fset.add(60);
       if (fset.size > 1) say("tần số / tốc độ ghi cả 50 lẫn 60 Hz: để trống tần số", g.code);
@@ -9455,7 +9504,7 @@
 
   // fuelOf(table, url, line?): { fuel, from, why } or null (the rule of the section "Fuel of a table and of its rows").
   const fuelOf = (t, url, line = null) => fuelFrom(fuelSigns(t, url), line);
-  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, adjustCell, lineKey, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, HEADER_VOLTS, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, gensetKeyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, COLUMN_FIRST, V_SECOND_ENGINE, sheetPick, SHEET_FORMATS, makerAcrossFacts, isPageNo, isSheetNo };
+  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, adjustCell, lineKey, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, HEADER_VOLTS, V_LISTED_SHEETS, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, gensetKeyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, COLUMN_FIRST, V_SECOND_ENGINE, sheetPick, SHEET_FORMATS, makerAcrossFacts, isPageNo, isSheetNo };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.GenbidCatalog = api;
 })(typeof window !== "undefined" ? window : globalThis);
