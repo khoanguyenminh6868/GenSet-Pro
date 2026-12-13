@@ -1,0 +1,123 @@
+InteractIve screen
+SI-5
+specIfIcatIons
+| SI-5 Multifunction Display redefines clarity and control | PoweRfuL
+| in marine environments. Featuring a 4.3” optically | Delivers high-brightness visuals and real-time
+| bonded IPS TFT screen with anti-glare mineral glass, it | data processing with lightning-fast startup.
+delivers brilliant visibility even in harsh conditions.
+| Designed for seamless integration, it supports NMEA | CoNNeCted
+2000® and SAE J1939 protocols, analog sensors, and
+| Ethernet connectivity. With lightning-fast startup, | Equipped with NMEA 2000®, SAE J1939,
+| customizable multilingual GUI, and robust IPX7-rated | Ethernet, for total integration with your boat
+| housing, | system.
+the SI-5 is built to perform. Whether monitoring
+| engines, tanks, batteries, or navigation data, this display | CuStomizabLe
+| offers intuitive interfaces, graphical insights, and real- | Multilingual GUI, flexible screen layouts, and
+| time alarms. Its compact 85mm round form factor and | sensor calibration tailored to your needs.
+flameretardant housing make installation simple and
+safe.
+SI-5
+ELECTRONIC CONTROL DISPLAY
+SYSTEM ARCHITECTURE
+AVAILABLE SENSOR IMPUTS
+1 x Frequency input 0 – 4kHz
+2 x Resistive 0 – 400Ω
+1 x Voltage 0-5 V
+Every analog sensor reading is bridged to NMEA 2000® (converter included)
+Up to 16 satellites can be connected to the display through daisy chain connection
+| SuPPoRted data* | Satellites
+ENGINE
+ Alternator Potential
+|  | Engine Hours | NMEA 2000
+|  | Transmission Oil Press
+|  | Transmission Oil Temp
+|  | Engine Oil Pressure | 3 | 4
+|  | Engine Oil Temp
+|  | Exhaust Temp
+|  | Engine Load
+|  | Air Charge Temp
+|  | Fuel Pressure
+|  | Fuel Rate | 1
+|  | Coolant Temp
+|  | Coolant Press
+|  | Boost Pressure
+|  | Trim | SAE J1939
+|  | Gear Position | 2
+TANK
+|  | Fuel level
+|  | Fresh water level
+|  | waste wate level
+|  | Black water level
+VESSEL
+ Trip Distance
+|  Trip Time | Engine monitoring
+| single | and dual engine
+| screens | Grid screens
+Battery monitoring
+|  | Distance To Waypoint
+|  | Bearing To Waypoint
+|  | Position
+ Roll
+ Pitch
+|  | Velocity Made Good
+|  | Speed Over Ground
+|  | Boat Speed
+|  | Heading (True/Mag)
+|  | Course Over Ground
+| Tank Monitoring | Configuration
+| Warning | /
+Alarm display
+|  | Depth
+ Rudder Angle
+| NaNNi iNduStRieS S.a.S. | NaNNi SRL
+Document non contractuel. Soucieuse d’améliorer la
+| 11, Avenue Abbé Mariotte | Via degli Olmetti, 44/A
+qualité de ses produits, Nanni se réserve le droit de
+modifier, sans préavis, toutes caractéristiques énon-
+| 33260 La Teste - France | 00060 Formello - Roma - Italia
+cées dans ce document. Les images et schémas peuvent
+représenter des éléments non-standards. Toutes les
+| Tel +33 (0)5 56 22 30 60 | Tel +39 06 30 88 42 51
+combinaisons d’équipements ne sont pas disponibles.
+| www.nannienergy.com | www.nannienergy.com | DFRXXC013001
+SI-5
+| ELECTRONIC CONTROL | DISPLAY
+Dimensions
+ALL DIMENSIONS IN MM
+Backview
+| PIN | SIGNAL
+| PIN | SIGNAL
+| PIN | SIGNAL
+| 1 | Ignition – KL.15 | 1
+| Shield | 1
+Tx +
+| 2 | GND | 2
+| NET-S (V+) | 2
+Rx +
+| 3 | Buzzer Out | 3
+| NET-C (V-) | 3
+Tx -
+| 4 | Frequency input (RPM) | 4
+| CAN Hi | 4
+Rx -
+| 5 | CAN_L | 5
+CAN Lo
+| 6 | CAN_H
+| 7 | 0–5 V input
+image?
+| 8 | Resistive Input 1
+| 9 | Resistive Input 2
+| 10 | Illumination – KL.58
+| 11 | EasyLink Power
+| 12 | EasyLink Data
+| NaNNi iNduStRieS S.a.S. | NaNNi SRL
+Document non contractuel. Soucieuse d’améliorer la
+| 11, Avenue Abbé Mariotte | Via degli Olmetti, 44/A
+qualité de ses produits, Nanni se réserve le droit de
+modifier, sans préavis, toutes caractéristiques énon-
+| 33260 La Teste - France | 00060 Formello - Roma - Italia
+cées dans ce document. Les images et schémas peuvent
+représenter des éléments non-standards. Toutes les
+| Tel +33 (0)5 56 22 30 60 | Tel +39 06 30 88 42 51
+combinaisons d’équipements ne sont pas disponibles.
+| www.nannienergy.com | www.nannienergy.com | DFRXXC013001

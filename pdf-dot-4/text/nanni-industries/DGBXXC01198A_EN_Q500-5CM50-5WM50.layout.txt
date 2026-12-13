@@ -1,0 +1,208 @@
+  MARINE GENERATOR                                                               5CM50 - 5WM50 - 50 Hz
+
+Q500 Series                                                                                   1 Phase Diesel
+
+                     B                                Engine features
+
+GENSET WEIGHT AND DIMENSIONS                           Kubota Base
+                                                       Cast-iron motor block
+Weight, kg [lbs]    Without           With             Diesel engine 4 strokes, 2 cylinders, 479 cm3
+Length, mm [in.]                 Soundshield           Gear driven valve train
+Width, mm [in.]    130 [287]                           Indirect mechanical injection - E-TVCS Bosch MD Mini
+Height, mm [in.]  598 [23.5’’]     150 [330]           Automatic preheating system
+                   434 [17’’]                          Lifting eyelets
+                  498 [19.6’’]    650 [25,6"]
+                                  480 [18,9"]         Generator features
+                                  530 [20,9"]
+                                                       Zanardi C60
+GENERATOR RATINGS                                      Protection class: IP23
+                                                       Insulation class: H
+Genset  Volts     Phase    Amps  kW prp  kW ltp        Voltage regulation
+5CM50   230         1       20    4,7      5           Interference suppression
+5WM50   230         1       20    4,7      5
+                                                      SI-2 Digital Control panel
+PRP = Prime Running Power
+LTP = Limited Time Power                               Start & stop buttons
+                                                       Illustrated menu
+                                                       Display and management of engine parameters
+                                                       Displaying and managing of generator parameters
+                                                       Generator status indicator
+                                                       Display of alerts and fault codes
+                                                       Option button GCB (Generator Circuit Breaker)
+                                                       History log (150 records)
+                                                       5 languages available
+                                                       Dimensions : 172 x 112 mm
+                                                       7 meters extension for panel connexion
+
+                                                      Standard equipement
+
+                                                       Unipolar 12 V Electrical system
+                                                       Wet exhaust
+                                                       Heat exchanger
+                                                       Raw water pump with Neoprene rotor
+                                                       Safeguards on the main parameters
+
+                                                      Optional Equipement
+
+                                                       Siphon breaker
+                                                       Fuel pre-filter
+                                                       Bipolar electrical System
+
+                                                 1/4
+                                                                                               Q500 Series
+
+MMAARRIINNEE GGEENNEERRAATTOORR
+
+ENGINE GENERAL DATA                                                 ENGINE ELECTRICAL SYSTEM
+
+Air intake                       Natural                            Engine Alternator          V 12 / 40 A
+                                                                    Battery recommended        50 A/h
+Compression ratio                23,5 :1                            Electrical Starter Motor   12 V/ 0,8 kW
+                                                                    Command Panel supplied     SI-2
+Valves per cylinder              2
+
+Firing order                     1-2
+
+Rotational direction flywheel side CCW
+
+Rated speed rpm                  3000
+
+Injection pressure               MPa           140                  ALTERNATOR GENERAL CHARACTERISTICS
+
+Governor regulation              +/- 5 %
+
+Injection timing                 15,5 to 17,5                       Brand                      Zanardi
+                                                                    Model                      C60
+Fuel consumption                 l/ h          2,8                  Insulation Class           H
+                                                                    Frequency                  50 Hz
+Oil pan capacity                 l             2,1                  Standard protection        IP23
+                                                                    Voltage regulation         +/- 5 %
+Oil pump type                    Tronchoid
+
+Oil filter type                  Full-flow cartridge
+
+Pressure at rated rpm            1 to 3,5 bar
+
+Lubrication system               Forced
+
+Engine operating angle           10° continuous
+
+ENGINE COOLING SYSTEM                                               POWER CLASS According to ISO 8528-1.
+
+Seawater pump                    Bronze, Neoprene rotor             Limited Time Power - Limited number of hours is of 500hrs
+Seawater pump flow                                                  per year. Non-Variable Load. Applications not to exceed
+Coolant pump type                l/min : 8                          100 % of the Prime Power rating (no overload is allowed).
+Coolant capacity
+Exhaust manifold                 Belt-driven centrifugal pump       Prime Running Power - Unrestricted running time. Time
+Max allowable back pressure                                         at full load ≤ 500 hrs/year. Load variation ≤ 75 % of rated
+Max exhaust gas temperature      l             2,7                  power. 10 % overload is allowed for1hr every 12 hrs.
+
+                                 Fresh water cooled
+
+                                 bar           0,127
+
+                                 °C            550
+
+                                                                    FUEL CONSUMPTION vs. LOAD [l/h]
+
+AIR REQUIREMENTS                                                    Load                 25 %  50 %     75 %  100 %
+                                                                    50 Hz                0.37  0,74     1,1   1,48
+Combustion air at 25°C
+Genset - Coolant air             m3/min        0,5
+                                 ft3/min       17,7
+                                 m3/min        0,63
+                                 ft3/min       235,6
+
+                                                               2/4
+  MARINE GENERATOR                                                                        Q500 Series
+
+ADVANCED SI-2 DIGITAL CONTROL PANEL                                ACCESSORIES
+
+ Genset controller for stand-by and prime-power                   Soundshield enclosure
+ All-in-one intuitive & powerful PC tool for configuration/       Designed for highly effective soundproofing, an ease of
+                                                                   access for internal components maintenance or servicing.
+   monitoring/control, locally or remotely                         Brings lower service in maintaining components tidy at
+ Easy to install, configure and use                               all times. Enclosure body is sturdy and is ensuring yet
+                                                                   best safety available. Side connection panel includes
+KEY FUNCTIONS AND PROTECTIONS                                      connections for the following items:
+
+ Stand-by and prime-power application in one unit                  Battery (positive and negative)
+ Backlit symbols                                                   Ground binding post
+ Inbuild RS485                                                     Fuel inlet and return lines
+ RTC with battery back-up (full calendar)                          Seawater inlet
+ Zero power mode                                                   Water-cooled exhaust outlet
+ True RMS measurement                                              Wiring power outlet easy access
+ Detailed history log with up to 350 records                       Circuit-breaker on front
+ Dual Mutual Standby application support                           Digital control panel surface mounted
+ Remote display                                                    Emergency switch
+ User setpoints and protections                                    Easy to open cover panels by levers.
+ 5 languages in the controller & Translator functionality
+ User Access Management                                           Siphon break
+ Ready for alternative configurations                              Siphon break is mandatory on Gensets installed below the
+
+POWER SUPPLY & OPERATING CONDITIONS                                   vessel waterline. This device prevents direct siphoning of
+                                                                      seawater into the engine via exhaust line.
+ Power supply range: 8-36 V D.C                                    To this, provision is made at the bottom of the genset to fit
+ Power consumption: 2.5W                                             inlet and outlet hoses lines.
+ RTC Battery: 3 Volts replaceable
+ E-Stop Fusing: 10 A                                              Output power protection
+ Max Power Dissipation: 7W                                         A heavy duty circuit breaker [C.E & U.L approved], protects
+ Protection degree: IP 65
+ Operating temperature: -20 to + 70°C                                the generator against extreme and adverse external
+ Operative humidity: 95 % non-condensing [EN 60068-2-30]             overloads.
+ Dash board foot-print: 172 x 112 mm.
+                                                                   Fuel prefilter
+                                                                    Fuel pre-filter and/or fuel-water separators are highly
+
+                                                                      recommended in view to avoid consequences of depleted
+                                                                      or not complying fuel.
+                                                                    Depending of requirements and needs, do not hesitate to
+                                                                      consult the Nanni Catalog of Accessories to find the best
+                                                                      suited prefilter or water-fuel separator.
+
+                                                                   Raw water system
+                                                                    A sturdy sea water filter prevents debris from entering
+
+                                                                      the cooling system and to cause damage to your Genset
+                                                                      cooling system.
+                                                                    Do not hesitate to consult the Nanni Catalog of Accessories
+                                                                      to find the best suited raw water system to ensure long life
+                                                                      trouble free to your equipment.
+
+                                                              3/4
+                                                                                                                                                 Q500 Series
+
+MARINE GENERATOR
+   SOUNDPROOF DIMENSIONS
+
+GENSET CONNECTIONS                                                                                                     mm [in]  25 [1’’]
+
+A Raw water inlet line Int diam:
+
+B-C                       Min Fuel line Int diam:                                                                      mm [in] 8 [0.31’’]
+
+D                         Exhaust connexion:                                                                           mm [in] 40 [1.57’’]
+
+E-F                       Battery connexion
+
+G-H                       Electrical connector
+
+                          Fuel Std pump max suction lift: m [in] 0,5 [19,68"]
+
+                          Fuel Eletric pump max suction lift: m [in] 1,8 [70,9"]
+
+NOTE 1: Dimensions are shown in mm & [in.].                                                                                     AUTHORIZED DEALER
+
+NOTE 2: This drawing is for reference only. Please do not
+use as installation planning. Refer to your nearest NANNI
+local distributor for more detailed information.
+
+Technical data according to ISO 8528-1. This document is not contractual. Nanni reserves                               NANNI INDUSTRIES S.A.S.   NANNI SRL
+the right to modify any of the characteristics stated in this document without notice, in a                            11, Avenue Abbé Mariotte  Via degli Olmetti, 44/A
+constant effort to improve the quality of its products. Images and illustrations may shown                             33260 La Teste - France   00060 Formello - Roma - Italia
+non standard equipements. All combination of equipment & accessory are not available.                                  Tel +33 (0)5 56 22 30 60  Tel +39 06 30 88 42 51
+                                                                                                                       www.nannienergy.com       www.nannienergy.com
+                                                                                                     DGBXXC01198
+
+                                                                                                                  4/4
+

@@ -1,0 +1,114 @@
+propulsion EnGinE
+
+N2.14
+
+spEcifications
+
+Power at crankshaft                 10.3 kW [14 hp]      Engine base                                                     Kubota
+Displacement                          0.479 l [29 in3]   Fuel system
+Configuration                                            Air intake                         Mechanical Indirect injection
+Operation type                   2 cylinders in line     Cooling
+Bore & Stroke                      4 strokes Diesel      Max mounting angle                                              Natural
+Compression ratio                                        Alternator
+Rated speed          67 x 68 mm [2.64 x 2.68 in]         Rating                    Closed cooling with heat exchanger
+Idling speed                                   23.5 : 1                                                       15° Front down
+Peak torque                                              Emission compliance                                      15° Front up
+                                            3600 rpm                                                                     12 Volt
+Peak torque speed                           1050 rpm     Dry weight                                                     70 Amp
+                                                             with TMC40                                                       M5
+                                             29.7 Nm         with Sail Drive SP60
+                                                                                                           EPA marine Tier 3
+                                            2600 rpm                                                        RCD 2013/53/EU
+
+                                                                                                                           BSO2
+
+                                                                                                               92 kg [202 lbs]
+                                                                                                             128 kg [282 lbs]
+N2.14
+
+10.3 kW [14 hp] at 3600 rpm
+
+TECHNICAL DESCRIPTION                                                                     PERFORMANCE CURVES
+
+ ENGINE BLOCK                                OpTIONAL EQUIpMENTS & ACCESSORIES            pOWER AT CRANKSHAFT
+  2 Cylinders in line                        Keel cooling adaptation
+  Gear-driven valve train                    Complete marine propulsion systems         [hp]
+  Water cooled exhaust manifold              Throttle and shift controls
+ FUEL SYSTEM                                  Additional instrumentation, Flying bridge  14
+  Mechanical governor
+  Cam driven in-line injection pump            extension harness                         12
+  Fuel feed pump with hand primer            Polyester frame (Sail Drive version)
+  Fuel filter                                Engine mounting adaptation                 10
+ LUBRICATION SYSTEM                           Two pole electrical system
+  Replaceable full-flow oil filter           Water boiler systems                                8
+  Oil dipstick                               Stuffing box connections
+  Oil cooler                                 Complete fuel systems                               6
+ COOLING SYSTEM                               Complete exhaust systems
+  Closed cooling with heat exchanger                                                              4
+  Gear driven self-priming raw water pump  RATINGS
+  Coolant circulating pump                                                                        2
+  Water cooled exhaust elbow                 Up to 1000 annual operating hours
+ ELECTRICAL SYSTEM & INSTRUMENTATION          Load factor up to 35%                      0           1600 2000 2400   2800                     3200  3600
+  12 V Electrical system                     Full power for no more than 30 minutes     1200                                                  3200    [rpm]
+  12 V / 70 A alternator
+  Electric starter motor                       out of each 8 hours of operation. The                 Power at crankshaft [hp]                        3600
+  Electric stop function                       remaining operation time must be at or                Power at calculated propeller load exp 3          [rpm]
+  Instrumentation panel, including             below cruising speed.
+  Start/Stop, tachometer & alarms                                                        TORQUE AT CRANKSHAFT                                        3600
+  Extension cable harness with plug-and-   TRANSMISSIONS                                                                                               [rpm]
+                                                                                          [Nm]
+    play                                     SHAFT LINE
+ AIR INTAKE                                   TMC40                                      29
+  Mounted air cleaner                       SAIL DRIvE
+ OTHER FEATURES                               Sail Drive SP60                            27
+  Flexible engine mounting                   Contact your Nanni representative for
+  Braket for control cables                                                              25
+                                                more details and availability about
+                                                transmissions types and models range      23
+
+                                                                                          21
+
+                                                                                          19          1600 2000 2400   2800
+                                                                                           1200
+
+                                                                                          FUEL CONSUMpTION
+
+                                                                                           [l/h]
+
+                                                                                          2,5
+
+                                                                                                   2
+
+                                                                                          1,5
+
+                                                                                                   1
+
+                                                                                          0,5
+
+                                                                                          0           1600  2000 2400  2800                     3200
+                                                                                          1200
+
+DIMENSIONS WITH TMC40
+
+                          592.5 [23.7"]                                                               466.3 [18.65"]
+
+Ă Ă50                                       241.7 [9.67"]
+ 45 [ [2"]
+
+   1.8"]
+
+67.5 [2.7"]
+                                                                    504 [20.16"]
+
+                                                                                  198.5 [7.94"]
+                                                                                       48 [1.92"]
+
+NANNI INDUSTRIES S.A.S.                     NANNI SRL                                                       Technical data according to ISO 8665. This document is not
+                                                                                                            contractual. Nanni reserves the right to modify any of the
+11, Avenue Abbé Mariotte                    Via degli Olmetti, 44/A                                         characteristics stated in this document without notice, in a
+33260 La Teste - France                     00060 Formello - Roma - Italia                                  constant effort to improve the quality of its products. Images
+Tel +33 (0)5 56 22 30 60                    Tel +39 06 30 88 42 51                                          and illustrations may shown non standard equipements. All
+                                                                                                            combination of equipment & accessory are not available.
+www.nannienergy.com                         www.nannienergy.com
+                                                                                                                                                         DGBXXC01002B
+

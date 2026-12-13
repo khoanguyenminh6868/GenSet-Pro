@@ -1,0 +1,115 @@
+                                         Technical data sheet                                                              17.09.2025
+                                                                                                                           (Version 1)
+                                                   Marine diesel engine
+Performance data ¹                             D3872LE433 (V12X-2200)
+
+Rated power                              1618 kW
+Rated power                              2200 PS
+Speed                                    2300 rpm
+Bore/Stroke                           138/165 mm
+Displacement                             29,62 liter
+Rated torque                             6718 Nm
+Maximum torque                           7356 Nm
+at speed                           1200-2100 rpm
+Compression ratio [ε]
+Mean effective pressure                    17,0 :1
+Mean piston speed                        28,50 bar
+                                         12,65 m/s
+
+Consumption data ²                 213 g/kWh                                   The engine illustrated may not entirely be
+                                   412 l/h                                     identical to production standard engine
+Specific fuel consumption ¹        195 g/kWh
+Absolute fuel consumption ¹
+Lowest fuel consumption ³
+
+Engine description
+
+Application                  Main propulsion diesel for ships with fixed pitch propeller
+
+Operation profile Up to 1000 hours per year at a maximum of 20 % of time at full load | average load < 50 %
+
+Construction                 Four-stroke marine diesel engine, direct injection, SAE 1 flywheel housing
+
+Cylinders                    12 cylinders in V-arrangement, single cylinder heads with wet replaceable cylinder liners
+
+Air system                   Two-stage turbocharger with charge air intercooler and wastegate
+
+Cooling system Seawater cooled charge air cooler and plate heat exchanger by rubber impeller pump
+
+Oil system                   Force-feed lubrication by gear pump, lubricating oil cooler in cooling water circuit of the engine
+
+Fuel system                  Common Rail injection system with MD1 control, fuel to DIN EN 590
+
+Auxiliary PTO PTO for hydraulic pump 16 cm³ (180Nm)
+
+Alternator                   Three-phase generator with rectifier and transistorized governor, 28V, 120A
+
+Starting system Solenoid-operated electric starter, 24V, 7.0kW
+
+Service                      Oil change interval 400 operating hours
+
+Classification -----
+
+Exhaust status IMO Tier II, RCD 2013/53/EC, EPA Tier 3 recreational
+
+¹ Values at rated power            D3872LE433 (V12X-2200)
+
+² Diesel fuel according to DIN EN 590 (tolerance +5% - ISO 3046)
+
+³ Values on propeller curve
+
+MAN Marine Sales Engineering                                      page 1 of 2                                              Printed by : b4002
+service-marine-engineering@man.eu                                                                                          Date : 17.09.2025
+                                         D3872LE433 (V12X-2200)
+
+A - overall width............  1157 mm
+B - overall length...........  2319 mm
+C - overall height...........  1294 mm
+D - above crank shaft....
+E - length to flywheel.....      845 mm
+Engine weight (dry).......     1791 mm
+                               2700 kg
+
+Combustion parameters ¹                      45 °C                Heat balance ¹              1080 kW
+                                         30/60 mbar                                           1020 kW
+Intake air temperature (max.)            6030 m³/h                Exhaust gas heat
+Intake air vacuum (min/max)                                       Cooling water heat           360 kW
+Intake air volume flow                                            Intercooler heat               42 kW
+                                                                  Radiation heat
+
+Exhaust gas temperature                     510 °C                Noise emission (sound power) ¹
+Exhaust gas volume flow                  16400 m³/h
+Exhaust gas mass flow                                             Engine surface noise (Lwa)  128,0 dB(A)
+Exhaust back pressure (min/max)           7170 kg/h               Free exhaust noise (Lwa)    131,0 dB(A)
+                                          20/80 mbar
+
+                                         Specific fuel consumption²
+
+[g/kWh]  250
+         240
+         230
+         220
+         210
+         200
+         190
+         180
+
+           600 700 800 900 000 100 200 300 400 500 600 700 800 900 000 100 200 300
+                                    11111 111112222
+                                                               Speed [rpm]
+
+                                         full load curve          propeller curve
+
+< The rated power is based on reference conditions according to ISO 3046-1 (2002) >
+< Intake air temperature, max. 45°C | sea water temperature, max. 32°C >
+< Barometric pressure 1000 mbar | air humidity 60% >
+< Exponent for propeller curve 2,5 >
+< Engine specifications are subjected to change without prior notice >
+
+¹ Values at rated power                                           page 2 of 2                 Printed by : b4002
+² Diesel fuel according to DIN EN 590 (tolerance +5% - ISO 3046)                              Date : 17.09.2025
+³ Values on propeller curve
+
+MAN Marine Sales Engineering
+service-marine-engineering@man.eu
+

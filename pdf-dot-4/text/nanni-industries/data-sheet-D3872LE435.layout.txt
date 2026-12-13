@@ -1,0 +1,121 @@
+                                        Technical data sheet                                                                  17.09.2025
+                                                                                                                              (Version 1)
+                                                  Marine diesel engine
+Performance data                                       D3872LE435
+
+Rated power                              1213 kW
+Rated power                              1650 PS
+Speed                                    2100 rpm
+Bore/Stroke                           138/165 mm
+Displacement                             29,62 liter
+Rated torque                             5516 Nm
+Maximum torque                           6035 Nm
+at speed                           1100-1900 rpm
+Compression ratio [ε]
+Mean effective pressure                    17,0 :1
+Mean piston speed                        23,40 bar
+                                         11,55 m/s
+
+Consumption data ²                 206 g/kWh               The engine illustrated may not entirely be
+                                   297 l/h                 identical to production standard engine
+Specific fuel consumption ¹        197 g/kWh
+Absolute fuel consumption ¹
+Lowest fuel consumption ³           14 l/h
+Absolute urea consumption ¹
+
+Engine description
+
+Application   Main propulsion diesel for ships with fixed pitch propeller or variable pitch propeller
+
+Operation profile Up to 3000 hours per year at a maximum of 50 % of time at full load | average load < 70 %
+
+Construction  Four-stroke diesel with exhaust after-treatment system (SCR), SAE 1 flywheel housing
+
+Cylinders     12 cylinders in V-arrangement, single cylinder heads with wet replaceable cylinder liners
+
+Air system    Two-stage turbocharger with charge air intercooler and wastegate
+
+Cooling system Seawater cooled charge air cooler and plate heat exchanger by rubber impeller pump
+
+Oil system    Force-feed lubrication by gear pump, lubricating oil cooler in cooling water circuit of the engine
+
+Fuel system   Common Rail injection system with MD1 control, fuel to DIN EN 590
+
+Auxiliary PTO PTO for hydraulic pump 16 cm³ (180Nm)
+
+Alternator    Three-phase generator with rectifier and transistorized governor, 28V, 120A
+
+Starting system Solenoid-operated electric starter, 24V, 7.0kW
+
+Service       Oil change interval 500 operating hours
+
+Classification Engine according to classification requirements available => see MAN Marine Configurator
+
+Exhaust status IMO Tier III, EPA Tier 4 commercial
+
+¹ Values at rated power
+² Diesel fuel according to DIN EN 590 (tolerance +5% - ISO 3046), urea solution 32,5% according to ISO 22241 (tolerance +3%)
+³ Values on propeller curve
+
+MAN Marine Sales Engineering                  page 1 of 2                                                                     Printed by : b4002
+service-marine-engineering@man.eu                                                                                             Date : 17.09.2025
+                                                       D3872LE435
+
+A - overall width....................................  1157 mm
+B - overall length..................................   2129 mm
+C - overall height..................................   1294 mm
+D - above crank shaft..........................
+E - length to flywheel............................       845 mm
+Engine weight, dry...............................      1601 mm
+(depending on the scope of supply)                     2700 kg
+
+Combustion parameters ¹                                     45 °C   Heat balance ¹                                            740 kW
+                                                        30/60 mbar                                                            670 kW
+Intake air temperature (max)                            4630 m³/h   Exhaust gas heat                                          300 kW
+Intake air vacuum (min/max)                                         Cooling water heat
+Intake air volume flow                                    451 °C    Intercooler heat                                           40 kW
+Exhaust gas temperature                                11700 m³/h   Radiation heat
+Exhaust gas volume flow
+Exhaust gas mass flow                                   5540 kg/h   Noise emission (sound power) ¹
+Exhaust back pressure (min/max)                         20/80 mbar
+downstream of SCR catalyst                                          Engine surface noise (Lwa) 128,0 dB(A)
+                                                                    Free exhaust noise (Lwa) 104,0 dB(A)
+
+                                                       Specific consumption²
+
+250                                                                                                                           35
+
+240                                                                                                                           30
+
+230                                                                                                                           25
+Fuel [g/kWh]
+220                                                                                                                        Urea [g/kWh]20
+
+210                                                                                                                           15
+
+200                                                                                                                           10
+
+190                                                                                                                           5
+
+180                                                                                                                           0
+
+600 700 800 900 000 100 200 300 400 500 600 700 800 900 000 100
+                          1 1 1 11 1 1 1 1 1 2 2
+                                           Engine speed [rpm]
+
+fuel (full load)                   fuel (propeller curve)           urea (full load)  urea (propeller curve)
+
+< The rated power is based on reference conditions according to ISO 3046-1 (2002) >
+< Intake air temperature, max. 45°C | sea water temperature, max. 32°C >
+< Barometric pressure 1000 mbar | air humidity 60% >
+< Exponent for propeller curve 3 >
+
+< Engine specifications are subjected to change without prior notice >
+
+¹ Values at rated power
+² Diesel fuel according to DIN EN 590 (tolerance +5% - ISO 3046), urea solution 32,5% according to ISO 22241 (tolerance +3%)
+³ Values on propeller curve
+
+MAN Marine Sales Engineering                                        page 2 of 2                                                   Printed by : b4002
+service-marine-engineering@man.eu                                                                                                 Date : 17.09.2025
+

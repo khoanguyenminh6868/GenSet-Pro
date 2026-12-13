@@ -1,0 +1,224 @@
+MARINE GENERATOR                                                      177WT50 - 262WT50 - 355WT50 - 50 Hz
+                                                                      205WT60 - 310WT60 - 422WT60 - 60 Hz
+
+                                                                                               3 Phase Diesel - Tier II
+
+Q12000 Series                                                         General Characteristics
+                                                                       Designed, Assembled and Tested by NANNI
+                                                                       Standard arrangement with 2-bearing motor and
+
+                                                                         alternator, connected by a clutch housing and resiliently
+                                                                         supported on the support frame
+                                                                       Common Rail Electronic Injection
+                                                                       Integrated lubrication system with extraction pump
+                                                                       Motor-integrated raw water cooling with pump, heat
+                                                                         exchanger and expansion tank
+                                                                       Control box with 3-meter cable for flexible installation in
+                                                                         engine compartment
+
+GENSET WEIGHT & DIMENSIONS         2400 [5291,09]                     Engine features
+                                   3004 [118,26"]                      MAN Engine Base - EPA Tier II - 50/60 Hz
+Weight, kg [lbs]                                                       Cast-iron motor block
+Length, mm [in.]                     984 [38,74"]                      Diesel engine 4 strokes, 6 cylinders, 12420 cm3
+Width, mm [in.]                     1549 [68,98"]
+Height, mm [in.]                                                         [757,92 in3]
+                                                                       Gear driven valve train
+GENERATOR RATINGS                                                      Common-rail fuel injection with high pressure pump.
+                                                                       Automatic preheating system
+Genset   Volts             Phases  Amps per  kWe/kVA                   Lifting eyelets
+                                     Phase      PRP
+177WT50                                                               Generator features
+                                   317,54    176/220                   Leroy Somer alternator
+262WT50 380-415            3       474,51    263/330                   Protection class: IP23
+                                   640,50    355/443                   Insulation class: H
+355WT50                            321,62    205/256                   Voltage regulation
+                                   486,35    310/387                   Interference suppression
+205WT60                            662,07    422/527
+                                                                      Standard equipement
+310WT60 440-480-690 3                                                  Bipolar 24 Volts Electric system
+                                                                       Wet Exhaust
+422WT60                                                                Heat Exchanger
+                                                                       Raw water Pump with neoprene rotor
+Cos Phi = 0,8                                                          Safeguards on the main parameters
+PRP = Prime Running Power                                              Pressetting for paralleling system
+
+POWER CLASS According to ISO 8528-1                                   Optional Equipement
+                                                                       Pneumatic Air start
+Prime Running Power - Unrestricted running time. Time at full          Vessel-side cooling (HT and LT systems)
+load ≤ 5500hrs/year. Load variation ≤ 75 % of rated power. 10 %        Exhaust compensator and silencer
+overload is allowed for 1hr every 12hrs.                               Alternator heating
+                                                                       Winding temperature sensors
+                                                                       Alternator repair kit (Diodes, AVR, Varistor)
+                                                                       Set of alternator bearings
+                                                                       Set of 2 filters (Air, Fuel, & Engine Oil)
+                                                                       Warranty extension
+                                                                       System Commissioning
+                                                                       Support & After Sales by NANNI
+                                                                       Sound shield cabin
+
+                                                                 1/4
+                                                                                 Q12000 Series
+
+MARINE GENERATOR
+
+PERFORMANCE DATA ENGINE 50 Hz                          ENGINE ELECTRICAL SYSTEM
+                                                       Battery recommended:
+Genset model                 177WT50 262WT50  355WT50  Electrical Starter Motor:           2X 12 V/145 Ah / 800CCA
+                                                 375   Engine Alternator:                            24 V/5,5 kW
+Rated Power 100% (kW)        190    280
+                                                 413                                      Three phase 28 V/110 A
+Max Power 110% (kW)          209    308          1500
+                                                 126
+Speed (rpm)                  1500   1500         166
+                                                12,42
+Bore (mm)                    126    126          2387  ALTERNATOR GENERAL CHARACTERISTICS
+                                                 18:1
+Stroke (mm)                  166    166         24,16  Brand:                                                Leroy Somer
+                                                  8,3
+Displacement (liters)        12,42  12,42              Model type:                                           LSAM
+                                                  94
+Rated torque (Nm)            1210   1782
+
+Compression ratio            18:1   18:1               Insulation Class:                                     H
+
+Mean effect pressure (bar)   12,24  18,04              Frequency:                                            50-60 Hz
+
+Mean piston speed (m/s)      8,3    8,3                Standard protection:                                  IP23
+
+Lube cons max (g/h)          48     70                 Voltage regulation:                                   +/- 0,5 %
+
+PERFORMANCE DATA ENGINE 60 Hz                          FUEL CONSUMPTION vs. LOAD [l/h] 50 Hz
+
+Genset model                 205WT60 310WT60 422WT60   50 Hz           177WT50   262WT50                     355WT50
+Rated Power 100% (kW)                                                                                           49,4
+                             220    330       455      25%                  n/a   52,52                        44,60
+                                                                                                               44,70
+Max Power 110% (kW)          242    363       490      50%                49,62   46,94                        44,70
+                                                                                                               44,70
+Speed (rpm)                  1800   1800      1800     75%                47,83   45,82
+Bore (mm)                     126    126       126
+Stroke (mm)                   166    166       166     100%               46,94   45,15
+Displacement (liters)        12,42  12,42     12,42
+Rated torque (Nm)            1167   1751      2361     110%               46,94   45,15
+Compression ratio            18:1   18:1      18:1
+Mean effect pressure (bar)   11,81  17,71     23,89    FUEL CONSUMPTION vs. LOAD [Grams/h] 50 Hz*
+Mean piston speed (m/s)      9,96   9,96      9,96
+Lube cons max (g/h)            55     83       111
+
+COMBUSTION PARAMETERS ENGINE 50 Hz
+
+Genset model                 177WT50 262WT50  355WT50
+                                                  45
+Intake air temp (°C)         45     45
+                                                30/60
+Intake air vacuum (mbar)     30/60 30/60         1350
+                                                 176
+Intake volume flow (m3/h)    710    990
+                                                  43
+Air temp before cooler (°C)  115    160          548          177WT50            262WT50                     355WT50
+                                                 3800
+Air temp after cooler (°C)   37     40           1580
+                                                20/80
+Exhaust gas temp (°C)        548    562
+Exhaust gas vol flow (m3/h)  2010   2830
+
+Exhaust gas mas flow (kg/h) 845     1160               FUEL CONSUMPTION vs. LOAD [Grams/h] 60 Hz*
+
+Exhaust bck pressure (mbar) 20/80 20/80
+
+COMBUSTION PARAMETERS ENGINE 60 Hz
+
+Genset model                 205WT60 310WT60  422WT60
+                                                  45
+Intake air temp (°C)         45     45
+                                                30/60
+Intake air vacuum (mbar)     30/60 30/60         1620
+                                                 184
+Intake volume flow (m3/h)    960    1390
+                                                  43
+Air temp before cooler (°C)  153    196          540
+                                                 4510
+Air temp after cooler (°C)   38     41           1910
+                                                20/80
+Exhaust gas temp (°C)        486    475                     205WT50              310WT50                     422WT50
+Exhaust gas vol flow (m3/h)  2510   3520
+
+Exhaust gas mas flow (kg/h) 1130    1630
+
+Exhaust bck pressure (mbar) 20/80 20/80                        *Regarding Diesel fuel density of 850 kg/m3.
+                                                       2/4
+                                                                   Q12000 Series
+
+MARINE GENERATOR
+
+ADVANCED DIGITAL CONTROL PANEL                                     ACCESSORIES
+
+ Marine certified hardware                                        Siphon break
+ Resilience to marine environment                                  Siphon break is mandatory on Gensets installed below the
+ Genset controller for stand-by and prime-power
+ All-in-one intuitive & powerful PC tool for configuration/          vessel waterline. This device prevents direct siphoning of
+                                                                      seawater into the engine via exhaust line.
+   monitoring/control, locally or remotely                          To this, provision is made at the bottom of the genset to fit
+ Easy to install, configure and use                                  inlet and outlet hoses lines.
+
+KEY FUNCTIONS AND PROTECTIONS                                      Output power protection
+                                                                    A heavy duty circuit breaker [C.E & U.L approved], protects
+ Stand-by and prime-power application in one unit
+ TFT 5” LCD Panel (800 x 400 px)                                     the generator against extreme and adverse external
+ Possibility of screens customization (Screen Editor)                overloads.
+ Inbuild RS485
+ Ethernet Port 10/100 Mbit RJ45                                   Fuel prefilter
+ Plug and Play Operation                                           Fuel pre-filter and/or fuel-water separators are highly
+ 5 Configurable user buttons under the screen
+ Trends monitoring screen (up to 4 channels)                         recommended in view to avoid consequences of depleted
+ Communication with Controler via Ethernet                           or not complying fuel.
+ User setpoints and protections                                    Depending of requirements and needs, do not hesitate to
+ Multilanguage                                                       consult the Nanni Catalog of Accessories to find the best
+ One analog input, one binary output                                 suited prefilter or water-fuel separator.
+ Compatible with InteliGen 1000 Marine and InteliMains
+                                                                   Raw water system
+   1010 Marine controllers                                          A sturdy sea water filter prevents debris from entering
+
+POWER SUPPLY & OPERATING CONDITIONS                                   the cooling system and to cause damage to your Genset
+                                                                      cooling system.
+ Power supply range: 8-36 V D.C                                    Do not hesitate to consult the Nanni Catalog of Accessories
+ Power consumption: 6 W                                              to find the best suited raw water system to ensure long life
+ Front Panel protection: IP 65                                       trouble free to your equipment.
+ Vibration:5-25 Hz, +/- 1,6 mm. 25-100 Hz a = 4g
+ Operating temperature: -20 to + 70°C
+ Operative humidity: 95 % non-condensing [EN 60068-2-30]
+ Dash board foot-print: 187 x 132 mm.
+
+                                                              3/4
+                                                                                                                                                    Q12000 Series
+
+MARINE GENERATOR
+STANDALONE DIMENSIONS
+
+Q12000                                  3004
+L, mm                                   1549
+H, mm
+W, mm                                    984
+Dry Weight, kg                          2400
+
+  GENSET CONNECTIONS                          75 [2,95’’]
+                                              12 [0.47’’]
+Raw water inlet line Int diam mm [in]:        100 [3,93’’]
+Min Fuel line Int diam mm [in]:
+Exhaust connexion mm [in]:
+
+NOTE 1: Dimensions are shown in mm & [in.].                                                                               AUTHORIZED DEALER
+
+NOTE 2: This drawing is for reference only. Please do not
+use as installation planning. Refer to your nearest NANNI
+local distributor for more detailed information.
+
+Technical data according to ISO 8528-1. This document is not contractual. Nanni reserves                                  NANNI INDUSTRIES S.A.S.   NANNI SRL
+the right to modify any of the characteristics stated in this document without notice, in a                               11, Avenue Abbé Mariotte  Via degli Olmetti, 44
+constant effort to improve the quality of its products. Images and illustrations may shown                                33260 La Teste - France   00060 Formello - Roma - Italia
+non standard equipements. All combination of equipment & accessory are not available.                                     Tel +33 (0)5 56 22 30 60  Tel +39 06 30 88 42 51
+                                                                                                                          www.nannienergy.com       www.nannienergy.com
+                                                                                                        DGBXXC01400
+
+                                                                                                                     4/4
+

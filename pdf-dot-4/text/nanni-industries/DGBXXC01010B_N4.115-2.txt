@@ -1,0 +1,88 @@
+ProPulsion EnGinE
+N4.115
+sPEcifications
+| Power at crankshaft | 84.6 kW [115 hp]
+| Engine base | Kubota
+| Displacement | 3.769 l [230 in3]
+| Fuel system | Mechanical Direct injection
+| Configuration | 4 cylinders in line
+| Air intake | Turbocharged with intercooler
+| Operation type | 4 strokes Diesel
+| Cooling | Closed
+| cooling | with
+heat exchanger
+| Bore & Stroke | 100
+| x | 120 | mm [3.94 x 4.72 in]
+| Max mounting | angle | 7° Front down
+7° Front up
+| Compression ratio | 19.1 : 1
+| Alternator | 12 Volt
+120 Amp
+| Rated speed | 2600 rpm
+| Rating | M4
+| Idling speed | 825 rpm | RCD 2013/53/EU
+| Emission compliance | EPA marine Tier 3
+| Peak torque | 387 Nm | BSO 2
+| Peak torque speed | 1600 rpm
+| Dry weight | 378 kg [833 lbs]
+with TM345A
+N4.115
+84.6 kW [115 hp] at 2600 rpm
+| TECHNICAL DESCRIPTION | PERFORMANCE CURVES
+| ENGINE BlocK | opTIoNAl EQUIpMENTS & AccESSoRIES
+poWER AT cRANKSHAFT
+|  4 Cylinders in line |  Keel cooling adaptation
+[hp]
+|  4 Valves per cylinder |  Complete marine propulsion systems | 100
+|  Gear driven valve train |  Throttle and shift controls | 80
+|  Watercooled exhaust manifold |  Additional instrumentation, Flying bridge
+| FUEl SYSTEM | extension harness | 60
+|  Mechanical governor |  Alternator 24 V - 55 A | 40
+|  Cam driven in-line injection pump |  24 V Electrical system | 20
+|  Fuel feed pump |  Engine mounting adaptation | 0
+|  Fuel filter with hand primer |  Two pole electrical system | 1200 | 1400 | 1600 | 1800 | 2000 | 2200 | 2400 | 2600
+| lUBRIcATIoN SYSTEM |  Complete exhaust systems
+| Power at crankshaft [hp] | [rpm]
+|  Replaceable full-flow oil filter |  Trolling valve
+| Power at calculated propeller load | exp 3
+|  Oil dipstick | ToRQUE
+AT cRANKSHAFT
+|  Oil drain pump | RATINGS
+[Nm]
+| coolING SYSTEM |  | Up to 3000 annual operating hours | 380
+|  Closed cooling with heat exchanger |  | Load factor up to 40% | 365
+|  Gear driven self-priming raw water pump |  | Full power for no more than 1 hour | 350
+|  Coolant circulating pump | out of each 12 hours of operation. The | 335
+|  Water cooled exhaust elbow | remaining time must be at, or below | 320
+| ElEcTRIcAl SYSTEM & INSTRUMENTATIoN | cruising speed | 305
+|  12 V Electrical system | 290
+|  12 V / 120 A alternator | TRANSMISSIONS | 275
+| 1200 | 1400 | 1600 | 1800 | 2000 | 2200 | 2400 | 2600
+|  Electric starter motor | SHAFT lINE
+[rpm]
+|  Electric stop function |  TM345 - TM345A
+FUEl coNSUMpTIoN
+|  Instrumentation panel, including Start/ |  TTM40A
+[l/h]
+| Stop, tachometer, coolant temperature & |  TTMC5A | 24
+| oil pressure indicators, alarms |  ZF25 - ZF25A26 | 20
+|  Extension cable harness with plug-and- |  ZF45A | 16
+| play |  Contact your local Nanni dealer for more | 12
+| AIR INTAKE | details and availability for transmission | 8
+|  Tubocharged with intercooler | model and type. | 4
+ Mounted air cleaner
+| oTHER FEATURES | 0
+|  Flexible engine mounting | 1200 | 1400 | 1600 | 1800 | 2000 | 2200 | 2400 | 2600
+[rpm]
+ Bracket for control cables
+DIMENSIONS WITH TM345A
+| NANNI INdUSTRIES S.A.S. | NANNI SRl | Technical data according to ISO 8665. This document is not
+| 11, Avenue Abbé Mariotte | Via degli Olmetti, 44/A
+contractual. Nanni reserves the right to modify any of the
+characteristics stated in this document without notice, in a
+| 33260 La Teste - France | 00060 Formello - Roma - Italia
+constant effort to improve the quality of its products. Images
+and illustrations may shown non standard equipements. All
+| Tel +33 (0)5 56 22 30 60 | Tel +39 06 30 88 42 51
+combination of equipment & accessory are not available.
+| www.nannienergy.com | www.nannienergy.com | DGBXXC01010B

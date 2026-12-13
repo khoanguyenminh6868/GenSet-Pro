@@ -1,0 +1,101 @@
+propulsion EnGinE
+
+N16.900 CR3
+
+spEcifications
+
+Power at crankshaft                662 kW [900 hp]       Engine base                                                Scania
+Displacement                      16.4 l [1000.8 in3]    Fuel system
+Configuration                                            Air intake            Extra High Pressure Injection (XPI)
+Operation type                      8 cylinders in V     Cooling
+Bore & Stroke                        4 stroke Diesel     Max mounting angle                         Twin turbocharged
+Compression ratio    130 x 154 mm [5.1 x 6.1 in]         Alternator               with air-to-seawater aftercooler
+Rated speed                                              Rating
+Idling speed                                   15.7 : 1  Emission compliance  Closed cooling with heat exchanger
+Peak torque                                 2300 rpm     Dry weight                                      and aftercooler
+Peak storque speed
+                                              600 rpm                                                        12° Front up
+                                             3299 Nm                                                     12° Front down
+                                            1600 rpm
+                                                                                                                    24 Volt
+                                                                                                                  100 Amp
+
+                                                                                                                       M1.S
+
+                                                                                                                IMO Tier II
+                                                                                                       NRMM 97/68/EC
+
+                                                                                                  1660 kg [3659.7 lbs]
+N16.900 CR3
+
+662 kW [900 hp] at 2300 rpm
+
+TECHNICAL DESCRIPTION                                                                       PERFORMANCE CURVES
+
+ ENGINE BLOCK                                  OPTIONAL SYSTEMS & ACCESSORIES               POWER AT CRANKSHAFT
+  Extra high pressure fuel injection system,   Predisposition for SAE B hydraulic pump
+                                                Axial front PTO                            [hp]      1200  1400  1600 1800   2000              2200 2400
+    XPI                                         Exhaust connections                        900                                                           [rpm]
+  Twin Turbochargers                           Cabin heater                               800
+  Protection covers                            Rigid mount                                700                                                 2200 2400
+ FUEL SYSTEM                                    Oil draining pump                          600                                                           [rpm]
+  Scania Engine Management System, EMS         Oil level sensor                           500
+  Fuel pre-filter with water separator         Bilge pump                                 400                                                 2200 2400
+  Fuel filter                                                                              300                                                           [rpm]
+ LUBRICATION SYSTEM                            RATINGS                                      200
+  Oil filter, full flow                                                                    100
+  Centrifugal oil cleaner                     M1.S
+  Oil cooler, integrated in block              Unlimited                                     0
+  Oil draining with plug                       Load factor up to 80%                         1000
+  Shallow oil sump                             Full power for no more than 1 hour out of
+  Oil dipstick                                                                                       Power at crankshaft [hp]
+ COOLING SYSTEM                                   each 3 hours of operation.                          Power at calculated propeller load exp 3
+  Sea water pump
+ ELECTRICAL SYSTEM & INSTRUMENTATION           TRANSMISSIONS                                TORQUE AT CRANKSHAFT
+  Starter, 2-pole 7.0 kW
+  Alternator, 2-pole 24V / 100A                Contact your Nanni representative for      [Nm]
+OTHER FEATURES                                    more details and availability about
+  Flywheel SAE 14’’                              transmissions types and models range.     3200
+  Silumin flywheel housing, SAE 1 flange
+  Front-and-rear mounted engine brackets                                                   3000
+  Closed crankcase ventilation
+  Air cleaners                                                                             2800
+  Flexible engine mounts
+  Damper                                                                                   2600
+
+                                                                                            2400
+
+                                                                                            2200
+
+                                                                                            1800
+
+                                                                                            1600      1200  1400  1600 1800   2000
+                                                                                                1000
+
+                                                                                            FUEL CONSUMPTION
+
+                                                                                            [l/h]     1200  1400  1600  1800  2000
+                                                                                            160
+                                                                                            140
+                                                                                            120
+                                                                                            100
+
+                                                                                             80
+                                                                                             60
+                                                                                             40
+                                                                                             20
+
+                                                                                               0
+                                                                                               1000
+
+DIMENSIONS
+
+NANNI INdUSTRIES S.A.S.                        NANNI SRL                                                    Technical data according to ISO 8665. This document is not
+                                                                                                            contractual. Nanni reserves the right to modify any of the
+11, Avenue Abbé Mariotte                       Via degli Olmetti, 44/A                                      characteristics stated in this document without notice, in a
+33260 La Teste - France                        00060 Formello - Roma - Italia                               constant effort to improve the quality of its products. Images
+Tel +33 (0)5 56 22 30 60                       Tel +39 06 30 88 42 51                                       and illustrations may shown non standard equipements. All
+                                                                                                            combination of equipment & accessory are not available.
+www.nannienergy.com                            www.nannienergy.com
+                                                                                                                                                         DGBXXC01062B
+

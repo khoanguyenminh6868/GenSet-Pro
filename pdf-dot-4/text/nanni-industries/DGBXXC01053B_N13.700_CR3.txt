@@ -1,0 +1,86 @@
+propulsion EnGinE
+N13.700 CR3
+spEcifications
+| Power at crankshaft | 515 kW [700 hp]
+| Engine base | Scania
+| Displacement | 12.7 l [775 in3]
+| Fuel system | Extra High Pressure Injection (XPI)
+| Configuration | 6 cylinders in line
+| Air intake | Turbocharged with after cooler
+| Operation type | 4 stroke Diesel
+| Cooling | Closed
+cooling with heat exchanger
+and charge air cooler
+| Bore & Stroke | 130
+| x | 160 | mm [5.1 x 6.3 in]
+| Max mounting | angle | 12° Front down
+12° Front up
+| Compression ratio | 17.3 : 1
+| Alternator | 24 Volt
+100 Amp
+| Rated speed | 2300 rpm
+| Rating | M6.S / M5.L
+| Idling speed | 600 rpm | US tier 3
+| Emission compliance | IMO Tier II
+EU Stage IIIA
+| Peak torque | 2972 Nm | RCD2
+| Peak torque speed | 1500 rpm
+| Dry weight | 1285 kg [2833 lbs]
+N13.700 CR3
+515 kW [700 hp] at 2300 rpm
+| TECHNICAL DESCRIPTION | PERFORMANCE CURVES
+| ENGINE BLOCK | OpTIONAL SYSTEMS & ACCESSORIES
+pOWER AT CRANKSHAFT
+|  Extra high pressure fuel injection system, |  Hydraulic pump
+[hp]
+| XPI |  Side-mounted PTO (SAE A) | 700
+|  Turbocharger |  Axial front-mounted PTO | 600
+|  Protection covers |  Exhaust connections | 500
+| FUEL SYSTEM |  Engine heater | 400
+|  Scania Engine Management System, EMS |  Stiff rubber suspension | 300
+|  Fuel pre-filter with water separator |  Oil draining with pump | 200
+|  Fuel filter |  Oil level sensor | 100
+| LUBRICATION SYSTEM |  Bilge pump | 0
+| 1100 | 1260 | 1520 | 1780 | 2040 | 2300
+|  Oil filter, full flow | Power at crankshaft [hp]
+[rpm]
+|  Centrifugal oil cleaner | RATINGS | Power at calculated propeller load exp 2.5
+|  Oil cooler, integrated in block | M6.S
+TORQUE AT CRANKSHAFT
+|  Oil filter |  | Up to 500 annual operating hours
+[Nm]
+|  Oil draining with plug |  | Load factor up to 50% | 3000
+|  Low oil sump |  | Full power for no more than 1 hour | 2800
+|  Oil dipstick | out of each 12 hours of operation. The | 2600
+| COOLING SYSTEM | remaining operation time must be at or | 2400
+|  Sea water pump | below cruising speed | 2200
+| ELECTRICAL SYSTEM & INSTRUMENTATION | M5.L | 2000
+|  Starter, 2-pole 7.0 kW |  | Up to 2000 annual operating hours | 1800
+|  Alternator, 2-pole 24V / 100A |  | Load factor up to 77% | 1600
+| 1100 | 1260 | 1520 | 1780 | 2040 | 2300
+| OTHER FEATURES |  | Full power for no more than 1 hour out of
+[rpm]
+|  Housing SAE1 | each 6 hours of operation. The remaining
+FUEL CONSUMpTION
+|  Flywheel SAE 14’’ | operation time must be at or below
+[l/h]
+|  Silumin flywheel housing, SAE 1 flange | cruising speed | 120
+|  Front-mounted engine brackets | 100
+|  Closed crankcase ventilation | TRANSMISSIONS | 80
+|  Air cleaner | 
+| Contact your Nanni representative for | 60
+|  Flexible engine mounting | more details and availability about | 40
+|  Damper pulley | transmissions types and models range. | 20
+0
+| 1100 | 1260 | 1520 | 1780 | 2040 | 2300
+[rpm]
+DIMENSIONS
+| NANNI INdUSTRIES S.A.S. | NANNI SRL | Technical data according to ISO 8665. This document is not
+| 11, Avenue Abbé Mariotte | Via degli Olmetti, 44/A
+contractual. Nanni reserves the right to modify any of the
+| 00060 Formello - Roma - Italia | characteristics stated in this document without notice, in a
+| 33260 La Teste - France | constant effort to improve the quality of its products. Images
+| Tel +33 (0)5 56 22 30 60 | Tel +39 06 30 88 42 51
+and illustrations may shown non standard equipements. All
+combination of equipment & accessory are not available.
+| www.nannienergy.com | www.nannienergy.com | DGBXXC01053B

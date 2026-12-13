@@ -1,0 +1,188 @@
+                             Technical data sheet                                                             17.01.2017
+                                                                                                              (Version 1)
+                                    Marine diesel engine
+                                   D2676LE423 (i6-800)
+
+Performance data ¹                   588 kW
+                                     800 PS
+Rated power                        2300 rpm
+Rated power                          126 mm
+Speed                                166 mm
+Bore                               12,42 liter
+Stroke                             2441 Nm
+Displacement                       2674 Nm
+Rated torque                 1400-2000 rpm
+Maximum torque                       16,5 :1
+at speed                           24,70 bar
+Compression ratio [ε]              12,73 m/s
+Mean effective pressure
+Mean piston speed
+
+Consumption data ¹           225 g/kWh                            The engine illustrated may not entirely be
+                             158 l/h                              identical to production standard engine
+Specific fuel consumption ²  213 g/kWh
+Absolute fuel consumption ²
+Lowest fuel consumption ³
+
+Engine description
+
+Operation profile up to 1000 hours per year at a maximum of 20 % of time at full load | average load < 50 %
+
+Construction  four-stroke marine diesel engine, direct injection, SAE 1 flywheel housing
+
+Cylinders     6 cylinders in line, single cylinder heads with wet replaceable cylinder liners
+
+Air system    single-stage turbocharger with charge air intercooler and wastegate
+
+Cooling system seawater cooled charge air cooler and plate heat exchanger by rubber impeller pump
+
+Oil system    force-feed lubrication by gear pump, lubricating oil cooler in cooling water circuit of the engine
+
+Fuel system   Common Rail injection system with high pressure pump and EDC control, fuel to DIN EN 590
+
+Auxiliary PTO PTO for hydraulic pump 16 cm²
+
+Alternator    three-phase generator with rectifier and transistorized governor, 28 V, 110 A
+
+Starting system solenoid operated electric starter, 24 V, 5.5 kW
+
+Service       oil change interval 400 operating hours, average TBO 5.000 operating hours
+
+Classification ----------
+
+Exhaust status IMO Tier II, RCD 2013/53/EC, EPA Tier 3 recreational, 97/68/EC
+
+¹ values at rated power
+² Tolerance +5% according to ISO 3046, diesel fuel to DIN EN 590
+³ values on propeller curve
+
+Marine Sales Engineering                        page 1 of 2                                                   Printed by :
+(Nussbeck)                                                                                                    Date : 26.01.2017
+                                         D2676LE423 (i6-800)
+
+A - overall width............    986 mm
+B - overall length...........  1795 mm
+C - overall height...........  1096 mm
+D - above crank shaft....
+E - length to flywheel....       674 mm
+Engine weight (dry).......     1527 mm
+                               1215 kg
+
+Combustion parameters ¹                      45 °C                Heat balance ¹              545 kW
+                                         30/60 mbar                                           300 kW
+Intake air temperature (max.)            2330 m³/h                Exhaust gas heat            120 kW
+Intake air vacuum (min/max)                                       Cooling water heat
+Intake air volume flow                                            Intercooler heat             28 kW
+                                                                  Radiation heat
+
+Exhaust gas temperature                   645 °C                  Noise emission ¹            115,0 dB(A)
+Exhaust gas volume flow                  7290 m³/h                                            129,2 dB(A)
+Exhaust gas mass flow                    2730 kg/h                Engine surface noise (Lwa)
+Exhaust back pressure (min/max)          20/80 mbar               Free exhaust noise (Lwa)
+
+                                         Specific fuel consumption²
+
+[g/kWh]  250
+         240
+         230
+         220
+         210
+         200
+         190
+         180
+
+           600 700 800 90 1 0 00 1 0 10 1 0 20 1 0 30 1 0 40 1 0 50 1 0 60 1 0 70 1 0 80 1 0 90 2 0 00 2 0 10 2 0 20 2 0 300
+                                                                 Speed [rpm]
+
+                                         full load curve          propeller curve
+
+< The rated power is based on reference conditions according to ISO 3046-1 (2002) >
+< Intake air temperature, max. 45°C | sea water temperature, max. 32°C >
+< Barometric pressure 1000 mbar | air humidity 60% >
+< Exponent for propeller curve 2,5 >
+< Engine specifications are subjected to change without prior notice >
+
+¹ values at rated power
+² Tolerance +5% according to ISO 3046, diesel fuel to DIN EN 590
+³ values on propeller curve
+
+Marine Sales Engineering                             page 2 of 2                              Printed by :
+(Nussbeck)                                                                                    Date : 26.01.2017
+                                   Engine curves                                              17.01.2017
+                                                                                              (Version 1)
+                          D2676LE423 (588kW@2300rpm) (i6-800)
+
+                                           Power/torque curves
+
+                   750                                                                        3000
+
+                   700                                                                        2800
+
+                   650                                                                        2600
+
+                   600                                                                        2400
+
+                   550                                                                        2200
+
+                   500                                                                        2000
+
+Power [kW]         450                                                                        1800         Torque [Nm]
+
+                   400                                                                        1600
+
+                   350                                                                        1400
+
+                   300                                                                        1200
+
+                   250                                                                        1000
+
+                   200                                                                        800
+
+                   150                                                                        600
+
+                   100                                                                        400
+
+                   50                                                                         200
+
+                   0                                                                          0
+
+                   600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 2100 2200 2300
+
+                          full load curve  propeller curve                  torque@full load
+
+                          Absolute fuel consumption¹
+
+                   180
+
+                   160
+
+                   140
+
+consumption [l/h]  120
+
+                   100
+
+                   80
+
+                   60
+
+                   40
+
+                   20
+
+                   0
+                    600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 2100 2200 2300
+
+                                           Engine speed [rpm]
+
+                          full load curve                      propeller curve
+
+< The rated power is based on reference conditions according to DIN ISO 3046-1 (2002) >
+< Exponent for propeller curve 2,5 >
+< Engine specifications are subjected to change without notice >
+
+¹ Tolerance +5% according ISO 3046, diesel fuel to DIN EN 590
+
+Marine Sales Engineering                                       page 1 of 1                    Printed by :
+(Nussbeck)                                                                                    Date : 26.01.2017
+

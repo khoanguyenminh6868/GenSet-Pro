@@ -1,0 +1,254 @@
+T4.180-Evo3
+128.7 kW [175 hp]
+PROPULSION ENGINE
+Engine block
+| T4.180-Evo3 |  4 valves per cylinder
+ Dual overhead camshaft (DOHC)
+ Watercooled exhaust manifold
+ Internal balancers
+Fuel system
+ Common Rail injection system
+ Fuel filter with hand primer
+ Integrated fuel cooler
+Lubrication System
+ Replacable full-flow oil filter
+ Oil dipstick
+ Transmission oil cooler
+Cooling system
+ Closed cooling with heat exchanger
+ Belt driven self-priming raw water pump
+ Coolant circulating pump
+ Water cooled exhaust elbow
+Electrical system & instrumentation
+ 12 V / 130 A alternator
+| Power at crankshaft | 128.7kW [175 hp] |  12 V Electrical system
+| Displacement | 2.755 l [168 in3]
+ Complete instrumentation including key switch & alarms
+ Extension cable harness with plug-in connection
+| Configuration | 4 cylinders in line
+Air intake
+| Operation type | 4 strokes Diesel
+ Turbocharger
+| Bore & Stroke | 92 x 103,6 mm [3.62 x 4.07 in]
+ Intercooler
+| Compression ratio | 15.6 : 1
+Other features
+ Flexible engine mountings
+| Rated speed | 3200 rpm
+| Idling speed | 700 rpm
+Optional equipments & accessories
+ Complete marine propulsion systems
+| Peak torque | 500 Nm
+ Marine transmission adaptation kits
+ Throttle and shift controls
+| Peak torque speed | 2000-2200 rpm
+|  Additionnal instrumentation, Flying bridge extension | harness
+ Water boiler systems
+| Engine base | Toyota
+ Complete fuel systems
+| Direct injection |  Complete exhaust systems
+| Fuel system | Common Rail
+ Trolling valve
+| Electronically controlled |  Switchable Turbine Fuel Prefilter
+ Exhaust Muffler & Connections
+| Air intake | Turbocharged with intercooler
+ Sea water Circuit Kit
+| Cooling | Closed
+| cooling with heat exchanger | Command Panel SI-5
+| Max mounting | angle | 7° Front down
+ Engine RPM
+| 7° Front up |  Oil Pressure
+| Alternator | 12 Volt
+ Water Temperature
+| 130 Amp |  Engine Hours
+| Rating | M5
+ Trim Indicator
+ Fuel Level
+| IMO II Annex VI Compliant |  Nmea 2000
+| Emission compliance | RCD 2013/53/EU |  J1939 CAN BUS
+EPA marine Tier 3
+BSO2
+| Dry weight | 334 kg [736.3 lbs]
+1/5
+T4.180-Evo3
+128.7 kW [175 hp]
+PROPULSION ENGINE
+| Transmission | LUBRICATION SYSTEM
+ ZF68
+For other transmission requests,
+| please contact technical support. | Oil pressure @ idle speed
+| bar | 1
+| psi | 7.3
+| Stern drive | Oil pressure @ rated speed
+| bar | 4.5
+|  Bravo X One | psi | 65.3
+|  Bravo X Three | liters | 7.5
+|  Bravo X Two | Oil quantity excluding filter @ 0° angle
+| gal US | 1.98
+| Maximum permitted installed tilt angle | front down | °7
+| front up | °7
+| Maximum permitted intermittent angle | tilt | °15
+| side tilt | °7
+PERFORMANCE
+| RPM @ cranckshaft | rpm | 700 | 1200 | 1800 | 2400 | 2800 | 3000 | 3200 | 3400
+| Torque @ cranckshaft | Nm | 216.9 | 252.3 | 345.4 | 651.1 | 586.6 | 556.4 | 524.3 | 436.5
+| ft-lb | 160 | 254.8 | 458.2 | 480.2 | 432.7 | 410.4 | 386.7 | 322
+| Power @ cranckshaft | hp | 21.6 | 43.4 | 117.1 | 164.9 | 172 | 174.8 | 175 | 155.4
+| Kw | 15.9 | 31.9 | 86.1 | 121.3 | 126.5 | 128.6 | 128.7 | 114.3
+| Power at calculated propeller | load | exp.3
+| hp | 1.9 | 9.8 | 33 | 78.2 | 124.3 | 152.8 | 175
+-
+| Kw | 1.4 | 7.2 | 24.3 | 57.5 | 91.4 | 112.4 | 128.7
+-
+FUEL SYSTEM
+| RPM @ cranckshaft | rpm | 700 | 1200 | 1800 | 2400 | 2800 | 3000 | 3200 | 3400
+| Fuel consumption propeller load exp.3 | l/h | 1 | 1,91 | 6,46 | 15,32 | 24,32 | 29,92
+| - | -
+| gal US/h | 0,26 | 0,50 | 1,70 | 4,04 | 6,42 | 7,90
+| - | -
+| Fuel consumption at full load | l/h | 5 | 8.2 | 22.5 | 30 | 32 | 34 | 29 | 22
+| gal US/h | 1.3 | 2 | 4.5 | 6.3 | 6.9 | 7.4 | 7.7 | 5.8
+| Maximum permitted fuel inlet pressure | kPa | -30 / +20
+| psi | -4.4 / +2.9
+| Maximum permitted fuel return pressure | kPa | 20
+| psi | 2.9
+2/5
+T4.180-Evo3
+128.7 kW [175 hp]
+PROPULSION ENGINE
+| COOLING SYSTEM | ELECTRICAL SYSTEM
+| Coolant circulation pump flow | l/min | 160
+| Alternator | voltage
+| V | 12
+| gal US/min | 47.5
+| amperes | A | 130
+| Raw water pump flow | l/min | 155
+| Electric starter motor | kW | 2.7
+| gal US/min | 35.1
+| Battery, minimum cold start current | CCA | 650
+min
+| Total heat rejection at rated speed | kW | 124 | Recommanded batterie K20
+| A/h | 100 to | 120
+| BTU/min | -
+| Total coolant capacity | l | 15
+| gal US | 3.96
+DRY WEIGHT
+| Thermostat, start open at | °C | 80
+| °F | 181
+| Weight without transmission | kg | 334
+| Thermostat, fully open at | °C | 94
+| lbs | 736.3
+| °F | 203 | Dry weight with TTM40A
+| kg | 404
+| lbs | 859.8
+EXHAUST SYSTEM
+INSTALLATION TIPS
+| Exhaust gas flow | m³/min | 27.27
+| ft³/min | 963
+| Fuel line supply diameter | mm | 10
+| Permitted back pressure | kPa | 20
+| in | 0.39
+| in the exhaust line | inH²O | 120.4
+| Fuel line return diameter | mm | 10
+| °C | 550
+| in | 0.39
+| Maximum exhaust temperature | °F | 1076
+| mm | 38
+| Sea water line diameter | in | 1.5
+| AIR INTAKE SYSTEM | Exhaust line diameter
+| mm | 104
+| in | 4.1
+| Engine air consumption at 25°C | m³/min | 12.4
+| ft³/min | 241.5
+| Maximum allowance intake | °C | 50
+RATINGS
+| air temperature | °F | 122
+| Maximum temperature rise, | °C | 20
+| Rating | M5
+| ambient to engine inlet | °F | 68
+| Operating hours | Up to 1000 annual operating hours
+| Maximum air intake restriction, | kPa | 3
+| Load Factor | Up to 35 %
+| clean air filter | inH²O | 12
+| Duty Cycle | Full power for no more than
+| Maximum air intake restriction, | kPa | 6.25 | 30 minutes out of each 8 hours of operation.
+| durty air filter | inH²O | 25.1
+The remaining operation time must be at or
+| Boost pressure | kPa | 170-175
+below cruising speed.
+| psi | 24.6 / 25.3
+3/5
+T4.180-Evo3
+128.7 kW [175 hp]
+PROPULSION ENGINE
+PERFORMANCE CURVES
+| Power at crankshaft | Torque at crankshaft | Fuel consumption @ exp3
+| [kW] | [Nm]
+[l/h]
+| 140 | 550 | 40
+| 120 | 500 | 35
+| 450 | 30
+| 100 | 400
+| 80 | 25
+| 350 | 20
+| 60 | 300 | 15
+| 40 | 250
+| 200 | 10
+| 20 | 150 | 5
+| 0 | 100 | 0
+| 1200 | 1600 | 2000 | 2400 | 2800 | 3200 | 1200 | 1600 | 2000 | 2400 | 2800 | 3200 | 1200 | 1600 | 2000 | 2400 | 2800 | 3200
+| 1400 | 1800 | 2200 | 2600 | 3000 | 3400 | 1400 | 1800 | 2200 | 2600 | 3000 | 3400 | 1400 | 1800 | 2200 | 2600 | 3000
+| Power at crankshaft [kW] | [rpm] | [rpm] | [rpm]
+Power at calculated propeller load exp 3
+DIMENSIONS BOBTAIL
+405 [15.95]
+| 1017.2 [40.04] | Optional throttle
+| 355.5 [14] | 333 | [13.11]
+| 102 | 811 [31.93]
+[3.50]
+| [5.05] | 8 9
+151
+| 433 | [17.05] | 570 | [22.44]
+| 744.7 | [29.32]
+| DIMENSIONS | SHAFT
+LINE
+405 [15.95]
+| 1126 | [44.33]
+Optional throttle
+| 355.5 | [14] | 338.7 [13.33]
+[22.47]
+| 570.7 | [32.09]
+102
+815
+[3.50]
+| [5.94] | 8 9
+151
+| 433 [17.04] | 570 [22.44]
+4/5
+T4.EVO3-180
+128.7 kW [175 hp]
+PROPULSION ENGINE
+DIMENSIONS STERN DRIVE
+951 [37.44]
+603.8 [23.95]
+| 51 to | 57 [2 to 2.24]
+| [31.92] | 809 [31.85]
+811
+| [9.44] | 216 [8.50]
+240
+[5.31]
+135
+570 [22.44]
+| NOTE 1: Dimensions are given in mm [in.]. | AUTHORIZED
+DISTRIBUTOR
+NOTE 2: data are subject to change witout notice. Text and
+illustrations are not binding. This document is not suitable
+for vessel installation.
+NOTE 3: Technical data according to ISO 8665.
+| NANNI INDUSTRIES S.A.S. | NANNI SRL
+| Technical data according to ISO 8665. This document is not contractual. Nanni reserves | 11, Avenue Abbé Mariotte | Via degli Olmetti, 44
+| the right to modify any of the characteristics stated in this document without notice, in a | 33260 La Teste - France | 00060 Formello - Roma - Italia
+| constant effort to improve the quality of its products. Images and illustrations may shown | Tel +33 (0)5 56 22 30 60 | Tel +39 06 30 88 42 51
+| non standard equipements. All combination of equipment & accessory are not available. | www.nannienergy.com | www.nannienergy.com
+DGBXXC01072B
+5/5

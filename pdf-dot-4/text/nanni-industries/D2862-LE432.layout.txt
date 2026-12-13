@@ -1,0 +1,182 @@
+                             Technical data sheet                                                             17.01.2017
+                                                                                                              (Version 2)
+                                    Marine diesel engine
+                                       D2862LE432 ()
+
+Performance data ¹                   882 kW
+                                   1200 PS
+Rated power                        2100 rpm
+Rated power
+Speed                                128 mm
+Bore                                 157 mm
+Stroke                             24,24 liter
+Displacement                       4010 Nm
+Rated torque                       4450 Nm
+Maximum torque               1300-1900 rpm
+at speed                             19,0 :1
+Compression ratio [ε]              20,79 bar
+Mean effective pressure            10,99 m/s
+Mean piston speed
+
+Consumption data ¹           211 g/kWh                            The engine illustrated may not entirely be
+                             222 l/h                              identical to production standard engine
+Specific fuel consumption ²  198 g/kWh
+Absolute fuel consumption ²
+Lowest fuel consumption ³
+
+Engine description
+
+Operation profile up to 4000 operating hours per year | average load < 60 %
+
+Construction  four-stroke marine diesel engine, direct injection, SAE 1 flywheel housing
+
+Cylinders     12 cylinders in V-arrangement, single cylinder heads with wet replaceable cylinder liners
+
+Air system    single-stage turbocharger with charge air intercooler and wastegate
+
+Cooling system seawater cooled by rubber impeller pump or two-circuit-cooling system for hull cooling
+
+Oil system    force-feed lubrication by gear pump, lubricating oil cooler in cooling water circuit of the engine
+
+Fuel system   Common Rail injection system with high pressure pump and EDC control, fuel to DIN EN 590
+
+Auxiliary PTO PTO for hydraulic pump 16 cm³ (180Nm), front-PTO by crank shaft extension
+
+Alternator    three-phase generator with rectifier and transistorized governor, 28 V, 120 A
+
+Starting system solenoid-operated electric starter, 24 V, 7.0 kW
+
+Service       oil change interval 500 operating hours, average TBO 12.000 operating hours
+
+Classification ABS, BV, CCS, CRS, DNV, GL, NK, RINA, RMRS, RRR
+
+Exhaust status IMO Tier II, 97/68/EC
+
+¹ values at rated power
+² Tolerance +5% according to ISO 3046, diesel fuel to DIN EN 590
+³ values on propeller curve
+
+Marine Sales Engineering                        page 1 of 2                                                   Printed by :
+(Nussbeck)                                                                                                    Date : 26.01.2017
+                                         D2862LE432 ()
+
+A - overall width............  1153 mm
+B - overall length...........  2130 mm
+C - overall height...........  1230 mm
+D - above crank shaft....
+E - length to flywheel....       765 mm
+Engine weight (dry).......     1630 mm
+                               2270 kg
+
+Combustion parameters ¹                      45 °C                Heat balance ¹              556 kW
+                                         30/60 mbar                                           580 kW
+Intake air temperature (max.)            3950 m³/h                Exhaust gas heat            170 kW
+Intake air vacuum (min/max)                                       Cooling water heat
+Intake air volume flow                                            Intercooler heat             36 kW
+                                                                  Radiation heat
+
+Exhaust gas temperature                   435 °C                  Noise emission ¹            101,0 dB(A)
+Exhaust gas volume flow                  9560 m³/h                                            111,0 dB(A)
+Exhaust gas mass flow                    4600 kg/h                Engine surface noise (Lwa)
+Exhaust back pressure (min/max)          20/80 mbar               Free exhaust noise (Lwa)
+
+                                         Specific fuel consumption²
+
+[g/kWh]  250
+         240
+         230
+         220
+         210
+         200
+         190
+         180
+
+             600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 2100
+                                                                Speed [rpm]
+
+                                         full load curve          propeller curve
+
+< The rated power is based on reference conditions according to ISO 3046-1 (2002) >
+< Intake air temperature, max. 45°C | sea water temperature, max. 32°C >
+< Barometric pressure 1000 mbar | air humidity 60% >
+< Exponent for propeller curve 2,7 >
+< Engine specifications are subjected to change without prior notice >
+
+¹ values at rated power
+² Tolerance +5% according to ISO 3046, diesel fuel to DIN EN 590
+³ values on propeller curve
+
+Marine Sales Engineering                             page 2 of 2                              Printed by :
+(Nussbeck)                                                                                    Date : 26.01.2017
+                                Engine curves                                                     17.01.2017
+                                                                                                  (Version 2)
+                          D2862LE432 (882kW@2100rpm) ()
+
+                                           Power/torque curves
+
+            1000                                                                                  4500
+
+                   900                                                                            4000
+
+Power [kW]         800 3500                                                                                                                                  Torque [Nm]
+
+                   700
+                                                                                                                                                       3000
+
+                   600
+                                                                                                                                                       2500
+
+                   500
+                                                                                                                                                       2000
+
+                   400
+
+                                                                                                                                                       1500
+                   300
+
+                   200 1000
+
+                   100                                                                            500
+
+                   0                                                                              0
+
+                   600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 2100
+
+                          full load curve                      propeller curve  torque@full load
+
+                          Absolute fuel consumption¹
+
+                   225
+
+                   200
+
+                   175
+
+consumption [l/h]  150
+
+                   125
+
+                   100
+
+                   75
+
+                   50
+
+                   25
+
+                   0
+                    600 700 800 900 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 2100
+
+                                           Engine speed [rpm]
+
+                          full load curve                      propeller curve
+
+< The rated power is based on reference conditions according to DIN ISO 3046-1 (2002) >
+< Exponent for propeller curve 2,7 >
+< Engine specifications are subjected to change without notice >
+
+¹ Tolerance +5% according ISO 3046, diesel fuel to DIN EN 590
+
+Marine Sales Engineering                                       page 1 of 1                        Printed by :
+(Nussbeck)                                                                                        Date : 26.01.2017
+

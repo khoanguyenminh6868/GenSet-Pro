@@ -1,0 +1,166 @@
+| Technical data sheet | 17.01.2017
+(Version 2)
+Marine diesel engine
+D2868LE422 ()
+Performance data ¹
+| Rated power | 588
+kW
+| Rated power | 800
+PS
+| Speed | 2100
+rpm
+| Bore | 128
+mm
+| Stroke | 157
+mm
+| Displacement | 16,16
+liter
+| Rated torque | 2674
+Nm
+| Maximum torque | 2950
+Nm
+| at speed | 1300-1900
+rpm
+| Compression ratio [ε] | 19,0 | :1
+| Mean effective pressure | 20,79
+bar
+| Mean piston speed | 10,99
+m/s
+Consumption data ¹
+| Specific fuel consumption ² | 212
+| g/kWh | The engine illustrated may not entirely be
+identical to production standard engine
+| Absolute fuel consumption ² | 148
+l/h
+| Lowest fuel consumption ³ | 198
+g/kWh
+Engine description
+| Operation profile | up to 4000 operating hours per year | average load < 60 %
+| Construction | four-stroke marine diesel engine, direct injection, SAE 1 flywheel housing
+| Cylinders | 8 cylinders in V-arrangement, single cylinder heads with wet replaceable cylinder liners
+| Air system | single-stage turbocharger with charge air intercooler and wastegate
+| Cooling system | seawater cooled by rubber impeller pump or two-circuit-cooling system for hull cooling
+| Oil system | force-feed lubrication by gear pump, lubricating oil cooler in cooling water circuit of the engine
+| Fuel system | Common Rail injection system with high pressure pump and EDC control, fuel to DIN EN 590
+| Auxiliary PTO | PTO for hydraulic pump 16 cm³ (180Nm), front-PTO by crank shaft extension
+| Alternator | three-phase generator with rectifier and transistorized governor, 28 V, 120 A
+| Starting system | solenoid-operated electric starter, 24 V, 7.0 kW
+| Service | oil change interval 500 operating hours, average TBO 12.000 operating hours
+| Classification | ABS, BV, DNV, GL, RINA
+| Exhaust status | IMO Tier II, 97/68/EC
+¹ values at rated power
+| ² Tolerance +5% according | to
+| ISO | 3046,
+| diesel | fuel
+| to | DIN
+| EN | 590
+³ values on propeller curve
+| Marine Sales Engineering | Printed by :
+| (Nussbeck) | page | 1
+| of | 2 | Date : 26.01.2017
+D2868LE422 ()
+| A - overall width............ | 1153
+mm
+| B - overall length........... | 1745
+mm
+| C - overall height........... | 1177
+mm
+| D - above crank shaft.... | 765
+mm
+| E - length to flywheel.... | 1243
+mm
+| Engine weight (dry)....... | 1780
+kg
+| Combustion parameters ¹ | Heat balance ¹
+| Intake air temperature (max.) | 45
+| °C | Exhaust gas heat | 342
+kW
+| Intake air vacuum (min/max) | 30/60
+| mbar | Cooling water heat | 410
+kW
+| Intake air volume flow | 2460
+| m³/h | Intercooler heat | 120
+kW
+| Radiation heat | 30
+kW
+| Exhaust | gas temperature | 425
+°C
+| Exhaust | gas volume flow | 5920
+| m³/h | Noise emission ¹
+| Exhaust | gas mass flow | 2920
+| kg/h | Engine surface noise (Lwa) | 102,1
+dB(A)
+| Exhaust | back pressure (min/max) | 20/80
+| mbar | Free exhaust noise (Lwa) | 110,0
+dB(A)
+Specific fuel consumption²
+250
+240
+230
+| [g/kWh] | 220
+210
+200
+190
+180
+| 600 | 700 | 800 | 900 | 1000 | 1100 | 1200 1300 1400 1500 1600 1700 | 1800 | 1900 | 2000 | 2100
+Speed [rpm]
+| full | load curve
+propeller curve
+| < | The rated power is based on reference conditions according to ISO 3046-1 | (2002)
+>
+| < | Intake air temperature, max. 45°C | sea water temperature, max. 32°C >
+| < | Barometric pressure 1000 mbar | air humidity 60% >
+| < | Exponent for propeller curve 2,7 >
+| < | Engine specifications are subjected to change without prior notice >
+¹ values at rated power
+² Tolerance +5% according to ISO 3046, diesel fuel to DIN EN 590
+³ values on propeller curve
+| Marine Sales Engineering | Printed
+by :
+| (Nussbeck) | page 2 of 2
+| Date : | 26.01.2017
+| Engine curves | 17.01.2017
+(Version 2)
+D2868LE422 (588kW@2100rpm) ()
+Power/torque curves
+| 750 | 3000
+| 700 | 2800
+| 650 | 2600
+| 600 | 2400
+| 550 | 2200
+| 500 | 2000
+| Power [kW] | 450 | 1800
+Torque [Nm]
+| 400 | 1600
+| 350 | 1400
+| 300 | 1200
+| 250 | 1000
+| 200 | 800
+| 150 | 600
+| 100 | 400
+| 50 | 200
+| 0 | 0
+| 600 | 700 | 800 | 900 1000 1100 | 1200 1300 1400 1500 | 1600 1700 1800 | 1900 | 2000 | 2100
+| full load curve | propeller curve
+torque@full load
+Absolute fuel consumption¹
+180
+160
+140
+| consumption [l/h] | 120
+100
+80
+60
+40
+20
+0
+| 600 | 700 | 800 | 900 | 1000 | 1100 1200 1300 1400 1500 1600 1700 | 1800 | 1900 | 2000 2100
+Engine speed [rpm]
+| full load curve | propeller curve
+< The rated power is based on reference conditions according to DIN ISO 3046-1 (2002) >
+< Exponent for propeller curve 2,7 >
+< Engine specifications are subjected to change without notice >
+¹ Tolerance +5% according ISO 3046, diesel fuel to DIN EN 590
+| Marine Sales Engineering | page 1 of 1
+Printed by :
+| (Nussbeck) | Date : 26.01.2017

@@ -1,0 +1,86 @@
+ProPulsion EnGinE
+N3.30
+sPEcifications
+| Power at crankshaft | 21.3 kW [29
+| hp] | Engine base
+Kubota
+| Displacement | 1.123 l [69 | in3]
+| Fuel system | Mechanical Indirect injection
+| Configuration | 3
+| cylinders in | line
+| Air intake | Natural
+| Operation type | 4 strokes Diesel
+| Cooling | Closed cooling
+| with | heat exchanger
+| Bore & Stroke | 78
+| x | 78.4 | mm [3.07 x 3.09 in]
+| Max mounting | angle | 15° Front down
+15° Front up
+| Compression ratio | 24 : 1
+| Alternator | 12 Volt
+120 Amp
+| Rated speed | 3600 rpm
+| Rating | M5
+| Idling speed | 930 rpm | RCD 2013/53/EU
+| Emission compliance | EPA marine Tier 3
+| Peak torque | 64 Nm | BSO 2
+Dry weight
+| Peak torque speed | 2600 rpm | with TMC40 | 145 kg [319 lbs]
+| with Sail Drive SP60 | 181 kg [399 lbs]
+N3.30
+21.3 kW [29 hp] at 3600 rpm
+| TECHNICAL DESCRIPTION | PERFORMANCE CURVES
+| ENGINE BlocK | opTIoNAl EQUIpMENTS & AccESSoRIES
+poWER AT cRANKSHAFT
+|  3 Cylinders in line |  Keel cooling adaptation
+[hp]
+|  Gear-driven valve train |  Complete marine propulsion systems | 28
+|  Water cooled exhaust manifold |  Throttle and shift controls | 24
+| FUEl SYSTEM |  Additional instrumentation, Flying bridge | 20
+|  Mechanical governor | extension harness | 16
+|  Cam driven in-line injection pump |  Polyester frame (Sail Drive version) | 12
+|  Fuel feed pump with hand primer |  Engine mounting adaptation | 8
+|  Fuel filter |  Two pole electrical system | 4
+| lUBRIcATIoN SYSTEM |  Water boiler systems | 0
+| 1200 | 1600 | 2000 | 2400 | 2800 | 3200 | 3600
+|  Replaceable full-flow oil filter |  Stuffing box connections
+| Power at crankshaft [hp] | [rpm]
+|  Oil dipstick |  Complete fuel systems | Power at calculated propeller load exp 3
+|  Oil cooler |  Complete exhaust systems
+ToRQUE AT cRANKSHAFT
+| coolING SYSTEM |  SOLAS approved version
+[Nm]
+ Closed cooling with heat exchanger
+|  Gear driven self-priming raw water pump | RATINGS | 65
+|  Coolant circulating pump |  Up to 1000 annual operating hours
+|  Water cooled exhaust elbow |  Load factor up to 35% | 60
+| ElEcTRIcAl SYSTEM & INSTRUMENTATIoN |  | Full power for no more than 30 minutes
+|  12 V Electrical system | out of each 8 hours of operation. The | 55
+|  12 V / 120 A alternator | remaining time must be at, or below | 50
+|  Electric starter motor | cruising speed | 1200 | 1600 | 2000 | 2400 | 2800 | 3200 | 3600
+|  Electric stop function | [rpm]
+|  Instrumentation panel, including Start/ | TRANSMISSIONS
+FUEl coNSUMpTIoN
+| Stop, tachometer & alarms | SHAFT lINE
+[l/h]
+|  Extension cable harness with plug-and- |  TMC40 | 7
+| play |  TTMC35A - TTMC35P | 6
+| AIR INTAKE |  ZF10M | 5
+|  Mounted air cleaner | SAIl DRIvE | 4
+| oTHER FEATURES |  Sail Drive SP60 | 3
+|  Flexible engine mounting |  Contact your Nanni representative for | 2
+|  Bracket for control cables | more details and availability about | 1
+| transmissions types and models range. | 0
+| 1200 | 1600 | 2000 | 2400 | 2800 | 3200 | 3600
+[rpm]
+DIMENSIONS WITH SP60 / TMC40
+| NANNI INDUSTRIES S.A.S. | NANNI SRl | Technical data according to ISO 8665. This document is not
+| 11, Avenue Abbé Mariotte | Via degli Olmetti, 44/A
+contractual. Nanni reserves the right to modify any of the
+| 33260 La Teste - France | 00060 Formello - Roma - Italia
+characteristics stated in this document without notice, in a
+constant effort to improve the quality of its products. Images
+| Tel +33 (0)5 56 22 30 60 | Tel +39 06 30 88 42 51
+and illustrations may shown non standard equipements. All
+combination of equipment & accessory are not available.
+| www.nannienergy.com | www.nannienergy.com | DGBXXC01004B

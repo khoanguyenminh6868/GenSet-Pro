@@ -1,0 +1,163 @@
+| Technical data sheet | 24.01.2017
+(Version 1)
+Marine diesel engine
+D2676LE441 ()
+Performance data ¹
+| Rated power | 270
+kW
+| Rated power | 367
+PS
+| Speed | 1800
+rpm
+| Bore | 126
+mm
+| Stroke | 166
+mm
+| Displacement | 12,42
+liter
+| Rated torque | 1432
+Nm
+| Maximum torque | 1616
+Nm
+| at speed | 1000-1600
+rpm
+| Compression ratio [ε] | 17,0 | :1
+| Mean effective pressure | 14,49
+bar
+| Mean piston speed | 9,96
+m/s
+Consumption data ¹
+| Specific fuel consumption ² | 213
+| g/kWh | The engine illustrated may not entirely be
+identical to production standard engine
+| Absolute fuel consumption ² | 68
+l/h
+| Lowest fuel consumption ³ | 204
+g/kWh
+Engine description
+| Operation profile | unlimited operating hours per year at a maximum of 100 % of time at full load
+| Construction | four-stroke marine diesel engine, direct injection, SAE 1 flywheel housing
+| Cylinders | 6 cylinders in line, single cylinder heads with wet replaceable cylinder liners
+| Air system | single-stage turbocharger with charge air intercooler
+| Cooling system | seawater cooled charge air cooler and plate heat exchanger by rubber impeller pump
+| Oil system | force-feed lubrication by gear pump, lubricating oil cooler in cooling water circuit of the engine
+| Fuel system | Common Rail injection system with high pressure pump and EDC control, fuel to DIN EN 590
+| Auxiliary PTO | PTO for hydraulic pump 16 cm²
+| Alternator | three-phase generator with rectifier and transistorized governor, 28 V, 110 A
+| Starting system | solenoid operated electric starter, 24 V, 5.5 kW
+| Service | oil change interval 600 operating hours, average TBO 18.000 operating hours
+| Classification | DNV-GL, RINA, LRS, BV, ABS, CCS
+| Exhaust status | IMO Tier II, 97/68/EC
+¹ values at rated power
+| ² Tolerance +5% according | to
+| ISO | 3046,
+| diesel | fuel
+| to | DIN
+| EN | 590
+³ values on propeller curve
+| Marine Sales Engineering | Printed by :
+| (Nussbeck) | page | 1
+| of | 2 | Date : 26.01.2017
+D2676LE441 ()
+| A - overall width............ | 986
+mm
+| B - overall length........... | 1795
+mm
+| C - overall height........... | 1096
+mm
+| D - above crank shaft.... | 674
+mm
+| E - length to flywheel.... | 1527
+mm
+| Engine weight (dry)....... | 1215
+kg
+| Combustion parameters ¹ | Heat balance ¹
+| Intake air temperature (max.) | 45
+| °C | Exhaust gas heat | 190
+kW
+| Intake air vacuum (min/max) | 30/60
+| mbar | Cooling water heat | 150
+kW
+| Intake air volume flow | 1450
+| m³/h | Intercooler heat | 50
+kW
+| Radiation heat | 26
+kW
+| Exhaust | gas temperature | 365
+°C
+| Exhaust | gas volume flow | 3080
+| m³/h | Noise emission ¹
+| Exhaust | gas mass flow | 1650
+| kg/h | Engine surface noise (Lwa)
+dB(A)
+| Exhaust | back pressure (min/max) | 20/80
+| mbar | Free exhaust noise (Lwa)
+dB(A)
+Specific fuel consumption²
+250
+240
+230
+| [g/kWh] | 220
+210
+200
+190
+180
+| 600 | 700 | 800 | 900 | 1000 | 1100 1200 1300 | 1400 | 1500 | 1600 | 1700 | 1800
+Speed [rpm]
+| full load curve | propeller curve
+| < | The rated power is based on reference conditions according to ISO 3046-1 | (2002)
+>
+| < | Intake air temperature, max. 45°C | sea water temperature, max. 32°C >
+| < | Barometric pressure 1000 mbar | air humidity 60% >
+| < | Exponent for propeller curve 3 >
+| < | Engine specifications are subjected to change without prior notice >
+¹ values at rated power
+² Tolerance +5% according to ISO 3046, diesel fuel to DIN EN 590
+³ values on propeller curve
+| Marine Sales Engineering | Printed
+by :
+| (Nussbeck) | page 2 of 2
+| Date : | 26.01.2017
+| Engine curves | 24.01.2017
+(Version 1)
+D2676LE441 (270kW@1800rpm) ()
+Power/torque curves
+| 350 | 1750
+| 325 | 1625
+| 300 | 1500
+| 275 | 1375
+| 250 | 1250
+| 225 | 1125
+| Power [kW] | 200 | 1000
+Torque [Nm]
+| 175 | 875
+| 150 | 750
+| 125 | 625
+| 100 | 500
+| 75 | 375
+| 50 | 250
+| 25 | 125
+| 0 | 0
+| 600 | 700 | 800 | 900 | 1000 | 1100 | 1200 | 1300 | 1400 | 1500 | 1600 | 1700 | 1800
+| full load curve | propeller curve
+| torque@full | load
+Absolute fuel consumption¹
+80
+70
+| consumption [l/h] | 60
+50
+40
+30
+20
+10
+0
+| 600 | 700 | 800 | 900 | 1000 | 1100 | 1200 | 1300 | 1400 | 1500 | 1600 | 1700 | 1800
+Engine speed [rpm]
+| full load curve | propeller curve
+< The rated power is based on reference conditions according to DIN ISO 3046-1 (2002) >
+< Exponent for propeller curve 3 >
+< Engine specifications are subjected to change without notice >
+¹ Tolerance +5% according ISO 3046, diesel fuel to DIN EN 590
+| Marine Sales Engineering | page 1 of 1
+Printed by :
+| (Nussbeck) | Date : 26.01.2017

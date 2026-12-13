@@ -1,0 +1,228 @@
+  MARINE GENERATOR                                                                      36WM50 - 36CM50
+
+Q3800 Series                                                                                   1 Phase Diesel
+
+GENSET WEIGHT & DIMENSIONS                            Engine features
+
+Weight, kg [lbs]     Without          With             Kubota engine Base
+Length, mm [in.]                 Soundshield           Cast-iron motor block
+Width, mm [in.]    650 [1433]     725 [1598]           Diesel engine 4 strokes, 4 cylinders 3769 cm3
+Height, mm [in.]  1257 [49,49"]                        Pinion gear distribution
+                  607 [23,90"]   1310 [51,58"]         Indirect mechanical injection
+                  807 [31,77"]   710 [27,95"]          Automatic preheating system
+                                 830 [32,68"]          Electronic speed regulator
+
+GENERATOR RATINGS                                     Generator features
+
+Genset  Volts Phase Amps         kW prp  kW ltp        Alternator Mecc Alte
+                                         36,1          4 poles
+36WM50 230        1 152 34,4             36,1          Protection class: IP23
+36CM50 230        1 152 34,4                           Insulation class : H
+                                                       Voltage regulation: +/- 1 %
+
+                                                      SI-2 Digital Control panel
+
+                                                       Start & stop buttons
+                                                       Illustrated menu
+                                                       Display and management of engine parameters
+                                                       Displaying and managing of generator parameters
+                                                       Generator status indicator
+                                                       Display of alerts and fault codes
+                                                       History log (150 records)
+                                                       5 languages available
+                                                       Dimensions : 172 x 112 mm.
+
+                                                      Standard equipement
+                                                      � Unipolar 12 V Electric System
+                                                       Wet exhaust
+                                                       Heat exchanger
+                                                       Raw water pump with Neoprene rotor
+                                                       Safeguards on the main parameters
+
+                                                      Optional Equipement
+
+                                                       Siphon breaker
+                                                       Fuel pre-filter
+                                                       Bipolar electrical system
+                                                       24V Electrical system
+
+PRP = Prime Running Power
+LTP = Limited Time Power
+
+                                                 1/4
+                                                                                      Q3800 Series
+
+MARINE GENERATOR
+
+ENGINE GENERAL DATA                                       ENGINE ELECTRICAL SYSTEM
+
+Air intake:                                Trbocharged    Battery recommended:                136 A/h
+Compression ratio:                              19 :1     Electrical Starter Motor:         12 V/ 3 kW
+Valves per cylinder:                              4       Command Panel provided:
+Firing order:                                  1-3-4-2                                        SI-2
+Rotational direction flywheel side:
+                                              CCW         ALTERNATOR GENERAL CHARACTERISTICS
+Rated speed rpm:
+                                           1500 [50Hz]    Brand:                                   Meccalte
+Fuel injection pump:                       1800 [60Hz]
+Governor type:                                            Model:                            NPE34-2S4C (50Hz)
+minimal oil pressure at rated speed:  Type Bosch MD Mini                                    NPE34-2S4C (60Hz)
+Engine operating angle:                      Electronic   Insulation Class:
+                                              300 kpa     Frequency:                                    H
+                                                          Standard protection:                   50Hz / 60Hz
+                                         20° Continuous   Voltage regulation:
+                                                                                                      IP23
+                                                                                                     +/- 1%
+
+ENGINE COOLING SYSTEM                                     FUEL CONSUMPTION vs. LOAD [l/h]
+
+Seawater pump:                Bronze, Neoprene rotor      Load   25 %           50 %  75 %  100 %  110 %
+                                                          50 Hz  2,86           5,72  8,58  11,44  12,59
+Seawater pump flow:  50 Hz: 72l/min - 19gal/min           60 Hz
+                     60 Hz: 77l/min - 20,34gal/min                 -              -     -      -      -
+
+Coolant pump type:   Belt-driven centrifugal pump
+
+Exhaust manifold:             Fresh water cooled
+
+Max exhaust gas temperature:          550°C               FUEL CONSUMPTION vs. LOAD [U.S G/h]
+
+AIR INTAKE SYSTEM                                         Load   25 %           50 %  75 %  100 %  110 %
+                                                          50 Hz  0,76           1,51  2,27   3,02   3,33
+                                                          60 Hz
+                                                                   -              -     -      -      -
+
+Engine air flow:   50 Hz:3,25 m3/min  114,8 ft3/min       POWER CLASS According to ISO 8528-1.
+                     60 Hz: - m3/min     - ft3/min
+                                                          Limited Time Power - Limited number of hours is of 500hrs
+                                                          per year. Non-Variable Load. Applications not to exceed
+                                                          100 % of the Prime Power rating (no overload is allowed).
+
+                                                          Prime Running Power - Unrestricted running time. Time at
+                                                          full load ≤ 500hrs/year. Load variation ≤ 75 % of rated power.
+                                                          10 % overload is allowed for1hr every 12hrs.
+
+                                                                SHORE POWER 60Hz-ONE PHASE
+
+                                                                  Complying with Ocean Going Vessels, the outputs of the
+                                                                  NANNI Gensets are in accordance with the Shore Power 101
+                                                                  at disposal on U.S marina docks, (and associated waters,
+                                                                  Carribean, Pacific and other countries such as N.Z).
+
+                                                                  Under this scheme, output delivered by Gensets is ‘‘Split
+                                                                  Phase’’ 120/240 V-60 Hz [L1-N-L2]. The One Phase NANNI
+                                                                  Genset range is set on this basis. Need for 120 V-60Hz/one
+                                                                  phase-2 wires [L-N] voltage, must be forwarded to NANNI
+                                                                  prior to placing an order. This paragraph does not apply to
+                                                                  Star/Delta Gensets.
+
+                                                          2/4
+  MARINE GENERATOR                                                                       Q3800 Series
+
+ADVANCED SI-2 DIGITAL CONTROL PANEL                                ACCESSORIES
+
+ Genset controller for stand-by and prime-power                   Soundshield enclosure
+ All-in-one intuitive & powerful PC tool for configuration/       Designed for highly effective soundproofing, for an easy
+                                                                   access of internal components maintenance or servicing.
+   monitoring/control, locally or remotely                         Brings lower service in maintaining components tidy at all
+ Easy to install, configure and use                               times. Enclosure body is robust and is ensuring yet best
+                                                                   safety available. Side connection panel includes connections
+KEY FUNCTIONS AND PROTECTIONS                                      for the following items:
+
+ Stand-by and prime-power application in one unit                  Battery (positive and negative)
+ Backlit symbols                                                   Ground binding post
+ Inbuild RS485                                                     Fuel inlet and return lines
+ RTC with battery back-up (full calendar)                          Seawater inlet
+ Zero power mode                                                   Water-cooled exhaust outlet
+ True RMS measurement                                              Wiring power outlet easy access
+ Detailed history log with up to 350 records                       Circuit-breaker on front
+ Dual Mutual Standby application support                           Digital control panel surface mounted
+ Remote display                                                    Emergency switch
+ User setpoints and protections                                    Easy to open cover panels by levers.
+ 5 languages in the controller & Translator functionality
+ User Access Management                                           Siphon break
+ Ready for alternative configurations                              Siphon break is mandatory on Gensets installed below the
+
+POWER SUPPLY & OPERATING CONDITIONS                                   vessel waterline. This device prevents direct siphoning of
+                                                                      seawater into the engine via exhaust line.
+ Power supply range: 8-36 V D.C                                    To this, provision is made at the bottom of the genset to fit
+ Power consumption: 2.5W                                             inlet and outlet hoses lines.
+ RTC Battery: 3 Volts replaceable
+ E-Stop Fusing: 10 A                                              Output power protection
+ Max Power Dissipation: 7W                                         A heavy duty circuit breaker [C.E & U.L approved], protects
+ Protection degree: IP 65
+ Operating temperature: -20 to + 70°C                                the generator against extreme and adverse external
+ Operative humidity: 95 % non-condensing [EN 60068-2-30]             overloads.
+ Dash board foot-print: 172 x 112 mm.
+                                                                   Fuel prefilter
+                                                                    Fuel pre-filter and/or fuel-water separators are highly
+
+                                                                      recommended in view to avoid consequences of depleted
+                                                                      or not complying fuel.
+                                                                    Depending of requirements and needs, do not hesitate to
+                                                                      consult the Nanni Catalog of Accessories to find the best
+                                                                      suited prefilter or water-fuel separator.
+
+                                                                   Raw water system
+                                                                    A sturdy sea water filter prevents debris from entering
+
+                                                                      the cooling system and to cause damage to your Genset
+                                                                      cooling system.
+                                                                    Do not hesitate to consult the Nanni Catalog of Accessories
+                                                                      to find the best suited raw water system to ensure long life
+                                                                      trouble free to your equipment.
+
+                                                              3/4
+                                                                                                                                                  Q3800 Series
+
+MARINE GENERATOR
+    STANDALONE DIMENSIONS
+
+    607                                                                                                           1257
+
+SOUNDPROOF DIMENSIONS                                                                                                                               807
+                                                                                                                                                      830
+50       1310
+
+                           H
+                           G
+                           D
+                           F
+                           E
+                           C
+                           B
+                           A
+
+                                      710
+
+               GENSET CONNECTIONS
+
+               A           Raw water inlet line Int diam:                                                               mm [in]   25 [1’’]
+                                                                                                                        mm [in]  8 [0.31’’]
+               B-C         Min Fuel line Int diam:                                                                      mm [in]  89 [3,5’’]
+
+               D           Exhaust connexion:
+
+               E-F         Battery connexion
+
+               G-H         Electrical connector
+
+                           Fuel Std pump max suction lift:                                                              m [in]   0,5 [19,68"]
+                                                                                                                        m [in]   1,8 [70,9"]
+                           Fuel Eletric pump max suction lift:
+
+NOTE 1: Dimensions are shown in mm & [in.].                                                                                      AUTHORIZED DEALER
+
+NOTE 2: This drawing is for reference only. Please do not
+use as installation planning. Refer to your nearest NANNI
+local distributor for more detailed information.
+
+Technical data according to ISO 8528-1. This document is not contractual. Nanni reserves                                NANNI INDUSTRIES S.A.S.   NANNI SRL
+the right to modify any of the characteristics stated in this document without notice, in a                             11, Avenue Abbé Mariotte  Via degli Olmetti, 44/A
+constant effort to improve the quality of its products. Images and illustrations may shown                              33260 La Teste - France   00060 Formello - Roma - Italia
+non standard equipements. All combination of equipment & accessory are not available.                                   Tel +33 (0)5 56 22 30 60  Tel +39 06 30 88 42 51
+                                                                                                                        www.nannienergy.com       www.nannienergy.com
+                                                                                                     DGBXXC01190
+
+                                                                                                                  4/4
+

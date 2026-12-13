@@ -1,0 +1,207 @@
+125ST50 - 125WT50 - 50 Hz
+125ST60 - 125WT60 - 60 Hz
+3 Phase Diesel
+MARINE GENERATOR
+| Q6800 Series | Engine features
+ John Deere Engine Base - EPA Tier III - 50/60 Hz
+ IMO Marpol Annex VI exempt (<130kW) - SCR not required
+ Cast-iron motor block
+ Diesel engine 4 strokes, 6 cylinders, 6800 cm3 [415 in3]
+ Gear driven valve train
+ Common-rail fuel injection
+ Automatic preheating system
+ Lifting eyelets
+Generator features
+ Leroy Somer alternator
+ Protection class: IP23
+ Insulation class: H
+ Voltage regulation
+ Interference suppression
+| GENSET WEIGHT | & DIMENSIONS | SI-2 Digital Control panel
+ Start & stop buttons
+| With |  Illustrated menu
+| Without | Soundshield
+ Display and management of engine parameters
+ Displaying and managing of generator parameters
+| Weight, kg [lbs] | 1485 [3274] | 1650 [3637,62]
+ Generator status indicator
+| Length, mm [in.] | 1940 [76,37"] | 2050 [80,70"]
+ Display of alerts and fault codes
+ History log (150 records)
+| Width, mm [in.] | 890 [35,03"] | 970 [38,18"] |  5 languages available
+| Height, mm [in.] | 1028 [40,47"] | 1080 [42,51"] |  Dimensions : 172 x 112 mm.
+Standard equipement
+ Bipolar 24 V Electric System
+ Wet exhaust
+ Heat exchanger
+| GENERATOR RATINGS |  Raw water pump with Neoprene rotor
+ Safeguards on the main parameters
+ Isolation
+| Genset | Volts
+| Phase Amps | kW/kVA | kW/kVA
+ Presetting for paralleling system
+| prp | ltp
+| 125ST50 | Optional Equipement
+| 230/400 | 3 | 216 | 123,2/154 | 123,2/154
+ Siphon break
+| 125WT50 |  Fuel pre-filter
+| 125ST60 | 120/208 | 425
+| 3 | 124,1/155 | 124,1/155
+| 125WT60 | 240/416 | 212
+PRP = Prime Running Power
+LTP = Limited Time Power
+1/4
+Q6800 Series
+MMAARRIINNEE GGEENNEERRAATTOORR
+| ENGINE GENERAL DATA | ENGINE ELECTRICAL SYSTEM
+| Prime Power hp: | 173 [50Hz] - 173 [60 Hz]
+| Battery recommended: | 100 Ah / 925 CCA
+| Air intake: Turbocharged and air-to-coolant aftercooled | Electrical Starter Motor: | 24 V/600 A
+| Compression ratio: | 16,7 :1
+| Command Panel provided: | SI-2
+| Valves per cylinder: | 2
+| Firing order: | 1-5-3-6-2-4
+| ALTERNATOR GENERAL | CHARACTERISTICS
+| Rotational direction flywheel side: | CCW
+| Rated speed rpm: | 1500 [50Hz] -1800 [60 Hz]
+| Brand: | Leroy Somer
+| Fuel injection pump: | HPCR
+| Model: | LSAM 44.3 L10
+| Governor type: | Electronic
+| Insulation Class: | H
+| Oil pressure at 1500-1800 rpm: | 328 kpa
+| Frequency: | 50-60 Hz
+| Max crankcase pressure: | 2 kPa | 8in.H2O
+| Standard protection: | IP23
+| Primary fuel filter: | 10 microns
+| Voltage regulation: | +/- 0,5 %
+| Secondary fuel filter: | 2 microns
+| Engine operating angle: | 25° Continuous
+| 35° Intermittent | FUEL
+| CONSUMPTION | vs. LOAD
+[l/h]
+| Oil pan capacity with filter: | 19.0 L | 20.0 U.S. qt.
+| Maximum recommended fuel lift | 2.4 m | 7.9 ft.
+| Load | 25 % | 50 % | 75 % | 100 % | 110 %
+| 50 Hz | 10,4 | 18,3 | 28 | 36,2 | 40,4
+| ENGINE COOLING SYSTEM | 60 Hz | 11,6 | 20 | 29,6 | 38 | 42
+| Aftercooling system: | Engine coolant
+| Seawater pump: | Bronze, Neoprene rotor
+| FUEL | CONSUMPTION
+| vs. LOAD | [U.S G/h]
+| Seawater pump flow: | 50 Hz:163 l/min - 43 gal/min
+| 60 Hz:192 l/min - 51 gal/min | Load | 25 % | 50 % | 75 % | 100 % | 110 %
+| Coolant pump type: | Belt-driven centrifugal pump | 50 Hz | 2,7 | 4,8 | 7,4 | 9,6 | 10,7
+| Exhaust manifold: | Fresh water cooled | 60 Hz | 3,1 | 5,3 | 7,8 | 10 | 11,1
+| Max exhaust gas temperature: | 432°C
+| Max seawater pump suction lift | 3.0 m | 10.0 ft. | POWER CLASS According to ISO 8528-1.
+Limited Time Power - Limited number of hours is of 500hrs
+| AIR INTAKE & EXHAUST SYSTEM | per year. Non-Variable Load. Applications not to exceed
+100 % of the Prime Power rating (no overload is allowed).
+| Engine air flow: | 50 Hz: 11,1 | m3/min | 392 ft3/min
+Prime Running Power - Unrestricted running time. Time at
+| 60 Hz: 14.3 | m3/min | 510 ft3/min | full load ≤ 500hrs/year. Load variation ≤ 75 % of rated power.
+| Intake manifold pressure: | 50 Hz:166 kPa - 24,1psi | 10 % overload is allowed for1hr every 12hrs.
+60 Hz:198 kPa - 287psi
+| Manifold air temp: | 50 Hz: 80°C/176°F | SHORE POWER 60Hz-ONE PHASE
+60 Hz: 88°C/191°F
+| Exhaust Gas Flow: | 50 Hz: 25.1 m3/min
+Complying with Ocean Going Vessels, the outputs of the
+| 60 Hz: 29.3 m3/min | NANNI Gensets are in accordance with the Shore Power 101
+at disposal on U.S marina docks, (and associated waters,
+Carribean, Pacific and other countries such as N.Z).
+Under this scheme, output delivered by Gensets is ‘‘Split
+Phase’’ 120/240 V-60 Hz [L1-N-L2]. The One Phase NANNI
+Genset range is set on this basis. Need for 120 V-60Hz/one
+phase-2 wires [L-N] voltage, must be forwarded to NANNI
+prior to placing an order. This paragraph does not apply to
+Star/Delta Gensets.
+2/4
+Q6800 Series
+MMAARRIINNEE GGEENNEERRAATTOORR
+| ADVANCED SI-2 DIGITAL CONTROL PANEL | ACCESSORIES
+ Genset controller for stand-by and prime-power
+|  All-in-one intuitive & powerful PC tool for configuration/ | Soundshield enclosure
+| monitoring/control, locally or remotely | Designed for highly effective soundproofing, for an easy
+|  Easy to install, configure and use | access of internal components maintenance or servicing.
+Brings lower service in maintaining components tidy at all
+times. Enclosure body is robust and is ensuring yet best
+safety available. Side connection panel includes connections
+for the following items:
+|  | Battery (positive and negative)
+|  | Ground binding post
+|  | Fuel inlet and return lines
+|  | Seawater inlet
+|  | Water-cooled exhaust outlet
+|  | Wiring power outlet easy access
+| KEY FUNCTIONS AND PROTECTIONS | 
+Circuit-breaker on front
+|  Stand-by and prime-power application in one unit | 
+Digital control panel surface mounted
+|  Backlit symbols | 
+Emergency switch
+|  Inbuild RS485 | 
+Easy to open cover panels by levers.
+ RTC with battery back-up (full calendar)
+|  Zero power mode | Siphon break
+|  True RMS measurement |  Siphon break is mandatory on Gensets installed below the
+|  Detailed history log with up to 350 records | vessel waterline. This device prevents direct siphoning of
+|  Dual Mutual Standby application support | seawater into the engine via exhaust line.
+|  Remote display |  To this, provision is made at the bottom of the genset to fit
+|  User setpoints and protections | inlet and outlet hoses lines.
+ 5 languages in the controller & Translator functionality
+|  User Access Management | Output power protection
+|  Ready for alternative configurations |  A heavy duty circuit breaker [C.E & U.L approved], protects
+the generator against extreme and adverse external
+overloads.
+POWER SUPPLY & OPERATING CONDITIONS
+|  Power supply range: 8-36 V D.C | Fuel prefilter
+|  Power consumption: 2.5W |  Fuel pre-filter and/or fuel-water separators are highly
+|  RTC Battery: 3 Volts replaceable | recommended in view to avoid consequences of depleted
+|  E-Stop Fusing: 10 A | or not complying fuel.
+|  Max Power Dissipation: 7W |  Depending of requirements and needs, do not hesitate to
+|  Protection degree: IP 65 | consult the Nanni Catalog of Accessories to find the best
+|  Operating temperature: -20 to + 70°C | suited prefilter or water-fuel separator.
+ Operativehumidity:95%non-condensing[EN60068-2-30]
+ Dash board foot-print: 172 x 112 mm.
+Raw water system
+ A sturdy sea water filter prevents debris from entering
+the cooling system and to cause damage to your Genset
+cooling system.
+ Donothesitatetoconsult theNanniCatalogofAccessories
+to find the best suited raw water system to ensure long life
+trouble free to your equipment.
+3/4
+Q6800 Series
+MARINE GENERATOR
+STANDALONE DIMENSIONS
+| 890 [35,03"] | 1940 [76,37"]
+1020 [40,16"]
+SOUNDPROOF DIMENSIONS
+2070 [81,50"]
+920 [36,22"]
+| F | 1080 [42,51"]
+| A | BC
+| DE | GH
+GENSET CONNECTIONS
+| A | Raw water inlet line Int diam:
+| mm [in] | 50 [2’’]
+| B-C | Min Fuel line Int diam:
+| mm [in] | 10 [0.39’’]
+| F | Exhaust connexion:
+| mm [in] | 125 [5’’]
+| D-E | Battery connexion
+| G-H | Electrical connector
+| Fuel std eletric pump max suction | lift:
+| m [in] | 2,4 [94,5"]
+| NOTE 1: Dimensions are shown in mm & [in.]. | AUTHORIZED DEALER
+| NOTE 2: This drawing is for reference only. Please | do not
+| use as installation planning. Refer to your nearest | NANNI
+local distributor for more detailed information.
+| NANNI INDUSTRIES S.A.S. | NANNI SRL
+| Technical data according to ISO 8528-1. This document is not contractual. Nanni reserves | 11, Avenue Abbé Mariotte | Via degli Olmetti, 44/A
+| the right to modify any of the characteristics stated in this document without notice, in a | 33260 La Teste - France | 00060 Formello - Roma - Italia
+| constant effort to improve the quality of its products. Images and illustrations may shown | Tel +33 (0)5 56 22 30 60 | Tel +39 06 30 88 42 51
+| non standard equipements. All combination of equipment & accessory are not available. | www.nannienergy.com | www.nannienergy.com
+DGBXXC01197
+4/4

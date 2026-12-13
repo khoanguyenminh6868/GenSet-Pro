@@ -1,0 +1,141 @@
+         EQUIPMENT
+
+NOVA
+
+nanni onboard vessel assistant
+
+Nanni electronic controls combine advanced marine
+electronics, ergonomic design and intelligent
+software to deliver exceptional precision, immediate
+responsiveness and uncompromising reliability.
+
+Built for any application, this complete control
+solution is available from N2.10 to N16CR3 engines.
+Every command is translated into a smooth and
+predictible movement.
+The modular architecture supports up to six control
+stations, with only one station active at a time.
+Use the Boost mode to perform and stay in control
+with the iAnchor mode.
+
+              Joystick                  Control head                  Joystick                  Control head
+
+Main station                                                                                                  Second station
+
+                        Junction boxes                                          Junction boxes
+
+                                                      Junction boxes                                          Thruster box
+
+Engine room                                            CAN to analog
+                                                       converter
+
+                                 Engine                                         Engine
+
+                        Gearbox                                                                 Gearbox
+
+                                                                                                              Thruster
+         EQUIPMENT
+
+Nova Control Head is a direct and precise
+engine and gearbox command with
+exceptional smoothness and comfort.
+Available for single or dual engine.
+
+FEATURES                                                   4 NAVIGATION MODES
+
+ Forward and reverse control                               Cruise
+ Calibration and diagnostic                                 Standard mode
+ “One button, one function”
+ Combined and independent trim control                     Warm-up
+ CAN communication                                          Allows the captain to increase engine speed while
+ Fault codes display                                        locking the transmission in neutral position.
+ Adjustable movement smoothness
+ Adaptive Gear Selection                                   Trolling
+ Optical sensor for neutral position detection              Regulates trolling valves through proportional valves.
+ Two position sensors per lever
+ IP67 protection                                           One lever mode
+ Single and dual engine version                             Allows you to enjoy the benefit of multi-engine
+                                                             operation with full shift and throttle control by operating
+                                                             a single lever.
+
+                                                 150.4 mm     NEUTRAL
+                                                              DETENT
+154.4 mm                                                                  ASTERN
+                                                                  AHEAD   DETENT
+                                                                  DETENT
+                                                                                  FULL SPEED
+                                                           FULL SPEED             ASTERN
+                                                           AHEAD
+44.7 mm
+         EQUIPMENT
+
+Nova Joystick allowing the user to manoeuvre
+in tight spaces with high precision and control
+of the entire vessel direction.
+
+FEATURES                                                4 NAVIGATION MODES
+
+ 360° control angle                                     Boost
+ Three-axis proportional contro                          For navigation with strong winds and currents
+ “One button, one function”
+ Engine speed regulation                                Thruster only
+ CAN communication                                       Control the thrusters without activating propulsion
+ IP67 protection
+                                                         iAnchor
+                                                          Stable and steamless station keeping to hold the
+                                                          vessel position. (Require a GPS signal)
+
+                                                         iDrift
+                                                          Control both drift speed and direction to maintain
+                                                          bow’s heading. Ideal for kite, bottom and wreck fishing.
+                                                          (Require a GPS signal)
+
+                 90 mm                          127 mm
+        45 mm
+                                         42 mm
+
+115 mm
+
+                                  65 mm
+
+                                  39 mm
+         EQUIPMENT
+
+EC3A CONTROL UNIT
+
+CHARACTERISTICS
+ ESGI processor
+ SAE J1939 et NMEA 2000 compatible
+ 2 propulsion lines per control unit
+ IP67 and IP69K
+ Operating Temperatures : -40°C to 120°C
+ Up to 4 digital voltage inputs
+ Up to 11 analog voltage inputs
+ 3 full CAN interfaces
+
+ANALOG INTERFACE
+
+OPTIONAL
+
+CHARACTERISTICS
+ CAN to analog output for throttle control
+ Voltage, Current, PWM and frequency outputs
+ Activate the onboard locking relay
+ IP67 protection
+ Operating voltages: 9 to 31 V DC
+ Dual-output version available
+
+ELECTROMECHANICAL ACTUATOR
+
+OPTIONAL
+
+CHARACTERISTICS
+ For gear engage on mechanical gearbox and throttle
+
+   command on mechanical engine
+ Bowden-cable interface
+ Force up to 260N
+ IP67 protection
+ Operating voltages: 9 to 31 volts
+ Integrated configuration display
+

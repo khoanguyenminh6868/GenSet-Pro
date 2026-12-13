@@ -1,0 +1,90 @@
+propulsion EnGinE
+N16.900 CR3
+spEcifications
+| Power at crankshaft | 662 kW [900 hp]
+| Engine base | Scania
+| Displacement | 16.4 l [1000.8 in3]
+| Fuel system | Extra High Pressure Injection (XPI)
+| Configuration | 8 cylinders in V
+| Air intake | Twin turbocharged
+with air-to-seawater aftercooler
+| Operation type | 4 stroke Diesel
+| Cooling | Closed cooling with heat exchanger
+and aftercooler
+| Bore & Stroke | 130
+| x | 154
+| mm | [5.1 x 6.1 in]
+| Max mounting angle | 12° Front up
+12° Front down
+| Compression ratio | 15.7 : 1
+| Alternator | 24 Volt
+100 Amp
+| Rated speed | 2300 rpm
+| Rating | M1.S
+| Idling speed | 600 rpm
+| Emission compliance | IMO Tier II
+NRMM 97/68/EC
+| Peak torque | 3299 Nm
+| Dry weight | 1660 kg [3659.7 lbs]
+| Peak storque speed | 1600 rpm
+N16.900 CR3
+662 kW [900 hp] at 2300 rpm
+| TECHNICAL DESCRIPTION | PERFORMANCE CURVES
+| ENGINE BLOCK | OPTIONAL SYSTEMS & ACCESSORIES
+POWER AT CRANKSHAFT
+|  Extra high pressure fuel injection system, |  Predisposition for SAE B hydraulic
+| pump | [hp]
+| XPI |  Axial front PTO | 900
+|  Twin Turbochargers |  Exhaust connections | 800
+|  Protection covers | 700
+|  Cabin heater | 600
+| FUEL SYSTEM |  Rigid mount | 500
+|  Scania Engine Management System, EMS |  Oil draining pump | 400
+|  Fuel pre-filter with water separator | 300
+|  Oil level sensor | 200
+|  Fuel filter |  Bilge pump | 100
+| LUBRICATION SYSTEM | 0
+| 1000 | 1200 | 1400 | 1600 | 1800 | 2000 | 2200 | 2400
+[rpm]
+|  Oil filter, full flow | RATINGS
+Power at crankshaft [hp]
+|  Centrifugal oil cleaner | M1.S | Power at calculated propeller load exp 3
+|  Oil cooler, integrated in block | 
+| Unlimited | TORQUE AT CRANKSHAFT
+|  Oil draining with plug |  | Load factor up to 80%
+[Nm]
+|  Shallow oil sump |  | Full power for no more than 1 hour out of | 3200
+|  Oil dipstick | each 3 hours of operation. | 3000
+| COOLING SYSTEM | 2800
+|  Sea water pump | TRANSMISSIONS | 2600
+| ELECTRICAL SYSTEM & INSTRUMENTATION | 
+| Contact your Nanni representative for | 2400
+|  Starter, 2-pole 7.0 kW | more details and availability about | 2200
+|  Alternator, 2-pole 24V / 100A | transmissions types and models range. | 1800
+| OTHER FEATURES | 1600
+| 1000 | 1200 | 1400 | 1600 | 1800 | 2000 | 2200 | 2400
+|  Flywheel SAE 14’’ | [rpm]
+|  Silumin flywheel housing, SAE 1 flange | FUEL CONSUMPTION
+|  Front-and-rear mounted engine brackets | [l/h]
+|  Closed crankcase ventilation | 160
+|  Air cleaners | 140
+|  Flexible engine mounts | 120
+|  Damper | 100
+80
+60
+40
+20
+0
+| 1000 | 1200 | 1400 | 1600 | 1800 | 2000 | 2200 | 2400
+[rpm]
+DIMENSIONS
+| NANNI INdUSTRIES S.A.S. | NANNI SRL | Technical data according to ISO 8665. This document is not
+| 11, Avenue Abbé Mariotte | Via degli Olmetti, 44/A
+contractual. Nanni reserves the right to modify any of the
+| 33260 La Teste - France | 00060 Formello - Roma - Italia
+characteristics stated in this document without notice, in a
+constant effort to improve the quality of its products. Images
+| Tel +33 (0)5 56 22 30 60 | Tel +39 06 30 88 42 51
+and illustrations may shown non standard equipements. All
+combination of equipment & accessory are not available.
+| www.nannienergy.com | www.nannienergy.com | DGBXXC01062B

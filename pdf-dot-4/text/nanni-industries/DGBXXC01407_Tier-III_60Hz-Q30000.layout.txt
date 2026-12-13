@@ -1,0 +1,191 @@
+MARINE GENERATOR                                                      920WT60 - 920ST60 - 60 Hz
+                                                                             3 Phase Diesel - Tier III
+
+Q30000 Series                                                         General Characteristics
+                                                                       Designed, Assembled and Tested by NANNI.
+                                                                       Standard arrangement with 2-bearing motor and
+
+                                                                         alternator, connected by a clutch housing and resiliently
+                                                                         supported on the support frame.
+                                                                       Common Rail Electronic Injection.
+                                                                       Integrated lubrication system with extraction pump.
+                                                                       Motor-integrated raw water cooling with pump, heat
+                                                                         exchanger and expansion tank.
+                                                                       Control box with 3-meter cable for flexible installation in
+                                                                         engine compartment.
+
+GENSET WEIGHT & DIMENSIONS                                            Engine features
+                                                                       MAN Engine Base - EPA Tier III - 60 Hz
+Weight, kg [lbs]      Without             With                         Cast-iron motor block
+Length, mm [in.]   Soundshield       Soundshield                       Diesel engine 4 strokes, 12 cylinders, 29620 cm3
+Width, mm [in.]
+Height, mm [in.]  6600 [14550,51]   8254 [18196,96]                      [1807,52 in3]
+                   4000 [157,48’’]   5000 [196,85’’]                   Gear driven valve train
+                   1750 [68,89’’]    1750 [68,89’’]                    Common-rail fuel injection with high pressure pump
+                   1500 [59,06’’]    1860 [73,22’’]                    Automatic preheating system
+                                                                       Lifting eyelets
+GENERATOR RATINGS
+                                                                      Generator features
+Genset  Volts              Phases  Amps per   kWe/kVA                  Leroy Somer alternator
+                                     Phase       PRP                   Protection class: IP44
+920ST60 440-480-690           3                                        Insulation class: H
+920WT60 440-480-690           3      1084    920/1150                  Voltage regulation
+                                     1084    920/1150                  Interference suppression
+
+Cos Phi = 0,8                                                         Standard equipement
+PRP = Prime Running Power                                              Bipolar 24 Volts Electric system
+                                                                       Wet Exhaust
+POWER CLASS According to ISO 8528-1.                                   Heat Exchanger
+                                                                       Raw water Pump with neoprene rotor
+Prime Running Power - Unrestricted running time. Time at full          Safeguards on the main parameters
+load ≤ 5500hrs/year. Load variation ≤ 75 % of rated power. 10 %        Pressetting for paralleling system
+overload is allowed for 1hr every 12hrs.
+                                                                      Optional Equipement
+                                                                       Pneumatic Air start
+                                                                       Vessel-side cooling (HT and LT systems)
+                                                                       Exhaust compensator and silencer
+                                                                       Alternator heating
+                                                                       Winding temperature sensors
+                                                                       Alternator repair kit (Diodes, AVR, Varistor)
+                                                                       Set of alternator bearings
+                                                                       Set of filters (Air, Fuel, & Engine Oil)
+                                                                       Warranty extension
+                                                                       System Commissioning
+                                                                       Support & After Sales by NANNI
+                                                                       Sound shield cabin
+                                                                       Double resilient mouting
+
+                                                                 1/4
+                                                                       Q30000 Series
+
+MARINE GENERATOR
+
+PERFORMANCE DATA ENGINE 60 Hz                    ENGINE ELECTRICAL SYSTEM
+                                                 Battery recommended:
+Genset model                  920ST60 - 920WT60  Electrical Starter Motor:   2x12 V /145 Ah / 800 CCA
+Rated Power 100% (kW)                      960   Engine Alternator:                   24 V/7,0 kW
+Max Power 110% (kW)                       1056
+Speed (rpm)                               1800                              Three phase 28 V/120 A
+Bore (mm)                                  138
+Stroke (mm)                                165   ALTERNATOR GENERAL CHARACTERISTICS
+Displacement (liters)                     29,62
+Rated torque (Nm)                         5096   Brand:                                                Leroy Somer
+Compression ratio                          17:1
+Mean effect pressure (bar)                 21,6  Model type:                                           LSAM
+Mean piston speed (m/s)                     9,9
+                                                 Insulation Class:                                     H
+
+                                                 Frequency:                                            60 Hz
+
+                                                 Standard protection:                                  IP44
+
+                                                 Voltage regulation:                                   +/- 0,5 %
+
+COMBUSTION PARAMETERS ENGINE 60 Hz
+
+Genset model                  920ST60 - 920WT60
+
+Intake air temp (°C)                45           FUEL AND UREA CONSUMPTIONS vs. LOAD
+
+Intake air vacuum (mbar)       30/60
+
+Intake volume flow (m3/h)      4100
+
+Air temp before cooler (°C)    228
+
+Air temp after cooler (°C)          50
+
+Exhaust gas temp (°C)          440
+
+Exhaust gas vol flow (m3/h)    9200
+
+Exhaust gas mas flow (kg/h)    4900
+
+Exhaust back pressure (mbar)   20/80
+
+                                                         *Regarding Diesel fuel density of 850 kg/m3.
+                                                 2/4
+                                                                   Q30000 Series
+
+MARINE GENERATOR
+
+ADVANCED DIGITAL CONTROL PANEL                                     ACCESSORIES
+
+ Marine certified hardware                                        Soundshield enclosure
+ Resilience to marine environment                                  Ease of handling
+ Genset controller for stand-by and prime-power                    Ease of installation
+ All-in-one intuitive & powerful PC tool for configuration/        Soundproofed less than 70dB
+                                                                    Complete disassembly
+   monitoring/control, locally or remotely
+ Easy to install, configure and use                               Siphon break
+                                                                    Siphon break is mandatory on Gensets installed below the
+KEY FUNCTIONS AND PROTECTIONS
+                                                                      vessel waterline. This device prevents direct siphoning of
+ Stand-by and prime-power application in one unit                    seawater into the engine via exhaust line.
+ TFT 5” LCD Panel (800 x 400 px)                                   To this, provision is made at the bottom of the genset to fit
+ Possibility of screens customization (Screen Editor)                inlet and outlet hoses lines.
+ Inbuild RS485
+ Ethernet Port 10/100 Mbit RJ45                                   Output power protection
+ Plug and Play Operation                                           A heavy duty circuit breaker [C.E & U.L approved], protects
+ 5 Configurable user buttons under the screen
+ Trends monitoring screen (up to 4 channels)                         the generator against extreme and adverse external
+ Communication with Controler via Ethernet                           overloads.
+ User setpoints and protections
+ Multilanguage                                                    Fuel prefilter
+ One analog input, one binary output                               Fuel pre-filter and/or fuel-water separators are highly
+ Compatible with InteliGen 1000 Marine and InteliMains
+                                                                      recommended in view to avoid consequences of depleted
+   1010 Marine controllers                                            or not complying fuel.
+                                                                    Depending of requirements and needs, do not hesitate to
+POWER SUPPLY & OPERATING CONDITIONS                                   consult the Nanni Catalog of Accessories to find the best
+                                                                      suited prefilter or water-fuel separator.
+ Power supply range: 8-36 V D.C
+ Power consumption: 6 W                                           Raw water system
+ Front Panel protection: IP 65                                     A sturdy sea water filter prevents debris from entering
+ Vibration:5-25 Hz, +/- 1,6 mm. 25-100 Hz a = 4g
+ Operating temperature: -20 to + 70°C                                the cooling system and to cause damage to your Genset
+ Operative humidity: 95 % non-condensing [EN 60068-2-30]             cooling system.
+ Dash board foot-print: 187 x 132 mm.                              Do not hesitate to consult the Nanni Catalog of Accessories
+                                                                      to find the best suited raw water system to ensure long life
+                                                                      trouble free to your equipment.
+
+                                                              3/4
+                                                                                                                                                   Q30000 Series
+
+MARINE GENERATOR
+ SOUNDSHIELD AND STANDALONE DIMENSIONS
+
+                                                                                                                         920WT60                   4000
+                                                                                                                         Lenght (L), mm            1500
+                                                                                                                         Height (H), mm            1750
+                                                                                                                         Width (W), mm             6600
+                                                                                                                         Dry Weight, kg
+                                                                                                                                                   5000
+                                                                                                                         920ST60                   1860
+                                                                                                                         Lenght (L), mm            1750
+                                                                                                                         Height (H), mm            8254
+                                                                                                                         Width (W), mm
+                                                                                                                         Dry Weight, kg
+
+GENSET CONNECTIONS                                  80 [3,15’’]
+                                                    20 [0,78’’]
+Raw water inlet line Int diam mm [in]:          2x100 [2x3,93’’]
+Min Fuel line Int diam mm [in]:                    2,4 [94,5"]
+Exhaust connexion mm [in]:
+Fuel std eletric pump max suction lift m [in]:
+
+NOTE 1: Dimensions are shown in mm & [in.].                                                                              AUTHORIZED DEALER
+
+NOTE 2: This drawing is for reference only. Please do not
+use as installation planning. Refer to your nearest NANNI
+local distributor for more detailed information.
+
+Technical data according to ISO 8528-1. This document is not contractual. Nanni reserves                                 NANNI INDUSTRIES S.A.S.   NANNI SRL
+the right to modify any of the characteristics stated in this document without notice, in a                              11, Avenue Abbé Mariotte  Via degli Olmetti, 44
+constant effort to improve the quality of its products. Images and illustrations may shown                               33260 La Teste - France   00060 Formello - Roma - Italia
+non standard equipements. All combination of equipment & accessory are not available.                                    Tel +33 (0)5 56 22 30 60  Tel +39 06 30 88 42 51
+                                                                                                                         www.nannienergy.com       www.nannienergy.com
+                                                                                                      DGBXXC011407
+
+                                                                                                                    4/4
+

@@ -1,0 +1,121 @@
+| Technical data sheet | 07.07.2022
+| Marine diesel engine | (Version 2)
+D2862LE483
+Performance data ¹
+| Rated power | 1066
+kW
+| Rated power | 1450
+PS
+| Speed | 2100
+rpm
+| Bore/Stroke | 128/157
+mm
+| Displacement | 24,24
+liter
+| Rated torque | 4847
+Nm
+| Maximum torque | 5355
+Nm
+| at speed | 1100-1800
+rpm
+| Compression ratio [ε] | 17,0 | :1
+| Mean effective pressure | 25,13
+bar
+| Mean piston speed | 10,99
+m/s
+Consumption data ²
+| Specific fuel consumption ¹ | 201
+g/kWh
+The engine illustrated may not entirely be
+| Absolute fuel consumption ¹ | 255
+| l/h | identical to production standard engine
+| Lowest fuel consumption ³ | 203
+g/kWh
+Engine description
+| Application | Main propulsion diesel for ships with fixed pitch propeller or variable pitch propeller
+Operation profile up to 3000 hours per year at a maximum of 20 % of time at full load | average load < 50 %
+| Construction | four-stroke marine diesel engine, direct injection, SAE 1 flywheel housing
+| Cylinders | 12 cylinders in V-arrangement, single cylinder heads with wet replaceable cylinder liners
+| Air system | two-stage turbocharger with charge air intercooler and wastegate
+| Cooling system | seawater cooled charge air cooler and plate heat exchanger by impeller pump
+| Oil system | force-feed lubrication by gear pump, lubricating oil cooler in cooling water circuit of the engine
+| Fuel system | Common Rail injection system with EDC17 control, fuel to DIN EN 590
+| Auxiliary PTO | PTO for hydraulic pump 16 cm³ (180 Nm), front-PTO by crank shaft extension
+| Alternator | Three phase generator with rectifier and transistorized governor, 28V, 120A
+| Starting system | solenoid operated electric starter, 24V, 7.0kW
+| Service | oil change interval 500 operating hours, average TBO 12.000 operating hours*
+| Classification | engine according to classification requirements available => see MAN Marine Configurator
+| Exhaust status | IMO Tier II
+| ¹ Values at rated power | D2862LE483
+| ² Diesel fuel according to DIN EN 590 (tolerance +5% - | ISO 3046)
+³ Values on propeller curve
+| *TBO 12.000 operating hours for non or low particulate | matters (PM)
+| regulated jurisdictions (IMO, | Canada,
+| EU | Stage
+IIIA)
+| MAN Marine Sales Engineering | Printed by : b4002
+| service-marine-engineering@man.eu | page 1 of 2 | Date : 07.07.2022
+D2862LE483
+| A - overall width............ | 1153
+mm
+| B - overall length........... | 2139
+mm
+| C - overall height........... | 1272
+mm
+| D - above crank shaft.... | 808
+mm
+| E - length to flywheel.... | 1658
+mm
+| Engine weight (dry)....... | 2420
+kg
+| Combustion parameters ¹ | Heat balance ¹
+| Intake air temperature (max.) | 45
+| °C | Exhaust gas heat | 590
+kW
+| Intake air vacuum (min/max) | 30/60
+| mbar | Cooling water heat | 670
+kW
+| Intake air volume flow | 4920
+| m³/h | Intercooler heat | 200
+kW
+| Radiation heat | 39
+kW
+| Exhaust | gas temperature | 379
+°C
+| Exhaust | gas volume flow | 10800
+| m³/h | Noise emission (sound
+| power) | ¹
+| Exhaust | gas mass flow | 5670
+| kg/h | Engine surface noise (Lwa) | 126,8
+dB(A)
+| Exhaust | back pressure (min/max) | 20/80
+| mbar | Free exhaust noise (Lwa) | 122,9
+dB(A)
+Specific fuel consumption²
+250
+240
+230
+| [g/kWh] | 220
+210
+200
+190
+180
+| 600 | 700 | 800 | 900 | 1000 | 1100 | 1200 | 1300 1400 1500 | 1600 | 1700 | 1800 | 1900 | 2000 | 2100
+Speed [rpm]
+| full load curve | propeller curve
+| < | The rated power is based on reference conditions according to ISO 3046-1 | (2002)
+>
+| < | Intake air temperature, max. 45°C | sea water temperature, max. 32°C >
+| < | Barometric pressure 1000 mbar | air humidity 60% >
+| < | Exponent for propeller curve 2,7 >
+| < | Engine specifications are subjected to change without prior notice >
+¹ Values at rated power
+| ² Diesel fuel according to DIN EN 590 (tolerance +5% - | ISO 3046)
+³ Values on propeller curve
+| *TBO 12.000 operating hours for non or low particulate | matters (PM)
+| regulated jurisdictions | (IMO,
+| Canada, | EU
+| Stage | IIIA)
+| MAN Marine Sales Engineering | Printed | by : b4002
+| service-marine-engineering@man.eu | page 2 of 2
+| Date : | 07.07.2022

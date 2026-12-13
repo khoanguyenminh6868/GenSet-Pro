@@ -1,0 +1,101 @@
+propulsion EnGinE
+
+N16.1000 CR3
+
+spEcifications
+
+Power at crankshaft               736 kW [1000 hp]        Engine base                                                Scania
+Displacement                      16.4 l [1000.8 in3]     Fuel system
+Configuration                                             Air intake            Extra High Pressure Injection (XPI)
+Operation type                       8 cylinders in V     Cooling
+Bore & Stroke                         4 stroke Diesel     Max mounting angle                         Twin turbocharged
+Compression ratio    130 x 154 mm [5.1 x 6.1 in]          Alternator              with air-to-seawater after cooler
+Rated speed                                               Rating               Closed cooling with heat exchanger
+                                                15.7 : 1
+Idling speed                                 2300 rpm     Emission compliance                             and aftercooler
+                                                          Dry weight                                          12° Front up
+Peak torque                                   600 rpm
+Peak torque speed                                                                                         12° Front down
+                                             3665 Nm                                                                 24 Volt
+                                             1600 rpm
+                                                                                                                   100 Amp
+                                                                                                                        M5.L
+                                                                                                                        M6.S
+
+                                                                                                                  US Tier III
+                                                                                                                       RCD2
+
+                                                                                                   1660 kg [3659.7 lbs]
+N16.1000 CR3
+
+736 kW [1000 hp] at 2300 rpm
+
+TECHNICAL DESCRIPTION                                                                       PERFORMANCE CURVES
+
+ ENGINE BLOCK                                  OpTIONAL SYSTEMS & ACCESSORIES               pOWER AT CRANKSHAFT
+  Extra high pressure fuel injection system,   Predisposition for SAE B hydraulic pump
+                                                Axial front PTO                             [hp]     1200  1400  1600 1800   2000                2200 2400
+    XPI                                         Exhaust connections                        1000                                                            [rpm]
+  Twin Turbochargers                           Cabin heater
+  Protection covers                            Rigid mounts                                900                                                  2200 2400
+ FUEL SYSTEM                                    Oil draining pump                           800                                                            [rpm]
+  Scania Engine Management System, EMS         Oil level sensor                            700
+  Fuel pre-filter with water separator         Bilge pump                                  600                                                  2200 2400
+  Fuel filter                                                                               500                                                            [rpm]
+ LUBRICATION SYSTEM                            RATINGS                                       400
+  Oil filter, full flow                                                                     300
+  Centrifugal oil cleaner                     M5.L                                          200
+  Oil cooler, integrated in block              Up to 2000 hours per year                   100
+  Oil draining with plug                       Load factor up to 77%
+  Shallow oil sump                             Full power for no more than 1 hour out of       0
+  Oil dipstick                                                                                 1000
+ COOLING SYSTEM                                   each 6 hours of operation.
+  Sea water pump                              M6.S                                                   Power at crankshaft [hp]
+ ELECTRICAL SYSTEM & INSTRUMENTATION            Up to 500 hours per year                             Power at calculated propeller load exp 2.5
+  Starter, 2-pole 7.0 kW                       Load factor up to 50%
+  Alternator, 2-pole 24V / 100A                Full power for no more than 1 hour out of  TORQUE AT CRANKSHAFT
+OTHER FEATURES
+  Flywheel SAE 14’’                              each 12 hours of operation.               [Nm]      1200  1400  1600 1800   2000
+  Silumin flywheel housing, SAE 1 flange                                                   3600
+  Front-and-rear mounted engine brackets      TRANSMISSIONS                                3400
+  Closed crankcase ventilation                                                             3200
+  Air cleaners                                 Contact your Nanni representative for      3000
+  Flexible engine mounts                         more details and availability about       2800
+  Damper                                         transmissions types and models range.     2600
+                                                                                            2400
+                                                                                            2200
+                                                                                            2000
+                                                                                            1800
+                                                                                            1600
+
+                                                                                                1000
+
+                                                                                            FUEL CONSUMpTION      1600  1800  2000
+
+                                                                                             [l/h]
+                                                                                             200
+                                                                                             180
+                                                                                             160
+                                                                                             140
+                                                                                             120
+                                                                                             100
+
+                                                                                              80
+                                                                                              60
+                                                                                              40
+                                                                                              20
+
+                                                                                                0
+                                                                                                1000 1200 1400
+
+DIMENSIONS
+
+NANNI INdUSTRIES S.A.S.                        NANNI SRL                                                    Technical data according to ISO 8665. This document is not
+                                                                                                            contractual. Nanni reserves the right to modify any of the
+11, Avenue Abbé Mariotte                       Via degli Olmetti, 44/A                                      characteristics stated in this document without notice, in a
+33260 La Teste - France                        00060 Formello - Roma - Italia                               constant effort to improve the quality of its products. Images
+Tel +33 (0)5 56 22 30 60                       Tel +39 06 30 88 42 51                                       and illustrations may shown non standard equipements. All
+                                                                                                            combination of equipment & accessory are not available.
+www.nannienergy.com                            www.nannienergy.com
+                                                                                                                                                         DGBXXC01064B
+

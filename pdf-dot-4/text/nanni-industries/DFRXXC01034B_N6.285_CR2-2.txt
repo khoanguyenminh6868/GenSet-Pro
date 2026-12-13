@@ -1,0 +1,87 @@
+MOTEUR DE pROpUlsiOn
+N6.285 CR2
+spÉcificaTiOns
+| Puissance au vilebrequin | 209 kW [284 cv]
+| Base moteur | John Deere
+Injection directe
+| Cylindrée | 6.8 l [415 in3]
+| Système d’injection | Haute pression à Rampe Commune
+Contrôlée électroniquement
+| Configuration | 6 cylindres en ligne
+| Air intake | Turbocompresseur
+| Air | d’admission refroidi par eau de mer
+| Type | 4 temps Diesel
+| Cooling | Circuit de refroidissement fermé
+avec échangeur de chaleur
+| Alésage & Course | 106.4
+| x | 127 mm [4.19 x 5 in]
+| Angle d’installation | 0° Volant vers le bas
+| maxi | 12° Volant vers le haut
+| tTaux de compression | 16.3 : 1
+| Alternateur | 24 Volt
+50 Amp
+| Régime nominal | 2500 tr/min
+| Classe d’application | M2
+| Régime ralenti | 600 tr/min
+IMO Marpol Annex VI
+| Norme d’émissions | NRMM (97/68/EC) Tier 3
+| Couple maxi | 1100 Nm | EPA marine Tier 3
+RCD2 2013/53/EU
+| Régime couple maxi | 1800 tr/min
+| Poids à sec | 735 kg [1620 lbs]
+N6.285 CR2
+209 kW [284 cv] à 2500 tr/min
+COURBES
+| DESCRIPTION TECHNIQUE | PUISSANCE AU VILEBREQUIN
+| BLoC motEUR | EQUIPEmENtS oPtIoNNELS & ACCESSoIRES
+[cv]
+|  Chemises humides remplaçables |  Adaptation Keel cooling | 280
+|  4 Soupapes par cylindre |  Coude d’échappement sec | 240
+|  Collecteur d’échappement refroidi par eau |  Système de propulsion complet | 200
+| SyStèmE d’INjECtIoN |  Kits d’adaptation pour transmissions | 160
+|  Filtre à carburant primaire & secondaire |  Commandes d’accélération et d’inversion | 120
+|  Réchauffeur de carburant | de marche | 80
+|  Système d’injection à Rampe Commune |  Instrumentation additionnelle & rallonge | 40
+| SyStèmE dE LUBRIfICAtIoN | de câble | 0
+|  Filtre à huile remplaçable type full-flow |  Supports moteur rigides | 1000 | 1250 | 1500 | 1750 | 2000 | 2250 | 2500
+| Puissance au vilebrequin [cv] | [tr/min]
+|  Jauge de niveau d’huile |  Prise de force | Puissance à l’hélice calculée pour charge exp 3
+|  Refroidisseur d’huile | CoUPLE AU VILEBREQUIN
+| SyStèmE dE REfRoIdISSEmENt | CLASSE D’APPLICATION
+[Nm]
+|  Circuit de refroidissement fermé avec |  Jusqu’à 5000 heures par an | 1120
+| échangeur de chaleur |  Facteur de charge jusqu’à 65% | 1040
+|  Pompe à eau brute entraînée par pignons |  Utilisation de la puissance maximale au | 960
+|  Pompe de circulation de liquide de | maximum 16 heures toutes les 24 heures | 880
+| refroidissement | de fonctionnement. Le temps d’utilisation | 800
+|  Coude d’échappement refroidi par eau | restant sans dépasser le régime de | 720
+| SyStèmE éLECtRIQUE & INStRUmENtAtIoN | croisière | 640
+|  Alternateur 24 V / 50 A | 560
+|  Démarreur 24 V | TRANSMISSIONS | 1000 | 1250 | 1500 | 1750 | 2000 | 2250 | 2500
+| Instrumentation complète avec | [tr/min]
+|  | 
+| Contactez votre représentant Nanni pour | CoNSommAtIoN
+dE CARBURANt
+| commutateur Start/Stop à clé et | plus d’informations sur la disponibilité
+| alarmes | des différents modèles de transmission.
+[l/h]
+|  Rallonge de câble avec connecteurs | 60
+| plug-and-play | 50
+| AdmISSIoN | 40
+|  Turbocompresseur | 30
+|  Air d’admission refroidi par eau de mer | 20
+| AUtRES CARACtéRIStIQUES | 10
+|  Volant moteur SAE 3 | 0
+|  Suspensions souples | 1000 | 1250 | 1500 | 1750 | 2000 | 2250 | 2500
+|  Poulie Damper | [tr:min]
+DIMENSIONS
+| NANNI INdUStRIES S.A.S. | NANNI SRL | Spécifications selon ISO 8665. Document non contractuel.
+| 11, Avenue Abbé Mariotte | Via degli Olmetti, 44/A
+Soucieuse d’améliorer la qualité de ses produits, Nanni se
+réserve le droit de modifier, sans préavis, toutes caractéris-
+| 33260 La Teste - France | 00060 Formello - Roma - Italia
+tiques énoncées dans ce document. Les images et schémas
+peuvent représenter des éléments non-standards. Toutes
+| Tel +33 (0)5 56 22 30 60 | Tel +39 06 30 88 42 51
+les combinaisons d’équipements ne sont pas disponibles
+| www.nannienergy.com | www.nannienergy.com | DFRXXC01034B
