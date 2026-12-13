@@ -1,0 +1,277 @@
+                        HC6V船用主机型谱 Model list for HC6V main                    diesel engine  for marine
+
+              功率/转速Power/Speed 吸气方式Aspiration                 排量     净重            长×宽×高      飞轮规格 飞轮壳规格          船检认证Ship          性能
+                                                                               Length×Width×  Flywheel Flywheel   certification  Performan
+    柴油机型号     （kW/r/min）                 type                 Displacemen Net                                     of inspection
+       Model                                                                     Height（mm）      size House size                      ce
+              标定点       一小时                                   t（L）   Weight
+HC6V/150C-15                                                         （kg）
+HC6V/190C-15  Prime Power Standby Power
+HC6V/240C-15
+HC6V/270C-15  110/1500  121/1548                 增压中冷         11.91  1100                     14〞  SAE1           ZY、CCS         主机 Main
+HC6V/280C-15  139/1500                   Turbocharged inter-  11.91          1484×1050×1468   14〞  SAE1           ZY、CCS           Engine
+HC6V/300C-15  176/1500  153/1548                              11.91                           14〞  SAE1           ZY、CCS
+HC6V/350C-15  198/1500  194/1548                  cooled      11.91  1100                     14〞  SAE1           ZY、CCS         主机 Main
+HC6V/390C-15  206/1500  218/1548                 增压中冷         11.91          1484×1050×1468   14〞  SAE1           ZY、CCS           Engine
+HC6V/420C-15  220/1500  227/1548         Turbocharged inter-  11.91                           14〞  SAE1           ZY、CCS
+HC6V/150C-18  257/1500  242/1548                  cooled      11.91  1100                     14〞  SAE1           ZY、CCS         主机 Main
+              286/1500  283/1548                 增压中冷         11.91          1484×1050×1468   14〞  SAE1           ZY、CCS           Engine
+              309/1500  315/1548         Turbocharged inter-  11.91                           14〞  SAE1           ZY、CCS
+              110/1800  340/1548                  cooled      11.91  1100                     14〞  SAE1           ZY、CCS         主机 Main
+                        121/1858                 增压中冷                        1484×1050×1468                                        Engine
+                                         Turbocharged inter-
+                                                  cooled             1100                                                        主机 Main
+                                                 增压中冷                        1484×1050×1468                                        Engine
+                                         Turbocharged inter-
+                                                  cooled             1100                                                        主机 Main
+                                                 增压中冷                        1484×1050×1468                                        Engine
+                                         Turbocharged inter-
+                                                  cooled             1100                                                        主机 Main
+                                                 增压中冷                        1484×1050×1468                                        Engine
+                                         Turbocharged inter-
+                                                  cooled             1100                                                        主机 Main
+                                                 增压中冷                        1484×1050×1468                                        Engine
+                                         Turbocharged inter-
+                                                  cooled             1100                                                        主机 Main
+                                                 增压中冷                        1484×1050×1468                                        Engine
+                                         Turbocharged inter-
+                                                  cooled             1100                                                        主机 Main
+                                                 增压中冷                        1484×1050×1468                                        Engine
+                                         Turbocharged inter-
+                                                  cooled
+HC6V/190C-18  139/1800  194/1858          增压中冷         11.91  1100                    14〞  SAE1  ZY、CCS  主机 Main
+HC6V/240C-18  176/1800  218/1858  Turbocharged inter-  11.91          1484×1050×1468  14〞  SAE1  ZY、CCS    Engine
+HC6V/270C-18  198/1800  227/1858                       11.91                          14〞  SAE1  ZY、CCS
+HC6V/280C-18  206/1800  227/1858           cooled      11.91  1100                    14〞  SAE1  ZY、CCS  主机 Main
+HC6V/300C-18  220/1800  242/1858          增压中冷         11.91          1484×1050×1468  14〞  SAE1  ZY、CCS    Engine
+HC6V/350C-18  257/1800  283/1858  Turbocharged inter-  11.91                          14〞  SAE1  ZY、CCS
+HC6V/390C-18  286/1800  315/1858           cooled      11.91  1100                    14〞  SAE1  ZY、CCS  主机 Main
+HC6V/420C-18  309/1800  340/1858          增压中冷         11.91          1484×1050×1468  14〞  SAE1  ZY、CCS    Engine
+HC6V/460C-18  338/1800  372/1858  Turbocharged inter-  11.91                          14〞  SAE1  ZY、CCS
+                                           cooled             1100                                       主机 Main
+                                          增压中冷                        1484×1050×1468                       Engine
+                                  Turbocharged inter-
+                                           cooled             1100                                       主机 Main
+                                          增压中冷                        1484×1050×1468                       Engine
+                                  Turbocharged inter-
+                                           cooled             1100                                       主机 Main
+                                          增压中冷                        1484×1050×1468                       Engine
+                                  Turbocharged inter-
+                                           cooled             1100                                       主机 Main
+                                          增压中冷                        1484×1050×1468                       Engine
+                                  Turbocharged inter-
+                                           cooled             1100                                       主机 Main
+                                          增压中冷                        1484×1050×1468                       Engine
+                                  Turbocharged inter-
+                                           cooled             1100                                       主机 Main
+                                          增压中冷                        1484×1050×1468                       Engine
+                                  Turbocharged inter-
+                                           cooled
+
+                        HC6V船用辅机型谱 Model list for HC6V auxiliary diesel engine for marine
+
+              功率/转速Power/Speed 吸气方式Aspiration          排量     净重 长×宽×高 飞轮规格 飞轮壳规格 船检认证Ship 性能
+
+柴油机型号         （kW/r/min）          type                 Displacemen Net Length×Width× Flywheel Flywheel certification Performan
+    柴油机型号     标定点       一小时                                   t（L）   Weight Height（mm） size House size of inspection ce
+       Model                                                  11.91  （kg）
+              Prime Power Standby Power                       11.91
+HC6V/300D-15                                                  11.91
+HC6V/350D-15  220/1500  242/1500                 增压中冷         11.91  1100                    14〞  SAE1  ZY、CCS     辅机
+HC6V/390D-15  257/1500  283/1500         Turbocharged inter-  11.91          1484×1050×1468  14〞  SAE1  ZY、CCS  Auxilia-
+HC6V/420D-15  286/1500  315/1500                              11.91                          14〞  SAE1  ZY、CCS
+HC6V/449D-15  309/1500  340/1500                  cooled      11.91  1100                    14〞  SAE1  ZY、CCS      ry
+HC6V/300D-18  330/1500  363/1500                 增压中冷         11.91          1484×1050×1468  14〞  SAE1  ZY、CCS     辅机
+HC6V/350D-18  220/1800  242/1800         Turbocharged inter-  11.91                          14〞  SAE1  ZY、CCS  Auxilia-
+HC6V/390D-18  257/1800  283/1800                  cooled      11.91  1100                    14〞  SAE1  ZY、CCS      ry
+HC6V/420D-18  286/1800  315/1800                 增压中冷                        1484×1050×1468  14〞  SAE1  ZY、CCS     辅机
+HC6V/460D-18  309/1800  340/1800         Turbocharged inter-                                 14〞  SAE1  ZY、CCS  Auxilia-
+              338/1800  372/1800                  cooled             1100                    14〞  SAE1  ZY、CCS      ry
+                                                 增压中冷                        1484×1050×1468                        辅机
+                                         Turbocharged inter-                                                    Auxilia-
+                                                  cooled             1100                                           ry
+                                                 增压中冷                        1484×1050×1468                        辅机
+                                         Turbocharged inter-                                                    Auxilia-
+                                                  cooled             1100                                           ry
+                                                 增压中冷                        1484×1050×1468                        辅机
+                                         Turbocharged inter-                                                    Auxilia-
+                                                  cooled             1100                                           ry
+                                                 增压中冷                        1484×1050×1468                        辅机
+                                         Turbocharged inter-                                                    Auxilia-
+                                                  cooled             1100                                           ry
+                                                 增压中冷                        1484×1050×1468                        辅机
+                                         Turbocharged inter-                                                    Auxilia-
+                                                  cooled             1100                                           ry
+                                                 增压中冷                        1484×1050×1468                        辅机
+                                         Turbocharged inter-                                                    Auxilia-
+                                                  cooled             1100                                           ry
+                                                 增压中冷                        1484×1050×1468                        辅机
+                                         Turbocharged inter-                                                    Auxilia-
+                                                  cooled                                                            ry
+                        HC8V船用主机型谱 Model list for HC8V main diesel engine for marine
+
+              功率/转速Power/Speed 吸气方式Aspiration                 排量     净重 长×宽×高 飞轮规格 飞轮壳规格                       船检认证Ship          性能
+                                                                                                               certification  Performan
+    柴油机型号     （kW/r/min）                 type                 Displacemen Net Length×Width× Flywheel Flywheel  of inspection
+       Model                                                                                                                       ce
+              标定点       一小时                                   t（L）   Weight  Height（mm）      size House size
+HC8V/150C-15                                                         （kg）
+HC8V/190C-15  Prime Power Standby Power
+HC8V/240C-15
+HC8V/270C-15  110/1500  121/1548                 增压中冷         15.88  1300                    14〞  SAE1         ZY、CCS         主机 Main
+HC8V/280C-15  139/1500                   Turbocharged inter-  15.88          1727×1119×1204  14〞  SAE1         ZY、CCS           Engine
+HC8V/300C-15  176/1500  153/1548                              15.88                          14〞  SAE1         ZY、CCS
+HC8V/350C-15  198/1500  194/1548                  cooled      15.88  1300                    14〞  SAE1         ZY、CCS         主机 Main
+HC8V/380C-15  206/1500  218/1548                 增压中冷         15.88          1727×1119×1204  14〞  SAE1         ZY、CCS           Engine
+HC8V/460C-15  220/1500  227/1548         Turbocharged inter-  15.88                          14〞  SAE1         ZY、CCS
+              257/1500  242/1548                  cooled      15.88  1300                    14〞  SAE1         ZY、CCS         主机 Main
+              279/1500  283/1548                 增压中冷         15.88          1727×1119×1204  14〞  SAE1         ZY、CCS           Engine
+              338/1500  307/1548         Turbocharged inter-  15.88                          14〞  SAE1         ZY、CCS
+                        372/1548                  cooled             1300                                                     主机 Main
+                                                 增压中冷                        1727×1119×1204                                     Engine
+                                         Turbocharged inter-
+                                                  cooled             1300                                                     主机 Main
+                                                 增压中冷                        1727×1119×1204                                     Engine
+                                         Turbocharged inter-
+                                                  cooled             1300                                                     主机 Main
+                                                 增压中冷                        1727×1119×1204                                     Engine
+                                         Turbocharged inter-
+                                                  cooled             1300                                                     主机 Main
+                                                 增压中冷                        1727×1119×1204                                     Engine
+                                         Turbocharged inter-
+                                                  cooled             1300                                                     主机 Main
+                                                 增压中冷                        1727×1119×1204                                     Engine
+                                         Turbocharged inter-
+                                                  cooled             1300                                                     主机 Main
+                                                 增压中冷                        1727×1119×1204                                     Engine
+                                         Turbocharged inter-
+                                                  cooled
+HC8V/500C-15  368/1500  405/1548          增压中冷         15.88  1300                    14〞  SAE1  ZY、CCS  主机 Main
+HC8V/520C-15  382/1500  420/1548  Turbocharged inter-  15.88          1727×1119×1204  14〞  SAE1  ZY、CCS    Engine
+HC8V/560C-15  412/1500  453/1548                       15.88                          14〞  SAE1  ZY、CCS
+HC8V/150C-18  110/1800  121/1858           cooled      15.88  1300                    14〞  SAE1  ZY、CCS  主机 Main
+HC8V/190C-18  139/1800                    增压中冷         15.88          1727×1119×1204  14〞  SAE1  ZY、CCS    Engine
+HC8V/240C-18  176/1800  194/1858  Turbocharged inter-  15.88                          14〞  SAE1  ZY、CCS
+HC8V/270C-18  198/1800  218/1858           cooled      15.88  1300                    14〞  SAE1  ZY、CCS  主机 Main
+HC8V/280C-18  206/1800  227/1858          增压中冷         15.88          1727×1119×1204  14〞  SAE1  ZY、CCS    Engine
+HC8V/300C-18  220/1800  227/1858  Turbocharged inter-  15.88                          14〞  SAE1  ZY、CCS
+HC8V/350C-18  257/1800  242/1858           cooled      15.88  1300                    14〞  SAE1  ZY、CCS  主机 Main
+HC8V/380C-18  279/1800  283/1858          增压中冷         15.88          1727×1119×1204  14〞  SAE1  ZY、CCS    Engine
+HC8V/460C-18  338/1800  315/1858  Turbocharged inter-  15.88                          14〞  SAE1  ZY、CCS
+                        372/1858           cooled             1300                                       主机 Main
+                                          增压中冷                        1727×1119×1204                       Engine
+                                  Turbocharged inter-
+                                           cooled             1300                                       主机 Main
+                                          增压中冷                        1727×1119×1204                       Engine
+                                  Turbocharged inter-
+                                           cooled             1300                                       主机 Main
+                                          增压中冷                        1727×1119×1204                       Engine
+                                  Turbocharged inter-
+                                           cooled             1300                                       主机 Main
+                                          增压中冷                        1727×1119×1204                       Engine
+                                  Turbocharged inter-
+                                           cooled             1300                                       主机 Main
+                                          增压中冷                        1727×1119×1204                       Engine
+                                  Turbocharged inter-
+                                           cooled             1300                                       主机 Main
+                                          增压中冷                        1727×1119×1204                       Engine
+                                  Turbocharged inter-
+                                           cooled             1300                                       主机 Main
+                                          增压中冷                        1727×1119×1204                       Engine
+                                  Turbocharged inter-
+                                           cooled             1300                                       主机 Main
+                                          增压中冷                        1727×1119×1204                       Engine
+                                  Turbocharged inter-
+                                           cooled
+HC8V/500C-18  368/1800  405/1858                 增压中冷         15.88  1300                    14〞  SAE1         ZY、CCS         主机 Main
+HC8V/520C-18  382/1800  420/1858         Turbocharged inter-  15.88          1727×1119×1204  14〞  SAE1         ZY、CCS           Engine
+HC8V/570C-18  419/1800  461/1858                              15.88                          14〞  SAE1         ZY、CCS
+HC8V/619C-18  455/1800  500/1858                  cooled      15.88  1300                    14〞  SAE1         ZY、CCS         主机 Main
+                                                 增压中冷                        1727×1119×1204                                     Engine
+                                         Turbocharged inter-
+                                                  cooled             1300                                                     主机 Main
+                                                 增压中冷                        1727×1119×1204                                     Engine
+                                         Turbocharged inter-
+                                                  cooled             1300                                                     主机 Main
+                                                 增压中冷                        1727×1119×1204                                     Engine
+                                         Turbocharged inter-
+                                                  cooled
+
+                        HC8V船用辅机型谱 Model list                 for HC8V auxiliary diesel engine for marine
+
+              功率/转速Power/Speed 吸气方式Aspiration                 排量     净重 长×宽×高 飞轮规格 飞轮壳规格                       船检认证Ship          性能
+                                                                                                               certification  Performan
+    柴油机型号     （kW/r/min）                 type                 Displacemen Net Length×Width× Flywheel Flywheel  of inspection
+       Model                                                                                                                       ce
+              标定点       一小时                                   t（L） Weight Height（mm） size House size
+HC8V/300D-15
+              Prime Power Standby Power                              （kg）
+HC8V/350D-15
+              220/1500  242/1500                 增压中冷         15.88  1300                    14〞  SAE1         ZY、CCS            辅机
+HC8V/380D-15  257/1500  283/1500         Turbocharged inter-  15.88          1727×1119×1204  14〞  SAE1         ZY、CCS         Auxilia-
+              279/1500  307/1500                              15.88                          14〞  SAE1         ZY、CCS
+HC8V/460D-15  338/1500  372/1500                  cooled      15.88  1300                    14〞  SAE1         ZY、CCS             ry
+                                                 增压中冷                        1727×1119×1204                                      辅机
+                                         Turbocharged inter-                                                                  Auxilia-
+                                                  cooled             1300                                                         ry
+                                                 增压中冷                        1727×1119×1204                                      辅机
+                                         Turbocharged inter-                                                                  Auxilia-
+                                                  cooled             1300                                                         ry
+                                                 增压中冷                        1727×1119×1204                                      辅机
+                                         Turbocharged inter-                                                                  Auxilia-
+                                                  cooled                                                                          ry
+HC8V/500D-15  368/1500  405/1500          增压中冷         15.88  1300                    14〞  SAE1  ZY、CCS     辅机
+HC8V/520D-15  382/1500  420/1500  Turbocharged inter-  15.88          1727×1119×1204  14〞  SAE1  ZY、CCS  Auxilia-
+HC8V/560D-15  412/1500  453/1500                       15.88                          14〞  SAE1  ZY、CCS
+HC8V/600D-15  441/1500  485/1500           cooled      15.88  1300                    14〞  SAE1  ZY、CCS      ry
+HC8V/300D-18  220/1800  242/1800          增压中冷         15.88          1727×1119×1204  14〞  SAE1  ZY、CCS     辅机
+HC8V/350D-18  257/1800  283/1800  Turbocharged inter-  15.88                          14〞  SAE1  ZY、CCS  Auxilia-
+HC8V/380D-18  279/1800  315/1800           cooled      15.88  1300                    14〞  SAE1  ZY、CCS      ry
+HC8V/460D-18  338/1800  372/1800          增压中冷         15.88          1727×1119×1204  14〞  SAE1  ZY、CCS     辅机
+HC8V/500D-18  368/1800  405/1800  Turbocharged inter-  15.88                          14〞  SAE1  ZY、CCS  Auxilia-
+HC8V/520D-18  382/1800  420/1800           cooled      15.88  1300                    14〞  SAE1  ZY、CCS      ry
+HC8V/570D-18  419/1800  461/1800          增压中冷         15.88          1727×1119×1204  14〞  SAE1  ZY、CCS     辅机
+HC8V/619D-18  455/1800  500/1800  Turbocharged inter-  15.88                          14〞  SAE1  ZY、CCS  Auxilia-
+                                           cooled             1300                                           ry
+                                          增压中冷                        1727×1119×1204                        辅机
+                                  Turbocharged inter-                                                    Auxilia-
+                                           cooled             1300                                           ry
+                                          增压中冷                        1727×1119×1204                        辅机
+                                  Turbocharged inter-                                                    Auxilia-
+                                           cooled             1300                                           ry
+                                          增压中冷                        1727×1119×1204                        辅机
+                                  Turbocharged inter-                                                    Auxilia-
+                                           cooled             1300                                           ry
+                                          增压中冷                        1727×1119×1204                        辅机
+                                  Turbocharged inter-                                                    Auxilia-
+                                           cooled             1300                                           ry
+                                          增压中冷                        1727×1119×1204                        辅机
+                                  Turbocharged inter-                                                    Auxilia-
+                                           cooled             1300                                           ry
+                                          增压中冷                        1727×1119×1204                        辅机
+                                  Turbocharged inter-                                                    Auxilia-
+                                           cooled             1300                                           ry
+                                          增压中冷                        1727×1119×1204                        辅机
+                                  Turbocharged inter-                                                    Auxilia-
+                                           cooled             1300                                           ry
+                                          增压中冷                        1727×1119×1204                        辅机
+                                  Turbocharged inter-                                                    Auxilia-
+                                           cooled                                                            ry
+          HC12V船用主机/辅机型谱 Model list                       for HC12V main/auxiliary diesel engine for marine
+
+          功率/转速Power/Speed 吸气方式Aspiration                 排量      净重 长×宽×高 飞轮规格 飞轮壳规格 船检认证Ship                              性能
+                                                                                                                         Performan
+柴油机型号     （kW/r/min）                 type                 Displacemen Net Length×Width× Flywheel Flywheel certification
+   Model                                                                                                                      ce
+          标定点            一小时                              t（L） Weight Height（mm） size House size of inspection
+
+          Prime Power Standby Power                               （kg）
+
+★HC12V/952C-18 700/1800  770/1858            增压中冷         23.812  1600                    14〞  SAE1          ZY、CCS      主机 Main
+★HC12V/900D-15 662/1500  728/1500    Turbocharged inter-  23.812           1763×920×1174  14〞  SAE1          ZY、CCS        Engine
+
+                                              cooled              1600                                                      辅机
+                                             增压中冷                          1763×920×1174                                 Auxilia-
+                                     Turbocharged inter-
+                                              cooled                                                                          ry
+

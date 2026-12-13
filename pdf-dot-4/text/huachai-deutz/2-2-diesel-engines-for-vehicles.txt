@@ -1,0 +1,52 @@
+| Model | Intake
+| Bor | Displac
+| Rat | Rat
+| MaxTor | Min
+| Idl | Wei
+| Mode | e/
+| ement | ed | ed
+| que | Fuel
+| e | ght
+| Str | Pow
+| Spe | Consump
+Spe
+| oke | L
+| er | ed
+| /Speed | tion
+| ed | (kg
+)
+| mm | kw
+| r/m | N.m/(r
+| ( g/k w. | (rp
+| in | /min
+| h ) | m)
+| BF6M10 | Turboch | 1 32 | 11.906 | 2 | 2 | 1 265 | 195 | 600 | 850
+| 15C | arged | ×1 | 14 | 100 | /1 3 00
+45
+Inter-c
+ooled
+| BF6M10 | Turboch | 1 32 | 11.906 | 240 | 2 | 1 420 | 195 | 600 | 850
+| 15C | arged | ×1 | 100 | /1300
+45
+Inter-c
+ooled
+| BF 6 | Turboch | 1 32 | 11.906 | 3 | 2 | 1779 | 195 | 600 | 850
+| M1015C | arged | ×1 | 00 | 100 | /1 3 00
+45
+Inter-c
+ooled
+| TCD201 | Turboch | 1 32 | 11.906 | 250 | 2 | 1558 | 195 | 600 | 975
+| 5V06 | arged | ×1 | 100 | /1300
+45
+Inter-c
+ooled
+| TCD201 | Turboch | 1 32 | 11.906 | 2 | 2 | 1738 | 195 | 600 | 975
+| 5V06 | arged | ×1 | 79 | 100 | /1300
+45
+Inter-c
+ooled
+| TCD201 | Turboch | 1 32 | 11.906 | 3 | 2 | 1900 | 195 | 600 | 975
+| 5V0 6 | arged | ×1 | 00 | 100 | /1 3 00
+45
+Inter-c
+ooled

@@ -1,0 +1,34 @@
+Model   Intake   Bor Displac  Rat Rat MaxTor Min    Idl Wei
+        Mode     e/ ement
+BF6M10           Str          ed ed que       Fuel  e ght
+15C     Turboch  oke L
+        arged                 Pow Spe         Consump Spe
+BF6M10           mm
+15C     Inter-c               er ed /Speed tion ed (kg
+        ooled    1 32 11.906
+BF 6    Turboch  ×1                                        )
+M1015C  arged    45
+                              kw r/m N.m/(r ( g/k w. (rp
+TCD201  Inter-c  1 32 11.906
+5V06    ooled    ×1           in /min h )           m)
+        Turboch  45
+TCD201  arged                 2 2 1 265 195         600 850
+5V06             1 32 11.906
+        Inter-c  ×1           14 100 /1 3 00
+TCD201  ooled    45
+5V0 6   Turboch               240 2 1 420 195       600 850
+        arged    1 32 11.906         100 /1300
+                 ×1
+        Inter-c  45           3 2 1779 195          600 850
+        ooled                 00 100 /1 3 00
+        Turboch  1 32 11.906
+        arged    ×1           250 2 1558 195        600 975
+                 45                  100 /1300
+        Inter-c
+        ooled    1 32 11.906  2 2 1738 195          600 975
+        Turboch  ×1           79 100 /1300
+        arged    45
+                              3 2 1900 195          600 975
+        Inter-c               00 100 /1 3 00
+        ooled
+
