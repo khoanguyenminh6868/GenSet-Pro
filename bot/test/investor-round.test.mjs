@@ -174,6 +174,24 @@ test("nhận biết cá nhân bằng idTypes / loại hình của trang, không 
   assert.equal(is({ detail: { idTypes: null, businessType: null } }), false);
 });
 
+// Đo thật 13/12/2026: một đơn vị sự nghiệp có idTypes ",TAX_CODE" (thừa dấu phẩy) từng bị tính là cá nhân.
+test("idTypes dạng danh sách: là đơn vị chỉ khi còn ít nhất một phần và mọi phần là TAX_CODE", () => {
+  const org = { businessType: "NON_BUSINESS_UNIT" };
+  const saved = (detail) => !P.investorIsIndividual({ detail }) && !P.investorKindUnknown({ detail });
+  for (const t of [",TAX_CODE", "TAX_CODE", "TAX_CODE,", " TAX_CODE , ", "tax_code", "TAX_CODE,TAX_CODE"]) {
+    assert.equal(saved({ ...org, idTypes: t }), true, t);
+    assert.equal(saved({ idTypes: t }), true, t + " (không có loại hình)");
+    assert.equal(P.investorIsIndividual({ row: { idTypes: t } }), false, t + " (dòng danh sách)");
+  }
+  for (const t of [",", " , ,", "TAX_CODE,CITIZEN_ID_GIA", "CITIZEN_ID_GIA,TAX_CODE", ",PASSPORT_GIA", "TAX_CODE;CITIZEN_ID_GIA", "TAX_CODE_GIA"]) {
+    assert.equal(saved({ ...org, idTypes: t }), false, t); // loại hình đơn vị cũng không cứu
+    assert.equal(saved({ idTypes: t }), false, t);
+  }
+  assert.equal(saved({ idTypes: "" }), false); // trống và không có loại hình: chưa rõ, không lưu
+  assert.equal(saved({ idTypes: "", businessType: null }), false);
+  assert.equal(saved({ idTypes: ",TAX_CODE", businessType: "HO_KD" }), false); // hộ kinh doanh vẫn không lưu
+});
+
 test("mã cá nhân đã xem (chỉ dấu băm, không lưu mã) không bị đọc lại; mã khác vẫn lấy", () => {
   const hashOf = (id) => "h:" + id.length + id.slice(-2); // băm GIẢ
   const codes = ["0100000001", "0100000002", "z000055565"];

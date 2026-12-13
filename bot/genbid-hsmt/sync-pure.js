@@ -1519,7 +1519,12 @@ const INVESTOR_PERSONAL_TYPE_RE = /^(HO_?KD|HKD|CA_?NHAN|INDIVIDUAL|PERSON(AL)?)
 function investorIsIndividual({ detail, row, types = [] } = {}) {
   const o = detail || {}, r = row || {};
   const idType = String(o.idTypes ?? r.idTypes ?? "").trim().toUpperCase();
-  if (idType && idType !== "NULL" && idType !== "TAX_CODE") return true;
+  // Trang có khi ghi danh sách, thừa dấu phẩy (",TAX_CODE", đơn vị sự nghiệp, đo 13/12/2026): là đơn vị chỉ khi còn ít nhất một phần và
+  // MỌI phần là TAX_CODE. Có loại giấy tờ khác, hay chỉ toàn dấu phẩy, thì không lưu.
+  if (idType && idType !== "NULL") {
+    const parts = idType.split(",").map((s) => s.trim()).filter(Boolean);
+    if (!parts.length || parts.some((s) => s !== "TAX_CODE")) return true;
+  }
   const code = String(o.businessType ?? r.businessType ?? "").trim();
   const name = String((Array.isArray(types) ? types : []).find((x) => x && code && String(x.code) === code)?.name || "").trim();
   return /^cá nhân/iu.test(name) || INVESTOR_PERSONAL_TYPE_RE.test(code);
