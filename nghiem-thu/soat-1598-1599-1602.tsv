@@ -1,0 +1,151 @@
+# Đoạn văn xuôi >= 100 từ trong phần trích (tệp:dòng, số từ, mục)
+1066.md:193-203	139 từ	7.3 Warning alarms
+1066.md:369-376	122 từ	7.4 Electrical trip alarms
+1066.md:761-769	129 từ	5.8 Dummy load / load shedding
+1066.md:774-786	202 từ	5.8 Dummy load / load shedding
+1067.md:197-207	139 từ	6.3 Warning alarms
+1067.md:403-410	122 từ	6.4 Electrical trip alarms
+1067.md:821-830	154 từ	5.5.1 Prime power (load share): isochronous
+1067.md:839-863	359 từ	5.5.2 Prime power (load share): droop
+1067.md:870-895	384 từ	5.5.3 Prime power (load share): load demand scheme
+1067.md:917-925	129 từ	5.10 Dummy load / load shedding
+1067.md:930-939	155 từ	5.10 Dummy load / load shedding
+1068.md:124-135	146 từ	6.2 Warning alarms
+1069.md:106-114	131 từ	4.4.6.2 Electrical trip alarms
+1069.md:138-146	121 từ	4.4.6.3 Shutdown alarms
+1070.md:59-67	118 từ	4.2.8.1 Warning alarms
+1070.md:147-158	174 từ	4.2.8.2 Electrical trip alarms
+1070.md:215-222	111 từ	4.2.8.3 Shutdown alarms
+1072.md:427-435	126 từ	5.6 Island operation (load share)
+1072.md:447-459	196 từ	5.6 Island operation (load share)
+1074.md:236-243	110 từ	8.6 Electrical trip alarms
+1074.md:339-351	216 từ	6.2 Dummy load / load shedding
+1075.md:241-248	110 từ	7.6 Electrical trip alarms
+1075.md:312-320	139 từ	6.4 Dummy load / load shedding
+1075.md:329-336	132 từ	6.4 Dummy load / load shedding
+1078.md:88-95	113 từ	7.4 Warning alarms
+1078.md:173-180	110 từ	7.6 Electrical trip alarms
+1078.md:343-352	142 từ	6.3.3 Automatic mode: remote start on load
+1078.md:356-363	113 từ	6.3.3 Automatic mode: remote start on load
+1078.md:375-385	156 từ	6.3.3 Automatic mode: remote start on load
+1078.md:404-411	125 từ	6.7 Dummy load / load shedding
+1078.md:422-429	132 từ	6.7 Dummy load / load shedding
+1079.md:183-193	139 từ	7.3 Warning alarms
+1079.md:418-425	122 từ	7.4 Electrical trip alarms
+1079.md:831-839	129 từ	6.9 Dummy load / load shedding
+1079.md:844-856	202 từ	6.9 Dummy load / load shedding
+1082.md:250-257	110 từ	7.6 Electrical trip alarms
+1084.md:192-202	138 từ	7.3 Warning alarms
+1084.md:428-435	122 từ	7.4 Electrical trip alarms
+1084.md:849-857	129 từ	6.9 Dummy load / load shedding
+1084.md:862-874	202 từ	6.9 Dummy load / load shedding
+1086.md:39-54	247 từ	4.1 Warnings
+1086.md:61-69	132 từ	4.2 Analogue pre-alarms
+1086.md:73-92	311 từ	4.3 Shutdowns
+
+# Giá trị bản chuẩn đổi theo từng bộ điều khiển (main→+#1598→+#1599 = stddiff-AB, BC; +#1602 = CF): bộ, trường, trước, sau, nguồn, nguồn:hàng, dòng chứng minh
+## #1598 (A→B)
+DSE7410MKII	alarms	-	["AC Overvoltage (IEEE C37.2 59)","AC Undervoltage (IEEE C37.2 27)","DC Overvolt	ctl-sheet	1066:235	IEEE C37.2 – 59 AC Overvoltage | above the Over Voltage Pre-Alarm Trip level for the configured
+DSE7410MKII	prot_earth_fault	-	[true]	ctl-sheet	1066:169	Earth Fault | Fault IDMT Alarm in this document.
+DSE7410MKII	prot_overcurrent	-	[true]	ctl-sheet	1066:169	Earth Fault | Fault IDMT Alarm in this document.
+DSE7410MKII	prot_reverse_power	-	[true]	ctl-sheet	1066:237	Gen Reverse Power | The module detected that the generator output kW had fallen
+DSE7410MKII	protections	-	["AC Overvoltage (IEEE C37.2 59)","AC Undervoltage (IEEE C37.2 27)","Directional	ctl-sheet	1066:572	IEEE C37.2 – 59 AC Overvoltage | above the Over Voltage Alarm Trip level for the configured delay
+DSE7410MKII	remote_start	-	[true]	ctl-sheet	1066:664	• | Activation of an auxiliary input that has been configured to Remote Start
+DSE7410MKII	scheduler	-	[true]	ctl-sheet	1066:667	• | Activation of the inbuilt exercise scheduler.
+DSE7420MKII	alarms	-	["AC Overvoltage (IEEE C37.2 59)","AC Undervoltage (IEEE C37.2 27)","DC Overvolt	ctl-sheet	1066:235	IEEE C37.2 – 59 AC Overvoltage | above the Over Voltage Pre-Alarm Trip level for the configured
+DSE7420MKII	prot_earth_fault	-	[true]	ctl-sheet	1066:169	Earth Fault | Fault IDMT Alarm in this document.
+DSE7420MKII	prot_overcurrent	-	[true]	ctl-sheet	1066:169	Earth Fault | Fault IDMT Alarm in this document.
+DSE7420MKII	prot_reverse_power	-	[true]	ctl-sheet	1066:237	Gen Reverse Power | The module detected that the generator output kW had fallen
+DSE7420MKII	protections	-	["AC Overvoltage (IEEE C37.2 59)","AC Undervoltage (IEEE C37.2 27)","Directional	ctl-sheet	1066:572	IEEE C37.2 – 59 AC Overvoltage | above the Over Voltage Alarm Trip level for the configured delay
+DSE7420MKII	remote_start	-	[true]	ctl-sheet	1066:664	• | Activation of an auxiliary input that has been configured to Remote Start
+DSE7420MKII	scheduler	-	[true]	ctl-sheet	1066:667	• | Activation of the inbuilt exercise scheduler.
+## #1599 (B→C)
+DSE4520MKII	emergency_stop	-	[true]	ctl-sheet	1070:275	The emergency stop button has been pressed. This
+DSE4520MKII	event_log	[50] ctl-sheet	[11,50]	ctl-sheet	1070:344	4.3.11 EVENT LOG
+DSE4520MKII	prot_overcurrent	-	[true]	ctl-sheet	1070:167	Delayed Over Current
+DSE6010MKII	ecu_support	-	[true]	ctl-sheet	1069:226	module’s inputs, some of which may be obtained from the engine ECU.
+DSE6010MKII	emergency_stop	-	[true]	ctl-sheet	1069:181	The emergency stop button has been depressed. This failsafe
+DSE6010MKII	prot_overcurrent	-	[true]	ctl-sheet	1069:78	Delayed Over Current
+DSE6020MKII	ecu_support	-	[true]	ctl-sheet	1069:226	module’s inputs, some of which may be obtained from the engine ECU.
+DSE6020MKII	emergency_stop	-	[true]	ctl-sheet	1069:181	The emergency stop button has been depressed. This failsafe
+DSE6020MKII	prot_overcurrent	-	[true]	ctl-sheet	1069:78	Delayed Over Current
+DSE6110MKIII	alarms	-	["AC Overvoltage (IEEE C37.2 59)","AC Undervoltage (IEEE C37.2 27)","DC Overvolt	ctl-sheet	1068:200	IEEE C37.2 – 59 AC Overvoltage | above the Over Voltage Pre-Alarm Trip level for the configured delay
+DSE6110MKIII	prot_overcurrent	-	[true]	ctl-sheet	1068:185	Gen Over Current
+DSE6110MKIII	protections	-	["AC Overvoltage (IEEE C37.2 59)","AC Undervoltage (IEEE C37.2 27)","Directional	ctl-sheet	1068:460	IEEE C37.2 – 59 AC Overvoltage | above the Over Voltage Alarm Trip level for the configured delay
+DSE6110MKIII	remote_start	-	[true]	ctl-sheet	1068:531	• | Activation of an auxiliary input that has been configured to Remote Start
+DSE6110MKIII	scheduler	-	[true]	ctl-sheet	1068:534	• | Activation of the inbuilt exercise scheduler.
+DSE6120MKIII	alarms	-	["AC Overvoltage (IEEE C37.2 59)","AC Undervoltage (IEEE C37.2 27)","DC Overvolt	ctl-sheet	1068:200	IEEE C37.2 – 59 AC Overvoltage | above the Over Voltage Pre-Alarm Trip level for the configured delay
+DSE6120MKIII	prot_overcurrent	-	[true]	ctl-sheet	1068:185	Gen Over Current
+DSE6120MKIII	protections	-	["AC Overvoltage (IEEE C37.2 59)","AC Undervoltage (IEEE C37.2 27)","Directional	ctl-sheet	1068:460	IEEE C37.2 – 59 AC Overvoltage | above the Over Voltage Alarm Trip level for the configured delay
+DSE6120MKIII	remote_start	-	[true]	ctl-sheet	1068:531	• | Activation of an auxiliary input that has been configured to Remote Start
+DSE6120MKIII	scheduler	-	[true]	ctl-sheet	1068:534	• | Activation of the inbuilt exercise scheduler.
+DSE8610MKII	alarms	-	["AC Overvoltage (IEEE C37.2 59)","AC Undervoltage (IEEE C37.2 27)","DC Overvolt	ctl-sheet	1067:287	IEEE C37.2 – 59 AC Overvoltage | above the Over Voltage Pre-Alarm Trip level for the configured
+DSE8610MKII	prot_earth_fault	-	[true]	ctl-sheet	1067:208	NOTE: For more details, see section entitled Earth Fault
+DSE8610MKII	prot_mains_decoupling	-	[true]	ctl-sheet	1067:501	Mains Decoupling OF | the Mains Decoupling Over Frequency Trip level when the
+DSE8610MKII	prot_overcurrent	-	[true]	ctl-sheet	1067:210	IEEE C37.2 – 51G or 51N | IDMT Alarm elsewhere in this document.
+DSE8610MKII	prot_reverse_power	-	[true]	ctl-sheet	1067:289	Gen Reverse Power | The module detected that the generator output kW had fallen below
+DSE8610MKII	protections	-	["AC Overvoltage (IEEE C37.2 59)","AC Undervoltage (IEEE C37.2 27)","Directional	ctl-sheet	1067:685	IEEE C37.2 – 59 AC Overvoltage | above the Over Voltage Alarm Trip level for the configured delay
+DSE8610MKII	remote_start	-	[true]	ctl-sheet	1067:764	• | Activation of an auxiliary input that has been configured to Remote Start On Load, Remote
+DSE8610MKII	scheduler	-	[true]	ctl-sheet	1067:763	• | Activation of the inbuilt exercise scheduler.
+DSE8660MKII	alarms	-	["DC Overvoltage (IEEE 37.2 59)","DC Undervoltage (IEEE 37.2 27)","Directional P	ctl-sheet	1072:130	IEEE 37.2 – 59 DC Overvoltage | the Plant Battery Overvolts Warning Trip level for the configured
+DSE8660MKII	load_sharing	-	[true]	ctl-sheet	1072:388	5.6 | ISLAND OPERATION (LOAD SHARE)
+DSE8660MKII	mains_failure	-	[true]	ctl-sheet	1072:383	• | Activation of an auxiliary input that has been configured to Auxiliary Mains Failure.
+DSE8660MKII	prot_mains_decoupling	-	[true]	ctl-sheet	1072:59	• | ROCOF (ROCOF & Vector Shift)
+DSE8660MKII	prot_reverse_power	-	[true]	ctl-sheet	1072:114	The LCD displays multiple alarms such as “Mains Failed to Close” and “Mains Reverse Power”.
+DSE8660MKII	protections	-	["Directional Power (IEEE C37.2 32)"]	ctl-sheet	1072:313	IEEE C37.2 – 32 Directional Power
+DSE8660MKII	remote_start	-	[true]	ctl-sheet	1072:382	• | Activation of an auxiliary input that has been configured to Remote Start function.
+DSE8660MKII	scheduler	-	[true]	ctl-sheet	1072:384	• | Activation of the inbuilt exercise scheduler if configured for Parallel, Island or Off Load
+## #1602 (C→F)
+DSE4310	emergency_stop	-	[true]	ctl-sheet	1081:178	The emergency stop button has been depressed. This failsafe
+DSE4310	event_log	[15] ctl-sheet	[10,15]	ctl-sheet	1081:209	5.3.10 EVENT LOG
+DSE4310	prot_overcurrent	-	[true]	ctl-sheet	1081:76	Delayed Over Current
+DSE4320	emergency_stop	-	[true]	ctl-sheet	1081:178	The emergency stop button has been depressed. This failsafe
+DSE4320	event_log	[15] ctl-sheet	[10,15]	ctl-sheet	1081:209	5.3.10 EVENT LOG
+DSE4320	prot_overcurrent	-	[true]	ctl-sheet	1081:76	Delayed Over Current
+DSE4510	emergency_stop	-	[true]	ctl-sheet	1076:176	The emergency stop button has been depressed. This failsafe
+DSE4510	event_log	[50] ctl-sheet	[10,50]	ctl-sheet	1076:209	5.3.10 EVENT LOG
+DSE4510	prot_overcurrent	-	[true]	ctl-sheet	1076:74	Delayed Over Current
+DSE4520	emergency_stop	-	[true]	ctl-sheet	1076:176	The emergency stop button has been depressed. This failsafe
+DSE4520	event_log	[50] ctl-sheet	[10,50]	ctl-sheet	1076:209	5.3.10 EVENT LOG
+DSE4520	prot_overcurrent	-	[true]	ctl-sheet	1076:74	Delayed Over Current
+DSE4610	emergency_stop	-	[true]	ctl-sheet	1077:172	The emergency stop button has been depressed. This failsafe
+DSE4610	prot_overcurrent	-	[true]	ctl-sheet	1077:65	Delayed Over Current
+DSE4620	emergency_stop	-	[true]	ctl-sheet	1077:172	The emergency stop button has been depressed. This failsafe
+DSE4620	prot_overcurrent	-	[true]	ctl-sheet	1077:65	Delayed Over Current
+DSE5510	emergency_stop	-	[true]	ctl-sheet	1086:61	EMERGENCY STOP, removal of the positive DC Supply from the Emergency Stop input will initiate
+DSE7410	ecu_support	-	[true]	ctl-sheet	1075:49	• | Tier 4 engine information will also be available if used with a Tier 4 suitable engine / ECU.
+DSE7410	emergency_stop	-	[true]	ctl-sheet	1075:154	EMERGENCY STOP | The emergency stop button has been depressed. This a failsafe
+DSE7410	prot_overcurrent	-	[true]	ctl-sheet	1075:108	trip and has surpassed the IDMT curve of the Earth Fault alarm.
+DSE7410	remote_start	-	[true]	ctl-sheet	1075:269	• | Activation of an auxiliary input that has been configured to remote start on load or remote
+DSE7420	ecu_support	-	[true]	ctl-sheet	1075:49	• | Tier 4 engine information will also be available if used with a Tier 4 suitable engine / ECU.
+DSE7420	emergency_stop	-	[true]	ctl-sheet	1075:154	EMERGENCY STOP | The emergency stop button has been depressed. This a failsafe
+DSE7420	prot_overcurrent	-	[true]	ctl-sheet	1075:108	trip and has surpassed the IDMT curve of the Earth Fault alarm.
+DSE7420	remote_start	-	[true]	ctl-sheet	1075:269	• | Activation of an auxiliary input that has been configured to remote start on load or remote
+DSE8610	emergency_stop	-	[true]	ctl-sheet	1074:146	EMERGENCY STOP | The emergency stop button has been depressed. This is a
+DSE8610	prot_overcurrent	-	[true]	ctl-sheet	1074:98	trip and has surpassed the IDMT curve of the Earth Fault alarm.
+DSE8610	remote_start	-	[true]	ctl-sheet	1074:279	• | Activation of an auxiliary input that has been configured to remote start on load or remote
+DSE8620	ecu_support	-	[true]	ctl-sheet	1078:72	If the module is configured for CAN and receives an “error” message from the ECU, ‘CAN ECU
+DSE8620	emergency_stop	-	[true]	ctl-sheet	1078:227	EMERGENCY STOP | The emergency stop button has been depressed. This a failsafe
+DSE8620	prot_overcurrent	-	[true]	ctl-sheet	1078:101	trip and has surpassed the IDMT curve of the Earth Fault alarm.
+DSE8620	remote_start	-	[true]	ctl-sheet	1078:300	6.3.3 REMOTE START ON LOAD
+DSE8620	scheduler	-	[true]	ctl-sheet	1078:404	6.8 SCHEDULER
+DSE8620MKII	alarms	-	["AC Overvoltage (IEEE C37.2 59)","AC Undervoltage (IEEE C37.2 27)","DC Overvolt	ctl-sheet	1079:275	IEEE C37.2 – 59 AC Overvoltage | above the Over Voltage Pre-Alarm Trip level for the configured
+DSE8620MKII	ecu_support	-	[true]	ctl-sheet	1079:49	ECU Port | Engine CAN Port
+DSE8620MKII	emergency_stop	-	[true]	ctl-sheet	1079:143	The LCD displays multiple alarms such as “Coolant Temperature High”, “Emergency Stop” and “Low
+DSE8620MKII	prot_earth_fault	-	[true]	ctl-sheet	1079:195	NOTE: For more details, see section entitled Earth Fault
+DSE8620MKII	protections	-	["AC Overvoltage (IEEE C37.2 59)","AC Undervoltage (IEEE C37.2 27)","Directional	ctl-sheet	1079:693	IEEE C37.2 – 59 AC Overvoltage | above the Over Voltage Alarm trip level for the configured delay
+DSE8620MKII	remote_start	-	[true]	ctl-sheet	1079:765	• | Activation of an auxiliary input that has been configured to Remote Start function.
+DSE8620MKII	usb	-	[true]	ctl-sheet	1079:20	Type B USB 2.0
+DSE8660	remote_start	-	[true]	ctl-sheet	1080:89	• | Activation of an auxiliary input that has been configured to remote start on load, remote start in island mode
+DSE8810	emergency_stop	-	[true]	ctl-sheet	1082:162	Emergency Stop | The emergency stop button has been depressed. This a failsafe
+DSE8810	prot_overcurrent	-	[true]	ctl-sheet	1082:105	trip and has surpassed the IDMT curve of the Earth Fault alarm.
+DSE8810	remote_start	-	[true]	ctl-sheet	1082:272	• | Activation of an auxiliary input that has been configured to remote start on load or remote start off load.
+DSE8810	scheduler	-	[true]	ctl-sheet	1082:274	• | Activation of the inbuilt exercise scheduler.
+DSE8860	mains_failure	-	[true]	ctl-sheet	1083:223	• | Activation of an auxiliary input that has been configured to Aux Mains Failure.
+DSE8860	remote_start	-	[true]	ctl-sheet	1083:221	• | Activation of an auxiliary input that has been configured to remote start on load, remote start in island mode
+DSE8920	alarms	-	["AC Overvoltage (IEEE C37.2 59)","AC Undervoltage (IEEE C37.2 27)","DC Overvolt	ctl-sheet	1084:270	IEEE C37.2 – 59 AC Overvoltage | above the Over Voltage Pre-Alarm Trip level for the configured
+DSE8920	ecu_support	-	[true]	ctl-sheet	1084:44	ECU Port | Engine CAN Port
+DSE8920	emergency_stop	-	[true]	ctl-sheet	1084:614	The module detected that emergency stop button had been
+DSE8920	protections	-	["AC Overvoltage (IEEE C37.2 59)","AC Undervoltage (IEEE C37.2 27)","Directional	ctl-sheet	1084:693	IEEE C37.2 – 59 AC Overvoltage | above the Over Voltage Alarm Trip level for the configured delay
+DSE8920	remote_start	-	[true]	ctl-sheet	1084:770	• | Activation of an auxiliary input that has been configured to Remote Start function.
+DSE8920	scheduler	-	[true]	ctl-sheet	1084:772	• | Activation of the inbuilt exercise scheduler if configured for Parallel, Island, or Off Load
