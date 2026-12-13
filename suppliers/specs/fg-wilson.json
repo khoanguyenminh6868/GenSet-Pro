@@ -1,1 +1,1985 @@
-[]
+[
+ {
+  "n": 101,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000029042.html",
+  "title": "P7.5-1S — Product Specifications",
+  "header": [
+   "Product Specifications for P7.5-1S"
+  ],
+  "rows": [
+   "| Minimum Rating | 6.8 kVA / 6.8 kW",
+   "| Maximum Rating | 7.5 kVA / 7.5 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 6.8 kVA / 6.8 kW",
+   "| 50 Hz Standby | 7.5 kVA / 7.5 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 230-240 Volts",
+   "| Engine Model | Perkins® 403A-11G1",
+   "| Bore | 77 mm (3 in)",
+   "| Stroke | 81 mm (3.2 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 1.1l (69 cu. in)",
+   "| Compression Ratio | 23:01"
+  ]
+ },
+ {
+  "n": 102,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000004394.html",
+  "title": "P7.5-4S — Product Specifications",
+  "header": [
+   "Product Specifications for P7.5-4S"
+  ],
+  "rows": [
+   "| Minimum Rating | 6.8 kVA / 6.8 kW",
+   "| Maximum Rating | 8.8 kVA / 8.8 kW",
+   "| Emissions/Fuel Strategy | EUIIIa Emissions Compliant",
+   "| 50 Hz Prime | 6.8 kVA / 6.8 kW",
+   "| 50 Hz Standby | 7.5 kVA / 7.5 kW",
+   "| 60 Hz Prime | 8 kVA / 8 kW",
+   "| 60 Hz Standby | 8.8 kVA / 8.8 kW",
+   "| Frequency | 50 / 60 Hz",
+   "| Speed | 1500 or 1800 RPM",
+   "| Voltage | 220-240 Volts",
+   "| Engine Model | Perkins® 403D-11G",
+   "| Stroke | 81 mm (3.2 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 1.1l (69 cu. in)",
+   "| Compression Ratio | 23:01"
+  ]
+ },
+ {
+  "n": 103,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000029041.html",
+  "title": "P9.5-1 — Product Specifications",
+  "header": [
+   "Product Specifications for P9.5-1"
+  ],
+  "rows": [
+   "| Minimum Rating | 8.5 kVA / 6.8 kW",
+   "| Maximum Rating | 9.5 kVA / 7.6 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 8.5 kVA / 6.8 kW",
+   "| 50 Hz Standby | 9.5 kVA / 7.6 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 403A-11G1",
+   "| Bore | 77 mm (3 in)",
+   "| Stroke | 81 mm (3.2 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 1.1l (69 cu. in)",
+   "| Compression Ratio | 23:01"
+  ]
+ },
+ {
+  "n": 104,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000004397.html",
+  "title": "P9.5-4 — Product Specifications",
+  "header": [
+   "Product Specifications for P9.5-4"
+  ],
+  "rows": [
+   "| Minimum Rating | 8.5 kVA / 6.8 kW",
+   "| Maximum Rating | 11 kVA / 8.8 kW",
+   "| Emissions/Fuel Strategy | EUIIIa Emissions Compliant",
+   "| 50 Hz Prime | 8.5 kVA / 6.8 kW",
+   "| 50 Hz Standby | 9.5 kVA / 7.6 kW",
+   "| 60 Hz Prime | 10 kVA / 8 kW",
+   "| 60 Hz Standby | 11 kVA 8.8 kW",
+   "| Frequency | 50 / 60 Hz",
+   "| Speed | 1500 or 1800 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 403D-11G",
+   "| Bore | 77 mm (3 in)",
+   "| Stroke | 81 mm (3.2 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 1.1l (69 cu. in)",
+   "| Compression Ratio | 23:01"
+  ]
+ },
+ {
+  "n": 105,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000004398.html",
+  "title": "P11-6S — Product Specifications",
+  "header": [
+   "Product Specifications for P11-6S"
+  ],
+  "rows": [
+   "| Minimum Rating | 10 kVA / 10 kW",
+   "| Maximum Rating | 13 kVA / 13 kW",
+   "| Emissions/Fuel Strategy | EU3a Emissions Compliant",
+   "| 50 Hz Prime | 10 kVA / 10 kW",
+   "| 50 Hz Standby | 11 kVA / 11 kW",
+   "| 60 Hz Prime | 12 kVA / 12 kW",
+   "| 60 Hz Standby | 13 kVA / 13 kW",
+   "| Frequency | 50 / 60 Hz",
+   "| Speed | 1500 or 1800 RPM",
+   "| Voltage | 220-240 Volts",
+   "| Engine Model | Perkins® 403D-15G",
+   "| Bore | 84 mm (3.3 in)",
+   "| Stroke | 90 mm (3.5 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 1.5l (91.3 cu. in)",
+   "| Compression Ratio | 22.5:1"
+  ]
+ },
+ {
+  "n": 106,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/146024227700.html",
+  "title": "P12-1S — Product Specifications",
+  "header": [
+   "Product Specifications for P12-1S"
+  ],
+  "rows": [
+   "| Minimum Rating | 11 kVA / 11 kW",
+   "| Maximum Rating | 12 kVA / 12 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 11 kVA / 11 kW",
+   "| 50 Hz Standby | 12 kVA / 12 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-240 Volts",
+   "| Engine Model | Perkins® 403A-15G2",
+   "| Bore | 84 mm (3.3 in)",
+   "| Stroke | 90 mm (3.5 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 1.5L (91.3 cu. in)",
+   "| Compression Ratio | 22.5:01"
+  ]
+ },
+ {
+  "n": 107,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000004410.html",
+  "title": "P13.5-6 — Product Specifications",
+  "header": [
+   "Product Specifications for P13.5-6"
+  ],
+  "rows": [
+   "| Minimum Rating | 12.5 kVA / 10 kW",
+   "| Maximum Rating | 16.5 kVA / 13.2 kW",
+   "| Emissions/Fuel Strategy | EU3a Emissions Compliant",
+   "| 50 Hz Prime | 12.5 kVA / 10 kW",
+   "| 50 Hz Standby | 13.5 kVA / 10.8 kW",
+   "| 60 Hz Prime | 15 kVA / 12 kW",
+   "| 60 Hz Standby | 16.5 kVA / 13.2 kW",
+   "| Frequency | 50 / 60 Hz",
+   "| Speed | 1500 or 1800 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 403D-15G",
+   "| Bore | 84 mm (3.3 in)",
+   "| Stroke | 90 mm (3.5 in)"
+  ]
+ },
+ {
+  "n": 108,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000004408.html",
+  "title": "P14-6S — Product Specifications",
+  "header": [
+   "Product Specifications for P14-6S"
+  ],
+  "rows": [
+   "| Minimum Rating | 13 kVA / 13 kW",
+   "| Maximum Rating | 17 kVA / 17 kW",
+   "| Emissions/Fuel Strategy | EUIIIa Emissions Compliant",
+   "| 50 Hz Prime | 13 kVA / 13 kW",
+   "| 50 Hz Standby | 14 kVA / 14 kW",
+   "| 60 Hz Prime | 15.5 kVA / 15.5 kW",
+   "| 60 Hz Standby | 17 kVA / 17 kW",
+   "| Frequency | 50 / 60 Hz",
+   "| Speed | 1500 or 1800 RPM",
+   "| Voltage | 220-240 Volts",
+   "| Engine Model | Perkins® 404D-22G1",
+   "| Bore | 84 mm (3.3 in)",
+   "| Stroke | 100 mm (3.9 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 2.2l (135.2 cu. in)",
+   "| Compression Ratio | 23.3:1"
+  ]
+ },
+ {
+  "n": 109,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000030640.html",
+  "title": "P16-1 — Product Specifications",
+  "header": [
+   "Product Specifications for P16-1"
+  ],
+  "rows": [
+   "| Minimum Rating | 14.5 kVA / 11.6 kW",
+   "| Maximum Rating | 16 kVA / 12.8 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 14.5 kVA / 11.6 kW",
+   "| 50 Hz Standby | 16 kVA / 12.8 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-240 Volts",
+   "| Engine Model | Perkins® 403A-15G2",
+   "| Bore | 84 mm (3.3 in)",
+   "| Stroke | 90 mm (3.5 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 1.5l (91.3 cu. in)",
+   "| Compression Ratio | 22.5:1"
+  ]
+ },
+ {
+  "n": 110,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000029040.html",
+  "title": "P16.5-1S — Product Specifications",
+  "header": [
+   "Product Specifications for P16.5-1S"
+  ],
+  "rows": [
+   "| Minimum Rating | 15 kVA / 15 kW",
+   "| Maximum Rating | 16.5 kVA / 16.5 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 15 kVA / 15 kW",
+   "| 50 Hz Standby | 16.5 kVA / 16.5 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-240 Volts",
+   "| Engine Model | Perkins® 404A-22G1",
+   "| Bore | 84 mm (3.3 in)",
+   "| Stroke | 100 mm (3.9 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 2.2l (135.2 cu. in)",
+   "| Compression Ratio | 23.3:1"
+  ]
+ },
+ {
+  "n": 111,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000004407.html",
+  "title": "P18-6 — Product Specifications",
+  "header": [
+   "Product Specifications for P18-6"
+  ],
+  "rows": [
+   "| Minimum Rating | 16.5 kVA / 13.2 kW",
+   "| Maximum Rating | 22 kVA / 17.6 kW",
+   "| Emissions/Fuel Strategy | EUIIIa Emissions Compliant",
+   "| 50 Hz Prime | 16.5 kVA / 13.2 kW",
+   "| 50 Hz Standby | 18 kVA / 14.4 kW",
+   "| 60 Hz Prime | 20 kVA / 16 kW",
+   "| 60 Hz Standby | 22 kVA / 17.6 kW",
+   "| Frequency | 50 / 60 Hz",
+   "| Speed | 1500 or 1800 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 404D-22G1",
+   "| Bore | 84 mm (3.3 in)",
+   "| Stroke | 100 mm (3.9 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 2.2l (135.2 cu. in)",
+   "| Compression Ratio | 23.3:1"
+  ]
+ },
+ {
+  "n": 112,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000021793.html",
+  "title": "P22-1 — Product Specifications",
+  "header": [
+   "Product Specifications for P22-1"
+  ],
+  "rows": [
+   "| Minimum Rating | 20 kVA / 16 kW",
+   "| Maximum Rating | 22 kVA / 17.6 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 20 kVA / 16 kW",
+   "| 50 Hz Standby | 22 kVA / 17.6 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 404A-22G1",
+   "| Bore | 84 mm (3.3 in)",
+   "| Stroke | 100 mm (3.9 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 2.2l (135.2 cu. in)",
+   "| Compression Ratio | 23.3:1"
+  ]
+ },
+ {
+  "n": 113,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000004383.html",
+  "title": "P22-6 — Product Specifications",
+  "header": [
+   "Product Specifications for P22-6"
+  ],
+  "rows": [
+   "| Minimum Rating | 20 kVA / 16 kW",
+   "| Maximum Rating | 25 kVA / 20 kW",
+   "| Emissions/Fuel Strategy | EUIIIa Emissions Compliant",
+   "| 50 Hz Prime | 20 kVA / 16 kW",
+   "| 50 Hz Standby | 22 kVA / 17.6 kW",
+   "| 60 Hz Prime | 22.5 kVA / 18 kW",
+   "| 60 Hz Standby | 25 kVA / 20 kW",
+   "| Frequency | 50 / 60 Hz",
+   "| Speed | 1500 or 1800 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 404D-22G",
+   "| Bore | 84 mm (3.3 in)",
+   "| Stroke | 100 mm (3.9 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 2.2l (135.2 cu. in)"
+  ]
+ },
+ {
+  "n": 114,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000004180.html",
+  "title": "P26-3S — Product Specifications",
+  "header": [
+   "Product Specifications for P26-3S"
+  ],
+  "rows": [
+   "| Minimum Rating | 24 kVA / 24 kW",
+   "| Maximum Rating | 30 kVA / 30 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 24 kVA / 24 kW",
+   "| 50 Hz Standby | 26 kVA / 26 kW",
+   "| Frequency | 50 / 60 Hz",
+   "| Speed | 1500 or 1800 RPM",
+   "| Voltage | 220-240 Volts"
+  ]
+ },
+ {
+  "n": 115,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000004552.html",
+  "title": "P26-6S — Product Specifications",
+  "header": [
+   "Product Specifications for P26-6S"
+  ],
+  "rows": [
+   "| Minimum Rating | 24 kVA / 24 kW",
+   "| Maximum Rating | 26 kVA / 26 kW",
+   "| Emissions/Fuel Strategy | EU Stage IIIA emissions compliant.",
+   "| 50 Hz Prime | 24 kVA / 24 kW",
+   "| 50 Hz Standby | 26 kVA / 26 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-240 Volts",
+   "| Engine Model | Perkins®1103D-33G3",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 127 mm (5 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 3.3l (201.4 cu. in)",
+   "| Compression Ratio | 19.25:1"
+  ]
+ },
+ {
+  "n": 116,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/132560.html",
+  "title": "P26-3SU — Product Specifications",
+  "header": [
+   "Product Specifications for P26-3SU"
+  ],
+  "rows": [
+   "| Minimum Rating | 24 kVA / 24 kW",
+   "| Maximum Rating | 30 kVA / 30 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 24 kVA / 24 kW",
+   "| 50 Hz Standby | 26 kVA / 26 kW",
+   "| 60 Hz Prime | 27 kVA / 27 kW",
+   "| 60 Hz Standby | 30 kVA / 30 kW",
+   "| Frequency | 50 / 60 Hz",
+   "| Speed | 1500 RPM",
+   "| Engine Model | Perkins® 1103A-33G1",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 127 mm (5 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 3.3l (201.4 cu. in)",
+   "| Compression Ratio | 19.25:1"
+  ]
+ },
+ {
+  "n": 117,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000004183.html",
+  "title": "P33-3 — Product Specifications",
+  "header": [
+   "Product Specifications for P33-3"
+  ],
+  "rows": [
+   "| Minimum Rating | 30 kVA / 24 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 30 kVA / 24 kW",
+   "| 50 Hz Standby | 33 kVA / 26.4 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 or 1800 RPM",
+   "| Voltage | 110-480 Volts",
+   "| Engine Model | Perkins® 1103A-33G1",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 127 mm (5 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 3.3l (201.4 cu. in)",
+   "| Compression Ratio | 19.25:1"
+  ]
+ },
+ {
+  "n": 118,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/121900.html",
+  "title": "P33-3U — Product Specifications",
+  "header": [
+   "Product Specifications for P33-3U"
+  ],
+  "rows": [
+   "| Minimum Rating | 30 kVA / 24 kW",
+   "| Maximum Rating | 37.5 kVA / 30 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 30 kVA / 24 kW",
+   "| 50 Hz Standby | 33 kVA / 26.4 kW",
+   "| 60 Hz Prime | 33.8 kVA / 27 kW",
+   "| 60 Hz Standby | 37.5 kVA / 30 kW",
+   "| Frequency | 50 / 60 Hz",
+   "| Speed | 1500 or 1800 RPM",
+   "| Voltage | 110-480 Volts",
+   "| Engine Model | Perkins® 1103A-33G1",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 127 mm (5 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 3.3l (201.4 cu. in)",
+   "| Compression Ratio | 19.25:1"
+  ]
+ },
+ {
+  "n": 119,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000005320.html",
+  "title": "P33-6 — Product Specifications",
+  "header": [
+   "Product Specifications for P33-6"
+  ],
+  "rows": [
+   "| Minimum Rating | 30 kVA / 24 kW",
+   "| Maximum Rating | 33 kVA / 26.4 kW",
+   "| Emissions/Fuel Strategy | EU Stage IIIA emissions compliant.",
+   "| 50 Hz Prime | 30 kVA / 24 kW",
+   "| 50 Hz Standby | 33 kVA / 26.4 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 1103D-33G3",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 127 mm (5 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 3.3l (201.4 cu. in)",
+   "| Compression Ratio | 19.25:1"
+  ]
+ },
+ {
+  "n": 120,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000004184.html",
+  "title": "P40-3S — Product Specifications",
+  "header": [
+   "Product Specifications for P40-3S"
+  ],
+  "rows": [
+   "| Minimum Rating | 36 kVA / 36 kW",
+   "| Maximum Rating | 45 kVA / 45 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 36 kVA / 36 kW",
+   "| 50 Hz Standby | 40 kVA / 40 kW",
+   "| 60 Hz Prime | 40 kVA / 40 kW",
+   "| 60 Hz Standby | 45 kVA / 45 kW",
+   "| Frequency | 50 / 60 Hz",
+   "| Speed | 1500 or 1800 RPM",
+   "| Voltage | 220-240 Volts",
+   "| Engine Model | Perkins® 1103A-33TG1",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 127 mm (5 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 3.3l (201.4 cu. in)",
+   "| Compression Ratio | 17.25:1"
+  ]
+ },
+ {
+  "n": 121,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000004573.html",
+  "title": "P40-4S — Product Specifications",
+  "header": [
+   "Product Specifications for P40-4S"
+  ],
+  "rows": [
+   "| Minimum Rating | 36 kVA / 36 kW",
+   "| Maximum Rating | 40 kVA / 40 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 36 kVA / 36 kW",
+   "| 50 Hz Standby | 40 kVA / 40 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 240-240 Volts",
+   "| Engine Model | Perkins® 1103C-33TG2/3",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 127 mm (5 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 3.3l (201.4 cu. in)",
+   "| Compression Ratio | 18.23:1"
+  ]
+ },
+ {
+  "n": 122,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000004192.html",
+  "title": "P50-3 — Product Specifications",
+  "header": [
+   "Product Specifications for P50-3"
+  ],
+  "rows": [
+   "| Minimum Rating | 45 kVA / 36 kW",
+   "| Maximum Rating | 56.3 kVA / 45 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 45 kVA / 36 kW",
+   "| 50 Hz Standby | 50 kVA / 40 kW",
+   "| 60 Hz Prime | 50 kVA / 40 kW",
+   "| 60 Hz Standby | 56.3 kVA / 45 kW",
+   "| Frequency | 50 / 60 Hz",
+   "| Speed | 1500 or 1800 RPM",
+   "| Voltage | 110-480 Volts",
+   "| Engine Model | Perkins® 1103A-33TG1",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 127 mm (5 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 3.3l (201.4 cu. in)",
+   "| Compression Ratio | 17.25:1"
+  ]
+ },
+ {
+  "n": 123,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000005240.html",
+  "title": "P50-4 — Product Specifications",
+  "header": [
+   "Product Specifications for P50-4"
+  ],
+  "rows": [
+   "| Minimum Rating | 45 kVA / 36 kW",
+   "| Maximum Rating | 50 kVA / 40 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 45 kVA / 36 kW",
+   "| 50 Hz Standby | 50 kVA / 40 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 1103C-33TG2/3",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 127 mm (5 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 3.3l (201.4 cu. in)",
+   "| Compression Ratio | 18.23:1"
+  ]
+ },
+ {
+  "n": 124,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000004191.html",
+  "title": "P50-5S — Product Specifications",
+  "header": [
+   "Product Specifications for P50-5S"
+  ],
+  "rows": [
+   "| Minimum Rating | 45 kVA / 45 kW",
+   "| Maximum Rating | 60 kVA / 60 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 45 kVA / 45 kW",
+   "| 50 Hz Standby | 50 kVA / 50 kW",
+   "| 60 Hz Prime | 55 kVA / 55 kW",
+   "| 60 Hz Standby | 60 kVA / 60 kW",
+   "| Frequency | 50 / 60 Hz",
+   "| Speed | 1500 or 1800 RPM",
+   "| Voltage | 110-240 Volts",
+   "| Engine Model | Perkins® 1103A-33TG2",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 127 mm (5 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 3.3l (201.4 cu. in)",
+   "| Compression Ratio | 17.25:1"
+  ]
+ },
+ {
+  "n": 125,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000004190.html",
+  "title": "P55-3 — Product Specifications",
+  "header": [
+   "Product Specifications for P55-3"
+  ],
+  "rows": [
+   "| Minimum Rating | 50 kVA / 40 kW",
+   "| Maximum Rating | 62.5 kVA / 50 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 50 kVA / 40 kW",
+   "| 50 Hz Standby | 55 kVA / 44 kW",
+   "| 60 Hz Prime | 62.5 kVA / 50 kW",
+   "| 60 Hz Standby | 62.5 kVA / 50 kW",
+   "| Frequency | 50 / 60 Hz",
+   "| Speed | 1500 or 1800 RPM",
+   "| Voltage | 110-480 Volts",
+   "| Engine Model | Perkins® 1103A-33TG2",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 127 mm (5 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 3.3l (201.4 cu in)",
+   "| Compression Ratio | 17.25:1"
+  ]
+ },
+ {
+  "n": 126,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000005243.html",
+  "title": "P55-4 — Product Specifications",
+  "header": [
+   "Product Specifications for P55-4"
+  ],
+  "rows": [
+   "| Minimum Rating | 50 kVA / 40 kW",
+   "| Maximum Rating | 55 kVA / 44 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 50 kVA / 40 kW",
+   "| 50 Hz Standby | 55 kVA / 44 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 240-415 Volts",
+   "| Engine Model | Perkins® 1104C-44TG2/3",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 127 mm (5 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 4.4l (268.5 cu. in)",
+   "| Compression Ratio | 18.2:1"
+  ]
+ },
+ {
+  "n": 127,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000005324.html",
+  "title": "P55-6S — Product Specifications",
+  "header": [
+   "Product Specifications for P55-6S"
+  ],
+  "rows": [
+   "| Minimum Rating | 50 kVA / 50 kW",
+   "| Maximum Rating | 55 kVA / 55 kW",
+   "| Emissions/Fuel Strategy | EU Stage IIIA emissions compliant.",
+   "| 50 Hz Prime | 50 kVA / 50 kW",
+   "| 50 Hz Standby | 55 kVA / 55 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-240 Volts",
+   "| Engine Model | Perkins® 1104D-44TG2/3",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 127 mm (5 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 4.4l (268.5 cu. in)",
+   "| Compression Ratio | 18.23:1"
+  ]
+ },
+ {
+  "n": 128,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000004189.html",
+  "title": "P65-5 — Product Specifications",
+  "header": [
+   "Product Specifications for P65-5"
+  ],
+  "rows": [
+   "| Minimum Rating | 60 kVA / 48 kW",
+   "| Maximum Rating | 75 kVA / 60 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 60 kVA / 48 kW",
+   "| 50 Hz Standby | 65 kVA 52 kW",
+   "| 60 Hz Prime | 68.8 kVA 55 kW",
+   "| 60 Hz Standby | 75 kVA / 60 kW",
+   "| Frequency | 50 / 60 Hz",
+   "| Speed | 1500 or 1800 RPM",
+   "| Voltage | 110-480 Volts",
+   "| Engine Model | Perkins® 1103A-33TG2",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 127 mm (5 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 3.3l (201.4 cu. in)",
+   "| Compression Ratio | 17.25:1"
+  ]
+ },
+ {
+  "n": 129,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000005323.html",
+  "title": "P65-6 — Product Specifications",
+  "header": [
+   "Product Specifications for P65-6"
+  ],
+  "rows": [
+   "| Minimum Rating | 60 kVA / 48 kW",
+   "| Maximum Rating | 65 kVA / 52 kW",
+   "| Emissions/Fuel Strategy | EU Stage IIIA emissions compliant.",
+   "| 50 Hz Prime | 60 kVA / 48 kW",
+   "| 50 Hz Standby | 65 kVA / 52 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 1104D-44TG2/3",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 127 mm (5 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 4.4l (268.5 cu. in)",
+   "| Compression Ratio | 18.23:1"
+  ]
+ },
+ {
+  "n": 130,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000004203.html",
+  "title": "P88-3 — Product Specifications",
+  "header": [
+   "Product Specifications for P88-3"
+  ],
+  "rows": [
+   "| Minimum Rating | 80 kVA / 64 kW",
+   "| Maximum Rating | 100 kVA / 80 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 80 kVA / 64 kW",
+   "| 50 Hz Standby | 88 kVA / 70.4 kW",
+   "| 60 Hz Prime | 90 kVA / 72 kW",
+   "| 60 Hz Standby | 100 kVA / 80 kW",
+   "| Frequency | 50 / 60 Hz",
+   "| Speed | 1500 or 1800 RPM",
+   "| Voltage | 110-480 Volts",
+   "| Engine Model | Perkins® 1104A-44TG2",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 127 mm (5 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 4.4l (268.5 cu. in)",
+   "| Compression Ratio | 17.25:1"
+  ]
+ },
+ {
+  "n": 131,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000005329.html",
+  "title": "P88-6 — Product Specifications",
+  "header": [
+   "Product Specifications for P88-6"
+  ],
+  "rows": [
+   "| Minimum Rating | 80 kVA / 64 kW",
+   "| Maximum Rating | 88 kVA / 70.4 kW",
+   "| Emissions/Fuel Strategy | EU Stage IIIA emissions compliant.",
+   "| 50 Hz Prime | 80 kVA / 64 kW",
+   "| 50 Hz Standby | 88 kVA / 70.4 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins®1104D-E44TAG1",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 127 mm (5 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 4.4l (268.5 cu. in)",
+   "| Compression Ratio | 16.2:1"
+  ]
+ },
+ {
+  "n": 132,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000004201.html",
+  "title": "P90-3S — Product Specifications",
+  "header": [
+   "Product Specifications for P90-3S"
+  ],
+  "rows": [
+   "| Minimum Rating | 82 kVA / 82 kW",
+   "| Maximum Rating | 99.5 kVA / 99.5 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 82 kVA / 82 kW",
+   "| 60 Hz Prime | 90 kVA / 90 kW",
+   "| 60 Hz Standby | 99.5 kVA / 99.5 kW",
+   "| Frequency | 50 / 60 Hz",
+   "| Speed | 1500 or 1800 RPM",
+   "| Voltage | 220-240 Volts",
+   "| Engine Model | Perkins® 1104C-44TAG2",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 127 mm (5 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 4.4l (268.5 cu. in)",
+   "| Compression Ratio | 18.3:1"
+  ]
+ },
+ {
+  "n": 133,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000005330.html",
+  "title": "P90-6S — Product Specifications",
+  "header": [
+   "Product Specifications for P90-6S"
+  ],
+  "rows": [
+   "| Minimum Rating | 82 kVA / 82 kW",
+   "| Maximum Rating | 90 kVA / 90 kW",
+   "| Emissions/Fuel Strategy | EU Stage IIIA emissions compliant.",
+   "| 50 Hz Prime | 82 kVA / 82 kW",
+   "| 50 Hz Standby | 90 kVA / 90 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-240 Volts",
+   "| Engine Model | Perkins® 1104D-E44TAG2",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 127 mm (5 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 4.4l (268.5 cu. in)",
+   "| Compression Ratio | 16.2:1"
+  ]
+ },
+ {
+  "n": 134,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000000774.html",
+  "title": "P110-3 — Product Specifications",
+  "header": [
+   "Product Specifications for P110-3"
+  ],
+  "rows": [
+   "| Minimum Rating | 100 kVA / 80 kW",
+   "| Maximum Rating | 125 kVA / 100 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 100 kVA / 80 kW",
+   "| 50 Hz Standby | 110 kVA / 88 kW",
+   "| 60 Hz Prime | 113 kVA / 90.4 kW",
+   "| 60 Hz Standby | 125 kVA / 100 kW",
+   "| Frequency | 50 / 60 Hz",
+   "| Speed | 1500 or 1800 RPM",
+   "| Voltage | 110-480 Volts",
+   "| Engine Model | Perkins® 1104C-44TAG2",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 127 mm (5 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 4.4l (268.5 cu. in)",
+   "| Compression Ratio | 18.3:1"
+  ]
+ },
+ {
+  "n": 135,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000005331.html",
+  "title": "P110-6 — Product Specifications",
+  "header": [
+   "Product Specifications for P110-6"
+  ],
+  "rows": [
+   "| Minimum Rating | 100 kVA / 80 kW",
+   "| Maximum Rating | 110 kVA / 88 kW",
+   "| Emissions/Fuel Strategy | EU Stage IIIA emissions compliant.",
+   "| 50 Hz Prime | 100 kVA / 80 kW",
+   "| 50 Hz Standby | 110 kVA / 88 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins®1104D-E44TAG2",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 127 mm (5 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 4.4l (268.5 cu. in)",
+   "| Compression Ratio | 16.2:1"
+  ]
+ },
+ {
+  "n": 136,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000004202.html",
+  "title": "P150-5 — Product Specifications",
+  "header": [
+   "Product Specifications for P150-5"
+  ],
+  "rows": [
+   "| Minimum Rating | 135 kVA / 108 kW",
+   "| Maximum Rating | 165 kVA / 132 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 135 kVA / 108 kW",
+   "| 50 Hz Standby | 150 kVA / 120 kW",
+   "| 60 Hz Prime | 150 kVA / 120 kW",
+   "| 60 Hz Standby | 165 kVA / 132 kW",
+   "| Frequency | 50 / 60 Hz",
+   "| Speed | 1500 or 1800 RPM",
+   "| Voltage | 110-480 Volts",
+   "| Engine Model | Perkins® 1106A-70TG1",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 135 mm (5.3 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 7.0l (427.8 cu. in)",
+   "| Compression Ratio | 18.2:1"
+  ]
+ },
+ {
+  "n": 137,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000004206.html",
+  "title": "P165-5 — Product Specifications",
+  "header": [
+   "Product Specifications for P165-5"
+  ],
+  "rows": [
+   "| Minimum Rating | 150 kVA / 120 kW",
+   "| Maximum Rating | 187.5 kVA / 150 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 150 kVA / 120 kW",
+   "| 50 Hz Standby | 165 kVA / 132 kW",
+   "| 60 Hz Prime | 168.8 kVA / 135 kW",
+   "| 60 Hz Standby | 187.5 kVA / 150 kW",
+   "| Frequency | 50 / 60 Hz",
+   "| Speed | 1500 or 1800 RPM",
+   "| Voltage | 110-480 Volts",
+   "| Engine Model | Perkins® 1106A-70TAG2",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 135 mm (5.3 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 7.0l (427.8 cu. in)",
+   "| Compression Ratio | 16.0:1"
+  ]
+ },
+ {
+  "n": 138,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000029055.html",
+  "title": "P175-2 — Product Specifications",
+  "header": [
+   "Product Specifications for P175-2"
+  ],
+  "rows": [
+   "| Minimum Rating | 160 kVA / 128 kW",
+   "| Maximum Rating | 175 kVA / 140 kW",
+   "| Emissions/Fuel Strategy | EU Stage IIIA emissions compliant.",
+   "| 50 Hz Prime | 160 kVA / 128 kW",
+   "| 50 Hz Standby | 175 kVA / 140 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 1106D-E70TAG3",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 135 mm (5.3 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 7.0l (427.8 cu. in)",
+   "| Compression Ratio | 16.8:1"
+  ]
+ },
+ {
+  "n": 139,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000004205.html",
+  "title": "P200-3 — Product Specifications",
+  "header": [
+   "Product Specifications for P200-3"
+  ],
+  "rows": [
+   "| Minimum Rating | 180 kVA / 144 kW",
+   "| Maximum Rating | 218.8 kVA / 175 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 180 kVA / 144 kW",
+   "| 50 Hz Standby | 200 kVA / 160 kW",
+   "| 60 Hz Prime | 200 kVA / 160 kW",
+   "| 60 Hz Standby | 218.8 kVA / 175 kW",
+   "| Frequency | 50 / 60 Hz",
+   "| Speed | 1500 or 1800 RPM",
+   "| Voltage | 110-480 Volts",
+   "| Engine Model | Perkins® 1106A-70TAG3",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 135 mm (5.3 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 7.0l (427.8 cu. in)",
+   "| Compression Ratio | 16.0:1"
+  ]
+ },
+ {
+  "n": 140,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000029050.html",
+  "title": "P200-6 — Product Specifications",
+  "header": [
+   "Product Specifications for P200-6"
+  ],
+  "rows": [
+   "| Minimum Rating | 180 kVA / 144 kW",
+   "| Maximum Rating | 200 kVA / 160 kW",
+   "| Emissions/Fuel Strategy | EU Stage IIIA emissions compliant.",
+   "| 50 Hz Prime | 180 kVA / 144 kW",
+   "| 50 Hz Standby | 200 kVA / 160 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 1106D-E70TAG4",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 135 mm (5.3 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 7.0l (427.8 cu. in)",
+   "| Compression Ratio | 16.8:1"
+  ]
+ },
+ {
+  "n": 141,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/small-range-220-kva/1000004204.html",
+  "title": "P220-3 — Product Specifications",
+  "header": [
+   "Product Specifications for P220-3"
+  ],
+  "rows": [
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 200 kVA / 160 kW",
+   "| 50 Hz Standby | 220 kVA / 176 kW",
+   "| Frequency | 50 / 60 Hz",
+   "| Speed | 1500 or 1800 RPM",
+   "| Engine Model | Perkins® 1106A-70TAG4",
+   "| Bore | 105 mm (4.1 in)",
+   "| Stroke | 135 mm (5.3 in)",
+   "| Governor Type | Mechanical",
+   "| Displacement | 7.0l (427.8 cu. in)"
+  ]
+ },
+ {
+  "n": 142,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/227227255580429.html",
+  "title": "P249-5 — Product Specifications",
+  "header": [
+   "Product Specifications for P249-5"
+  ],
+  "rows": [
+   "| Minimum Rating | 225 kVA / 180 kW",
+   "| Maximum Rating | 250 kVA / 200 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 60 Hz Prime | 225 kVA / 180 kW",
+   "| 60 Hz Standby | 250 kVA / 200 kW",
+   "| Frequency | 60 Hz",
+   "| Speed | 1800 RPM",
+   "| Voltage | 127-480 Volts",
+   "| Engine Model | Perkins® 1506A-E88TAG2",
+   "| Bore | 112 mm (4.4 in)",
+   "| Stroke | 149.0mm (5.9 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 8.8l (537 cu. in)",
+   "| Compression Ratio | 16.1:1"
+  ]
+ },
+ {
+  "n": 143,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/227227255580504.html",
+  "title": "P250-5 — Product Specifications",
+  "header": [
+   "Product Specifications for P250-5"
+  ],
+  "rows": [
+   "| Minimum Rating | 230 kVA / 184 kW",
+   "| Maximum Rating | 250 kVA / 200 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 230 kVA / 184 kW",
+   "| 50 Hz Standby | 250 kVA / 200 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 115-400 Volts",
+   "| Engine Model | Perkins® 1506A-E88TAG2",
+   "| Bore | 112 mm (4.4 in)",
+   "| Stroke | 149 mm (5.9 in)",
+   "| Governor Type | Electronic",
+   "| Compression Ratio | 16.1:1"
+  ]
+ },
+ {
+  "n": 144,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/227227255580579.html",
+  "title": "P275-2 — Product Specifications",
+  "header": [
+   "Product Specifications for P275-2"
+  ],
+  "rows": [
+   "| Minimum Rating | 250 kVA / 200 kW",
+   "| Maximum Rating | 275 kVA / 220 kW",
+   "| Emissions/Fuel Strategy | EUIIIa Emissions Compliant",
+   "| 50 Hz Prime | 250 kVA / 200 kW",
+   "| 50 Hz Standby | 275 kVA / 220 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 115-415 Volts",
+   "| Engine Model | Perkins® 1506D-E88TAG4",
+   "| Bore | 112 mm (4.4 in)",
+   "| Stroke | 149 mm (5.9 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 8.8l (537 cu. in)",
+   "| Compression Ratio | 16.1:1"
+  ]
+ },
+ {
+  "n": 145,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/227227255580654.html",
+  "title": "P275-5 — Product Specifications",
+  "header": [
+   "Product Specifications for P275-5"
+  ],
+  "rows": [
+   "| Minimum Rating | 250 kVA / 200 kW",
+   "| Maximum Rating | 275 kVA / 220 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 250 kVA / 200 kW",
+   "| 50 Hz Standby | 275 kVA / 220 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 115-415 Volts",
+   "| Engine Model | Perkins® 1506A-E88TAG3",
+   "| Bore | 112 mm (4.4 in)",
+   "| Stroke | 149 mm (5.9 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 8.8l (537 cu. in)",
+   "| Compression Ratio | 16.1:1"
+  ]
+ },
+ {
+  "n": 146,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/227227255580729.html",
+  "title": "P300-4 — Product Specifications",
+  "header": [
+   "Product Specifications for P300-4"
+  ],
+  "rows": [
+   "| Minimum Rating | 275 kVA / 220 kW",
+   "| Maximum Rating | 300 kVA / 240 kW",
+   "| Emissions/Fuel Strategy | EUIIIa Emissions Compliant",
+   "| 50 Hz Prime | 275 kVA / 220 kW",
+   "| 50 Hz Standby | 300 kVA / 240 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 115-415 Volts",
+   "| Engine Model | Perkins® 1506D-E88TAG4",
+   "| Bore | 112 mm (4.4 in)",
+   "| Stroke | 149 mm (5.9 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 8.8l (537 cu. in)",
+   "| Compression Ratio | 16.1:1"
+  ]
+ },
+ {
+  "n": 147,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/227227255580803.html",
+  "title": "P300-5 — Product Specifications",
+  "header": [
+   "Product Specifications for P300-5"
+  ],
+  "rows": [
+   "| Minimum Rating | 275 kVA / 220 kW",
+   "| Maximum Rating | 300 kVA / 240 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 275 kVA / 220 kW",
+   "| 50 Hz Standby | 300 kVA / 240 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 115-415 Volts",
+   "| Engine Model | Perkins® 1506A-E88TAG4",
+   "| Bore | 112 mm (4.4 in)",
+   "| Stroke | 149 mm (5.9 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 8.8l (537 cu. in)",
+   "| Compression Ratio | 16.1:1"
+  ]
+ },
+ {
+  "n": 148,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/227227255580877.html",
+  "title": "P313-5 — Product Specifications",
+  "header": [
+   "Product Specifications for P313-5"
+  ],
+  "rows": [
+   "| Minimum Rating | 281 kVA / 225 kW",
+   "| Maximum Rating | 313 kVA / 250 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 60 Hz Prime | 281 kVA / 225 kW",
+   "| 60 Hz Standby | 313 kVA / 250 kW",
+   "| Frequency | 60 Hz",
+   "| Speed | 1800 RPM",
+   "| Voltage | 127-480 Volts",
+   "| Engine Model | Perkins® 1506A-E88TAG3",
+   "| Bore | 112 mm (4.4 in)",
+   "| Stroke | 149 mm (5.9 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 8.8l (537 cu. in)",
+   "| Compression Ratio | 16.1:1"
+  ]
+ },
+ {
+  "n": 149,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/227227255581026.html",
+  "title": "P344-5 — Product Specifications",
+  "header": [
+   "Product Specifications for P344-5"
+  ],
+  "rows": [
+   "| Minimum Rating | 313 kVA / 250 kW",
+   "| Maximum Rating | 344 kVA / 275 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 60 Hz Prime | 313 kVA / 250 kW",
+   "| 60 Hz Standby | 344 kVA / 275 kW",
+   "| Frequency | 60 Hz",
+   "| Speed | 1800 RPM",
+   "| Voltage | 127-480 Volts",
+   "| Engine Model | Perkins® 1506A-E88TAG4",
+   "| Bore | 112 mm (4.4 in)",
+   "| Stroke | 149 mm (5.9 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 8.8l (537 cu. in)",
+   "| Compression Ratio | 16.1:1"
+  ]
+ },
+ {
+  "n": 150,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/227227255581100.html",
+  "title": "P375-4 — Product Specifications",
+  "header": [
+   "Product Specifications for P375-4"
+  ],
+  "rows": [
+   "| Minimum Rating | 338 kVA / 270 kW",
+   "| Maximum Rating | 375 kVA / 300 kW",
+   "| Emissions/Fuel Strategy | EUIIIa Emissions Compliant",
+   "| 60 Hz Prime | 338 kVA / 270 kW",
+   "| 60 Hz Standby | 375 kVA / 300 kW",
+   "| Frequency | 60 Hz",
+   "| Speed | 1800 RPM",
+   "| Voltage | 110-480 Volts",
+   "| Engine Model | Perkins® 1506D-E88TAG4",
+   "| Bore | 112 mm (4.4 in)",
+   "| Stroke | 149 mm (5.9 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 8.8l (537 cu. in)",
+   "| Compression Ratio | 16.1:1"
+  ]
+ },
+ {
+  "n": 151,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/15970152.html",
+  "title": "P895-1 — Product Specifications",
+  "header": [
+   "Product Specifications for P895-1"
+  ],
+  "rows": [
+   "| Minimum Rating | 813 kVA / 650 kW",
+   "| Maximum Rating | 895 kVA / 716 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 60 Hz Prime | 813 kVA / 650 kW",
+   "| 60 Hz Standby | 895 kVA / 716 kW",
+   "| Frequency | 60 Hz",
+   "| Speed | 1800 RPM",
+   "| Voltage | 127 - 480 Volts",
+   "| Engine Model | Perkins® 2806A-E18TTAG6",
+   "| Bore | 145 mm (5.7 in)",
+   "| Stroke | 183.0mm (7.2 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 18.1l (1104.5 cu. in)",
+   "| Compression Ratio | 14.0:1"
+  ]
+ },
+ {
+  "n": 152,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/754644808634188.html",
+  "title": "P938-1 — Product Specifications",
+  "header": [
+   "Product Specifications for P938-1"
+  ],
+  "rows": [
+   "| Minimum Rating | 850 kVA / 680 kW",
+   "| Maximum Rating | 938 kVA / 750 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 60 Hz Prime | 850 kVA / 680 kW",
+   "| 60 Hz Standby | 938 kVA / 750 kW",
+   "| Frequency | 60 Hz",
+   "| Speed | 1800 RPM",
+   "| Voltage | 127 - 480 Volts",
+   "| Engine Model | Perkins® 2806A-E18TTAG7",
+   "| Bore | 145 mm (5.7 in)",
+   "| Stroke | 183.0mm (7.2 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 18.1l (1104.5 cu. in)",
+   "| Compression Ratio | 14.0:1"
+  ]
+ },
+ {
+  "n": 153,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/227227255581174.html",
+  "title": "P375-5 — Product Specifications",
+  "header": [
+   "Product Specifications for P375-5"
+  ],
+  "rows": [
+   "| Minimum Rating | 338 kVA / 270 kW",
+   "| Maximum Rating | 375 kVA / 300 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 60 Hz Prime | 338 kVA / 270 kW",
+   "| 60 Hz Standby | 375 kVA / 300 kW",
+   "| Frequency | 60 Hz",
+   "| Speed | 1800 RPM",
+   "| Voltage | 127-480 Volts",
+   "| Engine Model | Perkins® 1506A-E88TAG5",
+   "| Bore | 112 mm (4.4 in)",
+   "| Stroke | 149 mm (5.9 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 8.8l (537 cu. in)",
+   "| Compression Ratio | 16.1:1"
+  ]
+ },
+ {
+  "n": 154,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/1000012480.html",
+  "title": "P400-3 — Product Specifications",
+  "header": [
+   "Product Specifications for P400-3"
+  ],
+  "rows": [
+   "| Minimum Rating | 350 kVA / 280 kW",
+   "| Maximum Rating | 400 kVA / 320 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 350 kVA / 280 kW",
+   "| 50 Hz Standby | 400 kVA / 320 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 2206A-E13TAG2",
+   "| Bore | 130 mm (5.1 in)",
+   "| Stroke | 157.0mm (6.2 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 12.5l (762.8 cu. in)",
+   "| Compression Ratio | 16.3:1"
+  ]
+ },
+ {
+  "n": 155,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/1000012483.html",
+  "title": "P438-3 — Product Specifications",
+  "header": [
+   "Product Specifications for P438-3"
+  ],
+  "rows": [
+   "| Minimum Rating | 400 kVA / 320 kW",
+   "| Maximum Rating | 438 kVA / 350 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 60 Hz Prime | 400 kVA / 320 kW",
+   "| 60 Hz Standby | 438 kVA / 350 kW",
+   "| Frequency | 60 Hz",
+   "| Speed | 1800 RPM",
+   "| Voltage | 127-480 Volts",
+   "| Engine Model | Perkins® 2206A-E13TAG5",
+   "| Bore | 130 mm (5.1 in)",
+   "| Stroke | 157.0mm (6.2 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 12.5l (762.8 cu. in)",
+   "| Compression Ratio | 16.3:1"
+  ]
+ },
+ {
+  "n": 156,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/1000012484.html",
+  "title": "P450-3 — Product Specifications",
+  "header": [
+   "Product Specifications for P450-3"
+  ],
+  "rows": [
+   "| Minimum Rating | 400 kVA / 320 kW",
+   "| Maximum Rating | 450 kVA / 360 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 400 kVA / 320 kW",
+   "| 50 Hz Standby | 450 kVA / 360 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 2206A-E13TAG3",
+   "| Bore | 130 mm (5.1 in)",
+   "| Stroke | 157.0mm (6.2 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 12.5l (762.8 cu. in)",
+   "| Compression Ratio | 16.3:1"
+  ]
+ },
+ {
+  "n": 157,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/1000012492.html",
+  "title": "P500-3 — Product Specifications",
+  "header": [
+   "Product Specifications for P500-3"
+  ],
+  "rows": [
+   "| Minimum Rating | 455 kVA / 364 kW",
+   "| Maximum Rating | 500 kVA / 400 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 455 kVA / 364 kW",
+   "| 50 Hz Standby | 500 kVA / 400 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 2506A-E15TAG1",
+   "| Bore | 137 mm (5.4 in)",
+   "| Stroke | 171.0mm (6.7 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 15.2l (927.6 cu. in)",
+   "| Compression Ratio | 16.0:1"
+  ]
+ },
+ {
+  "n": 158,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/1000012489.html",
+  "title": "P501-3 — Product Specifications",
+  "header": [
+   "Product Specifications for P501-3"
+  ],
+  "rows": [
+   "| Minimum Rating | 438 kVA / 350 kW",
+   "| Maximum Rating | 500 kVA / 400 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 60 Hz Prime | 438 kVA / 350 kW",
+   "| 60 Hz Standby | 500 kVA / 400 kW",
+   "| Frequency | 60 Hz",
+   "| Speed | 1800 RPM",
+   "| Voltage | 127-480 Volts",
+   "| Engine Model | Perkins® 2206A-E13TAG6",
+   "| Bore | 130 mm (5.1 in)",
+   "| Stroke | 157.0mm (6.2 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 12.5l (762.8 cu. in)",
+   "| Compression Ratio | 16.3:1"
+  ]
+ },
+ {
+  "n": 159,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/1000007503.html",
+  "title": "P550-2 — Product Specifications",
+  "header": [
+   "Product Specifications for P550-2"
+  ],
+  "rows": [
+   "| Minimum Rating | 500 kVA / 400 kW",
+   "| Maximum Rating | 550 kVA / 440 kW",
+   "| Emissions/Fuel Strategy | EUIIIa Emissions Compliant",
+   "| 50 Hz Prime | 500 kVA / 400 kW",
+   "| 50 Hz Standby | 550 kVA / 440 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 2506D-E15TAG2",
+   "| Bore | 137 mm (5.4 in)",
+   "| Stroke | 171 mm (6.7 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 15.2l (927.6 cu. in)",
+   "| Compression Ratio | 16.0:1"
+  ]
+ },
+ {
+  "n": 160,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/1000012495.html",
+  "title": "P563-3 — Product Specifications",
+  "header": [
+   "Product Specifications for P563-3"
+  ],
+  "rows": [
+   "| Maximum Rating | 563 kVA / 450 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 60 Hz Standby | 563 kVA / 450 kW",
+   "| Frequency | 60 Hz",
+   "| Speed | 1800 RPM",
+   "| Voltage | 127-480 Volts",
+   "| Engine Model | Perkins® 2506A-E15TAG3",
+   "| Bore | 137 mm (5.4 in)",
+   "| Stroke | 171.0mm (6.7 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 15.2l (927.6 cu. in)",
+   "| Compression Ratio | 16.0:1"
+  ]
+ },
+ {
+  "n": 161,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/1000012520.html",
+  "title": "P605-3 — Product Specifications",
+  "header": [
+   "Product Specifications for P605-3"
+  ],
+  "rows": [
+   "| Minimum Rating | 550 kVA / 440 kW",
+   "| Maximum Rating | 605 kVA / 484 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 550 kVA / 440 kW",
+   "| 50 Hz Standby | 605 kVA / 484 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 2806A-E18TAG1",
+   "| Bore | 145 mm (5.7 in)",
+   "| Stroke | 183.0mm (7.2 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 18.1l (1104.5 cu. in)",
+   "| Compression Ratio | 14.5:1"
+  ]
+ },
+ {
+  "n": 162,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/1000012501.html",
+  "title": "P625-3 — Product Specifications",
+  "header": [
+   "Product Specifications for P625-3"
+  ],
+  "rows": [
+   "| Minimum Rating | 569 kVA / 455 kW",
+   "| Maximum Rating | 625 kVA / 500 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 60 Hz Prime | 569 kVA / 455 kW",
+   "| 60 Hz Standby | 625 kVA / 500 kW",
+   "| Frequency | 60 Hz",
+   "| Speed | 1800 RPM",
+   "| Voltage | 127-480 Volts",
+   "| Engine Model | Perkins® 2506A-E15TAG4",
+   "| Bore | 137 mm (5.4 in)",
+   "| Stroke | 171.0mm (6.7 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 15.2l (927.6 cu. in)",
+   "| Compression Ratio | 16.0:1"
+  ]
+ },
+ {
+  "n": 163,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/1000012540.html",
+  "title": "P660-3 — Product Specifications",
+  "header": [
+   "Product Specifications for P660-3"
+  ],
+  "rows": [
+   "| Minimum Rating | 600 kVA / 480 kW",
+   "| Maximum Rating | 660 kVA / 528 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 600 kVA / 480 kW",
+   "| 50 Hz Standby | 660 kVA / 528 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 2806A-E18TAG1A",
+   "| Bore | 145 mm (5.7 in)",
+   "| Stroke | 183.0mm (7.2 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 18.1l (1104.5 cu. in)",
+   "| Compression Ratio | 14.5:1"
+  ]
+ },
+ {
+  "n": 164,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/1000012541.html",
+  "title": "P688-3 — Product Specifications",
+  "header": [
+   "Product Specifications for P688-3"
+  ],
+  "rows": [
+   "| Minimum Rating | 625 kVA / 500 kW",
+   "| Maximum Rating | 688 kVA / 550 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 60 Hz Prime | 625 kVA / 500 kW",
+   "| 60 Hz Standby | 688 kVA / 550 kW",
+   "| Frequency | 60 Hz",
+   "| Speed | 1800 RPM",
+   "| Voltage | 127-480 Volts",
+   "| Engine Model | Perkins® 2806A-E18TAG1A",
+   "| Bore | 145 mm (5.7 in)",
+   "| Stroke | 183.0mm (7.2 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 18.1l (1104.5 cu. in)",
+   "| Compression Ratio | 14.5:1"
+  ]
+ },
+ {
+  "n": 165,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/1000012561.html",
+  "title": "P715-3 — Product Specifications",
+  "header": [
+   "Product Specifications for P715-3"
+  ],
+  "rows": [
+   "| Minimum Rating | 650 kVA / 520 kW",
+   "| Maximum Rating | 715 kVA / 572 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 650 kVA / 520 kW",
+   "| 50 Hz Standby | 715 kVA / 572 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 2806A-E18TAG2",
+   "| Bore | 145 mm (5.7 in)",
+   "| Stroke | 183.0mm (7.2 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 18.1l (1104.5 cu. in)",
+   "| Compression Ratio | 14.5:1"
+  ]
+ },
+ {
+  "n": 166,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/1000012560.html",
+  "title": "P750-3 — Product Specifications",
+  "header": [
+   "Product Specifications for P750-3"
+  ],
+  "rows": [
+   "| Minimum Rating | 682 kVA / 545 kW",
+   "| Maximum Rating | 750 kVA / 600 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 60 Hz Prime | 682 kVA / 545 kW",
+   "| 60 Hz Standby | 750 kVA / 600 kW",
+   "| Frequency | 60 Hz",
+   "| Speed | 1800 RPM",
+   "| Voltage | 127-480 Volts",
+   "| Engine Model | Perkins® 2806A-E18TAG3",
+   "| Bore | 145 mm (5.7 in)",
+   "| Stroke | 183.0mm (7.2 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 18.1l (1104.5 cu. in)",
+   "| Compression Ratio | 14.5:1"
+  ]
+ },
+ {
+  "n": 167,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/754644808633972.html",
+  "title": "P813-1 — Product Specifications",
+  "header": [
+   "Product Specifications for P813-1"
+  ],
+  "rows": [
+   "| Minimum Rating | 750 kVA / 600 kW",
+   "| Maximum Rating | 813 kVA / 650 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 60 Hz Prime | 750 kVA / 600 kW",
+   "| 60 Hz Standby | 813 kVA / 650 kW",
+   "| Frequency | 60 Hz",
+   "| Speed | 1800 RPM",
+   "| Voltage | 127 - 480 Volts",
+   "| Engine Model | Perkins® 2806A-E18TTAG6A",
+   "| Bore | 145 mm (5.7 in)",
+   "| Stroke | 183.0mm (7.2 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 18.1l (1104.5 cu. in)",
+   "| Compression Ratio | 14.0:1"
+  ]
+ },
+ {
+  "n": 168,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/medium-range-225-938-kva/754644808634080.html",
+  "title": "P850-1 — Product Specifications",
+  "header": [
+   "Product Specifications for P850-1"
+  ],
+  "rows": [
+   "| Minimum Rating | 770 kVA / 616 kW",
+   "| Maximum Rating | 850 kVA / 680 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 770 kVA / 616 kW",
+   "| 50 Hz Standby | 850 kVA / 680 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 230-400 Volts",
+   "| Engine Model | Perkins® 2806A-E18TTAG5",
+   "| Bore | 145 mm (5.7 in)",
+   "| Stroke | 183.0mm (7.2 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 18.1l (1104.5 cu. in)",
+   "| Compression Ratio | 14.0:1"
+  ]
+ },
+ {
+  "n": 169,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/large-range-800-kva/129260.html",
+  "title": "P2500-1P — Product Specifications",
+  "header": [
+   "Product Specifications for P2500-1P"
+  ],
+  "rows": [
+   "| Maximum Rating | 2500 kVA / 2000 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 2500 kVA / 2000 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 4016-61TRG3X",
+   "| Bore | 160 mm (6.3 in)",
+   "| Stroke | 190 mm (7.5 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 61.1l (3730 cu. in)",
+   "| Compression Ratio | 13.0:1"
+  ]
+ },
+ {
+  "n": 170,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/large-range-800-kva/129760.html",
+  "title": "P2000-3M / P2000-3 — Product Specifications",
+  "header": [
+   "Product Specifications for P2000-3M / P2000-3"
+  ],
+  "rows": [
+   "| Minimum Rating | 1850 kVA / 1480 kW",
+   "| Maximum Rating | 2000 kVA / 1600 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 1850 kVA / 1480 kW",
+   "| 50 Hz Standby | 2000 kVA / 1600 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 4016-61TRG1",
+   "| Bore | 160 mm (6.3 in)",
+   "| Stroke | 190 mm (7.5 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 61.1l (3730 cu. in)",
+   "| Compression Ratio | 13.0:1"
+  ]
+ },
+ {
+  "n": 171,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/large-range-800-kva/129761.html",
+  "title": "P2250-3M / P2250-3 — Product Specifications",
+  "header": [
+   "Product Specifications for P2250-3M / P2250-3"
+  ],
+  "rows": [
+   "| Minimum Rating | 2000 kVA / 1600 kW",
+   "| Maximum Rating | 2250 kVA / 1800 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 2000 kVA / 1600 kW",
+   "| 50 Hz Standby | 2250 kVA / 1800 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 4016-61TRG2",
+   "| Bore | 160 mm (6.3 in)",
+   "| Stroke | 190 mm (7.5 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 61.1l (3730 cu. in)",
+   "| Compression Ratio | 13.0:1"
+  ]
+ },
+ {
+  "n": 172,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/large-range-800-kva/127280.html",
+  "title": "P1000-1M / P1000-1 — Product Specifications",
+  "header": [
+   "Product Specifications for P1000-1M / P1000-1"
+  ],
+  "rows": [
+   "| Minimum Rating | 910 kVA / 728 kW",
+   "| Maximum Rating | 1000 kVA / 800 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Standby | 1000 kVA / 800 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 4008TAG1A",
+   "| Bore | 160 mm (6.3 in)",
+   "| Stroke | 190 mm (7.5 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 30.6l (1864.9 cu. in)",
+   "| Compression Ratio | 13.6:1"
+  ]
+ },
+ {
+  "n": 173,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/large-range-800-kva/127281.html",
+  "title": "P1100-1M / P1100-1 — Product Specifications",
+  "header": [
+   "Product Specifications for P1100-1M / P1100-1"
+  ],
+  "rows": [
+   "| Minimum Rating | 1000 kVA / 800 kW",
+   "| Maximum Rating | 1100 kVA / 880 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 1000 kVA / 800 kW",
+   "| 50 Hz Standby | 1100 kVA / 880 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 4008TAG2A",
+   "| Bore | 160 mm (6.3 in)",
+   "| Stroke | 190 mm (7.5 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 30.6l (1864.9 cu. in)",
+   "| Compression Ratio | 13.6:1"
+  ]
+ },
+ {
+  "n": 174,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/large-range-800-kva/127283.html",
+  "title": "P1250-1M / P1250-1 — Product Specifications",
+  "header": [
+   "Product Specifications for P1250-1M / P1250-1"
+  ],
+  "rows": [
+   "| Minimum Rating | 1125 kVA / 900 kW",
+   "| Maximum Rating | 1250 kVA / 1000 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 1125 kVA / 900 kW",
+   "| 50 Hz Standby | 1250 kVA / 1000 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 4008-30TAG3",
+   "| Bore | 160 mm (6.3 in)",
+   "| Stroke | 190 mm (7.5 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 30.6l (1867.3 cu. in)",
+   "| Compression Ratio | 13.0:1"
+  ]
+ },
+ {
+  "n": 175,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/large-range-800-kva/128120.html",
+  "title": "P1375-1M / P1375-1 — Product Specifications",
+  "header": [
+   "Product Specifications for P1375-1M / P1375-1"
+  ],
+  "rows": [
+   "| Minimum Rating | 1250 kVA / 1000 kW",
+   "| Maximum Rating | 1375 kVA / 1100 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 1250 kVA / 1000 kW",
+   "| 50 Hz Standby | 1375 kVA / 1100 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 4012-46TWG2A",
+   "| Bore | 160 mm (6.3 in)",
+   "| Stroke | 190 mm (7.5 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 45.8l (2797.5 cu. in)",
+   "| Compression Ratio | 13.1:1"
+  ]
+ },
+ {
+  "n": 176,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/large-range-800-kva/128122.html",
+  "title": "P1500-1M / P1500-1 — Product Specifications",
+  "header": [
+   "Product Specifications for P1500-1M / P1500-1"
+  ],
+  "rows": [
+   "| Minimum Rating | 1350 kVA / 1080 kW",
+   "| Maximum Rating | 1500 kVA / 1200 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 1350 kVA / 1080 kW",
+   "| 50 Hz Standby | 1500 kVA / 1200 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 4012-46TWG3A",
+   "| Bore | 160 mm (6.3 in)",
+   "| Stroke | 190 mm (7.5 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 45.8l (2797.5 cu. in)",
+   "| Compression Ratio | 13.0:1"
+  ]
+ },
+ {
+  "n": 177,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/large-range-800-kva/128123.html",
+  "title": "P1650-1M / P1650-1 — Product Specifications",
+  "header": [
+   "Product Specifications for P1650-1M / P1650-1"
+  ],
+  "rows": [
+   "| Minimum Rating | 1500 kVA / 1200 kW",
+   "| Maximum Rating | 1650 kVA / 1320 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 1500 kVA / 1200 kW",
+   "| 50 Hz Standby | 1650 kVA / 1320 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 4012-46TAG2A",
+   "| Bore | 160 mm (6.3 in)",
+   "| Stroke | 190 mm (7.5 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 45.8l (2797.5 cu. in)",
+   "| Compression Ratio | 13.0:1"
+  ]
+ },
+ {
+  "n": 178,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/large-range-800-kva/128124.html",
+  "title": "P1875-1M / P1875-1 — Product Specifications",
+  "header": [
+   "Product Specifications for P1875-1M / P1875-1"
+  ],
+  "rows": [
+   "| Minimum Rating | 1700 kVA / 1360 kW",
+   "| Maximum Rating | 1875 kVA / 1500 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 1700 kVA / 1360 kW",
+   "| 50 Hz Standby | 1875 kVA / 1500 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 4012-46TAG3A",
+   "| Bore | 160 mm (6.3 in)",
+   "| Stroke | 190 mm (7.5 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 45.8l (2794.9 cu. in)",
+   "| Compression Ratio | 13.0:1"
+  ]
+ },
+ {
+  "n": 179,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/large-range-800-kva/129762.html",
+  "title": "P2500-3M / P2500-3 — Product Specifications",
+  "header": [
+   "Product Specifications for P2500-3M / P2500-3"
+  ],
+  "rows": [
+   "| Minimum Rating | 2250 kVA / 1800 kW",
+   "| Maximum Rating | 2500 kVA / 2000 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 2250 kVA / 1800 kW",
+   "| 50 Hz Standby | 2500 kVA / 2000 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 220-415 Volts",
+   "| Engine Model | Perkins® 4016-61TRG3",
+   "| Bore | 160 mm (6.3 in)",
+   "| Stroke | 190 mm (7.5 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 61.1l (3730 cu. in)",
+   "| Compression Ratio | 13.0:1"
+  ]
+ },
+ {
+  "n": 180,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/large-range-800-kva/132460.html",
+  "title": "PE2500-2 (High Voltage) — Product Specifications",
+  "header": [
+   "Product Specifications for PE2500-2 (High Voltage)"
+  ],
+  "rows": [
+   "| Maximum Rating | 2500 kVA / 2000 kW",
+   "| Emissions/Fuel Strategy | EPA Tier 2 Capable",
+   "| 50 Hz Prime | 2250 kVA / 1800 kW",
+   "| 50 Hz Standby | 2500 kVA / 2000 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 10500 Volts",
+   "| Engine Model | Perkins® 5016AC-E61TRG3",
+   "| Bore | 160 mm (6.3 in)",
+   "| Stroke | 190 mm (7.5 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 61.1l (3728.6 cu. in)",
+   "| Compression Ratio | 13.8:1"
+  ]
+ },
+ {
+  "n": 181,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/large-range-800-kva/132880.html",
+  "title": "PE2500-2 — Product Specifications",
+  "header": [
+   "Product Specifications for PE2500-2"
+  ],
+  "rows": [
+   "| Minimum Rating | 2250 kVA / 1800 kW",
+   "| Maximum Rating | 2500 kVA / 2000 kW",
+   "| Emissions/Fuel Strategy | EPA Tier 2 Capable",
+   "| 50 Hz Prime | 2250 kVA / 1800 kW",
+   "| 50 Hz Standby | 2500 kVA / 2000 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 240-415 Volts",
+   "| Engine Model | Perkins® 5016AC-E61TRG3",
+   "| Bore | 160 mm (6.3 in)",
+   "| Stroke | 190 mm (7.5 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 61.1l (3730 cu. in)",
+   "| Compression Ratio | 13.8:1"
+  ]
+ },
+ {
+  "n": 182,
+  "url": "https://www.fgwilson.com/en_GB/products/new/fg-wilson/diesel-generators/large-range-800-kva/133260.html",
+  "title": "PE2500-1 — Product Specifications",
+  "header": [
+   "Product Specifications for PE2500-1"
+  ],
+  "rows": [
+   "| Minimum Rating | 2250 kVA / 1800 kW",
+   "| Maximum Rating | 2500 kVA / 2000 kW",
+   "| Emissions/Fuel Strategy | Fuel Optimised",
+   "| 50 Hz Prime | 2250 kVA / 1800 kW",
+   "| 50 Hz Standby | 2500 kVA / 2000 kW",
+   "| Frequency | 50 Hz",
+   "| Speed | 1500 RPM",
+   "| Voltage | 240-415 Volts",
+   "| Engine Model | Perkins® 5016A-E61TRG3",
+   "| Bore | 160 mm (6.3 in)",
+   "| Stroke | 190 mm (7.5 in)",
+   "| Governor Type | Electronic",
+   "| Displacement | 61.1l (3730 cu. in)",
+   "| Compression Ratio | 13.8:1"
+  ]
+ }
+]

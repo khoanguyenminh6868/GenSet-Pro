@@ -57,7 +57,7 @@ h3{font:600 14px/1.3 var(--f-body);margin:0}
 .btn.primary{background:var(--violet);border-color:var(--violet);color:#fff}
 .btn:disabled{opacity:.55;cursor:not-allowed}
 .btn.sm{padding:4px 9px;font-size:12.5px}
-.radios{gap:14px}.radios label{display:inline-flex;align-items:center;gap:5px;cursor:pointer}@media(max-width:640px){.radios{gap:8px}.radios label{gap:4px;white-space:nowrap}}
+.radios{gap:14px}.radios label{display:inline-flex;align-items:center;gap:5px;cursor:pointer}.radios input{margin:0}/* điện thoại: luôn một dòng, khoảng cách chia đều theo bề rộng còn lại (Khoa 13/12/2026) */@media(max-width:640px){.radios{gap:4px;flex-wrap:nowrap;justify-content:space-between;max-width:440px}.radios>*{white-space:nowrap}.radios label{gap:4px}}
 .cmprev{justify-content:space-between}.actbar .btn{padding:4px 9px;font-size:12.5px}
 .actrow{margin:14px 0 16px}.actrow.cfgact{margin:4px 0 0}#cfgExtra{min-height:0;height:calc(3em + 4px)}.cmprev .btn{display:inline-flex;align-items:center;gap:5px}
 .btn.danger{color:var(--rose)}
@@ -440,7 +440,7 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
 .gsfilt{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:8px;align-items:center}.gsfilt>*{min-width:0}.gsfilt>input,.gsfilt>select{width:100%!important;height:36px;text-overflow:ellipsis}.gsfilt>.on{border-color:var(--violet)}
 .gspow{display:flex;align-items:center;height:36px;border:1px solid var(--line);border-radius:8px;background:var(--panel2);overflow:hidden}.gspow:focus-within{border-color:var(--violet)}.gspow label{display:block!important;flex:none;padding:0 2px 0 10px;color:var(--muted);white-space:nowrap}
 .gspow input[type=number],.gspow select{border:0;border-radius:0;background:transparent;height:100%}.gspow input[type=number]{flex:1 1 44px!important;width:44px!important;padding:0 6px;appearance:textfield;-moz-appearance:textfield}.gspow input::-webkit-inner-spin-button,.gspow input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}.gspow :is(input,select){order:0!important}.gspow :is(input,select):focus-visible{outline:0;box-shadow:none}.gspow:has(:focus-visible){outline:2px solid var(--violet);outline-offset:1px}.gspow select{flex:0 0 auto!important;width:auto!important;border-left:1px solid var(--line)}.gspow option{background:var(--panel2)}
-.gsinfo{grid-column:span 2;display:flex;align-items:center;gap:10px;padding-left:2px;min-height:30px}
+.gsinfo{grid-column:1/-1;display:flex;align-items:center;gap:10px;padding-left:2px;min-height:30px}
 @media (max-width:640px){.filtrows>.gsfilt{flex:1 1 100%;grid-template-columns:repeat(2,minmax(0,1fr))}.gsfilt>#gsQ,.gsfilt>.gspow{grid-column:1/-1}.gsfilt>input,.gsfilt>select,.gspow{height:40px}.gsfilt>select{padding:6px 8px}.gsfilt>.gspow{order:1}.gsinfo{grid-column:1/-1;order:2}.filttg+.filtrows .gsinfo:has(#gsClear[hidden]){display:none}}
 /* Tờ riêng của một tổ máy trong chi tiết Tổ máy (ba-viec-man-hinh, Khoa 12/12/2026): nhãn | giá trị nguyên văn, tờ dài gập phần sau. */
 .tmsheetkv{display:grid;grid-template-columns:minmax(90px,38%) minmax(0,1fr);gap:2px 10px;margin:4px 0}.tmsheetkv dt{color:var(--dim);overflow-wrap:anywhere}.tmsheetkv dd{margin:0;overflow-wrap:anywhere}.tmsheetkv .tmsheetfull{grid-column:1/-1}.tmsheetkv .tmsheethead{font-weight:600}
@@ -3403,7 +3403,7 @@ async function runCompare(key, onSent) {
 // ---------- Nhà cung cấp (suppliers/cn/<id>.json in the repo, posted as supplier/<id> by suppliers/upload.mjs) ----------
 // Read only. Every fact carries [n], a source of that record: its link, its tier and the words quoted from it
 // (suppliers/verify.mjs checked each quote against the saved page before upload; Khoa, 2026-10-28).
-const SUP_ROLE = { genset_oem: "Nhà lắp ráp tổ máy", engine_maker: "Hãng động cơ", alternator_maker: "Hãng đầu phát", controller_maker: "Hãng bộ điều khiển", distributor: "Nhà phân phối" };
+const SUP_ROLE = { genset_oem: "Nhà lắp ráp tổ máy", engine_maker: "Hãng động cơ", alternator_maker: "Hãng đầu phát", controller_maker: "Hãng bộ điều khiển", distributor: "Nhà phân phối", other: "Khác" }; // other: bán sản phẩm khác, không phải tổ máy (bruno tháp đèn, Khoa 13/12/2026)
 const SUP_KIND = { genset: "Tổ máy", engine: "Động cơ", alternator: "Đầu phát", controller: "Bộ điều khiển" };
 // [label, chip class, short label for the list's "Độ tin cậy" column (Khoa, 2026-11-04)]
 const SUP_CONF = { high: ["Tin cậy cao", "ok", "Cao"], medium: ["Trung bình", "warn", "TB"], low: ["Chưa xác minh", "bad"] };
@@ -4652,7 +4652,7 @@ function catTabsBind(body) {
 // ĐÚNG model đang mở (window.genbidSpecStdGenset → api/specstd.js ?part=genset&sid=&key=), nhớ trong trang; dấu phiên bản đọc một lần
 // mỗi trang, kiểm RIÊNG NCC của model (doc tổ máy là của một NCC): NCC đó sửa trên web sau lần đăng bản chuẩn, mã đọc khác, dấu
 // "writing" → không hiện bản chuẩn, có dòng ghi rõ lý do (SPEC_STD_WHY). Không câu trích (SHOW_SRC); nguồn là số [n] + link trang.
-let gsView = { q: "", sup: "", make: "", freq: "", power: "", unit: "kVA", rating: "", sort: "power" };
+let gsView = { q: "", sup: "", make: "", alt: "", ctl: "", freq: "", power: "", unit: "kVA", rating: "", sort: "power" };
 // Một dòng = NCC + model + động cơ (to-may-tach-dong-co, Khoa 12/12/2026): byMid gom các cấu hình của một model (khoá `<NCC>|<model>`,
 // cũng là khoá cũ của link / lịch sử Back trước khi tách: mở khoá cũ của model đã tách thì hiện các cấu hình của model, gsModelHtml).
 let gsMemo = { cat: null, rows: [], byId: new Map(), byMid: new Map() };
@@ -4833,15 +4833,17 @@ function renderGensets(body) {
       <input type="search" id="gsQ" placeholder="Tìm model tổ máy, động cơ, đầu phát..." aria-label="Tìm tổ máy" value="${f.q}">
       <select id="gsSup" aria-label="Nhà cung cấp">${raw(opt("", "Nhà cung cấp", f.sup) + sups.map(([id, nm, n]) => opt(id, `${nm} (${n})`, f.sup)).join(""))}</select>
       <select id="gsMake" aria-label="Hãng động cơ" title="Hãng động cơ lắp kèm">${raw(opt("", "Hãng động cơ", f.make) + fc.makes.map(([m, n]) => opt(m, m === "—" ? `Không ghi hãng động cơ (${n})` : `${m} (${n})`, f.make)).join(""))}</select>
-      <select id="gsFreq" aria-label="Tần số">${raw(opt("", "Tần số", f.freq) + opt("50", "50 Hz", f.freq) + opt("60", "60 Hz", f.freq))}</select>
+      <select id="gsAlt" aria-label="Đầu phát" title="Hãng đầu phát">${raw(opt("", "Đầu phát", f.alt) + fc.alts.map(([m, n]) => opt(m, `${m === "—" ? "Không ghi đầu phát" : m === "?" ? "Chưa rõ hãng đầu phát" : m} (${n})`, f.alt)).join(""))}</select>
       <div class="gspow" role="group" aria-label="Công suất cần" title="Lấy tổ máy có công suất từ số cần đến cao hơn 35%">
         <label for="gsPower">Công suất</label>
         <input type="number" id="gsPower" min="0" step="any" value="${f.power}" placeholder="vd. 500">
         <select id="gsUnit" aria-label="Đơn vị công suất">${raw(["kVA", "kW"].map((u) => opt(u, u, f.unit)).join(""))}</select>
         <select id="gsRating" aria-label="Mức công suất">${raw(opt("", "Mọi mức", f.rating) + opt("prime", "Liên tục", f.rating) + opt("standby", "Dự phòng", f.rating))}</select>
       </div>
-      <div class="gsinfo"><span class="muted small" id="catCount"></span><button type="button" class="btn sm" id="gsClear" hidden>Xoá lọc</button></div>
+      <select id="gsCtl" aria-label="Bộ điều khiển">${raw(opt("", "Bộ điều khiển", f.ctl) + fc.ctls.map(([m, n]) => opt(m, `${m === "—" ? "Không ghi bộ điều khiển" : m} (${n})`, f.ctl)).join(""))}</select>
+      <select id="gsFreq" aria-label="Tần số">${raw(opt("", "Tần số", f.freq) + opt("50", "50 Hz", f.freq) + opt("60", "60 Hz", f.freq))}</select>
       <select id="gsSort" aria-label="Sắp xếp">${raw([["power", "Công suất tăng dần"], ["model", "Model A–Z"], ["sup", "Nhà cung cấp A–Z"]].map(([k, l]) => opt(k, l, f.sort)).join(""))}</select>
+      <div class="gsinfo"><span class="muted small" id="catCount"></span><button type="button" class="btn sm" id="gsClear" hidden>Xoá lọc</button></div>
     </div></div>
     <div class="mscroll"><div id="catList"></div>
     <div class="muted small" style="margin-top:10px">Danh sách tổ máy của mọi nhà cung cấp, rút từ bảng thông số của họ. Bấm một model để xem đủ thông số chuẩn (mỗi giá trị kèm nguồn). Công suất ghi theo mức nguồn ghi (liên tục / dự phòng / không ghi loại), không quy đổi kW ↔ kVA; lọc "Công suất" lấy tổ máy có mức từ số cần đến cao hơn 35%, cùng đơn vị.</div></div>`;
@@ -4853,9 +4855,9 @@ function renderGensets(body) {
   const set = (k, v, soon) => { gsView = { ...gsView, [k]: v }; catView = { ...catView, limit: 60 }; if (soon) { gsFiltMarks(); gsListSoon(); } else renderGsList(); };
   catTabsBind(body);
   $("#gsQ").oninput = (e) => set("q", e.target.value, true);
-  for (const [id, k] of [["gsSup", "sup"], ["gsMake", "make"], ["gsFreq", "freq"], ["gsUnit", "unit"], ["gsRating", "rating"], ["gsSort", "sort"]]) $("#" + id).onchange = (e) => set(k, e.target.value);
+  for (const [id, k] of [["gsSup", "sup"], ["gsMake", "make"], ["gsAlt", "alt"], ["gsCtl", "ctl"], ["gsFreq", "freq"], ["gsUnit", "unit"], ["gsRating", "rating"], ["gsSort", "sort"]]) $("#" + id).onchange = (e) => set(k, e.target.value);
   $("#gsPower").oninput = (e) => set("power", e.target.value, true);
-  $("#gsClear").onclick = () => { gsView = { ...gsView, q: "", sup: "", make: "", freq: "", power: "", rating: "" }; catView = { ...catView, limit: 60 }; renderGensets(body); };
+  $("#gsClear").onclick = () => { gsView = { ...gsView, q: "", sup: "", make: "", alt: "", ctl: "", freq: "", power: "", rating: "" }; catView = { ...catView, limit: 60 }; renderGensets(body); };
 }
 // Gõ nhanh (tang-toc-to-may, điều phối 12/12/2026): một lần vẽ cho một loạt phím. Chỉ lần hẹn cuối chạy, và chỉ khi danh sách
 // Tổ máy còn trên màn (không đè chi tiết / bảng cấu hình của một model, cũng có #catList); mỗi lần vẽ đọc gsView lúc đó, nên kết quả
@@ -4882,7 +4884,7 @@ function gsWarm() {
 }
 // Ô nào đang lọc (viền .on) và nút "Xoá lọc"; trả số bộ lọc đang bật.
 function gsFiltMarks() {
-  const on = { gsQ: !!gsView.q.trim(), gsSup: !!gsView.sup, gsMake: !!gsView.make, gsFreq: !!gsView.freq, gsPower: Number(gsView.power) > 0 };
+  const on = { gsQ: !!gsView.q.trim(), gsSup: !!gsView.sup, gsMake: !!gsView.make, gsAlt: !!gsView.alt, gsCtl: !!gsView.ctl, gsFreq: !!gsView.freq, gsPower: Number(gsView.power) > 0 };
   const n = Object.values(on).filter(Boolean).length;
   for (const id in on) (id === "gsPower" ? $("#gsPower")?.parentElement : $("#" + id))?.classList.toggle("on", on[id]);
   if ($("#gsClear")) $("#gsClear").hidden = !n && !gsView.rating;
@@ -4895,10 +4897,9 @@ function renderGsList() {
   gsIndex();
   // = TM.sortRows(gsIndex().filter((r) => TM.matches(r, gsView)), gsView.sort, gsSupName), không lọc / sắp lại mọi dòng (lister).
   const list = gsMemo.list(gsView, gsView.sort, gsSupName);
-  // Hai con số (to-may-tach-dong-co): model (NCC + model) và dòng cấu hình (NCC + model + động cơ).
   const count = TM.countText(list);
   if ($("#catCount")) $("#catCount").textContent = count;
-  filtNote("catFilt", gsFiltMarks(), TM.countText(list, true));
+  filtNote("catFilt", gsFiltMarks(), count);
   const shown = list.slice(0, catView.limit);
   $("#catList").innerHTML = list.length ? TM.listHtml(shown, { supName: gsSupName, open: "tab" }) + (list.length > shown.length ? h`<button class="btn" id="catMore">Xem thêm (${list.length - shown.length} dòng)</button>` : "")
     : h`<div class="note">Không có tổ máy nào khớp bộ lọc.${raw(Number(gsView.power) > 0 ? " Lọc công suất: tổ máy có công suất từ mức cần đến cao hơn 35%, cùng đơn vị (không quy đổi kW ↔ kVA)." : "")}</div>`;
@@ -5057,8 +5058,8 @@ function cfgCtlMoreHtml(p) {
 // Xuất xứ (Khoa, 2026-10-29): Trung Quốc leaves out engines of foreign makes (Perkins, Cummins, Volvo Penta,
 // Baudouin, Kubota, Yanmar...) and engines whose source gives no make; Khác keeps only foreign makes. The list is web/catalog.js FOREIGN_ENGINE.
 // Tất cả is the default (Khoa, 2026-11-04; was Trung Quốc).
-// G20 bỏ khỏi bộ chọn, "T.Quốc" cho vừa một dòng trên điện thoại (Khoa 13/12/2026); "Tất cả" vẫn theo G20 khi HSMT đòi (config-bot.mjs).
-const CFG_ORIGIN = [["all", "Tất cả"], ["cn", "T.Quốc"], ["g7", "G7"], ["other", "Khác"]];
+// "T.Quốc" cho vừa một dòng trên điện thoại (Khoa 13/12/2026).
+const CFG_ORIGIN = [["all", "Tất cả"], ["cn", "T.Quốc"], ["g7", "G7"], ["g20", "G20"], ["other", "Khác"]];
 const cfgOrigin = {};
 // Yêu cầu khác (Khoa, 2026-11-01): requirements typed here go with Gợi ý and Tìm NCC (configreq / findreq extra) and
 // are checked like the HSMT's own (config-prompt.md, find-prompt.md); the box starts with the last request's text.
