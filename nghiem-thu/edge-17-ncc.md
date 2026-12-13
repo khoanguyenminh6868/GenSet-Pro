@@ -2,8 +2,10 @@
 
 **Kết luận:** Edge vào được 14 trong 17 NCC. Sáu NCC có số trên trang mà repo chưa có đã đưa vào PR: 166 trang nguồn mới. Ba NCC phải dừng. Các NCC còn lại hoặc repo đã đủ, hoặc số chỉ có ở PDF, hoặc là hãng động cơ / đầu phát chỉ khảo sát.
 
-**PR (đều nháp, chưa merge):**
-@@PR@@
+**PR (nháp, phiên này không merge):**
+- #1579 fg-wilson, 82 trang, đầu nhánh `b00fe0f8`. Đã soát ĐẠT.
+- #1586 stephill 14 + aurora 5 + bison 11 trang, đầu nhánh `d3507bc7`. Đã sửa hai điểm soát nêu.
+- #1597 kigerpower 20 + traknus 34 trang, đầu nhánh `b4a2af79`. Chưa soát.
 
 **Dừng:** winco (`robots.txt` ghi rõ `Claude-User` và `ClaudeBot` không được vào), cummins-inc và cummins-engines (Cloudflare chặn, kể cả `robots.txt`).
 
@@ -48,4 +50,7 @@ traknus không có trong thứ tự bước 2 của điều phối. Tôi làm th
 - traknus: trang PL1000P-SS có bảng không tiêu đề cột, bỏ cả trang. PL300P ghi dự phòng 339 kVA / 220 kW, hệ số công suất 0,65: giữ nguyên văn trong bảng nguồn.
 
 ## Cách kiểm
-@@KIEM@@
+- #1597: `verify` 440 bản ghi 0 lỗi; `quality --check` không chỉ số nào xấu đi; `tab-to-may-so` 0 lệch; `spec-diff` 0 bản ghi đổi, 10 mất, 134 thêm. 10 bản ghi "mất" là bản ghi kigerpower cũ bị dời vị trí bảng, có lại trong phần thêm. Bản ghi mới thật: 124 (kigerpower 20, traknus 104 = 52 động cơ + 52 đầu phát).
+- #1586: `tab-to-may-so` 0 lệch, `spec-diff` 0 đổi (đo cùng kigerpower, trước lần sửa theo soát). Lần sửa chỉ đổi dữ liệu stephill và một ô bison; bản ghi stephill không đổi, bison n121 đọc thêm được đường kính × hành trình. `verify`, test và `quality` của bản sửa: CI.
+- #1579: `tab-to-may-so` 0 lệch, CI đạt, soát độc lập ĐẠT.
+- Chưa đo top 30 cho #1597.

@@ -1,5 +1,7 @@
-2026-12-13 00:59 UTC — đọc 17 NCC bị 403 / CAPTCHA bằng Edge (phiên con)
-- Xong khảo sát 17 NCC. Dừng: winco (robots cấm Claude), cummins-inc + cummins-engines (Cloudflare chặn).
-- PR nháp #1579 fg-wilson (b00fe0f8, CI xanh); #1586 stephill + aurora + bison (4ad81e91, CI đang chạy).
-- kigerpower 20 trang đã dựng trong wt-edge-ncc, traknus 18 / 34 trang; chưa có PR. Chờ trả lại Browser 2 để đọc nốt.
-- Báo cáo: nghiem-thu/edge-17-ncc.md + .tsv (đang viết).
+2026-12-13 02:36 UTC — đọc 17 NCC bị 403 / CAPTCHA bằng Edge (phiên con)
+- XONG. Dừng: winco (robots cấm Claude), cummins-inc + cummins-engines (Cloudflare chặn).
+- #1579 fg-wilson b00fe0f8: soát ĐẠT.
+- #1586 stephill + aurora + bison d3507bc7: đã sửa 2 điểm theo soát; chờ PR sửa kubota-japan rồi merge.
+- #1597 kigerpower + traknus b4a2af79: nháp, chưa soát, chưa đo top 30.
+- Báo cáo: nghiem-thu/edge-17-ncc.md; 96 PDF cần xin: edge-17-ncc.tsv (chưa tải tờ nào).
+- Chờ Khoa: cho tải PDF (đề xuất fg-wilson trước); cho sửa bộ đọc lấy công suất traknus; winco bỏ hẳn.
