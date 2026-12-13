@@ -1,0 +1,322 @@
+WHITE PAPER
+by Joachim Bloemen and Blair Lauer
+
+Minimizing Generator
+Set Exercising
+
+Purpose                                                  are currently no realistic alternatives for on-site
+                                                         backup power, it is extremely important to reduce
+Diesel generator sets have long been the primary        maintenance runs to improve the overall sustainability
+choice for backup power in mission-critical              of these backup generators. This paper advocates
+applications due to their power density, quick           test regimens that minimize costs, operating hours,
+response time, and cost-effectiveness. However,          and emissions while maintaining reliability. With
+despite being an effective choice for backup power,      modern engine controls and a planned maintenance
+their reliance on fossil fuels presents significant      program that includes the right procedures, standby
+challenges for air permitting. Besides emitting          generators can perform their function with only an
+greenhouse gases like CO₂, diesel generators are         annual exercise run.
+also sources of criteria emissions such as particulate
+matter (PM, or soot) and nitrogen oxides (NOx).          Introduction
+
+Data centers typically deploy large numbers of           Historically, standby generator sets have been
+diesel generators for backup duty to protect the         exercised monthly or bi-weekly to confirm that the
+entire facility against utility power outages, or other  system will work properly when called upon during
+calamities, that could disrupt the regular power         an outage.
+supply. Although backup generators rarely need to
+run in such circumstances, they must be maintained       In the United States, NFPA 110 requires diesel
+and ready to operate in case of an emergency.            backup generators used for critical and life-safety
+                                                         infrastructure to be exercised at least once per month
+To ensure readiness, data center operators               for a minimum of 30 minutes. These generators
+typically run their backup generators bi-weekly          must be loaded either to a minimum of 30% of the
+to monthly, with additional extended tests on a          genset standby rating or to a level that maintains a
+yearly basis. Although maintenance run hours are         minimum exhaust gas temperature as recommended
+relatively low, the sheer number of units needing        by the manufacturer. Data centers, although not
+testing contributes to a substantial total amount        required to follow all NFPA 110 requirements, have
+of emissions. In many data centers, permitting           generally adopted testing regimes in line with critical
+authorities limit run hours to keep total annual site    infrastructure practices. In Europe, similar monthly
+emissions below a mandated threshold, creating a         or quarterly testing regimes are either advised or
+strong incentive to reduce testing hours. As there       imposed by local authorities.
+MINIMIZING GENERATOR SET EXERCISING                    2
+
+Over time, testing practices have evolved, leading     carbon buildup on top piston rings and injectors,
+to a proliferation of diverse methods across the       and piston detonation. The wet stacking and carbon
+market. Environmental incentives are prompting         buildup of these low load runs will require the yearly
+data center operators to reduce their testing          full load run to be extended to burn off the effects,
+regimes. Consequently, it’s essential to review the    whilst the oil dilution will require a more frequent
+effectiveness of these regimes in ensuring that        engine oil change.
+diesel generators will start and run when needed.
+                                                       Newer engine controls maintain control over
+In essence, the testing or exercise regimes that data  combustion temperatures and minimize the risk of
+centers adopt can be divided into two sub-categories:  wet stacking, so loaded exercise runs are unnecessary.
+                                                       It is important to work with the engine manufacturer
+ • No-load or loaded short exercise runs: These        to assess the risk of wet stacking with that
+     are typically performed weekly, bi-weekly, or     engine model.
+     monthly and usually last no longer than
+     10 to 15 minutes.                                 Exercise runs and Emissions
+                                                       Aftertreatment
+ • Yearly full-load exercise runs: These typically
+     last 1 to 2 hours at 70% to 100% of the rated     Emissions Aftertreatment systems do not require
+     output and are performed against a load bank.     exercise runs and are typically not effective at limiting
+                                                       emissions during unloaded or lightly loaded runs.
+This document will predominantly focus on the
+effectiveness and alternatives for the no-load/low-    Selective Catalytic Reduction (SCR)
+load exercise runs, including maintenance items that
+allow eliminating monthly test runs. This paper will   SCR aftertreatment systems are installed to reduce
+also cover the yearly exercise runs, as reducing or    NOx emissions and are becoming more common.
+removing low-load testing can also decrease the        As these systems are flow-through catalysts, they
+time needed to test at full load.                      are not negatively impacted by testing regimes.
+                                                       However, they require the catalyst temperature to
+No-load or loaded short exercise runs                  exceed a threshold to start operation. Therefore,
+                                                       when tested at low load, or for a short timeframe
+Standby generator sets are typically “exercised” by    (i.e., 10-15 minutes), the urea injection system will not
+starting and operating at rated frequency with no      be actuated. This means that during short exercise
+load. With a properly maintained modern engine,        runs, the engines will emit unregulated NOx, and the
+there is no requirement to run monthly. Where a        SCR injection system operation will not be tested in
+monthly run is required, it is not necessary to        most cases due to the exhaust temperature being
+operate with load above a certain threshold.           below the operational threshold. For SCR systems, a
+                                                       frequent short-term exercising regime does not add
+Historically, the purpose of requiring a loaded        any value in testing their operational readiness and is,
+operation is to eliminate the possibility of wet       in fact, counterproductive to their purpose of reducing
+stacking, a condition in which the exhaust stack       NOx emissions.
+temperature does not reach a level for complete
+fuel combustion. This results in poor operation and    Diesel Particulate Filters (DPF)
+emissions performance and eventually damages
+the engine if the condition persists particularly      DPF are installed to prevent particulate matter or
+when operating repeatedly or extended at no load,      soot emitted in the diesel engine exhaust gas from
+or loads below 30%, combustion-related problems        entering the atmosphere. These filters trap the soot in
+can accumulate. In addition to wet stacking, risks     a ceramic filter until enough exhaust heat is produced
+of extended low load application include water         to allow it to burn off during operation. This process is
+contamination of lube oil, fuel dilution of lube oil,  called DPF regeneration.
+MINIMIZING GENERATOR SET EXERCISING                                                                                                                    3
+
+It’s important to understand that, particularly during            this sort of regime is detrimental and could require
+engine start, an excess of soot is accumulated                    a premature need for a prolonged loaded run of the
+onto the filters. If the engine is only started but not           engine to regenerate the filter.
+run long enough or with enough load to properly
+regenerate, the filter will eventually clog after a               Preventative maintenance
+number of start cycles. In the event of a utility
+outage with a clogged filter, the rapid load ramp                 To eliminate periodic testing, preventative
+will result in excessive backpressure, potentially                maintenance actions are recommended for several
+causing a shutdown.                                               subsystems, as outlined below (Figure 1). Work with
+                                                                  the engine manufacturer to develop a maintenance
+As DPFs are passive devices, frequently starting the              plan appropriate for the engine deployed.
+engine to run short on low loads is not effective for
+ensuring its operational readiness. On the contrary,
+
+Preventive maintenance minimizes exercise requirements
+
+Why minimize generator exercising?
+
+Lower emissions to ease air
+permitting requirements.
+
+Reduce fuel costs                  Monitor battery health                               Pre-lubrication systems
+(diesel or HVO) and improve        to ensure dependable start-up.                       protect moving parts
+operational expenses.                                                                   before the engine starts.
+
+Reduce Scope 1 carbon,
+supporting sustainablility goals.
+
+Enhance community relations
+by minimizing noise and
+air impact.
+
+Inspect cooling system                                            Fuel sampling
+for leaks to maintain                                             for stability during
+optimal temperature control.                                      extended standby.
+
+                                                                                        Alternator heaters
+                                                                                        help prevent internal corrosion.
+
+Figure 1: Preventive maintenance minimizes exercise requirements
+MINIMIZING GENERATOR SET EXERCISING                         4
+
+Starting system                                             Overall, if the fuel is of the right quality and stable,
+                                                            there’s no benefit to exercising the engine monthly.
+Standby generators for data center applications             With regards to the external fuel system, it’s
+are typically equipped with redundant batteries             important to assess each specific setup for the
+and starters in an N+1 or N+N configuration. The            risk of fuel drop-off in the feed line. However, even
+redundant starting system is deemed highly reliable,        if the system is prone to this, there’s no reason to
+with the most common potential failure point                start and run the engine for longer than 30 seconds.
+requiring frequent checks being a weak or faulty
+battery in the string. It’s important to follow the         Oil lubrication system
+manufacturer’s planned maintenance procedures,
+which typically include visual inspections, topping off     In general, engines need pressurization of their
+battery fluids, and measuring open circuit voltages.        lubrication system to ensure an oil film is present on
+Additionally, a battery management system can be            all moving metal parts. When the engine is not in
+installed to monitor battery health.                        operation, the oil film will degrade over time.
+
+Fuel system                                                 To minimize engine wear, particularly the main
+                                                            bearings, an oil pre-lube system is often installed.
+Biological content in fuel can lead to filter plugging      This system pressurizes the oil at predetermined
+and other fuel system component issues, like                intervals, typically multiple times a day. It ensures
+sticking actuators, especially if allowed to sit idle       the engine oil film is in optimal condition for starting,
+for prolonged periods. Biofuels are generally not           with minimal time to reach rated speed and
+recommended for standby applications; however, in           minimal wear.
+some regions, all diesel fuels have some biological
+content. Where that is the case, fuel sampling and          In case no pre-lube system is installed, the monthly
+testing are required.                                       exercise runs will function to re-establish the oil film
+                                                            and reset its degradation, although less effective
+It’s important to recognize that Hydrotreated               due to the long interval. It is important to note that
+Vegetable Oil fuels (HVO) are not to be regarded            aside from reestablishing the oil film, there is no
+as biofuels. On the contrary, they are superior with        additional benefit to the lubrication system, and
+regard to stability and shelf life, making them an ideal    thus prolonged running of the machine up to 10 or
+application for standby generators with extended            15 minutes does not provide added value.
+exercise intervals. For more information on operating
+with biofuels, reference the Cummins whitepaper1.           Cooling system
+For more information on HVO, reference the following
+Cummins whitepapers2.                                       The engine cooling system is a closed-loop system
+                                                            with a mechanically driven engine pump. Generally,
+Another important factor in potential failure to start      very little can go wrong, except for coolant leaks.
+is the fuel feed to the engine. If the fuel system is       Running the engine has some benefits, primarily
+not designed with a system to ensure a constant             because some leaks only become active when the
+positive head, there’s a risk the fuel feed line will       system is at operating temperature or due to the
+lose its vacuum, and fuel will drop back to the fuel        heat cycling of the engine. However, this requires
+tank. In such a case, when the engine is started, it        a loaded run for an extended period to ensure
+might struggle to prime the fuel line and therefore         the thermostats are opening and the engine is at
+start with more difficulty or fail to start altogether.     operating temperature. Low-load or short runs
+Assuming the fuel system setup is not prone to this         cannot ensure that the system is at full operating
+effect, it’s still important to regularly check for leaks,  temperature and therefore has very little additional
+as they can cause similar issues.                           value in checking the cooling system for leaks not
+                                                            present when the engine is cold.
+1 QSK95 HVO Fuel White Paper
+2 HVO Fuel FAQs
+MINIMIZING GENERATOR SET EXERCISING                     5
+
+Additionally, any leaks present when the engine is      necessarily needed to prove good operation of the
+cold can be detected without running the engine         engine. A common requirement is to run the engine
+through the following methods:                          at a load that raises the exhaust stack temperature
+                                                        to the manufacturer’s recommended level for 30
+ • Low-level alarm on the radiator top tank             minutes. Typically, it suffices to run the engine
+                                                        above 30% long enough to bring it up to
+ • Leak detection devices in the genset enclosure or    operating temperature.
+     room-bounded area
+                                                        Depending on the engine and ambient temperatures,
+ • Frequent oil samples or oil level checks to detect   it can be more effective to run the engine at a higher
+     minor or large leaks within the engine             load point to reach this operating point more quickly.
+
+ • Regular visual inspections                           The load point and duration may need to be increased
+                                                        if there’s a need to regenerate the DPF or remove
+If the radiator fans are driven by electric motors,     potential wet stacking. Both will be heavily dependent
+operators typically check their function when           on the engine type and the exercise regime exposure
+accessible. In many cases, however, the fans are not    throughout the year.
+easily accessible and if one is broken, running the
+engine at low load would not trigger any overheating    Also, when SCR systems are installed, there’s often a
+alarm. Alternatively, when the fans are powered by      need to prove the aftertreatment to the authorities
+site power, they can be tested manually with motor      annually. Such tests need to be conducted when
+contactors. If powered by the generator set, a brief    the engine is at full operating temperature and at
+start-up to rated speed will be sufficient to confirm   design load, and as such, are best paired with the
+that fans are operational.                              yearly exercise run. This will easily extend the testing
+                                                        duration over 1 hour.
+Alternator
+                                                        External system requirements and
+Overall, alternators are very reliable devices if       customer considerations
+maintained properly. It’s important to have alternator
+heaters switched on when the alternator is not          Customers may have a requirement to test or
+operated to ensure the windings stay dry and to         do maintenance on other parts of the standby
+avoid corrosion. During regular inspections, operators  power systems which require running the genset.
+can additionally check for loose, broken, or corroded   Service level agreements may also require periodic
+connections, as well as the good operation of the       demonstration of system reliability. These scenarios
+heater system.                                          should be considered in planning exercise strategies.
+
+To ensure the health of the Permanent Magnet            Summary
+Generator (PMG), stator, varistor, windings, Automatic
+Voltage Regulator (AVR), and other electrical           Table 1 provides an overview of the relative impact
+components, resistance can be measured every 6          of the discussed exercise methods on generator
+months according to the manufacturer’s manual.          reliability. It also indicates the potential reliability
+                                                        implications when exercise intervals are extended.
+Re-greaseable bearings should be greased every 6-12
+months, and to avoid flattening of those bearings,      Table 1 indicates that frequent generator tests
+they must be rotated at least once a year.              conducted under minimal load conditions for durations
+                                                        of 10–15 minutes offer no reliability advantage over
+Yearly full-load exercise runs                          equivalent tests limited to 60 seconds. Consequently,
+                                                        for test protocols involving low-load scenarios, it is
+Currently, most data center operators run their         advisable to optimize the procedure by reducing the
+engines annually at 70 to 100% of their rated power     runtime to 60 seconds.
+for 1 to 2 hours on a load bank to test the backup
+system. This test duration and engine load are not
+MINIMIZING GENERATOR SET EXERCISING                                                                          6
+
+                      Wet       SCR     DPF   Oil lubrication         Cooling  Starting   Fuel   Alternator
+                    stacking  system  system      system              system   system    system
+
+10-15min no load/       --        0   --                           +  0            ++    ++      ++
+    low load run         -        0                                                ++
+                                      --                           +  0                  ++      ++
+30-60s no load/          0        0                                                --
+    low load run                      0                            -  0                  -       0
+                        ++       ++                                                ++
+Prolonged testing        +       ++   ++                           +  ++           ++    ++      ++
+intervals (against
+the above testing                     +                            +  ++                 ++      ++
+
+     methods)
+
+1h high loaded run
+
+Loaded run up to
+ operating temp
+
+Table 1: Effects of engine exercise methods to system reliability
+
+Extending generator test intervals necessitates                       to 6–12 months, contingent on the implementation
+focused attention on three key subsystems: fuel                       of suitable maintenance protocols and system
+delivery, lubrication, and starting mechanisms.                       safeguards.
+
+Lubrication system:                                                   For annual loaded runs, it is essential to test the
+                                                                      system and ensure the generator reaches full operating
+The integration of a pre-lubrication pump is                          temperature. These tests can be optimized for time
+considered the most robust solution to mitigate                       and fuel consumption, depending on several factors:
+startup wear. Alternatively, operators should engage                  whether the engine is prone to wet stacking during the
+with engine manufacturers to evaluate the trade-                      year, whether electrical systems need to be tested at
+off between oil film degradation and bearing wear.                    specific loads, and whether emissions aftertreatment
+In certain configurations, reduced start frequency                    systems require regeneration or validation. Additionally,
+may be advantageous, though potential impacts on                      the engine configuration and ambient conditions will
+startup performance must be assessed.                                 influence the optimal load point for the test.
+
+Fuel system:                                                          Conclusion
+
+It is essential to verify that the fuel system maintains              In the data center industry, diesel generator exercise
+adequate fuel head pressure over extended idle                        protocols and their associated frequencies are
+periods. As testing intervals shift to quarterly or                   shaped by a combination of OEM guidelines, genset
+semi-annual schedules, fuel stability becomes a                       configuration, operator-specific operational strategies,
+critical factor. The adoption of HVO is recommended                   and comprehensive risk assessments. While current
+due to its superior storage characteristics and                       practices reflect industry norms, there remains
+reduced degradation risk.                                             significant potential for optimization.
+
+Starting system:                                                      By reassessing exercise methods and intervals,
+                                                                      operators can reduce generator run hours, minimize
+The starting subsystem, particularly battery integrity,               fuel consumption, and lower overall pollutant
+becomes increasingly critical with prolonged intervals.               emissions—without compromising reliability. These
+Implementing battery health monitoring and                            improvements support both operational efficiency
+redundancy strategies can enhance reliability.                        and environmental performance, aligning with broader
+                                                                      industry goals for cost reduction and sustainability.
+With appropriate coordination and alignment with
+the generator OEM, test intervals may be extended
+MINIMIZING GENERATOR SET EXERCISING                                                          7
+
+About the authors
+
+Blair Lauer                                     Joachim Bloemen
+Data Center Engineering Technical Advisor       Commercial Leader
+
+Blair Lauer is a Data Center Engineering        Joachim Bloemen is a commercial leader at
+Technical Advisor at Cummins Inc., with nearly  Cummins Power Generation, responsible
+20 years of experience in customer engineering  for strategic data center customers
+and service roles across mining, agriculture,   across Europe. With more than 15 years
+and power generation markets. Blair holds a     of technocommercial experience, he has
+Master’s in Agricultural Engineering from the   held diverse roles in automation, diesel
+University of Kentucky and an MBA from the      engine technology, and diesel generator
+Kelley School of Business.                      systems. He holds a Master’s of Science
+                                                Applied Engineering from the Karel de Grote
+                                                University in Antwerp.
+
+                                                Cummins Inc.
+                                                Box 3005
+                                                Columbus, IN 47202-3005
+                                                U.S.A.
+
+                                                cummins.com
+
+                                                Bulletin 6668161 Produced in U.S.A. 3/26
+                                                ©2026 Cummins Inc.
+

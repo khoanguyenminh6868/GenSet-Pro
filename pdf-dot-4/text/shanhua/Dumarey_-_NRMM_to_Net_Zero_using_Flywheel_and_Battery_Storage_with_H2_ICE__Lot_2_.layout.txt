@@ -1,0 +1,2359 @@
+                                           Report Title:
+                        Final Report BEIS RDRC Project
+NRMM to Net Zero using Flywheel and Battery Storage with H2-ICE
+
+Report For:
+   BEIS
+
+        Report Reference:                        Report Date:
+9097-BEIS-RDRC-001-Final                      8th August 2024
+
+         Report From:
+   Dumarey Green Power
+
+         Silverstone Park
+        Silverstone Circuit
+
+            Silverstone
+Northamptonshire, NN12 8GX
+
+         United Kingdom
+
+Dumarey Green Power Contact:
+          Dr Andrew Deakin
+           Technical Director
+
+    Phone: +44 (0)1327 856861
+
+Note: The PUNCH Group has rebranded to Dumarey since the project completed hence all logos
+reflect Dumarey branding with PUNCH Flybrid now named Dumarey Green Power and PUNCH
+
+Hydrocells is now Dumarey Hydrocells.
+
+Report Reference: 9097-BEIS-RDRC-001 - Final  Page 1 of 72
+Confidential: Dumarey Green Power
+
+DOCUMENT CHANGE HISTORY
+
+Revision  Date                     Summary                                    Issuer
+     1    17/03/2023               Draft Issue                                  AD
+     2    24/03/2023               Final Submission                             AD
+     3    14/04/2023               Revised Final Submission                     AD
+     4    20/04/2023               Final Revision with redactions identified    AD
+     5    01/08/2024               PUNCH branding updated to Dumarey            AD
+
+Report Reference: 9097-BEIS-RDRC-001 Final                                    Page 2 of 72
+Confidential: Dumarey Green Power
+
+1 Executive Summary............................................................................................ 6
+2 Introduction ........................................................................................................ 7
+3 Project Description ............................................................................................. 8
+4 Technical Report .............................................................................................. 10
+
+           Flywheel Module ........................................................................................ 10
+     4.1.1 Overview of product and state of the art .............................................. 10
+     4.1.2 Objective of Flywheel Development..................................................... 11
+     4.1.3 Design Overview ................................................................................. 12
+     4.1.4 Material selection ................................................................................ 12
+     4.1.5 Build and Test ..................................................................................... 14
+     4.1.6 Results ................................................................................................ 15
+
+           Motor ......................................................................................................... 16
+     4.2.1 Overview of product and state of the art .............................................. 16
+     4.2.2 Objective for Motor Development ........................................................ 16
+     4.2.3 Design Overview ................................................................................. 16
+     4.2.4 Build and Test ..................................................................................... 18
+
+           Inverter ...................................................................................................... 22
+     4.3.1 Overview of product and state of the art .............................................. 22
+     4.3.2 Objective for Inverter Development ..................................................... 22
+     4.3.3 Design Overview ................................................................................. 22
+     4.3.4 Software .............................................................................................. 22
+     4.3.5 Hardware............................................................................................. 22
+     4.3.6 Build and Test ..................................................................................... 23
+
+           Battery Selection........................................................................................ 24
+     4.4.1 Overview of product and state of the art .............................................. 24
+     4.4.2 Objective for Battery Selection ............................................................ 24
+     4.4.3 Design Overview ................................................................................. 25
+     4.4.4 Build and Test ..................................................................................... 27
+     4.4.5 Results ................................................................................................ 28
+
+           FlyBat (includes power electronics)............................................................ 29
+     4.5.1 Overview of product and state of the art .............................................. 29
+     4.5.2 Objective ............................................................................................. 30
+     4.5.3 FlyBat Design Overview ...................................................................... 30
+     4.5.4 Canopy................................................................................................ 31
+     4.5.5 Power Electronics................................................................................ 32
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 3 of 72
+Confidential: Dumarey Green Power
+
+     4.5.6 Electrical Cabinet ................................................................................ 33
+     4.5.7 Development of Power Electronics ...................................................... 34
+     4.5.8 Initial Testing ....................................................................................... 35
+     4.5.9 FlyBat System Testing......................................................................... 36
+     4.5.10 Results ............................................................................................. 38
+     4.5.11 FlyBat Summary............................................................................... 40
+
+           H2-ICE development.................................................................................. 41
+     4.6.1 Technical Report ................................................................................. 41
+     4.6.2 Objective ............................................................................................. 41
+     4.6.3 H2-ICE V8 6.6L specific design for NRMM .......................................... 41
+     4.6.4 Engine Build and Dyno set-up ............................................................. 43
+     4.6.5 Full Load Performance ........................................................................ 46
+     4.6.6 Engine map ......................................................................................... 47
+     4.6.7 Benefit and Challenges ....................................................................... 50
+
+           NRMM Applications and Simulations ......................................................... 53
+     4.7.1 Objectives ........................................................................................... 53
+     4.7.2 Excavator Simulation with H2-ICE ....................................................... 53
+     4.7.3 Power Generation Application with H2-ICE ......................................... 56
+     4.7.4 Articulated Dump Truck Simulation...................................................... 57
+     4.7.5 Pile Driver Simulation .......................................................................... 57
+5 Technical Assessment...................................................................................... 59
+
+           Overview.................................................................................................... 59
+           CO2 Benefits .............................................................................................. 59
+     5.2.1 Diesel Generator Analysis ................................................................... 59
+     5.2.2 Comparison to FlyBat on Mains Grid ................................................... 63
+     5.2.3 Comparison to FlyBat on eHydrogen ................................................... 63
+     5.2.4 Comparison to Mains Only Solution..................................................... 63
+           Cost Analysis ............................................................................................. 64
+     5.3.1 Cost Comparison – Diesel vs FlyBat on Mains Grid............................. 64
+     5.3.2 Cost Comparison – Capex................................................................... 64
+     5.3.3 Cost – Maintenance............................................................................. 64
+           Technical Analysis Summary. .................................................................... 64
+6 Costed Development Plan ................................................................................ 65
+           Overview.................................................................................................... 65
+           Flywheel, Motor and Inverter Development Plan ........................................ 65
+           FlyBat Development Plan........................................................................... 65
+           H2-ICE Development Plan ......................................................................... 66
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 4 of 72
+Confidential: Dumarey Green Power
+
+           Development Plan Summary ..................................................................... 66
+7 Route to Market................................................................................................ 67
+
+           Flywheel System........................................................................................ 67
+           FlyBat ........................................................................................................ 68
+           H2-ICE ....................................................................................................... 68
+8 Lessons Learned .............................................................................................. 70
+9 Conclusions...................................................................................................... 71
+10 References.................................................................................................... 72
+11 Authors ......................................................................................................... 72
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 5 of 72
+Confidential: Dumarey Green Power
+
+1 Executive Summary
+
+This report describes the collaborative research project between Dumarey Green
+Power (previously PUNCH Flybrid)1, EMPEL Systems and Dumarey Hydrocells
+(previously PUNCH Hydrocells)1 to develop technology suitable for NRMM
+applications in construction, mining and quarrying with a goal to reduce CO2
+emissions by >75%.
+
+The prototypes developed during this project were a new high-power flywheel energy
+storage system driven by a new power-dense electric motor and a new high-power
+energy storage system called FlyBat which incorporated the flywheel energy storage
+system, a moderate size battery pack and power electronics to create a system that
+can replace large diesel generators for many applications.
+
+A recently developed H2-ICE was further developed for NRMM applications to
+determine its performance and H2 fuel consumption. Models were created which
+combined the H2-ICE and high-power flywheel to determine their applicability for
+NRMM applications including generators, pile drivers, articulated trucks and
+excavators.
+
+All elements of the FlyBat system were demonstrated to function with a control
+system to manage the system and the power from the battery and flywheel.
+
+The CO2 savings from deployment of FlyBat were shown to be >96% which can be
+achieved at a sensible cost with 1 year payback compared to the generators being
+replaced and a route to production was defined.
+
+Overall, the project was very successful and demonstrated significant potential from
+the technology that was developed.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 6 of 72
+Confidential: Dumarey Green Power
+
+2 Introduction
+
+This collaborative industrial research project was undertaken to develop several
+elements of an NRMM powertrain based on renewable energy sources with the
+overall objective to demonstrate technologies that can replace red diesel and reduce
+emissions including CO2.
+
+There are many applications on construction and mining sites that use diesel
+generators and diesel engines to provide power. For generator applications such as
+hoists, tower cranes and pumps, the generators are typically oversized by a factor of
+2 or 3 to accommodate the transient loads as motors are started up to provide a
+micro grid with stable frequency and voltage. Replacing these generators and other
+diesel engines running plant with alterative solutions can dramatically reduce CO2
+and other emissions.
+
+The main objectives were to:
+
+    • Create a compact, high power flywheel energy storage system which can be
+         fitted to any NRMM, providing >200kW of power boost in a <200kg package.
+         This includes a new highly durable electric motor and inverter to be developed
+         by to transmit the energy into the flywheel at >200kW with >97% efficiency.
+
+    • Create a static demonstrator to show how the flywheel energy storage system
+         can be combined with battery technology to optimise the power plant
+         performance, extending battery life whilst minimising the battery size and cost.
+
+    • Add to an existing hydrogen ICE program, mapping of a V8 engine to optimise
+         hydrogen ICE performance and emissions specifically for NRMM applications
+         with demanding duty cycles.
+
+The partners were Dumarey Green Power who were responsible for delivery of the
+Flywheel System and the Static demonstrator, EMPEL Systems who were
+responsible for delivery of the motor and inverter and Dumarey Hydrocells who
+would further develop the H2-ICE.
+
+The flywheel energy storage system is optimised for cost and performance and
+provides a durable, high-power, system suitable for the demanding duty cycles of
+NRMM. This energy storage system will enable downsizing of the battery, ICE or fuel
+cell on any NRMM application due to energy recovery and peak lopping of the power
+demand.
+
+Combining the flywheel energy storage system with the H2-ICE can provide a robust
+powertrain for NRMM plant requiring dynamic duty cycles with reduced fuel
+consumption.
+
+The static demonstrator using the flywheel energy storage system and battery create
+a primary power source that can replace conventional diesel gensets, whilst
+removing the need for burning fossil fuels and reducing CO2.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 7 of 72
+Confidential: Dumarey Green Power
+
+3 Project Description
+
+The core, novel technology used was based on high-speed flywheels which have
+already been demonstrated by Dumarey Green Power to enable >50% reduction in
+diesel consumption on multiple active construction sites through downsizing diesel
+generators used to power tower cranes and other static plant and equipment.
+
+Dumarey Green Power’s focus was on developing a new prototype system called
+“FlyBat”, a compact, durable flywheel energy storage system integrated with a
+battery pack which is suitable for NRMM applications such as tower cranes, mast
+climbers and rock sizers. The target for this new system was to reduce cost, reduce
+embedded CO2 due to using smaller battery packs, whilst providing exception high
+power transient load performance required by the target sectors.
+
+FlyBat is designed use a low power 32A supply from direct electrical grid connection,
+a small hydrogen generator or other renewable fuels, whilst providing >300kW power
+output.
+
+The flywheel technology utilises a new high-speed electric motor from project
+partner, EMPEL Systems Ltd. In its own right, the flywheel energy storage system
+can be used on NRMM such as excavators, articulated trucks and pile driving
+machines.
+
+Dumarey Hydrocells has been developing a Hydrogen ICE for some time and for this
+project the focus was to map the engine for NRMM applications to optimise fuel
+consumption and emissions, enabling renewable eHydrogen to be exploited for
+NRMM applications once green hydrogen is readily available. Adding the flywheel
+enables the engine to be operated at constant power or the power to be varied much
+more slowly which is an enabler for H2-ICE technology which compensates for poor
+transient response when the engine is optimised for efficiency with lean combustion.
+
+The original concept for the project is shown in Figure 3-1 where step 1 shows the
+addition of a battery and flywheel to reduce CO2 emissions by 62% and step 2
+replaces the generator with a H2-ICE generator with potential to reduce CO2 by
+99%. An alternative is to use mains electricity.
+
+Figure 3-1 - Original Project concept for flywheel and battery energy storage with H2-ICE. 62% CO2 saving is
+using a 50kVa generator for charging. Replacing this to a mains feed instead, estimation is >90% CO2 saving.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 8 of 72
+Confidential: Dumarey Green Power
+
+The results shown from this project demonstrates >98% reduction in CO2 from
+hydrogen ICE relative to diesel generators. Combined with the new FlyBat energy
+storage system this enables the renewable fuel to be used up to 50% more
+efficiently, reducing the costs and the energy consumed to produce the required fuel.
+When FlyBat is used with 2030 UK mains supply the reduction in CO2 is expected to
+be >96% relative to diesel.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 9 of 72
+Confidential: Dumarey Green Power
+
+4 Technical Report
+
+This section of the report covers the development of the sub-systems, including the
+flywheel, motor and inverter, the full FlyBat system, the H2 (ICE) internal combustion
+engine and how they were developed and tested. The performance is evaluated
+through actual test data and simulation of different NRMM applications that the
+technology could be deployed on.
+
+      Flywheel Module
+
+4.1.1 Overview of product and state of the art
+
+The flywheel is a mechanical energy storage system and is primarily used to assist
+in the peak shaving of a primary power source’s duty cycle, such as a diesel
+generator reacting to cyclical load demands. The benefits are in the saving of fuel
+whilst reducing CO2 and operating costs. The use of flywheels is not common within
+the industry and has been exploited by Dumarey Green Power for a number of years
+due to being a cost-effective solution. The flywheel utilises technology derived from
+F1 when the new hybrid era was first introduced in 2009 for the first Kinetic Recovery
+Device System (KERS). At that time flywheels and batteries were both being
+considered. However, as electrification for road vehicles was being predicted, and
+Formula 1 has OEM influence, batteries were adopted. The flywheel option had been
+developed to a significant stage of function and is highly applicable to both
+automotive, off-highway and for construction industry use, the latter being the case
+with the Dumarey Green Power production Peak Power 200 system.
+
+The deployment of the stored energy in the flywheel can be achieved by a
+mechanical driveshaft and clutch arrangement or by an electrical motor. Input power
+is available when coupled to an engine operating at idle or low load. This is when the
+energy can be harvested. The amount of stored energy is dictated by the inertia of
+the flywheel and the speed at which it rotates. The amount of power that can be
+extracted from the flywheel relates to the torque with which the flywheel can be
+decelerated and its rotational speed. The duty cycle of the application will determine
+when the high power is best applied. Typically, gensets providing power to a tower
+crane can have sudden load demands placed upon them, and response times from
+idle to full load take significant time. The flywheel can be used to input power during
+the transient phase to enable sufficient time for the generator to achieve the target
+load without stalling and can also be used for peak shaving thus reducing the
+maximum load on a generator. This enables a smaller generator to be used for the
+same applications if support is supplied by the flywheel. Increased detail and
+analysis of this is covered within the NRMM section (4.7).
+
+From an energy perspective, flywheels have a low energy density in comparison to
+automotive batteries used in electric vehicles, but they are very power dense and
+can be cycled more than 1,000,000 times without degradation. Flywheels are well
+suited to high power events as experienced during peak shaving where generally the
+peaks are last a few seconds, but the reaction time must be measured in
+milliseconds.
+
+The challenges to introducing flywheel technology which is compact requires the
+flywheel to spin at high speed with previous motorsport products achieving
+60,000rpm with a diameter <200mm enabling 1MJ of energy to be stored in 10kg of
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 10 of 72
+Confidential: Dumarey Green Power
+
+flywheel. To make this technology work, the flywheel must spin in a vacuum with a
+high-speed seal to the outside world and the bearings must be oil lubricated to
+provide the required life. Whilst this can be achieved for low volume motorsports
+applications, one of the challenges for this project will be developing a cost-effective
+solution suitable for volume manufacture.
+
+The current production Dumarey Green Power system utilises a low-speed industrial
+induction motor operating at up to 3500rpm, and via an internal gearbox in the
+flywheel can reach a high speed to store 600kJ of energy, providing up to 85kW of
+power to support the diesel generator. This has overcome many of the barriers to
+production for flywheel technology.
+
+The proposed new FlyBat system will be the primary power supply and will include a
+small battery pack for continuous power demands combined with a high-power
+flywheel system for peak power and to support the battery. To support the battery
+effectively with the flywheel energy storage system, it is desirable to have a higher
+peak power and more energy storage than previous systems. The combined battery
+and flywheel system in FlyBat will enable the deletion of diesel generators and
+therefore reduction of CO2.
+
+4.1.2 Objective of Flywheel Development
+
+As well as the flywheel module requiring increased performance, an additional
+objective is to enable the new flywheel to be used on multiple NRMM applications.
+This requires the system size to reduce versus the current production unit and be
+simplified by deleting the flywheel gearbox and driving the flywheel with a high-speed
+motor. The overall system size further benefits by virtue of the motor being extremely
+compact - see relevant motor section for further details.
+
+The figure below shows how the engine power varies under normal conditions for an
+NRMM application such as an excavator. With a flywheel added to the system, the
+engine can sit at a constant average power with improved efficiency and the flywheel
+would accommodate the transient loads.
+
+Figure 4-1 - Graph showing area of primary power source operation where a flywheel system can be beneficial
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 11 of 72
+Confidential: Dumarey Green Power
+
+From a performance aspect, logged data from Dumarey Green Power’s Peak Power
+200 production flywheel unit was analysed from various construction sites when
+being connected to conventional diesel gensets. The data that was gathered showed
+the peak power, the average power and the duration of any continuous power
+requirement. This enabled the battery to be selected and the flywheel energy
+storage system specification to be defined ensuring the battery cycling was
+minimised to extend its life.
+
+The flywheel specification derived was for 200kW peak power and 2MJ of energy
+storage. This enables 200kW for approximately 10 seconds, or 33kW for one
+minute, thus allowing for short transient events followed by sustained low power
+support of the battery. The module is called the “2000 Series” due to 2000kJ of
+energy storage. The specification is shown in Figure 4-4.
+
+4.1.3 Design Overview
+
+The major design considerations on the flywheel module are material selection,
+stress in the flywheel vs material yield and ultimate tensile strength (UTS), maximum
+torque capability for the driven end of the flywheel, stress in the drive splines for
+connection to the motor, lubrication system, bearing specification and maintaining a
+vacuum within the casings.
+
+4.1.4 Material selection
+
+Previous experience and usage of high-tensile steels and their ability to be through
+hardened were assessed. The greatest stress is found at the core of the flywheel,
+along its centre line, red sections in Figure 4-2. A steel was required that could be
+heat treated to give high core strength in the large flywheel and make efficient use of
+the material. The target for the flywheel design is to ensure that the maximum stress
+is sufficiently below the yield stress such that any inherent flaws do not result in
+cracks and therefore providing a flywheel with infinite life. The selected steel gave
+the best compromise of these factors and being more favourable for future package
+considerations into NRMM applications.
+
+                       Figure 4-2 - Image showing section of flywheel used for finite element analysis.
+
+In-house calculation tools were used to specify the drive splines at acceptable stress
+levels and to determine the specification of the bearings. A shaft connects the driven
+end of the flywheel to the motor and is kept captive to the flywheel to prevent
+excessive end float.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 12 of 72
+Confidential: Dumarey Green Power
+
+At high speeds, the flywheel needs to run in a vacuum to minimise frictional losses
+whilst rotating at high speed, thus helping to keep the temperature of the flywheel to
+acceptable limits. This is achieved by using a vacuum pump and shaft seals.
+3D CAD model schemes were created of the flywheel module. This comprised of the
+flywheel itself, a front, rear main and lower casing and the bearing arrangement to
+support the flywheel.
+A number of design iterations were made to reduce system losses.
+Components were manufactured so that several 2000 Series flywheel modules could
+be built with a first system to be assembled during the project.
+
+                    Figure 4-3 - Image showing 2000 Series flywheel module
+
+        2000 Series Flywheel ESM
+
+Item        Unit    Value
+
+Model               2000 Series
+
+Material    kW      200 (8 seconds)
+Energy
+Storage     kJ      2000 (100% SoC)
+Mass +
+eMotor         Kg         180
+Durability   Hours
+            Months       80000
+Service             12 (oil + filter
+              mm
+Height                 change)
+                          455
+
+Width       mm      360
+
+Length      mm      610
+
+        Figure 4-4 - Showing specification of flywheel energy storage system including the EM200 eMotor
+
+Report Reference: 9097-BEIS-RDRC-001 Final                                  Page 13 of 72
+Confidential: Dumarey Green Power
+
+4.1.5 Build and Test
+The first 2000 Series system build has been completed as shown in Figure 4-6.
+There were a number of supply chain delays which resulted in a containment plan for
+integration testing between the flywheel and battery.
+Initially an existing 600S flywheel was used from the current Peak Power 200 unit
+(Figure 4-5) coupled to prototype EM250 motor from EMPEL to enable testing to be
+progressed before the 2000 Series unit was available (Figure 4-6). This flywheel
+system is capable of 130kW. With the addition of a separate inverter for the motor,
+important learning for the integration and software development could still progress
+in parallel.
+
+  Figure 4-5 - Image showing existing 600S flywheel system and EM250 Motor used for first integration testing –
+                                                            the containment system
+
+     Figure 4-6 - Image showing 2000 Series flywheel prior to install into FlyBat – intent RDR flywheel system
+
+In order to run the above system at full power, the new electrical cabinet containing
+the drives and inverters was required as it contained contactors and other hardware.
+This was also behind schedule due to lead times affecting power electronics
+hardware (see Section 4.5.5). A further containment plan was created as described
+in Section 4.5. A previous Dumarey Green Power product was used to enable the
+very first integration of flywheel and battery to occur. This is covered in more detail
+within the FlyBat section and occurred during February 2023.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 14 of 72
+Confidential: Dumarey Green Power
+
+4.1.6 Results
+
+    • Interim flywheel and battery ran off-line in February 2023 to achieve software
+         development targets.
+
+    • Interim system ran successfully within demo system on 8th March 2023.
+    • The 2000 Series was installed at the end of the project in FlyBat for testing
+
+         and results are shown with in the FlyBat section – 4.5.10.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 15 of 72
+Confidential: Dumarey Green Power
+
+       Motor
+
+4.2.1 Overview of product and state of the art
+
+EMPEL is developing a multi-voltage scalable electric motor-generator family based
+around permanent magnet rotors. Whilst this technology is common in the
+automotive world, there is increasing penetration into industrial market due to the
+superior efficiency that these machines offer over the tradition induction motors that
+have been used to date.
+
+For the flywheel technology, the speed range of the industrial induction motors
+means that a gearbox is required, but the EMPEL motors can be applied with a
+direct drive arrangement when using the high-performance surface permanent
+magnet rotor technology which uses composites to keep the rotor intact.
+
+In summary, the EMPEL technology is a genuinely scalable technology designed to
+be as application agnostic as possible, with a leading set of balanced (close) to
+market leading attributes including speed, efficiency, power density and life, but with
+a focus on delivering these at a much more affordable price than possible to-date.
+
+Max Speed (rpm)                    NIDEC 55kW Industrial  EMPEL EM200 Motor
+                                             Motor                22,000
+                                             3500
+
+Max Power (kW)                              80            270
+
+Max Efficiency (%)                          95%           98.5%
+
+Mass (kg)                                   350           15
+
+Figure 4-7 - Table showing EMPEL motor performance vs industrial motor
+
+4.2.2 Objective for Motor Development
+
+EMPEL has previous designed, developed and now manufactures the EM150 motor
+in low volume for a prestige UK automotive company, and has engineered the A-
+Sample EM250 motor too. For context, the number relates to the stator diameter.
+For this project the EM200 was identified as the best potential motor option based on
+the speed, power and torque requirements demanded by the new flywheel. Whilst
+the EM200 has the same proven electro-magnetic architecture of the other two
+motors in the family, in this phase of the project a brand-new A-Sample design,
+analysis, procurement, build and test and basic validation of the EM200 was
+planned. Significantly more resource and materials costs were needed to deliver the
+project than the budget would support, however, strategically the EM200 is seen as
+a key motor for the flywheel and multiple future other applications in NRMM,
+automotive and off-highway.
+
+4.2.3 Design Overview
+
+The motor design was derived from the core architecture for the EMPEL motor family
+developed since 2019, but with focus on the B-Sample level EM150 hardware that
+had been the focus of multiple Advanced Propulsion Centre projects, although the
+EM200 would be at A-sample with mainly machined-from-solid metallic parts. The
+major design and analysis tasks for the key systems were undertaken as following:
+
+Report Reference: 9097-BEIS-RDRC-001 Final                              Page 16 of 72
+Confidential: Dumarey Green Power
+
+             o Analysis
+                      ▪ Electro-magnetic analysis using Ansys MotorCAD
+                               • Geometrical optimisation of rotor and stator
+                               • Performance and efficiency
+                               • Winding options for Dumarey Green Power and other
+                                    applications
+                               • Inverter requirements
+                      ▪ Cooling system: Computational Fluid Dynamics
+                      ▪ Housing: Finite Element Analysis for stator installation over full
+                           operational range
+
+             o Design
+                      ▪ Rotor
+                               • Magnets modelling and drawings.
+                               • Rotor metallic model and drawing
+                               • Rotor assembly drawings
+                               • Other, i.e., bearings, compression limiters, pre-load
+                                    system
+                      ▪ Stator
+                               • Teeth
+                               • Winding
+                      ▪ Housing
+                               • Main housing
+                               • Bearing panel
+                               • Inverter plate
+                               • Inverter cover
+                               • Drive End coolant splitter
+                               • Non-Drive End coolant splitter
+                      ▪ Bus Bars and Termination
+                               • 3 phase / 6 phase internal bus bars
+                               • Star termination
+                               • Internal insulators
+                      ▪ Other
+                               • DC connector
+                               • Temperature sensors
+                               • Sealing / O-rings
+                               • Fixings
+                               • Option for phase cables
+                                        o External bus bar system
+                                        o Resolver mounting
+                                        o Phase cable connection
+                                        o Motor phase cable cover
+
+The design progress was reported in the regular updates with the monitoring team –
+the key delay was related to the cooling system, where the CFD analysis of the first
+concept showed it did not meet the target heat rejection targets. Several iterations (1,
+2a & 2b) were undertaken of updated designs and re-analysis before the targets were
+met with an excellent balance of flow versus coolant systems pressure drop also.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 17 of 72
+Confidential: Dumarey Green Power
+
+Figure 4-8 - Example slide from EM200 CFD Optimisation Report to find improved cooling performance
+
+Item         eMOTOR  Value
+Model       Unit     EM200
+Rating
+Max Power     V        800
+Max          kW        270
+Torque      Nm         200
+Efficiency   %        98.5
+Max Speed   rpm      22000
+Mass         kg         15
+
+Figure 4-9 - Showing the specification of the EM200 motor
+
+4.2.4 Build and Test
+
+Prior to the start of the build, the motor needed to be procured. Most of the motor
+parts are purchased from external suppliers, and EMPEL was subject to significant
+slippages of key components due to global supply chain issues, with the main two
+being magnets supply from China (Covid impacts), and NO20 stator material lead
+times going up from 2 weeks to 12 weeks.
+
+These supply chain issues resulted in the first motor being ready later than planned
+and was tested in the last few weeks of the project.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 18 of 72
+Confidential: Dumarey Green Power
+
+As can be seen in the figure below, the initial testing undertaken with the Schleich
+MTC2 analyser showed excellent results with all parameters being achieved; the
+green boxes show passes of resistance, deviation of resistance, MegaOhm test and
+surge testing. Just on isolation alone, a resistance of over 100 GOhms was achieved
+at a test voltage of 3000V, and a very smooth BEMF was measured on an
+oscilloscope, see Figure 4-10.
+
+Figure 4-10 - Motor Test Data from Schleich showing > 100 GOhms Isolation @ 3000V
+
+                           Figure 4-11 – Image showing EM250 on the left and EM200 on the right
+
+It was identified early in the project that to de-risk running of the new flywheel with
+the brand new EM200 and updated EMPEL HV inverter, an A-Sample EM250 could
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 19 of 72
+Confidential: Dumarey Green Power
+
+be built and adapted to run with an off-the-shelf inverter. This task was undertaken in
+parallel with the EM200 design and procurement, and multiple units were run from
+September 2022 through to March 2023 with very significant characterisation and
+operational hours. Figure 4-12 shows the EM250 fitted on an off-site dyno with a
+very comprehensive test set up including power analysers on both the AC and DC
+side of the system.
+
+Figure 4-12 - EM250 with OTS inverter on test at remote facility
+
+The EM250 motor has been demonstrated running on the flywheel and is able to
+meet the >80% of the speed, torque and power requirements on both the 600 Series
+and 2000 Series flywheels. The 2000 Series was also designed to use adaptor
+plates to operate with the EM200 and EM250, and at the end of the project the
+EM250 was selected as the better motor option to start the initial testing on the new
+flywheel for the following reasons:
+
+    • The EM250 has 36 turns versus the EM200 with 27 turns; this would limit the
+         performance of the EM200 to below the 80% torque demonstration with the
+         OTS (off-the-shelf) inverter until the EMPEL HV inverter is incorporate too.
+
+    • Proven reliability of the EM250, with multiple units supplied
+    • Changes in the OTS inverter calibration would add additional delays to
+
+         proving out the 2000 Series flywheel with the EM200 even at the reduced
+         torque level
+
+The EM200 is running at an off-site facility undertaking full map width testing with a
+more powerful inverter; pulling this out to fit to the 2000 Series would actually delay a
+
+Report Reference: 9097-BEIS-RDRC-001 Final                        Page 20 of 72
+Confidential: Dumarey Green Power
+
+more robust implementation of the unit as it cannot currently be operated at its max
+performance with the current set up at Dumarey Green Power due to the
+containment Cascadia inverter that is required to be used due to EMPEL inverter
+being unavailable ahead of project end.
+The EM200 mapping was completed in early April and then the units will be fitted.
+The EM200 supplied for testing mid April is shown below.
+
+                           Figure 4-13 – EM200 Motor supplied for testing at the end of the project
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 21 of 72
+Confidential: Dumarey Green Power
+
+       Inverter
+
+4.3.1 Overview of product and state of the art
+
+EMPEL is also developing a scalable and modular inverter hardware and software
+family architecture that is also highly integrated into the electric motor family to a
+level beyond what can be currently found in the market globally. The core inverter
+hardware can support a wide range of voltages from 48V through to 1000V based
+around silicon carbide technology (for high voltage) giving the highest efficiency,
+power density and electrical frequency operation possible versus the traditional
+silicon IGBT used in standard industrial inverters. The 1200V SiC inverter is highly
+integrated with the EM200 eMotor which can be configured in a scalable
+arrangement dependant on the application.
+
+4.3.2 Objective for Inverter Development
+
+EMPEL has previous designed, developed, and now manufactures a low voltage
+version of the inverter that is fitted to the EM150. The software was largely written by
+the EMPEL in-house team with some base software provided by an Indian supplier
+and has been continuously evolved over 3 years to meet ASIL A/B in its first
+automotive application. For this phase of the project the focus was to update the
+older high voltage design to a new “lightning” concept which includes both significant
+software and hardware changes. As with the motor, significantly more resource, sub-
+contract (for both hardware design and software) and materials costs were needed
+to deliver the project than the budget would support, however, strategically the
+integrated inverter is a key enabler and product differentiator for the whole eModule
+family.
+
+4.3.3 Design Overview
+
+4.3.4 Software
+
+An all-new AUTOSARS compliant base software has been procured from Vector,
+which is now in the process of being made bespoke by the EMPEL team. The basis
+for the software has been derived from a world leading OEM’s next generation
+vehicle platform development (2025 SOP) and next generation. The AUTOSAR
+project will take multiple years to implement fully, but as a starting direction for the A-
+Sample hardware it is also highly applicable to industrial applications.
+
+4.3.5 Hardware
+
+Some next generation “ASIL D capable” sensor technology for the position, voltage
+and current sensors has also been provided ahead of SOP dates by world leading
+suppliers which have also been designed into the hardware and configured at the
+correct software control level. The high-level Inverter System Architecture includes
+the advanced rotor angle measurement sensor with its links in the main micro.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 22 of 72
+Confidential: Dumarey Green Power
+
+The combination of the high degree of integration, hardware (with new technology)
+and software enable a level of motor control and optimisation to a degree that is not
+possible with almost all other systems available where the motor and inverter are
+separate units joined with 3 copper high voltage phase cables.
+
+4.3.6 Build and Test
+
+At the beginning of the project the aim was to demo the “lightning” inverter on the
+EM150 due to the motor hardware being advanced of the EM200. This has been
+achieved and testing undertaken at multiple sites including EMPEL facilities in Milton
+Keynes, and in some offsite locations within the UK and in the USA.
+
+The stretch target was to the implement a modified EM200 specific version of the
+inverter as the power stage and control boards are common, but the bespoke
+capacitor (parts into hardware) was never part of the work scope due to very high
+development costs, so it would have been necessary to adapt the inverter to work
+with the already purchased EM150 HV capacitor. As with the motor, there was a fall-
+back solution that was planned for based on using an alternative inverter with the
+EMPEL inverter being proven off-line on dyno. Supply chain issues pushed the
+delivery of the critical long lead time parts later in to the project which has meant that
+the SiC inverter, which includes a substantial investment in both hardware and
+software (well beyond the budget in the project) has been validated on the EMPEL
+motors on dyno, but not brought to the 2000-series; however, excellent operation to
+demo the unit with the OTS Cascadia inverter has been shown which can run to over
+80% of the target maximum performance. The full implementation of HV lightning
+inverter has been focused on the EM200 as the prime route to market and will be
+supplied to Dumarey at the earliest possible date.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 23 of 72
+Confidential: Dumarey Green Power
+
+       Battery Selection
+
+4.4.1 Overview of product and state of the art
+
+This section will cover the options of batteries within the marketplace. More detailed
+considerations are covered in Section 4.4.3.
+
+Current battery packs present in electrical storage systems are either comprised of
+linked modules that are configurable or complete fixed battery packs.
+
+Individual modules can be arranged in a suitable electrical configuration to satisfy the
+required system criteria of voltage, power and energy requirements. The
+compromise with the individual modules is that they need linking together, mounting
+or placing into an enclosure, provisions for cooling and a battery management
+system to be able to control the charging, discharging and cell monitoring. The
+alternative is to specify an existing industrial battery pack that already comprises the
+modules within an enclosure where the above criteria is largely met. Further benefits
+are that the BMS and cooling system is already present and to be connected to, and
+the mounting strategy has already been defined. The compromise with this approach
+is that the electrical requirements may not be as closely matched, and as the form
+factor of the battery is fixed, this may compromise the available package space.
+
+The other end of the spectrum is then obtaining individual cells to build up into a
+module which is complex and requires large investment in tooling and process
+control. This is not a cost-effective option for what is considered a low volume
+product in battery industry terms, even using a healthy production target to work to.
+
+As mentioned in the flywheel section, an estimation of battery power and energy was
+decided in order to research potential candidates.
+
+Figure 4-14 - Graph showing the area of operation for the flywheel in relation to the primary power source, in this
+                                         case the battery. Example power and duration only
+
+4.4.2 Objective for Battery Selection
+
+In addition to introducing a battery to the system, an aim was to specify a battery at
+the lowest possible power and energy to meet the demands and at the lowest cost
+that is currently commercially available. The method involved using knowledge
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 24 of 72
+Confidential: Dumarey Green Power
+
+gained from simulations and logged data to select a battery system with the
+appropriate energy storage. The working environment was also to be considered.
+
+4.4.3 Design Overview
+
+Considerations for batteries are as follows:
+
+    • Voltage max/min
+    • Power max/continuous
+    • Energy max/useable
+    • Separate modules:
+
+             o Can be tailored more closely to requirements
+             o Increased complexity
+             o Package space may be affected
+             o Mounting system may have to be developed
+    • Stand-alone pack:
+             o Already contains BMS, contactors etc
+             o Less complexity
+             o Compromises may exist regarding electrical requirements
+             o Less development required of mounting system
+    • Battery Cost
+    • Location of supplier
+    • Cost of shipping
+    • Risk of shipping
+    • Lead times
+    • SoC management
+    • Charge/Discharge rate of battery
+    • Battery life
+    • Environmental: temperature, moisture
+
+Extensive market research was conducted to find a battery supplier for the project.
+The DC to AC inverter limit of the system of 620V to 800V was used to research the
+battery system. Too much variation at either end of the scale would limit the SoC to
+be used. At this stage both individual modules and complete packs were being
+considered.
+
+The market comprises of many suppliers, whether they are producing their own cells
+and modules such as Toshiba, to other suppliers taking existing cells or modules to
+then comprise their own pack. Other suppliers can be somewhere in between these
+two scenarios where their aim is to eventually produce their own cells but are
+currently utilising an existing supply. It is also an emerging market for new suppliers,
+and in some instances became apparent that some cells and modules were not at a
+sufficient TRL where we would be comfortable for our application.
+
+As enquiries were being made with potential candidates, duty cycles were being
+created in order to have greater insight into the energy needed. The outright power
+target was relatively straight-forward to arrive at, but the energy poses more
+challenges. A further consideration with batteries is the relationship between power
+and energy. A battery has a C rating which represents the ratio of power in kW to its
+energy storage capacity in kWh. A battery with 100kW power and 50kWh storage
+would have a C rate of 2 whereas a battery with 50kW power and 100kWh storage
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 25 of 72
+Confidential: Dumarey Green Power
+
+would have a C rate of 0.5. Higher ‘C’ rate batteries typically have lower energy
+density due to the cell chemistry required for that behaviour. Likewise, higher energy
+density batteries tend to have lower ‘C’ rates. The ideal levels of what an application
+requires is not something that can be easily specified or requested, and
+compromises will always exist. The downside of incorrectly specifying the energy
+requirement especially, is that a battery tends to discharge faster than it can charge,
+so if the supply cannot keep up with the demand a particular application could stop
+functioning. A simple method would be to specify a battery with a safety factor
+however that would require using a higher capacity battery pack which results in
+higher cost and can lead to an uncompetitive product. The system that the battery
+will be part of is planned to have a constant power supply but is considered at low
+amps to the norm with just 32A. The confidence in the duty cycle has to be high so
+that the day’s demand on the battery is able to be met. The low charge rate is also a
+benefit to; operators using the system in remote areas, new construction sites where
+power is in short supply, or to reduce costs. Duty cycles using real world data would
+assist in determining the capacity needed, whilst taking into account the constant low
+charge rate.
+
+Another factor is which electrical configuration suppliers manufacture their modules.
+Some are done by focussing on one of the elements described previously more than
+others to suit particular applications. In some cases, although an electrical
+configuration could be created in series and parallel, the quantity of modules in some
+cases resulted in a system that is expensive and with an increased level of
+complexity.
+
+During the research, time was spent discussing the predicted battery lifetime with
+suppliers. The majority of suppliers work with the index of cell charge and discharge
+cycling to determine longevity. Being measured in thousands, ahead of a significant
+energy drop off, this can then be used to overlay to a given application. Another area
+of significance is calendar ageing. Even if a battery is not used and kept at an
+optimal temperature, and medium SoC, cell voltage reduces naturally each year by a
+given percentage that affects usable SoC.
+
+The majority of suppliers operated with production type lead times of 14 to 16 weeks,
+even for low quantities that presented problems with planning for what is a short-
+term project. During the enquiry process, we experienced lead times and costs rising
+during the correspondence that presented a further challenge.
+
+At one stage, a 14 module variant appeared to be a good candidate, however the
+situation occurred with both lead times and costs increasing to the point where it was
+no longer a viable option to suit the programme. This was from a company based in
+Asia where the shipping quotation was withdrawn from the quotation. This led to
+increased scrutiny of where the modules were sourced from, even from a European
+supplier. The majority of reliance currently exists on Asia that could place risk on
+future supply. In addition to this, where a bespoke enclosure or mounting system
+would have to be designed for a multiple module approach, not having the
+confidence in securing a particular product placed unacceptable risk to the project.
+Therefore, the decision was made to focus on stand-alone packs. Companies being
+approached were asked to perform their own simulations with our supplied duty
+cycles where possible. An order was subsequently placed on a European supplier
+for development testing for a 120kW (usable power) battery with 94kWh of useable
+energy.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 26 of 72
+Confidential: Dumarey Green Power
+
+         BATTERY
+
+Item     Unit         Value
+
+         Max          800
+
+Voltage
+
+         Min          550
+
+Power    kW           120
+
+Energy   kWh          94
+
+Mass     kg           620
+
+Figure 4-15 - Showing the specification of the battery
+
+4.4.4 Build and Test
+
+More details of the system architecture will be covered within Section 4.5. The
+battery was installed into a test set up with other key components required for the
+and system to function. The objective of the test was to charge and discharge the
+battery at low levels.
+
+                          Figure 4-16 - Image showing initial battery testing using a grid connection
+
+Controls software had to be developed for the communication and interaction of the
+individual parts shown above. A state diagram for the control was used to determine
+which controls how the elements of the systems are switched on and in the event of
+any problem or user command, how they are safely disconnected.
+
+The tests proved successful with the system functioning as expected and the battery
+being charged and discharged, see graphs in results section (Section 4.4.5).
+
+Report Reference: 9097-BEIS-RDRC-001 Final              Page 27 of 72
+Confidential: Dumarey Green Power
+
+4.4.5 Results
+
+One of the first objectives was to ensure that the battery could be charged and
+discharged by using the inverter drives in the system.
+The figures below show the variation in battery voltage as the battery is discharged
+and then charged at a constant low current. The charging current represents a
+current that can be achieved from a standard 32A 3-phase socket.
+
+ Figure 4-17 - The battery was discharged at 20A for ~30 minutes followed by a 30 minute charge, also at 20A..
+
+The battery testing was successful so that the full power electronics development
+and testing could be undertaken.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 28 of 72
+Confidential: Dumarey Green Power
+
+      FlyBat (includes power electronics)
+
+4.5.1 Overview of product and state of the art
+
+As described at the beginning of the report, construction and mining sites that use
+diesel generators to provide power are typically oversized by a factor of 2 or 3 to
+accommodate the transient loads as motors are started up to provide a micro grid
+with stable frequency and voltage.
+
+To date Dumarey Green Power have sold >100 flywheel energy storage systems
+into the construction industry to enable diesel generators to be right sized. The
+system accommodates the transient loads and enables the generator to be sized to
+deal with the maximum continuous load. Deployment of this product and working
+with numerous plant hire companies has given an invaluable insight into how plant
+machinery is used and the true efficiency of diesel generators. The current product
+enables a 500kVA generator on a tower crane to be replaced with a 200kVA
+generator as demonstrated on a recent HS2 site [1] and reduces CO2 emissions by
+50% but does not meet the RDRC challenge.
+
+To achieve >75% reduction in CO2, an alternative energy source away from
+diesel/fossil-fuel must be used such as decarbonised mains grid, eHydrogen or other
+eFuels that are green using power from renewables to produce them.
+
+The tower crane on the HS2 site would overload the 200kVA generator (maximum
+allowed real power was 144kW) without Dumarey Green Power’s existing product
+being used and therefore an energy storage system with >200kVA of apparent
+power would be required to provide the electrical supply. In principle a 250kVA
+supply would be sufficient for this application to deal with the peak power.
+
+                                    Figure 4-18 - Peak Power for single lift approaching 200kW
+
+Many sites have multiple cranes on a site and due to the peak load requirements, a
+1MVA supply would be required in this case to power four tower cranes. This level
+of power is expensive to install and is unlikely to be available at the start of a project
+and therefore in normal circumstances four 500kVA generators would be required.
+
+Looking at the duty cycle, see figure below, it is typical that the average power for a
+lift is <100kW, and the tower crane only performs lifts for about 20% of the time and
+therefore the average power is <20kW. An energy buffer such as a battery could in
+principle be charged at 20kW and provide the peak power to the tower cranes. This
+would require a total of only 80kVA of mains supply for the four tower cranes,
+somewhat easier to install than a 1MW supply. Alternatively, rather than four
+500KVA diesel generator, a single 100kVA generator on eFuel could be used.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 29 of 72
+Confidential: Dumarey Green Power
+
+                   Figure 4-19 - Typical power to drive a tower crane
+
+Over the last 4 to 5 years, a number of battery energy storage systems have been
+deployed onto construction sites. These have tended to be low power units up to
+45kVA suitable for powering welfare units etc. In the last year, a limited number of
+high-power systems have arrived on the market and typically these systems cost
+significantly more than the generator sets that they are replacing.
+
+The Dumarey Green Power solution is to incorporate a smaller battery pack that can
+sustain the continuous power but provide the peak power by utilising a flywheel
+energy storage system. In principle such a system can be produced at significantly
+lower cost compared to the large battery pack with very similar operating costs.
+
+4.5.2 Objective
+
+Dumarey Green Power’s objective for this project was therefore to produce a
+prototype system called “FlyBat” to demonstrate that a battery and flywheel energy
+storage system could be integrated to provide a cost-effective energy storage
+system for the construction and mining industry.
+
+            FlyBat Demonstrator
+
+Item        Unit   Value
+
+Model       500kVa genset replacement
+
+Peak        kW     320
+Power
+            kWh    94
+Energy
+Storage     Hours  80,000
+               M     2.4
+Durability
+Target
+
+Height
+
+Width       M      2.4
+
+Length      M      3
+
+Mass        Kg     3500
+
+Figure 4-20 - Showing FlyBat system specification
+
+4.5.3 FlyBat Design Overview
+
+The FlyBat system includes a flywheel energy storage system, a battery pack, power
+electronics and their control system and is contained within a weatherproof canopy.
+
+Report Reference: 9097-BEIS-RDRC-001 Final                             Page 30 of 72
+Confidential: Dumarey Green Power
+
+Details of the flywheel energy storage system with includes a flywheel module, a
+motor and an inverter are covering in their respective sections as it the selection of
+the battery pack.
+
+This section focuses on the overall FlyBat system and the power electronics.
+
+4.5.4 Canopy
+
+The objective of this project was to demonstrate the concept rather than develop a
+final production solution. The approach for the canopy was therefore to use a small
+shipping container with plenty of space in it rather than producing the smallest
+possible enclosure. This provided flexibility during the project if additional hardware
+needed to be added.
+
+The overall layout can be seen below with a 10 ft long shipping container. The large
+cabinet is the power electronics panel, the black item is the battery pack, and the
+flywheel module and motor can also be seen.
+
+                                           Figure 4-21 - CAD of FlyBat container assembly  Page 31 of 72
+Report Reference: 9097-BEIS-RDRC-001 Final
+Confidential: Dumarey Green Power
+
+4.5.5 Power Electronics
+
+The power electronics in FlyBat connects four main items together which are:
+    • Power supply for charging
+    • Battery Energy Storage System
+    • Flywheel Energy Storage System
+    • Power Output to plant.
+
+Figure 4-22 - Power Electronics schematic
+
+Central to the system is a common DC bus which transfers electrical energy
+between all of the items. The DC bus is a high-power electrical circuit which
+matches the HV battery voltage and is typically around 700V.
+
+The charging inverter is set to take electrical power from a mains grid supply or other
+low power source to charge the flywheel and battery. Typically, this will charge the
+system at 32A using a 3-phase supply which provides 22kW but a 64A supply could
+also be used. This inverter is set to charge at a constant current until the battery
+achieved a target State of Charge (SoC) at which point the charging current is
+gradually reduced until a maximum SoC is reached.
+
+The battery which contains a battery management system to ensure that it is safe,
+the cells are balanced and there are no faults, is a relatively simple system from a
+power electronics point of view. If the DC Bus voltage is above that of the battery
+the battery charges and if the DC bus voltage is below that of the battery, then it
+discharges. If there is no demand from any other component in the circuit and the
+Charging inverter is set to 32A putting 22kW of electrical power onto the DC bus,
+then this raises the DC bus voltage such that the battery charges at 22kW minus any
+losses.
+
+The flywheel energy storage system contains a flywheel module, a motor and
+inverter. The energy in the flywheel and the rate at which this energy is stored or
+released is controlled by the inverter. The Dumarey control system requests a
+torque to the inverter and the inverter controls the currents in the 3-phase connection
+to the motor to deliver the target motor torque. If the torque is to accelerate the
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 32 of 72
+Confidential: Dumarey Green Power
+
+motor and the flywheel, then energy is taken from the DC bus to increase the
+flywheel speed, storing the energy as kinetic energy. Conversely if the torque is to
+decelerate the motor and flywheel then the kinetic energy in the flywheel is reduced
+and electrical energy is put onto the DC bus.
+
+If the other power electronics is not controlled at the same time, the energy to charge
+and discharge the flywheel will be taken from the battery.
+
+The high-power output inverter creates the 3-phase micro-grid at 50Hz and
+400/415V. The inverter used can supply power at >250kVA continuous as limited by
+the battery and flywheel and 400kVA for transients lasting a few seconds. The
+power can be supplied as real power (kW) limited by the battery and flywheel, but
+also as reactive power (kVAr) which is often required for starting induction motors
+and can require high currents.
+
+4.5.6 Electrical Cabinet
+
+Specifications were set for the electrical system to include the new inverters and all
+associated hardware. Working with our current production supplier, the parts were
+placed on order during mid Q4 of 2022 with a 6 week delivery window. This would
+have allowed for testing to occur to plan at the beginning of 2023. Studies were
+performed in CAD to determine the space available to package the hardware, utilise
+commercially available electrical cabinets, and package within the shipping
+container.
+
+Power electronics components began to suffer from increased lead times and
+doubled to 12 weeks, and the subsequent build of the electrical cabinet also took
+longer than the consultant first predicted as is a complex assembly. To mitigate the
+delay, a lower power electrical cabinet that was used for initial testing (Figure 4-16)
+was then transferred to the shipping container. See Section 4.5.9 for more details.
+
+The intent electrical cabinet arrived in the business on 20th March 2023.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 33 of 72
+Confidential: Dumarey Green Power
+
+                                            Figure 4-23 - Intent electrical cabinet for FlyBat
+
+4.5.7 Development of Power Electronics
+
+The system concept was well understood at the start of the project and uses similar
+components to current production systems as part of the power electronics system.
+There were three new aspects to the power electronics to be addressed during this
+project which were:
+
+    • Connection of an automotive inverter to the DC bus created by industrial
+         drives.
+
+    • Connection of an industrial battery to the DC bus created by industrial drives.
+    • Creation of a micro grid from an industrial drive.
+
+For initial testing an existing power electronics panel from Dumarey Green Power’s
+production unit was set-up to check the functionality and ensure that there were no
+issues with the new requirements.
+
+Connecting the battery to the DC bus proved problematic due to variations in the DC
+bus voltage relative to the ground/earth point of the system which is caused by noise
+generated by the inverter because it is connected to the grid.
+
+The issue was resolved by designing filters and introducing them to specific areas of
+the system.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 34 of 72
+Confidential: Dumarey Green Power
+
+4.5.8 Initial Testing
+
+Due to the delivery issues surrounding the flywheel and motor and electrical cabinet,
+the demo system build was delayed. To make the best use of this time delay and
+continue development of the control software, the decision was made to utilise a
+Dumarey Green Power and EMPEL product previously developed for automotive
+applications in order to test the battery pack with a representative flywheel. This
+already had the necessary electrical hardware to run a flywheel and motor and
+separate inverter. The 400V inverter was swapped for an 800V inverter so that
+testing could take place with a 700V DC bus and the intended battery. To complete
+the system alternative power electronics were used which could achieve 100kW of
+power output. This setup was run during February 2023.
+
+Control software to enable this set-up was developed which allowed the flywheel to
+be discharged at high power to support the battery, limiting the battery power
+demand and enabling the system power to exceed the maximum power permitted by
+the battery supplier. The control software is coded in Simulink and then auto-coded
+to run on the ECU which controls the system.
+
+The figure below shows the results from some of these tests where the flywheel is
+discharged at 50kW to supply a total load of 70kW and therefore limiting the demand
+on the battery to 20kW.
+
+  Figure 4-24 - Load bank testing to 70kW. Flywheel discharged at 50kW to maintain battery power under 20kW
+
+At this point, the functionality of the system was proven and one of the primary
+objectives to demonstrate that a flywheel and battery could work together had been
+achieved.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 35 of 72
+Confidential: Dumarey Green Power
+
+4.5.9 FlyBat System Testing
+
+As ongoing delays were still affecting the electrical cabinet delivery, a further
+decision was to move the off-line setup to the demonstrator container. This allowed
+installation work to progress the connecting of three separate cooling systems with
+associated hardware. The battery and containment flywheel system could be
+installed and run. This enabled the commissioning of the cooling systems and
+allowed for further software development as the ECUs destined for the main
+electrical cabinet, could also be programmed to control the cooling fans and water
+pumps.
+
+By using the load bank, a power demand could be set and the controller could
+determine the power percentage between the battery and flywheel to provide the
+input.
+
+After initial testing was completed, the final control cabinet and the flywheel module
+were fitted. This can be seen in the set-up below.
+
+Figure 4-25 - Inside of the FlyBat container – with final flywheel system
+
+Report Reference: 9097-BEIS-RDRC-001 Final                                 Page 36 of 72
+Confidential: Dumarey Green Power
+
+                                 Figure 4-26 Battery pack and 2000 Series fitted in the container
+
+The FlyBat system was moved outside and connected to the 400kW load bank to
+enable high power testing to be conducted. The set-up can be seen below.
+
+                                    Figure 4-27 - FlyBat System with 400kW load bank behind  Page 37 of 72
+
+The final electrical cabinet was installed for testing.
+
+Report Reference: 9097-BEIS-RDRC-001 Final
+Confidential: Dumarey Green Power
+
+4.5.10 Results
+Prior to the final cabinet being fitted, load bank testing was carried out at higher
+powers of up to 113kW with the 3 power sources (grid, battery and flywheel)
+supplying power simultaneously.
+
+Figure 4-28 - Load bank testing to 113kW. Peak flywheel discharge power of 67kW and 25% SoC utilisation. DC
+                                       Link variation maintained within drive acceptable limits
+
+Figure 4-29 - After initial peak of ~95kW, battery power settles to around 40kW. 60kW from the flywheel and
+                           13kW from the mains grid supplement this to provide the total load
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 38 of 72
+Confidential: Dumarey Green Power
+
+With the final cabinet installed, higher power tests were conducted. An example test
+is shown below where the battery peak power was >100kW (limit is 120kW) and the
+flywheel achieved >65kW. An additional 20kW of power was supplied by the mains
+grid.
+
+  Figure 4-30 – Latest test to 175kW. Battery generates >100kW and flywheel >65kW with grid supply of 20kW
+
+One limitation discovered during the testing was the time taken for the load bank to
+switch power levels which was approximately 1.7 seconds. This prevented the
+power representing the load to be ramping up and down in sensible time steps and
+therefore loading quickly to 300kW total power was difficult to achieve.
+
+To test the flywheel at high power, the system was configured to maximise flywheel
+power which was limited by the Cascadia inverter that was used. This limited power
+to 170kW mechanical power. The plot below shows that the flywheel system can
+achieve 170kW mechanical power and therefore demonstrates that the flywheel can
+achieve the maximum expected power with the available set-up.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 39 of 72
+Confidential: Dumarey Green Power
+
+                                    Figure 4-31 – Flywheel tested to 170kW mechanical power
+
+This was an excellent demonstration of the system, showing that all features work
+correctly and how the flywheel can reduce the power demanded from the battery to
+protect it and increase battery life. It is intended that power will be further increased
+as development progresses.
+
+4.5.11 FlyBat Summary
+
+From the results shown during this testing, it is clear that the FlyBat system achieves
+the principles that were set out at the start of the project where the flywheel system
+can support the battery, delivering any peak power transients that may be required
+by NRMM plant such as tower cranes, mast climbers and rock crushers. The system
+can take a 32A supply and provide up to 300kW of power output (subject to final
+test) and therefore Dumarey Green Power expect that this is a viable solution that
+with further development can be utilised to significantly reduce CO2 emissions.
+
+With the flywheel taking the peak loads, the load on the battery pack can be reduced
+which will extend battery pack life whilst enabling a reduced battery pack size.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 40 of 72
+Confidential: Dumarey Green Power
+
+      H2-ICE development
+
+4.6.1 Technical Report
+
+In recent years, the research and development of Hydrogen-fuelled Internal
+Combustion Engines (H2-ICE) has increased in a significant way worldwide, thanks
+to the potential of hydrogen for sustainable and clean combustion, as well as to the
+proven qualities of ICE technology in terms of performance, efficiency, reliability, and
+favourable Total Cost of Ownership that are expected to be inherited by H2-ICE
+
+Within this framework, Dumarey Group has invested considerable resources in
+developing a portfolio of technologies in the field of dedicated monofuel and dual-fuel
+hydrogen engines, with the scope to provide tailored products to its customers for
+each specific application.
+
+4.6.2 Objective
+
+In this project Dumarey Hydrocells was to optimise its V8 H2-ICE to be applied to
+NRMM, i.e. gensets and excavator, where requirements for durability, efficiency,
+energy consumption and dependability are high. This makes decarbonization
+challenging for battery-electric solutions; in this view H2-ICE represents an attractive
+proposition, based on proven ICE technology. Once the engine is built testing
+activities at dyno are performed to generate an engine map that will be used as
+reference by Dumarey Green Power to run their simulations. The complete Dumarey
+Hydrogen engine development is not part of this project. The V8 6.6L Dumarey
+Hydrogen engine is already available as pre-production engine for in field testing
+while the serial production will start in June 2024.
+
+4.6.3 H2-ICE V8 6.6L specific design for NRMM
+
+Given the requirement for durability the choice of donor engine naturally fell back on
+a Diesel engine. It has been chosen to work on the heavy-duty version of General
+Motors V8 6.6L Duramax engine being this engine already well-known at Dumarey
+(which – as a matter of fact – was formerly part of GM Global Propulsion Systems)
+and with a range of power that can fit well several applications (it develops 260kW as
+HD Diesel @ 3000 rpm and can provide more than 100kW as power generation @
+fixed speed of 1500rpm/1800 rpm). Overall dimensions are just short of 1 meter in
+the three directions, with a weight of 450kg according to DIN70020.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 41 of 72
+Confidential: Dumarey Green Power
+
+Engine Architecture  V8 – Firing order: 1-2-7-8-4-5-6-3
+Displacement
+Bore / Stroke        6600 cm³
+
+Rated Power          103.0 mm / 99.0 mm
+
+Rated Torque         121 kW @ 1800 rpm @ 0.8 g/kWh NOx Not To Exceed
+Cylinder Block       NRMM Stage V
+Cylinder Head        250 kW @ 3000 rpm @ 0.8 g/kWh NOx Not To Exceed
+Piston               NRMM Stage V
+Timing System
+Cooling              850 Nm @ 2000-2500 RPM
+Fuel Injection
+Ignition System      Cast Iron with Lower Crankcase Extension
+Charging
+EGR                  Aluminium, 4 valves per cylinder, Cam-in-Block
+Charge Cooling
+Engine Weight        Aluminium
+
+                     Geared Cam-in-Block
+
+                     Mechanical water pump with 2 wax thermostats
+
+                     Sequentially-phased Port-Fuel Injection, 2 injectors per
+                     cylinder
+
+                     Ultra-cold spark plugs, centrally-mounted, with single coils
+
+                     Single-stage Variable Geometry Turbine
+
+                     High – Pressure Exhaust Gas Recirculation for NOx control
+                     (cooled)
+
+                     Low-temperature Charge Air Cooler
+
+                     450kg (DIN70020)
+
+Figure 4-32 - Main engine specifications of H2 V8 6.6ℓ PFI.
+
+To adapt the engine to NRMM applications like Generators and Excavators, we
+worked on:
+
+    - New turbo matching: for the NRMM application the torque at low speed and
+         the transient response are key parameters to be optimised. For this reason, a
+         smaller turbocharger has been selected. The turbocharger bracket has been
+         reworked introducing a specific adapter to accommodate the new turbine. The
+         oil feed and return pipe together with the coolant one has been modified as
+         well.
+
+    - Engine connection: an SAE 3 bell housing has been designed to connect
+         the engine to the machinery. The torque is transmitted through a dedicated
+         11,5” flywheel.
+
+Report Reference: 9097-BEIS-RDRC-001 Final                   Page 42 of 72
+Confidential: Dumarey Green Power
+
+Figure 4-33 - In blue, the components specific for NRMM applications
+
+4.6.4 Engine Build and Dyno set-up
+
+Once the design had been frozen, supplier scouting and technical reviews were
+conducted to select the right supplier.
+
+A complete engine was built to conduct experimental activities at Dumarey Torino
+facilities where n°2 engine dyno has been converted to perform tests on Hydrogen
+fuelled engines and n°1 has been converted to test fuel cells with complete power
+packs.
+
+The engine has been assembled and fully instrumented to monitor all main
+parameters during testing activity. In particular it is specifically instrumented to read:
+
+    ▪ Pressure and temperature in some specific points
+    ▪ Emissions
+    ▪ H2 concentration at exhaust
+    ▪ In-cylinder pressure
+
+Data acquired will be elaborated with the target to:
+
+    ▪ Optimise the combustion.
+    ▪ Identify the right trade-off between emissions (NOx) and H2 consumption.
+    ▪ Verify that HW is working within its limits.
+    ▪ Calculate consumption and emissions on specific cycle.
+
+Report Reference: 9097-BEIS-RDRC-001 Final                            Page 43 of 72
+Confidential: Dumarey Green Power
+
+                                           Figure 4-34 - V8 H2-ICE Instrumentation scheme
+
+The engine has then been put onto a pallet and installed in engine dyno #2. The
+engine dyno #2 is one of the two converted to also work with hydrogen. It has been
+equipped with a specific H2 line that brings the hydrogen to fuel metering equipment.
+From this, it goes directly to a low pressure regulator that regulates the hydrogen
+pressure at the engine inlet between 5 bar and 8 bar.
+
+The dyno is equipped with a specific ATEX fan (certified for explosive environments)
+to guarantee the right air wash and to evacuate hydrogen as quick as possible in
+case of any leakage. For this purpose, specific H2 sensors are present to monitor the
+presence of hydrogen in the ambient environment.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 44 of 72
+Confidential: Dumarey Green Power
+
+Figure 4-35 - V8 H2-ICE Installed in Dumarey dyno engine #2
+
+Figure 4-36 - V8 H2-ICE Installed in Dumarey dyno engine #2
+
+Report Reference: 9097-BEIS-RDRC-001 Final                   Page 45 of 72
+Confidential: Dumarey Green Power
+
+4.6.5 Full Load Performance
+
+After break-in and engine characterisation, the first investigation performed was the
+definition of maximum performance at full load condition. This test was performed
+both with a standard configuration and an NRMM configuration with a smaller
+turbocharger.
+
+Figure 4-37 - Full Load curve with NRMM config.
+
+Report Reference: 9097-BEIS-RDRC-001 Final       Page 46 of 72
+Confidential: Dumarey Green Power
+
+                                          Figure 4-38 - Full Load curve with standard config.
+
+The maximum performance and the curve shapes are quite different:
+    - NRMM Configuration: curve shifted to left side. Max torque: 800 Nm @ 1300
+         rpm; max power: 121 kW @ 1800 rpm. Efficiency (BSFC) at lower engine
+         speed much better.
+    - Standard Configuration: Max torque: 900 Nm @ 2000-2500 rpm; max power:
+         250 kW @ 3000 rpm. Best efficiency around 2000 rpm.
+
+4.6.6 Engine map
+
+An optimisation of engine efficiency and emissions has been performed by means of
+several trade-offs. The emissions targets are the one from NRMM regulation Stage
+V. Hydrogen is not yet listed among fuels available in the standard rule (it’s going to
+be introduced for Heavy Duty On-Road application by Jan’24; it’s expected that
+NRMM regulation will follow with adoption by end of 2024). The most likely scenario
+is to adopt the same limit of a Spark Ignited engine:
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 47 of 72
+Confidential: Dumarey Green Power
+
+    - NOx < 0,4 g/kWh over emission cycle. 0,8 g/kWh do not exceed value.
+ The main parameters to leverage for optimisation are:
+
+    - Start of Injection
+    - Ignition timing
+    - Boost
+    - Lambda
+The results of this activity are shown in Figure 4-39 for NRMM configuration and
+standard configuration.
+
+Figure 4-39 - Engine map for NRMM config. On top BSNOX [g/kWh]; below BSFC [g/kWh]
+
+The engine map for the NRMM application has been calibrated (in terms of engine
+out) to get NOx always below or close to 0.4 g/kWh. Although this is a stringent
+target, the efficiency (BSFC) is very good in the area between 1300 rpm and 1800
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 48 of 72
+Confidential: Dumarey Green Power
+
+rpm; that is also the most common one. In the yellow boxes are highlighted the
+section in case of power generation @50Hz (1500rpm) and 60Hz (1800 rpm). From
+2000 rpm and beyond, the efficiency starts to deteriorate and show values worse
+than the one of standard configuration.
+.
+
+Figure 4-40 - Engine map for standard config - BSNOX [g/kWh];
+
+Figure 4-41 - Engine map for standard config - BSFC [g/kWh];
+
+Report Reference: 9097-BEIS-RDRC-001 Final                     Page 49 of 72
+Confidential: Dumarey Green Power
+
+The engine map for the standard application has been calibrated to get NOx close to
+0.8 g/kWh, considering that most probably on this application an aftertreatment
+system will be required. The best efficiency is at 2000rpm, 90%-80% load, with a
+very good value of around 77 g/kWh.
+The complete package of data has been transferred to Dumarey Green Power team
+to calibrate their model and run analysis to predict performance and benefit to couple
+an H2-ICE with the Green Power system.
+
+4.6.7 Benefit and Challenges
+
+In a world rapidly moving towards sustainable transportation but plagued by the
+economic uncertainty that this epochal transition causes, the possibility to merge the
+hydrogen cleanliness with hybrid ICE technology represents an interesting option to
+bridge this conundrum.
+
+                                                       Figure 4-42 - H2-ICE strengths
+
+Compared to electricity, using hydrogen as an energy carrier is advantageous in
+terms of volumetric and gravimetric energy storage density. Also, this hydrogen
+propulsion solution presents many advantages compared to fuel cell electric
+vehicles, especially in terms of packaging, durability, robustness against hydrogen
+quality and requirement of precious metals such as Platinum, Lithium, Cobalt or
+Nickel. However, studies and research are still needed to resolve the remaining
+issues associated with hydrogen combustion processes, after-treatment and safety.
+
+By using hydrogen (H2) as fuel for ICE, it is possible to keep the efficiency and
+convenience of internal combustion engines – utilising the existing industrial footprint
+and servicing network, skilled workforce etc. – while drastically reducing criteria
+pollutants and reducing GHG emissions to very low levels by using “blue“ and
+“green“ hydrogen.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 50 of 72
+Confidential: Dumarey Green Power
+
+One of the key strengths of H2-ICE is the reuse of existing footprints & skills.
+Existing vehicles & engines architectures can also be reused (no need of
+electrification), protecting infrastructures investments with positive LCA (production &
+recycle) & quick time to market. Almost 80% of components are carry over from
+Diesel one or derived from it, leveraging a technology well known and validated.
+
+Finally, serviceability is comparable to a standard CNG engine with similar
+maintenance cost.
+
+Total cost of ownership at the moment is mainly impacted by Hydrogen cost that will
+play a key role in the diffusion of this technology together with the development of
+dedicated infrastructure to increase accessibility to hydrogen.
+
+Figure 4-43 - Green Hydrogen price projection
+
+As reported in Figure 4-43, the projection of green hydrogen price (being produced
+using renewable energy is not directly linked to electricity and gas price like the grey
+one that it’s actually almost 90%-95% of total hydrogen produced) is showing that
+starting from 2028 the price would meet the turning value (the price below which the
+operational cost of Hydrogen engine is lower than Diesel ones) to get competitive
+compared to fossil fuel. The turning value was calculated starting from a Diesel cost
+of around 1,6 €/lt (1,9 €/kg). Considering an efficiency between Diesel and Hydrogen
+engine comparable while the Lower Heating Value of H2 (120MJ/kg) is almost 3
+times (2.8) the LHV of Diesel (42,6MJ/kg) we should multiply by 2.8 the Diesel
+price/kg to get the Diesel price with an equivalent energy of 1kg of H2 ➔
+1,9x2,8=5,3€. Considering a potential introduction of carbon tax this target could be
+reached even earlier (higher turning value). According to some studies published at
+
+Report Reference: 9097-BEIS-RDRC-001 Final     Page 51 of 72
+Confidential: Dumarey Green Power
+
+beginning of 2023 the cost to produce green hydrogen in north Europe is around 6-8
+€/kg.
+
+                                     Figure 4-44 - Hydrogen refuelling infrastructure prevision
+
+The other main barrier at the moment is the infrastructure.
+
+In this direction the European commission is investing a lot. It set a target to install
+around 40GW of renewable H2 electrolyser with a production of 10Millions of tons of
+green H2 produced in Europe plus other 10M imported. There is a projection of 30bn
+euro of H2 investments by 2030 covering the entire H2 value chain.
+
+The United Kingdom is determined to broaden their horizons in terms of hydrogen
+energy and production, such as implementing both green and blue hydrogen
+technologies and making use of carbon electricity.
+
+The U.K. Hydrogen Strategy was ultimately created as the country has announced a
+series of ambitions to propel the country towards a green economy and to
+significantly reduce emissions to achieve their goal of reaching net-zero emissions
+by 2050.
+
+The U.K Hydrogen Strategy will work by blending the current gas usage across the
+country with new hydrogen power, which will ultimately help the country transition to
+the use of renewable energy over time. The U.K. Hydrogen Strategy will function
+according to three pillars: the development of which emission standards the country
+plans to meet through the use of low carbon hydrogen, a £240 million fund that will
+aid in the development of future hydrogen endeavours through the U.K., and an
+altered business model as an attempt to pique the interest of future investors.
+
+Finally, considering the modification and the technology introduced to convert a
+Diesel engine to hydrogen, the production cost of an H2-ICE industrialised and
+assembled by an OEM on a standard production line with significant volume would
+be similar or even slightly lower than a Diesel engine (at high volume the hydrogen
+injection system would cost less than a standard common rail fuel system)
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 52 of 72
+Confidential: Dumarey Green Power
+
+      NRMM Applications and Simulations
+
+This section looks at the simulation of H2-ICE and flywheel technology for NRMM
+applications. One reason why this combination is expected to be of significant
+benefit is that the H2-ICE can have poorer transient response compared to a diesel
+engine and therefore adding the flywheel can be an enabler for H2-ICE.
+4.7.1 Objectives
+
+This section looks at several applications where the flywheel technology and H2-ICE
+can be used on NRMM to reduce CO2 and improve overall efficiency.
+4.7.2 Excavator Simulation with H2-ICE
+
+An excavator model simulation was conducted to find the benefit of a flywheel
+integrated system on overall engine fuel consumption. The idea is to run the engine
+at its most efficient power band to save fuel. This can be accomplished by running
+the engine at constant power based on the BSFC performance plot.
+Firstly, Figure 4-45 shows the simulated engine power required to drive the hydraulic
+pumps in an excavator without any flywheel system. The plot also shows the
+cumulative fuel consumption when the engine is running at 1800 rpm.
+
+                         Figure 4-45 – Engine duty cycle and energy consumption for an excavator.
+
+The scattered traces below show the engine operating points under load (red lines).
+The speed fluctuation is because the engine fails to provide enough power to the
+excavator pumps. So, the engine is running at 1800rpm with a higher BSFC range
+which increases the fuel consumption.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 53 of 72
+Confidential: Dumarey Green Power
+
+                           Figure 4-46 – Engine operating points on BSFC graph to drive excavator
+
+By deploying the flywheel technology, the engine can be operated at a steady state
+lower BSFC value and the flywheel can be used to address the transient loads.
+Whilst there are more efficient points in the map, the average power at these points
+would be too high. Figure 4-47 shows the optimum speed to run the engine (red dot)
+with a lower BSFC value of 82.7g/kWh. Overall, this results in a fuel saving of ~8%
+by using the steady state maps in a dynamic simulation. We would expect this to be
+further improved when transient fuelling is considered which was not included in this
+model.
+
+Figure 4-47 – Early Development BSFC map of a H2 engine with continuous operating point identified
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 54 of 72
+Confidential: Dumarey Green Power
+
+The strategy involves maintaining the engine power at 40kW using a speed of
+1300rpm and the flywheel system will assist during high power demands. This allows
+the engine to run at a constant lower BSFC value and little speed fluctuations.
+The figure below shows the engine maintaining a steady 40kW and the flywheel
+power is varied from +60kW to assist the engine to –40kW when the flywheel is re-
+charged.
+
+                                                Figure 4-48 – Flywheel and engine power
+
+The flywheel changes State of Charge between 40% and 70% during this simulation,
+therefore in principle it would be possible to use a smaller flywheel for this particular
+duty cycle however there is headroom for other excavator operating cycles if
+required.
+
+                                                 Figure 4-49 – Flywheel State of Charge
+
+In addition to the 8% fuel saving from combining the hydrogen engine with the
+flywheel, the energy from the excavator can be stored as the boom is lowered for
+example. Historical simulations show that this can save a further 15% of fuel.
+
+The power generation section below also discusses the transient response of the
+engine which, due to lean combustion, can be poor. Adding the flywheel enables the
+engine to be operated at constant power or the power to be varied much more slowly
+which is an enabler for H2-ICE technology.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 55 of 72
+Confidential: Dumarey Green Power
+
+4.7.3 Power Generation Application with H2-ICE
+
+In generator applications, the engine is coupled to an alternator and operated at
+fixed speed to generate a 50Hz 400V micro-grid. Engine speed changes in response
+to changes in load, manifest themselves as fluctuations in frequency and voltage. If
+these fluctuations are too large, they can cause certain types of loads (such as
+cranes) to malfunction. In the interest of low emissions, the H2-ICE is operated lean,
+but this leads to poor transient load response making it unsuitable for generator
+applications supplying dynamic loads such as cranes. Simulations show that this can
+be resolved with the addition of a flywheel system to support the generator during
+the load acceptance phase.
+
+                            Figure 4-50 – H2-ICE Transient response improved by adding flywheel
+
+There are different ratings for generators depending on their load response. A G1
+rated generator has a poor response, whereas a G3 generator response quickly to
+step changes in loads.
+
+During a load step from 30 to 60kW for the Hydrogen ICE, the frequency for the engine
+on its own, drops to 45.6Hz, making it only G2 compliant. With load support from the
+flywheel the frequency drop is smaller at 48Hz making it G3 compliant.
+
+This improvement can also enable the use of a smaller H2-ICE which will further
+reduce the H2 consumption and increase efficiency. This principle is applicable to all
+NRMM applications and can result in a significant reduction in H2 consumption.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 56 of 72
+Confidential: Dumarey Green Power
+
+4.7.4 Articulated Dump Truck Simulation
+The simulated model consists of an engine generator that powers the electric motor
+which drives the axle. A flywheel system can be integrated to capture energy when
+the vehicle is braking or going downhill. In a non-hybrid vehicle, this energy is
+removed by resistors and dissipated as heat energy.
+
+                                       Figure 4-51 – Large NRMM Diesel Electric Powertrain
+
+The simulation result shows a fuel reduction of 4.2% without any changes to the
+vehicle. A lower fuel consumption value can be achieved by downsizing the engine
+generator and by choosing the right size Flywheel. In the simulation, the
+engine/generator size is reduced from 380kW to 180kW. A strategy is placed to
+maintain the Flywheel SoC always above 30% to ensure that there is always 380kW
+available during high loads. The maximum SoC is at a set point to support this
+demand and being mindful to be as efficient as possible with regard to system losses
+associated with being at prolonged high SoC unnecessarily.
+
+                                            Figure 4-52 – Flywheel SoC and engine power
+
+The combination of flywheel integration and engine/generator downsizing results in
+the total fuel saving of 37.8%. This will also apply to H2 and any other fuel types.
+
+4.7.5 Pile Driver Simulation
+
+The system consists of an engine which is drives a winch and drill. A flywheel
+system can be connected to the winch via a motor and a gearbox. The flywheel will
+capture the energy from the drill vertical motion as it goes down. The captured
+energy will be released to raise the drill back up.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 57 of 72
+Confidential: Dumarey Green Power
+
+                                                Figure 4-53 – Pile driver – Pile movement
+
+The cycle above shows the vertical motion of the pile driver in meters. Here, the pie
+driver's mass when going down is 15T, and the mass when coming up is 22T. In a
+typical piling operating, the efficiency of the hydraulic system from engine to the
+winch is around 60%.
+The simulated model consists of 2 x 2.0MJ flywheels with spin down losses of 3.5kW
+at full speed. Overall, the flywheel efficiency is 95%. When the cycle depth reaches
+20m, the flywheel can fully charge. The flywheels are able to capture 85% of the
+available potential energy with approximately 70% of the energy being returned to
+raise the pile.
+The figure below compares the engine power required with and without the flywheel
+during a cycle.
+
+                                                  Figure 4-54 – Pile driver engine power
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 58 of 72
+Confidential: Dumarey Green Power
+
+5 Technical Assessment
+
+      Overview
+
+This section looks at the benefits of applying the technology to the Construction,
+Mining and Quarrying sectors in terms of the CO2 reductions that can be achieved,
+and the costs associated with delivering these savings compared to other solutions.
+
+      CO2 Benefits
+
+5.2.1 Diesel Generator Analysis
+
+Taking tower cranes as an example, data is shown below for a large tower crane
+which is working all day. In this case, the peak power is 165kW, with potential to
+require up to 200kW, but due to the transient nature of the load it is not possible to
+use a 200kW (250kVA) generator. To provide sufficient voltage and grid frequency
+stability for this application and to prevent the generator stalling, a 500kVA (400kW)
+generator would normally be selected. This 500kVA generator is therefore used as
+the counterfactual vs the proposed solution.
+
+Figure 5-1 - A full day of running a tower crane
+
+Report Reference: 9097-BEIS-RDRC-001 Final        Page 59 of 72
+Confidential: Dumarey Green Power
+
+             Figure 5-2 - Zoom in for 14:30 – 17:00 on the same day where duty appears to be worst case
+
+As shown above in Figure 5-1 it is clear that the crane cycle is very transient with lots
+of high peak powers, but when you zoom into the section where the power is
+highest, Figure 5-2, there is a lot of time when the power is very low and the
+generator is idling. For the whole day, the average power is not very high and would
+typically be below <20kW per crane and in this case the average is actually 11kW. A
+500kVA generator can deliver approximately 400kW of real power and therefore
+assuming a worst-case average power of 20kW represents an average load of only
+5%. This will result in a generator operating at poor efficiency and the method for
+determining the efficiency is demonstrated below.
+
+A 500kVA generator would typically consume 12 litres of fuel per hour when idling.
+This fuel usage was supplied by a Dumarey Green Power Customer that is a large
+Plant Rental company which represents idle fuel consumption for a number of
+generator sizes. This fuel is required to overcome the frictional losses in the engine,
+to drive the water and oil pump and to power radiator fans etc. This is equivalent to
+approximately 50kW of losses and is energy that does no useful work.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 60 of 72
+Confidential: Dumarey Green Power
+
+Adding the idling fuel consumption data above to the fuel consumption data from the
+Cummins datasheet [3] for 25%, 50%, 75% AND 100% load results in the figure
+below.
+
+                       Figure 5-3 - Cummins 500kVa fuel consumption – source: Cummins datasheet
+
+                 Figure 5-4 - Generator fuel consumption low power, showing fuel consumption at 20kW
+
+When you zoom into the low power region, the fuel consumption at 20kW is shown
+to be approximately 16.6 litres per hour which will be used for the analysis.
+
+It should therefore be expected that at an average power of 20kW with the average
+fuel consumption at 16.6 litres per hour is 166 litres for a 10 hour day.
+
+The data from the Cummins datasheet can be converted into a generator efficiency
+chart shown below in Figure 5-5. As expected, the efficiency is >35% above 40%
+load (160kW), but at low load the efficiency is poor. At 20kW it is around 11.9%. As
+we expect the maximum average load to be around 20kW for tower cranes, the CO2
+produced per kWh will be significantly higher with an average efficiency of 11.9%
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 61 of 72
+Confidential: Dumarey Green Power
+
+compared to a more typical efficiency of 35% if the engine or generator was
+providing power to a higher load.
+
+                                                   Figure 5-5 - engine efficiency vs load
+
+Having demonstrated that the operating point of a typical diesel generator used to
+power a tower crane results in very low average efficiency, the next section looks at
+the CO2 produced to power the tower crane.
+Each litre of fossil diesel generates approximately 2.64 kg of CO2 per litre when it is
+burnt (source: University of Exeter). This enables the CO2 per hour and CO2 per
+kWh to be calculated for a 500kVA generator at different operating points as can be
+seen in the figure below.
+
+                                            Figure 5-6 – 500kVA generator CO2 emissions
+
+With an average power of 20kW, it can be seen from the figure that 2191 gCO2/kWh
+(right hand scale above) are produced and 43.8kg CO2 per hour are generated (left
+hand scale above) for the 500kVA generator running at 20kW power output.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 62 of 72
+Confidential: Dumarey Green Power
+
+On a per MJ basis, 608 gCO2/MJ is produced at this operating point. This is
+significantly more than the RDRC Phase 1 guidance [2] which is suggested that to
+be 266gCO2/MJ, but that is running at 35% average efficiency rather than 11.9%
+shown to be correct for a generator at this low load factor.
+
+On a typical construction site, the site and thus the generator is likely to be
+operational 10 hours per day, 6 days per week and 50 weeks per year, a total of
+3000 hours per year.
+
+Looking at the total CO2 produced by the generator, at 43.8kg/hr, this equates to
+131,000kg CO2 per year per 500kVA generator.
+
+5.2.2 Comparison to FlyBat on Mains Grid
+
+Each 500kVA generator can be replaced with a FlyBat system. This system can be
+powered by mains grid, eHydrogen or other eFuels such as eMethanol.
+
+According to the RDRC guidance [2], 2030 mains grid is expected to be 19.8g
+CO2e/MJ. If we assume conservatively that FlyBat is 80% efficient (4kW total losses
+in comparison to 20kW mains feed), then for every MJ supplied to the crane, then
+the emissions are 24.75g CO2e/MJ.
+
+Comparing this to the value for the diesel generators that are replaced, then the
+CO2e emissions savings are 96%.
+
+5.2.3 Comparison to FlyBat on eHydrogen
+
+If a mains grid supply is not available, then FlyBat can use a H2 generator as the
+power source. This could use a small generator running at >50% load to achieve
+peak efficiency – see Figure 5-1 for each FlyBat, or a single 100kVA H2 generator
+could be used to power FlyBats that are in turn powering tower cranes.
+
+From the BSFC map, it can be seen that H2 consumption is approximately 80g
+H2/kWh. The brake thermal efficiency can be calculated using the lower heating
+value of H2 is 120MJ/kg and comparing it to the actual MJ/kg. The H2 consumption
+should be 30g/kWh for perfect combustion which means the H2 engine brake thermal
+efficiency is 37.5% efficient.
+
+From the BEIS guidance, which is assumed for these calculations, the gaseous H2 at
+88MPa has CO2 emissions equivalent to 1.7g CO2e/MJ. For the H2 engine working
+at >50% baseload, this will result in 4.53g CO2e/MJ at the crankshaft based on the
+37.5% efficiency of the engine.
+
+5.2.4 Comparison to Mains Only Solution
+
+An alternative solution for tower cranes is to power the crane directly from mains
+grid. The barrier to doing this is generally costs. Our partner who operate/rents out
+>100 tower cranes in the UK have confirmed that installing a 250kVA supply onto a
+construction site can be up to £100,000 which is often prohibitively expensive. An
+alternative 32A 3-Phase socket added to an existing supply will cost in the region
+£2,000 to £5,000 offering a cost-effective solution but requiring a product such as
+FlyBat to enable it.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 63 of 72
+Confidential: Dumarey Green Power
+
+      Cost Analysis
+
+5.3.1 Cost Comparison – Diesel vs FlyBat on Mains Grid
+
+Assuming that the generators are on for 3000 hours per year, the site is operational
+and based on a 500kVA generator producing an average of 20kW of power, the
+generator will consume 16.6 litres per hour and 49,800 litres of fuel. With red diesel
+having been banned from construction and mining sectors since 1st April 2022, the
+average price for white diesel is approximately £1.75 per litre. Therefore, the cost of
+fuel is approximately £87,150 per year.
+For FlyBat, the system will run for 3000hrs per year and assuming worst case of
+20kW average power, will use approximately 60,000 kWh of electrical power from
+the grid. Assuming a price of £0.30 per kWh (source:
+www.businesselectricityprices.org.uk 30/03/2023), the cost is £18,000.
+Comparing the cost of diesel to the cost of electricity shows a potential annual saving
+of approximately £70,000 for every FlyBat that replaces a generator.
+5.3.2 Cost Comparison – Capex
+
+Current cost analysis estimates that whilst FlyBat costs more than the diesel
+generator that it replaces it saves approximately £70,000 per year in fuel costs,
+resulting in payback in approximately 1 year.
+Compared to a 250kW battery pack Dumarey Green Power also believe that the cost
+will be reduced by 40%.
+
+5.3.3 Cost – Maintenance
+
+The FlyBat system is intended to incur low maintenance costs. The flywheel will
+require servicing once per year and the whole system will be fitted with telemetry so
+that remote monitoring via a cloud application is available to the end customer which
+will report any changes in performance such that preventative maintenance can be
+conducted. The expectation is that this will be significantly cheaper than servicing a
+500kVA generator which requires 25 litres of oil.
+
+      Technical Analysis Summary.
+
+FlyBat is expected to save 96% – 99% CO2 emissions in total depending in whether
+it is supplied with 2030 grid mains or an eHydrogen generator respectively which
+offers very significant benefits. This equates to approximately 131,000kg of CO2
+saved.
+In the case of mains connection this removes all emissions, CO2, CO, NOx etc from
+the site and for eHydrogen CO2 and CO are eliminated from the site.
+In terms of the costs, based on the analysis in section 5.3.1, the total cost after 1
+year of usage with mains grid connection as the additional cost relative to a Stage V
+generator is saved in by reduced diesel consumption in the first year.
+Overall, the economic and CO2 savings are therefore very promising for the product.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 64 of 72
+Confidential: Dumarey Green Power
+
+6 Costed Development Plan
+
+      Overview
+
+There are several elements of this project that need to be taken to production so that
+the end products of the 2000 Series flywheel system, FlyBat and the H2-ICE can be
+commercialised.
+
+For the 2000 Series, this includes the flywheel module, the motor and inverter and
+for FlyBat this needs 2000 Series, an off-the-shelf battery pack, power electronics
+and a canopy.
+
+      Flywheel, Motor and Inverter Development Plan
+
+This BEIS project covered the prototype cost for developing an EM200 variant of the
+motor and inverter and a larger flywheel system which is suitable for NRMM and
+medium/heavy duty on-high applications.
+
+Dumarey Green Power and EMPEL Systems have an existing funded project to
+productionise similar technology for the automotive industry, this covers another
+flywheel and electric motor/inverter. An application has been sought to develop the
+EM200 motor and inverter and the 2000 Series flywheel module to a production
+ready state. This is a fully costed and funded program with additional manufacturing
+partners.
+
+For the FlyBat or other NRMM applications for the Flywheel system, specific
+durability and performance tests may be required for each new application to ensure
+that the customer’s requirements are met in addition to that covered by the existing
+costed program.
+
+      FlyBat Development Plan
+
+Dumarey Green Power can demonstrate that each component in the FlyBat system
+functions correctly and where possible, full power can be achieved. There is some
+additional development work required so that the system is correctly configured and
+sufficiently user friendly to be ready for production. The tasks:
+
+    • Flywheel Energy Storage Module:
+             o Finalise production design and conduct full durability test
+
+    • Battery:
+             o Confirm production battery supplier
+
+    • Power Electronics:
+             o Optimise power electronics components and minimise size of cabinet.
+
+    • Canopy:
+             o Design a bespoke canopy for production.
+
+To complete the development and progress this to production, the plan has several
+milestones:
+
+    • Deploy the prototype hardware onto a partner site for real world
+         commissioning
+
+    • Deploy the prototype onto a working construction site
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 65 of 72
+Confidential: Dumarey Green Power
+
+    • Review trial data, customer requirements and lessons learned
+    • Design production FlyBat system which can be produce in volume including
+
+         supply chain selection
+    • Produce several FlyBat systems for testing both in house and with customers
+Test and evaluate FlyBat to sign off for production
+
+Dumarey Green Power has produced a costed development plan to undertake this
+work including producing six pre-production FlyBat systems for in-house and
+customer testing.
+The design of the production system will leverage knowledge gained from putting
+Dumarey’s existing Peak Power 200 into production and will further develop the
+predominately UK supply chain to optimise costs.
+The plan includes adding smart features to provide the best customer experience,
+ensure the product is exceptionally robust and launching the product to address real
+market demands.
+The intention is to seek additional funding from BEIS RDRC Phase 2 to progress
+such that the timing can be achieved otherwise the development program would be
+significantly extended.
+
+      H2-ICE Development Plan
+
+The funding for this project for the H2-ICE was targeted at applications where the
+engine speed would change dynamically such as excavators, and rock trucks etc.
+Dumarey Hydrocells have also been developing this engine in parallel for generator
+applications and are already planning a durability test to sign-off the engine for that
+program. It is likely that a similar test would be required depending on the
+requirements of the OEM for any NRMM applications.
+
+      Development Plan Summary
+
+The respective partners have a clear understanding of the costs to bring their
+prototypes to market and where necessary are looking to apply for funding from
+BEIS Phase2 to cover a proportion of these costs so that the development can be
+accelerated.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 66 of 72
+Confidential: Dumarey Green Power
+
+7 Route to Market
+
+There are three products that can be commercialised from this project which are; the
+Flywheel System, the FlyBat system (a combined flywheel and battery energy
+storage system with power electronics), and the H2-ICE.
+
+                         Figure 7-1 – Products to be commercialised – Flywheel, FlyBat and H2-ICE
+
+      Flywheel System
+
+The expectation is that the Flywheel System including Flywheel Module, eMotor and
+inverter will be sold as part of the FlyBat, however the Flywheel System can also be
+sold with other Dumarey Green Power products replacing for example the very large
+flywheel system and induction motor in the current Peak Power 200 production
+flywheel system. This represents a direct route to market once the product is fully
+proven.
+
+The NRMM simulation results show that significant CO2 savings can be achieved by
+adding the flywheel technology to other NRMM applications. Once the flywheel
+technology is fully proven and ready for production, the simulations conducted
+suggest that it should be possible to implement it via Tier 1 supply on numerous
+applications. It should be noted that Dumarey Green Power have previously
+implemented mechanical rather than the latest electrical flywheel systems on a
+number of NRMM applications including excavators and generators.
+
+With internal demands for the product, the risk of the technology not being deployed
+is minimal. Both Dumarey Green Power and EMPEL Systems have requested funds
+from another funded project to be moved so that some of the costs to productionise
+the flywheel, motor and inverter can be partially covered. This will enable the motor
+and flywheel to be taken to D-sample in 2024 such that extensive testing can be
+conduction for this application.
+
+For the flywheel energy storage system, in addition to the NRMM market, the
+product is also suitable to be used on truck and bus applications and port handling
+equipment. In total Dumarey expect a total market representing several thousand
+units per year is achievable and has potential to creating many jobs at Dumarey
+Green Power and in the supply chain.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 67 of 72
+Confidential: Dumarey Green Power
+
+      FlyBat
+
+The FlyBat system including the flywheel energy storage system, battery and the
+associated power electronics in a suitable canopy is a product that Dumarey Green
+Power would like to put into production. This would be produced alongside
+Dumarey’s existing Peak Power 200 system but would need expanded facilities to
+deliver this.
+
+The prototype developed during this project needs some additional development,
+mainly relating to the software required to control it in all of the possible modes.
+Once that testing is complete, the plan would be to deploy this on a tower crane at
+our partner’s site. The activity on site is to manoeuvre large crane sub-assemblies in
+preparation for dispatch to the customer.
+
+Following this testing, FlyBat can be deployed on site with one of their tower cranes
+for extended on site trials. Similar has been done at the HS2 site in Euston with
+previous products. A site trial would be required for 6-9 months to gather data and
+ensure various environment conditions are encountered and this would feed into the
+production version of the product.
+
+In parallel with the trial, the production design would commence, with the following
+steps to be completed:
+
+    • Review the lessons learnt from phase 1
+    • Define the specification of the production system
+    • Evaluate the supply chain for all required components
+    • Design the production system following best practise and ensuring the design
+
+         is suitable for manufacture
+
+Up to six production units would be produced. The units would be split between field
+trials and internal testing and development.
+
+Based in experience of putting this type of product into the market, it is likely that 2
+years of development would be required to create a production product suitable for
+volume manufacturing. In the first year, volume targets would be 100 units per year
+with a long term target to achieve >1000 units per year.
+
+The risks and barriers for achieving production are not too significant as Dumarey
+already have production facilities with the relevant processes in place. The flywheel,
+electrical system and canopy are similar to those used in existing products thus
+minimising the risks.
+
+Dumarey have several customers who have expressed interest in this product
+providing a ready market for the product minimising the barriers to market entry.
+
+      H2-ICE
+
+The H2-ICE which was mapped for NRMM applications is available to be put into
+production following this project. The engine as a variant suitable for generator
+application which runs at constant speed (1500 rpm) is currently being integrated
+into a generator.
+
+The H2-ICE variant mapped for NRMM applications is available for a development
+program with NRMM manufacturers and is ready for integration into those
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 68 of 72
+Confidential: Dumarey Green Power
+
+applications and where required can be combined with the flywheel technology to
+provide the overall transient response and reduce H2 consumption.
+
+The engine used for the trials is an existing GM engine and is modified to make it
+compatible for production. Dumarey Hydrocells that produced the engine is part of
+the Dumarey Group that manufactures high volume transmissions and conducts
+engine development for multiple OEMs including General Motors is well placed to
+find a route produce the engine if required and to develop the H2-ICE using is
+extensive dyno test facilities.
+
+Whilst the H2-ICE is unlikely to generate any direct jobs in the UK, the likely
+requirement for the flywheel technology to complement the ICE is expected to create
+additional indirect jobs.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 69 of 72
+Confidential: Dumarey Green Power
+
+8 Lessons Learned
+
+We have seen the materialisation of risks to the supply chain that were identified in
+the original risk register have worsened over time and were compounded by
+unexpected personnel changes at both main suppliers for key machined
+components. With some of the key components requiring multiple sub-contract
+stages to be manufactured, such as the flywheel, any delays experienced at a given
+stage appeared to attract compounding effects on timing. Where possible,
+containment plans were put in place that proved very helpful to still progress other
+areas of system development.
+
+Going forward, increased lead times appear to be a reality and need to be
+considered for any new planning.
+
+Increased consideration to containments and “what ifs?” to be present in timing plans
+moving forward. Preparation to maintain project progress whilst accepting that some
+key durability tests may have to occur later within the programme.
+
+Hydrogen safety: Dumarey run a deep hazard analysis for engine dyno testing and
+identified countermeasures for critical hazards. Some of this are listed here:
+
+Ventilation: improved the forced ventilation. Introduced a specific hood above the
+test unit to suck any potential hydrogen leakage activating a dedicated ATEX fan
+(certified for explosive environments).
+
+H2 leak sensor implemented to detect if any hydrogen leak is present and
+consequently activate special safety procedure: block hydrogen supply, activation of
+forced ventilation
+
+Developed specific procedure before start of test and after, and trained all people
+that has to work with hydrogen system
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 70 of 72
+Confidential: Dumarey Green Power
+
+9 Conclusions
+
+The project has overcome many supply chain challenges to complete delivery of the
+prototype hardware. Despite these challenges, it has been shown that it is possible
+to combine a battery and flywheel into a primary power source that could
+successfully replace a conventional diesel genset for the construction, mining and
+quarrying sectors.
+
+The following have been demonstrated during this project:
+
+    • A high-power flywheel energy storage system has been produced that is
+         suitable for NRMM applications and can deliver 200kW of power for transient
+         power events.
+
+    • The motor and inverter for the flywheel system are compact and significantly
+         lighter than current industrial induction motor with >50 times the power to
+         weight ratio.
+
+    • The flywheel system can work in parallel with a chemical battery pack to
+         produce a system with reduced embedded CO2 that can replace diesel
+         generator and can achieve the required continuous power whilst having
+         sufficient peak power to deal with transient events such as motor starting.
+
+    • The simulation demonstrates that the battery pack size can be reduced for
+         NRMM applications and the cycling of energy in the battery pack can be
+         reduced to increase battery pack life.
+
+    • The simulations demonstrate that a Hydrogen ICE can be a viable power
+         source for NRMM applications and additional reductions in fuel consumption
+         can be achieved by load levelling the Hydrogen ICE and using energy
+         recovery with a flywheel energy storage system which also enables smaller
+         Hydrogen ICE to be used on transient applications.
+
+    • The hydrogen ICE has been dyno tested and is ready to be deployed on
+         NRMM applications.
+
+When considering a specific case of tower cranes and the prototype FlyBat system
+that has been produced, the following have been demonstrated:
+
+    • A FlyBat system has been produced that should be able to deliver 120kW of
+         power from the battery pack and 200kW from the flywheel energy storage
+         system.
+
+    • This is sufficient power for large tower cranes and can be used to replace the
+         over-sized 500kVA generators required for transient response that would
+         typically be used to supply them.
+
+    • Without FlyBat, each tower crane would require a 250kVA mains grid supply
+         to deal with maximum power lifts and therefore 4 tower cranes would require
+         a 1MVA supply which is expensive to install on any site.
+
+    • With FlyBat, four large cranes can be powered using an 80kVA mains grid
+         supply or a single 100kVA eHydrogen generator.
+
+    • When the FlyBat is powered by 2030 mains grid, the expected CO2 reduction
+         compared to diesel generators is 96%.
+
+    • When the FlyBat is powered by an eHydrogen ICE generator, the expected
+         CO2 reduction compared to diesel generators is 99% assuming that green
+         hydrogen produced with renewable electricity is available on-site.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 71 of 72
+Confidential: Dumarey Green Power
+
+    • In terms of the economic case, on a single tower crane, FlyBat saves
+         approximately £70,000 on fuel costs per year assuming that a 32A 3-phase
+         (22kVA) grid supply is available for each tower crane. When capital costs are
+         considered, payback is approximately 1 year over a diesel genset.
+
+Overall Dumarey Green Power, EMPEL Systems and Dumarey Hydrocells have
+produced new technology that can be deployed into the construction, mining and
+quarrying sectors that can make a real impact on the CO2 emissions, enabling diesel
+to be replaced by other solutions. In terms of FlyBat this could be turned into a
+saleable product within two years with appropriate funding and can be scaled by
+exploiting Dumarey’s supply chain and customer base.
+
+10 References
+
+1. BEIS Guidance document.
+2. HS2 Report by Dumarey Green Power
+3. Cummins 500kVA generator data sheet
+
+11 Authors
+
+Dr Andrew Deakin – Dumarey Green Power
+Steven Kaudeur – Dumarey Green Power
+Stefano Scalabrini – Dumarey Hydrocells
+Jason King – EMPEL Systems
+
+*1. Note: The PUNCH Group has rebranded to Dumarey since the project completed hence all logos
+reflect Dumarey branding with PUNCH Flybrid now named Dumarey Green Power and PUNCH
+Hydrocells is now Dumarey Hydrocells.
+
+Report Reference: 9097-BEIS-RDRC-001 Final  Page 72 of 72
+
