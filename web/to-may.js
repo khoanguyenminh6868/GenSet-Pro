@@ -100,6 +100,18 @@
       return { key: `${it[5]}@${eng || NO_ENGINE}`, eng, split: true, n: m.engs.size + (m.none ? 1 : 0) };
     };
   }
+  // Bộ điều khiển của tổ máy (cot-bo-dieu-khien, Khoa 13/12/2026): ô "controller" của dòng nguồn, đúng nguồn của trường controller_model
+  // trong bản chuẩn (chi tiết). text = chữ nguồn (hiện ở cột); tags = tên để lọc: "<hãng> <model>" theo controllersIn của catalog.js,
+  // mã chưa biết hãng giữ chữ nguồn ("RUIFEN6120"), ô ghi nhiều bộ điều khiển có nhiều tên.
+  function ctlOf(text) {
+    const found = root.GenbidCatalog?.controllersIn ? root.GenbidCatalog.controllersIn(`controller ${text}`) : [];
+    const tags = found.length === 1 && !found[0].model ? [] : found.map((c) => (c.model ? `${c.brand} ${c.model}` : c.brand));
+    return { text, tags: tags.length ? [...new Set(tags)] : [text] };
+  }
+  // Hãng đầu phát của một dòng để lọc: NO_PART = dòng không có đầu phát, NO_MAKE = có mã đầu phát mà chưa rõ hãng.
+  const NO_PART = "—", NO_MAKE = "?";
+  const altTags = (r) => (r.alternators.length ? [...new Set(r.alternators.flatMap((x) => (x.make ? x.make.split(" / ").filter(Boolean) : [NO_MAKE])))] : [NO_PART]);
+  const ctlTags = (r) => (r.controllers.length ? [...new Set(r.controllers.flatMap((x) => x.tags))] : [NO_PART]);
   function indexOf(cat, keyOf) {
     const sets = new Map(), seen = new Map(), items = [];
     for (const [list, from] of [[cat.engines, false], [cat.alternators, false], [cat.gensets, true]]) for (const e of list || []) for (const u of e.uses) {
@@ -124,12 +136,13 @@
       let r = sets.get(sk);
       // mkey / mid: khoá MODEL (không động cơ) — link cũ `<NCC>|<model>` mở các cấu hình của model; eng: khoá động cơ của cấu hình;
       // split: model có nhiều cấu hình; configs: số cấu hình của model; noEngine: cấu hình gom dòng không có động cơ của model đã tách.
-      if (!r) sets.set(sk, (r = { id: sk, sid: u.supplierId, key, mkey, mid: `${u.supplierId}|${mkey}`, eng: c.eng, split: c.split, configs: c.n, noEngine: c.split && !c.eng, model: name, power: [], freq: [], engines: [], alternators: [], engineMakes: [], rows: 0, noCode: false, uses: [] }));
+      if (!r) sets.set(sk, (r = { id: sk, sid: u.supplierId, key, mkey, mid: `${u.supplierId}|${mkey}`, eng: c.eng, split: c.split, configs: c.n, noEngine: c.split && !c.eng, model: name, power: [], freq: [], engines: [], alternators: [], controllers: [], engineMakes: [], rows: 0, noCode: false, uses: [] }));
       r.rows++;
       r.uses.push(u); // dòng nguồn của tổ máy (chi tiết: "Các dòng bảng ghi tổ máy này"); không chép
 
       for (const [rating, p] of Object.entries(u.power || {})) pushUniq(r.power, { rating, kva: p.kVA ?? null, kw: p.kW ?? null, hz: u.freq ?? null }, (y) => `${y.rating} ${y.kva} ${y.kw} ${y.hz}`);
       if (u.freq != null && !r.freq.includes(u.freq)) r.freq.push(u.freq);
+      for (const x of u.specs || []) if (x.key === "controller") { const t = NFKC(x.value); if (t && !r.controllers.some((y) => joinKey(y.text) === joinKey(t))) r.controllers.push(ctlOf(t)); }
       role(r, e, u);
       // Tổ máy của bảng không ghi mã động cơ (catalog.js gensetsOf): hãng động cơ là của bảng (e.make), không có model động cơ.
       if (fromGensets) {
@@ -149,29 +162,35 @@
     }
     return out.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
   }
-  // Ô chọn: NCC (số model), hãng động cơ (số model; "—" = nguồn không ghi hãng / không có động cơ).
+  // Ô chọn: NCC, hãng động cơ ("—" = nguồn không ghi hãng / không có động cơ), hãng đầu phát (altTags), bộ điều khiển (ctlTags).
   // Số đếm là số MODEL (NCC + model, không tính động cơ), không phải số dòng cấu hình: một model hai động cơ đếm một.
   function facetsOf(rows) {
-    const sup = new Map(), make = new Map(), seenSup = new Set(), seenMake = new Set();
+    const sup = new Map(), make = new Map(), alt = new Map(), ctl = new Map(), seenSup = new Set(), seenMake = new Set(), seenAlt = new Set(), seenCtl = new Set();
+    const tally = (m, seen, mid, tags) => { for (const t of tags) if (!seen.has(`${mid}\u0000${t}`)) { seen.add(`${mid}\u0000${t}`); m.set(t, (m.get(t) || 0) + 1); } };
     for (const r of rows) {
       const mid = r.mid || r.id;
       if (!seenSup.has(mid)) { seenSup.add(mid); sup.set(r.sid, (sup.get(r.sid) || 0) + 1); }
-      for (const m of r.engineMakes.length ? r.engineMakes : ["—"]) if (!seenMake.has(`${mid}\u0000${m}`)) { seenMake.add(`${mid}\u0000${m}`); make.set(m, (make.get(m) || 0) + 1); }
+      tally(make, seenMake, mid, r.engineMakes.length ? r.engineMakes : ["—"]);
+      tally(alt, seenAlt, mid, altTags(r));
+      tally(ctl, seenCtl, mid, ctlTags(r));
     }
-    const by = (m) => [...m].sort((a, b) => (a[0] === "—") - (b[0] === "—") || b[1] - a[1] || (a[0] < b[0] ? -1 : 1));
-    return { suppliers: by(sup), makes: by(make) };
+    const last = (k) => (k === NO_PART ? 2 : k === NO_MAKE ? 1 : 0);
+    const by = (m) => [...m].sort((a, b) => last(a[0]) - last(b[0]) || b[1] - a[1] || (a[0] < b[0] ? -1 : 1));
+    return { suppliers: by(sup), makes: by(make), alts: by(alt), ctls: by(ctl) };
   }
   // Hai con số của một danh sách: model (NCC + model) và dòng cấu hình (NCC + model + động cơ).
   const countsOf = (rows) => ({ models: new Set(rows.map((r) => r.mid || r.id)).size, configs: rows.length });
-  // short: dòng tóm tắt nút "Tìm kiếm / lọc" (điện thoại 390 cắt chữ bản dài; soát #1530): bỏ "theo động cơ".
-  const countText = (rows, short = false) => { const c = countsOf(rows); return c.configs === c.models ? `${c.models} model` : `${c.models} model · ${c.configs} cấu hình${short ? "" : " theo động cơ"}`; };
-  // Bộ lọc: q (model tổ máy / động cơ / đầu phát), sup, make, freq, power + unit ("kva" | "kw") + rating ("" | "prime" | "standby"):
+  // Số trên danh sách: chỉ số model (Khoa 13/12/2026: bỏ số cấu hình theo động cơ).
+  const countText = (rows) => `${countsOf(rows).models} model`;
+  // Bộ lọc: q (model tổ máy / động cơ / đầu phát), sup, make, alt (altTags), ctl (ctlTags), freq, power + unit ("kva" | "kw") + rating ("" | "prime" | "standby"):
   // tổ máy có mức công suất (cùng đơn vị, không quy đổi) từ mức cần đến cao hơn 35 %, như ô "Tổ máy cần" của Danh mục.
   function matches(r, f) {
     const q = String(f.q || "").trim().toLowerCase();
     if (q && ![r.model, ...r.engines.map((x) => x.model), ...r.alternators.map((x) => x.model)].some((x) => String(x).toLowerCase().includes(q))) return false;
     if (f.sup && r.sid !== f.sup) return false;
     if (f.make && !(f.make === "—" ? !r.engineMakes.length : r.engineMakes.includes(f.make))) return false;
+    if (f.alt && !altTags(r).includes(f.alt)) return false;
+    if (f.ctl && !ctlTags(r).includes(f.ctl)) return false;
     if (f.freq && !r.freq.includes(Number(f.freq))) return false;
     const v = Number(String(f.power ?? "").replace(",", "."));
     const u = f.unit === "kW" ? "kw" : "kva";
@@ -223,10 +242,10 @@
     const list = (f, sort, supName = (x) => x) => {
       const base = sortedOf(sort, supName);
       const q = String(f.q || "").trim().toLowerCase();
-      const rest = { ...f, q: "" }, restKey = JSON.stringify([rest.sup, rest.make, rest.freq, rest.power, rest.unit, rest.rating]);
+      const rest = { ...f, q: "" }, restKey = JSON.stringify([rest.sup, rest.make, rest.alt, rest.ctl, rest.freq, rest.power, rest.unit, rest.rating]);
       const from = last && last.base === base && last.restKey === restKey && q.includes(last.q) ? last.out : base;
       // Không bộ lọc nào khác (matches(r, rest) luôn đúng): không gọi.
-      const none = !rest.sup && !rest.make && !rest.freq && !(Number(String(rest.power ?? "").replace(",", ".")) > 0);
+      const none = !rest.sup && !rest.make && !rest.alt && !rest.ctl && !rest.freq && !(Number(String(rest.power ?? "").replace(",", ".")) > 0);
       const out = from.filter((r) => (!q || hit(r, q)) && (none || matches(r, rest)));
       last = { base, restKey, q, out };
       return out;
@@ -254,7 +273,7 @@
   // env: { supName(sid), showSup (cột NCC), open: "tab" (dòng mở chi tiết trong tab: data-catitem) | "link" (từ màn NCC: data-catopen) }
   function listHtml(rows, env) {
     const showSup = env.showSup !== false;
-    const head = `<tr><th>Model tổ máy</th>${showSup ? "<th>Nhà cung cấp</th>" : ""}<th>Công suất</th><th>Tần số</th><th>Động cơ lắp kèm</th><th>Đầu phát lắp kèm</th><th>Số dòng</th></tr>`;
+    const head = `<tr><th>Model tổ máy</th>${showSup ? "<th>Nhà cung cấp</th>" : ""}<th>Công suất</th><th>Tần số</th><th>Động cơ</th><th>Đầu phát</th><th>Bộ điều khiển</th></tr>`;
     const tr = (r) => {
       const open = env.open === "link" ? `data-catopen="genset" data-catkey="${esc(r.id)}" data-catitem="${esc(r.id)}"` : env.open === "none" ? "" : `data-catitem="${esc(r.id)}"`;
       const pw = powerLines(r.power);
@@ -262,15 +281,13 @@
         : r.engineMakes.length ? `<div>${esc(r.engineMakes.join(", "))}</div>${r.makeVia ? `<div class="muted small">theo ${esc(r.makeVia)}</div>` : ""}`
         : r.noCode ? '<span class="muted">Nguồn không ghi hãng</span>' : '<span class="muted">—</span>';
       const engCell = r.noEngine ? `<div class="muted" title="${esc(NO_ENGINE_TIP)}">${esc(NO_ENGINE_TEXT)}</div>${r.engineMakes.length ? `<div class="small">${esc(r.engineMakes.join(", "))}</div>` : ""}` : eng;
-      // Model nhiều động cơ: mỗi động cơ một dòng; nhãn nói rõ đây là một trong N cấu hình của cùng model.
-      const cfg = r.split ? `<div><span class="chip mut tmcfg" title="Model này có ${r.configs} cấu hình khác động cơ, mỗi cấu hình một dòng; công suất, thông số của dòng chỉ lấy từ các dòng bảng ghi đúng động cơ đó">một trong ${r.configs} cấu hình theo động cơ</span></div>` : "";
-      return `<tr class="tmrow" ${open}><td><b class="hlname">${esc(r.model)}</b>${cfg}${r.noCode ? '<div><span class="chip mut" title="Bảng của nhà cung cấp ghi tổ máy mà không ghi mã động cơ: chỉ để xem, Gợi ý cấu hình chưa dùng">bảng không ghi mã động cơ</span></div>' : ""}</td>`
+      return `<tr class="tmrow" ${open}><td><b class="hlname">${esc(r.model)}</b>${r.noCode ? '<div><span class="chip mut" title="Bảng của nhà cung cấp ghi tổ máy mà không ghi mã động cơ: chỉ để xem, Gợi ý cấu hình chưa dùng">bảng không ghi mã động cơ</span></div>' : ""}</td>`
         + (showSup ? `<td data-l="Nhà cung cấp" class="small">${esc(env.supName ? env.supName(r.sid) : r.sid)}</td>` : "")
         + `<td data-l="Công suất" class="small">${pw.length ? pw.map((x) => `<div>${esc(x.label)}: <b>${esc(x.text)}</b></div>`).join("") : '<span class="muted">bảng không ghi công suất</span>'}</td>`
         + `<td data-l="Tần số" class="small">${r.freq.length ? esc(r.freq.map((x) => `${x} Hz`).join(", ")) : "—"}</td>`
         + `<td data-l="Động cơ" class="small">${engCell}</td>`
         + `<td data-l="Đầu phát" class="small">${r.alternators.length ? r.alternators.map((m) => `<div>${m.make ? `${esc(m.make)} ` : ""}<b>${esc(m.model)}</b></div>`).join("") : '<span class="muted">—</span>'}</td>`
-        + `<td data-l="Số dòng" class="small">${r.rows}</td></tr>`;
+        + `<td data-l="Bộ điều khiển" class="small">${r.controllers.length ? r.controllers.map((x) => `<div><b>${esc(x.text)}</b></div>`).join("") : '<span class="muted">—</span>'}</td></tr>`;
     };
     return `<div class="tablewrap"><table class="suptable supcards tmtable"><thead>${head}</thead><tbody>${rows.map(tr).join("")}</tbody></table></div>`;
   }

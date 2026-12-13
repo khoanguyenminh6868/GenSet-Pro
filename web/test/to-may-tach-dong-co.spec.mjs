@@ -40,8 +40,8 @@ test("LG22C: hai dòng, mỗi dòng một động cơ; chi tiết ghi động c�
   await expect(a.locator('td[data-l="Động cơ"]')).not.toHaveText(/G2/);
   await expect(b.locator('td[data-l="Động cơ"]')).toHaveText(/4B3\.9-G2/);
   await expect(b.locator('td[data-l="Động cơ"]')).not.toHaveText(/G1/);
-  await expect(a).toContainText("một trong 2 cấu hình theo động cơ");
-  // Số đếm: model và cấu hình là hai con số.
+  // Không nhãn "một trong N cấu hình", số đếm chỉ là số model (Khoa 13/12/2026).
+  await expect(page.locator("#catList")).not.toContainText("cấu hình theo động cơ");
   const hit = ROWS.filter((r) => TM.matches(r, { q: "LG22C", sup: "longkai-power" }));
   await expect(page.locator("#catCount")).toHaveText(TM.countText(hit));
   await a.scrollIntoViewIfNeeded();
@@ -141,7 +141,7 @@ test.describe("điện thoại 390", () => {
     await expect(page.locator(`#catList tr[data-catitem="${G1}"]`)).toBeVisible();
     expect(await wide()).toBeLessThanOrEqual(0);
     // Dòng tóm tắt nút "Tìm kiếm / lọc" (soát #1530): chữ ngắn, không bị cắt.
-    await expect(page.locator("#catFiltN")).toHaveText("2 bộ lọc · 1 model · 2 cấu hình");
+    await expect(page.locator("#catFiltN")).toHaveText("2 bộ lọc · 1 model");
     const cut = await page.locator("#catFiltN").evaluate((e) => [e, e.parentElement].some((x) => x.scrollWidth > x.clientWidth + 1));
     expect(cut).toBe(false);
     await shot(page, "tach-dong-co-danh-sach-dien-thoai.png");
