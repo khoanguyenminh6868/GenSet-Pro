@@ -604,7 +604,8 @@
   // gần bằng số genlitec ở m³/min) → spec mang `unitDoubt`, spec-norm để "chưa đọc được: đơn vị nghi sai ở nguồn" (không số, không quy đổi);
   // chữ nguồn giữ nguyên văn. Ô m³/min, m³/s đọc như thường.
   const HEADING_KEYS = [
-    { supplierId: "westinpower", from: 1001, to: 1150, heading: "Air intake", label: /^engine\s*air\s*flow$/i, key: "intakeAir", khoa: "Khoa 12/12/2026 (sua-3-nhan-thong-so câu 2)",
+    // (to 1151: PDF đợt 1a 13/12/2026 added n1151 TB44L, the same sheet template, "Air intake" over "| Engine air flow | 2.22m³/min")
+    { supplierId: "westinpower", from: 1001, to: 1151, heading: "Air intake", label: /^engine\s*air\s*flow$/i, key: "intakeAir", khoa: "Khoa 12/12/2026 (sua-3-nhan-thong-so câu 2)",
       doubt: { value: /^\s*\d+(?:[.,]\d+)?\s*l\s*\/\s*min\.?\s*$/i, khoa: "Khoa 12/12/2026 (sua-3-nhan-thong-so lượt 2 câu 2)", why: "westinpower ghi 'L/min' cho khí nạp: số cỡ m³/min của cùng động cơ ở NCC khác, đơn vị nghi sai ở nguồn" } },
   ];
   // Spec của bản ghi khớp `doubt` của HEADING_KEYS → thêm `unitDoubt` (chỉ đúng nhãn + khoá + dạng ô; đổi chữ nguồn thì đọc như thường).
@@ -1819,6 +1820,21 @@
     // table does not carry that line, the URL is under ".../gas-generagtor-set/biogas-generator-set/". Level B: the page's own table.
     // `header: ""`: the saved table has no header line.
     { supplierId: "kingway-power", ns: [117], from: "B", fuel: "gas", header: "", why: 'bảng "Engine Specifications" của chính trang ghi "| Fuel | Biogas" (tệp nguồn lưu 117.md dòng 83; URL mục biogas-generator-set)' },
+    // Genset sheets of ncc-0-model-tiep (GENSET_SHEETS / GENSET_TABLES, gensetsOf only; Khoa duyệt 13/12/2026 Q1 "theo chữ của chính
+    // bảng / tên trang"). `title`: the page title word for word (a re-crawl with another title lapses, like `header`).
+    { supplierId: "liyu-power", ns: [101, 102, 103], part: "genset", from: "B", fuel: "gas", header: "| 应用领域 | 单位 | 天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | 工业煤气应用 50Hz | 生物质气应用 50Hz | 高炉煤气应用 50Hz | 煤制气应用 50Hz",
+      why: 'tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")' },
+    { supplierId: "liyu-power", ns: [104], part: "genset", from: "B", fuel: "gas", header: "| 应用领域 | 单位 | 天然气应用 50Hz | 石油伴生气应用 50Hz | 高浓瓦斯气应用 50Hz | 沼气应用 50Hz | 工业煤气应用 50Hz | 高炉煤气应用 50Hz | 煤制气应用 50Hz",
+      why: 'tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 高浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")' },
+    { supplierId: "liyu-power", ns: [104], part: "genset", from: "B", fuel: "gas", header: "| 应用领域 | 单位 | 天然气应用 60Hz | 石油伴生气应用 60Hz | 高浓瓦斯气应用 60Hz | 沼气应用 60Hz | 工业煤气应用 60Hz | 高炉煤气应用 60Hz | 煤制气应用 60Hz",
+      why: 'tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 60Hz | 石油伴生气应用 60Hz | 高浓瓦斯气应用 60Hz | 沼气应用 60Hz | …")' },
+    { supplierId: "stemac", ns: [101], part: "genset", fuel: "gas", header: "| | MOD | STANDBY | PRIME | COP | MARCA | MODELO | *Cons Nm3/h",
+      why: 'trang "GruposGeradoresGas.aspx" ghi "Geradores à Gás", "Os produtos STEMAC equipados com motores a gás…"; bảng ghi tiêu hao "*Cons Nm3/h" (tệp nguồn 101.md)' },
+    { supplierId: "sevenpower-chengdu", ns: [106], part: "genset", from: "B", fuel: "gas", header: "| Item | | Model | SP90N", title: "50Hz 80KW 100KVA Natural Gas Generator Powered By Cummins Converted Gas Engine",
+      why: 'tên trang "50Hz 80KW 100KVA Natural Gas Generator …", bảng ghi "| | fuel | — | NG"' },
+    { supplierId: "haut-power", ns: [102], part: "genset", fuel: "gas", title: "500kW natural gas generators 625kVA biogas generator", why: 'tên trang "500kW natural gas generators 625kVA biogas generator"' },
+    { supplierId: "grupel", ns: [103], part: "genset", fuel: "gasoline", title: "Portable Gasoline Generator GR6500 | Grupel", why: 'tên trang "Portable Gasoline Generator GR6500 | Grupel"' },
+    { supplierId: "grupel", ns: [107], part: "genset", fuel: "gasoline", title: "Portable Gasoline Generator GR12000 | Grupel", why: 'tên trang "Portable Gasoline Generator GR12000 | Grupel"' },
   ];
   // Tables whose own label says diesel (level A) but whose engine code is written by ANOTHER supplier for a gas set
   // (nghiem-thu/nhien-lieu.md mục 3; Khoa 01/12/2026: để TRỐNG, no majority, no supplier preferred): yingtai-jiangsu n114
@@ -1866,6 +1882,7 @@
     // Several entries may name one table with different `engines` (man-engines n104: diesel D-rows, gas E3262): the first that gives a fuel wins.
     for (const p of FUEL_PAGES.filter((x) => x.supplierId === id && x.ns.includes(+o.n) && (x.part || "row") === part)) {
       if (p.header != null && String(h0 ?? "").trim() !== p.header) continue;
+      if (p.title != null && String(o.title ?? "").trim() !== p.title) continue;
       if (!p.engines) return { fuel: p.fuel, from: p.from || "T", why: p.why };
       const m = o.kind === "engine" && Object.keys(p.engines).find((k) => keyOf(k) === keyOf(o.model));
       if (m) return { fuel: p.fuel, from: p.from || "T", why: p.why.replace("%M", m).replace("%U", p.engines[m]) };
@@ -2423,7 +2440,7 @@
     for (const o of two) { const k = idOf(o); if (!pool.has(k)) pool.set(k, []); pool.get(k).push(o); }
     // A record of a SHEET_FORMATS `parts` sheet (PDF đợt 1) carries the builds its reader read (`encSpecs`, `build`): not read again
     // (encSpan / encExtra would put the open size twice and drop the silent one).
-    const partsSheet = (o) => isSheetNo(+o.n) && SHEET_FORMATS.some((f) => (f.parts || f.multi) && f.supplierId === o.supplierId && f.title.test(String(o.title || "").trim()));
+    const partsSheet = (o) => isSheetNo(+o.n) && SHEET_FORMATS.some((f) => (f.parts || f.multi) && f.supplierId === o.supplierId && f.title.test(String(o.title || "").trim()) && (!f.owns || f.owns(o.lines)));
     return out.map((o) => {
       if (partsSheet(o)) return o;
       const q = pool.get(idOf(o))?.shift(), enc = q ? encExtra(o.specs || [], q.specs || []) : [];
@@ -4275,6 +4292,21 @@
   // The banner line naming the engine's fuel (W6010KE / EC6010KE: "Kohler Industrial Diesel Engine"; the other sheets "Isuzu Industrial
   // Engine", no fuel): read as the fuel of the set as the sheet writes it.
   const WINCO_DIESEL_BANNER = /^[A-Z][a-z]+ Industrial Diesel Engine$/;
+  // Sheets with a Honda GX / iGX or a Vanguard engine and no fuel word (Khoa duyệt 13/12/2026, danh sách tường minh:
+  // nghiem-thu/winco.md câu 6, soat-1609-lan-2.md câu (b) nhánh dieu-phoi): gasoline, level K (a decision, not a line of the
+  // sheet). Key: source n -> the sheet's ENGINE BRAND and ENGINE MODEL lines word for word (a sheet read again with other lines
+  // lapses). The Vanguard gas sheets (n1035 / n1036, LP | NG) keep "gas"; Kohler KD440 keeps the banner's "diesel"; CRX1000
+  // (n1080), Baudouin 6M33G8D2/6 (n1030) and the PTO sets (n1045–1053, no engine) stay without fuel.
+  const WINCO_GASOLINE = (() => {
+    const H = "| ENGINE BRAND | HONDA", B = "| ENGINE BRAND | BRIGGS & STRATTON", V = "| ENGINE BRAND | VANGUARD", M = (x) => `| ENGINE MODEL | ${x}`;
+    return {
+      1063: [H, M("GX160")], 1064: [H, M("GX390RT2X VCT2")], 1067: [H, M("GX630")], 1068: [H, M("GX630")], 1069: [H, M("GX630")], 1070: [H, M("iGX800")],
+      1065: [B, M("VANGUARD 3864")], 1071: [B, M("VANGUARD 61G2")], 1072: [B, M("VANGUARD 6134")], 1073: [B, M("VANGUARD 6134")], 1077: [B, M("VANGUARD 61")],
+      1078: [B, M("VANGUARD 6134")], 1079: [B, M("VANGUARD 61G2")], 1074: [V, M("61")], 1075: [V, M("61")],
+    };
+  })();
+  const WINCO_GASOLINE_WHY = "QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng";
+  const wincoGasoline = (t) => { const k = WINCO_GASOLINE[t.n]; return !!k && k.every((l) => (t.rows || []).includes(l)); };
   const WINCO_RATING = /^(?:(?:SWITCHABLE|DEDICATED) )?(?:(\d*[A-Z]*\d*PTO\S*-\d+) )?(\d{3}\/\d{3})V? ([13])-?PH(?: \d+-LEAD)?(\(1\))?(?: ([01]\.\d))? (\d{1,3},\d{3}(?: .*)?)$/;
   SHEET_FORMATS.push({ supplierId: "winco", format: "winco", multi: true, title: /^Datasheet: [A-Z0-9]*\d[A-Z0-9/-]*(, [A-Z0-9]*\d[A-Z0-9/-]*)*$/ });
   SHEET_PICK.winco = (lines) => {
@@ -4476,7 +4508,7 @@
       const open = ws.find((w) => w.build !== "enclosed") || ws[0], encSpecs = [...o.encSpecs, ...ws.filter((w) => w !== open)];
       const gen = [...r.specs, ...o.specs, ...(open ? [open] : [])];
       const base = { supplierId: s.id, n: t.n, table: ti, title: String(t.title || "").trim(), row: (t.rows || []).indexOf(r.line), line: r.line, header: t.header || [], genset: r.genset, sheetSet: r.genset, power: Object.keys(r.power).length ? r.power : null, freq: o.freq,
-        ...(o.gas ? { fuel: "gas", fuelFrom: "B", fuelWhy: "tờ ghi cột LP | NG" } : o.diesel ? { fuel: "diesel", fuelFrom: "A", fuelWhy: o.dieselWhy } : {}),
+        ...(o.gas ? { fuel: "gas", fuelFrom: "B", fuelWhy: "tờ ghi cột LP | NG" } : o.diesel ? { fuel: "diesel", fuelFrom: "A", fuelWhy: o.dieselWhy } : wincoGasoline(t) ? { fuel: "gasoline", fuelFrom: "K", fuelWhy: WINCO_GASOLINE_WHY } : {}),
         lines: { header: t.header || [], rows: t.rows || [] }, ...(encSpecs.length ? { encSpecs } : {}) };
       if (gensetOnly) { const { genset, sheetSet, lines, ...b } = base; out.push({ ...b, kind: "genset", model: genset, makes: [], specs: gsOf(gen, "genset") }); continue; }
       if (o.engine) out.push({ ...base, kind: "engine", model: o.engine, makes: makes.map((m) => ({ ...m })), other: alt ? alt.model : null, specs: gsOf(gen, "engine") });
@@ -4608,6 +4640,134 @@
     const isoAt = L.map((l, k) => [k, (l.match(/根据ISO 8528-5，发电机组符合(G[1-4])(?=\s*(?:\||$))/) || [])[1]]).filter(([, g]) => g);
     if (isoAt.length && new Set(isoAt.map(([, g]) => g)).size === 1) { for (const [k] of isoAt) keep(k); o.specs.push({ key: "iso8528", label: "根据ISO 8528-5，发电机组符合", value: isoAt[0][1] }); }
     else if (isoAt.length) o.notes.push(["ISO 8528-5 ghi hai cấp khác nhau", "iso8528", isoAt.map(([, g]) => g).join(" / ")]);
+    o.rows = rows();
+    return o;
+  };
+  // PDF đợt 1a (tiếp), fdk-energy (fdkenergy.com, 393 sheets "GuangDong FuDianKang Power Co., Ltd." / "GUANGDONG FUDIANKANG
+  // DIESEL GENSET CO., LTD" … "DATA SHEET" / "DIESEL GENERATOR 200KW" / "MODEL#FDK-CG250/H1" / "50HZ/1500RPM"): the set is the
+  // "| Genset Model | FDK-…" cell as printed, and it must be the head's MODEL# (CC1000-H1-KTA38-G2A.pdf heads "MODEL#FDK-CC1000/H1"
+  // over "| Genset Model | FDK-CC800/H1": the sheet names two sets, not read). The web writes "CG250-H1 CONTACT" (no "FDK-"): the
+  // sheet's set is its own model, not matched to the web one by guess. The engine "| Engine Model | …" stands in the set part and
+  // again under "| Engine Specifications |": every one the same (else not read). Frequency: "| Output Frequency / Rated speed |
+  // 50Hz/1500rpm" and the head "50HZ/1500RPM" the same. Alternator: the model under "Alternator Specifications" ("UCDI274J"),
+  // its make the "Alternator manufacturer" cell; the set part's "Stamford UCDI274J" must end with it. Sizes: "| Open | Soundproof"
+  // + "Version", two "| Overall Size: | …" (open, soundproof), "| L×W×H (mm) | L×W×H (mm)", two "| Weight (kg) | …".
+  // The two columns of the spec pages run together ("| CHINA CCEC | Displacement | 37.8L"): a label's own next cell only. Read
+  // up to "Sales Promises" (after it some sheets add the engine maker's pages: other figures, other units). Not read: fuel ("|
+  // Injection | Fuel Consumption at | 100% load | 191 at 1500rpm" + "| Cummins PT | (L/HOUR)": the unit lines apart), "Friction
+  // Energy Output | 35kw" (the old generic reading of these sheets took it as a "rated" power), "Cylinder Arrangement", "Cycle",
+  // "Type Injection System", the two-line "| Total Lubrication System | Capacity" + "| (L) | 26.5", a size "20FT CONTAINER".
+  // `drop` (điều phối 13/12/2026, soát #1619 mục 2): a compression ratio of one sheet that DIFFERS from what the other sources
+  // write for the same engine (pauway / voltgent / depco …) is left out, no figure written: one supplier's sheet alone would
+  // otherwise turn the engine into a conflict and let rows the tender's ratio had ruled out back into the suggestions. Word
+  // for word: the set, the engine, the sheet's line, the other sources' figure. Not a rule of any other sheet or supplier.
+  const FDK_COMPR_DROP = [
+    [1203, "FDK-SC165V1/H1", "6HTAA6.5-G32", "16:1", "17.3 (pauway-tianjin, voltgent)"],
+    [1205, "FDK-SC206V1/H1", "6HTAA6.5-G33", "16:1", "17.3 (pauway-tianjin, voltgent)"],
+    [1207, "FDK-SC220V1/H1", "6HTAA6.5-G34", "16:1", "17.3 (pauway-tianjin, voltgent)"],
+    [1211, "FDK-SC275V1/H1", "6DTAA8.9-G33", "18:1", "16.5 (pauway-tianjin, voltgent)"],
+    [1275, "FDK-W1250/H1", "12M33D1108E200", "15:1", "15.7 (depco-power)"],
+    [1285, "FDK-SC69V1/H1", "4HTAA4.3-G32", "16:1", "17.3 (pauway-tianjin)"],
+    [1286, "FDK-CC275/H1", "MTA11-G2", "16.0:1", "16.1 (depco-power, longkai-power, sanq-power)"],
+    [1287, "FDK-CC275/H1", "MTA11-G2A", "16.0:1", "16.1 (weiman-fujian)"],
+    [1289, "FDK-CC350/H1", "NTA855-G2", "14.5:1", "14 (depco-power, jinlongteng-fujian, pauway-tianjin, zhengdian-zhengzhou)"],
+    [1224, "FDK-SC563V2/H1", "6KTAA25-G311", "16:1", "14.5 (voltgent; depco-power ghi cả 14.5 và 16)"],
+    [1268, "FDK-W550/H1", "WP13D490E310", "16:1", "15 (landtop-fuzhou, longkai-power, shanhua; depco-power 16)"],
+  ].map(([n, genset, engine, line, others]) => ({ genset, engine, keys: ["compr"], khoa: "điều phối 13/12/2026 (soát #1619 mục 2)",
+    why: `[fdk-energy n${n}] tờ ghi "| Compression Ratio | ${line}"; nguồn khác ghi ${others}: hai nguồn khác nhau, bỏ ô nén của tờ, không ghi số thay` }));
+  SHEET_FORMATS.push({ supplierId: "fdk-energy", format: "fdkFDK", parts: true, title: /^Datasheet: FDK-\S+$/, drop: FDK_COMPR_DROP });
+  SHEET_PICK.fdkFDK = (lines) => {
+    const L0 = lines.map((l) => String(l).trim()), end = L0.indexOf("Sales Promises");
+    if (end < 0) return null;
+    const L = L0.slice(0, end + 1), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    keep(end);
+    const top = L.findIndex((l, i) => l === "DATA SHEET" && /^DIESEL ?GENERATOR ?\d+(\.\d+)?KW$/.test(L[i + 1] || "") && /^MODEL#FDK-\S+$/.test(L[i + 2] || "") && /^(50|60)HZ\/\d{4}RPM$/.test(L[i + 3] || ""));
+    if (top < 0) return null;
+    if (/FUDIANKANG/i.test(L[0])) keep(0);
+    for (let k = top; k <= top + 3; k++) keep(k);
+    const head = L[top + 2].slice("MODEL#".length), [, hz, hrpm] = L[top + 3].match(/^(50|60)HZ\/(\d{4})RPM$/);
+    const gl = L.map((l, i) => (/^\| Genset Model \| /.test(l) ? i : -1)).filter((i) => i >= 0);
+    if (gl.length !== 1) return null;
+    const g = cellsOf(L[gl[0]])[1];
+    if (g !== head) { o.notes.push(["tờ ghi hai tên tổ máy (MODEL# ≠ Genset Model): không đọc", "genset", `${head} / ${g}`]); return null; }
+    o.genset = g; o.setLine = L[gl[0]]; keep(gl[0]);
+    const ei = L.findIndex((l) => /^\| Engine Specifications \| /.test(l)), ai = L.indexOf("Alternator Specifications");
+    if (ei < 0 || ai < ei) return null;
+    // A "| label | value" line of exactly two cells, in [from, to).
+    const cell = (label, from = 0, to = L.length) => { const i = L.findIndex((l, k) => k >= from && k < to && l.startsWith("|") && cellsOf(l).length === 2 && cellsOf(l)[0] === label); return i >= 0 ? { i, v: cellsOf(L[i])[1] } : null; };
+    const pw = (x) => { const m = x && x.v.match(/^(\d+(?:\.\d+)?)KW\/(\d+(?:\.\d+)?)KVA$/i); return m ? { kW: +m[1], kVA: +m[2] } : null; };
+    const pr = cell("Prime Power", 0, ei), sb = cell("Standby Power", 0, ei);
+    if (pw(pr) || pw(sb)) {
+      o.power = {};
+      if (pw(pr)) { o.power.prime = pw(pr); keep(pr.i); }
+      if (pw(sb)) { o.power.standby = pw(sb); keep(sb.i); }
+    }
+    // (n1043 CG2200E/H1 writes the label "Output Frequency/ Rated speed", no space before the slash: the same cell)
+    const of = cell("Output Frequency / Rated speed", 0, ei) || cell("Output Frequency/ Rated speed", 0, ei), fm = of && of.v.match(/^(50|60)Hz\/(\d{4})rpm$/i);
+    if (fm && fm[1] === hz && fm[2] === hrpm) { o.freq = +hz; keep(of.i); }
+    else if (of) o.notes.push(["tần số của dòng tổ máy khác đầu tờ", "freq", `${L[top + 3]} / ${of.v}`]);
+    // The engine: every "| Engine Model | X" line (set part, engine part) the same code.
+    const em = L.map((l, i) => (/^\| Engine Model \| \S+$/.test(l) ? i : -1)).filter((i) => i >= 0), ev = [...new Set(em.map((i) => cellsOf(L[i])[1]))];
+    if (ev.length === 1 && em.some((i) => i < ei) && em.some((i) => i > ei)) { o.engine = ev[0]; o.line = L[em.find((i) => i < ei)]; em.forEach(keep); }
+    else if (ev.length > 1) o.notes.push(["tờ ghi hai mã động cơ", "engine", ev.join(" / ")]);
+    // The engine's make: "| Engine Make | YUCHAI" of the set part; ten sheets (QSK38-G2 n1034, QSK60 n1042–1044, QSK78-G9 n1048
+    // …) have none there, only "| Engine Manufacturer | Cummins" in the engine part (soát #1619 mục 4: the old reading kept it).
+    const mk = cell("Engine Make", 0, ei) || cell("Engine Manufacturer", ei, ai);
+    if (mk) { o.brand = mk.v; keep(mk.i); }
+    keep(ei); keep(ai);
+    const sa = cell("Alternator model", 0, ei), am = cell("Alternator model", ai), ab = cell("Alternator manufacturer", ai);
+    // Nianfeng (soát #1619 mục 1, điều phối 13/12/2026): the set part writes "| Alternator model | NIANFENG NF184D", the
+    // alternator part "NF184D" + "| Alternator manufacturer | NIANFENG"; the web table of fdk names the same alternator
+    // "NIANFENG NF184D" (its key, CN_ALT_CODE). The model is the set part's whole cell, as the web writes it, so the sheet and the
+    // web row of one set have one alternator key (as "NF184D" it was a second doc with no make, and one set took two top-30 rows).
+    const nf = am && sa && ab && /^NIANFENG$/i.test(ab.v) && sa.v === `${ab.v} ${am.v}`;
+    if (am && sa && (sa.v === am.v || sa.v.endsWith(" " + am.v))) { o.alt = { model: nf ? sa.v : am.v, brand: ab ? ab.v : "", specs: [] }; keep(sa.i); keep(am.i); if (ab) keep(ab.i); }
+    else if (am || sa) o.notes.push(["model đầu phát hai dòng khác nhau", "alt", `${sa && sa.v} / ${am && am.v}`]);
+    const rf = cell("Rated frequency", ai), rfm = rf && rf.v.match(/^(50|60)Hz$/);
+    if (rf && rfm && o.freq && +rfm[1] !== o.freq) { o.notes.push(["tần số đầu phát khác tổ máy", "freq", rf.v]); delete o.freq; }
+    const cs = cell("Control System", 0, ei);
+    if (cs) { o.ctl = { value: cs.v, label: "Control System", i: cs.i }; keep(cs.i); }
+    const S = [[/^\| FDK Diesel Generator Set \| Data$/, "genset"], [/^\| Engine Specifications \| /, "engine"], [/^Alternator Specifications$/, "alternator"],
+      [/^Control System \S+ \(DETAILED in INSTRUCTION\)$/, null], [/^Soundproof Enclosure Specification$/, null], [/^Optional$/, null]];
+    const D = [
+      // (shapes: the PDF cuts cells at the column edge, "277V/48", "Naturally" + "aspirated" on another line; "N.A." is no figure.
+      // "Type Injection System | Direct" + "| Injection | …" + "| Cummins PT | …": the cell runs over three lines, not read.)
+      ["genset", "voltage", /^Rated Voltage$/, null, /^\d{3}V\/\d{3}V$/], ["genset", "phase", /^Phase$/],
+      ["engine", "bore", /^Bore x Stroke \(mm x mm\)$/, "mm"], ["engine", "disp", /^Displacement$/], ["engine", "cyl", /^Cylinder quantity$/],
+      ["engine", "compr", /^Compression Ratio$/], ["engine", "asp", /^Aspiration$/, null, /^(Turbo-charged|Turbo charged|Turbocharged|Naturally aspirated)$/],
+      ["engine", "gov", /^(Speed governor|Governor type)$/], ["engine", "start", /^Starter motor$/, null, /\d/],
+      // The engine's kW at its speed, "204/1500" / "813kw/1500" under "(KW/RPM)": as written (sheetGates: ≥ the set's kW).
+      ["engine", "engPower", /^Prime power \/ Speed \(KW\/RPM\)$/, null, null, "prime"], ["engine", "engPower", /^Standby power\/ Speed \(KW\/RPM\)$/, null, null, "standby"],
+      ["alternator", "speed", /^Rated speed$/], ["alternator", "altPhase", /^Number of phases?$/],
+      ["engine", "coolant", /^Coolant Capacity( Engine Only)? \(L\)$/, "L", /^\d+(\.\d+)?L?$/], ["engine", "oil", /^Total Lubrication System Capacity \(L\)$/, "L", /^\d+(\.\d+)?L?$/],
+      ["alternator", "pf", /^Power factor$/], ["alternator", "vreg", /^Voltage regulation NL-FL$/], ["alternator", "insul", /^Insulation grade$/],
+      ["alternator", "ip", /^Protection grade$/],
+    ];
+    const unit = new Map(D.filter((d) => d[3]).map((d) => [d[1], d[3]]));
+    const got = sheetLabels(L, D.map(([part, key, label, , value, tag]) => ({ part, key, label, ...(value ? { value } : {}), ...(tag ? { tag } : {}) })), S, keep, o.notes);
+    o.specs.push(...got.map((sp) => (unit.has(sp.key) && /^\d+(\.\d+)?([×x*]\d+(\.\d+)?)?$/.test(sp.value) ? { ...sp, unitCell: unit.get(sp.key) } : sp)));
+    // "| Exciter type | Single bearing, Brushless," (the cell goes on as "| Self-excited | …"): read as written, as before this
+    // reader (spec-standard bearingOfExcit, Khoa 24/11/2026: brushless is no excitation, the rest is the bearing).
+    const ex = L.findIndex((l, k) => k > ai && l === "| Exciter type | Single bearing, Brushless,");
+    if (ex >= 0) { keep(ex); o.specs.push({ key: "excit", label: "Exciter type", value: "Single bearing, Brushless," }); }
+    // Sizes and weights of the open and soundproof builds.
+    // (the column heads "| Open | Soundproof" + "Version", or one line "Open Soundproof Version": P725E-H1)
+    const h2 = L.findIndex((l, k) => l === "| Open | Soundproof" && L[k + 1] === "Version"), h1 = L.indexOf("Open Soundproof Version");
+    const hi = h2 >= 0 ? h2 : h1, o0 = h2 >= 0 ? h2 + 2 : h1 + 1;
+    // (CG2200E-H1 writes "| L×W×H(mm) | L×W×H(mm)" and "| Weight(kg) | …" with no space)
+    const two = (k, label) => [k, k + 1].every((x) => L[x] && L[x].startsWith("|") && cellsOf(L[x]).length === 2 && label.test(cellsOf(L[x])[0]));
+    if (hi >= 0 && two(o0, /^Overall Size:$/) && /^\| L×W×H ?\(mm\) \| L×W×H ?\(mm\)$/.test(L[o0 + 2] || "") && two(o0 + 3, /^Weight ?\(kg\)$/)) {
+      // (every line of the block kept, also a cell not read: sheetRecords reads the block again from the rows)
+      for (let k = hi; k <= o0 + 4; k++) keep(k);
+      [["open", 0], ["enclosed", 1]].forEach(([build, j]) => {
+        const add = (sp) => (build === "open" ? o.specs : (o.encSpecs = o.encSpecs || [])).push({ ...sp, build });
+        const d = cellsOf(L[o0 + j])[1], w = cellsOf(L[o0 + 3 + j])[1];
+        // (labels as the sheet writes them; the unit "(mm)" stands in the "| L×W×H (mm) |" line under the sizes)
+        if (/^\d+[×xX]\d+[×xX]\d+$/.test(d)) { add({ key: "dims", label: "Overall Size:", value: d, unitCell: "mm" }); }
+        else o.notes.push(["kích thước không phải L×W×H", "dims", `${build} ${d}`]);
+        if (/^\d+(\.\d+)?$/.test(w)) { add({ key: "weight", label: cellsOf(L[o0 + 3 + j])[0], value: w, unitCell: "kg" }); }
+      });
+    }
     o.rows = rows();
     return o;
   };
@@ -5243,6 +5403,173 @@
     o.rows = rows();
     return o;
   };
+  // PDF đợt 1a (đọc lại, Khoa 13/12/2026 "Đọc lại đi"), longkai-power (longkaipower.com, 165 sheets on the micyjz.com CDN read
+  // before by the generic two-column reader as "Datasheet: Download", + LG100WP-60HZ): page 1 "| POWER YOUR FUTURE | SC4H95D2" /
+  // "| SDEC Generator | Prime Power: 55KW/68.75KVA" / "| LG55SC | Standby Power: 60.5KW/75.63KVA"; page 2 "| Technical Data |
+  // LG55SC" + "| Model | LG55SC", then the genset, engine, alternator and controller columns run together line by line ("|
+  // Engine-SDEC | Power factor | 0.8"), most labels written once, "| label | unit | figure" with the unit its own cell
+  // (`unitCell`). "Model" four times: the set (2 cells, = the head's set), the alternator "| Model | LONGKAI | LK224F" (make LONGKAI,
+  // no brand of ALT_BRANDS), the engine (2 cells, = the head's engine), the controller after "Controller-DEEPSEA".
+  // Power: the head lines (the level as written: "Standby Power" is standby; the old reading took the table's "Rated standard power"
+  // as `rated`), each level only when its kVA is the table's ("Rated prime power | kva", "Rated standard power | kva"); the prime kW
+  // only when it is the figure of the set's name (LG55SC → 55: a sheet whose head writes another kW contradicts itself, soát #1542
+  // N4: LG50C "52KW/65KVA"…), a kW written "W" ("704W/880KVA", 24 sheets) is no kW (kVA kept). "250KW312.5KVA" (no "/") and
+  // "Prime Power: | 25KW/31.25KVA" (cell cut) are the same line (soát #1551 câu 2: n1012, n1013, n1050).
+  // Sizes: "Dimensions(Basic unit)" (+ "Open Type") then "| L*W*H | mm | …" + "| Weight | kg | …" of the open set, "Silent Type"
+  // (or "Silent Type(Standard 20'ft") then the same of the enclosed set; "Trailer Option" / "Max loading weight" after it are
+  // the trailer's, not read; sheets with two enclosures ("Denyo Silent Type", "Atlas Silent Type") and no open set: not read
+  // (the old reading took the Denyo weight as the set's).
+  // Aspiration as written, a cut cell too ("Turbo," + "| Air/Air Cooling | Prime power": spec-standard CUT_JOIN_LINES joins the
+  // listed ones from the source lines, as before this reader). Not read: the displacement ("| Displacement | Liquid | 4.3": "Liquid"
+  // is no unit, as before), the engine's make (the head "Cummins Generator" / "Engine-DCEC Cummins" is the template's family name,
+  // written on KTA38 / QSK19 sets too: config-bot), the Stamford code under the alternator ("| STAMFORD | UCI224F", another make's
+  // equal), "Voltage regulation | % | ±0.5" (the unit apart), sound level, altitude, wiring, fuel system, starter, oil consumption /
+  // pressure, thermostat, water temperature, fan, the engine's "Prime power | KVA" (kVA is no engine power).
+  // `drop` (moved from ROW_EXCEPTIONS: the old reading's dropspec of these sheets, decided before, results kept): word for word set +
+  // engine, figures of another engine's set or a layout the other sources contradict.
+  const LONGKAI_DROP = [
+    [1158, "LG1600WP", "20M33D2020E310", ["cyl"], "điều phối 21/11/2026", "20M33D2020E310: tờ ghi 6 xi lanh, 159*159, 19 L (6 × π/4 × 159² × 159 = 18,94 L: bộ số của động cơ khác); aosif, hanyang-weifang, yunding-jiangsu ghi 20 xi lanh, 65.4 L (20 × π/4 × 150² × 185 = 65,38 L): bỏ riêng xi lanh"],
+    [1159, "LG1800WP", "20M33D2210E310", ["cyl"], "điều phối 21/11/2026", "20M33D2210E310: tờ ghi 150*185, 65.4 L; 6 xi lanh = 19,62 L, 20 xi lanh = 65,38 L; aosif, hanyang-weifang, yunding-jiangsu ghi 20 xi lanh: bỏ riêng xi lanh"],
+    [1016, "LG350SC", "SC25G610D2", ["cyl"], "điều phối 21/11/2026", "SC25G610D2: số 12 đúng (12 × π/4 × 135² × 150 = 25,76 L) và đã đủ phiếu 12 từ NCC khác; bỏ vì KIỂU \"in line\" trái 8 NCC ghi V: bỏ riêng xi lanh"],
+    [1053, "LG48C", "QSB3.9-G2", ["cyl", "disp", "bore", "fuel", "fuel75", "fuel50"], "điều phối 21/11/2026", "tờ QSB3.9-G2 ghi 6 in line, 5.9 L, net 96 kW, 26 L/h cho Prime 48 kW (0,54 L/kWh): bộ số của động cơ 5.9 L: bỏ các số đó"],
+    [1069, "LG120C", "QSB6.7-G3", ["disp", "bore", "fuel", "fuel75", "fuel50"], "điều phối 21/11/2026", "tờ QSB6.7-G3 ghi 5.9 L, 102*120: bộ số của động cơ 5.9 L: bỏ các số đó"],
+    [1144, "LG520WP", "6M33D633E200", ["cyl", "disp", "bore", "fuel", "fuel75", "fuel50"], "điều phối 21/11/2026", "tờ 6M33D633E200 (Prime 520 kW) ghi V 12, 18.9 L, 159*159, Prime 536 kW: bộ số của động cơ khác: bỏ các số đó"],
+    // (n1107: fuel "37" / "27.5" / "19.3" L/h ≈ 0,06 L/kWh, Khoa 24/11/2026; the sheet's prime kW is not read (below), so the cross-check
+    // of sheetGates has no kW to drop them by, as it does for n1085 / n1104)
+    [1107, "LG600C", "KT38-GA", ["fuel", "fuel75", "fuel50"], "Khoa 24/11/2026", "nguồn ghi tiêu hao \"37\" L/h cho tổ máy LG600C (≈ 0,06 L/kWh, không hợp công suất): bỏ cả ba mức tiêu hao"],
+    // (Khoa 13/12/2026 brief "Đọc lại đi", câu 3: a compression ratio / displacement / cylinder count of a re-read sheet that
+    // DIFFERS from what another source writes for the same engine is left out, word for word, as fdk-energy's FDK_COMPR_DROP)
+    [1166, "LG100WP", "WP6D132E201", ["compr"], "Khoa 13/12/2026 (đọc lại longkai, câu 3)", "tờ mới ghi \"| Compression ratio | 18\"; depco-power n2027 ghi \"| Cyle | 4 Staoke | Compression ratio | 17.5:1\": hai nguồn khác nhau, bỏ ô nén của tờ, không ghi số thay"],
+    // (Khoa duyệt 13/12/2026 câu 1 của nghiem-thu/longkai-doc-lai: a figure only longkai writes, the same "17.3：1" its template prints on
+    // the QSB sheets n1053 / n1069; it alone ruled 94 rows of other suppliers out. QSNT-G1 14 and QSK38-G6 14.5 stay.)
+    [1074, "LG160C", "QSL8.9-G2", ["compr"], "Khoa 13/12/2026 (đọc lại longkai, câu 1)", "tờ ghi \"| Compression ratio | 17.3：1\" cho QSL8.9-G2, đúng số khuôn longkai in trên tờ QSB (n1053 QSB3.9-G2, n1069 QSB6.7-G3); không nguồn nào khác ghi nén QSL8.9-G2: bỏ riêng ô nén, giữ mọi số khác"],
+  ].map(([n, genset, engine, keys, khoa, why]) => ({ genset, engine, keys, khoa, why: `[longkai-power n${n} ${genset}] ${why}` }));
+  // Sheets whose head kW is NOT read (soát #1542 N4, điều phối 12/12/2026: "tờ absurd giữ chỉ kVA", the sheets row-flags flagged
+  // `absurd` were left out of LONGKAI_HEAD_KW): set + engine word for word; the kVA of the level stays.
+  const LONGKAI_HEAD_KW_OFF = new Set([["LG48C", "QSB3.9-G2"], ["LG360C", "QSZ13-G5"], ["LG600C", "KT38-GA"], ["LG1600WP", "20M33D2020E310"], ["LG3000WP", "16M55D3600E310"]].map((x) => x.join("|")));
+  SHEET_FORMATS.push({ supplierId: "longkai-power", format: "longkaiLG", parts: true, title: /^Datasheet: LG\d+[A-Z]+$/, drop: LONGKAI_DROP });
+  SHEET_PICK.longkaiLG = (lines) => {
+    const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    const C = (i) => (L[i] != null && L[i].startsWith("|") ? cellsOf(L[i]) : [L[i]]);
+    const h = L.findIndex((l, i) => /^\| POWER YOUR FUTURE \| \S+$/.test(l) && /(^|\| )Prime Power:/.test(L[i + 1] || "") && /^\| LG\d+[A-Z]+ \| Standby Power:/.test(L[i + 2] || ""));
+    if (h < 0) return null;
+    const engHead = C(h)[1], g = C(h + 2)[0];
+    const td = L.indexOf(`| Technical Data | ${g}`);
+    if (td < 0) return null;
+    // The 2-cell "| Model | X" lines after "Technical Data": the set's first.
+    const two = L.map((l, i) => i).filter((i) => i > td && L[i].startsWith("|") && C(i).length === 2 && C(i)[0] === "Model");
+    if (!two.length || C(two[0])[1] !== g) { o.notes.push(["tên tổ máy đầu tờ khác dòng Model", "genset", `${g} / ${two.length ? C(two[0])[1] : ""}`]); return null; }
+    o.genset = g; o.setLine = L[two[0]];
+    [h, h + 1, h + 2, td, two[0]].forEach(keep);
+    // Power: the head lines, each level checked against the table's kVA.
+    const head = (i, word) => { const m = C(i).slice(1).join(" ").replace(/\s+/g, " ").match(new RegExp(`^${word} Power: ?(\\d+(?:\\.\\d+)?)(KW|W)\\/?(\\d+(?:\\.\\d+)?)KVA$`)); return m ? { kW: +m[1], unit: m[2], kVA: +m[3] } : null; };
+    const kvaLine = (re) => { const hits = L.map((l, i) => i).filter((i) => L[i].startsWith("|") && C(i).length >= 3 && re.test(C(i)[0]) && /^kva$/i.test(C(i)[1]) && /^\d+(\.\d+)?$/.test(C(i)[2])); return hits.length === 1 ? { i: hits[0], kVA: +C(hits[0])[2] } : null; };
+    const nameKW = +(g.match(/^LG(\d+)/) || [])[1];
+    o.power = {};
+    for (const [lvl, word, at, re] of [["prime", "Prime", h + 1, /^Rated prime power$/], ["standby", "Standby", h + 2, /^Rated standard power$/]]) {
+      const hp = head(at, word), t = kvaLine(re);
+      if (!hp) { o.notes.push(["dòng công suất đầu tờ khác mẫu", lvl, L[at]]); continue; }
+      if (!t || t.kVA !== hp.kVA) { o.notes.push(["kVA đầu tờ khác bảng", lvl, `${hp.kVA} / ${t ? t.kVA : "-"}`]); continue; }
+      keep(t.i);
+      const p = { kVA: hp.kVA };
+      if (hp.unit !== "KW") o.notes.push(["kW viết \"W\": không đọc kW", lvl, L[at]]);
+      else if (lvl === "prime" && hp.kW !== nameKW) o.notes.push(["kW đầu tờ khác số trong tên tổ máy: không đọc kW", lvl, `${hp.kW} / ${g}`]);
+      else if (lvl === "prime" && LONGKAI_HEAD_KW_OFF.has(`${g}|${engHead}`)) o.notes.push(["tờ cờ absurd (soát #1542 N4): không đọc kW", lvl, L[at]]);
+      else p.kW = hp.kW;
+      o.power[lvl] = p;
+    }
+    if (!Object.keys(o.power).length) o.power = null;
+    // The engine: the 2-cell "| Model |" of the head's engine code.
+    const em = two.filter((i) => keyOf(C(i)[1]) === keyOf(engHead));
+    if (em.length === 1) { o.engine = engHead; o.line = L[em[0]]; keep(em[0]); }
+    else { o.notes.push(["mã động cơ đầu tờ khác dòng Model", "engine", `${engHead} / ${two.slice(1).map((i) => C(i)[1]).join(" / ")}`]); o.rows = rows(); return o; }
+    // The controller: the other 2-cell Model, after "Controller-DEEPSEA".
+    const ci = L.indexOf("Controller-DEEPSEA"), cm = two.filter((i) => i !== two[0] && i !== em[0]);
+    if (ci >= 0 && cm.length === 1 && cm[0] > ci && /^DSE\d+\S*$/.test(C(cm[0])[1])) { keep(ci); keep(cm[0]); o.ctl = { value: C(cm[0])[1], label: "Model", i: cm[0] }; }
+    // The alternator: "| Model | LONGKAI | LK224F".
+    const al = L.map((l, i) => i).filter((i) => L[i].startsWith("|") && C(i).length === 3 && C(i)[0] === "Model" && C(i)[1] === "LONGKAI");
+    if (al.length === 1 && /^LK\d{3}[A-Z]{1,2}(\/S)?$/.test(C(al[0])[2])) { keep(al[0]); o.alt = { model: C(al[0])[2], brand: "LONGKAI", specs: [] }; }
+    else if (al.length) o.notes.push(["model đầu phát khác mẫu", "alt", al.map((i) => L[i]).join(" / ")]);
+    // One figure per key: a label read twice with another value drops both.
+    const got = new Map(), bad = new Set(), alt = new Set(["excit", "ip", "insul", "bearing"]);
+    const put = (key, label, value, i, unitCell, add) => {
+      const prev = got.get(key);
+      if (prev && prev.value !== value) { bad.add(key); o.notes.push(["một nhãn hai giá trị: bỏ cả hai", key, `${prev.value} / ${value}`]); return; }
+      if (!prev) got.set(key, { key, label, value, i, add, ...(unitCell ? { unitCell } : {}) });
+    };
+    // "| label | unit | figure" (a 4th cell: the Stamford code of "Rated standard power", not read).
+    const tri = (key, re, units, shape = /^[≤≥<>]?\d+(\.\d+)?$/) => {
+      for (let i = 0; i < L.length; i++) { const c = C(i); if (L[i].startsWith("|") && c.length === 3 && re.test(c[0]) && units.includes(c[1]) && shape.test(c[2])) put(key, c[0], c[2], i, c[1]); }
+    };
+    // "| label | value" (or the label inside a line: "| Engine-SDEC | Power factor | 0.8", "| Engine-SDEC | Bearing | 1").
+    const duo = (key, re, inside = false) => {
+      for (let i = 0; i < L.length; i++) {
+        if (!L[i].startsWith("|")) continue;
+        const c = C(i), j = inside ? c.findIndex((x, k) => k < c.length - 1 && re.test(x)) : (c.length === 2 && re.test(c[0]) ? 0 : -1);
+        if (j < 0 || (inside && j !== c.length - 2)) continue;
+        const v = c[j + 1];
+        if (key !== "asp" && /(\b(and|or|with|of|for|at)|[,(+&/-])$/i.test(v)) { o.notes.push(["ô bị cắt", key, v]); continue; }
+        put(key, c[j], v, i);
+      }
+    };
+    tri("voltage", /^Rated voltage line to line$/, ["V"], /^\d{3}\/\d{3}$/); tri("current", /^Rated current$/, ["A"]);
+    duo("phase", /^Phase$/); duo("pf", /^Power factor$/, true);
+    tri("tank", /^Fuel tank capacity$/, ["L"]);
+    duo("asp", /^Aspiration$/); duo("cyl", /^No\. cylinders$/); tri("bore", /^Bore\*Stroke$/, ["mm"], /^\d+(\.\d+)?(\*|× )\d+(\.\d+)?( mm)?$/);
+    duo("compr", /^Compression ratio$/); duo("gov", /^Governor type$/); tri("speed", /^Rated speed$/, ["r/min"], /^\d{4}$/);
+    tri("fuel", /^100% load\(Prime power\)$/, ["L/h", "Kg/h", "kg/h"]); tri("fuel75", /^75% load\(Prime power\)$/, ["L/h", "Kg/h", "kg/h"]);
+    tri("fuel50", /^50% load\(Prime power\)$/, ["L/h", "Kg/h", "kg/h"]);
+    tri("oil", /^Oil capacity$/, ["L"]); tri("coolant", /^Coolant capacity$/, ["L"]);
+    tri("exhTemp", /^Exhause gas temp$/, ["℃"]); tri("backPress", /^Max back pressure$/, ["kPa"]);
+    tri("exhFlow", /^Exhause gas flow$/, ["m³/min", "m3/min", "m³/h", "L/s", "litre/sec", "kg/min", "kg/h"], /^[≥]?\d+(\.\d+)?$/);
+    tri("intakeAir", /^Air flow$/, ["m³/min", "m³/h", "L/s", "L/sec", "litre/sec", "kg/min", "kg/h"], /^[≥]?\d+(\.\d+)?$/);
+    duo("excit", /^Exciter Type$/); duo("ip", /^Protection Grade$/); duo("insul", /^Insulation grade$/); duo("bearing", /^Bearing$/, true);
+    // The engine's power: "| Prime power | KW | 55", or the label cut at a line's end ("| Air/Air Cooling | Prime power" + "| KW | 160");
+    // its net power "| Rated net power(with fan) | Kw | 62" (or "| Rated net power(with | fan)" + "| Kw | 62"), "| Max power(with fan) | Kw | 575".
+    const KW = ["KW", "Kw", "kW"];
+    for (let i = 0; i < L.length; i++) {
+      const c = C(i), nx = C(i + 1), num = (x) => /^\d+(\.\d+)?$/.test(x || "");
+      if (!L[i].startsWith("|")) continue;
+      if (c.length === 3 && c[0] === "Prime power" && KW.includes(c[1]) && num(c[2])) put("engPower:prime", "Prime power", c[2], i, c[1]);
+      else if (c.length >= 2 && c[c.length - 1] === "Prime power" && L[i + 1] && L[i + 1].startsWith("|") && nx.length === 2 && KW.includes(nx[0]) && num(nx[1])) put("engPower:prime", "Prime power", nx[1], i + 1, nx[0], i);
+      if (c.length === 3 && /^(Rated net power\(with fan\)|Max power\(with fan\))$/.test(c[0]) && KW.includes(c[1]) && num(c[2])) put("engPower:net", c[0], c[2], i, c[1]);
+      else if (L[i] === "| Rated net power(with | fan)" && L[i + 1] && L[i + 1].startsWith("|") && nx.length === 2 && KW.includes(nx[0]) && num(nx[1])) put("engPower:net", "Rated net power(with fan)", nx[1], i + 1, nx[0], i);
+    }
+    for (const [k, sp] of got) {
+      if (bad.has(k)) continue;
+      keep(sp.i); if (sp.add != null) keep(sp.add);
+      const { i, add, ...rest } = sp, s = { ...rest, key: k.replace(/:.*$/, "") };
+      (alt.has(s.key) && o.alt ? o.alt.specs : o.specs).push(s);
+    }
+    // The set's frequency: "| Frequency | Hz | 50" (sheetGates checks it against the rated speed).
+    const fq = L.map((l, i) => i).filter((i) => L[i].startsWith("|") && C(i).length === 3 && C(i)[0] === "Frequency" && C(i)[1] === "Hz" && /^(50|60)$/.test(C(i)[2]));
+    if (fq.length === 1) { o.freq = +C(fq[0])[2]; keep(fq[0]); }
+    // Sizes of the open and the enclosed set.
+    const sf = L.findIndex((l) => /^\| Standard Features \|/.test(l));
+    if (sf >= 0) {
+      const bu = L.findIndex((l, i) => i >= sf && /Dimensions\(Basic( \| |\s)unit\)/.test(l));
+      const sil = L.map((l, i) => i).filter((i) => i > sf && /Silent( \| |\s)Type/.test(L[i]));
+      const D = (i) => L[i].startsWith("|") && C(i).length === 3 && C(i)[0] === "L*W*H" && C(i)[1] === "mm" && /^\d+\*\d+\*\d+$/.test(C(i)[2]);
+      const W = (i) => L[i].startsWith("|") && C(i).length === 3 && C(i)[0] === "Weight" && C(i)[1] === "kg" && /^\d+(\.\d+)?$/.test(C(i)[2]);
+      const block = (from, to) => { const d = [], w = []; for (let i = from + 1; i < to; i++) { if (/^\| Max loading/i.test(L[i])) break; if (D(i)) d.push(i); if (W(i)) w.push(i); } return { d, w }; };
+      if (sil.length > 1) o.notes.push(["tờ ghi hai bản có vỏ: không đọc kích thước / khối lượng", "dims", sil.map((i) => L[i]).join(" / ")]);
+      else if (bu >= 0) {
+        const op = block(bu, sil.length ? sil[0] : L.length);
+        const ty = L.findIndex((l, i) => i > bu && i < (sil.length ? sil[0] : L.length) && /(^|\| )Open Type$/.test(l));
+        const builds = [["open", op, [bu, ty]]];
+        if (sil.length) { const nx = L.findIndex((l, i) => i > sil[0] && /^(Warranty\*?|Trailer Option|\| Tra \| iler|Tra)$/.test(l)); builds.push(["enclosed", block(sil[0], nx < 0 ? L.length : nx), [sil[0]]]); }
+        for (const [build, b, marks] of builds) {
+          if (b.d.length > 1 || b.w.length > 1) { o.notes.push(["hai dòng kích thước / khối lượng cùng bản", "dims", build]); continue; }
+          const add = (sp) => (build === "open" ? o.specs : (o.encSpecs = o.encSpecs || [])).push({ ...sp, build });
+          if (b.d.length || b.w.length) [sf, bu, ...marks].filter((x) => x >= 0).forEach(keep);
+          if (b.d.length) { keep(b.d[0]); add({ key: "dims", label: "L*W*H", value: C(b.d[0])[2], unitCell: "mm" }); }
+          if (b.w.length) { keep(b.w[0]); add({ key: "weight", label: "Weight", value: C(b.w[0])[2], unitCell: "kg" }); }
+        }
+      }
+    }
+    o.rows = rows();
+    return o;
+  };
   // PDF đợt 2 (13/12/2026; test `pdf-dot-2.test.mjs`, chữ ở nhánh `pdf-dot-1b/tai`): three one-set sheet layouts, each with its own
   // marker (other suppliers' sheets never match it). Shared: "| label | value" lines (sheetLabels), the power "<kW>KW/<kVA>KVA" of
   // the head, the engine / alternator cells as printed; a unit written in the LABEL ("Displacement (Liter) | 6.7") is `unitCell`.
@@ -5443,6 +5770,10 @@
       { genset: "MYC450(S)-1", engine: "YC6K600-D30", keys: ["disp", "bore"], why: "[mpmc YC6K600-D30] tờ 12.16 L, 129 x 155 ↔ 12.94 L, 129 x 165 (bdadl, fdk, frs, fukangsi, hanyang, liangzi, pengpai, pauway, powerzoo…): mâu thuẫn nguồn, bỏ ô đó" },
       { genset: "MCL450(S)-1", engine: "QSNT-G4X", keys: ["compr"], why: "[mpmc QSNT-G4X] tờ 14:1 ↔ 17:1 longkai-power: mâu thuẫn nguồn, bỏ ô đó" },
       { genset: "MCL575(S)-1", engine: "QSK19-G12", keys: ["compr"], why: "[mpmc QSK19-G12] tờ 15:1 ↔ 13.9:1 longkai-power: mâu thuẫn nguồn, bỏ ô đó" },
+      { genset: "MCL450(S)-1", engine: "QSK19-G14", keys: ["compr"], why: "[mpmc QSK19-G14] tờ 15.8:1 ↔ 17.1:1 longkai-power: mâu thuẫn nguồn, bỏ ô đó (soát #1646)" },
+      { genset: "MCL500(S)-1", engine: "QSK19-G13", keys: ["compr"], why: "[mpmc QSK19-G13] tờ 15.8:1 ↔ 17:1 longkai-power: mâu thuẫn nguồn, bỏ ô đó (soát #1646)" },
+      // QSL8.9-G2: the only other source (longkai n1074, 17.3) was left out by Khoa 13/12/2026; this one waits for Khoa too.
+      { genset: "MCL200(S)-1", engine: "QSL8.9-G2", keys: ["compr"], why: "[mpmc QSL8.9-G2] tờ 17.73:1 ↔ 17.3 longkai-power n1074 (Khoa đã bỏ 13/12): chờ Khoa, bỏ ô đó (soát #1646)" },
       { genset: "MCL750(S)-1", engine: "QSK38-G8", keys: ["compr"], why: "[mpmc QSK38-G8] tờ 15:1 ↔ 14.5:1 longkai-power: mâu thuẫn nguồn, bỏ ô đó" },
       { genset: "MPL400(S)-2", engine: "2206D-E13TAG3", keys: ["compr"], why: "[mpmc 2206D-E13TAG3] tờ 16.3:1 ↔ 15.8:1 pauway-tianjin: mâu thuẫn nguồn, bỏ ô đó" },
     ].map((d) => ({ ...d, khoa: "Khoa 13/12/2026 (PDF đợt 4)" })) });
@@ -5468,7 +5799,11 @@
       const ti = find(/^\| Prime Power \| Standby Power( \||$)/, 0, head);
       if (rated.length && hz.length === 1 && four.length === 1 && ti >= 0) {
         const [a, b, c, d] = four[0].split("|").map(Number);
-        o.power = { prime: { kVA: a, kW: b }, standby: { kVA: c, kW: d } }; o.freq = hz[0];
+        // n1353 MPL450(S)-2 "500 | 400 | 562.5 | 400": more standby kVA than prime, the same kW — the sheet contradicts itself on the
+        // standby pair, so only prime is read (soát #1646).
+        const badStandby = c > a && d === b;
+        o.power = { prime: { kVA: a, kW: b }, ...(badStandby ? {} : { standby: { kVA: c, kW: d } }) }; o.freq = hz[0];
+        if (badStandby) o.notes.push(["tờ tự mâu thuẫn: standby kVA lớn hơn prime mà kW bằng prime, không đọc standby", "power.standby", four[0]]);
         keep(ti); rated.forEach(([, i]) => keep(i));
       } else o.notes.push(["dòng định mức khác mẫu", "power", rated.map(([, i]) => L[i]).join(" ¦ ")]);
       const e1 = find(/^\| Engine \| \S+$/, 0, head);
@@ -5642,10 +5977,109 @@
   const isPageNo = (n) => (n >= 101 && n <= 999) || (n >= 10001 && n <= 19999);
   const isSheetNo = (n) => (n >= 1001 && n <= 1999) || (n >= 20001 && n <= 29999);
   // The format of one stored table (null: not on the list).
-  const sheetFormatOf = (s, t) => SHEET_FORMATS.find((x) => x.supplierId === s.id && isSheetNo(+t.n) && x.title.test(String(t.title || "").trim())) || null;
+  // (`owns`, PDF đợt 1a westinpower: an earlier table of the same title read by crawl-datasheets is not the format's.)
+  const sheetFormatOf = (s, t) => SHEET_FORMATS.find((x) => x.supplierId === s.id && isSheetNo(+t.n) && x.title.test(String(t.title || "").trim()) && (!x.owns || x.owns(t))) || null;
   // For sheet-datasheets.mjs: the reading of a whole sheet (its pdfText lines), or null.
   // A supplier may have more than one format (PDF đợt 1: kaihua's HC and KH sheets): the first that reads the sheet.
   const sheetPick = (supplierId, lines) => { for (const f of SHEET_FORMATS.filter((x) => x.supplierId === supplierId)) { const o = SHEET_PICK[f.format](lines); if (o) return o; } return null; };
+  // PDF đợt 1a (tiếp), westinpower (westinpower.com, 151 sheets "Excellent Power Solution" / "| TP2500T | 50Hz POWERED BY PERKINS
+  // SERIES" / "TECHNICAL SPECIFICATIONS" / "DIESEL GENERATING SET 400/230V-50Hz-3Phase"): the set is the head's model and "| Model |
+  // TP2500T" the same; the head's Hz and the "DIESEL GENERATING SET …-50Hz-…" line the same. Set lines "| label | unit | value"
+  // ("| Power(ESP) | kVA/kw | 2500/2000", "| Rated Current | A | 3609"); sizes "| Open Type | 6010mm*2200mm*2783.5mm | 13621 Kg" /
+  // "| Silent Type | …". Engine: "| Diesel Engine: PERKINS , 4016-61TRG3 | …" (STANDARDS block) and the "| Model |" line under
+  // "ENGINE Specification" the same code (else not read); alternator: "| Alternator: STAMFORD, S7L1D-J41 | …" and "| Type |" under
+  // "ALTERNATOR Specification" the same. Then "| label | value" lines of the engine / alternator pages; the fuel per load as the
+  // cell writes it ("| Fuel consumption75% (of the Prime Power) | 344L", its "| / | h" not joined: the earlier table's reading).
+  // Not read: "Fuel Tank Capacity" (N/A on the next line), noise "Silent Type: 85±2", the DEIF controller pages (a controller
+  // sheet, no set), the gas sets "R…PT", "TP700L50Hz POWERED …" (no cell break), a sheet whose 50 Hz link holds a 60 Hz sheet.
+  // `owns`: the 148 tables crawl-datasheets read earlier from the same sheets carry the same "Datasheet: TP…" title (rows from
+  // "| Model | TP2500T"); a table is this format's only when its rows are this reader's (first kept line "Excellent Power
+  // Solution"), so an earlier table not read again (two sheets of one set, a sheet this reader does not read) keeps its reading.
+  // `shape`: "4603mm*1978mm*2448mm" (a unit after each figure, which SPEC.dims does not take) and "12/60° V", "6/ L" (count / bank
+  // angle, layout) as the sheet writes them; spec-norm reads both (three figures in mm; the count with the angle taken out).
+  SHEET_FORMATS.push({ supplierId: "westinpower", format: "westinpowerT", parts: true, title: /^Datasheet: T[A-Z]*\d+[A-Z]*(?:-\d)?$/,
+    shape: { dims: /^\d+(\.\d+)? ?mm ?[*×] ?\d+(\.\d+)? ?mm ?[*×] ?\d+(\.\d+)? ?mm$/, cyl: /^\d{1,2} ?\/ ?(\d{2}° ?)?[VL]$/ },
+    owns: (t) => String(((t && t.rows) || [])[0] || "").trim() === "Excellent Power Solution" });
+  SHEET_PICK.westinpowerT = (lines) => {
+    const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    const top = L.findIndex((l) => /^\|? ?T[A-Z]*\d+[A-Z]*(?:-\d)? \|? ?(50|60)Hz POWERED BY \S+ SERIES$/.test(l));
+    if (top < 0 || L[top - 1] !== "Excellent Power Solution" || L[top + 1] !== "TECHNICAL SPECIFICATIONS") return null;
+    const hm = L[top].match(/^\|? ?(T[A-Z]*\d+[A-Z]*(?:-\d)?) \|? ?(50|60)Hz /), dg = (L[top + 2] || "").match(/^DIESEL GENERATING SET \S+-(50|60)Hz-3Phase$/);
+    if (!dg || dg[1] !== hm[2]) return null;
+    const cell2 = (re, from = 0, to = L.length) => { const hits = L.map((l, k) => k).filter((k) => k >= from && k < to && L[k].startsWith("|") && re.test(cellsOf(L[k])[0])); return hits; };
+    const mi = cell2(/^Model$/, top, top + 6);
+    if (mi.length !== 1 || cellsOf(L[mi[0]]).length !== 2 || cellsOf(L[mi[0]])[1] !== hm[1]) return null;
+    o.genset = hm[1]; o.setLine = L[mi[0]]; o.freq = +hm[2];
+    [top - 1, top, top + 1, top + 2, mi[0]].forEach(keep);
+    const ei = L.indexOf("ENGINE Specification"), ai = L.findIndex((l) => /^\|? ?ALTERNATOR \|? ?Specification$/.test(l));
+    if (ei < 0 || ai < ei) return null;
+    keep(ei); keep(ai);
+    // "| label | unit | value" of the set page (before the engine page).
+    const tri = (label, unit, shape) => { const h = cell2(label, 0, ei).filter((k) => cellsOf(L[k]).length === 3 && [].concat(unit).includes(cellsOf(L[k])[1]) && shape.test(cellsOf(L[k])[2])); return h.length === 1 ? { i: h[0], label: cellsOf(L[h[0]])[0], u: cellsOf(L[h[0]])[1], v: cellsOf(L[h[0]])[2] } : null; };
+    const pw = (x) => { const m = x && x.v.match(/^(\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/); return m ? { kVA: +m[1], kW: +m[2] } : null; };
+    const esp = tri(/^Power\(ESP\)$/, "kVA/kw", /\//), prp = tri(/^Power\(PRP\)$/, "kVA/kw", /\//);
+    if (pw(esp) || pw(prp)) { o.power = {}; if (pw(esp)) { o.power.standby = pw(esp); keep(esp.i); } if (pw(prp)) { o.power.prime = pw(prp); keep(prp.i); } }
+    // (the speed is read once, from the engine page; "| Rated Voltage | V | 4" / "| 24": cut or the starter's, not read)
+    // ("| Starter Voltage | V | 24": the starting system's; "| Fuel Consumption | g/kWh | 192g/kWh", "| L / h | 547 L / h": the
+    // unit cell as written, the value as written.)
+    for (const [key, label, unit, shape] of [["voltage", /^Rated Voltage$/, "V", /^\d{3}$/], ["current", /^Rated Current$/, "A"], ["elecv", /^Starter Voltage$/, "V", /^\d{2}$/],
+      ["fuel", /^Fuel Consumption$/, ["Litre/hour", "L / h", "L/h", "g/kWh"], /^\d+(\.\d+)? ?(g\/kWh|L \/ h)?$/]]) {
+      const x = tri(label, unit, shape || /^\d+(\.\d+)?$/);
+      if (x) { keep(x.i); o.specs.push({ key, label: x.label, value: x.v, unitCell: x.u }); }
+    }
+    const pf = cell2(/^Power Factor$/, 0, ei).filter((k) => cellsOf(L[k]).length === 2);
+    if (pf.length === 1 && /^0\.\d+$/.test(cellsOf(L[pf[0]])[1])) { keep(pf[0]); o.specs.push({ key: "pf", label: "Power Factor", value: cellsOf(L[pf[0]])[1] }); }
+    for (const [re, build] of [[/^Open Type$/, "open"], [/^Silent Type$/, "enclosed"]]) {
+      const h = cell2(re, 0, ei).filter((k) => cellsOf(L[k]).length === 3);
+      if (h.length !== 1) continue;
+      const [, d, w] = cellsOf(L[h[0]]), add = (sp) => (build === "open" ? o.specs : (o.encSpecs = o.encSpecs || [])).push({ ...sp, build });
+      const dOk = /^\d+(\.\d+)? ?mm ?[*×] ?\d+(\.\d+)? ?mm ?[*×] ?\d+(\.\d+)? ?mm$/.test(d), wOk = /^\d+(\.\d+)? (Kg|kg)$/.test(w);
+      if (dOk || wOk) keep(h[0]);
+      if (dOk) add({ key: "dims", label: cellsOf(L[h[0]])[0], value: d });
+      if (wOk) add({ key: "weight", label: cellsOf(L[h[0]])[0], value: w });
+    }
+    // Engine and alternator codes: the STANDARDS block and the part page, the same.
+    // ("Diesel Engine:PERKINS , 4008TAG2A", "Alternator: LEROY SOMER, LSA50.2 L8": make, comma, code as written)
+    const de = L.findIndex((l, k) => k < ei && /^\| Diesel Engine: ?\S/.test(l)), da = L.findIndex((l, k) => k < ei && /^\| Alternator: ?\S/.test(l));
+    const dem = de >= 0 && cellsOf(L[de])[0].match(/^Diesel Engine: ?([^,]+?) ?, ?(\S.*)$/), dam = da >= 0 && cellsOf(L[da])[0].match(/^Alternator: ?([^,]+?) ?, ?(\S.*)$/);
+    const em = cell2(/^Model$/, ei, ai).filter((k) => cellsOf(L[k]).length === 2), am = cell2(/^Type$/, ai).filter((k) => cellsOf(L[k]).length === 2);
+    // ("1106A－70TAG4", a full-width hyphen in both places: the code NFKC, "1106A-70TAG4", as the earlier crawl-datasheets table read it)
+    if (dem && em.length === 1 && cellsOf(L[em[0]])[1] === dem[2]) { o.engine = dem[2].normalize("NFKC"); o.brand = dem[1]; o.line = L[em[0]]; keep(de); keep(em[0]); }
+    else o.notes.push(["mã động cơ hai chỗ khác nhau", "engine", `${dem && dem[2]} / ${em.map((k) => cellsOf(L[k])[1]).join(" / ")}`]);
+    // (a space only, "LSA 50.2 L8" / "LSA50.2 L8", "UCI274F" / "UCI 274F": one code, keyOf; the part page's spelling)
+    if (dam && am.length >= 1 && keyOf(cellsOf(L[am[0]])[1]) === keyOf(dam[2])) { o.alt = { model: cellsOf(L[am[0]])[1], brand: dam[1], specs: [] }; keep(da); keep(am[0]); }
+    else if (dam || am.length) o.notes.push(["mã đầu phát hai chỗ khác nhau", "alt", `${dam && dam[2]} / ${am.map((k) => cellsOf(L[k])[1]).join(" / ")}`]);
+    const S = [[/^ENGINE Specification$/, "engine"], [/^\|? ?ALTERNATOR \|? ?Specification$/, "alternator"], [/^(Exhaust System|Fuel System|Oil system|Air intake|Coolant System)$/, "engine"],
+      [/^FEATURES$/, null], [/^Note: All data sheets/, null]];
+    const D = [
+      ["engine", "speed", /^Engine speed Rated$/], ["engine", "cyl", /^Cylinder \/Arrangement$/], ["engine", "disp", /^Displacement$/],
+      ["engine", "bore", /^Bore and Stroke$/], ["engine", "compr", /^Compression ratio$/], ["engine", "gov", /^Governor : type$/],
+      ["engine", "exhTemp", /^Exhaust temperature$/], ["engine", "backPress", /^Max back pressure$/], ["engine", "oil", /^Total oil capacity w\/filters$/],
+      ["engine", "coolant", /^Radiator & engine capacity$/], ["engine", "freg", /^Frequency regulation , steady state$/],
+      // (the fuel cells as written: "344L" over "| / | h", "288" over "| L | /" + "h", "192g/kWh", "547 L / h"; the 100% one only
+      // when the set page writes none)
+      ["engine", "asp", /^Aspiration and Cooling$/], ["engine", "intakeAir", /^Engine air flow$/],
+      ["engine", "fuel", /^Fuel consumption100% \(of the Prime Power\)$/], ["engine", "fuel75", /^Fuel consumption75% \(of the Prime Power\)$/],
+      ["engine", "fuel50", /^Fuel consumption50% \(of the Prime Power\)$/],
+      ["alternator", "poles", /^Pole$/], ["alternator", "bearing", /^Bearing$/], ["alternator", "excit", /^Exciter type$/],
+      ["alternator", "insul", /^lnsulation : class , temperature rise$/], ["alternator", "ip", /^Degree of protection$/], ["alternator", "avr", /^AVR model$/],
+      ["alternator", "altitude", /^Altitude$/], ["alternator", "pitch", /^Winding Pitch$/], ["alternator", "wires", /^Winding Leads$/],
+    ].map(([part, key, label]) => ({ part, key, label, ...(key === "intakeAir" ? { value: /\d[^|]*[a-z³]/i } : {}) }));
+    // (intakeAir: a figure with its unit; the cut cell "1." over "1.5m3/s" is not read, sua-3-nhan-thong-so câu 2)
+    const setFuel = o.specs.some((sp) => sp.key === "fuel");
+    o.specs.push(...sheetLabels(L, D, S, keep, o.notes).filter((sp) => !(setFuel && sp.key === "fuel")));
+    // The set page's "| Rated rotation speed | r/min | 1500" against the engine page's speed: two figures → neither (TP880L n1064
+    // "1191" / "1500 RPM", Khoa 20/11/2026: the speed left out).
+    const rs = cell2(/^Rated rotation speed$/, 0, ei).filter((k) => cellsOf(L[k]).length === 3 && cellsOf(L[k])[1] === "r/min");
+    const es = o.specs.find((sp) => sp.key === "speed");
+    if (rs.length === 1) {
+      keep(rs[0]);
+      const v = cellsOf(L[rs[0]])[2];
+      if (es && (v.match(/\d+/) || [])[0] !== (es.value.match(/\d+/) || [])[0]) { o.notes.push(["tốc độ hai trang khác nhau: không đọc", "speed", `${v} / ${es.value}`]); o.specs.splice(o.specs.indexOf(es), 1); }
+    }
+    o.rows = rows();
+    return o;
+  };
   // The record of one listed sheet: the engine (make, model, cylinders, displacement, bore × stroke) with the set's power.
   function sheetRecords(s, x, t, ti, note) {
     const o = SHEET_PICK[x.format](t.rows || []), title = String(t.title || "").trim();
@@ -5741,6 +6175,13 @@
   // 1500 / 3000 rpm at 50 Hz, 1800 / 3600 at 60 Hz (else speed AND frequency are left out); 2–60 kg per kVA; each size 300–16000
   // mm; cylinders × π/4 × bore² × stroke within 5 % of the displacement (else the three are left out); cylinders = the "12V" of
   // the engine code. Returns the frequency to keep.
+  // Sheets whose bore × stroke is the misprint, not the cylinders / displacement (điều phối 13/12/2026 theo soát #1628 mục 1): only
+  // the bore cell is left out. Key: supplier + n + engine + the bore value word for word (a sheet read again lapses).
+  //   westinpower n1022 TY1375Z (YC6C1660-D30): "6/ L", "39.58 L", "152mm×180 mm" → 19.60 L; fdk-energy n1176, frs-shenyang n103,
+  //   fukangsi-yangzhou n2002, pengpai-yangzhou n129 write 200 × 210 for this engine, and 6 × π/4 × 200² × 210 = 39.58 L.
+  const SHEET_BORE_ONLY = [
+    { supplierId: "westinpower", n: 1022, model: "YC6C1660-D30", bore: "152mm×180 mm", why: "4 NCC khác ghi 200×210 cho YC6C1660-D30 (fdk-energy n1176, frs-shenyang n103, fukangsi-yangzhou n2002, pengpai-yangzhou n129), xi lanh + dung tích của tờ khớp số đó" },
+  ];
   function sheetGates(specs, o, power, rec, note) {
     const drop = (sp, why) => { const i = specs.indexOf(sp); if (i >= 0) { specs.splice(i, 1); note(null, "tờ: số trái luật kiểm chéo", `${sp.key} ${sp.value}: ${why}`); } };
     const fig = (sp) => { const m = sp && String(sp.value).replace(",", ".").match(/\d+(?:\.\d+)?/); return m ? +m[0] : null; };
@@ -5749,7 +6190,9 @@
     const fuels = [["fuel", 1], ["fuel75", 0.75], ["fuel50", 0.5]].map(([k, ld]) => [one(k)[0], ld]).filter(([sp]) => sp && /l\/h|lit(re|er)\/h/i.test(`${sp.value} ${sp.unitCell || ""}`));
     for (const [sp, ld] of fuels) { const r = setKW ? fig(sp) / (setKW * ld) : null; if (r != null && (r < 0.15 || r > 0.6)) drop(sp, `${r.toFixed(2)} L/kWh ở ${setKW} kW × ${ld}`); }
     const f3 = ["fuel", "fuel75", "fuel50"].map((k) => one(k)[0]);
-    if (f3.every(Boolean) && !(fig(f3[0]) > fig(f3[1]) && fig(f3[1]) > fig(f3[2]))) for (const sp of f3) drop(sp, "100 % > 75 % > 50 % không đúng");
+    // (litres an hour fall with the load; grams per kWh do not: westinpower "192g/kWh / 195g/kWh / 211g/kWh" is no error)
+    const perKWh = (sp) => /g\s*\/\s*kw\.?h/i.test(`${sp.value} ${sp.unitCell || ""}`);
+    if (f3.every(Boolean) && !f3.some(perKWh) && !(fig(f3[0]) > fig(f3[1]) && fig(f3[1]) > fig(f3[2]))) for (const sp of f3) drop(sp, "100 % > 75 % > 50 % không đúng");
     const v = one("voltage")[0], V = v ? fig(v) : null;
     for (const sp of one("current")) {
       const I = fig(sp), ok = [P.standby, P.prime].some((p) => p && p.kVA && V && Math.abs(I / ((p.kVA * 1000) / (Math.sqrt(3) * V)) - 1) <= 0.04);
@@ -5775,12 +6218,16 @@
     const cyl = one("cyl")[0], bore = one("bore")[0], disp = one("disp")[0];
     const vm = String(rec.model || "").match(/(?:^|[^\d])(8|10|12|16|18|20)V/i);
     if (cyl && vm && fig(cyl) !== +vm[1]) drop(cyl, `mã động cơ ${rec.model} ghi ${vm[1]} xi lanh`);
-    const bm = bore && String(bore.value).match(/(\d+(?:\.\d+)?)\s*[×xX*]\s*(\d+(?:\.\d+)?)/), c2 = one("cyl")[0];
+    // "115 mm ×149 mm", "152mm×180 mm" (westinpower: a "mm" between the figure and the sign; soát #1628 mục 1: without it the
+    // rule never ran on that supplier).
+    const bm = bore && String(bore.value).match(/(\d+(?:\.\d+)?)\s*(?:mm)?\s*[×xX*]\s*(\d+(?:\.\d+)?)/i), c2 = one("cyl")[0];
     // The unit may be in the value ("2.5 L") or in a cell of its own (`unitCell`: voltgentIR "Displacement (L) | 2.5", soát #1618).
     const dU = disp ? `${disp.value} ${disp.unitCell || ""}` : "";
     if (c2 && bm && disp && /l/i.test(dU) && !/cc|ml/i.test(dU)) {
-      const L = fig(c2) * Math.PI / 4 * (+bm[1]) ** 2 * (+bm[2]) / 1e6, d = fig(disp);
-      if (Math.abs(L / d - 1) > 0.05) for (const sp of [c2, bore, disp]) drop(sp, `${fig(c2)} × π/4 × ${bm[1]}² × ${bm[2]} = ${L.toFixed(2)} L ≠ ${d} L`);
+      const L = fig(c2) * Math.PI / 4 * (+bm[1]) ** 2 * (+bm[2]) / 1e6, d = fig(disp), why = `${fig(c2)} × π/4 × ${bm[1]}² × ${bm[2]} = ${L.toFixed(2)} L ≠ ${d} L`;
+      const only = Math.abs(L / d - 1) > 0.05 && SHEET_BORE_ONLY.find((x) => x.supplierId === rec.supplierId && x.n === +rec.n && x.model === rec.model && x.bore === String(bore.value));
+      if (only) drop(bore, `${why}; ngoại lệ SHEET_BORE_ONLY: ${only.why}`);
+      else if (Math.abs(L / d - 1) > 0.05) for (const sp of [c2, bore, disp]) drop(sp, why);
     }
     return freq;
   }
@@ -6779,18 +7226,10 @@
       ["pengpai-yangzhou", 126, "PPDL-V250", "| PPDL-V250 | 250/312.5 | 沃尔沃遍达 | TAD1341GE | 6 | 9.36 | 34 | ≤210 | 2900*1100*1600 | 2450"],
       ["pengpai-yangzhou", 126, "PPDL-V280", "| PPDL-V280 | 280/350 | 沃尔沃遍达 | TAD1342GE | 6 | 9.36 | 34 | ≤210 | 2900*1100*1600 | 2450"]].map(([supplierId, n, genset, line]) => (
       { supplierId, n, genset, line, act: "dropspec", keys: ["disp"], khoa: "Khoa 20/11/2026", why: "nguồn ghi 9.36 L (dung tích TAD940GE / TAD941GE) cho động cơ Volvo Penta D13 (12,8 L): bỏ riêng dung tích" })),
-    // longkai n1158 / n1159 / n1016 (bo-doc-tieu-hao): decided by the coordinator 21/11/2026, Khoa informed. Unread before "N in line"
-    // was read; left unread, no figure written in its place. Still open: n1158's 19 L + 159*159 (another engine's set; the bore is still read, as zhengchi n162's).
-    ...[[1158, "LG1600WP", "| No. cylinders | 6 in line", "20M33D2020E310: tờ ghi 6 xi lanh, 159*159, 19 L (6 × π/4 × 159² × 159 = 18,94 L: bộ số của động cơ khác); aosif, hanyang-weifang, yunding-jiangsu ghi 20 xi lanh, 65.4 L (20 × π/4 × 150² × 185 = 65,38 L)"],
-      [1159, "LG1800WP", "| No. cylinders | 6 in line", "20M33D2210E310: tờ ghi 150*185, 65.4 L; 6 xi lanh = 19,62 L, 20 xi lanh = 65,38 L; aosif, hanyang-weifang, yunding-jiangsu ghi 20 xi lanh"],
-      [1016, "LG350SC", "| No. cylinders | 12 in line", "SC25G610D2: số 12 đúng (12 × π/4 × 135² × 150 = 25,76 L) và đã đủ phiếu 12 từ NCC khác; bỏ vì KIỂU \"in line\" trái 8 NCC ghi V"]].map(([n, genset, line, why]) => (
-      { supplierId: "longkai-power", n, genset, line, act: "dropspec", keys: ["cyl"], khoa: "điều phối 21/11/2026", why: `${why}: bỏ riêng xi lanh, giữ dòng` })),
-    // longkai n1053 / n1069 / n1144 (bo-doc-tieu-hao-3): the sheet's title names one engine, its body is another engine's set, so its
-    // fuel figures left the row out of tenders on another engine's numbers. `line` is the sheet's title: an n holds several sheets.
-    ...[[1053, "LG48C", "QSB3.9-G2", ["cyl", "disp", "bore", "fuel", "fuel75", "fuel50"], "tờ QSB3.9-G2 ghi 6 in line, 5.9 L, net 96 kW, 26 L/h cho Prime 48 kW (0,54 L/kWh): bộ số của động cơ 5.9 L"],
-      [1069, "LG120C", "QSB6.7-G3", ["disp", "bore", "fuel", "fuel75", "fuel50"], "tờ QSB6.7-G3 ghi 5.9 L, 102*120: bộ số của động cơ 5.9 L"],
-      [1144, "LG520WP", "6M33D633E200", ["cyl", "disp", "bore", "fuel", "fuel75", "fuel50"], "tờ 6M33D633E200 (Prime 520 kW) ghi V 12, 18.9 L, 159*159, Prime 536 kW: bộ số của động cơ khác"]].map(([n, genset, model, keys, why]) => (
-      { supplierId: "longkai-power", n, genset, line: `| POWER YOUR FUTURE | ${model}`, act: "dropspec", keys, khoa: "điều phối 21/11/2026", why: `${why}: bỏ các số đó, giữ dòng` })),
+    // longkai n1158 / n1159 / n1016 (bo-doc-tieu-hao, xi lanh) and n1053 / n1069 / n1144 (bo-doc-tieu-hao-3, tờ thân khác động cơ),
+    // decided by the coordinator 21/11/2026: since the re-reading of PDF đợt 1a (13/12/2026) the `drop` of SHEET_FORMATS longkaiLG
+    // (LONGKAI_DROP), same set + engine + keys.
+    // (Since 13/12/2026 the n1064 sheet is not loaded: TP880L gave way to TP880T by T → L → Z. Kept for a reload of that sheet.)
     // westinpower n1064 TP880L (a PDF table written down the page): "Rated rotation speed 1191 r/min"; the same PDF writes "Engine speed Rated 1500 RPM" on page 2.
     { supplierId: "westinpower", n: 1064, genset: "TP880L", line: "| Rated rotation speed | r/min | 1191", act: "dropspec", keys: ["speed"], khoa: "Khoa 20/11/2026", why: "nguồn ghi tốc độ 1191 v/p (trang 2 cùng PDF ghi 1500 RPM): bỏ riêng tốc độ, không lấy số trang 2 thay" },
     // huipu-power n105 HP-P1330 / n106 HP-V280, HP-V400 (Khoa duyệt 20/11/2026, cùng kiểu "458" của jlmech):
@@ -6923,17 +7362,6 @@
     { supplierId: "jiangchai-xuzhou", n: 106, genset: "J20V440M", line: "| J20V440M | 400 | 440 | 沃尔沃 | TAD1651GE | 720 | 8 | 3.3*1.16*2 | 3330 | 详细", act: "dropspec", keys: ["fuel"], khoa: "Khoa 24/11/2026", why: "[jiangchai-xuzhou n106] cột \"油耗（L/H）\" của nguồn ghi \"8\" (chép số kW dự phòng / gõ sai): bỏ riêng tiêu hao" },
     { supplierId: "jiangchai-xuzhou", n: 109, genset: "J20Y90M", line: "| J20Y90M | 85 | 90 | 广西玉柴 | YCD4Y33H6-135 | 153 | 90 | 2.2*0.84*1.38 | 1150 | 详细", act: "dropspec", keys: ["fuel"], khoa: "Khoa 24/11/2026", why: "[jiangchai-xuzhou n109] cột \"油耗（L/H）\" của nguồn ghi \"90\" (chép số kW dự phòng / gõ sai): bỏ riêng tiêu hao" },
     { supplierId: "jlmech-wuhan", n: 104, genset: "JL-320GF", line: "| JL-320GF | 320 | 400 | 576 | YC6MJ48DL-D20 | 6 | 131*145 | 11.73 | 28 | 215 | 200*1200*1750 | 3100", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[jlmech-wuhan n104] nguồn ghi kích thước \"200*1200*1750\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
-    { supplierId: "longkai-power", n: 1085, genset: "LG288C", line: "| 100% load(Prime power) | L/h | 18.3", act: "dropspec", keys: ["fuel","fuel75","fuel50"], khoa: "Khoa 24/11/2026", why: "[longkai-power n1085] nguồn ghi tiêu hao \"18.3\" L/h cho tổ máy LG288C (≈ 0,06 L/kWh, không hợp công suất): bỏ riêng tiêu hao" },
-    { supplierId: "longkai-power", n: 1085, genset: "LG288C", line: "| 50% load(Prime power) | L/h | 9.1", act: "dropspec", keys: ["fuel","fuel75","fuel50"], khoa: "Khoa 24/11/2026", why: "[longkai-power n1085] nguồn ghi tiêu hao \"9.1\" L/h cho tổ máy LG288C (≈ 0,06 L/kWh, không hợp công suất): bỏ riêng tiêu hao" },
-    { supplierId: "longkai-power", n: 1055, genset: "LG288C", line: "| 50% load(Prime power) | L/h | 9.1", act: "dropspec", keys: ["fuel","fuel75","fuel50"], khoa: "Khoa 24/11/2026", why: "[longkai-power n1055, chép nguyên văn dòng của n1085] nguồn ghi tiêu hao \"9.1\" L/h cho tổ máy LG288C (≈ 0,06 L/kWh, không hợp công suất): bỏ riêng tiêu hao" },
-    { supplierId: "longkai-power", n: 1056, genset: "LG288C", line: "| 50% load(Prime power) | L/h | 9.1", act: "dropspec", keys: ["fuel","fuel75","fuel50"], khoa: "Khoa 24/11/2026", why: "[longkai-power n1056, chép nguyên văn dòng của n1085] nguồn ghi tiêu hao \"9.1\" L/h cho tổ máy LG288C (≈ 0,06 L/kWh, không hợp công suất): bỏ riêng tiêu hao" },
-    { supplierId: "longkai-power", n: 1085, genset: "LG288C", line: "| 75% load(Prime power) | L/h | 13.8", act: "dropspec", keys: ["fuel","fuel75","fuel50"], khoa: "Khoa 24/11/2026", why: "[longkai-power n1085] nguồn ghi tiêu hao \"13.8\" L/h cho tổ máy LG288C (≈ 0,06 L/kWh, không hợp công suất): bỏ riêng tiêu hao" },
-    { supplierId: "longkai-power", n: 1104, genset: "LG520C", line: "| 100% load(Prime power) | L/h | 38.4", act: "dropspec", keys: ["fuel","fuel75","fuel50"], khoa: "Khoa 24/11/2026", why: "[longkai-power n1104] nguồn ghi tiêu hao \"38.4\" L/h cho tổ máy LG520C (≈ 0,06 L/kWh, không hợp công suất): bỏ riêng tiêu hao" },
-    { supplierId: "longkai-power", n: 1104, genset: "LG520C", line: "| 50% load(Prime power) | L/h | 20.8", act: "dropspec", keys: ["fuel","fuel75","fuel50"], khoa: "Khoa 24/11/2026", why: "[longkai-power n1104] nguồn ghi tiêu hao \"20.8\" L/h cho tổ máy LG520C (≈ 0,06 L/kWh, không hợp công suất): bỏ riêng tiêu hao" },
-    { supplierId: "longkai-power", n: 1104, genset: "LG520C", line: "| 75% load(Prime power) | L/h | 29.2", act: "dropspec", keys: ["fuel","fuel75","fuel50"], khoa: "Khoa 24/11/2026", why: "[longkai-power n1104] nguồn ghi tiêu hao \"29.2\" L/h cho tổ máy LG520C (≈ 0,06 L/kWh, không hợp công suất): bỏ riêng tiêu hao" },
-    { supplierId: "longkai-power", n: 1107, genset: "LG600C", line: "| Displacement | Liquid | 37.8", act: "dropspec", keys: ["fuel","fuel75","fuel50"], khoa: "Khoa 24/11/2026", why: "[longkai-power n1107] nguồn ghi tiêu hao \"37\" L/h cho tổ máy LG600C (≈ 0,06 L/kWh, không hợp công suất): bỏ riêng tiêu hao" },
-    { supplierId: "longkai-power", n: 1107, genset: "LG600C", line: "| 50% load(Prime power) | L/h | 19.3", act: "dropspec", keys: ["fuel","fuel75","fuel50"], khoa: "Khoa 24/11/2026", why: "[longkai-power n1107] nguồn ghi tiêu hao \"19.3\" L/h cho tổ máy LG600C (≈ 0,06 L/kWh, không hợp công suất): bỏ riêng tiêu hao" },
-    { supplierId: "longkai-power", n: 1107, genset: "LG600C", line: "| 75% load(Prime power) | L/h | 27.5", act: "dropspec", keys: ["fuel","fuel75","fuel50"], khoa: "Khoa 24/11/2026", why: "[longkai-power n1107] nguồn ghi tiêu hao \"27.5\" L/h cho tổ máy LG600C (≈ 0,06 L/kWh, không hợp công suất): bỏ riêng tiêu hao" },
     { supplierId: "pengpai-yangzhou", n: 116, genset: "PPDL-C300", line: "| PPDL-C300 | 300/375 | 东风康明斯 | 6ZTAA13-G3 | 6 | 13 | 40 | ≤205 | 3000*1150*170 | 3200", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[pengpai-yangzhou n116] nguồn ghi kích thước \"3000*1150*170\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
     { supplierId: "pengpai-yangzhou", n: 116, genset: "PPDL-C310", line: "| PPDL-C310 | 310/387.5 | 重庆康明斯 | NTA855-G4 | 6 | 14 | 39 | ≤206 | 3100*1050*185 | 2900", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[pengpai-yangzhou n116] nguồn ghi kích thước \"3100*1050*185\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
     { supplierId: "pengpai-yangzhou", n: 104, genset: "PPDL-LZ1300", line: "| PPDL-LZ1300 | 1200/1300 | 上海菱重 | S16R-PTA-C | 16 | 65.4 | 204 | ≤310 | 5382×2486×2931 | 11000", act: "dropspec", keys: ["fuel"], khoa: "Khoa 24/11/2026", why: "[pengpai-yangzhou n104] cột \"燃油消耗 (g/kw.h)\" ghi \"≤310\" (ngoài 150–300 g/kWh, bảng mẫu chép chung của bdadl / fukangsi / pengpai): bỏ riêng tiêu hao" },
@@ -7380,6 +7808,19 @@
     {"supplierId": "green-power-generators", "n": 108, "genset": "GP630 A/H", "line": "| GP630 A/H | O | 567 | 627 | DP180LA | E | 10 | 94.2 | 320 | 3400 | 1400 | 2100 | 3970 | | | |", "act": "dropspec", "keys": ["cyl"], "khoa": "Khoa 08/12/2026 (điều phối, đo top 30 #1343)", "why": "[green-power n108 GP630 A/H] mã động cơ theo tờ riêng là DP158CC; xi lanh / dung tích của bảng tổng là của mã khác (DP180LA) và tờ DP158CC đã bị bỏ hai số này: để trống"},
     {"supplierId": "green-power-generators", "n": 108, "genset": "GP700 A/H", "line": "| GP700 A/H | O | 640 | 710 | DP180LB | E | 10 | 103.8 | 320 | 3400 | 1400 | 2100 | 4000 | | | |", "act": "dropspec", "keys": ["cyl"], "khoa": "Khoa 08/12/2026 (điều phối, đo top 30 #1343)", "why": "[green-power n108 GP700 A/H] mã động cơ theo tờ riêng là DP158CD; xi lanh / dung tích của bảng tổng là của mã khác (DP180LB) và tờ DP158CD đã bị bỏ hai số này: để trống"}
   ];
+  // cgm-italia catalog 2026 (n5001, catalog-cgm.mjs): mã động cơ in sai so với dòng web n101 của CÙNG tổ máy (Khoa 13/12/2026 qua điều
+  // phối, #1632: "Ngoại lệ sửa cho đúng"; test `catalog-cgm.test.mjs`). Căn cứ kiểm được: cùng model, cùng công suất prime / stand-by
+  // kVA / kW, mọi ô số liệu khác (M/E, cấp khí thải, tiêu hao ¾ tải, bồn, mã / kg / kích thước bản trần và bản vỏ, dB(A), tủ) trùng dòng
+  // web (e80F, e100F 17 ô; 30B 16 ô, web không ghi tiêu hao). Mã đúng là mã của dòng web; chữ in gốc giữ trong rows / sources/cgm-italia/5001.md.
+  // Nhờ vậy dòng catalog vào đúng cấu hình của dòng web, không thành cấu hình thứ hai. 2500CU "QKS60G23" KHÔNG sửa (Khoa 13/12/2026:
+  // giữ như in, đánh dấu nghi in sai: 17 NCC khác ghi "QSK60-G23" cho tổ 2500 / 2000 prime, 2750 / 2200 stand-by như 2500CU; "QKS" không NCC
+  // nào khác ghi; cgm không có dòng web / tờ 2500CU).
+  const CGM_CATALOG_SUA = [
+    ["e80F", "| e80F | 80 | 64 | 88 | 70,4 | N45TE1P | E | 3A | 15,1 | 120 | B100 | 1.135 | 2100x1000x1800 | C100 | 1.390 | 2300x1085x1670 | 69 | QM100 | QA100", "N45TE1P", "N45TE1P.S550", "FPT N45TE1P.S550"],
+    ["e100F", "| e100F | 100 | 80 | 110 | 88 | N45TE2P | E | 3A | 18,8 | 120 | B100 | 1.155 | 2100x1000x1800 | C100 | 1.410 | 2300x1085x1670 | 69 | QM100 | QA100", "N45TE2P", "NEF45TE2P.S550", "FPT NEF45TE2P.S550"],
+    ["30B", "| 30B | 30 | 24 | 33 | 26,4 | 4M6G6D0/S | E | 0 | 7,1 | 100 | B50 | 610 | 1650x850x1600 | C30 | 785 | 1800x885x1335 | 69 | QM45 | QA60", "4M6G6D0/S", "4M06G6D0/S", "4M06G6D0/S"],
+  ].map(([genset, line, from, to, web]) => ({ supplierId: "cgm-italia", n: 5001, genset, line, act: "setmodel", from, to, khoa: "Khoa 13/12/2026 (qua điều phối, #1632)",
+    why: `[cgm-italia n5001 ${genset}] catalog 2026 in "${from}"; dòng web n101 cùng tổ máy ghi "${web}", cùng công suất và mọi ô số liệu: mã theo dòng web` }));
   // longkai tờ hai cột (soát #1542 N4, điều phối 12/12/2026): since #1542 the engine's "| Prime power | KW | N" no longer gives the set's kW,
   // so these sheets keep only the set's "Rated prime power | kva". Each sheet's own heading line "| <make> Generator | Prime Power: xKW/yKVA"
   // gives the set's kW, word for word. An explicit list (n + set + the line), not a rule: only sheets whose line is written exactly so, its kVA
@@ -7388,127 +7829,17 @@
   // lines in another form ("1000W/1250KVA", "250KW312.5KVA", "Prime Power: | 25KW/31.25KVA"), and the 9 sheets of row-flags `absurd`.
   // `headkw`: only a record whose prime is that kVA with no kW (the source changed → kept as read); never computed from kVA × 0,8.
   const LONGKAI_HEAD_KW = [
-    [1001, "LG55SC", "| SDEC Generator | Prime Power: 55KW/68.75KVA", 55, 68.75],
-    [1002, "LG68SC", "| SDEC Generator | Prime Power: 68KW/85KVA", 68, 85],
-    [1003, "LG90SC", "| SDEC Generator | Prime Power: 90KW/113KVA", 90, 113],
-    [1004, "LG100SC", "| SDEC Generator | Prime Power: 100KW/125KVA", 100, 125],
-    [1005, "LG128SC", "| SDEC Generator | Prime Power: 128KW/160KVA", 128, 160],
-    [1006, "LG136SC", "| SDEC Generator | Prime Power: 136KW/170KVA", 136, 170],
-    [1007, "LG150SC", "| SDEC Generator | Prime Power: 150KW/187KVA", 150, 187],
-    [1008, "LG160SC", "| SDEC Generator | Prime Power: 160KW/200KVA", 160, 200],
-    [1009, "LG180SC", "| SDEC Generator | Prime Power: 180KW/225KVA", 180, 225],
-    [1010, "LG200SC", "| SDEC Generator | Prime Power: 200KW/250KVA", 200, 250],
-    [1011, "LG220SC", "| SDEC Generator | Prime Power: 220KW/275KVA", 220, 275],
-    [1014, "LG280SC", "| SDEC Generator | Prime Power: 280KW/350KVA", 280, 350],
-    [1015, "LG300SC", "| SDEC Generator | Prime Power: 300KW/375KVA", 300, 375],
-    [1016, "LG350SC", "| SDEC Generator | Prime Power: 350KW/437.5KVA", 350, 437.5],
-    [1017, "LG400SC", "| SDEC Generator | Prime Power: 400KW/500KVA", 400, 500],
-    [1018, "LG450SC", "| SDEC Generator | Prime Power: 450KW/562KVA", 450, 562],
-    [1019, "LG500SC", "| SDEC Generator | Prime Power: 500KW/625KVA", 500, 625],
-    [1020, "LG540SC", "| SDEC Generator | Prime Power: 540KW/675KVA", 540, 675],
-    [1021, "LG600SC", "| SDEC Generator | Prime Power: 600KW/750KVA", 600, 750],
+    // Since the re-reading of PDF đợt 1a (Khoa 13/12/2026 "Đọc lại đi"), the reader longkaiLG reads the head line itself (the same kW
+    // for the 114 other sheets of this list, suppliers/pdf-dot-1a-longkai.test.mjs + fixtures/longkai-head-kw.json): only the three
+    // sheets it does not read again (the head names another set or engine than the body: LG110SD / LG110C, LG200SD / LG200C,
+    // SC33W1150D2 / SC33G1150D2), whose old tables stay as before.
     [1022, "LG700SC", "| SDEC Generator | Prime Power: 700KW/875KVA", 700, 875],
-    [1023, "LG45SD", "| SDEC Generator | Prime Power: 45KW/56.25KVA", 45, 56.25],
-    [1024, "LG55SD", "| SDEC Generator | Prime Power: 55KW/68.75KVA", 55, 68.75],
-    [1025, "LG68SD", "| SDEC Generator | Prime Power: 68KW/85KVA", 68, 85],
-    [1026, "LG80SD", "| SDEC Generator | Prime Power: 80KW/100KVA", 80, 100],
-    [1027, "LG90SD", "| SDEC Generator | Prime Power: 90KW/113KVA", 90, 113],
-    [1028, "LG100SD", "| SDEC Generator | Prime Power: 100KW/125KVA", 100, 125],
     [1029, "LG110C", "| SDEC Generator | Prime Power: 110KW/138KVA", 110, 138],
-    [1030, "LG120SD", "| SDEC Generator | Prime Power: 120KW/150KVA", 120, 150],
-    [1032, "LG160SD", "| SDEC Generator | Prime Power: 160KW/200KVA", 160, 200],
-    [1033, "LG180SD", "| SDEC Generator | Prime Power: 180KW/225KVA", 180, 225],
     [1034, "LG200C", "| SDEC Generator | Prime Power: 200KW/250KVA", 200, 250],
-    [1035, "LG280SD", "| SDEC Generator | Prime Power: 280KW/350KVA", 280, 350],
-    [1036, "LG300SD", "| SDEC Generator | Prime Power: 300KW/375KVA", 300, 375],
-    [1037, "LG320SD", "| SDEC Generator | Prime Power: 320KW/400KVA", 320, 400],
-    [1038, "LG360SD", "| SDEC Generator | Prime Power: 360KW/450KVA", 360, 450],
-    [1039, "LG400SD", "| SDEC Generator | Prime Power: 400KW/500KVA", 400, 500],
-    [1040, "LG460SD", "| SDEC Generator | Prime Power: 460KW/575KVA", 460, 575],
-    [1041, "LG510SD", "| SDEC Generator | Prime Power: 510KW/637.5KVA", 510, 637.5],
-    [1042, "LG550SD", "| SDEC Generator | Prime Power: 550KW/687.5KVA", 550, 687.5],
-    [1043, "LG600SD", "| SDEC Generator | Prime Power: 600KW/750KVA", 600, 750],
-    [1044, "LG650SD", "| SDEC Generator | Prime Power: 650KW/812.5KVA", 650, 812.5],
-    [1045, "LG728SD", "| SDEC Generator | Prime Power: 728KW/910KVA", 728, 910],
-    [1046, "LG800SD", "| SDEC Generator | Prime Power: 800KW/1000KVA", 800, 1000],
-    [1047, "LG17C", "| Cummins Generator | Prime Power: 17KW/21.25KVA", 17, 21.25],
-    [1048, "LG22C", "| Cummins Generator | Prime Power: 22KW/27.5KVA", 22, 27.5],
-    [1049, "LG22C", "| Cummins Generator | Prime Power: 22KW/27.5KVA", 22, 27.5],
-    [1051, "LG32C", "| Cummins Generator | Prime Power: 32KW/40KVA", 32, 40],
-    [1052, "LG32C", "| Cummins Generator | Prime Power: 32KW/40KVA", 32, 40],
-    [1057, "LG64C", "| Cummins Generator | Prime Power: 64KW/80KVA", 64, 80],
-    [1058, "LG68C", "| Cummins Generator | Prime Power: 68KW/85KVA", 68, 85],
-    [1059, "LG75C", "| Cummins Generator | Prime Power: 75KW/93.75KVA", 75, 93.75],
-    [1062, "LG84C", "| Cummins Generator | Prime Power: 84KW/105KVA", 84, 105],
-    [1065, "LG100C", "| Cummins Generator | Prime Power: 100KW/125KVA", 100, 125],
-    [1066, "LG100C", "| Cummins Generator | Prime Power: 100KW/125KVA", 100, 125],
-    [1068, "LG120C", "| Cummins Generator | Prime Power: 120KW/150KVA", 120, 150],
-    [1069, "LG120C", "| Cummins Generator | Prime Power: 120KW/150KVA", 120, 150],
-    [1070, "LG144C", "| Cummins Generator | Prime Power: 144KW/180KVA", 144, 180],
-    [1071, "LG145C", "| Cummins Generator | Prime Power: 145KW/181.25KVA", 145, 181.25],
-    [1072, "LG145C", "| Cummins Generator | Prime Power: 145KW/181.25KVA", 145, 181.25],
-    [1073, "LG160C", "| Cummins Generator | Prime Power: 160KW/200KVA", 160, 200],
-    [1074, "LG160C", "| Cummins Generator | Prime Power: 160KW/200KVA", 160, 200],
-    [1076, "LG200C", "| Cummins Generator | Prime Power: 200KW/250KVA", 200, 250],
-    [1077, "LG200C", "| Cummins Generator | Prime Power: 200KW/250KVA", 200, 250],
-    [1078, "LG200C", "| Cummins Generator | Prime Power: 200KW/250KVA", 200, 250],
-    [1079, "LG200C", "| Cummins Generator | Prime Power: 200KW/250KVA", 200, 250],
-    [1080, "LG250C", "| Cummins Generator | Prime Power: 250KW/313KVA", 250, 313],
-    [1082, "LG250C", "| Cummins Generator | Prime Power: 250KW/313KVA", 250, 313],
-    [1084, "LG280C", "| Cummins Generator | Prime Power: 280KW/350KVA", 280, 350],
-    [1085, "LG288C", "| Cummins Generator | Prime Power: 288KW/360KVA", 288, 360],
-    [1086, "LG288C", "| Cummins Generator | Prime Power: 288KW/360KVA", 288, 360],
-    [1087, "LG310C", "| Cummins Generator | Prime Power: 310KW/387.5KVA", 310, 387.5],
-    [1088, "LG320C", "| Cummins Generator | Prime Power: 320KW/400KVA", 320, 400],
-    [1089, "LG320C", "| Cummins Generator | Prime Power: 320KW/400KVA", 320, 400],
-    [1091, "LG360C", "| Cummins Generator | Prime Power: 360KW/450KVA", 360, 450],
-    [1093, "LG360C", "| Cummins Generator | Prime Power: 360KW/450KVA", 360, 450],
-    [1095, "LG380C", "| Cummins Generator | Prime Power: 380KW/475KVA", 380, 475],
-    [1096, "LG400C", "| Cummins Generator | Prime Power: 400KW/500KVA", 400, 500],
-    [1097, "LG400C", "| Cummins Generator | Prime Power: 400KW/500KVA", 400, 500],
-    [1098, "LG440C", "| Cummins Generator | Prime Power: 440KW/550KVA", 440, 550],
-    [1099, "LG460C", "| Cummins Generator | Prime Power: 460KW/575KVA", 460, 575],
-    [1100, "LG460C", "| Cummins Generator | Prime Power: 460KW/575KVA", 460, 575],
-    [1102, "LG470C", "| Cummins Generator | Prime Power: 470KW/587.5KVA", 470, 587.5],
-    [1103, "LG500C", "| Cummins Generator | Prime Power: 500KW/625KVA", 500, 625],
-    [1104, "LG520C", "| Cummins Generator | Prime Power: 520KW/650KVA", 520, 650],
-    [1106, "LG570C", "| Cummins Generator | Prime Power: 570KW/713KVA", 570, 713],
-    [1108, "LG600C", "| Cummins Generator | Prime Power: 600KW/750KVA", 600, 750],
-    [1109, "LG600C", "| Cummins Generator | Prime Power: 600KW/750KVA", 600, 750],
-    [1110, "LG640C", "| Cummins Generator | Prime Power: 640KW/800KVA", 640, 800],
-    [1113, "LG800C", "| Cummins Generator | Prime Power: 800KW/1000KVA", 800, 1000],
-    [1114, "LG800C", "| Cummins Generator | Prime Power: 800KW/1000KVA", 800, 1000],
-    [1123, "LG18WP", "| Weichai Generator | Prime Power: 18KW/22.5KVA", 18, 22.5],
-    [1125, "LG30WP", "| Weichai Generator | Prime Power: 30KW/37.5KVA", 30, 37.5],
-    [1127, "LG50WP", "| Weichai Generator | Prime Power: 50KW/62.5KVA", 50, 62.5],
-    [1130, "LG100WP", "| Weichai Generator | Prime Power: 100KW/125KVA", 100, 125],
-    [1131, "LG120WP", "| Weichai Generator | Prime Power: 120KW/150KVA", 120, 150],
-    [1133, "LG160WP", "| Weichai Generator | Prime Power: 160KW/200KVA", 160, 200],
-    [1135, "LG200WP", "| Weichai Generator | Prime Power: 200KW/250KVA", 200, 250],
-    [1136, "LG250WP", "| Weichai Generator | Prime Power: 250KW/313KVA", 250, 313],
-    [1137, "LG250WP", "| Weichai Generator | Prime Power: 250KW/313KVA", 250, 313],
-    [1138, "LG300WP", "| Weichai Generator | Prime Power: 300KW/375KVA", 300, 375],
-    [1139, "LG320WP", "| Weichai Generator | Prime Power: 320KW/400KVA", 320, 400],
-    [1140, "LG350WP", "| Weichai Generator | Prime Power: 350KW/438KVA", 350, 438],
-    [1141, "LG400WP", "| Weichai Generator | Prime Power: 400KW/500KVA", 400, 500],
-    [1142, "LG400WP", "| Weichai Generator | Prime Power: 400KW/500KVA", 400, 500],
-    [1144, "LG520WP", "| Weichai Generator | Prime Power: 520KW/650KVA", 520, 650],
-    [1146, "LG640WP", "| Weichai Generator | Prime Power: 640KW/800KVA", 640, 800],
-    [1148, "LG800WP", "| Weichai Generator | Prime Power: 800KW/1000KVA", 800, 1000],
-    [1154, "LG1300WP", "| Weichai Generator | Prime Power: 1300KW/1625KVA", 1300, 1625],
-    [1155, "LG1400WP", "| Weichai Generator | Prime Power: 1400KW/1750KVA", 1400, 1750],
-    [1156, "LG1500WP", "| Weichai Generator | Prime Power: 1500KW/1875KVA", 1500, 1875],
-    [1157, "LG1600WP", "| Weichai Generator | Prime Power: 1600KW/2000KVA", 1600, 2000],
-    [1159, "LG1800WP", "| Weichai Generator | Prime Power: 1800KW/2250KVA", 1800, 2250],
-    [1160, "LG1800WP", "| Weichai Generator | Prime Power: 1800KW/2250KVA", 1800, 2250],
-    [1161, "LG2000WP", "| Weichai Generator | Prime Power: 2000KW/2500KVA", 2000, 2500],
-    [1162, "LG2200WP", "| Weichai Generator | Prime Power: 2200KW/2750KVA", 2200, 2750],
-    [1163, "LG2400WP", "| Weichai Generator | Prime Power: 2400KW/3000KVA", 2400, 3000],
-    [1164, "LG2600WP", "| Weichai Generator | Prime Power: 2600KW/3250KVA", 2600, 3250]
   ].map(([n, genset, line, kW, kVA]) => ({ supplierId: "longkai-power", n, genset, line, act: "headkw", level: "prime", kW, kVA, khoa: "điều phối 12/12/2026 (soát #1542 N4)",
     why: `[longkai-power n${n} ${genset}] dòng tiêu đề tờ "${line}": kW tổ máy ${kW} theo dòng đó (kVA ${kVA} trùng bảng, kW trùng số trong tên)` }));
   function rowExceptions(s, list, note) {
-    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...LONGKAI_HEAD_KW].filter((x) => x.supplierId === s.id);
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...CGM_CATALOG_SUA, ...LONGKAI_HEAD_KW].filter((x) =>x.supplierId === s.id);
     if (!ex.length) return list;
     const out = [];
     for (const o of list) {
@@ -9729,7 +10060,13 @@
       const makes = [];
       if (hEng.length === 1) addMake(makes, hEng[0], "tiêu đề cột");
       else if (tEng.length === 1) addMake(makes, tEng[0], "tên trang");
-      const rec = (model, power, freq, extra = {}) => ({ supplierId: s.id, n: t.n, table: ti, title, row: null, line: null, header: t.header || [], kind: "genset", model, power, freq, specs: [], makes: makes.map((m) => ({ ...m })), ...extra });
+      const rec = (model, power, freq, extra = {}) => {
+        const o = { supplierId: s.id, n: t.n, table: ti, title, row: null, line: null, header: t.header || [], kind: "genset", model, power, freq, specs: [], makes: makes.map((m) => ({ ...m })), ...extra };
+        // Fuel only from the FUEL_PAGES list, as for GENSET_TABLES (Khoa duyệt 13/12/2026 Q1 of ncc-0-model-tiep).
+        const f = fuelPage(s.id, o, (t.header || [])[0], "genset");
+        if (f) { o.fuel = f.fuel; o.fuelFrom = f.from; o.fuelWhy = f.why; }
+        return o;
+      };
       if (x.columns) {
         const c = x.columns, models = cellsOf((t.header || [])[c.model] || ""), hz = cellsOf((t.header || [])[c.freq] || "");
         const pl = (t.rows || []).find((l) => c.power.test(cellsOf(l)[0] || "")), pc = pl ? cellsOf(pl) : [];
