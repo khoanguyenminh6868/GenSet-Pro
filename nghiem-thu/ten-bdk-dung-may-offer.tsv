@@ -1,0 +1,70 @@
+NCC	n	động cơ	tổ máy	bộ	cũ	mới	dòng nguồn (mới)	dòng catalog
+bobig-power	111	QSZ13-G3	BC550	AMF20	general	page	Standard AMF control panel, including digital LED genset control model: HGM6120U, DSE7320, DSE6020, AMF20, AMF25	| BC550 | 400 | 500 | 440 | 550 | QSZ13-G3 | 450 | BW-354D | 4500*1800*2745 | 5600*2200*2550
+bobig-power	111	QSZ13-G3	BC550	AMF25	general	page	Standard AMF control panel, including digital LED genset control model: HGM6120U, DSE7320, DSE6020, AMF20, AMF25	| BC550 | 400 | 500 | 440 | 550 | QSZ13-G3 | 450 | BW-354D | 4500*1800*2745 | 5600*2200*2550
+bobig-power	111	QSZ13-G3	BC550	DSE6020	general	page	Standard AMF control panel, including digital LED genset control model: HGM6120U, DSE7320, DSE6020, AMF20, AMF25	| BC550 | 400 | 500 | 440 | 550 | QSZ13-G3 | 450 | BW-354D | 4500*1800*2745 | 5600*2200*2550
+bobig-power	111	QSZ13-G3	BC550	DSE7320	general	page	Standard AMF control panel, including digital LED genset control model: HGM6120U, DSE7320, DSE6020, AMF20, AMF25	| BC550 | 400 | 500 | 440 | 550 | QSZ13-G3 | 450 | BW-354D | 4500*1800*2745 | 5600*2200*2550
+bobig-power	111	QSZ13-G3	BC550	HGM6110	general	page	LCD Digital Display, Deepsea, ComAp, Deepsea / ComAp / Harsen / Smartgen 6110, Smartgen	| BC550 | 400 | 500 | 440 | 550 | QSZ13-G3 | 450 | BW-354D | 4500*1800*2745 | 5600*2200*2550
+bobig-power	111	QSZ13-G3	BC550	HGM6120U	general	page	Standard AMF control panel, including digital LED genset control model: HGM6120U, DSE7320, DSE6020, AMF20, AMF25	| BC550 | 400 | 500 | 440 | 550 | QSZ13-G3 | 450 | BW-354D | 4500*1800*2745 | 5600*2200*2550
+stone-power	106	NT855-GA	SC250E6	DSE6020	general	page	| Alternator Model:: | UCI274H | ControControl System:: | DSE6020 / DSE7320	| SC250E6 | 220 | 200 | 275 | 250 | NT855-GA | UCI274H | MP-160-4 | WHI 274J
+stone-power	106	NT855-GA	SC250E6	DSE7320	general	page	| Alternator Model:: | UCI274H | ControControl System:: | DSE6020 / DSE7320	| SC250E6 | 220 | 200 | 275 | 250 | NT855-GA | UCI274H | MP-160-4 | WHI 274J
+stone-power	107	6ZTAA13-G4	SC450E5	DSE6020	general	page	URL: https://www.silentgeneratorset.com/quality-10582312-3-phase-360kw-450kva-cummins-diesel-generator-set-with-dse6020-control-system	| SC450E5 | 400 | 360 | 500 | 450 | 6ZTAA13-G4 | HCI544C | MP-400-4A | WHI 5C
+stone-power	107	6ZTAA13-G4	SC450E5	DSE7320	general	page	| Control System:: | DSE6020 / DSE7320 | Exciter:: | Brushless	| SC450E5 | 400 | 360 | 500 | 450 | 6ZTAA13-G4 | HCI544C | MP-400-4A | WHI 5C
+koten-power	132	WP6D132E200	KW125D5	HGM6120N	general	page	Standard Smartgen HGM6120N control moduel with AMF function, Optional for Deepsea, ComAp, Datakom,Deif ect.	
+koten-power	271	WP10D320E200	KW313D5	HGM6120N	general	page	Standard Smartgen HGM6120N control moduel with AMF function, Optional for Deepsea, ComAp, Datakom,Deif ect.	
+acepow-fuan	118	6M33D633E200		DKG-116	general	page	DKG116	| 520 | 650 | HC534FS | 6M33D633E200 | 575 | 633 | 1500 | T2
+koten-power	308	6M33D633E200	KW625D5	HGM6120N	general	page	Standard Smartgen HGM6120N control moduel with AMF function, Optional for Deepsea, ComAp, Datakom,Deif ect.	
+koten-power	286	6M33D572E200	KW550D5	HGM6120N	general	page	Standard Smartgen HGM6120N control moduel with AMF function, Optional for Deepsea, ComAp, Datakom,Deif ect.	
+bobig-power	179	BF6M1013FC-G2	BDD206	AMF20	general	page	Standard AMF control panel, including digital LED genset control model: HGM6120U, DSE7320, DSE6020, AMF20, AMF25	| BDD206 | 150 | 188 | 165 | 206 | BF6M1013FC G2 | 166 | BW-274G | 2500*800*1760 | 3200*1200*1660
+bobig-power	179	BF6M1013FC-G2	BDD206	AMF25	general	page	Standard AMF control panel, including digital LED genset control model: HGM6120U, DSE7320, DSE6020, AMF20, AMF25	| BDD206 | 150 | 188 | 165 | 206 | BF6M1013FC G2 | 166 | BW-274G | 2500*800*1760 | 3200*1200*1660
+bobig-power	179	BF6M1013FC-G2	BDD206	DSE6020	general	page	Standard AMF control panel, including digital LED genset control model: HGM6120U, DSE7320, DSE6020, AMF20, AMF25	| BDD206 | 150 | 188 | 165 | 206 | BF6M1013FC G2 | 166 | BW-274G | 2500*800*1760 | 3200*1200*1660
+bobig-power	179	BF6M1013FC-G2	BDD206	DSE7320	general	page	Standard AMF control panel, including digital LED genset control model: HGM6120U, DSE7320, DSE6020, AMF20, AMF25	| BDD206 | 150 | 188 | 165 | 206 | BF6M1013FC G2 | 166 | BW-274G | 2500*800*1760 | 3200*1200*1660
+bobig-power	179	BF6M1013FC-G2	BDD206	HGM6110	general	page	LCD Digital Display, Deepsea, ComAp, Deepsea / ComAp / Harsen / Smartgen 6110, Smartgen	| BDD206 | 150 | 188 | 165 | 206 | BF6M1013FC G2 | 166 | BW-274G | 2500*800*1760 | 3200*1200*1660
+bobig-power	179	BF6M1013FC-G2	BDD206	HGM6120U	general	page	Standard AMF control panel, including digital LED genset control model: HGM6120U, DSE7320, DSE6020, AMF20, AMF25	| BDD206 | 150 | 188 | 165 | 206 | BF6M1013FC G2 | 166 | BW-274G | 2500*800*1760 | 3200*1200*1660
+koten-power	350	WP13D440E310	KW440D5	HGM6120N	general	page	Standard Smartgen HGM6120N control moduel with AMF function, Optional for Deepsea, ComAp, Datakom,Deif ect.	
+koten-power	134	WP4.1D100E200	KW100D5	HGM6120N	general	page	Standard Smartgen HGM6120N control moduel with AMF function, Optional for Deepsea, ComAp, Datakom,Deif ect.	
+bobig-power	435	4TNV98T-GGE	BYN41S	AMF20	general	page	Standard AMF control panel, including digital LED genset control model: HGM6120U, DSE7320, DSE6020, AMF20, AMF25	| BYN41S | 30 | 38 | 33 | 41 | 4TNV98T-GGE | 37 | BW-184H | 1800*710*1170 | 2200*850*1070
+bobig-power	435	4TNV98T-GGE	BYN41S	AMF25	general	page	Standard AMF control panel, including digital LED genset control model: HGM6120U, DSE7320, DSE6020, AMF20, AMF25	| BYN41S | 30 | 38 | 33 | 41 | 4TNV98T-GGE | 37 | BW-184H | 1800*710*1170 | 2200*850*1070
+bobig-power	435	4TNV98T-GGE	BYN41S	DSE6020	general	page	Standard AMF control panel, including digital LED genset control model: HGM6120U, DSE7320, DSE6020, AMF20, AMF25	| BYN41S | 30 | 38 | 33 | 41 | 4TNV98T-GGE | 37 | BW-184H | 1800*710*1170 | 2200*850*1070
+bobig-power	435	4TNV98T-GGE	BYN41S	DSE7320	general	page	Standard AMF control panel, including digital LED genset control model: HGM6120U, DSE7320, DSE6020, AMF20, AMF25	| BYN41S | 30 | 38 | 33 | 41 | 4TNV98T-GGE | 37 | BW-184H | 1800*710*1170 | 2200*850*1070
+bobig-power	435	4TNV98T-GGE	BYN41S	HGM6110	general	page	LCD Digital Display, Deepsea, ComAp, Deepsea / ComAp / Harsen / Smartgen 6110, Smartgen	| BYN41S | 30 | 38 | 33 | 41 | 4TNV98T-GGE | 37 | BW-184H | 1800*710*1170 | 2200*850*1070
+bobig-power	435	4TNV98T-GGE	BYN41S	HGM6120U	general	page	Standard AMF control panel, including digital LED genset control model: HGM6120U, DSE7320, DSE6020, AMF20, AMF25	| BYN41S | 30 | 38 | 33 | 41 | 4TNV98T-GGE | 37 | BW-184H | 1800*710*1170 | 2200*850*1070
+koten-power	264	YM6S9L-D	KDY-313/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	264	YM6S9L-D	KDY-350/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	247	LR6M3L-D	KDY-175/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	247	LR6M3L-D	KDY-180/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	252	YM6H4L-D	KDY-200/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	252	YM6H4L-D	KDY-225/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	258	YM6S4L-D	KDY-250/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	258	YM6S4L-D	KDY-275/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	256	YM6H4LF-D	KDY-225/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	256	YM6H4LF-D	KDY-245/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	261	YM6S4LF-D	KDY-275/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	261	YM6S4LF-D	KDY-300/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	266	YM6S9LF-D	KDY-375/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	266	YM6S9LF-D	KDY-400/S	HGM6120N	general	page	| Model | HGM6120N	
+bobig-power	124	CA6DM3J-48D	BFA413	AMF25	general	page	Standard AMF control panel, including digital LED genset control model: HGM6120U, DSE4520, DSE6120, AMF8,AMF25	| BFA413 | 300 | 375 | 330 | 413 | CA6DM3J-48D | 350 | BW-314F | 3000*1300*1900 | 3900*1220*1950
+bobig-power	124	CA6DM3J-48D	BFA413	DSE4520	general	page	Standard AMF control panel, including digital LED genset control model: HGM6120U, DSE4520, DSE6120, AMF8,AMF25	| BFA413 | 300 | 375 | 330 | 413 | CA6DM3J-48D | 350 | BW-314F | 3000*1300*1900 | 3900*1220*1950
+bobig-power	124	CA6DM3J-48D	BFA413	DSE6120	general	page	Standard AMF control panel, including digital LED genset control model: HGM6120U, DSE4520, DSE6120, AMF8,AMF25	| BFA413 | 300 | 375 | 330 | 413 | CA6DM3J-48D | 350 | BW-314F | 3000*1300*1900 | 3900*1220*1950
+bobig-power	124	CA6DM3J-48D	BFA413	HGM6110	general	page	LCD Digital Display, Deepsea, ComAp, Deepsea / ComAp / Harsen / Smartgen 6110, Smartgen	| BFA413 | 300 | 375 | 330 | 413 | CA6DM3J-48D | 350 | BW-314F | 3000*1300*1900 | 3900*1220*1950
+bobig-power	124	CA6DM3J-48D	BFA413	HGM6120U	general	page	Standard AMF control panel, including digital LED genset control model: HGM6120U, DSE4520, DSE6120, AMF8,AMF25	| BFA413 | 300 | 375 | 330 | 413 | CA6DM3J-48D | 350 | BW-314F | 3000*1300*1900 | 3900*1220*1950
+koten-power	158	LR4B3Z-D	KDY-65/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	158	LR4B3Z-D	KDY-70/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	159	LR4B5-D	KDY-50/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	159	LR4B5-D	KDY-55/S	HGM6120N	general	page	| Model | HGM6120N	
+wintpower	103	4RT55-110D	WT-R120	DKG-309	general	page	dkg309 ,	| WT-R120 | 120/96 | 110/88 | ≤215 | 4RT55-110D | 4 | 105 | 125 | 6.75 | Mechinical | 2500*980*1450 | 1050
+koten-power	262	YM6S9L-DB	KDY-350/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	262	YM6S9L-DB	KDY-375/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	160	YT3A2Z-D	KDY-38/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	160	YT3A2Z-D	KDY-40/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	161	YT3B2-D	KDY-30/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	161	YT3B2-D	KDY-38/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	157	YT4B2Z-D	KDY-60/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	157	YT4B2Z-D	KDY-68/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	172	LR4A3L-D	KDY-80/S	HGM6120N	general	page	| Model | HGM6120N	
+koten-power	172	LR4A3L-D	KDY-85/S	HGM6120N	general	page	| Model | HGM6120N	
+acepow-fuan	169	Y4102G	APY-30	DSE3110	general	page	Control module Smartgen HGM6120N /DSE3110	
+acepow-fuan	169	Y4102G	APY-30	DSE6120	general	page	Genset Control panel: Deepsea DSE6120	
+acepow-fuan	169	Y4102G	APY-30	HGM6120	general	page	Control module Smartgen HGM6120N /DSE3110	
+acepow-fuan	169	Y4102G	APY-30	HGM6120N	general	page	Control module Smartgen HGM6120N /DSE3110	
+acepow-fuan	193	WP3ND132E313		AMF20	general	page	4. Famous brand COMAP AMF20 controller	| 100 | 125 | UC274DS | WP3ND132E313 | 120 | 132 | 3000 | T3
+acepow-fuan	193	WP3ND132E313		DSE3110	general	page	Control System DSE-3110 (Optional)	| 100 | 125 | UC274DS | WP3ND132E313 | 120 | 132 | 3000 | T3
