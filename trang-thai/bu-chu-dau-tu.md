@@ -22,3 +22,11 @@
 - 13/12 11:35: PR nháp #1607 (nhánh fix/investor-wait), đầu a7f767c5d7e459a93cd7d42d2d0bb979abed96e4, CHỜ SOÁT: 8 lệnh chờ cùng lỗi trong genbid-sync.js, dấu tried / skipped ghi dần mỗi 10 mã, test dựng lại ca (mã cũ 5/5 đỏ, mã mới 316 đạt). Chưa chép sang genbid-hsmt. #1594 (9016354e) CI xanh, chờ soát lần 3. Lượt chủ đầu tư 9 đang chạy.
 - 13/12 11:52: PR nháp #1608 (nhánh fix/hist-ten-no), đầu 46be42808de8706887284340a33d6c598cc4a7ae, CHỜ SOÁT: T1, T2, T3 của soat-1594. 174 gói chữ thật y hệt main; 34 ca lần 3 sai 11 → 1 ("bộ phát điện thoại", giả tạo). Lượt chủ đầu tư 9 vẫn chạy; CHƯA cập nhật genbid-hsmt.
 - 13/12 12:35: lượt chủ đầu tư HẾT: 699 doc, 69 chưa rõ không lưu, còn 0, mất 0, đổi 0. Phiên này KHÔNG còn dùng genbid-hsmt, điều phối cập nhật được. Chờ điều phối nhắn rồi dọn 5 gói sai.
+- 13/12: dọn 5 gói, sao lưu ở C:\Projects\GenSet Pro\genbid-work\bu-cdt\bidhist-5goi-truoc-don.json (và histcfg-truoc-don5.json), bản sau ở bidhist-5goi-sau-don.json. Trước → sau (số ký tự chữ; công suất):
+  - IB2400014966: 404 → 0; 23 / 5 / 1,7 / 1,5 / 1 kW → không.
+  - IB2400519152: 1.826 → 0 (mua container, không có mục bảo dưỡng máy phát).
+  - IB2600610867: 5.969 → 954; 12 số → 500 / 450 kVA, 360 / 400 kW (gói mua máy mới: giữ phần yêu cầu máy phát).
+  - IB2400367999: 732 → 91 (hai dòng thay nhớt động cơ; gốc scan, chưa đối chiếu được).
+  - IB2400272005: 1.184 → 344.
+  Đọc lại đúng bản định ghi, trường khác y nguyên, Sync không chọn đọc lại gói nào. Không gói nào khác lúc soát. Tổng: 1.422 gói có chữ, 45 thiếu.
+- XONG HẾT (13/12). Không còn tiến trình nền, worktree hay PR mở của phiên này.

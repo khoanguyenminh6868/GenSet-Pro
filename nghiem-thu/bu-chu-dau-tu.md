@@ -1,17 +1,31 @@
 # Chạy bù màn Chủ đầu tư (12–13/12/2026, máy KhoaMiniPC)
 
-**Trạng thái (13/12 12:35):** lịch sử thầu, chữ yêu cầu và thông tin chủ đầu tư ĐÃ XONG. #1556, #1594, #1595, #1607 đã merge. Còn: cập nhật genbid-hsmt (điều phối), dọn 5 gói sai trên web, soát #1608.
+**Trạng thái (13/12/2026): XONG HẾT.** #1556, #1594, #1595, #1607, #1608 đã merge và có trên genbid-hsmt; 5 gói sai đã dọn.
 
 | | Trước | Sau |
 |---|---|---|
 | Gói trong bidhist | 1.623 | 1.630 |
 | Gói có kết quả | 1.519 | 1.532 |
-| Gói máy phát có chữ yêu cầu | 1.181 | 1.424 |
-| Gói còn thiếu chữ | 286 | 43 |
+| Gói máy phát có chữ yêu cầu | 1.181 | 1.422 |
+| Gói còn thiếu chữ | 286 | 45 |
 
 So từng gói sau mỗi lần ghi: 0 gói mất dữ liệu. 243 gói thêm chữ, 128 gói thêm công suất.
 
-**Một gói đang sai trên web, do luật tạm:** IB2400014966 có chữ và công suất lấy từ Chương III tiêu chuẩn đánh giá (máy hàn 23 kW, máy cắt thép 5 kW…). Cần đọc lại từ "Phần 2.pdf" sau khi lượt chủ đầu tư xong. Vì vậy con số đúng hiện là 1.423 có chữ, 44 thiếu.
+**Dọn 5 gói sai (13/12).** Số "Sau" ở bảng đã trừ hai gói bỏ chữ.
+
+| Gói | Chữ | Công suất trước | Công suất sau |
+|---|---|---|---|
+| IB2400014966 | 404 → 0 | 23 / 5 / 1,7 / 1,5 / 1 kW (máy thi công) | không |
+| IB2400519152 (mua container) | 1.826 → 0 | không | không |
+| IB2600610867 | 5.969 → 954 | 12 số, lẫn máy biến áp, máy cũ | 500 / 450 kVA, 360 / 400 kW |
+| IB2400367999 | 732 → 91 | không | không |
+| IB2400272005 | 1.184 → 344 | không | không |
+
+- IB2600610867 là gói MUA máy mới, nên giữ phần yêu cầu máy phát. Bỏ 441 kW (công suất cực đại của động cơ) và 550 kVA (HSYC có một câu ghi 550, trái với thông số 500).
+- IB2400367999: chỉ còn hai dòng "Thay nhớt động cơ". Tệp gốc là scan, chưa đối chiếu được hai dòng này là của máy phát hay máy nén khí.
+- IB2400014966 và IB2400519152 có dấu config.unreadable để Sync không đọc lại.
+- Các trường khác của 5 gói: y nguyên. Đệm .genbid-histcfg.json trên KhoaMiniPC cũng đã sửa 5 gói này, nếu không thì chữ sai có thể quay lại.
+- Sao lưu (KhoaMiniPC, ngoài git): genbid-work\bu-cdt\bidhist-5goi-truoc-don.json, histcfg-truoc-don5.json.
 
 ## Luật tên tệp: PR #1594 (bản sửa theo soat-1594)
 
