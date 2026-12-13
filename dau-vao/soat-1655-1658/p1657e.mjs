@@ -1,0 +1,20 @@
+import fs from "node:fs";
+import { pathToFileURL } from "node:url";
+const W="/tmp/claude-0/s/888779305525/scratchpad/w1657";
+await import(pathToFileURL(W+"/web/catalog.js").href);
+const C=globalThis.GenbidCatalog;
+const G=JSON.parse(fs.readFileSync("gfe-groups.json","utf8"));
+const ds=JSON.parse(fs.readFileSync(W+"/suppliers/datasheets/gfe-power.json","utf8"));
+const base=JSON.parse(fs.readFileSync("wbase1646/suppliers/datasheets/gfe-power.json","utf8"));
+const baseN=new Set(base.map(t=>t.n));
+const spOf=(s)=>`${s.key}|${s.build||""}|${s.value}|${s.unitCell||""}`;
+const comp=(o)=>JSON.stringify([o.power??null,o.freq??null,o.brand??"",o.engine,o.alt?[o.alt.model,o.alt.brand,(o.alt.specs||[]).map(spOf).sort()]:"",o.ctl?o.ctl.value:"",(o.specs||[]).map(spOf).sort(),(o.encSpecs||[]).map(spOf).sort()]);
+let n=0,multi=0,bad=0; const rows=["n\turl\tgenset\tengine\tn_ban_cung_to_may+dong_co\tcung_so\tmoi_vao_PR"];
+for(const t of ds){ if(!/^Datasheet: /.test(t.title)) continue; const o=C.sheetPick("gfe-power",t.rows); if(!o||!o.genset||!o.engine) continue; n++;
+  const k=C.gensetKeyOf(o.genset)+"|"+C.keyOf(o.engine); const g=G.find(x=>x.k===k); const size=g?g.items.length:0;
+  const eq=g?new Set(g.items.map(x=>comp(x.o))).size===1:true;
+  if(size>1) multi++; if(size>1&&!eq) bad++;
+  rows.push([t.n,t.url.split("/").pop().slice(0,60),o.genset,o.engine,size,eq?"cùng":"KHÁC",baseN.has(t.n)?"cũ":"MỚI"].join("\t")); }
+fs.writeFileSync("p1657-loaded.tsv",rows.join("\n"));
+console.log("sheet tables in PR (parts reads)",n,"with >=2 reads in group",multi,"loaded but group not equal:",bad);
+console.log(rows.filter(r=>r.endsWith("MỚI")||r.includes("KHÁC")).slice(0,40).join("\n"));

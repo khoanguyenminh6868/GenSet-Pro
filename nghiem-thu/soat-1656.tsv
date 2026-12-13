@@ -1,0 +1,725 @@
+ghep+khong-ghep	#HEADER	phan	n	ten_to	ten_web	dong_co_to	dong_co_web	tan_so_to	tan_so_web	cong_suat_to	cong_suat_web	ket_luan
+ghep+khong-ghep	ghep	1003	FDK-CD50/H1	CD50/H1	4BTA3.9G2	4BTA3.9-G2	50	50	p45/36 s50/40	p45/36 s50/40	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1004	FDK-CD65/H1	CD65/H1	4BTA3.9G2	4BTA3.9-G2	50	50	p56/45 s63/50	p56/45 s63/50	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1006	FDK-CD85/H1	CD85/H1	6BT5.9G2	6BT5.9-G2	50	50	p75/60 s83/66	p75/60 s83/66	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1008	FDK-CD125/H1	CD125/H1	6BTA5.9G2	6BTA5.9-G2	50	50	p113/90 s125/100	p113/90 s125/100	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1009	FDK-CD150/H1	CD150/H1	6BTAA5.9G2	6BTAA5.9-G2	50	50	p138/110 s150/120	p138/110 s150/120	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1010	FDK-CD165/H1	CD165/H1	6CTA8.3G2	6CTA8.3-G2	50	50	p150/120 s165/132	p150/120 s165/132	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1013	FDK-CD250/H1	CD250/H1	6LTAA8.9G2	6LTAA8.9-G2	50	50	p225/180 s250/200	p225/180 s250/200	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1016	FDK-CD344/H1	CD344/H1	6LTAA9.5-G1	6LTAA9.5-G1	50	50	p313/250 s344/275	p313/250 s344/275	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1018	FDK-CD500E/H1	CD500E/H1	QSZ13-G2	QSZ13-G2	50	50	p450/360 s500/400	p450/360 s500/400	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1020	FDK-CG250/H1	CG250-H1	QSL9-G2	QSL9-G2	50	50	p225/180 s250/200	p225/180 s250/200	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1021	FDK-CG275/H1	CG275-H1	QSL9-G3	QSL9-G3	50	50	p250/200 s275/220	p250/200 s275/220	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1022	FDK-CG330/H1	CG330-H1	QSL9-G5	QSL9-G5	50	50	p300/240 s330/264	p300/240 s330/264	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1023	FDK-CG500E/H1	CG500E-H1	QSX15-G6	QSX15-G6	50	50	p450/360 s500/400	p450/360 s500/400	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1024	FDK-CG550/H1	CG550-H1	KTA19-G4	KTA19-G4	50	50	p500/400 s550/440	p500/400 s550/440	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1025	FDK-CG550E/H1	CG550E-H1	QSX15-G8	QSX15-G8	50	50	p500/400 s550/440	p500/400 s550/440	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1027	FDK-CG825/H1	CG825-H1	VTA28-G6	VTA28-G6	50	50	p750/600 s825/660	p750/600 s825/660	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1028	FDK-CG825E/H1	CG825E/H1	QSK23-G2	QSK23-G2	50	50	p750/600 s825/660	p750/600 s825/660	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1029	FDK-CG880E/H1	CG880E-H1	QSK23-G3	QSK23-G3	50	50	p800/640 s880/704	p800/640 s880/704	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1030	FDK-CG1000E/H1	CG1000E-H1	QST30-G3	QST30-G3	50	50	p900/720 s1000/800	p900/720 s1000/800	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1031	FDK-CG1100/H1	CG1100-H1	KTA38-G5	KTA38-G5	50	50	p1000/800 s1100/880	p1000/800 s1100/880	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1032	FDK-CG1100E/H1	CG1100E-H1	QST30-G4	QST30-G4	50	50	p1000/800 s1100/880	p1000/800 s1100/880	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1033	FDK-CG1250/H1	CG1250-H1	KTA38-G9	KTA38-G9	50	50	p1125/900 s1250/1000	p1125/900 s1250/1000	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1034	FDK-CG1250E/H1	CG1250E-H1	QSK38-G2	QSK38-G2	50	50	p1125/900 s1250/1000	p1125/900 s1250/1000	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1035	FDK-CG1375/H1	CG1375-H1	KTA50-G3	KTA50-G3	50	50	p1250/1000 s1375/1100	p1250/1000 s1375/1100	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1036	FDK-CG1375E/H1	CG1375E-H1	QSK38-G3	QSK38-G3	50	50	p1250/1000 s1375/1100	p1250/1000 s1375/1100	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1037	FDK-CG1500/H1	CG1500-H1	KTA50-G8	KTA50-G8	50	50	p1375/1100 s1500/1200	p1375/1100 s1500/1200	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1038	FDK-CG1650/H1	CG1650-H1	KTA50-GS8	KTA50-GS8	50	50	p1500/1200 s1650/1320	p1500/1200 s1650/1320	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1039	FDK-CG1700E/H1	CG1700E-H1	QSK50-G4	QSK50-G4	50	50	p1540/1232 s1700/1360	p1540/1232 s1700/1360	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1040	FDK-CG1825E/H1	CG1825E-H1	QSK50-G7	QSK50-G7	50	50	p1650/1320 s1825/1460	p1650/1320 s1825/1460	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1043	FDK-CG2200E/H1	CG2200E-H1	QSK60-G4	QSK60-G4	50	50	p2000/1600 s2200/1760	p2000/1600 s2200/1760	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1044	FDK-CG2500EV1/H1	CG2500EV1-H1	QSK60-G8	QSK60-G8	50	50	p2250/1800 s2500/2000	p2250/1800 s2500/2000	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1045	FDK-CG2500EV2/H1	CG2500EV2-H1	QSK60-G21	QSK60-G21	50	50	p2250/1800 s2500/2000	p2250/1800 s2500/2000	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1046	FDK-CG2750EV1/H1	CG2750EV1-H1	QSK60-G23	QSK60-G23	50	50	p2500/2000 s2750/2200	p2500/2000 s2750/2200	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1047	FDK-CG2750EV2/H1	CG2750EV2-H1	QSK78-G18	QSK78-G18	50	50	p2500/2000 s2750/2200	p2500/2000 s2750/2200	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1048	FDK-CG3000E/H1	CG3000E-H1	QSK78-G9	QSK78-G9	50	50	p2750/2200 s3000/2400	p2750/2200 s3000/2400	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1051	FDK-CC315/H1	CC315/H1	NTA855-G1A	NTA855-G1A	50	50	p275/220 s313/250	p275/220 s313/250	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1052	FDK-CC350/H1	CC350/H1	NTA855-G1B	NTA855-G1B	50	50	p312/250 s344/275	p312/250 s344/275	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1053	FDK-CC388V1/H1	CC388V1/H1	NTA855-G2A	NTA855-G2A	50	50	p350/280 s388/310	p350/280 s388/310	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1054	FDK-CC388V2/H1	CC388V2/H1	NTA855-G4	NTA855-G4	50	50	p350/280 s388/310	p350/280 s388/310	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1055	FDK-CC415V1/H1	CC415V1/H1	NTAA855-G7	NTAA855-G7	50	50	p375/300 s413/330	p375/300 s413/330	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1056	FDK-CC415V2/H1	CC415V2/H1	QSNT-G3	QSNT-G3	50	50	p375/300 s413/330	p375/300 s413/330	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1057	FDK-CC415V3/H1	CC415V3/H1	KTA19-G2	KTA19-G2	50	50	p375/300 s413/330	p375/300 s413/330	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1058	FDK-CC450/H1	CC450/H1	QSNT-G3	QSNT-G3	50	50	p400/320 s450/360	p400/320 s450/360	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1059	FDK-CC500/H1	CC500/H1	KTA19-G3	KTA19-G3	50	50	p450/360 s500/400	p450/360 s500/400	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1060	FDK-CC550V1/H1	CC550V1/H1	KTA19-G3A	KTA19-G3A	50	50	p500/400 s550/440	p500/400 s550/440	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1061	FDK-CC550V2/H1	CC550V2/H1	KTA19-G4	KTA19-G4	50	50	p500/400 s550/440	p500/400 s550/440	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1062	FDK-CC630V1/H1	CC630V1/H1	KTA19-G8	KTA19-G8	50	50	p563/450 s631/505	p563/450 s631/505	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1063	FDK-CC630V2/H1	CC630V2/H1	KTAA19-G6	KTAA19-G6	50	50	p563/450 s631/505	p563/450 s631/505	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1064	FDK-CC688V1/H1	CC688V1/H1	KTA19-G8A	KTA19-G8A	50	50	p625/500 s688/550	p625/500 s688/550	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1065	FDK-CC688V2/H1	CC688V2/H1	KTAA19-G6A	KTAA19-G6A	50	50	p625/500 s688/550	p625/500 s688/550	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1066	FDK-CC725/H1	CC725/H1	QSK19-G4	QSK19-G4	50	50	p650/520 s725/580	p650/520 s725/580	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1067	FDK-CC800/H1	CC800/H1	KT38-GA	KT38-GA	50	50	p725/580 s800/640	p725/580 s800/640	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1068	FDK-CC825/H1	CC825/H1	KTA38-G2	KTA38-G2	50	50	p750/600 s825/660	p750/600 s825/660	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1069	FDK-CC900/H1	CC900/H1	KTA38-G2B	KTA38-G2B	50	50	p800/640 s900/720	p800/640 s900/720	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1070	FDK-CC1000/H1	CC1000/H1	KTA38-G2A	KTA38-G2A	50	50	p910/720 s1000/800	p910/720 s1000/800	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1071	FDK-CC1100/H1	CC1100/H1	KTA38-G5	KTA38-G5	50	50	p1000/800 s1100/880	p1000/800 s1100/880	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1072	FDK-CC1250/H1	CC1250/H1	KTA38-G9	KTA38-G9	50	50	p1125/900 s1250/1000	p1125/900 s1250/1000	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1073	FDK-CC1375/H1	CC1375/H1	KTA50-G3	KTA50-G3	50	50	p1250/1000 s1375/1100	p1250/1000 s1375/1100	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1074	FDK-CC1375E/H1	CC1375E/H1	QSK38-G5	QSK38-G5	50	50	p1250/1000 s1375/1100	p1250/1000 s1375/1100	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1075	FDK-CC1500/H1	CC1500/H1	KTA50-G8	KTA50-G8	50	50	p1375/1100 s1500/1200	p1375/1100 s1500/1200	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1076	FDK-CC1650/H1	CC1650/H1	KTA50-GS8	KTA50-GS8	50	50	p1500/1200 s1650/1320	p1500/1200 s1650/1320	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1077	FDK-P10/H1	P10/H1	403A-11G1	403D-11G+403A-11G1	50	/50	p9/7 s10/8	p9/7 s10/8	động cơ cùng một trong hai dòng web; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1078	FDK-P14/H1	P14/H1	403A-15G1	403A-15G1	50	50	p13/10 s14/11	p13/10 s14/11	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1079	FDK-P16/H1	P16/H1	403A-15G2	403A-15G2	50	50	p15/12 s16/13	p15/12 s16/13	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1080	FDK-P23/H1	P23/H1	404A-22G1	404A-22G1	50	50	p20/16 s23/18	p20/16 s23/18	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1081	FDK-P33/H1	P33/H1	1103A-33G	1103A-33G	50	50	p30/24 s33/26	p30/24 s33/26	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1082	FDK-P50/H1	P50/H1	1103A-33TG1	1103A-33TG1	50	50	p45/36 s50/40	p45/36 s50/40	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1083	FDK-P65/H1	P65/H1	1103A-33TG2	1103A-33TG2	50	50	p60/48 s65/52	p60/48 s65/52	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1084	FDK-P73/H1	P73/H1	1104A-44TG1	1104A-44TG1	50	50	p65/52 s73/58	p65/52 s73/58	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1085	FDK-P88/H1	P88/H1	1104A-44TG2	1104A-44TG2	50	50	p80/64 s88/70	p80/64 s88/70	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1086	FDK-P110/H1	P110/H1	1104C-44TAG2	1104C-44TAG2	50	50	p100/80 s110/88	p100/80 s110/88	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1087	FDK-P150/H1	P150/H1	1106A-70TG1	1106A-70TG1	50	50	p135/108 s150/120	p135/108 s150/120	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1088	FDK-P165/H1	P165/H1	1106A-70TAG2	1106A-70TAG2	50	50	p150/120 s165/132	p150/120 s165/132	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1089	FDK-P198/H1	P198/H1	1106A-70TAG3	1106A-70TAG3	50	50	p180/144 s198/158	p180/144 s198/158	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1090	FDK-P220/H1	P220/H1	1106A-70TAG4	1106A-70TAG4	50	50	p200/160 s220/176	p200/160 s220/176	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1091	FDK-P250E/H1	P250E/H1	1506A-E88TAG2	1506A-E88TAG2	50	50	p225/180 s250/200	p225/180 s250/200	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1092	FDK-P275E/H1	P275E/H1	1506A-E88TAG3	1506A-E88TAG3	50	50	p250/200 s275/220	p250/200 s275/220	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1093	FDK-P300E/H1	P300E/H1	1506A-E88TAG5	1506A-E88TAG5	50	50	p275/220 s300/240	p275/220 s300/240	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1094	FDK-P331E/H1	P331E/H1	1506A-E88TAG5	1506A-E88TAG5	50	50	p300/240 s331/265	p300/240 s331/265	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1095	FDK-P344E/H1	P344E/H1	2206C-E13TAG2	2206C-E13TAG2	50	50	p313/250 s344/275	p313/250 s344/275	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1096	FDK-P388E/H1	P388E/H1	2206C-E13TAG2	2206C-E13TAG2	50	50	p350/280 s388/310	p350/280 s388/310	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1098	FDK-P500E/H1	P500E/H1	2506C-E15TAG1	2506C-E15TAG1	50	50	p450/360 s500/400	p450/360 s500/400	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1100	FDK-P660E/H1	P660E/H1	2806C-E18TAG1A	2806C-E18TAG1A	50	50	p600/480 s660/528	p600/480 s660/528	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1101	FDK-P688E/H1	P688E/H1	2806A-E18TAG2	2806A-E18TAG2	50	50	p625/500 s688/550	p625/500 s688/550	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1102	FDK-P725E/H1	P725E/H1	2806A-E18TAG2	2806A-E18TAG2	50	50	p650/520 s725/580	p650/520 s725/580	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1103	FDK-P825/H1	P825/H1	4006-23TAG2A	4006-23TAG3A+4006-23TAG2A	50	/50	p750/600 s825/660	p750/600 s825/660	động cơ cùng một trong hai dòng web; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1104	FDK-P900/H1	P900/H1	4006-23TAG3A	4006-23TAG3A	50	50	p800/640 s900/720	p800/640 s900/720	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1105	FDK-P1000/H1	P1000/H1	4008-TAG2	4008-TAG2	50	50	p900/720 s1000/800	p900/720 s1000/800	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1106	FDK-P1100/H1	P1100/H1	4008-TAG2	4008-TAG2	50	50	p1000/800 s1100/880	p1000/800 s1100/880	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1107	FDK-P1250/H1	P1250/H1	4008-30TAG3	4008-30TAG3	50	50	p1125/900 s1250/1000	p1125/900 s1250/1000	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1108	FDK-P1375/H1	P1375/H1	4012-46TWG2A	4012-46TAG2A+4012-46TWG2A	50	/50	p1250/1000 s1375/1100	p1250/1000 s1375/1100	động cơ cùng một trong hai dòng web; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1109	FDK-P1500/H1	P1500/H1	4012-46TWG3A	4012-46TWG3A	50	50	p1375/1100 s1500/1200	p1375/1100 s1500/1200	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1110	FDK-P1650/H1	P1650/H1	4012-46TAG2A	4012-46TAG2A	50	50	p1500/1200 s1650/1320	p1500/1200 s1650/1320	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1111	FDK-P1875/H1	P1875/H1	4012-46TAG3A	4012-46TAG3A	50	50	p1700/1360 s1875/1500	p1700/1360 s1875/1500	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1112	FDK-P2063/H1	P2063/H1	4016TAG1A	4016TAG1A	50	50	p1875/1500 s2063/1650	p1875/1500 s2063/1650	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1113	FDK-P2200/H1	P2200/H1	4016TAG2A	4016TAG2A	50	50	p2000/1600 s2200/1760	p2000/1600 s2200/1760	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1114	FDK-P2500/H1	P2500/H1	4016-61TRG3	4016-61TRG3	50	50	p2250/1800 s2500/2000	p2250/1800 s2500/2000	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1115	FDK-M688/H1	M688/H1	S6R2-PTA-C	S6R2-PTA-C	50	/50	p625/500 s688/550	p625/500 s688/550	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1116	FDK-M750/H1	M750/H1	S6R2-PTA-C	S6R2-PTA-C	50	/50	p675/540 s750/600	p675/540 s750/600	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1117	FDK-M825/H1	M825/H1	S6R2-PTAA-C	S6R2-PTAA-C	50	/50	p750/600 s825/660	p750/600 s825/660	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1118	FDK-M1375/H1	M1375/H1	S12R-PTA-C	S12R-PTA-C	50	/50	p1250/1000 s1375/1100	p1250/1000 s1375/1100	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1119	FDK-M1500/H1	M1500/H1	S12R-PTA2-C	S12R-PTA2-C	50	/50	p1375/1100 s1500/1200	p1375/1100 s1500/1200	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1120	FDK-M1650/H1	M1650/H1	S12R-PTAA2-C	S12R-PTAA2-C	50	50	p1500/1200 s1650/1320	p1500/1200 s1650/1320	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1121	FDK-M1925/H1	M1925/H1	S16R-PTA-C	S16R-PTA-C	50	50	p1750/1400 s1925/1540	p1750/1400 s1925/1540	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1122	FDK-M2000/H1	M2000/H1	S16R-PTA2-C	S16R-PTA2-C	50	50	p1875/1500 s2063/1650	p1875/1500 s2063/1650	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1123	FDK-M2200/H1	M2200/H1	S16R-PTAA2-C	S16R-PTAA2-C	50	50	p2000/1600 s2200/1760	p2000/1600 s2200/1760	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1124	FDK-M2500/H1	M2500/H1	S16R2-PTAW-C	S16R2-PTAW-C	50	50	p2250/1800 s2500/2000	p2250/1800 s2500/2000	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1125	FDK-Y23V1/H1	Y23V1-H1	YC4V35-D20	YC4V35-D20	50	/50	p20/16 s23/18	p20/16 s23/18	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1126	FDK-Y23V2/H1	Y23V2-H1	YCDV254FHZ-25	YCDV254FHZ-25	50	/50	p20/16 s23/18	p20/16 s23/18	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1127	FDK-Y28/H1	Y28-H1	YCDV254FHZ-35	YCDV254FHZ-35	50	/50	p25/20 s28/22	p25/20 s28/22	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1128	FDK-Y33V1/H1	Y33V1-H1	YC4V45Z-D20	YC4V45Z-D20	50	/50	p30/24 s33/26	p30/24 s33/26	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1129	FDK-Y33V2/H1	Y33V2-H1	YCDV254FHZ-40	YCDV254FHZ-40	50	/50	p30/24 s33/26	p30/24 s33/26	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1130	FDK-Y41V1/H1	Y41V1-H1	YC4V55Z-D20	YC4V55Z-D20	50	/50	p38/30 s41/33	p38/30 s41/33	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1131	FDK-Y41V2/H1	Y41V2-H1	YCDV254FHZ-50	YCDV254FHZ-50	50	/50	p38/30 s41/33	p38/30 s41/33	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1132	FDK-Y56V1/H1	Y56V1-H1	YC4D80-D34	YC4D80-D34	50	/50	p50/40 s56/45	p50/40 s56/45	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1133	FDK-Y56V2/H1	Y56V2-H1	YCD4V33H6-75	YCD4V33H6-75	50	/50	p50/40 s56/45	p50/40 s56/45	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1134	FDK-Y69V1/H1	Y69V1-H1	YC4D90-D34	YC4D90-D34	50	/50	p63/50 s69/55	p63/50 s69/55	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1135	FDK-Y69V2/H1	Y69V2-H1	YC4D90Z-D25	YC4D90Z-D25	50	/50	p63/50 s69/55	p63/50 s69/55	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1136	FDK-Y83V1/H1	Y83V1-H1	YC4A100Z-D25	YC4A100Z-D25	50	/50	p75/60 s83/66	p75/60 s83/66	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1137	FDK-Y83V2/H1	Y83V2-H1	YC4D105-D34	YC4D105-D34	50	/50	p75/60 s83/66	p75/60 s83/66	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1138	FDK-Y113V1/H1	Y113V1-H1	YC4A140L-D25	YC4A140L-D25	50	/50	p100/80 s113/90	p100/80 s113/90	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1139	FDK-Y113V2/H1	Y113V2-H1	YC4D140-D31	YC4D140-D31	50	/50	p100/80 s113/90	p100/80 s113/90	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1140	FDK-Y125/H1	Y125-H1	YC4D155-D31	YC4D155-D31	50	/50	p113/90 s125/100	p113/90 s125/100	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1141	FDK-Y138/H1	Y138-H1	YC4A180L-D2	YC4A180L-D20+YC4A180L-D2	50	/50	p125/100 s138/110	p125/100 s138/110	động cơ cùng một trong hai dòng web; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1142	FDK-Y150/H1	Y150-H1	YC4A190-D30	YC4A190-D30	50	/50	p138/110 s150/120	p138/110 s150/120	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1143	FDK-Y165V1/H1	Y165V1-H1	YC6A205-D30	YC6A205-D30	50	/50	p150/120 s165/132	p150/120 s165/132	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1144	FDK-Y165V2/H1	Y165V2-H1	YC6B205L-D20	YC6B205L-D20	50	/50	p150/120 s165/132	p150/120 s165/132	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1145	FDK-Y200V1/H1	Y200V1-H1	YC6A245-D30	YC6A245-D30	50	/50	p188/150 s200/160	p188/150 s200/160	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1146	FDK-Y200V2/H1	Y200V2-H1	YC6A245L-D21	YC6A245L-D21	50	/50	p188/150 s200/160	p188/150 s200/160	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1147	FDK-Y220V1/H1	Y220V1-H1	YC6A275-D30	YC6A275-D30	50	/50	p200/160 s220/176	p200/160 s220/176	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1148	FDK-Y220V2/H1	Y220V2-H1	YCD6Q33H6-260	YCD6Q33H6-260	50	/50	p200/160 s220/176	p200/160 s220/176	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1149	FDK-Y275V1/H1	Y275V1-H1	YC6MK350-D30	YC6MK350-D30	50	/50	p250/200 s275/220	p250/200 s275/220	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1150	FDK-Y275V2/H1	Y275V2-H1	YC6MK350L-D20	YC6MK350L-D20	50	/50	p250/200 s275/220	p250/200 s275/220	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1151	FDK-Y344V1/H1	Y344V1-H1	YC6MK420-D30	YC6MK420-D30	50	/50	p313/250 s344/275	p313/250 s344/275	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1152	FDK-Y344V2/H1	Y344V2-H1	YC6MK420L-D20	YC6MK420L-D20	50	/50	p313/250 s344/275	p313/250 s344/275	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1153	FDK-Y375/H1	Y375-H1	YC6MK450-D30	YC6MK450-D30	50	/50	p350/280 s375/300	p350/280 s375/300	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1154	FDK-Y413V1/H1	Y413V1-H1	YC6K500-D31	YC6K500-D31	50	/50	p375/300 s413/330	p375/300 s413/330	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1155	FDK-Y413V2/H1	Y413V2-H1	YC6MJ500-D30	YC6MJ500-D30	50	/50	p375/300 s413/330	p375/300 s413/330	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1156	FDK-Y413V3/H1	Y413V3-H1	YC6MJ500L-D21	YC6MJ500L-D21	50	/50	p375/300 s413/330	p375/300 s413/330	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1157	FDK-Y450V1/H1	Y450V1-H1	YC6K520-D30	YC6K520-D30	50	/50	p400/320 s450/360	p400/320 s450/360	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1158	FDK-Y450V2/H1	Y450V2-H1	YC6MJ540-D30	YC6MJ540-D30	50	/50	p400/320 s450/360	p400/320 s450/360	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1159	FDK-Y500V1/H1	Y500V1-H1	YC6K600-D30	YC6K600-D30	50	/50	p450/360 s500/400	p450/360 s500/400	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1160	FDK-Y500V2/H1	Y500V2-H1	YC6MJ600-D30	YC6MJ600-D30	50	/50	p450/360 s500/400	p450/360 s500/400	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1161	FDK-Y550V1/H1	Y550V1-H1	YC6K660-D30	YC6K660-D30	50	/50	p500/400 s550/440	p500/400 s550/440	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1162	FDK-Y550V2/H1	Y550V2-H1	YC6T660-D31	YC6T660-D31	50	/50	p500/400 s550/440	p500/400 s550/440	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1163	FDK-Y625/H1	Y625-H1	YC6TD780-D31	YC6TD780-D31	50	/50	p563/450 s625/500	p563/450 s625/500	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1164	FDK-Y688V1/H1	Y688V1-H1	YC6TC840-D31	YC6TC840-D31	50	/50	p625/500 s688/550	p625/500 s688/550	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1165	FDK-Y688V2/H1	Y688V2-H1	YC6TD840-D31	YC6TD840-D31	50	/50	p625/500 s688/550	p625/500 s688/550	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1166	FDK-Y756V1/H1	Y756V1-H1	YC6TC900-D31	YC6TC900-D31	50	/50	p688/550 s756/605	p688/550 s756/605	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1167	FDK-Y756V2/H1	Y756V2-H1	YC6TD900-D31	YC6TD900-D31	50	/50	p688/550 s756/605	p688/550 s756/605	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1168	FDK-Y825/H1	Y825-H1	YC6TD1000-D30	YC6TD1000-D30	50	/50	p750/600 s825/660	p750/600 s825/660	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1169	FDK-Y888V1/H1	Y888V1-H1	YC6TD1100-D30	YC6TD1100-D30	50	/50	p813/650 s888/710	p813/650 s888/710	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1170	FDK-Y888V2/H1	Y888V2-H1	YC6TH1070-D31	YC6TH1070-D31	50	/50	p813/650 s888/710	p813/650 s888/710	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1171	FDK-Y1000/H1	Y1000-H1	YC6TH1220-D31	YC6TH1220-D31	50	/50	p913/730 s1000/800	p913/730 s1000/800	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1172	FDK-Y1100V1/H1	Y1100V1-H1	YC6TH1320-D31	YC6TH1320-D31	50	/50	p1000/800 s1100/880	p1100/880 s1100/880	động cơ cùng; tần số khớp; công suất chênh (cùng máy: mức còn lại khớp)
+ghep+khong-ghep	ghep	1173	FDK-Y1100V2/H1	Y1100V2-H1	YC12VTD1350-D30	YC12VTD1350-D30	50	/50	p1000/800 s1100/880	p1100/880 s1100/880	động cơ cùng; tần số khớp; công suất chênh (cùng máy: mức còn lại khớp)
+ghep+khong-ghep	ghep	1174	FDK-Y1250V1/H1	Y1250V1-H1	YC6C1520-D31	YC6C1520-D31	50	/50	p1125/900 s1250/1000	p1125/900 s1250/1000	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1175	FDK-Y1250V2/H1	Y1250V2-H1	YC12VTD1500-D30	YC12VTD1500-D30	50	/50	p1125/900 s1250/1000	p1125/900 s1250/1000	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1176	FDK-Y1375V1/H1	Y1375V1-H1	YC6C1660-D30	YC6C1660-D30	50	/50	p1250/1000 s1375/1100	p1250/1000 s1375/1100	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1177	FDK-Y1375V2/H1	Y1375V2-H1	YC6C1660-D31	YC6C1660-D31	50	/50	p1250/1000 s1375/1100	p1250/1000 s1375/1100	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1178	FDK-Y1375V3/H1	Y1375V3-H1	YC12VTD1680-D30	YC12VTD1680-D30	50	/50	p1250/1000 s1375/1100	p1250/1000 s1375/1100	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1179	FDK-Y1500/H1	Y1500-H1	YC12VTD1830-D30	YC12VTD1830-D30	50	50	p1375/1100 s1500/1200	p1375/1100 s1500/1200	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1180	FDK-Y1650V1/H1	Y1650V1-H1	YC12VC2070-D31	YC12VC2070-D31	50	50	p1500/1200 s1650/1320	p1500/1200 s1650/1320	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1181	FDK-Y1650V2/H1	Y1650V2-H1	YC12VTD2000-D30	YC12VTD2000-D30	50	50	p1500/1200 s1650/1320	p1500/1200 s1650/1320	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1182	FDK-Y1875V1/H1	Y1875V1-H1	YC12VC2270-D31	YC12VC2270-D31	50	50	p1688/1350 s1875/1500	p1688/1350 s1875/1500	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1183	FDK-Y1875V2/H1	Y1875V2-H1	YC16VTD2270-D30	YC16VTD2270-D30	50	50	p1688/1350 s1875/1500	p1688/1350 s1875/1500	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1184	FDK-Y2063V1/H1	Y2063V1-H1	YC12VC2510-D31	YC12VC2510-D31	50	50	p1875/1500 s2063/1650	p1875/1500 s2063/1650	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1185	FDK-Y2063V2/H1	Y2063V2-H1	YC16VTD2510-D30	YC16VTD2510-D30	50	50	p1875/1500 s2063/1650	p1875/1500 s2063/1650	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1186	FDK-Y2200V1/H1	Y2200V1-H1	YC12VC2700-D31	YC12VC2700-D31	50	50	p2000/1600 s2200/1760	p2000/1600 s2200/1760	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1187	FDK-Y2200V2/H1	Y2200V2-H1	YC16VTD2700-D30	YC16VTD2700-D30	50	50	p2000/1600 s2200/1760	p2000/1600 s2200/1760	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1188	FDK-Y2500V1/H1	Y2500V1-H1	YC12VC3000-D30	YC12VC3000-D30	50	50	p2250/1800 s2500/2000	p2250/1800 s2500/2100	động cơ cùng; tần số khớp; công suất chênh (cùng máy: mức còn lại khớp)
+ghep+khong-ghep	ghep	1189	FDK-Y2500V2/H1	Y2500V2-H1	YC16VC3000-D31	YC16VC3000-D31	50	50	p2250/1800 s2500/2000	p2250/1800 s2500/2100	động cơ cùng; tần số khớp; công suất chênh (cùng máy: mức còn lại khớp)
+ghep+khong-ghep	ghep	1190	FDK-Y2750/H1	Y2750-H1	YC16VC3300-D31	YC16VC3300-D31	50	50	p2500/2000 s2750/2200	p2500/2000 s2750/2200	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1191	FDK-Y3000/H1	Y3000-H1	YC16VC3600-D31	YC16VC3600-D31	50	50	p2750/2200 s3000/2400	p2750/2200 s3000/2400	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1192	FDK-Y3250/H1	Y3250-H1	YC16VC4000-D31	YC16VC4000-D31	50	50	p3000/2400 s3250/2600	p3000/2400 s3250/2600	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1193	FDK-SC69V2/H1	SC69V2-H1	SC4H95D2	SC4H95D2	50	50	p63/50 s69/55	p63/50 s69/55	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1194	FDK-SC94V1/H1	SC94V1-H1	4HTAA4.3-G33	4HTAA4.3-G33	50	50	p85/68 s94/75	p85/68 s94/75	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1195	FDK-SC94V2/H1	SC94V2-H1	SC4H115D2	SC4H115D2	50	50	p85/68 s94/75	p85/68 s94/75	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1196	FDK-SC110V1/H1	SC110V1-H1	4HTAA4.3-G34	4HTAA4.3-G34	50	/50	p100/80 s110/88	p100/80 s110/88	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1197	FDK-SC110V2/H1	SC110V2-H1	SC4H140D2	SC4H140D2	50	/50	p100/80 s110/88	p100/80 s110/88	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1198	FDK-SC138V1/H1	SC138V1-H1	4HTAA4.3-G36	4HTAA4.3-G36	50	/50	p125/100 s138/110	p125/100 s138/110	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1199	FDK-SC138V2/H1	SC138V2-H1	SC4H180D2	SC4H180D2	50	/50	p125/100 s138/110	p125/100 s138/110	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1200	FDK-CD313/H1	CD313/H1	6LTAA9.5-G3	6LTAA9.5-G3	50	50	p275/220 s313/250	p275/220 s313/250	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1203	FDK-SC165V1/H1	SC165V1-H1	6HTAA6.5-G32	6HTAA6.5-G32	50	50	p150/120 s165/132	p150/120 s165/132	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1204	FDK-SC165V2/H1	SC165V2-H1	SC7H205D2	SC7H205D2	50	50	p150/120 s165/132	p150/120 s165/132	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1205	FDK-SC206V1/H1	SC206V1-H1	6HTAA6.5-G33	6HTAA6.5-G33	50	/50	p188/150 s206/165	p188/150 s206/165	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1206	FDK-SC206V2/H1	SC206V2-H1	SC7H250D2	SC7H250D2	50	/50	p188/150 s206/165	p188/150 s206/165	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1207	FDK-SC220V1/H1	SC220V1-H1	6HTAA6.5-G34	6HTAA6.5-G34	50	50	p200/160 s220/176	p200/160 s220/176	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1208	FDK-SC220V2/H1	SC220V2-H1	SC8D280D2	SC8D280D2	50	50	p200/160 s220/176	p200/160 s220/176	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1209	FDK-SC250V1/H1	SC250V1-H1	6DTAA8.9-G32	6DTAA8.9-G32	50	50	p225/180 s250/200	p225/180 s250/200	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1210	FDK-SC250V2/H1	SC250V2-H1	SC9D310D2	SC9D310D2	50	50	p225/180 s250/200	p225/180 s250/200	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1211	FDK-SC275V1/H1	SC275V1-H1	6DTAA8.9-G33	6DTAA8.9-G33	50	50	p250/200 s275/220	p250/200 s275/220	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1212	FDK-SC275V2/H1	SC275V2-H1	SC9D340D2	SC9D340D2	50	50	p250/200 s275/220	p250/200 s275/220	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1213	FDK-SC344V1/H1	SC344V1-H1	6ETAA11.8-G32	6ETAA11.8-G32	50	/50	p313/250 s344/275	p344/275 s344/275	động cơ cùng; tần số khớp; công suất chênh (cùng máy: mức còn lại khớp)
+ghep+khong-ghep	ghep	1214	FDK-SC344V2/H1	SC344V2-H1	SC13G420D2	SC13G420D2	50	/50	p313/250 s344/275	p344/275 s344/275	động cơ cùng; tần số khớp; công suất chênh (cùng máy: mức còn lại khớp)
+ghep+khong-ghep	ghep	1215	FDK-SC385V1/H1	SC385V1-H1	6ETAA11.8-G33	6ETAA11.8-G33	50	/50	p350/280 s385/308	p350/280 s385/308	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1216	FDK-SC385V2/H1	SC385V2-H1	SC12E460D2	SC12E460D2	50	/50	p350/280 s385/308	p350/280 s385/308	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1217	FDK-SC413V1/H1	SC413V1-H1	6ETAA11.8-G31	6ETAA11.8-G31	50	/50	p375/300 s413/330	p375/300 s413/330	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1218	FDK-SC413V2/H1	SC413V2-H1	SC15G500D2	SC15G500D2	50	/50	p375/300 s413/330	p375/300 s413/330	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1219	FDK-SC450V1/H1	SC450V1-H1	6ETAA12.8-G32	6ETAA12.8-G32	50	/50	p400/320 s450/360	p400/320 s450/360	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1220	FDK-SC450V2/H1	SC450V2-H1	SC13E550D2	SC13E550D2	50	/50	p400/320 s450/360	p400/320 s450/360	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1221	FDK-SC500V1/H1	SC500V1-H1	6ETAA12.8-G31	6ETAA12.8-G31	50	/50	p450/360 s500/400	p450/360 s500/400	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1222	FDK-SC500V2/H1	SC500V2-H1	SC25G610D2	SC25G610D2	50	/50	p450/360 s500/400	p450/360 s500/400	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1223	FDK-SC563V1/H1	SC563V1-H1	6ETAA12.8-G310	6ETAA12.8-G310	50	/50	p500/400 s563/450	p500/400 s563/450	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1224	FDK-SC563V2/H1	SC563V2-H1	6KTAA25-G311	6KTAA25-G311	50	/50	p500/400 s563/450	p500/400 s563/450	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1225	FDK-SC563V3/H1	SC563V3-H1	12GTAA27-G34	12GTAA27-G34	50	/50	p500/400 s563/450	p500/400 s563/450	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1226	FDK-SC563V4/H1	SC563V4-H1	SC25G690D2	SC25G690D2	50	/50	p500/400 s563/450	p500/400 s563/450	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1227	FDK-SC625V1/H1	SC625V1-H1	6KTAA25-G310	6KTAA25-G310	50	/50	p563/450 s625/500	p563/450 s625/500	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1228	FDK-SC625V2/H1	SC625V2-H1	12GTAA27-G33	12GTAA27-G33	50	/50	p563/450 s625/500	p563/450 s625/500	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1229	FDK-SC625V3/H1	SC625V3-H1	SC27G755D2	SC27G755D2	50	/50	p563/450 s625/500	p563/450 s625/500	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1230	FDK-SC688V1/H1	SC688V1-H1	6KTAA25-G39	6KTAA25-G39	50	/50	s688/550	p625/500 s688/550	động cơ cùng; tần số khớp; công suất chênh (cùng máy: mức còn lại khớp)
+ghep+khong-ghep	ghep	1231	FDK-SC688V2/H1	SC688V2-H1	12GTAA27-G32	12GTAA27-G32	50	/50	s688/550	p625/500 s688/550	động cơ cùng; tần số khớp; công suất chênh (cùng máy: mức còn lại khớp)
+ghep+khong-ghep	ghep	1232	FDK-SC688V3/H1	SC688V3-H1	SC27G830D2	SC27G830D2	50	/50	s688/550	p625/500 s688/550	động cơ cùng; tần số khớp; công suất chênh (cùng máy: mức còn lại khớp)
+ghep+khong-ghep	ghep	1233	FDK-SC750V1/H1	SC750V1-H1	6KTAA25-G38	6KTAA25-G38	50	/50	s750/600	p688/550 s750/600	động cơ cùng; tần số khớp; công suất chênh (cùng máy: mức còn lại khớp)
+ghep+khong-ghep	ghep	1234	FDK-SC750V2/H1	SC750V2-H1	12GTAA27-G31	12GTAA27-G31	50	/50	s750/600	p688/550 s750/600	động cơ cùng; tần số khớp; công suất chênh (cùng máy: mức còn lại khớp)
+ghep+khong-ghep	ghep	1235	FDK-SC750V3/H1	SC750V3-H1	SC27G900D2	SC27G900D2	50	/50	s750/600	p688/550 s750/600	động cơ cùng; tần số khớp; công suất chênh (cùng máy: mức còn lại khớp)
+ghep+khong-ghep	ghep	1236	FDK-SC825V1/H1	SC825V1-H1	6KTAA25-G32	6KTAA25-G32	50	/50	s825/660	p750/600 s825/660	động cơ cùng; tần số khớp; công suất chênh (cùng máy: mức còn lại khớp)
+ghep+khong-ghep	ghep	1237	FDK-SC825V2/H1	SC825V2-H1	6KTAA25-G37	6KTAA25-G37	50	/50	s825/660	p750/600 s825/660	động cơ cùng; tần số khớp; công suất chênh (cùng máy: mức còn lại khớp)
+ghep+khong-ghep	ghep	1238	FDK-SC825V3/H1	SC825V3-H1	SC25K990D2	SC25K990D2	50	/50	s825/660	p750/600 s825/660	động cơ cùng; tần số khớp; công suất chênh (cùng máy: mức còn lại khớp)
+ghep+khong-ghep	ghep	1239	FDK-SC900/H1	SC900-H1	6KTAA25-G31	6KTAA25-G31	50	/50	p800/640 s900/720	p800/640 s900/720	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1240	FDK-SC1000V1/H1	SC1000V1-H1	6KTAA25-G320	6KTAA25-G320	50	/50	p900/720 s1000/800	p900/720 s1000/800	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1241	FDK-SC1000V2/H1	SC1000V2-H1	6WTAA35-G32	6WTAA35-G32	50	/50	p900/720 s1000/800	p900/720 s1000/800	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1242	FDK-SC1100V1/H1	SC1100V1-H1	6KTAA25-G321	6KTAA25-G321	50	/50	p1000/800 s1100/880	p1000/800 s1100/880	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1243	FDK-SC1100V2/H1	SC1100V2-H1	6WTAA35-G31	6WTAA35-G31	50	/50	p1000/800 s1100/880	p1000/800 s1100/880	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1244	FDK-SC1250/H1	SC1250-H1	6WTAA35-G310	6WTAA35-G310	50	/50	p1125/900 s1250/1000	p1125/900 s1250/1000	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1245	FDK-SC1375/H1	SC1375-H1	6WTAA35-G311	6WTAA35-G311	50	/50	p1250/1000 s1375/1100	p1250/1000 s1375/1100	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1246	FDK-SC1500/H1	SC1500-H1	12KTA58-G36	12KTA58-G36	50	/50	p1375/1100 s1500/1200	p1375/1100 s1500/1200	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1247	FDK-SC1688/H1	SC1688-H1	12KTA58-G35	12KTA58-G35	50	/50	p1653/1250 s1688/1350	p1653/1250 s1688/1350	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1248	FDK-SC1875/H1	SC1875-H1	12KTA58-G34	12KTA58-G34	50	/50	p1688/1350 s1875/1500	p1688/1350 s1875/1500	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1249	FDK-SC2063/H1	SC2063-H1	12KTA58-G33	12KTA58-G33	50	/50	p1875/1500 s2063/1650	p1875/1500 s2063/1650	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1250	FDK-SC2200/H1	SC2200-H1	12KTA58-G32	12KTA58-G32	50	50	p2000/1600 s2200/1760	p2000/1600 s2200/1760	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1251	FDK-SC2500/H1	SC2500-H1	12KTA58-G31	12KTA58-G31	50	50	p2250/1800 s2500/2000	p2250/1800 s2500/2000	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1252	FDK-W25/H1	W25-H1	WP2.3D25E200	WP2.3D25E200	50	/50	p23/18 s25/20	p23/18 s25/20	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1253	FDK-W33/H1	W33-H1	WP2.3D33E200	WP2.3D33E200	50	/50	p30/24 s33/26	p30/24 s33/26	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1254	FDK-W41/H1	W41-H1	WP2.3D40E200	WP2.3D40E200	50	/50	p38/30 s41/33	p38/30 s41/33	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1255	FDK-W50/H1	W50-H1	WP2.3D48E200	WP2.3D48E200	50	/50	p45/36 s50/40	p45/36 s50/40	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1256	FDK-W69/H1	W69-H1	WP4.1D66E200	WP4.1D66E200	50	/50	p63/50 s69/55	p63/50 s69/55	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1257	FDK-W88/H1	W88-H1	WP4.1D80E200	WP4.1D80E200	50	/50	p80/64 s88/70	p80/64 s88/70	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1258	FDK-W110/H1	W110-H1	WP4.1D100E200	WP4.1D100E200	50	/50	p100/80 s110/88	p100/80 s110/88	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1259	FDK-W138/H1	W138-H1	WP6D132E200	WP6D132E200	50	/50	p125/100 s138/110	p125/100 s138/110	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1260	FDK-W165/H1	W165-H1	WP6D152E200	WP6D152E200	50	/50	p150/120 s165/132	p150/120 s165/132	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1261	FDK-W220/H1	W220-H1	WP10D200E200	WP10D200E200	50	/50	p200/160 s220/176	p200/160 s220/176	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1262	FDK-W250/H1	W250-H1	WP10D238E200	WP10D238E200	50	/50	p225/180 s250/200	p225/180 s250/200	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1263	FDK-W275/H1	W275-H1	WP10D264E200	WP10D264E200	50	/50	p250/200 s275/220	p250/200 s275/220	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1264	FDK-W344/H1	W344-H1	WP10D320E200	WP10D320E200	50	/50	p313/250 s344/275	p313/250 s344/275	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1265	FDK-W413/H1	W413-H1	WP12D353E200	WP12D353E200	50	/50	p375/300 s413/330	p375/300 s413/330	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1266	FDK-W438/H1	W438-H1	WP13D385E200	WP13D385E200	50	/50	p400/320 s438/350	p400/320 s438/350	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1267	FDK-W500/H1	W500-H1	WP13D440E310	WP13D440E310	50	/50	p450/360 s500/400	p450/360 s500/400	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1268	FDK-W550/H1	W550-H1	WP13D490E310	WP13D490E310	50	/50	p500/400 s550/440	p500/400 s550/440	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1269	FDK-W688/H1	W688-H1	6M33D633E200	6M33D633E200	50	/50	p625/500 s688/550	p625/500 s688/550	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1270	FDK-W750/H1	W750-H1	6M33D670E200	6M33D670E200	50	/50	p688/550 s750/600	p688/550 s750/600	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1271	FDK-W825/H1	W825-H1	6M33D725E310	6M33D725E310	50	/50	p750/600	p750/600 s825/600	động cơ cùng; tần số khớp; công suất chênh (cùng máy: mức còn lại khớp)
+ghep+khong-ghep	ghep	1272	FDK-W888/H1	W888-H1	8M33D800E200	8M33D800E200	50	/50	p800/640 s888/710	p800/640 s888/710	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1273	FDK-W1000/H1	W1000-H1	8M33D890E200	8M33D890E200	50	/50	p900/720 s1000/800	p900/720 s1000/800	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1274	FDK-W1100/H1	W1100-H1	8M33D975E310	8M33D975E310	50	/50	p1000/800 s1100/880	p1000/800 s1100/880	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1275	FDK-W1250/H1	W1250-H1	12M33D1108E200	12M33D1108E200	50	/50	p1125/900 s1250/1000	p1125/900 s1250/1000	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1276	FDK-W1375V1/H1	W1375V1-H1	12M33D1210E200	12M33D1210E200	50	/50	p1250/1000 s1375/1100	p1250/1000 s1375/1100	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1277	FDK-W1375V2/H1	W1375V2-H1	12M33D1240E310	12M33D1240E310	50	/50	p1250/1000 s1375/1100	p1250/1000 s1375/1100	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1278	FDK-W1500V1/H1	W1500V1-H1	12M33D1320E200	12M33D1320E200	50	/50	p1375/1100 s1500/1200	p1375/1100 s1500/1200	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1279	FDK-W1500V2/H1	W1500V2-H1	12M33D1320E310	12M33D1320E310	50	/50	p1375/1100 s1500/1200	p1375/1100 s1500/1200	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1280	FDK-W1650/H1	W1650-H1	12M33D1500E310	12M33D1500E310	50	/50	p1500/1200 s1650/1320	p1500/1200 s1650/1320	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1281	FDK-W1825/H1	W1825-H1	16M33D1580E310	16M33D1580E310	50	/50	p1650/1320 s1825/1460	p1650/1320 s1825/1460	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1282	FDK-W1900/H1	W1900-H1	16M33D1680E310	16M33D1680E310	50	/50	p1750/1400 s1900/1520	p1750/1400 s1900/1520	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1283	FDK-W2063/H1	W2063-H1	16M33D1800E310	16M33D1800E310	50	/50	p1875/1500 s2063/1650	p1875/1500 s2063/1650	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1284	FDK-W2200/H1	W2200-H1	16M33D1980E310	16M33D1980E310	50	/50	p2000/1600 s2200/1760	p2000/1600 s2200/1760	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1285	FDK-SC69V1/H1	SC69V1-H1	4HTAA4.3-G32	4HTAA4.3-G32	50	50	p63/50 s69/55	p63/50 s69/55	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1303	FDK-CC500/H2	CC500-H2	KTA19-G2	KTA19-G2	60	60	p450/360 s500/400	p450/360 s500/400	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1312	FDK-CC1000/H2	CC1000-H2	KTA38-G2	KTA38-G2	60	60	p906/725 s1000/800	p910/720 s1000/800	động cơ cùng; tần số khớp; công suất chênh (cùng máy: mức còn lại khớp)
+ghep+khong-ghep	ghep	1313	FDK-CC1250/H2	CC1250-H2	KTA38-G4	KTA38-G4	60	60	p1125/900 s1250/1000	p1125/900 s1250/1000	động cơ cùng; tần số khớp; công suất khớp
+ghep+khong-ghep	ghep	1314	FDK-CC1375/H2	CC1375-H2	KTA38-G9	KTA38-G9	60	60	s1375/1100	p1250/1000 s1375/1100	động cơ cùng; tần số khớp; công suất chênh (cùng máy: mức còn lại khớp)
+ghep+khong-ghep	ghep	1318	FDK-CC1875/H2	CC1875-H2	KTA50-G9	KTA50-G9	60	60	p1575/1260 s1875/1500	p1600/1280 s1875/1500	động cơ cùng; tần số khớp; công suất chênh (cùng máy: mức còn lại khớp)
+ghep+khong-ghep	ghep	1339	FDK-CG1750/H2	CG1750-H2	QSK50-G3	QSK50-G3	60	60	p1594/1275 s1750/1400	p1500/1200 s1750/1400	động cơ cùng; tần số khớp; công suất chênh (cùng máy: mức còn lại khớp)
+ghep+khong-ghep	khong-ghep	1050	FDK-CC275/H1	CC275/H1	NT855-GA	NTA855-GA	50	50	p250/200 s275/220	p250/200 s275/220	khác động cơ → giữ tên tờ (đúng luật)
+ghep+khong-ghep	khong-ghep	1202	FDK-M2500/H1	M2500/H1	S16R-PTAW-C	S16R2-PTAW-C	50	50	p2250/1800 s2500/2000	p2250/1800 s2500/2000	khác động cơ → giữ tên tờ (đúng luật)
+ghep+khong-ghep	khong-ghep	1286	FDK-CC275/H1	CC275/H1	MTA11-G2	NTA855-GA	50	50	p250/200 s275/220	p250/200 s275/220	khác động cơ → giữ tên tờ (đúng luật)
+ghep+khong-ghep	khong-ghep	1287	FDK-CC275/H1	CC275/H1	MTA11-G2A	NTA855-GA	50	50	p250/200 s275/220	p250/200 s275/220	khác động cơ → giữ tên tờ (đúng luật)
+ghep+khong-ghep	khong-ghep	1288	FDK-CC275/H1	CC275/H1	NTA855-G1	NTA855-GA	50	50	p250/200 s275/220	p250/200 s275/220	khác động cơ → giữ tên tờ (đúng luật)
+ghep+khong-ghep	khong-ghep	1289	FDK-CC350/H1	CC350/H1	NTA855-G2	NTA855-G1B	50	50	p312/250 s350/280	p312/250 s344/275	khác động cơ → giữ tên tờ (đúng luật)
+ghep+khong-ghep	khong-ghep	1299	FDK-CC1375/H1	CC1375/H1	QSK38-G5	KTA50-G3	50	50	p1250/1000 s1375/1100	p1250/1000 s1375/1100	khác động cơ → giữ tên tờ (đúng luật)
+ghep+khong-ghep	khong-ghep	1307	FDK-CC688/H2	CC688-H2	KTAA19-G5	QSK19-G4	60	60	p600/480 s688/550	p625/500 s688/550	khác động cơ → giữ tên tờ (đúng luật)
+ghep+khong-ghep	khong-ghep	1308	FDK-CC750/H2	CC750-H2	KTAA19-G6A	QSK19-G8	60	60	s750/600	p688/550 s750/600	khác động cơ → giữ tên tờ (đúng luật)
+ghep+khong-ghep	khong-ghep	1320	FDK-CG550/H1	CG550-H1	QSX15-G8	KTA19-G4	50	50	p500/400 s550/440	p500/400 s550/440	khác động cơ → giữ tên tờ (đúng luật)
+ghep+khong-ghep	khong-ghep	1323	FDK-CG1100/H1	CG1100-H1	QST30-G4	KTA38-G5	50	50	p1000/800 s1100/880	p1000/800 s1100/880	khác động cơ → giữ tên tờ (đúng luật)
+ghep+khong-ghep	khong-ghep	1324	FDK-CG1250/H1	CG1250-H1	QSK38-G2	KTA38-G9	50	50	p1125/900 s1250/1000	p1125/900 s1250/1000	khác động cơ → giữ tên tờ (đúng luật)
+ghep+khong-ghep	khong-ghep	1325	FDK-CG1375/H1	CG1375-H1	QSK38-G5	KTA50-G3	50	50	p1250/1000 s1375/1100	p1250/1000 s1375/1100	khác động cơ → giữ tên tờ (đúng luật)
+22-to-2026-doi-so	#HEADER	n	loai	key	cu	moi
+22-to-2026-doi-so	1020	THÊM	engPower		231/1500
+22-to-2026-doi-so	1020	MẤT	POWER.rated	·/35	
+22-to-2026-doi-so	1020	ĐỔI	other	stamforducdi274j	ucdi274j
+22-to-2026-doi-so	1020	THÊM	start		dc24v
+22-to-2026-doi-so	1020	THÊM	coolant		11
+22-to-2026-doi-so	1020	THÊM	pf		0.8
+22-to-2026-doi-so	1020	THÊM	controller		dse7320
+22-to-2026-doi-so	1021	THÊM	engPower		257/1500
+22-to-2026-doi-so	1021	MẤT	POWER.rated	·/26	
+22-to-2026-doi-so	1021	ĐỔI	other	stamforducdi274k	ucdi274k
+22-to-2026-doi-so	1021	THÊM	start		dc24v
+22-to-2026-doi-so	1021	THÊM	coolant		11
+22-to-2026-doi-so	1021	THÊM	pf		0.8
+22-to-2026-doi-so	1021	THÊM	controller		dse7320
+22-to-2026-doi-so	1022	THÊM	engPower		310/1500
+22-to-2026-doi-so	1022	MẤT	POWER.rated	·/26	
+22-to-2026-doi-so	1022	ĐỔI	other	stamfords4l1d-d41	s4l1d-d41
+22-to-2026-doi-so	1022	THÊM	disp		8.8l
+22-to-2026-doi-so	1022	THÊM	start		dc24v
+22-to-2026-doi-so	1022	THÊM	coolant		11
+22-to-2026-doi-so	1022	THÊM	pf		0.8
+22-to-2026-doi-so	1022	THÊM	controller		dse7320
+22-to-2026-doi-so	1027	MẤT	POWER.rated	·/58	
+22-to-2026-doi-so	1027	ĐỔI	other	stamfords5l1d-h41	s5l1d-h41
+22-to-2026-doi-so	1027	THÊM	disp		28l
+22-to-2026-doi-so	1027	THÊM	start		dc24v
+22-to-2026-doi-so	1027	THÊM	coolant		80
+22-to-2026-doi-so	1027	THÊM	pf		0.8
+22-to-2026-doi-so	1027	THÊM	controller		dse7320
+22-to-2026-doi-so	1035	THÊM	engPower		1227kw/1500
+22-to-2026-doi-so	1035	MẤT	POWER.rated	·/116	
+22-to-2026-doi-so	1035	ĐỔI	other	stamfords6l1d-g41	s6l1d-g41
+22-to-2026-doi-so	1035	THÊM	disp		50.3l
+22-to-2026-doi-so	1035	THÊM	start		dc24v
+22-to-2026-doi-so	1035	THÊM	coolant		161
+22-to-2026-doi-so	1035	THÊM	pf		0.8
+22-to-2026-doi-so	1035	THÊM	controller		dse7320
+22-to-2026-doi-so	1037	THÊM	engPower		1429kw/1500
+22-to-2026-doi-so	1037	MẤT	POWER.rated	·/116	
+22-to-2026-doi-so	1037	ĐỔI	other	stamfords6l1d-h41	s6l1d-h41
+22-to-2026-doi-so	1037	THÊM	disp		50.3l
+22-to-2026-doi-so	1037	THÊM	start		dc24v
+22-to-2026-doi-so	1037	THÊM	coolant		140
+22-to-2026-doi-so	1037	THÊM	pf		0.8
+22-to-2026-doi-so	1037	THÊM	controller		dse7320
+22-to-2026-doi-so	1038	THÊM	engPower		1429kw/1500
+22-to-2026-doi-so	1038	MẤT	POWER.rated	·/116	
+22-to-2026-doi-so	1038	ĐỔI	other	stamfords7l1d-c41	s7l1d-c41
+22-to-2026-doi-so	1038	THÊM	disp		50.3l
+22-to-2026-doi-so	1038	THÊM	start		dc24v
+22-to-2026-doi-so	1038	THÊM	coolant		165
+22-to-2026-doi-so	1038	THÊM	pf		0.8
+22-to-2026-doi-so	1038	THÊM	controller		dse7320
+22-to-2026-doi-so	1050	THÊM	engPower		254/1500
+22-to-2026-doi-so	1050	MẤT	POWER.rated	·/22	
+22-to-2026-doi-so	1050	ĐỔI	other	stamforducdi274k	ucdi274k
+22-to-2026-doi-so	1050	THÊM	disp		14l
+22-to-2026-doi-so	1050	THÊM	start		dc24v
+22-to-2026-doi-so	1050	THÊM	coolant		20.8l
+22-to-2026-doi-so	1050	THÊM	pf		0.8
+22-to-2026-doi-so	1050	THÊM	controller		dse7320
+22-to-2026-doi-so	1051	THÊM	engPower		291/1500
+22-to-2026-doi-so	1051	MẤT	POWER.rated	·/22	
+22-to-2026-doi-so	1051	ĐỔI	other	stamfords4l1d-d41	s4l1d-d41
+22-to-2026-doi-so	1051	THÊM	disp		14l
+22-to-2026-doi-so	1051	THÊM	start		dc24v
+22-to-2026-doi-so	1051	THÊM	coolant		20.8l
+22-to-2026-doi-so	1051	THÊM	pf		0.8
+22-to-2026-doi-so	1051	THÊM	controller		dse7320
+22-to-2026-doi-so	1052	THÊM	engPower		321/1500
+22-to-2026-doi-so	1052	MẤT	POWER.rated	·/22	
+22-to-2026-doi-so	1052	ĐỔI	other	stamfords4l1d-e41	s4l1d-e41
+22-to-2026-doi-so	1052	THÊM	disp		14l
+22-to-2026-doi-so	1052	THÊM	start		dc24v
+22-to-2026-doi-so	1052	THÊM	coolant		20.8l
+22-to-2026-doi-so	1052	THÊM	pf		0.8
+22-to-2026-doi-so	1052	THÊM	controller		dse7320
+22-to-2026-doi-so	1059	THÊM	engPower		448/1500
+22-to-2026-doi-so	1059	MẤT	POWER.rated	·/45	
+22-to-2026-doi-so	1059	ĐỔI	other	stamfords4l1d-g41	s4l1d-g41
+22-to-2026-doi-so	1059	THÊM	disp		18.9l
+22-to-2026-doi-so	1059	THÊM	start		dc24v
+22-to-2026-doi-so	1059	THÊM	coolant		30l
+22-to-2026-doi-so	1059	THÊM	pf		0.8
+22-to-2026-doi-so	1059	THÊM	controller		dse7320
+22-to-2026-doi-so	1067	THÊM	engPower		731kw/1500
+22-to-2026-doi-so	1067	MẤT	POWER.rated	·/86	
+22-to-2026-doi-so	1067	ĐỔI	other	stamfords5l1d-h41	s5l1d-h41
+22-to-2026-doi-so	1067	THÊM	disp		37.8l
+22-to-2026-doi-so	1067	THÊM	start		dc24v
+22-to-2026-doi-so	1067	THÊM	coolant		118
+22-to-2026-doi-so	1067	THÊM	pf		0.8
+22-to-2026-doi-so	1067	THÊM	controller		dse7320
+22-to-2026-doi-so	1072	MẤT	POWER.rated	·/86	
+22-to-2026-doi-so	1072	ĐỔI	other	stamfords6l1d-f41	s6l1d-f41
+22-to-2026-doi-so	1072	THÊM	disp		37.8l
+22-to-2026-doi-so	1072	THÊM	start		dc24v
+22-to-2026-doi-so	1072	THÊM	coolant		124
+22-to-2026-doi-so	1072	THÊM	pf		0.8
+22-to-2026-doi-so	1072	THÊM	controller		dse7320
+22-to-2026-doi-so	1073	THÊM	engPower		1227kw/1500
+22-to-2026-doi-so	1073	MẤT	POWER.rated	·/116	
+22-to-2026-doi-so	1073	ĐỔI	other	stamfords6l1d-g41	s6l1d-g41
+22-to-2026-doi-so	1073	THÊM	disp		50.3l
+22-to-2026-doi-so	1073	THÊM	start		dc24v
+22-to-2026-doi-so	1073	THÊM	coolant		161
+22-to-2026-doi-so	1073	THÊM	pf		0.8
+22-to-2026-doi-so	1073	THÊM	controller		dse7320
+22-to-2026-doi-so	1075	THÊM	engPower		1429kw/1500
+22-to-2026-doi-so	1075	MẤT	POWER.rated	·/116	
+22-to-2026-doi-so	1075	ĐỔI	other	stamfords6l1d-h41	s6l1d-h41
+22-to-2026-doi-so	1075	THÊM	disp		50.3l
+22-to-2026-doi-so	1075	THÊM	start		dc24v
+22-to-2026-doi-so	1075	THÊM	coolant		140
+22-to-2026-doi-so	1075	THÊM	pf		0.8
+22-to-2026-doi-so	1075	THÊM	controller		dse7320
+22-to-2026-doi-so	1076	THÊM	engPower		1429kw/1500
+22-to-2026-doi-so	1076	MẤT	POWER.rated	·/116	
+22-to-2026-doi-so	1076	ĐỔI	other	stamfords7l1d-c41	s7l1d-c41
+22-to-2026-doi-so	1076	THÊM	disp		50.3l
+22-to-2026-doi-so	1076	THÊM	start		dc24v
+22-to-2026-doi-so	1076	THÊM	coolant		165
+22-to-2026-doi-so	1076	THÊM	pf		0.8
+22-to-2026-doi-so	1076	THÊM	controller		dse7320
+22-to-2026-doi-so	1116	THÊM	engPower		635/1500
+22-to-2026-doi-so	1116	MẤT	POWER.rated	·/64	
+22-to-2026-doi-so	1116	ĐỔI	other	stamfords5l1d-g4	s5l1d-g4
+22-to-2026-doi-so	1116	THÊM	disp		29.96l
+22-to-2026-doi-so	1116	THÊM	speed		1500rmp
+22-to-2026-doi-so	1116	THÊM	pf		0.8
+22-to-2026-doi-so	1116	THÊM	controller		dse7320
+22-to-2026-doi-so	1117	THÊM	engPower		710/1500
+22-to-2026-doi-so	1117	MẤT	POWER.rated	·/64	
+22-to-2026-doi-so	1117	ĐỔI	other	stamfords5l1d-h4	s5l1d-h4
+22-to-2026-doi-so	1117	THÊM	disp		29.96l
+22-to-2026-doi-so	1117	THÊM	speed		1500rmp
+22-to-2026-doi-so	1117	THÊM	pf		0.8
+22-to-2026-doi-so	1117	THÊM	controller		dse7320
+22-to-2026-doi-so	1118	THÊM	engPower		1190/1500
+22-to-2026-doi-so	1118	MẤT	POWER.rated	·/105	
+22-to-2026-doi-so	1118	ĐỔI	other	stamfords6l1d-g4	s6l1d-g4
+22-to-2026-doi-so	1118	THÊM	disp		49.03l
+22-to-2026-doi-so	1118	THÊM	speed		1500rmp
+22-to-2026-doi-so	1118	THÊM	pf		0.8
+22-to-2026-doi-so	1118	THÊM	controller		dse7320
+22-to-2026-doi-so	1119	THÊM	engPower		1285/1500
+22-to-2026-doi-so	1119	MẤT	POWER.rated	·/105	
+22-to-2026-doi-so	1119	ĐỔI	other	stamfords6l1d-h4	s6l1d-h4
+22-to-2026-doi-so	1119	THÊM	disp		49.03l
+22-to-2026-doi-so	1119	THÊM	speed		1500rmp
+22-to-2026-doi-so	1119	THÊM	pf		0.8
+22-to-2026-doi-so	1119	THÊM	controller		dse7320
+22-to-2026-doi-so	1120	THÊM	engPower		1404/1500
+22-to-2026-doi-so	1120	MẤT	POWER.rated	·/105	
+22-to-2026-doi-so	1120	ĐỔI	other	stamfords7l1d-c41	s7l1d-c41
+22-to-2026-doi-so	1120	THÊM	disp		49.03l
+22-to-2026-doi-so	1120	THÊM	speed		1500rmp
+22-to-2026-doi-so	1120	THÊM	pf		0.8
+22-to-2026-doi-so	1120	THÊM	controller		dse7320
+22-to-2026-doi-so	1122	THÊM	engPower		1760/1500
+22-to-2026-doi-so	1122	MẤT	POWER.rated	·/140	
+22-to-2026-doi-so	1122	ĐỔI	other	stamfords7l1d-f41	s7l1d-f41
+22-to-2026-doi-so	1122	THÊM	speed		1500rmp
+22-to-2026-doi-so	1122	THÊM	pf		0.8
+22-to-2026-doi-so	1122	THÊM	controller		dse7320
+cap-2021-2026	#HEADER	ten	n_2026	genset2021	engine2021	genset2026	engine2026	freq21	freq26	power21	power26	cung_to_may_dong_co
+cap-2021-2026	CG250-H1-QSL9-G2		FDK-CG250/H1	QSL9-G2	FDK-CG250/H1	QSL9-G2		50	{"prime":{"kW":180,"kVA":225},"standby":{"kW":200,"kVA":250}}	{"prime":{"kW":180,"kVA":225},"standby":{"kW":200,"kVA":250}}	cùng
+cap-2021-2026	CG275-H1-QSL9-G3		FDK-CG275/H1	QSL9-G3	FDK-CG275/H1	QSL9-G3	50	50	{"prime":{"kW":200,"kVA":250},"standby":{"kW":220,"kVA":275}}	{"prime":{"kW":200,"kVA":250},"standby":{"kW":220,"kVA":275}}	cùng
+cap-2021-2026	CG330-H1-QSL9-G5		FDK-CG330/H1	QSL9-G5	FDK-CG330/H1	QSL9-G5	50	50	{"prime":{"kW":240,"kVA":300},"standby":{"kW":264,"kVA":330}}	{"prime":{"kW":240,"kVA":300},"standby":{"kW":264,"kVA":330}}	cùng
+cap-2021-2026	CG550-H1-KTA19-G4		FDK-CG550E/H1	KTA19-G4	FDK-CG550/H1	KTA19-G4	50	50	{"prime":{"kW":400,"kVA":500},"standby":{"kW":440,"kVA":550}}	{"prime":{"kW":400,"kVA":500},"standby":{"kW":440,"kVA":550}}	KHÁC
+cap-2021-2026	CG825-H1-VTA28-G6		FDK-CG825/H1	VTA28-G6	FDK-CG825/H1	VTA28-G6	50	50	{"prime":{"kW":600,"kVA":750},"standby":{"kW":650,"kVA":825}}	{"prime":{"kW":600,"kVA":750},"standby":{"kW":660,"kVA":825}}	cùng
+cap-2021-2026	CG1250-H1-KTA38-G9		FDK-CG1000/H1	KTA38-G9	FDK-CG1250/H1	KTA38-G9	50	50	{"prime":{"kW":900,"kVA":1125},"standby":{"kW":1000,"kVA":1250}}	{"prime":{"kW":900,"kVA":1125},"standby":{"kW":1000,"kVA":1250}}	KHÁC
+cap-2021-2026	CG1375-H1-KTA50-G3		FDK-CG1375/H1	KTA50-G3	FDK-CG1375/H1	KTA50-G3	50	50	{"prime":{"kW":1000,"kVA":1250},"standby":{"kW":1100,"kVA":1375}}	{"prime":{"kW":1000,"kVA":1250},"standby":{"kW":1100,"kVA":1375}}	cùng
+cap-2021-2026	CG1500-H1-KTA50-G8		FDK-CG1500/H1	KTA50-G8	FDK-CG1500/H1	KTA50-G8	50	50	{"prime":{"kW":1100,"kVA":1375},"standby":{"kW":1232,"kVA":1500}}	{"prime":{"kW":1100,"kVA":1375},"standby":{"kW":1200,"kVA":1500}}	cùng
+cap-2021-2026	CG1650-H1-KTA50-GS8		FDK-CG1650/H1	KTA50-GS8	FDK-CG1650/H1	KTA50-GS8	50	50	{"prime":{"kW":1200,"kVA":1500},"standby":{"kW":1320,"kVA":1650}}	{"prime":{"kW":1200,"kVA":1500},"standby":{"kW":1320,"kVA":1650}}	cùng
+cap-2021-2026	CC275-H1-NT855GA		FDK-CC275/H1	NT855-GA	FDK-CC275/H1	NT855-GA	50	50	{"prime":{"kW":200,"kVA":250},"standby":{"kW":220,"kVA":275}}	{"prime":{"kW":200,"kVA":250},"standby":{"kW":220,"kVA":275}}	cùng
+cap-2021-2026	CC315-H1-NTA855-G1A		FDK-CC315/H1	NTA855-G1A	FDK-CC315/H1	NTA855-G1A	50	50	{"prime":{"kW":220,"kVA":275},"standby":{"kW":250,"kVA":313}}	{"prime":{"kW":220,"kVA":275},"standby":{"kW":250,"kVA":313}}	cùng
+cap-2021-2026	CC350-H1-NTA855-G1B		FDK-CC350/H1	NTA855-G1B	FDK-CC350/H1	NTA855-G1B	50	50	{"prime":{"kW":250,"kVA":312},"standby":{"kW":280,"kVA":350}}	{"prime":{"kW":250,"kVA":312},"standby":{"kW":275,"kVA":344}}	cùng
+cap-2021-2026	CC500-H1-KTA19-G3		FDK-CC500/H1	KTA19-G3	FDK-CC500/H1	KTA19-G3	50	50	{"prime":{"kW":360,"kVA":450},"standby":{"kW":400,"kVA":500}}	{"prime":{"kW":360,"kVA":450},"standby":{"kW":400,"kVA":500}}	cùng
+cap-2021-2026	CC800-H1-KT38-GA		FDK-CC800/H1	KT38-GA	FDK-CC800/H1	KT38-GA	50	50	{"prime":{"kW":580,"kVA":725},"standby":{"kW":640,"kVA":800}}	{"prime":{"kW":580,"kVA":725},"standby":{"kW":640,"kVA":800}}	cùng
+cap-2021-2026	CC825-H1-KTA38-G2				FDK-CC825/H1	KTA38-G2		50		{"prime":{"kW":600,"kVA":750},"standby":{"kW":660,"kVA":825}}	KHÁC
+cap-2021-2026	CC1000-H1-KTA38-G2A				FDK-CC1000/H1	KTA38-G2A		50		{"prime":{"kW":720,"kVA":910},"standby":{"kW":800,"kVA":1000}}	KHÁC
+cap-2021-2026	CC1100-H1-KTA38-G5				FDK-CC1100/H1	KTA38-G5		50		{"prime":{"kW":800,"kVA":1000},"standby":{"kW":880,"kVA":1100}}	KHÁC
+cap-2021-2026	CC1250-H1-KTA38-G9		FDK-CC1250/H1	KTA38-G9	FDK-CC1250/H1	KTA38-G9	50	50	{"standby":{"kW":1000,"kVA":1250}}	{"prime":{"kW":900,"kVA":1125},"standby":{"kW":1000,"kVA":1250}}	cùng
+cap-2021-2026	CC1375-H1-KTA50-G3		FDK-CC1375/H1	KTA50-G3	FDK-CC1375/H1	KTA50-G3	50	50	{"prime":{"kW":1000,"kVA":1250},"standby":{"kW":1100,"kVA":1375}}	{"prime":{"kW":1000,"kVA":1250},"standby":{"kW":1100,"kVA":1375}}	cùng
+cap-2021-2026	CC1500-H1-KTA50-G8		FDK-CC1500/H1	KTA50-G8	FDK-CC1500/H1	KTA50-G8	50	50	{"prime":{"kW":1375,"kVA":1100},"standby":{"kW":1200,"kVA":1500}}	{"prime":{"kW":1100,"kVA":1375},"standby":{"kW":1200,"kVA":1500}}	cùng
+cap-2021-2026	CC1650-H1-KTA50-GS8		FDK-CC1650/H1	KTA50-GS8	FDK-CC1650/H1	KTA50-GS8	50	50	{"prime":{"kW":1200,"kVA":1500},"standby":{"kW":1320,"kVA":1650}}	{"prime":{"kW":1200,"kVA":1500},"standby":{"kW":1320,"kVA":1650}}	cùng
+cap-2021-2026	M750-H1-S6R2-PTA-C		FDK-M750/H1	S6R2-PTA-C	FDK-M750/H1	S6R2-PTA-C	50	50	{"prime":{"kW":530,"kVA":663},"standby":{"kW":600,"kVA":750}}	{"prime":{"kW":540,"kVA":675},"standby":{"kW":600,"kVA":750}}	cùng
+cap-2021-2026	M825-H1-S6R2-PTAA-C		FDK-M825/H1	S6R2-PTAA-C	FDK-M825/H1	S6R2-PTAA-C	50	50	{"prime":{"kW":600,"kVA":750},"standby":{"kW":660,"kVA":825}}	{"prime":{"kW":600,"kVA":750},"standby":{"kW":660,"kVA":825}}	cùng
+cap-2021-2026	M1375-H1-S12R-PTA-C		FDK-M1375/H1	S12R-PTA-C	FDK-M1375/H1	S12R-PTA-C	50	50	{"prime":{"kW":1000,"kVA":1250},"standby":{"kW":1100,"kVA":1375}}	{"prime":{"kW":1000,"kVA":1250},"standby":{"kW":1100,"kVA":1375}}	cùng
+cap-2021-2026	M1500-H1-S12R-PTA2-C		FDK-M1500/H1	S12R-PTA2-C	FDK-M1500/H1	S12R-PTA2-C	50	50	{"prime":{"kW":1100,"kVA":1375},"standby":{"kW":1200,"kVA":1500}}	{"prime":{"kW":1100,"kVA":1375},"standby":{"kW":1200,"kVA":1500}}	cùng
+cap-2021-2026	M1650-H1-S12R-PTAA2-C		FDK-M1650/H1	S12R-PTAA2-C	FDK-M1650/H1	S12R-PTAA2-C	50	50	{"prime":{"kW":1200,"kVA":1500},"standby":{"kW":1320,"kVA":1650}}	{"prime":{"kW":1200,"kVA":1500},"standby":{"kW":1320,"kVA":1650}}	cùng
+cap-2021-2026	M2000-H1-S16R-PTA2-C		FDK-M2000/H1	S16R-PTA2-C	FDK-M2000/H1	S16R-PTA2-C	50	50	{"prime":{"kW":1500,"kVA":1875},"standby":{"kW":1600,"kVA":2000}}	{"prime":{"kW":1500,"kVA":1875},"standby":{"kW":1650,"kVA":2063}}	cùng
+top30-doi	#HEADER	luot	loai	ly_do	diem	dong	ghi_chu
+top30-doi	IB2200012983#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|QSL9G5|S4L1DD41||GENSETMODEL|FDKCG330/H1	điểm cuối gốc 123 → nhánh 123
+top30-doi	IB2200012983#0	ra	dòng NCC đổi (bản ghi đổi)	279	fdk-energy|QSL9G5|S4L1DD41||CG330H1CONTACT|330KVA/264KW|300KVA/240KW|QSL9G5|CUMMINS(USA)|STAMFORDS4L1DD41|CLICKHERE|DOWNLOAD	điểm cuối gốc 123 → nhánh 123
+top30-doi	IB2200060447#0	vào	dòng NCC đổi (bản ghi đổi)	587	fdk-energy|QSL9G5|S4L1DD41||GENSETMODEL|FDKCG330/H1	điểm cuối gốc 533 → nhánh 533
+top30-doi	IB2200060447#0	vào	dòng NCC đổi (bản ghi đổi)	583	fdk-energy|NTA855G1B|S4L1DE41||GENSETMODEL|FDKCC350/H1	điểm cuối gốc 533 → nhánh 533
+top30-doi	IB2200060447#0	ra	dòng NCC đổi (bản ghi đổi)	583	fdk-energy|NTA855G1B|S4L1DE41||CC350/H1CONTACT|344KVA/275KW|312KVA/250KW|NTA855G1B|CUMMINS(CCECCHINA)|STAMFORDS4L1DE41|CLICKHERE|DOWNLOAD	điểm cuối gốc 533 → nhánh 533
+top30-doi	IB2200060447#0	ra	dòng NCC đổi (bản ghi đổi)	583	fdk-energy|QSL89G30|S4L1DE41||CD344N/H1CONTACT|344KVA/275KW|313KVA/250KW|QSL89G30|CUMMINS(CHINADONGFENG)|STAMFORDS4L1DE41|CLICKHERE|	điểm cuối gốc 533 → nhánh 533
+top30-doi	IB2200070865#0	vào	động cơ + đầu phát có bản ghi đổi	574	sanq-power|QSL9G2|UCDI274J||SQIC250|200/250|180/225|QSL9G2|USA|UCDI274J|477|2300|3094|3135×1100×1928|3200×1133×1766	điểm cuối gốc 468 → nhánh 476
+top30-doi	IB2200070865#0	vào	động cơ có bản ghi đổi	516	rise-power|NT855GA|||RCM1801|225|180|250|200|NT855GA|6L|14|<475|39|3000*1050*1750|2450|4300*1480*2140|4200	điểm cuối gốc 468 → nhánh 476
+top30-doi	IB2200070865#0	vào	động cơ có bản ghi đổi	476	mecca-power|QSL9G2|||MC250C|180|225|200|250|QSL9G2|	điểm cuối gốc 468 → nhánh 476
+top30-doi	IB2200070865#0	ra	động cơ + đầu phát có bản ghi đổi	574	sanq-power|NT855GA|UCDI274J||SQC250|200/250|180/225|NT855GA|UCDI274J|475|2460|4200|3000×1054×1758|4300×1483×2145	điểm cuối gốc 468 → nhánh 476
+top30-doi	IB2200070865#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	473	xingguang-jiangsu|QSL89G2|||XG220S3E|220|200|CUMMINS|QSL89G2|PDF	điểm cuối gốc 468 → nhánh 476
+top30-doi	IB2200070865#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	468	penlucky|6BTAA89G2|UCI274H1||PLC22060|250|230|6BTAA89G2|UCI274H1|2450*960*1850|3590*1150*2050|VIEW	điểm cuối gốc 468 → nhánh 476
+top30-doi	IB2200082109#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1	điểm cuối gốc 229 → nhánh 229
+top30-doi	IB2200082109#0	vào	dòng NCC đổi (bản ghi đổi)	277	fdk-energy|NTA855G1A|S4L1DD41||GENSETMODEL|FDKCC315/H1	điểm cuối gốc 229 → nhánh 229
+top30-doi	IB2200082109#0	ra	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|ENGINEMODEL	điểm cuối gốc 229 → nhánh 229
+top30-doi	IB2200082109#0	ra	dòng NCC đổi (bản ghi đổi)	277	fdk-energy|NTA855G1A|S4L1DD41||CC315/H1CONTACT|313KVA/250KW|275KVA/220KW|NTA855G1A|CUMMINS(CCECCHINA)|STAMFORDS4L1DD41|CLICKHERE|DOWNLOAD	điểm cuối gốc 229 → nhánh 229
+top30-doi	IB2200084263#0	vào	dòng NCC đổi (bản ghi đổi)	487	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD	điểm cuối gốc 484 → nhánh 484
+top30-doi	IB2200084263#0	vào	dòng NCC đổi (bản ghi đổi)	487	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1	điểm cuối gốc 484 → nhánh 484
+top30-doi	IB2200084263#0	ra	dòng NCC đổi (bản ghi đổi)	487	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|ENGINEMODEL	điểm cuối gốc 484 → nhánh 484
+top30-doi	IB2200084263#0	ra	dòng NCC đổi (bản ghi đổi)	487	fdk-energy|QSL89G34|UCDI274K||CD275N/H1CONTACT|275KVA/220KW|250KVA/200KW|QSL89G34|CUMMINS(CHINADONGFENG)|STAMFORDUCDI274K|CLICKHERE|	điểm cuối gốc 484 → nhánh 484
+top30-doi	IB2200092179#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2200097596#0	vào	dòng NCC đổi (bản ghi đổi)	487	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD	điểm cuối gốc 487 → nhánh 487
+top30-doi	IB2200097596#0	ra	động cơ + đầu phát có bản ghi đổi	487	camda-generator|6LTAA89G2|UCDI274K||KDGC220SL|275|220|250|200|6LTAA89G2|UCDI274K|3600×1333×1940	điểm cuối gốc 487 → nhánh 487
+top30-doi	IB2300000242#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|S6R2PTAAC|S5L1DH4||GENSETMODEL|FDKM825/H1	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300000242#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|VTA28G6|S5L1DH41||GENSETMODEL|FDKCG825/H1	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300000242#0	vào	đầu phát có bản ghi đổi	287	kaihua-genset|12V2000G65|S5L1DH4||MODEL:HC640GF|400V|1500RPM|50HZ	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300000242#0	vào	đầu phát có bản ghi đổi	231	rcg-power|S6R2PTAA|S5L1DH4||RJM750D5S|750KVA/600KW|825KVA/660KW|S6R2PTAA|S5L1DH4|PDF	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300000242#0	ra	động cơ có bản ghi đổi	287	sanq-power|S6R2PTAAC|HCI634G||SQM825|825/660|750/600|S6R2PTAAC|HCI634G|170|5600|12200|3950X1600X2000|6050X2438X2896	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300000242#0	ra	đầu phát có bản ghi đổi	247	rcg-power|6M33G8D3/5|S5L1DH4||RWB750D5S(STAGE3)|750KVA/600KW|825KVA/660KW|6M33G8D3/5|S5L1DH4|PDF	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300000242#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	165	kaihua-genset|5006AE23TAG1|||KH600GF|825|660|750|600|5006AE23TAG1|4450×1650X2290|5413	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300000242#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	75	agg-fuzhou|12V1600G11F|||M825E5|825/660|750/600|12V1600G11F	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300000816#0	vào	dòng NCC đổi (bản ghi đổi)	587	fdk-energy|VTA28G6|S5L1DH41||GENSETMODEL|FDKCG825/H1	điểm cuối gốc 529 → nhánh 529
+top30-doi	IB2300000816#0	ra	dòng NCC đổi (bản ghi đổi)	587	fdk-energy|VTA28G6|S5L1DH41||CG825H1CONTACT|825KVA/660KW|750KVA/600KW|VTA28G6|CUMMINS(INDIA)|STAMFORDS5L1DH41|CLICKHERE|DOWNLOAD	điểm cuối gốc 529 → nhánh 529
+top30-doi	IB2300094137#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|QSL9G5|S4L1DD41||GENSETMODEL|FDKCG330/H1	điểm cuối gốc 56 → nhánh 56
+top30-doi	IB2300094137#0	vào	lấp chỗ (dòng khác ra)	270	longkai-power|6M21G400/5|LSA463L11||LG280BD|308|385|280|350|6M21G400/5|LK444FS|LSA463L11|OP3350*1150*1800|AT4188*1400*2220|	điểm cuối gốc 56 → nhánh 56
+top30-doi	IB2300094137#0	vào	động cơ có bản ghi đổi	247	penlucky|6LTAA95G1|UCDI274K1||PLC350D60|330|300|6LTAA95G1|UCDI274K1|2500*960*1850|3590*1150*2050|VIEW	điểm cuối gốc 56 → nhánh 56
+top30-doi	IB2300094137#0	ra	dòng NCC đổi (bản ghi đổi)	279	fdk-energy|QSL9G5|S4L1DD41||CG330H1CONTACT|330KVA/264KW|300KVA/240KW|QSL9G5|CUMMINS(USA)|STAMFORDS4L1DD41|CLICKHERE|DOWNLOAD	điểm cuối gốc 56 → nhánh 56
+top30-doi	IB2300094137#0	ra	động cơ có bản ghi đổi	271	longkai-power|6LTAA95G1|LK444ES||POWERYOURFUTURE|6LTAA95G1|CUMMINSGENERATOR|PRIMEPOWER:256KW/320KVAGENERATORWILLBEREADYTORUN:“PEACEOF|MODEL|LG260CALTERNATOR|RATEDPRIMEPOW	điểm cuối gốc 56 → nhánh 56
+top30-doi	IB2300094137#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	229	ettes-power|1606AE93TAG5|||EP330|240|300|264|330|1606AE93TAG5|TBA|6L|TBA|2600*1255*1850|2300|	điểm cuối gốc 56 → nhánh 56
+top30-doi	IB2300100562#1	vào	động cơ + đầu phát có bản ghi đổi	281	sanq-power|QSL9G2|UCDI274J||SQIC250|200/250|180/225|QSL9G2|USA|UCDI274J|477|2300|3094|3135×1100×1928|3200×1133×1766	điểm cuối gốc 264 → nhánh 267
+top30-doi	IB2300100562#1	vào	động cơ + đầu phát có bản ghi đổi	270	stone-power|NT855GA|UCI274H||SC250E6|220|200|275|250|NT855GA|UCI274H|MP1604|WHI274J	điểm cuối gốc 264 → nhánh 267
+top30-doi	IB2300100562#1	ra	động cơ + đầu phát có bản ghi đổi	281	sanq-power|NT855GA|UCDI274J||SQC250|200/250|180/225|NT855GA|UCDI274J|475|2460|4200|3000×1054×1758|4300×1483×2145	điểm cuối gốc 264 → nhánh 267
+top30-doi	IB2300100562#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	264	koten-power|1206AE70TTAG3|274K||KP250D5|200|250|220|275|1206AE70TTAG3|274K	điểm cuối gốc 264 → nhánh 267
+top30-doi	IB2300146729#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2300158982#0	vào	dòng NCC đổi (bản ghi đổi)	867	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD	điểm cuối gốc 721 → nhánh 729
+top30-doi	IB2300158982#0	vào	dòng NCC đổi (bản ghi đổi)	867	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1	điểm cuối gốc 721 → nhánh 729
+top30-doi	IB2300158982#0	vào	lấp chỗ (dòng khác ra)	729	koten-power|NTA855G1|||KC250D5|200|250|220|275|NTA855G1|	điểm cuối gốc 721 → nhánh 729
+top30-doi	IB2300158982#0	vào	động cơ có bản ghi đổi	729	aosif|QSL9G3|||AC275|250/200|275/220|QSL9G3|59|6L|89|	điểm cuối gốc 721 → nhánh 729
+top30-doi	IB2300158982#0	ra	dòng NCC đổi (bản ghi đổi)	867	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|ENGINEMODEL	điểm cuối gốc 721 → nhánh 729
+top30-doi	IB2300158982#0	ra	dòng NCC đổi (bản ghi đổi)	867	fdk-energy|NTA855G1|UCDI274K||GENSETMODEL|FDKCC275/H1	điểm cuối gốc 721 → nhánh 729
+top30-doi	IB2300158982#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	721	aosif|QSNTG6|||AC275VII|250/200|275/220|QSNTG6|62|6L|14|	điểm cuối gốc 721 → nhánh 729
+top30-doi	IB2300158982#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	721	longkai-power|QSNTG6|||LG200C|275|220|250|200|QSNTG6|OP3000*1140*1850|AT3988*1400*2250|DOWNLOAD	điểm cuối gốc 721 → nhánh 729
+top30-doi	IB2300191244#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2300192935#0	vào	dòng NCC đổi (bản ghi đổi)	587	fdk-energy|S12RPTAC|S6L1DG4||GENSETMODEL|FDKM1375/H1	điểm cuối gốc 221 → nhánh 221
+top30-doi	IB2300192935#0	vào	dòng NCC đổi (bản ghi đổi)	577	fdk-energy|S12RPTA2C|S6L1DH4||GENSETMODEL|FDKM1500/H1	điểm cuối gốc 221 → nhánh 221
+top30-doi	IB2300192935#0	ra	dòng NCC đổi (bản ghi đổi)	587	fdk-energy|S12RPTAC|S6L1DG4||M1375/H1CONTACT|1375KVA/1100KW|1250KVA/1000KW|S12RPTAC|MITSUBISHI(SMESHANGHAI)|STAMFORDS6L1DG4|CLICKHERE|DOWNLOAD	điểm cuối gốc 221 → nhánh 221
+top30-doi	IB2300192935#0	ra	dòng NCC đổi (bản ghi đổi)	577	fdk-energy|S12RPTA2C|S6L1DH4||M1500/H1CONTACT|1500KVA/1200KW|1375KVA/1100KW|S12RPTA2C|MITSUBISHI(SMESHANGHAI)|STAMFORDS6L1DH4|CLICKHERE|DOWNLOAD	điểm cuối gốc 221 → nhánh 221
+top30-doi	IB2300192935#1	vào	dòng NCC đổi (bản ghi đổi)	584	fdk-energy|S12RPTAA2C|S7L1DC41||GENSETMODEL|FDKM1650/H1	điểm cuối gốc 287 → nhánh 287
+top30-doi	IB2300192935#1	ra	dòng NCC đổi (bản ghi đổi)	584	fdk-energy|S12RPTAA2C|S7L1DC41||M1650/H1CONTACT|1650KVA/1320KW|1500KVA/1200KW|S12RPTAA2C|MITSUBISHI(SMESHANGHAI)|STAMFORDS7L1DC41|CLICKHERE|DOWNLOAD	điểm cuối gốc 287 → nhánh 287
+top30-doi	IB2300194512#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|VTA28G6|S5L1DH41||GENSETMODEL|FDKCG825/H1	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300194512#0	ra	động cơ + đầu phát có bản ghi đổi	247	rcg-power|VTA28G6|S5L1DH4||RC750D5S|750KVA/600KW|825KVA/660KW|VTA28G6|S5L1DH4|PDF	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300220577#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2300275764#0	vào	dòng NCC đổi (bản ghi đổi)	567	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD	điểm cuối gốc 542 → nhánh 542
+top30-doi	IB2300275764#0	vào	dòng NCC đổi (bản ghi đổi)	567	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1	điểm cuối gốc 542 → nhánh 542
+top30-doi	IB2300275764#0	ra	dòng NCC đổi (bản ghi đổi)	567	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|ENGINEMODEL	điểm cuối gốc 542 → nhánh 542
+top30-doi	IB2300275764#0	ra	dòng NCC đổi (bản ghi đổi)	567	fdk-energy|QSL89G34|UCDI274K||CD275N/H1CONTACT|275KVA/220KW|250KVA/200KW|QSL89G34|CUMMINS(CHINADONGFENG)|STAMFORDUCDI274K|CLICKHERE|	điểm cuối gốc 542 → nhánh 542
+top30-doi	IB2300346506#0	vào	dòng NCC đổi (bản ghi đổi)	277	fdk-energy|NTA855G1A|S4L1DD41||GENSETMODEL|FDKCC315/H1	điểm cuối gốc 249 → nhánh 249
+top30-doi	IB2300346506#0	ra	dòng NCC đổi (bản ghi đổi)	277	fdk-energy|NTA855G1A|S4L1DD41||CC315/H1CONTACT|313KVA/250KW|275KVA/220KW|NTA855G1A|CUMMINS(CCECCHINA)|STAMFORDS4L1DD41|CLICKHERE|DOWNLOAD	điểm cuối gốc 249 → nhánh 249
+top30-doi	IB2400027592#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|S6R2PTAAC|S5L1DH4||GENSETMODEL|FDKM825/H1	điểm cuối gốc 55 → nhánh 55
+top30-doi	IB2400027592#0	ra	động cơ có bản ghi đổi	269	rise-power|S6R2PTAAC|MX6004||D600MG|600|660|S6R2PTAAC|645|6L|2996|MX6004|1083|4050×1660×1900|6040	điểm cuối gốc 55 → nhánh 55
+top30-doi	IB2400030643#0	vào	động cơ có bản ghi đổi	234	ade-power|QSL9G5|HC4D||STANDBYPOWER(ESP)RATING|330KVA/264KW|PRIMEPOWER(PRP)RATING|300KVA/240KW|ENGINE|CUMMINSQSL9G5|ENGINEGOVERNOR|ELECTRONIC|ENGINESPEED|1500RPM|ALTERNAT	điểm cuối gốc 83 → nhánh 83
+top30-doi	IB2400030643#0	vào	động cơ có bản ghi đổi	229	comappower|1506AE88TAG3|||COM275PE|1100KVA|880KW|250KVA|200KW|1506AE88TAG3|6|COM275PE	điểm cuối gốc 83 → nhánh 83
+top30-doi	IB2400030643#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	229	comappower|YM6S4LD|||GENERATORMODEL|COMYT250(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|250KVA/200KW|STANDBYPOWER|275KVA/220KW|ENGINEBRAND&MODEL|YTOYM6S4LD(WATERCOOL	điểm cuối gốc 83 → nhánh 83
+top30-doi	IB2400030643#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	214	ade-power|6M16G6D0/S|||STANDBYPOWER(ESP)RATING|275KVA/220KW|PRIMEPOWER(PRP)RATING|250KVA/200KW|ENGINE|BAUDOUIN6M16G6D0/S|ENGINEGOVERNOR|ELECTRONIC|ENGINESPEED|1500RPM|ALT	điểm cuối gốc 83 → nhánh 83
+top30-doi	IB2400104800#0	vào	động cơ có bản ghi đổi	139	tecnogen|QSL9G5|||CU330TSX|330|300|378|344|QSL9G5|E|6|8900|258|293|41,5|49,1|T|AUS7310|ACP7320|68|600|390|120|223|3600	điểm cuối gốc 67 → nhánh 67
+top30-doi	IB2400104800#0	ra	đầu phát có bản ghi đổi	190	welland-power|DC13320A0261|S4L1DE41||53WS0350C01|352|3|50|SCANIA|DC13320A0261|V|TROP|STAMFORD|S4L1DE41|VIEW	điểm cuối gốc 67 → nhánh 67
+top30-doi	IB2400122312#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2400202566#0	vào	dòng NCC đổi (bản ghi đổi)	284	fdk-energy|KT38GA|S5L1DH41||GENSETMODEL|FDKCC800/H1	điểm cuối gốc 215 → nhánh 215
+top30-doi	IB2400202566#0	vào	dòng NCC đổi (bản ghi đổi)	281	fdk-energy|VTA28G6|S5L1DH41||GENSETMODEL|FDKCG825/H1	điểm cuối gốc 215 → nhánh 215
+top30-doi	IB2400202566#0	ra	dòng NCC đổi (bản ghi đổi)	284	fdk-energy|KT38GA|S5L1DH41||CC800/H1CONTACT|800KVA/640KW|725KVA/580KW|KT38GA|CUMMINS(CCECCHINA)|STAMFORDS5L1DH41|CLICKHERE|DOWNLOAD	điểm cuối gốc 215 → nhánh 215
+top30-doi	IB2400202566#0	ra	dòng NCC đổi (bản ghi đổi)	281	fdk-energy|VTA28G6|S5L1DH41||CG825H1CONTACT|825KVA/660KW|750KVA/600KW|VTA28G6|CUMMINS(INDIA)|STAMFORDS5L1DH41|CLICKHERE|DOWNLOAD	điểm cuối gốc 215 → nhánh 215
+top30-doi	IB2400216393#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD	điểm cuối gốc 213 → nhánh 213
+top30-doi	IB2400216393#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1	điểm cuối gốc 213 → nhánh 213
+top30-doi	IB2400216393#0	vào	động cơ có bản ghi đổi	277	sanq-power|NTA855G1A|HCI444D|MODEL:SQC315(S)	điểm cuối gốc 213 → nhánh 213
+top30-doi	IB2400216393#0	ra	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|ENGINEMODEL	điểm cuối gốc 213 → nhánh 213
+top30-doi	IB2400216393#0	ra	động cơ + đầu phát có bản ghi đổi	287	stone-power|NT855GA|UCI274H||SC250E6|220|200|275|250|NT855GA|UCI274H|MP1604|WHI274J	điểm cuối gốc 213 → nhánh 213
+top30-doi	IB2400216393#0	ra	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NTA855G1|UCDI274K||GENSETMODEL|FDKCC275/H1	điểm cuối gốc 213 → nhánh 213
+top30-doi	IB2400258597#0	vào	động cơ + đầu phát có bản ghi đổi	574	sanq-power|QSL9G2|UCDI274J||SQIC250|200/250|180/225|QSL9G2|USA|UCDI274J|477|2300|3094|3135×1100×1928|3200×1133×1766	điểm cuối gốc 468 → nhánh 476
+top30-doi	IB2400258597#0	vào	động cơ có bản ghi đổi	516	rise-power|NT855GA|||RCM1801|225|180|250|200|NT855GA|6L|14|<475|39|3000*1050*1750|2450|4300*1480*2140|4200	điểm cuối gốc 468 → nhánh 476
+top30-doi	IB2400258597#0	vào	động cơ có bản ghi đổi	476	mecca-power|QSL9G2|||MC250C|180|225|200|250|QSL9G2|	điểm cuối gốc 468 → nhánh 476
+top30-doi	IB2400258597#0	ra	động cơ + đầu phát có bản ghi đổi	574	sanq-power|NT855GA|UCDI274J||SQC250|200/250|180/225|NT855GA|UCDI274J|475|2460|4200|3000×1054×1758|4300×1483×2145	điểm cuối gốc 468 → nhánh 476
+top30-doi	IB2400258597#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	473	xingguang-jiangsu|QSL89G2|||XG220S3E|220|200|CUMMINS|QSL89G2|PDF	điểm cuối gốc 468 → nhánh 476
+top30-doi	IB2400258597#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	468	penlucky|6BTAA89G2|UCI274H1||PLC22060|250|230|6BTAA89G2|UCI274H1|2450*960*1850|3590*1150*2050|VIEW	điểm cuối gốc 468 → nhánh 476
+top30-doi	IB2400285076#0	vào	dòng NCC đổi (bản ghi đổi)	274	fdk-energy|QSL9G2|UCDI274J||CG250H1CONTACT|250KVA/200KW|225KVA/180KW|QSL9G2|CUMMINS(USA)|STAMFORDUCDI274J|CLICKHERE|DOWNLOAD	điểm cuối gốc 105 → nhánh 105
+top30-doi	IB2400285076#0	ra	dòng NCC đổi (bản ghi đổi)	271	fdk-energy|QSL89G2|UCI274H||CD220EV2/H1CONTACT|220KVA/176KW|200KVA/160KW|QSL89G2|CUMMINS(CHINADONGFENG)|STAMFORDUCI274H|CLICKHERE|	điểm cuối gốc 105 → nhánh 105
+top30-doi	IB2400298819#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1	điểm cuối gốc 205 → nhánh 205
+top30-doi	IB2400298819#0	vào	dòng NCC đổi (bản ghi đổi)	277	fdk-energy|NTA855G1A|S4L1DD41||GENSETMODEL|FDKCC315/H1	điểm cuối gốc 205 → nhánh 205
+top30-doi	IB2400298819#0	ra	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|ENGINEMODEL	điểm cuối gốc 205 → nhánh 205
+top30-doi	IB2400298819#0	ra	dòng NCC đổi (bản ghi đổi)	277	fdk-energy|NTA855G1A|S4L1DD41||CC315/H1CONTACT|313KVA/250KW|275KVA/220KW|NTA855G1A|CUMMINS(CCECCHINA)|STAMFORDS4L1DD41|CLICKHERE|DOWNLOAD	điểm cuối gốc 205 → nhánh 205
+top30-doi	IB2400367398#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2400371783#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2400389666#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2400429887#0	vào	động cơ + đầu phát có bản ghi đổi	287	stone-power|NT855GA|UCI274H||SC250E6|220|200|275|250|NT855GA|UCI274H|MP1604|WHI274J	điểm cuối gốc 148 → nhánh 148
+top30-doi	IB2400429887#0	ra	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|ENGINEMODEL	điểm cuối gốc 148 → nhánh 148
+top30-doi	IB2400432065#0	vào	dòng NCC đổi (bản ghi đổi)	867	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD	điểm cuối gốc 737 → nhánh 737
+top30-doi	IB2400432065#0	vào	dòng NCC đổi (bản ghi đổi)	867	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1	điểm cuối gốc 737 → nhánh 737
+top30-doi	IB2400432065#0	ra	dòng NCC đổi (bản ghi đổi)	867	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|ENGINEMODEL	điểm cuối gốc 737 → nhánh 737
+top30-doi	IB2400432065#0	ra	dòng NCC đổi (bản ghi đổi)	867	fdk-energy|QSL89G34|UCDI274K||CD275N/H1CONTACT|275KVA/220KW|250KVA/200KW|QSL89G34|CUMMINS(CHINADONGFENG)|STAMFORDUCDI274K|CLICKHERE|	điểm cuối gốc 737 → nhánh 737
+top30-doi	IB2400439995#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1	điểm cuối gốc 205 → nhánh 205
+top30-doi	IB2400439995#0	vào	dòng NCC đổi (bản ghi đổi)	277	fdk-energy|NTA855G1A|S4L1DD41||GENSETMODEL|FDKCC315/H1	điểm cuối gốc 205 → nhánh 205
+top30-doi	IB2400439995#0	ra	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|ENGINEMODEL	điểm cuối gốc 205 → nhánh 205
+top30-doi	IB2400439995#0	ra	dòng NCC đổi (bản ghi đổi)	277	fdk-energy|NTA855G1A|S4L1DD41||CC315/H1CONTACT|313KVA/250KW|275KVA/220KW|NTA855G1A|CUMMINS(CCECCHINA)|STAMFORDS4L1DD41|CLICKHERE|DOWNLOAD	điểm cuối gốc 205 → nhánh 205
+top30-doi	IB2400448320#1	đổi chỗ			KHÁC điểm	
+top30-doi	IB2400484488#0	vào	động cơ có bản ghi đổi	124	younes-bros|QSL9G5|||CUMMINS|QSL9G550|||300KVA||50HZ|DIESEL|NEW|0	điểm cuối gốc 122 → nhánh 122
+top30-doi	IB2400484488#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	122	fg-wilson|2206AE13TAG2|||MINIMUMRATING|350KVA/280KW	điểm cuối gốc 122 → nhánh 122
+top30-doi	IB2400491226#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2400509473#0	vào	động cơ + đầu phát có bản ghi đổi	274	sanq-power|QSL9G2|UCDI274J||SQIC250|200/250|180/225|QSL9G2|USA|UCDI274J|477|2300|3094|3135×1100×1928|3200×1133×1766	điểm cuối gốc 130 → nhánh 130
+top30-doi	IB2400509473#0	vào	đầu phát có bản ghi đổi	268	tecgen-fujian|1206AE70TTAG2|UCI274J||MODELNUMBER|TG248PS|POWEROUTPUT|180KW/225KVA|NOISELEVEL|≤68DB(A)|FREQUENCY|50HZ|PROTECTIONSYSTEM|OVERLOAD|COOLINGSYSTEM|WATERCOOLED|W	điểm cuối gốc 130 → nhánh 130
+top30-doi	IB2400509473#0	ra	động cơ + đầu phát có bản ghi đổi	274	sanq-power|1506AE88TAG2|UCDI274J||SQP250|200/250|180/225|1506AE88TAG2|UCDI274J|USA|2760|4500|3000×1200×2000|4100×1490×2000	điểm cuối gốc 130 → nhánh 130
+top30-doi	IB2400509473#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	232	rcg-power|6M12G6D3/5|TALA46C||RWB230D5S(STAGE3)|230KVA/184KW|250KVA/200KW|6M12G6D3/5|TALA46C|PDF	điểm cuối gốc 130 → nhánh 130
+top30-doi	IB2400589278#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2500065864#0	vào	dòng NCC đổi (bản ghi đổi)	284	fdk-energy|S12RPTAA2C|S7L1DC41||GENSETMODEL|FDKM1650/H1	điểm cuối gốc 279 → nhánh 279
+top30-doi	IB2500065864#0	ra	dòng NCC đổi (bản ghi đổi)	284	fdk-energy|S12RPTAA2C|S7L1DC41||M1650/H1CONTACT|1650KVA/1320KW|1500KVA/1200KW|S12RPTAA2C|MITSUBISHI(SMESHANGHAI)|STAMFORDS7L1DC41|CLICKHERE|DOWNLOAD	điểm cuối gốc 279 → nhánh 279
+top30-doi	IB2500114642#2	vào	dòng NCC đổi (bản ghi đổi)	787	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD	điểm cuối gốc 729 → nhánh 729
+top30-doi	IB2500114642#2	vào	dòng NCC đổi (bản ghi đổi)	787	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1	điểm cuối gốc 729 → nhánh 729
+top30-doi	IB2500114642#2	ra	dòng NCC đổi (bản ghi đổi)	787	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|ENGINEMODEL	điểm cuối gốc 729 → nhánh 729
+top30-doi	IB2500114642#2	ra	dòng NCC đổi (bản ghi đổi)	787	fdk-energy|QSL89G34|UCDI274K||CD275N/H1CONTACT|275KVA/220KW|250KVA/200KW|QSL89G34|CUMMINS(CHINADONGFENG)|STAMFORDUCDI274K|CLICKHERE|	điểm cuối gốc 729 → nhánh 729
+top30-doi	IB2500129189#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD	điểm cuối gốc 229 → nhánh 229
+top30-doi	IB2500129189#0	ra	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|ENGINEMODEL	điểm cuối gốc 229 → nhánh 229
+top30-doi	IB2500198948#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD	điểm cuối gốc 97 → nhánh 97
+top30-doi	IB2500198948#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1	điểm cuối gốc 97 → nhánh 97
+top30-doi	IB2500198948#0	ra	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|ENGINEMODEL	điểm cuối gốc 97 → nhánh 97
+top30-doi	IB2500198948#0	ra	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|QSL89G34|UCDI274K||CD275N/H1CONTACT|275KVA/220KW|250KVA/200KW|QSL89G34|CUMMINS(CHINADONGFENG)|STAMFORDUCDI274K|CLICKHERE|	điểm cuối gốc 97 → nhánh 97
+top30-doi	IB2500206907#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD	điểm cuối gốc 227 → nhánh 227
+top30-doi	IB2500206907#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1	điểm cuối gốc 227 → nhánh 227
+top30-doi	IB2500206907#0	vào	động cơ có bản ghi đổi	272	stone-power|NTA855G1A|HCI444D||SC288E5|250|230|313|288|NTA855G1A|HCI444D|MP2304|WHI4D	điểm cuối gốc 227 → nhánh 227
+top30-doi	IB2500206907#0	ra	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|ENGINEMODEL	điểm cuối gốc 227 → nhánh 227
+top30-doi	IB2500206907#0	ra	động cơ + đầu phát có bản ghi đổi	287	stone-power|NT855GA|UCI274H||SC250E6|220|200|275|250|NT855GA|UCI274H|MP1604|WHI274J	điểm cuối gốc 227 → nhánh 227
+top30-doi	IB2500206907#0	ra	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|6LTAA89G3|UCDI274K||CD275V2/H1CONTACT|275KVA/220KW|250KVA/200KW|6LTAA89G3|CUMMINS(CHINADONGFENG)|STAMFORDUCDI274K|CLICKHERE|	điểm cuối gốc 227 → nhánh 227
+top30-doi	IB2500235727#0	vào	động cơ + đầu phát có bản ghi đổi	285	sanq-power|QSL9G2|UCDI274J||SQIC250|200/250|180/225|QSL9G2|USA|UCDI274J|477|2300|3094|3135×1100×1928|3200×1133×1766	điểm cuối gốc 267 → nhánh 267
+top30-doi	IB2500235727#0	vào	động cơ + đầu phát có bản ghi đổi	273	stone-power|NT855GA|UCI274H||SC250E6|220|200|275|250|NT855GA|UCI274H|MP1604|WHI274J	điểm cuối gốc 267 → nhánh 267
+top30-doi	IB2500235727#0	ra	động cơ + đầu phát có bản ghi đổi	285	sanq-power|NT855GA|UCDI274J||SQC250|200/250|180/225|NT855GA|UCDI274J|475|2460|4200|3000×1054×1758|4300×1483×2145	điểm cuối gốc 267 → nhánh 267
+top30-doi	IB2500235727#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	267	wintpower|CA6DL227D|UCD274J||WTFA250|180/225|200/250|CA6DL227D|UCD274J|TALA46C|WT274G180	điểm cuối gốc 267 → nhánh 267
+top30-doi	IB2500344830#0	vào	dòng NCC đổi (bản ghi đổi)	284	fdk-energy|S12RPTAA2C|S7L1DC41||GENSETMODEL|FDKM1650/H1	điểm cuối gốc 277 → nhánh 277
+top30-doi	IB2500344830#0	ra	dòng NCC đổi (bản ghi đổi)	284	fdk-energy|S12RPTAA2C|S7L1DC41||M1650/H1CONTACT|1650KVA/1320KW|1500KVA/1200KW|S12RPTAA2C|MITSUBISHI(SMESHANGHAI)|STAMFORDS7L1DC41|CLICKHERE|DOWNLOAD	điểm cuối gốc 277 → nhánh 277
+top30-doi	IB2500393358#1	đổi chỗ			KHÁC điểm	
+top30-doi	IB2500395874#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2500410852#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD	điểm cuối gốc 281 → nhánh 281
+top30-doi	IB2500410852#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1	điểm cuối gốc 281 → nhánh 281
+top30-doi	IB2500410852#0	ra	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|ENGINEMODEL	điểm cuối gốc 281 → nhánh 281
+top30-doi	IB2500410852#0	ra	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|QSL89G34|UCDI274K||CD275N/H1CONTACT|275KVA/220KW|250KVA/200KW|QSL89G34|CUMMINS(CHINADONGFENG)|STAMFORDUCDI274K|CLICKHERE|	điểm cuối gốc 281 → nhánh 281
+top30-doi	IB2500438703#0	vào	động cơ + đầu phát có bản ghi đổi	287	stone-power|NT855GA|UCI274H||SC250E6|220|200|275|250|NT855GA|UCI274H|MP1604|WHI274J	điểm cuối gốc 148 → nhánh 148
+top30-doi	IB2500438703#0	vào	dòng NCC đổi (bản ghi đổi)	274	fdk-energy|6LTAA95G3|S4L1DD4||GENSETMODEL|FDKCD313/H1	điểm cuối gốc 148 → nhánh 148
+top30-doi	IB2500438703#0	ra	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|ENGINEMODEL	điểm cuối gốc 148 → nhánh 148
+top30-doi	IB2500438703#0	ra	dòng NCC đổi (bản ghi đổi)	277	fdk-energy|NTA855G1A|S4L1DD41|CUMMINSMODEL:NT855G1AGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC315/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|220KW/275KVA|ENGINEMO	điểm cuối gốc 148 → nhánh 148
+top30-doi	IB2500533266#1	vào	động cơ + đầu phát có bản ghi đổi	367	stone-power|NT855GA|UCI274H||SC250E6|220|200|275|250|NT855GA|UCI274H|MP1604|WHI274J	điểm cuối gốc 179 → nhánh 179
+top30-doi	IB2500533266#1	ra	dòng NCC đổi (bản ghi đổi)	367	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|ENGINEMODEL	điểm cuối gốc 179 → nhánh 179
+top30-doi	IB2500569560#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1	điểm cuối gốc 209 → nhánh 209
+top30-doi	IB2500569560#0	vào	dòng NCC đổi (bản ghi đổi)	277	fdk-energy|NTA855G1A|S4L1DD41||GENSETMODEL|FDKCC315/H1	điểm cuối gốc 209 → nhánh 209
+top30-doi	IB2500569560#0	ra	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|ENGINEMODEL	điểm cuối gốc 209 → nhánh 209
+top30-doi	IB2500569560#0	ra	dòng NCC đổi (bản ghi đổi)	277	fdk-energy|NTA855G1A|S4L1DD41||CC315/H1CONTACT|313KVA/250KW|275KVA/220KW|NTA855G1A|CUMMINS(CCECCHINA)|STAMFORDS4L1DD41|CLICKHERE|DOWNLOAD	điểm cuối gốc 209 → nhánh 209
+top30-doi	IB2500570880#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2600072892#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD	điểm cuối gốc 227 → nhánh 227
+top30-doi	IB2600072892#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1	điểm cuối gốc 227 → nhánh 227
+top30-doi	IB2600072892#0	vào	động cơ có bản ghi đổi	272	stone-power|NTA855G1A|HCI444D||SC288E5|250|230|313|288|NTA855G1A|HCI444D|MP2304|WHI4D	điểm cuối gốc 227 → nhánh 227
+top30-doi	IB2600072892#0	ra	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|ENGINEMODEL	điểm cuối gốc 227 → nhánh 227
+top30-doi	IB2600072892#0	ra	động cơ + đầu phát có bản ghi đổi	287	stone-power|NT855GA|UCI274H||SC250E6|220|200|275|250|NT855GA|UCI274H|MP1604|WHI274J	điểm cuối gốc 227 → nhánh 227
+top30-doi	IB2600072892#0	ra	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|6LTAA89G3|UCDI274K||CD275V2/H1CONTACT|275KVA/220KW|250KVA/200KW|6LTAA89G3|CUMMINS(CHINADONGFENG)|STAMFORDUCDI274K|CLICKHERE|	điểm cuối gốc 227 → nhánh 227
+top30-doi	IB2600219527#1	vào	động cơ + đầu phát có bản ghi đổi	287	sanq-power|QSL9G2|UCDI274J||SQIC250|200/250|180/225|QSL9G2|USA|UCDI274J|477|2300|3094|3135×1100×1928|3200×1133×1766	điểm cuối gốc 270 → nhánh 273
+top30-doi	IB2600219527#1	vào	động cơ + đầu phát có bản ghi đổi	276	stone-power|NT855GA|UCI274H||SC250E6|220|200|275|250|NT855GA|UCI274H|MP1604|WHI274J	điểm cuối gốc 270 → nhánh 273
+top30-doi	IB2600219527#1	ra	động cơ + đầu phát có bản ghi đổi	287	sanq-power|NT855GA|UCDI274J||SQC250|200/250|180/225|NT855GA|UCDI274J|475|2460|4200|3000×1054×1758|4300×1483×2145	điểm cuối gốc 270 → nhánh 273
+top30-doi	IB2600219527#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	270	koten-power|1206AE70TTAG3|274K||KP250D5|200|250|220|275|1206AE70TTAG3|274K	điểm cuối gốc 270 → nhánh 273
+top30-doi	IB2600327799#2	đổi chỗ			KHÁC điểm	
+top30-doi	IB2600470479#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD	điểm cuối gốc 227 → nhánh 227
+top30-doi	IB2600470479#0	vào	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1	điểm cuối gốc 227 → nhánh 227
+top30-doi	IB2600470479#0	vào	động cơ có bản ghi đổi	272	stone-power|NTA855G1A|HCI444D||SC288E5|250|230|313|288|NTA855G1A|HCI444D|MP2304|WHI4D	điểm cuối gốc 227 → nhánh 227
+top30-doi	IB2600470479#0	ra	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|ENGINEMODEL	điểm cuối gốc 227 → nhánh 227
+top30-doi	IB2600470479#0	ra	động cơ + đầu phát có bản ghi đổi	287	stone-power|NT855GA|UCI274H||SC250E6|220|200|275|250|NT855GA|UCI274H|MP1604|WHI274J	điểm cuối gốc 227 → nhánh 227
+top30-doi	IB2600470479#0	ra	dòng NCC đổi (bản ghi đổi)	287	fdk-energy|6LTAA89G3|UCDI274K||CD275V2/H1CONTACT|275KVA/220KW|250KVA/200KW|6LTAA89G3|CUMMINS(CHINADONGFENG)|STAMFORDUCDI274K|CLICKHERE|	điểm cuối gốc 227 → nhánh 227
+nen-dung-tich-xi-lanh	#HEADER	engine	key	sup	n	gia_tri_moi	cu(base)	nguon_khac(NCC:giá trị)	so_nguon_khac	khac_het
+nen-dung-tich-xi-lanh	QSL9G2	cyl	fdk-energy	1020	6	(bản ghi mới)	aosif:6 ; yingtai-jiangsu:6	2	
+nen-dung-tich-xi-lanh	QSL9G2	compr	fdk-energy	1020	17.8:1	(bản ghi mới)	aosif:17.8:1	1	
+nen-dung-tich-xi-lanh	QSL9G3	cyl	fdk-energy	1021	6	(bản ghi mới)	aosif:6 ; tecnogen:6 ; yingtai-jiangsu:6	3	
+nen-dung-tich-xi-lanh	QSL9G3	compr	fdk-energy	1021	16.8:1	(bản ghi mới)	aosif:17.8:1	1	KHÁC HẾT
+nen-dung-tich-xi-lanh	QSL9G5	disp	fdk-energy	1022	8.8L	(bản ghi mới)	aosif:8.9 ; aosif:8.9 ; tecnogen:8900 ; yingtai-jiangsu:8.8	4	
+nen-dung-tich-xi-lanh	QSL9G5	cyl	fdk-energy	1022	6	(bản ghi mới)	aosif:6 ; tecnogen:6 ; yingtai-jiangsu:6	3	
+nen-dung-tich-xi-lanh	QSL9G5	compr	fdk-energy	1022	16.8:1	(bản ghi mới)	aosif:17.3:1	1	KHÁC HẾT
+nen-dung-tich-xi-lanh	VTA28G6	disp	fdk-energy	1027	28L	(bản ghi mới)	aosif:28 ; aosif:28.0 L ; green-power-generators:28000 cc ; legapower:28 ; yingtai-jiangsu:28	5	
+nen-dung-tich-xi-lanh	VTA28G6	cyl	fdk-energy	1027	12	(bản ghi mới)	aosif:12 ; green-power-generators:12 ; green-power-generators:12 ; yingtai-jiangsu:12	4	
+nen-dung-tich-xi-lanh	VTA28G6	compr	fdk-energy	1027	13.1:1	(bản ghi mới)	aosif:13.1:1 ; yingtai-jiangsu:13.1:1	2	
+nen-dung-tich-xi-lanh	KTA50G3	disp	fdk-energy	1035	50.3L	(bản ghi mới)	agestar:50.3 ; agestar:50.3 ; aoke-yangzhou:50.3 ; aoke-yangzhou:50.3 ; aosif:50.3 ; aosif:50.3 ; aosif:50 ; bdadl-shanghai:50 ; bdadl-shanghai:50 ; cgm-italia:50300 cc ; comappower:50.3L ; depco-powe	59	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA50G3	cyl	fdk-energy	1035	16	(bản ghi mới)	aoke-yangzhou:16 ; aoke-yangzhou:16 ; bdadl-shanghai:16 ; bdadl-shanghai:10 ; cgm-italia:16 ; comappower:16 ; comappower:12 ; depco-power:V16 ; fukangsi-yangzhou:16 ; genlitec:16-V ; genlitec:16 ; gre	57	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA50G3	compr	fdk-energy	1035	13.9:1	(bản ghi mới)	depco-power:13.9:1 ; huali-shandong:13.9:1 ; jinlongteng-fujian:13.9:1 ; kaihua-genset:13.9:1 ; kaihua-genset:13.9 ; kanpor-fuan:13.9:1 ; longkai-power:13.9:1 ; pauway-tianjin:13.9:1 ; pauway-tianjin:	19	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA50G8	disp	fdk-energy	1037	50.3L	(bản ghi mới)	agestar:50.3 ; agestar:50.3 ; aoke-yangzhou:50.3 ; aoke-yangzhou:50.3 ; aosif:50.3 ; bdadl-shanghai:50 ; bdadl-shanghai:50 ; biao-xiamen:50.3L ; depco-power:50.3 ; frs-shenyang:50 ; fukangsi-yangzhou:	45	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA50G8	cyl	fdk-energy	1037	16	(bản ghi mới)	aoke-yangzhou:16 ; aoke-yangzhou:16 ; bdadl-shanghai:16 ; bdadl-shanghai:10 ; comappower:16 ; depco-power:V16 ; fukangsi-yangzhou:16 ; genlitec:16-V ; huipu-power:16 ; jianghao-genset:16 ; jinjia-powe	42	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA50G8	compr	fdk-energy	1037	14.9:1	(bản ghi mới)	depco-power:13.9:1 ; jinlongteng-fujian:14.9:1 ; kanpor-fuan:14.9:1 ; longkai-power:14.9:1 ; pauway-tianjin:14.9:1 ; powerzoo:14.9:1 ; sanq-power:14.9:1 ; voltgent:14.9:1 ; weiman-fujian:14.9:1 ; ying	10	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA50GS8	disp	fdk-energy	1038	50.3L	(bản ghi mới)	agestar:50.3 ; agestar:50.3 ; aoke-yangzhou:37.8 ; aoke-yangzhou:50.3 ; aosif:50.3 ; aosif:50 ; aosif:50L ; bdadl-shanghai:50 ; comappower:50.3L ; depco-power:50 ; frs-shenyang:50 ; fukangsi-yangzhou:	42	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA50GS8	cyl	fdk-energy	1038	16	(bản ghi mới)	aoke-yangzhou:16 ; aoke-yangzhou:16 ; aosif:16 ; bdadl-shanghai:16 ; comappower:16 ; depco-power:V16 ; fukangsi-yangzhou:16 ; genlitec:16-V ; green-power-generators:16 ; green-power-generators:16 ; ho	40	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA50GS8	compr	fdk-energy	1038	14.9:1	(bản ghi mới)	aosif:15:1 ; depco-power:13.9:1 ; hosem-power:13.9 : 1 ; jinlongteng-fujian:14.9:1 ; kaihua-genset:14.9:1 ; kanpor-fuan:14.9:1 ; pauway-tianjin:15.0:1 ; sanq-power:14.9:1 ; shanhua:14.9:1 ; voltgent:1	12	có NCC khác lệch
+nen-dung-tich-xi-lanh	NT855GA	disp	fdk-energy	1050	14L	(bản ghi mới)	aoke-yangzhou:14 ; aosif:10.8 ; aosif:14 ; aosif:14L ; bdadl-shanghai:14 ; bdadl-shanghai:14 ; depco-power:14 ; frs-shenyang:14 ; fukangsi-yangzhou:14 ; genlitec:14L ; genlitec:14 L ; huipu-power:14 ;	38	có NCC khác lệch
+nen-dung-tich-xi-lanh	NT855GA	cyl	fdk-energy	1050	6	(bản ghi mới)	aoke-yangzhou:6 ; aosif:6 ; bdadl-shanghai:6 ; bdadl-shanghai:6 ; comappower:6 ; comappower:6 ; depco-power:6 ; fukangsi-yangzhou:6 ; genlitec:6 ; huipu-power:6 ; jianghao-genset:6 ; jinjia-power:6 ; 	42	
+nen-dung-tich-xi-lanh	NT855GA	compr	fdk-energy	1050	15.0:1	(bản ghi mới)	aosif:15.0:1 ; chenxing-weifang:14.5:1 ; depco-power:15.0:1 ; jinlongteng-fujian:15:1 ; kaihua-genset:15.0:1 ; keypower:15.0:1 ; keypower:15.0:1 ; pauway-tianjin:15.0:1 ; powerzoo:15.0:1 ; powerzoo:15	15	có NCC khác lệch
+nen-dung-tich-xi-lanh	NTA855G1A	disp	fdk-energy	1051	14L	(bản ghi mới)	aoke-yangzhou:14 ; aosif:14 ; bdadl-shanghai:14 ; bdadl-shanghai:14 ; depco-power:14 ; depco-power:14 ; fukangsi-yangzhou:14 ; genlitec:14L ; huipu-power:14 ; jinjia-power:14 ; jinlongteng-fujian:14.0	29	có NCC khác lệch
+nen-dung-tich-xi-lanh	NTA855G1A	cyl	fdk-energy	1051	6	(bản ghi mới)	aoke-yangzhou:6 ; bdadl-shanghai:6 ; bdadl-shanghai:6 ; comappower:6 ; depco-power:6 ; depco-power:6 ; fukangsi-yangzhou:6 ; huipu-power:6 ; jianghao-genset:6 ; jinjia-power:6 ; jinlongteng-fujian:6 ;	32	
+nen-dung-tich-xi-lanh	NTA855G1A	compr	fdk-energy	1051	14.5:1	(bản ghi mới)	depco-power:14.0:1 ; depco-power:14.5:1 ; jinlongteng-fujian:14.5:1 ; kanpor-fuan:14:1 ; pauway-tianjin:14.5:1 ; powerzoo:14.5:1 ; sanq-power:14.5:1 ; weiman-fujian:14.5:1 ; zhengdian-zhengzhou:14.5:1	9	có NCC khác lệch
+nen-dung-tich-xi-lanh	NTA855G1B	disp	fdk-energy	1052	14L	(bản ghi mới)	aoke-yangzhou:14 ; aoke-yangzhou:14 ; aosif:14 ; aosif:14 ; depco-power:14 ; frs-shenyang:14 ; fukangsi-yangzhou:14 ; genlitec:9.5L ; huipu-power:14 ; jianghao-genset:14 ; jinjia-power:14 ; jinlongten	41	có NCC khác lệch
+nen-dung-tich-xi-lanh	NTA855G1B	cyl	fdk-energy	1052	6	(bản ghi mới)	aoke-yangzhou:6 ; aoke-yangzhou:6 ; comappower:6 ; comappower:6 ; depco-power:6 ; fukangsi-yangzhou:6 ; genlitec:6 ; huipu-power:6 ; jianghao-genset:6 ; jinjia-power:6 ; jinlongteng-fujian:6 ; kaihua-	39	
+nen-dung-tich-xi-lanh	NTA855G1B	compr	fdk-energy	1052	14.5:1	(bản ghi mới)	depco-power:14.0:1 ; jinlongteng-fujian:14:1 ; kaihua-genset:14.0:1 ; kaihua-genset:14.5 ; pauway-tianjin:14.0:1 ; pauway-tianjin:14:1 ; powerzoo:14.0:1 ; powerzoo:14.0:1 ; sanq-power:14.0:1 ; sanq-po	13	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA19G3	disp	fdk-energy	1059	18.9L	(bản ghi mới)	agestar:18.9 ; agestar:18.9 ; aoke-yangzhou:18.9 ; aoke-yangzhou:18.9 ; aosif:18.9 ; aosif:19 ; aosif:19 ; bdadl-shanghai:19 ; bdadl-shanghai:14 ; depco-power:19 ; depco-power:18.9 ; frs-shenyang:19 ;	52	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA19G3	cyl	fdk-energy	1059	6	(bản ghi mới)	aoke-yangzhou:6 ; aoke-yangzhou:6 ; bdadl-shanghai:6 ; bdadl-shanghai:6 ; comappower:6 ; comappower:6 ; depco-power:6 ; depco-power:6 ; fukangsi-yangzhou:6 ; genlitec:6 ; genlitec:6 ; huipu-power:6 ; 	45	
+nen-dung-tich-xi-lanh	KTA19G3	compr	fdk-energy	1059	13.9:1	(bản ghi mới)	depco-power:13.9:1 ; depco-power:13.9:1 ; jinlongteng-fujian:13.9:1 ; kaihua-genset:13.9:1 ; pauway-tianjin:13.9:1 ; pauway-tianjin:13.9:1 ; powerzoo:13.9:1 ; powerzoo:13.9:1 ; sanq-power:13.9:1 ; san	17	
+nen-dung-tich-xi-lanh	KT38GA	disp	fdk-energy	1067	37.8L	(bản ghi mới)	aoke-yangzhou:37.8 ; aosif:38 ; bdadl-shanghai:19 ; depco-power:38 ; keypower:38L ; powerzoo:38 L ; victory-generator:38 ; wintpower:37.8 ; yunding-jiangsu:38 ; zhengchi-power:37.8L	10	có NCC khác lệch
+nen-dung-tich-xi-lanh	KT38GA	cyl	fdk-energy	1067	12	(bản ghi mới)	aoke-yangzhou:12 ; bdadl-shanghai:6 ; depco-power:12 ; jianghao-genset:12 ; keypower:12 ; longkai-power:V 12 ; powerzoo:12 ; wiseke-taizhou:12 ; xinhengxin-fujian:12 ; yunding-jiangsu:12 ; zhengchi-po	11	có NCC khác lệch
+nen-dung-tich-xi-lanh	KT38GA	compr	fdk-energy	1067	14.5:1	(bản ghi mới)	depco-power:14.5:1 ; keypower:14.5:1 ; longkai-power:15.5:1 ; powerzoo:14.5:1	4	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA38G9	disp	fdk-energy	1072	37.8L	(bản ghi mới)	agestar:37.8 ; agestar:37.8 ; aoke-yangzhou:37.8 ; aoke-yangzhou:37.8 ; aosif:38 ; aosif:37.8 ; aosif:38 ; aosif:38L ; bdadl-shanghai:38 ; frs-shenyang:38 ; fukangsi-yangzhou:38 ; genlitec:37.8L ; gen	52	
+nen-dung-tich-xi-lanh	KTA38G9	cyl	fdk-energy	1072	12	(bản ghi mới)	aoke-yangzhou:12 ; aoke-yangzhou:12 ; aosif:12 ; bdadl-shanghai:12 ; comappower:12 ; comappower:12 ; fukangsi-yangzhou:12 ; genlitec:12 ; green-power-generators:12 ; green-power-generators:12 ; hosem-	51	
+nen-dung-tich-xi-lanh	KTA38G9	compr	fdk-energy	1072	13.9:1	(bản ghi mới)	aosif:14.5:1 ; hosem-power:13.9 : 1 ; kaihua-genset:13.9:1 ; kaihua-genset:14.5 ; kanpor-fuan:13.9:1 ; longkai-power:14.5:1 ; pauway-tianjin:13.9:1 ; pauway-tianjin:13.9:1 ; powerzoo:14.5:1 ; powerzoo	16	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA50G3	disp	fdk-energy	1073	50.3L	(bản ghi mới)	agestar:50.3 ; agestar:50.3 ; aoke-yangzhou:50.3 ; aoke-yangzhou:50.3 ; aosif:50.3 ; aosif:50.3 ; aosif:50 ; bdadl-shanghai:50 ; bdadl-shanghai:50 ; cgm-italia:50300 cc ; comappower:50.3L ; depco-powe	59	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA50G3	cyl	fdk-energy	1073	16	(bản ghi mới)	aoke-yangzhou:16 ; aoke-yangzhou:16 ; bdadl-shanghai:16 ; bdadl-shanghai:10 ; cgm-italia:16 ; comappower:16 ; comappower:12 ; depco-power:V16 ; fukangsi-yangzhou:16 ; genlitec:16-V ; genlitec:16 ; gre	57	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA50G3	compr	fdk-energy	1073	13.9:1	(bản ghi mới)	depco-power:13.9:1 ; huali-shandong:13.9:1 ; jinlongteng-fujian:13.9:1 ; kaihua-genset:13.9:1 ; kaihua-genset:13.9 ; kanpor-fuan:13.9:1 ; longkai-power:13.9:1 ; pauway-tianjin:13.9:1 ; pauway-tianjin:	19	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA50G8	disp	fdk-energy	1075	50.3L	(bản ghi mới)	agestar:50.3 ; agestar:50.3 ; aoke-yangzhou:50.3 ; aoke-yangzhou:50.3 ; aosif:50.3 ; bdadl-shanghai:50 ; bdadl-shanghai:50 ; biao-xiamen:50.3L ; depco-power:50.3 ; frs-shenyang:50 ; fukangsi-yangzhou:	45	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA50G8	cyl	fdk-energy	1075	16	(bản ghi mới)	aoke-yangzhou:16 ; aoke-yangzhou:16 ; bdadl-shanghai:16 ; bdadl-shanghai:10 ; comappower:16 ; depco-power:V16 ; fukangsi-yangzhou:16 ; genlitec:16-V ; huipu-power:16 ; jianghao-genset:16 ; jinjia-powe	42	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA50G8	compr	fdk-energy	1075	14.9:1	(bản ghi mới)	depco-power:13.9:1 ; jinlongteng-fujian:14.9:1 ; kanpor-fuan:14.9:1 ; longkai-power:14.9:1 ; pauway-tianjin:14.9:1 ; powerzoo:14.9:1 ; sanq-power:14.9:1 ; voltgent:14.9:1 ; weiman-fujian:14.9:1 ; ying	10	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA50GS8	disp	fdk-energy	1076	50.3L	(bản ghi mới)	agestar:50.3 ; agestar:50.3 ; aoke-yangzhou:37.8 ; aoke-yangzhou:50.3 ; aosif:50.3 ; aosif:50 ; aosif:50L ; bdadl-shanghai:50 ; comappower:50.3L ; depco-power:50 ; frs-shenyang:50 ; fukangsi-yangzhou:	42	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA50GS8	cyl	fdk-energy	1076	16	(bản ghi mới)	aoke-yangzhou:16 ; aoke-yangzhou:16 ; aosif:16 ; bdadl-shanghai:16 ; comappower:16 ; depco-power:V16 ; fukangsi-yangzhou:16 ; genlitec:16-V ; green-power-generators:16 ; green-power-generators:16 ; ho	40	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA50GS8	compr	fdk-energy	1076	14.9:1	(bản ghi mới)	aosif:15:1 ; depco-power:13.9:1 ; hosem-power:13.9 : 1 ; jinlongteng-fujian:14.9:1 ; kaihua-genset:14.9:1 ; kanpor-fuan:14.9:1 ; pauway-tianjin:15.0:1 ; sanq-power:14.9:1 ; shanhua:14.9:1 ; voltgent:1	12	có NCC khác lệch
+nen-dung-tich-xi-lanh	S6R2PTAC	disp	fdk-energy	1116	29.96L	(bản ghi mới)	aosif:30 ; aosif:29.96L ; bdadl-shanghai:30 ; fukangsi-yangzhou:30 ; jet-power:29.96 ; legapower:29.96 ; legapower:29.96 ; pauway-tianjin:29.96L ; pengpai-yangzhou:30 ; rise-power:29.96 ; rise-power:2	13	
+nen-dung-tich-xi-lanh	S6R2PTAC	cyl	fdk-energy	1116	6	(bản ghi mới)	aosif:6 ; bdadl-shanghai:6 ; comappower:6 ; fukangsi-yangzhou:6 ; pauway-tianjin:6 ; pengpai-yangzhou:6 ; suneco-linyi:6 ; world-power-fuzhou:6 ; yanan-power:6	9	
+nen-dung-tich-xi-lanh	S6R2PTAC	compr	fdk-energy	1116	14:1	(bản ghi mới)	aosif:14.1:1 ; jet-power:14.1 ; pauway-tianjin:14.1：1	3	KHÁC HẾT
+nen-dung-tich-xi-lanh	S6R2PTAAC	disp	fdk-energy	1117	29.96L	(bản ghi mới)	aosif:30 ; aosif:29.96L ; bdadl-shanghai:30 ; fukangsi-yangzhou:30 ; jet-power:29.96 ; legapower:29.96 ; legapower:29.96 ; pauway-tianjin:29.96L ; pengpai-yangzhou:30 ; rise-power:29.96 ; wintpower:29	13	
+nen-dung-tich-xi-lanh	S6R2PTAAC	cyl	fdk-energy	1117	6	(bản ghi mới)	aosif:6 ; bdadl-shanghai:6 ; comappower:6 ; fukangsi-yangzhou:6 ; pauway-tianjin:6 ; pengpai-yangzhou:6 ; suneco-linyi:6 ; world-power-fuzhou:6 ; yanan-power:6 ; zhengchi-power:6	10	
+nen-dung-tich-xi-lanh	S6R2PTAAC	compr	fdk-energy	1117	14:1	(bản ghi mới)	aosif:14.1:1 ; jet-power:14.1 ; pauway-tianjin:14.1：1	3	KHÁC HẾT
+nen-dung-tich-xi-lanh	S12RPTAC	disp	fdk-energy	1118	49.03L	(bản ghi mới)	aosif:49 ; aosif:49.03L ; bdadl-shanghai:49 ; fukangsi-yangzhou:49 ; jet-power:49.03 ; keypower:49.03 L ; legapower:49.03 ; pauway-tianjin:49.03L ; pengpai-yangzhou:49 ; rise-power:49.03 ; tellhow-pow	14	
+nen-dung-tich-xi-lanh	S12RPTAC	cyl	fdk-energy	1118	12	(bản ghi mới)	aosif:12 ; bdadl-shanghai:12 ; comappower:12 ; comappower:12 ; fukangsi-yangzhou:12 ; keypower:12 ; pauway-tianjin:12 ; pengpai-yangzhou:12 ; suneco-linyi:12 ; suneco-linyi:12 ; voltgent:12-V ; world-	15	
+nen-dung-tich-xi-lanh	S12RPTAC	compr	fdk-energy	1118	14:1	(bản ghi mới)	aosif:13.5:1 ; jet-power:14.0 ; keypower:14.1:1 ; pauway-tianjin:14.0：1 ; voltgent:14:1	5	có NCC khác lệch
+nen-dung-tich-xi-lanh	S12RPTA2C	disp	fdk-energy	1119	49.03L	(bản ghi mới)	aosif:49 ; aosif:49.03L ; bdadl-shanghai:49 ; fukangsi-yangzhou:49 ; jet-power:49.03 ; keypower:49.03 L ; legapower:49.03 ; pauway-tianjin:49.03L ; pengpai-yangzhou:49 ; rise-power:49.03 ; tellhow-pow	14	
+nen-dung-tich-xi-lanh	S12RPTA2C	cyl	fdk-energy	1119	12	(bản ghi mới)	aosif:12 ; bdadl-shanghai:12 ; comappower:12 ; fukangsi-yangzhou:12 ; keypower:12 ; pauway-tianjin:12 ; pengpai-yangzhou:12 ; suneco-linyi:12 ; voltgent:12-V ; world-power-fuzhou:12 ; yanan-power:12 ;	12	
+nen-dung-tich-xi-lanh	S12RPTA2C	compr	fdk-energy	1119	13.5:1	(bản ghi mới)	aosif:13.5:1 ; jet-power:13.5 ; keypower:13.5:1 ; pauway-tianjin:13.5：1 ; voltgent:13.5:1	5	
+nen-dung-tich-xi-lanh	S12RPTAA2C	disp	fdk-energy	1120	49.03L	(bản ghi mới)	aosif:49 ; aosif:49.03L ; bdadl-shanghai:49 ; fukangsi-yangzhou:49 ; jet-power:49.03 ; legapower:49.03 ; pauway-tianjin:49.03L ; pengpai-yangzhou:49 ; rise-power:49.03 ; tellhow-power:49.03 ; voltgent	16	
+nen-dung-tich-xi-lanh	S12RPTAA2C	cyl	fdk-energy	1120	12	(bản ghi mới)	aosif:12 ; bdadl-shanghai:12 ; comappower:12 ; fukangsi-yangzhou:12 ; pauway-tianjin:12 ; pengpai-yangzhou:12 ; suneco-linyi:12 ; voltgent:12-V ; world-power-fuzhou:12 ; yanan-power:12 ; zhengchi-powe	11	
+nen-dung-tich-xi-lanh	S12RPTAA2C	compr	fdk-energy	1120	13.5:1	(bản ghi mới)	aosif:13.5:1 ; jet-power:13.5 ; pauway-tianjin:13.5：1 ; voltgent:13.5:1 ; westinpower:13.5 ：1 ; westinpower:13.5 ：1 ; westinpower:13.5：1	7	
+nen-dung-tich-xi-lanh	S16RPTA2C	disp	fdk-energy	1122	65.37L	(bản ghi mới)	aosif:65.4 ; bdadl-shanghai:65.4 ; fukangsi-yangzhou:65.4 ; jet-power:65.37 ; jinjia-power:65.3 ; legapower:65.37 ; pauway-tianjin:65.37L ; pengpai-yangzhou:65.4 ; rise-power:65.37 ; tellhow-power:65.	17	
+nen-dung-tich-xi-lanh	S16RPTA2C	cyl	fdk-energy	1122	16	(bản ghi mới)	bdadl-shanghai:16 ; comappower:16 ; fukangsi-yangzhou:16 ; jinjia-power:16 ; pauway-tianjin:16 ; pengpai-yangzhou:16 ; suneco-linyi:16 ; voltgent:16-V ; world-power-fuzhou:16 ; yanan-power:16 ; zhengc	11	
+nen-dung-tich-xi-lanh	S16RPTA2C	compr	fdk-energy	1122	13.5:1	(bản ghi mới)	jet-power:13.5 ; pauway-tianjin:13.5：1 ; voltgent:13.5:1 ; westinpower:13.5 ：1 ; westinpower:13.5 ：1 ; westinpower:13.5 ：1	6	
