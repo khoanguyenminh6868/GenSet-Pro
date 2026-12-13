@@ -298,6 +298,8 @@ html.gb-busy,html.gb-busy *{cursor:progress}
 /* Nút "← trang trước" (navBackDraw): hàng riêng trên cùng của khung gói / ngay dưới tên màn, không cuộn theo nội dung. */
 .navback{max-width:100%;min-width:0}.navback span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .dhead #dback{flex:0 0 100%;min-width:0;display:flex}.dhead #dback[hidden]{display:none}#mback{display:flex;min-width:0;flex:none}
+/* Trang chi tiết: cùng dòng với "← Danh sách" (Khoa 13/12/2026); tên dài thì cắt bằng "…", không đẩy nút kia xuống dòng. */
+.dethead>.row>#mback{max-width:calc(100% - 112px)}.dethead>.row>.btn{flex:none}
 /* Điện thoại: vùng chạm nút đóng / quay về 40 px; lề âm để đầu màn không cao thêm. */
 @media (max-width:640px){.xclose{width:40px;height:40px;margin:-9px -9px -9px 0}.xclose svg{width:26px;height:26px}.navback,.dethead>.row>.btn{min-height:40px}}
 .dtabs{padding:0 16px;align-items:center;border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto}
@@ -428,9 +430,10 @@ html:has(#ov:not([hidden])),html:has(#scrim:not([hidden])){overflow:hidden}
 .aliasedit input{flex:1 1 200px;min-width:0;font:600 14px/1.3 var(--f-body);color:var(--green);background:var(--panel);border:1px solid var(--green);border-radius:8px;padding:6px 10px;outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--green) 18%,transparent)}
 .aliasedit .aliasok{border-color:var(--green);color:var(--green)}.aliashint{flex-basis:100%}
 @keyframes aliasin{from{opacity:0;transform:translateY(-2px)}to{opacity:1;transform:none}}
-/* Supplier page: name, Độ tin cậy, Xóa and Tìm Thông Số on one line on desktop; stacked on a phone (Khoa, 2026-11-10). */
+/* Supplier page: name, Độ tin cậy, Tìm Thông Số and Xóa on one line on desktop; stacked on a phone (Khoa, 2026-11-10). Xóa đứng cuối, sát mép phải, xa nút Tìm Thông Số (Khoa 13/12/2026). */
+.supnamerow>.row{flex:1 1 auto}#supDel{margin-left:auto;color:var(--rose);border-color:var(--rose)}
 .supnamerow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
-@media (max-width:640px){.supnamerow{flex-direction:column;align-items:flex-start}}
+@media (max-width:640px){.supnamerow{flex-direction:column;align-items:flex-start}.supnamerow>.row{align-self:stretch}}
 .qgrp{margin:8px 0 12px}table.qgtbl{table-layout:fixed}.qgrph{margin:0 0 4px}
 /* Supplier list columns: Năm thành lập and Độ tin cậy narrow, Vai trò and Động cơ wider (Khoa, 2026-11-01). */
 table.supmain{table-layout:fixed}table.supmain th{white-space:normal}table.supmain th:nth-child(1){width:28%}table.supmain th:nth-child(2){width:14%}table.supmain th:nth-child(3){width:9%}table.supmain th:nth-child(4){width:7%}table.supmain th:nth-child(5){width:19%}table.supmain th:nth-child(6){width:14%}table.supmain th:nth-child(7){width:9%}table.supmain td{overflow-wrap:anywhere}table.supmain .chip{white-space:normal}
@@ -457,7 +460,7 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
 @media (max-width:640px){.filtrows>.gsfilt{flex:1 1 100%;grid-template-columns:repeat(2,minmax(0,1fr))}.gsfilt>#gsQ,.gsfilt>.gspow{grid-column:1/-1}.gsfilt>input,.gsfilt>select,.gspow{height:40px}.gsfilt>select{padding:6px 8px}.gsfilt>.gspow{order:1}.gsinfo{grid-column:1/-1;order:2}.filttg+.filtrows .gsinfo:has(#gsClear[hidden]){display:none}}
 /* Tờ riêng của một tổ máy trong chi tiết Tổ máy (ba-viec-man-hinh, Khoa 12/12/2026): nhãn | giá trị nguyên văn, tờ dài gập phần sau. */
 .tmsheetkv{display:grid;grid-template-columns:minmax(90px,38%) minmax(0,1fr);gap:2px 10px;margin:4px 0}.tmsheetkv dt{color:var(--dim);overflow-wrap:anywhere}.tmsheetkv dd{margin:0;overflow-wrap:anywhere}.tmsheetkv .tmsheetfull{grid-column:1/-1}.tmsheetkv .tmsheethead{font-weight:600}
-.tmsheetmore>summary{cursor:pointer;color:var(--violet);min-height:28px;display:flex;align-items:center}
+:is(.tmsheetmore,.tmempty)>summary{cursor:pointer;color:var(--violet);min-height:28px;display:flex;align-items:center}
 .supcard{padding:12px;display:flex;flex-direction:column;gap:6px;margin:8px 0}.suprow select,.suprow input{min-width:0}
 .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px}
 .tablewrap table{font-size:13px}
@@ -3822,7 +3825,7 @@ const filtNote = (id, n, total) => { if ($(`#${id}N`)) $(`#${id}N`).textContent 
 function openSuppliers(id) {
   needSup();
   supOpenId = id || null;
-  filtOpen = true; // the search and filter rows show when the screen opens, on a phone too (Khoa, 2026-11-10)
+  filtOpen = false; // điện thoại: ô tìm và bộ lọc gập sẵn như màn Nhà thầu (Khoa 13/12/2026, thay ý 10/11); máy tính luôn hiện
   modal(mBanner("sup", "Nhà cung cấp", "Mỗi thông tin đều có nguồn kèm theo", "", "#" + SCREEN_HASH.sup) + '<div id="supBody"></div>', () => renderSuppliers(), "wide pane");
   setScreenUrl("sup");
 }
@@ -3938,7 +3941,7 @@ function supDetailHtml(s) {
   const conf = SUP_CONF[s.confidence] || ["", "mut"];
   const list = (arr, fn) => (arr?.length ? `<ul class="suplist">${arr.map(fn).join("")}</ul>` : '<div class="muted small">Chưa có dữ liệu.</div>');
   return h`<div class="dethead"><div class="row"><button class="btn sm" id="supBack">← Danh sách</button></div>
-    <div><div class="supnamerow"><h3 class="hlname" style="margin:4px 0">${raw(favStar(s))}${supName(s)}${raw(state.readOnly || !state.db ? "" : h`<button type="button" class="aliaspen" id="supAlias" data-id="${s.id}" title="${supAlias(s) ? "Sửa tên gọi" : "Đặt tên gọi"} (hiện thay cho tên ở mọi màn hình)" aria-label="${supAlias(s) ? "Sửa tên gọi" : "Đặt tên gọi"}">${raw(PEN_SVG)}</button>`)}</h3><div class="row"><span class="chip ${conf[1]}">${conf[0]}</span>${raw(s.status === "partial" ? '<span class="chip mut">Thiếu dữ liệu</span>' : "")}${raw(state.readOnly || !state.db ? "" : h`<button class="btn sm" id="supExcl" data-id="${s.id}" title="${supExcl(s.id) ? "Cho nhà cung cấp này xuất hiện lại trong các kết quả gợi ý" : "Nhà cung cấp này sẽ không xuất hiện trong các kết quả gợi ý"}">${supExcl(s.id) ? "Bỏ loại trừ" : "Loại trừ"}</button>${raw(supExcl(s.id) ? '<span class="chip bad">Đã loại trừ</span>' : "")}<button class="btn sm" id="supDel" data-id="${s.id}" style="color:var(--rose);border-color:var(--rose)">Xóa</button>`)}${raw(supSpecBtn(s))}</div></div>${raw(supAlias(s) ? h`<div class="muted">Tên gốc: ${supRealName(s)}</div>` : "")}${raw(s.names?.zh ? h`<div class="muted">${s.names.zh}</div>` : "")}<div style="height:14px"></div>${raw(supSpecHtmlBlock(s))}</div></div>
+    <div><div class="supnamerow"><h3 class="hlname" style="margin:4px 0">${raw(favStar(s))}${supName(s)}${raw(state.readOnly || !state.db ? "" : h`<button type="button" class="aliaspen" id="supAlias" data-id="${s.id}" title="${supAlias(s) ? "Sửa tên gọi" : "Đặt tên gọi"} (hiện thay cho tên ở mọi màn hình)" aria-label="${supAlias(s) ? "Sửa tên gọi" : "Đặt tên gọi"}">${raw(PEN_SVG)}</button>`)}</h3><div class="row"><span class="chip ${conf[1]}">${conf[0]}</span>${raw(s.status === "partial" ? '<span class="chip mut">Thiếu dữ liệu</span>' : "")}${raw(state.readOnly || !state.db ? "" : h`<button class="btn sm" id="supExcl" data-id="${s.id}" title="${supExcl(s.id) ? "Cho nhà cung cấp này xuất hiện lại trong các kết quả gợi ý" : "Nhà cung cấp này sẽ không xuất hiện trong các kết quả gợi ý"}">${supExcl(s.id) ? "Bỏ loại trừ" : "Loại trừ"}</button>${raw(supExcl(s.id) ? '<span class="chip bad">Đã loại trừ</span>' : "")}`)}${raw(supSpecBtn(s))}${raw(state.readOnly || !state.db ? "" : h`<button class="btn sm" id="supDel" data-id="${s.id}">Xóa</button>`)}</div></div>${raw(supAlias(s) ? h`<div class="muted">Tên gốc: ${supRealName(s)}</div>` : "")}${raw(s.names?.zh ? h`<div class="muted">${s.names.zh}</div>` : "")}<div style="height:14px"></div>${raw(supSpecHtmlBlock(s))}</div></div>
     <dl class="kv kvw">
       <dt>Vai trò</dt><dd>${SUP_ROLE[s.role] || s.role}</dd>
       <dt>Thương hiệu</dt><dd>${(s.names?.brands || []).join(", ") || "—"}</dd>
@@ -4592,7 +4595,7 @@ let catMissing = null;
 function openCatalog(kind, key, q = null, name = null) {
   needSup();
   catMissing = key && name ? { key, name } : null;
-  filtOpen = true; // Thông số cấu hình: filter rows open by default on phone (Khoa, 2026-11-05)
+  filtOpen = false; // điện thoại: gập sẵn (Khoa 13/12/2026, thay ý 05/11)
   catView = { ...catView, kind, open: key || null, limit: 60, ...(kind !== catView.kind ? { make: "", brand: "", made: "", q: "" } : {}), ...(q ? { q, make: "", brand: "", made: "", spec: "", power: "" } : {}) };
   modal(mBanner("cat", "Thông số cấu hình", "Rút từ bảng thông số của các nhà cung cấp", "catTitle", "#" + SCREEN_HASH[kind]) + '<div id="catBody"></div>', () => renderCatalog(), "wide pane");
 }
@@ -6180,19 +6183,22 @@ function navOrigin(c = navSnap()) {
 // Khung gói và màn đè lên nó mỗi lớp một nút, tính riêng (lớp dưới không giữ tên của bước đã rời).
 function navBackDraw() {
   const c = navSnap(), btn = (i) => { const name = navStack[i]?.label || "Quay lại"; return i ? h`<button type="button" class="btn sm navback" data-navback title="Quay lại ${name}"><span>← ${name}</span></button>` : ""; };
-  const put = (el, html) => { if (el.innerHTML !== html) el.innerHTML = html; };
+  const put = (el, html) => { if (el.navHtml !== html) { el.navHtml = html; el.innerHTML = html; } };
   const d = $("#dback"), under = btn(navOrigin({ ...c, scr: null }));
   d.hidden = !under; put(d, under);
   const head = $("#mdl > .mbanner");
   if (!c.scr || c.scr === "dlg" || !head) return;
   let m = $("#mback");
-  const html = btn(navOrigin(c));
-  if (!html) { m?.remove(); return; }
-  if (!m) { m = document.createElement("div"); m.id = "mback"; head.after(m); }
+  const html = btn(navOrigin(c)), row = $("#mdl .dethead > .row"); // trang chi tiết: đầu dòng của "← Danh sách"; danh sách: ngay dưới tên màn
+  if (m && (!html || m.parentElement !== (row || $("#mdl")))) { m.remove(); m = null; }
+  if (!html) return;
+  if (!m) { m = document.createElement("div"); m.id = "mback"; if (row) row.prepend(m); else head.after(m); }
   put(m, html);
 }
 document.addEventListener("click", (e) => { if (!e.target.closest("[data-navback]")) return; const i = navOrigin(); if (i) history.go(i - navAt); });
 function navSync() { navStep(); navBackDraw(); }
+// Trang chi tiết tự vẽ lại khi dữ liệu về (không qua lượt bấm) là mất nút trong dòng đó: đặt lại ngay, trước khi trình duyệt vẽ.
+new MutationObserver(navBackDraw).observe($("#mdl"), { childList: true, subtree: true });
 function navStep() {
   if (navStack.length < 2) return;
   const s = navSnap(), k = navKey(s);
