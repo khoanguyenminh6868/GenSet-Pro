@@ -21,14 +21,14 @@ const at = (n, kind = "engine") => recs.find((o) => o.n === n && o.kind === kind
 const sp = (o, key) => (o.specs || []).find((x) => x.key === key);
 const val = (o, key) => (sp(o, key) || {}).value;
 
-test("120 tờ đọc bằng mẫu mới, đọc lại từ chính dòng đã giữ ra đúng tên tổ máy của tiêu đề; bảng tờ cũ vẫn đọc như cũ", () => {
-  assert.equal(mine.length, 120, `${mine.length} tờ`);
+test("49 tờ đọc bằng mẫu mới (120 trừ 71 tờ bản L / Z bỏ theo T → L → Z), đọc lại từ chính dòng đã giữ ra đúng tên tổ máy của tiêu đề; bảng tờ cũ vẫn đọc như cũ", () => {
+  assert.equal(mine.length, 49, `${mine.length} tờ`);
   for (const t of mine) {
     const o = C.sheetPick("westinpower", t.rows);
     assert.ok(o, t.title);
     assert.equal(`Datasheet: ${o.genset}`, t.title);
   }
-  assert.equal(old.length, 26); // (+ 3 bảng tờ cũ tiêu đề khác dạng)
+  assert.equal(old.length, 14); // (+ 1 bảng tờ cũ tiêu đề khác dạng; 26 + 3 trước khi bỏ 14 bảng cũ của bản L / Z theo T → L → Z)
   // (TP220LS / TP220TS …: hai tờ cùng model + động cơ ở 50 Hz và 60 Hz 127/220 V, 220/380 V → không nạp, bảng cũ còn bản ghi)
   for (const t of old) assert.ok(recs.some((o) => o.n === t.n), t.title);
 });
@@ -59,8 +59,8 @@ test("g/kWh không qua luật 100 % > 75 % > 50 % (TX2750T 192 / 195 / 211 g/kWh
 });
 
 test("mã đầu phát chỉ khác dấu cách (\"LSA 50.2 L8\" / \"LSA50.2 L8\") là một mã; mã động cơ dấu － toàn chiều rộng đọc như '-'", () => {
-  assert.equal(at(1025, "alternator").model, "LSA50.2 L8");
-  assert.equal(val(at(1025, "alternator"), "excit") ?? val(at(1025), "excit"), "AREP");
+  // Tờ TMC1650L (n1025, "LSA 50.2 L8") đã bỏ theo T → L → Z (bản T n1024 giữ): kiểm khoá chung của hai cách viết.
+  assert.equal(C.keyOf("LSA 50.2 L8"), C.keyOf("LSA50.2 L8"));
   assert.equal(at(1117).model, "1106A-70TAG4");
   assert.ok(at(1117).makes.some((m) => m.name === "Perkins"));
 });
@@ -69,7 +69,7 @@ test("tên tệp \"TP22T-404D-22G\" mà tờ in \"TP22T-1\": tên lệch, không
   assert.ok(!S.specTables.some((t) => t.title === "Datasheet: TP22T-1"));
 });
 
-test("luật hình học của sheetGates chạy với \"152mm×180 mm\" (soát #1628 mục 1): 119 / 120 tờ đạt; n1022 chỉ bỏ ô bore (SHEET_BORE_ONLY)", () => {
+test("luật hình học của sheetGates chạy với \"152mm×180 mm\" (soát #1628 mục 1): mọi tờ còn lại đạt; n1022 chỉ bỏ ô bore (SHEET_BORE_ONLY)", () => {
   const t = mine.find((x) => x.n === 1022);
   assert.ok(t.rows.includes("| Bore and Stroke | 152mm×180 mm"), "dòng tờ còn y nguyên");
   const e = at(1022), v = (k) => (e.specs.find((x) => x.key === k) || {}).value;
@@ -86,11 +86,31 @@ test("luật hình học của sheetGates chạy với \"152mm×180 mm\" (soát 
     assert.ok(Math.abs(L / parseFloat(g("disp")) - 1) <= 0.05, `${o.n} ${o.model}`);
     n++;
   }
-  assert.ok(n >= 110, `${n} tờ kiểm được`);
+  assert.ok(n >= 40, `${n} tờ kiểm được`); // 48 / 49 tờ còn lại sau T → L → Z (n1022 là tờ thứ 49)
   // Ngoại lệ chỉ áp khi ô bore còn y chữ: đổi chữ thì luật bỏ cả ba ô như thường.
   const s2 = { ...S, specTables: S.specTables.map((x) => (x.n === 1022 ? { ...x, rows: x.rows.map((r) => (r === "| Bore and Stroke | 152mm×180 mm" ? "| Bore and Stroke | 152 mm×180 mm" : r)) } : x)) };
   const e2 = C.fromSupplier(s2).find((o) => o.n === 1022 && o.kind === "engine");
   if (e2) assert.ok(!e2.specs.some((x) => ["bore", "cyl", "disp"].includes(x.key)));
+});
+
+test("T → L → Z (Khoa duyệt 13/12/2026, nghiem-thu/pdf-dot-1a-cuoi.md câu 1): mỗi tổ máy (tên gốc + đuôi S + động cơ) còn đúng MỘT bản, bản ưu tiên nhất có trên trang", () => {
+  const g = new Map();
+  for (const t of sheets) {
+    const name = t.title.replace(/^Datasheet: /, ""), m = name.match(/^([A-Z]+\d+)([TLZ])(S?)(?:-.*)?$/);
+    if (!m) continue;
+    const e = recs.find((o) => o.n === t.n && o.kind === "engine"), k = `${m[1]}${m[3]}|${e ? C.keyOf(e.model) : ""}`;
+    if (!g.has(k)) g.set(k, new Set());
+    g.get(k).add(m[2]);
+  }
+  assert.ok(g.size >= 50);
+  for (const [k, vs] of g) assert.equal(vs.size, 1, `${k}: ${[...vs].join(", ")}`);
+  // Nhóm có bản T giữ T (TP33: T / L / Z trên web): không còn bảng TP33L / TP33Z; TY… chỉ có bản Z thì giữ Z.
+  assert.ok(sheets.some((t) => t.title === "Datasheet: TP33T") && !sheets.some((t) => /^Datasheet: TP33[LZ]$/.test(t.title)));
+  assert.ok(sheets.some((t) => t.title === "Datasheet: TY1375Z"));
+  // Tệp nguồn của bảng bỏ cũng bỏ; mọi nguồn còn lại có tệp.
+  const files = new Set(fs.readdirSync(path.join(ROOT, "sources", "westinpower")));
+  for (const s of S.sources.filter((x) => C.isSheetNo(x.n))) assert.ok(files.has(`${s.n}.md`), `n${s.n}`);
+  assert.ok(!files.has("1025.md") && !files.has("1094.md"));
 });
 
 test("bảng tờ cũ cùng dạng tiêu đề (dòng đầu \"| Model | …\") không thuộc mẫu", () => {

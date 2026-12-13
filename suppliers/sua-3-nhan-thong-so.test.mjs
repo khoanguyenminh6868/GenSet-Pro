@@ -91,7 +91,7 @@ test("câu 2: westinpower 'Engine air flow' dưới đề mục 'Air intake' →
       seen++;
     }
   }
-  assert.equal(seen, 151);
+  assert.equal(seen, 66); // 151 trước khi bỏ 85 bảng tờ bản L / Z (westinpower T → L → Z, Khoa duyệt 13/12/2026)
   // Bảng nhãn (n1001) và bảng dọc (n1117).
   assert.ok(specsOf(s, 1001).some((x) => x.kind === "engine" && x.key === "intakeAir" && x.label === "Engine air flow" && x.value === "175L/min"));
   assert.ok(specsOf(s, 1117).some((x) => x.kind === "engine" && x.key === "intakeAir" && x.value === "13.2L/min"));
@@ -106,14 +106,14 @@ test("câu 2: westinpower 'Engine air flow' dưới đề mục 'Air intake' →
   assert.equal(r.raw.value, "175L/min");
   // Âm: ô m³/min, m³/s của westinpower đọc như thường.
   const m3 = CAT.fromSupplier(s).flatMap((o) => o.specs).filter((x) => x.key === "intakeAir" && /m\s*[3³]/i.test(x.value));
-  assert.equal(m3.length, 63); // (+1: n1151 TB44L "2.22m³/min", PDF đợt 1a 13/12/2026)
+  assert.equal(m3.length, 31); // (63 trước khi bỏ bảng tờ bản L / Z: westinpower T → L → Z, Khoa duyệt 13/12/2026)
   for (const x of m3) assert.ok(!x.unitDoubt, x.value);
   const r3 = SN.normalizeRecord({ specs: [{ key: "intakeAir", label: "Engine air flow", value: "2.6 m3/s" }] })[0];
   assert.equal(r3.num, 2.6);
   // Âm: "L/min" của khoá / NCC khác không bị đánh dấu.
   assert.equal(SN.normalizeRecord({ specs: [{ key: "intakeAir", label: "Engine air flow", value: "175L/min" }] })[0].num, 175);
   const lmAll = CAT.fromSupplier(s).flatMap((o) => o.specs).filter((x) => x.key === "intakeAir" && /l\s*\/\s*min/i.test(x.value));
-  assert.equal(lmAll.length, 79);
+  assert.equal(lmAll.length, 29); // 79 trước khi bỏ bảng tờ bản L / Z (westinpower T → L → Z, Khoa duyệt 13/12/2026)
   assert.ok(lmAll.every((x) => x.unitDoubt));
   // Ô cụt "1." (nguồn ngắt dòng "1.\n1.5m3/s") và "NA": không đọc, không đoán.
   assert.match(src("westinpower", 1041), /\| Engine air flow \| 1\.\n1\.5m3\/s/);
