@@ -4,15 +4,542 @@
   "url": "https://www.hitepower.com/product-lng-cng-natural-methane-gas-generator-set.html",
   "title": "LNG CNG PNG Natural Methane Gas Generator Set",
   "header": [
-   "| Weight | KW | KVA | mm | L | mm | kg"
+   "| Generator spec. | Engine Spec. | Alternator | Controller | Dimensions",
+   "| Model | Prime power | Standby power | Engine model | Bore*Storke | DsHT | Faraday | Smargen/Deepsea | LxWxH (Open Type) | Weight",
+   "| kW | kVA | kW | kVA | (mm) | (L) | Model | mm | kg"
   ],
   "rows": [
-   "| HTG-500GF | 500 | 625 | 12V190ZDT-2 | 190 *210 | 39.2 | IG-NT",
-   "| 4770×2200×2778 | 11800 | HTG-1100GF | 1100 | 1375 | H16V190ZLT-2 | 190x215",
-   "| 97.53 | IG-NT | 6070×2380×2776 | 22000 | HTG-1500GF | 1500 | 1875",
-   "| 16V190 | 190x215 | 97.53 | IG-NT | 6070×2380×2776 | 22000 | HTG-2000GF",
-   "| 2000 | 2500 | L20V190 | 19 0x255 | 144.6 | IG-NT | 7500x2300x2800",
-   "| 29000 | HTG-4000GF | 4000 | 5000 | 16V26/32T | 260x320 | 272"
+   "| HTG-15GF | 15 | 20 | 16.5 | 22 | 4B3.9-NG | 102*120 | 3.9 | FD1ES | HGM6110/DSE7320 | 1800*900*1400 | 800",
+   "| HTG-20GF | 20 | 25 | 22 | 27.5 | 4B3.9-NG | 102*120 | 3.9 | FD1F | HGM6110/DSE7320 | 1800*900*1400 | 800",
+   "| HTG-25GF | 25 | 30 | 27.5 | 33 | 4BT3.9-NG | 102*120 | 3.9 | FD1G | HGM6110/DSE7320 | 1800*900*1400 | 900",
+   "| HTG-30GF | 30 | 37.5 | 33 | 41.2 | 4BT3.9-NG | 102*120 | 3.9 | FD1J | HGM6110/DSE7320 | 1800*900*1400 | 900",
+   "| HTG-35GF | 35 | 43.75 | 38.5 | 48.1 | 4BT3.9-NG | 102*120 | 3.9 | FD2B | HGM6110/DSE7320 | 1800*900*1400 | 900",
+   "| HTG-40GF | 40 | 50 | 44 | 55 | 4BTA3.9-NG | 102*120 | 3.9 | FD2B | HGM6110/DSE7320 | 1800*900*1400 | 920",
+   "| HTG-50GF | 50 | 62.5 | 55 | 68.4 | 6B5.9-NG | 102*120 | 5.9 | FD2C | HGM6110/DSE7320 | 2200*900*1400 | 1050",
+   "| HTG-60GF | 60 | 72.5 | 66 | 80 | 6BT5.9-NG | 102*120 | 5.9 | FD2DS | HGM6110/DSE7320 | 2200*900*1400 | 1120",
+   "| HTG-80GF | 80 | 100 | 88 | 110 | 6BTAA5.9-NG | 102*120 | 5.9 | FD3A | HGM6110/DSE7320 | 2200*900*1400 | 1140",
+   "| HTG-100GF | 100 | 125 | 110 | 137.5 | 6CT8.3-NG | 114*135 | 8.3 | FD3C | HGM6110/DSE7320 | 2450*1100*1650 | 1500",
+   "| HTG-120GF | 120 | 150 | 132 | 165 | 6CTA8.3-NG | 114*135 | 8.3 | FD3D | HGM6110/DSE7320 | 2450*1100*1650 | 1550",
+   "| HTG-150GF | 150 | 200 | 165 | 220 | 6LTAA8.9-NG | 114*135 | 8.9 | FD3EM | HGM6110/DSE7320 | 2450*1100*1650 | 1550",
+   "| HTG-200GF | 200 | 250 | 220 | 275 | NTA855-NG | 140*152 | 14 | FD3H | HGM6110/DSE7320 | 3200*1000*1930 | 1700",
+   "| HTG-250GF | 250 | 300 | 275 | 300 | KTA19-NG | 159*159 | 19 | FD4M | HGM6110/DSE7320 | 3850*1530*2270 | 3300",
+   "| HTG-300GF | 300 | 375 | 330 | 412 | KTA19-NG | 159*159 | 19 | FD4L | HGM6110/DSE7320 | 3850*1530*2270 | 3300",
+   "| HTG-400GF | 400 | 500 | 440 | 550 | KTA38-NG | 159*159 | 19 | FD5M | HGM6110/DSE7320 | 4300*1620*2370 | 3700"
+  ]
+ },
+ {
+  "n": 101,
+  "url": "https://www.hitepower.com/product-lng-cng-natural-methane-gas-generator-set.html",
+  "title": "LNG CNG PNG Natural Methane Gas Generator Set",
+  "header": [
+   "| Generator spec. | Engine Spec. | Alternator | Controller | Dimensions |",
+   "| Model | Prime power | Standby power | Engine model | Bore*Storke | DsHT | Faraday | Smargen/Deepsea | LxWxH (Open Type) | Weight",
+   "| kW | kVA | kW | kVA | (mm) | (L) | Model | mm | kg"
+  ],
+  "rows": [
+   "| HTG-15GF | 15 | 20 | 16.5 | 22 | HT485NG | 85*90 | 1.8 | FD1ES | HGM6110/DSE7320 | 1620*600*1320 | 620",
+   "| HTG-20GF | 20 | 25 | 22 | 27.5 | HT4102G | 102*120 | 4.1 | FD1F | HGM6110/DSE7320 | 1620*600*1320 | 620",
+   "| HTG-25GF | 25 | 30 | 27.5 | 33 | HT4102G | 102*120 | 4.1 | FD1G | HGM6110/DSE7320 | 1620*600*1320 | 620",
+   "| HTG-30GF | 30 | 37.5 | 33 | 41.2 | HT4105G | 105*120 | 4.5 | FD1J | HGM6110/DSE7320 | 1750*740*1480 | 812",
+   "| HTG-35GF | 35 | 43.75 | 37.8 | 48.1 | HT4105ZG | 105*120 | 4.5 | FD2B | HGM6110/DSE7320 | 1750*740*1480 | 850",
+   "| HTG-40GF | 40 | 50 | 44 | 55 | HT6105G | 105*130 | 6.7 | FD2B | HGM6110/DSE7320 | 2150*740*1480 | 870",
+   "| HTG-50GF | 50 | 62.5 | 55 | 68.4 | HT6105G | 105*130 | 6.7 | FD2C | HGM6110/DSE7320 | 2150*740*1480 | 870",
+   "| HTG-60GF | 60 | 72.5 | 66 | 80 | HT6105ZG | 105*130 | 6.7 | FD2DS | HGM6110/DSE7320 | 2150*740*1480 | 870",
+   "| HTG-80GF | 80 | 100 | 88 | 110 | HT10D-NG | 126*130 | 10 | FD3A | HGM6110/DSE7320 | 2850*740*1550 | 1600",
+   "| HTG-100GF | 100 | 125 | 110 | 137.5 | HT10ZD-NG | 126*130 | 10 | FD3C | HGM6110/DSE7320 | 2850*740*1550 | 1600",
+   "| HTG-120GF | 120 | 150 | 132 | 165 | HT10ZID-NG | 126*130 | 10 | FD3D | HGM6110/DSE7320 | 2850*740*1550 | 1600",
+   "| HTG-150GF | 150 | 200 | 165 | 220 | HT12ZD-NG | 126*155 | 12 | FD3EM | HGM6110/DSE7320 | 2900*740*1650 | 2000",
+   "| HTG-200GF | 200 | 250 | 220 | 275 | HT13ZD-NG | 127*165 | 13 | FD3H | HGM6110/DSE7320 | 3100*1000*1780 | 2400"
+  ]
+ },
+ {
+  "n": 101,
+  "url": "https://www.hitepower.com/product-lng-cng-natural-methane-gas-generator-set.html",
+  "title": "LNG CNG PNG Natural Methane Gas Generator Set",
+  "header": [
+   "| Generator spec. | Engine Spec. | | Alternator | Controller | Dimensions |",
+   "| Model | Prime Power | Engine Model | Bore*Storke | DsHT | Faraday | Smargen/Deepsea | LxWxH (Open Type) | Weight",
+   "| KW | KVA | mm | L | Model | mm | kg"
+  ],
+  "rows": [
+   "| HTG-30GF | 30 | 37.5 | WP4D40E300NG | 105*130 | 4.5 | FD3C | HGM6110/DSE7320 | 1820*738*1084 | 760",
+   "| HTG-50GF | 50 | 62.5 | WP4D66E300NG | 105*130 | 4.5 | FD3C | HGM6110/DSE7320 | 1931*738*1086 | 860",
+   "| HTG-80GF | 80 | 100 | WP6D100E300NG | 105*130 | 6.75 | FD3C | HGM6110/DSE7320 | 1931*738*1086 | 860",
+   "| HTG-100GF | 100 | 125 | WP6D132E300NG | 105*130 | 6.75 | FD3C | HGM6110/DSE7320 | 2532*950*1365 | 1085",
+   "| HTG-120GF | 120 | 150 | WP10D158E300NG | 126*130 | 9.7 | FD3D | HGM6110/DSE7320 | 2667*950*1322 | 1632",
+   "| HTG-150GF | 150 | 187.5 | WP10D200E300NG | 126*130 | 9.7 | FD3EM | HGM6110/DSE7320 | 2667*950*1322 | 1715",
+   "| HTG-180GF | 180 | 225 | WP12D238E300NG | 126*155 | 11.6 | FD3G | HGM6110/DSE7320 | 2713*950*1410 | 2010",
+   "| HTG-200GF | 200 | 250 | WP12D264E300NG | 126*155 | 11.6 | FD3H | HGM6110/DSE7320 | 2713*950*1411 | 2070",
+   "| HTG-250GF | 250 | 312.5 | WP13D317E300NG | 127*165 | 12.5 | FD4M | HGM6110/DSE7320 | 3110*1134*1450 | 2275",
+   "| HTG-500GF | 500 | 625 | 12M26D605E300NG | 150*150 | 31.8 | FD5L | HGM6110/DSE7320 | 3747*1486*1909 | 5040",
+   "| HTG-800GF | 800 | 1000 | 12M33D880E310NG | 150*150 | 39.6 | FD6C | HGM6110/DSE7320 | 5500*2000*2100 | 7500",
+   "| HTG-1100GF | 1100 | 1375 | 16M33D1280NG10 | 150x185 | 52.5 | FD7A | HGM6110/DSE7320 | 6090*2300*2900 | 12300",
+   "| HTG-1400GF | 1400 | 1750 | 12M55D1588A0NG | 180x215 | 65.6 | FD7A | HGM6110/DSE7320 | 6090*2300*2900 | 12300"
+  ]
+ },
+ {
+  "n": 101,
+  "url": "https://www.hitepower.com/product-lng-cng-natural-methane-gas-generator-set.html",
+  "title": "LNG CNG PNG Natural Methane Gas Generator Set",
+  "header": [
+   "| Generator spec. | Engine Spec. | | Controller | |",
+   "| Model | Prime Power | Engine Model | Bore*Storke | DsHT | Comap | Dimensions LxWxH (Open Type) | Weight",
+   "| KW | KVA | mm | L | mm | kg"
+  ],
+  "rows": [
+   "| HTG-500GF | 500 | 625 | 12V190ZDT-2 | 190 *210 | 39.2 | IG-NT | 4770×2200×2778 | 11800",
+   "| HTG-1100GF | 1100 | 1375 | H16V190ZLT-2 | 190x215 | 97.53 | IG-NT | 6070×2380×2776 | 22000",
+   "| HTG-1500GF | 1500 | 1875 | 16V190 | 190x215 | 97.53 | IG-NT | 6070×2380×2776 | 22000",
+   "| HTG-2000GF | 2000 | 2500 | L20V190 | 19 0x255 | 144.6 | IG-NT | 7500x2300x2800 | 29000",
+   "| HTG-4000GF | 4000 | 5000 | 16V26/32T | 260x320 | 272 | IG-NT | 9400x2900x4170 | 70000"
+  ]
+ },
+ {
+  "n": 101,
+  "url": "https://www.hitepower.com/product-lng-cng-natural-methane-gas-generator-set.html",
+  "title": "LNG CNG PNG Natural Methane Gas Generator Set",
+  "header": [
+   "| Generator spec. | Engine Spec. | Alternator | Controller | Dimensions",
+   "| Model | Prime power | Standby Power | Engine model | Bore*Storke | DsHT | Faraday | Smargen/Deepsea | LxWxH (Open Type) | Weight",
+   "| kW | kVA | kW | kVA | mm | (L) | Model | mm | kg"
+  ],
+  "rows": [
+   "| HTG-114GF | 114 | 142.5 | 125.4 | 156.8 | GE08TI | 111*139 | 8.07 | FD3DS | HGM6110/DSE7320 | 2500×950×1520 | 1550",
+   "| HTG-157GF | 157 | 196.3 | 172.7 | 215.6 | GE012TI | 123*155 | 11.05 | FD3F | HGM6110/DSE7320 | 2750×1015×1460 | 2170",
+   "| HTG-201GF | 201 | 251.3 | 221.1 | 276.4 | GV158TI | 128*142 | 14.6 | FD3H | HGM6110/DSE7320 | 2850×1390×1820 | 2320",
+   "| HTG-258GF | 258 | 322.5 | 283.8 | 354.8 | GV180TI | 128*142 | 18.27 | FD4M | HGM6110/DSE7320 | 3000×1390×1820 | 2580",
+   "| HTG-301GF | 301 | 376.3 | 331.1 | 413.9 | GV222TI | 128*142 | 21.92 | FD4L | HGM6110/DSE7320 | 3200×1400×1820 | 3400"
+  ]
+ },
+ {
+  "n": 101,
+  "url": "https://www.hitepower.com/product-lng-cng-natural-methane-gas-generator-set.html",
+  "title": "LNG CNG PNG Natural Methane Gas Generator Set",
+  "header": [
+   "| Generator spec. | Engine Spec. | Alternator | Controller | Dimensions",
+   "| Model | Prime Power | Standby Power | Engine Model | Bore*Stroke (mm) | DSHT. (L) | Faraday | Smargen/Deepsea | LxWxH (Open Type) | Weight",
+   "| KW | KVA | KW | KVA | Model | mm | kg"
+  ],
+  "rows": [
+   "| HTG-50GF | 50 | 62.5 | 55 | 681 | E0834E302 | 108*125 | 4.6 | FD2C | HGM6110/DSE7320 | 2800*1050*1550 | 1600",
+   "| HTG-100GF | 100 | 125 | 110 | 137.5 | E0836LE202 | 108*125 | 6.9 | FD3C | HGM6110/DSE7320 | 3700*1150*1750 | 2200",
+   "| HTG-200GF | 200 | 250 | 220 | 275 | E2676LE202 | 128*166 | 12.4 | FD3H | HGM6110/DSE7320 | 4300*1300*2000 | 4400",
+   "| HTG-250GF | 250 | 312 | 275 | 342 | E3262LE302 | 132*157 | 25.8 | FD4M | HGM6110/DSE7320 | 4300*1300*2000 | 4600",
+   "| HTG-400GF | 400 | 500 | 440 | 550 | E2842LE232 | 132*157 | 25.8 | FD5M | HGM6110/DSE7320 | 5200*2000*2100 | 6400",
+   "| HTG-520GF | 500 | 625 | 550 | 681 | E3262LE202 | 132*157 | 25.8 | FD5LP | HGM6110/DSE7320 | 5500*2000*2100 | 7500"
+  ]
+ },
+ {
+  "n": 102,
+  "url": "https://www.hitepower.com/product-kubota-series-diesel-generator.html",
+  "title": "Kubota Series Diesel generator",
+  "header": [
+   "| GENSET MODEL | RATED POWER | STANDBY POWER | ENGINE | STAMFORD ALTERNATOR | LEROY SOMER ALTERNATOR | DIMENSION",
+   "| KW/KVA | KW/KVA | MODEL | MODEL | MODEL | SILENT TYPE | OPEN TYPE"
+  ],
+  "rows": [
+   "| HTD-5GF | 5/6.3 | 6/7.5 | D905 | PI 044D | TAL-A40-C | 1700x850x1050 | 1250x750x1000",
+   "| HTD-6.7GF | 6.7/8.4 | 7.4/9.2 | D1105 | PI 044E | TAL-A40-C | 1700x850x1050 | 1250x750x1000",
+   "| HTD-9GF | 9/11.3 | 10/12.4 | V1505 | PI 044F | TAL-A40-C | 1850x850x1050 | 1400x750x1000",
+   "| HTD-10GF | 10.4/13.0 | 11.4/14.3 | D1703 | PI 044G | TAL-A40-C | 1850x850x1050 | 1400x750x1000",
+   "| HTD-15GF | 15/18 | 16.5/20.6 | V2203 | PI 144D | TAL-A40-F | 2000x890x1050 | 1550x800x1000",
+   "| HTD-17GF | 17/21.3 | 19/23 | V2003-T | PI 144E | TAL-A40-G | 2000x890x1050 | 1550x800x1000",
+   "| HTD-22GF | 22/27.5 | 24/30 | V3300 | PI 144G | TAL-A42-C | 2150x930x1150 | 1600x800x1080",
+   "| HTD-28GF | 27.8/34.8 | 30.5/38 | V3300-T | PI 144H | TAL-A42-E | 2150x930x1150 | 1650x800x1080"
+  ]
+ },
+ {
+  "n": 103,
+  "url": "https://www.hitepower.com/product-perkins-diesel-electric-power-generator-set.html",
+  "title": "Perkins Diesel Electric Power Generator Set",
+  "header": [
+   "| Model | Prime Power (KVA/KW) | Standby Power(KVA/KW) | Engine Model | Dimension(MM) | Weight(KG)"
+  ],
+  "rows": [
+   "| HTD-7GF | 9 | 7 | 10 | 8 | 403D-11G | 1350×500×1090 | 335",
+   "| HTD-10GF | 13 | 10 | 14 | 11 | 403A-15G1 | 1430×500×1150 | 400",
+   "| HTD-12GF | 15 | 12 | 16 | 13 | 403A-15G2 | 1435×500×1150 | 415",
+   "| HTD-16GF | 20 | 16 | 22 | 18 | 404A-22G1 | 1610×560×1195 | 525",
+   "| HTD-22GF | 27 | 22 | 30 | 24 | 404D-22TG | 1680×560×1195 | 550",
+   "| HTD-24GF | 30 | 24 | 32 | 26 | 1103A-33G | 1840×700×1270 | 860",
+   "| HTD-36GF | 45 | 36 | 50 | 40 | 1103A-33TG1 | 1960×700×1350 | 870",
+   "| HTD-48GF | 60 | 48 | 66 | 53 | 1103A-33TG2 | 2050×700×1350 | 980",
+   "| HTD-52GF | 65 | 52 | 72 | 57 | 1104A-44TG1 | 2200×700×1350 | 1050",
+   "| HTD-64GF | 80 | 64 | 88 | 70 | 1104A-44TG2 | 2200×700×1350 | 1080",
+   "| HTD-80GF | 100 | 80 | 110 | 88 | 1104C-44TAG2 | 2280×700×1350 | 1250",
+   "| HTD-108GF | 135 | 108 | 150 | 120 | 1106A-70TG1 | 2565×850×1425 | 1522",
+   "| HTD-120GF | 150 | 120 | 165 | 132 | 1106A-70TAG2 | 2750×850×1350 | 1580",
+   "| HTD-144GF | 180 | 144 | 200 | 160 | 1106A-70TAG3 | 2850×850×1350 | 1590",
+   "| HTD-160GF | 200 | 160 | 220 | 176 | 1106A-70TAG4 | 2850×1045×1825 | 1600",
+   "| HTD-185GF | 231 | 185 | 254 | 203 | 1506A-E88TAG2 | 2980×1055×1695 | 2335",
+   "| HTD-206GF | 257 | 206 | 283 | 226 | 1506A-E88TAG3 | 2980×1055×1695 | 2350",
+   "| HTD-246GF | 307 | 246 | 338 | 270 | 1506A-E88TAG5 | 3080×1090×1700 | 2500",
+   "| HTD-280GF | 350 | 280 | 400 | 320 | 2206C-E13TAG2 | 3460×1150×2030 | 2980",
+   "| HTD-320GF | 400 | 320 | 450 | 360 | 2206C-E13TAG3 | 3460×1150×2030 | 3135",
+   "| HTD-364GF | 455 | 364 | 500 | 400 | 2506C-E15TAG1 | 3780×1270×2020 | 3760",
+   "| HTD-400GF | 500 | 400 | 550 | 440 | 2506C-E 15TAG2 | 3780×1270×2020 | 3880",
+   "| HTD-473GF | 591 | 473 | 650 | 520 | 2806C-E 18TAG 1A | 3780×1536×2180 | 4555",
+   "| HTD-520GF | 650 | 520 | 700 | 560 | 2806A-E18TAG2 | 3780×1536×2180 | 4600",
+   "| HTD-597GF | 746 | 597 | 820 | 656 | 4006-23TAG2A | 4250×1690×2150 | 6460",
+   "| HTD-640GF | 800 | 640 | 880 | 704 | 4006-23TAG3A | 4250×1690×2150 | 6500",
+   "| HTD-728GF | 910 | 728 | 1001 | 800 | 4008TAG1A | 4735×2261×2256 | 7400",
+   "| HTD-818GF | 1022 | 818 | 1125 | 900 | 4008TAG2 | 4735×2261×2256 | 7450",
+   "| HTD-900GF | 1125 | 900 | 1250 | 1000 | 4008-30TAG3 | 4735×2261×2256 | 7450",
+   "| HTD-1000GF | 1250 | 1000 | 1375 | 1100 | 4012-46TWG2A | 4800×2100×2297 | 9030",
+   "| HTD-1000GF | 1250 | 1000 | 1375 | 1100 | 4012-46TWG2 | 4800×2100×2297 | 9050",
+   "| HTD-1100GF | 1375 | 1100 | 1500 | 1200 | 4012-46TWG3A | 4800×2100×2297 | 9100",
+   "| HTD-1200GF | 1500 | 1200 | 1650 | 1320 | 4012-46TAG2A | 4900×2100×2297 | 9730",
+   "| HTD-1350GF | 1688 | 1350 | 1850 | 1480 | 4012-46TAG3A | 4900×2100×2297 | 9730",
+   "| HTD-1480GF | 1850 | 1480 | 2000 | 1600 | 4016TAG1A | 5035××2597×2150 | 10300",
+   "| HTD-1600GF | 2000 | 1600 | 2200 | 1760 | 4016TAG2A | 5035××2597×2150 | 10300",
+   "| HTD-1600GF | 2000 | 1600 | 2200 | 1760 | 4016-61TRG2 | 5250××2600×2150 | 10270",
+   "| HTD-1800GF | 2250 | 1800 | 2500 | 2000 | 4016-61TRG3 | 5250××2600×2150 | 1100"
+  ]
+ },
+ {
+  "n": 104,
+  "url": "https://www.hitepower.com/product-weichai-diesel-electric-power-generator-set.html",
+  "title": "​WEICHAI Diesel Electric Power Generator set",
+  "header": [
+   "| Model | 400V / 50Hz / 1500RPM | WEICHAI Diesel Engine 1500rpm | Fuel Consumption @ 100% Load | Alternator",
+   "| | Standby output | Prime Output | Model | No. of Cylinder | Governor | Bore×Stroke | Displacement | | Brushless Alternator",
+   "| | KVA | KW | KVA | KW | | | | (MM) | (L) | (L/H) |"
+  ],
+  "rows": [
+   "| HTD-20GF | 27.5 | 22 | 25 | 20 | WP2.3D25E200 | 4L | Mechanical | 90×100 | 2.5 | 4 | Faraday",
+   "| HTD-25GF | 34 | 27.5 | 31 | 2 5 | WP2.3D33E200 | 4L | Mechanical | 102×118 | 2.5 | 5 | Faraday",
+   "| HTD-30GF | 41 | 33 | 38 | 30 | WP2.3D40E200 | 4L | Mechanical | 105×125 | 2.5 | 7.5 | Faraday",
+   "| HTD-36GF | 50 | 40 | 45 | 36 | WP2.3D48E200 | 4L | Mechanical | 105×125 | 2.5 | 8.5 | Faraday",
+   "| HTD-40GF | 55 | 44 | 50 | 40 | WP4.1D66E200 | 4L | Mechanical | 105×130 | 4.5 | 10 | Faraday",
+   "| HTD-50GF | 69 | 55 | 63 | 50 | WP4.1D66E200 | 4L | Mechanical | 105×130 | 4.5 | 12.5 | Faraday",
+   "| HTD-60GF | 83 | 66 | 75 | 60 | WP4.1D80E200 | 4L | Mechanical | 105×130 | 4.5 | 14.5 | Faraday",
+   "| HTD-72GF | 100 | 80 | 90 | 72 | WP4.1D100E200 | 4L | Mechanical | 105×130 | 4.5 | 16 | Faraday",
+   "| HTD-80GF | 110 | 88 | 100 | 80 | WP4.1D100E200 | 4L | Mechanical | 105×130 | 4.5 | 20 | Faraday",
+   "| HTD-91GF | 125 | 100 | 114 | 91 | WP6D132E200 | 6L | Mechanical | 105×130 | 6.75 | 22.5 | Faraday",
+   "| HTD-100GF | 138 | 110 | 125 | 100 | WP6D132E200 | 6L | Mechanical | 105×130 | 6.75 | 25 | Faraday",
+   "| HTD-120GF | 165 | 132 | 150 | 120 | WP6D152E200 | 6L | Mechanical | 105×130 | 6.75 | 30 | Faraday",
+   "| HTD-150GF | 206 | 165 | 188 | 150 | WP10D200E200 | 6L | Mechanical | 126×130 | 9.726 | 43.6 | Faraday",
+   "| HTD-180GF | 250 | 200 | 225 | 180 | WP10D238E200 | 6L | Mechanical | 126×130 | 9.726 | 52.7 | Faraday",
+   "| HTD-200GF | 275 | 220 | 250 | 200 | WP10D264E200 | 6L | Mechanical | 126×130 | 9.726 | 59.3 | Faraday",
+   "| HTD-250GF | 344 | 275 | 313 | 250 | WP12D317E200 | 6L | Mechanical | 126×155 | 11.596 | 68.7 | Faraday",
+   "| HTD-304GF | 420 | 336 | 380 | 304 | WP13D385E200 | 6L | Mechanical | 127×165 | 12.54 | 85 | Faraday",
+   "| HTD-320GF | 440 | 352 | 400 | 320 | WP13D385E200 | 6L | Mechanical | 127×165 | 12.54 | 89 | Faraday",
+   "| HTD-360GF | 500 | 400 | 450 | 360 | 6M26D447E200 | 6L | Electric | 150×150 | 15.9 | 93 | Faraday",
+   "| HTD-400GF | 550 | 440 | 500 | 400 | 6M26D484E200 | 6L | Electric | 150×150 | 15.9 | 96.8 | Faraday",
+   "| HTD-480GF | 660 | 528 | 600 | 480 | 6M33D572E200 | 6L | Electric | 150×185 | 19.6 | 104 | Faraday",
+   "| HTD-500GF | 688 | 550 | 625 | 500 | 6M33D605E200 | 6L | Electric | 150×185 | 19.6 | 121 | Faraday",
+   "| HTD-600GF | 825 | 660 | 750 | 600 | 12M26D792E200 | 12V | Electric | 150×150 | 31.8 | 139 | Faraday",
+   "| HTD-640GF | 880 | 704 | 800 | 640 | 12M26D792E200 | 12V | Electric | 150×150 | 31.8 | 150 | Faraday",
+   "| HTD-728GF | 1000 | 800 | 910 | 728 | 12M26D902E200 | 12V | Electric | 150×150 | 31.8 | 164 | Faraday",
+   "| HTD-800GF | 1100 | 880 | 1000 | 800 | 12M26D968E200 | 12V | Electric | 150×150 | 31.8 | 176 | Faraday",
+   "| HTD-920GF | 1250 | 1000 | 1150 | 920 | 12M33D1108E200 | 12V | Electric | 150×185 | 39.2 | 202 | Faraday",
+   "| HTD-1000GF | 1400 | 1120 | 1250 | 1000 | 12M33D1210E200 | 12V | Electric | 150×185 | 39.2 | 220 | Faraday"
+  ]
+ },
+ {
+  "n": 105,
+  "url": "https://www.hitepower.com/product-doosan-electric-power-diesel-generator.html",
+  "title": "DOOSAN Electric Power Diesel generator",
+  "header": [
+   "| Engine Model | Genset Prime | Genset Standby | Engine Output | Governor | LSA alternator",
+   "| Kwe | KVA | Kwe | KVA | kwm | 1500rpm | MODEL"
+  ],
+  "rows": [
+   "| SP344CB | 50 | 63 | 55 | 69 | 56 | ECM | 50.4 | TAL-A42-H",
+   "| SP344CC | 64 | 80 | 70 | 88 | 73 | ECM | 68 | TAL-A44-C",
+   "| DP086TA | 120 | 150 | 132 | 165 | 137 | electric | 120 | TAL-A44-J",
+   "| P086TI-1 | 136 | 170 | 150 | 187 | 149 | electric | 136 | TAL-A44-K",
+   "| P086TI | 160 | 200 | 176 | 220 | 177 | electric | 160 | TAL-A44-M",
+   "| DP086LA | 184 | 230 | 202 | 253 | 201 | electric | 184 | TAL-A46-C",
+   "| P126TI | 220 | 275 | 242 | 303 | 241 | electric | 220 | TAL-A46-E",
+   "| P126TI-II | 240 | 300 | 264 | 330 | 265 | electric | 240 | TAL-A46-F",
+   "| DP126LB | 300 | 375 | 330 | 413 | 327 | electric | 292 | TAL-A46-H",
+   "| P158LE | 328 | 410 | 361 | 451 | 363 | electric | 328 | TAL-A47-A",
+   "| DP158LC | 365 | 456 | 402 | 502 | 408 | electric | 365 | TAL-A47-B",
+   "| DP158LD | 400 | 500 | 440 | 550 | 464 | electric | 400 | TAL-A47-C",
+   "| DP180LA | 460 | 575 | 506 | 633 | 502 | electric | 480 | TAL-A47-E",
+   "| DP180LB | 510 | 638 | 561 | 701 | 556 | electric | 528 | TAL-A47-F",
+   "| DP222LB | 550 | 688 | 605 | 756 | 604 | ECM | 600 | TAL-A49-B",
+   "| DP222LC | 600 | 750 | 660 | 825 | 657 | ECM | 600 | TAL-A49-B",
+   "| DP222CC | 728 | 910 | 801 | 1001 | 790 | ECM | 728 | TAL-A49-D"
+  ]
+ },
+ {
+  "n": 106,
+  "url": "https://www.hitepower.com/product-weifang-ricardo-diesel-engines-generator-set.html",
+  "title": "Weifang Ricardo Diesel Engines Generator Set",
+  "header": [
+   "| Genset | Weifang Ricardo Diesel Engine | Copy Stamford Alternator",
+   "| Genset Model | Prime Power | Engine Model | Rated Power (kW) | No. of Cylinder | Bore*Storke (mm*mm) | Model | Rated Power (kW/kVA) | Current (A) | Excitation Type",
+   "| kW | kVA"
+  ],
+  "rows": [
+   "| HTR-20GF | 20 | 25 | 490D | 22 | 4.L | 90*115 | HHI-20-H-4 | 20/25 | 36 | Brushless",
+   "| HTR-30GF | 30 | 38 | K4102D | 33 | 4.L | 102*115 | KHI-30-H-4 | 30/38 | 54 | Brushless",
+   "| HTR-40GF | 40 | 50 | K4100ZD | 56 | 4.L | 105*115 | KHI-40-H-4 | 40/50 | 72 | Brushless",
+   "| HTR-50GF | 50 | 62.5 | R4105ZD | 56 | 4.L | 105*125 | KHI-50-H-4 | 50/62.5 | 90 | Brushless",
+   "| HTR-64GF | 64 | 80 | R4105IZLD | 56 | 4.L | 105*125 | KHI-64-H-4 | 64/80 | 115 | Brushless",
+   "| HTR-80GF | 80 | 100 | R6105ZD | 90 | 6.L | 105*125 | KHI-80-H-4 | 80/100 | 144 | Brushless",
+   "| HTR-100GF | 100 | 125 | R6105AZLD | 120 | 6.L | 105*130 | KHI-100-H-4 | 100/125 | 180 | Brushless",
+   "| HTR-120GF | 120 | 150 | R6105IZLD | 132 | 6.L | 105*130 | KHI-120-H-4 | 120/150 | 216 | Brushless",
+   "| HTR-160GF | 160 | 200 | F6113AZLD | 175 | 6.L | 113*125 | KHI-160-H-4 | 160/200 | 288 | Brushless",
+   "| HTR-200GF | 200 | 250 | F6126ZLD4 | 223 | 6.L | 126*130 | KHI-200-H-4 | 200/250 | 360 | Brushless",
+   "| HTR-240GF | 250 | 312.5 | F6126AZLD6 | 260 | 6.L | 126*155 | KHI-240-H-4 | 250/312.5 | 433 | Brushless",
+   "| HTR-300GF | 300 | 375 | F6126ZLD8 | 345 | 6.L | 126*155 | KHI-300-H-4 | 300/375 | 541 | Brushless"
+  ]
+ },
+ {
+  "n": 107,
+  "url": "https://www.hitepower.com/product-yuchai-diesel-generator.html",
+  "title": "Yuchai Engine Diesel Generator Set for sell",
+  "header": [
+   "| Model | Prime Power(KVA/KW) | Standby Power(KVA/KW) | Engine Model | Dimension(MM) | Weight(KG)"
+  ],
+  "rows": [
+   "| HTD-24GF | 30 | 24 | 33 | 26 | YC4FA40Z-D20 | 1400×550×930 | 530",
+   "| HTD-32GF | 40 | 32 | 44 | 35 | YC4FA55Z-D20 | 1450×550×930 | 550",
+   "| HTD-40GF | 50 | 40 | 55 | 44 | YC4D60-D21 | 1800×750×1140 | 760",
+   "| HTD-45GF | 56 | 45 | 63 | 50 | YC4D85Z-D20 | 1890×750×1140 | 790",
+   "| HTD-50GF | 63 | 50 | 70 | 55 | YC4D85Z-D20 | 1890×750×1140 | 790",
+   "| HTD-58GF | 73 | 58 | 80 | 64 | YC4D90Z-D20 | 1890×750×1140 | 820",
+   "| HTD-70GF | 88 | 70 | 100 | 80 | YC4A100Z-D20 | 1890×750×1140 | 900",
+   "| HTD-80GF | 100 | 80 | 113 | 90 | YC6B135Z-D20 | 2020×780×1250 | 1000",
+   "| HTD-90GF | 113 | 90 | 125 | 100 | YC6B155L-D21 | 2020×780×1250 | 1030",
+   "| HTD-110GF | 138 | 110 | 150 | 120 | YC6B180L-D20 | 2440×960×1380 | 1360",
+   "| HTD-120GF | 150 | 120 | 165 | 132 | YC6A200L-D20 | 2440×960×1380 | 1420",
+   "| HTD-140GF | 175 | 140 | 188 | 150 | YC6A230L-D20 | 2500×960×1380 | 1460",
+   "| HTD-150GF | 188 | 150 | 200 | 160 | YC6G245L-D20 | 2530×960×1380 | 1500",
+   "| HTD-200GF | 250 | 200 | 275 | 220 | YC6MK350L-D20 | 2900×1130×1580 | 1960",
+   "| HTD-250GF | 313 | 250 | 350 | 280 | YC6MK450L-D20 | 3000×1130×1580 | 2260",
+   "| HTD-280GF | 350 | 280 | 375 | 300 | YC6MJ480L-D20 | 3000×1130×1580 | 2260",
+   "| HTD-300GF | 375 | 300 | 413 | 330 | YC6MJ480L-D20 | 3200×1200×1800 | 3100",
+   "| HTD-350GF | 438 | 350 | 480 | 385 | YC6T600L-D22 | 3600×1200×1800 | 3400",
+   "| HTD-400GF | 500 | 400 | 550 | 440 | YC6T660L-D20 | 3600×1200×1800 | 3400",
+   "| HTD-450GF | 562 | 450 | 618 | 500 | YC6T660L-D20 | 3600×1200×1800 | 3500",
+   "| HTD-500GF | 625 | 500 | 687 | 550 | YC6TD840L-D20 | 3600×1200×1800 | 4000",
+   "| HTD-600GF | 750 | 600 | 825 | 660 | YC6C1020L-D20 | 4000x1500x2100 | 7000",
+   "| HTD-640GF | 800 | 640 | 880 | 700 | YC6C1070L-D20 | 4000x1500x2100 | 7000",
+   "| HTD-730GF | 900 | 730 | 990 | 792 | YC6C1220L-D20 | 4000x1500x2100 | 7500",
+   "| HTD-800GF | 1000 | 800 | 1100 | 880 | YC6C1320L-D20 | 4000x1500x2100 | 7500",
+   "| HTD-1000GF | 1250 | 1000 | 1310 | 1100 | YC12VC1680L-D20 | 6500x2300x2600 | 13300",
+   "| HTD-1200GF | 1500 | 1200 | 1650 | 1320 | YC12VC2070L-D20 | 6500x2300x2600 | 13300",
+   "| HTD-1500GF | 1875 | 1500 | 2062 | 1650 | YC12VC2510L-D20 | 6500x2300x2600 | 13300"
+  ]
+ },
+ {
+  "n": 108,
+  "url": "https://www.hitepower.com/product-biogas-electricity-generation-generator-set.html",
+  "title": "Biogas Electricity Generation Generator Set",
+  "header": [
+   "| Generator spec. | Engine Spec. | Bore*Storke | Dspl",
+   "| Model | Rated power | Frenquency/voltage | Engine model | Power/Speed",
+   "| kW | kVA | Hz/ V | kW/RPM | (mm) | (L)"
+  ],
+  "rows": [
+   "| HTG-15GF | 15 | 20 | 50/400 | HT4B3.9-NG | 26/1500 | 102*120 | 3.9",
+   "| HTG-20GF | 20 | 25 | 50/400 | HT4B3.9-NG | 26/1500 | 102*120 | 3.9",
+   "| HTG-25GF | 25 | 30 | 50/400 | HT4BT3.9-NG | 30/1500 | 102*120 | 3.9",
+   "| HTG-30GF | 30 | 37.5 | 50/400 | HT4BT3.9-NG | 34/1500 | 102*120 | 3.9",
+   "| HTG-35GF | 35 | 43.75 | 50/400 | HT4B3.9-NG | 40/1500 | 102*120 | 3.9",
+   "| HTG-40GF | 40 | 50 | 50/400 | HT4BTA3.9-NG | 45/1500 | 102*120 | 3.9",
+   "| HTG-50GF | 50 | 62.5 | 50/400 | HT6B5.9-NG | 60/1500 | 102*120 | 5.9",
+   "| HTG-60GF | 60 | 72.5 | 50/400 | HT6BT5.9-NG | 70/1500 | 102*120 | 5.9",
+   "| HTG-80GF | 80 | 100 | 50/400 | HT6BTAA5.9-NG | 90/1500 | 102*120 | 5.9",
+   "| HTG-100GF | 100 | 250 | 50/400 | HT6CT8.3-G1-NG | 110/1500 | 114*135 | 8.3",
+   "| HTG-120GF | 120 | 150 | 50/400 | HT6CTA8.3-NG | 132/1500 | 114*135 | 8.3",
+   "| HTG-150GF | 150 | 200 | 50/400 | HT6LTAA8.9-NG | 180/1500 | 114*135 | 8.9",
+   "| HTG-200GF | 200 | 250 | 50/400 | HT-NTA855-NG | 220/1500 | 140*152 | 14",
+   "| HTG-250GF | 250 | 300 | 50/400 | HTKTA19-NG | 280/1500 | 159*159 | 19",
+   "| HTG-300GF | 300 | 375 | 50/400 | HTKTA19-NG | 320/1500 | 159*159 | 19"
+  ]
+ },
+ {
+  "n": 108,
+  "url": "https://www.hitepower.com/product-biogas-electricity-generation-generator-set.html",
+  "title": "Biogas Electricity Generation Generator Set",
+  "header": [
+   "| Generator spec. | Engine Spec. | Bore*Storke | Dspl",
+   "| Model | Rated power | Frenquency/voltage | Engine model | Power/Speed",
+   "| kW | kVA | Hz/ V | kW/RPM | (mm) | (L)"
+  ],
+  "rows": [
+   "| HTG-15GF | 15 | 20 | 50/400 | HT485NG | 22/1500 | 85*90 | 1.8",
+   "| HTG-20GF | 20 | 25 | 50/400 | HT4102D | 22/1500 | 102*120 | 4.1",
+   "| HTG-25GF | 25 | 30 | 50/400 | HT4102D | 32/1500 | 102*120 | 4.1",
+   "| HTG-30GF | 30 | 37.5 | 50/400 | HT4105D | 32/1500 | 105*120 | 4.5",
+   "| HTG-35GF | 35 | 43.75 | 50/400 | HT4105ZD | 38/1500 | 105*120 | 4.5",
+   "| HTG-40GF | 40 | 50 | 50/400 | HT6105D | 45/1500 | 105*130 | 6.7",
+   "| HTG-50GF | 50 | 62.5 | 50/400 | HT6105D | 58/1500 | 105*130 | 6.7",
+   "| HTG-60GF | 60 | 72.5 | 50/400 | HT6105ZD | 68/1500 | 105*130 | 6.7",
+   "| HTG-80GF | 80 | 100 | 50/400 | HT10D-NG | 88/1500 | 126*130 | 10",
+   "| HTG-100GF | 100 | 250 | 50/400 | HT10ZD-NG | 110/1500 | 126*130 | 10",
+   "| HTG-120GF | 120 | 150 | 50/400 | HT10ZID-NG | 132/1500 | 126*130 | 10",
+   "| HTG-150GF | 150 | 200 | 50/400 | HT12ZD-NG | 160/1500 | 126*155 | 12",
+   "| HTG-200GF | 200 | 250 | 50/400 | HT13ZD-NG | 210/1500 | 127*165 | 13"
+  ]
+ },
+ {
+  "n": 109,
+  "url": "https://www.hitepower.com/product-weichai-engine-marine-diesel-generator.html",
+  "title": "Weichai Engine Marine Diesel Generator",
+  "header": [
+   "| Generator spec. | Engine Spec. | Dimensions | Weight",
+   "| Model | Rated power | Frenquency /voltage | Engine model | Power/Speed",
+   "| KW | KVA | Hz/ V | KW/RPM | L×W×H(mm) | (Kgs)"
+  ],
+  "rows": [
+   "| HTD-16FC | 16 | 20 | 50/400 | WP2.3CD25E200 | 22/1500 | 1240*700*1115 | 467",
+   "| HTD- 2 0FC | 20 | 25 | 50/400 | WP2.3CD25E200 | 22/1500 | 1314*700*1165 | 480",
+   "| HTD- 25 FC | 25 | 30 | 50/400 | WP2.3CD33E200 | 33/1500 | 1500*1080*1180 | 1130",
+   "| HTD- 30 FC | 30 | 37.5 | 50/400 | WP2.3CD40E200 | 38/1500 | 1510*1080*1180 | 1150",
+   "| HTD- 5 0FC | 50 | 62.5 | 50/400 | WP4.1CD66E200 | 60/1500 | 1695*1250*1180 | 1250",
+   "| HTD- 64 FC | 64 | 80 | 50/400 | WP4.1CD83E200 | 75 /1500 | 1695*1250*1210 | 1350",
+   "| HTD- 75 FC | 75 | 93.8 | 50/400 | WP4CD100E200 | 90/1500 | 1695*1250*1210 | 1350",
+   "| HTD-10 0 FC | 100 | 125 | 50/400 | WP6CD132E200 | 120/1500 | 2125*1250*1170 | 1640",
+   "| HTD-1 0 0FC | 120 | 150 | 50/400 | WP6CD152E200 | 138/1500 | 2180*1250*1170 | 1650",
+   "| HTD-1 0 0FC | 150 | 187.5 | 50/400 | WP10CD200E200 | 182/1500 | 2520*1250*1530 | 1950",
+   "| HTD-1 8 0FC | 180 | 225 | 50/400 | WP10CD238E200 | 216/1500 | 2520*1250*1550 | 1980",
+   "| HTD- 20 0FC | 200 | 250 | 50/400 | WP10CD264E200 | 240/1500 | 2620*1250*1620 | 2100",
+   "| HTD- 25 0FC | 250 | 312.5 | 50/400 | WP12CD317E200 | 288/1500 | 2650*1250*1660 | 2180",
+   "| HTD- 30 0FC | 300 | 375 | 50/400 | WP13CD385E200 | 350/1500 | 2650*1250*1660 | 2300",
+   "| HTD- 32 0FC | 320 | 400 | 50/400 | WP13CD385E200 | 350/1500 | 2650*1250*1660 | 2300"
+  ]
+ },
+ {
+  "n": 110,
+  "url": "https://www.hitepower.com/product-cummins-engine-marine-diesel-generator-1.html",
+  "title": "CUMMINS Engine Marine Diesel Generator",
+  "header": [
+   "| Generator spec. | Engine Spec. | Dimensions | Weight",
+   "| Model | Rated power | Frenquency/voltage | Engine model | Power/Speed | |",
+   "| | kW | kVA | Hz/ V | | kW/RPM | L×W×H(mm) | (kg)"
+  ],
+  "rows": [
+   "| HTD-40FC | 40 | 50 | 50/400 | 4BTA3.9-GM47 | 47/1500 | 1670*850*1270 | 800",
+   "| HTD-50FC | 50 | 62.5 | 50/400 | 6BT5.9-GM83 | 83/1500 | 1900*900*1300 | 1000",
+   "| HTD-64FC | 64 | 80 | 50/400 | 6BT5.9-GM83 | 83/1500 | 1900*900*1300 | 1100",
+   "| HTD-75FC | 75 | 93.8 | 50/400 | 6BTA5.9-GM100 | 100/1500 | 1900*900*1300 | 1250",
+   "| HTD-90FC | 90 | 112.5 | 50/400 | 6BTA5.9-GM100 | 100/1500 | 2020*900*1300 | 1300",
+   "| HTD-100FC | 100 | 125 | 50/400 | 6CT8.3-GM115 | 115/1500 | 2080*900*1360 | 1650",
+   "| HTD-120FC | 120 | 150 | 50/400 | 6CT8.3-GM155 | 155/1500 | 2220*1000*1790 | 1700",
+   "| HTD-150FC | 150 | 187.5 | 50/400 | 6CTA8.3-GM155 | 155/1500 | 2220*1000*1790 | 1720",
+   "| HTD-160FC | 160 | 200 | 50/400 | 6LTAA8.9-GM200 | 200/1500 | 2250*1000*1790 | 1750",
+   "| HTD-200FC | 200 | 250 | 50/400 | N855-DM | 240/1500 | 2760*1000*1790 | 2700",
+   "| HTD-250FC | 250 | 312.5 | 50/400 | N855-DM | 284/1500 | 2760*1000*1790 | 2800",
+   "| HTD-280FC | 280 | 350 | 50/400 | N855-DM | 317/1500 | 2998*1000*1790 | 2950",
+   "| HTD-300FC | 300 | 375 | 50/400 | K19-DM | 358/1500 | 2998*1000*1790 | 3360",
+   "| HTD-350FC | 350 | 437.5 | 50/400 | K19-DM | 410/1500 | 3170*1000*1920 | 3480",
+   "| HTD-400FC | 400 | 500 | 50/400 | K19-DM | 448/1500 | 3170*1000*1920 | 3650",
+   "| HTD-680FC | 680 | 850 | 50/400 | K38-DM | 746/1500 | 4050*1500*2480 | 7200",
+   "| HTD-800FC | 800 | 1000 | 50/400 | K38-DM | 880/1500 | 4100*1500*2480 | 7350",
+   "| HTD-1000FC | 1000 | 1250 | 50/400 | K50-DM | 1097/1500 | 4500*1500*2480 | 9500"
+  ]
+ },
+ {
+  "n": 111,
+  "url": "https://www.hitepower.com/product-cummins-diesel-electric-power-generator-set.html",
+  "title": "Cummins Diesel Electric Power Generator Set",
+  "header": [
+   "| Model | Prime Power (KVA/KW) | Standby Power(KVA/KW) | Engine Model | Dimension(MM) | Weight(KG)"
+  ],
+  "rows": [
+   "| HTD-20GF | 25 | 20 | 28 | 22 | 4B3.9-G1 | 1600×735×1420 | 765",
+   "| HTD-25GF | 30 | 25 | 33 | 27.5 | 4BT3.9-G1 | 1680×735×1420 | 770",
+   "| HTD-32GF | 40 | 32 | 44 | 35 | 4BT3.9-G2 | 1680×735×1420 | 770",
+   "| HTD-40GF | 50 | 40 | 55 | 44 | 4BTA3.9-G2 | 1880×805×1450 | 824",
+   "| HTD-52GF | 65 | 52 | 72 | 57 | 4BTA3.9-G2 | 1880×805×1450 | 824",
+   "| HTD-64GF | 80 | 64 | 88 | 70 | 4BTA3.9-G11 | 2180×805×1450 | 980",
+   "| HTD-80GF | 100 | 80 | 110 | 88 | 4BTA3.9-G13 | 2180×805×1450 | 1020",
+   "| HTD-80GF | 100 | 80 | 110 | 88 | 6BT5.9-G1 | 2475×800×1470 | 1150",
+   "| HTD-87GF | 110 | 87 | 121 | 96 | 6BT5.9-G2 | 2475×800×1470 | 1185",
+   "| HTD-100GF | 125 | 100 | 132 | 110 | 6BTA5.9-G2 | 2620×800×1495 | 1280",
+   "| HTD-109GF | 136 | 109 | 149 | 119 | 6BTAA5.9-G2 | 2620×800×1495 | 1280",
+   "| HTD-127GF | 160 | 127 | 175 | 140 | 6BTAA5.9-G12 | 2620×800×1495 | 1300",
+   "| HTD-148GF | 185 | 148 | 203 | 163 | 6CTA8.3-G2 | 2680×855×1560 | 1550",
+   "| HTD-166GF | 207 | 166 | 228 | 182 | 6CTAA8.3-G2 | 2790×1045×1640 | 1700",
+   "| HTD-200GF | 250 | 200 | 275 | 220 | MTA11-G2 | 2700×1050×1915 | 2750",
+   "| HTD-200GF | 250 | 200 | 275 | 220 | NTA855-G1 | 2900×1050×1780 | 3010",
+   "| HTD-200GF | 250 | 200 | 275 | 220 | 6LTAA8.9-G2 | 2890×1080×1780 | 1900",
+   "| HTD-220GF | 275 | 220 | 300 | 240 | NTA855-G1A | 2900×1050×1780 | 3010",
+   "| HTD-208GF | 260 | 208 | 286 | 229 | 6LTAA8.9-G3 | 2890×1080×1780 | 2500",
+   "| HTD-227GF | 284 | 227 | 312 | 250 | 6LTAA9.5-G3 | 3300×1150×1780 | 2500",
+   "| HTD-250GF | 313 | 250 | 344 | 275 | MTAA11-G3 | 2800×1050×1915 | 2750",
+   "| HTD-275GF | 343 | 275 | 378 | 302 | NTA855-G2A | 3000×1050×1780 | 2950",
+   "| HTD-280GF | 350 | 280 | 385 | 308 | NTA855-G4 | 3000×1050×1780 | 3000",
+   "| HTD-260GF | 325 | 260 | 358 | 286 | 6LTAA9.5-G1 | 3300×1150×1780 | 2750",
+   "| HTD-300GF | 375 | 300 | 413 | 330 | NTAA855-G7 | 3000×1050×1780 | 2800",
+   "| HTD-300GF | 375 | 300 | 413 | 330 | KTA19-G2 | 3580×1277×2065 | 3950",
+   "| HTD-310GF | 385 | 310 | 424 | 340 | 6ZTAA13-G3 | 3380×1360×2010 | 3220",
+   "| HTD-360GF | 450 | 360 | 495 | 396 | KTA19-G3 | 3700×1275×2100 | 2900",
+   "| HTD-360GF | 450 | 360 | 495 | 396 | 6ZTAA13-G4 | 3390×1360×2010 | 3220",
+   "| HTD-20GF | 440 | 352 | 484 | 387 | 6ZTAA13-G2 | 3390×1360×2010 | 3220",
+   "| HTD-400GF | 500 | 400 | 550 | 440 | KTA19-G3A | 3700×1275×2100 | 4250",
+   "| HTD-408GF | 510 | 408 | 560 | 448 | QSZ13-G3 | 3390×1360×2010 | 3220",
+   "| HTD-420GF | 525 | 420 | 575 | 462 | KTAA19-G5 | 3860×1735×2310 | 4550",
+   "| HTD-460GF | 575 | 460 | 633 | 506 | KTAA19-G6 | 4055×1550×2235 | 4550",
+   "| HTD-500GF | 625 | 500 | 687 | 550 | KT38-G | 4055×1550×2210 | 6000",
+   "| HTD-570GF | 713 | 570 | 784 | 627 | KTA38-G1 | 4200×1650×2210 | 6150",
+   "| HTD-580GF | 725 | 580 | 798 | 638 | KT38-GA | 4200×1650×2210 | 6400",
+   "| HTD-600GF | 750 | 600 | 825 | 660 | KTA38-G2 | 4350×1750×2210 | 6600",
+   "| HTD-640GF | 800 | 640 | 880 | 704 | KTA38-G2B | 4350×1750×2210 | 6700",
+   "| HTD-728GF | 910 | 728 | 1000 | 800 | KTA38-G2A | 4350×1750×2210 | 6850",
+   "| HTD-800GF | 1000 | 800 | 1100 | 880 | KTA38-G5 | 4350×2090×2210 | 7150",
+   "| HTD-1000GF | N/A | N/A | 1250 | 1000 | KTA38-G9 | 4350×2090×2210 | 7250",
+   "| HTD-1000GF | 1250 | 1000 | 1375 | 1100 | KTA50-G3 | 4960×2070×2330 | 9140",
+   "| HTD-1100GF | 1375 | 1100 | 1513 | 1210 | KTA50-G8 | 5050×2260×2455 | 9400",
+   "| HTD-1475GF | 1475 | 1180 | 1622 | 1298 | KTA50-GS8 | 5250×2170×2540 | 9600"
+  ]
+ },
+ {
+  "n": 112,
+  "url": "https://www.hitepower.com/product-propane-gas-lpg-power-generator-set.html",
+  "title": "Propane Gas LPG Power Generator Set",
+  "header": [
+   "| Generator spec. | Engine Spec. | Bore*Storke | Dspl",
+   "| Model | Rated power | Frenquency/voltage | Engine model | Power/Speed",
+   "| kW | kVA | Hz/ V | kW/RPM | (mm) | (L)"
+  ],
+  "rows": [
+   "| HTG-15GF | 15 | 20 | 50/400 | HT4B3.9-NG | 26/1500 | 102*120 | 3.9",
+   "| HTG-20GF | 20 | 25 | 50/400 | HT4B3.9-NG | 26/1500 | 102*120 | 3.9",
+   "| HTG-25GF | 25 | 30 | 50/400 | HT4BT3.9-NG | 30/1500 | 102*120 | 3.9",
+   "| HTG-30GF | 30 | 37.5 | 50/400 | HT4BT3.9-NG | 34/1500 | 102*120 | 3.9",
+   "| HTG-35GF | 35 | 43.75 | 50/400 | HT4B3.9-NG | 40/1500 | 102*120 | 3.9",
+   "| HTG-40GF | 40 | 50 | 50/400 | HT4BTA3.9-NG | 45/1500 | 102*120 | 3.9",
+   "| HTG-50GF | 50 | 62.5 | 50/400 | HT6B5.9-NG | 60/1500 | 102*120 | 5.9",
+   "| HTG-60GF | 60 | 72.5 | 50/400 | HT6BT5.9-NG | 70/1500 | 102*120 | 5.9",
+   "| HTG-80GF | 80 | 100 | 50/400 | HT6BTAA5.9-NG | 90/1500 | 102*120 | 5.9",
+   "| HTG-100GF | 100 | 250 | 50/400 | HT6CT8.3-G1-NG | 110/1500 | 114*135 | 8.3",
+   "| HTG-120GF | 120 | 150 | 50/400 | HT6CTA8.3-NG | 132/1500 | 114*135 | 8.3",
+   "| HTG-150GF | 150 | 200 | 50/400 | HT6LTAA8.9-NG | 180/1500 | 114*135 | 8.9",
+   "| HTG-200GF | 200 | 250 | 50/400 | HTNTA855-NG | 220/1500 | 140*152 | 14",
+   "| HTG-250GF | 250 | 300 | 50/400 | HTKTA19-NG | 280/1500 | 159*159 | 19",
+   "| HTG-300GF | 300 | 375 | 50/400 | HTKTA19-NG | 320/1500 | 159*159 | 19"
+  ]
+ },
+ {
+  "n": 112,
+  "url": "https://www.hitepower.com/product-propane-gas-lpg-power-generator-set.html",
+  "title": "Propane Gas LPG Power Generator Set",
+  "header": [
+   "| Generator spec. | Engine Spec. | Bore*Storke | Dspl",
+   "| Model | Rated power | Frenquency/voltage | Engine model | Power/Speed",
+   "| kW | kVA | Hz/ V | kW/RPM | (mm) | (L)"
+  ],
+  "rows": [
+   "| HTG-15GF | 15 | 20 | 50/400 | HT485NG | 22/1500 | 85*90 | 1.8",
+   "| HTG-20GF | 20 | 25 | 50/400 | HT4102D | 22/1500 | 102*120 | 4.1",
+   "| HTG-25GF | 25 | 30 | 50/400 | HT4102D | 32/1500 | 102*120 | 4.1",
+   "| HTG-30GF | 30 | 37.5 | 50/400 | HT4105D | 32/1500 | 105*120 | 4.5",
+   "| HTG-35GF | 35 | 43.75 | 50/400 | HT4105ZD | 38/1500 | 105*120 | 4.5",
+   "| HTG-40GF | 40 | 50 | 50/400 | HT6105D | 45/1500 | 105*130 | 6.7",
+   "| HTG-50GF | 50 | 62.5 | 50/400 | HT6105D | 58/1500 | 105*130 | 6.7",
+   "| HTG-60GF | 60 | 72.5 | 50/400 | HT6105ZD | 68/1500 | 105*130 | 6.7",
+   "| HTG-80GF | 80 | 100 | 50/400 | HT10D-NG | 88/1500 | 126*130 | 10",
+   "| HTG-100GF | 100 | 250 | 50/400 | HT10ZD-NG | 110/1500 | 126*130 | 10",
+   "| HTG-120GF | 120 | 150 | 50/400 | HT10ZID-NG | 132/1500 | 126*130 | 10",
+   "| HTG-150GF | 150 | 200 | 50/400 | HT12ZD-NG | 160/1500 | 126*155 | 12",
+   "| HTG-200GF | 200 | 250 | 50/400 | HT13ZD-NG | 210/1500 | 127*165 | 13"
   ]
  }
 ]
