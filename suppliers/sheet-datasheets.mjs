@@ -89,6 +89,8 @@ NAMING["longkai-power"] = byFile;
 // text names it (the reader's "| GENERATOR | UC100GFS"). `fits` gets the set and the engine only: it checks the file name's shape;
 // that the file's power and engine make are the sheet's is checked on every stored sheet by pdf-dot-2.test.mjs.
 NAMING["long-gen"] = (file) => byFile(file.replace(/^CATALOGUE-GENSET-/i, ""));
+// PDF đợt 4c: maverick "FAW-33S-50Hz-3-Phase-Silent.pdf" / "AGF-44S-50Hz-…" prints "AGF-33S": the figure + "S" after the first "-".
+NAMING["maverick-generators"] = (file) => ({ group: file, variant: "", byText: true, fits: (g) => { const m = file.match(/^(?:FAW|AGF)-(\d+S)-50Hz-/); return !!m && g === `AGF-${m[1]}`; } });
 NAMING["mecca-power"] = byFile;
 // PDF đợt 4c (gas sets): repower-gas names the set's power ("300kw 50Hz Technical Specification.pdf", "Main specification of 1.2MW gas
 // genset.pdf", "1900kw Natural Gas Genset(20V).pdf"): the sheet's set must begin with that kW ("300GF-T", "1200GF-T"). jichai-huanneng
