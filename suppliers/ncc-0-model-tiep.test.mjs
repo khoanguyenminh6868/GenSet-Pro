@@ -118,3 +118,27 @@ test("bảng trong danh sách mà tiêu đề đổi thì không đọc, có not
   assert.equal(g.length, 5);
   assert.ok(notes.some((x) => x.n === 101 && x.reason === "bảng trong danh sách tổ máy đổi tiêu đề: không đọc"));
 });
+
+// Nhiên liệu (Khoa duyệt 13/12/2026 Q1 của ncc-0-model-tiep: FUEL_PAGES theo chữ của chính bảng / tên trang; nhánh data/nhien-lieu-khi-xang).
+test("nhiên liệu theo FUEL_PAGES: liyu / stemac / sevenpower / haut n102 khí, grupel GR6500 / GR12000 xăng; tổ máy khác để trống", () => {
+  const want = { "liyu-power": [38, "gas"], stemac: [7, "gas"], "sevenpower-chengdu": [1, "gas"] };
+  for (const [id, [n, fuel]] of Object.entries(want)) {
+    const g = sets(id).g;
+    assert.equal(g.filter((o) => o.fuel === fuel).length, n, id);
+    assert.ok(g.every((o) => o.fuel === fuel && o.fuelWhy), id);
+  }
+  for (const o of sets("liyu-power").g) assert.ok(cellsOfHead(o).every((c) => /气应用 (50|60)Hz$/.test(c)), o.model);
+  assert.ok(src("stemac", 101).some((l) => l.trim() === "Geradores à Gás"));
+  assert.ok(src("stemac", 101)[0].includes("GruposGeradoresGas.aspx"));
+  assert.ok(lines(sup("sevenpower-chengdu").specTables.find((t) => t.n === 106)).some((l) => /^\| \| fuel \| — \| NG$/.test(l)));
+  const haut = sets("haut-power").g;
+  assert.deepEqual(haut.filter((o) => o.fuel).map((o) => [o.n, o.model, o.fuel]), [[102, "HT-500", "gas"]]);
+  const gr = sets("grupel").g;
+  assert.deepEqual(gr.filter((o) => o.fuel).map((o) => [o.model, o.fuel, o.title]).sort(), [["GR12000", "gasoline", "Portable Gasoline Generator GR12000 | Grupel"], ["GR6500", "gasoline", "Portable Gasoline Generator GR6500 | Grupel"]]);
+  for (const id of ["dianbida", "kaichen-genset-jiangsu", "mtu-rolls-royce"]) assert.ok(sets(id).g.every((o) => !o.fuel), id);
+  // Tên trang đổi thì mục hết hiệu lực.
+  const s = sup("grupel"), i = s.specTables.findIndex((t) => t.n === 103);
+  s.specTables[i] = { ...s.specTables[i], title: "Portable Generator GR6500 | Grupel" };
+  assert.deepEqual(CAT.gensetsOf(s).filter((o) => o.fuel).map((o) => o.model), ["GR12000"]);
+});
+const cellsOfHead = (o) => String(o.header[0] || "").split("|").map((c) => c.trim()).filter(Boolean).slice(2);
