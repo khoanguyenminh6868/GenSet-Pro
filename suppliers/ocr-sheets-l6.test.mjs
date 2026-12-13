@@ -42,3 +42,7 @@ test("pistonspeed is a known label of the keypower template", () => {
   assert.ok(T.gate.knownLabels.includes("pistonspeed"));
   assert.equal(typeof strangeLabels, "function");
 });
+
+test("lượt 10: maxexhausttemperature (Max. exhaust temperature, p79 / p80) is a known label of the keypower template", () => {
+  assert.ok(T.gate.knownLabels.includes("maxexhausttemperature"));
+});
