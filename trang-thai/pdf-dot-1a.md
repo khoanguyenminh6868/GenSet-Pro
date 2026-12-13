@@ -1,5 +1,8 @@
 # pdf-dot-1a (PDF đợt 1a: aosif → landtop-fuzhou → fdk-energy → wintpower → westinpower → longkai-power)
-- 2026-12-12T22:50Z bắt đầu. Nhánh tải `pdf-dot-1/tai-1a` 2aaf20d8 (Actions run 49036074886, 4 máy, 2 s / tệp, robots.txt;
-  tên tệp trùng thêm đuôi băm URL). Nhánh mã aosif `pdf-dot-1a/aosif` từ #1552 (7066b565), chưa có PR.
-- Quan sát sớm: tờ aosif mới (2026/09) KHÔNG in tên tổ máy trong lớp chữ (chỉ công suất + động cơ); tờ cũ in "Model ACxxx".
-- Ba luật Khoa chốt (nạp model chưa có web, cấu hình riêng khi khác động cơ, "基本功率" trống) chưa vào main: sẽ ghi danh sách tờ chờ.
+- 2026-12-13T00:20Z DỪNG, BÀN GIAO (bộ nhớ gần 45 %): xong 2 / 6 NCC. Cần phiên mới cho fdk-energy → wintpower → westinpower → longkai-power.
+- Chữ 6 NCC đã tách trên Actions: nhánh `pdf-dot-1/tai-1a` (run 49036074886; 0 lần 401/403/429/CAPTCHA).
+- aosif: 0 tờ nạp, không PR (273 tờ không in tên tổ máy, 117 tờ ảnh, 1 tờ khác động cơ web).
+- landtop-fuzhou: PR nháp #1581 `pdf-dot-1a/landtop` db61d750326e3219165ef0d741cb4f9d9aaa3107 (trên #1552), 78 tờ; spec-diff 0 đổi / 0 mất;
+  tab 0 lệch; verify 0; quality qua; test đạt; top 30 mọi dòng đổi có nguyên nhân.
+- fdk: nhánh `pdf-dot-1a/fdk` tạo trên máy cloud, chưa đẩy, chưa sửa gì.
+- Báo cáo + bàn giao: `nghiem-thu/pdf-dot-1a.md` (phần 1 cách làm + bẫy, phần 3 bàn giao) + `.tsv`. Câu chờ Khoa: 2 (aosif gắn tên, landtop kích thước).
