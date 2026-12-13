@@ -1,0 +1,340 @@
+n	loại	tổ máy	kiểu	khoá	cũ	mới
+1001	engine	LG55SC	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1001	alternator	LG55SC	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1002	engine	LG68SC	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1002	alternator	LG68SC	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1003	engine	LG90SC	đổi build	weight	Weight = 1580	Weight = 1580 [kg] {open} ; Weight = 1580 [kg] {open}
+1003	alternator	LG90SC	đổi build	weight	Weight = 1580	Weight = 1580 [kg] {open} ; Weight = 1580 [kg] {open}
+1004	engine	LG100SC	ĐỔI SỐ	engPower	Prime power = 96 [KW]	Rated net power(with fan) = 120 [Kw]
+1004	engine	LG100SC	đổi build	weight	Weight = 1580	Weight = 1580 [kg] {open} ; Weight = 1580 [kg] {open}
+1004	alternator	LG100SC	ĐỔI SỐ	engPower	Prime power = 96 [KW]	Rated net power(with fan) = 120 [Kw]
+1004	alternator	LG100SC	đổi build	weight	Weight = 1580	Weight = 1580 [kg] {open} ; Weight = 1580 [kg] {open}
+1005	engine	LG128SC	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1005	alternator	LG128SC	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1006	engine	LG136SC	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1006	alternator	LG136SC	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1007	engine	LG150SC	ĐỔI SỐ	engPower	Prime power = 145.6 [KW]	Rated net power(with fan) = 168 [Kw]
+1007	engine	LG150SC	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1007	alternator	LG150SC	ĐỔI SỐ	engPower	Prime power = 145.6 [KW]	Rated net power(with fan) = 168 [Kw]
+1007	alternator	LG150SC	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1008	engine	LG160SC	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1008	alternator	LG160SC	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1009	engine	LG180SC	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1009	alternator	LG180SC	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1010	engine	LG200SC	đổi build	weight	Weight = 2200	Weight = 2200 [kg] {open} ; Weight = 2200 [kg] {open}
+1010	alternator	LG200SC	đổi build	weight	Weight = 2200	Weight = 2200 [kg] {open} ; Weight = 2200 [kg] {open}
+1011	engine	LG220SC	đổi build	weight	Weight = 2200	Weight = 2200 [kg] {open} ; Weight = 2200 [kg] {open}
+1011	alternator	LG220SC	đổi build	weight	Weight = 2200	Weight = 2200 [kg] {open} ; Weight = 2200 [kg] {open}
+1012	engine	LG250SC	đổi build	weight	Weight = 2400	Weight = 2400 [kg] {open} ; Weight = 2400 [kg] {open}
+1012	alternator	LG250SC	đổi build	weight	Weight = 2400	Weight = 2400 [kg] {open} ; Weight = 2400 [kg] {open}
+1013	engine	LG250SC	đổi build	weight	Weight = 2400	Weight = 2400 [kg] {open} ; Weight = 2400 [kg] {open}
+1013	alternator	LG250SC	đổi build	weight	Weight = 2400	Weight = 2400 [kg] {open} ; Weight = 2400 [kg] {open}
+1014	engine	LG280SC	đổi build	weight	Weight = 2400	Weight = 2400 [kg] {open} ; Weight = 2400 [kg] {open}
+1014	alternator	LG280SC	đổi build	weight	Weight = 2400	Weight = 2400 [kg] {open} ; Weight = 2400 [kg] {open}
+1015	engine	LG300SC	đổi build	weight	Weight = 2600	Weight = 2600 [kg] {open} ; Weight = 2600 [kg] {open}
+1015	alternator	LG300SC	đổi build	weight	Weight = 2600	Weight = 2600 [kg] {open} ; Weight = 2600 [kg] {open}
+1016	engine	LG350SC	ĐỔI SỐ	engPower	Prime power = 320 [KW]	Rated net power(with fan) = 405 [Kw]
+1016	engine	LG350SC	đổi build	weight	Weight = 2600	Weight = 2600 [kg] {open} ; Weight = 2600 [kg] {open}
+1016	alternator	LG350SC	ĐỔI SỐ	engPower	Prime power = 320 [KW]	Rated net power(with fan) = 405 [Kw]
+1016	alternator	LG350SC	đổi build	weight	Weight = 2600	Weight = 2600 [kg] {open} ; Weight = 2600 [kg] {open}
+1017	engine	LG400SC	đổi build	weight	Weight = 2600	Weight = 2600 [kg] {open} ; Weight = 2600 [kg] {open}
+1017	alternator	LG400SC	đổi build	weight	Weight = 2600	Weight = 2600 [kg] {open} ; Weight = 2600 [kg] {open}
+1018	engine	LG450SC	ĐỔI SỐ	engPower	Prime power = 440 [KW]	Rated net power(with fan) = 505 [Kw]
+1018	engine	LG450SC	đổi build	weight	Weight = 2600	Weight = 2600 [kg] {open} ; Weight = 2600 [kg] {open}
+1018	alternator	LG450SC	ĐỔI SỐ	engPower	Prime power = 440 [KW]	Rated net power(with fan) = 505 [Kw]
+1018	alternator	LG450SC	đổi build	weight	Weight = 2600	Weight = 2600 [kg] {open} ; Weight = 2600 [kg] {open}
+1019	engine	LG500SC	đổi build	weight	Weight = 2600	Weight = 2600 [kg] {open} ; Weight = 2600 [kg] {open}
+1019	alternator	LG500SC	đổi build	weight	Weight = 2600	Weight = 2600 [kg] {open} ; Weight = 2600 [kg] {open}
+1020	engine	LG540SC	ĐỔI SỐ	engPower	Prime power = 536 [KW]	Rated net power(with fan) = 602 [Kw]
+1020	engine	LG540SC	đổi build	weight	Weight = 2600	Weight = 2600 [kg] {open} ; Weight = 2600 [kg] {open}
+1020	alternator	LG540SC	ĐỔI SỐ	engPower	Prime power = 536 [KW]	Rated net power(with fan) = 602 [Kw]
+1020	alternator	LG540SC	đổi build	weight	Weight = 2600	Weight = 2600 [kg] {open} ; Weight = 2600 [kg] {open}
+1021	engine	LG600SC	đổi build	weight	Weight = 7550	Weight = 7550 [kg] {open} ; Weight = 7550 [kg] {open}
+1021	alternator	LG600SC	đổi build	weight	Weight = 7550	Weight = 7550 [kg] {open} ; Weight = 7550 [kg] {open}
+1023	engine	LG45SD	MẤT	weight	Weight = 780	
+1023	alternator	LG45SD	MẤT	weight	Weight = 780	
+1024	engine	LG55SD	MẤT	weight	Weight = 780	
+1024	alternator	LG55SD	MẤT	weight	Weight = 780	
+1025	engine	LG68SD	MẤT	weight	Weight = 800	
+1025	alternator	LG68SD	MẤT	weight	Weight = 800	
+1026	engine	LG80SD	MẤT	weight	Weight = 1100	
+1026	alternator	LG80SD	MẤT	weight	Weight = 1100	
+1027	engine	LG90SD	MẤT	weight	Weight = 1550	
+1027	alternator	LG90SD	MẤT	weight	Weight = 1550	
+1028	engine	LG100SD	MẤT	weight	Weight = 1550	
+1028	alternator	LG100SD	MẤT	weight	Weight = 1550	
+1030	engine	LG120SD	MẤT	weight	Weight = 1550	
+1030	alternator	LG120SD	MẤT	weight	Weight = 1550	
+1032	engine	LG160SD	MẤT	weight	Weight = 2600	
+1032	alternator	LG160SD	MẤT	weight	Weight = 2600	
+1033	engine	LG180SD	MẤT	weight	Weight = 2600	
+1033	alternator	LG180SD	MẤT	weight	Weight = 2600	
+1035	engine	LG280SD	MẤT	weight	Weight = 3350	
+1035	alternator	LG280SD	MẤT	weight	Weight = 3350	
+1036	engine	LG300SD	ĐỔI SỐ	engPower	Prime power = 280 [KW]	Rated net power(with fan) = 340 [Kw]
+1036	engine	LG300SD	MẤT	weight	Weight = 3350	
+1036	alternator	LG300SD	ĐỔI SỐ	engPower	Prime power = 280 [KW]	Rated net power(with fan) = 340 [Kw]
+1036	alternator	LG300SD	MẤT	weight	Weight = 3350	
+1037	engine	LG320SD	MẤT	weight	Weight = 3350	
+1037	alternator	LG320SD	MẤT	weight	Weight = 3350	
+1038	engine	LG360SD	ĐỔI SỐ	engPower	Prime power = 330 [KW]	Rated net power(with fan) = 401 [Kw]
+1038	engine	LG360SD	MẤT	weight	Weight = 3250	
+1038	alternator	LG360SD	ĐỔI SỐ	engPower	Prime power = 330 [KW]	Rated net power(with fan) = 401 [Kw]
+1038	alternator	LG360SD	MẤT	weight	Weight = 3250	
+1039	engine	LG400SD	MẤT	weight	Weight = 3800	
+1039	alternator	LG400SD	MẤT	weight	Weight = 3800	
+1040	engine	LG460SD	MẤT	weight	Weight = 3800	
+1040	alternator	LG460SD	MẤT	weight	Weight = 3800	
+1041	engine	LG510SD	ĐỔI SỐ	engPower	Prime power = 500 [KW]	Rated net power(with fan) = 572 [Kw]
+1041	engine	LG510SD	MẤT	weight	Weight = 4100	
+1041	alternator	LG510SD	ĐỔI SỐ	engPower	Prime power = 500 [KW]	Rated net power(with fan) = 572 [Kw]
+1041	alternator	LG510SD	MẤT	weight	Weight = 4100	
+1042	engine	LG550SD	ĐỔI SỐ	engPower	Prime power = 536 [KW]	Rated net power(with fan) = 622 [Kw]
+1042	engine	LG550SD	MẤT	weight	Weight = 4100	
+1042	alternator	LG550SD	ĐỔI SỐ	engPower	Prime power = 536 [KW]	Rated net power(with fan) = 622 [Kw]
+1042	alternator	LG550SD	MẤT	weight	Weight = 4100	
+1043	engine	LG600SD	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {open} ; Weight = 4706 [kg] {open}
+1043	alternator	LG600SD	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {open} ; Weight = 4706 [kg] {open}
+1044	engine	LG650SD	ĐỔI SỐ	engPower	Prime power = 640 [KW]	Rated net power(with fan) = 728 [Kw]
+1044	engine	LG650SD	MẤT	weight	Weight = 4706	
+1044	alternator	LG650SD	ĐỔI SỐ	engPower	Prime power = 640 [KW]	Rated net power(with fan) = 728 [Kw]
+1044	alternator	LG650SD	MẤT	weight	Weight = 4706	
+1045	engine	LG728SD	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {enclosed} ; Weight = 4706 [kg] {enclosed}
+1045	alternator	LG728SD	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {enclosed} ; Weight = 4706 [kg] {enclosed}
+1046	engine	LG800SD	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {enclosed} ; Weight = 4706 [kg] {enclosed}
+1046	alternator	LG800SD	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {enclosed} ; Weight = 4706 [kg] {enclosed}
+1047	engine	LG17C	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1047	alternator	LG17C	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1048	engine	LG22C	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1048	alternator	LG22C	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1049	engine	LG22C	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1049	alternator	LG22C	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1050	engine	LG25C	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1050	alternator	LG25C	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1051	engine	LG32C	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1051	alternator	LG32C	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1052	engine	LG32C	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1052	alternator	LG32C	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1053	engine	LG48C	đổi build	weight	Weight = 900	Weight = 900 [kg] {open} ; Weight = 900 [kg] {open}
+1053	alternator	LG48C	đổi build	weight	Weight = 900	Weight = 900 [kg] {open} ; Weight = 900 [kg] {open}
+1054	engine	LG50C	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1054	alternator	LG50C	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1055	engine	LG50C	đổi build	weight	Weight = 900	Weight = 900 [kg] {open} ; Weight = 900 [kg] {open}
+1055	alternator	LG50C	đổi build	weight	Weight = 900	Weight = 900 [kg] {open} ; Weight = 900 [kg] {open}
+1056	engine	LG60C	đổi build	weight	Weight = 900	Weight = 900 [kg] {open} ; Weight = 900 [kg] {open}
+1056	alternator	LG60C	đổi build	weight	Weight = 900	Weight = 900 [kg] {open} ; Weight = 900 [kg] {open}
+1057	engine	LG64C	đổi build	weight	Weight = 900	Weight = 900 [kg] {open} ; Weight = 900 [kg] {open}
+1057	alternator	LG64C	đổi build	weight	Weight = 900	Weight = 900 [kg] {open} ; Weight = 900 [kg] {open}
+1058	engine	LG68C	đổi build	weight	Weight = 900	Weight = 900 [kg] {open} ; Weight = 900 [kg] {open}
+1058	alternator	LG68C	đổi build	weight	Weight = 900	Weight = 900 [kg] {open} ; Weight = 900 [kg] {open}
+1059	engine	LG75C	đổi build	weight	Weight = 900	Weight = 900 [kg] {open} ; Weight = 900 [kg] {open}
+1059	alternator	LG75C	đổi build	weight	Weight = 900	Weight = 900 [kg] {open} ; Weight = 900 [kg] {open}
+1060	engine	LG80C	đổi build	weight	Weight = 1150	Weight = 1150 [kg] {open} ; Weight = 1150 [kg] {open}
+1060	alternator	LG80C	đổi build	weight	Weight = 1150	Weight = 1150 [kg] {open} ; Weight = 1150 [kg] {open}
+1061	engine	LG80C	đổi build	weight	Weight = 1150	Weight = 1150 [kg] {open} ; Weight = 1150 [kg] {open}
+1061	alternator	LG80C	đổi build	weight	Weight = 1150	Weight = 1150 [kg] {open} ; Weight = 1150 [kg] {open}
+1062	engine	LG84C	đổi build	weight	Weight = 1150	Weight = 1150 [kg] {open} ; Weight = 1150 [kg] {open}
+1062	alternator	LG84C	đổi build	weight	Weight = 1150	Weight = 1150 [kg] {open} ; Weight = 1150 [kg] {open}
+1063	engine	LG90C	đổi build	weight	Weight = 1150	Weight = 1150 [kg] {open} ; Weight = 1150 [kg] {open}
+1063	alternator	LG90C	đổi build	weight	Weight = 1150	Weight = 1150 [kg] {open} ; Weight = 1150 [kg] {open}
+1065	engine	LG100C	ĐỔI SỐ	engPower	Prime power = 96 [KW]	Rated net power(with fan) = 120 [Kw]
+1065	engine	LG100C	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1065	alternator	LG100C	ĐỔI SỐ	engPower	Prime power = 96 [KW]	Rated net power(with fan) = 120 [Kw]
+1065	alternator	LG100C	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1066	engine	LG100C	ĐỔI SỐ	engPower	Prime power = 96 [KW]	Rated net power(with fan) = 120 [Kw]
+1066	engine	LG100C	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1066	alternator	LG100C	ĐỔI SỐ	engPower	Prime power = 96 [KW]	Rated net power(with fan) = 120 [Kw]
+1066	alternator	LG100C	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1067	alternator	LG110C	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1068	engine	LG120C	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1068	alternator	LG120C	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1069	engine	LG120C	đổi build	weight	Weight = 1760	Weight = 1760 [kg] {open} ; Weight = 1760 [kg] {open}
+1069	alternator	LG120C	đổi build	weight	Weight = 1760	Weight = 1760 [kg] {open} ; Weight = 1760 [kg] {open}
+1070	engine	LG144C	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1070	alternator	LG144C	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1071	engine	LG145C	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1071	alternator	LG145C	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1072	engine	LG145C	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1072	alternator	LG145C	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1073	engine	LG160C	đổi build	weight	Weight = 1850	Weight = 1850 [kg] {open} ; Weight = 1850 [kg] {open}
+1073	alternator	LG160C	đổi build	weight	Weight = 1850	Weight = 1850 [kg] {open} ; Weight = 1850 [kg] {open}
+1074	alternator	LG160C	đổi build	weight	Weight = 1850	Weight = 1850 [kg] {open} ; Weight = 1850 [kg] {open}
+1075	engine	LG180C	đổi build	weight	Weight = 1850	Weight = 1850 [kg] {open} ; Weight = 1850 [kg] {open}
+1075	alternator	LG180C	đổi build	weight	Weight = 1850	Weight = 1850 [kg] {open} ; Weight = 1850 [kg] {open}
+1076	engine	LG200C	đổi build	weight	Weight = 3350	Weight = 3350 [kg] {open} ; Weight = 3350 [kg] {open}
+1076	alternator	LG200C	đổi build	weight	Weight = 3350	Weight = 3350 [kg] {open} ; Weight = 3350 [kg] {open}
+1077	engine	LG200C	đổi build	weight	Weight = 1850	Weight = 1850 [kg] {open} ; Weight = 1850 [kg] {open}
+1077	alternator	LG200C	đổi build	weight	Weight = 1850	Weight = 1850 [kg] {open} ; Weight = 1850 [kg] {open}
+1078	engine	LG200C	đổi build	weight	Weight = 1850	Weight = 1850 [kg] {open} ; Weight = 1850 [kg] {open}
+1078	alternator	LG200C	đổi build	weight	Weight = 1850	Weight = 1850 [kg] {open} ; Weight = 1850 [kg] {open}
+1079	engine	LG200C	đổi build	weight	Weight = 1850	Weight = 1850 [kg] {open} ; Weight = 1850 [kg] {open}
+1079	alternator	LG200C	đổi build	weight	Weight = 1850	Weight = 1850 [kg] {open} ; Weight = 1850 [kg] {open}
+1080	alternator	LG250C	đổi build	weight	Weight = 3350	Weight = 3350 [kg] {open} ; Weight = 3350 [kg] {open}
+1081	engine	LG220C	đổi build	weight	Weight = 1850	Weight = 1850 [kg] {open} ; Weight = 1850 [kg] {open}
+1081	alternator	LG220C	đổi build	weight	Weight = 1850	Weight = 1850 [kg] {open} ; Weight = 1850 [kg] {open}
+1082	alternator	LG250C	đổi build	weight	Weight = 3350	Weight = 3350 [kg] {open} ; Weight = 3350 [kg] {open}
+1083	engine	LG260C	đổi build	weight	Weight = 1850	Weight = 1850 [kg] {open} ; Weight = 1850 [kg] {open}
+1083	alternator	LG260C	đổi build	weight	Weight = 1850	Weight = 1850 [kg] {open} ; Weight = 1850 [kg] {open}
+1084	alternator	LG280C	đổi build	weight	Weight = 3350	Weight = 3350 [kg] {open} ; Weight = 3350 [kg] {open}
+1085	engine	LG288C	ĐỔI SỐ	engPower	Prime power = 280 [KW]	Rated net power(with fan) = 292 [Kw]
+1085	engine	LG288C	đổi build	weight	Weight = 3900	Weight = 3900 [kg] {open} ; Weight = 3900 [kg] {open}
+1085	alternator	LG288C	ĐỔI SỐ	engPower	Prime power = 280 [KW]	Rated net power(with fan) = 292 [Kw]
+1085	alternator	LG288C	đổi build	weight	Weight = 3900	Weight = 3900 [kg] {open} ; Weight = 3900 [kg] {open}
+1086	engine	LG288C	ĐỔI SỐ	engPower	Prime power = 280 [KW]	Rated net power(with fan) = 328 [Kw]
+1086	engine	LG288C	đổi build	weight	Weight = 3900	Weight = 3900 [kg] {open} ; Weight = 3900 [kg] {open}
+1086	alternator	LG288C	ĐỔI SỐ	engPower	Prime power = 280 [KW]	Rated net power(with fan) = 328 [Kw]
+1086	alternator	LG288C	đổi build	weight	Weight = 3900	Weight = 3900 [kg] {open} ; Weight = 3900 [kg] {open}
+1087	engine	LG310C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1087	alternator	LG310C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1088	engine	LG320C	đổi build	weight	Weight = 3900	Weight = 3900 [kg] {open} ; Weight = 3900 [kg] {open}
+1088	alternator	LG320C	đổi build	weight	Weight = 3900	Weight = 3900 [kg] {open} ; Weight = 3900 [kg] {open}
+1089	engine	LG320C	đổi build	weight	Weight = 3900	Weight = 3900 [kg] {open} ; Weight = 3900 [kg] {open}
+1089	alternator	LG320C	đổi build	weight	Weight = 3900	Weight = 3900 [kg] {open} ; Weight = 3900 [kg] {open}
+1090	engine	LG360C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1090	alternator	LG360C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1091	engine	LG360C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1091	alternator	LG360C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1092	engine	LG360C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1092	alternator	LG360C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1093	engine	LG360C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1093	alternator	LG360C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1094	engine	LG360C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1094	alternator	LG360C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1095	engine	LG380C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1095	alternator	LG380C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1096	engine	LG400C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1096	alternator	LG400C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1097	engine	LG400C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1097	alternator	LG400C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1098	engine	LG440C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1098	alternator	LG440C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1099	engine	LG460C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1099	alternator	LG460C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1100	engine	LG460C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1100	alternator	LG460C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1101	engine	LG460C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1101	alternator	LG460C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1102	engine	LG470C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1102	alternator	LG470C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1103	engine	LG500C	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {open} ; Weight = 4706 [kg] {open}
+1103	alternator	LG500C	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {open} ; Weight = 4706 [kg] {open}
+1104	engine	LG520C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1104	alternator	LG520C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1105	engine	LG550C	MẤT	current	Rated current = 992.3	
+1105	engine	LG550C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1105	alternator	LG550C	MẤT	current	Rated current = 992.3	
+1105	alternator	LG550C	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1106	engine	LG570C	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {open} ; Weight = 4706 [kg] {open}
+1106	alternator	LG570C	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {open} ; Weight = 4706 [kg] {open}
+1107	engine	LG600C	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {open} ; Weight = 4706 [kg] {open}
+1107	alternator	LG600C	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {open} ; Weight = 4706 [kg] {open}
+1108	engine	LG600C	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {open} ; Weight = 4706 [kg] {open}
+1108	alternator	LG600C	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {open} ; Weight = 4706 [kg] {open}
+1109	engine	LG600C	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {open} ; Weight = 4706 [kg] {open}
+1109	alternator	LG600C	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {open} ; Weight = 4706 [kg] {open}
+1110	engine	LG640C	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {open} ; Weight = 4706 [kg] {open}
+1110	alternator	LG640C	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {open} ; Weight = 4706 [kg] {open}
+1113	engine	LG800C	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {open} ; Weight = 4706 [kg] {open}
+1113	alternator	LG800C	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {open} ; Weight = 4706 [kg] {open}
+1114	engine	LG800C	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {open} ; Weight = 4706 [kg] {open}
+1114	alternator	LG800C	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {open} ; Weight = 4706 [kg] {open}
+1115	engine	LG900C	đổi build	weight	Weight = 7550	Weight = 7550 [kg] {open} ; Weight = 7550 [kg] {open}
+1115	alternator	LG900C	đổi build	weight	Weight = 7550	Weight = 7550 [kg] {open} ; Weight = 7550 [kg] {open}
+1116	engine	LG900C	đổi build	weight	Weight = 7550	Weight = 7550 [kg] {open} ; Weight = 7550 [kg] {open}
+1116	alternator	LG900C	đổi build	weight	Weight = 7550	Weight = 7550 [kg] {open} ; Weight = 7550 [kg] {open}
+1117	engine	LG1000C	đổi build	weight	Weight = 9800	Weight = 9800 [kg] {open} ; Weight = 9800 [kg] {open}
+1117	alternator	LG1000C	đổi build	weight	Weight = 9800	Weight = 9800 [kg] {open} ; Weight = 9800 [kg] {open}
+1118	engine	LG1000C	đổi build	weight	Weight = 9800	Weight = 9800 [kg] {open} ; Weight = 9800 [kg] {open}
+1118	alternator	LG1000C	đổi build	weight	Weight = 9800	Weight = 9800 [kg] {open} ; Weight = 9800 [kg] {open}
+1119	engine	LG1100C	đổi build	weight	Weight = 10500	Weight = 10500 [kg] {open} ; Weight = 10500 [kg] {open}
+1119	alternator	LG1100C	đổi build	weight	Weight = 10500	Weight = 10500 [kg] {open} ; Weight = 10500 [kg] {open}
+1120	engine	LG1100C	đổi build	weight	Weight = 10500	Weight = 10500 [kg] {open} ; Weight = 10500 [kg] {open}
+1120	alternator	LG1100C	đổi build	weight	Weight = 10500	Weight = 10500 [kg] {open} ; Weight = 10500 [kg] {open}
+1121	engine	LG1180C	đổi build	weight	Weight = 10500	Weight = 10500 [kg] {open} ; Weight = 10500 [kg] {open}
+1121	alternator	LG1180C	đổi build	weight	Weight = 10500	Weight = 10500 [kg] {open} ; Weight = 10500 [kg] {open}
+1122	engine	LG1350C	đổi build	weight	Weight = 10600	Weight = 10600 [kg] {open} ; Weight = 10600 [kg] {open}
+1122	alternator	LG1350C	đổi build	weight	Weight = 10600	Weight = 10600 [kg] {open} ; Weight = 10600 [kg] {open}
+1123	engine	LG18WP	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1123	alternator	LG18WP	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1124	engine	LG24WP	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1124	alternator	LG24WP	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1125	engine	LG30WP	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1125	alternator	LG30WP	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1126	engine	LG40WP	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1126	alternator	LG40WP	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1127	engine	LG50WP	ĐỔI SỐ	engPower	Prime power = 48 [KW]	Rated net power(with fan) = 60 [Kw]
+1127	engine	LG50WP	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1127	alternator	LG50WP	ĐỔI SỐ	engPower	Prime power = 48 [KW]	Rated net power(with fan) = 60 [Kw]
+1127	alternator	LG50WP	đổi build	weight	Weight = 800	Weight = 800 [kg] {open} ; Weight = 800 [kg] {open}
+1128	engine	LG60WP	đổi build	weight	Weight = 900	Weight = 900 [kg] {open} ; Weight = 900 [kg] {open}
+1128	alternator	LG60WP	đổi build	weight	Weight = 900	Weight = 900 [kg] {open} ; Weight = 900 [kg] {open}
+1129	engine	LG75WP	đổi build	weight	Weight = 900	Weight = 900 [kg] {open} ; Weight = 900 [kg] {open}
+1129	alternator	LG75WP	đổi build	weight	Weight = 900	Weight = 900 [kg] {open} ; Weight = 900 [kg] {open}
+1130	engine	LG100WP	ĐỔI SỐ	engPower	Prime power = 96 [KW]	Rated net power(with fan) = 120 [Kw]
+1130	engine	LG100WP	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1130	alternator	LG100WP	ĐỔI SỐ	engPower	Prime power = 96 [KW]	Rated net power(with fan) = 120 [Kw]
+1130	alternator	LG100WP	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1131	engine	LG120WP	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1131	alternator	LG120WP	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1132	engine	LG136WP	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1132	alternator	LG136WP	đổi build	weight	Weight = 1500	Weight = 1500 [kg] {open} ; Weight = 1500 [kg] {open}
+1133	engine	LG160WP	đổi build	weight	Weight = 1850	Weight = 1850 [kg] {open} ; Weight = 1850 [kg] {open}
+1133	alternator	LG160WP	đổi build	weight	Weight = 1850	Weight = 1850 [kg] {open} ; Weight = 1850 [kg] {open}
+1134	engine	LG180WP	đổi build	weight	Weight = 1850	Weight = 1850 [kg] {open} ; Weight = 1850 [kg] {open}
+1134	alternator	LG180WP	đổi build	weight	Weight = 1850	Weight = 1850 [kg] {open} ; Weight = 1850 [kg] {open}
+1135	engine	LG200WP	đổi build	weight	Weight = 1850	Weight = 1850 [kg] {open} ; Weight = 1850 [kg] {open}
+1135	alternator	LG200WP	đổi build	weight	Weight = 1850	Weight = 1850 [kg] {open} ; Weight = 1850 [kg] {open}
+1136	engine	LG250WP	đổi build	weight	Weight = 3350	Weight = 3350 [kg] {open} ; Weight = 3350 [kg] {open}
+1136	alternator	LG250WP	đổi build	weight	Weight = 3350	Weight = 3350 [kg] {open} ; Weight = 3350 [kg] {open}
+1137	engine	LG250WP	ĐỔI SỐ	engPower	Prime power = 240 [KW]	Rated net power(with fan) = 288 [Kw]
+1137	engine	LG250WP	đổi build	weight	Weight = 3350	Weight = 3350 [kg] {open} ; Weight = 3350 [kg] {open}
+1137	alternator	LG250WP	ĐỔI SỐ	engPower	Prime power = 240 [KW]	Rated net power(with fan) = 288 [Kw]
+1137	alternator	LG250WP	đổi build	weight	Weight = 3350	Weight = 3350 [kg] {open} ; Weight = 3350 [kg] {open}
+1138	engine	LG300WP	đổi build	weight	Weight = 3900	Weight = 3900 [kg] {open} ; Weight = 3900 [kg] {open}
+1138	alternator	LG300WP	đổi build	weight	Weight = 3900	Weight = 3900 [kg] {open} ; Weight = 3900 [kg] {open}
+1139	engine	LG320WP	đổi build	weight	Weight = 3900	Weight = 3900 [kg] {open} ; Weight = 3900 [kg] {open}
+1139	alternator	LG320WP	đổi build	weight	Weight = 3900	Weight = 3900 [kg] {open} ; Weight = 3900 [kg] {open}
+1140	engine	LG350WP	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1140	alternator	LG350WP	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1141	engine	LG400WP	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1141	alternator	LG400WP	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1142	engine	LG400WP	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1142	alternator	LG400WP	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1143	engine	LG450WP	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1143	alternator	LG450WP	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1144	engine	LG520WP	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1144	alternator	LG520WP	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1145	engine	LG550WP	MẤT	current	Rated current = 794	
+1145	engine	LG550WP	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1145	alternator	LG550WP	MẤT	current	Rated current = 794	
+1145	alternator	LG550WP	đổi build	weight	Weight = 4100	Weight = 4100 [kg] {open} ; Weight = 4100 [kg] {open}
+1146	engine	LG640WP	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {open} ; Weight = 4706 [kg] {open}
+1146	alternator	LG640WP	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {open} ; Weight = 4706 [kg] {open}
+1148	engine	LG800WP	ĐỔI SỐ	engPower	Prime power = 728 [KW]	Rated net power(with fan) = 880 [Kw]
+1148	engine	LG800WP	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {open} ; Weight = 4706 [kg] {open}
+1148	alternator	LG800WP	ĐỔI SỐ	engPower	Prime power = 728 [KW]	Rated net power(with fan) = 880 [Kw]
+1148	alternator	LG800WP	đổi build	weight	Weight = 4706	Weight = 4706 [kg] {open} ; Weight = 4706 [kg] {open}
+1149	engine	LG900WP	đổi build	weight	Weight = 7550	Weight = 7550 [kg] {open} ; Weight = 7550 [kg] {open}
+1149	alternator	LG900WP	đổi build	weight	Weight = 7550	Weight = 7550 [kg] {open} ; Weight = 7550 [kg] {open}
+1150	engine	LG1000WP	đổi build	weight	Weight = 9800	Weight = 9800 [kg] {open} ; Weight = 9800 [kg] {open}
+1150	alternator	LG1000WP	đổi build	weight	Weight = 9800	Weight = 9800 [kg] {open} ; Weight = 9800 [kg] {open}
+1151	engine	LG1100WP	đổi build	weight	Weight = 10500	Weight = 10500 [kg] {open} ; Weight = 10500 [kg] {open}
+1151	alternator	LG1100WP	đổi build	weight	Weight = 10500	Weight = 10500 [kg] {open} ; Weight = 10500 [kg] {open}
+1152	engine	LG1200WP	đổi build	weight	Weight = 10500	Weight = 10500 [kg] {open} ; Weight = 10500 [kg] {open}
+1152	alternator	LG1200WP	đổi build	weight	Weight = 10500	Weight = 10500 [kg] {open} ; Weight = 10500 [kg] {open}
+1153	engine	LG1250WP	đổi build	weight	Weight = 10600	Weight = 10600 [kg] {open} ; Weight = 10600 [kg] {open}
+1153	alternator	LG1250WP	đổi build	weight	Weight = 10600	Weight = 10600 [kg] {open} ; Weight = 10600 [kg] {open}
+1154	engine	LG1300WP	đổi build	weight	Weight = 10600	Weight = 10600 [kg] {open} ; Weight = 10600 [kg] {open}
+1154	alternator	LG1300WP	đổi build	weight	Weight = 10600	Weight = 10600 [kg] {open} ; Weight = 10600 [kg] {open}
+1155	engine	LG1400WP	MẤT	current	Rated current = 1526	
+1155	engine	LG1400WP	ĐỔI SỐ	engPower	Prime power = 1320 [KW]	Rated net power(with fan) = 1530 [Kw]
+1155	alternator	LG1400WP	MẤT	current	Rated current = 1526	
+1155	alternator	LG1400WP	ĐỔI SỐ	engPower	Prime power = 1320 [KW]	Rated net power(with fan) = 1530 [Kw]
+1157	engine	LG1600WP	ĐỔI SỐ	engPower	Prime power = 1520 [KW]	Rated net power(with fan) = 1850 [Kw]
+1157	alternator	LG1600WP	ĐỔI SỐ	engPower	Prime power = 1520 [KW]	Rated net power(with fan) = 1850 [Kw]
+1162	engine	LG2200WP	ĐỔI SỐ	engPower	Prime power = 2060 [KW]	Rated net power(with fan) = 2420 [Kw]
+1162	alternator	LG2200WP	ĐỔI SỐ	engPower	Prime power = 2060 [KW]	Rated net power(with fan) = 2420 [Kw]
+1164	engine	LG2600WP	ĐỔI SỐ	engPower	Prime power = 2470 [KW]	Rated net power(with fan) = 2420 [Kw]
+1164	alternator	LG2600WP	ĐỔI SỐ	engPower	Prime power = 2470 [KW]	Rated net power(with fan) = 2420 [Kw]
+1165	engine	LG3000WP	MẤT	excit	Exciter Type = Brushless,	
+1165	alternator	LG3000WP	MẤT	excit	Exciter Type = Brushless,	
