@@ -1,10 +1,10 @@
 // Thẻ cấu hình của lượt cờ GENBID_COMPOSED (goi-y-8-cau-hinh PR 4, đặc tả 3(e)): chip loại ("NCC chào trọn bộ" / "Cấu hình ghép" /
-// "Tìm trên internet" / "Thiếu …"), dòng "Lệch HSMT", ghi chú danh sách ở đầu, nhãn "BĐK thấp hơn đủ" (`lowCtl`), "NCC X chào, cần hỏi"
+// "Tìm trên internet" / "Thiếu …"), dòng "Lệch HSMT", không in tóm tắt / ghi chú danh sách, nhãn "BĐK thấp hơn đủ" (`lowCtl`), "NCC X chào, cần hỏi"
 // (`askBy`), "Không đạt theo tờ hãng" (`sheetBelow`, check `altSheet`). Kết quả cũ (không ghi chú "Danh sách …", không trường mới): như trước.
 import { test, expect, SEED, RICH, openApp, openTab } from "./fixtures.mjs";
 
 const cm = SEED.colls.configmatch[RICH];
-const NEW = ".cfgkind, .cfgdev, .cfglow, .cfgask, .cfgsheet, .cfgsheetchk, .cfgwhole, .cfgnowhole";
+const NEW = ".cfgkind, .cfgdev, .cfglow, .cfgask, .cfgsheet, .cfgsheetchk";
 
 test("kết quả cũ: không chip loại, không dòng Lệch HSMT, không nhãn mới", async ({ page }) => {
   await openApp(page, "#goi/" + RICH);
@@ -34,10 +34,10 @@ test.describe("lượt cờ bật", () => {
   const notes = ["Ghi chú cũ giữ nguyên.",
     "Danh sách 4 cấu hình: 1 NCC chào trọn bộ, 1 cấu hình ghép (code ghép, hoặc có bộ phận theo tài liệu hãng), 1 cấu hình tìm trên internet, 1 cấu hình thiếu đầu phát / bộ điều khiển.",
     "Không có model NCC nào đạt mọi yêu cầu bắt buộc: mọi cấu hình NCC chào trọn bộ đều có điểm không đạt; xem cấu hình ghép."];
-  const doc = { ...cm, result: { ...cm.result, notes, configs: [whole, composed, internet, lack] } };
+  const doc = { ...cm, result: { ...cm.result, summary: "Tóm tắt của agent (BỊA).", notes, configs: [whole, composed, internet, lack] } };
   test.use({ patch: { colls: { configmatch: { [RICH]: doc } } } });
 
-  test("chip loại, Lệch HSMT, ghi chú ở đầu, nhãn lowCtl / askBy / tờ hãng", async ({ page }) => {
+  test("chip loại, Lệch HSMT, không tóm tắt / ghi chú danh sách, nhãn lowCtl / askBy / tờ hãng", async ({ page }) => {
     await openApp(page, "#goi/" + RICH);
     await openTab(page, "config");
     const cards = page.locator("#dbody .cfgcard");
@@ -73,13 +73,10 @@ test.describe("lượt cờ bật", () => {
     await expect(cards.nth(2).locator(".cfgblk", { hasText: "Đầu phát:" }).first().locator(".cfgsheet")).toHaveText("Không đạt theo tờ hãng");
     await expect(cards.nth(2).locator(".cfgsheet")).toHaveAttribute("title", "tờ hãng ghi 90 kVA < 100 kVA cần");
     await expect(cards.nth(2).locator(".cfgsheetchk")).toHaveText("theo tờ hãng");
-    // Ghi chú danh sách ở đầu, không lặp ở "Lưu ý"; ghi chú khác vẫn ở dưới.
-    await expect(page.locator("#dbody .cfgnowhole")).toContainText("Không có model NCC nào đạt");
-    await expect(page.locator("#dbody .cfgwhole")).toContainText("Danh sách 4 cấu hình: 1 NCC chào trọn bộ");
+    // Khoa 13/12/2026: không in tóm tắt và hai ghi chú danh sách ở đâu cả; ghi chú khác vẫn ở dưới.
+    for (const s of ["Tóm tắt của agent (BỊA)", "Không có model NCC nào đạt", "Danh sách 4 cấu hình"]) await expect(page.locator("#dbody")).not.toContainText(s);
     const tail = page.locator("#dbody .note", { hasText: "Lưu ý về độ tin cậy" });
     await expect(tail).toContainText("Ghi chú cũ giữ nguyên.");
-    await expect(tail).not.toContainText("Danh sách 4 cấu hình");
-    await expect(tail).not.toContainText("Không có model NCC nào đạt");
   });
 });
 
