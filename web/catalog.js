@@ -4511,7 +4511,8 @@
   // line joins it. Sizes "| Open set | 2150 × 1050 × 1515 mm | 1323 kg | 260 L" / "| Silent set | …" (the open build in specs,
   // the silent one in encSpecs), the current of the standard voltage's row ("| 400/230V | 199.2 A | 180.4": Standby, Prime),
   // the controller line under "| CONTROL | MODULE" ("Deep Sea DSE6120"). The sheets name no alternator model: none is given.
-  SHEET_FORMATS.push({ supplierId: "voltgent", format: "voltgent", parts: true, title: /^Datasheet: V[A-Z]*\d\S*$/ });
+  // (not "…-S5": the "Industrial Range" sheets, format voltgentIR below; no sheet of this layout names a set so)
+  SHEET_FORMATS.push({ supplierId: "voltgent", format: "voltgent", parts: true, title: /^Datasheet: V[A-Z]*\d\S*(?<!-S5)$/ });
   SHEET_PICK.voltgent = (lines) => {
     const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
     // The set: the name every page's foot prints; the sheet's first line ("VC138-5-S3") must be it when present. That line is
@@ -4954,6 +4955,101 @@
         }
       }
     }
+    o.rows = rows();
+    return o;
+  };
+  // PDF câu 8 PR 3 (Khoa 13/12/2026), voltgent's second layout, the "Industrial Range" sheets (42 Stage V sets "VR9-5-S5" …
+  // "VS600-5-S5"): every page opens with the set ("VR9-5-S5") and "Industrial Range | Powered by <make>" (the sheet's own
+  // mark: the first format needs "DIESEL GENERATOR SET /", so neither reads the other's sheets). "| label | value" lines, the
+  // unit in the LABEL ("Displacement (L) | 1.1", "Intake air flow (L/S) | 11.1"): `unitCell`, the value stays the sheet's figure.
+  // "/" = no figure. The size rows "| VR9-5-S5 | Open set | 1500 | 830 | 1412 | 530 | 50" under the titles "| Model |
+  // Constructure", "| Dim“A”mm | Dim“B”mm", "| Dim“C”mm | Dry", "| Weight | kg", "Fuel Tank", "Capacity L": weight and tank of
+  // each build; A / B / C (three cells, no "L × W × H" cell to keep as written) not read, as landtop. A size row naming
+  // ANOTHER set (VYM8-5-S5 prints VYM20-5-S5's rows) is not read. The controller: the heading "Control Module-AMF 25" and the
+  // line "| The InteliLite AMF 25 offers: |" (the model the sheet names; the heading alone names no make). No alternator model
+  // written: none given. Not read: "Recommended battery (Ah) | 60" (battery is a text field: the bare "60" would lose the Ah of
+  // the label and read as a count), "Available Voltages", "Injection type", "Lube oil consumption", "Air Filter", "Number of
+  // Batteries", "Winding Connections", "Coupling system", "Coating type", "Fuel Consumption @100% load ESP" (no key), the
+  // alternator's own "Power factor" (the set's is read), the "Terms of use" sentence (its cells run together).
+  SHEET_FORMATS.push({ supplierId: "voltgent", format: "voltgentIR", parts: true, title: /^Datasheet: V[A-Z]*\d\S*-S5$/ });
+  SHEET_PICK.voltgentIR = (lines) => {
+    const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    const SET = /^V[A-Z]*\d[A-Z0-9.\-]*-S5$/, HEAD = /^Industrial Range \| Powered by \S.*$/;
+    if (!SET.test(L[0] || "") || !HEAD.test(L[1] || "")) return null;
+    // Every page head: the same set over the same "Industrial Range" line (three pages).
+    const heads = L.map((l, i) => (HEAD.test(l) ? i : -1)).filter((i) => i > 0);
+    if (heads.length < 3 || heads.some((i) => L[i - 1] !== L[0] || L[i] !== L[1])) return null;
+    // the record's line: the set as the sheet prints it (unique per set; the "Industrial Range" line is every sheet's)
+    o.genset = L[0]; o.setLine = L[0];
+    for (const i of heads) { keep(i - 1); keep(i); }
+    const S = [[/^General Characteristics$/, "genset"], [/Engine Data$/, "engine"], [/^(\S+ )?Alternator Data$/, "alternator"], [/Control Module-/, null], [/Dimensions & Weights/, null]];
+    const D = [
+      ["genset", "pf", /^Power Factor \(Cos Phi\)$/], ["genset", "phase", /^Phase$/], ["genset", "voltage", /^Standard Voltage \(V\)$/],
+      ["genset", "speed", /^Rated Speed \(rpm\)$/],
+      ["engine", "engType", /^Engine type$/], ["engine", "gov", /^Governor type$/], ["engine", "asp", /^Aspiration type$/],
+      ["engine", "cyl", /^Number of cylinders and arrangement$/], ["engine", "bore", /^Bore and stroke \(mm\*mm\)$/, "mm"],
+      ["engine", "disp", /^Displacement \(L\)$/, "L"], ["engine", "cooling", /^Cooling system$/], ["engine", "compr", /^Compression Ratio$/],
+      ["engine", "fuel", /^Fuel Consumption @100% load PRP \(L\/H\)$/, "L/H"], ["engine", "fuel75", /^Fuel Consumption @75% load PRP \(L\/H\)$/, "L/H"],
+      ["engine", "fuel50", /^Fuel Consumption @50% load PRP \(L\/H\)$/, "L/H"],
+      ["engine", "intakeAir", /^Intake air flow \(L\/S\)$/, "L/S"], ["engine", "coolAir", /^Cooling air flow \(L\/S\)$/, "L/S"],
+      ["engine", "exhTemp", /^Maximum exhaust temperature （ ?°C ?）$/, "°C"], ["engine", "exhFlow", /^Exhaust gas flow （ ?L\/S ?）$/, "L/S"],
+      ["engine", "backPress", /^Maximum allowed back pressure \(kPa\)$/, "kPa"], ["engine", "starterKw", /^Starting power\(kW\)$/, "kW"],
+      ["engine", "elecv", /^Auxiliary voltage \(Vdc\)$/, "Vdc"],
+      ["engine", "oil", /^Engine oil capacity \(L\)$/, "L"], ["engine", "coolant", /^Total coolant capacity \(L\)$/, "L"],
+      ["alternator", "altPhase", /^Number of phase$/], ["alternator", "poles", /^Poles$/], ["alternator", "insul", /^Insulation$/],
+      ["alternator", "ip", /^Enclosure\(according IEC-34-5\)$/], ["alternator", "excit", /^Excitation system$/],
+      ["alternator", "avr", /^Voltage regulator$/], ["alternator", "bearing", /^No\. of bearings$/],
+    ];
+    const unit = new Map(D.filter((d) => d[3]).map((d) => [d[1], d[3]]));
+    const got = sheetLabels(L, D.map(([part, key, label]) => ({ part, key, label })), S, keep, o.notes);
+    o.specs.push(...got.map((sp) => (unit.has(sp.key) && /^\d+(\.\d+)?(\*\d+(\.\d+)?)?$/.test(sp.value) ? { ...sp, unitCell: unit.get(sp.key) } : sp)));
+    // A cut aspiration cell ("| Aspiration type | Turbocharged and" + …): kept as written, as the first format (CUT_JOIN_LINES, K1).
+    const ai = L.map((l, i) => (/^\| Aspiration type \| /.test(l) ? i : -1)).filter((i) => i >= 0);
+    const cutAsp = o.notes.findIndex((x) => x[0] === "ô bị cắt" && x[1] === "asp");
+    if (ai.length === 1 && cutAsp >= 0 && cellsOf(L[ai[0]]).length === 2 && !o.specs.some((sp) => sp.key === "asp")) {
+      keep(ai[0]); o.specs.push({ key: "asp", label: "Aspiration type", value: cellsOf(L[ai[0]])[1] }); o.notes.splice(cutAsp, 1);
+    }
+    // "| ◼ Emission: Stage V | ◼" (a mark glyph before the label, or none): the stage as written.
+    const ei = L.findIndex((l) => l.startsWith("|") && cellsOf(l).some((c) => /^(\S )?Emission: Stage V$/.test(c)));
+    if (ei >= 0) { keep(ei); o.specs.push({ key: "emission", label: "Emission", value: "Stage V" }); }
+    // Power: the four label lines of the genset part, each written once.
+    const two = (re) => { const at = L.map((l, i) => (l.startsWith("|") && cellsOf(l).length === 2 && re.test(cellsOf(l)[0]) ? i : -1)).filter((i) => i >= 0); return at.length === 1 ? at[0] : -1; };
+    const lv = (re) => { const i = two(re), v = i >= 0 ? cellsOf(L[i])[1] : null; return v && /^\d+(\.\d+)?$/.test(v) ? (keep(i), +v) : null; };
+    const sa = lv(/^Standby Power \(kVA\)$/), sw = lv(/^Standby Power \(kW\)$/), pa = lv(/^Prime Power \(kVA\)$/), pw = lv(/^Prime Power \(kW\)$/);
+    o.power = {};
+    if (sa != null || sw != null) o.power.standby = { kVA: sa, kW: sw };
+    if (pa != null || pw != null) o.power.prime = { kVA: pa, kW: pw };
+    const fi = two(/^Frequency \(Hz\)$/);
+    if (fi >= 0 && /^(50|60)$/.test(cellsOf(L[fi])[1])) { o.freq = +cellsOf(L[fi])[1]; keep(fi); }
+    // Engine: "| Engine brand | RAYWIN", "| Engine model | 3D11G3/A", the same code as the summary's "| Diesel Engine | …".
+    const eb = two(/^Engine brand$/), em = two(/^Engine model$/), de = two(/^Diesel Engine$/);
+    if (em >= 0 && de >= 0 && cellsOf(L[em])[1] === cellsOf(L[de])[1]) { o.engine = cellsOf(L[em])[1]; o.line = L[em]; keep(em); keep(de); }
+    else if (em >= 0) o.notes.push(["hai dòng động cơ khác nhau", "engine", `${cellsOf(L[em])[1]} / ${de >= 0 ? cellsOf(L[de])[1] : "-"}`]);
+    if (eb >= 0) { o.brand = cellsOf(L[eb])[1]; keep(eb); }
+    // Sizes: the six title lines as written, then the set's own rows.
+    const TITLES = ["| Model | Constructure", "| Dim“A”mm | Dim“B”mm", "| Dim“C”mm | Dry", "| Weight | kg", "Fuel Tank", "Capacity L"];
+    const ti = L.findIndex((l, i) => TITLES.every((t, k) => L[i + k] === t));
+    if (ti >= 0) {
+      for (const [re, build] of [[/^Open set$/, "open"], [/^Silent set$/, "enclosed"]]) {
+        const at = L.map((l, i) => (i > ti + 5 && l.startsWith("|") && re.test(cellsOf(l)[1] || "") ? i : -1)).filter((i) => i >= 0);
+        if (at.length !== 1) continue;
+        const c = cellsOf(L[at[0]]);
+        if (c[0] !== o.genset) { o.notes.push(["dòng kích thước của tổ máy khác", "weight", L[at[0]]]); continue; }
+        if (c.length !== 7 || !c.slice(2).every((x) => /^\d+(\.\d+)?$/.test(x))) { o.notes.push(["dòng kích thước khác mẫu", "weight", L[at[0]]]); continue; }
+        for (let k = 0; k < TITLES.length; k++) keep(ti + k);
+        keep(at[0]);
+        const put = (sp) => (build === "open" ? o.specs : (o.encSpecs = o.encSpecs || [])).push({ ...sp, build });
+        put({ key: "weight", label: "Dry Weight", value: c[5], unitCell: "kg" });
+        put({ key: "tank", label: "Fuel Tank Capacity", value: c[6], unitCell: "L" });
+        // the build as the "Constructure" column writes it (genset_type, PDF câu 8 PR 2: the sheet's own words)
+        o.specs.push({ key: "gsType", label: "Constructure", value: c[1] });
+        o.notes.push(["kích thước ghi ba ô Dim A / B / C: không đọc", "dims", `${build} ${c.slice(2, 5).join(" | ")}`]);
+      }
+    }
+    // Controller: the heading "Control Module-AMF 25" and the line naming the model, "| The InteliLite AMF 25 offers: |".
+    const hi = L.findIndex((l) => l.startsWith("|") && cellsOf(l).some((c) => /^(\S )?Control Module-AMF 25$/.test(c)));
+    const ci = L.map((l, i) => (l.startsWith("|") && cellsOf(l).includes("The InteliLite AMF 25 offers:") ? i : -1)).filter((i) => i >= 0);
+    if (hi >= 0 && ci.length === 1) { o.ctl = { label: "Control Module", value: "InteliLite AMF 25", i: ci[0] }; keep(hi); keep(ci[0]); }
     o.rows = rows();
     return o;
   };

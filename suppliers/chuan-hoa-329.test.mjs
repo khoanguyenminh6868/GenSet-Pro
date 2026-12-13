@@ -87,8 +87,12 @@ test("K1 (Khoa 30/11/2026): ô nạp khí bị cắt không còn nhận turbo t�
 test("K1: CUT_JOIN_LINES ghép phần còn lại từ dòng kế của CHÍNH tệp nguồn (đúng dòng nguyên văn)", () => {
   // 38 ô = 40 ô o-cut cũ trừ aosif n1026 / n1032 (dòng kế "| Air | Recommended minimum" xen chữ ô khác: chưa chuẩn).
   // PDF đợt 1 (12/12/2026): 14 ô voltgent của bảng "[EN]" cũ → 138 ô của các tờ đọc lại (số tờ mới): 24 + 138 = 162.
-  assert.equal(CUT_JOIN_LINES.length, 162);
-  assert.equal(new Set(CUT_JOIN_LINES.map((e) => `${e.s}|${e.n}`)).size, 162);
+  // PDF câu 8 PR 3 (13/12/2026): +100 ô voltgent cắt kiểu khác ("Turbocharger and" + "intercooled", "Turbocharged with" + "air to air
+  // intercooled", …; quét mọi tờ): 162 + 100 = 262. n1130 "Turbochanger&" và n1230 "Turbo-Charged," + "Aircooler" không có (chờ Khoa).
+  assert.equal(CUT_JOIN_LINES.length, 262);
+  assert.equal(new Set(CUT_JOIN_LINES.map((e) => `${e.s}|${e.n}`)).size, 262);
+  for (const n of [1130, 1230]) assert.ok(!CUT_JOIN_LINES.some((e) => e.s === "voltgent" && e.n === n), `n${n}`);
+  assert.deepEqual(cutJoinOf("voltgent", 1232, "Aspiration type", "Turbocharger and"), { value: "turbo_aftercooled", joined: "intercooled" });
   for (const e of CUT_JOIN_LINES) {
     const label = e.s === "voltgent" ? "Aspiration type" : "Aspiration";
     const r = cutJoinOf(e.s, e.n, label, e.cell);
