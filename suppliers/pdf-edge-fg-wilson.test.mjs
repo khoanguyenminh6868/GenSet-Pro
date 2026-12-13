@@ -89,6 +89,19 @@ test("dung tích tròn một chữ số ('12.5 (762.8)', '61.1 (3730)') để tr
   assert.equal(notes.filter((x) => C.isSheetNo(x.n) && /tròn một chữ số/.test(x.reason)).length, 78);
 });
 
+test("kích thước số thập phân chỉ cho fg-wilson: tờ NCC khác giữ luật cũ (westinpower n1001 TP2500T '6010mm*2200mm*2783.5mm' không đọc, như main)", () => {
+  const W = JSON.parse(fs.readFileSync(path.join(ROOT, "cn", "westinpower.json"), "utf8"));
+  const t = W.specTables.find((x) => x.n === 1001);
+  assert.ok(t.rows.some((l) => l.includes("6010mm*2200mm*2783.5mm")));
+  const w = C.fromSupplier(W).filter((o) => o.n === 1001);
+  assert.ok(w.length >= 1);
+  // (the sheet's silent size "12000mm*3200mm*3670mm" is read, as on main)
+  for (const o of w) {
+    const dims = [...o.specs, ...(o.encSpecs || [])].filter((x) => x.key === "dims").map((x) => x.value);
+    assert.deepEqual(dims, ["12000mm*3200mm*3670mm"], o.model);
+  }
+});
+
 test("không nạp: P40-4S (động cơ khác web), P26-3S (web không có bản ghi), P400-3 (tờ tiếng Tây Ban Nha), P500-3 (tờ in P500-3_SA)", () => {
   for (const g of ["P40-4S", "P26-3S", "P400-3", "P500-3", "P500-3_SA"]) assert.ok(!sheets.some((t) => t.title === `Datasheet: ${g}`), g);
 });

@@ -5997,7 +5997,9 @@
       if (r != null && (r < 2 || r > 60)) { if (specs.includes(sp)) drop(sp, `${r.toFixed(1)} kg/kVA`); else { o.encSpecs.splice(o.encSpecs.indexOf(sp), 1); note(null, "tờ: số trái luật kiểm chéo", `weight ${sp.value}: ${r.toFixed(1)} kg/kVA`); } }
     }
     for (const sp of [...one("dims"), ...(o.encSpecs || []).filter((x) => x.key === "dims")]) {
-      const xs = (String(sp.value).match(/\d+(?:\.\d+)?/g) || []).map(Number);
+      // A decimal figure counts as one figure ONLY for fg-wilson (the rule its reader came with, pdf-edge); the other sheets keep the
+      // check as before (gộp main 13/12/2026: westinpower n1001 "6010mm*2200mm*2783.5mm" of #1628 would otherwise change).
+      const xs = (String(sp.value).match(rec.supplierId === "fg-wilson" ? /\d+(?:\.\d+)?/g : /\d+/g) || []).map(Number);
       if (xs.length !== 3 || xs.some((x) => x < 300 || x > 16000)) { if (specs.includes(sp)) drop(sp, "kích thước ngoài 300–16000 mm"); else { o.encSpecs.splice(o.encSpecs.indexOf(sp), 1); note(null, "tờ: số trái luật kiểm chéo", `dims ${sp.value}`); } }
     }
     const cyl = one("cyl")[0], bore = one("bore")[0], disp = one("disp")[0];
