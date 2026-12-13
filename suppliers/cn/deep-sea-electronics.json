@@ -11224,6 +11224,7 @@
         "Analogue Input A to F (Digital)",
         "Calibration Fault",
         "Charge Alt Failure | IEEE 37.2 – 27 DC Undervoltage Relay",
+        "The module detected that the output voltage of the charge alternator had fallen below the Charge Alternator Warning Trip level for the configured delay timer.",
         "Coolant Temp High | IEEE C37.2 – 26 Apparatus Thermal Device",
         "DC Battery High Voltage | IEEE 37.2 – 59 DC Overvoltage Relay",
         "DC Battery Low Voltage | IEEE 37.2 – 27 DC Undervoltage Relay",
