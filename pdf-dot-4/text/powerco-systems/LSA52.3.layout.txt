@@ -1,0 +1,720 @@
+           LSA 52.3
+
+           Low Voltage Alternator - 4 poles
+
+1860 to 2750 kVA - 50 Hz / 2230 to 3400 kVA - 60 Hz
+                              Electrical and mechanical data
+LSA 52.3
+
+The best of performance
+
+The Leroy-Somer TM LSA 52.3 alternator has been designed to offer you the best power generation performances.
+With its meticulous design and optimized architecture, the LSA 52.3 strikes the perfect balance between compactness, reliability,
+performance and longevity.
+Whatever your application, the Leroy-Somer TM LSA 52.3 alternator will meet your needs and will adapt to all situations.
+
+Standards
+
+The Leroy-Somer TM LSA 52.3 alternator meets all key international standards and regulations, including IEC 60034,
+NEMA MG 1.32-33, ISO 8528-3, CSA C22.2 n°100-14 and UL 1446 (UL 1004 on request). Also compliant with IEC 61000-6-2,
+IEC 61000-6-3, IEC 61000-6-4, VDE 0875G, VDE 0875N and EN 55011, group 1 class A for European zone.
+
+The Leroy-Somer TM LSA 52.3 alternator can be integrated in EC marked generator set, and bears EC, UKCA and CMIM markings.
+It is designed, manufactured and marketed in an ISO 9001 and ISO 14001 quality assurance environment.
+
+Electrical characteristics and performances
+
+   ● Class H insulation
+   ● 2/3 pitch winding, standard 6-wire (6S)
+   ● Voltage range:
+
+      - 50 Hz: 380V - 400V - 415V
+      - 60 Hz: 440V - 480V
+   ● High efficiency and motor starting capacity
+   ● Other voltages are possible with optional adapted windings:
+      - 50 Hz: 440V (no. 7), 500V (no. 9), 600V (no. 23), 690V (no. 52)
+      - 60 Hz: 380V and 416V (no. 8), 600V (no. 9), 690V (no. 22)
+
+Excitation and regulation system                                                         Regulation options
+
+                      Excitation system                                                                Mains
+                                                                                                    paralleling
+   AVR    AREP + PMI  PMG                                                      C.T.                              Remote voltage
+                                                                    Current transformer                    √      potentiometer
+   D550   Standard    Option
+                                                                        for paralleling                                    √
+
+                                                                                 √
+
+3-phase sensing is included as a standard with digital regulators.
+
+Protection system and options
+
+   ● Degree of protection: IP 23
+   ● Complete winding protection for clean environments with relative humidity ≤ 95 %, including indoor marine environments
+   ● Options:
+
+      - Filters on air inlet (derating 5%)
+      - Filters on air inlet and air outlet (IP 44) (derating 10%)
+      - Reinforced winding protection for harsh environments and relative humidity greater than 95% (derating 6%)
+      - Space heater
+      - Protection or metering CTs
+      - Thermal protection for stator winding and/or bearings (PT100)
+
+Mechanical construction
+
+   ● Compact and rigid assembly to better withstand generator vibrations
+   ● Steel frame
+   ● Cast iron flanges and shields
+   ● Two-bearing and single-bearing versions designed to be suitable for engines on the market
+   ● Half-key balancing
+   ● Regreasable bearings
+   ● Clockwise rotation in standard
+
+Terminal box design
+
+   ● Easy access to the voltage regulator and to the connections
+   ● Possible inclusion of accessories for paralleling, protection and measurement
+
+2
+LSA 52.3 - 1860 to 2750 kVA - 50 Hz / 2230 to 3400 kVA - 60 Hz
+
+General characteristics
+
+Insulation class                              H                              Excitation system                                 AREP + PMI
+                                                                             AVR type                                               D550
+Winding pitch                           2/3 (wind. 6S)                       Voltage regulation (*)
+                                                                             Short-circuit current                                ± 0.25%
+Number of wires                               6                              Total Harmonic Distortion THD (**) in no-load  300% (3 IN) : 10s
+                                                                             Waveform: NEMA = TIF (**)
+Protection                              IP 23                                Waveform: I.E.C. = THF (**)                            < 4%
+                                                                                                                                    < 50
+Altitude                                ≤ 1000 m                                                                                    < 2%
+
+Overspeed                               2250 R.P.M.
+
+Air flow                          2.5 m3/s (50 Hz) - 2.8 m3/s (60 Hz)
+
+(*) steady state (**) between phases
+
+Ratings 50 Hz - 1500 R.P.M.
+
+kVA / kW - P.F. = 0.8             Continuous duty/40°C  Continuous duty/40°C                   Stand-by/40°C                      Stand-by/27°C
+Duty/T°C                                   H/125°K               F/105°K                           H/150°K                            H/163°K
+Class/T°K                                                         3 ph.                              3 ph.                             3 ph.
+
+Phase                                   3 ph.
+
+Y                                 380V  400V     415V   380V                 400V  415V  380V  400V           415V          380V  400V  415V
+
+LSA 52.3 S5 kVA                   1860  1860     1860   1696                 1696  1696  1953  1953           1953          2046  2046  2046
+                                  1488  1488     1488   1357                 1357  1357  1562  1562           1562          1637  1637  1637
+                              kW  2000  2000     2000   1824                 1824  1824  2100  2100           2100          2200  2200  2200
+                                  1600  1600     1600   1459                 1459  1459  1680  1680           1680          1760  1760  1760
+LSA 52.3 S6 kVA                   2200  2200     2200   2006                 2006  2006  2310  2310           2310          2420  2420  2420
+                                  1760  1760     1760   1605                 1605  1605  1848  1848           1848          1936  1936  1936
+                              kW  2360  2360     2360   2152                 2152  2152  2478  2478           2478          2596  2596  2596
+                                  1888  1888     1888   1722                 1722  1722  1982  1982           1982          2077  2077  2077
+LSA 52.3 S7 kVA                   2560  2560     2560   2335                 2335  2335  2688  2688           2688          2816  2816  2816
+                                  2048  2048     2048   1868                 1868  1868  2150  2150           2150          2253  2253  2253
+                              kW  2750  2750     2750   2508                 2508  2508  2888  2888           2888          3025  3025  3025
+                                  2200  2200     2200   2006                 2006  2006  2310  2310           2310          2420  2420  2420
+LSA 52.3 L9 kVA
+
+                              kW
+
+LSA 52.3 L12 kVA
+
+                              kW
+
+LSA 52.3 UL16 kVA
+
+                              kW
+
+Ratings 60 Hz - 1800 R.P.M.
+
+kVA / kW - P.F. = 0.8             Continuous duty/40°C  Continuous duty/40°C                   Stand-by/40°C                      Stand-by/27°C
+Duty/T°C                                   H/125°K               F/105°K                           H/150°K                            H/163°K
+Class/T°K                                   3 ph.                 3 ph.                             3 ph.                             3 ph.
+
+     Phase
+
+Y                                 440V           480V                  440V        480V  440V        480V                   440V        480V
+
+LSA 52.3 S5 kVA                   2046           2232                  1866        2036  2149        2344                   2250        2455
+                                  1637           1786                  1493        1629  1719        1875                   1800        1964
+                              kW  2200           2400                  2007        2189  2310        2520                   2420        2640
+                                  1760           1920                  1606        1751  1848        2016                   1936        2112
+LSA 52.3 S6 kVA                   2420           2640                  2207        2408  2541        2772                   2662        2904
+                                  1936           2112                  1766        1926  2033        2218                   2130        2323
+                              kW  2596           2832                  2368        2583  2726        2974                   2855        3115
+                                  2077           2266                  1894        2066  2181        2379                   2284        2492
+LSA 52.3 S7 kVA                   2850           3250                  2599        2964  2993        3413                   3135        3575
+                                  2280           2600                  2079        2371  2394        2730                   2508        2860
+                              kW  3100           3400                  2827        3101  3255        3570                   3410        3740
+                                  2480           2720                  2262        2481  2604        2856                   2728        2992
+LSA 52.3 L9 kVA
+
+                              kW
+
+LSA 52.3 L12 kVA
+
+                              kW
+
+LSA 52.3 UL16 kVA
+
+                              kW
+
+                                                                                                                                                 3
+LSA 52.3 - 1860 to 2750 kVA - 50 Hz / 2230 to 3400 kVA - 60 Hz
+
+Efficiencies 400V - 50 Hz (--- P.F.: 0.8) (— P.F.: 1)
+
+    %                       LSA 52.3 S5                                        %                      LSA 52.3 L9
+   98.0                                                                       98.0
+                     97.35  97.45          97.29 97.19                                         97.32        97.48          97.36 97.27
+   97.5                                                                       97.5                                         96.19 96.03
+                     96.52  96.42          96.05 95.86                                         96.56        96.52
+   97.0                                                                       97.0
+                     50%    75%            100%                                                50%          75%              100%
+   96.5                                  Load - % kWe                         96.5                                         Load - % kWe
+   96.07                                                                        95.93
+   96.0                                                                                                                      97.32 97.24
+                                                                              96.0
+   95.5                                                                                                                      96.20 96.04
+             95.43                                                            95.5
+                                                                                        95.35
+   95.0
+                                                                              95.0
+   94.5
+                                                                              94.5
+   94.0
+         25%                                                                  94.0
+                                                                                   25%
+
+    %                       LSA 52.3 S6                                        %                      LSA 52.3 L12
+   98.0                                                                       98.0
+                     97.40  97.42                                             97.5             97.18        97.41
+   97.5
+                                                          97.20 97.09         97.0
+   97.0                                                                       96.5
+                                                                                               96.46        96.48
+   96.5                                                                       96.0
+   96.27             96.54  96.34                                             95.63
+   96.0                                                                       95.5
+                                                          95.90
+   95.5 95.60                                                                 95.0
+   95.0                                                          95.69                  95.09
+
+   94.5              50%    75%            100%                               94.5             50%          75%               100%
+         25%                             Load - % kWe                                                                      Load - % kWe
+                                                                              94.0
+    %                       LSA 52.3 S7                                       93.5                    LSA 52.3 UL16          97.04 96.98
+   98.0
+                                                                                    25%               97.06                  95.88 95.73
+   97.5
+                     97.39  97.46                         97.27 97.17          %               96.71
+   97.0                                                                       97.5
+                                                                              97.0             95.96        96.12
+   96.5                                                                       96.5
+   96.17             96.56  96.43                                             96.0
+   96.0                                                                       95.5
+                     50%    75%            96.02 95.83                        95.0             50%          75%            100%
+   95.5                                                                       94.76
+              95.54                        100%                               94.5
+                                         Load - % kWe                         94.0 94.21
+   95.0                                                                       93.5
+                                                                              93.0
+   94.5                                                                       92.5
+         25%
+                                                                                    25%
+
+                                                                                                                           Load - % kWe
+
+Reactances (%). Time constants (ms) - Class H / 400 V
+
+   Kcc Short-circuit ratio                                               S5    S6               S7     L9            L12   UL16
+    Xd Direct-axis synchronous reactance unsaturated                    0.35  0.32             0.35   0.39           0.42   0.51
+    Xq Quadrature-axis synchronous reactance unsaturated                367   380              376    344            313    267
+   T’do No-load transient time constant                                 187   194              192    175            160    136
+    X’d Direct-axis transient reactance saturated                       2760  2760             2870   2990           2760  2920
+    T’d Short-circuit transient time constant                           28.7  30.9             28.9   26.1           23.6   20.3
+    X”d Direct-axis subtransient reactance saturated                    254   264              260    267            245    261
+    T”d Subtransient time constant                                       15   16.4             14.8   13.2           12.1   10.5
+    X”q Quadrature-axis subtransient reactance saturated                 23    23               22     22             13     14
+    X0 Zero sequence reactance                                          15.6  16.9             15.4   13.7           12.5   10.8
+    X2 Negative sequence reactance saturated                             2.3   2.5              2.6    2.5            2.7    2.6
+     Ta Armature time constant                                          15.3  16.7             15.1   13.4           12.3   10.6
+                                                                         28    28               28     28             29     30
+Other class H/400 V data
+                                                                         1.2   1.2              1.2    1.2            1.3    1.4
+  io (A) No-load excitation current                                      4.4   4.7              4.6    4.4            4.1    3.9
+  ic (A) On-load excitation current                                      45    47               47     44             42     38
+  uc (V) On-load excitation voltage                                      15    15               17     20             24     26
+    kW No-load losses                                                    68    76              79.5   79.2            81    100
+    kW Heat dissipation
+
+4
+LSA 52.3 - 1860 to 2750 kVA - 50 Hz / 2230 to 3400 kVA - 60 Hz
+
+Transient voltage variation at load inrush: 400V - 50 Hz
+
+                    0                  kVA at P.F. = 0.8                                                       0                        kVA at P.F. = 0.6
+               0%                                                                                         0%
+               5%      1000 2000 3000 4000 5000 6000 7000 8000                                            5%      1000 2000 3000 4000 5000 6000 7000 8000
+              10%                                                                                        10%
+Voltage dip   15%                                        UL16                               Voltage dip  15%                                                                                        UL16
+              20%                                     L12                                                20%                                                                                   L12
+              25%                                                                                        25%                                                                             L9
+              30%                  S5             L9                                                     30%                                                         S5 S6 S7
+              35%                        S6  S7                                                          35%
+              40%                                                                                        40%
+                                                                                                         45%
+                                                                                                         50%
+
+                    0                    kVA at P.F. = 0                                                       0                  kVA at P.F. = 0.4
+               0%                                                                                         0%
+               5%      1000 2000 3000 4000 5000 6000 7000 8000                                            5%      1000 2000 3000 4000 5000 6000 7000 8000
+              10%                                                                                        10%
+Voltage dip   15%                                                                           Voltage dip  15%                                UL16
+              20%                                                                                        20%
+              25%                  S5                       UL16                                         25%      S5                    L12
+              30%                        S6                                                              30%             S6       L9
+              35%                                       L12                                              35%                 S7
+              40%                                 L9                                                     40%
+              45%                            S7                                                          45%
+              50%                                                                                        50%
+
+Transient voltage variation at load rejection: 400V - 50 Hz
+
+Voltage rise  40%            kVA at P.F. = 0.8
+              35%
+              30%                                        S6
+              25%                                              S7
+              20%                                                    L9
+              15%
+              10%                          S5 L12
+               5%                                                               UL16
+               0%
+                       1000  2000  3000      4000                                     5000
+                    0
+
+                                                                                                                                                  5
+LSA 52.3 - 1860 to 2750 kVA - 50 Hz / 2230 to 3400 kVA - 60 Hz
+
+Efficiencies 480V - 60 Hz (--- P.F.: 0.8) (— P.F.: 1)
+
+   %                    LSA 52.3 S5                              %                     LSA 52.3 L9
+   98.0                                                         98.0
+                                                                                                              97.41
+   97.5                 97.47          97.39 97.32              97.5                                                       97.42 97.38
+                                       96.36 96.23                                                                         96.41 96.29
+   97.0          97.22                                                          97.09
+                                       100%
+   96.5                              Load - % kWe               97.0
+
+   96.0                 96.60                                   96.5                         96.61
+   95.60
+   95.5          96.51                                          96.0            96.49
+
+   95.0 95.10                                                   95.5   95.00
+   94.5                                                         95.40
+                                                                95.0
+   94.0
+                                                                94.5
+   93.5
+         25%                                                    94.0
+
+                 50%    75%                                     93.5            50%          75%                             100%
+                                                                     25%                                                   Load - % kWe
+
+   %                    LSA 52.3 S6                             %                      LSA 52.3 L12                          97.35 97.29
+   98.0                                                         98.0
+                                                                                                                             96.33 96.20
+   97.5          97.31  97.47          97.35 97.27              97.5                         97.38
+                                       96.22 96.08
+                                                                                97.08
+                                       100%
+   97.0                              Load - % kWe               97.0
+
+   96.5                                97.31 97.21              96.5                         96.55
+                                       96.18 96.01
+                 96.50  96.50                                   96.0            96.43
+                                       100%
+   96.0   95.30                      Load - % kWe               95.5   94.88
+   95.90                                                        95.35
+   95.5                                                         95.0
+
+   95.0                                                         94.5
+
+   94.5                                                         94.0
+
+   94.0          50%    75%                                     93.5            50%          75%                             100%
+        25%                                                          25%                                                   Load - % kWe
+
+   %                    LSA 52.3 S7                             %                      LSA 52.3 UL16                         97.01 96.97
+   98.0                                                         98.0
+                                                                                                                             95.94 95.83
+   97.5          97.33  97.46                                                                96.97
+
+                                                                97.0            96.49
+
+   97.0
+
+   96.5                                                         96.0                         96.10
+
+                 96.58  96.53                                                   95.83
+
+   96.0   95.40                                                 95.0   93.81
+   95.99                                                        94.28
+   95.5                                                         94.0
+
+   95.0                                                         93.0
+
+   94.5
+
+   94.0          50%    75%                                     92.0            50%          75%                           100%
+        25%                                                          25%
+
+                                                                                                                           Load - % kWe
+
+Reactances (%). Time constants (ms) - Class H / 480 V
+
+   Kcc Short-circuit ratio                                 S5              S6    S7     L9                           L12   UL16
+    Xd Direct-axis synchronous reactance unsaturated      0.35            0.32  0.35   0.39                          0.40   0.49
+    Xq Quadrature-axis synchronous reactance unsaturated  367             380   376    344                           331    275
+   T’do No-load transient time constant                   187             194   192    175                           169    140
+    X’d Direct-axis transient reactance saturated         2760            2760  2870   2990                          2760  2920
+    T’d Short-circuit transient time constant             28.7            30.9  28.9   26.1                           25    20.9
+    X”d Direct-axis subtransient reactance saturated      254             265   260    267                           245    261
+    T”d Subtransient time constant                         15             16.4  14.8   13.2                          12.8   10.8
+    X”q Quadrature-axis subtransient reactance saturated   23              23    22     22                            13     14
+    X0 Zero sequence reactance                            15.6            16.9  15.4   13.7                          13.2   11.1
+    X2 Negative sequence reactance saturated               2.3             2.6   2.6    2.5                           2.9    2.7
+     Ta Armature time constant                            15.3            16.7  15.1   13.4                           13     11
+                                                           28              28    28     28                            29     30
+Other class H/480 V data
+                                                           1.1             1.1   1.2    1.2                           1.2    1.3
+  io (A) No-load excitation current                        4.2             4.5   4.5    4.2                           4.2    3.7
+  ic (A) On-load excitation current                        43              46    45     43                            42     36
+  uc (V) On-load excitation voltage                        21              21    24     28                            33     36
+    kW No-load losses                                      73              82    86     87                            96    120
+    kW Heat dissipation
+
+6
+LSA 52.3 - 1860 to 2750 kVA - 50 Hz / 2230 to 3400 kVA - 60 Hz
+
+Transient voltage variation at load inrush: 480V - 60 Hz
+
+                             kVA at P.F. = 0.8                                                                                                         kVA at P.F. = 0.6
+
+                   0   2000        4000        6000        8000                        10000                                                  0  2000  4000  6000         8000                    10000
+
+              0%                                                                                           0%
+
+Voltage dip    5% 5%                                                                          Voltage dip
+
+                                                                                                                                         10%
+              10%
+
+                                                                                                                                         15%
+
+              15% 20%
+
+              20%                                                                                          25%
+
+              25% UL16 30%                                                                                                                                                                  UL16
+                                                                                                                                                                                       L12
+                                                                    L12                                    35%                                               S5 S7 L9
+                                                                                                                                                                    S6
+              30%                              S5 S7       L9
+
+                                                                                                           40%
+
+              35% S6 45%
+
+              40%                                                                                          50%
+
+                             kVA at P.F. = 0                                                                                                           kVA at P.F. = 0.4
+
+                    0  2000        4000        6000        8000                        10000                     0                               2000  4000  6000         8000                    10000
+               0%                                                                                           0%
+Voltage dip    5%                                                                             Voltage dip   5%                                                                              UL16
+              10%                                                                                          10%                                                                         L12
+              15%                                               L9       UL16                              15%                                               S5 S7 L9
+              20%                                          S7       L12                                    20%                                                      S6
+              25%                                                                                          25%
+              30%                              S5                                                          30%
+              35%                                    S6                                                    35%
+              40%                                                                                          40%
+              45%                                                                                          45%
+              50%                                                                                          50%
+
+Transient voltage variation at load rejection: 480V - 60 Hz
+
+Voltage rise  40%            kVA at P.F. = 0.8
+              35%
+              30%                                         S6
+              25%                                               S7
+              20%                                                     L9
+              15%
+              10%                           S5 L12
+               5%                                                                UL16
+               0%
+                       1000  2000        3000        4000           5000               6000
+                    0
+
+                                                                                                                                                                                                  7
+LSA 52.3 - 1860 to 2750 kVA - 50 Hz / 2230 to 3400 kVA - 60 HzShort-circuit at generator terminals
+Short-circuit curves at rated speed (star connection Y)
+
+                                                                Isc (short-circuit current /In)
+
+LSA 52.3 S5
+
+                                                                                    Time (seconds)
+
+                                                   Isc (short-circuit current /In)
+
+LSA 52.3 S6  Short-circuit at generator terminals
+
+                                                                                    Time (seconds)
+
+                                                   Isc (short-circuit current /In)
+
+LSA 52.3 S7  Short-circuit at generator terminals
+
+                                                                                    Time (seconds)
+
+            Symetrical phase to neutral short-circuit
+            Symetrical two-phase short-circuit
+            Symetrical three-phase short-circuit
+            Thermal limit curve
+
+8
+LSA 52.3 - 1860 to 2750 kVA - 50 Hz / 2230 to 3400 kVA - 60 HzShort-circuit at generator terminals
+Short-circuit curves at rated speed (star connection Y)
+
+                                                                Isc (short-circuit current /In)
+
+LSA 52.3 L9
+
+                                                                                      Time (seconds)
+
+                                                     Isc (short-circuit current /In)
+
+LSA 52.3 L12   Short-circuit at generator terminals
+
+                                                                                      Time (seconds)
+
+                                                     Isc (short-circuit current /In)
+
+LSA 52.3 UL16  Short-circuit at generator terminals
+
+Symetrical phase to neutral short-circuit                                             Time (seconds)
+Symetrical two-phase short-circuit                                                                                                                9
+Symetrical three-phase short-circuit
+Thermal limit curve
+LSA 52.3 - 1860 to 2750 kVA - 50 Hz / 2230 to 3400 kVA - 60 Hz
+
+Single-bearing dimensions
+
+                                                    LP (Lifting points)                                                                                  1062
+                                                                                                                                                         850
+                                  Lh                       825                     36 Mandatory free                                                     ß                         XBG holes Ø S
+                                                                                          space for air inlet                                                                      equid. on Ø M
+
+        AH                                  Xg                                       300                                     Cable                                                 Cable
+                                                                                                                              outlet                                               outlet
+                                                        Power + auxiliary                  Air                                                                                     option
+                                                                                          inlet                              Access
+                           Air                                                                                               to AVR          Option                  Standard          1007
+                          outlet                                                   180 (with PMG                                                         ROTATION
+                                                                                             option)
+                                                                                                                                                                                   486.5
+                                                                                                                                                                                               1511
+
+Ø 1008                                              GC                                                       Ø 332               518
+    Ø N f8
+          Ø BX                                                                                                                                                                         0500 -1
+              750
+                                                 2xM12                                                                           237.5
+
+     Air             53           220                      220           54        Air                               X holes Ø Y                                   R504            35     4
+    outlet         266                  60
+                                                 A                       311       inlet                             equid. on Ø U           140            610          140
+                      410
+                                                 L                                                                                                          910
+
+                                                B               60
+                                                  4x Ø 33         4x M24 x2
+
+Dimensions (mm) and weight (kg)                                                                                                                          Coupling
+
+Type                              L                 B        A                Lh                               LP        Xg*                Weight*                Flange S.A.E. 0              00
+                                                           1077              814                             1067.5      175                  3748
+LSA 52.3 S5/S6             1683                  750       1077              814                             1067.5      194                  3996       Flex plate S.A.E. 24                   X
+                                                           1277              1014                            1067.5      64                   4446
+LSA 52.3 S7                1683                  750       1277              1014                            1067.5      106                  4944       Flex plate S.A.E. 21                   X
+                                                           1427              1164                            1412.5      389                  5751
+LSA 52.3 L9                1883                  950                                                                                                     Flex plate S.A.E. 18 X                 X
+                                                                S
+LSA 52.3 L12               1883                  950            14
+                                                                14
+LSA 52.3 UL16              2033                  1100
+
+* Values for S.A.E. 0/18
+
+Flange (mm)                                                                                                         Flex plate (mm)
+
+S.A.E.             N                M               XBG                         β°                                   S.A.E.             BX           U             X           Y          AH
+                                  679.5              16                       11°15’
+    0              647.7          850.9              16                       11°15’                                 24          733.4               692.1         12          21           0
+
+    00             787.4                                                                                             21          673.1               641.3         12          18           0
+
+                                                                                                                     18          571.5               542.9         6           18         15.8
+
+Torsional analysis data
+
+                                  Xr
+
+                                                                                                                                        J1           J2                J3
+
+                                                                                                                                        k1           k2                  k3
+
+Ø 130                                                                                                                                   FAN          MAGNET WHEEL        EXCITER
+    Ø 150
+       (UL16)
+              Ø 182
+                   Ø 220
+                      (UL16)
+                                   Ø 210
+                                           Ø 225
+                                               (UL16)
+                                                                            Ø 220
+                                                                                       Ø 200
+                                                                                          (UL16)
+                                                                                          Ø 140
+                                                                                                      Ø 110
+
+                                                    Lr
+
+Centre of gravity: Xr (mm), Rotor length:                Lr (mm), Weight: M        (kg),                                                                 Torsional rigidity
+Moment of inertia: J (kgm2) : (4J = MD2)
+                                                                    S.A.E. 21        J                              Type S.A.E.              [Nm/rad]                              (kg.m2)
+                                                            Xr Lr M                 43.1
+Flex plate                            S.A.E. 18            702 1689 1412            46.6                                                k1           k2            k3          J1 J2 J3
+                                                           725 1689 1505            51.9
+Type                      Xr Lr M J                        794 1889 1697             59                             S5/S6 18 5.47 10E7 2.98 10E7 1.60 10E7 9.5 31.1 1.5 21 6.66 10E7 2.98 10E7 1.60 10E7 10.4 31.1 1.5
+                                                           843 1889 1883            69.4
+LSA 52.3 S5/S6 718 1689 1408 42.2                          937 2039 2192
+
+LSA 52.3 S7               741 1689 1501 45.7                                                                        S7 18 5.47 10E7 2.92 10E7 1.68 10E7 9.5 34.7 1.4 21 6.66 10E7 2.92 10E7 1.68 10E7 10.4 34.7 1.4
+
+LSA 52.3 L9               810 1889 1693 51                                                                          L9 18 5.47 10E7 2.83 10E7 1.52 10E7 9.5 40 1.6 21 6.66 10E7 2.83 10E7 1.52 10E7 10.4 40 1.6
+
+LSA 52.3 L12 859 1889 1879 58.1
+
+LSA 52.3 UL16 954 2039 2188 68.5                                                                                    L12 18 5.47 10E7 2.71 10E7 1.67 10E7 9.5 47.2 1.4 21 6.66 10E7 2.71 10E7 1.67 10E7 10.4 47.2 1.4
+
+                                                                                                                    UL16 18 5.47 10E7 2.56 10E7 1.68 10E7 9.5 57.6 1.4 21 6.66 10E7 2.56 10E7 1.68 10E7 10.4 57.6 1.4
+
+NOTE : Dimensions are for information only and may be subject to modifications. Contractual 2D drawings can be downloaded from the Nidec
+Power website, 3D drawing files are available upon request.
+The torsional analysis of the transmission is imperative. All values are available upon request.
+
+10
+LSA 52.3 - 1860 to 2750 kVA - 50 Hz / 2230 to 3400 kVA - 60 Hz
+
+Two-bearing dimensions                                       LP (Lifting points)                            36 Mandatory free                                1062
+                                                                          825                                     space for air inlet                        850
+                                  Lh
+
+                                             Xg              Power + auxiliary                              300                 Cable                                               Cable
+                                                                                                                                 outlet                                             outlet
+                         Air                                                                                     Air                                                                option
+                        outlet                                                                                  inlet           Access
+                                                                                                                                to AVR           Option                  Standard                   1007
+
+Ø 150 m6                                                                                                                                                     ROTATION              16x M12
+             750                                                                                                                                                   Ø 850.9
+                                                                                                            180 (with PMG                                                                       486.5
+                                                                                                                      option)                                                                           1511
+
+                                                         GC                                                        Ø 332        518                                                     22°30'
+
+                                                             2xM12                                                              237.5                                                           35 0500 -1
+
+                 Air      53    220                                    220        54                        Air              Ø 787.4 f8                               R504                          4
+                outlet  266           60                                                                                                           140
+                                                        A                           311                     inlet                                            610               140
+                     7     410                           L
+                                                                                                                                                             910
+                 250                             B
+
+                                                   4x Ø 33             60
+                                                                         4x M24 x2
+
+Dimensions (mm) and weight (kg)
+
+Type                                      L                         B                   A                                 Lh               LP                     Xg                Weight
+
+LSA 52.3 S5/S6                          1683                 750                      1077                                814              1067.5                 179                3742
+LSA 52.3 S7                             1683                                                                                                                                         3990
+LSA 52.3 L9                             1883                 750                      1077                                814              1067.5                 197                4441
+LSA 52.3 L12                            1883                                                                                                                                         4939
+LSA 52.3 UL16                           2033                 950                      1277                                1014             1067.5                 68                 5691
+
+                                                             950                      1277                                1014             1067.5                 109
+
+                                                             1100                     1427                                1164             1412                   392
+
+Torsional analysis data                                                                                                         J1                 J2                  J3
+
+                              Xr
+        320
+
+                                                                                                                                k1                 k2                  k3
+
+Ø 150                                                                                                                           FAN              MAGNET WHEEL          EXCITER
+         Ø 160
+                  Ø 182
+                                  Ø 210
+                                                                           Ø 220
+                                                                                         Ø 140
+                                                                                                     Ø 110
+
+                                                 Lr
+
+Centre of gravity: Xr (mm), Rotor length: Lr (mm), Weight: M (kg),                                                                             Torsional rigidity                  (kg.m2)
+Moment of inertia: J (kgm2) : (4J = MD2)                                                                                        [Nm/rad]
+
+Type                            Xr                   Lr             M               J                                 k1               k2                k3                J1       J2          J3
+                                                                                                                   1.79 E+7
+LSA 52.3 S5/S6                  977.3            1917               1357          40.5                             1.79 E+7     3.79 E+7                1.60 E+7       7.8          31.1        1.5
+                                                                                                                   1.79 E+7
+LSA 52.3 S7                     999.9            1917               1450            44                             1.79 E+7     3.68 E+7                1.68 E+7       7.8          34.7        1.5
+                                                                                                                   1.79 E+7
+LSA 52.3 L9                     1069.1           2117               1642          49.4                                          3.54 E+7                1.51 E+7       7.8          40          1.6
+
+LSA 52.3 L12                    1116.4           2117               1827          56.5                                          3.36 E+7                1.67 E+7       7.8          47.2        1.5
+
+LSA 52.3 UL16                   1204.1           2267               2114          66.6                                          3.13 E+7                1.32 E+7       7.8          57.5        1.3
+
+NOTE : Dimensions are for information only and may be subject to modifications. Contractual 2D drawings can be downloaded from the Nidec
+Power website, 3D drawing files are available upon request.
+The torsional analysis of the transmission is imperative. All values are available upon request.
+
+                                                                                                                                                                                                                         11
+                     www.nidecpower.com
+
+Connect with us at:  © 2025 Moteurs Leroy-Somer SAS. The information contained in this brochure is for guidance only and
+                     does not form part of any contract. The accuracy cannot be guaranteed as Moteurs Leroy-Somer SAS
+                     have an ongoing process of development and reserve the right to change the specification of their products
+                     without notice.
+                     Moteurs Leroy-Somer SAS. Headquarters: Bd Marcellin Leroy, CS 10015, 16915 Angoulême Cedex 9,
+                     France. Share Capital: 32,239,235 €, RCS Angoulême 338 567 258.
+
+                                                                                                                                    5199 en - 2025.01 / q
+

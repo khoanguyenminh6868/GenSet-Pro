@@ -1,0 +1,928 @@
+        TAL 044
+
+   Low Voltage Alternator - 4 poles
+
+57 to 200 kVA - 50 Hz / 80 to 250 kVA - 60 Hz
+                   Electrical and mechanical data
+TAL 044
+
+The best of performance
+
+The Leroy-Somer TM TAL 044 alternator has been designed to offer you
+the best power generation performances. With its meticulous design and
+optimized architecture, the TAL 044 strikes the perfect balance between
+compactness, reliability, performance and longevity.
+Whatever your application, the Leroy-Somer TM TAL 044 alternator will meet
+your needs and will adapt to all situations.
+
+Standards
+
+The Leroy-Somer TM TAL 044 alternator meets all key international standards
+and regulations, including IEC 60034, NEMA MG 1.32-33, ISO 8528-3,
+CSA C22.2 n°100-14 and UL 1446 (UL 1004 on request).
+Also compliant with IEC 61000-6-2, IEC 61000-6-3, IEC 61000-6-4,
+VDE 0875G, VDE 0875N and EN 55011, group 1 class A for European zone.
+The Leroy-Somer TM TAL 044 alternator can be integrated in EC marked
+generator set, and bears EC, UKCA and CMIM markings.
+It is designed, manufactured and marketed in an ISO 9001 and ISO 14001
+quality assurance environment.
+
+Electrical characteristics and performances
+
+  ● Class H insulation
+  ● Shunt excitation
+  ● Low voltage winding:
+
+     - Three-phase 50 Hz: 220V - 240V and 380V - 415V (440V)
+                        60 Hz: 208V - 240V and 380V - 480V
+
+     - Single-phase 50 Hz: 230V
+                         60 Hz: 240V
+
+  ● 4-terminal plates in 6-wire version
+  ● Optimized performance
+
+Excitation and regulation system
+
+                           Excitation system                                 Regulation options
+
+   Three-phase   AVR       SHUNT      AREP+       PMG          ULC/US        Remote voltage             C.T.
+        6-wire                        (option)   (option)                     potentiometer  Current transformer
+                 R120      Standard                               √
+   Three-phase   R150       Option   Standard   Standard          √                    √         for paralleling
+       12-wire   R180                 Option     Option           √                    √
+                 D350       Option                                √                    √                  √
+   Single-phase  R120      Standard  Standard   Standard                                                  √*
+                 R250                 Option     Option                                √
+                 R180       Option                                                     √                  √
+                 D350                                                                  √                  √*
+                 R121       Option                                                     √
+                 R251      Standard                                                    √
+
+                            Option
+
+*: only with AREP+ or PMG
+
+Protection system and options
+
+  ● Degree of protection: IP 23
+  ● Complete winding protection for non-harsh environment with relative humidity ≤ 95%
+  ● Options:
+
+     - Three-phase 12-wire with 8-terminal plates
+     - AREP+ or PMG excitation
+     - ULc/us
+     - Customized painting (unpainted machine as standard)
+     - Space heater
+     - Flying leads
+     - Droop kit for alternator paralleling
+     - Dedicated single-phase
+     - Stator sensors
+     - Winding 8 optimized for three-phase 380V / 416V - 60Hz
+     - Reinforced winding protection for harsh environments and relative humidity greater than 95% (system 2 - 4):
+
+       for TAL 044 K apply a derating coefficient of 0.97
+
+Mechanical construction
+
+  ● Compact and rugged assembly to withstand engine vibrations
+  ● Steel frame
+  ● Aluminum flanges and shields
+  ● Single-bearing design compatible with most diesel engines
+  ● Greased for life bearings
+  ● Direction of rotation: clockwise and counterclockwise without derating
+
+Terminal box design
+
+  ● Easy access to AVR and terminals
+  ● Possibility of current transformer for parallel operation
+
+2
+TAL 044 - Three-phase 70 to 200 kVA - 50 Hz / 88 to 250 kVA - 60 Hz
+
+General characteristics
+
+Insulation class                                    H                        Excitation system 6-wire                          SHUNT         AREP+ / PMG
+                                                                                                                                                  R180
+Winding pitch                     2/3 (wind.6S - 6-wire / wind.6 - 12-wire)  AVR type                                          R120
+                                                                                                                                             AREP+ / PMG
+Number of wires                               6 (12 option)                  Excitation system 12-wire (option)                SHUNT              R180
+                                                                                                                                                  ± 0.5 %
+Protection                                      IP 23                        AVR type                                          R120
+                                                                                                                                       < 2 %
+Altitude                                      ≤ 1000 m                       Voltage regulation (**)                           ± 1 %   < 5 %
+                                                                                                                                       < 50
+Overspeed                                     2250 R.P.M.                    Total Harmonic Distortion THD (***) in no-load            < 2%
+
+Air flow 50 Hz                                0.29 m3/s                      Total Harmonic Distortion THD (***) in linear load
+
+Air flow 60 Hz                                0.34 m3/s                      Waveform: NEMA = TIF (***)
+
+AREP+/PMG Short-circuit current = 2.7 In : 5 seconds (*)                     Waveform: I.E.C. = FHT (***)
+
+(*) D350: 10 seconds (**) Steady state (***) Total harmonic distortion between phases, no-load or on-load (non-distorting)
+
+Ratings 50 Hz - 1500 R.P.M.
+
+kVA / kW - P.F. = 0.8
+
+Duty / T° C                 Continuous / 40 °C               Continuous / 40 °C                       Stand-by / 40 °C                 Stand-by / 27 °C
+
+Class / T° K                      H / 125° K                       F / 105° K                          H / 150° K                      H / 163° K
+
+   Phase                          3 ph.             1 ph.          3 ph.               1 ph.           3 ph.            1 ph.          3 ph.             1 ph.
+
+      Y                     380V  400V 415V 440V    230V     380V  400V 415V 440V      230V   380V    400V 415V 440V    230V     380V  400V 415V 440V    230V
+     ∆                      220V                             220V                             220V                               220V
+     YY (*)                       230V 240V         230V           230V 240V           230V           230V 240V         230V           230V 240V         230V
+    ∆∆ (*)                   70                       42      64                         38    74                         45      77                       46
+TAL 044 A kVA                56   200V        220V   33.5     51   200V        220V     30.5   59     200V       220V     36      62   200V       220V     37
+                             80                       48      73                         44    85                         51      88                       53
+                        kW   64   70 70 63           38.5     58   64 64 57              35    68     74 74 67            41      70   77 77 69            42
+                             90    56 56 50           54      82    51 51 46             49    95      59 59 54           57     100    62 62 55           59
+TAL 044 B kVA                72                       43      66                         39    76                         46      80                       47
+                            100   80 80 72            60      91   73 73 66              55    106    85 85 76            64      110  88 88 79            66
+                        kW   80    64 64 58           48      73    58 58 53             44    85      68 68 61           51      88    70 70 63           53
+                             125                      67      114                        61    133                        71      138                      74
+TAL 044 C kVA               100   90 90 81            54      91   82 82 74              49    106    95 95 86            57      110  100 100 89          59
+                             135   72 72 65           73      123   66 66 59             66    143     76 76 69           77      150   80 80 71           80
+                        kW  108                       58      98                         53    114                        62      120                      64
+                             150  100 100 90          80      137  91 91 82              73    159    106 106 95          85      165  110 110 99          88
+TAL 044 D kVA                120   80 80 72           64      110   73 73 66             58    127     85 85 76           68      132   88 88 79           70
+                            165                       88      150                        80    175                        93      182                      97
+                        kW   132  125 125 113         70      120  114 114 103           64    140    133 133 120         74      146  138 138 124         78
+                            180   100 100 90          90      164   91 91 82             82    191    106 106 96          95      200  110 110 99          99
+TAL 044 E kVA                144                      72      131                        66    153                        76      160                      79
+                             192  135 135 122        100      175  123 123 111           91    204    143 143 129        106      211  150 150 134        110
+                        kW  154   108 108 98          80      140   98 98 89             73    163    114 114 103         85     169   120 120 107         88
+
+TAL 044 H kVA                     150 150 135                      137 137 123                        159 159 143                      165 165 149
+                                  120 120 108                      110 110 98                         127 127 114                      132 132 119
+                        kW
+                                  165 165 138                      150 150 126                        175 175 150                      182 182 157
+TAL 044 J kVA                     132 132 110                      120 120 101                        140 140 120                      146 146 126
+
+                        kW        180 180 171                      164 164 156                        191 191 181                      200 200 188
+                                  144 144 137                      131 131 125                        153 153 145                      160 160 150
+TAL 044 K kVA
+                                  200 200 192                      182 182 175                        212 212 204                      220 220 211
+                        kW        160 160 154                      146 146 140                        170 170 163                      176 176 169
+
+TAL 044 L kVA
+
+                        kW
+
+TAL 044 M kVA
+
+                        kW
+
+(*) 12-wire option
+
+Ratings 60 Hz - 1800 R.P.M.
+
+kVA / kW - P.F. = 0.8
+
+Duty / T° C                 Continuous / 40 °C                   Continuous / 40 °C                   Stand-by / 40 °C                 Stand-by / 27 °C
+
+Class / T° K                      H / 125° K                           F / 105° K                         H / 150° K                       H / 163° K
+
+Phase                             3 ph.             1 ph.               3 ph.          1 ph.              3 ph.         1 ph.             3 ph.          1 ph.
+
+Y                           380V 416V 440V 480V     240V     380V 416V 440V 480V       240V   380V     416V 440V 480V   240V   380V    416V 440V 480V    240V
+                                                                                              220V                             220V
+∆                           220V 240V               240V     220V 240V                 240V            240V             240V           240V              240V
+                                                      46                                 42    73                         49    76                         51
+YY (*)                            208V 220V 240V      37              208V 220V 240V    33.5   58      208V 220V 240V     39    61     208V 220V 240V      41
+                                                      52                                 47    84                         55    87                         57
+    ∆∆ (*)                                            42      63 69 73 80               37.5   67       81 85 93          44    70      84 88 97           46
+                                                      59      50 55 58 64                54    94       65 68 74          63    98      67 70 78           65
+TAL 044 A kVA 69 76 80 88                             47      72 79 84 91                43    75       92 98 106         50    78      96 101 110         52
+                     kW 55 61 64 70                   65      58 63 67 73                59    105      74 78 85          69    109     77 81 88           72
+                                                      52      81 89 94 103               47    84      104 109 120        55    87      108 113 124        58
+TAL 044 B kVA 79 87 92 100                            76      65 71 75 82                69    131      83 87 96          81    136     86 90 99           84
+                     kW 63 70 74 80                   61      90 98 105 114              55    105     114 122 133        65    109     119 127 138        67
+                                                      81      72 78 84 91                74    142      91 98 106         86    147     95 102 110         89
+TAL 044 C kVA 89 98 103 113                           65     113 123 130 142             59    114     143 152 165        69    118     149 157 172        71
+                     kW 71 78 82 90                   95      90 98 104 114              86    157      114 122 132      101    163     119 126 138       105
+                                                      76     122 133 141 154             69    126     155 164 179        81    130     161 171 186        84
+TAL 044 D kVA 99 108 115 125                         105      98 106 113 123             96    175      124 131 143      111    182     129 137 149       116
+                     kW 79 86 92 100                  84     135 148 157 171             77    140     173 182 199        89    146     179 189 207        93
+                                                     113      108 118 126 137           102    191      138 146 159      119    200     143 151 166       124
+TAL 044 E kVA 124 135 143 156                         90     150 163 172 187             82    153     190 200 218        95    160     197 208 227        99
+                     kW 99 108 114 125               125      120 130 138 150           114    212      152 160 174      133    220     158 166 182       136
+                                                     100     164 177 191 205             91    170     207 223 239       106    176     215 231 250       109
+TAL 044 H kVA 134 146 155 169                                 131 142 153 164                           166 178 191                     172 185 200
+                     kW 107 117 124 135                      182 196 209 228                           228 244 265                      237 253 275
+                                                              146 157 167 182                           182 195 212                     190 202 220
+TAL 044 J kVA 148 163 172 188
+                     kW 118 130 138 150
+
+TAL 044 K kVA 165 179 189 206
+                     kW 132 143 151 165
+
+TAL 044 L kVA 180 195 210 225
+                     kW 144 156 168 180
+
+TAL 044 M kVA 200 215 230 250
+                     kW 160 172 184 200
+
+(*) 12-wire option
+
+                                                                                                                                                         3
+TAL 044 - Three-phase 70 to 200 kVA - 50 Hz / 88 to 250 kVA - 60 Hz
+
+Efficiencies 400 V - 50 Hz (— P.F.: 0.8) (--- P.F.: 1)
+
+100 %                  TAL 044 A                                   100 %                         TAL 044 H
+
+ 95                92.4 93.4 93.6 93.5                             96                  94.7 95.1 94.9 94.7
+
+ 90      88.0      90.4      90.8 90.4 90.1                                     92.1
+                                                                   92 93.0 92.8 92.1 91.7
+ 85      86.6
+                                                                                   91.0
+ 80                                                                88
+      0
+               20        40       60        80                kVA   84                 50             100        150            kVA
+100 %                                                     100            0                                                  200
+
+                       TAL 044 B                                   100 %                         TAL 044 J
+
+ 95                   92.9 93.6 93.5 93.3                           96                 94.9 95.3 95.1 95.0
+
+ 90      89.1                                                       92       92.4          93.3
+                            90.7 90.7 90.0 89.5
+ 85                                                                 88                                93.2       92.4 92.0
+            87.6                                                         0
+ 80
+      0                                                            100 %     91.3
+
+100 %                                                     kVA                                                                   kVA
+                                                                                                                            200
+ 95            20        40       60        80            100                          50             100        150
+
+ 90                          TAL 044 C                                                           TAL 044 K
+
+ 85                  93.3 94.1 94.2 94.1                            96                     95.0       95.4 95.3 95.2
+
+ 80      89.5 91.4 91.7 91.2 90.8                                   92       92.4                93.4 93.4 92.8 92.4
+      0     88.2                                                                91.3
+      %                                                             88               50
+                                                          kVA            0                                                      kVA
+100                                                                       %                                                 200
+         20        40        60         80   100          120                                         100        150
+ 95                                                                100
+                       TAL 044 D                                                                 TAL 044 L
+ 90
+                   93.6      94.2 94.1 94.0                                            95.4 95.8 95.6 95.4
+ 85
+                                                                   96
+ 80
+      0  90.3                                                                93.2          94.1
+                             91.6 91.6 90.8 90.4
+100 %                                                                                                 94.0 93.4
+            88.9                                                   92 92.3 93.1
+ 96
+                                                          kVA       88                                                          kVA
+ 92                                                                      0                                                  250
+         20        40        60         80   100          120                      50            100       150   200
+ 88                                                                100 %
+                       TAL 044 E                                                           TAL 044 M
+ 84
+      0            94.5 95.1      95.0      94.9                   96                      95.6 95.7 95.4 95.2
+                         92.9     92.9         92.3 92.0
+4        91.7                                                                93.7
+            90.6
+                                                                                           94.1            93.8
+
+                                                                   92        92.7                                93.0 92.6
+
+                                                          kVA      88                                                       kVA
+                                                                        0
+                   50                 100                 150                      50            100       150   200        250
+TAL 044 - Three-phase 70 to 200 kVA - 50 Hz / 88 to 250 kVA - 60 Hz
+
+Efficiencies 480 V - 60 Hz (— P.F.: 0.8) (--- P.F.: 1)
+
+      %                          TAL 044 A                           100 %                     TAL 044 H
+100
+
+ 95                             93.2 93.6 93.6                        96                    94.3 95.0 95.0 94.9
+                    91.8
+ 90      86.6 90.1 91.0 90.9 90.7                                     92       91.2 92.9 93.1 92.5 92.2
+           85.5                                                                   90.2
+ 85                                                                   88
+         20            40        60         80        100       kVA                  50              100             150                       kVA
+ 80                                                         120       84                                                                   200
+      0                                                                    0
+                                 TAL 044 B                                                          TAL 044 J
+100 %                                                                100 %
+
+ 95                92.3 93.4 93.6 93.5                                95                   94.6 95.2 95.2 95.1
+ 90
+ 85      87.9              90.5       91.0       90.6 90.3            90       91.5 93.2 93.4 92.9 92.6
+ 80                                                                               90.6
+             86.6                                                     85
+      0                                                                    0
+100 %                                                       kVA                                                                                kVA
+                                                                     100 %                                                                 250
+ 95      20            40        60         80        100   120                50              100         150       200
+ 90                                                                   95
+ 85                              TAL 044 C                                                     TAL 044 K
+                                                                      90
+                   92.8 93.9 94.2 94.2                                                   94.6 95.3 95.4 95.3
+
+         88.3              91.2       91.9       91.6 91.4                     91.4            93.3        93.6 93.2 93.0
+
+             87.2                                                              90.6
+
+ 80                                                         kVA       85                                                                   kVA
+      0                                                                    0
+      %  20        40      60         80 100 120 140                        %  50              100         150       200                   250
+
+100                              TAL 044 D                           100                            TAL 044 L
+
+ 95                93.2 94.1 94.2 94.1                                96                   95.1 95.6 95.6 95.5
+
+ 90      89.2              91.5       91.8       91.4 91.1            92       92.3 93.9 94.1 93.6 93.4
+                                                                                  91.5
+ 85          88.0                                                     88
+                                                                           0
+ 80                    50                   100                 kVA            50        100         150        200       250                  kVA
+      0                                                     150      100 %                                                                 300
+
+100 %                            TAL 044 E                                                     TAL 044 M
+
+96                 94.1 94.9 95.0 95.0                               96                  95.3        95.6       95.5 95.4
+
+92       90.6              92.7       93.1 92.7 92.5                 92        92.9 94.0 94.0
+                                                                                                                                93.4 93.0
+88       89.7                                                        88
+                                                                          0       92.1
+84
+     0                                                      kVA                                                                            kVA
+
+               50                100             150        200                50        100         150        200       250              300
+
+                                                                                                                                                5
+TAL 044 - Three-phase 70 to 200 kVA - 50 Hz / 88 to 250 kVA - 60 Hz
+
+Reactances (%). Time constants (ms) - Class H / 400 V
+
+  Kcc Short-circuit ratio                                  A      B      C      D      E      H      J      K      L     M
+   Xd Direct-axis synchronous reactance unsaturated      0.57    0.5   0.53   0.48   0.43    0.4    0.4   0.42   0.37    0.33
+   Xq Quadrature-axis synchronous reactance unsaturated   294    336    307    341    334    361    359    343    343    381
+  T’do No-load transient time constant                    150    171    156    174    170    184    183    175    175    194
+   X’d Direct-axis transient reactance saturated         2475   2475   2308   2308   2154   2154   2112   2077   2025   2025
+   T’d Short-circuit transient time constant             11.9   13.6   13.3   14.7   15.5   16.7     17   16.5   16.9    18.8
+  X”d Direct-axis subtransient reactance saturated        100    100    100    100    100    100    100    100    100    100
+  T”d Subtransient time constant                          7.1    8.1    7.9    8.8    9.3     10   10.2    9.9   10.1    11.3
+  X”q Quadrature-axis subtransient reactance saturated    10      10     10     10     10     10     10     10     10     10
+   Xo Zero sequence reactance                            16.1   18.3     17   18.9   18.9   20.4   20.4   19.5   19.7    21.9
+   X2 Negative sequence reactance saturated              0.49   0.56   0.55   0.61   0.64   0.69    0.7   0.68    0.7    0.78
+   Ta Armature time constant                             11.62  13.28  12.53  13.92  14.12  15.25  15.31  14.74  14.96  16.62
+                                                          15      15     15     15     15     15     15     15     15     15
+Other class H / 400 V data
+                                                         0.84   0.84   0.80   0.80   0.67   0.67   0.66    0.68   0.64   0.64
+ io (A) No-load excitation current SHUNT                 1.08   1.08   1.03   1.03   0.87   0.87   0.85    0.88   0.82   0.82
+ io (A) No-load excitation current AREP+                 2.60   2.95   2.75   3.08   2.57   2.78   2.79    2.82   2.69   3.01
+ ic (A) On-load excitation current SHUNT                 3.35   3.80   3.54   3.96   3.31   3.59   3.60    3.63   3.46   3.88
+ ic (A) On-load excitation current AREP+                 28.9   32.5   30.1   33.2   31.9   34.3   34.1    34.1   20.1   22.2
+ uc (V) On-load excitation voltage SHUNT                 23.2   26.1   24.1   26.7   25.6   27.5   27.4    27.4   15.8   17.5
+ uc (V) On-load excitation voltage AREP+                  500    500    500    500    500    500    500    500    500    500
+                                                          124    124    143    143    204    205    225    254    318    318
+   ms Response time (∆U = 20% transient)                  203    203    233    233    333    334    366    413    542    543
+  kVA Start (∆U = 20% cont. or ∆U = 30% trans.) SHUNT*   17.2   18.8   18.5   19.9   18.2   19.1   19.3    18.9   17.3   18.6
+  kVA Start (∆U = 20% cont. or ∆U = 30% trans.) AREP+*   12.5   13.6   13.4   14.4   13.2   13.8   13.9    13.7   12.2    13
+    % Transient ∆U (on-load 4/4) SHUNT - P.F.: 0.8 LAG   1980   1980   2175   2175   2322   2322   2478   2785   2665   2665
+    % Transient ∆U (on-load 4/4) AREP+ - P.F.: 0.8 LAG   5903   7091   6931   8053   8255   9254   9769   10184  10134  11898
+    W No-load losses
+    W Heat dissipation
+
+* P.F. = 0.6
+
+6
+TAL 044 - Three-phase 70 to 200 kVA - 50 Hz / 88 to 250 kVA - 60 Hz
+
+Reactances (%). Time constants (ms) - Class H / 480 V
+
+  Kcc Short-circuit ratio                                  A      B     C      D      E      H      J      K      L      M
+   Xd Direct-axis synchronous reactance unsaturated      0.55   0.48    0.5  0.46   0.41   0.38   0.38   0.41   0.36    0.32
+   Xq Quadrature-axis synchronous reactance unsaturated   308    350   321    355    348    377    375    356    358    397
+  T’do No-load transient time constant                    157    178   164    181    177    192    191    182    182    202
+   X’d Direct-axis transient reactance saturated         2475   2475   2308  2308   2154   2154   2112   2077   2025   2025
+   T’d Short-circuit transient time constant             12.4   14.1   13.9  15.4   16.1   17.5   17.7   17.1   17.6    19.6
+  X”d Direct-axis subtransient reactance saturated        100    100   100    100    100    100    100    100    100    100
+  T”d Subtransient time constant                          7.4    8.5    8.3   9.2    9.7   10.5   10.6   10.3   10.6    11.7
+  X”q Quadrature-axis subtransient reactance saturated     10     10    10     10     10     10     10     10     10     10
+   Xo Zero sequence reactance                            16.8   19.1   17.8  19.7   19.6   21.3   21.3   20.3   20.5    22.8
+   X2 Negative sequence reactance saturated              0.51   0.59   0.58  0.64   0.67   0.72   0.74   0.71   0.73    0.81
+   Ta Armature time constant                             12.17  13.83  13.1  14.49  14.69  15.91  15.99  15.34  15.59  17.32
+                                                           15     15    15     15     15     15     15     15     15     15
+Other class H / 480 V data
+                                                         0.84   0.84   0.79  0.79   0.67    0.67   0.66   0.68   0.63   0.63
+ io (A) No-load excitation current SHUNT                 1.08   1.08   1.02  1.02   0.87    0.87   0.85   0.87   0.82   0.82
+ io (A) No-load excitation current AREP+                 2.60   2.91   2.72  3.01   2.58    2.79   2.79   2.79   2.69   3.00
+ ic (A) On-load excitation current SHUNT                 3.34   3.76   3.51  3.88   3.32    3.59   3.60   3.59   3.47   3.87
+ ic (A) On-load excitation current AREP+                 29.3   32.6   30.3  33.3   32.4    34.8   34.7   34.4   20.4   22.6
+ uc (V) On-load excitation voltage SHUNT                 23.5   26.2   24.4  26.7     26     28    27.8   27.6   16.1   17.8
+ uc (V) On-load excitation voltage AREP+                  500    500   500    500    500    500    500    500    500    500
+                                                          149    150   172    172    246    246    270    304    381    381
+   ms Response time (∆U = 20% transient)                  244    244   279    281    401    402    438    498    648    650
+  kVA Start (∆U = 20% cont. or ∆U = 30% trans.) SHUNT*   17.7   19.3   19.1  20.4   18.6    19.7   19.9   19.4   17.8   19.1
+  kVA Start (∆U = 20% cont. or ∆U = 30% trans.) AREP+*   12.9     14   13.8  14.7   13.5    14.2   14.3    14    12.5   13.4
+    % Transient ∆U (on-load 4/4) SHUNT - P.F.: 0.8 LAG   2905   2905   3189  3189   3417   3417   3639   4070   3923   3923
+    % Transient ∆U (on-load 4/4) AREP+ - P.F.: 0.8 LAG   7042   8265   8222  9378   9683   10805  11438  11913  12145  14130
+    W No-load losses
+    W Heat dissipation
+
+* P.F. = 0.6
+
+                                                                                                                              7
+TAL 044 - Three-phase 70 to 200 kVA - 50 Hz / 88 to 250 kVA - 60 Hz
+
+Transient voltage variation 400V - 50 Hz
+
+              30%         AB CD E H J K                          LM                 30%           A B CD E H J K                  LM
+
+              25%                                                                   25%
+
+Voltage drop  20%                                                     Voltage drop  20%
+
+              15%                                                                   15%
+
+              10%                                                                   10%
+
+              5%                                                                    5%
+
+              0%      50 100 150 200 250 300 350 400                                0%       100  200       300       400    500        600
+                  0                                                                      0
+
+                      Phase loading (SHUNT) - kVA at P.F. = 0.8                          Phase loading (AREP+/PMG) - kVA at P.F. = 0.8
+
+                                               AB CD E H J K LM                                                      AB CD E H J K LM
+              30%
+                                                                                    30%
+
+              25%                                                                   25%
+
+Voltage rise  20%                                                     Voltage rise  20%
+
+              15%                                                                   15%
+
+              10%                                                                   10%
+
+              5%                                                                    5%
+
+              0%      50  100  150      200                      250                0%       50        100       150       200          250
+                  0                                                                      0
+
+                      Load shedding (SHUNT) - kVA at P.F. = 0.8                     Load shedding (AREP+/PMG) - kVA at P.F. = 0.8
+
+              30%         AB CD EH J K                           LM                 30%           AB CD EH J K                    LM
+              25%                                                                   25%
+Voltage drop  20%                                                     Voltage drop  20%
+              15%                                                                   15%
+              10%     50 100 150 200 250 300 350                                    10%      100  200       300       400    500        600
+               5%                                                                    5%
+               0%           Motor starting (SHUNT)                                   0%
+                        Locked rotor kVA at P.F. = 0.6
+                   0                                                                      0
+
+                                                                                             Motor starting (AREP+/PMG)
+                                                                                             Locked rotor kVA at P.F. = 0.6
+
+1) For a starting P.F. other than 0.6, the starting kVA must be multiplied by K = Sine P.F. / 0.8
+2) For voltages other than 400V (Y), 230V (Δ) at 50 Hz, then kVA must be multiplied by (400/U)2 or (230/U)2.
+
+8
+TAL 044 - Three-phase 70 to 200 kVA - 50 Hz / 88 to 250 kVA - 60 Hz
+
+Transient voltage variation 480V - 60 Hz
+
+              30%          AB CD E H J K                 LM                         30%                AB CD E H J K              LM
+
+              25%                                                                   25%
+
+Voltage drop  20%                                                     Voltage drop  20%
+
+              15%                                                                   15%
+
+              10%                                                                   10%
+
+              5%                                                                    5%
+
+              0%      100       200       300       400          500                0%       100  200  300       400  500    600        700
+                  0                                                                      0
+
+                      Phase loading (SHUNT) - kVA at P.F. = 0.8                          Phase loading (AREP+/PMG) - kVA at P.F. = 0.8
+
+              30%          AB CD          E H J K LM                                30%                AB CD          E H J K LM
+
+              25%                                                                   25%
+
+Voltage rise  20%                                                     Voltage rise  20%
+
+              15%                                                                   15%
+
+              10%                                                                   10%
+
+              5%                                                                    5%
+
+              0%      50   100       150       200  250          300                0%       50   100       150       200    250        300
+                  0                                                                      0
+
+                      Load shedding (SHUNT) - kVA at P.F. = 0.8                     Load shedding (AREP+/PMG) - kVA at P.F. = 0.8
+
+              30%          AB CD EH J K                          LM                 30%           AB CD EH J K                    LM
+              25%                                                                   25%
+Voltage drop  20%                                                     Voltage drop  20%
+              15%                                                                   15%
+              10%     50 100 150 200 250 300 350 400                                10%      100  200  300       400  500    600        700
+               5%                                                                    5%
+               0%            Motor starting (SHUNT)                                  0%
+                         Locked rotor kVA at P.F. = 0.6
+                   0                                                                      0
+
+                                                                                             Motor starting (AREP+/PMG)
+                                                                                             Locked rotor kVA at P.F. = 0.6
+
+1) For a starting P.F. other than 0.6, the starting kVA must be multiplied by K = Sine P.F. / 0.8
+2) For voltages other than 480V (Y), 277V (Δ), 240V (YY) at 60 Hz, then kVA must be multiplied by (480/U)2 or (277/U)2 or (240/U)2.
+
+                                                                                                                                                                                                                           9
+TAL 044 - Three-phase 70 to 200 kVA - 50 Hz / 88 to 250 kVA - 60 Hz
+
+3-phase short-circuit curves at no load and rated speed (star connection Y)
+
+TAL 044 A                        10000                                                 AREP+
+                                  1000
+Symmetrical --------                100                                            In
+Asymmetrical - - -
+
+                      Current (A)  10                                                      SHUNT
+
+                                    1                         10  100        1000  5000
+                                        1
+
+                                                                  Time (ms)
+
+TAL 044 B                        10000                                                 AREP+
+                                  1000
+Symmetrical --------                100                                            In
+Asymmetrical - - -
+
+                      Current (A)  10                                                      SHUNT
+
+                                    1                         10  100        1000  5000
+                                        1
+
+                                                                  Time (ms)
+
+TAL 044 C                        10000                                                 AREP+
+                                  1000
+Symmetrical --------                100                                            In
+Asymmetrical - - -
+                                      10                                               SHUNT
+                      Current (A)       1
+                                           1
+                                                              10  100        1000  5000
+
+                                                                  Time (ms)
+
+Influence due to connection
+For (Δ) connection, use the following multiplication factor:
+- Current value x 1.732.
+
+10
+TAL 044 - Three-phase 70 to 200 kVA - 50 Hz / 88 to 250 kVA - 60 Hz
+
+3-phase short-circuit curves at no load and rated speed (star connection Y)
+
+TAL 044 D                        10000                                                             AREP+
+                                  1000
+Symmetrical --------                100                                                        In
+Asymmetrical - - -
+
+                      Current (A)  10                                                                SHUNT
+
+                                   1
+
+                                         1        10  100                           1000       5000
+
+                                                      Time (ms)
+
+TAL 044 E                        10000                                                             AREP+
+                                  1000
+Symmetrical --------                100                                                        In
+Asymmetrical - - -
+                                      10
+                      Current (A)       1                                                            SHUNT
+                                           1
+                                                  10  100                           1000       5000
+
+                                                      Time (ms)
+
+TAL 044 H                        10000                                                             AREP+
+                                  1000
+Symmetrical --------                100                                                        In
+Asymmetrical - - -
+                                      10                                                           SHUNT
+                      Current (A)       1
+                                           1
+                                                  10  100                           1000       5000
+
+                                                      Time (ms)
+
+Influence due to short-circuit                        Instantaneous (max.)          3 - phase  2 - phase L / L  1 - phase L / N
+Curves are based on a three-phase short-circuit.      Continuous                         1           0.87              1.3
+For other types of short-circuit,                     Maximum duration (AREP+/PMG)       1            1.5              2.2
+use the following multiplication factors.                                                             1.5
+
+                                                                                                                11
+TAL 044 - Three-phase 70 to 200 kVA - 50 Hz / 88 to 250 kVA - 60 Hz
+
+3-phase short-circuit curves at no load and rated speed (star connection Y)
+
+TAL 044 J                        10000                                                 AREP+
+                                  1000
+Symmetrical --------                100                                            In
+Asymmetrical - - -                    10
+                                                                                       SHUNT
+                      Current (A)
+
+                                   1
+
+                                          1                   10  100        1000  5000
+
+                                                                  Time (ms)
+
+TAL 044 K                        10000                                                 AREP+
+                                  1000
+Symmetrical --------                100                                            In
+Asymmetrical - - -                    10
+                                                                                       SHUNT
+                      Current (A)
+
+                                   1
+
+                                          1                   10  100        1000  5000
+
+                                                                  Time (ms)
+
+Influence due to connection
+For (Δ) connection, use the following multiplication factor:
+- Current value x 1.732.
+
+12
+TAL 044 - Three-phase 70 to 200 kVA - 50 Hz / 88 to 250 kVA - 60 Hz
+
+3-phase short-circuit curves at no load and rated speed (star connection Y)
+
+TAL 044 L                                  10000                                                        AREP+
+                                            1000
+Symmetrical --------                          100                                                   In
+Asymmetrical - - -
+
+                      Current (A)            10 SHUNT
+
+                                             1
+
+                                                    1  10  100                           1000       5000
+
+                                                           Time (ms)
+
+TAL 044 M                                  10000                                                        AREP+
+                                            1000
+Symmetrical --------                          100                                                   In
+Asymmetrical - - -                              10
+                                                                                                        SHUNT
+                      CCuurrrreenntt ((AA))
+
+                                             1
+
+                                                    1  10  100                           1000       5000
+
+                                                           Time (ms)
+
+Influence due to short-circuit                             Instantaneous (max.)          3 - phase  2 - phase L / L  1 - phase L / N
+Curves are based on a three-phase short-circuit.           Continuous                         1           0.87              1.3
+For other types of short-circuit,                          Maximum duration (AREP+/PMG)       1            1.5              2.2
+use the following multiplication factors.                                                                  1.5
+
+                                                                                                                     13
+TAL 044 - Dedicated single-phase 57 to 82 kVA - 50 Hz / 80 to 125 kVA - 60 Hz
+
+General characteristics
+
+Insulation class                          H                                Excitation system                                       SHUNT
+                                                                                                                                    R121
+Winding pitch                        2/3 (wind. M 50 Hz, M1 60 Hz)         AVR type                                                ± 1 %
+                                                                                                                                   < 3.5 %
+Number of wires                           4                                Voltage regulation (*)                                  < 5 %
+                                                                                                                                   < 100
+Protection                                IP 23                            Total Harmonic Distortion THD (**) in no-load           < 2 %
+
+Altitude                                  ≤ 1000 m                         Total Harmonic Distortion THD (**) in linear load
+
+Overspeed                                 2250 R.P.M.                      Waveform: NEMA = TIF (**)
+
+Air flow                   0.25 m3/s (50 Hz) / 0.30 m3/s (60 Hz)           Waveform: I.E.C. = FHT (**)
+
+(*) Steady state (**) Total harmonic distortion between phases, no-load or on-load (non-distorting)
+
+Ratings / Efficiencies 50 Hz - 1500 R.P.M. - Winding M
+
+kVA / kW - P.F. = 1(*)                                             Continuous / 40 °C                Stand-by / 40 °C              Stand-by / 27 °C
+                  Duty / T° C                                                                            H / 150° K                    H / 163° K
+                                                                                                             230 V
+                       Class / T° K                            H / 125° K              F / 105° K               60
+                                                                                                                73
+    Serie (SE)                                              230 V          Ƞ %         230 V                     -                 230V                     Ƞ %
+                                                                                                                87
+                       TAL 044 C                            57             91               52                   -                 63                       90.7
+
+                       TAL 044 D1                           69             91.5             63                                     76                       91.1
+
+                       TAL 044 E                            -              -                -                                      -                        -
+
+                       TAL 044 J                            82             92.3             75                                     90                       92
+
+                       TAL 044 K                            -              -                -                                      -                        -
+
+(*) For P.F. 0.8: derating 15%
+
+Ratings / Efficiencies 60 Hz - 1800 R.P.M. - Winding M1
+
+kVA / kW - P.F. = 1(*)                                             Continuous / 40 °C                Stand-by / 40 °C              Stand-by / 27 °C
+                  Duty / T° C                                                                            H / 150° K                    H / 163° K
+                                                               H / 125° K              F / 105° K            240 V
+                 Class / T° K                                                                                   85
+                                                                                                               106
+    Serie (SE)                                              240 V          Ƞ %         240 V                   122                 240V                     Ƞ %
+                                                                                                                 -
+                       TAL 044 C                            80             90               73                 133                 88                       89.7
+
+                       TAL 044 D1                           100            90               91                                     110                      89.7
+
+                       TAL 044 E                            115            90.7        105                                         127                      90.2
+
+                       TAL 044 J                            -              -                -                                      -                        -
+
+                       TAL 044 K                            125            91.7        114                                         138                      91.4
+
+(*) For P.F. 0.8: derating 15%
+
+Starting motor 230V - 50Hz                                              D1 J                  Starting motor 240V - 60Hz                                          D1
+                                                                                                                                                                   E
+                                                         C                                                                                          C              K
+    30%                                                                                30%
+                                                                                                                                                               250
+               25%                                                                     25%
+
+Voltage droop  20%                                                                     20%
+
+               15%                                                                     15%
+
+               10%                                                                     10%
+
+               5%                                                                      5%
+
+               0%                                                                      0%
+                    0
+                       50            100     150                   200        250           0        50  100                  150                      200
+
+                                                                   Locked rotor kVA at PF : 0.9
+
+14
+TAL 044 - Three-phase 70 to 200 kVA - 50 Hz / 88 to 250 kVA - 60 Hz
+
+Single-bearing dimensions                                                                                                                  572
+                                                                                                                                           383
+                                                                 L
+                                                                                                                                                  187
+                                                                    LB
+
+                 AH                                                          285      84                                                                              Access to
+                                                                                                                                                                         AVR
+                                      Xg                                                      97    Access to terminals
+                 4                                                                         Option.
+                                                                                            PMG            XBG Ø S
+                              CF                                                                         holes equid.
+
+                                                                                                            on Ø M                                                    266.5 (290:L,M)     330
+
+        ØP                                                                                          Ø 235
+            +0                                                                                                      15°
+
+              Ø N - 0.127                                                                                                                                             +1
+                    - 0.050                                                                                                                                            H -3
+
+                     Ø BX - 0.150
+                                               Ø444
+
+                                             Z                                                   Access to
+                                                                             W diodes equid. on Ø U X Ø Y holes
+             Air outlet
+                                137                                               Air inlet                                                   A1                      6 (8:L,M)
+
+                                                                             Z2 184                                                           A2
+
+                    6.5                   C                             Z1
+
+Dimensions (mm) and weight                                                                          Shaft height (mm)                                       Coupling
+
+Type                L maxi *              LB                            Xg Weight (kg)                      Standard                  Option                     Flange 1 2                       34
+                                                                                                                                                            Flex plate                            --
+TAL 044 A                758              677                           293       247               H       270                  225* 280**                                                       x-
+                                                                                                                                                                                                  xx
+TAL 044 B                758              677                           293       247                                    Feet length                           14                      x-         xx
+                                                                                                                                                               11 ½                    xx
+TAL 044 C                758              677                           313       280               C       405                  332.5        429              10                      xx         AH
+                                                                                                                                                                                                  25.4
+TAL 044 D                758              677                           313       280               A1      406                  356          457                                                 39.6
+                                                                                                                                                                                                  53.8
+TAL 044 D1               758              677                           313       280               A2      474                  430          541              8                          --       62
+
+TAL 044 E                828              747                           353       353               Z       20                   14.5         20
+
+TAL 044 H                828              747                           353       353               Z1      25                   20           25
+
+TAL 044 J                828              747                           365       383               Z2      50                   40           50
+
+TAL 044 K                868              787                           383       418               W       150                  120          150
+
+TAL 044 L                953              872                           416       539           * Not available for L and M
+
+TAL 044 M                953              872                           416       539           ** Available only for L and M
+
+* L maxi = LB + AH maxi + 19
+
+Flange (mm)                                                                                         Flex plate (mm)
+
+S.A.E.       P         N                M                           S        XBG      CF            S.A.E.               BX             U                   X                          Y
+                     361.95             381
+4           400      409.58           428.62                        11       12       16            14          466.72               438.15                 8         14
+                     447.68           466.72
+3           445      511.18           530.23                        11       12       16            11 ½        352.42               333.38                 8         11
+
+2           485                                                     11       12       16            10          314.32               295.28                 8         11
+
+1       560.5/581*                                                  12       10   4.5/10*           8           263.52               244.48                 6         11
+
+* Specific dimension TAL 044 L and M
+
+Torsional analysis data                                                               Xr
+
+                                                                    Ø 40
+                                                                                    Ø 72
+                                                                                                     Ø 75*
+                                                                                                                                            Ø 70
+                                                                                                                                                      Ø 40
+                                                                                                                                                             *L, M = Ø 85 mm
+
+                                                                                                            Lr
+
+Centre of gravity: Xr (mm), Rotor length: Lr (mm), Weight: M (kg), Moment                               of inertia: J (kgm2): (4J             = MD2)
+
+Flex plate                    S.A.E. 8                                            S.A.E. 10                              S.A.E. 11 ½             J                    S.A.E. 14
+                                                                                                                                              0.769
+Type                Xr        Lr          M                         J        Xr   Lr         M      J       Xr               Lr         M     0.769             Xr    Lr                       M    J
+                                                                                                                                              0.893            298.6                              0.899
+TAL 044 A        352.4 727 107.1 0.739 362.4 719 107.2 0.753                                                349.3 704 106.8                   0.893            298.6  711 113.8                   0.899
+                                                                                                                                              0.893            310.0                              1.023
+TAL 044 B        352.4 727 107.1 0.739 362.4 719 107.2 0.753                                                349.3 704 106.8                   1.167            310.0  711 113.8                   1.023
+                                                                                                                                              1.167            310.0                              1.023
+TAL 044 C        362.5 727 120.9 0.863 353.2 719 121.0 0.877                                                340.3 704 120.6                   1.274            357.3  711 127.6                   1.297
+                                                                                                                                              1.409            357.3                              1.297
+TAL 044 D        362.5 727 120.9 0.863 353.2 719 121.0 0.877                                                340.3 704 120.6                   1.743            368.8  711 127.6                   1.404
+                                                                                                                                              1.743            389.2                              1.539
+TAL 044 D1       362.5 727 120.9 0.863 353.2 719 121.0 0.877                                                340.3 704 120.6                                    449.6  711 127.6                   1.873
+                                                                                                                                                               449.6                              1.873
+TAL 044 E        408.5 797 153.6 1.137 398.5 789 153.7 1.151                                                385.4 774 153.3                                           781 160.2
+
+TAL 044 H        408.5 797 153.6 1.137 398.5 789 153.7 1.151                                                385.4 774 153.3                                           781 160.2
+
+TAL 044 J        419.4 797 165.4 1.244 409.3 789 165.5 1.258                                                396.2 774 165.1                                           781 172.0
+
+TAL 044 K        439.4 837 180.7 1.379 429.2 829 180.8 1.393                                                416.0 814 180.4                                           821 187.4
+
+TAL 044 L        480.9 922 221.1 1.713 471.3 914 221.2 1.727                                                458.3 899 220.8                                           906 227.8
+
+TAL 044 M        480.9 922 221.1 1.713 471.3 914 221.2 1.727                                                458.3 899 220.8                                           906 227.8
+
+NOTE : Dimensions are for information only and may be subject to modifications. The torsional analysis of the transmission is imperative. All values are available
+upon request.
+
+                                                                                                                                                                                                  15
+                     www.nidecpower.com
+
+Connect with us at:  © 2025 Moteurs Leroy-Somer SAS. The information contained in this brochure is for guidance only and
+                     does not form part of any contract. The accuracy cannot be guaranteed as Moteurs Leroy-Somer SAS
+                     have an ongoing process of development and reserve the right to change the specification of their products
+                     without notice.
+                     Moteurs Leroy-Somer SAS. Headquarters: Bd Marcellin Leroy, CS 10015, 16915 Angoulême Cedex 9,
+                     France. Share Capital: 32,239,235 €, RCS Angoulême 338 567 258.
+
+                                                                                                                                     5674 en - 2025.01 / s
+

@@ -1,0 +1,589 @@
+LSA 50.2
+Low Voltage Alternator - 4 poles
+1100 to 1640 kVA - 50 Hz / 1250 to 2000 kVA - 60 Hz
+Electrical and mechanical data
+LSA 50.2
+The best of performance
+The Leroy-SomerTM LSA50.2 alternator has been designed to offer you the best power generation performances.
+With its meticulous design and optimized architecture, the LSA 50.2 strikes the perfect balance between compactness, reliability,
+performance and longevity.
+Whatever your application, the Leroy-SomerTM LSA50.2 alternator will meet your needs and will adapt to all situations.
+Standards
+The Leroy-SomerTM LSA50.2 alternator meets all key international standards and regulations, including IEC 60034,
+NEMA MG 1.32-33, ISO 8528-3, CSA C22.2 n°100-14 and UL 1446 (UL 1004 on request). Also compliant with IEC 61000-6-2,
+IEC 61000-6-3, IEC 61000-6-4, VDE 0875G, VDE 0875N and EN 55011, group 1 class A for European zone.
+The Leroy-SomerTM LSA50.2 alternator can be integrated in EC marked generator set, and bears EC, UKCAand CMIM markings.
+It is designed, manufactured and marketed in an ISO 9001 and ISO 14001 quality assurance environment.
+Electrical characteristics and performances
+● Class H insulation
+● 2/3 pitch winding, standard 6-wire (6S) reconnectable or 12-wire (6) optional
+● Voltage range:
+- 50 Hz: 220V - 240V and 380V - 415V (440V)
+- 60 Hz: 208V - 240V and 380V - 480V
+● High efficiency and motor starting capacity
+● Other voltages are possible with optional adapted windings:
+| - 50 Hz: 440V (no. 7), 500V (no. 9), 550V (no. 22 or 23), 600V (no. 22 or 23), | 690V
+| (no. | 52)
+- 60 Hz: 380V and 416V (no. 8), 600V (no. 9), 690V (no. 22 or 23)
+Excitation and regulation system
+| Excitation system | Regulation options
+| AVR | AREP
+| PMG | C.T.
+| Mains | Remote voltage
+| (option) | Current transformer
+| paralleling | potentiometer
+for paralleling
+| D350 | Standard | Standard
+| √ | √
+| D550 | Option | Option
+| √ | √ | √
+3-phase sensing is included as a standard with digital regulators.
+Protection system and options
+● Degree of protection: IP 23
+| ● Complete winding protection for clean environments with relative humidity ≤ 95 %, including indoor | marine
+environments
+● Options:
+- Filters on air inlet: derating 5%
+- Filters on air inlet and air outlet (IP 44): derating 10%
+- Reinforced winding protection for harsh environments and relative humidity greater than 95%
+- Space heater
+- Thermal protection for stator windings and shields
+Mechanical construction
+● Compact and rigid assembly to better withstand generator vibrations
+● Steel frame
+● Cast iron flanges and shields
+● Two-bearing and single-bearing versions designed to be suitable for engines on the market
+● Half-key balancing
+● Greased for life bearings, regreasable bearings (optional)
+| ● Standard direction of rotation: clockwise when looking at the drive end view (for anti-clockwise, | derate
+| the | machine
+| by | 5%)
+Terminal box design
+● Easy access to the voltage regulator and to the connections
+● Possible inclusion of accessories for paralleling, protection and measurement
+● Connection bars for voltage reconnection
+2
+LSA 50.2 - 1100 to 1640 kVA - 50 Hz / 1250 to 2000 kVA - 60 Hz
+General characteristics
+| Insulation class | H
+| Excitation system | AREP / PMG
+| Winding pitch | 2/3 (wind.6S - 6-wire / wind.6 - 12-wire option)
+| AVR type | D350
+| Number of wires | 6 (12 option)
+| Voltage regulation (*) | ± 0.25 %
+| Protection | IP 23
+| Short-circuit current | 300% (3 IN) : 10s
+| Altitude | ≤ 1000 m
+| Total Harmonic Distortion THD | (**)
+| in no-load | < 3.5 %
+| Overspeed | 2250 R.P.M.
+| Total Harmonic Distortion THD | (**)
+| on linear load | < 3.5 %
+| Air flow | 1.8 m3/s (50 Hz) / 2.2 m3/s (60 Hz)
+| Waveform: NEMA = TIF (**) | < 50
+(*) Steady state (**) Total harmonic distortion between phases, no-load or on-load (non-distorting)
+Ratings 50 Hz - 1500 R.P.M.
+kVA / kW - P.F. = 0.8
+| Duty/T°C | Continuous duty/40°C | Continuous duty/40°C | Stand-by/40°C | Stand-by/27°C
+| Class/T°K | H/125°K | F/105°K | H/150°K | H/163°K
+| Phase | 3 ph. | 3 ph. | 3 ph. | 3 ph.
+| Y | 380V | 400V | 415V | 440V | 380V | 400V | 415V | 440V | 380V | 400V | 415V | 440V | 380V | 400V | 415V | 440V
+| ∆ | 220V | 230V | 240V | 220V | 230V | 240V | 220V | 230V | 240V | 220V | 230V | 240V
+6 wires version winding no. 6S
+| LSA 50.2 M6 | kVA | 1250 | 1250 | 1250 | 1190 | 1125 | 1125 | 1125 | 1095 | 1315 | 1315 | 1315 | 1275 | 1375 | 1375 | 1375 | 1330
+| kW | 1000 | 1000 | 1000 | 952 | 900 | 900 | 900 | 876 | 1052 | 1052 | 1052 | 1020 | 1100 | 1100 | 1100 | 1064
+| LSA 50.2 L7 | kVA | 1350 | 1350 | 1350 | 1260 | 1215 | 1215 | 1215 | 1150 | 1420 | 1420 | 1420 | 1365 | 1485 | 1485 | 1485 | 1425
+| kW | 1080 | 1080 | 1080 | 1008 | 972 | 972 | 972 | 920 | 1136 | 1136 | 1136 | 1092 | 1188 | 1188 | 1188 | 1140
+| LSA 50.2 L8 | kVA | 1450 | 1500 | 1500 | 1440 | 1320 | 1350 | 1350 | 1320 | 1520 | 1575 | 1575 | 1555 | 1595 | 1650 | 1650 | 1625
+| kW | 1160 | 1200 | 1200 | 1152 | 1056 | 1080 | 1080 | 1056 | 1216 | 1260 | 1260 | 1244 | 1276 | 1320 | 1320 | 1300
+| LSA 50.2 VL10 kVA | 1600 | 1640 | 1600 | 1545 | 1455 | 1475 | 1455 | 1420 | 1680 | 1720 | 1680 | 1670 | 1760 | 1800 | 1760 | 1730
+| kW | 1280 | 1312 | 1280 | 1236 | 1164 | 1180 | 1164 | 1136 | 1344 | 1376 | 1344 | 1336 | 1408 | 1440 | 1408 | 1384
+12 wires version winding no. 6 (option)
+| Y | 380V | 400V | 415V | 440V | 380V | 400V | 415V | 440V | 380V | 400V | 415V | 440V | 380V | 400V | 415V | 440V
+| YY | 200V | 220V | 200V | 220V | 200V | 220V | 200V | 220V
+| LSA 50.2 M6 | kVA | 1045 | 1100 | 1140 | 1210 | 940 | 990 | 1026 | 1089 | 1045 | 1100 | 1140 | 1210 | 1045 | 1100 | 1140 | 1210
+| kW | 836 | 880 | 912 | 968 | 752 | 792 | 821 | 871 | 836 | 880 | 912 | 968 | 836 | 880 | 912 | 968
+| LSA 50.2 L8 | kVA | 1250 | 1300 | 1350 | 1430 | 1125 | 1170 | 1215 | 1287 | 1250 | 1300 | 1350 | 1430 | 1250 | 1300 | 1350 | 1430
+| kW | 1000 | 1040 | 1080 | 1144 | 900 | 936 | 972 | 1030 | 1000 | 1040 | 1080 | 1144 | 1000 | 1040 | 1080 | 1144
+Ratings 60 Hz - 1800 R.P.M.
+kVA / kW - P.F. = 0.8
+| Duty/T°C | Continuous duty/40°C | Continuous duty/40°C | Stand-by/40°C | Stand-by/27°C
+| Class/T°K | H/125°K | F/105°K | H/150°K | H/163°K
+| Phase | 3 ph. | 3 ph. | 3 ph. | 3 ph.
+| Y | 380V | 416V | 440V | 480V | 380V | 416V | 440V | 480V | 380V | 416V | 440V | 480V | 380V | 416V | 440V | 480V
+| ∆ | 220V | 240V | 220V | 240V | 220V | 240V | 220V | 240V
+6 wires version winding n°6S
+| LSA 50.2 M6 | kVA | 1285 | 1405 | 1455 | 1560 | 1155 | 1265 | 1310 | 1405 | 1350 | 1475 | 1530 | 1640 | 1410 | 1545 | 1600 | 1720
+| kW | 1028 | 1124 | 1164 | 1248 | 924 | 1012 | 1048 | 1124 | 1080 | 1180 | 1224 | 1312 | 1128 | 1236 | 1280 | 1376
+| LSA 50.2 L7 | kVA | 1375 | 1500 | 1555 | 1680 | 1240 | 1350 | 1400 | 1510 | 1440 | 1575 | 1630 | 1765 | 1510 | 1650 | 1710 | 1850
+| kW | 1100 | 1200 | 1244 | 1344 | 992 | 1080 | 1120 | 1208 | 1152 | 1260 | 1304 | 1412 | 1208 | 1320 | 1368 | 1480
+| LSA 50.2 L8 | kVA | 1485 | 1625 | 1720 | 1875 | 1335 | 1460 | 1550 | 1685 | 1560 | 1705 | 1805 | 1965 | 1630 | 1785 | 1890 | 2060
+| kW | 1188 | 1300 | 1376 | 1500 | 1068 | 1168 | 1240 | 1350 | 1250 | 1364 | 1444 | 1572 | 1304 | 1428 | 1512 | 1650
+| LSA 50.2 VL10 kVA | 1635 | 1785 | 1860 | 2000 | 1470 | 1605 | 1675 | 1800 | 1715 | 1875 | 1950 | 2100 | 1800 | 1965 | 2050 | 2200
+| kW | 1308 | 1428 | 1488 | 1600 | 1176 | 1284 | 1340 | 1440 | 1372 | 1500 | 1560 | 1680 | 1440 | 1572 | 1640 | 1760
+12 wires version winding n°6 (option)
+| Y | 380V | 416V | 440V | 480V | 380V | 416V | 440V | 480V | 380V | 416V | 440V | 480V | 380V | 416V | 440V | 480V
+| YY | 208V | 220V | 240V | 208V | 220V | 240V | 208V | 220V | 240V | 208V | 220V | 240V
+| LSA 50.2 S4 | kVA | 990 | 1080 | 1145 | 1250 | 891 | 972 | 1030 | 1125 | 990 | 1080 | 1145 | 1250 | 990 | 1080 | 1145 | 1250
+| kW | 792 | 864 | 916 | 1000 | 713 | 778 | 824 | 900 | 792 | 864 | 916 | 1000 | 792 | 864 | 916 | 1000
+| LSA 50.2 M6 | kVA | 1210 | 1320 | 1400 | 1525 | 1089 | 1188 | 1260 | 1372 | 1210 | 1320 | 1400 | 1525 | 1210 | 1320 | 1400 | 1525
+| kW | 968 | 1056 | 1120 | 1220 | 871 | 950 | 1008 | 1098 | 968 | 1056 | 1120 | 1220 | 968 | 1056 | 1120 | 1220
+| LSA 50.2 L8 | kVA | 1430 | 1565 | 1655 | 1800 | 1287 | 1409 | 1490 | 1620 | 1430 | 1565 | 1655 | 1800 | 1430 | 1565 | 1655 | 1800
+| kW | 1144 | 1252 | 1324 | 1440 | 1029 | 1127 | 1192 | 1296 | 1144 | 1252 | 1324 | 1440 | 1144 | 1252 | 1324 | 1440
+3
+LSA 50.2 - 1100 to 1640 kVA - 50 Hz / 1250 to 2000 kVA - 60 Hz
+| Efficiencies 5400HVz- 50 Hz (— P.F.: 0.8) | (--- P.F.: | 1)
+| 100 | % | LSA 50.2 M6 (6 wires)
+| % | LSA 50.2 L8 (6 wires)
+100
+| 98 | 98 | 96.8 | 96.7
+| 96.3 | 96.6 | 96.5 | 96.4 | 96.6 | 96.6
+| 96 | 96 | 94.8
+| 94.3 | 95.4 | 95.4 | 95.8 | 95.8 | 95.4 | 95.2
+| 94 | 95.0 | 94.8 | 94 | 94.3
+93.8
+| 92 | 92
+| 90 | kVA | 90
+kVA
+| 0 | 500 | 1000 | 1500 | 0 | 500 | 1000 | 1500 | 2000
+| % | LSA 50.2 L7 (6 wires)
+| % | LSA | 50.2 | VL10 | (6 wires)
+| 100 | 100
+| 98 | 96.7 | 98 | 96.7 | 97.0 | 96.9 | 96.8
+| 96.3 | 96.6 | 96.5
+| 96 | 96 | 94.9
+| 94.3 | 95.5 | 95.6 | 95.9 | 96.0 | 95.6 | 95.4
+| 94 | 95.2 | 95.0 | 94
+| 93.8 | 94.4
+| 92 | 92
+| 90 | kVA | 90
+kVA
+| 0 | 500 | 1000 | 1500 | 2000 | 0 | 500 | 1000 | 1500 | 2000
+| % | LSA 50.2 M6 (12 wires)
+| % | LSA 50.2 L8 (12 wires)
+| 100 | 100
+| 98 | 98 | 96.8 | 96.8 | 96.7
+| 96.1 | 96.6 | 96.6 | 96.5 | 96.3
+| 96 | 96
+| 93.7 | 95.3 | 95.5 | 95.2 | 94.2 | 95.6 | 95.8 | 95.6 | 95.4
+| 94 | 95.1 | 94
+| 93.2 | 93.7
+| 92 | 92
+| 90 | kVA | 90
+kVA
+| 0 | 500 | 1000 | 1500 | 0 | 500 | 1000 | 1500 | 2000
+| Reactances (%). Time constants (ms) | -
+| Class | H | / 400 V
+| M6 (6w) | L7 (6w) | L8 (6w) | VL10 (6w) | M6 (12w) | L8 (12w)
+| Kcc | Short-circuit ratio | 0.32 | 0.34 | 0.32 | 0.33 | 0.36 | 0.37
+| Xd | Direct-axis synchronous reactance unsaturated | 392 | 364 | 378 | 362 | 345 | 329
+| Xq | Quadrature-axis synchronous reactance unsaturated | 200 | 185 | 193 | 184 | 176 | 168
+| T’do | No-load transient time constant | 3634 | 3750 | 3910 | 4058 | 3634 | 4247
+| X’d | Direct-axis transient reactance saturated | 29.1 | 26.2 | 26.1 | 24.1 | 25.6 | 20.9
+| T’d | Short-circuit transient time constant | 180 | 180 | 180 | 180 | 180 | 180
+| X”d | Direct-axis subtransient reactance saturated | 16.5 | 14.8 | 14.8 | 13.6 | 14.5 | 11.8
+| T”d | Subtransient time constant | 18 | 18 | 18 | 18 | 18 | 18
+| X”q | Quadrature-axis subtransient reactance saturated | 17.3 | 15.5 | 15.4 | 14.2 | 15.2 | 13.4
+| Xo | Zero sequence reactance | 0.8 | 0.72 | 0.72 | 0.66 | 0.71 | 0.58
+| X2 | Negative sequence reactance saturated | 16.92 | 15.21 | 15.14 | 13.94 | 14.89 | 12.67
+| Ta | Armature time constant | 27 | 27 | 27 | 27 | 27 | 27
+| Other | class H/400 V data
+| io (A) | No-load excitation current | 0.82 | 0.85 | 0.78 | 0.78 | 0.82 | 0.79
+| ic (A) | On-load excitation current | 3.6 | 3.48 | 3.38 | 3.26 | 3.21 | 3.02
+| uc (V) | On-load excitation voltage | 45.2 | 43.7 | 42.4 | 40.8 | 40.4 | 37.9
+| ms | Response time (∆U = 20% transient) | 500 | 500 | 500 | 500 | 500 | 500
+| kVA | Start (∆U = 20% cont. or 30% trans.) | 2763 | 3324 | 3704 | 4387 | 2765 | 4003
+| % | Transient ∆U (on-load 4/4) - P.F.: 0.8 LAG | 13.6 | 12.5 | 12.5 | 11.7 | 12.3 | 10.5
+| W | No-load losses | 14039 | 15299 | 15454 | 16552 | 14039 | 15322
+| W | Heat dissipation | 52218 | 53790 | 57594 | 59458 | 43714 | 47854
+4
+LSA 50.2 - 1100 to 1640 kVA - 50 Hz / 1250 to 2000 kVA - 60 Hz
+| Transient | voltage
+| variation | 400V - | 50 Hz
+| M6 | M6 | L7 | L8 | L8 | VL10
+| (12w) | (6w) | (6w) | (6w) | (12w) | (6w)
+30%
+25%
+| Voltage drop | 20%
+15%
+10%
+5%
+0%
+| 0 | 1000 | 2000 | 3000 | 4000 | 5000 | 6000
+| Phase | loading (AREP/PMG)
+| - kVA at | P.F. | = 0.8
+| M6 | M6 | L7 | L8 | L8 | VL10
+| (12w) (6w) | (6w) | (6w) | (12w) | (6w)
+30%
+25%
+| Voltage rise | 20%
+15%
+10%
+5%
+0%
+| 0 | 500 | 1000 | 1500 | 2000 | 2500 | 3000 | 3500
+| Load | shedding
+| (AREP/PMG) - kVA at P.F. | = 0.8
+| M6 | M6 | L7 | L8 | L8 | VL10
+| 30% | (12w) (6w) | (6w) | (6w) | (12w) | (6w)
+25%
+| Voltage drop | 20%
+15%
+10%
+5%
+0%
+| 0 | 1000 | 2000 | 3000 | 4000 | 5000
+Motor starting (AREP/PMG)
+Locked rotor kVA at P.F. = 0.6
+| 1) | For
+| a starting P.F. other | than 0.6, the starting kVA must be multiplied by K = Sine P.F. / 0.8
+| 2) | For
+| voltages other than | 400V (Y), 230V(Δ) at 50 Hz, then kVA must be multiplied by (400/U)2 | or (230/U)2.
+5
+LSA 50.2 - 1100 to 1640 kVA - 50 Hz / 1250 to 2000 kVA - 60 Hz
+| Efficiencies 480V - 60 Hz (— P.F.: 0.8) (--- | P.F.: | 1)
+| 100 | % | LSA 50.2 M6 (6 wires) | 100
+| % | LSA 50.2 L8 (6 wires)
+| 98 | 98 | 96.6
+| 96.3 | 96.3 | 96.3 | 96.0 | 96.5 | 96.5
+| 96 | 95.7 | 96
+| 94.9 | 95.2 | 94.9 | 93.7 | 95.3 | 95.6 | 95.3 | 95.2
+| 94 | 93.1 | 94.8 | 94
+| 92 | 92.7 | 92 | 93.3
+| 90 | kVA | 90
+kVA
+| 0 | 500 | 1000 | 1500 | 2000 | 0 | 500 | 1000 | 1500 | 2000 | 2500
+| 100% | LSA 50.2 L7 (6 wires) | 100% | LSA 50.2 VL10 (6 wires)
+| 98 | 98 | 96.7 | 96.7 | 96.7
+| 95.8 | 96.4 | 96.4 | 96.4 | 96.1
+| 96 | 96
+| 95.3 | 93.8 | 95.5 | 95.8 | 95.6 | 95.4
+| 94 | 93.2 | 95.0 | 95.1 | 95.0 | 94
+| 92 | 92.7 | 92 | 93.4
+| 90 | kVA | 90
+kVA
+| 0 | 500 | 1000 | 1500 | 2000 | 0 | 500 | 1000 | 1500 | 2000 | 2500
+| 100 % | LSA | 50.2 | S4 (12 wires) | 100 % | LSA 50.2 M6 (12 wires)
+| 98 | 98
+| 95.9 | 96.0 | 96.0 | 95.7 | 96.3 | 96.3 | 96.3
+| 96 | 95.2 | 96
+| 94 | 94.8 | 94.6 | 94.5 | 94 | 94.9 | 95.2 | 95.0 | 94.8
+| 94.4 | 93.0
+92.2
+| 92 | 92 | 92.6
+91.8
+| 90 | kVA | 90
+kVA
+| 0 | 500 | 1000 | 1500 | 0 | 500 | 1000 | 1500 | 2000
+| 100 | % | LSA 50.2 L8 (12 wires)
+| 98 | 96.6
+| 96.0 | 96.5 | 96.5
+96
+| 93.5 | 95.3 | 95.5 | 95.3 | 95.2
+94
+| 92 | 93.1
+| 90 | kVA
+| 0 | 500 | 1000 | 1500 | 2000 | 2500
+| Reactances (%). Time constants (ms) | - Class | H / 480
+V
+| M6 (6w) | L7 (6w) | L8 (6w) | VL10 (6w) | S4 (12w) | M6 (12w) | L8 (12w)
+| Kcc | Short-circuit ratio | 0.31 | 0.33 | 0.3 | 0.32 | 0.3 | 0.31 | 0.32
+| Xd | Direct-axis synchronous reactance unsaturated | 407 | 377 | 394 | 368 | 394 | 398 | 380
+| Xq | Quadrature-axis synchronous reactance unsaturated | 208 | 192 | 201 | 187 | 201 | 203 | 193
+| T’do | No-load transient time constant | 3634 | 3750 | 3910 | 4058 | 3411 | 3634 | 4247
+| X’d | Direct-axis transient reactance saturated | 30.3 | 27.2 | 27.2 | 24.5 | 31.2 | 29.6 | 24.1
+| T’d | Short-circuit transient time constant | 180 | 180 | 180 | 180 | 180 | 180 | 180
+| X”d | Direct-axis subtransient reactance saturated | 17.1 | 15.4 | 15.4 | 13.8 | 17.7 | 16.7 | 13.7
+| T”d | Subtransient time constant | 18 | 18 | 18 | 18 | 18 | 18 | 18
+| X”q | Quadrature-axis subtransient reactance saturated | 18 | 16.1 | 16.1 | 14.4 | 18.6 | 17.6 | 15.5
+| Xo | Zero sequence reactance | 0.84 | 0.75 | 0.75 | 0.68 | 0.86 | 0.82 | 0.67
+| X2 | Negative sequence reactance saturated | 17.6 | 15.78 | 15.77 | 14.17 | 18.19 | 17.21 | 14.62
+| Ta | Armature time constant | 27 | 27 | 27 | 27 | 27 | 27 | 27
+| Other | class H/480 V data
+| io (A) | No-load excitation current | 0.82 | 0.85 | 0.78 | 0.78 | 0.78 | 0.82 | 0.79
+| ic (A) | On-load excitation current | 3.69 | 3.56 | 3.47 | 3.27 | 3.49 | 3.61 | 3.38
+| uc (V) | On-load excitation voltage | 46.4 | 44.8 | 43.6 | 41 | 44 | 45.5 | 42.5
+| ms | Response time (∆U = 20% transient) | 500 | 500 | 500 | 500 | 500 | 500 | 500
+| kVA | Start (∆U = 20% cont. or 30% trans.) | 3305 | 3977 | 4433 | 5272 | 2578 | 3321 | 4803
+| % | Transient ∆U (on-load 4/4) - P.F.: 0.8 LAG | 14 | 12.9 | 12.9 | 11.9 | 14.3 | 13.7 | 11.7
+| W | No-load losses | 22080 | 23864 | 24115 | 25675 | 20444 | 22080 | 23916
+| W | Heat dissipation | 65871 | 67848 | 72952 | 73168 | 56038 | 63910 | 69953
+6
+| LSA 50.2 - 1100 to 1640 kVA - 50 Hz / 1250 to 2000 kVA - 60 | Hz
+| Transient | voltage
+| variation | 480V - | 60 Hz
+| M6 | M6 | L7 | L8 | L8 | VL10
+| 30% | (12w) (6w) | (6w) | (6w) | (12w) | (6w)
+25%
+| Voltage drop | 20%
+15%
+10%
+5%
+0%
+| 0 | 1000 | 2000 | 3000 | 4000 | 5000 | 6000 | 7000
+| Phase | loading
+| (AREP/PMG) - kVA at P.F. | = 0.8
+| M6 | M6 | L7 | L8 | L8 | VL10
+| (12w) | (6w) | (6w) | (6w) | (12w) | (6w)
+30%
+25%
+| Voltage rise | 20%
+15%
+10%
+5%
+0%
+| 0 | 500 | 1000 | 1500 | 2000 | 2500 | 3000 | 3500 | 4000
+| Load | shedding (AREP/PMG)
+| - kVA at P.F. | = 0.8
+| M6 | M6 | L7 | L8 | L8 | VL10
+| 30% | (12w) (6w) | (6w) | (6w) | (12w) | (6w)
+25%
+| Voltage drop | 20%
+15%
+10%
+5%
+0%
+| 0 | 1000 | 2000 | 3000 | 4000 | 5000 | 6000
+Motor starting (AREP/PMG)
+Locked rotor kVA at P.F. = 0.6
+| 1) | For
+| a starting P.F. other | than 0.6, the starting kVA must be multiplied by K = Sine P.F. / 0.8
+| 2) | For
+| voltages other than | 480V (Y), 277V (Δ), 240V (YY) at 60 Hz, then kVA must be multiplied | by (480/U)2
+| or | (277/U)2
+| or | (240/U)2.
+7
+LSA 50.2 - 1100 to 1640 kVA - 50 Hz / 1250 to 2000 kVA - 60 Hz
+| 3-phase short-circuit curves at no load and rated speed (star connection | Y)
+100000
+| LSA 50.2 M6 | 10000
+| (6 wires) | AREP
+In
+| Symmetrical -------- | 1000
+Asymmetrical - - -
+100
+| Current (A) | 10
+1
+| 1 | 10 | 100 | 1000 | 10000
+Time (ms)
+100000
+10000
+| LSA 50.2 L7 | AREP
+| (6 wires) | In
+1000
+Symmetrical --------
+| Asymmetrical - - - | 100
+| Current (A) | 10
+1
+| 1 | 10 | 100 | 1000 | 10000
+Time (ms)
+100000
+10000
+| LSA 50.2 L8 | AREP
+| (6 wires) | In
+1000
+Symmetrical --------
+| Asymmetrical - - - | 100
+| Current (A) | 10
+1
+| 1 | 10 | 100 | 1000 | 10000
+Time (ms)
+Influence due to connection
+Curves shown are for star (Y) connection.
+For other connections, use the following multiplication factors:
+| - Series delta : current value x 1.732 - Parallel star : current value | x | 2
+8
+| LSA 50.2 - 1100 to 1640 kVA | - 50 Hz | / 1250 to 2000 kVA | - 60 Hz
+| 3-phase short-circuit curves at | no load
+| and rated speed (star | connection
+Y)
+100000
+| LSA 50.2 VL10 | 10000
+AREP
+| (6 wires) | In
+| Symmetrical -------- | 1000
+Asymmetrical - - -
+100
+| Current (A) | 10
+1
+| 1 | 10 | 100 | 1000 | 10000
+Time (ms)
+100000
+10000
+| LSA 50.2 M6 | AREP
+| (12 wires) | 1000
+In
+Symmetrical --------
+| Asymmetrical - - - | 100
+| Current (A) | 10
+1
+| 1 | 10 | 100 | 1000 | 10000
+Time (ms)
+100000
+10000
+| LSA 50.2 L8 | AREP
+| (12 wires) | In
+1000
+Symmetrical --------
+| Asymmetrical - - - | 100
+| Current (A) | 10
+1
+| 1 | 10 | 100 | 1000 | 10000
+Time (ms)
+| Influence due to short-circuit | 3-phase | 2-phase
+| L/L | 1-phase
+L/N
+| Curves are based on a three-phase | Instantaneous (max.) | 1 | 0.87 | 1.3
+| short-circuit. | Continuous | 1 | 1.5 | 2.2
+| For other types of short-circuit, | Maximum duration (AREP/PMG) | 10 sec. | 5 sec. | 2 sec.
+use the following multiplication factors.
+9
+| LSA 50.2 - 1100 to 1640 kVA - 50 Hz | / | 1250
+| to | 2000 kVA
+| - | 60
+Hz
+Single-bearing dimensions
+| L | Y DIA, X eq.
+| sp. | hole
+| on | U
+PCD
+| LB | 160 | 834
+| AH | Xg | 823 | 11°15'
+8
+7
+| 809 | 48
+Cable
+output
+| Access | to | 759
+A.V.R.
+| Ø N - 0,127 | - 0,050Ø BX - 0,100 | 1209
+| ØP | 0 | 368
+Ø
+| M12 | Ø 786 | Ø 284 | +1 | 450 - 2
+PMG option
+| Access to | 2 5
+| rectifiers | 100
+| 8 | Air outlet | 1 hole M24
+| Air inlet | 50 | 600 | 50
+| 210 | 470 | 240 | 700
+| 7 | 800 | 1 hole Ø 35 | 214 | 36
+| S DIA, XBG | eq.
+sp. hole on M PCD
+| Dimensions (mm) and | weight
+Coupling
+| Type | L
+| without PMG | LB
+| Xg | Weight (kg)
+| Flex plate | 18 | 21
+maxi*
+| LSA 50.2 S4 | 1302 | 1278 | 620 | 2290 | Flange S.A.E 0
+X
+| LSA 50.2 M6 | 1402 | 1378 | 640 | 2490 | Flange S.A.E 00
+| X | X
+| LSA 50.2 L7 | 1502 | 1478 | 690 | 2760
+| LSA 50.2 L8 | 1502 | 1478 | 710 | 2980
+| LSA 50.2 VL10 | 1602 | 1578 | 760 | 3260
+| * | L maxi = LB + AH maxi
+| + | 8
+| Flange | (mm)
+| Flex plate | (mm)
+| S.A.E. | P
+| N | M
+| XBG | β°
+| S.A.E. | BX
+| U | X
+| Y | AH
+| 0 | 880 | 647.7 | 679.5 | 16 | 14 | 21 | 673.1 | 641.3 | 12 | 18 | 0
+| 00 | 880 | 787.4 | 850.9 | 16 | 14 | 18 | 571.5 | 542.9 | 6 | 18 | 15.7
+| Torsional analysis data | Xr
+| Ø 130 | Ø 160 | Ø 170 | Ø 188.5 | Ø 145 | Ø 140 | Ø 100
+Lr
+| Centre of gravity: | Xr
+| (mm), | Rotor
+| length: Lr (mm), Weight: | M
+| (kg), | Moment
+| of | inertia: J | (kgm2): | (4J = MD2)
+| Flange | S.A.E. 18
+| S.A.E. | 21
+| Type | Xr
+| Lr | M
+| J | Xr
+| Lr | M
+J
+| LSA 50.2 S4 | 564 | 1320.5 | 833 | 18.17 | 549 | 1320.5 | 831 | 18.62
+| LSA 50.2 M6 | 608 | 1420.5 | 934 | 20.6 | 593 | 1420.5 | 932 | 21.09
+| LSA 50.2 L7 | 643 | 1520.5 | 1005 | 22.23 | 627 | 1520.5 | 1003 | 22.68
+| LSA 50.2 L8 | 667 | 1520.5 | 1082 | 24.6 | 652 | 1520.5 | 1081 | 25.05
+| LSA 50.2 VL10 | 714 | 1620.5 | 1192 | 27.27 | 698 | 1620.5 | 1191 | 27.72
+| NOTE : Dimensions are for information only and may be subject to modifications. Contractual 2D drawings can be | downloaded
+| from | the Nidec
+Power website, 3D drawing files are available upon request.
+The torsional analysis of the transmission is imperative. All values are available upon request.
+10
+| LSA 50.2 - 1100 to 1640 | kVA - | 50
+| Hz | / | 1250 to 2000 kVA - 60 Hz
+Two-bearing dimensions
+| L | M12 | DIA, 16 eq. sp. hole on | 850.9 PCD
+| LB | 160 | 834
+| 210 | Xg | 823 | 11°15'
+7
+| 809 | 48
+Cable
+| 210 | output
+| Access to | 759
+| - 0,127 | Ø120 m6
+A.V.R.
+| 0 | 18 | 109 | 1209
+| Ø 880 | Ø 787,4 | M24 | Ø 35 | Ø 368
+| 2x2 hole | 2x2 hole | Ø 786 | 3 2 | 0 | -1
+| M12 | PMG option | 2 5 | 450
+Access to
+| rectifiers | 100
+| Air outlet | Air
+| inlet | 50 | 600 | 50
+| 285 | 685 | 700
+| 7 | 425 | 405 | 60 | 214 | 36
+| Dimensions (mm) | and
+weight
+| Type | L without
+| PMG | LB
+| Xg | Weight (kg)
+| LSA 50.2 S4 | 1488 | 1278 | 600 | 2330
+| LSA 50.2 M6 | 1588 | 1378 | 620 | 2530
+| LSA 50.2 L7 | 1688 | 1478 | 670 | 2800
+| LSA 50.2 L8 | 1688 | 1478 | 690 | 3010
+| LSA 50.2 VL10 | 1788 | 1578 | 740 | 3300
+| Torsional analysis data | Xr
+210
+| 120 | 130 | 160 | Ø 170 | Ø 188.5 | Ø 145 | Ø 140 | Ø 100
+| Ø | Ø | Ø
+Lr
+| Centre of | gravity:
+| Xr | (mm),
+| Rotor length: | Lr
+| (mm), | Weight:
+| M (kg), | Moment
+| of | inertia:
+| J | (kgm2): | (4J
+| = | MD2)
+| Type | Xr
+| Lr | M
+J
+| LSA 50.2 | S4 | 567 | 1509 | 800 | 17.24
+| LSA 50.2 | M6 | 610 | 1609 | 900 | 19.71
+| LSA 50.2 | L7 | 645 | 1709 | 971 | 21.29
+| LSA 50.2 | L8 | 668 | 1709 | 1049 | 23.66
+| LSA 50.2 | VL10 | 715 | 1809 | 1159 | 26.33
+| NOTE : Dimensions are for information only and may be subject to modifications. Contractual 2D drawings can be | downloaded from
+| the | Nidec
+Power website, 3D drawing files are available upon request.
+The torsional analysis of the transmission is imperative. All values are available upon request.
+11
+www.nidecpower.com
+© 2025 Moteurs Leroy-Somer SAS. The information contained in this brochure is for guidance only and
+| Connect with us at: | does not form part of any contract. The accuracy cannot be guaranteed as Moteurs Leroy-Somer SAS
+have an ongoing process of development and reserve the right to change the specification of their products
+without notice.
+Moteurs Leroy-Somer SAS. Headquarters: Bd Marcellin Leroy, CS 10015, 16915 Angoulême Cedex 9,
+France. Share Capital: 32,239,235 €, RCS Angoulême 338 567 258.
+4098 en - 2025.01 / w

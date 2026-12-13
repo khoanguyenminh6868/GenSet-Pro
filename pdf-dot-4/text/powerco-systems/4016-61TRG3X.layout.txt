@@ -1,0 +1,435 @@
+4016-61TRG3X                                                                                                            4000
+
+2183 kW Gross @ 1500 rpm                                                                                                     Series
+
+ElectropaK
+
+Basic technical data                                                                                                    Centre of gravity of Electropak
+
+Number of cylinders ..  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ... 16               Forward from rear of block.. .. ... .. ... .. ... .. ... .. ... .. ... .. ...  1077 mm
+Cylinder arrangement.. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ...V
+Cycle.. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . 4 stroke        Moments of inertia (mk2)
+Induction system.. .. ... .. ... .. ... .. ... Quad turbocharged, aftercooled
+Compression ratio.. ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... .. 12.8:1                   Engine rotational components (excluding flywheel) .. .. ... 10.89 kgm2
+Bore .. ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... 160 mm          Flywheel and starter ring..  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ... 9.55 kgm²
+Stroke ..  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. . 190 mm
+Displacement.. ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... .. 61.12 litres                  Operation
+Direction of rotation (viewed from flywheel)..  .. ...  .. ...  .. Anticlockwise
+Firing order (cylinder 1 furthest from flywheel) .. .. .. . .. .. . .. .. . .. .. . .. .. .                             Steady state stability at constant load .. .. ... .. ... . ISO 8528-5 Class 3
+.. .. ... .1A, 1B, 3A, 3B, 7A, 7B, 5A, 5B, 8A, 8B, 6A, 6B, 2A, 2B, 4A, 4B                                               All ratings certified to within.. ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... .. ±1.5%
+                                                                                                                        Cyclic irregularity for standby engine (110%).. .. ... .. ... .. ... .. ... 1.204
+Weight of ElectropaK
+                                                                                                                        Notes:
+Temperate                                                                                                               • Perkins maintains ISO9001:2000 certified quality management
+
+Dry (estimated) ..  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. . 7733 kg                     systems for engine test facilities to assure accurate calibration of
+Wet (estimated) .. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. 8331 kg                        test equipment
+                                                                                                                        • all data based on operation to ISO 3046-1:2002 standard
+Tropical                                                                                                                     reference conditions
+                                                                                                                        • for engines operating at increased ambient temperate and/or
+Dry (estimated) ..  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. . 8153 kg                     altitude conditions please refer to the relevant derate tables
+Wet (estimated) .. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. 8811 kg                   • all data is subject to a tolerance of +/-5% in addition to the stated
+                                                                                                                             power delivery tolerance
+Overall dimensions of ElectropaK                                                                                        • unless otherwise stated all measurements and limits are quoted
+                                                                                                                             for Standby power conditions
+Temperate                                                                                                               • please refer to the relevant Operation and Maintenance Manual
+                                                                                                                             (OMM) for engine servicing details including coolant, fuel, oil and
+Height ..  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. 3175 mm                Diesel Exhaust Fluid (DEF) requirements where applicable
+Length..  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. 4542 mm            • for additional product information please contact Perkins
+Width .. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... ..  2185 mm                            Applications Engineering
+
+Tropical
+
+Height ..  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. 3736 mm
+Length..  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. 4562 mm
+Width .. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... ..  2185 mm
+
+Optional document version control
+
+This document should be used as reference guide for installation purposes and where required can be submitted as part of business tender
+submissions. The table below may be used upon request to validate that this Technical Data Sheet is the latest version available.
+
+Project name/tender name                                                                                          Date  Perkins authorised sign
+
+1 of 7                                                                Perkins Engines Company Limited
+                                                                      Peterborough, PE1 5FQ, United Kingdom
+Publication No. TPD2292 Issue 1, January 2021.                        Tel: +44 (0)1733 583000
+                                                                      Fax: +44 (0)1733 582240
+Copyright © 2021 Perkins Engines Company Limited, all rights          www.perkins.com
+reserved. No part of this document may be reproduced in any form
+or by any means, without prior written permission of Perkins Engines
+Company Limited. The information in this document is substantially
+correct at the time of printing and may be altered subsequently.
+General installation
+
+Designation                                      Units                                                                              Type of application
+                                                                                                                                     50 Hz @ 1500 rpm
+Gross engine power output                          kW
+Gross BMEP                                         kPa                                                                                    Prime/DCP
+Mean piston speed                                  m/s                                                                                        2183
+                                                                                                                                              2857
+Nett mechanical power output          Temperate    kW                                                                                          9.5
+                                       Tropical                                                                                               2083
+                                                   kW                                                                                         2083
+Combustion air flow                                                                                                                            175
+                                                 m3/min                                                                                        560
+Exhaust gas temperature at manifold outlet                                                                                                     525
+Exhaust gas flow at conditions stated above        ºC                                                                                          38.1
+Overall thermal efficiency (gross)               m3/min                                                                                       2000
+                                                                                                                                              2500
+Typical generator set electrical output (0.8pf)     %                                                                                           96
+                                                  kWe
+Assumed alternator efficiency                      kVA                                                       Relative humidity.. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... . 30%
+                                                                                                             Fuel temperature (inlet pump).. .. .. . .. .. . .. .. . .. .. . .. 58ºC (maximum)
+                                                    %
+
+Test conditions
+
+Air temperature ..  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. 25ºC
+Barometric pressure .. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. 100 kPa
+
+Energy balance1
+
+                         Designation  Temperate  Units                                                       Type of application
+                                       Tropical                                                               50 Hz @ 1500rpm
+Energy in fuel                                    kWt
+Energy in power output (gross)                    kW                                                              Prime/DCP
+Energy to cooling fan and                        kWm                                                                   5458
+battery charging alternator                      kWm                                                                   2183
+Energy to exhaust2                                kWt                                                                  100
+Energy to charge air coolant                      kWt                                                                  100
+Energy to coolant radiator                        kWt                                                                  1535
+Energy to radiation (atmosphere)3                 kWt                                                                  750
+                                                                                                                       830
+
+                                                                                                                       160
+
+Rating definitions
+
+Prime power
+
+Unlimited hours usage with an average load factor of 70 percent of the published Prime power over each 24-hour period.
+No overload is permitted.
+
+Data Centre Power (DCP)4
+
+Power available for variable or continuous electrical loads in a Data Centre application. Up to 100 percent load factor is permitted for unlimited time.
+No overload is permitted. DCP Power definition relies on ISO8528-1 2018 standard to be followed by generator set manufacturer, and will support
+Tier I to Tier IV classifications of Data Centres as per UPTIME institute guidelines.
+
+Footnotes:
+
+1.	 Data included in the energy balance table should not be used for combined heat and power (CHP) purposes.
+2.	 Not to be utilised for heat recovery, does include energy input from combustion air.
+3.	 Includes heat rejected to fuel via return to tank flow.
+4.	 All Data Centre projects must be approved by Perkins, prior to tender submission. Project details must be submitted to Perkins sales representative to obtain approval.
+
+2 of 7                                                                Perkins Engines Company Limited
+                                                                      Peterborough, PE1 5FQ, United Kingdom
+Publication No. TPD2292 Issue 1, January 2021.                        Tel: +44 (0)1733 583000
+                                                                      Fax: +44 (0)1733 582240
+Copyright © 2021 Perkins Engines Company Limited, all rights          www.perkins.com
+reserved. No part of this document may be reproduced in any form
+or by any means, without prior written permission of Perkins Engines
+Company Limited. The information in this document is substantially
+correct at the time of printing and may be altered subsequently.
+Cooling system                                                                                                 Fan type
+
+ElectropaK coolant capacity (with radiator) -                                                                  Temperate
+     Temperate .. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. . 275 litres
+     Tropical.. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. 297 litres  Fan type.. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... . Mechanical, fixed
+                                                                                                               Configuration .. ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ...  . Pusher
+Engine coolant capacity (without radiator) .. .. ... .. ... .. ... .. ...95 litres                             Diameter (tip to tip).. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .1905 mm
+Maximum top tank temperature .. ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  .. 98ºC                    Number of blades.. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. 13
+Maximum static pressure head on pump.. .. ... .. ... .. ... .. ... .. 70 kPa                                   Material.. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. Metallic
+Coolant temperature rise across engine.. .. ... .. ... .. ... .. ... .. ... .. 9ºC                             Drive ratio .. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. 0.6:1
+Thermostat operation range (closed to fully open) .. ..  ... ..  ... 71-85ºC
+Water temperature switch or alarm setting.. .. ... .. ... .. ... .. ... . 103ºC                                Tropical
+
+        Specifications         Units      50 Hz @ 1500 rpm                                                     Fan type.. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... . Mechanical, fixed
+                             litres/min            1150                                                        Configuration .. ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ...  . Pusher
+Engine coolant flow at                               30                                                        Diameter (tip to tip).. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .1905 mm
+maximum restriction             kPa                 720                                                        Number of blades.. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. 13
+                             litres/min              60                                                        Material.. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. Metallic
+Engine coolant circuit -                                                                                       Drive ratio .. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. 0.6:1
+maximum allowed restriction     kPa                 235
+                                                                                                               Secondary cooling circuit
+Secondary coolant flow           ºC                 310
+                                                                                                               ElectropaK coolant capacity (with radiator) -
+Maximum permissible             kPa      Refer to derate chart                                                      Temperate .. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. . 161 litres
+external restriction on                                                                                             Tropical.. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. 205 litres
+secondary coolant pump           ºC
+                                                                                                               Maximum pressure in secondary cooling unit .. ..  ... ..  ... ..  ... 115 kPa
+Compressor outlet                                                                                              Maximum static pressure head on pump.. .. ... .. ... .. ... .. ... .. 70 kPa
+temperature at standard                                                                                        Maximum temperature rise across the charged cooling circuit.. . 17ºC
+25ºC test condition                                                                                            Radiator pressure cap setting .. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. 70 kPa
+                                                                                                               Radiator number of rows -
+Compressor outlet
+pressure at standard                                                                                                Temperate .. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. 5
+25ºC test condition                                                                                                 Tropical.. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. .  6
+                                                                                                               Radiator fins per inch -
+Charge air cooler outlet                                                                                            Temperate .. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... 14
+temperature at standard                                                                                             Tropical.. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. 14
+25ºC test condition
+
+Radiator                                                                                                       Duct allowance
+
+Temperate                                                                                                      Temperate
+
+Radiator face area .. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. 5.2 m2        Duct allowance5            Units   50 Hz @ 1500 rpm
+Core material .. ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  .. Copper/Brass                                        Pa              250
+Number of rows..  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  . 5  Ambient          Prime       ºC              43
+Fins per inch.. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. . 11           clearance6                                  2630
+Width of matrix .. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... ..  2100 mm                                             m3/sec
+Height of matrix..  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. 2470 mm         Resultant minimum airflow          50 Hz @ 1500 rpm
+Weight of radiator.. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. 2100 kg                                            Units             125
+Pressure cap setting .. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. 70 kPa           Tropical                     Pa              50
+                                                                                                                                            ºC             3320
+Tropical                                                                                                       Duct allowance5
+                                                                                                                                          m3/sec
+Radiator face area .. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. 6.4 m2        Ambient          Prime
+Core material .. ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  .. Copper/Brass           clearance6
+Number of rows..  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  . 5
+Fins per inch.. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. . 13           Resultant minimum airflow
+Width of matrix .. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... ..  2100 mm
+Height of matrix..  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. 3030 mm
+Weight of radiator.. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. 2520 kg
+Pressure cap setting .. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. 70 kPa
+
+Footnotes:
+
+5.	 Maximum additional cooling airflow restriction.
+
+6.	 Ambient clearance allows for 5°C rise above ambient temperature at fan.
+
+3 of 7                                                                Perkins Engines Company Limited
+                                                                      Peterborough, PE1 5FQ, United Kingdom
+Publication No. TPD2292 Issue 1, January 2021.                        Tel: +44 (0)1733 583000
+                                                                      Fax: +44 (0)1733 582240
+Copyright © 2021 Perkins Engines Company Limited, all rights          www.perkins.com
+reserved. No part of this document may be reproduced in any form
+or by any means, without prior written permission of Perkins Engines
+Company Limited. The information in this document is substantially
+correct at the time of printing and may be altered subsequently.
+Fuel system                                                                                              Lubricating system
+
+Fuel injection pump.. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ..Unit injection               Total system capacity
+Fuel injector type.. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. . Mechanical
+Mechanical injector opening pressure.. .. ... .. ... .. ... .. ... .. 23.4 MPa                           Maximum sump capacity (maximum dipstick mark) .. .. ... .. . 213 litres
+Filtration media size .. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . 10 μm   Minimum sump capacity (minimum dipstick mark) .. ..  ... ..  ... 157 litres
+Fuel lift pump type.. ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... .. Mechanical      Maximum oil temperature (continuous operation).. .. ... .. ... .. ..105°C
+Maximum low-pressure system fuel flow rate.. .. ... .. ... 1710 litres/hr                                Maximum oil temperature (intermittent operation).. .. ... .. ... .. . 110°C
+Maximum low-pressure system pressure.. ..  ... ..  ... ..  ... ..  ... 300 kPa
+Pressure measured at fuel inlet to engine .. .. .. . .. .. . .. .. . .. .. . 300 kPa                     Lubricating oil
+Maximum fuel temperature at fuel inlet .. .. .. . .. .. . .. .. . .. .. . .. .. . . 58ºC
+Governor type .. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . ..  Electronic  Relief valve opening pressure.. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. 550 kPa
+Fuel cooler included7.. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. Yes   Minimum oil pressure.. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. 340 kPa
+                                                                                                         Oil pressure at maximum no load speed.. .. ... .. ... .. ... .. ... .. 400 kPa
+Fuel specification                                                                                       Oil flow at rated speed.. .. ... .. ... .. ... .. ... .. ... .. ... .. ... 402 litres/min
+                                                                                                         Oil consumption (typical after 250 hours) .. ..  ... ..  ... ..  ... 0.25% of fuel
+Recommended fuel conformity.. .. ... .. ... .. ..BS2869 A2 or BSEN590                                    Oil grade .. ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ... ..  ..API-CH-4
+Maximum sulphur in fuel limit ..  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  ..0.5%
+                                                                                                         Maximum engine operating angles
+Fuel consumption8
+                                                                                                         Front up, front down ..  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ... 5°
+    Prime/DCP     2183 kW @ 1500 rpm                                                                     Right side up, right side down .. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . ..  .10°
+load condition %        Prime/DCP
+                            g/kWh                                                                        Induction system
+         100                  209
+          75                  201                                                                        Maximum air intake restriction (clean filter) ..  .. ...  .. ...  .. ...  .. 1.24 kPa
+          50                  202                                                                        Maximum air intake restriction (dirty filter).. .. .. . .. .. . .. .. . .. .. 3.71 kPa
+                                                                                                         Maximum temperature rise to air filter .. .. ... .. ... .. ... .. ... .. ... .. .. 5°C
+                                                                                                         Air filter type .. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. Dry
+                                                                                                         Number of air filters.. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. 4
+
+Load acceptance9
+
+The engine speed governing complies with the requirements of
+classification 3 and 4 of ISO 8528-12 and to G2 and G3 operating
+limits stated under ISO 8528-5.
+
+Footnotes:
+
+7.	 Where fuel cooler is provided, component details can be found on GA drawing.
+
+8.	 For conversion to litres/hr use the following formula with the correct fuel density:  SFC (kg/kWh)             x Power (kW) = Fuel Consumption (litres/hr)
+
+                                                                                          Fuel density (kg/litre)
+
+9.	 Please contact Perkins Applications Engineering for any further information.
+
+4 of 7                                                                Perkins Engines Company Limited
+                                                                      Peterborough, PE1 5FQ, United Kingdom
+Publication No. TPD2292 Issue 1, January 2021.                        Tel: +44 (0)1733 583000
+                                                                      Fax: +44 (0)1733 582240
+Copyright © 2021 Perkins Engines Company Limited, all rights          www.perkins.com
+reserved. No part of this document may be reproduced in any form
+or by any means, without prior written permission of Perkins Engines
+Company Limited. The information in this document is substantially
+correct at the time of printing and may be altered subsequently.
+Exhaust system                                                                                        Engine mounting
+
+Number of exhaust outlets.. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ...2           Maximum static bending moment at rear face of block.. .. ... . 1356 Nm
+Exhaust outlet diameter .. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ...254mm               Maximum static bending moment for exhaust outlet
+Exhaust outlet flange size and type.. .. ... .. ... .. ... ..  10 inch, Table D                       (for muffler design).. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .0 Nm
+Maximum back pressure at exhaust outlet .. .. ... .. ... .. ... .. ... ..4 kPa                        Maximum additional load applied to flywheel
+                                                                                                      due to all rotating components .. .. ... .. ... .. ... .. ... .. ... .. ... .. . 850 kg
+Electrical system
+                                                                                                                 Minimum battery cold cranking amps
+Alternator output voltage..  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. 24 V                          with block heaters
+Alternator output current ..  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. 55 amps                                        CCA
+Starter motor input voltage.. .. ... .. ... .. ... .. ... .. ... .. ... .. ... .. ... . 24 V                                         720 amps
+Starter motor power draw.. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. 16.4 kW                                        720 amps
+Number of teeth on flywheel.. .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . .. .. . 156
+Number of teeth on starter pinion .. .. ... .. ... .. ... .. ... .. ... .. ... .. ... 12
+Minimum average cranking speed .. .. .. . .. .. . .. .. . .. .. . .. .. . .. 120 rpm
+Engine stop method ..  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  .. ...  . Electronic
+
+Cold start recommendations10
+
+         Minimum starting temperature     Engine oil
+                                             grade
+                             °C
+                             0             15W/40
+Maximum battery cold cranking amps (CCA)   15W/40
+
+Footnotes:
+
+10.	 Cold cranking Amps as per SAEJ537.
+
+5 of 7                                                                Perkins Engines Company Limited
+                                                                      Peterborough, PE1 5FQ, United Kingdom
+Publication No. TPD2292 Issue 1, January 2021.                        Tel: +44 (0)1733 583000
+                                                                      Fax: +44 (0)1733 582240
+Copyright © 2021 Perkins Engines Company Limited, all rights          www.perkins.com
+reserved. No part of this document may be reproduced in any form
+or by any means, without prior written permission of Perkins Engines
+Company Limited. The information in this document is substantially
+correct at the time of printing and may be altered subsequently.
+Noise data
+
+Noise data of the ElectropaK, this excludes exhaust outlet noise except where specifically stated, measured in a semi-anechoic environment.
+Measurements taken in accordance with ISO 6798-1:2020.
+
+ElectropaK                                                                   Raw exhaust outlet noise level at turbocharger
+                                                                             outlet
+                Average sound pressure level11,12 (LpA) at 1m (dBA)
+                                       50 Hz @ 1500 rpm                                             Exhaust sound power level13 (LWA) (dBA)
+                                                  111                                                               50 Hz @ 1500 rpm
+                                                                                                                              132
+
+Sound distribution around ElectropaK                                                                            Microphone positions
+
+        Position     Sound pressure level (LpA) at 1m (dBA)                                                  5  1                     8
+(reference diagram)                50 Hz @ 1500 rpm
+                                       not measured                                                             1m
+             1
+
+2                    111
+
+3                    107
+
+4                    111
+
+5                    111                                                                                     2  9                     4
+
+6                    111
+
+7                    112
+
+8                    111
+
+9                    not measured
+
+                                                                                                             6  3                     7
+
+                                                                                                                Front of engine
+
+Footnotes:
+
+11.	 Sound pressure reference level: 20 μPa.
+12.	 Average 1m sound pressure level to sound Power conversion add 15.1 dB.
+13.	 Sound power reference level: 1pW.
+
+6 of 7                                                                Perkins Engines Company Limited
+                                                                      Peterborough, PE1 5FQ, United Kingdom
+Publication No. TPD2292 Issue 1, January 2021.                        Tel: +44 (0)1733 583000
+                                                                      Fax: +44 (0)1733 582240
+Copyright © 2021 Perkins Engines Company Limited, all rights          www.perkins.com
+reserved. No part of this document may be reproduced in any form
+or by any means, without prior written permission of Perkins Engines
+Company Limited. The information in this document is substantially
+correct at the time of printing and may be altered subsequently.
+Spectral data
+
+⅓ Octave sound data for the ElectropaK and exhaust outlet noise level at turbocharger outlet.
+
+Exhaust noise LWA dBA                                                                                                        1/3 Octave sound data (Hz)
+50 Hz at 1500 rpm
+                                               50 63 80 100 125 160 200 250 315 400 500 630 800 1000 1250 1600 2000 2500 3150 4000 5000 6300 8k 10k 12.5k 16k 20k
+ElectropaK noise LpA
+at 1m dBA                                      88.0 89.1 92.7 104.0 109.8 108.8 108.6 111.8 116.6 117.9 119.2 121.3 119.0 120.3 120.4 121.5 121.7 122.3 121.4 120.1 119.2 119.3 118.2 117.6 116.5 112.0 103.4
+50 Hz at 1500 rpm
+                                               77.8              94.9  101.4  104.8  106.0                                   107.2  104.0  101.9                                                                          91.4
+
+Sound spectra
+
+      140
+
+Sound pressure at 1m / sound power (dBA)  120
+
+                                          100
+
+                                          80
+
+                                          60
+
+                                          40
+
+                                          20
+
+                                          0
+
+                                               50
+                                                     63
+                                                           80
+                                                                  100
+                                                                        125
+                                                                               160
+                                                                                     200
+                                                                                           250
+                                                                                                  315
+                                                                                                        400
+                                                                                                               500
+                                                                                                                     630
+                                                                                                                           800
+                                                                                                                                  1000
+                                                                                                                                        1250
+                                                                                                                                               1600
+                                                                                                                                                     2000
+                                                                                                                                                            2500
+                                                                                                                                                                  3150
+                                                                                                                                                                        4000
+                                                                                                                                                                               5000
+                                                                                                                                                                                     6300
+                                                                                                                                                                                            8k
+                                                                                                                                                                                                  10k
+                                                                                                                                                                                                        12.5k
+                                                                                                                                                                                                               16k
+                                                                                                                                                                                                                     20k
+
+                                          Exhaust noise LwA dBA                            1/3 octave centre frequency (Hz)
+                                          50 Hz at 1500 rpm
+                                                                 ElectropaK noise LpA at 1m dBA
+                                                                 50 Hz at 1500 rpm
+
+7 of 7                                                                 Perkins Engines Company Limited
+                                                                       Peterborough, PE1 5FQ, United Kingdom
+Publication No. TPD2292 Issue 1, January 2021.                         Tel: +44 (0)1733 583000
+                                                                       Fax: +44 (0)1733 582240
+Copyright © 2021 Perkins Engines Company Limited, all rights           www.perkins.com
+reserved. No part of this document may be reproduced in any form
+or by any means, without prior written permission of Perkins Engines
+Company Limited. The information in this document is substantially
+correct at the time of printing and may be altered subsequently.
+

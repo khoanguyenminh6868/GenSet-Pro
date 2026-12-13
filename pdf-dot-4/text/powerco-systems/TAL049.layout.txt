@@ -1,0 +1,648 @@
+          TAL 049
+
+       Low Voltage Alternator - 4 poles
+
+730 to 1000 kVA - 50 Hz / 915 to 1250 kVA - 60 Hz
+                         Electrical and mechanical data
+TAL 049
+
+The best of performance
+
+The Leroy-Somer TM TAL 049 alternator has been designed to offer you
+the best power generation performances. With its meticulous design and
+optimized architecture, the TAL 049 strikes the perfect balance between
+compactness, reliability, performance and longevity.
+Whatever your application, the Leroy-Somer TM TAL 049 alternator will meet
+your needs and will adapt to all situations.
+
+Standards
+
+The Leroy-Somer TM TAL 049 alternator meets all key international standards
+and regulations, including IEC 60034, NEMA MG 1.32-33, ISO 8528-3,
+CSA C22.2 n°100-14 and UL 1446 (UL 1004 on request).
+Also compliant with IEC 61000-6-2, IEC 61000-6-3, IEC 61000-6-4,
+VDE 0875G, VDE 0875N and EN 55011, group 1 class A for European zone.
+The Leroy-Somer TM TAL 049 alternator can be integrated in EC marked
+generator set, and bears EC, UKCA and CMIM markings.
+It is designed, manufactured and marketed in an ISO 9001 and ISO 14001
+quality assurance environment.
+
+Electrical characteristics and performances
+
+  ● Class H insulation
+  ● Shunt excitation
+  ● Low voltage winding:
+
+     Three-phase 50 Hz: 220V - 240V and 380V - 415V (440V)
+                      60 Hz: 208V - 240V and 380V - 480V
+
+  ● 6-terminal plates in 6-wire version or suitable for 12-wire option
+  ● Optimized performance
+
+Excitation and regulation system                                                Regulation options
+
+                                         Excitation system
+
+                AVR        SHUNT      AREP+                   PMG       ULC/US  Remote voltage             C.T.
+                                      (option)               (option)            potentiometer  Current transformer
+                R150       Standard                                        √
+                R180                 Standard               Standard       √                        for paralleling
+                D350        Option    Option                 Option        √
+   Three-phase  R150       Standard                                             √
+       6-wire   R250                 Standard               Standard
+                R180        Option    Option                 Option             √                   √
+   Three-phase  D350
+      12-wire               Option                                              √                   √*
+
+                                                                                √
+
+                                                                                √
+
+                                                                                √                   √
+
+                                                                                √                   √*
+
+*: only with AREP+ or PMG
+
+Protection system and options
+
+  ● Degree of protection: IP 23
+  ● Complete winding protection for non-harsh environments with relative humidity ≤ 95%
+  ● Options:
+
+     - Three-phase 12-wire with 7-terminal plates
+     - AREP+ or PMG excitation
+     - ULc/us
+     - Customized painting (unpainted machine as standard)
+     - Space heater
+     - Droop kit for alternator paralleling
+     - Stator sensors
+     - Winding 8 optimized for three-phase 380V / 416V - 60 Hz
+     - Reinforced winding protection for harsh environments and relative humidity greater than 95% (system 2 - 4 without derating)
+
+Mechanical construction
+
+  ● Compact and rugged assembly to withstand engine vibrations
+  ● Steel frame
+  ● Cast iron flanges and shields
+  ● Single-bearing design to be suitable with most diesel engines
+  ● Greased for life bearings
+  ● Standard direction of rotation: clockwise when looking at the drive end view (for anti-clockwise, derate the machine by 5%)
+
+Terminal box design
+
+  ● Easy access to AVR and terminals
+  ● Standard terminal box with possibility of mounting measurement CTs
+  ● Possibility of current transformer for parallel operation
+
+2
+TAL 049 - 730 to 1000 kVA - 50 Hz / 915 to 1250 kVA - 60 Hz
+
+General characteristics
+
+Insulation class                        H                       Excitation system 6-wire                                    SHUNT           AREP+ / PMG
+                                                                                                                                                 R180
+Winding pitch             2/3 (wind.6S - 6-wire / wind.6 - 12-wire) AVR type                                                R150
+                                                                                                                                            AREP+ / PMG
+Number of wires                       6 (12 option)             Excitation system 12-wire (option)                          SHUNT                R180
+                                                                                                                                                 ± 0.5 %
+Protection                            IP 23                     AVR type                                                    R150
+                                                                                                                                     < 3.5 %
+Altitude                              ≤ 1000 m                  Voltage regulation (**)                                     ± 0.8 %  < 5 %
+                                                                                                                                     < 50
+Overspeed                             2250 R.P.M.               Total Harmonic Distortion THD (***) in no-load                       < 2%
+
+Air flow 50 Hz                          1 m3/s                  Total Harmonic Distortion THD (***) in linear load
+
+Air flow 60 Hz                        1.2 m3/s                  Waveform: NEMA = TIF (***)
+
+AREP+/PMG Short-circuit current = 2.7 In : 5 seconds (*)        Waveform: I.E.C. = THF (***)
+
+(*) D350: 10 seconds (**) Steady state (***) Total harmonic distortion between phases, no-load or on-load (non-distorting)
+
+Ratings 50 Hz - 1500 R.P.M.
+
+kVA / kW - P.F. = 0.8
+
+Duty / T° C         Continuous / 40 °C               Continuous / 40 °C                Stand-by / 40 °C                           Stand-by / 27 °C
+
+Class / T° K              H / 125° K                      F / 105° K                       H / 150° K                                H / 163° K
+  Phase                      3 ph.                           3 ph.                             3 ph.                                    3 ph.
+
+ Y                  380V  400V  415V    440V         380V 400V 415V 440V        380V 400V 415V           440V               380V 400V 415V 440V
+ ∆                  220V  230V  240V    220V                                    220V 230V 240V           220V
+YY (*)                    200V                       220V 230V 240V                                                         220V 230V 240V
+                                                                                           200V
+                                                          200V           220V                                                        200V           220V
+
+TAL 049 B kVA 730 730 730 665                        665 665 665 605            775 775 775 705                             805 805 805 730
+
+              kW 584 584 584 532                     532 532 532 484            620 620 620 564                             644 644 644 584
+
+TAL 049 C kVA 820 820 820 810                        745 745 745 735            870 870 870 860                             910 910 910 890
+
+              kW 656 656 656 648                     596 596 596 588            696 696 696 688                             728 728 728 712
+
+TAL 049 D kVA 910 910 910 820                        830 830 830 745            965 965 965 870                             1010 1010 1010 900
+
+              kW 728 728 728 656                     664 664 664 596            772 772 772 696                             808 808 808 720
+
+TAL 049 E kVA 1000 1000 1000 950                     910 910 910 865            1060 1060 1060 1005                         1100 1100 1100 1045
+
+              kW 800 800 800 760                     728 728 728 692            848 848 848 804                             880 880 880 836
+
+(*) 12-wire option
+
+Ratings 60 Hz - 1800 R.P.M.
+
+kVA / kW - P.F. = 0.8
+
+Duty / T° C         Continuous / 40 °C                    Continuous / 40 °C           Stand-by / 40 °C                            Stand-by / 27 °C
+                                                                F / 105° K                 H / 150° K                                  H / 163° K
+Class / T° K              H / 125° K                                3 ph.                      3 ph.                                       3 ph.
+  Phase                      3 ph.
+                                                     380V 416V 440V 480V        380V 416V 440V                              380V 416V 440V 480V
+ Y                  380V  416V  440V    480V         220V 240V                  220V 240V                480V               220V 240V
+ ∆                  220V  240V  220V    240V                                                             240V
+YY (*)                    208V                                  208V 220V 240V             208V 220V                                   208V 220V 240V
+                                                     660 725 765 835                                                        800 875 925 1005
+TAL 049 B kVA 725 795 840 915                         528 580 612 668           770 845 890 970                              640 700 740 804
+
+              kW 580 636 672 732                     740 810 855 935            616 676 712 776                             895 980 1040 1130
+                                                      592 648 684 748                                                        716 784 832 904
+TAL 049 C kVA 815 890 940 1025                                                  865 945 995 1085
+                                                     825 900 950 1035                                                       1000 1090 1155 1255
+              kW 652 712 752 820                      660 720 760 828           692 756 796 868                              800 872 924 1004
+
+TAL 049 D kVA 905 990 1045 1140                      900 985 1045 1140          960 1050 1110 1210                          1089 1192 1260 1375
+                                                      720 788 836 912                                                        871 954 1008 1100
+              kW 724 792 836 912                                                768 840 888 968
+
+TAL 049 E kVA 990 1083 1146 1250                                                1050 1150 1215 1325
+
+              kW 792 866 917 1000                                               840 920 972 1060
+
+(*) 12-wire option
+
+                                                                                                                                                          3
+TAL 049 - 730 to 1000 kVA - 50 Hz / 915 to 1250 kVA - 60 Hz
+
+Efficiencies 400 V - 50 Hz (— P.F.: 0.8) (--- P.F.: 1)
+
+                         TAL 049 B                                                                         TAL 049 D
+
+100 %                                                                             100 %
+
+   98                                                                             98                 96.4 96.8 96.8 96.7
+                           95.9 96.4 96.3 96.3
+                                                                                  96
+   96
+                                                                                  94
+   94         93.7       95.0 95.1 94.8 94.6                                              94.4       95.5        95.7 95.3 95.2
+                                                                                  92           93.8
+   92         93.0                                                                     0
+
+   90               200       400      600           800              kVA                 200 400 600 800 1000                          kVA
+        0
+                                                                1000                                                              1200
+
+                         TAL 049 C                                                100 %                    TAL 049 E
+
+100 %                    96.3 96.5 96.4 96.3                                      98                 96.8  97.0 96.9 96.8
+ 98
+ 96           94.5            95.3     95.2 94.7 94.5                             96      95.1             95.9         95.8 95.4 95.2
+ 94               93.9                                                                        94.5
+ 92                                                                               94
+ 90                                                              kVA                                                                                                          kVA
+       0                                                                          92
+                    200       400      600           800        1000                   0  200 400 600 800 1000 1200
+
+Reactances (%). Time constants (ms) - Class H / 400 V
+
+   Kcc Short-circuit ratio                                                   B              C                      D         E
+                                                                            0.42           0.34                   0.41      0.34
+       Xd     Direct-axis synchronous reactance unsaturated                 294            348                    303       348
+                                                                            150            177                    154       177
+       Xq     Quadrature-axis synchronous reactance unsaturated            2074           2094                   2138      2153
+                                                                            14.2           16.6                   14.1      16.1
+   T’do No-load transient time constant                                     100            100                    100       100
+                                                                            11.3           13.3                   11.3      12.9
+   X’d        Direct-axis transient reactance saturated                      10             10                     10        10
+                                                                            12.8           14.9                   12.4      14.1
+       T’d    Short-circuit transient time constant                         0.59           0.69                   0.59      0.67
+                                                                            12.1          14.11                  11.92     13.53
+   X”d Direct-axis subtransient reactance saturated                          15             15                     15        15
+
+   T”d Subtransient time constant                                           1.07           0.96                    1.1      0.89
+                                                                            3.73           3.97                   3.91      3.69
+   X”q Quadrature-axis subtransient reactance saturated                     41.9           44.4                   43.6      40.9
+                                                                            500            500                    500       500
+       Xo     Zero sequence reactance                                      1325           1389                   1560      1753
+                                                                           1849           1920                   2156      2402
+       X2     Negative sequence reactance saturated                         17.5           16.5                   14.6      16.2
+                                                                            11.5            13                    11.5      12.7
+       Ta     Armature time constant                                       9331           8807                   10176     9543
+                                                                           32326          36543                  35534     38279
+Other class H / 400 V data
+
+   io (A) No-load excitation current SHUNT/AREP+
+
+   ic (A) On-load excitation current SHUNT/AREP+
+
+   uc (V) On-load excitation voltage SHUNT/AREP+
+
+       ms     Response time (∆U = 20% transient)
+
+   kVA Start (∆U = 20% cont. or ∆U = 30% trans.) SHUNT*
+
+   kVA Start (∆U = 20% cont. or ∆U = 30% trans.) AREP+*
+
+       %      Transient ∆U (on-load 4/4) SHUNT - P.F.: 0.8 LAG
+
+       %      Transient ∆U (on-load 4/4) AREP+ - P.F.: 0.8 LAG
+
+       W      No-load losses
+
+       W      Heat dissipation
+
+* P.F. = 0.6
+
+4
+TAL 049 - 730 to 1000 kVA - 50 Hz / 915 to 1250 kVA - 60 Hz
+
+Transient voltage variation 400 V - 50 Hz
+
+              30%                       BC              ED                                                                                            CB ED
+
+                                                                                       30%
+
+              25%                                                                      25%
+
+Voltage drop  20%                                                        Voltage drop  20%
+
+              15%                                                                      15%
+
+              10%                                                                      10%
+
+              5%                                                                       5%
+
+              0%        500  1000       1500  2000                 2500                0%        500  1000 1500 2000 2500 3000
+                    0                                                                        0
+
+                        Phase loading (SHUNT) - kVA at P.F. = 0.8                      Phase loading (AREP+/PMG) - kVA at P.F. = 0.8
+
+              30%                             BC                   ED                                                                                   CB ED
+
+                                                                                       30%
+
+              25%                                                                      25%
+
+Voltage rise  20%                                                        Voltage rise  20%
+
+              15%                                                                      15%
+
+              10%                                                                      10%
+
+              5%                                                                       5%
+
+              0%             500        1000                       1500                0%             500   1000                 1500
+                    0                                                                        0
+
+                        Load shedding (SHUNT) - kVA at P.F. = 0.8                      Load shedding (AREP+/PMG) - kVA at P.F. = 0.8
+
+              30%                             BC D E                                                              BC D E
+              25%
+Voltage drop  20%                                                        Voltage drop  30%
+              15%                                                                      25%
+              10%       300  600   900  1200 1500 1800                                 20%       500  1000  1500  2000           2500
+                                                                                       15%
+               5%                                                                      10%
+               0%
+                                                                                        5%
+                     0                                                                  0%
+
+                                                                                              0
+
+                            Motor starting (SHUNT)                                               Motor starting (AREP+/PMG)
+                        Locked rotor kVA at P.F. = 0.6                                           Locked rotor kVA at P.F. = 0.6
+
+1) For a starting P.F. other than 0.6, the starting kVA must be multiplied by K = Sine P.F. / 0.8
+2) For voltages other than 400V (Y), 230V (Δ) at 50 Hz, then kVA must be multiplied by (400/U)2 or (230/U)2.
+
+                                                                                                                                                                                                                           5
+TAL 049 - 730 to 1000 kVA - 50 Hz / 915 to 1250 kVA - 60 Hz
+
+Efficiencies 480 V - 60 Hz (— P.F.: 0.8) (--- P.F.: 1)
+
+                          TAL 049 B                                                                                                 TAL 049 D
+
+100 %                                                                                                          100 %
+                                                                                                                98
+   96 95.4 96.1 96.2 96.2                                                                                       96              96.0 96.6 96.7 96.6
+                                                                                                                94
+              92.5        94.5        94.9 94.8 94.6                                                            92       93.5       95.2       95.5 95.4 95.2
+                                                                                                                90
+   92                                                                                                                 0  92.9
+                    92.0
+
+   88                                                                                              kVA                              500               1000                kVA
+        0
+              200 400 600 800 1000 1200                                                                                                                            1500
+
+                          TAL 049 C                                                                            100 %                TAL 049 E
+
+100 %                     95.8 96.3 96.3 96.2                                                                  98                   96.4 96.8 96.8 96.7
+ 98
+ 96           93.5              95.0      95.1           94.8 94.6                                             96                        95.6         95.8 95.5 95.3
+ 94                92.9
+ 92                                                                                                            94        94.2
+ 90                                                                                                                           93.8
+       0                                                                                                       92
+              200 400 600 800                            1000         kVA                                           0               500               1000                kVA
+
+                                                                1200                                                                                               1500
+
+Reactances (%). Time constants (ms) - Class H / 480 V
+
+   Kcc        Short-circuit ratio                                                                         B                C                     D            E
+                                                                                                          0.4             0.32                   0.4         0.33
+   Xd         Direct-axis synchronous reactance unsaturated                                              307              362                   317          363
+                                                                                                         156              185                   161          185
+   Xq         Quadrature-axis synchronous reactance unsaturated                                         2074             2094                  2138         2153
+                                                                                                         14.8             17.3                  14.8         16.8
+   T’do No-load transient time constant                                                                  100              100                   100          100
+                                                                                                         11.8             13.8                  11.8         13.4
+   X’d        Direct-axis transient reactance saturated                                                   10               10                    10           10
+                                                                                                         13.4             15.5                   13          14.7
+   T’d        Short-circuit transient time constant                                                      0.61             0.72                  0.61         0.7
+                                                                                                        12.64             14.7                 12.44         14.1
+   X”d        Direct-axis subtransient reactance saturated                                                15               15                    15           15
+
+   T”d        Subtransient time constant                                                                 1.07             0.96                  1.09         0.89
+                                                                                                          3.8             4.04                  3.97         3.74
+   X”q        Quadrature-axis subtransient reactance saturated                                            43              45.5                  44.6         41.9
+                                                                                                         500              500                   500          500
+   Xo         Zero sequence reactance                                                                   1625             1681                  1954         2114
+                                                                                                        2345             2297                  2743         2893
+   X2         Negative sequence reactance saturated                                                      17.9             17.1                  15.1         16.7
+                                                                                                         11.9             13.4                  11.9         13.1
+   Ta         Armature time constant                                                                    14344            13640                 15456        14627
+                                                                                                        40438            45078                 44272        47348
+Other class H / 480 V data
+
+    io (A) No-load excitation current SHUNT/AREP+
+
+   ic (A) On-load excitation current SHUNT/AREP+
+
+   uc (V) On-load excitation voltage SHUNT/AREP+
+
+   ms         Response time (∆U = 20% transient)
+
+   kVA        Start (∆U = 20% cont. or ∆U = 30% trans.) SHUNT*
+
+   kVA        Start (∆U = 20% cont. or ∆U = 30% trans.) AREP+*
+
+   %          Transient ∆U (on-load 4/4) SHUNT - P.F.: 0.8 LAG
+
+   %          Transient ∆U (on-load 4/4) AREP+ - P.F.: 0.8 LAG
+
+   W          No-load losses
+
+   W          Heat dissipation
+
+* P.F. = 0.6
+
+6
+TAL 049 - 730 to 1000 kVA - 50 Hz / 915 to 1250 kVA - 60 Hz
+
+Transient voltage variation 480 V - 60 Hz
+
+              30%                       BC              ED                                                                                              CB ED
+
+                                                                                       30%
+
+              25%                                                                      25%
+
+Voltage drop  20%                                                        Voltage drop  20%
+
+              15%                                                                      15%
+
+              10%                                                                      10%
+
+              5%                                                                       5%
+
+              0%        500  1000 1500 2000 2500 3000                                  0%        500 1000 1500 2000 2500 3000 3500
+                    0                                                                        0
+
+                        Phase loading (SHUNT) - kVA at P.F. = 0.8                      Phase loading (AREP+/PMG) - kVA at P.F. = 0.8
+
+              30%                             BC                   ED                                                                                   CB ED
+
+                                                                                       30%
+
+              25%                                                                      25%
+
+Voltage rise  20%                                                        Voltage rise  20%
+
+              15%                                                                      15%
+
+              10%                                                                      10%
+
+              5%                                                                       5%
+
+              0%        300  600   900  1200 1500 1800                                 0%        300  600  900  1200 1500 1800
+                    0                                                                        0
+
+                        Load shedding (SHUNT) - kVA at P.F. = 0.8                      Load shedding (AREP+/PMG) - kVA at P.F. = 0.8
+
+              30%                       BC D E                                         30%                      CB D E
+              25%                                                                      25%
+Voltage drop  20%                                                        Voltage drop  20%
+              15%                                                                      15%
+              10%       500  1000       1500  2000                 2500                10%       500  1000 1500 2000 2500 3000
+
+               5%                                                                       5%
+               0%                                                                       0%
+
+                     0                                                                        0
+
+                            Motor starting (SHUNT)                                               Motor starting (AREP+/PMG)
+                        Locked rotor kVA at P.F. = 0.6                                           Locked rotor kVA at P.F. = 0.6
+
+1) For a starting P.F. other than 0.6, the starting kVA must be multiplied by K = Sine P.F. / 0.8
+2) For voltages other than 480V (Y), 277V (Δ), 240V (YY) at 60 Hz, then kVA must be multiplied by (480/U)2 or (277/U)2 or (240/U)2.
+
+                                                                                                                                                                                                                           7
+TAL 049 - 730 to 1000 kVA - 50 Hz / 915 to 1250 kVA - 60 Hz
+
+3-phase short-circuit curves at no load and rated speed (star connection Y)
+
+TAL 049 B                        100000                                               AREP+
+                                  10000
+Symmetrical --------                1000                                           In
+Asymmetrical - - -                    100
+                                        10                                            SHUNT
+                      Current (A)        1
+                                             1
+                                                              10  100        1000  5000
+
+                                                                  Time (ms)
+
+TAL 049 C                        100000                                               AREP+
+                                  10000
+Symmetrical --------                1000                                           In
+Asymmetrical - - -                    100
+                                        10                                            SHUNT
+                                         1
+                      Current (A)            1
+
+                                                              10  100        1000  5000
+
+                                                                  Time (ms)
+
+Influence due to connection
+For (Δ) connection, use the following multiplication factor:
+- Current value x 1.732.
+
+8
+TAL 049 - 730 to 1000 kVA - 50 Hz / 915 to 1250 kVA - 60 Hz
+
+3-phase short-circuit curves at no load and rated speed (star connection Y)
+
+TAL 049 D                        100000                                                           AREP+
+                                  10000
+Symmetrical --------                1000                                                       In
+Asymmetrical - - -                    100
+                                        10                                                        SHUNT
+                                         1
+                      Current (A)            1
+
+                                                  10  100                           1000       5000
+
+                                                      Time (ms)
+
+TAL 049 E                        100000                                                           AREP+
+                                  10000
+Symmetrical --------                1000                                                       In
+Asymmetrical - - -                    100
+                                        10                                                        SHUNT
+                                         1
+                      Current (A)            1
+
+                                                  10  100                           1000       5000
+
+                                                      Time (ms)
+
+Influence due to short-circuit                        Instantaneous (max.)          3 - phase  2 - phase L / L  1 - phase L / N
+Curves are based on a three-phase short-circuit.      Continuous                         1           0.87              1.3
+For other types of short-circuit,                     Maximum duration (AREP+/PMG)       1            1.5              2.2
+use the following multiplication factors.                                                             1.5
+
+                                                                                                                                 9
+TAL 049 - 730 to 1000 kVA - 50 Hz / 915 to 1250 kVA - 60 Hz
+
+Single-bearing dimensions
+
+                                                 L                                          Access to terminals                620
+                                                                                                                                   ß°
+                                                    LB                                      Access to regulator                                Optional cable
+                                                                                                                      110                      output
+            AH                    Xg                            620             45.5        Standard cable                    686
+                                                                                 15.5       output                            786                   M12
+                              LC
+
+                              CF
+
+                                                                                PMG optional                                                                 608
+                                                                                                                                                                   1008
+ØP                                                                                          XBG holes Ø S
+     0                                                                                      equidist. on Ø M
+                                                                                Ø 243
+      Ø N - 0.127                                                                                            90
+             - 0.05                                                                         X holes Ø Y                                        1 2
+                                                                                            equidist. on Ø U                                      0
+              Ø BX - 0.15
+                                                                                                              60                                    400 - 2
+                                                                                144.7
+
+    AIR OUTLET                              259                                    AIR INLET
+                   6                   C                                           Access to
+                                                                                rotating diodes
+                   W
+                                                      90                336.5
+                                                            10
+
+                                                                35
+
+Dimensions (mm) and weight                                                                                                Coupling
+
+Type                          L without PMG             LB                 C            Xg       Weight (kg)              Flex plate 14                      18
+                                  maxi*
+
+TAL 049 B                         1372                  1331               650          629           1574                Flange S.A.E 1       X
+
+TAL 049 C                         1372                  1331               650          636           1635                Flange S.A.E ½       X
+
+TAL 049 D                         1462                  1421               650          673           1788                Flange S.A.E 0       X                                                  X
+
+TAL 049 E                         1462                  1421               650          681           1837                Flange S.A.E 00                                                         X
+
+* L maxi = LB + AH maxi + 15.5
+
+Flange (mm)                                                                                      Flex plate (mm)
+
+S.A.E. P                   N           M         LC XBG S W                     ß° CF            S.A.E.           BX      U                 X  Y             AH
+
+    1       773 511.175 530.225 228.5 12                            12     6    15°     38       14               466.7   438.15            8  14            25.4
+
+    ½       773 584.2 619.125 228.5 12                              14     6    15°     17       18               571.5   542.92            6  17            15.7
+
+    0       773 647.7             679.45 228.5 16                   14     6    11° 15’ 37
+
+    00 883 787.4                  850.9          245    16          14     7    11° 15’ 40
+
+Torsional analysis data                                                                 Xr
+
+                                                        Ø 130
+                                                                Ø 135
+                                                                                  Ø 145
+                                                                                                         Ø 145
+                                                                                                                                                               Ø 149
+                                                                                                                                                                             Ø 145
+                                                                                                                                                                                  Ø 140
+                                                                                                                                                                                        Ø 115
+                                                                                                                                                                                            Ø 90
+                                                                                                      Lr
+
+Centre of gravity: Xr (mm), Rotor length: Lr (mm), Weight: M (kg), Moment of inertia: J (kgm2): (4J = MD2)
+
+Flex plate                                              S.A.E. 14                                                         S.A.E. 18
+
+Type                              Xr                Lr                  M            J           Xr                   Lr               M                       J
+                                                                                                                                                             10.25
+TAL 049 B                         625            1351               623         9.99             614              1351                 625                   10.61
+                                                                                                                                                             11.60
+TAL 049 C                         633            1351               640         10.35            622              1351                 642                   12.18
+
+TAL 049 D                         671            1441               697         11.34            659              1441                 699
+
+TAL 049 E                         679            1441               724         11.92            667              1441                 726
+
+NOTE : Dimensions are for information only and may be subject to modifications. The torsional analysis of the transmission is imperative. All values are available
+upon request.
+
+10
+TAL 049
+
+                                                                                                                                                                                                                         11
+                     www.nidecpower.com
+
+Connect with us at:  © 2025 Moteurs Leroy-Somer SAS. The information contained in this brochure is for guidance only and
+                     does not form part of any contract. The accuracy cannot be guaranteed as Moteurs Leroy-Somer SAS
+                     have an ongoing process of development and reserve the right to change the specification of their products
+                     without notice.
+                     Moteurs Leroy-Somer SAS. Headquarters: Bd Marcellin Leroy, CS 10015, 16915 Angoulême Cedex 9,
+                     France. Share Capital: 32,239,235 €, RCS Angoulême 338 567 258.
+
+                                                                                                                                     5677 en - 2025.01 / u
+

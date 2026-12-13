@@ -1,0 +1,694 @@
+                        ECO38 4 C
+
+     Rev. 1
+
+Powered by TCPDF (www.tcpdf.org)
+All electrical / mechanical data are to be considered as a reference and they can
+                              be modiﬁed without any notice.
+
+       This document is a propriety of Mecc Alte S.p.A.. All rights reserved.
+General Data
+
+Standards
+
+Alternators are designed and produced within an ISO 9001 environment. The entire series is manufactured according to, and
+complies with, the most common specifications such as CEI 2-3, IEC 34-1, EN 60034-1, VDE 0530, BS 4999-5000, NF 51.111,
+NEMA MG 1-2011, ISO 8528-3. They also comply with other specific standards such as UL1446, UL 1004/4 and /B and
+CAN/CSA-C22.2 No14-95-No100-95.
+
+Windings and Performances
+
+All windings are 2/3rds pitch to eliminate triplen harmonics within the voltage waveform and to avoid excessive neutral
+currents in certain parallel operating conditions. A fully interconnected aluminium or copper damper cage is supplied on the
+rotor of all models (excluding the ECP3 series).
+
+ 12 wire reconnectable:
+      50Hz – 380V to 440V and 220/110V to 240/120V (de-rates may apply at certain voltages)
+      60Hz – 380V to 480V and 220/110V to 240/120V (de-rates may apply at certain voltages)
+
+ 6 wire reconnectable:
+    50Hz – 380V to 440V and 220V to 240V (de-rates may apply at certain voltages)
+    60Hz – 380V to 480V and 220V to 240V (de-rates may apply at certain voltages)
+
+Winding                        Standard                                    Special (dedicated)
+Configurations
+                           12 wire          6 wire      380V and         690V 50/60Hz     220-240V 1ph        220-240V 1ph
+ECP3 to ECO38         Reconnectable    Reconnectable    600V 60Hz                              50Hz                60Hz
+
+ECO40 to ECO46        Std                   Option         Option          Option         Option                  Option
+
+ECO47                 Std                   Option      Option             Option
+                                                        Option             Option
+Insulation materials                                                                              Option (to ECO40)
+
+High efficiency                Std 4 wires
+
+High motor starting   Class H               Class H     Class H            Class H        Class H             Class H
+THD (Total Harmonic
+Distortion)           Std                   Std         Std                Std                    Std         Std
+Interference
+suppression                >300%            >300%            >300%            >300%            >300%               >300%
+
+                      Typically <3.5%  Typically <3.0%  Typically <3.5%  Typically <3.5%  Typically <4.5%     Typically <4.5%
+                        full load L-L    full load L-L    full load L-L    full load L-L    full load L-N       full load L-N
+
+                                       VDE 0875 G/N/K, EN61000-6-3, EN61000-6-2, others available on request
+
+Winding Protection
+
+There are various degrees of protection for the windings following the standard impregnation process, as can be seen here.
+The TOTAL+ butadienic black flexible coating is recommended for arduous applications.
+
+Winding Protection:   STANDARD              STANDARD+              GREY                   GREY+               TOTAL+
+ECP3                       Std                  Option             Option                 Option              Option
+ECP28 and ECP32             -                     Std              Option                 Option              Option
+NPE, ECP34 to ECO47         -                      -                                      Option              Option
+                                                                    Std
+
+                                                                                          World-class Alternators | 3
+ General Data
+
+Grey treatment (marinization) on the left, TOTAL+ treatment shown on the right. The EG43 grey varnish, is an high
+temperature insulating enamel that forms a tough and flexible film, with excellent moisture and chemical protection. It is
+water and oil proof, and also protects windings from abrasion. It is applied spraying an over coating layer over the
+impregnated winding, or dipping the stator in a varnish barrel for superior treatments.
+The TOTAL+ is a Mecc Alte protection system. It is the ultimate winding treatment that offers truly superior performances
+when the environment is really harsh, or the application very demanding. The TOTAL+ is also extremely resistant to the
+particle abrasion as it adsorbs the impacts.
+
+Design
+
+The robust mechanical structure withstands up to 5G in any direction and 9G vertically and its design permits easy access to
+the connections and components during routine maintenance check-ups. The mechanical design has used the most advanced
+FEM analisys. The materials used are: DD12 steel for the frame, C45 steel for the shaft and cast iron or aluminum pressure die
+cast for the end-brackets: fans are either aluminum die casted or nylon fiber glass loaded, UL compliant materials. Rotors are
+dynamically balanced according grades 6.3 (up to series 32) or 2.5 (from series 34 onwards) of ISO 1940-1.
+
+Terminals and Terminal Box
+
+Easy access to regulators is assured through a pull out drawer or a drop down
+panel to allow safer adjustment. Large terminal boxes allow easy access of
+power cables, in the ECO43 and ECO46 higher power ranges the terminal
+allow the convenient choice of power cable or busbar connection with
+versatility of entry and connection. Current transformers are available as an
+option on series ECO 40, 43, 46 and 47 with single or dual output.
+
+On C type family has been installed a new AVR panel. Terminal boards have
+been redesigned into a special L configuration, specifically to ease customer
+wiring; with this kind of terminal board it is posible to place a second terminal
+board in order to get 12 available terminals. Current transformers are
+available as an option on series ECO38 with single or dual output.
+
+Ingress Protection
+
+In addition to the protection on the windings themselves, alternators can
+increase the protection on the inlet side. Standard level is IP23 but the
+following solutions are also available: IP23 DP with inlet filters, IP23 with only
+terminal box in IP45, IP43 and IP45. Derates may be applied.
+Info: https://www.meccalte.com/downloads/MA0605_Bulletin_IP.pdf
+
+                                                                                                                               World-class Alternators | 4
+General Data
+
+Excitation and Regulation Systems
+
+All ECP/ECO series have MAUX auxiliary winding to power the digital regulator. Both DSR and the DER1 are available to
+connect to PC through the DxR2 USB interface and DxR TERMINAL software to interrogate/download alarms & settings for
+analysis or for cloning other regulators. DER2 has got an integrated USB connection and can be connected to the PC without
+any optional connection boards. More settings such as LAMS, digital RAM based synchronous external control and soft start
+are obtainable through the DxR connection. Simple analogue potentiometers are available for the more usual adjustments.
+
+Excitation Systems                      DSR    DER1                                           DER2
+
+ECP3 to ECO38                           Std    Option                                         Option
+
+ECO40 to ECO46                          -      Std                                            Option
+
+ECO47                                   -      -                                              Std
+
+Parallel Operation                      √      √                                              √
+
+Mains Parallel                          √      √                                              √
+
+3 Phase Sensing (rms)                   -      √                                              √
+
+Accuracy                                +/-1%  +/-0.5%                                        +/-0.5%
+
+Remote Voltage Control                  √      √                                              √
+
+Alarm Log                               √      √                                              √
+
+Analogue and Digital Configurable       √      √                                              √
+
+LAMS (Load Acceptance V/f)              √      √                                              √
+
+APO (Active Protection Output)          √      √                                              √
+
+Soft Start                              √      √                                              √
+
+High dynamic response                   -      -                                              √
+
+USB connection without external boards  -      -                                              √
+
+For a given motor start duty a smaller generator may be selected – as it has lower subtransient reactance values for non-
+linear loads. The whole range from 6.5 to 3400kVA is capable of >300% sustained short circuit current for up to 20 seconds.
+
+Optional PMG
+
+The Mecc Alte PMG is available on ECP28, ECP30, ECP32, ECP34 and ECO38 as factory-fitted
+option; alternatively, only the predisposition for the retrofit, for subsequent assembly, is
+available on option.
+
+On ECO 40, 43 and 46 series it is available as a factory-fitted or retro-fitted options.
+
+For ECO47 PMG is standard.
+
+The complete AVR range is fully compatible with both MAUX and PMG systems, this
+minimises spare part management and flexibility of stock as one AVR suits all applications.
+The PMG is delivering the same amount of kVA available with the MAUX.
+
+                                                        World-class Alternators | 5
+General Data
+
+Dew Heater
+
+Our entire range can be equipped with anti-condensation resistors of adequate power and
+sized for the alternator. Voltage for heaters must be specified when ordering. New cylindrical
+cartridge style heaters are available on request and it can be retrofitted.
+
+Accessories
+
+Additional optionals can be fit on our alternator series, such as PTC thermistors or PT100 both on windings and bearings, dew
+heaters, high and low profile of terminal boxes (on most series), parallel devices, current and voltage transformers, air filters,
+IP43 and IP45 protections and many others.
+For more info visit: https://www.meccalte.com/en/products/alternators/accessories/c-type-accessories
+
+Deration coefficients
+
+                                                           Ambient temperature (Celsius)
+
+Altitude (meters)          25    40                45      50            55                 60    65           70
+      ≤ 1000
+                           1.07  1                 0.96    0.93          0.91               0.89  0.85         0.82
+  > 1000 ≤ 1500
+  > 1500 ≤ 2000            1.01  0.96              0.92    0.89          0.87               0.84  0.81         0.77
+ > 2000 ≤ 3000
+ > 3000 ≤ 4000             0.96  0.91              0.87    0.84          0.83               0.79  0.77         0.73
+ > 4000 ≤ 5000
+ > 5000 ≤ 6000             0.90  0.85              0.81    0.78          0.76               0.73  0.71         0.68
+
+                           0.84  0.78              0.75    0.73          0.70               0.68  0.66         0.62
+
+                           0.78  0.72              0.69    0.67          0.65               0.62  0.59         0.56
+
+                           0.70  0.65              0.63    0.61          0.58               0.55  0.53         0.50
+
+Notes on short circuit curves
+
+The indicated coefficients have to be used to correct the The indicated coefficient have to be used to correct the three
+
+three phase short circuit curves values as a function of the phase short circuit curves values as a function of the type of
+
+rated voltage.                                             short circuit voltage.
+
+           50 Hz   Factor                   60 Hz  Factor  Istantaneous            3 phase        2 phase L-L  1 phase L-N
+Voltage            0.93X         Voltage           0.85X     Minimum
+                                                   0.90X    Sustained                 1X             0.87X        1.30X
+  380                1X            415             0.95X                              1X             1.80X        3.20X
+  400              1.04X           440                     Max Duration               1X             1.50X        2.50X
+  415              1.10X           460               1X                            20 sec.           10 sec.      4 sec.
+  440                              480
+
+All the curves are shown for series or parallel star connection at 400V 50 Hz or 480V 60 Hz. If the unit is reconnected from
+series to parallel star, the additional coefficient is 2X. From series star to series delta, it is 1.72X. From series star to parallel
+delta, it is 3.44X.
+
+                                                                                            World-class Alternators | 6
+ECO38 4 C
+
+General characteristics                           4                Insulation class                                            H
+                                                  3                Protection class                                          IP23
+ Pole number                                     12                NDE Bearing type                                       6314.2RS
+ Phase number                                Brushless             DE Bearing type                                        6318.2RS
+ Number of wires                                DSR                Maximum Overspeed                                         2250
+ Execution                                      2/3                Altitude                                                0-1000
+ Regulator type                              T0405S3               Balancing                                              ISO1940-1
+ Winding pitch
+ Code voltage reference
+
+Ratings 50Hz
+
+kVA / kW @ Temp. Rise / Ambient °C - 0.8 PF
+
+                   STANDBY-163/27                  STANDBY-150/40          H-125/40                 F-105/40                B-80/40
+                                             380V 400V 415V 440V         400V 415V                400V 415V               400V 415V
+Series Star Y      380V 400V 415V 440V       190V 200V 208V 220V   380V  200V 208V    440V  380V  200V 208V   440V  380V  200V 208V  440V
+                                             220V 230V 240V 254V   190V  230V 240V    220V  190V  230V 240V   220V  190V  230V 240V  220V
+Parallel Star YY   190V 200V 208V 220V       110V 115V 120V 127V   220V  115V 120V    254V  220V  115V 120V   254V  220V  115V 120V  254V
+                                             188 188 188 173       110V  180 180      127V  110V  170 170     127V  110V  144 144    127V
+Series Delta Δ     220V 230V 240V 254V       150 150 150 138       180   144 144      165   170   136 136     155   144   115 115    132
+                                             211 211 211 200       144   200 200      132   136   185 185     124   115   160 160    106
+Parallel Delta ΔΔ  110V 115V 120V 127V       169 169 169 160       200   160 160      190   185   148 148     175   160   128 128    152
+                                             237 237 237 221       160   225 225      152   148   207 207     140   128   180 180    122
+ECO38 1S4 C        kVA 196 196 196 180       190 190 190 177       225   180 180      210   207   166 166     190   180   144 144    168
+                                             264 264 264 243       180   250 250      168   166   230 230     152   144   200 200    134
+                   kW 157 157 157 144        211 211 211 194       250   200 200      230   230   184 184     215   200   160 160    184
+                                             315 315 315 305       200   300 300      184   184   275 275     172   160   240 240    147
+ECO38 2S4 C        kVA 220 220 220 209       252 252 252 244       300   240 240      290   275   220 220     265   240   192 192    232
+                                             360 360 360 350       240   350 350      232   220   320 320     212   192   280 280    186
+                   kW 176 176 176 167        288 288 288 280       350   280 280      340   320   256 256     310   280   224 224    272
+                                             370 380 380 360       280   370 370      272   256   338 338     248   224   296 296    218
+ECO38 1M4 C        kVA 250 250 250 234       296 304 304 288       360   296 296      350   329   270 270     319   288   237 237    280
+                                                                   288                280   263               255   230              224
+                   kW 200 200 200 187
+
+ECO38 2M4 C        kVA 275 275 275 253
+
+                   kW 220 220 220 202
+
+ECO38 1L4 C        kVA 330 330 330 319
+
+                   kW 264 264 264 255
+
+ECO38 2L4 C        kVA 370 370 370 360
+
+                   kW 296 296 296 288
+
+ECO38 VL4 C        kVA 380 400 400 370
+
+                   kW 304 320 320 296
+
+Ratings 60Hz
+
+kVA / kW @ Temp. Rise / Ambient °C - 0.8 PF
+
+                   STANDBY-163/27                  STANDBY-150/40          H-125/40                 F-105/40                B-80/40
+                                             415V 440V 460V 480V         440V 460V                440V 460V               440V 460V
+Series Star Y      415V 440V 460V 480V       208V 220V 230V 240V   415V  220V 230V    480V  415V  220V 230V   480V  415V  220V 230V  480V
+                                             240V 254V 265V 277V   208V  254V 265V    240V  208V  254V 265V   240V  208V  254V 265V  240V
+Parallel Star YY   208V 220V 230V 240V       120V 127V 133V 138V   240V  127V 133V    277V  240V  127V 133V   277V  240V  127V 133V  277V
+                                             220 230 230 230       120V  220 220      138V  120V  205 205     138V  120V  176 176    138V
+Series Delta Δ     240V 254V 265V 277V       176 184 184 184       210   176 176      220   195   164 164     205   168   141 141    176
+                                             242 253 253 253       168   240 240      176   156   220 220     164   134   192 192    141
+Parallel Delta ΔΔ  120V 127V 133V 138V       194 202 202 202       230   192 192      240   210   176 176     220   184   154 154    192
+                                             274 284 284 284       184   270 270      192   168   250 250     176   147   216 216    154
+ECO38 1S4 C        kVA 225 236 236 236       219 227 227 227       260   216 216      270   240   200 200     250   208   173 173    216
+                                             305 316 316 316       208   300 300      216   192   280 280     200   166   240 240    173
+                   kW 180 189 189 189        244 253 253 253       290   240 240      300   270   224 224     280   232   192 192    240
+                                             341 357 378 378       232   340 360      240   216   310 330     224   186   272 288    192
+ECO38 2S4 C        kVA 253 264 264 264       273 286 302 302       325   272 288      360   300   248 264     330   260   218 230    288
+                                             391 438 438 438       260   420 420      288   240   385 385     264   208   336 336    230
+                   kW 202 211 211 211        313 350 350 350       380   336 336      420   350   308 308     385   304   269 269    336
+                                             401 442 442 453       304   430 430      336   280   394 394     308   243   344 344    269
+ECO38 1M4 C        kVA 289 300 300 300       321 354 354 362       390   344 344      440   359   315 315     403   312   275 275    352
+                                                                   312                352   287               322   250              282
+                   kW 231 240 240 240
+
+ECO38 2M4 C        kVA 319 330 330 330
+
+                   kW 255 264 264 264
+
+ECO38 1L4 C        kVA 358 374 396 396
+
+                   kW 286 299 317 317
+
+ECO38 2L4 C        kVA 402 444 444 444
+
+                   kW 322 355 355 355
+
+ECO38 VL4 C        kVA 413 455 455 465
+
+                   kW 330 364 364 372
+
+                                                                                                  World-class Alternators | 7
+ECO38 4 C
+
+Reactance & Time constants- Class H / 400V
+
+Unsaturated (ref. EN60034-4)               ECO38 1S4 C  ECO38 2S4 C  ECO38 1M4 C  ECO38 2M4 C  ECO38 1L4 C  ECO38 2L4 C  ECO38 VL4 C
+                                              203,9          207         198,7        214,2       215,3         222,5        226,3
+Xd Direct-axis synchronous reactance %           10         11,4          12,7         14,5        15,8         17,8          19,2
+                                               5,69         6,11          6,72         7,45        8,38         9,73          10,8
+X'd Direct-axis transient reactance  %        100,3         113,8        109,7        121,1       124,2         130,4        135,6
+
+X''d Direct-axis subtransient reactance %     100,3         113,8        109,7        121,1       124,2         130,4        135,6
+
+Xq Quadrature-axis synchronous       %         20,4         22,2           23          22,8        21,5         20,8          20,1
+
+      reactance                                13,2         14,8          15,9         16,6        16,7         16,2          15,6
+                                                                                       2,48        2,38         2,28          2,18
+X'q Quadrature-axis transient        %
+                                                                                      177,8       178,7         184,7        187,8
+      reactance                                                                         12         13,1         14,8          15,9
+                                                                                       6,19        6,96         8,08          8,96
+X''q Quadrature-axis subtransient    %                                                            103,1         108,2        112,5
+                                                                                      100,5
+      reactance                                                                                   103,1         108,2        112,5
+                                                                                      100,5
+X2 Negative-sequence reactance       %                                                             17,9         17,3          16,7
+                                                                                       18,9
+X0 Zero sequence reactance           %     2,79         2,59         2,69                          13,8         13,5          12,9
+                                                                                       13,7        2,38         2,28          2,18
+Saturated                                                                              2,48
+
+Xd Direct-axis synchronous reactance %     169,2        171,8        164,9
+                                           8,33         9,45         10,5
+X'd Direct-axis transient reactance  %     4,72         5,07         5,58
+                                           83,2         94,5           91
+X''d Direct-axis subtransient reactance %
+                                           83,2         94,5           91
+Xq Quadrature-axis synchronous       %
+                                           16,9         18,5         19,1
+      reactance
+                                             11         12,3         13,2
+X'q Quadrature-axis transient        %
+
+      reactance
+
+X''q Quadrature-axis subtransient    %
+
+      reactance
+
+X2 Negative-sequence reactance       %
+
+X0 Zero sequence reactance           %     2,79         2,59         2,69
+
+Kcc   Short circuit ratio                  0,44         0,46         0,45           0,44         0,43         0,42         0,53
+T'd   Transient time constant                           0,078        0,083         0,085        0,091        0,099        0,102
+T''d  Subtransient time constant     sec   0,073        0,012        0,013         0,013        0,012        0,013        0,012
+T'do  Open circuit time constant
+ Tα   Armature time constant         sec   0,011         0,9          1,1            1,3          1,4          1,5          1,6
+                                                        0,016        0,018         0,017        0,016        0,013        0,015
+                                     sec   0,7
+                                                                                    0,71         0,78         0,72          0,6
+                                     sec   0,015                                     2,8          3,9          3,9          3,1
+
+Additional information - Class H / 400V                                               -         16137        19465        20239
+                                                                                    300           <2           <2           <2
+Io Excitation current at no load     A        0,8          0,7         0,67        14133
+                                              3,2          3,0          3,0          <2         3 / 2,9     3,1 / 2,9     3,2 / 3
+Ic Excitation current at full load   A                                            2,9 / 3,1    2,6 / 2,8    2,7 / 2,7    2,8 / 2,6
+                                            11844        12600        13548        2 / 2,1
+Overload                                      <2           <2           <2
+
+Overload per 20 sec. PRP or 10 sec. COP %   3,1 / 3      3 / 2,9     2,8 / 2,9
+                                           2,8 / 2,7    2,7 / 2,6    2,6 / 2,8
+Heat dissipation                     W
+
+Telephone Harmonic Factor - THF      %
+
+Waveform Distors.(THD) full load LL/LN %
+
+Waveform Distors.(THD) no load LL/LN %
+
+                                                                                                          World-class Alternators | 8
+ECO38 4 C
+
+Reactance & Time constants- Class H / 480V
+
+Unsaturated (ref. EN60034-4)               ECO38 1S4 C  ECO38 2S4 C  ECO38 1M4 C  ECO38 2M4 C  ECO38 1L4 C  ECO38 2L4 C  ECO38 VL4 C
+                                              207,7          207         198,7        214,2       215,3         222,5        224,3
+Xd Direct-axis synchronous reactance %         10,2         11,4          12,7         14,5        15,8         17,8           19
+                                                5,8         6,11          6,72         7,45        8,38         9,73          10,7
+X'd Direct-axis transient reactance  %        102,1         113,8        109,7        121,1       124,2         130,4        134,4
+
+X''d Direct-axis subtransient reactance %     102,1         113,8        109,7        121,1       124,2         130,4        134,4
+
+Xq Quadrature-axis synchronous       %         20,8         22,2           23          22,8        21,5         20,8          19,9
+
+      reactance                                13,5         14,8          15,9         16,6        16,7         16,2          15,5
+                                                                                       2,48        2,38         2,28          2,16
+X'q Quadrature-axis transient        %
+                                                                                      177,8       178,7         184,7        186,2
+      reactance                                                                         12         13,1         14,8          15,8
+                                                                                       6,19        6,96         8,08          8,88
+X''q Quadrature-axis subtransient    %                                                            103,1         108,2        111,6
+                                                                                      100,5
+      reactance                                                                                   103,1         108,2        111,6
+                                                                                      100,5
+X2 Negative-sequence reactance       %                                                             17,9         17,3          16,5
+                                                                                       18,9
+X0 Zero sequence reactance           %     2,85         2,59         2,69                          13,8         13,5          12,9
+                                                                                       13,7        2,38         2,28          2,16
+Saturated                                                                              2,48
+
+Xd Direct-axis synchronous reactance %     172,4        171,8        164,9
+                                           8,49         9,45         10,5
+X'd Direct-axis transient reactance  %     4,81         5,07         5,58
+                                           84,8         94,5           91
+X''d Direct-axis subtransient reactance %
+                                           84,8         94,5           91
+Xq Quadrature-axis synchronous       %
+                                           17,2         18,5         19,1
+      reactance
+                                           11,2         12,3         13,2
+X'q Quadrature-axis transient        %
+
+      reactance
+
+X''q Quadrature-axis subtransient    %
+
+      reactance
+
+X2 Negative-sequence reactance       %
+
+X0 Zero sequence reactance           %     2,85         2,59         2,69
+
+Kcc   Short circuit ratio                  0,44         0,46         0,45           0,44         0,43         0,42         0,54
+T'd   Transient time constant                           0,078        0,083         0,085        0,091        0,099        0,102
+T''d  Subtransient time constant     sec   0,073        0,012        0,013         0,013        0,012        0,013        0,012
+T'do  Open circuit time constant
+ Tα   Armature time constant         sec   0,011         0,9          1,1            1,3          1,4          1,5          1,6
+                                                        0,016        0,018         0,017        0,016        0,013        0,015
+                                     sec   0,7
+                                                                                     0,7          0,7          0,7          0,6
+                                     sec   0,015                                     2,8          3,8          3,9          3,1
+
+Additional information - Class H / 480V                                               -         16118        20310        20881
+                                                                                    300          <40          <40          <40
+Io Excitation current at no load     A        0,8         0,65         0,65        13968
+                                              3,2          2,9          2,9         <40         3 / 2,9     3,1 / 2,9     3,2 / 3
+Ic Excitation current at full load   A                                            2,9 / 3,1    2,6 / 2,8    2,7 / 2,7    2,8 / 2,6
+                                            12437        12691        13299        2 / 2,1
+Overload                                     <40          <40          <40
+
+Overload per 20 sec. PRP or 10 sec. COP %   3,1 / 3      3 / 2,9     2,8 / 2,9
+                                           2,8 / 2,7    2,7 / 2,6    2,6 / 2,8
+Heat dissipation                     W
+
+Telephone Interferance Factor - TIF
+
+Waveform Distors.(THD) full load LL/LN %
+
+Waveform Distors.(THD) no load LL/LN %
+
+                                                                                                          World-class Alternators | 9
+ECO38 4 C
+
+Efficiencies @ 50Hz
+
+              Models  380V 50Hz        400V 50Hz            415V 50Hz                         440V 50Hz
+
+ECO38 1S4 C           0.25 0.5 0.75 1  1.1 0.25 0.5 0.75 1  1.1 0.25 0.5 0.75 1  1.1 0.25 0.5 0.75 1           1.1
+ECO38 2S4 C
+ECO38 1M4 C           % 89,1 91,2 92,3 92,3 92,1 88,9 91,3 92,6 92,4 92,1 88,7 91,3 92,5 92,1 91,8 88,5 91,1 92,2 91,9 91,5
+ECO38 2M4 C
+ECO38 1L4 C           % 90,1 91,6 92,6 92,6 92,4 89,9 91,7 92,9 92,7 92,4 89,7 91,7 92,8 92,4 92,1 89,5 91,5 92,5 92,2 91,8
+ECO38 2L4 C
+ECO38 VL4 C           % 89,6 91,9 93,0 92,9 92,7 89,4 92,0 93,3 93,0 92,7 89,2 92,0 93,2 92,7 92,4 89,0 91,8 92,9 92,5 92,1
+
+                      % 90,1 92,3 93,4 93,3 93,1 89,9 92,4 93,7 93,4 93,1 89,7 92,4 93,6 93,1 92,8 89,5 92,2 93,3 92,9 92,5
+
+                      % 90,2 92,7 93,8 93,5 93,3 89,9 92,7 94,0 93,7 93,4 89,7 92,7 93,9 93,4 93,1 89,5 92,5 93,6 93,2 92,8
+
+                      % 90,1 92,5 93,4 93,4 93,2 89,9 92,6 93,7 93,5 93,2 89,7 92,6 93,6 93,2 92,9 89,5 92,4 93,3 93,0 92,6
+
+                      % 90,3 92,4 93,5 93,5 93,3 90,1 92,5 93,8 93,6 93,3 89,9 92,5 93,7 93,3 93,0 89,7 92,3 93,4 93,1 92,8
+
+                      ECO38 1S4 C                                                ECO38 2S4 C
+
+                      ECO38 1M4 C                                                ECO38 2M4 C
+
+                      ECO38 1L4 C                                                ECO38 2L4 C
+
+                      ECO38 VL4 C
+
+                                                                                 World-class Alternators | 10
+ECO38 4 C
+
+Efficiencies @ 60Hz
+
+              Models  415V 60Hz        440V 60Hz            460V 60Hz                         480V 60Hz
+
+ECO38 1S4 C           0.25 0.5 0.75 1  1.1 0.25 0.5 0.75 1  1.1 0.25 0.5 0.75 1  1.1 0.25 0.5 0.75 1           1.1
+ECO38 2S4 C
+ECO38 1M4 C           % 90,1 92,0 93,0 92,7 92,4 90,1 92,1 93,2 93,2 93,0 90,1 92,2 93,4 93,3 93,2 89,9 92,3 93,6 93,4 93,2
+ECO38 2M4 C
+ECO38 1L4 C           % 90,6 92,5 93,4 93,1 92,8 90,6 92,6 93,6 93,6 93,4 90,6 92,7 93,8 93,7 93,6 90,4 92,8 94,0 93,8 93,6
+ECO38 2L4 C
+ECO38 VL4 C           % 90,6 93,1 93,9 93,5 93,2 90,6 93,2 94,1 94,0 93,8 90,6 93,3 94,3 94,1 94,0 90,4 93,4 94,5 94,2 94,0
+
+                      % 90,6 93,4 94,3 93,8 93,5 90,6 93,5 94,5 94,3 94,1 90,6 93,6 94,7 94,4 94,2 90,4 93,7 94,9 94,5 94,1
+
+                      % 90,6 93,6 94,5 94,0 93,7 90,6 93,7 94,7 94,5 94,3 90,6 93,8 94,9 94,6 94,4 90,4 93,9 95,1 94,7 94,3
+
+                      % 90,6 93,0 93,9 93,6 93,3 90,6 93,1 94,1 94,1 93,9 90,6 93,2 94,3 94,2 94,0 90,4 93,3 94,5 94,3 93,9
+
+                      % 90,8 92,9 94,0 93,7 93,4 90,8 93,0 94,2 94,2 94,0 90,8 93,1 94,4 94,3 94,1 90,6 93,2 94,6 94,4 94,2
+
+                      ECO38 1S4 C                                                ECO38 2S4 C
+
+                      ECO38 1M4 C                                                ECO38 2M4 C
+
+                      ECO38 1L4 C                                                ECO38 2L4 C
+
+                      ECO38 VL4 C
+
+                                                                                 World-class Alternators | 11
+ECO38 4 C                                        480V - 60Hz
+
+Transients voltage
+
+                                    400V - 50Hz
+
+In order to scale transient curves as a function of a power factor or voltage if not indicated, please proceed as follows:
+
+Power Factor coefficient corrector (PFCC), to be used on power factor 0.6 curves:
+PFCC=sin(ARCcos (PFnew))/0.8
+Example. The PFCC at power factor 0.3 is 1.192 [ PFCC= sin(ARCcos (0.3))/0.8 ]. This means that the voltage fall at a given power at pf 0.3 is equivalent to the
+one that can be read on the pf 0.6 curve if the load is considered 1.192 times bigger (19% higher value. ).
+In this example, a 100 kVA load insertion at pf 0.3 is equivalent in voltage fall to a 119kVA load insertion at pf 0.6.
+
+Voltage coefficient corrector (VCC):
+VCC=(400/Vnew)2 if 50 Hz; VCC=(480/Vnew)2 if 60 Hz
+Example. VCC at 415V 60 Hz is 1.338 [ VCC=(480/415)^2]. This means that the voltage fall at a given power at 415V is equivalent to the one that can be read on
+the power factor 0.6 curve if the load is considered 1.338 times bigger (33% higher value. ).
+In this example, a 100 kVA load insertion at 415V is equivalent in voltage fall to a 133kVA load insertion at 480V.
+
+                                                                                                                                    World-class Alternators | 12
+ECO38 4 C
+
+50Hz Short circuit decrement curves - No load excitation at rated speed
+
+ECO38 1S4 C
+
+ECO38 2S4 C
+
+ECO38 1M4 C
+
+ECO38 2M4 C
+
+*Please refer to tables at page 6
+
+                                   World-class Alternators | 13
+ECO38 4 C
+
+50Hz Short circuit decrement curves - No load excitation at rated speed
+
+ECO38 1L4 C
+
+ECO38 2L4 C
+
+ECO38 VL4 C
+
+*Please refer to tables at page 6
+
+                                   World-class Alternators | 14
+ECO38 4 C
+
+60Hz Short circuit decrement curves - No load excitation at rated speed
+
+ECO38 1S4 C
+
+ECO38 2S4 C
+
+ECO38 1M4 C
+
+ECO38 2M4 C
+
+*Please refer to tables at page 6
+
+                                   World-class Alternators | 15
+ECO38 4 C
+
+60Hz Short circuit decrement curves - No load excitation at rated speed
+
+ECO38 1L4 C
+
+ECO38 2L4 C
+
+ECO38 VL4 C
+
+*Please refer to tables at page 6
+
+                                   World-class Alternators | 16
+ECO38 4 C
+
+Additional Characteristics
+
+                        Data         Ω      ECO38 1S4 C    ECO38 2S4 C   ECO38 1M4 C   ECO38 2M4 C    ECO38 1L4 C    ECO38 2L4 C    ECO38 VL4 C
+                                     Ω    50Hz 60Hz      50Hz 60Hz      50Hz 60Hz     50Hz 60Hz     50Hz 60Hz      50Hz 60Hz      50Hz 60Hz
+Damper cage                          Ω
+Stator Winding Resistance (20°C)     Ω          0,013         0,0105          0,008        Copper         0,006          0,004          0,004
+Rotor Winding Resistance (20°C)      Ω          3,905          4,133          4,449        0,0065         5,604           6,78          7,383
+Stator Exciter Resistance (20°C)                13,47          13,47          13,47         4,887         13,47          13,47          13,47
+Rotor Exciter Resistance (20°C)      kg         0,719          0,719          0,719         15,28         0,719          0,719          0,719
+Auxiliary Winding Resistance      kN/mm         0,854          0,845          0,778         0,719         0,751           0,7
+(20°C)                            m3/min                                                    0,796                                        0,7
+Weight of complete generator      dB(A)         525,0          550,0          600,0                       771,0          895,0
+Unbalanced magnetic pull                         4,4            5,2            5,7          653,0          5,9            6,2           957,0
+Air flow                                                                                     5,1                                         6,5
+Noise level at 1m/7m                      32,0 39,0      32,0 39,0      32,0 39,0                   32,0 39,0      32,0 39,0
+                                          82/69 86/73    82/69 86/73    82/69 86/73   32,0 39,0     82/69 86/73    82/69 86/73    32,0 39,0
+                                                                                      82/69 86/73                                 82/69 86/73
+
+PQ Diagram
+
+                                                                                                    World-class Alternators | 17
+ECO38 4 C
+
+                                                                                                                                    World-class Alternators | 18
+ECO38 4 C
+
+                                                                                                                                    World-class Alternators | 19
+                                  ECO38 4 C
+
+                                  Notes
+
+                                             World-class Alternators | 20
+
+Powered by TCPDF (www.tcpdf.org)
+Mecc Alte SpA (HQ)            Mecc Alte Portable          Mecc Alte Power Products srl     Zanardi Alternatori srl
+Via Roma                      Via Roma                    Via Melaro                       Via Dei Laghi
+20 – 36051 Creazzo            20 – 36051 Creazzo          2 – 36075 Montecchio             48/B – 36077 Altavilla
+Vicenza – ITALY               Vicenza – ITALY             Maggiore (VI) – ITALY            Vicenza – ITALY
+T: +39 0444 396111            T: +39 0444 396111          T: +39 0444 1831295              T: +39 0444 370799
+
+E: info@meccalte.it           E: info@meccalte.it         E: info@meccalte.it              E: info@zanardialternatori.it
+   aftersales@meccalte.it
+
+United Kingdom                Spain                       China                            India
+Mecc Alte U.K. LTD            Mecc Alte España S.A.       Mecc Alte Alternator Haimen LTD  Mecc Alte India PVT LTD
+6 Lands’ End Way              C/ Rio Taibilla, 2          755 Nanhai East Rd               Plot NO: 1, Sanaswadi
+Oakham                        Polig. Ind. Los Valeros     Jiangsu HEDZ 226100 PRC          Talegaon
+Rutland LE15 6RF              03178 Benijofar (Alicante)  T: +86 (0) 513 82325758          Dhamdhere Road Taluka:
+T: +44 (0) 1572 771160        T: +34 (0) 96 6702152       E: info@meccalte.cn              Shirur, District:
+E: info@meccalte.co.uk        E: info@meccalte.es                                          Pune - 412208
+                                                          Australia                        Maharashtra, India
+U.S.A. and Canada             Germany                     Mecc Alte Alternators PTY LTD    T: +91 2137 619600
+Mecc Alte Inc.                Mecc Alte Generatoren GmbH  10 Duncan Road, PO Box 1046
+1229 Adams Drive              Bucher Hang 2               Dry Creek, 5094, South           E: info@meccalte.in
+McHenry, IL, 60051            D-87448 Waltenhofen         Australia
+T: +1 815 344 0530            T: +49 (0)831 540755 0      T: +61 (0) 8 8349 8422
+E: info@meccalte.us           E: info@meccalte.de         E: info@meccalte.com.au
+
+France                        Far East
+Mecc Alte International S.A.  Mecc Alte (F.E.) PTE LTD
+Z.E.La Gagnerie               19 Kian Teck Drive
+16330 ST.Amant de Boixe       Singapore 628836
+T: +33 (0) 545 397562         T: +65 62 657122
+
+E: info@meccalte.fr           E: info@meccalte.com.sg
+
+                                                                                           www.meccalte.com
+
