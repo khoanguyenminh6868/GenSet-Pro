@@ -75,6 +75,9 @@
   Phép đếm tỉ lệ đọc (`cellStats`) coi ô tỉ số nén tờ tự in lỗi ("17:01", `judge` bỏ) là KHÔNG có số, như TBD: lượt 6 giai đoạn 2
   dừng oan khi 10 / 16 ô trống là tờ in lỗi; đổi `cellStats` thì sinh lại `groups` của mốc (7 / 48 tờ mốc in lỗi). Nhãn tờ có mà
   khung chưa đọc (hàng thật của mẫu tờ mới) vào `gate.knownLabels` bằng tay kèm ghi chú `gateNote`, không sinh số.
+- Lỗi mạng của runner (`ocr-sheets-net.mjs`, điều phối 13/12/2026): `get` thử lại CHỈ khi hết giờ / đứt kết nối (5 mã ở
+  `NET_CODES`), chờ 30 → 60 → 120 → 300 s; mã HTTP / CAPTCHA không qua đó. Test chạy `ocr-sheets-run.mjs` với máy chủ giả cắt
+  kết nối PHẢI đặt `OCR_NET_WAITS` (vd. "0.01,0.01,0.01,0.01"), không thì test chờ thật 8,5 phút mỗi địa chỉ.
 - Tìm Thông Số một NCC: `config-bot.mjs spec --id X` (skill `tim-thong-so-ncc`). NCC không có `website` thì `specPrep` dừng ngay, không chạy agent (`specSkip`, Khoa 13/11); yêu cầu nhận lỗi "chưa có website".
 - NCC còn cần tìm thông số: `spec-todo.mjs` (chưa có dòng bảng, trừ `spec-none.json`). Đã thử tìm website + cào + Tìm Thông Số mà không ra bảng → `spec-todo.mjs --mark <id> --why "…"` để lần sau không tìm lại (gaps.mjs cũng không gửi specreq cho chúng); có nguồn mới thì `--unmark`.
 
