@@ -2723,6 +2723,62 @@ const makeGroup = (m) => (m === "Hyundai" || m === "Daewoo" ? "Doosan" : m);
 // không vào luật B. `e.make` (chữ hiển thị "<hãng> (nhãn riêng của NCC)") không đổi.
 const realMake = (e) => ((e?.makes || []).some((m) => m.own) ? "" : e?.make || "");
 const choiceKey = (r) => `${r.u.supplierId}\n${r.e.key}\n${r.a?.key || squashOf(r.u.other || "")}`;
+// Một tổ máy một chỗ (mot-to-may-mot-dong, điều phối 13/12/2026; fg-wilson-sua câu 2 (a), soát #1620 mục 3): bảng web của NCC thường
+// không ghi đầu phát, tờ PDF của cùng tổ máy ghi (fg-wilson P12-1S n106 ↔ n1006 FGL10031), nên `choiceKey` khác nhau và một tổ máy
+// chiếm hai chỗ. Dòng bảng web và dòng tờ PDF (`sheetParts`) cùng NCC + cùng khoá động cơ + cùng tên tổ máy (gensetKeyOf) + cùng
+// tần số của dòng (một bên KHÔNG ghi tần số thì không mâu thuẫn: bảng web fg-wilson / pauway không ghi, tờ ghi; hai số khác nhau thì
+// không gộp), công suất không mâu thuẫn (`powerAgree`), một bên KHÔNG ghi đầu phát → một chỗ: giữ dòng ĐIỂM CAO HƠN (bằng điểm:
+// dòng đứng trước theo thứ tự xếp; điểm KHÔNG đổi). Hai dòng khác nhóm xếp `late` (máy 60 Hz khi HSMT không nêu, trái câu đồng bộ
+// thương hiệu: tờ ghi đầu phát LL5114H mà bảng web không ghi) chỉ gộp khi dòng giữ ở nhóm SAU (dòng tờ cho biết máy 60 Hz / trái
+// câu, dòng giữ không che điều đó): fg-wilson P250-5, pauway PWY4500-60. Dòng kia rời danh sách chọn; phần dòng giữ còn thiếu (đầu phát, mức công suất, thông số
+// của dòng) ghi ở `sameSet` kèm nguồn của ĐÚNG dòng đó. Hai bên ghi hai đầu phát khác nhau là hai cấu hình thật: giữ cả hai. Hai
+// dòng cùng bảng web hay cùng là tờ PDF: không xét ở đây.
+const altPartOf = (r) => r.a?.key || squashOf(r.u.other || "");
+// Công suất không mâu thuẫn: mỗi mức (prime / standby) và đơn vị (kVA / kW) CẢ HAI dòng cùng ghi thì lệch ≤ 1 (làm tròn số nguyên:
+// pauway PWY4500-60 standby 4537 ↔ 4538 kVA, cùng 3630 kW ÷ 0,8 = 4537,5) VÀ ≤ 1 % (như roundCompat: 12 ↔ 13 kVA, 9,6 ↔ 10 kW, fg-wilson
+// P13.56 prime 15 ↔ 12,5 kVA là mâu thuẫn). Mức chỉ một bên ghi không tính là mâu thuẫn.
+export const powerAgree = (p, q) => {
+  for (const lvl of Object.keys(p || {})) for (const unit of ["kVA", "kW"]) {
+    const x = p[lvl]?.[unit], y = q?.[lvl]?.[unit], d = x != null && y != null ? Math.abs(x - y) : 0;
+    if (d > 1 + 1e-9 || d > Math.max(Math.abs(x), Math.abs(y)) * 0.01 + 1e-9) return false;
+  }
+  return true;
+};
+// rows: đã xếp theo rowOrder. → Set các dòng rời danh sách chọn; dòng giữ nhận `sameSet` (mảng { u, a, other, power, specs }).
+// tierOf(r): nhóm xếp của dòng (`tier` của candidates: 0 trước, số lớn xếp sau); mặc định: mọi dòng cùng nhóm.
+const freqAgree = (x, y) => x == null || y == null || x === y;
+export function oneSetRows(rows, tierOf = () => 0) {
+  const groups = new Map(), gone = new Set(), idx = new Map(rows.map((r, i) => [r, i]));
+  for (const r of rows) {
+    if (!r.u.genset) continue;
+    const k = `${r.u.supplierId}\n${r.e.key}\n${CAT.gensetKeyOf(r.u.genset)}`;
+    if (!groups.has(k)) groups.set(k, []);
+    groups.get(k).push(r);
+  }
+  for (const list of groups.values()) {
+    if (list.length < 2) continue;
+    // Dòng không ghi đầu phát đã giữ lại (đã nhận phần của dòng kia): dòng không đầu phát sau nó cùng `choiceKey`, `seen` của
+    // `choose` đã gộp như cũ; không cho nó ghép tiếp với dòng có đầu phát khác (cấu hình thật).
+    const keptBare = new Set();
+    for (const w of list) {
+      if (gone.has(w) || altPartOf(w) || keptBare.has(choiceKey(w))) continue;
+      const p = list.find((x) => x !== w && !gone.has(x) && altPartOf(x) && !!x.u.sheetParts !== !!w.u.sheetParts && freqAgree(w.u.freq, x.u.freq) && powerAgree(w.u.power, x.u.power) && powerAgree(x.u.power, w.u.power));
+      if (!p) continue;
+      const [keep, drop] = w.score > p.score || (w.score === p.score && idx.get(w) < idx.get(p)) ? [w, p] : [p, w];
+      if (tierOf(keep) < tierOf(drop)) continue;
+      gone.add(drop);
+      if (keep === w) keptBare.add(choiceKey(w));
+      const kp = keep.u.power || {}, power = {};
+      for (const [lvl, v] of Object.entries(drop.u.power || {})) for (const unit of ["kVA", "kW"]) if (v?.[unit] != null && kp[lvl]?.[unit] == null) (power[lvl] ||= {})[unit] = v[unit];
+      const own = new Set((keep.u.specs || []).map((f) => f.key));
+      const fill = { u: drop.u, a: keep.a ? null : drop.a || null, other: altPartOf(keep) ? null : drop.u.other || null, freq: keep.u.freq == null ? drop.u.freq ?? null : null, power, specs: (drop.u.specs || []).filter((f) => !own.has(f.key)) };
+      (keep.sameSet ||= []).push(fill);
+      const what = [fill.a || fill.other ? `đầu phát ${fill.a?.model || fill.other}` : "", fill.freq ? `tần số ${fill.freq} Hz` : "", Object.keys(power).length ? "công suất" : "", fill.specs.length ? `thông số ${[...new Set(fill.specs.map((f) => f.key))].join(", ")}` : ""].filter(Boolean);
+      keep.why.push(`cùng tổ máy ${keep.u.genset} với dòng ${drop.u.sheetParts ? "tờ PDF" : "bảng"} n ${drop.u.n} của NCC: tính một chỗ${what.length ? `; bổ sung từ dòng đó: ${what.join(", ")}` : ""}`);
+    }
+  }
+  return gone;
+}
 // Rows per engine (more for the engine the HSMT names) and per supplier, so other engines and suppliers get a place too.
 // Alternators a supplier sells under its OWN label (Khoa 20/11/2026, #969 "B"): an explicit list of supplier + the code of
 // its labelled alternators, not a rule for other suppliers. eastern-lion's "EL 164D" / "ELS 184F" are found in the catalog
@@ -3009,7 +3065,12 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const [bs, z] = pairBy(factLine) || pairBy(srcKey) || (one(bores) && one(cyls) ? [bores[0], cyls[0]] : [null, null]);
       const nbs = ND && bs && hints.minDisp && !given.some((f) => f.key === "disp") ? nfig(bs, { unit: "mm" }) : null, nz = ND && z && nbs ? nfig(z, {}) : null;
       const [b, st] = ND ? [nbs?.bore?.bore, nbs?.bore?.stroke] : bs ? numbersIn(bs.value) : [], n = ND ? nz?.count ?? null : z ? numbersIn(z.value)[0] : null;
-      const calcL = !given.some((f) => f.key === "disp") && b > 50 && st > 50 && n ? Math.round(Math.PI / 4 * b * b * st * n / 1e4) / 100 : null;
+      const calcX = !given.some((f) => f.key === "disp") && b > 50 && st > 50 && n ? Math.PI / 4 * b * b * st * n / 1e6 : null;
+      const calcL = calcX != null ? Math.round(calcX * 100) / 100 : null;
+      // So với ngưỡng HSMT theo số chữ số thập phân của NGƯỠNG (mot-to-may-mot-dong, điều phối 13/12/2026; cùng luật làm tròn
+      // roundCompat của web/spec-std.js, Khoa 19–20/11/2026): số hình học làm tròn về số chữ số của ngưỡng ra đúng ngưỡng (và lệch ≤ 1 %
+      // như roundCompat) là đạt: 5016-E61TRG3 61,1227 L ↔ ≥ 61,123 L đạt; 61,12 L ↔ ≥ 61,123 L, 2,67 ↔ ≥ 2,672 vẫn dưới. Không dung sai %.
+      const calcLow = calcX != null && hints.minDisp && calcX < hints.minDisp && !STD.roundCompat(calcX, hints.minDisp);
       // Normalized: litres only as the source writes them (cc has no formula in web/conversions.js: not compared).
       // BLOCK: the layer read a figure but cannot compare it (a figure, not just an empty / text cell).
       const nread = (f, want, get) => { const x = normFig(f, ctxOf(f), want); if (x.ok) return get(x.r) ?? null; normSkip.push({ key: f.key, label: f.label, value: f.value, why: x.why, supplierId: f.supplierId ?? u.supplierId, line: f.line ?? u.line }); return x.why.includes("value") ? null : BLOCK; };
@@ -3017,7 +3078,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const cylOf = NC ? (v, f) => nread(f, {}, (r) => r.count) : (v) => numbersIn(v)[0] ?? null;
       // Bản chuẩn có mục dung tích mà KHÔNG phiếu nào thuộc lượt (`inRun`: mọi `ids` là NCC incomplete / ngoài nhóm xuất xứ) = như
       // không có số: vẫn tính bore × stroke (S1 soát #1330, Khoa 07/12/2026 "incomplete = bot không dùng"), y như cờ tắt.
-      const dl = (hints.minDisp ? below("disp", hints.minDisp, dispOf) : null) ?? (!(sx?.disp && stdAll("disp").all.length) && hints.minDisp && calcL != null && calcL < hints.minDisp ? calcL : null), cl = hints.minCyl ? below("cyl", hints.minCyl, cylOf) : null;
+      const dl = (hints.minDisp ? below("disp", hints.minDisp, dispOf) : null) ?? (!(sx?.disp && stdAll("disp").all.length) && calcLow ? calcL : null), cl = hints.minCyl ? below("cyl", hints.minCyl, cylOf) : null;
       // Below a minimum of the HSMT (displacement, cylinders, prime) or past its largest displacement: the row is left out,
       // unless the HSMT names its engine model (`named`): then its sources disagree with the HSMT's own choice, and it
       // stays with 600 points off and the reason, for the agent to see.
@@ -3207,6 +3268,9 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
   const tier = (r) => (r.syncOff ? 2 : 0) + (r.silent60 ? 1 : 0), late = (x, y) => tier(x) - tier(y);
   const rowOrder = (x, y) => late(x, y) || y.score - x.score || gap(x) - gap(y) || hashOf(x) - hashOf(y) || cmpStr(choiceKey(x), choiceKey(y)) || cmpStr(String(x.u.other || ""), String(y.u.other || ""));
   rows.sort(rowOrder);
+  // Một tổ máy một chỗ (oneSetRows): dòng rời chỉ ra khỏi danh sách chọn; `all` vẫn đủ mọi dòng như trước.
+  const all = rows.slice(), gone = oneSetRows(rows, tier);
+  if (gone.size) for (let i = rows.length - 1; i >= 0; i--) if (gone.has(rows[i])) rows.splice(i, 1);
   // Chọn dòng hai lần khi luật B bật (Khoa 20/11/2026, đo cloud: B đẩy cả dòng hạng 1 cũ khỏi 30 dòng): `choose(false)` là
   // xếp hạng cũ; `choose(true, 5 dòng đầu của nó)` giữ 5 dòng đó ở hạng 1–5 (vẫn tính vào trần mỗi động cơ / NCC / hãng),
   // luật B chỉ chia các chỗ từ hạng 6. Thân `choose` không thụt lề thêm để diff gọn.
@@ -3316,7 +3380,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
   return out;
   };
   const old = choose(false);
-  return { top: ruleB ? choose(true, old.slice(0, pinTop)) : old, all: rows, dropped };
+  return { top: ruleB ? choose(true, old.slice(0, pinTop)) : old, all, dropped };
 }
 // The rows of the configurations a result chose (candidates `keep`): supplierId + engine key of each supplier and of
 // the engine's catalog source.
@@ -3595,11 +3659,17 @@ export function catalogMd(cat, cap, hints, opts = {}) {
     ...(hints.sizeNote ? [hints.sizeNote, ""] : []),
     `## Ứng viên (${top.length} dòng tổ máy, tốt nhất trước)`, ""];
   top.forEach((r, i) => {
-    const { e, u, a } = r, s = sup.get(u.supplierId);
+    const { e, u, a } = r, s = sup.get(u.supplierId), fillA = a ? null : (r.sameSet || []).find((x) => x.a || x.other) || null;
     shown.add(u.supplierId);
     if (u.header?.length) headers.set(`${u.supplierId} n ${u.n}\u0000${u.table ?? ""}`, u.header.join(" "));
-    out.push(`### ${i + 1}. ${u.genset || (r.why.some((w) => w.startsWith("tổ máy đúng model")) && u.title ? `bảng "${u.title}" (tổ máy HSMT nêu)` : "(không ghi model tổ máy)")} — động cơ ${e.model}${e.make ? ` (hãng ${e.make}, theo ${[...new Set(e.makes.map((m) => m.via))].join(", ")})` : e.makeConflict ? ` (chưa rõ hãng: nguồn ghi khác nhau ${e.makeConflict.map((x) => x.name).join(" / ")})` : " (nguồn không ghi hãng)"}, đầu phát ${a ? `${a.model}${r.altAsk ? ` (CẦN XÁC NHẬN HÃNG: NCC ghi ${r.altAsk}; không ghi make cho đầu phát của dòng này)` : a.make ? ` (${a.make})` : ""}` : u.other || "không ghi"}`,
+    out.push(`### ${i + 1}. ${u.genset || (r.why.some((w) => w.startsWith("tổ máy đúng model")) && u.title ? `bảng "${u.title}" (tổ máy HSMT nêu)` : "(không ghi model tổ máy)")} — động cơ ${e.model}${e.make ? ` (hãng ${e.make}, theo ${[...new Set(e.makes.map((m) => m.via))].join(", ")})` : e.makeConflict ? ` (chưa rõ hãng: nguồn ghi khác nhau ${e.makeConflict.map((x) => x.name).join(" / ")})` : " (nguồn không ghi hãng)"}, đầu phát ${a ? `${a.model}${r.altAsk ? ` (CẦN XÁC NHẬN HÃNG: NCC ghi ${r.altAsk}; không ghi make cho đầu phát của dòng này)` : a.make ? ` (${a.make})` : ""}` : fillA ? `${fillA.a ? `${fillA.a.model}${fillA.a.make ? ` (${fillA.a.make})` : ""}` : fillA.other} (theo dòng cùng tổ máy, ${fillA.u.supplierId} n ${fillA.u.n})` : u.other || "không ghi"}`,
       `- supplierId: ${u.supplierId}, n: ${u.n}${s ? `, quốc gia: ${s.country || "?"}, độ tin cậy: ${s.confidence}, vai trò: ${s.role}` : ""}`, rowText(u));
+    // Một tổ máy một chỗ (oneSetRows): dòng cùng tổ máy của NCC đã gộp vào dòng này; phần bổ sung trích từ ĐÚNG dòng đó.
+    for (const x of r.sameSet || []) {
+      const pw = Object.entries(x.power).map(([lvl, v]) => `${lvl} ${[v.kVA != null ? `${v.kVA} kVA` : "", v.kW != null ? `${v.kW} kW` : ""].filter(Boolean).join(" / ")}`);
+      const add = [x.a || x.other ? `đầu phát ${x.a?.model || x.other}` : "", x.freq ? `tần số ${x.freq} Hz` : "", pw.length ? `công suất ${pw.join(", ")}` : "", ...x.specs.filter((f) => !STD_ONLY_KEYS.has(f.key)).map((f) => `${f.label} = ${f.value}`)].filter(Boolean);
+      out.push(`  cùng tổ máy, dòng ${x.u.sheetParts ? "tờ PDF" : "bảng"} khác của NCC (một chỗ): supplierId: ${x.u.supplierId}, n: ${x.u.n}`, rowText(x.u).replace(/^  /, "    "), ...(add.length ? [`    bổ sung từ dòng đó: ${add.join(" ; ")}`] : []));
+    }
     const rowSpecs = (u.specs || []).filter((x) => !STD_ONLY_KEYS.has(x.key)); // khoá chỉ của bản chuẩn: không in cho agent
     if (rowSpecs.length) out.push(`  thông số trong dòng: ${rowSpecs.map((x) => `${x.label} = ${x.value}`).join(" ; ")}`);
     // The genset's one-model datasheet (gensetSheetOf), every block, once per source.
@@ -3639,6 +3709,7 @@ export function catalogMd(cat, cap, hints, opts = {}) {
   for (const r of top) {
     if (!models.some((m) => m.kind === "engine" && m.x.key === r.e.key)) models.push({ kind: "engine", x: r.e });
     if (r.a && !models.some((m) => m.kind === "alternator" && m.x.key === r.a.key)) models.push({ kind: "alternator", x: r.a });
+    for (const x of r.sameSet || []) if (x.a && !models.some((m) => m.kind === "alternator" && m.x.key === x.a.key)) models.push({ kind: "alternator", x: x.a });
   }
   // PR 3d: đầu phát ghép NCC chào (bản ghi danh mục) cũng có mục thông số, để agent trích khi chấm.
   for (const c of altFill?.cands || []) {
@@ -6791,7 +6862,7 @@ export function altFillMakeOk(make, model, need) {
   return { ok: true };
 }
 export function altFillOf({ top = [], rows = [], need = null, makerList = [], RT = { alt: new Map() }, sourcesDir, phase = null, max = ALT_FILL_MAX } = {}) {
-  const targets = (top || []).map((r, i) => ({ r, i })).filter(({ r }) => r.e?.key && r.u && !r.a?.model)
+  const targets = (top || []).map((r, i) => ({ r, i })).filter(({ r }) => r.e?.key && r.u && !r.a?.model && !(r.sameSet || []).some((x) => x.a))
     .map(({ r, i }) => ({ rank: i + 1, supplierId: r.u.supplierId, n: r.u.n, genset: r.u.genset || "", engine: r.e.model }));
   if (!targets.length) return null;
   const none = (why) => ({ targets, cands: [], why, max });
