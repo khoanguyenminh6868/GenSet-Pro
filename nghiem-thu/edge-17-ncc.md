@@ -51,6 +51,6 @@ traknus không có trong thứ tự bước 2 của điều phối. Tôi làm th
 
 ## Cách kiểm
 - #1597: `verify` 440 bản ghi 0 lỗi; `quality --check` không chỉ số nào xấu đi; `tab-to-may-so` 0 lệch; `spec-diff` 0 bản ghi đổi, 10 mất, 134 thêm. 10 bản ghi "mất" là bản ghi kigerpower cũ bị dời vị trí bảng, có lại trong phần thêm. Bản ghi mới thật: 124 (kigerpower 20, traknus 104 = 52 động cơ + 52 đầu phát).
-- #1586: `tab-to-may-so` 0 lệch, `spec-diff` 0 đổi (đo cùng kigerpower, trước lần sửa theo soát). Lần sửa chỉ đổi dữ liệu stephill và một ô bison; bản ghi stephill không đổi, bison n121 đọc thêm được đường kính × hành trình. `verify`, test và `quality` của bản sửa: CI.
+- #1586: `tab-to-may-so` 0 lệch, `spec-diff` 0 đổi (đo cùng kigerpower, trước lần sửa theo soát). Lần sửa chỉ đổi dữ liệu stephill và một ô bison; bản ghi stephill không đổi, bison n121 đọc thêm được đường kính × hành trình. CI của bản sửa đạt: `verify`, 2.966 test, `quality` không xấu đi.
 - #1579: `tab-to-may-so` 0 lệch, CI đạt, soát độc lập ĐẠT.
-- Chưa đo top 30 cho #1597.
+- CI #1597 đạt: 2.961 test, 0 hỏng. Chưa đo top 30 cho #1597.
