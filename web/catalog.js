@@ -1819,6 +1819,21 @@
     // table does not carry that line, the URL is under ".../gas-generagtor-set/biogas-generator-set/". Level B: the page's own table.
     // `header: ""`: the saved table has no header line.
     { supplierId: "kingway-power", ns: [117], from: "B", fuel: "gas", header: "", why: 'bảng "Engine Specifications" của chính trang ghi "| Fuel | Biogas" (tệp nguồn lưu 117.md dòng 83; URL mục biogas-generator-set)' },
+    // Genset sheets of ncc-0-model-tiep (GENSET_SHEETS / GENSET_TABLES, gensetsOf only; Khoa duyệt 13/12/2026 Q1 "theo chữ của chính
+    // bảng / tên trang"). `title`: the page title word for word (a re-crawl with another title lapses, like `header`).
+    { supplierId: "liyu-power", ns: [101, 102, 103], part: "genset", from: "B", fuel: "gas", header: "| 应用领域 | 单位 | 天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | 工业煤气应用 50Hz | 生物质气应用 50Hz | 高炉煤气应用 50Hz | 煤制气应用 50Hz",
+      why: 'tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")' },
+    { supplierId: "liyu-power", ns: [104], part: "genset", from: "B", fuel: "gas", header: "| 应用领域 | 单位 | 天然气应用 50Hz | 石油伴生气应用 50Hz | 高浓瓦斯气应用 50Hz | 沼气应用 50Hz | 工业煤气应用 50Hz | 高炉煤气应用 50Hz | 煤制气应用 50Hz",
+      why: 'tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 高浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")' },
+    { supplierId: "liyu-power", ns: [104], part: "genset", from: "B", fuel: "gas", header: "| 应用领域 | 单位 | 天然气应用 60Hz | 石油伴生气应用 60Hz | 高浓瓦斯气应用 60Hz | 沼气应用 60Hz | 工业煤气应用 60Hz | 高炉煤气应用 60Hz | 煤制气应用 60Hz",
+      why: 'tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 60Hz | 石油伴生气应用 60Hz | 高浓瓦斯气应用 60Hz | 沼气应用 60Hz | …")' },
+    { supplierId: "stemac", ns: [101], part: "genset", fuel: "gas", header: "| | MOD | STANDBY | PRIME | COP | MARCA | MODELO | *Cons Nm3/h",
+      why: 'trang "GruposGeradoresGas.aspx" ghi "Geradores à Gás", "Os produtos STEMAC equipados com motores a gás…"; bảng ghi tiêu hao "*Cons Nm3/h" (tệp nguồn 101.md)' },
+    { supplierId: "sevenpower-chengdu", ns: [106], part: "genset", from: "B", fuel: "gas", header: "| Item | | Model | SP90N", title: "50Hz 80KW 100KVA Natural Gas Generator Powered By Cummins Converted Gas Engine",
+      why: 'tên trang "50Hz 80KW 100KVA Natural Gas Generator …", bảng ghi "| | fuel | — | NG"' },
+    { supplierId: "haut-power", ns: [102], part: "genset", fuel: "gas", title: "500kW natural gas generators 625kVA biogas generator", why: 'tên trang "500kW natural gas generators 625kVA biogas generator"' },
+    { supplierId: "grupel", ns: [103], part: "genset", fuel: "gasoline", title: "Portable Gasoline Generator GR6500 | Grupel", why: 'tên trang "Portable Gasoline Generator GR6500 | Grupel"' },
+    { supplierId: "grupel", ns: [107], part: "genset", fuel: "gasoline", title: "Portable Gasoline Generator GR12000 | Grupel", why: 'tên trang "Portable Gasoline Generator GR12000 | Grupel"' },
   ];
   // Tables whose own label says diesel (level A) but whose engine code is written by ANOTHER supplier for a gas set
   // (nghiem-thu/nhien-lieu.md mục 3; Khoa 01/12/2026: để TRỐNG, no majority, no supplier preferred): yingtai-jiangsu n114
@@ -1866,6 +1881,7 @@
     // Several entries may name one table with different `engines` (man-engines n104: diesel D-rows, gas E3262): the first that gives a fuel wins.
     for (const p of FUEL_PAGES.filter((x) => x.supplierId === id && x.ns.includes(+o.n) && (x.part || "row") === part)) {
       if (p.header != null && String(h0 ?? "").trim() !== p.header) continue;
+      if (p.title != null && String(o.title ?? "").trim() !== p.title) continue;
       if (!p.engines) return { fuel: p.fuel, from: p.from || "T", why: p.why };
       const m = o.kind === "engine" && Object.keys(p.engines).find((k) => keyOf(k) === keyOf(o.model));
       if (m) return { fuel: p.fuel, from: p.from || "T", why: p.why.replace("%M", m).replace("%U", p.engines[m]) };
@@ -4275,6 +4291,21 @@
   // The banner line naming the engine's fuel (W6010KE / EC6010KE: "Kohler Industrial Diesel Engine"; the other sheets "Isuzu Industrial
   // Engine", no fuel): read as the fuel of the set as the sheet writes it.
   const WINCO_DIESEL_BANNER = /^[A-Z][a-z]+ Industrial Diesel Engine$/;
+  // Sheets with a Honda GX / iGX or a Vanguard engine and no fuel word (Khoa duyệt 13/12/2026, danh sách tường minh:
+  // nghiem-thu/winco.md câu 6, soat-1609-lan-2.md câu (b) nhánh dieu-phoi): gasoline, level K (a decision, not a line of the
+  // sheet). Key: source n -> the sheet's ENGINE BRAND and ENGINE MODEL lines word for word (a sheet read again with other lines
+  // lapses). The Vanguard gas sheets (n1035 / n1036, LP | NG) keep "gas"; Kohler KD440 keeps the banner's "diesel"; CRX1000
+  // (n1080), Baudouin 6M33G8D2/6 (n1030) and the PTO sets (n1045–1053, no engine) stay without fuel.
+  const WINCO_GASOLINE = (() => {
+    const H = "| ENGINE BRAND | HONDA", B = "| ENGINE BRAND | BRIGGS & STRATTON", V = "| ENGINE BRAND | VANGUARD", M = (x) => `| ENGINE MODEL | ${x}`;
+    return {
+      1063: [H, M("GX160")], 1064: [H, M("GX390RT2X VCT2")], 1067: [H, M("GX630")], 1068: [H, M("GX630")], 1069: [H, M("GX630")], 1070: [H, M("iGX800")],
+      1065: [B, M("VANGUARD 3864")], 1071: [B, M("VANGUARD 61G2")], 1072: [B, M("VANGUARD 6134")], 1073: [B, M("VANGUARD 6134")], 1077: [B, M("VANGUARD 61")],
+      1078: [B, M("VANGUARD 6134")], 1079: [B, M("VANGUARD 61G2")], 1074: [V, M("61")], 1075: [V, M("61")],
+    };
+  })();
+  const WINCO_GASOLINE_WHY = "QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng";
+  const wincoGasoline = (t) => { const k = WINCO_GASOLINE[t.n]; return !!k && k.every((l) => (t.rows || []).includes(l)); };
   const WINCO_RATING = /^(?:(?:SWITCHABLE|DEDICATED) )?(?:(\d*[A-Z]*\d*PTO\S*-\d+) )?(\d{3}\/\d{3})V? ([13])-?PH(?: \d+-LEAD)?(\(1\))?(?: ([01]\.\d))? (\d{1,3},\d{3}(?: .*)?)$/;
   SHEET_FORMATS.push({ supplierId: "winco", format: "winco", multi: true, title: /^Datasheet: [A-Z0-9]*\d[A-Z0-9/-]*(, [A-Z0-9]*\d[A-Z0-9/-]*)*$/ });
   SHEET_PICK.winco = (lines) => {
@@ -4476,7 +4507,7 @@
       const open = ws.find((w) => w.build !== "enclosed") || ws[0], encSpecs = [...o.encSpecs, ...ws.filter((w) => w !== open)];
       const gen = [...r.specs, ...o.specs, ...(open ? [open] : [])];
       const base = { supplierId: s.id, n: t.n, table: ti, title: String(t.title || "").trim(), row: (t.rows || []).indexOf(r.line), line: r.line, header: t.header || [], genset: r.genset, sheetSet: r.genset, power: Object.keys(r.power).length ? r.power : null, freq: o.freq,
-        ...(o.gas ? { fuel: "gas", fuelFrom: "B", fuelWhy: "tờ ghi cột LP | NG" } : o.diesel ? { fuel: "diesel", fuelFrom: "A", fuelWhy: o.dieselWhy } : {}),
+        ...(o.gas ? { fuel: "gas", fuelFrom: "B", fuelWhy: "tờ ghi cột LP | NG" } : o.diesel ? { fuel: "diesel", fuelFrom: "A", fuelWhy: o.dieselWhy } : wincoGasoline(t) ? { fuel: "gasoline", fuelFrom: "K", fuelWhy: WINCO_GASOLINE_WHY } : {}),
         lines: { header: t.header || [], rows: t.rows || [] }, ...(encSpecs.length ? { encSpecs } : {}) };
       if (gensetOnly) { const { genset, sheetSet, lines, ...b } = base; out.push({ ...b, kind: "genset", model: genset, makes: [], specs: gsOf(gen, "genset") }); continue; }
       if (o.engine) out.push({ ...base, kind: "engine", model: o.engine, makes: makes.map((m) => ({ ...m })), other: alt ? alt.model : null, specs: gsOf(gen, "engine") });
@@ -9544,7 +9575,13 @@
       const makes = [];
       if (hEng.length === 1) addMake(makes, hEng[0], "tiêu đề cột");
       else if (tEng.length === 1) addMake(makes, tEng[0], "tên trang");
-      const rec = (model, power, freq, extra = {}) => ({ supplierId: s.id, n: t.n, table: ti, title, row: null, line: null, header: t.header || [], kind: "genset", model, power, freq, specs: [], makes: makes.map((m) => ({ ...m })), ...extra });
+      const rec = (model, power, freq, extra = {}) => {
+        const o = { supplierId: s.id, n: t.n, table: ti, title, row: null, line: null, header: t.header || [], kind: "genset", model, power, freq, specs: [], makes: makes.map((m) => ({ ...m })), ...extra };
+        // Fuel only from the FUEL_PAGES list, as for GENSET_TABLES (Khoa duyệt 13/12/2026 Q1 of ncc-0-model-tiep).
+        const f = fuelPage(s.id, o, (t.header || [])[0], "genset");
+        if (f) { o.fuel = f.fuel; o.fuelFrom = f.from; o.fuelWhy = f.why; }
+        return o;
+      };
       if (x.columns) {
         const c = x.columns, models = cellsOf((t.header || [])[c.model] || ""), hz = cellsOf((t.header || [])[c.freq] || "");
         const pl = (t.rows || []).find((l) => c.power.test(cellsOf(l)[0] || "")), pc = pl ? cellsOf(pl) : [];
