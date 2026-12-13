@@ -174,18 +174,27 @@ test("WINCO_SPEC_SKIP: tỉ số nén n1021 (NEF67TE2PV, một nguồn), n1027 /
   assert.equal(notes.filter((q) => /WINCO_SPEC_SKIP/.test(q.reason)).length, 3);
 });
 
-test("nhiên liệu theo chữ tờ: W6010KE / EC6010KE ghi \"Kohler Industrial Diesel Engine\" → diesel; Honda / Vanguard tờ không ghi → để trống", () => {
+test("nhiên liệu theo chữ tờ: W6010KE / EC6010KE ghi \"Kohler Industrial Diesel Engine\" → diesel; Honda GX / iGX / Vanguard → xăng theo danh sách Khoa 13/12/2026", () => {
   for (const n of [1066, 1076]) {
     const t = sheets.find((x) => x.n === n), r = recs.filter((o) => o.n === n);
     assert.ok(t.rows.includes("Kohler Industrial Diesel Engine"), `${n}: dòng tờ được giữ`);
     assert.ok(r.length >= 1, `${n}`);
     for (const o of r) { assert.equal(o.model, "KD440"); assert.equal(o.fuel, "diesel"); assert.equal(o.fuelFrom, "A"); assert.equal(o.fuelWhy, 'tờ ghi "Kohler Industrial Diesel Engine"'); }
   }
-  // Dòng "Isuzu Industrial Engine" (không chữ diesel) không gắn gì; tờ chỉ ghi hãng Honda / Vanguard / Kohler mà không ghi nhiên liệu: để trống
-  // (gắn "xăng" chờ Khoa quyết, soát #1609 câu b).
-  // (máy khí PSS dùng Vanguard ghi cột LP | NG: "gas" theo tờ, không thuộc ca này.)
-  const quiet = recs.filter((x) => x.kind === "engine" && /^(?:i?GX\d|VANGUARD|CRX)/.test(x.model) && x.fuel !== "gas");
-  assert.ok(quiet.length >= 12);
-  for (const o of quiet) assert.equal(o.fuel, undefined, `${o.n} ${o.model}`);
-  assert.ok(![...recs, ...sets].some((o) => o.fuel === "gasoline"));
+  // Dòng "Isuzu Industrial Engine" (không chữ diesel) không gắn gì. Honda GX / iGX và Vanguard (Khoa duyệt 13/12/2026, nghiem-thu/winco.md
+  // câu 6, soat-1609-lan-2.md câu (b)): xăng mức K theo danh sách tường minh WINCO_GASOLINE (số tờ + dòng ENGINE BRAND / MODEL nguyên văn).
+  // Máy khí PSS dùng Vanguard ghi cột LP | NG: "gas" theo tờ. CRX1000, Baudouin DR600B4 và máy PTO: tờ không ghi, để trống.
+  const GAS_N = [1063, 1064, 1065, 1067, 1068, 1069, 1070, 1071, 1072, 1073, 1074, 1075, 1077, 1078, 1079];
+  for (const n of GAS_N) {
+    const t = sheets.find((x) => x.n === n), r = [...recs, ...sets].filter((o) => o.n === n);
+    assert.ok(t.rows.some((l) => /^\| ENGINE MODEL \| (?:i?GX\d|VANGUARD|61$)/.test(l)), `${n}: dòng động cơ của tờ`);
+    assert.ok(!t.rows.some((l) => /DIESEL|\| LP\b|\bNG\b/.test(l)), `${n}: tờ không ghi diesel / LP / NG`);
+    assert.ok(r.length >= 1, `${n}`);
+    for (const o of r) { assert.equal(o.fuel, "gasoline", `${n} ${o.kind} ${o.model}`); assert.equal(o.fuelFrom, "K"); assert.match(o.fuelWhy, /Khoa 13\/12\/2026/); }
+  }
+  const got = [...recs, ...sets].filter((o) => o.fuel === "gasoline");
+  assert.deepEqual([...new Set(got.map((o) => o.n))].sort(), GAS_N.slice().sort());
+  for (const o of [...recs, ...sets].filter((x) => [1030, 1080, 1045, 1046, 1047, 1048, 1049, 1050, 1051, 1052, 1053].includes(x.n))) assert.equal(o.fuel, undefined, `${o.n} ${o.model}`);
+  // Hai tờ máy khí Vanguard giữ "gas".
+  for (const n of [1035, 1036]) for (const o of recs.filter((x) => x.n === n)) assert.equal(o.fuel, "gas");
 });
