@@ -1,6 +1,6 @@
 # 17 NCC bị 403 / CAPTCHA đọc bằng trình duyệt Edge (13/12/2026)
 
-**Kết luận:** @@KL@@
+**Kết luận:** Edge vào được 14 trong 17 NCC. Sáu NCC có số trên trang mà repo chưa có đã đưa vào PR: 166 trang nguồn mới. Ba NCC phải dừng. Các NCC còn lại hoặc repo đã đủ, hoặc số chỉ có ở PDF, hoặc là hãng động cơ / đầu phát chỉ khảo sát.
 
 **PR (đều nháp, chưa merge):**
 @@PR@@
@@ -8,7 +8,7 @@
 **Dừng:** winco (`robots.txt` ghi rõ `Claude-User` và `ClaudeBot` không được vào), cummins-inc và cummins-engines (Cloudflare chặn, kể cả `robots.txt`).
 
 **Cần Khoa quyết**
-1. Cho tải PDF? Danh sách ở `edge-17-ncc.tsv`: @@PDF@@. Đề xuất: fg-wilson trước, vì trang web không ghi đầu phát, tiêu hao dầu, kích thước, khối lượng.
+1. Cho tải PDF? Danh sách ở `edge-17-ncc.tsv`: 96 tờ: fg-wilson 82, elcos 10, aurora 3, marathon 1. Chưa tải tờ nào. Đề xuất: fg-wilson trước, vì trang web không ghi đầu phát, tiêu hao dầu, kích thước, khối lượng.
 2. Cho sửa bộ đọc `web/catalog.js` để lấy thêm số đã nằm sẵn trong các PR này? Xem mục "Bộ đọc chưa lấy được". Đề xuất: có, làm ở phiên riêng có đo top 30.
 3. winco: bỏ hẳn, hay Khoa tự tải tờ thông số. Đề xuất: bỏ hẳn.
 
@@ -24,11 +24,11 @@
 | elcos | Không, chỉ ở PDF | Theo dải | Dải BF, DCP | Tất cả | 10 catalog PDF cần xin |
 | lei-shing-hong | Có | 8 trang Perkins | Đủ cả 8 | Không | Không có gì để thêm |
 | winco | Không đọc | — | — | — | Dừng |
-| traknus | Có: động cơ, đầu phát, bộ điều khiển, công suất | @@TK@@ | 0 | Tiêu hao, kích thước, khối lượng | @@TK2@@ |
+| traknus | Có: động cơ, đầu phát, bộ điều khiển, công suất | 34 trang, 52 dòng model | 0 | Tiêu hao, kích thước, khối lượng | Thêm 34 trang. Bỏ trang PL1000P-SS |
 | perkins | Có, đủ | 76 động cơ phát điện | ≈ 119 nguồn | Chưa đối chiếu từng model | Chỉ khảo sát |
 | perkins-wuxi | Dùng chung trang Perkins | — | 11 trang | Như trên | Chỉ khảo sát |
 | cummins-inc, cummins-engines | Không vào được | — | — | — | Dừng cả hai |
-| yanmar | Trang tổ máy không có bảng; trang YTG chưa xem | — | — | — | Chỉ khảo sát |
+| yanmar | Trang YTG có 2 bảng: model, đầu phát, khối lượng | 7 máy nhỏ YTG5.0S–YTG15T | Chưa đối chiếu | Chưa đối chiếu | Chỉ khảo sát |
 | deutz-ag | Trang tổ máy không có bảng; công cụ tìm động cơ chưa xem | — | — | — | Chỉ khảo sát |
 | honda-power | Không có bảng | ≈ 20 máy xăng xách tay | — | — | Không đáng làm |
 | marathon-generators | Không, chỉ ở PDF | 11 dòng đầu phát | Bảng định mức 50 Hz | Bảng 60 Hz | 1 PDF cần xin |
