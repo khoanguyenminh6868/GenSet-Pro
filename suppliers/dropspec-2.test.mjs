@@ -69,15 +69,13 @@ test("mingbang n125 MB-V480: xi lanh + dung tích bỏ, đường kính × hành
   assert.equal(spec(e.find((x) => x.genset === "MB-V68"), "disp"), undefined);
 });
 
-test("westinpower n1064 TP880L: tốc độ 1191 bỏ; dòng điện 1299 và dung tích giữ", () => {
-  const r = eng("westinpower", 1064).find((x) => x.genset === "TP880L");
-  assert.equal(spec(r, "speed"), undefined);
-  assert.equal(spec(r, "current"), "1299");
-  assert.equal(spec(r, "disp"), "22.921L");
+test("westinpower n1064 TP880L: tờ đã bỏ theo T → L → Z (Khoa duyệt 13/12/2026; bản T n1063 TP880T giữ) — ngoại lệ tốc độ 1191 còn trong danh sách nhưng không còn dòng để áp", () => {
+  assert.equal(eng("westinpower", 1064).length, 0);
+  assert.ok(eng("westinpower", 1063).some((x) => x.genset === "TP880T"));
 });
 
 test("mọi ngoại lệ nhóm này ghi note đúng bảng; chữ dòng nguồn đổi thì hết hiệu lực", () => {
-  for (const [id, n] of [["aoke-yangzhou", 129], ["jlmech-wuhan", 103], ["jlmech-wuhan", 104], ["aosif", 123], ["cameo-power", 107], ["jiangchai-xuzhou", 107], ["mingbang-mbkl", 125], ["westinpower", 1064]]) {
+  for (const [id, n] of [["aoke-yangzhou", 129], ["jlmech-wuhan", 103], ["jlmech-wuhan", 104], ["aosif", 123], ["cameo-power", 107], ["jiangchai-xuzhou", 107], ["mingbang-mbkl", 125]]) {
     const notes = [];
     C.fromSupplier(real(id), notes);
     assert.ok(notes.some((x) => x.reason === "ngoại lệ theo dòng" && x.n === n), id + " n" + n);
