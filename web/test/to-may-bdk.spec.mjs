@@ -98,13 +98,9 @@ test("'DSE7320 / SmartGen': hãng không model cũng là một bộ; không nh�
 test("hãng bộ điều khiển vừa sửa trên web sau lần đăng: không hiện số của doc, câu lý do", async ({ page }) => {
   test.setTimeout(120000);
   const r = rowWith("jiuan-power", "Deep Sea DSE7320 / SmartGen HGM6120 (AMF + ATS)");
+  await page.addInitScript(() => { window.__gbPatch = { ...window.__gbPatch, specstdMeta: { v: 1, state: "done", at: "x", readers: { "web/catalog.js": "auto" }, ahead: [], suppliers: "auto", autoDrop: ["deep-sea-electronics"] } }; });
   await page.goto("/#to-may");
   await listReady(page);
-  await page.evaluate(() => {
-    const s = { ...window.__gb.stamps.supplier };
-    delete s["deep-sea-electronics"];
-    window.__gbPatch.specstdMeta = { v: 1, state: "done", at: "x", readers: { "web/catalog.js": "auto" }, ahead: [], suppliers: Object.fromEntries(Object.entries(s).map(([id, u]) => [id, { u }])) };
-  });
   await page.locator("#gsSup").selectOption(r.sid);
   await page.locator("#gsQ").fill(r.model);
   await page.locator(`#catList tr[data-catitem="${r.id}"] .hlname`).click();

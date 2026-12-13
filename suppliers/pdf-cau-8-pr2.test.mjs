@@ -22,7 +22,8 @@ const tally = (id) => {
 
 test("số giá trị đọc được theo NCC", () => {
   assert.deepEqual(tally("pauway-tianjin"), { "gsType=开式": 354, "iso8528=G3": 434, "iso8528=G2": 47 });
-  assert.deepEqual(tally("voltgent"), { "gsType=OPEN + SILENT": 457, "gsType=SILENT": 71 });
+  // PDF câu 8 PR 3: 35 / 42 tờ Industrial Range có dòng kích thước của chính tổ máy (cột Constructure "Open set" / "Silent set").
+  assert.deepEqual(tally("voltgent"), { "gsType=OPEN + SILENT": 457, "gsType=SILENT": 71, "gsType=Open set": 35, "gsType=Silent set": 35 });
   assert.deepEqual(tally("kaihua-genset"), { "gsType=Open": 27, "gsType=Silent": 27, "gsType=open type": 242, "gsType=Soundproof Type": 159 });
 });
 

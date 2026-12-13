@@ -362,6 +362,16 @@
         "| Model | LTP | PRP | ENGINE | Fuel Cons. | Cylinder | Displacement | Gov. | Dimention | Weight"
       ],
       "file": "sources/mecca-power/190.md"
+    },
+    {
+      "n": 1001,
+      "url": "https://jmrorwxhnjnrln5q-static.micyjz.com/MC110YT+Generator+Set+Technical+Data-aidllBprKpilnSRokimmlikiq.pdf",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "MC110YT Technical Data"
+      ],
+      "file": "sources/mecca-power/1001.md"
     }
   ],
   "confidence": "medium",
@@ -2790,6 +2800,43 @@
         "| MC30KT | 22 | 27.5 | 24 | 30 | V3300-E2BG |",
         "| MC14KT | 10 | 13 | 11 | 14 | V1505-E2BG |",
         "| MC28KT | 20 | 25 | 22 | 28 | V2003-T-E2BG |"
+      ]
+    },
+    {
+      "n": 1001,
+      "title": "Datasheet: MC110YT",
+      "header": [],
+      "rows": [
+        "MC110YT Technical Data",
+        "Genset Main Data",
+        "| Genset Model | MC110YT",
+        "| Prime Power | 80KW / 100KVA",
+        "| Standby Power | 88KW / 110KVA",
+        "| Frequency/Speed | 50Hz/1500rpm",
+        "| Standard Voltage | 400/230V",
+        "| Power Factor | 0.8",
+        "| Dimensions(L×W×H)mm | Silent",
+        "2390x1058x1681",
+        "Engine Data",
+        "| Engine | Model | LR4M3L-D",
+        "| Brand | YTO",
+        "| Engine Speed | 1500rpm",
+        "| Bore and Stroke | 110*125",
+        "| Displacement(L) | 4.58",
+        "| Compression Ratio | 17:01",
+        "| Lub oil Capacity (L) | 14",
+        "| Aspiration | Turbocharged with aftercooler",
+        "| Governor Type | Electrical",
+        "Alternator Data",
+        "| Alternator | Model | MC80",
+        "| Brand | Mecca Power",
+        "| Number of Phase | 3",
+        "| Insulation Class | H",
+        "| Protection | 23",
+        "| Altitude | ≤ 1000 m",
+        "| Number of Pole | 4",
+        "| Bearing | Single",
+        "Control System"
       ]
     }
   ],
