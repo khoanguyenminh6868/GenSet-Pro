@@ -1,7 +1,8 @@
 # to-may-tai-san (phiên con) — cập nhật 2026-12-13 UTC
-- Xong PR A #1631 (nháp, `to-may-bdk`, đầu 2d9ead9200201853f12cfbf3e996b62d8331903f, CI xanh): BĐK ra doc 69 → 1.105 / 1.296 dòng.
-- Xong PR B #1633 (nháp, `to-may-hien-ngay`, đầu 6db2e8de83967c1e3b8881152933b5579c34f8e4, base `to-may-bdk`; sửa CI web: kho thiếu store, đọc kho một giao dịch): sau F5 1.247 → 62–79 ms, 0 yêu cầu; lần đầu 1.227 → 638 ms (trễ 300 ms / yêu cầu).
-- #1623 đã ở main trước khi tách nhánh (5bfa2b9f): không cần gộp lại.
-- Báo cáo: `nghiem-thu/to-may-tai-san.md` (+ `.tsv` 1.357 cặp, ảnh + lượt đăng ở `nghiem-thu/to-may-tai-san/`).
-- Chờ Khoa: egress PR B (đề xuất merge rồi xem Usage 7 ngày), EMCP4.4, RUIFEN6120 / FG100, nối #1584 sau, thứ tự merge A → B.
-- Bị chặn: không đo được egress Supabase thật (API qua proxy trả 401, dừng ở đó).
+- Sửa soát #1631 (lỗi 1–4) xong, đã gộp origin/main (abe1a07a; #1584 đã ở main) vào `to-may-bdk`, rồi `to-may-bdk` vào `to-may-hien-ngay`.
+- PR A #1631 đầu 93581d0202168ef25bd4300164d2b8006390f592; PR B #1633 đầu f9fa44022f5307d3c554b63770875a03845268af. CI: đang chạy (cập nhật dòng này khi xanh).
+- Lỗi 1: "DSE7320 / EMCP4.4" → "một trong hai … (Deep Sea DSE7320 hoặc "EMCP4.4" (chưa nhận ra model))" + dòng "EMCP4.4: chưa có datasheet trong hệ thống".
+- Lỗi 2: đuôi viết cách / trong ngoặc đọc ở `ctlOf` (`suffix`), `ctlPick` chỉ nhận doc đúng model + đuôi; 10 chữ của báo cáo soát có test (`suppliers/to-may-bdk.test.mjs`, `web/test/to-may-bdk.spec.mjs`). `controllersIn` không đổi.
+- Lỗi 3–4: "biến thể" cho N / tên đầy đủ, "đời" chỉ MKII / MKIII; "Hệ thống còn DSE6120 MKII nhưng chưa có số"; "hệ thống đọc là SmartGen HGM6120" khi nguồn không có tiền tố.
+- Đo trên main mới (1.346 dòng có BĐK, 1.154 ra doc): cách mới ↔ cũ khác đúng 1 dòng (thêm mục EMCP4.4). Bảng `nghiem-thu/to-may-tai-san.tsv` cập nhật (cột đời / biến thể).
+- Test: suppliers liên quan 64 / 64, Playwright 167 / 167 (nhánh B), to-may-bdk 7 / 7. Chờ Khoa: như báo cáo (egress PR B). Bị chặn: không.
