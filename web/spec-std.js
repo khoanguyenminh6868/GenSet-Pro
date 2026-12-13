@@ -299,6 +299,38 @@
     if (vals.some((a) => vals.some((b) => !roundCompat(a, b)))) return false;
     return !vals.some((v) => roundCompat(v, exact));
   }
+  // Tỉ số nén theo MỌI dạng yêu cầu (Khoa 13/12/2026: "nếu không thỏa yêu cầu tỉ số nén phải đánh là không đạt"), bước chấm của
+  // Gợi ý cấu hình. `req` = { kind: "exact", x } | { kind: "min", lo, strict } | { kind: "max", hi, strict } | { kind: "band", lo, hi }
+  // (comprReqOf của suppliers/config-bot.mjs). Số nguồn bằng ngưỡng đến độ làm tròn (roundCompat) là ĐÚNG ngưỡng: đạt với ≥ / ≤ /
+  // khoảng, chưa rõ với > / < (số làm tròn có thể che phần lẻ). true = thoả, false = không thoả, null = không so được.
+  const comprSame = (a, b) => a === b || roundCompat(a, b);
+  // Số nguồn ít chữ số thập phân hơn ngưỡng mà ngưỡng nằm trong khoảng làm tròn của số đó (doc-nen-xuat-xu, soát #1627 câu 3,
+  // 13/12/2026): "17" là một số trong [16,5; 17,5), có thể là 17,4 nên ≥ 17,3 / > 16,3 với "16" / ≤ 18,5 với "19" là CHƯA RÕ, không
+  // phải không đạt. `side` "lo": ngưỡng dưới (≥ / >, đầu dưới khoảng) thoả được khi t < x + h; "hi": ngưỡng trên khi x − h ≤ t (< : x − h < t).
+  // Chỉ đổi phán "không thoả"; phần coi là đạt (comprSame, luật làm tròn 20/11) giữ nguyên. Số trơ (exact) giữ luật 20/11 (17 ↔ 17,3 khác).
+  // `d` = số chữ số lẻ NGUỒN VIẾT ("17.0:1" là 1, "17:1" là 0; số JS 17.0 đã là 17 nên người gọi có chữ gốc thì truyền vào); không
+  // truyền thì tính từ số (bản chuẩn gộp "17" và "17.0" làm một mục: nghiêng về chưa rõ).
+  const comprMaybe = (x, t, side, strict, d = decsOf(x)) => {
+    if (d >= decsOf(t)) return false;
+    const h = 0.5 / 10 ** d, e = 1e-9;
+    return side === "lo" ? x < t && t < x + h - e : x > t && (strict ? x - h < t - e : x - h <= t + e);
+  };
+  function comprFit(x, req, d) {
+    if (x == null || !req) return null;
+    if (req.kind === "exact") return comprSame(x, req.x);
+    if (req.kind === "min") return comprSame(x, req.lo) ? (req.strict ? null : true) : x > req.lo ? true : comprMaybe(x, req.lo, "lo", false, d ?? undefined) ? null : false;
+    if (req.kind === "max") return comprSame(x, req.hi) ? (req.strict ? null : true) : x < req.hi ? true : comprMaybe(x, req.hi, "hi", req.strict, d ?? undefined) ? null : false;
+    if (req.kind === "band") return comprSame(x, req.lo) || comprSame(x, req.hi) || (x > req.lo && x < req.hi) ? true : comprMaybe(x, req.lo, "lo", false, d ?? undefined) || comprMaybe(x, req.hi, "hi", false, d ?? undefined) ? null : false;
+    return null;
+  }
+  // Mọi số nguồn của động cơ (`xs`, null = nguồn ghi mà không đọc được số): "not_met" khi MỌI số ngoài yêu cầu, "met" khi mọi số
+  // thoả, "unclear" khi có số thoả và số không (hoặc số không so được), "none" khi không nguồn nào ghi. `ds`: số chữ số lẻ nguồn
+  // viết của từng số (comprFit `d`), không có thì tính từ số.
+  function comprVerdictOf(xs, req, ds = null) {
+    if (!xs.length) return "none";
+    const fit = xs.map((x, i) => comprFit(x, req, ds ? ds[i] : undefined));
+    return fit.every((f) => f === false) ? "not_met" : fit.every((f) => f === true) ? "met" : "unclear";
+  }
   // Lá phiếu từ doc bản chuẩn (đường bản chuẩn của Gợi ý): `items` = mục của một trường (cylinders / displacement /
   // compression, đã bỏ giá trị một nguồn), `read(it)` → số | null (cùng bộ lọc của cylOf / dispOf / comprOf), `keep(id)` = NCC
   // được bỏ phiếu ở lượt này (nhóm xuất xứ). Mỗi id của mục là một fact { supplierId, geo }; cờ hình học `geoBad` / `geoOk` và
@@ -691,6 +723,47 @@
     return { sections, values: rows, top: [], oneOnly: false, text: `${rows.length} thông số` };
   }
 
+  // Đời / tên đầy đủ của bộ điều khiển ghi không đời (chuyển nguyên văn từ suppliers/config-bot.mjs, nay config-bot đọc lại từ đây:
+  // MỘT bản cho bot và trang). A controller written without its generation ("DSE7320", as most genset tables write it) also
+  // takes the facts of the datasheets of its generations ("DSE7320 MKII"), each marked with `version`, and its check
+  // then says the generation is to be confirmed. A controller written with one ("DSE7320 MKII") takes only its own.
+  // The same rule for ComAp (Khoa, 2026-11-02): "AMF25" or "InteliLite AMF25" written without its generation takes the
+  // datasheet of "InteliLite 4 AMF25" (or "InteliLite NT AMF25"), to be confirmed.
+  const comapCore = (k) => k.match(/^(?:INTELILITE)?((?:AMF|MRS)\d+)$/)?.[1];
+  const GENERATION = [
+    (key, k) => !/MK(II|III|2|3)$/.test(key) && new RegExp(`^${key}MK(II|III)$`).test(k),
+    // bdk-ten-tat: "AMF5" written by a supplier ("ComAp AMF5") takes the datasheet of InteliNano AMF 5 ([comap 1021]).
+    (key, k) => !!comapCore(key) && k.match(/^INTELI(?:LITE(?:4|NT)|NANO)((?:AMF|MRS)\d+)$/)?.[1] === comapCore(key),
+    // SmartGen "HGM6110" written without its letter (2026-11-03: 13 suppliers write it so): the current "HGM6110N".
+    (key, k) => /^HGM\d{4}$/.test(key) && k === `${key}N`,
+    // "InteliGen" written alone: every InteliGen generation with a datasheet (NT, NTC, 500, 1000...), to be confirmed.
+    (key, k) => key === "INTELIGEN" && /^INTELIGEN(NTC?|\d{1,4})$/.test(k),
+    // bdk-ds-4 (Khoa/điều phối 22/11/2026): suppliers' short names of ComAp's own order codes ("IG-NT GC", "IG-NTC-BB", IG500, IG1000)
+    // take the datasheet of that InteliGen, to be confirmed (IG200 is not mapped: InteliGen 200 and InteliGen4 200 are two products).
+    (key, k) => ({ IGNT: "INTELIGENNT", IGNTCBB: "INTELIGENNTC", IG500: "INTELIGEN500", IG1000: "INTELIGEN1000" })[key] === k,
+    // "InteliLite 4", "InteliMains", "InteliSys" written without a model: every datasheet of that family, to be confirmed.
+    (key, k) => (key === "INTELILITE4" && /^INTELILITE4(AMF|MRS)\d+$/.test(k)) || (key === "INTELIMAINS" && /^INTELIMAINS(NTC?|\d{1,4})$/.test(k)) || (key === "INTELISYS" && /^INTELISYS(NTC?|GAS|\d{1,4})$/.test(k)),
+  ];
+  // Doc bản chuẩn cho bộ điều khiển NCC ghi (khoá danh mục `key`), cùng thứ tự luật như tên BĐK của Gợi ý (#1584 ten-bdk-dung-may:
+  // doc đúng khoá có số → khoá đó; "MK2" / "MK3" = MKII / MKIII viết khác; không thì các đời theo GENERATION có số). `keys` = mọi
+  // khoá doc biết, `has(k)` = doc k có số. → { keys: [khoá doc], gen: true khi là đời NCC không ghi (cần hỏi lại) }.
+  // Nhiều đời có số thì trả HẾT (bên gọi liệt kê, không tự chọn); rỗng = chưa có datasheet.
+  const ctlAlias = (key) => String(key || "").replace(/MK2$/, "MKII").replace(/MK3$/, "MKIII");
+  function ctlDocsOf(key, keys, has) {
+    if (!key) return { keys: [], gen: false };
+    if (has(key)) return { keys: [key], gen: false };
+    const a = ctlAlias(key);
+    if (a !== key && has(a)) return { keys: [a], gen: false };
+    const gens = [...new Set([...keys].filter((k) => k !== key && GENERATION.some((g) => g(key, k)) && has(k)))].sort();
+    return { keys: gens, gen: gens.length > 0 };
+  }
+  // Mọi khoá có thể là doc của `key` (trước khi biết doc nào có số): khoá đó, cách viết MKII / MKIII, các đời theo GENERATION.
+  function ctlDocCandidates(key, keys) {
+    if (!key) return [];
+    const ks = new Set(keys);
+    return [...new Set([key, ctlAlias(key), ...[...ks].filter((k) => k !== key && GENERATION.some((g) => g(key, k)))])].filter((k) => ks.has(k));
+  }
+
   const ratingDutyText = (d) => (d == null ? "nguồn không ghi" : RATING_DUTY[d]);
   const ratingsText = (c) => (c ? c.text : "");
 
@@ -794,6 +867,8 @@
 
   const api = { GROUPS, FIG_GROUPS, figOf, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, ratingsOf, ratingsText, ratingDutyText, RATING_COLS, windingMeets, CTL_SECTIONS, CTL_FIELDS, PROT_CANON, PROT_SIDE, PROT_SUBS, IO_KINDS, protCanonOf, protCanonAll, ctlOf, groupOf,
     READERS, WEB_READERS, STAMP_ID, stampCheck,
-    BLOCK, majorityOf, majorityRound, majExact, geoKeep, voteOf, lowOf, overOf, exactOff, comprOffOf, stdVotes, READ_CYL, READ_DISP, READ_COMPR };
+    BLOCK, majorityOf, majorityRound, majExact, geoKeep, voteOf, lowOf, overOf, exactOff, comprOffOf, comprFit, comprVerdictOf, stdVotes, READ_CYL, READ_DISP, READ_COMPR };
+  // to-may-bdk: dòng riêng (không sửa dòng `api`, nhánh khác cũng sửa dòng đó).
+  Object.assign(api, { GENERATION, ctlDocsOf, ctlDocCandidates, ctlAlias });
   root.GenbidSpecStd = api;
 })(typeof globalThis !== "undefined" ? globalThis : this);

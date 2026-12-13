@@ -186,6 +186,29 @@ export const CUT_JOIN_LINES = [
   ...cj("voltgent", [1100, 1101, 1102, 1103, 1104, 1105, 1106, 1107, 1108, 1111, 1112, 1134, 1138, 1139, 1140, 1144, 1145, 1150],
     "Turbocharged and", ["| Air filter | Dry", "Charge Air Cooled"], CAC),
   ...cj("voltgent", [1135, 1141, 1148], "Turbocharged &", ["| Air filter | Dry", "Charge Air Cooled"], CAC),
+  // PDF câu 8 PR 3 (Khoa 13/12/2026): the other cut cells of the same sheets, the rest on the line after "| Air filter | Dry"
+  // (scan of every voltgent sheet, 13/12/2026). n1130 "Turbochanger&" + "Aftercooler" (the sheet's own misspelling of the first
+  // word) and n1230 "Turbo-Charged," + "Aircooler": listed too (điều phối 13/12/2026 theo soát #1618 câu 1, gop/keypower-voltgent).
+  ...[["Turbocharger and", "intercooled", [1232, 1233, 1234, 1235, 1236, 1237, 1238, 1239, 1240, 1241, 1242, 1243, 1244, 1245, 1246,
+    1247, 1248, 1249, 1250, 1251, 1252, 1253, 1254, 1255, 1256, 1257, 1258, 1259, 1260, 1261, 1262, 1263, 1264, 1265, 1266, 1267]],
+  ["Turbocharged and", "intercooled", [1064, 1071, 1087, 1091, 1438, 1439, 1526, 1537]],
+  ["Turbocharged &", "intercooled", [1286]],
+  ["Turbocharged with", "air to air intercooled", [1450, 1451, 1452, 1453, 1454, 1455, 1456, 1457, 1458, 1459, 1460, 1461, 1462, 1463,
+    1465, 1466, 1467, 1468, 1469, 1470, 1471]],
+  ["Turbocharged with", "air-to-air intercooled", [1496, 1497, 1498, 1499, 1500, 1501, 1502, 1503, 1504, 1505]],
+  ["Turbocharged and", "air-to-air intercooled", [1494, 1495]],
+  ["Turbocharged and", "Charge Air Aftercooled", [1116]],
+  ["Turbocharged and", "Air charge cooled", [1173, 1174, 1208, 1209]],
+  ["Turbocharged,", "Aftercooled", [1211]],
+  ["Turbocharged and", "aftercooler", [1224, 1225]],
+  ["Turbocharged and", "air to air cooler", [1226, 1227, 1228, 1229]],
+  ["Turbocharged &", "aftercooled air/air", [1285, 1287]],
+  ["Turbocharged and", "Air to Air", [1310, 1311, 1315]],
+  ["Turbocharged and", "charge air cooling", [1318]],
+  ["Turbocharged and", "Charge air cooling", [1319, 1321, 1322, 1550]],
+  ["Turbochanger&", "Aftercooler", [1130]],
+  ["Turbo-Charged,", "Aircooler", [1230]],
+  ].flatMap(([cell, rest, ns]) => cj("voltgent", ns, cell, ["| Air filter | Dry", rest], [rest])),
 ];
 const srcLines = new Map();
 const linesOfSource = (s, n) => {

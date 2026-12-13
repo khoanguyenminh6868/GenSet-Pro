@@ -4710,34 +4710,213 @@ const gsEngText = (r) => (r.engines.length ? r.engines.map((m) => `${m.make ? `$
 const gsSupName = (sid) => supName(state.supplier?.[sid]) || sid;
 const gsStd = new Map(); // id → Promise (đang tải) | { st: "ok" | "none" | "error", … }
 let gsStamp = null;
+// Dấu phiên bản + băm mã đọc: MỘT lần mỗi trang (lỗi thì lần sau hỏi lại).
+const gsStampOf = () => (gsStamp ||= Promise.all([window.genbidSpecStdMeta ? window.genbidSpecStdMeta(false) : null, window.genbidReaderHashes ? window.genbidReaderHashes(window.GenbidSpecStd.WEB_READERS) : null]));
+// Vẽ lại chi tiết đang mở (giữ chỗ cuộn) khi một phần của nó tải xong.
+// Doc bộ phận dùng chung giữa các tổ máy: vẽ lại bất kỳ chi tiết nào đang mở (id chỉ để đọc mã).
+// Nhiều doc xong cùng lúc (kho trên máy: doc tổ máy + 5–7 doc bộ phận đọc chung một lượt) → MỘT lần vẽ, ngay sau khi mọi phần
+// của lượt đó xong (vi tác vụ, không chờ khung hình).
+let gsRedrawAt = false;
+const gsRedraw = (id) => {
+  if (!id || gsRedrawAt) return;
+  gsRedrawAt = true;
+  queueMicrotask(() => {
+    gsRedrawAt = false;
+    if ($("#catBody") && catView.kind === "genset" && catView.open) { const sc = $("#catBody .mscroll"), top = sc ? sc.scrollTop : 0; renderCatalog(); const sc2 = $("#catBody .mscroll"); if (sc2) sc2.scrollTop = top; }
+  });
+};
+
+// ---------- Bản chuẩn của tab Tổ máy giữ trên máy (to-may-hien-ngay, điều phối 13/12/2026; sửa soát #1633) ----------
+// Khoa: "mỗi lần vào từng tổ máy thì phải tải lại data mất vài giây". IndexedDB "genbid-specstd" (xoá cùng các kho khác khi
+// đăng xuất / không còn quyền: shim.js local.wipe). Store "doc":
+//   - doc động cơ / đầu phát / BĐK "<part>:<khoá>" → { hash, doc } (như ?part=&key=), ĐỒNG BỘ NỀN qua ?sync=part (chỉ doc đổi,
+//     con trỏ keyset updated_at + id: soát #1633 lỗi 1); dùng khi kho đủ cho đúng dấu đang đọc (gsCache.at = meta.at).
+//   - doc TỔ MÁY KHÔNG đồng bộ nền (79 % byte, soát #1633 lỗi 3): tải từng model khi mở (song song với dấu + bộ phận), rồi nhớ
+//     "genset:<NCC>|<khoá>" → { at: meta.at, hash, doc }; dùng lại khi `at` = dấu đang đọc (lượt đăng mới → tải lại khi mở).
+// Store "meta" "sync-v2" = { at, cur }: `at` = dấu mà doc bộ phận đã ĐỦ, `cur` = con trỏ ?sync.
+// Mở từ kho vẫn đọc lại phần đầu của dấu ở nền (gsHeadOf, nhớ 60 s; soát #1633 lỗi 2): lượt đăng mới / đang đăng → "moved", vẽ lại
+// với câu "đang đăng" như đường tải, không để số bản cũ như số đúng. Mọi phép kiểm khác giữ nguyên (gsStdCheck / gsPartCheck).
+const GS_IDB_MS = 1500;
+const gsStore = (() => {
+  let open = null, dead = false;
+  // Kho thiếu store (một trang khác / công cụ mở tên này trước mà không tạo store): mở lại ở phiên bản kế để tạo.
+  const openAt = (v, res) => {
+    try {
+      const r = v ? indexedDB.open("genbid-specstd", v) : indexedDB.open("genbid-specstd");
+      r.onupgradeneeded = () => { for (const n of ["doc", "meta"]) if (!r.result.objectStoreNames.contains(n)) r.result.createObjectStore(n); };
+      r.onsuccess = () => {
+        const d = r.result;
+        if (!d.objectStoreNames.contains("doc") || !d.objectStoreNames.contains("meta")) { const nv = d.version + 1; d.close(); return v ? res(null) : openAt(nv, res); }
+        // Tab khác xoá kho (đăng xuất): đóng và KHÔNG mở lại trong trang này (soát #1633 lỗi 6: đồng bộ đang chạy không được tạo lại kho).
+        d.onversionchange = () => { d.close(); dead = true; open = null; gsCache = { at: null }; };
+        res(d);
+      };
+      r.onerror = r.onblocked = () => res(null);
+    } catch { res(null); }
+  };
+  // Kho treo (open / giao dịch không bao giờ trả lời; soát #1633 lần 2 M1): mỗi lần dùng kho đua với GS_IDB_MS, quá giờ thì coi như
+  // kho hỏng (undefined: bên gọi đi đường mạng) và THÔI dùng kho trong trang này.
+  const race = (p, miss) => new Promise((res) => {
+    const t = setTimeout(() => { dead = true; open = null; gsCache = { at: null }; res(miss); }, GS_IDB_MS);
+    p.then((v) => { clearTimeout(t); res(v); }, () => { clearTimeout(t); res(miss); });
+  });
+  const db = () => (dead ? Promise.resolve(null) : (open ||= race(new Promise((res) => openAt(0, res)), null)));
+  // → kết quả (null khi không có), undefined khi kho hỏng / không mở được / quá giờ.
+  const tx = (store, mode, f) => race(db().then((d) => (d ? new Promise((res) => {
+    try {
+      const t = d.transaction(store, mode), q = f(t.objectStore(store));
+      let out = null;
+      if (q) q.onsuccess = () => { out = q.result ?? null; };
+      t.oncomplete = () => res(out);
+      t.onerror = t.onabort = () => res(undefined);
+    } catch { res(undefined); }
+  }) : undefined)), undefined);
+  return {
+    // Nhiều doc trong MỘT giao dịch → { id: bản ghi | null } (undefined khi kho hỏng).
+    getMany: (ids) => race(db().then((d) => (d ? new Promise((res) => {
+      try {
+        const t = d.transaction("doc", "readonly"), st = t.objectStore("doc"), out = {};
+        for (const id of ids) { const q = st.get(id); q.onsuccess = () => { out[id] = q.result ?? null; }; }
+        t.oncomplete = () => res(out);
+        t.onerror = t.onabort = () => res(undefined);
+      } catch { res(undefined); }
+    }) : undefined)), undefined),
+    // Dòng ?sync: doc → ghi, gone → xoá.
+    put: (rows) => tx("doc", "readwrite", (s) => { for (const r of rows) if (r.doc && r.hash !== "gone") s.put({ hash: r.hash, doc: r.doc }, r.id); else s.delete(r.id); }),
+    putOne: (id, v) => tx("doc", "readwrite", (s) => s.put(v, id)),
+    state: () => tx("meta", "readonly", (s) => s.get("sync-v2")),
+    setState: (v) => tx("meta", "readwrite", (s) => s.put(v, "sync-v2")),
+    drop: () => { gsCache = { at: null }; dead = true; open = null; try { indexedDB.deleteDatabase("genbid-specstd"); } catch {} },
+  };
+})();
+let gsCache = { at: null }, gsSyncRun = null;
+// Lúc rảnh (máy yếu không giật khi gõ / cuộn; soát #1633 lỗi 4): requestIdleCallback, không có thì một nhịp hẹn giờ.
+const gsIdle = () => new Promise((res) => { try { if (window.requestIdleCallback) return requestIdleCallback(() => res(), { timeout: 400 }); } catch {} setTimeout(res, 16); });
+const GS_PUT_CHUNK = 60;
+// Đồng bộ nền doc bộ phận khi vào tab (một lượt mỗi trang, bắt đầu lúc rảnh sau khi danh sách vẽ): mỗi lượt ?sync ≤ 300 doc, ghi kho
+// từng phần GS_PUT_CHUNK doc, mỗi phần chờ lúc rảnh. Kho chỉ được coi là đủ khi dấu "done" trước khi đồng bộ và đọc lại phần đầu sau
+// khi xong vẫn là đúng dấu đó (không có lượt đăng nào chen giữa); không thì lần sau đi tiếp từ con trỏ (keyset: đọc lại an toàn).
+// localStorage "genbid:specsync" = "0": tắt đồng bộ trên máy này (egress Supabase), tab Tổ máy tải từng doc như trước.
+const gsSyncOn = () => { try { return localStorage.getItem("genbid:specsync") !== "0"; } catch { return true; } };
+function gsSync() {
+  if (gsSyncRun || !window.genbidSpecStdSync || !window.GenbidSpecStd || !specStdOn() || !gsSyncOn() || typeof indexedDB === "undefined") return gsSyncRun;
+  gsSyncRun = (async () => {
+    await gsIdle();
+    let meta, readers;
+    try { [meta, readers] = await gsStampOf(); } catch { gsStamp = null; return; }
+    if (!meta || meta.state !== "done" || !meta.at) return;
+    const st = await gsStore.state();
+    if (st === undefined) return;
+    if (st?.at === meta.at) { gsCache = { at: meta.at, meta, readers }; return; }
+    let cur = st?.cur || null;
+    try {
+      if ((await gsStore.setState({ at: null, cur })) === undefined) return;
+      for (;;) {
+        const p = await window.genbidSpecStdSync("part", cur);
+        if (!p || !Array.isArray(p.rows)) throw { message: "sync body" };
+        for (let i = 0; i < p.rows.length; i += GS_PUT_CHUNK) {
+          await gsIdle();
+          if ((await gsStore.put(p.rows.slice(i, i + GS_PUT_CHUNK))) === undefined) throw { message: "idb" };
+        }
+        cur = p.cursor || cur;
+        if ((await gsStore.setState({ at: null, cur })) === undefined) throw { message: "idb" };
+        if (!p.more || !p.rows.length) break;
+      }
+      const head = await gsHeadOf(true);
+      const ok = !!head && head.at === meta.at && head.state === "done";
+      await gsStore.setState({ at: ok ? meta.at : null, cur });
+      if (ok) gsCache = { at: meta.at, meta, readers };
+    } catch (e) {
+      // Không còn quyền: bỏ hẳn kho (không để dữ liệu thành viên trên máy).
+      if (e?.status === 401 || e?.status === 403) gsStore.drop();
+    }
+  })();
+  return gsSyncRun;
+}
+// Phần đầu của dấu (state, at): đọc lại khi mở chi tiết, nhớ GS_HEAD_MS. gsHeadNow = lần đọc gần nhất (null = chưa đọc / lỗi).
+const GS_HEAD_MS = 60000;
+let gsHeadP = null, gsHeadT = 0, gsHeadNow = null;
+function gsHeadOf(force = false) {
+  if (!window.genbidSpecStdMeta) return Promise.resolve(null);
+  if (!force && gsHeadP && Date.now() - gsHeadT < GS_HEAD_MS) return gsHeadP;
+  gsHeadT = Date.now();
+  gsHeadP = window.genbidSpecStdMeta(true).then((h) => { gsHeadNow = h || null; return gsHeadNow; }, () => { gsHeadP = null; return null; });
+  return gsHeadP;
+}
+// Dấu đang dùng đã cũ (lượt đăng mới / đang đăng) theo lần đọc phần đầu gần nhất: như `moved` của đường tải.
+const gsHeadMoved = (x) => !!(x?.meta && gsHeadNow && (gsHeadNow.at !== x.meta.at || gsHeadNow.state !== x.meta.state));
+// Đọc kho cho chi tiết: → Promise<bản ghi | null | undefined>. Doc bộ phận chỉ khi kho đủ cho dấu đang dùng; doc tổ máy luôn thử
+// (bên gọi kiểm `at` của bản ghi). Đọc chung một giao dịch ở gsWarmRow.
+const gsMem = new Map();
+function gsCached(id) {
+  if (!id.startsWith("genset:") && !gsCache.at) return null;
+  if (!gsMem.has(id)) { const all = gsStore.getMany([id]); gsMem.set(id, all.then((x) => (x === undefined ? undefined : x[id] ?? null), () => undefined)); }
+  return gsMem.get(id);
+}
 function gsStdOf(r) {
   const S = window.GenbidSpecStd;
   if (!S || !window.genbidSpecStdGenset || !specStdOn()) return { st: "off" };
   const m = gsStd.get(r.id);
   if (m && !(m instanceof Promise)) return m;
-  if (m) return { st: "loading" };
-  gsStd.set(r.id, (async () => {
+  if (m) return { st: "loading", quiet: m.quiet };
+  const kid = `genset:${r.sid}|${r.key}`, hit = typeof indexedDB !== "undefined" && gsSyncOn() ? gsCached(kid) : null;
+  const run = (async () => {
     let step = "stamp";
+    const stampP = gsStampOf().then((v) => v, (e) => { throw { e, step: "stamp" }; });
+    // Doc tổ máy đã mở trước đây, lưu dưới đúng dấu đang đọc: 0 yêu cầu (dấu đã đọc lúc vào tab), phần đầu của dấu đọc lại ở nền.
+    if (hit) {
+      const [x, sv] = await Promise.all([hit, stampP.then((v) => v, () => null)]);
+      if (x && sv && sv[0] && x.at === sv[0].at && sv[0].state === "done") {
+        gsStd.set(r.id, { st: x.doc ? "ok" : "none", doc: x.doc, meta: sv[0], readers: sv[1], moved: false, via: "cache" });
+        gsHeadOf().then(() => { if (gsHeadMoved(gsStd.get(r.id))) gsRedraw(r.id); });
+        return gsRedraw(r.id);
+      }
+      // Không có trong kho / bản cũ của dấu khác: tải, và hiện vòng chờ như thường.
+      run.quiet = false;
+      gsRedraw(r.id);
+    }
+    // Dấu và doc tải SONG SONG (trước đây nối tiếp), rồi đọc lại phần đầu của dấu (lượt đăng chen giữa → "đang đăng").
+    const docP = window.genbidSpecStdGenset(r.sid, r.key).then((v) => v, (e) => { throw { e, step: "load" }; });
     try {
-      gsStamp ||= Promise.all([window.genbidSpecStdMeta ? window.genbidSpecStdMeta(false) : null, window.genbidReaderHashes ? window.genbidReaderHashes(S.WEB_READERS) : null]);
-      const [meta, readers] = await gsStamp;
-      step = "load";
-      const doc = await window.genbidSpecStdGenset(r.sid, r.key);
-      step = "stamp";
-      const head = meta ? await window.genbidSpecStdMeta(true) : null;
+      const [[meta, readers], doc] = await Promise.all([stampP, docP]);
+      const head = meta ? await gsHeadOf(true) : null;
       const moved = !!meta && Object.prototype.toString.call(meta) === "[object Object]" && (!head || head.at !== meta.at || head.state !== meta.state);
       gsStd.set(r.id, { st: doc ? "ok" : "none", doc, meta, readers, moved });
-    } catch (e) {
+      // Nhớ doc của model này dưới dấu đã kiểm (không ghi khi đang đăng / dấu đổi giữa chừng).
+      if (!moved && meta?.state === "done" && meta.at && typeof indexedDB !== "undefined" && gsSyncOn()) { gsStore.putOne(kid, { at: meta.at, hash: doc?.hash ?? null, doc: doc || null }); gsMem.delete(kid); }
+    } catch (x) {
+      const e = x && x.step ? x.e : x;
+      step = x && x.step ? x.step : "stamp";
       if (step === "stamp") gsStamp = null;
       gsStd.set(r.id, { st: "error", why: e && e.timeout ? "timeout" : step, status: Number.isInteger(e?.status) ? e.status : null });
     }
-    if ($("#catBody") && catView.kind === "genset" && catView.open === r.id) { const sc = $("#catBody .mscroll"), top = sc ? sc.scrollTop : 0; renderCatalog(); const sc2 = $("#catBody .mscroll"); if (sc2) sc2.scrollTop = top; }
-  })());
-  return { st: "loading" };
+    gsRedraw(r.id);
+  })();
+  run.quiet = !!hit;
+  gsStd.set(r.id, run);
+  return { st: "loading", quiet: !!hit };
+}
+// Tải trước khi rê chuột / chạm vào dòng, và khi mở chi tiết: doc tổ máy + mọi doc bộ phận cùng lúc (không chờ doc tổ máy).
+function gsWarmRow(r) {
+  if (!r) return;
+  gsSync();
+  if (typeof indexedDB !== "undefined" && gsSyncOn()) {
+    // Đọc chung MỘT giao dịch mọi bản ghi kho chi tiết cần (doc tổ máy của model; bộ phận + mọi khoá có thể là doc BĐK khi kho đủ).
+    const ctl = r.controllers.flatMap((c) => (c.models || []).flatMap((m) => window.GenbidToMay.ctlCands(m, gsCtlKeys()).map((k) => `controller:${k}`)));
+    const ids = [`genset:${r.sid}|${r.key}`, ...(gsCache.at ? [...gsPartsOf(r).map((p) => `${p.part}:${p.key}`), ...ctl] : [])].filter((id, i, a) => a.indexOf(id) === i && !gsMem.has(id));
+    if (ids.length) {
+      const all = gsStore.getMany(ids).then((x) => x, () => undefined);
+      for (const id of ids) gsMem.set(id, all.then((x) => (x === undefined ? undefined : x[id] ?? null)));
+    }
+  }
+  gsStdOf(r);
+  for (const p of gsPartsOf(r)) gsPartStdOf(p.part, p.key, r.id);
+  const keys = gsCtlKeys();
+  for (const c of r.controllers) for (const m of c.models || []) for (const k of window.GenbidToMay.ctlCands(m, keys)) gsPartStdOf("controller", k, r.id); // cùng khoá với gsCtlModelHtml
 }
 // Bản chuẩn của model dùng được không: dấu khớp NCC của model + mã đọc, không đang đăng. { ok } | { why: câu }.
 function gsStdCheck(x, r) {
-  if (x.moved) return { why: SPEC_STD_WHY.writing };
+  if (x.moved || gsHeadMoved(x)) return { why: SPEC_STD_WHY.writing };
   const s = state.supplier?.[r.sid];
   const c = window.GenbidSpecStd.stampCheck(x.meta, { suppliers: s ? [{ id: s.id, u: docStamp.get(s) }] : [], readers: x.readers });
   return c.ok ? { ok: true } : { why: c.reason === "suppliers" ? "Nhà cung cấp này vừa sửa trên web, bản chuẩn chưa tính tới." : SPEC_STD_WHY[c.reason] || c.reason };
@@ -4745,7 +4924,8 @@ function gsStdCheck(x, r) {
 const GS_TAIL = "Thông số chuẩn của model chưa hiện được; bảng trên là số đọc từ bảng của nhà cung cấp. Tải lại trang để kiểm lại.";
 function gsStdNoteHtml(x) {
   const t = Math.round((Number(window.GENBID_SPECSTD_TIMEOUT_MS) || 30000) / 1000);
-  if (x.st === "loading") return h`<div class="loading small">${raw(progress("Đang tải thông số chuẩn của model..."))}</div>`;
+  // quiet: đang đọc kho trên máy (vài chục ms), không vẽ vòng chờ.
+  if (x.st === "loading") return x.quiet ? "" : h`<div class="loading small">${raw(progress("Đang tải thông số chuẩn của model..."))}</div>`;
   if (x.st === "off") return h`<div class="note">Bản chuẩn đang tắt trên máy này. ${GS_TAIL}</div>`;
   if (x.st === "none") return h`<div class="note">Bản chuẩn chưa có model này (danh sách dựng từ dữ liệu nhà cung cấp mới hơn lần đăng bản chuẩn). ${GS_TAIL}</div>`;
   if (x.st === "error") return x.why === "timeout" ? h`<div class="note">Tải bản chuẩn quá ${t} giây chưa xong. ${GS_TAIL}</div>`
@@ -4788,47 +4968,104 @@ function gsPartStdOf(part, key, openId) {
   if (!window.genbidSpecStdPart || !specStdOn()) return { st: "off" };
   const id = `${part}:${key}`, m = gsPartStd.get(id);
   if (m && !(m instanceof Promise)) return m;
-  if (m) return { st: "loading" };
-  gsPartStd.set(id, (async () => {
-    try { const doc = await window.genbidSpecStdPart(part, key); gsPartStd.set(id, { st: doc ? "ok" : "none", doc }); }
-    catch (e) { gsPartStd.set(id, { st: "error", why: e && e.timeout ? "timeout" : "load", status: Number.isInteger(e?.status) ? e.status : null }); }
-    if ($("#catBody") && catView.kind === "genset" && catView.open === openId) { const sc = $("#catBody .mscroll"), top = sc ? sc.scrollTop : 0; renderCatalog(); const sc2 = $("#catBody .mscroll"); if (sc2) sc2.scrollTop = top; }
-  })());
-  return { st: "loading" };
+  if (m) return { st: "loading", quiet: m.quiet };
+  const hit = gsCached(id);
+  const run = (async () => {
+    // Kho trên máy đủ cho dấu đang dùng: doc của kho (không có = bản chuẩn không có doc này), 0 yêu cầu mạng.
+    const x = hit ? await hit : undefined;
+    if (x !== undefined) gsPartStd.set(id, { st: x?.doc ? "ok" : "none", doc: x?.doc || null });
+    else {
+      try { const doc = await window.genbidSpecStdPart(part, key); gsPartStd.set(id, { st: doc ? "ok" : "none", doc }); }
+      catch (e) { gsPartStd.set(id, { st: "error", why: e && e.timeout ? "timeout" : "load", status: Number.isInteger(e?.status) ? e.status : null }); }
+    }
+    gsRedraw(openId);
+  })();
+  run.quiet = !!hit;
+  gsPartStd.set(id, run);
+  return { st: "loading", quiet: !!hit };
 }
 function gsPartCheck(x, doc) {
-  if (x.moved) return { why: SPEC_STD_WHY.writing };
+  if (x.moved || gsHeadMoved(x)) return { why: SPEC_STD_WHY.writing };
   const sups = (doc.suppliers || []).map((id) => state.supplier?.[id]).filter(Boolean).map((s) => ({ id: s.id, u: docStamp.get(s) }));
   const c = window.GenbidSpecStd.stampCheck(x.meta, { suppliers: sups, readers: x.readers });
   return c.ok ? { ok: true } : { why: c.reason === "suppliers" ? "Có nhà cung cấp của model này vừa sửa trên web, bản chuẩn chưa tính tới." : SPEC_STD_WHY[c.reason] || c.reason };
 }
-// Các bộ phận của cấu hình: động cơ / đầu phát của dòng (khoá danh mục), BĐK ghi ở doc tổ máy (khoá danh mục nếu có).
-function gsPartsOf(r, std) {
+// Các bộ phận của cấu hình: động cơ / đầu phát của dòng (khoá danh mục). Bộ điều khiển riêng ở gsCtlHtml.
+function gsPartsOf(r) {
   const out = [];
   for (const m of r.engines) if (!out.some((p) => p.part === "engine" && p.key === m.key)) out.push({ part: "engine", key: m.key, model: m.model, make: m.make });
   for (const m of r.alternators) if (!out.some((p) => p.part === "alternator" && p.key === m.key)) out.push({ part: "alternator", key: m.key, model: m.model, make: m.make });
-  for (const it of std?.fields?.controller_model || []) {
-    const key = gsPartKey("controller", it.value);
-    if (key && !out.some((p) => p.part === "controller" && p.key === key)) out.push({ part: "controller", key, model: String(it.value), make: gsMakeOf("controller", key) });
-  }
   return out;
+}
+// Bộ điều khiển của tổ máy (to-may-bdk, điều phối 13/12/2026): ô "controller" của dòng nguồn (r.controllers) → model theo
+// controllersIn (GenbidToMay ctlOf, CÙNG bộ nhận của cột / ô lọc; trước đây so khoá cả chữ ô nên "Deep Sea DSE6120" không ra doc).
+// Doc theo GenbidSpecStd.ctlDocsOf (đúng khoá có số → khoá đó; không thì các đời GENERATION có số, cùng luật tên BĐK của Gợi ý):
+// đời NCC không ghi thì tiêu đề nói rõ datasheet của đời nào + "cần hỏi lại"; nhiều đời thì liệt kê, không tự chọn. Bố cục số =
+// catStdCtlHtml (chi tiết bộ điều khiển). Không nhận ra / không có tờ: ghi chữ nguồn + "chưa có datasheet trong hệ thống".
+let gsCtlKeyMemo = { cat: null, keys: [] };
+const gsCtlKeys = () => { const cat = catalog(); if (gsCtlKeyMemo.cat !== cat) gsCtlKeyMemo = { cat, keys: (cat.controllers || []).map((e) => e.key) }; return gsCtlKeyMemo.keys; };
+const gsFieldCount = (doc) => Object.values(doc?.fields || {}).filter((l) => Array.isArray(l) && l.length).length;
+function gsCtlModelHtml(r, x, c, m) {
+  const S = window.GenbidSpecStd, TM = window.GenbidToMay, cands = TM.ctlCands(m, gsCtlKeys());
+  const name = `${m.brand} ${m.model}${m.suffix ? ` ${m.suffix}` : ""}`;
+  // Đuôi nguồn ghi mà hệ thống không có doc của đúng model + đuôi: KHÔNG lấy số của đời / biến thể khác (soát #1631 lỗi 2).
+  const noSuffix = () => h`<div class="note">Nguồn ghi "${c.text}" (${m.brand} ${m.model}, đuôi "${m.suffix}"): chưa có datasheet trong hệ thống của đúng ${name}; không lấy số của đời / biến thể khác.</div>`;
+  if (!cands.length) return m.suffix ? noSuffix() : h`<div class="note">${name} (nguồn ghi "${c.text}"): chưa có datasheet trong hệ thống.</div>`;
+  const ys = new Map(cands.map((k) => [k, gsPartStdOf("controller", k, r.id)]));
+  if ([...ys.values()].some((y) => y.st === "loading")) return [...ys.values()].every((y) => y.st !== "loading" || y.quiet) ? "" : h`<div class="loading small">${raw(progress(`Đang tải thông số chuẩn của ${name}...`))}</div>`;
+  if ([...ys.values()].some((y) => y.st === "off")) return h`<div class="note">Bản chuẩn đang tắt trên máy này.</div>`;
+  const err = [...ys.values()].find((y) => y.st === "error");
+  if (err) return h`<div class="note">${err.why === "timeout" ? `Tải bản chuẩn quá ${Math.round((Number(window.GENBID_SPECSTD_TIMEOUT_MS) || 30000) / 1000)} giây chưa xong.` : `Không tải được bản chuẩn từ máy chủ${err.status ? ` (máy chủ trả ${err.status})` : ""}.`} Tải lại trang để thử lại.</div>`;
+  // Doc của NCC vừa sửa trên web / khác mã đọc / đang đăng: không hiện số (câu lý do), như động cơ / đầu phát.
+  for (const y of ys.values()) if (y.st === "ok") { const ck = gsPartCheck(x, y.doc); if (!ck.ok) return h`<div class="note">${ck.why} Thông số chuẩn của bộ điều khiển ${name} chưa hiện được; tải lại trang để kiểm lại.</div>`; }
+  const docOf = (k) => (ys.get(k)?.st === "ok" ? ys.get(k).doc : null);
+  const res = TM.ctlPick(m, gsCtlKeys(), (k) => !!(docOf(k) && S.groupOf("ctl", docOf(k).fields)));
+  const link = (k, t) => h`<a href="#" data-catopen="controller" data-catkey="${k}">${t}</a>`;
+  const body = (k) => { const d = docOf(k); return h`<div class="small muted tmcount">${gsFieldCount(d)} trường có giá trị.</div>${raw(catStdCtlHtml({ std: S.groupOf("ctl", d.fields) }))}`; };
+  const nm = (k) => String(docOf(k)?.model || k);
+  // Chữ nguồn không có tiền tố model ("Smartgen 6120" → HGM6120; soát #1631 lỗi 4): nói hệ thống đọc ra model nào.
+  const read = !window.GenbidCatalog.keyOf(c.text).includes(m.base || m.key) ? h` · nguồn ghi "${c.text}", hệ thống đọc là ${m.brand} ${m.model}${m.suffix ? ` ${m.suffix}` : ""}` : "";
+  if (!res.keys.length) return m.suffix ? noSuffix() : h`<div class="note">${name} (nguồn ghi "${c.text}"): chưa có datasheet trong hệ thống.${raw(gsCtlKeys().includes(m.key) ? h` ${raw(link(m.key, "Xem trang bộ điều khiển"))}` : "")}</div>`;
+  const kind = res.kind || "đời";
+  const other = res.noData.length ? ` Hệ thống còn ${res.noData.map(nm).join(", ")} nhưng chưa có số.` : "";
+  if (res.keys.length === 1) {
+    const k = res.keys[0];
+    return h`<div class="small"><b>Datasheet của ${m.brand} ${nm(k)}</b>${raw(read)} · ${raw(link(k, "Xem trang bộ điều khiển"))}</div>${raw(res.gen ? h`<div class="note">Nhà cung cấp ghi "${c.text}", không ghi ${kind}: số dưới đây là của ${kind} ${nm(k)} (${kind} có datasheet hãng trong hệ thống), cần hỏi lại NCC ${kind} bộ điều khiển.${other}</div>` : "")}${raw(body(k))}`;
+  }
+  return h`<div class="note">Nhà cung cấp ghi "${c.text}", không ghi ${kind}; hệ thống có datasheet của ${res.keys.length} ${kind} (${res.keys.map(nm).join(", ")}): cần hỏi lại NCC ${kind} nào. Bấm một ${kind} để xem số của ${kind} đó.${other}</div>`
+    + res.keys.map((k) => h`<details class="ctlfold"><summary><span class="chev" aria-hidden="true">▸</span>Datasheet của ${m.brand} ${nm(k)}</summary><div class="ctlfoldb"><div class="small">${raw(link(k, "Xem trang bộ điều khiển"))}</div>${raw(body(k))}</div></details>`).join("");
+}
+function gsCtlHtml(r, x) {
+  const head = h`<h4 class="tmparthead">Thông số bộ điều khiển</h4>`;
+  if (!r.controllers.length) return head + h`<div class="note">Nhà cung cấp không ghi bộ điều khiển cho tổ máy này.</div>`;
+  return head + r.controllers.map((c) => {
+    const ms = c.models || [];
+    if (!ms.length) return h`<div class="note">Nguồn ghi "${c.text}"${c.brands?.length ? ` (hãng ${c.brands.join(", ")}, không ghi model)` : ": chưa nhận ra model bộ điều khiển"}; chưa có datasheet trong hệ thống.</div>`;
+    // Ô ghi nhiều bộ ("HGM6110/DSE7320", "DSE7320 / SmartGen": hãng không model cũng là một bộ).
+    // Phần ô không nhận ra ("EMCP4.4") cũng là một bộ (soát #1631 lỗi 1): tên trong "một trong hai" + dòng "chưa có datasheet".
+    const names = [...ms.map((m) => `${m.brand} ${m.model}${m.suffix ? ` ${m.suffix}` : ""}`), ...(c.brands || []).map((b) => `${b} (không ghi model)`), ...(c.unknown || []).map((u) => `"${u}" (chưa nhận ra model)`)];
+    const two = names.length > 1 ? h`<div class="note">Ô nguồn ghi "${c.text}": ${names.length === 2 ? "một trong hai" : `một trong ${names.length}`} bộ điều khiển, theo nguồn (${names.join(" hoặc ")}).</div>` : "";
+    return two + ms.map((m) => h`<div class="tmctl">${raw(names.length > 1 ? h`<div class="ctlsub">${m.brand} ${m.model}${m.suffix ? ` ${m.suffix}` : ""}</div>` : "")}${raw(gsCtlModelHtml(r, x, c, m))}</div>`).join("")
+      + (c.unknown || []).map((u) => h`<div class="tmctl tmctlunk"><div class="ctlsub">${u}</div><div class="note">${u}: chưa có datasheet trong hệ thống (chưa nhận ra model bộ điều khiển).</div></div>`).join("");
+  }).join("");
 }
 function gsPartsHtml(r, x) {
   if (!(x.st === "ok" || x.st === "none")) return "";
-  const TM = window.GenbidToMay, parts = gsPartsOf(r, x.doc);
+  const TM = window.GenbidToMay, parts = gsPartsOf(r);
   const noEng = r.noEngine ? h`<h4>Thông số động cơ</h4><div class="note">Các dòng bảng của cấu hình này không có mã động cơ đọc được: không có thông số động cơ để hiện.</div>` : "";
   return noEng + parts.map((p) => {
     const y = gsPartStdOf(p.part, p.key, r.id);
     const head = h`<h4 class="tmparthead">${TM.partTitle(p.part, p.model, p.make)}</h4><div class="muted small">${TM.PART_NOTE(p.part)} <a href="#" data-catopen="${p.part}" data-catkey="${p.key}">Xem trang ${TM.PART_VI[p.part]}</a></div>`;
-    if (y.st === "loading") return head + h`<div class="loading small">${raw(progress("Đang tải thông số chuẩn..."))}</div>`;
+    if (y.st === "loading") return head + (y.quiet ? "" : h`<div class="loading small">${raw(progress("Đang tải thông số chuẩn..."))}</div>`);
     if (y.st === "off") return head + h`<div class="note">Bản chuẩn đang tắt trên máy này.</div>`;
     if (y.st === "none") return head + h`<div class="note">Bản chuẩn chưa có model ${TM.PART_VI[p.part]} này.</div>`;
     if (y.st === "error") return head + h`<div class="note">${y.why === "timeout" ? `Tải bản chuẩn quá ${Math.round((Number(window.GENBID_SPECSTD_TIMEOUT_MS) || 30000) / 1000)} giây chưa xong.` : `Không tải được bản chuẩn từ máy chủ${y.status ? ` (máy chủ trả ${y.status})` : ""}.`} Tải lại trang để thử lại.</div>`;
     const c = gsPartCheck(x, y.doc);
     return head + (c.ok ? TM.partHtml(p.part, y.doc, { country: (k) => SUP_COUNTRY[k] || k }) : h`<div class="note">${c.why} Thông số chuẩn của ${TM.PART_VI[p.part]} chưa hiện được; tải lại trang để kiểm lại.</div>`);
-  }).join("");
+  }).join("") + gsCtlHtml(r, x);
 }
 function gsDetailHtml(r) {
+  gsWarmRow(r); // doc tổ máy + bộ phận cùng lúc
   const TM = window.GenbidToMay, x = gsStdOf(r);
   const c = x.st === "ok" ? gsStdCheck(x, r) : null;
   // Model nhiều động cơ: tiêu đề ghi động cơ của cấu hình đang mở + link sang các cấu hình còn lại của cùng model (data-gscfg).
@@ -4884,6 +5121,11 @@ function renderGensets(body) {
     <div class="muted small" style="margin-top:10px">Danh sách tổ máy của mọi nhà cung cấp, rút từ bảng thông số của họ. Bấm một model để xem đủ thông số chuẩn (mỗi giá trị kèm nguồn). Công suất ghi theo mức nguồn ghi (liên tục / dự phòng / không ghi loại), không quy đổi kW ↔ kVA; lọc "Công suất" lấy tổ máy có mức từ số cần đến cao hơn 35%, cùng đơn vị.</div></div>`;
   renderGsList();
   gsWarm();
+  gsSync(); // bản chuẩn về máy, nền (không chặn danh sách)
+  // Tải trước khi rê chuột / chạm vào một dòng (to-may-hien-ngay): bấm vào là có sẵn.
+  const warm = (e) => { const tr = e.target.closest?.("tr[data-catitem]"); if (tr && catView.kind === "genset" && !catView.open) gsWarmRow(gsMemo.byId.get(tr.dataset.catitem)); };
+  $("#catList").addEventListener("pointerover", warm);
+  $("#catList").addEventListener("touchstart", warm, { passive: true });
   bindFilt("catFilt");
   // Ô gõ (tìm, công suất): bộ lọc đổi ngay, danh sách vẽ lại sau GS_TYPE_WAIT không gõ thêm (gsListSoon); ô chọn vẽ ngay.
   // Viền ô đang lọc và nút "Xoá lọc" theo ngay chữ đang gõ (soát #1545 T2); số "N model" theo danh sách, đổi khi danh sách vẽ lại.
@@ -5026,7 +5268,7 @@ const cfgComposedRun = (r) => (r?.notes || []).some((n) => CFG_WHOLE_NOTE.test(n
 // suppliers/cfg-kind-web.test.mjs so hai bản). Thứ tự như `wholeNotes`: ghép (code ghép / bộ phận tài liệu hãng) → internet (S6) → thiếu.
 const CFG_PARTS3 = ["engine", "alternator", "controller"];
 function cfgKind(c) {
-  if (c.composed || CFG_PARTS3.some((p) => c[p]?.fromMaker || c[p]?.src?.kind === "maker" || c[p]?.altFill)) return "composed";
+  if (c.composed || CFG_PARTS3.some((p) => c[p]?.fromMaker || c[p]?.src?.kind === "maker" || c[p]?.altFill || c[p]?.used)) return "composed";
   if (["engine", "alternator", "genset", "controller"].some((p) => c[p]?.src?.kind === "internet")) return "internet";
   return CFG_PARTS3.every((p) => !!c[p]?.model) ? "whole" : "lack";
 }
@@ -5057,10 +5299,19 @@ function cfgAltFillHtml(f) {
   const sheet = sh.kva != null ? `${f.kind === "maker" ? "" : `; tờ hãng ${nm(sh.supplierId)} [${sh.n}]: `}${cfgKva(sh.kva)} kVA${sh.label ? ` ở cột ${sh.label}` : ""}${sh.derated != null ? `, ${cfgKva(sh.derated)} kVA sau suy giảm${sh.derate != null ? ` (hệ số ${sh.derate})` : ""}` : ""}` : "";
   return h`<span class="chip warn cfgaltfill" title="${ALT_FILL_LABEL}">${ALT_FILL_LABEL}</span><span class="small muted cfgaltsrc"> ${src}${sheet}</span>`;
 }
+// Dòng phụ dưới tên bộ điều khiển (ten-bdk-dung-may, Khoa 13/12/2026): tên chính là model có datasheet chứng minh (config-bot
+// ctlNameApply), chữ NCC ghi ở `asked` ("NCC X ghi DSE7320, cần hỏi đời"); bộ NCC chỉ ghi trong câu không cho máy này (`used` /
+// `usedBy`: "NCC X có dùng …, chưa rõ cho máy này, cần hỏi"); `docNote`: nhiều đời / chưa có tài liệu. Kết quả cũ không có các
+// trường này: không vẽ gì thêm.
+function cfgCtlSubHtml(p) {
+  const notes = [p.asked?.note, p.used?.label, p.usedBy?.label, p.docNote].filter(Boolean);
+  return notes.length ? h`<div class="muted small cfgctlsub" style="overflow-wrap:anywhere">${notes.join(" · ")}</div>` : "";
+}
 // Nhãn bộ phận (PR 3 / 3b, chỉ có ở lượt cờ bật): BĐK do NCC khác của lượt chào (`askBy`), đầu phát NCC chào mà tờ hãng chứng minh dưới
 // mức kVA (`sheetBelow`, check rule "dau-phat-to-hang").
 function cfgPartFlagsHtml(p, kind) {
   if (kind === "controller" && p.askBy?.supplierId) return h`<span class="chip warn cfgask" title="Bộ này do NCC khác của lượt chào (NCC đó không có dòng động cơ của cấu hình); NCC của cấu hình chưa chào: cần hỏi NCC cấp và lắp được không">NCC ${supName(state.supplier?.[p.askBy.supplierId]) || p.askBy.supplierId} chào, cần hỏi</span>`;
+  if (kind === "controller" && p.used?.by) return h`<span class="chip warn cfgused" title="${p.used.label || ""}">NCC có dùng, chưa rõ cho máy này</span>`;
   if (kind === "alternator" && p.altFill) return cfgAltFillHtml(p.altFill);
   if (kind === "alternator" && p.sheetBelow && !p.fromMaker) return h`<span class="chip bad cfgsheet" title="${p.sheetBelow.why || ""}">Không đạt theo tờ hãng</span>`;
   return "";
@@ -5083,7 +5334,7 @@ function cfgCtlMoreHtml(p) {
   const mods = (p.modules || []).map((m) => h`<div class="small cfgblk cfgmod"><b>Mô-đun:</b> ${raw(supLink((Array.isArray(m.compat) ? m.compat[0] : m.compat)?.supplierId, m.model))}${raw(m.make ? h` <span class="muted">(${m.make})</span>` : "")}${raw(m.order ? h` · mã đặt hàng <b>${m.order}</b>` : "")} ${raw(cfgOfferHtml(m.offeredBy, m.label))}${raw(m.offeredBy ? "" : cfgMakerLinkHtml(Array.isArray(m.compat) ? m.compat[0] : m.compat))}
     <div class="muted small">${m.label || ""}${m.why?.length ? `${m.label ? "; " : ""}cho: ${m.why.join(", ")}` : ""}${m.why?.includes("Ethernet") ? `. Ethernet nằm trên mô-đun ${m.model}, không phải trên bộ điều khiển.` : ""}</div></div>`).join("");
   const alts = p.alternatives || [];
-  const alt = alts.length ? h`<div class="small cfgblk cfgalt"><b>Phương án khác đạt tương đương:</b><ul class="suplist">${raw(alts.map((a) => h`<li class="small"><b>${[a.model, ...(a.modules || []).map((m) => `${m.model}${m.order ? ` (${m.order})` : ""}`)].join(" + ")}</b>${raw(a.make ? h` <span class="muted">(${a.make})</span>` : "")} ${raw(a.kind ? h`<span class="chip mut">${CTL_KIND_VI[a.kind] || a.kind}</span>` : "")} · truyền thông đạt ${a.met}/${a.total}${a.unclear?.length ? `, chưa rõ: ${a.unclear.join(", ")}` : ""} · ${raw(cfgOfferHtml(a.notOffered ? null : a.offeredBy, a.label))}</li>`).join(""))}</ul></div>`
+  const alt = alts.length ? h`<div class="small cfgblk cfgalt"><b>Phương án khác đạt tương đương:</b><ul class="suplist">${raw(alts.map((a) => h`<li class="small"><b>${[a.model, ...(a.modules || []).map((m) => `${m.model}${m.order ? ` (${m.order})` : ""}`)].join(" + ")}</b>${raw(a.make ? h` <span class="muted">(${a.make})</span>` : "")} ${raw(a.kind ? h`<span class="chip mut">${CTL_KIND_VI[a.kind] || a.kind}</span>` : "")} · truyền thông đạt ${a.met}/${a.total}${a.unclear?.length ? `, chưa rõ: ${a.unclear.join(", ")}` : ""} · ${raw(a.usedBy ? h`<span class="chip warn" title="${a.label || ""}">NCC ${raw(supLink(a.usedBy, supName(state.supplier?.[a.usedBy])))} có dùng, chưa rõ cho máy này</span>` : cfgOfferHtml(a.notOffered ? null : a.offeredBy, a.label))}</li>`).join(""))}</ul></div>`
     : p.altLine ? h`<div class="small cfgblk cfgalt">${p.altLine}</div>` : "";
   // PR 4: `lowCtl` (PR 3, cờ GENBID_COMPOSED) = "BĐK thấp hơn đủ" ghi chú trên thẻ, có nhãn riêng; offerNote không có lowCtl hiện như cũ.
   const low = p.lowCtl?.model ? h`<span class="chip cfm cfglow" title="Bộ điều khiển thấp hơn đủ mọi chức năng truyền thông HSMT nêu; ghi chú, không phải cấu hình">BĐK thấp hơn đủ: ${p.lowCtl.model}</span> ${raw(p.lowCtl.by?.length ? h`<span class="muted">NCC ${raw(p.lowCtl.by.map((id) => supLink(id, supName(state.supplier?.[id]) || id)).join(", "))} chào</span>` : '<span class="chip mut">NCC chưa chào</span>')} ` : "";
@@ -5187,7 +5438,7 @@ function cfgSuppliersHtml(c) {
   const shown = cfgSups(c), hid = c.suppliers.length - shown.length;
   return h`<div class="small" style="margin-top:6px"><b>Nhà cung cấp đề xuất:</b></div>${raw(supExclNote(hid))}<ol class="suplist">${raw(shown.map((x) => {
     const s = state.supplier?.[x.supplierId], conf = SUP_CONF[s?.confidence] || ["", "mut"], vn = s?.vietnam?.distributors || [];
-    return h`<li class="small"><b>${raw(supLink(x.supplierId, supName(s)))}</b> <span class="muted">${SUP_ROLE[s?.role] || ""}</span> ${raw(conf[0] ? h`<span class="chip ${conf[1]}">${conf[0]}</span>` : "")}${raw(x.fromFind ? '<span class="chip mut">mới từ Tìm NCC</span>' : "")}${raw(x.unverified ? '<span class="chip warn" title="Code không tìm thấy dòng bảng này trong dữ liệu của nhà cung cấp">⚠ chưa khớp nguồn</span>' : "")}${raw(!x.unverified && !x.hasAlternator && c.alternator?.model ? h`<span class="chip mut">dòng bảng không ghi đầu phát ${c.alternator.model}</span>` : "")}${raw(c.controller?.model ? (x.hasController ? h`<span class="chip ok">có bộ điều khiển ${c.controller.model}</span>` : h`<span class="chip mut">trang không ghi bộ điều khiển ${c.controller.model}</span>`) : "")}
+    return h`<li class="small"><b>${raw(supLink(x.supplierId, supName(s)))}</b> <span class="muted">${SUP_ROLE[s?.role] || ""}</span> ${raw(conf[0] ? h`<span class="chip ${conf[1]}">${conf[0]}</span>` : "")}${raw(x.fromFind ? '<span class="chip mut">mới từ Tìm NCC</span>' : "")}${raw(x.unverified ? '<span class="chip warn" title="Code không tìm thấy dòng bảng này trong dữ liệu của nhà cung cấp">⚠ chưa khớp nguồn</span>' : "")}${raw(!x.unverified && !x.hasAlternator && c.alternator?.model ? h`<span class="chip mut">dòng bảng không ghi đầu phát ${c.alternator.model}</span>` : "")}${raw(c.controller?.model ? (x.hasController ? h`<span class="chip ok">có bộ điều khiển ${c.controller.model}${x.ctlAs ? ` (NCC ghi ${x.ctlAs})` : ""}</span>` : x.ctlUse ? h`<span class="chip warn" title="Hồ sơ NCC ghi bộ này trong câu ${x.ctlUse === "other" ? "về máy khác" : "chung"}, không trên dòng / trang của máy này (Khoa 13/12/2026)">có dùng ${x.ctlAs || c.controller.model}, chưa rõ cho máy này</span>` : h`<span class="chip mut">trang không ghi bộ điều khiển ${c.controller.model}</span>`) : "")}
       <button class="btn sm" data-supopen="${x.supplierId}">Hồ sơ</button>${raw(s?.website ? h` <a href="${safeUrl(s.website)}" target="_blank" rel="noopener">website</a>` : "")}
       ${raw(vn.length ? h`<div class="muted small">Đại lý tại Việt Nam: ${vn.map((d) => d.name).join("; ")}</div>` : "")}${raw(x.why ? h`<div class="muted small">${x.why}</div>` : "")}${raw(SHOW_SRC && x.line ? h`<div class="muted small" style="overflow-wrap:anywhere"><code>${x.line}</code></div>` : "")}</li>`;
   }).join(""))}</ol>`;
@@ -5249,9 +5500,13 @@ const cfgNamedChip = (c) => (c.named === "model" ? `<span class="chip ok" title=
 const CFG_POWER_ITEM = /c[ôo]ng su[ấa]t|power/i, CFG_POWER_NOT = /qu[áa] t[ảa]i|overload|h[ệe] s[ốo]|[đd][ộo]ng c[ơơ]|[đd][ầa]u ph[áa]t|engine|alternator/i;
 const cfgPowerUnclear = (c) => (c.checks || []).some((x) => x.part !== "engine" && x.part !== "alternator" && CFG_POWER_ITEM.test(x.item || "") && !CFG_POWER_NOT.test(x.item || "") && cfgGridSt(x) === "unclear");
 const cfgPowerChip = (c) => (cfgPowerUnclear(c) ? '<span class="chip warn cfgpowwarn" title="Nguồn chỉ ghi một con số công suất, chưa rõ là Prime (liên tục) hay Standby (dự phòng)">Công suất chưa rõ</span>' : "");
+// Cấu hình bot đã bỏ vì không đạt yêu cầu bắt buộc (bo-khong-dat, Khoa 13/12/2026; `dropNotMet` của suppliers/config-bot.mjs ghi
+// `r.dropped` + ghi chú "Đã bỏ N cấu hình không đạt …"): một dòng gập được, cả khi còn 0 cấu hình; ghi chú đó không in lại ở "Lưu ý".
+const CFG_DROP_NOTE = /^Đã bỏ \d+ cấu hình không đạt/;
+const cfgDroppedHtml = (r) => (r.dropped?.length ? h`<details class="note warn small cfgdropped" style="margin:6px 0"><summary><b>Đã bỏ ${r.dropped.length} cấu hình không đạt yêu cầu bắt buộc</b></summary><ul class="suplist">${raw(r.dropped.map((d) => h`<li class="small"><b>${d.name}</b>: ${(d.fails || []).map((f) => `${f.item}: chào ${f.offered || "không ghi"} ↔ HSMT ${f.hsmt || "không ghi"}`).join("; ")}</li>`).join(""))}</ul></details>` : "");
 function cfgResultHtml(r, { key = "", size = "", busy = "" } = {}) {
   if (!r.configs?.length) return cfgNamedHtml(r) + h`<div class="note warn"><b>Không tìm thấy cấu hình phù hợp.</b> ${r.message || "Không có động cơ và đầu phát nào trong hệ thống hay trên internet đáp ứng đủ yêu cầu của HSMT."}</div>`
-    + cfgReqHtml(r) + cfgAddedHtml(r) + cfgNotesHtml(r);
+    + cfgDroppedHtml(r) + cfgReqHtml(r) + cfgAddedHtml(r) + cfgNotesHtml(r);
   // Khoa 13/12/2026: không in tóm tắt (r.summary) và hai ghi chú "Danh sách …" / "Không có model NCC nào đạt …" (dữ liệu vẫn giữ;
   // cfgNotesList cũng bỏ hai ghi chú đó). `run` chỉ còn để vẽ chip loại.
   const run = cfgComposedRun(r);
@@ -5262,7 +5517,7 @@ function cfgResultHtml(r, { key = "", size = "", busy = "" } = {}) {
     // An engine and alternator read from the genset's own row show that row once, under the genset.
     const sameRow = (p) => c.genset?.src?.line && p.src?.line === c.genset.src.line;
     // Tên model mở bảng thông số (Khoa, 2026-11-10: thay các nút Xem động cơ / đầu phát / bộ điều khiển).
-    const part = (label, p, kind, link) => (p ? h`<div class="cfgblk"><b>${label}:</b> ${raw(kind === "controller" ? cfgCtlHtml(p.model) : link ? h`<a href="#" data-catopen="${kind}" data-catkey="${window.GenbidCatalog?.keyOf(p.model) || ""}" data-catname="${p.src?.kind === "maker" ? p.model : ""}" title="Xem thông số">${p.model}</a>` : h`${p.model}`)}${raw(p.make ? h` <span class="muted">(${p.make})</span>` : "")} <span class="chip mut">${CFG_SRC[p.src?.kind] || ""}</span>${raw(p.fromMaker ? h`<span class="chip mut" title="${p.label || `${label} chọn theo tài liệu hãng, NCC chưa chào`}">${p.offeredMain ? "NCC có chào, cần hỏi" : "NCC chưa chào"}</span>` : "")}${raw(p.fromMaker ? cfgMakerLinkHtml(p.src) : "")}${raw(p.unverified ? '<span class="chip warn">⚠ chưa khớp nguồn</span>' : "")}${raw(cfgPartFlagsHtml(p, kind))}${raw(sameRow(p) ? "" : cfgSrcHtml(p.src))}</div>${raw(kind === "controller" ? cfgCtlMoreHtml(p) : "")}` : "");
+    const part = (label, p, kind, link) => (p ? h`<div class="cfgblk"><b>${label}:</b> ${raw(kind === "controller" ? cfgCtlHtml(p.model) : link ? h`<a href="#" data-catopen="${kind}" data-catkey="${window.GenbidCatalog?.keyOf(p.model) || ""}" data-catname="${p.src?.kind === "maker" ? p.model : ""}" title="Xem thông số">${p.model}</a>` : h`${p.model}`)}${raw(p.make ? h` <span class="muted">(${p.make})</span>` : "")} <span class="chip mut">${CFG_SRC[p.src?.kind] || ""}</span>${raw(p.fromMaker ? h`<span class="chip mut" title="${p.label || `${label} chọn theo tài liệu hãng, NCC chưa chào`}">${p.offeredMain ? "NCC có chào, cần hỏi" : p.usedBy ? "NCC có dùng, chưa rõ cho máy này" : "NCC chưa chào"}</span>` : "")}${raw(p.fromMaker ? cfgMakerLinkHtml(p.src) : "")}${raw(p.unverified ? '<span class="chip warn">⚠ chưa khớp nguồn</span>' : "")}${raw(cfgPartFlagsHtml(p, kind))}${raw(sameRow(p) ? "" : cfgSrcHtml(p.src))}${raw(kind === "controller" ? cfgCtlSubHtml(p) : "")}</div>${raw(kind === "controller" ? cfgCtlMoreHtml(p) : "")}` : "");
     // Mỗi cấu hình thu gọn / mở rộng được (Khoa, 2026-11-10): #1 mở sẵn, các cấu hình sau thu gọn, tiêu đề vẫn đọc được
     // hạng, kết quả, động cơ + đầu phát + bộ điều khiển và nhà cung cấp đầu (+ số còn lại).
     const rk = c.rank || i + 1, cid = `cfgcard|${key}|${size}|${rk}`, first = i === 0;
@@ -5282,7 +5537,7 @@ function cfgResultHtml(r, { key = "", size = "", busy = "" } = {}) {
       ${raw(key && !cfgSups(c).length && c.engine?.model ? h`<div class="row" style="margin-top:6px"><span class="small muted">Chưa có nhà cung cấp nào trong hệ thống cho cấu hình này.</span><span class="spacer"></span><button class="btn green sm" data-cfgfind="${key}" data-size="${size}" data-rank="${c.rank || i + 1}" ${busy ? "disabled" : ""} title="Tìm trên internet nhà cung cấp chào tổ máy dùng đúng động cơ${c.alternator?.model ? ", đầu phát" : ""}${c.controller?.model ? ", bộ điều khiển" : ""} của cấu hình này">Tìm nhà cung cấp</button></div>` : "")}
       ${raw(c.gaps?.length && !c.rfq?.length ? h`<div class="small"><b>Cần làm rõ với nhà cung cấp:</b></div><ul class="suplist">${raw(c.gaps.map((g) => h`<li class="small">${g}</li>`).join(""))}</ul>` : "")}
       ${raw(cfgComboHtml(c))}${raw(cfgRfqHtml(c, key, size, rk))}</details>`;
-  }).join("") + "</div>" + cfgAddedHtml(r) + cfgNotesHtml(r);
+  }).join("") + "</div>" + cfgDroppedHtml(r) + cfgAddedHtml(r) + cfgNotesHtml(r);
 }
 // Chỉ tiêu từng làm công ty bị loại (config-bot.mjs lossWarnOf, Khoa 2026-11-12, cfg-bcdg): chỉ đọc c.lossWarn đã lưu
 // (kết quả cũ không có trường thì không hiện), không tự tính lại; không câu trích nên không cần SHOW_SRC.
@@ -5369,7 +5624,7 @@ const cfgAddedHtml = (r) => (r.catalogAdded?.length ? h`<div class="note"><b>B�
   ? h`<li class="small">${a.supplierId || ""}: chưa bổ sung — ${a.error}</li>`
   : h`<li class="small"><b>${raw(supLink(a.supplierId, a.name))}</b> (${a.isNew ? "nhà cung cấp mới" : "thêm dữ liệu"}, ${a.tables} bảng thông số) <button class="btn sm" data-supopen="${a.supplierId}">Hồ sơ</button>${raw(a.pr ? h` · <a href="${safeUrl(a.pr)}" target="_blank" rel="noopener">PR vào repo</a>` : "")}${raw(a.prError ? h`<div class="muted small">${a.prError}</div>` : "")}</li>`).join(""))}</ul></div>` : "");
 // PR 4: hai ghi chú danh sách của lượt cờ bật đã hiện ở đầu danh sách (cfgResultHtml); kết quả cũ không có chúng nên y như trước.
-const cfgNotesList = (r) => (r.notes || []).filter((n) => !(r.configs?.length && cfgComposedRun(r) && (CFG_WHOLE_NOTE.test(n) || CFG_NO_WHOLE_NOTE.test(n))));
+const cfgNotesList = (r) => (r.notes || []).filter((n) => !(r.configs?.length && cfgComposedRun(r) && (CFG_WHOLE_NOTE.test(n) || CFG_NO_WHOLE_NOTE.test(n))) && !(r.dropped?.length && CFG_DROP_NOTE.test(n)));
 const cfgNotesHtml = (r) => (cfgNotesList(r).length ? h`<div class="note warn"><b>Lưu ý về độ tin cậy</b><ul class="suplist">${raw(cfgNotesList(r).map((n) => h`<li class="small">${n}</li>`).join(""))}</ul></div>` : "");
 
 // ---------- Đối chiếu TLKT (a supplier's technical proposal against the tender's technical requirements) ----------
