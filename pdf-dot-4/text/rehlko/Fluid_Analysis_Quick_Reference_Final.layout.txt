@@ -1,0 +1,64 @@
+Fluid Test Kits Quick Reference
+
+Basic SVC058                  Coolant Tests                           Test Method
+          •
+          •                 Elemental Analysis by ICP                   ASTM D6130
+          •                             Glycol %                     In-House Method
+          •                                                          Mod. ASTM D3321
+          •                          Freeze Point                    In-House Method
+          •                            Boil Point                    In-House Method
+          •                              Nitrites                    In-House Method
+          •                                                          In-House Method
+          •                          SCA Number                      Mod. ASTM D1287
+                                   Total Hardness                   Meter Measurement
+          •
+                                            pH                       In-House Method
+                               Specific Conductance
+                   Observations (color, odor, foam, fuel, oil,
+
+                                     precipitates)
+
+ Basic SVC056      Advanced SVC057             Oil Tests             Test Method
+Diesel Gaseous      Diesel Gaseous
+                                          Elemental Metals (24      Mod. ASTM D5185
+•       •          •       •                       by ICP)          In-House Method
+
+•       •          •       •                Water by Crackle            ASTM D7279
+                                                  Viscosity         In-House Method
+•       •          •       •                                        ASTM E2412, FTIR
+                                           (at 40°C or 100°C)       Mod. ASTM D664
+•                  •                          Fuel Dilution %       Mod. ASTM D4739
+•                                                  Soot %           ASTM E2412, FTIR
+                   •                           Acid Number
+                                               Base Number              ASTM D8184
+                           •
+                                           Oxidation/Nitration
+                   •                        Particle Quantifier
+
+                   •       •
+
+                   •       •
+
+Basic   Basic With Advanced 8 Point Fuel
+        Biodiesel          Sample             Diesel Tests           Test Method
+
+SVC059  SVC062     SVC064  SVC065         Karl Fischer Water PPM      ASTM D6304C
+     •       •                              Karl Fischer Water %      ASTM D6304C
+                        •       •           Bacteria/Fungi/Mold        Manufacturer
+     •       •          •                    % Biodiesel (FAME)         ASTM D7371
+             •                  •            Elemental Analysis
+                        •       •                 (24 by ICP)       Mod. ASTM D5185
+                        •       •           Water and Sediment
+                        •       •                                      ASTM D2709
+                        •                 Flash Point (closed cup)       ASTM D93
+                        •       •                Cetane Index           ASTM D976
+                        •       •                  Distillation          ASTM D86
+                        •       •                 API Gravity
+                        •                                              ASTM D4052
+                        •                     Thermal Stability        ASTM D6468
+                        •                     Viscosity at 40°C        ASTM D7279
+                        •                                              ASTM D4294
+                                                      Sulfur           ASTM D2500
+                                                  Cloud Point
+                                                   Pour Point            ASTM D97
+

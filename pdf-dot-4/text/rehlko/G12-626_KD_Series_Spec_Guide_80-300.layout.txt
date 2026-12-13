@@ -1,0 +1,140 @@
+KD Series™ Generators
+Specification Guide
+
+80-300 kW
+KD Series™ Generators                                                                                          Specification Guide
+
+Built for the most critical jobs on earth.                                                                     This information will help you identify the characteristics you need to write a better specification—ultimately
+                                                                                                               resulting in a better, more reliable product for your customer.
+
+KD Series™ Generators (80-300 kW) are ideal for mission-                                                       Rehlko KD Series Engine                                                                        BENEFITS
+critical applications such as construction sites, emergency
+backup for commercial facilities, agriculture, telecom                                                                                            FEATURES                   Efficient, Quiet Operation
+infrastructure, and remote operations where reliable,                                                            High-Pressure Common Rail (HPCR) fuel system                Maximizes fuel efficiency, reduces emissions, lowers
+on-demand power is essential.                                                                                                                                                noise, and provides seamless integration with
+                                                                                                                 Full-authority electronic controls                          advanced diagnostics
+Quick Specs                                                                                 KD80
+                                                                                                                 Advanced turbocharging technology                           Optimized, Integrated Performance
+                  KD SERIES GENERATORS                                                      KD200                Low-maintenance fuel filter assembly (with water            Optimize operation, improve cost control, provide
+                                                                                                                 separator & sensor)                                         valuable performance data, and ensure smooth
+kW Range (60 Hz)                   80-300 kW                                                KD300                24-valve cylinder head                                      integration with other components
+
+Engine Manufacturer                Rehlko                                    Tested and Certified                Compact 4.5L inline, 4-cylinder design (KD80/100/130)       Responsive and Reliable Power Delivery
+                                                                             • Provides advanced short-                                                                      Delivers faster transient response, improved power
+Displacement Range                 4.5, 6.7, 8.9 liters                                                          Tier 3 emissions compliance                                 delivery across load ranges, and ensures reliable
+Cylinder / Arrangement                                                           circuit capability; Meets                                                                   performance under varying conditions
+Bore Sizes                         In-line 4 cylinder turbo, In-line 6           NEMA MG 1, IEEE, and
+                                   cylinder turbo                                ANSI standards; Multiple                                                                    Long-Life Serviceability
+                                                                                 alternator options available                                                                Simplifies service with 500-hour filter life, top-load
+                                   107 mm, 107 mm, 114 mm                    • Rehlko enclosures are                                                                         replacement, and built-in protection against fuel
+                                                                                 built and manufactured at                                                                   contamination
+EPA Rating                         Tier 3                                        the same factory as the
+                                                                                 generator system—factory-                                                                   Enhanced Airflow and Power
+  Exclusive Features                       Best-in-Class Performance             certified UL2200, IBC                                                                       Four valves per cylinder improve airflow, enhance
+                                                                                 seismic-certified, and                                                                      combustion efficiency, and deliver stronger power and
+   Innovative Design                       • Superior fuel efficiency,           OSHPD-certified                                                                             responsiveness at every rpm
+   • High-ambient standard                     power density, fuel lift,     • EPA Tier 3 certified, as well
+                                               exhaust flow, and many other      as CSA, NFPA, IBC, ISO                                                                      High-Output, Space Efficient
+       cooling systems (50°C)                  performance standards             8528-5 factory-certified                                                                    Provides a high power-to-weight ratio, enabling strong
+   • KD Series generators                                                                                                                                                    standby ratings up to 207 hp while maintaining versatility
+                                           • Ideal for mission-critical                                                                                                      for industrial applications
+       utilize common rail                     applications such as
+       injection systems for                   construction sites,                                                                                                           Regulatory-Ready
+       reliable performance                    emergency backup for                                                                                                          Ensures regulatory compliance at 1800 RPM,
+   • Full accessory package                    commercial facilities,                                                                                                        meeting environmental standards and broadening
+       options including circuit               agriculture, telecom                                                                                                          market applicability
+       breakers, battery heaters,              infrastructure, and
+       block heaters, battery                  remote operations                                               Cooling Sytem                                                                                  BENEFITS
+       chargers
+                                           • Two-year, 1000 run-hour                                                                              FEATURES                   Reliable in Extreme Conditions
+02                                             warranty. With purchase of                                        Engine is liquid-cooled by a closed-loop, unit-mounted      Minimizes cooling air and maximizes performance of the
+                                               a five-year service contract                                      radiator rated to operate the generator set at a full-load  engine. With 50°C standard, the generator will be able to
+                                               through an authorized                                             ambient temperature of 50°C (122°F)                         run in some of the harshest conditions
+                                               Rehlko distributor, warranty
+                                               upgrades to a five-year                                           Standard mechanical fan drive, driven from the engine       Optimized Efficiency
+                                               comprehensive warranty                                                                                                        Right-sized cooling fans are selected for high efficiency
+                                                                                                                                                                             to reduce noise and power draw, delivering maximum
+                                                                                                                                                                             genset electrical output
+
+                                                                                                                                                                                                                                                                           03
+    Rehlko Controller: APM603                                                                      BENEFITS                    Warranty                                                                                      BENEFITS
+
+                                       FEATURES                   Cost Savings                                                                                    FEATURES                  Peace of Mind
+      Onboard paralleling allows paralleling of up to eight       Both load management and generator management,                                                                            Better warranty to protect the customer against any
+      generator sets of mixed sizes and fuel types                eliminating the need for a master control panel (MCP)          Two-year, 1000 run-hour warranty                           unforeseen damage
+
+      Load management supporting up to 16 loads per               Low-Cost Configurability                                       With purchase of a five-year service contract through
+      system on a single generator or paralleling system          Allows shedding of lower-priority loads if needed to ensure    an authorized Rehlko distributor, warranty upgrades to a
+      Support for RS-485 ports for Modbus RTU, RJ45 Ethernet      critical loads are always powered                              five-year comprehensive warranty
+      port for Modbus TCP, SNMP, or BACnet
+                                                                  Simplified Communication                                     Alternator                                                                                    BENEFITS
+      Meets UL6200 and NFPA 110, Level 1                          User flexibility for monitoring critical equipment
+                                                                                                                                                                  FEATURES                  More Reliable
+      Data logging automatically captures specific data           Code Compliance                                                Auxiliary Excitation System - An auxiliary winding on the  Ensures quick and stable voltage recovery during transient
+                                                                  Thermal and instantaneous current-limiting settings for        stator supplies power to the AVR (Automatic Voltage        load changes (e.g., motor starting), enhancing performance
+      The generator set controller continuously monitors and      alternator protection. Provides protection against line-to-    Regulator), independent of the main output                 in critical applications like telecom and hospitals
+      stores critical operational data for 24 hours               line and line-to-neutral faults
+      Large, full-color touch-screen display with                                                                                All alternators are brushless, using rotating              Efficient Brushless Design
+      easy-to-use interface                                       Easy Reporting                                                 excitation systems                                         Provides low maintenance and longer service life—ideal
+                                                                  Download and analyze generator operation data for reports                                                                 for remote or hard-to-access installations where
+      Stores data of critical operating parameters                like JCAHO                                                     Alternators are designed with a compact footprint and      uptime is crucial
+                                                                                                                                 modular construction
+      Highlights all active faults and warnings; stores an event  Fast Troubleshooting                                                                                                      Compact and Modular Build
+      log of events, faults, and warnings                         Access to operational data to confirm proper operation and     Digital AVR combined with the excitation system allows     Allows easy integration saving space and simplifying
+      Provides password access to protect modification of         quickly troubleshoot system issues                             precise voltage regulation typically within ±1%            logistics, installation, all into a smaller package
+      parameters by unintended users
+                                                                  Easy to Use                                                    Alternators comply with international standards            Superior Voltage Regulation
+                                                                  Intuitively provides quick access to information               (CE, UL, ISO 8528.)                                        Provides clean, stable power output essential for sensitive
+                                                                                                                                                                                            electronic loads or variable load profiles
+                                                                  Instant Access to System Data                                  Additional excitation power provided during startup
+                                                                  On-site troubleshooting is possible without a PC or the                                                                   Globally Certified and Compliant
+                                                                  need to download the data to display elsewhere                                                                            Supports global export opportunities and gives end-users
+                                                                                                                                                                                            confidence in product reliability, safety, and compatibility
+                                                                  Detailed History of Events                                                                                                with local standards
+                                                                  Provides clear insight into system issues with a detailed
+                                                                  event history                                                                                                             Enhanced Motor Starting Capability
+                                                                                                                                                                                            Delivers high short-circuit and motor starting performance,
+                                                                  Secure Data Protection                                                                                                    reducing voltage dips and enabling smooth startup of large
+                                                                  Protects the generators from any tampering                                                                                inductive loads like compressors, pumps, or HVAC systems
+
+    Rehlko Controller: APM402                                                                      BENEFITS                    Optional Accessories                                         Space Heater
+
+                                       FEATURES                   Intuitive and Efficient User Interaction                     PMG                                                          • Optional alternator space heater
+      Push button/rotary dial for menu navigation                 Push button and rotary dial for fast, precise navigation                                                                      prevents internal condensation during
+      Store up to 1000 events                                                                                                  • PMG excitation is available as an                              standby periods—ideal for humid or
+                                                                  Enhanced Diagnostic Accuracy                                     option when specified by the project                         cold environments where moisture can
+      Supports Modbus RTU                                         Faster troubleshooting and diagnostics, minimizes down-          requirements- for enhanced voltage                           compromise insulation integrity and reduce
+                                                                  time and supports better informed maintenance decisions          regulation, motor starting, or non-linear                    generator lifespan
+      Integrated hybrid voltage regulator                                                                                          load applications
+                                                                  Seamless integration with existing Systems
+                                                                  Easy integration with reliable standardize communication
+                                                                  with a wide range of PLCs, BMS and SCADA systems
+
+                                                                  Optimized Voltage Stability
+                                                                  Enhances generator performance providing consistent
+                                                                  voltage output under varying load conditions
+
+04                                                                                                                                                                                                                                                        05
+Rehlko Skin-Tight Enclosures                                                                 BENEFITS
+
+                                    FEATURES                Advanced Protection
+                                                            Rehlko corrosion-resistant epoxy coating system can lead
+  All enclosure parts receive a 100% epoxy primer           to a longer life for the generator and keep aesthetics in
+  electrocoat (e-coat) with high-edge protection            high-quality shape for longer
+
+  Internal exhaust system (including muffler)               Space-Efficient and Quieter
+                                                            A fully integrated exhaust system not only saves space, but
+  All enclosures surpass a 3,000-hour salt spray corrosion  also cuts down on the noise emitted by the unit
+  test per ASTM-B117 and are capable of meeting 200 mph
+  wind load                                                 Superior Durability
+  Every enclosure is UL2200-certified from the factory and  In the harshest conditions and towns with governmental
+  IBC-certified, if required                                limits, Rehlko enclosures stand up to the elements
+
+                                                            Tested and Approved
+                                                            No on-site certification necessary; most certifications are
+                                                            done in our factory
+
+                                                                              powersystems.rehlko.com
+
+                                                            G12-626 11/25 ©2025 Discovery Energy, LLC dba Rehlko.
+
