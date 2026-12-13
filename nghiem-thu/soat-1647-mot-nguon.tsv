@@ -1,0 +1,9 @@
+khoá động cơ	thông số	nguồn cũ (NCC#n: giá trị)	nguồn mới (NCC#n: giá trị)	tờ mới ghi	phân loại	số dòng LOẠI MỚI / MỞ LOẠI	lượt (đếm)
+DC13093A0275	disp	(không)	keypower#1557: 12.7 L	keypower#1557: 12.7 L	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	18	9
+DC13093A0275	compr	(không)	keypower#1557: 16.3:1	keypower#1557: 16.3:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	10	5
+DC13093A0275	cyl	(không)	keypower#1557: 6	keypower#1557: 6	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	8	4
+DC09071A0203	compr	(không)	keypower#1539: 19:1	keypower#1539: 19:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	5	1
+DC09071A0204	compr	(không)	keypower#1555: 19:1	keypower#1555: 19:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	5	1
+10V1600G70F	compr	(không)	keypower#1513: 17.5:1	keypower#1513: 17.5:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	5	1
+DC16078A0241	compr	(không)	keypower#1554: 16.7:1; keypower#1558: 16.7:1	keypower#1554: 16.7:1; keypower#1558: 16.7:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi (2 tờ mới cùng khoá)	2	2
+DC09071A0202	compr	(không)	keypower#1538: 19:1	keypower#1538: 19:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	1	1
