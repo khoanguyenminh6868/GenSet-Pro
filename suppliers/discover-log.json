@@ -3151,5 +3151,17 @@
   "url": "https://www.powerpackgenerator.com/",
   "tables": 1,
   "rows": 4
+ },
+ {
+  "at": "2026-12-12",
+  "result": "skip",
+  "url": "http://www.scmks.com/",
+  "reason": "Khoa 13/12/2026 xoá NCC meikangsi-sichuan (四川美康斯发电设备有限公司): trang chỉ một đoạn giới thiệu R4105 / R6105 8–200 kW, không model tổ máy (quyet-13-12-ncc); đừng thêm lại khi chưa có trang model"
+ },
+ {
+  "at": "2026-12-12",
+  "result": "skip",
+  "url": "https://www.jspandapower.com/",
+  "reason": "Khoa 13/12/2026 xoá NCC panda-power (Jiangsu Panda Power Technology): trang chép mẫu, số tự mâu thuẫn (trang 220 kW ghi bảng 22 kVA / 21 kW, cùng model ở trang công suất khác) (quyet-13-12-ncc); đừng thêm lại khi chưa có trang model đúng"
  }
 ]
