@@ -188,6 +188,32 @@ test("kho trùng tên bị mở trước mà không có store: trang mở lại 
   expect(await page.evaluate(async () => (await indexedDB.databases()).find((d) => d.name === "genbid-specstd")?.version)).toBeGreaterThan(1);
 });
 
+for (const kind of ["open treo", "giao dịch treo"]) test(`soát #1633 lần 2 M1: IndexedDB ${kind} (không bao giờ trả lời): chi tiết vẫn mở bằng đường mạng sau ≤ 1,5 s, thôi dùng kho`, async ({ page }) => {
+  test.setTimeout(180000);
+  await page.addInitScript((k) => {
+    const real = indexedDB.open.bind(indexedDB);
+    indexedDB.open = (name, v) => {
+      if (name !== "genbid-specstd") return v ? real(name, v) : real(name);
+      if (k === "open treo") return {}; // không onsuccess / onerror nào được gọi
+      const r = v ? real(name, v) : real(name);
+      // Mở được, nhưng mọi giao dịch không bao giờ xong (yêu cầu không gọi lại, giao dịch không oncomplete).
+      r.addEventListener("success", () => { r.result.transaction = () => ({ objectStore: () => ({ get: () => ({}), put: () => ({}), delete: () => ({}) }) }); }, { once: true });
+      return r;
+    };
+  }, kind);
+  await page.goto("/#to-may");
+  await listReady(page);
+  const t = await openTimed(page, R);
+  console.log(`IndexedDB ${kind}: mở chi tiết ${t} ms`);
+  expect(t).toBeGreaterThan(0);
+  expect(t).toBeLessThan(1500 + DELAY * 4);
+  expect((await calls(page)).genset).toBe(1);
+  // Mở model khác: kho đã bị bỏ trong trang này, không chờ lại 1,5 s.
+  const t2 = await openTimed(page, R2);
+  expect(t2).toBeGreaterThan(0);
+  expect(t2).toBeLessThan(DELAY * 4);
+});
+
 test.describe("điện thoại 390", () => {
   test.use({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
   test("sau F5 mở ngay tổ máy đã xem, không tràn ngang", async ({ page }) => {

@@ -4736,6 +4736,7 @@ const gsRedraw = (id) => {
 // Store "meta" "sync-v2" = { at, cur }: `at` = dấu mà doc bộ phận đã ĐỦ, `cur` = con trỏ ?sync.
 // Mở từ kho vẫn đọc lại phần đầu của dấu ở nền (gsHeadOf, nhớ 60 s; soát #1633 lỗi 2): lượt đăng mới / đang đăng → "moved", vẽ lại
 // với câu "đang đăng" như đường tải, không để số bản cũ như số đúng. Mọi phép kiểm khác giữ nguyên (gsStdCheck / gsPartCheck).
+const GS_IDB_MS = 1500;
 const gsStore = (() => {
   let open = null, dead = false;
   // Kho thiếu store (một trang khác / công cụ mở tên này trước mà không tạo store): mở lại ở phiên bản kế để tạo.
@@ -4753,9 +4754,15 @@ const gsStore = (() => {
       r.onerror = r.onblocked = () => res(null);
     } catch { res(null); }
   };
-  const db = () => (dead ? Promise.resolve(null) : (open ||= new Promise((res) => openAt(0, res))));
-  // → kết quả (null khi không có), undefined khi kho hỏng / không mở được.
-  const tx = (store, mode, f) => db().then((d) => (d ? new Promise((res) => {
+  // Kho treo (open / giao dịch không bao giờ trả lời; soát #1633 lần 2 M1): mỗi lần dùng kho đua với GS_IDB_MS, quá giờ thì coi như
+  // kho hỏng (undefined: bên gọi đi đường mạng) và THÔI dùng kho trong trang này.
+  const race = (p, miss) => new Promise((res) => {
+    const t = setTimeout(() => { dead = true; open = null; gsCache = { at: null }; res(miss); }, GS_IDB_MS);
+    p.then((v) => { clearTimeout(t); res(v); }, () => { clearTimeout(t); res(miss); });
+  });
+  const db = () => (dead ? Promise.resolve(null) : (open ||= race(new Promise((res) => openAt(0, res)), null)));
+  // → kết quả (null khi không có), undefined khi kho hỏng / không mở được / quá giờ.
+  const tx = (store, mode, f) => race(db().then((d) => (d ? new Promise((res) => {
     try {
       const t = d.transaction(store, mode), q = f(t.objectStore(store));
       let out = null;
@@ -4763,17 +4770,17 @@ const gsStore = (() => {
       t.oncomplete = () => res(out);
       t.onerror = t.onabort = () => res(undefined);
     } catch { res(undefined); }
-  }) : undefined));
+  }) : undefined)), undefined);
   return {
     // Nhiều doc trong MỘT giao dịch → { id: bản ghi | null } (undefined khi kho hỏng).
-    getMany: (ids) => db().then((d) => (d ? new Promise((res) => {
+    getMany: (ids) => race(db().then((d) => (d ? new Promise((res) => {
       try {
         const t = d.transaction("doc", "readonly"), st = t.objectStore("doc"), out = {};
         for (const id of ids) { const q = st.get(id); q.onsuccess = () => { out[id] = q.result ?? null; }; }
         t.oncomplete = () => res(out);
         t.onerror = t.onabort = () => res(undefined);
       } catch { res(undefined); }
-    }) : undefined)),
+    }) : undefined)), undefined),
     // Dòng ?sync: doc → ghi, gone → xoá.
     put: (rows) => tx("doc", "readwrite", (s) => { for (const r of rows) if (r.doc && r.hash !== "gone") s.put({ hash: r.hash, doc: r.doc }, r.id); else s.delete(r.id); }),
     putOne: (id, v) => tx("doc", "readwrite", (s) => s.put(v, id)),
