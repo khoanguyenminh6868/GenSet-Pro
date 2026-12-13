@@ -72,6 +72,9 @@ NAMING["sanq-power"] = (file) => ({ group: file, variant: "", byText: true,
 // PDF đợt 1a: landtop names most sheets with 10 random letters ("3ZTm3PBjcf.pdf"), some with the set ("LTP10P.pdf").
 NAMING["landtop-fuzhou"] = (file) => { const b = byFile(file); return { ...b, fits: (g) => b.fits(g) || (/^[A-Za-z0-9]{10}\.pdf$/.test(file) && !/^LTP/i.test(file)) }; };
 NAMING["voltgent"] = byFile;
+// PDF đợt 1a (tiếp): wintpower names a sheet by engine + kVA ("4B3.9-G1-4B3.9-G2-30KVA-CUMMINS-GENSET-DATASHEET1.pdf" prints
+// WT-C25), never by the set: the set is the one the sheet prints (its own head line and set row must agree, wintpowerWT).
+NAMING["wintpower"] = (file) => ({ group: file, variant: "", byText: true, fits: () => true });
 // PDF đợt 1a (tiếp): fdk-energy names a sheet by the set without the "FDK-" the sheet prints ("CG250-H1-QSL9-G2.pdf" → "FDK-CG250/H1").
 NAMING["fdk-energy"] = (file) => { const b = byFile(file); return { ...b, fits: (g) => b.fits(String(g).replace(/^FDK-/, "")) }; };
 NAMING["westinpower"] = byFile; // PDF đợt 1a (tiếp): "TP2500T.pdf", "TP1100(127 220V)/TP1100LS.pdf" name the set
@@ -120,6 +123,11 @@ NAMING["genlitec"] = (file) => ({ group: file, variant: "", byText: true, fits: 
 // younes-bros names a make, an engine and a power ("ListerPetter-LP443G3-83KVA.pdf"), or nothing of the set
 // ("Specification Sheet…"): the sheet's own head line "YBLP 83 – LP443G3" decides.
 NAMING["younes-bros"] = (file) => ({ group: file, variant: "", byText: true, fits: () => true });
+// PDF đợt 4b: genesal-energy "GEN110FC_50Hz_NEF45-TM2A_ECP-34-2S4A.pdf", "GEN14-5KC_60Hz_…" (the canopied name): its letters and
+// figures are the set the sheet prints first ("GEN110F", "GEN14,5K") + "C".
+NAMING["genesal-energy"] = (file) => ({ group: file, variant: "", byText: true, fits: (g) => compact(file.split("_")[0]) === compact(g) + "C" });
+// plus-power names its sheets by a hash ("006490eb9eebd12999cbc56fa7dbcb75.pdf"): the sheet's text decides.
+NAMING["plus-power"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^[0-9a-f]{32}\.pdf$/i.test(file) });
 const ORDER = ["ST", "LE", "LI", "MC", ""];
 // PDF đợt 4c (Khoa duyệt 13/12/2026): suppliers whose several sheets of one set + engine ("_new", "_unbranded_datasheet",
 // "Updated_Fuel_Lines" of gfe-power) are read as one when the reading is the same (see the `parts` loop). The comparison is of every

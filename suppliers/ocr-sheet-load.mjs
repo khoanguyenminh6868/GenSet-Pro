@@ -51,6 +51,33 @@ export function sheetLines(sheet) {
   return lines;
 }
 
+// Cells the gate did not keep, read by eye on the sheet's crop image (keypower-voltgent phần 2, điều phối 13/12/2026): two independent
+// readers, equal character for character, no character in doubt; listed in suppliers/ocr-eye-<ncc>.json as
+// { id, field, value, crop }. Only a cell the gate left empty is filled (a kept cell is never changed), only for `model` / `engine`.
+export const EYE_DATE = "13/12/2026";
+export function eyeCells(file) {
+  const m = new Map();
+  if (!file) return m;
+  for (const e of JSON.parse(fs.readFileSync(file, "utf8")).cells) {
+    if (!/^p\d+$/.test(e.id) || !["model", "engine"].includes(e.field) || !e.value) throw new Error(`ô soát mắt lạ: ${JSON.stringify(e)}`);
+    if (!m.has(e.id)) m.set(e.id, []);
+    m.get(e.id).push(e);
+  }
+  return m;
+}
+// Fills the listed cells into `judge.keep` (in place); returns the fields filled.
+export function applyEye(sheet, cells) {
+  const done = [];
+  if (!cells || !sheet.judge) return done;
+  sheet.judge.keep = sheet.judge.keep || {};
+  for (const e of cells) {
+    if (sheet.judge.keep[e.field]?.[0] != null) continue;
+    sheet.judge.keep[e.field] = [e.value];
+    done.push(e.field);
+  }
+  return done;
+}
+
 export function decide(sheet, web) {
   const k = sheet.judge.keep;
   if (sheet.judge.reject) return { why: `cổng kiểm loại: ${sheet.judge.reject}` };
@@ -66,19 +93,26 @@ export function decide(sheet, web) {
 function main() {
   const args = process.argv.slice(2), opt = (k) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : null; };
   const id = args[0], dir = opt("--ocr");
-  if (id !== "keypower" || !dir) { console.error("usage: ocr-sheet-load.mjs keypower --ocr <dir> [--report <tsv>] [--dry]"); process.exit(2); }
+  if (id !== "keypower" || !dir) { console.error("usage: ocr-sheet-load.mjs keypower --ocr <dir> [--eye <json>] [--report <tsv>] [--dry]"); process.exit(2); }
   const cnFile = path.join(here, "cn", `${id}.json`), rec = JSON.parse(fs.readFileSync(cnFile, "utf8"));
   const ids = acceptedIds(dir);
+  const eyeOf = eyeCells(opt("--eye"));
+  // A sheet loaded before keeps its n (KP_SPEC_SKIP, CUT_JOIN_LINES-like lists and the standard's ids name it); a sheet loaded
+  // for the first time takes the number after the last one (as sheet-datasheets.mjs).
+  const oldN = new Map(rec.sources.filter((s) => C.isSheetNo(s.n)).map((s) => [s.url, s.n]));
+  let next = Math.max(1000, ...oldN.values()) + 1;
   const pageTable = new Map();
   for (const s of rec.sources) { const m = String(s.url).match(/_(p\d+)\.html$/); if (!m) continue; const t = rec.specTables.find((t) => t.n === s.n); if (t) pageTable.set(m[1], t); }
   const isOld = (n) => C.isSheetNo(n);
   const report = [["id", "lượt", "n", "kết quả", "lý do / ghi chú", "model", "động cơ", "Hz", "công suất tờ", "công suất trang"]];
   const tables = [], sources = [];
-  let n = 1001;
+  let n = 0;
   for (const [pid, run] of [...ids].sort((a, b) => +a[0].slice(1) - +b[0].slice(1))) {
     const sheet = JSON.parse(fs.readFileSync(path.join(dir, `${pid}.json`), "utf8"));
     const t = pageTable.get(pid), web = t ? webRow(t.rows) : null;
+    const eyed = applyEye(sheet, eyeOf.get(pid));
     const k = sheet.judge?.keep || {};
+    n = oldN.get(sheet.pdf) ?? next;
     const row = (res, why) => report.push([pid, run, res === "nạp" ? n : "", res, why, k.model?.[0] ?? "", k.engine?.[0] ?? "", k.hz?.[0] ?? "", (k.power || []).map((x) => x ?? "-").join(" · "), web ? `${web.prime ?? "-"} · ${web.standby ?? "-"}` : ""]);
     if (!web) { row("không nạp", "không có bảng trang máy của trang này trong cn/"); continue; }
     const d = decide(sheet, web);
@@ -87,13 +121,16 @@ function main() {
     const o = C.sheetPick(id, lines);
     if (!o || o.genset !== k.model[0]) throw new Error(`${pid}: bộ đọc không đọc được tờ`);
     const eye = (sheet.judge.eye || []).length ? `công suất tờ khác trang (${sheet.judge.eye.join(", ")}): giữ cả hai` : "";
-    row("nạp", eye);
+    const eyeNote = eyed.length ? `ô soát mắt ảnh: ${eyed.join(", ")}` : "";
+    row("nạp", [eye, eyeNote].filter(Boolean).join("; "));
     const accessed = String(sheet.readAt || "").slice(0, 10);
-    const md = [`URL: ${sheet.pdf}`, `Accessed: ${accessed}`, `From: ${sheet.url}`, "", `OCR tờ PDF ${id} (ảnh, không có lớp chữ): 6 lượt OCR bỏ phiếu, cổng kiểm nhận (lượt ${run}); chỉ ô cổng kiểm nhận. Dòng: nhãn | đơn vị (theo khung tờ sheet-templates/${id}.json) | giá trị in trên tờ (cột 2: bản vỏ SILENT TYPE; "-" = ô không nhận). PDF sha256 ${sheet.pdfSha256}.`, "", ...lines, ""].join("\n");
+    const eyeMd = eyed.length ? ` Ô ${eyed.join(", ")}: cổng không nhận, SOÁT MẮT ảnh cắt của tờ (hai người đọc độc lập trùng từng ký tự, ${EYE_DATE}; danh sách suppliers/ocr-eye-${id}.json).` : "";
+    const md = [`URL: ${sheet.pdf}`, `Accessed: ${accessed}`, `From: ${sheet.url}`, "", `OCR tờ PDF ${id} (ảnh, không có lớp chữ): 6 lượt OCR bỏ phiếu, cổng kiểm nhận (lượt ${run}); chỉ ô cổng kiểm nhận. Dòng: nhãn | đơn vị (theo khung tờ sheet-templates/${id}.json) | giá trị in trên tờ (cột 2: bản vỏ SILENT TYPE; "-" = ô không nhận). PDF sha256 ${sheet.pdfSha256}.${eyeMd}`, "", ...lines, ""].join("\n");
     sources.push({ n, url: sheet.pdf, accessedAt: accessed, tier: "A", quote: [lines[0]], file: `sources/${id}/${n}.md`, _md: md });
     tables.push({ n, title, header: [], rows: o.rows });
-    n++;
+    if (n === next) next++;
   }
+  if (new Set(tables.map((t) => t.n)).size !== tables.length) throw new Error("hai tờ cùng số n");
   const loaded = report.filter((r) => r[3] === "nạp").length;
   console.log(`tờ nhận ${ids.size}, nạp ${loaded}, không nạp ${ids.size - loaded}`);
   if (opt("--report")) fs.writeFileSync(opt("--report"), report.map((r) => r.join("\t")).join("\n") + "\n");

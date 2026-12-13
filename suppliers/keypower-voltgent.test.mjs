@@ -25,6 +25,10 @@ const SKIP = {
   1384: ["YC6B210L-D20", [["disp", "| Displacement | 6.87 L"]]],
   1226: ["20M33G2000/6", [["cyl", "| Number of cylinders | 16"], ["disp", "| Displacement | 52.3 L"], ["bore", "| Bore x Stroke | 150 x 185 mm"]]],
   1138: ["4ZTAA4.1-G21", [["bore", "| Bore x Stroke | 105x 115mm"]]],
+  // soát #1644 mục 6: nén tờ ≠ mọi nguồn khác (S12R-PTAA2-C 13.5:1 ở 8 nguồn; CA6DF2-21D 17.0:1 ở depco-power #2300).
+  1405: ["S12R-PTAA2-C", [["compr", "| Compression ratio | 14:1"]]],
+  1476: ["CA6DF2-21D", [["compr", "| Compression ratio | 17.5:1"]]],
+  1477: ["CA6DF2-21D", [["compr", "| Compression ratio | 17.5:1"]]],
 };
 
 test("KP_SPEC_SKIP: ô liệt kê không nạp, dòng tờ + tệp nguồn giữ nguyên, mọi ô khác của tờ vẫn nạp", () => {
@@ -39,8 +43,10 @@ test("KP_SPEC_SKIP: ô liệt kê không nạp, dòng tờ + tệp nguồn giữ
       assert.equal(pick.specs.find((x) => x.key === k).value, line.split(" | ").pop(), `${n}: bộ đọc vẫn đọc ${k}`);
       assert.equal(val(r[0], k), undefined, `${n} ${k}`);
     }
-    // Ô khác: đúng các khoá bộ đọc ra, trừ khoá liệt kê.
-    assert.deepEqual(r[0].specs.map((x) => x.key).sort(), pick.specs.map((x) => x.key).filter((k) => !gone.includes(k)).sort(), `${n}: ô khác giữ`);
+    // Ô khác: đúng các khoá bộ đọc ra, trừ khoá liệt kê và khoá mà cổng giá trị đã bỏ từ trước (note "giá trị không đúng dạng",
+    // vd n1405 asp "Tarbocharged with after cooler").
+    const bad = kpNotes.filter((q) => q.n === +n && /giá trị không đúng dạng/.test(q.reason)).map((q) => q.detail.split(":")[0]);
+    assert.deepEqual(r[0].specs.map((x) => x.key).sort(), pick.specs.map((x) => x.key).filter((k) => !gone.includes(k) && !bad.includes(k)).sort(), `${n}: ô khác giữ`);
     assert.equal(kpNotes.filter((q) => q.n === +n && /KP_SPEC_SKIP/.test(q.reason)).length, cells.length, `${n}: ghi note`);
   }
   // n1226 vẫn giữ tỉ số nén; n1341 vẫn giữ ô khác (vd mã động cơ, công suất).
@@ -53,8 +59,9 @@ test("KP_SPEC_SKIP n1179: tờ in standby = prime 750/938 → bỏ mức standby
   assert.ok(t.rows.includes("| Power | kW/kVA | 750/938 | 750/938"));
   assert.deepEqual(C.sheetPick("keypower", t.rows).power, { prime: { kW: 750, kVA: 938 }, standby: { kW: 750, kVA: 938 } });
   assert.deepEqual(r.power, { prime: { kW: 750, kVA: 938 } });
-  assert.equal(kpNotes.filter((q) => /KP_SPEC_SKIP/.test(q.reason)).length, 10);
-  const sheets = kpRecs.filter((o) => o.n >= 1001 && o.n <= 1999);
+  assert.equal(kpNotes.filter((q) => /KP_SPEC_SKIP/.test(q.reason)).length, 13);
+  // 389 tờ của #1621 (n1001–1389; tờ soát mắt nạp sau lấy số từ n1390).
+  const sheets = kpRecs.filter((o) => o.n >= 1001 && o.n <= 1389);
   assert.equal(sheets.length, 389);
   // 332 tờ đủ hai mức ở bản gộp trơn (#1621), trừ n1179.
   assert.equal(sheets.filter((o) => o.power && o.power.prime && o.power.standby).length, 331);
