@@ -4704,6 +4704,89 @@
     o.rows = rows();
     return o;
   };
+  // PDF đợt 1b tiếp, powerzoo (powerzoos.com, 801 sheets on the micyjz.com CDN, "B100P5+(4M10G110+5)-….pdf"): page 1 "| GENERATOR
+  // MODEL | B100P5", the level titles "| Generator | PRP" + "ESP" over "| Power | kW/kVA | 80/100 | 88/110" (PRP kW/kVA, then ESP),
+  // "| Rated speed | r.p.m. | 1500", "| Available voltages | V | 380~415", "| … | Frequency" + "| Hz | 50", "| … | Phase | 3-PH",
+  // "| Power factor" + "| Cosφ | 0.8", the size table "| OPEN | SILENT TYPE" + "TYPE" over "| Dry weight | kg | 1183 | 1253" and
+  // "| Fuel tank | L | 180 | 165" (open, then silent). Page 2 "Engine Specifications": two columns run line by line, each label
+  // written once ("| Number of cylinders | 4", "| Coolant capacity (engine only) | 9.4 L", "| Bore × Stroke | 105 × 118 mm",
+  // "Consumption @ 100% load PRP | 21.3 L/H", or the label cut into cells "| Consumption | @ | 100% load PRP | 24.4" + "L/H").
+  // Page 3 "Alternator Specification" names no alternator model ("| ALTERNATOR | ALTERNATOR"), the controller pages no model: no
+  // alternator / controller record. Not read: the sizes (three cells L / W / H), "Fuel cons 100%" of page 1 (which level is not
+  // written), the cooling system (two cells, open / silent radiator), "Prime power/Speed | 88/1500 (kW/rpm)" (kW and speed in one
+  // cell), the ESP consumption (no key), the alternator figures (no alternator record), "Auxiliary voltage" (of the controller).
+  SHEET_FORMATS.push({ supplierId: "powerzoo", format: "powerzooP", parts: true, title: /^Datasheet: [A-Z]+\d+[A-Z]*\d*\S*$/ });
+  SHEET_PICK.powerzooP = (lines) => {
+    const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    const gi = L.findIndex((l) => /^\| GENERATOR MODEL \| \S+$/.test(l));
+    if (gi < 0) return null;
+    o.genset = cellsOf(L[gi])[1]; o.setLine = L[gi]; o.line = L[gi]; keep(gi);
+    // The level titles stand in the 4 lines above the power line: "| Generator | PRP" then "ESP".
+    const pi = L.findIndex((l) => /^\| Power \| kW\/kVA \| /.test(l)), pc = pi >= 0 ? cellsOf(L[pi]) : [];
+    const ti = pi < 0 ? -1 : L.findIndex((l, k) => k < pi && k >= pi - 4 && l === "| Generator | PRP" && L[k + 1] === "ESP");
+    // (30 sheets end the PRP cell with a full stop, "80/100."; 26 run the two cells together, "900/1125 1000/1250": the same two
+    // figures in the same order, read as written)
+    const pair = (x) => { const m = String(x || "").match(/^(\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)\.?$/); return m ? { kW: +m[1], kVA: +m[2] } : null; };
+    const pv = pc.length === 3 && /^\S+ \S+$/.test(pc[2]) ? pc[2].split(" ") : pc.slice(2);
+    if (pi >= 0 && ti >= 0 && pc.length >= 3 && pv.length === 2 && pair(pv[0]) && pair(pv[1])) {
+      o.power = { prime: pair(pv[0]), standby: pair(pv[1]) };
+      keep(ti); keep(ti + 1); keep(pi);
+    } else if (pi >= 0) o.notes.push(["dòng công suất khác mẫu", "power", L[pi]]);
+    // "| <label> | <unit> | <figure>": the unit its own cell (the value is the figure word for word, `unitCell`).
+    const unitLine = (re, unit) => { const i = L.findIndex((l) => { const c = cellsOf(l); return l.startsWith("|") && c.length === 3 && re.test(c[0]) && c[1] === unit; }); return i >= 0 ? { i, v: cellsOf(L[i])[2] } : null; };
+    const sp = unitLine(/^Rated speed$/, "r.p.m.");
+    if (sp && /^\d{4}$/.test(sp.v)) { keep(sp.i); o.specs.push({ key: "speed", label: "Rated speed", value: sp.v, unitCell: "rpm" }); }
+    const vo = unitLine(/^Available voltages$/, "V");
+    if (vo) { keep(vo.i); o.specs.push({ key: "voltage", label: "Available voltages", value: vo.v, unitCell: "V" }); }
+    // "| … | Frequency" then "| Hz | 50".
+    const hi = L.findIndex((l, k) => /^\| Hz \| (50|60)$/.test(l) && k > 0 && /(^|\| )Frequency$/.test(L[k - 1]));
+    if (hi >= 0) { o.freq = +cellsOf(L[hi])[1]; keep(hi - 1); keep(hi); }
+    else o.notes.push(["không thấy dòng tần số", "freq", (L.find((l) => /^\| Hz \| /.test(l)) || "")]);
+    // Sizes: the build titles right above the rows; the open build first.
+    const bi = L.findIndex((l, k) => (l === "| OPEN | SILENT TYPE" && L[k + 1] === "TYPE") || l === "| OPEN TYPE | SILENT TYPE" || l === "OPEN TYPE SILENT TYPE");
+    if (bi >= 0) {
+      const end = L.findIndex((l, k) => k > bi && /^\| (POWERZOO|Powerzoo) has the right/.test(l));
+      for (const [key, re, unit] of [["weight", /^Dry [Ww]eight$/, "kg"], ["tank", /^Fuel tank$/, "L"]]) {
+        const i = L.findIndex((l, k) => k > bi && (end < 0 || k < end) && l.startsWith("|") && re.test(cellsOf(l)[0]));
+        if (i < 0) continue;
+        const c = cellsOf(L[i]);
+        if (c.length !== 4 || c[1] !== unit || !c.slice(2).every((x) => /^\d+(\.\d+)?$/.test(x))) { o.notes.push(["dòng kích thước khác mẫu", key, L[i]]); continue; }
+        keep(bi); if (L[bi + 1] === "TYPE") keep(bi + 1); keep(i);
+        o.specs.push({ key, label: c[0], value: c[2], unitCell: unit, build: "open" });
+        (o.encSpecs = o.encSpecs || []).push({ key, label: c[0], value: c[3], unitCell: unit, build: "enclosed" });
+      }
+    }
+    // Engine part: from "Engine Specifications" to "Alternator Specification".
+    // (9 sheets write the heading as two cells: "| Engine | Specifications")
+    const sections = [[/^(Engine Specifications|\| Engine \| Specifications)$/, "engine"], [/^Alternator Specification$/, "alt"], [/^Controller Brands$/, "ctl"]];
+    const ei = L.findIndex((l) => sections[0][0].test(l)), ai = L.indexOf("Alternator Specification");
+    if (ei < 0 || ai < ei) return null;
+    const em = L.findIndex((l, k) => k > ei && k < ai && /^\| Engine model \| \S/.test(l));
+    // (the Deutz sheets "| Engine model | BF6M1013FC | G2": the code and its "G2" set apart by the PDF, read with one space as
+    // Deutz writes "BF6M1013FC G2"; file "D200P6（BF6M1013FC+G2）")
+    const ec = em >= 0 ? cellsOf(L[em]) : [];
+    if (ec.length === 2) { o.engine = ec[1]; keep(em); }
+    else if (ec.length === 3 && /^BF\d+M\d{4}[A-Z-]*$/.test(ec[1]) && /^G\d+[AB]?$/.test(ec[2])) { o.engine = `${ec[1]} ${ec[2]}`; keep(em); }
+    const bm = L.findIndex((l, k) => k > ei && k < ai && /^\| ENGINE \| \S+$/.test(l));
+    if (bm >= 0) { o.brand = cellsOf(L[bm])[1]; keep(bm); }
+    const fuelLabel = (p) => new RegExp(`^(Consumption\\s*)?(@\\s*)?${p}% load PRP$`);
+    const defs = [
+      ["cyl", /^Number of cylinders$/], ["engType", /^Cycle$/], ["asp", /^Aspiration$/], ["bore", /^Bore × Stroke$/], ["disp", /^Displacement$/],
+      ["compr", /^Compression ratio$/], ["gov", /^Speed governor$/], ["start", /^Start type$/], ["oil", /^Total lubrication system capacity$/],
+      ["coolant", /^Coolant capacity( \((with radiator|engine only)\))?$/], ["exhTemp", /^Maximum exhaust temperature$/], ["exhFlow", /^Exhaust gas flow$/],
+      ["backPress", /^Maximum allowed back pressure$/], ["intakeAir", /^Intake air flow$/], ["coolAir", /^Cooling air flow$/],
+    ].map(([key, label]) => ({ part: "engine", key, label }));
+    for (const [key, p] of [["fuel", 100], ["fuel75", 75], ["fuel50", 50]]) defs.push({ part: "engine", key, label: fuelLabel(p), join: /^L\/H$/ });
+    defs.push({ part: null, key: "phase", label: /^Phase$/ }, { part: null, key: "pf", label: /^Cosφ$/ });
+    // A flow / temperature / pressure written as a bare number ("| Maximum exhaust temperature | 550", 57 sheets; back pressure 40):
+    // which unit is not written, left out (noted), not given one by its size.
+    for (const sp of sheetLabels(L, defs, sections, keep, o.notes)) {
+      if (/^(exhTemp|exhFlow|backPress|intakeAir|coolAir)$/.test(sp.key) && /^\d+([.,]\d+)?$/.test(sp.value)) { o.notes.push(["không ghi đơn vị, không đọc", sp.key, sp.value]); continue; }
+      o.specs.push(sp);
+    }
+    o.rows = rows();
+    return o;
+  };
   // Source numbers of the crawl (suppliers/CLAUDE.md "Số nguồn"): product pages 101–999 then 10001–19999, datasheets
   // 1001–1999 then 20001–29999. The same ranges as isPageNo / isSheetNo of suppliers/crawl-specs.mjs (this file runs in
   // the browser too, so it has its own copy; crawl-so-tran.test.mjs checks both agree on every number).
