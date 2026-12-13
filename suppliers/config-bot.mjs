@@ -2734,20 +2734,27 @@ const choiceKey = (r) => `${r.u.supplierId}\n${r.e.key}\n${r.a?.key || squashOf(
 // của dòng) ghi ở `sameSet` kèm nguồn của ĐÚNG dòng đó. Hai bên ghi hai đầu phát khác nhau là hai cấu hình thật: giữ cả hai. Hai
 // dòng cùng bảng web hay cùng là tờ PDF: không xét ở đây.
 const altPartOf = (r) => r.a?.key || squashOf(r.u.other || "");
-// Công suất không mâu thuẫn: mỗi mức (prime / standby) và đơn vị (kVA / kW) CẢ HAI dòng cùng ghi thì lệch ≤ 1 (làm tròn số nguyên:
-// pauway PWY4500-60 standby 4537 ↔ 4538 kVA, cùng 3630 kW ÷ 0,8 = 4537,5) VÀ ≤ 1 % (như roundCompat: 12 ↔ 13 kVA, 9,6 ↔ 10 kW, fg-wilson
-// P13.56 prime 15 ↔ 12,5 kVA là mâu thuẫn). Mức chỉ một bên ghi không tính là mâu thuẫn.
+// Công suất không mâu thuẫn: mỗi mức (prime / standby) và đơn vị (kVA / kW) CẢ HAI dòng cùng ghi thì lệch ≤ 0,5 (làm tròn số nguyên:
+// pauway PWP10 7 ↔ 7,2 kW, PWY40 38 ↔ 37,5 kVA) HOẶC lệch ≤ 1 VÀ ≤ 1 % (pauway PWY4500-60 standby 4537 ↔ 4538 kVA, cùng 3630 kW ÷ 0,8
+// = 4537,5); 12 ↔ 13 kVA, fg-wilson P13.56 prime 15 ↔ 12,5 kVA là mâu thuẫn (mot-to-may-sua-nho, soát #1637 câu 1). Mức chỉ một bên
+// ghi không tính là mâu thuẫn.
 export const powerAgree = (p, q) => {
   for (const lvl of Object.keys(p || {})) for (const unit of ["kVA", "kW"]) {
     const x = p[lvl]?.[unit], y = q?.[lvl]?.[unit], d = x != null && y != null ? Math.abs(x - y) : 0;
-    if (d > 1 + 1e-9 || d > Math.max(Math.abs(x), Math.abs(y)) * 0.01 + 1e-9) return false;
+    if (d > 0.5 + 1e-9 && (d > 1 + 1e-9 || d > Math.max(Math.abs(x), Math.abs(y)) * 0.01 + 1e-9)) return false;
   }
   return true;
 };
 // rows: đã xếp theo rowOrder. → Set các dòng rời danh sách chọn; dòng giữ nhận `sameSet` (mảng { u, a, other, power, specs }).
 // tierOf(r): nhóm xếp của dòng (`tier` của candidates: 0 trước, số lớn xếp sau); mặc định: mọi dòng cùng nhóm.
 const freqAgree = (x, y) => x == null || y == null || x === y;
-export function oneSetRows(rows, tierOf = () => 0) {
+// Tên tổ máy của bảng web có hậu tố 60 Hz ĐỨNG SAU số cỡ (soát #1653, điều phối 13/12/2026): "<số><chữ>[- / cách]60",
+// "<số><- / cách>60" hoặc "<số>-6" (PWY900-60, HC34GF60, PWC275D-60, PWY110D-60, P13.5-6). Số cỡ kết thúc bằng 60 KHÔNG phải 60 Hz:
+// PWP60, HC-60, P160, GF-360, KP-6 không khớp. Mẫu điều phối đề xuất /\d(?:(?:[A-Za-z]+|[-/ ])60|-6)$/ bỏ sót "<số><chữ>-60" (quét
+// danh mục: 33 tên pauway PWC275D-60 … PWY412D-60): thêm "[-/ ]?" sau chữ.
+export const WEB_60_NAME = /\d(?:[A-Za-z]+[-/ ]?60|[-/ ]60|-6)$/i;
+// is60(r): dòng là máy 60 Hz xếp sau khi HSMT không nêu tần số (`silent60` của candidates).
+export function oneSetRows(rows, tierOf = () => 0, is60 = (r) => !!r.silent60) {
   const groups = new Map(), gone = new Set(), idx = new Map(rows.map((r, i) => [r, i]));
   for (const r of rows) {
     if (!r.u.genset) continue;
@@ -2766,6 +2773,12 @@ export function oneSetRows(rows, tierOf = () => 0) {
       if (!p) continue;
       const [keep, drop] = w.score > p.score || (w.score === p.score && idx.get(w) < idx.get(p)) ? [w, p] : [p, w];
       if (tierOf(keep) < tierOf(drop)) continue;
+      // Khác nhau ở máy 60 Hz khi HSMT không nêu (`is60`, mot-to-may-sua-nho, soát #1637 câu 2, điều phối 13/12/2026): chỉ gộp khi dòng
+      // bảng web tự cho biết nó là máy nào — tên tổ máy có hậu tố 60 / -6 (pauway PWY900-60) hoặc bảng web ghi Hz. kaihua KH-24GF /
+      // KH-32GF / KH-200GF: bảng web dùng một tên cho cả 50 và 60 Hz, không ghi Hz → không gộp vào tờ 60 Hz. Khác nhau ở câu đồng bộ
+      // thương hiệu (tờ ghi đầu phát trái câu, bảng web không ghi: pauway PWP165, fg-wilson P250-5) KHÔNG cần điều kiện này: cùng máy.
+      const webRow = w.u.sheetParts ? p : w;
+      if (is60(keep) !== is60(drop) && webRow.u.freq == null && !WEB_60_NAME.test(String(webRow.u.genset).trim())) continue;
       gone.add(drop);
       if (keep === w) keptBare.add(choiceKey(w));
       const kp = keep.u.power || {}, power = {};
@@ -5798,25 +5811,61 @@ const REQ_ALSO = [
 ];
 const REQ_OPEN = /t[ưu][ơo]ng\s*(?:đ[ưu][ơo]ng|t[ựu])|equivalent|[ưu]u\s*vi[ệe]t\s*h[ơo]n/i;
 const REQ_NOT_BEFORE = /(?:tr[ừu]|ngo[àa]i|kh[ôo]ng(?:\s*(?:ph[ảa]i|bao\s*g[ồo]m|ch[ấa]p\s*nh[ậa]n))?|except|excluding|lo[ạa]i\s*tr[ừu])\s*(?:c[áa]c\s*)?(?:n[ưu][ớo]c\s*)?$/i;
-export function reqGroupOf(t) {
-  const s = String(t || "").replace(/\s+/g, " "), G = /\bG\s?-?(7|20)\b/;
-  if (!G.test(s)) return null;
-  const grp = `${/\bG\s?-?20\b/.test(s) ? "g20" : "g7"}${EU_W.test(s) ? "eu" : ""}`, also = new Set(), names = [];
-  let open = false;
-  for (const cl of s.split(CLAUSE_CUT)) {
-    if (!cl || !G.test(cl)) continue;
-    if (REQ_OPEN.test(cl)) open = true;
-    for (const [name, re, codes] of REQ_ALSO) {
-      const m = new RegExp(re.source, re.flags.includes("g") ? re.flags : re.flags + "g");
-      for (const x of cl.matchAll(m)) {
-        if (REQ_NOT_BEFORE.test(cl.slice(Math.max(0, x.index - 30), x.index))) continue;
-        for (const c of codes) also.add(c);
-        if (!names.includes(name)) names.push(name);
-        break;
-      }
+// Theo từng vế (xuat-xu-theo-ve, soát #1639 mục 4, 13/12/2026):
+// (1) Ngoặc ví dụ / khuyến nghị không thuộc nhóm nước: "Thương hiệu từ các nước EU hoặc G7 (khuyến nghị Kubota, Perkins … hoặc
+//     tương đương)" (IB2400224420, IB2500598824, IB2600027651) là G7 / EU chặt. Chữ G7 chỉ nằm trong ngoặc mà "tương đương" đứng ngoài
+//     là tương đương của model: "ComAp Intelite-NT (nhập khẩu chính hãng G7), 18500 hoặc tương đương" (IB2400115378). Ngoặc nói về
+//     hàng chào ("EU/G7 (nhà thầu được chào hàng tương đương hoặc ưu việt hơn)", IB2300127113) vẫn mở.
+// (2) Chỉ lấy vế của đúng bộ phận đang chấm (`part`: engine / alternator / controller): "Máy phát điện: EU/G7/Việt Nam. Trong đó động
+//     cơ, đầu phát, bộ điều khiển: EU/G7." (IB2400104800, IB2500159012) cho động cơ là EU/G7; vế không nêu bộ phận nào áp cho mọi bộ
+//     phận; nhãn của dòng (chữ tới dấu ":" cuối trước chữ G7 / G20 đầu) không tính là vế nêu bộ phận. Nhiều vế cùng áp là các điều
+//     kiện CÙNG phải đạt: mở khi MỌI vế mở, nước thêm là nước MỌI vế cho ("Nhà sản xuất EU/G7 hoặc tương đương; xuất xứ thuộc nhóm
+//     các nước G7", IB2500570880: G7 chặt).
+// (3) Phủ định đứng SAU tên vùng / nước ("EU/G7 (Asian không chấp nhận)", "Trung Quốc: không chấp nhận") không cho vùng đó.
+const REQ_EXAMPLE = /\(\s*(?:khuy[ếe]n\s*(?:ngh[ịi]|kh[íi]ch)|v[íi]\s*d[ụu]|vd\b|nh[ưu]\s|ch[ẳa]ng\s*h[ạa]n|tham\s*kh[ảa]o|g[ợo]i\s*[ýy]|[ưu]u\s*ti[êe]n|e\.?\s*g\.|such\s+as|recommend)[^()]*\)/giu;
+const REQ_NOT_AFTER = /^[\s:)(\-–]*(?:l[àa]\s*)?(?:kh[ôo]ng\s*(?:đ[ưu][ợo]c\s*)?(?:ch[ấa]p\s*nh[ậa]n|cho\s*ph[ée]p|nh[ậa]n|s[ửu]\s*d[ụu]ng)|b[ịi]\s*lo[ạa]i|lo[ạa]i\s*tr[ừu]|not\s+(?:accepted|acceptable|allowed)|excluded)/i;
+const REQ_PARTS = { engine: /đ[ộo]ng\s*c[ơo]|\bengine/i, alternator: /đ[ầa]u\s*ph[áa]t|c[ủu]\s*ph[áa]t|alternator/i, controller: /đi[ềe]u\s*khi[ểe]n|controller/i };
+function reqClauseOf(cl) {
+  const G = /\bG\s?-?(7|20)\b/, bare = cl.replace(/\([^()]*\)/g, " ");
+  // G7 chỉ trong ngoặc: "tương đương" chỉ tính khi nằm trong chính ngoặc có chữ G7.
+  const open = G.test(bare) ? REQ_OPEN.test(cl) : (cl.match(/\([^()]*\)/g) || []).some((p) => G.test(p) && REQ_OPEN.test(p));
+  const also = new Set(), names = [];
+  for (const [name, re, codes] of REQ_ALSO) {
+    const m = new RegExp(re.source, re.flags.includes("g") ? re.flags : re.flags + "g");
+    for (const x of cl.matchAll(m)) {
+      if (REQ_NOT_BEFORE.test(cl.slice(Math.max(0, x.index - 30), x.index)) || REQ_NOT_AFTER.test(cl.slice(x.index + x[0].length, x.index + x[0].length + 40))) continue;
+      for (const c of codes) also.add(c);
+      names.push(name);
+      break;
     }
   }
-  return { grp, also: [...also], open, label: [GROUP_NAME[grp], ...names].join(" / ") + (open ? " (hoặc tương đương)" : "") };
+  return { open, also, names };
+}
+export function reqGroupOf(t, part = null) {
+  const s = String(t || "").replace(/\s+/g, " "), G = /\bG\s?-?(7|20)\b/;
+  if (!G.test(s)) return null;
+  const grp = `${/\bG\s?-?20\b/.test(s) ? "g20" : "g7"}${EU_W.test(s) ? "eu" : ""}`;
+  const body = s.slice(s.lastIndexOf(":", s.search(G)) + 1);
+  const cut = (x) => x.split(CLAUSE_CUT).filter((cl) => cl && G.test(cl));
+  let cls = cut(body.replace(REQ_EXAMPLE, " "));
+  if (!cls.length) cls = cut(body);
+  const named = part && REQ_PARTS[part] ? cls.filter((cl) => REQ_PARTS[part].test(cl)) : [];
+  const plain = cls.filter((cl) => !Object.values(REQ_PARTS).some((re) => re.test(cl)));
+  const sel = (named.length ? named : plain.length ? plain : cls).map(reqClauseOf);
+  const open = sel.every((x) => x.open), also = [...sel[0].also].filter((c) => sel.every((x) => x.also.has(c)));
+  const names = sel[0].names.filter((n) => sel.every((x) => x.names.includes(n)));
+  return { grp, also, open, names, label: [GROUP_NAME[grp], ...names].join(" / ") + (open ? " (hoặc tương đương)" : "") };
+}
+// Nhóm của một yêu cầu (requirement của agent + quote nguyên văn HSMT), theo bộ phận: nhóm (grp) đọc trên cả hai như trước (quote cắt
+// dòng có thể mất "EU" ở dòng sau: IB2600603983 "Nhóm các nước khối G7,"); "hoặc tương đương" theo quote khi quote có chữ G7 / G20
+// (chữ HSMT; requirement là chữ agent viết lại), nước thêm gộp cả hai. Hai chuỗi tính riêng, không nối (nối làm dính vế).
+export function reqGroupFor(requirement, quote, part = null) {
+  const gq = reqGroupOf(quote, part), gr = reqGroupOf(requirement, part);
+  if (!gq && !gr) return null;
+  const grp = reqGroupOf(`${requirement || ""} ${quote || ""}`).grp, open = (gq || gr).open;
+  const also = [...new Set([...(gq?.also || []), ...(gr?.also || [])])];
+  const names = [...new Set([...(gq?.names || []), ...(gr?.names || [])])];
+  return { grp, also, open, names, label: [GROUP_NAME[grp], ...names].join(" / ") + (open ? " (hoặc tương đương)" : "") };
 }
 // Nước `at` thuộc nhóm của yêu cầu (reqGroupOf, hoặc tên nhóm "g7" / "g20eu"…).
 export const reqGroupHas = (g, at) => !!at && at !== "?" && (typeof g === "string" ? (CAT.COUNTRY_GROUP[g] || []).includes(at) : (CAT.COUNTRY_GROUP[g.grp] || []).includes(at) || g.also.includes(at));
@@ -5858,7 +5907,7 @@ export function madeChecks(c, reqs, row, built) {
     const basis = madeBasisOf(r.quote) || madeBasisOf(r.requirement);
     if (!/\bG\s?-?(7|20)\b/.test(t) || (basis !== "origin" && basis !== "brand")) continue;
     // Nhóm và các vùng / nước HSMT liệt kê cùng nó, "hoặc tương đương" (reqGroupOf, doc-nen-xuat-xu 13/12/2026).
-    const rg = reqGroupOf(t), grp = rg, G = rg.label;
+    const rg = reqGroupFor(r.requirement, r.quote, part) || reqGroupOf(t), grp = rg, G = rg.label;
     const list = part === "engine" ? built.engines : part === "alternator" ? built.alternators : built.controllers;
     const entry = (list || []).find((x) => x.key === CAT.keyOf(p.model));
     // MODEL_MAKES (soát #1369, 08/12/2026): hãng `origin: false` (tên ngoài ENGINE_BRANDS / ALT_BRANDS, nhãn riêng của NCC) không
@@ -6490,7 +6539,7 @@ export function altNeedOf(reqs = [], { cap = null, hsmtText = "" } = {}) {
   const vr = pctsIn(tx("alt_vreg")).filter((v) => v > 0), vreg = vr.length ? Math.min(...vr) : null;
   const mkT = tx("alt_make"), makes = CAT.ALT_BRANDS.filter(([re]) => re.test(mkT)).map(([, n]) => n), equivalent = /t[ưu]ơng\s*đ[ưu]ơng|equivalent/i.test(mkT);
   const orT = of("alt_origin").map(reqTxt).join(" ; ");
-  const origin = needOriginOf(orT, of("alt_origin"));
+  const origin = needOriginOf(orT, of("alt_origin"), "alternator");
   const site = hsmtCombo(hsmtText || "", reqs).site;
   // The model the HSMT names ("Model: TAL-A44-J"), compared by CAT.keyOf: a maker model it names comes first.
   const model = CAT.keyOf(tx("alt_model")), modelText = tx("alt_model");
@@ -6508,13 +6557,17 @@ export function ctlNeedOf(reqs = []) {
   const makes = (CAT.CONTROLLERS || []).filter((x) => x.word.test(mkT)).map((x) => x.brand);
   const models = [...new Set(CAT.controllersIn(mkT).map((x) => x.model).filter(Boolean))];
   const ors = of("ctl_origin", "ctl_make").filter((r) => /\bG\s?-?(7|20)\b/.test(reqTxt(r))), orT = txt(ors);
-  const origin = ors.length ? needOriginOf(orT, ors) : null;
+  const origin = ors.length ? needOriginOf(orT, ors, "controller") : null;
   return makes.length || models.length || origin ? { makes, models, equivalent, origin } : null;
 }
 // Nhóm xuất xứ của đầu phát / BĐK ghép theo tờ hãng (altNeedOf / ctlNeedOf): reqGroupOf của chữ các yêu cầu (vùng / nước HSMT liệt
 // kê cùng G7 / G20, "hoặc tương đương" → `open`) + căn cứ thương hiệu / nơi sản xuất. null khi chữ không có G7 / G20.
-function needOriginOf(orT, rs) {
-  const g = reqGroupOf(orT);
+// Mỗi yêu cầu tính riêng theo vế của bộ phận `part` (reqGroupFor, xuat-xu-theo-ve 13/12/2026), rồi gộp như trước (nhóm theo cả chữ,
+// mở khi một yêu cầu mở, nước thêm gộp).
+function needOriginOf(orT, rs, part) {
+  const all = reqGroupOf(orT), gs = all ? rs.map((r) => reqGroupFor(r.requirement, r.quote, part)).filter(Boolean) : [];
+  const names = [...new Set(gs.flatMap((x) => x.names))], open = gs.some((x) => x.open);
+  const g = all && { grp: all.grp, also: [...new Set(gs.flatMap((x) => x.also))], open, label: [GROUP_NAME[all.grp], ...names].join(" / ") + (open ? " (hoặc tương đương)" : "") };
   return g ? { grp: g.grp, ...(g.also.length ? { also: g.also } : {}), ...(g.open ? { open: true } : {}), ...(g.also.length || g.open ? { label: g.label } : {}),
     basis: rs.map((r) => madeBasisOf(r.quote) || madeBasisOf(r.requirement)).find(Boolean) || null } : null;
 }
@@ -7396,7 +7449,7 @@ export function makerAltChecks(c, reqs = [], need = null, { sourcesDir } = {}) {
       continue;
     }
     // Nhóm + vùng / nước HSMT liệt kê cùng nó, "hoặc tương đương" (reqGroupOf, doc-nen-xuat-xu 13/12/2026).
-    const basis = madeBasisOf(q.quote) || madeBasisOf(q.requirement), rg = reqGroupOf(t), gName = rg.label;
+    const basis = madeBasisOf(q.quote) || madeBasisOf(q.requirement), rg = reqGroupFor(q.requirement, q.quote, "alternator") || reqGroupOf(t), gName = rg.label;
     // The brand asked → the make's own country; the place asked → where it is made (a plant's sheet: known).
     const at = basis === "brand" ? made.brand : made.at, inG = at !== "?" && reqGroupHas(rg, at), wide = at !== "?" && !inG && rg.open;
     // A sheet whose plant is unknown on purpose (NO_PLANT: Stamford S4–S7, Khoa 21/11/2026): the place asked → the CO.
@@ -7686,8 +7739,11 @@ export function syncRowVerdict(sync, oem, { e, a = null, s = null, ctl = [], alt
   }
   return out;
 }
+// A controller name that says nothing (soát #1642 L2): "Không có", "N/A", "-", "chưa rõ", only spaces... is no name.
+const CTL_PLACEHOLDER = /^(?:kh[ôo]ng(?:\s*c[óo])?|ch[ưu]a\s*(?:r[õo]|c[óo]|ghi)|n\s*\/?\s*a|none|null|nil|unknown|tbd|[-–—_.?\/\s]*)$/i;
+export const ctlName = (v) => { const s = String(v ?? "").trim(); return CTL_PLACEHOLDER.test(s) ? "" : s; };
 function noController(c, reqs) {
-  const has = !!c.controller?.model && !c.controller.unverified, mine = (x) => x.byCode && (x.item === NO_CONTROLLER || x.item === "Bảng điều khiển của cấu hình");
+  const has = !!ctlName(c.controller?.model) && !c.controller.unverified, mine = (x) => x.byCode && (x.item === NO_CONTROLLER || x.item === "Bảng điều khiển của cấu hình");
   // A controller added later (Tìm NCC's check) takes the code's check away again.
   if (has) { if ((c.checks || []).some(mine)) c.checks = c.checks.filter((x) => !mine(x)); return; }
   if (!reqs.some((r) => r.part === "controller" && r.level !== "option")) return;
@@ -7695,7 +7751,7 @@ function noController(c, reqs) {
   // "chưa rõ", not "không đạt" (Khoa 13/12/2026, chua-ro-ba-ca ca 1: IB2600581977 Deutz SQHD275 DSE8610, IB2600604739
   // Mitsubishi MB-M900 "Deep Sea"): only a configuration that says nothing of its controller is not met. Written again on
   // every run (Tìm NCC may name one later; check twice = once).
-  const model = String(c.controller?.model || "").trim(), make = String(c.controller?.make || "").trim();
+  const model = ctlName(c.controller?.model), make = ctlName(c.controller?.make);
   const named = model || make ? `${model ? `${model}${make && !norm(model).includes(norm(make)) ? ` (${make})` : ""}` : `hãng ${make}`}` : "";
   const x = named
     ? { item: NO_CONTROLLER, requirement: "Có bộ điều khiển đáp ứng các yêu cầu bộ điều khiển của HSMT", offered: `Bộ điều khiển ${named}: hệ thống chưa có tờ thông số / nguồn chứng minh`,
@@ -8290,14 +8346,51 @@ const PART_OF_CODE = (code) => (code.startsWith("alt_") ? "alternator" : "engine
 // Only the model's own requirement (code alt_model): the make / origin of the alternator (alt_make, alt_origin) and its figures
 // (power, insulation...) are judged as before. A configuration whose alternator IS the named model, or that has none: as it is.
 export const ALT_EQUIV_NOTE = "NCC phải chứng minh đầu phát chào tương đương model HSMT nêu (Khoa 13/12/2026).";
+// "Yêu cầu khác" the user typed (`from: "user"`, Khoa 13/12/2026): a model of the alternator it names stays KHÔNG ĐẠT for another
+// model (the configuration is dropped); only the HSMT's is "chưa rõ". The HSMT and "Yêu cầu khác" both naming one: "Yêu cầu khác"
+// decides, so no requirement of that code is softened (a check this rule softened on an earlier run goes back to not_met).
+const isUserReq = (r) => r?.from === "user";
+const altUserText = (r, model) => `Code ghi: HSMT nêu model đầu phát "${r.requirement || r.quote}", cấu hình dùng đầu phát ${model} đúng model "Yêu cầu khác" nêu: chưa rõ, theo "Yêu cầu khác" (Khoa 13/12/2026).`;
+const altEquivText = (r, model) => `Code ghi: HSMT nêu model đầu phát "${r.requirement || r.quote}", cấu hình dùng đầu phát ${model}: chưa rõ, ${ALT_EQUIV_NOTE}`;
 export function altModelChecks(c, reqs) {
   const model = String(c.alternator?.model || "").trim();
   if (!model) return c;
-  for (const r of reqs || []) {
-    if (codeOf(r) !== "alt_model" || (r.part && r.part !== "alternator")) continue;
+  const asks = (reqs || []).filter((r) => codeOf(r) === "alt_model" && (!r.part || r.part === "alternator"));
+  const user = asks.some(isUserReq);
+  // The model "Yêu cầu khác" names IS this alternator (soát #1651): its own check is left alone, and an HSMT check of another
+  // model (another item) is "chưa rõ" by "Yêu cầu khác", so the configuration the user asks for is not dropped by it.
+  const userHit = user && asks.some((r) => isUserReq(r) && modelNamed(reqTxt(r), model));
+  const userItem = (x) => asks.some((q) => isUserReq(q) && norm(q.item) === norm(x.item));
+  for (const r of asks) {
     const x = (c.checks || []).find((y) => norm(y.item) === norm(r.item));
-    if (!x || x.status !== "not_met" || x.parts?.length || modelNamed(reqTxt(r), model)) continue;
-    Object.assign(x, { status: "unclear", altEquiv: true, note: [x.note, `Code ghi: HSMT nêu model đầu phát "${r.requirement || r.quote}", cấu hình dùng đầu phát ${model}: chưa rõ, ${ALT_EQUIV_NOTE}`].filter(Boolean).join(" ") });
+    if (!x || x.parts?.length || modelNamed(reqTxt(r), model)) continue;
+    if (userHit) {
+      if (isUserReq(r) || userItem(x)) continue;
+      if (x.status === "not_met" || (x.status === "unclear" && x.altEquiv)) {
+        for (const q of asks) x.note = String(x.note || "").split(altEquivText(q, model)).join("").trim();
+        delete x.altEquiv;
+        x.status = "unclear"; x.altUser = true;
+        if (!String(x.note || "").includes(altUserText(r, model))) x.note = [x.note, altUserText(r, model)].filter(Boolean).join(" ");
+      }
+      continue;
+    }
+    // "Yêu cầu khác" no longer names this alternator (removed, or another model): the check that rule softened goes back.
+    if (x.altUser) {
+      for (const q of asks) x.note = String(x.note || "").split(altUserText(q, model)).join("").trim();
+      delete x.altUser;
+      if (user) x.status = "not_met";
+      else { x.altEquiv = true; x.status = "unclear"; x.note = [x.note, altEquivText(r, model)].filter(Boolean).join(" "); }
+      continue;
+    }
+    if (user) {
+      if (x.altEquiv && x.status === "unclear") {
+        x.status = "not_met"; delete x.altEquiv;
+        for (const q of asks) x.note = String(x.note || "").split(altEquivText(q, model)).join("").trim();
+      }
+      continue;
+    }
+    if (x.status !== "not_met") continue;
+    Object.assign(x, { status: "unclear", altEquiv: true, note: [x.note, altEquivText(r, model)].filter(Boolean).join(" ") });
   }
   return c;
 }

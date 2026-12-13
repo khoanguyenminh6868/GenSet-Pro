@@ -1062,6 +1062,16 @@
     "Web: www.landtop.cn Email: sales@landtop.cn Mob: +86-18059007868"
    ],
    "file": "sources/landtop-fuzhou/1078.md"
+  },
+  {
+   "n": 1079,
+   "url": "https://yunpan.cdn.site.joinf.com/5367121527881217/ricjznyDNf.pdf",
+   "accessedAt": "2026-12-12",
+   "tier": "A",
+   "quote": [
+    "Web: www.landtop.cn Email: sales@landtop.cn Mob: +86-18059007868"
+   ],
+   "file": "sources/landtop-fuzhou/1079.md"
   }
  ],
  "confidence": "medium",
@@ -5948,6 +5958,54 @@
     "| Winding/ Pitch | 100% Copper，2/3 Pitch",
     "| Voltage-regulating System | AVR",
     "| Oil Capacity (L) | 16.4",
+    "| Steady State Voltage | ≦±1%",
+    "Regulation"
+   ]
+  },
+  {
+   "n": 1079,
+   "title": "Datasheet: LTP47R",
+   "header": [],
+   "rows": [
+    "Web: www.landtop.cn Email: sales@landtop.cn Mob: +86-18059007868",
+    "Add: Unit B3-0820 Fuli Centre, Taijiang District, Fuzhou, Fujian, China.",
+    "| LTP-47R | Generator",
+    "Specification",
+    "| LANDTOP-Ricardo series | Model | LTP47R",
+    "| Standby Power | 37KW/47KVA",
+    "| Prime Power | 34KW/43KVA",
+    "| Rated Voltage/ Frequency | 400V 50HZ",
+    "| Phase | Three",
+    "| Current | 61A",
+    "| Engine Model | ZH4105D",
+    "| Alternator Model | LTP224S-34",
+    "| Control Panel | TECGEN TG6120",
+    "| Ambient Temperature | -25 - 40℃",
+    "| environment temperature. | Length",
+    "| Width | Height",
+    "Weight",
+    "| mm | mm | mm",
+    "kg",
+    "| Dedicated noise reduction silencer material, to a great extent | Open type | 1700 | 750 | 1170 | 723",
+    "| of the diesel generator set. | Silent type | 2200 | 1030 | 1220 | 986",
+    "| Compression Ratio | 18:1",
+    "| Bore and Stroke (MM) | 105*120",
+    "| Displacement (L) | 4.15",
+    "| Connection | 4 Wire",
+    "| Engine Character | In-line,4 strokes,direct injection",
+    "| Bearing Number | 1",
+    "| Cooling system | Forced water-cooled",
+    "| Protection Class | IP23",
+    "| Cylinder (L) | 4",
+    "| Insulation Class | H",
+    "| Governor | Mechanical",
+    "| Power Factor | 0.8",
+    "| Start Mode | Electric start",
+    "| Excitation | Brushless, self-excitation",
+    "| Intake Way | Naturally aspirated",
+    "| Winding/ Pitch | 100% Copper，2/3 Pitch",
+    "| Voltage-regulating System | AVR",
+    "| Oil Capacity (L) | 13",
     "| Steady State Voltage | ≦±1%",
     "Regulation"
    ]
