@@ -1,5 +1,5 @@
 # pdf-cau-8 (PDF câu 8, Khoa 13/12/2026)
-- 2026-12-13 01:50 UTC: đã gộp main (#1544 vào main) → #1565 đầu 5d6e51e7, #1582 đầu 2f403ea8; test 3.288 / 0 lỗi. PR 1 + PR 2 XONG, dừng vì bộ nhớ phiên > 45 %. Không merge.
+- 2026-12-13 01:30 UTC: đã gộp main (#1544 + #1546 vào main) → #1565 đầu 659a8935, #1582 đầu (xem PR); test 3.288 / 0 lỗi; CI web đỏ trước đó do test bộ chọn Xuất xứ của main (sửa ở #1585). PR 1 + PR 2 XONG, dừng vì bộ nhớ phiên > 45 %. Không merge.
 - PR 1 #1565 `pdf-cau-8/chung` 0109f584 (trên #1552, đã gộp #1544 + #1546): hạ tầng chung `sheetTake` / `sheetConfigs` + `cfgRow` / `configsOf` / `sheetParts`; +21 / +16 / +116 tờ. spec-diff 0 đổi / 0 mất / 290 thêm; tab-to-may-so 0; test 2.945 / 0 lỗi; top 30 485 / 1.126 lượt đổi, 0 chưa giải thích.
 - PR 2 #1582 `pdf-cau-8/pr2` a49c2b26 (base pdf-cau-8/chung): genset_type (3 NCC) + iso8528_class (pauway); thương hiệu / nơi SX / bước tải: tờ không ghi. Top 30 0 đổi; test 3.272 / 0 lỗi.
 - PR 3 (voltgent Industrial Range + ô nạp khí cắt): CHƯA LÀM → cần phiên mới, bàn giao `nghiem-thu/pdf-cau-8-ban-giao.md`.
