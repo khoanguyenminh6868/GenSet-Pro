@@ -1,0 +1,97 @@
+# phần pr1-top30: so top 30 9a3b3fed ↔ 471a0e87 (mọi lượt khác nhau)
+lượt	loại	dòng	điểm gốc	điểm nhánh	hạng gốc	hạng nhánh	lý do
+IB2300027073#1	RA top 30	winco|GX160|||RUNNINGWATTS|2,500	167		1		dòng đích bị loại khỏi ứng viên (nhiên liệu)
+
+# phần pr1-fuel: mọi bản ghi đổi fuel (9a3b3fed ↔ 471a0e87)
+NCC	n	loại	model	tổ máy	fuel gốc	fuel nhánh	mức	căn cứ
+winco	1063	engine	GX160	DP3000HR		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1064	engine	GX390RT2X VCT2	DP7500HE-03/D		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1064	alternator	S20W-95	DP7500HE-03/D		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1065	engine	VANGUARD 3864	DP14000VE-03/A		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1065	alternator	ES20F-230	DP14000VE-03/A		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1067	engine	GX630	WL12000HE-03/D		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1067	alternator	S20FS-160	WL12000HE-03/D		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1068	engine	GX630	WL12000HE-03/B		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1068	alternator	S20FS-160	WL12000HE-03/B		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1068	engine	GX630	WL12000HE-03/E		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1068	alternator	S20FS-160	WL12000HE-03/E		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1069	engine	GX630	WL12000HE-04/A		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1069	alternator	ET20F-200	WL12000HE-04/A		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1069	engine	GX630	WL12000HE-17/A		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1069	alternator	ET20F-200	WL12000HE-17/A		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1069	engine	GX630	WL12000HE-18/A		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1069	alternator	ET20F-200	WL12000HE-18/A		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1070	engine	iGX800	WL16000HE-03/A		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1070	alternator	S20F-230	WL16000HE-03/A		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1070	engine	iGX800	WL16000HE-03/B		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1070	alternator	S20F-230	WL16000HE-03/B		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1071	engine	VANGUARD 61G2	WL19000VE-03/A		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1071	alternator	AMC3	WL19000VE-03/A		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1072	engine	VANGUARD 6134	WL22000VE-03/A		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1072	alternator	AME3	WL22000VE-03/A		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1073	engine	VANGUARD 6134	WL22000VE-03/C		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1073	alternator	AME3	WL22000VE-03/C		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1074	alternator	AME3	WL25000VE-03/A		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1075	alternator	AME3	WL25000VE-03/B		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1077	alternator	E1C13M D/2	EC19000VE-03/A		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1078	engine	VANGUARD 6134	EC22000VE-03/B		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1078	alternator	ECP28	EC22000VE-03/B		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1078	engine	VANGUARD 6134	EC22000VE-03/C		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1078	alternator	ECP28	EC22000VE-03/C		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1078	engine	VANGUARD 6134	EC22000VE-04/B		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1078	alternator	ECP28	EC22000VE-04/B		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1078	engine	VANGUARD 6134	EC22000VE-17/B		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1078	alternator	ECP28	EC22000VE-17/B		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1078	engine	VANGUARD 6134	EC22000VE-18/B		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1078	alternator	ECP28	EC22000VE-18/B		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1079	engine	VANGUARD 61G2	EC25000VE-03/A		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+winco	1079	alternator	ECP28	EC25000VE-03/A		gasoline	K	QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng
+liyu-power	101	genset	LY1200AGL/M/H-T			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	101	genset	LY1200AGL/M/H-T1			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	101	genset	LY1200AGL/M/H-WL			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	101	genset	LY1200AGL/M/H-Z			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	101	genset	LY1200AGL/M/H-M			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	101	genset	LY1200AGL/M/H-S			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	101	genset	LY1200AGL/M/H-G			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	101	genset	LY1200AGL/M/H-M1			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	102	genset	LY1600AGL/M/H-T			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	102	genset	LY1600AGL/M/H-T1			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	102	genset	LY1600AGL/M/H-WL			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	102	genset	LY1600AGL/M/H-Z			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	102	genset	LY1600AGL/M/H-M			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	102	genset	LY1600AGL/M/H-S			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	102	genset	LY1600AGL/M/H-G			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	102	genset	LY1600AGL/M/H-M1			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	103	genset	LY2000AGL/M/H-T			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	103	genset	LY2000AGL/M/H-T1			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	103	genset	LY2000AGL/M/H-WL			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	103	genset	LY2000AGL/M/H-Z			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	103	genset	LY2000AGL/M/H-M			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	103	genset	LY2000AGL/M/H-S			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	103	genset	LY2000AGL/M/H-G			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	103	genset	LY2000AGL/M/H-M1			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 低浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	104	genset	LY2616GH-T			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 高浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	104	genset	LY2616GH-T1			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 高浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	104	genset	LY2616GH-W			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 高浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	104	genset	LY2616GH-Z			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 高浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	104	genset	LY2616GH-M			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 高浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	104	genset	LY2616GH-G			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 高浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	104	genset	LY2616GH-M1			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 50Hz | 石油伴生气应用 50Hz | 高浓瓦斯气应用 50Hz | 沼气应用 50Hz | …")
+liyu-power	104	genset	LY2616FF-T			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 60Hz | 石油伴生气应用 60Hz | 高浓瓦斯气应用 60Hz | 沼气应用 60Hz | …")
+liyu-power	104	genset	LY2616FF-T1			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 60Hz | 石油伴生气应用 60Hz | 高浓瓦斯气应用 60Hz | 沼气应用 60Hz | …")
+liyu-power	104	genset	LY2616FF- W			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 60Hz | 石油伴生气应用 60Hz | 高浓瓦斯气应用 60Hz | 沼气应用 60Hz | …")
+liyu-power	104	genset	LY2616FF-Z			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 60Hz | 石油伴生气应用 60Hz | 高浓瓦斯气应用 60Hz | 沼气应用 60Hz | …")
+liyu-power	104	genset	LY2616FF-M			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 60Hz | 石油伴生气应用 60Hz | 高浓瓦斯气应用 60Hz | 沼气应用 60Hz | …")
+liyu-power	104	genset	LY2616FF-G			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 60Hz | 石油伴生气应用 60Hz | 高浓瓦斯气应用 60Hz | 沼气应用 60Hz | …")
+liyu-power	104	genset	LY2616FF-M1			gas	B	tiêu đề cột của chính bảng: mọi cột là khí ("天然气应用 60Hz | 石油伴生气应用 60Hz | 高浓瓦斯气应用 60Hz | 沼气应用 60Hz | …")
+stemac	101	genset	STG80W			gas	T	trang "GruposGeradoresGas.aspx" ghi "Geradores à Gás", "Os produtos STEMAC equipados com motores a gás…"; bảng ghi tiêu hao "*Cons Nm3/h" (tệp nguồn 101.md)
+stemac	101	genset	STG140W			gas	T	trang "GruposGeradoresGas.aspx" ghi "Geradores à Gás", "Os produtos STEMAC equipados com motores a gás…"; bảng ghi tiêu hao "*Cons Nm3/h" (tệp nguồn 101.md)
+stemac	101	genset	STG250W			gas	T	trang "GruposGeradoresGas.aspx" ghi "Geradores à Gás", "Os produtos STEMAC equipados com motores a gás…"; bảng ghi tiêu hao "*Cons Nm3/h" (tệp nguồn 101.md)
+stemac	101	genset	STG340W			gas	T	trang "GruposGeradoresGas.aspx" ghi "Geradores à Gás", "Os produtos STEMAC equipados com motores a gás…"; bảng ghi tiêu hao "*Cons Nm3/h" (tệp nguồn 101.md)
+stemac	101	genset	STG550W			gas	T	trang "GruposGeradoresGas.aspx" ghi "Geradores à Gás", "Os produtos STEMAC equipados com motores a gás…"; bảng ghi tiêu hao "*Cons Nm3/h" (tệp nguồn 101.md)
+stemac	101	genset	STG1068W			gas	T	trang "GruposGeradoresGas.aspx" ghi "Geradores à Gás", "Os produtos STEMAC equipados com motores a gás…"; bảng ghi tiêu hao "*Cons Nm3/h" (tệp nguồn 101.md)
+stemac	101	genset	STG1400W			gas	T	trang "GruposGeradoresGas.aspx" ghi "Geradores à Gás", "Os produtos STEMAC equipados com motores a gás…"; bảng ghi tiêu hao "*Cons Nm3/h" (tệp nguồn 101.md)
+sevenpower-chengdu	106	genset	SP90N			gas	B	tên trang "50Hz 80KW 100KVA Natural Gas Generator …", bảng ghi "| | fuel | — | NG"
+haut-power	102	genset	HT-500			gas	T	tên trang "500kW natural gas generators 625kVA biogas generator"
+grupel	103	genset	GR6500			gasoline	T	tên trang "Portable Gasoline Generator GR6500 | Grupel"
+grupel	107	genset	GR12000			gasoline	T	tên trang "Portable Gasoline Generator GR12000 | Grupel"
