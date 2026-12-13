@@ -53,6 +53,13 @@ NAMING["kaihua-genset"] = byFile;
 NAMING["landtop-fuzhou"] = (file) => { const b = byFile(file); return { ...b, fits: (g) => b.fits(g) || (/^[A-Za-z0-9]{10}\.pdf$/.test(file) && !/^LTP/i.test(file)) }; };
 NAMING["voltgent"] = byFile;
 NAMING["pauway-tianjin"] = byFile;
+// PDF đợt 2: long-gen "CATALOGUE-GENSET-LGFS-187.pdf" names the set (byFile); mecca "MC110YT+Generator+Set+Technical+Data-….pdf" too.
+// uleengen names a power and an engine make ("100KVA-Cummins-diesel-generator-specification.pdf"), never the set: the sheet's own
+// text names it (the reader's "| GENERATOR | UC100GFS"). `fits` gets the set and the engine only: it checks the file name's shape;
+// that the file's power and engine make are the sheet's is checked on every stored sheet by pdf-dot-2.test.mjs.
+NAMING["long-gen"] = (file) => byFile(file.replace(/^CATALOGUE-GENSET-/i, ""));
+NAMING["mecca-power"] = byFile;
+NAMING["uleengen"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^\d+(\.\d+)?(KVA|KW)-[A-Za-z]+-diesel-generator-(specification|silent|standby)\.pdf$/i.test(file) });
 const ORDER = ["ST", "LE", "LI", "MC", ""];
 // The web rows of the supplier (cn/<id>.json, its tables other than the sheets read now): for each set, the engines and the
 // frequencies they are written with. A sheet is kept only for a set the web names with the SAME engine (keyOf) and, when the
