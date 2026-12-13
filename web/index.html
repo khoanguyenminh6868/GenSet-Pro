@@ -4714,7 +4714,17 @@ let gsStamp = null;
 const gsStampOf = () => (gsStamp ||= Promise.all([window.genbidSpecStdMeta ? window.genbidSpecStdMeta(false) : null, window.genbidReaderHashes ? window.genbidReaderHashes(window.GenbidSpecStd.WEB_READERS) : null]));
 // Vẽ lại chi tiết đang mở (giữ chỗ cuộn) khi một phần của nó tải xong.
 // Doc bộ phận dùng chung giữa các tổ máy: vẽ lại bất kỳ chi tiết nào đang mở (id chỉ để đọc mã).
-const gsRedraw = (id) => { if ($("#catBody") && catView.kind === "genset" && catView.open && id) { const sc = $("#catBody .mscroll"), top = sc ? sc.scrollTop : 0; renderCatalog(); const sc2 = $("#catBody .mscroll"); if (sc2) sc2.scrollTop = top; } };
+// Nhiều doc xong cùng lúc (kho trên máy: doc tổ máy + 5–7 doc bộ phận đọc chung một lượt) → MỘT lần vẽ, ngay sau khi mọi phần
+// của lượt đó xong (vi tác vụ, không chờ khung hình).
+let gsRedrawAt = false;
+const gsRedraw = (id) => {
+  if (!id || gsRedrawAt) return;
+  gsRedrawAt = true;
+  queueMicrotask(() => {
+    gsRedrawAt = false;
+    if ($("#catBody") && catView.kind === "genset" && catView.open) { const sc = $("#catBody .mscroll"), top = sc ? sc.scrollTop : 0; renderCatalog(); const sc2 = $("#catBody .mscroll"); if (sc2) sc2.scrollTop = top; }
+  });
+};
 
 // ---------- Bản chuẩn của tab Tổ máy giữ trên máy (to-may-hien-ngay, điều phối 13/12/2026) ----------
 // Khoa: "mỗi lần vào từng tổ máy thì phải tải lại data mất vài giây". IndexedDB "genbid-specstd" (xoá cùng các kho khác khi
@@ -4753,7 +4763,28 @@ const gsStore = (() => {
   }) : undefined));
   return {
     get: (id) => tx("doc", "readonly", (s) => s.get(id)),
-    put: (rows) => tx("doc", "readwrite", (s) => { for (const r of rows) if (r.doc && r.hash !== "gone") s.put({ hash: r.hash, doc: r.doc }, r.id); else s.delete(r.id); }),
+    // Nhiều doc trong MỘT giao dịch → { id: bản ghi | null } (undefined khi kho hỏng).
+    getMany: (ids) => db().then((d) => (d ? new Promise((res) => {
+      try {
+        const t = d.transaction("doc", "readonly"), st = t.objectStore("doc"), out = {};
+        for (const id of ids) { const q = st.get(id); q.onsuccess = () => { out[id] = q.result ?? null; }; }
+        t.oncomplete = () => res(out);
+        t.onerror = t.onabort = () => res(undefined);
+      } catch { res(undefined); }
+    }) : undefined)),
+    // Doc tổ máy của một NCC lưu MỖI MODEL một bản ghi "genset:<NCC>|<khoá model>" (mở một tổ máy chỉ đọc model đó: doc cả NCC tới
+    // ~1,5 MB, đọc + chép cấu trúc mất hàng chục ms); doc mới của NCC thay HẾT các model cũ của nó.
+    put: (rows) => tx("doc", "readwrite", (s) => {
+      for (const r of rows) {
+        const live = r.doc && r.hash !== "gone";
+        if (r.id.startsWith("genset:")) {
+          const pre = r.id + "|";
+          s.delete(IDBKeyRange.bound(pre, pre + "\uffff"));
+          if (live) for (const [k, m] of Object.entries(r.doc.models || {})) s.put({ hash: r.hash, doc: m }, pre + k);
+        } else if (live) s.put({ hash: r.hash, doc: r.doc }, r.id);
+        else s.delete(r.id);
+      }
+    }),
     state: () => tx("meta", "readonly", (s) => s.get("sync")),
     setState: (v) => tx("meta", "readwrite", (s) => s.put(v, "sync")),
     drop: () => { gsCache = { at: null }; open = null; try { indexedDB.deleteDatabase("genbid-specstd"); } catch {} },
@@ -4810,13 +4841,13 @@ function gsStdOf(r) {
   const m = gsStd.get(r.id);
   if (m && !(m instanceof Promise)) return m;
   if (m) return { st: "loading", quiet: m.quiet };
-  const hit = gsCached(`genset:${r.sid}`);
+  const hit = gsCached(`genset:${r.sid}|${r.key}`);
   const run = (async () => {
     // Kho trên máy đủ cho dấu đang dùng: 0 yêu cầu mạng (dấu đã đọc lúc vào tab).
     if (hit) {
       const x = await hit;
       if (x !== undefined) {
-        const md = x?.doc?.models?.[r.key];
+        const md = x?.doc;
         const doc = md ? { id: `genset:${r.sid}`, hash: x.hash, key: r.key, model: md.model ?? null, fields: md.fields || {}, via: "cache" } : null;
         gsStd.set(r.id, { st: doc ? "ok" : "none", doc, meta: gsCache.meta, readers: gsCache.readers, moved: false });
         return gsRedraw(r.id);
@@ -4847,6 +4878,15 @@ function gsStdOf(r) {
 function gsWarmRow(r) {
   if (!r) return;
   gsSync();
+  // Kho đủ: đọc chung một lượt mọi doc chi tiết cần (doc tổ máy của model + bộ phận + mọi khoá có thể là doc BĐK).
+  if (gsCache.at) {
+    const ctl = r.controllers.flatMap((c) => (c.models || []).flatMap((m) => window.GenbidSpecStd.ctlDocCandidates(m.key, gsCtlKeys()).map((k) => `controller:${k}`)));
+    const ids = [...new Set([`genset:${r.sid}|${r.key}`, ...gsPartsOf(r).map((p) => `${p.part}:${p.key}`), ...ctl])].filter((id) => !gsMem.has(id));
+    if (ids.length) {
+      const all = gsStore.getMany(ids).then((x) => x, () => undefined);
+      for (const id of ids) gsMem.set(id, all.then((x) => (x === undefined ? undefined : x[id] ?? null)));
+    }
+  }
   gsStdOf(r);
   for (const p of gsPartsOf(r)) gsPartStdOf(p.part, p.key, r.id);
   const keys = gsCtlKeys();

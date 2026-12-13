@@ -42,9 +42,11 @@ async function openTimed(page, mobile = false) {
   const tr = page.locator(`#catList tr[data-catitem="${R.id}"]`);
   await expect(tr).toBeVisible();
   return page.evaluate((id) => new Promise((res) => {
+    // window.__spun: có vòng chờ (.loading) hiện ở bất kỳ khung hình nào giữa lúc bấm và lúc đủ số.
     const t0 = performance.now();
+    window.__spun = false;
     document.querySelector(`#catList tr[data-catitem="${CSS.escape(id)}"] .hlname`).click();
-    const tick = () => (document.querySelector("#catBody dl.tmkv") && document.querySelector("#catBody .tmctl .ctlsec") ? res(Math.round(performance.now() - t0)) : performance.now() - t0 > 30000 ? res(-1) : requestAnimationFrame(tick));
+    const tick = () => { if (document.querySelector("#catBody .loading")) window.__spun = true; return document.querySelector("#catBody dl.tmkv") && document.querySelector("#catBody .tmctl .ctlsec") ? res(Math.round(performance.now() - t0)) : performance.now() - t0 > 30000 ? res(-1) : requestAnimationFrame(tick); };
     tick();
   }), R.id);
 }
@@ -73,7 +75,7 @@ test("lần đầu: đồng bộ nền khi vào tab, danh sách không chờ; b�
   expect(t).toBeLessThan(DELAY * 3.5);
 });
 
-test("lần hai và sau F5: kho trên máy, 0 yêu cầu mạng khi mở, < 100 ms; lần đăng sau chỉ tải doc đổi", async ({ page }) => {
+test("lần hai và sau F5: kho trên máy, 0 yêu cầu mạng, không vòng chờ khi mở; lần đăng sau chỉ tải doc đổi", async ({ page }) => {
   test.setTimeout(240000);
   await page.goto("/#to-may");
   await listReady(page);
@@ -92,7 +94,9 @@ test("lần hai và sau F5: kho trên máy, 0 yêu cầu mạng khi mở, < 100 
   expect(c.genset - before.genset).toBe(0);
   expect(c.part - before.part).toBe(0);
   expect(t).toBeGreaterThan(0);
-  expect(t).toBeLessThan(100);
+  expect(await page.evaluate(() => window.__spun)).toBe(false); // không vòng chờ
+  // Không chờ mạng: một yêu cầu bất kỳ đã tốn DELAY. Số thật in ở dòng trên (một worker: 17–79 ms; CI chạy song song chậm hơn).
+  expect(t).toBeLessThan(DELAY);
   await expect(page.locator(".tmctl").first()).toContainText("Datasheet của Deep Sea");
   await shot(page, "hien-ngay-sau-f5-may-tinh.png");
   // Lượt đăng mới (dấu khác, một doc tổ máy đổi): chỉ tải dòng sau con trỏ.
@@ -176,7 +180,8 @@ test.describe("điện thoại 390", () => {
     const t = await openTimed(page, true);
     console.log(`điện thoại sau F5: ${t} ms`);
     expect(t).toBeGreaterThan(0);
-    expect(t).toBeLessThan(100);
+    expect(await page.evaluate(() => window.__spun)).toBe(false);
+    expect(t).toBeLessThan(DELAY);
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
     await shot(page, "hien-ngay-sau-f5-dien-thoai.png");
   });
