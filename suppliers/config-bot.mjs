@@ -4062,8 +4062,9 @@ HSMT đòi THƯƠNG HIỆU ${GROUP_NAME[origin]}, không nói nơi sản xuất 
     : "Không giới hạn xuất xứ động cơ (HSMT không đòi G7 / G20). Gợi ý cả cấu hình động cơ hãng Trung Quốc (Weichai, Yuchai, SDEC...) lẫn động cơ hãng nước khác; cấu hình động cơ hãng Trung Quốc đáp ứng HSMT tốt hơn hoặc ngang cấu hình động cơ hãng nước khác thì xếp trước (Khoa, 2026-11-05). Code xếp lại theo kết quả kiểm tra."
       + (grp ? `\nNhà cung cấp (Khoa, 2026-11-10): HSMT không đòi G7 / G20 nên chỉ gợi ý nhà cung cấp ĐẶT TẠI TRUNG QUỐC (quốc gia CN trong catalog.md) có động cơ, đầu phát, bộ điều khiển phù hợp với HSMT; các bộ phận đó có thể là hãng Trung Quốc hoặc hãng nước khác (Cummins, Perkins, Stamford, Leroy-Somer, Deep Sea, ComAp, SmartGen...) do nhà cung cấp Trung Quốc chào. Code đã bỏ dòng của ${offGroup} nhà cung cấp ngoài Trung Quốc khỏi catalog.md và sẽ bỏ họ (cùng cấu hình lấy từ dòng bảng của họ) khỏi kết quả. Khi tìm trên internet (bước 4) cũng chỉ lấy nhà cung cấp / nhà máy tổ máy ở Trung Quốc, ghi \`country\` "CN" trong newCatalog.json.` : ""), "",
     // Đồng bộ thương hiệu (Khoa, 2026-11-06): read by code, checked by code from the makes of each configuration.
-    ...(sync ? [`## Đồng bộ thương hiệu: HSMT đòi ít nhất ${sync.need}/${sync.parts.length} bộ phận (${sync.parts.map((p) => SYNC_VI[p]).join(", ")}) do chính hãng sản xuất tổ máy làm ra`,
+    ...(sync ? [`## Đồng bộ thương hiệu: HSMT đòi ${syncText(sync).replace(/^Ít nhất/, "ít nhất")}`,
       `HSMT ghi: "${sync.text}"`,
+      ...(sync.of === "parts" ? ["Câu này chỉ đòi các bộ phận cùng hãng VỚI NHAU, không đòi hãng tổ máy (Khoa 13/12/2026): cấu hình của xưởng lắp ráp, kể cả xưởng Trung Quốc, có các bộ phận đó cùng một hãng là ĐẠT; không cần tổ máy chính hãng."] : []),
       `Code tự ghi yêu cầu "${SYNC_ITEM}" và kiểm tra nó cho từng cấu hình theo hãng của động cơ, đầu phát, bộ điều khiển và hãng tổ máy (đừng tự viết check này). Ghi "make" của từng bộ phận khi nguồn ghi. Cấu hình lắp ráp từ động cơ, đầu phát, bộ điều khiển của các hãng khác nhau (vd. động cơ Cummins + đầu phát Nianfeng/Stamford + SmartGen do một xưởng Trung Quốc lắp) là KHÔNG ĐẠT. Ưu tiên tổ máy của chính hãng làm ra cả động cơ và đầu phát / bộ điều khiển (Cummins: động cơ Cummins + đầu phát Stamford/Cummins + PowerCommand; Caterpillar/Perkins/FG Wilson/Olympian; Kohler/SDMO; MTU; Mitsubishi; Denyo...). Khi catalog.md không có cấu hình nào đạt yêu cầu này thì làm bước 4 (tìm trên internet) để tìm một tổ máy chính hãng đạt.`, ""] : []),
     // Tổ máy HSMT nêu đích danh (Khoa 2026-11-12, named-genset.mjs): the named model first, the others equivalents.
     ...(namedG ? [`## Tổ máy HSMT nêu đích danh: ${[namedG.makeRaw || namedG.make, namedG.models.join(" / ")].filter(Boolean).join(" ")}${namedG.makeRaw && namedG.make && namedG.makeRaw !== namedG.make ? ` (hãng ${namedG.make})` : ""}`,
@@ -7193,7 +7194,10 @@ export const NO_CONTROLLER = "Bộ điều khiển của cấu hình";
 export const SYNC_ITEM = "Đồng bộ thương hiệu";
 const SYNC_VI = { engine: "động cơ", alternator: "đầu phát", controller: "bộ điều khiển" };
 const isSyncItem = (s) => norm(s || "") === norm(SYNC_ITEM) || (/đồng\s*bộ|cùng\s*(một\s*)?(hãng|thương\s*hiệu|nhãn\s*hiệu|nhà\s*sản\s*xuất)/i.test(s || "") && !/h[oò][àa]\s*đồng\s*bộ|kiểm\s*định|phiếu/i.test(s || ""));
-const syncText = (s) => `Ít nhất ${s.need}/${s.parts.length} bộ phận (${s.parts.map((p) => SYNC_VI[p]).join(", ")}) do chính hãng sản xuất tổ máy làm ra`;
+// A clause that asks only the parts to be of one make among themselves (brandSyncOf `of` "parts"; Khoa 13/12/2026: "Không yêu cầu về
+// hãng tổ máy thì xưởng TQ vẫn ok"): the parts of one make, whoever sells or assembles the set.
+const syncText = (s) => (s.of === "parts" ? `Ít nhất ${s.need}/${s.parts.length} bộ phận (${s.parts.map((p) => SYNC_VI[p]).join(", ")}) cùng một hãng (HSMT không đòi hãng tổ máy)`
+  : `Ít nhất ${s.need}/${s.parts.length} bộ phận (${s.parts.map((p) => SYNC_VI[p]).join(", ")}) do chính hãng sản xuất tổ máy làm ra`);
 export function syncCheck(sync, fam, makers = [], models = {}) {
   const parts = sync.parts, need = sync.need, known = parts.filter((p) => fam[p]), unknown = parts.length - known.length;
   const offered = parts.map((p) => `${SYNC_VI[p]} ${models[p] ? `${models[p]} ` : ""}(${fam[p] ? `hãng ${fam[p]}` : "chưa rõ hãng"})`).join(", ");
@@ -7203,6 +7207,12 @@ export function syncCheck(sync, fam, makers = [], models = {}) {
   // The rows of a merged requirement (brandSyncOf `rows`) all, joined " ‖ " as in `sync.text` (soát #1529 N3; a byCode check:
   // its quote is not looked up in the HSMT as one piece).
   const out = { item: SYNC_ITEM, requirement: syncText(sync), hsmtQuote: sync.rows?.length > 1 ? sync.rows.join(" ‖ ") : sync.quote, offered, part: "genset", level: "core", byCode: true };
+  // Only the parts among themselves: the families of the parts decide, the supplier (an assembler in China too) does not.
+  if (sync.of === "parts") {
+    if (best >= need) return { ...out, status: "met", note: `Code ghi: ${best}/${parts.length} bộ phận cùng hãng ${top}; HSMT chỉ đòi các bộ phận cùng hãng với nhau, không đòi hãng tổ máy.` };
+    if (best + unknown < need) return { ...out, status: "not_met", note: `Code ghi: ${known.length === parts.length ? "các bộ phận thuộc" : "các bộ phận đã rõ hãng thuộc"} ${new Set(known.map((p) => fam[p])).size} hãng khác nhau, không hãng nào có đủ ${need}/${parts.length} bộ phận.` };
+    return { ...out, status: "unclear", note: `Code ghi: chưa rõ hãng của ${parts.filter((p) => !fam[p]).map((p) => SYNC_VI[p]).join(", ")}${best ? ` (đã rõ: ${known.map((p) => `${SYNC_VI[p]} ${fam[p]}`).join(", ")})` : ""}; HSMT chỉ đòi các bộ phận cùng hãng với nhau.` };
+  }
   // makers: [{ name, fam }] the genset may be of (fam null: an assembler, whose own parts can only be the unknown ones).
   const byMaker = makers.map((m) => ({ ...m, n: m.fam ? count(m.fam) : 0 })).sort((a, b) => b.n - a.n)[0];
   if (byMaker && byMaker.fam && byMaker.n >= need) return { ...out, status: "met", note: `Code ghi: tổ máy ${byMaker.fam}, ${byMaker.n}/${parts.length} bộ phận cùng hãng ${byMaker.fam}.` };
@@ -7250,8 +7260,10 @@ export function syncRowVerdict(sync, oem, { e, a = null, s = null, ctl = [], alt
     // Every row of a merged requirement (brandSyncOf `rows`, soát #1525 L2), not its first only.
     const said = sync.rows?.length > 1 ? sync.rows.map(cut).join(" ‖ ") : cut(sync.quote);
     if (v.status === "not_met") { out.off = true; out.why.push(`trái câu đồng bộ thương hiệu HSMT${said ? ` "${said}"` : ""}: ${v.note.replace(/^Code ghi: /, "")} Xếp sau.`); }
-    else if (unsure) out.why.push(`đồng bộ thương hiệu cần xác nhận (hồ sơ ${who} mang tên hãng ${supplierFamily(s, true)}, chưa rõ là chính hãng hay xưởng lắp ráp)`);
+    // (a clause of the parts only does not ask who made the set: whether the supplier is the make or an assembler does not matter)
+    else if (unsure && sync.of !== "parts") out.why.push(`đồng bộ thương hiệu cần xác nhận (hồ sơ ${who} mang tên hãng ${supplierFamily(s, true)}, chưa rõ là chính hãng hay xưởng lắp ráp)`);
     else if (v.status === "unclear") out.why.push(`đồng bộ thương hiệu cần xác nhận: ${v.note.replace(/^Code ghi: /, "")}`);
+    else if (v.status === "met" && sync.of === "parts") out.why.push(`đạt câu đồng bộ thương hiệu HSMT${said ? ` "${said}"` : ""}: ${v.note.replace(/^Code ghi: /, "")}`);
   }
   if (oem) {
     const q = `trái câu HSMT "${cut(oem.clause || oem.quote)}"`;

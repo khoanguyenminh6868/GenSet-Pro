@@ -274,6 +274,39 @@
     const hit = (r, { p, trig, after }) => { if (after) return false; const m = p.match(r); return !!m && (trig || !SYNC_OTHER.test(p.slice(m.index))); };
     return SYNC_PARTS.filter(([, r]) => pieces.some((x) => hit(r, x))).map(([k]) => k);
   }
+  // Whose make the clause asks (Khoa 13/12/2026: "Không yêu cầu về hãng tổ máy thì xưởng TQ vẫn ok"): "genset" when it ties the
+  // parts to the genset's maker ("cùng hãng với tổ máy", "do hãng sản xuất tổ máy sản xuất", "chính hãng", parts "thiết kế, sản
+  // xuất và lắp ráp bởi một nhà sản xuất" — the set is assembled by that maker), "unclear" when the only word is "máy phát
+  // (điện)" (the set or its alternator: "cùng nhà sản xuất máy phát điện"), else "parts": the parts of one make among themselves
+  // ("Động cơ và đầu phát đồng bộ cùng một thương hiệu sản xuất"), an assembler meets it with parts of one make. `at` / `len`: the
+  // trigger in `seg`. "Đồng bộ 2/3" (SYNC_N) and the rows merged by SYNC_GENSET are "genset".
+  // The set: "tổ máy", a genset; "máy phát (điện)" is the set only beside an "đầu phát" of its own (else it is the alternator:
+  // "Máy phát điện và động cơ … cùng một hãng", Khoa 13/12/2026).
+  const SET_W = String.raw`(?:tổ\s*máy(?:\s*phát(?:\s*điện)?)?|gen-?set|generator\s*set)`, GEN_W = String.raw`máy\s*phát(?:\s*điện)?`;
+  const SYNC_SET_MAKER = new RegExp(String.raw`chính\s*hãng|(?:hãng|nhà)\s*(?:sản\s*xuất|chế\s*tạo)\s*(?:của\s*)?${SET_W}`, "i");
+  function syncOfWhom(seg, at, len) {
+    // Over the whole sentence: the trigger is often the row's label ("Tính đồng bộ thương hiệu: …", "Đồng bộ thương hiệu: 2 trong 3 bộ
+    // phận chính (…) phải cùng thương hiệu của tổ máy phát điện", IB2600448676), the words that tell are past it.
+    // Not the genset maker's website ("thông tin có trên website nhà sản xuất tổ máy": where the brand is shown; listed below).
+    const site = seg.replace(new RegExp(String.raw`website\s*(?:của\s*)?(?:hãng|nhà)\s*(?:sản\s*xuất)?\s*(?:${SET_W}|${GEN_W})`, "gi"), " ");
+    const alt = /đầu\s*phát|củ\s*phát|alternator/i.test(seg), setOr = alt ? `(?:${SET_W}|${GEN_W})` : SET_W, before = site.slice(0, at);
+    const has = (re) => new RegExp(re, "i").test(site);
+    // the genset's maker named; the parts "the same as / of the set" ("cùng hãng sản xuất với tổ máy", "cùng thương hiệu của tổ máy");
+    // the set one item of the list made by one maker ("Toàn bộ tổ máy, động cơ, đầu phát đều được sản xuất bởi một hãng", "Máy phát
+    // điện, động cơ, đầu phát, … cùng một thương hiệu"); the set right before the trigger ("Tổ máy đồng bộ cùng một nhà sản xuất").
+    if (SYNC_SET_MAKER.test(site) || has(String.raw`(?:cùng|đồng\s*bộ)[^,;.]{0,40}?(?:với|của|theo)\s+[^,;.]{0,30}?${SET_W}`)) return "genset";
+    // (an item of the list of parts: next to "động cơ / đầu phát / bộ điều khiển", not "Cấu hình tổ máy, tiêu chuẩn" of a label)
+    const PART_W = String.raw`(?:động\s*cơ|đầu\s*phát|(?:bộ|bảng|hệ\s*thống)\s*điều\s*khiển)`;
+    if (has(String.raw`(?:^|[\s,:(])${setOr}\s*(?:,|và\b)\s*${PART_W}|${PART_W}[^,;.:]{0,20}?(?:,|và\b)\s*${SET_W}\s*(?:,|và\b|đều|cùng|đồng\s*bộ)`) || new RegExp(String.raw`${SET_W}(?:\s*đồng\s*bộ)?\s*$`, "i").test(before)) return "genset";
+    // Made AND assembled by the one maker ("được thiết kế, sản xuất, lắp ráp bởi cùng một nhà sản xuất", "do một nhà sản xuất duy nhất
+    // thiết kế, sản xuất và lắp ráp"): the set's maker, or only the parts'? Listed, read as before. "… cùng một hãng sản xuất, lắp ráp
+    // tổng thành" (IB2400299108: the parts' make, then the set assembled) is not this.
+    if (has(String.raw`lắp\s*ráp[^;.]{0,60}?(?:bởi|do|từ)\s*(?:cùng\s*)?(?:một|01|1)\s*(?:hãng|nhà\s*sản\s*xuất)|(?:bởi|do|từ)\s*(?:cùng\s*)?(?:một|01|1)\s*(?:hãng|nhà\s*sản\s*xuất)[^;.]{0,40}?(?:thiết\s*kế|sản\s*xuất|chế\s*tạo)\s*(?:và\s*)?lắp\s*ráp|(?:thiết\s*kế|sản\s*xuất|chế\s*tạo)\s*(?:,\s*\S+\s*)*(?:và\s*)?lắp\s*ráp\s*(?:đồng\s*bộ\s*)?(?:bởi|do|từ)`) || seg !== site) return "unclear";
+    // "máy phát (điện)" where the set or the alternator may be meant ("cùng nhà sản xuất máy phát điện", "Thiết bị máy phát được đồng
+    // bộ từ một nhà sản xuất"), "cùng nhãn hiệu với nhà sản xuất" (whose?): listed, read as before (the set's).
+    if (has(String.raw`(?:hãng|nhà)\s*(?:sản\s*xuất|chế\s*tạo)\s*(?:của\s*)?${GEN_W}|(?:cùng|đồng\s*bộ)[^,;.]{0,40}?(?:với|của|theo)\s+[^,;.]{0,30}?${GEN_W}|(?:với|của)\s*(?:hãng|nhà\s*sản\s*xuất)\s*(?:$|[,;.)])`) || new RegExp(String.raw`${GEN_W}(?:\s*được)?(?:\s*đồng\s*bộ)?\s*$`, "i").test(before)) return "unclear";
+    return "parts";
+  }
   const lastStop = (s, at) => { let k = s.lastIndexOf(". ", at); while (k > 0 && s[k - 1] === ".") k = k > 1 ? s.lastIndexOf(". ", k - 2) : -1; return k; };
   const nextStop = (s, at) => { let k = s.indexOf(". ", at); while (k > 0 && s[k - 1] === ".") k = s.indexOf(". ", k + 1); return k; };
   function brandSyncOf(text) {
@@ -345,7 +378,7 @@
         }
         const quote = lines[i].trim();
         if (quote.length < 8) continue;
-        return { need: Math.min(need, parts.length), parts, quote, text: seg.trim().slice(0, 400) };
+        return { need: Math.min(need, parts.length), parts, quote, text: seg.trim().slice(0, 400), of: re === SYNC_N ? "genset" : syncOfWhom(seg, at - from, m[0].length) };
        }
       }
     }
@@ -357,7 +390,7 @@
       const parts = SYNC_PARTS.map(([p]) => p).filter((p) => list.some((s) => s.part === p));
       if (parts.length < 2) continue;
       const one = parts.map((p) => list.find((s) => s.part === p));
-      return { need: parts.length, parts, quote: one[0].quote, text: one.map((s) => s.text).join(" ‖ ").slice(0, 400), rows: one.map((s) => s.quote) };
+      return { need: parts.length, parts, quote: one[0].quote, text: one.map((s) => s.text).join(" ‖ ").slice(0, 400), rows: one.map((s) => s.quote), of: "genset" };
     }
     return null;
   }
