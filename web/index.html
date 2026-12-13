@@ -4726,14 +4726,21 @@ const gsRedraw = (id) => { if ($("#catBody") && catView.kind === "genset" && cat
 // model như trước (song song).
 const gsStore = (() => {
   let open = null;
-  const db = () => (open ||= new Promise((res) => {
+  // Kho thiếu store (một trang khác / công cụ mở tên này trước mà không tạo store): mở lại ở phiên bản kế để tạo.
+  const openAt = (v, res) => {
     try {
-      const r = indexedDB.open("genbid-specstd", 1);
-      r.onupgradeneeded = () => { r.result.createObjectStore("doc"); r.result.createObjectStore("meta"); };
-      r.onsuccess = () => { const d = r.result; d.onversionchange = () => { d.close(); open = null; gsCache = { at: null }; }; res(d); };
+      const r = v ? indexedDB.open("genbid-specstd", v) : indexedDB.open("genbid-specstd");
+      r.onupgradeneeded = () => { for (const n of ["doc", "meta"]) if (!r.result.objectStoreNames.contains(n)) r.result.createObjectStore(n); };
+      r.onsuccess = () => {
+        const d = r.result;
+        if (!d.objectStoreNames.contains("doc") || !d.objectStoreNames.contains("meta")) { const nv = d.version + 1; d.close(); return v ? res(null) : openAt(nv, res); }
+        d.onversionchange = () => { d.close(); open = null; gsCache = { at: null }; };
+        res(d);
+      };
       r.onerror = r.onblocked = () => res(null);
     } catch { res(null); }
-  }));
+  };
+  const db = () => (open ||= new Promise((res) => openAt(0, res)));
   // → kết quả (null khi không có), undefined khi kho hỏng / không mở được.
   const tx = (store, mode, f) => db().then((d) => (d ? new Promise((res) => {
     try {

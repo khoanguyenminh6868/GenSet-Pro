@@ -48,7 +48,7 @@ async function openTimed(page, mobile = false) {
     tick();
   }), R.id);
 }
-const syncAt = (page) => page.evaluate(() => new Promise((res) => { try { const r = indexedDB.open("genbid-specstd"); r.onsuccess = () => { try { const g = r.result.transaction("meta").objectStore("meta").get("sync"); g.onsuccess = () => { r.result.close(); res(g.result?.at || null); }; g.onerror = () => res(null); } catch { r.result.close(); res(null); } }; r.onerror = () => res(null); } catch { res(null); } }));
+const syncAt = (page) => page.evaluate(() => new Promise((res) => { try { const r = indexedDB.open("genbid-specstd"); r.onupgradeneeded = () => r.transaction.abort(); /* chưa có: đừng tạo kho rỗng thay trang */ r.onsuccess = () => { try { const g = r.result.transaction("meta").objectStore("meta").get("sync"); g.onsuccess = () => { r.result.close(); res(g.result?.at || null); }; g.onerror = () => res(null); } catch { r.result.close(); res(null); } }; r.onerror = () => res(null); } catch { res(null); } }));
 const synced = (page) => expect.poll(() => syncAt(page), { timeout: 60000 }).toBeTruthy();
 
 test("dữ liệu thử", () => {
@@ -152,6 +152,15 @@ test("hết quyền giữa chừng (401): kho bị xoá khỏi máy; shim.js xo�
   await expect.poll(() => page.evaluate(async () => (await indexedDB.databases()).map((d) => d.name).includes("genbid-specstd")), { timeout: 30000 }).toBe(false);
   const shim = fs.readFileSync(path.join(ROOT, "web", "shim.js"), "utf8");
   expect(shim).toMatch(/wipe: \(\) => \{ for \(const n of \[[^\]]*"genbid-specstd"/);
+});
+
+test("kho trùng tên bị mở trước mà không có store (công cụ khác / bản cũ): trang mở lại ở phiên bản kế và đồng bộ được", async ({ page }) => {
+  test.setTimeout(180000);
+  await page.addInitScript(() => { try { const r = indexedDB.open("genbid-specstd"); r.onsuccess = () => r.result.close(); } catch {} });
+  await page.goto("/#to-may");
+  await listReady(page);
+  await synced(page);
+  expect(await page.evaluate(async () => (await indexedDB.databases()).find((d) => d.name === "genbid-specstd")?.version)).toBeGreaterThan(1);
 });
 
 test.describe("điện thoại 390", () => {
