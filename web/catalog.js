@@ -2814,7 +2814,7 @@
         // one, "| Model | 1 5 GF | Model | F3L912D |"): which code is which part is not known from a row (chat-luong-3 LROW).
         if (cells.some((c) => /^(型号|model|机组型号|type)$/i.test(c))) { note(t, ti, ri, "dòng là cặp nhãn | giá trị", line); return; }
         const rowText = raw.join(" ");
-        const freq = tailHz || freqIn(rowText) || tFreq;
+        const freq = tailHz || freqIn(rowText) || (captionBoth(s, t0, line) ? freqIn(headerText + " " + title) : tFreq);
         let gi = -1, ei = -1, ai = -1;
         if (engineTable) ei = codes[0];
         else {
@@ -3114,8 +3114,105 @@
     ["mecca-power", 188, "| MC41M | 41 | 33 | 37.5 | 30 | 4BTA3.9-GM47 | 47 | 12.0 | 4L | 3.9 | 1750*750*1130 | 850", "| CUMMINS Marine Series 50HZ 400/230 V 41-1100KVA"],
     ["mecca-power", 190, "| CCFJ-20 | 28 | 22 | 25 | 20 | 4BTA3.9-GM47 | 12 | 4L | 3.9 | E | 1670*850*1270 | 800", "| DCEC Cummins Marine Diesel Generator Set 50HZ 430/230V 20-132KW"],
     ["mecca-power", 190, "| CCFJ-150 | 206 | 165 | 188 | 150 | NT855-D(M) | 47 | 6L | 14 | E | 2760*1000*1790 | 2700", "| CCEC Cummins Marine Diesel Generator Set 50HZ 400/230V 150-1500KW"],
+    // web-dot-5 PR 1 (điều phối 13/12/2026, Khoa duyệt đợt 5): walter-yangzhou "| 50HZ" / "| 60 HZ" và ettes-power "| … (50Hz, 1500rpm)"
+    // là dòng một ô ngay trên tiêu đề bảng (giữa chỉ có dòng bảng). Bỏ, không đưa vào: ettes n158 "MTU Gensets List (60Hz, 1800rpm)" mà câu
+    // dưới bảng ghi "based on standard ratings of 50Hz/400V", n171 bảng EC-30B6 "(50Hz, 1500rpm)" mà câu dưới ghi "based on 60Hz, 1800rpm"
+    // (trang tự mâu thuẫn: tần số để trống); ettes n196 dòng Hz có nhiều ô (không phải chú thích của bảng).
+    ["walter-yangzhou", 101, "| WET-C2090 | 2090 | 2000 | Cummins | KTA50-G16B | 6200*2300*2550", "| 50HZ"],
+    ["walter-yangzhou", 101, "| WET-YC2063 | 2063 | 1875 | Yuchai | YC16VTD2510-D32 | 5300*2400*2600", "| 60 HZ"],
+    ["walter-yangzhou", 102, "| WET-C1100 | 1100 | 1000 | Cummins | KTA38-G5 | 4400*1800*2400", "| 50HZ"],
+    ["walter-yangzhou", 102, "| WET-CU1038 | 1038 | 938 | Cummins | KTA38-G2B | 4450*1700*2360", "| 60 HZ"],
+    ["walter-yangzhou", 103, "| WET-C500 | 500 | 450 | Cummins | KTA19-G3 | 3400*1400*1900", "| 50HZ"],
+    ["walter-yangzhou", 103, "| WET-CU525 | 525 | 500 | Cummins | QSZ13-G3 | 3100*1250*1850", "| 60 HZ"],
+    ["walter-yangzhou", 104, "| WET-C215 | 215 | 200 | Cummins | 6CTAA8.3-G2 | 2600*900*1560", "| 50HZ"],
+    ["walter-yangzhou", 104, "| WET-CU209 | 209 | 190 | Cummins | 6CTA8.3-G2 | 2500*900*1560", "| 60 HZ"],
+    ["walter-yangzhou", 105, "| WET-C30 | 30 | 27 | Cummins | 4B3.9-G2 | 1800*850*1300", "| 50HZ"],
+    ["walter-yangzhou", 105, "| WET-CU28 | 28 | 25 | Cummins | 4B3.9-G11 | 1900*800*1400", "| 60 HZ"],
+    ["walter-yangzhou", 106, "| WET-24 | 30 | 24 | 27 | 22 | 4B3.9-G2 | 1800*850*1300", "| 50HZ"],
+    ["walter-yangzhou", 106, "| WET-22 | 28 | 22 | 25 | 20 | 4B3.9-G11 | 1900*800*1400", "| 60HZ"],
+    ["walter-yangzhou", 107, "| WET-8 | 10 | 8 | 9 | 7 | 403A-11 G1 | 1350*500*1090", "| 50HZ"],
+    ["walter-yangzhou", 107, "| WET-10 | 13 | 10 | 11 | 9 | 403D-11G | 1350*500*1090", "| 60HZ"],
+    ["walter-yangzhou", 108, "| WET-23 | 28.75 | 23 | 25 | 20 | WP2.3D25E200 | 1500*750*1050", "| 50HZ"],
+    ["walter-yangzhou", 109, "| WET-23 | 28.75 | 23 | 25 | 20 | YC4V35-D20 | 1700*650*1000", "| 50HZ"],
+    ["walter-yangzhou", 109, "| WET-22 | 27.5 | 22 | 25 | 20 | YC4V35-D21 | 1400*650*1000", "| 60HZ"],
+    ["walter-yangzhou", 110, "| WET-16 | 20 | 16 | 18.75 | 15 | 4Z2.3-G11 |", "| 50Hz"],
+    ["walter-yangzhou", 110, "| WET-22 | 27.5 | 22 | 25 | 20 | 4Z2.3-G21 | 1800*820*1247", "| 60Hz"],
+    ["walter-yangzhou", 111, "| WET-70 | 87.5 | 70 | 85 | 68 | TAD530GE | 2200*800*1500", "| 50HZ"],
+    ["walter-yangzhou", 112, "| WET-550 | 687.5 | 550 | 625 | 500 | S6R2-PTA-C | 3600*1600*2300", "| 50HZ"],
+    ["walter-yangzhou", 113, "| WET-6 | 8 | 6 | 7 | 5 | SP103NA | 1500*750*1030", "| 50HZ"],
+    ["walter-yangzhou", 113, "| WET-8 | 10 | 8 | 9 | 7 | SP103NE | 1500*750*1050", "| 60HZ"],
+    ["walter-yangzhou", 114, "| CCFJ40YW | 40 | 50 | 50/400 | 4BTA3.9-GM47 | 47/1500 | 4 | 102*102 | 3.9 | 10.02 | 1810*730*1280 | 1000", "| 50HZ"],
+    ["walter-yangzhou", 115, "| CCFJ24JW | 24 | 30 | 50/400 | D226B-3CD | 30/1500 | 3 | 105*120 | 3.117 | 5.52 | 1580*1200*1180 | 1130", "| 50HZ"],
+    ["walter-yangzhou", 115, "| CCFJ24JW | 24 | 30 | 60/440 | D226B-3CD1 | 40/1800 | 3 | 105*120 | 3.117 | 5.52 | 1580*1200*1180 | 1130", "| 60HZ"],
+    ["walter-yangzhou", 115, "| CCFJ350JW | 350 | 437.5 | 50/400 | 6M26CD447E200 | 406/1500 | 6 | 150*150 | 15.9 | 69 | 3500*1500*1800 | 4000", "| 50HZ"],
+    ["walter-yangzhou", 116, "| CCFJ50JW | 50 | 62.5 | 60/480 | 4BTA3.9-GM65 | 65/1800 | 4 | 102*102 | 3.9 | 12.53 | 1740*850*1270 | 850", "| 60HZ"],
+    ["walter-yangzhou", 116, "| CCFJ30JW | 30 | 37.5 | 50/400 | 4BTA3.9-GM47 | 47/1500 | 4 | 102*102 | 3.9 | 6.39 | 1650*850*1270 | 760", "| 50HZ"],
+    ["walter-yangzhou", 116, "| CCFJ40JW | 40 | 50 | 50/400 | B3.9CMII64G | 47/1500 | 4 | 102*102 | 3.9 | 8.8 | 1750*850*1350 | 950", "| 50HZ"],
+    ["walter-yangzhou", 116, "| CCFJ150JW | 150 | 187.5 | 50/400 | NT855-DM | 180/1500 | 6 | 140*152 | 14 | 28.65 | 300*1050*1650 | 2600", "| 50HZ"],
+    ["walter-yangzhou", 2002, "| WET-220 | 275 | 220 | 250 | 200 | YC6MK350L-D20 | 2900*1100*1600", "| 50HZ"],
+    ["walter-yangzhou", 2003, "| WET-200 | 250 | 200 | 237.5 | 190 | WP10D238E200 | 2850*1040*1580", "| 50HZ"],
+    ["ettes-power", 101, "| EM-66B5 | 66 | 93 | E0834LE322 | 80 | 4.L | 4.6 | 36.5% | 45.0% | 81.5% |", "| MAN Biogas Engine Generator & CHP (50Hz, 1500rpm)"],
+    ["ettes-power", 101, "| EM-66B6 | 66 | 93 | E0834LE322 | 80 | 4.L | 4.6 | 36.5% | 45.0% | 81.5% |", "| MAN Biogas Cogeneration & CHP (60Hz, 1800rpm)"],
+    ["ettes-power", 102, "| EJ-300N5 | 300 | 375 | JC15DT | 350 | 6.L | 15 | 37.2 % | 46.5 % | 83.1 % |", "| CNPC Series Natural Gas Engine Generators & CHPs (50Hz, 1000rpm)"],
+    ["ettes-power", 102, "| EJ-300N6 | 300 | 375 | JC15DT | 350 | 6.L | 15 | 37.2 % | 46.5 % | 83.1 % |", "| CNPC Series Natural Gas Engine Generations & CHPs (60Hz, 1200rpm)"],
+    ["ettes-power", 103, "| ※TCG-400N5 | 400 | 404 | TCG3016V08 CG132-8 | 436 | 8.V | 17.5 | 43.1% | 43.6% | 86.7% |", "| MWM Natural Gas Generations & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 103, "| TCG-400N6 | 400 | 427 | TCG3016V8 CG132-8 | 436 | 8.V | 17.5 | 42.1% | 45.0% | 87.1% |", "| MWM Natural Gas Generating Sets & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 104, "| ☆EM-35N5 | 35 | / | E0834E312 | 37 | 4.L | 4.6 | 32.0% | / | / |", "| MAN Natural Gas Generators & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 104, "| EM-50N6 | 50 | 79 | E0834E302 | 62 | 4.L | 4.6 | 34.0% | 49.0% | 83.0% |", "| MAN Natural Gas Generating Sets & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 105, "| EC-30N5 | 30 | 45 | 4BT3.9-G | 45 | 4.L | 3.9 | 32.5 % | 48.7 % | 81.2 % |", "| Cummins Natural Gas Generators & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 105, "| EC-30N6 | 30 | 45 | 4BT3.9-G | 45 | 4.L | 3.9 | 32.5 % | 48.7 % | 81.2 % |", "| Cummins Natural Gas Generators & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 143, "| ET-300 | 220 | 275 | 240 | 300 | 6R1600G10F | 274 | 6.L | TBA | 3120*1180*1800 | 2950 |", "| Models List of MTU Gensets ( 50Hz, 1500rpm)"],
+    ["ettes-power", 143, "| ET-880 | 640 | 800 | 704 | 880 | 12V2000G45 | 780 | 12.V | TBA | 3971*1848*2150 | 5080 |", "| Models List of MTU Gensets (60Hz, 1800rpm)"],
+    ["ettes-power", 144, "| EC-22 | 18 | 20 | 20 | 22 | 4B3.9-G11 | 22/30 | 4.L | 3.9 | 1820*760*1280 | 850 |", "| Models List of Cummins Diesel Gensets (50Hz, 1500rpm)"],
+    ["ettes-power", 144, "| EC-30 | 22 | 28 | 24 | 30 | 4B3.9-G | 30/40 | 4.L | 3.9 | 1820*760*1280 | 876 |", "| Cummins Gensets List (60Hz, 1800rpm)"],
+    ["ettes-power", 145, "| EC-40M5 | 40 | 50 | 4BTA3.9-GM47 | 47/63 | 4.L | 3.9 | 1670x850x1270 | 800 |", "| Models List of Cummins Marine Gensets (50Hz, 1500rpm)"],
+    ["ettes-power", 145, "| EC-40M6 | 40 | 50 | 4BTA3.9-GM65 | 65/87 | 4.L | 3.9 | 1670x850x1270 | 700 |", "| Models List of Cummins Marine Gensets (60Hz, 1800rpm)"],
+    ["ettes-power", 146, "| EP-10 | 7 | 9 | 8 | 10 | 403A-11G1★ | TBA | 3.L | TBA | 1150*500*1100 | 280 |", "| Perinks Gensets List (50Hz, 1500rpm)"],
+    ["ettes-power", 146, "| EP-12 | 9 | 11 | 10 | 12 | 403D-11G ★ | TBA | 3.L | TBA | 1300*690*1320 | 280 |", "| Perinks Gensets List (60Hz, 1800rpm)"],
+    ["ettes-power", 147, "| EC-28 | 20 | 25 | 22 | 28 | 4B3.9-G | 27/36 | 4.L | 3.9 | 1820*760*1280 | 876 |", "| Models List of Cummins Diesel Gensets (50Hz, 1500rpm)"],
+    ["ettes-power", 147, "| EC-30 | 22 | 28 | 24 | 30 | 4B3.9-G | 30/40 | 4.L | 3.9 | 1820*760*1280 | 876 |", "| Cummins Gensets List (60Hz, 1800rpm)"],
+    ["ettes-power", 148, "| EH-130M5 | 130 | 163 | TBD234V6 | 186/249 | 6.V | 10.8 | 2300x1122x1800 | 3000 |", "| Deutz Gensets List (50Hz, 1500rpm)"],
+    ["ettes-power", 148, "| EH-180M6 | 180 | 225 | TBD234V6 | 222/297 | 6.V | 10.8 | 2300x1122x1800 | 3000 |", "| Deutz Gensets List (60Hz, 1800rpm)"],
+    ["ettes-power", 159, "| ES-750 | 546 | 682 | 600 | 750 | S6R2-PTA-C | 635 | 6.L | TBA | 3560*1420*2050 | 5150 |", "| Models List of Mitsubishi Gensets (50Hz, 1500rpm)"],
+    ["ettes-power", 159, "| ES-600 | 435 | 544 | 480 | 600 | S6A3-PTA-S | TBA | 6.L | TBA | 3560*1420*2050 | 4885 |", "| Models List of Mitsubishi Gensets (60Hz, 1800rpm)"],
+    ["ettes-power", 160, "| EC-40M5 | 40 | 50 | 4BTA3.9-GM47 | 47/63 | 4.L | 3.9 | 1670x850x1270 | 800 |", "| Models List of Cummins Marine Gensets (50Hz, 1500rpm)"],
+    ["ettes-power", 160, "| EC-40M6 | 40 | 50 | 4BTA3.9-GM65 | 65/87 | 4.L | 3.9 | 1670x850x1270 | 700 |", "| Models List of Cummins Marine Gensets (60Hz, 1800rpm)"],
+    ["ettes-power", 164, "| EP-12 | 9 | 11 | 10 | 12 | 403D-11G ★ | TBA | 3.L | TBA | 1300*690*1320 | 280 |", "| Models List of Perinks Gensets (60Hz, 1800rpm)"],
+    ["ettes-power", 171, "| EC-30B5 | 30 | 45 | 4BTA3.9-G | 37 | 4.L | 3.9 | 32.5 % | 48.4 % | 80.9 % |", "| Cummins Biogas Generation & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 172, "| EJ-500B5 | 500 | 649 | G12V190ZLT | 550 | 12.V | 71 | 36.2 % | 47.0 % | 83.2 % |", "| CNPC Series Biogas Generating Sets & CHPs (50Hz, 1000rpm)"],
+    ["ettes-power", 172, "| EJ-500B6 | 500 | 649 | G12V190ZLT | 550 | 12.V | 71 | 36.2 % | 47.0 % | 83.2 % |", "| CNPC Series Biogas Gensets & CHPs (60Hz, 1200rpm)"],
+    ["ettes-power", 173, "| ※TCG -400B5 | 400 | 394 | TCG3016V 8CG132-8 | 436 | 8.V | 17.5 | 42.8% | 42.2% | 85.0% |", "| MWM Series Biogas Power Cogenerations (50Hz, 1500rpm)"],
+    ["ettes-power", 173, "| ※ TCG-400B6 | 400 | 414 | TCG3016V8 CG132-8 | 436 | 8.V | 17.5 | 42.8% | 42.2% | 85.0% |", "| MWM Series Biogas Gensets & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 176, "| EC-30N5 | 30 | 45 | 4BTA3.9-G | 45 | 4.L | 3.9 | 32.5% | 48.7% | 81.2% | TBA", "| Models List of Cummins Natural Gas Gensets & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 176, "| EC-30N6 | 30 | 45 | 4BTA3.9-G | 45 | 4.L | 3.9 | 32.5% | 48.7% | 81.2% |", "| Models List of Cummins Natural Gas Gensets & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 176, "| EJ-300N5 | 300 | 375 | JC15DT | 350 | 6.L | 15 | 37.2% | 46.5% | 83.1% |", "| Models List of CNPC Natural Gas Gensets & CHPs (50Hz, 1000rpm)"],
+    ["ettes-power", 176, "| EJ-300N6 | 300 | 375 | JC15DT | 350 | 6.L | 15 | 37.2% | 46.5% | 83.1% |", "| Models List of CNPC Natural Gas Gensets & CHPs (60Hz, 1200rpm)"],
+    ["ettes-power", 176, "| ☆EM-35N5 | 35 | / | E0834E312 | 37 | 4.L | 4.6 | 32.0% | / | / | TBA |", "| MAN Natural Gas Gensets & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 176, "| EM-50N6 | 50 | 79 | E0834E302 | 62 | 4.L | 4.6 | 34.0% | 49.0% | 83.0% | TBA", "| MAN Natural Gas Gensets & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 176, "| ※EW-400N5 | 400 | 404 | TCG3016V08/ CG132-8 | 436 | 8.V | 17.5 | 43.1% | 43.6% | 86.7% | TBA", "| MWM Natural Gas Gensets & CHP (50Hz, 1500rpm)"],
+    ["ettes-power", 176, "| ※EW-400N6 | 400 | 427 | TCG3016V08/ CG132-V8 | 436 | 8.V | 17.5 | 42.1% | 45.0% | 87.1% | TBA", "| MWM Natural Gas Gensets & CHP (60Hz, 1800rpm)"],
+    ["ettes-power", 178, "| EC-24B5 | 24 | 35 | 4BTA3.9-G | 37 | 4.L | 3.9 | 32.4% | 48.3% | 80.7% |", "| Model List of Cummins Biogas Gensets & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 178, "| EC-24B6 | 24 | 35 | 4BTA3.9-G | 37 | 4.L | 3.9 | 32.4% | 48.3% | 80.7% |", "| Model List of Cummins Biogas Gensets & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 178, "| EM-66B5 | 66 | 93 | E0834LE302 | 68 | 4.L | 4.6 | 36.5% | 45.0% | 81.5% |", "| Models List of MAN Biogas Gensets & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 178, "| EM-66B6 | 66 | 93 | E0834LE302 | 68 | 4.L | 4.6 | 36.5% | 45.0% | 81.5% |", "| Models List of MAN Biogas Gensets & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 178, "| ※ EW-400B5 | 400 | 394 | TCG3016V8/CG132-8 | 436 | 8.V | 17.5 | 42.8% | 42.2% | 85.0% |", "| Models List of MWM Biogas Gensets & CHP (50Hz, 1500rpm)"],
+    ["ettes-power", 178, "| ※ EW-400B6 | 400 | 414 | TCG3016V8/CG132-8 | 436 | 8.V | 17.5 | 42.8% | 42.2% | 85.0% |", "| Models List of MWM Biogas Gensets & CHP (60Hz, 1800rpm)"],
+    ["ettes-power", 186, "| EM-420M5 | 420 | 525 | 5L 16/24 | 450/603 | 5.L | 24.0 | 4151x1390x2354 | 9500 |", "| Models List of MAN HFO/Diesel Marine Gensets (50Hz, 1000rpm)"],
+    ["ettes-power", 186, "| EM-470M5 | 470 | 588 | 5L 16/24 | 500/670 | 5.L | 24.0 | 4151x1390x2354 | 9500 |", "| Models List of MAN HFO/Dieses Marine Gensets (60Hz, 1200 rpm & 900rpm)"],
   ];
   const captionOf = (s, t) => { const r0 = String(t.rows?.[0] ?? "").trim(); const x = TABLE_CAPTIONS.find((e) => e[0] === s.id && e[1] === +t.n && e[2] === r0); return x ? x[3] : ""; };
+  // A row written word for word in a table captioned 50 Hz AND in a table captioned 60 Hz of the same page (walter-yangzhou n102 / n106 /
+  // n107 "| WET-P1375 | 1375 | 1250 | Perkins | 4012-46TWG2A | …", ettes-power n143 / n186; web-dot-5 PR 1): the page says both, so the
+  // caption gives that row no frequency (it stays as the header / title say, here none) instead of two records at 50 and 60 Hz.
+  // Only the suppliers listed (CAPTION_BOTH_IDS): mecca-power n151 writes "Dual Frequency Engine" over both tables, its rows stay as before.
+  const CAPTION_BOTH_IDS = ["walter-yangzhou", "ettes-power"];
+  const captionBoth = (s, t, line) => {
+    if (!CAPTION_BOTH_IDS.includes(s.id)) return false;
+    const hz = (c) => (/\b50\s*hz\b/i.test(c) ? 50 : /\b60\s*hz\b/i.test(c) ? 60 : null);
+    const mine = hz(captionOf(s, t)), row = String(line ?? "").trim();
+    if (mine == null) return false;
+    return (s.specTables || []).some((u) => u !== t && +u.n === +t.n && (u.rows || []).some((r) => String(r).trim() === row) && hz(captionOf(s, u)) === 110 - mine);
+  };
   // mecca-power records still without a frequency (mecca-freq-532, Khoa 25/11/2026: "tìm cùng mã trong hệ thống / internet, có thì lấy tần số, không
   // có thì để trống"). An explicit list "n|genset|[prime kVA, kW, standby kVA, kW]|Hz": the SAME code with the SAME power appears in other mecca
   // records whose frequency is stated (catalog page named "(50Hz)" / "(60Hz)", or a TABLE_CAPTIONS line) and all of them give ONE frequency. Evidence
