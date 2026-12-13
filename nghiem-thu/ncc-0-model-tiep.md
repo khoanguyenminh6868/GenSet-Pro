@@ -5,7 +5,7 @@ KẾT LUẬN: Việc 1 đọc 8 / 11 NCC → 287 dòng tổ máy (131 model), 0 
   không thêm bảng (2 do bộ thu thập bảng `tablesOf`, 2 trang sản phẩm 0 bảng → trình duyệt máy Khoa); atlas-copco cào được nhưng
   KHÔNG lấy (bảng mới là máy nén / sản phẩm khác, 3 bản ghi động cơ của máy nén).
 PR NHÁP (CI xanh, không merge):
-  #1562 Việc 1 (claude/ncc-0-model-tiep-bo-doc, 4a495c2fda917b4e32951a80f4cf7c71018b4585): `GENSET_SHEETS` + 2 bố cục dòng, test.
+  #1562 Việc 1 (claude/ncc-0-model-tiep-bo-doc, d6f83b5c0d0b653668c2638b5e46426d41dbbf9a, đã gộp main + đổi tên gsSheetLabels): `GENSET_SHEETS` + 2 bố cục dòng, test.
   #1563 Việc 2 (claude/ncc-0-model-tiep-cao-1, bd570bd9f6574b35a82225cc3d76e997271fb720): haitai +368 bản ghi, leton +8, owell +1.
 ẢNH HƯỞNG (nêu trước khi viết, đã đo đúng như vậy):
   - Tab Tổ máy: bản ghi `gensetsOf` không có bản ghi động cơ nào trên cùng dòng → model mới chỉ có dòng "không mã động cơ", khoá
