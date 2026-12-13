@@ -168,10 +168,22 @@ function webFit(sets, o) {
 
 // The sheets `fit` (each { l, d: { url, text }, o }) of ONE set + engine: when there are two or more and their text is the same
 // character for character, { keep, dups } (keep = the one whose URL already has an n in `oldN`, else the first); else null.
-export function sameTextPick(fit, oldN = new Map()) {
-  if (fit.length < 2 || !fit.every((c) => c.d.text === fit[0].d.text)) return null;
-  const keep = fit.find((c) => oldN.has(c.d.url)) || fit[0];
-  return { keep, dups: fit.filter((c) => c !== keep) };
+// SAME_TEXT_IGNORE: explicit pairs only (supplier + set + engine), the exact lines a copy adds that are not figures; the texts
+// are compared without those lines, and the copy WITHOUT them is kept. Not a rule: any other difference still keeps both out.
+export const SAME_TEXT_IGNORE = [
+  // powerzoo P1250P5 (4012-46TWG2A): two sheets on the micyjz CDN, one with a contact footer under three pages; every figure the
+  // same (Khoa chốt 13/12/2026 qua điều phối: nạp một bản).
+  { supplierId: "powerzoo", genset: "P1250P5", engine: "4012-46TWG2A", lines: ["| www.powerzoos.com | E-mail: info@powerzoos.com", "Tel: +86 13358296663"],
+    why: "hai tờ chỉ khác dòng liên hệ ở chân trang (Khoa chốt 13/12/2026)" },
+];
+export function sameTextPick(fit, oldN = new Map(), supplierId = "") {
+  if (fit.length < 2) return null;
+  const x = SAME_TEXT_IGNORE.find((e) => e.supplierId === supplierId && fit.every((c) => c.o.genset === e.genset && c.o.engine === e.engine));
+  const bare = (t) => (x ? t.split("\n").filter((l) => !x.lines.includes(l.trim())).join("\n") : t);
+  if (!fit.every((c) => bare(c.d.text) === bare(fit[0].d.text))) return null;
+  const plain = x && fit.filter((c) => bare(c.d.text) === c.d.text);
+  const keep = (plain && plain.length === 1 && plain[0]) || fit.find((c) => oldN.has(c.d.url)) || fit[0];
+  return { keep, dups: fit.filter((c) => c !== keep), ...(x ? { ignore: x } : {}) };
 }
 
 export async function sheetText(url, cacheDir) {
@@ -262,9 +274,9 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
       // re-upload: powerzoo, sanq, superwatt; Khoa duyệt 13/12/2026, nghiem-thu/pdf-dot-1b-tiep.md câu 2, pdf-dot-1b.md câu 3):
       // the same sheet, one is taken (the one whose URL already has an n, else the first link). A text that differs in any
       // character stays out as before ("đúng một tờ").
-      const same = sameTextPick(fit, oldN);
+      const same = sameTextPick(fit, oldN, id);
       if (same) {
-        for (const c of same.dups) log.sameText.push(`${c.l.url}\t${c.o.genset}\t${c.o.engine}\tchữ giống hệt ${same.keep.l.url}`);
+        for (const c of same.dups) log.sameText.push(`${c.l.url}\t${c.o.genset}\t${c.o.engine}\tchữ giống hệt ${same.keep.l.url}${same.ignore ? ` (SAME_TEXT_IGNORE: ${same.ignore.why})` : ""}`);
         fit = [same.keep];
       }
       if (fit.length !== 1) {

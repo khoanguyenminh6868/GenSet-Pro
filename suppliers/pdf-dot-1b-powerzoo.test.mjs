@@ -19,13 +19,14 @@ const enc = (o, key) => (o.encSpecs || []).find((x) => x.key === key) || {};
 
 test("mọi tờ đã lưu đọc lại từ chính dòng đã giữ ra đúng tên tổ máy của tiêu đề; một bản ghi động cơ mỗi tờ, không đầu phát", () => {
   // 748 + 6 tờ hai bản chữ giống hệt (hai-to-mot-ban, Khoa duyệt 13/12/2026; test hai-to-mot-ban.test.mjs)
-  assert.equal(sheets.length, 754, `${sheets.length} tờ`);
+  // + P1250P5 (n1755, SAME_TEXT_IGNORE, Khoa chốt 13/12/2026)
+  assert.equal(sheets.length, 755, `${sheets.length} tờ`);
   for (const t of sheets) {
     const o = C.sheetPick("powerzoo", t.rows);
     assert.ok(o, t.title);
     assert.equal(`Datasheet: ${o.genset}`, t.title);
   }
-  assert.equal(recs.length, 754);
+  assert.equal(recs.length, 755);
   assert.equal(recs.filter((o) => o.kind !== "engine").length, 0); // "| ALTERNATOR | ALTERNATOR": tờ không ghi model đầu phát
 });
 
