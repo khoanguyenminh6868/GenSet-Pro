@@ -1,6 +1,6 @@
 # quyet-13-12-ncc — phiên con
 - Thời điểm: 2026-12-12 23:50Z (UTC). Xong cả hai phần việc; không merge.
-- PR 1 số liệu: **#1573** nháp, `claude/quyet-13-12-so-lieu` đầu `b3612e345eacda6c0c44f40202cf6ef6666666d1`. Top 30: 1.125 / 1.126 y hệt, 1 đổi (IB2500001551 bỏ TM25 hạng 11).
+- PR 1 số liệu: **#1573** nháp, `claude/quyet-13-12-so-lieu` đầu `0a6bea03465556686a1efeff6307ab546d4a1256` (gộp main 3d78af17 lúc 13/12 ~00:20Z để có #1576: ca web requests.spec:46 đỏ là của main #1564; số đo ở báo cáo trên cây b3612e34 / main 8d4f928b — main mới thêm xingguang, pauway PDF, nên điều phối đo lại top 30 nếu cần). Top 30: 1.125 / 1.126 y hệt, 1 đổi (IB2500001551 bỏ TM25 hạng 11).
 - PR 2 xoá meikangsi-sichuan + panda-power: **#1574** nháp, `claude/xoa-2-ncc` đầu `4a59523d2442d99705ca95d0dea59ad9b832bb5a`. Top 30 1.126 / 1.126 y hệt.
 - Đo đủ: spec-diff, build theo khoá, row-flags, tab-to-may-so (lệch 0), verify 0, quality không xấu, test suppliers 0 hỏng; Playwright 7 ca tải tệp hỏng y main (môi trường cloud).
 - Báo cáo: `nghiem-thu/quyet-13-12-ncc.md` + `.tsv`.
