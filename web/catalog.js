@@ -4223,7 +4223,12 @@
       put("cooling", "Cooling Method", word("Cooling Method"));
       put("gov", "Governing Type", word("Governing Type"));
       put("compr", "Compression Ratio", word("Compression Ratio"));
+      // "61.1 (3730)": a litre figure with one decimal is left empty, the rule `litreRounded` of LABEL_SPEC_SHEETS (soát #1604 lỗi 2:
+      // "61.1" < HSMT "≥ 61.123 L" dropped 5016-E61TRG3); bore × stroke stays.
+      const d0 = by[main].length;
       single("disp", "Displacement", "L (cu. in)", "L");
+      const dsp = by[main][d0];
+      if (dsp && dsp.key === "disp" && litreRounded(dsp.value)) { by[main].splice(d0, 1); o.notes.push(["dung tích ghi tròn một chữ số: để trống", "disp", `${dsp.label} ${dsp.value}`]); }
       put("elecv", "Engine Technical Data: Voltage", word("Voltage"));
     }
     // The speed row of each frequency, then the outputs at that speed.
@@ -4619,7 +4624,11 @@
     const vm = String(rec.model || "").match(/(?:^|[^\d])(8|10|12|16|18|20)V/i);
     if (cyl && vm && fig(cyl) !== +vm[1]) drop(cyl, `mã động cơ ${rec.model} ghi ${vm[1]} xi lanh`);
     const bm = bore && String(bore.value).match(/(\d+(?:\.\d+)?)\s*[×xX*]\s*(\d+(?:\.\d+)?)/), c2 = one("cyl")[0];
-    if (c2 && bm && disp && /l/i.test(`${disp.value} ${disp.unitCell || ""}`) && !/cc|ml/i.test(`${disp.value} ${disp.unitCell || ""}`)) {
+    // The unit cell counts as the figure's unit ONLY for fg-wilson (its sheets write "L" in the unit cell, the figure bare); the other
+    // sheets keep the check as before (soát #1604 lỗi 1: landtop n1037 "Displacement (L) | 3.5" with 4 × 105 × 115 = 3.98 L lost bore,
+    // displacement and cylinders when the unit cell counted for every supplier).
+    const dText = `${disp?.value ?? ""} ${rec.supplierId === "fg-wilson" ? disp?.unitCell || "" : ""}`;
+    if (c2 && bm && disp && /l/i.test(dText) && !/cc|ml/i.test(dText)) {
       const L = fig(c2) * Math.PI / 4 * (+bm[1]) ** 2 * (+bm[2]) / 1e6, d = fig(disp);
       if (Math.abs(L / d - 1) > 0.05) for (const sp of [c2, bore, disp]) drop(sp, `${fig(c2)} × π/4 × ${bm[1]}² × ${bm[2]} = ${L.toFixed(2)} L ≠ ${d} L`);
     }
@@ -4773,6 +4782,9 @@
   // 13/12/2026: the strict displacement rule of candidates takes it as the exact figure, and "61.1" < HSMT "≥ 61.123 L" dropped the
   // right engine 5016-E61TRG3. The genset's record stays; the general displacement rule is NOT changed. All 79 fg-wilson cells
   // today have one decimal, so fg-wilson gives no displacement.
+  // `litreRounded(fig)` is THE rule (the litre figure without its unit, "61.1", "7.0", "7"): used here and by the fg-wilson PDF sheets
+  // (SHEET_PICK.fgWilson, "61.1 (3730)" under "L (cu. in)"; soát #1604 lỗi 2): one rule, not a second one.
+  const litreRounded = (fig) => /^\d+(?:\.\d)?$/.test(String(fig ?? ""));
   // "MGW 1755 KG" (stephill: maximum gross weight, no basis for spec-norm) is left out, as every cell the SPEC check refuses.
   // Base of the list: nghiem-thu/edge-17-ncc.md "Bộ đọc chưa lấy được" (nhánh dieu-phoi). Other labels of these sheets (speed, voltage,
   // dimensions, oil, compression...) are not on the list: not read here.
@@ -4806,7 +4818,7 @@
         let key = e.labels[label], v = value, joinedCells = null;
         if (!key) continue;
         if (e.litreFirst?.includes(label)) { const m = value.match(/^(\d+(?:\.\d+)?l)\s*\(\s*\d+(?:\.\d+)?\s*cu\.?\s*in\.?\s*\)$/i); if (m) { v = m[1]; joinedCells = [value]; } }
-        if (e.litreRound && key === "disp" && /^\d+(?:\.\d)?l$/i.test(v)) { say("dung tích ghi tròn một chữ số (LABEL_SPEC_SHEETS): để trống", `${label} ${value}`); continue; }
+        if (e.litreRound && key === "disp" && litreRounded((v.match(/^(\d+(?:\.\d+)?)l$/i) || [])[1])) { say("dung tích ghi tròn một chữ số (LABEL_SPEC_SHEETS): để trống", `${label} ${value}`); continue; }
         if (!SPEC[key].ok.test(v)) { say("ô không đúng dạng thông số (LABEL_SPEC_SHEETS): không đọc", `${label} ${value}`); continue; }
         specs.push({ key, label, value: v, ...(joinedCells ? { joinedCells } : {}) });
       }

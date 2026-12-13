@@ -75,7 +75,18 @@ test("chuẩn hoá: lít/giờ (không phải gal của ngoặc), mức và tả
   assert.deepEqual([n("fuel", /Prime/).num, n("fuel", /Prime/).unit, n("fuel", /Prime/).cond.load, n("fuel", /Standby/).cond.rating], [78.2, "L/h", 100, "standby"]);
   assert.deepEqual(n("dims").dims, { L: 3800, W: 1131, H: 2156 });
   assert.deepEqual([n("engPower", /Standby/).num, n("engPower", /Standby/).cond.rpm], [412.5, 1500]);
-  assert.deepEqual([n("disp").num, n("disp").unit, n("cyl").count], [12.5, "L", 6]);
+  assert.deepEqual([n("disp"), n("cyl").count], [undefined, 6]);
+});
+
+test("dung tích tròn một chữ số ('12.5 (762.8)', '61.1 (3730)') để trống như litreRound của #1606; đường kính × hành trình giữ", () => {
+  // soát #1604 lỗi 2: "61.1" < HSMT "≥ 61.123 L" loại nhầm 5016-E61TRG3 (IB2300233670)
+  assert.equal(recs.filter((o) => o.specs.some((x) => x.key === "disp")).length, 0);
+  const e = recs.filter((o) => o.kind === "engine" && /^5016/.test(o.model));
+  assert.ok(e.length >= 1);
+  for (const o of e) { assert.equal(val(o, "disp"), undefined); assert.equal(val(o, "bore"), "160 × 190"); }
+  const notes = [];
+  C.fromSupplier(S, notes);
+  assert.equal(notes.filter((x) => C.isSheetNo(x.n) && /tròn một chữ số/.test(x.reason)).length, 78);
 });
 
 test("không nạp: P40-4S (động cơ khác web), P26-3S (web không có bản ghi), P400-3 (tờ tiếng Tây Ban Nha), P500-3 (tờ in P500-3_SA)", () => {
