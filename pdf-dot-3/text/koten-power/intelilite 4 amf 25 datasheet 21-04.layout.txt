@@ -1,0 +1,190 @@
+InteliLite 4
+AMF 25
+
+                                                                  Order code: IL4AMF25BAA, IL4AMF25BLA
+
+                                 Controller for single gen-set applications
+
+Datasheet
+
+Product description                                                         Active SMS and emails
+                                                                            Detailed history log with up to 350 records
+     Advanced single Gen-set controller for stand-by and                    Dual Mutual Standby application support
+     prime-power applications                                               Remote display
+     All-in-one intuitive & powerful PC tool for                            User setpoints and protections
+     configuration/monitoring/control, locally or remotely                  5 languages in the controller & Translator functionality
+     Easy to install, configure and use                                     User Access Management
+                                                                            Cyber security improvement
+Key features                                                                Alternative configurations
+                                                                            Multi-purpose schedulers
+      Stand-by and prime-power application in one unit                      Modbus register mapping possibility
+      Backlit symbols                                                       Load shedding, dummy load management
+      8 binary outputs, 8 + 1 binary inputs, 4 analog inputs (U/I/R)        User buttons
+      +5 V output reference for analog inputs                               Geofencing based on GPS position
+      2 high-current E-Stop binary outputs                                  Available also in low temperature version (Order code:
+      USB Host                                                             IL4AMF25BLA)
+      Inbuild RS485
+      2 slots for extension plug-in modules (Modbus, Internet,        Application overview
+     SMS, inputs/outputs)
+      Extension CAN modules
+      ECU support (Tier 4 Final, Stage V)
+      RTC with battery back-up (full calendar)
+      Power over USB for controller configuration
+      Zero power mode
+      True RMS measurement
+      In-built PLC, complemented with a PLC monitoring tool in
+     InteliConfig
+      Full remote communications support (AirGate 2.0, WSV)
+      Internet access using Ethernet / 4G, Modbus TCP/RTU,
+     SNMP v1/v2c
+
+| InteliLite 4 AMF 25 Datasheet  | Related HW ver: 1.0                | Related SW ver: 1.0.0  | Date of issue: 4/29/2021
+Dimensions, terminals and mounting
+
+Note: The final depth of the controller depends on the selected plug-in module – it can vary between 41 mm
+and 56 mm. Mind also the size of connectors and cables (e.g. in case of RS232 connector, add about 60 mm
+more for standard RS232 connector and cable).
+
+Note: The controller is to be mounted into panel doors as a standalone unit using provided holders. The
+requested cutout size is 187 × 132 mm. Use the screw holders delivered with the controller to fix the controller
+into the door.
+
+InteliLite 4 AMF 25 Datasheet       2
+    Technical data
+
+Power supply                                                                  Current measurement
+
+Power supply range                                        8-36 VDC            Measurement inputs                                    3ph Gen current
+Power consumption                                                             Measurement range                                                      5 A
+(without modules)                                              3.5 W          Max. allowed current
+RTC battery                                                                   Accuracy                                                             10 A
+Fusing power                                   Replaceable (3 V)              Input impedance         ±20 mA for 0-2 A; 1 % of value for 2-5 A
+E-Stop fusing                      4 A w/o BOUT consumption
+Max. Power Dissipation                                                                                                                          <0.1 Ω
+                                                                 10 A
+                                                                  9 W         E-Stop
+
+Operating conditions                                                           Dedicated terminal for safe E-Stop input.
+                                                                               Physical supply for binary outputs 1 & 2.
+
+Protection degree (front                                        IP 65         Binary inputs                                                            8
+panel)                                                                                                                     0-2 VDC close contact
+Operating temperature                            -20 ˚C to +70 ˚C              Number                                     6-36 VDC open contact
+Operating temperature                                                          Close/Open indication
+for Low Temp. version                            -40 ˚C to +70 ˚C
+Storage temperature                                                           Binary outputs                                                                8
+                                                 -30 ˚C to +80 ˚C                                                         BO1,2 = 5 A; BO3-8 = 0.5 A
+Operating humidity                        95 % non-condensing                  Number
+                                                                               Max. current                                    positive supply terminal
+Vibration                                       (EN 60068-2-30)                Switching to
+                                              5-25 Hz, ± 1.6 mm
+Shocks                                        25-100 Hz, a = 4 g              Analog inputs
+Surrounding air temperature rating 70 °C
+Suitable for pollution degree 2                       a = 500 m/s2             Number
+                                                                               Range
+D+                                                                                                                             4, switchable (R/U/I)
+                                                                               Accuracy                 R = 0-2500 Ω; U = 0-10 V; I = 0-20 mA
+Max. output current                          250 mA                                                    R: ±2 % from value ±5 Ω in range 0-250 Ω
+Charging fail threshold                   Adjustable                                                  R: ±4 % from value in range 250 Ω-2500 Ω
+
+                                                                                                                         U: 1 % from value ±100 mV
+                                                                                                                            I: 1 % from value ±0.2 mA
+
+Voltage measurement                                                           +5 V Power supply output
+
+Measurement inputs                 3ph-n Gen voltage , 3ph-n Mains             Max. current                               45 mA
+                                   10-277 V AC / 10-480 V AC (EU)
+Measurement range                                                             Magnetic pickup
+                                          10-346 V AC / 10-600 V AC
+Linear measurement                                          (US/Canada)       Voltage input           4 Vpk-pk to 50 Vpk-pk in range 4 Hz to 1 kHz
+and protection range                                                          range                       6 Vpk-pk to 50 Vpk-pk in range 1 to 5 kHz
+Accuracy                                                  350 V AC Ph-N
+Frequency range                                         660 V AC Ph-Ph        Frequency input         10 Vpk-pk to 50 Vpk-pk in range 5 to 10 kHz
+Input impedance                                                               range                                                      4 Hz to 10 kHz
+                                                                         1 %  Frequency
+                                          30-70 Hz (accuracy 0.1 Hz)          measurement                               0.2 % from measured value
+                                      0.72 MΩ ph-ph , 0.36 MΩ ph-n            tolerance
+
+Display
+
+Type                               Build-in monochromatic 3.2"
+Resolution                                               132 × 64 px
+
+Communications
+
+USB Device                         Non-isolated type B connector
+USB Host                           Non-isolated type A connector
+RS485
+                                                                Isolated
+CAN 1                                 Non-isolated, 250 / 50 kbps,
+                                    Terminator impedance 120 Ω
+
+    InteliLite 4 AMF 25 Datasheet                                                                                         3
+Available plug-in modules
+
+Product          Description                                                                                                                 Order code
+                                                                                                                                             CM223248XBX
+CM-RS232-485     Dual port interface                                                                                                         CM24GGPSXBX
+CM2-4G-GPS       4G & GPS plug-in communication module                                                                                       CM3ETHERXBX
+CM3-Ethernet     Internet / Ethernet plug-in communication module                                                                            EM2BIO8EXBX
+EM-BIO8-EFCP     8 additional binary inputs/outputs
+                                                                                                                                             Order code
+Note: Controller has 2 slots for plug-in modules.                                                                                            EM2IGLRABAA
+                                                                                                                                             I-AIN8
+Available CAN modules                                                                                                                        I-IO8/8
+                                                                                                                                             IGS-PTM
+Product          Description                                                                                                                 I-AIN8TC
+                                                                                                                                             I-AIO9/1
+IGL-RA15         CAN remote annunciator with 15 LEDs
+                                                                                                                                           ANSI code
+Inteli AIN8      CAN module with 8 analog inputs
+                                                                                                                                           47
+Inteli IO8/8     CAN module with 8 binary inputs and 8 binary outputs                                                                      48
+                                                                                                                                           50/50TD
+IGS-PTM          CAN module with 8 binary inputs, 8 binary outputs, 4 analog inputs and 1 analog output                                    50G
+                                                                                                                                           50BF
+Inteli AIN8TC    CAN module with 8 analog inputs dedicated for thermocouple sensors only.                                                  51
+                                                                                                                                           59
+Inteli AIO9/1    CAN module with analog inputs and outputs – designed for DC measurement.                                                  59X
+                                                                                                                                           63
+Functions and protections                                                                                                                  71
+                                                                                                                                           74
+Support of functions and protections as defined by ANSI (American National Standards Institute):                                           79
+                                                                                                                                           81O
+Description                                        ANSI code                     Description                                               81U
+                                                                                 Voltage unbalance / Negative                              83
+Master unit                                        1                             sequence voltage
+                                                                                 Incomplete sequence relay
+Stopping device                                    5                             Overcurrent
+Multi-function device                              11                            Earth fault**
+Overspeed                                          12                            Breaker failure
+Underspeed                                         14                            Overcurrent IDMT
+Starting-to-running transition contactor           19                            Overvoltage
+Thermal relay                                      26                            Aux Over Voltage
+Undervoltage                                       27                            Pressure switch
+Aux Battery Under Voltage                          27X                           Liquid level switch
+Annunciator                                        30                            Alarm relay***
+Overload (real power)                              32P                           Reclosing relay
+Reverse power                                      32R                           Overfrequency
+Master sequence device                             34                            Underfrequency
+Unit sequence starting*                            44                            Auto selective control/transfer
+Current unbalance                                  46
+
+*Dual-operation  **Extension module EM-BIO8-EFCP required                        *** extension module IGL-RA15 required
+
+Certifications and standards
+
+ EN 61000-6-2                                                                    EN 60068-2-6 (2÷25 Hz / ±1,6 mm; 25÷100 Hz / 4.0 g)
+ EN 61000-6-4
+ EN 61010-1                                                                                                                             2
+ EN 60068-2-1 (-20 °C/16 h for std, -40 °C/16
+h for LT version)                                                                EN 60068-2-27 (a=500 m/s ; T=6 ms)
+ EN 60068-2-2 (70 °C/16 h)                                                       EN 60068-2-30:2005 25/55°C, RH 95%, 48hours
+                                                                                 EN 60529 (front panel IP65, back side IP20)
+                                                                                 UL 6200
+
+                          E-mail: info@comap-control.com
+                          Web: www.comap-control.com
+
+© ComAp. Features and specification are subject to change without prior notice.
+

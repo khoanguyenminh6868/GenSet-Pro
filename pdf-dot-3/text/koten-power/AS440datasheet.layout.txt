@@ -1,0 +1,305 @@
+                     AS440 AUTOMATIC VOLTAGE
+                            REGULATOR (AVR)
+
+       SPECIFICATION INSTALLATION AND ADJUSTMENTS
+
+General description                                            Technical specification
+
+AS440 is a half wave phase controlled thyristor type AVR       SENSING INPUT
+and forms part of the excitation system for a brushless
+generator. The design employs Surface Mount Technology         Voltage           Jumper selectable
+(SMT) for high integration of features in a small footprint
+AVR.                                                                             100-130 Vac 1 phase or
+
+Positive voltage build up from residual levels is ensured by                     190-264 Vac 1 phase
+the use of efficient semiconductors in the power circuitry of
+the AVR. The power and voltage sensing circuits have           Frequency 50-60 Hz nominal
+separate terminals, allowing the excitation power to be
+derived directly from the stator winding for basic             POWER INPUT
+applications or from an auxiliary winding if sustained short
+circuit performance is required.                               Voltage        100-264 V ac 1 phase
+
+The AVR is linked with the main stator windings and the        Frequency 50-60 Hz nominal
+exciter field windings to provide closed loop control of the
+output voltage with load regulation of +/- 1.0%.               OUTPUT
+
+The AVR voltage sensing terminals continuously sample          Voltage         82 V d.c. @ 200 V a.c.
+the output windings for voltage control purposes. In
+response to this sample voltage, the AVR controls the          Current         continuous 4A (see note 1).
+power fed to the exciter field, and hence the main field, to
+maintain the machine output voltage within the specified                       transient 7.5A for 10 secs.
+limits, compensating for load, speed, temperature and
+power factor, of the generator.                                Resistance      15 ohms min
+
+A frequency measuring circuit continually monitors the                         (10 ohms min when input
+generator output and provides under-speed protection of
+the excitation system, by reducing the output voltage                            volts is less than 175 ac)
+proportionally with speed below a pre-settable threshold. A
+manual adjustment is provided for factory setting of the       REGULATION
+under frequency roll off point, (UFRO). This can easily be
+changed to 50 or 60 Hz in the field by push-on link            +/- 1.0% (see note 2)
+selection.
+                                                               THERMAL DRIFT
+Over excitation conditions are limited to a safe period by a
+protection circuit within the AVR.                             0.03% per deg. C change in AVR ambient (see note 3)
+
+Provision is made for the connection of a remote voltage       TYPICAL SYSTEM RESPONSE
+trimmer, allowing the user fine control of the generator's
+output.                                                        AVR response                 20 ms
+
+An analogue input is provided allowing connection to the       Filed current to 90%         80 ms
+Power Factor controller or other external devices with
+compatible output.                                             Machine Volts to 97%         300 ms
+
+The AVR has the facility for droop CT connection, to allow     EXTERNAL VOLTAGE ADJUSTMENT
+parallel running with other similarly equipped generators.
+                                                               +/-10% with 1 k ohm 1 watt trimmer (see note 4)
+
+                                                               Increasing resistance lowers voltage.
+
+                                                               UNDER FREQUENCY PROTECTION
+
+                                                               Set point         94 -98% Hz (see note 5)
+
+                                                               UNIT POWER DISSIPATION
+
+                                                               12 watts maximum
+
+                                                               BUILD UP VOLTAGE
+
+                                                               4 Volts @ AVR terminals
+
+                                                               ANALOGUE INPUT
+
+                                                               Maximum input +/- 5 Vdc (see note 6)
+
+                                                               Sensitivity       1V for 5% Generator Volts (adjustable)
+
+                                                               Input resistance 1k ohm
+
+                                                               QUADRATURE DROOP INPUT
+
+                                                               10 ohms burden
+
+                                                               Max. sensitivity: 0.07 A for 5% droop 0PF
+
+                                                               Max. input: 0.33 A
+
+                                                               OVER EXCITATION PROTECTION
+
+                                                               Set point         65 V dc
+
+                                                               Time delay 10-15 seconds (fixed)
+
+                                                               ENVIRONMENTAL
+
+                                                               Vibration         20-100 Hz  50mm/sec
+
+                                                                                 100Hz – 2kHz 3.3g
+
+                                                               Operating temperature        -40 to +70C (note 7)
+
+                                                               Relative Humidity 0-70C      95% (note 8)
+
+                                                               Storage temperature          -55 to +80C
+
+                                                               NOTES
+                                                               1. De-rate by 12% if mounted in ‘portrait’ orientation.
+                                                               2. With 4% engine governing.
+                                                               3. After 2 minutes.
+                                                               4. Generator de-rate may apply. Check with factory.
+                                                               5. Factory set, semi-sealed, jumper selectable.
+                                                               6. Any device connected to the analogue input must be fully
+
+                                                                     floating (galvanically isolated from ground), with an
+                                                                     insulation strength of 500V ac.
+                                                               7. De-rate output current by 5% per degree C above 60C.
+                                                               8. Non condensing.
+
+©2006                1                                                                    TD_AS440 AVR_09.06_03_GB
+                     DESIGN DETAIL
+
+  Droop    Voltage     Low Hz                                      Synchronising   Low Pass     Generator
+  Hand     Sensing    Detection                                         Circuit       Filter   Suppression
+Trimmer              Reference
+          Potential    Voltage                                      Short circuit    Power        Power
+Analogue  Divider &                                                   Detector       supply       Control
+   Input  Rectifier  Amp                                                                         Devices
+                                                                        Ramp          Level
+             DC                                                       Generator    Detector &
+            Mixer
+                                                                                      Driver
+
+                                                        Stability                     Over     Exciter
+                                                         Circuit                   excitation   Field
+                                                                                   detector
+The main functions of the AVR are:
+                                                                   The Synchronising circuit is used to keep the Ramp
+Potential Divider and Rectifier takes a proportion of the          Generator and Low Hz Detector locked to the generator
+generator output voltage and attenuates it. The potential          waveform period.
+divider is adjustable by the AVR Volts potentiometer and
+external hand trimmer (when fitted). The output from the           The Low Pass Filter prevents distorted waveforms
+droop CT is also added to this signal. A rectifier converts        affecting the operation of the AVR control circuit.
+the a.c. input signal into d.c. for further processing.
+                                                                   The Short Circuit Detector senses the presence of a
+The DC Mixer adds the Analogue input signal the Sensing            short circuit on the generator output and forces the
+signal.                                                            Power Control Devices into full conduction. This only
+                                                                   occurs when the AVR is powered from an auxiliary
+The Amplifier (Amp) compares the sensing voltage to the            winding.
+Reference Voltage and amplifies the difference (error) to
+provide a controlling signal for the power devices. The            Power Control Devices vary the amount of exciter field
+Ramp Generator and Level Detector and Driver infinitely            current in response to the error signal produced by the
+control the conduction period of the Power Control Devices         Amplifier.
+and hence provides the excitation system with the required
+power to maintain the generator voltage within specified           Suppression components are included to prevent sub
+limits.                                                            cycle voltage spikes damaging the AVR components
+                                                                   and also to reduce the amount of conducted noise on
+The Stability Circuit provides adjustable negative ac              the generator terminals.
+feedback to ensure good steady state and transient
+performance of the control system.                                 The Over Excitation Detector continuously monitors the
+                                                                   exciter field voltage and provides signals, to collapse
+The Low Hz Detector measures the period of each                    the output voltage if an over excitation condition
+electrical cycle and causes the reference voltage to be            persists for the specified time period.
+reduced approximately linearly with speed below a
+presettable threshold. A Light Emitting Diode gives                The Power Supply provides the required voltages for
+indication of underspeed running.                                  the AVR circuitry.
+
+©2006                            2                                                             TD_AS440 AVR_03.09_04_GB
+                                  FITTING AND OPERATING
+
+REFER TO GENERATOR WIRING DIAGRAM                                        F2 F1 7 8 8 Z2
+          FOR CONNECTION DETAILS
+                                                                  Volts  8 and Z2 – linked for
+     Hand trimmer terminals. Remove                                      normal operation
+     link before fitting hand trimmer.                        1
+     Link must be fitted when hand                            2
+     trimmer is not required.                                 3
+                                                              Lb
+                                                              La
+
+                                                                         AS440
+
+       Stability Selection Table                                  Droop
+
+                                                                         Stability
+
+       No. Power range Response                               S1         Selection
+
+                                                              S2         ABCD
+
+       B-D < 100kW  Slow                                      A1                    Frequency
+
+                                                              A2                    Selection
+
+       A-C < 100kW  Fast
+
+       B-C 100-550kW Fast                                         Trim                   60Hz
+
+       A-B > 550kW  Fast                Exc                                              50Hz
+
+                                        Trip                      Stab         UFRO             Indicator LED
+
+CONTROL                                   SUMMARY OF AVR CONTROLS                   DIRECTION
+                                  FUNCTION
+
+VOLTS        TO ADJUST GENERATOR OUTPUT VOLTAGE                   CLOCKWISE INCREASES OUTPUT VOLTAGE
+STABILITY    TO PREVENT VOLTAGE HUNTING                           CLOCKWISE INCREASE THE DAMPING EFFECT
+STAB SWITCH  TO OPTIMISE TRANSIENT PERFORMANCE                    SEE TABLE ABOVE
+UFRO         TO SET THE UFRO KNEE POINT                           CLOCKWISE REDUCES THE KNEE POINT FREQUENCY
+DROOP        TO SET THE GENERATOR DROOP TO 5% AT 0PF              CLOCKWISE INCREASES THE DROOP
+VTRIM        TO OPTIMISE ANALOGUE INPUT SENSITIVITY               CLOCKWISE INCREASES THE GAIN OR SENSITIVITY
+EXC TRIP     TO SET OVER EXCITATION TRIP CUT OFF LEVEL            CLOCKWISE INCREASES THE CUT OFF LEVEL
+
+ADJUSTMENT OF AVR CONTROLS
+
+VOLTAGE ADJUSTMENT                                                VOLTAGE SETUP PROCEDURE
+
+The generator output voltage is set at the factory, but           For major adjustments and replacing the AVR.
+can be altered by careful adjustment of the VOLTS                 Read and understand this procedure before
+control on the AVR board, or by the external hand                 attempting to follow it.
+trimmer if fitted. If major adjustment is necessary or
+you lose stability, follow the ‘VOLTAGE SETUP                     1. Before running generator, turn the VOLTS control
+PROCEDURE’.                                                       fully anti-clockwise.
+                                                                  2. Turn remote volts trimmer (if fitted) to midway
+Terminals 1 and 2 on the AVR will be fitted with a shorting       position.
+link if no hand trimmer is required. Terminals La and Lb are      3. Turn STABILITY control to midway position.
+linked only for special low voltage applications.                 4. Connect a suitable voltmeter (0-300V ac) across
+                                                                  line to neutral of the generator.
+WARNING! Do not increase the voltage above the rated              5. Start generator set, and run on no load at nominal
+generator voltage. If in doubt, refer to the rating plate         frequency e.g. 50-53Hz or 60-63Hz.
+mounted on the generator case.                                    6. If the red Light Emitting Diode (LED) is illuminated,
+                                                                  refer to the Under Frequency Roll Off (UFRO)
+WARNING! Do not ground any of the hand trimmer                    adjustment.
+terminals as these could be above earth potential. Failure        7. Carefully turn VOLTS control clockwise until rated
+to observe this could cause equipment damage.                     voltage is reached.
+                                                                  8. If instability is present at rated voltage, refer to
+WARNING!                                                          stability adjustment, then re-adjust voltage if
+If a replacement AVR has been fitted or re-setting of the         necessary.
+VOLTS adjustment is required, turn the VOLTS control              9. Voltage adjustment is now completed.
+fully anti-clockwise before running generator.
+                                                                                                         TD_AS440 AVR_03.09_04_GB
+©2006                             3
+       FITTING AND OPERATING
+
+STABILITY ADJUSTMENT                                           TRIM ADJUSTMENT
+
+The AVR includes a stability or damping circuit to provide     An analogue input (A1 A2) is provided to connect to a
+good steady state and transient performance of the             Power Factor Controller or other devices. It is designed to
+generator.                                                     accept dc signals up to +/- 5 volts.
+
+A switch is provided to change the response of the             WARNING! Any devices connected to this input must
+stability circuit to suit different frame size generators and  be fully floating and galvanically isolated from ground,
+applications. The table shows the options available.           with an insulation capability of 500 Vac. Failure to
+The slow response settings may prove helpful in                observe this could result in equipment damage.
+reducing lamp flicker.
+                                                               The dc signal applied to this input adds to the AVR sensing
+The correct setting of the Stability adjustment can be         circuit. A1 is connected to the AVR 0 volts. Positive on A2
+found by running the generator at no load and slowly           increases excitation. Negative on A2 decreases excitation.
+turning the stability control anti-clockwise until the
+generator voltage starts to become unstable.                   The TRIM control allows the user to adjust the sensitivity of
+                                                               the input. With TRIM fully anti-clockwise the externally
+The optimum or critically damped position is slightly          applied signal has no effect. Clockwise it has maximum
+clockwise from this point (i.e. where the machine volts        effect.
+are stable but close to the unstable region).
+                                                               Normal setting is fully clockwise when used with a Power
+UNDER FREQUENCY ROLL OFF (UFRO)                                Factor Controller.
+ADJUSTMENT
+                                                               OVER EXCITATION (EXC TRIP) ADJUSTMENT
+The AVR incorporates an underspeed protection circuit
+which gives a volts/Hz characteristic when the generator       The adjustment is set and sealed in the works and should
+speed falls below a presettable threshold known as the         not be altered.
+"knee" point.                                                  An over excitation condition is indicated on the common
+                                                               LED which also indicates under speed running.
+The red Light Emitting Diode (LED) gives indication that       The generator must be stopped to reset an over excitation
+the UFRO circuit is operating.                                 condition.
+
+The UFRO adjustment is preset and sealed and only              ISOLATING THE EXCITATION CIRCUIT
+requires the selection of 50/60Hz using the jumper link.
+                                                               In some applications it is desirable to isolate the excitation
+For optimum setting, the LED should illuminate as the          circuit. There are two different ways of doing this
+frequency falls just below nominal, i.e. 47Hz on a 50Hz        depending on the AVR connection to the generator stator.
+system or 57Hz on a 60Hz system.
+                                                               The modifications mentioned below must be done with the
+DROOP ADJUSTMENT                                               generator at rest.
+
+Generators intended for parallel operation are fitted with     If the AVR is fitted with a link across the 2 way terminal
+a quadrature droop C.T. which provides a power factor          block Z2 & 8, then the AVR power circuit is connected to
+dependent signal for the AVR. The C.T. is connected to         the main stator winding. In this case a switch with a
+S1, S2 on the AVR.                                             Nominal rating of 240vac 10 Amps can be connected
+                                                               across the AVR terminals Z2 & 8 after removing the link.
+The DROOP adjustment is normally preset in the works
+to give 5% voltage droop at full load zero power factor.       When the switch is open, the excitation circuit is
+                                                               isolated. The link should be kept for future use if required.
+Clockwise increases the amount of C.T. signal injected
+into the AVR and increases the droop with lagging power        If the AVR has a wire connected to terminal Z2 (wire
+factor (cos Ø). With the control fully anti-clockwise there    labeled Z2), then the AVR power circuit is connected to an
+is no droop.                                                   auxiliary winding. In this case a switch with a nominal
+                                                               rating of 240vac 10 Amps can be connected in series with
+                                                               the wire Z2.
+                                                               When the switch is open, the excitation circuit is isolated
+
+                 Barnack Road • Stamford • Lincolnshire • PE9 2NB
+       Tel: 00 44 (0)1780 484000 • Fax: 00 44 (0)1780 484100
+
+©2006  4                                                           TD_AS440 AVR_03.09_04_GB
+
