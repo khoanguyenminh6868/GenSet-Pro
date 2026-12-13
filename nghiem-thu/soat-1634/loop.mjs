@@ -1,0 +1,13 @@
+import { pathToFileURL } from "node:url";
+process.env.GENBID_INGEST_TOKEN_FILE = "/tmp/claude-0/s/338348916811/scratchpad/tok";
+const M = await import(pathToFileURL(`${process.env.WT}/suppliers/config-bot.mjs`).href);
+const reqs = [{ item: "Tỷ số nén", part: "engine", level: "core", requirement: "≥ 17:1" }];
+const mk = (m, extra = {}) => ({ engine: { model: m, make: "X", ...(extra.web ? { src: { kind: "internet" } } : {}) }, alternator: { model: "A" }, controller: { model: "C" }, suppliers: [{ supplierId: "s", n: 1 }], checks: [{ item: "Tỷ số nén", part: "engine", level: "core", status: "not_met", offered: "16:1" }] });
+const r = { requirements: reqs, configs: [mk("A1")] };
+M.rankConfigs(r);
+console.log("vòng 1:", M.droppedText(r).split("\n").slice(-1)[0]);
+r.configs = [mk("W1", { web: true })];
+M.rankConfigs(r);
+console.log("vòng 2 (internet cũng trượt): dropped", r.dropped.map((d) => [d.name, !!d.web]));
+console.log(M.droppedText(r).split("\n").slice(-1)[0]);
+console.log("message:", r.message);

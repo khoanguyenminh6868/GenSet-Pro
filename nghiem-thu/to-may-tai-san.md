@@ -47,3 +47,27 @@
 ## SQL phương án 2 (CHỈ khi Khoa chọn; chưa áp)
     insert into storage.buckets (id, name, public) values ('specstd', 'specstd', false) on conflict do nothing;
     create policy specstd_read on storage.objects for select to authenticated using (bucket_id = 'specstd' and public.is_member());
+
+## Sửa sau soát (13/12/2026)
+### #1631 (soát `nghiem-thu/soat-1631.md`) — đầu 93581d02, CI xanh
+- Lỗi 1: "DSE7320 / EMCP4.4" → "một trong hai … (Deep Sea DSE7320 hoặc "EMCP4.4" (chưa nhận ra model))" + dòng "EMCP4.4: chưa có datasheet".
+- Lỗi 2: đuôi viết cách / trong ngoặc (`ctlOf` → `suffix`): chỉ doc đúng model + đuôi; "DSE7320 (MK2)" → DSE7320 MKII, "HGM 6120 U" →
+  HGM6120U, "Deepsea 6120 MKII" / "HGM 6110 NR" → không doc, không lấy đời khác, không "không ghi đời". `controllersIn` không đổi.
+- Lỗi 3–4: "biến thể" (N, tên đầy đủ) / "đời" (MKII, MKIII); "Hệ thống còn DSE6120 MKII nhưng chưa có số"; "hệ thống đọc là …".
+- Trên main mới (1.346 dòng có BĐK): cách mới ↔ cũ khác đúng 1 dòng (EMCP4.4). `.tsv` cập nhật.
+### #1633 (soát `nghiem-thu/soat-1633.md`)
+- Lỗi 1: `?sync=part` con trỏ keyset (updated_at, id), id trích ngoặc kép. Test API mô phỏng DB (doc rời nhóm cuối / đầu / giữa,
+  3 cỡ lượt) + test trang dữ liệu dạng DB: doc đổi ở nhóm cuối có hash mới trong kho.
+- Lỗi 2: mở từ kho đọc lại phần đầu của dấu ở nền (nhớ 60 s): dấu đổi / đang đăng → "Bản chuẩn đang được đăng lại…", không số.
+- Lỗi 3: doc tổ máy bỏ khỏi đồng bộ nền; nhớ theo từng model đã mở dưới đúng dấu. Lần đầu mỗi máy: ~18 MB Supabase → Vercel
+  (11 MB cắt, trước 73 MB); sau đó chỉ doc bộ phận đổi. Ba số (fake-shim trễ 300 ms / yêu cầu): mở lần đầu 676 ms · tổ máy chưa
+  từng xem (kho bộ phận đủ) 629 ms · sau F5 tổ máy đã xem 28 ms (390 px 23 ms), 0 yêu cầu.
+- Lỗi 4: đồng bộ bắt đầu lúc rảnh, ghi kho từng 60 doc mỗi lần rảnh; 10.458 doc bộ phận thật, CPU ÷4: 1 tác vụ dài 50 ms
+  (soát đo trước khi sửa: 39 tác vụ, dài nhất 152 ms), ÷1: 0.
+- Lỗi 6: API giữ 401 / 403; tab khác xoá kho thì trang không mở lại kho. Supabase trả `[]` (không lỗi) cho người hết quyền giữa phiên:
+  kho chỉ xoá ở lần tải trang kế (như kho `docs`).
+- Lỗi 5 (chờ Khoa, KHÔNG tự áp): trigger để `updated_at` luôn đổi khi sửa tay spec_std:
+      create or replace function public.spec_std_touch() returns trigger language plpgsql as $$ begin new.updated_at = now(); return new; end $$;
+      drop trigger if exists spec_std_touch on public.spec_std;
+      create trigger spec_std_touch before update on public.spec_std for each row execute function public.spec_std_touch();
+  (Xoá cứng hàng vẫn không tới kho: spec-standard.mjs ghi "gone", đừng xoá cứng.)
