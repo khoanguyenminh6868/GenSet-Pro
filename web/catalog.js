@@ -5811,6 +5811,11 @@
   SHEET_FORMATS.push({ supplierId: "maverick-generators", format: "maverickAGF", parts: true, title: /^Datasheet: AGF-\d+S$/,
     // the sheet's compression ratio differs from every other supplier's for the same engine (luật Khoa duyệt 13/12/2026): only that cell.
     drop: [{ genset: "AGF-82S", engine: "4110/125Z09D", keys: ["compr"], why: "[maverick 4110/125Z09D] tờ 17.0: 1 ↔ 17.5 (depco-power): mâu thuẫn nguồn, bỏ ô đó", khoa: "Khoa 13/12/2026 (PDF đợt 4c)" }] });
+  // (to-may-sua-nho việc 5, Khoa duyệt 14/12/2026, soát #1658) FAW-66S-50Hz-3-Phase-Silent.pdf (n1004): "| Silent type (Soundproof) | AGF-66S
+  // | 400 | 90"; the power line "| • Complete protection functions and safety labels | AGF-69/S | 60 | 48 | 66 | 53"; the alternator block
+  // "| Alternator prime power (KW) | 48" + "| Alternator prime power (KVA) | 60". Only the prime 60 kVA / 48 kW (standby 66 / 53 not read).
+  const MAVERICK_PRIME_ONLY = { "AGF-66S": { label: "AGF-69/S", kVA: 60, kW: 48, khoa: "Khoa duyệt 14/12/2026",
+    why: "dòng công suất ghi nhầm nhãn \"AGF-69/S\"; khối đầu phát cùng tờ ghi prime 48 kW / 60 kVA: chỉ nạp prime, không nạp standby" } };
   SHEET_PICK.maverickAGF = (lines) => {
     const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
     const at = (re, from = 0) => { for (let i = from; i < L.length; i++) { const m = L[i].match(re); if (m) return { i, m }; } return null; };
@@ -5821,6 +5826,15 @@
     const pw = at(/^\| • Complete protection functions and safety labels \| (AGF-\d+\/S) \| ([\d.]+) \| ([\d.]+) \| ([\d.]+) \| ([\d.]+)$/);
     const ph = at(/^\| Prime \| Standby$/);
     if (pw && ph && pw.i > ph.i && pw.m[1].replace("/", "") === o.genset) { keep(ph.i); keep(pw.i); o.power = { prime: { kVA: +pw.m[2], kW: +pw.m[3] }, standby: { kVA: +pw.m[4], kW: +pw.m[5] } }; }
+    else if (MAVERICK_PRIME_ONLY[o.genset] && pw && ph && pw.i > ph.i && pw.m[1] === MAVERICK_PRIME_ONLY[o.genset].label) {
+      // EXCEPTION for one sheet (Khoa duyệt 14/12/2026, soát #1658): the power line carries a mistyped model; its prime figures are read
+      // only when the alternator block of the same sheet writes the same kW and kVA; the standby figures are NOT read.
+      const x = MAVERICK_PRIME_ONLY[o.genset], kw = at(/^\| Alternator prime power \(KW\) \| ([\d.]+)$/), kva = at(/^\| Alternator prime power \(KVA\) \| ([\d.]+)$/);
+      if (kw && kva && +kw.m[1] === +pw.m[3] && +kva.m[1] === +pw.m[2] && +pw.m[2] === x.kVA && +pw.m[3] === x.kW) {
+        keep(ph.i); keep(pw.i); keep(kw.i); keep(kva.i); o.power = { prime: { kVA: +pw.m[2], kW: +pw.m[3] } };
+        o.notes.push([`ngoại lệ MAVERICK_PRIME_ONLY (${x.khoa}): ${x.why}`, "power", `${pw.m[1]} prime ${pw.m[2]} kVA / ${pw.m[3]} kW`]);
+      } else o.notes.push(["dòng công suất khác tên tổ máy", "power", pw.m[1]]);
+    }
     else o.notes.push(["dòng công suất khác tên tổ máy", "power", pw ? pw.m[1] : ""]);
     const eb = at(/^\| Engine Brand \| ([A-Z]+)$/), em = at(/^\| Engine Make & Model: \| ([0-9A-Z][0-9A-Z/-]+)$/), mm = at(/^\| Model \| ([0-9A-Z][0-9A-Z/-]+)$/);
     if (em && (!mm || mm.m[1] === em.m[1])) { o.engine = em.m[1]; keep(em.i); if (mm) keep(mm.i); if (eb) { o.brand = eb.m[1]; keep(eb.i); } }
@@ -6150,8 +6164,8 @@
       { genset: "MCL575(S)-1", engine: "QSK19-G12", keys: ["compr"], why: "[mpmc QSK19-G12] tờ 15:1 ↔ 13.9:1 longkai-power: mâu thuẫn nguồn, bỏ ô đó" },
       { genset: "MCL450(S)-1", engine: "QSK19-G14", keys: ["compr"], why: "[mpmc QSK19-G14] tờ 15.8:1 ↔ 17.1:1 longkai-power: mâu thuẫn nguồn, bỏ ô đó (soát #1646)" },
       { genset: "MCL500(S)-1", engine: "QSK19-G13", keys: ["compr"], why: "[mpmc QSK19-G13] tờ 15.8:1 ↔ 17:1 longkai-power: mâu thuẫn nguồn, bỏ ô đó (soát #1646)" },
-      // QSL8.9-G2: the only other source (longkai n1074, 17.3) was left out by Khoa 13/12/2026; this one waits for Khoa too.
-      { genset: "MCL200(S)-1", engine: "QSL8.9-G2", keys: ["compr"], why: "[mpmc QSL8.9-G2] tờ 17.73:1 ↔ 17.3 longkai-power n1074 (Khoa đã bỏ 13/12): chờ Khoa, bỏ ô đó (soát #1646)" },
+      // QSL8.9-G2: the only other source (longkai n1074, 17.3) was left out by Khoa 13/12/2026; this one: Khoa duyệt bỏ 14/12/2026.
+      { genset: "MCL200(S)-1", engine: "QSL8.9-G2", keys: ["compr"], why: "[mpmc QSL8.9-G2] tờ 17.73:1 ↔ 17.3 longkai-power n1074 (Khoa đã bỏ 13/12): Khoa duyệt bỏ 14/12/2026, bỏ ô đó (soát #1646)" },
       { genset: "MCL750(S)-1", engine: "QSK38-G8", keys: ["compr"], why: "[mpmc QSK38-G8] tờ 15:1 ↔ 14.5:1 longkai-power: mâu thuẫn nguồn, bỏ ô đó" },
       { genset: "MPL400(S)-2", engine: "2206D-E13TAG3", keys: ["compr"], why: "[mpmc 2206D-E13TAG3] tờ 16.3:1 ↔ 15.8:1 pauway-tianjin: mâu thuẫn nguồn, bỏ ô đó" },
     ].map((d) => ({ ...d, khoa: "Khoa 13/12/2026 (PDF đợt 4)" })) });
